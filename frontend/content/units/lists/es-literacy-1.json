@@ -1,0 +1,1427 @@
+{
+ "$comment": "Primer grado, Lenguajes: the Mexican year authored 2026-12-28 on Plan de Estudio 2022, Programa Sintético de la Fase 3. See docs/daily-teaching-system/year/YEAR-ADAPT.es.literacy.md. \"units\" names the unit of a type that has one page set per unit (type G1-051, unit \"g-j\"): the builder turns it into \"prefer\" slugs. \"books\" names the minilibros of the unit. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "es1-len-bienvenida",
+   "slug": "mi-nombre-primeros-dias-primer-grado",
+   "title": "Mi nombre y mi salón: los primeros días",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Nombre propio en primer grado: planeación de lenguajes",
+   "metaDescription": "Primeros días en primer grado: {L} lecciones en {W} semanas para escribir el nombre, compararlo con otros, tomar turnos y sostener bien el lápiz.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-882"
+     ],
+     "title": "Escribo mi nombre y marco mis cosas",
+     "line": "F3.LEN.1.G1.1"
+    },
+    {
+     "point": "1:capitals-names-days-months",
+     "needs": "es-literacy-2",
+     "title": "Mi nombre y los demás",
+     "line": "F3.LEN.1.G1.2"
+    },
+    {
+     "point": "1:talk-rules",
+     "types": [
+      "G1-679"
+     ],
+     "title": "Nuestros acuerdos para hablar y escuchar",
+     "line": "F3.LEN.3.G1.1"
+    },
+    {
+     "point": "1:meet-tell-share-feelings",
+     "types": [
+      "G1-969"
+     ],
+     "title": "¿Cómo me siento hoy?",
+     "line": "F3.LEN.3.G1.1"
+    },
+    {
+     "point": "1:sit-and-hold-the-pencil",
+     "types": [
+      "G1-964"
+     ],
+     "title": "Me siento bien y tomo el lápiz",
+     "line": "F3.LEN.6.G1.1"
+    },
+    {
+     "point": "1:pictures-numbers-letters",
+     "types": [
+      "G1-963"
+     ],
+     "title": "¿Dibujo, número o letra?",
+     "line": "F3.LEN.6.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-vocales",
+   "slug": "las-vocales-primer-grado",
+   "title": "Las vocales: a, e, i, o, u",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Las vocales en primer grado: secuencia didáctica",
+   "metaDescription": "Las vocales en primer grado: {L} lecciones en {W} semanas para oír el primer sonido, trazar mayúsculas y minúsculas y leer las primeras palabras.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "types": [
+      "G1-710"
+     ],
+     "title": "Las vocales a, e, o",
+     "line": "F3.LEN.6.G1.4 F3.LEN.4.G1.4 F3.LEN.6.G1.3"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "las-vocales-i-u-y-la",
+     "types": [
+      "G1-711"
+     ],
+     "title": "Las vocales i, u y la palabra “y”",
+     "line": "F3.LEN.6.G1.4 F3.LEN.4.G1.4 F3.LEN.6.G1.3"
+    },
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-257",
+      "K-282"
+     ],
+     "title": "Trazo las vocales: mayúsculas y minúsculas",
+     "line": "F3.LEN.6.G1.3"
+    },
+    {
+     "point": "K:left-to-right",
+     "types": [
+      "K-667"
+     ],
+     "title": "De izquierda a derecha y de arriba abajo",
+     "line": "F3.LEN.2.G1.1"
+    },
+    {
+     "point": "1:handwriting-start-and-line",
+     "types": [
+      "G1-731"
+     ],
+     "title": "Empiezo en el punto y sigo la raya",
+     "line": "F3.LEN.6.G1.1"
+    },
+    {
+     "point": "1:syllable-vowel",
+     "types": [
+      "G1-329"
+     ],
+     "title": "¿Qué vocal oyes en la sílaba?",
+     "line": "F3.LEN.6.G1.4"
+    },
+    {
+     "point": "K:vowels-consonants",
+     "types": [
+      "K-533"
+     ],
+     "title": "Coloreo las vocales",
+     "line": "F3.LEN.6.G1.4"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-mlps",
+   "slug": "letras-m-l-p-s-primer-grado",
+   "title": "Las letras m, l, p, s: mis primeras palabras",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Letras M, L, P y S en primer grado: lectoescritura",
+   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con m, l, p, s, sílabas directas, palabras para reconocer y los primeros minilibros.",
+   "weeks": 3,
+   "books": "Etapa 2: ¡Leo!; El mole; La ola; La mula mala; Mi lima; La loma. Etapa 3: El puma; La pala; Paso a paso; Un peso; La masa; La paloma.",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "m-y-l-mama-luna",
+     "types": [
+      "G1-714"
+     ],
+     "title": "m y l: mamá, luna",
+     "line": "F3.LEN.6.G1.4 F3.LEN.4.G1.4 F3.LEN.6.G1.3"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-683"
+     ],
+     "title": "Del sonido a la sílaba: mmm…a, ma",
+     "line": "F3.LEN.2.G1.3"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "p-y-s-pato-sapo",
+     "types": [
+      "G1-716"
+     ],
+     "title": "p y s: pato, sapo",
+     "line": "F3.LEN.6.G1.4 F3.LEN.4.G1.4 F3.LEN.6.G1.3"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "los-tapetes-de-s-labas-m",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "units": {
+      "G1-306": "m-l-p-s",
+      "G1-330": "m-l-p-s"
+     },
+     "title": "Los tapetes de sílabas: m, l, p, s",
+     "line": "F3.LEN.2.G1.3"
+    },
+    {
+     "point": "1:flash-words",
+     "types": [
+      "G1-967"
+     ],
+     "title": "Palabras que ya conozco: el, es, no, un, en",
+     "line": "F3.LEN.4.G1.3"
+    },
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "G1-713"
+     ],
+     "title": "Leo mis primeras palabras",
+     "line": "F3.LEN.2.G1.3"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-2-3"
+     },
+     "title": "Mis primeros minilibros: etapas 2 y 3",
+     "line": "F3.LEN.2.G1.6"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-canciones",
+   "slug": "canciones-rondas-adivinanzas-primer-grado",
+   "title": "Canciones, rondas y adivinanzas",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Rimas y rondas en primer grado: proyecto de lenguajes",
+   "metaDescription": "Rimas, rondas y adivinanzas en primer grado: {L} lecciones en una semana para cantar siguiendo la letra, hallar palabras que riman e inventar rimas.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "1:rhyming",
+     "types": [
+      "G1-736"
+     ],
+     "title": "Cantamos y leemos la letra: La víbora de la mar",
+     "line": "F3.LEN.22.G1.1 F3.LEN.22.G1.2 F3.LEN.22.G1.3 F3.LEN.23.G1.2"
+    },
+    {
+     "point": "1:rhyming",
+     "id": "palabras-que-riman-encierra-y-ordena",
+     "types": [
+      "G1-309",
+      "G1-343"
+     ],
+     "title": "Palabras que riman: encierra y ordena",
+     "line": "F3.LEN.23.G1.2"
+    },
+    {
+     "point": "1:rhyming",
+     "id": "completa-los-versos",
+     "types": [
+      "G1-344"
+     ],
+     "title": "Completa los versos",
+     "line": "F3.LEN.23.G1.2"
+    },
+    {
+     "point": "1:riddles",
+     "types": [
+      "G1-003"
+     ],
+     "title": "Adivina, adivinador: ¿qué es?",
+     "line": "F3.LEN.23.G1.1"
+    },
+    {
+     "point": "1:counting-out-rhymes",
+     "types": [
+      "G1-002"
+     ],
+     "title": "¿Quién empieza? Rimas para escoger",
+     "line": "F3.LEN.23.G1.4"
+    },
+    {
+     "point": "1:rhyming",
+     "id": "invento-mis-rimas",
+     "types": [
+      "G1-346"
+     ],
+     "title": "Invento mis rimas",
+     "line": "F3.LEN.23.G1.3"
+    },
+    {
+     "point": "1:recite-poem",
+     "types": [
+      "G1-692"
+     ],
+     "title": "Digo un poema de memoria: Farolito",
+     "line": "F3.LEN.23.G1.1 F3.LEN.23.G1.4"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-tn",
+   "slug": "letras-t-n-silabas-inversas-primer-grado",
+   "title": "Las letras t, n y las sílabas que se cierran",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Letras T, N y sílabas inversas en primer grado",
+   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con t, n, sílabas como el, un, sol, primer dictado y espacios entre palabras.",
+   "weeks": 2,
+   "books": "Etapa 4: El mono; La tina; Una nota; La luna en la tina; El tomate; El pato y la moto. Etapa 5: El león pelón; Los lentes; El pulpo y sus tenis; Un punto en el papel; Pan con sal; El pastel alto.",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "t-y-n-tina-nota",
+     "types": [
+      "G1-719"
+     ],
+     "title": "t y n: tina, nota",
+     "line": "F3.LEN.6.G1.4 F3.LEN.4.G1.4 F3.LEN.6.G1.3"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "s-labas-que-se-cierran-el",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "el-un-sol"
+     },
+     "title": "Sílabas que se cierran: el, un, sol",
+     "line": "F3.LEN.6.G1.4 F3.LEN.4.G1.5"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "los-tapetes-de-la-t-y",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "units": {
+      "G1-306": "t-n",
+      "G1-330": "t-n"
+     },
+     "title": "Los tapetes de la t y de la n",
+     "line": "F3.LEN.2.G1.3"
+    },
+    {
+     "point": "K:cvc-build",
+     "types": [
+      "K-231",
+      "K-224"
+     ],
+     "title": "Armo la palabra y encuentro el sonido que falta",
+     "line": "F3.LEN.4.G1.4"
+    },
+    {
+     "point": "1:sound-dictation",
+     "types": [
+      "G1-163"
+     ],
+     "title": "Dictado de sílabas y palabras",
+     "line": "F3.LEN.4.G1.4"
+    },
+    {
+     "point": "1:finger-spaces-neat-printing",
+     "types": [
+      "G1-903"
+     ],
+     "title": "Un dedo entre palabra y palabra",
+     "line": "F3.LEN.6.G1.2 F3.LEN.4.G1.1"
+    },
+    {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-318",
+      "K-330"
+     ],
+     "title": "Una casilla para cada sonido",
+     "line": "F3.LEN.4.G1.4 F3.LEN.4.G1.5"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "mis-minilibros-etapas-4-y-5",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-4-5"
+     },
+     "title": "Mis minilibros: etapas 4 y 5",
+     "line": "F3.LEN.2.G1.6"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-noticias",
+   "slug": "avisos-noticias-periodico-mural-primer-grado",
+   "title": "Avisos, noticias y periódico mural",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Avisos y noticias en primer grado: proyecto escolar",
+   "metaDescription": "Letreros, avisos y notas informativas en primer grado: {L} lecciones en {W} semanas para el periódico mural: qué pasó, a quién, cuándo y dónde.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:writing-tells-something",
+     "types": [
+      "G1-970"
+     ],
+     "title": "Letreros, carteles y avisos: ¿para qué sirven?",
+     "line": "F3.LEN.10.G1.1"
+    },
+    {
+     "point": "1:list-and-note",
+     "types": [
+      "G1-741"
+     ],
+     "title": "Mi recado y mi lista para mañana",
+     "line": "F3.LEN.7.G1.1"
+    },
+    {
+     "point": "1:info-text-key-details",
+     "needs": "es-literacy-3",
+     "title": "Noticias de mi escuela",
+     "line": "F3.LEN.11.G1.1 F3.LEN.11.G1.2 F3.LEN.11.G1.3 F3.LEN.4.G1.2"
+    },
+    {
+     "point": "1:spring-party-programme",
+     "types": [
+      "G1-007"
+     ],
+     "title": "El cartel de nuestra kermés",
+     "line": "F3.LEN.10.G1.2"
+    },
+    {
+     "point": "1:show-and-tell",
+     "types": [
+      "G1-737"
+     ],
+     "title": "Muestro y cuento: mi objeto",
+     "line": "F3.LEN.3.G1.1 F3.LEN.3.G1.3 F3.LEN.3.G1.4"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-rd",
+   "slug": "letras-r-rr-d-primer-grado",
+   "title": "Las letras r, rr, d y palabras como pie y rueda",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "R, RR y D en primer grado: secuencia de lectoescritura",
+   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con r suave y fuerte, rr, d, diptongos ie y ue, dictado y minilibros nuevos.",
+   "weeks": 2,
+   "books": "Etapa 6: ¿Qué miran?; El ratón y la isla; La torre; El loro de Rita; El pirata; El ramo de Rosa. Etapa 7: El ruido; El dado; El duende y la miel; La rueda; El diente; Mi pie dormido.",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "r-y-rr-pera-perro-rat",
+     "types": [
+      "G1-720"
+     ],
+     "title": "r y rr: pera, perro, ratón",
+     "line": "F3.LEN.6.G1.4 F3.LEN.4.G1.4 F3.LEN.6.G1.3"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "d-ie-y-ue-dado-pie",
+     "types": [
+      "G1-724"
+     ],
+     "title": "d, ie y ue: dado, pie, rueda",
+     "line": "F3.LEN.6.G1.4 F3.LEN.4.G1.4 F3.LEN.6.G1.3"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "los-tapetes-de-la-r-y",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "units": {
+      "G1-306": "r-d",
+      "G1-330": "r-d"
+     },
+     "title": "Los tapetes de la r y de la d",
+     "line": "F3.LEN.2.G1.3"
+    },
+    {
+     "point": "1:spell-picture-words",
+     "types": [
+      "G1-723"
+     ],
+     "title": "Dictado: escribo la palabra que oigo",
+     "line": "F3.LEN.4.G1.4"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "mis-minilibros-etapas-6-y-7",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-6-7"
+     },
+     "title": "Mis minilibros: etapas 6 y 7",
+     "line": "F3.LEN.2.G1.6"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-cuentos",
+   "slug": "cuentos-leer-en-voz-alta-primer-grado",
+   "title": "Cuentos: escucho, comento y ordeno",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Cuentos en primer grado: comprensión y secuencia",
+   "metaDescription": "Cuentos en primer grado: {L} lecciones en {W} semanas para escuchar, preguntar, reconocer personajes, ordenar los hechos e imaginar otro final.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:key-details-read-aloud",
+     "types": [
+      "G1-796"
+     ],
+     "title": "Escucho y contesto: la gallina que ponía piedras",
+     "line": "F3.LEN.2.G1.2 F3.LEN.2.G1.4"
+    },
+    {
+     "point": "1:book-talk",
+     "types": [
+      "G1-733"
+     ],
+     "title": "Platicamos del libro: antes, durante, después",
+     "line": "F3.LEN.2.G1.4"
+    },
+    {
+     "point": "1:characters-setting-events",
+     "types": [
+      "G1-734"
+     ],
+     "title": "¿Quiénes están y dónde pasa?",
+     "line": "F3.LEN.3.G1.2 F3.LEN.25.G1.2"
+    },
+    {
+     "point": "1:story-sequencing",
+     "types": [
+      "G1-400",
+      "G1-401",
+      "G1-402"
+     ],
+     "title": "Ordeno la historia: antes y después",
+     "line": "F3.LEN.3.G1.2"
+    },
+    {
+     "point": "1:retell-and-lesson",
+     "types": [
+      "G1-581"
+     ],
+     "title": "La liebre y la tortuga: ¿qué nos enseña?",
+     "line": "F3.LEN.3.G1.2 F3.LEN.25.G1.1"
+    },
+    {
+     "point": "1:connections-and-comments",
+     "types": [
+      "G1-886"
+     ],
+     "title": "Se parece a mí, se parece a otro cuento",
+     "line": "F3.LEN.2.G1.4"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-bv",
+   "slug": "letras-b-v-c-q-primer-grado",
+   "title": "b, v, ca, co, cu y que, qui",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "B, V, C y Q en primer grado: lectoescritura y dictado",
+   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con b, v, ca, co, cu, que, qui, palabras de cuatro sílabas, dictado y minilibros.",
+   "weeks": 2,
+   "books": "Etapa 8: La nube; La bota; El lobo y la avena; La abuela vuela; Beto y el burro; Un beso, dos besos. Etapa 9: El caracol no corre; El barco de papel; La vaca y el cuento; El coco toca; El queso en la mesa; Mi cama es un barco.",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "b-y-v-bota-vela",
+     "types": [
+      "G1-725"
+     ],
+     "title": "b y v: bota, vela",
+     "line": "F3.LEN.6.G1.4 F3.LEN.4.G1.4 F3.LEN.6.G1.3"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "ca-co-cu-y-que-qui",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "ca-co-cu-que-qui"
+     },
+     "title": "ca, co, cu y que, qui: casa, queso",
+     "line": "F3.LEN.6.G1.4 F3.LEN.6.G1.3"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "los-tapetes-de-la-b-y",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "units": {
+      "G1-306": "b-c",
+      "G1-330": "b-c"
+     },
+     "title": "Los tapetes de la b y de la c",
+     "line": "F3.LEN.2.G1.3"
+    },
+    {
+     "point": "1:similar-sounds",
+     "types": [
+      "G1-699"
+     ],
+     "title": "¿p o b? ¿t o d? ¿m o n?",
+     "line": "F3.LEN.6.G1.4"
+    },
+    {
+     "point": "1:dictation",
+     "types": [
+      "G1-053"
+     ],
+     "units": {
+      "G1-053": "b-v-c-qu"
+     },
+     "title": "Dictado: b, v, c y qu",
+     "line": "F3.LEN.4.G1.4"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "uno-s-labas-coloreo-y-encuentro",
+     "types": [
+      "G1-331",
+      "G1-332",
+      "G1-334"
+     ],
+     "title": "Uno sílabas, coloreo y encuentro el dibujo",
+     "line": "F3.LEN.2.G1.3"
+    },
+    {
+     "point": "1:syllables-split",
+     "types": [
+      "G1-305",
+      "G1-313"
+     ],
+     "title": "Separo palabras en sílabas",
+     "line": "F3.LEN.4.G1.5"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "mis-minilibros-etapas-8-y-9",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-8-9"
+     },
+     "title": "Mis minilibros: etapas 8 y 9",
+     "line": "F3.LEN.2.G1.6"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-gfch",
+   "slug": "letras-g-f-ch-n-primer-grado",
+   "title": "ga, gue, gui, f, ch, ñ: suenan y se leen",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "G, F, CH y Ñ en primer grado: lectoescritura",
+   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con ga, go, gu, gue, gui, f, ch, ñ, palabras largas, oraciones y minilibros.",
+   "weeks": 2,
+   "books": "Etapa 10: La guitarra del gato; Un regalo para la gata; El amigo del lago; El mago Gus; Pego y pego; La amiga nueva. Etapa 11: Un susto en el baño; El moño del chivo; Mañana voy al mar; ¿Quién canta?; La foto; Mi chamarra.",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "ga-go-gu-y-gue-gui",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "ga-go-gu-gue-gui"
+     },
+     "title": "ga, go, gu y gue, gui: gato, guitarra",
+     "line": "F3.LEN.6.G1.4 F3.LEN.6.G1.3"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "f-ch-y-foca-chivo-pi",
+     "types": [
+      "G1-727"
+     ],
+     "title": "f, ch y ñ: foca, chivo, piña",
+     "line": "F3.LEN.6.G1.4 F3.LEN.4.G1.4 F3.LEN.6.G1.3"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "los-tapetes-de-la-g-y",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "units": {
+      "G1-306": "g-f",
+      "G1-330": "g-f"
+     },
+     "title": "Los tapetes de la g y de la f",
+     "line": "F3.LEN.2.G1.3"
+    },
+    {
+     "point": "1:write-a-sentence",
+     "types": [
+      "G1-708"
+     ],
+     "title": "Escribo una oración para el dibujo",
+     "line": "F3.LEN.6.G1.2"
+    },
+    {
+     "point": "1:read-and-follow",
+     "types": [
+      "G1-242",
+      "G1-251",
+      "G1-252"
+     ],
+     "title": "Leo y coloreo",
+     "line": "F3.LEN.9.G1.1"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "mis-minilibros-etapas-10-y-11",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-10-11"
+     },
+     "title": "Mis minilibros: etapas 10 y 11",
+     "line": "F3.LEN.2.G1.6"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-lenguas",
+   "slug": "lenguas-familia-lengua-materna-primer-grado",
+   "title": "Mi lengua, mi familia y otras lenguas",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Lengua materna y otras lenguas en primer grado",
+   "metaDescription": "Lengua materna y lenguas del mundo en primer grado: {L} lecciones en {W} semanas, cerca del 21 de febrero: cómo hablamos, quién lo decía y cómo se escribe.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:language-portrait",
+     "types": [
+      "G1-680"
+     ],
+     "title": "Mis lenguas: un dibujo de mí",
+     "line": "F3.LEN.16.G1.1"
+    },
+    {
+     "point": "1:ask-someone-older",
+     "needs": "es-literacy-4",
+     "title": "Así hablaban mis abuelos",
+     "line": "F3.LEN.16.G1.2 F3.LEN.16.G1.3"
+    },
+    {
+     "point": "1:language-portrait",
+     "id": "de-izquierda-a-derecha-y-de",
+     "needs": "es-literacy-5",
+     "title": "De izquierda a derecha y de otras maneras",
+     "line": "F3.LEN.6.G1.6"
+    },
+    {
+     "point": "1:write-about-myself",
+     "types": [
+      "G1-740"
+     ],
+     "title": "Escribo sobre mí y mi familia",
+     "line": "F3.LEN.17.G1.1"
+    },
+    {
+     "point": "1:ask-someone-older",
+     "id": "antes-de-que-yo-naciera",
+     "types": [
+      "G1-657"
+     ],
+     "title": "Antes de que yo naciera",
+     "line": "F3.LEN.17.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-jll",
+   "slug": "letras-j-g-ll-y-primer-grado",
+   "title": "j, ge, gi, ll, y: el mismo sonido, otra letra",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "J, GE, GI, LL e Y en primer grado: lectoescritura",
+   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con j, ge, gi, ll, y, oraciones para leer y completar, dictado y minilibros nuevos.",
+   "weeks": 2,
+   "books": "Etapa 12: La jirafa se esconde; Los gemelos; El jabón se escapa; El dibujo de Julia; La caja roja; La gelatina. Etapa 13: La gallina y la lluvia; El gallo dormilón; El caballo amarillo; La llave; El yoyo de papá; El vaso lleno.",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "ja-jo-ju-ge-gi-jab",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "ja-jo-ju-ge-gi"
+     },
+     "title": "ja, jo, ju, ge, gi: jabón, girasol",
+     "line": "F3.LEN.6.G1.4"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "ll-y-y-llave-yoyo",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "ll-y"
+     },
+     "title": "ll y y: llave, yoyo",
+     "line": "F3.LEN.6.G1.4"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "los-tapetes-de-la-j-y",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "units": {
+      "G1-306": "j-ll",
+      "G1-330": "j-ll"
+     },
+     "title": "Los tapetes de la j y de la ll",
+     "line": "F3.LEN.2.G1.3"
+    },
+    {
+     "point": "1:digraphs",
+     "types": [
+      "G1-311"
+     ],
+     "units": {
+      "G1-311": "rr-ch-ll"
+     },
+     "title": "Los sonidos rr, ch y ll",
+     "line": "F3.LEN.6.G1.4"
+    },
+    {
+     "point": "1:cloze",
+     "types": [
+      "G1-350",
+      "G1-366",
+      "G1-367",
+      "G1-368"
+     ],
+     "title": "Completo la oración con la palabra correcta",
+     "line": "F3.LEN.4.G1.3 F3.LEN.2.G1.3"
+    },
+    {
+     "point": "1:articles",
+     "types": [
+      "G1-292"
+     ],
+     "title": "El, la, los, las",
+     "line": "F3.LEN.4.G1.3"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "mis-minilibros-etapas-12-y-13",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-12-13"
+     },
+     "title": "Mis minilibros: etapas 12 y 13",
+     "line": "F3.LEN.2.G1.6"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-investigo",
+   "slug": "investigo-animales-invitado-primer-grado",
+   "title": "Investigo un animal y le pregunto a un experto",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Investigar en primer grado: texto informativo y ficha",
+   "metaDescription": "Investigar en primer grado: {L} lecciones en {W} semanas para leer un texto informativo, preguntar a una persona invitada, llenar una ficha y exponer.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:info-text-key-details",
+     "id": "leo-sobre-el-ajolote",
+     "types": [
+      "G1-745"
+     ],
+     "title": "Leo sobre el ajolote",
+     "line": "F3.LEN.2.G1.5 F3.LEN.2.G1.4"
+    },
+    {
+     "point": "1:research-card",
+     "types": [
+      "G1-801"
+     ],
+     "title": "Busco la respuesta: la tortuga golfina",
+     "line": "F3.LEN.8.G1.1"
+    },
+    {
+     "point": "1:all-about-a-topic",
+     "types": [
+      "G1-748"
+     ],
+     "title": "Escribo datos de un animal",
+     "line": "F3.LEN.8.G1.1"
+    },
+    {
+     "point": "1:my-research-plan",
+     "types": [
+      "G1-892"
+     ],
+     "title": "Mi plan: pregunto, busco, encuentro, comparto",
+     "line": "F3.LEN.8.G1.1 F3.LEN.8.G1.2"
+    },
+    {
+     "point": "1:ask-the-speaker",
+     "types": [
+      "G1-797"
+     ],
+     "title": "Nos visitó una persona: pregunto y recuerdo",
+     "line": "F3.LEN.15.G1.1 F3.LEN.15.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-hz",
+   "slug": "letras-h-z-c-primer-grado",
+   "title": "h, z, ce, ci: letras que hay que recordar",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "H, Z, CE y CI en primer grado: secuencia didáctica",
+   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con la h muda, za, zo, zu, ce, ci, palabras para recordar, oraciones y minilibros.",
+   "weeks": 2,
+   "books": "Etapa 14: La hoja de la hormiga; El huevo azul; La cena de papá; El hielo; Zapatos nuevos; El coyote y el queso.",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "la-h-no-suena-hoja-huevo",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "h"
+     },
+     "title": "La h no suena: hoja, huevo",
+     "line": "F3.LEN.6.G1.4"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "za-zo-zu-ce-ci-zapato",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "za-zo-zu-ce-ci"
+     },
+     "title": "za, zo, zu, ce, ci: zapato, cepillo",
+     "line": "F3.LEN.6.G1.4"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "el-tapete-de-la-z",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "units": {
+      "G1-306": "z",
+      "G1-330": "z"
+     },
+     "title": "El tapete de la z",
+     "line": "F3.LEN.2.G1.3"
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "escribo-la-palabra-letra-por-letra",
+     "types": [
+      "G1-301",
+      "G1-303",
+      "G1-304"
+     ],
+     "title": "Escribo la palabra letra por letra",
+     "line": "F3.LEN.4.G1.4"
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "types": [
+      "G1-249",
+      "G1-302"
+     ],
+     "title": "Ordeno las palabras de la oración",
+     "line": "F3.LEN.6.G1.5 F3.LEN.6.G1.2"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "mis-minilibros-etapa-14",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-14"
+     },
+     "title": "Mis minilibros: etapa 14",
+     "line": "F3.LEN.2.G1.6"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-instrucciones",
+   "slug": "instructivos-recetas-juegos-primer-grado",
+   "title": "Sigo y explico instrucciones",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Instructivos en primer grado: recetas y juegos",
+   "metaDescription": "Instructivos en primer grado: {L} lecciones en una semana para seguir una receta, construir un juguete, jugar en orden y explicar los pasos a otros.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "1:follow-oral-instructions",
+     "types": [
+      "G1-738"
+     ],
+     "title": "Haz lo que digo: dos y tres pasos",
+     "line": "F3.LEN.9.G1.1 F3.LEN.9.G1.2"
+    },
+    {
+     "point": "1:read-picture-instructions",
+     "types": [
+      "G1-749"
+     ],
+     "title": "Pepinos con limón: leo una receta",
+     "line": "F3.LEN.9.G1.1 F3.LEN.9.G1.2"
+    },
+    {
+     "point": "1:class-how-to-book",
+     "types": [
+      "G1-800"
+     ],
+     "title": "Nuestro libro de instrucciones",
+     "line": "F3.LEN.9.G1.1"
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "leo-y-encierro-que-dice-la",
+     "types": [
+      "G1-338",
+      "G1-339",
+      "G1-340",
+      "G1-341",
+      "G1-342"
+     ],
+     "title": "Leo y encierro: ¿qué dice la oración?",
+     "line": "F3.LEN.9.G1.1 F3.LEN.9.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-oraciones",
+   "slug": "oraciones-palabras-describir-primer-grado",
+   "title": "Palabras y oraciones para describir",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Oraciones y descripciones en primer grado: planeación",
+   "metaDescription": "Oraciones en primer grado: {L} lecciones en {W} semanas con mayúscula y punto, nombres y acciones, sinónimos, contrarios y una descripción propia.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:unscramble-sentence",
+     "id": "es-una-oraci-n-s-o",
+     "types": [
+      "G1-501"
+     ],
+     "title": "¿Es una oración? Sí o no",
+     "line": "F3.LEN.6.G1.5 F3.LEN.6.G1.2"
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "id": "ordeno-la-oraci-n-sin-ayuda",
+     "types": [
+      "G1-282",
+      "G1-283"
+     ],
+     "title": "Ordeno la oración sin ayuda",
+     "line": "F3.LEN.6.G1.5"
+    },
+    {
+     "point": "1:word-classes",
+     "types": [
+      "G1-293",
+      "G1-300"
+     ],
+     "title": "Nombres, acciones y cualidades",
+     "line": "F3.LEN.5.G1.1"
+    },
+    {
+     "point": "1:opposites",
+     "types": [
+      "G1-307",
+      "G1-335",
+      "G1-336"
+     ],
+     "title": "Contrarios: alto y bajo",
+     "line": "F3.LEN.5.G1.1"
+    },
+    {
+     "point": "1:synonyms",
+     "types": [
+      "G1-395"
+     ],
+     "title": "Sinónimos: dos palabras, casi lo mismo",
+     "line": "F3.LEN.5.G1.1"
+    },
+    {
+     "point": "1:describe-with-a-drawing",
+     "types": [
+      "G1-798"
+     ],
+     "title": "Dibujo, señalo y describo un lugar",
+     "line": "F3.LEN.5.G1.1 F3.LEN.5.G1.2"
+    },
+    {
+     "point": "1:question-words",
+     "types": [
+      "G1-353",
+      "G1-373"
+     ],
+     "title": "¿Quién?, ¿qué?, ¿dónde?",
+     "line": "F3.LEN.2.G1.4"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-trabadas",
+   "slug": "silabas-trabadas-primer-grado",
+   "title": "Sílabas trabadas: bra, cla, tren, flor",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Sílabas trabadas en primer grado: lectura y dictado",
+   "metaDescription": "Sílabas trabadas en primer grado: {L} lecciones en {W} semanas con bl, cl, fl, gl, pl y br, cr, dr, fr, gr, pr, tr: leer, escribir y dictado.",
+   "weeks": 2,
+   "books": "Etapa 15: El tren de las tres; ¡Abre, abre!; La letra perdida; Tres tristes tigres; Cuatro cobijas; El globo se escapa.",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "pla-blu-cla-flor-globo",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "pl-bl-cl-fl-gl"
+     },
+     "title": "pla, blu, cla, flor, globo",
+     "line": "F3.LEN.6.G1.4"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "pre-bra-cra-dra-fru-gri",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "pr-br-cr-dr-fr-gr-tr"
+     },
+     "title": "pre, bra, cra, dra, fru, gri, tren",
+     "line": "F3.LEN.6.G1.4"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "los-tapetes-de-las-s-labas",
+     "types": [
+      "G1-333"
+     ],
+     "units": {
+      "G1-333": "trabadas"
+     },
+     "title": "Los tapetes de las sílabas trabadas",
+     "line": "F3.LEN.2.G1.3"
+    },
+    {
+     "point": "1:dictation",
+     "id": "dictado-palabras-con-dos-consonantes",
+     "types": [
+      "G1-053"
+     ],
+     "units": {
+      "G1-053": "trabadas"
+     },
+     "title": "Dictado: palabras con dos consonantes",
+     "line": "F3.LEN.4.G1.4"
+    },
+    {
+     "point": "1:copy-words-and-sentences",
+     "types": [
+      "G1-054"
+     ],
+     "units": {
+      "G1-054": "molde"
+     },
+     "title": "Copio sin errores: leo, tapo, escribo",
+     "line": "F3.LEN.4.G1.5 F3.LEN.6.G1.2"
+    },
+    {
+     "point": "1:alphabetical-order",
+     "types": [
+      "G1-245",
+      "G1-262",
+      "G1-263",
+      "G1-264"
+     ],
+     "title": "El abecedario: palabras en orden",
+     "line": "F3.LEN.6.G1.1"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "mis-minilibros-etapa-15",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-15"
+     },
+     "title": "Mis minilibros: etapa 15",
+     "line": "F3.LEN.2.G1.6"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-carta",
+   "slug": "mensajes-carta-pedir-ayuda-primer-grado",
+   "title": "Un mensaje para alguien: pedimos y contamos",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Cartas y mensajes en primer grado: proyecto",
+   "metaDescription": "Mensajes y cartas en primer grado: {L} lecciones en {W} semanas para escribir a quien está lejos, pedir ayuda para la escuela y elegir el medio.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:ways-to-send-a-message",
+     "types": [
+      "K-739"
+     ],
+     "title": "Un mensaje para quien está lejos",
+     "line": "F3.LEN.14.G1.2"
+    },
+    {
+     "point": "1:story-writing",
+     "types": [
+      "G1-510"
+     ],
+     "title": "Escribo una postal",
+     "line": "F3.LEN.14.G1.1"
+    },
+    {
+     "point": "1:list-and-note",
+     "id": "pedimos-ayuda-una-carta-con-dibujos",
+     "needs": "es-literacy-6",
+     "title": "Pedimos ayuda: una carta con dibujos",
+     "line": "F3.LEN.12.G1.1 F3.LEN.12.G1.2 F3.LEN.12.G1.3"
+    },
+    {
+     "point": "1:my-reading-story",
+     "types": [
+      "G1-966"
+     ],
+     "title": "Libros y pantallas en mi casa",
+     "line": "F3.LEN.13.G1.1"
+    },
+    {
+     "point": "1:media-in-my-day",
+     "types": [
+      "G1-958"
+     ],
+     "title": "¿Qué vi, qué oí, qué sentí?",
+     "line": "F3.LEN.18.G1.1 F3.LEN.18.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-historia",
+   "slug": "escribir-mi-historia-historieta-primer-grado",
+   "title": "Escribo mi historia",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Escribir historias en primer grado: plan y borrador",
+   "metaDescription": "Escribir historias en primer grado: {L} lecciones en {W} semanas para planear, dibujar viñetas, escribir lo que pasó, inventar otro final y compartir.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:true-story-plan-and-draft",
+     "types": [
+      "G1-616"
+     ],
+     "title": "Planeo una historia que sí me pasó",
+     "line": "F3.LEN.3.G1.5"
+    },
+    {
+     "point": "1:true-story-plan-and-draft",
+     "id": "escribo-y-dibujo-mis-vi-etas",
+     "types": [
+      "G1-617"
+     ],
+     "title": "Escribo y dibujo mis viñetas",
+     "line": "F3.LEN.3.G1.5"
+    },
+    {
+     "point": "1:story-writing",
+     "id": "mi-cuento-en-tres-dibujos",
+     "types": [
+      "G1-750"
+     ],
+     "title": "Mi cuento en tres dibujos",
+     "line": "F3.LEN.25.G1.2 F3.LEN.5.G1.1"
+    },
+    {
+     "point": "1:story-writing",
+     "id": "hago-una-historieta",
+     "types": [
+      "G1-507"
+     ],
+     "title": "Hago una historieta",
+     "line": "F3.LEN.25.G1.3"
+    },
+    {
+     "point": "1:mind-pictures-and-fix-ups",
+     "types": [
+      "G1-885"
+     ],
+     "title": "Leo y lo veo en mi mente",
+     "line": "F3.LEN.25.G1.1 F3.LEN.2.G1.4"
+    },
+    {
+     "point": "1:clues-and-smart-guesses",
+     "types": [
+      "G1-887"
+     ],
+     "title": "Pistas para adivinar lo que no dice",
+     "line": "F3.LEN.25.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-len-leosolo",
+   "slug": "leo-solo-lectura-fluida-primer-grado",
+   "title": "Ya leo solo: leo, releo y entiendo",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Comprensión lectora en primer grado: fin de curso",
+   "metaDescription": "Comprensión lectora en primer grado: {L} lecciones en {W} semanas para leer en voz alta, releer, buscar respuestas y despedir el curso con libros.",
+   "weeks": 2,
+   "books": "Etapa 16: El pingüino con calor; Un kilo de besos; El saxofón de Félix; ¡Qué vergüenza!; El examen; Walter explora. Nivel C–E: libros para leer solo.",
+   "points": [
+    {
+     "point": "1:repeated-reading",
+     "types": [
+      "G1-786"
+     ],
+     "title": "Leo tres veces: cada vez mejor",
+     "line": "F3.LEN.2.G1.6"
+    },
+    {
+     "point": "1:story-key-details",
+     "types": [
+      "G1-739"
+     ],
+     "title": "Leo un cuento corto y contesto",
+     "line": "F3.LEN.2.G1.5 F3.LEN.2.G1.4"
+    },
+    {
+     "point": "1:fix-up-strategies",
+     "types": [
+      "G1-747"
+     ],
+     "title": "Cuando no entiendo: releo, parto la palabra, miro",
+     "line": "F3.LEN.2.G1.4"
+    },
+    {
+     "point": "1:story-key-details",
+     "id": "vuelvo-al-texto-para-estar-seguro",
+     "types": [
+      "G1-579"
+     ],
+     "title": "Vuelvo al texto para estar seguro",
+     "line": "F3.LEN.2.G1.5"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "mis-minilibros-etapa-16",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-16"
+     },
+     "title": "Mis minilibros: etapa 16",
+     "line": "F3.LEN.2.G1.6"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "es1-len-bienvenida",
+   "es1-len-vocales",
+   "es1-len-mlps",
+   "es1-len-canciones",
+   "es1-len-tn",
+   "es1-len-noticias",
+   "es1-len-rd",
+   "es1-len-cuentos",
+   "es1-len-bv",
+   "es1-len-gfch",
+   "es1-len-lenguas",
+   "es1-len-jll",
+   "es1-len-investigo",
+   "es1-len-hz",
+   "es1-len-instrucciones",
+   "es1-len-oraciones",
+   "es1-len-trabadas",
+   "es1-len-carta",
+   "es1-len-historia",
+   "es1-len-leosolo"
+  ]
+ }
+}

@@ -1,0 +1,1124 @@
+{
+ "$comment": "Tercer grado, Lenguajes: the Mexican year authored 2026-12-28 on Plan de Estudio 2022, Programa Sintético de la Fase 4. See docs/daily-teaching-system/year/YEAR-ADAPT.es.literacy.md. \"units\" names the unit of a type that has one page set per unit (type G1-051, unit \"g-j\"): the builder turns it into \"prefer\" slugs. \"books\" names the minilibros of the unit. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "es3-len-asamblea",
+   "slug": "asamblea-dialogo-acuerdos-tercer-grado",
+   "title": "La asamblea: hablo, escucho y acordamos",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Diálogo y acuerdos en tercer grado: asamblea escolar",
+   "metaDescription": "Diálogo y acuerdos en tercer grado: {L} lecciones en {W} semanas para tomar turnos, dar razones, resumir lo que otros dicen y llegar a acuerdos en asamblea.",
+   "weeks": 2,
+   "books": "Nivel H: La escuela de ocho; Dos pueblos y un río.",
+   "points": [
+    {
+     "point": "3:group-discussion",
+     "types": [
+      "G3-005"
+     ],
+     "title": "Platicamos en grupo: pregunto, comento, sigo",
+     "line": "F4.LEN.3.G3.1 F4.LEN.3.G3.2"
+    },
+    {
+     "point": "3:opinion-and-reason-in-talk",
+     "types": [
+      "G3-773"
+     ],
+     "title": "Digo lo que pienso y por qué",
+     "line": "F4.LEN.3.G3.3 F4.LEN.3.G3.4"
+    },
+    {
+     "point": "3:ask-and-summarize",
+     "types": [
+      "G3-774"
+     ],
+     "title": "Escucho y digo con mis palabras",
+     "line": "F4.LEN.3.G3.2"
+    },
+    {
+     "point": "3:discussion-stay-on-topic",
+     "types": [
+      "G3-693"
+     ],
+     "title": "No me salgo del tema",
+     "line": "F4.LEN.3.G3.1"
+    },
+    {
+     "point": "3:class-council",
+     "types": [
+      "G3-691"
+     ],
+     "title": "La asamblea: propongo y acordamos",
+     "line": "F4.LEN.3.G3.4"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-narrar",
+   "slug": "narracion-estructura-tercer-grado",
+   "title": "Narrar: qué pasó, en qué orden y por qué",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "La narración en tercer grado: estructura y secuencia",
+   "metaDescription": "La narración en tercer grado: {L} lecciones en {W} semanas sobre inicio, nudo y desenlace, orden de los sucesos, causa y efecto, conectores y punto y seguido.",
+   "weeks": 2,
+   "books": "Nivel H: El mensaje secreto; Las hojas de don Chava; La masa despierta.",
+   "points": [
+    {
+     "point": "3:story-arc",
+     "types": [
+      "G3-697"
+     ],
+     "title": "La curva de la historia",
+     "line": "F4.LEN.1.G3.1"
+    },
+    {
+     "point": "3:tell-with-a-story-card",
+     "types": [
+      "G3-464"
+     ],
+     "title": "Narro con un mapa: lineal, circular o desde la mitad",
+     "line": "F4.LEN.1.G3.2"
+    },
+    {
+     "point": "3:characters-actions",
+     "types": [
+      "G3-507"
+     ],
+     "title": "Una cosa lleva a otra: causa y efecto",
+     "line": "F4.LEN.1.G3.3 F4.LEN.25.G3.2"
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "types": [
+      "G3-746"
+     ],
+     "title": "Palabras que hacen avanzar la historia",
+     "line": "F4.LEN.1.G3.2 F4.LEN.2.G3.3"
+    },
+    {
+     "point": "3:end-marks-own-texts",
+     "types": [
+      "G3-767"
+     ],
+     "title": "Punto y seguido: una idea, una oración",
+     "line": "F4.LEN.1.G3.4"
+    },
+    {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ],
+     "title": "Una palabra que no conozco: busco pistas",
+     "line": "F4.LEN.4.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-describir",
+   "slug": "describir-personas-lugares-tercer-grado",
+   "title": "Describir: personas, lugares, objetos y hechos",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "La descripción en tercer grado: personas y lugares",
+   "metaDescription": "La descripción en tercer grado: {L} lecciones en {W} semanas para retratar personas, lugares y objetos con adjetivos, adverbios, comas y mayúsculas.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:describe-the-setting",
+     "types": [
+      "G3-745"
+     ],
+     "title": "Describo un lugar con los cinco sentidos",
+     "line": "F4.LEN.2.G3.1 F4.LEN.2.G3.2"
+    },
+    {
+     "point": "3:words-for-real-people",
+     "types": [
+      "G3-824"
+     ],
+     "title": "Cómo es una persona, más allá de cómo se ve",
+     "line": "F4.LEN.2.G3.1"
+    },
+    {
+     "point": "3:describe-an-object",
+     "types": [
+      "G3-705"
+     ],
+     "title": "Se perdió un objeto: lo describo con precisión",
+     "line": "F4.LEN.2.G3.2"
+    },
+    {
+     "point": "3:commas-in-lists",
+     "types": [
+      "G3-662"
+     ],
+     "title": "La coma para enumerar",
+     "line": "F4.LEN.2.G3.4"
+    },
+    {
+     "point": "3:capital-or-small-letter",
+     "types": [
+      "G3-769"
+     ],
+     "title": "¿Mayúscula o minúscula?",
+     "line": "F4.LEN.2.G3.5 F4.LEN.6.G3.3"
+    },
+    {
+     "point": "3:adverbs",
+     "types": [
+      "G3-056"
+     ],
+     "title": "Cómo, cuándo y dónde: adverbios y frases",
+     "line": "F4.LEN.2.G3.2"
+    },
+    {
+     "point": "3:write-a-report",
+     "types": [
+      "G3-703"
+     ],
+     "title": "Describo un hecho en orden",
+     "line": "F4.LEN.2.G3.3 F4.LEN.12.G3.2"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-calaveritas",
+   "slug": "poemas-refranes-calaveritas-literarias-tercer-grado",
+   "title": "Poemas, refranes y calaveritas literarias",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Poemas, refranes y calaveritas en tercer grado",
+   "metaDescription": "Poemas, refranes y calaveritas literarias en tercer grado: {L} lecciones en {W} semanas para jugar con rimas, aliteraciones, canciones y sentidos.",
+   "weeks": 2,
+   "books": "Nivel F, para calentar: Una calaverita; Nivel I: La noche de los rábanos.",
+   "points": [
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "types": [
+      "G3-755"
+     ],
+     "title": "Rima e imágenes: dos poemas de mar",
+     "line": "F4.LEN.19.G3.1 F4.LEN.19.G3.2"
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ],
+     "title": "Refranes: ¿qué quieren decir?",
+     "line": "F4.LEN.19.G3.5 F4.LEN.22.G3.3"
+    },
+    {
+     "point": "3:wordplay",
+     "types": [
+      "G3-157"
+     ],
+     "title": "Trabalenguas, chistes y adivinanzas",
+     "line": "F4.LEN.19.G3.1 F4.LEN.19.G3.5"
+    },
+    {
+     "point": "3:song-lyrics",
+     "types": [
+      "G3-158"
+     ],
+     "title": "Cambio la letra de una canción",
+     "line": "F4.LEN.19.G3.3"
+    },
+    {
+     "point": "3:write-poems-with-craft",
+     "types": [
+      "G3-961"
+     ],
+     "title": "Escribo una calaverita literaria",
+     "line": "F4.LEN.19.G3.3 F4.LEN.19.G3.4"
+    },
+    {
+     "point": "3:write-a-poem",
+     "types": [
+      "G3-756"
+     ],
+     "title": "Mi poema de cinco versos",
+     "line": "F4.LEN.19.G3.3 F4.LEN.19.G3.4"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-acentos",
+   "slug": "acentos-agudas-graves-esdrujulas-tercer-grado",
+   "title": "La sílaba fuerte y la tilde",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Agudas, graves y esdrújulas en tercer grado",
+   "metaDescription": "Agudas, graves y esdrújulas en tercer grado: {L} lecciones en {W} semanas para hallar la sílaba tónica, poner la tilde y no confundir hay, ahí y ay.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:spell-common-words",
+     "needs": "es-literacy-10",
+     "title": "La sílaba fuerte: agudas, graves y esdrújulas",
+     "line": "F4.LEN.5.G3.3 F4.LEN.2.G3.5"
+    },
+    {
+     "point": "3:spell-common-words",
+     "id": "cuando-lleva-tilde-la-regla-en",
+     "types": [
+      "G3-770"
+     ],
+     "title": "Cuándo lleva tilde: la regla en tres pasos",
+     "line": "F4.LEN.5.G3.3"
+    },
+    {
+     "point": "3:homophones",
+     "types": [
+      "G3-062"
+     ],
+     "units": {
+      "G3-062": "hay-ahi-ay"
+     },
+     "title": "Hay, ahí, ¡ay!: suenan parecido",
+     "line": "F4.LEN.5.G3.3"
+    },
+    {
+     "point": "3:homophones",
+     "id": "a-ver-haber-va-a-haber",
+     "types": [
+      "G3-062"
+     ],
+     "units": {
+      "G3-062": "a-ver-haber"
+     },
+     "title": "A ver, haber, va a haber",
+     "line": "F4.LEN.5.G3.3"
+    },
+    {
+     "point": "3:dictation",
+     "types": [
+      "G3-055"
+     ],
+     "units": {
+      "G3-055": "acentos"
+     },
+     "title": "Dictado: escucho la sílaba fuerte",
+     "line": "F4.LEN.5.G3.3 F4.LEN.2.G3.5"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-buscar",
+   "slug": "buscar-informacion-diccionario-tercer-grado",
+   "title": "Pregunto, busco y encuentro",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Buscar información en tercer grado: fuentes",
+   "metaDescription": "Buscar información en tercer grado: {L} lecciones en {W} semanas para hacer preguntas, usar el orden alfabético, el diccionario, varias fuentes y esquemas.",
+   "weeks": 2,
+   "books": "Nivel I: El diccionario de Omar; ¿De qué color es el cielo?; ¿Cómo duermen?",
+   "points": [
+    {
+     "point": "3:abc-order-third-letter",
+     "types": [
+      "G3-972"
+     ],
+     "title": "Orden alfabético hasta la tercera letra",
+     "line": "F4.LEN.5.G3.3"
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-665"
+     ],
+     "title": "Uso el diccionario",
+     "line": "F4.LEN.5.G3.3 F4.LEN.4.G3.1"
+    },
+    {
+     "point": "3:look-up-base-form",
+     "types": [
+      "G3-666"
+     ],
+     "title": "¿Con qué forma la busco?",
+     "line": "F4.LEN.5.G3.3"
+    },
+    {
+     "point": "3:information-sources",
+     "types": [
+      "G3-674"
+     ],
+     "title": "¿Dónde encuentro la respuesta?",
+     "line": "F4.LEN.5.G3.2"
+    },
+    {
+     "point": "3:short-research-report",
+     "types": [
+      "G3-562"
+     ],
+     "title": "Una pregunta, dos fuentes",
+     "line": "F4.LEN.5.G3.1 F4.LEN.5.G3.2"
+    },
+    {
+     "point": "3:answer-with-evidence",
+     "types": [
+      "G3-760"
+     ],
+     "title": "Leo un texto informativo: ¿de qué trata?",
+     "line": "F4.LEN.5.G3.4"
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "types": [
+      "G3-765"
+     ],
+     "title": "Un esquema tiene partes y nombres",
+     "line": "F4.LEN.6.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-expositivo",
+   "slug": "texto-expositivo-comparar-causa-tercer-grado",
+   "title": "Textos que explican: comparar, causas, soluciones",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "El texto expositivo en tercer grado: secuencia",
+   "metaDescription": "El texto expositivo en tercer grado: {L} lecciones en {W} semanas sobre problema y solución, comparación, causa y efecto, enumeración y un texto propio.",
+   "weeks": 3,
+   "books": "Nivel H: Las hormigas agricultoras; El murciélago jardinero; Ballenas en la laguna; Nivel I: Antes del refrigerador.",
+   "points": [
+    {
+     "point": "3:text-structure-and-purpose",
+     "types": [
+      "G3-945"
+     ],
+     "title": "Un problema y su solución",
+     "line": "F4.LEN.4.G3.2"
+    },
+    {
+     "point": "3:how-sentences-connect",
+     "types": [
+      "G3-829"
+     ],
+     "title": "Semejanzas y diferencias: algunos, otros, en cambio",
+     "line": "F4.LEN.4.G3.3"
+    },
+    {
+     "point": "3:events-cause-effect",
+     "types": [
+      "G3-501"
+     ],
+     "title": "Por eso, porque: causa y consecuencia",
+     "line": "F4.LEN.4.G3.4"
+    },
+    {
+     "point": "3:introduce-and-group",
+     "types": [
+      "G3-558"
+     ],
+     "title": "Primero, segundo, por último: enumero",
+     "line": "F4.LEN.4.G3.5"
+    },
+    {
+     "point": "3:linking-words",
+     "types": [
+      "G3-550"
+     ],
+     "title": "Conectores para comparar y explicar",
+     "line": "F4.LEN.4.G3.6"
+    },
+    {
+     "point": "3:write-a-fact-text",
+     "types": [
+      "G3-766"
+     ],
+     "title": "Escribo mi texto expositivo",
+     "line": "F4.LEN.4.G3.6"
+    },
+    {
+     "point": "3:proofread-own-text",
+     "types": [
+      "G3-668"
+     ],
+     "title": "Reviso con lupa: ideas y ortografía",
+     "line": "F4.LEN.4.G3.6 F4.LEN.2.G3.5"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-verbos",
+   "slug": "tiempos-verbales-preterito-copreterito-tercer-grado",
+   "title": "Los tiempos del verbo: canté, cantaba, cantaré",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Pretérito, copretérito y futuro en tercer grado",
+   "metaDescription": "Pretérito, copretérito y futuro en tercer grado: {L} lecciones en {W} semanas para narrar lo que pasó, describir cómo era y anunciar lo que vendrá.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:past-tense-verbs",
+     "types": [
+      "G3-261"
+     ],
+     "title": "Ayer, hoy, mañana: ¿cuándo pasa?",
+     "line": "F4.LEN.2.G3.3"
+    },
+    {
+     "point": "3:third-group-verbs",
+     "types": [
+      "G3-054"
+     ],
+     "units": {
+      "G3-054": "preterito-irregular"
+     },
+     "title": "Hice, fui, tuve: pasados que cambian",
+     "line": "F4.LEN.2.G3.3"
+    },
+    {
+     "point": "2:verb-tenses",
+     "types": [
+      "G2-059"
+     ],
+     "units": {
+      "G2-059": "canto-cantaba"
+     },
+     "title": "Cantó o cantaba: pasó una vez o pasaba siempre",
+     "line": "F4.LEN.1.G3.1 F4.LEN.2.G3.3"
+    },
+    {
+     "point": "2:change-the-tense",
+     "types": [
+      "G2-060"
+     ],
+     "units": {
+      "G2-060": "pasado-futuro"
+     },
+     "title": "Cambio el tiempo de un relato",
+     "line": "F4.LEN.2.G3.3"
+    },
+    {
+     "point": "3:transform-a-text",
+     "types": [
+      "G3-060"
+     ],
+     "title": "De yo a nosotros: cambio quién habla",
+     "line": "F4.LEN.2.G3.3"
+    },
+    {
+     "point": "3:subject-verb-agreement",
+     "types": [
+      "G3-061"
+     ],
+     "units": {
+      "G3-061": "sujeto-verbo"
+     },
+     "title": "El verbo va con quien lo hace",
+     "line": "F4.LEN.2.G3.5"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-exponer",
+   "slug": "exposicion-oral-entrevista-tercer-grado",
+   "title": "Expongo un tema y entrevisto a alguien",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "La exposición oral y la entrevista en tercer grado",
+   "metaDescription": "La exposición oral y la entrevista en tercer grado: {L} lecciones en {W} semanas para planear, usar voz y gestos, ser buen público y preguntar bien.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-776"
+     ],
+     "title": "Planeo mi exposición: tema, apuntes, material",
+     "line": "F4.LEN.9.G3.2"
+    },
+    {
+     "point": "3:joining-words",
+     "types": [
+      "G3-971"
+     ],
+     "title": "Uno mis ideas: y, pero, porque, cuando",
+     "line": "F4.LEN.9.G3.2"
+    },
+    {
+     "point": "3:tone-and-body-language",
+     "types": [
+      "G3-778"
+     ],
+     "title": "Lo digo con la voz y con el cuerpo",
+     "line": "F4.LEN.9.G3.1"
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "types": [
+      "G3-777"
+     ],
+     "title": "Escucho una exposición y opino con respeto",
+     "line": "F4.LEN.9.G3.2"
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "types": [
+      "G3-737"
+     ],
+     "title": "Leo en voz alta para otros",
+     "line": "F4.LEN.9.G3.1"
+    },
+    {
+     "point": "3:interview",
+     "types": [
+      "G3-834"
+     ],
+     "title": "Leo una entrevista y vuelvo a preguntar",
+     "line": "F4.LEN.14.G3.1 F4.LEN.14.G3.2"
+    },
+    {
+     "point": "3:interview",
+     "id": "preparo-y-hago-mi-entrevista",
+     "types": [
+      "G3-683"
+     ],
+     "title": "Preparo y hago mi entrevista",
+     "line": "F4.LEN.14.G3.3 F4.LEN.14.G3.4 F4.LEN.14.G3.5"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-lenguas",
+   "slug": "lenguas-indigenas-variantes-espanol-tercer-grado",
+   "title": "Palabras con historia y muchos modos de decir",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Lenguas indígenas y español de México en tercer grado",
+   "metaDescription": "Lenguas indígenas y variantes del español en tercer grado: {L} lecciones en {W} semanas, cerca del 21 de febrero, sobre nombres, palabras y regiones.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:compare-languages",
+     "types": [
+      "G3-986"
+     ],
+     "title": "Palabras que vienen del náhuatl y nombres de lugares",
+     "line": "F4.LEN.15.G3.1 F4.LEN.15.G3.4"
+    },
+    {
+     "point": "3:dialect-colloquial-standard",
+     "types": [
+      "G3-262"
+     ],
+     "title": "Una cosa, muchos nombres",
+     "line": "F4.LEN.15.G3.2 F4.LEN.15.G3.3"
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "title": "Leyenda, fábula y cuento: ¿verdad o fantasía?",
+     "line": "F4.LEN.23.G3.1"
+    },
+    {
+     "point": "3:tales-from-around-the-world",
+     "types": [
+      "G3-752"
+     ],
+     "title": "Dos cuentos de lejos: iguales y diferentes",
+     "line": "F4.LEN.25.G3.1"
+    },
+    {
+     "point": "3:chapters-scenes-stanzas",
+     "types": [
+      "G3-684"
+     ],
+     "title": "¿Cuento, poema o teatro?",
+     "line": "F4.LEN.24.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-noticias",
+   "slug": "noticias-anuncios-etiquetas-tercer-grado",
+   "title": "Noticias, opiniones y anuncios",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "La noticia y la publicidad en tercer grado",
+   "metaDescription": "La noticia y la publicidad en tercer grado: {L} lecciones en {W} semanas para separar hecho y opinión, hacer el periódico mural y leer anuncios y etiquetas.",
+   "weeks": 3,
+   "books": "Nivel I: El salón vota; La pared que habla.",
+   "points": [
+    {
+     "point": "3:media-functions",
+     "types": [
+      "G3-889"
+     ],
+     "title": "Los medios: ¿para qué los uso?",
+     "line": "F4.LEN.12.G3.1"
+    },
+    {
+     "point": "3:check-sources",
+     "types": [
+      "G3-468"
+     ],
+     "title": "¿Noticia, anuncio o rumor?",
+     "line": "F4.LEN.12.G3.1 F4.LEN.12.G3.3"
+    },
+    {
+     "point": "3:story-report-opinion",
+     "types": [
+      "G3-456"
+     ],
+     "title": "Hecho u opinión: dos textos sobre lo mismo",
+     "line": "F4.LEN.12.G3.2 F4.LEN.12.G3.3"
+    },
+    {
+     "point": "3:author-view-and-my-view",
+     "types": [
+      "G3-828"
+     ],
+     "title": "Lo que piensa quien escribe y lo que pienso yo",
+     "line": "F4.LEN.12.G3.3"
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "types": [
+      "G3-548"
+     ],
+     "title": "Noticia y opinión en nuestro periódico mural",
+     "line": "F4.LEN.12.G3.4"
+    },
+    {
+     "point": "3:read-the-label",
+     "types": [
+      "G3-419"
+     ],
+     "title": "Leo el empaque: sellos, ingredientes, fecha",
+     "line": "F4.LEN.11.G3.1 F4.LEN.11.G3.2"
+    },
+    {
+     "point": "3:audience-purpose-message",
+     "types": [
+      "G3-946"
+     ],
+     "title": "¿Qué me quiere decir este anuncio?",
+     "line": "F4.LEN.11.G3.3"
+    },
+    {
+     "point": "2:ad-detective",
+     "id": "lo-necesito-el-anuncio-y-la",
+     "types": [
+      "G2-607"
+     ],
+     "title": "¿Lo necesito? El anuncio y la etiqueta",
+     "line": "F4.LEN.11.G3.4 F4.LEN.11.G3.5"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-resumen",
+   "slug": "el-resumen-ideas-principales-tercer-grado",
+   "title": "El resumen: lo importante con mis palabras",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "El resumen en tercer grado: ideas principales",
+   "metaDescription": "El resumen en tercer grado: {L} lecciones en {W} semanas para marcar palabras clave, titular párrafos, hacer un mapa, decirlo con otras palabras y resumir.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:mark-key-words",
+     "types": [
+      "G3-671"
+     ],
+     "title": "Subrayo solo lo importante",
+     "line": "F4.LEN.7.G3.2"
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "title": "Un título para cada párrafo",
+     "line": "F4.LEN.7.G3.2"
+    },
+    {
+     "point": "3:mind-map",
+     "types": [
+      "G3-003"
+     ],
+     "title": "Mapa de ideas",
+     "line": "F4.LEN.7.G3.2"
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "types": [
+      "G3-974"
+     ],
+     "title": "Apuntes cortos y ordenados",
+     "line": "F4.LEN.7.G3.2"
+    },
+    {
+     "point": "3:paraphrase-and-works-cited",
+     "types": [
+      "G3-948"
+     ],
+     "title": "Con otras palabras: paráfrasis y síntesis",
+     "line": "F4.LEN.7.G3.3"
+    },
+    {
+     "point": "3:paragraphs",
+     "types": [
+      "G3-004"
+     ],
+     "title": "Punto y aparte: cada idea en su párrafo",
+     "line": "F4.LEN.7.G3.4"
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "id": "escribo-un-resumen",
+     "needs": "es-literacy-11",
+     "title": "Escribo un resumen",
+     "line": "F4.LEN.7.G3.1 F4.LEN.7.G3.2"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-caminos",
+   "slug": "instructivos-croquis-trayectos-tercer-grado",
+   "title": "Instructivos, croquis y horarios",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Instructivos y croquis en tercer grado: secuencia",
+   "metaDescription": "Instructivos y croquis en tercer grado: {L} lecciones en {W} semanas para escribir pasos, leer diagramas, dar indicaciones y trazar el camino a la escuela.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:text-purposes",
+     "types": [
+      "G3-673"
+     ],
+     "title": "Informar, dar instrucciones o poner reglas",
+     "line": "F4.LEN.8.G3.1"
+    },
+    {
+     "point": "3:write-instructions",
+     "types": [
+      "G3-706"
+     ],
+     "title": "Escribo un instructivo: una maceta de botella",
+     "line": "F4.LEN.8.G3.1 F4.LEN.8.G3.3"
+    },
+    {
+     "point": "3:write-building-instructions",
+     "types": [
+      "G3-204"
+     ],
+     "title": "Los dibujos también dan instrucciones",
+     "line": "F4.LEN.8.G3.2"
+    },
+    {
+     "point": "3:commas-in-lists",
+     "id": "coma-punto-dos-puntos-en-un",
+     "types": [
+      "G3-768"
+     ],
+     "title": "Coma, punto, dos puntos en un instructivo",
+     "line": "F4.LEN.8.G3.4"
+    },
+    {
+     "point": "3:map-types",
+     "types": [
+      "G3-888"
+     ],
+     "title": "Qué es un croquis y qué dibuja",
+     "line": "F4.LEN.16.G3.1 F4.LEN.16.G3.2"
+    },
+    {
+     "point": "3:give-and-follow-directions",
+     "types": [
+      "G3-775"
+     ],
+     "title": "Doy y sigo indicaciones",
+     "line": "F4.LEN.16.G3.3 F4.LEN.16.G3.5"
+    },
+    {
+     "point": "3:grid-map",
+     "types": [
+      "G3-616"
+     ],
+     "title": "Hago el croquis de un camino",
+     "line": "F4.LEN.16.G3.4 F4.LEN.16.G3.5"
+    },
+    {
+     "point": "3:timetables",
+     "types": [
+      "G3-850"
+     ],
+     "title": "Agenda, tabla o cartel: ¿qué formato sirve?",
+     "line": "F4.LEN.6.G3.1 F4.LEN.6.G3.2"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-cartas",
+   "slug": "cartas-documentos-personales-tercer-grado",
+   "title": "Cartas, mensajes y documentos",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Cartas y documentos en tercer grado: actividades",
+   "metaDescription": "Cartas y documentos personales en tercer grado: {L} lecciones en {W} semanas para leer y contestar cartas, cuidar tus datos y saber para qué sirve un acta.",
+   "weeks": 2,
+   "books": "Nivel G, para releer: Carta a la Luna; Nivel I: Una llamada importante.",
+   "points": [
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "id": "leo-y-contesto-una-carta",
+     "types": [
+      "G3-779"
+     ],
+     "title": "Leo y contesto una carta",
+     "line": "F4.LEN.10.G3.1 F4.LEN.10.G3.3"
+    },
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "id": "carta-correo-o-recado-partes-y",
+     "types": [
+      "G3-265"
+     ],
+     "title": "Carta, correo o recado: partes y propósito",
+     "line": "F4.LEN.10.G3.2 F4.LEN.10.G3.3"
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-882"
+     ],
+     "title": "Mis datos son míos: me cuido al escribir",
+     "line": "F4.LEN.10.G3.4"
+    },
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "id": "mis-documentos-y-para-que-sirven",
+     "needs": "es-literacy-12",
+     "title": "Mis documentos y para qué sirven",
+     "line": "F4.LEN.13.G3.1 F4.LEN.13.G3.2 F4.LEN.13.G3.3 F4.LEN.13.G3.4"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-leercuentos",
+   "slug": "comprension-lectora-cuentos-tercer-grado",
+   "title": "Leo cuentos: lo que dice y lo que calla",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Comprensión lectora en tercer grado: cuentos",
+   "metaDescription": "Comprensión lectora en tercer grado: {L} lecciones en {W} semanas para buscar evidencias, seguir a los personajes, hallar el mensaje y recomendar un libro.",
+   "weeks": 2,
+   "books": "Nivel I: Domingo con papá; El último en llegar; La mancha en la receta; El dragón lector; La máquina de calcetines.",
+   "points": [
+    {
+     "point": "3:choose-a-book",
+     "types": [
+      "G3-676"
+     ],
+     "title": "Escojo un libro que va conmigo",
+     "line": "F4.LEN.25.G3.1"
+    },
+    {
+     "point": "3:story-evidence",
+     "types": [
+      "G3-738"
+     ],
+     "title": "Está escrito o lo deduzco",
+     "line": "F4.LEN.25.G3.2 F4.LEN.25.G3.5"
+    },
+    {
+     "point": "3:characters-actions",
+     "id": "que-siente-el-personaje-y-c",
+     "types": [
+      "G3-739"
+     ],
+     "title": "Qué siente el personaje y cómo cambia",
+     "line": "F4.LEN.25.G3.2 F4.LEN.25.G3.5"
+    },
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-978"
+     ],
+     "title": "Fábula: el ratoncillo ignorante",
+     "line": "F4.LEN.25.G3.1 F4.LEN.25.G3.5"
+    },
+    {
+     "point": "3:connections-self-text-world",
+     "types": [
+      "G3-940"
+     ],
+     "title": "Este cuento se parece a…",
+     "line": "F4.LEN.25.G3.5"
+    },
+    {
+     "point": "3:book-review",
+     "types": [
+      "G3-780"
+     ],
+     "title": "Recomiendo un libro: mi reseña",
+     "line": "F4.LEN.25.G3.1 F4.LEN.9.G3.2"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-escribircuentos",
+   "slug": "escribir-cuentos-dialogos-tercer-grado",
+   "title": "Escribo un cuento con conflicto y diálogo",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Escribir cuentos en tercer grado: planeación",
+   "metaDescription": "Escribir cuentos en tercer grado: {L} lecciones en {W} semanas para planear un conflicto, abrir con fuerza, usar diálogos con raya, cerrar, revisar y publicar.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:plan-a-story",
+     "types": [
+      "G3-698"
+     ],
+     "title": "Planeamos juntos: un conflicto y su solución",
+     "line": "F4.LEN.25.G3.3 F4.LEN.25.G3.4"
+    },
+    {
+     "point": "3:story-opening",
+     "types": [
+      "G3-744"
+     ],
+     "title": "Un inicio que atrapa",
+     "line": "F4.LEN.25.G3.4"
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-747"
+     ],
+     "title": "Los diálogos llevan raya",
+     "line": "F4.LEN.25.G3.4"
+    },
+    {
+     "point": "3:write-story-from-plan",
+     "types": [
+      "G3-748"
+     ],
+     "title": "Del plan al cuento",
+     "line": "F4.LEN.25.G3.3 F4.LEN.25.G3.4"
+    },
+    {
+     "point": "3:story-endings",
+     "types": [
+      "G3-837"
+     ],
+     "title": "Un final que cierra la historia",
+     "line": "F4.LEN.25.G3.3"
+    },
+    {
+     "point": "3:revise-a-story",
+     "types": [
+      "G3-749"
+     ],
+     "title": "Agrego, quito y cambio",
+     "line": "F4.LEN.25.G3.4"
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "dos-aciertos-y-una-sugerencia",
+     "types": [
+      "G3-750"
+     ],
+     "title": "Dos aciertos y una sugerencia",
+     "line": "F4.LEN.25.G3.4"
+    },
+    {
+     "point": "3:final-copy",
+     "types": [
+      "G3-702"
+     ],
+     "title": "Paso en limpio: título, sangría y párrafos",
+     "line": "F4.LEN.7.G3.4 F4.LEN.25.G3.4"
+    }
+   ]
+  },
+  {
+   "id": "es3-len-teatro",
+   "slug": "teatro-historieta-figurado-tercer-grado",
+   "title": "Teatro, historieta y lenguaje figurado",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Obra de teatro e historieta en tercer grado",
+   "metaDescription": "Obra de teatro e historieta en tercer grado: {L} lecciones en {W} semanas para leer un guion, darle voz, dibujar viñetas, usar metáforas y cerrar el año.",
+   "weeks": 2,
+   "books": "Nivel H: El rey del disfraz.",
+   "points": [
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "title": "Una obra breve: el león y el ratón",
+     "line": "F4.LEN.24.G3.1 F4.LEN.24.G3.4"
+    },
+    {
+     "point": "3:perform-a-play",
+     "id": "la-voz-y-el-sonido-de",
+     "types": [
+      "G3-462"
+     ],
+     "title": "La voz y el sonido de mi personaje",
+     "line": "F4.LEN.24.G3.4"
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "id": "de-la-vida-del-barrio-a",
+     "types": [
+      "G3-758"
+     ],
+     "title": "De la vida del barrio a una historieta",
+     "line": "F4.LEN.17.G3.1"
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "id": "es-de-verdad-o-es-un",
+     "types": [
+      "G3-576"
+     ],
+     "title": "¿Es de verdad o es un decir? Metáforas",
+     "line": "F4.LEN.22.G3.3"
+    },
+    {
+     "point": "3:reflect-on-learning",
+     "types": [
+      "G3-690"
+     ],
+     "title": "Lo que aprendí en Lenguajes este año",
+     "line": "F4.LEN.9.G3.2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "es3-len-asamblea",
+   "es3-len-narrar",
+   "es3-len-describir",
+   "es3-len-calaveritas",
+   "es3-len-acentos",
+   "es3-len-buscar",
+   "es3-len-expositivo",
+   "es3-len-verbos",
+   "es3-len-exponer",
+   "es3-len-lenguas",
+   "es3-len-noticias",
+   "es3-len-resumen",
+   "es3-len-caminos",
+   "es3-len-cartas",
+   "es3-len-leercuentos",
+   "es3-len-escribircuentos",
+   "es3-len-teatro"
+  ]
+ }
+}

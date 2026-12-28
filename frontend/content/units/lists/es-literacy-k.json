@@ -1,0 +1,716 @@
+{
+ "$comment": "Tercero de preescolar, Lenguajes: the Mexican year authored 2026-12-28 on Plan de Estudio 2022, Programa Sintético de la Fase 2. See docs/daily-teaching-system/year/YEAR-ADAPT.es.literacy.md. \"units\" names the unit of a type that has one page set per unit (type G1-051, unit \"g-j\"): the builder turns it into \"prefer\" slugs. \"books\" names the minilibros of the unit. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "esk-len-bienvenida",
+   "slug": "bienvenida-lenguaje-tercero-preescolar",
+   "title": "Bienvenidos: nos saludamos y platicamos",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Lenguaje en preescolar 3: actividades de inicio de curso",
+   "metaDescription": "Primeras semanas de tercero de preescolar: {L} actividades en {W} semanas para saludar, presentarse, tomar turnos, usar la voz y contar lo que pasó.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:greet-ask-and-tell",
+     "types": [
+      "K-922"
+     ],
+     "title": "Hola, me llamo…: saludo, pregunto, contesto",
+     "line": "F2.LEN.1.GP3.1 F2.LEN.1.GP2.1"
+    },
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-923"
+     ],
+     "title": "Pido la palabra y escucho a los demás",
+     "line": "F2.LEN.1.GP3.3"
+    },
+    {
+     "point": "K:voice-that-fits",
+     "types": [
+      "K-930"
+     ],
+     "title": "Voz bajita, voz normal, voz fuerte",
+     "line": "F2.LEN.1.GP3.2"
+    },
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-927"
+     ],
+     "title": "La mano que cuenta: quién, dónde, qué pasó",
+     "line": "F2.LEN.1.GP3.1 F2.LEN.6.GP1.3"
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "title": "Me presento: mis cosas favoritas",
+     "line": "F2.LEN.6.GP3.1"
+    }
+   ]
+  },
+  {
+   "id": "esk-len-mi-nombre",
+   "slug": "mi-nombre-propio-tercero-preescolar",
+   "title": "Mi nombre y los nombres de mis amigos",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "El nombre propio en preescolar 3: actividades",
+   "metaDescription": "El nombre propio en tercero de preescolar: {L} actividades en {W} semanas para reconocerlo, encontrar sus letras, escribirlo y compararlo con los de otros.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:write-my-name",
+     "id": "las-letras-de-mi-nombre",
+     "types": [
+      "K-921"
+     ],
+     "title": "Las letras de mi nombre",
+     "line": "F2.LEN.7.GP3.3 F2.LEN.7.GP2.3 F2.LEN.7.GP2.4 F2.LEN.7.GP3.4"
+    },
+    {
+     "point": "K:write-my-name",
+     "id": "mi-nombre-letras-y-palmadas",
+     "types": [
+      "K-736"
+     ],
+     "title": "Mi nombre: letras y palmadas",
+     "line": "F2.LEN.7.GP3.3"
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "escribo-mi-nombre",
+     "types": [
+      "K-523"
+     ],
+     "title": "Escribo mi nombre",
+     "line": "F2.LEN.7.GP3.3"
+    },
+    {
+     "point": "K:type-my-name",
+     "types": [
+      "K-169"
+     ],
+     "title": "Mi nombre en el teclado",
+     "line": "F2.LEN.7.GP3.4"
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "id": "mi-cartel-con-mi-nombre",
+     "types": [
+      "K-625"
+     ],
+     "title": "Mi cartel con mi nombre",
+     "line": "F2.LEN.6.GP3.1"
+    },
+    {
+     "point": "K:write-my-name",
+     "id": "nombres-con-historia",
+     "needs": "es-literacy-1",
+     "title": "Nombres con historia",
+     "line": "F2.LEN.4.GP3.3"
+    }
+   ]
+  },
+  {
+   "id": "esk-len-rimas",
+   "slug": "rimas-rondas-adivinanzas-preescolar",
+   "title": "Rimas, rondas y adivinanzas",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Rimas y adivinanzas para preescolar 3: actividades",
+   "metaDescription": "Rimas, rondas y adivinanzas para tercero de preescolar: {L} actividades en {W} semanas para jugar con los sonidos y proponer un juego al grupo.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "title": "Palmadas y rimas: Doña Blanca",
+     "line": "F2.LEN.3.GP3.2 F2.LEN.3.GP1.2 F2.LEN.3.GP2.1"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352",
+      "K-232"
+     ],
+     "title": "¿Riman o no riman?",
+     "line": "F2.LEN.3.GP3.2"
+    },
+    {
+     "point": "K:finish-the-rhyme",
+     "types": [
+      "K-187"
+     ],
+     "title": "Completa la rima: ¿qué palabra falta?",
+     "line": "F2.LEN.3.GP3.2"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "memorama-de-rimas",
+     "types": [
+      "K-537"
+     ],
+     "title": "Memorama de rimas",
+     "line": "F2.LEN.3.GP3.2"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "cual-no-rima-encierra-la-palabra",
+     "types": [
+      "K-538"
+     ],
+     "title": "¿Cuál no rima? Encierra la palabra intrusa",
+     "line": "F2.LEN.3.GP3.2"
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "title": "Adivina qué es: describo con pistas",
+     "line": "F2.LEN.3.GP3.2 F2.LEN.2.GP3.2"
+    },
+    {
+     "point": "K:teach-a-game",
+     "types": [
+      "K-086"
+     ],
+     "title": "Yo invito a jugar: ¡a la rueda de San Miguel!",
+     "line": "F2.LEN.3.GP3.1"
+    }
+   ]
+  },
+  {
+   "id": "esk-len-cuentos",
+   "slug": "cuentos-escuchar-narrar-preescolar",
+   "title": "Escucho, imagino y cuento cuentos",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Cuentos en preescolar 3: escuchar y narrar",
+   "metaDescription": "Cuentos para tercero de preescolar: {L} actividades en {W} semanas para reconocer personajes y lugares, ordenar inicio, desarrollo y final e inventar.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "K-742"
+     ],
+     "title": "¿Quién? ¿Dónde? ¿Qué pasó?",
+     "line": "F2.LEN.2.GP3.2"
+    },
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-379",
+      "K-381"
+     ],
+     "title": "Primero, después, al final",
+     "line": "F2.LEN.2.GP3.1"
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ],
+     "title": "Cuento con dibujos: Los tres cochinitos",
+     "line": "F2.LEN.2.GP3.1"
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ],
+     "title": "¿Qué va a pasar? Busco pistas",
+     "line": "F2.LEN.2.GP3.1"
+    },
+    {
+     "point": "K:feel-with-a-character",
+     "types": [
+      "K-193"
+     ],
+     "title": "¿Cómo se siente? ¿Por qué?",
+     "line": "F2.LEN.2.GP3.2"
+    },
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "title": "Yo te dicto, tú escribes: mi cuento",
+     "line": "F2.LEN.2.GP3.1 F2.LEN.7.GP3.2 F2.LEN.7.GP1.2"
+    }
+   ]
+  },
+  {
+   "id": "esk-len-silabas",
+   "slug": "silabas-palmadas-tercero-preescolar",
+   "title": "Palabras largas y cortas: las sílabas",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Sílabas en preescolar 3: contar y jugar con palmadas",
+   "metaDescription": "Conciencia silábica en tercero de preescolar: {L} actividades en {W} semanas para dar palmadas, contar palabras, unir, quitar y cambiar sílabas.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ],
+     "title": "Palabras largas y palabras cortas",
+     "line": "F2.LEN.3.GP3.3"
+    },
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-233",
+      "K-234"
+     ],
+     "title": "Cuento las sílabas con palmadas",
+     "line": "F2.LEN.3.GP3.3"
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "cuantas-palmadas",
+     "types": [
+      "K-541"
+     ],
+     "title": "¿Cuántas palmadas?",
+     "line": "F2.LEN.3.GP3.3"
+    },
+    {
+     "point": "K:how-many-words",
+     "types": [
+      "K-911"
+     ],
+     "title": "¿Cuántas palabras digo?",
+     "line": "F2.LEN.3.GP3.3"
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ],
+     "title": "Uno, quito y cambio sílabas",
+     "line": "F2.LEN.3.GP3.3"
+    },
+    {
+     "point": "K:same-syllable",
+     "types": [
+      "K-111"
+     ],
+     "title": "La misma sílaba: MA de mano, MA de mapa",
+     "line": "F2.LEN.3.GP3.3"
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ],
+     "title": "Dos palabras hacen una: sacapuntas",
+     "line": "F2.LEN.3.GP3.3"
+    }
+   ]
+  },
+  {
+   "id": "esk-len-trazos",
+   "slug": "trazos-lineas-tercero-preescolar",
+   "title": "Trazos: mi mano dibuja caminos",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Trazos para preescolar 3: líneas, ondas y espirales",
+   "metaDescription": "Trazos para tercero de preescolar: {L} actividades en {W} semanas con caminos, líneas, ondas y dibujos para completar, para dibujar con mano segura.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:left-to-right",
+     "id": "de-izquierda-a-derecha-as-va",
+     "types": [
+      "K-917"
+     ],
+     "title": "De izquierda a derecha: así va la lectura",
+     "line": "F2.LEN.7.GP3.2"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-236",
+      "K-244"
+     ],
+     "title": "Caminos y líneas derechas",
+     "line": "F2.LEN.9.GP3.1"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "ondas-bucles-y-espirales",
+     "types": [
+      "K-245",
+      "K-246"
+     ],
+     "title": "Ondas, bucles y espirales",
+     "line": "F2.LEN.9.GP3.1"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "c-rculos-cruces-y-cuadrados",
+     "types": [
+      "K-385",
+      "K-386"
+     ],
+     "title": "Círculos, cruces y cuadrados",
+     "line": "F2.LEN.9.GP3.1"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "completo-y-uno-los-dibujos",
+     "types": [
+      "K-387",
+      "K-428"
+     ],
+     "title": "Completo y uno los dibujos",
+     "line": "F2.LEN.9.GP3.1"
+    }
+   ]
+  },
+  {
+   "id": "esk-len-letreros",
+   "slug": "letreros-carteles-libros-preescolar",
+   "title": "Letreros, carteles y libros a mi alrededor",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Letreros y carteles en preescolar 3: actividades",
+   "metaDescription": "Letreros, señales, carteles y libros para tercero de preescolar: {L} actividades en {W} semanas para descubrir qué dicen, para qué sirven y hacer uno.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "title": "¿Qué dice aquí? Letreros de mi calle",
+     "line": "F2.LEN.5.GP3.3 F2.LEN.5.GP1.1 F2.LEN.5.GP2.1"
+    },
+    {
+     "point": "K:picture-signs-for-order",
+     "types": [
+      "K-782"
+     ],
+     "title": "Cada cosa en su lugar: letreros con dibujo",
+     "line": "F2.LEN.5.GP3.3"
+    },
+    {
+     "point": "K:posters-persuade",
+     "types": [
+      "K-949"
+     ],
+     "title": "¿Qué quiere el cartel? Miro y contesto",
+     "line": "F2.LEN.5.GP3.1"
+    },
+    {
+     "point": "K:why-read-why-write",
+     "types": [
+      "K-831"
+     ],
+     "title": "¿Para qué leo? ¿Para qué escribo?",
+     "line": "F2.LEN.5.GP3.2 F2.LEN.5.GP2.1"
+    },
+    {
+     "point": "K:my-favourite-media",
+     "types": [
+      "K-789"
+     ],
+     "title": "Lo que me gusta leer, ver y oír",
+     "line": "F2.LEN.5.GP3.2 F2.LEN.5.GP2.4"
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ],
+     "title": "Escojo un libro: ¿cuál te gustaría?",
+     "line": "F2.LEN.5.GP3.2"
+    },
+    {
+     "point": "K:make-a-list",
+     "types": [
+      "K-189"
+     ],
+     "title": "Hago una lista para no olvidar",
+     "line": "F2.LEN.7.GP3.1 F2.LEN.7.GP3.3"
+    }
+   ]
+  },
+  {
+   "id": "esk-len-lenguas",
+   "slug": "palabras-lenguas-nombres-preescolar",
+   "title": "Muchas lenguas, muchas palabras",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Diversidad lingüística en preescolar 3: actividades",
+   "metaDescription": "Lenguas y palabras de México para tercero de preescolar: {L} actividades en {W} semanas, cerca del 21 de febrero, para escuchar, comparar y valorar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-350"
+     ],
+     "title": "Tarjetas en español y en otra lengua",
+     "line": "F2.LEN.4.GP3.1"
+    },
+    {
+     "point": "K:bilingual-cards",
+     "id": "una-cosa-muchas-lenguas",
+     "types": [
+      "K-906"
+     ],
+     "title": "Una cosa, muchas lenguas",
+     "line": "F2.LEN.4.GP3.1 F2.LEN.4.GP3.4"
+    },
+    {
+     "point": "K:ways-of-speaking",
+     "types": [
+      "K-856"
+     ],
+     "title": "¿Cómo se dice en tu tierra?",
+     "line": "F2.LEN.4.GP3.2 F2.LEN.4.GP3.4"
+    },
+    {
+     "point": "K:one-rhyme-two-ways",
+     "types": [
+      "K-855"
+     ],
+     "title": "La misma rima de dos maneras",
+     "line": "F2.LEN.4.GP3.1"
+    }
+   ]
+  },
+  {
+   "id": "esk-len-miro-opino",
+   "slug": "miro-escucho-opino-preescolar",
+   "title": "Miro, escucho y digo lo que pienso",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Opinar en preescolar 3: mirar, escuchar y platicar",
+   "metaDescription": "Mirar, escuchar y opinar en tercero de preescolar: {L} actividades en {W} semanas con imágenes, canciones y dibujos; cada quien dice lo que piensa y por qué.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:picture-talk",
+     "types": [
+      "K-083"
+     ],
+     "title": "Miro, digo, escucho: una imagen despacio",
+     "line": "F2.LEN.8.GP3.1 F2.LEN.8.GP3.2"
+    },
+    {
+     "point": "K:story-reminds-me-of",
+     "types": [
+      "K-832"
+     ],
+     "title": "Esto me recuerda a…",
+     "line": "F2.LEN.8.GP3.3"
+    },
+    {
+     "point": "K:opinions-i-hear",
+     "types": [
+      "K-197"
+     ],
+     "title": "Yo opino, tú opinas: ¿es igual?",
+     "line": "F2.LEN.8.GP3.4 F2.LEN.1.GP3.3"
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ],
+     "title": "Pregunto y sigo la plática",
+     "line": "F2.LEN.1.GP3.3 F2.LEN.1.GP2.3"
+    },
+    {
+     "point": "K:near-and-far-in-a-picture",
+     "types": [
+      "K-293"
+     ],
+     "title": "Cerca y lejos en mi dibujo",
+     "line": "F2.LEN.9.GP3.1"
+    }
+   ]
+  },
+  {
+   "id": "esk-len-sonidos",
+   "slug": "vocales-primeros-sonidos-preescolar",
+   "title": "Con qué empieza: vocales y primeros sonidos",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vocales en preescolar 3: actividades con dibujos",
+   "metaDescription": "Juegos con los primeros sonidos y las vocales para tercero de preescolar: {L} actividades en {W} semanas, sin prisa por leer, con dibujos y nombres propios.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-221",
+      "K-228"
+     ],
+     "title": "¿Con qué sonido empieza?",
+     "line": "F2.LEN.7.GP3.4"
+    },
+    {
+     "point": "K:vowels-consonants",
+     "id": "las-vocales-y-las-consonantes",
+     "types": [
+      "K-230"
+     ],
+     "title": "Las vocales y las consonantes",
+     "line": "F2.LEN.7.GP3.4"
+    },
+    {
+     "point": "K:letter-identification",
+     "types": [
+      "K-229"
+     ],
+     "title": "Busco letras entre muchas",
+     "line": "F2.LEN.7.GP3.4"
+    },
+    {
+     "point": "K:letter-case",
+     "types": [
+      "K-222"
+     ],
+     "title": "Mayúsculas y minúsculas: parejas",
+     "line": "F2.LEN.7.GP3.4"
+    },
+    {
+     "point": "K:alphabet-order",
+     "types": [
+      "K-223"
+     ],
+     "title": "El abecedario en orden",
+     "line": "F2.LEN.7.GP3.4"
+    }
+   ]
+  },
+  {
+   "id": "esk-len-escribo-dicto",
+   "slug": "escribir-dictar-recados-preescolar",
+   "title": "Dibujo, dicto y escribo a mi manera",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Escritura en preescolar 3: recados, avisos y dictado",
+   "metaDescription": "Escritura espontánea y dictado en tercero de preescolar: {L} actividades en {W} semanas con recados, tarjetas, avisos y un dato para el periódico mural.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:small-moment-draw-write",
+     "types": [
+      "K-920"
+     ],
+     "title": "Dibujo lo que me pasó",
+     "line": "F2.LEN.6.GP1.3 F2.LEN.6.GP3.1"
+    },
+    {
+     "point": "K:write-for-a-reason",
+     "types": [
+      "K-879"
+     ],
+     "title": "Escribo a mi manera: lista y recado",
+     "line": "F2.LEN.7.GP3.1 F2.LEN.7.GP2.2 F2.LEN.7.GP1.2"
+    },
+    {
+     "point": "K:class-thank-you-note",
+     "types": [
+      "K-880"
+     ],
+     "title": "Una tarjeta para dar las gracias",
+     "line": "F2.LEN.7.GP3.1 F2.LEN.7.GP3.2"
+    },
+    {
+     "point": "K:fact-draw-label-write",
+     "types": [
+      "K-675"
+     ],
+     "title": "Dibujo un dato y le pongo nombres",
+     "line": "F2.LEN.5.GP3.1"
+    },
+    {
+     "point": "K:fact-draw-label-write",
+     "id": "te-ense-o-un-dato-peri",
+     "types": [
+      "K-676"
+     ],
+     "title": "Te enseño un dato: periódico mural",
+     "line": "F2.LEN.5.GP3.1"
+    }
+   ]
+  },
+  {
+   "id": "esk-len-exposicion",
+   "slug": "exposicion-fin-de-curso-preescolar",
+   "title": "Nuestra exposición: mostramos lo que hicimos",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Exposición de fin de curso en preescolar 3",
+   "metaDescription": "Fin de curso en tercero de preescolar: {L} actividades en {W} semanas para escoger un trabajo, contarlo, escuchar a los demás y comparar con respeto.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:authors-chair-add-detail",
+     "types": [
+      "K-679"
+     ],
+     "title": "Mi amigo pregunta y yo agrego algo",
+     "line": "F2.LEN.6.GP3.2"
+    },
+    {
+     "point": "K:authors-chair-add-detail",
+     "id": "todas-las-voces-cuentan",
+     "types": [
+      "K-680"
+     ],
+     "title": "Todas las voces cuentan",
+     "line": "F2.LEN.6.GP3.5"
+    },
+    {
+     "point": "K:share-and-celebrate",
+     "types": [
+      "K-881"
+     ],
+     "title": "Nuestra exposición: miro, comparo y opino",
+     "line": "F2.LEN.6.GP3.2 F2.LEN.6.GP3.3 F2.LEN.6.GP2.2 F2.LEN.6.GP3.4 F2.LEN.9.GP3.2"
+    },
+    {
+     "point": "K:news-of-the-week",
+     "types": [
+      "K-174"
+     ],
+     "title": "Las noticias de la semana",
+     "line": "F2.LEN.1.GP3.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "esk-len-bienvenida",
+   "esk-len-mi-nombre",
+   "esk-len-rimas",
+   "esk-len-cuentos",
+   "esk-len-silabas",
+   "esk-len-trazos",
+   "esk-len-letreros",
+   "esk-len-lenguas",
+   "esk-len-miro-opino",
+   "esk-len-sonidos",
+   "esk-len-escribo-dicto",
+   "esk-len-exposicion"
+  ]
+ }
+}

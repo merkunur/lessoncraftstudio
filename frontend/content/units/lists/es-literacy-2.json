@@ -1,0 +1,1090 @@
+{
+ "$comment": "Segundo grado, Lenguajes: the Mexican year authored 2026-12-28 on Plan de Estudio 2022, Programa Sintético de la Fase 3. See docs/daily-teaching-system/year/YEAR-ADAPT.es.literacy.md. \"units\" names the unit of a type that has one page set per unit (type G1-051, unit \"g-j\"): the builder turns it into \"prefer\" slugs. \"books\" names the minilibros of the unit. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "es2-len-inicio",
+   "slug": "regreso-a-clases-hablar-escuchar-segundo-grado",
+   "title": "Nos volvemos a ver: hablamos y escuchamos",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Lenguajes en segundo grado: planeación de inicio",
+   "metaDescription": "Inicio de segundo grado: {L} lecciones en {W} semanas para contar lo que pasó en orden, pedir con cortesía, aclarar dudas y escribir los dos apellidos.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:capitals-special-names",
+     "types": [
+      "G2-726"
+     ],
+     "title": "Nombre y apellidos, siempre con mayúscula",
+     "line": "F3.LEN.1.G2.1 F3.LEN.6.G2.4"
+    },
+    {
+     "point": "2:tell-an-event-orally",
+     "types": [
+      "G2-728"
+     ],
+     "title": "Cuento algo que nos pasó en la escuela",
+     "line": "F3.LEN.3.G2.1 F3.LEN.3.G2.3"
+    },
+    {
+     "point": "2:ask-to-clarify",
+     "types": [
+      "G2-655"
+     ],
+     "title": "No entendí: pregunto otra vez",
+     "line": "F3.LEN.3.G2.2"
+    },
+    {
+     "point": "2:build-on-others-talk",
+     "types": [
+      "G2-727"
+     ],
+     "title": "Platicamos en grupo: me sumo a tu idea",
+     "line": "F3.LEN.2.G2.2 F3.LEN.3.G2.4"
+    },
+    {
+     "point": "2:polite-requests",
+     "types": [
+      "G2-659"
+     ],
+     "title": "Lo pido con cortesía",
+     "line": "F3.LEN.3.G2.4"
+    },
+    {
+     "point": "2:true-story-plan-draft",
+     "types": [
+      "G2-669"
+     ],
+     "title": "Escribo lo que viví en vacaciones",
+     "line": "F3.LEN.3.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-oracion",
+   "slug": "oraciones-puntuacion-segundo-grado",
+   "title": "La oración: mayúscula, punto, ¿? y ¡!",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Oraciones y signos de puntuación en segundo grado",
+   "metaDescription": "Oraciones en segundo grado: {L} lecciones en {W} semanas para usar mayúscula, punto, signos de interrogación y de admiración, y hacer preguntas.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:sentence-boundaries",
+     "types": [
+      "G2-274",
+      "G2-281"
+     ],
+     "title": "Arreglo la oración: mayúscula y punto",
+     "line": "F3.LEN.6.G2.4 F3.LEN.4.G2.4"
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G2-725"
+     ],
+     "title": "Punto, ¿preguntas? y ¡exclamaciones!",
+     "line": "F3.LEN.4.G2.4 F3.LEN.6.G2.4"
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "d-nde-termina-la-oraci-n",
+     "types": [
+      "G2-307",
+      "G2-311"
+     ],
+     "title": "¿Dónde termina la oración?",
+     "line": "F3.LEN.6.G2.4 F3.LEN.4.G2.4"
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "escojo-el-signo-del-final",
+     "types": [
+      "G2-282"
+     ],
+     "title": "Escojo el signo del final",
+     "line": "F3.LEN.4.G2.4"
+    },
+    {
+     "point": "2:question-words",
+     "types": [
+      "G2-356",
+      "G2-357"
+     ],
+     "title": "Escribo la pregunta: quién, dónde, por qué",
+     "line": "F3.LEN.15.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-ortografia1",
+   "slug": "b-v-c-qu-g-gu-r-rr-segundo-grado",
+   "title": "Ortografía: b o v, c o qu, g o gu, r o rr",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Ortografía en segundo grado: b, v, c, qu, g, gu, rr",
+   "metaDescription": "Ortografía en segundo grado: {L} lecciones en {W} semanas con b y v, c y qu, g y gu, r y rr, ll e y, y un dictado de oraciones preparado.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:spelling-rules",
+     "types": [
+      "G2-315",
+      "G2-324",
+      "G2-325",
+      "G2-326",
+      "G2-327"
+     ],
+     "units": {
+      "G2-315": "c-qu",
+      "G2-324": "c-qu",
+      "G2-325": "c-qu",
+      "G2-326": "c-qu",
+      "G2-327": "c-qu"
+     },
+     "title": "ca, co, cu; que, qui",
+     "line": "F3.LEN.6.G2.3 F3.LEN.1.G2.2"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "ga-go-gu-gue-gui",
+     "types": [
+      "G2-315",
+      "G2-324",
+      "G2-325",
+      "G2-326",
+      "G2-327"
+     ],
+     "units": {
+      "G2-315": "g-gu",
+      "G2-324": "g-gu",
+      "G2-325": "g-gu",
+      "G2-326": "g-gu",
+      "G2-327": "g-gu"
+     },
+     "title": "ga, go, gu; gue, gui",
+     "line": "F3.LEN.6.G2.3 F3.LEN.1.G2.2"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "r-suave-r-fuerte-y-rr",
+     "types": [
+      "G2-315",
+      "G2-324",
+      "G2-325",
+      "G2-326",
+      "G2-327"
+     ],
+     "units": {
+      "G2-315": "r-rr",
+      "G2-324": "r-rr",
+      "G2-325": "r-rr",
+      "G2-326": "r-rr",
+      "G2-327": "r-rr"
+     },
+     "title": "r suave, r fuerte y rr",
+     "line": "F3.LEN.6.G2.3 F3.LEN.1.G2.2"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "con-b-o-con-v",
+     "types": [
+      "G2-315",
+      "G2-324",
+      "G2-325",
+      "G2-326",
+      "G2-327"
+     ],
+     "units": {
+      "G2-315": "b-v",
+      "G2-324": "b-v",
+      "G2-325": "b-v",
+      "G2-326": "b-v",
+      "G2-327": "b-v"
+     },
+     "title": "¿Con b o con v?",
+     "line": "F3.LEN.6.G2.3 F3.LEN.1.G2.2"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "con-ll-o-con-y",
+     "types": [
+      "G2-315",
+      "G2-324",
+      "G2-325",
+      "G2-326",
+      "G2-327"
+     ],
+     "units": {
+      "G2-315": "ll-y",
+      "G2-324": "ll-y",
+      "G2-325": "ll-y",
+      "G2-326": "ll-y",
+      "G2-327": "ll-y"
+     },
+     "title": "¿Con ll o con y?",
+     "line": "F3.LEN.6.G2.3 F3.LEN.1.G2.2"
+    },
+    {
+     "point": "2:sentence-dictation",
+     "types": [
+      "G2-180"
+     ],
+     "title": "Dictado de oraciones: pienso la regla",
+     "line": "F3.LEN.6.G2.3"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-noticias",
+   "slug": "noticias-anuncios-carteles-segundo-grado",
+   "title": "Noticias, anuncios y carteles",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Nota informativa y cartel en segundo grado: proyecto",
+   "metaDescription": "Nota informativa, anuncio y cartel en segundo grado: {L} lecciones en {W} semanas para el periódico mural: leer, comprobar, escribir y difundir.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:news-five-questions",
+     "types": [
+      "G3-241"
+     ],
+     "title": "Escribo una nota informativa",
+     "line": "F3.LEN.11.G2.1 F3.LEN.11.G2.2 F3.LEN.11.G2.3"
+    },
+    {
+     "point": "2:ad-detective",
+     "types": [
+      "G2-677"
+     ],
+     "title": "Detective de anuncios",
+     "line": "F3.LEN.10.G2.1"
+    },
+    {
+     "point": "3:make-a-poster",
+     "types": [
+      "G3-783"
+     ],
+     "title": "Hago un cartel: pocas palabras, letra grande",
+     "line": "F3.LEN.10.G2.2"
+    },
+    {
+     "point": "2:listen-with-a-purpose",
+     "types": [
+      "G2-656"
+     ],
+     "title": "Escucho la radio de la escuela con una tarea",
+     "line": "F3.LEN.15.G2.2 F3.LEN.3.G2.2"
+    },
+    {
+     "point": "2:authors-purpose",
+     "types": [
+      "G2-766"
+     ],
+     "title": "¿Para qué se escribió? Informar, convencer, divertir",
+     "line": "F3.LEN.4.G2.3"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-leer1",
+   "slug": "comprension-lectora-segundo-grado",
+   "title": "Leo como detective",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Comprensión lectora en segundo grado: estrategias",
+   "metaDescription": "Comprensión lectora en segundo grado: {L} lecciones en {W} semanas para anticipar, buscar pistas, imaginar, releer en voz alta y contestar con el texto.",
+   "weeks": 3,
+   "books": "Nivel G: El caso de las galletas; Una abeja en el camión; El gato de tres casas; El nido en el casco; Cubetas para la lluvia; La papelería de don Lalo.",
+   "points": [
+    {
+     "point": "2:predict-and-check",
+     "types": [
+      "G2-711"
+     ],
+     "title": "¿De qué tratará? Anticipo y compruebo",
+     "line": "F3.LEN.22.G2.1 F3.LEN.22.G2.2"
+    },
+    {
+     "point": "2:read-and-answer",
+     "types": [
+      "G2-254",
+      "G2-269",
+      "G2-270"
+     ],
+     "title": "Leo y contesto: tres historias",
+     "line": "F3.LEN.2.G2.1 F3.LEN.2.G2.3"
+    },
+    {
+     "point": "2:hard-words-detective",
+     "types": [
+      "G2-712"
+     ],
+     "title": "Palabras difíciles: busco pistas",
+     "line": "F3.LEN.2.G2.1"
+    },
+    {
+     "point": "2:pictures-in-the-head",
+     "types": [
+      "G2-713"
+     ],
+     "title": "Leo y veo la imagen en mi mente",
+     "line": "F3.LEN.2.G2.1"
+    },
+    {
+     "point": "2:repeated-reading",
+     "types": [
+      "G2-763"
+     ],
+     "title": "Leo tres veces: fluido y con voz",
+     "line": "F3.LEN.2.G2.3"
+    },
+    {
+     "point": "2:cloze-context",
+     "types": [
+      "G2-350"
+     ],
+     "title": "Completo la historia con pistas",
+     "line": "F3.LEN.2.G2.3"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-ortografia2",
+   "slug": "c-s-z-g-j-h-segundo-grado",
+   "title": "Ortografía: c, s, z; g, j; h; güe, güi",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "C, S, Z, G, J y H en segundo grado: ortografía",
+   "metaDescription": "Ortografía en segundo grado: {L} lecciones en {W} semanas con c, s y z, g y j, la h, güe y güi, el plural de las palabras con z y un dictado.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:one-sound-several-spellings",
+     "types": [
+      "G2-051"
+     ],
+     "units": {
+      "G2-051": "c-s-z"
+     },
+     "title": "Un sonido, tres letras: c, s, z",
+     "line": "F3.LEN.6.G2.3 F3.LEN.1.G2.2"
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "id": "ge-gi-je-ji-el-mismo",
+     "types": [
+      "G2-051"
+     ],
+     "units": {
+      "G2-051": "g-j"
+     },
+     "title": "ge, gi, je, ji: el mismo sonido",
+     "line": "F3.LEN.6.G2.3 F3.LEN.1.G2.2"
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "id": "la-h-que-no-suena",
+     "types": [
+      "G2-051"
+     ],
+     "units": {
+      "G2-051": "h"
+     },
+     "title": "La h que no suena",
+     "line": "F3.LEN.6.G2.3 F3.LEN.1.G2.2"
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "id": "gue-gui-y-los-dos-puntos",
+     "types": [
+      "G2-051"
+     ],
+     "units": {
+      "G2-051": "gue-gui-güe-güi"
+     },
+     "title": "gue, gui y los dos puntos de güe, güi",
+     "line": "F3.LEN.6.G2.3 F3.LEN.4.G2.4"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "plurales-canci-n-canciones",
+     "types": [
+      "G2-328"
+     ],
+     "units": {
+      "G2-328": "plural-tilde"
+     },
+     "title": "Plurales: canción, canciones",
+     "line": "F3.LEN.6.G2.3"
+    },
+    {
+     "point": "2:dictation",
+     "types": [
+      "G2-053"
+     ],
+     "units": {
+      "G2-053": "c-s-z-g-j-h"
+     },
+     "title": "Dictado preparado: miro, tapo, escribo",
+     "line": "F3.LEN.6.G2.3"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-cuento",
+   "slug": "escribir-un-cuento-segundo-grado",
+   "title": "Escribimos un cuento",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Escribir un cuento en segundo grado: secuencia",
+   "metaDescription": "Escribir un cuento en segundo grado: {L} lecciones en {W} semanas para planear, describir personajes, redactar inicio, nudo y desenlace, y corregir.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-704"
+     ],
+     "title": "Escribimos entre todos: ¿para quién y para qué?",
+     "line": "F3.LEN.4.G2.1"
+    },
+    {
+     "point": "2:fairy-tale-features",
+     "types": [
+      "G2-666"
+     ],
+     "title": "¿Es un cuento de hadas? Lo reconozco",
+     "line": "F3.LEN.4.G2.3 F3.LEN.22.G2.4"
+    },
+    {
+     "point": "2:plan-story-map",
+     "types": [
+      "G2-735"
+     ],
+     "title": "Mapa del cuento: planeo mi historia",
+     "line": "F3.LEN.4.G2.2"
+    },
+    {
+     "point": "2:describe-a-character",
+     "types": [
+      "G2-734"
+     ],
+     "title": "Describo a mi personaje",
+     "line": "F3.LEN.5.G2.1"
+    },
+    {
+     "point": "2:write-story-three-parts",
+     "types": [
+      "G2-736"
+     ],
+     "title": "Escribo inicio, desarrollo y final",
+     "line": "F3.LEN.4.G2.2"
+    },
+    {
+     "point": "2:revise-edit-story",
+     "types": [
+      "G2-737"
+     ],
+     "title": "Leo mi texto a un amigo y lo mejoro",
+     "line": "F3.LEN.4.G2.5"
+    },
+    {
+     "point": "2:publish-and-share",
+     "types": [
+      "G2-879"
+     ],
+     "title": "Publicamos nuestro libro de cuentos",
+     "line": "F3.LEN.4.G2.5"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-gramatica",
+   "slug": "sustantivos-adjetivos-concordancia-segundo-grado",
+   "title": "Las palabras y sus parejas: género y número",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Sustantivos y adjetivos en segundo grado: concordancia",
+   "metaDescription": "Sustantivos, adjetivos y verbos en segundo grado: {L} lecciones en {W} semanas sobre género y número, concordancia, pronombres y una descripción.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-275",
+      "G2-285"
+     ],
+     "title": "Sustantivos, verbos y adjetivos",
+     "line": "F3.LEN.5.G2.1"
+    },
+    {
+     "point": "2:word-classes",
+     "id": "clasifico-mas-palabras-sin-dibujos",
+     "types": [
+      "G2-286",
+      "G2-287"
+     ],
+     "title": "Clasifico más palabras, sin dibujos",
+     "line": "F3.LEN.5.G2.1"
+    },
+    {
+     "point": "2:plural-nouns",
+     "types": [
+      "G2-349"
+     ],
+     "title": "Uno y muchos: el plural",
+     "line": "F3.LEN.6.G2.4"
+    },
+    {
+     "point": "2:noun-group-agreement",
+     "types": [
+      "G2-057"
+     ],
+     "units": {
+      "G2-057": "genero-numero"
+     },
+     "title": "La niña alta, los niños altos",
+     "line": "F3.LEN.4.G2.5 F3.LEN.5.G2.1"
+    },
+    {
+     "point": "2:pronouns",
+     "types": [
+      "G2-353",
+      "G2-355"
+     ],
+     "title": "Él, ella, ellos: no repito el nombre",
+     "line": "F3.LEN.4.G2.5"
+    },
+    {
+     "point": "2:describe-a-picture",
+     "types": [
+      "G2-278",
+      "G2-299",
+      "G2-300"
+     ],
+     "title": "Describo la imagen con mis palabras",
+     "line": "F3.LEN.5.G2.1 F3.LEN.5.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-lenguas",
+   "slug": "lenguas-historia-familiar-segundo-grado",
+   "title": "Nuestras lenguas y nuestra historia",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Diversidad lingüística en segundo grado: lenguas",
+   "metaDescription": "Lenguas de México e historia familiar en segundo grado: {L} lecciones en {W} semanas, cerca del 21 de febrero, para indagar, leer y escribir.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:languages-around-us",
+     "types": [
+      "G2-011"
+     ],
+     "title": "Las lenguas a mi alrededor",
+     "line": "F3.LEN.16.G2.1 F3.LEN.16.G2.3"
+    },
+    {
+     "point": "2:languages-around-us",
+     "id": "que-letras-veo",
+     "needs": "es-literacy-7",
+     "title": "¿Qué letras veo?",
+     "line": "F3.LEN.6.G2.1"
+    },
+    {
+     "point": "2:languages-around-us",
+     "id": "cuentos-y-cantos-de-los-pueblos",
+     "needs": "es-literacy-8",
+     "title": "Cuentos y cantos de los pueblos de México",
+     "line": "F3.LEN.16.G2.2"
+    },
+    {
+     "point": "2:good-question",
+     "types": [
+      "G2-124"
+     ],
+     "title": "Una buena pregunta para nuestra invitada",
+     "line": "F3.LEN.15.G2.1"
+    },
+    {
+     "point": "1:ask-someone-older",
+     "id": "antes-de-que-yo-naciera-2",
+     "types": [
+      "G1-774"
+     ],
+     "title": "Antes de que yo naciera",
+     "line": "F3.LEN.17.G2.1 F3.LEN.17.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-cartas",
+   "slug": "cartas-recados-solicitud-segundo-grado",
+   "title": "Cartas, recados y una solicitud",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "La carta en segundo grado: partes y ejemplos",
+   "metaDescription": "La carta en segundo grado: {L} lecciones en {W} semanas para escribir a un familiar, mandar un recado, pedir algo a una autoridad y dar seguimiento.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:friendly-letter",
+     "types": [
+      "G2-673"
+     ],
+     "title": "Escribo una carta: fecha, saludo, despedida",
+     "line": "F3.LEN.14.G2.1"
+    },
+    {
+     "point": "2:short-message",
+     "types": [
+      "G2-009"
+     ],
+     "title": "Recado corto: lo necesario",
+     "line": "F3.LEN.14.G2.1"
+    },
+    {
+     "point": "2:friendly-letter",
+     "id": "en-mi-casa-se-escribe",
+     "needs": "es-literacy-9",
+     "title": "En mi casa se escribe",
+     "line": "F3.LEN.13.G2.1"
+    },
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "types": [
+      "G3-457"
+     ],
+     "title": "Escribimos a la directora: una solicitud",
+     "line": "F3.LEN.12.G2.1 F3.LEN.12.G2.2 F3.LEN.12.G2.3"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-animales",
+   "slug": "investigar-exponer-animales-segundo-grado",
+   "title": "Investigo animales de México y expongo",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Investigar y exponer en segundo grado: animales",
+   "metaDescription": "Investigar y exponer en segundo grado: {L} lecciones en {W} semanas para leer un texto con títulos, tomar notas, hacer un cartel y hablar con fichas.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:text-features",
+     "types": [
+      "G2-660"
+     ],
+     "title": "Títulos e imágenes me guían: la guacamaya roja",
+     "line": "F3.LEN.4.G2.3"
+    },
+    {
+     "point": "2:research-class-report",
+     "types": [
+      "G2-569"
+     ],
+     "title": "Tomo notas de dos libros: el correcaminos",
+     "line": "F3.LEN.8.G2.3"
+    },
+    {
+     "point": "2:research-class-report",
+     "id": "escribo-mi-parte-del-informe",
+     "types": [
+      "G2-570"
+     ],
+     "title": "Escribo mi parte del informe",
+     "line": "F3.LEN.8.G2.1 F3.LEN.8.G2.3"
+    },
+    {
+     "point": "2:animal-fact-file",
+     "types": [
+      "G2-339",
+      "G2-340"
+     ],
+     "units": {
+      "G2-339": "granja",
+      "G2-340": "granja"
+     },
+     "title": "Ficha de un animal: datos verdaderos",
+     "line": "F3.LEN.8.G2.3"
+    },
+    {
+     "point": "2:compare-two-animals",
+     "types": [
+      "G2-342"
+     ],
+     "title": "Comparo dos animales",
+     "line": "F3.LEN.8.G2.3"
+    },
+    {
+     "point": "2:animal-poster",
+     "types": [
+      "G2-661"
+     ],
+     "title": "Hago el cartel de mi animal",
+     "line": "F3.LEN.8.G2.3"
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "types": [
+      "G2-662"
+     ],
+     "title": "Digo lo que investigué, con tarjetas",
+     "line": "F3.LEN.8.G2.2 F3.LEN.8.G2.4"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-instructivos",
+   "slug": "instructivos-juegos-segundo-grado",
+   "title": "Instructivos: leo, explico y escribo",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Instructivos en segundo grado: juegos y juguetes",
+   "metaDescription": "Instructivos en segundo grado: {L} lecciones en {W} semanas para construir un rehilete, explicar un juego del patio y escribir pasos claros y en orden.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:steps-in-order",
+     "types": [
+      "G2-740"
+     ],
+     "title": "Leo y hago: un rehilete",
+     "line": "F3.LEN.9.G2.1"
+    },
+    {
+     "point": "2:give-oral-instructions",
+     "types": [
+      "G2-732"
+     ],
+     "title": "Dibuja lo que te digo",
+     "line": "F3.LEN.9.G2.2"
+    },
+    {
+     "point": "2:game-rules",
+     "types": [
+      "G2-014"
+     ],
+     "title": "Las reglas de los encantados",
+     "line": "F3.LEN.9.G2.1 F3.LEN.9.G2.3"
+    },
+    {
+     "point": "2:write-an-instruction",
+     "types": [
+      "G2-741"
+     ],
+     "title": "Escribo mi instructivo",
+     "line": "F3.LEN.9.G2.3 F3.LEN.7.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-verbos",
+   "slug": "verbos-presente-pasado-segundo-grado",
+   "title": "Los verbos: hoy, ayer, mañana",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Verbos en segundo grado: presente, pasado y futuro",
+   "metaDescription": "Los verbos en segundo grado: {L} lecciones en {W} semanas para decir qué pasa hoy, qué pasó ayer y qué pasará mañana, con verbos que cambian mucho.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-317",
+      "G2-334"
+     ],
+     "title": "Hoy canto, ayer canté",
+     "line": "F3.LEN.3.G2.1"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "el-verbo-dentro-de-la-oraci",
+     "types": [
+      "G2-335",
+      "G2-337"
+     ],
+     "title": "El verbo dentro de la oración",
+     "line": "F3.LEN.3.G2.3"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "verbos-que-cambian-mucho-ser-estar",
+     "types": [
+      "G2-336"
+     ],
+     "title": "Verbos que cambian mucho: ser, estar, ir, tener",
+     "line": "F3.LEN.3.G2.3"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "encuentro-el-verbo-y-su-nombre",
+     "types": [
+      "G2-338"
+     ],
+     "title": "Encuentro el verbo y su nombre",
+     "line": "F3.LEN.3.G2.3"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "tabla-de-verbos-yo-t-el",
+     "types": [
+      "G2-485"
+     ],
+     "title": "Tabla de verbos: yo, tú, él, nosotros, ustedes",
+     "line": "F3.LEN.3.G2.3"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-poemas",
+   "slug": "poemas-trabalenguas-segundo-grado",
+   "title": "Poemas, trabalenguas y juegos de palabras",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Poemas y trabalenguas en segundo grado: actividades",
+   "metaDescription": "Poemas y trabalenguas en segundo grado: {L} lecciones en {W} semanas para hallar versos, estrofas y rimas, jugar con los sonidos y decir de memoria.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:poem-parts",
+     "types": [
+      "G2-674"
+     ],
+     "title": "Verso, estrofa y rima: Lluvia de junio",
+     "line": "F3.LEN.23.G2.1"
+    },
+    {
+     "point": "2:rhyme-repeat-and-beat",
+     "types": [
+      "G2-768"
+     ],
+     "title": "Rima, repetición y ritmo",
+     "line": "F3.LEN.23.G2.1"
+    },
+    {
+     "point": "2:tongue-twisters",
+     "types": [
+      "G2-008"
+     ],
+     "title": "Trabalenguas y calambures",
+     "line": "F3.LEN.23.G2.1 F3.LEN.23.G2.2"
+    },
+    {
+     "point": "1:recite-poem",
+     "id": "aprendo-un-poema-de-memoria-semilla",
+     "types": [
+      "G2-675"
+     ],
+     "title": "Aprendo un poema de memoria: Semilla",
+     "line": "F3.LEN.23.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-palabras",
+   "slug": "familias-palabras-sinonimos-segundo-grado",
+   "title": "Familias de palabras, sinónimos y prefijos",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Familias de palabras en segundo grado: vocabulario",
+   "metaDescription": "Vocabulario en segundo grado: {L} lecciones en {W} semanas con familias de palabras, palabras compuestas, prefijos, sinónimos y adjetivos precisos.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:root-words",
+     "types": [
+      "G2-359",
+      "G2-375"
+     ],
+     "title": "Familias de palabras: pan, panadero, panadería",
+     "line": "F3.LEN.6.G2.3"
+    },
+    {
+     "point": "2:compound-words",
+     "types": [
+      "G2-316",
+      "G2-330",
+      "G2-332",
+      "G2-333"
+     ],
+     "title": "Palabras compuestas",
+     "line": "F3.LEN.6.G2.3"
+    },
+    {
+     "point": "2:prefixes",
+     "types": [
+      "G2-320",
+      "G2-376"
+     ],
+     "title": "Prefijos: des-, in-, re-",
+     "line": "F3.LEN.5.G2.1"
+    },
+    {
+     "point": "2:synonyms",
+     "types": [
+      "G2-358",
+      "G2-373"
+     ],
+     "title": "Sinónimos: lo digo de otra manera",
+     "line": "F3.LEN.4.G2.5"
+    },
+    {
+     "point": "2:describe-precisely-with-adjectives",
+     "types": [
+      "G2-983"
+     ],
+     "title": "Adjetivos precisos: adivina qué es",
+     "line": "F3.LEN.5.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-leer2",
+   "slug": "club-de-lectura-segundo-grado",
+   "title": "Club de lectura: preguntas, fábulas y libros",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Club de lectura en segundo grado: fábulas y libros",
+   "metaDescription": "Club de lectura en segundo grado: {L} lecciones en {W} semanas para leer entre líneas, sacar la enseñanza de una fábula, recomendar un libro y leer en pareja.",
+   "weeks": 3,
+   "books": "Nivel G y H: La sombra de Ximena; El coro del charco; Carta a la Luna; El viaje de la monarca; La historia del maíz; ¿A dónde fue el charco?; El pico del tucán; La escuela de ocho.",
+   "points": [
+    {
+     "point": "2:questions-on-and-between-lines",
+     "types": [
+      "G2-714"
+     ],
+     "title": "Preguntas en las líneas y entre líneas",
+     "line": "F3.LEN.2.G2.1"
+    },
+    {
+     "point": "2:fable-lesson",
+     "types": [
+      "G2-528"
+     ],
+     "title": "La cigarra y la hormiga: ¿qué enseña?",
+     "line": "F3.LEN.22.G2.4 F3.LEN.2.G2.2"
+    },
+    {
+     "point": "2:self-text-world-connections",
+     "types": [
+      "G2-876"
+     ],
+     "title": "El texto y yo: el primer día de Amina",
+     "line": "F3.LEN.2.G2.2"
+    },
+    {
+     "point": "2:book-profile",
+     "types": [
+      "G2-664"
+     ],
+     "title": "Ficha de un libro y pistas en el título",
+     "line": "F3.LEN.22.G2.1 F3.LEN.22.G2.3"
+    },
+    {
+     "point": "2:partner-reading",
+     "types": [
+      "G2-654"
+     ],
+     "title": "Lectura en pareja: el taller de bicicletas",
+     "line": "F3.LEN.2.G2.3"
+    },
+    {
+     "point": "2:reading-journal",
+     "types": [
+      "G2-665"
+     ],
+     "title": "Mi diario de lectura",
+     "line": "F3.LEN.22.G2.1"
+    },
+    {
+     "point": "2:character-challenge",
+     "types": [
+      "G2-526"
+     ],
+     "title": "¿Qué hace el personaje ante el problema?",
+     "line": "F3.LEN.22.G2.4 F3.LEN.2.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-len-historieta",
+   "slug": "historieta-pelicula-segundo-grado",
+   "title": "Historietas, películas y cuentos digitales",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "La historieta en segundo grado: viñetas y globos",
+   "metaDescription": "La historieta en segundo grado: {L} lecciones en {W} semanas con viñetas, globos y onomatopeyas, una plática sobre películas y un cuento digital.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:comics-and-picture-books",
+     "types": [
+      "G3-455"
+     ],
+     "title": "Leo y hago una historieta",
+     "line": "F3.LEN.25.G2.1 F3.LEN.25.G2.2 F3.LEN.25.G2.3"
+    },
+    {
+     "point": "2:retell-with-starters",
+     "types": [
+      "G2-378"
+     ],
+     "title": "Un día en la escuela, en viñetas",
+     "line": "F3.LEN.3.G2.5"
+    },
+    {
+     "point": "2:talk-about-a-film",
+     "types": [
+      "G2-013"
+     ],
+     "title": "Platico de una película o un programa",
+     "line": "F3.LEN.18.G2.1"
+    },
+    {
+     "point": "2:digital-story",
+     "types": [
+      "G2-012"
+     ],
+     "title": "Mi cuento digital: imagen, sonido, voz",
+     "line": "F3.LEN.19.G2.2"
+    },
+    {
+     "point": "2:fair-copy",
+     "types": [
+      "G2-919"
+     ],
+     "title": "Paso en limpio mi mejor texto",
+     "line": "F3.LEN.4.G2.5"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "es2-len-inicio",
+   "es2-len-oracion",
+   "es2-len-ortografia1",
+   "es2-len-noticias",
+   "es2-len-leer1",
+   "es2-len-ortografia2",
+   "es2-len-cuento",
+   "es2-len-gramatica",
+   "es2-len-lenguas",
+   "es2-len-cartas",
+   "es2-len-animales",
+   "es2-len-instructivos",
+   "es2-len-verbos",
+   "es2-len-poemas",
+   "es2-len-palabras",
+   "es2-len-leer2",
+   "es2-len-historieta"
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 1240,
+ "count": 1250,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -18394,6 +18394,46 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/fish-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "fish-linje@3x.webp",
+   "page": true,
+   "svgSha1": "4bd7ce282c9b2885b6a426fac9429e4cc9a918b2",
+   "render": {
+    "512": "936f14e8a6d44555dff91a99221d6d4bcf47144b",
+    "3x": "16b07167438d069ab72fcbaff0ce768f3fdab6a2"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.5533854166666666,
+     0.22721354166666666
+    ],
+    "masks": {
+     "a": "00000000000000000000000000000000000001fe0403fe0c03ff1c1ffffc3ffffc7ffffc7ffffeffffee7fffc37fff801fff80007180001000000000000000000000000000000000",
+     "i": "00300000fc0601fe0603fe0e03fe0e03ff1e0fffdc1ffffc3ffffc7ffffc7ffffefffffefffffeffffffffffe7ffffe7ffffc37fff807fff803fffc00ff980007980003800001000"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.227,
+     "w": 0.952,
+     "h": 0.553,
+     "foot": 0.479
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
   "sachunterricht/fiskeogle": {
    "kind": "new",
    "vocabKey": null,
@@ -22273,6 +22313,46 @@
    },
    "review": {},
    "since": "2026-12-23"
+  },
+  "sachunterricht/hovedlus": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "hovedlus@3x.webp",
+   "page": true,
+   "svgSha1": "06306ae82a1eb5e8238d8ca5ce3c9c7bfc8a218b",
+   "render": {
+    "512": "62f2a160240e4116f628b207ab1335d8ea46e37a",
+    "3x": "29ac9ffdb3793e7dff3882211e686eceeb7e3dc9"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.7708333333333334,
+     0.11458333333333333,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000000004200004200003c00047e20067e60067e6003ffc003ffc007ffe00ffff01ffff81ffff80ffff00ffff00ffff007ffe007ffe003ffc003ffc003ffc001ff8000ff00003c00",
+     "i": "00810000c300007e00187e18187e1818ff181cff380ffff00ffff03ffffc7ffffeffffff3ffffc3ffffc3ffffc7ffffe1ffff81ffff80ffff00ffff007ffe007ffe001ff8000ff00"
+    },
+    "ink": {
+     "l": 0.114,
+     "t": 0.028,
+     "w": 0.772,
+     "h": 0.951,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
   },
   "sachunterricht/humla-ovan": {
    "kind": "new",
@@ -40874,6 +40954,166 @@
    "review": {},
    "since": "2026-12-25"
   },
+  "sachunterricht/spaettet-sael": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "spaettet-sael@3x.webp",
+   "page": true,
+   "svgSha1": "409c6ef2d40472594cf68944daa7a7ed7a528f32",
+   "render": {
+    "512": "015bd24c192db507fc60891b981b340c2906f8d8",
+    "3x": "4c9f50a314e7c10360aba2c323937637b34259f5"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.5833333333333334,
+     0.21223958333333334
+    ],
+    "masks": {
+     "a": "0000000000000000000000000000000700000f80000f80001fe01c0fff9c0ffffc0ffff807ffe007ffc00ffff03ffffc7ffffeffffff3ffffc000000000000000000000000000000",
+     "i": "0f00000f80001f80001f80001f80081fc00c1ff00e1fff9e0ffffe0ffffc0ffffc0ffff80ffff007ffe007ffc003ffc01ffff87ffffe7ffffe7fffffffffffffffff7ffffe1ffff8"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.212,
+     "w": 0.952,
+     "h": 0.583,
+     "foot": 0.496
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/spaettet-sael-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "spaettet-sael-linje@3x.webp",
+   "page": true,
+   "svgSha1": "c15b5c70e38de1f4459ea71f11e53a689bd18aab",
+   "render": {
+    "512": "b51e2724315697d39633384b0ea1fe7c8727fbd2",
+    "3x": "497e4323a09ec816bbfcbb5388cb498fdbc7202c"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.5885416666666666,
+     0.20963541666666666
+    ],
+    "masks": {
+     "a": "0000000000000000000000000000000f80000f80000fc0081fe01c0fffdc0ffffc0ffff807ffe007ffc01ffff83ffffc7ffffeffffff3ffffc000000000000000000000000000000",
+     "i": "0f00000f80001f80001f80001fc00c1fc00c1ff01e1fff9e0ffffe0ffffc0ffffc0ffff80ffff007ffe007ffc007ffe03ffffc7ffffe7ffffeffffffffffffffffff7ffffe1ffff8"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.21,
+     "w": 0.952,
+     "h": 0.589,
+     "foot": 0.495
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/spaettet-saelunge": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "spaettet-saelunge@3x.webp",
+   "page": true,
+   "svgSha1": "8d9732ccb43667d32e4493fd6e2daf170e981f73",
+   "render": {
+    "512": "4996b999acab5d43aaa3e86a7bda68eb501b0765",
+    "3x": "873fffe323f436ccde620a1602efa5a7128c5d68"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.560546875,
+     0.22330729166666666
+    ],
+    "masks": {
+     "a": "00000000000000000000000000000003c00007e0000fe0000fe0000ff0060fffcf07fffe03fffc03fff803fff00ffff07ffffc7ffffe3ffff8000000000000000000000000000000",
+     "i": "03c00007c0000fe0000fe0000fe0000fe0000fe0060ff0070ff8070fffef0fffff07fffe07fffe07fffc07fff803fff003fff001ffe01ffff87ffffcfffffefffffe7ffffe1ffff8"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.223,
+     "w": 0.952,
+     "h": 0.561,
+     "foot": 0.484
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/spaettet-saelunge-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "spaettet-saelunge-linje@3x.webp",
+   "page": true,
+   "svgSha1": "52644fc4848adc0955d224415942fc6731adc5eb",
+   "render": {
+    "512": "b80d8e9ac515939409110543e1b9659adb324d9e",
+    "3x": "3d48f7daeb17f094344045f22271796a715baf2e"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.0234375,
+     0.564453125,
+     0.22135416666666666
+    ],
+    "masks": {
+     "a": "00000000000000000000000000000003c00007e0000fe0000ff0040ff00e0fffcf07fffe03fffc03fff803fff01ffff87ffffc7ffffe3ffff8000000000000000000000000000000",
+     "i": "03c00007e0000fe0000fe0000fe0000ff0000ff0060ff0070ffc0f0fffef0fffff07fffe07fffe07fffc07fff803fff003fff003ffe03ffff8fffffefffffefffffe7ffffe1ffff8"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.221,
+     "w": 0.952,
+     "h": 0.564,
+     "foot": 0.484
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
   "sachunterricht/spaghetti": {
    "kind": "new",
    "vocabKey": null,
@@ -42914,6 +43154,86 @@
    "review": {},
    "since": "2026-12-24"
   },
+  "sachunterricht/sygeplejerske": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "sygeplejerske@3x.webp",
+   "page": true,
+   "svgSha1": "472ca6b8a009904c7392be60f7b7a5ae6a30f2dd",
+   "render": {
+    "512": "5f232a44cfffede856eb50d4db4edc613fe15898",
+    "3x": "04ace63a890d7e36023c0c6678574b145883e225"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.5494791666666666,
+     0.22526041666666666,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000800003e00007f00007f00007f00003f00001f60007e60007fc001ffc007ff8007fe0003fe0003fe0003fe00007e00007e00007e0000760000760000760000760001ff8000ff80",
+     "i": "007f0000ffe001fff001fff000ffe0003e6100ffc701ffee03fffe7ffffcfffff8ffff80ffff807fff807fffc001ffc001f78001f78001f78001f78000f78001e78003f7e01ffffc"
+    },
+    "ink": {
+     "l": 0.225,
+     "t": 0.028,
+     "w": 0.549,
+     "h": 0.952,
+     "foot": 0.51
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/sygeplejerske-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "sygeplejerske-linje@3x.webp",
+   "page": true,
+   "svgSha1": "280bc61068cfc021395b3978a0606edb2182eb37",
+   "render": {
+    "512": "cdbf1bd0ce4addbc809ddbe9ba6c18b6a34efb50",
+    "3x": "2dc0abf888406a1c244f604af80998b3f40e85fb"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.55859375,
+     0.220703125,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000800003e00007f00007f00007f00003f00001f60007f60007fc003ffc007ff8007fe0007fe0003fe0003fe00007e00007e00007e00007e00007e00007e0000760001ff8000ff80",
+     "i": "007f0000ffe001fff001fff001ffe0007ee700ffcf03ffef03fffe7ffffcfffff8ffff80ffff807fff807fffc001ffc001ff8001f78001f78001f78001f78001f7c007ffe01ffffc"
+    },
+    "ink": {
+     "l": 0.221,
+     "t": 0.028,
+     "w": 0.559,
+     "h": 0.952,
+     "foot": 0.507
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
   "sachunterricht/synagoge": {
    "kind": "new",
    "vocabKey": null,
@@ -44273,6 +44593,86 @@
    },
    "review": {},
    "since": "2026-12-21"
+  },
+  "sachunterricht/traesko": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "traesko@3x.webp",
+   "page": true,
+   "svgSha1": "f0a48bb28e7e172c675c792d16697b1e52634288",
+   "render": {
+    "512": "76fd48a9f8b3d8dc6f294c088c41dba5f67654a0",
+    "3x": "93cb99c4c5480a6bf3d3aca402f2a3c94faeb98d"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.4615885416666667,
+     0.2727864583333333
+    ],
+    "masks": {
+     "a": "000000000000000000000000000000000000001c00603f0078ff807fffe07ffffe7fffff7ffffe7ffffe7ffffc3f0f807ffffe1ffff8000000000000000000000000000000000000",
+     "i": "001c00003e00607f00f07f80f9ffc0ffffc0ffffe0fffff0fffffffffffffffffffffffffffffffffffffffffe7ffffe7ffffc7ffffc7f3ff07e0f807fffe0fffffefffffe3ffff8"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.273,
+     "w": 0.952,
+     "h": 0.462,
+     "foot": 0.486
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/traesko-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "traesko-linje@3x.webp",
+   "page": true,
+   "svgSha1": "99ad3b75102276baae053a9b6fc1364790007f10",
+   "render": {
+    "512": "775ffdcde0871c8e86559e9b882e40f73519199a",
+    "3x": "6484a06aa0f95377692ccf4eee724dc1a629ba47"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.024088541666666668,
+     0.435546875,
+     0.2858072916666667
+    ],
+    "masks": {
+     "a": "000000000000000000000000000000000000000000003e0070ff80ffffc0fffffaffffffffffff7ffffe7ffffc7ffff87e0f803e0000000000000000000000000000000000000000",
+     "i": "001c00003e00c07f00e07f80f0ff80ffffc0ffffe0fffff0fffffbfffffffffffffffffffffffffffffffffffffffffffffffefffffefffffc7ffff87f1fe07e1f807e0f807e0f80"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.286,
+     "w": 0.952,
+     "h": 0.436,
+     "foot": 0.375
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
   },
   "sachunterricht/train-couchettes": {
    "kind": "new",

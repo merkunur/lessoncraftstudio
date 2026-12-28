@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 1219,
+ "count": 1229,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -424,6 +424,7 @@
   "sachunterricht/fichtenzweig": "2db2cb11e3bd068acf0858615c7fb4ae967fb432",
   "sachunterricht/finger-linje": "43598c14a9225569c636d5b072b20c0b9d6b4815",
   "sachunterricht/fingerhut": "b8c23d07f9dc4f3082d7eef2bf1d75912529d2d3",
+  "sachunterricht/fish-linje": "4bd7ce282c9b2885b6a426fac9429e4cc9a918b2",
   "sachunterricht/fiskeogle": "e138677b3d6a4fd16f0d5f2e2b1c853d0bdab293",
   "sachunterricht/fjallskivling": "fef18f2216e9a959ca4454985cafd8d44a1fe300",
   "sachunterricht/fjaril-ovan": "5b3ecde666abaf99735bf635d314900d2b72430b",
@@ -521,6 +522,7 @@
   "sachunterricht/holzbruecke": "87dc676f507e0fcaa057dac0bd9a9f60ee4fc497",
   "sachunterricht/honungsbi": "d3f21eb0679b3d911104a5751369c11b6c44f180",
   "sachunterricht/horloge-linje": "b6393adbefb74610d1be15ef4cc19df28e0237c1",
+  "sachunterricht/hovedlus": "06306ae82a1eb5e8238d8ca5ce3c9c7bfc8a218b",
   "sachunterricht/humla-ovan": "8c69c06057bad548419bc2d9e42962e8c59b5391",
   "sachunterricht/hund-freut-sich": "4440b26ccd73ec0ba2a6f5873c869e9345164514",
   "sachunterricht/hund-hat-angst": "1efe8af21957183aa405a1330d76ef9fa07cf320",
@@ -986,6 +988,10 @@
   "sachunterricht/sormus-linje": "f15d089e4b6315b542c7a79a775da6966af1bd69",
   "sachunterricht/soutuvene": "7ef635976696d8a4af4dcb66bfa1787179d86419",
   "sachunterricht/soutuvene-linje": "e3f6ee2cef73895593376ac1f58c2a691d0d3124",
+  "sachunterricht/spaettet-sael": "409c6ef2d40472594cf68944daa7a7ed7a528f32",
+  "sachunterricht/spaettet-sael-linje": "c15b5c70e38de1f4459ea71f11e53a689bd18aab",
+  "sachunterricht/spaettet-saelunge": "8d9732ccb43667d32e4493fd6e2daf170e981f73",
+  "sachunterricht/spaettet-saelunge-linje": "52644fc4848adc0955d224415942fc6731adc5eb",
   "sachunterricht/spaghetti": "4a2398479b3ea6092ccd78b68a65fc2dda25848d",
   "sachunterricht/spargel": "4134307bb4fe09480592eff55d69dd5fbb05bf01",
   "sachunterricht/spaten": "6518cfc8204d5b12dba3e54ac8335a192ec40897",
@@ -1037,6 +1043,8 @@
   "sachunterricht/swallow-linje": "d5e8b6e543002ecd601d3159b0e8b7de1f7a5c32",
   "sachunterricht/swimming-linje": "15adeb2436541d2659f084b93724b37dd744e504",
   "sachunterricht/swimsuit-linje": "03af46c64c60c12a47260044426a845d4018b8c1",
+  "sachunterricht/sygeplejerske": "472ca6b8a009904c7392be60f7b7a5ae6a30f2dd",
+  "sachunterricht/sygeplejerske-linje": "280bc61068cfc021395b3978a0606edb2182eb37",
   "sachunterricht/synagoge": "e0e673994bc16a95b412dd971a8c02a595aadaf4",
   "sachunterricht/tablet-klick": "4467b5b6ccdd4324b73839d96aa131196e6e8ad5",
   "sachunterricht/tag-i-sno": "1aba00fd0b399c9469261740ab0bb9eed99e72e9",
@@ -1071,6 +1079,8 @@
   "sachunterricht/traces-bottes": "6ed64b2247636a651ce1772e61d75589fcf67bfe",
   "sachunterricht/traces-lievre": "943b67289dc7cd512f534012400f5ca95a2d4c04",
   "sachunterricht/traces-merle": "a6480589c8afd470b5ef10b8aad80da830c83ef4",
+  "sachunterricht/traesko": "f0a48bb28e7e172c675c792d16697b1e52634288",
+  "sachunterricht/traesko-linje": "99ad3b75102276baae053a9b6fc1364790007f10",
   "sachunterricht/train-couchettes": "34ced56b4c1fe9b92d4a56ebe27daaefd32cb054",
   "sachunterricht/tre-bukker": "82ae20bf7a2613d62ba8b91e193ce876d70033e9",
   "sachunterricht/trinkflasche": "6aed6101e2a1dda548a7f6dffd9c3c257ab5be08",
@@ -3944,6 +3954,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/fish-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Danish readers batch 2b",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/fiskeogle": {
    "kind": "new",
    "vocabKey": null,
@@ -4622,6 +4639,13 @@
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/hovedlus": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Danish readers batch 2b",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/humla-ovan": {
    "kind": "new",
@@ -7878,6 +7902,34 @@
    "row": "fi page batches (round 5)",
    "accepted": "2026-12-25"
   },
+  "sachunterricht/spaettet-sael": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Danish readers batch 2b",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/spaettet-sael-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Danish readers batch 2b",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/spaettet-saelunge": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Danish readers batch 2b",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/spaettet-saelunge-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Danish readers batch 2b",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/spaghetti": {
    "kind": "new",
    "vocabKey": null,
@@ -8235,6 +8287,20 @@
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/sygeplejerske": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Danish readers batch 2b",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/sygeplejerske-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Danish readers batch 2b",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/synagoge": {
    "kind": "new",
    "vocabKey": null,
@@ -8472,6 +8538,20 @@
    "page": true,
    "row": "art-3 part 1: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/traesko": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Danish readers batch 2b",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/traesko-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Danish readers batch 2b",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/train-couchettes": {
    "kind": "new",

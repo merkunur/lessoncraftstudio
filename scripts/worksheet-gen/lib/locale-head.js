@@ -1,5 +1,5 @@
 /**
- * locale-head.js: the French, Dutch, Norwegian and (2026-12-24) Finnish browser title and description of a worksheet page (2026-12-22, after a French
+ * locale-head.js: the French, Dutch, Norwegian, (2026-12-24) Finnish and (2026-12-28) Danish, Italian, Spanish and Portuguese browser title and description of a worksheet page (2026-12-22, after a French
  * teacher's review of the template; the same points hold for Dutch and Norwegian).
  * The shared composer glues parts together that are no sentence in these languages ("Fiche imprimable gratuite : X Facile Fiche
  * d'exercices pour CE1.", "Gratis printbaar X Werkblad voor Kleuters.", "Gratis utskrivbart X Arbeidsark for 1. trinn."). Here:
@@ -47,9 +47,47 @@ const L = {
     free: () => 'Tulostettava tehtäväarkki', plain: 'Tehtäväarkki',
     aim: 'Tavoite: ', aimable: /^(?!\p{Lu}\p{Ll}*(?:aa|ää|ee|soi)(?!\p{L})|(?:Lue|Opi|Minä|Lapsi|Oppilas|Kun|Pieni)(?!\p{L}))[^:]+$/u, key: 'Mukana vastaukset.', pdf: 'Lataa PDF.', print: 'Lataa PDF, valmis kopioitavaksi.', open: 'Kouluun ja kotiin.',
   },
+  // (2026-12-28) Danish, Italian, Mexican Spanish, Brazilian Portuguese. A goal written as an infinitive ("At læse …", "Leggere …") follows the word for
+  // goal; a sentence about the sheet ("Træner …", "Allena …", "Desarrolla …") stays a sentence of its own.
+  da: {
+    bw: /\s*\(?S\s*[&/]?\s*H\)?(?=\s|$)/, inBw: ' i sort-hvid', theme: 'tema: ', keep: /^(Thanksgiving|Halloween|Valentinsdag)/,
+    level: { let: 'let niveau', svær: 'svært niveau' }, sheet: 'ark ',
+    short: (g) => g, inTitle: (g) => (/^\d/.test(g) ? new RegExp(g.charAt(0) + '\\.\\s*klasse', 'i') : g === 'Børnehaveklasse' ? /børnehaveklasse|0\.\s*klasse/i : /børnehave(?!klasse)/i),
+    who: (g) => 'til ' + (g === 'Børnehaveklasse' ? 'børnehaveklassen' : g === 'Børnehave' ? 'børnehaven' : g),
+    free: () => 'Opgaveark til print', plain: 'Opgaveark',
+    aim: 'Mål: ', aimable: /^At (?=\p{Ll})[^:]+$/u, key: 'Med facit.', pdf: 'Hent som PDF.', print: 'Hent som PDF, klar til kopiering.', open: 'Til skolen og til hjemmet.',
+  },
+  it: {
+    bw: /\s*\(?B\s*[&/]?\s*N\)?(?=\s|$)/, inBw: ' in bianco e nero', theme: 'tema: ', keep: /^(Natale|Pasqua|Halloween|San |Ringraziamento)/,
+    level: { facile: 'livello facile', difficile: 'livello difficile' }, sheet: 'scheda ',
+    short: (g) => itGrade(g), inTitle: (g) => ({ 'classe prima': /(classe )?prima (elementare|primaria)|classe prima/i, 'classe seconda': /classe seconda|seconda (elementare|primaria)/i, 'classe terza': /classe terza|terza (elementare|primaria)/i }[itGrade(g)] || /infanzia|prescolar/i),
+    who: (g) => 'per ' + ({ '5 anni': 'l’ultimo anno della scuola dell’infanzia', infanzia: 'la scuola dell’infanzia' }[itGrade(g)] || 'la ' + itGrade(g) + ' della primaria'),
+    free: () => 'Scheda didattica da stampare', plain: 'Scheda didattica',
+    aim: 'Obiettivo: ', aimable: /^\p{Lu}\p{Ll}*(?:are|ere|ire|rre|rsi)(?=[ ,.])[^:]+$/u, key: 'Con le soluzioni.', pdf: 'PDF da scaricare.', print: 'PDF da scaricare, pronto da fotocopiare.', open: 'Per la classe e per casa.',
+  },
+  es: {
+    bw: /\s*\(?B\s*[&/]?\s*N\)?(?=\s|$)/, inBw: ' en blanco y negro', theme: 'tema: ', keep: /^(Navidad|Pascua|Halloween|San |Acción de Gracias|Día )/,
+    level: { fácil: 'nivel fácil', difícil: 'nivel difícil' }, sheet: 'hoja ',
+    short: (g) => esGrade(g), inTitle: (g) => ({ 'primer grado': /primer grado|1\.?[º°] /i, 'segundo grado': /segundo grado|2\.?[º°] /i, 'tercer grado': /tercer grado|3\.?[º°] de primaria/i }[esGrade(g)] || /preescolar|k[ií]nder/i),
+    who: (g) => 'para ' + ({ '3° de preescolar': 'tercero de preescolar', preescolar: 'preescolar' }[esGrade(g)] || esGrade(g) + ' de primaria'),
+    free: () => 'Hoja de trabajo para imprimir', plain: 'Hoja de trabajo',
+    aim: 'Objetivo: ', aimable: /^(?!Primer )\p{Lu}\p{Ll}*(?:ar|er|ir|ír)(?:se)?(?=[ ,.])[^:]+$/u, key: 'Incluye respuestas.', pdf: 'PDF para descargar.', print: 'PDF para descargar, listo para fotocopiar.', open: 'Para el salón y para la casa.',
+  },
+  pt: {
+    bw: /\s*\(?P\s*[&/]?\s*B\)?(?=\s|$)/, inBw: ' em preto e branco', theme: 'tema: ', keep: /^(Natal|Páscoa|Halloween|São |Ação de Graças|Dia )/,
+    level: { fácil: 'nível fácil', difícil: 'nível difícil' }, sheet: 'folha ',
+    short: (g) => (/^\d/.test(g) ? g : lc(g)), inTitle: (g) => (/^\d/.test(g) ? new RegExp(g.charAt(0) + 'º\\s*ano', 'i') : g === 'Pré-escola' ? /pré-escola|educação infantil/i : /educação infantil/i),
+    who: (g) => 'para ' + (/^\d/.test(g) ? 'o ' + g : 'a ' + lc(g)),
+    free: () => 'Atividade para imprimir', plain: 'Atividade',
+    aim: 'Objetivo: ', aimable: /^\p{Lu}\p{Ll}*(?:ar|er|ir|or)(?:-se)?(?=[ ,.])[^:]+$/u, key: 'Com gabarito.', pdf: 'Baixe em PDF.', print: 'Baixe em PDF, pronto para copiar.', open: 'Para a sala de aula e para casa.',
+  },
 };
+/** the class as teachers write it: "Prima elementare" → "classe prima", "1.º de primaria" → "primer grado"; the last year before school by its own name */
+function itGrade(g) { return { 'Prima elementare': 'classe prima', 'Seconda elementare': 'classe seconda', 'Terza elementare': 'classe terza', Prescolare: '5 anni', 'Scuola dell\'infanzia': 'infanzia' }[g] || g; }
+function esGrade(g) { return { '1.º de primaria': 'primer grado', '2.º de primaria': 'segundo grado', '3.º de primaria': 'tercer grado', 'Kínder': '3° de preescolar', Preescolar: 'preescolar' }[g] || g; }
 /** the words with which the teacher page of a file calls its answers: the description may promise them only when one is there */
-const KEY_WORD = { fr: />\s*(?:Le )?Corrigé/i, nl: />\s*(?:De )?(?:Antwoorden|Oplossing)/i, no: />\s*(?:Fasit|Svar)\b/i, fi: />\s*(?:Vastaukset|Vastausavain|Ratkaisut)\b/i };
+const KEY_WORD = { fr: />\s*(?:Le )?Corrigé/i, nl: />\s*(?:De )?(?:Antwoorden|Oplossing)/i, no: />\s*(?:Fasit|Svar)\b/i, fi: />\s*(?:Vastaukset|Vastausavain|Ratkaisut)\b/i,
+  da: />\s*(?:Facit|Svar|Løsning(?:er)?)(?!\p{L})/iu, it: />\s*(?:Le )?(?:Soluzion[ei]|Risposte)\b/i, es: />\s*(?:Las )?(?:Respuestas|Soluciones|Clave de respuestas)\b/i, pt: />\s*(?:Gabarito|Respostas)\b/i };
 const hasKey = (locale, html) => !!(KEY_WORD[locale] && html && KEY_WORD[locale].test(html));
 const lc = (s) => (/^\p{Lu}(?:\p{Lu}|\d)/u.test(s) ? s : s.charAt(0).toLowerCase() + s.slice(1));   // CP, CE1 keep their capitals
 const len = (s) => [...s].length;

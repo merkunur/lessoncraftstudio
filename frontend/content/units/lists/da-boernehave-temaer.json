@@ -1,0 +1,5615 @@
+{
+ "$comment": "Theme year of vuggestue and børnehave (3 to 5 years, band P): 40 themes of one week, August to July, authored 2026-12-28 on Den styrkede pædagogiske læreplan (DPL); the five maths weeks of da-math-p.json stand in the same order (`plans.P`). `pages` = published Danish pages; `copies` = [copy, age] of a type that has no Danish page yet; `needs` = a new page type (NEEDS table). `lines` = goals of the læreplan the activity works on; `goal` = what the adult does. `uge` is the frame of the week: samling (circle time), remse (own rhyme or an old song by its title), ude (outdoors), leg (role play), haender (crafts), bog (book talk), kig (what the adult notices, never a test), pas (safety and care). Plan: docs/daily-teaching-system/year/YEAR-ADAPT.da.themes.md.",
+ "plans": {
+  "P": [
+   "dap-velkommen",
+   "dap-mig",
+   "dap-venner",
+   "dap-mat-tal-i-leg",
+   "dap-host",
+   "dap-skov",
+   "dap-skovdyr",
+   "dap-regn",
+   "dap-mat-former-byggeri",
+   "dap-mad",
+   "dap-hjaelp",
+   "dap-moerke",
+   "dap-mat-moenstre",
+   "dap-familie",
+   "dap-ret",
+   "dap-nisser",
+   "dap-lucia",
+   "dap-jul",
+   "dap-vinter",
+   "dap-kanselv",
+   "dap-fugle",
+   "dap-rummet",
+   "dap-foelelser",
+   "dap-fastelavn",
+   "dap-mat-stor-lille-tung-let",
+   "dap-krop",
+   "dap-sprog",
+   "dap-sund",
+   "dap-musik",
+   "dap-foraar",
+   "dap-paaske",
+   "dap-eventyr",
+   "dap-affald",
+   "dap-gaard",
+   "dap-farvel",
+   "dap-froe",
+   "dap-forskere",
+   "dap-mat-butik-spil",
+   "dap-smaakryb",
+   "dap-trafik",
+   "dap-egenuge",
+   "dap-flag",
+   "dap-vand",
+   "dap-strand",
+   "dap-sommer"
+  ]
+ },
+ "units": [
+  {
+   "id": "dap-velkommen",
+   "slug": "velkommen-i-boernehaven",
+   "title": "Velkommen i børnehaven",
+   "grade": "P",
+   "subject": "theme",
+   "month": "August",
+   "metaTitle": "Velkommen i børnehaven: tema om opstart, 3–5 år",
+   "metaDescription": "Opstart i børnehaven: {L} aktiviteter om navne, min egen krog, hvem der er her i dag, håndvask og vejen til gyngen, så nye børn hurtigt finder sig til rette.",
+   "weeks": 1,
+   "why": "I august er der nye børn og måske nye voksne på stuen, og alle leder efter deres plads.",
+   "uge": {
+    "samling": "Bolden ruller rundt i kredsen. Den, der får bolden, siger sit navn, vinker eller sender bare bolden videre.",
+    "remse": "Hej til dig, og hej til mig, / kom, så viser jeg dig vej.",
+    "ude": "Vi går en runde på legepladsen og finder lågen, vandhanen og gyngerne. Hvor langt må man gå?",
+    "leg": "Køkkenhjørnet står klar med kendte ting, så et nyt barn kan lege med uden at sige noget.",
+    "haender": "Alle laver et håndtryk på det samme store papir. Det bliver stuens træ.",
+    "bog": "Den lille bog »På legepladsen« og bagefter en tur ud for at finde de samme ting.",
+    "kig": "Hvem søger en voksen, hvem ser til, og hvem leger allerede? Skriv ned, hvad der trøstede barnet.",
+    "pas": "Lågen åbnes kun af en voksen. De voksne tæller børnene, hver gang vi skifter sted."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-velkommen",
+     "title": "På legepladsen: vi læser og finder",
+     "goal": "Vi læser bogen to gange og går bagefter ud og finder gyngen og sandkassen sammen med barnet.",
+     "activity": "Hvad fandt du først på legepladsen, da du var ny?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-palegepladsen",
+      "miniboeger-k631-palegepladsen"
+     ],
+     "titles": {
+      "miniboeger-k629-palegepladsen": "Minibog: På legepladsen",
+      "miniboeger-k631-palegepladsen": "Læs og snak: På legepladsen"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:greet-ask-and-tell",
+     "id": "tema-velkommen",
+     "title": "Hej, hvad hedder du?",
+     "goal": "Vi hilser på hvert barn på barnets egen måde: med ord, et vink, et tegn eller på barnets eget sprog.",
+     "activity": "To dukker hilser på hinanden. Hvad siger de?",
+     "types": [
+      "K-922"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.2.3",
+      "DPL.3.2",
+      "DPL.2.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "tema-velkommen",
+     "title": "Hvem er her, og hvem mangler i dag?",
+     "goal": "Vi nævner også dem, der er syge eller har fri, så alle ved, at de hører til.",
+     "activity": "Læg et billede i kurven for hvert barn, der er kommet.",
+     "types": [
+      "K-157"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.2.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:my-coat-hook",
+     "id": "tema-velkommen",
+     "title": "Min krog og mit billede",
+     "goal": "Vi hjælper barnet med at finde sin krog og bliver stående, mens det hænger sine ting op.",
+     "activity": "Bamsen kan ikke finde sin krog. Hvem vil hjælpe den?",
+     "types": [
+      "K-149"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.3.5",
+      "DPL.2.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:hygiene-habits",
+     "id": "tema-velkommen",
+     "title": "Vi vasker hænder",
+     "goal": "Vi vasker selv hænder ved siden af barnet og siger højt, hvad vi gør.",
+     "activity": "Vask dukkens hænder i et fad med vand og sæbe.",
+     "types": [
+      "K-382"
+     ],
+     "pages": [
+      "hygiejne-og-gode-vaner-k382"
+     ],
+     "lines": [
+      "DPL.4.1",
+      "DPL.4.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-velkommen",
+     "title": "Vejen til gyngen",
+     "goal": "Vi går vejen med barnet ude, før nogen følger den på papiret.",
+     "activity": "Løb, list og gå baglæns hen til gyngen.",
+     "types": [
+      "K-406"
+     ],
+     "pages": [
+      "labyrintopgaver-let-k406-4"
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-mig",
+   "slug": "det-er-mig-boernehave",
+   "title": "Det er mig",
+   "grade": "P",
+   "subject": "theme",
+   "month": "August",
+   "metaTitle": "Det er mig: tema om barnet selv i børnehaven, 3–5 år",
+   "metaDescription": "Tema om mig selv i børnehaven: {L} aktiviteter med spejl, yndlingsting, mit værelse og min egen krop, hvor hvert barn viser, hvem det er, på sin egen måde.",
+   "weeks": 1,
+   "why": "Når hverdagen er kommet i gang, skal hvert barn kunne ses som sig selv.",
+   "uge": {
+    "samling": "Et spejl går rundt. Hver af os ser i det og viser eller siger én ting, vi godt kan lide.",
+    "remse": "Jeg har en næse, jeg har en mund, / jeg har en mave, der er rund.",
+    "ude": "Læg jer på fliserne, og tegn rundt om hinanden med kridt. Giv figurerne øjne af sten.",
+    "leg": "Fotografen: en stol, et kamera af pap, og man spørger altid først, om man må tage billedet.",
+    "haender": "Selvportræt på tre måder i løbet af ugen: tegnet, formet i ler og som skygge på væggen.",
+    "bog": "»Mit værelse«: hvad ville du selv vise frem dér, hvor du sover?",
+    "kig": "Hvad fortæller barnet om af sig selv? Skriv barnets egne ord ned, og hæng dem op ved tegningen.",
+    "pas": "Vi sammenligner ikke børns krop, hud, hår eller måde at tale på, som om noget var bedre."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-mig",
+     "title": "Mit værelse: her sover jeg",
+     "goal": "Vi læser langsomt og giver barnet tid til at fortælle om det sted, hvor det selv sover.",
+     "activity": "Byg et lille værelse i en skotøjsæske.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-mitvaerelse",
+      "miniboeger-k631-mitvaerelse"
+     ],
+     "titles": {
+      "miniboeger-k629-mitvaerelse": "Minibog: Mit værelse",
+      "miniboeger-k631-mitvaerelse": "Læs og snak: Mit værelse"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:all-about-me-personal",
+     "id": "tema-mig",
+     "title": "Det kan jeg godt lide",
+     "goal": "Vi skriver barnets egne ord ved siden af tegningen uden at rette dem.",
+     "activity": "Hent noget på stuen, som du godt kan lide, og vis det.",
+     "types": [
+      "K-323"
+     ],
+     "pages": [
+      "alt-om-mig-k323-2"
+     ],
+     "lines": [
+      "DPL.1.M1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:human-body",
+     "id": "tema-mig",
+     "title": "Hvor mange næser har jeg?",
+     "goal": "Vi rører ved næse, ører og knæ på os selv og tæller højt sammen med børnene.",
+     "activity": "Rør ved to af noget på din krop. Og én af noget!",
+     "types": [
+      "K-360"
+     ],
+     "pages": [
+      "kroppens-dele-k360"
+     ],
+     "lines": [
+      "DPL.4.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:me-and-a-friend",
+     "id": "tema-mig",
+     "title": "Her er jeg, og her er du",
+     "goal": "Vi finder ord for det, der er ens, og det, der er forskelligt, og bruger de samme ord om alle.",
+     "activity": "To og to foran spejlet: Hvad har I begge to?",
+     "types": [
+      "K-750"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.M1",
+      "DPL.2.M2",
+      "DPL.1.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:human-body",
+     "id": "tema-mig",
+     "title": "Mit ansigt i spejlet",
+     "goal": "Vi sidder ved spejlet sammen med barnet og lader det tegne det, det selv ser.",
+     "activity": "Lav et ansigt, og lad din ven lave det samme.",
+     "types": [
+      "K-344"
+     ],
+     "pages": [
+      "alt-om-mig-let-k344"
+     ],
+     "lines": [
+      "DPL.4.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-venner",
+   "slug": "venner-og-leg-boernehave",
+   "title": "Venner og leg",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Venner og leg: tema om venskab i børnehaven, 3–5 år",
+   "metaDescription": "Tema om venskab i børnehaven: {L} aktiviteter om at se på først og være med bagefter, spørge om lov til at lege med, sige gode ord og vise en leg til de andre.",
+   "weeks": 1,
+   "why": "I september finder børnene ud af, hvem de leger med, og hvordan man kommer ind i en leg.",
+   "uge": {
+    "samling": "To hånddukker leger. En tredje kommer. Hvad kan den gøre, hvis den gerne vil være med?",
+    "remse": "En kan gynge, to kan grave, / tre kan bygge i vores have.",
+    "ude": "Vi bygger én by i sandkassen, og vejene går hen til alles huse.",
+    "leg": "Legekassen: Gruppen vælger dagens leg med billedkort.",
+    "haender": "Et langt stykke papir, fire børn og fire pensler: Billedet er fælles, og ingen ejer et hjørne.",
+    "bog": "»En legeaftale«: Hvorfor vil Amina gerne blive?",
+    "kig": "Hvem står tit ved kanten af legen? Er barnet i gang med at se på, eller mangler det en vej ind? Gå selv med ind i legen.",
+    "pas": "En voksen er tæt på den frie leg og griber ind, hvis nogen bliver holdt udenfor."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-venner",
+     "title": "En legeaftale",
+     "goal": "Vi stopper ved døren i bogen og spørger, hvem barnet gerne vil åbne for.",
+     "activity": "Ring på døren, og leg, at der kommer besøg.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-enlegeaftale",
+      "miniboeger-k631-enlegeaftale"
+     ],
+     "titles": {
+      "miniboeger-k629-enlegeaftale": "Minibog: En legeaftale",
+      "miniboeger-k631-enlegeaftale": "Læs og snak: En legeaftale"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:kind-words",
+     "id": "tema-venner",
+     "title": "Gode ord og gode hænder",
+     "goal": "Vi siger selv det gode ord først og peger på det, når et barn hjælper et andet.",
+     "activity": "Klap en ven på ryggen, lige så let som en fjer.",
+     "types": [
+      "K-709"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.2.2",
+      "DPL.2.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:what-is-missing",
+     "id": "tema-venner",
+     "title": "Hvad er væk under tæppet?",
+     "goal": "Vi leger med på lige fod og gætter nogle gange forkert, så det er sjovt at prøve.",
+     "activity": "Tre ting ligger under et tæppe. Tag én væk.",
+     "types": [
+      "K-768"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:look-first-then-join",
+     "id": "tema-venner",
+     "title": "Kig først, vær med bagefter",
+     "goal": "Vi siger højt, at det er godt at se på først, og bliver hos barnet, til det selv vil videre.",
+     "activity": "Se på legen, stil dig ved siden af, spørg: Hvad vil du i dag?",
+     "needs": "da-theme-1",
+     "lines": [
+      "DPL.1.9",
+      "DPL.2.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:making-a-new-friend",
+     "id": "tema-venner",
+     "title": "Må jeg være med?",
+     "goal": "Vi øver sætningen med dukker og hjælper også dem, der bliver spurgt, med et godt svar.",
+     "activity": "Find på tre måder, man kan spørge på uden at sige noget.",
+     "types": [
+      "K-807"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.2.3",
+      "DPL.2.5",
+      "DPL.2.M1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "tema-venner",
+     "title": "Vis os en leg",
+     "goal": "Vi hjælper barnet med at vise legen med kroppen og siger »først« og »så«.",
+     "activity": "»Bro, bro brille« eller en leg, som barnet kender hjemmefra.",
+     "types": [
+      "K-086"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "DPL.2.5",
+      "DPL.3.M2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-host",
+   "slug": "aebler-og-hoest-boernehave",
+   "title": "Æbler og høst",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Æbler og høst i børnehaven: tema for september, 3–5 år",
+   "metaDescription": "Høsttema i børnehaven: {L} aktiviteter, hvor vi smager på æbler, tæller på høstbordet, koger æblemos, sorterer grøntsager og tegner et stort og et lille æble.",
+   "weeks": 1,
+   "why": "I september er æblerne modne, og alt kan mærkes, tælles, duftes til og smages.",
+   "uge": {
+    "samling": "Under et viskestykke ligger et æble, en gulerod og en kartoffel. Mærk efter, og gæt.",
+    "remse": "Æblet det hang på den øverste gren, / det faldt med et bump på den store sten.",
+    "ude": "Vi går efter høst i nabolaget: æbler, brombær, korn. Vi plukker kun dér, hvor vi har fået lov.",
+    "leg": "Torvebod: vej, pak og sælg grøntsager for legepenge.",
+    "haender": "Skær et æble over på tværs. Dyp det i maling, og find stjernen i midten.",
+    "bog": "»Frugt i skålen«: Hvor blev frugten af? Bogen siger det ikke.",
+    "kig": "Hvilke ord bruger barnet om smag, duft og form? Ingen er tvunget til at smage.",
+    "pas": "Se på allergilisten før smagning. En voksen skærer. Rå gulerod og hårdt æble gives i tynde skiver eller revet til de mindste, og vi sidder ned og spiser."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-host",
+     "title": "Frugt i skålen: hvor blev den af?",
+     "goal": "Vi læser og lader barnet finde på, hvem der har spist frugten. Alle gæt er gode.",
+     "activity": "Dæk en skål til. Hvad er der i, og hvad er væk?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-frugtiskalen",
+      "miniboeger-k631-frugtiskalen"
+     ],
+     "titles": {
+      "miniboeger-k629-frugtiskalen": "Minibog: Frugt i skålen",
+      "miniboeger-k631-frugtiskalen": "Læs og snak: Frugt i skålen"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "tema-host",
+     "title": "Grøntsager: mærk, og sig navnet",
+     "goal": "Vi lægger rigtige grøntsager ved siden af kortene og siger navnet, mens barnet mærker.",
+     "activity": "Find grøntsagen i posen kun med hænderne.",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "ordkort-med-billeder-let-grontsager-k324-89"
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:harvest-table-count",
+     "id": "tema-host",
+     "title": "Høstbordet: hvor mange er der?",
+     "goal": "Vi lægger samme slags sammen med børnene og spørger, hvordan de fandt ud af, hvor mange der er.",
+     "activity": "Læg kartoffel, gulerod, løg og æble i hver sin bunke.",
+     "types": [
+      "K-984"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "tema-host",
+     "title": "Vi koger æblemos",
+     "goal": "Vi står ved komfuret og lader børnene vaske, røre og fortælle, hvad der sker med æblerne.",
+     "activity": "Mærk på et råt æble og på den afkølede mos. Hvad er der sket?",
+     "types": [
+      "K-796"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.M2",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:fruit-vegetable",
+     "id": "tema-host",
+     "title": "Frugt eller grøntsag?",
+     "goal": "Vi sorterer rigtige ting først og taler om dem, vi er i tvivl om.",
+     "activity": "To kurve: en til frugt og en til grøntsager.",
+     "types": [
+      "K-202"
+     ],
+     "pages": [
+      "sorter-i-naturen-let-k202-2"
+     ],
+     "lines": [
+      "DPL.5.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-host",
+     "title": "Et stort æble og et lille",
+     "goal": "Vi tegner med store bevægelser i luften sammen med barnet, før blyanten kommer frem.",
+     "activity": "Tegn et kæmpe æble med hele armen og et bittelille med én finger.",
+     "types": [
+      "K-432"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k432-3"
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.4.M1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-skov",
+   "slug": "efteraar-i-skoven-boernehave",
+   "title": "Tur i skoven",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Efterår i skoven: tema for børnehaven, 3–5 år",
+   "metaDescription": "Efterårstema i børnehaven: {L} aktiviteter til skovturen med skovbingo, gåder om det, vi finder, svampe, vi kun kigger på, og egernets vej hen til koglen.",
+   "weeks": 1,
+   "why": "Bladene skifter farve, og hver tur viser noget nyt.",
+   "uge": {
+    "samling": "Rygsækken har noget med fra skoven. Hvor mon det kommer fra?",
+    "remse": "Træd på en gren: knæk, knæk, knæk! / Stå stille nu, for haren er væk.",
+    "ude": "Mindst én rigtig tur i skoven. Gruppen får sit eget træ, som vi hilser på hele året.",
+    "leg": "Hulen: grene, der ligger på jorden, bliver til vægge, og alle er med til at bære.",
+    "haender": "Kastanjedyr. En voksen laver hullerne, og barnet sætter pindene i.",
+    "bog": "En billedbog om en skovtur. Når de kommer: »Bladene falder«, »Egernet gemmer nødder« og »Kastanjer i lommen«.",
+    "kig": "Hvor stopper barnet selv op? Følg barnets fund og ikke jeres egen plan.",
+    "pas": "Bær og svampe: Vis dem til en voksen, og smag ikke på dem. Se efter flåter efter turen. En voksen har telefon, plaster og navneliste med."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:describe-and-say-more",
+     "id": "tema-skov",
+     "title": "Gæt, hvad jeg har i hånden",
+     "goal": "Vi beskriver tingen langsomt med to eller tre ord og lader barnet stille den næste gåde.",
+     "activity": "Den er brun og blank og har ligget i en piggeskal. Hvad er det?",
+     "types": [
+      "K-928"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.4",
+      "DPL.3.M2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:autumn-finds-sort",
+     "id": "tema-skov",
+     "title": "Hvad fandt vi i skoven?",
+     "goal": "Vi lader børnene selv finde på, hvordan fundene kan deles op, og skriver deres navne på bunkerne.",
+     "activity": "Læg fundene på et hvidt lagen. Hvad hører sammen?",
+     "types": [
+      "K-745"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.M1",
+      "DPL.5.2",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:mushroom-show-an-adult",
+     "id": "tema-skov",
+     "title": "Svampen: kig, og kald på en voksen",
+     "goal": "Vi øver det i skoven: jeg finder, jeg stopper, jeg kalder. Vi kommer hver gang.",
+     "activity": "Gem en stofsvamp. Hvad gør du, når du ser den?",
+     "types": [
+      "K-145"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:forest-bingo",
+     "id": "tema-skov",
+     "title": "Skovbingo",
+     "goal": "Vi går i børnenes tempo og er glade for det, de finder, også når det ikke er på arket.",
+     "activity": "Find noget blødt, noget gult og noget, der knækker.",
+     "types": [
+      "K-998"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.M1",
+      "DPL.5.2",
+      "DPL.5.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-skov",
+     "title": "Egernet leder efter koglen",
+     "goal": "Vi leger egern sammen med børnene, før nogen følger vejen med fingeren eller blyanten.",
+     "activity": "Gem en kogle på stuen. Hvem er egernet?",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintopgaver-let-k405-4"
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-skovdyr",
+   "slug": "skovens-dyr-boernehave",
+   "title": "Skovens dyr",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Skovens dyr: tema for børnehaven, 3–5 år",
+   "metaDescription": "Tema om skovens dyr i børnehaven: {L} aktiviteter om pindsvinet i haven, dyrenes hjem og skygger, hvordan dyrene gør klar til vinter, og hvordan ræven lister.",
+   "weeks": 1,
+   "why": "I oktober samler egernet nødder, og pindsvinet leder efter et sted at sove.",
+   "uge": {
+    "samling": "En voksen laver en lyd eller et spor. Hvilket dyr har været her?",
+    "remse": "Pindsvin, pindsvin, sov nu sødt, / under blade er det blødt.",
+    "ude": "Vi river blade sammen i et hjørne og lader bunken ligge. Måske flytter nogen ind.",
+    "leg": "Dyrehospital og dyrehuler under borde med tæpper over.",
+    "haender": "Et pindsvin af ler med pigge af små pinde.",
+    "bog": "»Pindsvinet i haven« og bagefter ud for at se på vores egen bladbunke.",
+    "kig": "Hvordan flytter barnet sig, når det er et dyr? Hvilke dyr vil det helst være?",
+    "pas": "Vi rører ikke ved vilde dyr. Et dyr, der er kommet til skade, viser vi til en voksen."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-skovdyr",
+     "title": "Pindsvinet i haven",
+     "goal": "Vi læser med lav stemme og lader barnet lege, hvordan pindsvinet pusler.",
+     "activity": "Pusl i bladene, og fald i søvn under dem.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-pindsvinetihaven",
+      "miniboeger-k631-pindsvinetihaven"
+     ],
+     "titles": {
+      "miniboeger-k629-pindsvinetihaven": "Minibog: Pindsvinet i haven",
+      "miniboeger-k631-pindsvinetihaven": "Læs og snak: Pindsvinet i haven"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "tema-skovdyr",
+     "title": "Hvem har den skygge?",
+     "goal": "Vi leger skyggeleg med hænder og dyr på væggen, før vi ser på arket.",
+     "activity": "Hold et legetøjsdyr op foran lampen. Hvem er det?",
+     "types": [
+      "K-057"
+     ],
+     "pages": [
+      "find-par-skovdyr-k057-5"
+     ],
+     "lines": [
+      "DPL.5.12"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "tema-skovdyr",
+     "title": "Hvem bor hvor?",
+     "goal": "Vi leder efter rigtige huller, reder og spind ude og undrer os over, hvem der bor der.",
+     "activity": "Byg et hjem til et af legetøjsdyrene.",
+     "types": [
+      "K-383"
+     ],
+     "pages": [
+      "dyrs-levesteder-k383"
+     ],
+     "lines": [
+      "DPL.5.2",
+      "DPL.5.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animals-prepare-for-winter",
+     "id": "tema-skovdyr",
+     "title": "Dyrene gør klar til vinter",
+     "goal": "Vi fortæller, hvem der sover, hvem der samler, og hvem der flyver væk, mens børnene leger det.",
+     "activity": "Sov som pindsvinet, saml som egernet, flyv som storken.",
+     "types": [
+      "K-963"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.3",
+      "DPL.5.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "tema-skovdyr",
+     "title": "List som ræven, hop som haren",
+     "goal": "Vi er selv med på gulvet og bruger verberne højt, mens vi bevæger os.",
+     "activity": "List forbi den sovende bjørn, uden at den vågner.",
+     "types": [
+      "K-935"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "DPL.3.4",
+      "DPL.4.9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-regn",
+   "slug": "regn-og-blaest-boernehave",
+   "title": "Regn og blæst",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Regn og blæst: efterårstema i børnehaven, 3–5 år",
+   "metaDescription": "Tema om efterårsvejr i børnehaven: {L} aktiviteter med vandpytter, spande i regnen, drager og papirstykker i vinden, vejrkort og historien om en paraply.",
+   "weeks": 1,
+   "why": "I oktober skifter vejret tit flere gange på en dag, og vandpytterne er tilbage.",
+   "uge": {
+    "samling": "Et barn kigger ud ad vinduet og fortæller, hvordan vejret er, og hvad vi skal have på.",
+    "remse": "Dryp på hat og dryp på sko, / vi hopper i pytten, vi to.",
+    "ude": "Ud i regntøj. Hvilken pyt er dybest? Mål med en pind.",
+    "leg": "Vejrudsigten: en ramme af pap er fjernsynet, og børnene fortæller om vejret.",
+    "haender": "Tegn med vandfarve på vådt papir, og se farverne løbe sammen.",
+    "bog": "»Det blæser«: Hvem kan lide blæst i bogen? Når den kommer: »En drage i luften«.",
+    "kig": "Hvad gør barnet igen og igen i vandpytten? Giv tid til netop det.",
+    "pas": "Vi går ind, når det tordner. En drage flyver på en åben plads langt fra ledninger. Lange snore pakkes væk."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-regn",
+     "title": "Det blæser!",
+     "goal": "Vi puster på siderne i bogen og lader barnet være vinden, mens vi læser.",
+     "activity": "Løb med et stofbånd i vinden.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-detblaeser",
+      "miniboeger-k631-detblaeser"
+     ],
+     "titles": {
+      "miniboeger-k629-detblaeser": "Minibog: Det blæser!",
+      "miniboeger-k631-detblaeser": "Læs og snak: Det blæser!"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "tema-regn",
+     "title": "Hvor meget regn er der i spanden?",
+     "goal": "Vi stiller spande og skåle ud sammen med børnene og ser til dem hver dag.",
+     "activity": "Hæld regnvandet fra spanden op i kopper. Hvor mange bliver det?",
+     "types": [
+      "K-885"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.9",
+      "DPL.5.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-temperature",
+     "id": "tema-regn",
+     "title": "Hvordan er vejret i dag?",
+     "goal": "Vi går ud og mærker vejret på kinderne, før vi vælger tegnet.",
+     "activity": "Hæng dagens vejrtegn op ved døren.",
+     "types": [
+      "K-356"
+     ],
+     "pages": [
+      "vejrsymboler-let-k356-2"
+     ],
+     "lines": [
+      "DPL.5.3",
+      "DPL.5.M2",
+      "DPL.5.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:wind-watch",
+     "id": "tema-regn",
+     "title": "Hvad kan vinden flytte?",
+     "goal": "Vi lader børnene gætte først og prøver det sammen ude. Et forkert gæt er også et fund.",
+     "activity": "Læg en fjer, et blad og en sten på muren. Hvad sker der?",
+     "types": [
+      "K-688"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.8",
+      "DPL.5.M2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-regn",
+     "title": "Dragen og de krøllede snore",
+     "goal": "Vi laver store sving med bånd og arme sammen med barnet, før vi tegner.",
+     "activity": "Tegn krøller i vandpytten med en pind.",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k424-6"
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.4.M1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-mad",
+   "slug": "mad-fra-jord-til-bord-boernehave",
+   "title": "Mad fra jord til bord",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Mad fra jord til bord: tema for børnehaven, 3–5 år",
+   "metaDescription": "Madtema i børnehaven: {L} aktiviteter, hvor vi koger suppe, smører rugbrød, vejer grøntsager på køkkenvægten, dækker bord og ser, hvor maden kommer fra.",
+   "weeks": 1,
+   "why": "Kartofler, kål og rødder er i sæson, og et rigtigt køkken er det bedste værksted.",
+   "uge": {
+    "samling": "Dagens grøntsag: Vi dufter, mærker og hører, hvordan den lyder, når den knækker.",
+    "remse": "Rør i gryden, rør igen, / smag på suppen, lille ven.",
+    "ude": "Vi graver kartofler op, eller vi går til grønthandleren og køber dem, vi skal bruge.",
+    "leg": "Restaurant med menukort af billeder, tjener og kok. Alle prøver alle roller.",
+    "haender": "Tryk med halve kartofler på en papirdug, som vi bruger til suppen.",
+    "bog": "»Vi koger suppe« og »Min madpakke«. Når den kommer: »Vi bager pizza«.",
+    "kig": "Hvem tør smage, dufte eller bare røre? Alt tæller, og ingen skal.",
+    "pas": "En voksen ved kniv, komfur og varm suppe. Se på allergilisten. Vask hænder, før vi laver mad."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-mad",
+     "title": "Vi koger suppe",
+     "goal": "Vi læser i køkkenet og har kartoffel og porre liggende på bordet.",
+     "activity": "Leg, at I koger suppe til alle bamserne.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-vikogersuppe",
+      "miniboeger-k631-vikogersuppe"
+     ],
+     "titles": {
+      "miniboeger-k629-vikogersuppe": "Minibog: Vi koger suppe",
+      "miniboeger-k631-vikogersuppe": "Læs og snak: Vi koger suppe"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:numbered-steps-how-to",
+     "id": "tema-mad",
+     "title": "Min rugbrødsmad, trin for trin",
+     "goal": "Vi smører sammen med barnet og siger »først«, »så« og »til sidst«, mens vi gør det.",
+     "activity": "Fortæl en voksen, hvordan hun skal smøre din mad.",
+     "types": [
+      "K-947"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:kitchen-scale",
+     "id": "tema-mad",
+     "title": "Køkkenvægten: hvad er tungest?",
+     "goal": "Vi stiller en rigtig digital køkkenvægt frem og lader børnene løfte og gætte, før de vejer.",
+     "activity": "Løft en kartoffel og et løg. Læg dem så på vægten. Hvad viser den?",
+     "needs": "da-theme-2",
+     "lines": [
+      "DPL.5.10",
+      "DPL.5.11",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:shared-meal",
+     "id": "tema-mad",
+     "title": "Vi dækker bord sammen",
+     "goal": "Vi sidder med ved bordet, spiser det samme og lader børnene øse op selv.",
+     "activity": "To børn dækker bord. Er der noget til alle?",
+     "types": [
+      "K-969"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.2.6",
+      "DPL.2.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:from-the-farm-not-the-factory",
+     "id": "tema-mad",
+     "title": "Hvor kommer maden fra?",
+     "goal": "Vi følger én ting baglæns sammen med børnene: fra tallerkenen til marken.",
+     "activity": "Hvad har vokset i jorden af det, vi spiser i dag?",
+     "types": [
+      "K-094"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-mad",
+     "title": "Banan og kirsebær: se først, tegn så",
+     "goal": "Vi ser på den rigtige frugt sammen med barnet og følger kanten med fingeren.",
+     "activity": "Form en banan af modellervoks.",
+     "types": [
+      "K-420"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k420-2"
+     ],
+     "lines": [
+      "DPL.3.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-hjaelp",
+   "slug": "hvem-hjaelper-os-boernehave",
+   "title": "Hvem hjælper os?",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Hvem hjælper os? Tema om brandbil og 1-1-2, 3–5 år",
+   "metaDescription": "Tema om dem, der hjælper: {L} aktiviteter om brandbilen, brandfolkenes udstyr, at ringe 1-1-2 sammen med en voksen og alle de jobs, som børnene ser omkring sig.",
+   "weeks": 1,
+   "why": "Børn leger redning hele året. En uge om hjælp viser, at der altid er nogen at spørge.",
+   "uge": {
+    "samling": "En kuffert med en ting fra et job: en hjelm, en grydeske, en postpose. Hvem bruger den?",
+    "remse": "Babu, babu, hvem kører der? / Det er dem, der hjælper os her.",
+    "ude": "Vi går en tur og hilser på skraldemanden, buschaufføren og hende, der fejer.",
+    "leg": "Brandstation: slanger af reb, en telefon og en liste over udrykninger. Alle skiftes til at være den, der får hjælp.",
+    "haender": "Byg en stor brandbil af kasser, som mange kan sidde i.",
+    "bog": "»Biler på vejen«. Når den kommer: »Brandbilen«.",
+    "kig": "Hvem vil helst redde, og hvem vil gerne reddes? Hjælp børnene med at bytte.",
+    "pas": "Vi øver opkaldet på en legetelefon uden strøm. Tændstikker og lightere hører til hos de voksne."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-hjaelp",
+     "title": "Biler på vejen",
+     "goal": "Vi læser og laver bilernes lyde sammen, og så går vi ud og ser, hvem der kører forbi.",
+     "activity": "Hvilken bil hørte vi, før vi så den?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-bilerpavejen",
+      "miniboeger-k631-bilerpavejen"
+     ],
+     "titles": {
+      "miniboeger-k629-bilerpavejen": "Minibog: Biler på vejen",
+      "miniboeger-k631-bilerpavejen": "Læs og snak: Biler på vejen"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:category-sort",
+     "id": "tema-hjaelp",
+     "title": "Cykler for sig og kanoer for sig",
+     "goal": "Vi parkerer rigtige legebiler sammen med børnene og lader dem bestemme, hvad der skal stå sammen.",
+     "activity": "Lav to parkeringspladser med malertape på gulvet.",
+     "types": [
+      "K-042"
+     ],
+     "pages": [
+      "sorter-i-grupper-koretojer-k042"
+     ],
+     "lines": [
+      "DPL.5.11",
+      "DPL.3.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:fire-brigade-kit",
+     "id": "tema-hjaelp",
+     "title": "Hvad bruger brandfolkene?",
+     "goal": "Vi siger »brandfolk« og lader alle prøve hjelmen og begge roller i legen.",
+     "activity": "Tag hjelm og jakke på, og rul slangen ud.",
+     "types": [
+      "K-994"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.3.4",
+      "DPL.1.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:emergency-112",
+     "id": "tema-hjaelp",
+     "title": "Vi øver at ringe 1-1-2",
+     "goal": "Vi øver roligt: hvem ringer, hvor er vi, hvad er der sket. Vi skræmmer ikke.",
+     "activity": "Leg, at bamsen er faldet. Hvad siger du i telefonen?",
+     "types": [
+      "K-970"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.2",
+      "DPL.2.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:community-helpers",
+     "id": "tema-hjaelp",
+     "title": "Hvem bruger hvad?",
+     "goal": "Vi viser rigtigt værktøj og fortæller, at alle slags mennesker kan have alle slags jobs.",
+     "activity": "Hvem kender en, der bruger en stige?",
+     "types": [
+      "K-213"
+     ],
+     "pages": [
+      "find-par-i-naturen-let-k213-6"
+     ],
+     "lines": [
+      "DPL.3.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-hjaelp",
+     "title": "Hen til brandbilen",
+     "goal": "Vi laver en bane på gulvet, som barnet kan køre på, før det følger vejen på papiret.",
+     "activity": "Kør brandbilen rundt om stolene og frem til branden.",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintopgaver-let-k405-8"
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-moerke",
+   "slug": "lys-i-moerket-boernehave",
+   "title": "Lys i mørket",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Lys i mørket: tema om lys, skygge og refleks, 3–5 år",
+   "metaDescription": "Novembertema i børnehaven: {L} aktiviteter med lommelygte, skygger på væggen, reflekser, dag og nat og uglen, der flyver hjem, når det er blevet mørkt.",
+   "weeks": 1,
+   "why": "I november er det mørkt, når mange børn kommer, og når de går hjem.",
+   "uge": {
+    "samling": "Lyset slukkes et øjeblik, og alle, der har lyst, er stille. Så tænder vi én lampe.",
+    "remse": "Lille lys, lys for mig, / så kan jeg finde den rigtige vej.",
+    "ude": "En tur i skumringen med lommelygter og reflekser. Hvem lyser, når vi lyser på dem?",
+    "leg": "En hule under bordet, hvor man selv tænder og slukker sin lygte.",
+    "haender": "Lav et vinduesbillede af silkepapir, og hæng det dér, hvor solen kommer ind.",
+    "bog": "»Min cykel« om hjelm og refleks. Når den kommer: »Kan du se mig?«.",
+    "kig": "Er mørket sjovt eller for meget for barnet? Barnet bestemmer selv, om lyset skal være tændt.",
+    "pas": "Ingen lyser andre i øjnene. Refleksen skal hænge, så den kan ses, og ikke gemmes under jakken."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-moerke",
+     "title": "Min cykel: hjelm og refleks",
+     "goal": "Vi læser og leder bagefter efter reflekser på vores eget tøj sammen med barnet.",
+     "activity": "Lys på alle jakkerne i garderoben. Hvad blinker?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-mincykel",
+      "miniboeger-k631-mincykel"
+     ],
+     "titles": {
+      "miniboeger-k629-mincykel": "Minibog: Min cykel",
+      "miniboeger-k631-mincykel": "Læs og snak: Min cykel"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:day-night",
+     "id": "tema-moerke",
+     "title": "Dag eller nat?",
+     "goal": "Vi taler om barnets egen dag: Hvad gør vi, når det er lyst, og hvad gør vi, når det er mørkt?",
+     "activity": "»Dag!«: alle danser. »Nat!«: alle sover.",
+     "types": [
+      "K-208"
+     ],
+     "pages": [
+      "sorter-i-naturen-let-k208-2"
+     ],
+     "lines": [
+      "DPL.5.3",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:be-seen",
+     "id": "tema-moerke",
+     "title": "Bliv set: hvem lyser i mørket?",
+     "goal": "Vi går ud i mørket sammen med børnene og prøver, hvad man kan se, og hvad man ikke kan se.",
+     "activity": "Hæng en hvid, en sort og en bluse med refleks op. Lys!",
+     "types": [
+      "K-997"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.4.1",
+      "DPL.5.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:flashlight-shadows",
+     "id": "tema-moerke",
+     "title": "Skygger på væggen",
+     "goal": "Vi giver børnene lygten og venter, til de selv opdager, at skyggen bliver stor og lille.",
+     "activity": "Gå tæt på lampen, og gå langt væk. Hvad gør skyggen?",
+     "types": [
+      "K-967"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.8",
+      "DPL.5.M2",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-moerke",
+     "title": "Uglen flyver hjem",
+     "goal": "Vi flyver selv gennem stuen med langsomme vinger, før vi følger uglens vej.",
+     "activity": "Flyv uden en lyd fra væg til væg.",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintopgaver-let-k405-7"
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-familie",
+   "slug": "hjemme-hos-os-boernehave",
+   "title": "Hjemme hos os",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Familie og hjem: tema for børnehaven, 3–5 år",
+   "metaDescription": "Tema om familie i børnehaven: {L} aktiviteter om, hvem der bor hjemme hos mig, forskellige familier, det, vi plejer at gøre derhjemme, og et hus af former.",
+   "weeks": 1,
+   "why": "Mørke eftermiddage hører til derhjemme. Børnene tager deres hjem med ind på stuen.",
+   "uge": {
+    "samling": "Vi ser på et billede hjemmefra, som et barn har med. Barnet bestemmer selv, hvad det vil fortælle.",
+    "remse": "Stor og lille, gammel og ny, / alle kan bo i vores by.",
+    "ude": "Vi går forbi de huse, nogle af børnene bor i, og ser på døre, trapper og altaner.",
+    "leg": "Familieleg med mange slags dukker. Børnene bestemmer, hvem der bor sammen.",
+    "haender": "Byg jeres hjem af kasser og stof. Alle hjemmene står på samme gade.",
+    "bog": "»Min familie« og »Vi besøger farmor«: Hvem tæller med i din familie?",
+    "kig": "Hvem taler barnet om? Spørg åbent, og sig aldrig »din mor og far« til hele gruppen.",
+    "pas": "Et barn må gerne lade være med at fortælle. Børn med to hjem eller plejefamilie tegner dem, de selv vælger."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-familie",
+     "title": "Min familie",
+     "goal": "Vi læser og spørger, hvem barnet selv tæller med, også dyr og dem, der bor langt væk.",
+     "activity": "Dæk op i dukkekrogen til alle i familien.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-minfamilie",
+      "miniboeger-k631-minfamilie"
+     ],
+     "titles": {
+      "miniboeger-k629-minfamilie": "Minibog: Min familie",
+      "miniboeger-k631-minfamilie": "Læs og snak: Min familie"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-how-many",
+     "id": "tema-familie",
+     "title": "Hvem bor hjemme hos mig?",
+     "goal": "Vi lader barnet tegne først og tæller derefter sammen med det. To hjem er også et svar.",
+     "activity": "Én klods for hver, der bor hjemme hos dig.",
+     "types": [
+      "K-343"
+     ],
+     "pages": [
+      "alt-om-mig-k343"
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:many-kinds-of-families",
+     "id": "tema-familie",
+     "title": "Familier er forskellige",
+     "goal": "Vi nævner mange slags familier, som om det var hverdag, for det er det.",
+     "activity": "Find en dukke til hver i en familie, du selv finder på.",
+     "types": [
+      "K-714"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.6.M1",
+      "DPL.6.11",
+      "DPL.2.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:family-traditions",
+     "id": "tema-familie",
+     "title": "Sådan gør vi hjemme hos os",
+     "goal": "Vi fortæller selv om noget, vi gør derhjemme, og lytter lige så nysgerrigt til børnenes.",
+     "activity": "Hvad gør I altid, før I skal sove?",
+     "types": [
+      "K-978"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.6.M1",
+      "DPL.6.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-familie",
+     "title": "Et hus af former",
+     "goal": "Vi bygger huset af klodser eller papir sammen med barnet, før vi tegner det.",
+     "activity": "Læg et hus med pinde på gulvet, så stort, at du kan ligge i det.",
+     "types": [
+      "K-430"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k430-3"
+     ],
+     "lines": [
+      "DPL.3.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-ret",
+   "slug": "boern-har-rettigheder-boernehave",
+   "title": "Børn har rettigheder",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Børns rettigheder: tema og børnemøde, 3–5 år",
+   "metaDescription": "Tema om børns rettigheder i børnehaven: {L} aktiviteter med børnemøde, snakkepind og afstemning om dagens sang. FN's Børnekonvention har fødselsdag 20. november.",
+   "weeks": 1,
+   "why": "Den 20. november er det FN's Børnekonventions fødselsdag. Hos os betyder det, at børnene er med til at bestemme noget, der bliver til noget.",
+   "uge": {
+    "samling": "Børnemøde hver dag i denne uge: én ting at bestemme og en snakkepind, der går rundt.",
+    "remse": "Nu er det min tur, så er det din, / snakkepinden er fin, fin, fin.",
+    "ude": "Børnene bestemmer, hvor turen går hen. De vælger mellem to steder, som begge kan lade sig gøre.",
+    "leg": "Børnenes butik eller café, hvor børnene laver reglerne.",
+    "haender": "Hver tegner et blad med noget, som alle børn skal have. Bladene bliver til et træ.",
+    "bog": "En billedbog om et barn, der siger fra, og som de andre lytter til.",
+    "kig": "Hvem har ikke sagt noget endnu? Tilbyd en terning, et billede eller en hånd i vejret i stedet for ord.",
+    "pas": "Spørg kun om noget, som børnene virkelig kan bestemme, og hold aftalen samme dag."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:talk-rules",
+     "id": "tema-ret",
+     "title": "Én taler, de andre lytter",
+     "goal": "Vi venter selv på vores tur og spørger dem, der ikke har sagt noget, om de vil have pinden.",
+     "activity": "Den, der har snakkepinden, taler. Alle prøver.",
+     "types": [
+      "K-735"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.3",
+      "DPL.2.6",
+      "DPL.1.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:class-vote",
+     "id": "tema-ret",
+     "title": "Vi stemmer om dagens sang",
+     "goal": "Vi lader børnene stemme med sten og synger bagefter den sang, der fik flest.",
+     "activity": "Læg din sten ved billedet af den sang, du vil synge.",
+     "types": [
+      "K-726"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.5",
+      "DPL.6.8",
+      "DPL.1.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:rights-of-every-child",
+     "id": "tema-ret",
+     "title": "Det har alle børn ret til",
+     "goal": "Vi taler om leg, ro, hjælp og om at blive hørt med eksempler fra vores egen dag.",
+     "activity": "Hvor på stuen kan man hvile sig? Hvor kan man få hjælp?",
+     "types": [
+      "K-142"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.6.3",
+      "DPL.1.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:children-conference",
+     "id": "tema-ret",
+     "title": "Børnemødet: hvem har ikke sagt noget endnu?",
+     "goal": "Vi samler børnenes forslag i billeder og viser i de næste dage, hvad der blev til noget.",
+     "activity": "Slå med terningen: Tallet bestemmer, hvem der begynder.",
+     "types": [
+      "K-966"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.3",
+      "DPL.1.5",
+      "DPL.6.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:space-bubble",
+     "id": "tema-ret",
+     "title": "Boblen rundt om mig",
+     "goal": "Vi viser selv, at man spørger, før man giver et kram, og at et nej er helt i orden.",
+     "activity": "Gå rundt med en hulahopring om maven. Hvem må komme ind?",
+     "types": [
+      "K-710"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.4",
+      "DPL.6.3",
+      "DPL.1.8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-nisser",
+   "slug": "nisser-og-advent-boernehave",
+   "title": "Nisser og advent",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Nisser og advent i børnehaven: juletema, 3–5 år",
+   "metaDescription": "Decembertema i børnehaven: {L} aktiviteter med adventskrans, pebernødder, drillenisser, der hjælper i smug, og en nisse at farve, mens den voksne fortæller.",
+   "weeks": 1,
+   "why": "Fire søndage før jul begynder vi at tælle lys, og nissen flytter ind.",
+   "uge": {
+    "samling": "Nissen har lagt et lille brev med et billede af det, vi skal i dag.",
+    "remse": "Nissen lister på bløde tæer, / gæt engang, hvor nissen er!",
+    "ude": "Find grene og kogler til kransen. Læg lidt udenfor til fuglene.",
+    "leg": "Nisseværksted med gavepapir, tape og kasser, der kan pakkes ind og ud igen.",
+    "haender": "Musetrapper og kræmmerhuse af papir. De behøver ikke være lige.",
+    "bog": "En nissehistorie, fortalt med en hånddukke. Når den kommer: »Pebernødder«.",
+    "kig": "Hvem bliver træt af alt det, der skal ske? Behold den almindelige dag, og lav kun lidt ekstra.",
+    "pas": "Vi bruger lys med batteri på stuen. Pebernødder er hårde: Bag dem små og sprøde, og sid ned, mens I spiser. Ingen nødder."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:listen-and-follow-directions",
+     "id": "tema-nisser",
+     "title": "Lyt, og farv nissen",
+     "goal": "Vi siger én ting ad gangen og gentager den gerne.",
+     "activity": "»Nissen siger«: Hop, sæt dig, tag dig til næsen.",
+     "types": [
+      "K-933"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "DPL.3.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:advent-wreath-count",
+     "id": "tema-nisser",
+     "title": "Adventskransen: hvor mange lys er tændt?",
+     "goal": "Vi tænder lysene sammen med børnene og tæller højt, både dem, der er tændt, og dem, der venter.",
+     "activity": "Fire børn er lys. Rejs dig, når du bliver tændt.",
+     "types": [
+      "K-988"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.6.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "tema-nisser",
+     "title": "Vi bager pebernødder",
+     "goal": "Vi bager i små hold, så alle får dej mellem hænderne, og står selv ved ovnen.",
+     "activity": "Tril en pølse, klip den i små stykker, tril dem runde.",
+     "types": [
+      "K-987"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.11",
+      "DPL.6.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:helping-others",
+     "id": "tema-nisser",
+     "title": "Nissen hjælper i smug",
+     "goal": "Vi lægger mærke til, når nogen har brug for hjælp, og spørger børnene, hvad vi kan gøre.",
+     "activity": "Gør noget rart for en anden, uden at hun ser det.",
+     "types": [
+      "K-786"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.2.2",
+      "DPL.2.M1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-nisser",
+     "title": "Kagemanden og juletræet",
+     "goal": "Vi sidder ved siden af og taler om billedet. Det er helt fint kun at tegne lidt af det.",
+     "activity": "Tegn kuglerne på træet med fingermaling.",
+     "types": [
+      "K-429"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k429-4"
+     ],
+     "lines": [
+      "DPL.3.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-lucia",
+   "slug": "lucia-i-boernehaven",
+   "title": "Lucia",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Lucia i børnehaven: tema for 13. december, 3–5 år",
+   "metaDescription": "Luciatema i børnehaven: {L} aktiviteter til 13. december med luciaoptog, sangen i billeder, lyst og mørkt og roller til alle, der har lyst til at gå med.",
+   "weeks": 1,
+   "why": "Den 13. december går mange børnehaver i optog med lys og sang.",
+   "uge": {
+    "samling": "Vi går optoget igennem i ro. De, der ikke vil gå med, er med til at tænde lysene eller se på.",
+    "remse": "Et skridt, et skridt, vi går så småt, / lyset gør det mørke godt.",
+    "ude": "Gå en tur tidligt om morgenen eller sent på eftermiddagen, og tæl vinduer med lys.",
+    "leg": "Luciaoptog med bamser. Den lille kommer altid med.",
+    "haender": "Lav en krans af pap og grønt papir til en bamse eller til sig selv.",
+    "bog": "»Lucia«: Hvem kan I se i optoget?",
+    "kig": "Hvem vil gå forrest, hvem vil gå bagest, og hvem vil bare se på? Alle tre er med.",
+    "pas": "Kun lys med batteri i hænder og kranse. Ingen levende lys i nærheden af hår og kjortler."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-lucia",
+     "title": "Lucia med lys i håret",
+     "goal": "Vi læser i halvmørke og lader barnet tænde en lygte på hver side.",
+     "activity": "Gå meget langsomt med en lygte i hånden.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-lucia",
+      "miniboeger-k631-lucia"
+     ],
+     "titles": {
+      "miniboeger-k629-lucia": "Minibog: Lucia med lys i håret",
+      "miniboeger-k631-lucia": "Læs og snak: Lucia med lys i håret"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "tema-lucia",
+     "title": "Sangen i billeder",
+     "goal": "Vi synger sangen, vi plejer, og lader billederne hjælpe dem, der ikke kan alle ordene.",
+     "activity": "Syng højt, syng lavt, og nyn uden ord.",
+     "types": [
+      "K-155"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.6.4",
+      "DPL.6.2",
+      "DPL.4.M1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lucia-procession-count",
+     "id": "tema-lucia",
+     "title": "Luciaoptoget: hvor mange går med?",
+     "goal": "Vi stiller op sammen med børnene og tæller fra begge ender af rækken.",
+     "activity": "Stil bamserne op i et optog. Hvem går forrest?",
+     "types": [
+      "K-143"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.6.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:light-helps-us-see",
+     "id": "tema-lucia",
+     "title": "Lyst, halvmørkt og mørkt",
+     "goal": "Vi skruer ned for lyset sammen med børnene og spørger, hvad de stadig kan se.",
+     "activity": "Kig i en kasse med låg og et lille hul. Hvad ser du?",
+     "types": [
+      "K-898"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.8",
+      "DPL.5.M2",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:things-for-everyone",
+     "id": "tema-lucia",
+     "title": "Alle kan være Lucia",
+     "goal": "Vi spørger hvert barn, hvad det gerne vil være, og siger ja, uanset hvem der spørger.",
+     "activity": "Læg kjortler, kranse og stjerner frem. Prøv dem alle.",
+     "types": [
+      "K-103"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.2.M2",
+      "DPL.6.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-lucia",
+     "title": "Streger hen til træet og englen",
+     "goal": "Vi går stregerne på gulvet med tape, før barnet prøver med blyant.",
+     "activity": "Gå på en snoet linje med noget i hænderne.",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "skriveforberedende-oevelser-let-jul-k236-29"
+     ],
+     "lines": [
+      "DPL.3.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-jul",
+   "slug": "jul-og-familiernes-fester-boernehave",
+   "title": "Jul og familiernes fester",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Jul i børnehaven: tema om jul og fester, 3–5 år",
+   "metaDescription": "Juletema i børnehaven: {L} aktiviteter om juleaften, julens ord, klokker og sløjfer og de fester, som familierne på stuen selv holder i løbet af året.",
+   "weeks": 1,
+   "why": "Jul fylder meget lige nu. Nogle familier holder ikke jul, og de fortæller om deres egne fester.",
+   "uge": {
+    "samling": "Vi lægger ét billede fra en fest hjemme hos os i midten. Hvad laver de på billedet?",
+    "remse": "»Nu er det jul igen« (gammel julesang), mens vi går i kæde gennem hele huset.",
+    "ude": "Pynt et træ ude med skiver af æble og et neg havre til fuglene.",
+    "leg": "Pak ind og pak ud: En rigtig ting i papir er sjov mange gange.",
+    "haender": "Flet et stort julehjerte af stofstrimler, to børn sammen.",
+    "bog": "»Juleaften«: Hvem er gaven til? Når den kommer: »Julehjertet« til højtlæsning.",
+    "kig": "Hvordan har børnene det med at vente? Giv de urolige noget at bruge kroppen til.",
+    "pas": "Spørg familierne, før du fortæller om deres fest. Intet barn skal forklare en religion eller et land."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-jul",
+     "title": "Juleaften",
+     "goal": "Vi læser og fortæller, at nogle danser om træet, og at andre gør noget helt andet.",
+     "activity": "Pak en gave ind til en bamse. Hvad er der i?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-juleaften",
+      "miniboeger-k631-juleaften"
+     ],
+     "titles": {
+      "miniboeger-k629-juleaften": "Minibog: Juleaften",
+      "miniboeger-k631-juleaften": "Læs og snak: Juleaften"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "tema-jul",
+     "title": "Julens ord",
+     "goal": "Vi gemmer kortene rundt omkring og siger ordet sammen med barnet, når det finder et.",
+     "activity": "Find snemanden og sækken.",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "ordkort-med-billeder-let-jul-k324-29"
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "tema-jul",
+     "title": "Klokken, der er størst",
+     "goal": "Vi stiller rigtige ting op i en række og lader barnet bytte om, så vi andre skal gætte.",
+     "activity": "Tre små sokker og én stor. Hvem bor i den?",
+     "types": [
+      "K-044"
+     ],
+     "pages": [
+      "find-forskellen-let-jul-k044-3"
+     ],
+     "lines": [
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:festivals-of-the-world",
+     "id": "tema-jul",
+     "title": "Fester i vores familier",
+     "goal": "Vi fortæller om fester, som familierne selv har fortalt os om, og glæder os med dem alle.",
+     "activity": "Hvad spiser man til jeres fest? Tegn det.",
+     "types": [
+      "K-965"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.6.11",
+      "DPL.6.M1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-jul",
+     "title": "Juletræet og koppen med kakao",
+     "goal": "Vi tegner med i hjørnet af vores eget papir, så det bliver en hyggestund og ikke en opgave.",
+     "activity": "Drik kakao, og tegn med fingeren i duggen på ruden.",
+     "types": [
+      "K-429"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k429-2"
+     ],
+     "lines": [
+      "DPL.3.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-vinter",
+   "slug": "vinter-sne-og-is-boernehave",
+   "title": "Sne, is og frost",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Vinter i børnehaven: tema om sne, is og frost, 3–5 år",
+   "metaDescription": "Vintertema i børnehaven: {L} aktiviteter om is, der smelter, spor i sne og mudder, snemanden i tre billeder og kælken på vej hjem til hytten.",
+   "weeks": 1,
+   "why": "Januar er den kolde måned. Nogle år kommer sneen, andre år laver vi selv is.",
+   "uge": {
+    "samling": "En isklump går rundt i kredsen. Hvordan føles den, og hvad bliver den til?",
+    "remse": "Kold er næse, kold er kind, / skynd dig i din flyverdragt ind.",
+    "ude": "Er der rim, is på pytten eller sne? Er der ingen af delene, så sæt vand ud og vent til i morgen.",
+    "leg": "Varm-op-café med tæpper og kakao i dukkekrogen.",
+    "haender": "Frys små fund ind i vand, og mal på isen med pensel.",
+    "bog": "»Det sner«: Hvad gør du først, når det sner?",
+    "kig": "Hvem fryser uden at sige det? Mærk på hænder og nakke.",
+    "pas": "Vi går aldrig ud på isen på en sø. Kælkebakken må ikke ende ved vej eller vand. Hjelm på, når vi kælker."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-vinter",
+     "title": "Det sner!",
+     "goal": "Vi læser og lader barnet være den på kælken med lyde og hele kroppen.",
+     "activity": "Kør på kælk på en pude ned ad madrassen.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-detsner",
+      "miniboeger-k631-detsner"
+     ],
+     "titles": {
+      "miniboeger-k629-detsner": "Minibog: Det sner!",
+      "miniboeger-k631-detsner": "Læs og snak: Det sner!"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:story-sequencing",
+     "id": "tema-vinter",
+     "title": "Snemanden: først, så, til sidst",
+     "goal": "Vi bygger en snemand af sne, ler eller papkugler sammen, før vi lægger billederne.",
+     "activity": "Rul tre kugler af modellervoks. Hvem skal nederst?",
+     "types": [
+      "K-381"
+     ],
+     "pages": [
+      "billedserier-let-k381-9"
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:snow-ice-melt",
+     "id": "tema-vinter",
+     "title": "Hvor smelter isen først?",
+     "goal": "Vi spørger, hvor børnene tror, isen smelter først, og stiller den så netop dér.",
+     "activity": "En isterning i hånden, en i vindueskarmen, en i sneen.",
+     "types": [
+      "K-747"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.M2",
+      "DPL.5.1",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:snow-tracks",
+     "id": "tema-vinter",
+     "title": "Spor i sne og mudder",
+     "goal": "Vi går langsomt efter sporet sammen med børnene og gætter højt.",
+     "activity": "Lav dine egne spor. Kan en ven følge dem?",
+     "types": [
+      "K-990"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.M2",
+      "DPL.5.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-vinter",
+     "title": "På kælk hjem til hytten",
+     "goal": "Vi laver vejen i sandkassen eller på gulvet, og så prøver den, der har lyst, på papiret.",
+     "activity": "Træk en ven på et tæppe hen til »hytten«.",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintopgaver-let-k405-6"
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-kanselv",
+   "slug": "det-kan-jeg-selv-boernehave",
+   "title": "Det kan jeg selv",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Det kan jeg selv: tema om at øve sig, 3–5 år",
+   "metaDescription": "Tema om selvhjulpenhed i børnehaven: {L} aktiviteter om flyverdragt og støvler, om det, jeg kan, og det, jeg øver mig på, og om at prøve igen i morgen.",
+   "weeks": 1,
+   "why": "Flyverdragten er på hver dag i januar. Det er årets bedste anledning til at øve sig i ro.",
+   "uge": {
+    "samling": "En voksen kan ikke få sin vante på. Hvem kan give et godt råd?",
+    "remse": "Én støvle på og så én til, / hjælp mig med lynlåsen, hvis du vil.",
+    "ude": "Gå ud i små hold, så der er god tid i garderoben.",
+    "leg": "Klæd dukken på til vejret: dragt, hue, vanter og støvler.",
+    "haender": "Knapper, lynlåse, velcro og snore på et bræt, som man kan sidde med for sig selv.",
+    "bog": "»Mit regntøj«: Hvem kan selv få støvlerne på?",
+    "kig": "Hvad kan barnet i dag, som det ikke kunne før jul? Sig det til barnet og til dem derhjemme.",
+    "pas": "Vi sammenligner barnet med det selv og aldrig med de andre. Hjælp, før det bliver til et nederlag."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-kanselv",
+     "title": "Mit regntøj",
+     "goal": "Vi lægger støvler, jakke og paraply frem og finder dem i bogen sammen med barnet.",
+     "activity": "Tag støvlerne på dine hænder, og gå en tur.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-mitregntoj",
+      "miniboeger-k631-mitregntoj"
+     ],
+     "titles": {
+      "miniboeger-k629-mitregntoj": "Minibog: Mit regntøj",
+      "miniboeger-k631-mitregntoj": "Læs og snak: Mit regntøj"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:i-can",
+     "id": "tema-kanselv",
+     "title": "Det kan jeg, og det øver jeg",
+     "goal": "Vi siger præcis, hvad vi ser barnet kunne, og hænger tegningen op. Vi gør det igen i foråret.",
+     "activity": "Vis os noget, du kan. Vis os noget, du øver dig på.",
+     "types": [
+      "K-705"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.M1",
+      "DPL.1.1",
+      "DPL.1.M2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:boot-pairs",
+     "id": "tema-kanselv",
+     "title": "Hvilke støvler hører sammen?",
+     "goal": "Vi blander alle støvlerne i garderoben og finder parrene sammen med børnene.",
+     "activity": "Hvem har den største støvle? Hvem har den mindste?",
+     "types": [
+      "K-989"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:dressing-order",
+     "id": "tema-kanselv",
+     "title": "Flyverdragten: hvad skal på først?",
+     "goal": "Vi går ned i barnets højde og siger ét trin ad gangen. Vi har god tid.",
+     "activity": "Tag vanterne på først. Kan du så lukke lynlåsen?",
+     "types": [
+      "K-991"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.11",
+      "DPL.4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:keep-trying",
+     "id": "tema-kanselv",
+     "title": "Ikke endnu: vi prøver igen i morgen",
+     "goal": "Vi lader det svære byggeri stå til næste dag, tager et billede og sætter ord på det, der lykkedes.",
+     "activity": "Byg en bro, der kan bære en sko. Vælter den, så prøv en ny måde.",
+     "types": [
+      "K-870"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.M2",
+      "DPL.1.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-kanselv",
+     "title": "Streger hen til halstørklædet og kasketten",
+     "goal": "Vi lader barnet vælge mellem kridt, pensel og blyant og sætter arket fast, så det ikke glider.",
+     "activity": "Kør med en legebil langs stregen på gulvet.",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "skriveforberedende-oevelser-let-toj-k236-33"
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.4.M1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-fugle",
+   "slug": "fuglene-i-haven-boernehave",
+   "title": "Fuglene ved foderbrættet",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Fuglene ved foderbrættet: vintertema, 3–5 år",
+   "metaDescription": "Fugletema i børnehaven: {L} aktiviteter om solsort, musvit og skade, hvor mange der kommer til foderbrættet, hvad dyrene spiser, og hvordan vi passer på dem.",
+   "weeks": 1,
+   "why": "Om vinteren kommer fuglene tæt på vinduet, hvis der er mad.",
+   "uge": {
+    "samling": "Hvem har været ved foderbrættet i dag? Dagens fuglekigger fortæller.",
+    "remse": "Pip, pip, pip, hvem kommer der? / En lille mejse, nu er den her.",
+    "ude": "Vi fylder solsikkefrø på og lægger æbler på jorden til solsortene. Bagefter står vi stille og kigger.",
+    "leg": "Fuglerede af tæpper og puder. Hvem er æg, og hvem er mor eller far?",
+    "haender": "Smør fedt og frø på en kogle, og hæng den op i en snor.",
+    "bog": "»Fugle i haven«. Når den kommer: »Fugle om vinteren«.",
+    "kig": "Hvor længe kan barnet stå stille, når det selv har lyst? Fortæl det, hvad du så.",
+    "pas": "Vask hænder efter fodring. Tag nettet af mejsekuglerne. Hele solsikkefrø er ikke mad til de mindste."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-fugle",
+     "title": "Fugle i haven",
+     "goal": "Vi læser ved vinduet og ser, om en af fuglene fra bogen kommer forbi.",
+     "activity": "Flyv, hop og hak som fuglene i bogen.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-fugleihaven",
+      "miniboeger-k631-fugleihaven"
+     ],
+     "titles": {
+      "miniboeger-k629-fugleihaven": "Minibog: Fugle i haven",
+      "miniboeger-k631-fugleihaven": "Læs og snak: Fugle i haven"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:bird-table-count",
+     "id": "tema-fugle",
+     "title": "Hvor mange fugle er der på foderbrættet?",
+     "goal": "Vi tæller fuglene, der er der lige nu, og griner, når de flyver, før vi er færdige.",
+     "activity": "Læg en knap for hver fugl, du ser.",
+     "types": [
+      "K-150"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:caring-for-animals",
+     "id": "tema-fugle",
+     "title": "Vi er gode ved dyrene",
+     "goal": "Vi viser, hvordan man står stille, er forsigtig og ser på, uden at dyret bliver bange.",
+     "activity": "Øv jer i at komme hen til en tøjkat, så den ikke løber.",
+     "types": [
+      "K-971"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.5",
+      "DPL.5.M1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-food",
+     "id": "tema-fugle",
+     "title": "Hvem spiser hvad?",
+     "goal": "Vi lægger flere slags foder ud og lader børnene gætte, hvem der kommer.",
+     "activity": "En restaurant for dyr: Hvad vil solsorten bestille?",
+     "types": [
+      "K-691"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "tema-fugle",
+     "title": "Hvad mangler anden?",
+     "goal": "Vi tegner ved siden af og siger, hvad vi ser. En and må gerne have to haler.",
+     "activity": "Tegn en fugl med lukkede øjne, og grin sammen.",
+     "types": [
+      "K-403"
+     ],
+     "pages": [
+      "tegn-trin-for-trin-let-k403-3"
+     ],
+     "lines": [
+      "DPL.6.6",
+      "DPL.6.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-rummet",
+   "slug": "dag-nat-og-himlen-boernehave",
+   "title": "Dag, nat og stjerner",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Dag, nat og stjerner: tema om himlen, 3–5 år",
+   "metaDescription": "Tema om himlen i børnehaven: {L} aktiviteter om sol, måne og stjerner, dagen fra morgen til aften, rummets ord, en godnathistorie og raketten, der skal af sted.",
+   "weeks": 1,
+   "why": "I januar kan børnene se stjernerne, før de skal i seng.",
+   "uge": {
+    "samling": "Vi ser på himlen gennem vinduet. Hvad er der på den lige nu?",
+    "remse": "Solen går ned, og månen står op, / nu skal den hvile, min trætte krop.",
+    "ude": "Find månen. Nogle dage kan man se den midt på dagen.",
+    "leg": "Rumraket af kasser med plads til flere. Tæl ned fra fem sammen.",
+    "haender": "Prik huller i sort papir, og hold det op foran en lampe.",
+    "bog": "»Sov godt!« med dæmpet lys. Når den kommer: »Nattens dyr«.",
+    "kig": "Hvilke spørgsmål stiller barnet om solen og mørket? Skriv dem op, og undersøg ét af dem.",
+    "pas": "Vi ser aldrig direkte på solen."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-rummet",
+     "title": "Sov godt!",
+     "goal": "Vi læser med rolig stemme og lader barnet putte bamsen imens.",
+     "activity": "Put en bamse: pyjamas, tandbørste og en sang.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-sovgodt",
+      "miniboeger-k631-sovgodt"
+     ],
+     "titles": {
+      "miniboeger-k629-sovgodt": "Minibog: Sov godt!",
+      "miniboeger-k631-sovgodt": "Læs og snak: Sov godt!"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "tema-rummet",
+     "title": "Rummets ord",
+     "goal": "Vi siger de nye ord mange gange i legen og ikke kun ved bordet.",
+     "activity": "Hvor på stuen er månen gemt?",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "ordkort-med-billeder-let-rummet-sh-k324-75"
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:my-day",
+     "id": "tema-rummet",
+     "title": "Min dag fra morgen til aften",
+     "goal": "Vi følger dagen med billeder på væggen og flytter pilen sammen med børnene.",
+     "activity": "Leg en hel dag på fem minutter: op, spise, lege, sove.",
+     "types": [
+      "K-886"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sky-objects",
+     "id": "tema-rummet",
+     "title": "Hvad er der på himlen?",
+     "goal": "Vi går ud både morgen og eftermiddag og taler om, hvad der har flyttet sig.",
+     "activity": "Vær solen, og gå langsomt hen over stuen.",
+     "types": [
+      "K-097"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-rummet",
+     "title": "Raketten til stjernerne",
+     "goal": "Vi lader barnet følge raketten med fingeren, så mange gange det vil.",
+     "activity": "Skyd en raket af med hele kroppen: fem, fire, tre, to, en!",
+     "types": [
+      "K-419"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k419-3"
+     ],
+     "lines": [
+      "DPL.3.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-foelelser",
+   "slug": "foelelser-i-boernehaven",
+   "title": "Følelser, og hvad der hjælper",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Følelser i børnehaven: tema for 3–5 år",
+   "metaDescription": "Tema om følelser i børnehaven: {L} aktiviteter om glad, bange og vred, hvad der hjælper, når det er svært, to børn og én gravko og fem rolige pust.",
+   "weeks": 1,
+   "why": "Midt på vinteren er børnene meget inde og tæt på hinanden. Det er en god tid at finde ord.",
+   "uge": {
+    "samling": "Hvordan har du det i dag? Peg på et ansigt, eller lad være.",
+    "remse": "Vred som en løve, glad som en and, / følelser kommer og går som vand.",
+    "ude": "Råb højt mod en åben mark eller en mur. Hvordan føles det bagefter?",
+    "leg": "Dukkerne skændes og finder ud af det igen. Børnene giver råd.",
+    "haender": "Mal til stille musik og til vild musik. Hvordan bliver billederne?",
+    "bog": "»Hvad siger hunden?«: Se på hale, ører og mund.",
+    "kig": "Hvad hjælper netop dette barn: et kram, et løb, ro eller en bamse? Skriv det op, så alle voksne ved det.",
+    "pas": "Alle følelser er tilladt, men vi slår ikke. En, der er vred, får hjælp og ikke skældud."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-foelelser",
+     "title": "Hvad siger hunden?",
+     "goal": "Vi viser følelserne med vores eget ansigt og lader barnet gøre det samme.",
+     "activity": "Vær en hund, der er glad, bange og vred.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-hvadsigerhunden",
+      "miniboeger-k631-hvadsigerhunden"
+     ],
+     "titles": {
+      "miniboeger-k629-hvadsigerhunden": "Minibog: Hvad siger hunden?",
+      "miniboeger-k631-hvadsigerhunden": "Læs og snak: Hvad siger hunden?"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:speak-clearly",
+     "id": "tema-foelelser",
+     "title": "Jeg er glad, fordi …",
+     "goal": "Vi siger selv, hvordan vi har det, og hvorfor, så barnet hører, hvordan man kan sige det.",
+     "activity": "»Jeg er …, fordi …«: med ord eller med et billede.",
+     "types": [
+      "K-931"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.M2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:calm-down",
+     "id": "tema-foelelser",
+     "title": "Fem rolige pust",
+     "goal": "Vi puster og tæller sammen med barnet, også på dage, hvor ingen er vrede.",
+     "activity": "Løft en finger for hvert pust, til hele hånden er åben.",
+     "types": [
+      "K-708"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.6",
+      "DPL.1.7",
+      "DPL.4.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings",
+     "id": "tema-foelelser",
+     "title": "Hvordan ville du have det?",
+     "goal": "Vi spørger og tager imod alle svar. To børn kan have det helt forskelligt.",
+     "activity": "Vis med ansigtet, hvordan du har det, når du skal sove.",
+     "types": [
+      "K-331"
+     ],
+     "pages": [
+      "foelelser-let-k331-7"
+     ],
+     "lines": [
+      "DPL.1.6",
+      "DPL.2.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:solve-a-toy-problem",
+     "id": "tema-foelelser",
+     "title": "To børn og én gravko",
+     "goal": "Vi går tæt på, venter lidt og spørger, hvad børnene selv vil foreslå.",
+     "activity": "Dukkerne vil have den samme bil. Hvad kan de gøre?",
+     "types": [
+      "K-873"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.7",
+      "DPL.2.3",
+      "DPL.2.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "tema-foelelser",
+     "title": "Gæt, hvordan jeg har det",
+     "goal": "Vi leger med og laver følelsen med hele kroppen, så barnet kan aflæse os.",
+     "activity": "Gå som en, der er glad. Gå som en, der er træt.",
+     "types": [
+      "K-935"
+     ],
+     "copies": [
+      [
+       9
+      ]
+     ],
+     "lines": [
+      "DPL.4.9",
+      "DPL.3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-fastelavn",
+   "slug": "fastelavn-i-boernehaven",
+   "title": "Fastelavn",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Fastelavn i børnehaven: tema for 3–5 år",
+   "metaDescription": "Fastelavnstema i børnehaven: {L} aktiviteter med udklædning, tønde, fastelavnsris og bageri, hvor alle prøver at være bager og når at slå på tønden.",
+   "weeks": 1,
+   "why": "Fastelavn falder syv uger før påske. I 2027 er det den 7. februar. Flyt ugen, så den passer til jeres år.",
+   "uge": {
+    "samling": "Udklædningskassen åbnes. Vi tager én ting op ad gangen og gætter, hvem man kan være med den på.",
+    "remse": "»Fastelavn er mit navn« (gammel remse), mens vi går rundt med ris og små raslebøsser.",
+    "ude": "Tønden hænger ude, i en højde, hvor alle kan nå den. De yngste slår på en papkasse.",
+    "leg": "Udklædning hele ugen, også dagen efter festen, hvor mange først rigtig tør.",
+    "haender": "Bind et fastelavnsris af grene fra haven med silkepapir og små masker.",
+    "bog": "»Fastelavn«: Hvem kan du kende bag masken?",
+    "kig": "Hvem bliver utryg ved masker? Lad barnet selv holde masken og se ansigtet bagved.",
+    "pas": "Alle står bag en streg, mens én slår. En voksen holder køllen, når den gives videre. Masker må ikke dække for udsynet."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-fastelavn",
+     "title": "Fastelavn",
+     "goal": "Vi læser bogen, før festen kommer, så barnet ved, hvad der skal ske med tønden.",
+     "activity": "Læg et tæppe over en kasse. Hvad mon der falder ud?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-fastelavn",
+      "miniboeger-k631-fastelavn"
+     ],
+     "titles": {
+      "miniboeger-k629-fastelavn": "Minibog: Fastelavn",
+      "miniboeger-k631-fastelavn": "Læs og snak: Fastelavn"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:carnival-word-cards",
+     "id": "tema-fastelavn",
+     "title": "Fastelavnens ord",
+     "goal": "Vi har de rigtige ting liggende ved siden af kortene og siger ordet, når barnet rækker os tingen.",
+     "activity": "Find riset, masken og bollen. Hvad er din yndlingsting?",
+     "types": [
+      "K-993"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.3.4",
+      "DPL.6.11"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:carnival-mask-mirror",
+     "id": "tema-fastelavn",
+     "title": "Masken mangler sin anden halvdel",
+     "goal": "Vi folder papir og maling sammen med børnene og lader dem opdage, at de to sider ligner hinanden.",
+     "activity": "Den ene side af dit ansigt laver noget. Kan den anden side gøre det samme?",
+     "types": [
+      "K-992"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.6.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:pretend-bakery",
+     "id": "tema-fastelavn",
+     "title": "Bageren sælger fastelavnsboller",
+     "goal": "Vi bytter roller mange gange og er selv både bager, kunde og ham, der fejer gulvet.",
+     "activity": "Bag boller af modellervoks. Hvem er bager nu?",
+     "types": [
+      "K-888"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.2",
+      "DPL.2.1",
+      "DPL.3.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "tema-fastelavn",
+     "title": "Alle når at slå på tønden",
+     "goal": "Vi laver en kø, som børnene kan se, og hepper på hver eneste.",
+     "activity": "Sæt sko på en lang række. Hvis sko er forrest?",
+     "types": [
+      "K-713"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "DPL.2.4",
+      "DPL.2.6",
+      "DPL.2.M1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:body-in-motion",
+     "id": "tema-fastelavn",
+     "title": "Klovnen, løven og robotten går",
+     "goal": "Vi går med i optoget og lægger mærke til, hvordan arme og ben arbejder på hver sin måde.",
+     "activity": "Gå gennem stuen som den, du er klædt ud som.",
+     "types": [
+      "K-003"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.4.3",
+      "DPL.4.10",
+      "DPL.6.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-krop",
+   "slug": "krop-og-sanser-boernehave",
+   "title": "Krop og sanser",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Krop og sanser i børnehaven: tema for 3–5 år",
+   "metaDescription": "Tema om krop og sanser i børnehaven: {L} aktiviteter med barfodsbane, stille og larmende ting, de fem sanser og en rolig stund med hånden på maven.",
+   "weeks": 1,
+   "why": "Vinteren giver mange timer inde. Kroppen har brug for både fart og ro.",
+   "uge": {
+    "samling": "En lukket pose: Mærk efter uden at kigge. Er den blød, kold, ru?",
+    "remse": "Næse og nakke og albue og tå, / hvad skal vi nu bruge hænderne på?",
+    "ude": "Rul ned ad en bakke, balancer på en stamme, og hæng i armene.",
+    "leg": "Massagebageren: Bag en pizza på en vens ryg. Man spørger først og stopper, når vennen siger stop.",
+    "haender": "Lav en føleplade med skind, sandpapir, bobleplast og bark.",
+    "bog": "En billedbog om kroppen. Når den kommer: »Mit hjerte banker«.",
+    "kig": "Hvem søger fart og tryk, og hvem går væk fra larm? Lav plads til begge dele i dagen.",
+    "pas": "Barfodsbanen gås igennem af en voksen først. Intet barn skal røre eller røres, hvis det ikke vil."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:real-life-word-connections",
+     "id": "tema-krop",
+     "title": "Stille ting og ting, der larmer",
+     "goal": "Vi leder på stuen efter ting til hvert ord og bruger ordene resten af dagen.",
+     "activity": "Hvordan lyder nøgler? Hvordan lyder et stykke vat?",
+     "types": [
+      "K-936"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.4",
+      "DPL.3.M1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "tema-krop",
+     "title": "Hop to gange, og stå stille",
+     "goal": "Vi hopper med og lader børnene bestemme både bevægelsen og tallet.",
+     "activity": "Slå med en terning af skum. Hvor mange hop?",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.4.M1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "tema-krop",
+     "title": "Hvad bruger du til at lugte med?",
+     "goal": "Vi lader rigtige ting gå rundt: noget at lugte til, noget at lytte til og noget at mærke på.",
+     "activity": "Luk øjnene. Hvad er det, der dufter?",
+     "types": [
+      "K-355"
+     ],
+     "pages": [
+      "sanserne-let-k355-7"
+     ],
+     "lines": [
+      "DPL.4.7",
+      "DPL.4.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:what-my-body-does",
+     "id": "tema-krop",
+     "title": "Hvad laver kroppen, når jeg løber?",
+     "goal": "Vi løber med og mærker bagefter på hjerte og kinder sammen med børnene.",
+     "activity": "Løb, stop, og læg hånden på brystet. Hvad mærker du?",
+     "types": [
+      "K-096"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.4.3",
+      "DPL.4.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:calm-down",
+     "id": "tema-krop",
+     "title": "Rolig stund: bamsen gynger på maven",
+     "goal": "Vi ligger selv på gulvet, taler lavt og lader børnene mærke, hvordan kroppen har det.",
+     "activity": "Læg en bamse på maven. Kan du få den til at gynge?",
+     "types": [
+      "K-708"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "DPL.4.8",
+      "DPL.1.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "tema-krop",
+     "title": "Barfodsbanen",
+     "goal": "Vi bygger banen af det, børnene henter, og går den selv med bare tæer.",
+     "activity": "Gå over tæppe, pude, sand og reb. Hvad kilder mest?",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.4.M1",
+      "DPL.4.10",
+      "DPL.1.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-sprog",
+   "slug": "mange-sprog-boernehave",
+   "title": "Mange sprog",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Mange sprog i børnehaven: tema for 3–5 år",
+   "metaDescription": "Tema om sprog i børnehaven: {L} aktiviteter, hvor vi siger hej på børnenes egne sprog, tæller til tre, bytter fingerrim, synger sange og hører om familiernes mad.",
+   "weeks": 1,
+   "why": "Den 21. februar er FN's internationale modersmålsdag. På de fleste stuer tales der mere end ét sprog.",
+   "uge": {
+    "samling": "Vi siger godmorgen på et nyt sprog hver dag. Barnet eller familien lærer os det, hvis de har lyst.",
+    "remse": "»Ride, ride ranke« og en remse fra en af familierne, den ene efter den anden.",
+    "ude": "Sig hej til alle, I møder på turen. Hvordan svarer de?",
+    "leg": "Rejsebureau: billet, kuffert og en ny måde at sige tak på.",
+    "haender": "Lav et velkomstskilt til døren med alle de sprog, der tales hos os.",
+    "bog": "En billedbog uden ord, som kan fortælles på alle sprog. Bed gerne en forælder om at fortælle.",
+    "kig": "Hvilke ord bruger barnet på sit eget sprog? Skriv dem op, og brug dem ved bleskift, mad og trøst.",
+    "pas": "Barnet er ikke tolk og skal ikke vise sit sprog frem. Vi spørger familien først."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:bilingual-cards",
+     "id": "tema-sprog",
+     "title": "Én ting, mange ord",
+     "goal": "Vi spørger familierne om ordene og øver os selv i at sige dem ordentligt.",
+     "activity": "Hvad hedder en kat hjemme hos dig?",
+     "types": [
+      "K-906"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.5",
+      "DPL.6.11",
+      "DPL.6.M1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:one-rhyme-two-ways",
+     "id": "tema-sprog",
+     "title": "Samme rim på to sprog",
+     "goal": "Vi siger begge rim lige tit, så de to sprog har lige meget plads.",
+     "activity": "Klap til rimet. Lyder det ens på begge sprog?",
+     "types": [
+      "K-855"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.1",
+      "DPL.6.11"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-and-mark",
+     "id": "tema-sprog",
+     "title": "En, to, tre på mange sprog",
+     "goal": "Vi tæller de samme tre klodser på hvert sprog og hører, hvor ens og hvor forskelligt det lyder.",
+     "activity": "Hop tre gange, og tæl på det sprog, du vil.",
+     "types": [
+      "K-772"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.12"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:songs-from-around-the-world",
+     "id": "tema-sprog",
+     "title": "Vores sange",
+     "goal": "Vi lærer omkvædet udenad, før vi synger det med børnene, og siger, hvem vi har det fra.",
+     "activity": "Dans til en sang, som en af familierne har givet os.",
+     "types": [
+      "K-791"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.6.4",
+      "DPL.6.11",
+      "DPL.6.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:food-from-around-the-world",
+     "id": "tema-sprog",
+     "title": "Hvad spiser I hjemme hos jer?",
+     "goal": "Vi spørger, hvad der smager godt, og bruger aldrig ord som mærkeligt eller ulækkert om mad.",
+     "activity": "Leg, at du laver din yndlingsmad. Kan vi gætte den?",
+     "types": [
+      "K-779"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.6.12",
+      "DPL.6.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:finger-rhymes",
+     "id": "tema-sprog",
+     "title": "Et rim på fingrene",
+     "goal": "Vi sidder tæt på barnet og siger rimet langsomt, så fingrene kan nå at være med.",
+     "activity": "Tommeltot er stor og rund. Hvad kan han?",
+     "types": [
+      "K-170"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.1",
+      "DPL.4.M1",
+      "DPL.4.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-sund",
+   "slug": "bamsehospital-boernehave",
+   "title": "Bamsehospitalet",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Bamsehospital i børnehaven: tema om sundhed, 3–5 år",
+   "metaDescription": "Sundhedstema i børnehaven: {L} aktiviteter med bamsehospital, plaster i den rigtige længde, tandbørstning, søvn og leg og en tur ud at røre sig i al slags vejr.",
+   "weeks": 1,
+   "why": "Sidst på vinteren har mange været forkølede. Bamserne har også brug for et tjek.",
+   "uge": {
+    "samling": "En bamse har forbinding på. Hvad er der mon sket, og hvem kan hjælpe?",
+    "remse": "Op og ned og rundt og rundt, / rene tænder, det er sundt.",
+    "ude": "En rask tur hver dag. Vi mærker på kinderne før og efter.",
+    "leg": "Bamsehospital med venteværelse, seng, forbinding og en telefon. Alle er både læge, patient og den, der holder i hånden.",
+    "haender": "Bind og rul forbindinger om dukker, sko og stoleben.",
+    "bog": "»Jeg er syg« og »Hos tandlægen«, og bagefter må bamserne også få talt deres tænder.",
+    "kig": "Hvad leger barnet, at lægen gør? Dér kan I høre, hvad det har oplevet, og hvad det tænker over.",
+    "pas": "Medicin får man kun af en voksen. I legen bruger vi kun tomme, rene æsker, som ikke har haft medicin i."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-sund",
+     "title": "Hos tandlægen",
+     "goal": "Vi læser og fortæller i en rolig tone, hvad der sker, uden at love, at noget ikke kan mærkes.",
+     "activity": "Tæl tænderne på en krokodille af pap.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-hostandlaegen",
+      "miniboeger-k631-hostandlaegen"
+     ],
+     "titles": {
+      "miniboeger-k629-hostandlaegen": "Minibog: Hos tandlægen",
+      "miniboeger-k631-hostandlaegen": "Læs og snak: Hos tandlægen"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:ask-for-help",
+     "id": "tema-sund",
+     "title": "Hvem kan jeg spørge om hjælp?",
+     "goal": "Vi kommer hver gang, vi bliver kaldt på, og roser barnet for at spørge.",
+     "activity": "Bamsens arm er revet løs. Hvem spørger du, og hvad siger du?",
+     "types": [
+      "K-932"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.2",
+      "DPL.3.M2",
+      "DPL.1.M2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-with-a-strip",
+     "id": "tema-sund",
+     "title": "Et plaster, der er langt nok",
+     "goal": "Vi lader barnet lægge strimlen ved og se efter, før vi klipper.",
+     "activity": "Er strimlen længere end din arm eller kortere?",
+     "types": [
+      "K-164"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.9",
+      "DPL.5.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:tooth-brushing",
+     "id": "tema-sund",
+     "title": "Vi børster tænder morgen og aften",
+     "goal": "Vi viser det på en stor mund af pap og fortæller, at en voksen altid hjælper til.",
+     "activity": "Børst tænder på en dinosaur.",
+     "types": [
+      "K-968"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.4.1",
+      "DPL.4.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sleep-play",
+     "id": "tema-sund",
+     "title": "Kroppen vil både sove og lege",
+     "goal": "Vi taler om, hvordan det føles at være træt og at være frisk, og lader børnene vise det.",
+     "activity": "Vis, hvordan du går, når du er træt. Og når du er vågen!",
+     "types": [
+      "K-706"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.4.1",
+      "DPL.4.M2",
+      "DPL.4.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:move-in-all-weathers",
+     "id": "tema-sund",
+     "title": "Ud i al slags vejr",
+     "goal": "Vi er selv klædt på til vejret og bevæger os med i stedet for at stå og se på.",
+     "activity": "Find tre steder ude, hvor man kan kravle, hoppe og balancere.",
+     "types": [
+      "K-101"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.4.M1",
+      "DPL.4.10",
+      "DPL.5.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-musik",
+   "slug": "musik-og-lyd-boernehave",
+   "title": "Musik og lyd",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Musik og lyd i børnehaven: tema for 3–5 år",
+   "metaDescription": "Musiktema i børnehaven: {L} aktiviteter med hjemmelavede instrumenter, klap og rytme, lyde at gætte, bånd, der danser, og en lille bog om at spille musik sammen.",
+   "weeks": 1,
+   "why": "Marts er mellem vinter og forår. Musik samler stuen, også når det regner hele dagen.",
+   "uge": {
+    "samling": "En voksen spiller en lyd bag et tæppe. Hvad var det?",
+    "remse": "»Mester Jakob« sunget højt, hviskende og med næsen holdt til.",
+    "ude": "Bank på træ, sten og metal med en pind. Hvor er den bedste lyd?",
+    "leg": "Orkester med dirigent. Dirigenten skiftes ud efter hver sang.",
+    "haender": "Rasleæg, æsker med elastikker og trommer af bøtter.",
+    "bog": "»Vi spiller musik«: Hvilket instrument vil du have?",
+    "kig": "Hvem bevæger sig, hvem lytter, og hvem spiller? Alle tre er med i musikken.",
+    "pas": "Ris og ærter i rasleæg limes og tapes helt til. Vi holder pauser fra lyd."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-musik",
+     "title": "Vi spiller musik",
+     "goal": "Vi læser med rigtige instrumenter ved siden af og lader barnet spille på hver side.",
+     "activity": "Spil stille, når jeg hvisker, og højt, når jeg rejser mig.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-vispillermusik",
+      "miniboeger-k631-vispillermusik"
+     ],
+     "titles": {
+      "miniboeger-k629-vispillermusik": "Minibog: Vi spiller musik",
+      "miniboeger-k631-vispillermusik": "Læs og snak: Vi spiller musik"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "tema-musik",
+     "title": "Klap til remsen",
+     "goal": "Vi holder takten i kroppen og gentager de remser, børnene selv beder om.",
+     "activity": "Klap på lårene, på gulvet og i luften til samme remse.",
+     "types": [
+      "K-910"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "DPL.3.1",
+      "DPL.6.4",
+      "DPL.4.M1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:listening-to-noises",
+     "id": "tema-musik",
+     "title": "Hvad hører du?",
+     "goal": "Vi sidder helt stille sammen med børnene og hører efter, før nogen svarer.",
+     "activity": "Gem et ur, der tikker. Kan ørerne finde det?",
+     "types": [
+      "K-903"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.4.7",
+      "DPL.3.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:patterns-around-us",
+     "id": "tema-musik",
+     "title": "Klap, tramp, klap, tramp",
+     "goal": "Vi begynder et mønster med kroppen og lader børnene finde på det næste.",
+     "activity": "Læg mønstret med låg og skeer, og spil det.",
+     "types": [
+      "K-182"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.9",
+      "DPL.6.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-instruments",
+     "id": "tema-musik",
+     "title": "Vi bygger vores egne instrumenter",
+     "goal": "Vi stiller ting frem fra genbrugskassen og spørger, hvordan de mon kan lyde.",
+     "activity": "Fyld en flaske med ris og en med sand. Lyder de ens?",
+     "types": [
+      "K-784"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.6",
+      "DPL.6.M2",
+      "DPL.6.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-musik",
+     "title": "Båndene danser",
+     "goal": "Vi danser med bånd til musik sammen med børnene, før vi tegner det, båndene gjorde.",
+     "activity": "Tegn med begge hænder på én gang til musikken.",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k424-5"
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.4.M1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-foraar",
+   "slug": "foraarstegn-boernehave",
+   "title": "De første forårstegn",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Forår i børnehaven: tema om de første forårstegn, 3–5 år",
+   "metaDescription": "Forårstema i børnehaven: {L} aktiviteter om vibe og lærke, der kommer hjem, stuens eget træ, anemonerne i skoven og svanen på vej til sin rede.",
+   "weeks": 1,
+   "why": "I marts bliver dagene lange, og der sker noget nyt i haven hver uge.",
+   "uge": {
+    "samling": "Forårskurven: Alt, hvad børnene har fundet, lægges i den, og vi ser på det sammen.",
+    "remse": "Op af jorden titter en spids, / foråret kommer, bid for bid.",
+    "ude": "Hils på stuens eget træ. Er der knopper? Hvordan føles de?",
+    "leg": "Vi er frø under et tæppe. Hvem vågner først?",
+    "haender": "Sæt en gren i vand på stuen, og se, hvad der sker med den.",
+    "bog": "»Skoven om foråret«, »I skoven« og »Fuglekassen«. Når den kommer: »Svalen kommer hjem« til højtlæsning.",
+    "kig": "Hvad undrer barnet sig over? Skriv spørgsmålet op, og gå tilbage til det i næste uge.",
+    "pas": "Mange forårsplanter er giftige. Vi ser, dufter og tegner, men smager ikke. Vi går ikke hen til en rede."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-foraar",
+     "title": "Skoven om foråret",
+     "goal": "Vi læser og tager bogen med ud, så børnene kan holde den op ved siden af det rigtige.",
+     "activity": "Vær en knop, der folder sig helt ud.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-skovenomforaret",
+      "miniboeger-k631-skovenomforaret"
+     ],
+     "titles": {
+      "miniboeger-k629-skovenomforaret": "Minibog: Skoven om foråret",
+      "miniboeger-k631-skovenomforaret": "Læs og snak: Skoven om foråret"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "tema-foraar",
+     "title": "Én passer ikke ind",
+     "goal": "Vi leger det først med støvler og hatte og spørger, hvordan barnet kunne se det.",
+     "activity": "Fire gør det samme, og én gør noget andet. Hvem?",
+     "types": [
+      "K-039"
+     ],
+     "pages": [
+      "find-forskellen-forar-k039-3"
+     ],
+     "lines": [
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:our-tree-through-the-year",
+     "id": "tema-foraar",
+     "title": "Vores træ får knopper",
+     "goal": "Vi går hen til det samme træ og sammenligner med tegningen fra efteråret.",
+     "activity": "Giv træet et kram, og mål det med armene.",
+     "types": [
+      "K-962"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.3",
+      "DPL.5.2",
+      "DPL.5.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:birds-that-leave",
+     "id": "tema-foraar",
+     "title": "Fuglene kommer hjem igen",
+     "goal": "Vi lytter efter viben og lærken ude og viser på globussen eller med armene, hvor langt de har fløjet.",
+     "activity": "Flyv hele vejen fra den ene væg til den anden, og byg en rede.",
+     "types": [
+      "K-158"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.2",
+      "DPL.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-foraar",
+     "title": "Svanen svømmer hen til sin rede",
+     "goal": "Vi svømmer rundt på gulvet sammen med børnene og finder en vej mellem puderne.",
+     "activity": "Byg en stor rede af tøj. Er der plads til to svaner?",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintopgaver-let-k405-12"
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-paaske",
+   "slug": "paaske-og-gaekkebreve-boernehave",
+   "title": "Påske og gækkebreve",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Påske i børnehaven: tema med gækkebreve, 3–5 år",
+   "metaDescription": "Påsketema i børnehaven: {L} aktiviteter med gækkebreve med prikker, æg i mønster, dyreunger, påskens ord og en kylling, der er kommet ud af sit æg.",
+   "weeks": 1,
+   "why": "Påsken ligger i marts eller april. Gækkebrevene sendes i ugerne før. I 2027 er påskedag den 28. marts.",
+   "uge": {
+    "samling": "Der er kommet et brev uden navn. Kun prikker! Hvem kan det være fra?",
+    "remse": "Klip en trekant, klip en rund, / gæt mit navn på et lille sekund.",
+    "ude": "Find vintergækker og erantis. En voksen plukker den ene blomst, der skal med i brevet.",
+    "leg": "Hønen og kyllingerne: Alle gemmer sig, og hønen kalder dem hjem én for én.",
+    "haender": "Fold og klip. Selv det skæveste brev er flot, når det holdes op mod vinduet.",
+    "bog": "Når den kommer: »Gækkebrevet«. De kristne fortæller i påsken om Jesus, der døde og blev levende igen.",
+    "kig": "Hvem kender sit navn, når man siger det langsomt? Det er en leg og ikke en prøve.",
+    "pas": "Vintergækker og erantis er giftige: Vask hænder bagefter. Sakse med rund spids, og en voksen ved bordet."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "P:gaekkebrev",
+     "id": "tema-paaske",
+     "title": "Gækkebrevet: gæt, hvem jeg er",
+     "goal": "Vi klipper selv et brev, sætter prikkerne sammen med barnet og sørger for, at alle breve bliver svaret på.",
+     "activity": "Fold papiret, klip et hul, og fold ud. Hvad skete der?",
+     "needs": "da-theme-3",
+     "lines": [
+      "DPL.6.11",
+      "DPL.5.12"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "tema-paaske",
+     "title": "Påskens ord",
+     "goal": "Vi gemmer kortene på stuen og hepper, mens barnet leder.",
+     "activity": "»Tampen brænder«: Hvor er ægget?",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "ordkort-med-billeder-let-paske-k324-38"
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:easter-egg-patterns",
+     "id": "tema-paaske",
+     "title": "Æg med mønster",
+     "goal": "Vi maler med og siger mønstret højt: stribe, prik, stribe, prik.",
+     "activity": "Rul et æg af ler, og tryk et mønster med en gaffel.",
+     "types": [
+      "K-995"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.9",
+      "DPL.6.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-babies",
+     "id": "tema-paaske",
+     "title": "Hvilken unge hører til hvem?",
+     "goal": "Vi siger navnene på ungerne højt og finder på lyden til hver af dem.",
+     "activity": "Den voksne kalder »mæh!«. Hvilke unger kommer løbende?",
+     "types": [
+      "K-205"
+     ],
+     "pages": [
+      "find-par-i-naturen-let-k205-2"
+     ],
+     "lines": [
+      "DPL.5.2",
+      "DPL.3.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-paaske",
+     "title": "Kyllingen og påskeægget",
+     "goal": "Vi går rundt om et stort æg af reb på gulvet, før vi går rundt om det på papiret.",
+     "activity": "Tril et æg med næsen hen til en ven.",
+     "types": [
+      "K-421"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k421-2"
+     ],
+     "lines": [
+      "DPL.3.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-eventyr",
+   "slug": "eventyr-boernehave",
+   "title": "Eventyr",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Eventyr i børnehaven: tema om H.C. Andersen, 3–5 år",
+   "metaDescription": "Eventyrtema i børnehaven: {L} aktiviteter med dukketeater, Klods-Hans og andre figurer, tre bukke i tre størrelser, kongens krone og store spørgsmål.",
+   "weeks": 1,
+   "why": "H.C. Andersen har fødselsdag den 2. april. Eventyr kan høres igen og igen.",
+   "uge": {
+    "samling": "Der var engang … Hver dag begynder med de tre ord og en ting op af eventyrkisten.",
+    "remse": "»Tornerose var et vakkert barn« som sangleg, med nye prinser og prinsesser hver gang.",
+    "ude": "Trolden under broen: Hvem tripper, og hvem tramper?",
+    "leg": "Slot, skov og heks. Fæle roller er sjovest, når man selv vælger dem og kan stoppe.",
+    "haender": "Lav pindedukker af det, der er i kludekassen.",
+    "bog": "Læs det samme eventyr tre dage i træk. Når de kommer: »Klods-Hans«, »Prinsessen på ærten« og »Den grimme ælling« til højtlæsning.",
+    "kig": "Hvilken del vil barnet høre igen? Hvem leger videre på historien, når bogen er lukket?",
+    "pas": "Fortæl gerne eventyret helt, men se på ansigterne. Den, der bliver bange, må sidde på et skød eller gå."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:tale-characters",
+     "id": "tema-eventyr",
+     "title": "Hvem er med i eventyret?",
+     "goal": "Vi fortæller med ting i hænderne og lader børnene hente den figur, vi mangler.",
+     "activity": "Tag en krone på. Hvad siger du nu?",
+     "types": [
+      "K-121"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.6.4",
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:story-that-repeats",
+     "id": "tema-eventyr",
+     "title": "»Hvem er det, der tramper på min bro?«",
+     "goal": "Vi holder en pause hver gang, sætningen kommer, så børnene kan sige den.",
+     "activity": "Vær bukken, der tripper, og bukken, der tramper.",
+     "types": [
+      "K-112"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.6.4",
+      "DPL.3.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:characters-in-a-play",
+     "id": "tema-eventyr",
+     "title": "Vi spiller dukketeater",
+     "goal": "Vi sidder med på gulvet som publikum og spiller med, når dukken spørger os om noget.",
+     "activity": "Tag en strømpe på hånden. Hvem er den?",
+     "types": [
+      "K-944"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.6.4",
+      "DPL.6.2",
+      "DPL.1.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "tema-eventyr",
+     "title": "Hvilket æble er højest?",
+     "goal": "Vi stiller store og små ting ved siden af hinanden på samme bord, så børnene kan se efter selv.",
+     "activity": "Lille buk, mellemste buk og store buk. Hvem går først over broen?",
+     "types": [
+      "K-035"
+     ],
+     "pages": [
+      "stoerst-mindst-frugter-k035"
+     ],
+     "lines": [
+      "DPL.5.11",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:many-answers-to-big-questions",
+     "id": "tema-eventyr",
+     "title": "Et stort spørgsmål med mange svar",
+     "goal": "Vi spørger, hvad det bedste ved en konge eller en prinsesse er, og skriver alle svar op uden at vælge.",
+     "activity": "Hvis du kunne trylle, hvad ville du så gøre?",
+     "types": [
+      "K-790"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.6.12",
+      "DPL.1.4",
+      "DPL.6.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-eventyr",
+     "title": "Kongens krone har spidser",
+     "goal": "Vi går i zigzag gennem slotssalen med børnene, før spidserne kommer på papir.",
+     "activity": "Klip en krone af guldpapir, og tag den på.",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k423-3"
+     ],
+     "lines": [
+      "DPL.3.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-affald",
+   "slug": "affald-og-genbrug-boernehave",
+   "title": "Affald og genbrug",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Affald og genbrug i børnehaven: tema for 3–5 år",
+   "metaDescription": "Tema om affald i børnehaven: {L} aktiviteter, hvor vi samler ind med handsker, sorterer i de rigtige spande, reparerer noget i stykker og laver nyt af gammelt.",
+   "weeks": 1,
+   "why": "Hvert forår samler danskere affald i naturen, og mange børnehaver er med.",
+   "uge": {
+    "samling": "Hvad ligger der i vores skraldespand i dag? Vi hælder den ud på et lagen, og en voksen viser tingene.",
+    "remse": "Saml op, saml op, og læg det dér, / så er der pænt, hvor vi alle er.",
+    "ude": "Affaldstur med handsker, tænger og en vogn.",
+    "leg": "Genbrugsstation med vogne, skilte og en, der viser vej.",
+    "haender": "Byg en robot eller en by af kasser, rør og låg.",
+    "bog": "En billedbog om en ting, der bliver til noget nyt. Når den kommer: »Skraldebilen« til højtlæsning.",
+    "kig": "Hvilke forklaringer har børnene på, hvor affaldet bliver af? Undersøg det, næste gang skraldebilen kommer.",
+    "pas": "Handsker på og hænder vasket bagefter. Glasskår, sprøjter og skarpe ting rører børn ikke: Kald på en voksen."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "tema-affald",
+     "title": "Hvad fortæller skiltet på spanden?",
+     "goal": "Vi stopper ved skiltene og spørger, hvad børnene tror, de betyder, før vi siger det.",
+     "activity": "Lav et skilt til en kasse på stuen.",
+     "types": [
+      "K-905"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "DPL.3.5",
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:make-a-picture-graph",
+     "id": "tema-affald",
+     "title": "Hvad fandt vi mest af?",
+     "goal": "Vi lægger tingene i rækker på gulvet sammen med børnene og ser på dem, før nogen tæller.",
+     "activity": "Byg et tårn af hver slags. Hvilket er højest?",
+     "types": [
+      "K-823"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.11",
+      "DPL.5.12"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:recycling",
+     "id": "tema-affald",
+     "title": "Hvilken spand skal det i?",
+     "goal": "Vi sorterer det rigtige affald fra frokosten hver dag og lader børnene bære det ud.",
+     "activity": "Aflever skrællen, æsken og låget i den rigtige kasse.",
+     "types": [
+      "K-357"
+     ],
+     "pages": [
+      "affaldssortering-let-k357-7"
+     ],
+     "lines": [
+      "DPL.5.5",
+      "DPL.5.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:repair-not-throw-away",
+     "id": "tema-affald",
+     "title": "Vi reparerer det",
+     "goal": "Vi viser, at det kan tage tid at reparere, og lader børnene holde, lime og skrue.",
+     "activity": "Bilen har mistet et hjul. Hvad kan vi bruge i stedet?",
+     "types": [
+      "K-976"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.6",
+      "DPL.5.5",
+      "DPL.5.M1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:good-for-tomorrow",
+     "id": "tema-affald",
+     "title": "Det gør vi for naturen",
+     "goal": "Vi vælger én ting, som vi selv kan gøre hver dag, og taler ikke om alt det, der er galt.",
+     "activity": "Luk for vandhanen, mens vi tæller til fem.",
+     "types": [
+      "K-778"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.M1",
+      "DPL.5.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:spot-the-difference",
+     "id": "tema-affald",
+     "title": "Skraldebilen i byen: hvad er væk?",
+     "goal": "Vi kigger efter ude, når skraldebilen kommer, og vinker til dem, der kører den.",
+     "activity": "Kør skraldebil rundt på stuen, og hent papiret.",
+     "types": [
+      "K-399"
+     ],
+     "pages": [
+      "find-fem-fejl-let-k399-6"
+     ],
+     "lines": [
+      "DPL.1.1",
+      "DPL.3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-gaard",
+   "slug": "paa-gaarden-boernehave",
+   "title": "På gården",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "På gården i børnehaven: tema om bondegården, 3–5 år",
+   "metaDescription": "Bondegårdstema i børnehaven: {L} aktiviteter om dyrenes lyde og skygger, hvem der bor på gården, vores krop og dyrenes og unger, der finder deres mor.",
+   "weeks": 1,
+   "why": "I april kommer mange økologiske køer på græs, og på gårdene er der lam og kalve.",
+   "uge": {
+    "samling": "Et dyr i posen: Vi laver lyden, og de andre gætter.",
+    "remse": "»Jeg en gård mig bygge vil« (gammel sangleg).",
+    "ude": "Besøg en gård, eller gå hen til en fold med heste eller får. Hvordan lugter der?",
+    "leg": "Bondegård med stald, traktor og marked. Dyrene skal fodres to gange om dagen.",
+    "haender": "Ælt en dej, og bag boller. Smør med smør, vi selv har rystet af fløde.",
+    "bog": "»På bondegården« og »Brød i ovnen«. Når den kommer: »Køer på græs«.",
+    "kig": "Hvordan går barnet hen til et stort dyr? Følg med i samme tempo.",
+    "pas": "Vi går aldrig ind til dyr uden landmanden. Hænderne vaskes efter hvert besøg og før mad."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-gaard",
+     "title": "På bondegården",
+     "goal": "Vi læser og lader barnet være dyrene, mens vi selv er landmanden.",
+     "activity": "Lav lyden, før vi vender siden.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-pabondegarden",
+      "miniboeger-k631-pabondegarden"
+     ],
+     "titles": {
+      "miniboeger-k629-pabondegarden": "Minibog: På bondegården",
+      "miniboeger-k631-pabondegarden": "Læs og snak: På bondegården"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "tema-gaard",
+     "title": "Hvis skygge er det?",
+     "goal": "Vi holder legetøjsdyrene foran en lampe og drejer dem langsomt, mens børnene gætter.",
+     "activity": "Vend dyret på hovedet. Kan man stadig se, hvem det er?",
+     "types": [
+      "K-057"
+     ],
+     "pages": [
+      "find-par-let-bondegardsdyr-k057-2"
+     ],
+     "lines": [
+      "DPL.5.12"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "tema-gaard",
+     "title": "Bor det på gården eller i naturen?",
+     "goal": "Vi bruger legetøjsdyr først og lader børnene fortælle, hvor de har set dem.",
+     "activity": "Byg en stald og en skov af klodser.",
+     "types": [
+      "K-209"
+     ],
+     "pages": [
+      "sorter-i-naturen-let-k209-2"
+     ],
+     "lines": [
+      "DPL.5.2",
+      "DPL.5.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:people-and-animal-bodies",
+     "id": "tema-gaard",
+     "title": "Jeg har en næse, og grisen har en tryne",
+     "goal": "Vi mærker på vores egen krop og finder det samme sted på dyret.",
+     "activity": "Kan du dreje ørerne som en hest?",
+     "types": [
+      "K-215"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.4.3",
+      "DPL.5.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-gaard",
+     "title": "Ungerne finder deres mor",
+     "goal": "Vi leger det på gulvet, hvor de små følger en snor hen til den store.",
+     "activity": "Luk øjnene, og gå efter lyden af din »mor«.",
+     "types": [
+      "K-408"
+     ],
+     "pages": [
+      "labyrintopgaver-let-k408-2"
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-farvel",
+   "slug": "farvel-til-de-store-boernehave",
+   "title": "Farvel til de store",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Farvel til de store børn i børnehaven: tema, 3–5 år",
+   "metaDescription": "Afskedstema i børnehaven: {L} aktiviteter om at sige farvel, tælle dage, takke hinanden og vise det, man har øvet sig på. Flyt ugen til jeres egen afskedsdag.",
+   "weeks": 1,
+   "why": "I mange kommuner begynder de ældste i SFO i april eller maj. Læg ugen, når det passer hos jer.",
+   "uge": {
+    "samling": "Et billede af de store, da de var helt små. Hvem er det?",
+    "remse": "Farvel, farvel, kom snart igen, / du er stadig vores ven.",
+    "ude": "Gå en tur hen til skolen sammen, og leg på legepladsen dér.",
+    "leg": "De store bestemmer dagens leg. I morgen bestemmer de små.",
+    "haender": "Lav en lille gave, som kan være i en lomme.",
+    "bog": "Kig i stuens egen billedmappe fra året. Når den kommer: »En dag i SFO«.",
+    "kig": "Hvem bliver ked af det eller urolig? Det gælder tit også dem, der bliver tilbage.",
+    "pas": "Vi lover ikke, hvordan der er i skolen. Vi siger det, vi ved."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:class-thank-you-note",
+     "id": "tema-farvel",
+     "title": "Tak, fordi du var her",
+     "goal": "Vi skriver børnenes egne ord ned, også når de er meget korte.",
+     "activity": "Hvad var sjovt sammen med de store? Tegn det.",
+     "types": [
+      "K-880"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.2.1",
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:simple-calendar",
+     "id": "tema-farvel",
+     "title": "Hvor mange dage er der til?",
+     "goal": "Vi fjerner ét kort hver morgen sammen med børnene og siger, hvad der er tilbage.",
+     "activity": "Klip en papirlænke. Hver dag ryger ét led.",
+     "types": [
+      "K-137"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.3",
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:goodbye-kindergarten",
+     "id": "tema-farvel",
+     "title": "Farvel, og på gensyn",
+     "goal": "Vi siger både det sjove og det triste højt og lader børnene vælge, hvordan de siger farvel.",
+     "activity": "Kram, vink eller high five?",
+     "types": [
+      "K-590"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.2.1",
+      "DPL.3.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:looking-forward-to-school",
+     "id": "tema-farvel",
+     "title": "Hvad glæder du dig til?",
+     "goal": "Vi spørger også, hvad der er svært at vente på, og hvad barnet helst vil slippe for.",
+     "activity": "Vis med kroppen, hvor meget du glæder dig.",
+     "types": [
+      "K-589"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.M2",
+      "DPL.1.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:i-can",
+     "id": "tema-farvel",
+     "title": "Se, hvad jeg kan nu",
+     "goal": "Vi henter tegningen fra januar og lader barnet selv opdage, hvad der er sket.",
+     "activity": "Vis det, du øvede dig på i vinter.",
+     "types": [
+      "K-705"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "DPL.1.M1",
+      "DPL.1.1",
+      "DPL.1.M2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "tema-farvel",
+     "title": "De store viser de små en leg",
+     "goal": "Vi er selv med blandt de små og spørger, når vi ikke forstår reglen.",
+     "activity": "Leg den to gange. Hvem vil vise den i morgen?",
+     "types": [
+      "K-086"
+     ],
+     "copies": [
+      [
+       9
+      ]
+     ],
+     "lines": [
+      "DPL.2.5",
+      "DPL.3.M2",
+      "DPL.4.10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-froe",
+   "slug": "froe-og-have-boernehave",
+   "title": "Frø og have",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Frø og have i børnehaven: forårstema, 3–5 år",
+   "metaDescription": "Havetema i børnehaven: {L} aktiviteter, hvor vi sår bønner, vander et bed, måler spirer med en strimmel, ser på en blomst og læser om bien.",
+   "weeks": 1,
+   "why": "Når jorden er lun, kan vi så ude. Bønner i glas på vindueskarmen viser, hvad der sker nede i jorden.",
+   "uge": {
+    "samling": "En håndfuld frø på et hvidt fad. Hvad bliver de til? Vi gætter og skriver det på posen.",
+    "remse": "Lille frø i mørke muld, / sol og regn gør haven fuld.",
+    "ude": "Grav, riv, så og vand. Børnene bruger rigtige redskaber i børnestørrelse.",
+    "leg": "Planteskole med potter, prisskilte og en vandkande uden vand.",
+    "haender": "Lav potter af avispapir, så frøet kan plantes ud med potte og det hele.",
+    "bog": "»Bien og blomsten«. Når de kommer: »Fra frø til gulerod« og »Solsikken vokser«.",
+    "kig": "Hvem går hen til bedet af sig selv om morgenen? Lad barnet fortælle de andre, hvad der er sket.",
+    "pas": "Frø til såning er ikke mad, og nogle bønner er giftige rå. Vask hænder efter jord. Skovl og rive ligger ned."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-froe",
+     "title": "Bien og blomsten",
+     "goal": "Vi læser og går ud og ser på en rigtig blomst sammen med barnet og venter på en bi.",
+     "activity": "Flyv fra blomst til blomst med en vatpind.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-bienogblomsten",
+      "miniboeger-k631-bienogblomsten"
+     ],
+     "titles": {
+      "miniboeger-k629-bienogblomsten": "Minibog: Bien og blomsten",
+      "miniboeger-k631-bienogblomsten": "Læs og snak: Bien og blomsten"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:grows-along",
+     "id": "tema-froe",
+     "title": "Spiren vokser hver dag",
+     "goal": "Vi klipper en strimmel lige så lang som spiren og hænger den op ved siden af den fra i går.",
+     "activity": "Vokser du også? Stræk dig så langt, du kan.",
+     "types": [
+      "K-131"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.9",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seed-journal",
+     "id": "tema-froe",
+     "title": "Min bønne i glasset",
+     "goal": "Vi kigger sammen med børnene hver dag og lader dem tegne det, de ser, også når intet er sket.",
+     "activity": "Hvad tror du, der sker i nat?",
+     "types": [
+      "K-702"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.M2",
+      "DPL.5.4",
+      "DPL.5.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:kita-garden",
+     "id": "tema-froe",
+     "title": "Vi sår, vander og venter",
+     "goal": "Vi giver børnene det rigtige arbejde i bedet og lader dem selv finde ud af rækkefølgen.",
+     "activity": "Grav en rille med fingeren, og læg frøene én for én.",
+     "types": [
+      "K-972"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.M1",
+      "DPL.5.2",
+      "DPL.5.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-froe",
+     "title": "En krukke til min blomst",
+     "goal": "Vi laver runde bevægelser i jorden og med vandkanden, før vi tegner krukken.",
+     "activity": "Form en potte af ler med tommelfingrene.",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k425-4"
+     ],
+     "lines": [
+      "DPL.3.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-forskere",
+   "slug": "smaa-forskere-boernehave",
+   "title": "Små forskere",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Små forskere i børnehaven: tema om forsøg, 3–5 år",
+   "metaDescription": "Forsøgstema i børnehaven: {L} aktiviteter om magneter, luft, vand i glas og kugler, der ruller. Børnene gætter, prøver og fortæller, hvad de fandt ud af.",
+   "weeks": 1,
+   "why": "I maj kan forsøgene flyttes ud, og ingen er kede af det, når der bliver vådt.",
+   "uge": {
+    "samling": "Forskerspørgsmålet: Hvad tror du, der sker? Vi prøver det med det samme.",
+    "remse": "Gæt og kig, og prøv igen, / hvad fandt du så ud af, min ven?",
+    "ude": "Pust sæbebobler i vind og i læ. Hvor flyver de hen?",
+    "leg": "Laboratorium med kitler, bakker, dråbetællere og farvet vand.",
+    "haender": "Byg en kuglebane af rør og tape på væggen.",
+    "bog": "Slå op i en fagbog med billeder, når børnene spørger om noget. Vis, at I heller ikke vidste det.",
+    "kig": "Hvor mange gange prøver barnet, når det selv har fundet på forsøget?",
+    "pas": "Små stærke magneter er farlige at sluge: Brug kun store. En voksen er ved bordet hele tiden."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:fact-book-or-story-book",
+     "id": "tema-forskere",
+     "title": "En bog, der ved noget",
+     "goal": "Vi leder efter svaret i en rigtig fagbog sammen med børnene og viser, hvordan man finder siden.",
+     "activity": "Hvilken bog kan fortælle om edderkopper?",
+     "types": [
+      "K-744"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:pour-and-compare",
+     "id": "tema-forskere",
+     "title": "Hæld fra det høje glas til det brede",
+     "goal": "Vi hælder langsomt og spørger, hvad børnene ser, uden at fortælle, hvad der er rigtigt.",
+     "activity": "Hæld med tragt, kop og ske. Hvad går hurtigst?",
+     "types": [
+      "K-134"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.M2",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:magnets-push-and-pull",
+     "id": "tema-forskere",
+     "title": "Hvad kan magneten få fat i?",
+     "goal": "Vi giver børnene en stor magnet og går med rundt på stuen. Alle gæt bliver prøvet.",
+     "activity": "Fisk efter clips med en magnet i en snor.",
+     "types": [
+      "K-897"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.8",
+      "DPL.5.M2",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:air-is-there",
+     "id": "tema-forskere",
+     "title": "Er der noget i den tomme pose?",
+     "goal": "Vi fanger luft sammen med børnene og lader dem mærke, at posen gør modstand.",
+     "activity": "Pres et omvendt glas ned i vand. Hvad sker der?",
+     "types": [
+      "K-051"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.8",
+      "DPL.5.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:we-found-out",
+     "id": "tema-forskere",
+     "title": "Det fandt vi ud af",
+     "goal": "Vi skriver barnets egen forklaring ned og spørger, hvordan det fandt på at prøve.",
+     "activity": "Vis de andre dit forsøg én gang til.",
+     "types": [
+      "K-890"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.11",
+      "DPL.5.1",
+      "DPL.5.10"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:ramp-to-target",
+     "id": "tema-forskere",
+     "title": "Kan kuglen ramme koppen?",
+     "goal": "Vi venter med gode råd og spørger: Hvad vil du lave om til næste gang?",
+     "activity": "Stil brættet højere. Hvor løber kuglen nu hen?",
+     "types": [
+      "K-697"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.1",
+      "DPL.5.11",
+      "DPL.5.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-smaakryb",
+   "slug": "smaakryb-boernehave",
+   "title": "Småkryb i græsset",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Småkryb i børnehaven: tema for 3–5 år",
+   "metaDescription": "Tema om småkryb i børnehaven: {L} aktiviteter om larven, der bliver til sommerfugl, bænkebidere under stenen, et insekthotel og sneglen på vej til jordbærret.",
+   "weeks": 1,
+   "why": "I maj vrimler det under sten, i græsset og på bladene.",
+   "uge": {
+    "samling": "En lup og et glas med lufthuller i låget. Hvem er på besøg i dag?",
+    "remse": "»Lille Peter Edderkop« (gammel fingersang), først langsomt og så hurtigt.",
+    "ude": "Vend en sten, kig, og læg den forsigtigt tilbage. Der bor nogen.",
+    "leg": "Kryb og kravl: Alle kravler, ruller sig sammen eller spinder med et garnnøgle.",
+    "haender": "Lav småkryb af ler, piberensere og små kogler. Hvor mange ben skal den have?",
+    "bog": "»Sommerfuglen«. Når de kommer: »Snegle om kap« og »Orme i et glas«.",
+    "kig": "Hvem går tæt på, og hvem ser på fra afstand? Begge dele er en måde at undersøge på.",
+    "pas": "Vi sætter dyrene ud igen samme dag, dér hvor vi fandt dem. Vi rører ikke bier og hvepse. Se efter flåter."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-smaakryb",
+     "title": "Sommerfuglen",
+     "goal": "Vi læser langsomt og lader barnet være larven, der spiser, sover og folder sig ud.",
+     "activity": "Rul dig ind i et tæppe, og kom ud med vinger.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-sommerfuglen",
+      "miniboeger-k631-sommerfuglen"
+     ],
+     "titles": {
+      "miniboeger-k629-sommerfuglen": "Minibog: Sommerfuglen",
+      "miniboeger-k631-sommerfuglen": "Læs og snak: Sommerfuglen"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "tema-smaakryb",
+     "title": "Et mønster af sten og blade",
+     "goal": "Vi begynder et mønster i græsset og går så lidt væk, så børnene kan gøre det til deres.",
+     "activity": "Blad, sten, blad, sten. Hvad kommer så?",
+     "types": [
+      "K-154"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.7",
+      "DPL.6.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:caterpillar-to-butterfly",
+     "id": "tema-smaakryb",
+     "title": "Fra æg til sommerfugl",
+     "goal": "Vi ser efter æg og larver på brændenælder og kål, mens børnene fortæller, hvad de tror, der sker.",
+     "activity": "Vis alle fire med kroppen: æg, larve, puppe, sommerfugl.",
+     "types": [
+      "K-996"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.2",
+      "DPL.5.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:garden-minibeasts",
+     "id": "tema-smaakryb",
+     "title": "Hvem bor under stenen?",
+     "goal": "Vi ligger på maven ved siden af børnene og siger de rigtige navne: bænkebider, regnorm, edderkop.",
+     "activity": "Hvem er hurtigst: sneglen eller bænkebideren?",
+     "types": [
+      "K-973"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.2",
+      "DPL.5.M2",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:home-for-minibeasts",
+     "id": "tema-smaakryb",
+     "title": "Et hus til de små dyr",
+     "goal": "Vi samler materialer med børnene og lader dem bestemme, hvordan huset skal se ud.",
+     "activity": "Fyld en dåse med hule stængler. Hvem flytter mon ind?",
+     "types": [
+      "K-071"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.M1",
+      "DPL.5.2",
+      "DPL.5.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-smaakryb",
+     "title": "Sneglen kravler hen til jordbærret",
+     "goal": "Vi finder en rigtig snegl og ser, hvor lang tid den er om at komme frem.",
+     "activity": "Kravl så langsomt, du kan. Den sidste vinder!",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintopgaver-let-k405-3"
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-trafik",
+   "slug": "trafik-og-ture-boernehave",
+   "title": "På tur i trafikken",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Trafik i børnehaven: tema om ture, hjelm og sele, 3–5 år",
+   "metaDescription": "Trafiktema i børnehaven: {L} aktiviteter til turen i byen: rød og grøn mand, hjelm og sele, hvad der kører, sejler og flyver, og byen set fra oven.",
+   "weeks": 1,
+   "why": "I maj går turene længere væk, og mange får cyklen frem.",
+   "uge": {
+    "samling": "En voksen har glemt, hvad den røde mand betyder. Kan børnene hjælpe?",
+    "remse": "Stop ved kanten, se dig om, / vent, til hele flokken kom.",
+    "ude": "Gå den samme rute hver dag i ugen. Børnene viser vej og siger stop ved kanten.",
+    "leg": "Løbehjulsbane med fodgængerfelt, lyskurv af pap og en tankstation.",
+    "haender": "Byg en by på et lagen med veje af tape.",
+    "bog": "»Min cykel« igen, nu hvor vejret er til det. Når den kommer: »Tur med bussen«.",
+    "kig": "Hvad ser barnet på i trafikken? Det er sjældent det samme, som vi selv ser.",
+    "pas": "Børn på 3–5 år går altid sammen med en voksen i trafikken, også når de kender reglerne. Vi holder i hånd eller i vognen."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "tema-trafik",
+     "title": "Lastbil, taxa, helikopter",
+     "goal": "Vi siger navnet, når vi ser køretøjet på gaden, og ikke kun, når kortet ligger foran os.",
+     "activity": "Hvilket køretøj er jeg? Lyt til lyden.",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "ordkort-med-billeder-let-koretojer-k324-92"
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:birds-eye-view",
+     "id": "tema-trafik",
+     "title": "Set fra oven og set fra siden",
+     "goal": "Vi stiller os på en stol eller en trappe sammen med børnene og ser på tingene dér fra.",
+     "activity": "Læg en sko på gulvet. Hvordan ser en fugl den?",
+     "types": [
+      "K-377"
+     ],
+     "pages": [
+      "kort-og-verdenshjoerner-let-k377-7"
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:road-safety",
+     "id": "tema-trafik",
+     "title": "Rød mand, grøn mand",
+     "goal": "Vi stopper altid selv for rødt og siger hver gang højt, hvad vi ser efter.",
+     "activity": "»Rød!«: alle er statuer. »Grøn!«: alle går.",
+     "types": [
+      "K-369"
+     ],
+     "pages": [
+      "faerdselslaere-let-k369-7"
+     ],
+     "lines": [
+      "DPL.4.1",
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:safety-gear",
+     "id": "tema-trafik",
+     "title": "Hjelm på og sele på",
+     "goal": "Vi viser på os selv, hvordan hjelmen skal sidde, og hjælper med spændet.",
+     "activity": "Find en hjelm til en bamse. Sidder den fast?",
+     "types": [
+      "K-803"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:transport-flying",
+     "id": "tema-trafik",
+     "title": "På land, på vand og i luften",
+     "goal": "Vi lader børnene køre, sejle og flyve legetøjet hen til det rigtige sted.",
+     "activity": "Et blåt tæppe er havet. Hvem må være dér?",
+     "types": [
+      "K-210"
+     ],
+     "pages": [
+      "sorter-i-naturen-let-k210-2"
+     ],
+     "lines": [
+      "DPL.5.11",
+      "DPL.3.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-trafik",
+     "title": "På cykel hen til rutsjebanen",
+     "goal": "Vi tegner banen med kridt ude og lader barnet køre den på løbehjul, før det prøver på papir.",
+     "activity": "Kør uden om keglerne, og brems ved stregen.",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintopgaver-k405-14"
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-egenuge",
+   "slug": "boernenes-egen-uge-boernehave",
+   "title": "Børnenes egen uge",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Børnenes egen uge i børnehaven: tema, 3–5 år",
+   "metaDescription": "En uge efter børnenes egne interesser: {L} aktiviteter, hvor hvert barn vælger til og fra, laver en plan, går i dybden, tager billeder med lov og viser det frem.",
+   "weeks": 1,
+   "why": "Sidst på året ved børnene, hvad de er optaget af. I denne uge er det dem, der planlægger.",
+   "uge": {
+    "samling": "Hvad vil vi vide mere om? Vi tegner alle ideerne på et stort papir.",
+    "remse": "Vælg det til, og vælg det fra, / sig nej tak, og sig så ja.",
+    "ude": "Tag en af interesserne med udenfor: dinosaurspor, biler, danse, regnorme.",
+    "leg": "Tre legesteder står fremme hele ugen, så legen kan fortsætte dagen efter.",
+    "haender": "Et skilt til hvert projekt: »Vi er ikke færdige. Lad det stå«.",
+    "bog": "»På biblioteket«, og så finder hvert barn en bog, der passer til dets emne, også hvis det kun er til billederne.",
+    "kig": "Hvad sker der, når I giver mere tid og blander jer mindre? Hvilke børn finder hinanden?",
+    "pas": "Alle emner er gode nok. Vi roser ikke det ene barns projekt som finere end det andets."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:opinion-favorite-why",
+     "id": "tema-egenuge",
+     "title": "Den bog kan jeg bedst lide",
+     "goal": "Vi spørger, hvad der er godt ved bogen, og læser den, også når det er den samme som i går.",
+     "activity": "Læg en pude på din yndlingsbog.",
+     "types": [
+      "K-919"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.M2",
+      "DPL.1.10"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:share-and-celebrate",
+     "id": "tema-egenuge",
+     "title": "Se, hvad jeg har lavet",
+     "goal": "Vi ser længe på det sammen med barnet og siger det, vi ser, før vi siger, at det er flot.",
+     "activity": "Lav en udstilling i vindueskarmen med navn på.",
+     "types": [
+      "K-881"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.1",
+      "DPL.2.1",
+      "DPL.6.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:treasure-map-for-a-friend",
+     "id": "tema-egenuge",
+     "title": "Et skattekort til en ven",
+     "goal": "Vi går ruten med barnet og lader det selv finde på, hvordan en sten eller en trappe skal se ud på kortet.",
+     "activity": "Gem en knap, og vis vej med ord og arme.",
+     "types": [
+      "K-183"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:choosing-one-thing",
+     "id": "tema-egenuge",
+     "title": "Jeg vælger det til, og jeg vælger det fra",
+     "goal": "Vi siger, at det er i orden at sige nej tak, og at man gerne må vælge om.",
+     "activity": "Tre billeder: male, bygge, lytte. Hvor går du hen?",
+     "types": [
+      "K-717"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.10",
+      "DPL.1.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:plan-do-review",
+     "id": "tema-egenuge",
+     "title": "Min plan, og hvordan det gik",
+     "goal": "Vi følger børnenes plan, også når vi selv ville have gjort det anderledes.",
+     "activity": "Hvad skal du bruge? Hent det, og gå i gang.",
+     "types": [
+      "K-769"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.10",
+      "DPL.1.3",
+      "DPL.1.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:what-to-share-online",
+     "id": "tema-egenuge",
+     "title": "Må jeg tage et billede af dig?",
+     "goal": "Vi spørger selv barnet hver gang, før vi tager et billede, og lægger kameraet væk ved et nej.",
+     "activity": "Tag billeder med et kamera af pap. Spørg først!",
+     "types": [
+      "K-740"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.6.10"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:invent-a-game",
+     "id": "tema-egenuge",
+     "title": "Vi finder på vores egen leg",
+     "goal": "Vi skriver reglerne ned, som børnene siger dem, og leger med, når vi bliver inviteret.",
+     "activity": "En bold, et reb og tre venner. Hvad kan det blive til?",
+     "types": [
+      "K-100"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "DPL.2.1",
+      "DPL.2.4",
+      "DPL.2.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-flag",
+   "slug": "flag-og-foedselsdag-boernehave",
+   "title": "Flag og fødselsdag",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Flag og fødselsdag i børnehaven: tema, 3–5 år",
+   "metaDescription": "Fødselsdagstema i børnehaven: {L} aktiviteter om Dannebrog, årets fødselsdage, kage, der skal deles, bordet, der skal dækkes, og balloner at tegne.",
+   "weeks": 1,
+   "why": "I juni ser vi mange flag: på Grundlovsdag, på Valdemarsdag og hver gang, nogen har fødselsdag.",
+   "uge": {
+    "samling": "Vi hejser et lille flag for den, der snart har fødselsdag. Hvad skal der ske på dagen?",
+    "remse": "Vi synger den fødselsdagssang, som barnet selv vælger, gerne på mere end ét sprog.",
+    "ude": "Gå på flagjagt. Hvor mange flag kan vi se fra lågen?",
+    "leg": "Fødselsdag for bamserne: invitation, gave, kage og en sang.",
+    "haender": "Lav en guirlande af flag og selvfundne mønstre.",
+    "bog": "»Min fødselsdag«: Hvem kommer? Når den kommer: »Vi hejser flaget« til højtlæsning.",
+    "kig": "Hvem vil fejres med brask og bram, og hvem vil helst have det stille? Spørg barnet.",
+    "pas": "Ikke alle familier fejrer fødselsdag. Spørg først. Balloner er farlige for de mindste, når de går i stykker: Saml stumperne op med det samme."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-flag",
+     "title": "Min fødselsdag",
+     "goal": "Vi læser og lader barnet fortælle, hvordan det gerne selv vil fejres.",
+     "activity": "Pust usynlige lys ud på en kage af sand.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-minfodselsdag",
+      "miniboeger-k631-minfodselsdag"
+     ],
+     "titles": {
+      "miniboeger-k629-minfodselsdag": "Minibog: Min fødselsdag",
+      "miniboeger-k631-minfodselsdag": "Læs og snak: Min fødselsdag"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:plan-count-measure",
+     "id": "tema-flag",
+     "title": "Vi dækker fødselsdagsbord",
+     "goal": "Vi lader børnene finde ud af, hvor mange der skal bruges, og henter mere, når der mangler noget.",
+     "activity": "En kop til hver bamse. Er der nok?",
+     "types": [
+      "K-781"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:our-flag",
+     "id": "tema-flag",
+     "title": "Dannebrog og andre flag",
+     "goal": "Vi fortæller, at flaget er rødt med et hvidt kors, og ser også på de flag, familierne selv har.",
+     "activity": "Løb med et flag i vinden. Hvordan lyder det?",
+     "types": [
+      "K-156"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.6.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:months-and-birthdays",
+     "id": "tema-flag",
+     "title": "Hvornår har du fødselsdag?",
+     "goal": "Vi hænger alle fødselsdage op i årets rækkefølge, så hvert barn kan finde sig selv.",
+     "activity": "Stil jer sammen med dem, der har fødselsdag om sommeren.",
+     "types": [
+      "K-091"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.3",
+      "DPL.6.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:fair-for-everyone",
+     "id": "tema-flag",
+     "title": "Er der kage til alle?",
+     "goal": "Vi lader børnene selv finde en løsning, når der er for lidt, og spørger alle, om den er god nok.",
+     "activity": "Fem bamser og tre boller. Hvad gør vi?",
+     "types": [
+      "K-721"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.6.3",
+      "DPL.2.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-flag",
+     "title": "Kage og balloner",
+     "goal": "Vi tegner med på papirdugen, så hele bordet bliver ét billede.",
+     "activity": "Tegn balloner i luften med begge arme.",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k425-3"
+     ],
+     "lines": [
+      "DPL.3.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-vand",
+   "slug": "leg-med-vand-boernehave",
+   "title": "Leg med vand",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Leg med vand i børnehaven: sommertema, 3–5 år",
+   "metaDescription": "Vandtema i børnehaven: {L} aktiviteter med både, der flyder, stof, der holder vand ude, kander at fylde og en god vane: Ved vandet er en voksen altid med.",
+   "weeks": 1,
+   "why": "Når det er varmt, bliver vandet den bedste legekammerat.",
+   "uge": {
+    "samling": "En skål vand midt i kredsen. Hvad kan den? Børnene viser det med en ske, en svamp og en hånd.",
+    "remse": "Pjask og plask og dryp og drop, / vandet løber ned ad min krop.",
+    "ude": "Vandbane med tagrender, spande og en slange på lavt tryk.",
+    "leg": "Bilvask, fiskehandel og båd med plads til alle.",
+    "haender": "Tryk svampe af i maling, og se vand trække op gennem papir.",
+    "bog": "»I svømmehallen«: Hvad skal med i tasken?",
+    "kig": "Hvem går i til knæene, og hvem dypper en finger? Begge dele er at være med.",
+    "pas": "En voksen ser på børnene hele tiden, når der er vand, også i et soppebassin. Kar og baljer tømmes efter brug. Redningsvest på i båd."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-vand",
+     "title": "I svømmehallen",
+     "goal": "Vi læser og pakker en rigtig badetaske sammen med barnet.",
+     "activity": "Svøm hen over gulvet på maven.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-isvommehallen",
+      "miniboeger-k631-isvommehallen"
+     ],
+     "titles": {
+      "miniboeger-k629-isvommehallen": "Minibog: I svømmehallen",
+      "miniboeger-k631-isvommehallen": "Læs og snak: I svømmehallen"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-capacity",
+     "id": "tema-vand",
+     "title": "Hvem kan rumme mest?",
+     "goal": "Vi stiller kander, kopper og bøtter frem og lader børnene hælde, til de selv er tilfredse med svaret.",
+     "activity": "Fyld den høje flaske fra den lave skål. Er der plads?",
+     "types": [
+      "K-727"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:boat-test",
+     "id": "tema-vand",
+     "title": "Vores både flyder",
+     "goal": "Vi lader båden synke og spørger, hvad barnet vil prøve næste gang.",
+     "activity": "Byg en båd af en mælkekarton. Kan den sejle med en sten?",
+     "types": [
+      "K-700"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.1",
+      "DPL.5.6",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:keeps-water-out",
+     "id": "tema-vand",
+     "title": "Bliver bamsen våd?",
+     "goal": "Vi lader børnene gætte først og derefter dryppe på stof, folie og regntøj.",
+     "activity": "Giv en legefigur en hat på. Dryp!",
+     "types": [
+      "K-055"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.1",
+      "DPL.5.M2",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:safe-at-the-water",
+     "id": "tema-vand",
+     "title": "Ved vandet er en voksen altid med",
+     "goal": "Vi siger det samme hver gang, før vi går hen til vandet, og står selv yderst.",
+     "activity": "Leg, at tæppet er en sø. Hvem skal du have i hånden?",
+     "types": [
+      "K-159"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.7",
+      "DPL.4.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-vand",
+     "title": "Sejl ud til øen",
+     "goal": "Vi sejler med på gulvet og siger til, når der er et skær, så børnene finder en anden vej.",
+     "activity": "Skub en papirbåd hen over vandet ved at puste.",
+     "types": [
+      "K-407"
+     ],
+     "pages": [
+      "labyrintopgaver-let-k407-3"
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-strand",
+   "slug": "strand-og-sankthans-boernehave",
+   "title": "Stranden og Sankt Hans",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Strand og Sankt Hans i børnehaven: tema, 3–5 år",
+   "metaDescription": "Tema om strand og Sankt Hans i børnehaven: {L} aktiviteter med glatte sten, det, havet skyller op, krabber i to størrelser og stregen ved bålet.",
+   "weeks": 1,
+   "why": "Den 23. juni er det sankthansaften, og i Danmark er der aldrig langt til en strand.",
+   "uge": {
+    "samling": "En spand sand med noget gemt i. Mærk efter: sten, skal, tang eller fjer?",
+    "remse": "Bølgen kommer, bølgen går, / sletter sporet, hvor vi står.",
+    "ude": "Tur til strand, fjord eller sø. Kan I ikke komme af sted, så hent sand, sten og skaller hjem i en balje.",
+    "leg": "Ishus på stranden, eller øde ø med telt og kikkert.",
+    "haender": "Læg billeder i sandet af sten og tang, og tag et foto, før vandet tager dem.",
+    "bog": "»På stranden«. Når de kommer: »Vi fanger krabber« og »Sankt Hans«.",
+    "kig": "Hvad tager barnet op, og hvad lægger det tilbage? Spørg, hvad der er særligt ved netop den sten.",
+    "pas": "Tæl børnene ved vandet hele tiden, og hav aftalt, hvem der ser på hvem. Ved bålet står børnene bag en streg sammen med en voksen. Noget, der ligner rav, samles kun op af en voksen: I sjældne tilfælde er det fosfor, som kan brænde."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-strand",
+     "title": "På stranden",
+     "goal": "Vi læser med fødderne i sandkassen og lader barnet vise, hvad det selv ville lede efter.",
+     "activity": "Grav et hul, og læg en skat i.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "miniboeger-k629-pastranden",
+      "miniboeger-k631-pastranden"
+     ],
+     "titles": {
+      "miniboeger-k629-pastranden": "Minibog: På stranden",
+      "miniboeger-k631-pastranden": "Læs og snak: På stranden"
+     },
+     "lines": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "tema-strand",
+     "title": "Krabben, der er størst",
+     "goal": "Vi lægger rigtige skaller i rækker og bytter en ud, mens børnene ser væk.",
+     "activity": "Fire små fodspor og ét stort. Hvem har gået her?",
+     "types": [
+      "K-044"
+     ],
+     "pages": [
+      "find-forskellen-strand-sh-2-k044-6"
+     ],
+     "lines": [
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:observe-rocks",
+     "id": "tema-strand",
+     "title": "Min sten er glat og grå",
+     "goal": "Vi vælger selv en sten og beskriver den, så børnene hører mange ord for det samme.",
+     "activity": "Læg stenen i vand. Hvad sker der med farven?",
+     "types": [
+      "K-829"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.M2",
+      "DPL.5.11",
+      "DPL.5.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "tema-strand",
+     "title": "Hvad er fra naturen?",
+     "goal": "Vi lægger det, vi har fundet, på et lagen og taler om, hvem der har lavet det.",
+     "activity": "To cirkler i sandet: fra havet og fra mennesker.",
+     "types": [
+      "K-214"
+     ],
+     "pages": [
+      "sorter-i-naturen-let-k214-3"
+     ],
+     "lines": [
+      "DPL.5.11",
+      "DPL.5.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:bonfire-distance",
+     "id": "tema-strand",
+     "title": "Bålet: her står vi",
+     "goal": "Vi lægger stregen sammen med børnene, før bålet tændes, og står selv ved siden af dem.",
+     "activity": "Et bål af klodser og silkepapir. Hvor går stregen?",
+     "types": [
+      "K-146"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.7",
+      "DPL.4.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-strand",
+     "title": "Søstjerner på havets bund",
+     "goal": "Vi tegner i vådt sand med hele hånden, før vi tegner på papir.",
+     "activity": "Lig på ryggen som en søstjerne.",
+     "types": [
+      "K-427"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k427-5"
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.4.M1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-sommer",
+   "slug": "sommer-i-boernehaven",
+   "title": "Sommer i børnehaven",
+   "grade": "P",
+   "subject": "theme",
+   "month": "July",
+   "metaTitle": "Sommer i børnehaven: tema for juli, 3–5 år",
+   "metaDescription": "Sommertema i børnehaven: {L} aktiviteter til små grupper i juli: blomsterkrans, sol og skygge, en isterning, der skal reddes, og ferieminder.",
+   "weeks": 1,
+   "why": "I juli er vi få, og grupperne er blandet. Der er tid til at ligge i græsset.",
+   "uge": {
+    "samling": "Vi sidder under et træ. Hvem er her i dag, og hvem er på ferie?",
+    "remse": "Sol på næse, sand på tæer, / det er sommer, hvor vi er.",
+    "ude": "Hele dagen ude, hvis vejret er til det. Tag kludekassen, bøgerne og maden med.",
+    "leg": "Campingplads med telt, madkurv og nabo.",
+    "haender": "Bind en krans af mælkebøtter og græs, eller prik blomster fast i ler.",
+    "bog": "Læs i skyggen. Når den kommer: »Is på havnen«.",
+    "kig": "Hvem leger sammen nu, hvor de sædvanlige venner er væk? Husk det til august.",
+    "pas": "Skygge, solhat og solcreme. Vand at drikke hele dagen. Tjek for flåter, når vi har siddet i højt græs."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:tell-an-experience",
+     "id": "tema-sommer",
+     "title": "Min hånd kan fortælle",
+     "goal": "Vi lytter til det hele og spørger kun om det, vi rigtig gerne vil vide.",
+     "activity": "Én finger for hvem, én for hvor. Hvad skete der så?",
+     "types": [
+      "K-927"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.M2",
+      "DPL.3.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:flower-wreath-pattern",
+     "id": "tema-sommer",
+     "title": "Blomsterkransen: gul, hvid, gul, hvid",
+     "goal": "Vi lægger blomsterne i græsset først og siger farverne højt sammen med børnene.",
+     "activity": "Stå i ring. Rejs dig, sæt dig, rejs dig. Hvad gør den næste?",
+     "types": [
+      "K-147"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sun-warms",
+     "id": "tema-sommer",
+     "title": "Sol eller skygge: hvor er det varmest?",
+     "goal": "Vi mærker på sten, sand og metal sammen med børnene og prøver de samme steder senere på dagen.",
+     "activity": "Læg hånden på muren i solen og på muren i skyggen.",
+     "types": [
+      "K-703"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.M2",
+      "DPL.5.11",
+      "DPL.4.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:make-shade",
+     "id": "tema-sommer",
+     "title": "Red isterningen fra solen",
+     "goal": "Vi giver børnene stof, blade og æsker og lader dem finde på deres egen skygge.",
+     "activity": "To isterninger. Hvilken holder længst?",
+     "types": [
+      "K-704"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.1",
+      "DPL.5.6",
+      "DPL.5.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:big-questions",
+     "id": "tema-sommer",
+     "title": "Hvor går solen hen om aftenen?",
+     "goal": "Vi svarer med: »Hvad tror du?«, og skriver børnenes forklaringer ned.",
+     "activity": "Lig på ryggen, og kig op. Hvad undrer du dig over?",
+     "types": [
+      "K-785"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.1.11",
+      "DPL.1.4",
+      "DPL.3.M2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-sommer",
+     "title": "Mariehønen flyver hen til solsikken",
+     "goal": "Vi lader en rigtig mariehøne kravle på hånden og ser, hvilken vej den tager.",
+     "activity": "Flyv, land, og fold vingerne sammen.",
+     "types": [
+      "K-406"
+     ],
+     "pages": [
+      "labyrintopgaver-let-k406-3"
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

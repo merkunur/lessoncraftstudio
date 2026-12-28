@@ -6848,6 +6848,11 @@
      "grade": "0"
     },
     {
+     "id": "DPL.3.M1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "DPL.3.M2",
      "rel": "teaches",
      "grade": "P"
@@ -22869,6 +22874,16 @@
   "P:movement-course": {
    "rows": [
     {
+     "id": "DPL.4.7",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "DPL.4.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "DPL.4.M1",
      "rel": "teaches",
      "grade": "P"
@@ -22884,8 +22899,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "a point of the year before school: no goal of the documents registered here asks for it"
+   "by": "authored"
   },
   "K:trusted-adults": {
    "rows": [
@@ -23168,6 +23182,11 @@
      "id": "SSF.3.K1",
      "rel": "teaches",
      "grade": "0-3"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares",
+     "grade": "P"
     },
     {
      "id": "DPL.1.6",

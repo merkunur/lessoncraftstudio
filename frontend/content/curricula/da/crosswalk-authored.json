@@ -5955,6 +5955,10 @@
     {
      "id": "SSF.3.K1",
      "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
     }
    ]
   },
@@ -10088,6 +10092,10 @@
     },
     {
      "id": "BH.0.K6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.M1",
      "rel": "teaches"
     }
    ],
@@ -16207,7 +16215,18 @@
   },
   "P:movement-course": {
    "none": "a point of the year before school: no goal of the documents registered here asks for it",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "review": "da-adapt-p",
+   "rows": [
+    {
+     "id": "DPL.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Barfodsbanen« the bare feet, the balance and the joints work together on five surfaces (taktil sans, labyrintsans, muskel-led-sans). In »Barfodsbanen« the child meets the world with the body and through it."
   },
   "P:song-in-pictures": {
    "none": "a point of the year before school: no goal of the documents registered here asks for it",

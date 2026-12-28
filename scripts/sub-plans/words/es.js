@@ -33,7 +33,7 @@ module.exports = {
     'cuerda', 'máquina', 'esquina', 'esquinas', 'mitad', 'manecilla', 'manecillas', 'termómetro', 'columna', 'columnas', 'escalón', 'cadena', 'peso',
     'pesos', 'cuenta', 'cuentas', 'borde', 'marzo', 'marca', 'leer', 'escribir', 'dibujar', 'pintar', 'caminar', 'saltar', 'correr', 'sentarse', 'comer',
     'jugar', 'cantar', 'contar', 'dormir', 'beber', 'rojo', 'azul', 'verde', 'amarillo', 'negro', 'blanco', 'rosa', 'morado', 'café', 'gris']),
-  homographs: new Set(['como', 'sobre', 'vela', 'cola', 'uno', 'sal', 'pasa', 'taza', 'sierra', 'cena', 'muñeca', 'tarde', 'nada', ...lanes.homographs]),
+  homographs: new Set(['como', 'sobre', 'cerca', 'vela', 'cola', 'uno', 'sal', 'pasa', 'taza', 'sierra', 'cena', 'muñeca', 'tarde', 'nada', ...lanes.homographs]),
   examples: lanes.examples,
   drawn: lanes.drawn,
 };

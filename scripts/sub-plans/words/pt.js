@@ -34,7 +34,7 @@ module.exports = {
     'colunas', 'degrau', 'corrente', 'real', 'reais', 'conta', 'contas', 'borda', 'março', 'marca', 'ler', 'escrever', 'desenhar', 'pintar', 'andar',
     'pular', 'correr', 'sentar', 'comer', 'brincar', 'cantar', 'contar', 'dormir', 'beber', 'vermelho', 'azul', 'verde', 'amarelo', 'preto', 'branco',
     'rosa', 'roxo', 'marrom', 'cinza']),
-  homographs: new Set(['como', 'vela', 'manga', 'sobe', 'pia', 'nada', 'uma', 'sal', 'sola', 'tarde', 'mata', ...lanes.homographs]),
+  homographs: new Set(['como', 'vela', 'meia', 'pena', 'manga', 'sobe', 'pia', 'nada', 'uma', 'sal', 'sola', 'tarde', 'mata', ...lanes.homographs]),
   examples: lanes.examples,
   drawn: lanes.drawn,
 };

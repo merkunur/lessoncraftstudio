@@ -63,7 +63,7 @@ S['K-935'] = {
   ],
 };
 /** one and many; the wrong forms are the ones children try themselves */
-const MANGE = [['bil', 'biler', 'bile', 'bilner'], ['bog', 'bøger', 'boger', 'bogs'], ['mus', 'mus', 'muser', 'musser'], ['hånd', 'hænder', 'hånder', 'hånds'], ['fod', 'fødder', 'fodder', 'foder'], ['tand', 'tænder', 'tander', 'tands'], ['gås', 'gæs', 'gåser', 'gåsser'], ['ko', 'køer', 'koer', 'kover'], ['mand', 'mænd', 'mander', 'mands'], ['får', 'får', 'fårer', 'fårs'], ['kat', 'katte', 'kater', 'kats'], ['æble', 'æbler', 'æblere', 'æbs'], ['hus', 'huse', 'huser', 'hyser'], ['blomst', 'blomster', 'blomste', 'blomstre']];
+const MANGE = [['bil', 'biler', 'bile', 'bilner'], ['bog', 'bøger', 'boger', 'bogs'], ['mus', 'mus', 'muser', 'musere'], ['hånd', 'hænder', 'hånder', 'hånds'], ['fod', 'fødder', 'fodder', 'foder'], ['tand', 'tænder', 'tander', 'tands'], ['gås', 'gæs', 'gåser', 'gåsser'], ['ko', 'køer', 'koer', 'kover'], ['mand', 'mænd', 'mander', 'mands'], ['får', 'får', 'fårer', 'fårs'], ['kat', 'katte', 'kater', 'kats'], ['æble', 'æbler', 'æblere', 'æbs'], ['hus', 'huse', 'huser', 'hyser'], ['blomst', 'blomster', 'blomste', 'blomstre']];
 const ET = [['bil', 'biler', 'én'], ['kat', 'katte', 'én'], ['hund', 'hunde', 'én'], ['bold', 'bolde', 'én'], ['hus', 'huse', 'ét'], ['blomst', 'blomster', 'én'], ['æble', 'æbler', 'ét'], ['svamp', 'svampe', 'én'], ['bog', 'bøger', 'én'], ['træ', 'træer', 'ét'], ['stol', 'stole', 'én'], ['hue', 'huer', 'én']];
 const ART = Object.fromEntries('mus:En får:Et hus:Et æble:Et'.split(' ').map((s) => s.split(':')));
 S['K-875'] = {

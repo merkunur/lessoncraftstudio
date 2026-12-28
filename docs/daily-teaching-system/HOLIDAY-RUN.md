@@ -46,7 +46,7 @@ then one fix round. Reviewing also runs without a browser; the pictures are look
 
 ## Ready list, per language (it, es, pt), complete before Sunday 12:00
 
-- [ ] curriculum: every framework checked at its source and registered; crosswalk; every objective P-3 given to a unit or ruled out
+- [x] curriculum: every framework checked at its source and registered; crosswalk; every objective P-3 given to a unit or ruled out (it, es, pt: 28 December, 05:00 to 06:00; open lines and nearest siblings in `stage-p/<loc>/c1/`)
 - [ ] readers: reading order of that country, word list by rule, gate, plan of the 300 books, the first books written and reviewed
 - [ ] names, seasons, customs, money, school day, the words teachers use: one decided page
 - [ ] lists of pages and units per subject and band, from the closest finished sibling; numbers and prefixes reserved

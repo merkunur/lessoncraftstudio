@@ -2987,6 +2987,15 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-28 (4) — the curricula of Italy, Mexico and Brazil in force; first Danish page batch
+
+- **Italy** (e512b4b3e): infanzia and class 1 follow the Indicazioni 2025, classes 2 and 3 those of 2012, educazione civica 2024. `scripts/curricula/in-force.js` keeps them apart per class and school year: change YEAR it each summer. 406 goals P to 3 owed, 85 need a lesson of their own.
+- **Mexico** (7e189b1bc): Plan de Estudio 2022 holds; 946 goals P to 3.º, 250 need a lesson of their own, 70 ruled out. Pages now show the contenido beside the campo (`show.js`: titleKinds, titleMax). A third-year preschool page may name goals of the first two years ("reviews").
+- **Brazil** (2607732e9): BNCC of 2018 holds; registered as new: EI02 (3 years), BNCC Computação (compulsory from 2026), Ensino Religioso (owed, about many traditions), Educação Física (listed only). 437 goals owed, 44 need a lesson of their own, 10 ruled out. EI03 counts for the preschool years and for K.
+- Packages cut: year plans of the three languages (lit, math, world, preschool), the three reading series, twelve Danish unit lanes (`packages/da/units/`). The comparison lists were cut to a third (12 MB to 4 MB): the open goals stand once, in OPEN-LINES.md.
+- Danish 0. klasse, dansk: 89 page types, 1,376 copies (dacc83a36); one review (14 must, 49 should), all fixed. Minibog "Postbuddet kommer" had one d too few: corrected live, and a rule in the page gate.
+- Costs measured: a curriculum 254,000 to 340,000 tokens and 27 to 37 minutes; a page batch 80 minutes, its review 14, its fix round with all ZIPs 35.
+
 ## 2026-12-28 (3): all 300 Danish readers live; first Danish page batch written
 
 - 96 decodable books (trin 2-17), 204 with pictures (niveau A-I), 636 pages, 25 overview pages, room on the homepage. Started 27 Dec late evening, complete 28 Dec 05:00. 5 native reviews (90 must, 210 should, all fixed), 184 poisons, 2,043 words with pronunciation from the NST lexicon.

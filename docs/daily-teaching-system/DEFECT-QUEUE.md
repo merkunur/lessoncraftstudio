@@ -42,6 +42,9 @@ One line per defect: language · page or picture · what is wrong · the correct
 - About 300 live pages show an older picture and cannot be built today, mostly letter pages (K-317, K-318, G1-305) whose letter has too few
   clear pictures: `closing/pages/NOT-BUILDABLE.tsv`. The way out is more pictures per letter. The pages are not wrong.
 
+- **Found by the Danish round, 2026-12-28 (safety in pictures):** no, fi · the child on the sled (`ake-ned`) has no helmet; sv, no, fi · two children on the jetty and no grown-up (`bigScene`). Danish versions to copy: `da-kaelk` and `soebillede` in `_da-lit-k-art.js`; pages of batches no.lit-k, fi.lit-k, sv.lit-k. 
+- da · "overalls" in the shared word list shows bib overalls: "smækbukser" (the catalogue pages K-569 and K-574 say it already).
+
 ## 7. Search only
 - all · G1-110 "Domino Math" has `arrays-multiplication` in its address. Content right; advice: leave it.
 

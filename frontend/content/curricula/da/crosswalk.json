@@ -8377,7 +8377,53 @@
    "by": "authored"
   },
   "1:ng-and-nk": {
-   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:soft-d": {
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:ch-words": {
@@ -8899,6 +8945,31 @@
     },
     {
      "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:vowel-letter-two-sounds": {
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
      "rel": "teaches",
      "grade": "1-2"
     }

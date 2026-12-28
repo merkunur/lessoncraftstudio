@@ -15884,8 +15884,26 @@
    "review": "new-3, read against the goal texts and the pages 2026-12-22"
   },
   "1:ng-and-nk": {
-   "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The pupil reads and spells ng and nk as one sound group (seng, ring, bænk).",
+   "review": "lead, da-lit-1, 2026-12-28"
   },
   "1:aai-ooi-oei": {
    "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
@@ -20583,6 +20601,50 @@
    ],
    "why": "The child tells and draws one piece of news of the week: what happened, where, and how it felt.",
    "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:vowel-letter-two-sounds": {
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The pupil hears that a vowel letter can have two sounds (is and fisk), tries the other sound while reading and spells such words.",
+   "review": "lead, da-lit-1, 2026-12-28"
+  },
+  "1:soft-d": {
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The pupil hears, reads and spells the soft d after a vowel (mad, gade) and tells it from the hard d.",
+   "review": "lead, da-lit-1, 2026-12-28"
   }
  }
 }

@@ -18032,6 +18032,14 @@
   "1:laskiainen-shrovetide": {
    "none": "its goals stand in the KRLE plan of this registry, mapped in a file of its own; no goal of the other subjects of the first classes asks for it",
    "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:vowel-letter-two-sounds": {
+   "none": "a point of Danish reading: one vowel letter with two sounds, as in is and fisk",
+   "review": "lead, 2026-12-28"
+  },
+  "1:soft-d": {
+   "none": "a point of Danish reading and spelling: the soft d after a vowel, as in mad",
+   "review": "lead, 2026-12-28"
   }
  }
 }

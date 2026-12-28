@@ -8993,6 +8993,10 @@
    ],
    "by": "authored"
   },
+  "1:soft-d": {
+   "none": "a point of Danish reading and spelling: the soft d after a vowel, as in mad",
+   "by": "authored"
+  },
   "1:ch-words": {
    "rows": [
     {
@@ -9527,6 +9531,10 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "1:vowel-letter-two-sounds": {
+   "none": "a point of Danish reading: one vowel letter with two sounds, as in is and fisk",
    "by": "authored"
   },
   "1:first-double-consonants": {

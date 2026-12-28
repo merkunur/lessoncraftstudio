@@ -5882,6 +5882,10 @@
    "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
    "by": "review"
   },
+  "1:soft-d": {
+   "none": "the point names no standard of these documents (\"READINESS:soft-d\")",
+   "by": "code"
+  },
   "1:ch-words": {
    "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
    "by": "review"
@@ -6346,6 +6350,10 @@
      "grade": "1"
     }
    ],
+   "by": "code"
+  },
+  "1:vowel-letter-two-sounds": {
+   "none": "the point names no standard of these documents (\"READINESS:vowel-letter-two-sounds\")",
    "by": "code"
   },
   "1:first-double-consonants": {

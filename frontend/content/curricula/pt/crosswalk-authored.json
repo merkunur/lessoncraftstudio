@@ -242,6 +242,10 @@
     {
      "id": "EF01MA22",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET07",
+     "rel": "teaches"
     }
    ],
    "why": "Sorting the scene into kinds is 'classificar objetos e figuras' (EI03ET05) and counting each kind relates numbers to quantities (EI03ET07). Classify-then-count is the organising step of the small survey of EF01MA22, which the sheet does not carry out.",
@@ -3535,6 +3539,10 @@
     {
      "id": "EI03ET01",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02ET07",
+     "rel": "teaches"
     }
    ],
    "why": "Naming and labelling is the 'Localizar, nomear ... partes do corpo humano' part of EF01CI02 (1º ano); the functions are not covered. Knowing one's body is a step to 'valorização das características de seu corpo'.",
@@ -3649,6 +3657,10 @@
     {
      "id": "EF01GE10",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET01",
+     "rel": "teaches"
     }
    ],
    "why": "A week of weather is 'Registrar observações ... usando múltiplas linguagens' if the child fills it from what they see; hot and cold things compare objects 'observando suas propriedades'. Weather words come before describing 'ritmos da natureza (chuva, vento, calor etc.)'.",
@@ -3681,6 +3693,10 @@
     {
      "id": "EI03ET01",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02ET01",
+     "rel": "teaches"
     }
    ],
    "why": "Which body part serves each sense is a first step to 'partes do corpo humano e explicar suas funções' (1º ano). No Educação Infantil objective names the senses.",
@@ -3695,6 +3711,10 @@
     {
      "id": "EF01CI01",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET05",
+     "rel": "teaches"
     }
    ],
    "why": "Choosing a bin is classifying objects by likeness. It comes before the 1º ano's 'os modos como são descartados e como podem ser usados de forma mais consciente'.",
@@ -3708,6 +3728,10 @@
     },
     {
      "id": "EI03ET03",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02ET03",
      "rel": "teaches"
     }
    ],
@@ -4054,6 +4078,14 @@
     {
      "id": "EF02GE10",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02ET04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET04",
+     "rel": "teaches"
     }
    ],
    "why": "Matching a side view to the view from above is the idea before identifying objects 'em imagens aéreas e mapas (visão vertical) e fotografias (visão oblíqua)' (2º ano) and before 'mapas simples' (1º ano).",
@@ -4082,6 +4114,10 @@
     {
      "id": "EF02GE03",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET05",
+     "rel": "teaches"
     }
    ],
    "why": "Land, water and air is classification of figures. It comes before 'Comparar diferentes meios de transporte ..., indicando o seu papel na conexão entre lugares' (2º ano).",
@@ -4108,6 +4144,10 @@
     },
     {
      "id": "EI03ET03",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET05",
      "rel": "teaches"
     }
    ],
@@ -4217,6 +4257,10 @@
     {
      "id": "EF01CI03",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET06",
+     "rel": "teaches"
     }
    ],
    "why": "Hand-washing steps and body-care tools are the knowledge behind 'hábitos de autocuidado relacionados a higiene' and come before the 1º ano's reasons why 'lavar as mãos antes de comer, escovar os dentes...' are needed.",
@@ -4242,6 +4286,10 @@
     },
     {
      "id": "EF01GE04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EO06",
      "rel": "teaches"
     }
    ],
@@ -4381,6 +4429,10 @@
     {
      "id": "EI03ET01",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02ET01",
+     "rel": "teaches"
     }
    ],
    "why": "Finding the identical pair and the one that differs in detail, size or shape is 'estabelecer relações de comparação entre objetos, observando suas propriedades' (EI03ET01).",
@@ -4388,8 +4440,14 @@
   },
   "K:mazes": {
    "none": "No objective names finding a path through a maze.",
-   "why": "The route objectives (EF02MA13, EF03MA12) ask the child to sketch and describe routes in real spaces, and the fine-motor objective EI03CG05 is too general to claim. The letters, numbers and sounds along some routes belong to other points.",
-   "review": "author-math"
+   "why": "In the lesson “Corro até o balanço” the child moves hand and fingers with growing control: folds, crumples, follows a path.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02CG05",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:shadow-closure": {
    "rows": [
@@ -4622,8 +4680,30 @@
   },
   "K:read-picture-book": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-13 for the English mini-books (Part 8); a language gets its own books, and no unit of this language teaches the point yet. Read it against the wording when the first books of this language are written.",
-   "review": "readers 2026-11-13"
+   "why": "In the lesson “É Carnaval! A vovó, o Davi e o bigode do gato” the child listens to a book, turns the page and follows picture and line with the adult. In the lesson “É Carnaval! A vovó, o Davi e o bigode do gato” the child asks and answers about characters and what happens in the story. In the lesson “Pim, pom! A goteira virou banda” the child plays with rhyme, rhythm and sounds of the voice. In the lesson “Faltou luz! Um coelho na parede” the child goes on with the story and invents what comes next. In the lesson “O balde, a onda e o caranguejo” the child tells something it lived through or s",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02EF03",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EF04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EF02",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EF06",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EF05",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:read-decodable-text": {
    "none": "not yet read against this curriculum",
@@ -5478,13 +5558,25 @@
   },
   "K:weather-ready": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In the lesson “Que roupa eu visto hoje?” the child takes care of its own body step by step with an adult.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02CG04",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:animal-food": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In the lesson “O que cada bicho come?” the child takes part in caring for plants and animals.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02ET03",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:animal-home": {
    "none": "not yet read against this curriculum",
@@ -5528,8 +5620,14 @@
   },
   "K:boat-test": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In the lesson “Nosso barquinho boia?” the child watches an everyday event of nature (light, wind, water, ice) and says what happens.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02ET02",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:boat-compare": {
    "none": "not yet read against this curriculum",
@@ -5570,8 +5668,14 @@
   },
   "K:sleep-play": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In the lesson “Dormir faz bem” the child takes care of its own body step by step with an adult.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02CG04",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:trusted-adults": {
    "none": "not yet read against this curriculum",
@@ -5580,8 +5684,14 @@
   },
   "K:calm-down": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten health pages of the English year (Stage D-5 batch K2); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In the lesson “Cheiro a flor, sopro a vela” the child acts with growing trust in what it can do. In the lesson “Cheiro a flor, sopro a vela” the child sees what it can do already and tries again.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02EO02",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:kind-words": {
    "none": "not yet read against this curriculum",
@@ -6213,6 +6323,10 @@
     {
      "id": "EI03EO01",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02EO07",
+     "rel": "teaches"
     }
    ]
   },
@@ -6766,8 +6880,18 @@
   },
   "K:fact-book-or-story-book": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the Swedish literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-11-30: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "In the lesson “Formiga de verdade ou de história?” the child meets a kind of text in its real use (recipe, fact book, story). In the lesson “Formiga de verdade ou de história?” the child finds out which source answers a question on nature, or what protects it.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02EF08",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET03",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:handwriting-start-and-line": {
    "none": "not yet read against this curriculum",
@@ -7977,13 +8101,23 @@
     {
      "id": "EI03ET04",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02ET02",
+     "rel": "teaches"
     }
    ]
   },
   "K:what-things-are-for": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In the lesson “Para que serve? Achei na cozinha” the child sorts things by one feature.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02ET05",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
@@ -8754,7 +8888,14 @@
   },
   "K:water-and-just-right-portions": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In the lesson “Água quando tenho sede” the child takes care of its own body step by step with an adult.",
+   "rows": [
+    {
+     "id": "EI02CG04",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-p"
   },
   "K:food-allergies-keep-friends-safe": {
    "none": "not yet read against this curriculum",
@@ -9600,6 +9741,10 @@
     {
      "id": "EI03EF01",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02EO04",
+     "rel": "teaches"
     }
    ],
    "review": "pt-adapt-lit"
@@ -9663,7 +9808,14 @@
   },
   "K:picture-dictionary": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "In the lesson “Palavras que vieram do tupi” the child gets to know ways of living, words and customs of others with respect.",
+   "rows": [
+    {
+     "id": "EI03EO06",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-p"
   },
   "K:characters-in-a-play": {
    "none": "not yet read against this curriculum",
@@ -9691,6 +9843,10 @@
     {
      "id": "EI03EF06",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02EF08",
+     "rel": "teaches"
     }
    ],
    "review": "pt-adapt-lit"
@@ -9701,6 +9857,10 @@
    "rows": [
     {
      "id": "EI03EF07",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EF07",
      "rel": "teaches"
     }
    ],
@@ -9963,7 +10123,14 @@
   },
   "K:foods-that-help-me-grow": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
+   "why": "In the lesson “Um prato de muitas cores” the child takes care of its own body step by step with an adult.",
+   "rows": [
+    {
+     "id": "EI02CG04",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-p"
   },
   "K:screen-feels-bad-get-help": {
    "none": "not yet read against this curriculum",
@@ -10043,6 +10210,10 @@
     {
      "id": "EI03EF01",
      "rel": "teaches"
+    },
+    {
+     "id": "EI03TS03",
+     "rel": "teaches"
     }
    ],
    "review": "pt-adapt-lit"
@@ -10114,7 +10285,14 @@
   },
   "K:pretend-bakery": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "why": "In the lesson “Três pãezinhos, por favor!” the child counts things aloud in a situation of the day.",
+   "rows": [
+    {
+     "id": "EI02ET07",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-p"
   },
   "K:digital-tools-safely": {
    "none": "not yet read against this curriculum",
@@ -10149,7 +10327,14 @@
   },
   "K:my-new-words": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "In the lesson “Palavras que vieram da África” the child gets to know ways of living, words and customs of others with respect.",
+   "rows": [
+    {
+     "id": "EI03EO06",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-p"
   },
   "K:scientist-tools": {
    "none": "not yet read against this curriculum",
@@ -10188,6 +10373,10 @@
    "rows": [
     {
      "id": "EI03CG04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02CG04",
      "rel": "teaches"
     }
    ],
@@ -10334,8 +10523,14 @@
   },
   "P:harvest-table-count": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “Quantas bananas tem na banca?” the child counts things aloud in a situation of the day.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02ET07",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:lantern-patterns": {
    "none": "not yet read against this curriculum",
@@ -10355,8 +10550,14 @@
   },
   "P:boot-pairs": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “Meias de duas em duas” the child sorts things by one feature.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02ET05",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:carnival-mask-mirror": {
    "none": "not yet read against this curriculum",
@@ -10507,8 +10708,14 @@
   },
   "K:listening-to-noises": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “Que som é esse? Escuto e imito” the child plays with rhyme, rhythm and sounds of the voice.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02EF02",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:long-and-short-words": {
    "none": "not yet read against this curriculum",
@@ -10523,8 +10730,14 @@
   },
   "K:dictate-a-story": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “Eu conto, você escreve” the child goes on with the story and invents what comes next.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02EF06",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:saint-martin-story": {
    "none": "not yet read against this curriculum",
@@ -10716,8 +10929,18 @@
   },
   "K:flashlight-shadows": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “Sombra grande, sombra pequena” the child watches an everyday event of nature (light, wind, water, ice) and says what happens. In the lesson “Sombra grande, sombra pequena” the child compares things by a feature it can see or feel.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02ET02",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET01",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:harvest-festival": {
    "none": "not yet read against this curriculum",
@@ -10736,8 +10959,14 @@
   },
   "K:our-tree-through-the-year": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “O ipê fica amarelo na seca” the child watches an everyday event of nature (light, wind, water, ice) and says what happens. In the lesson “O ipê fica amarelo na seca” the child records what it observes with a drawing or a mark.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02ET02",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:kita-garden": {
    "none": "not yet read against this curriculum",
@@ -10814,28 +11043,66 @@
   },
   "P:baking-steps": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “Bolo de milho: o que vem primeiro?” the child joins number and amount, before and after. In the lesson “Bolo de milho: o que vem primeiro?” the child uses words of time: first, then, tomorrow, fast, slow.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI03ET07",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02ET06",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:snow-tracks": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “Pegadas na areia: quem passou?” the child compares things by a feature it can see or feel.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI03ET01",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:dressing-order": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “Primeiro a meia, depois o tênis” the child uses words of time: first, then, tomorrow, fast, slow.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02ET06",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:fire-brigade-kit": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “O que os bombeiros levam?” the child sorts things by one feature. In the lesson “O que os bombeiros levam?” the child groups things by likeness and difference.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02ET05",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET05",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:caterpillar-to-butterfly": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “Da lagarta à borboleta” the child uses words of time: first, then, tomorrow, fast, slow.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02ET06",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:be-seen": {
    "none": "not yet read against this curriculum",
@@ -10966,6 +11233,10 @@
     },
     {
      "id": "EI03ET05",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03EO06",
      "rel": "teaches"
     }
    ]
@@ -11162,8 +11433,14 @@
   },
   "K:tooth-brushing": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “Escovo os dentes” the child takes care of its own body step by step with an adult.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02CG04",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:emergency-112": {
    "none": "not yet read against this curriculum",
@@ -11178,8 +11455,14 @@
   },
   "K:shared-meal": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In the lesson “A mesa está posta: comemos juntos” the child notices what another person needs and helps.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02EO01",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:my-body-belongs-to-me": {
    "none": "not yet read against this curriculum",
@@ -11675,8 +11958,14 @@
   },
   "K:songs-from-around-the-world": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In the lesson “Frevo rápido, cantiga de ninar devagar” the child gets to know ways of living, words and customs of others with respect. In the lesson “Frevo rápido, cantiga de ninar devagar” the child uses words of time: first, then, tomorrow, fast, slow. In the lesson “Dança de roda, dança de par” the child uses sounds of things and instruments in play.",
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02ET06",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:many-answers-to-big-questions": {
    "none": "not yet read against this curriculum",
@@ -12356,7 +12645,11 @@
    "rows": [
     {
      "id": "EI03EO01",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03EO06",
+     "rel": "teaches"
     }
    ],
    "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone.",
@@ -13221,7 +13514,11 @@
     },
     {
      "id": "EI03EO01",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EF01",
+     "rel": "teaches"
     }
    ],
    "why": "The child tells how a character feels and what it wants, and names the clue in the story.",
@@ -13277,6 +13574,14 @@
     },
     {
      "id": "EF15LP15",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03EO06",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EF04",
      "rel": "teaches"
     }
    ],
@@ -13381,6 +13686,10 @@
     {
      "id": "EI03ET04",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02ET03",
+     "rel": "teaches"
     }
    ],
    "why": "The child puts the way from peel to soil in order (peel, compost with worms, soil, a new plant) and tells that plastic does not turn into soil.",
@@ -13396,7 +13705,18 @@
   },
   "P:bonfire-distance": {
    "none": "no goal of the documents registered here for this age names safety outdoors",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI03CG04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02CG04",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the lesson “Fogueira a gente olha de longe” the child takes a habit of self-care into its own hands. In the lesson “Fogueira a gente olha de longe” the child takes care of its own body step by step with an adult."
   },
   "P:safe-at-the-water": {
    "none": "no goal of the documents registered here for this age names safety outdoors",
@@ -13404,6 +13724,10 @@
    "rows": [
     {
      "id": "EI03CG02",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03CG04",
      "rel": "teaches"
     }
    ],
@@ -13428,6 +13752,10 @@
     {
      "id": "EI03EF04",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02EF02",
+     "rel": "teaches"
     }
    ],
    "why": "The child puts the pictures of a singing game in order: the bear sleeps, the children tiptoe, the bear wakes up, the bear chases.",
@@ -14100,6 +14428,10 @@
     {
      "id": "EF01MA09",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET01",
+     "rel": "teaches"
     }
    ],
    "why": "The child links small, middle and big things that belong together (big animal, big hat) and says that more children get smaller pieces. A goal marked as prepared comes later or asks for more than this page.",
@@ -14138,6 +14470,10 @@
     {
      "id": "EF01MA15",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET01",
+     "rel": "teaches"
     }
    ],
    "why": "The child says whether the amount of water stays the same when it is poured into a taller or wider glass and measures with cups. A goal marked as prepared comes later or asks for more than this page.",
@@ -14192,6 +14528,10 @@
     {
      "id": "EI03ET04",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02ET06",
+     "rel": "teaches"
     }
    ],
    "why": "The child finds today, a day and a date on a week and a month calendar and counts how many sleeps are left. A goal marked as prepared comes later or asks for more than this page.",
@@ -14234,6 +14574,10 @@
     {
      "id": "EF01MA12",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET05",
+     "rel": "teaches"
     }
    ],
    "why": "The child compares two cupboards and says what stands in the wrong place with above, below, next to and between. A goal marked as prepared comes later or asks for more than this page.",
@@ -14241,13 +14585,24 @@
   },
   "K:build-by-steps": {
    "none": "the preschool goals and the skills of the first years ask for naming and comparing solids; none asks for building from a card in steps",
-   "review": "crosswalk-new-4, 2026-12-22"
+   "review": "pt-adapt-p",
+   "rows": [
+    {
+     "id": "EI02CG05",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the lesson “Monto minha peteca” the child moves hand and fingers with growing control: folds, crumples, follows a path."
   },
   "K:fold-and-cut-shapes": {
    "rows": [
     {
      "id": "EF04MA19",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03TS02",
+     "rel": "teaches"
     }
    ],
    "why": "The child says before unfolding which shape comes out when a paper square is folded, or folded and cut, and tries it. A goal marked as prepared comes later or asks for more than this page.",
@@ -14625,6 +14980,10 @@
     {
      "id": "EI03ET01",
      "rel": "teaches"
+    },
+    {
+     "id": "EI03EO05",
+     "rel": "teaches"
     }
    ],
    "why": "The child bends the own body, shows and names the joints on itself and on a drawing and says bent or straight. A goal marked as prepared comes later or asks for more than this page.",
@@ -14689,6 +15048,10 @@
     {
      "id": "EF04CI01",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET02",
+     "rel": "teaches"
     }
    ],
    "why": "The child mixes sugar, salt, sand and rice with water, watches what is no longer seen and what stays at the bottom, and sorts the results. A goal marked as prepared comes later or asks for more than this page.",
@@ -14717,6 +15080,10 @@
     {
      "id": "EF03CI02",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET01",
+     "rel": "teaches"
     }
    ],
    "why": "The child holds things in front of a picture, sorts what is transparent and what is opaque and chooses a material for a hut. A goal marked as prepared comes later or asks for more than this page.",
@@ -14845,6 +15212,14 @@
     {
      "id": "EF01MA21",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET07",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET07",
+     "rel": "teaches"
     }
    ],
    "why": "The child sings the twelve months in order, fills the train of the year and reads how many children have a birthday in a month. A goal marked as prepared comes later or asks for more than this page.",
@@ -14885,6 +15260,10 @@
     {
      "id": "EF01GE06",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03EO06",
+     "rel": "teaches"
     }
    ],
    "why": "The child tells town from country, matches a home with its landscape, names shutters, balconies and roofs and draws a home. A goal marked as prepared comes later or asks for more than this page.",
@@ -14922,6 +15301,10 @@
     },
     {
      "id": "EI03TS03",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EF02",
      "rel": "teaches"
     }
    ],
@@ -16131,6 +16514,10 @@
     {
      "id": "EI03ET06",
      "rel": "teaches"
+    },
+    {
+     "id": "EI03ET02",
+     "rel": "teaches"
     }
    ],
    "why": "The child puts the way of milk and of bread in order from the cow and the field to the table and finds where cheese, butter, honey, jam and crisps begin. A goal marked as prepared comes later or asks for more than this page.",
@@ -16162,6 +16549,10 @@
     },
     {
      "id": "EI03CG04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EF01",
      "rel": "teaches"
     }
    ],
@@ -16277,6 +16668,10 @@
     {
      "id": "EI03EO07",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03CG02",
+     "rel": "teaches"
     }
    ],
    "why": "The child puts stop, think and do in order, chooses the considered act in a scene and says what to do while it has to wait. A goal marked as prepared comes later or asks for more than this page.",
@@ -16636,6 +17031,10 @@
    "rows": [
     {
      "id": "EI03EF01",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EF05",
      "rel": "teaches"
     }
    ],
@@ -17426,6 +17825,10 @@
     {
      "id": "EI03EF02",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02EF02",
+     "rel": "teaches"
     }
    ],
    "why": "A finger rhyme is said, one finger at a time is moved and the five fingers are named. A goal marked as prepared comes later or asks for more than this page.",
@@ -17448,6 +17851,14 @@
     {
      "id": "EF01GE07",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02EF05",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET06",
+     "rel": "teaches"
     }
    ],
    "why": "The child gets ready for a visit to a library, a museum, a market or a workplace, knows how one behaves there and tells afterwards what it saw. A goal marked as prepared comes later or asks for more than this page.",

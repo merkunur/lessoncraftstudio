@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 1250,
+ "count": 1251,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -15433,6 +15433,46 @@
    },
    "review": {},
    "since": "2026-12-21"
+  },
+  "sachunterricht/castagna-riccio": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "castagna-riccio@3x.webp",
+   "page": true,
+   "svgSha1": "6e1739db7826a9b6cc991221c7854f5ca9ee6caa",
+   "render": {
+    "512": "2303f58bbfd133c9397290dbfd72d5cc0f07bf41",
+    "3x": "6ca6f5c9182be76dc970e0e0377aea21a524c5a7"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.876953125,
+     0.06705729166666667
+    ],
+    "masks": {
+     "a": "00000000000000000000ff0001ffc007ffe00fffe01ffff81ffff83ffffc3ffffc3ffffc3ffffc3ffffc1ffff81ffff80ffff80ffff007ffc000ffc000be00000000000000000000",
+     "i": "000000004c0000ff4007ffc007ffe00ffff03ffff83ffffc3ffffc3ffffc3ffffc3ffffe7ffffc3ffffc3ffffc3ffffc1ffff81ffff80ffff007ffc001ffc001be00000000000000"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.061,
+     "w": 0.952,
+     "h": 0.886,
+     "foot": 0.508
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
   },
   "sachunterricht/celdeur": {
    "kind": "new",

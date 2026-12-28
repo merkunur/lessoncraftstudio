@@ -458,5 +458,10 @@
   "picture-tracing": {
     "full": "Ripassare disegni interi allena la mano a guidare la matita su linee lunghe e continue, lo sguardo attento e la coordinazione occhio-mano: le basi per scrivere.",
     "short": "Motricità fine e coordinazione occhio-mano con disegni interi"
+  },
+  "readers": {
+    "full": "Un libretto che il bambino legge da solo gli dà voglia di leggerne un altro: ogni parola è fatta di sillabe che conosce già, oppure è una parola da riconoscere o una parola della figura che dite prima insieme.",
+    "short": "Un libretto da piegare, leggere da soli e portare a casa.",
+    "levelSetShort": "Un libretto da piegare, leggere da soli e portare a casa."
   }
 }

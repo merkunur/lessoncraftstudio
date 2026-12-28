@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 1229,
+ "count": 1230,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -350,6 +350,7 @@
   "sachunterricht/caracteres-coree": "4667902177a20a5782cca101e7aff3fe18f38328",
   "sachunterricht/caracteres-plomb": "8770ab467305855d8c512fd148b0feb4a56bfffc",
   "sachunterricht/casque-velo": "d20623f32fb7a5462b07d026aa3bf577a4df7607",
+  "sachunterricht/castagna-riccio": "6e1739db7826a9b6cc991221c7854f5ca9ee6caa",
   "sachunterricht/celdeur": "83933db6b9b10f311bf9349b3dfafc3bbd08a1c6",
   "sachunterricht/chanukkia": "aff32a7a46e9185872038878b8aa5b012820315a",
   "sachunterricht/chouette-tete-ronde": "ad6dc5e37e2f0d58ed63aa6f01a4d1460dd826d1",
@@ -3435,6 +3436,13 @@
    "page": true,
    "row": "art-3 part 3: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/castagna-riccio": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-rdr-1: Che cosa punge, page 4",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/celdeur": {
    "kind": "new",

@@ -5033,5 +5033,21 @@
   "G2-518": {
     "title": "Problemi con le lunghezze e il modello a barre",
     "instruction": "Leggi ogni problema. Nel modello a barre scrivi le due lunghezze che conosci e un punto interrogativo per la lunghezza che cerchi. La lunghezza maggiore va nella barra in alto. Scrivi un’operazione. Poi scrivi la risposta."
+  },
+  "K-628": {
+    "title": "{U}",
+    "instruction": "Piega all’indietro la metà superiore, poi la metà sinistra: ecco un libretto. Leggi ogni pagina e disegna quello che succede."
+  },
+  "K-629": {
+    "title": "{U}",
+    "instruction": "Piega all’indietro la metà superiore, poi la metà sinistra: ecco un libretto. Dite insieme che cosa c’è nelle figure. Poi leggi con il dito sotto ogni parola."
+  },
+  "K-630": {
+    "title": "{U}",
+    "instruction": "Piega all’indietro la metà superiore, poi la metà sinistra: ecco un libretto. Dite insieme che cosa c’è nelle figure. Leggi ogni pagina e colora le figure."
+  },
+  "K-631": {
+    "title": "{U}: Leggi e parla",
+    "instruction": "Rileggi il libretto. Poi parlane con un adulto."
   }
 }

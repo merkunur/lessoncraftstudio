@@ -43,6 +43,9 @@ function bookFor(man) {
   if (loc === 'nl' && b.coverLines) return { ...b, title: norm(b.coverLines).replace(/ \| /g, ' ') };
   // a Finnish book prints its pages in syllables («Kis-sa hyp-pää.») up to the vaihe or taso its gate names: the screen must too
   if (loc === 'fi') { const g = require('./gate.fi.js'); return { ...b, pages: b.pages.map(g.syllables(b, require('./lexicon.fi.json')).text) }; }
+  // a language whose first books print in capitals (its gate says which, `caps`): the screen must too (Italian, 2026-12-28)
+  const gf = path.join(__dirname, 'gate.' + loc + '.js'); const cg = fs.existsSync(gf) ? require(gf) : {};
+  if (cg.caps && cg.caps(b)) { const up = (s) => s.toLocaleUpperCase(loc); return { ...b, title: up(b.title), pages: b.pages.map(up) }; }
   return b;
 }
 

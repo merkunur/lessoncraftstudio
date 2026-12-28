@@ -1,0 +1,649 @@
+{
+ "id": "wave-rdr-it",
+ "_note": "Libretti (Daily Teaching System, Part 8): the Italian series, begun 2026-12-28 with batch 1: 39 decodable books (tappa 2 to 14) and 21 books with pictures (livello A to C), their versions to colour (where every picture has its line-art twin), and the Leggi e parla page of every book. Lesson pages: not for search engines. The books a child reads carry a page-turn screen.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "it"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-628",
+  "K-629",
+  "K-630",
+  "K-631"
+ ],
+ "levels": {
+  "K-628": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "la-mela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lia-mima",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-mia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-leone-suona",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sole-sole",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-rumore",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-nave-va",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-neve",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-lupo-e-il-topo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "piove",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-mare",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-dono",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fido-dove-sono",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-nido",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-buio",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lo-zaino",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-abete",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-orso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-dente",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-vento",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-lumaca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-chiave",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-gufo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-gelato",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-pulcino",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-magia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-ragno",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-pesce",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-sogno",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-aquilone",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-cuoco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-acquario",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sul-tetto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-pizza",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-cappello",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-mostro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-treno-parte",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-scuola-presto",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-629": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "dove-sei",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-fattoria",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-mia-bici",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-spesa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fa-freddo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "al-parco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-mia-famiglia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-carnevale",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-minestra",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-sera",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "chi-vola",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-banda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "al-mare",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sono-il-dottore",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "che-cosa-punge",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-lettera",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cric-cric",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-ricreazione",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-temporale",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-gatto-parla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-presepe",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-630": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "in-fattoria",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "al-mare",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-631": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "la-mela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lia-mima",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-mia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-leone-suona",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sole-sole",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-rumore",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-nave-va",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-neve",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-lupo-e-il-topo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "piove",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-mare",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-dono",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fido-dove-sono",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-nido",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-buio",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lo-zaino",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-abete",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-orso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-dente",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-vento",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-lumaca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-chiave",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-gufo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-gelato",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-pulcino",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-magia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-ragno",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-pesce",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-sogno",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-aquilone",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-cuoco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-acquario",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sul-tetto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-pizza",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-cappello",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-mostro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-treno-parte",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-scuola-presto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dove-sei",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-fattoria",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-mia-bici",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-spesa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fa-freddo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "al-parco",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-mia-famiglia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-carnevale",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-minestra",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-sera",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "chi-vola",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-banda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "al-mare",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sono-il-dottore",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "che-cosa-punge",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-lettera",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cric-cric",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-ricreazione",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-temporale",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-gatto-parla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "il-presepe",
+     "seedVariant": 1
+    }
+   ]
+  }
+ }
+}

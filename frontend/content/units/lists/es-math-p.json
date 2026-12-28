@@ -1,0 +1,781 @@
+{
+ "$comment": "Preescolar, 3 and 4 years: five maths themes of one week (cuántos somos, formas, patrones, largo y pesado, la tiendita), authored 2026-12-28 on the Programa Sintético de la Fase 2 (grado propuesto 1 and 2). `copies` = [copy, age] of a type that has no Mexican page yet; `pages` = published Spanish pages; `goal` = what the adult does; `lines` = PDA; `needs` = a page still to be designed. See docs/daily-teaching-system/year/YEAR-ADAPT.es.math.md.",
+ "units": [
+  {
+   "id": "esp-mat-cuantos-somos",
+   "slug": "cuantos-somos-contar-jugando-preescolar-3-anos",
+   "title": "¿Cuántos somos hoy?",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Contar jugando en preescolar: actividades 3 y 4 años",
+   "metaDescription": "Contar jugando con niños de 3 y 4 años: {L} actividades para contarnos en la rueda, cantar números, repartir vasos y jugar por turnos, sin prisa y sin preguntas.",
+   "weeks": 1,
+   "why": "Los niños llegan con una idea de los números: dos manos, tres velas. Les damos muchas ocasiones cada día, sin corregir y sin examinar.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:finish-the-rhyme",
+     "id": "tema-cuantos-somos",
+     "title": "¿Cómo termina la rima?",
+     "goal": "Decimos la rima despacio y nos detenemos antes de la última palabra para que la digan ellos.",
+     "activity": "«Ya me lleva la abuela temprano a la…» ¿Quién dice la palabra que falta, bajito o fuerte?",
+     "types": [
+      "K-187"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.LEN.3.GP1.1",
+      "F2.LEN.3.GP2.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "tema-cuantos-somos",
+     "title": "¿Cuántos vinimos hoy?",
+     "goal": "Contamos en voz alta con los niños en la rueda y dejamos que señalen a sus amigos.",
+     "activity": "Una piedra en la canasta por cada niño que vino. ¿Quién falta hoy?",
+     "types": [
+      "K-157"
+     ],
+     "copies": [
+      [
+       6,
+       "3 años"
+      ],
+      [
+       1,
+       "4 años"
+      ]
+     ],
+     "lines": [
+      "F2.SPC.4.GP1.5",
+      "F2.SPC.4.GP2.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "tema-cuantos-somos",
+     "title": "Números que se cantan",
+     "goal": "Cantamos con los niños y ponemos el número con el cuerpo: un dedo, un paso, una palmada.",
+     "activity": "Cantamos «Un elefante se columpiaba sobre la tela de una araña» y en cada vuelta entra otro elefante a la rueda.",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.SPC.4.GP1.2",
+      "F2.SPC.4.GP2.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:one-to-one",
+     "id": "tema-cuantos-somos",
+     "title": "Uno para cada uno",
+     "goal": "Dejamos que los niños pongan la mesa y descubran solos si alcanza, sin contar por ellos.",
+     "activity": "Un vaso para cada osito. ¿Falta uno?",
+     "types": [
+      "K-012"
+     ],
+     "pages": [
+      "contar-con-dibujos-animales-k012"
+     ],
+     "lines": [
+      "F2.SPC.4.GP1.3",
+      "F2.SPC.4.GP2.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:plan-count-measure",
+     "id": "tema-cuantos-somos",
+     "title": "La fiesta de los osos: ¿alcanza?",
+     "goal": "Preparamos la fiesta en voz alta y dejamos que los niños traigan lo que falta.",
+     "activity": "Seis osos y cuatro vasos. ¿Cuántos vamos a buscar?",
+     "types": [
+      "K-781"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.SPC.4.GP1.4",
+      "F2.SPC.4.GP2.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "tema-cuantos-somos",
+     "title": "Te toca a ti, me toca a mí",
+     "goal": "Jugamos con ellos a juegos en que se espera y decimos en voz alta de quién es el turno.",
+     "activity": "La pelota rueda por la rueda: ahora le toca a Renata, ahora le toca a Mateo.",
+     "types": [
+      "K-713"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.HC.5.GP1.3",
+      "F2.LEN.1.GP1.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "tema-cuantos-somos",
+     "title": "A la rueda de San Miguel",
+     "goal": "Nos tomamos de la mano, cantamos y ayudamos a quien quiera enseñar otro juego.",
+     "activity": "En el patio: «A la rueda, rueda de San Miguel». ¿Quién se voltea ahora?",
+     "types": [
+      "K-086"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.HC.2.GP1.1",
+      "F2.HC.5.GP2.2",
+      "F2.LEN.3.GP1.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esp-mat-formas",
+   "slug": "formas-y-construcciones-preescolar-3-anos",
+   "title": "Formas y construcciones",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Figuras y construcción en preescolar: 3 y 4 años",
+   "metaDescription": "Figuras y construcciones para 3 y 4 años: {L} actividades para buscar cosas redondas y cuadradas, armar torres y puentes, sellar con cajas y hacer un circuito.",
+   "weeks": 1,
+   "why": "El espacio se aprende con las manos y con todo el cuerpo. Ponemos bloques, cajas y tubos y construimos juntos, sin decir cómo debe quedar.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:describe-and-say-more",
+     "id": "tema-formas",
+     "title": "Adivina, adivina: ¿qué es?",
+     "goal": "Damos una pista a la vez y dejamos tiempo para pensar y para inventar otras.",
+     "activity": "Algo redondo escondido en la bolsa: lo tocamos y decimos cómo es.",
+     "types": [
+      "K-928"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.LEN.1.GP1.1",
+      "F2.LEN.1.GP2.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:scene-search",
+     "id": "tema-formas",
+     "title": "¿Redondo o cuadrado?",
+     "goal": "Recorremos el salón con los niños y nos asombramos de las formas que encuentran.",
+     "activity": "Dos tapetes: en uno, las cosas redondas; en el otro, las cuadradas.",
+     "types": [
+      "K-371"
+     ],
+     "pages": [
+      "figuras-geometricas-planas-facil-k371-4"
+     ],
+     "lines": [
+      "F2.SPC.5.GP1.3",
+      "F2.SPC.5.GP2.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "tema-formas",
+     "title": "Construyo como en el dibujo",
+     "goal": "Construimos junto al niño y contamos en voz alta dónde ponemos cada bloque.",
+     "activity": "Uno construye detrás de una caja y lo cuenta; el otro construye igual.",
+     "types": [
+      "K-153"
+     ],
+     "copies": [
+      [
+       6,
+       "3 años"
+      ],
+      [
+       1,
+       "4 años"
+      ]
+     ],
+     "lines": [
+      "F2.SPC.5.GP1.5",
+      "F2.SPC.5.GP2.8",
+      "F2.SPC.5.GP2.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:faces-of-solids",
+     "id": "tema-formas",
+     "title": "Sellos con cajas: ¿qué forma sale?",
+     "goal": "Preparamos pintura y cajas y dejamos adivinar antes de sellar.",
+     "activity": "Un tubo de cartón, un cubo de madera, una caja de leche: ¿qué huella dejan?",
+     "types": [
+      "K-822"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.SPC.5.GP2.5",
+      "F2.SPC.5.GP1.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compose-shapes",
+     "id": "tema-formas",
+     "title": "Jugamos con el tangram",
+     "goal": "Dejamos las piezas sobre la mesa y admiramos lo que inventan antes de mostrar un modelo.",
+     "activity": "Con siete piezas grandes de fomi: ¿una casa, un pez, algo que no existe?",
+     "types": [
+      "K-353"
+     ],
+     "pages": [
+      "tangram-k353"
+     ],
+     "lines": [
+      "F2.SPC.5.GP2.9",
+      "F2.SPC.5.GP2.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-towers-bridges",
+     "id": "tema-formas",
+     "title": "Una torre y un puente",
+     "goal": "Celebramos cuando prueban y, si la torre se cae, preguntamos: ¿qué probamos ahora?",
+     "activity": "¿El puente aguanta un carrito? ¿Y dos?",
+     "types": [
+      "K-749"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.SPC.8.GP2.1",
+      "F2.SPC.9.GP1.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "tema-formas",
+     "title": "El circuito: arriba, abajo, a través",
+     "goal": "Armamos el circuito con los niños para que cada quien encuentre su manera de pasar.",
+     "activity": "Sobre la banca, debajo de la mesa, dentro del aro, alrededor del cono.",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       6,
+       "3 años"
+      ],
+      [
+       1,
+       "4 años"
+      ]
+     ],
+     "lines": [
+      "F2.HC.2.GP1.1",
+      "F2.SPC.5.GP1.1",
+      "F2.SPC.5.GP2.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esp-mat-patrones",
+   "slug": "patrones-y-secuencias-preescolar-3-anos",
+   "title": "Una y otra vez: patrones",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Patrones y secuencias en preescolar: 3 y 4 años",
+   "metaDescription": "Patrones y secuencias para 3 y 4 años: {L} actividades con hojas y semillas, guirnaldas de colores, rayas en la ropa, palmadas y líneas, para tocar y bailar.",
+   "weeks": 1,
+   "why": "Un patrón es algo que vuelve. Los niños lo encuentran en la música, en la ropa y en la naturaleza mucho antes de tener palabras para decirlo.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "tema-patrones",
+     "title": "Palmadas y rimas: Doña Blanca",
+     "goal": "Damos palmadas, caminamos al compás y dejamos que los niños inventen los gestos.",
+     "activity": "Palma, palma, pisa: ¿quién inventa el ritmo que sigue?",
+     "types": [
+      "K-910"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.LEN.3.GP1.2",
+      "F2.LEN.3.GP2.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "tema-patrones",
+     "title": "Hoja, piedra, hoja, piedra",
+     "goal": "Empezamos una fila y esperamos a que los niños pongan lo que sigue.",
+     "activity": "Una fila larguísima en el patio: caminamos a su lado.",
+     "types": [
+      "K-154"
+     ],
+     "copies": [
+      [
+       6,
+       "3 años"
+      ],
+      [
+       1,
+       "4 años"
+      ]
+     ],
+     "lines": [
+      "F2.SPC.5.GP1.4",
+      "F2.SPC.5.GP2.7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lantern-patterns",
+     "id": "tema-patrones",
+     "title": "La guirnalda de faroles",
+     "goal": "Colgamos la guirnalda con los niños y preguntamos: ¿qué color viene ahora?",
+     "activity": "Rosa, amarillo, rosa, amarillo: ensartamos círculos de papel de China.",
+     "types": [
+      "K-986"
+     ],
+     "copies": [
+      [
+       6,
+       "3 años"
+      ],
+      [
+       1,
+       "4 años"
+      ]
+     ],
+     "lines": [
+      "F2.SPC.5.GP1.4",
+      "F2.SPC.5.GP2.7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:patterns-around-us",
+     "id": "tema-patrones",
+     "title": "Rayas y puntos a mi alrededor",
+     "goal": "Buscamos patrones junto con los niños y dibujamos los que nos muestran.",
+     "activity": "¿Quién trae rayas en los calcetines hoy?",
+     "types": [
+      "K-182"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.SPC.5.GP2.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "tema-patrones",
+     "title": "¿De la naturaleza o hecho por personas?",
+     "goal": "Juntamos tesoros en el patio y dejamos que los niños elijan cómo acomodarlos.",
+     "activity": "Dos canastas: en una, lo que viene de la naturaleza; en la otra, lo que hicieron las personas.",
+     "types": [
+      "K-214"
+     ],
+     "pages": [
+      "clasificar-ciencias-facil-k214-2"
+     ],
+     "lines": [
+      "F2.SPC.8.GP1.2",
+      "F2.ENS.2.GP1.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-patrones",
+     "title": "Líneas en el aire y en el papel",
+     "goal": "Trazamos líneas grandes en el aire y en la arena antes de dar un crayón.",
+     "activity": "Bailamos con un listón: ¿cómo cae una serpentina?",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "dibujos-para-repasar-facil-k423-2"
+     ],
+     "lines": [
+      "F2.HC.3.GP1.1",
+      "F2.HC.2.GP1.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esp-mat-largo-pesado",
+   "slug": "largo-corto-pesado-ligero-preescolar-3-anos",
+   "title": "Grande, largo, pesado",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Largo y corto, pesado y ligero: preescolar 3 y 4 años",
+   "metaDescription": "Medir jugando con niños de 3 y 4 años: {L} actividades para comparar tamaños, caminar dos caminos, cargar, trasvasar agua y probar qué flota y qué se hunde.",
+   "weeks": 1,
+   "why": "Estas palabras se aprenden con los brazos y con los pies: primero se carga, luego se habla. Damos tiempo para probar otra vez.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:opposites",
+     "id": "tema-largo-pesado",
+     "title": "Grande y pequeño, frío y caliente",
+     "goal": "Usamos los pares de palabras en todo lo que hacemos y decimos siempre las dos.",
+     "activity": "¿La sopa está fría o caliente? ¿La bota es grande o pequeña?",
+     "types": [
+      "K-351"
+     ],
+     "pages": [
+      "antonimos-facil-k351-2"
+     ],
+     "lines": [
+      "F2.LEN.1.GP1.1",
+      "F2.LEN.3.GP1.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "tema-largo-pesado",
+     "title": "El más grande y el más pequeño",
+     "goal": "Preguntamos en qué se fija para saber cuál es más grande y escuchamos la respuesta.",
+     "activity": "Ponemos los osos en fila, del más pequeño al más grande.",
+     "types": [
+      "K-032"
+     ],
+     "pages": [
+      "comparar-tamanos-juguetes-k032"
+     ],
+     "lines": [
+      "F2.SPC.6.GP1.1",
+      "F2.SPC.6.GP2.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:which-way-is-longer",
+     "id": "tema-largo-pesado",
+     "title": "¿Qué camino es más largo?",
+     "goal": "Caminamos los dos caminos con los niños y les pedimos que digan cuál les pareció más largo.",
+     "activity": "En el patio, dos caminos de cuerda hasta el árbol: uno derecho y uno con curvas. ¿Con cuántos pasos llego?",
+     "needs": "es-math-11",
+     "copies": [
+      [
+       6,
+       "3 años"
+      ],
+      [
+       1,
+       "4 años"
+      ]
+     ],
+     "lines": [
+      "F2.SPC.6.GP1.2",
+      "F2.SPC.6.GP2.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "tema-largo-pesado",
+     "title": "¿Cuál pesa más? Lo cargo",
+     "goal": "Dejamos sentir el peso con los brazos antes de decir nosotros qué pesa más.",
+     "activity": "Dos bolsas: una con plumas, otra con piedras. Las cargamos las dos.",
+     "types": [
+      "K-038"
+     ],
+     "pages": [
+      "medicion-facil-frutas-k038"
+     ],
+     "lines": [
+      "F2.SPC.6.GP1.3",
+      "F2.SPC.6.GP2.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "tema-largo-pesado",
+     "title": "¿Dónde cabe más agua?",
+     "goal": "Damos jarras, vasos y tiempo para jugar con agua, y luego secamos juntos.",
+     "activity": "¿Cuántos vasos de agua le caben a la cubeta?",
+     "types": [
+      "K-885"
+     ],
+     "copies": [
+      [
+       6,
+       "3 años"
+      ],
+      [
+       1,
+       "4 años"
+      ]
+     ],
+     "lines": [
+      "F2.SPC.6.GP1.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sink-float",
+     "id": "tema-largo-pesado",
+     "title": "¿Flota o se hunde?",
+     "goal": "Preguntamos qué cree que va a pasar y lo dejamos probar una y otra vez.",
+     "activity": "Un corcho, una piedra, una mandarina con cáscara y una sin cáscara.",
+     "types": [
+      "K-384"
+     ],
+     "pages": [
+      "experimento-flota-o-se-hunde-k384"
+     ],
+     "lines": [
+      "F2.SPC.8.GP1.1",
+      "F2.SPC.8.GP2.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "tema-largo-pesado",
+     "title": "Me arrastro como serpiente, camino de puntitas",
+     "goal": "Nos movemos también nosotros y mostramos que el cuerpo puede ser pesado y ligero.",
+     "activity": "Pasos pesados de elefante con el tambor, pasos ligeros de ratón con la campanita.",
+     "types": [
+      "K-935"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.HC.2.GP1.2",
+      "F2.HC.2.GP2.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esp-mat-tiendita",
+   "slug": "la-tiendita-y-los-juegos-preescolar-3-anos",
+   "title": "La tiendita y los juegos",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "La tiendita en preescolar: números en el juego, 3 y 4",
+   "metaDescription": "Los números en el juego para 3 y 4 años: {L} actividades para abrir una tiendita, contar de muchas maneras, tirar el dado, seguir una receta e inventar un juego.",
+   "weeks": 1,
+   "why": "En la tiendita y en el tablero los números sirven de verdad. Jugamos con ellos y dejamos que los niños pongan los precios y las reglas.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "tema-tiendita",
+     "title": "¿Qué dice el letrero?",
+     "goal": "Hacemos los letreros con los niños y los leemos en voz alta cuando llega un cliente.",
+     "activity": "Un letrero de «abierto» y otro de «cerrado» para nuestra tiendita.",
+     "types": [
+      "K-905"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.LEN.5.GP1.1",
+      "F2.LEN.7.GP1.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "tema-tiendita",
+     "title": "¿Dónde hay más? De dos en dos",
+     "goal": "Ponemos las cosas una frente a otra con el niño y así la respuesta se ve.",
+     "activity": "Dos charolas de la panadería de juego: ¿hay lo mismo?",
+     "types": [
+      "K-641"
+     ],
+     "pages": [
+      "comparar-cantidades-facil-panaderia-k641-3"
+     ],
+     "lines": [
+      "F2.SPC.4.GP2.4",
+      "F2.SPC.4.GP2.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-and-mark",
+     "id": "tema-tiendita",
+     "title": "Contamos de muchas maneras",
+     "goal": "Contamos con dedos, con piedras y con rayitas y dejamos que cada niño muestre su manera.",
+     "activity": "¿Cómo lo contaste tú? Uno toca, otro mueve, otro dibuja una bolita por cada pan.",
+     "types": [
+      "K-772"
+     ],
+     "copies": [
+      [
+       6,
+       "3 años"
+      ],
+      [
+       1,
+       "4 años"
+      ]
+     ],
+     "lines": [
+      "F2.SPC.4.GP2.8",
+      "F2.SPC.4.GP2.1",
+      "F2.SPC.4.GP1.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:pay-with-whole-euros",
+     "id": "tema-tiendita",
+     "title": "Compro y vendo en la tiendita",
+     "goal": "Jugamos a ser clientes, pagamos con corcholatas y damos las gracias.",
+     "activity": "Cada precio es un número grande: 1, 2 o 3 corcholatas.",
+     "types": [
+      "K-139"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.SPC.4.GP2.7",
+      "F2.SPC.4.GP1.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:moves-on-a-track",
+     "id": "tema-tiendita",
+     "title": "Tiro el dado y avanzo",
+     "goal": "Jugamos también nosotros, esperamos el turno y perdemos sin hacer drama.",
+     "activity": "Dibujamos el camino con gis en el patio: la ficha eres tú.",
+     "types": [
+      "K-160"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.SPC.4.GP1.3",
+      "F2.SPC.4.GP2.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "tema-tiendita",
+     "title": "La receta con dibujos",
+     "goal": "Dejamos medir, mezclar y probar, y seguimos los dibujos a su ritmo.",
+     "activity": "Dos tazas de masa, un poco de agua, una bolita: ¿qué le pasa a la masa cuando la aplastamos?",
+     "types": [
+      "K-796"
+     ],
+     "copies": [
+      [
+       6,
+       "3 años"
+      ],
+      [
+       1,
+       "4 años"
+      ]
+     ],
+     "lines": [
+      "F2.SPC.8.GP2.1",
+      "F2.HC.7.GP1.2",
+      "F2.HC.7.GP1.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:invent-a-game",
+     "id": "tema-tiendita",
+     "title": "Inventamos un juego",
+     "goal": "Escribimos las reglas de los niños y jugamos exactamente como ellos dicen.",
+     "activity": "¿Qué se vale hacer y cuándo se acaba el juego?",
+     "types": [
+      "K-100"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "F2.HC.5.GP2.1",
+      "F2.HC.5.GP1.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

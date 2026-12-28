@@ -1,0 +1,1012 @@
+{
+ "$comment": "Segundo grado, matemáticas: the Mexican year authored 2026-12-28 on the Programa Sintético of the SEP (Fase 2, Fase 3, Fase 4), campo Saberes y pensamiento científico. See docs/daily-teaching-system/year/YEAR-ADAPT.es.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines es/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "es2-mat-numeros-100",
+   "slug": "numeros-hasta-100-mayor-menor-segundo-grado",
+   "title": "Repaso los números hasta 100",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Números hasta 100 segundo grado: repaso y fichas",
+   "metaDescription": "Repaso de números hasta 100 en segundo grado: {L} lecciones en {W} semanas con decenas, tabla del 100, pares e impares, recta y los signos <, > e =.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:bundle-ten-ones",
+     "types": [
+      "G1-560",
+      "G2-404"
+     ],
+     "title": "Agrupo de diez en diez",
+     "line": "F3.SPC.9.G2.2"
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "types": [
+      "G2-321",
+      "G2-322"
+     ],
+     "title": "Saltos en la tabla del 100",
+     "line": "F3.SPC.9.G2.2"
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "types": [
+      "G2-323"
+     ],
+     "title": "¿Cuántos saltos hay de 34 a 57?",
+     "line": "F3.SPC.9.G2.2 F3.SPC.10.G2.4"
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "types": [
+      "G1-137",
+      "G1-114"
+     ],
+     "title": "Los signos < y >: ¿cuál es mayor?",
+     "line": "F3.SPC.9.G2.3"
+    },
+    {
+     "point": "1:true-false-equations",
+     "types": [
+      "G1-453"
+     ],
+     "title": "El signo =: los dos lados valen lo mismo",
+     "line": "F3.SPC.9.G2.3"
+    },
+    {
+     "point": "2:odd-even",
+     "types": [
+      "G2-351",
+      "G2-352"
+     ],
+     "title": "Pares e impares: miro las unidades",
+     "line": "F3.SPC.9.G2.2"
+    },
+    {
+     "point": "2:number-line-not-from-zero",
+     "types": [
+      "G2-305",
+      "G2-310"
+     ],
+     "title": "Una recta que no empieza en 0",
+     "line": "F3.SPC.9.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-calendario",
+   "slug": "meses-del-ano-calendario-segundo-grado",
+   "title": "Los doce meses y el calendario",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Meses del año y calendario segundo grado: actividades",
+   "metaDescription": "Los meses del año en segundo grado: {L} lecciones en {W} semanas para ordenar los doce meses, leer el calendario y registrar fechas del grupo todo el año.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-320",
+      "G1-321"
+     ],
+     "title": "Los doce meses en orden",
+     "line": "F3.SPC.15.G2.1"
+    },
+    {
+     "point": "1:days-months-seasons~season-wheel",
+     "types": [
+      "G1-323"
+     ],
+     "title": "La rueda del año: meses y estaciones",
+     "line": "F3.SPC.15.G2.1"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-277",
+      "G2-296"
+     ],
+     "title": "Leo el calendario del mes",
+     "line": "F3.SPC.15.G2.1"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G1-086"
+     ],
+     "title": "Las fechas de nuestro grupo",
+     "line": "F3.SPC.15.G2.1"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-297"
+     ],
+     "title": "Un mes muy ocupado",
+     "line": "F3.SPC.15.G2.1"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G1-525"
+     ],
+     "title": "¿En qué mes cumplimos años?",
+     "line": "F3.SPC.15.G2.1 F3.SPC.16.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-calculo-mental",
+   "slug": "calculo-mental-hasta-100-segundo-grado",
+   "title": "Cálculo mental hasta 100",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Cálculo mental segundo grado: estrategias y ejercicios",
+   "metaDescription": "Cálculo mental en segundo grado: {L} lecciones en {W} semanas para sumar y restar de cabeza hasta 100, explicar la estrategia y comprobar el resultado.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:addition-tables-both-ways",
+     "types": [
+      "G2-168"
+     ],
+     "title": "La tabla de sumar, de ida y de vuelta",
+     "line": "F3.SPC.10.G2.4"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-557"
+     ],
+     "title": "Sumo pasando por la decena: 28 + 5",
+     "line": "F3.SPC.10.G2.4"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G2-504"
+     ],
+     "title": "Sumo decenas y unidades: 34 + 25",
+     "line": "F3.SPC.10.G2.4"
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G2-500",
+      "G2-501"
+     ],
+     "title": "Sumo y resto en la recta vacía",
+     "line": "F3.SPC.10.G2.4 F3.SPC.10.G2.2"
+    },
+    {
+     "point": "2:add-9-19-29",
+     "types": [
+      "G2-157"
+     ],
+     "title": "Sumo 9, 19 y 29; resto 9",
+     "line": "F3.SPC.10.G2.4"
+    },
+    {
+     "point": "2:explain-strategies",
+     "types": [
+      "G2-635"
+     ],
+     "title": "Tu estrategia y la mía: 47 + 28",
+     "line": "F3.SPC.10.G2.4"
+    },
+    {
+     "point": "1:bonds-to-100",
+     "types": [
+      "G1-440"
+     ],
+     "title": "Los amigos del 100",
+     "line": "F3.SPC.10.G2.4"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-problemas-100",
+   "slug": "problemas-suma-resta-hasta-100-segundo-grado",
+   "title": "Problemas hasta 100: pregunta, operación, respuesta",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Problemas de suma y resta segundo grado: fichas",
+   "metaDescription": "Problemas hasta 100 en segundo grado: {L} lecciones en {W} semanas para hallar el dato que falta, comparar, hacer dos pasos e inventar preguntas.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-506"
+     ],
+     "title": "Pregunta, operación y respuesta",
+     "line": "F3.SPC.10.G2.3 F3.SPC.10.G2.4"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-510"
+     ],
+     "title": "¿Cuántos había al principio?",
+     "line": "F3.SPC.10.G2.3"
+    },
+    {
+     "point": "2:missing-number-anywhere",
+     "types": [
+      "G2-843"
+     ],
+     "title": "¿Qué falta: el inicio, el cambio o el final?",
+     "line": "F3.SPC.10.G2.3 F3.SPC.10.G2.4"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-512"
+     ],
+     "title": "¿Cuántos más que…? Dos barras",
+     "line": "F3.SPC.10.G2.3"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-509"
+     ],
+     "title": "Dibujo una barra para entender",
+     "line": "F3.SPC.10.G2.3"
+    },
+    {
+     "point": "2:ask-and-write-story-problems",
+     "types": [
+      "G2-961"
+     ],
+     "title": "¿Qué puedo calcular? Invento la pregunta",
+     "line": "F3.SPC.10.G2.3"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-489",
+      "G2-511"
+     ],
+     "title": "Problemas de dos pasos",
+     "line": "F3.SPC.10.G2.3"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-centenas",
+   "slug": "centenas-decenas-unidades-segundo-grado",
+   "title": "Centenas, decenas y unidades",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Centenas, decenas y unidades segundo grado: fichas",
+   "metaDescription": "Centenas, decenas y unidades en segundo grado: {L} lecciones en {W} semanas para formar, leer, escribir y descomponer números de tres cifras.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:read-build-3-digit",
+     "types": [
+      "G2-756"
+     ],
+     "title": "Las centenas: del 100 al 900",
+     "line": "F3.SPC.9.G2.2"
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "types": [
+      "G2-222",
+      "G2-227",
+      "G2-224"
+     ],
+     "title": "Leo los bloques y escribo el número",
+     "line": "F3.SPC.9.G2.2"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-223"
+     ],
+     "title": "¿Cuántas centenas, decenas y unidades?",
+     "line": "F3.SPC.9.G2.2"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-225"
+     ],
+     "title": "Detective de dígitos: ¿cuánto vale el 4?",
+     "line": "F3.SPC.9.G2.2"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-401"
+     ],
+     "title": "Compongo y descompongo: 134 = 100 + 30 + 4",
+     "line": "F3.SPC.9.G2.2 F3.SPC.10.G2.1"
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "types": [
+      "G2-151"
+     ],
+     "title": "Una colección grande: cajas, bolsas y sueltas",
+     "line": "F3.SPC.9.G2.2"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-491"
+     ],
+     "title": "Del 101 al 999 con letra",
+     "line": "F3.SPC.9.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-hasta-1000",
+   "slug": "contar-y-comparar-hasta-1000-segundo-grado",
+   "title": "Cuento y comparo hasta 1,000",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Números hasta 1000 segundo grado: contar y comparar",
+   "metaDescription": "Los números hasta 1,000 en segundo grado: {L} lecciones en {W} semanas para decir la serie de ida y vuelta, comparar con <, > e = y ordenar cantidades.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:chart-within-1000",
+     "types": [
+      "G2-394"
+     ],
+     "title": "Digo la serie de 1 en 1 hasta 1,000",
+     "line": "F3.SPC.9.G2.1 F3.SPC.9.G2.2"
+    },
+    {
+     "point": "2:hundred-more-less",
+     "types": [
+      "G2-226"
+     ],
+     "title": "100 más, 100 menos",
+     "line": "F3.SPC.9.G2.1 F3.SPC.9.G2.2"
+    },
+    {
+     "point": "2:skip-count-5-10-100",
+     "types": [
+      "G2-304",
+      "G2-314"
+     ],
+     "title": "Cuento de 5 en 5 y de 10 en 10",
+     "line": "F3.SPC.9.G2.1"
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-219"
+     ],
+     "title": "Duelo de números de tres cifras",
+     "line": "F3.SPC.9.G2.3"
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-399"
+     ],
+     "title": "¿Qué posición decide?",
+     "line": "F3.SPC.9.G2.3"
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-220",
+      "G2-398"
+     ],
+     "title": "Ordeno números y formo el mayor",
+     "line": "F3.SPC.9.G2.3"
+    },
+    {
+     "point": "2:greater-less-open-number-line",
+     "types": [
+      "G2-840"
+     ],
+     "title": "Mayor o menor en la recta vacía",
+     "line": "F3.SPC.9.G2.3 F3.SPC.9.G2.2"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-405"
+     ],
+     "title": "¿Quién soy? Adivinanzas de números",
+     "line": "F3.SPC.9.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-suma-llevar",
+   "slug": "sumas-llevando-dos-cifras-segundo-grado",
+   "title": "La suma en columnas: llevo una decena",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Sumas llevando segundo grado: ejercicios para imprimir",
+   "metaDescription": "Sumas llevando en segundo grado: {L} lecciones en {W} semanas para agrupar con material, escribir la suma en columnas, llevar 1 y resolver problemas.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:add-with-blocks",
+     "types": [
+      "G1-573"
+     ],
+     "title": "Con diez unidades formo una decena",
+     "line": "F3.SPC.10.G2.3"
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-255"
+     ],
+     "title": "Sumas en columnas sin llevar",
+     "line": "F3.SPC.10.G2.3"
+    },
+    {
+     "point": "1:column-addition-with-a-carry",
+     "types": [
+      "G1-923"
+     ],
+     "title": "¿Dónde escribo la decena que llevo?",
+     "line": "F3.SPC.10.G2.3"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-359"
+     ],
+     "title": "Practico las sumas llevando",
+     "line": "F3.SPC.10.G2.3"
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-514"
+     ],
+     "title": "Tres sumandos en columnas",
+     "line": "F3.SPC.10.G2.3"
+    },
+    {
+     "point": "2:story-problems-within-1000",
+     "types": [
+      "G2-842"
+     ],
+     "title": "Problemas que se resuelven con una suma",
+     "line": "F3.SPC.10.G2.3"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-recta-mil",
+   "slug": "sumar-restar-recta-numerica-hasta-1000-segundo-grado",
+   "title": "Avanzo y retrocedo hasta 1,000",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Recta numérica segundo grado: sumar y restar hasta 1000",
+   "metaDescription": "Sumar y restar hasta 1,000 en segundo grado: {L} lecciones en {W} semanas con bloques, saltos en la recta numérica y muchas expresiones para un número.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:add-with-blocks",
+     "types": [
+      "G2-203"
+     ],
+     "title": "Sumo los bloques",
+     "line": "F3.SPC.10.G2.1"
+    },
+    {
+     "point": "2:subtract-with-blocks",
+     "types": [
+      "G2-205"
+     ],
+     "title": "Quito los bloques",
+     "line": "F3.SPC.10.G2.1"
+    },
+    {
+     "point": "2:jumps-on-the-line-to-1000",
+     "needs": "es-math-2",
+     "title": "La rana en la recta: avanzo y retrocedo",
+     "line": "F3.SPC.10.G2.2"
+    },
+    {
+     "point": "2:many-expressions-for-a-number",
+     "needs": "es-math-3",
+     "title": "Un número, muchas expresiones: 450 = 500 − 50",
+     "line": "F3.SPC.10.G2.1"
+    },
+    {
+     "point": "2:operative-packets",
+     "types": [
+      "G2-960"
+     ],
+     "title": "Cuentas que se parecen: ¿qué descubres?",
+     "line": "F3.SPC.10.G2.4"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-multiplicar",
+   "slug": "la-multiplicacion-grupos-arreglos-segundo-grado",
+   "title": "La multiplicación: grupos iguales y arreglos",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "La multiplicación segundo grado: planeación y fichas",
+   "metaDescription": "La multiplicación en segundo grado: {L} lecciones en {W} semanas con grupos iguales, sumas repetidas, filas y columnas y el signo × que se lee «por».",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:skip-count-3-4",
+     "types": [
+      "G2-207",
+      "G2-208"
+     ],
+     "title": "Cuento de 3 en 3 y de 4 en 4",
+     "line": "F3.SPC.11.G2.1"
+    },
+    {
+     "point": "2:equal-groups-times",
+     "types": [
+      "G2-209"
+     ],
+     "title": "Sumo lo mismo muchas veces",
+     "line": "F3.SPC.11.G2.1"
+    },
+    {
+     "point": "2:equal-groups-times",
+     "types": [
+      "G2-210",
+      "G2-213"
+     ],
+     "title": "De la suma repetida al signo ×",
+     "line": "F3.SPC.11.G2.1"
+    },
+    {
+     "point": "2:add-or-multiply",
+     "needs": "es-math-4",
+     "title": "¿Suma o multiplicación?",
+     "line": "F3.SPC.11.G2.2"
+    },
+    {
+     "point": "2:arrays",
+     "types": [
+      "G2-211",
+      "G2-212"
+     ],
+     "title": "Filas y columnas",
+     "line": "F3.SPC.11.G2.1"
+    },
+    {
+     "point": "2:arrays",
+     "types": [
+      "G2-515"
+     ],
+     "title": "Rectángulos de cuadritos: ¿cuántos hay?",
+     "line": "F3.SPC.11.G2.1"
+    },
+    {
+     "point": "1:equal-group-stories",
+     "types": [
+      "G1-922"
+     ],
+     "title": "Problemas de grupos iguales",
+     "line": "F3.SPC.11.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-tablas",
+   "slug": "tablas-de-multiplicar-2-5-10-segundo-grado",
+   "title": "Las primeras tablas: 2, 5 y 10",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Tablas de multiplicar segundo grado: tablas del 2, 5 y 10",
+   "metaDescription": "Las tablas del 2, 5 y 10 en segundo grado: {L} lecciones en {W} semanas para descubrir patrones y hallar otras multiplicaciones a partir de las que ya sé.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:mult-number-line",
+     "types": [
+      "G3-308"
+     ],
+     "title": "Saltos iguales en la recta",
+     "line": "F3.SPC.11.G2.1 F3.SPC.11.G2.3"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-364"
+     ],
+     "title": "La tabla del 2: los dobles",
+     "line": "F3.SPC.11.G2.3"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-365",
+      "G3-366"
+     ],
+     "title": "Las tablas del 5 y del 10",
+     "line": "F3.SPC.11.G2.3"
+    },
+    {
+     "point": "2:times-table-strategies",
+     "types": [
+      "G2-972"
+     ],
+     "title": "De una multiplicación que sé saco otra",
+     "line": "F3.SPC.11.G2.3"
+    },
+    {
+     "point": "2:tables-1-to-5-and-10-mixed",
+     "types": [
+      "G2-145"
+     ],
+     "title": "Tablas revueltas: 1, 2, 3, 4, 5 y 10",
+     "line": "F3.SPC.11.G2.3"
+    },
+    {
+     "point": "2:math-vocabulary",
+     "types": [
+      "G2-973"
+     ],
+     "title": "Sumandos, suma, diferencia, factores, producto",
+     "line": "F3.SPC.11.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-repartos",
+   "slug": "repartos-y-grupos-segundo-grado",
+   "title": "Reparto por igual y hago grupos",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Repartos segundo grado: problemas y fichas de división",
+   "metaDescription": "Repartos en segundo grado: {L} lecciones en una semana para repartir por igual, hacer grupos y resolver problemas con dibujos, sumas y multiplicaciones.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "G2-216",
+      "K-639"
+     ],
+     "title": "Reparto por igual: uno para ti, uno para mí",
+     "line": "F3.SPC.11.G2.4"
+    },
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "G2-217"
+     ],
+     "title": "¿Cuántos grupos puedo hacer?",
+     "line": "F3.SPC.11.G2.4"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-372"
+     ],
+     "title": "Problemas de repartir",
+     "line": "F3.SPC.11.G2.4"
+    },
+    {
+     "point": "2:choose-the-operation",
+     "types": [
+      "G2-146"
+     ],
+     "title": "¿Sumo, resto, multiplico o reparto?",
+     "line": "F3.SPC.11.G2.4 F3.SPC.11.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-dinero",
+   "slug": "problemas-con-dinero-segundo-grado",
+   "title": "La tiendita: precios, pago y cambio",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Problemas con dinero segundo grado: la tiendita, fichas",
+   "metaDescription": "Problemas con dinero en segundo grado: {L} lecciones en {W} semanas para sumar precios, pagar exacto, calcular el cambio y llevar la cuenta de un ahorro.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-472"
+     ],
+     "title": "Pago el precio exacto",
+     "line": "F3.SPC.10.G2.3 F3.SPC.10.G2.4"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-291",
+      "G2-292"
+     ],
+     "title": "¿Cuánto es todo? Sumo los precios",
+     "line": "F3.SPC.10.G2.3"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-293"
+     ],
+     "title": "¿Cuánto me dan de cambio?",
+     "line": "F3.SPC.10.G2.4"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-294",
+      "G2-295"
+     ],
+     "title": "¿Me alcanza? ¿Cuánto más cuesta?",
+     "line": "F3.SPC.10.G2.4"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-631"
+     ],
+     "title": "Pago con billetes en el mercado",
+     "line": "F3.SPC.10.G2.3 F3.SPC.10.G2.4"
+    },
+    {
+     "point": "2:saving-deposits-withdrawals",
+     "types": [
+      "G2-848"
+     ],
+     "title": "Mi alcancía: guardo y saco dinero",
+     "line": "F3.SPC.10.G2.3 F3.SPC.10.G2.4"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-cuerpos",
+   "slug": "cuerpos-geometricos-caras-segundo-grado",
+   "title": "Cuerpos geométricos: caras planas y curvas",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Cuerpos geométricos segundo grado: actividades",
+   "metaDescription": "Cuerpos geométricos en segundo grado: {L} lecciones en {W} semanas para reconocerlos en objetos, contar y comparar sus caras, clasificarlos y construirlos.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:solids-in-real-life",
+     "types": [
+      "G2-243",
+      "K-644"
+     ],
+     "title": "Cuerpos geométricos a mi alrededor",
+     "line": "F3.SPC.12.G2.1"
+    },
+    {
+     "point": "2:flat-or-solid",
+     "types": [
+      "G2-244"
+     ],
+     "title": "¿Figura o cuerpo?",
+     "line": "F3.SPC.12.G2.1"
+    },
+    {
+     "point": "2:3d-faces-edges-vertices",
+     "types": [
+      "G2-242"
+     ],
+     "title": "¿Cuántas caras planas tiene?",
+     "line": "F3.SPC.12.G2.1"
+    },
+    {
+     "point": "2:cube-and-cuboid-compared",
+     "types": [
+      "G2-938"
+     ],
+     "title": "El cubo y el prisma: ¿qué tienen igual?",
+     "line": "F3.SPC.12.G2.1"
+    },
+    {
+     "point": "2:cube-buildings-plans",
+     "types": [
+      "G2-967"
+     ],
+     "title": "Construyo con cubos y leo el plano",
+     "line": "F3.SPC.12.G2.1"
+    },
+    {
+     "point": "2:3d-faces-edges-vertices",
+     "types": [
+      "G2-478"
+     ],
+     "title": "Recorto y armo un dado",
+     "line": "F3.SPC.12.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-poligonos",
+   "slug": "poligonos-tangram-geoplano-segundo-grado",
+   "title": "Polígonos, tangram y geoplano",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Polígonos segundo grado: lados, vértices y tangram",
+   "metaDescription": "Polígonos en segundo grado: {L} lecciones en {W} semanas para clasificar figuras por sus lados, trazarlas en retículas y armar composiciones con tangram.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:2d-attributes",
+     "types": [
+      "G2-241"
+     ],
+     "title": "Clasifico figuras por el número de lados",
+     "line": "F3.SPC.13.G2.2"
+    },
+    {
+     "point": "2:shapes-from-clues",
+     "types": [
+      "G2-844"
+     ],
+     "title": "¿Qué polígono soy? Pistas de lados y vértices",
+     "line": "F3.SPC.13.G2.2"
+    },
+    {
+     "point": "2:draw-shapes-on-grid",
+     "types": [
+      "G2-964"
+     ],
+     "title": "Polígonos en la hoja cuadriculada",
+     "line": "F3.SPC.13.G2.2"
+    },
+    {
+     "point": "1:shapes-on-dot-paper",
+     "types": [
+      "G1-918"
+     ],
+     "title": "El geoplano de papel: copio y termino figuras",
+     "line": "F3.SPC.13.G2.1 F3.SPC.13.G2.2"
+    },
+    {
+     "point": "2:compose-decompose-shapes",
+     "types": [
+      "G2-845"
+     ],
+     "title": "Junto figuras y las corto",
+     "line": "F3.SPC.13.G2.1"
+    },
+    {
+     "point": "2:tangram-orientation",
+     "types": [
+      "G2-347"
+     ],
+     "title": "Tangram: ¿igual o girado?",
+     "line": "F3.SPC.13.G2.1"
+    },
+    {
+     "point": "1:tangram-compose",
+     "types": [
+      "G1-489"
+     ],
+     "title": "¿Qué figura puedo armar con estas piezas?",
+     "line": "F3.SPC.13.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-medir",
+   "slug": "medir-con-unidades-arbitrarias-segundo-grado",
+   "title": "Medimos con clips, tazas y corcholatas",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Longitud, capacidad y masa segundo grado: actividades",
+   "metaDescription": "Medir en segundo grado: {L} lecciones en {W} semanas para estimar, medir y comparar longitud, capacidad y masa con cuartas, clips, tazas y corcholatas.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G2-517"
+     ],
+     "title": "El mismo listón, dos unidades",
+     "line": "F3.SPC.14.G2.1"
+    },
+    {
+     "point": "1:units-give-different-numbers",
+     "types": [
+      "G1-862"
+     ],
+     "title": "¿Por qué salen números diferentes?",
+     "line": "F3.SPC.14.G2.1"
+    },
+    {
+     "point": "2:body-measures-and-centimetres",
+     "types": [
+      "G2-939"
+     ],
+     "title": "Cuartas y pies: ventajas y problemas",
+     "line": "F3.SPC.14.G2.1"
+    },
+    {
+     "point": "2:lengths-on-the-number-line",
+     "needs": "es-math-5",
+     "title": "Pongo los largos en la recta numérica",
+     "line": "F3.SPC.14.G2.1"
+    },
+    {
+     "point": "2:cups-and-bottle-caps",
+     "needs": "es-math-6",
+     "title": "¿Cuántas tazas, cuántas corcholatas?",
+     "line": "F3.SPC.14.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-mat-datos",
+   "slug": "tablas-y-pictogramas-segundo-grado",
+   "title": "Preguntas con datos: tablas y pictogramas",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Tablas y pictogramas segundo grado: fichas de datos",
+   "metaDescription": "Tablas y pictogramas en segundo grado: {L} lecciones en una semana para preguntar, contar con rayitas, organizar los datos en una tabla y contar qué dicen.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:scaled-pictograph",
+     "types": [
+      "G2-238"
+     ],
+     "title": "Cada dibujo vale 2",
+     "line": "F3.SPC.16.G2.1"
+    },
+    {
+     "point": "2:chart-words-and-own-questions",
+     "types": [
+      "G2-940"
+     ],
+     "title": "La tabla: fila, columna y mi pregunta",
+     "line": "F3.SPC.16.G2.1"
+    },
+    {
+     "point": "2:what-the-graph-tells",
+     "types": [
+      "G2-847"
+     ],
+     "title": "¿Lo dice el pictograma?",
+     "line": "F3.SPC.16.G2.1"
+    },
+    {
+     "point": "2:what-the-graph-tells",
+     "types": [
+      "G2-971"
+     ],
+     "title": "Nuestra encuesta de principio a fin",
+     "line": "F3.SPC.16.G2.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "es2-mat-numeros-100",
+   "es2-mat-calendario",
+   "es2-mat-calculo-mental",
+   "es2-mat-problemas-100",
+   "es2-mat-centenas",
+   "es2-mat-hasta-1000",
+   "es2-mat-suma-llevar",
+   "es2-mat-recta-mil",
+   "es2-mat-multiplicar",
+   "es2-mat-tablas",
+   "es2-mat-repartos",
+   "es2-mat-dinero",
+   "es2-mat-cuerpos",
+   "es2-mat-poligonos",
+   "es2-mat-medir",
+   "es2-mat-datos"
+  ]
+ }
+}

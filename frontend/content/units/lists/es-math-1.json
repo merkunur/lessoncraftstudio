@@ -1,0 +1,1100 @@
+{
+ "$comment": "Primer grado, matemáticas: the Mexican year authored 2026-12-28 on the Programa Sintético of the SEP (Fase 2, Fase 3, Fase 4), campo Saberes y pensamiento científico. See docs/daily-teaching-system/year/YEAR-ADAPT.es.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines es/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "es1-mat-numeros-10",
+   "slug": "numeros-del-0-al-10-primer-grado",
+   "title": "Los números del 0 al 10",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Números del 0 al 10 primer grado: planeación y fichas",
+   "metaDescription": "Números del 0 al 10 en primer grado: {L} lecciones en {W} semanas para contar, escribir bien las cifras, comparar colecciones y usar la recta numérica.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:write-digits-clearly",
+     "types": [
+      "G1-988"
+     ],
+     "title": "Escribo las cifras del 0 al 9 en los cuadritos",
+     "line": "F3.SPC.9.G1.2"
+    },
+    {
+     "point": "1:numbers-in-play-nature-music",
+     "types": [
+      "K-168"
+     ],
+     "title": "Números que veo y números que oigo",
+     "line": "F3.SPC.9.G1.2"
+    },
+    {
+     "point": "1:quick-look-say-how",
+     "types": [
+      "G1-987"
+     ],
+     "title": "¡De un vistazo! ¿Cómo viste el 8?",
+     "line": "F3.SPC.9.G1.2"
+    },
+    {
+     "point": "1:number-line-placement",
+     "types": [
+      "G1-274",
+      "G1-138"
+     ],
+     "title": "La recta numérica del 0 al 10",
+     "line": "F3.SPC.9.G1.2 F3.SPC.9.G1.3"
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "types": [
+      "G1-135",
+      "G1-136"
+     ],
+     "title": "Del más chico al más grande",
+     "line": "F3.SPC.9.G1.2"
+    },
+    {
+     "point": "K:compare-numbers-to-20",
+     "types": [
+      "K-820"
+     ],
+     "title": "Es mayor que, es menor que, es igual a",
+     "line": "F3.SPC.9.G1.2"
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-116",
+      "G1-117"
+     ],
+     "title": "Cuento hacia adelante y hacia atrás",
+     "line": "F3.SPC.9.G1.1"
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "types": [
+      "G1-315",
+      "G1-318"
+     ],
+     "title": "Primero, segundo, tercero: ¿en qué lugar va?",
+     "line": "F3.SPC.9.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-parejas-10",
+   "slug": "juntar-separar-numeros-amigos-del-10-primer-grado",
+   "title": "Junto y separo: los amigos del 10",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Amigos del 10 primer grado: fichas para imprimir",
+   "metaDescription": "Los amigos del 10 en primer grado: {L} lecciones en {W} semanas para separar los números del 5 al 9, hallar lo que falta para 10 y armar pirámides.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-273",
+      "K-414"
+     ],
+     "title": "Separo el 5 y el 6",
+     "line": "F3.SPC.10.G1.1"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-415",
+      "K-416"
+     ],
+     "title": "Separo el 7 y el 8",
+     "line": "F3.SPC.10.G1.1"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-417",
+      "K-638"
+     ],
+     "title": "El 9: encuentro todas las maneras",
+     "line": "F3.SPC.10.G1.1"
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "G1-106",
+      "G1-427"
+     ],
+     "title": "Los amigos del 10",
+     "line": "F3.SPC.10.G1.3"
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "K-457"
+     ],
+     "title": "¿Cuántos están escondidos?",
+     "line": "F3.SPC.10.G1.1 F3.SPC.10.G1.3"
+    },
+    {
+     "point": "1:number-walls",
+     "types": [
+      "G1-266"
+     ],
+     "title": "Pirámides de números hasta 10",
+     "line": "F3.SPC.10.G1.3"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-sumas-restas-10",
+   "slug": "sumas-y-restas-hasta-10-primer-grado",
+   "title": "Sumas y restas hasta 10",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Sumas y restas hasta 10 primer grado: hojas de trabajo",
+   "metaDescription": "Sumas y restas hasta 10 en primer grado: {L} lecciones en {W} semanas con objetos, dibujos, dominó y recta numérica, y los signos +, − e =.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-101",
+      "G1-105"
+     ],
+     "title": "Agrego y junto: el signo +",
+     "line": "F3.SPC.10.G1.1 F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:subtract-cross-out",
+     "types": [
+      "G1-103",
+      "G1-104"
+     ],
+     "title": "Quito y cuento lo que queda: el signo −",
+     "line": "F3.SPC.10.G1.1 F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:write-the-equation",
+     "types": [
+      "G1-444"
+     ],
+     "title": "Del dibujo a la operación",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-110",
+      "G1-102"
+     ],
+     "title": "Sumas con dominó y con dibujos",
+     "line": "F3.SPC.10.G1.1 F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-118",
+      "G1-119"
+     ],
+     "title": "Salto adelante y salto atrás en la recta",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-673"
+     ],
+     "title": "El cero en las sumas y las restas",
+     "line": "F3.SPC.10.G1.1 F3.SPC.10.G1.3"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-219",
+      "G1-113"
+     ],
+     "title": "Tres números, cuatro operaciones",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:missing-number-equations",
+     "types": [
+      "G1-218",
+      "G1-115"
+     ],
+     "title": "¿Qué número falta?",
+     "line": "F3.SPC.10.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-problemas-10",
+   "slug": "primeros-problemas-suma-resta-primer-grado",
+   "title": "Mis primeros problemas",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Problemas de suma y resta primer grado: actividades",
+   "metaDescription": "Primeros problemas en primer grado: {L} lecciones en {W} semanas para escuchar una historia, dibujarla, decidir si se suma o se resta y contestar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:stories-for-number-sentences",
+     "types": [
+      "G1-960"
+     ],
+     "title": "¿Qué pregunta puedo contestar contando?",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-213",
+      "G1-240"
+     ],
+     "title": "Miro, cuento y resuelvo",
+     "line": "F3.SPC.10.G1.2 F3.SPC.10.G1.1"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-238",
+      "G1-239"
+     ],
+     "title": "¿Sumo o resto?",
+     "line": "F3.SPC.10.G1.2 F3.SPC.10.G1.1"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "K-642",
+      "K-643"
+     ],
+     "title": "Dibujo el problema y lo resuelvo",
+     "line": "F3.SPC.10.G1.2 F3.SPC.10.G1.1"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-512",
+      "G1-513"
+     ],
+     "title": "Escojo la operación e invento un problema",
+     "line": "F3.SPC.10.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-tiempo",
+   "slug": "ayer-hoy-manana-dias-de-la-semana-primer-grado",
+   "title": "Ayer, hoy, mañana y los siete días",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Días de la semana y calendario primer grado: fichas",
+   "metaDescription": "Días y calendario en primer grado: {L} lecciones en {W} semanas para decir ayer, hoy y mañana, leer la semana y el mes y registrar lo que hacemos cada día.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-319",
+      "G1-322"
+     ],
+     "title": "Ayer, hoy y mañana",
+     "line": "F3.SPC.15.G1.1"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-298",
+      "G2-312"
+     ],
+     "title": "El calendario del mes: siete días que se repiten",
+     "line": "F3.SPC.15.G1.1"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G1-526"
+     ],
+     "title": "La fecha de hoy",
+     "line": "F3.SPC.15.G1.1"
+    },
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-527"
+     ],
+     "title": "Nuestro horario de la semana",
+     "line": "F3.SPC.15.G1.1"
+    },
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-148"
+     ],
+     "title": "La hora en punto",
+     "line": "F3.SPC.15.G1.1"
+    },
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-913"
+     ],
+     "title": "¿Qué hora es cuando…? Mi día en orden",
+     "line": "F3.SPC.15.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-decena-20",
+   "slug": "la-decena-numeros-hasta-20-primer-grado",
+   "title": "La decena y los números hasta 20",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "La decena y los números hasta 20: primer grado, fichas",
+   "metaDescription": "La decena en primer grado: {L} lecciones en {W} semanas para agrupar de diez en diez, leer y escribir los números hasta 20 y reconocer pares e impares.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:bundle-ten-ones",
+     "types": [
+      "G2-206"
+     ],
+     "title": "Diez unidades hacen una decena",
+     "line": "F3.SPC.9.G1.2 F3.SPC.9.G1.3"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-564"
+     ],
+     "title": "Del 11 al 19: una decena y unidades",
+     "line": "F3.SPC.9.G1.2"
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-448",
+      "K-637"
+     ],
+     "title": "Lleno dos marcos de diez",
+     "line": "F3.SPC.9.G1.2"
+    },
+    {
+     "point": "1:number-words",
+     "types": [
+      "G1-223",
+      "G1-227"
+     ],
+     "title": "Los números con letra hasta 20",
+     "line": "F3.SPC.9.G1.2"
+    },
+    {
+     "point": "1:number-line-placement",
+     "types": [
+      "G1-275"
+     ],
+     "title": "La recta numérica del 0 al 20",
+     "line": "F3.SPC.9.G1.2 F3.SPC.9.G1.3"
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-632"
+     ],
+     "title": "Cuento desde cualquier número",
+     "line": "F3.SPC.9.G1.1"
+    },
+    {
+     "point": "1:odd-even-pairs",
+     "types": [
+      "G1-370",
+      "G1-369"
+     ],
+     "title": "¿Pares o impares? Formo parejas",
+     "line": "F3.SPC.9.G1.3"
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "types": [
+      "G1-905"
+     ],
+     "title": "En la fila: ¿cuántos hay antes que yo?",
+     "line": "F3.SPC.9.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-figuras-cuerpos",
+   "slug": "figuras-y-cuerpos-geometricos-primer-grado",
+   "title": "Líneas, figuras y cuerpos geométricos",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Figuras y cuerpos geométricos primer grado: actividades",
+   "metaDescription": "Figuras y cuerpos geométricos en primer grado: {L} lecciones en {W} semanas con líneas rectas y curvas, lados, vértices, tangram, caras planas y bloques.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:straight-curved-lines",
+     "needs": "es-math-1",
+     "title": "Líneas rectas y curvas, caras planas y curvas",
+     "line": "F3.SPC.12.G1.1"
+    },
+    {
+     "point": "1:shape-attributes",
+     "types": [
+      "G1-381",
+      "G1-383"
+     ],
+     "title": "Reconozco las figuras por sus lados y vértices",
+     "line": "F3.SPC.13.G1.1"
+    },
+    {
+     "point": "1:shape-attributes",
+     "types": [
+      "G1-382"
+     ],
+     "title": "Escribo los nombres de las figuras",
+     "line": "F3.SPC.13.G1.1"
+    },
+    {
+     "point": "1:shapes-on-dot-paper",
+     "types": [
+      "G1-863"
+     ],
+     "title": "Figuras en la hoja de puntos",
+     "line": "F3.SPC.13.G1.1"
+    },
+    {
+     "point": "1:tangram-compose",
+     "types": [
+      "G1-354",
+      "G1-355"
+     ],
+     "title": "Tangram: armo animales y objetos",
+     "line": "F3.SPC.13.G1.1"
+    },
+    {
+     "point": "1:solids-and-their-faces",
+     "types": [
+      "G1-914"
+     ],
+     "title": "Cubo, prisma, esfera, cilindro, cono",
+     "line": "F3.SPC.12.G1.1"
+    },
+    {
+     "point": "1:build-cube-and-cuboid",
+     "types": [
+      "G1-915"
+     ],
+     "title": "Armo un cubo y una caja con sus caras",
+     "line": "F3.SPC.12.G1.1"
+    },
+    {
+     "point": "1:build-from-a-model",
+     "types": [
+      "G1-916"
+     ],
+     "title": "Construyo con cubos y copio el modelo",
+     "line": "F3.SPC.12.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-sumas-20",
+   "slug": "sumas-hasta-20-calculo-mental-primer-grado",
+   "title": "Sumas hasta 20 con cálculo mental",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Sumas hasta 20 primer grado: estrategias y fichas",
+   "metaDescription": "Sumas hasta 20 en primer grado: {L} lecciones en {W} semanas con dobles, casi dobles, el paso por la decena y tres estrategias para explicar y comparar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-287",
+      "G1-296"
+     ],
+     "title": "Los dobles: 6 + 6, 7 + 7, 8 + 8",
+     "line": "F3.SPC.10.G1.3"
+    },
+    {
+     "point": "1:near-doubles",
+     "types": [
+      "G1-449"
+     ],
+     "title": "Casi dobles: 6 + 7 sale de 6 + 6",
+     "line": "F3.SPC.10.G1.3"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-439"
+     ],
+     "title": "Primero llego a 10 y luego sigo",
+     "line": "F3.SPC.10.G1.3"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-674"
+     ],
+     "title": "¿Cómo calculas 7 + 8? Comparo estrategias",
+     "line": "F3.SPC.10.G1.3"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-562"
+     ],
+     "title": "Cambio el orden: 3 + 9 y 9 + 3",
+     "line": "F3.SPC.10.G1.3"
+    },
+    {
+     "point": "1:add-three-addends",
+     "types": [
+      "G1-445",
+      "G1-112"
+     ],
+     "title": "Tres números: busco primero los amigos del 10",
+     "line": "F3.SPC.10.G1.3"
+    },
+    {
+     "point": "K:fact-fluency-colour-code",
+     "types": [
+      "K-269"
+     ],
+     "title": "Coloreo con sumas hasta 20",
+     "line": "F3.SPC.10.G1.3"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-216",
+      "G1-561"
+     ],
+     "title": "Practico las sumas hasta 20",
+     "line": "F3.SPC.10.G1.3"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-restas-20",
+   "slug": "restas-hasta-20-calculo-mental-primer-grado",
+   "title": "Restas hasta 20 con cálculo mental",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Restas hasta 20 primer grado: estrategias y hojas de trabajo",
+   "metaDescription": "Restas hasta 20 en primer grado: {L} lecciones en {W} semanas para quitar pasando por el 10, contar la diferencia, hallar mitades y comprobar con la suma.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-556"
+     ],
+     "title": "Resto pasando por el 10",
+     "line": "F3.SPC.10.G1.3"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-566"
+     ],
+     "title": "Pienso en la suma para restar",
+     "line": "F3.SPC.10.G1.3 F3.SPC.10.G1.1"
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-677"
+     ],
+     "title": "La diferencia: cuento del 8 al 12",
+     "line": "F3.SPC.10.G1.1 F3.SPC.10.G1.3"
+    },
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-288",
+      "G1-297"
+     ],
+     "title": "La mitad: reparto 12 entre dos",
+     "line": "F3.SPC.10.G1.3"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-220",
+      "G1-222"
+     ],
+     "title": "Familias de operaciones hasta 20",
+     "line": "F3.SPC.10.G1.1"
+    },
+    {
+     "point": "1:missing-number-equations",
+     "types": [
+      "G1-215"
+     ],
+     "title": "Encuentro el número que falta hasta 20",
+     "line": "F3.SPC.10.G1.1"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-217",
+      "G1-428"
+     ],
+     "title": "Practico las restas hasta 20",
+     "line": "F3.SPC.10.G1.3"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-datos",
+   "slug": "tablas-y-pictogramas-primer-grado",
+   "title": "Pregunto y registro: tablas y pictogramas",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Pictogramas y tablas primer grado: fichas y planeación",
+   "metaDescription": "Pictogramas y tablas en primer grado: {L} lecciones en una semana para clasificar, contar cada clase, preguntar al grupo y dibujar y leer un pictograma.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "1:sort-three-groups",
+     "types": [
+      "G1-160"
+     ],
+     "title": "Clasifico en tres grupos",
+     "line": "F3.SPC.16.G1.1"
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "types": [
+      "G1-146",
+      "G1-141"
+     ],
+     "title": "De la tabla al pictograma",
+     "line": "F3.SPC.16.G1.1"
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "types": [
+      "G1-142"
+     ],
+     "title": "¿Cuál tiene más? ¿Cuántos más?",
+     "line": "F3.SPC.16.G1.1"
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "types": [
+      "G1-482"
+     ],
+     "title": "Cuento y hago mi gráfica de dibujos",
+     "line": "F3.SPC.16.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-problemas-20",
+   "slug": "problemas-hasta-20-primer-grado",
+   "title": "Problemas: agregar, quitar, comparar, completar",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Problemas de suma y resta hasta 20: primer grado",
+   "metaDescription": "Problemas hasta 20 en primer grado: {L} lecciones en {W} semanas para agregar, quitar, juntar, comparar y completar con dibujos, barras y operaciones.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-567"
+     ],
+     "title": "¿Qué parte falta?",
+     "line": "F3.SPC.10.G1.1 F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-568",
+      "G1-569"
+     ],
+     "title": "¿Qué pasó? ¿Cuántos había antes?",
+     "line": "F3.SPC.10.G1.1 F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-511"
+     ],
+     "title": "¿Cuántos más? Problemas de comparar",
+     "line": "F3.SPC.10.G1.1"
+    },
+    {
+     "point": "1:bar-model",
+     "types": [
+      "G1-448"
+     ],
+     "title": "El problema se vuelve una barra",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-571",
+      "G1-572"
+     ],
+     "title": "Escribo la pregunta, dibujo y contesto",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:add-three-addends",
+     "types": [
+      "G1-570"
+     ],
+     "title": "Problemas con tres números",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:two-step-word-problems",
+     "types": [
+      "G1-908"
+     ],
+     "title": "Primero esto, después aquello: dos operaciones",
+     "line": "F3.SPC.10.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-medir",
+   "slug": "medir-longitud-y-peso-primer-grado",
+   "title": "¿Cuál es más largo? ¿Cuál pesa más?",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Medir longitud y masa primer grado: actividades",
+   "metaDescription": "Medir en primer grado: {L} lecciones en {W} semanas para comparar largos con un listón, con las manos y con objetos, y pesos con las manos y la balanza.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-140"
+     ],
+     "title": "Del más corto al más largo",
+     "line": "F3.SPC.14.G1.1"
+    },
+    {
+     "point": "K:compare-with-a-strip",
+     "types": [
+      "K-164"
+     ],
+     "title": "El listón mensajero: comparo sin mover las cosas",
+     "line": "F3.SPC.14.G1.1"
+    },
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-675"
+     ],
+     "title": "Cuartas, pies y pasos: primero estimo",
+     "line": "F3.SPC.14.G1.1"
+    },
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-139",
+      "G1-574"
+     ],
+     "title": "Mido sin dejar huecos",
+     "line": "F3.SPC.14.G1.1"
+    },
+    {
+     "point": "1:units-give-different-numbers",
+     "types": [
+      "G1-676"
+     ],
+     "title": "El mismo lápiz, dos números diferentes",
+     "line": "F3.SPC.14.G1.1"
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-165"
+     ],
+     "title": "Lo cargo y digo cuál pesa más",
+     "line": "F3.SPC.14.G1.2"
+    },
+    {
+     "point": "1:compare-weights",
+     "types": [
+      "G1-911"
+     ],
+     "title": "La balanza lo comprueba",
+     "line": "F3.SPC.14.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-dinero",
+   "slug": "monedas-de-1-2-5-10-pesos-primer-grado",
+   "title": "Las monedas: cuento y pago",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Monedas mexicanas primer grado: fichas para imprimir",
+   "metaDescription": "Monedas mexicanas en primer grado: {L} lecciones en una semana para reconocer monedas de $1, $2, $5 y $10, juntar un precio de varias formas y dar cambio.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "1:coins",
+     "types": [
+      "G1-228",
+      "G1-231"
+     ],
+     "title": "Reconozco las monedas y las cuento",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:coins",
+     "types": [
+      "G1-232"
+     ],
+     "title": "¿Qué monedero tiene más dinero?",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:coins",
+     "types": [
+      "G1-921"
+     ],
+     "title": "Vale lo mismo: cambio monedas",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:change-money",
+     "types": [
+      "G1-912"
+     ],
+     "title": "Pago de varias formas y recibo cambio",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G1-671"
+     ],
+     "title": "La kermés de la escuela: compro y me dan cambio",
+     "line": "F3.SPC.10.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-numeros-100",
+   "slug": "numeros-hasta-100-decenas-unidades-primer-grado",
+   "title": "Los números hasta 100",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Números hasta 100 primer grado: decenas y unidades, fichas",
+   "metaDescription": "Los números hasta 100 en primer grado: {L} lecciones en {W} semanas con decenas y unidades, la tabla del 100, conteo de 2 en 2, 5 en 5 y 10 en 10.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:hundreds-chart",
+     "types": [
+      "K-633",
+      "G1-129"
+     ],
+     "title": "La tabla del 100: descubro regularidades",
+     "line": "F3.SPC.9.G1.3"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-563"
+     ],
+     "title": "Cuento por decenas: 10, 20, 30",
+     "line": "F3.SPC.9.G1.2 F3.SPC.9.G1.3"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-904"
+     ],
+     "title": "Hago paquetes de diez",
+     "line": "F3.SPC.9.G1.2"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-120",
+      "G1-121"
+     ],
+     "title": "Decenas y unidades",
+     "line": "F3.SPC.9.G1.2"
+    },
+    {
+     "point": "1:number-words",
+     "types": [
+      "G1-224",
+      "G1-226"
+     ],
+     "title": "Treinta, cuarenta, cincuenta: con letra",
+     "line": "F3.SPC.9.G1.2"
+    },
+    {
+     "point": "1:one-ten-more-less",
+     "types": [
+      "G1-131",
+      "G1-132"
+     ],
+     "title": "1 más, 1 menos, 10 más, 10 menos",
+     "line": "F3.SPC.9.G1.3"
+    },
+    {
+     "point": "1:skip-counting",
+     "types": [
+      "G1-125",
+      "G1-124",
+      "G1-123"
+     ],
+     "title": "Cuento de 2 en 2, de 5 en 5 y de 10 en 10",
+     "line": "F3.SPC.9.G1.3"
+    },
+    {
+     "point": "1:number-of-the-day",
+     "types": [
+      "G1-257",
+      "G1-255"
+     ],
+     "title": "El número del día",
+     "line": "F3.SPC.9.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-calculo-100",
+   "slug": "calculo-mental-hasta-100-primer-grado",
+   "title": "Sumo y resto decenas y unidades",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Cálculo mental hasta 100 primer grado: hojas de trabajo",
+   "metaDescription": "Cálculo con decenas en primer grado: {L} lecciones en {W} semanas para sumar y restar decenas y unidades con material, tabla del 100 y recta vacía.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-558",
+      "G1-565"
+     ],
+     "title": "Sumo y resto decenas completas",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-559"
+     ],
+     "title": "Sumo y resto unidades",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G1-438"
+     ],
+     "title": "Saltos en la recta vacía",
+     "line": "F3.SPC.10.G1.2"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-906"
+     ],
+     "title": "Sumo 9: más 10, menos 1",
+     "line": "F3.SPC.10.G1.3 F3.SPC.9.G1.3"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-907"
+     ],
+     "title": "Resto de una decena completa: 50 − 6",
+     "line": "F3.SPC.10.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-mat-hasta-120",
+   "slug": "contar-hasta-120-series-numericas-primer-grado",
+   "title": "Contamos hasta 120",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Contar hasta 120 y series numéricas primer grado: fichas",
+   "metaDescription": "Contar hasta 120 en primer grado: {L} lecciones en {W} semanas para decir la serie de ida y de vuelta, pasar el 100 y descubrir la regla de una sucesión.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:count-on-back-to-120",
+     "types": [
+      "G1-866"
+     ],
+     "title": "Cuento hasta 120, de ida y de vuelta",
+     "line": "F3.SPC.9.G1.1"
+    },
+    {
+     "point": "1:hundreds-chart",
+     "types": [
+      "G1-434"
+     ],
+     "title": "El cuadro del 91 al 120",
+     "line": "F3.SPC.9.G1.1 F3.SPC.9.G1.3"
+    },
+    {
+     "point": "1:skip-counting",
+     "types": [
+      "G1-281"
+     ],
+     "title": "La recta del 0 al 120",
+     "line": "F3.SPC.9.G1.3"
+    },
+    {
+     "point": "1:patterns-missing",
+     "types": [
+      "G1-155",
+      "G1-483"
+     ],
+     "title": "Sucesiones: descubro la regla",
+     "line": "F3.SPC.9.G1.3"
+    },
+    {
+     "point": "K:number-bonds-20",
+     "types": [
+      "K-275"
+     ],
+     "title": "Los amigos del 20: repaso",
+     "line": "F3.SPC.10.G1.3"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "es1-mat-numeros-10",
+   "es1-mat-parejas-10",
+   "es1-mat-sumas-restas-10",
+   "es1-mat-problemas-10",
+   "es1-mat-tiempo",
+   "es1-mat-decena-20",
+   "es1-mat-figuras-cuerpos",
+   "es1-mat-sumas-20",
+   "es1-mat-restas-20",
+   "es1-mat-datos",
+   "es1-mat-problemas-20",
+   "es1-mat-medir",
+   "es1-mat-dinero",
+   "es1-mat-numeros-100",
+   "es1-mat-calculo-100",
+   "es1-mat-hasta-120"
+  ]
+ }
+}

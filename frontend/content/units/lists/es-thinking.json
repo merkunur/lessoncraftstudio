@@ -1,0 +1,257 @@
+{
+ "$comment": "Razonar, preescolar to tercer grado: the Mexican year authored 2026-12-28 on the Programa Sintético of the SEP (Fase 2, Fase 3, Fase 4), campo Saberes y pensamiento científico. See docs/daily-teaching-system/year/YEAR-ADAPT.es.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines es/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "esk-raz-observo-pienso",
+   "slug": "juegos-de-logica-y-atencion-preescolar",
+   "title": "Observo, comparo y pienso",
+   "grade": "K",
+   "subject": "thinking",
+   "metaTitle": "Juegos de lógica y atención preescolar: fichas",
+   "metaDescription": "Lógica en preescolar: {L} lecciones en {W} semanas con iguales y diferentes, sombras, laberintos, dibujos en la cuadrícula y el juego de ¿Qué falta?",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ],
+     "title": "¿Igual o diferente?",
+     "line": "F2.SPC.4.GP3.5"
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ],
+     "title": "Encuentro las diferencias",
+     "line": "F2.SPC.4.GP3.3"
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ],
+     "title": "¿De quién es la sombra?",
+     "line": "F2.SPC.5.GP3.4"
+    },
+    {
+     "point": "K:what-is-missing",
+     "types": [
+      "K-768"
+     ],
+     "title": "¿Qué falta? El juego del pañuelo",
+     "line": "F2.SPC.4.GP3.5"
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405",
+      "K-406"
+     ],
+     "title": "Laberintos: encuentro el camino",
+     "line": "F2.SPC.5.GP3.2"
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-286",
+      "K-298"
+     ],
+     "title": "Copio el dibujo en la cuadrícula",
+     "line": "F2.SPC.5.GP3.5"
+    }
+   ]
+  },
+  {
+   "id": "es1-raz-pistas",
+   "slug": "acertijos-laberintos-y-codigos-primer-grado",
+   "title": "Pistas, laberintos y códigos secretos",
+   "grade": "1",
+   "subject": "thinking",
+   "metaTitle": "Acertijos y juegos de lógica primer grado: fichas",
+   "metaDescription": "Juegos de lógica en primer grado: {L} lecciones en una semana con diferencias que se cuentan, laberintos, sudokus de dibujos, pistas y un código secreto.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413",
+      "G1-415"
+     ],
+     "title": "¿Cuántas diferencias hay?",
+     "line": "F3.SPC.9.G1.2"
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-422",
+      "G1-423"
+     ],
+     "title": "El camino más corto",
+     "line": "F3.SPC.14.G1.1"
+    },
+    {
+     "point": "1:picture-sudoku",
+     "types": [
+      "G1-158",
+      "G1-471"
+     ],
+     "title": "Sudoku de dibujos",
+     "line": "F3.SPC.16.G1.1"
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "title": "Leo las pistas: ¿quién es?",
+     "line": "F3.SPC.16.G1.1"
+    },
+    {
+     "point": "1:secret-code",
+     "types": [
+      "G1-540",
+      "G1-542"
+     ],
+     "title": "Código secreto: los números son letras",
+     "line": "F3.SPC.9.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-raz-pruebo",
+   "slug": "retos-matematicos-y-logica-segundo-grado",
+   "title": "Pruebo, reviso y explico",
+   "grade": "2",
+   "subject": "thinking",
+   "metaTitle": "Retos matemáticos segundo grado: acertijos y lógica",
+   "metaDescription": "Retos matemáticos en segundo grado: {L} lecciones en una semana para hallar diferencias, usar pistas, buscar todas las maneras y probar hasta que salga.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ],
+     "title": "Diez diferencias en el jardín",
+     "line": "F3.SPC.9.G2.2"
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319"
+     ],
+     "title": "Tres pistas, una respuesta",
+     "line": "F3.SPC.16.G2.1"
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-344",
+      "G2-345"
+     ],
+     "title": "Sí, no, o: pistas más difíciles",
+     "line": "F3.SPC.16.G2.1"
+    },
+    {
+     "point": "2:find-all-combinations",
+     "types": [
+      "G2-943"
+     ],
+     "title": "Aguas y tortas: busco todas las maneras",
+     "line": "F3.SPC.11.G2.1"
+    },
+    {
+     "point": "2:guess-and-check",
+     "types": [
+      "G2-002"
+     ],
+     "title": "Pruebo, reviso y corrijo",
+     "line": "F3.SPC.10.G2.3"
+    }
+   ]
+  },
+  {
+   "id": "es3-raz-estrategias",
+   "slug": "retos-matematicos-y-estrategias-tercer-grado",
+   "title": "Problemas con maña: elijo una estrategia",
+   "grade": "3",
+   "subject": "thinking",
+   "metaTitle": "Retos matemáticos tercer grado: lógica y estrategias",
+   "metaDescription": "Retos matemáticos en tercer grado: {L} lecciones en una semana con círculos para clasificar, muchas pistas, sudokus, cuadrados mágicos y cuatro estrategias.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ],
+     "title": "Clasifico en dos círculos",
+     "line": "F4.SPC.15.G3.1"
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378",
+      "G3-379"
+     ],
+     "title": "Muchas pistas, una solución",
+     "line": "F4.SPC.19.G3.1"
+    },
+    {
+     "point": "3:latin-square-sudoku",
+     "types": [
+      "G3-348",
+      "G3-471"
+     ],
+     "title": "El gran sudoku de dibujos",
+     "line": "F4.SPC.19.G3.1"
+    },
+    {
+     "point": "3:magic-squares",
+     "types": [
+      "G3-349",
+      "G3-472"
+     ],
+     "title": "Cuadrados mágicos y jaulas de números",
+     "line": "F4.SPC.12.G3.3"
+    },
+    {
+     "point": "3:choose-a-strategy",
+     "types": [
+      "G3-006"
+     ],
+     "title": "Dibujo, pruebo, hago una tabla, empiezo por el final",
+     "line": "F4.SPC.12.G3.1 F4.SPC.13.G3.2"
+    },
+    {
+     "point": "3:always-sometimes-never",
+     "types": [
+      "G3-007"
+     ],
+     "title": "¿Siempre, a veces o nunca?",
+     "line": "F4.SPC.13.G3.4 F4.SPC.11.G3.3"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "es1-raz-pistas"
+  ],
+  "2": [
+   "es2-raz-pruebo"
+  ],
+  "3": [
+   "es3-raz-estrategias"
+  ],
+  "K": [
+   "esk-raz-observo-pienso"
+  ]
+ }
+}

@@ -1,0 +1,620 @@
+{
+ "$comment": "Tercero de preescolar, matemáticas: the Mexican year authored 2026-12-28 on the Programa Sintético of the SEP (Fase 2, Fase 3, Fase 4), campo Saberes y pensamiento científico. See docs/daily-teaching-system/year/YEAR-ADAPT.es.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines es/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "esk-mat-donde-esta",
+   "slug": "ubicacion-espacial-y-tamanos-preescolar",
+   "title": "¿Dónde está? ¿Qué tamaño tiene?",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Ubicación espacial preescolar: planeación y fichas",
+   "metaDescription": "Ubicación espacial y tamaños en preescolar: {L} lecciones en {W} semanas para decir arriba, abajo, izquierda y derecha, seguir un recorrido y ordenar.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-064",
+      "K-066"
+     ],
+     "title": "Encima, debajo, al lado, en medio",
+     "line": "F2.SPC.5.GP3.1"
+    },
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-067",
+      "K-065"
+     ],
+     "title": "Dentro y fuera, izquierda y derecha",
+     "line": "F2.SPC.5.GP3.1 F2.SPC.5.GP3.2"
+    },
+    {
+     "point": "K:gym-course-on-paper",
+     "types": [
+      "K-090"
+     ],
+     "title": "Nuestro recorrido: lo hago, lo cuento, lo dibujo",
+     "line": "F2.SPC.5.GP3.2 F2.SPC.5.GP3.3"
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-032",
+      "K-035"
+     ],
+     "title": "Grande y pequeño, alto y bajo",
+     "line": "F2.SPC.6.GP1.1"
+    },
+    {
+     "point": "K:order-by-size",
+     "types": [
+      "K-033",
+      "K-034"
+     ],
+     "title": "Del más pequeño al más grande",
+     "line": "F2.SPC.4.GP3.6"
+    }
+   ]
+  },
+  {
+   "id": "esk-mat-cuento",
+   "slug": "contar-hasta-10-colecciones-preescolar",
+   "title": "Cuento, junto colecciones y comparo",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Contar hasta 10 en preescolar: actividades y fichas",
+   "metaDescription": "Contar hasta 10 en preescolar: {L} lecciones en {W} semanas para dar uno a cada uno, ver cantidades de un vistazo, formar colecciones y comparar.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:one-to-one",
+     "types": [
+      "K-012"
+     ],
+     "title": "Uno para cada uno: ¿alcanza?",
+     "line": "F2.SPC.4.GP3.3 F2.SPC.4.GP3.5"
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-007",
+      "K-006"
+     ],
+     "title": "¿Cuántos hay? Cuento y uno",
+     "line": "F2.SPC.4.GP3.2"
+    },
+    {
+     "point": "K:subitize",
+     "types": [
+      "K-018",
+      "K-017"
+     ],
+     "title": "De un vistazo, como en el dado",
+     "line": "F2.SPC.4.GP3.2"
+    },
+    {
+     "point": "K:count-out-n",
+     "types": [
+      "K-005",
+      "K-011"
+     ],
+     "title": "Formo una colección: justo esa cantidad",
+     "line": "F2.SPC.4.GP3.5"
+    },
+    {
+     "point": "K:zero",
+     "types": [
+      "K-129"
+     ],
+     "title": "El cero: ya no hay nada",
+     "line": "F2.SPC.4.GP3.4"
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641",
+      "K-010"
+     ],
+     "title": "Hago parejas: ¿hay la misma cantidad?",
+     "line": "F2.SPC.4.GP3.3"
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-008",
+      "K-009"
+     ],
+     "title": "¿Dónde hay más? ¿Dónde hay menos?",
+     "line": "F2.SPC.4.GP3.3"
+    },
+    {
+     "point": "K:classify-count-kinds",
+     "types": [
+      "K-013",
+      "K-060"
+     ],
+     "title": "Cuento cada clase",
+     "line": "F2.SPC.4.GP3.7"
+    }
+   ]
+  },
+  {
+   "id": "esk-mat-numeros",
+   "slug": "numeros-del-0-al-10-preescolar",
+   "title": "Los números a mi alrededor",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Números del 0 al 10 preescolar: trazar, contar, fichas",
+   "metaDescription": "Los números del 0 al 10 en preescolar: {L} lecciones en {W} semanas para encontrarlos en la calle, trazarlos, decir la serie y nombrar el lugar.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:numbers-around-us",
+     "types": [
+      "K-955"
+     ],
+     "title": "¿Dónde viven los números?",
+     "line": "F2.SPC.4.GP3.4 F2.SPC.4.GP3.1"
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-249",
+      "K-467"
+     ],
+     "title": "Trazo los números del 0 al 4",
+     "line": "F2.SPC.4.GP3.4"
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-250",
+      "K-237"
+     ],
+     "title": "Trazo los números del 5 al 9",
+     "line": "F2.SPC.4.GP3.4"
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-019"
+     ],
+     "title": "¿Qué número falta?",
+     "line": "F2.SPC.4.GP3.1"
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-021",
+      "K-022"
+     ],
+     "title": "Antes, después y en medio",
+     "line": "F2.SPC.4.GP3.1"
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-023",
+      "K-308"
+     ],
+     "title": "Cuento hacia atrás: diez, nueve, ocho",
+     "line": "F2.SPC.4.GP3.1"
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-030",
+      "K-320"
+     ],
+     "title": "Primero, segundo, tercero en la fila",
+     "line": "F2.SPC.4.GP3.6"
+    }
+   ]
+  },
+  {
+   "id": "esk-mat-formas",
+   "slug": "figuras-geometricas-y-tangram-preescolar",
+   "title": "Figuras, sellos y tangram",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Figuras geométricas preescolar: tangram y fichas",
+   "metaDescription": "Figuras geométricas en preescolar: {L} lecciones en {W} semanas para hallarlas en las cosas, contar sus lados, armar con tangram y sellar con latas.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:shape-naming",
+     "types": [
+      "K-368",
+      "K-265"
+     ],
+     "title": "Círculo, cuadrado, triángulo, rectángulo",
+     "line": "F2.SPC.5.GP3.4"
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-371",
+      "K-070"
+     ],
+     "title": "Busco figuras en las cosas",
+     "line": "F2.SPC.5.GP3.4"
+    },
+    {
+     "point": "K:count-sides",
+     "types": [
+      "K-075",
+      "K-076"
+     ],
+     "title": "¿Cuántos lados tiene?",
+     "line": "F2.SPC.5.GP3.4"
+    },
+    {
+     "point": "K:compose-shapes",
+     "types": [
+      "K-358",
+      "K-353"
+     ],
+     "title": "Armo con el tangram",
+     "line": "F2.SPC.5.GP3.5 F2.SPC.5.GP3.7"
+    },
+    {
+     "point": "K:faces-of-solids",
+     "types": [
+      "K-822"
+     ],
+     "title": "Sellos de cuerpos: ¿qué huella dejan?",
+     "line": "F2.SPC.5.GP3.4 F2.SPC.5.GP3.7"
+    }
+   ]
+  },
+  {
+   "id": "esk-mat-patrones",
+   "slug": "patrones-de-repeticion-y-crecimiento-preescolar",
+   "title": "Patrones que se repiten y que crecen",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Patrones y secuencias preescolar: actividades y fichas",
+   "metaDescription": "Patrones en preescolar: {L} lecciones en {W} semanas para continuar secuencias, hallar lo que falta, ver patrones que crecen e inventar los propios.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-046",
+      "K-047"
+     ],
+     "title": "¿Qué sigue?",
+     "line": "F2.SPC.5.GP3.6"
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-048",
+      "K-049"
+     ],
+     "title": "Completo el patrón",
+     "line": "F2.SPC.5.GP3.6"
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-053"
+     ],
+     "title": "Patrones que crecen",
+     "line": "F2.SPC.5.GP3.6"
+    },
+    {
+     "point": "K:patterns-around-us",
+     "types": [
+      "K-182"
+     ],
+     "title": "Patrones en sarapes, cercas y mosaicos",
+     "line": "F2.SPC.5.GP3.6"
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-050",
+      "K-052"
+     ],
+     "title": "Grande y pequeño, arriba y abajo",
+     "line": "F2.SPC.5.GP3.6"
+    }
+   ]
+  },
+  {
+   "id": "esk-mat-junto-quito",
+   "slug": "agregar-juntar-quitar-problemas-preescolar",
+   "title": "Junto, agrego, quito y separo",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Problemas para preescolar: agregar, juntar y quitar",
+   "metaDescription": "Agregar y quitar en preescolar: {L} lecciones en {W} semanas con cuentos que se juegan, cosas escondidas en la mano y formas propias de resolver.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:combine-groups",
+     "types": [
+      "K-028"
+     ],
+     "title": "Junto dos grupos",
+     "line": "F2.SPC.4.GP3.8"
+    },
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ],
+     "title": "Uno más, uno menos",
+     "line": "F2.SPC.4.GP3.8"
+    },
+    {
+     "point": "K:find-the-change",
+     "types": [
+      "K-161"
+     ],
+     "title": "¿Qué cambió? ¿Llegaron o se fueron?",
+     "line": "F2.SPC.4.GP3.8"
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-451"
+     ],
+     "title": "Quito: ¿cuántos quedan?",
+     "line": "F2.SPC.4.GP3.8"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-454",
+      "K-636"
+     ],
+     "title": "Separo un número de muchas maneras",
+     "line": "F2.SPC.4.GP3.8 F2.SPC.4.GP3.5"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-635"
+     ],
+     "title": "¿Cuántos escondo en la mano?",
+     "line": "F2.SPC.4.GP3.8"
+    },
+    {
+     "point": "K:explain-how-i-solved",
+     "types": [
+      "K-821"
+     ],
+     "title": "Te cuento cómo lo hice",
+     "line": "F2.SPC.4.GP3.10 F2.SPC.4.GP3.8"
+    },
+    {
+     "point": "K:estimate",
+     "types": [
+      "K-029"
+     ],
+     "title": "Digo cuántos creo y luego cuento",
+     "line": "F2.SPC.4.GP3.10"
+    }
+   ]
+  },
+  {
+   "id": "esk-mat-mido",
+   "slug": "medir-pesar-y-trasvasar-preescolar",
+   "title": "Mido, peso y trasvaso",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Medir y pesar preescolar: planeación y fichas",
+   "metaDescription": "Medir, pesar y trasvasar en preescolar: {L} lecciones en {W} semanas con manos, pasos, tiras, balanza, arena y agua, siempre primero estimando.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-037",
+      "K-040"
+     ],
+     "title": "Largo y corto",
+     "line": "F2.SPC.6.GP3.1"
+    },
+    {
+     "point": "K:measure-material-for-crafts",
+     "types": [
+      "K-792"
+     ],
+     "title": "La tira me ayuda a comparar",
+     "line": "F2.SPC.6.GP3.1"
+    },
+    {
+     "point": "K:estimate-with-hands-and-feet",
+     "types": [
+      "K-180"
+     ],
+     "title": "¿Cuántas manos mide? ¿Cuántos pasos?",
+     "line": "F2.SPC.6.GP3.2"
+    },
+    {
+     "point": "K:compare-area",
+     "types": [
+      "K-133"
+     ],
+     "title": "¿Qué tapete cubre más?",
+     "line": "F2.SPC.6.GP3.2"
+    },
+    {
+     "point": "K:weigh-with-a-balance",
+     "types": [
+      "K-135"
+     ],
+     "title": "La balanza: ¿pesado o ligero?",
+     "line": "F2.SPC.6.GP3.3"
+    },
+    {
+     "point": "K:which-holds-more",
+     "types": [
+      "K-885"
+     ],
+     "title": "¿Dónde cabe más agua?",
+     "line": "F2.SPC.6.GP3.4"
+    },
+    {
+     "point": "K:pour-and-compare",
+     "types": [
+      "K-134"
+     ],
+     "title": "Vaso alto, vaso ancho: ¿hay la misma agua?",
+     "line": "F2.SPC.6.GP3.4"
+    }
+   ]
+  },
+  {
+   "id": "esk-mat-tiempo",
+   "slug": "dias-de-la-semana-calendario-preescolar",
+   "title": "El día, la semana y el calendario",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Días de la semana y calendario preescolar: fichas",
+   "metaDescription": "El tiempo en preescolar: {L} lecciones en {W} semanas para hablar de mañana, tarde y noche, ordenar los días, usar el calendario y un reloj de arena.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:my-day",
+     "types": [
+      "K-886"
+     ],
+     "title": "Mañana, tarde y noche",
+     "line": "F2.SPC.6.GP3.5"
+    },
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-321",
+      "K-337"
+     ],
+     "title": "Los siete días de la semana",
+     "line": "F2.SPC.6.GP3.6"
+    },
+    {
+     "point": "K:simple-calendar",
+     "types": [
+      "K-137"
+     ],
+     "title": "¿Cuántas noches faltan para la fiesta?",
+     "line": "F2.SPC.6.GP3.6"
+    },
+    {
+     "point": "K:how-long-does-it-take",
+     "types": [
+      "K-138"
+     ],
+     "title": "¿Qué dura más?",
+     "line": "F2.SPC.6.GP3.6"
+    }
+   ]
+  },
+  {
+   "id": "esk-mat-datos-tiendita",
+   "slug": "registrar-datos-monedas-numeros-mayas-preescolar",
+   "title": "Rayitas, tiendita y números mayas",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Registrar datos y usar monedas en preescolar: fichas",
+   "metaDescription": "Datos y monedas en preescolar: {L} lecciones en {W} semanas para contar con rayitas, hacer una tabla, comprar en la tiendita y conocer los números mayas.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:tally-marks",
+     "types": [
+      "K-014",
+      "K-015"
+     ],
+     "title": "Cuento con rayitas",
+     "line": "F2.SPC.4.GP3.4 F2.SPC.4.GP3.7"
+    },
+    {
+     "point": "K:make-a-picture-graph",
+     "types": [
+      "K-823"
+     ],
+     "title": "¿Qué juntamos más? Nuestra tabla",
+     "line": "F2.SPC.4.GP3.7"
+    },
+    {
+     "point": "K:pay-with-whole-euros",
+     "types": [
+      "K-139"
+     ],
+     "title": "La tiendita: ¿qué me alcanza?",
+     "line": "F2.SPC.4.GP3.9"
+    },
+    {
+     "point": "K:maya-dots-and-bars",
+     "needs": "es-math-10",
+     "title": "Puntos y rayas: los números mayas",
+     "line": "F2.SPC.4.GP3.11"
+    }
+   ]
+  },
+  {
+   "id": "esk-mat-hasta-20",
+   "slug": "numeros-hasta-el-20-preescolar",
+   "title": "Contamos hasta 20 y más",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Números hasta el 20 preescolar: contar y fichas",
+   "metaDescription": "Contar hasta 20 en preescolar: {L} lecciones en {W} semanas para ampliar la serie, contar colecciones grandes y ver diez y algunos más.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:count-to-30",
+     "types": [
+      "K-884"
+     ],
+     "title": "Digo la serie hasta 30",
+     "line": "F2.SPC.4.GP3.1"
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-640",
+      "K-027"
+     ],
+     "title": "Cuento colecciones grandes",
+     "line": "F2.SPC.4.GP3.2"
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-634"
+     ],
+     "title": "Diez y ¿cuántos más?",
+     "line": "F2.SPC.4.GP3.5"
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-020"
+     ],
+     "title": "Los números que faltan hasta el 20",
+     "line": "F2.SPC.4.GP3.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "esk-mat-donde-esta",
+   "esk-mat-cuento",
+   "esk-mat-numeros",
+   "esk-mat-formas",
+   "esk-mat-patrones",
+   "esk-mat-junto-quito",
+   "esk-mat-mido",
+   "esk-mat-tiempo",
+   "esk-mat-datos-tiendita",
+   "esk-mat-hasta-20"
+  ]
+ }
+}

@@ -1,0 +1,1024 @@
+{
+ "$comment": "Tercer grado, matemáticas: the Mexican year authored 2026-12-28 on the Programa Sintético of the SEP (Fase 2, Fase 3, Fase 4), campo Saberes y pensamiento científico. See docs/daily-teaching-system/year/YEAR-ADAPT.es.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines es/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "es3-mat-numeros-1000",
+   "slug": "numeros-hasta-1000-y-ordinales-tercer-grado",
+   "title": "Repaso los números hasta 1,000",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Números hasta 1000 tercer grado: repaso y fichas",
+   "metaDescription": "Repaso de números hasta 1,000 en tercer grado: {L} lecciones en {W} semanas con decenas y centenas, orden, números ordinales y cálculo mental.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:represent-numbers-to-1000",
+     "types": [
+      "G3-283"
+     ],
+     "title": "Leo y escribo números hasta 1,000",
+     "line": "F4.SPC.11.G3.3"
+    },
+    {
+     "point": "3:thousand-bundled",
+     "types": [
+      "G3-282"
+     ],
+     "title": "1,000 = 10 centenas = 100 decenas",
+     "line": "F4.SPC.11.G3.3"
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-152"
+     ],
+     "title": "Mayor que, menor que, entre",
+     "line": "F4.SPC.11.G3.3"
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "types": [
+      "G1-316",
+      "G1-317"
+     ],
+     "title": "Del primero al décimo: ¿en qué lugar va?",
+     "line": "F4.SPC.11.G3.2"
+    },
+    {
+     "point": "3:mental-math-hundreds-tens",
+     "types": [
+      "G3-633"
+     ],
+     "title": "Sumo y resto decenas y centenas de cabeza",
+     "line": "F4.SPC.12.G3.3"
+    },
+    {
+     "point": "3:arithmetic-patterns",
+     "types": [
+      "G3-326"
+     ],
+     "title": "Descubro la regla de la sucesión",
+     "line": "F4.SPC.11.G3.3"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-suma",
+   "slug": "sumas-de-tres-cifras-llevando-tercer-grado",
+   "title": "La suma de tres cifras",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Sumas de tres cifras tercer grado: llevando, fichas",
+   "metaDescription": "Sumas de tres cifras en tercer grado: {L} lecciones en {W} semanas para estimar, sumar en columnas llevando, explicar cada paso y hallar el error.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-258"
+     ],
+     "title": "Sumas de tres cifras sin llevar",
+     "line": "F4.SPC.12.G3.1"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-361"
+     ],
+     "title": "Sumas de tres cifras llevando",
+     "line": "F4.SPC.12.G3.1"
+    },
+    {
+     "point": "3:explain-written-addition",
+     "types": [
+      "G3-291"
+     ],
+     "title": "Explico cada paso y busco el error",
+     "line": "F4.SPC.12.G3.1"
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-389"
+     ],
+     "title": "Primero estimo la suma",
+     "line": "F4.SPC.12.G3.3"
+    },
+    {
+     "point": "3:add-sub-by-place-value",
+     "types": [
+      "G3-649"
+     ],
+     "title": "Sumo por partes: centenas, decenas, unidades",
+     "line": "F4.SPC.12.G3.3"
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-648"
+     ],
+     "title": "¿Es razonable el resultado?",
+     "line": "F4.SPC.12.G3.3 F4.SPC.12.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-resta",
+   "slug": "restas-de-tres-cifras-desagrupando-tercer-grado",
+   "title": "La resta: desagrupo y compruebo",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Restas de tres cifras tercer grado: ejercicios y fichas",
+   "metaDescription": "Restas de tres cifras en tercer grado: {L} lecciones en {W} semanas para desagrupar con material, restar en columnas, vencer los ceros y comprobar.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:subtract-with-blocks",
+     "types": [
+      "G2-513"
+     ],
+     "title": "Desagrupo una decena con bloques",
+     "line": "F4.SPC.12.G3.2"
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-256"
+     ],
+     "title": "La resta en columnas, sin desagrupar",
+     "line": "F4.SPC.12.G3.2"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-360"
+     ],
+     "title": "Restas desagrupando",
+     "line": "F4.SPC.12.G3.2"
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-502"
+     ],
+     "title": "Restas de tres cifras con transformación",
+     "line": "F4.SPC.12.G3.2"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-362"
+     ],
+     "title": "Cuando hay ceros: 500 − 236",
+     "line": "F4.SPC.12.G3.2"
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G3-634"
+     ],
+     "title": "¿Quito o completo? Dos caminos para restar",
+     "line": "F4.SPC.12.G3.3"
+    },
+    {
+     "point": "3:check-results",
+     "types": [
+      "G3-292"
+     ],
+     "title": "Compruebo con la operación contraria",
+     "line": "F4.SPC.12.G3.2 F4.SPC.12.G3.3"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-357",
+      "G3-363"
+     ],
+     "title": "Sumas y restas revueltas",
+     "line": "F4.SPC.12.G3.1 F4.SPC.12.G3.2"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-problemas",
+   "slug": "problemas-de-suma-y-resta-tercer-grado",
+   "title": "Problemas con sumas y restas hasta 1,000",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Problemas de suma y resta tercer grado: fichas",
+   "metaDescription": "Problemas de suma y resta en tercer grado: {L} lecciones en {W} semanas para hallar los datos que sirven, hacer un esquema, dar dos pasos e inventar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:information-in-word-problems",
+     "types": [
+      "G3-992"
+     ],
+     "title": "¿Qué datos necesito?",
+     "line": "F4.SPC.12.G3.1 F4.SPC.12.G3.2"
+    },
+    {
+     "point": "3:word-problems-with-sketch",
+     "types": [
+      "G3-175"
+     ],
+     "title": "Un esquema de barras para pensar",
+     "line": "F4.SPC.12.G3.1 F4.SPC.12.G3.2"
+    },
+    {
+     "point": "3:word-problems-with-sketch",
+     "types": [
+      "G3-993"
+     ],
+     "title": "Dibujo postes, árboles y cortes",
+     "line": "F4.SPC.12.G3.1"
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "types": [
+      "G3-485"
+     ],
+     "title": "Problemas de dos pasos hasta 1,000",
+     "line": "F4.SPC.12.G3.1 F4.SPC.12.G3.2"
+    },
+    {
+     "point": "3:invent-word-problems",
+     "types": [
+      "G3-290"
+     ],
+     "title": "Invento problemas con una lista de precios",
+     "line": "F4.SPC.12.G3.1 F4.SPC.12.G3.2"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-tablas",
+   "slug": "tablas-de-multiplicar-3-al-9-tercer-grado",
+   "title": "Las tablas del 3 al 9",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Tablas de multiplicar tercer grado: tablas del 3 al 9",
+   "metaDescription": "Las tablas de multiplicar en tercer grado: {L} lecciones en {W} semanas para construir las tablas del 3 al 9 con dobles, partes y trucos y saberlas usar.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-367",
+      "G3-368"
+     ],
+     "title": "Las tablas del 3 y del 4",
+     "line": "F4.SPC.13.G3.3"
+    },
+    {
+     "point": "3:clever-calculating",
+     "types": [
+      "G3-174"
+     ],
+     "title": "Por 4 y por 8: doble y doble",
+     "line": "F4.SPC.13.G3.4 F4.SPC.13.G3.3"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-402",
+      "G3-403"
+     ],
+     "title": "Las tablas del 6 y del 7",
+     "line": "F4.SPC.13.G3.3"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-404",
+      "G3-405"
+     ],
+     "title": "Las tablas del 8 y del 9",
+     "line": "F4.SPC.13.G3.3"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-482",
+      "G3-483"
+     ],
+     "title": "Parto una multiplicación difícil",
+     "line": "F4.SPC.13.G3.4"
+    },
+    {
+     "point": "3:commutative",
+     "types": [
+      "G3-410",
+      "G3-314"
+     ],
+     "title": "Trucos para las tablas: volteo, doble, 10",
+     "line": "F4.SPC.13.G3.4"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-407"
+     ],
+     "title": "La tabla de Pitágoras",
+     "line": "F4.SPC.13.G3.3"
+    },
+    {
+     "point": "3:clever-calculating",
+     "types": [
+      "G3-987"
+     ],
+     "title": "Comparo caminos y encuentro el error",
+     "line": "F4.SPC.13.G3.4"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-division",
+   "slug": "la-division-reparto-y-agrupamiento-tercer-grado",
+   "title": "La división y la multiplicación",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Divisiones tercer grado: reparto y agrupamiento, fichas",
+   "metaDescription": "La división en tercer grado: {L} lecciones en {W} semanas para repartir y agrupar, escribir a ÷ b = c y resolver divisiones pensando en las tablas.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:division-sharing",
+     "types": [
+      "G3-309"
+     ],
+     "title": "Reparto y escribo 12 ÷ 3 = 4",
+     "line": "F4.SPC.13.G3.2"
+    },
+    {
+     "point": "3:division-repeated-subtraction",
+     "types": [
+      "G3-310"
+     ],
+     "title": "¿Cuántas veces cabe?",
+     "line": "F4.SPC.13.G3.2 F4.SPC.13.G3.3"
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "types": [
+      "G3-311",
+      "G3-312"
+     ],
+     "title": "El factor que falta",
+     "line": "F4.SPC.13.G3.3 F4.SPC.13.G3.2"
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "types": [
+      "G3-369"
+     ],
+     "title": "Familias de multiplicar y dividir",
+     "line": "F4.SPC.13.G3.3"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-373"
+     ],
+     "title": "Problemas de hacer grupos",
+     "line": "F4.SPC.13.G3.2"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-374",
+      "G3-370"
+     ],
+     "title": "¿Reparto o agrupo? ¿Multiplico o divido?",
+     "line": "F4.SPC.13.G3.2"
+    },
+    {
+     "point": "3:operation-words",
+     "types": [
+      "G3-297"
+     ],
+     "title": "Dividendo, divisor, cociente",
+     "line": "F4.SPC.13.G3.2"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-376"
+     ],
+     "title": "Problemas revueltos de multiplicar y dividir",
+     "line": "F4.SPC.13.G3.2 F4.SPC.13.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-numeros-9999",
+   "slug": "numeros-de-cuatro-cifras-millares-tercer-grado",
+   "title": "Millares: los números hasta 9,999",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Números de cuatro cifras tercer grado: millares, fichas",
+   "metaDescription": "Números hasta 9,999 en tercer grado: {L} lecciones en {W} semanas para formar millares, decir la serie de ida y vuelta, escribir, comparar y ordenar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:thousand-bundled",
+     "types": [
+      "G3-170"
+     ],
+     "title": "Millares, centenas, decenas y unidades",
+     "line": "F4.SPC.11.G3.3"
+    },
+    {
+     "point": "3:count-to-9999-both-ways",
+     "needs": "es-math-7",
+     "title": "Contamos hasta 9,999 hacia adelante y hacia atrás",
+     "line": "F4.SPC.11.G3.1"
+    },
+    {
+     "point": "3:compare-4-digit",
+     "types": [
+      "G3-325"
+     ],
+     "title": "Duelo de números de cuatro cifras",
+     "line": "F4.SPC.11.G3.3"
+    },
+    {
+     "point": "3:compare-order-to-10000",
+     "types": [
+      "G3-172"
+     ],
+     "title": "Ordeno números: anterior, posterior, entre",
+     "line": "F4.SPC.11.G3.3"
+    },
+    {
+     "point": "3:arithmetic-patterns",
+     "types": [
+      "G3-329"
+     ],
+     "title": "Cuento a saltos grandes",
+     "line": "F4.SPC.11.G3.1 F4.SPC.11.G3.3"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-productos",
+   "slug": "multiplicar-por-decenas-y-por-partes-tercer-grado",
+   "title": "Multiplico por 10, por 20 y por partes",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Multiplicaciones tercer grado: por 10, 20, 30 y por partes",
+   "metaDescription": "Multiplicar en tercer grado: {L} lecciones en {W} semanas para multiplicar por 10, 20 y 30, partir números en decenas y unidades y resolver problemas.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-491"
+     ],
+     "title": "Multiplico por decenas enteras",
+     "line": "F4.SPC.13.G3.1"
+    },
+    {
+     "point": "3:multiply-multiples-of-10",
+     "types": [
+      "G3-635"
+     ],
+     "title": "Por 10, por 20, por 30",
+     "line": "F4.SPC.13.G3.1"
+    },
+    {
+     "point": "3:multiply-in-steps",
+     "types": [
+      "G3-636"
+     ],
+     "title": "Parto el número: 4 × 26 = 4 × 20 + 4 × 6",
+     "line": "F4.SPC.13.G3.1"
+    },
+    {
+     "point": "3:multiply-in-steps",
+     "types": [
+      "G3-909"
+     ],
+     "title": "El rectángulo de las multiplicaciones parciales",
+     "line": "F4.SPC.13.G3.1"
+    },
+    {
+     "point": "3:times-as-many",
+     "types": [
+      "G3-910"
+     ],
+     "title": "El doble, el triple, cuatro veces más",
+     "line": "F4.SPC.13.G3.1 F4.SPC.13.G3.2"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-371",
+      "G3-375"
+     ],
+     "title": "Problemas de multiplicación",
+     "line": "F4.SPC.13.G3.1"
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "types": [
+      "G3-486"
+     ],
+     "title": "Problemas de dos pasos: multiplico y divido",
+     "line": "F4.SPC.13.G3.1 F4.SPC.13.G3.2"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-mercado",
+   "slug": "problemas-con-precios-en-el-mercado-tercer-grado",
+   "title": "Cuentas en el mercado",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Problemas con dinero tercer grado: precios en el mercado",
+   "metaDescription": "Problemas con precios en tercer grado: {L} lecciones en una semana para calcular el costo de uno y de muchos, llenar tablas y estimar si alcanza el dinero.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:quantity-and-price",
+     "types": [
+      "G3-280"
+     ],
+     "title": "Si 3 cuestan $24, ¿cuánto cuestan 5?",
+     "line": "F4.SPC.13.G3.2 F4.SPC.13.G3.1"
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-641"
+     ],
+     "title": "¿Me alcanza el dinero? Estimo",
+     "line": "F4.SPC.12.G3.3"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-471"
+     ],
+     "title": "Pago con pocas monedas y billetes",
+     "line": "F4.SPC.12.G3.3"
+    },
+    {
+     "point": "3:savings-plans-decisions",
+     "types": [
+      "G3-908"
+     ],
+     "title": "Mi plan de ahorro",
+     "line": "F4.SPC.13.G3.2 F4.SPC.12.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-fracciones",
+   "slug": "fracciones-medios-cuartos-octavos-tercer-grado",
+   "title": "Fracciones: medios, cuartos, octavos",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Fracciones tercer grado: medios, cuartos y octavos",
+   "metaDescription": "Fracciones en tercer grado: {L} lecciones en {W} semanas para doblar, repartir y nombrar medios, cuartos, octavos y dieciseisavos y hallar el entero.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:partition-equal-areas",
+     "types": [
+      "G3-343"
+     ],
+     "title": "Partes iguales: ¿sí o no?",
+     "line": "F4.SPC.11.G3.4"
+    },
+    {
+     "point": "2:more-parts-smaller-parts",
+     "types": [
+      "G2-841"
+     ],
+     "title": "Doblo una tira: 1/2, 1/4, 1/8, 1/16",
+     "line": "F4.SPC.11.G3.4 F4.SPC.11.G3.5"
+    },
+    {
+     "point": "3:fraction-unit-build",
+     "types": [
+      "G3-315",
+      "G3-316"
+     ],
+     "title": "Numerador y denominador",
+     "line": "F4.SPC.11.G3.4"
+    },
+    {
+     "point": "3:whole-from-unit",
+     "types": [
+      "G3-321"
+     ],
+     "title": "Si esto es un cuarto, ¿cómo es el entero?",
+     "line": "F4.SPC.11.G3.5"
+    },
+    {
+     "point": "3:fraction-of-set",
+     "types": [
+      "G3-320"
+     ],
+     "title": "La mitad y la cuarta parte de un grupo",
+     "line": "F4.SPC.11.G3.4"
+    },
+    {
+     "point": "2:fraction-of-a-set",
+     "types": [
+      "G2-408"
+     ],
+     "title": "Coloreo una fracción del grupo",
+     "line": "F4.SPC.11.G3.4 F4.SPC.11.G3.5"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-fracciones-comparar",
+   "slug": "fracciones-equivalentes-comparar-sumar-tercer-grado",
+   "title": "Comparo y sumo fracciones con material",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Fracciones equivalentes tercer grado: comparar y sumar",
+   "metaDescription": "Fracciones equivalentes en tercer grado: {L} lecciones en {W} semanas para comparar con <, > e =, escribir sumas de fracciones y resolver problemas con tiras.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:compare-fractions",
+     "types": [
+      "G3-319"
+     ],
+     "title": "¿Qué fracción es mayor? < > =",
+     "line": "F4.SPC.11.G3.6"
+    },
+    {
+     "point": "3:equivalent-fractions",
+     "types": [
+      "G3-318",
+      "G3-322"
+     ],
+     "title": "Fracciones que valen lo mismo",
+     "line": "F4.SPC.11.G3.6"
+    },
+    {
+     "point": "3:fractions-sums-of-unit-fractions",
+     "types": [
+      "G3-912"
+     ],
+     "title": "Sumo y resto medios, cuartos y octavos con tiras",
+     "line": "F4.SPC.12.G3.4 F4.SPC.11.G3.6"
+    },
+    {
+     "point": "2:fractions-same-denominator",
+     "types": [
+      "G2-154"
+     ],
+     "title": "Problemas con jarras: octavos y dieciseisavos",
+     "line": "F4.SPC.12.G3.4"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-longitud",
+   "slug": "metro-decimetro-centimetro-tercer-grado",
+   "title": "El metro, el decímetro y el centímetro",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Metro, decímetro y centímetro tercer grado: fichas",
+   "metaDescription": "Medir longitudes en tercer grado: {L} lecciones en {W} semanas para estimar y medir con metro y regla, usar 1/2 y 1/4 de metro, décimos y centésimos.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:estimate-lengths",
+     "types": [
+      "G2-637"
+     ],
+     "title": "Estimo y mido: ¿metros o centímetros?",
+     "line": "F4.SPC.16.G3.1"
+    },
+    {
+     "point": "2:measure-with-ruler",
+     "types": [
+      "G2-235"
+     ],
+     "title": "Mido con la regla en centímetros",
+     "line": "F4.SPC.16.G3.1"
+    },
+    {
+     "point": "3:convert-and-order-quantities",
+     "types": [
+      "G3-176"
+     ],
+     "title": "Metro, decímetro, centímetro",
+     "line": "F4.SPC.16.G3.1"
+    },
+    {
+     "point": "3:tenths-hundredths-on-the-metre",
+     "needs": "es-math-8",
+     "title": "Décimos y centésimos en el metro",
+     "line": "F4.SPC.11.G3.7"
+    },
+    {
+     "point": "2:compare-lengths",
+     "types": [
+      "G2-518"
+     ],
+     "title": "Problemas de longitud con barras",
+     "line": "F4.SPC.16.G3.1"
+    },
+    {
+     "point": "3:line-plot-halves",
+     "types": [
+      "G3-493"
+     ],
+     "title": "Centímetros y medios centímetros",
+     "line": "F4.SPC.16.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-peso-capacidad",
+   "slug": "kilogramo-litro-medios-y-cuartos-tercer-grado",
+   "title": "Kilo y litro: medios y cuartos",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Kilogramo y litro tercer grado: medio y cuarto, fichas",
+   "metaDescription": "El kilo y el litro en tercer grado: {L} lecciones en {W} semanas para estimar, pesar y llenar con 1/2 y 1/4, comparar y resolver problemas del mercado.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:mass-grams",
+     "types": [
+      "G2-632"
+     ],
+     "title": "¿Más o menos de un kilo?",
+     "line": "F4.SPC.16.G3.1"
+    },
+    {
+     "point": "3:convert-and-order-quantities",
+     "types": [
+      "G3-999"
+     ],
+     "title": "Medio kilo, cuarto de kilo, tres cuartos",
+     "line": "F4.SPC.16.G3.1"
+    },
+    {
+     "point": "3:weights-benchmarks-weighing",
+     "types": [
+      "G3-294"
+     ],
+     "title": "¿Cuánto pesa? Estimo y peso",
+     "line": "F4.SPC.16.G3.1"
+    },
+    {
+     "point": "3:liquid-volume-or-weight",
+     "types": [
+      "G3-949"
+     ],
+     "title": "¿Litros o kilos? Elijo qué medir",
+     "line": "F4.SPC.16.G3.1"
+    },
+    {
+     "point": "3:weight-word-problems",
+     "types": [
+      "G3-295"
+     ],
+     "title": "Problemas de kilos en el mercado",
+     "line": "F4.SPC.16.G3.1 F4.SPC.12.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-figuras-cuerpos",
+   "slug": "figuras-y-prismas-tercer-grado",
+   "title": "Figuras en las cosas; armo prismas",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Prismas y figuras geométricas tercer grado: actividades",
+   "metaDescription": "Figuras y prismas en tercer grado: {L} lecciones en una semana para ver qué figuras forman casas y cajas y armar prismas con cuadrados y rectángulos.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:sort-solids-and-models",
+     "types": [
+      "G3-284"
+     ],
+     "title": "¿Qué figuras forman una casa, una caja, un mueble?",
+     "line": "F4.SPC.14.G3.1"
+    },
+    {
+     "point": "3:cube-and-cuboid-nets",
+     "types": [
+      "G3-285"
+     ],
+     "title": "¿Qué caja se arma con estas piezas?",
+     "line": "F4.SPC.14.G3.1"
+    },
+    {
+     "point": "3:faces-edges-vertices",
+     "types": [
+      "G3-911"
+     ],
+     "title": "Prismas rectos: caras, aristas, vértices",
+     "line": "F4.SPC.14.G3.1"
+    },
+    {
+     "point": "3:views-of-solids",
+     "types": [
+      "G3-298"
+     ],
+     "title": "De frente, de lado y desde arriba",
+     "line": "F4.SPC.14.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-triangulos-simetria",
+   "slug": "tipos-de-triangulos-y-simetria-tercer-grado",
+   "title": "Triángulos y simetría en la retícula",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Tipos de triángulos y simetría tercer grado: fichas",
+   "metaDescription": "Tipos de triángulos y simetría en tercer grado: {L} lecciones en {W} semanas para trazar en retículas, clasificar por sus lados y explicar el criterio.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:triangles-by-their-sides",
+     "needs": "es-math-9",
+     "title": "Equilátero, isósceles, escaleno",
+     "line": "F4.SPC.15.G3.1"
+    },
+    {
+     "point": "3:symmetry",
+     "types": [
+      "G3-342"
+     ],
+     "title": "¿Cuántos ejes de simetría tiene?",
+     "line": "F4.SPC.15.G3.1"
+    },
+    {
+     "point": "2:symmetry-line",
+     "types": [
+      "G2-247",
+      "G2-248"
+     ],
+     "title": "¿Es un eje de simetría? Doblo y compruebo",
+     "line": "F4.SPC.15.G3.1"
+    },
+    {
+     "point": "2:symmetry-complete",
+     "types": [
+      "G2-253"
+     ],
+     "title": "Termino la figura en la cuadrícula",
+     "line": "F4.SPC.15.G3.1"
+    },
+    {
+     "point": "3:symmetry",
+     "types": [
+      "G3-996"
+     ],
+     "title": "La figura del otro lado del eje",
+     "line": "F4.SPC.15.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-tiempo",
+   "slug": "el-reloj-hora-media-cuarto-y-minutos-tercer-grado",
+   "title": "El reloj y la duración",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "El reloj tercer grado: hora, media, cuarto y minutos",
+   "metaDescription": "El reloj en tercer grado: {L} lecciones en {W} semanas para leer manecillas y pantalla, decir y cuarto y cuarto para las, y ordenar duraciones del día.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-149",
+      "G1-150"
+     ],
+     "title": "Y media: manecillas y pantalla",
+     "line": "F4.SPC.18.G3.1"
+    },
+    {
+     "point": "2:time-5-min-quarter",
+     "types": [
+      "G2-250",
+      "G2-249"
+     ],
+     "title": "Y cuarto, cuarto para las…, cinco minutos",
+     "line": "F4.SPC.18.G3.1"
+    },
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-477"
+     ],
+     "title": "La hora en palabras",
+     "line": "F4.SPC.18.G3.1"
+    },
+    {
+     "point": "3:time-to-minute",
+     "types": [
+      "G3-354"
+     ],
+     "title": "La hora exacta, minuto a minuto",
+     "line": "F4.SPC.18.G3.1"
+    },
+    {
+     "point": "1:time-set-hands",
+     "types": [
+      "G1-236"
+     ],
+     "title": "Dibujo las manecillas de 5 en 5 minutos",
+     "line": "F4.SPC.18.G3.1"
+    },
+    {
+     "point": "3:elapsed-duration",
+     "types": [
+      "G3-344",
+      "G3-475"
+     ],
+     "title": "¿Cuánto tiempo pasó?",
+     "line": "F4.SPC.18.G3.1"
+    },
+    {
+     "point": "3:add-subtract-time",
+     "types": [
+      "G3-356"
+     ],
+     "title": "¿A qué hora termina?",
+     "line": "F4.SPC.18.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-mat-datos",
+   "slug": "tablas-de-frecuencia-y-pictogramas-tercer-grado",
+   "title": "Tablas de frecuencia y pictogramas",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Tablas de frecuencia y pictogramas tercer grado: fichas",
+   "metaDescription": "Tablas de frecuencia en tercer grado: {L} lecciones en una semana para hacer una encuesta, contar, llenar tablas, leer pictogramas y responder preguntas.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-333"
+     ],
+     "title": "Cada dibujo vale 5",
+     "line": "F4.SPC.19.G3.1"
+    },
+    {
+     "point": "3:two-way-table",
+     "types": [
+      "G3-183"
+     ],
+     "title": "La tabla de doble entrada",
+     "line": "F4.SPC.19.G3.1"
+    },
+    {
+     "point": "3:questions-about-data",
+     "types": [
+      "G3-287"
+     ],
+     "title": "Preguntas a un horario y a una tabla",
+     "line": "F4.SPC.19.G3.1 F4.SPC.18.G3.1"
+    },
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-632"
+     ],
+     "title": "Mi encuesta: de la pregunta al pictograma",
+     "line": "F4.SPC.19.G3.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "es3-mat-numeros-1000",
+   "es3-mat-suma",
+   "es3-mat-resta",
+   "es3-mat-problemas",
+   "es3-mat-tablas",
+   "es3-mat-division",
+   "es3-mat-numeros-9999",
+   "es3-mat-productos",
+   "es3-mat-mercado",
+   "es3-mat-fracciones",
+   "es3-mat-fracciones-comparar",
+   "es3-mat-longitud",
+   "es3-mat-peso-capacidad",
+   "es3-mat-figuras-cuerpos",
+   "es3-mat-triangulos-simetria",
+   "es3-mat-tiempo",
+   "es3-mat-datos"
+  ]
+ }
+}

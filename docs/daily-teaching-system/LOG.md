@@ -2987,6 +2987,14 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-28 (8): DANISH mathematics of 0. and 1. klasse, units of 2. klasse live; the Brazilian year whole; every package for Sunday cut
+- LIVE 21:20 (b0c66c173): matematik 0. and 1. klasse, 38 types, 570 sheets; two types only for Danish (ones first; names of the tens).
+- LIVE 23:55 (c5b98eda9): dansk 2. klasse, 17 units, 110 lessons, 17 checks, three evaluations of the year, 43 substitute lessons. Now 52 Danish units, 340 lessons. 20 pages opened, text measured at four widths: 0 findings.
+- Found while placing: a substitute lesson took a whole sheet's text as its title (nine pages instead of eight). `page-titles.js` now refuses such a title; no other pack had one.
+- Brazil: science, history, geography 59 units, 358 lessons; theme year 42 weeks, 251 lessons. Packages for Sunday: it 35, es 36, pt 33 (about 225 hours of writing). Seven Brazilian lessons about Indigenous peoples, quilombos and religions of African origin wait for readers of those groups; each goal has another lesson.
+- Ready list: eight of ten lines done. New: `scripts/daily/textcheck.js` (57 rules for da, it, es, pt, each proved), fault lists of the Danish lanes in the briefs. Open: drawings, one trial subject live per language: both in the rehearsal (`stage-p/packages/REHEARSAL.md`, Wednesday).
+- In work: matematik 2. and 3. klasse (735 sheets, reviewed, corrections), units dansk 3. klasse.
+
 ## 2026-12-28 (7): DANISH teaching units of dansk in 1. klasse live; Brazilian language and mathematics years planned
 - LIVE 20:12 (474fcfdab): 16 units, 109 lessons with teacher pages and guides, 16 checks in two versions, three evaluations of the year, 43 substitute lessons; the 43 of 0. klasse renewed with the safety line (tell at once; 112 when a child is in danger now). All 16 pages opened live, text measured at four widths: nothing runs out of its box.
 - Placed in 45 minutes without a fault. `rel-units.sh` has `EXCL='<regex>'` now: it leaves out the files of a page batch that is still being written and rebuilds the registers from what is committed.

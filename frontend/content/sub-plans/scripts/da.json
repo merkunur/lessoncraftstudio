@@ -547,6 +547,21 @@
      "say": "»Billedet er kun halvt færdigt. Følg stregerne roligt, og se, hvad der kommer frem.«",
      "first": "Følg den første streg med fingeren i luften sammen. Hvor begynder den, og hvor ender den? Sid godt, og hold løst på blyanten. Bagefter må billedet farvelægges.",
      "stuck": "Lad eleven tage én streg ad gangen og holde en pause imellem. Det gør ikke noget, at stregen ryster."
+    },
+    "G1-429": {
+     "say": "»I dag får blyanten ro på. Følg stregerne langsomt, så kommer billedet frem.«",
+     "first": "Se på billedet, og læs overskriften. Tegn i luften først. Så tegner alle efter stregerne, også de små.",
+     "stuck": "Lad eleven tegne et lille stykke ad gangen og løfte blyanten, når hånden bliver træt."
+    },
+    "G1-431": {
+     "say": "»Først følger I stregerne. Bagefter bestemmer I selv, hvad der mangler på billedet.«",
+     "first": "Læs overskriften sammen: Den spørger om noget. Hør tre idéer. Så tegner alle efter stregerne og finder deres eget svar.",
+     "stuck": "Lad eleven sige sin idé højt, før tegningen begynder. Alle svar er gode, når de kan ses på billedet."
+    },
+    "G1-433": {
+     "say": "»Nogen gemmer sig på billedet. Når I har fundet dem, tegner I efter stregerne.«",
+     "first": "Læs på arket, hvor mange I skal finde. Peg på den første sammen, og tegn efter den.",
+     "stuck": "Dæk halvdelen af billedet til, og led kun i den anden halvdel."
     }
    },
    "byPack": {
@@ -997,6 +1012,16 @@
      "say": "»Læs ordet, klap det, og skriv det med en lille streg mellem stavelserne.«",
      "first": "Skriv »ka-nin« og »vin-due« på tavlen, og lad eleverne klappe, mens de ser på stregen. Tag det første ord på arket sammen: klap, og skriv den ene stavelse, stregen og så den næste.",
      "stuck": "Lad eleven klappe først og skrive bagefter. Er det svært at vide, hvor stregen skal stå, så lyt efter, hvad der kommer i det andet klap."
+    },
+    "G1-305": {
+     "say": "»Klap ordene, og tegn en bue for hvert klap.«",
+     "first": "Klap »lærer«: to klap. Tegn to buer på tavlen under ordet. Så siger I det første ord på arket og gør det samme.",
+     "stuck": "Lad eleven klappe ordet på bordet, mens du tegner en prik for hvert klap. Så skal buerne bare passe til prikkerne."
+    },
+    "G1-327": {
+     "say": "»Stavelserne er blandet sammen. Læs dem højt, og byt om, til I hører et ord.«",
+     "first": "Skriv »ge« og »vin« på tavlen, og læs dem i den orden: »gevin«. Det er ikke et ord. Byt om, og læs igen: »vinge«. Tag så det første ord på arket.",
+     "stuck": "Skriv stavelserne på små stykker papir, og flyt rundt på dem."
     }
    }
   },
@@ -1215,6 +1240,36 @@
      "say": "»Passer det, eller passer det ikke? Læs sætningen, og se så efter på billederne.«",
      "first": "Sig to sætninger om lokalet, en rigtig og en forkert, og lad eleverne svare. Læs den første sætning på arket sammen, og find svaret på billederne, før nogen sætter ring.",
      "stuck": "Del det i to: Hvad siger sætningen? Hvad viser billedet? Ordene »flere end« og »færre end« kan du forklare med blyanter."
+    },
+    "G1-342": {
+     "say": "»I dag bestemmer sætningen, hvad I tegner. Læs hele sætningen, før blyanten rører papiret.«",
+     "first": "Skriv på tavlen: »Tegn to skeer og en kop.« Lad en elev læse, og spørg: »Hvor mange? Af hvad?« Tegn det. Så læser alle den første sætning på arket og tegner i kassen.",
+     "stuck": "Lad eleven sætte streg under tallet og under tingen. Tegningen behøver ikke at være flot; den skal bare vise det, der står."
+    },
+    "G1-409": {
+     "say": "»Der er to sætninger i hvert felt. Læs begge, før I tager en farve.«",
+     "first": "Læs den første sætning sammen: Hvor mange, hvad og hvilken farve? Farv det, og læs så den næste.",
+     "stuck": "Lad eleven sætte en lille prik ved de billeder, der skal farves, og tælle prikkerne."
+    },
+    "G1-410": {
+     "say": "»Alt ligger hulter til bulter. Find det, sætningen beder om, og farv kun det.«",
+     "first": "Læs den første sætning i kor, og peg på de rigtige billeder, før nogen farver.",
+     "stuck": "Lad eleven lede efter én slags ting ad gangen og sætte en prik ved hver."
+    },
+    "G1-411": {
+     "say": "»Pas på! Der er flere billeder, end I skal bruge. Tallet bestemmer.«",
+     "first": "Læs den første sætning, og find tallet. Tæl højt sammen, mens I peger, og stop i tide.",
+     "stuck": "Lad eleven skrive tallet ved siden af og sætte et lille mærke, hver gang et billede er farvet."
+    },
+    "G1-251": {
+     "say": "»Fire sætninger og fire farver. Den, der læser godt, farver rigtigt.«",
+     "first": "Find farverne øverst, og læs ordene. Læs så den første sætning sammen, og farv det, der står.",
+     "stuck": "Læs sætningen højt, og lad eleven pege på tallet, på tingen og på farven."
+    },
+    "G1-252": {
+     "say": "»Seks sætninger venter. Læs dem roligt, og farv kun det, de siger.«",
+     "first": "Læs den første sætning sammen, og find farven øverst på arket. Så arbejder alle i ro.",
+     "stuck": "Tag én sætning ad gangen, og dæk de andre til. Det er helt i orden ikke at nå dem alle."
     }
    }
   },
@@ -1357,6 +1412,11 @@
      "say": "»Her er der hjælp hele vejen: et billede, en ordbank, kasser og det første bogstav. Brug det, I har brug for.«",
      "first": "Læs ordbanken i kor. Tag det første billede sammen, og skriv ét bogstav i hver kasse. Den, der gerne vil prøve uden hjælp, folder banken væk og tjekker bagefter.",
      "stuck": "Sig ordet lyd for lyd sammen. Er en lyd svær at høre, så slå op i banken."
+    },
+    "G1-303": {
+     "say": "»Hvert felt venter på ét bogstav. Det første har I fået forærende.«",
+     "first": "Sæt ord på alle billederne sammen. Tag det første: Sig ordet, tæl felterne, og skriv ét bogstav i hvert. Så arbejder eleverne selv og tjekker med en makker.",
+     "stuck": "Kender eleven ikke billedet, siger du ordet. Sig det langsomt, så eleven kan skrive én lyd ad gangen."
     }
    }
   },
@@ -1380,6 +1440,16 @@
      "say": "»Sæt ordene, så de bliver til en sætning. Husk stort bogstav og tegnet til sidst.«",
      "first": "Skriv fire ord i uorden på tavlen: »en jeg har hue«. Lad fire elever være hver sit ord og stille sig rigtigt. Skriv sætningen. Er det et spørgsmål, slutter den med spørgsmålstegn.",
      "stuck": "Spørg: »Hvem gør noget? Hvad gør de?« De to ord er næsten altid de første."
+    },
+    "G1-302": {
+     "say": "»Ordene er faldet ned ad en trappe og ligger hulter til bulter. Kan I rejse sætningen op igen?«",
+     "first": "Skriv tre ord i forkert orden: »nu. spiser Vi«. Hvor er begyndelsen? Tegnet viser slutningen. Tag så den første sætning på arket sammen, og skriv den.",
+     "stuck": "Lad eleven skrive ordene på små stykker papir og flytte rundt på dem. Punktummet eller spørgsmålstegnet står ved det sidste ord."
+    },
+    "G1-502": {
+     "say": "»Her er halve sætninger. De leder efter den anden halvdel.«",
+     "first": "Sig: »Når det regner …«, og lad tre elever gøre den færdig. Læs så den første begyndelse på arket, og prøv den med hver slutning. Kun én giver mening.",
+     "stuck": "Læs begyndelsen og én slutning i ét åndedrag. Lyder det rigtigt? Hvis ikke, så prøv den næste."
     }
    }
   },
@@ -1389,6 +1459,11 @@
      "say": "»Læs sætningen, og se på billedet. Hvilket ord mangler? Der er en kasse til hvert bogstav.«",
      "first": "Læs den første sætning i kor, og sig »hm« dér, hvor ordet mangler. Hvad er det? Sig det lyd for lyd, og skriv ét bogstav i hver kasse. Læs så hele sætningen igen.",
      "stuck": "Læs sætningen højt for eleven. Når ordet er sagt, tæller I kasserne sammen, før det bliver skrevet."
+    },
+    "G1-350": {
+     "say": "»Hver sætning mangler et ord. Billedet hjælper, og ordene står i kassen.«",
+     "first": "Læs ordene i kassen i kor. Tag den første sætning sammen: Læs den helt til ende, også hen over hullet. Hvilket ord passer? Skriv det, og streg det ud i kassen.",
+     "stuck": "Læs sætningen højt, og sig »hm« ved hullet. Prøv to af ordene. Kun det ene giver mening sammen med billedet."
     }
    }
   },
@@ -1434,6 +1509,43 @@
      "say": "»Stor og lille, tør og våd. Hvilket ord betyder det modsatte?«",
      "first": "Sig fem ord, og lad eleverne sige det modsatte i kor. Læs så ordene i ordbanken, hvis der er en på arket, og find makkeren til det første ord.",
      "stuck": "Sæt ordet ind i en sætning: »Gulvet er ikke …, det er …« Så dukker det modsatte tit op af sig selv."
+    },
+    "G1-337": {
+     "say": "»Pas på! Et af ordene betyder det modsatte, og et andet kan betyde det samme. Lad jer ikke narre.«",
+     "first": "Sig »ung«. Hvad er det modsatte? Hvad betyder næsten det samme? Tag så det første ord på arket sammen.",
+     "stuck": "Sæt »ikke« foran ordet, og sig, hvad det så er. Det er ofte det modsatte."
+    },
+    "G1-336": {
+     "say": "»Ordene leder efter deres modsætning. Find dem to og to.«",
+     "first": "Læs alle ordene højt i kor. Find et par sammen, og skriv det på den første linje.",
+     "stuck": "Tag ét ord, og spørg: »Hvad er det modsatte?« Led så efter det ord. Streg parrene ud, når de er brugt."
+    },
+    "G1-335": {
+     "say": "»Når noget ikke er det ene, er det tit det modsatte.«",
+     "first": "Sig: »Bolden er ikke firkantet. Den er …« Lad klassen svare. Læs så den første sætning på arket sammen.",
+     "stuck": "Dæk alt til undtagen ordet efter »ikke«. »Hvad er det modsatte af det?«"
+    }
+   },
+   "byPack": {
+    "dadan1-skoleuge-37": {
+     "say": "»Stor og lille, tør og våd. Hvilket ord betyder det modsatte?«",
+     "first": "Sig fem ord, og lad eleverne sige det modsatte i kor. Læs så ordene i ordbanken, hvis der er en på arket, og find makkeren til det første ord.",
+     "stuck": "Sæt ordet ind i en sætning: »Gulvet er ikke …, det er …« Så dukker det modsatte tit op af sig selv."
+    },
+    "dadan2-skoleuge-6": {
+     "say": "»Hvert ord har en modsætning. Hvem finder den?«",
+     "first": "Sig »ny« og »gammel«, og lad eleverne vise det med kroppen. Læs så opgaven på arket, og tag den første sammen.",
+     "stuck": "Brug ordet i en lille sætning, og spørg: »Og hvis det var lige omvendt?«"
+    },
+    "dadan2-skoleuge-26": {
+     "say": "»Hvert ord har en modsætning. Hvem finder den?«",
+     "first": "Sig »ny« og »gammel«, og lad eleverne vise det med kroppen. Læs så opgaven på arket, og tag den første sammen.",
+     "stuck": "Brug ordet i en lille sætning, og spørg: »Og hvis det var lige omvendt?«"
+    },
+    "dadan2-late": {
+     "say": "»Hvert ord har en modsætning. Hvem finder den?«",
+     "first": "Sig »ny« og »gammel«, og lad eleverne vise det med kroppen. Læs så opgaven på arket, og tag den første sammen.",
+     "stuck": "Brug ordet i en lille sætning, og spørg: »Og hvis det var lige omvendt?«"
     }
    }
   },
@@ -1551,6 +1663,604 @@
      "say": "»Nogle veje er farlige. Læs, hvad I skal holde jer fra.«",
      "first": "Læs opgaven sammen, og find de steder, der ikke må røres. Følg så en sikker vej med fingeren.",
      "stuck": "Lad eleven sætte et kryds over de veje, der er spærret. Så er der færre tilbage."
+    }
+   }
+  },
+  "2:hard-words-detective": {
+   "byType": {
+    "G2-712": {
+     "say": "»Selv voksne møder ord, de ikke kender. Så leder de efter hjælp i teksten. Det gør I også i dag.«",
+     "first": "Skriv på tavlen: »Hun tændte sin lanterne, og nu kunne hun se stien i mørket.« Hvad er en lanterne? Find de ord, der hjælper. Læs så teksten på arket sammen, før eleverne arbejder.",
+     "stuck": "Læs sætningen med det svære ord og den næste sætning højt. »Hvad fik vi at vide?« Forklaringen står tit lige bagefter."
+    }
+   }
+  },
+  "2:pictures-in-the-head": {
+   "byType": {
+    "G2-713": {
+     "say": "»Når vi læser, kan vi se en lille film inde i hovedet. I dag skal den film ned på papiret.«",
+     "first": "Luk øjnene, alle sammen. Læs langsomt: »På bakken står en mølle med fire hvide vinger.« Hvad så I? Farven og stedet stod i ordene. Læs så arkets tekst på samme måde, to gange.",
+     "stuck": "Læs én sætning ad gangen, og lad eleven tegne lige netop den del. Tegningen skal vise ordene, den skal ikke være pæn."
+    }
+   }
+  },
+  "2:questions-on-and-between-lines": {
+   "byType": {
+    "G2-714": {
+     "say": "»Nogle svar står på linjen. Andre skal man tænke sig til, for de gemmer sig mellem linjerne.«",
+     "first": "Sig: »Oskar kommer ind med vådt hår og drypper på gulvet.« Hvem kommer ind? Det blev sagt. Hvordan er vejret? Det må vi tænke os til. Læs så teksten sammen, og tag det første spørgsmål i fællesskab.",
+     "stuck": "Lad eleven sætte fingeren på den linje, der hjælper, og spørge: »Står det her, eller tænker jeg det?«"
+    }
+   }
+  },
+  "2:predict-and-check": {
+   "byType": {
+    "G2-711": {
+     "say": "»Et gæt er ikke bare et gæt. Vi leder efter spor og gætter klogt.«",
+     "first": "Alle dækker den del af teksten, der skal være skjult; der ligger et tomt ark til det. Læs begyndelsen højt sammen. Hvilke ord er spor? Først når alle har svaret, må papiret væk.",
+     "stuck": "Spørg: »Hvilket ord fik dig til at tro det?« Et gæt, der ikke passede, er ikke forkert, når der var et spor."
+    }
+   }
+  },
+  "2:tell-the-most-important": {
+   "byType": {
+    "G2-715": {
+     "say": "»Hvis I kun må sige tre ting om en historie, hvad er så med, og hvad kan vi undvære?«",
+     "first": "Læs historien højt, mens eleverne følger med. Spørg: »Hvem var med? Hvad skete der? Hvordan gik det?« Lad to og to svare hinanden, før de begynder på opgaven.",
+     "stuck": "Læs en sætning, og spørg: »Kan man forstå historien uden den?« Kan man det, er den ikke en af de vigtigste."
+    }
+   }
+  },
+  "2:read-and-answer": {
+   "byType": {
+    "G2-254": {
+     "say": "»Først læser vi for at nyde historien. Så læser vi igen for at finde svarene.«",
+     "first": "Læs historien højt, mens eleverne følger med fingeren. Lad dem læse den igen for sig selv. Tag det første spørgsmål sammen, og find stedet i teksten, før nogen svarer.",
+     "stuck": "Læs spørgsmålet højt for eleven, og find den del af historien, det handler om. Så er der kun et par linjer at lede i."
+    },
+    "G2-269": {
+     "say": "»I dag må ingen svare uden at pege. Svaret skal kunne findes i historien.«",
+     "first": "Lad tre elever, der har lyst, læse hver sin del af historien højt. Læs så det første spørgsmål. Alle peger på det sted, der hjælper, og I svarer sammen.",
+     "stuck": "Dæk alt til undtagen to sætninger. »Står det her?« Flyt papiret, til svaret dukker op."
+    },
+    "G2-270": {
+     "say": "»Læs roligt. Det er den, der læser to gange, som finder flest ting.«",
+     "first": "Læs overskriften, og gæt sammen, hvad historien handler om. Eleverne læser den to og to, en sætning hver. Tag det første spørgsmål i fællesskab.",
+     "stuck": "Lad eleven fortælle historien med egne ord. Så kommer svaret ofte af sig selv."
+    },
+    "G2-271": {
+     "say": "»Hvem er med? Hvor er de? Hvad sker der? De tre spørgsmål har vi med, når vi læser.«",
+     "first": "Skriv hvem, hvor og hvad på tavlen. Læs historien højt, og find de tre ting. Så læser eleverne selv og svarer på arkets spørgsmål.",
+     "stuck": "Er der flere svar at vælge mellem, så stryg først det, der helt sikkert ikke passer."
+    },
+    "G2-272": {
+     "say": "»Historien er lidt længere i dag. Vi tager den i små bidder.«",
+     "first": "Læs den første halvdel sammen, og stop: »Hvad ved vi nu?« Læs resten. Eleverne læser spørgsmålene og leder i den halvdel, hvor de tror, svaret er.",
+     "stuck": "Læs en bid højt for eleven, og lad eleven læse den næste. Stil spørgsmålet lige efter den rigtige bid."
+    },
+    "G2-273": {
+     "say": "»Læs spørgsmålene først. Så ved I, hvad I skal holde øje med.«",
+     "first": "Læs spørgsmålene højt sammen, også svarene, hvis der er nogen at vælge mellem. Læs derefter historien. Eleverne løfter en finger, når de hører et svar.",
+     "stuck": "Lad eleven lægge en finger på spørgsmålet og en på linjen i teksten og sige begge dele højt."
+    },
+    "G1-504": {
+     "say": "»Efter hvert spørgsmål går vi tilbage til teksten. Den er vores bevis.«",
+     "first": "Læs de ord, der står for sig selv øverst, i kor. Læs så teksten sammen og derefter det første spørgsmål. Find sætningen med svaret.",
+     "stuck": "Læs den sætning op, hvor svaret står, og stil spørgsmålet igen. Et kort svar er nok."
+    },
+    "G1-505": {
+     "say": "»Står det i teksten, eller står det der ikke? I dag skal I være helt sikre.«",
+     "first": "Sig to sætninger om lokalet, en rigtig og en forkert, og lad eleverne sige, hvilken der er hvad. Læs så teksten højt. Tag den første sætning sammen, og find det sted, der viser det.",
+     "stuck": "Læs sætningen, og læs så den linje, der handler om det samme. Er de to enige? Står der noget andet, er sætningen forkert."
+    }
+   }
+  },
+  "2:fairy-tale-features": {
+   "byType": {
+    "G2-666": {
+     "say": "»Hvordan kan man vide, at noget er et eventyr? Der er spor at gå efter.«",
+     "first": "Lad eleverne nævne eventyr, de kender, og spørg, hvad der er i dem, som ikke findes i virkeligheden. Skriv tre ting op. Læs så teksten på arket højt, og find det første spor sammen.",
+     "stuck": "Spørg: »Kunne det ske her på skolen i morgen?« Hvis ikke, er det et godt spor."
+    }
+   }
+  },
+  "2:two-versions-of-a-tale": {
+   "byType": {
+    "G2-889": {
+     "say": "»Det samme eventyr kan fortælles på to måder. Er det så det samme?«",
+     "first": "Læs den ene udgave højt, og lad en elev, der har lyst, læse den anden. »Hvad lagde I mærke til?« Hør tre svar. Så arbejder eleverne to og to med opgaverne.",
+     "stuck": "Tag én ting ad gangen, for eksempel et dyr eller en ting, og find den i begge udgaver. Læs de to steder lige efter hinanden."
+    }
+   }
+  },
+  "2:describe-a-character": {
+   "byType": {
+    "G2-734": {
+     "say": "»Hvordan ser en person ud, og hvordan er personen? Det er to forskellige ting.«",
+     "first": "Skriv to sætninger: »Han har et langt skæg.« »Han glemmer altid sine nøgler.« Hvilken fortæller, hvordan han ser ud, og hvilken fortæller, hvordan han er? Tag så den første opgave sammen.",
+     "stuck": "Kan man se det på et foto? Så er det, hvordan personen ser ud. Hvis ikke, er det, hvordan personen er."
+    }
+   }
+  },
+  "2:words-do-something": {
+   "byType": {
+    "G2-181": {
+     "say": "»Ord kan gøre en dag bedre eller værre. I dag undersøger vi, hvad de gør.«",
+     "first": "Sig: »Luk døren!« og så: »Vil du lukke døren?« Hvad er forskellen? Beskeden er den samme. Læs så den første opgave sammen, og hør to forslag.",
+     "stuck": "Lad eleven sige sætningen højt, som om nogen sagde den til en figur i en bog. Bliver figuren glad eller ked af det?"
+    }
+   }
+  },
+  "2:polite-requests": {
+   "byType": {
+    "G2-659": {
+     "say": "»Man kan spørge venligt og stadig være helt tydelig. Det øver vi i dag.«",
+     "first": "Spil to roller med dig selv: »Giv mig viskelæderet!« og »Må jeg låne dit viskelæder?« Eleverne siger, hvilken der virker bedst. Læs den første opgave sammen, og prøv svarene højt.",
+     "stuck": "Lad eleven sige sætningen med stemmen, sådan som sætningen nok skal lyde. Mangler der et venligt ord, så prøv »må jeg« eller »vil du«."
+    }
+   }
+  },
+  "2:synonyms": {
+   "byType": {
+    "G2-358": {
+     "say": "»Nogle ord betyder næsten det samme. Så kan man vælge det, man bedst kan lide.«",
+     "first": "Skriv »venlig« på tavlen, og find sammen et ord til: »flink«, »rar«. Læs så det første store ord på arket. Hvilket af ordene under det kunne man sige i stedet?",
+     "stuck": "Sæt det store ord ind i en sætning, og byt det ud med hvert af de andre. Kun ét af dem siger det samme."
+    },
+    "G2-373": {
+     "say": "»Hvert ord har en makker, der betyder det samme. Find makkeren på den anden side.«",
+     "first": "Læs begge rækker højt. Tag det første par sammen, og træk stregen. Så finder eleverne de par, de er sikre på, og gemmer de svære til sidst.",
+     "stuck": "Kender eleven ikke ordet, så brug det i en sætning. Når de lette par er fundet, er der færre at vælge mellem."
+    }
+   }
+  },
+  "2:synonyms~doing-stage": {
+   "byType": {
+    "G2-374": {
+     "say": "»Siger, siger, siger … Det bliver kedeligt i en historie. Der findes bedre ord.«",
+     "first": "Sig »Kom herhen« på tre måder: hviskende, råbende og syngende. Hvad gjorde stemmen? Skriv hvisker, råber og synger. Læs så ordene i taleboblen, og tag den første sætning sammen.",
+     "stuck": "Læs det, personen siger, højt med den stemme, det skal have. Hvad gjorde du med stemmen? Se, om ordet står i taleboblen."
+    }
+   }
+  },
+  "2:two-meanings-in-sentences": {
+   "byType": {
+    "G2-724": {
+     "say": "»Ét ord, to ting. Hvordan ved man, hvilken det er?«",
+     "first": "Skriv »Jeg syr med en nål.« og »Træet taber en nål.« Tegn begge slags nåle. Det er resten af sætningen, der hjælper. Læs så den første opgave sammen.",
+     "stuck": "Læs hele sætningen, og spørg: »Hvad handler den om?« Prøv så hver af betydningerne. Den ene bliver noget vrøvl."
+    }
+   }
+  },
+  "2:poem-parts": {
+   "byType": {
+    "G2-674": {
+     "say": "»Et digt har linjer og vers, og somme tider rimer det. Vi læser det først, bare fordi det lyder godt.«",
+     "first": "Læs digtet højt to gange, anden gang med hele klassen. Peg på en linje og på et vers, og vis luften imellem. Tag så den første opgave sammen.",
+     "stuck": "Læs to linjer højt, og hold lidt på det sidste ord i hver. Lyder de ens til sidst? Så rimer de."
+    }
+   }
+  },
+  "2:rhyme-repeat-and-beat": {
+   "byType": {
+    "G2-768": {
+     "say": "»Dette digt vil gerne høres. Klap med, mens vi læser det.«",
+     "first": "Læs digtet højt, og klap takten stille på lårene. Læs det igen, og lad alle være med. Find så sammen det sidste ord i de to første linjer, før eleverne går i gang.",
+     "stuck": "Sig ordet højt, og sig så det sidste ord i de andre linjer. Det, der klinger ens, er rimet."
+    }
+   }
+  },
+  "2:text-features": {
+   "byType": {
+    "G2-738": {
+     "say": "»En fagbog læser man ikke fra ende til anden. Man slår op.«",
+     "first": "Vis en fagbog fra klassen, hvis der er en: Hvor står indholdet, og hvor finder man sidetallene? Læs så listen på arket højt sammen, og find den første side.",
+     "stuck": "Læs spørgsmålet, og sæt streg under det vigtigste ord. Led efter det ord i listen, og følg linjen ud til tallet."
+    }
+   }
+  },
+  "2:steps-in-order": {
+   "byType": {
+    "G2-740": {
+     "say": "»En opskrift er kun god, når trinnene kommer i den rigtige orden.«",
+     "first": "Spørg: »Hvad gør man først, når man skal børste tænder?« Tag tre trin. Læs så opskriften på arket, og se på billederne sammen. Der er ikke tid til at lave den i timen; det kan klassen gøre en anden dag.",
+     "stuck": "Peg på et billede, og spørg: »Hvad er der sket her, som ikke var sket før?« Find sætningen, der siger det."
+    }
+   }
+  },
+  "2:short-message": {
+   "byType": {
+    "G2-009": {
+     "say": "»En god besked er kort, men den, der får den, skal vide alt, hvad der er vigtigt.«",
+     "first": "Skriv på tavlen: »Husk det til i morgen!« Hvad mangler? Hvem skriver, og hvad skal man huske? Læs så beskeden på arket sammen, og find ud af, hvem den er til.",
+     "stuck": "Spørg som den, der får beskeden: »Hvem? Hvad? Hvornår?« Det, der ikke er svar på, mangler."
+    }
+   }
+  },
+  "2:short-or-long-vowel": {
+   "byType": {
+    "G2-703": {
+     "say": "»Nogle vokaler er lange, og nogle er korte. Man kan høre det, når man strækker ordet.«",
+     "first": "Sig »ske«, og stræk armene ud. Sig »hop«, og knyt hånden. Find de to tegn på arket, stregen og prikken, og tag det første ord sammen.",
+     "stuck": "Sig ordet på begge måder, først langt og så kort. Kun den ene måde bliver til et ord, man kender."
+    }
+   }
+  },
+  "2:spelling-rules": {
+   "byType": {
+    "G2-704": {
+     "say": "»Én eller to? Det kan øret fortælle, når I lytter efter vokalen.«",
+     "first": "Læs eller sig reglen: Er vokalen kort, og kommer der en vokal bagefter, skriver vi to ens. Skriv »rotte« og »pude«, og lyt til begge. Tag så den første opgave sammen.",
+     "stuck": "Lad eleven sige ordet, mens en finger følger vokalen. Stopper den hurtigt, er den kort. Så skal der tit to ens konsonanter."
+    },
+    "G2-705": {
+     "say": "»Efter en kort vokal kommer der ofte to konsonanter. Somme tider er de ens, somme tider er de forskellige.«",
+     "first": "Sig »bukke« og »folk« langsomt. I det ene ord hører man én lyd efter vokalen, i det andet hører man to. Tag den første opgave sammen.",
+     "stuck": "Sig ordet langsomt, og tæl lydene efter vokalen. To forskellige lyde giver to forskellige bogstaver, og så skal ingen af dem skrives dobbelt."
+    }
+   }
+  },
+  "2:vowel-length-word-pairs": {
+   "byType": {
+    "G2-706": {
+     "say": "»To ord ligner hinanden meget. Kun ét bogstav skiller dem, men de betyder noget helt andet.«",
+     "first": "Skriv »hvæse« og »hvæsse« på tavlen, og sig dem. Et vredt dyr hvæser. Skal noget være skarpt, hvæsser man det. Hvad er forskellen på lyden? Læs så det første par på arket i kor, og tag den første opgave sammen.",
+     "stuck": "Læs sætningen med begge ord. Det ene bliver mærkeligt. Se så godt på ordet, der passede: Er der én konsonant eller to?"
+    }
+   }
+  },
+  "2:m-or-mm": {
+   "byType": {
+    "G2-708": {
+     "say": "»Et kort ord kan vokse. Så får det tit et bogstav mere, end man lige tror.«",
+     "first": "Skriv »hop« og så »hoppe«. Hvad skete der med p? Der kom en vokal efter, og så skriver vi to. Læs den første opgave sammen.",
+     "stuck": "Sig det lange ord. Er vokalen stadig kort, skal konsonanten skrives to gange. Sidst i ordet står der kun én."
+    }
+   }
+  },
+  "2:hv-words": {
+   "byType": {
+    "G2-176": {
+     "say": "»Et bogstav, man ikke hører, skal man huske med øjnene. Det gælder h foran v.«",
+     "first": "Skriv »hvis« på tavlen. Sig det. Hørte I et h? Alle skriver ordet i luften og siger det h, der er stumt, helt lydløst. Tag så den første opgave sammen.",
+     "stuck": "Mange af spørgeordene begynder med hv. Er ordet et spørgsmål, så prøv med h først. Ellers skriver eleven begge udgaver og ser efter."
+    }
+   }
+  },
+  "2:j-sound": {
+   "byType": {
+    "G2-722": {
+     "say": "»Den samme lyd, men nogle ord har et stumt h foran. Dem skal vi lære at genkende.«",
+     "first": "Skriv »hjælm«. Sig det. Hvad hører I først? Hvad ser I først? Det h kan kun øjet finde. Læs de første ord på arket i kor, og se godt på begyndelsen.",
+     "stuck": "Lad eleven skrive ordet med og uden h på et løst ark og vælge det, der ser rigtigt ud. De fleste ord har kun j."
+    }
+   }
+  },
+  "2:silent-letters": {
+   "byType": {
+    "G2-872": {
+     "say": "»Somme tider står der et d, som ingen kan høre. I dag leder vi efter det.«",
+     "first": "Skriv »mund« på tavlen. Sig det, og sæt streg under det bogstav, som ikke kunne høres. Sig så »dyne«; her høres det godt. Tag den første opgave sammen.",
+     "stuck": "Lad eleven sige ordet højt og pege på et bogstav for hver lyd. Bliver der et d tilovers, er det stumt."
+    }
+   }
+  },
+  "2:silent-t-and-g": {
+   "byType": {
+    "G2-177": {
+     "say": "»Bogstavet g er tit stille midt i et ord eller til sidst. Vi skriver det alligevel.«",
+     "first": "Skriv »syg« på tavlen, og læs det, som I siger det. Hvor blev g af? Læs så de første ord på arket sammen, og find det bogstav, der er stille.",
+     "stuck": "Lad eleven læse ordet højt, præcis som det står, med alle bogstaverne. Det lyder sjovt, og så er det lettere at huske."
+    }
+   }
+  },
+  "2:ei-sound-eg-egn": {
+   "byType": {
+    "G2-178": {
+     "say": "»Lyden i nej kan skrives på flere måder. Øret kan ikke vælge, så øjnene må hjælpe.«",
+     "first": "Skriv ej, eg og ig på tavlen. Sig nej, jeg og mig, og lad eleverne pege på den rigtige. Læs ordene i den første opgave sammen, og find lyden i hvert.",
+     "stuck": "Skriv ordet med de tre måder under hinanden, og lad eleven pege på den, der ser kendt ud. Eleven kan også lede efter ordet på arket."
+    }
+   }
+  },
+  "2:short-o-for-aa": {
+   "byType": {
+    "G2-179": {
+     "say": "»Vi hører å, men somme tider skriver vi o. Hvornår gør vi det?«",
+     "first": "Skriv »flot« og »kåbe«. Sig dem, og lyt: Er vokalen kort eller lang? Når den er kort, skriver vi tit o. Når den er lang, skriver vi tit å. Tag den første opgave sammen.",
+     "stuck": "Lad eleven strække vokalen. Kan den ikke strækkes, uden at ordet bliver mærkeligt, så prøv med o."
+    }
+   }
+  },
+  "2:sj-sound": {
+   "byType": {
+    "G2-720": {
+     "say": "»Den samme lyd kan skrives med sj og med ch. Der er ingen regel, så vi hjælper hinanden med at huske.«",
+     "first": "Skriv sj og ch på tavlen. Læs de ord, der står øverst på arket, i kor, og find de bogstaver, der giver lyden. Tag så den første opgave sammen. Beder arket om en diktat, står ordene på facitsiden.",
+     "stuck": "Skriv ordet på begge måder, og lad eleven vælge. De ord, der er forkerte første gang, skriver den på en lille seddel til at øve."
+    }
+   }
+  },
+  "2:one-sound-several-spellings": {
+   "byType": {
+    "G2-051": {
+     "say": "»Den korte vokal driller. Vi hører ét og skriver noget andet.«",
+     "first": "Skriv »vinter« på tavlen, og sig det. Det lyder næsten som e, men der står i. Læs den første opgave sammen, og sig ordet tydeligt. Beder arket om en diktat, står ordene på facitsiden.",
+     "stuck": "Lad eleven skrive ordet med to forskellige vokaler og se på dem. Hvilket har den set i en bog?"
+    }
+   }
+  },
+  "2:spell-frequent-words": {
+   "byType": {
+    "G2-921": {
+     "say": "»Disse ord er med i næsten alle historier. Når de sidder fast, bliver det lettere at skrive.«",
+     "first": "Skriv »mange« på tavlen. Alle ser på det, lukker øjnene, staver det for sig selv og ser efter. Læs så ordene på arket i kor, og begynd på den første opgave.",
+     "stuck": "Læs, dæk til, skriv og se efter. Tag ét ord ad gangen, og vælg hellere tre ord, der bliver husket, end alle på én gang."
+    }
+   }
+  },
+  "2:compound-or-two-words": {
+   "byType": {
+    "G2-001": {
+     "say": "»Ét mellemrum kan ændre alt. Hør selv.«",
+     "first": "Skriv »en lang bold« og »langbold«, og læs dem højt. Det første er en bold, der er lang. Det andet er en leg, og det siges uden pause, så det er ét ord. Tag så den første opgave sammen.",
+     "stuck": "Lad eleven sige det højt. Er der en pause midt i? Så er det to ord. Er der ingen, skrives det sammen."
+    }
+   }
+  },
+  "1:root-words": {
+   "byType": {
+    "G1-397": {
+     "say": "»Lange ord har tit et lille ord indeni. Det er deres familie.«",
+     "first": "Skriv »havemand« på tavlen, og find det lille ord, der er i det. Se så på det første billede på arket. Sig ordet, og led efter det i de lange ord ovenover.",
+     "stuck": "Skriv det lille ord på et løst ark, og hold det op under hvert af de lange ord. Står bogstaverne der i samme orden?"
+    }
+   }
+  },
+  "2:sentence-boundaries": {
+   "byType": {
+    "G2-274": {
+     "say": "»En sætning har et stort bogstav først og et tegn til sidst. Her er begge dele blevet væk.«",
+     "first": "Skriv »vi går hjem nu« på tavlen, og lad eleverne sige, hvad der mangler. Ret det. Kig så på hjælpen øverst på arket, og tag den første sætning sammen.",
+     "stuck": "Lad eleven læse sætningen højt og pege på det første ord og det sidste ord. Det er der, der skal rettes noget. Er der et navn, skal det også have stort."
+    },
+    "G2-307": {
+     "say": "»To sætninger er løbet sammen. De vil gerne have luft.«",
+     "first": "Skriv »solen skinner vi går ud« på tavlen. Læs det i ét åndedrag. Hvor er der brug for en pause? Sæt tegnet og det store bogstav. Tag så den første opgave sammen.",
+     "stuck": "Lad eleven læse højt og stoppe, når noget nyt begynder. Dér sætter den en lille streg, før sætningerne bliver skrevet."
+    },
+    "G2-281": {
+     "say": "»Er det noget, vi fortæller, eller noget, vi spørger om? Tegnet til sidst skal passe.«",
+     "first": "Sig »Bussen kommer nu« og »Hvornår kommer bussen«. Eleverne tegner et punktum eller et spørgsmålstegn i luften. Tag så den første sætning på arket sammen.",
+     "stuck": "Lad eleven læse sætningen højt. Kan man svare på den? Så skal der et spørgsmålstegn."
+    },
+    "G2-311": {
+     "say": "»Her gemmer der sig to sætninger på én linje, og de skal have hvert sit tegn.«",
+     "first": "Skriv »hvad er klokken vi skal spise« på tavlen. Del den sammen, og find de to tegn. Tag så den første opgave på arket, og læs de to sætninger højt bagefter.",
+     "stuck": "Lad eleven finde den første sætning og sætte streg efter den. Så er der kun én tilbage at tænke på."
+    }
+   }
+  },
+  "2:sentence-types": {
+   "byType": {
+    "G2-725": {
+     "say": "»Punktum, spørgsmålstegn eller udråbstegn? Prøv med stemmen.«",
+     "first": "Sig »Det sner« på tre måder: som en, der fortæller, som en, der spørger, og som en, der jubler. Eleverne siger, hvilket tegn der passer. Læs så den første opgave sammen.",
+     "stuck": "Lad eleven sige sætningen højt med den stemme, den skal have. Råber man? Spørger man? Eller fortæller man bare?"
+    }
+   }
+  },
+  "2:capitals-special-names": {
+   "byType": {
+    "G2-726": {
+     "say": "»Navne skal have stort bogstav. Men hvad er egentlig et navn?«",
+     "first": "Skriv »pige« og »Vera«. Det ene er alle piger, det andet er én bestemt. Tag så »Italien« og »italiensk«: Kun landet er et navn. Læs den første opgave sammen.",
+     "stuck": "Spørg: »Er det navnet på ét menneske, ét dyr eller ét sted?« Hvis ja, så stort bogstav. Dage og måneder skriver vi med lille."
+    }
+   }
+  },
+  "2:question-words": {
+   "byType": {
+    "G2-356": {
+     "say": "»Her står svarene, men nogen har glemt at spørge. Hvad var spørgsmålet?«",
+     "first": "Sig: »Bogen ligger på hylden.« Hvad kunne man have spurgt om? »Hvor ligger bogen?« Læs så det første svar på arket, og find de ord, der er fremhævet.",
+     "stuck": "Se på de fremhævede ord. Er det en person, en ting, et sted eller et klokkeslæt? Så ved man, om det er hvem, hvad, hvor eller hvornår."
+    },
+    "G2-357": {
+     "say": "»Et billede kan gemme på mange spørgsmål. I dag er det jer, der spørger.«",
+     "first": "Se på billedet i et halvt minut uden at sige noget. Stil så ét spørgsmål selv, og lad tre elever stille hver sit. Læs det første ord på linjen, og gør spørgsmålet færdigt sammen.",
+     "stuck": "Lad eleven sige spørgsmålet højt, før det bliver skrevet. Svaret behøver ikke at stå nogen steder; det er spørgsmålet, der tæller."
+    }
+   }
+  },
+  "1:joining-words": {
+   "byType": {
+    "G1-594": {
+     "say": "»Små ord som og, men, for og så er lim. De holder to sætninger sammen.«",
+     "first": "Skriv »Suppen er varm, … vi venter lidt.« Prøv de fire ord i hullet, og lyt. Hvilket passer bedst? Tag så den første opgave sammen.",
+     "stuck": "Spørg: »Fortæller den næste del hvorfor, hvad der så sker, eller noget modsat?« Hvorfor er for, det næste er så, og det modsatte er men."
+    }
+   }
+  },
+  "2:expansion-test": {
+   "byType": {
+    "G2-892": {
+     "say": "»En kort sætning kan vokse, når man spørger den om noget.«",
+     "first": "Skriv »Fuglen sang.« Spørg: »Hvor?« og skriv sætningen igen med et svar. Spørg så: »Hvornår?« Tag den første opgave på arket sammen.",
+     "stuck": "Stil kun ét spørgsmål ad gangen. Lad eleven sige hele den nye sætning højt, før den bliver skrevet."
+    }
+   }
+  },
+  "2:describe-a-picture": {
+   "byType": {
+    "G2-299": {
+     "say": "»Billedet er fuldt af ting. Vælg det, I synes er mest spændende, og skriv om det.«",
+     "first": "Se på billedet sammen, og læs ordene i ordbanken. Lad to og to sige en sætning til hinanden med den første begyndelse. Så skriver alle.",
+     "stuck": "Lad eleven pege på én ting og sige: »Den er …« Det, eleven lige sagde, kan skrives ned. To gode sætninger er bedre end mange halve."
+    },
+    "G2-300": {
+     "say": "»Bag hvert billede er der en historie. I dag er det jer, der finder den.«",
+     "first": "Se på billedet, og spørg: »Hvem kunne komme forbi her, og hvad sker der så?« Hør tre idéer. Læs ordbanken i kor, og lad eleverne skrive deres egen historie.",
+     "stuck": "Lad eleven fortælle dig den første sætning. Skriv det første ord for den, så er den i gang. Stavningen kan vente til bagefter."
+    }
+   }
+  },
+  "2:retell-with-starters": {
+   "byType": {
+    "G2-378": {
+     "say": "»Fire billeder, én historie. Hvad sker der først, og hvad sker der til sidst?«",
+     "first": "Lad fire elever sige hver sin sætning, én til hvert billede. Peg på begyndelserne på linjerne, hvis de står der. Så skriver eleverne selv til det første billede.",
+     "stuck": "Dæk de andre billeder til. »Hvad gør personen lige nu?« Lad eleven sige det og skrive det ned."
+    }
+   }
+  },
+  "2:articles-definite-indefinite": {
+   "byType": {
+    "G2-717": {
+     "say": "»En kop kan være hvilken som helst. Koppen er lige netop den dér.«",
+     "first": "Hold en taske op, og sig »en taske«. Peg på den, og sig »tasken«. Tag tre ting i lokalet på samme måde. Så er det den første opgave på arket.",
+     "stuck": "Lad eleven pege på billedet og sige: »Se, dér er …« Så kommer endelsen af sig selv. Er eleven i tvivl om en eller et, siger du det rigtige."
+    }
+   }
+  },
+  "2:plural-nouns": {
+   "byType": {
+    "G2-349": {
+     "say": "»Én kage, to kager. Men én sko, to sko. Ordene opfører sig ikke ens.«",
+     "first": "Sig »én lampe, to …«, og lad klassen svare. Tag også »én seng« og »én fisk«. Hvad kom der på til sidst? Læs så den første opgave sammen.",
+     "stuck": "Lad eleven sige »to« foran og høre, hvad der kommer. Er dansk ikke elevens første sprog, siger du ordet, og eleven skriver det."
+    }
+   }
+  },
+  "2:compare-with-adjectives": {
+   "byType": {
+    "G2-718": {
+     "say": "»Lang, længere, længst. Ordene vokser, når vi sammenligner.«",
+     "first": "Læg tre blyanter på bordet, og sig lang, længere og længst, mens du peger. Tag så »glad«. Læs den første opgave på arket sammen.",
+     "stuck": "Er der to, der sammenlignes, så prøv med -ere. Er det den, der har mest af alle, så prøv med -est."
+    }
+   }
+  },
+  "2:word-classes": {
+   "byType": {
+    "G2-486": {
+     "say": "»En rund bold, men et rundt bord. Hvor kom t’et fra?«",
+     "first": "Sig »en hård sten« og »et hårdt bord«, og lad eleverne høre forskellen. Tag to ting i lokalet på samme måde. Så er det den første opgave.",
+     "stuck": "Find først ud af, om det hedder en eller et. Hedder det et, får det andet ord som regel et t til sidst."
+    }
+   }
+  },
+  "2:verb-forms": {
+   "byType": {
+    "G2-317": {
+     "say": "»Udsagnsord skifter tøj, når tiden skifter. I dag danser jeg, i går dansede jeg.«",
+     "first": "Sig »nu« og »i går« med »lave«: »Nu laver jeg …«, »I går lavede jeg …« Se så på det første billede på arket, og skriv de former, der mangler, sammen.",
+     "stuck": "Lad eleven begynde med »I går …« og sige sætningen. Nogle ord laver om på hele sig selv, og dem siger du gerne højt."
+    },
+    "G2-334": {
+     "say": "»Hvert ord skal finde sig selv i går.«",
+     "first": "Sig »Jeg vinker«. Hvad gjorde jeg i går? »Jeg vinkede.« Læs så ordene på arket højt, begge rækker. Tag det første sammen, og træk stregen.",
+     "stuck": "Lad eleven sige »I går …« og selv høre, hvilket ord der kommer. Så leder den efter det i højre række."
+    }
+   }
+  },
+  "1:pronouns": {
+   "byType": {
+    "G1-352": {
+     "say": "»I stedet for et navn kan vi sige han, hun eller de. Så slipper vi for at gentage os selv.«",
+     "first": "Se på det første billede, og læs navnet eller navnene. Er det én eller to? Hvad kan vi sige i stedet? Eleverne siger det i en hel sætning: »Hun smiler.«",
+     "stuck": "Er der to navne, er svaret de. Er der ét navn, læser du det højt og ser på billedet sammen med eleven."
+    }
+   }
+  },
+  "2:pronouns": {
+   "byType": {
+    "G2-354": {
+     "say": "»Hvis er det? Er det hans, hendes eller deres?«",
+     "first": "Læg en blyant på bordet, og sig: »Det er Karls blyant. Det er hans.« Så læser I den første opgave på arket sammen. Hvem ejer tingen, og er det én eller to?",
+     "stuck": "Spørg: »Er det én eller to, der ejer den?« Er det to, er svaret deres. Kender eleven ikke navnet, siger du, om det er en han eller en hun."
+    }
+   }
+  },
+  "1:alphabetical-order": {
+   "byType": {
+    "G1-262": {
+     "say": "»En ordbog er let at finde rundt i, fordi ordene følger alfabetet. Det gør jeres ord også om lidt.«",
+     "first": "Skriv »sofa«, »dyne« og »lås« på tavlen. Hvilket kommer først i alfabetet? Se på alfabetet på arket, og skriv 1, 2 og 3. Tag så de første kort sammen.",
+     "stuck": "Lad eleven sætte ring om det første bogstav i hvert ord og finde dem i alfabetet. Det, der står længst til venstre, får nummer 1."
+    }
+   }
+  },
+  "2:copy-correctly": {
+   "byType": {
+    "G2-642": {
+     "say": "»At skrive af lyder let. Det er det ikke, når man kun må kigge én gang.«",
+     "first": "Skriv »en varm kop te« på tavlen. Læs det, visk det ud, og lad alle skrive det. Vis det igen, og sammenlign. Så gør eleverne det samme med linjerne på arket.",
+     "stuck": "Lad eleven tage to ord ad gangen. Eleven må gerne kigge igen; det vigtige er at se efter bagefter."
+    }
+   }
+  },
+  "2:spoken-and-written-language": {
+   "byType": {
+    "G2-729": {
+     "say": "»Vi siger ikke altid ordene, som de staves. Hør godt efter, og ret det, så det kan stå i en bog.«",
+     "first": "Skriv »de« på tavlen, og sig det, som I siger det. Er der nogen, der siger det anderledes? Alle måder er rigtige at tale på, men vi skriver det ens. Tag så den første opgave sammen.",
+     "stuck": "Lad eleven læse sætningen højt, som den lyder. »Hvordan har du set det ord i en bog?« Skriv begge måder, og vælg."
+    }
+   }
+  },
+  "2:write-an-instruction": {
+   "byType": {
+    "G2-741": {
+     "say": "»Læs! Klip! Hæld! Det første ord siger, hvad man skal gøre.«",
+     "first": "Giv klassen en opskrift på at rejse sig: »Skub stolen ud. Rejs dig. Ret ryggen.« Hvilke ord siger, hvad man skal gøre? Læs så den første opgave sammen.",
+     "stuck": "Lad eleven vise med hænderne, hvad man gør. Det ord, der passer til bevægelsen, er det, eleven leder efter."
+    }
+   }
+  },
+  "2:find-differences": {
+   "byType": {
+    "G2-388": {
+     "say": "»De to billeder i et par ligner hinanden, men der er noget galt. Hvem har skarpe øjne?«",
+     "first": "Læs på arket, hvor mange forskelle I skal finde. Find den første sammen, sæt ring om den, og sæt kryds i en boks.",
+     "stuck": "Dæk til, så kun et hjørne kan ses på begge billeder. Flyt papiret lidt ad gangen."
+    },
+    "G2-389": {
+     "say": "»Se på det ene billede, så på det andet, og tilbage igen. Hvad har ændret sig?«",
+     "first": "Læs overskriften og opgaven sammen. Find den første forskel i fællesskab. Så leder alle stille i et par minutter.",
+     "stuck": "Vælg én ting ad gangen: først farverne, så det, der er blevet væk, og så det, der er vendt."
+    }
+   }
+  },
+  "1:shades-of-meaning": {
+   "byType": {
+    "G1-396": {
+     "say": "»Lunt, varmt, brændende. Det er næsten det samme, men ikke lige stærkt.«",
+     "first": "Sig de tre ord: »lunt, varmt, brændende«, og lad eleverne vise styrken med hænderne. Læs så den første række på arket, og sæt tal på sammen.",
+     "stuck": "Find først det stærkeste ord. Så er der kun to tilbage."
+    }
+   }
+  },
+  "1:synonyms": {
+   "byType": {
+    "G1-395": {
+     "say": "»To af ordene under billedet betyder det samme. Find begge to.«",
+     "first": "Se på det første billede, og læs ordene under det i kor. Hvilke to passer til billedet? Sæt ring om dem sammen.",
+     "stuck": "Læs ordene ét ad gangen, og spørg: »Passer det til billedet?« To af dem gør."
+    }
+   }
+  },
+  "2:drawing": {
+   "byType": {
+    "G2-390": {
+     "say": "»Først tegner I, trin for trin. Bagefter fortæller I om tegningen med ord.«",
+     "first": "Se på trinnene sammen. Tegn det første på tavlen, mens eleverne tegner med. Giv dem to minutter til sidst til at skrive.",
+     "stuck": "Tegn kun det nye, der er kommet på i hvert trin. En tegning, der bliver anderledes, er også god."
+    },
+    "G2-391": {
+     "say": "»I dag tegner I noget, I ikke må se på imens. Så husk godt!«",
+     "first": "Se på billedet i et halvt minut. Hvor mange dele er der? Fold papiret, som der står på arket, og tegn. Kig først, når I er færdige.",
+     "stuck": "Lad eleven kigge én gang til og sige tre ting højt om billedet, før tegningen fortsætter."
     }
    }
   }

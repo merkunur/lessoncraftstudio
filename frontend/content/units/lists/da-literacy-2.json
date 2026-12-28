@@ -76,7 +76,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Dobbeltkonsonant i 2. klasse: Regler | Undervisningsforløb",
-   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne hører lang og kort vokal, skriver enkelt eller dobbelt konsonant, bøjer kat til katte og tager diktat.",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger om lang og kort vokal, enkelt og dobbelt konsonant, ord som kat og katten, ordpar, stavedetektiver og diktat.",
    "weeks": 2,
    "points": [
     {
@@ -365,31 +365,21 @@
    "points": [
     {
      "point": "2:read-and-answer",
-     "types": [
-      "G2-254",
-      "G2-269"
-     ],
-     "title": "Læs og svar: en dag på stranden",
-     "line": "DAN.2.K1"
-    },
-    {
-     "point": "2:read-and-answer",
-     "id": "laes-og-svar-biblioteket-og-kaelkedagen",
-     "types": [
-      "G2-270",
-      "G2-271"
-     ],
-     "title": "Læs og svar: biblioteket og kælkedagen",
-     "line": "DAN.2.K1"
-    },
-    {
-     "point": "2:read-and-answer",
      "id": "laes-og-svar-bageren-og-skovturen",
      "types": [
       "G2-272",
       "G2-273"
      ],
      "title": "Læs og svar: bageren og skovturen",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:read-and-answer",
+     "types": [
+      "G2-254",
+      "G2-269"
+     ],
+     "title": "Læs og svar: en dag på stranden",
      "line": "DAN.2.K1"
     },
     {
@@ -425,6 +415,16 @@
      ],
      "title": "Min læselog: bøger, jeg har læst",
      "line": "DAN.2.K1 DAN.2.K3"
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "laes-og-svar-biblioteket-og-kaelkedagen",
+     "types": [
+      "G2-270",
+      "G2-271"
+     ],
+     "title": "Læs og svar: biblioteket og kælkedagen",
+     "line": "DAN.2.K1"
     }
    ]
   },
@@ -435,7 +435,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Eventyr i 2. klasse: Der var engang | Undervisningsforløb",
-   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger om eventyrets kendetegn, to udgaver af samme eventyr, figurernes stemmer og et lille eventyr, eleverne selv skriver.",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger om eventyrets kendetegn, to udgaver af samme eventyr, stemmer til figurerne og et lille eventyr, klassen skriver.",
    "weeks": 2,
    "points": [
     {
@@ -616,7 +616,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Navneord og tillægsord i 2. klasse | Undervisningsforløb",
-   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med navneord, tillægsord og udsagnsord, en og et, hunden og huset, flertal, gradbøjning og en stor eller et stort.",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med navneord, tillægsord og udsagnsord, en og et, hunden og huset, flertal, gradbøjning og et stort hus.",
    "weeks": 2,
    "points": [
     {
@@ -677,7 +677,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Udsagnsord i 2. klasse: Nutid og datid | Undervisningsforløb",
-   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne finder udsagnsord og navnemåde, skriver r i nutid, møder datid og sætter stedord i stedet for navne.",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne finder udsagnsord, skriver r i nutid, møder datid og bruger han, hun, de, hans og hendes.",
    "weeks": 2,
    "points": [
     {
@@ -713,7 +713,7 @@
       "G1-352",
       "G1-371"
      ],
-     "title": "Han, hun, den, det eller de",
+     "title": "Han, hun eller de",
      "line": "DAN.2.K4 DAN.2.K1"
     },
     {
@@ -721,7 +721,7 @@
      "types": [
       "G2-354"
      ],
-     "title": "Min, din og vores: ejestedord",
+     "title": "Hans, hendes eller deres: ejestedord",
      "line": "DAN.2.K4"
     }
    ]
@@ -1030,7 +1030,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Skrive brev og invitation i 2. klasse | Undervisningsforløb",
-   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne skriver invitation, brev og korte beskeder, laver en plakat og lærer forfatteren bag bogen at kende.",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne skriver invitation, brev og korte beskeder, laver en plakat og finder forfatteren til en bog.",
    "weeks": 2,
    "points": [
     {

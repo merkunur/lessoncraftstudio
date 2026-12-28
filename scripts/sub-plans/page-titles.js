@@ -42,6 +42,9 @@ for (const b of plan) {
   if (dir && printed.includes(dir)) printed = printed.split(dir)[0].trim();
   // a task number printed right after the title is not part of it
   if (!printed || letters(printed) === letters(own) || letters(printed.replace(/(\s+\d+)+$/, '')) === letters(own)) continue;
+  // (da-units-lit-2, 2026-12-28) a copy with a direction of its own and no name line in reach: the type's own title and then the whole sheet is no title
+  if (letters(printed).startsWith(letters(own)) && printed.length > own.length + 30) continue;
+  if (printed.length > 120) { console.error('!! no title in ' + b.core + ': ' + printed.slice(0, 80)); process.exitCode = 1; continue; }
   if (!titles[b.core]) n++;
   titles[b.core] = printed;
 }

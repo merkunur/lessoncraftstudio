@@ -2816,6 +2816,1301 @@
     }
    ],
    "weeks": 2
+  },
+  {
+   "id": "da2-dan-laesestrategier",
+   "slug": "laesestrategier-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Læsestrategier: før, under og efter læsningen",
+   "metaTitle": "Læsestrategier i 2. klasse | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med læsestrategier: læsebuer, at gætte, at forstå svære ord, at se billeder i hovedet og fortælle det vigtigste.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:reading-in-phrases",
+     "types": [
+      "G2-710"
+     ],
+     "tool": "reading-easel",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:predict-and-check",
+     "types": [
+      "G2-711"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:hard-words-detective",
+     "types": [
+      "G2-712"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:pictures-in-the-head",
+     "types": [
+      "G2-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:questions-on-and-between-lines",
+     "types": [
+      "G2-714"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:tell-the-most-important",
+     "types": [
+      "G2-715"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:partner-reading",
+     "types": [
+      "G2-654"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da2-dan-dobbelt",
+   "slug": "dobbeltkonsonant-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Lang og kort vokal, enkelt og dobbelt konsonant",
+   "metaTitle": "Dobbeltkonsonant i 2. klasse: Regler | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger om lang og kort vokal, enkelt og dobbelt konsonant, ord som kat og katten, ordpar, stavedetektiver og diktat.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:short-or-long-vowel",
+     "types": [
+      "G2-703"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:spelling-rules",
+     "types": [
+      "G2-704"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#kort-vokal-foran-to-forskellige-konsonanter",
+     "types": [
+      "G2-705"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:vowel-length-word-pairs",
+     "types": [
+      "G2-706"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:m-or-mm",
+     "types": [
+      "G2-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#ugens-staveregel",
+     "types": [
+      "G2-315",
+      "G2-326"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:dictation-vowel-length",
+     "types": [
+      "G2-709"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-dan-saetninger",
+   "slug": "saetninger-og-tegn-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Sætninger, tegn og store bogstaver",
+   "metaTitle": "Punktum og stort bogstav i 2. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med stort begyndelsesbogstav, punktum, spørgsmålstegn og udråbstegn, navne, bindeord og sætninger, der bygges ud.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:unscramble-sentence",
+     "id": "1:unscramble-sentence#saetning-eller-ej",
+     "types": [
+      "G1-501",
+      "G1-502"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "types": [
+      "G2-274",
+      "G2-307"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G2-725"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "2:sentence-boundaries#hvilket-tegn-passer-til-sidst",
+     "types": [
+      "G2-281",
+      "G2-311"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "stort-bogstav-og-punktum-dyr-g2281",
+      "stort-bogstav-og-punktum-frugter-g2311",
+      "stort-bogstav-og-punktum-mobler-sh-g2281-3",
+      "stort-bogstav-og-punktum-toj-g2281-6"
+     ]
+    },
+    {
+     "point": "2:capitals-special-names",
+     "types": [
+      "G2-726"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:question-words",
+     "types": [
+      "G2-356",
+      "G2-357"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:joining-words",
+     "types": [
+      "G1-594"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:expansion-test",
+     "types": [
+      "G2-892"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-dan-stumme",
+   "slug": "stumme-bogstaver-2-klasse-hv-hj-nd-ld",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Stumme bogstaver: hv, hj, nd og ld",
+   "metaTitle": "Stumme bogstaver i 2. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger om bogstaver, man ikke hører: h i hvid og hjul, d i hund og kold, g i kage og farlig. Med diktat.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:hv-words",
+     "types": [
+      "G2-176"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:j-sound",
+     "types": [
+      "G2-722"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:silent-letters",
+     "types": [
+      "G2-872"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "2:silent-t-and-g",
+     "types": [
+      "G2-177"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#stavedetektiven",
+     "types": [
+      "G2-325",
+      "G2-324"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3,
+     "titles": {
+      "G2-324": "Hvilken stavemåde er rigtig?"
+     }
+    },
+    {
+     "point": "2:sentence-dictation",
+     "types": [
+      "G2-180"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-dan-lyde",
+   "slug": "samme-lyd-flere-stavemaader-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Samme lyd, flere stavemåder",
+   "metaTitle": "Stavning i 2. klasse: Svære lyde | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger om lyde med flere stavemåder: hej og jeg, hav og skov, sok og måne, sjov og chokolade, og om de hyppige ord.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:ei-sound-eg-egn",
+     "types": [
+      "G2-178"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#hoej-hav-og-skov-oej-av",
+     "types": [
+      "G1-702"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:short-o-for-aa",
+     "types": [
+      "G2-179"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "types": [
+      "G2-051"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:sj-sound",
+     "types": [
+      "G2-720"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:spell-frequent-words",
+     "types": [
+      "G2-921"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:practise-learning-words",
+     "types": [
+      "G2-920"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-dan-laes-svar",
+   "slug": "laeseforstaaelse-2-klasse-laes-og-svar",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Læse, forstå og vælge bøger",
+   "metaTitle": "Læseforståelse i 2. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne læser små historier og svarer, sætter ord ind i en tekst, besøger biblioteket og fører læselog.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:read-and-answer",
+     "id": "2:read-and-answer#laes-og-svar-bageren-og-skovturen",
+     "types": [
+      "G2-272",
+      "G2-273"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:read-and-answer",
+     "types": [
+      "G2-254",
+      "G2-269"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3,
+     "prefer": [
+      "laeseforstaaelse-g2254",
+      "laeseforstaaelse-g2269",
+      "laeseforstaaelse-g2254-2",
+      "laeseforstaaelse-g2254-4"
+     ]
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "2:read-and-answer#rigtigt-eller-forkert-find-det-i",
+     "types": [
+      "G1-504",
+      "G1-505"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:cloze-context",
+     "types": [
+      "G2-350"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:library-visit",
+     "types": [
+      "G2-663"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:reading-journal",
+     "types": [
+      "G2-665"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "2:read-and-answer#laes-og-svar-biblioteket-og-kaelkedagen",
+     "types": [
+      "G2-270",
+      "G2-271"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3,
+     "prefer": [
+      "laeseforstaaelse-g2270",
+      "laeseforstaaelse-g2271",
+      "laeseforstaaelse-g2270-2",
+      "laeseforstaaelse-g2270-4"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-dan-eventyr",
+   "slug": "eventyr-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Eventyr: der var engang",
+   "metaTitle": "Eventyr i 2. klasse: Der var engang | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger om eventyrets kendetegn, to udgaver af samme eventyr, stemmer til figurerne og et lille eventyr, klassen skriver.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:fairy-tale-features",
+     "types": [
+      "G2-666"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:two-versions-of-a-tale",
+     "types": [
+      "G2-889"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:play-a-character",
+     "types": [
+      "G2-982"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:write-short-fairy-tale",
+     "types": [
+      "G2-007"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da2-dan-skrive",
+   "slug": "skrive-historie-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Skrive en historie",
+   "metaTitle": "Skrive historie i 2. klasse | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger fra sætninger til en hel historie med begyndelse, midte og slutning, historiekort og respons fra en makker.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:describe-a-picture",
+     "types": [
+      "G2-299",
+      "G2-300"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:retell-with-starters",
+     "types": [
+      "G2-378"
+     ],
+     "tool": "story-line",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:story-beginning-ending",
+     "types": [
+      "G2-733"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:describe-a-character",
+     "types": [
+      "G2-734"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:plan-story-map",
+     "types": [
+      "G2-735"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:write-story-three-parts",
+     "types": [
+      "G2-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "2:revise-edit-story",
+     "types": [
+      "G2-737"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-dan-mundtlig",
+   "slug": "mundtlig-fremlaeggelse-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Tale, lytte og fremlægge",
+   "metaTitle": "Mundtlig dansk i 2. klasse: Første fremlæggelse | Forløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne taler i gruppe, fortæller om en oplevelse, holder en fremlæggelse og ser, hvad ord gør ved andre.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:build-on-others-talk",
+     "types": [
+      "G2-727"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:tell-an-event-orally",
+     "types": [
+      "G2-728"
+     ],
+     "tool": "story-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "types": [
+      "G2-730"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:listen-and-comment",
+     "types": [
+      "G2-731"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:give-oral-instructions",
+     "types": [
+      "G2-732"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:polite-requests",
+     "types": [
+      "G2-659"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:words-do-something",
+     "types": [
+      "G2-181"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da2-dan-navneord",
+   "slug": "navneord-og-tillaegsord-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Navneord og tillægsord",
+   "metaTitle": "Navneord og tillægsord i 2. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med navneord, tillægsord og udsagnsord, en og et, hunden og huset, flertal, gradbøjning og et stort hus.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:word-classes",
+     "types": [
+      "G1-293",
+      "G1-300"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "ordklasser-legetoj-g1293",
+      "ordklasser-dyr-g1300",
+      "ordklasser-kropsdele-g1293-2",
+      "ordklasser-kokkenredskaber-g1293-6"
+     ]
+    },
+    {
+     "point": "1:articles",
+     "types": [
+      "G1-522"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:articles-definite-indefinite",
+     "types": [
+      "G2-717"
+     ],
+     "tool": "picture-word-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:plural-nouns",
+     "types": [
+      "G2-349"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:compare-with-adjectives",
+     "types": [
+      "G2-718"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-486"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da2-dan-udsagnsord",
+   "slug": "udsagnsord-nutid-og-datid-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Udsagnsord og stedord",
+   "metaTitle": "Udsagnsord i 2. klasse: Nutid og datid | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne finder udsagnsord, skriver r i nutid, møder datid og bruger han, hun, de, hans og hendes.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-338",
+      "G2-337"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:present-tense-r",
+     "types": [
+      "G2-202"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#nutid-og-datid-i-saetninger",
+     "types": [
+      "G2-334",
+      "G2-335"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:pronouns",
+     "types": [
+      "G1-352",
+      "G1-371"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:pronouns",
+     "types": [
+      "G2-354"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da2-dan-ordkundskab",
+   "slug": "sammensatte-ord-og-synonymer-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Ord og ordbygning",
+   "metaTitle": "Sammensatte ord i 2. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med alfabetisk rækkefølge, synonymer, sammensatte ord, ét eller to ord, ordfamilier og andre ord for siger.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:alphabetical-order",
+     "types": [
+      "G1-262",
+      "G1-264"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:synonyms",
+     "types": [
+      "G2-358",
+      "G2-373"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:compound-words",
+     "types": [
+      "G2-331",
+      "G2-330"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:compound-words",
+     "id": "2:compound-words#orddetektiven",
+     "types": [
+      "G2-332",
+      "G2-333"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:compound-or-two-words",
+     "types": [
+      "G2-001"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:root-words",
+     "types": [
+      "G1-397"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:two-meanings-in-sentences",
+     "types": [
+      "G2-724"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:synonyms~doing-stage",
+     "types": [
+      "G2-374"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da2-dan-digte",
+   "slug": "digte-remser-og-sprog-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Digte, remser og sprogene omkring os",
+   "metaTitle": "Digte og sprog i 2. klasse | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med rim og rytme i digte, tungebrækkere, dialekter, tale og skrift og de første ord på norsk og svensk.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:rhyme-repeat-and-beat",
+     "types": [
+      "G2-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:poem-parts",
+     "types": [
+      "G2-674"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:recite-poem",
+     "id": "1:recite-poem#laer-et-digt-udenad",
+     "types": [
+      "G2-675"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:tongue-twisters",
+     "types": [
+      "G2-008"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:spoken-and-written-language",
+     "types": [
+      "G2-729"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:dialects-ikke",
+     "types": [
+      "G2-182"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:listen-to-nynorsk",
+     "types": [
+      "G1-805"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:read-nynorsk-text",
+     "types": [
+      "G2-183"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da2-dan-laese-hoejt",
+   "slug": "laese-hoejt-og-skrive-paent-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Læs højt, og skriv tydeligt",
+   "metaTitle": "Læseflyd og håndskrift i 2. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne læser højt med pauser og tryk, læser teksten tre gange, skriver af uden fejl og øver tastaturet.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:repeated-reading",
+     "types": [
+      "G2-763"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:read-aloud-with-marks",
+     "types": [
+      "G2-930"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:copy-correctly",
+     "types": [
+      "G2-642"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:writing-tools-and-legible-script",
+     "types": [
+      "G2-929"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:fair-copy",
+     "types": [
+      "G2-919"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:typing-fluency",
+     "types": [
+      "G2-010"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da2-dan-fakta",
+   "slug": "fagtekster-og-opskrifter-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Fagtekster og opskrifter",
+   "metaTitle": "Fagtekster i 2. klasse: Læse og skrive | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med dyregåder, faktakort, fagbøger, hjemmesider og egne tekster og med at læse og skrive en god opskrift.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:mystery-animal",
+     "types": [
+      "G2-343"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:animal-fact-file",
+     "types": [
+      "G2-339",
+      "G2-340"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G2-339": "Faktakort: sæt ring om det rigtige"
+     }
+    },
+    {
+     "point": "2:animal-fact-file",
+     "id": "2:animal-fact-file#fra-faktakort-til-egne-saetninger",
+     "types": [
+      "G2-341",
+      "G2-318"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G2-341": "Faktakort: skriv tre sætninger"
+     }
+    },
+    {
+     "point": "2:text-features",
+     "types": [
+      "G2-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:parts-of-digital-texts",
+     "types": [
+      "G1-890"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:draft-facts-closing",
+     "types": [
+      "G2-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "2:steps-in-order",
+     "types": [
+      "G2-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:write-an-instruction",
+     "types": [
+      "G2-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-dan-breve",
+   "slug": "breve-invitation-og-plakat-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Invitation, brev og plakat",
+   "metaTitle": "Skrive brev og invitation i 2. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne skriver invitation, brev og korte beskeder, laver en plakat og finder forfatteren til en bog.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:write-an-invitation",
+     "types": [
+      "G2-672"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:friendly-letter",
+     "types": [
+      "G2-673"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:short-message",
+     "types": [
+      "G2-009"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:animal-poster",
+     "types": [
+      "G2-661"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:book-profile",
+     "types": [
+      "G2-716"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da2-dan-film",
+   "slug": "film-spil-og-digitale-historier-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Film, spil og digitale historier",
+   "metaTitle": "Film og spil i 2. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner, hvor eleverne taler om en film, laver en digital historie med billeder og lyd og skriver regler til et spil.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:talk-about-a-film",
+     "types": [
+      "G2-013"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:digital-story",
+     "types": [
+      "G2-012"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:game-rules",
+     "types": [
+      "G2-014"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:my-practice-plan",
+     "types": [
+      "G2-917"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
   }
  ],
  "plans": [
@@ -2874,6 +4169,34 @@
     "da1-dan-fakta",
     "da1-dan-ordene",
     "da1-dan-leg"
+   ]
+  },
+  {
+   "id": "plan-2-literacy",
+   "slug": "aarsplan-dansk-2-klasse",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Dansk i 2. klasse: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for dansk i 2. klasse: {units} forløb uge for uge",
+   "metaDescription": "Årsplan for dansk i 2. klasse: {units} forløb med læsestrategier, dobbeltkonsonant, stumme bogstaver, ordklasser, historier, digte og fagtekster fordelt på {weeks} skoleuger.",
+   "units": [
+    "da2-dan-laesestrategier",
+    "da2-dan-dobbelt",
+    "da2-dan-saetninger",
+    "da2-dan-stumme",
+    "da2-dan-lyde",
+    "da2-dan-laes-svar",
+    "da2-dan-eventyr",
+    "da2-dan-skrive",
+    "da2-dan-mundtlig",
+    "da2-dan-navneord",
+    "da2-dan-udsagnsord",
+    "da2-dan-ordkundskab",
+    "da2-dan-digte",
+    "da2-dan-laese-hoejt",
+    "da2-dan-fakta",
+    "da2-dan-breve",
+    "da2-dan-film"
    ]
   }
  ],

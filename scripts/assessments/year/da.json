@@ -775,6 +775,437 @@
    ],
    "from": "entry",
    "firstWeeks": 14
+  },
+  {
+   "id": "year-2-literacy-end",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "evaluering-dansk-2-klasse",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "da2-dan-laesestrategier",
+     "lesson": "2:questions-on-and-between-lines",
+     "n": 5,
+     "title": "Svaret på linjen og mellem linjerne",
+     "type": "G2-714",
+     "rank": null,
+     "placed": "Reading between the lines is the step from 1. klasse.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-dobbelt",
+     "lesson": "2:m-or-mm",
+     "n": 5,
+     "title": "Når det korte ord bliver længere",
+     "type": "G2-708",
+     "rank": null,
+     "placed": "The rule used on a word that grows.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-stumme",
+     "lesson": "2:silent-letters",
+     "n": 3,
+     "title": "Det stumme d: vi skriver det, men hører det ikke",
+     "type": "G2-872",
+     "rank": null,
+     "placed": "The hv words were asked in January.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-lyde",
+     "lesson": "2:spell-frequent-words",
+     "n": 6,
+     "title": "De hyppige ord: skriv dem rigtigt",
+     "type": "G2-921",
+     "rank": null,
+     "placed": "The words the child writes most, whatever the rule.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-laes-svar",
+     "lesson": "2:read-and-answer",
+     "n": 2,
+     "title": "Læs og svar: en dag på stranden",
+     "type": "G2-254",
+     "rank": null,
+     "placed": "A text read alone, and answers found in it.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-skrive",
+     "lesson": "2:revise-edit-story",
+     "n": 7,
+     "title": "Læs for en ven, og gør teksten bedre",
+     "type": "G2-737",
+     "rank": null,
+     "placed": "The child finds and corrects the fault itself.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-navneord",
+     "lesson": "2:plural-nouns",
+     "n": 4,
+     "title": "Flertal: to kager, to borde, to dyr",
+     "type": "G2-349",
+     "rank": null,
+     "placed": "The endings the child writes in every text.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-udsagnsord",
+     "lesson": "2:present-tense-r",
+     "n": 2,
+     "title": "Nutids-r: med eller uden r?",
+     "type": "G2-202",
+     "rank": null,
+     "placed": "The r that is not heard.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-ordkundskab",
+     "lesson": "2:compound-or-two-words",
+     "n": 5,
+     "title": "Ét ord eller to? Pas på mellemrummet",
+     "type": "G2-001",
+     "rank": null,
+     "placed": "One word or two: the commonest fault in the child's own texts.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-fakta",
+     "lesson": "2:text-features",
+     "n": 4,
+     "title": "Find fakta i en fagbog",
+     "type": "G2-738",
+     "rank": null,
+     "placed": "Finding the right page in a book.",
+     "level": 2
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da2-dan-saetninger",
+     "lesson": "2:sentence-types",
+     "reason": "Capitals and full stops are asked in the part of the unit about stories."
+    },
+    {
+     "unit": "da2-dan-eventyr",
+     "lesson": "2:fairy-tale-features",
+     "reason": "Asked in the middle of the year."
+    },
+    {
+     "unit": "da2-dan-mundtlig",
+     "lesson": "2:build-on-others-talk",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da2-dan-digte",
+     "lesson": "2:spoken-and-written-language",
+     "reason": "An evaluering of 2. klasse stays at ten short parts."
+    },
+    {
+     "unit": "da2-dan-laese-hoejt",
+     "lesson": "2:read-aloud-with-marks",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da2-dan-breve",
+     "lesson": "2:write-an-invitation",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da2-dan-film",
+     "lesson": "2:talk-about-a-film",
+     "reason": "An evaluering of 2. klasse stays at ten short parts."
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-middle",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "evaluering-dansk-2-klasse",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "da2-dan-laesestrategier",
+     "lesson": "2:hard-words-detective",
+     "n": 3,
+     "title": "Når et ord er svært",
+     "type": "G2-712",
+     "rank": null,
+     "placed": "Finding out what a new word means: the child does it in every subject now.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-dobbelt",
+     "lesson": "2:dictation-vowel-length",
+     "n": 7,
+     "title": "Diktat: lang og kort vokal",
+     "type": "G2-709",
+     "rank": null,
+     "placed": "A short dictation shows the spelling better than a choice.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-saetninger",
+     "lesson": "2:capitals-special-names",
+     "n": 5,
+     "title": "Stort bogstav i navne",
+     "type": "G2-726",
+     "rank": null,
+     "placed": "Names and the start of the sentence: what the child must do in its own stories after New Year.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-stumme",
+     "lesson": "2:hv-words",
+     "n": 1,
+     "title": "Ord med hv: det stumme h",
+     "type": "G2-176",
+     "rank": null,
+     "placed": "The question words stand in every task the child reads.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-lyde",
+     "lesson": "2:ei-sound-eg-egn",
+     "n": 1,
+     "title": "Lyden i nej: ej, eg eller ig?",
+     "type": "G2-178",
+     "rank": null,
+     "placed": "One sound, three spellings: the words the child writes most.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-laes-svar",
+     "lesson": "2:cloze-context",
+     "n": 4,
+     "title": "Sæt ordene ind i historien",
+     "type": "G2-350",
+     "rank": null,
+     "placed": "The child reads on and back to find the word; finding answers in a text comes in spring.",
+     "level": 2
+    },
+    {
+     "unit": "da2-dan-eventyr",
+     "lesson": "2:fairy-tale-features",
+     "n": 1,
+     "title": "Hvordan kender jeg et eventyr?",
+     "type": "G2-666",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:two-versions-of-a-tale",
+       "n": 2,
+       "title": "To udgaver af samme eventyr",
+       "type": "G2-889"
+      },
+      {
+       "lesson": "2:play-a-character",
+       "n": 3,
+       "title": "Spil en figur: stemme og bevægelse",
+       "type": "G2-982"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 156,
+    "of": 312,
+    "units": [
+     {
+      "unit": "da2-dan-laesestrategier",
+      "lastDay": 16
+     },
+     {
+      "unit": "da2-dan-dobbelt",
+      "lastDay": 39
+     },
+     {
+      "unit": "da2-dan-saetninger",
+      "lastDay": 62
+     },
+     {
+      "unit": "da2-dan-stumme",
+      "lastDay": 85
+     },
+     {
+      "unit": "da2-dan-lyde",
+      "lastDay": 108
+     },
+     {
+      "unit": "da2-dan-laes-svar",
+      "lastDay": 131
+     },
+     {
+      "unit": "da2-dan-eventyr",
+      "lastDay": 147
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-literacy-beginning",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "evaluering-dansk-2-klasse",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "da1-dan-vokaler",
+     "lesson": "1:long-or-short-vowel",
+     "n": 3,
+     "title": "Lang eller kort vokal?",
+     "type": "G1-729",
+     "rank": null,
+     "ruled": "Long and short vowel: weeks 3 to 5 of 2. klasse build on it."
+    },
+    {
+     "unit": "da1-dan-blodt-d",
+     "lesson": "1:soft-d",
+     "n": 1,
+     "title": "Mad, rød og gade: det bløde d",
+     "type": "G1-183",
+     "rank": null,
+     "ruled": "The soft d, before the silent d comes in the autumn."
+    },
+    {
+     "unit": "da1-dan-blodt-d",
+     "lesson": "1:tricky-words-said-was-of-could#de-hyppige-ord-ogsaa-mig-dig",
+     "n": 3,
+     "title": "De hyppige ord: også, mig, dig, sig, hvem, af og at",
+     "type": "G1-728",
+     "rank": null,
+     "ruled": "The small words the child writes every day."
+    },
+    {
+     "unit": "da1-dan-blodt-d",
+     "lesson": "1:spell-picture-words#diktat-skriv-de-ord-du-hoerer",
+     "n": 5,
+     "title": "Diktat: skriv de ord, du hører",
+     "type": "G1-723",
+     "rank": null,
+     "ruled": "Writing whole words alone, by ear."
+    },
+    {
+     "unit": "da1-dan-saetninger",
+     "lesson": "K:capital-letter",
+     "n": 1,
+     "title": "Sætninger med stort bogstav og punktum",
+     "type": "G1-718",
+     "rank": null,
+     "ruled": "Capital letter and full stop."
+    },
+    {
+     "unit": "da1-dan-saetninger",
+     "lesson": "1:cloze",
+     "n": 7,
+     "title": "Hvilket ord mangler?",
+     "type": "G1-350",
+     "rank": null,
+     "ruled": "Reading a whole sentence for its meaning."
+    },
+    {
+     "unit": "da1-dan-historier",
+     "lesson": "1:story-key-details",
+     "n": 3,
+     "title": "Læs en kort historie, og find svaret",
+     "type": "G1-739",
+     "rank": null,
+     "ruled": "Finding the answer in a story the child reads alone."
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "da1-dan-vokaler",
+     "lesson": "1:two-syllable-words-soft-e",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "da1-dan-blodt-d",
+     "lesson": "1:letter-sound-intro#ng-og-nk-seng-ring-og",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "da1-dan-saetninger",
+     "lesson": "1:question-words",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "da1-dan-historier",
+     "lesson": "1:story-sequencing#hvad-sker-der-bagefter",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "da1-dan-skrive",
+     "lesson": "K:spaces-between-words",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "da1-dan-fakta",
+     "lesson": "1:story-or-fact-text",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "da1-dan-ordene",
+     "lesson": "1:opposites",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "da1-dan-leg",
+     "lesson": "1:riddles",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da1-dan-bogstaver-1",
+     "lesson": "K:beginning-sounds",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-tale-lytte",
+     "lesson": "1:follow-oral-instructions",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-bogstaver-2",
+     "lesson": "1:letter-sound-intro#n-t-aa-og-b",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-rim-stavelser",
+     "lesson": "1:syllables-split",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-bogstaver-3",
+     "lesson": "K:letter-identification",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-ord",
+     "lesson": "1:add-change-take-away-a-sound",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-hoejtlaesning",
+     "lesson": "1:book-talk",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-haandskrift",
+     "lesson": "K:letter-formation",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    }
+   ]
   }
  ],
  "rulings": {
@@ -1135,6 +1566,260 @@
      ],
      "level": 2,
      "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    }
+   ]
+  },
+  "year-2-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "da1-dan-bogstaver-1",
+     "lesson": "K:beginning-sounds",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-tale-lytte",
+     "lesson": "1:follow-oral-instructions",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-bogstaver-2",
+     "lesson": "1:letter-sound-intro#n-t-aa-og-b",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-rim-stavelser",
+     "lesson": "1:syllables-split",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-bogstaver-3",
+     "lesson": "K:letter-identification",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-ord",
+     "lesson": "1:add-change-take-away-a-sound",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-hoejtlaesning",
+     "lesson": "1:book-talk",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da1-dan-haandskrift",
+     "lesson": "K:letter-formation",
+     "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da1-dan-vokaler",
+     "lesson": "1:long-or-short-vowel",
+     "reason": "Long and short vowel: weeks 3 to 5 of 2. klasse build on it."
+    },
+    {
+     "unit": "da1-dan-blodt-d",
+     "lesson": "1:soft-d",
+     "reason": "The soft d, before the silent d comes in the autumn."
+    },
+    {
+     "unit": "da1-dan-blodt-d",
+     "lesson": "1:tricky-words-said-was-of-could#de-hyppige-ord-ogsaa-mig-dig",
+     "reason": "The small words the child writes every day."
+    },
+    {
+     "unit": "da1-dan-blodt-d",
+     "lesson": "1:spell-picture-words#diktat-skriv-de-ord-du-hoerer",
+     "reason": "Writing whole words alone, by ear."
+    },
+    {
+     "unit": "da1-dan-saetninger",
+     "lesson": "K:capital-letter",
+     "reason": "Capital letter and full stop."
+    },
+    {
+     "unit": "da1-dan-saetninger",
+     "lesson": "1:cloze",
+     "reason": "Reading a whole sentence for its meaning."
+    },
+    {
+     "unit": "da1-dan-historier",
+     "lesson": "1:story-key-details",
+     "reason": "Finding the answer in a story the child reads alone."
+    }
+   ]
+  },
+  "year-2-literacy-middle": {
+   "place": [
+    {
+     "unit": "da2-dan-laesestrategier",
+     "lessons": [
+      "2:hard-words-detective"
+     ],
+     "level": 2,
+     "reason": "Finding out what a new word means: the child does it in every subject now."
+    },
+    {
+     "unit": "da2-dan-dobbelt",
+     "lessons": [
+      "2:dictation-vowel-length"
+     ],
+     "level": 2,
+     "reason": "A short dictation shows the spelling better than a choice."
+    },
+    {
+     "unit": "da2-dan-saetninger",
+     "lessons": [
+      "2:capitals-special-names"
+     ],
+     "level": 2,
+     "reason": "Names and the start of the sentence: what the child must do in its own stories after New Year."
+    },
+    {
+     "unit": "da2-dan-stumme",
+     "lessons": [
+      "2:hv-words"
+     ],
+     "level": 2,
+     "reason": "The question words stand in every task the child reads."
+    },
+    {
+     "unit": "da2-dan-lyde",
+     "lessons": [
+      "2:ei-sound-eg-egn"
+     ],
+     "level": 2,
+     "reason": "One sound, three spellings: the words the child writes most."
+    },
+    {
+     "unit": "da2-dan-laes-svar",
+     "lessons": [
+      "2:cloze-context"
+     ],
+     "level": 2,
+     "reason": "The child reads on and back to find the word; finding answers in a text comes in spring."
+    }
+   ]
+  },
+  "year-2-literacy-end": {
+   "drop": [
+    {
+     "unit": "da2-dan-saetninger",
+     "lesson": "2:sentence-types",
+     "reason": "Capitals and full stops are asked in the part of the unit about stories."
+    },
+    {
+     "unit": "da2-dan-eventyr",
+     "lesson": "2:fairy-tale-features",
+     "reason": "Asked in the middle of the year."
+    },
+    {
+     "unit": "da2-dan-mundtlig",
+     "lesson": "2:build-on-others-talk",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da2-dan-digte",
+     "lesson": "2:spoken-and-written-language",
+     "reason": "An evaluering of 2. klasse stays at ten short parts."
+    },
+    {
+     "unit": "da2-dan-laese-hoejt",
+     "lesson": "2:read-aloud-with-marks",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da2-dan-breve",
+     "lesson": "2:write-an-invitation",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da2-dan-film",
+     "lesson": "2:talk-about-a-film",
+     "reason": "An evaluering of 2. klasse stays at ten short parts."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da2-dan-laesestrategier",
+     "lessons": [
+      "2:questions-on-and-between-lines"
+     ],
+     "level": 2,
+     "reason": "Reading between the lines is the step from 1. klasse."
+    },
+    {
+     "unit": "da2-dan-dobbelt",
+     "lessons": [
+      "2:m-or-mm"
+     ],
+     "level": 2,
+     "reason": "The rule used on a word that grows."
+    },
+    {
+     "unit": "da2-dan-stumme",
+     "lessons": [
+      "2:silent-letters"
+     ],
+     "level": 2,
+     "reason": "The hv words were asked in January."
+    },
+    {
+     "unit": "da2-dan-lyde",
+     "lessons": [
+      "2:spell-frequent-words"
+     ],
+     "level": 2,
+     "reason": "The words the child writes most, whatever the rule."
+    },
+    {
+     "unit": "da2-dan-laes-svar",
+     "lessons": [
+      "2:read-and-answer"
+     ],
+     "level": 2,
+     "reason": "A text read alone, and answers found in it."
+    },
+    {
+     "unit": "da2-dan-skrive",
+     "lessons": [
+      "2:revise-edit-story"
+     ],
+     "level": 2,
+     "reason": "The child finds and corrects the fault itself."
+    },
+    {
+     "unit": "da2-dan-navneord",
+     "lessons": [
+      "2:plural-nouns"
+     ],
+     "level": 2,
+     "reason": "The endings the child writes in every text."
+    },
+    {
+     "unit": "da2-dan-udsagnsord",
+     "lessons": [
+      "2:present-tense-r"
+     ],
+     "level": 2,
+     "reason": "The r that is not heard."
+    },
+    {
+     "unit": "da2-dan-ordkundskab",
+     "lessons": [
+      "2:compound-or-two-words"
+     ],
+     "level": 2,
+     "reason": "One word or two: the commonest fault in the child's own texts."
+    },
+    {
+     "unit": "da2-dan-fakta",
+     "lessons": [
+      "2:text-features"
+     ],
+     "level": 2,
+     "reason": "Finding the right page in a book."
     }
    ]
   }

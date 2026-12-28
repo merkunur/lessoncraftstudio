@@ -5753,7 +5753,8 @@
   },
   "G2-654": {
     "title": "Læsemakkere: vi læser sammen",
-    "instruction": "Læs på skift med en makker."
+    "instruction": "Læs på skift med en makker.",
+    "printTitle": "Læsemakkere: vi læser sammen"
   },
   "G2-703": {
     "title": "Lang eller kort vokal? Lyt, og sæt mærke",
@@ -5950,18 +5951,18 @@
     "printTitle": "En eller et? Ubestemt og bestemt"
   },
   "G2-349": {
-    "title": "Flere end én: -er, -e eller det samme ord",
+    "title": "Flertal: to kager, to borde, to dyr",
     "instruction": "Vælg den rigtige form i flertal.",
-    "printTitle": "Flere end én: -er, -e eller det samme ord"
+    "printTitle": "Flertal: to kager, to borde, to dyr"
   },
   "G2-718": {
-    "title": "Vi sammenligner: stor, større, størst",
+    "title": "Vi sammenligner: ny, nyere, nyest",
     "instruction": "Sammenlign tingene, og vælg det rigtige ord.",
-    "printTitle": "Vi sammenligner: stor, større, størst"
+    "printTitle": "Vi sammenligner: ny, nyere, nyest"
   },
   "G2-001": {
     "title": "Ét ord eller to? Pas på mellemrummet",
-    "instruction": "Hvad betyder ordet, når det skrives i ét?",
+    "instruction": "Hvad betyder det, når det er ét ord eller to?",
     "printTitle": "Ét ord eller to? Pas på mellemrummet"
   },
   "G2-724": {
@@ -5982,9 +5983,9 @@
     "instruction": "Læs digtet tre gange, og tegn det."
   },
   "G2-008": {
-    "title": "Tungebrækkere: hvor hurtigt kan du?",
+    "title": "Tungebrækkere: hvor hurtigt kan du sige dem?",
     "instruction": "Læs tungebrækkeren, og find bogstavet.",
-    "printTitle": "Tungebrækkere: hvor hurtigt kan du?"
+    "printTitle": "Tungebrækkere: sig dem langsomt og hurtigt"
   },
   "G2-729": {
     "title": "Sådan siger vi det, sådan skriver vi det",
@@ -6020,9 +6021,9 @@
     "instruction": "Læs ordet, dæk det til, og skriv det."
   },
   "G2-929": {
-    "title": "Prøv penne, og tjek din håndskrift",
-    "instruction": "Find den tydelige skrift, og prøv tre penne.",
-    "printTitle": "Prøv penne, og tjek din håndskrift"
+    "title": "Prøv blyant og pen, og tjek din håndskrift",
+    "instruction": "Find den tydelige skrift, og prøv tre ting at skrive med.",
+    "printTitle": "Prøv blyant og pen, og tjek din håndskrift"
   },
   "G2-919": {
     "title": "Renskrift: en tydelig og pæn tekst",
@@ -6096,7 +6097,7 @@
     "instruction": "Vælg et mål og en måde at øve på."
   },
   "G2-202": {
-    "title": "Med eller uden r? Udsagnsord i nutid",
+    "title": "Nutids-r: med eller uden r?",
     "instruction": "Vælg den form, der passer efter nu og at.",
     "printTitle": "Med eller uden r? Udsagnsord i nutid"
   }

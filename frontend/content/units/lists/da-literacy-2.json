@@ -109,7 +109,7 @@
      "types": [
       "G2-706"
      ],
-     "title": "Ordpar: læse og læsse, pile og pille",
+     "title": "Ordpar: lang vokal eller kort?",
      "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
     },
     {
@@ -117,7 +117,7 @@
      "types": [
       "G2-708"
      ],
-     "title": "Kat og katten: når ordet bliver længere",
+     "title": "Når det korte ord bliver længere",
      "line": "DAN.2.K2 DAN.2.O3 DAN.2.K4"
     },
     {
@@ -209,7 +209,7 @@
      "types": [
       "G1-594"
      ],
-     "title": "Og, men, for og så: bind sætningerne sammen",
+     "title": "Bind sætningerne sammen: og, men, for, så",
      "line": "DAN.2.K2 DAN.2.K4"
     },
     {
@@ -237,7 +237,7 @@
      "types": [
       "G2-176"
      ],
-     "title": "Hvad, hvem, hvor og hvid: ord med hv",
+     "title": "Ord med hv: det stumme h",
      "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
     },
     {
@@ -245,7 +245,7 @@
      "types": [
       "G2-722"
      ],
-     "title": "Jul og hjul: j eller hj?",
+     "title": "J eller hj? Samme lyd, to måder",
      "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
     },
     {
@@ -253,7 +253,7 @@
      "types": [
       "G2-872"
      ],
-     "title": "Stumt d: hund, vand og kold",
+     "title": "Det stumme d: vi skriver det, men hører det ikke",
      "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
     },
     {
@@ -261,7 +261,7 @@
      "types": [
       "G2-177"
      ],
-     "title": "Kage, farlig og det: stumt g og t",
+     "title": "Stumt g og t: bogstaver, vi ikke hører",
      "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
     },
     {
@@ -299,7 +299,7 @@
      "types": [
       "G2-178"
      ],
-     "title": "Hej, jeg og mig: samme lyd på flere måder",
+     "title": "Lyden i nej: ej, eg eller ig?",
      "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
     },
     {
@@ -308,7 +308,7 @@
      "types": [
       "G1-702"
      ],
-     "title": "Høj, hav og skov: øj, av og ov",
+     "title": "Øj, øg, av, ov og og: ord at huske",
      "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
     },
     {
@@ -316,7 +316,7 @@
      "types": [
       "G2-179"
      ],
-     "title": "Sok, kop og måne: å-lyden med o eller å",
+     "title": "O eller å? Vi hører det samme",
      "line": "DAN.2.K2 DAN.2.O3"
     },
     {
@@ -324,7 +324,7 @@
      "types": [
       "G2-051"
      ],
-     "title": "Fisk, kys og gulv: vælg den rigtige vokal",
+     "title": "Den korte vokal driller: i, y eller u?",
      "line": "DAN.2.K2 DAN.2.O3"
     },
     {
@@ -332,7 +332,7 @@
      "types": [
       "G2-720"
      ],
-     "title": "Sjov, sjal og chokolade: sj-lyden",
+     "title": "Sj-lyden: sj eller ch?",
      "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
     },
     {
@@ -423,7 +423,7 @@
      "types": [
       "G2-665"
      ],
-     "title": "Min læselog",
+     "title": "Min læselog: bøger, jeg har læst",
      "line": "DAN.2.K1 DAN.2.K3"
     }
    ]
@@ -633,7 +633,7 @@
      "types": [
       "G1-522"
      ],
-     "title": "En eller et?",
+     "title": "En eller et, ental og flertal",
      "line": "DAN.2.K4"
     },
     {
@@ -641,7 +641,7 @@
      "types": [
       "G2-717"
      ],
-     "title": "En hund og hunden: ubestemt og bestemt",
+     "title": "En eller et? Ubestemt og bestemt",
      "line": "DAN.2.K4 DAN.2.K2 DAN.2.O3"
     },
     {
@@ -649,7 +649,7 @@
      "types": [
       "G2-349"
      ],
-     "title": "Flere end én: biler, huse og får",
+     "title": "Flertal: to kager, to borde, to dyr",
      "line": "DAN.2.K4 DAN.2.K2 DAN.2.O3"
     },
     {
@@ -657,7 +657,7 @@
      "types": [
       "G2-718"
      ],
-     "title": "Sød, sødere, sødest",
+     "title": "Vi sammenligner: ny, nyere, nyest",
      "line": "DAN.2.K4"
     },
     {
@@ -691,8 +691,10 @@
     },
     {
      "point": "2:present-tense-r",
-     "needs": "da-literacy-3",
-     "title": "Hun hopper, hun kører: r i nutid",
+     "types": [
+      "G2-202"
+     ],
+     "title": "Nutids-r: med eller uden r?",
      "line": "DAN.2.K2 DAN.2.O3 DAN.2.K4"
     },
     {
@@ -845,7 +847,7 @@
      "types": [
       "G2-008"
      ],
-     "title": "Tungebrækkere: rødgrød med fløde",
+     "title": "Tungebrækkere: hvor hurtigt kan du sige dem?",
      "line": "DAN.2.K4"
     },
     {
@@ -861,7 +863,7 @@
      "types": [
       "G2-182"
      ],
-     "title": "Dialekter i Danmark: samme sætning, mange måder",
+     "title": "Dialekter i Danmark: mange måder at tale på",
      "line": "DAN.2.K4"
     },
     {
@@ -921,7 +923,7 @@
      "types": [
       "G2-929"
      ],
-     "title": "Prøv blyanter, og tjek din håndskrift",
+     "title": "Prøv blyant og pen, og tjek din håndskrift",
      "line": "DAN.2.K2"
     },
     {

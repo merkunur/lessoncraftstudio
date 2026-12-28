@@ -13150,6 +13150,13 @@
    "strand": "Foundational Skills",
    "code": "READINESS:soft-d",
    "skill": "Hear, read and write the soft d after a vowel and tell it from the hard d (Danish mad and dør)"
+  },
+  {
+   "tp": "2:present-tense-r",
+   "grade": "2",
+   "strand": "Language",
+   "code": "READINESS:present-tense-r",
+   "skill": "Write the r of the Danish present tense, also after -re, and leave it out after at, kan, skal and vil (hun kører, hun kan køre)"
   }
  ]
 }

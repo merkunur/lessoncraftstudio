@@ -20624,6 +20624,24 @@
    "why": "The pupil hears that a vowel letter can have two sounds (is and fisk), tries the other sound while reading and spells such words.",
    "review": "lead, da-lit-1, 2026-12-28"
   },
+  "2:present-tense-r": {
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The pupil writes the r of the present tense, also where it is not heard after -re (hun kører), and leaves it out in navnemåde (at køre): spelling and attention to language.",
+   "review": "lead, da-lit-2, 2026-12-28"
+  },
   "1:soft-d": {
    "rows": [
     {

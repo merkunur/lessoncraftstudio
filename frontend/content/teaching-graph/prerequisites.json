@@ -720,6 +720,7 @@
   ],
   "1:vowel-letter-two-sounds": ["1:long-or-short-vowel"],
   "1:soft-d": ["1:letter-sound-intro"],
+  "2:present-tense-r": ["2:verb-forms"],
   "3:latin-square-sudoku": [
    "1:picture-sudoku"
   ]

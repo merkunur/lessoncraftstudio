@@ -1,0 +1,2795 @@
+{
+ "locale": "da",
+ "minBooks": 3,
+ "index": {
+  "metaTitle": "Minibøger til print: lydrette og læs let, 0.–2. klasse",
+  "metaDescription": "Lydrette minibøger trin for trin og minibøger med billeder på flere niveauer til børn, der er ved at lære at læse. Til at printe, folde og tale om bagefter."
+ },
+ "sets": [
+  {
+   "n": 2,
+   "slug": "trin-2",
+   "hasPage": true,
+   "skill": "m, r, e og a",
+   "sounds": [
+    {
+     "spelling": "m"
+    },
+    {
+     "spelling": "r"
+    },
+    {
+     "spelling": "e"
+    },
+    {
+     "spelling": "a"
+    }
+   ],
+   "heart": [
+    "jeg",
+    "og",
+    "på"
+   ],
+   "blends": false,
+   "grades": [
+    0,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lydrette minibøger til print, trin 2: m, r, e og a",
+   "metaDescription": "Lydrette minibøger til print, 0. og 1. klasse, trin 2: m, r, e og a. Ordbilleder: »jeg«, »og« og »på«. Foldes af et ark papir, med spørgsmål til teksten.",
+   "books": [
+    {
+     "id": "mia-og-leo",
+     "title": "Mia og Leo",
+     "line": "Nyt på trin 2: m, r, e og a (»Mia«, »ser«, »ler«).",
+     "pages": {
+      "book": "miniboeger-k628-miaogleo",
+      "color": null,
+      "talk": "miniboeger-k631-miaogleo"
+     }
+    },
+    {
+     "id": "ro-mor",
+     "title": "Ro, mor!",
+     "line": "Nyt på trin 2: m, r, e og a (»mor«, »ror«, »Omar«).",
+     "pages": {
+      "book": "miniboeger-k628-romor",
+      "color": null,
+      "talk": "miniboeger-k631-romor"
+     }
+    },
+    {
+     "id": "lea-og-mis",
+     "title": "Lea og Mis",
+     "line": "Nyt på trin 2: m, r, e og a (»Mis«, »ser«, »Lea«).",
+     "pages": {
+      "book": "miniboeger-k628-leaogmis",
+      "color": null,
+      "talk": "miniboeger-k631-leaogmis"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "trin-3",
+   "hasPage": true,
+   "skill": "n, t, å og b",
+   "sounds": [
+    {
+     "spelling": "n"
+    },
+    {
+     "spelling": "t"
+    },
+    {
+     "spelling": "å"
+    },
+    {
+     "spelling": "b"
+    }
+   ],
+   "heart": [
+    "det",
+    "ikke",
+    "har"
+   ],
+   "blends": false,
+   "grades": [
+    0,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lydrette minibøger til print, trin 3: n, t, å og b",
+   "metaDescription": "Lydrette minibøger til print, 0. og 1. klasse, trin 3: n, t, å og b. Ordbilleder: »det«, »ikke« og »har«. Foldes af et ark papir, med spørgsmål til teksten.",
+   "books": [
+    {
+     "id": "en-bi-i-en-bil",
+     "title": "En bi i en bil",
+     "line": "Nyt på trin 3: n, t, å og b (»bi«, »bil«, »Nina«).",
+     "pages": {
+      "book": "miniboeger-k628-enbiienbil",
+      "color": null,
+      "talk": "miniboeger-k631-enbiienbil"
+     }
+    },
+    {
+     "id": "ti-ben",
+     "title": "Ti ben",
+     "line": "Nyt på trin 3: n, t, å og b (»ben«, »to«, »ti«, »så«).",
+     "pages": {
+      "book": "miniboeger-k628-tiben",
+      "color": null,
+      "talk": "miniboeger-k631-tiben"
+     }
+    },
+    {
+     "id": "bo-har-en-banan",
+     "title": "Bo har en banan",
+     "line": "Nyt på trin 3: n, t, å og b (»Bo«, »to«, »år«, »banan«).",
+     "pages": {
+      "book": "miniboeger-k628-boharenbanan",
+      "color": null,
+      "talk": "miniboeger-k631-boharenbanan"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "trin-4",
+   "hasPage": true,
+   "skill": "v, u, f og h",
+   "sounds": [
+    {
+     "spelling": "v"
+    },
+    {
+     "spelling": "u"
+    },
+    {
+     "spelling": "f"
+    },
+    {
+     "spelling": "h"
+    }
+   ],
+   "heart": [
+    "et",
+    "til",
+    "der"
+   ],
+   "blends": false,
+   "grades": [
+    0,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lydrette minibøger til print, trin 4: v, u, f og h",
+   "metaDescription": "Lydrette minibøger til print, 0. og 1. klasse, trin 4: v, u, f og h. Ordbilleder: »et«, »til« og »der«. Foldes af et ark papir, med spørgsmål til teksten.",
+   "books": [
+    {
+     "id": "en-ta-i-en-hat",
+     "title": "En tå i en hat",
+     "line": "Nyt på trin 4: v, u, f og h (»hat«, »far«, »Vera«, »mus«).",
+     "pages": {
+      "book": "miniboeger-k628-entaienhat",
+      "color": null,
+      "talk": "miniboeger-k631-entaienhat"
+     }
+    },
+    {
+     "id": "har-far-har",
+     "title": "Har far hår?",
+     "line": "Nyt på trin 4: f og h (»far«, »har«, »hår«, »han«).",
+     "pages": {
+      "book": "miniboeger-k628-harfarhar",
+      "color": null,
+      "talk": "miniboeger-k631-harfarhar"
+     }
+    },
+    {
+     "id": "er-der-en-bus",
+     "title": "Er der en bus?",
+     "line": "Nyt på trin 4: u og f (»bus«, »tur«, »nu«, »far«).",
+     "pages": {
+      "book": "miniboeger-k628-erderenbus",
+      "color": null,
+      "talk": "miniboeger-k631-erderenbus"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "trin-5",
+   "hasPage": true,
+   "skill": "k, d, g og p",
+   "sounds": [
+    {
+     "spelling": "k"
+    },
+    {
+     "spelling": "d"
+    },
+    {
+     "spelling": "g"
+    },
+    {
+     "spelling": "p"
+    }
+   ],
+   "heart": [
+    "her",
+    "siger",
+    "nej"
+   ],
+   "blends": false,
+   "grades": [
+    0,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lydrette minibøger til print, trin 5: k, d, g og p",
+   "metaDescription": "Lydrette minibøger til print, 0. og 1. klasse, trin 5: k, d, g og p. Ordbilleder: »her«, »siger« og »nej«. Foldes af et ark papir, med spørgsmål til teksten.",
+   "books": [
+    {
+     "id": "er-du-her-mis",
+     "title": "Er du her, Mis?",
+     "line": "Nyt på trin 5: k, d og p (»kat«, »ko«, »du«, »Pia«).",
+     "pages": {
+      "book": "miniboeger-k628-erduhermis",
+      "color": null,
+      "talk": "miniboeger-k631-erduhermis"
+     }
+    },
+    {
+     "id": "adam-er-en-ko",
+     "title": "Adam er en ko",
+     "line": "Nyt på trin 5: k, d og p (»ko«, »Adam«, »rap«, »kat«).",
+     "pages": {
+      "book": "miniboeger-k628-adamerenko",
+      "color": null,
+      "talk": "miniboeger-k631-adamerenko"
+     }
+    },
+    {
+     "id": "kan-ida-ga",
+     "title": "Kan Ida gå?",
+     "line": "Nyt på trin 5: k, d og g (»kan«, »du«, »gå«, »Ida«).",
+     "pages": {
+      "book": "miniboeger-k628-kanidaga",
+      "color": null,
+      "talk": "miniboeger-k631-kanidaga"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "trin-6",
+   "hasPage": true,
+   "skill": "j, ø, y og æ",
+   "sounds": [
+    {
+     "spelling": "j"
+    },
+    {
+     "spelling": "ø"
+    },
+    {
+     "spelling": "y"
+    },
+    {
+     "spelling": "æ"
+    }
+   ],
+   "heart": [
+    "de",
+    "vil",
+    "hej"
+   ],
+   "blends": false,
+   "grades": [
+    0,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lydrette minibøger til print, trin 6: j, ø, y og æ",
+   "metaDescription": "Lydrette minibøger til print, 0. og 1. klasse, trin 6: j, ø, y og æ. Ordbilleder: »de«, »vil« og »hej«. Foldes af et ark papir, med spørgsmål til teksten.",
+   "books": [
+    {
+     "id": "et-aeg-til-far",
+     "title": "Et æg til far",
+     "line": "Nyt på trin 6: j og æ (»Jonas«, »æg«, »bær«).",
+     "pages": {
+      "book": "miniboeger-k628-etaegtilfar",
+      "color": null,
+      "talk": "miniboeger-k631-etaegtilfar"
+     }
+    },
+    {
+     "id": "en-mus-til-mis",
+     "title": "En mus til Mis",
+     "line": "Nyt på trin 6: j og y (»Maja«, »syr«, »ny«).",
+     "pages": {
+      "book": "miniboeger-k628-enmustilmis",
+      "color": null,
+      "talk": "miniboeger-k631-enmustilmis"
+     }
+    },
+    {
+     "id": "et-lyn",
+     "title": "Et lyn",
+     "line": "Nyt på trin 6: y og j (»lyn«, »ja«).",
+     "pages": {
+      "book": "miniboeger-k628-etlyn",
+      "color": null,
+      "talk": "miniboeger-k631-etlyn"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "trin-7",
+   "hasPage": true,
+   "skill": "to konsonanter sammen",
+   "sounds": [],
+   "heart": [
+    "hvad",
+    "den",
+    "hvor"
+   ],
+   "blends": true,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ø"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lydrette minibøger til print, trin 7: to konsonanter sammen",
+   "metaDescription": "Lydrette minibøger til print, 1. klasse, trin 7: to konsonanter sammen. Ordbilleder: »hvad«, »den« og »hvor«. Foldes af et ark papir, med spørgsmål til teksten.",
+   "books": [
+    {
+     "id": "et-fro",
+     "title": "Et frø",
+     "line": "Nyt på trin 7: to konsonanter sammen (»frø«, »Frida«, »står«, »grønt«).",
+     "pages": {
+      "book": "miniboeger-k628-etfro",
+      "color": null,
+      "talk": "miniboeger-k631-etfro"
+     }
+    },
+    {
+     "id": "alma-kan-ikke-na",
+     "title": "Alma kan ikke nå",
+     "line": "Nyt på trin 7: to konsonanter sammen (»står«, »stol«, »skal«, »Alma«).",
+     "pages": {
+      "book": "miniboeger-k628-almakanikkena",
+      "color": null,
+      "talk": "miniboeger-k631-almakanikkena"
+     }
+    },
+    {
+     "id": "klara-star-klar",
+     "title": "Klara står klar",
+     "line": "Nyt på trin 7: to konsonanter sammen (»sne«, »klar«, »står«, »Klara«).",
+     "pages": {
+      "book": "miniboeger-k628-klarastarklar",
+      "color": null,
+      "talk": "miniboeger-k631-klarastarklar"
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "trin-8",
+   "hasPage": true,
+   "skill": "-e, -er og -en",
+   "sounds": [
+    {
+     "spelling": "e",
+     "example": "pige"
+    }
+   ],
+   "heart": [
+    "også",
+    "med",
+    "mig",
+    "dig"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ø"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": []
+    }
+   ],
+   "metaTitle": "Lydrette minibøger til print, trin 8: -e, -er og -en",
+   "metaDescription": "Lydrette minibøger til print, 1. klasse, trin 8: -e, -er og -en. Ordbilleder: »også«, »med«, »mig« og »dig«. Foldes af et ark papir, med spørgsmål til teksten.",
+   "books": [
+    {
+     "id": "manen-gar-med",
+     "title": "Månen går med",
+     "line": "Nyt på trin 8: det svage e til sidst i ordet (»månen«, »løber«, »smiler«).",
+     "pages": {
+      "book": "miniboeger-k628-manengarmed",
+      "color": null,
+      "talk": "miniboeger-k631-manengarmed"
+     }
+    },
+    {
+     "id": "stine-og-paeren",
+     "title": "Stine og pæren",
+     "line": "Nyt på trin 8: det svage e til sidst i ordet (»pære«, »pæren«, »råber«, »Stine«).",
+     "pages": {
+      "book": "miniboeger-k628-stineogpaeren",
+      "color": null,
+      "talk": "miniboeger-k631-stineogpaeren"
+     }
+    },
+    {
+     "id": "sofie-laeser",
+     "title": "Sofie læser",
+     "line": "Nyt på trin 8: det svage e til sidst i ordet (»læser«, »hører«, »gaber«, »mere«).",
+     "pages": {
+      "book": "miniboeger-k628-sofielaeser",
+      "color": null,
+      "talk": "miniboeger-k631-sofielaeser"
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "trin-9",
+   "hasPage": true,
+   "skill": "e som æ, o som å",
+   "sounds": [
+    {
+     "spelling": "e",
+     "example": "hest"
+    },
+    {
+     "spelling": "o",
+     "example": "kop"
+    }
+   ],
+   "heart": [
+    "at",
+    "af",
+    "hvem"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ø"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": []
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "pige"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minibøger til 1. klasse, trin 9: e som æ, o som å",
+   "metaDescription": "Minibøger til print, 1. klasse, trin 9: e som æ, o som å. Ordbilleder: »at«, »af« og »hvem«. Hver bog foldes af et ark papir og har spørgsmål til teksten.",
+   "books": [
+    {
+     "id": "en-alt-for-stor-ost",
+     "title": "En alt for stor ost",
+     "line": "Nyt på trin 9: e, der siger æ (»fem«, »seks«, »henter«), og o, der siger å (»ost«, »kom«, »op«, »for«).",
+     "pages": {
+      "book": "miniboeger-k628-enaltforstorost",
+      "color": null,
+      "talk": "miniboeger-k631-enaltforstorost"
+     }
+    },
+    {
+     "id": "hop-fro",
+     "title": "Hop, frø!",
+     "line": "Nyt på trin 9: o, der siger å (»hop«, »Storm«).",
+     "pages": {
+      "book": "miniboeger-k628-hopfro",
+      "color": null,
+      "talk": "miniboeger-k631-hopfro"
+     }
+    },
+    {
+     "id": "telt-i-haven",
+     "title": "Telt i haven",
+     "line": "Nyt på trin 9: e, der siger æ (»telt«, »hest«, »Selma«).",
+     "pages": {
+      "book": "miniboeger-k628-teltihaven",
+      "color": null,
+      "talk": "miniboeger-k631-teltihaven"
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "trin-10",
+   "hasPage": true,
+   "skill": "dobbelt konsonant",
+   "sounds": [
+    {
+     "spelling": "bb"
+    },
+    {
+     "spelling": "ff"
+    },
+    {
+     "spelling": "gg"
+    },
+    {
+     "spelling": "kk"
+    },
+    {
+     "spelling": "ll"
+    },
+    {
+     "spelling": "mm"
+    },
+    {
+     "spelling": "nn"
+    },
+    {
+     "spelling": "pp"
+    },
+    {
+     "spelling": "rr"
+    },
+    {
+     "spelling": "ss"
+    },
+    {
+     "spelling": "tt"
+    }
+   ],
+   "heart": [
+    "sig",
+    "ned"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ø"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": []
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "pige"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "hest"
+      },
+      {
+       "spelling": "o",
+       "example": "kop"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minibøger til 1. klasse, trin 10: dobbelt konsonant",
+   "metaDescription": "Minibøger til print, 1. klasse, trin 10: dobbelt konsonant. Ordbilleder: »sig« og »ned«. Hver bog foldes af et ark papir og har spørgsmål til teksten.",
+   "books": [
+    {
+     "id": "hvor-er-ella",
+     "title": "Hvor er Ella?",
+     "line": "Nyt på trin 10: dobbelt konsonant (»Ella«, »gemmer«, »kasse«, »tæppe«).",
+     "pages": {
+      "book": "miniboeger-k628-hvorerella",
+      "color": null,
+      "talk": "miniboeger-k631-hvorerella"
+     }
+    },
+    {
+     "id": "klokken-er-fem",
+     "title": "Klokken er fem",
+     "line": "Nyt på trin 10: dobbelt konsonant (»klokken«, »hopper«, »otte«, »Emma«).",
+     "pages": {
+      "book": "miniboeger-k628-klokkenerfem",
+      "color": null,
+      "talk": "miniboeger-k631-klokkenerfem"
+     }
+    },
+    {
+     "id": "kassen-er-en-bil",
+     "title": "Kassen er en bil",
+     "line": "Nyt på trin 10: dobbelt konsonant (»kasse«, »kommer«, »Anna«, »Viggo«).",
+     "pages": {
+      "book": "miniboeger-k628-kassenerenbil",
+      "color": null,
+      "talk": "miniboeger-k631-kassenerenbil"
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "trin-11",
+   "hasPage": true,
+   "skill": "i som e, u som å, y som ø",
+   "sounds": [
+    {
+     "spelling": "i",
+     "example": "fisk"
+    },
+    {
+     "spelling": "u",
+     "example": "tung"
+    },
+    {
+     "spelling": "y",
+     "example": "kys"
+    }
+   ],
+   "heart": [
+    "meget",
+    "noget"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ø"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": []
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "pige"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "hest"
+      },
+      {
+       "spelling": "o",
+       "example": "kop"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minibøger til 1. klasse, trin 11: i som e, u som å, y som ø",
+   "metaDescription": "Minibøger til print, 1. klasse, trin 11: i som e, u som å, y som ø. Ordbilleder: »meget« og »noget«. Foldes af et ark papir, med spørgsmål til teksten.",
+   "books": [
+    {
+     "id": "laererens-briller",
+     "title": "Lærerens briller",
+     "line": "Nyt på trin 11: i, der siger e (»briller«, »nisse«, »drikker«).",
+     "pages": {
+      "book": "miniboeger-k628-laererensbriller",
+      "color": null,
+      "talk": "miniboeger-k631-laererensbriller"
+     }
+    },
+    {
+     "id": "den-lille-fisk",
+     "title": "Den lille fisk",
+     "line": "Nyt på trin 11: i, der siger e (»fisk«, »slipper«), og u, der siger å (»kun«).",
+     "pages": {
+      "book": "miniboeger-k628-denlillefisk",
+      "color": null,
+      "talk": "miniboeger-k631-denlillefisk"
+     }
+    },
+    {
+     "id": "et-kys-til-alle",
+     "title": "Et kys til alle",
+     "line": "Nyt på trin 11: y, der siger ø (»kys«, »kysser«).",
+     "pages": {
+      "book": "miniboeger-k628-etkystilalle",
+      "color": null,
+      "talk": "miniboeger-k631-etkystilalle"
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "trin-12",
+   "hasPage": true,
+   "skill": "blødt d og -et",
+   "sounds": [
+    {
+     "spelling": "d",
+     "example": "mad"
+    },
+    {
+     "spelling": "dd"
+    },
+    {
+     "spelling": "t",
+     "example": "huset"
+    }
+   ],
+   "heart": [
+    "bliver",
+    "have"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ø"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": []
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "pige"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "hest"
+      },
+      {
+       "spelling": "o",
+       "example": "kop"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "i",
+       "example": "fisk"
+      },
+      {
+       "spelling": "u",
+       "example": "tung"
+      },
+      {
+       "spelling": "y",
+       "example": "kys"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minibøger til 1. klasse, trin 12: blødt d og -et",
+   "metaDescription": "Minibøger til print, 1. klasse, trin 12: blødt d og -et. Ordbilleder: »bliver« og »have«. Hver bog foldes af et ark papir og har spørgsmål til teksten.",
+   "books": [
+    {
+     "id": "grod-til-nissen",
+     "title": "Grød til nissen",
+     "line": "Nyt på trin 12: blødt d (»grød«, »ud«).",
+     "pages": {
+      "book": "miniboeger-k628-grodtilnissen",
+      "color": null,
+      "talk": "miniboeger-k631-grodtilnissen"
+     }
+    },
+    {
+     "id": "mudder-pa-stien",
+     "title": "Mudder på stien",
+     "line": "Nyt på trin 12: blødt d skrevet med to d’er (»mudder«, »sidder«).",
+     "pages": {
+      "book": "miniboeger-k628-mudderpastien",
+      "color": null,
+      "talk": "miniboeger-k631-mudderpastien"
+     }
+    },
+    {
+     "id": "en-bad-af-et-blad",
+     "title": "En båd af et blad",
+     "line": "Nyt på trin 12: blødt d (»båd«, »blad«, »sidder«, »glider«).",
+     "pages": {
+      "book": "miniboeger-k628-enbadafetblad",
+      "color": null,
+      "talk": "miniboeger-k631-enbadafetblad"
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "trin-13",
+   "hasPage": true,
+   "skill": "ng og nk",
+   "sounds": [
+    {
+     "spelling": "ng"
+    },
+    {
+     "spelling": "nk"
+    }
+   ],
+   "heart": [
+    "giver",
+    "blive"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ø"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": []
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "pige"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "hest"
+      },
+      {
+       "spelling": "o",
+       "example": "kop"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "i",
+       "example": "fisk"
+      },
+      {
+       "spelling": "u",
+       "example": "tung"
+      },
+      {
+       "spelling": "y",
+       "example": "kys"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "mad"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "t",
+       "example": "huset"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minibøger til 1. klasse, trin 13: ng og nk",
+   "metaDescription": "Minibøger til print, 1. klasse, trin 13: ng og nk. Ordbilleder: »giver« og »blive«. Hver bog foldes af et ark papir og har spørgsmål at tale om efter læsningen.",
+   "books": [
+    {
+     "id": "onkels-kuffert",
+     "title": "Onkels kuffert",
+     "line": "Nyt på trin 13: ng og nk (»tung«, »slange«, »penge«, »onkel«).",
+     "pages": {
+      "book": "miniboeger-k628-onkelskuffert",
+      "color": null,
+      "talk": "miniboeger-k631-onkelskuffert"
+     }
+    },
+    {
+     "id": "en-lyd-i-aegget",
+     "title": "En lyd i ægget",
+     "line": "Nyt på trin 13: ng (»kylling«, »vinger«).",
+     "pages": {
+      "book": "miniboeger-k628-enlydiaegget",
+      "color": null,
+      "talk": "miniboeger-k631-enlydiaegget"
+     }
+    },
+    {
+     "id": "gyngen",
+     "title": "Gyngen",
+     "line": "Nyt på trin 13: ng (»gyngen«, »synger«, »sangen«, »længe«).",
+     "pages": {
+      "book": "miniboeger-k628-gyngen",
+      "color": null,
+      "talk": "miniboeger-k631-gyngen"
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "trin-14",
+   "hasPage": true,
+   "skill": "stumt h, d og g",
+   "sounds": [
+    {
+     "spelling": "hv"
+    },
+    {
+     "spelling": "hj"
+    },
+    {
+     "spelling": "nd"
+    },
+    {
+     "spelling": "ld"
+    },
+    {
+     "spelling": "rd"
+    },
+    {
+     "spelling": "ds"
+    },
+    {
+     "spelling": "dt"
+    },
+    {
+     "spelling": "d",
+     "example": "bedst"
+    },
+    {
+     "spelling": "g",
+     "example": "kage"
+    },
+    {
+     "spelling": "lv"
+    },
+    {
+     "spelling": "ig"
+    }
+   ],
+   "heart": [
+    "give",
+    "været"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ø"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": []
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "pige"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "hest"
+      },
+      {
+       "spelling": "o",
+       "example": "kop"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "i",
+       "example": "fisk"
+      },
+      {
+       "spelling": "u",
+       "example": "tung"
+      },
+      {
+       "spelling": "y",
+       "example": "kys"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "mad"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "t",
+       "example": "huset"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minibøger til 1. klasse, trin 14: stumt h, d og g",
+   "metaDescription": "Minibøger til print, 1. og 2. klasse, trin 14: stumt h, d og g. Ordbilleder: »give« og »været«. Hver bog foldes af et ark papir og har spørgsmål til teksten.",
+   "books": [
+    {
+     "id": "flag-pa-bordet",
+     "title": "Flag på bordet",
+     "line": "Nyt på trin 14: bogstaver, man ikke hører: d i »bordet« og »hundens« og g i »flag«, »kage« og »dag«.",
+     "pages": {
+      "book": "miniboeger-k628-flagpabordet",
+      "color": null,
+      "talk": "miniboeger-k631-flagpabordet"
+     }
+    },
+    {
+     "id": "emma-er-syg",
+     "title": "Emma er syg",
+     "line": "Nyt på trin 14: bogstaver, man ikke hører: d i »hund«, g i »syg« og »dag« og h i »hjælper«.",
+     "pages": {
+      "book": "miniboeger-k628-emmaersyg",
+      "color": null,
+      "talk": "miniboeger-k631-emmaersyg"
+     }
+    },
+    {
+     "id": "kartofler-i-jorden",
+     "title": "Kartofler i jorden",
+     "line": "Nyt på trin 14: et d, man ikke hører (»rund«, »tynd«, »hånd«, »mand«, »jorden«).",
+     "pages": {
+      "book": "miniboeger-k628-kartoflerijorden",
+      "color": null,
+      "talk": "miniboeger-k631-kartoflerijorden"
+     }
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "level": "A",
+   "slug": "niveau-a",
+   "hasPage": true,
+   "grades": [
+    0,
+    1
+   ],
+   "metaTitle": "Minibøger med billeder til print, niveau A | 0. og 1. klasse",
+   "metaDescription": "Minibøger med billeder til print, niveau A: én kort sætning på hver side, et mønster, der gentages, og et tydeligt billede. Til læsetræning i 0. og 1. klasse.",
+   "books": [
+    {
+     "id": "min-madpakke",
+     "title": "Min madpakke",
+     "pictureWords": [
+      "madpakke",
+      "gulerod",
+      "banan"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-minmadpakke",
+      "color": null,
+      "talk": "miniboeger-k631-minmadpakke"
+     },
+     "cover": null
+    },
+    {
+     "id": "pa-bondegarden",
+     "title": "På bondegården",
+     "pictureWords": [
+      "ko",
+      "gris",
+      "får"
+     ],
+     "newWords": [
+      "bondegården"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-pabondegarden",
+      "color": "miniboeger-k630-pabondegarden",
+      "talk": "miniboeger-k631-pabondegarden"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "sheep"
+     }
+    },
+    {
+     "id": "min-cykel",
+     "title": "Min cykel",
+     "pictureWords": [
+      "cykel",
+      "hjelm",
+      "refleks"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-mincykel",
+      "color": null,
+      "talk": "miniboeger-k631-mincykel"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bicycle"
+     }
+    },
+    {
+     "id": "pa-legepladsen",
+     "title": "På legepladsen",
+     "pictureWords": [
+      "gynge",
+      "sandkasse",
+      "rutsjebane"
+     ],
+     "newWords": [
+      "legepladsen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-palegepladsen",
+      "color": null,
+      "talk": "miniboeger-k631-palegepladsen"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "slide"
+     }
+    },
+    {
+     "id": "mit-regntoj",
+     "title": "Mit regntøj",
+     "pictureWords": [
+      "støvler",
+      "regnjakke",
+      "paraply"
+     ],
+     "newWords": [
+      "regntøj"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-mitregntoj",
+      "color": null,
+      "talk": "miniboeger-k631-mitregntoj"
+     },
+     "cover": null
+    },
+    {
+     "id": "fugle-i-haven",
+     "title": "Fugle i haven",
+     "pictureWords": [
+      "solsort",
+      "musvit",
+      "skade"
+     ],
+     "newWords": [
+      "fugle",
+      "haven"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-fugleihaven",
+      "color": null,
+      "talk": "miniboeger-k631-fugleihaven"
+     },
+     "cover": null
+    },
+    {
+     "id": "i-skoven",
+     "title": "I skoven",
+     "pictureWords": [
+      "egern",
+      "anemoner",
+      "hare"
+     ],
+     "newWords": [
+      "skoven"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-iskoven",
+      "color": null,
+      "talk": "miniboeger-k631-iskoven"
+     },
+     "cover": null
+    }
+   ]
+  },
+  {
+   "level": "B",
+   "slug": "niveau-b",
+   "hasPage": true,
+   "grades": [
+    0,
+    1
+   ],
+   "metaTitle": "Minibøger med billeder til print, niveau B | 0. og 1. klasse",
+   "metaDescription": "Minibøger med billeder til print, niveau B: korte sætninger og et mønster, der skifter, ofte på sidste side. Til læsetræning i 0. og 1. klasse.",
+   "books": [
+    {
+     "id": "fastelavn",
+     "title": "Fastelavn",
+     "pictureWords": [
+      "fe",
+      "krone",
+      "fastelavnsbolle"
+     ],
+     "newWords": [
+      "fastelavn"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-fastelavn",
+      "color": null,
+      "talk": "miniboeger-k631-fastelavn"
+     },
+     "cover": null
+    },
+    {
+     "id": "vi-koger-suppe",
+     "title": "Vi koger suppe",
+     "pictureWords": [
+      "kartoffel",
+      "porre",
+      "suppe"
+     ],
+     "newWords": [
+      "koger"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-vikogersuppe",
+      "color": null,
+      "talk": "miniboeger-k631-vikogersuppe"
+     },
+     "cover": null
+    },
+    {
+     "id": "sov-godt",
+     "title": "Sov godt!",
+     "pictureWords": [
+      "pyjamas",
+      "tandbørste",
+      "bamse"
+     ],
+     "newWords": [
+      "sov",
+      "godt"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-sovgodt",
+      "color": null,
+      "talk": "miniboeger-k631-sovgodt"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "teddy_bear"
+     }
+    },
+    {
+     "id": "pa-biblioteket",
+     "title": "På biblioteket",
+     "pictureWords": [
+      "biblioteket",
+      "reol",
+      "bog"
+     ],
+     "newWords": [
+      "låne"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-pabiblioteket",
+      "color": null,
+      "talk": "miniboeger-k631-pabiblioteket"
+     },
+     "cover": null
+    },
+    {
+     "id": "hvem-kan-svomme",
+     "title": "Hvem kan svømme?",
+     "pictureWords": [
+      "and",
+      "svømme",
+      "fisk"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-hvemkansvomme",
+      "color": null,
+      "talk": "miniboeger-k631-hvemkansvomme"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "swimming"
+     }
+    },
+    {
+     "id": "vi-spiller-musik",
+     "title": "Vi spiller musik",
+     "pictureWords": [
+      "tromme",
+      "guitar",
+      "trompet"
+     ],
+     "newWords": [
+      "spiller",
+      "musik"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-vispillermusik",
+      "color": "miniboeger-k630-vispillermusik",
+      "talk": "miniboeger-k631-vispillermusik"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "guitar"
+     }
+    },
+    {
+     "id": "hvem-bor-her",
+     "title": "Hvem bor her?",
+     "pictureWords": [
+      "snegl",
+      "bikube",
+      "orm"
+     ],
+     "newWords": [
+      "jorden"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hvemborher",
+      "color": "miniboeger-k630-hvemborher",
+      "talk": "miniboeger-k631-hvemborher"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "snail"
+     }
+    }
+   ]
+  },
+  {
+   "level": "C",
+   "slug": "niveau-c",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Minibøger med billeder til print, niveau C | 1. klasse",
+   "metaDescription": "Minibøger med billeder til print, niveau C: små fortællinger og fagbøger, mange sider med to sætninger. Til læsetræning i 1. klasse.",
+   "books": [
+    {
+     "id": "det-sner",
+     "title": "Det sner",
+     "pictureWords": [
+      "snemand",
+      "kælk",
+      "kakao"
+     ],
+     "newWords": [
+      "hurtigt"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-detsner",
+      "color": null,
+      "talk": "miniboeger-k631-detsner"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "snowman"
+     }
+    },
+    {
+     "id": "hvem-er-jeg",
+     "title": "Hvem er jeg?",
+     "pictureWords": [
+      "ælling",
+      "svane"
+     ],
+     "newWords": [
+      "hvid"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hvemerjeg",
+      "color": null,
+      "talk": "miniboeger-k631-hvemerjeg"
+     },
+     "cover": null
+    },
+    {
+     "id": "bien-og-blomsten",
+     "title": "Bien og blomsten",
+     "pictureWords": [
+      "bien",
+      "solsikke",
+      "honning"
+     ],
+     "newWords": [
+      "finder",
+      "sød"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-bienogblomsten",
+      "color": "miniboeger-k630-bienogblomsten",
+      "talk": "miniboeger-k631-bienogblomsten"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "bee"
+     }
+    },
+    {
+     "id": "juleaften",
+     "title": "Juleaften",
+     "pictureWords": [
+      "lys",
+      "gave",
+      "julemanden"
+     ],
+     "newWords": [
+      "juleaften",
+      "søde"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-juleaften",
+      "color": "miniboeger-k630-juleaften",
+      "talk": "miniboeger-k631-juleaften"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "candle"
+     }
+    },
+    {
+     "id": "i-frikvarteret",
+     "title": "I frikvarteret",
+     "pictureWords": [
+      "fodbold",
+      "hopper",
+      "rutsjebanen"
+     ],
+     "newWords": [
+      "frikvarteret",
+      "spiller",
+      "ringer"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-ifrikvarteret",
+      "color": null,
+      "talk": "miniboeger-k631-ifrikvarteret"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "soccer"
+     }
+    },
+    {
+     "id": "pa-stranden",
+     "title": "På stranden",
+     "pictureWords": [
+      "krabbe",
+      "måge",
+      "søstjerne"
+     ],
+     "newWords": [
+      "stranden",
+      "sidelæns"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-pastranden",
+      "color": null,
+      "talk": "miniboeger-k631-pastranden"
+     },
+     "cover": null
+    },
+    {
+     "id": "vi-besoger-farmor",
+     "title": "Vi besøger farmor",
+     "pictureWords": [
+      "tog",
+      "hus",
+      "farmor"
+     ],
+     "newWords": [
+      "besøger",
+      "lang",
+      "vinker"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-vibesogerfarmor",
+      "color": null,
+      "talk": "miniboeger-k631-vibesogerfarmor"
+     },
+     "cover": null
+    }
+   ]
+  }
+ ]
+}

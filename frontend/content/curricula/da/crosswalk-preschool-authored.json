@@ -1,0 +1,6035 @@
+{
+ "$comment": "da-c1 (2026-12-28): the teaching points of the preschool and kindergarten units of the seven finished languages -> the 12 pædagogiske mål (DPL.n.M1/M2) and the content the annex describes for the six themes of den pædagogiske læreplan, with a one-line why. Read by scripts/curricula/build-da.js through dagtilbud-da.js addRows. A line that names several things is taught when a page or routine really does at least one of them in full, else it is prepared. Of the kindergarten points only those that fit three- to five-year-olds have a row; points that train school reading, spelling or number facts, or another country's flags, money, feasts and heroes, have none: the børnehaveklasse has its own goals. Lines nothing teaches stay open: they are the work list of the year planners.",
+ "points": {
+  "K:art-materials-and-tools": {
+   "rows": [
+    {
+     "id": "DPL.6.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Trying chalk, brush, clay, scissors and glue gives experience with materials and tools, as the goal says."
+  },
+  "K:how-to-draw": {
+   "rows": [
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing after given steps trains the hand; the plan wants the child's own creative practice."
+  },
+  "K:picture-talk": {
+   "rows": [
+    {
+     "id": "DPL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Looking long at a picture and telling what one sees is a meeting with an art form."
+  },
+  "K:sound-story": {
+   "rows": [
+    {
+     "id": "DPL.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The group makes a story of its own with loud and soft, fast and slow sounds."
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "rows": [
+    {
+     "id": "DPL.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One starter shape becomes the child's own pictures: imagination and free expression."
+  },
+  "K:calm-down": {
+   "rows": [
+    {
+     "id": "DPL.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Breathing out slowly and counting to five are ways to handle a big feeling and to find rest in the body."
+  },
+  "K:digital-tools-safely": {
+   "rows": [
+    {
+     "id": "DPL.5.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Digital tools are named on paper cards; the plan wants them tried out, and the law allows that only with a professional reason."
+  },
+  "K:emergency-112": {
+   "rows": [
+    {
+     "id": "DPL.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Practising what to say in a call is a first piece of fitting talk in a special situation."
+  },
+  "K:healthy-food": {
+   "rows": [
+    {
+     "id": "DPL.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling everyday food from sometimes food is nutrition, named in the annex as part of physical health."
+  },
+  "K:hygiene-habits": {
+   "rows": [
+    {
+     "id": "DPL.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Washing hands in order and using soap, comb and toothbrush is taking care of the body and hygiene."
+  },
+  "K:i-can": {
+   "rows": [
+    {
+     "id": "DPL.1.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming what one is good at and what one is learning builds trust in one's own potential and self-confidence."
+  },
+  "K:invent-a-game": {
+   "rows": [
+    {
+     "id": "DPL.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.M1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children make up a moving game with one rule together: they contribute, negotiate and handle the rules of play."
+  },
+  "K:keep-away-from-harmful-things": {
+   "rows": [
+    {
+     "id": "DPL.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Walking away from smoke, pills and vapes and telling an adult is taking care of the body."
+  },
+  "K:kind-words": {
+   "rows": [
+    {
+     "id": "DPL.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kind words and hands are told from unkind ones and used: acting so that being together goes well."
+  },
+  "K:lost-in-the-forest": {
+   "rows": [
+    {
+     "id": "DPL.5.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.1.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Staying by a tree, keeping warm and calling makes the child safe outdoors; it is no experience of nature itself."
+  },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "DPL.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child practises saying hello and asking to join: taking the initiative to a relation and to play."
+  },
+  "K:move-in-all-weathers": {
+   "rows": [
+    {
+     "id": "DPL.4.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.M2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Running, jumping and balancing outdoors in all weather and noticing what makes the body warm."
+  },
+  "K:my-home-address": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.1.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying one's name and address is useful language about oneself; no line names it."
+  },
+  "K:road-safety": {
+   "rows": [
+    {
+     "id": "DPL.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading the signal and crossing in steps looks after oneself; the plan has no line on traffic."
+  },
+  "K:safe-places-to-play": {
+   "rows": [
+    {
+     "id": "DPL.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a safe place from an unsafe one belongs to looking after oneself outdoors."
+  },
+  "K:safety-gear": {
+   "rows": [
+    {
+     "id": "DPL.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Belt, car seat and helmet every time are taking care of the body."
+  },
+  "K:shared-meal": {
+   "rows": [
+    {
+     "id": "DPL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Laying the table and eating together is a social form of daily life."
+  },
+  "K:sharp-and-dangerous-things": {
+   "rows": [
+    {
+     "id": "DPL.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names what can cut or burn and what one does: taking care of the body near tools."
+  },
+  "K:sleep-play": {
+   "rows": [
+    {
+     "id": "DPL.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.M2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sleep and active play help the body: rest and movement as the ground for well-being."
+  },
+  "K:space-bubble": {
+   "rows": [
+    {
+     "id": "DPL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking before touching and stopping at \"stop\" is attention to how another feels and acting with respect."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "DPL.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Brushing morning and evening is hygiene and care for the body."
+  },
+  "K:trusted-adults": {
+   "rows": [
+    {
+     "id": "DPL.1.M2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing which adults help is part of safe bonds; no conflict or feeling is worked on."
+  },
+  "P:bonfire-distance": {
+   "rows": [
+    {
+     "id": "DPL.5.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Staying outside the rope lets the child take part in life outdoors round a fire with adults."
+  },
+  "P:movement-course": {
+   "rows": [
+    {
+     "id": "DPL.4.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child plans a course of three to five ways to move and goes through it."
+  },
+  "P:mushroom-show-an-adult": {
+   "rows": [
+    {
+     "id": "DPL.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Look, show an adult, never taste, wash hands: how one acts with what grows in the forest."
+  },
+  "P:real-and-made-up-bodies": {
+   "rows": [
+    {
+     "id": "DPL.4.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.M1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Real bodies have many shapes; the child says what it likes about its own and grows at home in it."
+  },
+  "P:safe-at-the-water": {
+   "rows": [
+    {
+     "id": "DPL.5.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An adult within reach and a life jacket make life at the beach and jetty possible; the page is about safety only."
+  },
+  "K:act-out-verbs": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tiptoeing, marching and stomping show fine differences of meaning with word and body."
+  },
+  "K:all-about-me-personal": {
+   "rows": [
+    {
+     "id": "DPL.1.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A self-portrait with favourite things and skills is exploring who one is."
+  },
+  "K:ask-for-help": {
+   "rows": [
+    {
+     "id": "DPL.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing whom to ask and what to say puts a need into words in different situations."
+  },
+  "K:beginning-sounds": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing the first sound of a word is play with the sounds of language."
+  },
+  "K:bilingual-cards": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One picture with its word in two languages brings the languages of the homes side by side."
+  },
+  "K:book-parts": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the cover, the title and the author leads into the world of books."
+  },
+  "K:category-sort": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting pictures under a common name builds words and orders the surrounding world."
+  },
+  "K:character-feelings": {
+   "rows": [
+    {
+     "id": "DPL.6.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells how a character feels and what shows it: feeling with another through a story."
+  },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "DPL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children see a puppet play and tell who says what: a meeting with the stage."
+  },
+  "K:class-thank-you-note": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Everybody gives an idea to a real thank-you note and sees it written."
+  },
+  "K:class-tools": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children use the calendar and the job chart on the wall: signs that carry a message."
+  },
+  "K:count-syllables": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Clapping the syllables of a word is play with language."
+  },
+  "K:describe-and-say-more": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Describing a thing and adding one more detail widens words and sentences."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells, an adult writes it down and reads it back: thought becomes speech and writing."
+  },
+  "K:fact-text-key-details": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Listening to a short fact text and talking about its picture is reading aloud with talk."
+  },
+  "K:finish-the-rhyme": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ending a rhyme and making one's own is play with language."
+  },
+  "K:follow-steps-in-order": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Doing two or three spoken steps in order shows understanding of speech."
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "DPL.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Greeting, telling one's name and inviting to play are the first words of a relation."
+  },
+  "K:how-many-words": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One clap for each word of a sentence is listening to the form of speech."
+  },
+  "K:keep-a-conversation-going": {
+   "rows": [
+    {
+     "id": "DPL.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking, answering and asking again is taking turns to speak and to listen."
+  },
+  "K:label-first-sounds": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Writing the first letter of a word is ahead of the curiosity about letters the plan speaks of."
+  },
+  "K:left-to-right": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Following the print with a finger while it is read shows how a book works."
+  },
+  "K:listen-and-follow-directions": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Carrying out directions with colour, size and place is understanding speech."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "DPL.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Listening closely to noises trains the sense of hearing."
+  },
+  "K:make-the-sentence-longer": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Adding where and when to a sentence is building sentences."
+  },
+  "K:my-new-words": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words from a book read aloud are understood and used in play."
+  },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "DPL.3.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each child tells one thing that happened and how it felt."
+  },
+  "K:numbered-steps-how-to": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Numbers and pictures that show an order are writing and symbols with a use."
+  },
+  "K:one-rhyme-two-ways": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying a rhyme in two forms and hearing the difference is play with language."
+  },
+  "K:onset-rime-blend": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Melting a sound with the rest of a word is close listening beyond most three- to five-year-olds."
+  },
+  "K:opinion-favorite-why": {
+   "rows": [
+    {
+     "id": "DPL.3.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what it likes best and why: a thought put into words."
+  },
+  "K:opposites": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Big and small, wet and dry are the pairs of relations the annex names."
+  },
+  "K:period-or-question-mark": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Marks at the end of a sentence are school reading; at this age they only wake a question."
+  },
+  "K:place-words": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In, under, between and behind are pairs like the annex's \"over/under\"."
+  },
+  "K:posters-persuade": {
+   "rows": [
+    {
+     "id": "DPL.6.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling what a poster wants from us is a first step to finding one's way among messages."
+  },
+  "K:pre-writing-strokes": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Lines, waves and loops train the hand that will write; they give no meeting with writing yet."
+  },
+  "K:predict-and-find-clues": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Guessing from the cover and listening for clues is reading aloud with talk."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children find writing on signs and packages and write a list in their own way."
+  },
+  "K:push-the-sounds": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Splitting a word into every sound belongs to the børnehaveklasse; here it prepares by listening."
+  },
+  "K:read-picture-book": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Joining in with the repeated line of a first book is being at home in a book."
+  },
+  "K:real-life-word-connections": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.M1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding soft and noisy things in the room ties words to the world."
+  },
+  "K:retell-beginning-middle-end": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children hear a story and tell it again in order."
+  },
+  "K:rhyme": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing which words rhyme is play with language."
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Clapping the beat of a rhyme joins language, song and body."
+  },
+  "K:same-or-different-words": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing whether two words are the same trains the ear for how words are said."
+  },
+  "K:same-tale-two-languages": {
+   "rows": [
+    {
+     "id": "DPL.6.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A known tale is recognised in another language: the languages of others count."
+  },
+  "K:say-it-right": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The forms are English; saying words in their right form aloud is useful with Danish words."
+  },
+  "K:say-what-i-did": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling what one will do, is doing and has done puts action into sentences."
+  },
+  "K:say-who": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Han, hun, vi and de are the small words sentences are built with."
+  },
+  "K:share-and-celebrate": {
+   "rows": [
+    {
+     "id": "DPL.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Showing one's page and saying what one likes in a friend's gives self-worth and a place in the group."
+  },
+  "K:spoken-written-words": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One written word for each spoken one answers a child's question about writing."
+  },
+  "K:story-questions": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking and answering who and where about a story read aloud is talk about a book."
+  },
+  "K:story-sequencing": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Putting the pictures of a story in order shows that it was understood."
+  },
+  "K:story-that-repeats": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child joins in with the refrain of a tale and says who comes next."
+  },
+  "K:syllable-blend-take-away-swap": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting syllables together and swapping one is play with language."
+  },
+  "K:tale-characters": {
+   "rows": [
+    {
+     "id": "DPL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The wolf, the fox and the witch are met as figures of literature."
+  },
+  "K:talk-rules": {
+   "rows": [
+    {
+     "id": "DPL.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The group agrees on listening and waiting and keeps to it: turns to speak and to listen."
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "DPL.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Explaining a game so that others can join makes its rules clear."
+  },
+  "K:tell-an-experience": {
+   "rows": [
+    {
+     "id": "DPL.3.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling the group in order about something one has done."
+  },
+  "K:two-words-make-one": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Regn + jakke = regnjakke: play with words, and Danish is full of compounds."
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "DPL.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A whisper beside a sleeping baby and a calling voice outdoors fit talk to the situation."
+  },
+  "K:ways-of-speaking": {
+   "rows": [
+    {
+     "id": "DPL.6.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People speak the same language in different ways and every way is good: respect for others."
+  },
+  "K:ways-to-send-a-message": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A note, a call or a drawing carries a message, and the child sends its own."
+  },
+  "K:what-to-share-online": {
+   "rows": [
+    {
+     "id": "DPL.6.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What is fine to share and when one asks first is acting rightly towards oneself and others."
+  },
+  "K:whole-body-listening": {
+   "rows": [
+    {
+     "id": "DPL.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Listening with eyes, ears and a quiet body is being in the listening position."
+  },
+  "K:word-picture-match": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading a word for a picture comes after the curiosity the plan asks for."
+  },
+  "K:word-sentence-tracing": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tracing words is ahead of the plan; the pencil and the letters are met."
+  },
+  "K:write-for-a-reason": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A card, a sign or a list with marks and letters is play with writing that says something."
+  },
+  "K:write-my-name": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The own name is the first writing most children ask about."
+  },
+  "P:carnival-word-cards": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming the things of a feast on cards widens the vocabulary."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children hear a legend about helping and put it in order; Mortensaften is kept with a meal in Denmark."
+  },
+  "P:song-in-pictures": {
+   "rows": [
+    {
+     "id": "DPL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A singing game is sung, played and put in order in pictures."
+  },
+  "2:share-and-group": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Dealing out equally is met with real things; the written groups belong to school."
+  },
+  "K:before-after-back": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The number before and after asks for a sure number row, which most children reach later."
+  },
+  "K:colour-by-number": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading numerals as a key uses symbols; no amount is met."
+  },
+  "K:compare-groups": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "More, fewer and the same number are the annex's \"mange/få\"."
+  },
+  "K:compare-size-extremes": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the biggest and the tallest uses a sense of size."
+  },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing two lengths with a paper strip investigates size."
+  },
+  "K:conservation": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A row and a scattered group of the same number: what changes an amount and what does not."
+  },
+  "K:count-how-many": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting a small set and saying its number is experimenting with amounts."
+  },
+  "K:count-out-n": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Taking exactly as many as the number says works with amounts from the other side."
+  },
+  "K:count-to-30": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting aloud together practises the number words; no amount is met."
+  },
+  "K:dot-to-dot-sequence": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Joining numbered dots needs numerals a child of the band is only beginning to know."
+  },
+  "K:draw-shapes": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing named shapes by corners and sides comes after building and finding them."
+  },
+  "K:faces-of-solids": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Printing with a box and a can shows which flat shape hides in a solid: work with form."
+  },
+  "K:heavy-light": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Which is heavier: \"tung/let\" is named in the annex."
+  },
+  "K:make-a-picture-graph": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting each kind and setting it up in a picture puts order into what one saw."
+  },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.M1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One number for each jump joins counting and movement."
+  },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Steps forward and back on a number track are amounts in a game with rules."
+  },
+  "K:my-day": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Morning, afternoon and night give the day its order; the course of the year starts here."
+  },
+  "K:name-solid-shapes": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ball, box and can are found in real things: work with form."
+  },
+  "K:number-bonds-k": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Splitting a number to 10 on paper is ahead of the band; small amounts are met."
+  },
+  "K:numeral-formation": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Writing numerals is ahead of the plan; the symbols are met."
+  },
+  "K:one-more-one-less": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Adding one and taking one away with things is experimenting with amounts."
+  },
+  "K:one-to-one": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One cup for each teddy compares two groups before number words are needed."
+  },
+  "K:order-by-size": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting things from smallest to biggest is ordering by size."
+  },
+  "K:ordinal-position": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "First, second and third tell a place in a line."
+  },
+  "K:patterns": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding and continuing the rule of a row is a beginning sense of regularity."
+  },
+  "K:patterns-around-us": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children find patterns on fences and jumpers and tell them from rows without a rule."
+  },
+  "K:plan-count-measure": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One cup for each child and the dot card of a recipe are amounts in daily life."
+  },
+  "K:position-words": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Over, under and beside describe space; \"over/under\" is named in the annex."
+  },
+  "K:scene-search": {
+   "rows": [
+    {
+     "id": "DPL.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Searching a busy scene gives a moment of concentration and words for what one finds."
+  },
+  "K:shape-naming": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming circle, triangle and square in any position works with form."
+  },
+  "K:subitize": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seeing at a glance how many is the inborn sense of number the annex speaks of."
+  },
+  "K:take-away": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Taking some away and counting the rest is experimenting with amounts."
+  },
+  "K:which-holds-more": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children pour and find out by trying which container holds more."
+  },
+  "P:advent-wreath-count": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One more candle each Sunday: a small amount that grows."
+  },
+  "P:bird-table-count": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting birds at two tables and finding the most."
+  },
+  "P:boot-pairs": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the boot that matches by colour, pattern and marks is putting like with like."
+  },
+  "P:build-like-the-picture": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building with real blocks after a picture and saying what lies over and under."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding and colouring the mirrored half of a mask works with space and form."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Continuing the pattern of an egg and designing one finds and makes a rule."
+  },
+  "P:flower-wreath-pattern": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Continuing the flowers round a wreath finds the rule of a row."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting up to five things and comparing two baskets."
+  },
+  "P:how-many-are-we": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting the children who are here today: everybody is one of the group."
+  },
+  "P:kitchen-lab": {
+   "rows": [
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting after a picture recipe and comparing weights on a balance is an investigation in the kitchen."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Continuing a row of lanterns and making up one's own finds and makes a rule."
+  },
+  "P:lucia-procession-count": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting one to five candles in the Lucia procession, a custom of Danish day care too."
+  },
+  "P:nature-pattern-mat": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A pattern laid with real cones, leaves and stones is mathematics with natural materials."
+  },
+  "P:tree-coming-down": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Some ornaments are taken down and the rest are counted."
+  },
+  "K:animal-babies": {
+   "rows": [
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Matching young animals and parents gives knowledge and names of living things."
+  },
+  "K:animal-food": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who eats plants, who eats animals: the first link of a food chain."
+  },
+  "K:animal-groups-homes": {
+   "rows": [
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pets, farm animals and wild animals and where they live."
+  },
+  "K:animal-home": {
+   "rows": [
+    {
+     "id": "DPL.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building a home that gives an animal what it needs joins its needs and its place."
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Stores, winter sleep or flight: animals and the course of the year."
+  },
+  "K:autumn-finds-sort": {
+   "rows": [
+    {
+     "id": "DPL.5.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children collect leaves and cones outside and sort them by tree or shape."
+  },
+  "K:boat-compare": {
+   "rows": [
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting how many coins each boat holds compares two trials."
+  },
+  "K:boat-test": {
+   "rows": [
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building a boat, testing it and changing it: own investigation and construction."
+  },
+  "K:build-instruments": {
+   "rows": [
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A drum from a pot and a shaker from a can: things used again and tried for their sound."
+  },
+  "K:build-towers-bridges": {
+   "rows": [
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building, testing what makes it stand and trying again."
+  },
+  "K:caring-for-animals": {
+   "rows": [
+    {
+     "id": "DPL.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Look, do not squeeze, put it back: how one treats living things."
+  },
+  "K:day-night": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What belongs to the day and what to the night: a phenomenon of the sky."
+  },
+  "K:electricity-detectives": {
+   "rows": [
+    {
+     "id": "DPL.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding what uses electricity and how to save it is thinking about resources."
+  },
+  "K:five-senses": {
+   "rows": [
+    {
+     "id": "DPL.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child knows with what it sees, hears, smells, tastes and feels, and tries it."
+  },
+  "K:flashlight-shadows": {
+   "rows": [
+    {
+     "id": "DPL.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Moving a toy towards a torch and watching the shadow grow: light, cause and effect."
+  },
+  "K:fruit-vegetable": {
+   "rows": [
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Root, leaf or fruit: which part of the plant we eat."
+  },
+  "K:garden-minibeasts": {
+   "rows": [
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Watching small animals with a magnifier and counting their legs."
+  },
+  "K:harvest-festival": {
+   "rows": [
+    {
+     "id": "DPL.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Whether food grew in the ground, on a tree or in the field; høsttakkefest is little known to Danish children."
+  },
+  "K:human-body": {
+   "rows": [
+    {
+     "id": "DPL.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.M2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming the parts of the body and how many there are of each."
+  },
+  "K:kita-garden": {
+   "rows": [
+    {
+     "id": "DPL.5.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children sow, water and watch their bed: an experience over weeks with growing things."
+  },
+  "K:light-helps-us-see": {
+   "rows": [
+    {
+     "id": "DPL.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Trying what one can see in bright, dim and no light."
+  },
+  "K:living-nonliving": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sorting into living and not living puts order into the world."
+  },
+  "K:moon-watch": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Looking at the moon on several evenings and drawing it."
+  },
+  "K:natural-made": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sorting what nature and what people made."
+  },
+  "K:observe-rocks": {
+   "rows": [
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Describing stones by size, shape and surface."
+  },
+  "K:plant-needs": {
+   "rows": [
+    {
+     "id": "DPL.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A plant needs water and light: a connection in nature."
+  },
+  "K:predict-and-observe": {
+   "rows": [
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying what one thinks, looking and drawing what happened is investigating."
+  },
+  "K:push-pull": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Push and pull are a pair of words for what sets things going."
+  },
+  "K:rain-gauge": {
+   "rows": [
+    {
+     "id": "DPL.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading a rain gauge and comparing days observes the weather."
+  },
+  "K:ramp-to-target": {
+   "rows": [
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building a ramp, testing and changing it until the ball hits."
+  },
+  "K:recycling": {
+   "rows": [
+    {
+     "id": "DPL.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which bin each thing goes in: how one treats resources."
+  },
+  "K:scientist-tools": {
+   "rows": [
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A magnifier, a balance and a measuring cup are used to find something out."
+  },
+  "K:seasons": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The four seasons in order: the course of the year."
+  },
+  "K:seed-journal": {
+   "rows": [
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Watching a bean grow and drawing it from day to day."
+  },
+  "K:sink-float": {
+   "rows": [
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A guess, a trial and two groups: what floats and what sinks."
+  },
+  "K:slippery-or-rough": {
+   "rows": [
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Guessing and testing how far a block slides finds what makes the difference."
+  },
+  "K:snow-ice-melt": {
+   "rows": [
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children guess where snow melts fastest, look after a while and find the reason."
+  },
+  "K:sun-warms": {
+   "rows": [
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Feeling that the sunny side is warmer than the shade."
+  },
+  "K:uses-of-rocks-soil-water": {
+   "rows": [
+    {
+     "id": "DPL.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What people use stone, soil and water for: the resources of nature."
+  },
+  "K:we-found-out": {
+   "rows": [
+    {
+     "id": "DPL.1.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The children's own question is looked up and the answer drawn."
+  },
+  "K:weather-ready": {
+   "rows": [
+    {
+     "id": "DPL.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Clothes that fit the weather, so that one can be outdoors in it."
+  },
+  "K:weather-temperature": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A week of weather is observed and kept in symbols."
+  },
+  "K:what-things-are-for": {
+   "rows": [
+    {
+     "id": "DPL.5.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing what a spade or a tap is for comes before building and mending."
+  },
+  "K:wind-watch": {
+   "rows": [
+    {
+     "id": "DPL.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A streamer shows day by day how the wind blows."
+  },
+  "P:baking-steps": {
+   "rows": [
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Baking for Christmas in the right order; which custom it belongs to is for the talk around it."
+  },
+  "P:be-seen": {
+   "rows": [
+    {
+     "id": "DPL.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reflectors and light clothes in the dark: taking care of oneself, and light that comes back."
+  },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Which birds leave and which stay at the bird table: species and the course of the year."
+  },
+  "P:caterpillar-to-butterfly": {
+   "rows": [
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "From egg to butterfly in order: a connection in nature."
+  },
+  "P:dressing-order": {
+   "rows": [
+    {
+     "id": "DPL.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pants before trousers before shoes: order and looking after oneself."
+  },
+  "P:fire-brigade-kit": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words for the work of the fire brigade, which children gladly play afterwards."
+  },
+  "P:forest-bingo": {
+   "rows": [
+    {
+     "id": "DPL.5.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children look for cone, moss and beetle on a day in the forest."
+  },
+  "P:peel-to-soil": {
+   "rows": [
+    {
+     "id": "DPL.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Peel becomes soil and plastic does not: a cycle, and what one's act leads to."
+  },
+  "P:reindeer-year": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The seasons of an animal; Danish children meet the red deer and roe deer, not reindeer."
+  },
+  "P:snow-tracks": {
+   "rows": [
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who walked here? The child concludes from a track."
+  },
+  "K:feelings": {
+   "rows": [
+    {
+     "id": "DPL.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading feelings in faces and naming one's own."
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "DPL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two children feel differently about one moment, and one chooses what helps."
+  },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "DPL.2.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.2.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Small stories about friendship and tenderness give words for relations."
+  },
+  "K:keep-trying": {
+   "rows": [
+    {
+     "id": "DPL.1.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "\"Ikke endnu\" and \"jeg prøver på en anden måde\": perseverance after something went wrong."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "DPL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children tell the rules of their day and agree on a new one together."
+  },
+  "K:plan-do-review": {
+   "rows": [
+    {
+     "id": "DPL.1.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing what to play, planning it and telling how it went."
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "DPL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.M2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Putting common things back where they live is part of being many together."
+  },
+  "K:solve-a-toy-problem": {
+   "rows": [
+    {
+     "id": "DPL.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two friends want one toy and find a fair way by talking."
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "DPL.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How words feel to the one who hears them."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "DPL.1.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children wonder about friendship, fear and the wind and listen to each other's thoughts."
+  },
+  "K:birds-eye-view": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How a thing looks from above works with space."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "DPL.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children vote on something in their own day and keep to the decision."
+  },
+  "K:choosing-one-thing": {
+   "rows": [
+    {
+     "id": "DPL.1.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing one and giving up the other is learning to prioritise."
+  },
+  "K:class-rules": {
+   "rows": [
+    {
+     "id": "DPL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells which act follows a rule and how the rule helps everybody."
+  },
+  "K:class-vote": {
+   "rows": [
+    {
+     "id": "DPL.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One vote each, counted together: a democratic process."
+  },
+  "K:community-helpers": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words for the work of people nearby; the plan does not name occupations."
+  },
+  "K:family-traditions": {
+   "rows": [
+    {
+     "id": "DPL.6.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children tell about the customs of their family and hear those of others."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "DPL.6.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Symbols of feasts of different families are matched and talked about."
+  },
+  "K:food-from-around-the-world": {
+   "rows": [
+    {
+     "id": "DPL.6.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "People eat with fork, chopsticks or hands, and every way is right."
+  },
+  "K:goods-and-services": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Making things or helping others is work; the plan has no line on it."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "DPL.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Seeing who needs help and what helps."
+  },
+  "K:hot-cold-places": {
+   "rows": [
+    {
+     "id": "DPL.5.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People dress and live differently where it is hot or cold; not yet an experience with nature here."
+  },
+  "K:how-needs-and-wants-are-met": {
+   "rows": [
+    {
+     "id": "DPL.5.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Growing, sewing, mending and saving show that one need not buy everything."
+  },
+  "K:land-and-water": {
+   "rows": [
+    {
+     "id": "DPL.5.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Land and sea on a globe are words for the earth; no nature of one's own is met."
+  },
+  "K:long-ago-today": {
+   "rows": [
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Old and new things that do the same work wake a feeling for how grandparents lived."
+  },
+  "K:many-answers-to-big-questions": {
+   "rows": [
+    {
+     "id": "DPL.6.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Religious and non-religious families answer one question differently, and the child adds its thought."
+  },
+  "K:many-kinds-of-families": {
+   "rows": [
+    {
+     "id": "DPL.6.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Families come in many kinds and every one is a family."
+  },
+  "K:me-and-a-friend": {
+   "rows": [
+    {
+     "id": "DPL.1.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What I share with a friend and what is different, and both are good."
+  },
+  "K:neighborhood-map": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A map from above with picture signs joins space and symbols."
+  },
+  "K:pretend-bakery": {
+   "rows": [
+    {
+     "id": "DPL.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children try the parts of baker and customer in play."
+  },
+  "K:repair-not-throw-away": {
+   "rows": [
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Mending a thing and making something new from an old one, as the annex says."
+  },
+  "K:right-of-public-access": {
+   "rows": [
+    {
+     "id": "DPL.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Do not disturb, do not destroy, leave no litter; the Danish rules of access must replace the Swedish ones."
+  },
+  "K:rights-of-every-child": {
+   "rows": [
+    {
+     "id": "DPL.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The rights every child has give values one can act by."
+  },
+  "K:sami-national-day": {
+   "rows": [
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The day of another Nordic people; content only from Sami sources."
+  },
+  "K:school-helpers": {
+   "rows": [
+    {
+     "id": "DPL.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who works in our house and what one can ask them."
+  },
+  "K:songs-from-around-the-world": {
+   "rows": [
+    {
+     "id": "DPL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A song from another country is sung and followed in pictures."
+  },
+  "K:take-turns-share": {
+   "rows": [
+    {
+     "id": "DPL.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Taking turns and sharing are told from acts that are not kind."
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "DPL.2.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Toys and colours are for everybody: fair to girls and boys."
+  },
+  "K:town-and-country": {
+   "rows": [
+    {
+     "id": "DPL.5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What belongs to the town and what to the country gives words for places one can visit."
+  },
+  "K:transport-flying": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Vehicles are sorted by where they move: land, water, air."
+  },
+  "K:what-is-this-place-like": {
+   "rows": [
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hill, lake, beach and forest: kinds of nature and their names."
+  },
+  "P:our-flag": {
+   "rows": [
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The flag is Swedish; a Danish page has Dannebrog and the birthday table."
+  },
+  "P:pictures-of-the-great": {
+   "rows": [
+    {
+     "id": "DPL.6.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.12",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.1.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children draw what they think of when they look at the sky and what is precious to them."
+  },
+  "K:mazes": {
+   "rows": [
+    {
+     "id": "DPL.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Looking for the way asks for concentration and gives a little practice with space."
+  },
+  "K:picture-signs-for-order": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Picture signs on boxes tell where each thing belongs."
+  },
+  "K:same-different-visual": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the twins and the one that differs puts like with like."
+  },
+  "K:shadow-closure": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing a thing by its shape only trains the eye for form."
+  },
+  "K:spot-the-difference": {
+   "rows": [
+    {
+     "id": "DPL.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Comparing two pictures gives concentration and something to talk about."
+  },
+  "K:what-is-missing": {
+   "rows": [
+    {
+     "id": "DPL.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A memory game with concentration and words for the things."
+  },
+  "P:my-coat-hook": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One's own picture mark is a first sign that carries a name: here I belong."
+  },
+  "K:film-storyboard": {
+   "rows": [
+    {
+     "id": "DPL.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children plan their own small film picture by picture."
+  },
+  "1:habit-to-grow": {
+   "rows": [
+    {
+     "id": "DPL.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing one habit to grow needs an overview most children get in school."
+  },
+  "1:say-no-go-tell": {
+   "rows": [
+    {
+     "id": "DPL.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Say no, go away, tell an adult: one way to handle an unsafe situation."
+  },
+  "K:bug-bites-and-head-lice": {
+   "rows": [
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Not sharing brushes and hats is hygiene; the biting bugs of the page are not Danish."
+  },
+  "K:bullying-say-stop-help-tell": {
+   "rows": [
+    {
+     "id": "DPL.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Say stop, walk away, tell, help the other: ways through a conflict."
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "DPL.2.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.12",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children who learn with more time, a wheelchair or a hearing aid belong and are waited for."
+  },
+  "K:food-allergies-keep-friends-safe": {
+   "rows": [
+    {
+     "id": "DPL.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Not sharing food with a friend who has an allergy is acting for another."
+  },
+  "K:foods-that-help-me-grow": {
+   "rows": [
+    {
+     "id": "DPL.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What food does for the body; the food groups must follow De officielle Kostråd."
+  },
+  "K:germ-busters": {
+   "rows": [
+    {
+     "id": "DPL.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "When one washes hands and how: hygiene."
+  },
+  "K:germs-spread-vaccines-help": {
+   "rows": [
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How illness travels explains why one washes; the vaccine is a matter for parents and doctor."
+  },
+  "K:screen-feels-bad-get-help": {
+   "rows": [
+    {
+     "id": "DPL.6.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Stopping and telling an adult when a screen feels bad."
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "DPL.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A week of sleep and movement and how the body felt."
+  },
+  "K:visit-the-doctor": {
+   "rows": [
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who helps when something hurts makes the doctor's visit safe."
+  },
+  "K:water-and-just-right-portions": {
+   "rows": [
+    {
+     "id": "DPL.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drinking water and eating until one is full is nutrition."
+  },
+  "K:what-makes-a-grown-up-trusted": {
+   "rows": [
+    {
+     "id": "DPL.1.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a safe adult does belongs to bonds between children and adults."
+  },
+  "1:retell-and-lesson": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Retelling a story is reached here; its lesson is for older children."
+  },
+  "K:author-illustrator-story": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who wrote the words and who drew the pictures of a book."
+  },
+  "K:author-illustrator-fact-book": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children learn that people make fact books too; the page asks more than curiosity."
+  },
+  "K:author-study": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Several books by one author and what the group thinks of them."
+  },
+  "K:books-screens-sounds": {
+   "rows": [
+    {
+     "id": "DPL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A story as a book, as sound or as film."
+  },
+  "K:category-odd-one-out": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Which one does not belong, and why: order and words."
+  },
+  "K:choose-a-book-and-read": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses a book itself and looks at it in peace."
+  },
+  "K:class-research-plan": {
+   "rows": [
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The group chooses a question and how to find out."
+  },
+  "K:compare-two-stories": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Comparing two stories point by point is ahead of the band; both are heard and talked about."
+  },
+  "K:decorate-a-word": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A word drawn so that its picture shows what it means."
+  },
+  "K:fact-book-or-story-book": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Books that tell stories and books that tell facts."
+  },
+  "K:fact-text-main-topic": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying what a whole text is about comes after talk about its pictures."
+  },
+  "K:fairy-tale-fable-rhyme": {
+   "rows": [
+    {
+     "id": "DPL.6.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The kinds are for school; the tale and the rhyme themselves are met."
+  },
+  "K:feel-with-a-character": {
+   "rows": [
+    {
+     "id": "DPL.6.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How a character feels, shown with one's own face, and when I felt so."
+  },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A rhyme for five fingers: language in the hand."
+  },
+  "K:first-then": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What comes first and what next in a change."
+  },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "DPL.6.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Whether a picture is true is hard before school; the talk about it begins."
+  },
+  "K:letter-identification": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling look-alike letters apart comes later than asking about them."
+  },
+  "K:letter-case": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Capital and small letters belong to the børnehaveklasse."
+  },
+  "K:letter-formation": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tracing letters is no aim of the dagtilbud; the pencil and the letters are met."
+  },
+  "K:letter-or-word": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a letter and what a word is, is asked by some children and learnt in school."
+  },
+  "K:listen-to-an-explanation": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears how a game goes and says what it will do first."
+  },
+  "K:long-and-short-words": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping two words and hearing which is longer."
+  },
+  "K:look-back-on-a-talk": {
+   "rows": [
+    {
+     "id": "DPL.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Looking back at one's own part in a talk is a step beyond taking turns."
+  },
+  "K:make-a-list": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A list with drawings, marks and first letters, read out to someone."
+  },
+  "K:make-the-sounds": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What lips and tongue do when a sound is said: pronunciation, with Danish sounds."
+  },
+  "K:my-favourite-media": {
+   "rows": [
+    {
+     "id": "DPL.6.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children show books, audio plays and films they like and listen to each other."
+  },
+  "K:my-own-message": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drawings, marks and letters of one's own, and what they mean."
+  },
+  "K:new-word-in-a-story": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking what a new word in a story means."
+  },
+  "K:new-word-in-a-fact-text": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking what a new word in a fact text means and finding its picture."
+  },
+  "K:opinions-i-hear": {
+   "rows": [
+    {
+     "id": "DPL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.M2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What others think of a story, and who thinks the same."
+  },
+  "K:pictures-and-text": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Joining single sentences to pictures is closer listening than the band asks."
+  },
+  "K:pictures-and-words": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Each part of a story heard finds its picture."
+  },
+  "K:problem-and-solution": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What the problem of a story was and how it was solved."
+  },
+  "K:real-or-made-up": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What can really happen and what only happens in a story."
+  },
+  "K:same-syllable": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing the same syllable in two words is play with language."
+  },
+  "K:say-close-sounds": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing and saying two sounds that are close: pronunciation."
+  },
+  "K:say-when": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Yesterday, today and tomorrow heard in the verb."
+  },
+  "K:singular-plural": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One and many: the Danish forms (bil, biler; hus, huse; sko, sko) said aloud."
+  },
+  "K:small-moment-draw-write": {
+   "rows": [
+    {
+     "id": "DPL.3.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One small moment is told, drawn and written with an adult."
+  },
+  "K:sound-position": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where in a word a sound stands is listening for the børnehaveklasse."
+  },
+  "K:segment-phonemes": {
+   "rows": [
+    {
+     "id": "DPL.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Splitting a word into every sound belongs to the børnehaveklasse."
+  },
+  "K:speak-clearly": {
+   "rows": [
+    {
+     "id": "DPL.3.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying \"jeg føler ... fordi ...\" so that the others can hear it."
+  },
+  "K:stay-on-topic": {
+   "rows": [
+    {
+     "id": "DPL.3.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling about one thing with an object in the hand."
+  },
+  "K:story-reminds-me-of": {
+   "rows": [
+    {
+     "id": "DPL.6.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A story reminds me of my own life."
+  },
+  "K:story-who-where": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Who a story is about and where it happens."
+  },
+  "K:text-layouts": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A letter, a recipe and a tale are known by their looks."
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "DPL.6.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Letters of one's name on a keyboard; a screen needs a professional reason in the law."
+  },
+  "K:types-of-texts": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling kinds of texts apart comes after meeting them."
+  },
+  "K:use-new-words-in-talk": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "New words of the theme are used in talk about a picture."
+  },
+  "K:watch-your-listeners": {
+   "rows": [
+    {
+     "id": "DPL.4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Faces show whether the others follow."
+  },
+  "K:why-read-why-write": {
+   "rows": [
+    {
+     "id": "DPL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Why one reads and why somebody wrote it."
+  },
+  "K:why-we-talk": {
+   "rows": [
+    {
+     "id": "DPL.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What talk is for: to ask, to explain, to make up after a quarrel."
+  },
+  "1:sort-three-groups": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting pictures into three groups."
+  },
+  "1:measure-length-units": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Measuring with cubes in a row comes after comparing two lengths."
+  },
+  "2:flat-or-solid": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Flat or solid: work with form."
+  },
+  "2:solids-in-real-life": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The names of prism and pyramid are for school; the shapes are found around the child."
+  },
+  "K:arrow-code-paths": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Arrows lead a figure through a grid: space and signs."
+  },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building with blocks step by step from a card."
+  },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Whether there are really more: checked by pairing."
+  },
+  "K:classify-count-kinds": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting a mixed picture and counting each kind."
+  },
+  "K:combine-groups": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two small groups are put together and counted."
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which rug is bigger: tiles counted, a first look at area."
+  },
+  "K:compare-capacity": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Which container holds most, tried with cups."
+  },
+  "K:compose-shapes": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pieces put together make a figure."
+  },
+  "K:count-and-mark": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting by touching each picture once."
+  },
+  "K:count-sides": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting sides comes after knowing the shape by its look."
+  },
+  "K:days-of-week": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The days of the week in order, with the song and what happens on each."
+  },
+  "K:dice-tally-which-more-often": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A die is rolled, tallied and compared: a game with amounts."
+  },
+  "K:estimate": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Guess how many and then count: sense of number."
+  },
+  "K:estimate-with-hands-and-feet": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How many feet long is the rug? Guess, then measure with the body."
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sharing up to ten things so that it is fair."
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing where a count goes wrong needs a sure number row."
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.M2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What shape comes out when the paper is folded and cut?"
+  },
+  "K:grows-along": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "When there are more to share, each piece is smaller."
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing with claps and a sand timer how long two things take."
+  },
+  "K:measurable-attributes": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How long, how heavy, how much it holds: words that come before measuring."
+  },
+  "K:measure-fair": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Measuring without gaps is a skill for school; size is met."
+  },
+  "K:measure-material-for-crafts": {
+   "rows": [
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Paper strips show how much is needed for a chain."
+  },
+  "K:mirror-image": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A mirror shows the other half of a picture."
+  },
+  "K:numbers-around-us": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "House number, bus and price tag: numbers that mean something."
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The water stays the same in the tall glass and in the wide one."
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pictures show what comes first and what next in the day."
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Doubling a recipe is met with real cups first."
+  },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How many sleeps are left: a first use of the calendar."
+  },
+  "K:tally-marks": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One mark for each thing one saw."
+  },
+  "K:two-more-two-fewer": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two more or fewer is ahead of the band; one more is met first."
+  },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A balance shows heavier, lighter and the same."
+  },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Over, under and beside are used to find the mistake."
+  },
+  "K:whole-and-half": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Half of an apple is met at the table; the drawn halves are for school."
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Nothing left is an amount too."
+  },
+  "1:animal-classes-coverings": {
+   "rows": [
+    {
+     "id": "DPL.5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Fur, feathers and scales can be felt and sorted; the classes are for school."
+  },
+  "1:plant-parts": {
+   "rows": [
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Root, stem, leaf and flower of a real plant."
+  },
+  "K:air-is-there": {
+   "rows": [
+    {
+     "id": "DPL.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A bag, a straw and a balloon show that air is something."
+  },
+  "K:animals-change-land": {
+   "rows": [
+    {
+     "id": "DPL.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An anthill or a molehill tells who has been at work."
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "DPL.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People and many animals grow in their mother's belly."
+  },
+  "K:boat-plan": {
+   "rows": [
+    {
+     "id": "DPL.5.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A drawn plan comes before the building that the goal asks for."
+  },
+  "K:boat-problem": {
+   "rows": [
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What must a boat be able to do?"
+  },
+  "K:body-in-motion": {
+   "rows": [
+    {
+     "id": "DPL.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A jointed paper figure shows how the body moves, and one does it oneself."
+  },
+  "K:body-needs": {
+   "rows": [
+    {
+     "id": "DPL.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a body needs to live: food, water, air."
+  },
+  "K:change-direction": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A bump sends the ball another way: cause and effect."
+  },
+  "K:compare-ramps": {
+   "rows": [
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two ramps are tried in the same way."
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How a crane lifts and where hinges are."
+  },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "DPL.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "From the sea to the plate: what we take from nature."
+  },
+  "K:follow-a-build-sheet": {
+   "rows": [
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A paper windmill after a picture plan."
+  },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "DPL.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How a chick grows in the egg and hatches: a connection in nature."
+  },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "DPL.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where milk, bread and egg begin."
+  },
+  "K:give-the-steps": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Building directions for a friend with place words."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "DPL.5.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What helps the earth and what harms it: beginning of sustainability."
+  },
+  "K:good-science-listeners": {
+   "rows": [
+    {
+     "id": "DPL.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Waiting for one's turn and asking \"hvordan ved du det?\"."
+  },
+  "K:home-for-minibeasts": {
+   "rows": [
+    {
+     "id": "DPL.5.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A shelter is built, and one watches who moves in."
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "DPL.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "From baby to old: how a body changes."
+  },
+  "K:inventions-and-scientists": {
+   "rows": [
+    {
+     "id": "DPL.5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Inventions help people; the persons named are for older children."
+  },
+  "K:joints-where-i-bend": {
+   "rows": [
+    {
+     "id": "DPL.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Where the body bends, found on oneself."
+  },
+  "K:keeps-water-out": {
+   "rows": [
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Which material keeps teddy dry?"
+  },
+  "K:magnets-push-and-pull": {
+   "rows": [
+    {
+     "id": "DPL.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What does a magnet pull? Guess and try."
+  },
+  "K:make-shade": {
+   "rows": [
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A roof that keeps the ice cube cold."
+  },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "DPL.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.M1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Eyes, ears, hands and nose outdoors, and the finest find."
+  },
+  "K:one-material-sinks-or-floats": {
+   "rows": [
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Wood, stone, plastic: what floats?"
+  },
+  "K:our-tree-through-the-year": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The same tree is visited in every season."
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "DPL.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hand and paw, mouth and beak: parts that do the same work."
+  },
+  "K:push-strength": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A harder push rolls the ball farther."
+  },
+  "K:safe-scientists": {
+   "rows": [
+    {
+     "id": "DPL.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Never taste, wash hands: how one investigates safely."
+  },
+  "K:see-through-or-not": {
+   "rows": [
+    {
+     "id": "DPL.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What light goes through and what not."
+  },
+  "K:sky-objects": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sun, earth, moon and stars: the solar system in small."
+  },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Where the sun stands in the morning and in the evening."
+  },
+  "K:water-liquid-or-solid": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Water, ice, snow and frost are sorted: what warm and cold do to water."
+  },
+  "K:what-a-model-shows": {
+   "rows": [
+    {
+     "id": "DPL.5.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a globe or a toy animal can show is a thought for school."
+  },
+  "K:what-dissolves": {
+   "rows": [
+    {
+     "id": "DPL.5.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sugar disappears, sand stays: a trial in a glass."
+  },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "DPL.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.M2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Heart, lungs and stomach: what the parts of the body do."
+  },
+  "K:what-travels": {
+   "rows": [
+    {
+     "id": "DPL.5.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How water, light and parcels reach a home."
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "DPL.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Storm and high water; the trembling earth is far from Danish children."
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "DPL.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What helps when the day goes differently."
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "DPL.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Was it an accident? And how to make it good again."
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "DPL.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling somebody what he or she does well."
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "DPL.2.M2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The same thing done in different ways, and that is good."
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "DPL.4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Face, voice and hands show what somebody means."
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "DPL.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Remembering the time together and saying goodbye."
+  },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.1.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What happens if I do this: a choice and its effect."
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "DPL.3.M2",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What one looks forward to and what one wonders about before the børnehaveklasse."
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "DPL.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A big thing made by a group that shares the work."
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "DPL.2.M1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What friends do for each other."
+  },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "DPL.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Stop, think, act, also when one has to wait."
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "DPL.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What happened and how it felt, and that another may feel otherwise."
+  },
+  "1:ask-someone-older": {
+   "rows": [
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A grandparent is asked about childhood; the questions need help before school."
+  },
+  "1:my-timeline": {
+   "rows": [
+    {
+     "id": "DPL.1.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pictures of one's own life in order; five steps on a line are for school."
+  },
+  "K:already-done-when": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What had already happened is hard language before school."
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "DPL.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "In Denmark 112 is the number for life in danger; practising what to say prepares it."
+  },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "DPL.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking the others their names and what they like."
+  },
+  "K:fair-for-everyone": {
+   "rows": [
+    {
+     "id": "DPL.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Fair or unfair, and how to make it fair."
+  },
+  "K:family": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.M1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Mor, far, mormor, farfar: the words for one's nearest."
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "DPL.6.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What people do in their free time: library, sport, garden."
+  },
+  "K:gym-course-on-paper": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.4.M1",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A course of over, under and through, told in words."
+  },
+  "K:homes-near-school": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Flat, house and farm: people live differently."
+  },
+  "K:months-and-birthdays": {
+   "rows": [
+    {
+     "id": "DPL.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The months in order and when each child has a birthday."
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "DPL.1.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.3.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How it can feel to move, and what comes along."
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "DPL.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Family, stue, sport: where I belong."
+  },
+  "K:my-left-my-right": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.4.M2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Left and right on oneself is learnt over years."
+  },
+  "K:near-and-far-in-a-picture": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What is near and what is far in a picture."
+  },
+  "K:our-country-on-the-map": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A map of one's country is a sign hard to grasp before school."
+  },
+  "K:our-place-long-ago": {
+   "rows": [
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The same square then and now needs a feeling for time most children get later."
+  },
+  "K:places-on-the-school-map": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A map of a house one knows is read by its signs with an adult."
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "DPL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which rule belongs at home, in the house or in the street."
+  },
+  "K:solve-it-in-six-steps": {
+   "rows": [
+    {
+     "id": "DPL.1.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Six steps are many; the group names a problem and chooses a way."
+  },
+  "K:special-places-of-faith": {
+   "rows": [
+    {
+     "id": "DPL.6.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Church, mosque and synagogue as places important to families."
+  },
+  "K:treasure-map-for-a-friend": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A map of the room and a cross where the treasure lies."
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "DPL.6.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Getting ready for the library or the museum and telling what one saw."
+  },
+  "K:yesterday-today-tomorrow": {
+   "rows": [
+    {
+     "id": "DPL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Yesterday, today and tomorrow with a picture week."
+  },
+  "1:secret-code": {
+   "rows": [
+    {
+     "id": "DPL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading a picture code is play with signs; writing one is for school."
+  },
+  "K:grid-copy": {
+   "rows": [
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Copying square by square needs an eye for space that is still growing."
+  },
+  "K:matrix-logic": {
+   "rows": [
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Each row holds one kind: order in two directions."
+  }
+ }
+}

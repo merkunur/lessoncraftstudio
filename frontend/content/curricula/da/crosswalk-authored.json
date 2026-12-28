@@ -3385,10 +3385,10 @@
    "rows": [
     {
      "id": "FAE.3.K1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Reading the signal and crossing in the right steps is the start of 'færdes sikkert i trafikken'; the list places the goal in years 1-3, so the K sheets prepare it.",
+   "why": "Reading the signal and crossing in the right steps is the start of 'færdes sikkert i trafikken'; the topic is obligatory from børnehaveklassen (folkeskoleloven § 7), so the K sheets already teach it.",
    "review": "author-all"
   },
   "1:food-groups": {
@@ -3459,10 +3459,10 @@
    "rows": [
     {
      "id": "BIL.3.K1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Drawing a figure and placing it in a scene is making 'plane ... billeder'; copying steps is technique, the scene is the expression.",
+   "why": "Drawing a figure and placing it in a scene is the start of making 'plane ... billeder'; billedkunst begins in 2. klasse (folkeskoleloven § 5).",
    "review": "author-all"
   },
   "2:drawing": {
@@ -9665,10 +9665,10 @@
    "rows": [
     {
      "id": "HIS.4.K1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "The child matches the things of a home a hundred years ago with those that do the same work now and compares what children did.",
+   "why": "The child matches the things of a home a hundred years ago with those that do the same work now. Historie begins in 3. klasse (folkeskoleloven § 5), so a page of 1. klasse prepares the goal.",
    "review": "new-1, read against the goal texts 2026-12-22"
   },
   "1:easter-story-and-customs": {
@@ -9995,10 +9995,10 @@
    "rows": [
     {
      "id": "HIS.4.K1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "The child sorts what was done in school a hundred years ago, today or both, draws the old classroom and writes what has become better and why.",
+   "why": "The child sorts what was done in school a hundred years ago, today or both and writes what has become better. Historie begins in 3. klasse (folkeskoleloven § 5); used in 3. klasse the page teaches the goal.",
    "review": "new-2, read against the goal texts and the pages 2026-12-22"
   },
   "2:five-national-minorities": {
@@ -12951,10 +12951,10 @@
    "rows": [
     {
      "id": "HIS.4.K1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "The child finds the things in a Dutch room of about 1900, pairs then with now, reads about two children of that time, compares and writes what it would miss.",
+   "why": "The child pairs then with now in a room of about 1900 and writes what it would miss. Historie begins in 3. klasse (folkeskoleloven § 5); the room is Dutch and must become a Danish one.",
    "review": "crosswalk-new-6, 2026-12-23"
   },
   "2:dutch-landscapes": {
@@ -13135,10 +13135,10 @@
    "rows": [
     {
      "id": "HIS.4.K1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "The child finds the things of a living room of 1965, pairs then with now, reads about a girl of that time and writes what was so before and is so now.",
+   "why": "The child finds the things of a living room of 1965 and writes what was so before and is so now. Historie begins in 3. klasse (folkeskoleloven § 5).",
    "review": "crosswalk-new-6, 2026-12-23"
   },
   "2:goods-on-a-journey": {

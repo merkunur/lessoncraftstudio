@@ -37,6 +37,26 @@
     "faelles-maal-sundhed": {
      "short": "Fælles Mål",
      "show": "area"
+    },
+    "faelles-maal-kristendomskundskab": {
+     "short": "Fælles Mål",
+     "show": "area"
+    },
+    "faelles-maal-uddannelse-og-job": {
+     "short": "Fælles Mål",
+     "show": "area"
+    },
+    "laereplan2018": {
+     "short": "Den pædagogiske læreplan",
+     "show": "area"
+    },
+    "laereplan2018-arts": {
+     "short": "Den pædagogiske læreplan",
+     "show": "area"
+    },
+    "laereplan2018-pe": {
+     "short": "Den pædagogiske læreplan",
+     "show": "area"
     }
    }
   },

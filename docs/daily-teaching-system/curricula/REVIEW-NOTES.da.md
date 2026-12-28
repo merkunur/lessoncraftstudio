@@ -15,3 +15,11 @@ Written by the reviewers of the crosswalk (`scripts/curricula/apply-review.js`).
 - Thinking-skills puzzles (mazes, sudoku, logic grids, spot the difference, analogies, secret code) have no goal and are left without rows, as are wants-and-needs and community helpers: the Danish primary years have no civics subject (samfundsfag starts in 8. klasse).
 - Health: 'four food groups' is not a Danish model; schools use De officielle Kostråd (and often the Y-tallerken). Joined handwriting (sammenbundet skrift) is not named in the binding text and many schools teach little of it, so the cursive points are only 'prepares'.
 - Things in the objective list that look wrong to me: MAT.3.O1 reads 'Elevene kan' where the official text has 'Eleven kan'; historie is shown as years 1-4 but the subject is taught from 3. klasse; færdselslære and sundheds- og seksualundervisning og familiekundskab are shown as years 1-3 but are obligatory topics from børnehaveklassen; billedkunst is shown as 'efter 3. klassetrin', where I expect the first goals efter 2. klassetrin; and the validity period ends on 2026-10-09, so it should be checked whether a newer bekendtgørelse has replaced BEK 1715 and 1716.
+
+## Resolved, da-c1, 28 December 2026 (answers to the last bullet above)
+
+- In force: BEK 1715 and 1716 of 30/12/2024 still hold (status Valid, text byte-identical to the registered one). The date 2026-10-09 was only the end date Retsinformation prints when the law behind them got a new consolidated text (LBK 870 of 29/09/2026). New fagplaner hold from 1 August 2027; drafts under `out/curricula/da/udkast-2027/`, not registered.
+- MAT.3.O1: the order itself prints "Elevene kan"; the wording stays as printed. A teacher's page writes "Eleverne kan".
+- Years follow folkeskoleloven §§ 5 and 7: historie 3.-4. (goal after 4.), billedkunst 2.-3., færdselslære and sundheds- og seksualundervisning og familiekundskab from børnehaveklassen (0.-3.). Billedkunst's first goals do stand "efter 3. klassetrin" in the order.
+- Added: kristendomskundskab (KRI.3), uddannelse og job (UJ.3, the third obligatory topic) and den pædagogiske læreplan (DPL.1-6, band P, BEK 968/2018).
+- The guiding færdigheds- og vidensområder the first bullet misses are listed in `stage-p/da/GUIDANCE-LINES.md` (not binding since 1 January 2025, so not in the registry).

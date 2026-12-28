@@ -1,0 +1,875 @@
+{
+ "$comment": "da-c1 (2026-12-28): teaching points of kindergarten and grades 1-3 -> the three competence goals of kristendomskundskab (KRI.3) and of uddannelse og job (UJ.3) after class 3 that they teach or prepare, with a one-line why. Read by scripts/curricula/build-da.js through dagtilbud-da.js addRows. The goals name Christianity, Bible stories and the folkekirke: points on other religions only prepare the talk about questions of life.",
+ "points": {
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children wonder together about friendship, fear and the wind and say what they think: a first talk about basic questions of life."
+  },
+  "K:many-answers-to-big-questions": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children hear how religious and non-religious families answer one big question and add their own thought."
+  },
+  "P:pictures-of-the-great": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing what one thinks of when one looks at the sky comes before talking about it with reasons."
+  },
+  "K:special-places-of-faith": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A church is met beside a mosque and a synagogue; what the folkekirke means in Denmark comes later."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Christmas and Easter are matched to their signs, not yet to what they tell of."
+  },
+  "K:family-traditions": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The customs of one's own family lead to the feasts of the Christian year and what they mean."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    },
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A legend about sharing one's cloak opens a talk about helping; it is no Bible story."
+  },
+  "K:fair-for-everyone": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Fair or unfair is an ethical question met in small scenes, without the question of life behind it."
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An accident or on purpose: a first ethical distinction in the child's own day."
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where a child comes from is a fact here; the wonder about life itself belongs to the subject."
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "From baby to old age: the ground for talking about birth and death."
+  },
+  "1:philosophical-circle": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children think about a question without one right answer, give a reason and listen to others."
+  },
+  "1:how-the-world-began": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Four answers to how the world began are heard and wondered about; the biblical one is one of them."
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children think about what is right to do and find an ending that is good for others: ethics by example."
+  },
+  "1:christmas-story": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The Christmas story of the Bible is put in order and told."
+  },
+  "1:easter-story-and-customs": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Easter story is told in order and told apart from the customs: a central event of Christianity. The customs must be the Danish ones."
+  },
+  "1:noah-story": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The story of Noah is retold with what the rainbow means in it."
+  },
+  "1:lost-sheep": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The parable of the lost sheep is retold and children say what it tells."
+  },
+  "1:church-in-our-place": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The parts of a church are named and what they are used for: font, altar, pulpit in the local church."
+  },
+  "1:ramadan-and-eid": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Another religion is met through one family; the Danish goal after class 3 asks for Christianity, so this widens the talk about faith."
+  },
+  "1:the-crying-camel": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An Islamic story about being good to animals asks an ethical question."
+  },
+  "1:siddhartha-and-the-swan": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "To whom does the swan belong? An ethical question in a Buddhist story, with a reason."
+  },
+  "1:festivals-of-the-year": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The feasts of the year in order give the frame for the Christian ones."
+  },
+  "1:advent-lucia-christmas": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What belongs to Advent, Lucia and Christmas as customs; what is celebrated is told in the Christmas story."
+  },
+  "1:advent-nikolaus": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The days of Advent and Christmas in order; the Danish year has no Nikolaus day."
+  },
+  "1:family-celebrations-traditions": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How two families keep a feast and what a tradition is."
+  },
+  "2:bible-stories-order": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Well-known Bible stories are put in order, the Creation and Noah's ark among them, and drawn."
+  },
+  "2:abraham-three-religions": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The story of Abraham is retold; that Jews and Muslims tell it too widens it."
+  },
+  "2:moses-and-pesach": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The story of Moses is told in order, with how it is remembered at the Passover table."
+  },
+  "2:religions-symbols-places": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Church and cross are matched beside the signs of Judaism and Islam."
+  },
+  "2:golden-rule": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The golden rule in several religions is used on everyday situations: an ethical principle."
+  },
+  "2:feasts-of-life": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Christening, confirmation, wedding and funeral in the church, beside other ways to celebrate: what the folkekirke means in a life."
+  },
+  "2:when-someone-has-died": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children talk about grief and death: a basic question of life."
+  },
+  "2:local-church-long-ago": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What the church meant for the people of the place in the old days: history of Christianity seen on the spot."
+  },
+  "2:freedom-of-conscience": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Everybody is free to believe or not: a condition of every talk about faith."
+  },
+  "2:promise-and-trust": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a promise is and when it does not bind: an ethical principle thought through."
+  },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Questions to think about together are told from those one can check, and reasons are given."
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Patterns of a mosque and a stave church are seen; the Danish village church comes with its own pages."
+  },
+  "2:equal-worth": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Every human being has equal worth: an ethical principle met through acts."
+  },
+  "2:fable-lesson": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The lesson of a fable is a small ethical thought."
+  },
+  "2:winter-traditions": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Winter feasts are matched to their signs, Christmas among them."
+  },
+  "2:diwali-rama-sita": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A Hindu story of good and evil; other religions are not named in the Danish goal after class 3."
+  },
+  "2:temples-hindu-buddhist": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Holy places of two other religions widen the talk about faith; the goal itself is about Christianity."
+  },
+  "3:good-samaritan": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The parable is retold and moved to a school yard of today: a Bible story and its ethics."
+  },
+  "3:dilemma-cards": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The choices of a dilemma are weighed with reasons for and against."
+  },
+  "3:see-a-question-differently": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why people see one question differently; the question is a civic one."
+  },
+  "3:three-religions-together": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What belongs to Christianity is told from what belongs to Judaism and Islam, and what they share."
+  },
+  "3:words-of-religions": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The words for buildings, books and people of five religions; church and Bible are among them."
+  },
+  "3:festivals-religions": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Christmas and Easter are matched to their customs beside the feasts of other religions."
+  },
+  "3:humanism": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What people without a religion think about life is compared with a faith."
+  },
+  "3:birth-and-name": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A christening is compared with other ways of welcoming a child: a part the church has in people's lives."
+  },
+  "3:art-in-religions": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An icon and a church door are read; the Danish kalkmalerier have to come in their place."
+  },
+  "3:muhammad-and-the-quran": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People that both the Bible and the Quran tell of are named."
+  },
+  "3:siddhartha-four-sights": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Old age, illness and death set a prince thinking: basic questions of life in another religion."
+  },
+  "3:olav-and-stiklestad": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How Norway became Christian; in Denmark it is Ansgar, Harald Blåtand and the Jelling stone."
+  },
+  "3:norse-and-greek-gods": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The gods people believed in before Christianity make the change of faith understandable."
+  },
+  "3:norse-myths": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The gods people believed in before Christianity came to the North; the subject itself asks for the Christian story."
+  },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Respect and tolerance are explained and found in everyday scenes: ethical principles."
+  },
+  "3:site-visit-sheet": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A record of a visit serves a visit to an old church too."
+  },
+  "3:claim-and-reason": {
+   "rows": [
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A good reason is told from a weak one: the tool of every ethical talk."
+  },
+  "K:community-helpers": {
+   "rows": [
+    {
+     "id": "UJ.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children name what people of the neighbourhood do at work and what they need for it: different jobs."
+  },
+  "K:goods-and-services": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Making a thing or doing something for others: two types of work."
+  },
+  "K:school-helpers": {
+   "rows": [
+    {
+     "id": "UJ.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Who works in our school and what each does: jobs a child sees every day."
+  },
+  "K:pretend-bakery": {
+   "rows": [
+    {
+     "id": "UJ.3.K2",
+     "rel": "prepares"
+    },
+    {
+     "id": "UJ.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The parts of a baker and a seller are tried in play, not yet described."
+  },
+  "K:income-or-gift": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Money earned by a job is told from a gift: work can be paid."
+  },
+  "K:helpers-who-keep-rules": {
+   "rows": [
+    {
+     "id": "UJ.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Grown-ups who keep rules at work are named with what each does."
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "UJ.3.K2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A visit to a workplace nearby is prepared and told about; the job itself is one of several choices."
+  },
+  "K:i-can": {
+   "rows": [
+    {
+     "id": "UJ.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing what one is good at comes before dreams for later."
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "UJ.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What one looks forward to and expects of the next year is told."
+  },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Several people work before a fish is on the plate."
+  },
+  "1:many-jobs-one-good": {
+   "rows": [
+    {
+     "id": "UJ.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "UJ.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What each worker does so that there is bread or milk on the table: jobs that depend on each other."
+  },
+  "1:jobs-earning-money": {
+   "rows": [
+    {
+     "id": "UJ.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "UJ.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Workers are matched to what they are paid for: different jobs and paid work."
+  },
+  "1:saving-goal": {
+   "rows": [
+    {
+     "id": "UJ.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A wish and the way to it, here with money."
+  },
+  "1:how-families-meet-needs": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Families do some work themselves and pay for other work: paid and unpaid work in small."
+  },
+  "1:everyone-can": {
+   "rows": [
+    {
+     "id": "UJ.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What girls and boys can do is open: dreams need not follow old ideas."
+  },
+  "2:who-does-what-in-town": {
+   "rows": [
+    {
+     "id": "UJ.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "UJ.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People of the town are matched with what they do and how they work together."
+  },
+  "2:tools-and-skills": {
+   "rows": [
+    {
+     "id": "UJ.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "UJ.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Skills learned by study and practice are told from tools: what a job asks for and how one learns it."
+  },
+  "2:earn-spend-save": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Earning is met as the pay for work; the page is about money."
+  },
+  "2:health-goal": {
+   "rows": [
+    {
+     "id": "UJ.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing a goal and a helper is a small expectation of oneself."
+  },
+  "3:jobs-for-everyone": {
+   "rows": [
+    {
+     "id": "UJ.3.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "UJ.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Jobs are matched to their work, and the child gives a reason for a job it would like."
+  },
+  "3:workers-specialize": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One worker who does every step and workers who each do one: two forms of work compared."
+  },
+  "3:craft-to-factory": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The tailor and the factory worker: craft and mass production as forms of work."
+  },
+  "3:nonprofits-civic-groups": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Work in an association is told from work in a business: volunteer and paid work."
+  },
+  "3:where-scientists-learn": {
+   "rows": [
+    {
+     "id": "UJ.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Jobs in science are matched to what is done in them, and where one learns for them."
+  },
+  "3:fire-brigade": {
+   "rows": [
+    {
+     "id": "UJ.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "UJ.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What firefighters do and need; the volunteers among them are found out about."
+  },
+  "3:business-founders": {
+   "rows": [
+    {
+     "id": "UJ.3.K2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Starting a business is a job of its own; the persons named are American."
+  },
+  "3:citizens-take-part": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Volunteering is named as a way to take part, not as a form of work."
+  },
+  "3:goal-plan-track": {
+   "rows": [
+    {
+     "id": "UJ.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A plan with steps and helpers for one's own goal; the goal is about health."
+  },
+  "3:reflect-on-learning": {
+   "rows": [
+    {
+     "id": "UJ.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells what it is proud of and what it still wants to practise: its expectations of itself."
+  },
+  "3:working-together-benefits-challenges": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Working together on a common job is weighed: a form of work with its good and hard sides."
+  }
+ }
+}

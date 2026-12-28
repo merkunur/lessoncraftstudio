@@ -1495,5 +1495,33 @@
   "yksikko-ja-monikko-g3151-3": "Täydennä taulukko ja valitse sopiva muoto. Kenen? Minkä? Yksikkö: kengän pohja. Monikko: kenkien pohjat.",
   "yksikko-ja-monikko-g3151-4": "Täydennä taulukko ja valitse sopiva muoto. Kenen? Minkä? Yksikkö: kengän pohja. Monikko: kenkien pohjat.",
   "yksikko-ja-monikko-g3151-5": "Täydennä taulukko ja valitse sopiva muoto. Kenen? Minkä? Yksikkö: kengän pohja. Monikko: kenkien pohjat."
+ },
+ "da": {
+  "labyrintopgaver-k405-13": "Hjælp grisen hen til mudderpølen. Tegn en streg langs vejen.",
+  "labyrintopgaver-k405-14": "Hjælp drengen på cyklen hen til rutsjebanen. Tegn en streg langs vejen.",
+  "labyrintopgaver-k407-7": "Hjælp anden med at svømme gennem vandet hen til badebolden. Tegn en streg gennem vandet.",
+  "labyrintopgaver-k407-8": "Hjælp skildpadden med at svømme gennem vandet hen til frøen. Tegn en streg gennem vandet.",
+  "labyrintopgaver-k413-7": "Tegn hestens vej hen til høet, og farvelæg hele vejen. Farvelæg så engbilledet.",
+  "labyrintopgaver-k413-8": "Tegn pindsvinets vej hen til svampen, og farvelæg hele vejen. Farvelæg så engbilledet.",
+  "tegn-efter-stregerne-k422-7": "Se på pilen over hver kolonne. Tegn efter én kolonne ad gangen: ned, så hen og til sidst på skrå.",
+  "tegn-efter-stregerne-k423-7": "Tegn efter hele billedet. Stop ved hver spids i zigzaggen.",
+  "tegn-efter-stregerne-k424-7": "Tegn efter spiralerne og løkkerne, rundt og rundt.",
+  "tegn-efter-stregerne-k431-7": "Tegn efter havets lange streger fra venstre mod højre. Tegn så efter resten af billedet.",
+  "tegn-trin-for-trin-k396-14": "Kig på de nummererede trin, og tegn billedet i den store boks: først omridset og så de nye streger, du ser i hvert trin.",
+  "tegn-trin-for-trin-k396-15": "Kig på de nummererede trin, og tegn billedet i den store boks: først omridset og så de nye streger, du ser i hvert trin.",
+  "tegn-trin-for-trin-k396-16": "Kig på de nummererede trin, og tegn billedet i den store boks: først omridset og så de nye streger, du ser i hvert trin.",
+  "tegn-trin-for-trin-k396-17": "Kig på de nummererede trin, og tegn billedet i den store boks: først omridset og så de nye streger, du ser i hvert trin.",
+  "tegn-trin-for-trin-k396-18": "Kig på de nummererede trin, og tegn billedet i den store boks: først omridset og så de nye streger, du ser i hvert trin.",
+  "tegn-trin-for-trin-k396-20": "Kig på de nummererede trin, og tegn billedet i den store boks: først omridset og så de nye streger, du ser i hvert trin.",
+  "tegn-trin-for-trin-k396-21": "Kig på de nummererede trin, og tegn billedet i den store boks: først omridset og så de nye streger, du ser i hvert trin.",
+  "tegn-trin-for-trin-k396-22": "Kig på de nummererede trin, og tegn billedet i den store boks: først omridset og så de nye streger, du ser i hvert trin.",
+  "tegn-trin-for-trin-k396-23": "Kig på de nummererede trin, og tegn billedet i den store boks: først omridset og så de nye streger, du ser i hvert trin.",
+  "tegn-trin-for-trin-k401-8": "Tegn oven på de stiplede former i boksen, og tegn så billedet færdigt med de nye streger fra hvert trin.",
+  "tegn-trin-for-trin-k401-9": "Tegn oven på de stiplede former i boksen, og tegn så billedet færdigt med de nye streger fra hvert trin.",
+  "tegn-trin-for-trin-k402-10": "Tegn oven på det grå billede med blyanten, og tegn det så selv i den tomme boks ved siden af.",
+  "tegn-trin-for-trin-k402-8": "Tegn oven på det grå billede med blyanten, og tegn det så selv i den tomme boks ved siden af.",
+  "tegn-trin-for-trin-k402-9": "Tegn oven på det grå billede med blyanten, og tegn det så selv i den tomme boks ved siden af.",
+  "tegn-trin-for-trin-k403-8": "Kig på hele billedet, tegn de streger, der mangler på det andet billede, og tegn så dit eget billede nedenunder.",
+  "tegn-trin-for-trin-k403-9": "Kig på hele billedet, tegn de streger, der mangler på det andet billede, og tegn så dit eget billede nedenunder."
  }
 }

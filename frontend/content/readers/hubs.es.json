@@ -1,0 +1,2707 @@
+{
+ "locale": "es",
+ "minBooks": 3,
+ "index": {
+  "metaTitle": "Minilibros para imprimir: lecturas cortas de primer grado",
+  "metaDescription": "Minilibros para imprimir y armar con una hoja: lecturas cortas con sílabas para niños que aprenden a leer, paso a paso, y minilibros con ilustraciones por nivel."
+ },
+ "sets": [
+  {
+   "n": 2,
+   "slug": "etapa-2",
+   "hasPage": true,
+   "skill": "sílabas con M y L",
+   "sounds": [
+    {
+     "spelling": "m",
+     "example": "mole"
+    },
+    {
+     "spelling": "l",
+     "example": "lima"
+    }
+   ],
+   "heart": [
+    "el",
+    "es",
+    "no"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 2: sílabas con M y L",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 2: sílabas con M y L. Palabras de un vistazo: “el”, “es” y “no”. De una hoja, con preguntas.",
+   "books": [
+    {
+     "id": "leo",
+     "title": "¡Leo!",
+     "line": "Nuevo en la etapa 2: las sílabas con M y L (“Lía”, “mamá”, “lee”).",
+     "pages": {
+      "book": "minilibros-k628-leo",
+      "color": null,
+      "talk": "minilibros-k631-leo"
+     }
+    },
+    {
+     "id": "el-mole",
+     "title": "El mole",
+     "line": "Nuevo en la etapa 2: las sílabas con M y L (“mole”, “mula”, “lame”).",
+     "pages": {
+      "book": "minilibros-k628-elmole",
+      "color": null,
+      "talk": "minilibros-k631-elmole"
+     }
+    },
+    {
+     "id": "la-ola",
+     "title": "La ola",
+     "line": "Nuevo en la etapa 2: las sílabas con M y L (“ola”, “lame”, “mima”).",
+     "pages": {
+      "book": "minilibros-k628-laola",
+      "color": null,
+      "talk": "minilibros-k631-laola"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "etapa-3",
+   "hasPage": true,
+   "skill": "sílabas con P y S",
+   "sounds": [
+    {
+     "spelling": "p",
+     "example": "papa"
+    },
+    {
+     "spelling": "s",
+     "example": "sopa"
+    }
+   ],
+   "heart": [
+    "un",
+    "en"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 3: sílabas con P y S",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 3: sílabas con P y S. Palabras de un vistazo: “un” y “en”. De una hoja, con preguntas.",
+   "books": [
+    {
+     "id": "el-puma",
+     "title": "El puma",
+     "line": "Nuevo en la etapa 3: las sílabas con P y S (“puma”, “asoma”, “mesa”).",
+     "pages": {
+      "book": "minilibros-k628-elpuma",
+      "color": null,
+      "talk": "minilibros-k631-elpuma"
+     }
+    },
+    {
+     "id": "la-pala",
+     "title": "La pala",
+     "line": "Nuevo en la etapa 3: las sílabas con P y S (“pala”, “papa”, “sapo”).",
+     "pages": {
+      "book": "minilibros-k628-lapala",
+      "color": null,
+      "talk": "minilibros-k631-lapala"
+     }
+    },
+    {
+     "id": "paso-a-paso",
+     "title": "Paso a paso",
+     "line": "Nuevo en la etapa 3: las sílabas con P y S (“piso”, “pasa”, “sola”).",
+     "pages": {
+      "book": "minilibros-k628-pasoapaso",
+      "color": null,
+      "talk": "minilibros-k631-pasoapaso"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "etapa-4",
+   "hasPage": true,
+   "skill": "sílabas con T y N",
+   "sounds": [
+    {
+     "spelling": "t",
+     "example": "tina"
+    },
+    {
+     "spelling": "n",
+     "example": "nota"
+    }
+   ],
+   "heart": [
+    "de",
+    "con"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 4: sílabas con T y N",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 4: sílabas con T y N. Palabras de un vistazo: “de” y “con”. De una hoja, con preguntas.",
+   "books": [
+    {
+     "id": "el-mono",
+     "title": "El mono",
+     "line": "Nuevo en la etapa 4: las sílabas con T y N (“Tito”, “toma”, “tuna”).",
+     "pages": {
+      "book": "minilibros-k628-elmono",
+      "color": null,
+      "talk": "minilibros-k631-elmono"
+     }
+    },
+    {
+     "id": "la-tina",
+     "title": "La tina",
+     "line": "Nuevo en la etapa 4: las sílabas con T y N (“tina”, “Mateo”, “mete”).",
+     "pages": {
+      "book": "minilibros-k628-latina",
+      "color": null,
+      "talk": "minilibros-k631-latina"
+     }
+    },
+    {
+     "id": "una-nota",
+     "title": "Una nota",
+     "line": "Nuevo en la etapa 4: las sílabas con T y N (“nota”, “Nina”, “maleta”).",
+     "pages": {
+      "book": "minilibros-k628-unanota",
+      "color": null,
+      "talk": "minilibros-k631-unanota"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "etapa-5",
+   "hasPage": true,
+   "skill": "sílabas como el, un, sol",
+   "sounds": [
+    {
+     "spelling": "sílaba que cierra",
+     "example": "sol"
+    }
+   ],
+   "heart": [
+    "que",
+    "qué",
+    "dice"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 5: sílabas como el, un, sol",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 5: sílabas como el, un, sol. Palabras de un vistazo: “que”, “qué” y “dice”. De una hoja, con preguntas.",
+   "books": [
+    {
+     "id": "el-leon-pelon",
+     "title": "El león pelón",
+     "line": "Nuevo en la etapa 5: las sílabas que terminan en consonante (“león”, “pelón”, “pasto”).",
+     "pages": {
+      "book": "minilibros-k628-elleonpelon",
+      "color": null,
+      "talk": "minilibros-k631-elleonpelon"
+     }
+    },
+    {
+     "id": "los-lentes",
+     "title": "Los lentes",
+     "line": "Nuevo en la etapa 5: las sílabas que terminan en consonante (“lentes”, “salón”, “pantalón”).",
+     "pages": {
+      "book": "minilibros-k628-loslentes",
+      "color": null,
+      "talk": "minilibros-k631-loslentes"
+     }
+    },
+    {
+     "id": "el-pulpo-y-sus-tenis",
+     "title": "El pulpo y sus tenis",
+     "line": "Nuevo en la etapa 5: las sílabas que terminan en consonante (“pulpo”, “tenis”, “sol”).",
+     "pages": {
+      "book": "minilibros-k628-elpulpoysustenis",
+      "color": null,
+      "talk": "minilibros-k631-elpulpoysustenis"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "etapa-6",
+   "hasPage": true,
+   "skill": "sílabas con R y RR",
+   "sounds": [
+    {
+     "spelling": "r",
+     "example": "rana"
+    },
+    {
+     "spelling": "rr",
+     "example": "perro"
+    }
+   ],
+   "heart": [
+    "ya",
+    "hay",
+    "muy"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "sílaba que cierra",
+       "example": "sol"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 6: sílabas con R y RR",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 6: sílabas con R y RR. Palabras de un vistazo: “ya”, “hay” y “muy”. De una hoja, con preguntas.",
+   "books": [
+    {
+     "id": "que-miran",
+     "title": "¿Qué miran?",
+     "line": "Nuevo en la etapa 6: las sílabas con R y RR (“Ramón”, “mira”, “rama”).",
+     "pages": {
+      "book": "minilibros-k628-quemiran",
+      "color": null,
+      "talk": "minilibros-k631-quemiran"
+     }
+    },
+    {
+     "id": "el-raton-y-la-isla",
+     "title": "El ratón y la isla",
+     "line": "Nuevo en la etapa 6: las sílabas con R y RR (“ratón”, “rema”, “mira”).",
+     "pages": {
+      "book": "minilibros-k628-elratonylaisla",
+      "color": null,
+      "talk": "minilibros-k631-elratonylaisla"
+     }
+    },
+    {
+     "id": "la-torre",
+     "title": "La torre",
+     "line": "Nuevo en la etapa 6: las sílabas con R y RR (“torre”, “Omar”, “tira”).",
+     "pages": {
+      "book": "minilibros-k628-latorre",
+      "color": null,
+      "talk": "minilibros-k631-latorre"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "etapa-7",
+   "hasPage": true,
+   "skill": "D, ie y ue",
+   "sounds": [
+    {
+     "spelling": "d",
+     "example": "dado"
+    },
+    {
+     "spelling": "ie",
+     "example": "pie"
+    },
+    {
+     "spelling": "ue",
+     "example": "rueda"
+    }
+   ],
+   "heart": [
+    "yo"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "sílaba que cierra",
+       "example": "sol"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "rr",
+       "example": "perro"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 7: D, ie y ue | Primer grado",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 7: D, ie y ue. Palabra de un vistazo: “yo”. Minilibros de una hoja, con preguntas para platicar.",
+   "books": [
+    {
+     "id": "el-ruido",
+     "title": "El ruido",
+     "line": "Nuevo en la etapa 7: la D y dos vocales en una sílaba (“ruido”, “Diana”, “duerme”).",
+     "pages": {
+      "book": "minilibros-k628-elruido",
+      "color": null,
+      "talk": "minilibros-k631-elruido"
+     }
+    },
+    {
+     "id": "el-dado",
+     "title": "El dado",
+     "line": "Nuevo en la etapa 7: la D y dos vocales en una sílaba (“dado”, “adiós”, “seis”).",
+     "pages": {
+      "book": "minilibros-k628-eldado",
+      "color": null,
+      "talk": "minilibros-k631-eldado"
+     }
+    },
+    {
+     "id": "el-duende-y-la-miel",
+     "title": "El duende y la miel",
+     "line": "Nuevo en la etapa 7: la D y dos vocales en una sílaba (“duende”, “miel”, “dedo”).",
+     "pages": {
+      "book": "minilibros-k628-elduendeylamiel",
+      "color": null,
+      "talk": "minilibros-k631-elduendeylamiel"
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "etapa-8",
+   "hasPage": true,
+   "skill": "sílabas con B y V",
+   "sounds": [
+    {
+     "spelling": "b",
+     "example": "bota"
+    },
+    {
+     "spelling": "v",
+     "example": "vaso"
+    }
+   ],
+   "heart": [
+    "niña",
+    "niño"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "sílaba que cierra",
+       "example": "sol"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "rr",
+       "example": "perro"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dado"
+      },
+      {
+       "spelling": "ie",
+       "example": "pie"
+      },
+      {
+       "spelling": "ue",
+       "example": "rueda"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 8: sílabas con B y V",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 8: sílabas con B y V. Palabras de un vistazo: “niña” y “niño”. De una hoja, con preguntas.",
+   "books": [
+    {
+     "id": "la-nube",
+     "title": "La nube",
+     "line": "Nuevo en la etapa 8: las sílabas con B y V, que suenan igual (“nube”, “viento”, “Valeria”).",
+     "pages": {
+      "book": "minilibros-k628-lanube",
+      "color": null,
+      "talk": "minilibros-k631-lanube"
+     }
+    },
+    {
+     "id": "la-bota",
+     "title": "La bota",
+     "line": "Nuevo en la etapa 8: las sílabas con B y V, que suenan igual (“bota”, “ve”).",
+     "pages": {
+      "book": "minilibros-k628-labota",
+      "color": null,
+      "talk": "minilibros-k631-labota"
+     }
+    },
+    {
+     "id": "el-lobo-y-la-avena",
+     "title": "El lobo y la avena",
+     "line": "Nuevo en la etapa 8: las sílabas con B y V, que suenan igual (“lobo”, “abuela”, “avena”).",
+     "pages": {
+      "book": "minilibros-k628-elloboylaavena",
+      "color": null,
+      "talk": "minilibros-k631-elloboylaavena"
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "etapa-9",
+   "hasPage": true,
+   "skill": "ca, co, cu y que, qui",
+   "sounds": [
+    {
+     "spelling": "ca",
+     "example": "casa"
+    },
+    {
+     "spelling": "co",
+     "example": "coco"
+    },
+    {
+     "spelling": "cu",
+     "example": "cuna"
+    },
+    {
+     "spelling": "que",
+     "example": "queso"
+    },
+    {
+     "spelling": "qui",
+     "example": "equipo"
+    }
+   ],
+   "heart": [
+    "hoy"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "sílaba que cierra",
+       "example": "sol"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "rr",
+       "example": "perro"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dado"
+      },
+      {
+       "spelling": "ie",
+       "example": "pie"
+      },
+      {
+       "spelling": "ue",
+       "example": "rueda"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bota"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 9: ca, co, cu y que, qui",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 9: ca, co, cu y que, qui. Palabra de un vistazo: “hoy”. De una hoja, con preguntas.",
+   "books": [
+    {
+     "id": "el-caracol-no-corre",
+     "title": "El caracol no corre",
+     "line": "Nuevo en la etapa 9: ca, co, cu y que, qui (“caracol”, “camina”, “aquí”).",
+     "pages": {
+      "book": "minilibros-k628-elcaracolnocorre",
+      "color": null,
+      "talk": "minilibros-k631-elcaracolnocorre"
+     }
+    },
+    {
+     "id": "el-barco-de-papel",
+     "title": "El barco de papel",
+     "line": "Nuevo en la etapa 9: ca, co, cu y que, qui (“barco”, “vaca”, “saca”).",
+     "pages": {
+      "book": "minilibros-k628-elbarcodepapel",
+      "color": null,
+      "talk": "minilibros-k631-elbarcodepapel"
+     }
+    },
+    {
+     "id": "la-vaca-y-el-cuento",
+     "title": "La vaca y el cuento",
+     "line": "Nuevo en la etapa 9: ca, co, cu y que, qui (“vaca”, “cuento”, “Quique”).",
+     "pages": {
+      "book": "minilibros-k628-lavacayelcuento",
+      "color": null,
+      "talk": "minilibros-k631-lavacayelcuento"
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "etapa-10",
+   "hasPage": true,
+   "skill": "ga, go, gu y gue, gui",
+   "sounds": [
+    {
+     "spelling": "ga",
+     "example": "gato"
+    },
+    {
+     "spelling": "go",
+     "example": "gorra"
+    },
+    {
+     "spelling": "gu",
+     "example": "gusano"
+    },
+    {
+     "spelling": "gue",
+     "example": "manguera"
+    },
+    {
+     "spelling": "gui",
+     "example": "guitarra"
+    }
+   ],
+   "heart": [
+    "ahora"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "sílaba que cierra",
+       "example": "sol"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "rr",
+       "example": "perro"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dado"
+      },
+      {
+       "spelling": "ie",
+       "example": "pie"
+      },
+      {
+       "spelling": "ue",
+       "example": "rueda"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bota"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "co",
+       "example": "coco"
+      },
+      {
+       "spelling": "cu",
+       "example": "cuna"
+      },
+      {
+       "spelling": "que",
+       "example": "queso"
+      },
+      {
+       "spelling": "qui",
+       "example": "equipo"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 10: ga, go, gu y gue, gui",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 10: ga, go, gu y gue, gui. Palabra de un vistazo: “ahora”. De una hoja, con preguntas.",
+   "books": [
+    {
+     "id": "la-guitarra-del-gato",
+     "title": "La guitarra del gato",
+     "line": "Nuevo en la etapa 10: ga, go, gu y gue, gui (“gato”, “guitarra”).",
+     "pages": {
+      "book": "minilibros-k628-laguitarradelgato",
+      "color": null,
+      "talk": "minilibros-k631-laguitarradelgato"
+     }
+    },
+    {
+     "id": "un-regalo-para-la-gata",
+     "title": "Un regalo para la gata",
+     "line": "Nuevo en la etapa 10: ga, go, gu y gue, gui (“gata”, “regalo”, “Miguel”).",
+     "pages": {
+      "book": "minilibros-k628-unregaloparalagata",
+      "color": null,
+      "talk": "minilibros-k631-unregaloparalagata"
+     }
+    },
+    {
+     "id": "el-amigo-del-lago",
+     "title": "El amigo del lago",
+     "line": "Nuevo en la etapa 10: ga, go, gu y gue, gui (“amigo”, “lago”, “Gael”).",
+     "pages": {
+      "book": "minilibros-k628-elamigodellago",
+      "color": null,
+      "talk": "minilibros-k631-elamigodellago"
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "etapa-11",
+   "hasPage": true,
+   "skill": "sílabas con F, CH y Ñ",
+   "sounds": [
+    {
+     "spelling": "f",
+     "example": "foca"
+    },
+    {
+     "spelling": "ch",
+     "example": "chile"
+    },
+    {
+     "spelling": "ñ",
+     "example": "niña"
+    }
+   ],
+   "heart": [
+    "hace"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "sílaba que cierra",
+       "example": "sol"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "rr",
+       "example": "perro"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dado"
+      },
+      {
+       "spelling": "ie",
+       "example": "pie"
+      },
+      {
+       "spelling": "ue",
+       "example": "rueda"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bota"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "co",
+       "example": "coco"
+      },
+      {
+       "spelling": "cu",
+       "example": "cuna"
+      },
+      {
+       "spelling": "que",
+       "example": "queso"
+      },
+      {
+       "spelling": "qui",
+       "example": "equipo"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gorra"
+      },
+      {
+       "spelling": "gu",
+       "example": "gusano"
+      },
+      {
+       "spelling": "gue",
+       "example": "manguera"
+      },
+      {
+       "spelling": "gui",
+       "example": "guitarra"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 11: sílabas con F, CH y Ñ",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 11: sílabas con F, CH y Ñ. Palabra de un vistazo: “hace”. De una hoja, con preguntas.",
+   "books": [
+    {
+     "id": "un-susto-en-el-bano",
+     "title": "Un susto en el baño",
+     "line": "Nuevo en la etapa 11: las sílabas con F, CH y Ñ (“araña”, “uña”, “Fabián”).",
+     "pages": {
+      "book": "minilibros-k628-unsustoenelbano",
+      "color": null,
+      "talk": "minilibros-k631-unsustoenelbano"
+     }
+    },
+    {
+     "id": "el-mono-del-chivo",
+     "title": "El moño del chivo",
+     "line": "Nuevo en la etapa 11: las sílabas con F, CH y Ñ (“moño”, “chivo”, “Sofía”).",
+     "pages": {
+      "book": "minilibros-k628-elmonodelchivo",
+      "color": null,
+      "talk": "minilibros-k631-elmonodelchivo"
+     }
+    },
+    {
+     "id": "manana-voy-al-mar",
+     "title": "Mañana voy al mar",
+     "line": "Nuevo en la etapa 11: las sílabas con F, CH y Ñ (“mañana”, “Toño”, “mochila”).",
+     "pages": {
+      "book": "minilibros-k628-mananavoyalmar",
+      "color": null,
+      "talk": "minilibros-k631-mananavoyalmar"
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "etapa-12",
+   "hasPage": true,
+   "skill": "J y ge, gi",
+   "sounds": [
+    {
+     "spelling": "j",
+     "example": "jugo"
+    },
+    {
+     "spelling": "ge",
+     "example": "gente"
+    },
+    {
+     "spelling": "gi",
+     "example": "girasol"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "sílaba que cierra",
+       "example": "sol"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "rr",
+       "example": "perro"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dado"
+      },
+      {
+       "spelling": "ie",
+       "example": "pie"
+      },
+      {
+       "spelling": "ue",
+       "example": "rueda"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bota"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "co",
+       "example": "coco"
+      },
+      {
+       "spelling": "cu",
+       "example": "cuna"
+      },
+      {
+       "spelling": "que",
+       "example": "queso"
+      },
+      {
+       "spelling": "qui",
+       "example": "equipo"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gorra"
+      },
+      {
+       "spelling": "gu",
+       "example": "gusano"
+      },
+      {
+       "spelling": "gue",
+       "example": "manguera"
+      },
+      {
+       "spelling": "gui",
+       "example": "guitarra"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "foca"
+      },
+      {
+       "spelling": "ch",
+       "example": "chile"
+      },
+      {
+       "spelling": "ñ",
+       "example": "niña"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 12: J y ge, gi",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 12: J y ge, gi. Cada minilibro se dobla de una hoja y trae preguntas para platicar.",
+   "books": [
+    {
+     "id": "la-jirafa-se-esconde",
+     "title": "La jirafa se esconde",
+     "line": "Nuevo en la etapa 12: la J y ge, gi, que suenan igual (“jirafa”, “caja”, “conejo”).",
+     "pages": {
+      "book": "minilibros-k628-lajirafaseesconde",
+      "color": null,
+      "talk": "minilibros-k631-lajirafaseesconde"
+     }
+    },
+    {
+     "id": "los-gemelos",
+     "title": "Los gemelos",
+     "line": "Nuevo en la etapa 12: la J y ge, gi, que suenan igual (“gemelos”, “Jorge”, “Jaime”).",
+     "pages": {
+      "book": "minilibros-k628-losgemelos",
+      "color": null,
+      "talk": "minilibros-k631-losgemelos"
+     }
+    },
+    {
+     "id": "el-jabon-se-escapa",
+     "title": "El jabón se escapa",
+     "line": "Nuevo en la etapa 12: la J y ge, gi, que suenan igual (“jabón”, “Jimena”).",
+     "pages": {
+      "book": "minilibros-k628-eljabonseescapa",
+      "color": null,
+      "talk": "minilibros-k631-eljabonseescapa"
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "etapa-13",
+   "hasPage": true,
+   "skill": "sílabas con LL y con Y",
+   "sounds": [
+    {
+     "spelling": "ll",
+     "example": "llave"
+    },
+    {
+     "spelling": "y",
+     "example": "yoyo"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "sílaba que cierra",
+       "example": "sol"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "rr",
+       "example": "perro"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dado"
+      },
+      {
+       "spelling": "ie",
+       "example": "pie"
+      },
+      {
+       "spelling": "ue",
+       "example": "rueda"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bota"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "co",
+       "example": "coco"
+      },
+      {
+       "spelling": "cu",
+       "example": "cuna"
+      },
+      {
+       "spelling": "que",
+       "example": "queso"
+      },
+      {
+       "spelling": "qui",
+       "example": "equipo"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gorra"
+      },
+      {
+       "spelling": "gu",
+       "example": "gusano"
+      },
+      {
+       "spelling": "gue",
+       "example": "manguera"
+      },
+      {
+       "spelling": "gui",
+       "example": "guitarra"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "foca"
+      },
+      {
+       "spelling": "ch",
+       "example": "chile"
+      },
+      {
+       "spelling": "ñ",
+       "example": "niña"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jugo"
+      },
+      {
+       "spelling": "ge",
+       "example": "gente"
+      },
+      {
+       "spelling": "gi",
+       "example": "girasol"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 13: sílabas con LL y con Y",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 13: sílabas con LL y con Y. Cada minilibro se dobla de una hoja y trae preguntas para platicar.",
+   "books": [
+    {
+     "id": "la-gallina-y-la-lluvia",
+     "title": "La gallina y la lluvia",
+     "line": "Nuevo en la etapa 13: las sílabas con LL y con Y, que suenan igual (“gallina”, “pollitos”, “amarillo”).",
+     "pages": {
+      "book": "minilibros-k628-lagallinaylalluvia",
+      "color": null,
+      "talk": "minilibros-k631-lagallinaylalluvia"
+     }
+    },
+    {
+     "id": "el-gallo-dormilon",
+     "title": "El gallo dormilón",
+     "line": "Nuevo en la etapa 13: las sílabas con LL y con Y, que suenan igual (“gallo”, “calle”, “Yolanda”).",
+     "pages": {
+      "book": "minilibros-k628-elgallodormilon",
+      "color": null,
+      "talk": "minilibros-k631-elgallodormilon"
+     }
+    },
+    {
+     "id": "el-caballo-amarillo",
+     "title": "El caballo amarillo",
+     "line": "Nuevo en la etapa 13: las sílabas con LL y con Y, que suenan igual (“caballo”, “amarillo”, “silla”).",
+     "pages": {
+      "book": "minilibros-k628-elcaballoamarillo",
+      "color": null,
+      "talk": "minilibros-k631-elcaballoamarillo"
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "etapa-14",
+   "hasPage": true,
+   "skill": "H, Z y ce, ci",
+   "sounds": [
+    {
+     "spelling": "h",
+     "example": "hilo"
+    },
+    {
+     "spelling": "z",
+     "example": "zapato"
+    },
+    {
+     "spelling": "ce",
+     "example": "cena"
+    },
+    {
+     "spelling": "ci",
+     "example": "cinco"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mole"
+      },
+      {
+       "spelling": "l",
+       "example": "lima"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "papa"
+      },
+      {
+       "spelling": "s",
+       "example": "sopa"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tina"
+      },
+      {
+       "spelling": "n",
+       "example": "nota"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "sílaba que cierra",
+       "example": "sol"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "rr",
+       "example": "perro"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dado"
+      },
+      {
+       "spelling": "ie",
+       "example": "pie"
+      },
+      {
+       "spelling": "ue",
+       "example": "rueda"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bota"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "co",
+       "example": "coco"
+      },
+      {
+       "spelling": "cu",
+       "example": "cuna"
+      },
+      {
+       "spelling": "que",
+       "example": "queso"
+      },
+      {
+       "spelling": "qui",
+       "example": "equipo"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gorra"
+      },
+      {
+       "spelling": "gu",
+       "example": "gusano"
+      },
+      {
+       "spelling": "gue",
+       "example": "manguera"
+      },
+      {
+       "spelling": "gui",
+       "example": "guitarra"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "foca"
+      },
+      {
+       "spelling": "ch",
+       "example": "chile"
+      },
+      {
+       "spelling": "ñ",
+       "example": "niña"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jugo"
+      },
+      {
+       "spelling": "ge",
+       "example": "gente"
+      },
+      {
+       "spelling": "gi",
+       "example": "girasol"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ll",
+       "example": "llave"
+      },
+      {
+       "spelling": "y",
+       "example": "yoyo"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minilibros para imprimir, etapa 14: H, Z y ce, ci",
+   "metaDescription": "Lecturas cortas de primer grado para imprimir, etapa 14: H, Z y ce, ci. Cada minilibro se dobla de una hoja y trae preguntas para platicar.",
+   "books": [
+    {
+     "id": "la-hoja-de-la-hormiga",
+     "title": "La hoja de la hormiga",
+     "line": "Nuevo en la etapa 14: la H, que no suena, la Z y ce, ci (“hormiga”, “hoja”, “dice”).",
+     "pages": {
+      "book": "minilibros-k628-lahojadelahormiga",
+      "color": null,
+      "talk": "minilibros-k631-lahojadelahormiga"
+     }
+    },
+    {
+     "id": "el-huevo-azul",
+     "title": "El huevo azul",
+     "line": "Nuevo en la etapa 14: la H, que no suena, la Z y ce, ci (“huevo”, “azul”, “Cecilia”).",
+     "pages": {
+      "book": "minilibros-k628-elhuevoazul",
+      "color": null,
+      "talk": "minilibros-k631-elhuevoazul"
+     }
+    },
+    {
+     "id": "la-cena-de-papa",
+     "title": "La cena de papá",
+     "line": "Nuevo en la etapa 14: la H, que no suena, la Z y ce, ci (“huele”, “maíz”, “cocina”).",
+     "pages": {
+      "book": "minilibros-k628-lacenadepapa",
+      "color": null,
+      "talk": "minilibros-k631-lacenadepapa"
+     }
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "level": "A",
+   "slug": "nivel-a",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Lecturas cortas con ilustraciones, nivel A | Primer grado",
+   "metaDescription": "Minilibros con ilustraciones, nivel A: una oración corta por página, una estructura que se repite y una ilustración clara. Lecturas cortas para primer grado.",
+   "books": [
+    {
+     "id": "en-el-tianguis",
+     "title": "En el tianguis",
+     "pictureWords": [
+      "papaya",
+      "sandía",
+      "perro"
+     ],
+     "newWords": [
+      "tianguis"
+     ],
+     "pages": {
+      "book": "minilibros-k629-eneltianguis",
+      "color": null,
+      "talk": "minilibros-k631-eneltianguis"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "papaya"
+     }
+    },
+    {
+     "id": "mi-mochila",
+     "title": "Mi mochila",
+     "pictureWords": [
+      "mochila",
+      "libro",
+      "plátano"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-mimochila",
+      "color": "minilibros-k630-mimochila",
+      "talk": "minilibros-k631-mimochila"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "backpack"
+     }
+    },
+    {
+     "id": "veo-el-mar",
+     "title": "Veo el mar",
+     "pictureWords": [
+      "ballena",
+      "pulpo",
+      "cangrejo"
+     ],
+     "newWords": [
+      "mar"
+     ],
+     "pages": {
+      "book": "minilibros-k629-veoelmar",
+      "color": "minilibros-k630-veoelmar",
+      "talk": "minilibros-k631-veoelmar"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "whale"
+     }
+    },
+    {
+     "id": "mi-papalote",
+     "title": "Mi papalote",
+     "pictureWords": [
+      "papalote",
+      "árbol",
+      "pájaro"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-mipapalote",
+      "color": null,
+      "talk": "minilibros-k631-mipapalote"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "kite"
+     }
+    },
+    {
+     "id": "el-desayuno",
+     "title": "El desayuno",
+     "pictureWords": [
+      "tamal",
+      "pan",
+      "gato"
+     ],
+     "newWords": [
+      "desayuno"
+     ],
+     "pages": {
+      "book": "minilibros-k629-eldesayuno",
+      "color": "minilibros-k630-eldesayuno",
+      "talk": "minilibros-k631-eldesayuno"
+     },
+     "cover": null
+    },
+    {
+     "id": "llueve",
+     "title": "Llueve",
+     "pictureWords": [
+      "paraguas",
+      "botas",
+      "rana"
+     ],
+     "newWords": [
+      "llueve",
+      "nada"
+     ],
+     "pages": {
+      "book": "minilibros-k629-llueve",
+      "color": "minilibros-k630-llueve",
+      "talk": "minilibros-k631-llueve"
+     },
+     "cover": null
+    },
+    {
+     "id": "a-la-escuela",
+     "title": "A la escuela",
+     "pictureWords": [
+      "camión",
+      "bici",
+      "botas"
+     ],
+     "newWords": [
+      "escuela",
+      "Itzel",
+      "voy"
+     ],
+     "pages": {
+      "book": "minilibros-k629-alaescuela",
+      "color": "minilibros-k630-alaescuela",
+      "talk": "minilibros-k631-alaescuela"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bus"
+     }
+    }
+   ]
+  },
+  {
+   "level": "B",
+   "slug": "nivel-b",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Lecturas cortas con ilustraciones, nivel B | Primer grado",
+   "metaDescription": "Minilibros con ilustraciones, nivel B: oraciones cortas y una estructura que cambia, muchas veces en la última página. Lecturas cortas para primer grado.",
+   "books": [
+    {
+     "id": "la-panaderia",
+     "title": "La panadería",
+     "pictureWords": [
+      "cuernito",
+      "dona",
+      "canasta"
+     ],
+     "newWords": [
+      "panadería",
+      "quiere"
+     ],
+     "pages": {
+      "book": "minilibros-k629-lapanaderia",
+      "color": null,
+      "talk": "minilibros-k631-lapanaderia"
+     },
+     "cover": {
+      "theme": "bakery",
+      "noun": "croissant"
+     }
+    },
+    {
+     "id": "dale-dale",
+     "title": "¡Dale, dale!",
+     "pictureWords": [
+      "piñata",
+      "gorro",
+      "dulces"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minilibros-k629-daledale",
+      "color": "minilibros-k630-daledale",
+      "talk": "minilibros-k631-daledale"
+     },
+     "cover": null
+    },
+    {
+     "id": "mango-con-chile",
+     "title": "Mango con chile",
+     "pictureWords": [
+      "mango",
+      "chile",
+      "agua"
+     ],
+     "newWords": [
+      "chile",
+      "rico"
+     ],
+     "pages": {
+      "book": "minilibros-k629-mangoconchile",
+      "color": null,
+      "talk": "minilibros-k631-mangoconchile"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "mango"
+     }
+    },
+    {
+     "id": "todo-limpio",
+     "title": "¡Todo limpio!",
+     "pictureWords": [
+      "escoba",
+      "cubeta",
+      "pato"
+     ],
+     "newWords": [
+      "limpio",
+      "barro",
+      "lodo"
+     ],
+     "pages": {
+      "book": "minilibros-k629-todolimpio",
+      "color": "minilibros-k630-todolimpio",
+      "talk": "minilibros-k631-todolimpio"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "broom"
+     }
+    },
+    {
+     "id": "mi-castillo",
+     "title": "Mi castillo",
+     "pictureWords": [
+      "cubeta",
+      "castillo",
+      "ola"
+     ],
+     "newWords": [
+      "castillo"
+     ],
+     "pages": {
+      "book": "minilibros-k629-micastillo",
+      "color": null,
+      "talk": "minilibros-k631-micastillo"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "sandcastle"
+     }
+    },
+    {
+     "id": "papa-duerme",
+     "title": "Papá duerme",
+     "pictureWords": [
+      "reloj",
+      "gallo",
+      "bebé"
+     ],
+     "newWords": [
+      "canta",
+      "ríe"
+     ],
+     "pages": {
+      "book": "minilibros-k629-papaduerme",
+      "color": "minilibros-k630-papaduerme",
+      "talk": "minilibros-k631-papaduerme"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "alarm_clock"
+     }
+    },
+    {
+     "id": "soy-la-reina",
+     "title": "Soy la reina",
+     "pictureWords": [
+      "corona",
+      "capa",
+      "gato"
+     ],
+     "newWords": [
+      "dragón"
+     ],
+     "pages": {
+      "book": "minilibros-k629-soylareina",
+      "color": null,
+      "talk": "minilibros-k631-soylareina"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "crown"
+     }
+    }
+   ]
+  },
+  {
+   "level": "C",
+   "slug": "nivel-c",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Lecturas cortas con ilustraciones, nivel C | Primer grado",
+   "metaDescription": "Minilibros con ilustraciones para imprimir, nivel C: cuentos cortos y textos informativos, muchas páginas con dos oraciones. Lecturas cortas para primer grado.",
+   "books": [
+    {
+     "id": "llega-el-cartero",
+     "title": "El cartero",
+     "pictureWords": [
+      "cartero",
+      "carta",
+      "perro"
+     ],
+     "newWords": [
+      "doctora"
+     ],
+     "pages": {
+      "book": "minilibros-k629-llegaelcartero",
+      "color": null,
+      "talk": "minilibros-k631-llegaelcartero"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "postman"
+     }
+    },
+    {
+     "id": "quien-hace-uuu",
+     "title": "¿Quién hace uuu?",
+     "pictureWords": [
+      "casa",
+      "campaña",
+      "lámpara",
+      "búho"
+     ],
+     "newWords": [
+      "uuu"
+     ],
+     "pages": {
+      "book": "minilibros-k629-quienhaceuuu",
+      "color": null,
+      "talk": "minilibros-k631-quienhaceuuu"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "tent"
+     }
+    },
+    {
+     "id": "mi-frijol",
+     "title": "Mi frijol",
+     "pictureWords": [
+      "regadera",
+      "sol",
+      "hoja"
+     ],
+     "newWords": [
+      "frijol",
+      "pongo",
+      "hola"
+     ],
+     "pages": {
+      "book": "minilibros-k629-mifrijol",
+      "color": null,
+      "talk": "minilibros-k631-mifrijol"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "watering_can"
+     }
+    },
+    {
+     "id": "el-colibri",
+     "title": "El colibrí",
+     "pictureWords": [
+      "flor",
+      "colibrí",
+      "cámara"
+     ],
+     "newWords": [
+      "flor"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elcolibri",
+      "color": "minilibros-k630-elcolibri",
+      "talk": "minilibros-k631-elcolibri"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "hummingbird"
+     }
+    },
+    {
+     "id": "va-lleno",
+     "title": "¡Va lleno!",
+     "pictureWords": [
+      "camión",
+      "perro",
+      "árbol"
+     ],
+     "newWords": [
+      "lleno",
+      "junto",
+      "baja"
+     ],
+     "pages": {
+      "book": "minilibros-k629-valleno",
+      "color": "minilibros-k630-valleno",
+      "talk": "minilibros-k631-valleno"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bus"
+     }
+    },
+    {
+     "id": "el-raton-de-los-dientes",
+     "title": "El ratón de los dientes",
+     "pictureWords": [
+      "diente",
+      "almohada",
+      "ratón"
+     ],
+     "newWords": [
+      "bajo"
+     ],
+     "pages": {
+      "book": "minilibros-k629-elratondelosdientes",
+      "color": null,
+      "talk": "minilibros-k631-elratondelosdientes"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "pillow"
+     }
+    },
+    {
+     "id": "gol",
+     "title": "¡Gol!",
+     "pictureWords": [
+      "pelota",
+      "chivo",
+      "medalla"
+     ],
+     "newWords": [
+      "gol"
+     ],
+     "pages": {
+      "book": "minilibros-k629-gol",
+      "color": "minilibros-k630-gol",
+      "talk": "minilibros-k631-gol"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "ball"
+     }
+    }
+   ]
+  }
+ ]
+}

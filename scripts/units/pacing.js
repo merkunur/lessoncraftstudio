@@ -115,6 +115,12 @@ const sessionsAWeek = (grade, ctx) => {
 // letter-sounds, 15 of them before the autumn holidays (week 7). School weeks are counted, never dates: the holidays of
 // the three zones differ. 275 sessions in 36 weeks, at most eleven a week. A plan with a calendar shows overlapping weeks.
 const CALENDAR = {
+  // da-units-lit-k >> Dansk (sprog), børnehaveklassen (2026-12-28): 40 school weeks from about 10 August; the holidays fall after about week 9 (efterårsferie, calendar week 42), 18 (jul), 24 (vinterferie, week 7 or 8)
+  // and 28 or 29 (påske, moves). Listening and the own name first, the pencil before the autumn holiday, tales in December, the many languages around 21 February, the rest of the alphabet and the sounds in March,
+  // the first words in May, the book about me in the last week. Three to five short lessons of sprog a week: play and talk first, then the sheet.
+  'dak-dan-lyttelege': [1, 2], 'dak-dan-navn': [3, 4], 'dak-dan-rim': [5, 6], 'dak-dan-blyant': [7, 9], 'dak-dan-bogstaver-1': [10, 12], 'dak-dan-stavelser': [13, 14], 'dak-dan-eventyr': [15, 18], 'dak-dan-boger': [19, 20], 'dak-dan-ord': [21, 23],
+  'dak-dan-sprog': [24, 25], 'dak-dan-bogstaver-2': [26, 27], 'dak-dan-lyde': [28, 29], 'dak-dan-fortaelle': [30, 31], 'dak-dan-skrift': [32, 32], 'dak-dan-skrive': [33, 34], 'dak-dan-laese': [35, 36], 'dak-dan-fakta': [37, 38], 'dak-dan-skabe': [39, 39], 'dak-dan-bogen': [40, 40],
+  // da-units-lit-k <<
   // fi-units-world-k >> Esiopetus: ympäristö, tekniikka and terveys; minä ja meidän yhteisömme with katsomuskasvatus and tunnetaidot (2026-12-27): weeks of 38 from the second week of August.
   // The holidays fall after about week 9 (syysloma), 18 (joulu), 24 (talviloma) and 28 (pääsiäinen, moves). The forest before the autumn holiday, the reflector when the clocks change, the rights of the child
   // beside 20 November, the flag before 6 December, snow and ice in January, sowing in April and May, traffic and the way to school at the end of the year.

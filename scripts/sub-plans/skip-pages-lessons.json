@@ -65381,5 +65381,41 @@
     "why": "the copy the class gets in a lesson"
    }
   ]
+ },
+ "da": {
+  "K literacy": [
+   {
+    "slug": "find-fem-fejl-k399-12",
+    "why": "Father Christmas"
+   },
+   {
+    "slug": "find-fem-fejl-k397-15",
+    "why": "a snowman and a Christmas tree, wrong season"
+   },
+   {
+    "slug": "find-fem-fejl-k399-14",
+    "why": "a foreign ambulance"
+   },
+   {
+    "slug": "labyrintopgaver-k413",
+    "why": "the beach in October"
+   },
+   {
+    "slug": "labyrintopgaver-k407-6",
+    "why": "autumn leaves and a pumpkin in the lesson for spring"
+   },
+   {
+    "slug": "tegn-efter-i-kvadratnet-k286-3",
+    "why": "the first picture is the one of skoleuge 2"
+   },
+   {
+    "slug": "tegn-trin-for-trin-k396-19",
+    "why": "the pelican of two weeks before"
+   },
+   {
+    "slug": "find-par-postkontor-k057-2",
+    "why": "a foreign letter box"
+   }
+  ]
  }
 }

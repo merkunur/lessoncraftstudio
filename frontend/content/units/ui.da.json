@@ -253,5 +253,8 @@
  "planLeadYear_K": "{units} forløb i den rækkefølge, du underviser, {weeks} uger i alt. De øvrige {free} uger er sat af til starten, tre observationer i løbet af året og luft i planen.",
  "freeStart_K": "Opstart og første observation",
  "freeMiddle_K": "Observation midt på året",
- "freeEnd_K": "Observation sidst på året"
+ "freeEnd_K": "Observation sidst på året",
+ "unitEnd_1_K": "Sidst i forløbet er der en dag mere: Børnene vælger noget, de vil lege igen, og du laver observationen i små hold.",
+ "unitEnd_2_K": "Sidst i forløbet er der to dage mere: en dag, hvor børnene vælger noget, de vil lege igen, og en dag, hvor du laver observationen i små hold.",
+ "lessonExtra_K": "Ekstra lektion: gør ikke forløbet længere og er ikke med i observationen. Passer til en uge med luft eller til børn, der har lyst til mere."
 }

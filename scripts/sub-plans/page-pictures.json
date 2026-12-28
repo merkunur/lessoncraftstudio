@@ -5944,6 +5944,112 @@
    ],
    "words": []
   },
+  "billedserier-k940-4": {
+   "pictures": [
+    "cloud"
+   ],
+   "words": [
+    "gummistøvler",
+    "hund",
+    "kurv",
+    "sky",
+    "støvler",
+    "telefon",
+    "tordenvejr"
+   ]
+  },
+  "billedserier-k940-5": {
+   "pictures": [
+    "bucket",
+    "butterfly"
+   ],
+   "words": [
+    "bamse",
+    "fiskestang",
+    "frø",
+    "grød",
+    "jorden",
+    "næse",
+    "sand",
+    "sommerfugl",
+    "spand",
+    "vanter"
+   ]
+  },
+  "billedserier-k941-4": {
+   "pictures": [
+    "pig",
+    "rooster"
+   ],
+   "words": [
+    "pandekage"
+   ]
+  },
+  "billedserier-k941-5": {
+   "pictures": [
+    "pig",
+    "rooster"
+   ],
+   "words": [
+    "bager",
+    "pandekage"
+   ]
+  },
+  "billedserier-k942-3": {
+   "pictures": [],
+   "words": [
+    "have"
+   ]
+  },
+  "billedserier-k942-4": {
+   "pictures": [],
+   "words": [
+    "lampe",
+    "tænder"
+   ]
+  },
+  "billedserier-k942-5": {
+   "pictures": [
+    "blocks"
+   ],
+   "words": [
+    "have",
+    "klodser",
+    "vante"
+   ]
+  },
+  "bogstavkendskab-k222-3": {
+   "pictures": [],
+   "words": []
+  },
+  "bogstavkendskab-k222-4": {
+   "pictures": [],
+   "words": []
+  },
+  "bogstavkendskab-k229-3": {
+   "pictures": [],
+   "words": []
+  },
+  "bogstavkendskab-k229-4": {
+   "pictures": [],
+   "words": []
+  },
+  "bogstavkendskab-k905-3": {
+   "pictures": [],
+   "words": [
+    "bil",
+    "bog",
+    "bus"
+   ]
+  },
+  "bogstavkendskab-k905-4": {
+   "pictures": [],
+   "words": [
+    "barnevogn",
+    "bog",
+    "skraldespand"
+   ]
+  },
   "boites-a-sons-animaux-du-zoo-k329-4": {
    "pictures": [
     "bear",
@@ -6654,6 +6760,18 @@
     "pudding",
     "sängerin",
     "zange"
+   ]
+  },
+  "byg-saetninger-k738-3": {
+   "pictures": [
+    "cat",
+    "horse",
+    "ice",
+    "mouse",
+    "sun"
+   ],
+   "words": [
+    "stol"
    ]
   },
   "c-est-moi-g2083-3": {
@@ -15827,6 +15945,51 @@
     "wolven"
    ]
   },
+  "ental-og-flertal-k875-3": {
+   "pictures": [
+    "apple",
+    "car",
+    "cat",
+    "cow",
+    "tooth"
+   ],
+   "words": [
+    "bil",
+    "biler",
+    "bog",
+    "bøger",
+    "fødder",
+    "kat",
+    "katte",
+    "køer",
+    "tand",
+    "tænder",
+    "æble",
+    "æbler"
+   ]
+  },
+  "ental-og-flertal-k875-4": {
+   "pictures": [
+    "book",
+    "cat",
+    "cow",
+    "hand",
+    "mouse"
+   ],
+   "words": [
+    "bil",
+    "biler",
+    "bog",
+    "bøger",
+    "fødder",
+    "hånd",
+    "hænder",
+    "kat",
+    "katte",
+    "køer",
+    "mus"
+   ]
+  },
   "entall-og-flertall-g3151-4": {
    "pictures": [],
    "words": [
@@ -16645,6 +16808,15 @@
     "kanin",
     "uggla",
     "ödla"
+   ]
+  },
+  "faktakort-om-dyr-k945-3": {
+   "pictures": [],
+   "words": [
+    "bog",
+    "græs",
+    "jorden",
+    "ører"
    ]
   },
   "familie-en-stamboom-g1656-3": {
@@ -17768,6 +17940,255 @@
   },
   "figures-planes-k368-6": {
    "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k397": {
+   "pictures": [],
+   "words": [
+    "skovl",
+    "spand"
+   ]
+  },
+  "find-fem-fejl-k397-11": {
+   "pictures": [],
+   "words": [
+    "kalkun"
+   ]
+  },
+  "find-fem-fejl-k397-12": {
+   "pictures": [],
+   "words": [
+    "tennis"
+   ]
+  },
+  "find-fem-fejl-k397-13": {
+   "pictures": [],
+   "words": [
+    "bjørn"
+   ]
+  },
+  "find-fem-fejl-k397-14": {
+   "pictures": [],
+   "words": [
+    "autocamper"
+   ]
+  },
+  "find-fem-fejl-k397-16": {
+   "pictures": [],
+   "words": [
+    "hamster"
+   ]
+  },
+  "find-fem-fejl-k397-17": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k397-18": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k398": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k398-5": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k398-6": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k398-7": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k399-10": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k399-11": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k399-13": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k399-15": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k399-16": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k399-9": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k400": {
+   "pictures": [],
+   "words": []
+  },
+  "find-fem-fejl-k400-5": {
+   "pictures": [],
+   "words": []
+  },
+  "find-forskellen-blomster-k069-2": {
+   "pictures": [
+    "bluebell",
+    "buttercup",
+    "carnation",
+    "cornflower",
+    "daffodil",
+    "forget-me-not",
+    "forsythia",
+    "snowdrop",
+    "trillium"
+   ],
+   "words": []
+  },
+  "find-forskellen-dessert-s-h-k039-4": {
+   "pictures": [
+    "biscuit",
+    "cupcake",
+    "donut",
+    "lollipop",
+    "muffin",
+    "pudding"
+   ],
+   "words": []
+  },
+  "find-forskellen-dyr-k069": {
+   "pictures": [
+    "camel",
+    "donkey",
+    "duck",
+    "giraffe",
+    "moose",
+    "raccoon",
+    "seagull",
+    "tiger"
+   ],
+   "words": []
+  },
+  "find-forskellen-former-k044": {
+   "pictures": [
+    "cylinder",
+    "moon",
+    "parallelogram",
+    "pentagon"
+   ],
+   "words": []
+  },
+  "find-forskellen-former-k069": {
+   "pictures": [
+    "cylinder",
+    "heart",
+    "moon",
+    "parallelogram",
+    "pyramid",
+    "star",
+    "trapezoid",
+    "triangle"
+   ],
+   "words": []
+  },
+  "find-forskellen-frugter-k039": {
+   "pictures": [
+    "avocado",
+    "coconut",
+    "kiwi",
+    "orange",
+    "raspberry"
+   ],
+   "words": []
+  },
+  "find-forskellen-grontsager-sh-2-k044-2": {
+   "pictures": [
+    "corn",
+    "spinach",
+    "turnip"
+   ],
+   "words": []
+  },
+  "find-forskellen-hospital-k044-3": {
+   "pictures": [
+    "ambulance",
+    "bed",
+    "bracelet",
+    "gloves"
+   ],
+   "words": []
+  },
+  "find-forskellen-krybdyr-og-padder-k044-5": {
+   "pictures": [
+    "alligator",
+    "chameleon",
+    "salamander",
+    "tortoise"
+   ],
+   "words": []
+  },
+  "find-forskellen-mobler-sh-k039-6": {
+   "pictures": [
+    "bowl",
+    "chair",
+    "dresser",
+    "sofa",
+    "stool",
+    "wardrobe"
+   ],
+   "words": []
+  },
+  "find-forskellen-strand-sh-2-k044-6": {
+   "pictures": [
+    "boat",
+    "crab",
+    "snorkel",
+    "umbrella"
+   ],
+   "words": []
+  },
+  "find-forskellen-toj-sh-k039-2": {
+   "pictures": [
+    "dress",
+    "jacket",
+    "necktie",
+    "shirt",
+    "shorts",
+    "sock",
+    "sunglasses"
+   ],
+   "words": []
+  },
+  "find-par-klassevaerelse-k057-3": {
+   "pictures": [
+    "book",
+    "calculator",
+    "chair",
+    "folder",
+    "tape"
+   ],
+   "words": []
+  },
+  "find-par-koretojer-k057": {
+   "pictures": [
+    "canoe",
+    "excavator",
+    "sailboat"
+   ],
+   "words": []
+  },
+  "find-par-legetoj-k057": {
+   "pictures": [
+    "dinosaur",
+    "helicopter",
+    "robot",
+    "sandbox",
+    "swing"
+   ],
    "words": []
   },
   "find-the-differences-easy-g2388-3": {
@@ -19074,6 +19495,18 @@
    "pictures": [],
    "words": []
   },
+  "foelelser-k735-4": {
+   "pictures": [],
+   "words": [
+    "have"
+   ]
+  },
+  "foelelser-k735-5": {
+   "pictures": [],
+   "words": [
+    "have"
+   ]
+  },
   "foerstelyd-k535-2": {
    "pictures": [
     "airplane",
@@ -19913,6 +20346,33 @@
    ],
    "words": []
   },
+  "forlyd-k221-2": {
+   "pictures": [
+    "bee",
+    "cheese",
+    "comb",
+    "goat",
+    "igloo",
+    "jacket",
+    "seal",
+    "vest"
+   ],
+   "words": []
+  },
+  "forlyd-k228-3": {
+   "pictures": [
+    "book",
+    "bus",
+    "cloud",
+    "comb",
+    "cow",
+    "cup",
+    "leg",
+    "shoe",
+    "sun"
+   ],
+   "words": []
+  },
   "forsta-ljudet-k221-2": {
    "pictures": [
     "corn",
@@ -20366,6 +20826,71 @@
     "toothbrush"
    ],
    "words": []
+  },
+  "gaet-ordet-k928-3": {
+   "pictures": [
+    "backpack",
+    "cake",
+    "chair",
+    "door",
+    "flower",
+    "horse",
+    "jacket",
+    "key",
+    "shovel",
+    "snowman",
+    "table",
+    "vase"
+   ],
+   "words": [
+    "blomst",
+    "blomster",
+    "bord",
+    "dør",
+    "have",
+    "hest",
+    "jakke",
+    "kage",
+    "kurv",
+    "rygsæk",
+    "skovl",
+    "snemand",
+    "stol",
+    "vase"
+   ]
+  },
+  "gaet-ordet-k928-4": {
+   "pictures": [
+    "beanie",
+    "cake",
+    "comb",
+    "hammer",
+    "mittens",
+    "rake",
+    "rug",
+    "scissors",
+    "shovel",
+    "snowman",
+    "sock",
+    "toothbrush"
+   ],
+   "words": [
+    "hammer",
+    "hue",
+    "kage",
+    "kam",
+    "pude",
+    "reder",
+    "rive",
+    "saks",
+    "skovl",
+    "snemand",
+    "sok",
+    "tandbørste",
+    "tænder",
+    "tæppe",
+    "vanter"
+   ]
   },
   "gangetabellen-g3358-3": {
    "pictures": [],
@@ -42067,6 +42592,78 @@
    ],
    "words": []
   },
+  "labyrintopgaver-k405": {
+   "pictures": [
+    "apple",
+    "buttercup",
+    "butterfly",
+    "dandelion",
+    "hedgehog",
+    "ladybug",
+    "mouse"
+   ],
+   "words": []
+  },
+  "labyrintopgaver-k405-13": {
+   "pictures": [
+    "cat",
+    "goat",
+    "pig",
+    "rooster",
+    "turkey"
+   ],
+   "words": []
+  },
+  "labyrintopgaver-k405-14": {
+   "pictures": [
+    "biking",
+    "dog",
+    "pigeon",
+    "sandbox",
+    "slide"
+   ],
+   "words": []
+  },
+  "labyrintopgaver-k406": {
+   "pictures": [
+    "butterfly",
+    "cat",
+    "cherry",
+    "dog",
+    "tulip"
+   ],
+   "words": []
+  },
+  "labyrintopgaver-k407-8": {
+   "pictures": [
+    "dragonfly",
+    "frog",
+    "kingfisher",
+    "snail",
+    "turtle"
+   ],
+   "words": []
+  },
+  "labyrintopgaver-k413-7": {
+   "pictures": [
+    "hay",
+    "horse",
+    "rooster",
+    "scarecrow",
+    "wheelbarrow"
+   ],
+   "words": []
+  },
+  "labyrintopgaver-k413-8": {
+   "pictures": [
+    "butterfly",
+    "hedgehog",
+    "ladybug",
+    "leaf",
+    "mushroom"
+   ],
+   "words": []
+  },
   "labyrintoppgaver-g1420": {
    "pictures": [
     "banana",
@@ -44333,6 +44930,72 @@
    ],
    "words": [
     "kamelin"
+   ]
+  },
+  "laes-og-farvelaeg-k933-4": {
+   "pictures": [],
+   "words": [
+    "blyant"
+   ]
+  },
+  "laes-og-farvelaeg-k933-5": {
+   "pictures": [],
+   "words": [
+    "blyant"
+   ]
+  },
+  "laes-og-goer-k086-3": {
+   "pictures": [
+    "drum"
+   ],
+   "words": [
+    "jorden",
+    "kylling",
+    "kyllinger",
+    "reb",
+    "sjippetov",
+    "skov",
+    "tromme"
+   ]
+  },
+  "laes-og-goer-k934-3": {
+   "pictures": [],
+   "words": [
+    "knæ"
+   ]
+  },
+  "laeseforstaaelse-k742-3": {
+   "pictures": [
+    "cake",
+    "cat",
+    "owl",
+    "sock",
+    "star"
+   ],
+   "words": [
+    "and",
+    "færge",
+    "kage",
+    "kat",
+    "skov",
+    "sok",
+    "ugle"
+   ]
+  },
+  "laeseforstaaelse-k742-4": {
+   "pictures": [
+    "baker",
+    "fish",
+    "hat",
+    "key",
+    "tent"
+   ],
+   "words": [
+    "bager",
+    "fisk",
+    "færge",
+    "hat",
+    "telt"
    ]
   },
   "lagebeziehungen-fahrzeuge-k066": {
@@ -62370,6 +63033,34 @@
     "bru"
    ]
   },
+  "matchning-k944-3": {
+   "pictures": [
+    "goat"
+   ],
+   "words": [
+    "bord",
+    "bro"
+   ]
+  },
+  "matchning-k944-4": {
+   "pictures": [
+    "goat"
+   ],
+   "words": [
+    "bord",
+    "bro",
+    "gryde",
+    "hoved"
+   ]
+  },
+  "matchning-k944-5": {
+   "pictures": [
+    "goat"
+   ],
+   "words": [
+    "bord"
+   ]
+  },
   "matchning-k949-3": {
    "pictures": [
     "faucet",
@@ -65234,6 +65925,85 @@
     "vis",
     "vos",
     "zak"
+   ]
+  },
+  "modsaetninger-k930-3": {
+   "pictures": [],
+   "words": [
+    "båd",
+    "teater"
+   ]
+  },
+  "modsaetninger-k930-4": {
+   "pictures": [],
+   "words": [
+    "båd",
+    "fugl",
+    "klodser",
+    "teater"
+   ]
+  },
+  "modsaetninger-k930-5": {
+   "pictures": [],
+   "words": [
+    "seng"
+   ]
+  },
+  "modsaetninger-k936-3": {
+   "pictures": [
+    "alligator",
+    "campfire",
+    "carrot",
+    "cloud",
+    "cookie",
+    "feather",
+    "hammer",
+    "house",
+    "knife",
+    "snowflake",
+    "sock",
+    "strawberry"
+   ],
+   "words": [
+    "bål",
+    "fjer",
+    "gulerod",
+    "hammer",
+    "jordbær",
+    "kniv",
+    "krokodille",
+    "sjippetov",
+    "sky",
+    "småkage",
+    "snefnug",
+    "sok"
+   ]
+  },
+  "modsaetninger-k936-4": {
+   "pictures": [
+    "alligator",
+    "cloud",
+    "drum",
+    "feather",
+    "hammer",
+    "icicle",
+    "mitten",
+    "scarf",
+    "strawberry",
+    "sun"
+   ],
+   "words": [
+    "bamse",
+    "fjer",
+    "halstørklæde",
+    "hammer",
+    "jordbær",
+    "krokodille",
+    "pude",
+    "sky",
+    "sol",
+    "tromme",
+    "vante"
    ]
   },
   "money-animals-g2289": {
@@ -71294,6 +72064,97 @@
    ],
    "words": []
   },
+  "ordforraad-k235": {
+   "pictures": [
+    "ambulance",
+    "apple",
+    "avocado",
+    "banana",
+    "bicycle",
+    "camel"
+   ],
+   "words": []
+  },
+  "ordforraad-k235-2": {
+   "pictures": [
+    "ambulance",
+    "apricot",
+    "avocado",
+    "banana",
+    "bicycle"
+   ],
+   "words": []
+  },
+  "ordforraad-k909-3": {
+   "pictures": [
+    "bee",
+    "carrot",
+    "dragon",
+    "flower",
+    "hammer",
+    "kite",
+    "map",
+    "pliers",
+    "seaweed"
+   ],
+   "words": [
+    "drage",
+    "mus",
+    "snegl",
+    "tang"
+   ]
+  },
+  "ordforraad-k909-4": {
+   "pictures": [
+    "chair",
+    "hammer",
+    "leaf",
+    "mouse",
+    "pear"
+   ],
+   "words": [
+    "mus",
+    "pære",
+    "snegl"
+   ]
+  },
+  "ordforraad-k926-3": {
+   "pictures": [
+    "lighthouse",
+    "pinecone"
+   ],
+   "words": [
+    "edderkop",
+    "fyrtårn"
+   ]
+  },
+  "ordforraad-k926-4": {
+   "pictures": [
+    "acorn",
+    "kite",
+    "pinecone"
+   ],
+   "words": [
+    "agern",
+    "drage",
+    "egern",
+    "fugl",
+    "have",
+    "rede"
+   ]
+  },
+  "ordforraad-k926-5": {
+   "pictures": [
+    "kite",
+    "lantern",
+    "lighthouse"
+   ],
+   "words": [
+    "drage",
+    "fyrtårn",
+    "have"
+   ]
+  },
   "ordinal-numbers-pets-g1317": {
    "pictures": [
     "cat",
@@ -76575,6 +77436,14 @@
     "woodpecker"
    ],
    "words": []
+  },
+  "plantens-dele-k946-3": {
+   "pictures": [
+    "bicycle"
+   ],
+   "words": [
+    "museer"
+   ]
   },
   "plantens-deler-g1376-3": {
    "pictures": [],
@@ -84440,16 +85309,20 @@
     "sock"
    ],
    "words": [
-    "banan",
-    "bru",
-    "båt",
-    "eple",
-    "geit",
-    "maur",
-    "mus",
-    "pære",
-    "sko",
-    "sokk"
+    "hat",
+    "hest",
+    "jakke",
+    "kanin",
+    "kat",
+    "kirke",
+    "kost",
+    "mund",
+    "ost",
+    "pensel",
+    "spand",
+    "tand",
+    "vandpyt",
+    "vest"
    ]
   },
   "rimord-k187-4": {
@@ -84464,17 +85337,20 @@
     "tooth"
    ],
    "words": [
-    "banan",
-    "kongle",
-    "mango",
-    "ost",
-    "pute",
-    "rev",
-    "sko",
+    "bjørn",
+    "gris",
+    "hat",
+    "hest",
+    "kage",
+    "kat",
+    "lampe",
+    "måne",
+    "pude",
+    "regnbue",
     "sol",
-    "sopp",
     "stol",
-    "tann"
+    "ulv",
+    "ørn"
    ]
   },
   "rimord-k187-5": {
@@ -84489,18 +85365,19 @@
     "sock"
    ],
    "words": [
-    "buss",
-    "kongle",
-    "lampe",
-    "maur",
-    "mus",
-    "pute",
-    "pære",
+    "båd",
+    "dør",
+    "frø",
+    "gulerod",
+    "hane",
+    "hue",
+    "kost",
+    "ost",
+    "pensel",
+    "regnbue",
     "sko",
-    "sokk",
-    "sol",
-    "sopp",
-    "stol"
+    "sky",
+    "svane"
    ]
   },
   "rimord-k352": {
@@ -87730,21 +88607,25 @@
     "toothbrush"
    ],
    "words": [
-    "bil",
-    "brannbil",
-    "buss",
-    "bål",
-    "drage",
-    "fly",
-    "lue",
-    "papir",
-    "pensel",
-    "saks",
-    "ski",
-    "sko",
-    "snømann",
-    "tann",
-    "tannbørste"
+    "bog",
+    "briller",
+    "bro",
+    "cykel",
+    "hat",
+    "have",
+    "hjelm",
+    "kam",
+    "kasse",
+    "madkasse",
+    "paraply",
+    "regnbue",
+    "snemand",
+    "sol",
+    "solbriller",
+    "tand",
+    "tandbørste",
+    "æble",
+    "øje"
    ]
   },
   "sammensatte-ord-k915-4": {
@@ -87762,22 +88643,21 @@
     "strawberry"
    ],
    "words": [
-    "bil",
-    "blåbær",
-    "bok",
-    "eple",
-    "hai",
-    "jordbær",
-    "kopp",
-    "lampe",
-    "lommelykt",
-    "lykt",
-    "matboks",
-    "måne",
+    "briller",
+    "fugl",
+    "hat",
+    "have",
+    "isbjørn",
+    "kælk",
+    "lommelygte",
+    "paraply",
     "regnbue",
-    "sjøstjerne",
     "sky",
-    "sol"
+    "snemand",
+    "sol",
+    "solbriller",
+    "sommerfugl",
+    "øje"
    ]
   },
   "sammensatte-ord-k915-5": {
@@ -87796,21 +88676,24 @@
     "sunglasses"
    ],
    "words": [
-    "ballong",
-    "blåbær",
-    "bok",
-    "briller",
-    "eple",
-    "fisk",
-    "fot",
-    "fotball",
+    "banan",
+    "bil",
+    "blomst",
+    "brandbil",
+    "bus",
+    "cykel",
+    "glas",
+    "gris",
+    "have",
+    "hjelm",
+    "hoved",
     "jordbær",
-    "lue",
-    "matboks",
-    "sol",
-    "solbriller",
-    "spade",
-    "øye"
+    "melon",
+    "mus",
+    "pindsvin",
+    "snemand",
+    "vandmelon",
+    "æble"
    ]
   },
   "sanalliset-tehtavat-asusteet-g2510-4": {
@@ -88909,6 +89792,74 @@
    "words": [
     "ører",
     "øyne"
+   ]
+  },
+  "sanserne-k903-4": {
+   "pictures": [
+    "beanie",
+    "chair",
+    "clock",
+    "drum",
+    "guitar",
+    "moon",
+    "shoe",
+    "sun",
+    "trumpet"
+   ],
+   "words": [
+    "guitar",
+    "hue",
+    "måne",
+    "pude",
+    "sko",
+    "sol",
+    "stol",
+    "støvsuger",
+    "tromme",
+    "trommer",
+    "trompet"
+   ]
+  },
+  "sanserne-k903-5": {
+   "pictures": [
+    "balloon",
+    "bed",
+    "broom",
+    "door",
+    "fork",
+    "glass",
+    "hammer",
+    "pencil",
+    "rug",
+    "sailboat",
+    "scissors"
+   ],
+   "words": [
+    "ballon",
+    "blyant",
+    "dør",
+    "gaffel",
+    "glas",
+    "hammer",
+    "kost",
+    "saks",
+    "sejlbåd",
+    "seng",
+    "tæppe"
+   ]
+  },
+  "sanserne-k924-3": {
+   "pictures": [],
+   "words": [
+    "øjne",
+    "ører"
+   ]
+  },
+  "sanserne-k924-4": {
+   "pictures": [],
+   "words": [
+    "øjne",
+    "ører"
    ]
   },
   "satataulun-palat-g2321": {
@@ -92550,6 +93501,51 @@
     "strumpa"
    ]
   },
+  "skriveforberedende-oevelser-farver-k387-2": {
+   "pictures": [
+    "beige",
+    "black",
+    "gray",
+    "green",
+    "orange",
+    "red",
+    "turquoise",
+    "white"
+   ],
+   "words": []
+  },
+  "skriveforberedende-oevelser-klassevaerelse-k245-3": {
+   "pictures": [
+    "globe",
+    "ruler"
+   ],
+   "words": [
+    "blyant",
+    "bølger"
+   ]
+  },
+  "skriveforberedende-oevelser-kokken-sh-k385-3": {
+   "pictures": [
+    "bowl",
+    "jar",
+    "ladle",
+    "microwave",
+    "pot"
+   ],
+   "words": [
+    "blyant"
+   ]
+  },
+  "skriveforberedende-oevelser-tilbehor-k246-3": {
+   "pictures": [
+    "crown",
+    "vest"
+   ],
+   "words": [
+    "blyant",
+    "sløjfer"
+   ]
+  },
   "skriveforberedende-ovelser-aktiviteter-k385-4": {
    "pictures": [
     "photography",
@@ -93345,6 +94341,61 @@
     "xylophone"
    ],
    "words": []
+  },
+  "sorter-i-grupper-k739-3": {
+   "pictures": [
+    "cat",
+    "door"
+   ],
+   "words": [
+    "dør",
+    "have",
+    "kat",
+    "sko",
+    "skov"
+   ]
+  },
+  "sorter-i-grupper-k739-4": {
+   "pictures": [
+    "balloon",
+    "bicycle",
+    "fridge"
+   ],
+   "words": [
+    "ballon",
+    "balloner",
+    "cykel",
+    "have",
+    "kage",
+    "køleskab",
+    "sko"
+   ]
+  },
+  "sorter-i-grupper-k939-3": {
+   "pictures": [
+    "turtle"
+   ],
+   "words": [
+    "bolle",
+    "bro",
+    "geder",
+    "grød",
+    "skildpadde",
+    "sol"
+   ]
+  },
+  "sorter-i-grupper-k939-4": {
+   "pictures": [
+    "turtle"
+   ],
+   "words": [
+    "gris",
+    "grød",
+    "have",
+    "krus",
+    "mus",
+    "tæppe"
+   ]
   },
   "sortera-i-naturen-g1201-3": {
    "pictures": [
@@ -98471,6 +99522,341 @@
     "sopp"
    ]
   },
+  "sproglig-opmaerksomhed-k232-2": {
+   "pictures": [
+    "bear",
+    "bucket",
+    "eagle",
+    "horse",
+    "house",
+    "mouse",
+    "rooster",
+    "swan",
+    "tooth",
+    "vest"
+   ],
+   "words": []
+  },
+  "sproglig-opmaerksomhed-k232-3": {
+   "pictures": [
+    "bucket",
+    "cat",
+    "hat",
+    "horse",
+    "house",
+    "mouse",
+    "rooster",
+    "swan",
+    "tooth",
+    "vest"
+   ],
+   "words": []
+  },
+  "sproglig-opmaerksomhed-k232-4": {
+   "pictures": [
+    "bucket",
+    "cat",
+    "hat",
+    "horse",
+    "house",
+    "mirror",
+    "mouse",
+    "tooth",
+    "vest"
+   ],
+   "words": []
+  },
+  "sproglig-opmaerksomhed-k233-3": {
+   "pictures": [
+    "bee",
+    "doll",
+    "flamingo",
+    "garage",
+    "leg",
+    "xylophone"
+   ],
+   "words": []
+  },
+  "sproglig-opmaerksomhed-k233-4": {
+   "pictures": [
+    "banana",
+    "bus",
+    "door",
+    "dress",
+    "garage",
+    "glue",
+    "pajamas",
+    "panda"
+   ],
+   "words": []
+  },
+  "sproglig-opmaerksomhed-k233-5": {
+   "pictures": [
+    "banana",
+    "cow",
+    "glue",
+    "lamp",
+    "xylophone"
+   ],
+   "words": []
+  },
+  "sproglig-opmaerksomhed-k908-3": {
+   "pictures": [
+    "book",
+    "bus",
+    "car",
+    "comb",
+    "house",
+    "lamp",
+    "lion",
+    "rabbit",
+    "table"
+   ],
+   "words": [
+    "bil",
+    "bog",
+    "bord",
+    "bus",
+    "kam",
+    "kanin",
+    "kop",
+    "lam",
+    "lampe",
+    "løve",
+    "robot"
+   ]
+  },
+  "sproglig-opmaerksomhed-k908-4": {
+   "pictures": [
+    "cake",
+    "cat",
+    "cheese",
+    "cow",
+    "lamp",
+    "lion",
+    "lock",
+    "onion",
+    "pear",
+    "sock"
+   ],
+   "words": [
+    "gås",
+    "kage",
+    "kat",
+    "lam",
+    "lampe",
+    "lås",
+    "løg",
+    "løve",
+    "ost",
+    "pære",
+    "robot",
+    "sok"
+   ]
+  },
+  "sproglig-opmaerksomhed-k908-5": {
+   "pictures": [
+    "banana",
+    "campfire",
+    "car",
+    "comb",
+    "house",
+    "leaf",
+    "moon",
+    "mouse",
+    "table"
+   ],
+   "words": [
+    "banan",
+    "bil",
+    "bord",
+    "bål",
+    "kam",
+    "kop",
+    "lam",
+    "mus",
+    "måne",
+    "robot"
+   ]
+  },
+  "sproglig-opmaerksomhed-k911-3": {
+   "pictures": [],
+   "words": [
+    "støvler"
+   ]
+  },
+  "sproglig-opmaerksomhed-k911-4": {
+   "pictures": [],
+   "words": [
+    "bager",
+    "boller",
+    "cykel",
+    "støvler"
+   ]
+  },
+  "sproglig-opmaerksomhed-k911-5": {
+   "pictures": [],
+   "words": []
+  },
+  "sproglig-opmaerksomhed-k914-3": {
+   "pictures": [],
+   "words": [
+    "bil",
+    "gås",
+    "hat",
+    "lam",
+    "lås",
+    "mus"
+   ]
+  },
+  "sproglig-opmaerksomhed-k914-4": {
+   "pictures": [],
+   "words": [
+    "bil",
+    "gås",
+    "kam",
+    "lam",
+    "mus"
+   ]
+  },
+  "sproglig-opmaerksomhed-k914-5": {
+   "pictures": [],
+   "words": [
+    "bil",
+    "hat",
+    "hest",
+    "kat",
+    "lam",
+    "mus",
+    "vest"
+   ]
+  },
+  "stavelser-k904-4": {
+   "pictures": [
+    "banana",
+    "butterfly",
+    "moon",
+    "mouse",
+    "sun"
+   ],
+   "words": [
+    "banan",
+    "fugl",
+    "mus",
+    "måne",
+    "sol",
+    "sommerfugl",
+    "telefon"
+   ]
+  },
+  "stavelser-k904-5": {
+   "pictures": [
+    "butterfly",
+    "cow",
+    "elephant",
+    "hat",
+    "lion",
+    "tomato"
+   ],
+   "words": [
+    "elefant",
+    "fugl",
+    "hat",
+    "løve",
+    "sommerfugl",
+    "tomat"
+   ]
+  },
+  "stavelser-k912-3": {
+   "pictures": [
+    "apple",
+    "bicycle",
+    "bucket",
+    "cake",
+    "car",
+    "foot",
+    "horse",
+    "jacket",
+    "tooth",
+    "toothbrush"
+   ],
+   "words": [
+    "badebold",
+    "bil",
+    "bjørn",
+    "brandbil",
+    "cykel",
+    "fod",
+    "fodbold",
+    "hest",
+    "jakke",
+    "kage",
+    "klodser",
+    "spand",
+    "tand",
+    "tandbørste",
+    "æble"
+   ]
+  },
+  "stavelser-k912-4": {
+   "pictures": [
+    "bear",
+    "fish",
+    "flashlight",
+    "foot",
+    "horse",
+    "jacket",
+    "lantern",
+    "star"
+   ],
+   "words": [
+    "bjørn",
+    "bukser",
+    "fisk",
+    "fod",
+    "fodbold",
+    "hest",
+    "hund",
+    "isbjørn",
+    "jakke",
+    "klodser",
+    "lommelygte",
+    "søstjerne"
+   ]
+  },
+  "stavelser-k912-5": {
+   "pictures": [
+    "bicycle",
+    "car",
+    "cat",
+    "fork",
+    "hat",
+    "lamp",
+    "rainbow",
+    "ring",
+    "sand",
+    "sun"
+   ],
+   "words": [
+    "bil",
+    "bjørn",
+    "brandbil",
+    "båd",
+    "cykel",
+    "finger",
+    "gaffel",
+    "hat",
+    "kat",
+    "klodser",
+    "lampe",
+    "næse",
+    "regnbue",
+    "sand",
+    "sandslot",
+    "sol",
+    "solhat"
+   ]
+  },
   "stavningsregler-g2001-3": {
    "pictures": [],
    "words": [
@@ -100050,7 +101436,25 @@
   "synonymer-k935-3": {
    "pictures": [],
    "words": [
-    "tepper"
+    "bamse",
+    "guitar",
+    "rulleskøjter",
+    "rygsæk",
+    "snemand",
+    "øjne"
+   ]
+  },
+  "synonymer-k935-4": {
+   "pictures": [
+    "bus",
+    "icicle"
+   ],
+   "words": [
+    "bamse",
+    "bus",
+    "istap",
+    "skov",
+    "øjne"
    ]
   },
   "synonymes-g1395": {
@@ -101751,6 +103155,38 @@
     "wolk"
    ]
   },
+  "tegn-efter-i-kvadratnet-k286": {
+   "pictures": [],
+   "words": []
+  },
+  "tegn-efter-i-kvadratnet-k286-2": {
+   "pictures": [],
+   "words": []
+  },
+  "tegn-efter-i-kvadratnet-k286-4": {
+   "pictures": [],
+   "words": []
+  },
+  "tegn-efter-stregerne-k421-8": {
+   "pictures": [],
+   "words": []
+  },
+  "tegn-efter-stregerne-k422-7": {
+   "pictures": [],
+   "words": []
+  },
+  "tegn-efter-stregerne-k423-7": {
+   "pictures": [],
+   "words": []
+  },
+  "tegn-efter-stregerne-k424-7": {
+   "pictures": [],
+   "words": []
+  },
+  "tegn-efter-stregerne-k431-7": {
+   "pictures": [],
+   "words": []
+  },
   "tegn-etter-i-rutenett-k286": {
    "pictures": [],
    "words": []
@@ -102434,6 +103870,128 @@
   "tegn-steg-for-steg-k404-9": {
    "pictures": [],
    "words": []
+  },
+  "tegn-trin-for-trin-k396": {
+   "pictures": [],
+   "words": [
+    "kat",
+    "papir"
+   ]
+  },
+  "tegn-trin-for-trin-k396-14": {
+   "pictures": [],
+   "words": [
+    "skildpadde"
+   ]
+  },
+  "tegn-trin-for-trin-k396-15": {
+   "pictures": [],
+   "words": [
+    "pingvin"
+   ]
+  },
+  "tegn-trin-for-trin-k396-16": {
+   "pictures": [],
+   "words": [
+    "and"
+   ]
+  },
+  "tegn-trin-for-trin-k396-17": {
+   "pictures": [],
+   "words": [
+    "hest"
+   ]
+  },
+  "tegn-trin-for-trin-k396-18": {
+   "pictures": [],
+   "words": [
+    "tromme"
+   ]
+  },
+  "tegn-trin-for-trin-k396-20": {
+   "pictures": [],
+   "words": [
+    "hummer"
+   ]
+  },
+  "tegn-trin-for-trin-k396-21": {
+   "pictures": [],
+   "words": [
+    "isbæger"
+   ]
+  },
+  "tegn-trin-for-trin-k396-22": {
+   "pictures": [],
+   "words": [
+    "hjort"
+   ]
+  },
+  "tegn-trin-for-trin-k396-23": {
+   "pictures": [],
+   "words": [
+    "helikopter"
+   ]
+  },
+  "tegn-trin-for-trin-k401": {
+   "pictures": [],
+   "words": [
+    "hund"
+   ]
+  },
+  "tegn-trin-for-trin-k401-8": {
+   "pictures": [],
+   "words": [
+    "vaskebjørn"
+   ]
+  },
+  "tegn-trin-for-trin-k401-9": {
+   "pictures": [],
+   "words": [
+    "koala"
+   ]
+  },
+  "tegn-trin-for-trin-k402": {
+   "pictures": [],
+   "words": [
+    "blyant",
+    "kanin"
+   ]
+  },
+  "tegn-trin-for-trin-k402-10": {
+   "pictures": [],
+   "words": [
+    "tyrannosaurus rex"
+   ]
+  },
+  "tegn-trin-for-trin-k402-8": {
+   "pictures": [],
+   "words": [
+    "tromme"
+   ]
+  },
+  "tegn-trin-for-trin-k402-9": {
+   "pictures": [],
+   "words": [
+    "pelikan"
+   ]
+  },
+  "tegn-trin-for-trin-k403": {
+   "pictures": [],
+   "words": [
+    "hest"
+   ]
+  },
+  "tegn-trin-for-trin-k403-8": {
+   "pictures": [],
+   "words": [
+    "dinosaur"
+   ]
+  },
+  "tegn-trin-for-trin-k403-9": {
+   "pictures": [],
+   "words": [
+    "næsehorn"
+   ]
   },
   "teile-der-pflanze-g1376": {
    "pictures": [],
@@ -110618,6 +112176,15 @@
     "ice",
     "mittens",
     "seal"
+   ],
+   "words": []
+  },
+  "visuel-logik-legetoj-k068": {
+   "pictures": [
+    "bucket",
+    "doll",
+    "skateboard",
+    "swing"
    ],
    "words": []
   },

@@ -1,4 +1,524 @@
 {
  "$comment": "Guest teacher scripts of the sub packs, language da: one per teaching point (say, first, stuck; byType for one worksheet type). Written by scripts/sub-plans/apply-texts.js from scripts/sub-plans/texts/da-<grade>-weeks.js.",
- "points": {}
+ "points": {
+  "K:listening-to-noises": {
+   "byType": {
+    "K-903": {
+     "say": "»Nu skal I bruge jeres ører. Lyt til lyden, og find så billedet af det, der larmer.«",
+     "first": "Lydene står på arkets side til den voksne. Sæt først ord på billederne. Børnene lukker øjnene, og du laver den første lyd to gange. Find billedet sammen, før nogen tager blyanten.",
+     "stuck": "Barnet laver selv lyden efter dig. Peg så på billederne ét ad gangen: »Siger den her sådan?«"
+    }
+   }
+  },
+  "K:whole-body-listening": {
+   "byType": {
+    "K-924": {
+     "say": "»Lyt først helt til ende. Vis så med kroppen, hvad du hørte. Bagefter finder vi billedet.«",
+     "first": "Læs den første række fra siden til den voksne, og giv børnene tid til at vise det med kroppen. Man må lytte stående, siddende eller liggende, og ingen behøver at se på dig.",
+     "stuck": "Sig det igen, og gør det sammen med barnet. Er bevægelsen svær, kan den vises med hænderne, eller barnet kan pege på billedet."
+    }
+   }
+  },
+  "K:voice-that-fits": {
+   "byType": {
+    "K-930": {
+     "say": "»Hvor er vi henne på billedet? Hvor kraftig skal stemmen være, så de rigtige kan høre os?«",
+     "first": "Sig »Hej, her er vi« hviskende og så almindeligt. Prøv den store stemme én gang og kort. Læs så den første række fra siden til den voksne, og snak om stedet, før I farver ringen.",
+     "stuck": "Spørg: »Hvor langt væk er den, der skal høre det?« Barnet prøver stemmen og farver først bagefter."
+    }
+   }
+  },
+  "K:listen-and-follow-directions": {
+   "byType": {
+    "K-933": {
+     "say": "»Lad blyanten ligge lidt endnu. Hør hele beskeden, og farv bagefter.«",
+     "first": "Sæt ord på tøjet, og find de farver frem, I skal bruge. Læs den første besked fra siden til den voksne. Børnene siger den til dig, og så farver de.",
+     "stuck": "Læs beskeden igen i to bidder. Barnet tager den rigtige farve i hånden, før det hører, hvad der skal farves."
+    }
+   }
+  },
+  "K:talk-rules": {
+   "byType": {
+    "K-735": {
+     "say": "»Hvordan snakker vi, så alle kan høre det og komme til? Lyt til reglen, og se godt på billederne.«",
+     "first": "Spørg børnene: »Hvad plejer I at gøre, når en fortæller noget?« Så lærer de dig det. Læs derefter den første række fra siden til den voksne, og snak om den.",
+     "stuck": "Spil det med to bamser: Først taler de på én gang, så efter tur. Hvad var rarest at høre på?"
+    }
+   }
+  },
+  "K:describe-and-say-more": {
+   "byType": {
+    "K-928": {
+     "say": "»Det her er en gåde. Hør alle tre spor, og gem svaret i munden, til jeg er færdig med at læse.«",
+     "first": "Tag først en gåde uden ark: »Den hænger på væggen. Den er stor. Man kan skrive på den.« Læs så den første gåde fra siden til den voksne, og sæt ord på billederne i rækken.",
+     "stuck": "Læs ét spor ad gangen. Efter hvert spor lægger barnet fingeren over et billede, der ikke passer mere."
+    }
+   }
+  },
+  "K:follow-steps-in-order": {
+   "byType": {
+    "K-934": {
+     "say": "»Der er flere ting i beskeden. Hør det hele, gør det i rækkefølge, og skriv så tallene.«",
+     "first": "Prøv uden ark: »Klap én gang. Bagefter rækker du armene op.« Læs så den første besked helt færdig, før nogen rører sig.",
+     "stuck": "Sig beskeden sammen med barnet, og sæt en finger i vejret for hver ting. Barnet gør det, ser på billedet og skriver tallet."
+    }
+   }
+  },
+  "K:rhyme": {
+   "byType": {
+    "K-232": {
+     "say": "»Ord, der rimer, lyder ens til sidst: fløde, bløde. Sig, hvad billederne viser, og find to, der rimer.«",
+     "first": "Sig par højt, og lad børnene vifte med armene, når ordene rimer: »larve – farve«, »pind – pakke«. Sæt så ord på alle billederne på arket, før I trækker den første streg.",
+     "stuck": "Sig ét af ordene, og flyt fingeren fra billede til billede: »Rimer de to?« Barnet lytter efter slutningen af ordet."
+    }
+   }
+  },
+  "K:finish-the-rhyme": {
+   "byType": {
+    "K-187": {
+     "say": "»Jeg læser et vers, men det sidste ord mangler. Hvilket ord rimer og passer?«",
+     "first": "Prøv et uden ark: »Ude blæser en kold, kold vind, og jeg bliver rød på min …« Børnene foreslår rimord, også skøre. Læs så det første vers fra siden til den voksne, og stop før det sidste ord.",
+     "stuck": "Læs verset igen med hvert af billederne som det sidste ord. Barnet lytter efter, hvad der lyder rigtigt."
+    }
+   }
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "byType": {
+    "K-910": {
+     "say": "»Vi siger remsen sammen. Så lytter vi efter rim og mærker rytmen i hænderne.«",
+     "first": "Remsen står på siden til den voksne. Sig den to gange, mens I vugger fra side til side. Tredje gang klapper børnene på lårene. Så ser I på det første på arket.",
+     "stuck": "Klap kun ét lille stykke sammen, og sig det langsomt. Rimet er lettest at høre med to ord ad gangen."
+    }
+   }
+  },
+  "K:same-or-different-words": {
+   "byType": {
+    "K-914": {
+     "say": "»Jeg siger to ord. Er de helt ens, eller er der noget, der er anderledes? Lyt til ende.«",
+     "first": "Prøv uden ark: »dør – dør«, »dug – dyr«. Er ordene ens, lægger børnene hænderne sammen. Er de forskellige, holder de dem langt fra hinanden. Læs så ordene fra siden til den voksne.",
+     "stuck": "Sig ordene igen, og lad barnet se din mund, hvis det har lyst. Barnet siger dem selv og lytter."
+    }
+   }
+  },
+  "K:how-many-words": {
+   "byType": {
+    "K-911": {
+     "say": "»Jeg siger en sætning. Hvor mange ord er der i den? Stik en finger i vejret for hvert ord.«",
+     "first": "Gå en sætning på gulvet: »Vi – sidder – her.« Hvor mange skridt blev det? Læs så den første sætning fra siden til den voksne, først almindeligt og så med små pauser.",
+     "stuck": "Læg en klods for hvert ord. Klapper barnet stavelserne, så sig: »Nu tæller vi hele ord.«"
+    }
+   }
+  },
+  "K:spoken-written-words": {
+   "byType": {
+    "K-738": {
+     "say": "»Hvert ord får sin egen rude, også de små. Lyt til sætningen, sæt fingeren på ruderne, og farv dem.«",
+     "first": "Fire børn er en sætning: »Uret – hænger – på – væggen.« De siger ét ord hver. Også det lille »på« skulle bruge et barn. Tag så det første på arket sammen.",
+     "stuck": "Barnet skubber en klods hen på en rude for hvert ord. Når klodserne ligger rigtigt, farver det de samme ruder."
+    }
+   }
+  },
+  "K:count-syllables": {
+   "byType": {
+    "K-233": {
+     "say": "»Sig, hvad billedet viser, og klap ordet. Hvor mange klap blev det? Skriv tallet.«",
+     "first": "Klap først ord fra klassen: »dør«, »tav-le«, »ka-len-der«. Sæt så ord på billederne på arket. Skriv 1, 2, 3 og 4 stort på et papir, så børnene kan se, hvordan tallene ser ud.",
+     "stuck": "Barnet lægger hånden under hagen og siger ordet langsomt: Hagen går ned for hver stavelse. Prikker er lige så gode som et tal."
+    }
+   }
+  },
+  "K:long-and-short-words": {
+   "byType": {
+    "K-904": {
+     "say": "»Er ordet langt eller kort? Klap det, og lyt. Billedets størrelse kan ikke fortælle dig det.«",
+     "first": "Sig »hav« og »sandkorn«. »Havet er stort, og et sandkorn er småt. Men hvilket ord er længst?« Klap dem begge. Tag så den første række på arket sammen.",
+     "stuck": "Barnet lægger en klods for hvert klap. Den længste række klodser er det længste ord."
+    }
+   }
+  },
+  "K:two-words-make-one": {
+   "byType": {
+    "K-915": {
+     "say": "»To ord sætter sig fast på hinanden, og så er der et helt nyt ord. Hvad bliver det? Find billedet.«",
+     "first": "Vis to knyttede hænder: Den ene er »uld«, den anden er »sok«. Før dem sammen: »uldsok«. Tag så det første på arket sammen, og find billedet.",
+     "stuck": "Sig de to ord tættere og tættere på hinanden. Spørg så ved hvert billede: »Er det sådan en?«"
+    }
+   }
+  },
+  "K:syllable-blend-take-away-swap": {
+   "byType": {
+    "K-912": {
+     "say": "»Ordet går i stykker, og en del af det forsvinder. Hvad er der tilbage? Lyt godt efter.«",
+     "first": "Tag to klodser: Den ene er »tog«, den anden er »tur«. Skub dem sammen: »togtur«. Fjern den første. Hvad er der tilbage? Læs så det første fra siden til den voksne, og gør det samme.",
+     "stuck": "Brug to klodser til hvert ord. Barnet siger delene, tager den ene klods væk og siger det, der ligger tilbage."
+    }
+   }
+  },
+  "K:letter-identification": {
+   "byType": {
+    "K-229": {
+     "say": "»Se på bogstavet i kassen. Der gemmer sig flere af det på arket. Sæt ring om dem, du finder.«",
+     "first": "Tegn bogstavet stort i luften, og sig, hvad det hedder. Hvilke streger er det lavet af? Find så ét af dem på arket sammen.",
+     "stuck": "Læg et papir over resten, så der kun er én række ad gangen. Barnet følger bogstavet i kassen med fingeren og leder efter et, der er magen til."
+    }
+   }
+  },
+  "K:letter-case": {
+   "byType": {
+    "K-222": {
+     "say": "»Hvert stort bogstav har et lille, som det hører sammen med. Tegn en streg mellem de to.«",
+     "first": "Skriv et stort og et lille s på et papir. Hvad er ens, og hvad er anderledes? Tag så det første bogstav på arket, og find det lille sammen.",
+     "stuck": "Begynd med dem, der ligner hinanden. Er barnet i tvivl, så sig bogstavet, og lad det vælge mellem to."
+    }
+   }
+  },
+  "K:beginning-sounds": {
+   "byType": {
+    "K-228": {
+     "say": "»Hvad er på billedet? Sig ordet langsomt. Hvad begynder det med? Tegn en streg hen til bogstavet.«",
+     "first": "Sig bogstaverne på arket sammen, både navn og lyd. Tag så det første billede: Sig ordet langsomt, og hør, hvad munden gør allerførst.",
+     "stuck": "Sig ordet langsomt og den første lyd tydeligt to gange. Prøv den mod ét bogstav ad gangen: »Er det den, vi hører?«"
+    },
+    "K-221": {
+     "say": "»Sig, hvad billedet viser. Hvad begynder ordet med? Skriv det første bogstav.«",
+     "first": "Sæt ord på billederne sammen. Tag det første ord langsomt, og lyt efter begyndelsen. Børnene skriver bogstavet stort i luften, før de skriver det på arket.",
+     "stuck": "Hjælp barnet med at finde bogstavet på klassens alfabet, og lad det skrive af. Et bogstav, der vender forkert, er helt i orden i 0. klasse."
+    }
+   }
+  },
+  "K:onset-rime-blend": {
+   "byType": {
+    "K-908": {
+     "say": "»Robotten deler ordene i bidder. Hvad er det, den prøver at sige? Find billedet.«",
+     "first": "Vær robot: »Rør ved dit h – år. Sæt fingeren på din n – æse.« Læs så det første ord fra siden til den voksne med robotstemme. Sig lydene og ikke bogstavernes navne.",
+     "stuck": "Sig bidderne tættere på hinanden. Barnet siger dem efter dig hurtigere og hurtigere, til ordet dukker op."
+    }
+   }
+  },
+  "K:predict-and-find-clues": {
+   "byType": {
+    "K-940": {
+     "say": "»Historien stopper midt i det hele. Hvad tror du, der sker nu? Hvad fik dig til at tænke det?«",
+     "first": "Læs den første lille historie fra siden til den voksne, og vent. Lad to eller tre børn gætte og fortælle, hvilket spor de hørte. Find så billedet eller tallet sammen.",
+     "stuck": "Læs historien igen, og sig: »Stop mig, når du hører et spor.« Et gæt er godt, når barnet kan fortælle hvorfor."
+    }
+   }
+  },
+  "K:retell-beginning-middle-end": {
+   "byType": {
+    "K-941": {
+     "say": "»Hør eventyret om pandekagen, der ikke ville spises. Bagefter fortæller du det med dine egne ord.«",
+     "first": "Læs eller fortæl eventyret fra siden til den voksne, gerne to gange. Børnene er med, når pandekagen triller. Se så på arket, og snak om, hvad der skete først.",
+     "stuck": "Peg på ét billede: »Hvad sker der her?« Og så: »Hvad skete der lige før?« Fortæl den første sætning, og lad barnet fortsætte."
+    }
+   }
+  },
+  "K:fairy-tale-fable-rhyme": {
+   "byType": {
+    "K-939": {
+     "say": "»Lyt til, hvordan det lyder. Er det trylleri, er det en remse med rim, eller er det dyr, vi kan lære noget af?«",
+     "first": "Sig først en remse, I kan, og derefter: »Der var engang en ring, der kunne trylle.« Hvordan lød det forskelligt? Læs så den første tekst fra siden til den voksne.",
+     "stuck": "Læs teksten igen, og stil kun ét spørgsmål: »Rimede det?« Hvis ikke: »Skete der noget trylleri?«"
+    }
+   }
+  },
+  "K:characters-in-a-play": {
+   "byType": {
+    "K-944": {
+     "say": "»Vi er i teatret. Lyt til stemmen, og find ud af, hvem der taler.«",
+     "first": "Fortæl først eventyret om de tre bukke Bruse fra siden til den voksne. Sig så den første replik, og lad børnene sige den efter med samme stemme. Skal der klippes, bliver saksen ved bordet.",
+     "stuck": "Sig replikken igen, og spørg: »Er det en stor eller en lille stemme? Hvem ville sige sådan?«"
+    }
+   }
+  },
+  "K:story-who-where": {
+   "byType": {
+    "K-742": {
+     "say": "»Hvem er med i historien? Hvor er de? Hvad sker der? De tre spørgsmål hjælper os.«",
+     "first": "Læs historien fra siden til den voksne to gange. Stil ét spørgsmål ad gangen, og lad børnene pege på svaret, før de sætter ring.",
+     "stuck": "Læs kun det stykke, hvor svaret er, og lad barnet pege. Så tager I det næste spørgsmål."
+    }
+   }
+  },
+  "K:new-word-in-a-story": {
+   "byType": {
+    "K-926": {
+     "say": "»I dag er der et ord, som måske er helt nyt. Hør, hvad det betyder, og find billedet.«",
+     "first": "Læs den første forklaring fra siden til den voksne. Sig ordet sammen: højt, hviskende og meget langsomt. Find så billedet, eller find ud af, om sætningen passer.",
+     "stuck": "Sig forklaringen med dine egne ord, og vis det med hænderne. Barnet peger på det billede, der passer bedst."
+    }
+   }
+  },
+  "K:problem-and-solution": {
+   "byType": {
+    "K-942": {
+     "say": "»Der er noget, der driller i historien. Hvad er det? Og hvad kunne hjælpe?«",
+     "first": "Se på det første billede. Læs, hvad der er sket, fra siden til den voksne, og lad børnene sige det med egne ord. Først bagefter leder I efter det, der kan hjælpe.",
+     "stuck": "Spørg: »Hvad ville du selv gøre?« Prøv så et af forslagene på arket ad gangen: »Ville det hjælpe?«"
+    }
+   }
+  },
+  "K:category-sort": {
+   "byType": {
+    "K-235": {
+     "say": "»Billederne hører til i hver sin gruppe. Sig, hvad du ser, og tegn en streg til den rigtige gruppe.«",
+     "first": "Sig grupperne på arket sammen, og sæt ord på billederne. Tag det første billede: »Hvor hører det til, og hvorfor?« Tegn stregen sammen.",
+     "stuck": "Tag kun ét billede ad gangen, og spørg: »Hvad gør man med den, eller hvor er den henne?« Barnet peger på gruppen, før det tegner."
+    }
+   }
+  },
+  "K:two-meanings": {
+   "byType": {
+    "K-909": {
+     "say": "»Nogle ord betyder to ting. Se på billedet, sig ordet, og find noget helt andet, der hedder det samme.«",
+     "first": "Peg på dit eget ben og så på bordets: »Det her er et ben. Det her er også et ben. Kan bordet løbe?« Læs så det første fra siden til den voksne.",
+     "stuck": "Sig ordet i to korte sætninger, der hører til hvert sit billede på arket. Barnet peger på det billede, som sætningen handler om."
+    }
+   }
+  },
+  "K:say-it-right": {
+   "byType": {
+    "K-875": {
+     "say": "»Én eller mange? Lyt til hele ordet, både begyndelsen og slutningen.«",
+     "first": "Hold én blyant op: »Én blyant.« Hold flere op: »Mange …« Børnene siger resten. Læs så det første fra siden til den voksne, og lad dem sige det efter dig.",
+     "stuck": "Sig ordene langsomt efter hinanden. Barnet siger dem selv og vælger det, der lyder, som når I taler sammen. Ret ikke, men sig den rigtige form i dit svar."
+    }
+   }
+  },
+  "K:real-life-word-connections": {
+   "byType": {
+    "K-936": {
+     "say": "»Hvordan er den? Hvordan lyder den? Find ud af, hvor billedet passer.«",
+     "first": "Tag to ting i klassen, for eksempel et tørklæde og en klods. Slip dem på gulvet: Hvilken larmer? Tag så den første række på arket, og lad børnene lave lyden.",
+     "stuck": "Barnet lukker øjnene og tænker på, at det har tingen i hånden. »Er den hård? Siger den noget?« Så ser det på billedet igen."
+    }
+   }
+  },
+  "K:act-out-verbs": {
+   "byType": {
+    "K-935": {
+     "say": "»Der er mange måder at komme frem på. Prøv ordet med kroppen, og find billedet eller tallet.«",
+     "first": "Læs den første sætning fra siden til den voksne. Alle prøver bevægelsen på gulvet, og så går I hen til arket. Man må også vise den med fingrene på bordet.",
+     "stuck": "Vis to bevægelser, den ene efter den anden, og sig ordene til. Barnet vælger den, der passer til sætningen."
+    }
+   }
+  },
+  "K:print-around-us": {
+   "byType": {
+    "K-905": {
+     "say": "»Skilte kan tale uden stemme. Hvad fortæller det her? Hvilket et har vi brug for?«",
+     "first": "Peg på et skilt i klassen eller på gangen: »Hvad vil det sige til os?« Se så på arkets skilte, og læs den første række fra siden til den voksne.",
+     "stuck": "Dæk skiltene til undtagen ét. »Hvad kan du se på det?« Læs så situationen igen, og prøv det næste."
+    }
+   }
+  },
+  "K:ways-to-send-a-message": {
+   "byType": {
+    "K-739": {
+     "say": "»En besked kan komme frem på mange måder. Hør efter, hvordan den her gjorde det.«",
+     "first": "Giv et barn en besked ved kun at vinke det hen til dig. »Hvordan vidste du det?« Læs så den første lille historie fra siden til den voksne. Sig ikke måden højt.",
+     "stuck": "Læs historien igen, og stop ved det ord, der røber det: »Hører du nogen tale? Skriver nogen noget?«"
+    }
+   }
+  },
+  "K:fact-text-key-details": {
+   "byType": {
+    "K-945": {
+     "say": "»Nu lytter vi til noget, der er sandt. Bagefter finder vi ud af, hvad vi lærte.«",
+     "first": "Spørg først: »Hvad ved I om det her dyr?« Læs så teksten fra siden til den voksne to gange, og tag det første spørgsmål sammen.",
+     "stuck": "Læs den sætning, hvor svaret er, og lad barnet stoppe dig, når det hører det."
+    }
+   }
+  },
+  "K:pictures-and-text": {
+   "byType": {
+    "K-946": {
+     "say": "»Billedet her forklarer noget. Hver streg peger på en del, og for enden er der et tal. Følg stregen med fingeren.«",
+     "first": "Snak om, hvad billedet viser. Følg så én streg sammen fra tallet og hen til delen. Læs det første spørgsmål fra siden til den voksne.",
+     "stuck": "Barnet begynder ved tallet og kører fingeren langsomt hen ad stregen: »Hvor ender den? Hvad er det?«"
+    }
+   }
+  },
+  "K:teach-a-game": {
+   "byType": {
+    "K-086": {
+     "say": "»Hvordan forklarer man en leg, så de andre kan være med? Hvad skal man vide først?«",
+     "first": "Spørg: »Hvilken leg kan I lære mig?« Lad ét barn forklare. Læs så den første leg fra siden til den voksne, og snak om billederne.",
+     "stuck": "Lad barnet vise det med kroppen først: »Hvad gør du så?« Bagefter finder det billedet eller tallet til det."
+    }
+   }
+  },
+  "K:pre-writing-strokes": {
+   "byType": {
+    "K-387": {
+     "say": "»Vejen går fra det ene billede til det andet. Begynd ved den orange prik, og følg vejen hele vejen hen.«",
+     "first": "Snak om billederne: Hvem kunne være på vej hvorhen? Alle kører den første vej med fingeren og først derefter med blyanten.",
+     "stuck": "Barnet må holde pause, hvor vejen drejer, og så køre videre. Hold på papiret, hvis det glider."
+    },
+    "K-422": {
+     "say": "»Se på pilen: Hvilken vej skal blyanten? Tegn én kolonne færdig, før du tager den næste.«",
+     "first": "Vis retningerne med hele armen: ned, hen og på skrå. Sig en retning, og lad børnene vise den. Tag så den første streg på arket sammen.",
+     "stuck": "Læg et papir over resten, så kun én kolonne kan ses. Barnet siger retningen højt ved hver streg."
+    },
+    "K-385": {
+     "say": "»Blyanten skal på tur fra den orange prik. Følg pilen, og tag det roligt.«",
+     "first": "Tegn stregerne i luften med store bevægelser. Vis så én streg på arket: blyanten på prikken, hen ad pilen, løft. Alle må holde på blyanten på deres egen måde.",
+     "stuck": "Barnet kører stregen med fingeren to gange, før det tager blyanten. Hold på papiret, hvis det glider."
+    },
+    "K-423": {
+     "say": "»Stregen går skarpt op og skarpt ned. Stop et øjeblik ved hver spids, og tegn så videre.«",
+     "first": "Lav zigzag i luften, og sig: »op, stop, ned, stop«. Fortæl, hvad I ser på billedet. Vis så én streg langsomt på arket.",
+     "stuck": "Barnet sætter en finger på den næste spids og tegner hen til den. Så flytter fingeren sig."
+    },
+    "K-245": {
+     "say": "»Stregen gynger som en bølge. Begynd ved den orange prik, og lad blyanten gynge hele vejen.«",
+     "first": "Lav bølger med hele armen, først store og så små. Kør den første streg på arket med fingeren sammen.",
+     "stuck": "Barnet kører med fingeren og siger »op og ned«. Bliver hånden træt, så ryst den, og tegn videre."
+    },
+    "K-424": {
+     "say": "»Her går stregen rundt og rundt. Følg den stille og roligt hele vejen.«",
+     "first": "Tegn en spiral i luften, først lille, så større og større. Hvad på billedet drejer rundt? Kør en af stregerne med fingeren sammen, før I tager blyanten.",
+     "stuck": "Barnet må løfte blyanten og begynde igen, hvor det slap. Tag kun én ting på billedet ad gangen."
+    },
+    "K-421": {
+     "say": "»Blyanten kører i ring. Begynd ved prikken, og kør rundt, til du er tilbage igen.«",
+     "first": "Tegn store ringe i luften med hele armen, og bliv ved i samme retning. Find så prikken ved den første ring på arket.",
+     "stuck": "Barnet kører ringen med fingeren tre gange. Skæve ringe er også ringe. Tag en pause, og ryst hånden."
+    },
+    "K-246": {
+     "say": "»Nu slår stregen sløjfer. Begynd ved den orange prik, og lad blyanten glide uden hast.«",
+     "first": "Kør en stor sløjfe på gulvet med foden og så i luften med armen. Kør den første streg på arket med fingeren sammen.",
+     "stuck": "Stop, hvor stregen krydser sig selv, og spørg: »Hvilken vej peger pilen?« Barnet kører et lille stykke ad gangen."
+    },
+    "K-431": {
+     "say": "»Det bliver til et postkort. Tegn først de lange streger fra venstre mod højre og så resten af billedet.«",
+     "first": "Se på billedet: Hvad er der på det? Hvem kunne få sådan et kort? Lav én lang streg i luften fra venstre mod højre. Er stregerne færdige, må billedet farves.",
+     "stuck": "Kør den lange streg med fingeren først. Barnet må stoppe halvvejs og tegne videre bagefter."
+    }
+   }
+  },
+  "K:how-to-draw": {
+   "byType": {
+    "K-396": {
+     "say": "»Vi tegner ét trin ad gangen: først den store form og så det, der er nyt. Til sidst er tegningen færdig.«",
+     "first": "Se på alle trin, og spørg: »Hvad er der kommet til?« Tegn det første trin i luften sammen. Så tager alle blyanten.",
+     "stuck": "Barnet tegner kun den store form til at begynde med. Alt andet er ekstra, og en skæv tegning er en god tegning."
+    },
+    "K-401": {
+     "say": "»Dyr kan laves af runde og kantede former. Tegn oven på de stiplede former, og gør så tegningen færdig.«",
+     "first": "Find formerne sammen, og kør rundt om dem med fingeren. Tegn oven på den første form. Se så, hvilke streger der kommer til i det næste trin.",
+     "stuck": "Dæk de næste trin til, så barnet kun ser ét. Sæt fingeren der, hvor den næste streg begynder."
+    },
+    "K-402": {
+     "say": "»Først tegner du oven på den grå tegning. Så prøver du selv i den tomme boks.«",
+     "first": "Kør den grå streg med fingeren, og sig, hvilke dele I kommer forbi. Så tegner alle oven på den med blyant.",
+     "stuck": "Barnet tegner kun den store form i den tomme boks og kigger over på den grå, når det mangler noget."
+    },
+    "K-403": {
+     "say": "»Den ene tegning er færdig, men på den anden mangler der noget. Hvad er det? Tegn det.«",
+     "first": "Se på den færdige tegning, og sæt ord på delene. Find sammen den første ting, der mangler på den anden. Hvor skal den sidde?",
+     "stuck": "Barnet peger på én del ad gangen på den færdige tegning og leder efter den på den anden. Mangler den, tegner barnet den."
+    }
+   }
+  },
+  "K:spot-the-difference": {
+   "byType": {
+    "K-397": {
+     "say": "»De to billeder ligner hinanden, men i det nederste er der tre fejl. Kan du finde dem?«",
+     "first": "Snak først om det øverste billede: Hvad er der på det? Find så den første fejl sammen, sæt ring om den, og sæt kryds i en boks.",
+     "stuck": "Barnet peger på én ting i det øverste billede og finder den samme i det nederste. Er den magen til?"
+    },
+    "K-398": {
+     "say": "»I det nederste billede er fem ting anderledes. Se på former og farver, og sæt kryds i en boks for hver, du finder.«",
+     "first": "Børnene lukker øjnene, og du ændrer noget ved dig selv, for eksempel smøger du et ærme op. »Hvad er anderledes?« På samme måde ser I på billederne.",
+     "stuck": "Barnet dækker den ene halvdel af begge billeder til og sammenligner resten. Man må også være to om det."
+    },
+    "K-399": {
+     "say": "»Der mangler noget i det nederste billede. Sæt ring om det tomme sted, og sæt kryds i en boks.«",
+     "first": "Læg fire ting på bordet. Børnene lukker øjnene, og du fjerner én. »Hvad mangler?« Se så på det øverste billede, og fortæl, hvad der er på det.",
+     "stuck": "Barnet peger på én ting ad gangen i det øverste billede og leder efter den i det nederste. Er den der ikke, er stedet fundet."
+    },
+    "K-400": {
+     "say": "»I hver række er der to billeder af det samme, men ét sted er de forskellige. Hvor er det?«",
+     "first": "Stil to klodser op ved siden af hinanden og to mage til, men drej den ene. »Hvad har jeg gjort?« Se så på den første række på arket sammen, og sæt ring om det sted, I finder.",
+     "stuck": "Barnet lægger en finger på hvert billede og flytter dem på samme tid fra top til bund. Dæk de andre rækker til."
+    }
+   }
+  },
+  "K:same-different-visual": {
+   "byType": {
+    "K-039": {
+     "say": "»I hver række er der ét billede, der er anderledes end de andre. Find det, og sæt ring om det.«",
+     "first": "Læg tre ens klodser og én, der er anderledes. »Hvilken er ikke magen til?« Tag så den første række på arket sammen, og sæt ord på billederne.",
+     "stuck": "Læg et papir over de andre rækker. Barnet peger på billederne ét ad gangen og siger, hvad det ser."
+    },
+    "K-044": {
+     "say": "»Billederne er ens, men ét af dem har en anden størrelse. Kan du få øje på det?«",
+     "first": "Hold to klodser op: »Hvilken er størst?« Se så på den første række på arket sammen.",
+     "stuck": "Barnet måler billederne med to fingre: »Den her er så stor. Er den næste lige så stor?«"
+    }
+   }
+  },
+  "K:shadow-closure": {
+   "byType": {
+    "K-057": {
+     "say": "»En skygge har ingen farver, kun en kant. Hvilket billede hører til hvilken skygge?«",
+     "first": "Hold hånden over bordet, og se på skyggen af den. Hvordan kan man se, at det er en hånd? Find så skyggen til det første billede sammen, og tegn stregen.",
+     "stuck": "Barnet kører fingeren langs kanten af billedet og leder efter det samme sted i skyggerne. Én streg ad gangen er nok."
+    },
+    "K-069": {
+     "say": "»Her ses kun en lille del. Hvilket helt billede kommer den fra?«",
+     "first": "Dæk en ting i klassen til, så kun en flig af den stikker frem. Børnene gætter og fortæller, hvad de kunne se det på. Tag så den første del på arket sammen.",
+     "stuck": "Spørg: »Hvilken farve har den? Er kanten rund eller lige?« Barnet sammenligner med ét billede ad gangen."
+    }
+   }
+  },
+  "K:matrix-logic": {
+   "byType": {
+    "K-068": {
+     "say": "»Der er et hul mellem billederne. Se på rækkerne, og find den brik, der passer.«",
+     "first": "Sig rækkerne højt: »Hvad er der i den her række? Hvad er ens?« Prøv så brikkerne i tankerne, én ad gangen.",
+     "stuck": "Dæk de andre rækker til, så kun den med hullet kan ses. Barnet siger rækken højt og fortsætter hen til hullet."
+    }
+   }
+  },
+  "K:grid-copy": {
+   "byType": {
+    "K-286": {
+     "say": "»Til venstre er der et billede lavet af felter. Farv de samme felter i det tomme, så bliver billedet magen til.«",
+     "first": "Find det øverste farvede felt, og tæl med fingeren, hvor det sidder. Farv to felter sammen.",
+     "stuck": "Barnet tager én række ad gangen. Læg et papir over de andre rækker. Et halvt billede er også fint."
+    }
+   }
+  },
+  "K:mazes": {
+   "byType": {
+    "K-406": {
+     "say": "»Hjælp den lille ven frem ad den brede vej. Bliv mellem kanterne, og tag den tid, du skal bruge.«",
+     "first": "Fortæl, hvem der skal af sted, og hvor vejen ender. Alle kører vejen med fingeren, før de tager blyanten.",
+     "stuck": "Barnet stopper, hvor vejen drejer, og kigger, før det kører videre. Rammer blyanten kanten, gør det ikke noget."
+    },
+    "K-407": {
+     "say": "»Her er vejen lavet af vand. Find ud af, hvor man kan sejle, og tegn turen.«",
+     "first": "Sejl først turen med fingeren. Hvor deler vandet sig? Vend om, når det bliver en blindgyde. Tag så blyanten.",
+     "stuck": "Dæk den ene side til, så barnet kun ser det næste stykke. En forkert tur er også en tur: Sejl tilbage, og prøv igen."
+    },
+    "K-405": {
+     "say": "»En skal frem gennem labyrinten. Kør først med fingeren, og tegn vejen, når du har fundet den.«",
+     "first": "Find begyndelsen og målet sammen, og fortæl, hvem der er på vej hvorhen. Kør et stykke med fingeren, og stop, hvor vejen deler sig.",
+     "stuck": "Barnet begynder ved målet og går baglæns med fingeren. Det er tilladt og smart."
+    },
+    "K-413": {
+     "say": "»Find vejen, og farv den hele vejen. Så dukker den op i billedet.«",
+     "first": "Kør vejen med fingeren først. Vælg så én farve til vejen. Resten af billedet kan farves bagefter, så længe der er tid.",
+     "stuck": "Lad barnet sætte små prikker dér, hvor det vil gå, og farve bagefter. Billedet behøver ikke at blive færdigt."
+    },
+    "K-242": {
+     "say": "»Begynd øverst, og find ned til målet. Kør med fingeren først.«",
+     "first": "Sæt fingeren på begyndelsen sammen. Hvor kan man komme videre? Kør til det første sted, hvor vejen deler sig, og bliv enige om, hvor I vil prøve.",
+     "stuck": "Barnet sætter et lille kryds der, hvor det ikke går. Så ved det, at den vej er prøvet."
+    }
+   }
+  }
+ }
 }

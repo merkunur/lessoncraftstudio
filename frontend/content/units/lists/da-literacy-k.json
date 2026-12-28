@@ -1,5 +1,5 @@
 {
- "$comment": "Børnehaveklassen (0. klasse), dansk: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.literacy.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "$comment": "Børnehaveklassen (0. klasse), dansk: the Danish year authored 2026-12-28 on Fælles Mål for børnehaveklassen (BEK 1716 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.literacy.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
  "units": [
   {
    "id": "dak-dan-lyttelege",
@@ -56,7 +56,7 @@
      "types": [
       "K-933"
      ],
-     "title": "Lyt og farvelæg: tøj til efteråret",
+     "title": "Lyt, og farvelæg: tøj til efteråret",
      "line": "BH.0.K1"
     }
    ]
@@ -68,7 +68,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Mit navn i 0. klasse | Undervisningsforløb",
-   "metaDescription": "Forløb til børnehaveklassen: {L} lektioner på 1 uge, hvor børnene finder bogstaverne i deres navn, skriver det i hånden og på tastatur og fortæller om sig selv.",
+   "metaDescription": "Forløb til børnehaveklassen: {L} lektioner over {W} uger, hvor børnene finder bogstaverne i deres navn, skriver det i hånden og på tastatur og fortæller om sig selv.",
    "weeks": 1,
    "points": [
     {
@@ -82,7 +82,6 @@
     {
      "point": "K:all-about-me-personal",
      "types": [
-      "K-581",
       "K-625"
      ],
      "title": "Jeg farvelægger mit navn og laver min navneplakat",
@@ -759,8 +758,7 @@
      "point": "K:alphabet-order",
      "id": "prik-til-prik-i-alfabetets-raekkefoelge",
      "types": [
-      "K-309",
-      "K-473"
+      "K-309"
      ],
      "title": "Prik til prik i alfabetets rækkefølge",
      "line": "BH.0.O1"
@@ -786,10 +784,10 @@
    "weeks": 2,
    "points": [
     {
-     "point": "K:beginning-sounds",
-     "id": "begynder-ordene-med-samme-lyd",
+     "point": "K:same-or-different-words",
+     "id": "er-den-foerste-lyd-ens",
      "types": [
-      "K-535"
+      "K-914"
      ],
      "title": "Begynder ordene med samme lyd?",
      "line": "BH.0.K1"

@@ -1,3 +1,400 @@
 {
- "$comment": "Rulings of the lane lit-k, Danish (kinds: lists/en.json, lists/fi.k-literacy.json). Only this lane's team writes here."
+ "$comment": "Rulings for the observations of 0. klasse, dansk (batch da-units-lit-k, 2026-12-28); laid over lists/da.json by build-checks.js. Written by drafts/checks.build.js of the batch. Only this lane writes here.",
+ "drop": {
+  "dak-dan-lyttelege": {
+   "K:greet-ask-and-tell": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:whole-body-listening": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:talk-rules": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:listen-and-follow-directions": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch."
+  },
+  "dak-dan-navn": {
+   "K:all-about-me-personal": "[da-units-lit-k] Every answer of the child is right here: there is no key.",
+   "K:letter-formation#jeg-skriver-mit-navn": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:all-about-me-personal#det-her-er-mig": "[da-units-lit-k] Every answer of the child is right here: there is no key."
+  },
+  "dak-dan-rim": {
+   "K:rhyme-and-beat-in-poems": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:finger-rhymes": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:finish-the-rhyme": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:rhyme#rimevendespil-og-rimdomino": "[da-units-lit-k] A sheet with cards to cut out or to play with: it does not give two forms.",
+   "K:rhyme#hvilket-ord-rimer-ikke": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most."
+  },
+  "dak-dan-blyant": {
+   "K:pre-writing-strokes": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:pre-writing-strokes#zigzag-over-bjergene": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:pre-writing-strokes#boelger-paa-vandet": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:pre-writing-strokes#sloejfer-og-spiraler": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:pre-writing-strokes#goer-billederne-faerdige": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:pre-writing-strokes#klip-langs-stregerne": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch."
+  },
+  "dak-dan-bogstaver-1": {
+   "K:alphabet-order#alfabettoget-syng-og-peg-paa-bogstaverne": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:letter-identification#bogstavjagt-i-klassen": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:letter-formation#skriv-a-b-c-og-d": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:letter-formation#skriv-e-f-og-ugens-bogstav": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:letter-formation#skriv-g-til-l": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch."
+  },
+  "dak-dan-stavelser": {
+   "K:count-syllables": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:syllable-blend-take-away-swap": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:how-many-words": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most."
+  },
+  "dak-dan-eventyr": {
+   "K:story-sequencing": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:retell-beginning-middle-end": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:compare-two-stories": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:fairy-tale-fable-rhyme": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:feel-with-a-character": "[da-units-lit-k] A feeling and its reason are never judged: every answer is right.",
+   "K:story-sequencing#foerst-saa-og-til-sidst": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most."
+  },
+  "dak-dan-boger": {
+   "K:book-parts": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:story-who-where": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:story-reminds-me-of": "[da-units-lit-k] Every answer of the child is right here: there is no key.",
+   "K:opinion-favorite-why": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:choose-a-book-and-read": "[da-units-lit-k] Every answer of the child is right here: there is no key."
+  },
+  "dak-dan-ord": {
+   "K:category-odd-one-out": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:opposites": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:real-life-word-connections": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:act-out-verbs": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch."
+  },
+  "dak-dan-sprog": {
+   "K:bilingual-cards#tosprogede-billedkort": "[da-units-lit-k] A sheet with cards to cut out or to play with: it does not give two forms.",
+   "K:words-affect-others": "[da-units-lit-k] Kind and hurtful words are not asked of a single child: what a word does depends on who says it and how; the group talks about it.",
+   "K:keep-a-conversation-going": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson."
+  },
+  "dak-dan-bogstaver-2": {
+   "K:letter-formation#skriv-m-til-r": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:letter-formation#skriv-s-til-z": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:letter-formation#skriv-ae-oe-og-aa": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:vowels-consonants#farvelaeg-de-ni-vokaler": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:alphabet-order#prik-til-prik-i-alfabetets-raekkefoelge": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson."
+  },
+  "dak-dan-lyde": {
+   "K:same-or-different-words#er-den-foerste-lyd-ens": "[da-units-lit-k] The first sound is asked in the part about the same first sound (K-228).",
+   "K:make-the-sounds": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:push-the-sounds": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:segment-phonemes#hvor-mange-lyde-hoerer-du": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most."
+  },
+  "dak-dan-fortaelle": {
+   "K:tell-an-experience": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:make-the-sentence-longer": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:follow-steps-in-order": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:speak-clearly": "[da-units-lit-k] A feeling and its reason are never judged: every answer is right.",
+   "K:small-moment-draw-write": "[da-units-lit-k] Every answer of the child is right here: there is no key."
+  },
+  "dak-dan-skrift": {
+   "K:left-to-right": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:spoken-written-words": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:word-picture-match#ordkort-med-billeder": "[da-units-lit-k] A sheet with cards to cut out or to play with: it does not give two forms."
+  },
+  "dak-dan-skrive": {
+   "K:write-for-a-reason": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:label-first-sounds": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:word-sentence-tracing#mine-foerste-ord": "[da-units-lit-k] Every answer of the child is right here: there is no key.",
+   "K:my-own-message": "[da-units-lit-k] Every answer of the child is right here: there is no key."
+  },
+  "dak-dan-laese": {
+   "K:cvc-build#byg-ord-med-bogstavbrikker": "[da-units-lit-k] A sheet with cards to cut out or to play with: it does not give two forms.",
+   "K:sight-words-reading#de-smaa-ord-jeg-er-en": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:read-picture-book#vi-laeser-en-lille-bog-sammen": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson."
+  },
+  "dak-dan-fakta": {
+   "K:fact-book-or-story-book": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:pictures-and-text": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:numbered-steps-how-to": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:posters-persuade": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:is-it-true-in-media": "[da-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:what-to-share-online": "[da-units-lit-k] Asking for leave is practised in play and seen when a picture is taken; a card would only ask for the sentence of the rule."
+  },
+  "dak-dan-skabe": {
+   "K:picture-talk": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:pictures-and-words": "[da-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:film-storyboard": "[da-units-lit-k] Every answer of the child is right here: there is no key."
+  },
+  "dak-dan-bogen": {
+   "K:all-about-me-personal#det-kan-jeg": "[da-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:all-about-me-personal#min-ven-og-mig": "[da-units-lit-k] Every answer of the child is right here: there is no key."
+  }
+ },
+ "instruction": {
+  "K-903": "Lyt til lyden. Sæt ring om billedet.",
+  "K-930": "Lyt til, hvad der sker. Sæt ring om den stemme, der passer.",
+  "K-736": "Klap navnet. Sæt ring om lige så mange prikker.",
+  "K-169": "Se på navneskiltet. Sæt ring om det første bogstav.",
+  "K-232": "Lyt efter, hvilket ord der rimer. Sæt ring om billedet.",
+  "K-914": "Lyt til to ord. Er de ens eller forskellige? Sæt ring.",
+  "K-422": "Se på stregerne. Sæt ring om den rigtige.",
+  "K-421": "Se på streger og former. Sæt ring om den rigtige.",
+  "K-229": "Se på bogstavet i kassen. Find det igen, og sæt ring om det.",
+  "K-317": "Lyt til, hvordan ordene begynder. Sæt ring om billedet.",
+  "K-234": "Klap ordet. Sæt ring om lige så mange prikker.",
+  "K-904": "Klap ordene. Sæt ring om billedet.",
+  "K-915": "Sæt to ord sammen. Sæt ring om billedet.",
+  "K-940": "Lyt til historien. Sæt ring om billedet.",
+  "K-944": "Hvem taler i eventyret? Sæt ring om billedet.",
+  "K-926": "Lyt til det nye ord. Sæt ring om billedet.",
+  "K-942": "Lyt til, hvad der er galt. Sæt ring om billedet.",
+  "K-235": "Lyt til ordene. Hvad hører også til? Sæt ring om billedet.",
+  "K-909": "Lyt til hele sætningen. Sæt ring om billedet.",
+  "G1-672": "Lyt efter, hvor katten er. Sæt ring om billedet.",
+  "K-875": "Lyt: én eller mange? Sæt ring om billedet.",
+  "K-906": "Lyt til ordet på flere sprog. Sæt ring om billedet.",
+  "K-856": "Lyt til det første ord. Sæt ring om den, der taler.",
+  "K-222": "Se på det store bogstav. Sæt ring om det lille, der hører til.",
+  "K-913": "Lyt til, hvordan ordet begynder. Sæt ring om bogstavet.",
+  "K-228": "Lyt til den første lyd. Sæt ring om billedet.",
+  "K-908": "Lyt til robotten. Sæt ring om billedet.",
+  "K-326": "Lyt efter lyden i ordet. Sæt ring om det rigtige sted.",
+  "K-932": "Lyt til, hvad der er sket. Sæt ring om billedet.",
+  "K-928": "Lyt til hele gåden. Sæt ring om billedet.",
+  "K-905": "Lyt, og find skiltet. Sæt ring om det.",
+  "K-739": "Hvordan skal beskeden sendes? Sæt ring om billedet.",
+  "G1-539": "Se på nøglen. Sæt ring om bogstavet.",
+  "K-880": "Lyt til kortet. Sæt ring om billedet.",
+  "K-225": "Lyt til, hvordan ordet begynder. Sæt ring om ordet.",
+  "K-569": "Lyt til opråberen. Sæt ring om billedet.",
+  "K-945": "Lyt til teksten. Sæt ring om billedet.",
+  "K-948": "Bog, film eller lydbog? Sæt ring.",
+  "K-084": "Lyt til lydene i historien. Sæt ring om billedet.",
+  "K-086": "Lyt til, hvordan vi leger. Sæt ring om billedet.",
+  "K-881": "Lyt til, hvad barnet fortæller om sin side. Sæt ring om billedet.",
+  "K-907": "Lyt godt efter. Sæt ring om tommelfingeren: ja eller nej."
+ },
+ "take": {
+  "K-903": 3,
+  "K-930": 3,
+  "K-736": 3,
+  "K-169": 3,
+  "K-232": 3,
+  "K-914": 4,
+  "K-422": 3,
+  "K-421": 3,
+  "K-229": 3,
+  "K-317": 3,
+  "K-234": 3,
+  "K-904": 2,
+  "K-915": 2,
+  "K-940": 3,
+  "K-944": 3,
+  "K-926": 3,
+  "K-942": 3,
+  "K-235": 2,
+  "K-909": 2,
+  "G1-672": 2,
+  "K-875": 2,
+  "K-906": 3,
+  "K-856": 3,
+  "K-222": 3,
+  "K-913": 3,
+  "K-228": 3,
+  "K-908": 2,
+  "K-326": 3,
+  "K-932": 3,
+  "K-928": 3,
+  "K-905": 3,
+  "K-739": 3,
+  "G1-539": 2,
+  "K-880": 3,
+  "K-225": 3,
+  "K-569": 2,
+  "K-945": 2,
+  "K-948": 3,
+  "K-084": 2,
+  "K-086": 3,
+  "K-881": 3,
+  "K-907": 4
+ },
+ "takeYear": {
+  "K-903": 2,
+  "K-232": 2,
+  "K-928": 2,
+  "K-235": 2,
+  "K-914": 2,
+  "K-229": 2,
+  "K-234": 3,
+  "K-915": 2,
+  "K-940": 2,
+  "K-926": 2,
+  "K-942": 2,
+  "K-904": 2,
+  "K-875": 2,
+  "K-909": 2,
+  "K-228": 2,
+  "K-908": 2,
+  "K-905": 2,
+  "K-739": 2,
+  "K-945": 2
+ },
+ "dropType": {
+  "K-042": "The things of the sorting page are for one child and a table; the card asks for one word that belongs (K-235).",
+  "K-233": "The child would write the number of claps; in the børnehaveklasse it circles dots (K-234).",
+  "K-352": "The card asks which word rhymes (K-232).",
+  "K-327": "The card asks for one letter among three (K-229).",
+  "K-221": "The card asks for the same first sound with pictures (K-228).",
+  "K-574": "The caller cards belong to the game; the card gives a hint for a picture (K-569).",
+  "K-385": "The hand is watched while the child draws; the card asks which line it is (K-422).",
+  "K-386": "The hand is watched while the child draws; the card asks which form it is (K-421)."
+ },
+ "kindAttr": {
+  "K-930": "part",
+  "K-736": "part",
+  "K-914": "part",
+  "K-234": "part",
+  "K-904": "part",
+  "K-875": "part",
+  "K-856": "part",
+  "K-907": "part",
+  "K-326": "part",
+  "K-948": "part",
+  "K-084": "part"
+ },
+ "mixKinds": [
+  "K-930",
+  "K-736",
+  "K-914",
+  "K-234",
+  "K-904",
+  "K-875",
+  "K-856",
+  "K-907",
+  "K-326",
+  "K-948",
+  "K-084"
+ ],
+ "listenMark": "^(dak-dan-|year-k-literacy-)",
+ "balancePages": "^(dak-dan-|year-k-literacy-)",
+ "shapesOk": [
+  "K-903",
+  "K-930",
+  "K-736",
+  "K-169",
+  "K-232",
+  "K-914",
+  "K-422",
+  "K-421",
+  "K-229",
+  "K-317",
+  "K-234",
+  "K-904",
+  "K-915",
+  "K-940",
+  "K-944",
+  "K-926",
+  "K-942",
+  "K-235",
+  "K-909",
+  "G1-672",
+  "K-875",
+  "K-906",
+  "K-856",
+  "K-222",
+  "K-913",
+  "K-228",
+  "K-908",
+  "K-326",
+  "K-932",
+  "K-928",
+  "K-905",
+  "K-739",
+  "G1-539",
+  "K-880",
+  "K-225",
+  "K-569",
+  "K-945",
+  "K-948",
+  "K-084",
+  "K-086",
+  "K-881",
+  "K-907"
+ ],
+ "otherKinds": "^(dak-dan-|year-k-literacy-)",
+ "kindOrder": {
+  "dak-dan-stavelser|K-234": {
+   "A": [
+    "choose 1 ·to klap",
+    "choose 1 ·ét klap",
+    "choose 1 ·tre klap"
+   ],
+   "B": [
+    "choose 1 ·tre klap",
+    "choose 1 ·ét klap",
+    "choose 1 ·to klap"
+   ]
+  },
+  "dak-dan-navn|K-736": {
+   "A": [
+    "choose 1 ·to klap",
+    "choose 1 ·tre klap",
+    "choose 1 ·ét klap"
+   ],
+   "B": [
+    "choose 1 ·ét klap",
+    "choose 1 ·tre klap",
+    "choose 1 ·to klap"
+   ]
+  },
+  "dak-dan-lyttelege|K-930": {
+   "A": [
+    "choose 1 ·råbe",
+    "choose 1 ·hviske",
+    "choose 1 ·tale"
+   ],
+   "B": [
+    "choose 1 ·hviske",
+    "choose 1 ·tale",
+    "choose 1 ·råbe"
+   ]
+  },
+  "dak-dan-sprog|K-856": {
+   "A": [
+    "choose 1 ·Noah",
+    "choose 1 ·Alma",
+    "choose 1 ·Freja"
+   ],
+   "B": [
+    "choose 1 ·Freja",
+    "choose 1 ·Alma",
+    "choose 1 ·Noah"
+   ]
+  },
+  "dak-dan-lyde|K-326": {
+   "A": [
+    "choose 1 ·i midten",
+    "choose 1 ·forrest",
+    "choose 1 ·bagest"
+   ],
+   "B": [
+    "choose 1 ·bagest",
+    "choose 1 ·forrest",
+    "choose 1 ·i midten"
+   ]
+  },
+  "dak-dan-fakta|K-948": {
+   "A": [
+    "choose 1 ·film",
+    "choose 1 ·bog",
+    "choose 1 ·lydbog"
+   ],
+   "B": [
+    "choose 1 ·lydbog",
+    "choose 1 ·film",
+    "choose 1 ·bog"
+   ]
+  },
+  "year-k-literacy-middle|K-234": {
+   "A": [
+    "choose 1 ·ét klap",
+    "choose 1 ·tre klap",
+    "choose 1 ·to klap"
+   ],
+   "B": [
+    "choose 1 ·tre klap",
+    "choose 1 ·to klap",
+    "choose 1 ·ét klap"
+   ]
+  }
+ }
 }

@@ -1,5 +1,1535 @@
 {
- "units": [],
- "plans": [],
+ "units": [
+  {
+   "id": "dak-dan-lyttelege",
+   "slug": "lyttelege-i-samling-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Lyttelege i samling",
+   "metaTitle": "Lyttelege i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Sproglege til børnehaveklassen: {L} lektioner over {W} uger, hvor børnene lytter efter lyde, hilser på hinanden, aftaler regler for samtale og følger en besked.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:greet-ask-and-tell",
+     "types": [
+      "K-922"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:whole-body-listening",
+     "types": [
+      "K-924"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-735"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:voice-that-fits",
+     "types": [
+      "K-930"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:listen-and-follow-directions",
+     "types": [
+      "K-933"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-dan-navn",
+   "slug": "mit-navn-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Mit navn",
+   "metaTitle": "Mit navn i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Forløb til børnehaveklassen: {L} lektioner over {W} uger, hvor børnene finder bogstaverne i deres navn, skriver det i hånden og på tastatur og fortæller om sig selv.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-625"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#jeg-skriver-mit-navn",
+     "types": [
+      "K-523"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:type-my-name",
+     "types": [
+      "K-169"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#det-her-er-mig",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-dan-rim",
+   "slug": "rim-remser-og-sange-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Rim, remser og sange",
+   "metaTitle": "Rim og remser i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Sproglege med rim og remser til børnehaveklassen: {L} lektioner over {W} uger, hvor børnene klapper rytmen, finder rimord og siger gamle danske remser.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352",
+      "K-232"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:finger-rhymes",
+     "types": [
+      "K-170"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:same-or-different-words",
+     "types": [
+      "K-914"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "K-914": 1
+     },
+     "noHard": [
+      "K-914"
+     ]
+    },
+    {
+     "point": "K:finish-the-rhyme",
+     "types": [
+      "K-187"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#rimevendespil-og-rimdomino",
+     "types": [
+      "K-537",
+      "K-539"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#hvilket-ord-rimer-ikke",
+     "types": [
+      "K-538"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-dan-blyant",
+   "slug": "skriveforberedende-oevelser-blyanten-i-gang",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Blyanten i gang: streger, buer og sløjfer",
+   "metaTitle": "Skriveforberedende øvelser i 0. klasse | Forløb",
+   "metaDescription": "Finmotorik i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene klipper langs streger og øver lige streger, zigzag, bølger, cirkler og sløjfer med blyant.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-426",
+      "K-387"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#lige-streger-ned-hen-og-paa",
+     "types": [
+      "K-385",
+      "K-422"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#zigzag-over-bjergene",
+     "types": [
+      "K-244",
+      "K-423"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#boelger-paa-vandet",
+     "types": [
+      "K-245",
+      "K-431"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#rundt-og-rundt-cirkler-og-andre",
+     "types": [
+      "K-421",
+      "K-386"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "tegn-efter-stregerne-let-k421-3"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#sloejfer-og-spiraler",
+     "types": [
+      "K-246",
+      "K-424"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#goer-billederne-faerdige",
+     "types": [
+      "K-428",
+      "K-247"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#klip-langs-stregerne",
+     "types": [
+      "K-481"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "dak-dan-bogstaver-1",
+   "slug": "bogstaverne-i-0-klasse-ugens-bogstav",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Bogstaverne kommer: form, navn og lyd",
+   "metaTitle": "Bogstaver i 0. klasse: Ugens bogstav | Undervisningsforløb",
+   "metaDescription": "Bogstavforløb til børnehaveklassen: {L} lektioner, hvor børnene synger alfabetet, lærer ugens bogstav med form, navn og lyd og skriver de første.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:alphabet-order",
+     "id": "K:alphabet-order#alfabettoget-syng-og-peg-paa-bogstaverne",
+     "types": [
+      "K-530"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#ugens-bogstav-form-navn-og-lyd",
+     "types": [
+      "K-317"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "K-317": "Ugens bogstav S"
+     },
+     "prefer": [
+      "ugens-bogstav-k317",
+      "ugens-bogstav-let-k317-15-s",
+      "ugens-bogstav-svaer-k317-30-s",
+      "ugens-bogstav-k317-2-m",
+      "ugens-bogstav-k317-9-l"
+     ]
+    },
+    {
+     "point": "K:letter-identification",
+     "id": "K:letter-identification#bogstavjagt-i-klassen",
+     "types": [
+      "K-532",
+      "K-616"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "bogstavkendskab-k616-19-s",
+      "bogstavkendskab-let-k616-48-s",
+      "bogstavkendskab-svaer-k616-77-s",
+      "bogstavkendskab-k616-13-m"
+     ]
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#skriv-a-b-c-og-d",
+     "types": [
+      "K-258",
+      "K-283"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#skriv-e-f-og-ugens-bogstav",
+     "types": [
+      "K-238",
+      "K-278"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "bogstavtraening-k238",
+      "bogstavtraening-let-k238-35-e",
+      "bogstavtraening-svaer-k238-64-e",
+      "bogstavtraening-k238-7-f"
+     ]
+    },
+    {
+     "point": "K:letter-identification",
+     "id": "K:letter-identification#hvor-gemmer-bogstavet-sig",
+     "types": [
+      "K-229",
+      "K-327"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "K-327": "Find bogstavet i ordene, og tæl"
+     }
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#skriv-g-til-l",
+     "types": [
+      "K-254",
+      "K-279"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "dak-dan-stavelser",
+   "slug": "stavelser-og-ord-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Klap, hop og del: ord og stavelser",
+   "metaTitle": "Stavelser i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Sproglig opmærksomhed i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene klapper stavelser, finder lange og korte ord og sætter to ord sammen til ét.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-541"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "K:count-syllables#hvor-mange-stavelser",
+     "types": [
+      "K-233",
+      "K-234"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:how-many-words",
+     "types": [
+      "K-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-dan-eventyr",
+   "slug": "eventyr-i-0-klasse-bukke-bruse",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Eventyr i børnehaveklassen",
+   "metaTitle": "Eventyr i 0. klasse: Bukkene Bruse | Undervisningsforløb",
+   "metaDescription": "Eventyrforløb til børnehaveklassen: {L} lektioner over {W} uger med Bukkene Bruse, Pandekagen og Guldlok. Børnene gætter, genfortæller og spiller dukketeater.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:fairy-tale-fable-rhyme",
+     "types": [
+      "K-939"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:feel-with-a-character",
+     "types": [
+      "K-193"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#foerst-saa-og-til-sidst",
+     "types": [
+      "K-379",
+      "K-381"
+     ],
+     "tool": "story-line",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "dak-dan-boger",
+   "slug": "hoejtlaesning-i-0-klasse",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Højtlæsning og gode bøger",
+   "metaTitle": "Højtlæsning i 0. klasse | Undervisningsforløb til dansk",
+   "metaDescription": "Højtlæsning i børnehaveklassen: {L} lektioner over {W} uger om forsiden, personerne, nye ord og problemet i bogen og om at vælge en bog på biblioteket.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "K-742"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "types": [
+      "K-926"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:problem-and-solution",
+     "types": [
+      "K-942"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:story-reminds-me-of",
+     "types": [
+      "K-832"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:opinion-favorite-why",
+     "types": [
+      "K-919"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-dan-ord",
+   "slug": "ord-og-begreber-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Ord og begreber",
+   "metaTitle": "Ord og begreber i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Ordforråd i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene sorterer, finder modsætninger, leger med ord som krone og pære og viser ord med kroppen.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-042",
+      "K-235"
+     ],
+     "tool": "sorting-hoops",
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "ordforraad-k235-3"
+     ]
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "types": [
+      "K-043"
+     ],
+     "tool": "wodb",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:opposites",
+     "types": [
+      "K-351"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:place-words",
+     "id": "K:place-words#foran-bagved-mellem-og-ved-siden",
+     "types": [
+      "G1-672"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:two-meanings",
+     "types": [
+      "K-909"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:real-life-word-connections",
+     "types": [
+      "K-936"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:say-it-right",
+     "types": [
+      "K-875"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "dak-dan-sprog",
+   "slug": "mange-sprog-og-dialekter-0-klasse",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Mange sprog og mange måder at tale på",
+   "metaTitle": "Mange sprog i 0. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Forløb om sprog til børnehaveklassen: {L} lektioner omkring modersmålsdagen den 21. februar med hjemmesprog, dansk på forskellige måder og ord, der gør godt.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-906"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:bilingual-cards",
+     "id": "K:bilingual-cards#tosprogede-billedkort",
+     "types": [
+      "K-350"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "K-350": "Tosprogede billedkort: dansk og engelsk"
+     },
+     "prefer": [
+      "ordkort-med-billeder-zoodyr-k350",
+      "ordkort-med-billeder-let-krybdyr-og-padder-k350-5-en",
+      "ordkort-med-billeder-svaer-aktiviteter-k350-3-en",
+      "ordkort-med-billeder-toj-k350-3-en"
+     ]
+    },
+    {
+     "point": "K:ways-of-speaking",
+     "types": [
+      "K-856"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:words-affect-others",
+     "types": [
+      "K-081"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-dan-bogstaver-2",
+   "slug": "hele-alfabetet-i-0-klasse",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Hele alfabetet fra A til Å",
+   "metaTitle": "Alfabetet i 0. klasse: A til Å | Undervisningsforløb i dansk",
+   "metaDescription": "Alfabetet i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene skriver bogstaver, finder store og små, lærer vokalerne og slår op i en billedordbog.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#skriv-m-til-r",
+     "types": [
+      "K-255",
+      "K-280"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#skriv-s-til-z",
+     "types": [
+      "K-256",
+      "K-281"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#skriv-ae-oe-og-aa",
+     "types": [
+      "K-257",
+      "K-282"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:letter-case",
+     "types": [
+      "K-222"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:vowels-consonants",
+     "id": "K:vowels-consonants#farvelaeg-de-ni-vokaler",
+     "types": [
+      "K-533"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:alphabet-order",
+     "id": "K:alphabet-order#prik-til-prik-i-alfabetets-raekkefoelge",
+     "types": [
+      "K-309"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "prik-til-prik-k309-2",
+      "prik-til-prik-k309-3"
+     ]
+    },
+    {
+     "point": "K:picture-dictionary",
+     "types": [
+      "K-913"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-dan-lyde",
+   "slug": "lydene-i-ordet-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Lydene i ordet",
+   "metaTitle": "Forlyd og lyde i 0. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Sproglig opmærksomhed i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene finder forlyden, taler robotsprog og lægger en brik for hver lyd i ordet.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:same-or-different-words",
+     "id": "K:same-or-different-words#er-den-foerste-lyd-ens",
+     "types": [
+      "K-914"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "noEasy": [
+      "K-914"
+     ]
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#sorter-billederne-efter-forlyd",
+     "types": [
+      "K-228",
+      "K-221"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:make-the-sounds",
+     "types": [
+      "K-186"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:onset-rime-blend",
+     "types": [
+      "K-908"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:push-the-sounds",
+     "types": [
+      "K-916"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "K:segment-phonemes#hvor-mange-lyde-hoerer-du",
+     "types": [
+      "K-329"
+     ],
+     "tool": "sound-boxes",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sound-position",
+     "types": [
+      "K-326"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "K-326": "Hvor i ordet hører du lyden?"
+     }
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-dan-fortaelle",
+   "slug": "fortaelle-og-forklare-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Fortælle, forklare og spørge",
+   "metaTitle": "Mundtligt sprog i 0. klasse: Fortælle | Undervisningsforløb",
+   "metaDescription": "Mundtligt sprog i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene fortæller med fortællehånden, laver gåder, siger hvorfor og beder om hjælp.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-737"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "types": [
+      "K-937"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:follow-steps-in-order",
+     "types": [
+      "K-934"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:speak-clearly",
+     "types": [
+      "K-931"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:ask-for-help",
+     "types": [
+      "K-932"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:small-moment-draw-write",
+     "types": [
+      "K-920"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-dan-skrift",
+   "slug": "skrift-omkring-os-0-klasse",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Skrift omkring os",
+   "metaTitle": "Skrift omkring os i 0. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Forløb til børnehaveklassen: {L} lektioner, hvor børnene læser skilte og symboler, ser, hvor man begynder at læse, tæller ord og sender en besked på mange måder.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:left-to-right",
+     "types": [
+      "K-917"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:spoken-written-words",
+     "types": [
+      "K-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#ordkort-med-billeder",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "tool": "picture-word-wall",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:ways-to-send-a-message",
+     "types": [
+      "K-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "dak-dan-skrive",
+   "slug": "boernestavning-og-opdagende-skrivning-0-klasse",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Vi skriver på vores egen måde",
+   "metaTitle": "Børnestavning i 0. klasse | Forløb om opdagende skrivning",
+   "metaDescription": "Opdagende skrivning i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene skriver sedler, lister og kort med børnestavning og læser en hemmelig besked.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:write-for-a-reason",
+     "types": [
+      "K-879"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:label-first-sounds",
+     "types": [
+      "K-883"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:secret-code",
+     "types": [
+      "G1-539"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "K:word-sentence-tracing#mine-foerste-ord",
+     "types": [
+      "K-289",
+      "K-310"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "skriv-ordene-efter-svaer-grontsager-k310-273"
+     ]
+    },
+    {
+     "point": "K:my-own-message",
+     "types": [
+      "K-190"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:class-thank-you-note",
+     "types": [
+      "K-880"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-dan-laese",
+   "slug": "de-foerste-ord-laesning-i-0-klasse",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Vi læser de første ord",
+   "metaTitle": "Læsning i 0. klasse: De første ord | Undervisningsforløb",
+   "metaDescription": "Læseforløb til børnehaveklassen: {L} lektioner over {W} uger, hvor børnene bygger ord med bogstavbrikker, læser små ord, spiller banko og læser en lille bog sammen.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:cvc-build",
+     "id": "K:cvc-build#byg-ord-med-bogstavbrikker",
+     "types": [
+      "K-734"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#find-ordet-til-billedet",
+     "types": [
+      "K-225"
+     ],
+     "tool": "picture-word-wall",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sight-words-reading",
+     "id": "K:sight-words-reading#de-smaa-ord-jeg-er-en",
+     "types": [
+      "K-392"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "hyppige-ord-k392-103-jeg",
+      "hyppige-ord-k392-105-er",
+      "hyppige-ord-let-k392-3-jeg",
+      "hyppige-ord-svaer-k392-203-jeg"
+     ]
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#billedbanko",
+     "types": [
+      "K-569",
+      "K-574"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "K-574": 1
+     },
+     "noHard": [
+      "K-574"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#vi-laeser-en-lille-bog-sammen",
+     "types": [
+      "K-630"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "K-630": "Minibog at farvelægge: Frugt i skålen"
+     },
+     "prefer": [
+      "miniboeger-k630-frugtiskalen",
+      "miniboeger-k630-mitpenalhus",
+      "miniboeger-k630-bilerpavejen"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-dan-fakta",
+   "slug": "fagboeger-og-medier-i-0-klasse",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Fagbøger, plakater og medier",
+   "metaTitle": "Fagbøger og medier i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Forløb til børnehaveklassen: {L} lektioner over {W} uger, hvor børnene lærer af en fagbog, følger en opskrift i billeder og undersøger plakater, film og lydbøger.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:fact-book-or-story-book",
+     "types": [
+      "K-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:fact-text-key-details",
+     "types": [
+      "K-945"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:pictures-and-text",
+     "types": [
+      "K-946"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:posters-persuade",
+     "types": [
+      "K-949"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:books-screens-sounds",
+     "types": [
+      "K-948"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:is-it-true-in-media",
+     "types": [
+      "K-171"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:what-to-share-online",
+     "types": [
+      "K-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-dan-skabe",
+   "slug": "fortaelle-med-billeder-lyd-og-leg-0-klasse",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Fortæl med billeder, lyd og leg",
+   "metaTitle": "Fortæl med billeder, lyd og leg | Forløb til 0. klasse",
+   "metaDescription": "Kreativt danskforløb til børnehaveklassen: {L} lektioner med billedsamtale, lydfortælling, billedbogsbiograf, egen film og en leg, som børnene lærer hinanden.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:picture-talk",
+     "types": [
+      "K-083"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sound-story",
+     "types": [
+      "K-084"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:pictures-and-words",
+     "types": [
+      "G1-696"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:film-storyboard",
+     "types": [
+      "K-085"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:teach-a-game",
+     "types": [
+      "K-086"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "dak-dan-bogen",
+   "slug": "bogen-om-mig-afslutning-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Bogen om mig",
+   "metaTitle": "Bogen om mig: Afslutning i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Afslutning i børnehaveklassen: {L} lektioner, hvor børnene laver bogen om sig selv, viser, hvad de kan, fortæller, mens en voksen skriver, og viser bogen frem.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#det-kan-jeg",
+     "types": [
+      "K-345"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#min-ven-og-mig",
+     "types": [
+      "G1-531"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:share-and-celebrate",
+     "types": [
+      "K-881"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  }
+ ],
+ "plans": [
+  {
+   "id": "plan-k-literacy",
+   "slug": "aarsplan-dansk-boernehaveklassen",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Dansk i børnehaveklassen: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for dansk i 0. klasse: {units} forløb uge for uge",
+   "metaDescription": "Årsplan for dansk og sprog i børnehaveklassen: {units} forløb fra lyttelege, rim og bogstaver til de første ord og bogen om mig, med lektionerne for {weeks} skoleuger.",
+   "units": [
+    "dak-dan-lyttelege",
+    "dak-dan-navn",
+    "dak-dan-rim",
+    "dak-dan-blyant",
+    "dak-dan-bogstaver-1",
+    "dak-dan-stavelser",
+    "dak-dan-eventyr",
+    "dak-dan-boger",
+    "dak-dan-ord",
+    "dak-dan-sprog",
+    "dak-dan-bogstaver-2",
+    "dak-dan-lyde",
+    "dak-dan-fortaelle",
+    "dak-dan-skrift",
+    "dak-dan-skrive",
+    "dak-dan-laese",
+    "dak-dan-fakta",
+    "dak-dan-skabe",
+    "dak-dan-bogen"
+   ]
+  }
+ ],
  "$comment": "Undervisningsforløb til Danmark (børnehaveklassen, 1.-3. klasse, børnehaven 3-5 år). Written from lists/da-*.json by scripts/units/year/place-ready-units.js --loc=da."
 }

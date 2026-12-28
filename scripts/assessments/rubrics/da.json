@@ -1,3 +1,1675 @@
 {
- "$comment": "Danish writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part."
+ "$comment": "Danish writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part.",
+ "dak-dan-lyttelege": {
+  "type": "K-922",
+  "level": 2,
+  "taskA": "bamse",
+  "taskB": "leg",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Hils, og fortæl lidt om dig selv. Den voksne er med og lytter.",
+  "childNote": "Sådan hilser du og fortæller.",
+  "teacherNote": "Tag ét barn ad gangen, og hav et tøjdyr eller en hånddukke med. Hils selv først, så barnet ser, hvordan man kan gøre. Et vink, et tegn eller et ord på et andet sprog er også en hilsen.",
+  "ui": {
+   "observeLine": "Del {part}: hilse og fortælle. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser og hører du efter, når barnet hilser",
+   "tpObsPart": "Hilse og fortælle"
+  },
+  "points": [
+   {
+    "id": "hilser",
+    "name": "Hilser",
+    "kind": "content",
+    "label": "Hilsen",
+    "notYet": {
+     "shows": "Barnet hilser sammen med dig.",
+     "example": "I vinker til bamsen på samme tid."
+    },
+    "nearly": {
+     "shows": "Barnet svarer, når du begynder.",
+     "example": "»Hej«, siger det efter dig."
+    },
+    "secure": {
+     "shows": "Barnet hilser af sig selv på sin egen måde.",
+     "example": "»Hej! Jeg hedder Omar. Vil du lege?«"
+    },
+    "next": {
+     "notYet": "Sig godmorgen med navn hver dag, og leg lektion 2, »Hej, jeg hedder …: hils, spørg og fortæl«, med tøjdyr.",
+     "nearly": "Stå sammen i døren om morgenen, og tag imod de andre.",
+     "secure": "Barnet viser en ny ven, hvor tingene er i klassen."
+    }
+   },
+   {
+    "id": "fortæller",
+    "name": "Fortæller lidt om sig selv",
+    "kind": "content",
+    "label": "Fortælle",
+    "notYet": {
+     "shows": "Barnet viser eller peger.",
+     "example": "Du spørger, hvad det kan lide, og det peger på klodserne."
+    },
+    "nearly": {
+     "shows": "Barnet svarer, når du spørger.",
+     "example": "»Hvad leger du?« »Butik.«"
+    },
+    "secure": {
+     "shows": "Barnet fortæller mindst to ting.",
+     "example": "»Jeg bygger huler, og jeg har fået nye gummistøvler.«"
+    },
+    "next": {
+     "notYet": "Snak, mens I laver noget sammen med hænderne. Det er lettere end at sidde over for hinanden.",
+     "nearly": "Begynd sætningen: »Jeg kan godt lide at lege …«, og lad barnet gøre den færdig.",
+     "secure": "Barnet lærer bamsen en leg, det kan i forvejen."
+    }
+   },
+   {
+    "id": "lytter",
+    "name": "Lytter og svarer",
+    "kind": "conventions",
+    "label": "Lytte",
+    "notYet": {
+     "shows": "Barnet har brug for at høre det to gange.",
+     "example": "»Hvad sagde du?«"
+    },
+    "nearly": {
+     "shows": "Barnet lytter, når du siger dets navn først.",
+     "example": "Det stopper op ved: »Alma, nu vil bamse sige noget.«"
+    },
+    "secure": {
+     "shows": "Barnet hører, hvad bamsen siger, og svarer på det.",
+     "example": "»Jeg fryser«, siger bamse. »Så tag det her tørklæde.«"
+    },
+    "next": {
+     "notYet": "Find ud af, hvad der hjælper netop det her barn: lektion 3, »Øjne, ører og krop: sådan lytter vi«.",
+     "nearly": "Vælg et roligere sted næste gang, og sig det kortere.",
+     "secure": "Barnet går med en besked fra dig til en ven."
+    }
+   }
+  ]
+ },
+ "dak-dan-navn": {
+  "type": "K-523",
+  "level": 2,
+  "taskA": "kort",
+  "taskB": "tegning",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Skriv dit navn på din egen måde, og fortæl om det.",
+  "childNote": "Her laver du dit navn, som du har lyst til.",
+  "teacherNote": "Tag et eller to børn ad gangen. Læg et stort papir uden linjer frem og nogle forskellige blyanter og kridt. Navnekortet må gerne ligge der. Brug det navn, barnet selv bruger, og sig det, som barnet lærer dig det.",
+  "ui": {
+   "observeLine": "Del {part}: mit navn. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet laver sit navn",
+   "tpObsPart": "Mit navn"
+  },
+  "points": [
+   {
+    "id": "kender",
+    "name": "Kender sit navn igen",
+    "kind": "content",
+    "label": "Genkende",
+    "notYet": {
+     "shows": "Barnet finder kortet på billedet eller farven.",
+     "example": "Det leder efter kortet med bilen."
+    },
+    "nearly": {
+     "shows": "Barnet bruger det første bogstav.",
+     "example": "Mikkel tager kortet, hvor der står Malthe."
+    },
+    "secure": {
+     "shows": "Barnet finder sit navn mellem de andres.",
+     "example": "»Det her er mit, for der er et r til sidst.«"
+    },
+    "next": {
+     "notYet": "Find navnet sammen hver morgen, og leg lektion 1, »Mit navn: bogstaver og prikker«.",
+     "nearly": "Læg to navne med samme begyndelse ved siden af hinanden, og se på slutningen.",
+     "secure": "Barnet deler navnekortene ud til de andre."
+    }
+   },
+   {
+    "id": "skriver",
+    "name": "Skriver noget, der er navnet",
+    "kind": "content",
+    "label": "Skrive",
+    "notYet": {
+     "shows": "Barnet tegner eller laver sit eget mærke.",
+     "example": "Et hjerte: »Det er mig.«"
+    },
+    "nearly": {
+     "shows": "Nogle af bogstaverne er på papiret, i hvilken rækkefølge det skal være.",
+     "example": "A, D og I, og der er ét til i navnet."
+    },
+    "secure": {
+     "shows": "Bogstaverne i navnet er på papiret. De må gerne vende forkert og være store og små.",
+     "example": "NOAH, og N er vendt om."
+    },
+    "next": {
+     "notYet": "Læg navnet af sten, snor eller modellervoks.",
+     "nearly": "Sig navnet langsomt, og kig på kortet: Hvem mangler? Lektion 3, »Jeg skriver mit navn«.",
+     "secure": "Barnet finder sit navn på tasterne: lektion 4, »Mit navn på tastaturet«."
+    }
+   },
+   {
+    "id": "fortæller",
+    "name": "Fortæller om navnet eller tegningen",
+    "kind": "conventions",
+    "label": "Fortælle",
+    "notYet": {
+     "shows": "Barnet viser papiret.",
+     "example": "Det rækker det hen til dig."
+    },
+    "nearly": {
+     "shows": "Barnet svarer, når du spørger.",
+     "example": "»Hvilket bogstav er det?« »A.«"
+    },
+    "secure": {
+     "shows": "Barnet fortæller noget af sig selv.",
+     "example": "»Jeg hedder det samme som min oldemor.«"
+    },
+    "next": {
+     "notYet": "Fortæl først om dit eget navn. Tag så lektion 5, »Det her er mig«.",
+     "nearly": "Spørg om noget, der har mange svar: »Hvad kan du godt lide ved dit navn?«",
+     "secure": "Barnet fortæller klassen om sit navn, hvis det har lyst."
+    }
+   }
+  ]
+ },
+ "dak-dan-rim": {
+  "type": "K-910",
+  "level": 2,
+  "taskA": "kendt",
+  "taskB": "ny",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Sig en remse sammen med den voksne, og klap.",
+  "childNote": "Her siger I en remse sammen og klapper.",
+  "teacherNote": "Sig remsen sammen. Barnet skal ikke optræde alene. Et barn, der taler et andet sprog hjemme, må gerne vælge en remse eller en sang derfra.",
+  "ui": {
+   "observeLine": "Del {part}: remse og klap. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det hører du efter, når I siger remsen",
+   "tpObsPart": "Remse og rim"
+  },
+  "points": [
+   {
+    "id": "med",
+    "name": "Er med i remsen",
+    "kind": "content",
+    "label": "Remse",
+    "notYet": {
+     "shows": "Barnet lytter eller laver bevægelserne.",
+     "example": "Det vugger i takt."
+    },
+    "nearly": {
+     "shows": "Barnet siger nogle af ordene, tit de sidste.",
+     "example": "»… mis!«"
+    },
+    "secure": {
+     "shows": "Barnet siger det meste af remsen.",
+     "example": "Du holder inde, og det fortsætter selv."
+    },
+    "next": {
+     "notYet": "Sig den samme remse i garderoben hver dag i en uge.",
+     "nearly": "Stop lige før det sidste ord i linjen, og vent.",
+     "secure": "Barnet lærer en ven remsen eller viser den hjemme."
+    }
+   },
+   {
+    "id": "rytme",
+    "name": "Klapper rytmen",
+    "kind": "conventions",
+    "label": "Rytme",
+    "notYet": {
+     "shows": "Barnet klapper i sit eget tempo.",
+     "example": "Det klapper hurtigt hele vejen."
+    },
+    "nearly": {
+     "shows": "Barnet finder rytmen, når det ser eller mærker dit klap.",
+     "example": "Du klapper tydeligere, og så er det med igen."
+    },
+    "secure": {
+     "shows": "Barnet holder rytmen selv.",
+     "example": "Der falder et klap på hver stavelse."
+    },
+    "next": {
+     "notYet": "Gå remsen gennem lokalet: lektion 1, »Remser: klap rytmen, og find rimet«.",
+     "nearly": "Slå rytmen på tromme sammen, helt langsomt.",
+     "secure": "Barnet slår an, og de andre følger."
+    }
+   },
+   {
+    "id": "rim",
+    "name": "Finder et ord, der rimer",
+    "kind": "content",
+    "label": "Rim",
+    "notYet": {
+     "shows": "Barnet siger et ord, der har med tingen at gøre.",
+     "example": "»Hus … dør.«"
+    },
+    "nearly": {
+     "shows": "Barnet vælger rigtigt mellem to.",
+     "example": "»Mus eller bil?« »Mus!«"
+    },
+    "secure": {
+     "shows": "Barnet finder selv på et ord. Et skørt ord, der ikke findes, rimer også.",
+     "example": "»Hus, lus, pus, flus!«"
+    },
+    "next": {
+     "notYet": "Vend brikker sammen: lektion 6, »Rimevendespil og rimedomino«.",
+     "nearly": "Læs linjer højt, og lad det sidste ord mangle: lektion 5, »Gør rimet færdigt«.",
+     "secure": "Lav en skør remse om tøjdyrets navn."
+    }
+   }
+  ]
+ },
+ "dak-dan-blyant": {
+  "type": "K-387",
+  "level": 2,
+  "taskA": "regn",
+  "taskB": "hav",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Tegn på et stort papir. Den voksne sidder ved siden af og ser på.",
+  "childNote": "Her tegner du på et stort papir.",
+  "teacherNote": "Tag ét barn ad gangen med et stort papir og et tykt kridt eller en tyk farve. Nævn én ting ad gangen, og vis ikke, hvordan den skal se ud. Se på hånden og kroppen og ikke på, om tegningen er flot. Et barn, der bruger venstre hånd, sidder, så albuen er fri.",
+  "ui": {
+   "observeLine": "Del {part}: tegne på et stort papir. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet tegner",
+   "tpObsPart": "Tegne"
+  },
+  "points": [
+   {
+    "id": "streger",
+    "name": "Tegner den streg, du nævner",
+    "kind": "content",
+    "label": "Streger",
+    "notYet": {
+     "shows": "Barnet tegner sine egne former eller den samme slags streg hele vejen.",
+     "example": "Det hele bliver til cirkler."
+    },
+    "nearly": {
+     "shows": "Den lige streg lykkes. Spidst og rundt ligner stadig hinanden.",
+     "example": "Grantræerne er runde i toppen."
+    },
+    "secure": {
+     "shows": "Man kan se på tegningen, hvad der er hvad.",
+     "example": "Grantræerne er spidse, og bølgerne er bløde."
+    },
+    "next": {
+     "notYet": "Lav stregerne med hele kroppen først: lektion 2, »Lige streger: ned, hen og på skrå«.",
+     "nearly": "Mærk forskel på det spidse og det bløde: lektion 3, »Zigzag over bjergene«, og lektion 4, »Bølger på vandet«.",
+     "secure": "Barnet laver en ramme om sin tegning med sit eget mønster."
+    }
+   },
+   {
+    "id": "styrer",
+    "name": "Stopper og drejer, hvor det vil",
+    "kind": "content",
+    "label": "Styre",
+    "notYet": {
+     "shows": "Stregen fortsætter ud over kanten.",
+     "example": "Vejen kører videre ud på bordet."
+    },
+    "nearly": {
+     "shows": "Barnet stopper næsten der, hvor det ville.",
+     "example": "Regnen falder lidt ned gennem vejen."
+    },
+    "secure": {
+     "shows": "Barnet stopper og drejer, hvor det vil.",
+     "example": "Regnen holder op lige ved jorden."
+    },
+    "next": {
+     "notYet": "Mal med vand på asfalten eller med en stor pensel.",
+     "nearly": "Kør med en lille bil på en streg af tape.",
+     "secure": "Barnet tegner en bane, som en ven kører på."
+    }
+   },
+   {
+    "id": "greb",
+    "name": "Holder på blyanten",
+    "kind": "conventions",
+    "label": "Greb",
+    "notYet": {
+     "shows": "Hele hånden er om blyanten, og armen gør arbejdet.",
+     "example": "Hånden bliver hurtigt træt."
+    },
+    "nearly": {
+     "shows": "Barnet bruger fingrene, men grebet skifter.",
+     "example": "Det begynder med fingrene og ender med en knyttet hånd."
+    },
+    "secure": {
+     "shows": "Fingrene styrer, og hånden hviler på papiret.",
+     "example": "Barnet tegner længe uden at blive træt."
+    },
+    "next": {
+     "notYet": "Gør hænderne stærke i leg: modellervoks, tøjklemmer, klatring og en skovl i sandkassen.",
+     "nearly": "Brug korte stykker kridt. De giver næsten af sig selv et godt greb.",
+     "secure": "Barnet vælger selv redskab: pensel, kul, tusch eller blyant."
+    }
+   }
+  ]
+ },
+ "dak-dan-bogstaver-1": {
+  "type": "K-258",
+  "level": 2,
+  "taskA": "mit",
+  "taskB": "andet",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Lav et stort bogstav, og fortæl om det.",
+  "childNote": "Her laver du et bogstav, du selv har valgt.",
+  "teacherNote": "Tag et eller to børn ad gangen med stort papir, kridt og pensel. Bogstaverne hænger på væggen, og barnet må gerne kigge. Navn og lyd er to forskellige ting; begge dele er fine. Se efter, hvor hånden begynder, men stop ikke barnet midt i det hele.",
+  "ui": {
+   "observeLine": "Del {part}: lave og vise et bogstav. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet laver sit bogstav",
+   "tpObsPart": "Mit bogstav"
+  },
+  "points": [
+   {
+    "id": "vælger",
+    "name": "Kender et bogstav",
+    "kind": "content",
+    "label": "Kende",
+    "notYet": {
+     "shows": "Barnet peger på et bogstav og spørger, hvad det hedder.",
+     "example": "»Hvad er det dér for et?«"
+    },
+    "nearly": {
+     "shows": "Barnet ved, hvem der har bogstavet.",
+     "example": "»Det er Sofies.«"
+    },
+    "secure": {
+     "shows": "Barnet siger, hvad bogstavet hedder, eller hvilken lyd det har.",
+     "example": "»Det er et S, og det siger sss.«"
+    },
+    "next": {
+     "notYet": "Syng, og peg på togvognene: lektion 1, »Alfabettoget: syng, og peg på bogstaverne«.",
+     "nearly": "Vælg barnets eget bogstav, og gå på jagt: lektion 3, »Bogstavjagt i klassen«.",
+     "secure": "Barnet viser en ven et nyt bogstav."
+    }
+   },
+   {
+    "id": "former",
+    "name": "Former bogstavet",
+    "kind": "content",
+    "label": "Form",
+    "notYet": {
+     "shows": "Barnet laver streger og buer på sin egen måde.",
+     "example": "Der er en streg og en ring, men de hænger ikke sammen."
+    },
+    "nearly": {
+     "shows": "Bogstavet ligner, og en del vender omvendt.",
+     "example": "E har fem arme."
+    },
+    "secure": {
+     "shows": "Man kan se, hvilket bogstav det er.",
+     "example": "B med to maver til den rigtige side."
+    },
+    "next": {
+     "notYet": "Form bogstavet af modellervoks, og kør en finger hen over det.",
+     "nearly": "Tegn det sammen i luften, mens du siger, hvad hånden gør: »ned, og så rundt«.",
+     "secure": "Barnet prøver det lille bogstav til det store: lektion 2, »Ugens bogstav: form, navn og lyd«."
+    }
+   },
+   {
+    "id": "finder",
+    "name": "Finder bogstavet andre steder",
+    "kind": "conventions",
+    "label": "Finde",
+    "notYet": {
+     "shows": "Barnet finder det, når I leder sammen.",
+     "example": "Du går hen til plakaten, og det peger."
+    },
+    "nearly": {
+     "shows": "Barnet finder det ét sted.",
+     "example": "På navnekortet ved knagen."
+    },
+    "secure": {
+     "shows": "Barnet finder det flere steder, også når det ser lidt anderledes ud.",
+     "example": "»Der er det i bogen, og dér på mælken!«"
+    },
+    "next": {
+     "notYet": "Læg to bogstaver frem, og leg lektion 6, »Hvor gemmer bogstavet sig?«.",
+     "nearly": "Kig på mælkekartoner og skilte, når I alligevel er der.",
+     "secure": "Barnet laver en bogstavjagt til de andre."
+    }
+   }
+  ]
+ },
+ "dak-dan-stavelser": {
+  "type": "K-912",
+  "level": 2,
+  "taskA": "vinter",
+  "taskB": "sommer",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Klap ordene, og leg med dem. Den voksne er med.",
+  "childNote": "Her klapper I ord og sætter ord sammen.",
+  "teacherNote": "Tag to eller tre børn ad gangen, som en leg på gulvet. Sig ordet almindeligt først, og lad så barnet klappe. To klodser er en god hjælp, når ordene skal sættes sammen.",
+  "ui": {
+   "observeLine": "Del {part}: klappe og sætte ord sammen. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det hører du efter, når I leger med ordene",
+   "tpObsPart": "Stavelser og ord"
+  },
+  "points": [
+   {
+    "id": "klapper",
+    "name": "Klapper stavelserne",
+    "kind": "conventions",
+    "label": "Klappe",
+    "notYet": {
+     "shows": "Barnet klapper én gang til hele ordet eller mange gange hurtigt.",
+     "example": "»Paraply«: ét stort klap."
+    },
+    "nearly": {
+     "shows": "Barnet klapper rigtigt sammen med dig.",
+     "example": "Det sidste klap kommer lidt efter."
+    },
+    "secure": {
+     "shows": "Barnet klapper selv et ord, det ikke har prøvet før.",
+     "example": "»Pa-ra-ply, tre!«"
+    },
+    "next": {
+     "notYet": "Hop ordene, og lad kroppen tælle med: lektion 1, »Klap og tæl stavelserne«.",
+     "nearly": "Klap det, der er i madpakken, helt langsomt.",
+     "secure": "Barnet leder efter det længste ord i lokalet."
+    }
+   },
+   {
+    "id": "samler",
+    "name": "Sætter to ord sammen",
+    "kind": "content",
+    "label": "Sætte sammen",
+    "notYet": {
+     "shows": "Barnet siger det ene af ordene.",
+     "example": "»Mand!«"
+    },
+    "nearly": {
+     "shows": "Barnet siger begge ord med en pause imellem.",
+     "example": "»Sne … mand.«"
+    },
+    "secure": {
+     "shows": "Barnet siger det nye ord.",
+     "example": "»Snemand!«"
+    },
+    "next": {
+     "notYet": "Brug billeder eller ting: lektion 4, »To ord bliver til ét nyt«.",
+     "nearly": "Skub to klodser sammen, mens I siger ordet.",
+     "secure": "Barnet finder på et ord, der ikke findes, og fortæller, hvad det er."
+    }
+   },
+   {
+    "id": "fjerner",
+    "name": "Tager en del af ordet væk",
+    "kind": "content",
+    "label": "Tage væk",
+    "notYet": {
+     "shows": "Barnet siger hele ordet igen.",
+     "example": "»Snemand!«"
+    },
+    "nearly": {
+     "shows": "Barnet finder svaret, når du flytter den ene klods.",
+     "example": "»… mand?«"
+    },
+    "secure": {
+     "shows": "Barnet hører, hvad der er tilbage.",
+     "example": "»Mand!«"
+    },
+    "next": {
+     "notYet": "Gem det til senere, og leg lektion 3, »Lange ord og korte ord«.",
+     "nearly": "Læg hånden over den ene klods: lektion 5, »Stavelsesleg: hvad er der tilbage?«.",
+     "secure": "Barnet laver den samme slags gåde til dig."
+    }
+   }
+  ]
+ },
+ "dak-dan-eventyr": {
+  "type": "K-941",
+  "level": 2,
+  "taskA": "bukke",
+  "taskB": "pandekage",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Fortæl eventyret. Figurerne hjælper dig.",
+  "childNote": "Her fortæller du et eventyr med figurer.",
+  "teacherNote": "Læs eventyret højt samme dag eller dagen før. Læg figurerne frem: tre bukke, en trold og en bro eller en pandekage og dem, den møder. Tag et eller to børn ad gangen. Barnet må fortælle med ord, med figurer og på sit eget sprog.",
+  "ui": {
+   "observeLine": "Del {part}: fortælle et eventyr. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det hører du efter, når barnet fortæller eventyret",
+   "tpObsPart": "Fortælle eventyr"
+  },
+  "points": [
+   {
+    "id": "gang",
+    "name": "Fortæller begyndelsen, midten og slutningen",
+    "kind": "content",
+    "label": "Rækkefølge",
+    "notYet": {
+     "shows": "Barnet viser eller fortæller ét sted i eventyret.",
+     "example": "Trolden falder i åen."
+    },
+    "nearly": {
+     "shows": "Barnet fortæller to steder eller flere, når du spørger, hvad der så skete.",
+     "example": "»Så kom den store.«"
+    },
+    "secure": {
+     "shows": "Barnet fortæller, hvordan det begynder, hvad der sker, og hvordan det ender.",
+     "example": "»De ville op og spise græs … og til sidst blev de helt tykke.«"
+    },
+    "next": {
+     "notYet": "Fortæl eventyret sammen: lektion 3, »Fortæl eventyret igen: Pandekagen«.",
+     "nearly": "Læg billederne i rækkefølge først: lektion 8, »Først, så og til sidst: billeder i rækkefølge«.",
+     "secure": "Barnet finder på en ny slutning."
+    }
+   },
+   {
+    "id": "figurer",
+    "name": "Husker, hvem der er med",
+    "kind": "content",
+    "label": "Figurer",
+    "notYet": {
+     "shows": "Barnet leger med én figur.",
+     "example": "Den mindste buk går frem og tilbage."
+    },
+    "nearly": {
+     "shows": "Barnet tager nogle af figurerne med.",
+     "example": "Den mellemste buk bliver glemt."
+    },
+    "secure": {
+     "shows": "Alle de vigtige er med.",
+     "example": "»Og så var der ham trolden, der boede nede under broen.«"
+    },
+    "next": {
+     "notYet": "Find figurerne i bogens billeder, og læg en ting frem til hver.",
+     "nearly": "Spørg: »Hvem gik ellers over broen?«",
+     "secure": "Barnet giver eventyret en figur mere."
+    }
+   },
+   {
+    "id": "stemmer",
+    "name": "Giver figurerne en stemme",
+    "kind": "conventions",
+    "label": "Stemme",
+    "notYet": {
+     "shows": "Barnet flytter figurerne uden at sige noget.",
+     "example": "Bukken hopper op på broen."
+    },
+    "nearly": {
+     "shows": "Barnet laver lyde eller siger din replik efter dig.",
+     "example": "»Trip, trap.«"
+    },
+    "secure": {
+     "shows": "Barnet taler, som om det var figuren.",
+     "example": "»Hvem er det?« med dyb stemme."
+    },
+    "next": {
+     "notYet": "Lav selv én stemme først, og lad barnet svare den.",
+     "nearly": "Prøv, hvem der taler: lektion 4, »Dukketeater: hvem siger hvad?«.",
+     "secure": "Børnene spiller eventyret for nogle af de yngre."
+    }
+   }
+  ]
+ },
+ "dak-dan-boger": {
+  "type": "K-919",
+  "level": 2,
+  "taskA": "kendt",
+  "taskB": "ny",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Find en bog, og fortæl om den.",
+  "childNote": "Her fortæller du om en bog.",
+  "teacherNote": "Læg omkring ti bøger frem: nogle, I kender, nogle nye og en på et andet sprog. Tag ét barn ad gangen i læsekrogen og med god tid. Barnet skal ikke kunne læse. Det, barnet synes om bogen, er altid rigtigt.",
+  "ui": {
+   "observeLine": "Del {part}: fortælle om en bog. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser og hører du efter i læsekrogen",
+   "tpObsPart": "Fortælle om en bog"
+  },
+  "points": [
+   {
+    "id": "bruger",
+    "name": "Bruger bogen",
+    "kind": "conventions",
+    "label": "Bogen i hånden",
+    "notYet": {
+     "shows": "Barnet åbner bogen et tilfældigt sted.",
+     "example": "Den er på hovedet, men billederne er spændende alligevel."
+    },
+    "nearly": {
+     "shows": "Barnet holder bogen rigtigt og springer frem og tilbage.",
+     "example": "Det leder efter siden med hunden."
+    },
+    "secure": {
+     "shows": "Barnet begynder med forsiden og vender siderne i rækkefølge.",
+     "example": "»Det her er forsiden. Her begynder den.«"
+    },
+    "next": {
+     "notYet": "Undersøg en bog sammen: lektion 1, »Forsiden: titel, forfatter og illustrator«.",
+     "nearly": "Lad barnet vende siderne, når du læser højt.",
+     "secure": "Barnet »læser« bogen for bamsen."
+    }
+   },
+   {
+    "id": "handler",
+    "name": "Fortæller, hvad bogen handler om",
+    "kind": "content",
+    "label": "Fortælle",
+    "notYet": {
+     "shows": "Barnet nævner én ting på et billede.",
+     "example": "»Hund.«"
+    },
+    "nearly": {
+     "shows": "Barnet fortæller, hvad der sker på ét billede.",
+     "example": "»Hunden løber væk.«"
+    },
+    "secure": {
+     "shows": "Barnet fortæller, hvad hele bogen handler om eller kunne handle om.",
+     "example": "»Hunden er faret vild, og så leder de efter den.«"
+    },
+    "next": {
+     "notYet": "Snak længe om et enkelt billede.",
+     "nearly": "Spørg: »Hvem, hvor, og hvad sker der?« Leg lektion 2, »Hvem er med, hvor er de, og hvad sker der?«.",
+     "secure": "Barnet finder på en ny titel til bogen."
+    }
+   },
+   {
+    "id": "synes",
+    "name": "Siger, hvad det synes om bogen",
+    "kind": "content",
+    "label": "Egen mening",
+    "notYet": {
+     "shows": "Barnet viser det med bogen eller ansigtet.",
+     "example": "Det krammer bogen."
+    },
+    "nearly": {
+     "shows": "Barnet siger, om det kan lide bogen.",
+     "example": "»Den er god.«"
+    },
+    "secure": {
+     "shows": "Barnet siger også hvorfor.",
+     "example": "»Den er god, fordi de finder hunden.«"
+    },
+    "next": {
+     "notYet": "Fortæl selv først, hvilken bog du er glad for, og hvorfor.",
+     "nearly": "Begynd sætningen: »Jeg kan lide den, fordi …«, som i lektion 6, »Min yndlingsbog, fordi …«.",
+     "secure": "Barnet anbefaler bogen til en ven."
+    }
+   }
+  ]
+ },
+ "dak-dan-ord": {
+  "type": "K-042",
+  "level": 2,
+  "taskA": "inde",
+  "taskB": "ude",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Læg det sammen, du synes hører sammen. Fortæl hvorfor.",
+  "childNote": "Her sorterer du ting.",
+  "teacherNote": "Til A finder du ti ting fra legekøkkenet, til B ti ting fra udearealet. Tag et eller to børn ad gangen på gulvtæppet. Mange måder er rigtige: farve, størrelse, brug, og hvordan tingen føles. Spørg altid hvorfor. Lad de små ting blive væk, hvis nogen stadig putter ting i munden.",
+  "ui": {
+   "observeLine": "Del {part}: sortere ting. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det hører du efter, når barnet sorterer",
+   "tpObsPart": "Sortere og sætte ord på"
+  },
+  "points": [
+   {
+    "id": "grupper",
+    "name": "Lægger sammen",
+    "kind": "content",
+    "label": "Grupper",
+    "notYet": {
+     "shows": "Barnet leger med tingene eller lægger dem på række.",
+     "example": "Skeen og koppen bliver til te hos bamse."
+    },
+    "nearly": {
+     "shows": "Barnet laver par.",
+     "example": "Kop og tallerken."
+    },
+    "secure": {
+     "shows": "Barnet laver en gruppe på tre eller flere.",
+     "example": "Alt af træ i én bunke."
+    },
+    "next": {
+     "notYet": "Ryd legetøjet op i kasser sammen, og snak imens om, hvad der skal hvorhen.",
+     "nearly": "Begynd på en gruppe, og spørg, hvad der også passer: lektion 1, »Sortér i grupper: dyr, frugt og transportmidler«.",
+     "secure": "Barnet sorterer de samme ting på en helt ny måde."
+    }
+   },
+   {
+    "id": "hvorfor",
+    "name": "Fortæller, hvorfor det hører sammen",
+    "kind": "content",
+    "label": "Grund",
+    "notYet": {
+     "shows": "Barnet viser gruppen.",
+     "example": "»De her.«"
+    },
+    "nearly": {
+     "shows": "Barnet siger, hvad tingene hedder.",
+     "example": "»Kop, tallerken, ske.«"
+    },
+    "secure": {
+     "shows": "Barnet siger, hvad der er ens ved dem.",
+     "example": "»Dem spiser man med.«"
+    },
+    "next": {
+     "notYet": "Gæt selv på grunden, og spørg, om du ramte rigtigt.",
+     "nearly": "Spørg, hvilken der ikke passer ind, og hvorfor: lektion 2, »Hvilken passer ikke?«.",
+     "secure": "Barnet laver en gruppe, og en ven gætter grunden."
+    }
+   },
+   {
+    "id": "ord",
+    "name": "Bruger ord for tingene",
+    "kind": "conventions",
+    "label": "Ord",
+    "notYet": {
+     "shows": "Barnet peger og siger »den der«.",
+     "example": "»Den der skal derover.«"
+    },
+    "nearly": {
+     "shows": "Barnet bruger almindelige ord.",
+     "example": "»Stor«, »lille«, »pind«."
+    },
+    "secure": {
+     "shows": "Barnet bruger præcise ord.",
+     "example": "»Den her er ru, og den her er glat.«"
+    },
+    "next": {
+     "notYet": "Sig ordet, mens barnet holder tingen: »Ja, koglen er ru.«",
+     "nearly": "Vis ordet med kroppen: lektion 7, »Liste, hoppe, vralte: vis ordet med kroppen«.",
+     "secure": "Barnet beskriver en ting i en pose, og de andre gætter."
+    }
+   }
+  ]
+ },
+ "dak-dan-sprog": {
+  "type": "K-929",
+  "level": 2,
+  "taskA": "ude",
+  "taskB": "dyr",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Tal med en ven, og spørg om mere. Den voksne lytter.",
+  "childNote": "Her taler du med en ven.",
+  "teacherNote": "Tag to børn ad gangen, gerne nogle, der er trygge ved hinanden. Børnene må bruge flere sprog, tegn og billeder. Giv dem god tid, før du selv blander dig.",
+  "ui": {
+   "observeLine": "Del {part}: tale sammen to og to. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det hører du efter, når to børn taler sammen",
+   "tpObsPart": "Tale sammen"
+  },
+  "points": [
+   {
+    "id": "fortæller",
+    "name": "Fortæller noget til den anden",
+    "kind": "content",
+    "label": "Fortælle",
+    "notYet": {
+     "shows": "Barnet viser eller siger et enkelt ord.",
+     "example": "»Gynge.«"
+    },
+    "nearly": {
+     "shows": "Barnet fortæller, når du hjælper med et spørgsmål.",
+     "example": "»Hvad laver du på gyngen?« »Jeg gynger helt op.«"
+    },
+    "secure": {
+     "shows": "Barnet fortæller, så den anden kan følge med.",
+     "example": "»Jeg gynger højest, og så hopper jeg af i sandet.«"
+    },
+    "next": {
+     "notYet": "Lad børnene vise det først og fortælle bagefter.",
+     "nearly": "Giv dem et billede af legepladsen at tale ud fra.",
+     "secure": "Barnet fortæller en tredje ven, hvad de to talte om."
+    }
+   },
+   {
+    "id": "lytter",
+    "name": "Lytter til den anden",
+    "kind": "conventions",
+    "label": "Lytte",
+    "notYet": {
+     "shows": "Barnet venter, når du viser, hvis tur det er.",
+     "example": "Du giver talestenen videre."
+    },
+    "nearly": {
+     "shows": "Barnet lytter til en del af det.",
+     "example": "Det hører begyndelsen og fortæller så selv videre."
+    },
+    "secure": {
+     "shows": "Barnet hører det hele og svarer på det.",
+     "example": "»Nå, er den så stor?«"
+    },
+    "next": {
+     "notYet": "Brug en ting, der går på skift. Den, der har den, taler.",
+     "nearly": "Lad dem tale kortere, men tit.",
+     "secure": "Barnet gentager det, vennen fortalte, og spørger: »Var det sådan?«"
+    }
+   },
+   {
+    "id": "spørger",
+    "name": "Spørger om mere",
+    "kind": "content",
+    "label": "Spørge",
+    "notYet": {
+     "shows": "Barnet spørger sammen med dig.",
+     "example": "»Hvor …?« begynder du, og det siger resten."
+    },
+    "nearly": {
+     "shows": "Barnet spørger om noget andet end det, vennen fortalte.",
+     "example": "»Har du en cykel?«"
+    },
+    "secure": {
+     "shows": "Barnet spørger om det, vennen lige har fortalt.",
+     "example": "»Hvad gjorde hunden så?«"
+    },
+    "next": {
+     "notYet": "Hæng tre billeder op: hvem, hvor og hvad. Barnet vælger et.",
+     "nearly": "Prøv, hvilket spørgsmål der passer: lektion 5, »Spørg videre: hvilket spørgsmål passer?«.",
+     "secure": "Barnet spørger en gæst om noget, det gerne vil vide."
+    }
+   }
+  ]
+ },
+ "dak-dan-bogstaver-2": {
+  "type": "K-309",
+  "level": 2,
+  "taskA": "sang",
+  "taskB": "nabo",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Syng, og find bogstaverne på plakaten.",
+  "childNote": "Her synger du og finder bogstaver.",
+  "teacherNote": "Stå ved plakaten med to eller tre børn. Syng langsomt, og hold en lille pause mellem æ, ø og å, som tit bliver til én lang lyd i sangen. Ingen skal kunne hele alfabetet. Læg mærke til, hvor fingeren og sangen følges ad.",
+  "ui": {
+   "observeLine": "Del {part}: synge og pege. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser og hører du efter ved plakaten",
+   "tpObsPart": "Alfabetet"
+  },
+  "points": [
+   {
+    "id": "synger",
+    "name": "Synger med",
+    "kind": "conventions",
+    "label": "Sang",
+    "notYet": {
+     "shows": "Barnet nynner eller danser med.",
+     "example": "Det synger højt ved æ, ø og å."
+    },
+    "nearly": {
+     "shows": "Barnet synger de steder, det kender.",
+     "example": "A til G er med, og midten mumler det."
+    },
+    "secure": {
+     "shows": "Barnet synger det meste, og bogstaverne kan høres hver for sig.",
+     "example": "»… l, m, n, o, p …« uden at løbe sammen."
+    },
+    "next": {
+     "notYet": "Syng sangen, mens I går til og fra legepladsen.",
+     "nearly": "Syng kun den midterste del, helt langsomt, med ét klap til hvert bogstav.",
+     "secure": "Barnet synger for, og de andre synger efter."
+    }
+   },
+   {
+    "id": "peger",
+    "name": "Peger på det bogstav, I synger",
+    "kind": "content",
+    "label": "Pege",
+    "notYet": {
+     "shows": "Barnet lader fingeren glide hen over plakaten.",
+     "example": "Sangen er færdig, og fingeren er ved h."
+    },
+    "nearly": {
+     "shows": "Barnet rammer mange af bogstaverne og finder tilbage, når I holder pause.",
+     "example": "Ved k er det med igen."
+    },
+    "secure": {
+     "shows": "Finger og sang følges ad.",
+     "example": "Ét bogstav, ét peg."
+    },
+    "next": {
+     "notYet": "Hold barnets finger let, og peg sammen.",
+     "nearly": "Følg rækken fra prik til prik: lektion 6, »Prik til prik i alfabetets rækkefølge«.",
+     "secure": "Barnet peger, og en ven synger."
+    }
+   },
+   {
+    "id": "finder",
+    "name": "Finder et bogstav og dets naboer",
+    "kind": "content",
+    "label": "Naboer",
+    "notYet": {
+     "shows": "Barnet finder sit eget bogstav.",
+     "example": "»Dér er mit!«"
+    },
+    "nearly": {
+     "shows": "Barnet siger det bogstav, der står lige efter.",
+     "example": "»Efter mit kommer n.«"
+    },
+    "secure": {
+     "shows": "Barnet finder både det før og det efter.",
+     "example": "»Mit står mellem l og n.«"
+    },
+    "next": {
+     "notYet": "Sæt en klemme ved barnets bogstav på plakaten.",
+     "nearly": "Læg fem bogstavkort på gulvet i rækkefølge, og fjern ét.",
+     "secure": "Barnet slår et ord op: lektion 7, »Find billedet i billedordbogen«."
+    }
+   }
+  ]
+ },
+ "dak-dan-lyde": {
+  "type": "K-916",
+  "level": 2,
+  "taskA": "robot-a",
+  "taskB": "robot-b",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Lyt til robotten, og vær så selv robot.",
+  "childNote": "Her siger I ord i små bidder.",
+  "teacherNote": "Tag et eller to børn ad gangen, og læg fire brikker frem. Sig lydene og ikke bogstavernes navne: »sss«, ikke »æs«. Hold længe på de lyde, der kan holdes; »b« og »t« siges helt kort. Vælg kun ord, hvor man kan høre hver lyd; »løg« og »hund« snyder. I del 2 siger robotten »o«: Brug den lyd, o har i »ost«, ikke bogstavets navn.",
+  "ui": {
+   "observeLine": "Del {part}: lege robot. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det hører du efter, når I leger robot",
+   "tpObsPart": "Robotsprog"
+  },
+  "points": [
+   {
+    "id": "samler",
+    "name": "Hører, hvilket ord det er",
+    "kind": "content",
+    "label": "Samle",
+    "notYet": {
+     "shows": "Barnet siger lydene efter dig.",
+     "example": "»B … i … l.«"
+    },
+    "nearly": {
+     "shows": "Barnet gætter et ord, der ligner.",
+     "example": "»Bil« bliver til »bi«."
+    },
+    "secure": {
+     "shows": "Barnet siger ordet.",
+     "example": "»Bil!«"
+    },
+    "next": {
+     "notYet": "Del kun ordet i to: »b-il«. Leg lektion 4, »Robotsprog: hvilket ord er det?«.",
+     "nearly": "Læg tre billeder frem, og sig lydene tættere sammen.",
+     "secure": "Barnet får et ord med fire lyde."
+    }
+   },
+   {
+    "id": "deler",
+    "name": "Siger ordet i små bidder",
+    "kind": "content",
+    "label": "Dele",
+    "notYet": {
+     "shows": "Barnet siger hele ordet langsomt.",
+     "example": "»Buuus.«"
+    },
+    "nearly": {
+     "shows": "Barnet siger den første lyd og så resten.",
+     "example": "»B … us.«"
+    },
+    "secure": {
+     "shows": "Barnet siger hver lyd for sig.",
+     "example": "»B … u … sss.«"
+    },
+    "next": {
+     "notYet": "Lad barnet mærke lyden i munden foran et spejl: lektion 3, »Hvad gør munden, når du siger en lyd?«.",
+     "nearly": "Træk i en elastik, mens ordet bliver strakt.",
+     "secure": "Barnet er robot for en ven, der gætter."
+    }
+   },
+   {
+    "id": "brikker",
+    "name": "Lægger en brik for hver lyd",
+    "kind": "conventions",
+    "label": "Brikker",
+    "notYet": {
+     "shows": "Barnet lægger brikker, som det har lyst til.",
+     "example": "Alle fire kommer op på række."
+    },
+    "nearly": {
+     "shows": "Barnet lægger én brik for lidt eller for meget.",
+     "example": "To brikker til »mus«."
+    },
+    "secure": {
+     "shows": "Barnet lægger lige så mange brikker, som der er lyde.",
+     "example": "Tre brikker til »bus«, og det peger, mens det siger dem."
+    },
+    "next": {
+     "notYet": "Skub brikkerne sammen, én ad gangen, mens du siger lyden.",
+     "nearly": "Tag korte ord, og stræk dem længe: lektion 5, »En brik for hver lyd: stræk ordet«.",
+     "secure": "Barnet finder selv et ord med tre lyde."
+    }
+   }
+  ]
+ },
+ "dak-dan-fortaelle": {
+  "type": "K-737",
+  "level": 2,
+  "taskA": "skole",
+  "taskB": "tur",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Fortæl om noget, der er sket. Fortællehånden hjælper dig.",
+  "childNote": "Her fortæller du om noget, der er sket.",
+  "teacherNote": "Vælg noget, barnet har oplevet sammen med de andre, så ingen skal fortælle om weekenden derhjemme. Tag ét barn ad gangen eller en lille gruppe. Peg på en finger, når barnet går i stå, og sig ikke selv, hvad der skete.",
+  "ui": {
+   "observeLine": "Del {part}: fortælle, hvad der er sket. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det hører du efter, når barnet fortæller",
+   "tpObsPart": "Fortælle"
+  },
+  "points": [
+   {
+    "id": "hændelse",
+    "name": "Fortæller, hvad der skete",
+    "kind": "content",
+    "label": "Det, der skete",
+    "notYet": {
+     "shows": "Barnet siger et ord eller viser det.",
+     "example": "»Bål!«"
+    },
+    "nearly": {
+     "shows": "Barnet fortæller én ting.",
+     "example": "»Vi lavede bål.«"
+    },
+    "secure": {
+     "shows": "Barnet fortæller flere ting, der hører sammen.",
+     "example": "»Vi lavede bål, og så faldt min pølse ned i asken.«"
+    },
+    "next": {
+     "notYet": "Se på et billede fra turen sammen.",
+     "nearly": "Følg fingrene: lektion 1, »Fortællehånden: fem fingre, fem spørgsmål«.",
+     "secure": "Barnet fortæller det til en, der ikke var med."
+    }
+   },
+   {
+    "id": "orden",
+    "name": "Fortæller det i rækkefølge",
+    "kind": "content",
+    "label": "Rækkefølge",
+    "notYet": {
+     "shows": "Barnet fortæller det, der var sjovest.",
+     "example": "»Pølsen faldt!«"
+    },
+    "nearly": {
+     "shows": "Barnet bruger »og så«, og noget kommer i omvendt orden.",
+     "example": "»Og så gik vi hjem, og så lavede vi bål.«"
+    },
+    "secure": {
+     "shows": "Man kan høre, hvad der kom først, og hvad der kom sidst.",
+     "example": "»Først samlede vi pinde. Til sidst sang vi.«"
+    },
+    "next": {
+     "notYet": "Læg tre ting fra turen på bordet i den rækkefølge, de blev brugt.",
+     "nearly": "Gør tre ting efter hinanden, og fortæl dem bagefter: lektion 4, »Lyt og gør: tre ting efter hinanden«.",
+     "secure": "Barnet fortæller det samme baglæns for sjov."
+    }
+   },
+   {
+    "id": "tydelig",
+    "name": "Fortæller, så andre kan forstå det",
+    "kind": "conventions",
+    "label": "Tydelighed",
+    "notYet": {
+     "shows": "Barnet fortæller til dig, der var der.",
+     "example": "»Ham dér, du ved.«"
+    },
+    "nearly": {
+     "shows": "Barnet forklarer, når du spørger.",
+     "example": "»Hvem?« »Yusuf.«"
+    },
+    "secure": {
+     "shows": "Barnet siger selv, hvem det var, og hvor det var.",
+     "example": "»Yusuf og mig ovre ved den store sten.«"
+    },
+    "next": {
+     "notYet": "Sig det igen med ordene på plads: »Nå, Yusuf faldt i vandpytten.«",
+     "nearly": "Få sætningen til at vokse: lektion 3, »Fortæl mere: sætningen vokser«.",
+     "secure": "Barnet fortæller i telefon til bamsen, som ikke kan se noget."
+    }
+   }
+  ]
+ },
+ "dak-dan-skrift": {
+  "type": "K-917",
+  "level": 2,
+  "taskA": "bog",
+  "taskB": "navn",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Vis, hvor vi begynder at læse, og find et bogstav.",
+  "childNote": "Her viser du noget i en bog.",
+  "teacherNote": "Sid ved siden af barnet med en bog med store bogstaver og barnets navnekort. Lad barnet holde bogen. Læser familien et sprog, der går fra højre mod venstre, så tal om, at begge veje findes, og hvilken vej den her bog går.",
+  "ui": {
+   "observeLine": "Del {part}: vise, hvor vi læser. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet viser vejen i bogen",
+   "tpObsPart": "Vejen i bogen"
+  },
+  "points": [
+   {
+    "id": "begynder",
+    "name": "Viser, hvor vi begynder",
+    "kind": "content",
+    "label": "Begyndelsen",
+    "notYet": {
+     "shows": "Barnet peger på billedet.",
+     "example": "»Dér, på hunden.«"
+    },
+    "nearly": {
+     "shows": "Barnet peger på ordene et sted på siden.",
+     "example": "Midt på linjen."
+    },
+    "secure": {
+     "shows": "Barnet peger på det første ord.",
+     "example": "»Her begynder du.«"
+    },
+    "next": {
+     "notYet": "Lad fingeren følge med, hver gang du læser højt.",
+     "nearly": "Led efter begyndelsen på hver side: lektion 2, »Hvor begynder vi at læse? Bogen og linjerne«.",
+     "secure": "Barnet peger, og du læser i barnets tempo."
+    }
+   },
+   {
+    "id": "retning",
+    "name": "Viser, hvilken vej vi læser",
+    "kind": "conventions",
+    "label": "Retning",
+    "notYet": {
+     "shows": "Barnet lader fingeren gå rundt på siden.",
+     "example": "Fra billedet op til tallet."
+    },
+    "nearly": {
+     "shows": "Barnet følger linjen, og ved enden er det i tvivl.",
+     "example": "Fingeren bliver stående ude ved kanten."
+    },
+    "secure": {
+     "shows": "Barnet følger linjen og går ned til den næste.",
+     "example": "Fingeren hopper tilbage til venstre."
+    },
+    "next": {
+     "notYet": "Sæt en grøn prik der, hvor linjen begynder.",
+     "nearly": "Lad en lille bil køre på linjerne: Den kører altid samme vej.",
+     "secure": "Barnet viser vejen for et andet barn."
+    }
+   },
+   {
+    "id": "bogstav",
+    "name": "Finder et bogstav, det kender",
+    "kind": "content",
+    "label": "Bogstaver",
+    "notYet": {
+     "shows": "Barnet finder ét, når du viser det på kortet.",
+     "example": "»Sådan et!«"
+    },
+    "nearly": {
+     "shows": "Barnet finder det første bogstav i sit navn.",
+     "example": "»Mit A!«"
+    },
+    "secure": {
+     "shows": "Barnet finder flere bogstaver og ved, hvad de hedder.",
+     "example": "»A og M. Dem har mor også.«"
+    },
+    "next": {
+     "notYet": "Led efter ét bogstav ad gangen, og kun ét sted.",
+     "nearly": "Kig på skilte, når I er ude: lektion 1, »Skilte og symboler omkring os«.",
+     "secure": "Barnet finder et helt ord, det kender."
+    }
+   }
+  ]
+ },
+ "dak-dan-skrive": {
+  "type": "K-879",
+  "level": 2,
+  "taskA": "tur",
+  "taskB": "seddel",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Skriv på din egen måde, og læs det op.",
+  "childNote": "Her skriver du på din egen måde.",
+  "teacherNote": "Hav små stykker papir, kuverter og blyanter liggende. Alt gælder som skrift: tegninger, bølgestreger, bogstaver og ord. Ret ikke. Bed barnet læse op, og skriv ordene ned på et andet papir, hvis barnet gerne vil have det.",
+  "ui": {
+   "observeLine": "Del {part}: skrive på sin egen måde. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet skriver",
+   "tpObsPart": "Min egen skrift"
+  },
+  "points": [
+   {
+    "id": "grund",
+    "name": "Vil fortælle noget med det",
+    "kind": "content",
+    "label": "Besked",
+    "notYet": {
+     "shows": "Barnet tegner og finder bagefter på, hvad det er.",
+     "example": "»Det er … en rygsæk.«"
+    },
+    "nearly": {
+     "shows": "Barnet ved, hvad der skal stå, når du spørger.",
+     "example": "»Hvad skal vi have med?« »Vand!«"
+    },
+    "secure": {
+     "shows": "Barnet ved selv, hvem det er til, og hvad der skal stå.",
+     "example": "»Der står, at Freja skal komme og lege.«"
+    },
+    "next": {
+     "notYet": "Skriv selv en indkøbsseddel, og tænk højt imens.",
+     "nearly": "Læg papir i legekøkkenet og butikken: lektion 1, »Jeg skriver på min egen måde: en seddel og en liste«.",
+     "secure": "Barnet afleverer sin seddel og får svar."
+    }
+   },
+   {
+    "id": "tegn",
+    "name": "Bruger tegn og bogstaver",
+    "kind": "content",
+    "label": "Tegn",
+    "notYet": {
+     "shows": "Barnet tegner det, det vil sige.",
+     "example": "Et æble og en flaske."
+    },
+    "nearly": {
+     "shows": "Barnet laver rækker, der ligner skrift, eller bogstaver, det kender.",
+     "example": "Bølger på linje og et stort M."
+    },
+    "secure": {
+     "shows": "Nogle bogstaver passer til lyde i ordet.",
+     "example": "VN for »vand«."
+    },
+    "next": {
+     "notYet": "Lad barnet tegne, og skriv du ordet ved siden af.",
+     "nearly": "Lyt til den første lyd sammen: lektion 2, »Navnesedler: skriv den første lyd«.",
+     "secure": "Spørg: »Hvilke lyde hører du mere?«, og lad barnet skrive på."
+    }
+   },
+   {
+    "id": "læser",
+    "name": "Læser det op",
+    "kind": "conventions",
+    "label": "Læse op",
+    "notYet": {
+     "shows": "Barnet fortæller om tegningen.",
+     "example": "»Det er bare et æble.«"
+    },
+    "nearly": {
+     "shows": "Barnet læser op, og ordene skifter fra gang til gang.",
+     "example": "Først »vand«, bagefter »saft«."
+    },
+    "secure": {
+     "shows": "Barnet læser det samme hver gang og peger.",
+     "example": "»Vand … æble … bold.«"
+    },
+    "next": {
+     "notYet": "Spørg: »Hvad står der?«, og vær nysgerrig.",
+     "nearly": "Bed om at høre den igen lidt senere.",
+     "secure": "Barnet læser sedlen op for den, den er til."
+    }
+   }
+  ]
+ },
+ "dak-dan-laese": {
+  "type": "K-630",
+  "level": 2,
+  "taskA": "kendt",
+  "taskB": "ny",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Læs en lille bog på din egen måde.",
+  "childNote": "Her læser du en lille bog.",
+  "teacherNote": "Læg fem eller seks minibøger frem på det trin, barnet er trygt ved. Tag ét barn ad gangen i sofaen. Det er læsning på vej: at fortælle ud fra billedet, at huske sætningen og at læse et ord gælder alt sammen. Hjælp med det samme, når barnet beder om det.",
+  "ui": {
+   "observeLine": "Del {part}: læse en lille bog. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser og hører du efter, når barnet læser",
+   "tpObsPart": "En lille bog"
+  },
+  "points": [
+   {
+    "id": "billede",
+    "name": "Bruger billederne",
+    "kind": "content",
+    "label": "Billeder",
+    "notYet": {
+     "shows": "Barnet blader og ser.",
+     "example": "Det bliver længe ved grisen."
+    },
+    "nearly": {
+     "shows": "Barnet siger, hvad der er på billedet.",
+     "example": "»En gris.«"
+    },
+    "secure": {
+     "shows": "Barnet læser, så det passer med billedet på siden.",
+     "example": "»Jeg ser en gris«, og det peger på grisen."
+    },
+    "next": {
+     "notYet": "Læs bogen højt først, og kig på billederne sammen.",
+     "nearly": "Dæk ordene, og gæt, hvad der står, ud fra billedet.",
+     "secure": "Barnet læser bogen for en, der ikke kender den."
+    }
+   },
+   {
+    "id": "peger",
+    "name": "Peger på ordene",
+    "kind": "conventions",
+    "label": "Pege",
+    "notYet": {
+     "shows": "Fingeren hviler på siden.",
+     "example": "Den ligger på billedet."
+    },
+    "nearly": {
+     "shows": "Fingeren glider hen under linjen.",
+     "example": "Den er færdig før stemmen."
+    },
+    "secure": {
+     "shows": "Ét peg til hvert ord.",
+     "example": "»Jeg – ser – en – gris.«"
+    },
+    "next": {
+     "notYet": "Hold din finger under barnets, og læs langsomt sammen.",
+     "nearly": "Læg en brik under hvert ord i én sætning.",
+     "secure": "Barnet leder efter »jeg« og »en« på siderne: lektion 3, »De små ord: jeg, er og en«."
+    }
+   },
+   {
+    "id": "ord",
+    "name": "Kender et ord igen",
+    "kind": "content",
+    "label": "Ord",
+    "notYet": {
+     "shows": "Barnet finder et bogstav, det kender.",
+     "example": "»Dér er mit bogstav.«"
+    },
+    "nearly": {
+     "shows": "Barnet finder et ord, når du siger det.",
+     "example": "»Hvor står der »gris«?« Det peger rigtigt."
+    },
+    "secure": {
+     "shows": "Barnet læser selv et eller flere ord.",
+     "example": "»En … k … ko!«"
+    },
+    "next": {
+     "notYet": "Leg med ord og billeder: lektion 4, »Billedbanko: hør ordet, og find det«.",
+     "nearly": "Lyt til den første lyd, og se, hvilket ord der begynder sådan.",
+     "secure": "Barnet vælger selv den næste bog på hylden."
+    }
+   }
+  ]
+ },
+ "dak-dan-fakta": {
+  "type": "K-946",
+  "level": 2,
+  "taskA": "dyr",
+  "taskB": "maskine",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Find noget i en fagbog, og fortæl om det.",
+  "childNote": "Her fortæller du om noget fra fagbogen.",
+  "teacherNote": "Læg nogle fagbøger med tydelige billeder frem. Barnet skal ikke læse. Bliv ved billedet, og lad barnet pege. Er I i tvivl om noget, så slå det op sammen, og sig højt, at du heller ikke vidste det.",
+  "ui": {
+   "observeLine": "Del {part}: fortælle ud fra fagbogen. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det hører du efter, når barnet fortæller fra fagbogen",
+   "tpObsPart": "Fagbogen"
+  },
+  "points": [
+   {
+    "id": "finder",
+    "name": "Finder det, det leder efter",
+    "kind": "conventions",
+    "label": "Finde",
+    "notYet": {
+     "shows": "Barnet blader og stopper ved et flot billede.",
+     "example": "»Wow, se tænderne!«"
+    },
+    "nearly": {
+     "shows": "Barnet finder det, når du nævner et sted at begynde.",
+     "example": "»Prøv blandt dyrene.«"
+    },
+    "secure": {
+     "shows": "Barnet ved, hvor i bogen det skal lede.",
+     "example": "Det bruger billederne forrest i bogen."
+    },
+    "next": {
+     "notYet": "Vælg to bøger, og lad barnet pege på den, I skal bruge.",
+     "nearly": "Læg et bogmærke ved de sider, barnet er glad for.",
+     "secure": "Barnet finder en side til en ven, der spørger om noget."
+    }
+   },
+   {
+    "id": "ved",
+    "name": "Fortæller noget, der er rigtigt",
+    "kind": "content",
+    "label": "Viden",
+    "notYet": {
+     "shows": "Barnet siger, hvad det er.",
+     "example": "»En snegl.«"
+    },
+    "nearly": {
+     "shows": "Barnet fortæller én ting om det.",
+     "example": "»Den har et hus.«"
+    },
+    "secure": {
+     "shows": "Barnet fortæller flere ting, og det skelner mellem at vide og at tro.",
+     "example": "»Den har følehorn. Jeg tror, den kan lide regn.«"
+    },
+    "next": {
+     "notYet": "Sæt ord på det, I ser, før I taler om alt det andet.",
+     "nearly": "Læs to linjer højt, og spørg så: lektion 2, »Hvad lærer vi af fagbogen?«.",
+     "secure": "Barnet laver sin egen side til en fagbog."
+    }
+   },
+   {
+    "id": "billede",
+    "name": "Bruger billedet til at forklare",
+    "kind": "content",
+    "label": "Billedet",
+    "notYet": {
+     "shows": "Barnet viser hele billedet.",
+     "example": "»Den her.«"
+    },
+    "nearly": {
+     "shows": "Barnet peger, når du spørger hvor.",
+     "example": "»Hvor er øjnet?« Det peger."
+    },
+    "secure": {
+     "shows": "Barnet peger selv på det, det fortæller om.",
+     "example": "»Her er øjnene, helt ude på spidsen.«"
+    },
+    "next": {
+     "notYet": "Gå billedet igennem fra den ene ende til den anden.",
+     "nearly": "Følg stregen fra ordet til tegningen: lektion 3, »Billeder, der forklarer: følg linjen«.",
+     "secure": "Barnet tegner selv og sætter streger til de vigtige dele."
+    }
+   }
+  ]
+ },
+ "dak-dan-skabe": {
+  "type": "K-083",
+  "level": 2,
+  "taskA": "før",
+  "taskB": "efter",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Se på et stort billede, og fortæl. Den voksne lytter.",
+  "childNote": "Her taler vi om et stort billede.",
+  "teacherNote": "Vælg et stort billede fra en billedbog eller et kunstværk, hvor der sker noget, og som barnet ikke kender. Brug samme billede til A og B, eller vælg to af samme slags. Vent længe, før du spørger igen. Alt, barnet kan vise på billedet, er et godt svar.",
+  "ui": {
+   "observeLine": "Del {part}: tale om et billede. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det hører du efter, når I taler om billedet",
+   "tpObsPart": "Billedsamtale"
+  },
+  "points": [
+   {
+    "id": "ser",
+    "name": "Fortæller, hvad det ser",
+    "kind": "content",
+    "label": "Se",
+    "notYet": {
+     "shows": "Barnet nævner én ting.",
+     "example": "»Båd.«"
+    },
+    "nearly": {
+     "shows": "Barnet nævner flere ting.",
+     "example": "»Båd, fugl, en mand.«"
+    },
+    "secure": {
+     "shows": "Barnet fortæller, hvad der sker.",
+     "example": "»Manden vinker, for båden sejler fra ham.«"
+    },
+    "next": {
+     "notYet": "Læg hånden over en del af billedet, og flyt den langsomt.",
+     "nearly": "Se på ét hjørne ad gangen: lektion 1, »Billedsamtale: hvad fortæller billedet?«.",
+     "secure": "Barnet vælger selv det næste billede."
+    }
+   },
+   {
+    "id": "gætter",
+    "name": "Finder på, hvad der sker før eller efter",
+    "kind": "content",
+    "label": "Gætte",
+    "notYet": {
+     "shows": "Barnet gætter mellem to forslag fra dig.",
+     "example": "»Falder han i, eller løber han?« »Løber.«"
+    },
+    "nearly": {
+     "shows": "Barnet kommer med et gæt.",
+     "example": "»Han bliver våd.«"
+    },
+    "secure": {
+     "shows": "Barnet gætter ud fra noget, det kan se.",
+     "example": "»Det bliver storm, for himlen er helt sort dér.«"
+    },
+    "next": {
+     "notYet": "Stil jer, som dem på billedet står. Hvad gør I så?",
+     "nearly": "Spørg: »Hvad ser du, som får dig til at sige det?«",
+     "secure": "Barnet tegner billedet, der kommer lige efter."
+    }
+   },
+   {
+    "id": "lytter",
+    "name": "Lytter til, hvad andre ser",
+    "kind": "conventions",
+    "label": "Lytte",
+    "notYet": {
+     "shows": "Barnet er optaget af sit eget sted på billedet.",
+     "example": "Det bliver ved båden."
+    },
+    "nearly": {
+     "shows": "Barnet kigger, når du viser det, en anden har set.",
+     "example": "»Hvor?«"
+    },
+    "secure": {
+     "shows": "Barnet bygger videre på det, en anden har sagt.",
+     "example": "»Ja, og fuglen er også bange!«"
+    },
+    "next": {
+     "notYet": "Tal om billedet to og to, før I er flere.",
+     "nearly": "Lad barnet pege på det, vennen fortæller om.",
+     "secure": "Lav lydene til billedet sammen: lektion 2, »Vi spiller en lydfortælling«."
+    }
+   }
+  ]
+ },
+ "dak-dan-bogen": {
+  "type": "K-345",
+  "level": 2,
+  "taskA": "side",
+  "taskB": "kan",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Vælg en side i din egen bog, og fortæl om den.",
+  "childNote": "Her viser du en side i din bog.",
+  "teacherNote": "Tag ét barn ad gangen med barnets egen bog, i ro og mag. Hav en tegning fra august liggende, så I kan se på den bagefter. Sammenlign kun barnet med sig selv. Vil barnet ikke vise en bestemt side, er det i orden.",
+  "ui": {
+   "observeLine": "Del {part}: fortælle om en side. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det hører du efter, når barnet viser sin bog",
+   "tpObsPart": "Min egen bog"
+  },
+  "points": [
+   {
+    "id": "vælger",
+    "name": "Vælger en side",
+    "kind": "conventions",
+    "label": "Vælge",
+    "notYet": {
+     "shows": "Barnet blader, og du foreslår to sider.",
+     "example": "»Den eller den?«"
+    },
+    "nearly": {
+     "shows": "Barnet vælger og skifter mening.",
+     "example": "Først hulen, så hunden."
+    },
+    "secure": {
+     "shows": "Barnet ved, hvilken side det vil vise.",
+     "example": "»Den med hulen!«"
+    },
+    "next": {
+     "notYet": "Blad i bogen sammen i god tid.",
+     "nearly": "Spørg: »Hvilken side skal bamse se?«",
+     "secure": "Barnet laver et bogmærke til siden."
+    }
+   },
+   {
+    "id": "fortæller",
+    "name": "Fortæller om siden",
+    "kind": "content",
+    "label": "Fortælle",
+    "notYet": {
+     "shows": "Barnet peger og siger et ord.",
+     "example": "»Hule.«"
+    },
+    "nearly": {
+     "shows": "Barnet fortæller, hvad der er på siden.",
+     "example": "»Her bygger jeg en hule.«"
+    },
+    "secure": {
+     "shows": "Barnet fortæller også, hvad der skete den dag.",
+     "example": "»Den væltede to gange, og så fik vi den til at stå.«"
+    },
+    "next": {
+     "notYet": "Fortæl, hvad du selv husker fra den dag.",
+     "nearly": "Spørg: »Hvad skete der så?«, og vent. Prøv lektion 3, »Jeg fortæller, du skriver«.",
+     "secure": "Barnet viser bogen frem: lektion 4, »Vi viser vores bog frem«."
+    }
+   },
+   {
+    "id": "lært",
+    "name": "Lægger mærke til, hvad det har lært",
+    "kind": "content",
+    "label": "Lære",
+    "notYet": {
+     "shows": "Barnet fortæller, hvad det kan lide.",
+     "example": "»Jeg kan godt lide at lege.«"
+    },
+    "nearly": {
+     "shows": "Barnet ser det, når I lægger tegningen fra august ved siden af.",
+     "example": "»Nå, lavede jeg mit navn sådan!«"
+    },
+    "secure": {
+     "shows": "Barnet siger det selv.",
+     "example": "»Nu kan jeg binde mine sko.«"
+    },
+    "next": {
+     "notYet": "Se på to tegninger ved siden af hinanden: lektion 1, »Det kan jeg: mit eget ark til bogen«.",
+     "nearly": "Fortæl, hvad du har set barnet blive god til.",
+     "secure": "Barnet fortæller dig, hvad det gerne vil lære nu, og du skriver."
+    }
+   }
+  ]
+ }
 }

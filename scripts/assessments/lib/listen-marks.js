@@ -32,6 +32,9 @@ const CLASH = { star: /stjärn|stjern|étoile/i, heart: /hjärt|hjert|cœur/i, l
 // (nl-math-checks, 2026-12-22) the Dutch words of the same things
 const CLASH_NL = { star: /\bster(?:ren)?\b/i, heart: /\bhart(?:en|je|jes)?\b/i, leaf: /\bblad/i, boat: /\bboot|\bboten|zeil/i, crown: /kroon|koning/i, key: /sleutel/i };
 for (const k of Object.keys(CLASH_NL)) CLASH[k] = new RegExp(CLASH[k].source + '|' + CLASH_NL[k].source, 'i');
+// (da-units-lit-k, 2026-12-28) the Danish words of the same things
+const CLASH_DA = { star: /stjerne/i, heart: /hjerte/i, leaf: /\bblad/i, boat: /båd|skib|sejl/i, crown: /krone|konge|dronning/i, key: /nøgle/i };
+for (const k of Object.keys(CLASH_DA)) CLASH[k] = new RegExp(CLASH[k].source + '|' + CLASH_DA[k].source, 'i');
 // (fi-units-math-k, 2026-12-27) the Finnish words of the same things
 const CLASH_FI = { star: /tähti|tähde|tähtiä|tähtien/i, heart: /sydä/i, leaf: /\blehti|\blehde|\blehtiä/i, boat: /\bvene|\blaiva|purje/i, crown: /kruunu|kuninga/i, key: /avai[mn]/i };
 for (const k of Object.keys(CLASH_FI)) CLASH[k] = new RegExp(CLASH[k].source + '|' + CLASH_FI[k].source, 'i');

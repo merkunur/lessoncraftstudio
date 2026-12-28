@@ -1,0 +1,601 @@
+{
+ "$comment": "The blueprint of the checks of the year (da). DRAFTED by scripts/assessments/year/draft.js from the plans (units.da.json) and the live unit checks (checks.da.json); read by scripts/assessments/build-checks.js --year. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop / add, each with a reason) and is applied on every draft.",
+ "locale": "da",
+ "rules": {
+  "end": "one part per unit: the part with the most tasks in its unit check (tie: the earlier part)",
+  "middle": "one part per unit whose last class day (lessons days||2, +3 per unit) is within the first half of the plan; topped up to 6 with second-best parts",
+  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Grade undefined: an entry check of  at level 1"
+ },
+ "checks": [
+  {
+   "id": "year-k-literacy-end",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "evaluering-sprog-boernehaveklassen",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "dak-dan-stavelser",
+     "lesson": "K:long-and-short-words",
+     "n": 3,
+     "title": "Lange ord og korte ord",
+     "type": "K-904",
+     "rank": null,
+     "placed": "Which word is long: the child listens to the word and not to the thing.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-ord",
+     "lesson": "K:two-meanings",
+     "n": 5,
+     "title": "Ét ord, to billeder: krone, blad og mus",
+     "type": "K-909",
+     "rank": null,
+     "ruled": "One word, two things: thinking about words themselves.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-ord",
+     "lesson": "K:say-it-right",
+     "n": 8,
+     "title": "Én bil, mange biler: sådan siger vi",
+     "type": "K-875",
+     "rank": null,
+     "placed": "One or many, heard in the word itself.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-lyde",
+     "lesson": "K:beginning-sounds#sorter-billederne-efter-forlyd",
+     "n": 2,
+     "title": "Sortér billederne efter forlyd",
+     "type": "K-228",
+     "rank": null,
+     "placed": "The first sound of a word: what 1. klasse begins with.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-lyde",
+     "lesson": "K:onset-rime-blend",
+     "n": 4,
+     "title": "Robotsprog: hvilket ord er det?",
+     "type": "K-908",
+     "rank": null,
+     "ruled": "The robot game of the spring; 1. klasse begins with it again.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-skrift",
+     "lesson": "K:print-around-us",
+     "n": 1,
+     "title": "Skilte og symboler omkring os",
+     "type": "K-905",
+     "rank": null,
+     "placed": "Knowing what a sign tells.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-skrift",
+     "lesson": "K:ways-to-send-a-message",
+     "n": 5,
+     "title": "Hvordan sender vi en besked?",
+     "type": "K-739",
+     "rank": null,
+     "ruled": "What writing is used for: the step before writing itself.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-fakta",
+     "lesson": "K:fact-text-key-details",
+     "n": 2,
+     "title": "Hvad lærer vi af fagbogen?",
+     "type": "K-945",
+     "rank": null,
+     "placed": "Listening to a fact.",
+     "level": 3
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "dak-dan-lyttelege",
+     "lesson": "K:listening-to-noises",
+     "reason": "Listening and talking are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "dak-dan-navn",
+     "lesson": "K:write-my-name",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "dak-dan-rim",
+     "lesson": "K:rhyme",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "dak-dan-blyant",
+     "lesson": "K:pre-writing-strokes#lige-streger-ned-hen-og-paa",
+     "reason": "The hand is seen while the child draws, not on a card."
+    },
+    {
+     "unit": "dak-dan-bogstaver-1",
+     "lesson": "K:beginning-sounds#ugens-bogstav-form-navn-og-lyd",
+     "reason": "The first sound of a word is looked at with the pictures of the unit about sounds."
+    },
+    {
+     "unit": "dak-dan-boger",
+     "lesson": "K:new-word-in-a-story",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "dak-dan-eventyr",
+     "lesson": "K:predict-and-find-clues",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "dak-dan-sprog",
+     "lesson": "K:bilingual-cards",
+     "reason": "Listening and talking are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "dak-dan-bogstaver-2",
+     "lesson": "K:letter-case",
+     "reason": "At most eight very short parts: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "dak-dan-fortaelle",
+     "lesson": "K:describe-and-say-more",
+     "reason": "Listening and talking are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "dak-dan-skrive",
+     "lesson": "K:class-thank-you-note",
+     "reason": "What a child writes in its own way is seen in what it writes, not on a card."
+    },
+    {
+     "unit": "dak-dan-skabe",
+     "lesson": "K:teach-a-game",
+     "reason": "At most eight very short parts: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "dak-dan-laese",
+     "lesson": "K:word-picture-match#find-ordet-til-billedet",
+     "reason": "Reading a book is seen when the child sits with the book; the adult uses the observation of the unit."
+    },
+    {
+     "unit": "dak-dan-bogen",
+     "lesson": "K:share-and-celebrate",
+     "reason": "At most eight very short parts: this is looked at in the observation of its own unit."
+    }
+   ]
+  },
+  {
+   "id": "year-k-literacy-middle",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "evaluering-sprog-boernehaveklassen",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "dak-dan-rim",
+     "lesson": "K:same-or-different-words",
+     "n": 4,
+     "title": "Ens eller forskellige? Lyt helt til ende",
+     "type": "K-914",
+     "rank": null,
+     "placed": "Listening to the end of a word: what rhyme and the first sound are built on.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-bogstaver-1",
+     "lesson": "K:letter-identification#hvor-gemmer-bogstavet-sig",
+     "n": 6,
+     "title": "Hvor gemmer bogstavet sig?",
+     "type": "K-229",
+     "rank": null,
+     "placed": "Seeing the form of a letter; no child has to know a number of letters.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-stavelser",
+     "lesson": "K:count-syllables#hvor-mange-stavelser",
+     "n": 2,
+     "title": "Hvor mange stavelser? Én, to eller tre",
+     "type": "K-234",
+     "rank": null,
+     "placed": "Clapping the syllables is the core of the unit.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-stavelser",
+     "lesson": "K:two-words-make-one",
+     "n": 4,
+     "title": "To ord bliver til ét nyt",
+     "type": "K-915",
+     "rank": null,
+     "ruled": "Two words become one: the second thing the unit teaches.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-eventyr",
+     "lesson": "K:predict-and-find-clues",
+     "n": 2,
+     "title": "Hvad sker der nu? Gæt, og find spor",
+     "type": "K-940",
+     "rank": null,
+     "placed": "Thinking on in a tale that is read aloud.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-boger",
+     "lesson": "K:new-word-in-a-story",
+     "n": 3,
+     "title": "Et nyt ord fra bogen",
+     "type": "K-926",
+     "rank": null,
+     "placed": "A new word that is explained: heard when somebody reads aloud.",
+     "level": 3
+    },
+    {
+     "unit": "dak-dan-boger",
+     "lesson": "K:problem-and-solution",
+     "n": 4,
+     "title": "Hvad er problemet, og hvordan løser de det?",
+     "type": "K-942",
+     "rank": null,
+     "ruled": "What goes wrong in a story: a second part of the unit in front of the middle of the year.",
+     "level": 3
+    }
+   ],
+   "taughtBy": {
+    "half": 89,
+    "of": 178,
+    "units": [
+     {
+      "unit": "dak-dan-lyttelege",
+      "lastDay": 9
+     },
+     {
+      "unit": "dak-dan-navn",
+      "lastDay": 17
+     },
+     {
+      "unit": "dak-dan-rim",
+      "lastDay": 27
+     },
+     {
+      "unit": "dak-dan-blyant",
+      "lastDay": 38
+     },
+     {
+      "unit": "dak-dan-bogstaver-1",
+      "lastDay": 48
+     },
+     {
+      "unit": "dak-dan-stavelser",
+      "lastDay": 57
+     },
+     {
+      "unit": "dak-dan-eventyr",
+      "lastDay": 68
+     },
+     {
+      "unit": "dak-dan-boger",
+      "lastDay": 78
+     },
+     {
+      "unit": "dak-dan-ord",
+      "lastDay": 89
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "dak-dan-lyttelege",
+     "lesson": "K:listening-to-noises",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "dak-dan-navn",
+     "lesson": "K:write-my-name",
+     "reason": "The child writes its name every day: the adult sees it there; clapping is the part of the unit about syllables."
+    },
+    {
+     "unit": "dak-dan-blyant",
+     "lesson": "K:pre-writing-strokes#lige-streger-ned-hen-og-paa",
+     "reason": "The hand is seen while the child draws, not on a card."
+    },
+    {
+     "unit": "dak-dan-ord",
+     "lesson": "K:category-sort",
+     "reason": "The unit is only starting in the middle of the year; words are looked at in spring."
+    }
+   ]
+  },
+  {
+   "id": "year-k-literacy-beginning",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "evaluering-sprog-boernehaveklassen",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "dak-dan-lyttelege",
+     "lesson": "K:listening-to-noises",
+     "n": 1,
+     "title": "Hvad er det, der larmer?",
+     "type": "K-903",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "dak-dan-rim",
+     "lesson": "K:rhyme",
+     "n": 2,
+     "title": "Find to billeder, der rimer",
+     "type": "K-232",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "dak-dan-ord",
+     "lesson": "K:category-sort",
+     "n": 1,
+     "title": "Sortér i grupper: dyr, frugt og transportmidler",
+     "type": "K-235",
+     "rank": null,
+     "ruled": "What belongs together: a child of six knows this from play at home.",
+     "level": 1
+    },
+    {
+     "unit": "dak-dan-fortaelle",
+     "lesson": "K:describe-and-say-more",
+     "n": 2,
+     "title": "Vis og fortæl: gæt, hvad det er",
+     "type": "K-928",
+     "rank": null,
+     "ruled": "A riddle shows whether the child listens to the end.",
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 14
+  }
+ ],
+ "rulings": {
+  "year-k-literacy-beginning": {
+   "add": [
+    {
+     "unit": "dak-dan-fortaelle",
+     "lesson": "K:describe-and-say-more",
+     "level": 1,
+     "reason": "A riddle shows whether the child listens to the end."
+    },
+    {
+     "unit": "dak-dan-ord",
+     "lesson": "K:category-sort",
+     "level": 1,
+     "reason": "What belongs together: a child of six knows this from play at home."
+    }
+   ]
+  },
+  "year-k-literacy-middle": {
+   "drop": [
+    {
+     "unit": "dak-dan-lyttelege",
+     "lesson": "K:listening-to-noises",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "dak-dan-navn",
+     "lesson": "K:write-my-name",
+     "reason": "The child writes its name every day: the adult sees it there; clapping is the part of the unit about syllables."
+    },
+    {
+     "unit": "dak-dan-blyant",
+     "lesson": "K:pre-writing-strokes#lige-streger-ned-hen-og-paa",
+     "reason": "The hand is seen while the child draws, not on a card."
+    },
+    {
+     "unit": "dak-dan-ord",
+     "lesson": "K:category-sort",
+     "reason": "The unit is only starting in the middle of the year; words are looked at in spring."
+    }
+   ],
+   "place": [
+    {
+     "unit": "dak-dan-rim",
+     "lessons": [
+      "K:same-or-different-words"
+     ],
+     "level": 3,
+     "reason": "Listening to the end of a word: what rhyme and the first sound are built on."
+    },
+    {
+     "unit": "dak-dan-bogstaver-1",
+     "lessons": [
+      "K:letter-identification#hvor-gemmer-bogstavet-sig"
+     ],
+     "level": 3,
+     "reason": "Seeing the form of a letter; no child has to know a number of letters."
+    },
+    {
+     "unit": "dak-dan-stavelser",
+     "lessons": [
+      "K:count-syllables#hvor-mange-stavelser"
+     ],
+     "level": 3,
+     "reason": "Clapping the syllables is the core of the unit."
+    },
+    {
+     "unit": "dak-dan-eventyr",
+     "lessons": [
+      "K:predict-and-find-clues"
+     ],
+     "level": 3,
+     "reason": "Thinking on in a tale that is read aloud."
+    },
+    {
+     "unit": "dak-dan-boger",
+     "lessons": [
+      "K:new-word-in-a-story"
+     ],
+     "level": 3,
+     "reason": "A new word that is explained: heard when somebody reads aloud."
+    }
+   ],
+   "add": [
+    {
+     "unit": "dak-dan-stavelser",
+     "lesson": "K:two-words-make-one",
+     "level": 3,
+     "reason": "Two words become one: the second thing the unit teaches."
+    },
+    {
+     "unit": "dak-dan-boger",
+     "lesson": "K:problem-and-solution",
+     "level": 3,
+     "reason": "What goes wrong in a story: a second part of the unit in front of the middle of the year."
+    }
+   ]
+  },
+  "year-k-literacy-end": {
+   "drop": [
+    {
+     "unit": "dak-dan-lyttelege",
+     "lesson": "K:listening-to-noises",
+     "reason": "Listening and talking are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "dak-dan-navn",
+     "lesson": "K:write-my-name",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "dak-dan-rim",
+     "lesson": "K:rhyme",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "dak-dan-blyant",
+     "lesson": "K:pre-writing-strokes#lige-streger-ned-hen-og-paa",
+     "reason": "The hand is seen while the child draws, not on a card."
+    },
+    {
+     "unit": "dak-dan-bogstaver-1",
+     "lesson": "K:beginning-sounds#ugens-bogstav-form-navn-og-lyd",
+     "reason": "The first sound of a word is looked at with the pictures of the unit about sounds."
+    },
+    {
+     "unit": "dak-dan-boger",
+     "lesson": "K:new-word-in-a-story",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "dak-dan-eventyr",
+     "lesson": "K:predict-and-find-clues",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "dak-dan-sprog",
+     "lesson": "K:bilingual-cards",
+     "reason": "Listening and talking are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "dak-dan-bogstaver-2",
+     "lesson": "K:letter-case",
+     "reason": "At most eight very short parts: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "dak-dan-fortaelle",
+     "lesson": "K:describe-and-say-more",
+     "reason": "Listening and talking are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "dak-dan-skrive",
+     "lesson": "K:class-thank-you-note",
+     "reason": "What a child writes in its own way is seen in what it writes, not on a card."
+    },
+    {
+     "unit": "dak-dan-skabe",
+     "lesson": "K:teach-a-game",
+     "reason": "At most eight very short parts: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "dak-dan-laese",
+     "lesson": "K:word-picture-match#find-ordet-til-billedet",
+     "reason": "Reading a book is seen when the child sits with the book; the adult uses the observation of the unit."
+    },
+    {
+     "unit": "dak-dan-bogen",
+     "lesson": "K:share-and-celebrate",
+     "reason": "At most eight very short parts: this is looked at in the observation of its own unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "dak-dan-stavelser",
+     "lessons": [
+      "K:long-and-short-words"
+     ],
+     "level": 3,
+     "reason": "Which word is long: the child listens to the word and not to the thing."
+    },
+    {
+     "unit": "dak-dan-ord",
+     "lessons": [
+      "K:say-it-right"
+     ],
+     "level": 3,
+     "reason": "One or many, heard in the word itself."
+    },
+    {
+     "unit": "dak-dan-lyde",
+     "lessons": [
+      "K:beginning-sounds#sorter-billederne-efter-forlyd"
+     ],
+     "level": 3,
+     "reason": "The first sound of a word: what 1. klasse begins with."
+    },
+    {
+     "unit": "dak-dan-skrift",
+     "lessons": [
+      "K:print-around-us"
+     ],
+     "level": 3,
+     "reason": "Knowing what a sign tells."
+    },
+    {
+     "unit": "dak-dan-fakta",
+     "lessons": [
+      "K:fact-text-key-details"
+     ],
+     "level": 3,
+     "reason": "Listening to a fact."
+    }
+   ],
+   "add": [
+    {
+     "unit": "dak-dan-ord",
+     "lesson": "K:two-meanings",
+     "level": 3,
+     "reason": "One word, two things: thinking about words themselves."
+    },
+    {
+     "unit": "dak-dan-lyde",
+     "lesson": "K:onset-rime-blend",
+     "level": 3,
+     "reason": "The robot game of the spring; 1. klasse begins with it again."
+    },
+    {
+     "unit": "dak-dan-skrift",
+     "lesson": "K:ways-to-send-a-message",
+     "level": 3,
+     "reason": "What writing is used for: the step before writing itself."
+    }
+   ]
+  }
+ }
+}

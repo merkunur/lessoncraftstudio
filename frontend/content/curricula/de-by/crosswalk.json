@@ -1562,6 +1562,14 @@
    ],
    "by": "authored"
   },
+  "1:danish-tens-names": {
+   "none": "Only about the Danish names of the tens (halvtreds, tres, halvfjerds, firs, halvfems); the number words of this language have their own points and pages.",
+   "by": "authored"
+  },
+  "1:danish-ones-first": {
+   "none": "Only about reading and writing Danish number words, where the ones are spoken before the tens (syvogtredive); the number words of this language have their own points and pages.",
+   "by": "authored"
+  },
   "1:compare-order-two-digit": {
    "rows": [
     {

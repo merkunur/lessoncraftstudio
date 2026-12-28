@@ -1717,6 +1717,14 @@
    ],
    "by": "code"
   },
+  "1:danish-tens-names": {
+   "none": "the point names no standard of these documents (\"READINESS:danish-tens-names\")",
+   "by": "code"
+  },
+  "1:danish-ones-first": {
+   "none": "the point names no standard of these documents (\"READINESS:danish-ones-first\")",
+   "by": "code"
+  },
   "1:compare-order-two-digit": {
    "rows": [
     {

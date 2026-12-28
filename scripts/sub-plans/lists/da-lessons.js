@@ -12,7 +12,7 @@ const SUBJECTS = {
 };
 const AREA = { dadan: { word: 'sprog', slug: 'sprog' }, danat: { word: 'natur', slug: 'natur' }, dasam: { word: 'fællesskab og hverdag', slug: 'faellesskab-og-hverdag' } };
 const GRADES = {
-  K: { id: '0', word: 'børnehaveklassen', short: '0. klasse', slug: 'bornehaveklassen' },
+  K: { id: '0', word: 'børnehaveklassen', short: '0. klasse', slug: 'boernehaveklassen' },
   1: { id: '1', word: '1. klasse', short: '1. klasse', slug: '1-klasse' },
   2: { id: '2', word: '2. klasse', short: '2. klasse', slug: '2-klasse' },
   3: { id: '3', word: '3. klasse', short: '3. klasse', slug: '3-klasse' },
@@ -29,7 +29,7 @@ module.exports = require('./_lanes.js').language({
   title: (S, G, when) => what(S, G) + ', ' + G.word + ': ' + when,
   metaTitles: (S, G, when) => [what(S, G) + ' til ' + G.short + ', ' + when, 'Vikartime i ' + (area(S, G).short || area(S, G).word) + ' til ' + G.short + ', ' + when, 'Vikartime, ' + area(S, G).word + ', ' + G.short + ', ' + when],
   metaDescriptions: (S, G, when, n, w) => {
-    const a = what(S, G) + ' til ' + G.short + ', ' + when + ': 45 minutter, 2 opgaveark og ' + (n - 2) + ' ekstra ark, ' + known(G, w) + '. ';
-    return [a + 'Vejledning til vikaren trin for trin. Print og del ud.', a + 'Vejledning til vikaren trin for trin.', a + 'Med vejledning til vikaren.', a + 'Med vejledning.'];
+    const a = what(S, G) + ' til ' + G.short + ', ' + when + ': 45 minutter, 2 arbejdsark og ' + (n - 2) + ' ekstra ark, ' + known(G, w) + '. ';
+    return [a + 'Vejledning til vikaren trin for trin. Print, og del ud.', a + 'Vejledning til vikaren trin for trin.', a + 'Med vejledning til vikaren.', a + 'Med vejledning.'];
   },
 });

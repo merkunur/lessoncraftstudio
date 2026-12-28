@@ -178,8 +178,8 @@ const LANG = {
     notStandardized: L('ikke en standardiseret test'),
     notReplaces: /erstatter ikke den obligatoriske sprogvurdering/gu,
     standardized: /standardiser\p{L}*|normeret?\p{L}*/giu,
-    yearSlug: { grade: { K: 'bornehaveklassen', 1: '1-klasse', 2: '2-klasse', 3: '3-klasse' }, subject: { math: 'matematik', literacy: 'dansk', science: 'natur-teknologi', social: 'historie-kristendom-samfund' },
-      of: (g, s) => 'evaluering-' + ((g === 'bornehaveklassen' && { dansk: 'sprog', 'natur-teknologi': 'natur', 'historie-kristendom-samfund': 'faellesskab-og-hverdag' }[s]) || s) + '-' + g },
+    yearSlug: { grade: { K: 'boernehaveklassen', 1: '1-klasse', 2: '2-klasse', 3: '3-klasse' }, subject: { math: 'matematik', literacy: 'dansk', science: 'natur-teknologi', social: 'historie-kristendom-samfund' },
+      of: (g, s) => 'evaluering-' + ((g === 'boernehaveklassen' && { dansk: 'sprog', 'natur-teknologi': 'natur', 'historie-kristendom-samfund': 'faellesskab-og-hverdag' }[s]) || s) + '-' + g },
     placementSlug: {
       'counting-number-sense': 'niveautjek-tal-og-taelling',
       'addition-subtraction-facts': 'niveautjek-plus-og-minus',

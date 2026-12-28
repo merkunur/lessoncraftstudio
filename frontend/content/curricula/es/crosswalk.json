@@ -4508,6 +4508,11 @@
   "3:timetables": {
    "rows": [
     {
+     "id": "F4.LEN.6.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.SPC.18.G3.1",
      "rel": "teaches",
      "grade": "3"
@@ -4992,6 +4997,11 @@
      "grade": "P3"
     },
     {
+     "id": "F2.LEN.9.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.HC.3.GP2.3",
      "rel": "teaches",
      "grade": "P2"
@@ -5101,6 +5111,11 @@
   },
   "K:left-to-right": {
    "rows": [
+    {
+     "id": "F2.LEN.7.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F3.LEN.2.G1.1",
      "rel": "teaches",
@@ -5223,7 +5238,7 @@
    "rows": [
     {
      "id": "F2.LEN.3.GP3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -5321,6 +5336,11 @@
   "K:how-many-words": {
    "rows": [
     {
+     "id": "F2.LEN.3.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F3.LEN.4.G1.1",
      "rel": "prepares",
      "grade": "1"
@@ -5330,6 +5350,11 @@
   },
   "K:long-and-short-words": {
    "rows": [
+    {
+     "id": "F2.LEN.3.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F3.LEN.1.G1.2",
      "rel": "prepares",
@@ -5387,12 +5412,12 @@
    "rows": [
     {
      "id": "F2.LEN.7.GP3.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
      "id": "F3.LEN.6.G1.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -5469,6 +5494,11 @@
      "id": "F3.LEN.4.G1.5",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.3.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -5479,6 +5509,11 @@
      "id": "F3.LEN.4.G1.5",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.3.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -5528,6 +5563,11 @@
      "id": "F3.LEN.6.G1.3",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.7.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -5563,6 +5603,11 @@
      "id": "F3.LEN.1.G1.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.7.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -5672,6 +5717,11 @@
      "id": "F4.LEN.5.G3.3",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F2.LEN.7.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -5680,7 +5730,7 @@
    "rows": [
     {
      "id": "F2.LEN.2.GP3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -5710,7 +5760,7 @@
    "rows": [
     {
      "id": "F2.LEN.2.GP3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -5723,6 +5773,11 @@
   },
   "K:story-who-where": {
    "rows": [
+    {
+     "id": "F2.LEN.2.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.LEN.2.GP1.3",
      "rel": "teaches",
@@ -5848,6 +5903,11 @@
   },
   "K:predict-and-find-clues": {
    "rows": [
+    {
+     "id": "F2.LEN.2.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.LEN.5.GP1.1",
      "rel": "teaches",
@@ -5993,6 +6053,11 @@
   },
   "K:talk-rules": {
    "rows": [
+    {
+     "id": "F2.LEN.1.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.LEN.1.GP2.2",
      "rel": "teaches",
@@ -6300,6 +6365,11 @@
   },
   "K:describe-and-say-more": {
    "rows": [
+    {
+     "id": "F2.LEN.3.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.LEN.2.GP3.2",
      "rel": "teaches",
@@ -6609,8 +6679,13 @@
    "rows": [
     {
      "id": "F3.LEN.6.G1.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F2.LEN.7.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -6625,6 +6700,11 @@
     {
      "id": "F2.LEN.7.GP3.2",
      "rel": "prepares",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.4.GP3.4",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -6663,6 +6743,11 @@
      "grade": "1"
     },
     {
+     "id": "F2.LEN.4.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.LEN.1.GP1.2",
      "rel": "prepares",
      "grade": "P1"
@@ -6679,12 +6764,12 @@
    "rows": [
     {
      "id": "F3.LEN.4.G1.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     },
     {
      "id": "F3.LEN.4.G1.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -6699,7 +6784,7 @@
     },
     {
      "id": "F3.LEN.4.G1.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -6714,7 +6799,7 @@
     },
     {
      "id": "F3.LEN.2.G1.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -7238,6 +7323,11 @@
   "K:authors-chair-add-detail": {
    "rows": [
     {
+     "id": "F2.LEN.6.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.LEN.6.GP3.2",
      "rel": "teaches",
      "grade": "P3"
@@ -7421,6 +7511,11 @@
      "grade": "1"
     },
     {
+     "id": "F3.LEN.22.G1.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
      "id": "F3.LEN.22.G1.1",
      "rel": "prepares",
      "grade": "1"
@@ -7480,6 +7575,11 @@
   },
   "1:letter-sound-intro": {
    "rows": [
+    {
+     "id": "F3.LEN.4.G1.5",
+     "rel": "teaches",
+     "grade": "1"
+    },
     {
      "id": "F3.LEN.6.G1.4",
      "rel": "teaches",
@@ -7785,7 +7885,12 @@
    "rows": [
     {
      "id": "F3.LEN.6.G1.2",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.LEN.4.G1.5",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -7911,6 +8016,11 @@
      "id": "F4.LEN.5.G3.3",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F3.LEN.6.G1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -7921,6 +8031,11 @@
      "id": "F4.LEN.9.G4.1",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "F3.LEN.5.G1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -7931,6 +8046,11 @@
      "id": "F4.LEN.7.G4.5",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "F3.LEN.4.G1.3",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -7946,6 +8066,11 @@
      "id": "F3.LEN.9.G2.1",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.LEN.9.G1.2",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -7961,6 +8086,16 @@
      "id": "F3.LEN.2.G2.3",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.LEN.4.G1.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.LEN.2.G1.3",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -7976,6 +8111,11 @@
      "id": "F4.LEN.9.G4.1",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "F3.LEN.5.G1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -7996,6 +8136,11 @@
      "id": "F4.LEN.2.G3.5",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F3.LEN.6.G1.2",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8011,6 +8156,11 @@
      "id": "F4.LEN.12.G3.2",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F3.LEN.2.G1.4",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8317,6 +8467,11 @@
   "1:talk-rules": {
    "rows": [
     {
+     "id": "F3.LEN.3.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
      "id": "F3.HC.13.G1.1",
      "rel": "teaches",
      "grade": "1"
@@ -8526,6 +8681,11 @@
   "1:recite-poem": {
    "rows": [
     {
+     "id": "F3.LEN.23.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F3.LEN.23.G1.1",
      "rel": "teaches",
      "grade": "1"
@@ -8600,6 +8760,11 @@
      "id": "F4.LEN.8.G3.3",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F3.LEN.5.G1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8621,6 +8786,11 @@
   },
   "1:capitals-names-days-months": {
    "rows": [
+    {
+     "id": "F3.LEN.1.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
     {
      "id": "F3.LEN.6.G2.4",
      "rel": "prepares",
@@ -9002,6 +9172,21 @@
   "1:list-and-note": {
    "rows": [
     {
+     "id": "F3.LEN.12.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.LEN.12.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.LEN.12.G1.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
      "id": "F3.LEN.7.G1.1",
      "rel": "teaches",
      "grade": "1"
@@ -9051,6 +9236,26 @@
   },
   "1:info-text-key-details": {
    "rows": [
+    {
+     "id": "F3.LEN.11.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.LEN.11.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.LEN.11.G1.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.LEN.4.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
     {
      "id": "F3.LEN.2.G1.5",
      "rel": "teaches",
@@ -9265,7 +9470,23 @@
    "by": "authored"
   },
   "2:one-sound-several-spellings": {
-   "none": "a point of French spelling: one sound that is written in several ways",
+   "rows": [
+    {
+     "id": "F3.LEN.6.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.LEN.1.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.LEN.4.G2.4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:short-or-long-vowel": {
@@ -9530,7 +9751,7 @@
    "rows": [
     {
      "id": "F3.LEN.15.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     },
     {
@@ -9787,6 +10008,11 @@
      "id": "F4.LEN.8.G3.3",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F3.LEN.5.G2.1",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9826,6 +10052,11 @@
      "id": "F4.LEN.7.G4.5",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "F3.LEN.6.G2.4",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9836,6 +10067,16 @@
      "id": "F4.LEN.7.G4.5",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "F3.LEN.4.G2.5",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.LEN.5.G2.1",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9982,6 +10223,11 @@
      "id": "F3.LEN.6.G2.4",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.LEN.6.G2.3",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9992,6 +10238,11 @@
      "id": "F3.LEN.6.G2.4",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.LEN.6.G2.3",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -10000,7 +10251,7 @@
    "rows": [
     {
      "id": "F3.LEN.4.G2.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     },
     {
@@ -10117,6 +10368,16 @@
      "id": "F4.LEN.8.G3.3",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F3.LEN.3.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.LEN.3.G2.3",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -10130,7 +10391,18 @@
    "by": "authored"
   },
   "2:verb-tenses": {
-   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "rows": [
+    {
+     "id": "F4.LEN.1.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.2.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "2:change-the-tense": {
@@ -10139,6 +10411,11 @@
      "id": "F4.LEN.1.G4.3",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "F4.LEN.2.G3.3",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -10162,7 +10439,7 @@
    "rows": [
     {
      "id": "F3.LEN.4.G2.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     },
     {
@@ -10259,7 +10536,13 @@
    "by": "authored"
   },
   "2:compound-words": {
-   "none": "The programme holds no word-formation content; palabras compuestas are not named in Fases 2-4.",
+   "rows": [
+    {
+     "id": "F3.LEN.6.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:compound-or-two-words": {
@@ -10267,7 +10550,13 @@
    "by": "authored"
   },
   "2:root-words": {
-   "none": "Familias de palabras are not named anywhere in Fases 2-4.",
+   "rows": [
+    {
+     "id": "F3.LEN.6.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:prefixes-un-re": {
@@ -10283,7 +10572,13 @@
    "by": "authored"
   },
   "2:prefixes": {
-   "none": "Prefijos (des-, in-, re-) are not named anywhere in Fases 2-4.",
+   "rows": [
+    {
+     "id": "F3.LEN.5.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:character-challenge": {
@@ -10345,6 +10640,11 @@
    "rows": [
     {
      "id": "F3.LEN.5.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.LEN.5.G2.2",
      "rel": "teaches",
      "grade": "2"
     }
@@ -10593,6 +10893,11 @@
   "2:steps-in-order": {
    "rows": [
     {
+     "id": "F3.LEN.9.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F3.LEN.9.G2.2",
      "rel": "teaches",
      "grade": "2"
@@ -10743,6 +11048,11 @@
   "2:present-with-cue-cards": {
    "rows": [
     {
+     "id": "F3.LEN.8.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F3.LEN.8.G2.4",
      "rel": "teaches",
      "grade": "2"
@@ -10819,6 +11129,16 @@
      "id": "F3.HC.18.G1.1",
      "rel": "extends",
      "grade": "1"
+    },
+    {
+     "id": "F3.LEN.6.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.LEN.16.G2.2",
+     "rel": "teaches",
+     "grade": "2"
     },
     {
      "id": "F3.LEN.16.G2.3",
@@ -11080,6 +11400,11 @@
   "2:book-profile": {
    "rows": [
     {
+     "id": "F3.LEN.22.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F3.LEN.22.G2.1",
      "rel": "teaches",
      "grade": "2"
@@ -11114,6 +11439,11 @@
   },
   "2:fairy-tale-features": {
    "rows": [
+    {
+     "id": "F3.LEN.22.G2.4",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.LEN.4.G2.3",
      "rel": "teaches",
@@ -11410,6 +11740,11 @@
   "2:friendly-letter": {
    "rows": [
     {
+     "id": "F3.LEN.13.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F3.LEN.14.G2.1",
      "rel": "teaches",
      "grade": "2"
@@ -11431,7 +11766,7 @@
    "rows": [
     {
      "id": "F3.LEN.14.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -11459,6 +11794,11 @@
   },
   "2:capitals-special-names": {
    "rows": [
+    {
+     "id": "F3.LEN.1.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.LEN.6.G2.4",
      "rel": "prepares",
@@ -11528,6 +11868,16 @@
   },
   "3:spell-common-words": {
    "rows": [
+    {
+     "id": "F4.LEN.5.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.2.G3.5",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F3.LEN.6.G2.3",
      "rel": "prepares",
@@ -11616,7 +11966,18 @@
    "by": "authored"
   },
   "3:dictation": {
-   "none": "no goal of this curriculum for these grades names it closely enough to claim",
+   "rows": [
+    {
+     "id": "F4.LEN.5.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.2.G3.5",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:sentence-dictation": {
@@ -11846,6 +12207,16 @@
   "3:story-evidence": {
    "rows": [
     {
+     "id": "F4.LEN.25.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.25.G3.5",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.LEN.25.G3.1",
      "rel": "teaches",
      "grade": "3"
@@ -12010,6 +12381,11 @@
   },
   "3:characters-actions": {
    "rows": [
+    {
+     "id": "F4.LEN.25.G3.5",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.LEN.25.G3.2",
      "rel": "teaches",
@@ -12708,6 +13084,11 @@
   "3:story-report-opinion": {
    "rows": [
     {
+     "id": "F4.LEN.12.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.LEN.12.G3.3",
      "rel": "teaches",
      "grade": "3"
@@ -12798,6 +13179,11 @@
   "3:check-sources": {
    "rows": [
     {
+     "id": "F4.LEN.12.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.LEN.5.G3.2",
      "rel": "prepares",
      "grade": "3"
@@ -12812,6 +13198,11 @@
   },
   "3:opinion-and-reasons": {
    "rows": [
+    {
+     "id": "F4.LEN.12.G3.4",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.LEN.12.G3.3",
      "rel": "teaches",
@@ -12899,7 +13290,7 @@
    "rows": [
     {
      "id": "F4.LEN.2.G3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -12969,6 +13360,11 @@
   "3:past-tense-verbs": {
    "rows": [
     {
+     "id": "F4.LEN.2.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.LEN.1.G4.3",
      "rel": "prepares",
      "grade": "4"
@@ -12979,6 +13375,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:infinitive-or-present": {
+   "none": "Danish spelling only: the r of the present tense is silent in Danish, so køre and kører sound alike; no counterpart in this language.",
    "by": "authored"
   },
   "3:past-tense-endings": {
@@ -13002,7 +13402,13 @@
    "by": "authored"
   },
   "3:third-group-verbs": {
-   "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
+   "rows": [
+    {
+     "id": "F4.LEN.2.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:transform-a-text": {
@@ -13011,6 +13417,11 @@
      "id": "F4.LEN.1.G4.3",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "F4.LEN.2.G3.3",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -13033,6 +13444,11 @@
   },
   "3:subject-verb-agreement": {
    "rows": [
+    {
+     "id": "F4.LEN.2.G3.5",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.LEN.2.G4.3",
      "rel": "prepares",
@@ -13180,6 +13596,18 @@
    "none": "A Swedish pair of words.",
    "by": "authored"
   },
+  "3:nogen-or-nogle": {
+   "none": "Danish spelling only: two written words with one pronunciation; no counterpart in this language.",
+   "by": "authored"
+  },
+  "3:ligge-or-laegge": {
+   "none": "A pair of Danish verbs that Danish speakers mix; this curriculum names no such pair.",
+   "by": "authored"
+  },
+  "3:ending-ende-or-ene": {
+   "none": "Danish spelling only: two endings with one pronunciation; no counterpart in this language.",
+   "by": "authored"
+  },
   "3:simple-compound-complex": {
    "none": "Kinds of sentences by structure are not in the programme.",
    "by": "authored"
@@ -13264,6 +13692,11 @@
   },
   "3:homophones": {
    "rows": [
+    {
+     "id": "F4.LEN.5.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.LEN.8.G4.4",
      "rel": "prepares",
@@ -13478,6 +13911,11 @@
   "3:time-words-in-stories": {
    "rows": [
     {
+     "id": "F4.LEN.1.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.LEN.25.G3.3",
      "rel": "teaches",
      "grade": "3"
@@ -13527,6 +13965,11 @@
   },
   "3:write-poems-with-craft": {
    "rows": [
+    {
+     "id": "F4.LEN.19.G3.4",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.LEN.19.G3.3",
      "rel": "prepares",
@@ -13648,6 +14091,11 @@
   "3:write-for-a-reader": {
    "rows": [
     {
+     "id": "F3.LEN.4.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F4.LEN.10.G3.3",
      "rel": "prepares",
      "grade": "3"
@@ -13666,6 +14114,41 @@
   },
   "3:write-a-letter-or-invitation": {
    "rows": [
+    {
+     "id": "F3.LEN.12.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.LEN.12.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F4.LEN.10.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.13.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.13.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.13.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.13.G3.4",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.LEN.10.G3.3",
      "rel": "teaches",
@@ -13687,6 +14170,11 @@
   "3:book-review": {
    "rows": [
     {
+     "id": "F4.LEN.9.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.LEN.25.G3.1",
      "rel": "prepares",
      "grade": "3"
@@ -13701,6 +14189,11 @@
   },
   "3:make-a-poster": {
    "rows": [
+    {
+     "id": "F3.LEN.10.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F4.LEN.9.G3.2",
      "rel": "prepares",
@@ -13823,6 +14316,11 @@
   "3:poem-rhyme-simile-repetition": {
    "rows": [
     {
+     "id": "F4.LEN.19.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.LEN.19.G3.2",
      "rel": "teaches",
      "grade": "3"
@@ -13850,6 +14348,11 @@
     {
      "id": "F4.LEN.19.G3.3",
      "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.19.G3.1",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -13882,6 +14385,11 @@
   },
   "3:write-a-poem": {
    "rows": [
+    {
+     "id": "F4.LEN.19.G3.4",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.LEN.19.G3.3",
      "rel": "prepares",
@@ -14082,6 +14590,16 @@
   "3:comics-and-picture-books": {
    "rows": [
     {
+     "id": "F3.LEN.25.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.LEN.25.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F4.LEN.17.G3.1",
      "rel": "teaches",
      "grade": "3"
@@ -14121,6 +14639,11 @@
   },
   "3:reflect-on-learning": {
    "rows": [
+    {
+     "id": "F4.LEN.9.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.HC.6.G3.1",
      "rel": "teaches",
@@ -18313,6 +18836,11 @@
   "3:write-building-instructions": {
    "rows": [
     {
+     "id": "F4.LEN.8.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.LEN.8.G3.3",
      "rel": "teaches",
      "grade": "3"
@@ -20633,6 +21161,21 @@
   "1:ask-someone-older": {
    "rows": [
     {
+     "id": "F3.LEN.16.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.LEN.16.G1.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.LEN.17.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F3.ENS.10.G1.1",
      "rel": "teaches",
      "grade": "1"
@@ -22156,6 +22699,11 @@
   "3:grid-map": {
    "rows": [
     {
+     "id": "F4.LEN.16.G3.5",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.ENS.2.G3.1",
      "rel": "teaches",
      "grade": "3"
@@ -23316,6 +23864,11 @@
   },
   "3:news-five-questions": {
    "rows": [
+    {
+     "id": "F3.LEN.11.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F4.LEN.12.G3.2",
      "rel": "teaches",
@@ -25404,6 +25957,11 @@
   },
   "2:ad-detective": {
    "rows": [
+    {
+     "id": "F4.LEN.11.G3.5",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.SPC.3.G4.2",
      "rel": "prepares",

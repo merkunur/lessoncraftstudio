@@ -12361,6 +12361,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:infinitive-or-present": {
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:past-tense-endings": {
    "rows": [
     {
@@ -12539,6 +12554,51 @@
    "rows": [
     {
      "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:nogen-or-nogle": {
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:ligge-or-laegge": {
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:ending-ende-or-ene": {
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
      "rel": "teaches",
      "grade": "3-4"
     }

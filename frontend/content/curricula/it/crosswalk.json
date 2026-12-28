@@ -9118,6 +9118,11 @@
   "K:real-life-word-connections": {
    "rows": [
     {
+     "id": "INF25.3.O1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.4.O2",
      "rel": "teaches",
      "grade": "P"
@@ -10667,6 +10672,11 @@
      "grade": "1-3"
     },
     {
+     "id": "INF25.4.O2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.4.O6",
      "rel": "prepares",
      "grade": "P"
@@ -10860,6 +10870,11 @@
   "K:picture-dictionary": {
    "rows": [
     {
+     "id": "INF25.4.O2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.4.O6",
      "rel": "prepares",
      "grade": "P"
@@ -10879,6 +10894,11 @@
   },
   "K:read-picture-book": {
    "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "INF25.4.O6",
      "rel": "prepares",
@@ -11076,6 +11096,11 @@
   },
   "K:posters-persuade": {
    "rows": [
+    {
+     "id": "INF25.4.C5",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "INF25.4.O1",
      "rel": "prepares",
@@ -20461,6 +20486,10 @@
    ],
    "by": "authored"
   },
+  "3:infinitive-or-present": {
+   "none": "Danish spelling only: the r of the present tense is silent in Danish, so køre and kører sound alike; no counterpart in this language.",
+   "by": "authored"
+  },
   "3:past-tense-endings": {
    "none": "no goal of the Italian Indicazioni registered here asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
    "by": "authored"
@@ -20906,6 +20935,18 @@
   },
   "3:och-or-att": {
    "none": "a Swedish pair of small words",
+   "by": "authored"
+  },
+  "3:nogen-or-nogle": {
+   "none": "Danish spelling only: two written words with one pronunciation; no counterpart in this language.",
+   "by": "authored"
+  },
+  "3:ligge-or-laegge": {
+   "none": "A pair of Danish verbs that Danish speakers mix; this curriculum names no such pair.",
+   "by": "authored"
+  },
+  "3:ending-ende-or-ene": {
+   "none": "Danish spelling only: two endings with one pronunciation; no counterpart in this language.",
    "by": "authored"
   },
   "3:simple-compound-complex": {
@@ -22539,6 +22580,11 @@
      "grade": "1-3"
     },
     {
+     "id": "INF25.5.O1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.3.O1",
      "rel": "teaches",
      "grade": "P"
@@ -22603,6 +22649,11 @@
   },
   "K:flashlight-shadows": {
    "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches",
+     "grade": "K"
+    },
     {
      "id": "INF25.5.O1",
      "rel": "teaches",
@@ -22682,6 +22733,11 @@
      "id": "SCI.3.10",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches",
+     "grade": "P"
     },
     {
      "id": "INF25.2.C4",
@@ -22769,6 +22825,11 @@
      "grade": "1-3"
     },
     {
+     "id": "INF25.2.C2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.2.C4",
      "rel": "teaches",
      "grade": "P"
@@ -22823,6 +22884,11 @@
   },
   "K:harvest-festival": {
    "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "INF25.5.C1",
      "rel": "prepares",
@@ -22944,6 +23010,16 @@
   "K:our-tree-through-the-year": {
    "rows": [
     {
+     "id": "INF25.5.O2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.5.C1",
      "rel": "teaches",
      "grade": "P"
@@ -22977,6 +23053,11 @@
      "id": "SCI.3.4",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches",
+     "grade": "P"
     },
     {
      "id": "INF25.5.C1",
@@ -23144,6 +23225,11 @@
   "K:seed-journal": {
    "rows": [
     {
+     "id": "INF25.5.C4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.5.O1",
      "rel": "teaches",
      "grade": "P"
@@ -23173,6 +23259,11 @@
   },
   "K:kita-garden": {
    "rows": [
+    {
+     "id": "INF25.F3",
+     "rel": "teaches",
+     "grade": "K"
+    },
     {
      "id": "CIVI.8",
      "rel": "teaches",
@@ -23304,6 +23395,11 @@
   "K:animal-food": {
    "rows": [
     {
+     "id": "INF25.5.C4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.5.O1",
      "rel": "prepares",
      "grade": "P"
@@ -23369,6 +23465,11 @@
   "P:birds-that-leave": {
    "rows": [
     {
+     "id": "INF25.5.O2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.5.C1",
      "rel": "teaches",
      "grade": "P"
@@ -23389,8 +23490,7 @@
      "grade": "1-3"
     }
    ],
-   "by": "authored",
-   "none2012": "a point of the year before school: no goal of the documents registered here asks for it"
+   "by": "authored"
   },
   "P:reindeer-year": {
    "rows": [
@@ -23604,6 +23704,11 @@
      "id": "SCI.3.8",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches",
+     "grade": "P"
     },
     {
      "id": "INF25.5.O1",
@@ -23827,6 +23932,11 @@
   "K:body-needs": {
    "rows": [
     {
+     "id": "CIVI.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
      "id": "INF25.2.O4",
      "rel": "teaches",
      "grade": "P"
@@ -23851,6 +23961,11 @@
   },
   "K:push-pull": {
    "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "INF25.5.O1",
      "rel": "prepares",
@@ -24162,6 +24277,16 @@
   "K:what-things-are-for": {
    "rows": [
     {
+     "id": "INF25.5.O5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
      "id": "INF25.4.O2",
      "rel": "prepares",
      "grade": "P"
@@ -24181,6 +24306,16 @@
   },
   "K:snow-ice-melt": {
    "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "INF25.5.O1",
      "rel": "teaches",
@@ -24432,6 +24567,16 @@
   "K:boat-test": {
    "rows": [
     {
+     "id": "INF25.5.C4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.F18",
      "rel": "teaches",
      "grade": "K"
@@ -24512,6 +24657,11 @@
   "P:peel-to-soil": {
    "rows": [
     {
+     "id": "INF25.F19",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
      "id": "INF25.5.C1",
      "rel": "teaches",
      "grade": "P"
@@ -24527,8 +24677,7 @@
      "grade": "1-3"
     }
    ],
-   "by": "authored",
-   "none2012": "a point of the year before school: no goal of the documents registered here asks for it"
+   "by": "authored"
   },
   "K:sun-warms": {
    "rows": [
@@ -24552,6 +24701,16 @@
   },
   "K:make-shade": {
    "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "CIVI.1",
+     "rel": "prepares",
+     "grade": "K"
+    },
     {
      "id": "INF25.F18",
      "rel": "teaches",
@@ -24746,6 +24905,11 @@
      "id": "SCI.3.10",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "SCI25.C1",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "SCI25.13.2",
@@ -24958,6 +25122,11 @@
      "grade": "1-3"
     },
     {
+     "id": "CIV.1.7",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -25077,6 +25246,11 @@
   },
   "1:sow-and-plant": {
    "rows": [
+    {
+     "id": "TEC25.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "SCI25.11",
      "rel": "prepares",
@@ -25355,6 +25529,11 @@
     {
      "id": "SCI.3.11",
      "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI25.1",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -25799,6 +25978,11 @@
   "1:design-a-raft": {
    "rows": [
     {
+     "id": "TEC25.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "TEC25.3",
      "rel": "teaches",
      "grade": "1-3"
@@ -26090,6 +26274,11 @@
   "1:shadow-through-day": {
    "rows": [
     {
+     "id": "SCI25.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "SCI25.3",
      "rel": "teaches",
      "grade": "1-3"
@@ -26251,12 +26440,12 @@
    "rows": [
     {
      "id": "SCI.3.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
      "id": "SCI.3.11",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -26274,6 +26463,11 @@
   },
   "2:plants-light-water": {
    "rows": [
+    {
+     "id": "SCI.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "SCI25.C1",
      "rel": "teaches",
@@ -26304,6 +26498,11 @@
   },
   "2:seeds-on-the-move": {
    "rows": [
+    {
+     "id": "SCI.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "SCI25.11",
      "rel": "teaches",
@@ -26380,6 +26579,11 @@
      "grade": "1-3"
     },
     {
+     "id": "SCI.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.C2",
      "rel": "teaches",
      "grade": "1-5"
@@ -26420,6 +26624,11 @@
   "2:body-parts-food-water-air": {
    "rows": [
     {
+     "id": "SCI.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.11",
      "rel": "teaches",
      "grade": "1-3"
@@ -26436,7 +26645,7 @@
    "rows": [
     {
      "id": "SCI.3.11",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -26466,13 +26675,18 @@
    "rows": [
     {
      "id": "SCI.3.10",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
      "id": "SCI.5.9",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "SCI.T6",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "SCI25.13.1",
@@ -26500,6 +26714,11 @@
      "grade": "1-3"
     },
     {
+     "id": "SCI.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "MAT25.9",
      "rel": "teaches",
      "grade": "1-3"
@@ -26521,7 +26740,7 @@
    "rows": [
     {
      "id": "SCI.3.10",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -26700,6 +26919,11 @@
   "2:describe-materials": {
    "rows": [
     {
+     "id": "SCI.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "SCI25.4",
      "rel": "teaches",
      "grade": "1-3"
@@ -26719,6 +26943,11 @@
   },
   "2:best-material": {
    "rows": [
+    {
+     "id": "TEC.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "TEC25.5",
      "rel": "teaches",
@@ -26830,6 +27059,11 @@
   "2:thermometer-celsius": {
    "rows": [
     {
+     "id": "SCI.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "TEC25.4",
      "rel": "teaches",
      "grade": "1-3"
@@ -26860,6 +27094,16 @@
      "grade": "1-3"
     },
     {
+     "id": "SCI.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.C1",
      "rel": "teaches",
      "grade": "1-5"
@@ -26874,6 +27118,11 @@
   },
   "2:ice-melt-fastest": {
    "rows": [
+    {
+     "id": "SCI.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "SCI25.5",
      "rel": "teaches",
@@ -27160,6 +27409,11 @@
   "2:water-is-liquid": {
    "rows": [
     {
+     "id": "SCI.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "SCI25.5",
      "rel": "teaches",
      "grade": "1-3"
@@ -27184,6 +27438,16 @@
   },
   "2:dissolving": {
    "rows": [
+    {
+     "id": "SCI.T8",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI25.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "TEC25.5",
      "rel": "teaches",
@@ -27215,6 +27479,11 @@
   "2:save-water-energy": {
    "rows": [
     {
+     "id": "TEC.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.15",
      "rel": "teaches",
      "grade": "1-3"
@@ -27245,6 +27514,16 @@
      "grade": "1-3"
     },
     {
+     "id": "TEC.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "TEC.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "TEC25.C1",
      "rel": "teaches",
      "grade": "1-5"
@@ -27259,6 +27538,11 @@
   },
   "2:battery-or-socket": {
    "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "TEC25.C1",
      "rel": "prepares",
@@ -27275,8 +27559,7 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of the Italian Indicazioni registered here asks for where devices get their electricity from"
+   "by": "authored"
   },
   "2:conductor-or-insulator": {
    "rows": [
@@ -27331,6 +27614,11 @@
   "2:clean-air": {
    "rows": [
     {
+     "id": "CIV.4.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.15",
      "rel": "teaches",
      "grade": "1-3"
@@ -27350,6 +27638,16 @@
   },
   "2:rolling-vehicles": {
    "rows": [
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "TEC25.3",
      "rel": "teaches",
@@ -27375,6 +27673,11 @@
   },
   "2:forest-species-hunt": {
    "rows": [
+    {
+     "id": "SCI.T7",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "SCI25.1",
      "rel": "teaches",
@@ -27417,7 +27720,7 @@
    "rows": [
     {
      "id": "SCI.3.9",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -27491,6 +27794,16 @@
   "2:small-animals-in-the-grass": {
    "rows": [
     {
+     "id": "SCI.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI25.C2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -27526,6 +27839,11 @@
      "grade": "1-3"
     },
     {
+     "id": "SCI.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.C1",
      "rel": "teaches",
      "grade": "1-5"
@@ -27545,6 +27863,21 @@
   },
   "2:simple-machines": {
    "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TEC.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "TEC25.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "TEC25.C1",
      "rel": "teaches",
@@ -27702,13 +28035,18 @@
    "rows": [
     {
      "id": "SCI.3.7",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
      "id": "SCI.5.7",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "SCI25.15",
@@ -27791,6 +28129,16 @@
   "2:evaporation-diary": {
    "rows": [
     {
+     "id": "SCI.3.8",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI.T4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.5",
      "rel": "teaches",
      "grade": "1-3"
@@ -27861,6 +28209,11 @@
      "grade": "4-5"
     },
     {
+     "id": "SCI25.7.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "SCI25.4",
      "rel": "prepares",
      "grade": "1-3"
@@ -27884,6 +28237,11 @@
      "id": "TEC.5.4",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "SCI25.4",
@@ -27920,6 +28278,11 @@
   },
   "2:avoid-waste": {
    "rows": [
+    {
+     "id": "SCI.T7",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "SCI25.15",
      "rel": "teaches",
@@ -28007,13 +28370,18 @@
    "rows": [
     {
      "id": "SCI.3.8",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
      "id": "SCI.5.8",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "SCI25.2",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "SCI25.3",
@@ -28352,8 +28720,18 @@
     },
     {
      "id": "SCI.3.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "SCI.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.T9",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "SCI25.11",
@@ -28414,6 +28792,16 @@
      "id": "SCI.5.12",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "SCI.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "SCI25.1",
@@ -28641,6 +29029,16 @@
   "3:measure-pulse": {
    "rows": [
     {
+     "id": "SCI.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.T4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.13.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -28679,6 +29077,11 @@
      "id": "SCI.5.9",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "SCI.T6",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "SCI25.13.1",
@@ -28741,6 +29144,11 @@
      "grade": "4-5"
     },
     {
+     "id": "SCI.T4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.5",
      "rel": "teaches",
      "grade": "1-3"
@@ -28768,6 +29176,21 @@
     {
      "id": "GEO.3.7",
      "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "TEC.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI.3.6",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -28866,6 +29289,16 @@
   "3:weather-forecast-online": {
    "rows": [
     {
+     "id": "TEC.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.T9",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "MAT25.C3",
      "rel": "prepares",
      "grade": "1-5"
@@ -28932,13 +29365,23 @@
    "rows": [
     {
      "id": "SCI.3.7",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
      "id": "SCI.5.13",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "CIV.1.2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.T9",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "SCI25.15",
@@ -29122,13 +29565,18 @@
    "rows": [
     {
      "id": "SCI.3.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
      "id": "SCI.5.12",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "SCI.T5",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "SCI25.11",
@@ -29151,6 +29599,11 @@
      "grade": "1-3"
     },
     {
+     "id": "SCI.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.11",
      "rel": "teaches",
      "grade": "1-3"
@@ -29169,6 +29622,21 @@
      "id": "TEC.5.6",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.T4",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "SCI25.2",
@@ -29215,6 +29683,16 @@
   },
   "3:identify-meadow-plants": {
    "rows": [
+    {
+     "id": "SCI.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI.T9",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "SCI25.1",
      "rel": "teaches",
@@ -29299,6 +29777,11 @@
      "id": "SCI.3.5",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "SCI.T5",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "SCI25.11",
@@ -29416,6 +29899,16 @@
   "3:wolf-and-dog": {
    "rows": [
     {
+     "id": "SCI.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.5.8",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.11",
      "rel": "teaches",
      "grade": "1-3"
@@ -29460,6 +29953,16 @@
   },
   "3:camouflage": {
    "rows": [
+    {
+     "id": "SCI.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "SCI25.C2",
      "rel": "teaches",
@@ -29556,6 +30059,11 @@
   "3:migration-hibernation-dormancy": {
    "rows": [
     {
+     "id": "SCI.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.11",
      "rel": "teaches",
      "grade": "1-3"
@@ -29600,6 +30108,11 @@
   },
   "3:forest-food-web": {
    "rows": [
+    {
+     "id": "SCI.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "SCI25.C2",
      "rel": "teaches",
@@ -29745,6 +30258,16 @@
   "3:levers-spin-and-gears": {
    "rows": [
     {
+     "id": "TEC.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "TEC25.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "TEC25.C1",
      "rel": "teaches",
      "grade": "1-5"
@@ -29824,6 +30347,11 @@
   },
   "3:friction": {
    "rows": [
+    {
+     "id": "SCI.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "SCI25.6.1",
      "rel": "teaches",
@@ -29960,6 +30488,11 @@
   "3:what-magnets-pull": {
    "rows": [
     {
+     "id": "SCI.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.8",
      "rel": "teaches",
      "grade": "1-3"
@@ -30075,6 +30608,11 @@
   "3:save-water": {
    "rows": [
     {
+     "id": "SCI.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.15",
      "rel": "teaches",
      "grade": "1-3"
@@ -30099,6 +30637,11 @@
   },
   "3:water-pollution": {
    "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "SCI25.15",
      "rel": "teaches",
@@ -30125,6 +30668,16 @@
   "3:electric-circuit": {
    "rows": [
     {
+     "id": "SCI.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "TEC25.C1",
      "rel": "teaches",
      "grade": "1-5"
@@ -30149,6 +30702,11 @@
   },
   "3:how-a-device-works": {
    "rows": [
+    {
+     "id": "TEC.T6",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "TEC25.C1",
      "rel": "teaches",
@@ -30220,6 +30778,16 @@
      "grade": "4-5"
     },
     {
+     "id": "CIV.11.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "TEC.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "TEC25.8",
      "rel": "teaches",
      "grade": "1-3"
@@ -30259,6 +30827,11 @@
   },
   "3:controlled-by-a-program": {
    "rows": [
+    {
+     "id": "TEC.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "TEC25.7",
      "rel": "teaches",
@@ -30440,6 +31013,11 @@
      "grade": "1-3"
     },
     {
+     "id": "SCI.T4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.5",
      "rel": "teaches",
      "grade": "1-3"
@@ -30485,6 +31063,11 @@
      "grade": "4-5"
     },
     {
+     "id": "SCI.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.C1",
      "rel": "teaches",
      "grade": "1-5"
@@ -30508,6 +31091,16 @@
      "id": "SCI.5.4",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "SCI.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "SCI25.C1",
@@ -30555,6 +31148,16 @@
   "3:magnet-poles": {
    "rows": [
     {
+     "id": "GEO.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "SCI25.8",
      "rel": "teaches",
      "grade": "1-3"
@@ -30578,6 +31181,21 @@
      "id": "TEC.5.6",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "SCI.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.T8",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "SCI25.C1",
@@ -30630,6 +31248,11 @@
      "grade": "4-5"
     },
     {
+     "id": "SCI.3.8",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "SCI25.3",
      "rel": "prepares",
      "grade": "1-3"
@@ -30639,6 +31262,16 @@
   },
   "3:people-in-space-timeline": {
    "rows": [
+    {
+     "id": "SCI.T9",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "TEC.T7",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "STO25.1.2",
      "rel": "prepares",
@@ -30654,6 +31287,11 @@
   },
   "3:models-sun-earth-moon": {
    "rows": [
+    {
+     "id": "SCI.T4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "SCI25.3",
      "rel": "prepares",
@@ -30695,6 +31333,11 @@
   "3:slow-fast-earth-changes": {
    "rows": [
     {
+     "id": "GEO.T4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "GEO25.9",
      "rel": "teaches",
      "grade": "1-3"
@@ -30721,7 +31364,7 @@
     },
     {
      "id": "SCI.3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -30790,6 +31433,11 @@
      "grade": "1-3"
     },
     {
+     "id": "TEC.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "TEC25.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -30829,6 +31477,11 @@
   },
   "3:fossils": {
    "rows": [
+    {
+     "id": "SCI.T9",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "SCI25.1",
      "rel": "teaches",
@@ -31041,6 +31694,21 @@
   "K:places-on-the-school-map": {
    "rows": [
     {
+     "id": "INF25.5.C3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "INF25.F8",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "GEO25.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "INF25.5.O3",
      "rel": "teaches",
      "grade": "P"
@@ -31116,6 +31784,16 @@
      "grade": "4-5"
     },
     {
+     "id": "INF25.5.O1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "INF25.1.O6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "CIVI.7",
      "rel": "teaches",
      "grade": "K"
@@ -31135,6 +31813,11 @@
   },
   "K:what-is-this-place-like": {
    "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "INF25.5.O1",
      "rel": "prepares",
@@ -31160,6 +31843,11 @@
   },
   "K:neighborhood-map": {
    "rows": [
+    {
+     "id": "INF25.5.C3",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "INF25.5.O3",
      "rel": "teaches",
@@ -31281,6 +31969,11 @@
   },
   "K:me-and-a-friend": {
    "rows": [
+    {
+     "id": "INF25.F6",
+     "rel": "teaches",
+     "grade": "K"
+    },
     {
      "id": "INF25.1.C1",
      "rel": "teaches",
@@ -31463,6 +32156,21 @@
   "K:festivals-of-the-world": {
    "rows": [
     {
+     "id": "INF25.F15",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "INF25.1.O5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.1.O6",
      "rel": "teaches",
      "grade": "P"
@@ -31578,6 +32286,11 @@
      "grade": "1-3"
     },
     {
+     "id": "INF25.5.O2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.5.C2",
      "rel": "teaches",
      "grade": "P"
@@ -31631,6 +32344,11 @@
      "id": "STO.3.3",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "INF25.1.O5",
+     "rel": "teaches",
+     "grade": "P"
     },
     {
      "id": "INF25.5.C2",
@@ -31687,6 +32405,11 @@
   },
   "K:long-ago-today": {
    "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "INF25.1.O5",
      "rel": "teaches",
@@ -31959,6 +32682,11 @@
   "K:children-conference": {
    "rows": [
     {
+     "id": "INF25.1.C3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.F5",
      "rel": "teaches",
      "grade": "K"
@@ -32120,6 +32848,11 @@
   "K:pretend-bakery": {
    "rows": [
     {
+     "id": "INF25.1.O3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "CIVI.9",
      "rel": "teaches",
      "grade": "K"
@@ -32174,6 +32907,11 @@
      "grade": "1-3"
     },
     {
+     "id": "INF25.F5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
      "id": "CIVI.7",
      "rel": "teaches",
      "grade": "K"
@@ -32193,6 +32931,11 @@
   },
   "K:helping-others": {
    "rows": [
+    {
+     "id": "INF25.1.C4",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "CIVI.6",
      "rel": "teaches",
@@ -32370,6 +33113,11 @@
   },
   "K:rights-of-every-child": {
    "rows": [
+    {
+     "id": "INF25.1.C1",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "INF25.F5",
      "rel": "teaches",
@@ -32584,6 +33332,11 @@
   "1:landforms-water-weather": {
    "rows": [
     {
+     "id": "STO25.A5",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
      "id": "GEO25.7",
      "rel": "teaches",
      "grade": "1-3"
@@ -32613,6 +33366,11 @@
   },
   "1:city-suburb-town": {
    "rows": [
+    {
+     "id": "GEO25.8",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "GEO25.15",
      "rel": "teaches",
@@ -32663,6 +33421,11 @@
   },
   "1:caring-for-places": {
    "rows": [
+    {
+     "id": "GEO25.12",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "GEO25.13",
      "rel": "teaches",
@@ -32742,6 +33505,11 @@
   "1:explore-the-neighbourhood": {
    "rows": [
     {
+     "id": "GEO25.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "STO25.1.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -32787,6 +33555,11 @@
   },
   "1:our-town-places": {
    "rows": [
+    {
+     "id": "GEO25.13",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "STO25.A2",
      "rel": "teaches",
@@ -32887,6 +33660,11 @@
   },
   "1:family-celebrations-traditions": {
    "rows": [
+    {
+     "id": "STO25.S3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
     {
      "id": "STO25.A1",
      "rel": "teaches",
@@ -33006,6 +33784,16 @@
   },
   "1:inventions-changed-family-life": {
    "rows": [
+    {
+     "id": "STO25.S6",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "CIV.5.5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "TEC25.C1",
      "rel": "prepares",
@@ -33222,6 +34010,16 @@
   "1:ramadan-and-eid": {
    "rows": [
     {
+     "id": "STO25.A1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "STO25.S3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
      "id": "STO25.1.1",
      "rel": "prepares",
      "grade": "1-3"
@@ -33232,15 +34030,30 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "religion is a subject of its own and is not among the documents registered here"
+   "by": "authored"
   },
   "1:valborg-to-midsummer": {
    "none": "Swedish customs of the calendar: no goal of this curriculum names them",
    "by": "authored"
   },
   "1:flag-and-national-symbols": {
-   "none": "the symbols of the Swedish state: no goal of this curriculum names them",
+   "rows": [
+    {
+     "id": "CIV.2.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.2.4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "STO25.A10",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:la-marseillaise": {
@@ -33257,6 +34070,11 @@
   },
   "1:advent-lucia-christmas": {
    "rows": [
+    {
+     "id": "STO25.A1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
     {
      "id": "STO25.S3",
      "rel": "prepares",
@@ -33292,6 +34110,11 @@
   "1:rules-in-places": {
    "rows": [
     {
+     "id": "GEO25.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "GEO25.13",
      "rel": "teaches",
      "grade": "1-3"
@@ -33307,6 +34130,11 @@
   "1:rights-and-duties-at-school": {
    "rows": [
     {
+     "id": "CIV.2.8",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "CIV.1.2",
      "rel": "teaches",
      "grade": "1-5"
@@ -33317,8 +34145,7 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of the Italian Indicazioni registered here asks for the rights and duties of children at school"
+   "by": "authored"
   },
   "1:everyone-can": {
    "rows": [
@@ -33338,6 +34165,11 @@
   },
   "1:good-citizen": {
    "rows": [
+    {
+     "id": "CIV.1.7",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "CIV.1.8",
      "rel": "teaches",
@@ -33409,6 +34241,11 @@
   },
   "1:class-meeting": {
    "rows": [
+    {
+     "id": "CIV.1.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.C5",
      "rel": "teaches",
@@ -33679,6 +34516,11 @@
      "grade": "4-5"
     },
     {
+     "id": "GEO.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "GEO25.2.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -33714,6 +34556,16 @@
      "grade": "1-3"
     },
     {
+     "id": "GEO.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "GEO.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "GEO25.3",
      "rel": "teaches",
      "grade": "1-3"
@@ -33728,6 +34580,11 @@
   },
   "2:map-key-route": {
    "rows": [
+    {
+     "id": "GEO.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "GEO25.6",
      "rel": "teaches",
@@ -33854,13 +34711,18 @@
    "rows": [
     {
      "id": "GEO.3.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
      "id": "SCI.3.6",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "GEO.T3",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "GEO25.7",
@@ -33877,6 +34739,16 @@
   },
   "2:places-change": {
    "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "CIV.5.6",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "GEO25.9",
      "rel": "teaches",
@@ -33897,6 +34769,11 @@
   },
   "2:people-change-the-land": {
    "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "GEO25.9",
      "rel": "teaches",
@@ -34134,6 +35011,11 @@
   "2:class-agreement": {
    "rows": [
     {
+     "id": "CIV.1.2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "CIV.3.1",
      "rel": "teaches",
      "grade": "1-5"
@@ -34181,6 +35063,11 @@
   },
   "2:two-accounts": {
    "rows": [
+    {
+     "id": "STO.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.7.2",
      "rel": "prepares",
@@ -34302,6 +35189,16 @@
      "grade": "1-3"
     },
     {
+     "id": "STO.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI.T9",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "STO25.A9",
      "rel": "prepares",
      "grade": "1-2"
@@ -34316,6 +35213,16 @@
   },
   "2:my-school-memory-book": {
    "rows": [
+    {
+     "id": "STO.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "STO25.S7",
      "rel": "teaches",
@@ -34341,6 +35248,11 @@
   },
   "2:technology-then-now": {
    "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "STO25.S4",
      "rel": "teaches",
@@ -34368,7 +35280,7 @@
     },
     {
      "id": "STO.3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -34460,6 +35372,11 @@
   },
   "2:famous-buildings": {
    "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "STO25.A2",
      "rel": "teaches",
@@ -34563,7 +35480,7 @@
    "rows": [
     {
      "id": "STO.3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -34585,6 +35502,16 @@
      "id": "STO.3.8",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "STO.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "CIV.2.8",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "STO25.S4",
@@ -34883,6 +35810,11 @@
   "2:mayor-governor-president": {
    "rows": [
     {
+     "id": "CIV.2.2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "STO25.2.2",
      "rel": "prepares",
      "grade": "1-3"
@@ -34902,6 +35834,11 @@
   },
   "2:government-services": {
    "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "STO25.A6",
      "rel": "prepares",
@@ -34948,6 +35885,21 @@
   "2:producers-consumers": {
    "rows": [
     {
+     "id": "CIV.8.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.5.5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.5.4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "CIV.5.3",
      "rel": "prepares",
      "grade": "1-5"
@@ -34964,8 +35916,13 @@
    "rows": [
     {
      "id": "SCI.3.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "TEC.T2",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "TEC25.2",
@@ -35276,6 +36233,16 @@
      "grade": "4-5"
     },
     {
+     "id": "GEO.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "GEO.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "GEO25.17",
      "rel": "prepares",
      "grade": "1-3"
@@ -35315,6 +36282,16 @@
   },
   "3:map-scale": {
    "rows": [
+    {
+     "id": "GEO.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "GEO25.6",
      "rel": "teaches",
@@ -35370,6 +36347,11 @@
   },
   "3:grid-map": {
    "rows": [
+    {
+     "id": "GEO.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "GEO25.5",
      "rel": "teaches",
@@ -35429,6 +36411,21 @@
      "id": "GEO.5.2",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "CIV.1.4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "GEO.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "GEO25.17",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -35466,6 +36463,21 @@
   "3:regional-traffic-routes": {
    "rows": [
     {
+     "id": "GEO.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "GEO.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "GEO25.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "GEO25.6",
      "rel": "prepares",
      "grade": "1-3"
@@ -35485,6 +36497,11 @@
   },
   "3:compare-transport": {
    "rows": [
+    {
+     "id": "SCI.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "MAT25.C3",
      "rel": "teaches",
@@ -35510,6 +36527,16 @@
   },
   "3:where-people-live": {
    "rows": [
+    {
+     "id": "GEO.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "GEO25.14",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "GEO25.11",
      "rel": "prepares",
@@ -35541,7 +36568,22 @@
     },
     {
      "id": "GEO.3.5",
-     "rel": "extends",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "GEO.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "GEO.T4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "GEO25.16",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -35634,6 +36676,16 @@
   },
   "3:landmarks-nature-and-technique": {
    "rows": [
+    {
+     "id": "GEO.T4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "GEO25.15",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "GEO25.11",
      "rel": "prepares",
@@ -35806,6 +36858,11 @@
   "3:map-types": {
    "rows": [
     {
+     "id": "GEO.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "GEO25.6",
      "rel": "teaches",
      "grade": "1-3"
@@ -35844,6 +36901,21 @@
      "id": "GEO.5.3",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "GEO.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "GEO25.14",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -35928,6 +37000,11 @@
     {
      "id": "GEO.3.5",
      "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "GEO.3.7",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -36076,6 +37153,16 @@
   "3:who-made-a-source": {
    "rows": [
     {
+     "id": "STO.3.10",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "STO.3.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -36140,6 +37227,16 @@
   },
   "3:history-in-media": {
    "rows": [
+    {
+     "id": "STO.3.10",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "CIV.10.1",
      "rel": "prepares",
@@ -36454,6 +37551,11 @@
   "3:craft-to-factory": {
    "rows": [
     {
+     "id": "STO.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "TEC25.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -36480,6 +37582,11 @@
    "rows": [
     {
      "id": "STO.3.8",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.3.2",
      "rel": "teaches",
      "grade": "1-3"
     },
@@ -36648,6 +37755,11 @@
   "3:mayor-and-council": {
    "rows": [
     {
+     "id": "CIV.5.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "STO25.A6",
      "rel": "prepares",
      "grade": "1-2"
@@ -36739,11 +37851,32 @@
    "by": "authored"
   },
   "3:riksdag-government-king": {
-   "none": "no goal of the documents registered here for these grades names parliament, government or elections",
+   "rows": [
+    {
+     "id": "CIV.2.2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.1.2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "STO25.2.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:taxes-services": {
    "rows": [
+    {
+     "id": "CIV.9.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "STO25.A10",
      "rel": "teaches",
@@ -36780,6 +37913,11 @@
   },
   "3:primary-secondary": {
    "rows": [
+    {
+     "id": "STO.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "STO.3.2",
      "rel": "teaches",
@@ -36820,6 +37958,11 @@
   },
   "3:first-humans": {
    "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "STO25.B1",
      "rel": "teaches",
@@ -36941,6 +38084,16 @@
      "grade": "4-5"
     },
     {
+     "id": "STO.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "STO.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "STO25.B2",
      "rel": "teaches",
      "grade": "3"
@@ -36959,11 +38112,42 @@
    "by": "authored"
   },
   "3:ice-melts-first-people-north": {
-   "none": "the first people of the North",
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "STO25.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO25.B2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:stone-age": {
    "rows": [
+    {
+     "id": "STO.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "STO25.B2",
      "rel": "teaches",
@@ -36995,6 +38179,16 @@
      "grade": "1-3"
     },
     {
+     "id": "STO.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.7.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "STO25.B2",
      "rel": "prepares",
      "grade": "3"
@@ -37024,6 +38218,11 @@
   },
   "3:timeline-thousands-of-years": {
    "rows": [
+    {
+     "id": "STO.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "STO25.1.2",
      "rel": "teaches",
@@ -37289,6 +38488,16 @@
   "3:bronze-age-rock-carvings": {
    "rows": [
     {
+     "id": "STO.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "STO25.B2",
      "rel": "prepares",
      "grade": "3"
@@ -37307,6 +38516,21 @@
      "id": "STO.3.2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "STO.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.7.1",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "STO25.B2",
@@ -37567,6 +38791,11 @@
   "3:class-environment-plan": {
    "rows": [
     {
+     "id": "CIV.5.6",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "SCI25.15",
      "rel": "teaches",
      "grade": "1-3"
@@ -37626,6 +38855,11 @@
   },
   "3:childrens-rights": {
    "rows": [
+    {
+     "id": "CIV.1.2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "CIV.2.7",
      "rel": "teaches",
@@ -37859,6 +39093,11 @@
   "3:research-customs-and-food": {
    "rows": [
     {
+     "id": "STO.3.10",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.8.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -37994,6 +39233,11 @@
   "3:grain-to-bread": {
    "rows": [
     {
+     "id": "CIV.5.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "TEC25.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -38038,6 +39282,11 @@
   },
   "3:inventions": {
    "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "STO25.S4",
      "rel": "teaches",
@@ -38119,6 +39368,11 @@
   },
   "K:school-way-practice": {
    "rows": [
+    {
+     "id": "INF25.5.C3",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "CIVI.2",
      "rel": "teaches",
@@ -38567,6 +39821,11 @@
   "K:i-can": {
    "rows": [
     {
+     "id": "INF25.F9",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
      "id": "INF25.1.C1",
      "rel": "teaches",
      "grade": "P"
@@ -38627,6 +39886,11 @@
   "K:kind-words": {
    "rows": [
     {
+     "id": "INF25.4.C1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.F6",
      "rel": "teaches",
      "grade": "K"
@@ -38646,6 +39910,11 @@
   },
   "K:everyone-learns-their-way": {
    "rows": [
+    {
+     "id": "INF25.1.C1",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "CIVI.4",
      "rel": "teaches",
@@ -38762,6 +40031,11 @@
   "K:screen-feels-bad-get-help": {
    "rows": [
     {
+     "id": "CIVI.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
      "id": "CIVI.10",
      "rel": "teaches",
      "grade": "K"
@@ -38867,6 +40141,11 @@
   "K:shared-meal": {
    "rows": [
     {
+     "id": "INF25.5.C4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.5.C2",
      "rel": "teaches",
      "grade": "P"
@@ -38964,6 +40243,11 @@
      "grade": "4-5"
     },
     {
+     "id": "SCI25.14",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "CIV.4.1",
      "rel": "teaches",
      "grade": "1-5"
@@ -38990,6 +40274,11 @@
     },
     {
      "id": "STO.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI25.14",
      "rel": "teaches",
      "grade": "1-3"
     },
@@ -39304,6 +40593,11 @@
   },
   "1:online-feels-wrong-get-help": {
    "rows": [
+    {
+     "id": "CIV.11.2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "TEC25.7",
      "rel": "teaches",
@@ -39642,13 +40936,17 @@
   "2:cycling-first-rules": {
    "rows": [
     {
+     "id": "CIV.3.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "CIV.3.4",
      "rel": "prepares",
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of the Italian Indicazioni registered here asks for the first rules for riding a bicycle in traffic"
+   "by": "authored"
   },
   "2:safe-by-bus": {
    "rows": [
@@ -39687,6 +40985,11 @@
   },
   "2:fire-useful-dangerous": {
    "rows": [
+    {
+     "id": "TEC.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "CIV.3.3",
      "rel": "teaches",
@@ -39737,6 +41040,11 @@
   },
   "2:tool-safety": {
    "rows": [
+    {
+     "id": "TEC.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "TEC25.1",
      "rel": "teaches",
@@ -39815,7 +41123,17 @@
     },
     {
      "id": "SCI.3.10",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "CIV.12.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "SCI25.14",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -39833,6 +41151,11 @@
   },
   "2:germs-and-vaccines": {
    "rows": [
+    {
+     "id": "SCI25.12",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "CIV.4.1",
      "rel": "teaches",
@@ -40144,6 +41467,16 @@
   "2:ad-detective": {
    "rows": [
     {
+     "id": "CIV.8.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "TEC.T4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "TEC25.C2",
      "rel": "prepares",
      "grade": "1-5"
@@ -40234,13 +41567,17 @@
   "2:safe-near-water": {
    "rows": [
     {
+     "id": "CIV.6.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "CIV.3.3",
      "rel": "teaches",
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of the Italian Indicazioni registered here asks for safety near water"
+   "by": "authored"
   },
   "2:medicines-and-saying-no": {
    "rows": [
@@ -40279,6 +41616,11 @@
   },
   "2:sun-heat-cold": {
    "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "SCI25.12",
      "rel": "prepares",
@@ -40350,6 +41692,11 @@
   "2:reading-feelings-clues": {
    "rows": [
     {
+     "id": "CIV.1.5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "MOT25.11",
      "rel": "teaches",
      "grade": "1-3"
@@ -40364,6 +41711,11 @@
   },
   "2:good-friends-fix-a-friendship": {
    "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "MOT25.9",
      "rel": "teaches",
@@ -40461,6 +41813,11 @@
   "2:my-two-trusted-adults": {
    "rows": [
     {
+     "id": "CIV.4.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "CIV.3.3",
      "rel": "teaches",
      "grade": "1-5"
@@ -40476,6 +41833,11 @@
   "2:strangers-and-unsafe-situations": {
    "rows": [
     {
+     "id": "CIV.12.2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "CIV.3.3",
      "rel": "teaches",
      "grade": "1-5"
@@ -40485,6 +41847,11 @@
   },
   "2:online-safety-requests": {
    "rows": [
+    {
+     "id": "CIV.11.2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "TEC25.7",
      "rel": "prepares",
@@ -40560,6 +41927,11 @@
   },
   "3:safe-bicycle": {
    "rows": [
+    {
+     "id": "TEC.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "TEC25.1",
      "rel": "teaches",
@@ -40693,7 +42065,7 @@
    "rows": [
     {
      "id": "SCI.3.10",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -40932,6 +42304,11 @@
      "id": "GEO.5.1",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "GEO.T1",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "GEO25.6",
@@ -41189,6 +42566,11 @@
   },
   "3:first-aid-small-injuries": {
    "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "CIV.3.3",
      "rel": "teaches",
@@ -41622,6 +43004,11 @@
   "3:support-and-acceptance": {
    "rows": [
     {
+     "id": "CIV.1.5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "MOT25.11",
      "rel": "prepares",
      "grade": "1-3"
@@ -41757,6 +43144,11 @@
   "3:kind-words-online": {
    "rows": [
     {
+     "id": "CIV.11.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "CIV.12.4",
      "rel": "teaches",
      "grade": "1-5"
@@ -41776,6 +43168,11 @@
   },
   "3:respond-to-bullying": {
    "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "CIV.1.6",
      "rel": "teaches",
@@ -41954,6 +43351,11 @@
   "K:art-materials-and-tools": {
    "rows": [
     {
+     "id": "INF25.5.O1",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
      "id": "INF25.3.C2",
      "rel": "teaches",
      "grade": "P"
@@ -41969,8 +43371,7 @@
      "grade": "1-3"
     }
    ],
-   "by": "authored",
-   "none2012": "art, music and film are not among the subjects registered for this curriculum"
+   "by": "authored"
   },
   "K:picture-talk": {
    "rows": [
@@ -42841,6 +44242,11 @@
   "K:looking-forward-to-school": {
    "rows": [
     {
+     "id": "INF25.1.O5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.4.O3",
      "rel": "teaches",
      "grade": "P"
@@ -42861,8 +44267,7 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of the Italian Indicazioni registered here asks for expectations of school before the first day"
+   "by": "authored"
   },
   "K:goodbye-kindergarten": {
    "rows": [
@@ -43118,6 +44523,11 @@
   "K:solve-a-toy-problem": {
    "rows": [
     {
+     "id": "INF25.1.C4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.1.O4",
      "rel": "teaches",
      "grade": "P"
@@ -43137,6 +44547,11 @@
   },
   "K:kita-group-rules": {
    "rows": [
+    {
+     "id": "INF25.1.C3",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "CIVI.5",
      "rel": "teaches",
@@ -43386,6 +44801,11 @@
   "2:in-your-shoes": {
    "rows": [
     {
+     "id": "CIV.1.6",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "MOT25.11",
      "rel": "teaches",
      "grade": "1-3"
@@ -43396,8 +44816,7 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of the Italian Indicazioni registered here asks for taking the point of view of another child"
+   "by": "authored"
   }
  }
 }

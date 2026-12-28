@@ -9118,6 +9118,10 @@
    ],
    "by": "authored"
   },
+  "3:infinitive-or-present": {
+   "none": "Danish spelling only: the r of the present tense is silent in Danish, so køre and kører sound alike; no counterpart in this language.",
+   "by": "authored"
+  },
   "3:past-tense-endings": {
    "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
    "by": "authored"
@@ -9299,6 +9303,18 @@
   },
   "3:och-or-att": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:nogen-or-nogle": {
+   "none": "Danish spelling only: two written words with one pronunciation; no counterpart in this language.",
+   "by": "authored"
+  },
+  "3:ligge-or-laegge": {
+   "none": "A pair of Danish verbs that Danish speakers mix; this curriculum names no such pair.",
+   "by": "authored"
+  },
+  "3:ending-ende-or-ene": {
+   "none": "Danish spelling only: two endings with one pronunciation; no counterpart in this language.",
    "by": "authored"
   },
   "3:simple-compound-complex": {

@@ -9380,6 +9380,10 @@
    ],
    "by": "code"
   },
+  "3:infinitive-or-present": {
+   "none": "the point names no standard of these documents (\"READINESS:infinitive-or-present\")",
+   "by": "code"
+  },
   "3:past-tense-endings": {
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
    "by": "review"
@@ -9540,6 +9544,18 @@
   },
   "3:och-or-att": {
    "none": "the point names no standard of these documents (\"READINESS:och-or-att\")",
+   "by": "code"
+  },
+  "3:nogen-or-nogle": {
+   "none": "the point names no standard of these documents (\"READINESS:nogen-or-nogle\")",
+   "by": "code"
+  },
+  "3:ligge-or-laegge": {
+   "none": "the point names no standard of these documents (\"READINESS:ligge-or-laegge\")",
+   "by": "code"
+  },
+  "3:ending-ende-or-ene": {
+   "none": "the point names no standard of these documents (\"READINESS:ending-ende-or-ene\")",
    "by": "code"
   },
   "3:simple-compound-complex": {

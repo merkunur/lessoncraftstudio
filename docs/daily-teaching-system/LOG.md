@@ -2987,6 +2987,15 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-28 (6): Danish language pages complete; the Italian year planned whole; two Mexican years planned
+
+- **Danish LIVE:** dansk 3. klasse, 117 types, 1,755 sheets, with four teaching points only Danish has (infinitive or present, nogen/nogle, ligge/lægge, -ende/-ene). All language pages from børnehaveklasse to 3. klasse are out. Review 21 must, 30 should, all done; the lead found one more slip on the samples (one question, asked for in the plural). Units of 1. klasse (16) are in work.
+- **Italian planned whole:** 247 units, 1,489 lessons from age 3 to class 3, against the texts in force. `stage-p/it/PACKAGES-SUNDAY.md` cuts them into 35 packages (4 readers, 16 pages, 15 units, about 77 writer hours) with files, numbers, what each waits for and an order for eight writers.
+- **Mexican:** Lenguajes (66 units, 388 lessons) and mathematics with thinking and the theme weeks (68 units). Science, society and community are being planned; then the preschool themes; then the four Brazilian years.
+- `scripts/units/year/place-ready-themes.js --loc=` places the theme year of ages 3 to 5 in every language (options file per language); `place-lanes.sh <n> <lane>:themes` uses it.
+- Times: year plan 25 to 40 min; review of 117 page types 14 min; fix round with all print files 80 min; publish and release of 1,755 sheets 45 min.
+- Open for the lead: the teaching points of the NEEDS pages are created with the pages; Spanish pages with the words of Spain (`stage-p/es/defects-seen.md`) go into the Spanish correction batch.
+
 ## 2026-12-28 (5): first Danish teaching units; Danish pages of 1. and 2. klasse; reading series of Italy and Mexico
 
 - LIVE: Danish pages dansk 1. klasse (70 types, 1,050 copies) and 2. klasse (87 types, 1,305 copies); the Italian Reading Room (60 libretti, 122 pages) and the Mexican one (60 minilibros, 131 pages), each with its order of letters, word list, gate (254 and 282 planted faults caught) and a plan of 300.

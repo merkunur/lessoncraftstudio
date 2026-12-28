@@ -1264,11 +1264,11 @@
   "stage": 13
  },
  "kylling": {
-  "parse": "k:k y:y ll:l i:i ng:ng",
+  "parse": "k:k y:y ll:l i:e ng:ng",
   "stage": 13
  },
  "kyllingen": {
-  "parse": "k:k y:y ll:l i:i ng:ng e:ə n:n",
+  "parse": "k:k y:y ll:l i:e ng:ng e:ə n:n",
   "stage": 13
  },
  "vinger": {
@@ -5305,7 +5305,7 @@
   "stage": 7
  },
  "dødningehånd": {
-  "parse": "d:d ø:ø d:ð n:n i:i ng:ng e:ə + h:h å:å nd:n",
+  "parse": "d:d ø:ø d:ð n:n i:e ng:ng e:ə + h:h å:å nd:n",
   "stage": 17
  },
  "dårligt": {

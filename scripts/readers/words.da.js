@@ -54,7 +54,7 @@ const WORDS = [
 const NAMES = ['Mia', 'Leo', 'Omar', 'Lea', 'Mis', 'Nina', 'Noa', 'Nana', 'Bo', 'Ali', 'Vera', 'Fia', 'Musa', 'Pia', 'Adam', 'Oda', 'Ida', 'Jonas', 'Maja', 'Frida', 'Alma', 'Klara', 'Malte', 'Stine', 'Sofie', 'Storm', 'Selma',
   'Ella', 'Otto', 'Emma', 'Anna', 'Viggo', 'Amir', 'Karla', 'Amina'];
 
-const PARSES = {
+const PARSES = { 'kylling': 'k:k y:y ll:l i:e ng:ng', 'kyllingen': 'k:k y:y ll:l i:e ng:ng e:ə n:n', 'dødningehånd': 'd:d ø:ø d:ð n:n i:e ng:ng e:ə + h:h å:å nd:n',
   ida: 'i:i d:d a:a', oda: 'o:o d:d a:a', adam: 'a:a d:d a:a m:m', frida: 'f:f r:r i:i d:d a:a',
   zebra: 'z:s e:e b:b r:r a:a', ligner: 'l:l i:i g:- n:n e:ə r:r', bold: 'b:b o:å l:l d:d', hende: 'h:h e:e nd:n e:ə',
 };

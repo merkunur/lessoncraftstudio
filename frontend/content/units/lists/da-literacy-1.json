@@ -609,7 +609,7 @@
      "types": [
       "G1-170"
      ],
-     "title": "Ord på to stavelser: kane, næse og lime",
+     "title": "Ord på to stavelser: kane, næse og pose",
      "line": "DAN.2.K1 DAN.2.O1"
     },
     {
@@ -622,7 +622,9 @@
     },
     {
      "point": "1:vowel-letter-two-sounds",
-     "needs": "da-literacy-1",
+     "types": [
+      "G1-184"
+     ],
      "title": "Is og fisk: ét bogstav, to lyde",
      "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
     },
@@ -657,7 +659,9 @@
    "points": [
     {
      "point": "1:soft-d",
-     "needs": "da-literacy-2",
+     "types": [
+      "G1-183"
+     ],
      "title": "Mad, rød og gade: det bløde d",
      "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
     },
@@ -986,7 +990,7 @@
      "types": [
       "G1-747"
      ],
-     "title": "Læsetricks: lyd for lyd, læs igen, se på billedet",
+     "title": "Læsetricks: lyd for lyd, prøv en anden vokallyd, læs igen",
      "line": "DAN.2.K1 DAN.2.O1"
     },
     {

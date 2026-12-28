@@ -10340,6 +10340,26 @@
    ],
    "by": "authored"
   },
+  "2:present-tense-r": {
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:verb-stem-ending": {
    "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
    "by": "authored"

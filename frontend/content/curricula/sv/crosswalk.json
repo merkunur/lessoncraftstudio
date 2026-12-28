@@ -9118,6 +9118,10 @@
    ],
    "by": "authored"
   },
+  "2:present-tense-r": {
+   "none": "a point of Danish spelling: the r of the present tense that is not heard after -re (hun kører, at køre)",
+   "by": "authored"
+  },
   "2:verb-stem-ending": {
    "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
    "by": "authored"

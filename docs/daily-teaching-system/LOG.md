@@ -2987,6 +2987,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-28: THE HOLIDAY RUN STARTS (Danish; the programs of it, es, pt)
+- Curriculum da complete: preschool plan of 2018, kristendomskundskab, uddannelse og job added; years corrected by the school act; the orders of 2024 checked at the source: unchanged and in force.
+- All year lists of 0. to 3. klasse planned in one night by three agents one after the other (dansk 71 units, matematik 63, world 76): about 25 minutes each, with the Norwegian year as the closest model.
+- Units, checks, substitute lessons, curriculum pages, readers, teacher pages open for da, it, es, pt; Danish strings complete, the others are drafts with a native pass owed. The seven finished languages byte-identical.
+- First 60 Danish readers: reviewed (23 must, 32 should, all with replacement), fix round running.
+- Lesson: a pronunciation list with several entries for a word let two wrong sounds through (hul, kul are said with å); the audit must name a word whose sound is only one of several.
+
 ## 2026-12-22 (5) — PARALLEL ROUND 6 (small release; pages, curricula)
 - Live pages: Swedish NO/SO/idrott åk 1 (yfz, 765) and åk 3 (yhb, 915); French CE1 français (yib, 945) uploading. Printed-only list and page index brought up to date (300 pages had said "play").
 - German unit pages showed "{L} Angebote in {W} Wochen" raw in 125 descriptions: assemble.js now fills them, gate P1 refuses any unfilled placeholder.

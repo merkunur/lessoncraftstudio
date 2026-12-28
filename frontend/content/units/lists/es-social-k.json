@@ -1,0 +1,267 @@
+{
+ "$comment": "3.º de preescolar, Ética, naturaleza y sociedades: the Mexican year authored 2026-12-28 on the Programa Sintético de la Fase 2 (2022). See docs/daily-teaching-system/year/YEAR-ADAPT.es.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines es/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "esk-eti-nos-llevamos",
+   "slug": "convivencia-en-preescolar-3",
+   "title": "Así convivimos en el salón",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Convivencia y reglas del salón en preescolar",
+   "metaDescription": "Convivencia en 3.º de preescolar: {L} lecciones en {W} semanas sobre acuerdos del salón, turnos, justicia, desacuerdos y formas distintas de ser.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:class-rules",
+     "types": [
+      "K-712"
+     ],
+     "title": "Los acuerdos de nuestro salón",
+     "line": "F2.ENS.8.GP3.1 F2.ENS.7.GP3.1"
+    },
+    {
+     "point": "K:everyone-learns-their-way",
+     "types": [
+      "K-852"
+     ],
+     "title": "Cada quien es a su manera",
+     "line": "F2.ENS.7.GP3.1"
+    },
+    {
+     "point": "K:solve-a-toy-problem",
+     "types": [
+      "K-873"
+     ],
+     "title": "Dos niños y un juguete",
+     "line": "F2.ENS.8.GP3.2 F2.HC.4.GP3.3"
+    },
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "title": "¿Es justo para todas y todos?",
+     "line": "F2.ENS.6.GP3.3 F2.ENS.8.GP3.1"
+    }
+   ]
+  },
+  {
+   "id": "esk-eti-patria",
+   "slug": "fiestas-patrias-y-bandera-preescolar",
+   "title": "La bandera y las fiestas de México",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Fiestas patrias y bandera en preescolar: fichas",
+   "metaDescription": "Bandera y fiestas de México en 3.º de preescolar: {L} lecciones en {W} semanas sobre símbolos patrios, 16 de septiembre, otras fiestas, cantos y bailes.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:our-flag",
+     "types": [
+      "K-719"
+     ],
+     "title": "La bandera de México",
+     "line": "F2.ENS.3.GP3.3"
+    },
+    {
+     "point": "P:our-flag",
+     "types": [
+      "K-156"
+     ],
+     "title": "El águila, el nopal y el himno: ¿cuándo y cómo?",
+     "line": "F2.ENS.3.GP3.3"
+    },
+    {
+     "point": "K:constitution-day",
+     "types": [
+      "K-528"
+     ],
+     "title": "El 16 de septiembre: la fiesta de la Independencia",
+     "line": "F2.ENS.3.GP3.1 F2.ENS.3.GP3.3"
+    },
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "title": "Fiestas de noviembre a febrero: quien la celebra cuenta",
+     "line": "F2.ENS.3.GP3.4 F2.ENS.3.GP3.1"
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "types": [
+      "K-791"
+     ],
+     "title": "Cantos y bailes de varios lugares de México",
+     "line": "F2.ENS.3.GP3.2"
+    }
+   ]
+  },
+  {
+   "id": "esk-eti-familia",
+   "slug": "mi-familia-y-mi-historia-preescolar",
+   "title": "Familias, casas e historias",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "La familia y mi historia en preescolar: fichas",
+   "metaDescription": "Familias, casas e historia en 3.º de preescolar: {L} lecciones en {W} semanas sobre familias distintas, costumbres, casas y cómo cambia la vida.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:family",
+     "types": [
+      "K-370",
+      "K-375"
+     ],
+     "title": "Palabras de la familia",
+     "line": "F2.ENS.7.GP3.2"
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "title": "Muchas familias, todas valen",
+     "line": "F2.ENS.7.GP3.2"
+    },
+    {
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
+     ],
+     "title": "En esta casa lo hacemos así",
+     "line": "F2.ENS.7.GP3.2 F2.HC.1.GP3.1"
+    },
+    {
+     "point": "K:very-long-ago",
+     "types": [
+      "K-095"
+     ],
+     "title": "¿Qué pasó antes? La historia de una familia en objetos",
+     "line": "F2.ENS.4.GP3.1"
+    },
+    {
+     "point": "K:homes-near-school",
+     "types": [
+      "K-292"
+     ],
+     "title": "Casas distintas, materiales de la naturaleza",
+     "line": "F2.ENS.2.GP3.2"
+    },
+    {
+     "point": "K:our-place-long-ago",
+     "types": [
+      "K-105"
+     ],
+     "title": "La plaza, antes y ahora",
+     "line": "F2.ENS.4.GP3.2 F2.ENS.3.GP3.1"
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "title": "Antes y ahora: la misma tarea",
+     "line": "F2.ENS.4.GP3.2"
+    }
+   ]
+  },
+  {
+   "id": "esk-eti-comunidad",
+   "slug": "mi-comunidad-y-sus-trabajos-preescolar",
+   "title": "Mi comunidad: trabajos y servicios",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "La comunidad y sus trabajos: fichas de preescolar",
+   "metaDescription": "La comunidad en 3.º de preescolar: {L} lecciones en {W} semanas sobre oficios, servicios, mi calle, la visita a un lugar cercano y cómo ayudar.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:visit-nearby",
+     "types": [
+      "K-173"
+     ],
+     "title": "Visitamos un lugar cerca de la escuela",
+     "line": "F2.ENS.5.GP3.1 F2.ENS.3.GP3.1"
+    },
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "title": "Las profesiones y sus herramientas",
+     "line": "F2.SPC.9.GP3.3 F2.ENS.5.GP3.1"
+    },
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "title": "Mi calle: ¿qué tiene y qué le falta?",
+     "line": "F2.ENS.1.GP3.3 F2.SPC.5.GP3.3"
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "title": "¿Y si ayudamos así?",
+     "line": "F2.ENS.5.GP3.2 F2.HC.5.GP3.3"
+    }
+   ]
+  },
+  {
+   "id": "esk-eti-derechos",
+   "slug": "derechos-de-las-ninas-y-los-ninos-preescolar",
+   "title": "Derechos de niñas y niños",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Derechos de niñas y niños en preescolar: fichas",
+   "metaDescription": "Los derechos de niñas y niños en 3.º de preescolar: {L} lecciones en {W} semanas para reconocerlos, contarlos con dibujos, votar y respetarlos entre todos.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751"
+     ],
+     "title": "Tengo derechos, como todas las niñas y los niños",
+     "line": "F2.ENS.6.GP3.1"
+    },
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-142"
+     ],
+     "title": "Nuestro cartel de los derechos",
+     "line": "F2.ENS.6.GP3.2 F2.ENS.6.GP3.1"
+    },
+    {
+     "point": "K:class-vote",
+     "types": [
+      "K-726"
+     ],
+     "title": "Votamos: ¿qué libro leemos?",
+     "line": "F2.ENS.6.GP3.1 F2.ENS.8.GP3.1"
+    },
+    {
+     "point": "K:things-for-everyone",
+     "types": [
+      "K-103"
+     ],
+     "title": "Colores, juegos y trabajos para todas y todos",
+     "line": "F2.ENS.8.GP3.1 F2.ENS.7.GP3.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "esk-eti-nos-llevamos",
+   "esk-eti-patria",
+   "esk-eti-familia",
+   "esk-eti-comunidad",
+   "esk-eti-derechos"
+  ]
+ }
+}

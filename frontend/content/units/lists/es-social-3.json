@@ -1,0 +1,461 @@
+{
+ "$comment": "3.º de primaria, Ética, naturaleza y sociedades: the Mexican year authored 2026-12-28 on the Programa Sintético de la Fase 4 (2022). See docs/daily-teaching-system/year/YEAR-ADAPT.es.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines es/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "es3-eti-mapa",
+   "slug": "mi-entidad-en-el-mapa-tercer-grado",
+   "title": "Mi entidad en el mapa de México",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Mi entidad en el mapa de México: tercer grado",
+   "metaDescription": "Mi entidad en 3.º de primaria: {L} lecciones en {W} semanas con las 32 entidades, plano y escala, relieve, vivir con la tierra y una ficha de mi estado.",
+   "weeks": 7,
+   "points": [
+    {
+     "point": "3:map-scale",
+     "types": [
+      "G3-729"
+     ],
+     "title": "Del plano al territorio: simbología y escala",
+     "line": "F4.ENS.1.G3.1 F4.ENS.2.G3.1"
+    },
+    {
+     "point": "3:dutch-provinces",
+     "types": [
+      "G3-071"
+     ],
+     "title": "Las 32 entidades de México",
+     "line": "F4.ENS.6.G3.2"
+    },
+    {
+     "point": "3:our-district",
+     "types": [
+      "G3-413"
+     ],
+     "title": "Mi municipio dentro de mi estado",
+     "line": "F4.ENS.6.G3.2"
+    },
+    {
+     "point": "3:landscape-types-of-sweden",
+     "types": [
+      "G3-042"
+     ],
+     "title": "Sierra, desierto, costa y selva: el relieve de México",
+     "line": "F4.ENS.6.G3.1"
+    },
+    {
+     "point": "3:my-state-profile",
+     "needs": "es-social-n3",
+     "title": "La ficha de mi entidad",
+     "line": "F4.ENS.6.G3.1 F4.ENS.9.G3.1 F4.ENS.9.G3.2"
+    },
+    {
+     "point": "3:cause-effect-history",
+     "types": [
+      "G3-628"
+     ],
+     "title": "¿Por qué cambió este lugar?",
+     "line": "F4.ENS.6.G3.3 F4.HC.11.G3.1"
+    },
+    {
+     "point": "3:living-with-the-land",
+     "types": [
+      "G3-795"
+     ],
+     "title": "Vivir con la tierra: tres comunidades",
+     "line": "F4.ENS.2.G3.2 F4.ENS.2.G3.3"
+    }
+   ]
+  },
+  {
+   "id": "es3-eti-ecosistemas",
+   "slug": "ecosistemas-milpa-y-chinampa-tercer-grado",
+   "title": "Ecosistemas: vivir sin acabárnoslos",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Ecosistemas, milpa y chinampa en tercer grado",
+   "metaDescription": "Ecosistemas en 3.º de primaria: {L} lecciones en {W} semanas para comparar lugares, conocer milpa y chinampa y defender un ambiente sano.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:compare-habitats",
+     "types": [
+      "G3-714"
+     ],
+     "title": "Comparo ecosistemas de mi región",
+     "line": "F4.ENS.1.G3.2"
+    },
+    {
+     "point": "3:forest-food-web",
+     "types": [
+      "G3-713"
+     ],
+     "title": "La red del bosque: todo se sostiene",
+     "line": "F4.ENS.1.G3.3 F4.ENS.1.G3.4"
+    },
+    {
+     "point": "3:habitat-change",
+     "types": [
+      "G3-601"
+     ],
+     "title": "Una carretera por el humedal: ¿qué hacemos?",
+     "line": "F4.ENS.1.G3.4 F4.ENS.4.G3.1 F4.ENS.4.G3.2 F4.ENS.1.G3.5"
+    },
+    {
+     "point": "3:milpa-and-chinampa",
+     "needs": "es-social-n4",
+     "title": "La milpa y la chinampa: sembrar con la naturaleza",
+     "line": "F4.ENS.3.G3.1 F4.ENS.3.G3.2 F4.ENS.6.G3.4 F4.SPC.6.G3.2"
+    },
+    {
+     "point": "3:adapt-or-modify",
+     "types": [
+      "G3-965"
+     ],
+     "title": "Me adapto o cambio el lugar",
+     "line": "F4.ENS.3.G3.1 F4.ENS.2.G3.2"
+    },
+    {
+     "point": "3:human-rights-why",
+     "types": [
+      "G3-036"
+     ],
+     "title": "Derecho a la salud y a un ambiente sano",
+     "line": "F4.ENS.3.G3.3"
+    }
+   ]
+  },
+  {
+   "id": "es3-eti-prevencion",
+   "slug": "prevencion-de-desastres-tercer-grado",
+   "title": "Estar listos: prevención en mi comunidad",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Prevención de desastres en tercer grado: mapas",
+   "metaDescription": "Prevención en 3.º de primaria: {L} lecciones en {W} semanas sobre fuentes de un desastre, zonas seguras, albergues, rutas en el croquis y plan familiar.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:three-sources-ask-answer",
+     "types": [
+      "G3-800"
+     ],
+     "title": "Tres fuentes sobre un sismo",
+     "line": "F4.ENS.5.G3.1"
+    },
+    {
+     "point": "3:weather-problem",
+     "types": [
+      "G3-592"
+     ],
+     "title": "Llueve muy fuerte en la colonia: ¿cuál es el problema?",
+     "line": "F4.ENS.5.G3.4 F4.ENS.5.G3.2"
+    },
+    {
+     "point": "3:safe-zones-and-shelters-map",
+     "needs": "es-social-n5",
+     "title": "Zona segura, ruta y refugio en el mapa",
+     "line": "F4.ENS.5.G3.3 F4.ENS.5.G3.2"
+    },
+    {
+     "point": "3:fire-escape-plan",
+     "types": [
+      "G3-607"
+     ],
+     "title": "El plan de mi familia: salidas y mochila",
+     "line": "F4.ENS.5.G3.4 F4.ENS.5.G3.3"
+    }
+   ]
+  },
+  {
+   "id": "es3-eti-pueblos",
+   "slug": "pueblos-antiguos-de-mexico-tercer-grado",
+   "title": "Antes de 1519: ¿cómo lo sabemos?",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Pueblos antiguos de México en tercer grado",
+   "metaDescription": "Pueblos antiguos en 3.º de primaria: {L} lecciones en {W} semanas para distinguir fuentes, ubicar a olmecas, mayas y mexicas, leer fechas y un códice.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:primary-secondary",
+     "types": [
+      "G3-735"
+     ],
+     "title": "¿Qué huella nos dejaron?",
+     "line": "F4.ENS.8.G3.1"
+    },
+    {
+     "point": "3:museum-and-archive",
+     "types": [
+      "G3-417"
+     ],
+     "title": "Museo, archivo o zona arqueológica",
+     "line": "F4.ENS.8.G3.1"
+    },
+    {
+     "point": "3:ancient-peoples-on-the-map",
+     "needs": "es-social-n6",
+     "title": "¿Quiénes vivían dónde? Mapa de pueblos antiguos",
+     "line": "F4.ENS.8.G3.1 F4.ENS.8.G3.2"
+    },
+    {
+     "point": "3:timeline-thousands-of-years",
+     "types": [
+      "G3-232"
+     ],
+     "title": "Antes y después de Cristo: leer fechas",
+     "line": "F4.ENS.8.G3.1"
+    },
+    {
+     "point": "3:finnish-rock-paintings",
+     "types": [
+      "G3-188"
+     ],
+     "title": "Leo una página de un códice",
+     "line": "F4.ENS.8.G3.1 F4.ENS.8.G3.2"
+    }
+   ]
+  },
+  {
+   "id": "es3-eti-vida-antigua",
+   "slug": "vida-en-el-mexico-antiguo-tercer-grado",
+   "title": "Así vivían: vida diaria en el México antiguo",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Vida diaria en el México antiguo, tercer grado",
+   "metaDescription": "México antiguo en 3.º de primaria: {L} lecciones en {W} semanas sobre el origen del maíz, un día en Tenochtitlan, relatos y quién gobernaba.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:stone-age",
+     "types": [
+      "G3-734"
+     ],
+     "title": "De cazar a sembrar: cómo empezó el maíz",
+     "line": "F4.ENS.8.G3.2"
+    },
+    {
+     "point": "3:daily-life-in-an-ancient-city",
+     "needs": "es-social-n7",
+     "title": "Un día en Tenochtitlan",
+     "line": "F4.ENS.8.G3.2"
+    },
+    {
+     "point": "3:norse-and-greek-gods",
+     "types": [
+      "G3-236"
+     ],
+     "title": "Aire, agua, suelo y Sol en relatos y cantos",
+     "line": "F4.SPC.5.G3.3"
+    },
+    {
+     "point": "3:double-timeline",
+     "types": [
+      "G3-860"
+     ],
+     "title": "Pakal, Ocho Venado y Nezahualcóyotl: ¿quién vivió cuándo?",
+     "line": "F4.ENS.8.G3.3"
+    },
+    {
+     "point": "3:who-governed-before",
+     "needs": "es-social-n8",
+     "title": "¿Quién gobernaba antes?",
+     "line": "F4.ENS.15.G3.2"
+    }
+   ]
+  },
+  {
+   "id": "es3-eti-culturas",
+   "slug": "diversidad-cultural-de-mexico-tercer-grado",
+   "title": "México, muchas culturas",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Diversidad cultural de México en tercer grado",
+   "metaDescription": "Diversidad cultural en 3.º de primaria: {L} lecciones en {W} semanas sobre aportaciones, celebraciones, investigar una costumbre y símbolos del lugar.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:people-goods-ideas-move",
+     "types": [
+      "G3-967"
+     ],
+     "title": "¿Quién nos lo trajo? Aportaciones de muchas personas",
+     "line": "F4.ENS.7.G3.1"
+    },
+    {
+     "point": "3:cultural-celebrations",
+     "types": [
+      "G3-891"
+     ],
+     "title": "Celebraciones: por qué importan a quien las vive",
+     "line": "F4.ENS.7.G3.2"
+    },
+    {
+     "point": "3:research-customs-and-food",
+     "types": [
+      "G3-207"
+     ],
+     "title": "Investigo una costumbre de mi comunidad",
+     "line": "F4.ENS.7.G3.2 F4.HC.1.G3.1"
+    },
+    {
+     "point": "3:festivals-religions",
+     "types": [
+      "G3-710"
+     ],
+     "title": "Todas las culturas valen lo mismo",
+     "line": "F4.ENS.7.G3.3"
+    },
+    {
+     "point": "3:what-our-place-remembers",
+     "types": [
+      "G3-201"
+     ],
+     "title": "Escudo, estatua, nombre de calle: símbolos de mi lugar",
+     "line": "F4.ENS.9.G3.1 F4.ENS.9.G3.2 F4.HC.11.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-eti-convivir",
+   "slug": "derechos-e-igualdad-tercer-grado",
+   "title": "Derechos, igualdad y justicia",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Derechos e igualdad en tercer grado: fichas",
+   "metaDescription": "Derechos e igualdad en 3.º de primaria: {L} lecciones en {W} semanas sobre necesidades, instituciones, discriminación, trato igualitario, trabajos y tareas.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:childrens-rights",
+     "types": [
+      "G3-708"
+     ],
+     "title": "Necesidades y derechos: ¿cuál es cuál?",
+     "line": "F4.ENS.13.G3.1"
+    },
+    {
+     "point": "3:who-helps-in-society",
+     "types": [
+      "G3-238"
+     ],
+     "title": "¿A quién le toca? Instituciones que ayudan",
+     "line": "F4.ENS.13.G3.2"
+    },
+    {
+     "point": "3:being-left-out",
+     "types": [
+      "G3-091"
+     ],
+     "title": "Eso es discriminar",
+     "line": "F4.ENS.12.G3.1"
+    },
+    {
+     "point": "3:human-dignity",
+     "types": [
+      "G3-100"
+     ],
+     "title": "Trato igualitario: así sí",
+     "line": "F4.ENS.12.G3.2"
+    },
+    {
+     "point": "3:the-three-words-together",
+     "types": [
+      "G3-135"
+     ],
+     "title": "Igualdad, justicia y responsabilidad",
+     "line": "F4.ENS.16.G3.2"
+    },
+    {
+     "point": "3:jobs-for-everyone",
+     "types": [
+      "G3-429"
+     ],
+     "title": "Todos los trabajos, para mujeres y hombres",
+     "line": "F4.ENS.18.G3.1 F4.ENS.18.G3.3"
+    },
+    {
+     "point": "3:pictures-and-norms",
+     "types": [
+      "G3-011"
+     ],
+     "title": "¿Quién usa la cancha? Contamos y cambiamos",
+     "line": "F4.ENS.18.G3.2 F4.ENS.18.G3.3"
+    },
+    {
+     "point": "3:washboard-to-machine",
+     "types": [
+      "G3-426"
+     ],
+     "title": "Lavar la ropa: antes, ahora y quién lo hace",
+     "line": "F4.HC.7.G3.1 F4.ENS.18.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-eti-decidir",
+   "slug": "democracia-y-gobierno-tercer-grado",
+   "title": "Decidimos y trabajamos juntos",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Democracia y gobierno en tercer grado: fichas",
+   "metaDescription": "Democracia en 3.º de primaria: {L} lecciones en {W} semanas sobre el ayuntamiento, voto secreto, acuerdos justos, tequio y puntos de vista distintos.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:mayor-and-council",
+     "types": [
+      "G3-415"
+     ],
+     "title": "¿Qué hace el ayuntamiento?",
+     "line": "F4.ENS.15.G3.1 F4.ENS.11.G3.2"
+    },
+    {
+     "point": "3:deciding-together",
+     "types": [
+      "G3-629"
+     ],
+     "title": "Decidimos juntos y con justicia",
+     "line": "F4.ENS.16.G3.1"
+    },
+    {
+     "point": "3:ways-to-decide",
+     "types": [
+      "G3-709"
+     ],
+     "title": "Elegimos: voto libre y secreto",
+     "line": "F4.ENS.16.G3.1 F4.ENS.15.G3.1"
+    },
+    {
+     "point": "3:working-together-benefits-challenges",
+     "types": [
+      "G3-788"
+     ],
+     "title": "Tequio, faena y mano vuelta: trabajar juntos",
+     "line": "F4.ENS.11.G3.1 F4.ENS.11.G3.2"
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "types": [
+      "G3-789"
+     ],
+     "title": "La misma plaza, ideas distintas",
+     "line": "F4.ENS.14.G3.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "es3-eti-mapa",
+   "es3-eti-ecosistemas",
+   "es3-eti-prevencion",
+   "es3-eti-pueblos",
+   "es3-eti-vida-antigua",
+   "es3-eti-culturas",
+   "es3-eti-convivir",
+   "es3-eti-decidir"
+  ]
+ }
+}

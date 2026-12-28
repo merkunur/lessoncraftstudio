@@ -1,0 +1,381 @@
+{
+ "$comment": "2.º de primaria, Ética, naturaleza y sociedades: the Mexican year authored 2026-12-28 on the Programa Sintético de la Fase 3 (2022). See docs/daily-teaching-system/year/YEAR-ADAPT.es.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines es/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "es2-eti-lugar",
+   "slug": "mi-lugar-en-el-mapa-segundo-grado",
+   "title": "Mi lugar: croquis, mapa y cambios",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Mi lugar en el mapa, segundo grado: croquis",
+   "metaDescription": "Mi lugar en 2.º de primaria: {L} lecciones en {W} semanas con croquis, un plano con simbología, cambios del lugar, la vida en común y problemas que resolvemos.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:my-mental-map",
+     "types": [
+      "G2-034"
+     ],
+     "title": "El croquis que tengo en la cabeza",
+     "line": "F3.ENS.1.G2.2"
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ],
+     "title": "Un plano con simbología y una ruta",
+     "line": "F3.ENS.1.G2.2"
+    },
+    {
+     "point": "2:places-change",
+     "types": [
+      "G2-618"
+     ],
+     "title": "El mismo lugar, antes y ahora",
+     "line": "F3.ENS.1.G2.2 F3.ENS.4.G2.1"
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "types": [
+      "G2-757"
+     ],
+     "title": "Juntas y juntos podemos: vivir en comunidad",
+     "line": "F3.HC.1.G2.1 F3.HC.2.G2.2 F3.HC.15.G2.2"
+    },
+    {
+     "point": "2:service-to-community",
+     "types": [
+      "G2-823"
+     ],
+     "title": "Un problema de mi comunidad y qué hacemos",
+     "line": "F3.HC.1.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-eti-naturaleza",
+   "slug": "somos-parte-de-la-naturaleza-segundo-grado",
+   "title": "Somos parte de la naturaleza",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Somos parte de la naturaleza, segundo grado",
+   "metaDescription": "La naturaleza y nosotros en 2.º de primaria: {L} lecciones en {W} semanas para leer un paisaje, registrar lo que veo y siento y saber quién necesita a quién.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:natural-cultural-landscape",
+     "types": [
+      "G2-753"
+     ],
+     "title": "¿Lo hizo la naturaleza o la gente?",
+     "line": "F3.ENS.1.G2.1 F3.ENS.3.G2.1"
+    },
+    {
+     "point": "2:people-change-the-land",
+     "types": [
+      "G2-886"
+     ],
+     "title": "Cambiamos el suelo: ¿qué ganamos, qué perdemos?",
+     "line": "F3.ENS.3.G2.1"
+    },
+    {
+     "point": "1:feel-nature",
+     "types": [
+      "G2-081"
+     ],
+     "title": "Mi cuaderno de naturaleza: veo y siento",
+     "line": "F3.ENS.2.G2.1 F3.ENS.2.G2.2"
+    },
+    {
+     "point": "2:forest-species-hunt",
+     "types": [
+      "G2-742"
+     ],
+     "title": "Busco especies: árbol, planta, animal, hongo",
+     "line": "F3.ENS.2.G2.1 F3.SPC.3.G2.2"
+    },
+    {
+     "point": "2:relations-between-living-things",
+     "types": [
+      "G2-068"
+     ],
+     "title": "¿Quién necesita a quién?",
+     "line": "F3.ENS.2.G2.1 F3.ENS.2.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-eti-derechos",
+   "slug": "derechos-y-respeto-segundo-grado",
+   "title": "Derechos, igualdad y quién me cuida",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Derechos e igualdad en segundo grado: fichas",
+   "metaDescription": "Derechos e igualdad en 2.º de primaria: {L} lecciones en {W} semanas sobre quién protege mis derechos, familias distintas, estereotipos, trato justo y ayuda.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "2:government-services",
+     "types": [
+      "G2-617"
+     ],
+     "title": "¿Quién protege mis derechos?",
+     "line": "F3.ENS.6.G2.1"
+    },
+    {
+     "point": "2:when-a-right-is-broken",
+     "types": [
+      "G2-138"
+     ],
+     "title": "Un derecho no se cumplió: ¿a quién le digo?",
+     "line": "F3.ENS.6.G2.1 F3.HC.16.G2.2"
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "G1-093"
+     ],
+     "title": "Familias distintas, el mismo cariño",
+     "line": "F3.ENS.10.G2.1 F3.ENS.10.G2.2"
+    },
+    {
+     "point": "2:who-helps-me-choose",
+     "types": [
+      "G2-606"
+     ],
+     "title": "Me cuidan y cuido: ¿a quién le toca?",
+     "line": "F3.ENS.9.G2.1 F3.ENS.5.G2.1"
+    },
+    {
+     "point": "1:bodies-of-girls-and-boys",
+     "types": [
+      "G1-096"
+     ],
+     "title": "¿Cosas de niñas, cosas de niños?",
+     "line": "F3.ENS.15.G2.1 F3.ENS.15.G2.2"
+    },
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "title": "Eso no es justo: ¿qué hago?",
+     "line": "F3.ENS.7.G2.1 F3.ENS.7.G2.2 F3.ENS.15.G2.3"
+    },
+    {
+     "point": "2:strangers-and-unsafe-situations",
+     "types": [
+      "G2-813"
+     ],
+     "title": "Digo que no y busco ayuda",
+     "line": "F3.ENS.8.G2.1 F3.SPC.1.G2.3"
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ],
+     "title": "En internet: ¿qué pido, qué comparto?",
+     "line": "F3.ENS.9.G2.2 F3.ENS.8.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-eti-acuerdos",
+   "slug": "acuerdos-votar-y-autoridades-segundo-grado",
+   "title": "Acordamos, votamos, cumplimos",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Acuerdos, votos y autoridades en segundo grado",
+   "metaDescription": "Acuerdos y convivencia en 2.º de primaria: {L} lecciones en {W} semanas con reglas del grupo, votación, minoría, leyes de la comunidad y presidencia municipal.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:class-agreement",
+     "types": [
+      "G2-614"
+     ],
+     "title": "Tu idea y mi idea: acuerdo del grupo",
+     "line": "F3.ENS.12.G2.1 F3.ENS.11.G2.2"
+    },
+    {
+     "point": "2:majority-decides-vote",
+     "types": [
+      "G2-747"
+     ],
+     "title": "La mayoría decide, ¿y los demás?",
+     "line": "F3.ENS.12.G2.1 F3.ENS.11.G2.2"
+    },
+    {
+     "point": "2:community-laws",
+     "types": [
+      "G2-615"
+     ],
+     "title": "Leyes de mi comunidad: ¿qué problema evitan?",
+     "line": "F3.ENS.12.G2.2 F3.ENS.13.G2.1"
+    },
+    {
+     "point": "2:mayor-governor-president",
+     "types": [
+      "G2-822"
+     ],
+     "title": "Presidenta municipal, gobernador, presidenta",
+     "line": "F3.ENS.13.G2.1"
+    },
+    {
+     "point": "2:promise-and-trust",
+     "types": [
+      "G2-125"
+     ],
+     "title": "Prometo y cumplo",
+     "line": "F3.ENS.14.G2.2 F3.ENS.12.G2.2"
+    },
+    {
+     "point": "2:stop-think-choose",
+     "types": [
+      "G2-611"
+     ],
+     "title": "Paro, pienso y elijo",
+     "line": "F3.ENS.14.G2.1 F3.ENS.14.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-eti-historia",
+   "slug": "como-ha-cambiado-la-vida-segundo-grado",
+   "title": "Abuelos, padres y yo",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Cambios en la vida cotidiana: segundo grado",
+   "metaDescription": "Historia de la comunidad en 2.º de primaria: {L} lecciones en {W} semanas con línea del tiempo, tres generaciones, fotos, escuela, transportes y dinero.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "2:past-present-future",
+     "types": [
+      "G2-911"
+     ],
+     "title": "Antes, ahora y después",
+     "line": "F3.ENS.4.G2.1 F3.HC.4.G2.1"
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-912"
+     ],
+     "title": "Una línea del tiempo de tres generaciones",
+     "line": "F3.ENS.16.G2.2 F3.HC.4.G2.1"
+    },
+    {
+     "point": "2:home-in-the-1960s",
+     "types": [
+      "G2-139"
+     ],
+     "title": "Una casa de los años sesenta",
+     "line": "F3.ENS.16.G2.2"
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "title": "Preguntas a una foto antigua",
+     "line": "F3.ENS.17.G2.1"
+    },
+    {
+     "point": "2:school-hundred-years-ago",
+     "types": [
+      "G2-033"
+     ],
+     "title": "La escuela hace cien años",
+     "line": "F3.ENS.17.G2.1"
+    },
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ],
+     "title": "Mensajes, viajes y trabajo: antes y ahora",
+     "line": "F3.ENS.17.G2.1"
+    },
+    {
+     "point": "2:money-then-now",
+     "types": [
+      "G2-754"
+     ],
+     "title": "Del cacao al celular: cómo hemos pagado",
+     "line": "F3.ENS.17.G2.1"
+    },
+    {
+     "point": "2:why-town-changed",
+     "types": [
+      "G2-626"
+     ],
+     "title": "¿Por qué creció el pueblo?",
+     "line": "F3.ENS.17.G2.1 F3.ENS.1.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-eti-migrar",
+   "slug": "simbolos-costumbres-y-migracion-segundo-grado",
+   "title": "Símbolos, costumbres y caminos",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Símbolos patrios y migración en segundo grado",
+   "metaDescription": "Símbolos y costumbres en 2.º de primaria: {L} lecciones en {W} semanas sobre himno, escudo y bandera, por qué migra la gente y las costumbres que comparte.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:flag-and-national-symbols",
+     "types": [
+      "G2-083"
+     ],
+     "title": "Los tres símbolos patrios",
+     "line": "F3.ENS.16.G2.1"
+    },
+    {
+     "point": "1:la-marseillaise",
+     "types": [
+      "G2-085"
+     ],
+     "title": "El Himno Nacional Mexicano: seis palabras",
+     "line": "F3.ENS.16.G2.1"
+    },
+    {
+     "point": "2:people-who-migrate",
+     "needs": "es-social-n2",
+     "title": "Se van, llegan, se quedan: personas que migran",
+     "line": "F3.ENS.18.G2.1 F3.ENS.18.G2.2"
+    },
+    {
+     "point": "2:how-things-move",
+     "types": [
+      "G2-778"
+     ],
+     "title": "¿Qué viaja y por qué? Gente, cosas, ideas",
+     "line": "F3.ENS.18.G2.2 F3.ENS.17.G2.1"
+    },
+    {
+     "point": "2:winter-traditions",
+     "types": [
+      "G2-620"
+     ],
+     "title": "Costumbres de diciembre: quien las tiene cuenta",
+     "line": "F3.HC.15.G2.1 F3.ENS.5.G2.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "es2-eti-lugar",
+   "es2-eti-naturaleza",
+   "es2-eti-derechos",
+   "es2-eti-acuerdos",
+   "es2-eti-historia",
+   "es2-eti-migrar"
+  ]
+ }
+}

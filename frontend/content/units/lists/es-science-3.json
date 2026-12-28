@@ -1,0 +1,333 @@
+{
+ "$comment": "3.º de primaria, Saberes y pensamiento científico sin matemáticas: the Mexican year authored 2026-12-28 on the Programa Sintético de la Fase 4 (2022). See docs/daily-teaching-system/year/YEAR-ADAPT.es.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines es/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "es3-sab-cuerpo",
+   "slug": "sistema-locomotor-tercer-grado",
+   "title": "Huesos, músculos y cuidado del cuerpo",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "El sistema locomotor en tercer grado: fichas",
+   "metaDescription": "Sistema locomotor en 3.º de primaria: {L} lecciones en {W} semanas sobre huesos, músculos, postura, primeros auxilios y respeto a todos los cuerpos.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:skeleton-muscles",
+     "types": [
+      "G3-215"
+     ],
+     "title": "Huesos y músculos: sostener, proteger, mover",
+     "line": "F4.SPC.1.G3.1"
+    },
+    {
+     "point": "3:model-of-an-arm",
+     "types": [
+      "G3-123"
+     ],
+     "title": "Construyo un brazo que se dobla",
+     "line": "F4.SPC.1.G3.2"
+    },
+    {
+     "point": "3:first-aid-small-injuries",
+     "types": [
+      "G3-887"
+     ],
+     "title": "Caídas, golpes y raspones: primer paso",
+     "line": "F4.SPC.1.G3.3"
+    },
+    {
+     "point": "3:safe-bicycle",
+     "types": [
+      "G3-731"
+     ],
+     "title": "Bici lista, casco puesto",
+     "line": "F4.SPC.1.G3.3"
+    },
+    {
+     "point": "3:beauty-ideals",
+     "types": [
+      "G3-902"
+     ],
+     "title": "Cuerpos reales y fotos retocadas",
+     "line": "F4.SPC.2.G3.2"
+    }
+   ]
+  },
+  {
+   "id": "es3-sab-comer",
+   "slug": "plato-del-bien-comer-tercer-grado",
+   "title": "Comer bien con lo que hay cerca",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "El Plato del Bien Comer en tercer grado: fichas",
+   "metaDescription": "Alimentación en 3.º de primaria: {L} lecciones en {W} semanas con el Plato del Bien Comer, sellos, alimentos de la región y lo que necesita cada persona.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:myplate-day",
+     "types": [
+      "G3-603"
+     ],
+     "title": "El menú de un día con el Plato del Bien Comer",
+     "line": "F4.SPC.3.G3.1"
+    },
+    {
+     "point": "3:read-the-label",
+     "types": [
+      "G3-884"
+     ],
+     "title": "Leo la etiqueta: sellos y alérgenos",
+     "line": "F4.SPC.3.G3.2"
+    },
+    {
+     "point": "3:regional-food",
+     "types": [
+      "G3-431"
+     ],
+     "title": "¿De mi región o de muy lejos?",
+     "line": "F4.SPC.3.G3.2"
+    },
+    {
+     "point": "3:how-much-does-each-person-need",
+     "needs": "es-science-n6",
+     "title": "¿Cuánto necesita cada quien?",
+     "line": "F4.SPC.3.G3.3"
+    }
+   ]
+  },
+  {
+   "id": "es3-sab-animales",
+   "slug": "vertebrados-e-invertebrados-tercer-grado",
+   "title": "Animales en movimiento",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Vertebrados e invertebrados en tercer grado",
+   "metaDescription": "Animales en 3.º de primaria: {L} lecciones en {W} semanas sobre vertebrados e invertebrados, cómo se desplazan y por qué viajan o descansan.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:sort-by-what-they-have",
+     "types": [
+      "G3-120"
+     ],
+     "title": "Vertebrados e invertebrados",
+     "line": "F4.SPC.4.G3.2"
+    },
+    {
+     "point": "3:organs-that-move-animals",
+     "types": [
+      "G3-122"
+     ],
+     "title": "Pata, ala, aleta: ¿cómo se desplaza?",
+     "line": "F4.SPC.4.G3.1"
+    },
+    {
+     "point": "3:how-a-vertebrate-moves",
+     "needs": "es-science-n7",
+     "title": "Así corre, vuela o nada un vertebrado",
+     "line": "F4.SPC.4.G3.3"
+    },
+    {
+     "point": "3:migration-hibernation-dormancy",
+     "types": [
+      "G3-924"
+     ],
+     "title": "Viajar, dormir o esperar",
+     "line": "F4.SPC.4.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-sab-ecosistemas",
+   "slug": "aire-agua-suelo-y-sol-tercer-grado",
+   "title": "Aire, agua, suelo y Sol",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Aire, agua, suelo y Sol en tercer grado: fichas",
+   "metaDescription": "Aire, agua, suelo y Sol en 3.º de primaria: {L} lecciones en {W} semanas sobre suelo vivo, contaminación, litros que ahorramos, bienestar animal y un plan.",
+   "weeks": 7,
+   "points": [
+    {
+     "point": "3:energy-in-food-chains",
+     "types": [
+      "G3-925"
+     ],
+     "title": "Todo empieza con el Sol",
+     "line": "F4.SPC.5.G3.1"
+    },
+    {
+     "point": "3:life-in-the-soil",
+     "types": [
+      "G3-121"
+     ],
+     "title": "El suelo está vivo",
+     "line": "F4.SPC.5.G3.1 F4.SPC.5.G3.2"
+    },
+    {
+     "point": "3:surroundings-and-health",
+     "types": [
+      "G3-805"
+     ],
+     "title": "¿Cómo está el aire, el agua y el suelo de mi lugar?",
+     "line": "F4.SPC.5.G3.2 F4.SPC.6.G3.1"
+    },
+    {
+     "point": "3:water-pollution",
+     "types": [
+      "G3-886"
+     ],
+     "title": "¿Al drenaje o a dónde?",
+     "line": "F4.SPC.6.G3.1"
+    },
+    {
+     "point": "3:save-water",
+     "types": [
+      "G3-721"
+     ],
+     "title": "El agua se cuenta en litros",
+     "line": "F4.SPC.6.G3.3"
+    },
+    {
+     "point": "3:weigh-food-waste",
+     "types": [
+      "G3-227"
+     ],
+     "title": "¿Cuánta comida tiramos? Pesamos y comparamos",
+     "line": "F4.SPC.6.G3.3"
+    },
+    {
+     "point": "3:animal-welfare",
+     "types": [
+      "G3-085"
+     ],
+     "title": "Bienestar animal: ¿qué necesita?",
+     "line": "F4.SPC.6.G3.3"
+    },
+    {
+     "point": "3:class-environment-plan",
+     "types": [
+      "G3-228"
+     ],
+     "title": "Nuestro plan para el ambiente",
+     "line": "F4.SPC.6.G3.3 F4.ENS.2.G3.4 F4.ENS.1.G3.5"
+    }
+   ]
+  },
+  {
+   "id": "es3-sab-materiales",
+   "slug": "materiales-mezclas-y-movimiento-tercer-grado",
+   "title": "Medir, disolver, empujar",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Medir, disolver y mover: ciencias de tercer grado",
+   "metaDescription": "Materiales y movimiento en 3.º de primaria: {L} lecciones en {W} semanas para medir masa y longitud, probar qué se disuelve en agua y hacer pruebas justas.",
+   "weeks": 7,
+   "points": [
+    {
+     "point": "3:measure-mass-and-length",
+     "needs": "es-science-n8",
+     "title": "Mido y peso: masa y longitud de los materiales",
+     "line": "F4.SPC.7.G3.1 F4.SPC.7.G3.2"
+    },
+    {
+     "point": "2:dissolving",
+     "types": [
+      "G2-691"
+     ],
+     "title": "¿Qué se disuelve en el agua?",
+     "line": "F4.SPC.8.G3.1 F4.SPC.8.G3.2"
+    },
+    {
+     "point": "3:mixing-substances",
+     "types": [
+      "G3-024"
+     ],
+     "title": "¿Se mezcla o hace capas?",
+     "line": "F4.SPC.8.G3.1"
+    },
+    {
+     "point": "3:investigation",
+     "types": [
+      "G3-400"
+     ],
+     "title": "Investigo: ¿flota o se hunde?",
+     "line": "F4.SPC.7.G3.1"
+    },
+    {
+     "point": "3:which-way-does-it-move",
+     "needs": "es-science-n9",
+     "title": "¿Hacia dónde, qué tan rápido, por dónde?",
+     "line": "F4.SPC.9.G3.1"
+    },
+    {
+     "point": "3:plan-push-pull-test",
+     "types": [
+      "G3-914"
+     ],
+     "title": "Planeo una prueba: empujar y jalar",
+     "line": "F4.SPC.9.G3.2 F4.SPC.9.G3.3"
+    },
+    {
+     "point": "3:fair-test-ramp",
+     "types": [
+      "G3-219"
+     ],
+     "title": "Una rampa, tres intentos: prueba justa",
+     "line": "F4.SPC.9.G3.3"
+    }
+   ]
+  },
+  {
+   "id": "es3-sab-cielo",
+   "slug": "tierra-luna-y-sol-tercer-grado",
+   "title": "La Tierra gira, la Luna acompaña",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Tierra, Luna y Sol en tercer grado: fichas",
+   "metaDescription": "Tierra, Luna y Sol en 3.º de primaria: {L} lecciones en {W} semanas sobre rotación, traslación, estaciones, fases de la Luna y pueblos que observaron el cielo.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:models-sun-earth-moon",
+     "types": [
+      "G3-916"
+     ],
+     "title": "Rotación y traslación: Tierra y Luna",
+     "line": "F4.SPC.10.G3.1 F4.SPC.10.G3.2"
+    },
+    {
+     "point": "3:compass-and-sun",
+     "types": [
+      "G3-432"
+     ],
+     "title": "¿Dónde sale el Sol? Brújula y horizonte",
+     "line": "F4.SPC.10.G3.1 F4.ENS.1.G3.1"
+    },
+    {
+     "point": "3:why-the-seasons-change",
+     "types": [
+      "G3-082"
+     ],
+     "title": "¿Por qué cambian las estaciones?",
+     "line": "F4.SPC.10.G3.1"
+    },
+    {
+     "point": "3:watching-the-sky-in-ancient-mexico",
+     "needs": "es-science-n10",
+     "title": "Pueblos que miraban el cielo",
+     "line": "F4.SPC.10.G3.3"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "es3-sab-cuerpo",
+   "es3-sab-comer",
+   "es3-sab-animales",
+   "es3-sab-ecosistemas",
+   "es3-sab-materiales",
+   "es3-sab-cielo"
+  ]
+ }
+}

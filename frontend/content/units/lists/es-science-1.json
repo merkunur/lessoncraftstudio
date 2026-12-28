@@ -1,0 +1,425 @@
+{
+ "$comment": "1.º de primaria, Saberes y pensamiento científico sin matemáticas: the Mexican year authored 2026-12-28 on the Programa Sintético de la Fase 3 (2022). See docs/daily-teaching-system/year/YEAR-ADAPT.es.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines es/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "es1-sab-cuerpo",
+   "slug": "el-cuerpo-humano-primer-grado",
+   "title": "Mi cuerpo y cómo crece",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "El cuerpo humano en primer grado: fichas",
+   "metaDescription": "El cuerpo humano en 1.º de primaria: {L} lecciones en {W} semanas sobre partes del cuerpo, sentidos, articulaciones y cómo he crecido desde bebé hasta hoy.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:body-parts",
+     "types": [
+      "G1-356"
+     ],
+     "title": "Las partes del cuerpo",
+     "line": "F3.SPC.1.G1.1"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-357",
+      "G1-358",
+      "G1-359",
+      "G1-360",
+      "G1-361"
+     ],
+     "title": "Los cinco sentidos y sus órganos",
+     "line": "F3.SPC.1.G1.1"
+    },
+    {
+     "point": "1:joints-and-bones",
+     "types": [
+      "G1-065"
+     ],
+     "title": "Articulaciones y algunos huesos",
+     "line": "F3.SPC.1.G1.1"
+    },
+    {
+     "point": "1:my-timeline",
+     "types": [
+      "G1-756"
+     ],
+     "title": "De bebé a primer grado: así he crecido",
+     "line": "F3.SPC.1.G1.3 F3.HC.4.G1.1 F3.HC.7.G1.2 F3.ENS.10.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-sab-comer",
+   "slug": "alimentacion-saludable-primer-grado",
+   "title": "Comer bien y tomar agua",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Alimentación saludable en primer grado: fichas",
+   "metaDescription": "Alimentación saludable en 1.º de primaria: {L} lecciones en {W} semanas con grupos de alimentos, plato del bien comer, azúcar escondida y agua simple.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:food-groups",
+     "types": [
+      "G1-207"
+     ],
+     "title": "Los grupos de alimentos",
+     "line": "F3.SPC.2.G1.2 F3.HC.14.G1.2"
+    },
+    {
+     "point": "1:portion-size",
+     "types": [
+      "G1-832"
+     ],
+     "title": "Lo que comió y bebió Mateo: mi registro",
+     "line": "F3.SPC.2.G1.1"
+    },
+    {
+     "point": "1:myplate-groups",
+     "types": [
+      "G1-645"
+     ],
+     "title": "El Plato del Bien Comer",
+     "line": "F3.SPC.2.G1.2 F3.HC.14.G1.2"
+    },
+    {
+     "point": "1:find-the-added-sugar",
+     "types": [
+      "G1-833"
+     ],
+     "title": "¿Dónde hay azúcar escondida?",
+     "line": "F3.SPC.2.G1.2"
+    },
+    {
+     "point": "1:habit-to-grow",
+     "types": [
+      "G1-647"
+     ],
+     "title": "Moverme, comer bien y descansar",
+     "line": "F3.SPC.2.G1.3 F3.HC.14.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-sab-seres-vivos",
+   "slug": "animales-y-plantas-primer-grado",
+   "title": "Animales y plantas",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Animales y plantas en primer grado: fichas",
+   "metaDescription": "Animales y plantas en 1.º de primaria: {L} lecciones en {W} semanas para clasificar, observar y dibujar seres vivos, sus partes, su casa y su ciclo de vida.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:animal-classes-coverings",
+     "types": [
+      "G1-201",
+      "G1-205"
+     ],
+     "title": "Animales: grupos y cubiertas del cuerpo",
+     "line": "F3.SPC.3.G1.2"
+    },
+    {
+     "point": "1:habitats-needs",
+     "types": [
+      "G1-202",
+      "G1-206",
+      "G1-398",
+      "G1-406",
+      "G1-407"
+     ],
+     "title": "¿Dónde viven y qué comen los animales?",
+     "line": "F3.SPC.3.G1.2 F3.SPC.3.G1.1"
+    },
+    {
+     "point": "1:plant-parts",
+     "types": [
+      "G1-376"
+     ],
+     "title": "Las partes de la planta",
+     "line": "F3.SPC.3.G1.2"
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "types": [
+      "G1-764"
+     ],
+     "title": "Cada árbol con su hoja y su fruto",
+     "line": "F3.SPC.3.G1.2"
+    },
+    {
+     "point": "1:draw-what-you-observe",
+     "types": [
+      "G1-068"
+     ],
+     "title": "Dibujo como científica: observo una hormiga",
+     "line": "F3.SPC.3.G1.2"
+    },
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-377",
+      "G1-388",
+      "G1-389",
+      "G1-390",
+      "G1-203"
+     ],
+     "title": "Ciclos de vida: mariposa, rana, planta y gallina",
+     "line": "F3.SPC.3.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-sab-entorno",
+   "slug": "la-naturaleza-donde-vivo-primer-grado",
+   "title": "La naturaleza donde vivo",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "El entorno natural en primer grado: fichas",
+   "metaDescription": "El entorno natural en 1.º de primaria: {L} lecciones en {W} semanas sobre el tiempo, secas y lluvias, cuerpos de agua y el plano del patio con sus habitantes.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:weather",
+     "types": [
+      "G1-362",
+      "G1-363"
+     ],
+     "title": "El estado del tiempo",
+     "line": "F3.SPC.3.G1.1 F3.SPC.8.G1.2"
+    },
+    {
+     "point": "1:weather-through-the-seasons",
+     "types": [
+      "G1-162"
+     ],
+     "title": "Secas y lluvias: el tiempo durante el año",
+     "line": "F3.SPC.3.G1.1"
+    },
+    {
+     "point": "1:puddle-to-ocean",
+     "types": [
+      "G1-899"
+     ],
+     "title": "Del charco al mar: cuerpos de agua",
+     "line": "F3.SPC.3.G1.1 F3.ENS.2.G1.1"
+    },
+    {
+     "point": "1:living-things-on-a-plan",
+     "types": [
+      "G1-069"
+     ],
+     "title": "Plano del patio: ¿quién vive aquí?",
+     "line": "F3.SPC.3.G1.4 F3.SPC.3.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-sab-cuidar",
+   "slug": "cuidado-de-la-naturaleza-primer-grado",
+   "title": "Cuidamos la naturaleza",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Cuidado de la naturaleza en primer grado",
+   "metaDescription": "Cuidado de la naturaleza en 1.º de primaria: {L} lecciones en {W} semanas sobre lo que ayuda y lo que daña, basura, agua, suelo, y sentir la naturaleza.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:caring-for-places",
+     "types": [
+      "G1-661"
+     ],
+     "title": "El parque, antes y después: ¿qué ayuda y qué daña?",
+     "line": "F3.SPC.4.G1.1 F3.SPC.4.G1.2 F3.ENS.2.G1.3 F3.ENS.3.G1.1"
+    },
+    {
+     "point": "1:materials-recycling",
+     "types": [
+      "G1-364",
+      "G1-365"
+     ],
+     "title": "Separamos la basura en la escuela y en casa",
+     "line": "F3.SPC.4.G1.2"
+    },
+    {
+     "point": "1:rocks-soil-water-uses",
+     "types": [
+      "G1-875"
+     ],
+     "title": "Piedra, suelo y agua en mi día",
+     "line": "F3.ENS.3.G1.1 F3.SPC.4.G1.2"
+    },
+    {
+     "point": "1:feel-nature",
+     "types": [
+      "G1-070"
+     ],
+     "title": "Me siento en la naturaleza: ¿qué veo y qué siento?",
+     "line": "F3.ENS.2.G1.2 F3.ENS.2.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-sab-materiales",
+   "slug": "materiales-y-sus-propiedades-primer-grado",
+   "title": "Materiales: cómo son y para qué sirven",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Los materiales en primer grado: fichas",
+   "metaDescription": "Los materiales en 1.º de primaria: {L} lecciones en {W} semanas para clasificarlos, probar si se doblan, se estiran o se rompen, y construir un juguete.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:sort-by-property",
+     "types": [
+      "G1-898"
+     ],
+     "title": "Clasificamos objetos por color, tamaño y material",
+     "line": "F3.SPC.5.G1.1"
+    },
+    {
+     "point": "1:evidence-about-materials",
+     "types": [
+      "G1-869"
+     ],
+     "title": "¿Se dobla, se estira o se rompe?",
+     "line": "F3.SPC.5.G1.2"
+    },
+    {
+     "point": "1:sink-float",
+     "types": [
+      "G1-204",
+      "G1-399",
+      "G1-408"
+     ],
+     "title": "¿Se hunde o flota?",
+     "line": "F3.SPC.5.G1.2"
+    },
+    {
+     "point": "1:my-invention",
+     "types": [
+      "G1-975"
+     ],
+     "title": "Diseño y construyo un juguete",
+     "line": "F3.SPC.5.G1.3 F3.SPC.7.G1.4"
+    }
+   ]
+  },
+  {
+   "id": "es1-sab-movimiento-sonido",
+   "slug": "movimiento-y-sonido-primer-grado",
+   "title": "Movimiento y sonido",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Movimiento y sonido en primer grado: fichas",
+   "metaDescription": "Movimiento y sonido en 1.º de primaria: {L} lecciones en {W} semanas con trayectorias, empujar y jalar, sonidos fuertes y agudos, y un teléfono de vasos.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:how-things-move",
+     "needs": "es-science-n3",
+     "title": "¿Cómo se mueve? Recta, curva o en círculo",
+     "line": "F3.SPC.6.G1.1 F3.SPC.6.G1.3"
+    },
+    {
+     "point": "1:predict-test-pushes-pulls",
+     "types": [
+      "G1-872"
+     ],
+     "title": "Empujo, jalo, detengo",
+     "line": "F3.SPC.6.G1.2"
+    },
+    {
+     "point": "1:vibrations-make-sound",
+     "types": [
+      "G1-626"
+     ],
+     "title": "¿Cómo se hace el sonido? Golpear, rasgar, soplar",
+     "line": "F3.SPC.7.G1.1"
+    },
+    {
+     "point": "1:sounds-from-moving-air",
+     "types": [
+      "G1-161"
+     ],
+     "title": "Fuerte o débil, agudo o grave, largo o corto",
+     "line": "F3.SPC.7.G1.2"
+    },
+    {
+     "point": "1:safe-sound-tests",
+     "types": [
+      "G1-867"
+     ],
+     "title": "¡Qué ruido! Cuido mis oídos",
+     "line": "F3.SPC.7.G1.3"
+    },
+    {
+     "point": "1:cup-telephone",
+     "types": [
+      "G1-628"
+     ],
+     "title": "Teléfono de vasos: lo construyo y lo pruebo",
+     "line": "F3.SPC.7.G1.4 F3.SPC.7.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-sab-dia-noche",
+   "slug": "el-dia-y-la-noche-primer-grado",
+   "title": "El día, la noche y la semana",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "El día y la noche en primer grado: fichas",
+   "metaDescription": "El día y la noche en 1.º de primaria: {L} lecciones en {W} semanas con Sol y Luna, sombras, actividades en orden y registro de temperatura de una semana.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:sun-earth-moon",
+     "types": [
+      "G1-378",
+      "G1-391"
+     ],
+     "title": "El Sol, la Tierra y la Luna",
+     "line": "F3.SPC.8.G1.1"
+    },
+    {
+     "point": "1:shadow-through-day",
+     "types": [
+      "G1-634"
+     ],
+     "title": "Mi sombra durante el día",
+     "line": "F3.SPC.8.G1.1 F3.SPC.8.G1.2"
+    },
+    {
+     "point": "1:my-day",
+     "types": [
+      "G1-755"
+     ],
+     "title": "Un día de Santiago: de la mañana a la noche",
+     "line": "F3.SPC.8.G1.1 F3.ENS.4.G1.1"
+    },
+    {
+     "point": "1:temperature-log",
+     "types": [
+      "G1-073"
+     ],
+     "title": "Registro de la semana: ayer, hoy y mañana",
+     "line": "F3.SPC.8.G1.2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "es1-sab-cuerpo",
+   "es1-sab-comer",
+   "es1-sab-seres-vivos",
+   "es1-sab-entorno",
+   "es1-sab-cuidar",
+   "es1-sab-materiales",
+   "es1-sab-movimiento-sonido",
+   "es1-sab-dia-noche"
+  ]
+ }
+}

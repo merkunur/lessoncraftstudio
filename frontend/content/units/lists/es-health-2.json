@@ -1,0 +1,311 @@
+{
+ "$comment": "2.º de primaria, De lo humano y lo comunitario: the Mexican year authored 2026-12-28 on the Programa Sintético de la Fase 3 (2022). See docs/daily-teaching-system/year/YEAR-ADAPT.es.health.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines es/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "es2-hum-quienes-somos",
+   "slug": "quienes-somos-segundo-grado",
+   "title": "Quiénes somos y qué queremos lograr",
+   "grade": "2",
+   "subject": "health",
+   "metaTitle": "Quiénes somos en segundo grado: identidad",
+   "metaDescription": "Identidad y metas en 2.º de primaria: {L} lecciones en {W} semanas sobre lo que tenemos en común, trabajo en casa, mi historia, metas, empatía y la pandemia.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "2:what-we-have-in-common",
+     "needs": "es-health-n5",
+     "title": "¿Quiénes somos? Entrevisto y escribo",
+     "line": "F3.HC.5.G2.1 F3.HC.5.G2.2 F3.HC.5.G2.3"
+    },
+    {
+     "point": "2:work-inside-and-outside-home",
+     "needs": "es-health-n6",
+     "title": "El trabajo de cada quien en la familia",
+     "line": "F3.HC.2.G2.1"
+    },
+    {
+     "point": "2:my-school-memory-book",
+     "types": [
+      "G2-417"
+     ],
+     "title": "Mi libro de recuerdos",
+     "line": "F3.HC.4.G2.1 F3.HC.7.G2.2"
+    },
+    {
+     "point": "2:in-your-shoes",
+     "types": [
+      "G2-082"
+     ],
+     "title": "En tu lugar: ¿cómo me sentiría?",
+     "line": "F3.HC.6.G2.1"
+    },
+    {
+     "point": "2:health-goal",
+     "types": [
+      "G2-608"
+     ],
+     "title": "Una meta y alguien que me ayuda",
+     "line": "F3.HC.7.G2.1"
+    },
+    {
+     "point": "2:how-did-my-goal-go",
+     "types": [
+      "G2-610"
+     ],
+     "title": "¿Cómo me fue con mi meta?",
+     "line": "F3.HC.7.G2.2"
+    },
+    {
+     "point": "2:two-accounts",
+     "types": [
+      "G2-624"
+     ],
+     "title": "Dos recuerdos de la pandemia",
+     "line": "F3.HC.3.G2.1 F3.HC.3.G2.2"
+    },
+    {
+     "point": "2:research-questions-and-sources",
+     "types": [
+      "G2-880"
+     ],
+     "title": "Busco información con ayuda de la tecnología",
+     "line": "F3.HC.19.G2.1 F3.HC.19.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-hum-emociones",
+   "slug": "emociones-y-amistad-segundo-grado",
+   "title": "Lo que siento y cómo arreglamos problemas",
+   "grade": "2",
+   "subject": "health",
+   "metaTitle": "Emociones y amistad en segundo grado: fichas",
+   "metaDescription": "Emociones y amistad en 2.º de primaria: {L} lecciones en {W} semanas para leer señales, decir lo que necesito, arreglar una amistad, avisar a tiempo y apoyar.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:reading-feelings-clues",
+     "types": [
+      "G2-809"
+     ],
+     "title": "Una emoción que me ayudó",
+     "line": "F3.HC.20.G2.2"
+    },
+    {
+     "point": "2:thoughts-feelings-i-message",
+     "types": [
+      "G2-808"
+     ],
+     "title": "Digo lo que siento y lo que necesito",
+     "line": "F3.HC.20.G2.1"
+    },
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "title": "Un problema entre amigas: ¿cómo lo arreglamos?",
+     "line": "F3.ENS.11.G2.1 F3.ENS.11.G2.2"
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "title": "Avisar no es acusar",
+     "line": "F3.ENS.7.G2.2 F3.ENS.8.G2.1"
+    },
+    {
+     "point": "2:respectful-words-kindness",
+     "types": [
+      "G2-811"
+     ],
+     "title": "Me cuido y te cuido",
+     "line": "F3.HC.16.G2.1"
+    },
+    {
+     "point": "2:learning-strategies",
+     "types": [
+      "G2-812"
+     ],
+     "title": "Apoyos para aprender juntos",
+     "line": "F3.HC.18.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-hum-salud",
+   "slug": "higiene-y-salud-segundo-grado",
+   "title": "Higiene, vacunas y a quién acudir",
+   "grade": "2",
+   "subject": "health",
+   "metaTitle": "Higiene y salud en segundo grado: fichas",
+   "metaDescription": "Higiene y salud en 2.º de primaria: {L} lecciones en {W} semanas sobre hábitos y sus razones, vacunas, calor y frío, medicinas y a quién acudir si algo duele.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:healthy-habits-why",
+     "types": [
+      "G2-379"
+     ],
+     "title": "Hábitos de higiene: ¿por qué los hacemos?",
+     "line": "F3.HC.14.G2.1"
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "title": "Gérmenes y vacunas",
+     "line": "F3.HC.14.G2.1"
+    },
+    {
+     "point": "2:sun-heat-cold",
+     "types": [
+      "G2-612"
+     ],
+     "title": "Calor, sol y frío: me preparo",
+     "line": "F3.HC.14.G2.1 F3.SPC.8.G2.1"
+    },
+    {
+     "point": "2:medicines-and-saying-no",
+     "types": [
+      "G2-806"
+     ],
+     "title": "Medicinas, alcohol y tabaco: digo no",
+     "line": "F3.HC.14.G2.3"
+    },
+    {
+     "point": "2:doctor-or-dentist",
+     "types": [
+      "G2-904"
+     ],
+     "title": "¿A quién acudo si me siento mal?",
+     "line": "F3.HC.16.G2.2 F3.HC.14.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-hum-seguridad",
+   "slug": "seguridad-y-prevencion-segundo-grado",
+   "title": "Me cuido en la calle, en casa y en la escuela",
+   "grade": "2",
+   "subject": "health",
+   "metaTitle": "Seguridad y prevención en segundo grado: 911",
+   "metaDescription": "Seguridad en 2.º de primaria: {L} lecciones en {W} semanas sobre señales de tránsito, agua segura, peligros en casa, llamada al 911, inundación y simulacro.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:road-signs",
+     "types": [
+      "G2-360",
+      "G2-361"
+     ],
+     "title": "Señales de tránsito",
+     "line": "F3.HC.14.G2.3"
+    },
+    {
+     "point": "2:safe-by-bus",
+     "types": [
+      "G2-680"
+     ],
+     "title": "En camión y a pie: cruzo seguro",
+     "line": "F3.HC.14.G2.3 F3.ENS.14.G2.1"
+    },
+    {
+     "point": "2:safe-near-water",
+     "types": [
+      "G2-118"
+     ],
+     "title": "Seguro cerca del agua",
+     "line": "F3.HC.14.G2.3"
+    },
+    {
+     "point": "2:remove-accident-sources",
+     "types": [
+      "G2-416"
+     ],
+     "title": "Peligros en casa y en la escuela: ¿qué cambio?",
+     "line": "F3.HC.14.G2.3 F3.ENS.14.G2.1"
+    },
+    {
+     "point": "2:emergency-call",
+     "types": [
+      "G2-686"
+     ],
+     "title": "Llamo al 911: qué digo",
+     "line": "F3.HC.16.G2.2 F3.HC.14.G2.3"
+    },
+    {
+     "point": "2:disaster-ready",
+     "types": [
+      "G2-619"
+     ],
+     "title": "Se acerca una inundación: nuestro plan",
+     "line": "F3.HC.17.G2.1"
+    },
+    {
+     "point": "2:fire-protection-school",
+     "types": [
+      "G2-685"
+     ],
+     "title": "Simulacro: no corro, no grito, no empujo",
+     "line": "F3.HC.17.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-hum-juego",
+   "slug": "juegos-y-vida-activa-segundo-grado",
+   "title": "Jugar, moverme y convivir",
+   "grade": "2",
+   "subject": "health",
+   "metaTitle": "Juegos y vida activa en segundo grado: fichas",
+   "metaDescription": "Juegos y vida activa en 2.º de primaria: {L} lecciones en {W} semanas con tarde activa, banco de juegos, reglas justas y cómo se sintió cada actividad.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:my-free-time-week",
+     "types": [
+      "G2-413"
+     ],
+     "title": "Mi semana: ¿cuánto me muevo?",
+     "line": "F3.HC.11.G2.1"
+    },
+    {
+     "point": "2:playground-games",
+     "types": [
+      "G2-024"
+     ],
+     "title": "Banco de juegos del recreo",
+     "line": "F3.HC.12.G2.1"
+    },
+    {
+     "point": "2:golden-rule",
+     "types": [
+      "G2-032"
+     ],
+     "title": "Reglas justas: trato a los demás como quiero que me traten",
+     "line": "F3.HC.13.G2.1 F3.HC.12.G2.1"
+    },
+    {
+     "point": "2:how-did-it-feel",
+     "types": [
+      "G2-026"
+     ],
+     "title": "¿Cómo me sentí al moverme?",
+     "line": "F3.HC.11.G2.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "es2-hum-quienes-somos",
+   "es2-hum-emociones",
+   "es2-hum-salud",
+   "es2-hum-seguridad",
+   "es2-hum-juego"
+  ]
+ }
+}

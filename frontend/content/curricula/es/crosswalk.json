@@ -11848,6 +11848,16 @@
   "2:research-questions-and-sources": {
    "rows": [
     {
+     "id": "F3.HC.19.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.HC.19.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F3.LEN.8.G2.3",
      "rel": "teaches",
      "grade": "2"
@@ -15276,6 +15286,16 @@
      "id": "F3.SPC.1.G2.1",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F2.SPC.3.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.1.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -15396,6 +15416,11 @@
      "id": "F3.SPC.1.G1.1",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.SPC.3.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -15519,13 +15544,18 @@
    "rows": [
     {
      "id": "F2.ENS.2.GP3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
      "id": "F2.ENS.2.GP1.2",
      "rel": "extends",
      "grade": "P1"
+    },
+    {
+     "id": "F2.SPC.8.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -15547,6 +15577,16 @@
   },
   "K:our-tree-through-the-year": {
    "rows": [
+    {
+     "id": "F2.SPC.1.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.7.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.SPC.1.GP2.2",
      "rel": "teaches",
@@ -15586,12 +15626,32 @@
      "id": "F3.SPC.5.G2.1",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F2.SPC.7.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.1.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
   },
   "K:weather-ready": {
    "rows": [
+    {
+     "id": "F2.HC.8.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.HC.8.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.HC.8.GP2.3",
      "rel": "teaches",
@@ -15619,7 +15679,7 @@
     },
     {
      "id": "F2.HC.8.GP3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     }
    ],
@@ -15654,7 +15714,7 @@
     },
     {
      "id": "F2.SPC.3.GP3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -15699,7 +15759,12 @@
     },
     {
      "id": "F2.SPC.3.GP3.2",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.1.GP3.1",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -15712,6 +15777,11 @@
   },
   "K:seed-journal": {
    "rows": [
+    {
+     "id": "F2.SPC.7.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.SPC.1.GP2.2",
      "rel": "teaches",
@@ -15737,6 +15807,11 @@
   },
   "K:kita-garden": {
    "rows": [
+    {
+     "id": "F2.ENS.2.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.SPC.1.GP2.2",
      "rel": "teaches",
@@ -16392,6 +16467,11 @@
   "K:magnets-push-and-pull": {
    "rows": [
     {
+     "id": "F2.SPC.8.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.SPC.8.GP3.2",
      "rel": "teaches",
      "grade": "P3"
@@ -16567,6 +16647,11 @@
   "K:snow-ice-melt": {
    "rows": [
     {
+     "id": "F2.SPC.8.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.SPC.8.GP2.1",
      "rel": "teaches",
      "grade": "P2"
@@ -16620,6 +16705,11 @@
      "id": "F4.SPC.8.G3.1",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F2.SPC.8.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -16795,6 +16885,11 @@
      "id": "F2.SPC.8.GP3.1",
      "rel": "prepares",
      "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.2.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -16805,6 +16900,11 @@
   },
   "K:sun-warms": {
    "rows": [
+    {
+     "id": "F2.SPC.3.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.SPC.1.GP3.4",
      "rel": "teaches",
@@ -16974,6 +17074,11 @@
      "id": "F3.SPC.1.G2.1",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.1.G1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -17072,7 +17177,7 @@
     },
     {
      "id": "F3.SPC.8.G1.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -17142,8 +17247,23 @@
    "rows": [
     {
      "id": "F3.ENS.2.G1.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F3.ENS.2.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.ENS.2.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.ENS.2.G2.2",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -17159,6 +17279,11 @@
      "id": "F2.SPC.1.GP2.2",
      "rel": "extends",
      "grade": "P2"
+    },
+    {
+     "id": "F3.SPC.3.G1.2",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -17359,6 +17484,16 @@
      "id": "F3.SPC.3.G2.1",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.3.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.3.G1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -17442,7 +17577,7 @@
    "rows": [
     {
      "id": "F3.SPC.5.G1.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     },
     {
@@ -17480,6 +17615,11 @@
   },
   "1:cup-telephone": {
    "rows": [
+    {
+     "id": "F3.SPC.7.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
     {
      "id": "F3.SPC.7.G1.4",
      "rel": "teaches",
@@ -17742,7 +17882,12 @@
    "rows": [
     {
      "id": "F3.SPC.5.G1.3",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.7.G1.4",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -17782,7 +17927,7 @@
     },
     {
      "id": "F3.SPC.4.G1.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -18069,6 +18214,11 @@
   },
   "2:be-a-pollinator": {
    "rows": [
+    {
+     "id": "F3.SPC.3.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.SPC.3.G2.2",
      "rel": "prepares",
@@ -18390,7 +18540,7 @@
    "rows": [
     {
      "id": "F3.SPC.8.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -18557,6 +18707,11 @@
   "2:dissolving": {
    "rows": [
     {
+     "id": "F4.SPC.8.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.SPC.8.G3.1",
      "rel": "teaches",
      "grade": "3"
@@ -18566,6 +18721,11 @@
   },
   "2:save-water-energy": {
    "rows": [
+    {
+     "id": "F3.ENS.4.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.SPC.4.G2.2",
      "rel": "teaches",
@@ -18709,7 +18869,7 @@
    "rows": [
     {
      "id": "F3.SPC.3.G2.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -18768,6 +18928,16 @@
      "id": "F3.SPC.3.G2.2",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.ENS.2.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.ENS.2.G2.2",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -18824,6 +18994,11 @@
   },
   "2:filter-water": {
    "rows": [
+    {
+     "id": "F3.SPC.4.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F4.SPC.8.G4.1",
      "rel": "prepares",
@@ -19126,12 +19301,17 @@
    "rows": [
     {
      "id": "F4.SPC.5.G3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     },
     {
      "id": "F4.ENS.1.G3.3",
      "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F4.SPC.5.G3.2",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -19404,6 +19584,11 @@
   "3:weather-problem": {
    "rows": [
     {
+     "id": "F4.ENS.5.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.ENS.5.G3.4",
      "rel": "teaches",
      "grade": "3"
@@ -19632,7 +19817,7 @@
    "rows": [
     {
      "id": "F4.SPC.6.G3.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -19686,6 +19871,11 @@
   "3:habitat-change": {
    "rows": [
     {
+     "id": "F4.ENS.1.G3.5",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.ENS.1.G3.4",
      "rel": "teaches",
      "grade": "3"
@@ -19735,6 +19925,11 @@
   },
   "3:forest-food-web": {
    "rows": [
+    {
+     "id": "F4.ENS.1.G3.4",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.ENS.1.G3.3",
      "rel": "teaches",
@@ -20095,7 +20290,7 @@
    "rows": [
     {
      "id": "F4.SPC.7.G3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     },
     {
@@ -20155,6 +20350,11 @@
      "id": "F3.SPC.8.G2.1",
      "rel": "extends",
      "grade": "2"
+    },
+    {
+     "id": "F4.SPC.10.G3.1",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -20301,6 +20501,11 @@
      "id": "F2.SPC.5.GP3.1",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.HC.2.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -20377,6 +20582,11 @@
   "K:what-is-this-place-like": {
    "rows": [
     {
+     "id": "F2.SPC.1.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.SPC.1.GP3.1",
      "rel": "teaches",
      "grade": "P3"
@@ -20396,6 +20606,11 @@
   },
   "K:neighborhood-map": {
    "rows": [
+    {
+     "id": "F2.ENS.1.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.SPC.5.GP3.3",
      "rel": "teaches",
@@ -20420,6 +20635,11 @@
      "id": "F2.ENS.5.GP3.1",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.3.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -20438,7 +20658,7 @@
    "rows": [
     {
      "id": "F2.ENS.2.GP3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -20466,6 +20686,11 @@
   },
   "K:me-and-a-friend": {
    "rows": [
+    {
+     "id": "F2.HC.1.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.HC.1.GP2.2",
      "rel": "teaches",
@@ -20513,7 +20738,7 @@
    "rows": [
     {
      "id": "F2.ENS.7.GP3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -20557,6 +20782,11 @@
   "K:many-kinds-of-families": {
    "rows": [
     {
+     "id": "F3.ENS.10.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F2.ENS.7.GP2.2",
      "rel": "teaches",
      "grade": "P2"
@@ -20581,6 +20811,21 @@
   },
   "K:family-traditions": {
    "rows": [
+    {
+     "id": "F2.SPC.2.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.2.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.7.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.ENS.3.GP1.1",
      "rel": "teaches",
@@ -20636,6 +20881,16 @@
   },
   "K:festivals-of-the-world": {
    "rows": [
+    {
+     "id": "F2.ENS.3.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.3.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.ENS.3.GP3.2",
      "rel": "prepares",
@@ -20785,6 +21040,11 @@
      "id": "F2.ENS.4.GP3.2",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.3.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -20793,7 +21053,7 @@
    "rows": [
     {
      "id": "F2.ENS.4.GP3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -20806,6 +21066,16 @@
   },
   "K:class-rules": {
    "rows": [
+    {
+     "id": "F2.ENS.8.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.7.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.ENS.8.GP1.1",
      "rel": "teaches",
@@ -20876,6 +21146,11 @@
   "K:fair-for-everyone": {
    "rows": [
     {
+     "id": "F2.ENS.8.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.ENS.6.GP3.3",
      "rel": "teaches",
      "grade": "P3"
@@ -20904,6 +21179,16 @@
      "id": "F3.ENS.15.G1.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.ENS.8.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.7.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -20935,6 +21220,16 @@
   },
   "K:class-vote": {
    "rows": [
+    {
+     "id": "F2.ENS.6.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.8.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.ENS.6.GP2.5",
      "rel": "teaches",
@@ -21088,6 +21383,16 @@
      "id": "F2.ENS.3.GP3.2",
      "rel": "prepares",
      "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.3.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.3.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -21111,7 +21416,7 @@
     },
     {
      "id": "F2.ENS.5.GP3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -21262,11 +21567,23 @@
    "by": "authored"
   },
   "K:our-flag": {
-   "none": "The flag of the United States; Mexico needs its own page.",
+   "rows": [
+    {
+     "id": "F2.ENS.3.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "P:our-flag": {
-   "none": "the goal of this curriculum on national symbols names those of its own country, not the Swedish ones",
+   "rows": [
+    {
+     "id": "F2.ENS.3.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:our-two-flags": {
@@ -21505,6 +21822,11 @@
   "1:landforms-water-weather": {
    "rows": [
     {
+     "id": "F3.ENS.2.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
      "id": "F3.SPC.3.G1.1",
      "rel": "teaches",
      "grade": "1"
@@ -21674,7 +21996,13 @@
    "by": "authored"
   },
   "1:fourth-of-july": {
-   "none": "A holiday of the United States.",
+   "rows": [
+    {
+     "id": "F3.ENS.16.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:fact-or-fiction": {
@@ -21719,6 +22047,11 @@
   },
   "1:family-celebrations-traditions": {
    "rows": [
+    {
+     "id": "F3.HC.5.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
     {
      "id": "F3.SPC.3.G1.3",
      "rel": "teaches",
@@ -21774,6 +22107,11 @@
   "1:old-postcard-clues": {
    "rows": [
     {
+     "id": "F3.HC.5.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
      "id": "F3.ENS.10.G1.1",
      "rel": "teaches",
      "grade": "1"
@@ -21790,7 +22128,7 @@
    "rows": [
     {
      "id": "F3.ENS.17.G1.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     },
     {
@@ -21873,6 +22211,11 @@
   },
   "1:inventions-changed-family-life": {
    "rows": [
+    {
+     "id": "F3.HC.19.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
     {
      "id": "F3.ENS.17.G2.1",
      "rel": "prepares",
@@ -21995,7 +22338,7 @@
     },
     {
      "id": "F3.ENS.4.G1.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -22039,15 +22382,43 @@
    "by": "authored"
   },
   "1:flag-and-national-symbols": {
-   "none": "the goal of this curriculum on national symbols names those of its own country, not the Swedish ones",
+   "rows": [
+    {
+     "id": "F3.ENS.16.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.ENS.16.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "1:la-marseillaise": {
-   "none": "no content of the Mexican programme for these grades asks for the French national anthem; where this curriculum names such things, it names those of its own country",
+   "rows": [
+    {
+     "id": "F3.ENS.16.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "1:remembrance-days": {
-   "none": "no content of the Mexican programme for these grades asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
+   "rows": [
+    {
+     "id": "F3.ENS.16.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.ENS.4.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:independence-day-finland": {
@@ -22075,6 +22446,11 @@
   "1:rules-in-places": {
    "rows": [
     {
+     "id": "F3.HC.13.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
      "id": "F3.ENS.12.G1.1",
      "rel": "teaches",
      "grade": "1"
@@ -22096,7 +22472,7 @@
     },
     {
      "id": "F3.ENS.6.G1.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -22161,7 +22537,12 @@
    "rows": [
     {
      "id": "F3.ENS.6.G1.1",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.ENS.5.G1.1",
+     "rel": "teaches",
      "grade": "1"
     },
     {
@@ -22173,11 +22554,22 @@
    "by": "authored"
   },
   "1:people-made-fairer": {
-   "none": "Persons of United States history.",
+   "rows": [
+    {
+     "id": "F3.ENS.16.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:folktales-and-legends": {
    "rows": [
+    {
+     "id": "F3.SPC.3.G1.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
     {
      "id": "F3.ENS.16.G1.1",
      "rel": "prepares",
@@ -22220,13 +22612,18 @@
    "rows": [
     {
      "id": "F3.ENS.5.G1.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     },
     {
      "id": "F3.LEN.3.G2.4",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.ENS.5.G1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -22608,6 +23005,11 @@
   "2:how-things-move": {
    "rows": [
     {
+     "id": "F3.ENS.18.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F3.ENS.17.G2.1",
      "rel": "prepares",
      "grade": "2"
@@ -22622,6 +23024,11 @@
   },
   "2:class-agreement": {
    "rows": [
+    {
+     "id": "F3.ENS.11.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.ENS.12.G2.1",
      "rel": "teaches",
@@ -22666,6 +23073,16 @@
   "2:two-accounts": {
    "rows": [
     {
+     "id": "F3.HC.3.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.HC.3.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F3.ENS.17.G2.1",
      "rel": "prepares",
      "grade": "2"
@@ -22690,6 +23107,11 @@
   },
   "2:past-present-future": {
    "rows": [
+    {
+     "id": "F3.HC.4.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.ENS.4.G2.1",
      "rel": "teaches",
@@ -22775,7 +23197,7 @@
     },
     {
      "id": "F3.ENS.16.G2.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -22801,6 +23223,16 @@
   },
   "2:winter-traditions": {
    "rows": [
+    {
+     "id": "F3.HC.15.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.ENS.5.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.ENS.16.G2.2",
      "rel": "prepares",
@@ -22913,7 +23345,7 @@
     },
     {
      "id": "F3.ENS.17.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -22923,7 +23355,12 @@
    "rows": [
     {
      "id": "F3.ENS.4.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.SPC.8.G2.1",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -22931,6 +23368,11 @@
   },
   "2:equal-worth": {
    "rows": [
+    {
+     "id": "F3.ENS.15.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.ENS.7.G2.1",
      "rel": "teaches",
@@ -22958,7 +23400,7 @@
     },
     {
      "id": "F3.ENS.6.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -22988,7 +23430,12 @@
    "rows": [
     {
      "id": "F3.ENS.12.G2.2",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.ENS.14.G2.2",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -23064,6 +23511,11 @@
   },
   "2:majority-decides-vote": {
    "rows": [
+    {
+     "id": "F3.ENS.11.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.ENS.12.G2.1",
      "rel": "teaches",
@@ -23213,7 +23665,12 @@
    "rows": [
     {
      "id": "F3.HC.13.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.HC.12.G2.1",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -23249,6 +23706,11 @@
   },
   "2:who-does-what-in-town": {
    "rows": [
+    {
+     "id": "F3.HC.1.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.HC.2.G2.2",
      "rel": "teaches",
@@ -23322,6 +23784,11 @@
   "3:map-scale": {
    "rows": [
     {
+     "id": "F4.ENS.1.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.ENS.2.G3.1",
      "rel": "prepares",
      "grade": "3"
@@ -23365,7 +23832,13 @@
    "by": "authored"
   },
   "3:dutch-provinces": {
-   "none": "no content of the Mexican programme for these grades asks for the provinces of the Netherlands; where it names such things, it names those of its own country",
+   "rows": [
+    {
+     "id": "F4.ENS.6.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:dutch-capitals-and-waters": {
@@ -23438,7 +23911,7 @@
    "rows": [
     {
      "id": "F4.ENS.6.G3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -23571,6 +24044,11 @@
   },
   "3:adapt-or-modify": {
    "rows": [
+    {
+     "id": "F4.ENS.3.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.ENS.2.G3.2",
      "rel": "prepares",
@@ -23714,6 +24192,11 @@
   "3:cause-effect-history": {
    "rows": [
     {
+     "id": "F4.HC.11.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.ENS.6.G3.3",
      "rel": "prepares",
      "grade": "3"
@@ -23838,6 +24321,11 @@
   "3:double-timeline": {
    "rows": [
     {
+     "id": "F4.ENS.8.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.ENS.6.G3.3",
      "rel": "prepares",
      "grade": "3"
@@ -23920,6 +24408,11 @@
   },
   "3:civic-virtues": {
    "rows": [
+    {
+     "id": "F4.HC.2.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.HC.2.G3.2",
      "rel": "prepares",
@@ -24127,7 +24620,7 @@
    "rows": [
     {
      "id": "F4.ENS.16.G3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -24372,7 +24865,12 @@
    "rows": [
     {
      "id": "F4.ENS.8.G3.1",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.ENS.8.G3.2",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -24392,6 +24890,11 @@
   },
   "3:norse-and-greek-gods": {
    "rows": [
+    {
+     "id": "F4.SPC.5.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.LEN.23.G3.1",
      "rel": "prepares",
@@ -24464,7 +24967,7 @@
    "rows": [
     {
      "id": "F4.ENS.12.G3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -24619,6 +25122,11 @@
      "id": "F4.ENS.13.G3.2",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F4.ENS.3.G3.3",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -24627,7 +25135,7 @@
    "rows": [
     {
      "id": "F4.ENS.12.G3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     },
     {
@@ -24782,6 +25290,11 @@
   "3:grain-to-bread": {
    "rows": [
     {
+     "id": "F4.HC.11.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.LEN.8.G4.3",
      "rel": "prepares",
      "grade": "4"
@@ -24863,7 +25376,7 @@
    "rows": [
     {
      "id": "F2.HC.8.GP3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -24967,6 +25480,11 @@
      "grade": "1"
     },
     {
+     "id": "F2.HC.6.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.HC.6.GP1.2",
      "rel": "teaches",
      "grade": "P1"
@@ -25032,6 +25550,11 @@
   "K:sleep-play": {
    "rows": [
     {
+     "id": "F2.HC.6.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.HC.6.GP3.1",
      "rel": "teaches",
      "grade": "P3"
@@ -25082,6 +25605,11 @@
      "grade": "P3"
     },
     {
+     "id": "F2.HC.2.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.HC.6.GP2.4",
      "rel": "prepares",
      "grade": "P2"
@@ -25116,6 +25644,16 @@
   },
   "K:trusted-adults": {
    "rows": [
+    {
+     "id": "F2.HC.4.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.HC.4.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.HC.4.GP2.2",
      "rel": "teaches",
@@ -25222,6 +25760,16 @@
   "K:emergency-112": {
    "rows": [
     {
+     "id": "F2.HC.8.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.HC.4.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.HC.8.GP2.4",
      "rel": "teaches",
      "grade": "P2"
@@ -25276,6 +25824,11 @@
   },
   "K:sharp-and-dangerous-things": {
    "rows": [
+    {
+     "id": "F2.HC.4.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.HC.8.GP2.1",
      "rel": "teaches",
@@ -25472,6 +26025,11 @@
   "K:space-bubble": {
    "rows": [
     {
+     "id": "F2.HC.4.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.HC.4.GP3.3",
      "rel": "teaches",
      "grade": "P3"
@@ -25486,6 +26044,11 @@
   },
   "K:bullying-say-stop-help-tell": {
    "rows": [
+    {
+     "id": "F2.HC.4.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.HC.4.GP2.3",
      "rel": "teaches",
@@ -25553,13 +26116,18 @@
     },
     {
      "id": "F2.HC.7.GP3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
      "id": "F3.HC.14.G2.2",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F2.HC.6.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -25607,6 +26175,11 @@
   "K:shared-meal": {
    "rows": [
     {
+     "id": "F2.HC.5.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.HC.7.GP1.3",
      "rel": "teaches",
      "grade": "P1"
@@ -25653,7 +26226,7 @@
    "rows": [
     {
      "id": "F3.HC.14.G1.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     },
     {
@@ -25720,6 +26293,16 @@
      "id": "F3.SPC.8.G1.1",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F3.HC.14.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.2.G1.3",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -25745,6 +26328,11 @@
      "id": "F3.HC.14.G1.3",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F3.HC.13.G1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -25753,7 +26341,7 @@
    "rows": [
     {
      "id": "F3.HC.10.G1.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -25892,6 +26480,11 @@
   "1:grown-ups-phone-number": {
    "rows": [
     {
+     "id": "F3.HC.14.G1.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
      "id": "F3.ENS.14.G1.1",
      "rel": "prepares",
      "grade": "1"
@@ -25916,6 +26509,11 @@
   },
   "1:say-no-go-tell": {
    "rows": [
+    {
+     "id": "F3.HC.16.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
     {
      "id": "F3.ENS.8.G1.2",
      "rel": "teaches",
@@ -25965,6 +26563,16 @@
      "id": "F3.SPC.1.G2.2",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.ENS.15.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.ENS.15.G2.2",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -25991,6 +26599,16 @@
   },
   "1:online-feels-wrong-get-help": {
    "rows": [
+    {
+     "id": "F3.ENS.8.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.ENS.9.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
     {
      "id": "F3.ENS.8.G2.1",
      "rel": "prepares",
@@ -26168,7 +26786,12 @@
    "rows": [
     {
      "id": "F3.HC.14.G1.2",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.2.G1.2",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -26288,7 +26911,7 @@
    "rows": [
     {
      "id": "F3.HC.14.G2.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -26510,6 +27133,11 @@
      "id": "F3.SPC.2.G2.2",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "F3.HC.14.G2.2",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -26597,7 +27225,7 @@
    "rows": [
     {
      "id": "F3.HC.11.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -26609,12 +27237,32 @@
      "id": "F3.SPC.1.G1.2",
      "rel": "extends",
      "grade": "1"
+    },
+    {
+     "id": "F3.SPC.1.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.HC.7.G2.2",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
   },
   "2:who-helps-me-choose": {
    "rows": [
+    {
+     "id": "F3.ENS.9.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.ENS.5.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.ENS.14.G2.1",
      "rel": "prepares",
@@ -26831,6 +27479,11 @@
   "2:reading-feelings-clues": {
    "rows": [
     {
+     "id": "F3.HC.20.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F3.HC.20.G1.2",
      "rel": "teaches",
      "grade": "1"
@@ -26919,6 +27572,11 @@
   },
   "2:strangers-and-unsafe-situations": {
    "rows": [
+    {
+     "id": "F3.SPC.1.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.ENS.8.G2.1",
      "rel": "teaches",
@@ -27664,6 +28322,11 @@
   "3:strengths-and-supports": {
    "rows": [
     {
+     "id": "F4.HC.10.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.HC.6.G3.1",
      "rel": "teaches",
      "grade": "3"
@@ -27792,6 +28455,16 @@
      "id": "F4.HC.5.G3.1",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F4.HC.10.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.HC.10.G3.3",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -27819,6 +28492,11 @@
   "3:my-personal-safety-plan": {
    "rows": [
     {
+     "id": "F4.HC.19.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.ENS.10.G3.3",
      "rel": "teaches",
      "grade": "3"
@@ -27833,6 +28511,11 @@
   },
   "3:safe-places-walk-away-tell": {
    "rows": [
+    {
+     "id": "F4.ENS.17.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.HC.19.G3.1",
      "rel": "teaches",
@@ -28253,6 +28936,11 @@
      "grade": "3"
     },
     {
+     "id": "F4.ENS.18.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.ENS.18.G3.3",
      "rel": "prepares",
      "grade": "3"
@@ -28627,7 +29315,7 @@
     },
     {
      "id": "F2.HC.5.GP3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     }
    ],
@@ -28642,7 +29330,7 @@
     },
     {
      "id": "F2.HC.4.GP3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -28730,6 +29418,11 @@
   },
   "K:feelings-and-what-helps": {
    "rows": [
+    {
+     "id": "F2.HC.4.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.HC.4.GP3.2",
      "rel": "teaches",
@@ -28947,7 +29640,12 @@
    "rows": [
     {
      "id": "F3.ENS.14.G1.2",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.ENS.14.G1.1",
+     "rel": "teaches",
      "grade": "1"
     }
    ],

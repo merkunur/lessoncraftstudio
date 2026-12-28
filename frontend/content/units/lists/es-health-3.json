@@ -1,0 +1,299 @@
+{
+ "$comment": "3.º de primaria, De lo humano y lo comunitario: the Mexican year authored 2026-12-28 on the Programa Sintético de la Fase 4 (2022). See docs/daily-teaching-system/year/YEAR-ADAPT.es.health.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines es/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "es3-hum-quien-soy",
+   "slug": "identidad-metas-y-familia-tercer-grado",
+   "title": "Quién soy, mi familia y mis metas",
+   "grade": "3",
+   "subject": "health",
+   "metaTitle": "Identidad, familia y metas en tercer grado",
+   "metaDescription": "Identidad y metas en 3.º de primaria: {L} lecciones en {W} semanas sobre lo que me hace única o único, valores de familia, metas, apoyos y cambios en casa.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "3:support-and-acceptance",
+     "types": [
+      "G3-878"
+     ],
+     "title": "Única, único y parte del grupo",
+     "line": "F4.HC.5.G3.1 F4.HC.10.G3.1 F4.ENS.12.G3.2"
+    },
+    {
+     "point": "3:alike-and-different",
+     "types": [
+      "G3-088"
+     ],
+     "title": "Casi todo lo compartimos",
+     "line": "F4.HC.10.G3.2 F4.HC.10.G3.3"
+    },
+    {
+     "point": "3:civic-virtues",
+     "types": [
+      "G3-612"
+     ],
+     "title": "Lo que aprendí en mi familia: valores",
+     "line": "F4.HC.2.G3.1 F4.HC.2.G3.2"
+    },
+    {
+     "point": "3:goal-plan-track",
+     "types": [
+      "G3-606"
+     ],
+     "title": "Mi meta de 21 días",
+     "line": "F4.HC.6.G3.1"
+    },
+    {
+     "point": "3:strengths-and-supports",
+     "types": [
+      "G3-802"
+     ],
+     "title": "Mis fortalezas y mi gente",
+     "line": "F4.HC.6.G3.1 F4.HC.10.G3.1"
+    },
+    {
+     "point": "3:supports-and-barriers",
+     "types": [
+      "G3-809"
+     ],
+     "title": "Lo que me ayuda y lo que me estorba",
+     "line": "F4.HC.6.G3.2"
+    },
+    {
+     "point": "3:when-something-changes-in-the-family",
+     "needs": "es-health-n7",
+     "title": "Cuando algo cambia en la familia",
+     "line": "F4.HC.9.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-hum-convivir",
+   "slug": "reglas-comunidad-y-emociones-tercer-grado",
+   "title": "Convivir: escuchar, acordar, resolver",
+   "grade": "3",
+   "subject": "health",
+   "metaTitle": "Convivencia y emociones en tercer grado",
+   "metaDescription": "Convivencia en 3.º de primaria: {L} lecciones en {W} semanas para hacer acuerdos, escuchar, resolver conflictos, pedir ayuda y calmar emociones fuertes.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:make-an-agreement",
+     "types": [
+      "G3-193"
+     ],
+     "title": "Acuerdo para el patio, la cancha y los libros",
+     "line": "F4.HC.3.G3.1 F4.HC.3.G3.2 F4.HC.4.G3.1"
+    },
+    {
+     "point": "3:active-listening",
+     "types": [
+      "G3-813"
+     ],
+     "title": "Escuchar de verdad",
+     "line": "F4.HC.3.G3.3"
+    },
+    {
+     "point": "3:solve-a-conflict",
+     "types": [
+      "G3-610"
+     ],
+     "title": "Conflicto por la cancha: cuatro pasos",
+     "line": "F4.ENS.14.G3.1 F4.HC.3.G3.3"
+    },
+    {
+     "point": "3:community-problem",
+     "types": [
+      "G3-623"
+     ],
+     "title": "Un problema del entorno: propongo y escribo",
+     "line": "F4.HC.4.G3.2"
+    },
+    {
+     "point": "3:ask-and-offer-help",
+     "types": [
+      "G3-814"
+     ],
+     "title": "Pido ayuda y la ofrezco",
+     "line": "F4.HC.10.G3.3 F4.HC.10.G3.1"
+    },
+    {
+     "point": "3:big-feelings",
+     "types": [
+      "G3-609"
+     ],
+     "title": "Emoción grande: la nombro, la calmo, la digo",
+     "line": "F4.HC.20.G3.1 F4.HC.20.G3.2"
+    },
+    {
+     "point": "3:grain-to-bread",
+     "types": [
+      "G3-716"
+     ],
+     "title": "Del maíz a la tortilla: trabajos que se siguen",
+     "line": "F4.HC.11.G3.2"
+    }
+   ]
+  },
+  {
+   "id": "es3-hum-proteccion",
+   "slug": "proteccion-y-limites-tercer-grado",
+   "title": "Me protejo: límites, secretos y ayuda",
+   "grade": "3",
+   "subject": "health",
+   "metaTitle": "Protección y límites en tercer grado: fichas",
+   "metaDescription": "Protección en 3.º de primaria: {L} lecciones en {W} semanas sobre límites, secretos buenos y malos, privacidad en línea, acoso, decir no y a quién acudir.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:good-and-bad-secrets",
+     "types": [
+      "G3-728"
+     ],
+     "title": "Secretos que cuento y secretos que guardo",
+     "line": "F4.ENS.10.G3.1 F4.ENS.10.G3.2 F4.HC.8.G3.1"
+    },
+    {
+     "point": "3:boundaries",
+     "types": [
+      "G3-815"
+     ],
+     "title": "Pongo límites y respeto los tuyos",
+     "line": "F4.HC.8.G3.1"
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-711"
+     ],
+     "title": "Lo que no comparto en internet",
+     "line": "F4.ENS.10.G3.1"
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ],
+     "title": "Acoso: qué ayuda y qué no",
+     "line": "F4.ENS.10.G3.3 F4.ENS.12.G3.2"
+    },
+    {
+     "point": "3:my-personal-safety-plan",
+     "types": [
+      "G3-880"
+     ],
+     "title": "Pedir ayuda no es acusar: mi plan",
+     "line": "F4.HC.19.G3.2 F4.ENS.10.G3.3"
+    },
+    {
+     "point": "3:friends-pressure-say-no",
+     "types": [
+      "G3-876"
+     ],
+     "title": "Amistades que ayudan, presión que daña",
+     "line": "F4.HC.19.G3.1"
+    },
+    {
+     "point": "3:safe-places-walk-away-tell",
+     "types": [
+      "G3-879"
+     ],
+     "title": "Riesgos de mi región y qué hago",
+     "line": "F4.HC.19.G3.1 F4.ENS.17.G3.1"
+    },
+    {
+     "point": "3:every-child-deserves-care",
+     "types": [
+      "G3-881"
+     ],
+     "title": "Niñas y niños merecen cuidado",
+     "line": "F4.ENS.10.G3.2 F4.ENS.13.G3.1"
+    }
+   ]
+  },
+  {
+   "id": "es3-hum-decidir",
+   "slug": "decidir-moverme-y-salud-tercer-grado",
+   "title": "Decido, me muevo, me cuido",
+   "grade": "3",
+   "subject": "health",
+   "metaTitle": "Salud y decisiones en tercer grado: fichas",
+   "metaDescription": "Salud y decisiones en 3.º de primaria: {L} lecciones en {W} semanas sobre decisiones, higiene, agua simple, sueño, movimiento y alimentos.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:decide-alone-or-ask",
+     "types": [
+      "G3-818"
+     ],
+     "title": "¿Decido yo o pregunto?",
+     "line": "F4.ENS.17.G3.1"
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "types": [
+      "G3-732"
+     ],
+     "title": "Me anticipo: el punto ciego y la puerta del coche",
+     "line": "F4.ENS.17.G3.1 F4.SPC.1.G3.3"
+    },
+    {
+     "point": "3:look-back-on-a-decision",
+     "types": [
+      "G3-820"
+     ],
+     "title": "Decidí… y pasó esto",
+     "line": "F4.ENS.17.G3.2"
+    },
+    {
+     "point": "3:how-germs-spread",
+     "types": [
+      "G3-602"
+     ],
+     "title": "El viaje de un germen",
+     "line": "F4.HC.18.G3.1"
+    },
+    {
+     "point": "3:health-message",
+     "types": [
+      "G3-812"
+     ],
+     "title": "Agua simple: mensaje para la escuela",
+     "line": "F4.HC.17.G3.2"
+    },
+    {
+     "point": "3:say-no-to-unhealthy-eating",
+     "types": [
+      "G3-968"
+     ],
+     "title": "Preparo algo sano y digo “no, gracias”",
+     "line": "F4.HC.17.G3.1"
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "types": [
+      "G3-604"
+     ],
+     "title": "Mi día en medias horas: dormir, pantalla, moverme",
+     "line": "F4.HC.14.G3.1"
+    },
+    {
+     "point": "3:measure-pulse",
+     "types": [
+      "G3-216"
+     ],
+     "title": "Mi pulso en reposo y después de saltar",
+     "line": "F4.HC.14.G3.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "es3-hum-quien-soy",
+   "es3-hum-convivir",
+   "es3-hum-proteccion",
+   "es3-hum-decidir"
+  ]
+ }
+}

@@ -3329,6 +3329,10 @@
     {
      "id": "F3.SPC.1.G1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.3.GP3.5",
+     "rel": "teaches"
     }
    ],
    "why": "'Observa y nombra ... las partes de su cuerpo' (preschool). First grade asks to 'Compara y representa las partes externas del cuerpo humano, explica su funcionamiento'.",
@@ -3431,6 +3435,14 @@
     {
      "id": "F3.SPC.5.G2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.7.GP3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.1.GP3.4",
+     "rel": "teaches"
     }
    ],
    "why": "'Distingue algunas características del entorno natural: ... clima'. A week of weather prepares 1°: 'registra ... si hace frío o calor, frecuencia de lluvias'; cold / warm / hot things prepare 2°: ordering objects 'de los más fríos a los más calientes' with the thermometer.",
@@ -3455,6 +3467,14 @@
     {
      "id": "F3.SPC.1.G2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.3.GP3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.1.GP3.4",
+     "rel": "teaches"
     }
    ],
    "why": "Preschool names the body parts 'e intuye su funcionamiento'. The senses as such are a 2° de primaria process: 'Reconoce y describe los órganos de los sentidos y su función'.",
@@ -3469,6 +3489,10 @@
     {
      "id": "F2.SPC.8.GP3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.ENS.2.GP3.3",
+     "rel": "teaches"
     }
    ],
    "why": "Recycling is not named. Sorting waste is a readiness for 'acciones ... que favorecen el cuidado del entorno natural' (1°), and choosing the bin rests on 'las características de los objetos y materiales'.",
@@ -3482,7 +3506,11 @@
     },
     {
      "id": "F2.SPC.3.GP3.2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.1.GP3.1",
+     "rel": "teaches"
     }
    ],
    "why": "'plantas: su proceso de crecimiento, lo que necesitan para vivir' (2° de preescolar). GP3 asks the child to explain 'la importancia del aire, el agua, el suelo y el sol para todos los seres vivos'.",
@@ -3529,6 +3557,14 @@
     {
      "id": "F3.SPC.3.G2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.3.G1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.3.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "2°: 'lugar donde habitan, cómo se desplazan, qué comen o qué necesitan para vivir'. It prepares the comparison of 'diferentes lugares de México como desiertos, selvas ... los animales que viven en los lugares, o de qué se alimentan'.",
@@ -3543,6 +3579,10 @@
     {
      "id": "F2.SPC.1.GP2.2",
      "rel": "extends"
+    },
+    {
+     "id": "F3.SPC.3.G1.2",
+     "rel": "teaches"
     }
    ],
    "why": "Life cycles are not named in Fases 2 to 4. The line starts in preschool with animals ('cómo crecen') and plants ('su proceso de crecimiento'); ordering the stages goes beyond those.",
@@ -3552,7 +3592,7 @@
    "rows": [
     {
      "id": "F3.SPC.5.G1.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.SPC.14.G1.2",
@@ -3581,6 +3621,10 @@
     {
      "id": "F3.SPC.1.G2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.1.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "'Reconoce y describe los órganos de los sentidos y su función' (a 2° process; the risk-and-care half is not covered).",
@@ -3594,7 +3638,7 @@
     },
     {
      "id": "F3.SPC.8.G1.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "'Distingue, describe y registra ... si hace frío o calor, frecuencia de lluvias'. Reading a weekly chart prepares 'registra de manera cronológica cambios y regularidades del entorno natural ... a lo largo de una semana'.",
@@ -3608,7 +3652,7 @@
     },
     {
      "id": "F3.SPC.4.G1.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "'material de qué están hechos (madera, vidrio, metal, plástico) ... para clasificarlos'. The recycling half prepares 'acciones ... que favorecen el cuidado del entorno natural'.",
@@ -3787,7 +3831,7 @@
    "rows": [
     {
      "id": "F4.SPC.7.G3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F2.SPC.8.GP3.3",
@@ -3811,7 +3855,7 @@
    "rows": [
     {
      "id": "F2.ENS.7.GP3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.ENS.10.G1.1",
@@ -3853,7 +3897,7 @@
     },
     {
      "id": "F2.ENS.5.GP3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Matching helpers to their tools is identifying that \"las personas realizan actividades diversas y ofrecen distintos servicios\" (2° de preescolar). The 3° de preescolar process asks more than knowing the jobs: \"Aprecia las labores y servicios que existen en la comunidad y valora el impacto que tienen para el bienestar común\"; the worksheets give the knowledge it starts from.",
@@ -3933,11 +3977,15 @@
     },
     {
      "id": "F2.HC.7.GP3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.HC.14.G2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.HC.6.GP3.1",
+     "rel": "teaches"
     }
    ],
    "why": "Sorting everyday foods from sometimes foods is \"Distingue alimentos y bebidas que son saludables, así como los que ponen en riesgo la salud\", which the programme places in 2° de preescolar. The 3° de preescolar process asks the child to obtain information \"de diversas fuentes\" about \"el consumo de alimentos nutritivos y de agua simple potable\" (the sheet gives the idea, not the enquiry), and 2° de primaria compares \"alimentos naturales y frescos, procesados y ultraprocesados\", a finer sorting on the same line.",
@@ -3952,6 +4000,10 @@
     {
      "id": "F3.HC.14.G1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.HC.6.GP3.1",
+     "rel": "teaches"
     }
    ],
    "why": "Ordering the hand-washing steps and choosing the right tool is the hygiene part of \"Propone acciones que contribuyen a mantener su salud y bienestar, relacionadas con higiene personal, limpieza y actividad física\" (3° de preescolar), at the level of choosing the right action on paper. 1° de primaria asks for the reason: \"Reconoce la importancia de la práctica de hábitos de higiene y limpieza … prevención de problemas de salud\"; knowing the habits comes before.",
@@ -3961,7 +4013,7 @@
    "rows": [
     {
      "id": "F2.HC.8.GP3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F2.HC.8.GP2.2",
@@ -3975,7 +4027,11 @@
    "rows": [
     {
      "id": "F3.HC.14.G1.2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.2.G1.2",
+     "rel": "teaches"
     }
    ],
    "why": "The 1° process is \"Explica la importancia de incluir alimentos saludables de los distintos grupos\". Sorting foods into groups is the knowledge the explanation needs, in the same grade, but the child does not explain why each group matters. The wording gives no number of groups.",
@@ -3999,7 +4055,7 @@
    "rows": [
     {
      "id": "F3.HC.14.G1.3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.HC.14.G2.3",
@@ -4027,7 +4083,7 @@
    "rows": [
     {
      "id": "F3.HC.14.G2.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The only 2° process about accidents is \"Socializa alternativas de solución ante riesgo de accidentes, dependencias y formas de violencia\". Choosing the sign that fits a situation is knowledge for it; the process itself is a sharing of solutions and does not name road signs or their kinds.",
@@ -4290,7 +4346,7 @@
     },
     {
      "id": "F2.HC.4.GP3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.HC.20.G1.2",
@@ -5119,8 +5175,18 @@
   },
   "K:weather-ready": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In “Nuestra mochila de emergencia” (3.º de preescolar) the child works at this goal: “Propone y lleva a cabo, acciones de seguridad y formas de colaboración en situaciones de riesgo, accidentes o …”. In “Nuestra mochila de emergencia” (3.º de preescolar) the child works at this goal: “Colabora en acciones de difusión, al promover una cultura de prevención de accidentes y riesgos para el …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.HC.8.GP3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.8.GP3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:animal-food": {
    "none": "not yet read against this curriculum",
@@ -5179,13 +5245,25 @@
   },
   "K:seed-journal": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In “El diario de mi frijol” (3.º de preescolar) the child works at this goal: “Explica con sus palabras y en su lengua materna, procesos, fenómenos naturales y experimentos; los representa …”. In “El diario de mi frijol” (3.º de preescolar) the child works at this goal: “Elabora e interpreta registros para organizar objetos y elementos del entorno mediante dibujos, tablas …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.SPC.7.GP3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:sun-warms": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In “¿Dónde está más caliente: al sol o a la sombra?” (3.º de preescolar) the child works at this goal: “Explica con sus palabras y en su lengua materna, la importancia del aire, el agua, el suelo y el sol para …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.SPC.3.GP3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:make-shade": {
    "none": "not yet read against this curriculum",
@@ -5199,13 +5277,29 @@
   },
   "K:sleep-play": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In “Dormir y moverme me hace bien” (3.º de preescolar) the child works at this goal: “Propone acciones que contribuyen a mantener su salud y bienestar, relacionadas con higiene personal, limpieza …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.HC.6.GP3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:trusted-adults": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In “Personas de confianza” (3.º de preescolar) the child works at this goal: “Conversa con sus pares acerca de lo que hacen para enfrentar situaciones de riesgo y buscan distintas …”. In “Personas de confianza” (3.º de preescolar) the child works at this goal: “Identifica situaciones en las que percibe que está en riesgo su integridad o la de otras personas”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.HC.4.GP3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.4.GP3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:calm-down": {
    "none": "not yet read against this curriculum",
@@ -5219,8 +5313,14 @@
   },
   "K:space-bubble": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten health pages of the English year (Stage D-5 batch K2); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In “Mi cuerpo es mío: pregunto antes” (3.º de preescolar) the child works at this goal: “Identifica situaciones en las que percibe que está en riesgo su integridad o la de otras personas”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.HC.4.GP3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:germ-busters": {
    "none": "not yet read against this curriculum",
@@ -5239,8 +5339,14 @@
   },
   "1:cup-telephone": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In “Teléfono de vasos: lo construyo y lo pruebo” (1.º de primaria) the child works at this goal: “Indaga y describe los sonidos producidos en su entorno; experimenta con diversos objetos o instrumentos …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.SPC.7.G1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:see-with-light": {
    "none": "not yet read against this curriculum",
@@ -5354,8 +5460,14 @@
   },
   "1:say-no-go-tell": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In “Digo no, me voy y lo cuento” (1.º de primaria) the child works at this goal: “Reconoce situaciones de riesgos sociales en las familias, la escuela y la comunidad, así como la importancia …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.HC.16.G1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:help-a-friend": {
    "none": "not yet read against this curriculum",
@@ -5449,8 +5561,14 @@
   },
   "2:be-a-pollinator": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In “¿Quién ayuda a la flor?” (2.º de primaria) the child works at this goal: “Observa, con apoyo de lupas y lentes de aumento, plantas y animales para comparar y representar sus …”. In “¿Quién ayuda a la flor?” (2.º de primaria) the child works at this goal: “Reconoce y describe cómo las personas aprovechan los componentes naturales para satisfacer sus necesidades de …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:schoolyard-survey": {
    "none": "not yet read against this curriculum",
@@ -5474,8 +5592,18 @@
   },
   "2:who-helps-me-choose": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In “Me cuidan y cuido: ¿a quién le toca?” (2.º de primaria) the child works at this goal: “Comprende la importancia de la responsabilidad compartida de los padres, autoridades y los pares, en la …”. In “Me cuidan y cuido: ¿a quién le toca?” (2.º de primaria) the child works at this goal: “Valora la importancia de pertenecer a una familia, grupo escolar, comunidad y/o pueblo donde niñas y niños …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.ENS.9.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.5.G2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:ad-detective": {
    "none": "not yet read against this curriculum",
@@ -5575,8 +5703,14 @@
   },
   "3:weather-problem": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In “Llueve muy fuerte en la colonia: ¿cuál es el problema?” (3.º de primaria) the child works at this goal: “Participa en acciones individuales y colectivas, en la escuela, barrio, pueblo, comunidad y entidad como …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F4.ENS.5.G3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:reduce-weather-damage": {
    "none": "not yet read against this curriculum",
@@ -5620,8 +5754,14 @@
   },
   "3:habitat-change": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In “Una carretera por el humedal: ¿qué hacemos?” (3.º de primaria) the child works at this goal: “Conoce cómo se puede contribuir a preservar los ecosistemas, así como sobre la importancia del respeto …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F4.ENS.1.G3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:how-germs-spread": {
    "none": "not yet read against this curriculum",
@@ -5675,8 +5815,18 @@
   },
   "K:class-rules": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "why": "In “Los acuerdos de nuestro salón” (3.º de preescolar) the child works at this goal: “Se expresa y participa con libertad y respeto en diversas situaciones y contextos, favoreciendo una cultura …”. In “Los acuerdos de nuestro salón” (3.º de preescolar) the child works at this goal: “Reconoce las distintas formas de ser y actuar de sus pares, para convivir en armonía”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.ENS.8.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.7.GP3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:take-turns-share": {
    "none": "not yet read against this curriculum",
@@ -5691,13 +5841,33 @@
   },
   "K:many-kinds-of-families": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "why": "In “Familias distintas, el mismo cariño” (2.º de primaria) the child works at this goal: “Valora la diversidad de familias y promueve el respeto entre las y los integrantes de estas, para el cuidado …”. In “Familias distintas, el mismo cariño” (2.º de primaria) the child works at this goal: “Reconoce el derecho de pertenecer a una familia que le cuide, proteja y brinde afecto para su bienestar …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.ENS.10.G2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:family-traditions": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "why": "In “Lo que saben las personas mayores” (3.º de preescolar) the child works at this goal: “Propone algunos saberes familiares y comunitarios, para resolver necesidades y situaciones en su hogar …”. In “Lo que saben las personas mayores” (3.º de preescolar) the child works at this goal: “Distingue, con ayuda de otras personas, situaciones en las que los saberes comunitarios son útiles y cuándo …”. In “Lo que saben las personas mayores” (3.º de preescolar) the child works at this goal: “Reconoce que algunas tradiciones surgen de situaciones, eventos o vivencias comunitarias relevantes y que se …”",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.SPC.2.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.2.GP3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.7.GP3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:long-ago-today": {
    "none": "not yet read against this curriculum",
@@ -5716,8 +5886,14 @@
   },
   "K:our-flag": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "why": "In “La bandera de México” (3.º de preescolar) the child works at this goal: “Entiende que los símbolos patrios representan los valores y la historia de México y los explica con sus …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.ENS.3.GP3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:martin-luther-king": {
    "none": "not yet read against this curriculum",
@@ -5726,8 +5902,14 @@
   },
   "K:fair-for-everyone": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "why": "In “¿Es justo para todas y todos?” (3.º de preescolar) the child works at this goal: “Se expresa y participa con libertad y respeto en diversas situaciones y contextos, favoreciendo una cultura …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.ENS.8.GP3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:land-and-water": {
    "none": "not yet read against this curriculum",
@@ -5736,8 +5918,14 @@
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "why": "In “Mi calle: ¿qué tiene y qué le falta?” (3.º de preescolar) the child works at this goal: “Reconoce algunas condiciones ambientales de su comunidad y dice cómo afectan a plantas, animales y personas …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.ENS.1.GP3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:hot-cold-places": {
    "none": "not yet read against this curriculum",
@@ -5751,13 +5939,29 @@
   },
   "K:class-vote": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "why": "In “Votamos: ¿qué libro leemos?” (3.º de preescolar) the child works at this goal: “Explica con sus palabras y mediante otros lenguajes, lo que entiende de cada uno de los derechos de niñas y …”. In “Votamos: ¿qué libro leemos?” (3.º de preescolar) the child works at this goal: “Se expresa y participa con libertad y respeto en diversas situaciones y contextos, favoreciendo una cultura …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.ENS.6.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.8.GP3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:rules-in-places": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "In “Reglas en distintos lugares” (1.º de primaria) the child works at this goal: “Colabora en la definición de normas básicas de convivencia para reconocer su influencia en la interacción …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.HC.13.G1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:class-meeting": {
    "none": "not yet read against this curriculum",
@@ -5776,8 +5980,14 @@
   },
   "1:old-postcard-clues": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "In “Detectives de una foto antigua” (1.º de primaria) the child works at this goal: “Identifica aspectos de la historia familiar y de la comunidad compartidos”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.HC.5.G1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:ask-someone-older": {
    "none": "not yet read against this curriculum",
@@ -5830,13 +6040,25 @@
   },
   "1:fourth-of-july": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "In “¿Por qué hay fiesta el 16 de septiembre?” (1.º de primaria) the child works at this goal: “Identifica y valora manifestaciones culturales y símbolos que identifican a la comunidad, pueblo o ciudad que …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.ENS.16.G1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:people-made-fairer": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "In “Benito Juárez y Leona Vicario” (1.º de primaria) the child works at this goal: “Identifica y valora manifestaciones culturales y símbolos que identifican a la comunidad, pueblo o ciudad que …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.ENS.16.G1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:goods-services-near-far": {
    "none": "not yet read against this curriculum",
@@ -5860,8 +6082,14 @@
   },
   "2:class-agreement": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "In “Tu idea y mi idea: acuerdo del grupo” (2.º de primaria) the child works at this goal: “Comprende y propone formas de solución a través del diálogo y la negociación en la que se beneficien las …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.ENS.11.G2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:community-laws": {
    "none": "not yet read against this curriculum",
@@ -5890,8 +6118,18 @@
   },
   "2:winter-traditions": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "In “Costumbres de diciembre: quien las tiene cuenta” (2.º de primaria) the child works at this goal: “Reconoce ideas, conocimientos, prácticas culturales y formas de organización, para explicar el significado …”. In “Costumbres de diciembre: quien las tiene cuenta” (2.º de primaria) the child works at this goal: “Valora la importancia de pertenecer a una familia, grupo escolar, comunidad y/o pueblo donde niñas y niños …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.HC.15.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.5.G2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:where-it-comes-from": {
    "none": "not yet read against this curriculum",
@@ -5910,8 +6148,18 @@
   },
   "2:two-accounts": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "In “Dos recuerdos de la pandemia” (2.º de primaria) the child works at this goal: “Expresa, mediante diferentes recursos, sus experiencias sobre los cambios en la vida y las actividades …”. In “Dos recuerdos de la pandemia” (2.º de primaria) the child works at this goal: “Reflexiona en torno a sus experiencias en cuanto al aprendizaje en línea, cambios en las relaciones con sus …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.HC.3.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.HC.3.G2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:old-photo-questions": {
    "none": "not yet read against this curriculum",
@@ -5945,8 +6193,14 @@
   },
   "3:civic-virtues": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "In “Lo que aprendí en mi familia: valores” (3.º de primaria) the child works at this goal: “Identifica formas de convivencia y socialización en las familias, para distinguir formas de participación y …”. In “Lo que aprendí en mi familia: valores” (3.º de primaria) the child works at this goal: “Identifica los valores que posee y que han sido heredados de su familia, para fomentar cuidados afectivos”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F4.HC.2.G3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:constitution": {
    "none": "not yet read against this curriculum",
@@ -5960,8 +6214,14 @@
   },
   "3:map-scale": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "In “Del plano al territorio: simbología y escala” (3.º de primaria) the child works at this goal: “Elabora representaciones cartográficas de la localidad o pueblo donde vive, considerando los puntos …”. In “Del plano al territorio: simbología y escala” (3.º de primaria) the child works at this goal: “Representa cartográficamente las características del territorio de su comunidad, como espacio de vida”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F4.ENS.1.G3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:grid-map": {
    "none": "not yet read against this curriculum",
@@ -6016,8 +6276,14 @@
   },
   "3:double-timeline": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "In “Pakal, Ocho Venado y Nezahualcóyotl: ¿quién vivió cuándo?” (3.º de primaria) the child works at this goal: “Identifica personas y grupos relevantes que incidieron en la historia de los pueblos que habitaban el …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F4.ENS.8.G3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:then-and-now": {
    "none": "not yet read against this curriculum",
@@ -6031,8 +6297,14 @@
   },
   "3:cause-effect-history": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "In “¿Por qué cambió este lugar?” (3.º de primaria) the child works at this goal: “Indaga sobre los cambios en la conformación territorial, poblacional e histórica de la comunidad y la entidad”. In “¿Por qué cambió este lugar?” (3.º de primaria) the child works at this goal: “Identifica eventos importantes de la historia de la comunidad: fundación, logros, personas o lugares …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F4.HC.11.G3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
@@ -6715,8 +6987,14 @@
   },
   "2:dissolving": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In “¿Qué se disuelve en el agua?” (3.º de primaria) the child works at this goal: “Describe la aplicación de la solubilidad del agua en actividades cotidianas y en la industria”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F4.SPC.8.G3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:avoid-waste": {
    "none": "not yet read against this curriculum",
@@ -6725,8 +7003,14 @@
   },
   "2:save-water-energy": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In “Menos agua, menos luz” (2.º de primaria) the child works at this goal: “Analiza aquellas actividades de los seres humanos que pueden tener un efecto negativo en la naturaleza …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.ENS.4.G2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:meadow-plants": {
    "none": "not yet read against this curriculum",
@@ -6775,8 +7059,14 @@
   },
   "3:forest-food-web": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In “La red del bosque: todo se sostiene” (3.º de primaria) the child works at this goal: “Reflexiona situaciones de riesgo o amenazas a la preservación de los ecosistemas, y sus posibles causas …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F4.ENS.1.G3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:compare-habitats": {
    "none": "not yet read against this curriculum",
@@ -6790,8 +7080,14 @@
   },
   "3:grain-to-bread": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In “Del maíz a la tortilla: trabajos que se siguen” (3.º de primaria) the child works at this goal: “Observa y describe prácticas socioculturales de su entorno; actividades productivas, comerciales …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F4.HC.11.G3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:changes-of-state": {
    "none": "not yet read against this curriculum",
@@ -7188,8 +7484,14 @@
   },
   "K:snow-ice-melt": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In “El hielo se derrite: ¿dónde primero?” (3.º de preescolar) the child works at this goal: “Explica los resultados de sus experimentos y los contrasta con los hallazgos de sus pares, confirma o …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.SPC.8.GP3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:what-things-are-for": {
    "none": "not yet read against this curriculum",
@@ -7213,8 +7515,14 @@
   },
   "K:me-and-a-friend": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In “En qué me parezco y en qué soy diferente” (3.º de preescolar) the child works at this goal: “Aprecia las características y cualidades propias, así como las de sus pares y de otras personas”. In “En qué me parezco y en qué soy diferente” (3.º de preescolar) the child works at this goal: “Expresa y representa con recursos de los distintos lenguajes, la imagen que tiene de sí y de las y los demás”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.HC.1.GP3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:rights-of-every-child": {
    "none": "not yet read against this curriculum",
@@ -7273,8 +7581,14 @@
   },
   "2:filter-water": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In “Filtramos agua turbia: clara no quiere decir potable” (2.º de primaria) the child works at this goal: “Describe y representa el efecto que tienen las actividades humanas en plantas, animales, agua, suelo y aire …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.SPC.4.G2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
@@ -7283,13 +7597,25 @@
   },
   "2:majority-decides-vote": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In “La mayoría decide, ¿y los demás?” (2.º de primaria) the child works at this goal: “Comprende y propone formas de solución a través del diálogo y la negociación en la que se beneficien las …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.ENS.11.G2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In “Eso no es justo: ¿qué hago?” (2.º de primaria) the child works at this goal: “Propone acciones y establece compromisos para favorecer el respeto a los derechos de todas las personas y los …”. In “Eso no es justo: ¿qué hago?” (2.º de primaria) the child works at this goal: “Promueve y participa en actividades igualitarias en su casa, la escuela y la comunidad”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.ENS.15.G2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:sweden-nordic-map": {
    "none": "not yet read against this curriculum",
@@ -7355,7 +7681,14 @@
   },
   "2:who-does-what-in-town": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "In “Juntas y juntos podemos: vivir en comunidad” (2.º de primaria) the child works at this goal: “Identifica las ventajas que conlleva: la seguridad, el intercambio, el sentido de pertenencia, la …”. In “Juntas y juntos podemos: vivir en comunidad” (2.º de primaria) the child works at this goal: “Identifica las necesidades de su comunidad y las formas de satisfacerlas a partir del uso del cuerpo o los …”.",
+   "rows": [
+    {
+     "id": "F3.HC.1.G2.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "3:citizens-take-part": {
    "none": "not yet read against this curriculum",
@@ -7427,7 +7760,14 @@
   },
   "3:strengths-and-supports": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "In “Mis fortalezas y mi gente” (3.º de primaria) the child works at this goal: “Valora las características cognitivas, motrices, afectivas y sociales, así como las necesidades de sus …”.",
+   "rows": [
+    {
+     "id": "F4.HC.10.G3.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "3:parts-of-wellness": {
    "none": "not yet read against this curriculum",
@@ -7836,7 +8176,14 @@
   },
   "2:how-things-move": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "why": "In “¿Qué viaja y por qué? Gente, cosas, ideas” (2.º de primaria) the child works at this goal: “Dialoga acerca de experiencias propias o de otras personas de su comunidad que han migrado dentro del país o …”. In “¿Qué viaja y por qué? Gente, cosas, ideas” (2.º de primaria) the child works at this goal: “Indaga en fuentes orales, escritas, fotográficas, testimoniales y digitales, los cambios y permanencias en la …”.",
+   "rows": [
+    {
+     "id": "F3.ENS.18.G2.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "3:fair-test-a-model": {
    "none": "not yet read against this curriculum",
@@ -7880,7 +8227,14 @@
   },
   "K:bullying-say-stop-help-tell": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In “Digo “alto”, ayudo y lo cuento” (3.º de preescolar) the child works at this goal: “Identifica situaciones en las que percibe que está en riesgo su integridad o la de otras personas”.",
+   "rows": [
+    {
+     "id": "F2.HC.4.GP3.4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "1:where-biting-bugs-are": {
    "none": "not yet read against this curriculum",
@@ -7920,7 +8274,14 @@
   },
   "1:grown-ups-phone-number": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In “Mi tarjeta de emergencia: 911 y un número de confianza” (1.º de primaria) the child works at this goal: “Reconoce y ejerce su capacidad para tomar decisiones, distinguiendo situaciones en las que niñas y niños …”. In “Mi tarjeta de emergencia: 911 y un número de confianza” (1.º de primaria) the child works at this goal: “Intercambia experiencias acerca de situaciones de riesgo, para compartir acciones encaminadas a su prevención”.",
+   "rows": [
+    {
+     "id": "F3.HC.14.G1.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "1:safe-or-unsafe-stay-away": {
    "none": "not yet read against this curriculum",
@@ -7968,7 +8329,14 @@
   },
   "2:reading-feelings-clues": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In “Una emoción que me ayudó” (2.º de primaria) the child works at this goal: “Reflexiona sobre experiencias personales en las que las emociones le ayudaron en la resolución de situaciones …”.",
+   "rows": [
+    {
+     "id": "F3.HC.20.G2.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "2:good-friends-fix-a-friendship": {
    "none": "not yet read against this curriculum",
@@ -7984,7 +8352,14 @@
   },
   "2:strangers-and-unsafe-situations": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In “Digo que no y busco ayuda” (2.º de primaria) the child works at this goal: “Reconoce que los órganos sexuales son partes privadas que no deben ser tocadas por otras personas, para …”.",
+   "rows": [
+    {
+     "id": "F3.SPC.1.G2.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "2:weapons-dont-touch-leave-tell": {
    "none": "not yet read against this curriculum",
@@ -8040,11 +8415,25 @@
   },
   "3:safe-places-walk-away-tell": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In “Riesgos de mi región y qué hago” (3.º de primaria) the child works at this goal: “Analiza críticamente y distingue situaciones cotidianas en las que se ejerce la capacidad para tomar …”.",
+   "rows": [
+    {
+     "id": "F4.ENS.17.G3.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "3:my-personal-safety-plan": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In “Pedir ayuda no es acusar: mi plan” (3.º de primaria) the child works at this goal: “Analiza situaciones de riesgo social en la comunidad y el contexto donde vive, como la violencia doméstica y …”.",
+   "rows": [
+    {
+     "id": "F4.HC.19.G3.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "3:every-child-deserves-care": {
    "none": "not yet read against this curriculum",
@@ -8084,7 +8473,14 @@
   },
   "1:family-celebrations-traditions": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In “Dos familias, dos costumbres” (1.º de primaria) the child works at this goal: “Identifica aspectos de la historia familiar y de la comunidad compartidos”. In “Dos familias, dos costumbres” (1.º de primaria) the child works at this goal: “Reconoce y comparte valores, como: la solidaridad, la participación, la reciprocidad, el respeto, entre …”. In “Dos familias, dos costumbres” (1.º de primaria) the child works at this goal: “Indaga acerca de ideas, conocimientos, prácticas culturales, formas de organización y acuerdos familiares …”.",
+   "rows": [
+    {
+     "id": "F3.HC.5.G1.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "1:how-families-meet-needs": {
    "none": "not yet read against this curriculum",
@@ -8092,7 +8488,14 @@
   },
   "1:inventions-changed-family-life": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In “Aparatos que nos ayudan a comunicarnos y aprender” (1.º de primaria) the child works at this goal: “Reconoce las tecnologías que se utilizan en su entorno y los beneficios que proporcionan en la comunicación y …”.",
+   "rows": [
+    {
+     "id": "F3.HC.19.G1.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "1:the-two-pledges": {
    "none": "not yet read against this curriculum",
@@ -8108,7 +8511,14 @@
   },
   "1:folktales-and-legends": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In “Lo que identifica a una comunidad” (1.º de primaria) the child works at this goal: “Identifica y valora manifestaciones culturales y símbolos que identifican a la comunidad, pueblo o ciudad que …”. In “Lo que identifica a una comunidad” (1.º de primaria) the child works at this goal: “Identifica y describe algunas prácticas socioculturales que forman parte de su entorno, relacionadas con el …”.",
+   "rows": [
+    {
+     "id": "F3.SPC.3.G1.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "1:where-in-the-classroom": {
    "none": "not yet read against this curriculum",
@@ -8120,7 +8530,14 @@
   },
   "1:landforms-water-weather": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In “Montaña, valle, río y costa” (1.º de primaria) the child works at this goal: “Describe y reconoce la existencia de otros seres vivos (animales, plantas, hongos y microorganismos), y …”. In “Montaña, valle, río y costa” (1.º de primaria) the child works at this goal: “Platica sobre las características geográficas, climáticas, ambientales, socioculturales y lingüísticas de su …”.",
+   "rows": [
+    {
+     "id": "F3.ENS.2.G1.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "1:many-jobs-one-good": {
    "none": "not yet read against this curriculum",
@@ -8160,7 +8577,14 @@
   },
   "2:past-present-future": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In “Antes, ahora y después” (2.º de primaria) the child works at this goal: “Escribe acerca de sucesos de su historia personal y familiar y los apoya con dibujos, fotografías o imágenes …”.",
+   "rows": [
+    {
+     "id": "F3.HC.4.G2.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "2:make-a-timeline": {
    "none": "not yet read against this curriculum",
@@ -8771,7 +9195,18 @@
   },
   "2:research-questions-and-sources": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "In “Busco información con ayuda de la tecnología” (2.º de primaria) the child works at this goal: “Utiliza las tecnologías de la información y la comunicación para investigar temas de su interés”. In “Busco información con ayuda de la tecnología” (2.º de primaria) the child works at this goal: “Comparte y organiza la información investigada con sus compañeras y compañeros”.",
+   "rows": [
+    {
+     "id": "F3.HC.19.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.HC.19.G2.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "3:syllable-types-split-and-spell": {
    "none": "not yet read against this curriculum",
@@ -8882,7 +9317,18 @@
   },
   "1:online-feels-wrong-get-help": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
+   "why": "In “En internet: paro, no contesto y aviso” (1.º de primaria) the child works at this goal: “Analiza la importancia del respeto a la dignidad e integridad a partir del cuidado de su cuerpo y reconocer …”. In “En internet: paro, no contesto y aviso” (1.º de primaria) the child works at this goal: “Identifica y describe las responsabilidades compartidas que tienen estudiantes, adultos, padres y …”. In “En internet: paro, no contesto y aviso” (1.º de primaria) the child works at this goal: “Reconoce y ejerce su capacidad para tomar decisiones, distinguiendo situaciones en las que niñas y niños …”",
+   "rows": [
+    {
+     "id": "F3.ENS.8.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.9.G1.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "1:poisoning-look-get-help": {
    "none": "not yet read against this curriculum",
@@ -8930,7 +9376,14 @@
   },
   "K:feelings-and-what-helps": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "why": "In “Un momento, dos emociones” (3.º de preescolar) the child works at this goal: “Establece vínculos afectivos y de empatía con sus pares y otras personas, a partir de la convivencia …”.",
+   "rows": [
+    {
+     "id": "F2.HC.4.GP3.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "K:solve-a-toy-problem": {
    "none": "not yet read against this curriculum",
@@ -9029,7 +9482,14 @@
   },
   "K:magnets-push-and-pull": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "In “¿Lo atrae el imán?” (3.º de preescolar) the child works at this goal: “Explica los resultados de sus experimentos y los contrasta con los hallazgos de sus pares, confirma o …”.",
+   "rows": [
+    {
+     "id": "F2.SPC.8.GP3.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "K:light-helps-us-see": {
    "none": "not yet read against this curriculum",
@@ -9037,7 +9497,14 @@
   },
   "K:what-is-this-place-like": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "In “Selva, desierto, mar y montaña: ¿cómo es este lugar?” (3.º de preescolar) the child works at this goal: “Se apoya en recursos impresos y digitales como fotografías, imágenes o videos para profundizar en sus …”.",
+   "rows": [
+    {
+     "id": "F2.SPC.1.GP3.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "K:solve-it-in-six-steps": {
    "none": "not yet read against this curriculum",
@@ -9049,7 +9516,14 @@
   },
   "K:sharp-and-dangerous-things": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "In “Esto lastima: no lo toco y aviso” (3.º de preescolar) the child works at this goal: “Respeta y pone en práctica, medidas de seguridad al manipular objetos, herramientas y materiales en …”. In “Esto lastima: no lo toco y aviso” (3.º de preescolar) the child works at this goal: “Identifica situaciones en las que percibe que está en riesgo su integridad o la de otras personas”.",
+   "rows": [
+    {
+     "id": "F2.HC.4.GP3.4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "K:letter-or-word": {
    "none": "not yet read against this curriculum",
@@ -9132,7 +9606,14 @@
   },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "In “Me adapto o cambio el lugar” (3.º de primaria) the child works at this goal: “Reconoce y analiza otras cosmovisiones o formas de relación de la sociedad con la naturaleza de pueblos …”. In “Me adapto o cambio el lugar” (3.º de primaria) the child works at this goal: “Indaga las interacciones de la comunidad con los ecosistemas del territorio, reconociendo: rasgos físicos …”.",
+   "rows": [
+    {
+     "id": "F4.ENS.3.G3.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-world"
   },
   "3:why-communities-formed": {
    "none": "not yet read against this curriculum",
@@ -9568,13 +10049,29 @@
   },
   "K:our-tree-through-the-year": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In “Nuestro árbol en secas y en lluvias” (3.º de preescolar) the child works at this goal: “Distingue algunas características del entorno natural: plantas, animales, cuerpos de agua, clima, entre otras”. In “Nuestro árbol en secas y en lluvias” (3.º de preescolar) the child works at this goal: “Elabora e interpreta registros para organizar objetos y elementos del entorno mediante dibujos, tablas …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.SPC.1.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.7.GP3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:kita-garden": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In “Sembramos, regamos y cosechamos” (3.º de preescolar) the child works at this goal: “Sugiere y lleva a cabo algunas acciones sustentables a su alcance, para cuidar el ambiente natural y fomentar …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.ENS.2.GP3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:animals-prepare-for-winter": {
    "none": "not yet read against this curriculum",
@@ -9743,8 +10240,18 @@
   },
   "K:festivals-of-the-world": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In “Fiestas de noviembre a febrero: quien la celebra cuenta” (3.º de preescolar) the child works at this goal: “Reconoce que algunas tradiciones surgen de situaciones, eventos o vivencias comunitarias relevantes y que se …”. In “Fiestas de noviembre a febrero: quien la celebra cuenta” (3.º de preescolar) the child works at this goal: “Aprecia la riqueza de la historia de su comunidad a través de relatos, historias, leyendas, mitos …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.ENS.3.GP3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.3.GP3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:food-from-around-the-world": {
    "none": "not yet read against this curriculum",
@@ -9883,13 +10390,29 @@
   },
   "K:emergency-112": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In “Simulacro y 911: sé qué hacer” (3.º de preescolar) the child works at this goal: “Propone y lleva a cabo, acciones de seguridad y formas de colaboración en situaciones de riesgo, accidentes o …”. In “Simulacro y 911: sé qué hacer” (3.º de preescolar) the child works at this goal: “Conversa con sus pares acerca de lo que hacen para enfrentar situaciones de riesgo y buscan distintas …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.HC.8.GP3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.4.GP3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:shared-meal": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In “Ponemos la mesa” (3.º de preescolar) the child works at this goal: “Asume actitudes prosociales como compartir, ayudar y colaborar, al participar y mejorar las relaciones de …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.HC.5.GP3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:my-body-belongs-to-me": {
    "none": "not yet read against this curriculum",
@@ -10564,8 +11087,14 @@
   },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In “Aire, agua, suelo y Sol en relatos y cantos” (3.º de primaria) the child works at this goal: “Identifica y valora la presencia del aire, agua, suelo y Sol en las expresiones culturales de diversas …”.",
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F4.SPC.5.G3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:sami-stories-and-beliefs": {
    "none": "not yet read against this curriculum",
@@ -10940,6 +11469,10 @@
     {
      "id": "F2.ENS.4.GP3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.3.GP3.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child compares a picture of the same square long ago and now, finds what is new and what remains, and looks for something old in its own place.",
@@ -10954,6 +11487,14 @@
     {
      "id": "F3.ENS.15.G1.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.ENS.8.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.7.GP3.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone.",
@@ -10987,7 +11528,7 @@
    "rows": [
     {
      "id": "F3.ENS.17.G1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.ENS.16.G2.2",
@@ -11017,7 +11558,18 @@
   },
   "1:flag-and-national-symbols": {
    "none": "the goal of this curriculum on national symbols names those of its own country, not the Swedish ones",
-   "review": "new-1, read against the goal texts 2026-12-22"
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.ENS.16.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.16.G2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “La bandera de México” (1.º de primaria) the child works at this goal: “Identifica y valora manifestaciones culturales y símbolos que identifican a la comunidad, pueblo o ciudad que …”. In “Los tres símbolos patrios” (2.º de primaria) the child works at this goal: “Reconoce y valora símbolos nacionales que nos identifican como parte de México (el himno, el escudo y la …”."
   },
   "1:everyone-can": {
    "rows": [
@@ -11037,11 +11589,15 @@
    "rows": [
     {
      "id": "F3.ENS.5.G1.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.LEN.3.G2.4",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.ENS.5.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "In a circle the child agrees or disagrees with statements about friendship, gives reasons and answers the thoughts of others.",
@@ -11060,6 +11616,10 @@
     {
      "id": "F2.HC.6.GP3.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.HC.2.GP3.4",
+     "rel": "teaches"
     }
    ],
    "why": "The child runs, jumps and balances outdoors in different weather, feels its heart beat and says what made it warm.",
@@ -11126,6 +11686,10 @@
     {
      "id": "F3.HC.14.G1.3",
      "rel": "teaches"
+    },
+    {
+     "id": "F3.HC.13.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child finds what is dangerous in a drawn gym and says what one does to keep oneself and others safe.",
@@ -11135,7 +11699,7 @@
    "rows": [
     {
      "id": "F3.HC.10.G1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child reads cards with long and short beats and claps, stamps and moves to them in time.",
@@ -11203,7 +11767,7 @@
     },
     {
      "id": "F2.HC.5.GP3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to.",
@@ -11361,7 +11925,7 @@
     },
     {
      "id": "F3.ENS.17.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child sorts what was done in school a hundred years ago, today or both, draws the old classroom and writes what has become better and why.",
@@ -11381,7 +11945,11 @@
    "rows": [
     {
      "id": "F3.HC.13.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.HC.12.G2.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child reads the same rule from three religions and from people without religion, finds what is alike and uses it in situations of the school day.",
@@ -11399,7 +11967,7 @@
    "rows": [
     {
      "id": "F4.ENS.6.G3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child finds mountain, forest, plain, archipelago, lake and river on a map of the country and tells how people use each kind of nature and why the fields lie on the plain.",
@@ -11456,6 +12024,10 @@
     {
      "id": "F4.ENS.13.G3.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F4.ENS.3.G3.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child reads why the countries of the world wrote down the human rights in 1948, matches rights to everyday examples and writes what happens to someone without one.",
@@ -11541,7 +12113,7 @@
    "rows": [
     {
      "id": "F3.HC.11.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child chooses words for how dancing, ball games, balancing, swimming and a walk in the forest felt, tells a friend and listens to the friend’s answer.",
@@ -12105,7 +12677,14 @@
   },
   "P:our-flag": {
    "none": "the goal of this curriculum on national symbols names those of its own country, not the Swedish ones",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F2.ENS.3.GP3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “El águila, el nopal y el himno: ¿cuándo y cómo?” (3.º de preescolar) the child works at this goal: “Entiende que los símbolos patrios representan los valores y la historia de México y los explica con sus …”."
   },
   "1:ch-words": {
    "none": "a point of Dutch spelling: a letter group of Dutch words that is learned as a whole",
@@ -12948,6 +13527,10 @@
     {
      "id": "F4.ENS.12.G3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F4.ENS.18.G3.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child finds who is shown and who is missing in advertisements, games and films, learns what a norm and a stereotype are and makes a picture that includes everyone. A goal marked as prepared comes later or asks for more than this page.",
@@ -12990,6 +13573,14 @@
     {
      "id": "F3.SPC.8.G1.1",
      "rel": "teaches"
+    },
+    {
+     "id": "F3.HC.14.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.2.G1.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child colours a strip of the day by sleep, movement, thinking, eating and rest, reads it and counts the hours of sleep.",
@@ -13023,7 +13614,19 @@
    "rows": [
     {
      "id": "F3.ENS.2.G1.2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.2.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.2.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.2.G2.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child sits still outdoors and notes what is seen, heard, smelled and touched and how it feels. A goal marked as prepared comes later or asks for more than this page.",
@@ -13089,7 +13692,7 @@
     },
     {
      "id": "F3.ENS.6.G1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child matches every right at school with the duty that goes with it. A goal marked as prepared comes later or asks for more than this page.",
@@ -13121,11 +13724,29 @@
   },
   "1:la-marseillaise": {
    "none": "no content of the Mexican programme for these grades asks for the French national anthem; where this curriculum names such things, it names those of its own country",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.ENS.16.G2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “El Himno Nacional Mexicano: seis palabras” (2.º de primaria) the child works at this goal: “Reconoce y valora símbolos nacionales que nos identifican como parte de México (el himno, el escudo y la …”."
   },
   "1:remembrance-days": {
    "none": "no content of the Mexican programme for these grades asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F3.ENS.16.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.4.G1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Los días de la patria en el calendario” (1.º de primaria) the child works at this goal: “Identifica y valora manifestaciones culturales y símbolos que identifican a la comunidad, pueblo o ciudad que …”. In “Los días de la patria en el calendario” (1.º de primaria) the child works at this goal: “Reconoce que existen diferentes formas de nombrar y entender, tanto a las actividades humanas como su orden …”."
   },
   "1:seasons-where-i-live": {
    "rows": [
@@ -13149,7 +13770,7 @@
     },
     {
      "id": "F3.ENS.4.G1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child tells what comes back (day, week, seasons) from what goes on for good and uses a wheel or a line for it. A goal marked as prepared comes later or asks for more than this page.",
@@ -13184,6 +13805,14 @@
     {
      "id": "F3.SPC.1.G2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.ENS.15.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.15.G2.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child names with the correct words what the bodies of girls and boys have in common and what is different, and rejects ideas such as \"that is for girls\". A goal marked as prepared comes later or asks for more than this page.",
@@ -13276,6 +13905,10 @@
     {
      "id": "F4.SPC.8.G3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.8.GP3.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child mixes sugar, salt, sand and rice with water, watches what is no longer seen and what stays at the bottom, and sorts the results. A goal marked as prepared comes later or asks for more than this page.",
@@ -13289,7 +13922,7 @@
     },
     {
      "id": "F2.SPC.3.GP3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child does small experiments with a bag, a straw and a balloon and says what the air has done. A goal marked as prepared comes later or asks for more than this page.",
@@ -13404,6 +14037,10 @@
     {
      "id": "F2.SPC.5.GP3.1",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.2.GP3.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child traces both hands, knows left and right on itself, puts things left or right of a child and finds its way on a page.",
@@ -13473,7 +14110,7 @@
    "rows": [
     {
      "id": "F2.ENS.4.GP3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F2.ENS.4.GP3.2",
@@ -13487,7 +14124,7 @@
    "rows": [
     {
      "id": "F2.ENS.2.GP3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.SPC.3.G1.1",
@@ -13769,7 +14406,7 @@
    "rows": [
     {
      "id": "F3.SPC.3.G2.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child predicts and counts on which side woodlice stay, concludes and tells which one thing was changed. A goal marked as prepared comes later or asks for more than this page.",
@@ -13790,6 +14427,14 @@
     {
      "id": "F3.SPC.3.G2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.ENS.2.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.2.G2.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child sorts what one living thing finds with another: food, shelter, protection, transport. A goal marked as prepared comes later or asks for more than this page.",
@@ -13855,6 +14500,10 @@
    "rows": [
     {
      "id": "F3.SPC.2.G2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.HC.14.G2.2",
      "rel": "teaches"
     }
    ],
@@ -13952,6 +14601,14 @@
     {
      "id": "F3.SPC.1.G1.2",
      "rel": "extends"
+    },
+    {
+     "id": "F3.SPC.1.G2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.HC.7.G2.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child says what changes and what stays when one grows, writes what the own body can do and mends a teasing. A goal marked as extended is already passed: the page goes further.",
@@ -14005,11 +14662,15 @@
    "rows": [
     {
      "id": "F4.SPC.5.G3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F4.ENS.1.G3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F4.SPC.5.G3.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child sorts the small animals of the soil with a key and explains what earthworms do for the soil. A goal marked as prepared comes later or asks for more than this page.",
@@ -14175,7 +14836,7 @@
    "rows": [
     {
      "id": "F4.ENS.16.G3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child explains liberty, equality and fraternity, finds the missing one in a scene and mends the situation. A goal marked as prepared comes later or asks for more than this page.",
@@ -14545,7 +15206,11 @@
    "rows": [
     {
      "id": "F3.SPC.5.G1.3",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.7.G1.4",
+     "rel": "teaches"
     }
    ],
    "why": "The child matches a problem to a thing that helps, draws and names an invention of its own, tells what it does and makes it better. A goal marked as prepared comes later or asks for more than this page.",
@@ -14563,7 +15228,11 @@
    "rows": [
     {
      "id": "F3.ENS.14.G1.2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.14.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child chooses what to do in small everyday dilemmas, draws an ending and gives a reason with because. A goal marked as prepared comes later or asks for more than this page.",
@@ -14607,7 +15276,11 @@
    "rows": [
     {
      "id": "F3.ENS.4.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.8.G2.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child tells the summer side from the winter side of the old Norwegian calendar stick, matches signs to dates and draws a sign for its own birthday. A goal marked as prepared comes later or asks for more than this page.",
@@ -14617,7 +15290,7 @@
    "rows": [
     {
      "id": "F3.SPC.8.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child reads what an old weather sign says, counts how often it was right and keeps a weather table with temperature for five days. A goal marked as prepared comes later or asks for more than this page.",
@@ -14641,7 +15314,7 @@
     },
     {
      "id": "F3.ENS.6.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child says which right of the child is broken in a scene, who can help and the number of the help line and writes two adults it can tell. A goal marked as prepared comes later or asks for more than this page.",
@@ -14655,7 +15328,7 @@
     },
     {
      "id": "F3.ENS.16.G2.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child finds the things of a living room of 1965, pairs then with now, reads about a girl of that time and writes what was so before and is so now. A goal marked as prepared comes later or asks for more than this page.",
@@ -14715,11 +15388,15 @@
    "rows": [
     {
      "id": "F2.ENS.2.GP3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F2.ENS.2.GP1.2",
      "rel": "extends"
+    },
+    {
+     "id": "F2.SPC.8.GP3.5",
+     "rel": "teaches"
     }
    ],
    "why": "The child puts the way of milk and of bread in order from the cow and the field to the table and finds where cheese, butter, honey, jam and crisps begin. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
@@ -14837,7 +15514,7 @@
     },
     {
      "id": "F2.HC.8.GP3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child recognises high water at the dike, a whirlwind and the crack of an earthquake, says what helps and draws a strong dike. A goal marked as prepared comes later or asks for more than this page.",
@@ -15101,7 +15778,14 @@
   },
   "3:dutch-provinces": {
    "none": "no content of the Mexican programme for these grades asks for the provinces of the Netherlands; where it names such things, it names those of its own country",
-   "review": "crosswalk-new-7, 2026-12-23"
+   "review": "es-adapt-world",
+   "rows": [
+    {
+     "id": "F4.ENS.6.G3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In “Las 32 entidades de México” (3.º de primaria) the child works at this goal: “Localiza y reconoce la forma, extensión y límites territoriales, la organización política de la comunidad y …”."
   },
   "3:dutch-capitals-and-waters": {
    "none": "no content of the Mexican programme for these grades asks for the cities, rivers and lakes of the Netherlands; where it names such things, it names those of its own country",
@@ -15230,6 +15914,14 @@
     {
      "id": "F2.ENS.3.GP3.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.ENS.3.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.3.GP3.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child marks what belongs to 17 May, colours the flag, counts things in the parade and draws itself in it. A goal marked as prepared comes later or asks for more than this page.",
@@ -15281,7 +15973,7 @@
    "rows": [
     {
      "id": "F4.SPC.6.G3.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child says what a cow, a salmon, a hen and a dog need, judges whether an animal has a good life, suggests an improvement and says why there is a law. A goal marked as prepared comes later or asks for more than this page.",
@@ -15310,6 +16002,14 @@
     {
      "id": "F4.HC.5.G3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F4.HC.10.G3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.HC.10.G3.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child tells which sentences about bodies and interests hold for everybody and which for some, and corrects a sentence that says what girls or boys have to like. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
@@ -15339,7 +16039,7 @@
    "rows": [
     {
      "id": "F4.ENS.12.G3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child sees who is with the others and who is outside, chooses and writes sentences that invite, names feelings in a story and writes its ending. A goal marked as prepared comes later or asks for more than this page.",
@@ -15391,7 +16091,7 @@
    "rows": [
     {
      "id": "F4.ENS.12.G3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F4.ENS.13.G3.2",
@@ -15897,6 +16597,10 @@
     {
      "id": "F3.SPC.8.G2.1",
      "rel": "extends"
+    },
+    {
+     "id": "F4.SPC.10.G3.1",
+     "rel": "teaches"
     }
    ],
    "why": "The seasons are explained with the tilt of the Earth and its way round the Sun. A goal marked as extended is already passed: the page goes further.",
@@ -15968,7 +16672,11 @@
    "rows": [
     {
      "id": "F3.ENS.12.G2.2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.14.G2.2",
+     "rel": "teaches"
     }
    ],
    "why": "The class explains what a promise is, what happens when it is kept or broken, and when a promise does not bind. A goal marked as prepared comes later or asks for more than this page.",
@@ -15988,7 +16696,11 @@
    "rows": [
     {
      "id": "F4.ENS.8.G3.1",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.ENS.8.G3.2",
+     "rel": "teaches"
     }
    ],
    "why": "A prehistoric rock painting is described, and what is seen is told from what is supposed. A goal marked as prepared comes later or asks for more than this page.",
@@ -16020,7 +16732,11 @@
    "rows": [
     {
      "id": "F3.ENS.6.G1.1",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.5.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "Rights of the child are matched to pictures and a right is told from a wish. A goal marked as prepared comes later or asks for more than this page.",
@@ -16120,6 +16836,10 @@
    "rows": [
     {
      "id": "F2.ENS.5.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.3.GP3.1",
      "rel": "teaches"
     }
    ],

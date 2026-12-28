@@ -1,0 +1,393 @@
+{
+ "$comment": "3.º de preescolar, Saberes y pensamiento científico sin matemáticas: the Mexican year authored 2026-12-28 on the Programa Sintético de la Fase 2 (2022). See docs/daily-teaching-system/year/YEAR-ADAPT.es.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines es/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "esk-sab-naturaleza",
+   "slug": "explorar-la-naturaleza-3-preescolar",
+   "title": "Exploramos la naturaleza",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "La naturaleza en preescolar: fichas para 3.º",
+   "metaDescription": "Fichas para explorar la naturaleza en 3.º de preescolar: {L} lecciones en {W} semanas con lupa, hojas, semillas, piedras, seres vivos y paisajes.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:scientist-tools",
+     "types": [
+      "K-896"
+     ],
+     "title": "¿Qué herramienta me ayuda a observar?",
+     "line": "F2.SPC.7.GP3.5"
+    },
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "title": "¿Hoja, semilla o fruto? Ordenamos lo que juntamos",
+     "line": "F2.SPC.7.GP3.2 F2.SPC.1.GP3.3"
+    },
+    {
+     "point": "K:observe-rocks",
+     "types": [
+      "K-829"
+     ],
+     "title": "Miramos piedras de cerca",
+     "line": "F2.SPC.8.GP3.1 F2.SPC.7.GP3.1"
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "title": "Seres vivos y no vivos",
+     "line": "F2.SPC.1.GP3.3"
+    },
+    {
+     "point": "K:what-is-this-place-like",
+     "types": [
+      "K-982"
+     ],
+     "title": "Selva, desierto, mar y montaña: ¿cómo es este lugar?",
+     "line": "F2.SPC.1.GP3.1 F2.SPC.1.GP3.2"
+    },
+    {
+     "point": "K:we-found-out",
+     "types": [
+      "K-890"
+     ],
+     "title": "Lo investigamos: ¿cómo lo supimos?",
+     "line": "F2.SPC.3.GP3.1 F2.SPC.2.GP3.3"
+    }
+   ]
+  },
+  {
+   "id": "esk-sab-cuerpo",
+   "slug": "mi-cuerpo-y-los-sentidos-preescolar",
+   "title": "Mi cuerpo y mis sentidos",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "El cuerpo y los sentidos: fichas de preescolar",
+   "metaDescription": "El cuerpo humano y los cinco sentidos en 3.º de preescolar: {L} lecciones en {W} semanas sobre partes del cuerpo, articulaciones, respiración y descanso.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-354",
+      "K-360",
+      "K-361",
+      "K-362"
+     ],
+     "title": "Las partes de mi cuerpo",
+     "line": "F2.SPC.3.GP3.5"
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "title": "Los cinco sentidos",
+     "line": "F2.SPC.3.GP3.5 F2.SPC.1.GP3.4"
+    },
+    {
+     "point": "K:joints-where-i-bend",
+     "types": [
+      "K-001"
+     ],
+     "title": "¿Por dónde se dobla mi cuerpo?",
+     "line": "F2.SPC.3.GP3.5"
+    },
+    {
+     "point": "K:what-my-body-does",
+     "types": [
+      "K-096"
+     ],
+     "title": "Después de correr: ¿qué siente mi cuerpo?",
+     "line": "F2.SPC.3.GP3.5 F2.HC.2.GP3.4"
+    }
+   ]
+  },
+  {
+   "id": "esk-sab-animales",
+   "slug": "animales-3-preescolar",
+   "title": "Animales: cómo son y qué necesitan",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Animales para preescolar: crías, casas y cuidados",
+   "metaDescription": "Fichas de animales para 3.º de preescolar: {L} lecciones en {W} semanas sobre crías, casas, comida, patas y cómo cuidar a un animal con respeto.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "title": "Las crías de los animales",
+     "line": "F2.SPC.1.GP3.3"
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209",
+      "K-383"
+     ],
+     "title": "Mascotas, animales de granja y silvestres",
+     "line": "F2.SPC.1.GP3.3"
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "title": "¿Cuántas patas tiene?",
+     "line": "F2.SPC.1.GP3.3 F2.SPC.7.GP3.5"
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "title": "¿Cómo lo trato bien?",
+     "line": "F2.ENS.1.GP3.1"
+    },
+    {
+     "point": "K:home-for-minibeasts",
+     "types": [
+      "K-071"
+     ],
+     "title": "Una casa para los bichos del patio",
+     "line": "F2.ENS.1.GP3.1 F2.ENS.1.GP3.2"
+    }
+   ]
+  },
+  {
+   "id": "esk-sab-materiales",
+   "slug": "materiales-y-experimentos-preescolar",
+   "title": "Materiales y experimentos",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Experimentos para preescolar: agua, imán y hielo",
+   "metaDescription": "Experimentos con materiales en 3.º de preescolar: {L} lecciones en {W} semanas con hielo, agua, imanes, telas, instrumentos y artesanías hechas a mano.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:keeps-water-out",
+     "types": [
+      "K-055"
+     ],
+     "title": "¿El agua pasa o se queda arriba?",
+     "line": "F2.SPC.8.GP3.1 F2.SPC.8.GP3.2"
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "title": "¿Lo atrae el imán?",
+     "line": "F2.SPC.8.GP3.2 F2.SPC.8.GP3.3"
+    },
+    {
+     "point": "K:what-dissolves",
+     "types": [
+      "K-045"
+     ],
+     "title": "¿Se ve o ya no se ve? Mezclamos con agua",
+     "line": "F2.SPC.7.GP3.4 F2.SPC.8.GP3.2"
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "title": "El hielo se derrite: ¿dónde primero?",
+     "line": "F2.SPC.7.GP3.4 F2.SPC.8.GP3.3"
+    },
+    {
+     "point": "K:build-instruments",
+     "types": [
+      "K-784"
+     ],
+     "title": "Construimos un instrumento que suena",
+     "line": "F2.SPC.8.GP3.6"
+    },
+    {
+     "point": "K:made-by-hand-in-mexico",
+     "needs": "es-science-n1",
+     "title": "Hecho a mano: barro, papel, hilo y palma",
+     "line": "F2.SPC.8.GP3.4"
+    }
+   ]
+  },
+  {
+   "id": "esk-sab-cielo-tiempo",
+   "slug": "tiempo-cielo-y-tierra-preescolar",
+   "title": "El tiempo, el cielo y la Tierra",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "El tiempo, el cielo y los volcanes en preescolar",
+   "metaDescription": "El tiempo, el cielo y la Tierra en 3.º de preescolar: {L} lecciones en {W} semanas sobre calor, lluvia, aire, Sol, Luna, volcanes, granizo y eclipses.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-356",
+      "K-364"
+     ],
+     "title": "¿Qué tiempo hace hoy? Mi registro de la semana",
+     "line": "F2.SPC.1.GP3.1 F2.SPC.7.GP3.3"
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-211",
+      "K-365"
+     ],
+     "title": "Frío, templado o caliente",
+     "line": "F2.SPC.1.GP3.4"
+    },
+    {
+     "point": "K:air-is-there",
+     "types": [
+      "K-051"
+     ],
+     "title": "El aire está aquí aunque no se vea",
+     "line": "F2.SPC.1.GP3.4 F2.SPC.3.GP3.2"
+    },
+    {
+     "point": "K:sun-warms",
+     "types": [
+      "K-703"
+     ],
+     "title": "¿Dónde está más caliente: al sol o a la sombra?",
+     "line": "F2.SPC.1.GP3.4 F2.SPC.3.GP3.2"
+    },
+    {
+     "point": "K:volcano-hail-waterfall-eclipse",
+     "needs": "es-science-n2",
+     "title": "Volcán, granizo, cascada y eclipse: ¿qué pasa?",
+     "line": "F2.SPC.3.GP3.4 F2.SPC.1.GP3.5"
+    }
+   ]
+  },
+  {
+   "id": "esk-sab-plantas",
+   "slug": "plantas-y-huerto-preescolar",
+   "title": "Plantas, huerto y comida",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Plantas y huerto en preescolar: fichas y registro",
+   "metaDescription": "Plantas y huerto en 3.º de preescolar: {L} lecciones en {W} semanas para sembrar un frijol, cuidarlo, saber dónde crece la comida y no desperdiciar.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "title": "¿Qué necesitan las plantas para crecer?",
+     "line": "F2.SPC.3.GP3.2 F2.ENS.1.GP3.1"
+    },
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "title": "El diario de mi frijol",
+     "line": "F2.SPC.1.GP3.4 F2.SPC.1.GP3.5 F2.SPC.7.GP3.3"
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "title": "Nuestro árbol en secas y en lluvias",
+     "line": "F2.SPC.1.GP3.1 F2.SPC.7.GP3.3"
+    },
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "title": "Sembramos, regamos y cosechamos",
+     "line": "F2.HC.7.GP3.3 F2.ENS.2.GP3.3"
+    },
+    {
+     "point": "K:from-the-farm-not-the-factory",
+     "types": [
+      "K-094"
+     ],
+     "title": "¿De dónde viene? El queso, la tortilla y la playera",
+     "line": "F2.ENS.2.GP3.1 F2.SPC.8.GP3.5"
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "title": "Lo que cuida el agua, el aire y el suelo",
+     "line": "F2.SPC.3.GP3.3 F2.ENS.1.GP3.2"
+    }
+   ]
+  },
+  {
+   "id": "esk-sab-inventos",
+   "slug": "objetos-inventos-y-saberes-preescolar",
+   "title": "Objetos, inventos y saberes de mi gente",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Inventos y saberes de la familia en preescolar",
+   "metaDescription": "Objetos, inventos y saberes en 3.º de preescolar: {L} lecciones en {W} semanas: electricidad, herramientas, reparar cosas y lo que saben las personas mayores.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "title": "¿Funciona con electricidad?",
+     "line": "F2.SPC.9.GP3.1"
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "title": "Se rompió: ¿lo arreglamos?",
+     "line": "F2.ENS.2.GP3.3 F2.SPC.9.GP3.2"
+    },
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357",
+      "K-366",
+      "K-367"
+     ],
+     "title": "Separamos la basura: orgánica e inorgánica",
+     "line": "F2.ENS.2.GP3.3"
+    },
+    {
+     "point": "K:family-traditions",
+     "types": [
+      "K-715"
+     ],
+     "title": "Lo que saben las personas mayores",
+     "line": "F2.SPC.2.GP3.1 F2.SPC.2.GP3.2 F2.ENS.3.GP3.4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "esk-sab-naturaleza",
+   "esk-sab-cuerpo",
+   "esk-sab-animales",
+   "esk-sab-materiales",
+   "esk-sab-cielo-tiempo",
+   "esk-sab-plantas",
+   "esk-sab-inventos"
+  ]
+ }
+}

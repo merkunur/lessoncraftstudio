@@ -1,0 +1,305 @@
+{
+ "$comment": "3.º de preescolar, De lo humano y lo comunitario: the Mexican year authored 2026-12-28 on the Programa Sintético de la Fase 2 (2022). See docs/daily-teaching-system/year/YEAR-ADAPT.es.health.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines es/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "esk-hum-soy",
+   "slug": "asi-soy-yo-3-preescolar",
+   "title": "Así soy yo",
+   "grade": "K",
+   "subject": "health",
+   "metaTitle": "Así soy yo: identidad en 3.º de preescolar",
+   "metaDescription": "Identidad en 3.º de preescolar: {L} lecciones en {W} semanas sobre lo que ya sé hacer, en qué nos parecemos, mi figura y quien llega nuevo al grupo.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "title": "Ya sé hacer esto y esto lo estoy aprendiendo",
+     "line": "F2.HC.1.GP3.2 F2.HC.1.GP3.3"
+    },
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-887"
+     ],
+     "title": "En qué me parezco y en qué soy diferente",
+     "line": "F2.HC.1.GP3.2 F2.HC.1.GP3.4"
+    },
+    {
+     "point": "K:body-in-motion",
+     "types": [
+      "K-003"
+     ],
+     "title": "Mi muñeco soy yo: corre, salta, se sienta",
+     "line": "F2.HC.1.GP3.4 F2.HC.3.GP3.2"
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "title": "Llegó alguien nuevo al salón",
+     "line": "F2.HC.5.GP3.2 F2.HC.4.GP3.1"
+    }
+   ]
+  },
+  {
+   "id": "esk-hum-emociones",
+   "slug": "emociones-3-preescolar",
+   "title": "Lo que siento y lo que me ayuda",
+   "grade": "K",
+   "subject": "health",
+   "metaTitle": "Emociones en preescolar: caras, calma y palabras",
+   "metaDescription": "Las emociones en 3.º de preescolar: {L} lecciones en {W} semanas para nombrarlas, calmarse, decir lo que molesta y usar palabras que no lastiman.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-319",
+      "K-331",
+      "K-332"
+     ],
+     "title": "Las emociones y sus caras",
+     "line": "F2.HC.4.GP3.2"
+    },
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-333",
+      "K-334",
+      "K-335"
+     ],
+     "title": "¿Cómo me siento hoy?",
+     "line": "F2.HC.4.GP3.2"
+    },
+    {
+     "point": "K:feelings-and-what-helps",
+     "types": [
+      "K-872"
+     ],
+     "title": "Un momento, dos emociones",
+     "line": "F2.HC.4.GP3.2 F2.HC.4.GP3.1"
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "title": "Huelo la flor, soplo la vela",
+     "line": "F2.HC.4.GP3.3 F2.HC.4.GP3.2"
+    },
+    {
+     "point": "K:words-affect-others",
+     "types": [
+      "K-081"
+     ],
+     "title": "Palabras que abrazan y palabras que duelen",
+     "line": "F2.HC.4.GP3.2 F2.HC.5.GP3.1"
+    }
+   ]
+  },
+  {
+   "id": "esk-hum-salud",
+   "slug": "habitos-saludables-3-preescolar",
+   "title": "Me cuido: salud y comida",
+   "grade": "K",
+   "subject": "health",
+   "metaTitle": "Hábitos saludables y comida en preescolar",
+   "metaDescription": "Salud y alimentación en 3.º de preescolar: {L} lecciones en {W} semanas sobre manos limpias, dientes, sueño, agua simple, comida mexicana y acuerdos de salud.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-380",
+      "K-382"
+     ],
+     "title": "Manos limpias y buenos hábitos",
+     "line": "F2.HC.6.GP3.2 F2.HC.6.GP3.1"
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "title": "Me lavo los dientes",
+     "line": "F2.HC.6.GP3.3"
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "title": "Dormir y moverme me hace bien",
+     "line": "F2.HC.6.GP3.1 F2.HC.6.GP3.2"
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "title": "Alimentos sanos y no sanos",
+     "line": "F2.HC.7.GP3.1 F2.HC.6.GP3.1"
+    },
+    {
+     "point": "K:water-and-just-right-portions",
+     "types": [
+      "K-801"
+     ],
+     "title": "Agua simple cuando tengo sed",
+     "line": "F2.HC.7.GP3.1"
+    },
+    {
+     "point": "K:food-from-around-the-world",
+     "types": [
+      "K-779"
+     ],
+     "title": "La comida de nuestra tierra",
+     "line": "F2.HC.7.GP3.2"
+    },
+    {
+     "point": "K:kita-group-rules",
+     "types": [
+      "K-960"
+     ],
+     "title": "Acuerdos para estar sanos",
+     "line": "F2.HC.6.GP3.4"
+    }
+   ]
+  },
+  {
+   "id": "esk-hum-manos-cuerpo",
+   "slug": "movimiento-y-manos-preescolar",
+   "title": "Muevo mi cuerpo y uso mis manos",
+   "grade": "K",
+   "subject": "health",
+   "metaTitle": "Movimiento y motricidad fina en preescolar",
+   "metaDescription": "Movimiento y trabajo manual en preescolar: {L} lecciones en {W} semanas con izquierda y derecha, juegos con sombra y agua, poner la mesa y cosas que lastiman.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:my-left-my-right",
+     "types": [
+      "K-089"
+     ],
+     "title": "A mi derecha, a mi izquierda",
+     "line": "F2.HC.2.GP3.2"
+    },
+    {
+     "point": "K:move-in-all-weathers",
+     "types": [
+      "K-101"
+     ],
+     "title": "Jugar con calor: sombra, agua y descanso",
+     "line": "F2.HC.2.GP3.4 F2.HC.2.GP3.1"
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "title": "Ponemos la mesa",
+     "line": "F2.HC.3.GP3.1 F2.HC.5.GP3.3"
+    },
+    {
+     "point": "K:sharp-and-dangerous-things",
+     "types": [
+      "K-902"
+     ],
+     "title": "Esto lastima: no lo toco y aviso",
+     "line": "F2.HC.3.GP3.3 F2.HC.4.GP3.4"
+    }
+   ]
+  },
+  {
+   "id": "esk-hum-seguridad",
+   "slug": "seguridad-y-prevencion-preescolar",
+   "title": "Me pongo a salvo",
+   "grade": "K",
+   "subject": "health",
+   "metaTitle": "Seguridad en preescolar: calle, 911, sismo y más",
+   "metaDescription": "Seguridad y prevención en 3.º de preescolar: {L} lecciones en {W} semanas sobre la calle, el 911, sismos, huracanes, mi cuerpo y personas de confianza.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-369",
+      "K-373",
+      "K-374"
+     ],
+     "title": "El semáforo y cómo cruzar la calle",
+     "line": "F2.HC.8.GP3.2"
+    },
+    {
+     "point": "K:when-the-earth-moves",
+     "types": [
+      "K-218"
+     ],
+     "title": "Si tiembla, si llueve muchísimo, si viene un huracán",
+     "line": "F2.HC.8.GP3.1"
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "title": "Simulacro y 911: sé qué hacer",
+     "line": "F2.HC.8.GP3.2 F2.HC.4.GP3.5"
+    },
+    {
+     "point": "K:weather-ready",
+     "types": [
+      "K-690"
+     ],
+     "title": "Nuestra mochila de emergencia",
+     "line": "F2.HC.8.GP3.2 F2.HC.8.GP3.3"
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "title": "Mi nombre, mi dirección y a quién llamar",
+     "line": "F2.HC.4.GP3.5"
+    },
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "title": "Mi cuerpo es mío: pregunto antes",
+     "line": "F2.HC.4.GP3.3 F2.HC.4.GP3.4"
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "title": "Personas de confianza",
+     "line": "F2.HC.4.GP3.5 F2.HC.4.GP3.4"
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "title": "Digo “alto”, ayudo y lo cuento",
+     "line": "F2.HC.5.GP3.1 F2.HC.4.GP3.4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "esk-hum-soy",
+   "esk-hum-emociones",
+   "esk-hum-salud",
+   "esk-hum-manos-cuerpo",
+   "esk-hum-seguridad"
+  ]
+ }
+}

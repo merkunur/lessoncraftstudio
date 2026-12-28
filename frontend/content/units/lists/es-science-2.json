@@ -1,0 +1,420 @@
+{
+ "$comment": "2.º de primaria, Saberes y pensamiento científico sin matemáticas: the Mexican year authored 2026-12-28 on the Programa Sintético de la Fase 3 (2022). See docs/daily-teaching-system/year/YEAR-ADAPT.es.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines es/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "es2-sab-cuerpo",
+   "slug": "cuerpo-y-alimentos-segundo-grado",
+   "title": "Mi cuerpo y lo que como",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Cuerpo y alimentos en segundo grado: fichas",
+   "metaDescription": "Cuerpo y alimentos en 2.º de primaria: {L} lecciones en {W} semanas sobre sentidos, nombres del cuerpo, higiene, ultraprocesados y frutas de temporada.",
+   "weeks": 7,
+   "points": [
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
+     ],
+     "title": "Cuido mis cinco sentidos",
+     "line": "F3.SPC.1.G2.1"
+    },
+    {
+     "point": "2:private-parts-names-and-hygiene",
+     "needs": "es-science-n4",
+     "title": "Mi cuerpo: nombres correctos, higiene y respeto",
+     "line": "F3.SPC.1.G2.2 F3.SPC.1.G2.3"
+    },
+    {
+     "point": "2:every-body-is-unique",
+     "types": [
+      "G2-097"
+     ],
+     "title": "¿Qué cambia y qué sigue igual en mi cuerpo?",
+     "line": "F3.SPC.1.G2.2 F3.HC.7.G2.2"
+    },
+    {
+     "point": "2:natural-processed-ultraprocessed",
+     "needs": "es-science-n5",
+     "title": "Natural, procesado o ultraprocesado",
+     "line": "F3.SPC.2.G2.3 F3.HC.14.G2.2"
+    },
+    {
+     "point": "2:portions-of-each-food-group",
+     "types": [
+      "G2-804"
+     ],
+     "title": "¿Cuánto come una niña y cuánto una persona adulta?",
+     "line": "F3.SPC.2.G2.1"
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "types": [
+      "G2-803"
+     ],
+     "title": "¿Qué me da cada alimento?",
+     "line": "F3.SPC.2.G2.2"
+    },
+    {
+     "point": "2:balanced-menu",
+     "types": [
+      "G2-079"
+     ],
+     "title": "El menú de la semana en la cooperativa",
+     "line": "F3.SPC.2.G2.2 F3.HC.14.G2.2"
+    },
+    {
+     "point": "2:where-it-comes-from",
+     "types": [
+      "G3-718"
+     ],
+     "title": "De aquí y de esta temporada",
+     "line": "F3.SPC.2.G2.4"
+    }
+   ]
+  },
+  {
+   "id": "es2-sab-lugares",
+   "slug": "ecosistemas-de-mexico-segundo-grado",
+   "title": "Lugares de México y quién vive ahí",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Ecosistemas de México en segundo grado",
+   "metaDescription": "Ecosistemas de México en 2.º de primaria: {L} lecciones en {W} semanas sobre desierto, selva, manglar, arrecife y bosque, sus plantas, animales y clima.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:compare-habitats",
+     "types": [
+      "G2-603"
+     ],
+     "title": "Desierto, selva y arrecife: ¿qué vive ahí?",
+     "line": "F3.SPC.3.G2.1"
+    },
+    {
+     "point": "2:models-of-land-water",
+     "types": [
+      "G2-853"
+     ],
+     "title": "El manglar: entre el río y el mar",
+     "line": "F3.SPC.3.G2.1"
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G2-380",
+      "G2-381"
+     ],
+     "title": "¿Cómo se adapta cada animal a su lugar?",
+     "line": "F3.SPC.3.G2.1 F3.SPC.3.G2.2"
+    },
+    {
+     "point": "2:places-and-ways-of-life",
+     "types": [
+      "G2-777"
+     ],
+     "title": "Cinco lugares de México y su gente",
+     "line": "F3.SPC.3.G2.1 F3.ENS.1.G2.1"
+    },
+    {
+     "point": "2:plants-for-habitats",
+     "types": [
+      "G2-604"
+     ],
+     "title": "Cada planta en su lugar",
+     "line": "F3.SPC.3.G2.1"
+    }
+   ]
+  },
+  {
+   "id": "es2-sab-lupa",
+   "slug": "plantas-y-animales-con-lupa-segundo-grado",
+   "title": "Con la lupa: plantas y animales",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Plantas y animales con lupa en segundo grado",
+   "metaDescription": "Plantas y animales en 2.º de primaria: {L} lecciones en {W} semanas para observar con lupa, contar patas, comparar hojas, seguir una semilla y armar cadenas.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:small-animals-in-the-grass",
+     "types": [
+      "G2-743"
+     ],
+     "title": "¿Cuántas patas tiene?",
+     "line": "F3.SPC.3.G2.2"
+    },
+    {
+     "point": "2:schoolyard-survey",
+     "types": [
+      "G2-602"
+     ],
+     "title": "Conteo en el patio: ¿cuántas especies?",
+     "line": "F3.SPC.3.G2.2"
+    },
+    {
+     "point": "2:woodlouse-choice",
+     "types": [
+      "G2-066"
+     ],
+     "title": "La cochinilla escoge: ¿seco o húmedo?",
+     "line": "F3.SPC.3.G2.2"
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "title": "Semillas que viajan",
+     "line": "F3.SPC.3.G2.2"
+    },
+    {
+     "point": "2:body-parts-food-water-air",
+     "types": [
+      "G2-857"
+     ],
+     "title": "¿Con qué come, bebe y respira?",
+     "line": "F3.SPC.3.G2.2"
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "title": "¿Quién ayuda a la flor?",
+     "line": "F3.SPC.3.G2.2 F3.SPC.3.G2.3"
+    },
+    {
+     "point": "2:food-chains",
+     "types": [
+      "G2-698"
+     ],
+     "title": "¿Quién se come a quién?",
+     "line": "F3.SPC.3.G2.2"
+    },
+    {
+     "point": "2:resource-to-product",
+     "types": [
+      "G2-837"
+     ],
+     "title": "De la naturaleza a mi ropa, comida y casa",
+     "line": "F3.SPC.3.G2.3"
+    }
+   ]
+  },
+  {
+   "id": "es2-sab-cuidar",
+   "slug": "cuidar-agua-aire-y-suelo-segundo-grado",
+   "title": "Agua, aire y suelo que cuidamos",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Cuidar el agua, el aire y el suelo: 2.º grado",
+   "metaDescription": "Cuidado del ambiente en 2.º de primaria: {L} lecciones en {W} semanas sobre aire limpio, gastar menos agua y luz, menos basura, filtrar agua y decidir mejor.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:clean-air",
+     "types": [
+      "G2-900"
+     ],
+     "title": "¿Qué ensucia el aire?",
+     "line": "F3.SPC.4.G2.1"
+    },
+    {
+     "point": "2:save-water-energy",
+     "types": [
+      "G2-694"
+     ],
+     "title": "Menos agua, menos luz",
+     "line": "F3.SPC.4.G2.2 F3.ENS.4.G2.2"
+    },
+    {
+     "point": "2:avoid-waste",
+     "types": [
+      "G2-693"
+     ],
+     "title": "Un recreo sin basura",
+     "line": "F3.SPC.4.G2.2"
+    },
+    {
+     "point": "2:reduce-reuse-recycle-replant",
+     "types": [
+      "G2-885"
+     ],
+     "title": "Reducir, reusar, reciclar y volver a sembrar",
+     "line": "F3.SPC.4.G2.2"
+    },
+    {
+     "point": "2:filter-water",
+     "types": [
+      "G2-745"
+     ],
+     "title": "Filtramos agua turbia: clara no quiere decir potable",
+     "line": "F3.SPC.4.G2.1"
+    },
+    {
+     "point": "2:traces-of-people",
+     "types": [
+      "G2-141"
+     ],
+     "title": "Huellas de las personas en mi lugar",
+     "line": "F3.SPC.4.G2.1 F3.ENS.4.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-sab-materiales",
+   "slug": "temperatura-materiales-y-agua-segundo-grado",
+   "title": "Frío, caliente y los cambios del agua",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Temperatura y estados del agua en segundo grado",
+   "metaDescription": "Temperatura y materiales en 2.º de primaria: {L} lecciones en {W} semanas para leer el termómetro, prevenir quemaduras, observar el agua y deformar objetos.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:thermometer-celsius",
+     "types": [
+      "G2-902"
+     ],
+     "title": "Leo el termómetro",
+     "line": "F3.SPC.5.G2.1"
+    },
+    {
+     "point": "2:ice-melt-fastest",
+     "types": [
+      "G2-595"
+     ],
+     "title": "¿Dónde se derrite más rápido el hielo?",
+     "line": "F3.SPC.5.G2.1 F3.SPC.5.G2.3"
+    },
+    {
+     "point": "2:melt-freeze-back",
+     "types": [
+      "G2-596"
+     ],
+     "title": "Se derrite y se vuelve a congelar",
+     "line": "F3.SPC.5.G2.3"
+    },
+    {
+     "point": "2:water-is-liquid",
+     "types": [
+      "G2-690"
+     ],
+     "title": "¿Sólido o líquido? Dos preguntas bastan",
+     "line": "F3.SPC.5.G2.3"
+    },
+    {
+     "point": "2:evaporation-diary",
+     "types": [
+      "G2-744"
+     ],
+     "title": "¿A dónde se fue el agua del charco?",
+     "line": "F3.SPC.5.G2.3"
+    },
+    {
+     "point": "2:parts-of-an-object",
+     "types": [
+      "G2-077"
+     ],
+     "title": "La olla: cada parte tiene su tarea",
+     "line": "F3.SPC.5.G2.2"
+    },
+    {
+     "point": "2:fire-useful-dangerous",
+     "types": [
+      "G2-684"
+     ],
+     "title": "El fuego: útil y peligroso",
+     "line": "F3.SPC.5.G2.2 F3.HC.14.G2.3"
+    },
+    {
+     "point": "2:pushes-change-shape-motion",
+     "types": [
+      "G2-858"
+     ],
+     "title": "Empujo, jalo, aprieto: ¿qué se deforma?",
+     "line": "F3.SPC.6.G2.1 F3.SPC.6.G2.2"
+    }
+   ]
+  },
+  {
+   "id": "es2-sab-luz",
+   "slug": "luz-sombras-y-luna-segundo-grado",
+   "title": "Luz, sombra, Luna y tiempo",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Luz, sombras y Luna en segundo grado: fichas",
+   "metaDescription": "Luz, sombras y Luna en 2.º de primaria: {L} lecciones en {W} semanas sobre fuentes de luz, sombras, calendario de la Luna y señales del tiempo.",
+   "weeks": 7,
+   "points": [
+    {
+     "point": "1:light-inventions",
+     "types": [
+      "G1-870"
+     ],
+     "title": "¿De dónde viene la luz?",
+     "line": "F3.SPC.7.G2.1"
+    },
+    {
+     "point": "1:light-through-materials",
+     "types": [
+      "G1-630"
+     ],
+     "title": "¿Deja pasar la luz?",
+     "line": "F3.SPC.7.G2.2"
+    },
+    {
+     "point": "1:shadows-near-far",
+     "types": [
+      "G2-689"
+     ],
+     "title": "¿Cómo se forma una sombra?",
+     "line": "F3.SPC.7.G2.3"
+    },
+    {
+     "point": "1:shadows-near-far",
+     "types": [
+      "G1-632"
+     ],
+     "title": "Teatro de sombras: grande y chica",
+     "line": "F3.SPC.7.G2.3"
+    },
+    {
+     "point": "2:sun-moon-telescopes",
+     "types": [
+      "G2-860"
+     ],
+     "title": "La Luna durante un mes",
+     "line": "F3.SPC.8.G2.2"
+    },
+    {
+     "point": "2:primstav",
+     "types": [
+      "G2-135"
+     ],
+     "title": "La rueda del año en mi tierra",
+     "line": "F3.SPC.8.G2.1 F3.ENS.4.G2.1"
+    },
+    {
+     "point": "2:weather-signs",
+     "types": [
+      "G2-136"
+     ],
+     "title": "Señales del tiempo: ¿se cumplen?",
+     "line": "F3.SPC.8.G2.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "es2-sab-cuerpo",
+   "es2-sab-lugares",
+   "es2-sab-lupa",
+   "es2-sab-cuidar",
+   "es2-sab-materiales",
+   "es2-sab-luz"
+  ]
+ }
+}

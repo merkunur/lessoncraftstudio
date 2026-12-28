@@ -1,0 +1,276 @@
+{
+ "$comment": "1.º de primaria, De lo humano y lo comunitario: the Mexican year authored 2026-12-28 on the Programa Sintético de la Fase 3 (2022). See docs/daily-teaching-system/year/YEAR-ADAPT.es.health.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines es/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "es1-hum-mi-gente",
+   "slug": "mi-familia-y-mi-grupo-primer-grado",
+   "title": "Quién soy, mi casa y mi grupo",
+   "grade": "1",
+   "subject": "health",
+   "metaTitle": "Familia, tareas y lenguas en primer grado",
+   "metaDescription": "Identidad y familia en 1.º de primaria: {L} lecciones en {W} semanas sobre mis gustos, tareas repartidas en casa, lenguas del salón, pandemia y aparatos.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:who-am-i",
+     "types": [
+      "G1-045"
+     ],
+     "title": "¿Quién soy? Mis gustos y lo que sé hacer",
+     "line": "F3.HC.6.G1.1 F3.SPC.1.G1.2"
+    },
+    {
+     "point": "1:who-does-what-at-home",
+     "needs": "es-health-n1",
+     "title": "¿Quién hace qué en casa?",
+     "line": "F3.HC.2.G1.1 F3.HC.2.G1.2"
+    },
+    {
+     "point": "1:languages-in-our-classroom",
+     "needs": "es-health-n2",
+     "title": "En mi salón se hablan y se señan lenguas",
+     "line": "F3.HC.18.G1.1"
+    },
+    {
+     "point": "1:asking-about-the-pandemic",
+     "needs": "es-health-n3",
+     "title": "Pregunto cómo fue la pandemia",
+     "line": "F3.HC.3.G1.1"
+    },
+    {
+     "point": "1:inventions-changed-family-life",
+     "types": [
+      "G1-847"
+     ],
+     "title": "Aparatos que nos ayudan a comunicarnos y aprender",
+     "line": "F3.HC.19.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-hum-mi-cuerpo-es-mio",
+   "slug": "emociones-y-cuidado-de-mi-cuerpo-primer-grado",
+   "title": "Lo que siento y mi cuerpo es mío",
+   "grade": "1",
+   "subject": "health",
+   "metaTitle": "Emociones y autocuidado en primer grado",
+   "metaDescription": "Emociones y autocuidado en 1.º de primaria: {L} lecciones en {W} semanas para reconocer lo que siento, nombrar mi cuerpo, poner límites y pedir ayuda.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:big-feelings-and-stress",
+     "types": [
+      "G1-835"
+     ],
+     "title": "¿Dónde siento las emociones?",
+     "line": "F3.HC.20.G1.1"
+    },
+    {
+     "point": "1:help-a-friend",
+     "types": [
+      "G1-652"
+     ],
+     "title": "¿Necesita ayuda? La pido o la doy",
+     "line": "F3.HC.20.G1.2"
+    },
+    {
+     "point": "1:my-body-belongs-to-me",
+     "types": [
+      "G1-953"
+     ],
+     "title": "Las partes de mi cuerpo tienen nombre",
+     "line": "F3.ENS.8.G1.1 F3.SPC.1.G1.1"
+    },
+    {
+     "point": "1:my-privacy",
+     "types": [
+      "G1-097"
+     ],
+     "title": "Lo que comparto y lo que guardo para mí",
+     "line": "F3.ENS.8.G1.1 F3.ENS.8.G1.2"
+    },
+    {
+     "point": "1:say-no-go-tell",
+     "types": [
+      "G1-651"
+     ],
+     "title": "Digo no, me voy y lo cuento",
+     "line": "F3.ENS.8.G1.2 F3.HC.16.G1.1"
+    },
+    {
+     "point": "1:online-feels-wrong-get-help",
+     "types": [
+      "G1-896"
+     ],
+     "title": "En internet: paro, no contesto y aviso",
+     "line": "F3.ENS.8.G1.1 F3.ENS.9.G1.1 F3.ENS.14.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-hum-salud",
+   "slug": "higiene-y-salud-primer-grado",
+   "title": "Higiene, animales y mosquitos",
+   "grade": "1",
+   "subject": "health",
+   "metaTitle": "Higiene y salud en primer grado: fichas",
+   "metaDescription": "Higiene y salud en 1.º de primaria: {L} lecciones en {W} semanas sobre dientes, gérmenes, mascotas sanas, mosquitos, señales de perros y gatos y medicinas.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:healthy-habits",
+     "types": [
+      "G1-403",
+      "G1-404",
+      "G1-405"
+     ],
+     "title": "Dientes, manos y hábitos de cada semana",
+     "line": "F3.HC.14.G1.1"
+    },
+    {
+     "point": "1:pet-care",
+     "types": [
+      "G1-761"
+     ],
+     "title": "Cuido a un animal cada día",
+     "line": "F3.HC.14.G1.1 F3.ENS.2.G1.2"
+    },
+    {
+     "point": "1:where-biting-bugs-are",
+     "types": [
+      "G1-830"
+     ],
+     "title": "Sin agua estancada no hay mosquitos",
+     "line": "F3.HC.14.G1.1 F3.HC.14.G1.3"
+    },
+    {
+     "point": "1:dog-cat-body-language",
+     "types": [
+      "G1-768"
+     ],
+     "title": "¿Qué me dice este perro? ¿Y este gato?",
+     "line": "F3.HC.14.G1.3 F3.ENS.2.G1.2"
+    },
+    {
+     "point": "1:ask-a-grown-up",
+     "types": [
+      "G1-644"
+     ],
+     "title": "Medicinas y limpiadores: pregunto primero",
+     "line": "F3.ENS.14.G1.1 F3.HC.14.G1.3"
+    }
+   ]
+  },
+  {
+   "id": "es1-hum-seguridad",
+   "slug": "seguridad-y-prevencion-primer-grado",
+   "title": "Prevengo y sé qué hacer",
+   "grade": "1",
+   "subject": "health",
+   "metaTitle": "Seguridad y prevención en primer grado: 911",
+   "metaDescription": "Seguridad en 1.º de primaria: {L} lecciones en {W} semanas sobre señales de la calle, camino a la escuela, 911, lugares seguros, sismos, lluvias y huracanes.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:road-signs",
+     "types": [
+      "G1-384"
+     ],
+     "title": "Señales de la calle",
+     "line": "F3.HC.14.G1.3"
+    },
+    {
+     "point": "1:my-way-to-school-map",
+     "types": [
+      "G1-777"
+     ],
+     "title": "Mi camino a la escuela: puntos rojos y verdes",
+     "line": "F3.ENS.1.G1.2 F3.HC.14.G1.3"
+    },
+    {
+     "point": "1:fire-safety-911",
+     "types": [
+      "G1-650"
+     ],
+     "title": "¡Fuego! Salgo y llamo al 911",
+     "line": "F3.HC.14.G1.3 F3.HC.17.G1.1"
+    },
+    {
+     "point": "1:grown-ups-phone-number",
+     "types": [
+      "G1-950"
+     ],
+     "title": "Mi tarjeta de emergencia: 911 y un número de confianza",
+     "line": "F3.ENS.14.G1.1 F3.HC.14.G1.3"
+    },
+    {
+     "point": "1:safe-or-unsafe-stay-away",
+     "types": [
+      "G1-840"
+     ],
+     "title": "¿Seguro o no? Me alejo y aviso",
+     "line": "F3.HC.16.G1.1 F3.HC.14.G1.3"
+    },
+    {
+     "point": "1:when-nature-shakes-us",
+     "needs": "es-health-n4",
+     "title": "Sismo, lluvia fuerte o huracán: ¿qué hacemos en casa?",
+     "line": "F3.HC.17.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-hum-movimiento",
+   "slug": "movimiento-y-juego-primer-grado",
+   "title": "Me muevo y juego con reglas",
+   "grade": "1",
+   "subject": "health",
+   "metaTitle": "Movimiento y juego en primer grado: fichas",
+   "metaDescription": "Movimiento y juego en 1.º de primaria: {L} lecciones en {W} semanas con circuito, ritmo, equilibrio, seguridad en el patio y horario de juego y descanso.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:movement-course",
+     "types": [
+      "G1-015"
+     ],
+     "title": "Circuito: corro, salto y mantengo el equilibrio",
+     "line": "F3.HC.9.G1.1 F3.HC.10.G1.1"
+    },
+    {
+     "point": "1:rhythm-cards",
+     "types": [
+      "G1-016"
+     ],
+     "title": "Palma, pisa y gira: seguimos el ritmo",
+     "line": "F3.HC.10.G1.1"
+    },
+    {
+     "point": "1:safe-in-the-gym",
+     "types": [
+      "G1-017"
+     ],
+     "title": "Patio seguro: me cuido y te cuido",
+     "line": "F3.HC.14.G1.3 F3.HC.13.G1.1"
+    },
+    {
+     "point": "1:daily-rhythm",
+     "types": [
+      "G1-067"
+     ],
+     "title": "Mi día: moverme, aprender, comer y descansar",
+     "line": "F3.HC.14.G1.1 F3.SPC.2.G1.3"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "es1-hum-mi-gente",
+   "es1-hum-mi-cuerpo-es-mio",
+   "es1-hum-salud",
+   "es1-hum-seguridad",
+   "es1-hum-movimiento"
+  ]
+ }
+}

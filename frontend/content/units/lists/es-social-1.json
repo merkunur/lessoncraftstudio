@@ -1,0 +1,326 @@
+{
+ "$comment": "1.º de primaria, Ética, naturaleza y sociedades: the Mexican year authored 2026-12-28 on the Programa Sintético de la Fase 3 (2022). See docs/daily-teaching-system/year/YEAR-ADAPT.es.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Mexican page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines es/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "es1-eti-acuerdos",
+   "slug": "acuerdos-y-decisiones-primer-grado",
+   "title": "Acuerdos, derechos y decisiones",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Acuerdos y reglas en primer grado: fichas",
+   "metaDescription": "Acuerdos y decisiones en 1.º de primaria: {L} lecciones en {W} semanas con asamblea del grupo, reglas, quién dirige la escuela y pensar antes de decidir.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:class-meeting",
+     "types": [
+      "G1-773"
+     ],
+     "title": "Nuestra asamblea: hacemos acuerdos",
+     "line": "F3.ENS.12.G1.1 F3.HC.7.G1.1"
+    },
+    {
+     "point": "1:rules-in-places",
+     "types": [
+      "G1-653"
+     ],
+     "title": "Reglas en distintos lugares",
+     "line": "F3.ENS.12.G1.1 F3.HC.13.G1.1"
+    },
+    {
+     "point": "1:rights-and-duties-at-school",
+     "types": [
+      "G1-081"
+     ],
+     "title": "Mis derechos y lo que nos toca a cada quien",
+     "line": "F3.ENS.9.G1.1 F3.ENS.6.G1.1"
+    },
+    {
+     "point": "1:leaders-jobs",
+     "types": [
+      "G1-655"
+     ],
+     "title": "¿Quién dirige y cómo decide?",
+     "line": "F3.ENS.13.G1.1"
+    },
+    {
+     "point": "1:what-is-right",
+     "types": [
+      "G1-979"
+     ],
+     "title": "¿Lo decido yo o pido ayuda?",
+     "line": "F3.ENS.14.G1.1 F3.ENS.14.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-eti-derechos",
+   "slug": "derechos-e-igualdad-primer-grado",
+   "title": "Valemos lo mismo",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Derechos, igualdad y paz en primer grado",
+   "metaDescription": "Derechos e igualdad en 1.º de primaria: {L} lecciones en {W} semanas sobre derechos, opinar, jugar sin estereotipos, burlas y resolver conflictos en paz.",
+   "weeks": 7,
+   "points": [
+    {
+     "point": "1:rights-of-the-child-week",
+     "types": [
+      "G1-043"
+     ],
+     "title": "Los derechos de niñas y niños",
+     "line": "F3.ENS.6.G1.1 F3.ENS.5.G1.1"
+    },
+    {
+     "point": "1:how-families-meet-needs",
+     "types": [
+      "G1-846"
+     ],
+     "title": "Lo que toda persona necesita",
+     "line": "F3.ENS.6.G1.1 F3.HC.15.G1.2"
+    },
+    {
+     "point": "1:philosophical-circle",
+     "types": [
+      "G1-020"
+     ],
+     "title": "Digo lo que pienso y escucho",
+     "line": "F3.ENS.5.G1.2 F3.ENS.5.G1.1"
+    },
+    {
+     "point": "1:everyone-can",
+     "types": [
+      "G1-021"
+     ],
+     "title": "Juegos y tareas para todas y todos",
+     "line": "F3.ENS.15.G1.1 F3.ENS.15.G1.2 F3.ENS.15.G1.3 F3.HC.8.G1.1"
+    },
+    {
+     "point": "1:different-ways-to-learn",
+     "types": [
+      "G1-837"
+     ],
+     "title": "Todas las personas somos únicas y valiosas",
+     "line": "F3.ENS.5.G1.1 F3.SPC.1.G1.2"
+    },
+    {
+     "point": "1:teasing-or-bullying",
+     "types": [
+      "G1-838"
+     ],
+     "title": "¿Juego, burla o maltrato?",
+     "line": "F3.ENS.7.G1.1 F3.ENS.8.G1.2"
+    },
+    {
+     "point": "1:make-friends-solve-conflicts",
+     "types": [
+      "G1-836"
+     ],
+     "title": "Tuvimos un problema: lo hablamos",
+     "line": "F3.ENS.11.G1.1 F3.ENS.11.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-eti-patria",
+   "slug": "independencia-revolucion-juarez-primer-grado",
+   "title": "Fechas y personas de México",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Independencia, bandera y Juárez en primer grado",
+   "metaDescription": "Fechas de México en 1.º de primaria: {L} lecciones en {W} semanas sobre el 16 de septiembre, la bandera, Benito Juárez, Leona Vicario y el calendario cívico.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:fourth-of-july",
+     "types": [
+      "G1-664"
+     ],
+     "title": "¿Por qué hay fiesta el 16 de septiembre?",
+     "line": "F3.ENS.16.G1.1"
+    },
+    {
+     "point": "1:flag-and-national-symbols",
+     "types": [
+      "G1-028"
+     ],
+     "title": "La bandera de México",
+     "line": "F3.ENS.16.G1.1"
+    },
+    {
+     "point": "1:people-made-fairer",
+     "types": [
+      "G1-665"
+     ],
+     "title": "Benito Juárez y Leona Vicario",
+     "line": "F3.ENS.16.G1.1"
+    },
+    {
+     "point": "1:remembrance-days",
+     "types": [
+      "G1-088"
+     ],
+     "title": "Los días de la patria en el calendario",
+     "line": "F3.ENS.16.G1.1 F3.ENS.4.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-eti-comunidad",
+   "slug": "mi-comunidad-primer-grado",
+   "title": "Mi comunidad en el plano",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Mi comunidad en primer grado: plano y lugares",
+   "metaDescription": "La comunidad en 1.º de primaria: {L} lecciones en {W} semanas sobre barrio, colonia y pueblo, recorrido por la calle, servicios, seres vivos y paisajes.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:city-suburb-town",
+     "types": [
+      "G1-659"
+     ],
+     "title": "Barrio, colonia, pueblo o ranchería",
+     "line": "F3.ENS.1.G1.1 F3.HC.1.G1.2"
+    },
+    {
+     "point": "1:explore-the-neighbourhood",
+     "types": [
+      "G1-778"
+     ],
+     "title": "Recorremos el lugar donde está la escuela",
+     "line": "F3.ENS.1.G1.2 F3.HC.1.G1.1"
+    },
+    {
+     "point": "1:our-town-places",
+     "types": [
+      "G1-959"
+     ],
+     "title": "Lugares de mi comunidad: ¿para qué sirven?",
+     "line": "F3.HC.1.G1.1 F3.ENS.1.G1.2"
+    },
+    {
+     "point": "1:living-nonliving-or-made-by-living",
+     "types": [
+      "G1-072"
+     ],
+     "title": "Ser vivo, no vivo o hecho por un ser vivo",
+     "line": "F3.ENS.2.G1.1"
+    },
+    {
+     "point": "1:landforms-water-weather",
+     "types": [
+      "G1-854"
+     ],
+     "title": "Montaña, valle, río y costa",
+     "line": "F3.ENS.2.G1.1 F3.HC.1.G1.2"
+    }
+   ]
+  },
+  {
+   "id": "es1-eti-antes-y-ahora",
+   "slug": "antes-y-ahora-primer-grado",
+   "title": "Antes y ahora",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Antes y ahora en primer grado: historia familiar",
+   "metaDescription": "Antes y ahora en 1.º de primaria: {L} lecciones en {W} semanas con generaciones, una foto antigua, juegos y escuela de antes, casas y la línea del tiempo.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-385",
+      "G1-386"
+     ],
+     "title": "Generaciones de una familia",
+     "line": "F3.ENS.10.G1.1"
+    },
+    {
+     "point": "1:old-postcard-clues",
+     "types": [
+      "G1-656"
+     ],
+     "title": "Detectives de una foto antigua",
+     "line": "F3.ENS.10.G1.1 F3.HC.5.G1.1"
+    },
+    {
+     "point": "1:school-play-long-ago",
+     "types": [
+      "G1-658"
+     ],
+     "title": "Escuela y juegos de antes",
+     "line": "F3.ENS.17.G1.1"
+    },
+    {
+     "point": "1:home-hundred-years-ago",
+     "types": [
+      "G1-022"
+     ],
+     "title": "La casa, el trabajo y el campo hace cien años",
+     "line": "F3.ENS.17.G1.1"
+    },
+    {
+     "point": "1:time-comes-back-time-goes-on",
+     "types": [
+      "G1-090"
+     ],
+     "title": "El tiempo que regresa y el tiempo que sigue",
+     "line": "F3.ENS.4.G1.1 F3.SPC.8.G1.1"
+    }
+   ]
+  },
+  {
+   "id": "es1-eti-fiestas-y-camino",
+   "slug": "fiestas-y-migracion-primer-grado",
+   "title": "Fiestas, costumbres y caminos",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Fiestas y costumbres en primer grado: fichas",
+   "metaDescription": "Fiestas y costumbres en 1.º de primaria: {L} lecciones en {W} semanas sobre celebraciones contadas por quien las vive, lo que nos identifica y cambiar de lugar.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:festivals-of-the-year",
+     "types": [
+      "G1-766"
+     ],
+     "title": "Las fiestas del año: quien la celebra cuenta",
+     "line": "F3.ENS.16.G1.1"
+    },
+    {
+     "point": "1:family-celebrations-traditions",
+     "types": [
+      "G1-845"
+     ],
+     "title": "Dos familias, dos costumbres",
+     "line": "F3.SPC.3.G1.3 F3.HC.5.G1.1 F3.HC.5.G1.2 F3.HC.15.G1.1"
+    },
+    {
+     "point": "1:folktales-and-legends",
+     "types": [
+      "G1-851"
+     ],
+     "title": "Lo que identifica a una comunidad",
+     "line": "F3.ENS.16.G1.1 F3.SPC.3.G1.3"
+    },
+    {
+     "point": "1:moving-to-another-place",
+     "needs": "es-social-n1",
+     "title": "Cambiar de lugar para vivir mejor",
+     "line": "F3.ENS.18.G1.1 F3.ENS.18.G1.2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "es1-eti-acuerdos",
+   "es1-eti-derechos",
+   "es1-eti-patria",
+   "es1-eti-comunidad",
+   "es1-eti-antes-y-ahora",
+   "es1-eti-fiestas-y-camino"
+  ]
+ }
+}

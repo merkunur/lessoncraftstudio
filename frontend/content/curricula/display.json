@@ -397,31 +397,123 @@
    "country": "IT",
    "frameworks": {
     "indicazioni-2012-italiano": {
-     "short": "Indicazioni nazionali",
+     "short": "Indicazioni nazionali 2012",
      "show": "area"
     },
     "indicazioni-2012-storia": {
-     "short": "Indicazioni nazionali",
+     "short": "Indicazioni nazionali 2012",
      "show": "area"
     },
     "indicazioni-2012-geografia": {
-     "short": "Indicazioni nazionali",
+     "short": "Indicazioni nazionali 2012",
      "show": "area"
     },
     "indicazioni-2012-matematica": {
-     "short": "Indicazioni nazionali",
+     "short": "Indicazioni nazionali 2012",
      "show": "area"
     },
     "indicazioni-2012-scienze": {
-     "short": "Indicazioni nazionali",
+     "short": "Indicazioni nazionali 2012",
      "show": "area"
     },
     "indicazioni-2012-arte-e-immagine": {
-     "short": "Indicazioni nazionali",
+     "short": "Indicazioni nazionali 2012",
      "show": "area"
     },
     "indicazioni-2012-tecnologia": {
-     "short": "Indicazioni nazionali",
+     "short": "Indicazioni nazionali 2012",
+     "show": "area"
+    },
+    "indicazioni-2025-italiano": {
+     "short": "Indicazioni nazionali 2025",
+     "show": "area"
+    },
+    "indicazioni-2025-storia": {
+     "short": "Indicazioni nazionali 2025",
+     "show": "area"
+    },
+    "indicazioni-2025-geografia": {
+     "short": "Indicazioni nazionali 2025",
+     "show": "area"
+    },
+    "indicazioni-2025-matematica": {
+     "short": "Indicazioni nazionali 2025",
+     "show": "area"
+    },
+    "indicazioni-2025-scienze": {
+     "short": "Indicazioni nazionali 2025",
+     "show": "area"
+    },
+    "indicazioni-2025-tecnologia": {
+     "short": "Indicazioni nazionali 2025",
+     "show": "area"
+    },
+    "indicazioni-2025-musica": {
+     "short": "Indicazioni nazionali 2025",
+     "show": "area"
+    },
+    "indicazioni-2025-arte-e-immagine": {
+     "short": "Indicazioni nazionali 2025",
+     "show": "area"
+    },
+    "indicazioni-2025-educazione-motoria": {
+     "short": "Indicazioni nazionali 2025",
+     "show": "area"
+    },
+    "indicazioni-2025-infanzia": {
+     "short": "Indicazioni nazionali 2025",
+     "show": "area"
+    },
+    "indicazioni-2025-infanzia-arts": {
+     "short": "Indicazioni nazionali 2025",
+     "show": "area"
+    },
+    "indicazioni-2025-infanzia-pe": {
+     "short": "Indicazioni nazionali 2025",
+     "show": "area"
+    },
+    "linee-guida-2024-educazione-civica": {
+     "short": "Linee guida educazione civica 2024",
+     "show": "area"
+    },
+    "linee-guida-2024-educazione-civica-infanzia": {
+     "short": "Linee guida educazione civica 2024",
+     "show": "area"
+    },
+    "indicazioni-2012-italiano-traguardi": {
+     "short": "Indicazioni nazionali 2012",
+     "show": "area"
+    },
+    "indicazioni-2012-storia-traguardi": {
+     "short": "Indicazioni nazionali 2012",
+     "show": "area"
+    },
+    "indicazioni-2012-geografia-traguardi": {
+     "short": "Indicazioni nazionali 2012",
+     "show": "area"
+    },
+    "indicazioni-2012-matematica-traguardi": {
+     "short": "Indicazioni nazionali 2012",
+     "show": "area"
+    },
+    "indicazioni-2012-scienze-traguardi": {
+     "short": "Indicazioni nazionali 2012",
+     "show": "area"
+    },
+    "indicazioni-2012-tecnologia-traguardi": {
+     "short": "Indicazioni nazionali 2012",
+     "show": "area"
+    },
+    "indicazioni-2012-arte-e-immagine-traguardi": {
+     "short": "Indicazioni nazionali 2012",
+     "show": "area"
+    },
+    "indicazioni-2012-musica": {
+     "short": "Indicazioni nazionali 2012",
+     "show": "area"
+    },
+    "indicazioni-2012-educazione-fisica": {
+     "short": "Indicazioni nazionali 2012",
      "show": "area"
     }
    }

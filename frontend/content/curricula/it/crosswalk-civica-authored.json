@@ -1,0 +1,4913 @@
+{
+ "$comment": "it-c1 (2026-12-28): the teaching points of kindergarten and grades 1-3 -> the objectives of the Linee guida per l’educazione civica 2024 for the scuola primaria (CIV). Written from the official text, point by point; `why` says what the child does. Read by scripts/curricula/build-it.js.",
+ "points": {
+  "K:income-or-gift": {
+   "rows": [
+    {
+     "id": "CIV.8.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Money for work or money as a gift: work has a value."
+  },
+  "K:name-the-coins": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing coins by look is a start of using money; the coins must be euro coins."
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Paying a price and seeing whether there is enough is buying and selling in play."
+  },
+  "1:coins": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting the money in a purse uses money and adds."
+  },
+  "1:change-money": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Coins and notes compared by value and one amount made in two ways."
+  },
+  "1:spend-save-give": {
+   "rows": [
+    {
+     "id": "CIV.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Spending, saving and giving told apart."
+  },
+  "2:shopping-money": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Adding prices and finding the change."
+  },
+  "2:convert-money-time-units": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Euro and cents, hours and minutes changed into one another."
+  },
+  "2:saving-deposits-withdrawals": {
+   "rows": [
+    {
+     "id": "CIV.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A savings table filled week by week with money put in and taken out."
+  },
+  "2:spend-save-borrow": {
+   "rows": [
+    {
+     "id": "CIV.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Spending, saving and borrowing told apart."
+  },
+  "2:pocket-money-survey": {
+   "rows": [
+    {
+     "id": "CIV.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A survey about pocket money counted and drawn."
+  },
+  "3:quantity-and-price": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Price tables continued and the price of one worked out."
+  },
+  "3:work-income-credit": {
+   "rows": [
+    {
+     "id": "CIV.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Income from work and borrowed money paid back."
+  },
+  "3:scarcity-price-spending": {
+   "rows": [
+    {
+     "id": "CIV.8.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.8.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why prices rise or fall and what a planned purchase brings."
+  },
+  "3:savings-plans-decisions": {
+   "rows": [
+    {
+     "id": "CIV.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Plans for saving worked out and money choices sorted."
+  },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "CIV.10.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "True or made up on a screen, and whom to ask."
+  },
+  "K:true-tale-or-ad": {
+   "rows": [
+    {
+     "id": "CIV.10.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "True picture, made-up one or advertisement."
+  },
+  "K:ways-to-send-a-message": {
+   "rows": [
+    {
+     "id": "CIV.11.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ways a message travels and one of one's own."
+  },
+  "K:what-to-share-online": {
+   "rows": [
+    {
+     "id": "CIV.12.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.12.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What may be shared on a screen and when to ask an adult."
+  },
+  "1:borrow-a-library-book": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What one does in a library."
+  },
+  "1:talk-rules": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Rules for talking agreed and kept."
+  },
+  "1:language-portrait": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The languages one speaks shown in colours and told about."
+  },
+  "1:keyboard-writing": {
+   "rows": [
+    {
+     "id": "CIV.10.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Name and sentence typed on a keyboard; Italian needs its accented letters."
+  },
+  "1:parts-of-digital-texts": {
+   "rows": [
+    {
+     "id": "CIV.10.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What headings, links and buttons are for."
+  },
+  "2:words-do-something": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The same thing said in words that do not hurt."
+  },
+  "2:typing-fluency": {
+   "rows": [
+    {
+     "id": "CIV.10.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Typing with both hands and mending the text."
+  },
+  "2:feedback-and-writing-goal": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A friend's story praised and a tip given."
+  },
+  "2:print-web-infographic": {
+   "rows": [
+    {
+     "id": "CIV.10.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Article, web page and picture chart compared."
+  },
+  "2:read-a-kids-web-page": {
+   "rows": [
+    {
+     "id": "CIV.10.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.11.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The parts of a web page and asking an adult first."
+  },
+  "2:digital-story": {
+   "rows": [
+    {
+     "id": "CIV.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.12.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A small story in pictures and sound, made on a device."
+  },
+  "2:languages-around-us": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Languages of the neighbourhood noticed and greeted."
+  },
+  "2:library-visit": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding one's way and a book in the library."
+  },
+  "2:discussion-roles": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A role in the group talk and its rules."
+  },
+  "2:polite-requests": {
+   "rows": [
+    {
+     "id": "CIV.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An order turned into a polite request."
+  },
+  "3:discussion-rules": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Speaking one at a time and listening."
+  },
+  "3:class-council": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A concern of the class prepared and discussed."
+  },
+  "3:i-messages": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A reproach turned into words about oneself."
+  },
+  "3:clear-up-misunderstandings": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words that mean something else, cleared up."
+  },
+  "3:media-and-what-they-are-for": {
+   "rows": [
+    {
+     "id": "CIV.10.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.11.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The medium that fits a task and what a programme wants."
+  },
+  "3:search-words": {
+   "rows": [
+    {
+     "id": "CIV.10.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A search with good words and a choice among the hits."
+  },
+  "3:who-wrote-it-and-why": {
+   "rows": [
+    {
+     "id": "CIV.10.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.10.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who wrote a text, why, and whether one can trust it."
+  },
+  "3:check-a-claim": {
+   "rows": [
+    {
+     "id": "CIV.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.10.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A claim checked against a text and its source."
+  },
+  "3:information-sources": {
+   "rows": [
+    {
+     "id": "CIV.10.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The source that answers a question."
+  },
+  "3:check-sources": {
+   "rows": [
+    {
+     "id": "CIV.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.10.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Information, advertising and opinion told apart."
+  },
+  "3:paraphrase-and-works-cited": {
+   "rows": [
+    {
+     "id": "CIV.10.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A fact in one's own words, with its source."
+  },
+  "3:record-your-story": {
+   "rows": [
+    {
+     "id": "CIV.10.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One's story read aloud, recorded and improved."
+  },
+  "3:write-on-a-computer": {
+   "rows": [
+    {
+     "id": "CIV.10.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A text written and mended on a computer."
+  },
+  "3:ask-permission-and-name-the-maker": {
+   "rows": [
+    {
+     "id": "CIV.12.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.10.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking before using another's picture and naming the maker."
+  },
+  "K:safe-scientists": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What is safe when one tries things out."
+  },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A fish from sea to plate, in order."
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Flood and earthquake recognised and what helps; Italy is an earthquake country."
+  },
+  "K:we-found-out": {
+   "rows": [
+    {
+     "id": "CIV.10.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An answer looked up with the teacher."
+  },
+  "K:caring-for-animals": {
+   "rows": [
+    {
+     "id": "CIV.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Gentle ways with small animals."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.7.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What helps and what harms the Earth."
+  },
+  "K:uses-of-rocks-soil-water": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What people use stones, soil and water for."
+  },
+  "K:electricity-detectives": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things that need electricity and how to save it."
+  },
+  "K:what-travels": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How water, parcels and electricity reach a home."
+  },
+  "K:recycling": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which bin each thing goes in; the colours must be those of the town."
+  },
+  "1:safe-sound-tests": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Safe ways to try out sounds."
+  },
+  "1:mushrooms-look-never-taste": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Parts and kinds of mushrooms, looked at only."
+  },
+  "1:pet-care": {
+   "rows": [
+    {
+     "id": "CIV.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a pet needs each day."
+  },
+  "1:dog-cat-body-language": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a dog shows and how to be safe with it."
+  },
+  "1:deposit-return": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A bottle given back for money; Italy has no such system for all bottles."
+  },
+  "1:rocks-soil-water-uses": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Uses of stone, soil and water, and care for water."
+  },
+  "2:milk-teeth-and-adult-teeth": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Milk teeth and adult teeth."
+  },
+  "2:inside-a-tooth": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The parts of a tooth and their work."
+  },
+  "2:save-water-energy": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.7.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Water and electricity saved at home."
+  },
+  "2:clean-air": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What makes the air dirty and what does not."
+  },
+  "2:forest-berries": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Berries known by leaf and place, and those left alone."
+  },
+  "2:bog-life": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Life of a bog and the safe way across."
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A model of a dike built and tried; Italy has the banks of the Po."
+  },
+  "2:what-rots": {
+   "rows": [
+    {
+     "id": "CIV.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What rots in the soil and what stays."
+  },
+  "2:filter-water": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Water made clearer by a filter."
+  },
+  "2:materials": {
+   "rows": [
+    {
+     "id": "CIV.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things grouped by their material for recycling."
+  },
+  "2:safe-material-tests": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Safe ways to try out materials."
+  },
+  "2:avoid-waste": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What avoids waste and what goes in which bin."
+  },
+  "2:reduce-reuse-recycle-replant": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Use less, use again, recycle."
+  },
+  "2:water-on-earth": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where water is, salty or fresh, ice or liquid."
+  },
+  "2:fast-slow-changes": {
+   "rows": [
+    {
+     "id": "CIV.6.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Fast and slow changes of the land."
+  },
+  "2:water-shapes-land": {
+   "rows": [
+    {
+     "id": "CIV.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Water that slowly shapes the land."
+  },
+  "2:stop-the-sand": {
+   "rows": [
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ways to keep sand from washing away."
+  },
+  "2:best-solution": {
+   "rows": [
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Solutions against wind and water compared."
+  },
+  "3:baltic-sea-care": {
+   "rows": [
+    {
+     "id": "CIV.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What harms a sea and what helps it; Italy needs its own seas."
+  },
+  "3:drinking-water": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How water becomes fit to drink."
+  },
+  "3:weather-forecast-online": {
+   "rows": [
+    {
+     "id": "CIV.10.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A forecast read and who needs which part."
+  },
+  "3:climate-is-changing": {
+   "rows": [
+    {
+     "id": "CIV.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Weather, climate and what each can do."
+  },
+  "3:weather-problem": {
+   "rows": [
+    {
+     "id": "CIV.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A problem of bad weather and what a solution must do."
+  },
+  "3:reduce-weather-damage": {
+   "rows": [
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Models tried against wind or water."
+  },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "CIV.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What an animal needs for a good life."
+  },
+  "3:drought-and-flood": {
+   "rows": [
+    {
+     "id": "CIV.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a drought or flood does to living things."
+  },
+  "3:habitat-change": {
+   "rows": [
+    {
+     "id": "CIV.6.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ways to help when a habitat changes."
+  },
+  "3:species-that-came-back": {
+   "rows": [
+    {
+     "id": "CIV.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Animals helped back by people."
+  },
+  "3:save-water": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What saves water, counted in litres."
+  },
+  "3:water-pollution": {
+   "rows": [
+    {
+     "id": "CIV.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What may go down the drain and how water is cleaned."
+  },
+  "3:type-correct-save": {
+   "rows": [
+    {
+     "id": "CIV.10.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A text typed, mended and saved; Italian keys are needed."
+  },
+  "3:computer-in-out-store": {
+   "rows": [
+    {
+     "id": "CIV.11.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Parts of a computer by what they do."
+  },
+  "3:energy-sources": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sources of energy that last or run out."
+  },
+  "3:safety-equipment": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The right protection for each job."
+  },
+  "3:fire-triangle": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a fire needs and how it goes out."
+  },
+  "3:slow-fast-earth-changes": {
+   "rows": [
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Slow and fast changes of the land; Italy has volcanoes and earthquakes."
+  },
+  "3:use-save-resources": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How people use what nature gives and how to save it."
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Taking from nature and leaving enough."
+  },
+  "3:uses-of-the-forest": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "From the wood to paper, house and heat."
+  },
+  "3:weigh-food-waste": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Food waste weighed and lessened."
+  },
+  "3:where-scientists-learn": {
+   "rows": [
+    {
+     "id": "CIV.10.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where to look for an answer."
+  },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What helps the brain to learn."
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "CIV.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The groups one belongs to and who helps there."
+  },
+  "K:many-kinds-of-families": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Families of many kinds, each a family."
+  },
+  "K:class-rules": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A rule kept or broken and what it is for."
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "CIV.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which rule belongs where."
+  },
+  "K:fair-for-everyone": {
+   "rows": [
+    {
+     "id": "CIV.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A fair moment and an unfair one."
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Whether toys and colours are for everyone."
+  },
+  "K:choosing-one-thing": {
+   "rows": [
+    {
+     "id": "CIV.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One thing chosen and another given up."
+  },
+  "K:class-vote": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A vote where each child counts once."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children vote and keep to the result."
+  },
+  "K:wants-needs": {
+   "rows": [
+    {
+     "id": "CIV.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What one needs and what one wants."
+  },
+  "K:how-needs-and-wants-are-met": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How a family gets what it needs."
+  },
+  "K:pretend-bakery": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A shop played with roles, choosing and paying."
+  },
+  "K:community-helpers": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People who help and their tools."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who needs help and what helps."
+  },
+  "K:right-of-public-access": {
+   "rows": [
+    {
+     "id": "CIV.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How one behaves in nature; the right itself is Swedish."
+  },
+  "K:goods-and-services": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Work makes things or does services."
+  },
+  "K:repair-not-throw-away": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What mends a broken thing."
+  },
+  "K:school-helpers": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The people who work at school and how they help."
+  },
+  "K:helpers-who-keep-rules": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who sees that rules are kept."
+  },
+  "K:rights-of-every-child": {
+   "rows": [
+    {
+     "id": "CIV.2.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.2.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Rights every child has, in pictures."
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Whom to call for help; in Italy the number is 112."
+  },
+  "1:work-fits-land": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The work that fits the land."
+  },
+  "1:caring-for-places": {
+   "rows": [
+    {
+     "id": "CIV.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What people changed in a park and how to care for it."
+  },
+  "1:my-way-to-school-map": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The way to school drawn, with its dangerous places."
+  },
+  "1:explore-the-neighbourhood": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A walk to find the places of the neighbourhood."
+  },
+  "1:our-town-places": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The places of the town and what one does there."
+  },
+  "1:church-in-our-place": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The parts of a church; art and history of the place, not religion."
+  },
+  "1:family-celebrations-traditions": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How two families keep a feast."
+  },
+  "1:how-families-meet-needs": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How families get food, clothes and a home."
+  },
+  "1:media-in-my-day": {
+   "rows": [
+    {
+     "id": "CIV.11.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.12.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Media of one's day sorted and noted."
+  },
+  "1:festivals-of-the-year": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Feasts in their order; the feasts must be the Italian ones."
+  },
+  "1:easter-story-and-customs": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The Easter story in order; the customs are Swedish and need Italian ones."
+  },
+  "1:ramadan-and-eid": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How a Muslim family keeps its feast."
+  },
+  "1:advent-lucia-christmas": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Customs of December; the page is Swedish, Santa Lucia is kept in Italy too."
+  },
+  "1:advent-nikolaus": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Days and customs of December; the page is German, San Nicola is kept in some Italian places."
+  },
+  "1:rules-in-places": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A rule, its place and its reason."
+  },
+  "1:rights-and-duties-at-school": {
+   "rows": [
+    {
+     "id": "CIV.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each right at school with its duty."
+  },
+  "1:everyone-can": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What girls and boys can do."
+  },
+  "1:good-citizen": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What helps the others at school."
+  },
+  "1:rights-of-the-child-week": {
+   "rows": [
+    {
+     "id": "CIV.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Rights of the child told from wishes."
+  },
+  "1:people-made-fairer": {
+   "rows": [
+    {
+     "id": "CIV.1.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People who made life fairer; the lives are American."
+  },
+  "1:class-meeting": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A meeting with rules and a decision."
+  },
+  "1:saving-goal": {
+   "rows": [
+    {
+     "id": "CIV.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saving a little each week for a goal."
+  },
+  "1:prices-market": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Prices read and paid; the coins must be euro coins."
+  },
+  "1:choices-when-we-buy": {
+   "rows": [
+    {
+     "id": "CIV.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a family buys first and why."
+  },
+  "1:goods-services-near-far": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What the town makes and what comes from afar."
+  },
+  "1:many-jobs-one-good": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What each worker does to bring bread to the table."
+  },
+  "1:leaders-jobs": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who leads what; the offices must be Italian (sindaco, presidente della Regione)."
+  },
+  "1:jobs-earning-money": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Work, pay and what a family spends it on."
+  },
+  "1:how-the-world-began": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Four answers to how the world began."
+  },
+  "1:the-crying-camel": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A story of Islam about being good to animals."
+  },
+  "1:siddhartha-and-the-swan": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A story of Buddhism and what is right."
+  },
+  "2:people-change-the-land": {
+   "rows": [
+    {
+     "id": "CIV.5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How and why people change the land."
+  },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "CIV.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Traces of people in nature nearby and what they do."
+  },
+  "2:disaster-ready": {
+   "rows": [
+    {
+     "id": "CIV.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a flood does and what a family gets ready; the hurricanes are American."
+  },
+  "2:where-it-comes-from": {
+   "rows": [
+    {
+     "id": "CIV.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where things of every day are made, found on a map."
+  },
+  "2:goods-on-a-journey": {
+   "rows": [
+    {
+     "id": "CIV.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Goods on their way; the harbours are Norwegian."
+  },
+  "2:why-countries-trade": {
+   "rows": [
+    {
+     "id": "CIV.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why one place trades with another."
+  },
+  "2:abraham-three-religions": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The story of Abraham, told by three religions."
+  },
+  "2:moses-and-pesach": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The story of Moses in order."
+  },
+  "2:diwali-rama-sita": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A story of India and its feast of light."
+  },
+  "2:how-things-move": {
+   "rows": [
+    {
+     "id": "CIV.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People, goods and ideas that travel."
+  },
+  "2:class-agreement": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A rule of the class proposed and agreed."
+  },
+  "2:class-vote-tally": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A vote of the class read and why one votes."
+  },
+  "2:winter-traditions": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Winter feasts of families; Italy has Natale, Capodanno, Befana."
+  },
+  "2:famous-buildings": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Old buildings of the region and what they were for; Italian ones are needed."
+  },
+  "2:history-brings-visitors": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why monuments and feasts bring visitors."
+  },
+  "2:equal-worth": {
+   "rows": [
+    {
+     "id": "CIV.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each person has the same worth and what one can do."
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "CIV.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A broken right recognised and whom to tell."
+  },
+  "2:freedom-of-conscience": {
+   "rows": [
+    {
+     "id": "CIV.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Everyone is free to believe or not."
+  },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "CIV.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Questions to check and questions to think about."
+  },
+  "2:promise-and-trust": {
+   "rows": [
+    {
+     "id": "CIV.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a promise is and when it holds."
+  },
+  "2:cost-to-make": {
+   "rows": [
+    {
+     "id": "CIV.8.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a stand costs and earns."
+  },
+  "2:what-banks-do": {
+   "rows": [
+    {
+     "id": "CIV.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a bank does with money."
+  },
+  "2:earn-spend-save": {
+   "rows": [
+    {
+     "id": "CIV.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Earning, spending and saving, with a goal."
+  },
+  "2:class-market": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A market of the class with prices and paying; euro coins only."
+  },
+  "2:class-flea-market": {
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A flea market of the class with prices in euro."
+  },
+  "2:pocket-money": {
+   "rows": [
+    {
+     "id": "CIV.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A purchase planned with pocket money."
+  },
+  "2:majority-decides-vote": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What the majority decided and those who voted otherwise."
+  },
+  "2:levels-of-government": {
+   "rows": [
+    {
+     "id": "CIV.2.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who governs town, state and country; the offices are American."
+  },
+  "2:mayor-governor-president": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What leaders do; the offices are American, only the mayor fits."
+  },
+  "2:government-services": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The services of a town."
+  },
+  "2:made-here-sold-there": {
+   "rows": [
+    {
+     "id": "CIV.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What is made here and sold elsewhere."
+  },
+  "2:tools-and-skills": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a worker needs: tools and skill."
+  },
+  "2:producers-consumers": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Making and buying told apart."
+  },
+  "2:community-laws": {
+   "rows": [
+    {
+     "id": "CIV.9.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A law and the harm it keeps away."
+  },
+  "2:religions-symbols-places": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Signs and buildings of three religions; knowledge of cultures, not religion class."
+  },
+  "2:temples-hindu-buddhist": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Temples of two religions."
+  },
+  "2:golden-rule": {
+   "rows": [
+    {
+     "id": "CIV.1.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One rule found in several religions."
+  },
+  "2:feasts-of-life": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Feasts of a human life in order."
+  },
+  "2:local-church-long-ago": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What shows that the church is old and what it was for people."
+  },
+  "2:who-does-what-in-town": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How people of the town work together."
+  },
+  "2:service-to-community": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Helping the community in steps."
+  },
+  "2:money-then-now": {
+   "rows": [
+    {
+     "id": "CIV.8.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How people paid, from barter to card."
+  },
+  "3:compare-transport": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ways to travel compared by time and exhaust."
+  },
+  "3:why-people-move": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why people move and what it means."
+  },
+  "3:people-goods-ideas-move": {
+   "rows": [
+    {
+     "id": "CIV.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What helps or stops movement."
+  },
+  "3:communities-meet-needs": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How two communities meet their needs."
+  },
+  "3:landmarks-nature-and-technique": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How place and material shape buildings; Italian ones are needed."
+  },
+  "3:community-problem": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ways to solve a problem of the town and a letter."
+  },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "CIV.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How one behaves in the wild; the right itself is Norwegian."
+  },
+  "3:flood-1953-delta-works": {
+   "rows": [
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A flood and the works against the next one; Italy has the MOSE."
+  },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A view of a place of work read."
+  },
+  "3:changing-laws": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How laws were changed; the laws are American."
+  },
+  "3:ways-to-decide": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Three ways to decide compared."
+  },
+  "3:museum-and-archive": {
+   "rows": [
+    {
+     "id": "CIV.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a museum and an archive keep."
+  },
+  "3:site-visit-sheet": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A visit to an old site prepared and noted."
+  },
+  "3:history-in-media": {
+   "rows": [
+    {
+     "id": "CIV.10.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What is true in a film about the past."
+  },
+  "3:what-our-place-remembers": {
+   "rows": [
+    {
+     "id": "CIV.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How a town remembers, by monument and street name."
+  },
+  "3:why-communities-formed": {
+   "rows": [
+    {
+     "id": "CIV.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why people formed communities; the cases are American."
+  },
+  "3:civic-virtues": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.9.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The virtue a situation asks for."
+  },
+  "3:constitution": {
+   "rows": [
+    {
+     "id": "CIV.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a constitution is; the text must be the Costituzione italiana."
+  },
+  "3:deciding-together": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A question decided after hearing every side."
+  },
+  "3:make-an-agreement": {
+   "rows": [
+    {
+     "id": "CIV.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Agreement, rule and promise told apart."
+  },
+  "3:workers-specialize": {
+   "rows": [
+    {
+     "id": "CIV.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why each worker does one step."
+  },
+  "3:craft-to-factory": {
+   "rows": [
+    {
+     "id": "CIV.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "From hand work to the factory."
+  },
+  "3:child-labour-law": {
+   "rows": [
+    {
+     "id": "CIV.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children who had to work and the laws that ended it; the cases are Dutch."
+  },
+  "3:mass-production-and-resources": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a T-shirt costs in water and energy."
+  },
+  "3:jobs-for-everyone": {
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Each job is open to girls and boys."
+  },
+  "3:barter-or-money": {
+   "rows": [
+    {
+     "id": "CIV.8.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why money makes trading easier."
+  },
+  "3:budget": {
+   "rows": [
+    {
+     "id": "CIV.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Income, spending and saving planned."
+  },
+  "3:profit-at-the-fair": {
+   "rows": [
+    {
+     "id": "CIV.8.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What is left when costs are paid."
+  },
+  "3:levels-of-government": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which office answers for what; the offices are American."
+  },
+  "3:mayor-and-council": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Mayor and council; the page is German, Italy has sindaco, giunta and consiglio."
+  },
+  "3:community-role-play": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A council meeting played with roles."
+  },
+  "3:who-helps-in-society": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who helps and that taxes pay for it."
+  },
+  "3:three-branches": {
+   "rows": [
+    {
+     "id": "CIV.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The three powers; the offices are American."
+  },
+  "3:taxes-services": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How taxes become services."
+  },
+  "3:taxes-pay-together": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What we pay for together."
+  },
+  "3:economic-resources": {
+   "rows": [
+    {
+     "id": "CIV.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a firm needs to work."
+  },
+  "3:monuments-of-rome": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The buildings of a Roman town."
+  },
+  "3:working-together-benefits-challenges": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What is good and hard in working together."
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How it feels to be left out and what one can do."
+  },
+  "3:nonprofits-civic-groups": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Groups that serve the common good."
+  },
+  "3:benefits-and-costs": {
+   "rows": [
+    {
+     "id": "CIV.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What each choice brings and costs."
+  },
+  "3:media-functions": {
+   "rows": [
+    {
+     "id": "CIV.12.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What media are used for, with a diary."
+  },
+  "3:sustainable-shopping": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.7.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The better buy for the environment."
+  },
+  "3:class-environment-plan": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A plan of the class for the environment."
+  },
+  "3:supply-demand-scarcity": {
+   "rows": [
+    {
+     "id": "CIV.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.8.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why a price goes up or down."
+  },
+  "3:incentives": {
+   "rows": [
+    {
+     "id": "CIV.8.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What makes people choose."
+  },
+  "3:childrens-rights": {
+   "rows": [
+    {
+     "id": "CIV.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children's rights with examples."
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "CIV.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Why school is a right and how it was won."
+  },
+  "3:human-rights-why": {
+   "rows": [
+    {
+     "id": "CIV.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.2.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why rights were written down."
+  },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "CIV.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Dignity, respect and tolerance in scenes of every day."
+  },
+  "3:freedom-of-opinion": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Opinion and insult told apart."
+  },
+  "3:festivals-religions": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Customs of several religions and cultures."
+  },
+  "3:humanism": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What humanists think."
+  },
+  "3:words-of-religions": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words of five religions sorted."
+  },
+  "3:three-religions-together": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What three religions share."
+  },
+  "3:good-samaritan": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A parable of the Gospel moved to a school yard."
+  },
+  "3:muhammad-and-the-quran": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What Muslims tell of Muhammad."
+  },
+  "3:siddhartha-four-sights": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The life of Siddhartha."
+  },
+  "3:birth-and-name": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How families welcome a child."
+  },
+  "3:research-customs-and-food": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A feast or food looked into with books and questions."
+  },
+  "3:art-in-religions": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Holy pictures and what they are for."
+  },
+  "3:citizens-take-part": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ways citizens take part."
+  },
+  "3:see-a-question-differently": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why people see one question differently."
+  },
+  "K:road-safety": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The traffic light and crossing in the right steps."
+  },
+  "K:school-way-practice": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Safe places to cross on the way to school."
+  },
+  "K:safety-gear": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Belt, seat and helmet matched to the ride."
+  },
+  "K:safe-places-to-play": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A safe and an unsafe place to play."
+  },
+  "K:hygiene-habits": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Washing hands in steps and the tool for each care."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Teeth brushed in order."
+  },
+  "K:bug-bites-and-head-lice": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Lice and biting insects kept away."
+  },
+  "K:sleep-play": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sleep and play that help one grow."
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sleep and movement noted for a week."
+  },
+  "K:trusted-adults": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which adults help and asking first."
+  },
+  "K:germ-busters": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "When to wash hands."
+  },
+  "K:germs-spread-vaccines-help": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How germs travel and what stops them."
+  },
+  "K:what-makes-a-grown-up-trusted": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What an adult one can trust does."
+  },
+  "K:lost-in-the-forest": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What to do when lost."
+  },
+  "K:emergency-112": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A real emergency and the number 112, which holds in Italy too."
+  },
+  "K:keep-away-from-harmful-things": {
+   "rows": [
+    {
+     "id": "CIV.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Harmful things not touched or tasted."
+  },
+  "K:sharp-and-dangerous-things": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things that hurt and how."
+  },
+  "K:kind-words": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kind and unkind acts told apart."
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each learns in an own way."
+  },
+  "K:bullying-say-stop-help-tell": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Being mean again and again, and telling an adult."
+  },
+  "K:screen-feels-bad-get-help": {
+   "rows": [
+    {
+     "id": "CIV.12.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.12.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "When to stop the screen and get an adult."
+  },
+  "K:digital-tools-safely": {
+   "rows": [
+    {
+     "id": "CIV.11.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Digital tools and a safe use."
+  },
+  "K:food-allergies-keep-friends-safe": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A friend with an allergy kept safe."
+  },
+  "1:road-signs": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Traffic signs and what they mean; the signs must be Italian."
+  },
+  "1:be-seen-in-the-dark": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Why light clothes are seen sooner."
+  },
+  "1:ice-on-the-lake": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Weak ice; rare in most of Italy."
+  },
+  "1:healthy-habits": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Teeth, germs and habits of the week."
+  },
+  "1:daily-rhythm": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The day on a strip by what the body does."
+  },
+  "1:safe-in-the-gym": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What is unsafe in the gym."
+  },
+  "1:pack-for-a-trip": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Clothes and rucksack for a day outside."
+  },
+  "1:where-biting-bugs-are": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Where ticks and mosquitoes are and how to be safe."
+  },
+  "1:ask-a-grown-up": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What only an adult gives or uses."
+  },
+  "1:poisoning-look-get-help": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What poisoning looks like and getting help."
+  },
+  "1:medicine-safety": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Medicine only from an adult one trusts."
+  },
+  "1:myplate-lunch": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A plate from the food groups; the plate is American."
+  },
+  "1:habit-to-grow": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A healthy habit chosen."
+  },
+  "1:health-helpers": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who looks after health at school and in town."
+  },
+  "1:fire-safety-911": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What to do in a fire; the number in Italy is 112."
+  },
+  "1:grown-ups-phone-number": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.12.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A phone number known and given only to helpers."
+  },
+  "1:home-after-school": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What one does alone at home and what waits for an adult."
+  },
+  "1:say-no-go-tell": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying no, going away and telling."
+  },
+  "1:my-body-belongs-to-me": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Parts of the body by their right names and what belongs to oneself."
+  },
+  "1:bodies-of-girls-and-boys": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What bodies share and where they differ."
+  },
+  "1:my-privacy": {
+   "rows": [
+    {
+     "id": "CIV.12.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What belongs to oneself alone."
+  },
+  "1:online-feels-wrong-get-help": {
+   "rows": [
+    {
+     "id": "CIV.12.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.12.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Stop, do not answer, tell an adult."
+  },
+  "1:safe-or-unsafe-stay-away": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Safe and unsafe places."
+  },
+  "1:help-a-friend": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kind ways to help a friend."
+  },
+  "1:big-feelings-and-stress": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A big feeling met with breath and counting."
+  },
+  "1:make-friends-solve-conflicts": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Making a friend and settling a quarrel."
+  },
+  "1:different-ways-to-learn": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Respect for each way of learning."
+  },
+  "1:teasing-or-bullying": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.12.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Joking, teasing and bullying told apart."
+  },
+  "1:nutrition-circle": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Foods in the German circle; Italy uses the food pyramid."
+  },
+  "1:plate-model-lunch": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A lunch by the Swedish plate model."
+  },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What makes a good meal together (mensa)."
+  },
+  "1:food-groups": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Foods sorted into groups."
+  },
+  "1:myplate-groups": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Foods in the groups of the American plate."
+  },
+  "1:vitamins-and-minerals": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What each group gives the body."
+  },
+  "1:portion-size": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A portion compared with a thing one knows."
+  },
+  "1:find-the-added-sugar": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Added sugar found on a label."
+  },
+  "1:healthy-lunchbox": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A healthy snack box packed."
+  },
+  "1:health-messages-in-media": {
+   "rows": [
+    {
+     "id": "CIV.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A health message and an advertisement told apart."
+  },
+  "1:common-food-allergies": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Common food allergies and respect for them."
+  },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Steps before cooking and what is not clean."
+  },
+  "2:road-signs": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Kinds of traffic signs; the signs must be Italian."
+  },
+  "2:cycling-first-rules": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "First rules for cycling; the signs are Dutch."
+  },
+  "2:safe-by-bus": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Safe at the stop, on the bus and after it."
+  },
+  "2:scooter-course": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A scooter ridden safely with a helmet."
+  },
+  "2:fire-useful-dangerous": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where fire helps and where it is dangerous."
+  },
+  "2:fire-protection-school": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Extinguisher, way out and meeting place of the school."
+  },
+  "2:emergency-call": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A call to 112 and help until it comes."
+  },
+  "2:tool-safety": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A tool, its use and its rule."
+  },
+  "2:water-skills": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Steps of getting used to water."
+  },
+  "2:remove-accident-sources": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What makes one trip, found and removed."
+  },
+  "2:healthy-habits-why": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Why each healthy habit helps."
+  },
+  "2:why-we-sleep": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hours of sleep noted and what sleep does."
+  },
+  "2:germs-and-vaccines": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How germs spread and what stops them."
+  },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Common illnesses and what helps."
+  },
+  "2:protect-five-senses": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How to protect each sense."
+  },
+  "2:asthma-diabetes-epilepsy": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Signs of three illnesses and how to help."
+  },
+  "2:nutrients-and-healthier-choices": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What food gives and a better choice."
+  },
+  "2:balanced-menu": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "School menus read and a change proposed."
+  },
+  "2:portions-of-each-food-group": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A portion of each group compared with known things."
+  },
+  "2:food-allergy-reaction-signs": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Signs of an allergy and what to do."
+  },
+  "2:positive-and-negative-stressors": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Good and bad strain told apart."
+  },
+  "2:three-ways-healthy": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Health of body, feelings and friendships."
+  },
+  "2:my-free-time-week": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The free time of a week noted and read."
+  },
+  "2:every-body-is-unique": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Every body is different and changes."
+  },
+  "2:who-helps-me-choose": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who and what sways a choice."
+  },
+  "2:ad-detective": {
+   "rows": [
+    {
+     "id": "CIV.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What an advertisement wants from us."
+  },
+  "2:health-goal": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A healthy goal and a helper."
+  },
+  "2:nurse-doctor-dentist": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Whom to see for what."
+  },
+  "2:doctor-or-dentist": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Doctor, dentist or help at home (pediatra)."
+  },
+  "2:how-did-my-goal-go": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Looking back on a healthy goal."
+  },
+  "2:stop-think-choose": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Thinking before a risky choice."
+  },
+  "2:safe-near-water": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Safe near water and what the flags mean."
+  },
+  "2:medicines-and-saying-no": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Medicine used rightly and harmful things refused."
+  },
+  "2:poisoning-what-to-do": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What poisoning looks like and whom to call (centro antiveleni)."
+  },
+  "2:sun-heat-cold": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Ready for sun, heat and cold."
+  },
+  "2:signs-after-a-bite": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A normal bite and one that needs a doctor."
+  },
+  "2:health-poster": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A poster for a healthy choice."
+  },
+  "2:thoughts-feelings-i-message": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How a thought changes a feeling, and saying it."
+  },
+  "2:reading-feelings-clues": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Feelings read from face and voice."
+  },
+  "2:good-friends-fix-a-friendship": {
+   "rows": [
+    {
+     "id": "CIV.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What makes a good friend and mending a quarrel."
+  },
+  "2:friendship-love-affection": {
+   "rows": [
+    {
+     "id": "CIV.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What good bonds share."
+  },
+  "2:respectful-words-kindness": {
+   "rows": [
+    {
+     "id": "CIV.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words that show respect."
+  },
+  "2:learning-strategies": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A way of learning that helps oneself or another."
+  },
+  "2:my-two-trusted-adults": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.12.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two adults one can trust."
+  },
+  "2:strangers-and-unsafe-situations": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What to do when a stranger asks."
+  },
+  "2:online-safety-requests": {
+   "rows": [
+    {
+     "id": "CIV.12.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.12.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Safe and unsafe requests on the net."
+  },
+  "2:weapons-dont-touch-leave-tell": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A dangerous thing left alone and told; weapons at home are an American case."
+  },
+  "2:reporting-or-tattling": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling to help and telling to harm."
+  },
+  "2:sway-health-choices": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.10.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How others sway a healthy choice."
+  },
+  "2:steps-to-a-health-goal": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A healthy goal in steps."
+  },
+  "3:safe-bicycle": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What makes a bicycle safe."
+  },
+  "3:cycling-priority-rules": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who goes first; the signs are Dutch."
+  },
+  "3:cycling-signs-and-rules": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Signs and rules for cyclists; the signs must be Italian."
+  },
+  "3:anticipate-traffic-dangers": {
+   "rows": [
+    {
+     "id": "CIV.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Thinking ahead in traffic."
+  },
+  "3:good-and-bad-secrets": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A bad secret may be told (Telefono Azzurro 19696)."
+  },
+  "3:media-safety": {
+   "rows": [
+    {
+     "id": "CIV.12.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.12.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What one keeps to oneself on the net."
+  },
+  "3:electricity-safety": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Dangers of electricity at home."
+  },
+  "3:how-germs-spread": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How germs spread and what stops them."
+  },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What keeps harm out of the body."
+  },
+  "3:myplate-day": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A day of meals from all groups; the plate is American."
+  },
+  "3:nutrients-and-fats": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What each part of food does."
+  },
+  "3:read-the-label": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A food label read."
+  },
+  "3:production-and-price": {
+   "rows": [
+    {
+     "id": "CIV.8.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The code of an egg read and prices compared."
+  },
+  "3:food-waste": {
+   "rows": [
+    {
+     "id": "CIV.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Food that can still be eaten."
+  },
+  "3:regional-food": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Food from near and far."
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Meals people share and being a good guest."
+  },
+  "3:meal-customs-research": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How people eat together."
+  },
+  "3:sleep-screens-play": {
+   "rows": [
+    {
+     "id": "CIV.12.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sleep, screen and play of a day looked at."
+  },
+  "3:active-leisure-nearby": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A plan of leisure read."
+  },
+  "3:plan-an-outing": {
+   "rows": [
+    {
+     "id": "CIV.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A day outside planned."
+  },
+  "3:what-sways-my-choices": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.10.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How others and ads sway choices."
+  },
+  "3:goal-plan-track": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A healthy goal planned and followed."
+  },
+  "3:fire-escape-plan": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A way out of the home drawn."
+  },
+  "3:extinguish": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How each kind of fire is put out."
+  },
+  "3:fire-brigade": {
+   "rows": [
+    {
+     "id": "CIV.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.6.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The tasks of the fire brigade (Vigili del fuoco, 112)."
+  },
+  "3:who-can-help": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The helper that fits the situation."
+  },
+  "3:emergency-at-the-water": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Help from the shore without going in."
+  },
+  "3:say-no-walk-away": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying no clearly."
+  },
+  "3:say-no-to-unhealthy-eating": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An unhealthy choice refused."
+  },
+  "3:parts-of-wellness": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Habits for body, feelings and friends."
+  },
+  "3:health-conditions": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A friend with asthma or an allergy helped."
+  },
+  "3:when-to-get-care": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "When to get help and from whom."
+  },
+  "3:first-aid-small-injuries": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The first step for small injuries."
+  },
+  "3:signs-of-poisoning": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Signs of poisoning."
+  },
+  "3:handle-health-influences": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.10.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What to do when others sway one's choice."
+  },
+  "3:trust-a-health-claim": {
+   "rows": [
+    {
+     "id": "CIV.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Whether a claim can be trusted."
+  },
+  "3:beauty-ideals": {
+   "rows": [
+    {
+     "id": "CIV.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A changed photograph found out."
+  },
+  "3:where-to-get-health-information": {
+   "rows": [
+    {
+     "id": "CIV.10.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Good places to ask about health."
+  },
+  "3:diseases-not-caused-by-germs": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Illnesses that spread and others that do not."
+  },
+  "3:tick-check": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking for ticks after time outside."
+  },
+  "3:your-growing-brain": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What helps the brain to grow."
+  },
+  "3:when-stress-helps": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a little strain is good for."
+  },
+  "3:supports-and-barriers": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What helps and hinders a healthy goal."
+  },
+  "3:when-to-speak-up": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "When to speak up for health."
+  },
+  "3:health-message": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A health message for readers."
+  },
+  "3:quick-or-careful-decision": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A quick choice and one that needs thought."
+  },
+  "3:decide-alone-or-ask": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "When to decide alone and when to ask."
+  },
+  "3:strengths-and-supports": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One's strengths and helpers."
+  },
+  "3:solve-a-conflict": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A quarrel worked out fairly."
+  },
+  "3:ask-and-offer-help": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking for help and giving it."
+  },
+  "3:boundaries": {
+   "rows": [
+    {
+     "id": "CIV.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A limit set and another's respected."
+  },
+  "3:healthy-unhealthy-friendships": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A good friendship and a bad one."
+  },
+  "3:love-and-relationships": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kinds of friendship and living together, named with respect."
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What holds for all and what for some."
+  },
+  "3:support-and-acceptance": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Classmates helped in their way of learning."
+  },
+  "3:my-personal-safety-plan": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.12.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A safety plan with address and helpers."
+  },
+  "3:safe-places-walk-away-tell": {
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Safe and unsafe places."
+  },
+  "3:every-child-deserves-care": {
+   "rows": [
+    {
+     "id": "CIV.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What every child needs and has a right to."
+  },
+  "3:medicine-use-and-misuse": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Medicine used rightly or wrongly."
+  },
+  "3:body-systems-and-saying-no": {
+   "rows": [
+    {
+     "id": "CIV.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What drugs, smoke and alcohol harm."
+  },
+  "3:harm-to-mental-social-health": {
+   "rows": [
+    {
+     "id": "CIV.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What drugs do to mind and friendships."
+  },
+  "3:friends-pressure-say-no": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.4.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A friend's good and bad sway."
+  },
+  "3:kind-words-online": {
+   "rows": [
+    {
+     "id": "CIV.12.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.11.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kind words on the net and what to do when words hurt."
+  },
+  "3:respond-to-bullying": {
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.12.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What to do about bullying, for oneself and others."
+  },
+  "3:look-back-on-a-decision": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Looking back on a decision."
+  },
+  "3:surroundings-and-health": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How air, noise and sun touch our health."
+  },
+  "3:team-up-for-health": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Working together for a healthy choice."
+  },
+  "3:options-and-outcomes": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each choice and what comes of it."
+  },
+  "3:pictures-and-norms": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.10.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Set ideas about people found in pictures."
+  },
+  "3:may-i-use-the-picture": {
+   "rows": [
+    {
+     "id": "CIV.12.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.10.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking before using a picture."
+  },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "CIV.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What follows from a choice."
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "CIV.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each thing put back in its place."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The rules of the group through the day."
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "CIV.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One thing alike and one different in a partner."
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "CIV.1.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What is right to do and good for others."
+  },
+  "2:in-your-shoes": {
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Seeing with another's eyes and choosing how to help."
+  }
+ }
+}

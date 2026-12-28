@@ -39,6 +39,7 @@ const BARNEHAGE_PLAN = { 'no:P': 'rammeplan-barnehagen', 'no:K': 'rammeplan-barn
 const READER_BOOK_TYPES = new Set(['K-628', 'K-629']);
 const fs = require('fs');
 const path = require('path');
+const { holds } = require('../curricula/in-force.js');   // two texts of one country side by side (Italy 2012 and 2025)
 const REPO = path.join(__dirname, '..', '..');
 const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.split('=').slice(1).join('=') : d; };
 const has = (k) => process.argv.includes('--' + k);
@@ -197,7 +198,7 @@ function assemble(loc, opt = {}) {
     const YEAR_NAMES = { F: 'K', 0: 'K', P1: 'P', P2: 'P', P3: 'K' };
     // 2026-11-30: Lgr22's förskoleklass rows carry the grade "F" — the K year. Unknown, it read as "teaches" in every
     // unit, so an åk 1 lesson showed a förskoleklass area as its own objective (native review of Stage F-4 sv).
-    const span = (g) => { const xs = String(g || '').split('-').map((x) => YEARS.indexOf(YEAR_NAMES[x] || x)); return xs.length && xs.every((x) => x >= 0) ? [Math.min(...xs), Math.max(...xs)] : null; };
+    const span = (g) => { if (loc === 'it' && g === 'P') g = 'P-K'; const xs = String(g || '').split('-').map((x) => YEARS.indexOf(YEAR_NAMES[x] || x)); return xs.length && xs.every((x) => x >= 0) ? [Math.min(...xs), Math.max(...xs)] : null; };
     const unitYear = YEARS.indexOf(String(d.grade));
     const relIn = (r) => { if (r.rel !== 'teaches') return r.rel; const s = span(r.grade); if (!s || unitYear < 0) return 'teaches'; return s[1] < unitYear ? 'reviews' : s[0] > unitYear ? 'ahead' : 'teaches'; };
     const RANK = { teaches: 0, reviews: 1, ahead: 2, prepares: 3, extends: 4 };
@@ -212,7 +213,7 @@ function assemble(loc, opt = {}) {
     // (2026-12-14) a preschool objective (grade P: Head Start ELOF, BNCC educação infantil) is shown only in a preschool
     // unit: on a kindergarten lesson "reviews Head Start ELOF P-MATH 8" is noise beside the school standard it teaches
     const preschoolOnly = (r) => { if (r.theme && unitYear !== 0) return false; const sp = span(r.grade); return !(sp && sp[1] === 0 && unitYear !== 0); };
-    const rows = (e.rows || []).filter(preschoolOnly).filter((r) => (L.standards ? L.standards.includes(r.id) : !far(r))).map((r) => Object.assign({}, r, { shown: (L.standardsRel && L.standardsRel[r.id]) || relIn(r) })).sort((a, b) => RANK[a.shown] - RANK[b.shown]).slice(0, 3);
+    const rows = (e.rows || []).filter((r) => !nodeById.has(r.id) || holds(reg, nodeById.get(r.id).f, d.grade)).filter(preschoolOnly).filter((r) => (L.standards ? L.standards.includes(r.id) : !far(r))).map((r) => Object.assign({}, r, { shown: (L.standardsRel && L.standardsRel[r.id]) || relIn(r) })).sort((a, b) => RANK[a.shown] - RANK[b.shown]).slice(0, 3);
     return rows.filter((r) => nodeById.has(r.id)).map((r) => { const s = shown(registry, nodeById.get(r.id)); return { rel: r.shown, framework: s.framework, code: s.code, title: (L.headings && L.headings[r.id]) || s.titles[s.titles.length - 1] || null, ...(L.goal ? { goal: L.goal } : {}) }; })
       // two rows that read the same (two objectives under one heading, in a registry without codes) are shown once
       .filter((x, i, all) => all.findIndex((y) => y.rel === x.rel && y.framework === x.framework && y.code === x.code && y.title === x.title) === i);

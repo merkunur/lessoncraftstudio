@@ -1,0 +1,6111 @@
+{
+ "$comment": "it-c1 (2026-12-28): the teaching points of kindergarten and grades 1-3 -> the Indicazioni nazionali 2025 for the scuola dell’infanzia (INF25) and the competences of educazione civica at its end (CIVI). Written from the official text, point by point; `why` says what the child does. Read by scripts/curricula/build-it.js.",
+ "points": {
+  "K:position-words": {
+   "rows": [
+    {
+     "id": "INF25.5.O3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "On, under, beside, inside and left or right are the very pairs the infanzia line lists; words for a path come later."
+  },
+  "K:scene-search": {
+   "rows": [
+    {
+     "id": "INF25.5.C5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding every thing of one shape in a scene is recognising simple shapes by what they look like."
+  },
+  "K:arrow-code-paths": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing the arrows that lead to the goal is a procedure in exact steps, on paper, not yet a walked path or a program."
+  },
+  "K:what-is-in-the-wrong-place": {
+   "rows": [
+    {
+     "id": "INF25.5.O3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says where a thing stands with above, below and next to."
+  },
+  "K:compare-size-extremes": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the biggest or longest in a row is comparing by size, before any measuring."
+  },
+  "K:order-by-size": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting pictures from smallest to biggest is ordering by a criterion."
+  },
+  "K:grows-along": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying what grows along compares quantities; no line names a relation between two sizes."
+  },
+  "K:measurable-attributes": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names what can be measured on a thing; the measuring itself comes after."
+  },
+  "K:measure-fair": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Blocks end to end without gaps is measuring with a unit of one's own."
+  },
+  "K:compare-area": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting equal tiles measures and compares two surfaces."
+  },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A paper strip compares lengths that cannot lie side by side: measuring by a go-between."
+  },
+  "K:estimate-with-hands-and-feet": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hands and feet as units: the child measures and compares with the guess."
+  },
+  "K:measure-material-for-crafts": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting strips along a chain is measuring for a real purpose."
+  },
+  "K:which-holds-more": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pouring and ordering three containers compares and orders capacity."
+  },
+  "K:pour-and-compare": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Measuring with cups shows that the amount stays the same in another glass."
+  },
+  "K:patterns": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Continuing AB and ABC rows is logical order; the text names order, not patterns, for this age."
+  },
+  "K:patterns-around-us": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a row with a rule from one without is logical work with order."
+  },
+  "K:count-to-30": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting aloud with one circle per number is the counting the infanzia line asks for."
+  },
+  "K:one-to-one": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Giving each one a partner compares two groups before counting."
+  },
+  "K:compare-groups": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "More, fewer and equal between two groups is the comparing the line names."
+  },
+  "K:plan-count-measure": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One cup for each child, the longest chain: counting and measuring in real tasks."
+  },
+  "K:compare-numbers-to-20": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying which number is greater compares quantities written as numerals; signs and the line come in class 1."
+  },
+  "K:count-how-many": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting a set and naming its number is quantifying and counting objects."
+  },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One number for each jump or clap: counting events aloud."
+  },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Moving a pawn on and back along a numbered track is a counting procedure with rules."
+  },
+  "K:numbers-around-us": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds numbers in the street and at home and tells what they are for; nothing is counted."
+  },
+  "K:subitize": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Seeing a small number at a glance is quantifying without counting."
+  },
+  "K:find-the-change": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing a set before and after tells how many came or went."
+  },
+  "K:conservation": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The number stays the same when the things are spread: comparing quantities."
+  },
+  "K:check-more-fewer-same": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking a statement about two sets by pairing or counting compares them."
+  },
+  "K:count-out-n": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Making a set of a given number is quantifying by counting."
+  },
+  "K:zero": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Nothing left as a quantity with a name of its own."
+  },
+  "K:shape-naming": {
+   "rows": [
+    {
+     "id": "INF25.5.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming flat shapes however they lie is what the infanzia line asks."
+  },
+  "K:numeral-formation": {
+   "rows": [
+    {
+     "id": "INF25.4.C6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tracing and writing numerals is copying signs and symbols by hand; reading and writing numbers follows in class 1."
+  },
+  "K:count-and-mark": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One number in each box, none skipped: counting with care."
+  },
+  "K:colour-by-number": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The numeral is read as a key for a colour; no amount is counted."
+  },
+  "K:classify-count-kinds": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting a scene into kinds and counting each is grouping and counting."
+  },
+  "K:make-a-picture-graph": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting each kind and drawing one dot for each shows quantities side by side."
+  },
+  "K:income-or-gift": {
+   "rows": [
+    {
+     "id": "CIVI.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Money for work or money as a gift: work has a value."
+  },
+  "K:name-the-coins": {
+   "rows": [
+    {
+     "id": "CIVI.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing coins by look is a start of using money; the coins must be euro coins."
+  },
+  "K:pay-with-whole-euros": {
+   "rows": [
+    {
+     "id": "CIVI.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Paying a price and seeing whether there is enough is buying and selling in play."
+  },
+  "K:count-sides": {
+   "rows": [
+    {
+     "id": "INF25.5.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting sides and sorting shapes by them describes shapes by their features."
+  },
+  "K:faces-of-solids": {
+   "rows": [
+    {
+     "id": "INF25.5.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The stamp of a can or a box links the shapes of space and of the plane."
+  },
+  "K:count-forward-missing": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Filling the missing number keeps the order of counting."
+  },
+  "K:dot-to-dot-sequence": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Joining dots follows the order of the numerals; no things are counted."
+  },
+  "K:one-more-one-less": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Count, add one, say the new number: how the counting row is built."
+  },
+  "K:two-more-two-fewer": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Making a set with two more compares two amounts by number."
+  },
+  "K:before-after-back": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The numbers before, after and backwards belong to counting up and down in the first class."
+  },
+  "K:near-and-far-numbers": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Near and far on a line of numbers prepares placing numbers on the line."
+  },
+  "K:find-the-counting-mistake": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing and mending a wrong count shows how counting works."
+  },
+  "K:ordinal-position": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "First to tenth in a line is order, the ordinal side of numbers."
+  },
+  "K:days-of-week": {
+   "rows": [
+    {
+     "id": "INF25.5.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Putting the days of the week in order is the line itself."
+  },
+  "K:simple-calendar": {
+   "rows": [
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O2",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding today and counting sleeps places the child's own days in the week."
+  },
+  "K:my-day": {
+   "rows": [
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Morning, afternoon and night with what the child does then: actions placed in the day."
+  },
+  "K:read-a-day-plan": {
+   "rows": [
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading what comes first and next places actions in the day and the week."
+  },
+  "K:how-long-does-it-take": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A steady beat and a sand timer compare how long two things last."
+  },
+  "K:tell-full-hours": {
+   "rows": [
+    {
+     "id": "INF25.5.C2",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading full hours prepares measuring time with the clock."
+  },
+  "K:tally-marks": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A mark for each thing keeps a count that can be read again."
+  },
+  "K:dice-tally-which-more-often": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Keeping a tally of throws prepares collecting data and thinking about chance."
+  },
+  "K:estimate": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Guessing an amount and counting to check is quantifying."
+  },
+  "K:heavy-light": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Which is heavier: comparing by weight, not by size."
+  },
+  "K:weigh-with-a-balance": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Weighing a thing with blocks is measuring with a tool."
+  },
+  "K:compare-capacity": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting how many cups fill a jar measures and orders containers."
+  },
+  "K:draw-shapes": {
+   "rows": [
+    {
+     "id": "INF25.5.O4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing a named shape on dots is representing it."
+  },
+  "K:draw-with-a-ruler": {
+   "rows": [
+    {
+     "id": "INF25.4.C6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing along a ruler trains the hand for geometric figures."
+  },
+  "K:name-solid-shapes": {
+   "rows": [
+    {
+     "id": "INF25.5.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming ball, cube, can and cone and finding them in things: shapes in space."
+  },
+  "K:build-by-steps": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Following a building card step by step is procedural work with blocks."
+  },
+  "K:combine-groups": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Putting two groups together and counting all is counting with a purpose; the sum comes in class 1."
+  },
+  "K:take-away": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Crossing out and counting what is left prepares subtraction."
+  },
+  "K:fair-shares": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sharing up to ten things fairly makes and compares equal groups."
+  },
+  "K:recipe-for-two": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two or three times a recipe prepares multiplication with small amounts."
+  },
+  "K:explain-how-i-solved": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling how a sum was found puts a procedure into words."
+  },
+  "K:count-on": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting on from a known group prepares adding."
+  },
+  "K:number-bonds-k": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Splitting numbers to 10 prepares addition and subtraction."
+  },
+  "K:compose-shapes": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Laying a figure from pieces is logical work with shapes."
+  },
+  "K:fold-and-cut-shapes": {
+   "rows": [
+    {
+     "id": "INF25.5.C5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Foreseeing the shape after folding prepares symmetry and building shapes."
+  },
+  "K:whole-and-half": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Half and unequal part, shown with things, is a first look at fractions."
+  },
+  "K:mirror-image": {
+   "rows": [
+    {
+     "id": "INF25.5.C5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the mirror image prepares symmetry as a feature of figures."
+  },
+  "K:odd-even-pairing": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pairing up a group and looking for one left over is grouping by a rule."
+  },
+  "K:teen-numbers": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ten and some more prepares the value of the places."
+  },
+  "P:how-many-are-we": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One coloured figure for each child who is here quantifies the group."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting to five and comparing two baskets is counting and comparing."
+  },
+  "P:kitchen-lab": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Following a picture recipe, counting and weighing on a balance."
+  },
+  "P:nature-pattern-mat": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Laying cones and leaves in a repeated order is ordering real things."
+  },
+  "P:build-like-the-picture": {
+   "rows": [
+    {
+     "id": "INF25.5.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling which block lies on top and below while building from a picture."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming what comes next in a row of lanterns is putting things in order."
+  },
+  "P:advent-wreath-count": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting one to four candles and saying how many burn next Sunday."
+  },
+  "P:lucia-procession-count": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting one to five and colouring as many; Lucia needs its Italian form (Santa Lucia)."
+  },
+  "P:bird-table-count": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting birds and finding the table with the most compares groups."
+  },
+  "P:tree-coming-down": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting what is left on the tree after some are taken down."
+  },
+  "P:boot-pairs": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the pair by colour and pattern is grouping by a feature."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "INF25.5.O4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The two equal halves of a mask are a first look at symmetry."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Continuing the row on an egg and finding the two that are the same."
+  },
+  "P:flower-wreath-pattern": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Continuing a row of flowers is putting things in order."
+  },
+  "K:pre-writing-strokes": {
+   "rows": [
+    {
+     "id": "INF25.4.C6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Lines, waves and loops train the hand for writing."
+  },
+  "K:all-about-me-personal": {
+   "rows": [
+    {
+     "id": "INF25.4.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C1",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.C2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child shows and says who it is and what it likes."
+  },
+  "K:book-parts": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing cover and title page is a first meeting with books."
+  },
+  "K:books-screens-sounds": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which medium uses words, sounds or moving pictures."
+  },
+  "K:my-favourite-media": {
+   "rows": [
+    {
+     "id": "INF25.1.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Showing and telling what one likes to read, hear and watch."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding writing in the street and making a first shopping list."
+  },
+  "K:class-tools": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading the displays of the class to help oneself."
+  },
+  "K:left-to-right": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The way of print from left to right and down the page."
+  },
+  "K:letter-or-word": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Letter and word told apart in print."
+  },
+  "K:write-for-a-reason": {
+   "rows": [
+    {
+     "id": "INF25.4.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Marks and letters written for a card, a sign or a list."
+  },
+  "K:make-a-list": {
+   "rows": [
+    {
+     "id": "INF25.4.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A list in drawings and first letters, read out again."
+  },
+  "K:spoken-written-words": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One written word for each spoken word."
+  },
+  "K:spaces-between-words": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words of a sentence counted and set apart."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "INF25.3.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening closely to noises and their order trains attention and hearing."
+  },
+  "K:rhyme": {
+   "rows": [
+    {
+     "id": "INF25.4.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing rhymes is playing with the language and hearing its sounds; the words must rhyme in Italian."
+  },
+  "K:finish-the-rhyme": {
+   "rows": [
+    {
+     "id": "INF25.4.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the rhyming word and makes a rhyme."
+  },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "INF25.4.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A filastrocca said with the fingers."
+  },
+  "K:one-rhyme-two-ways": {
+   "rows": [
+    {
+     "id": "INF25.4.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F15",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One rhyme in two forms of a language: sounds and languages compared."
+  },
+  "K:same-or-different-words": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing whether two words are the same trains hearing for sounds."
+  },
+  "K:say-close-sounds": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two close sounds heard and said."
+  },
+  "K:make-the-sounds": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Feeling with lips and tongue how a sound is made; the sounds must be Italian."
+  },
+  "K:how-many-words": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Clapping the words of a spoken sentence."
+  },
+  "K:long-and-short-words": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Clapping syllables and telling the longer word."
+  },
+  "K:category-sort": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pictures grouped by kind, with the word for the group."
+  },
+  "K:letter-identification": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding one letter among look-alikes."
+  },
+  "K:letter-formation": {
+   "rows": [
+    {
+     "id": "INF25.F16",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tracing capital and small letters."
+  },
+  "K:write-my-name": {
+   "rows": [
+    {
+     "id": "INF25.F16",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Writing one's own name."
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The letters of the name found on a keyboard."
+  },
+  "K:count-syllables": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting the syllables of a word."
+  },
+  "K:same-syllable": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing the same first or last syllable."
+  },
+  "K:syllable-blend-take-away-swap": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Syllables joined, taken away and swapped."
+  },
+  "K:two-words-make-one": {
+   "rows": [
+    {
+     "id": "INF25.4.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.4.O4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two words make a new one; Italian needs its own pairs."
+  },
+  "K:onset-rime-blend": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The first sound and the rest joined to a word."
+  },
+  "K:push-the-sounds": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A word taken apart into sounds and joined again."
+  },
+  "K:letter-case": {
+   "rows": [
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Capital and small letters matched."
+  },
+  "K:cursive-letters": {
+   "rows": [
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "First cursive letters with the right movement."
+  },
+  "K:cursive-joins": {
+   "rows": [
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Cursive letters joined to a name and short words."
+  },
+  "K:beginning-sounds": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing the first sound of a word."
+  },
+  "K:label-first-sounds": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The first sound heard and its letter written."
+  },
+  "K:category-odd-one-out": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What does not belong to the group."
+  },
+  "K:opposites": {
+   "rows": [
+    {
+     "id": "INF25.4.O2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words of opposite meaning learned with pictures."
+  },
+  "K:two-meanings": {
+   "rows": [
+    {
+     "id": "INF25.4.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One word with two meanings; the pairs must be Italian."
+  },
+  "K:decorate-a-word": {
+   "rows": [
+    {
+     "id": "INF25.4.C5",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A word drawn so that it shows its meaning."
+  },
+  "K:act-out-verbs": {
+   "rows": [
+    {
+     "id": "INF25.4.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Verbs of close meaning acted out and compared."
+  },
+  "K:real-life-word-connections": {
+   "rows": [
+    {
+     "id": "INF25.4.O2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words tied to things at school."
+  },
+  "K:alphabet-order": {
+   "rows": [
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The letters in order; Italian has 21 and five from other languages."
+  },
+  "K:story-sequencing": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Story pictures put in order."
+  },
+  "K:character-feelings": {
+   "rows": [
+    {
+     "id": "INF25.1.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.4.C2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a figure of the story feels and why."
+  },
+  "K:feel-with-a-character": {
+   "rows": [
+    {
+     "id": "INF25.1.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Feeling with a figure and telling when one felt the same."
+  },
+  "K:story-who-where": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who, where and what happens in a story."
+  },
+  "K:story-that-repeats": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A tale with a refrain followed and joined in."
+  },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.3.O2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The figures of a puppet play named."
+  },
+  "K:retell-beginning-middle-end": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A story told again in order."
+  },
+  "K:problem-and-solution": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The problem of a story and how it ends."
+  },
+  "K:story-questions": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Questions about a story answered and asked."
+  },
+  "K:real-or-made-up": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Made-up tale or possible event, and what tells it."
+  },
+  "K:tale-characters": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Wolf, ogre and witch known by what they do."
+  },
+  "K:predict-and-find-clues": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A guess from title and picture, then checked."
+  },
+  "K:fix-up-tools": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What to do when a story is not understood."
+  },
+  "K:new-word-in-a-story": {
+   "rows": [
+    {
+     "id": "INF25.4.O4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The meaning of an unknown word guessed from the story."
+  },
+  "K:author-illustrator-story": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who wrote the words and who drew the pictures."
+  },
+  "K:why-read-why-write": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a book is for: a tale, facts or a how-to."
+  },
+  "K:choose-a-book-and-read": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A book chosen and looked at alone."
+  },
+  "K:whole-body-listening": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Attention while listening, practised with the whole body."
+  },
+  "K:listen-and-follow-directions": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Spoken directions understood and carried out."
+  },
+  "K:listen-to-an-explanation": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An explanation followed and the first step told."
+  },
+  "K:talk-rules": {
+   "rows": [
+    {
+     "id": "CIVI.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Rules for talking agreed and kept."
+  },
+  "K:opinions-i-hear": {
+   "rows": [
+    {
+     "id": "INF25.1.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One's own opinion beside those of others."
+  },
+  "K:look-back-on-a-talk": {
+   "rows": [
+    {
+     "id": "INF25.1.C3",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Looking back on how one listened and spoke."
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The voice that fits the place and the listener."
+  },
+  "K:keep-a-conversation-going": {
+   "rows": [
+    {
+     "id": "INF25.F14",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking, answering and asking again."
+  },
+  "K:why-we-talk": {
+   "rows": [
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a talk is for: to ask, explain or settle a quarrel."
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "INF25.4.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Greeting, giving one's name and asking politely."
+  },
+  "K:follow-steps-in-order": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two or three steps kept in mind and done."
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "INF25.F14",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.O3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A game explained step by step."
+  },
+  "K:ask-for-help": {
+   "rows": [
+    {
+     "id": "INF25.F14",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C1",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The right question to the right helper."
+  },
+  "K:tell-an-experience": {
+   "rows": [
+    {
+     "id": "INF25.F14",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Something done told in order."
+  },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "INF25.F14",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One piece of news told with what it felt like."
+  },
+  "K:stay-on-topic": {
+   "rows": [
+    {
+     "id": "INF25.F14",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling about one thing and staying with it."
+  },
+  "K:say-what-i-did": {
+   "rows": [
+    {
+     "id": "INF25.4.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What I will do, am doing and have done."
+  },
+  "K:say-when": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The verb tells yesterday, today or tomorrow."
+  },
+  "K:say-who": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The small words for who does something."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A story told and written down by an adult."
+  },
+  "K:describe-and-say-more": {
+   "rows": [
+    {
+     "id": "INF25.4.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.4.O2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A person or thing described with one more detail."
+  },
+  "K:my-new-words": {
+   "rows": [
+    {
+     "id": "INF25.4.O2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "New words of a story understood and used."
+  },
+  "K:use-new-words-in-talk": {
+   "rows": [
+    {
+     "id": "INF25.4.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The exact word chosen while talking."
+  },
+  "K:speak-clearly": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One idea said clearly with its reason."
+  },
+  "K:watch-your-listeners": {
+   "rows": [
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Seeing whether the listeners follow."
+  },
+  "K:pictures-and-words": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each part of a story matched to its picture."
+  },
+  "K:compare-two-stories": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What happens in both stories and in one."
+  },
+  "K:same-tale-two-languages": {
+   "rows": [
+    {
+     "id": "INF25.4.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A known tale met in another language."
+  },
+  "K:types-of-texts": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Story, poem and fact book told apart."
+  },
+  "K:text-layouts": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Letter, recipe and tale known by their look."
+  },
+  "K:fairy-tale-fable-rhyme": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Fairy tale, fable and rhyme told apart."
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "INF25.4.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The beat of a poem clapped and its rhymes found."
+  },
+  "K:story-reminds-me-of": {
+   "rows": [
+    {
+     "id": "INF25.4.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A story tied to one's own life."
+  },
+  "K:naming-and-action-words": {
+   "rows": [
+    {
+     "id": "INF25.4.O2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words for things and words for actions told apart; grammar comes at school."
+  },
+  "K:pronouns-i-me-my": {
+   "rows": [
+    {
+     "id": "INF25.4.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The pronoun that fits; Italian needs its own forms."
+  },
+  "K:place-words": {
+   "rows": [
+    {
+     "id": "INF25.5.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where a thing is, with the exact word."
+  },
+  "K:capital-letter": {
+   "rows": [
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The capital at the start of a sentence."
+  },
+  "K:period-or-question-mark": {
+   "rows": [
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A full stop or a question mark at the end."
+  },
+  "K:make-the-sentence-longer": {
+   "rows": [
+    {
+     "id": "INF25.4.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A sentence said whole and made longer."
+  },
+  "K:sound-position": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A sound heard at the start, middle or end."
+  },
+  "K:vowels-consonants": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Vowels and consonants told apart."
+  },
+  "K:bilingual-cards": {
+   "rows": [
+    {
+     "id": "INF25.4.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F15",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.4.O2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words in two languages side by side."
+  },
+  "K:ways-of-speaking": {
+   "rows": [
+    {
+     "id": "INF25.4.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F15",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People speak in different ways and each is good."
+  },
+  "K:segment-phonemes": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One box for each sound of a word."
+  },
+  "K:cvc-build": {
+   "rows": [
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words built from letters; Italian starts with open syllables (ma, me, mano)."
+  },
+  "K:word-picture-match": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A written word matched to its picture."
+  },
+  "K:singular-plural": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One and many said with the right form."
+  },
+  "K:say-it-right": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The right forms said aloud; the forms must be Italian."
+  },
+  "K:word-parts-s-un-less": {
+   "rows": [
+    {
+     "id": "INF25.4.O4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A part of a word that changes its meaning; the parts are English."
+  },
+  "K:change-one-sound": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One sound changed makes a new word; the words must be Italian (mare, pare)."
+  },
+  "K:words-one-letter-apart": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two words one letter apart read and told apart."
+  },
+  "K:digraphs-k": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two letters for one sound; Italian has ch, gh, gn, gli and sc."
+  },
+  "K:sight-words-reading": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Frequent words read at a glance."
+  },
+  "K:picture-dictionary": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A word found by its first letter."
+  },
+  "K:read-picture-book": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A first book read with help of the pictures."
+  },
+  "K:fact-text-key-details": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A short fact text heard and its details told."
+  },
+  "K:new-word-in-a-fact-text": {
+   "rows": [
+    {
+     "id": "INF25.4.O4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An unknown word understood from the text."
+  },
+  "K:author-illustrator-fact-book": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who wrote and who drew a fact book."
+  },
+  "K:fact-book-or-story-book": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Fact book or story book, seen from the cover."
+  },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "CIVI.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "True or made up on a screen, and whom to ask."
+  },
+  "K:true-tale-or-ad": {
+   "rows": [
+    {
+     "id": "CIVI.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "True picture, made-up one or advertisement."
+  },
+  "K:fact-text-main-topic": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a fact text is about, with two details."
+  },
+  "K:authors-reasons": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The reasons a text gives for a point."
+  },
+  "K:posters-persuade": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a poster wants from us."
+  },
+  "K:pictures-and-text": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The picture that goes with a sentence."
+  },
+  "K:first-then": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What comes first and next in a text about a change."
+  },
+  "K:numbered-steps-how-to": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Why a how-to has numbered steps."
+  },
+  "K:two-texts-one-topic": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What two texts on one topic both say."
+  },
+  "K:opinion-favorite-why": {
+   "rows": [
+    {
+     "id": "INF25.4.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What one likes best and why."
+  },
+  "K:author-study": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Books by one author and our opinion."
+  },
+  "K:fact-draw-label-write": {
+   "rows": [
+    {
+     "id": "INF25.4.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A topic drawn, labelled and told in a line."
+  },
+  "K:find-the-answer": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A question answered from a fact card."
+  },
+  "K:class-research-plan": {
+   "rows": [
+    {
+     "id": "INF25.F4",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A question chosen and where to look."
+  },
+  "K:small-moment-draw-write": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One small moment drawn, written and felt."
+  },
+  "K:ways-to-send-a-message": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ways a message travels and one of one's own."
+  },
+  "K:my-own-message": {
+   "rows": [
+    {
+     "id": "INF25.4.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A message in drawings, signs and letters."
+  },
+  "K:what-to-share-online": {
+   "rows": [
+    {
+     "id": "CIVI.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What may be shared on a screen and when to ask an adult."
+  },
+  "K:authors-chair-add-detail": {
+   "rows": [
+    {
+     "id": "INF25.4.C5",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A text read out and one detail added."
+  },
+  "K:share-and-celebrate": {
+   "rows": [
+    {
+     "id": "INF25.1.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.3.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One's own page shown and another's work praised."
+  },
+  "K:class-thank-you-note": {
+   "rows": [
+    {
+     "id": "INF25.4.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A thank-you note written together."
+  },
+  "K:word-sentence-tracing": {
+   "rows": [
+    {
+     "id": "INF25.F16",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words and short sentences copied with spaces."
+  },
+  "K:articles": {
+   "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The article of a noun; Italian has il, lo, la, l', un, uno, una."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.O6",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The legend of San Martino told in order; it is known in Italy too."
+  },
+  "P:song-in-pictures": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.3.O3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A singing game told by its pictures; Italy needs a song of its own."
+  },
+  "P:carnival-word-cards": {
+   "rows": [
+    {
+     "id": "INF25.4.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words of Carnevale on picture cards; the figures must be Italian masks."
+  },
+  "K:five-senses": {
+   "rows": [
+    {
+     "id": "INF25.3.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which part of the body tells us what: the senses told apart."
+  },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "INF25.3.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Nature noticed with eyes, ears, hands and nose."
+  },
+  "K:light-helps-us-see": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "We see only where there is light."
+  },
+  "K:flashlight-shadows": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Shadows made with a lamp and seen to grow and move."
+  },
+  "K:see-through-or-not": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Materials sorted by whether one sees through."
+  },
+  "K:safe-scientists": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What is safe when one tries things out."
+  },
+  "K:scientist-tools": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Lens, balance and ruler used to look closer."
+  },
+  "K:human-body": {
+   "rows": [
+    {
+     "id": "INF25.2.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Parts of the body named and placed."
+  },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "INF25.F11",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What heart, lungs and stomach do."
+  },
+  "K:joints-where-i-bend": {
+   "rows": [
+    {
+     "id": "INF25.2.O4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Where the body bends."
+  },
+  "K:body-in-motion": {
+   "rows": [
+    {
+     "id": "INF25.2.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.C1",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The body moved like a jointed puppet."
+  },
+  "K:fruit-vegetable": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Fruits and vegetables sorted by the part we eat."
+  },
+  "K:harvest-festival": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where harvest foods grow; the feast is not Italian, the vendemmia is."
+  },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A fish from sea to plate, in order."
+  },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Where a food begins."
+  },
+  "K:seasons": {
+   "rows": [
+    {
+     "id": "INF25.5.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The four seasons and what goes with each."
+  },
+  "K:our-tree-through-the-year": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One tree seen in every season."
+  },
+  "K:weather-temperature": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The signs of the weather and warm or cold."
+  },
+  "K:weather-ready": {
+   "rows": [
+    {
+     "id": "INF25.2.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What to wear and do in each weather."
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Flood and earthquake recognised and what helps; Italy is an earthquake country."
+  },
+  "K:wind-watch": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The wind watched day by day with a streamer."
+  },
+  "K:air-is-there": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Air found with bag and balloon."
+  },
+  "K:rain-gauge": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Rain measured and compared from day to day."
+  },
+  "K:plant-needs": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a plant needs to grow."
+  },
+  "K:seed-journal": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A bean watched and its changes noted."
+  },
+  "K:kita-garden": {
+   "rows": [
+    {
+     "id": "CIVI.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sowing, watering and watching the plants of the class garden."
+  },
+  "K:predict-and-observe": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A guess about a bean and what one sees."
+  },
+  "K:we-found-out": {
+   "rows": [
+    {
+     "id": "INF25.F2",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An answer looked up with the teacher."
+  },
+  "K:animal-groups-homes": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Animals grouped and where they live."
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Parts of our body and of animals that do the same work."
+  },
+  "K:animal-food": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What different animals eat."
+  },
+  "K:animal-home": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A home with all an animal needs."
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How animals get through the winter."
+  },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Birds that fly away and birds that stay."
+  },
+  "P:reindeer-year": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The seasons in an animal's year; Italy needs its own animal (sheep that go up to the alpeggio)."
+  },
+  "K:caring-for-animals": {
+   "rows": [
+    {
+     "id": "CIVI.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Gentle ways with small animals."
+  },
+  "K:garden-minibeasts": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Small animals looked at and their legs counted."
+  },
+  "K:home-for-minibeasts": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A shelter built and watched."
+  },
+  "K:what-a-model-shows": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a model shows and what it is not."
+  },
+  "K:animals-change-land": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Animals that change the land."
+  },
+  "K:living-nonliving": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Living and not living things sorted."
+  },
+  "K:day-night": {
+   "rows": [
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What belongs to day and to night."
+  },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where the sun stands in the day."
+  },
+  "K:sky-objects": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sun, moon, stars and Earth named."
+  },
+  "K:moon-watch": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The moon's shape seen on several evenings."
+  },
+  "K:natural-made": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Made by nature or by people."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "CIVI.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What helps and what harms the Earth."
+  },
+  "K:build-instruments": {
+   "rows": [
+    {
+     "id": "INF25.3.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.3.O3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Instruments built and their sounds compared."
+  },
+  "K:observe-rocks": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Stones told apart by size, form and feel."
+  },
+  "K:uses-of-rocks-soil-water": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What people use stones, soil and water for."
+  },
+  "K:inventions-and-scientists": {
+   "rows": [
+    {
+     "id": "INF25.F2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Inventions that help people; Italy adds Galileo, Volta, Montalcini."
+  },
+  "K:electricity-detectives": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things that need electricity and how to save it."
+  },
+  "K:body-needs": {
+   "rows": [
+    {
+     "id": "INF25.2.O4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The things a body needs to live."
+  },
+  "K:push-pull": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A push and a pull told apart."
+  },
+  "K:push-strength": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A harder push sends the ball farther."
+  },
+  "K:slippery-or-rough": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.3.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How far a block slides on smooth and rough."
+  },
+  "K:change-direction": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A bump changes the way of a ball."
+  },
+  "K:ramp-to-target": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A ramp built, tried and changed."
+  },
+  "K:compare-ramps": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two ramps tried in the same way."
+  },
+  "K:magnets-push-and-pull": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a magnet pulls and what it does not."
+  },
+  "K:keeps-water-out": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Which materials keep water out."
+  },
+  "K:good-science-listeners": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Listening and asking how one knows."
+  },
+  "K:autumn-finds-sort": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Leaves and cones collected and sorted."
+  },
+  "K:boat-problem": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a boat must do."
+  },
+  "K:animal-babies": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Young animals and their parents."
+  },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The chick in the egg, in order."
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "INF25.F11",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People and many animals grow in the mother's belly."
+  },
+  "K:what-things-are-for": {
+   "rows": [
+    {
+     "id": "INF25.4.O2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things of every day and their use."
+  },
+  "K:snow-ice-melt": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Where snow melts fastest."
+  },
+  "K:water-liquid-or-solid": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Water and ice told apart."
+  },
+  "K:what-dissolves": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What dissolves in water."
+  },
+  "K:build-towers-bridges": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A tower and a bridge that stand."
+  },
+  "K:follow-a-build-sheet": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A windmill made after a picture sheet."
+  },
+  "K:give-the-steps": {
+   "rows": [
+    {
+     "id": "INF25.5.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Building steps told with words for place."
+  },
+  "K:sink-float": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What floats and what sinks."
+  },
+  "K:one-material-sinks-or-floats": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A guess from what the thing is made of."
+  },
+  "K:boat-plan": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A plan drawn for a boat."
+  },
+  "K:boat-test": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A boat built, tried and changed."
+  },
+  "K:boat-compare": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two boats compared by what they carry."
+  },
+  "K:recycling": {
+   "rows": [
+    {
+     "id": "CIVI.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which bin each thing goes in; the colours must be those of the town."
+  },
+  "P:peel-to-soil": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "From peel to soil, and that plastic stays."
+  },
+  "K:sun-warms": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The sunny side is warmer."
+  },
+  "K:make-shade": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A shade that slows melting ice."
+  },
+  "P:baking-steps": {
+   "rows": [
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Steps of baking in order and the oven left to an adult."
+  },
+  "P:snow-tracks": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Whose track it is."
+  },
+  "P:dressing-order": {
+   "rows": [
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Clothes put on in the order that works."
+  },
+  "P:fire-brigade-kit": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What the fire brigade needs."
+  },
+  "P:caterpillar-to-butterfly": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A butterfly's life as a line and a circle."
+  },
+  "P:be-seen": {
+   "rows": [
+    {
+     "id": "INF25.2.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a driver sees in the dark."
+  },
+  "P:forest-bingo": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finds of a forest day ticked off; mushrooms are looked at only."
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A life from baby to old age."
+  },
+  "K:birds-eye-view": {
+   "rows": [
+    {
+     "id": "INF25.5.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The same thing from the side and from above."
+  },
+  "K:my-left-my-right": {
+   "rows": [
+    {
+     "id": "INF25.5.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F8",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.2.C3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Left and right on oneself and on the page."
+  },
+  "K:treasure-map-for-a-friend": {
+   "rows": [
+    {
+     "id": "INF25.5.O3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A room drawn so that a friend finds the treasure."
+  },
+  "K:places-on-the-school-map": {
+   "rows": [
+    {
+     "id": "INF25.5.O3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Places of a school found on its map."
+  },
+  "K:gym-course-on-paper": {
+   "rows": [
+    {
+     "id": "INF25.5.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.C3",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.C3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A course read on paper and told with words for place."
+  },
+  "K:land-and-water": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Land and water on the globe."
+  },
+  "K:our-country-on-the-map": {
+   "rows": [
+    {
+     "id": "CIVI.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One's own country found on a map; it must be Italy."
+  },
+  "K:what-is-this-place-like": {
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Mountain, plain, river or sea: what a place is like."
+  },
+  "K:neighborhood-map": {
+   "rows": [
+    {
+     "id": "INF25.5.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A path found on a map of the neighbourhood."
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "CIVI.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How one behaves in a library or market and what one saw."
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "CIVI.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What people do in their free time and where."
+  },
+  "K:homes-near-school": {
+   "rows": [
+    {
+     "id": "CIVI.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Homes of the neighbourhood and where they stand."
+  },
+  "K:town-and-country": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What belongs to the town and what to the country."
+  },
+  "K:me-and-a-friend": {
+   "rows": [
+    {
+     "id": "INF25.1.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What one is like, alike and different."
+  },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "INF25.1.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking names and likes and finding what is shared."
+  },
+  "K:family": {
+   "rows": [
+    {
+     "id": "INF25.1.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The people of the family and their names."
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "INF25.1.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The groups one belongs to and who helps there."
+  },
+  "K:many-kinds-of-families": {
+   "rows": [
+    {
+     "id": "INF25.1.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Families of many kinds, each a family."
+  },
+  "K:family-traditions": {
+   "rows": [
+    {
+     "id": "INF25.1.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a family celebrates; Italy has Natale, Pasqua, onomastico."
+  },
+  "K:special-places-of-faith": {
+   "rows": [
+    {
+     "id": "INF25.1.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Places where people pray and their signs."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "INF25.1.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Feasts of the families known by their signs."
+  },
+  "K:songs-from-around-the-world": {
+   "rows": [
+    {
+     "id": "INF25.4.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F15",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.3.O3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A song from another country."
+  },
+  "K:food-from-around-the-world": {
+   "rows": [
+    {
+     "id": "CIVI.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F15",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People eat in different ways and each is good."
+  },
+  "K:yesterday-today-tomorrow": {
+   "rows": [
+    {
+     "id": "INF25.1.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Yesterday, today and tomorrow with a picture week."
+  },
+  "K:say-the-date": {
+   "rows": [
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Day, number and month said each morning."
+  },
+  "K:months-and-birthdays": {
+   "rows": [
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Months in order and birthdays placed in them."
+  },
+  "K:school-year-frieze": {
+   "rows": [
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The school year told along a frieze."
+  },
+  "K:already-done-when": {
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What had already happened in a story."
+  },
+  "K:long-ago-today": {
+   "rows": [
+    {
+     "id": "INF25.1.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things of long ago and of today for the same job."
+  },
+  "K:our-place-long-ago": {
+   "rows": [
+    {
+     "id": "INF25.1.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A square long ago and today."
+  },
+  "K:very-long-ago": {
+   "rows": [
+    {
+     "id": "INF25.1.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pictures in order from long ago to today."
+  },
+  "K:class-rules": {
+   "rows": [
+    {
+     "id": "CIVI.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A rule kept or broken and what it is for."
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "CIVI.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Which rule belongs where."
+  },
+  "K:take-turns-share": {
+   "rows": [
+    {
+     "id": "INF25.F6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.O3",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Taking turns, sharing and helping."
+  },
+  "K:fair-for-everyone": {
+   "rows": [
+    {
+     "id": "INF25.1.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A fair moment and an unfair one."
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "CIVI.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Whether toys and colours are for everyone."
+  },
+  "K:solve-it-in-six-steps": {
+   "rows": [
+    {
+     "id": "CIVI.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.O4",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A problem of the class solved in steps."
+  },
+  "K:choosing-one-thing": {
+   "rows": [
+    {
+     "id": "CIVI.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One thing chosen and another given up."
+  },
+  "K:class-vote": {
+   "rows": [
+    {
+     "id": "INF25.F5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A vote where each child counts once."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "INF25.F5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children vote and keep to the result."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "INF25.1.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Wondering about big questions and listening to others."
+  },
+  "K:many-answers-to-big-questions": {
+   "rows": [
+    {
+     "id": "INF25.1.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F2",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.O6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How families answer one big question."
+  },
+  "P:pictures-of-the-great": {
+   "rows": [
+    {
+     "id": "INF25.1.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F2",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.4.O3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A picture of what is precious to oneself."
+  },
+  "K:transport-flying": {
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Vehicles sorted by land, water and air."
+  },
+  "K:near-and-far-in-a-picture": {
+   "rows": [
+    {
+     "id": "INF25.5.O3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Near and far in a landscape."
+  },
+  "K:wants-needs": {
+   "rows": [
+    {
+     "id": "CIVI.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What one needs and what one wants."
+  },
+  "K:how-needs-and-wants-are-met": {
+   "rows": [
+    {
+     "id": "CIVI.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How a family gets what it needs."
+  },
+  "K:pretend-bakery": {
+   "rows": [
+    {
+     "id": "CIVI.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A shop played with roles, choosing and paying."
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The day at school told in order."
+  },
+  "K:community-helpers": {
+   "rows": [
+    {
+     "id": "CIVI.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "People who help and their tools."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "CIVI.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who needs help and what helps."
+  },
+  "K:hot-cold-places": {
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What people wear and do where it is hot or cold."
+  },
+  "K:right-of-public-access": {
+   "rows": [
+    {
+     "id": "CIVI.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How one behaves in nature; the right itself is Swedish."
+  },
+  "K:goods-and-services": {
+   "rows": [
+    {
+     "id": "CIVI.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Work makes things or does services."
+  },
+  "K:repair-not-throw-away": {
+   "rows": [
+    {
+     "id": "CIVI.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What mends a broken thing."
+  },
+  "K:school-helpers": {
+   "rows": [
+    {
+     "id": "CIVI.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F5",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The people who work at school and how they help."
+  },
+  "K:helpers-who-keep-rules": {
+   "rows": [
+    {
+     "id": "CIVI.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who sees that rules are kept."
+  },
+  "K:rights-of-every-child": {
+   "rows": [
+    {
+     "id": "INF25.F5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Rights every child has, in pictures."
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "INF25.1.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.2.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A move told in order and how it feels."
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Whom to call for help; in Italy the number is 112."
+  },
+  "K:road-safety": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The traffic light and crossing in the right steps."
+  },
+  "K:school-way-practice": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Safe places to cross on the way to school."
+  },
+  "K:safety-gear": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Belt, seat and helmet matched to the ride."
+  },
+  "K:safe-places-to-play": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A safe and an unsafe place to play."
+  },
+  "P:safe-at-the-water": {
+   "rows": [
+    {
+     "id": "INF25.2.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What makes the jetty and the boat safe; the ice is Swedish."
+  },
+  "K:hygiene-habits": {
+   "rows": [
+    {
+     "id": "CIVI.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Washing hands in steps and the tool for each care."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "CIVI.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Teeth brushed in order."
+  },
+  "K:visit-the-doctor": {
+   "rows": [
+    {
+     "id": "INF25.F12",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O5",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who helps when something hurts."
+  },
+  "K:bug-bites-and-head-lice": {
+   "rows": [
+    {
+     "id": "CIVI.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Lice and biting insects kept away."
+  },
+  "K:sleep-play": {
+   "rows": [
+    {
+     "id": "CIVI.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sleep and play that help one grow."
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "CIVI.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sleep and movement noted for a week."
+  },
+  "K:move-in-all-weathers": {
+   "rows": [
+    {
+     "id": "CIVI.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O2",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Moving outdoors and what makes one warm."
+  },
+  "P:movement-course": {
+   "rows": [
+    {
+     "id": "INF25.2.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F8",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.2.O3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A course of one's own ways to move."
+  },
+  "K:trusted-adults": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which adults help and asking first."
+  },
+  "K:germ-busters": {
+   "rows": [
+    {
+     "id": "CIVI.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "When to wash hands."
+  },
+  "K:germs-spread-vaccines-help": {
+   "rows": [
+    {
+     "id": "CIVI.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How germs travel and what stops them."
+  },
+  "K:what-makes-a-grown-up-trusted": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What an adult one can trust does."
+  },
+  "K:my-home-address": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.C1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One's address known for an emergency."
+  },
+  "K:lost-in-the-forest": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What to do when lost."
+  },
+  "K:emergency-112": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A real emergency and the number 112, which holds in Italy too."
+  },
+  "K:keep-away-from-harmful-things": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Harmful things not touched or tasted."
+  },
+  "P:mushroom-show-an-adult": {
+   "rows": [
+    {
+     "id": "INF25.2.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A mushroom shown to an adult, never tasted."
+  },
+  "P:bonfire-distance": {
+   "rows": [
+    {
+     "id": "INF25.2.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Keeping away from a fire."
+  },
+  "K:sharp-and-dangerous-things": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Things that hurt and how."
+  },
+  "K:i-can": {
+   "rows": [
+    {
+     "id": "INF25.1.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.4.O3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What one can do and what one learns."
+  },
+  "P:real-and-made-up-bodies": {
+   "rows": [
+    {
+     "id": "INF25.2.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Real bodies and made-up figures."
+  },
+  "K:calm-down": {
+   "rows": [
+    {
+     "id": "INF25.2.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Calming down in steps."
+  },
+  "K:kind-words": {
+   "rows": [
+    {
+     "id": "INF25.F6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Kind and unkind acts told apart."
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "CIVI.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each learns in an own way."
+  },
+  "K:invent-a-game": {
+   "rows": [
+    {
+     "id": "INF25.1.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A game made up with one rule."
+  },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "INF25.F6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Making a friend in steps."
+  },
+  "K:space-bubble": {
+   "rows": [
+    {
+     "id": "CIVI.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking before touching and stopping when asked."
+  },
+  "K:bullying-say-stop-help-tell": {
+   "rows": [
+    {
+     "id": "INF25.1.O4",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Being mean again and again, and telling an adult."
+  },
+  "K:screen-feels-bad-get-help": {
+   "rows": [
+    {
+     "id": "CIVI.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "When to stop the screen and get an adult."
+  },
+  "K:digital-tools-safely": {
+   "rows": [
+    {
+     "id": "CIVI.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Digital tools and a safe use."
+  },
+  "K:healthy-food": {
+   "rows": [
+    {
+     "id": "CIVI.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Foods for every day and foods for sometimes."
+  },
+  "K:foods-that-help-me-grow": {
+   "rows": [
+    {
+     "id": "CIVI.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kinds of food that help one grow."
+  },
+  "K:water-and-just-right-portions": {
+   "rows": [
+    {
+     "id": "CIVI.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Water every day and a portion that fits."
+  },
+  "K:shared-meal": {
+   "rows": [
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A sandwich made in order and the table laid."
+  },
+  "K:food-allergies-keep-friends-safe": {
+   "rows": [
+    {
+     "id": "CIVI.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A friend with an allergy kept safe."
+  },
+  "K:sound-story": {
+   "rows": [
+    {
+     "id": "INF25.3.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.3.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.3.C4",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A story played with loud, soft, fast and slow sounds."
+  },
+  "K:film-storyboard": {
+   "rows": [
+    {
+     "id": "INF25.3.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C2",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A small film planned in pictures."
+  },
+  "K:how-to-draw": {
+   "rows": [
+    {
+     "id": "INF25.4.C6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.3.O3",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F13",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing step by step trains the hand."
+  },
+  "K:art-materials-and-tools": {
+   "rows": [
+    {
+     "id": "INF25.3.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Brush, clay and scissors chosen for a picture."
+  },
+  "K:picture-talk": {
+   "rows": [
+    {
+     "id": "INF25.4.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.3.O4",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.3.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who, where and when in a picture."
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "rows": [
+    {
+     "id": "INF25.3.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.C6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One shape becomes a picture of one's own."
+  },
+  "K:same-different-visual": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O6",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pictures compared to find the twin and the one that differs."
+  },
+  "P:my-coat-hook": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F16",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One's own picture sign found again."
+  },
+  "K:mazes": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.4.C6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A way through a maze with the pencil: attention and a steady hand."
+  },
+  "K:shadow-closure": {
+   "rows": [
+    {
+     "id": "INF25.5.C5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A thing known by its outline or a part."
+  },
+  "K:spot-the-difference": {
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two pictures compared for what changed."
+  },
+  "K:what-is-missing": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pictures kept in mind and the missing one named."
+  },
+  "K:matrix-logic": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The piece that fits row and column."
+  },
+  "K:picture-signs-for-order": {
+   "rows": [
+    {
+     "id": "INF25.4.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Signs on boxes read and things sorted."
+  },
+  "K:grid-copy": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A picture copied square by square."
+  },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What follows from a choice."
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "INF25.4.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.C2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What one looks forward to at school."
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "INF25.1.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Memories of the years at the scuola dell'infanzia."
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "CIVI.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each thing put back in its place."
+  },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "INF25.1.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Friendship and tenderness found in small stories."
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "CIVI.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.O1",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words that make glad or sad."
+  },
+  "K:feelings": {
+   "rows": [
+    {
+     "id": "INF25.1.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Feelings read in faces and named."
+  },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "INF25.F20",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O5",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Stopping and thinking before acting: self-control."
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "INF25.1.O1",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A feeling named and asking before touching."
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "INF25.1.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.O4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "By accident or on purpose, and making it good again."
+  },
+  "K:plan-do-review": {
+   "rows": [
+    {
+     "id": "INF25.F4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F14",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.4.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A play planned, done and told."
+  },
+  "K:keep-trying": {
+   "rows": [
+    {
+     "id": "INF25.1.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Trying again and asking for help."
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "INF25.1.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two feelings about one moment and what helps."
+  },
+  "K:solve-a-toy-problem": {
+   "rows": [
+    {
+     "id": "INF25.1.O4",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A fair way when two want one toy."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "CIVI.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The rules of the group through the day."
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "INF25.2.O5",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What helps when the day goes otherwise."
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "INF25.1.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F6",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying what another does well."
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "CIVI.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.C2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The same thing done in different ways."
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "INF25.1.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.2.O1",
+     "rel": "prepares"
+    },
+    {
+     "id": "INF25.F1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What face, voice and hands say."
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "CIVI.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F6",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Something big planned and made by the group."
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "INF25.F6",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.O3",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What friends do for each other."
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "INF25.1.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.4.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What happened and how it felt, for me and another."
+  }
+ }
+}

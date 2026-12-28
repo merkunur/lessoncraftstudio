@@ -1,0 +1,8351 @@
+{
+ "$comment": "it-c1 (2026-12-28): the teaching points of kindergarten and grades 1-3 -> the traguardi of 2012 (T), musica and educazione fisica, and, for the points crosswalk-authored.json had not read yet, the objectives of 2012. Written from the official text, point by point; `why` says what the child does. Read by scripts/curricula/build-it.js.",
+ "points": {
+  "1:write-digits-clearly": {
+   "rows": [
+    {
+     "id": "MAT.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Digits written clearly in boxes: writing numbers."
+  },
+  "1:quick-looks": {
+   "rows": [
+    {
+     "id": "MAT.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seeing five and some more tells how many without counting one by one."
+  },
+  "1:quick-look-say-how": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says how it saw the number: words for a way of working it out."
+  },
+  "1:write-the-equation": {
+   "rows": [
+    {
+     "id": "MAT.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A picture becomes an equation: the operation written with its signs."
+  },
+  "1:shapes-on-dot-paper": {
+   "rows": [
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding and drawing shapes by sides and corners on dot paper."
+  },
+  "1:position-words-in-pictures": {
+   "rows": [
+    {
+     "id": "MAT.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling where things are with left, right, above and behind describes positions."
+  },
+  "1:word-problems": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Easy problems solved with pictures and a sum."
+  },
+  "1:two-step-word-problems": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A story in two steps with small numbers is a problem to solve."
+  },
+  "1:stories-for-number-sentences": {
+   "rows": [
+    {
+     "id": "MAT.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Writing a story for a sum is making up a problem and changing one form into another."
+  },
+  "1:true-false-equations": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Deciding whether two sides are the same works out both sums."
+  },
+  "1:bar-model": {
+   "rows": [
+    {
+     "id": "MAT.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A bar drawing shows the parts and the whole of a sum: another form of the same thing."
+  },
+  "1:units-give-different-numbers": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two units on one thing and why the numbers differ."
+  },
+  "1:fact-strategies-to-20": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names the way it worked the sum out."
+  },
+  "1:check-answers": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Checking and mending worked sums."
+  },
+  "1:count-on-back-to-120": {
+   "rows": [
+    {
+     "id": "MAT.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting on and back from any number."
+  },
+  "1:number-of-the-day": {
+   "rows": [
+    {
+     "id": "MAT.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One number shown in many ways."
+  },
+  "1:equal-group-stories": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Stories with equal groups solved by drawing or repeated addition."
+  },
+  "1:change-money": {
+   "rows": [
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Coins and notes compared by value and one amount made in two ways."
+  },
+  "2:lines-parallel-perpendicular": {
+   "rows": [
+    {
+     "id": "MAT.5.16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Segments, rays and parallel lines; the class 3 text of 2025 only names angles and sides."
+  },
+  "2:draw-shapes-on-grid": {
+   "rows": [
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Rectangles and patterns drawn exactly on squared paper."
+  },
+  "2:shapes-from-clues": {
+   "rows": [
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding and drawing the shape that fits the clue of sides and corners."
+  },
+  "2:compose-decompose-shapes": {
+   "rows": [
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Big shapes made and cut into named small ones."
+  },
+  "2:operative-packets": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says how the result changes along the row and why one sum does not fit."
+  },
+  "2:two-step-word-problems": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Problems of one and two steps with addition and subtraction."
+  },
+  "2:guess-and-check": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A problem with two unknowns solved by trying and changing."
+  },
+  "2:ask-and-write-story-problems": {
+   "rows": [
+    {
+     "id": "MAT.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the questions a story can answer and makes up a problem."
+  },
+  "2:choose-the-operation": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the operation that fits a short story and working it out."
+  },
+  "2:missing-number-anywhere": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A story, a bar drawing and an equation for the same missing number."
+  },
+  "2:body-measures-and-centimetres": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hand spans, feet and centimetres: units of one's own and standard ones."
+  },
+  "2:inches-feet-centimeters": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two units on one length; the page must use metric units only."
+  },
+  "2:estimate-lengths": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Lengths guessed and then measured; metric units only in Italy."
+  },
+  "2:greater-less-open-number-line": {
+   "rows": [
+    {
+     "id": "MAT.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing numbers and finding their place on a line."
+  },
+  "2:cube-and-cuboid-compared": {
+   "rows": [
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Cube and cuboid described and compared by faces, edges and corners."
+  },
+  "2:views-of-objects": {
+   "rows": [
+    {
+     "id": "MAT.5.20",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The same thing seen from the side, front and above."
+  },
+  "2:cube-buildings-plans": {
+   "rows": [
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A building of cubes made from a plan of numbers and back."
+  },
+  "2:story-problems-within-1000": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Problems to 1000 solved, and one made up for a sum."
+  },
+  "2:explain-strategies": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child explains why a way of adding works."
+  },
+  "2:math-vocabulary": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The words for signs and results are needed to tell how one worked; the words must be Italian."
+  },
+  "2:shopping-money": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Adding prices and finding the change."
+  },
+  "2:convert-money-time-units": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.25",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Euro and cents, hours and minutes changed into one another."
+  },
+  "2:estimate-then-calculate": {
+   "rows": [
+    {
+     "id": "MAT.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A rounded guess judges whether the exact result can be right."
+  },
+  "2:benchmark-quantities": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Known amounts help judge whether a measure can be right."
+  },
+  "2:times-table-strategies": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Table facts worked out from known ones, with the way told."
+  },
+  "2:what-the-graph-tells": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sentences checked against a graph and a guess made from it."
+  },
+  "2:chart-words-and-own-questions": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tables and charts named by their parts and asked about."
+  },
+  "2:pocket-money-survey": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A survey about pocket money counted and drawn."
+  },
+  "2:find-all-combinations": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "All pairs found with a table, none twice."
+  },
+  "2:combinations-system-and-word": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Combinations sought in order and the number worked out."
+  },
+  "2:more-parts-smaller-parts": {
+   "rows": [
+    {
+     "id": "MAT.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Comparing one part of the same whole cut into more or fewer pieces."
+  },
+  "2:routes-on-a-plan": {
+   "rows": [
+    {
+     "id": "MAT.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A route walked on a plan and told in words."
+  },
+  "3:thousand-bundled": {
+   "rows": [
+    {
+     "id": "MAT.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "1000 seen as hundreds, tens and ones."
+  },
+  "3:represent-numbers-to-1000": {
+   "rows": [
+    {
+     "id": "MAT.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Numbers to 1000 shown as word, blocks, money and place on the line."
+  },
+  "3:place-value-to-100000": {
+   "rows": [
+    {
+     "id": "MAT.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Large numbers read, written and compared by their places."
+  },
+  "3:historical-numerals": {
+   "rows": [
+    {
+     "id": "MAT.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Egyptian and Roman numerals compared with our places; 2012 names this for class 5."
+  },
+  "3:mental-math-hundreds-tens": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hundreds and tens added in the head by the small fact."
+  },
+  "3:add-sub-by-place-value": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Adding place by place and writing the steps."
+  },
+  "3:clever-calculating": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "More than one way to work a sum and finding the wrong step."
+  },
+  "3:explain-written-addition": {
+   "rows": [
+    {
+     "id": "MAT.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each step of adding in columns explained and a mistake found."
+  },
+  "3:estimate-by-rounding": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A rounded sum shows whether an answer can be right."
+  },
+  "3:choose-method-exact-or-estimate": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing between an exact result and a guess and checking it."
+  },
+  "3:check-results": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Results checked by the inverse sum and a guess."
+  },
+  "3:magic-squares": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each row and column needs the same sum."
+  },
+  "3:parity-of-sums": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Odd and even used to foresee a sum and give the reason."
+  },
+  "3:times-as-many": {
+   "rows": [
+    {
+     "id": "MAT.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A product read as a comparison and drawn as bars."
+  },
+  "3:operation-words": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words for results and parts used in number riddles; they must be Italian."
+  },
+  "3:multiply-multiples-of-10": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Products with tens from a table fact."
+  },
+  "3:multiply-in-steps": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tens and ones multiplied and added, step by step."
+  },
+  "3:written-multiplication": {
+   "rows": [
+    {
+     "id": "MAT.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Written multiplication by one digit."
+  },
+  "3:misleading-charts": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two charts of the same data compared and judged."
+  },
+  "3:temperatures-below-zero": {
+   "rows": [
+    {
+     "id": "MAT.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Temperatures above and below zero read and compared."
+  },
+  "3:liquid-volume-or-weight": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "prepares"
+    },
+    {
+     "id": "MAT.5.24",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Volume or weight: which measure the question needs; metric units only."
+  },
+  "3:weights-benchmarks-weighing": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.25",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Weights guessed, read and compared."
+  },
+  "3:weight-word-problems": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.25",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Problems with weights, kilograms changed to grams."
+  },
+  "3:kilometres-and-metres": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.25",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How long a kilometre is and how many metres are missing."
+  },
+  "3:comma-notation-money-length": {
+   "rows": [
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Euro and metres written with a comma."
+  },
+  "3:quantity-and-price": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Price tables continued and the price of one worked out."
+  },
+  "3:convert-and-order-quantities": {
+   "rows": [
+    {
+     "id": "MAT.5.25",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Lengths, weights and times brought to one unit and ordered."
+  },
+  "3:old-body-measures": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Measuring with inch, foot and ell and why units were agreed."
+  },
+  "3:divide-in-steps": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A division split into easy parts; division is not named in 2025 for class 3."
+  },
+  "3:divisibility-rules": {
+   "rows": [
+    {
+     "id": "MAT.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Numbers told apart by the last digit or the digit sum."
+  },
+  "3:muldiv-word-problems": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Problems with multiplication and division."
+  },
+  "3:does-the-result-fit": {
+   "rows": [
+    {
+     "id": "MAT.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Other ways of solving are checked and answers judged against the question."
+  },
+  "3:order-of-operations": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The order of operations is not named for class 3; the sums themselves are practised."
+  },
+  "3:savings-plans-decisions": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Plans for saving worked out and money choices sorted."
+  },
+  "3:two-step-word-problems": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Problems of two steps with all operations."
+  },
+  "3:information-in-word-problems": {
+   "rows": [
+    {
+     "id": "MAT.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which facts a problem needs, has too many of or lacks."
+  },
+  "3:word-problems-with-sketch": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Problems about lengths solved with a drawing."
+  },
+  "3:choose-a-strategy": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing a way and judging the answer."
+  },
+  "3:always-sometimes-never": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Deciding whether a statement is always true and giving a reason."
+  },
+  "3:four-representations": {
+   "rows": [
+    {
+     "id": "MAT.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One sum as thing, picture, words and signs."
+  },
+  "3:invent-word-problems": {
+   "rows": [
+    {
+     "id": "MAT.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Making up a problem with question and answer."
+  },
+  "3:proportional-tables": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tables of twice as many, twice as much completed and told."
+  },
+  "3:timetables": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A timetable read for times of leaving, travelling and waiting."
+  },
+  "3:questions-about-data": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Questions asked and answered from tables and a chart."
+  },
+  "3:unit-squares": {
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Counting the squares that cover a figure measures its surface."
+  },
+  "3:area-split-rectangle": {
+   "rows": [
+    {
+     "id": "MAT.5.19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two parts of a rectangle measured and added."
+  },
+  "3:enlarge-reduce-grid": {
+   "rows": [
+    {
+     "id": "MAT.5.17",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A figure drawn twice or half as large on squares."
+  },
+  "3:geodreieck-parallel-perpendicular": {
+   "rows": [
+    {
+     "id": "MAT.5.16",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Perpendicular and parallel lines checked and drawn with the set square."
+  },
+  "3:faces-edges-vertices": {
+   "rows": [
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Solids named and described by faces, edges and corners."
+  },
+  "3:sort-solids-and-models": {
+   "rows": [
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Solids named, sorted and planned as models."
+  },
+  "3:views-of-solids": {
+   "rows": [
+    {
+     "id": "MAT.5.20",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Solids recognised from the front, side and above."
+  },
+  "3:cube-nets-and-tipping": {
+   "rows": [
+    {
+     "id": "MAT.5.20",
+     "rel": "prepares"
+    },
+    {
+     "id": "MAT.5.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which nets fold into a cube."
+  },
+  "3:cube-and-cuboid-nets": {
+   "rows": [
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A net tested and drawn: a model of a solid."
+  },
+  "3:cube-buildings-plans": {
+   "rows": [
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Plans of cube buildings written and built."
+  },
+  "3:draw-mirror-images": {
+   "rows": [
+    {
+     "id": "MAT.5.14",
+     "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A mirrored figure drawn on squares and checked."
+  },
+  "3:frieze-patterns-tilings": {
+   "rows": [
+    {
+     "id": "MAT.5.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.27",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Slid, flipped and turned shapes in a frieze and a tiling."
+  },
+  "3:plans-and-perspectives": {
+   "rows": [
+    {
+     "id": "MAT.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A plan read, left and right seen from another person's side and a route followed."
+  },
+  "3:circles-with-compass": {
+   "rows": [
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circles drawn with a compass, with centre and radius."
+  },
+  "3:fractions-sums-of-unit-fractions": {
+   "rows": [
+    {
+     "id": "MAT.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A fraction written as a sum of unit fractions."
+  },
+  "3:count-all-possibilities": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Every possibility found in a table or tree and counted."
+  },
+  "3:pairings-and-codes": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pairs and codes counted in order."
+  },
+  "3:chance-experiments": {
+   "rows": [
+    {
+     "id": "MAT.5.26",
+     "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A guess compared with twenty draws."
+  },
+  "1:pictures-numbers-letters": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pictures, numbers, letters and words told apart."
+  },
+  "1:letter-sound-intro": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Each letter with its sound, capital and small, read and written; the order must be Italian."
+  },
+  "1:sit-and-hold-the-pencil": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The way to sit and hold the pencil before the first letters."
+  },
+  "1:handwriting-start-and-line": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Small letters with the right start and direction on the line."
+  },
+  "1:print-every-letter": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Every letter printed from the right point."
+  },
+  "1:finger-spaces-neat-printing": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words with spaces, a capital and an end mark, in clear print."
+  },
+  "1:first-middle-last-sound": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing where a sound stands in a word."
+  },
+  "1:add-change-take-away-a-sound": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One sound changed makes a new word; the words must be Italian."
+  },
+  "1:similar-sounds": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "B and p, d and t, c and g told apart: the usual trouble spots of Italian first classes."
+  },
+  "1:blends-start": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words that start with two consonants; Italian words are needed (treno, scala, spada)."
+  },
+  "1:compound-and-two-part-words": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.33",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Long words read by their parts."
+  },
+  "1:flash-words": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Small frequent words read at a glance; the words must be Italian (il, la, un, di, con)."
+  },
+  "1:write-function-words": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Small frequent words written without a mistake; the words must be Italian."
+  },
+  "1:fix-up-strategies": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ways to mend a sentence one did not understand."
+  },
+  "1:repeated-reading": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The same text read three times, each time more smoothly."
+  },
+  "1:purpose-and-prediction": {
+   "rows": [
+    {
+     "id": "ITA.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A guess from title and picture, checked after reading."
+  },
+  "1:mind-pictures-and-fix-ups": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A picture in the mind helps to follow the story."
+  },
+  "1:story-key-details": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Questions about a story answered with the sentence that tells it."
+  },
+  "1:clues-and-smart-guesses": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What is not said is found from clues."
+  },
+  "1:characters-setting-events": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Figures, place and event of a story."
+  },
+  "1:characters-and-setting-in-a-play": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A short play read, its figures named and one line added."
+  },
+  "1:retell-and-lesson": {
+   "rows": [
+    {
+     "id": "ITA.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A story told again with what it teaches."
+  },
+  "1:feeling-and-sense-words": {
+   "rows": [
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words in a story for feelings and senses."
+  },
+  "1:who-tells-the-story": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Whether the narrator or a figure speaks."
+  },
+  "1:story-or-information": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A book that tells and a book that informs."
+  },
+  "1:tales-fables-folktales-rhymes": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kinds of tales known by their beginning."
+  },
+  "1:compare-two-characters": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What two figures went through: alike and different."
+  },
+  "1:book-talk": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A talk about a book by its rules."
+  },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "ITA.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading a little each day."
+  },
+  "1:my-reading-story": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One's favourite book shown and compared."
+  },
+  "1:connections-and-comments": {
+   "rows": [
+    {
+     "id": "ITA.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A story tied to one's life, with a short comment."
+  },
+  "1:talk-rules": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Rules for talking agreed and kept."
+  },
+  "1:ask-to-clear-it-up": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A question about what was not understood."
+  },
+  "1:show-and-tell": {
+   "rows": [
+    {
+     "id": "ITA.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A thing shown and told about with a plan."
+  },
+  "1:ask-the-speaker": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A question to learn more."
+  },
+  "1:meet-tell-share-feelings": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Introducing oneself, telling what one did and how one feels."
+  },
+  "1:tu-or-vous": {
+   "rows": [
+    {
+     "id": "ITA.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Familiar or polite words; Italian has tu and Lei."
+  },
+  "1:describe-with-a-drawing": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A thing described with its details and a labelled drawing."
+  },
+  "1:follow-oral-instructions": {
+   "rows": [
+    {
+     "id": "ITA.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Spoken instructions carried out and given."
+  },
+  "1:key-details-read-aloud": {
+   "rows": [
+    {
+     "id": "ITA.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Questions about a text heard."
+  },
+  "1:language-portrait": {
+   "rows": [
+    {
+     "id": "ITA.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The languages one speaks shown in colours and told about."
+  },
+  "1:recite-poem": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A poem learned by heart with picture cues."
+  },
+  "1:capitals-names-days-months": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Names with a capital; in Italian days and months take a small letter."
+  },
+  "1:commas-dates-lists": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Commas between the words of a list; Italian dates take none."
+  },
+  "1:common-proper-possessive-nouns": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Common and proper nouns; the owner's s is English only."
+  },
+  "1:joining-words": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The joining word that fits two ideas."
+  },
+  "1:complete-sentences": {
+   "rows": [
+    {
+     "id": "ITA.3.22",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Whole sentences and parts told apart."
+  },
+  "1:verb-tense": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A verb for yesterday, today and tomorrow."
+  },
+  "1:to-be-and-to-have": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The verbs essere and avere with every person (ho, hai, ha with h)."
+  },
+  "1:time-words": {
+   "rows": [
+    {
+     "id": "ITA.3.19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words for when something happens."
+  },
+  "1:noun-verb-agreement": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One or more, and the verb that fits."
+  },
+  "1:agreement-chain": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Article, adjective and noun agree; this is how Italian works."
+  },
+  "1:prepositions": {
+   "rows": [
+    {
+     "id": "ITA.3.19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The word that tells which way or when."
+  },
+  "1:true-story-plan-and-draft": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A true story planned and written."
+  },
+  "1:opinion-and-reason": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An opinion with its reason, told and written."
+  },
+  "1:all-about-a-topic": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Facts about one topic in order."
+  },
+  "1:class-how-to-book": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The steps of a how-to written in order."
+  },
+  "1:research-card": {
+   "rows": [
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A question answered from a card and written down."
+  },
+  "1:my-research-plan": {
+   "rows": [
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A question, where to look and what was found."
+  },
+  "1:revise-and-edit-checklist": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Capitals and end marks mended and a detail added."
+  },
+  "1:fix-spelling-and-publish": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A misspelled word found and a clean copy checked."
+  },
+  "1:real-life-word-connections": {
+   "rows": [
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words tied to places at home."
+  },
+  "1:words-by-category": {
+   "rows": [
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words sorted by kind and told by one feature."
+  },
+  "1:write-a-sentence": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One whole sentence about a picture."
+  },
+  "1:write-about-myself": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sentences about oneself."
+  },
+  "1:list-and-note": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A list and a short note to someone."
+  },
+  "1:info-text-key-details": {
+   "rows": [
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Questions about a fact text answered with its words."
+  },
+  "1:connect-two-things": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How two things in a text hang together."
+  },
+  "1:time-order-or-describing": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A text that tells in time and one that describes."
+  },
+  "1:word-meaning-in-a-text": {
+   "rows": [
+    {
+     "id": "ITA.3.17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A word understood from the text around it."
+  },
+  "1:story-or-fact-text": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Story or fact text, told by look and content."
+  },
+  "1:read-picture-instructions": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Steps read and matched to pictures."
+  },
+  "1:writing-tells-something": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What signs and notes say, and one of one's own."
+  },
+  "1:main-topic-key-details": {
+   "rows": [
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What the text is about, with two details."
+  },
+  "1:picture-or-words": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Whether a fact comes from the picture or the words."
+  },
+  "1:key-idea-from-pictures": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Picture, caption and words give the main idea."
+  },
+  "1:authors-point-and-reasons": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The point of a text and its reasons."
+  },
+  "1:text-features": {
+   "rows": [
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Headings, captions and bold words used to find facts."
+  },
+  "1:compare-two-texts": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two texts on one topic: alike and different."
+  },
+  "2:add-take-away-change-sound": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One sound changed in a word; the words must be Italian."
+  },
+  "2:vowel-length-word-pairs": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Length that makes another word: Italian doubles work this way, the pairs are Swedish."
+  },
+  "2:hard-and-soft-vowels": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hard or soft before a, o, u and e, i: the rule of Italian c and g; the words must be Italian."
+  },
+  "2:word-groups": {
+   "rows": [
+    {
+     "id": "ITA.3.22",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A sentence cut into the groups that stay together (sintagmi)."
+  },
+  "2:join-with-and-or": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two sentences joined with e or o."
+  },
+  "2:sentence-types": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.22",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Statement, question and exclamation with their marks."
+  },
+  "2:negative-exclamative": {
+   "rows": [
+    {
+     "id": "ITA.5.35",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A sentence made negative and an exclamation."
+  },
+  "2:writing-tools-and-legible-script": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pens tried out and the script checked for size and spacing."
+  },
+  "2:copy-correctly": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Copying in steps and mending one's mistakes."
+  },
+  "2:fair-copy": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A clean copy from a corrected text."
+  },
+  "2:asking-or-telling": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A question, a telling and a request told apart."
+  },
+  "2:answer-in-a-complete-sentence": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.22",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A whole sentence with the detail asked for."
+  },
+  "2:before-during-after-reading": {
+   "rows": [
+    {
+     "id": "ITA.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A guess before, a question during and a check after reading."
+  },
+  "2:movie-in-my-mind": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A picture in the mind that helps to understand."
+  },
+  "2:self-text-world-connections": {
+   "rows": [
+    {
+     "id": "ITA.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ties to one's life, a book or the world."
+  },
+  "2:predict-and-check": {
+   "rows": [
+    {
+     "id": "ITA.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A guess about the story and its check."
+  },
+  "2:what-i-knew-what-i-learned": {
+   "rows": [
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What the text adds to what one knew."
+  },
+  "2:hard-words-detective": {
+   "rows": [
+    {
+     "id": "ITA.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A hard word worked out from the text."
+  },
+  "2:pictures-in-the-head": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words for colour, size and place found and drawn."
+  },
+  "2:questions-on-and-between-lines": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Answers that stand in the text and answers to think out."
+  },
+  "2:tell-the-most-important": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A short story summed up."
+  },
+  "2:reading-in-phrases": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading on over the end of the line to the end of the sentence."
+  },
+  "2:partner-reading": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading a text again with a partner who helps."
+  },
+  "2:repeated-reading": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The same text read aloud three times."
+  },
+  "2:when-and-where-words": {
+   "rows": [
+    {
+     "id": "ITA.3.19",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.22",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words that say when and words that say where."
+  },
+  "2:articles-definite-indefinite": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Definite and indefinite article; Italian articles are needed."
+  },
+  "2:noun-group-agreement": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Article, noun and adjective agree."
+  },
+  "2:collective-nouns": {
+   "rows": [
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A word for a whole group (stormo, mandria, squadra)."
+  },
+  "2:check-spelling-in-a-dictionary": {
+   "rows": [
+    {
+     "id": "ITA.3.20",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.31",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A word looked up by the order of its letters."
+  },
+  "2:dictation-vowel-length": {
+   "rows": [
+    {
+     "id": "ITA.3.14",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Dictation of words where one listens for a double consonant; the words must be Italian."
+  },
+  "2:syllable-rules": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words divided by rules; the rules must be Italian."
+  },
+  "2:spelling-talk": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Talking about how a word is written."
+  },
+  "2:practise-learning-words": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words practised by copying and partner dictation."
+  },
+  "2:two-meanings-in-sentences": {
+   "rows": [
+    {
+     "id": "ITA.5.28",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words with two meanings; the words must be Italian."
+  },
+  "2:dictionary-and-glossary-meanings": {
+   "rows": [
+    {
+     "id": "ITA.3.20",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.31",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The meaning that fits, found in a dictionary."
+  },
+  "2:words-in-real-life": {
+   "rows": [
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Describing words tied to real things."
+  },
+  "2:compare-with-adjectives": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Three steps of comparing; Italian says più and il più."
+  },
+  "2:describe-precisely-with-adjectives": {
+   "rows": [
+    {
+     "id": "ITA.3.19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Exact describing words in riddles."
+  },
+  "2:adjective-or-adverb": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Adjective and adverb told apart by the word they go with."
+  },
+  "2:verb-stem-ending": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Verb cut into stem and ending, with its infinitive."
+  },
+  "2:verb-tenses": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Verbs in present, future, imperfetto and passato prossimo."
+  },
+  "2:change-the-tense": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A sentence put into another tense."
+  },
+  "2:expansion-test": {
+   "rows": [
+    {
+     "id": "ITA.3.22",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A sentence made longer by asking where, when and how."
+  },
+  "2:reflexive-pronouns": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pronouns that point back; Italian has mi, ti, si."
+  },
+  "2:spell-by-syllables": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A word split between double consonants to spell it (pal-la); the words must be Italian."
+  },
+  "2:spell-frequent-words": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Frequent words written from memory; the words must be Italian (c'è, ho, qui, anche)."
+  },
+  "2:read-aloud-with-marks": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading aloud prepared with voice and stress."
+  },
+  "2:prefixes-un-re": {
+   "rows": [
+    {
+     "id": "ITA.3.17",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.33",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A prefix that changes the meaning; Italian has s-, in-, ri-."
+  },
+  "2:suffixes-ful-less-ly": {
+   "rows": [
+    {
+     "id": "ITA.5.33",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A suffix that changes the word; the suffixes are English."
+  },
+  "2:apostrophes": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A mark for letters left out; the Italian apostrophe follows another rule (l'amico)."
+  },
+  "2:character-challenge": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How a figure meets a problem."
+  },
+  "2:fable-lesson": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A fable told again with its lesson."
+  },
+  "2:what-the-picture-tells": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a picture tells beyond the words."
+  },
+  "2:rewrite-with-a-constraint": {
+   "rows": [
+    {
+     "id": "ITA.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A text rewritten with one change that runs through it."
+  },
+  "2:true-story-plan-draft": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A true small moment planned and written."
+  },
+  "2:revise-edit-story": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Marks and order mended and a detail added."
+  },
+  "2:publish-and-share": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A final copy checked for a reader."
+  },
+  "2:wh-questions-in-a-text": {
+   "rows": [
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Questions about a fact text with the sentence that answers."
+  },
+  "2:main-topic-paragraphs": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The topic of the text and of each part."
+  },
+  "2:authors-purpose": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a text wants: to explain, describe or answer."
+  },
+  "2:text-structure-and-purpose": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How a text is built and its signal words."
+  },
+  "2:text-features": {
+   "rows": [
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Headings, glossary and index used to find facts."
+  },
+  "2:bold-words-in-a-text": {
+   "rows": [
+    {
+     "id": "ITA.3.17",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Bold words understood from the text around them."
+  },
+  "2:print-web-infographic": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Article, web page and picture chart compared."
+  },
+  "2:read-a-kids-web-page": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The parts of a web page and asking an adult first."
+  },
+  "2:diagram-and-text": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A drawing with labels read with its text."
+  },
+  "2:steps-in-order": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Steps of making a thing in order, with the reason."
+  },
+  "2:reasons-support-a-point": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The point of a text and its reasons."
+  },
+  "2:write-an-instruction": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "An instruction with a list and numbered steps."
+  },
+  "2:two-texts-important-points": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two texts and what each says most of all."
+  },
+  "2:animal-poster": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A poster with title, picture and short words."
+  },
+  "2:present-with-cue-cards": {
+   "rows": [
+    {
+     "id": "ITA.3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An animal presented from cards."
+  },
+  "2:listen-and-comment": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Listening to a talk, praising and asking."
+  },
+  "2:give-oral-instructions": {
+   "rows": [
+    {
+     "id": "ITA.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Spoken directions given, repeated and followed."
+  },
+  "2:spoken-and-written-language": {
+   "rows": [
+    {
+     "id": "ITA.3.21",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T4",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.32",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Spoken and written forms compared; the pairs are Swedish."
+  },
+  "2:dialects-ikke": {
+   "rows": [
+    {
+     "id": "ITA.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One sentence in several dialects; Italy has its own."
+  },
+  "2:languages-around-us": {
+   "rows": [
+    {
+     "id": "ITA.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Languages of the neighbourhood noticed and greeted."
+  },
+  "2:everyday-and-school-language": {
+   "rows": [
+    {
+     "id": "ITA.3.19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Exact words in place of vague ones."
+  },
+  "2:language-levels": {
+   "rows": [
+    {
+     "id": "ITA.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words that fit the person one speaks to."
+  },
+  "2:plan-informative-piece": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Facts sorted for a piece that informs."
+  },
+  "2:draft-facts-closing": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A piece that informs, with opening and closing."
+  },
+  "2:research-class-report": {
+   "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Short notes from two books made into a report."
+  },
+  "2:research-questions-and-sources": {
+   "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A question one can find out about and where to look."
+  },
+  "2:story-beginning-ending": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How a story begins and ends."
+  },
+  "2:why-the-setting-matters": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Where and when, and why it matters."
+  },
+  "2:describe-a-character": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A figure described by looks and nature."
+  },
+  "2:plan-story-map": {
+   "rows": [
+    {
+     "id": "ITA.5.16",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A story planned in a map."
+  },
+  "2:write-story-three-parts": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A story in three parts written from its plan."
+  },
+  "2:character-voices": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Each figure read in its own voice."
+  },
+  "2:play-a-character": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A figure played with voice and movement."
+  },
+  "2:two-versions-of-a-tale": {
+   "rows": [
+    {
+     "id": "ITA.3.21",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two forms of one tale compared."
+  },
+  "2:library-visit": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding one's way and a book in the library."
+  },
+  "2:book-profile": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A card about a book with its figure and place."
+  },
+  "2:reading-journal": {
+   "rows": [
+    {
+     "id": "ITA.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A diary of what one reads."
+  },
+  "2:fairy-tale-features": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A fairy tale known by its signs."
+  },
+  "2:poem-parts": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Verse, strophe and rhyme named and one strophe added."
+  },
+  "2:rhyme-repeat-and-beat": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Beat, rhyme and repeated line of a poem."
+  },
+  "2:how-poems-look": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How a poem looks on the page."
+  },
+  "2:build-on-others-talk": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One's thought tied to what another said."
+  },
+  "2:tell-an-event-orally": {
+   "rows": [
+    {
+     "id": "ITA.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "An event told in order and told back."
+  },
+  "2:ask-to-clarify": {
+   "rows": [
+    {
+     "id": "ITA.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking back when one has not understood."
+  },
+  "2:listen-with-a-purpose": {
+   "rows": [
+    {
+     "id": "ITA.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Listening twice for what a task asks."
+  },
+  "2:observe-guess-conclude": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What one sees and what one guesses, with a reason."
+  },
+  "2:discussion-roles": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A role in the group talk and its rules."
+  },
+  "2:voice-and-effect": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How the voice changes what a sentence does."
+  },
+  "2:polite-requests": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An order turned into a polite request."
+  },
+  "2:body-language-and-views": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Gestures read and another view respected."
+  },
+  "2:talk-about-my-learning": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying what one can do and what one still practises."
+  },
+  "2:my-practice-plan": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A plan for practising with goal and days."
+  },
+  "2:formal-and-informal-english": {
+   "rows": [
+    {
+     "id": "ITA.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Talk among friends and letter language; the words are English."
+  },
+  "2:plan-an-opinion": {
+   "rows": [
+    {
+     "id": "ITA.5.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The parts of an opinion with its reasons."
+  },
+  "2:draft-an-opinion": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An opinion written with reasons."
+  },
+  "2:friendly-letter": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A letter to a friend with its parts."
+  },
+  "2:write-an-invitation": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "An invitation that answers five questions."
+  },
+  "2:capitals-special-names": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Names of feasts and places with a capital."
+  },
+  "3:closed-open-syllables": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Closed and open syllables; Italian divides words by its own rules."
+  },
+  "3:syllable-types-split-and-spell": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A long word split by its pattern; the patterns are English."
+  },
+  "3:hyphenate-at-line-end": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A word divided at the end of a line (a capo); the rules must be Italian."
+  },
+  "3:suffixes-able-ment-ness-ful-less": {
+   "rows": [
+    {
+     "id": "ITA.5.33",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Base word and suffix; Italian has -abile, -mente, -ezza."
+  },
+  "3:reread-to-self-correct": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A word that makes no sense noticed and mended."
+  },
+  "3:spell-common-words": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Common words written right and checked; the words are Swedish."
+  },
+  "3:frequent-words-by-heart": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Frequent words by heart; the words must be Italian (perché, poiché, qual è, un po')."
+  },
+  "3:proofread-and-publish": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Wrong words found, mended by a rule and copied clean."
+  },
+  "3:practise-with-a-word-card-file": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Spelling practised alone with cards."
+  },
+  "3:compound-contractions-abbreviations": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Compound, shortened and abbreviated words; the forms are English."
+  },
+  "3:compound-nouns-and-linking-letters": {
+   "rows": [
+    {
+     "id": "ITA.5.33",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Compound nouns; the linking letters are German."
+  },
+  "3:words-that-sound-alike": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words that sound the same and are written differently (l'ago, lago; ceco, cieco; hanno, anno); the words must be Italian."
+  },
+  "3:copy-with-layout": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A text copied with its form."
+  },
+  "3:check-my-handwriting": {
+   "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One's script checked for size, slant and spacing."
+  },
+  "3:abc-order-third-letter": {
+   "rows": [
+    {
+     "id": "ITA.3.20",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.31",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words in order to the third letter."
+  },
+  "3:words-for-real-people": {
+   "rows": [
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words for what a person is like."
+  },
+  "3:shades-of-certainty": {
+   "rows": [
+    {
+     "id": "ITA.3.19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words from sure to unsure."
+  },
+  "3:prefix-stem-suffix": {
+   "rows": [
+    {
+     "id": "ITA.5.33",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words cut into prefix, stem and suffix; the pieces must be Italian."
+  },
+  "3:superordinate-words": {
+   "rows": [
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.34",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The word for a whole group."
+  },
+  "3:root-clue-to-new-word": {
+   "rows": [
+    {
+     "id": "ITA.3.17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A new word understood by its root."
+  },
+  "3:noun-suffixes-ung-heit-keit": {
+   "rows": [
+    {
+     "id": "ITA.5.33",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Nouns made with a suffix; the suffixes are German."
+  },
+  "3:context-clues": {
+   "rows": [
+    {
+     "id": "ITA.3.17",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A meaning found from the words around."
+  },
+  "3:word-partners-in-a-text": {
+   "rows": [
+    {
+     "id": "ITA.5.34",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.29",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Opposites, synonyms and sayings in a text."
+  },
+  "3:dictionary-glossary": {
+   "rows": [
+    {
+     "id": "ITA.3.20",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.31",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A word found and its fitting meaning chosen."
+  },
+  "3:look-up-base-form": {
+   "rows": [
+    {
+     "id": "ITA.3.20",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.31",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The base form under which a word stands in the dictionary."
+  },
+  "3:noun-staircase": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Nouns, also for feelings and ideas, found by article and adjective."
+  },
+  "3:proofread-own-text": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One's text checked step by step."
+  },
+  "3:story-evidence": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "An answer proved with the sentence of the story."
+  },
+  "3:purpose-predict-check": {
+   "rows": [
+    {
+     "id": "ITA.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A guess from title and picture checked with the text."
+  },
+  "3:mental-images-sketch": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words for the senses drawn."
+  },
+  "3:connections-self-text-world": {
+   "rows": [
+    {
+     "id": "ITA.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A story tied to life, book and world."
+  },
+  "3:read-mark-and-fix": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Noticing where one no longer understands and mending it."
+  },
+  "3:choose-a-reading-strategy": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A way chosen that helps where reading gets stuck."
+  },
+  "3:central-message": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A fable told again with its message."
+  },
+  "3:kinds-of-traditional-tales": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Fable, fairy tale, legend and myth told apart."
+  },
+  "3:folk-tale-features": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The signs of a folk tale found."
+  },
+  "3:tales-from-around-the-world": {
+   "rows": [
+    {
+     "id": "ITA.3.21",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One tale from two parts of the world compared."
+  },
+  "3:norse-myths": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "STO.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A myth read and what it explains; Italian classes read Greek and Roman myths."
+  },
+  "3:characters-actions": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What the figures are like and what comes of what they do."
+  },
+  "3:major-minor-characters": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Main and side figures told apart."
+  },
+  "3:who-is-it-chain": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "All words that stand for one figure."
+  },
+  "3:setting-shapes-plot": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What happens because of place and time."
+  },
+  "3:choose-a-book": {
+   "rows": [
+    {
+     "id": "ITA.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A book chosen with a reason."
+  },
+  "3:find-a-book-in-the-library": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A shelf and a book found in the library."
+  },
+  "3:chapter-book-log": {
+   "rows": [
+    {
+     "id": "ITA.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A long book read with a diary."
+  },
+  "3:book-presentation": {
+   "rows": [
+    {
+     "id": "ITA.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A book presented to the class from cards."
+  },
+  "3:audiobook-log": {
+   "rows": [
+    {
+     "id": "ITA.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A book heard, with notes on figures and place."
+  },
+  "3:story-discussion": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A talk about a story, prepared with notes."
+  },
+  "3:discussion-rules": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Speaking one at a time and listening."
+  },
+  "3:class-council": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A concern of the class prepared and discussed."
+  },
+  "3:discussion-stay-on-topic": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A talk that stays on one question."
+  },
+  "3:opinion-and-reason-in-talk": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What one thinks and why, in a talk."
+  },
+  "3:ask-and-summarize": {
+   "rows": [
+    {
+     "id": "ITA.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What someone told, summed up and asked about."
+  },
+  "3:listen-for-main-idea": {
+   "rows": [
+    {
+     "id": "ITA.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The main idea of a text heard."
+  },
+  "3:give-and-follow-directions": {
+   "rows": [
+    {
+     "id": "ITA.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Directions on a map followed and given."
+  },
+  "3:du-or-sie": {
+   "rows": [
+    {
+     "id": "ITA.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Familiar or polite address; Italian has tu and Lei."
+  },
+  "3:compare-languages": {
+   "rows": [
+    {
+     "id": "ITA.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One word in several languages; Italian compares with Spanish, French and Latin."
+  },
+  "3:short-talk": {
+   "rows": [
+    {
+     "id": "ITA.3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A short talk prepared from notes."
+  },
+  "3:tell-with-a-story-card": {
+   "rows": [
+    {
+     "id": "ITA.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A story told from key words."
+  },
+  "3:feedback-on-a-talk": {
+   "rows": [
+    {
+     "id": "ITA.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A talk listened to and judged kindly."
+  },
+  "3:compare-solutions-and-team-feedback": {
+   "rows": [
+    {
+     "id": "MAT.T3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two solutions and the work of the team compared."
+  },
+  "3:describe-thinking-steps": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The steps of a thought told."
+  },
+  "3:clear-up-misunderstandings": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words that mean something else, cleared up."
+  },
+  "3:tone-and-body-language": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One sentence said in different ways."
+  },
+  "3:interview": {
+   "rows": [
+    {
+     "id": "ITA.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Questions prepared and answers noted."
+  },
+  "3:answer-with-evidence": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "An answer proved with the sentence of a fact text."
+  },
+  "3:check-statements-against-text": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "True, false or not in the text."
+  },
+  "3:prior-knowledge": {
+   "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A reading goal and what one knows already."
+  },
+  "3:mark-key-words": {
+   "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The words marked that answer the goal."
+  },
+  "3:main-idea-key-details": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The main idea and what supports it."
+  },
+  "3:text-features-search-tools": {
+   "rows": [
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Contents, headings and index used to find facts."
+  },
+  "3:comic-web-page-audiobook": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    },
+    {
+     "id": "TEC.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How comic, web page and audiobook tell."
+  },
+  "3:media-and-what-they-are-for": {
+   "rows": [
+    {
+     "id": "TEC.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The medium that fits a task and what a programme wants."
+  },
+  "3:domain-words-in-a-text": {
+   "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Subject words understood from the text."
+  },
+  "3:search-words": {
+   "rows": [
+    {
+     "id": "ITA.3.12",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A search with good words and a choice among the hits."
+  },
+  "3:maps-diagrams-photos": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A map or drawing read with its text."
+  },
+  "3:events-cause-effect": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How events and steps hang together."
+  },
+  "3:how-sentences-connect": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words that tie sentences and parts together."
+  },
+  "3:text-structure-and-purpose": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How a text is built and what for."
+  },
+  "3:text-purposes": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Texts that inform, instruct or set rules."
+  },
+  "3:story-report-opinion": {
+   "rows": [
+    {
+     "id": "ITA.3.21",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Story, report and opinion told apart."
+  },
+  "3:author-view-and-my-view": {
+   "rows": [
+    {
+     "id": "ITA.5.14",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What the author thinks and what I think."
+  },
+  "3:audience-purpose-message": {
+   "rows": [
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "For whom and what for a text was written."
+  },
+  "3:information-sources": {
+   "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The source that answers a question."
+  },
+  "3:check-sources": {
+   "rows": [
+    {
+     "id": "ITA.5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Information, advertising and opinion told apart."
+  },
+  "3:opinion-and-reasons": {
+   "rows": [
+    {
+     "id": "ITA.5.14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Opinion, reasons and conclusion of a piece."
+  },
+  "3:linking-words": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reasons tied with linking words."
+  },
+  "3:concluding-statement": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The end of a piece that says the opinion again."
+  },
+  "3:revise-and-edit": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.25",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A piece improved with a checklist."
+  },
+  "3:parts-of-speech": {
+   "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The work of each kind of word in a sentence."
+  },
+  "3:adverbs": {
+   "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Adverbs that say how, when and where (-mente)."
+  },
+  "3:abstract-nouns": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Nouns for feelings and ideas."
+  },
+  "3:plural-nouns": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Regular and irregular plurals; Italian has amica, amiche and uovo, uova."
+  },
+  "3:past-tense-verbs": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The past of regular and irregular verbs; Italian has passato prossimo and imperfetto."
+  },
+  "3:perfect-tense": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The past with essere or avere and the participle, the Italian passato prossimo."
+  },
+  "3:future-tense": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What will happen, with the future of the verb."
+  },
+  "3:third-group-verbs": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Frequent irregular verbs in several tenses."
+  },
+  "3:transform-a-text": {
+   "rows": [
+    {
+     "id": "ITA.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A text put into another tense or person."
+  },
+  "3:sentence-parts": {
+   "rows": [
+    {
+     "id": "ITA.3.22",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Parts of a sentence found by moving them."
+  },
+  "3:finite-verb": {
+   "rows": [
+    {
+     "id": "ITA.5.35",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The verb of a sentence found by tests."
+  },
+  "3:predicate": {
+   "rows": [
+    {
+     "id": "ITA.3.22",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.35",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The predicate of a sentence."
+  },
+  "3:subject": {
+   "rows": [
+    {
+     "id": "ITA.3.22",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.35",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The subject of a sentence."
+  },
+  "3:subject-verb-agreement": {
+   "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Verb and subject agree."
+  },
+  "3:endings-that-agree": {
+   "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Endings that agree with person and noun."
+  },
+  "3:take-notes-and-sort": {
+   "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Notes in one's own words, sorted."
+  },
+  "3:introduce-and-group": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Facts grouped and a piece planned."
+  },
+  "3:facts-definitions-details": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A topic explained with facts and details."
+  },
+  "3:write-a-fact-text": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A fact text about an animal in one's own words."
+  },
+  "3:short-research-report": {
+   "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A question answered from two sources."
+  },
+  "3:paraphrase-and-works-cited": {
+   "rows": [
+    {
+     "id": "ITA.T3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A fact in one's own words, with its source."
+  },
+  "3:class-survey": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A question put to the class, counted and shown."
+  },
+  "3:joining-words": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The joining word that fits two ideas."
+  },
+  "3:simple-compound-complex": {
+   "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Simple and joined sentences told apart and written."
+  },
+  "3:sentence-types-and-effect": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kinds of sentences and what they do."
+  },
+  "3:negative-and-exclamative": {
+   "rows": [
+    {
+     "id": "ITA.5.35",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Negations and exclamations; the forms are French."
+  },
+  "3:complete-sentences-with-detail": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.22",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A whole sentence that answers exactly."
+  },
+  "3:comparing-adjectives-adverbs": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Forms of comparing."
+  },
+  "3:adjective-suffixes-ig-lich": {
+   "rows": [
+    {
+     "id": "ITA.5.33",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Adjectives made with a suffix; the suffixes are German."
+  },
+  "3:prepositional-phrases": {
+   "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.22",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Phrases that say where, when or how."
+  },
+  "3:pronoun-cases": {
+   "rows": [
+    {
+     "id": "ITA.5.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pronouns by their work in the sentence; Italian has mi, me, io."
+  },
+  "3:homophones": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words that sound alike and are written differently (ha, a; hanno, anno; c'è, ce); the words must be Italian."
+  },
+  "3:end-marks-own-texts": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The right mark at the end of each own sentence."
+  },
+  "3:capitals-titles-holidays-places": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Capitals of feasts and places; the names must be Italian."
+  },
+  "3:capital-or-small-letter": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Names with a capital, days and months with a small letter: so it is in Italian too."
+  },
+  "3:commas-in-lists": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Commas between the things of a list."
+  },
+  "3:story-arc": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The parts of a story and its high point."
+  },
+  "3:plan-a-story": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A story planned with figures and problem."
+  },
+  "3:paragraphs": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A text cut into paragraphs (a capo)."
+  },
+  "3:collect-ideas-before-writing": {
+   "rows": [
+    {
+     "id": "ITA.5.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ideas gathered and sorted before writing."
+  },
+  "3:story-opening": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A beginning that draws the reader in."
+  },
+  "3:describe-the-setting": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A place described with the senses."
+  },
+  "3:dialogue-and-description": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What figures say, with its marks: virgolette and due punti."
+  },
+  "3:time-words-in-stories": {
+   "rows": [
+    {
+     "id": "ITA.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words that put the events in order."
+  },
+  "3:write-story-from-plan": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A story written from its plan."
+  },
+  "3:story-endings": {
+   "rows": [
+    {
+     "id": "ITA.5.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An ending that solves the problem."
+  },
+  "3:write-poems-with-craft": {
+   "rows": [
+    {
+     "id": "ITA.5.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A poem with rhyme and words for the senses."
+  },
+  "3:write-a-fairy-tale": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A fairy tale of one's own."
+  },
+  "3:words-for-effect": {
+   "rows": [
+    {
+     "id": "ITA.3.19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "An exact word for a tired one."
+  },
+  "3:record-your-story": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One's story read aloud, recorded and improved."
+  },
+  "3:revise-a-story": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.25",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A draft improved with others' help."
+  },
+  "3:final-copy": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A fair copy with title and paragraphs."
+  },
+  "3:write-on-a-computer": {
+   "rows": [
+    {
+     "id": "ITA.5.24",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A text written and mended on a computer."
+  },
+  "3:write-a-report": {
+   "rows": [
+    {
+     "id": "ITA.5.17",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What happened, told in order for a reader."
+  },
+  "3:write-for-a-reader": {
+   "rows": [
+    {
+     "id": "ITA.5.18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The same event written for different readers."
+  },
+  "3:write-a-letter-or-invitation": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A letter with greeting, matter and close."
+  },
+  "3:book-review": {
+   "rows": [
+    {
+     "id": "ITA.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a book is about and what one thinks of it."
+  },
+  "3:make-a-poster": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A poster where heading, picture and text work together."
+  },
+  "3:describe-an-object": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A thing described so that a reader knows it."
+  },
+  "3:write-instructions": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.21",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Instructions step by step."
+  },
+  "3:spoken-and-written": {
+   "rows": [
+    {
+     "id": "ITA.3.21",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Words for speaking and words for writing."
+  },
+  "3:dialect-colloquial-standard": {
+   "rows": [
+    {
+     "id": "ITA.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.32",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Dialect, everyday and standard words; Italy uses its own dialects."
+  },
+  "3:old-and-new-words": {
+   "rows": [
+    {
+     "id": "ITA.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Words that go out of use and new ones."
+  },
+  "3:chapters-scenes-stanzas": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Scene, strophe and chapter named."
+  },
+  "3:rhyme-scheme-and-sound-devices": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Rhymes and sounds of a poem."
+  },
+  "3:poem-rhyme-simile-repetition": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.29",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Rhyme, comparison and repetition in a poem."
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "ITA.5.28",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Riddles and words with two meanings."
+  },
+  "3:elfchen": {
+   "rows": [
+    {
+     "id": "ITA.5.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A poem of eleven words by a pattern."
+  },
+  "3:write-a-poem": {
+   "rows": [
+    {
+     "id": "ITA.5.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A short poem of one's own."
+  },
+  "3:write-a-spell": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A charm of four lines by a pattern; the model is Finnish."
+  },
+  "3:prepare-reading-aloud": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A text marked for reading aloud."
+  },
+  "3:read-aloud-in-tandem": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Ways of reading together."
+  },
+  "3:read-aloud-to-an-audience": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T2",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A favourite text read to listeners."
+  },
+  "3:measure-reading-fluency": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How fast and right one reads, compared by the week."
+  },
+  "3:freeze-frames": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A scene shown with face and posture."
+  },
+  "3:perform-a-play": {
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A short play read, learned and performed."
+  },
+  "3:point-of-view": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who tells and what one thinks oneself."
+  },
+  "3:first-or-third-person": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Whether the teller is in the story."
+  },
+  "3:literal-nonliteral": {
+   "rows": [
+    {
+     "id": "ITA.5.29",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a saying means and what it says."
+  },
+  "3:authors-tools": {
+   "rows": [
+    {
+     "id": "ITA.5.29",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The means an author uses and why."
+  },
+  "3:voice-and-hyperbole": {
+   "rows": [
+    {
+     "id": "ITA.5.29",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How a teller sounds and what is overdone."
+  },
+  "3:two-books-one-author": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two stories by one author compared."
+  },
+  "3:know-an-author": {
+   "rows": [
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Facts about an author and the books."
+  },
+  "3:comics-and-picture-books": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comics read: bubbles, sounds and pictures."
+  },
+  "3:what-the-picture-adds": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a picture adds to the words."
+  },
+  "3:two-texts-one-topic": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two texts on one topic compared."
+  },
+  "3:reflect-on-learning": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Looking back on what one has learned."
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "SCI.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A question about nature and an answer."
+  },
+  "1:weather-through-the-seasons": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Weather of each season from a calendar."
+  },
+  "1:temperature-log": {
+   "rows": [
+    {
+     "id": "SCI.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The temperature read and noted every day."
+  },
+  "1:life-cycles-bird-mammal-fish": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Three life cycles compared."
+  },
+  "1:seedlings-and-parent": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seedlings beside the grown plant."
+  },
+  "1:sow-and-plant": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tools of the garden and the steps of planting."
+  },
+  "1:tree-parts": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Parts of a tree; broadleaf and conifer."
+  },
+  "1:tree-leaves-fruits": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Trees known by leaf and fruit."
+  },
+  "1:conifers": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Conifers known by their needles."
+  },
+  "1:spring-flowers": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Early flowers named."
+  },
+  "1:migrating-birds": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Birds that leave and birds that stay."
+  },
+  "1:animal-parents": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How parents keep their young alive."
+  },
+  "1:like-parents": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Young and parents compared."
+  },
+  "1:terrarium-living-nonliving": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Living and not living parts that need each other."
+  },
+  "1:food-chains": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who eats whom, from the plant on."
+  },
+  "1:predict-test-pushes-pulls": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a push or pull does to a toy car."
+  },
+  "1:heat-in-everyday-life": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What gives heat and what for."
+  },
+  "1:light-through-materials": {
+   "rows": [
+    {
+     "id": "SCI.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Materials that let light through or not."
+  },
+  "1:pet-care": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a pet needs each day."
+  },
+  "1:animal-products": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What farm animals give us."
+  },
+  "1:animal-tracks": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tracks and the animals that made them."
+  },
+  "1:winter-birds": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Birds at the winter table named."
+  },
+  "1:evidence-about-materials": {
+   "rows": [
+    {
+     "id": "SCI.T8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Asking how one knows and answering with what was seen."
+  },
+  "1:sort-by-property": {
+   "rows": [
+    {
+     "id": "SCI.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Things sorted by one property at a time."
+  },
+  "1:soil-detectives": {
+   "rows": [
+    {
+     "id": "SCI.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sand, clay and soil told apart."
+  },
+  "1:rocks-soil-water-uses": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Uses of stone, soil and water, and care for water."
+  },
+  "1:puddle-to-ocean": {
+   "rows": [
+    {
+     "id": "SCI.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Waters from puddle to ocean compared."
+  },
+  "1:shadow-through-day": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A shadow drawn morning, noon and afternoon."
+  },
+  "1:moon-journal": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The moon drawn every few days."
+  },
+  "1:day-night-sky": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The day sky and the night sky."
+  },
+  "1:daylight-hours": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hours of light drawn month by month."
+  },
+  "2:land-water-map": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "GEO.3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "GEO.T3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Waters and hills coloured on a map with a key."
+  },
+  "2:landform-model": {
+   "rows": [
+    {
+     "id": "GEO.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Landforms built and drawn as a map."
+  },
+  "2:models-of-land-water": {
+   "rows": [
+    {
+     "id": "SCI.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a model of land and water shows."
+  },
+  "2:plants-light-water": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A trial of what plants need."
+  },
+  "2:seeds-on-the-move": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How seeds travel on its page."
+  },
+  "2:be-a-pollinator": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How animals carry pollen, played."
+  },
+  "2:meadow-plants": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Meadow plants named and the poisonous ones known."
+  },
+  "2:meadow-and-hedge-adaptations": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Living things of meadow and hedge and what helps them there."
+  },
+  "2:body-parts-food-water-air": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Parts of the body that get food, water and air."
+  },
+  "2:animal-senses": {
+   "rows": [
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The senses of animals."
+  },
+  "2:schoolyard-survey": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Living things of the yard looked for and counted."
+  },
+  "2:compare-habitats": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Living things of three habitats compared."
+  },
+  "2:plants-for-habitats": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Plants matched to where they grow."
+  },
+  "2:scientists-who-help": {
+   "rows": [
+    {
+     "id": "SCI.T9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What scientists studied; Italian ones are to be added."
+  },
+  "2:describe-materials": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Materials tried and told by their properties."
+  },
+  "2:best-material": {
+   "rows": [
+    {
+     "id": "SCI.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The best material for a job, by trial."
+  },
+  "2:materials-solve-problems": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why a thing is made of its material."
+  },
+  "2:take-apart-build": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Something new from the pieces of another thing."
+  },
+  "2:natural-or-human-made": {
+   "rows": [
+    {
+     "id": "SCI.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "TEC.T1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Natural and made things sorted."
+  },
+  "2:thermometer-celsius": {
+   "rows": [
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Degrees read, also below zero."
+  },
+  "2:ice-melt-fastest": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Where ice melts fastest, tried and noted."
+  },
+  "2:melt-freeze-back": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Changes that can be turned back."
+  },
+  "2:changes-cannot-undo": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Changes by heat that cannot be turned back."
+  },
+  "2:change-back-claim": {
+   "rows": [
+    {
+     "id": "SCI.T2",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A statement about a change with its proof."
+  },
+  "2:claims-evidence-heating-cooling": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The best proof for a statement about heat."
+  },
+  "2:pushes-change-shape-motion": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a push or bump changes."
+  },
+  "2:quiet-loud-sounds": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Quiet and loud sounds and what they are for."
+  },
+  "2:air-takes-space": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Air takes room and can push."
+  },
+  "2:pour-and-squeeze-air": {
+   "rows": [
+    {
+     "id": "SCI.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Air poured and pressed together."
+  },
+  "2:water-is-liquid": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What water does as a liquid."
+  },
+  "2:dissolving": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What dissolves in water, tried out."
+  },
+  "2:battery-or-socket": {
+   "rows": [
+    {
+     "id": "TEC.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where a device gets its electricity."
+  },
+  "2:rolling-vehicles": {
+   "rows": [
+    {
+     "id": "SCI.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A vehicle built, tried on a slope and changed."
+  },
+  "2:forest-species-hunt": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Living things of the wood found with a key."
+  },
+  "2:small-animals-in-the-grass": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Small animals looked at with a lens."
+  },
+  "2:woodlouse-choice": {
+   "rows": [
+    {
+     "id": "SCI.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A trial with woodlice, counted and concluded."
+  },
+  "2:simple-machines": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Lever, wheel and slope found in things."
+  },
+  "2:stable-tower": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What keeps a tower standing."
+  },
+  "2:food-chains": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Food chains of meadow and hedge."
+  },
+  "2:build-to-plan": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "TEC.5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "TEC.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A building plan followed and drawn."
+  },
+  "2:evaporation-diary": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.5.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Water that grows less, drawn day by day."
+  },
+  "2:filter-water": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Water made clearer by a filter."
+  },
+  "2:sun-moon-telescopes": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The sun as a star and the moon that sends its light on."
+  },
+  "2:water-on-earth": {
+   "rows": [
+    {
+     "id": "SCI.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where water is, salty or fresh, ice or liquid."
+  },
+  "2:globe-toss": {
+   "rows": [
+    {
+     "id": "GEO.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Water or land counted on a tossed globe."
+  },
+  "2:fast-slow-changes": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Fast and slow changes of the land."
+  },
+  "2:water-shapes-land": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Water that slowly shapes the land."
+  },
+  "2:stop-the-sand": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ways to keep sand from washing away."
+  },
+  "2:best-solution": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Solutions against wind and water compared."
+  },
+  "3:compare-habitats": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Habitats compared by measured warmth, light and wetness."
+  },
+  "3:water-plants": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pond plants by the zone where they grow."
+  },
+  "3:animals-in-water": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.5.12",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Water animals by breathing and eggs."
+  },
+  "3:pond-dipping-field-sheet": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Small water animals caught, named and put back."
+  },
+  "3:life-in-a-lake": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where living things are in a lake and who eats whom."
+  },
+  "3:life-by-the-sea": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Animals and seaweed of the shore; Italian kinds are needed."
+  },
+  "3:the-eye": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Parts of the eye and how to protect it."
+  },
+  "3:what-our-senses-do": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What the sense organs do and what helps when one is missing."
+  },
+  "3:skeleton-muscles": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.5.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Bones and what they protect, muscles and how they pull."
+  },
+  "3:measure-pulse": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The pulse at rest and after jumping, counted."
+  },
+  "3:way-of-the-food": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.5.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The way of the food through the body."
+  },
+  "3:weather-data": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The weather noted in table and graph, in degrees Celsius for Italy."
+  },
+  "3:weather-in-texas-cities": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A weather table of four cities; the cities must be Italian."
+  },
+  "3:weather-in-german-cities": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A weather table of cities; the cities must be Italian."
+  },
+  "3:weather-forecast-online": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A forecast read and who needs which part."
+  },
+  "3:seasons-weather": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Warmth and rain of each season drawn."
+  },
+  "3:climates-of-the-world": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "GEO.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Climates of places compared."
+  },
+  "3:weather-problem": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A problem of bad weather and what a solution must do."
+  },
+  "3:reduce-weather-damage": {
+   "rows": [
+    {
+     "id": "SCI.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Models tried against wind or water."
+  },
+  "3:fair-test-a-model": {
+   "rows": [
+    {
+     "id": "SCI.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A model tried while all else stays the same."
+  },
+  "3:bridge-types": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How bridges carry their load."
+  },
+  "3:paper-profiles": {
+   "rows": [
+    {
+     "id": "SCI.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which fold of paper carries most."
+  },
+  "3:write-building-instructions": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "TEC.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Building steps ordered, drawn and written."
+  },
+  "3:identify-meadow-plants": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Plants found with a simple key."
+  },
+  "3:grain-types": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Cereals known by their ears."
+  },
+  "3:potato": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The parts and the year of a potato plant."
+  },
+  "3:mealworm-life-cycle": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A mealworm watched through its stages."
+  },
+  "3:traits-from-parents": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What young ones have from their parents."
+  },
+  "3:traits-environment": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What comes from the parents and what from the surroundings."
+  },
+  "3:animals-in-groups": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How living in a group helps."
+  },
+  "3:wolf-and-dog": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Wolf and dog compared; the wolf lives in Italy too."
+  },
+  "3:camouflage": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Colours that hide and why that helps."
+  },
+  "3:survive-well-or-not": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Who lives well in a habitat and who does not."
+  },
+  "3:drought-and-flood": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a drought or flood does to living things."
+  },
+  "3:habitat-change": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ways to help when a habitat changes."
+  },
+  "3:migration-hibernation-dormancy": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How animals get through the bad season."
+  },
+  "3:energy-in-food-chains": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A food chain from the sun on."
+  },
+  "3:forest-food-web": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A chain of the wood and what happens when one is missing."
+  },
+  "3:balanced-forces": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Forces that hold a thing still or move it."
+  },
+  "3:balance-devices": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What makes a seesaw level."
+  },
+  "3:gravity-falling-balls": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two balls dropped and compared."
+  },
+  "3:levers-spin-and-gears": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Levers and gears in tools of the house."
+  },
+  "3:plan-push-pull-test": {
+   "rows": [
+    {
+     "id": "SCI.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A push tried fairly, three times."
+  },
+  "3:predict-the-swing": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The swings of a pendulum counted and foreseen."
+  },
+  "3:friction": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Surfaces that slow a car, measured."
+  },
+  "3:fair-test-ramp": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T2",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A car from three heights, all else the same."
+  },
+  "3:ramps-speed-energy": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A higher slope makes a marble faster."
+  },
+  "3:static-electricity": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a rubbed balloon moves."
+  },
+  "3:what-magnets-pull": {
+   "rows": [
+    {
+     "id": "SCI.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which things a magnet pulls."
+  },
+  "3:magnet-distance": {
+   "rows": [
+    {
+     "id": "SCI.T3",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How far a magnet pulls and through what."
+  },
+  "3:magnet-problem": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A problem a magnet could solve."
+  },
+  "3:compare-magnet-solutions": {
+   "rows": [
+    {
+     "id": "TEC.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Solutions with a magnet drawn and tried."
+  },
+  "3:discoveries-changed-world": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "TEC.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How inventions changed life."
+  },
+  "3:water-pollution": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What may go down the drain and how water is cleaned."
+  },
+  "3:electric-circuit": {
+   "rows": [
+    {
+     "id": "SCI.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A simple circuit built and tried."
+  },
+  "3:how-a-device-works": {
+   "rows": [
+    {
+     "id": "TEC.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The parts of a bell or torch and their work."
+  },
+  "3:input-processing-output": {
+   "rows": [
+    {
+     "id": "MAT.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What goes in, is done and comes out."
+  },
+  "3:controlled-by-a-program": {
+   "rows": [
+    {
+     "id": "TEC.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things of every day that run by a program."
+  },
+  "3:program-a-traffic-light": {
+   "rows": [
+    {
+     "id": "MAT.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A program written on paper and its mistake found."
+  },
+  "3:energy-sources": {
+   "rows": [
+    {
+     "id": "TEC.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sources of energy that last or run out."
+  },
+  "3:changes-of-state": {
+   "rows": [
+    {
+     "id": "SCI.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Water that freezes, melts and turns to vapour, noted."
+  },
+  "3:states-of-matter-changes": {
+   "rows": [
+    {
+     "id": "SCI.5.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Solids, liquids and gases and their changes."
+  },
+  "3:combine-materials": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Materials joined for what they can do."
+  },
+  "3:energy-all-around": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Light, sound, heat and movement in scenes of every day."
+  },
+  "3:magnet-poles": {
+   "rows": [
+    {
+     "id": "SCI.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Poles that push apart and pull together."
+  },
+  "3:fire-triangle": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a fire needs and how it goes out."
+  },
+  "3:people-in-space-timeline": {
+   "rows": [
+    {
+     "id": "STO.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Steps of exploring space in order."
+  },
+  "3:models-sun-earth-moon": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What goes round what, shown with balls."
+  },
+  "3:slow-fast-earth-changes": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Slow and fast changes of the land; Italy has volcanoes and earthquakes."
+  },
+  "3:use-save-resources": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How people use what nature gives and how to save it."
+  },
+  "3:fossils": {
+   "rows": [
+    {
+     "id": "STO.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What fossils tell of long ago."
+  },
+  "3:texas-fossils": {
+   "rows": [
+    {
+     "id": "STO.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What fossils came from; the finds are American, Italy has Bolca and Ciro."
+  },
+  "3:variation-in-a-group": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How living things of one kind differ, counted."
+  },
+  "3:where-scientists-learn": {
+   "rows": [
+    {
+     "id": "SCI.T9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Where to look for an answer."
+  },
+  "1:where-in-the-classroom": {
+   "rows": [
+    {
+     "id": "GEO.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Where things are on a plan of the classroom."
+  },
+  "1:landforms-water-weather": {
+   "rows": [
+    {
+     "id": "GEO.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.T3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Landforms and waters named and one's place described."
+  },
+  "1:city-suburb-town": {
+   "rows": [
+    {
+     "id": "GEO.3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "GEO.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "GEO.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "City, suburb and small town compared."
+  },
+  "1:work-fits-land": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The work that fits the land."
+  },
+  "1:caring-for-places": {
+   "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What people changed in a park and how to care for it."
+  },
+  "1:my-way-to-school-map": {
+   "rows": [
+    {
+     "id": "GEO.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The way to school drawn, with its dangerous places."
+  },
+  "1:explore-the-neighbourhood": {
+   "rows": [
+    {
+     "id": "GEO.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A walk to find the places of the neighbourhood."
+  },
+  "1:our-town-places": {
+   "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The places of the town and what one does there."
+  },
+  "1:fact-or-fiction": {
+   "rows": [
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "True or made up in two kinds of books."
+  },
+  "1:family-celebrations-traditions": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How two families keep a feast."
+  },
+  "1:old-postcard-clues": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Clues of an old card used as a source."
+  },
+  "1:ask-someone-older": {
+   "rows": [
+    {
+     "id": "STO.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "An older person asked about childhood: a witness as a source."
+  },
+  "1:school-play-long-ago": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "School and play long ago and today."
+  },
+  "1:inventions-changed-family-life": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What inventions changed at home; the persons are American, Italy adds Meucci and Marconi."
+  },
+  "1:my-day": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The day in order from morning to night."
+  },
+  "1:my-timeline": {
+   "rows": [
+    {
+     "id": "STO.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One's life on a line of time."
+  },
+  "1:festivals-of-the-year": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Feasts in their order; the feasts must be the Italian ones."
+  },
+  "1:people-made-fairer": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People who made life fairer; the lives are American."
+  },
+  "1:folktales-and-legends": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A legend read for what it explains; the legends are American."
+  },
+  "1:class-meeting": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A meeting with rules and a decision."
+  },
+  "1:philosophical-circle": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Thinking together about a question."
+  },
+  "1:how-the-world-began": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Four answers to how the world began."
+  },
+  "2:cardinal-directions": {
+   "rows": [
+    {
+     "id": "GEO.T1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The four directions found on a map; sun and compass come with it."
+  },
+  "2:map-key-route": {
+   "rows": [
+    {
+     "id": "GEO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A town map read by its key and a route followed."
+  },
+  "2:places-change": {
+   "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Places changed by nature or by people."
+  },
+  "2:people-change-the-land": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How and why people change the land."
+  },
+  "2:disaster-ready": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "GEO.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a flood does and what a family gets ready; the hurricanes are American."
+  },
+  "2:bible-stories-order": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Stories of the Bible in order: known as roots of the culture."
+  },
+  "2:places-and-ways-of-life": {
+   "rows": [
+    {
+     "id": "GEO.5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How people live in three places of the world."
+  },
+  "2:class-vote-tally": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A vote of the class read and why one votes."
+  },
+  "2:two-accounts": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two reports of one day compared."
+  },
+  "2:why-town-changed": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why a town grew, with the clue that shows it."
+  },
+  "2:past-present-future": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Past, present and future told by their words."
+  },
+  "2:make-a-timeline": {
+   "rows": [
+    {
+     "id": "STO.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A line of time read and made."
+  },
+  "2:my-school-memory-book": {
+   "rows": [
+    {
+     "id": "STO.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Memories of school put in order."
+  },
+  "2:technology-then-now": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Technology then and now sorted."
+  },
+  "2:famous-buildings": {
+   "rows": [
+    {
+     "id": "STO.T1",
+     "rel": "prepares"
+    },
+    {
+     "id": "STO.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Old buildings of the region and what they were for; Italian ones are needed."
+  },
+  "2:history-brings-visitors": {
+   "rows": [
+    {
+     "id": "STO.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why monuments and feasts bring visitors."
+  },
+  "2:old-photo-questions": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "An old photograph looked at and asked about."
+  },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Questions to check and questions to think about."
+  },
+  "2:cost-to-make": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a stand costs and earns."
+  },
+  "2:earn-spend-save": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Earning, spending and saving, with a goal."
+  },
+  "2:class-market": {
+   "rows": [
+    {
+     "id": "MAT.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A market of the class with prices and paying; euro coins only."
+  },
+  "2:class-flea-market": {
+   "rows": [
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A flea market of the class with prices in euro."
+  },
+  "2:pocket-money": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A purchase planned with pocket money."
+  },
+  "2:resource-to-product": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "From the raw material to the product."
+  },
+  "2:natural-cultural-landscape": {
+   "rows": [
+    {
+     "id": "GEO.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "GEO.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Natural and made parts of the landscape sorted."
+  },
+  "2:local-church-long-ago": {
+   "rows": [
+    {
+     "id": "STO.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "STO.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What shows that the church is old and what it was for people."
+  },
+  "2:money-then-now": {
+   "rows": [
+    {
+     "id": "STO.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How people paid, from barter to card."
+  },
+  "2:ice-age-traces": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Traces of the ice in the land; Italy has them in the Alps and the great lakes."
+  },
+  "3:compass-and-sun": {
+   "rows": [
+    {
+     "id": "GEO.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "GEO.T1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The four directions by compass and sun."
+  },
+  "3:map-scale": {
+   "rows": [
+    {
+     "id": "GEO.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Distances measured by the scale of a map; the maps must be Italian."
+  },
+  "3:model-and-reality": {
+   "rows": [
+    {
+     "id": "GEO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A room as model, plan and photo compared."
+  },
+  "3:grid-map": {
+   "rows": [
+    {
+     "id": "GEO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.5.12",
+     "rel": "prepares"
+    },
+    {
+     "id": "GEO.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A map of the place drawn on a grid with key."
+  },
+  "3:our-district": {
+   "rows": [
+    {
+     "id": "GEO.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A district read on its map; the district must be Italian (provincia)."
+  },
+  "3:regional-traffic-routes": {
+   "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Roads and railways of a region read on a map."
+  },
+  "3:compare-transport": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Ways to travel compared by time and exhaust."
+  },
+  "3:where-people-live": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Where many or few people live and why."
+  },
+  "3:why-people-move": {
+   "rows": [
+    {
+     "id": "STO.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why people move and what it means."
+  },
+  "3:people-goods-ideas-move": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What helps or stops movement."
+  },
+  "3:communities-meet-needs": {
+   "rows": [
+    {
+     "id": "GEO.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "STO.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How two communities meet their needs."
+  },
+  "3:towns-near-resources": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A good place for a town, with its reasons."
+  },
+  "3:landmarks-nature-and-technique": {
+   "rows": [
+    {
+     "id": "STO.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How place and material shape buildings; Italian ones are needed."
+  },
+  "3:community-problem": {
+   "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Ways to solve a problem of the town and a letter."
+  },
+  "3:living-with-the-land": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How people use the land and the land shapes them."
+  },
+  "3:adapt-or-modify": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How people fit in with a place or change it."
+  },
+  "3:why-climates-differ": {
+   "rows": [
+    {
+     "id": "GEO.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why climates differ."
+  },
+  "3:map-and-photos": {
+   "rows": [
+    {
+     "id": "GEO.5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Photographs of landscapes found on the map."
+  },
+  "3:map-types": {
+   "rows": [
+    {
+     "id": "GEO.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The map that answers the question."
+  },
+  "3:cause-effect-history": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Causes and effects in the history of a town."
+  },
+  "3:questions-about-change-makers": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Questions about people who changed something."
+  },
+  "3:two-sources-one-event": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "STO.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two sources about one event."
+  },
+  "3:who-made-a-source": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "STO.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Who made a source, for whom and why."
+  },
+  "3:museum-and-archive": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What a museum and an archive keep."
+  },
+  "3:history-in-media": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What is true in a film about the past."
+  },
+  "3:three-sources-ask-answer": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Three sources about a flood."
+  },
+  "3:claim-about-the-past": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A statement about the past with its proof."
+  },
+  "3:double-timeline": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two lines of time, town and nation, side by side."
+  },
+  "3:local-history-timeline": {
+   "rows": [
+    {
+     "id": "STO.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Events of the town in order."
+  },
+  "3:what-our-place-remembers": {
+   "rows": [
+    {
+     "id": "STO.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How a town remembers, by monument and street name."
+  },
+  "3:then-and-now": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Life about 1900 and today."
+  },
+  "3:why-communities-formed": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Why people formed communities; the cases are American."
+  },
+  "3:breakthroughs": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "TEC.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What discoveries changed."
+  },
+  "3:deciding-together": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A question decided after hearing every side."
+  },
+  "3:craft-to-factory": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "From hand work to the factory."
+  },
+  "3:mass-production-and-resources": {
+   "rows": [
+    {
+     "id": "TEC.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a T-shirt costs in water and energy."
+  },
+  "3:budget": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Income, spending and saving planned."
+  },
+  "3:profit-at-the-fair": {
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What is left when costs are paid."
+  },
+  "3:community-role-play": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A council meeting played with roles."
+  },
+  "3:primary-secondary": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Kinds of sources and what each can tell."
+  },
+  "3:first-humans": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "STO.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People came from Africa with their first tools."
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "STO.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How hunters and gatherers lived."
+  },
+  "3:first-farmers": {
+   "rows": [
+    {
+     "id": "STO.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How farming and villages changed life."
+  },
+  "3:otzi-and-first-metals": {
+   "rows": [
+    {
+     "id": "STO.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What the things of Ötzi tell; he lies in Bolzano."
+  },
+  "3:stone-age": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Life in the Stone Age and today."
+  },
+  "3:timeline-thousands-of-years": {
+   "rows": [
+    {
+     "id": "STO.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A line of time with thousands of years, before and after Christ."
+  },
+  "3:bronze-age-rock-carvings": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Rock carvings read as a source; Italy has those of Valcamonica."
+  },
+  "3:norse-and-greek-gods": {
+   "rows": [
+    {
+     "id": "STO.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Gods and what they ruled; only the Greek half belongs to the Italian path."
+  },
+  "3:media-functions": {
+   "rows": [
+    {
+     "id": "TEC.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What media are used for, with a diary."
+  },
+  "3:news-five-questions": {
+   "rows": [
+    {
+     "id": "ITA.3.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "ITA.5.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "News read by five questions and written."
+  },
+  "3:class-environment-plan": {
+   "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A plan of the class for the environment."
+  },
+  "3:research-customs-and-food": {
+   "rows": [
+    {
+     "id": "STO.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A feast or food looked into with books and questions."
+  },
+  "3:dilemma-cards": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reasons for and against, weighed."
+  },
+  "3:claim-and-reason": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Whether a reason is good."
+  },
+  "3:grain-to-bread": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "From grain to bread, by hand and in the factory."
+  },
+  "3:timeline-decades": {
+   "rows": [
+    {
+     "id": "STO.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A line of time in years, decades and centuries."
+  },
+  "3:inventions": {
+   "rows": [
+    {
+     "id": "STO.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How an invention developed."
+  },
+  "3:washboard-to-machine": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Washing clothes from the river to the machine."
+  },
+  "2:scooter-course": {
+   "rows": [
+    {
+     "id": "EDF.5.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A scooter ridden safely with a helmet."
+  },
+  "2:tool-safety": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A tool, its use and its rule."
+  },
+  "2:germs-and-vaccines": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How germs spread and what stops them."
+  },
+  "2:protect-five-senses": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How to protect each sense."
+  },
+  "2:nutrients-and-healthier-choices": {
+   "rows": [
+    {
+     "id": "SCI.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What food gives and a better choice."
+  },
+  "2:portions-of-each-food-group": {
+   "rows": [
+    {
+     "id": "SCI.5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A portion of each group compared with known things."
+  },
+  "2:my-free-time-week": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The free time of a week noted and read."
+  },
+  "2:ad-detective": {
+   "rows": [
+    {
+     "id": "ITA.3.21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What an advertisement wants from us."
+  },
+  "2:health-poster": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A poster for a healthy choice."
+  },
+  "3:safe-bicycle": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What makes a bicycle safe."
+  },
+  "3:electricity-safety": {
+   "rows": [
+    {
+     "id": "TEC.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Dangers of electricity at home."
+  },
+  "3:how-germs-spread": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "How germs spread and what stops them."
+  },
+  "3:myplate-day": {
+   "rows": [
+    {
+     "id": "SCI.5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A day of meals from all groups; the plate is American."
+  },
+  "3:nutrients-and-fats": {
+   "rows": [
+    {
+     "id": "SCI.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What each part of food does."
+  },
+  "3:read-the-label": {
+   "rows": [
+    {
+     "id": "TEC.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A food label read."
+  },
+  "3:production-and-price": {
+   "rows": [
+    {
+     "id": "TEC.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The code of an egg read and prices compared."
+  },
+  "3:regional-food": {
+   "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Food from near and far."
+  },
+  "3:active-leisure-nearby": {
+   "rows": [
+    {
+     "id": "ITA.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A plan of leisure read."
+  },
+  "3:fire-escape-plan": {
+   "rows": [
+    {
+     "id": "GEO.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A way out of the home drawn."
+  },
+  "3:four-body-systems": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.5.9",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Four systems of the body and their parts."
+  },
+  "3:health-message": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A health message for readers."
+  },
+  "3:active-listening": {
+   "rows": [
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening shown and why it helps."
+  },
+  "3:body-systems-and-saying-no": {
+   "rows": [
+    {
+     "id": "EDF.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What drugs, smoke and alcohol harm."
+  },
+  "1:logic-picture-clues": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What each child has, found from clues in a table."
+  },
+  "2:logic-grid": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A grid solved from clues."
+  },
+  "3:logic-grids": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A grid solved by what can and cannot be."
+  },
+  "3:code-or-encryption": {
+   "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Codes read and written, open or secret."
+  },
+  "3:latin-square-sudoku": {
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Each picture once in every row, column and box."
+  },
+  "3:program-a-sequence": {
+   "rows": [
+    {
+     "id": "MAT.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Arrow programs read, written and mended on paper."
+  },
+  "3:block-program-repeat": {
+   "rows": [
+    {
+     "id": "MAT.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A program with a repeat read and made shorter."
+  }
+ },
+ "none": {
+  "1:front-or-back-vowel": "Finnish vowel pairs have no counterpart in Italian",
+  "1:ck-ng-wh": "English letter groups",
+  "1:blends-end": "English words that end in two consonants; Italian words end in a vowel",
+  "1:two-syllable-words-soft-e": "Dutch words with the soft e",
+  "1:be-ge-ver-je-ig-lijk": "Dutch word parts",
+  "1:tricky-words-said-was-of-could": "English words with irregular spelling",
+  "1:melk-arm-words": "Dutch words with a sound that is not written",
+  "1:sch-words": "Dutch letter group sch",
+  "1:ng-and-nk": "Dutch letter groups ng and nk",
+  "1:ch-words": "the Dutch sound of ch",
+  "1:final-d-words": "Dutch words that end in d",
+  "1:final-b-words": "Dutch words that end in b",
+  "1:aai-ooi-oei": "Dutch vowel groups",
+  "1:eer-oor-eur": "Dutch vowels before r",
+  "1:eeuw-ieuw-uw": "Dutch vowel groups",
+  "1:auw-ouw-words": "Dutch vowel groups",
+  "1:listen-to-nynorsk": "the second written language of Norway",
+  "1:silent-e": "English silent e",
+  "1:long-or-short-vowel": "English long and short vowels",
+  "1:long-a-ai-ay": "English spellings of one vowel",
+  "1:long-e-ee-ea": "English spellings of one vowel",
+  "1:long-o-oa-ow": "English spellings of one vowel",
+  "1:silent-final-letters": "French silent last letters",
+  "1:endings-s-ed-ing": "English endings",
+  "1:word-parts-un-re-ful-s-ed": "English word parts",
+  "2:digraphs": "an English letter pair (sh)",
+  "2:one-sound-several-spellings": "French spellings of one sound",
+  "2:short-or-long-vowel": "English vowel sounds",
+  "2:sj-sound": "Swedish spellings of one sound",
+  "2:tj-sound": "Swedish spellings of one sound",
+  "2:j-sound": "Swedish spellings of one sound",
+  "2:sj-or-tj": "Swedish spellings of two sounds",
+  "2:v-f-z-s-at-the-start": "Dutch v or f and z or s",
+  "2:three-consonants": "Dutch groups of three consonants",
+  "2:write-aai-eeuw-words": "Dutch vowel groups",
+  "2:cht-words": "the Dutch group cht",
+  "2:long-vowel-at-the-end": "Dutch long vowels",
+  "2:end-of-the-sound-group": "Dutch sound groups",
+  "2:open-syllable-one-vowel": "the Dutch rule of the open syllable",
+  "2:double-consonant-after-short-vowel": "the Dutch rule of the double consonant",
+  "2:open-or-closed": "Dutch word pairs with open and closed syllables",
+  "2:dictation-sound-groups": "dictation for the Dutch syllable rule",
+  "2:au-or-ou": "Dutch words with au and ou",
+  "2:prefixes-ge-be-ver-ont": "Dutch prefixes",
+  "2:diminutives-je-tje": "Dutch diminutives",
+  "2:plural-en-or-s": "Dutch plural endings",
+  "2:vowel-teams-long-a-e-o": "English vowel teams",
+  "2:vowel-sounds-oo-ou-ow-oi-oy": "English vowel sounds",
+  "2:unstressed-endings": "German endings with -el, -er and -en",
+  "2:ei-sound-eg-egn": "Norwegian spellings of one sound",
+  "2:hv-words": "Norwegian words with a silent h",
+  "2:silent-t-and-g": "Norwegian silent letters",
+  "2:short-o-for-aa": "Norwegian spelling of one vowel",
+  "2:hear-r-after-vowel": "the German r after a vowel",
+  "2:m-or-mm": "the Swedish rule of m and mm",
+  "2:word-monsters": "very long Finnish words",
+  "2:nk-to-ng": "a Finnish change of consonants",
+  "2:vowel-harmony": "the Finnish harmony of vowels",
+  "2:lengthen-to-spell": "the German rule for the last letter",
+  "2:derive-to-spell": "the German rule for ä and äu",
+  "2:bossy-r-ar-or": "English vowels before r",
+  "2:er-ir-ur": "English vowels before r",
+  "2:silent-letters": "English silent letters",
+  "2:long-vowels-two-syllable-words": "English long vowels",
+  "2:tricky-words-could-would-should": "English words with irregular spelling",
+  "2:read-nynorsk-text": "the second written language of Norway",
+  "3:sound-groups-in-longer-words": "the Dutch rule of the sound groups",
+  "3:elen-enen-eren": "Dutch endings",
+  "3:accents-in-closed-syllables": "the French rule for the accent on e",
+  "3:syllable-types-e-team-le": "English kinds of syllables",
+  "3:prefixes-ver-vor": "German prefixes",
+  "3:tricky-words-enough-though-ocean": "English words with irregular spelling",
+  "3:liaisons": "the French liaison",
+  "3:ia-or-ija": "Finnish words with ia and ija",
+  "3:double-consonant-or-ie": "German rules for ie and double consonants",
+  "3:derive-from-the-word-stem": "the German rule for ä and äu",
+  "3:lengthen-for-every-case": "the German rule of lengthening",
+  "3:f-to-v-s-to-z": "a Dutch change of consonants",
+  "3:i-that-sounds-like-ie": "Dutch loan words",
+  "3:c-as-s-or-k": "the two sounds of c in Dutch",
+  "3:words-on-tie": "Dutch words in -tie",
+  "3:adding-endings-spelling": "English endings",
+  "3:e-or-ae": "Norwegian e and æ",
+  "3:double-consonant-before-ending": "a Norwegian rule",
+  "3:hyphen-in-compounds": "a Finnish rule for compounds",
+  "3:finnish-and-its-relatives": "Finnish and the languages related to it",
+  "3:nordic-neighbours": "Norwegian, Swedish and Danish words",
+  "3:noun-four-forms": "the four forms of the Norwegian noun",
+  "3:what-the-ending-tells": "Finnish case endings",
+  "3:diminutives-etje-pje-kje": "Dutch diminutives",
+  "3:apostrophe-s": "the Dutch apostrophe",
+  "3:verb-stem": "the stem of the Dutch verb",
+  "3:stem-plus-t": "Dutch verb endings",
+  "3:no-t-before-jij": "Dutch verb endings",
+  "3:stem-on-d": "Dutch verb endings",
+  "3:past-tense-endings": "Norwegian endings of the past",
+  "3:verb-table": "the forms of Norwegian verbs",
+  "3:past-tense-te-de": "Dutch endings of the past",
+  "3:och-or-att": "a Swedish pair of small words",
+  "3:adjective-with-or-without-e": "the Dutch ending of the adjective",
+  "3:possessive-nouns": "the English possessive",
+  "3:sin-or-hans": "Swedish possessives",
+  "3:de-or-dem": "Swedish pronoun forms",
+  "3:capitals-in-titles": "the English capitals in titles",
+  "3:da-or-naar": "a Norwegian pair of joining words",
+  "3:commas-in-addresses": "the commas of American addresses",
+  "3:bokmaal-nynorsk-words": "the two written languages of Norway",
+  "3:bokmaal-nynorsk-sentences": "the two written languages of Norway",
+  "3:read-nynorsk": "the second written language of Norway",
+  "K:short-a-i": "English short vowels; Italian vowels have one spelling each",
+  "K:short-o-u-e": "English short vowels; Italian vowels have one spelling each",
+  "3:five-large-predators": "the large predators of Sweden; Italy has wolf, bear and lynx",
+  "2:dutch-landscapes": "the landscapes of the Netherlands",
+  "2:capitals-and-neighbors": "Texas, the United States and their neighbours on a map",
+  "2:big-cities-of-the-world": "cities of other continents, asked for by no goal up to class 3",
+  "2:france-in-three-zones": "the lands of France",
+  "2:sweden-nordic-map": "Sweden and its neighbours on the map",
+  "2:two-national-languages": "the two languages of Finland",
+  "2:nordic-neighbours": "the Nordic countries",
+  "2:landscapes-and-animals": "the landscapes of Sweden",
+  "2:liberty-equality-fraternity": "the motto of France; Italy needs article 3 of the Costituzione",
+  "2:french-language-of-the-republic": "the language of the French Republic",
+  "2:marshall-rangel-roosevelt": "persons of Texas and the United States",
+  "2:good-citizens-in-history": "persons of American history",
+  "2:dutch-holidays": "feasts and days of the Netherlands",
+  "2:remembrance-and-liberation": "Dutch days of remembrance; Italy has 25 April",
+  "2:why-we-celebrate": "holidays of the United States",
+  "2:german-holidays": "public holidays of Germany",
+  "2:landmarks": "monuments of the United States",
+  "2:the-two-pledges": "pledges said in schools of Texas",
+  "2:patriotic-songs": "songs of the United States",
+  "2:symbols-of-freedom": "symbols of the United States",
+  "2:individualism-and-inventiveness": "American lives as models",
+  "2:primstav": "an old Norwegian calendar",
+  "2:five-national-minorities": "the minorities of Sweden; Italy has its own by law 482 of 1999",
+  "2:peoples-of-norway-research": "peoples of Norway",
+  "2:land-that-rises": "the land that rises in Finland and Sweden",
+  "3:dutch-provinces": "the provinces of the Netherlands",
+  "3:dutch-capitals-and-waters": "capitals and waters of the Netherlands",
+  "3:neighbours-and-europe": "the neighbours of the Netherlands",
+  "3:kingdom-in-the-caribbean": "the Dutch islands in the Caribbean",
+  "3:where-people-live-sweden": "the population of Sweden",
+  "3:landscape-types-of-sweden": "the landscapes of Sweden",
+  "3:mountains-of-france": "the mountains of France; Italy needs Alps and Apennines",
+  "3:rivers-of-france": "the rivers of France; Italy needs Po, Adige, Tevere, Arno",
+  "3:five-biggest-cities-of-france": "the cities of France",
+  "3:overseas-france": "French lands overseas",
+  "3:many-or-few-people-in-france": "the population of France",
+  "3:community-builders": "persons of the history of the United States",
+  "3:heroes": "heroes of the United States",
+  "3:eidsvoll-1814": "the constitution of Norway",
+  "3:finland-becomes-independent": "the independence of Finland",
+  "3:rotterdam-port": "the port of Rotterdam; Italy has Genova, Gioia Tauro and Trieste",
+  "3:business-founders": "founders of American firms",
+  "3:sami-indigenous-status-research": "the Sami",
+  "3:president-of-the-republic": "the President of France; Italy has its own",
+  "3:the-three-words-together": "the motto of France",
+  "3:riksdag-government-king": "how Sweden is governed",
+  "3:what-norway-lives-off": "the work Norway lives off",
+  "3:ice-melts-first-people-north": "the first people of the North",
+  "3:knights-and-castles": "the Middle Ages, a matter of later classes in Italy",
+  "3:alesia-caesar-augustus": "the Roman war in Gaul",
+  "3:towns-of-roman-gaul": "Roman towns of Gaul",
+  "3:gaulish-roman-or-both": "the mixed culture of Roman Gaul",
+  "3:hugues-capet-987": "kings of France",
+  "3:coronation-at-reims": "kings of France",
+  "3:royal-lands-on-three-maps": "kings of France",
+  "3:figures-of-the-kingdom": "persons of French history",
+  "3:how-the-king-ruled": "kings of France",
+  "3:hundred-years-war": "a war between France and England",
+  "3:capetians-and-valois-frieze": "kings of France",
+  "3:mikael-agricola": "the founder of written Finnish",
+  "3:vikings-journeys-and-myths": "the Vikings, a matter of later classes",
+  "3:olav-and-stiklestad": "a king of Norway",
+  "3:sami-stories-and-beliefs": "the Sami",
+  "3:cultural-celebrations": "celebrations of Texas",
+  "3:writers-artists-heritage": "writers and artists of the United States",
+  "K:sinterklaas-feast": "a Dutch feast; Italy has the Befana and Santa Lucia",
+  "K:martin-luther-king": "an American life and holiday",
+  "K:constitution-day": "the national day of Norway; Italy has 2 June",
+  "K:sami-national-day": "the feast of a people of the North",
+  "K:national-minorities": "the minorities of Norway; Italy has its own",
+  "K:our-flag": "the flag of the United States",
+  "P:our-flag": "the flag of Sweden; a page with the Italian flag is needed",
+  "K:our-two-flags": "the flags of the United States and Texas",
+  "K:the-two-pledges": "pledges said in schools of Texas",
+  "K:patriotic-holidays": "holidays of the United States",
+  "K:helped-shape-texas": "persons of the history of Texas",
+  "1:nederland-on-the-map": "the Netherlands on the map",
+  "1:sweden-first-map": "Sweden on the map",
+  "1:find-france-on-the-map": "France on the map",
+  "1:texas-us-map-globe": "Texas and the United States on the map",
+  "1:why-17-may": "the national day of Norway",
+  "1:symbols-of-norway": "the symbols of Norway",
+  "1:fourth-of-july": "the national day of the United States",
+  "1:koningsdag": "the national day of the Netherlands",
+  "1:sint-maarten-sinterklaas-kerst": "Dutch feasts; San Martino, Befana and Natale need an own page",
+  "1:valborg-to-midsummer": "Swedish feasts of spring and summer",
+  "1:flag-and-national-symbols": "the symbols of Sweden; Italy needs tricolore, emblema and inno",
+  "1:la-marseillaise": "the anthem of France; Italy needs the Canto degli Italiani",
+  "1:remembrance-days": "days of France; Italy has 25 April, 2 June and 4 November",
+  "1:independence-day-finland": "the national day of Finland",
+  "1:laskiainen-shrovetide": "a Finnish feast; Italy has Carnevale",
+  "1:us-symbols": "symbols of the United States",
+  "1:symbols-of-texas-and-the-us": "symbols of Texas and the United States",
+  "1:the-two-pledges": "pledges said in schools of Texas",
+  "1:anthems-mottoes-customs": "anthem and motto of the United States and Texas",
+  "1:washington-lincoln": "presidents of the United States",
+  "1:houston-and-washington": "persons of American history",
+  "1:schijf-van-vijf": "the food guide of the Netherlands"
+ }
+}

@@ -5,7 +5,7 @@
  "frameworks": [
   {
    "key": "indicazioni-2012-italiano",
-   "short": "Indicazioni nazionali",
+   "short": "Indicazioni nazionali 2012",
    "subject": "ela",
    "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Italiano",
    "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
@@ -22,7 +22,7 @@
   },
   {
    "key": "indicazioni-2012-storia",
-   "short": "Indicazioni nazionali",
+   "short": "Indicazioni nazionali 2012",
    "subject": "social",
    "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Storia",
    "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
@@ -39,7 +39,7 @@
   },
   {
    "key": "indicazioni-2012-geografia",
-   "short": "Indicazioni nazionali",
+   "short": "Indicazioni nazionali 2012",
    "subject": "social",
    "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Geografia",
    "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
@@ -56,7 +56,7 @@
   },
   {
    "key": "indicazioni-2012-matematica",
-   "short": "Indicazioni nazionali",
+   "short": "Indicazioni nazionali 2012",
    "subject": "math",
    "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Matematica",
    "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
@@ -73,7 +73,7 @@
   },
   {
    "key": "indicazioni-2012-scienze",
-   "short": "Indicazioni nazionali",
+   "short": "Indicazioni nazionali 2012",
    "subject": "science",
    "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Scienze",
    "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
@@ -90,7 +90,7 @@
   },
   {
    "key": "indicazioni-2012-arte-e-immagine",
-   "short": "Indicazioni nazionali",
+   "short": "Indicazioni nazionali 2012",
    "subject": "arts",
    "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Arte e immagine",
    "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
@@ -107,7 +107,7 @@
   },
   {
    "key": "indicazioni-2012-tecnologia",
-   "short": "Indicazioni nazionali",
+   "short": "Indicazioni nazionali 2012",
    "subject": "science",
    "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Tecnologia",
    "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
@@ -121,6 +121,509 @@
    "ids": "this registry's own (the Indicazioni number nothing): discipline, class, place; `domain` is the nucleus the objective stands under",
    "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione. D.M. 254/2012. Ministero dell’Istruzione, dell’Università e della Ricerca.",
    "checkedAgainstPdf": "16 objectives read; each begins as a printed line of a second reading of the PDF"
+  },
+  {
+   "key": "indicazioni-2025-italiano",
+   "short": "Indicazioni nazionali 2025",
+   "subject": "ela",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025): Italiano",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2025",
+   "officialDocument": "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg",
+   "readFrom": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f?version=1.0&t=1773224873548",
+   "accessed": "2026-12-28",
+   "sha256": "61d56e4956045bfb756e6e124f4ebc922283584ebf3a2edb7f71b749793b34db",
+   "version": "D.M. 9 dicembre 2025, n. 221 (G.U. Serie generale n. 21 del 27-1-2026), in force since 11 February 2026; no correction published by 2026-12-28",
+   "inForce": {
+    "1": "2026/27",
+    "2": "2027/28",
+    "3": "2028/29"
+   },
+   "band": "objectives for the end of class 3 (years 1-3); single competences for the end of class 5 (years 1-5)",
+   "ids": "this registry's own (the text numbers nothing): subject + 25, the bullet, the goal inside the bullet; C = competenza attesa, O = obiettivo specifico; `page` is the printed page of the ministry's edition",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025). D.M. 221/2025. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "33 lines read from the ministry's edition; each found again in the Gazzetta Ufficiale (sha256 98b06176ae9d3897…)"
+  },
+  {
+   "key": "indicazioni-2025-storia",
+   "short": "Indicazioni nazionali 2025",
+   "subject": "social",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025): Storia",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2025",
+   "officialDocument": "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg",
+   "readFrom": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f?version=1.0&t=1773224873548",
+   "accessed": "2026-12-28",
+   "sha256": "61d56e4956045bfb756e6e124f4ebc922283584ebf3a2edb7f71b749793b34db",
+   "version": "D.M. 9 dicembre 2025, n. 221 (G.U. Serie generale n. 21 del 27-1-2026), in force since 11 February 2026; no correction published by 2026-12-28",
+   "inForce": {
+    "1": "2026/27",
+    "2": "2027/28",
+    "3": "2027/28"
+   },
+   "band": "objectives for the end of class 3 (years 1-3); single competences for the end of class 5 (years 1-5); the ideas of time and the suggested path by years (1-2, 3)",
+   "ids": "this registry's own (the text numbers nothing): subject + 25, the bullet, the goal inside the bullet; C = competenza attesa, O = obiettivo specifico; `page` is the printed page of the ministry's edition",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025). D.M. 221/2025. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "31 lines read from the ministry's edition; each found again in the Gazzetta Ufficiale (sha256 98b06176ae9d3897…)"
+  },
+  {
+   "key": "indicazioni-2025-geografia",
+   "short": "Indicazioni nazionali 2025",
+   "subject": "social",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025): Geografia",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2025",
+   "officialDocument": "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg",
+   "readFrom": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f?version=1.0&t=1773224873548",
+   "accessed": "2026-12-28",
+   "sha256": "61d56e4956045bfb756e6e124f4ebc922283584ebf3a2edb7f71b749793b34db",
+   "version": "D.M. 9 dicembre 2025, n. 221 (G.U. Serie generale n. 21 del 27-1-2026), in force since 11 February 2026; no correction published by 2026-12-28",
+   "inForce": {
+    "1": "2026/27",
+    "2": "2027/28",
+    "3": "2028/29"
+   },
+   "band": "objectives for the end of class 3 (years 1-3); single competences for the end of class 5 (years 1-5)",
+   "ids": "this registry's own (the text numbers nothing): subject + 25, the bullet, the goal inside the bullet; C = competenza attesa, O = obiettivo specifico; `page` is the printed page of the ministry's edition",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025). D.M. 221/2025. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "19 lines read from the ministry's edition; each found again in the Gazzetta Ufficiale (sha256 98b06176ae9d3897…)"
+  },
+  {
+   "key": "indicazioni-2025-matematica",
+   "short": "Indicazioni nazionali 2025",
+   "subject": "math",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025): Matematica",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2025",
+   "officialDocument": "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg",
+   "readFrom": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f?version=1.0&t=1773224873548",
+   "accessed": "2026-12-28",
+   "sha256": "61d56e4956045bfb756e6e124f4ebc922283584ebf3a2edb7f71b749793b34db",
+   "version": "D.M. 9 dicembre 2025, n. 221 (G.U. Serie generale n. 21 del 27-1-2026), in force since 11 February 2026; no correction published by 2026-12-28",
+   "inForce": {
+    "1": "2026/27",
+    "2": "2027/28",
+    "3": "2028/29"
+   },
+   "band": "objectives for the end of class 3 (years 1-3); single competences for the end of class 5 (years 1-5)",
+   "ids": "this registry's own (the text numbers nothing): subject + 25, the bullet, the goal inside the bullet; C = competenza attesa, O = obiettivo specifico; `page` is the printed page of the ministry's edition",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025). D.M. 221/2025. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "30 lines read from the ministry's edition; each found again in the Gazzetta Ufficiale (sha256 98b06176ae9d3897…)"
+  },
+  {
+   "key": "indicazioni-2025-scienze",
+   "short": "Indicazioni nazionali 2025",
+   "subject": "science",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025): Scienze",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2025",
+   "officialDocument": "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg",
+   "readFrom": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f?version=1.0&t=1773224873548",
+   "accessed": "2026-12-28",
+   "sha256": "61d56e4956045bfb756e6e124f4ebc922283584ebf3a2edb7f71b749793b34db",
+   "version": "D.M. 9 dicembre 2025, n. 221 (G.U. Serie generale n. 21 del 27-1-2026), in force since 11 February 2026; no correction published by 2026-12-28",
+   "inForce": {
+    "1": "2026/27",
+    "2": "2027/28",
+    "3": "2028/29"
+   },
+   "band": "objectives for the end of class 3 (years 1-3); single competences for the end of class 5 (years 1-5)",
+   "ids": "this registry's own (the text numbers nothing): subject + 25, the bullet, the goal inside the bullet; C = competenza attesa, O = obiettivo specifico; `page` is the printed page of the ministry's edition",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025). D.M. 221/2025. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "23 lines read from the ministry's edition; each found again in the Gazzetta Ufficiale (sha256 98b06176ae9d3897…)"
+  },
+  {
+   "key": "indicazioni-2025-tecnologia",
+   "short": "Indicazioni nazionali 2025",
+   "subject": "science",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025): Tecnologia",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2025",
+   "officialDocument": "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg",
+   "readFrom": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f?version=1.0&t=1773224873548",
+   "accessed": "2026-12-28",
+   "sha256": "61d56e4956045bfb756e6e124f4ebc922283584ebf3a2edb7f71b749793b34db",
+   "version": "D.M. 9 dicembre 2025, n. 221 (G.U. Serie generale n. 21 del 27-1-2026), in force since 11 February 2026; no correction published by 2026-12-28",
+   "inForce": {
+    "1": "2026/27",
+    "2": "2027/28",
+    "3": "2028/29"
+   },
+   "band": "objectives for the end of class 3 (years 1-3); single competences for the end of class 5 (years 1-5)",
+   "ids": "this registry's own (the text numbers nothing): subject + 25, the bullet, the goal inside the bullet; C = competenza attesa, O = obiettivo specifico; `page` is the printed page of the ministry's edition",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025). D.M. 221/2025. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "11 lines read from the ministry's edition; each found again in the Gazzetta Ufficiale (sha256 98b06176ae9d3897…)"
+  },
+  {
+   "key": "indicazioni-2025-musica",
+   "short": "Indicazioni nazionali 2025",
+   "subject": "arts",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025): Musica",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2025",
+   "officialDocument": "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg",
+   "readFrom": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f?version=1.0&t=1773224873548",
+   "accessed": "2026-12-28",
+   "sha256": "61d56e4956045bfb756e6e124f4ebc922283584ebf3a2edb7f71b749793b34db",
+   "version": "D.M. 9 dicembre 2025, n. 221 (G.U. Serie generale n. 21 del 27-1-2026), in force since 11 February 2026; no correction published by 2026-12-28",
+   "inForce": {
+    "1": "2026/27",
+    "2": "2027/28",
+    "3": "2028/29"
+   },
+   "band": "objectives for the end of class 3 (years 1-3); single competences for the end of class 5 (years 1-5)",
+   "ids": "this registry's own (the text numbers nothing): subject + 25, the bullet, the goal inside the bullet; C = competenza attesa, O = obiettivo specifico; `page` is the printed page of the ministry's edition",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025). D.M. 221/2025. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "7 lines read from the ministry's edition; each found again in the Gazzetta Ufficiale (sha256 98b06176ae9d3897…)"
+  },
+  {
+   "key": "indicazioni-2025-arte-e-immagine",
+   "short": "Indicazioni nazionali 2025",
+   "subject": "arts",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025): Arte e immagine",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2025",
+   "officialDocument": "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg",
+   "readFrom": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f?version=1.0&t=1773224873548",
+   "accessed": "2026-12-28",
+   "sha256": "61d56e4956045bfb756e6e124f4ebc922283584ebf3a2edb7f71b749793b34db",
+   "version": "D.M. 9 dicembre 2025, n. 221 (G.U. Serie generale n. 21 del 27-1-2026), in force since 11 February 2026; no correction published by 2026-12-28",
+   "inForce": {
+    "1": "2026/27",
+    "2": "2027/28",
+    "3": "2028/29"
+   },
+   "band": "objectives for the end of class 3 (years 1-3); single competences for the end of class 5 (years 1-5)",
+   "ids": "this registry's own (the text numbers nothing): subject + 25, the bullet, the goal inside the bullet; C = competenza attesa, O = obiettivo specifico; `page` is the printed page of the ministry's edition",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025). D.M. 221/2025. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "12 lines read from the ministry's edition; each found again in the Gazzetta Ufficiale (sha256 98b06176ae9d3897…)"
+  },
+  {
+   "key": "indicazioni-2025-educazione-motoria",
+   "short": "Indicazioni nazionali 2025",
+   "subject": "pe",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025): Educazione motoria",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2025",
+   "officialDocument": "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg",
+   "readFrom": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f?version=1.0&t=1773224873548",
+   "accessed": "2026-12-28",
+   "sha256": "61d56e4956045bfb756e6e124f4ebc922283584ebf3a2edb7f71b749793b34db",
+   "version": "D.M. 9 dicembre 2025, n. 221 (G.U. Serie generale n. 21 del 27-1-2026), in force since 11 February 2026; no correction published by 2026-12-28",
+   "inForce": {
+    "1": "2026/27",
+    "2": "2027/28",
+    "3": "2028/29"
+   },
+   "band": "objectives for the end of class 3 (years 1-3); single competences for the end of class 5 (years 1-5)",
+   "ids": "this registry's own (the text numbers nothing): subject + 25, the bullet, the goal inside the bullet; C = competenza attesa, O = obiettivo specifico; `page` is the printed page of the ministry's edition",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025). D.M. 221/2025. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "11 lines read from the ministry's edition; each found again in the Gazzetta Ufficiale (sha256 98b06176ae9d3897…)"
+  },
+  {
+   "key": "indicazioni-2025-infanzia",
+   "short": "Indicazioni nazionali 2025",
+   "subject": "preschool",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025): scuola dell’infanzia",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2025",
+   "officialDocument": "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg",
+   "readFrom": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f?version=1.0&t=1773224873548",
+   "accessed": "2026-12-28",
+   "sha256": "61d56e4956045bfb756e6e124f4ebc922283584ebf3a2edb7f71b749793b34db",
+   "version": "D.M. 9 dicembre 2025, n. 221 (G.U. Serie generale n. 21 del 27-1-2026), in force since 11 February 2026; no correction published by 2026-12-28",
+   "inForce": {
+    "P": "2026/27",
+    "K": "2026/27"
+   },
+   "band": "one set of goals for the three years of the scuola dell’infanzia (grade P); the competences at the end of the third year: grade K",
+   "ids": "this registry's own (the text numbers nothing): subject + 25, the bullet, the goal inside the bullet; C = competenza attesa, O = obiettivo specifico, F = the profile at the end of the scuola dell’infanzia; `page` is the printed page of the ministry's edition",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025). D.M. 221/2025. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "56 lines read from the ministry's edition; each found again in the Gazzetta Ufficiale (sha256 98b06176ae9d3897…)"
+  },
+  {
+   "key": "indicazioni-2025-infanzia-arts",
+   "short": "Indicazioni nazionali 2025",
+   "subject": "arts",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025): scuola dell’infanzia",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2025",
+   "officialDocument": "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg",
+   "readFrom": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f?version=1.0&t=1773224873548",
+   "accessed": "2026-12-28",
+   "sha256": "61d56e4956045bfb756e6e124f4ebc922283584ebf3a2edb7f71b749793b34db",
+   "version": "D.M. 9 dicembre 2025, n. 221 (G.U. Serie generale n. 21 del 27-1-2026), in force since 11 February 2026; no correction published by 2026-12-28",
+   "inForce": {
+    "P": "2026/27",
+    "K": "2026/27"
+   },
+   "band": "one set of goals for the three years of the scuola dell’infanzia (grade P); the competences at the end of the third year: grade K",
+   "ids": "this registry's own (the text numbers nothing): subject + 25, the bullet, the goal inside the bullet; C = competenza attesa, O = obiettivo specifico, F = the profile at the end of the scuola dell’infanzia; `page` is the printed page of the ministry's edition",
+   "part": "the lines on art and music: listed, not owed",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025). D.M. 221/2025. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "8 lines read from the ministry's edition; each found again in the Gazzetta Ufficiale (sha256 98b06176ae9d3897…)"
+  },
+  {
+   "key": "indicazioni-2025-infanzia-pe",
+   "short": "Indicazioni nazionali 2025",
+   "subject": "pe",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025): scuola dell’infanzia",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2025",
+   "officialDocument": "https://www.gazzettaufficiale.it/eli/id/2026/01/27/26G00021/sg",
+   "readFrom": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f?version=1.0&t=1773224873548",
+   "accessed": "2026-12-28",
+   "sha256": "61d56e4956045bfb756e6e124f4ebc922283584ebf3a2edb7f71b749793b34db",
+   "version": "D.M. 9 dicembre 2025, n. 221 (G.U. Serie generale n. 21 del 27-1-2026), in force since 11 February 2026; no correction published by 2026-12-28",
+   "inForce": {
+    "P": "2026/27",
+    "K": "2026/27"
+   },
+   "band": "one set of goals for the three years of the scuola dell’infanzia (grade P); the competences at the end of the third year: grade K",
+   "ids": "this registry's own (the text numbers nothing): subject + 25, the bullet, the goal inside the bullet; C = competenza attesa, O = obiettivo specifico, F = the profile at the end of the scuola dell’infanzia; `page` is the printed page of the ministry's edition",
+   "part": "the lines on movement: listed, not owed",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2025). D.M. 221/2025. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "7 lines read from the ministry's edition; each found again in the Gazzetta Ufficiale (sha256 98b06176ae9d3897…)"
+  },
+  {
+   "key": "linee-guida-2024-educazione-civica",
+   "short": "Linee guida educazione civica 2024",
+   "subject": "social",
+   "title": "Linee guida per l’insegnamento dell’educazione civica (2024): scuola primaria",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2024",
+   "officialDocument": "https://www.mim.gov.it/documents/20182/0/Linee+guida+Educazione+civica.pdf",
+   "readFrom": "https://www.mim.gov.it/documents/20182/0/Linee+guida+Educazione+civica.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "ea5eebdc122667319537bbb0a124bd190c74d73d081b435451de2c2b5433ea54",
+   "version": "annex to D.M. 7 settembre 2024, n. 183; from the school year 2024/25, all classes, in force in 2026/27 beside both Indicazioni",
+   "inForce": {
+    "1": "2024/25",
+    "2": "2024/25",
+    "3": "2024/25"
+   },
+   "band": "objectives for the whole scuola primaria (years 1-5); the text places nothing in a single class",
+   "ids": "the numbers of the 12 traguardi are the text's own; the number of an objective is this registry's; `page` is the printed page",
+   "citation": "Linee guida per l’insegnamento dell’educazione civica. D.M. 183/2024. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "52 lines read; each found again in a second reading of the PDF"
+  },
+  {
+   "key": "linee-guida-2024-educazione-civica-infanzia",
+   "short": "Linee guida educazione civica 2024",
+   "subject": "preschool",
+   "title": "Linee guida per l’insegnamento dell’educazione civica (2024): scuola dell’infanzia",
+   "publisher": "Ministero dell’Istruzione e del Merito",
+   "year": "2024",
+   "officialDocument": "https://www.mim.gov.it/documents/20182/0/Linee+guida+Educazione+civica.pdf",
+   "readFrom": "https://www.mim.gov.it/documents/20182/0/Linee+guida+Educazione+civica.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "ea5eebdc122667319537bbb0a124bd190c74d73d081b435451de2c2b5433ea54",
+   "version": "annex to D.M. 7 settembre 2024, n. 183; from the school year 2024/25, all classes, in force in 2026/27 beside both Indicazioni",
+   "inForce": {
+    "K": "2024/25"
+   },
+   "band": "competences at the end of the three years of the scuola dell’infanzia (grade K)",
+   "ids": "this registry's own, in the order of the text; `page` is the printed page",
+   "citation": "Linee guida per l’insegnamento dell’educazione civica. D.M. 183/2024. Ministero dell’Istruzione e del Merito.",
+   "checkedAgainstPdf": "10 lines read; each found again in a second reading of the PDF"
+  },
+  {
+   "key": "indicazioni-2012-italiano-traguardi",
+   "short": "Indicazioni nazionali 2012",
+   "subject": "ela",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Italiano, traguardi",
+   "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
+   "year": "2012",
+   "officialDocument": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "readFrom": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "dd502ae5c3d44e20e4cb4f422e51b4f5f7cfe0de0f77152d891e8163b515b229",
+   "version": "D.M. 16 novembre 2012, n. 254; replaced class by class by D.M. 221/2025",
+   "inForceUntil": {
+    "1": "2025/26",
+    "2": "2026/27",
+    "3": "2027/28"
+   },
+   "band": "traguardi for the end of the scuola primaria (years 1-5); only those whose matter no objective for class 3 states",
+   "ids": "this registry's own (the Indicazioni number nothing): discipline, T (traguardo) or 5 (the class), place",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione. D.M. 254/2012. Ministero dell’Istruzione, dell’Università e della Ricerca.",
+   "checkedAgainstPdf": "5 lines read; each found again in a second reading of the PDF"
+  },
+  {
+   "key": "indicazioni-2012-storia-traguardi",
+   "short": "Indicazioni nazionali 2012",
+   "subject": "social",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Storia, traguardi",
+   "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
+   "year": "2012",
+   "officialDocument": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "readFrom": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "dd502ae5c3d44e20e4cb4f422e51b4f5f7cfe0de0f77152d891e8163b515b229",
+   "version": "D.M. 16 novembre 2012, n. 254; replaced class by class by D.M. 221/2025",
+   "inForceUntil": {
+    "1": "2025/26",
+    "2": "2026/27",
+    "3": "2026/27"
+   },
+   "band": "traguardi for the end of the scuola primaria (years 1-5); only those whose matter no objective for class 3 states",
+   "ids": "this registry's own (the Indicazioni number nothing): discipline, T (traguardo) or 5 (the class), place",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione. D.M. 254/2012. Ministero dell’Istruzione, dell’Università e della Ricerca.",
+   "checkedAgainstPdf": "2 lines read; each found again in a second reading of the PDF"
+  },
+  {
+   "key": "indicazioni-2012-geografia-traguardi",
+   "short": "Indicazioni nazionali 2012",
+   "subject": "social",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Geografia, traguardi",
+   "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
+   "year": "2012",
+   "officialDocument": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "readFrom": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "dd502ae5c3d44e20e4cb4f422e51b4f5f7cfe0de0f77152d891e8163b515b229",
+   "version": "D.M. 16 novembre 2012, n. 254; replaced class by class by D.M. 221/2025",
+   "inForceUntil": {
+    "1": "2025/26",
+    "2": "2026/27",
+    "3": "2027/28"
+   },
+   "band": "traguardi for the end of the scuola primaria (years 1-5); only those whose matter no objective for class 3 states",
+   "ids": "this registry's own (the Indicazioni number nothing): discipline, T (traguardo) or 5 (the class), place",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione. D.M. 254/2012. Ministero dell’Istruzione, dell’Università e della Ricerca.",
+   "checkedAgainstPdf": "4 lines read; each found again in a second reading of the PDF"
+  },
+  {
+   "key": "indicazioni-2012-matematica-traguardi",
+   "short": "Indicazioni nazionali 2012",
+   "subject": "math",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Matematica, traguardi",
+   "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
+   "year": "2012",
+   "officialDocument": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "readFrom": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "dd502ae5c3d44e20e4cb4f422e51b4f5f7cfe0de0f77152d891e8163b515b229",
+   "version": "D.M. 16 novembre 2012, n. 254; replaced class by class by D.M. 221/2025",
+   "inForceUntil": {
+    "1": "2025/26",
+    "2": "2026/27",
+    "3": "2027/28"
+   },
+   "band": "traguardi for the end of the scuola primaria (years 1-5); only those whose matter no objective for class 3 states",
+   "ids": "this registry's own (the Indicazioni number nothing): discipline, T (traguardo) or 5 (the class), place",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione. D.M. 254/2012. Ministero dell’Istruzione, dell’Università e della Ricerca.",
+   "checkedAgainstPdf": "6 lines read; each found again in a second reading of the PDF"
+  },
+  {
+   "key": "indicazioni-2012-scienze-traguardi",
+   "short": "Indicazioni nazionali 2012",
+   "subject": "science",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Scienze, traguardi",
+   "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
+   "year": "2012",
+   "officialDocument": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "readFrom": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "dd502ae5c3d44e20e4cb4f422e51b4f5f7cfe0de0f77152d891e8163b515b229",
+   "version": "D.M. 16 novembre 2012, n. 254; replaced class by class by D.M. 221/2025",
+   "inForceUntil": {
+    "1": "2025/26",
+    "2": "2026/27",
+    "3": "2027/28"
+   },
+   "band": "traguardi for the end of the scuola primaria (years 1-5); only those whose matter no objective for class 3 states",
+   "ids": "this registry's own (the Indicazioni number nothing): discipline, T (traguardo) or 5 (the class), place",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione. D.M. 254/2012. Ministero dell’Istruzione, dell’Università e della Ricerca.",
+   "checkedAgainstPdf": "9 lines read; each found again in a second reading of the PDF"
+  },
+  {
+   "key": "indicazioni-2012-tecnologia-traguardi",
+   "short": "Indicazioni nazionali 2012",
+   "subject": "science",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Tecnologia, traguardi",
+   "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
+   "year": "2012",
+   "officialDocument": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "readFrom": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "dd502ae5c3d44e20e4cb4f422e51b4f5f7cfe0de0f77152d891e8163b515b229",
+   "version": "D.M. 16 novembre 2012, n. 254; replaced class by class by D.M. 221/2025",
+   "inForceUntil": {
+    "1": "2025/26",
+    "2": "2026/27",
+    "3": "2027/28"
+   },
+   "band": "traguardi for the end of the scuola primaria (years 1-5); only those whose matter no objective for class 3 states (here all of them)",
+   "ids": "this registry's own (the Indicazioni number nothing): discipline, T (traguardo) or 5 (the class), place",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione. D.M. 254/2012. Ministero dell’Istruzione, dell’Università e della Ricerca.",
+   "checkedAgainstPdf": "7 lines read; each found again in a second reading of the PDF"
+  },
+  {
+   "key": "indicazioni-2012-arte-e-immagine-traguardi",
+   "short": "Indicazioni nazionali 2012",
+   "subject": "arts",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Arte e immagine, traguardi",
+   "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
+   "year": "2012",
+   "officialDocument": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "readFrom": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "dd502ae5c3d44e20e4cb4f422e51b4f5f7cfe0de0f77152d891e8163b515b229",
+   "version": "D.M. 16 novembre 2012, n. 254; replaced class by class by D.M. 221/2025",
+   "inForceUntil": {
+    "1": "2025/26",
+    "2": "2026/27",
+    "3": "2027/28"
+   },
+   "band": "traguardi for the end of the scuola primaria (years 1-5); only those whose matter no objective for class 3 states (here all of them)",
+   "ids": "this registry's own (the Indicazioni number nothing): discipline, T (traguardo) or 5 (the class), place",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione. D.M. 254/2012. Ministero dell’Istruzione, dell’Università e della Ricerca.",
+   "checkedAgainstPdf": "4 lines read; each found again in a second reading of the PDF"
+  },
+  {
+   "key": "indicazioni-2012-musica",
+   "short": "Indicazioni nazionali 2012",
+   "subject": "arts",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Musica",
+   "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
+   "year": "2012",
+   "officialDocument": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "readFrom": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "dd502ae5c3d44e20e4cb4f422e51b4f5f7cfe0de0f77152d891e8163b515b229",
+   "version": "D.M. 16 novembre 2012, n. 254; replaced class by class by D.M. 221/2025",
+   "inForceUntil": {
+    "1": "2025/26",
+    "2": "2026/27",
+    "3": "2027/28"
+   },
+   "band": "traguardi for the end of the scuola primaria (years 1-5); objectives for the end of class 5 (years 4-5): the text has none for class 3",
+   "ids": "this registry's own (the Indicazioni number nothing): discipline, T (traguardo) or 5 (the class), place",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione. D.M. 254/2012. Ministero dell’Istruzione, dell’Università e della Ricerca.",
+   "checkedAgainstPdf": "13 lines read; each found again in a second reading of the PDF"
+  },
+  {
+   "key": "indicazioni-2012-educazione-fisica",
+   "short": "Indicazioni nazionali 2012",
+   "subject": "pe",
+   "title": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): Educazione fisica",
+   "publisher": "Ministero dell’Istruzione, dell’Università e della Ricerca",
+   "year": "2012",
+   "officialDocument": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "readFrom": "https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "dd502ae5c3d44e20e4cb4f422e51b4f5f7cfe0de0f77152d891e8163b515b229",
+   "version": "D.M. 16 novembre 2012, n. 254; replaced class by class by D.M. 221/2025",
+   "inForceUntil": {
+    "1": "2025/26",
+    "2": "2026/27",
+    "3": "2027/28"
+   },
+   "band": "traguardi for the end of the scuola primaria (years 1-5); objectives for the end of class 5 (years 4-5): the text has none for class 3",
+   "ids": "this registry's own (the Indicazioni number nothing): discipline, T (traguardo) or 5 (the class), place",
+   "citation": "Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione. D.M. 254/2012. Ministero dell’Istruzione, dell’Università e della Ricerca.",
+   "checkedAgainstPdf": "18 lines read; each found again in a second reading of the PDF"
   }
  ],
  "nodes": [
@@ -1890,6 +2393,3950 @@
    "parent": "TEC.5",
    "domain": "Intervenire e trasformare",
    "text": "Cercare, selezionare, scaricare e installare sul computer un comune programma di utilità."
+  },
+  {
+   "id": "ITA25",
+   "f": "indicazioni-2025-italiano",
+   "kind": "area",
+   "grade": "1-3",
+   "text": "Italiano — obiettivi specifici di apprendimento al termine della classe terza"
+  },
+  {
+   "id": "ITA25.1",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ITA25",
+   "domain": "Alfabeto",
+   "text": "Enunciare nell’ordine convenzionale le lettere dell’alfabeto italiano integrate da quelle (J, K, W, X, Y) assunte da altre lingue, per un totale di 26 lettere.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.2",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ITA25",
+   "domain": "Scrittura",
+   "text": "Scrivere con grafia manuale sia in stampatello sia in corsivo. Saper leggere i caratteri tipografici usati nei libri di testo e di lettura.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.2.1",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.2",
+   "domain": "Scrittura",
+   "text": "Scrivere con grafia manuale sia in stampatello sia in corsivo.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.2.2",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.2",
+   "domain": "Scrittura",
+   "text": "Saper leggere i caratteri tipografici usati nei libri di testo e di lettura.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.3",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ITA25",
+   "domain": "Grafia dell’italiano",
+   "text": "Scrivere e conoscere i fonemi e grafemi difficili per la reciproca mancata corrispondenza biunivoca: ad esempio conoscere l’uso dell’accento che distingue <è> verbo da <e> congiunzione, l’uso di <h> che distingue graficamente il verbo <ho> dalla congiunzione <o>; utilizzare la divisione in sillabe.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.3.1",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.3",
+   "domain": "Grafia dell’italiano",
+   "text": "Scrivere e conoscere i fonemi e grafemi difficili per la reciproca mancata corrispondenza biunivoca: ad esempio conoscere l’uso dell’accento che distingue <è> verbo da <e> congiunzione, l’uso di <h> che distingue graficamente il verbo <ho> dalla congiunzione <o>;",
+   "page": 71
+  },
+  {
+   "id": "ITA25.3.2",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.3",
+   "domain": "Grafia dell’italiano",
+   "text": "utilizzare la divisione in sillabe.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.4",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ITA25",
+   "domain": "Interpunzione, segni grafici e paragrafematici",
+   "text": "Usare i segni paragrafematici, nella loro funzione sintattica e testuale, in particolare i seguenti: punto, punto e virgola, virgola, due punti, virgolette per introdurre il discorso diretto, punto esclamativo, punto interrogativo e ‘a capo’; conoscere la funzione dell’apostrofo come segno di elisione (spesso confuso con l’accento) e le regole dell’accento grafico e dell’elisione.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.4.1",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.4",
+   "domain": "Interpunzione, segni grafici e paragrafematici",
+   "text": "Usare i segni paragrafematici, nella loro funzione sintattica e testuale, in particolare i seguenti: punto, punto e virgola, virgola, due punti, virgolette per introdurre il discorso diretto, punto esclamativo, punto interrogativo e ‘a capo’;",
+   "page": 71
+  },
+  {
+   "id": "ITA25.4.2",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.4",
+   "domain": "Interpunzione, segni grafici e paragrafematici",
+   "text": "conoscere la funzione dell’apostrofo come segno di elisione (spesso confuso con l’accento) e le regole dell’accento grafico e dell’elisione.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.5",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ITA25",
+   "domain": "Tempi e modi verbali",
+   "text": "Conoscere e adoperare correttamente i tempi e i modi verbali, a cominciare dall’indicativo per indicare il presente, il futuro e le gradazioni del passato.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.6",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ITA25",
+   "domain": "Ascolto e dialogo",
+   "text": "Essere in grado di comprendere e dare semplici istruzioni su un’attività che lo studente conosce bene; saper interagire in una conversazione formulando domande e dando risposte pertinenti intorno ad argomenti di cui abbia diretta esperienza; essere in grado di raccontare oralmente un’esperienza personale o una storia immaginaria rispettando l’ordine logico e cronologico.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.6.1",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.6",
+   "domain": "Ascolto e dialogo",
+   "text": "Essere in grado di comprendere e dare semplici istruzioni su un’attività che lo studente conosce bene;",
+   "page": 71
+  },
+  {
+   "id": "ITA25.6.2",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.6",
+   "domain": "Ascolto e dialogo",
+   "text": "saper interagire in una conversazione formulando domande e dando risposte pertinenti intorno ad argomenti di cui abbia diretta esperienza;",
+   "page": 71
+  },
+  {
+   "id": "ITA25.6.3",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.6",
+   "domain": "Ascolto e dialogo",
+   "text": "essere in grado di raccontare oralmente un’esperienza personale o una storia immaginaria rispettando l’ordine logico e cronologico.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.7",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ITA25",
+   "domain": "Lettura e interpretazione",
+   "text": "Leggere in silenzio e ad alta voce; comprendere il significato di brevi testi scritti riconoscendone la funzione (descrivere, narrare, fornire istruzioni, eccetera) e individuandone gli elementi essenziali (personaggi, luoghi, tempi);",
+   "page": 71
+  },
+  {
+   "id": "ITA25.7.1",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.7",
+   "domain": "Lettura e interpretazione",
+   "text": "Leggere in silenzio e ad alta voce;",
+   "page": 71
+  },
+  {
+   "id": "ITA25.7.2",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.7",
+   "domain": "Lettura e interpretazione",
+   "text": "comprendere il significato di brevi testi scritti riconoscendone la funzione (descrivere, narrare, fornire istruzioni, eccetera) e individuandone gli elementi essenziali (personaggi, luoghi, tempi);",
+   "page": 71
+  },
+  {
+   "id": "ITA25.8",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ITA25",
+   "domain": "Produzione di testi",
+   "text": "Saper registrare e organizzare dati e istruzioni; saper produrre facili testi di tipo descrittivo e narrativo.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.8.1",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.8",
+   "domain": "Produzione di testi",
+   "text": "Saper registrare e organizzare dati e istruzioni;",
+   "page": 71
+  },
+  {
+   "id": "ITA25.8.2",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.8",
+   "domain": "Produzione di testi",
+   "text": "saper produrre facili testi di tipo descrittivo e narrativo.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.9",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ITA25",
+   "domain": "Memorizzazione di testi",
+   "text": "Saper memorizzare testi poetici; apprendere semplici tecniche di memorizzazione di testi come mappe mentali.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.9.1",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.9",
+   "domain": "Memorizzazione di testi",
+   "text": "Saper memorizzare testi poetici;",
+   "page": 71
+  },
+  {
+   "id": "ITA25.9.2",
+   "f": "indicazioni-2025-italiano",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "ITA25.9",
+   "domain": "Memorizzazione di testi",
+   "text": "apprendere semplici tecniche di memorizzazione di testi come mappe mentali.",
+   "page": 71
+  },
+  {
+   "id": "ITA25.C",
+   "f": "indicazioni-2025-italiano",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Italiano — competenze attese al termine della classe quinta"
+  },
+  {
+   "id": "ITA25.C1",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA25.C",
+   "domain": "Lessico",
+   "text": "La capacità di leggere e scrivere, così come di comprendere e parlare, è obiettivo fondamentale da tutti riconosciuto come prioritario, così come arricchire il repertorio lessicale esplorando campi semantici, significati propri e figurati;",
+   "page": 70
+  },
+  {
+   "id": "ITA25.C2",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA25.C",
+   "domain": "Lessico",
+   "text": "illustrare la ricchezza polisemica delle parole, ricavare dal contesto significati meno noti o ignoti, esaminare sinonimi e contrari in particolare mediante esempi concreti.",
+   "page": 70
+  },
+  {
+   "id": "ITA25.C3",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA25.C",
+   "domain": "Riflettere sulla lingua",
+   "text": "Iniziare la riflessione sulla lingua partendo dagli usi comuni. A partire da questi promuovere l’apprendimento di conoscenze metalinguistiche, lessicali e grammaticali, sociolinguistiche e pragmatiche.",
+   "page": 70
+  },
+  {
+   "id": "ITA25.C4",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA25.C",
+   "domain": "Comprendere, parlare, ascoltare",
+   "text": "Essere in grado di condividere le proprie impressioni e le proprie idee con gli altri;",
+   "page": 70
+  },
+  {
+   "id": "ITA25.C5",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA25.C",
+   "domain": "Comprendere, parlare, ascoltare",
+   "text": "maturare una buona capacità di ascolto: ascolto dei testi letti ad alta voce dall’insegnante e ascolto delle parole dei compagni, nel rispetto dei turni di parola e delle opinioni degli altri.",
+   "page": 70
+  },
+  {
+   "id": "ITA25.C6",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA25.C",
+   "domain": "Leggere, interpretare, esporre",
+   "text": "Saper riferire in merito a ciò che si è ascoltato, letto, studiato, anche con l’aiuto di tabelle, mappe, immagini e supporti informatici.",
+   "page": 70
+  },
+  {
+   "id": "ITA25.C7",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA25.C",
+   "domain": "Scrivere",
+   "text": "Essere in grado di applicare le conoscenze fondamentali relative all’organizzazione logico-sintattica della frase semplice, alle parti del discorso e ai principali connettivi;",
+   "page": 70
+  },
+  {
+   "id": "ITA25.C8",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA25.C",
+   "domain": "Scrivere",
+   "text": "essere in grado di riassumere testi semplici in maniera chiara e ordinata;",
+   "page": 70
+  },
+  {
+   "id": "ITA25.C9",
+   "f": "indicazioni-2025-italiano",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA25.C",
+   "domain": "Scrivere",
+   "text": "abituarsi ad essere precisi nella redazione di testi scritti: la naturale creatività è un’attitudine da difendere e coltivare, ma è bene che, quando un testo diventa ‘pubblico’, cioè quando viene condiviso con l’insegnante e i compagni, aderisca a certe elementari norme formali (grafia comprensibile, chiara strutturazione del testo, rispetto dei margini, ecc.), delle quali è necessario appropriarsi sin dai primi anni dell’istruzione.",
+   "page": 70
+  },
+  {
+   "id": "STO25",
+   "f": "indicazioni-2025-storia",
+   "kind": "area",
+   "grade": "1-3",
+   "text": "Storia — obiettivi specifici di apprendimento al termine della classe terza"
+  },
+  {
+   "id": "STO25.1",
+   "f": "indicazioni-2025-storia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "STO25",
+   "domain": "Descrivere il proprio contesto ambientale",
+   "text": "Acquisire familiarità con la realtà del proprio paese, della propria città, del proprio quartiere; comprendere il significato della linea del tempo.",
+   "page": 100
+  },
+  {
+   "id": "STO25.1.1",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "STO25.1",
+   "domain": "Descrivere il proprio contesto ambientale",
+   "text": "Acquisire familiarità con la realtà del proprio paese, della propria città, del proprio quartiere;",
+   "page": 100
+  },
+  {
+   "id": "STO25.1.2",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "STO25.1",
+   "domain": "Descrivere il proprio contesto ambientale",
+   "text": "comprendere il significato della linea del tempo.",
+   "page": 100
+  },
+  {
+   "id": "STO25.2",
+   "f": "indicazioni-2025-storia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "STO25",
+   "domain": "Acquisire familiarità con le caratteristiche della vita pubblica italiana",
+   "text": "Enunciare alcuni principi della Costituzione; essere informati circa alcune regole base del governo nazionale e locale.",
+   "page": 100
+  },
+  {
+   "id": "STO25.2.1",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "STO25.2",
+   "domain": "Acquisire familiarità con le caratteristiche della vita pubblica italiana",
+   "text": "Enunciare alcuni principi della Costituzione;",
+   "page": 100
+  },
+  {
+   "id": "STO25.2.2",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "STO25.2",
+   "domain": "Acquisire familiarità con le caratteristiche della vita pubblica italiana",
+   "text": "essere informati circa alcune regole base del governo nazionale e locale.",
+   "page": 100
+  },
+  {
+   "id": "STO25.3",
+   "f": "indicazioni-2025-storia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "STO25",
+   "domain": "Acquisire la consapevolezza della profondità del tempo storico",
+   "text": "Conoscere l’inizio della vita dell’uomo sulla terra e le prime forme della cultura umana; conoscere per grandi linee lo sviluppo delle civiltà mediterranee e del vicino Oriente.",
+   "page": 100
+  },
+  {
+   "id": "STO25.3.1",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "STO25.3",
+   "domain": "Acquisire la consapevolezza della profondità del tempo storico",
+   "text": "Conoscere l’inizio della vita dell’uomo sulla terra e le prime forme della cultura umana;",
+   "page": 100
+  },
+  {
+   "id": "STO25.3.2",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "STO25.3",
+   "domain": "Acquisire la consapevolezza della profondità del tempo storico",
+   "text": "conoscere per grandi linee lo sviluppo delle civiltà mediterranee e del vicino Oriente.",
+   "page": 100
+  },
+  {
+   "id": "STO25.S",
+   "f": "indicazioni-2025-storia",
+   "kind": "area",
+   "grade": "1-2",
+   "text": "Storia — conoscenze: gli strumenti dei primi due anni"
+  },
+  {
+   "id": "STO25.S1",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.S",
+   "domain": "Gli strumenti della storia",
+   "text": "i concetti di successione e contemporaneità delle azioni,",
+   "page": 100
+  },
+  {
+   "id": "STO25.S2",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.S",
+   "domain": "Gli strumenti della storia",
+   "text": "la comprensione della durata delle azioni,",
+   "page": 100
+  },
+  {
+   "id": "STO25.S3",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.S",
+   "domain": "Gli strumenti della storia",
+   "text": "la rappresentazione del tempo ciclico (giorno, settimana, mese, stagione, anno...),",
+   "page": 100
+  },
+  {
+   "id": "STO25.S4",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.S",
+   "domain": "Gli strumenti della storia",
+   "text": "la periodizzazione e la linea del tempo,",
+   "page": 100
+  },
+  {
+   "id": "STO25.S5",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.S",
+   "domain": "Gli strumenti della storia",
+   "text": "la comprensione della relazione di causa-effetto,",
+   "page": 100
+  },
+  {
+   "id": "STO25.S6",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.S",
+   "domain": "Gli strumenti della storia",
+   "text": "l’uso delle sequenze temporali (prima, dopo, infine, adesso…);",
+   "page": 100
+  },
+  {
+   "id": "STO25.S7",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.S",
+   "domain": "Gli strumenti della storia",
+   "text": "la biografia personale e familiare.",
+   "page": 100
+  },
+  {
+   "id": "STO25.A",
+   "f": "indicazioni-2025-storia",
+   "kind": "area",
+   "grade": "1-2",
+   "text": "Storia — conoscenze: I e II anno (traccia di un possibile percorso)"
+  },
+  {
+   "id": "STO25.A1",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.A",
+   "domain": "Percorso di storia, I e II anno",
+   "text": "La mia famiglia.",
+   "page": 100
+  },
+  {
+   "id": "STO25.A2",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.A",
+   "domain": "Percorso di storia, I e II anno",
+   "text": "La mia città, paese, quartiere: i luoghi più importanti (uffici pubblici, luoghi d’arte, monumenti, piazze e loro significato).",
+   "page": 100
+  },
+  {
+   "id": "STO25.A3",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.A",
+   "domain": "Percorso di storia, I e II anno",
+   "text": "Personaggi e vicende ricavati da Bibbia, Iliade, Odissea, Eneide (in forma molto semplificata) per conoscere le radici della cultura occidentale.",
+   "page": 100
+  },
+  {
+   "id": "STO25.A4",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.A",
+   "domain": "Percorso di storia, I e II anno",
+   "text": "L’Italia: sua raffigurazione geografica per ricercare sulla carta geografica luoghi conosciuti o sentiti nominare dagli alunni.",
+   "page": 101
+  },
+  {
+   "id": "STO25.A5",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.A",
+   "domain": "Percorso di storia, I e II anno",
+   "text": "L’Italia: il mare, la montagna, la campagna, nell’esperienza degli alunni.",
+   "page": 101
+  },
+  {
+   "id": "STO25.A6",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.A",
+   "domain": "Percorso di storia, I e II anno",
+   "text": "Chi governa il tuo comune e che cosa decide.",
+   "page": 101
+  },
+  {
+   "id": "STO25.A7",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.A",
+   "domain": "Percorso di storia, I e II anno",
+   "text": "Il racconto in breve della nascita dell’Italia: da molti Stati regionali ad una nazione libera e indipendente.",
+   "page": 101
+  },
+  {
+   "id": "STO25.A8",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.A",
+   "domain": "Percorso di storia, I e II anno",
+   "text": "Mameli e l’inno nazionale (spiegazione del contenuto), poesie e canti del Risorgimento.",
+   "page": 101
+  },
+  {
+   "id": "STO25.A9",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.A",
+   "domain": "Percorso di storia, I e II anno",
+   "text": "Racconti ricavati dalle vicende del Risorgimento e della Resistenza a scelta degli insegnanti e collegati a riferimenti territoriali e all’esperienza dei bambini (es. di contenuti: Piccola vedetta lombarda, i martiri del Belfiore, le 5 Giornate di Milano, Anita Garibaldi, Salvo d’Acquisto, altri protagonisti di eroismo e di virtù civili nella Resistenza).",
+   "page": 101
+  },
+  {
+   "id": "STO25.A10",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "STO25.A",
+   "domain": "Percorso di storia, I e II anno",
+   "text": "Essere cittadini: nozioni basilari sul significato di Costituzione, diritti, elezioni e tasse.",
+   "page": 101
+  },
+  {
+   "id": "STO25.B",
+   "f": "indicazioni-2025-storia",
+   "kind": "area",
+   "grade": "3",
+   "text": "Storia — conoscenze: III anno (traccia di un possibile percorso)"
+  },
+  {
+   "id": "STO25.B1",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "3",
+   "parent": "STO25.B",
+   "domain": "Percorso di storia, III anno",
+   "text": "La comparsa dell’uomo sulla terra.",
+   "page": 101
+  },
+  {
+   "id": "STO25.B2",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "3",
+   "parent": "STO25.B",
+   "domain": "Percorso di storia, III anno",
+   "text": "Le fasi iniziali della civilizzazione: dall’età della pietra alla rivoluzione neolitica.",
+   "page": 101
+  },
+  {
+   "id": "STO25.B3",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "3",
+   "parent": "STO25.B",
+   "domain": "Percorso di storia, III anno",
+   "text": "La nascita e l’importanza della scrittura.",
+   "page": 101
+  },
+  {
+   "id": "STO25.B4",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "3",
+   "parent": "STO25.B",
+   "domain": "Percorso di storia, III anno",
+   "text": "Vari tipi di scrittura.",
+   "page": 101
+  },
+  {
+   "id": "STO25.B5",
+   "f": "indicazioni-2025-storia",
+   "kind": "content",
+   "grade": "3",
+   "parent": "STO25.B",
+   "domain": "Percorso di storia, III anno",
+   "text": "Le civiltà dell’antichità nel Mediterraneo e nel Vicino Oriente.",
+   "page": 101
+  },
+  {
+   "id": "GEO25",
+   "f": "indicazioni-2025-geografia",
+   "kind": "area",
+   "grade": "1-3",
+   "text": "Geografia — obiettivi specifici di apprendimento al termine della classe terza"
+  },
+  {
+   "id": "GEO25.1",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Orientamento",
+   "text": "Conoscere le funzioni e le regole d’uso degli spazi scolastici al fine di orientarsi con sicurezza e autonomia al proprio interno.",
+   "page": 107
+  },
+  {
+   "id": "GEO25.2",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Orientamento",
+   "text": "Descrivere percorsi e posizioni, riconoscere punti cardinali tramite l’osservazione (sole e ombre) e l’uso della bussola.",
+   "page": 107
+  },
+  {
+   "id": "GEO25.2.1",
+   "f": "indicazioni-2025-geografia",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "GEO25.2",
+   "domain": "Orientamento",
+   "text": "Descrivere percorsi e posizioni,",
+   "page": 107
+  },
+  {
+   "id": "GEO25.2.2",
+   "f": "indicazioni-2025-geografia",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "GEO25.2",
+   "domain": "Orientamento",
+   "text": "riconoscere punti cardinali tramite l’osservazione (sole e ombre) e l’uso della bussola.",
+   "page": 107
+  },
+  {
+   "id": "GEO25.3",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Orientamento",
+   "text": "Orientarsi nello spazio noto utilizzando punti di riferimento personali e comunicando i percorsi verbalmente o attraverso il disegno di semplici carte soggettive.",
+   "page": 107
+  },
+  {
+   "id": "GEO25.4",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Linguaggio",
+   "text": "Conoscere e utilizzare i concetti per descrivere i principali caratteri fisici e antropici del proprio territorio e dei paesaggi italiani",
+   "page": 107
+  },
+  {
+   "id": "GEO25.5",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Linguaggio",
+   "text": "Descrivere e rappresentare luoghi noti (gli spazi della scuola, del quartiere) attraverso disegni, descrizioni e cartografie, utilizzando operatori topologici.",
+   "page": 107
+  },
+  {
+   "id": "GEO25.6",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Linguaggio",
+   "text": "Iniziare la lettura di carte geografiche con legenda alla scala locale e italiana.",
+   "page": 107
+  },
+  {
+   "id": "GEO25.7",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Paesaggio e territorio",
+   "text": "Conoscere i principali elementi della geografia fisica italiana (fiumi, mari, monti, laghi,…) e saperli opportunamente collocare su una carta geografica.",
+   "page": 107
+  },
+  {
+   "id": "GEO25.8",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Paesaggio e territorio",
+   "text": "Conoscere e comprendere in modo intuitivo i concetti di paesaggio e territorio.",
+   "page": 107
+  },
+  {
+   "id": "GEO25.9",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Paesaggio e territorio",
+   "text": "Identificare elementi fisici e antropici di paesaggi e territori, - es. i 60 siti Unesco presenti su tutto il territorio italiano - individuando le trasformazioni dell’ambiente dovute alle attività umane.",
+   "page": 107
+  },
+  {
+   "id": "GEO25.10",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Relazioni e dinamiche",
+   "text": "Sviluppare il senso del luogo: fare esperienza della dimensione sociale e culturale dei luoghi e dei paesaggi, riconoscendo il legame emozionale e il proprio vissuto personale.",
+   "page": 107
+  },
+  {
+   "id": "GEO25.11",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Relazioni e dinamiche",
+   "text": "Osservare in un territorio le relazioni tra comunità umane e ambiente (es. rapporto con animali, boschi, fiumi, mari, vulcani,...), anche distinguendo situazioni positive, rischi e criticità.",
+   "page": 107
+  },
+  {
+   "id": "GEO25.12",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Relazioni e dinamiche",
+   "text": "Riconoscere il ruolo degli spazi nella vita sociale: comprendere come gli spazi influiscano sulla convivenza e sulla realizzazione di progetti individuali e collettivi.",
+   "page": 108
+  },
+  {
+   "id": "GEO25.13",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Relazioni e dinamiche",
+   "text": "Conoscere, comprendere e rispettare le funzioni e le norme d’uso di luoghi pubblici e scolastici per una corretta convivenza sociale.",
+   "page": 108
+  },
+  {
+   "id": "GEO25.14",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Organizzazione territoriale",
+   "text": "Sapere opportunamente localizzare su una carta geografica le Regioni italiane e le principali città italiane.",
+   "page": 108
+  },
+  {
+   "id": "GEO25.15",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Organizzazione territoriale",
+   "text": "Riconoscere e descrivere ambienti e paesaggi caratteristici del proprio territorio e dell’Italia.",
+   "page": 108
+  },
+  {
+   "id": "GEO25.16",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Organizzazione territoriale",
+   "text": "Conoscere gli elementi peculiari della penisola italiana e dei territori insulari: articolazione costiera, arco alpino, aree interne, isole e arcipelaghi.",
+   "page": 108
+  },
+  {
+   "id": "GEO25.17",
+   "f": "indicazioni-2025-geografia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "GEO25",
+   "domain": "Organizzazione territoriale",
+   "text": "Conoscere la posizione del proprio territorio e dell’Italia in relazione all’Europa e al Mediterraneo.",
+   "page": 108
+  },
+  {
+   "id": "MAT25",
+   "f": "indicazioni-2025-matematica",
+   "kind": "area",
+   "grade": "1-3",
+   "text": "Matematica — obiettivi specifici di apprendimento al termine della classe terza"
+  },
+  {
+   "id": "MAT25.1",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MAT25",
+   "domain": "Numeri",
+   "text": "Contare oggetti o eventi a voce e mentalmente, per mezzo di segni e mentalmente, in modo progressivo e regressivo; leggere e scrivere i numeri naturali, riconoscendo i due aspetti cardinale e ordinale. Leggere e scrivere numeri razionali in notazione decimale, avendo consapevolezza della notazione posizionale.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.1.1",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.1",
+   "domain": "Numeri",
+   "text": "Contare oggetti o eventi a voce e mentalmente, per mezzo di segni e mentalmente, in modo progressivo e regressivo;",
+   "page": 122
+  },
+  {
+   "id": "MAT25.1.2",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.1",
+   "domain": "Numeri",
+   "text": "leggere e scrivere i numeri naturali, riconoscendo i due aspetti cardinale e ordinale.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.1.3",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.1",
+   "domain": "Numeri",
+   "text": "Leggere e scrivere numeri razionali in notazione decimale, avendo consapevolezza della notazione posizionale.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.2",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MAT25",
+   "domain": "Numeri",
+   "text": "Confrontare, ordinare e rappresentare i numeri naturali sulla retta.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.3",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MAT25",
+   "domain": "Numeri",
+   "text": "Eseguire semplici addizioni, sottrazioni e moltiplicazioni con i numeri naturali, verbalizzare le procedure di calcolo e argomentare per giustificarle.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.3.1",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.3",
+   "domain": "Numeri",
+   "text": "Eseguire semplici addizioni, sottrazioni e moltiplicazioni con i numeri naturali,",
+   "page": 122
+  },
+  {
+   "id": "MAT25.3.2",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.3",
+   "domain": "Numeri",
+   "text": "verbalizzare le procedure di calcolo e argomentare per giustificarle.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.4",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MAT25",
+   "domain": "Numeri",
+   "text": "Eseguire semplici addizioni e sottrazioni con i numeri decimali in contesti reali (ad esempio monete, misure). Conoscere le tabelline della moltiplicazione dei numeri fino a dieci.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.4.1",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.4",
+   "domain": "Numeri",
+   "text": "Eseguire semplici addizioni e sottrazioni con i numeri decimali in contesti reali (ad esempio monete, misure).",
+   "page": 122
+  },
+  {
+   "id": "MAT25.4.2",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.4",
+   "domain": "Numeri",
+   "text": "Conoscere le tabelline della moltiplicazione dei numeri fino a dieci.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.5",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MAT25",
+   "domain": "Spazio e figure",
+   "text": "Eseguire e descrivere un semplice percorso partendo dalla descrizione verbale o dal disegno e fornire istruzioni per far compiere un percorso desiderato.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.5.1",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.5",
+   "domain": "Spazio e figure",
+   "text": "Eseguire e descrivere un semplice percorso partendo dalla descrizione verbale o dal disegno",
+   "page": 122
+  },
+  {
+   "id": "MAT25.5.2",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.5",
+   "domain": "Spazio e figure",
+   "text": "e fornire istruzioni per far compiere un percorso desiderato.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.6",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MAT25",
+   "domain": "Spazio e figure",
+   "text": "Riconoscere, denominare e descrivere le principali figure geometriche secondo determinate caratteristiche (ad esempio numero di lati, ampiezza degli angoli, simmetrie…).",
+   "page": 122
+  },
+  {
+   "id": "MAT25.7",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MAT25",
+   "domain": "Spazio e figure",
+   "text": "Disegnare figure geometriche e costruire modelli materiali che rappresentano oggetti matematici sia del piano sia dello spazio. Misurare lunghezze, superfici con opportuni strumenti di misura e usando unità di misura standardizzate e non.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.7.1",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.7",
+   "domain": "Spazio e figure",
+   "text": "Disegnare figure geometriche e costruire modelli materiali che rappresentano oggetti matematici sia del piano sia dello spazio.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.7.2",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.7",
+   "domain": "Spazio e figure",
+   "text": "Misurare lunghezze, superfici con opportuni strumenti di misura e usando unità di misura standardizzate e non.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.8",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MAT25",
+   "domain": "Relazioni, dati e previsioni",
+   "text": "Classificare numeri, figure e oggetti in base alle proprietà e ricorrendo a rappresentazioni opportune a seconda del contesto.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.9",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MAT25",
+   "domain": "Relazioni, dati e previsioni",
+   "text": "Misurare grandezze (lunghezze, tempo, ecc.) utilizzando diversi strumenti e unità di misura.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.10",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MAT25",
+   "domain": "Informatica",
+   "text": "Scegliere ed utilizzare oggetti o simboli per rappresentare informazioni. Descrivere a parole attività della vita quotidiana tramite sequenze di passi precisi e non ambigui e saperle eseguire.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.10.1",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.10",
+   "domain": "Informatica",
+   "text": "Scegliere ed utilizzare oggetti o simboli per rappresentare informazioni.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.10.2",
+   "f": "indicazioni-2025-matematica",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "MAT25.10",
+   "domain": "Informatica",
+   "text": "Descrivere a parole attività della vita quotidiana tramite sequenze di passi precisi e non ambigui e saperle eseguire.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.11",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MAT25",
+   "domain": "Informatica",
+   "text": "Scrivere semplici programmi e verificare, mediante la loro esecuzione, se svolgono il compito previsto ed eventualmente correggerli.",
+   "page": 122
+  },
+  {
+   "id": "MAT25.C",
+   "f": "indicazioni-2025-matematica",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Matematica — competenze attese al termine della classe quinta"
+  },
+  {
+   "id": "MAT25.C1",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MAT25.C",
+   "domain": "Problemi",
+   "text": "Individuare e formulare problemi di adeguata complessità, partendo da situazioni concrete o domande significative, e cercare strategie per risolverli.",
+   "page": 121
+  },
+  {
+   "id": "MAT25.C2",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MAT25.C",
+   "domain": "Problemi",
+   "text": "Affrontare e risolvere problemi matematici, anche legati a contesti reali di adeguata complessità, utilizzando strategie personali, confrontandole e discutendole con i compagni.",
+   "page": 121
+  },
+  {
+   "id": "MAT25.C3",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MAT25.C",
+   "domain": "Relazioni, dati e previsioni",
+   "text": "Formulare giudizi e prendere decisioni raccogliendo e selezionando dati per ottenere informazioni, costruendo rappresentazioni di dati attraverso tabelle e grafici e ricavando informazioni dalla lettura dei dati rappresentati.",
+   "page": 121
+  },
+  {
+   "id": "MAT25.C4",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MAT25.C",
+   "domain": "Relazioni, dati e previsioni",
+   "text": "Stimare e quantificare, in casi semplici, situazioni di incertezza",
+   "page": 121
+  },
+  {
+   "id": "MAT25.C5",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MAT25.C",
+   "domain": "Problemi",
+   "text": "Leggere, comprendere e produrre testi che coinvolgono aspetti logici e matematici dimostrando di saper identificare e padroneggiare rappresentazioni diverse dello stesso oggetto matematico e saper passare da una rappresentazione all’altra.",
+   "page": 121
+  },
+  {
+   "id": "MAT25.C6",
+   "f": "indicazioni-2025-matematica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MAT25.C",
+   "domain": "Numeri",
+   "text": "Operare in casi semplici con le frazioni.",
+   "page": 121
+  },
+  {
+   "id": "SCI25",
+   "f": "indicazioni-2025-scienze",
+   "kind": "area",
+   "grade": "1-3",
+   "text": "Scienze — obiettivi specifici di apprendimento al termine della classe terza"
+  },
+  {
+   "id": "SCI25.1",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Esplorazione e osservazione della natura",
+   "text": "Osservare direttamente minerali, fossili, rocce, piante, funghi, animali e microorganismi, raccogliendo campioni, e utilizzando, ove disponibili, adeguati strumenti di indagine, per descriverne le caratteristiche e classificarli in base a criteri come forma, colore, struttura e habitat.",
+   "page": 131
+  },
+  {
+   "id": "SCI25.2",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Esplorazione e osservazione della natura",
+   "text": "Osservare il susseguirsi delle stagioni realizzando registrazioni periodiche dei cambiamenti nelle piante, nelle temperature, nella posizione del sole rispetto all’orizzonte locale in vari momenti della giornata.",
+   "page": 131
+  },
+  {
+   "id": "SCI25.3",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Esplorazione e osservazione della natura",
+   "text": "Osservare il movimento apparente del sole lungo l’arco della giornata attraverso l’ombra prodotta da un albero o da un bastone piantato nel terreno e utilizzare il cambiamento dell’ombra come strumento per misurare lo scorrere del tempo.",
+   "page": 131
+  },
+  {
+   "id": "SCI25.4",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Materia e trasformazioni",
+   "text": "Identificare e classificare oggetti e materiali in base alle loro proprietà percepite (colore, forma, durezza, trasparenza, ecc.).",
+   "page": 131
+  },
+  {
+   "id": "SCI25.5",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Materia e trasformazioni",
+   "text": "Sperimentare la conservazione della quantità di materia per deformazione e per cambiamenti di stato (es. fusione del ghiaccio) e registrare le osservazioni attraverso disegni o tabelle.",
+   "page": 131
+  },
+  {
+   "id": "SCI25.6",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Esperimenti sui fenomeni fisici",
+   "text": "Sperimentare diversi tipi di moto e situazioni di equilibrio degli oggetti su piani orizzontali e inclinati e confrontare mediante un dinamometro la forza necessaria per sollevare verticalmente un oggetto o per spostarlo lungo un piano orizzontale.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.6.1",
+   "f": "indicazioni-2025-scienze",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "SCI25.6",
+   "domain": "Esperimenti sui fenomeni fisici",
+   "text": "Sperimentare diversi tipi di moto e situazioni di equilibrio degli oggetti su piani orizzontali e inclinati",
+   "page": 132
+  },
+  {
+   "id": "SCI25.6.2",
+   "f": "indicazioni-2025-scienze",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "SCI25.6",
+   "domain": "Esperimenti sui fenomeni fisici",
+   "text": "e confrontare mediante un dinamometro la forza necessaria per sollevare verticalmente un oggetto o per spostarlo lungo un piano orizzontale.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.7",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Esperimenti sui fenomeni fisici",
+   "text": "Effettuare misure dirette di volume di liquidi e misure indirette del volume di oggetti solidi immersi in liquidi.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.7.1",
+   "f": "indicazioni-2025-scienze",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "SCI25.7",
+   "domain": "Esperimenti sui fenomeni fisici",
+   "text": "Effettuare misure dirette di volume di liquidi",
+   "page": 132
+  },
+  {
+   "id": "SCI25.7.2",
+   "f": "indicazioni-2025-scienze",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "SCI25.7",
+   "domain": "Esperimenti sui fenomeni fisici",
+   "text": "e misure indirette del volume di oggetti solidi immersi in liquidi.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.8",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Esperimenti sui fenomeni fisici",
+   "text": "Osservare e descrivere il comportamento delle calamite su diversi materiali, riconoscendo le proprietà di attrazione e repulsione e di orientamento nello spazio.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.9",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Esperimenti sui fenomeni fisici",
+   "text": "Comprendere che il suono non è materia ma è il risultato di una vibrazione che si trasmette attraverso la materia, sperimentando la vibrazione delle corde di uno strumento musicale, parlando vicino a un palloncino gonfio o utilizzando diapason e bicchieri d’acqua per osservare come le vibrazioni producono suoni diversi.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.10",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Esperimenti sui fenomeni fisici",
+   "text": "Riconoscere la propagazione rettilinea della luce anche attraverso l’osservazione delle proprietà delle ombre.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.11",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Esseri viventi e corpo umano",
+   "text": "Riconoscere le principali caratteristiche dei viventi e le loro diverse modalità di vita.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.12",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Esseri viventi e corpo umano",
+   "text": "Descrivere le sensazioni corporee fondamentali (fame, sete, dolore, movimento, caldo, freddo) per riconoscere la complessità del proprio organismo e comprenderne il funzionamento.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.13",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Esseri viventi e corpo umano",
+   "text": "Riconoscere le parti principali del corpo umano, nei suoi diversi organi e apparati, con particolare attenzione agli organi di senso e alla loro funzione nella percezione dell’ambiente.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.13.1",
+   "f": "indicazioni-2025-scienze",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "SCI25.13",
+   "domain": "Esseri viventi e corpo umano",
+   "text": "Riconoscere le parti principali del corpo umano, nei suoi diversi organi e apparati,",
+   "page": 132
+  },
+  {
+   "id": "SCI25.13.2",
+   "f": "indicazioni-2025-scienze",
+   "kind": "content",
+   "grade": "1-3",
+   "parent": "SCI25.13",
+   "domain": "Esseri viventi e corpo umano",
+   "text": "con particolare attenzione agli organi di senso e alla loro funzione nella percezione dell’ambiente.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.14",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Esseri viventi e corpo umano",
+   "text": "Sviluppare abitudini alimentari e stili di vita sani e rispettosi della propria salute.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.15",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "SCI25",
+   "domain": "Scienza e ambiente",
+   "text": "Riflettere su come le proprie azioni influenzano l’ambiente, riconoscendo l’importanza di comportamenti responsabili a scuola e nella natura per la tutela degli ecosistemi.",
+   "page": 132
+  },
+  {
+   "id": "SCI25.C",
+   "f": "indicazioni-2025-scienze",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Scienze — competenze attese al termine della classe quinta"
+  },
+  {
+   "id": "SCI25.C1",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "SCI25.C",
+   "domain": "Osservare i fenomeni",
+   "text": "Osservare e interpretare i fenomeni naturali con curiosità scientifica, formulando domande, individuando relazioni tra grandezze misurabili e utilizzando un linguaggio appropriato.",
+   "page": 131
+  },
+  {
+   "id": "SCI25.C2",
+   "f": "indicazioni-2025-scienze",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "SCI25.C",
+   "domain": "Ecosistemi",
+   "text": "Comprendere la struttura e il funzionamento degli ecosistemi, riconoscendo le interazioni tra elementi naturali e tra uomo e ambiente, e sviluppando un atteggiamento di cura verso l’ambiente.",
+   "page": 131
+  },
+  {
+   "id": "TEC25",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "area",
+   "grade": "1-3",
+   "text": "Tecnologia — obiettivi specifici di apprendimento al termine della classe terza"
+  },
+  {
+   "id": "TEC25.1",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "TEC25",
+   "domain": "Vedere e osservare",
+   "text": "Osservare e classificare elementi artificiali presenti nell’ambiente scolastico e urbano.",
+   "page": 142
+  },
+  {
+   "id": "TEC25.2",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "TEC25",
+   "domain": "Vedere e osservare",
+   "text": "Descrivere e rappresentare (attraverso disegni, schemi o modellini) semplici processi di trasformazione dell’energia e dei materiali, riflettendo sugli effetti ambientali di tali trasformazioni.",
+   "page": 142
+  },
+  {
+   "id": "TEC25.3",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "TEC25",
+   "domain": "Prevedere e immaginare",
+   "text": "Ideare e costruire semplici modelli, descrivendo le fasi di realizzazione.",
+   "page": 142
+  },
+  {
+   "id": "TEC25.4",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "TEC25",
+   "domain": "Prevedere e immaginare",
+   "text": "Misurare grandezze ambientali (lunghezze, temperatura, luce) con strumenti semplici e registrare i dati.",
+   "page": 142
+  },
+  {
+   "id": "TEC25.5",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "TEC25",
+   "domain": "Intervenire e trasformare",
+   "text": "Effettuare prove e esperienze sulle proprietà dei materiali più comuni.",
+   "page": 142
+  },
+  {
+   "id": "TEC25.6",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "TEC25",
+   "domain": "Intervenire e trasformare",
+   "text": "Eseguire interventi di decorazione, riparazione e manutenzione del proprio corredo scolastico.",
+   "page": 142
+  },
+  {
+   "id": "TEC25.7",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "TEC25",
+   "domain": "Informatica",
+   "text": "Riconoscere la presenza delle tecnologie informatiche nella vita comune, comprendendo l’importanza di usarle rispettando gli altri e proteggendo i dati personali, sapendo identificare figure adulte di riferimento a cui rivolgersi in caso di situazioni problematiche.",
+   "page": 142
+  },
+  {
+   "id": "TEC25.8",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "TEC25",
+   "domain": "Informatica",
+   "text": "Creare, selezionare e usare semplici testi o disegni, usando strumenti informatici.",
+   "page": 142
+  },
+  {
+   "id": "TEC25.C",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Tecnologia — competenze attese al termine della classe quinta"
+  },
+  {
+   "id": "TEC25.C1",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "TEC25.C",
+   "domain": "Vedere e osservare",
+   "text": "Comprendere e spiegare il funzionamento di dispositivi tecnologici semplici e alcuni processi di trasformazione di risorse e di consumo di energia e il relativo impatto ambientale",
+   "page": 141
+  },
+  {
+   "id": "TEC25.C2",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "TEC25.C",
+   "domain": "Vedere e osservare",
+   "text": "Saper ricavare informazioni utili su proprietà e caratteristiche di beni o servizi leggendo etichette, volantini o altra documentazione tecnica e commerciale.",
+   "page": 141
+  },
+  {
+   "id": "TEC25.C3",
+   "f": "indicazioni-2025-tecnologia",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "TEC25.C",
+   "domain": "Vedere e osservare",
+   "text": "Orientarsi tra i diversi mezzi di comunicazione ed essere in grado di farne un uso adeguato a seconda delle diverse situazioni.",
+   "page": 141
+  },
+  {
+   "id": "MUS25",
+   "f": "indicazioni-2025-musica",
+   "kind": "area",
+   "grade": "1-3",
+   "text": "Musica — obiettivi specifici di apprendimento al termine della classe terza"
+  },
+  {
+   "id": "MUS25.1",
+   "f": "indicazioni-2025-musica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MUS25",
+   "domain": "Percezione, ascolto e analisi",
+   "text": "Ascoltare e riconoscere suoni diversi.",
+   "page": 148
+  },
+  {
+   "id": "MUS25.2",
+   "f": "indicazioni-2025-musica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MUS25",
+   "domain": "Percezione, ascolto e analisi",
+   "text": "Riconoscere e descrivere le caratteristiche dei suoni (altezza, intensità, durata, timbro).",
+   "page": 148
+  },
+  {
+   "id": "MUS25.3",
+   "f": "indicazioni-2025-musica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MUS25",
+   "domain": "Percezione, ascolto e analisi",
+   "text": "Ascoltare attivamente brani musicali e riconoscerne le principali proprietà e strutture.",
+   "page": 148
+  },
+  {
+   "id": "MUS25.4",
+   "f": "indicazioni-2025-musica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MUS25",
+   "domain": "Alfabetizzazione e grammatica musicale",
+   "text": "Introdurre prime forme di rappresentazione grafica della musica (partiture grafiche, notazioni analogiche e spontanee).",
+   "page": 148
+  },
+  {
+   "id": "MUS25.5",
+   "f": "indicazioni-2025-musica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MUS25",
+   "domain": "Creatività, esecuzione e interpretazione",
+   "text": "Creare semplici ritmi con voce, corpo e strumenti.",
+   "page": 149
+  },
+  {
+   "id": "MUS25.6",
+   "f": "indicazioni-2025-musica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MUS25",
+   "domain": "Creatività, esecuzione e interpretazione",
+   "text": "Partecipare al canto corale e a semplici attività di musica d’insieme.",
+   "page": 149
+  },
+  {
+   "id": "MUS25.7",
+   "f": "indicazioni-2025-musica",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MUS25",
+   "domain": "Ritmo, movimento ed espressione corporea",
+   "text": "Seguire il ritmo con il movimento del corpo.",
+   "page": 149
+  },
+  {
+   "id": "ART25",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "area",
+   "grade": "1-3",
+   "text": "Arte e immagine — obiettivi specifici di apprendimento al termine della classe terza"
+  },
+  {
+   "id": "ART25.1",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ART25",
+   "domain": "Espressività/Produzione",
+   "text": "Sperimentare la calligrafia di base (es. corsivo italiano) attraverso esercizi di motricità fine (es. tracciamento di lettere singole con pennarelli a punta calligrafica), per sviluppare un segno fluido e leggibile, integrando semplici motivi decorativi ispirati al patrimonio locale o a tradizioni diverse.",
+   "page": 162
+  },
+  {
+   "id": "ART25.2",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ART25",
+   "domain": "Espressività/Produzione",
+   "text": "Sperimentare tecniche di base (es. pastelli, tempera, collage) e materiali plastici (es. pasta di sale, plastiline) per creare piccoli elaborati.",
+   "page": 162
+  },
+  {
+   "id": "ART25.3",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ART25",
+   "domain": "Espressività/Produzione",
+   "text": "Disegnare forme semplici umane, animali, vegetali ed architettoniche (es. archi, colonne), anche fantastiche, per rappresentare oggetti o storie, con tratti definiti.",
+   "page": 162
+  },
+  {
+   "id": "ART25.4",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ART25",
+   "domain": "Espressività/Produzione",
+   "text": "Esercitare abilità manuali di base, come l’impugnatura della matita, per tracciare segni chiari e leggibili, in contesti inclusivi.",
+   "page": 162
+  },
+  {
+   "id": "ART25.5",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ART25",
+   "domain": "Espressività/Produzione",
+   "text": "Creare elaborati ispirandosi a opere artistiche locali, per coltivare la propria originalità attraverso tecniche semplici promuovendo consapevolezza storica ed identitaria.",
+   "page": 162
+  },
+  {
+   "id": "ART25.6",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ART25",
+   "domain": "Espressività/Produzione",
+   "text": "Assemblare o integrare negli elaborati piccoli oggetti, anche personali, per realizzare composizioni estetiche o narrative, descrittive o fantastiche.",
+   "page": 162
+  },
+  {
+   "id": "ART25.7",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ART25",
+   "domain": "Espressività/Produzione",
+   "text": "Utilizzare app di disegno accessibili o fotocamere di tablet per creare immagini statiche, animazioni in stop-motion o brevi video, integrando materiali analogici (es. disegni, modellazioni) per progetti narrativi che reinterpretano opere d’arte o patrimoni locali.",
+   "page": 162
+  },
+  {
+   "id": "ART25.8",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ART25",
+   "domain": "Comunicazione",
+   "text": "Usare colori, linee, forme e materiali per esprimere emozioni, idee personali e racconti, anche ispirandosi a immagini e registri espressivi desunti dall’arte, promuovendo così l’originalità dell’espressione personale.",
+   "page": 162
+  },
+  {
+   "id": "ART25.9",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ART25",
+   "domain": "Osservazione/Lettura",
+   "text": "Riconoscere semplici testi visivi e audiovisivi (es. dipinti, illustrazioni, cartoni animati), descrivendone gli elementi compositivi e formali principali (es. colori, forme, effetti di luce e ombra) e il contesto di base (es. cosa rappresentano, chi li ha creati), individuandone il codice comunicativo essenziale (es. colori per emozioni, forme per azioni).",
+   "page": 162
+  },
+  {
+   "id": "ART25.10",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ART25",
+   "domain": "Osservazione/Lettura",
+   "text": "Osservare un semplice oggetto illuminato da una singola fonte di luce (es. lampadina, sole) individuandone le principali ombre proprie e portate (riferendosi ad esempio al sole presente nel disegno spontaneo per introdurre alla percezione visiva del chiaroscuro).",
+   "page": 162
+  },
+  {
+   "id": "ART25.11",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ART25",
+   "domain": "Osservazione/Lettura",
+   "text": "Analizzare un dipinto, un’illustrazione o un cartone animato per descriverne elementi, colori e forme, individuandone il contesto espressivo e narrativo.",
+   "page": 162
+  },
+  {
+   "id": "ART25.12",
+   "f": "indicazioni-2025-arte-e-immagine",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "ART25",
+   "domain": "Analisi/Interpretazione/Comprensione",
+   "text": "Identificare opere o oggetti artistici e artigianali del proprio ambiente o di altre culture, nominandone le caratteristiche principali.",
+   "page": 163
+  },
+  {
+   "id": "MOT25",
+   "f": "indicazioni-2025-educazione-motoria",
+   "kind": "area",
+   "grade": "1-3",
+   "text": "Educazione motoria — obiettivi specifici di apprendimento al termine della classe terza"
+  },
+  {
+   "id": "MOT25.1",
+   "f": "indicazioni-2025-educazione-motoria",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MOT25",
+   "domain": "Dimensione degli stili di vita attivi e sani",
+   "text": "Partecipare alle differenti tipologie di attività motoria proposte.",
+   "page": 170
+  },
+  {
+   "id": "MOT25.2",
+   "f": "indicazioni-2025-educazione-motoria",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MOT25",
+   "domain": "Dimensione degli stili di vita attivi e sani",
+   "text": "Utilizzare in modo attivo i tempi scolastici dedicati alla ricreazione, alle pause e alle situazioni in cui è possibile muoversi.",
+   "page": 170
+  },
+  {
+   "id": "MOT25.3",
+   "f": "indicazioni-2025-educazione-motoria",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MOT25",
+   "domain": "Dimensione motoria",
+   "text": "Acquisire le abilità motorie fondamentali.",
+   "page": 170
+  },
+  {
+   "id": "MOT25.4",
+   "f": "indicazioni-2025-educazione-motoria",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MOT25",
+   "domain": "Dimensione motoria",
+   "text": "Esercitare abilità ed elementari tattiche praticabili nelle attività di gioco.",
+   "page": 170
+  },
+  {
+   "id": "MOT25.5",
+   "f": "indicazioni-2025-educazione-motoria",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MOT25",
+   "domain": "Dimensione motoria",
+   "text": "Assumere progressiva consapevolezza delle modalità espressive e comunicative del corpo.",
+   "page": 171
+  },
+  {
+   "id": "MOT25.6",
+   "f": "indicazioni-2025-educazione-motoria",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MOT25",
+   "domain": "Dimensione cognitiva",
+   "text": "Comprendere, ricordare e rispettare le regole delle attività proposte.",
+   "page": 171
+  },
+  {
+   "id": "MOT25.7",
+   "f": "indicazioni-2025-educazione-motoria",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MOT25",
+   "domain": "Dimensione cognitiva",
+   "text": "Strutturare una relazione positiva con l’ambiente di apprendimento.",
+   "page": 171
+  },
+  {
+   "id": "MOT25.8",
+   "f": "indicazioni-2025-educazione-motoria",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MOT25",
+   "domain": "Dimensione cognitiva",
+   "text": "Mettere in pratica i principì di una sana alimentazione.",
+   "page": 171
+  },
+  {
+   "id": "MOT25.9",
+   "f": "indicazioni-2025-educazione-motoria",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MOT25",
+   "domain": "Dimensione sociale",
+   "text": "Interagire in maniera collaborativa e rispettosa con tutti i compagni.",
+   "page": 171
+  },
+  {
+   "id": "MOT25.10",
+   "f": "indicazioni-2025-educazione-motoria",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MOT25",
+   "domain": "Dimensione emotivo-relazionale",
+   "text": "Manifestare e modulare le proprie emozioni.",
+   "page": 171
+  },
+  {
+   "id": "MOT25.11",
+   "f": "indicazioni-2025-educazione-motoria",
+   "kind": "standard",
+   "grade": "1-3",
+   "parent": "MOT25",
+   "domain": "Dimensione emotivo-relazionale",
+   "text": "Mostrare empatia per compagne e compagni.",
+   "page": 171
+  },
+  {
+   "id": "INF25.1",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "area",
+   "grade": "P",
+   "text": "Il sé e l’altro"
+  },
+  {
+   "id": "INF25.1.C1",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.1",
+   "text": "Sviluppare il processo di costruzione dell’identità personale, dell’autostima e del senso morale.",
+   "page": 58
+  },
+  {
+   "id": "INF25.1.C2",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.1",
+   "text": "Riconoscere e valorizzare la propria storia personale e familiare, nel rispetto dei propri vissuti personali e altrui e confrontandola con altre esperienze culturali per sviluppare una comprensione più ampia della società e delle sue tradizioni.",
+   "page": 58
+  },
+  {
+   "id": "INF25.1.C3",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.1",
+   "text": "Riflettere, confrontarsi e discutere di vari temi con i pari e con gli adulti, in reciprocità.",
+   "page": 59
+  },
+  {
+   "id": "INF25.1.C4",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.1",
+   "text": "Avere cura e rispetto di sé, degli altri e dell’ambiente, affrontando positivamente i conflitti e imparando a collaborare per la riuscita di un compito comune.",
+   "page": 59
+  },
+  {
+   "id": "INF25.1.O1",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.1",
+   "text": "Imparare a dare un nome alle proprie emozioni e ai propri stati d’animo e riconoscere quelli altrui.",
+   "page": 59
+  },
+  {
+   "id": "INF25.1.O2",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.1",
+   "text": "Ricercare le prime risposte, anche fantasiose e immaginarie, ai grandi interrogativi sulla vita e la morte, la gioia e il dolore a partire dalla narrazione e dalla condivisione delle proprie esperienze personali.",
+   "page": 59
+  },
+  {
+   "id": "INF25.1.O3",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.1",
+   "text": "Giocare in modo costruttivo e creativo con gli altri.",
+   "page": 59
+  },
+  {
+   "id": "INF25.1.O4",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.1",
+   "text": "Gestire i piccoli conflitti fra pari e con gli adulti.",
+   "page": 59
+  },
+  {
+   "id": "INF25.1.O5",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.1",
+   "text": "Orientarsi nelle prime generalizzazioni delle categorie di passato, presente e futuro.",
+   "page": 59
+  },
+  {
+   "id": "INF25.1.O6",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.1",
+   "text": "Riconoscere i principali segni della propria cultura e di quella espressa dalle varie formazioni sociali nel territorio di appartenenza.",
+   "page": 59
+  },
+  {
+   "id": "INF25.2",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "area",
+   "grade": "P",
+   "text": "Il corpo e il movimento"
+  },
+  {
+   "id": "INF25.2.C1",
+   "f": "indicazioni-2025-infanzia-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.2",
+   "text": "Maturare una prima consapevolezza della propria corporeità, nelle sue potenzialità espressive, comunicative ed artistiche.",
+   "page": 60
+  },
+  {
+   "id": "INF25.2.C2",
+   "f": "indicazioni-2025-infanzia-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.2",
+   "text": "Produrre gesti, condotte, sequenze motorie, psico-motorie e coreutiche, sotto forma di movimenti controllati e finalizzati svolti individualmente o in piccolo gruppo, in grado di rafforzare la propria identità personale e la propria autonomia, nel rispetto delle regole della buona convivenza civile.",
+   "page": 60
+  },
+  {
+   "id": "INF25.2.C3",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.2",
+   "text": "Orientarsi nello spazio, in relazione agli altri e all’ambiente.",
+   "page": 60
+  },
+  {
+   "id": "INF25.2.C4",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.2",
+   "text": "Sviluppare un corretto e completo schema corporeo.",
+   "page": 60
+  },
+  {
+   "id": "INF25.2.C5",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.2",
+   "text": "Assumere comportamenti e atteggiamenti rispettosi della propria salute e di quella altrui, avendo cura di sé e degli altri.",
+   "page": 60
+  },
+  {
+   "id": "INF25.2.O1",
+   "f": "indicazioni-2025-infanzia-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.2",
+   "text": "Sapersi esprimere e comunicare attraverso il corpo, per migliorare le capacità percettive, la propriocezione chinestesica, l’equilibrio e la conoscenza di sé, degli altri e dell’ambiente.",
+   "page": 61
+  },
+  {
+   "id": "INF25.2.O2",
+   "f": "indicazioni-2025-infanzia-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.2",
+   "text": "Sapersi orientare, muovere e coordinare con gli altri, provando gusto e piacere per il movimento fisico e coreutico.",
+   "page": 61
+  },
+  {
+   "id": "INF25.2.O3",
+   "f": "indicazioni-2025-infanzia-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.2",
+   "text": "Saper eseguire gesti e movimenti corporei (fino-motori e grosso-motori), attraverso esperienze ludiche, psico-motorie e coreutiche, valutandone il rischio e imparando a interagire con rispetto con gli altri.",
+   "page": 61
+  },
+  {
+   "id": "INF25.2.O4",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.2",
+   "text": "Conoscere il proprio corpo e le sue diverse componenti e attuare corrette pratiche quotidiane di cura di sé, di igiene, di alimentazione in vista di uno stile di vita sano e attivo, grazie a forme di apprendimento ludico e laboratoriale.",
+   "page": 61
+  },
+  {
+   "id": "INF25.2.O5",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.2",
+   "text": "Saper riconoscere le principali emozioni e sensazioni di benessere o malessere, per iniziare a gestirle in modo positivo in vista di una migliore crescita personale e delle relazioni con gli altri (famiglia, scuola, società).",
+   "page": 61
+  },
+  {
+   "id": "INF25.3",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "area",
+   "grade": "P",
+   "text": "Immagini, suoni, colori"
+  },
+  {
+   "id": "INF25.3.C1",
+   "f": "indicazioni-2025-infanzia-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.3",
+   "text": "Sapersi avvalere dei principali linguaggi espressivi (musicale, artistico, grafico-pittorico, plastico, audio-visivo, drammatico, ecc.) in diversi ambiti e modalità, a seconda dei propri talenti e potenzialità, anche attraverso l’utilizzo, mediato dall’insegnante, delle nuove tecnologie.",
+   "page": 62
+  },
+  {
+   "id": "INF25.3.C2",
+   "f": "indicazioni-2025-infanzia-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.3",
+   "text": "Dimostrare originalità, curiosità e spirito di iniziativa nella produzione artistica, sperimentando materiali, strumenti e tecniche creative, anche impiegando con la supervisione dell’insegnante quelli messi a disposizione dalla tecnologia.",
+   "page": 62
+  },
+  {
+   "id": "INF25.3.C3",
+   "f": "indicazioni-2025-infanzia-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.3",
+   "text": "Sviluppare ed esprimere interesse nei confronti della fruizione di opere artistiche di vario genere, maturando un proprio gusto estetico personale e un primo atteggiamento critico-riflessivo rispetto ai messaggi veicolati.",
+   "page": 62
+  },
+  {
+   "id": "INF25.3.C4",
+   "f": "indicazioni-2025-infanzia-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.3",
+   "text": "Familiarizzare con i primi alfabeti musicali e i simboli di notazione informale per codificare e riprodurre suoni, sviluppando sensibilità e interesse per il paesaggio sonoro e le opere musicali, a partire dalla scoperta che tutti i suoni originano dalla vibrazione di oggetti.",
+   "page": 62
+  },
+  {
+   "id": "INF25.3.O1",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.3",
+   "text": "Imparare a discriminare e a riconoscere i diversi stimoli sensoriali.",
+   "page": 62
+  },
+  {
+   "id": "INF25.3.O2",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.3",
+   "text": "Narrare le proprie esperienze o storie inventate, avvalendosi di diverse modalità comunicative non verbali (musica, drammatizzazione, disegno, pittura, fotografia, manipolazione, ecc.).",
+   "page": 62
+  },
+  {
+   "id": "INF25.3.O3",
+   "f": "indicazioni-2025-infanzia-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.3",
+   "text": "Realizzare piccole produzioni artistiche (manufatti, canti, musiche, danze, scenette teatrali, filmati, ecc.), sperimentando le varie possibilità di apprendimento offerte dal proprio corpo, dalla propria voce e da materiali di varia natura.",
+   "page": 62
+  },
+  {
+   "id": "INF25.3.O4",
+   "f": "indicazioni-2025-infanzia-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.3",
+   "text": "Partecipare ad esperienze di ascolto della musica, fruizione di opere d’arte e pratica coreutica, al fine di sviluppare primi interessi e gusti personali, anche sperimentando elementi musicali di base.",
+   "page": 62
+  },
+  {
+   "id": "INF25.3.O5",
+   "f": "indicazioni-2025-infanzia-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.3",
+   "text": "Esplorare i primi alfabeti artistici, grafico-pittorici, plastici, musicali e audiovisivi.",
+   "page": 62
+  },
+  {
+   "id": "INF25.4",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "area",
+   "grade": "P",
+   "text": "I discorsi e le parole"
+  },
+  {
+   "id": "INF25.4.C1",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.4",
+   "text": "Avvalersi della lingua italiana per produrre e comprendere semplici enunciati a partire dalle occasioni offerte dalla vita quotidiana.",
+   "page": 64
+  },
+  {
+   "id": "INF25.4.C2",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.4",
+   "text": "Ascoltare e narrare racconti, rielaborare contenuti e inventare storie.",
+   "page": 64
+  },
+  {
+   "id": "INF25.4.C3",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.4",
+   "text": "Giocare con la lingua attraverso rime, filastrocche, drammatizzazioni e invenzione di parole, riconoscendo analogie tra suoni e significati.",
+   "page": 64
+  },
+  {
+   "id": "INF25.4.C4",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.4",
+   "text": "Avere una prima consapevolezza dell’esistenza di lingue e culture differenti, a partire anche da prime esperienze di apprendimento di una seconda lingua.",
+   "page": 64
+  },
+  {
+   "id": "INF25.4.C5",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.4",
+   "text": "Esplorare e sperimentare il linguaggio scritto anche in forma creativa e fantasiosa.",
+   "page": 64
+  },
+  {
+   "id": "INF25.4.C6",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.4",
+   "text": "Sviluppare la coordinazione motoria e la manualità attraverso il disegno, la riproduzione di segni e simboli, esplorando forme di rappresentazione grafica.",
+   "page": 64
+  },
+  {
+   "id": "INF25.4.O1",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.4",
+   "text": "Saper utilizzare la lingua italiana in maniera appropriata, per comprendere parole e discorsi.",
+   "page": 64
+  },
+  {
+   "id": "INF25.4.O2",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.4",
+   "text": "Acquisire un patrimonio lessicale progressivamente più ricco ed esteso.",
+   "page": 64
+  },
+  {
+   "id": "INF25.4.O3",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.4",
+   "text": "Esprimere attraverso il linguaggio verbale i propri stati d’animo ed emozioni.",
+   "page": 64
+  },
+  {
+   "id": "INF25.4.O4",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.4",
+   "text": "Elaborare ipotesi circa i significati di parole sconosciute o inventate, cogliendo somiglianze e analogie tra suoni e significati.",
+   "page": 64
+  },
+  {
+   "id": "INF25.4.O5",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.4",
+   "text": "Familiarizzare con elementi di una lingua diversa dall’italiano.",
+   "page": 64
+  },
+  {
+   "id": "INF25.4.O6",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.4",
+   "text": "Incontrare e sperimentare prime forme di linguaggio scritto.",
+   "page": 64
+  },
+  {
+   "id": "INF25.5",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "area",
+   "grade": "P",
+   "text": "La conoscenza del mondo"
+  },
+  {
+   "id": "INF25.5.C1",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.5",
+   "text": "Saper osservare e scoprire le connessioni esistenti in fenomeni come il ciclo di vita, le stagioni, i principali cambiamenti negli organismi animali e vegetali, le modifiche degli ambienti artificiali, a partire da quelli osservati e conosciuti nella propria vita quotidiana.",
+   "page": 65
+  },
+  {
+   "id": "INF25.5.C2",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.5",
+   "text": "Saper collocare le proprie azioni nel tempo della giornata, della settimana e dell’anno.",
+   "page": 65
+  },
+  {
+   "id": "INF25.5.C3",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.5",
+   "text": "Sapersi muovere e collocare nello spazio in autonomia.",
+   "page": 66
+  },
+  {
+   "id": "INF25.5.C4",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.5",
+   "text": "Operare semplici attività di raggruppamento, ordine, misurazione, quantificazione, confronto.",
+   "page": 66
+  },
+  {
+   "id": "INF25.5.C5",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.5",
+   "text": "Saper riconoscere semplici forme geometriche in base a caratteristiche e proprietà.",
+   "page": 66
+  },
+  {
+   "id": "INF25.5.O1",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.5",
+   "text": "Osservare con attenzione il proprio corpo, gli organismi viventi, il loro ciclo di vita e il loro habitat, i fenomeni naturali e artificiali, per riconoscere e descrivere i principali processi di cambiamento e le relative proprietà.",
+   "page": 66
+  },
+  {
+   "id": "INF25.5.O2",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.5",
+   "text": "Riconoscere il susseguirsi dei giorni della settimana e delle stagioni dell’anno.",
+   "page": 66
+  },
+  {
+   "id": "INF25.5.O3",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.5",
+   "text": "Individuare la posizione delle persone e degli oggetti nello spazio, imparando ad utilizzare categorie come sopra/sotto, avanti/dietro, destra/sinistra, lontano/vicino, dentro/fuori, ecc.",
+   "page": 66
+  },
+  {
+   "id": "INF25.5.O4",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.5",
+   "text": "Osservare, descrivere, rappresentare e denominare semplici forme geometriche nello spazio e nel piano, facendo riferimento alle loro caratteristiche.",
+   "page": 66
+  },
+  {
+   "id": "INF25.5.O5",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "INF25.5",
+   "text": "Raggruppare, contare, ordinare, misurare e quantificare oggetti di vario genere, confrontandoli e classificandoli secondo differenti criteri condivisi.",
+   "page": 66
+  },
+  {
+   "id": "INF25.F",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "area",
+   "grade": "K",
+   "text": "Dalla scuola dell’infanzia alla scuola primaria"
+  },
+  {
+   "id": "INF25.F1",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "identificare e dare un nome alle emozioni e agli stati d’animo propri e altrui",
+   "page": 67
+  },
+  {
+   "id": "INF25.F2",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "saper trovare una prima risposta alle “grandi domande” sulla vita e sul mondo",
+   "page": 67
+  },
+  {
+   "id": "INF25.F3",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "aver cura e rispetto di sé, degli altri e dell’ambiente",
+   "page": 67
+  },
+  {
+   "id": "INF25.F4",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "mostrare autonomia nella gestione dei compiti affidati e curiosità nei confronti di proposte nuove e inaspettate (da realizzare individualmente o in piccolo gruppo)",
+   "page": 67
+  },
+  {
+   "id": "INF25.F5",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "partecipare alle diverse forme di vita comunitaria per maturare una prima sensibilizzazione alla cittadinanza",
+   "page": 67
+  },
+  {
+   "id": "INF25.F6",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "giocare in modo costruttivo e creativo e sapersi relazionare in modo positivo con i pari e con gli adulti",
+   "page": 67
+  },
+  {
+   "id": "INF25.F7",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "sapersi orientare nel tempo e riconoscere e valorizzare la propria storia personale e familiare (nel rispetto dei vissuti di ciascuno)",
+   "page": 67
+  },
+  {
+   "id": "INF25.F8",
+   "f": "indicazioni-2025-infanzia-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "sapersi orientare e coordinare nello spazio e produrre condotte motorie e coreutiche (individuali o in piccolo gruppo)",
+   "page": 67
+  },
+  {
+   "id": "INF25.F9",
+   "f": "indicazioni-2025-infanzia-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "possedere consapevolezza della propria corporeità, nelle sue molteplici potenzialità",
+   "page": 67
+  },
+  {
+   "id": "INF25.F10",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "aver maturato un corretto schema corporeo, nel rispetto della plasticità neuronale infantile",
+   "page": 67
+  },
+  {
+   "id": "INF25.F11",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "conoscere il corpo umano e le principali differenze fra i due sessi",
+   "page": 67
+  },
+  {
+   "id": "INF25.F12",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "riconoscere i segnali del proprio stato di salute",
+   "page": 67
+  },
+  {
+   "id": "INF25.F13",
+   "f": "indicazioni-2025-infanzia-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "mostrare interesse e originalità nella produzione artistica, avvalendosi di una pluralità di linguaggi (compresi quelli multimediali attraverso le tecnologie informatiche)",
+   "page": 67
+  },
+  {
+   "id": "INF25.F14",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "utilizzare il linguaggio orale per esprimersi, interagire con gli altri, raccontare e inventare storie, anche in modalità ludica e drammatizzata",
+   "page": 67
+  },
+  {
+   "id": "INF25.F15",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "possedere una prima consapevolezza dell’esistenza di lingue e culture diverse e aver familiarizzato con una seconda lingua",
+   "page": 67
+  },
+  {
+   "id": "INF25.F16",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "sperimentare il gesto grafico e il linguaggio scritto, anche in forma creativa e fantasiosa",
+   "page": 67
+  },
+  {
+   "id": "INF25.F17",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "saper operare semplici attività di raggruppamento, ordine, misurazione, quantificazione e confronto di oggetti",
+   "page": 67
+  },
+  {
+   "id": "INF25.F18",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "aver maturato competenze in ambito logico e procedurale",
+   "page": 67
+  },
+  {
+   "id": "INF25.F19",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "riconoscere i principali cambiamenti negli organismi animali e vegetali, del ciclo della vita e delle stagioni, a partire dall’osservazione e dall’esplorazione del proprio ambiente.",
+   "page": 67
+  },
+  {
+   "id": "INF25.F20",
+   "f": "indicazioni-2025-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "INF25.F",
+   "text": "Grande rilievo andrà riconosciuto anche allo sviluppo di competenze personali di attenzione, autocontrollo e ritenzione in memoria, empatia e consapevolezza fonologica (e metafonologica), considerate fondamentali per i futuri apprendimenti scolastici.",
+   "page": 67
+  },
+  {
+   "id": "CIV.C",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Costituzione"
+  },
+  {
+   "id": "CIV.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "traguardo",
+   "grade": "1-5",
+   "parent": "CIV.C",
+   "text": "Sviluppare atteggiamenti e adottare comportamenti fondati sul rispetto di ogni persona, sulla responsabilità individuale, sulla legalità, sulla consapevolezza della appartenenza ad una comunità, sulla partecipazione e sulla solidarietà, sostenuti dalla conoscenza della Carta costituzionale, della Carta dei Diritti fondamentali dell’Unione Europea e della Dichiarazione Internazionale dei Diritti umani."
+  },
+  {
+   "id": "CIV.1.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.1",
+   "domain": "Costituzione",
+   "text": "Conoscere i principi fondamentali della Costituzione e saperne individuare le implicazioni nella vita quotidiana e nelle relazioni con gli altri.",
+   "page": 10
+  },
+  {
+   "id": "CIV.1.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.1",
+   "domain": "Costituzione",
+   "text": "Individuare i diritti e i doveri che interessano la vita quotidiana di tutti i cittadini, anche dei più piccoli.",
+   "page": 10
+  },
+  {
+   "id": "CIV.1.3",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.1",
+   "domain": "Costituzione",
+   "text": "Condividere regole comunemente accettate.",
+   "page": 10
+  },
+  {
+   "id": "CIV.1.4",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.1",
+   "domain": "Costituzione",
+   "text": "Sviluppare la consapevolezza dell’appartenenza ad una comunità locale, nazionale ed europea.",
+   "page": 10
+  },
+  {
+   "id": "CIV.1.5",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.1",
+   "domain": "Costituzione",
+   "text": "Rispettare ogni persona, secondo il principio di uguaglianza e di non discriminazione di cui all’articolo 3 della Costituzione.",
+   "page": 10
+  },
+  {
+   "id": "CIV.1.6",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.1",
+   "domain": "Costituzione",
+   "text": "Riconoscere, evitare e contrastare forme di violenza e bullismo presenti nella comunità scolastica.",
+   "page": 10
+  },
+  {
+   "id": "CIV.1.7",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.1",
+   "domain": "Costituzione",
+   "text": "Curare gli ambienti, rispettare i beni pubblici e privati così come le forme di vita (piante, animali) che sono state affidate alla responsabilità delle classi.",
+   "page": 10
+  },
+  {
+   "id": "CIV.1.8",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.1",
+   "domain": "Costituzione",
+   "text": "Aiutare, singolarmente e in gruppo, coloro che presentino qualche difficoltà per favorire la collaborazione tra pari e l’inclusione di tutti.",
+   "page": 11
+  },
+  {
+   "id": "CIV.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "traguardo",
+   "grade": "1-5",
+   "parent": "CIV.C",
+   "text": "Interagire correttamente con le istituzioni nella vita quotidiana, nella partecipazione e nell’esercizio della cittadinanza attiva, a partire dalla conoscenza dell’organizzazione e delle funzioni dello Stato, dell’Unione europea, degli organismi internazionali, delle Regioni e delle Autonomie locali. Essere consapevoli dell’appartenenza ad una comunità, locale e nazionale."
+  },
+  {
+   "id": "CIV.2.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.2",
+   "domain": "Costituzione",
+   "text": "Conoscere l’ubicazione della sede comunale, gli organi e i servizi principali del Comune, le principali funzioni del Sindaco e della Giunta comunale, i principali servizi pubblici del proprio territorio e le loro funzioni essenziali.",
+   "page": 11
+  },
+  {
+   "id": "CIV.2.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.2",
+   "domain": "Costituzione",
+   "text": "Conoscere gli Organi principali dello Stato (Presidente della Repubblica, Camera dei deputati e Senato della Repubblica e loro Presidenti, Governo, Magistratura) e le funzioni essenziali.",
+   "page": 11
+  },
+  {
+   "id": "CIV.2.3",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.2",
+   "domain": "Costituzione",
+   "text": "Conoscere la storia della comunità locale, nazionale ed europea a partire dagli stemmi, dalle bandiere e dagli inni.",
+   "page": 11
+  },
+  {
+   "id": "CIV.2.4",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.2",
+   "domain": "Costituzione",
+   "text": "Conoscere il valore e il significato dell’appartenenza alla comunità nazionale.",
+   "page": 11
+  },
+  {
+   "id": "CIV.2.5",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.2",
+   "domain": "Costituzione",
+   "text": "Conoscere il significato di Patria.",
+   "page": 11
+  },
+  {
+   "id": "CIV.2.6",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.2",
+   "domain": "Costituzione",
+   "text": "Conoscere l’Unione Europea e l’ONU.",
+   "page": 11
+  },
+  {
+   "id": "CIV.2.7",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.2",
+   "domain": "Costituzione",
+   "text": "Conoscere il contenuto generale delle Dichiarazioni Internazionali dei diritti della persona e dell’infanzia.",
+   "page": 11
+  },
+  {
+   "id": "CIV.2.8",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.2",
+   "domain": "Costituzione",
+   "text": "Individuare alcuni dei diritti previsti nell’ambito della propria esperienza concreta.",
+   "page": 11
+  },
+  {
+   "id": "CIV.3",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "traguardo",
+   "grade": "1-5",
+   "parent": "CIV.C",
+   "text": "Rispettare le regole e le norme che governano la democrazia, la convivenza sociale e la vita quotidiana in famiglia, a scuola, nella comunità, al fine di comunicare e rapportarsi correttamente con gli altri, esercitare consapevolmente i propri diritti e doveri per contribuire al bene comune e al rispetto dei diritti delle persone."
+  },
+  {
+   "id": "CIV.3.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.3",
+   "domain": "Costituzione",
+   "text": "Conoscere ed applicare le regole vigenti in classe e nei vari ambienti della scuola (mensa, palestra, laboratori, cortili) e partecipare alla loro eventuale definizione o revisione.",
+   "page": 12
+  },
+  {
+   "id": "CIV.3.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.3",
+   "domain": "Costituzione",
+   "text": "Conoscere il principio di uguaglianza nella consapevolezza che le differenze possono rappresentare un valore quando non si trasformano in discriminazioni.",
+   "page": 12
+  },
+  {
+   "id": "CIV.3.3",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.3",
+   "domain": "Costituzione",
+   "text": "Conoscere i principali fattori di rischio dell’ambiente scolastico, adottare comportamenti idonei a salvaguardare la salute e la sicurezza proprie e altrui e contribuire a definire comportamenti di prevenzione dei rischi.",
+   "page": 12
+  },
+  {
+   "id": "CIV.3.4",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.3",
+   "domain": "Costituzione",
+   "text": "Conoscere e applicare le principali norme di circolazione stradale.",
+   "page": 12
+  },
+  {
+   "id": "CIV.4",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "traguardo",
+   "grade": "1-5",
+   "parent": "CIV.C",
+   "text": "Sviluppare atteggiamenti e comportamenti responsabili volti alla tutela della salute e del benessere psicofisico."
+  },
+  {
+   "id": "CIV.4.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.4",
+   "domain": "Costituzione",
+   "text": "Conoscere e attuare le principali regole per la cura della salute, della sicurezza e del benessere proprio e altrui, a casa, a scuola, nella comunità, dal punto di vista igienico-sanitario, alimentare, motorio, comportamentale.",
+   "page": 12
+  },
+  {
+   "id": "CIV.4.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.4",
+   "domain": "Costituzione",
+   "text": "Conoscere i rischi e gli effetti dannosi delle droghe.",
+   "page": 12
+  },
+  {
+   "id": "CIV.S",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Sviluppo economico e sostenibilità"
+  },
+  {
+   "id": "CIV.5",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "traguardo",
+   "grade": "1-5",
+   "parent": "CIV.S",
+   "text": "Comprendere l’importanza della crescita economica e del lavoro. Conoscere le cause dello sviluppo economico e sociale in Italia ed in Europa, le diverse attività economiche. Sviluppare atteggiamenti e comportamenti responsabili volti alla tutela dell’ambiente, del decoro urbano, degli ecosistemi e delle risorse naturali per una crescita economica rispettosa dell’ambiente e per la tutela della qualità della vita."
+  },
+  {
+   "id": "CIV.5.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.5",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Conoscere le condizioni della crescita economica.",
+   "page": 13
+  },
+  {
+   "id": "CIV.5.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.5",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Comprenderne l’importanza per il miglioramento della qualità della vita e ai fini della lotta alla povertà.",
+   "page": 13
+  },
+  {
+   "id": "CIV.5.3",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.5",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Individuare, con riferimento alla propria esperienza, ruoli, funzioni e aspetti essenziali che riguardano il lavoro delle persone con cui si entra in relazione, nella comunità scolastica e nella vita privata.",
+   "page": 13
+  },
+  {
+   "id": "CIV.5.4",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.5",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Riconoscere il valore del lavoro.",
+   "page": 13
+  },
+  {
+   "id": "CIV.5.5",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.5",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Conoscere, attraverso semplici ricerche, alcuni elementi dello sviluppo economico in Italia ed in Europa.",
+   "page": 13
+  },
+  {
+   "id": "CIV.5.6",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.5",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Riconoscere, a partire dagli ecosistemi del proprio territorio, le trasformazioni ambientali ed urbane dovute alle azioni dell’uomo;",
+   "page": 13
+  },
+  {
+   "id": "CIV.5.7",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.5",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "mettere in atto comportamenti alla propria portata che riducano l’impatto negativo delle attività quotidiane sull’ambiente e sul decoro urbano.",
+   "page": 13
+  },
+  {
+   "id": "CIV.5.8",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.5",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Individuare nel proprio territorio le strutture che tutelano i beni artistici, culturali e ambientali e proteggono gli animali, e conoscerne i principali servizi.",
+   "page": 13
+  },
+  {
+   "id": "CIV.5.9",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.5",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Analizzare, attraverso l’esplorazione e la ricerca all’interno del proprio comune, la qualità degli spazi verdi, e dei trasporti, il ciclo dei rifiuti, la salubrità dei luoghi pubblici.",
+   "page": 13
+  },
+  {
+   "id": "CIV.6",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "traguardo",
+   "grade": "1-5",
+   "parent": "CIV.S",
+   "text": "Comprendere le cause dei cambiamenti climatici, gli effetti sull’ambiente e i rischi legati all’azione dell’uomo sul territorio. Comprendere l’azione della Protezione civile nella prevenzione dei rischi ambientali."
+  },
+  {
+   "id": "CIV.6.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.6",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Conoscere ed attuare i comportamenti adeguati a varie condizioni di rischio (sismico, vulcanico, idrogeologico, climatico, …) anche in collaborazione con la Protezione civile.",
+   "page": 14
+  },
+  {
+   "id": "CIV.6.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.6",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Individuare alcune trasformazioni ambientali e gli effetti del cambiamento climatico.",
+   "page": 14
+  },
+  {
+   "id": "CIV.7",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "traguardo",
+   "grade": "1-5",
+   "parent": "CIV.S",
+   "text": "Maturare scelte e condotte di tutela dei beni materiali e immateriali."
+  },
+  {
+   "id": "CIV.7.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.7",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Identificare nel proprio ambiente di vita gli elementi che costituiscono il patrimonio artistico e culturale, materiale e immateriale, anche con riferimento alle tradizioni locali, ipotizzando semplici azioni per la salvaguardia e la valorizzazione.",
+   "page": 14
+  },
+  {
+   "id": "CIV.7.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.7",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Riconoscere, con riferimento all’esperienza, che alcune risorse naturali (acqua, alimenti…) sono limitate e ipotizzare comportamenti di uso responsabile, mettendo in atto quelli alla propria portata.",
+   "page": 14
+  },
+  {
+   "id": "CIV.8",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "traguardo",
+   "grade": "1-5",
+   "parent": "CIV.S",
+   "text": "Maturare scelte e condotte di tutela del risparmio e assicurativa nonché di pianificazione di percorsi previdenziali e di utilizzo responsabile delle risorse finanziarie."
+  },
+  {
+   "id": "CIV.8.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.8",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Conoscere e spiegare il valore, la funzione e le semplici regole di uso del denaro nella vita quotidiana.",
+   "page": 15
+  },
+  {
+   "id": "CIV.8.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.8",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Gestire e amministrare piccole disponibilità economiche, ideando semplici piani di spesa e di risparmio, individuando alcune forme di pagamento e di accantonamento.",
+   "page": 15
+  },
+  {
+   "id": "CIV.8.3",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.8",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Individuare e applicare nell’esperienza e in contesti quotidiani, i concetti economici di spesa, guadagno, ricavo, risparmio.",
+   "page": 15
+  },
+  {
+   "id": "CIV.8.4",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.8",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Riconoscere l’importanza e la funzione del denaro.",
+   "page": 15
+  },
+  {
+   "id": "CIV.9",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "traguardo",
+   "grade": "1-5",
+   "parent": "CIV.S",
+   "text": "Maturare scelte e condotte di contrasto all’illegalità."
+  },
+  {
+   "id": "CIV.9.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.9",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Conoscere le varie forme di criminalità, partendo dal rispetto delle regole che ogni comunità si dà per garantire la convivenza.",
+   "page": 15
+  },
+  {
+   "id": "CIV.9.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.9",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Conoscere la storia dei vari fenomeni mafiosi, nonché riflettere sulle misure di contrasto.",
+   "page": 15
+  },
+  {
+   "id": "CIV.9.3",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.9",
+   "domain": "Sviluppo economico e sostenibilità",
+   "text": "Conoscere il valore della legalità.",
+   "page": 15
+  },
+  {
+   "id": "CIV.D",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Cittadinanza digitale"
+  },
+  {
+   "id": "CIV.10",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "traguardo",
+   "grade": "1-5",
+   "parent": "CIV.D",
+   "text": "Sviluppare la capacità di accedere alle informazioni, alle fonti, ai contenuti digitali, in modo critico, responsabile e consapevole."
+  },
+  {
+   "id": "CIV.10.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.10",
+   "domain": "Cittadinanza digitale",
+   "text": "Ricercare in rete semplici informazioni, distinguendo dati veri e falsi.",
+   "page": 15
+  },
+  {
+   "id": "CIV.10.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.10",
+   "domain": "Cittadinanza digitale",
+   "text": "Utilizzare le tecnologie per elaborare semplici prodotti digitali.",
+   "page": 15
+  },
+  {
+   "id": "CIV.10.3",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.10",
+   "domain": "Cittadinanza digitale",
+   "text": "Riconoscere semplici fonti di informazioni digitali.",
+   "page": 15
+  },
+  {
+   "id": "CIV.11",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "traguardo",
+   "grade": "1-5",
+   "parent": "CIV.D",
+   "text": "Interagire con gli altri attraverso le tecnologie digitali consentite, individuando forme di comunicazione adeguate ai diversi contesti di relazione, adottando e rispettando le regole comportamentali proprie di ciascun contesto comunicativo."
+  },
+  {
+   "id": "CIV.11.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.11",
+   "domain": "Cittadinanza digitale",
+   "text": "Interagire con strumenti di comunicazione digitale, quali tablet e computer.",
+   "page": 16
+  },
+  {
+   "id": "CIV.11.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.11",
+   "domain": "Cittadinanza digitale",
+   "text": "Conoscere e applicare semplici regole per l’utilizzo corretto di strumenti di comunicazione digitale, quali tablet e computer.",
+   "page": 16
+  },
+  {
+   "id": "CIV.11.3",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.11",
+   "domain": "Cittadinanza digitale",
+   "text": "Conoscere e applicare le principali regole di partecipazione alle classi virtuali e alle piattaforme didattiche.",
+   "page": 16
+  },
+  {
+   "id": "CIV.12",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "traguardo",
+   "grade": "1-5",
+   "parent": "CIV.D",
+   "text": "Gestire l'identità digitale e i dati della rete, salvaguardando la propria e altrui sicurezza negli ambienti digitali, evitando minacce per la salute e il benessere fisico e psicologico di sé e degli altri."
+  },
+  {
+   "id": "CIV.12.1",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.12",
+   "domain": "Cittadinanza digitale",
+   "text": "Conoscere il significato di identità e di informazioni personali in semplici contesti digitali di uso quotidiano.",
+   "page": 16
+  },
+  {
+   "id": "CIV.12.2",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.12",
+   "domain": "Cittadinanza digitale",
+   "text": "Conoscere i rischi connessi con l’utilizzo degli strumenti digitali in termini di sicurezza personale.",
+   "page": 16
+  },
+  {
+   "id": "CIV.12.3",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.12",
+   "domain": "Cittadinanza digitale",
+   "text": "Conoscere semplici modalità per evitare rischi per la salute e minacce al benessere psico-fisico quando si utilizzano le tecnologie digitali.",
+   "page": 16
+  },
+  {
+   "id": "CIV.12.4",
+   "f": "linee-guida-2024-educazione-civica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "CIV.12",
+   "domain": "Cittadinanza digitale",
+   "text": "Riconoscere, evitare e contrastare le varie forme di bullismo e cyberbullismo.",
+   "page": 16
+  },
+  {
+   "id": "CIVI",
+   "f": "linee-guida-2024-educazione-civica-infanzia",
+   "kind": "area",
+   "grade": "K",
+   "text": "L’educazione civica per la scuola dell’infanzia"
+  },
+  {
+   "id": "CIVI.1",
+   "f": "linee-guida-2024-educazione-civica-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "CIVI",
+   "text": "Ha un positivo rapporto con la propria corporeità, è consapevole dell’importanza di un’alimentazione sana e naturale, dell’attività motoria, dell’igiene personale per la cura della propria salute.",
+   "page": 9
+  },
+  {
+   "id": "CIVI.2",
+   "f": "linee-guida-2024-educazione-civica-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "CIVI",
+   "text": "È attento alla propria sicurezza e assume comportamenti rispettosi delle regole e delle norme, nella scuola, negli ambienti esterni, per strada (ad esempio, conosce e rispetta i colori del semaforo, utilizza in modo corretto il marciapiede e le strisce pedonali).",
+   "page": 9
+  },
+  {
+   "id": "CIVI.3",
+   "f": "linee-guida-2024-educazione-civica-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "CIVI",
+   "text": "Riconosce ed esprime emozioni, sentimenti e pensieri; è consapevole che anche gli altri provano emozioni, sentimenti e pensieri, cerca di capirli e rispettarli.",
+   "page": 9
+  },
+  {
+   "id": "CIVI.4",
+   "f": "linee-guida-2024-educazione-civica-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "CIVI",
+   "text": "Riconosce e rispetta le diversità individuali, apprezzando la ricchezza di cui ciascuna persona è portatrice.",
+   "page": 9
+  },
+  {
+   "id": "CIVI.5",
+   "f": "linee-guida-2024-educazione-civica-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "CIVI",
+   "text": "Inizia a riconoscere che i contesti pubblici e privati sono governati da regole e limiti che tutti sono tenuti a rispettare; collabora con gli altri al raggiungimento di uno scopo comune, accetta che gli altri abbiano punti di vista diversi dal suo e gestisce positivamente piccoli conflitti.",
+   "page": 9
+  },
+  {
+   "id": "CIVI.6",
+   "f": "linee-guida-2024-educazione-civica-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "CIVI",
+   "text": "Assume e porta avanti compiti e ruoli all’interno della sezione e della scuola, anche mettendosi al servizio degli altri.",
+   "page": 9
+  },
+  {
+   "id": "CIVI.7",
+   "f": "linee-guida-2024-educazione-civica-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "CIVI",
+   "text": "È capace di cogliere i principali segni che contraddistinguono la cultura della comunità di appartenenza e i ruoli sociali, conosce aspetti fondamentali del proprio territorio.",
+   "page": 9
+  },
+  {
+   "id": "CIVI.8",
+   "f": "linee-guida-2024-educazione-civica-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "CIVI",
+   "text": "Assume comportamenti rispettosi e di cura verso gli animali, l’ambiente naturale, il patrimonio artistico e culturale.",
+   "page": 9
+  },
+  {
+   "id": "CIVI.9",
+   "f": "linee-guida-2024-educazione-civica-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "CIVI",
+   "text": "Sperimenta, attraverso il gioco, i concetti di scambio, baratto, compravendita, ha una prima consapevolezza del fatto che i beni e il lavoro hanno un valore; coglie l’importanza del risparmio e compie le prime valutazioni sulle corrette modalità di gestione del denaro.",
+   "page": 9
+  },
+  {
+   "id": "CIVI.10",
+   "f": "linee-guida-2024-educazione-civica-infanzia",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "CIVI",
+   "text": "Sa che da un utilizzo improprio dei dispositivi digitali possono derivare rischi e pericoli e che, in caso di necessità, deve rivolgersi ai genitori o agli insegnanti.",
+   "page": 9
+  },
+  {
+   "id": "ITA.T",
+   "f": "indicazioni-2012-italiano-traguardi",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Italiano — traguardi per lo sviluppo delle competenze al termine della scuola primaria"
+  },
+  {
+   "id": "ITA.T1",
+   "f": "indicazioni-2012-italiano-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA.T",
+   "domain": "Lettura",
+   "text": "Utilizza abilità funzionali allo studio: individua nei testi scritti informazioni utili per l’apprendimento di un argomento dato e le mette in relazione; le sintetizza, in funzione anche dell’esposizione orale; acquisisce un primo nucleo di terminologia specifica."
+  },
+  {
+   "id": "ITA.T2",
+   "f": "indicazioni-2012-italiano-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA.T",
+   "domain": "Lettura",
+   "text": "Legge testi di vario genere facenti parte della letteratura per l’infanzia, sia a voce alta sia in lettura silenziosa e autonoma e formula su di essi giudizi personali."
+  },
+  {
+   "id": "ITA.T3",
+   "f": "indicazioni-2012-italiano-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA.T",
+   "domain": "Scrittura",
+   "text": "rielabora testi parafrasandoli, completandoli, trasformandoli."
+  },
+  {
+   "id": "ITA.T4",
+   "f": "indicazioni-2012-italiano-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA.T",
+   "domain": "Riflessione sulla lingua",
+   "text": "È consapevole che nella comunicazione sono usate varietà diverse di lingua e lingue differenti (plurilinguismo)."
+  },
+  {
+   "id": "ITA.T5",
+   "f": "indicazioni-2012-italiano-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ITA.T",
+   "domain": "Riflessione sulla lingua",
+   "text": "Padroneggia e applica in situazioni diverse le conoscenze fondamentali relative all’organizzazione logico-sintattica della frase semplice, alle parti del discorso (o categorie lessicali) e ai principali connettivi."
+  },
+  {
+   "id": "STO.T",
+   "f": "indicazioni-2012-storia-traguardi",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Storia — traguardi per lo sviluppo delle competenze al termine della scuola primaria"
+  },
+  {
+   "id": "STO.T1",
+   "f": "indicazioni-2012-storia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "STO.T",
+   "domain": "Il passato nel territorio",
+   "text": "Riconosce e esplora in modo via via più approfondito le tracce storiche presenti nel territorio e comprende l’importanza del patrimonio artistico e culturale."
+  },
+  {
+   "id": "STO.T2",
+   "f": "indicazioni-2012-storia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "STO.T",
+   "domain": "Società e civiltà",
+   "text": "Comprende avvenimenti, fatti e fenomeni delle società e civiltà che hanno caratterizzato la storia dell’umanità dal paleolitico alla fine del mondo antico con possibilità di apertura e di confronto con la contemporaneità."
+  },
+  {
+   "id": "GEO.T",
+   "f": "indicazioni-2012-geografia-traguardi",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Geografia — traguardi per lo sviluppo delle competenze al termine della scuola primaria"
+  },
+  {
+   "id": "GEO.T1",
+   "f": "indicazioni-2012-geografia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "GEO.T",
+   "domain": "Orientamento",
+   "text": "L’alunno si orienta nello spazio circostante e sulle carte geografiche, utilizzando riferimenti topologici e punti cardinali."
+  },
+  {
+   "id": "GEO.T2",
+   "f": "indicazioni-2012-geografia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "GEO.T",
+   "domain": "Linguaggio della geo-graficità",
+   "text": "Utilizza il linguaggio della geo-graficità per interpretare carte geografiche e globo terrestre, realizzare semplici schizzi cartografici e carte tematiche, progettare percorsi e itinerari di viaggio."
+  },
+  {
+   "id": "GEO.T3",
+   "f": "indicazioni-2012-geografia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "GEO.T",
+   "domain": "Paesaggio",
+   "text": "Riconosce e denomina i principali “oggetti” geografici fisici (fiumi, monti, pianure, coste, colline, laghi, mari, oceani, ecc.)"
+  },
+  {
+   "id": "GEO.T4",
+   "f": "indicazioni-2012-geografia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "GEO.T",
+   "domain": "Paesaggio",
+   "text": "Individua i caratteri che connotano i paesaggi (di montagna, collina, pianura, vulcanici, ecc.) con particolare attenzione a quelli italiani, e individua analogie e differenze con i principali paesaggi europei e di altri continenti."
+  },
+  {
+   "id": "MAT.T",
+   "f": "indicazioni-2012-matematica-traguardi",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Matematica — traguardi per lo sviluppo delle competenze al termine della scuola primaria"
+  },
+  {
+   "id": "MAT.T1",
+   "f": "indicazioni-2012-matematica-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MAT.T",
+   "domain": "Problemi e ragionamento",
+   "text": "Legge e comprende testi che coinvolgono aspetti logici e matematici."
+  },
+  {
+   "id": "MAT.T2",
+   "f": "indicazioni-2012-matematica-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MAT.T",
+   "domain": "Problemi e ragionamento",
+   "text": "Riesce a risolvere facili problemi in tutti gli ambiti di contenuto, mantenendo il controllo sia sul processo risolutivo, sia sui risultati."
+  },
+  {
+   "id": "MAT.T3",
+   "f": "indicazioni-2012-matematica-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MAT.T",
+   "domain": "Problemi e ragionamento",
+   "text": "Descrive il procedimento seguito e riconosce strategie di soluzione diverse dalla propria."
+  },
+  {
+   "id": "MAT.T4",
+   "f": "indicazioni-2012-matematica-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MAT.T",
+   "domain": "Problemi e ragionamento",
+   "text": "Costruisce ragionamenti formulando ipotesi, sostenendo le proprie idee e confrontandosi con il punto di vista di altri."
+  },
+  {
+   "id": "MAT.T5",
+   "f": "indicazioni-2012-matematica-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MAT.T",
+   "domain": "Numeri",
+   "text": "Riconosce e utilizza rappresentazioni diverse di oggetti matematici (numeri decimali, frazioni, percentuali, scale di riduzione, ...)."
+  },
+  {
+   "id": "MAT.T6",
+   "f": "indicazioni-2012-matematica-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MAT.T",
+   "domain": "Problemi e ragionamento",
+   "text": "Sviluppa un atteggiamento positivo rispetto alla matematica, attraverso esperienze significative, che gli hanno fatto intuire come gli strumenti matematici che ha imparato ad utilizzare siano utili per operare nella realtà."
+  },
+  {
+   "id": "SCI.T",
+   "f": "indicazioni-2012-scienze-traguardi",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Scienze — traguardi per lo sviluppo delle competenze al termine della scuola primaria"
+  },
+  {
+   "id": "SCI.T1",
+   "f": "indicazioni-2012-scienze-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "SCI.T",
+   "domain": "Osservare e sperimentare",
+   "text": "L’alunno sviluppa atteggiamenti di curiosità e modi di guardare il mondo che lo stimolano a cercare spiegazioni di quello che vede succedere."
+  },
+  {
+   "id": "SCI.T2",
+   "f": "indicazioni-2012-scienze-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "SCI.T",
+   "domain": "Osservare e sperimentare",
+   "text": "Esplora i fenomeni con un approccio scientifico: con l’aiuto dell’insegnante, dei compagni, in modo autonomo, osserva e descrive lo svolgersi dei fatti, formula domande, anche sulla base di ipotesi personali, propone e realizza semplici esperimenti."
+  },
+  {
+   "id": "SCI.T3",
+   "f": "indicazioni-2012-scienze-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "SCI.T",
+   "domain": "Osservare e sperimentare",
+   "text": "Individua nei fenomeni somiglianze e differenze, fa misurazioni, registra dati significativi, identifica relazioni spazio/temporali."
+  },
+  {
+   "id": "SCI.T4",
+   "f": "indicazioni-2012-scienze-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "SCI.T",
+   "domain": "Osservare e sperimentare",
+   "text": "Individua aspetti quantitativi e qualitativi nei fenomeni, produce rappresentazioni grafiche e schemi di livello adeguato, elabora semplici modelli."
+  },
+  {
+   "id": "SCI.T5",
+   "f": "indicazioni-2012-scienze-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "SCI.T",
+   "domain": "L’uomo, i viventi e l’ambiente",
+   "text": "Riconosce le principali caratteristiche e i modi di vivere di organismi animali e vegetali."
+  },
+  {
+   "id": "SCI.T6",
+   "f": "indicazioni-2012-scienze-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "SCI.T",
+   "domain": "L’uomo, i viventi e l’ambiente",
+   "text": "Ha consapevolezza della struttura e dello sviluppo del proprio corpo, nei suoi diversi organi e apparati, ne riconosce e descrive il funzionamento, utilizzando modelli intuitivi ed ha cura della sua salute."
+  },
+  {
+   "id": "SCI.T7",
+   "f": "indicazioni-2012-scienze-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "SCI.T",
+   "domain": "L’uomo, i viventi e l’ambiente",
+   "text": "Ha atteggiamenti di cura verso l’ambiente scolastico che condivide con gli altri; rispetta e apprezza il valore dell’ambiente sociale e naturale."
+  },
+  {
+   "id": "SCI.T8",
+   "f": "indicazioni-2012-scienze-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "SCI.T",
+   "domain": "Osservare e sperimentare",
+   "text": "Espone in forma chiara ciò che ha sperimentato, utilizzando un linguaggio appropriato."
+  },
+  {
+   "id": "SCI.T9",
+   "f": "indicazioni-2012-scienze-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "SCI.T",
+   "domain": "Osservare e sperimentare",
+   "text": "Trova da varie fonti (libri, internet, discorsi degli adulti, ecc.) informazioni e spiegazioni sui problemi che lo interessano."
+  },
+  {
+   "id": "TEC.T",
+   "f": "indicazioni-2012-tecnologia-traguardi",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Tecnologia — traguardi per lo sviluppo delle competenze al termine della scuola primaria"
+  },
+  {
+   "id": "TEC.T1",
+   "f": "indicazioni-2012-tecnologia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "TEC.T",
+   "text": "L’alunno riconosce e identifica nell’ambiente che lo circonda elementi e fenomeni di tipo artificiale."
+  },
+  {
+   "id": "TEC.T2",
+   "f": "indicazioni-2012-tecnologia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "TEC.T",
+   "text": "È a conoscenza di alcuni processi di trasformazione di risorse e di consumo di energia, e del relativo impatto ambientale."
+  },
+  {
+   "id": "TEC.T3",
+   "f": "indicazioni-2012-tecnologia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "TEC.T",
+   "text": "Conosce e utilizza semplici oggetti e strumenti di uso quotidiano ed è in grado di descriverne la funzione principale e la struttura e di spiegarne il funzionamento."
+  },
+  {
+   "id": "TEC.T4",
+   "f": "indicazioni-2012-tecnologia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "TEC.T",
+   "text": "Sa ricavare informazioni utili su proprietà e caratteristiche di beni o servizi leggendo etichette, volantini o altra documentazione tecnica e commerciale."
+  },
+  {
+   "id": "TEC.T5",
+   "f": "indicazioni-2012-tecnologia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "TEC.T",
+   "text": "Si orienta tra i diversi mezzi di comunicazione ed è in grado di farne un uso adeguato a seconda delle diverse situazioni."
+  },
+  {
+   "id": "TEC.T6",
+   "f": "indicazioni-2012-tecnologia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "TEC.T",
+   "text": "Produce semplici modelli o rappresentazioni grafiche del proprio operato utilizzando elementi del disegno tecnico o strumenti multimediali."
+  },
+  {
+   "id": "TEC.T7",
+   "f": "indicazioni-2012-tecnologia-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "TEC.T",
+   "text": "Inizia a riconoscere in modo critico le caratteristiche, le funzioni e i limiti della tecnologia attuale."
+  },
+  {
+   "id": "ART.T",
+   "f": "indicazioni-2012-arte-e-immagine-traguardi",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Arte e immagine — traguardi per lo sviluppo delle competenze al termine della scuola primaria"
+  },
+  {
+   "id": "ART.T1",
+   "f": "indicazioni-2012-arte-e-immagine-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ART.T",
+   "text": "L’alunno utilizza le conoscenze e le abilità relative al linguaggio visivo per produrre varie tipologie di testi visivi (espressivi, narrativi, rappresentativi e comunicativi) e rielaborare in modo creativo le immagini con molteplici tecniche, materiali e strumenti (grafico-espressivi, pittorici e plastici, ma anche audiovisivi e multimediali)."
+  },
+  {
+   "id": "ART.T2",
+   "f": "indicazioni-2012-arte-e-immagine-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ART.T",
+   "text": "È in grado di osservare, esplorare, descrivere e leggere immagini (opere d’arte, fotografie, manifesti, fumetti, ecc) e messaggi multimediali (spot, brevi filmati, videoclip, ecc.)"
+  },
+  {
+   "id": "ART.T3",
+   "f": "indicazioni-2012-arte-e-immagine-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ART.T",
+   "text": "Individua i principali aspetti formali dell’opera d’arte; apprezza le opere artistiche e artigianali provenienti da culture diverse dalla propria."
+  },
+  {
+   "id": "ART.T4",
+   "f": "indicazioni-2012-arte-e-immagine-traguardi",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "ART.T",
+   "text": "Conosce i principali beni artistico-culturali presenti nel proprio territorio e manifesta sensibilità e rispetto per la loro salvaguardia."
+  },
+  {
+   "id": "MUS.T",
+   "f": "indicazioni-2012-musica",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Musica — traguardi per lo sviluppo delle competenze al termine della scuola primaria"
+  },
+  {
+   "id": "MUS.T1",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MUS.T",
+   "text": "L’alunno esplora, discrimina ed elabora eventi sonori dal punto di vista qualitativo, spaziale e in riferimento alla loro fonte."
+  },
+  {
+   "id": "MUS.T2",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MUS.T",
+   "text": "Esplora diverse possibilità espressive della voce, di oggetti sonori e strumenti musicali, imparando ad ascoltare se stesso e gli altri; fa uso di forme di notazione analogiche o codificate."
+  },
+  {
+   "id": "MUS.T3",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MUS.T",
+   "text": "Articola combinazioni timbriche, ritmiche e melodiche, applicando schemi elementari; le esegue con la voce, il corpo e gli strumenti, ivi compresi quelli della tecnologia informatica."
+  },
+  {
+   "id": "MUS.T4",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MUS.T",
+   "text": "Improvvisa liberamente e in modo creativo, imparando gradualmente a dominare tecniche e materiali, suoni e silenzi."
+  },
+  {
+   "id": "MUS.T5",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MUS.T",
+   "text": "Esegue, da solo e in gruppo, semplici brani vocali o strumentali, appartenenti a generi e culture differenti, utilizzando anche strumenti didattici e auto-costruiti."
+  },
+  {
+   "id": "MUS.T6",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MUS.T",
+   "text": "Riconosce gli elementi costitutivi di un semplice brano musicale, utilizzandoli nella pratica."
+  },
+  {
+   "id": "MUS.T7",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "MUS.T",
+   "text": "Ascolta, interpreta e descrive brani musicali di diverso genere."
+  },
+  {
+   "id": "MUS.5",
+   "f": "indicazioni-2012-musica",
+   "kind": "area",
+   "grade": "4-5",
+   "text": "Musica — obiettivi di apprendimento al termine della classe quinta della scuola primaria"
+  },
+  {
+   "id": "MUS.5.1",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "MUS.5",
+   "text": "Utilizzare voce, strumenti e nuove tecnologie sonore in modo creativo e consapevole, ampliando con gradualità le proprie capacità di invenzione e improvvisazione."
+  },
+  {
+   "id": "MUS.5.2",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "MUS.5",
+   "text": "Eseguire collettivamente e individualmente brani vocali/strumentali anche polifonici, curando l’intonazione, l’espressività e l’interpretazione."
+  },
+  {
+   "id": "MUS.5.3",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "MUS.5",
+   "text": "Valutare aspetti funzionali ed estetici in brani musicali di vario genere e stile, in relazione al riconoscimento di culture, di tempi e luoghi diversi."
+  },
+  {
+   "id": "MUS.5.4",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "MUS.5",
+   "text": "Riconoscere e classificare gli elementi costitutivi basilari del linguaggio musicale all’interno di brani di vario genere e provenienza."
+  },
+  {
+   "id": "MUS.5.5",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "MUS.5",
+   "text": "Rappresentare gli elementi basilari di brani musicali e di eventi sonori attraverso sistemi simbolici convenzionali e non convenzionali."
+  },
+  {
+   "id": "MUS.5.6",
+   "f": "indicazioni-2012-musica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "MUS.5",
+   "text": "Riconoscere gli usi, le funzioni e i contesti della musica e dei suoni nella realtà multimediale (cinema, televisione, computer)."
+  },
+  {
+   "id": "EDF.T",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Educazione fisica — traguardi per lo sviluppo delle competenze al termine della scuola primaria"
+  },
+  {
+   "id": "EDF.T1",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EDF.T",
+   "text": "L’alunno acquisisce consapevolezza di sé attraverso la percezione del proprio corpo e la padronanza degli schemi motori e posturali nel continuo adattamento alle variabili spaziali e temporali contingenti."
+  },
+  {
+   "id": "EDF.T2",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EDF.T",
+   "text": "Utilizza il linguaggio corporeo e motorio per comunicare ed esprimere i propri stati d’animo, anche attraverso la drammatizzazione e le esperienze ritmico-musicali e coreutiche."
+  },
+  {
+   "id": "EDF.T3",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EDF.T",
+   "text": "Sperimenta una pluralità di esperienze che permettono di maturare competenze di giocosport anche come orientamento alla futura pratica sportiva."
+  },
+  {
+   "id": "EDF.T4",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EDF.T",
+   "text": "Sperimenta, in forma semplificata e progressivamente sempre più complessa, diverse gestualità tecniche."
+  },
+  {
+   "id": "EDF.T5",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EDF.T",
+   "text": "Agisce rispettando i criteri base di sicurezza per sé e per gli altri, sia nel movimento che nell’uso degli attrezzi e trasferisce tale competenza nell’ambiente scolastico ed extrascolastico."
+  },
+  {
+   "id": "EDF.T6",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EDF.T",
+   "text": "Riconosce alcuni essenziali principi relativi al proprio benessere psico-fisico legati alla cura del proprio corpo, a un corretto regime alimentare e alla prevenzione dell’uso di sostanze che inducono dipendenza."
+  },
+  {
+   "id": "EDF.T7",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EDF.T",
+   "text": "Comprende, all’interno delle varie occasioni di gioco e di sport, il valore delle regole e l’importanza di rispettarle."
+  },
+  {
+   "id": "EDF.5",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "area",
+   "grade": "4-5",
+   "text": "Educazione fisica — obiettivi di apprendimento al termine della classe quinta della scuola primaria"
+  },
+  {
+   "id": "EDF.5.1",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "EDF.5",
+   "text": "Coordinare e utilizzare diversi schemi motori combinati tra loro inizialmente in forma successiva e poi in forma simultanea (correre / saltare, afferrare / lanciare, ecc)."
+  },
+  {
+   "id": "EDF.5.2",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "EDF.5",
+   "text": "Riconoscere e valutare traiettorie, distanze, ritmi esecutivi e successioni temporali delle azioni motorie, sapendo organizzare il proprio movimento nello spazio in relazione a sé, agli oggetti, agli altri."
+  },
+  {
+   "id": "EDF.5.3",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "EDF.5",
+   "text": "Utilizzare in forma originale e creativa modalità espressive e corporee anche attraverso forme di drammatizzazione e danza, sapendo trasmettere nel contempo contenuti emozionali."
+  },
+  {
+   "id": "EDF.5.4",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "EDF.5",
+   "text": "Elaborare ed eseguire semplici sequenze di movimento o semplici coreografie individuali e collettive."
+  },
+  {
+   "id": "EDF.5.5",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "EDF.5",
+   "text": "Conoscere e applicare correttamente modalità esecutive di diverse proposte di giocosport."
+  },
+  {
+   "id": "EDF.5.6",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "EDF.5",
+   "text": "Saper utilizzare numerosi giochi derivanti dalla tradizione popolare applicandone indicazioni e regole."
+  },
+  {
+   "id": "EDF.5.7",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "EDF.5",
+   "text": "Partecipare attivamente alle varie forme di gioco , organizzate anche in forma di gara, collaborando con gli altri."
+  },
+  {
+   "id": "EDF.5.8",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "EDF.5",
+   "text": "Rispettare le regole nella competizione sportiva; saper accettare la sconfitta con equilibrio, e vivere la vittoria esprimendo rispetto nei confronti dei perdenti, accettando le diversità, manifestando senso di responsabilità."
+  },
+  {
+   "id": "EDF.5.9",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "EDF.5",
+   "text": "Assumere comportamenti adeguati per la prevenzione degli infortuni e per la sicurezza nei vari ambienti di vita."
+  },
+  {
+   "id": "EDF.5.10",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "EDF.5",
+   "text": "Riconoscere il rapporto tra alimentazione, ed esercizio fisico in relazione a sani stili di vita."
+  },
+  {
+   "id": "EDF.5.11",
+   "f": "indicazioni-2012-educazione-fisica",
+   "kind": "standard",
+   "grade": "4-5",
+   "parent": "EDF.5",
+   "text": "Acquisire consapevolezza delle funzioni fisiologiche (cardio-respiratorie e muscolari) e dei loro cambiamenti in relazione all’esercizio fisico."
   }
  ]
 }

@@ -21,8 +21,13 @@
  *
  * WHICH TEXT. A new text (D.M. 221 of 9 December 2025, Gazzetta Ufficiale of 27 January 2026) replaces this one class
  * by class from 2026/27, beginning with the scuola dell'infanzia and the first class. In 2026/27 classes 2 to 5 still
- * work to the 2012 text, which is why it is the one read here; the registry is to be rebuilt on the new text as it
- * reaches classes 2 and 3 (see the README).
+ * work to the 2012 text, which is why it is the one read here. The new text stands beside it since 2026-12-28 as frameworks
+ * of its own, each with the first school year per class (`inForce`): indicazioni-2025-it.js. civica-traguardi-it.js adds the
+ * Linee guida of educazione civica (2024) and what this file leaves out of the text of 2012 (traguardi, musica, educazione
+ * fisica; those frameworks carry `inForceUntil`). All of it is appended: the entries read here stay as they were.
+ * Their rows: crosswalk-preschool-authored.json, crosswalk-2025-authored.json, crosswalk-civica-authored.json,
+ * crosswalk-2012-authored.json (traguardi, and the points crosswalk-authored.json had not read), added to those of
+ * crosswalk-authored.json.
  *
  * Checks: every discipline read holds objectives for the class it should; every objective opens with a capital and
  * ends as a sentence; every objective begins as a printed line of a second reading of the PDF.
@@ -31,6 +36,7 @@
 const fs = require('fs');
 const path = require('path');
 const { REPO, sha256, crosswalkFromAuthored, writeRegistry, fetchRaw, flat } = require('./lib.js');
+const nuove = require('./indicazioni-2025-it.js'), civica = require('./civica-traguardi-it.js');
 const REG = 'it';
 const ACCESSED = '2026-11-11';
 const URL = 'https://www.mim.gov.it/documents/20182/51310/DM+254_2012.pdf';
@@ -108,7 +114,7 @@ const join = (lines) => lines.map((s) => s.trim()).join('\n').replace(/([a-zàè
       all.push({ id: d.letter + '.' + b, f: d.key, kind: 'area', grade: b === '3' ? '1-3' : '4-5', text: d.head.charAt(0) + d.head.slice(1).toLowerCase() + ' — obiettivi di apprendimento al termine della classe ' + (b === '3' ? 'terza' : 'quinta') + ' della scuola primaria' }, ...mine);
       read += mine.length;
     }
-    frameworks.push({ key: d.key, short: 'Indicazioni nazionali', subject: d.subject, title: 'Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): ' + d.head.charAt(0) + d.head.slice(1).toLowerCase(), publisher: 'Ministero dell’Istruzione, dell’Università e della Ricerca', year: '2012', officialDocument: URL, readFrom: URL, accessed: ACCESSED, sha256: hashes,
+    frameworks.push({ key: d.key, short: 'Indicazioni nazionali 2012', subject: d.subject, title: 'Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione (2012): ' + d.head.charAt(0) + d.head.slice(1).toLowerCase(), publisher: 'Ministero dell’Istruzione, dell’Università e della Ricerca', year: '2012', officialDocument: URL, readFrom: URL, accessed: ACCESSED, sha256: hashes,
       version: 'D.M. 16 novembre 2012, n. 254; in 2026/27 still the text for classes 2 to 5 (a new text, D.M. 221/2025, replaces it class by class from the first class)', band: 'the objectives describe the end of class 3 (years 1-3) and the end of class 5 (years 4-5)', ids: 'this registry\'s own (the Indicazioni number nothing): discipline, class, place; `domain` is the nucleus the objective stands under',
       citation: 'Indicazioni nazionali per il curricolo della scuola dell’infanzia e del primo ciclo d’istruzione. D.M. 254/2012. Ministero dell’Istruzione, dell’Università e della Ricerca.', checkedAgainstPdf: read + ' objectives read; each begins as a printed line of a second reading of the PDF' });
   }
@@ -116,11 +122,18 @@ const join = (lines) => lines.map((s) => s.trim()).join('\n').replace(/([a-zàè
   const notFound = stds.filter((n) => !plainFlat.includes(flat(n.text).slice(0, 20))).map((n) => n.id);
   if (notFound.length) problems.push(notFound.length + ' objective(s) do not begin as any line of a second reading: ' + notFound.slice(0, 15).join(', '));
   for (const n of stds) { if (!/^[A-ZÈÉÀ(]/.test(n.text)) problems.push(n.id + ': an objective that does not open with a capital: "' + n.text.slice(0, 50) + '"'); if (!/[.;)]$/.test(n.text)) problems.push(n.id + ': an objective that does not end as a sentence: "…' + n.text.slice(-40) + '"'); if (n.domain && n.domain.length > 90) problems.push(n.id + ': its nucleus is a whole line of prose: "' + n.domain.slice(0, 60) + '"'); }
+  for (const more of [await nuove.indicazioni2025(problems), await civica.civicaTraguardi(problems)]) { frameworks.push(...more.frameworks); all.push(...more.nodes); }
   const seen = new Set();
   for (const n of all) { if (seen.has(n.id)) problems.push('two nodes share the id ' + n.id); seen.add(n.id); }
   if (process.argv.includes('--list')) for (const n of all) console.log((n.kind === 'area' ? '' : '    ') + n.id + ' [' + n.grade + ']  ' + (n.domain ? '(' + n.domain + ') ' : '') + n.text);
   const cw = crosswalkFromAuthored(REG, all);
   problems.push(...cw.problems);
+  const PRE = (k) => /infanzia/.test(k), added = [
+    ['scuola dell’infanzia', 'crosswalk-preschool-authored.json', nuove.KEYS.concat(civica.KEYS).filter(PRE)],
+    ['Indicazioni 2025, primaria', 'crosswalk-2025-authored.json', nuove.KEYS.filter((k) => !PRE(k))],
+    ['educazione civica, primaria', 'crosswalk-civica-authored.json', civica.KEYS.filter((k) => /civica$/.test(k))],
+    ['Indicazioni 2012, added', 'crosswalk-2012-authored.json', frameworks.map((f) => f.key).filter((k) => /^indicazioni-2012/.test(k))],
+  ].map(([name, file, keys]) => [name, nuove.addRows(file, keys, cw.rows, all, problems)]);
   for (const m of problems.slice(0, 50)) console.log('FAIL  ' + m);
   const framework = { $comment: 'GENERATED by scripts/curricula/build-it.js from the Ministry\'s PDF of the Indicazioni nazionali of 2012 (named under `frameworks`). The wording of every node is the document\'s own; it is stored for reference and is never shown to a visitor as a quotation. The ids are this registry\'s. Do not edit by hand.', locale: 'it', country: 'IT', frameworks, nodes: all };
   const crosswalk = cw.rows ? { $comment: 'GENERATED by scripts/curricula/build-it.js from crosswalk-authored.json (written from the official text by reviewers who teach in an Italian scuola primaria): every teaching point → the objectives it teaches, prepares or extends. The objectives describe the end of class 3 or 5; they place nothing in a single year.', locale: 'it', points: cw.rows } : null;
@@ -130,5 +143,6 @@ const join = (lines) => lines.map((s) => s.trim()).join('\n').replace(/([a-zàè
   for (const n of all) by[n.f + ' ' + n.kind] = (by[n.f + ' ' + n.kind] || 0) + 1;
   console.log('it framework: ' + all.length + ' nodes (' + Object.entries(by).map(([k, v]) => k + ' ' + v).join(', ') + ')');
   console.log(cw.rows ? 'it crosswalk: ' + cw.authored + ' points mapped, ' + cw.none + ' with no counterpart' : 'it: no crosswalk yet');
+  for (const [name, c] of added) console.log('it crosswalk ' + name + ': ' + c.points + ' points with ' + c.rows + ' rows (' + c.teaches + ' teaches, ' + c.prepares + ' prepares)');
   if (problems.length || diff) { console.log((problems.length + diff) + ' problem(s)'); process.exit(1); }
 })().catch((e) => { console.error(e.stack || e.message); process.exit(1); });

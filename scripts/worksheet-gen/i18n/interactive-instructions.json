@@ -3509,7 +3509,8 @@
       "fi": "Lue jokainen sivu ääneen. Paina sitten Seuraava.",
       "da": "Læs siden højt. Tryk så på Næste.",
       "it": "Leggi la pagina ad alta voce. Poi tocca Avanti.",
-      "es": "Lee la página en voz alta. Luego toca Siguiente."
+      "es": "Lee la página en voz alta. Luego toca Siguiente.",
+      "pt": "Leia a página em voz alta. Depois toque em Avançar."
     },
     "readTheme": {
       "en": "Look at the picture. Then point to each word as you read it. Tap Next.",
@@ -3521,7 +3522,8 @@
       "fi": "Nimetkää kuva ensin yhdessä. Seuraa sanoja sormella, kun luet. Paina sitten Seuraava.",
       "da": "Sæt først ord på billedet sammen. Peg på ordene, mens du læser. Tryk så på Næste.",
       "it": "Dite prima insieme che cosa c’è nella figura. Leggi con il dito sotto le parole. Poi tocca Avanti.",
-      "es": "Digan juntos qué hay en la ilustración. Lee con el dedo debajo de cada palabra. Toca Siguiente."
+      "es": "Digan juntos qué hay en la ilustración. Lee con el dedo debajo de cada palabra. Toca Siguiente.",
+      "pt": "Digam juntos o que há na figura. Leia com o dedo embaixo de cada palavra. Toque em Avançar."
     }
   }
 }

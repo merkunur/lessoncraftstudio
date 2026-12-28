@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 1257,
+ "count": 1265,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -14233,6 +14233,326 @@
    },
    "review": {},
    "since": "2026-12-21"
+  },
+  "sachunterricht/br-arara": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "br-arara@3x.webp",
+   "page": true,
+   "svgSha1": "754beff08770a30a70a6c9723f523e2de97a0e7b",
+   "render": {
+    "512": "c1fc02343ad4b4cc3faf78e7157f7d46049efc98",
+    "3x": "76e16c334127653447668cf6eb2a004042fb3764"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.7473958333333334,
+     0.12630208333333334,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00200000f80007f8000ffc000ffc000ffc0000fe0000ff0000ff0000ff0000ff00127f001e3f180ffff81fff800003800003c00003c00001c00001e00001e00000e00000e0000000",
+     "i": "01f0000ff8003ffc003ffc003ffe0037fe0001ff0003ff8001ff8001ffc001ffc0d8ffc0f87fcf7fffff7fffe00003e00001f00001f00001f00000f80000f800007800007c00002c"
+    },
+    "ink": {
+     "l": 0.126,
+     "t": 0.028,
+     "w": 0.747,
+     "h": 0.952,
+     "foot": 0.735
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/br-arara-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "br-arara-linje@3x.webp",
+   "page": true,
+   "svgSha1": "26c708b93337a6b9b783d878004160e9d19d32f0",
+   "render": {
+    "512": "d10644d43864e0f3af227035bfb23c501526f896",
+    "3x": "1e806b2f315321ba085b2276908fa8653d7f87ba"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.7506510416666666,
+     0.125,
+     0.9518229166666666,
+     0.02734375
+    ],
+    "masks": {
+     "a": "00200000f80007f8000ffc000ffc000ffc0005fe0000ff0000ff0000ff0000ff00127f001e7ff80ffff81fff800003c00003c00003c00003e00001e00001e00001e00000e0000080",
+     "i": "01f0000ff8003ffc003ffc003ffe0037fe0003ff0003ff8003ff8001ffc001ffc0d8ffc0f87fff7fffff7fffe00003e00003f00001f00001f80000f80000f80000f800007c00007c"
+    },
+    "ink": {
+     "l": 0.125,
+     "t": 0.027,
+     "w": 0.751,
+     "h": 0.952,
+     "foot": 0.734
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/br-bandeirinhas": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "br-bandeirinhas@3x.webp",
+   "page": true,
+   "svgSha1": "8fb0b091340bf11fe2319fabb84522b8c47ba3be",
+   "render": {
+    "512": "8fcadda82eb9bcee8909ebc564e8e8b9a18c85d2",
+    "3x": "64c25451d066005d588ac45bb3ab1aa097518da7"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.72265625,
+     0.14192708333333334
+    ],
+    "masks": {
+     "a": "00000000000000000000000038001c3ffffc7bffdc7bffde7bbfde17bdd800ad000000000000006000063e007c7bfffc7bffde7bbfde57bdda06bd60002400000000000000000000",
+     "i": "c0000370000e7f00fe7bffde7bffdeffbddef7bdfff7bdef17bde805bd2000240000000000000080000370000e7e007e7bfffe7bffdeffbddef7bdfef7bdef17bde805bd20002400"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.142,
+     "w": 0.952,
+     "h": 0.723,
+     "foot": 0.497
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/br-bandeirinhas-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "br-bandeirinhas-linje@3x.webp",
+   "page": true,
+   "svgSha1": "1f49c8b20ffce6e0be286bedaa378636fb344811",
+   "render": {
+    "512": "6eae53c1aa42b3ef15d0a4aa0fea3a134929adb1",
+    "3x": "e71d43004849085a45217dbb7e4d8666f637f4cc"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.7272135416666666,
+     0.13997395833333334
+    ],
+    "masks": {
+     "a": "00000000000000000040000238001c7ffffc7bfffe7bffde7fffde1fbdfa04bd2000000000000070000e3f00fc7ffffe7bffde7fffdedfbffa16bd7000a500000000000000000000",
+     "i": "c0000378000e7f00fe7ffffe7ffffefffffef7fffff7bdef17bde905bd2800a500000000000000c0000378001e7f81fe7ffffe7ffffefffffef7fffff7bdef17bde805bd2800a500"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.14,
+     "w": 0.952,
+     "h": 0.727,
+     "foot": 0.498
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/br-capivara": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "br-capivara@3x.webp",
+   "page": true,
+   "svgSha1": "6b64c704eb31462e652fe6ceabb667b5a4badd31",
+   "render": {
+    "512": "a51113d564fb8e30b13879cef163e10ccf7a0eaa",
+    "3x": "965c060c5246074f19e4d3884954e470267879f5"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.8359375,
+     0.08528645833333333
+    ],
+    "masks": {
+     "a": "00000000000000e00001f0000ff0003fe0007fff807ffff0fffff8fffffcfffffe7ffffe3ffffe07ffff07ffff07ffff07fffe07fffe07fffe07c03e07c03e07c03e000000000000",
+     "i": "01e00001f00007f0001fe0007ff000ffffc0fffff0fffffcfffffcfffffeffffffffffff7fffff0fffff0fffff0fffff0fffff0fffff0fffff0fffff0fc03f0fc03e0fc03e0f801e"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.085,
+     "w": 0.952,
+     "h": 0.836,
+     "foot": 0.568
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/br-capivara-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "br-capivara-linje@3x.webp",
+   "page": true,
+   "svgSha1": "9d8624d085eabaaaef207d676a8be73d713b7279",
+   "render": {
+    "512": "d0cc1113ef42010035b3ec0afc1fc8fbc4fac64f",
+    "3x": "bbac749aa6d525fb8f4b3f06f0d6b7491d770d57"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.8372395833333334,
+     0.08463541666666667
+    ],
+    "masks": {
+     "a": "00000000000000e00001f0000ff0003ff0007fff807ffff0fffff8fffffcfffffe7ffffe3ffffe07ffff07ffff07ffff07fffe07fffe07fffe07c03e07c03e07c03e000000000000",
+     "i": "01e00001f00007f0001ff0007ff0007fffc0fffff0fffffcfffffcfffffeffffffffffff7fffff0fffff0fffff0fffff0fffff0fffff0fffff0fffff0fc03f0fc03e0fc03e0fc03e"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.085,
+     "w": 0.952,
+     "h": 0.837,
+     "foot": 0.567
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/br-pao-de-queijo": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "br-pao-de-queijo@3x.webp",
+   "page": true,
+   "svgSha1": "07e8398bcc85c9f7dc9a76872eb3ad8b49808f25",
+   "render": {
+    "512": "8b95ff7b54b388fc55a7cf766761f5d69c30242b",
+    "3x": "800f23ae7f8590f69186770934304dbe95e0a3be"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.8697916666666666,
+     0.06901041666666667
+    ],
+    "masks": {
+     "a": "000000001800007e0000ff0000ff0001ff8007ffe00ffff01ffff81ffff81ffff81ffff81ffff80ffff01ffff83ffffc7ffffeffffffffffff7ffffe3ffffc0ffff000ff00000000",
+     "i": "003c0000ff0000ff0001ff8001ff800ffff01ffff81ffff81ffff83ffffc3ffffc3ffffc1ffff80ffff01ffff87ffffeffffffffffffffffffffffffffffff7ffffe1ffff803ffc0"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.069,
+     "w": 0.951,
+     "h": 0.87,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/br-pao-de-queijo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "br-pao-de-queijo-linje@3x.webp",
+   "page": true,
+   "svgSha1": "c03d7e728a9abe0b1d438bb8096b3d40c3bcdab5",
+   "render": {
+    "512": "cbe26f0519485ba2a4bfb68443b86188d827827f",
+    "3x": "25bc79105653b83bf22d0d1a8ff6817fcd7c0989"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.8548177083333334,
+     0.076171875
+    ],
+    "masks": {
+     "a": "000000000000007e0000ff0000ff0001ff8007ffe00ffff01ffff81ffff81ffff81ffff81ffff80ffff01ffff83ffffc7ffffeffffff7ffffe7ffffe3ffffc07ffe0003c00000000",
+     "i": "003c0000ff0000ff0001ff8001ff8007ffe00ffff01ffff81ffff83ffffc3ffffc3ffffc1ffff80ffff01ffff83ffffc7ffffeffffffffffffffffffffffff7ffffe1ffff803ffc0"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.076,
+     "w": 0.952,
+     "h": 0.855,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
   },
   "sachunterricht/brandman-norden": {
    "kind": "new",

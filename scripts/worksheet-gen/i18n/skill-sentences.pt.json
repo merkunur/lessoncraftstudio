@@ -457,5 +457,10 @@
   "picture-tracing": {
     "full": "Cobrir desenhos pontilhados inteiros desenvolve a coordenação motora fina, o controle do lápis e a coordenação olho-mão, preparando para a escrita.",
     "short": "Coordenação motora fina e preparação para a escrita"
+  },
+  "readers": {
+    "full": "Um livrinho que a criança lê sozinha dá vontade de ler outro: cada palavra é feita de sílabas que ela já conhece, ou é uma palavra frequente, ou uma palavra da figura que vocês dizem juntos antes.",
+    "short": "Um livrinho para dobrar, ler e levar para casa.",
+    "levelSetShort": "Um livrinho para dobrar, ler e levar para casa."
   }
 }

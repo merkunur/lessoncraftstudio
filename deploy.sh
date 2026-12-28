@@ -511,6 +511,7 @@ node /opt/lessoncraftstudio/scripts/readers/gate.fi.js --poison || { echo "ERROR
 node /opt/lessoncraftstudio/scripts/readers/gate.da.js --poison || { echo "ERROR: a Danish minibog holds a word its trin has not taught, or a word the Danish rules cannot read — see scripts/readers/gate.da.js"; exit 1; }
 node /opt/lessoncraftstudio/scripts/readers/gate.it.js --poison || { echo "ERROR: an Italian libretto holds a word its tappa has not taught, or a word the Italian syllable rules cannot read — see scripts/readers/gate.it.js"; exit 1; }
 node /opt/lessoncraftstudio/scripts/readers/gate.es.js --poison || { echo "ERROR: a Mexican minilibro holds a word its etapa has not taught, or a word the Spanish syllable rules cannot read — see scripts/readers/gate.es.js"; exit 1; }
+node /opt/lessoncraftstudio/scripts/readers/gate.pt.js --poison || { echo "ERROR: a Brazilian livrinho holds a word its etapa has not taught, or a word the Portuguese syllable rules cannot read — see scripts/readers/gate.pt.js"; exit 1; }
 node /opt/lessoncraftstudio/scripts/readers/gate-homepage-room.js || { echo "ERROR: a language has live readers but no Reading Room on its homepage — add it to READERS_ROOM_TEXT in frontend/app/[locale]/page.tsx"; exit 1; }
 # Gate (Daily Teaching System, PLAN §0 rule 9b): every product a language has live is on its homepage, menu, hubs and sitemap
 node /opt/lessoncraftstudio/scripts/daily/gate-visible.js || { echo "ERROR: something live is hidden (homepage door, menu, hub list or sitemap) — see the HIDDEN lines above"; exit 1; }

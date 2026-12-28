@@ -163,6 +163,12 @@ const SCREEN_UI = {
     done: '¡Leíste todo el minilibro!', again: 'Leer otra vez', print: 'Imprimir el minilibro',
     retell: 'Ahora cuéntale a alguien qué pasa en el minilibro.',
   },
+  // Brazilian Portuguese (2026-12-28)
+  pt: {
+    back: 'Voltar', next: 'Avançar', end: 'Fim', page: 'Página {n} de {total}', cover: 'Capa',
+    done: 'Você leu o livrinho todo!', again: 'Ler de novo', print: 'Imprimir o livrinho',
+    retell: 'Agora conte a alguém o que acontece no livrinho.',
+  },
 };
 /* The booklet's paper strings (2026-12-13): the fold-and-nest instruction of the picture reader and of its version to
    colour, the heading of sheet 2, the heading of the second page of Read and Talk. Only a language with booklets has them. */
@@ -236,6 +242,13 @@ const BOOKLET_UI = {
     sheet2: '{T}: hoja 2 (va dentro de la hoja 1)',
     words: '{T}: las palabras del minilibro',
   },
+  // Brazilian Portuguese (2026-12-28: níveis G to I)
+  pt: {
+    theme: 'Dobre cada folha: primeiro a metade de cima para trás, depois a metade da esquerda para trás. Ponha a folha 2 dentro da folha 1 e prenda as duas na dobra com um grampo ou um pouco de cola. Digam juntos o que há nas figuras. Depois leia página por página.',
+    color: 'Dobre cada folha: primeiro a metade de cima para trás, depois a metade da esquerda para trás. Ponha a folha 2 dentro da folha 1 e prenda as duas na dobra com um grampo ou um pouco de cola. Digam juntos o que há nas figuras, leia cada página e pinte.',
+    sheet2: '{T}: folha 2 (vai dentro da folha 1)',
+    words: '{T}: as palavras do livrinho',
+  },
 };
 /* Levels F to I (2026-12-23, six languages): the finger under every word belongs to the first levels (A to E); a child at Level F
    reads in phrases. `mini` = the line of the one-sheet book (Level F; the booklets of G to I have theirs above), `screen` =
@@ -252,6 +265,7 @@ const NO_FINGER = {
   da: { mini: 'Fold den øverste halvdel bagud og så den venstre halvdel bagud. Så har du en lille bog. Sæt ord på billederne sammen. Læs så side for side.', screen: 'Sæt først ord på billedet sammen. Læs så siden. Tryk på Næste.' },
   it: { mini: 'Piega all’indietro la metà superiore, poi la metà sinistra: ecco un libretto. Dite insieme che cosa c’è nelle figure. Poi leggi una pagina alla volta.', screen: 'Dite insieme che cosa c’è nella figura. Poi leggi la pagina. Tocca Avanti.' },
   es: { mini: 'Dobla hacia atrás la mitad de arriba y luego la mitad izquierda: ¡ya tienes un minilibro! Digan juntos qué hay en cada ilustración. Luego lee página por página.', screen: 'Digan juntos qué hay en la ilustración. Luego lee la página. Toca Siguiente.' },
+  pt: { mini: 'Dobre para trás a metade de cima e depois a metade da esquerda: pronto, um livrinho! Digam juntos o que há em cada figura. Depois leia página por página.', screen: 'Digam juntos o que há na figura. Depois leia a página. Toque em Avançar.' },
 };
 const noFinger = (loc, b, cfg) => (cfg.mode === 'theme' && !cfg.bw && b.level >= NO_FINGER_FROM && NO_FINGER[loc]) || null;
 const bookletUi = (loc) => {
@@ -320,6 +334,8 @@ function makeReaderBook(cfg) {
       if (loc === 'it') return sheetTitle(text, b.title).replace('{G}', 'la ' + ({ 'Prima elementare': 'classe prima', 'Seconda elementare': 'classe seconda', 'Terza elementare': 'classe terza' }[grade] || grade)).replace('{N}', b.stage).replace('{Q}', { 2: 'due', 3: 'tre', 4: 'quattro' }[b.talk.length]) + ' PDF da stampare.';
       // (es 2026-12-28) "para primer grado" (the title says "1.º de primaria")
       if (loc === 'es') return sheetTitle(text, b.title).replace('{G}', { '1.º de primaria': 'primer grado', '2.º de primaria': 'segundo grado', '3.º de primaria': 'tercer grado' }[grade] || grade).replace('{N}', b.stage).replace('{Q}', { 2: 'dos', 3: 'tres', 4: 'cuatro' }[b.talk.length]) + ' PDF para imprimir.';
+      // (pt 2026-12-28) "para o 1º ano"
+      if (loc === 'pt') return sheetTitle(text, b.title).replace('{G}', 'o ' + String(grade).toLowerCase().replace(/ do ensino fundamental$/, '')).replace('{N}', b.stage).replace('{Q}', { 2: 'duas', 3: 'três', 4: 'quatro' }[b.talk.length]) + ' PDF para imprimir.';
       const t = sheetTitle(text, b.title).replace('{G}', String(grade).replace(/luokka$/, 'luokalle')).replace('{N}', b.stage).replace('{Q}', { 2: 'kaksi', 3: 'kolme', 4: 'neljä' }[b.talk.length]);
       return t + ' Tulostettava PDF.';   // never "free": a download needs an account (2026-12-23)
     },
@@ -377,9 +393,11 @@ function makeReaderBook(cfg) {
           // Italian (2026-12-28): livello D on, and the libretti of tappa 14 on or with more than 130 characters (more words, their chips printed in syllables)
           (loc === 'it' && (b.series === 'first' ? b.stage >= 14 || b.pages.join('').length > 130 : !['A', 'B', 'C'].includes(b.level))) ||
           // Mexican Spanish (2026-12-28): the same as Italian
-          (loc === 'es' && (b.series === 'first' ? b.stage >= 14 || b.pages.join('').length > 120 : !['A', 'B', 'C'].includes(b.level)));
-        const fiFirst = (loc === 'fi' || loc === 'it' || loc === 'es') && b.series === 'first';   // Finnish names the letters AND the new kind of syllable, a line each; Italian (2026-12-28) the syllables of its new letters
-        const kinds = b.series === 'first' ? [['decodable', S('wSound')], ['heart', svNew ? 'Hjärtord' : S('wHeart')]] : [['new', (w.new && w.new.length === 1 && (cfg.i18n[loc] || {}).wNew1) || S('wNew')], ['picture', S('wPicture')], ['sight', S('wSight')], ['decodable', S('wSound')]];
+          (loc === 'es' && (b.series === 'first' ? b.stage >= 14 || b.pages.join('').length > 120 : !['A', 'B', 'C'].includes(b.level))) ||
+          // Brazilian Portuguese (2026-12-28): the same, and etapas 8 and 9 (syllables of two lines beside whole words)
+          (loc === 'pt' && (b.series === 'first' ? b.stage >= 14 || b.stage === 8 || b.stage === 9 || b.pages.join('').length > 120 : !['A', 'B', 'C'].includes(b.level)));
+        const fiFirst = (loc === 'fi' || loc === 'it' || loc === 'es' || loc === 'pt') && b.series === 'first';   // Finnish names the letters AND the new kind of syllable, a line each; Italian (2026-12-28) the syllables of its new letters
+        const kinds = b.series === 'first' ? [['decodable', S('wSound')], ['heart', svNew ? 'Hjärtord' : S('wHeart')]] : [['new', (w.new && w.new.length === 1 && (cfg.i18n[loc] || {}).wNew1) || S('wNew')], ['picture', S('wPicture')], ['sight', S('wSight')], ['decodable', S((cfg.i18n[loc] || {}).wRead ? 'wRead' : 'wSound')]];
         if (numbers.length) { w.number = numbers; if (!w.new.length) kinds.splice(0, 1, ['number', S(numbers.length === 1 ? 'wNumber1' : 'wNumber')]); }   // beside new words the numbers stand under them, in the same cell
         // French niveau F (three pages of five lines, some forty different words on one sheet): the smallest chips
         const tight = loc === 'fr' && b.level === 'F';
@@ -390,7 +408,7 @@ function makeReaderBook(cfg) {
         // a set that teaches an ending or two-syllable words names its skill in words, not letters ("endings -s and
         // -es"): that name prints smaller and may wrap, so the warm-up words keep their room (2026-12-13, E2)
         const lines = b.pages.map((t, i) => `<div style="display:flex;align-items:baseline;gap:14px;margin:6px 0"><span style="flex:0 0 26px;height:26px;border-radius:50%;background:${TEAL};color:#FFFFFF;font:700 15px ${DISPLAY};display:inline-flex;align-items:center;justify-content:center">${i + 2}</span>` +
-          `<span style="font:800 ${dense ? 19 : long ? 21 : 25}px/1.25 ${BODY};color:${INK}" data-lcs-text="${i + 2}">${loc === 'es' && gate.usesRaya(b) ? gate.paragraphs(t).map((x) => grey(say(x))).join(' <br>') : grey(say(gate.plain(t)))}</span></div>`).join('');
+          `<span style="font:800 ${dense ? 19 : long ? 21 : 25}px/1.25 ${BODY};color:${INK}" data-lcs-text="${i + 2}">${(loc === 'es' || loc === 'pt') && gate.usesRaya(b) ? gate.paragraphs(t).map((x) => grey(say(x))).join(' <br>') : grey(say(gate.plain(t)))}</span></div>`).join('');
         const boxes = `<span style="display:inline-flex;align-items:center;gap:8px;font:700 16px ${BODY};color:${INK}" data-lcs-read-boxes>${esc(S('readIt'))}${[1, 2, 3].map(() => `<span style="display:inline-block;width:22px;height:22px;border:2.5px solid ${TEAL};border-radius:6px;background:#FFFFFF"></span>`).join('')}</span>`;
         const first = b.series === 'first'
           ? `<div class="ws-card" style="padding:12px 22px;display:grid;grid-template-columns:auto 1fr;gap:4px 26px;align-items:center" data-lcs-warm>` +
@@ -424,7 +442,7 @@ function makeReaderBook(cfg) {
         // German picture readers from Lesestufe D on (G2a): a page of four lines shows its picture smaller on the screen, so
         // the lines stay in the square card on a phone (gate-screen S4 at 320-412 px); every other page as before
         // (Swedish nivå D on the same, 2026-12-21)
-        const screenSmall = (t) => (loc === 'de' || loc === 'sv' || loc === 'nl' || loc === 'fr' || loc === 'fi' || loc === 'da' || loc === 'it' || loc === 'es') && b.series === 'theme' && !['A', 'B', 'C'].includes(b.level) && linesOf(t).length >= 4;
+        const screenSmall = (t) => (loc === 'de' || loc === 'sv' || loc === 'nl' || loc === 'fr' || loc === 'fi' || loc === 'da' || loc === 'it' || loc === 'es' || loc === 'pt') && b.series === 'theme' && !['A', 'B', 'C'].includes(b.level) && linesOf(t).length >= 4;
         // Dutch books before the capitals are taught print their cover in small letters (coverLines): the screen cover too
         const screenTitle = loc === 'nl' && b.coverLines ? gate.plain(b.coverLines) : say(b.title);
         const book = {

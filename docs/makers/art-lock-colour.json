@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 1236,
+ "count": 1244,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -320,6 +320,14 @@
   "sachunterricht/blauwe-scherf": "ee4428a08ebecc22df747b15d207591a9e7e009d",
   "sachunterricht/blot-kattunge": "b3a41a3b8da721e9de2869d5da0adfbc33248057",
   "sachunterricht/bonematta": "600f926d50fe72663bf5a13b4f29fb2bdd32cc21",
+  "sachunterricht/br-arara": "754beff08770a30a70a6c9723f523e2de97a0e7b",
+  "sachunterricht/br-arara-linje": "26c708b93337a6b9b783d878004160e9d19d32f0",
+  "sachunterricht/br-bandeirinhas": "8fb0b091340bf11fe2319fabb84522b8c47ba3be",
+  "sachunterricht/br-bandeirinhas-linje": "1f49c8b20ffce6e0be286bedaa378636fb344811",
+  "sachunterricht/br-capivara": "6b64c704eb31462e652fe6ceabb667b5a4badd31",
+  "sachunterricht/br-capivara-linje": "9d8624d085eabaaaef207d676a8be73d713b7279",
+  "sachunterricht/br-pao-de-queijo": "07e8398bcc85c9f7dc9a76872eb3ad8b49808f25",
+  "sachunterricht/br-pao-de-queijo-linje": "c03d7e728a9abe0b1d438bb8096b3d40c3bcdab5",
   "sachunterricht/brandman-norden": "942814e78bb8fda6a61b836e056ba5d5b10acaa5",
   "sachunterricht/brannbil": "ccb0a2a56a1b3b69d39c9edaacf21c8b7fa137c2",
   "sachunterricht/brannbil-linje": "e75d467755dee04333401b6039f5fa3776b3884b",
@@ -3232,6 +3240,62 @@
    "page": true,
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/br-arara": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-rdr-1: Brazilian livrinhos (pão de queijo, arara)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/br-arara-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-rdr-1: Brazilian livrinhos (pão de queijo, arara)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/br-bandeirinhas": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-rdr-1: Brazilian livrinhos (Festa Junina, capivara, pão de queijo)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/br-bandeirinhas-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-rdr-1: Brazilian livrinhos (Festa Junina, capivara, pão de queijo)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/br-capivara": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-rdr-1: Brazilian livrinhos (Festa Junina, capivara, pão de queijo)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/br-capivara-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-rdr-1: Brazilian livrinhos (Festa Junina, capivara, pão de queijo)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/br-pao-de-queijo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-rdr-1: Brazilian livrinhos (pão de queijo, arara)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/br-pao-de-queijo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-rdr-1: Brazilian livrinhos (pão de queijo, arara)",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/brandman-norden": {
    "kind": "new",

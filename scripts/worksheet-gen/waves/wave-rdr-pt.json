@@ -1,0 +1,684 @@
+{
+ "id": "wave-rdr-pt",
+ "_note": "Livrinhos (Daily Teaching System, Part 8): the Brazilian Portuguese series, begun 2026-12-28 with batch 1: 39 decodable books (etapa 2 to 14) and 21 books with pictures (nível A to C), their versions to colour (where every picture has its line-art twin), and the Ler e conversar page of every book. Lesson pages: not for search engines. The books a child reads carry a page-turn screen.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "pt"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-628",
+  "K-629",
+  "K-630",
+  "K-631"
+ ],
+ "levels": {
+  "K-628": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "eu-leio",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-lama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "miau",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-ovo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "uma-luva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pula-pula",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-tapete",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-panela-mia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-navio-de-noe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-bota-pula",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "boa-noite",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-boia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-foto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-medo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-dodoi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-arara-fala",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-robo-de-rui",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "na-rede",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cade-o-gato",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-goiaba",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-bigode",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nao-e-lixo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-rei-abacaxi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-noite",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-castelo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-lesma-vai-a-festa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-calor",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-no-do-leao",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quem-comeu-o-pao",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-vento",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-osso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "casas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-corrida",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-chapeu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cha-de-folha",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-folha-anda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-girafa-no-cinema",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nao-chore",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-magica-do-gelo",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-629": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "na-feira",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cade-a-meia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bom-dia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minha-salada",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minha-banda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quem-entra-na-agua",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dia-de-chuva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hoje-tem-festa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cade-o-mosquito",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minha-bicicleta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vem-formiga",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-balde",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ele-voa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ja-e-dia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "faltou-luz",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "uma-noite-na-areia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-mar-da-formiga",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "suco-para-dois",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-agora-onca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pim-pom",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-carnaval",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-630": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "na-feira",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bom-dia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minha-salada",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minha-banda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quem-entra-na-agua",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dia-de-chuva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ja-e-dia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "suco-para-dois",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pim-pom",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-631": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "eu-leio",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-lama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "miau",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-ovo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "uma-luva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pula-pula",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-tapete",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-panela-mia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-navio-de-noe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-bota-pula",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "boa-noite",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-boia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-foto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-medo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-dodoi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-arara-fala",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-robo-de-rui",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "na-rede",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cade-o-gato",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-goiaba",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-bigode",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nao-e-lixo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-rei-abacaxi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-noite",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-castelo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-lesma-vai-a-festa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-calor",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-no-do-leao",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quem-comeu-o-pao",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-vento",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-osso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "casas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-corrida",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-chapeu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cha-de-folha",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-folha-anda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-girafa-no-cinema",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nao-chore",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-magica-do-gelo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "na-feira",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cade-a-meia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bom-dia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minha-salada",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minha-banda",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quem-entra-na-agua",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dia-de-chuva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hoje-tem-festa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "cade-o-mosquito",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minha-bicicleta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vem-formiga",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-balde",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ele-voa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ja-e-dia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "faltou-luz",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "uma-noite-na-areia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "o-mar-da-formiga",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "suco-para-dois",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-agora-onca",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pim-pom",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "e-carnaval",
+     "seedVariant": 1
+    }
+   ]
+  }
+ }
+}

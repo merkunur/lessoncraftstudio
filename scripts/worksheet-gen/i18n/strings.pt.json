@@ -5063,5 +5063,21 @@
   "G2-518": {
     "title": "Probleminhas de comprimento com modelo de barras",
     "instruction": "Leia cada probleminha. No modelo de barras, escreva os dois comprimentos que você conhece e um ponto de interrogação para o comprimento que você procura. O maior comprimento vai na barra de cima. Escreva uma conta. Depois escreva a resposta."
+  },
+  "K-628": {
+    "title": "{U}",
+    "instruction": "Dobre para trás a metade de cima e depois a metade da esquerda: pronto, um livrinho! Leia cada página e desenhe o que acontece."
+  },
+  "K-629": {
+    "title": "{U}",
+    "instruction": "Dobre para trás a metade de cima e depois a metade da esquerda: pronto, um livrinho! Digam juntos o que há em cada figura. Depois leia com o dedo embaixo de cada palavra."
+  },
+  "K-630": {
+    "title": "{U}",
+    "instruction": "Dobre para trás a metade de cima e depois a metade da esquerda: pronto, um livrinho! Digam juntos o que há em cada figura. Leia cada página e pinte as figuras."
+  },
+  "K-631": {
+    "title": "{U}: Ler e conversar",
+    "instruction": "Leia o livrinho de novo. Depois converse sobre ele com um adulto."
   }
 }

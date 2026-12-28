@@ -1,0 +1,2803 @@
+{
+ "locale": "pt",
+ "minBooks": 3,
+ "index": {
+  "metaTitle": "Livrinhos para imprimir: leitura e alfabetização, 1º ano",
+  "metaDescription": "Livrinhos de leitura para imprimir e dobrar: textos curtos com sílabas simples, etapa por etapa, e livrinhos com figuras por nível, com perguntas para conversar."
+ },
+ "sets": [
+  {
+   "n": 2,
+   "slug": "etapa-2",
+   "hasPage": true,
+   "skill": "sílabas com M e L",
+   "sounds": [
+    {
+     "spelling": "m",
+     "example": "mala"
+    },
+    {
+     "spelling": "l",
+     "example": "lua"
+    }
+   ],
+   "heart": [
+    "não",
+    "um",
+    "mamãe"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 2: sílabas com M e L | 1º ano",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 2: sílabas com M e L. Em letra bastão. Palavras frequentes: “não”, “um” e “mamãe”. De uma folha, com perguntas.",
+   "books": [
+    {
+     "id": "eu-leio",
+     "title": "Eu leio!",
+     "line": "Novo na etapa 2: as sílabas com M e L (“Léo”, “lê”, “mala”).",
+     "pages": {
+      "book": "livrinhos-k628-euleio",
+      "color": null,
+      "talk": "livrinhos-k631-euleio"
+     }
+    },
+    {
+     "id": "a-lama",
+     "title": "A lama",
+     "line": "Novo na etapa 2: as sílabas com M e L (“lama”, “mula”, “ama”).",
+     "pages": {
+      "book": "livrinhos-k628-alama",
+      "color": null,
+      "talk": "livrinhos-k631-alama"
+     }
+    },
+    {
+     "id": "miau",
+     "title": "Miau!",
+     "line": "Novo na etapa 2: as sílabas com M e L (“mia”, “lua”, “Mimi”).",
+     "pages": {
+      "book": "livrinhos-k628-miau",
+      "color": null,
+      "talk": "livrinhos-k631-miau"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "etapa-3",
+   "hasPage": true,
+   "skill": "sílabas com P e V",
+   "sounds": [
+    {
+     "spelling": "p",
+     "example": "pipa"
+    },
+    {
+     "spelling": "v",
+     "example": "vovó"
+    }
+   ],
+   "heart": [
+    "com",
+    "de"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 3: sílabas com P e V | 1º ano",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 3: sílabas com P e V. Em letra bastão. Palavras frequentes: “com” e “de”. De uma folha, com perguntas.",
+   "books": [
+    {
+     "id": "o-ovo",
+     "title": "O ovo",
+     "line": "Novo na etapa 3: as sílabas com P e V (“ovo”, “pia”, “ave”).",
+     "pages": {
+      "book": "livrinhos-k628-oovo",
+      "color": null,
+      "talk": "livrinhos-k631-oovo"
+     }
+    },
+    {
+     "id": "uma-luva",
+     "title": "Uma luva",
+     "line": "Novo na etapa 3: as sílabas com P e V (“luva”, “Pepe”, “vovó”).",
+     "pages": {
+      "book": "livrinhos-k628-umaluva",
+      "color": null,
+      "talk": "livrinhos-k631-umaluva"
+     }
+    },
+    {
+     "id": "pula-pula",
+     "title": "Pula, pula!",
+     "line": "Novo na etapa 3: as sílabas com P e V (“pula”, “papai”, “voa”).",
+     "pages": {
+      "book": "livrinhos-k628-pulapula",
+      "color": null,
+      "talk": "livrinhos-k631-pulapula"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "etapa-4",
+   "hasPage": true,
+   "skill": "sílabas com T e N",
+   "sounds": [
+    {
+     "spelling": "t",
+     "example": "tatu"
+    },
+    {
+     "spelling": "n",
+     "example": "nome"
+    }
+   ],
+   "heart": [
+    "em",
+    "tem",
+    "do",
+    "da"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 4: sílabas com T e N | 1º ano",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 4: sílabas com T e N. Em letra bastão. Palavras frequentes: “em”, “tem”, “do” e “da”. De uma folha.",
+   "books": [
+    {
+     "id": "o-tapete",
+     "title": "O tapete",
+     "line": "Novo na etapa 4: as sílabas com T e N (“Tito”, “tapete”).",
+     "pages": {
+      "book": "livrinhos-k628-otapete",
+      "color": null,
+      "talk": "livrinhos-k631-otapete"
+     }
+    },
+    {
+     "id": "a-panela-mia",
+     "title": "A panela mia",
+     "line": "Novo na etapa 4: as sílabas com T e N (“Naomi”, “pata”, “panela”).",
+     "pages": {
+      "book": "livrinhos-k628-apanelamia",
+      "color": null,
+      "talk": "livrinhos-k631-apanelamia"
+     }
+    },
+    {
+     "id": "o-navio-de-noe",
+     "title": "O navio de Noé",
+     "line": "Novo na etapa 4: as sílabas com T e N (“Noé”, “pato”, “navio”).",
+     "pages": {
+      "book": "livrinhos-k628-onaviodenoe",
+      "color": null,
+      "talk": "livrinhos-k631-onaviodenoe"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "etapa-5",
+   "hasPage": true,
+   "skill": "sílabas com B e S",
+   "sounds": [
+    {
+     "spelling": "b",
+     "example": "bola"
+    },
+    {
+     "spelling": "s",
+     "example": "sapo"
+    }
+   ],
+   "heart": [
+    "que",
+    "diz",
+    "sim"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 5: sílabas com B e S | 1º ano",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 5: sílabas com B e S. Em letra bastão. Palavras frequentes: “que”, “diz” e “sim”. De uma folha, com perguntas.",
+   "books": [
+    {
+     "id": "a-bota-pula",
+     "title": "A bota pula",
+     "line": "Novo na etapa 5: as sílabas com B e S (“Beto”, “bota”, “sapo”).",
+     "pages": {
+      "book": "livrinhos-k628-abotapula",
+      "color": null,
+      "talk": "livrinhos-k631-abotapula"
+     }
+    },
+    {
+     "id": "boa-noite",
+     "title": "Boa noite!",
+     "line": "Novo na etapa 5: as sílabas com B e S (“sapo”, “boi”, “bola”).",
+     "pages": {
+      "book": "livrinhos-k628-boanoite",
+      "color": null,
+      "talk": "livrinhos-k631-boanoite"
+     }
+    },
+    {
+     "id": "a-boia",
+     "title": "A boia",
+     "line": "Novo na etapa 5: as sílabas com B e S (“boia”, “sapo”, “some”).",
+     "pages": {
+      "book": "livrinhos-k628-aboia",
+      "color": null,
+      "talk": "livrinhos-k631-aboia"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "etapa-6",
+   "hasPage": true,
+   "skill": "sílabas com D e F",
+   "sounds": [
+    {
+     "spelling": "d",
+     "example": "dedo"
+    },
+    {
+     "spelling": "f",
+     "example": "fada"
+    }
+   ],
+   "heart": [
+    "está",
+    "quem",
+    "mais"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bola"
+      },
+      {
+       "spelling": "s",
+       "example": "sapo"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 6: sílabas com D e F | 1º ano",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 6: sílabas com D e F. Em letra bastão. Palavras frequentes: “está”, “quem” e “mais”. De uma folha.",
+   "books": [
+    {
+     "id": "a-foto",
+     "title": "A foto",
+     "line": "Novo na etapa 6: as sílabas com D e F (“foto”, “família”, “Fubá”).",
+     "pages": {
+      "book": "livrinhos-k628-afoto",
+      "color": null,
+      "talk": "livrinhos-k631-afoto"
+     }
+    },
+    {
+     "id": "que-medo",
+     "title": "Que medo!",
+     "line": "Novo na etapa 6: as sílabas com D e F (“Davi”, “medo”, “afina”).",
+     "pages": {
+      "book": "livrinhos-k628-quemedo",
+      "color": null,
+      "talk": "livrinhos-k631-quemedo"
+     }
+    },
+    {
+     "id": "o-dodoi",
+     "title": "O dodói",
+     "line": "Novo na etapa 6: as sílabas com D e F (“dedo”, “Duda”, “fita”).",
+     "pages": {
+      "book": "livrinhos-k628-ododoi",
+      "color": null,
+      "talk": "livrinhos-k631-ododoi"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "etapa-7",
+   "hasPage": true,
+   "skill": "sílabas com R",
+   "sounds": [
+    {
+     "spelling": "r no começo",
+     "example": "rua"
+    },
+    {
+     "spelling": "r entre vogais",
+     "example": "arara"
+    }
+   ],
+   "heart": [
+    "minha",
+    "bem",
+    "quer"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bola"
+      },
+      {
+       "spelling": "s",
+       "example": "sapo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dedo"
+      },
+      {
+       "spelling": "f",
+       "example": "fada"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 7: sílabas com R | 1º ano",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 7: sílabas com R. Em letra bastão. Palavras frequentes: “minha”, “bem” e “quer”. De uma folha, com perguntas.",
+   "books": [
+    {
+     "id": "a-arara-fala",
+     "title": "A arara fala",
+     "line": "Novo na etapa 7: as sílabas com R, forte no começo e fraco entre vogais (“Rita”, “arara”, “repete”).",
+     "pages": {
+      "book": "livrinhos-k628-aararafala",
+      "color": null,
+      "talk": "livrinhos-k631-aararafala"
+     }
+    },
+    {
+     "id": "o-robo-de-rui",
+     "title": "O robô de Rui",
+     "line": "Novo na etapa 7: as sílabas com R, forte no começo e fraco entre vogais (“Rui”, “robô”, “adoro”).",
+     "pages": {
+      "book": "livrinhos-k628-oroboderui",
+      "color": null,
+      "talk": "livrinhos-k631-oroboderui"
+     }
+    },
+    {
+     "id": "na-rede",
+     "title": "Na rede",
+     "line": "Novo na etapa 7: as sílabas com R, forte no começo e fraco entre vogais (“rede”, “Raoni”, “ri”).",
+     "pages": {
+      "book": "livrinhos-k628-narede",
+      "color": null,
+      "talk": "livrinhos-k631-narede"
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "etapa-8",
+   "hasPage": true,
+   "skill": "ca, co, cu e ga, go, gu",
+   "sounds": [
+    {
+     "spelling": "ca",
+     "example": "cama"
+    },
+    {
+     "spelling": "co",
+     "example": "copo"
+    },
+    {
+     "spelling": "cu",
+     "example": "cubo"
+    },
+    {
+     "spelling": "ga",
+     "example": "gato"
+    },
+    {
+     "spelling": "go",
+     "example": "gola"
+    },
+    {
+     "spelling": "gu",
+     "example": "figura"
+    }
+   ],
+   "heart": [
+    "aqui",
+    "dois"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bola"
+      },
+      {
+       "spelling": "s",
+       "example": "sapo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dedo"
+      },
+      {
+       "spelling": "f",
+       "example": "fada"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "r no começo",
+       "example": "rua"
+      },
+      {
+       "spelling": "r entre vogais",
+       "example": "arara"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 8: ca, co, cu e ga, go, gu",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 8: ca, co, cu e ga, go, gu. Em letra bastão. Palavras frequentes: “aqui” e “dois”. De uma folha, com perguntas.",
+   "books": [
+    {
+     "id": "cade-o-gato",
+     "title": "Cadê o gato?",
+     "line": "Novo na etapa 8: o C e o G antes de A, O e U (“gato”, “gaveta”, “cama”).",
+     "pages": {
+      "book": "livrinhos-k628-cadeogato",
+      "color": null,
+      "talk": "livrinhos-k631-cadeogato"
+     }
+    },
+    {
+     "id": "a-goiaba",
+     "title": "A goiaba",
+     "line": "Novo na etapa 8: o C e o G antes de A, O e U (“macaco”, “goiaba”, “tucano”).",
+     "pages": {
+      "book": "livrinhos-k628-agoiaba",
+      "color": null,
+      "talk": "livrinhos-k631-agoiaba"
+     }
+    },
+    {
+     "id": "o-bigode",
+     "title": "O bigode",
+     "line": "Novo na etapa 8: o C e o G antes de A, O e U (“bigode”, “gato”, “Gabi”).",
+     "pages": {
+      "book": "livrinhos-k628-obigode",
+      "color": null,
+      "talk": "livrinhos-k631-obigode"
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "etapa-9",
+   "hasPage": true,
+   "skill": "sílabas com J, X e Z",
+   "sounds": [
+    {
+     "spelling": "j",
+     "example": "jaca"
+    },
+    {
+     "spelling": "x",
+     "example": "peixe"
+    },
+    {
+     "spelling": "z",
+     "example": "zero"
+    }
+   ],
+   "heart": [
+    "hoje",
+    "três"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bola"
+      },
+      {
+       "spelling": "s",
+       "example": "sapo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dedo"
+      },
+      {
+       "spelling": "f",
+       "example": "fada"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "r no começo",
+       "example": "rua"
+      },
+      {
+       "spelling": "r entre vogais",
+       "example": "arara"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "cama"
+      },
+      {
+       "spelling": "co",
+       "example": "copo"
+      },
+      {
+       "spelling": "cu",
+       "example": "cubo"
+      },
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gola"
+      },
+      {
+       "spelling": "gu",
+       "example": "figura"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 9: sílabas com J, X e Z",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 9: sílabas com J, X e Z. Em letra bastão. Palavras frequentes: “hoje” e “três”. De uma folha, com perguntas.",
+   "books": [
+    {
+     "id": "nao-e-lixo",
+     "title": "Não é lixo!",
+     "line": "Novo na etapa 9: as sílabas com J, X e Z (“caixa”, “Zoé”, “jipe”).",
+     "pages": {
+      "book": "livrinhos-k628-naoelixo",
+      "color": null,
+      "talk": "livrinhos-k631-naoelixo"
+     }
+    },
+    {
+     "id": "o-rei-abacaxi",
+     "title": "O rei abacaxi",
+     "line": "Novo na etapa 9: as sílabas com J, X e Z (“abacaxi”, “jaca”, “caju”, “azedo”).",
+     "pages": {
+      "book": "livrinhos-k628-oreiabacaxi",
+      "color": null,
+      "talk": "livrinhos-k631-oreiabacaxi"
+     }
+    },
+    {
+     "id": "e-noite",
+     "title": "É noite",
+     "line": "Novo na etapa 9: as sílabas com J, X e Z (“Zeca”, “zero”, “coruja”).",
+     "pages": {
+      "book": "livrinhos-k628-enoite",
+      "color": null,
+      "talk": "livrinhos-k631-enoite"
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "etapa-10",
+   "hasPage": true,
+   "skill": "sílabas como sol e mar",
+   "sounds": [
+    {
+     "spelling": "s no fim da sílaba",
+     "example": "festa"
+    },
+    {
+     "spelling": "l no fim",
+     "example": "sol"
+    },
+    {
+     "spelling": "r no fim",
+     "example": "porta"
+    },
+    {
+     "spelling": "z no fim",
+     "example": "luz"
+    }
+   ],
+   "heart": [
+    "olha",
+    "outro",
+    "outra"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bola"
+      },
+      {
+       "spelling": "s",
+       "example": "sapo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dedo"
+      },
+      {
+       "spelling": "f",
+       "example": "fada"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "r no começo",
+       "example": "rua"
+      },
+      {
+       "spelling": "r entre vogais",
+       "example": "arara"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "cama"
+      },
+      {
+       "spelling": "co",
+       "example": "copo"
+      },
+      {
+       "spelling": "cu",
+       "example": "cubo"
+      },
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gola"
+      },
+      {
+       "spelling": "gu",
+       "example": "figura"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jaca"
+      },
+      {
+       "spelling": "x",
+       "example": "peixe"
+      },
+      {
+       "spelling": "z",
+       "example": "zero"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 10: sílabas como sol e mar",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 10: sílabas como sol e mar. Palavras frequentes: “olha”, “outro” e “outra”. De uma folha, com perguntas.",
+   "books": [
+    {
+     "id": "o-castelo",
+     "title": "O castelo de Artur",
+     "line": "Novo na etapa 10: S, L, R e Z no fim da sílaba (“castelo”, “Artur”, “mar”).",
+     "pages": {
+      "book": "livrinhos-k628-ocastelo",
+      "color": null,
+      "talk": "livrinhos-k631-ocastelo"
+     }
+    },
+    {
+     "id": "a-lesma-vai-a-festa",
+     "title": "A lesma vai à festa",
+     "line": "Novo na etapa 10: S, L, R e Z no fim da sílaba (“lesma”, “festa”, “devagar”, “voz”).",
+     "pages": {
+      "book": "livrinhos-k628-alesmavaiafesta",
+      "color": null,
+      "talk": "livrinhos-k631-alesmavaiafesta"
+     }
+    },
+    {
+     "id": "que-calor",
+     "title": "Que calor!",
+     "line": "Novo na etapa 10: S, L, R e Z no fim da sílaba (“calor”, “sol”, “azar”, “sorte”).",
+     "pages": {
+      "book": "livrinhos-k628-quecalor",
+      "color": null,
+      "talk": "livrinhos-k631-quecalor"
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "etapa-11",
+   "hasPage": true,
+   "skill": "sons nasais (ão, an, em)",
+   "sounds": [
+    {
+     "spelling": "ão",
+     "example": "pão"
+    },
+    {
+     "spelling": "an",
+     "example": "manga"
+    },
+    {
+     "spelling": "em",
+     "example": "bem"
+    },
+    {
+     "spelling": "en",
+     "example": "dente"
+    }
+   ],
+   "heart": [
+    "você",
+    "muito",
+    "muita"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bola"
+      },
+      {
+       "spelling": "s",
+       "example": "sapo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dedo"
+      },
+      {
+       "spelling": "f",
+       "example": "fada"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "r no começo",
+       "example": "rua"
+      },
+      {
+       "spelling": "r entre vogais",
+       "example": "arara"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "cama"
+      },
+      {
+       "spelling": "co",
+       "example": "copo"
+      },
+      {
+       "spelling": "cu",
+       "example": "cubo"
+      },
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gola"
+      },
+      {
+       "spelling": "gu",
+       "example": "figura"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jaca"
+      },
+      {
+       "spelling": "x",
+       "example": "peixe"
+      },
+      {
+       "spelling": "z",
+       "example": "zero"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "s no fim da sílaba",
+       "example": "festa"
+      },
+      {
+       "spelling": "l no fim",
+       "example": "sol"
+      },
+      {
+       "spelling": "r no fim",
+       "example": "porta"
+      },
+      {
+       "spelling": "z no fim",
+       "example": "luz"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 11: sons nasais (ão, an, em)",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 11: sons nasais (ão, an, em). Palavras frequentes: “você”, “muito” e “muita”. De uma folha, com perguntas.",
+   "books": [
+    {
+     "id": "o-no-do-leao",
+     "title": "O nó do leão",
+     "line": "Novo na etapa 11: ã, ão, e M e N no fim da sílaba (“leão”, “anta”, “tenta”, “pente”).",
+     "pages": {
+      "book": "livrinhos-k628-onodoleao",
+      "color": null,
+      "talk": "livrinhos-k631-onodoleao"
+     }
+    },
+    {
+     "id": "quem-comeu-o-pao",
+     "title": "Quem comeu o pão?",
+     "line": "Novo na etapa 11: ã, ão, e M e N no fim da sílaba (“pão”, “cão”, “irmã”, “limpa”).",
+     "pages": {
+      "book": "livrinhos-k628-quemcomeuopao",
+      "color": null,
+      "talk": "livrinhos-k631-quemcomeuopao"
+     }
+    },
+    {
+     "id": "o-vento",
+     "title": "O vento",
+     "line": "Novo na etapa 11: ã, ão, e M e N no fim da sílaba (“vento”, “Cauã”, “vem”).",
+     "pages": {
+      "book": "livrinhos-k628-ovento",
+      "color": null,
+      "talk": "livrinhos-k631-ovento"
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "etapa-12",
+   "hasPage": true,
+   "skill": "RR, SS e o S de casa",
+   "sounds": [
+    {
+     "spelling": "rr",
+     "example": "carro"
+    },
+    {
+     "spelling": "ss",
+     "example": "osso"
+    },
+    {
+     "spelling": "s",
+     "example": "casa"
+    }
+   ],
+   "heart": [
+    "ninguém"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bola"
+      },
+      {
+       "spelling": "s",
+       "example": "sapo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dedo"
+      },
+      {
+       "spelling": "f",
+       "example": "fada"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "r no começo",
+       "example": "rua"
+      },
+      {
+       "spelling": "r entre vogais",
+       "example": "arara"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "cama"
+      },
+      {
+       "spelling": "co",
+       "example": "copo"
+      },
+      {
+       "spelling": "cu",
+       "example": "cubo"
+      },
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gola"
+      },
+      {
+       "spelling": "gu",
+       "example": "figura"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jaca"
+      },
+      {
+       "spelling": "x",
+       "example": "peixe"
+      },
+      {
+       "spelling": "z",
+       "example": "zero"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "s no fim da sílaba",
+       "example": "festa"
+      },
+      {
+       "spelling": "l no fim",
+       "example": "sol"
+      },
+      {
+       "spelling": "r no fim",
+       "example": "porta"
+      },
+      {
+       "spelling": "z no fim",
+       "example": "luz"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "ão",
+       "example": "pão"
+      },
+      {
+       "spelling": "an",
+       "example": "manga"
+      },
+      {
+       "spelling": "em",
+       "example": "bem"
+      },
+      {
+       "spelling": "en",
+       "example": "dente"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 12: RR, SS e o S de casa",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 12: RR, SS e o S de casa. Palavra frequente: “ninguém”. Livrinhos de uma folha, com perguntas para conversar.",
+   "books": [
+    {
+     "id": "o-osso",
+     "title": "O osso",
+     "line": "Novo na etapa 12: RR, SS e o S com som de Z (“osso”, “terra”, “casa”, “vaso”).",
+     "pages": {
+      "book": "livrinhos-k628-oosso",
+      "color": null,
+      "talk": "livrinhos-k631-oosso"
+     }
+    },
+    {
+     "id": "casas",
+     "title": "Casas",
+     "line": "Novo na etapa 12: RR, SS e o S com som de Z (“casa”, “terra”, “pássaro”, “passeia”).",
+     "pages": {
+      "book": "livrinhos-k628-casas",
+      "color": null,
+      "talk": "livrinhos-k631-casas"
+     }
+    },
+    {
+     "id": "a-corrida",
+     "title": "A corrida",
+     "line": "Novo na etapa 12: RR, SS e o S com som de Z (“carro”, “corre”, “passa”, “rosa”, “besouro”).",
+     "pages": {
+      "book": "livrinhos-k628-acorrida",
+      "color": null,
+      "talk": "livrinhos-k631-acorrida"
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "etapa-13",
+   "hasPage": true,
+   "skill": "H, CH, NH e LH",
+   "sounds": [
+    {
+     "spelling": "h",
+     "example": "hora"
+    },
+    {
+     "spelling": "ch",
+     "example": "chuva"
+    },
+    {
+     "spelling": "nh",
+     "example": "ninho"
+    },
+    {
+     "spelling": "lh",
+     "example": "milho"
+    }
+   ],
+   "heart": [
+    "dentro"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bola"
+      },
+      {
+       "spelling": "s",
+       "example": "sapo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dedo"
+      },
+      {
+       "spelling": "f",
+       "example": "fada"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "r no começo",
+       "example": "rua"
+      },
+      {
+       "spelling": "r entre vogais",
+       "example": "arara"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "cama"
+      },
+      {
+       "spelling": "co",
+       "example": "copo"
+      },
+      {
+       "spelling": "cu",
+       "example": "cubo"
+      },
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gola"
+      },
+      {
+       "spelling": "gu",
+       "example": "figura"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jaca"
+      },
+      {
+       "spelling": "x",
+       "example": "peixe"
+      },
+      {
+       "spelling": "z",
+       "example": "zero"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "s no fim da sílaba",
+       "example": "festa"
+      },
+      {
+       "spelling": "l no fim",
+       "example": "sol"
+      },
+      {
+       "spelling": "r no fim",
+       "example": "porta"
+      },
+      {
+       "spelling": "z no fim",
+       "example": "luz"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "ão",
+       "example": "pão"
+      },
+      {
+       "spelling": "an",
+       "example": "manga"
+      },
+      {
+       "spelling": "em",
+       "example": "bem"
+      },
+      {
+       "spelling": "en",
+       "example": "dente"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "rr",
+       "example": "carro"
+      },
+      {
+       "spelling": "ss",
+       "example": "osso"
+      },
+      {
+       "spelling": "s",
+       "example": "casa"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 13: H, CH, NH e LH | 1º ano",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 13: H, CH, NH e LH. Palavra frequente: “dentro”. Livrinhos de uma folha, com perguntas para conversar.",
+   "books": [
+    {
+     "id": "o-chapeu",
+     "title": "O chapéu",
+     "line": "Novo na etapa 13: o H e os pares CH, NH e LH (“chapéu”, “galinha”, “pintinhos”).",
+     "pages": {
+      "book": "livrinhos-k628-ochapeu",
+      "color": null,
+      "talk": "livrinhos-k631-ochapeu"
+     }
+    },
+    {
+     "id": "cha-de-folha",
+     "title": "Chá de folha",
+     "line": "Novo na etapa 13: o H e os pares CH, NH e LH (“chá”, “folha”, “galho”, “minhoca”).",
+     "pages": {
+      "book": "livrinhos-k628-chadefolha",
+      "color": null,
+      "talk": "livrinhos-k631-chadefolha"
+     }
+    },
+    {
+     "id": "a-folha-anda",
+     "title": "A folha anda",
+     "line": "Novo na etapa 13: o H e os pares CH, NH e LH (“folha”, “chega”, “olhos”, “bicho”).",
+     "pages": {
+      "book": "livrinhos-k628-afolhaanda",
+      "color": null,
+      "talk": "livrinhos-k631-afolhaanda"
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "etapa-14",
+   "hasPage": true,
+   "skill": "ce, ci, ç e ge, gi",
+   "sounds": [
+    {
+     "spelling": "ce",
+     "example": "cedo"
+    },
+    {
+     "spelling": "ci",
+     "example": "cidade"
+    },
+    {
+     "spelling": "ç",
+     "example": "laço"
+    },
+    {
+     "spelling": "ge",
+     "example": "gelo"
+    },
+    {
+     "spelling": "gi",
+     "example": "girafa"
+    }
+   ],
+   "heart": [
+    "sempre"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mala"
+      },
+      {
+       "spelling": "l",
+       "example": "lua"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pipa"
+      },
+      {
+       "spelling": "v",
+       "example": "vovó"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t",
+       "example": "tatu"
+      },
+      {
+       "spelling": "n",
+       "example": "nome"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "bola"
+      },
+      {
+       "spelling": "s",
+       "example": "sapo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "dedo"
+      },
+      {
+       "spelling": "f",
+       "example": "fada"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "r no começo",
+       "example": "rua"
+      },
+      {
+       "spelling": "r entre vogais",
+       "example": "arara"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "cama"
+      },
+      {
+       "spelling": "co",
+       "example": "copo"
+      },
+      {
+       "spelling": "cu",
+       "example": "cubo"
+      },
+      {
+       "spelling": "ga",
+       "example": "gato"
+      },
+      {
+       "spelling": "go",
+       "example": "gola"
+      },
+      {
+       "spelling": "gu",
+       "example": "figura"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "j",
+       "example": "jaca"
+      },
+      {
+       "spelling": "x",
+       "example": "peixe"
+      },
+      {
+       "spelling": "z",
+       "example": "zero"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "s no fim da sílaba",
+       "example": "festa"
+      },
+      {
+       "spelling": "l no fim",
+       "example": "sol"
+      },
+      {
+       "spelling": "r no fim",
+       "example": "porta"
+      },
+      {
+       "spelling": "z no fim",
+       "example": "luz"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "ão",
+       "example": "pão"
+      },
+      {
+       "spelling": "an",
+       "example": "manga"
+      },
+      {
+       "spelling": "em",
+       "example": "bem"
+      },
+      {
+       "spelling": "en",
+       "example": "dente"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "rr",
+       "example": "carro"
+      },
+      {
+       "spelling": "ss",
+       "example": "osso"
+      },
+      {
+       "spelling": "s",
+       "example": "casa"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "h",
+       "example": "hora"
+      },
+      {
+       "spelling": "ch",
+       "example": "chuva"
+      },
+      {
+       "spelling": "nh",
+       "example": "ninho"
+      },
+      {
+       "spelling": "lh",
+       "example": "milho"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Livrinhos para imprimir, etapa 14: ce, ci, ç e ge, gi",
+   "metaDescription": "Textos curtos para alfabetização, 1º ano, etapa 14: ce, ci, ç e ge, gi. Palavra frequente: “sempre”. Livrinhos de uma folha, com perguntas para conversar.",
+   "books": [
+    {
+     "id": "a-girafa-no-cinema",
+     "title": "A girafa no cinema",
+     "line": "Novo na etapa 14: CE, CI, Ç e GE, GI (“girafa”, “cinema”, “moça”, “cabeça”, “macia”).",
+     "pages": {
+      "book": "livrinhos-k628-agirafanocinema",
+      "color": null,
+      "talk": "livrinhos-k631-agirafanocinema"
+     }
+    },
+    {
+     "id": "nao-chore",
+     "title": "Não chore!",
+     "line": "Novo na etapa 14: CE, CI, Ç e GE, GI (“cebola”, “Alice”).",
+     "pages": {
+      "book": "livrinhos-k628-naochore",
+      "color": null,
+      "talk": "livrinhos-k631-naochore"
+     }
+    },
+    {
+     "id": "a-magica-do-gelo",
+     "title": "A mágica do gelo",
+     "line": "Novo na etapa 14: CE, CI, Ç e GE, GI (“Cecília”, “gelo”, “mágica”, “certo”).",
+     "pages": {
+      "book": "livrinhos-k628-amagicadogelo",
+      "color": null,
+      "talk": "livrinhos-k631-amagicadogelo"
+     }
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "level": "A",
+   "slug": "nivel-a",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Livrinhos de leitura para imprimir, nível A | 1º ano",
+   "metaDescription": "Livrinhos com figuras, nível A: uma frase curta por página, uma estrutura que se repete e uma figura clara. Leitura para o 1º ano. Em letra bastão.",
+   "books": [
+    {
+     "id": "na-feira",
+     "title": "Na feira",
+     "pictureWords": [
+      "milho",
+      "banana",
+      "pão",
+      "queijo"
+     ],
+     "newWords": [
+      "feira"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-nafeira",
+      "color": "livrinhos-k630-nafeira",
+      "talk": "livrinhos-k631-nafeira"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "corn"
+     }
+    },
+    {
+     "id": "cade-a-meia",
+     "title": "Cadê a meia?",
+     "pictureWords": [
+      "sapato",
+      "gato",
+      "meia"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-cadeameia",
+      "color": null,
+      "talk": "livrinhos-k631-cadeameia"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "sock"
+     }
+    },
+    {
+     "id": "bom-dia",
+     "title": "Bom dia!",
+     "pictureWords": [
+      "sol",
+      "galo",
+      "coruja"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-bomdia",
+      "color": "livrinhos-k630-bomdia",
+      "talk": "livrinhos-k631-bomdia"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "sun"
+     }
+    },
+    {
+     "id": "minha-salada",
+     "title": "Minha salada",
+     "pictureWords": [
+      "tomate",
+      "pepino",
+      "minhoca"
+     ],
+     "newWords": [
+      "salada"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-minhasalada",
+      "color": "livrinhos-k630-minhasalada",
+      "talk": "livrinhos-k631-minhasalada"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "tomato"
+     }
+    },
+    {
+     "id": "minha-banda",
+     "title": "Minha banda",
+     "pictureWords": [
+      "tambor",
+      "violão",
+      "panela"
+     ],
+     "newWords": [
+      "banda"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-minhabanda",
+      "color": "livrinhos-k630-minhabanda",
+      "talk": "livrinhos-k631-minhabanda"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "drum"
+     }
+    },
+    {
+     "id": "quem-entra-na-agua",
+     "title": "Quem entra na água?",
+     "pictureWords": [
+      "gato",
+      "arara",
+      "capivara"
+     ],
+     "newWords": [
+      "entra",
+      "água"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-quementranaagua",
+      "color": "livrinhos-k630-quementranaagua",
+      "talk": "livrinhos-k631-quementranaagua"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "cat"
+     }
+    },
+    {
+     "id": "dia-de-chuva",
+     "title": "Dia de chuva",
+     "pictureWords": [
+      "chuva",
+      "pipoca",
+      "urso"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-diadechuva",
+      "color": "livrinhos-k630-diadechuva",
+      "talk": "livrinhos-k631-diadechuva"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "rainy"
+     }
+    }
+   ]
+  },
+  {
+   "level": "B",
+   "slug": "nivel-b",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Livrinhos de leitura para imprimir, nível B | 1º ano",
+   "metaDescription": "Livrinhos com figuras para imprimir, nível B: frases curtas e uma estrutura que muda, muitas vezes na última página. Leitura para o 1º ano. Em letra bastão.",
+   "books": [
+    {
+     "id": "hoje-tem-festa",
+     "title": "Hoje tem festa!",
+     "pictureWords": [
+      "bandeirinhas",
+      "milho",
+      "sanfona"
+     ],
+     "newWords": [
+      "toca"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-hojetemfesta",
+      "color": null,
+      "talk": "livrinhos-k631-hojetemfesta"
+     },
+     "cover": null
+    },
+    {
+     "id": "cade-o-mosquito",
+     "title": "Cadê o mosquito?",
+     "pictureWords": [
+      "mosquito",
+      "lagartixa",
+      "lua"
+     ],
+     "newWords": [
+      "mosquito"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-cadeomosquito",
+      "color": null,
+      "talk": "livrinhos-k631-cadeomosquito"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "mosquito"
+     }
+    },
+    {
+     "id": "minha-bicicleta",
+     "title": "Minha bicicleta",
+     "pictureWords": [
+      "bicicleta",
+      "capacete",
+      "pato"
+     ],
+     "newWords": [
+      "buzina"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-minhabicicleta",
+      "color": null,
+      "talk": "livrinhos-k631-minhabicicleta"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bicycle"
+     }
+    },
+    {
+     "id": "vem-formiga",
+     "title": "Vem, formiga!",
+     "pictureWords": [
+      "bolo",
+      "mesa",
+      "formiga"
+     ],
+     "newWords": [
+      "pedaço"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-vemformiga",
+      "color": null,
+      "talk": "livrinhos-k631-vemformiga"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "ant"
+     }
+    },
+    {
+     "id": "o-balde",
+     "title": "O balde",
+     "pictureWords": [
+      "balde",
+      "onda",
+      "caranguejo"
+     ],
+     "newWords": [
+      "balde",
+      "areia"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-obalde",
+      "color": null,
+      "talk": "livrinhos-k631-obalde"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "bucket"
+     }
+    },
+    {
+     "id": "ele-voa",
+     "title": "Ele voa!",
+     "pictureWords": [
+      "papel",
+      "avião",
+      "panela"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-elevoa",
+      "color": null,
+      "talk": "livrinhos-k631-elevoa"
+     },
+     "cover": {
+      "theme": "Things That Fly",
+      "noun": "paper_airplane"
+     }
+    },
+    {
+     "id": "ja-e-dia",
+     "title": "Já é dia!",
+     "pictureWords": [
+      "relógio",
+      "cama",
+      "cachorro"
+     ],
+     "newWords": [
+      "toca",
+      "cama"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-jaedia",
+      "color": "livrinhos-k630-jaedia",
+      "talk": "livrinhos-k631-jaedia"
+     },
+     "cover": {
+      "theme": "furniture",
+      "noun": "bed"
+     }
+    }
+   ]
+  },
+  {
+   "level": "C",
+   "slug": "nivel-c",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Livrinhos de leitura para imprimir, nível C | 1º ano",
+   "metaDescription": "Livrinhos com figuras para imprimir, nível C: histórias curtas e textos informativos, muitas páginas com duas frases. Leitura para o 1º ano.",
+   "books": [
+    {
+     "id": "faltou-luz",
+     "title": "Faltou luz!",
+     "pictureWords": [
+      "lanterna",
+      "coelho",
+      "abajur"
+     ],
+     "newWords": [
+      "acende"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-faltouluz",
+      "color": null,
+      "talk": "livrinhos-k631-faltouluz"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "flashlight"
+     }
+    },
+    {
+     "id": "uma-noite-na-areia",
+     "title": "Uma noite na areia",
+     "pictureWords": [
+      "tartaruga",
+      "lua",
+      "onda"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "livrinhos-k629-umanoitenaareia",
+      "color": null,
+      "talk": "livrinhos-k631-umanoitenaareia"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "sea_turtle"
+     }
+    },
+    {
+     "id": "o-mar-da-formiga",
+     "title": "O mar da formiga",
+     "pictureWords": [
+      "poça",
+      "rã",
+      "sol"
+     ],
+     "newWords": [
+      "onda"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-omardaformiga",
+      "color": null,
+      "talk": "livrinhos-k631-omardaformiga"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "puddle"
+     }
+    },
+    {
+     "id": "suco-para-dois",
+     "title": "Suco para dois",
+     "pictureWords": [
+      "laranja",
+      "cenoura",
+      "copo"
+     ],
+     "newWords": [
+      "irmãos"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-sucoparadois",
+      "color": "livrinhos-k630-sucoparadois",
+      "talk": "livrinhos-k631-sucoparadois"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "orange"
+     }
+    },
+    {
+     "id": "e-agora-onca",
+     "title": "E agora, onça?",
+     "pictureWords": [
+      "onça",
+      "tatu",
+      "arara"
+     ],
+     "newWords": [
+      "fome",
+      "onça"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-eagoraonca",
+      "color": null,
+      "talk": "livrinhos-k631-eagoraonca"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "jaguar"
+     }
+    },
+    {
+     "id": "pim-pom",
+     "title": "Pim, pom!",
+     "pictureWords": [
+      "chuva",
+      "balde",
+      "panela"
+     ],
+     "newWords": [
+      "pim",
+      "pom",
+      "banda"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-pimpom",
+      "color": "livrinhos-k630-pimpom",
+      "talk": "livrinhos-k631-pimpom"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "rainy"
+     }
+    },
+    {
+     "id": "e-carnaval",
+     "title": "É Carnaval!",
+     "pictureWords": [
+      "máscara",
+      "coroa",
+      "gato"
+     ],
+     "newWords": [
+      "Carnaval"
+     ],
+     "pages": {
+      "book": "livrinhos-k629-ecarnaval",
+      "color": null,
+      "talk": "livrinhos-k631-ecarnaval"
+     },
+     "cover": null
+    }
+   ]
+  }
+ ]
+}

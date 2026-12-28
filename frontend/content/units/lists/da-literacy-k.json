@@ -1,0 +1,1290 @@
+{
+ "$comment": "Børnehaveklassen (0. klasse), dansk: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.literacy.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "dak-dan-lyttelege",
+   "slug": "lyttelege-i-samling-boernehaveklassen",
+   "title": "Lyttelege i samling",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Lyttelege i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Sproglege til børnehaveklassen: {L} lektioner over {W} uger, hvor børnene lytter efter lyde, hilser på hinanden, aftaler regler for samtale og følger en besked.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ],
+     "title": "Hvad er det, der larmer?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:greet-ask-and-tell",
+     "types": [
+      "K-922"
+     ],
+     "title": "Hej, jeg hedder …: hils, spørg og fortæl",
+     "line": "BH.0.K1 BH.0.K6"
+    },
+    {
+     "point": "K:whole-body-listening",
+     "types": [
+      "K-924"
+     ],
+     "title": "Øjne, ører og krop: sådan lytter vi",
+     "line": "BH.0.K1 BH.0.K6"
+    },
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-735"
+     ],
+     "title": "Vores regler for samtale: én taler ad gangen",
+     "line": "BH.0.K1 BH.0.K6"
+    },
+    {
+     "point": "K:voice-that-fits",
+     "types": [
+      "K-930"
+     ],
+     "title": "Indestemme og udestemme",
+     "line": "BH.0.K1 BH.0.K6"
+    },
+    {
+     "point": "K:listen-and-follow-directions",
+     "types": [
+      "K-933"
+     ],
+     "title": "Lyt og farvelæg: tøj til efteråret",
+     "line": "BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-navn",
+   "slug": "mit-navn-boernehaveklassen",
+   "title": "Mit navn",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Mit navn i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Forløb til børnehaveklassen: {L} lektioner på 1 uge, hvor børnene finder bogstaverne i deres navn, skriver det i hånden og på tastatur og fortæller om sig selv.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-736"
+     ],
+     "title": "Mit navn: bogstaver og prikker",
+     "line": "BH.0.O1 BH.0.K1"
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-581",
+      "K-625"
+     ],
+     "title": "Jeg farvelægger mit navn og laver min navneplakat",
+     "line": "BH.0.O1 BH.0.K6"
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "jeg-skriver-mit-navn",
+     "types": [
+      "K-523"
+     ],
+     "title": "Jeg skriver mit navn",
+     "line": "BH.0.K1 BH.0.O1"
+    },
+    {
+     "point": "K:type-my-name",
+     "types": [
+      "K-169"
+     ],
+     "title": "Mit navn på tastaturet",
+     "line": "BH.0.K1 BH.0.O1"
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "id": "det-her-er-mig",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "title": "Det her er mig",
+     "line": "BH.0.K1 BH.0.K6"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-rim",
+   "slug": "rim-remser-og-sange-boernehaveklassen",
+   "title": "Rim, remser og sange",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Rim og remser i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Sproglege med rim og remser til børnehaveklassen: {L} lektioner over {W} uger, hvor børnene klapper rytmen, finder rimord og siger gamle danske remser.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "title": "Remser: klap rytmen, og find rimet",
+     "line": "BH.0.K1 BH.0.K4"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352",
+      "K-232"
+     ],
+     "title": "Rimer de to ord?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:finger-rhymes",
+     "types": [
+      "K-170"
+     ],
+     "title": "Fingerremser: ti små fingre",
+     "line": "BH.0.K1 BH.0.K4"
+    },
+    {
+     "point": "K:same-or-different-words",
+     "types": [
+      "K-914"
+     ],
+     "title": "Ens eller forskellige? Lyt godt efter",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:finish-the-rhyme",
+     "types": [
+      "K-187"
+     ],
+     "title": "Gør rimet færdigt",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "rimevendespil-og-rimdomino",
+     "types": [
+      "K-537",
+      "K-539"
+     ],
+     "title": "Rimevendespil og rimdomino",
+     "line": "BH.0.K1 BH.0.K6"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "hvilket-ord-rimer-ikke",
+     "types": [
+      "K-538"
+     ],
+     "title": "Hvilket ord rimer ikke?",
+     "line": "BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-blyant",
+   "slug": "skriveforberedende-oevelser-blyanten-i-gang",
+   "title": "Blyanten i gang: streger, buer og sløjfer",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Skriveforberedende øvelser i 0. klasse | Forløb",
+   "metaDescription": "Finmotorik i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene klipper langs streger og øver lige streger, zigzag, bølger, cirkler og sløjfer med blyant.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-426",
+      "K-387"
+     ],
+     "title": "Hvor starter jeg? Fra prikken og langs pilen",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "lige-streger-ned-hen-og-paa",
+     "types": [
+      "K-385",
+      "K-422"
+     ],
+     "title": "Lige streger: ned, hen og på skrå",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "zigzag-over-bjergene",
+     "types": [
+      "K-244",
+      "K-423"
+     ],
+     "title": "Zigzag over bjergene",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "boelger-paa-vandet",
+     "types": [
+      "K-245",
+      "K-431"
+     ],
+     "title": "Bølger på vandet",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "rundt-og-rundt-cirkler-og-andre",
+     "types": [
+      "K-421",
+      "K-386"
+     ],
+     "title": "Rundt og rundt: cirkler og andre former",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "sloejfer-og-spiraler",
+     "types": [
+      "K-246",
+      "K-424"
+     ],
+     "title": "Sløjfer og spiraler",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "goer-billederne-faerdige",
+     "types": [
+      "K-428",
+      "K-247"
+     ],
+     "title": "Gør billederne færdige",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "klip-langs-stregerne",
+     "types": [
+      "K-481"
+     ],
+     "title": "Klip langs stregerne",
+     "line": "BH.0.K1 BH.0.K4"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-bogstaver-1",
+   "slug": "bogstaverne-i-0-klasse-ugens-bogstav",
+   "title": "Bogstaverne kommer: form, navn og lyd",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Bogstaver i 0. klasse: Ugens bogstav | Undervisningsforløb",
+   "metaDescription": "Bogstavforløb til børnehaveklassen: {L} lektioner, hvor børnene synger alfabetet, lærer ugens bogstav med form, navn og lyd og skriver de første.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:alphabet-order",
+     "id": "alfabettoget-syng-og-peg-paa-bogstaverne",
+     "types": [
+      "K-530"
+     ],
+     "title": "Alfabettoget: syng, og peg på bogstaverne",
+     "line": "BH.0.O1"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "ugens-bogstav-form-navn-og-lyd",
+     "types": [
+      "K-317"
+     ],
+     "title": "Ugens bogstav: form, navn og lyd",
+     "line": "BH.0.O1 BH.0.K1"
+    },
+    {
+     "point": "K:letter-identification",
+     "id": "bogstavjagt-i-klassen",
+     "types": [
+      "K-532",
+      "K-616"
+     ],
+     "title": "Bogstavjagt i klassen",
+     "line": "BH.0.O1"
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "skriv-a-b-c-og-d",
+     "types": [
+      "K-258",
+      "K-283"
+     ],
+     "title": "Skriv A, B, C og D",
+     "line": "BH.0.O1 BH.0.K1"
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "skriv-e-f-og-ugens-bogstav",
+     "types": [
+      "K-238",
+      "K-278"
+     ],
+     "title": "Skriv E, F og ugens bogstav: stort og småt",
+     "line": "BH.0.O1 BH.0.K1"
+    },
+    {
+     "point": "K:letter-identification",
+     "id": "hvor-gemmer-bogstavet-sig",
+     "types": [
+      "K-229",
+      "K-327"
+     ],
+     "title": "Hvor gemmer bogstavet sig?",
+     "line": "BH.0.O1"
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "skriv-g-til-l",
+     "types": [
+      "K-254",
+      "K-279"
+     ],
+     "title": "Skriv G til L",
+     "line": "BH.0.O1 BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-stavelser",
+   "slug": "stavelser-og-ord-boernehaveklassen",
+   "title": "Klap, hop og del: ord og stavelser",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Stavelser i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Sproglig opmærksomhed i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene klapper stavelser, finder lange og korte ord og sætter to ord sammen til ét.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-541"
+     ],
+     "title": "Klap og tæl",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "hvor-mange-stavelser",
+     "types": [
+      "K-233",
+      "K-234"
+     ],
+     "title": "Hvor mange stavelser?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ],
+     "title": "Lange ord og korte ord",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ],
+     "title": "To ord bliver til ét nyt",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ],
+     "title": "Stavelsesleg: hvad er der tilbage?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:how-many-words",
+     "types": [
+      "K-911"
+     ],
+     "title": "Hvor mange ord hører du?",
+     "line": "BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-eventyr",
+   "slug": "eventyr-i-0-klasse-bukke-bruse",
+   "title": "Eventyr i børnehaveklassen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Eventyr i 0. klasse: Bukkene Bruse | Undervisningsforløb",
+   "metaDescription": "Eventyrforløb til børnehaveklassen: {L} lektioner over {W} uger med Bukkene Bruse, Pandekagen og Guldlok. Børnene gætter, genfortæller og spiller dukketeater.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-743"
+     ],
+     "title": "Eventyr med tre: bukke og bjørne",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ],
+     "title": "Hvad sker der nu? Gæt, og find spor",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ],
+     "title": "Fortæl eventyret igen",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ],
+     "title": "Dukketeater: hvem siger hvad?",
+     "line": "BH.0.K1 BH.0.K4"
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ],
+     "title": "To eventyr: hvad er ens, og hvad er forskelligt?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:fairy-tale-fable-rhyme",
+     "types": [
+      "K-939"
+     ],
+     "title": "Eventyr, fabel eller remse?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:feel-with-a-character",
+     "types": [
+      "K-193"
+     ],
+     "title": "Hvordan har hun det? Lev dig ind i en figur",
+     "line": "BH.0.K1 BH.0.K6"
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "foerst-saa-og-til-sidst",
+     "types": [
+      "K-379",
+      "K-381"
+     ],
+     "title": "Først, så og til sidst",
+     "line": "BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-boger",
+   "slug": "hoejtlaesning-i-0-klasse",
+   "title": "Højtlæsning og gode bøger",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Højtlæsning i 0. klasse | Undervisningsforløb til dansk",
+   "metaDescription": "Højtlæsning i børnehaveklassen: {L} lektioner over {W} uger om forsiden, personerne, nye ord og problemet i bogen og om at vælge en bog på biblioteket.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-741"
+     ],
+     "title": "Forsiden: titel, forfatter og illustrator",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "K-742"
+     ],
+     "title": "Hvem er med, hvor er de, og hvad sker der?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "types": [
+      "K-926"
+     ],
+     "title": "Et nyt ord fra bogen",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:problem-and-solution",
+     "types": [
+      "K-942"
+     ],
+     "title": "Hvad er problemet, og hvordan løser de det?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:story-reminds-me-of",
+     "types": [
+      "K-832"
+     ],
+     "title": "Det minder mig om …",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:opinion-favorite-why",
+     "types": [
+      "K-919"
+     ],
+     "title": "Min yndlingsbog, fordi …",
+     "line": "BH.0.K1 BH.0.K6"
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ],
+     "title": "Jeg vælger en bog på biblioteket",
+     "line": "BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-ord",
+   "slug": "ord-og-begreber-boernehaveklassen",
+   "title": "Ord og begreber",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Ord og begreber i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Ordforråd i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene sorterer, finder modsætninger, leger med ord som krone og pære og viser ord med kroppen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-042",
+      "K-235"
+     ],
+     "title": "Hvad hører sammen? Vi sorterer",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "types": [
+      "K-043"
+     ],
+     "title": "Hvilken passer ikke?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:opposites",
+     "types": [
+      "K-351"
+     ],
+     "title": "Modsætninger",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:place-words",
+     "id": "foran-bagved-mellem-og-ved-siden",
+     "types": [
+      "G1-672"
+     ],
+     "title": "Foran, bagved, mellem og ved siden af",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:two-meanings",
+     "types": [
+      "K-909"
+     ],
+     "title": "Ét ord, to billeder",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:real-life-word-connections",
+     "types": [
+      "K-936"
+     ],
+     "title": "Stille ting og larmende ting",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ],
+     "title": "Liste, hoppe, vralte: vis det med kroppen",
+     "line": "BH.0.K1 BH.0.K4"
+    },
+    {
+     "point": "K:say-it-right",
+     "types": [
+      "K-875"
+     ],
+     "title": "Én bil, mange biler: sådan siger vi det",
+     "line": "BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-sprog",
+   "slug": "mange-sprog-og-dialekter-0-klasse",
+   "title": "Mange sprog og mange måder at tale på",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Mange sprog i 0. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Forløb om sprog til børnehaveklassen: {L} lektioner omkring modersmålsdagen den 21. februar med hjemmesprog, dansk på forskellige måder og ord, der gør godt.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-906"
+     ],
+     "title": "Én ting, mange sprog",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:bilingual-cards",
+     "id": "tosprogede-billedkort",
+     "types": [
+      "K-350"
+     ],
+     "title": "Tosprogede billedkort",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:ways-of-speaking",
+     "types": [
+      "K-856"
+     ],
+     "title": "Jeg, a eller æ? Vi taler dansk på mange måder",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:words-affect-others",
+     "types": [
+      "K-081"
+     ],
+     "title": "Ord, der varmer, og ord, der gør ondt",
+     "line": "BH.0.K6"
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ],
+     "title": "Spørg videre: hvilket spørgsmål passer?",
+     "line": "BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-bogstaver-2",
+   "slug": "hele-alfabetet-i-0-klasse",
+   "title": "Hele alfabetet fra A til Å",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Alfabetet i 0. klasse: A til Å | Undervisningsforløb i dansk",
+   "metaDescription": "Alfabetet i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene skriver bogstaver, finder store og små, lærer vokalerne og slår op i en billedordbog.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:letter-formation",
+     "id": "skriv-m-til-r",
+     "types": [
+      "K-255",
+      "K-280"
+     ],
+     "title": "Skriv M til R",
+     "line": "BH.0.O1 BH.0.K1"
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "skriv-s-til-z",
+     "types": [
+      "K-256",
+      "K-281"
+     ],
+     "title": "Skriv S til Z",
+     "line": "BH.0.O1 BH.0.K1"
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "skriv-ae-oe-og-aa",
+     "types": [
+      "K-257",
+      "K-282"
+     ],
+     "title": "Skriv Æ, Ø og Å",
+     "line": "BH.0.O1 BH.0.K1"
+    },
+    {
+     "point": "K:letter-case",
+     "types": [
+      "K-222"
+     ],
+     "title": "Store og små bogstaver",
+     "line": "BH.0.O1"
+    },
+    {
+     "point": "K:vowels-consonants",
+     "id": "farvelaeg-de-ni-vokaler",
+     "types": [
+      "K-533"
+     ],
+     "title": "Farvelæg de ni vokaler",
+     "line": "BH.0.O1"
+    },
+    {
+     "point": "K:alphabet-order",
+     "id": "prik-til-prik-i-alfabetets-raekkefoelge",
+     "types": [
+      "K-309",
+      "K-473"
+     ],
+     "title": "Prik til prik i alfabetets rækkefølge",
+     "line": "BH.0.O1"
+    },
+    {
+     "point": "K:picture-dictionary",
+     "types": [
+      "K-913"
+     ],
+     "title": "Find billedet i billedordbogen",
+     "line": "BH.0.O1 BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-lyde",
+   "slug": "lydene-i-ordet-boernehaveklassen",
+   "title": "Lydene i ordet",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Forlyd og lyde i 0. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Sproglig opmærksomhed i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene finder forlyden, taler robotsprog og lægger en brik for hver lyd i ordet.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "begynder-ordene-med-samme-lyd",
+     "types": [
+      "K-535"
+     ],
+     "title": "Begynder ordene med samme lyd?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "sorter-billederne-efter-forlyd",
+     "types": [
+      "K-228",
+      "K-221"
+     ],
+     "title": "Sortér billederne efter forlyd",
+     "line": "BH.0.K1 BH.0.O1"
+    },
+    {
+     "point": "K:make-the-sounds",
+     "types": [
+      "K-186"
+     ],
+     "title": "Hvad gør munden, når du siger s, m og f?",
+     "line": "BH.0.K1 BH.0.O1"
+    },
+    {
+     "point": "K:onset-rime-blend",
+     "types": [
+      "K-908"
+     ],
+     "title": "Robotsprog: hvilket ord er det?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:push-the-sounds",
+     "types": [
+      "K-916"
+     ],
+     "title": "En brik for hver lyd",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "hvor-mange-lyde-hoerer-du",
+     "types": [
+      "K-329"
+     ],
+     "title": "Hvor mange lyde hører du?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:sound-position",
+     "types": [
+      "K-326"
+     ],
+     "title": "Forrest, i midten eller bagest?",
+     "line": "BH.0.K1 BH.0.O1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-fortaelle",
+   "slug": "fortaelle-og-forklare-boernehaveklassen",
+   "title": "Fortælle, forklare og spørge",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Mundtligt sprog i 0. klasse: Fortælle | Undervisningsforløb",
+   "metaDescription": "Mundtligt sprog i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene fortæller med fortællehånden, laver gåder, siger hvorfor og beder om hjælp.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-737"
+     ],
+     "title": "Fortællehånden",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "title": "Gåder: hvem er jeg?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "types": [
+      "K-937"
+     ],
+     "title": "Sig mere: gør sætningen længere",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:follow-steps-in-order",
+     "types": [
+      "K-934"
+     ],
+     "title": "Lyt, og gør det: tre ting efter hinanden",
+     "line": "BH.0.K1 BH.0.K6"
+    },
+    {
+     "point": "K:speak-clearly",
+     "types": [
+      "K-931"
+     ],
+     "title": "Jeg er glad, fordi …",
+     "line": "BH.0.K1 BH.0.K6"
+    },
+    {
+     "point": "K:ask-for-help",
+     "types": [
+      "K-932"
+     ],
+     "title": "Hvem kan hjælpe mig? Sig, hvad du har brug for",
+     "line": "BH.0.K1 BH.0.K6"
+    },
+    {
+     "point": "K:small-moment-draw-write",
+     "types": [
+      "K-920"
+     ],
+     "title": "Noget, jeg har oplevet: tegn, og fortæl",
+     "line": "BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-skrift",
+   "slug": "skrift-omkring-os-0-klasse",
+   "title": "Skrift omkring os",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Skrift omkring os i 0. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Forløb til børnehaveklassen: {L} lektioner, hvor børnene læser skilte og symboler, ser, hvor man begynder at læse, tæller ord og sender en besked på mange måder.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "title": "Skilte og symboler omkring os",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:left-to-right",
+     "types": [
+      "K-917"
+     ],
+     "title": "Hvor begynder vi at læse?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:spoken-written-words",
+     "types": [
+      "K-738"
+     ],
+     "title": "Ét ord, én rude",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "ordkort-med-billeder",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "title": "Ordkort med billeder",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:ways-to-send-a-message",
+     "types": [
+      "K-739"
+     ],
+     "title": "Hvordan sender vi en besked?",
+     "line": "BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-skrive",
+   "slug": "boernestavning-og-opdagende-skrivning-0-klasse",
+   "title": "Vi skriver på vores egen måde",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Børnestavning i 0. klasse | Forløb om opdagende skrivning",
+   "metaDescription": "Opdagende skrivning i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene skriver sedler, lister og kort med børnestavning og læser en hemmelig besked.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:write-for-a-reason",
+     "types": [
+      "K-879"
+     ],
+     "title": "Jeg skriver på min egen måde: en seddel og en liste",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:label-first-sounds",
+     "types": [
+      "K-883"
+     ],
+     "title": "Navnesedler: skriv den første lyd",
+     "line": "BH.0.K1 BH.0.O1"
+    },
+    {
+     "point": "1:secret-code",
+     "types": [
+      "G1-539"
+     ],
+     "title": "Hemmelig besked: billeder bliver til bogstaver",
+     "line": "BH.0.K1 BH.0.O1"
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "mine-foerste-ord",
+     "types": [
+      "K-289",
+      "K-310"
+     ],
+     "title": "Mine første ord",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:my-own-message",
+     "types": [
+      "K-190"
+     ],
+     "title": "Min egen besked",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:class-thank-you-note",
+     "types": [
+      "K-880"
+     ],
+     "title": "Takkekort til en, der har hjulpet os",
+     "line": "BH.0.K1 BH.0.K6"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-laese",
+   "slug": "de-foerste-ord-laesning-i-0-klasse",
+   "title": "Vi læser de første ord",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Læsning i 0. klasse: De første ord | Undervisningsforløb",
+   "metaDescription": "Læseforløb til børnehaveklassen: {L} lektioner over {W} uger, hvor børnene bygger ord med bogstavbrikker, læser små ord, spiller banko og læser en lille bog sammen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:cvc-build",
+     "id": "byg-ord-med-bogstavbrikker",
+     "types": [
+      "K-734"
+     ],
+     "title": "Byg ord med bogstavbrikker",
+     "line": "BH.0.K1 BH.0.O1"
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "find-ordet-til-billedet",
+     "types": [
+      "K-225"
+     ],
+     "title": "Find ordet til billedet",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:sight-words-reading",
+     "id": "de-smaa-ord-jeg-er-en",
+     "types": [
+      "K-392"
+     ],
+     "title": "De små ord: jeg, er, en og og",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "billedbanko",
+     "types": [
+      "K-569",
+      "K-574"
+     ],
+     "title": "Billedbanko",
+     "line": "BH.0.K1 BH.0.K6"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "vi-laeser-en-lille-bog-sammen",
+     "types": [
+      "K-630"
+     ],
+     "title": "Vi læser en lille bog sammen",
+     "line": "BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-fakta",
+   "slug": "fagboeger-og-medier-i-0-klasse",
+   "title": "Fagbøger, plakater og medier",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Fagbøger og medier i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Forløb til børnehaveklassen: {L} lektioner over {W} uger, hvor børnene lærer af en fagbog, følger en opskrift i billeder og undersøger plakater, film og lydbøger.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:fact-book-or-story-book",
+     "types": [
+      "K-744"
+     ],
+     "title": "Historie eller fagbog?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:fact-text-key-details",
+     "types": [
+      "K-945"
+     ],
+     "title": "Hvad lærer vi af fagbogen?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:pictures-and-text",
+     "types": [
+      "K-946"
+     ],
+     "title": "Billeder, der forklarer",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ],
+     "title": "Trin for trin: en opskrift i billeder",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:posters-persuade",
+     "types": [
+      "K-949"
+     ],
+     "title": "Hvad vil plakaten have os til?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:books-screens-sounds",
+     "types": [
+      "K-948"
+     ],
+     "title": "Bog, film eller lydbog?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:is-it-true-in-media",
+     "types": [
+      "K-171"
+     ],
+     "title": "Er det rigtigt? Billede, video og reklame",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:what-to-share-online",
+     "types": [
+      "K-740"
+     ],
+     "title": "Hvad må vi vise frem? Spørg først!",
+     "line": "BH.0.K1 BH.0.K6"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-skabe",
+   "slug": "fortaelle-med-billeder-lyd-og-leg-0-klasse",
+   "title": "Fortæl med billeder, lyd og leg",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Fortæl med billeder, lyd og leg | Forløb til 0. klasse",
+   "metaDescription": "Kreativt danskforløb til børnehaveklassen: {L} lektioner med billedsamtale, lydfortælling, billedbogsbiograf, egen film og en leg, som børnene lærer hinanden.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:picture-talk",
+     "types": [
+      "K-083"
+     ],
+     "title": "Billedsamtale: hvad fortæller billedet?",
+     "line": "BH.0.K4 BH.0.K1"
+    },
+    {
+     "point": "K:sound-story",
+     "types": [
+      "K-084"
+     ],
+     "title": "Vi spiller en lydfortælling",
+     "line": "BH.0.K4"
+    },
+    {
+     "point": "K:pictures-and-words",
+     "types": [
+      "G1-696"
+     ],
+     "title": "Billedbogsbiograf: billede, tekst og lyd",
+     "line": "BH.0.K4 BH.0.K1"
+    },
+    {
+     "point": "K:film-storyboard",
+     "types": [
+      "K-085"
+     ],
+     "title": "Vores egen film, billede for billede",
+     "line": "BH.0.K4 BH.0.K1"
+    },
+    {
+     "point": "K:teach-a-game",
+     "types": [
+      "K-086"
+     ],
+     "title": "Lær os en leg",
+     "line": "BH.0.K6 BH.0.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-dan-bogen",
+   "slug": "bogen-om-mig-afslutning-boernehaveklassen",
+   "title": "Bogen om mig",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Bogen om mig: Afslutning i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Afslutning i børnehaveklassen: {L} lektioner, hvor børnene laver bogen om sig selv, viser, hvad de kan, fortæller, mens en voksen skriver, og viser bogen frem.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:all-about-me-personal",
+     "id": "det-kan-jeg",
+     "types": [
+      "K-345"
+     ],
+     "title": "Det kan jeg!",
+     "line": "BH.0.K6"
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "id": "min-ven-og-mig",
+     "types": [
+      "G1-531"
+     ],
+     "title": "Min ven og mig",
+     "line": "BH.0.K6 BH.0.K1"
+    },
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "title": "Jeg fortæller, du skriver",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:share-and-celebrate",
+     "types": [
+      "K-881"
+     ],
+     "title": "Vi viser vores bog frem",
+     "line": "BH.0.K6 BH.0.K4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "dak-dan-lyttelege",
+   "dak-dan-navn",
+   "dak-dan-rim",
+   "dak-dan-blyant",
+   "dak-dan-bogstaver-1",
+   "dak-dan-stavelser",
+   "dak-dan-eventyr",
+   "dak-dan-boger",
+   "dak-dan-ord",
+   "dak-dan-sprog",
+   "dak-dan-bogstaver-2",
+   "dak-dan-lyde",
+   "dak-dan-fortaelle",
+   "dak-dan-skrift",
+   "dak-dan-skrive",
+   "dak-dan-laese",
+   "dak-dan-fakta",
+   "dak-dan-skabe",
+   "dak-dan-bogen"
+  ]
+ }
+}

@@ -1,0 +1,1142 @@
+{
+ "$comment": "2. klasse, dansk: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.literacy.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "da2-dan-laesestrategier",
+   "slug": "laesestrategier-2-klasse",
+   "title": "Læsestrategier: før, under og efter læsningen",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Læsestrategier i 2. klasse | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med læsestrategier: læsebuer, at gætte, at forstå svære ord, at se billeder i hovedet og fortælle det vigtigste.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:reading-in-phrases",
+     "types": [
+      "G2-710"
+     ],
+     "title": "Læsebuer: læs med flyd",
+     "line": "DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "2:predict-and-check",
+     "types": [
+      "G2-711"
+     ],
+     "title": "Før jeg læser: hvad tror jeg, der sker?",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:hard-words-detective",
+     "types": [
+      "G2-712"
+     ],
+     "title": "Når et ord er svært",
+     "line": "DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "2:pictures-in-the-head",
+     "types": [
+      "G2-713"
+     ],
+     "title": "Billeder i hovedet",
+     "line": "DAN.2.K1 DAN.2.K3"
+    },
+    {
+     "point": "2:questions-on-and-between-lines",
+     "types": [
+      "G2-714"
+     ],
+     "title": "Svaret på linjen og mellem linjerne",
+     "line": "DAN.2.K1 DAN.2.K3"
+    },
+    {
+     "point": "2:tell-the-most-important",
+     "types": [
+      "G2-715"
+     ],
+     "title": "Fortæl det vigtigste",
+     "line": "DAN.2.K1 DAN.2.K2"
+    },
+    {
+     "point": "2:partner-reading",
+     "types": [
+      "G2-654"
+     ],
+     "title": "Læsemakkere: vi læser sammen",
+     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K4"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-dobbelt",
+   "slug": "dobbeltkonsonant-2-klasse",
+   "title": "Lang og kort vokal, enkelt og dobbelt konsonant",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Dobbeltkonsonant i 2. klasse: Regler | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne hører lang og kort vokal, skriver enkelt eller dobbelt konsonant, bøjer kat til katte og tager diktat.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:short-or-long-vowel",
+     "types": [
+      "G2-703"
+     ],
+     "title": "Lang eller kort vokal? Lyt, og sæt mærke",
+     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:spelling-rules",
+     "types": [
+      "G2-704"
+     ],
+     "title": "Kort vokal foran to ens konsonanter",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "kort-vokal-foran-to-forskellige-konsonanter",
+     "types": [
+      "G2-705"
+     ],
+     "title": "Kort vokal foran to forskellige konsonanter",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:vowel-length-word-pairs",
+     "types": [
+      "G2-706"
+     ],
+     "title": "Ordpar: læse og læsse, pile og pille",
+     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:m-or-mm",
+     "types": [
+      "G2-708"
+     ],
+     "title": "Kat og katten: når ordet bliver længere",
+     "line": "DAN.2.K2 DAN.2.O3 DAN.2.K4"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "ugens-staveregel",
+     "types": [
+      "G2-315",
+      "G2-326"
+     ],
+     "title": "Ugens staveregel",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:dictation-vowel-length",
+     "types": [
+      "G2-709"
+     ],
+     "title": "Diktat: lang og kort vokal",
+     "line": "DAN.2.K2 DAN.2.O3"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-saetninger",
+   "slug": "saetninger-og-tegn-2-klasse",
+   "title": "Sætninger, tegn og store bogstaver",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Punktum og stort bogstav i 2. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med stort begyndelsesbogstav, punktum, spørgsmålstegn og udråbstegn, navne, bindeord og sætninger, der bygges ud.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:unscramble-sentence",
+     "id": "saetning-eller-ej",
+     "types": [
+      "G1-501",
+      "G1-502"
+     ],
+     "title": "Sætning eller ej?",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "types": [
+      "G2-274",
+      "G2-307"
+     ],
+     "title": "Stort bogstav og punktum",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G2-725"
+     ],
+     "title": "Punktum, spørgsmålstegn eller udråbstegn?",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "hvilket-tegn-passer-til-sidst",
+     "types": [
+      "G2-281",
+      "G2-311"
+     ],
+     "title": "Hvilket tegn passer til sidst?",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:capitals-special-names",
+     "types": [
+      "G2-726"
+     ],
+     "title": "Stort bogstav i navne",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:question-words",
+     "types": [
+      "G2-356",
+      "G2-357"
+     ],
+     "title": "Stil spørgsmål til billedet",
+     "line": "DAN.2.K1 DAN.2.K2"
+    },
+    {
+     "point": "1:joining-words",
+     "types": [
+      "G1-594"
+     ],
+     "title": "Og, men, for og så: bind sætningerne sammen",
+     "line": "DAN.2.K2 DAN.2.K4"
+    },
+    {
+     "point": "2:expansion-test",
+     "types": [
+      "G2-892"
+     ],
+     "title": "Byg sætningen ud: hvor, hvornår og hvordan?",
+     "line": "DAN.2.K2 DAN.2.K4"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-stumme",
+   "slug": "stumme-bogstaver-2-klasse-hv-hj-nd-ld",
+   "title": "Stumme bogstaver: hv, hj, nd og ld",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Stumme bogstaver i 2. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger om bogstaver, man ikke hører: h i hvid og hjul, d i hund og kold, g i kage og farlig. Med diktat.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:hv-words",
+     "types": [
+      "G2-176"
+     ],
+     "title": "Hvad, hvem, hvor og hvid: ord med hv",
+     "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "2:j-sound",
+     "types": [
+      "G2-722"
+     ],
+     "title": "Jul og hjul: j eller hj?",
+     "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "2:silent-letters",
+     "types": [
+      "G2-872"
+     ],
+     "title": "Stumt d: hund, vand og kold",
+     "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "2:silent-t-and-g",
+     "types": [
+      "G2-177"
+     ],
+     "title": "Kage, farlig og det: stumt g og t",
+     "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "stavedetektiven",
+     "types": [
+      "G2-325",
+      "G2-324"
+     ],
+     "title": "Stavedetektiven",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:sentence-dictation",
+     "types": [
+      "G2-180"
+     ],
+     "title": "Sætningsdiktat: hør, skriv og ret",
+     "line": "DAN.2.K2 DAN.2.O3"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-lyde",
+   "slug": "samme-lyd-flere-stavemaader-2-klasse",
+   "title": "Samme lyd, flere stavemåder",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Stavning i 2. klasse: Svære lyde | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger om lyde med flere stavemåder: hej og jeg, hav og skov, sok og måne, sjov og chokolade, og om de hyppige ord.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:ei-sound-eg-egn",
+     "types": [
+      "G2-178"
+     ],
+     "title": "Hej, jeg og mig: samme lyd på flere måder",
+     "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "hoej-hav-og-skov-oej-av",
+     "types": [
+      "G1-702"
+     ],
+     "title": "Høj, hav og skov: øj, av og ov",
+     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:short-o-for-aa",
+     "types": [
+      "G2-179"
+     ],
+     "title": "Sok, kop og måne: å-lyden med o eller å",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "types": [
+      "G2-051"
+     ],
+     "title": "Fisk, kys og gulv: vælg den rigtige vokal",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:sj-sound",
+     "types": [
+      "G2-720"
+     ],
+     "title": "Sjov, sjal og chokolade: sj-lyden",
+     "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "2:spell-frequent-words",
+     "types": [
+      "G2-921"
+     ],
+     "title": "De hyppige ord: skriv dem rigtigt",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:practise-learning-words",
+     "types": [
+      "G2-920"
+     ],
+     "title": "Øv dine øveord: skriv og makkerdiktat",
+     "line": "DAN.2.K2 DAN.2.O3"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-laes-svar",
+   "slug": "laeseforstaaelse-2-klasse-laes-og-svar",
+   "title": "Læse, forstå og vælge bøger",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Læseforståelse i 2. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne læser små historier og svarer, sætter ord ind i en tekst, besøger biblioteket og fører læselog.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:read-and-answer",
+     "types": [
+      "G2-254",
+      "G2-269"
+     ],
+     "title": "Læs og svar: en dag på stranden",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "laes-og-svar-biblioteket-og-kaelkedagen",
+     "types": [
+      "G2-270",
+      "G2-271"
+     ],
+     "title": "Læs og svar: biblioteket og kælkedagen",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "laes-og-svar-bageren-og-skovturen",
+     "types": [
+      "G2-272",
+      "G2-273"
+     ],
+     "title": "Læs og svar: bageren og skovturen",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "rigtigt-eller-forkert-find-det-i",
+     "types": [
+      "G1-504",
+      "G1-505"
+     ],
+     "title": "Rigtigt eller forkert? Find det i teksten",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:cloze-context",
+     "types": [
+      "G2-350"
+     ],
+     "title": "Sæt ordene ind i historien",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:library-visit",
+     "types": [
+      "G2-663"
+     ],
+     "title": "Vi besøger biblioteket",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:reading-journal",
+     "types": [
+      "G2-665"
+     ],
+     "title": "Min læselog",
+     "line": "DAN.2.K1 DAN.2.K3"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-eventyr",
+   "slug": "eventyr-2-klasse",
+   "title": "Eventyr: der var engang",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Eventyr i 2. klasse: Der var engang | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger om eventyrets kendetegn, to udgaver af samme eventyr, figurernes stemmer og et lille eventyr, eleverne selv skriver.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:fairy-tale-features",
+     "types": [
+      "G2-666"
+     ],
+     "title": "Hvordan kender jeg et eventyr?",
+     "line": "DAN.2.K3"
+    },
+    {
+     "point": "2:two-versions-of-a-tale",
+     "types": [
+      "G2-889"
+     ],
+     "title": "To udgaver af samme eventyr",
+     "line": "DAN.2.K3"
+    },
+    {
+     "point": "2:play-a-character",
+     "types": [
+      "G2-982"
+     ],
+     "title": "Spil en figur: stemme og bevægelse",
+     "line": "DAN.2.K4 DAN.2.K3"
+    },
+    {
+     "point": "2:write-short-fairy-tale",
+     "types": [
+      "G2-007"
+     ],
+     "title": "Skriv dit eget lille eventyr",
+     "line": "DAN.2.K2 DAN.2.O2"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-skrive",
+   "slug": "skrive-historie-2-klasse",
+   "title": "Skrive en historie",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Skrive historie i 2. klasse | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger fra sætninger til en hel historie med begyndelse, midte og slutning, historiekort og respons fra en makker.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:describe-a-picture",
+     "types": [
+      "G2-299",
+      "G2-300"
+     ],
+     "title": "Skriv til billedet",
+     "line": "DAN.2.K2 DAN.2.O2"
+    },
+    {
+     "point": "2:retell-with-starters",
+     "types": [
+      "G2-378"
+     ],
+     "title": "Skriv til en billedserie",
+     "line": "DAN.2.K2 DAN.2.O2"
+    },
+    {
+     "point": "2:story-beginning-ending",
+     "types": [
+      "G2-733"
+     ],
+     "title": "Begyndelse, midte og slutning",
+     "line": "DAN.2.K2 DAN.2.K3"
+    },
+    {
+     "point": "2:describe-a-character",
+     "types": [
+      "G2-734"
+     ],
+     "title": "Beskriv en person",
+     "line": "DAN.2.K2 DAN.2.K3"
+    },
+    {
+     "point": "2:plan-story-map",
+     "types": [
+      "G2-735"
+     ],
+     "title": "Planlæg med et historiekort",
+     "line": "DAN.2.K2"
+    },
+    {
+     "point": "2:write-story-three-parts",
+     "types": [
+      "G2-736"
+     ],
+     "title": "Skriv historien",
+     "line": "DAN.2.K2 DAN.2.O2"
+    },
+    {
+     "point": "2:revise-edit-story",
+     "types": [
+      "G2-737"
+     ],
+     "title": "Læs for en ven, og gør teksten bedre",
+     "line": "DAN.2.K2 DAN.2.O3"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-mundtlig",
+   "slug": "mundtlig-fremlaeggelse-2-klasse",
+   "title": "Tale, lytte og fremlægge",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Mundtlig dansk i 2. klasse: Første fremlæggelse | Forløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne taler i gruppe, fortæller om en oplevelse, holder en fremlæggelse og ser, hvad ord gør ved andre.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:build-on-others-talk",
+     "types": [
+      "G2-727"
+     ],
+     "title": "Samtale i gruppe: byg videre, og spørg",
+     "line": "DAN.2.K4"
+    },
+    {
+     "point": "2:tell-an-event-orally",
+     "types": [
+      "G2-728"
+     ],
+     "title": "Fortæl om noget, der er sket",
+     "line": "DAN.2.K2 DAN.2.K4"
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "types": [
+      "G2-730"
+     ],
+     "title": "Min første fremlæggelse: mit yndlingsdyr",
+     "line": "DAN.2.K2"
+    },
+    {
+     "point": "2:listen-and-comment",
+     "types": [
+      "G2-731"
+     ],
+     "title": "Lyt, og giv en kommentar",
+     "line": "DAN.2.K4 DAN.2.K2"
+    },
+    {
+     "point": "2:give-oral-instructions",
+     "types": [
+      "G2-732"
+     ],
+     "title": "Tegn det, jeg siger",
+     "line": "DAN.2.K4"
+    },
+    {
+     "point": "2:polite-requests",
+     "types": [
+      "G2-659"
+     ],
+     "title": "Hvordan spørger jeg? Venligt og tydeligt",
+     "line": "DAN.2.K4"
+    },
+    {
+     "point": "2:words-do-something",
+     "types": [
+      "G2-181"
+     ],
+     "title": "Samme besked, andre ord",
+     "line": "DAN.2.K4"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-navneord",
+   "slug": "navneord-og-tillaegsord-2-klasse",
+   "title": "Navneord og tillægsord",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Navneord og tillægsord i 2. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med navneord, tillægsord og udsagnsord, en og et, hunden og huset, flertal, gradbøjning og en stor eller et stort.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:word-classes",
+     "types": [
+      "G1-293",
+      "G1-300"
+     ],
+     "title": "Navneord, udsagnsord og tillægsord",
+     "line": "DAN.2.K4"
+    },
+    {
+     "point": "1:articles",
+     "types": [
+      "G1-522"
+     ],
+     "title": "En eller et?",
+     "line": "DAN.2.K4"
+    },
+    {
+     "point": "2:articles-definite-indefinite",
+     "types": [
+      "G2-717"
+     ],
+     "title": "En hund og hunden: ubestemt og bestemt",
+     "line": "DAN.2.K4 DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:plural-nouns",
+     "types": [
+      "G2-349"
+     ],
+     "title": "Flere end én: biler, huse og får",
+     "line": "DAN.2.K4 DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:compare-with-adjectives",
+     "types": [
+      "G2-718"
+     ],
+     "title": "Sød, sødere, sødest",
+     "line": "DAN.2.K4"
+    },
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-486"
+     ],
+     "title": "En stor eller et stort?",
+     "line": "DAN.2.K4 DAN.2.K2 DAN.2.O3"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-udsagnsord",
+   "slug": "udsagnsord-nutid-og-datid-2-klasse",
+   "title": "Udsagnsord og stedord",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Udsagnsord i 2. klasse: Nutid og datid | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne finder udsagnsord og navnemåde, skriver r i nutid, møder datid og sætter stedord i stedet for navne.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-338",
+      "G2-337"
+     ],
+     "title": "Find udsagnsordet: at løbe, at hoppe",
+     "line": "DAN.2.K4"
+    },
+    {
+     "point": "2:present-tense-r",
+     "needs": "da-literacy-3",
+     "title": "Hun hopper, hun kører: r i nutid",
+     "line": "DAN.2.K2 DAN.2.O3 DAN.2.K4"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "nutid-og-datid-i-saetninger",
+     "types": [
+      "G2-334",
+      "G2-335"
+     ],
+     "title": "Nutid og datid i sætninger",
+     "line": "DAN.2.K4 DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "1:pronouns",
+     "types": [
+      "G1-352",
+      "G1-371"
+     ],
+     "title": "Han, hun, den, det eller de",
+     "line": "DAN.2.K4 DAN.2.K1"
+    },
+    {
+     "point": "2:pronouns",
+     "types": [
+      "G2-354"
+     ],
+     "title": "Min, din og vores: ejestedord",
+     "line": "DAN.2.K4"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-ordkundskab",
+   "slug": "sammensatte-ord-og-synonymer-2-klasse",
+   "title": "Ord og ordbygning",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Sammensatte ord i 2. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med alfabetisk rækkefølge, synonymer, sammensatte ord, ét eller to ord, ordfamilier og andre ord for siger.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:alphabetical-order",
+     "types": [
+      "G1-262",
+      "G1-264"
+     ],
+     "title": "Alfabetisk rækkefølge",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:synonyms",
+     "types": [
+      "G2-358",
+      "G2-373"
+     ],
+     "title": "Synonymer",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:compound-words",
+     "types": [
+      "G2-331",
+      "G2-330"
+     ],
+     "title": "Sammensatte ord",
+     "line": "DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "2:compound-words",
+     "id": "orddetektiven",
+     "types": [
+      "G2-332",
+      "G2-333"
+     ],
+     "title": "Orddetektiven",
+     "line": "DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "2:compound-or-two-words",
+     "types": [
+      "G2-001"
+     ],
+     "title": "Ét ord eller to? Pas på mellemrummet",
+     "line": "DAN.2.K2 DAN.2.O3 DAN.2.K4"
+    },
+    {
+     "point": "1:root-words",
+     "types": [
+      "G1-397"
+     ],
+     "title": "Ord i familie",
+     "line": "DAN.2.K1 DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:two-meanings-in-sentences",
+     "types": [
+      "G2-724"
+     ],
+     "title": "Ét ord, to betydninger",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:synonyms~doing-stage",
+     "types": [
+      "G2-374"
+     ],
+     "title": "Andre ord for siger",
+     "line": "DAN.2.K1 DAN.2.K2"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-digte",
+   "slug": "digte-remser-og-sprog-2-klasse",
+   "title": "Digte, remser og sprogene omkring os",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Digte og sprog i 2. klasse | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med rim og rytme i digte, tungebrækkere, dialekter, tale og skrift og de første ord på norsk og svensk.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:rhyme-repeat-and-beat",
+     "types": [
+      "G2-768"
+     ],
+     "title": "Digtet klinger: rim, rytme og gentagelse",
+     "line": "DAN.2.K3"
+    },
+    {
+     "point": "2:poem-parts",
+     "types": [
+      "G2-674"
+     ],
+     "title": "Vers, linje og rim",
+     "line": "DAN.2.K3"
+    },
+    {
+     "point": "1:recite-poem",
+     "id": "laer-et-digt-udenad",
+     "types": [
+      "G2-675"
+     ],
+     "title": "Lær et digt udenad",
+     "line": "DAN.2.K4 DAN.2.K3"
+    },
+    {
+     "point": "2:tongue-twisters",
+     "types": [
+      "G2-008"
+     ],
+     "title": "Tungebrækkere: rødgrød med fløde",
+     "line": "DAN.2.K4"
+    },
+    {
+     "point": "2:spoken-and-written-language",
+     "types": [
+      "G2-729"
+     ],
+     "title": "Sådan siger vi det, sådan skriver vi det",
+     "line": "DAN.2.K4"
+    },
+    {
+     "point": "2:dialects-ikke",
+     "types": [
+      "G2-182"
+     ],
+     "title": "Dialekter i Danmark: samme sætning, mange måder",
+     "line": "DAN.2.K4"
+    },
+    {
+     "point": "1:listen-to-nynorsk",
+     "types": [
+      "G1-805"
+     ],
+     "title": "Hør en historie på norsk",
+     "line": "DAN.2.K4"
+    },
+    {
+     "point": "2:read-nynorsk-text",
+     "types": [
+      "G2-183"
+     ],
+     "title": "Svenske ord, vi næsten kender",
+     "line": "DAN.2.K4"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-laese-hoejt",
+   "slug": "laese-hoejt-og-skrive-paent-2-klasse",
+   "title": "Læs højt, og skriv tydeligt",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Læseflyd og håndskrift i 2. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne læser højt med pauser og tryk, læser teksten tre gange, skriver af uden fejl og øver tastaturet.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:repeated-reading",
+     "types": [
+      "G2-763"
+     ],
+     "title": "Læs tre gange, og mærk forskellen",
+     "line": "DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "2:read-aloud-with-marks",
+     "types": [
+      "G2-930"
+     ],
+     "title": "Læs højt: pauser, tryk og stemning",
+     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K3"
+    },
+    {
+     "point": "2:copy-correctly",
+     "types": [
+      "G2-642"
+     ],
+     "title": "Skriv af uden fejl",
+     "line": "DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "2:writing-tools-and-legible-script",
+     "types": [
+      "G2-929"
+     ],
+     "title": "Prøv blyanter, og tjek din håndskrift",
+     "line": "DAN.2.K2"
+    },
+    {
+     "point": "2:fair-copy",
+     "types": [
+      "G2-919"
+     ],
+     "title": "Renskrift: en tydelig og pæn tekst",
+     "line": "DAN.2.K2"
+    },
+    {
+     "point": "2:typing-fluency",
+     "types": [
+      "G2-010"
+     ],
+     "title": "Skriv hurtigere på tastatur",
+     "line": "DAN.2.K2 DAN.2.K4"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-fakta",
+   "slug": "fagtekster-og-opskrifter-2-klasse",
+   "title": "Fagtekster og opskrifter",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Fagtekster i 2. klasse: Læse og skrive | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger med dyregåder, faktakort, fagbøger, hjemmesider og egne tekster og med at læse og skrive en god opskrift.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:mystery-animal",
+     "types": [
+      "G2-343"
+     ],
+     "title": "Hvem er jeg? Det hemmelige dyr",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:animal-fact-file",
+     "types": [
+      "G2-339",
+      "G2-340"
+     ],
+     "title": "Faktakort om et dyr",
+     "line": "DAN.2.K1 DAN.2.K2"
+    },
+    {
+     "point": "2:animal-fact-file",
+     "id": "fra-faktakort-til-egne-saetninger",
+     "types": [
+      "G2-341",
+      "G2-318"
+     ],
+     "title": "Fra faktakort til egne sætninger",
+     "line": "DAN.2.K2 DAN.2.O2"
+    },
+    {
+     "point": "2:text-features",
+     "types": [
+      "G2-738"
+     ],
+     "title": "Find fakta i en fagbog",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "1:parts-of-digital-texts",
+     "types": [
+      "G1-890"
+     ],
+     "title": "Læs en hjemmeside: links, billeder og film",
+     "line": "DAN.2.K1 DAN.2.K4"
+    },
+    {
+     "point": "2:draft-facts-closing",
+     "types": [
+      "G2-739"
+     ],
+     "title": "Skriv en fagtekst med overskrifter",
+     "line": "DAN.2.K2 DAN.2.O2"
+    },
+    {
+     "point": "2:steps-in-order",
+     "types": [
+      "G2-740"
+     ],
+     "title": "Læs, og følg en opskrift",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "2:write-an-instruction",
+     "types": [
+      "G2-741"
+     ],
+     "title": "Skriv en opskrift: sådan gør du",
+     "line": "DAN.2.K2 DAN.2.O2"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-breve",
+   "slug": "breve-invitation-og-plakat-2-klasse",
+   "title": "Invitation, brev og plakat",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Skrive brev og invitation i 2. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner over {W} uger, hvor eleverne skriver invitation, brev og korte beskeder, laver en plakat og lærer forfatteren bag bogen at kende.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:write-an-invitation",
+     "types": [
+      "G2-672"
+     ],
+     "title": "Skriv en invitation",
+     "line": "DAN.2.K2 DAN.2.O2"
+    },
+    {
+     "point": "2:friendly-letter",
+     "types": [
+      "G2-673"
+     ],
+     "title": "Skriv et brev",
+     "line": "DAN.2.K2 DAN.2.O2"
+    },
+    {
+     "point": "2:short-message",
+     "types": [
+      "G2-009"
+     ],
+     "title": "Kort besked: hvad skal med?",
+     "line": "DAN.2.K2 DAN.2.K4"
+    },
+    {
+     "point": "2:animal-poster",
+     "types": [
+      "G2-661"
+     ],
+     "title": "Lav en plakat med tekst og billede",
+     "line": "DAN.2.K2"
+    },
+    {
+     "point": "2:book-profile",
+     "types": [
+      "G2-716"
+     ],
+     "title": "Forfatter og illustrator: hvem har lavet bogen?",
+     "line": "DAN.2.K1 DAN.2.K3"
+    }
+   ]
+  },
+  {
+   "id": "da2-dan-film",
+   "slug": "film-spil-og-digitale-historier-2-klasse",
+   "title": "Film, spil og digitale historier",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Film og spil i 2. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Dansk i 2. klasse: {L} lektioner, hvor eleverne taler om en film, laver en digital historie med billeder og lyd og skriver regler til et spil.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:talk-about-a-film",
+     "types": [
+      "G2-013"
+     ],
+     "title": "Vi taler om en film",
+     "line": "DAN.2.K3"
+    },
+    {
+     "point": "2:digital-story",
+     "types": [
+      "G2-012"
+     ],
+     "title": "En historie med billeder og lyd",
+     "line": "DAN.2.K2 DAN.2.K4"
+    },
+    {
+     "point": "2:game-rules",
+     "types": [
+      "G2-014"
+     ],
+     "title": "Skriv regler til et spil",
+     "line": "DAN.2.K2 DAN.2.K1"
+    },
+    {
+     "point": "2:my-practice-plan",
+     "types": [
+      "G2-917"
+     ],
+     "title": "Mit mål som læser og skriver",
+     "line": "DAN.2.K2 DAN.2.K1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "da2-dan-laesestrategier",
+   "da2-dan-dobbelt",
+   "da2-dan-saetninger",
+   "da2-dan-stumme",
+   "da2-dan-lyde",
+   "da2-dan-laes-svar",
+   "da2-dan-eventyr",
+   "da2-dan-skrive",
+   "da2-dan-mundtlig",
+   "da2-dan-navneord",
+   "da2-dan-udsagnsord",
+   "da2-dan-ordkundskab",
+   "da2-dan-digte",
+   "da2-dan-laese-hoejt",
+   "da2-dan-fakta",
+   "da2-dan-breve",
+   "da2-dan-film"
+  ]
+ }
+}

@@ -20747,6 +20747,62 @@
    ],
    "why": "In »Enerne først: syvogtredive er 37« (1. klasse) the pupil reads, writes, orders and splits numbers (guiding area Tal). In »Enerne først: syvogtredive er 37« (1. klasse) the pupil explains and compares ways of working with mathematical words (guiding area Kommunikation).",
    "review": "da-math-points"
+  },
+  "2:number-dictation-danish": {
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Taldiktat: hør tallet, skriv tallet« (2. klasse) the pupil reads, writes, orders and splits numbers (guiding area Tal). In »Taldiktat: hør tallet, skriv tallet« (2. klasse) the pupil explains and compares ways of working with mathematical words (guiding area Kommunikation).",
+   "review": "da-math-23"
+  },
+  "2:kroner-and-50-oere": {
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »To 50-ører er en krone« (2. klasse) the pupil turns an everyday situation into a sum and back (guiding area Modellering). In »To 50-ører er en krone« (2. klasse) the pupil reads, writes, orders and splits numbers (guiding area Tal).",
+   "review": "da-math-23"
+  },
+  "3:use-a-calculator": {
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Lommeregneren: gæt, tast og tjek« (3. klasse) the pupil chooses and uses an aid such as the calculator or a table (guiding area Hjælpemidler).",
+   "review": "da-math-23"
+  },
+  "3:figure-sequences": {
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Figurfølger: hvordan ser den næste figur ud?« (3. klasse) the pupil finds patterns, uses the equals sign and the rules of calculating (guiding area Algebra). In »Figurfølger: hvordan ser den næste figur ud?« (3. klasse) the pupil finds a rule, gives a reason and judges whether an answer can be right (guiding area Ræsonnement og tankegang).",
+   "review": "da-math-23"
   }
  }
 }

@@ -14385,5 +14385,21 @@
   "G1-181": {
     "title": "Ones first: Danish number words to 99",
     "instruction": "Read the number word with the ones first and write the number."
+  },
+  "G2-201": {
+    "title": "Number Dictation in Danish",
+    "instruction": "Hear the number and write it in digits."
+  },
+  "G2-200": {
+    "title": "Kroner and 50 Øre: Danish Prices",
+    "instruction": "Read the price and count kroner and øre."
+  },
+  "G3-245": {
+    "title": "Use a Calculator: Guess, Key In, Check",
+    "instruction": "Guess first, key it in, and check the answer."
+  },
+  "G3-244": {
+    "title": "Growing Figures: What Comes Next?",
+    "instruction": "Draw the next figure and find the rule."
   }
 }

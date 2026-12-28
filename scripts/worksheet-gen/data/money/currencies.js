@@ -42,7 +42,8 @@ const CURRENCIES = {
   nl: { code: 'EUR', unit: 'ct', sub: EURO_ROUNDED, subMax: 95 },
   fi: { code: 'EUR', unit: 'snt', sub: EURO_ROUNDED, subMax: 95 },
   sv: { code: 'SEK', unit: 'kr', sub: [{ v: 1, tint: 'gold', mm: 19.5 }, { v: 2, tint: 'silver', mm: 22.5 }, { v: 5, tint: 'gold', mm: 23.75 }, { v: 10, tint: 'gold', mm: 20.5 }], subMax: 50 },
-  da: { code: 'DKK', unit: 'kr.', sub: [{ v: 1, tint: 'silver', mm: 20.25 }, { v: 2, tint: 'silver', mm: 24.5 }, { v: 5, tint: 'silver', mm: 28.5 }, { v: 10, tint: 'gold', mm: 23.35 }, { v: 20, tint: 'gold', mm: 27 }], subMax: 50 },
+  da: { code: 'DKK', unit: 'kr.', sub: [{ v: 1, tint: 'silver', mm: 20.25 }, { v: 2, tint: 'silver', mm: 24.5 }, { v: 5, tint: 'silver', mm: 28.5 }, { v: 10, tint: 'gold', mm: 23.35 }, { v: 20, tint: 'gold', mm: 27 }], subMax: 50,
+    ore: [{ v: 0.5, tint: 'copper', mm: 21.5 }] }, // the 50-øre coin (Nationalbanken: 21.5 mm, bronze), read only by the pages of 2. and 3. klasse (da-math-23); `sub` stays in whole kroner
   no: { code: 'NOK', unit: 'kr', sub: [{ v: 1, tint: 'silver', mm: 21 }, { v: 5, tint: 'silver', mm: 23.5 }, { v: 10, tint: 'silver', mm: 24 }, { v: 20, tint: 'gold', mm: 27.5 }], subMax: 50 },
 };
 

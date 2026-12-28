@@ -20655,6 +20655,22 @@
   "1:danish-ones-first": {
    "none": "Only about reading and writing Danish number words, where the ones are spoken before the tens (syvogtredive); the number words of this language have their own points and pages.",
    "review": "lead, 2026-12-28"
+  },
+  "2:number-dictation-danish": {
+   "none": "Only about hearing Danish number words, where the ones come first (seksoghalvtreds is 56), and writing the figures; the number words of this language have their own points.",
+   "review": "lead, 2026-12-28"
+  },
+  "2:kroner-and-50-oere": {
+   "none": "Only about Danish money: the krone and the 50-øre coin; the money of this country has its own points and pages.",
+   "review": "lead, 2026-12-28"
+  },
+  "3:use-a-calculator": {
+   "none": "A Danish objective (hjælpemidler, lommeregner); no page of this language is written for it, and the frameworks registered here are served by estimating and checking results.",
+   "review": "lead, 2026-12-28"
+  },
+  "3:figure-sequences": {
+   "none": "A Danish objective (figurfølger); this language teaches growing patterns with the points on number patterns and tables.",
+   "review": "lead, 2026-12-28"
   }
  }
 }

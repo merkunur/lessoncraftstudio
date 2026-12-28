@@ -632,7 +632,7 @@ metaTitle: Kort og koordinater i 2. klasse | Forløb i matematik · metaDescript
 
 | # | Lesson | Point · sheets | Kind | Origin | Lines |
 |---|---|---|---|---|---|
-| 1 | Vejen på kortet: gå den, og fortæl den | 2:routes-on-a-plan · G2-962 | sibling | added (page in fi, de, fr) | MAT.3.K3 MAT.3.K1 (Placeringer og flytninger, Kommunikation) |
+| 1 | Vejen på kortet: gå den, og forklar den | 2:routes-on-a-plan · G2-962 | sibling | added (page in fi, de, fr) | MAT.3.K3 MAT.3.K1 (Placeringer og flytninger, Kommunikation) |
 | 2 | Skriv en rute til robotten | 2:program-a-path · G2-167 | sibling | added (page in fi, nl, fr) | MAT.3.K3 MAT.3.K1 (Placeringer og flytninger, Ræsonnement og tankegang) |
 | 3 | Find fejlen i ruten | 1:map-key #find-fejlen-i-ruten · G2-505 | existing | added (page in no, sv, fi, nl, de, fr, en) | MAT.3.K3 MAT.3.K1 (Placeringer og flytninger, Ræsonnement og tankegang) |
 | 4 | Koordinater i kvadratnettet | 2:grid-coordinates · G2-279 G2-302 | existing | Norwegian no3-vinkler-symmetri-koordinater#4 | MAT.3.K3 (Placeringer og flytninger) |
@@ -1031,7 +1031,7 @@ Workshop pages to publish: G1-453 (Lighedstegnet: er der lige meget på begge si
 | G2-632 | Kilograms: Weigh and Compare | sv, fi | Et kilo: vej, og sammenlign (da2-mat-maaling) | 1 litre of milk weighs about 1 kg; mel 1 or 2 kg, en pose kartofler 2 kg; »kilogram« in print, »kilo« in speech. |
 | G2-147 | litre and decilitre in the kitchen finnish | fi | Liter og deciliter i køkkenet (da2-mat-maaling) | 1 l = 10 dl; a recipe with dl (mel, mælk), decilitermål. The Finnish page is the model; the recipe is Danish (pandekager or boller) and correct as a recipe. |
 | G2-631 | Pay with Bills and Get Change | sv, fi | Betal med sedler (da2-mat-penge) | Notes 50, 100, 200 and 500 kr. No 1.000 kr. note (not valid since 31 May 2025). A drawn note never looks like a copy of a real one. |
-| G2-962 | Ways on a plan: walking and describing (German) | fi, de, fr | Vejen på kortet: gå den, og fortæl den (da2-mat-kort-koordinater) | A small Danish town: skole, bibliotek, svømmehal, bager, legeplads; »ligeud«, »drej til venstre«, »anden vej til højre«. |
+| G2-962 | Ways on a plan: walking and describing (German) | fi, de, fr | Vejen på kortet: gå den, og forklar den (da2-mat-kort-koordinater) | A small Danish town: skole, bibliotek, svømmehal, bager, legeplads; »ligeud«, »drej til venstre«, »anden vej til højre«. |
 | G2-167 | program the robot french | fi, nl, fr | Skriv en rute til robotten (da2-mat-kort-koordinater) | Kommando, program, fejl; arrows and quarter turns. |
 | G2-943 | Trousers, T-shirts, ice-cream cups: finding all combinations (German) | sv, fi, de | Huer og vanter: find alle måder (da2-taenk-proev-dig-frem) | 3 huer and 2 par vanter = 6 ways; second page ice cream in Danish flavours (jordbær, chokolade, vanilje). |
 | G2-002 | guess and check | sv, fi | Gæt, prøv og ret (da2-taenk-proev-dig-frem) | Danish names; one solution for each task. |

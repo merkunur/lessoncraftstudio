@@ -6799,5 +6799,231 @@
     "title": "Enerne først: syvogtredive er 37",
     "instruction": "Del ordet i enere og tiere. Tallene er fra 21 til 39.",
     "printTitle": "Enerne først: syvogtredive er 37"
+  },
+  "G2-635": {
+    "title": "Min måde og din måde: sammenlign metoder",
+    "instruction": "Regn det samme stykke på to måder.",
+    "printTitle": "Min måde og din måde: sammenlign metoder"
+  },
+  "G2-967": {
+    "title": "Byg efter en byggetegning",
+    "instruction": "Se på byggetegningen, og tæl klodserne."
+  },
+  "G2-964": {
+    "title": "Tegn former på kvadreret papir",
+    "instruction": "Tegn den samme form ved siden af."
+  },
+  "G2-940": {
+    "title": "Tabel: række, kolonne og dit eget spørgsmål",
+    "instruction": "Find tallene i tabellen, og læg dem sammen.",
+    "printTitle": "Tabel: række, kolonne og dit eget spørgsmål"
+  },
+  "G2-971": {
+    "title": "Spørg klassen: hvad fortæller diagrammet?",
+    "instruction": "Tæl stregerne, og farv søjlerne.",
+    "printTitle": "Spørg klassen: hvad fortæller diagrammet?"
+  },
+  "G2-633": {
+    "title": "Hvor lang tid tager det? Gæt, og tag tid",
+    "instruction": "Gæt, hvor lang tid det tager. Tag så tid.",
+    "printTitle": "Hvor lang tid tager det? Gæt, og tag tid"
+  },
+  "G2-637": {
+    "title": "Meter og centimeter: gæt først, mål bagefter",
+    "instruction": "Hvor lang er tingen? Tænk på en meter, og aflæs linealen.",
+    "printTitle": "Meter og centimeter: gæt først, mål bagefter"
+  },
+  "G2-632": {
+    "title": "Et kilo: vej, og sammenlign",
+    "instruction": "Hvad er tungest, og hvor mange kilo viser vægten?"
+  },
+  "G2-147": {
+    "title": "Liter og deciliter i køkkenet",
+    "instruction": "Hvor mange deciliter er der i kanden?"
+  },
+  "G2-631": {
+    "title": "Betal med sedler",
+    "instruction": "Læg sedlerne sammen. Er der penge nok?"
+  },
+  "G2-962": {
+    "title": "Vejen på kortet: gå den, og forklar den",
+    "instruction": "Følg vejen på kortet. Hvor kommer du hen?",
+    "printTitle": "Vejen på kortet: gå den, og forklar den"
+  },
+  "G2-167": {
+    "title": "Skriv en rute til robotten",
+    "instruction": "Kør programmet. Hvor stopper robotten?"
+  },
+  "G2-943": {
+    "title": "Huer og vanter: find alle måder",
+    "instruction": "Farv alle de sæt, man kan lave.",
+    "printTitle": "Huer og vanter: find alle måder"
+  },
+  "G2-002": {
+    "title": "Gæt, prøv og ret",
+    "instruction": "Se på det første gæt. Ret det, til det passer."
+  },
+  "G2-961": {
+    "title": "Hvad kan du regne ud? Find på din egen opgave",
+    "instruction": "Kan man finde svaret? Sæt ring om ja eller nej.",
+    "printTitle": "Hvad kan du regne ud? Find på din egen opgave"
+  },
+  "G3-282": {
+    "title": "Tusind: 10 hundreder er 100 tiere",
+    "instruction": "Tæl hundreder, og fyld op til 1.000.",
+    "printTitle": "Tusind: 10 hundreder er 100 tiere"
+  },
+  "G3-283": {
+    "title": "Læs, skriv og vis tal til 1.000",
+    "instruction": "Hvilket tal viser billedet? Læs også talordene.",
+    "printTitle": "Læs, skriv og vis tal til 1.000"
+  },
+  "G3-633": {
+    "title": "Regn med hundreder og tiere i hovedet",
+    "instruction": "Brug det lille regnestykke til at regne det store.",
+    "printTitle": "Regn med hundreder og tiere i hovedet"
+  },
+  "G3-195": {
+    "title": "Tiendedele: 0,1 og 1,5",
+    "instruction": "Hvor stor en del er farvet? Skriv et decimaltal."
+  },
+  "G3-196": {
+    "title": "Minusgrader: koldere end nul",
+    "instruction": "Aflæs temperaturen, og farv termometeret."
+  },
+  "G3-649": {
+    "title": "Skriv dine mellemregninger: 247 + 135",
+    "instruction": "Regn delene, og læg dem sammen til sidst.",
+    "printTitle": "Skriv dine mellemregninger: 247 + 135"
+  },
+  "G3-291": {
+    "title": "Forklar trinnene, og find fejlen",
+    "instruction": "Udfyld trinnene, og regn.",
+    "printTitle": "Forklar trinnene, og find fejlen"
+  },
+  "G3-292": {
+    "title": "Tjek minus med plus",
+    "instruction": "Regn med minus, og tjek med plus."
+  },
+  "G3-636": {
+    "title": "Del det op: 4 · 37",
+    "instruction": "Regn først stængerne og så enerne."
+  },
+  "G3-008": {
+    "title": "Vis det samme på fire måder",
+    "instruction": "Udfyld felterne. De viser alle det samme regnestykke."
+  },
+  "G3-990": {
+    "title": "Hoved, papir eller lommeregner?",
+    "instruction": "Hvad er nemmest i hovedet? Vælg, og regn.",
+    "printTitle": "Hoved, papir eller lommeregner?"
+  },
+  "G3-297": {
+    "title": "Sum, forskel, produkt og kvotient",
+    "instruction": "Hvad kalder man svaret? Sæt ring om ordet.",
+    "printTitle": "Sum, forskel, produkt og kvotient"
+  },
+  "G3-632": {
+    "title": "Min egen undersøgelse: fra spørgsmål til diagram",
+    "instruction": "Find spørgsmålet, og tegn de søjler, der mangler.",
+    "printTitle": "Min egen undersøgelse: fra spørgsmål til diagram"
+  },
+  "G3-183": {
+    "title": "Aflæs en tabel med rækker og kolonner",
+    "instruction": "Find tallene i tabellen, og læg rækkerne sammen.",
+    "printTitle": "Aflæs en tabel med rækker og kolonner"
+  },
+  "G3-288": {
+    "title": "Gæt, træk og sammenlign: chanceeksperiment",
+    "instruction": "Hvilken farve trækker du nok oftest? Prøv det.",
+    "printTitle": "Gæt, træk og sammenlign: chanceeksperiment"
+  },
+  "G2-841": {
+    "title": "Flere dele, mindre stykker",
+    "instruction": "Hvor stor en del er det? Farv, og sæt ring."
+  },
+  "G3-640": {
+    "title": "Kommaet i priser og længder",
+    "instruction": "Skriv beløbet med komma."
+  },
+  "G3-181": {
+    "title": "Læg priser sammen: komma under komma",
+    "instruction": "Læg priserne sammen med komma under komma.",
+    "printTitle": "Læg priser sammen: komma under komma"
+  },
+  "G3-641": {
+    "title": "Er der penge nok? Lav et overslag",
+    "instruction": "Rund af til hele tiere. Er der penge nok?",
+    "printTitle": "Er der penge nok? Lav et overslag"
+  },
+  "G3-638": {
+    "title": "Millimeter: mål og tegn præcist",
+    "instruction": "Hvor langt er båndet i centimeter og millimeter?",
+    "printTitle": "Millimeter: mål og tegn præcist"
+  },
+  "G3-176": {
+    "title": "Meter, centimeter og millimeter",
+    "instruction": "Hvad vil du måle det i? Gæt, og mål også selv.",
+    "printTitle": "Meter, centimeter og millimeter"
+  },
+  "G3-639": {
+    "title": "Hvor langt er en kilometer?",
+    "instruction": "Meter eller kilometer? Fyld også op til en kilometer."
+  },
+  "G3-294": {
+    "title": "Gram og kilogram: gæt, og vej",
+    "instruction": "Gram eller kilogram? Aflæs også vægten."
+  },
+  "G3-180": {
+    "title": "Liter, deciliter og centiliter",
+    "instruction": "Liter eller deciliter? Fyld også op til en liter."
+  },
+  "G2-963": {
+    "title": "Punkt, linjestykke og linje",
+    "instruction": "Er det et punkt, et linjestykke eller en linje?"
+  },
+  "G3-850": {
+    "title": "Hvornår kører bussen? Læs en køreplan",
+    "instruction": "Læs køreplanen, og find tiderne.",
+    "printTitle": "Hvornår kører bussen? Læs en køreplan"
+  },
+  "G3-006": {
+    "title": "Vælg en strategi: tegn, prøv, lav en tabel",
+    "instruction": "Løs opgaverne med den strategi, der står.",
+    "printTitle": "Vælg en strategi: tegn, prøv, lav en tabel"
+  },
+  "G3-646": {
+    "title": "Alle muligheder i en tabel og et træ",
+    "instruction": "Udfyld tabellen og tælletræet.",
+    "printTitle": "Alle muligheder i en tabel og et træ"
+  },
+  "G3-007": {
+    "title": "Altid, nogle gange eller aldrig?",
+    "instruction": "Prøv med eksempler. Er det altid rigtigt?",
+    "printTitle": "Altid, nogle gange eller aldrig?"
+  },
+  "G3-290": {
+    "title": "Find på en regnehistorie til 24 : 4",
+    "instruction": "Hvilken historie passer til regnestykket?",
+    "printTitle": "Find på en regnehistorie til 24 : 4"
+  },
+  "G2-201": {
+    "title": "Taldiktat: hør tallet, skriv tallet",
+    "instruction": "Hør tallet, og skriv tiere og enere.",
+    "printTitle": "Taldiktat: hør tallet, skriv tallet"
+  },
+  "G2-200": {
+    "title": "To 50-ører er en krone",
+    "instruction": "To 50-ører er en krone. Hvor mange penge er der?"
+  },
+  "G3-245": {
+    "title": "Lommeregneren: gæt, tast og tjek",
+    "instruction": "Kend tasterne. Gæt først, og tast så.",
+    "printTitle": "Lommeregneren: gæt, tast og tjek"
+  },
+  "G3-244": {
+    "title": "Figurfølger: tegn den næste figur",
+    "instruction": "Tegn den næste figur, og tæl.",
+    "printTitle": "Figurfølger: tegn den næste figur"
   }
 }

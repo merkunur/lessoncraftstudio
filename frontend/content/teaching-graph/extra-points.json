@@ -13199,6 +13199,34 @@
    "strand": "Number & Operations in Base Ten",
    "code": "READINESS:danish-ones-first",
    "skill": "Read and write Danish number words to 99, in which the ones are said before the tens (syvogtredive is 37)"
+  },
+  {
+   "tp": "2:number-dictation-danish",
+   "grade": "2",
+   "strand": "Number & Operations in Base Ten",
+   "code": "READINESS:number-dictation-danish",
+   "skill": "Hear a Danish number word to 99 and write the number with the tens and ones in the right places"
+  },
+  {
+   "tp": "2:kroner-and-50-oere",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "READINESS:kroner-and-50-oere",
+   "skill": "Read a Danish price with 50 øre and make it with kroner and 50-øre coins"
+  },
+  {
+   "tp": "3:use-a-calculator",
+   "grade": "3",
+   "strand": "Number & Operations in Base Ten",
+   "code": "READINESS:use-a-calculator",
+   "skill": "Use a calculator: estimate first, key in the numbers, and check whether the display can be right"
+  },
+  {
+   "tp": "3:figure-sequences",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "READINESS:figure-sequences",
+   "skill": "Continue a sequence of growing figures, count the parts and say the rule"
   }
  ]
 }

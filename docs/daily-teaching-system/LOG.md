@@ -2987,6 +2987,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-28 (7): DANISH teaching units of dansk in 1. klasse live; Brazilian language and mathematics years planned
+- LIVE 20:12 (474fcfdab): 16 units, 109 lessons with teacher pages and guides, 16 checks in two versions, three evaluations of the year, 43 substitute lessons; the 43 of 0. klasse renewed with the safety line (tell at once; 112 when a child is in danger now). All 16 pages opened live, text measured at four widths: nothing runs out of its box.
+- Placed in 45 minutes without a fault. `rel-units.sh` has `EXCL='<regex>'` now: it leaves out the files of a page batch that is still being written and rebuilds the registers from what is committed.
+- Brazil: Língua Portuguesa 68 units, 400 lessons; Matemática, Computação, thinking 59 units and 5 theme weeks, 394 lessons and 33 activities. Science, history, geography in work, then the theme year of the 3 and 4 year olds.
+- Danish mathematics of 0. and 1. klasse written (38 types, 570 sheets, two of them only for Danish: ones first, names of the tens); under review.
+
 ## 2026-12-28 (6): Danish language pages complete; the Italian year planned whole; two Mexican years planned
 
 - **Danish LIVE:** dansk 3. klasse, 117 types, 1,755 sheets, with four teaching points only Danish has (infinitive or present, nogen/nogle, ligge/lægge, -ende/-ene). All language pages from børnehaveklasse to 3. klasse are out. Review 21 must, 30 should, all done; the lead found one more slip on the samples (one question, asked for in the plural). Units of 1. klasse (16) are in work.

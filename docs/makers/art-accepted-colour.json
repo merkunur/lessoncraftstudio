@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 1230,
+ "count": 1236,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -4934,6 +4934,48 @@
    "page": true,
    "row": "fi page batches (round 5)",
    "accepted": "2026-12-25"
+  },
+  "sachunterricht/mx-dulces": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-rdr-1: Mexican minilibros (¡Dale, dale!)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/mx-dulces-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-rdr-1: Mexican minilibros (¡Dale, dale!)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/mx-pinata": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-rdr-1: Mexican minilibros (El desayuno, ¡Dale, dale!)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/mx-pinata-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-rdr-1: Mexican minilibros (El desayuno, ¡Dale, dale!)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/mx-tamal": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-rdr-1: Mexican minilibros (El desayuno, ¡Dale, dale!)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/mx-tamal-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-rdr-1: Mexican minilibros (El desayuno, ¡Dale, dale!)",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/myra-ovan": {
    "kind": "new",

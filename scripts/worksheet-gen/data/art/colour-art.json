@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 1251,
+ "count": 1257,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -31033,6 +31033,246 @@
    },
    "review": {},
    "since": "2026-12-25"
+  },
+  "sachunterricht/mx-dulces": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "mx-dulces@3x.webp",
+   "page": true,
+   "svgSha1": "5c91c6e9da55e130d6ab4a2ca34906c39fb26cba",
+   "render": {
+    "512": "404b5af3f6caa25efec6473eff56768290661333",
+    "3x": "4fe8ed5c528eebb4e9c03e77a8544e37c3020945"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.9290364583333334,
+     0.0390625
+    ],
+    "masks": {
+     "a": "0000000270200f7e603f7ef87e063c7c003c60001e00000e04000407c0000ff01807f0f801f7f80027e01c03c01c00003c00007808c070fcf823fcfc03f47e03603e000006000000",
+     "i": "0270201f7e703f7f787f0e3cfc003ef8001f60000f0000060400000fc0000ff06803f0fc01f7fc0037f01803e03c0000380000700040f07cf872fcfc03fcfe03f03f03401f000002"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.039,
+     "w": 0.952,
+     "h": 0.929,
+     "foot": 0.91
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/mx-dulces-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "mx-dulces-linje@3x.webp",
+   "page": true,
+   "svgSha1": "e25a978c089093b986883661ebb85eb9ff68e4c7",
+   "render": {
+    "512": "ad30cada20d60b83ae2f495d5f7b2611a298fd45",
+    "3x": "040e1c2fca86029700c1592720d614c3d36bad68"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.9296875,
+     0.0390625
+    ],
+    "masks": {
+     "a": "0000000270200f7ee03f7ef87f0e7cfc003c78003e20000e06000c0fc0000ff05807f9f801f7fc0037f81c03c01c00003c00007808c070fcf833fcfc03fc7f03e03e000006000000",
+     "i": "0270200f7e703f7ff8ff3e7cfc003ef8003f60001f0000060600000fc0000ff07c0ff9fc01f7fc0037f43803e03c00003c0000780040f07cf873fcfc03fcff03f03f03401f000006"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.039,
+     "w": 0.952,
+     "h": 0.93,
+     "foot": 0.905
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/mx-pinata": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "mx-pinata@3x.webp",
+   "page": true,
+   "svgSha1": "17e4fbefd4f288b8f4ac4ab7f9b10382c6d5c666",
+   "render": {
+    "512": "af65dd787224e6bc8ece9e01bf7adb28969cdc4d",
+    "3x": "15da3a9d5a56bd53f556fd4090cf99843681b2c4"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.8515625,
+     0.07421875,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00000000100000100001918001938001d78000ff0000ff0000ff003ffffc3ffffc33ffcc01ff8001ff8003ffc003ffc0073ce00c18300c18300c1838001000001800001800001800",
+     "i": "0018000018000118800399c0039bc001df8001ff0000ff0001ff80fffffeffffffe7ffe703ff8003ffc007ffc007ffe00e3cf0183c1838181c38181c001800001800001800001c00"
+    },
+    "ink": {
+     "l": 0.074,
+     "t": 0.028,
+     "w": 0.852,
+     "h": 0.951,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/mx-pinata-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "mx-pinata-linje@3x.webp",
+   "page": true,
+   "svgSha1": "6befc09d2a7aca54f9cda365a90ea8b137696dc3",
+   "render": {
+    "512": "694e42a6ed9c92eb41861385a93ed05e12610c85",
+    "3x": "aa43bf183a53dd183663c7dd053ab16a09079cb0"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.873046875,
+     0.06315104166666667,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00000000180001198001998001dbc000ff0000ff0000ff0003ffc03ffffc3ffffe33ffcc01ff8003ff8003ffc007ffe00e3ce00c38301c18381c1828001800001800001c00000800",
+     "i": "0018000018000318c00399c003dbc001ff8001ff0001ff007ffffefffffffffff7a7ffe503ffc003ffc007ffe00ffff01e3c70183c1838381c38181c001800001800003c00003c00"
+    },
+    "ink": {
+     "l": 0.063,
+     "t": 0.028,
+     "w": 0.873,
+     "h": 0.952,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/mx-tamal": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "mx-tamal@3x.webp",
+   "page": true,
+   "svgSha1": "c0c89dfa0bfa15974a930be378582460765409ca",
+   "render": {
+    "512": "c925408dba0fb6539975c50b06ab772f151b43af",
+    "3x": "d0e954b7a3552c71c2136481cf395ba5142e10c1"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.939453125,
+     0.030598958333333332,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00000000640070fe0039ffc03dffc03fffc03fffc03ffffe3ffffc3ffff83ffff01ffff01fffe00fffe00fffc00fff8007fe0003fc0003f80003e0000fc0001fe00003e000002000",
+     "i": "006000c0fe0071ffc07bffc07bffc07fffc07fffce7fffff7ffffc7ffff83ffff83ffff03ffff01fffe00fffc00fff800fff0007fc0007f80007e0000fe0001fc00007e000036000"
+    },
+    "ink": {
+     "l": 0.03,
+     "t": 0.027,
+     "w": 0.941,
+     "h": 0.952,
+     "foot": 0.363
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/mx-tamal-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "mx-tamal-linje@3x.webp",
+   "page": true,
+   "svgSha1": "7bc16378e0d1dde659e17a947e74121544d1fc25",
+   "render": {
+    "512": "b998a889475882d6cbbe0ceaaf98a527e5e360fe",
+    "3x": "f025aab9bf65b387b5ab25a7a955b928bacef95e"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9407552083333334,
+     0.029296875,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "000000007c0070fe0079ffc03dffc03fffc03fffc03ffffe3ffffc3ffff83ffff01ffff01fffe01fffe00fffc00fff8007fe0007fc0003f80007e0000fe0001fe00003e000002000",
+     "i": "006000e0fe0071ffc07bffc07fffc07fffc07fffde7fffff7ffffc7ffff83ffff83ffff03ffff01fffe01fffc00fff800fff0007fc0007f80007f0000fe0003fe00007e000036000"
+    },
+    "ink": {
+     "l": 0.029,
+     "t": 0.027,
+     "w": 0.941,
+     "h": 0.952,
+     "foot": 0.366
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
   },
   "sachunterricht/myra-ovan": {
    "kind": "new",

@@ -5068,5 +5068,21 @@
   "G2-518": {
     "title": "Problemas de longitud con modelo de barras",
     "instruction": "Lee cada problema. En el modelo de barras, escribe las dos longitudes que conoces y un signo de interrogación para la longitud que buscas. La longitud mayor va en la barra de arriba. Escribe una operación. Después escribe la respuesta."
+  },
+  "K-628": {
+    "title": "{U}",
+    "instruction": "Dobla hacia atrás la mitad de arriba y luego la mitad izquierda: ¡ya tienes un minilibro! Lee cada página y dibuja lo que pasa."
+  },
+  "K-629": {
+    "title": "{U}",
+    "instruction": "Dobla hacia atrás la mitad de arriba y luego la mitad izquierda: ¡ya tienes un minilibro! Digan juntos qué hay en cada ilustración. Luego lee y señala cada palabra con el dedo."
+  },
+  "K-630": {
+    "title": "{U}",
+    "instruction": "Dobla hacia atrás la mitad de arriba y luego la mitad izquierda: ¡ya tienes un minilibro! Digan juntos qué hay en cada ilustración. Lee cada página y colorea los dibujos."
+  },
+  "K-631": {
+    "title": "{U}: Lee y platica",
+    "instruction": "Vuelve a leer el minilibro. Después platica de él con un adulto."
   }
 }

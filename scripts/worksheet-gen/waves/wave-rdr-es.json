@@ -1,0 +1,694 @@
+{
+ "id": "wave-rdr-es",
+ "_note": "Minilibros (Daily Teaching System, Part 8): the Mexican Spanish series, begun 2026-12-28 with batch 1: 39 decodable books (etapa 2 to 14) and 21 books with pictures (nivel A to C), their versions to colour (where every picture has its line-art twin), and the Lee y platica page of every book. Lesson pages: not for search engines. The books a child reads carry a page-turn screen.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "es"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-628",
+  "K-629",
+  "K-630",
+  "K-631"
+ ],
+ "levels": {
+  "K-628": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "leo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mole",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-ola",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-puma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-pala",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "paso-a-paso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mono",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-tina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-nota",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-leon-pelon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "los-lentes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pulpo-y-sus-tenis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-miran",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-raton-y-la-isla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-torre",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-ruido",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-dado",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-duende-y-la-miel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-nube",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-bota",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-lobo-y-la-avena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-caracol-no-corre",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-barco-de-papel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-vaca-y-el-cuento",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-guitarra-del-gato",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-regalo-para-la-gata",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-amigo-del-lago",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-susto-en-el-bano",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mono-del-chivo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "manana-voy-al-mar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-jirafa-se-esconde",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "los-gemelos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-jabon-se-escapa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-gallina-y-la-lluvia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-gallo-dormilon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-caballo-amarillo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-hoja-de-la-hormiga",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-huevo-azul",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-cena-de-papa",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-629": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "en-el-tianguis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-mochila",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "veo-el-mar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-papalote",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-desayuno",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "llueve",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-la-escuela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-panaderia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dale-dale",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mango-con-chile",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "todo-limpio",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-castillo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "papa-duerme",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "soy-la-reina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "llega-el-cartero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quien-hace-uuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-frijol",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-colibri",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "va-lleno",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-raton-de-los-dientes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gol",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-630": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "mi-mochila",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "veo-el-mar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-desayuno",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "llueve",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-la-escuela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dale-dale",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "todo-limpio",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "papa-duerme",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-colibri",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "va-lleno",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gol",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-631": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "leo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mole",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-ola",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-puma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-pala",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "paso-a-paso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mono",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-tina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "una-nota",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-leon-pelon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "los-lentes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-pulpo-y-sus-tenis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "que-miran",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-raton-y-la-isla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-torre",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-ruido",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-dado",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-duende-y-la-miel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-nube",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-bota",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-lobo-y-la-avena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-caracol-no-corre",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-barco-de-papel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-vaca-y-el-cuento",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-guitarra-del-gato",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-regalo-para-la-gata",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-amigo-del-lago",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "un-susto-en-el-bano",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-mono-del-chivo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "manana-voy-al-mar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-jirafa-se-esconde",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "los-gemelos",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-jabon-se-escapa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-gallina-y-la-lluvia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-gallo-dormilon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-caballo-amarillo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-hoja-de-la-hormiga",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-huevo-azul",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-cena-de-papa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-el-tianguis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-mochila",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "veo-el-mar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-papalote",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-desayuno",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "llueve",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-la-escuela",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "la-panaderia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dale-dale",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mango-con-chile",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "todo-limpio",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-castillo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "papa-duerme",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "soy-la-reina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "llega-el-cartero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "quien-hace-uuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mi-frijol",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-colibri",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "va-lleno",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "el-raton-de-los-dientes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gol",
+     "seedVariant": 1
+    }
+   ]
+  }
+ }
+}

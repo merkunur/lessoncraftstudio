@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 1230,
+ "count": 1236,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -740,6 +740,12 @@
   "sachunterricht/muell-am-bach": "6fd94ad734b80f6a2f703e907f2fc84550a18eab",
   "sachunterricht/mug-linje": "1ed965f9e9153f7f535dc15f3c7f5fc503469854",
   "sachunterricht/muikku": "8b5f1e187888704c881ddc691a425cd15428a387",
+  "sachunterricht/mx-dulces": "5c91c6e9da55e130d6ab4a2ca34906c39fb26cba",
+  "sachunterricht/mx-dulces-linje": "e25a978c089093b986883661ebb85eb9ff68e4c7",
+  "sachunterricht/mx-pinata": "17e4fbefd4f288b8f4ac4ab7f9b10382c6d5c666",
+  "sachunterricht/mx-pinata-linje": "6befc09d2a7aca54f9cda365a90ea8b137696dc3",
+  "sachunterricht/mx-tamal": "c0c89dfa0bfa15974a930be378582460765409ca",
+  "sachunterricht/mx-tamal-linje": "7bc16378e0d1dde659e17a947e74121544d1fc25",
   "sachunterricht/myra-ovan": "efb38ff2f843807512c85b87a911f059b7de2bfd",
   "sachunterricht/myrstack": "f8495d3bd2b5938976ca2331bfb4e897641f0241",
   "sachunterricht/nackros-vit": "4ce2c0186b486b2e8ab3b5510fc60dc67512667f",
@@ -6166,6 +6172,48 @@
    "page": true,
    "row": "fi page batches (round 5)",
    "accepted": "2026-12-25"
+  },
+  "sachunterricht/mx-dulces": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-rdr-1: Mexican minilibros (¡Dale, dale!)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/mx-dulces-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-rdr-1: Mexican minilibros (¡Dale, dale!)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/mx-pinata": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-rdr-1: Mexican minilibros (El desayuno, ¡Dale, dale!)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/mx-pinata-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-rdr-1: Mexican minilibros (El desayuno, ¡Dale, dale!)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/mx-tamal": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-rdr-1: Mexican minilibros (El desayuno, ¡Dale, dale!)",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/mx-tamal-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-rdr-1: Mexican minilibros (El desayuno, ¡Dale, dale!)",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/myra-ovan": {
    "kind": "new",

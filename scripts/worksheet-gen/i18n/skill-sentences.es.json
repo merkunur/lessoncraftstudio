@@ -458,5 +458,10 @@
   "picture-tracing": {
     "full": "Repasar dibujos completos fortalece la motricidad fina, la coordinación ojo-mano y el control del lápiz, y prepara la mano para escribir.",
     "short": "Motricidad fina y preparación para la escritura"
+  },
+  "readers": {
+    "full": "Un minilibro que el niño lee solo le da ganas de leer otro: cada palabra está hecha de sílabas que ya conoce, o es una palabra de un vistazo o una palabra de la ilustración que dicen primero juntos.",
+    "short": "Un minilibro para doblar, leer solo y llevar a casa.",
+    "levelSetShort": "Un minilibro para doblar, leer solo y llevar a casa."
   }
 }

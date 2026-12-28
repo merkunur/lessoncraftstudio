@@ -1,0 +1,2621 @@
+{
+ "locale": "it",
+ "minBooks": 3,
+ "index": {
+  "metaTitle": "Libretti da stampare: prime letture per la classe prima",
+  "metaDescription": "Libretti da stampare e piegare per i bambini che imparano a leggere: letture facili tappa per tappa, dalle prime sillabe, e libretti con le figure per livello."
+ },
+ "sets": [
+  {
+   "n": 2,
+   "slug": "tappa-2",
+   "hasPage": true,
+   "skill": "sillabe con M e L",
+   "sounds": [
+    {
+     "spelling": "m",
+     "example": "mela"
+    },
+    {
+     "spelling": "l",
+     "example": "luna"
+    }
+   ],
+   "heart": [
+    "il",
+    "mamma"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 2: sillabe con M e L",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 2: sillabe con M e L, in stampato maiuscolo. Parole da riconoscere: «il» e «mamma». Con domande sul testo.",
+   "books": [
+    {
+     "id": "la-mela",
+     "title": "La mela",
+     "line": "Novità della tappa 2: le sillabe con M e L («mela», «mulo», «Lola»).",
+     "pages": {
+      "book": "libretti-k628-lamela",
+      "color": null,
+      "talk": "libretti-k631-lamela"
+     }
+    },
+    {
+     "id": "lia-mima",
+     "title": "Lia mima",
+     "line": "Novità della tappa 2: le sillabe con M e L («mima», «mulo», «Leo»).",
+     "pages": {
+      "book": "libretti-k628-liamima",
+      "color": null,
+      "talk": "libretti-k631-liamima"
+     }
+    },
+    {
+     "id": "e-mia",
+     "title": "È mia!",
+     "line": "Novità della tappa 2: le sillabe con M e L («mia», «ama», «Lia»).",
+     "pages": {
+      "book": "libretti-k628-emia",
+      "color": null,
+      "talk": "libretti-k631-emia"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "tappa-3",
+   "hasPage": true,
+   "skill": "sillabe con S e N",
+   "sounds": [
+    {
+     "spelling": "s",
+     "example": "sole"
+    },
+    {
+     "spelling": "n",
+     "example": "naso"
+    }
+   ],
+   "heart": [
+    "un",
+    "non",
+    "c’è"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mela"
+      },
+      {
+       "spelling": "l",
+       "example": "luna"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 3: sillabe con S e N",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 3: sillabe con S e N, in stampato maiuscolo. Ogni libretto si piega da un foglio e ha domande sul testo.",
+   "books": [
+    {
+     "id": "nina",
+     "title": "Nina",
+     "line": "Novità della tappa 3: le sillabe con S e N («Nina», «sola», «luna»).",
+     "pages": {
+      "book": "libretti-k628-nina",
+      "color": null,
+      "talk": "libretti-k631-nina"
+     }
+    },
+    {
+     "id": "il-leone-suona",
+     "title": "Il leone suona",
+     "line": "Novità della tappa 3: le sillabe con S e N («suona», «leone», «luna»).",
+     "pages": {
+      "book": "libretti-k628-illeonesuona",
+      "color": null,
+      "talk": "libretti-k631-illeonesuona"
+     }
+    },
+    {
+     "id": "sole-sole",
+     "title": "Sole, sole!",
+     "line": "Novità della tappa 3: le sillabe con S e N («sole», «sono», «seme»).",
+     "pages": {
+      "book": "libretti-k628-solesole",
+      "color": null,
+      "talk": "libretti-k631-solesole"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "tappa-4",
+   "hasPage": true,
+   "skill": "sillabe con R e V",
+   "sounds": [
+    {
+     "spelling": "r",
+     "example": "rana"
+    },
+    {
+     "spelling": "v",
+     "example": "vaso"
+    }
+   ],
+   "heart": [
+    "in",
+    "sì"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mela"
+      },
+      {
+       "spelling": "l",
+       "example": "luna"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "s",
+       "example": "sole"
+      },
+      {
+       "spelling": "n",
+       "example": "naso"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 4: sillabe con R e V",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 4: sillabe con R e V, in stampato maiuscolo. Parole da riconoscere: «in» e «sì». Con domande sul testo.",
+   "books": [
+    {
+     "id": "un-rumore",
+     "title": "Un rumore",
+     "line": "Novità della tappa 4: le sillabe con R e V («rumore», «sera», «rana»).",
+     "pages": {
+      "book": "libretti-k628-unrumore",
+      "color": null,
+      "talk": "libretti-k631-unrumore"
+     }
+    },
+    {
+     "id": "la-nave-va",
+     "title": "La nave va",
+     "line": "Novità della tappa 4: le sillabe con R e V («nave», «va», «lava»).",
+     "pages": {
+      "book": "libretti-k628-lanaveva",
+      "color": null,
+      "talk": "libretti-k631-lanaveva"
+     }
+    },
+    {
+     "id": "la-neve",
+     "title": "La neve",
+     "line": "Novità della tappa 4: le sillabe con R e V («neve», «ora», «nuovo»).",
+     "pages": {
+      "book": "libretti-k628-laneve",
+      "color": null,
+      "talk": "libretti-k631-laneve"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "tappa-5",
+   "hasPage": true,
+   "skill": "sillabe con P e T",
+   "sounds": [
+    {
+     "spelling": "p",
+     "example": "pane"
+    },
+    {
+     "spelling": "t",
+     "example": "topo"
+    }
+   ],
+   "heart": [
+    "papà",
+    "con"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mela"
+      },
+      {
+       "spelling": "l",
+       "example": "luna"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "s",
+       "example": "sole"
+      },
+      {
+       "spelling": "n",
+       "example": "naso"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 5: sillabe con P e T",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 5: sillabe con P e T, in stampato maiuscolo. Parole da riconoscere: «papà» e «con». Con domande sul testo.",
+   "books": [
+    {
+     "id": "il-lupo-e-il-topo",
+     "title": "Il lupo e il topo",
+     "line": "Novità della tappa 5: le sillabe con P e T («lupo», «topo», «pane»).",
+     "pages": {
+      "book": "libretti-k628-illupoeiltopo",
+      "color": null,
+      "talk": "libretti-k631-illupoeiltopo"
+     }
+    },
+    {
+     "id": "piove",
+     "title": "Piove!",
+     "line": "Novità della tappa 5: le sillabe con P e T («piove», «tuono», «Tea»).",
+     "pages": {
+      "book": "libretti-k628-piove",
+      "color": null,
+      "talk": "libretti-k631-piove"
+     }
+    },
+    {
+     "id": "in-mare",
+     "title": "In mare",
+     "line": "Novità della tappa 5: le sillabe con P e T («nuota», «aiuta», «Tito»).",
+     "pages": {
+      "book": "libretti-k628-inmare",
+      "color": null,
+      "talk": "libretti-k631-inmare"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "tappa-6",
+   "hasPage": true,
+   "skill": "sillabe con F e D",
+   "sounds": [
+    {
+     "spelling": "f",
+     "example": "fata"
+    },
+    {
+     "spelling": "d",
+     "example": "dado"
+    }
+   ],
+   "heart": [
+    "per",
+    "nonno"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mela"
+      },
+      {
+       "spelling": "l",
+       "example": "luna"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "s",
+       "example": "sole"
+      },
+      {
+       "spelling": "n",
+       "example": "naso"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pane"
+      },
+      {
+       "spelling": "t",
+       "example": "topo"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 6: sillabe con F e D",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 6: sillabe con F e D, in stampato maiuscolo. Ogni libretto si piega da un foglio e ha domande sul testo.",
+   "books": [
+    {
+     "id": "il-dono",
+     "title": "Il dono",
+     "line": "Novità della tappa 6: le sillabe con F e D («dono», «fiore», «Ada»).",
+     "pages": {
+      "book": "libretti-k628-ildono",
+      "color": null,
+      "talk": "libretti-k631-ildono"
+     }
+    },
+    {
+     "id": "fido-dove-sono",
+     "title": "Fido, dove sono?",
+     "line": "Novità della tappa 6: le sillabe con F e D («Fido», «dove», «ride»).",
+     "pages": {
+      "book": "libretti-k628-fidodovesono",
+      "color": null,
+      "talk": "libretti-k631-fidodovesono"
+     }
+    },
+    {
+     "id": "il-nido",
+     "title": "Il nido",
+     "line": "Novità della tappa 6: le sillabe con F e D («nido», «due», «Dina»).",
+     "pages": {
+      "book": "libretti-k628-ilnido",
+      "color": null,
+      "talk": "libretti-k631-ilnido"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "tappa-7",
+   "hasPage": true,
+   "skill": "sillabe con B e Z",
+   "sounds": [
+    {
+     "spelling": "b",
+     "example": "banana"
+    },
+    {
+     "spelling": "z",
+     "example": "zaino"
+    }
+   ],
+   "heart": [
+    "nonna",
+    "che"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mela"
+      },
+      {
+       "spelling": "l",
+       "example": "luna"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "s",
+       "example": "sole"
+      },
+      {
+       "spelling": "n",
+       "example": "naso"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pane"
+      },
+      {
+       "spelling": "t",
+       "example": "topo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "fata"
+      },
+      {
+       "spelling": "d",
+       "example": "dado"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 7: sillabe con B e Z",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 7: sillabe con B e Z, in stampato maiuscolo. Ogni libretto si piega da un foglio e ha domande sul testo.",
+   "books": [
+    {
+     "id": "e-buio",
+     "title": "È buio",
+     "line": "Novità della tappa 7: le sillabe con B e Z («buio», «Bea», «buono»).",
+     "pages": {
+      "book": "libretti-k628-ebuio",
+      "color": null,
+      "talk": "libretti-k631-ebuio"
+     }
+    },
+    {
+     "id": "lo-zaino",
+     "title": "Lo zaino",
+     "line": "Novità della tappa 7: le sillabe con B e Z («zaino», «banana», «Bubu»).",
+     "pages": {
+      "book": "libretti-k628-lozaino",
+      "color": null,
+      "talk": "libretti-k631-lozaino"
+     }
+    },
+    {
+     "id": "un-abete",
+     "title": "Un abete",
+     "line": "Novità della tappa 7: le sillabe con B e Z («abete», «zia», «Bea», «banana»).",
+     "pages": {
+      "book": "libretti-k628-unabete",
+      "color": null,
+      "talk": "libretti-k631-unabete"
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "tappa-8",
+   "hasPage": true,
+   "skill": "sillabe chiuse",
+   "sounds": [
+    {
+     "spelling": "sillaba chiusa",
+     "example": "orso"
+    }
+   ],
+   "heart": [
+    "ha",
+    "più"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mela"
+      },
+      {
+       "spelling": "l",
+       "example": "luna"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "s",
+       "example": "sole"
+      },
+      {
+       "spelling": "n",
+       "example": "naso"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pane"
+      },
+      {
+       "spelling": "t",
+       "example": "topo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "fata"
+      },
+      {
+       "spelling": "d",
+       "example": "dado"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "banana"
+      },
+      {
+       "spelling": "z",
+       "example": "zaino"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 8: sillabe chiuse | Classe prima",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 8: sillabe chiuse. Parole da riconoscere: «ha» e «più». Un foglio da piegare, con domande sul testo.",
+   "books": [
+    {
+     "id": "un-orso",
+     "title": "Un orso?",
+     "line": "Novità della tappa 8: le sillabe chiuse da una consonante («orso», «tenda», «dorme», «Omar»).",
+     "pages": {
+      "book": "libretti-k628-unorso",
+      "color": null,
+      "talk": "libretti-k631-unorso"
+     }
+    },
+    {
+     "id": "il-dente",
+     "title": "Il dente",
+     "line": "Novità della tappa 8: le sillabe chiuse da una consonante («dente», «morde», «forte»).",
+     "pages": {
+      "book": "libretti-k628-ildente",
+      "color": null,
+      "talk": "libretti-k631-ildente"
+     }
+    },
+    {
+     "id": "il-vento",
+     "title": "Il vento",
+     "line": "Novità della tappa 8: le sillabe chiuse da una consonante («vento», «verde», «ponte», «tenda»).",
+     "pages": {
+      "book": "libretti-k628-ilvento",
+      "color": null,
+      "talk": "libretti-k631-ilvento"
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "tappa-9",
+   "hasPage": true,
+   "skill": "ca, chi e ga, ghi",
+   "sounds": [
+    {
+     "spelling": "ca",
+     "example": "casa"
+    },
+    {
+     "spelling": "chi",
+     "example": "chiave"
+    },
+    {
+     "spelling": "ga",
+     "example": "gatto"
+    },
+    {
+     "spelling": "ghi",
+     "example": "ghiro"
+    }
+   ],
+   "heart": [
+    "ho"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mela"
+      },
+      {
+       "spelling": "l",
+       "example": "luna"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "s",
+       "example": "sole"
+      },
+      {
+       "spelling": "n",
+       "example": "naso"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pane"
+      },
+      {
+       "spelling": "t",
+       "example": "topo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "fata"
+      },
+      {
+       "spelling": "d",
+       "example": "dado"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "banana"
+      },
+      {
+       "spelling": "z",
+       "example": "zaino"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sillaba chiusa",
+       "example": "orso"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 9: ca, chi e ga, ghi",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 9: ca, chi e ga, ghi. Parola da riconoscere: «ho». Un foglio da piegare, con domande sul testo.",
+   "books": [
+    {
+     "id": "la-lumaca",
+     "title": "La lumaca",
+     "line": "Novità della tappa 9: il suono duro di C e G («lumaca», «formica», «chiama», «caldo»).",
+     "pages": {
+      "book": "libretti-k628-lalumaca",
+      "color": null,
+      "talk": "libretti-k631-lalumaca"
+     }
+    },
+    {
+     "id": "la-chiave",
+     "title": "La chiave",
+     "line": "Novità della tappa 9: il suono duro di C e G («chiave», «casa», «guanto», «cane»).",
+     "pages": {
+      "book": "libretti-k628-lachiave",
+      "color": null,
+      "talk": "libretti-k631-lachiave"
+     }
+    },
+    {
+     "id": "il-gufo",
+     "title": "Il gufo",
+     "line": "Novità della tappa 9: il suono duro di C e G («gufo», «guarda», «oca», «anche»).",
+     "pages": {
+      "book": "libretti-k628-ilgufo",
+      "color": null,
+      "talk": "libretti-k631-ilgufo"
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "tappa-10",
+   "hasPage": true,
+   "skill": "ci, ce e gi, ge",
+   "sounds": [
+    {
+     "spelling": "ci",
+     "example": "cibo"
+    },
+    {
+     "spelling": "ce",
+     "example": "cena"
+    },
+    {
+     "spelling": "gi",
+     "example": "giro"
+    },
+    {
+     "spelling": "ge",
+     "example": "gelato"
+    }
+   ],
+   "heart": [
+    "perché"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mela"
+      },
+      {
+       "spelling": "l",
+       "example": "luna"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "s",
+       "example": "sole"
+      },
+      {
+       "spelling": "n",
+       "example": "naso"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pane"
+      },
+      {
+       "spelling": "t",
+       "example": "topo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "fata"
+      },
+      {
+       "spelling": "d",
+       "example": "dado"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "banana"
+      },
+      {
+       "spelling": "z",
+       "example": "zaino"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sillaba chiusa",
+       "example": "orso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "chi",
+       "example": "chiave"
+      },
+      {
+       "spelling": "ga",
+       "example": "gatto"
+      },
+      {
+       "spelling": "ghi",
+       "example": "ghiro"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 10: ci, ce e gi, ge",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 10: ci, ce e gi, ge. Parola da riconoscere: «perché». Un foglio da piegare, con domande sul testo.",
+   "books": [
+    {
+     "id": "il-gelato",
+     "title": "Il gelato",
+     "line": "Novità della tappa 10: il suono dolce di C e G («Gina», «gelato», «gioia», «dice»).",
+     "pages": {
+      "book": "libretti-k628-ilgelato",
+      "color": null,
+      "talk": "libretti-k631-ilgelato"
+     }
+    },
+    {
+     "id": "il-pulcino",
+     "title": "Il pulcino",
+     "line": "Novità della tappa 10: il suono dolce di C e G («pulcino», «cerca», «giardino», «voce») e le parole con la voce forte lontana dalla fine («tavolo»).",
+     "pages": {
+      "book": "libretti-k628-ilpulcino",
+      "color": null,
+      "talk": "libretti-k631-ilpulcino"
+     }
+    },
+    {
+     "id": "una-magia",
+     "title": "Una magia",
+     "line": "Novità della tappa 10: il suono dolce di C e G («magia», «Cecilia», «luce»).",
+     "pages": {
+      "book": "libretti-k628-unamagia",
+      "color": null,
+      "talk": "libretti-k631-unamagia"
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "tappa-11",
+   "hasPage": true,
+   "skill": "gn, gli e sc",
+   "sounds": [
+    {
+     "spelling": "gn",
+     "example": "ragno"
+    },
+    {
+     "spelling": "gli",
+     "example": "foglia"
+    },
+    {
+     "spelling": "sc",
+     "example": "pesce"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mela"
+      },
+      {
+       "spelling": "l",
+       "example": "luna"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "s",
+       "example": "sole"
+      },
+      {
+       "spelling": "n",
+       "example": "naso"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pane"
+      },
+      {
+       "spelling": "t",
+       "example": "topo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "fata"
+      },
+      {
+       "spelling": "d",
+       "example": "dado"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "banana"
+      },
+      {
+       "spelling": "z",
+       "example": "zaino"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sillaba chiusa",
+       "example": "orso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "chi",
+       "example": "chiave"
+      },
+      {
+       "spelling": "ga",
+       "example": "gatto"
+      },
+      {
+       "spelling": "ghi",
+       "example": "ghiro"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "ci",
+       "example": "cibo"
+      },
+      {
+       "spelling": "ce",
+       "example": "cena"
+      },
+      {
+       "spelling": "gi",
+       "example": "giro"
+      },
+      {
+       "spelling": "ge",
+       "example": "gelato"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 11: gn, gli e sc | Classe prima",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 11: gn, gli e sc. Ogni libretto si piega da un foglio e ha domande di cui parlare dopo la lettura.",
+   "books": [
+    {
+     "id": "il-ragno",
+     "title": "Il ragno",
+     "line": "Novità della tappa 11: GN, GLI e SC («ragno», «foglia», «scende», «cuscino»).",
+     "pages": {
+      "book": "libretti-k628-ilragno",
+      "color": null,
+      "talk": "libretti-k631-ilragno"
+     }
+    },
+    {
+     "id": "il-pesce",
+     "title": "Il pesce",
+     "line": "Novità della tappa 11: GN, GLI e SC («pesce», «esce», «sciarpa», «vogliono»).",
+     "pages": {
+      "book": "libretti-k628-ilpesce",
+      "color": null,
+      "talk": "libretti-k631-ilpesce"
+     }
+    },
+    {
+     "id": "il-sogno",
+     "title": "Il sogno",
+     "line": "Novità della tappa 11: GN, GLI e SC («coniglio», «sogna», «sogno», «foglia»).",
+     "pages": {
+      "book": "libretti-k628-ilsogno",
+      "color": null,
+      "talk": "libretti-k631-ilsogno"
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "tappa-12",
+   "hasPage": true,
+   "skill": "qu, cu e cqu",
+   "sounds": [
+    {
+     "spelling": "qu",
+     "example": "quadro"
+    },
+    {
+     "spelling": "cu",
+     "example": "cuore"
+    },
+    {
+     "spelling": "cqu",
+     "example": "acqua"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mela"
+      },
+      {
+       "spelling": "l",
+       "example": "luna"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "s",
+       "example": "sole"
+      },
+      {
+       "spelling": "n",
+       "example": "naso"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pane"
+      },
+      {
+       "spelling": "t",
+       "example": "topo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "fata"
+      },
+      {
+       "spelling": "d",
+       "example": "dado"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "banana"
+      },
+      {
+       "spelling": "z",
+       "example": "zaino"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sillaba chiusa",
+       "example": "orso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "chi",
+       "example": "chiave"
+      },
+      {
+       "spelling": "ga",
+       "example": "gatto"
+      },
+      {
+       "spelling": "ghi",
+       "example": "ghiro"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "ci",
+       "example": "cibo"
+      },
+      {
+       "spelling": "ce",
+       "example": "cena"
+      },
+      {
+       "spelling": "gi",
+       "example": "giro"
+      },
+      {
+       "spelling": "ge",
+       "example": "gelato"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "gn",
+       "example": "ragno"
+      },
+      {
+       "spelling": "gli",
+       "example": "foglia"
+      },
+      {
+       "spelling": "sc",
+       "example": "pesce"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 12: qu, cu e cqu | Classe prima",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 12: qu, cu e cqu. Ogni libretto si piega da un foglio e ha domande di cui parlare dopo la lettura.",
+   "books": [
+    {
+     "id": "un-aquilone",
+     "title": "Un aquilone",
+     "line": "Novità della tappa 12: QU, CU e CQU («aquilone», «cinque», «Quinto»).",
+     "pages": {
+      "book": "libretti-k628-unaquilone",
+      "color": null,
+      "talk": "libretti-k631-unaquilone"
+     }
+    },
+    {
+     "id": "il-cuoco",
+     "title": "Il cuoco",
+     "line": "Novità della tappa 12: QU, CU e CQU («cuoco», «cinque»).",
+     "pages": {
+      "book": "libretti-k628-ilcuoco",
+      "color": null,
+      "talk": "libretti-k631-ilcuoco"
+     }
+    },
+    {
+     "id": "un-acquario",
+     "title": "Un acquario",
+     "line": "Novità della tappa 12: QU, CU e CQU («acquario», «quanti»).",
+     "pages": {
+      "book": "libretti-k628-unacquario",
+      "color": null,
+      "talk": "libretti-k631-unacquario"
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "tappa-13",
+   "hasPage": true,
+   "skill": "le doppie",
+   "sounds": [
+    {
+     "spelling": "doppia",
+     "example": "palla"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mela"
+      },
+      {
+       "spelling": "l",
+       "example": "luna"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "s",
+       "example": "sole"
+      },
+      {
+       "spelling": "n",
+       "example": "naso"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pane"
+      },
+      {
+       "spelling": "t",
+       "example": "topo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "fata"
+      },
+      {
+       "spelling": "d",
+       "example": "dado"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "banana"
+      },
+      {
+       "spelling": "z",
+       "example": "zaino"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sillaba chiusa",
+       "example": "orso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "chi",
+       "example": "chiave"
+      },
+      {
+       "spelling": "ga",
+       "example": "gatto"
+      },
+      {
+       "spelling": "ghi",
+       "example": "ghiro"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "ci",
+       "example": "cibo"
+      },
+      {
+       "spelling": "ce",
+       "example": "cena"
+      },
+      {
+       "spelling": "gi",
+       "example": "giro"
+      },
+      {
+       "spelling": "ge",
+       "example": "gelato"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "gn",
+       "example": "ragno"
+      },
+      {
+       "spelling": "gli",
+       "example": "foglia"
+      },
+      {
+       "spelling": "sc",
+       "example": "pesce"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "qu",
+       "example": "quadro"
+      },
+      {
+       "spelling": "cu",
+       "example": "cuore"
+      },
+      {
+       "spelling": "cqu",
+       "example": "acqua"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 13: le doppie | Classe prima",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 13: le doppie. Ogni libretto si piega da un foglio e ha domande di cui parlare dopo la lettura.",
+   "books": [
+    {
+     "id": "sul-tetto",
+     "title": "Sul tetto",
+     "line": "Novità della tappa 13: le doppie («gatto», «tetto», «mamma», «nonna»).",
+     "pages": {
+      "book": "libretti-k628-sultetto",
+      "color": null,
+      "talk": "libretti-k631-sultetto"
+     }
+    },
+    {
+     "id": "la-pizza",
+     "title": "La pizza",
+     "line": "Novità della tappa 13: le doppie («pizza», «nonno», «bello», «Matteo»).",
+     "pages": {
+      "book": "libretti-k628-lapizza",
+      "color": null,
+      "talk": "libretti-k631-lapizza"
+     }
+    },
+    {
+     "id": "il-cappello",
+     "title": "Il cappello",
+     "line": "Novità della tappa 13: le doppie («cappello», «gallina», «letto», «rosso»).",
+     "pages": {
+      "book": "libretti-k628-ilcappello",
+      "color": null,
+      "talk": "libretti-k631-ilcappello"
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "tappa-14",
+   "hasPage": true,
+   "skill": "tr, st e str",
+   "sounds": [
+    {
+     "spelling": "tr",
+     "example": "treno"
+    },
+    {
+     "spelling": "st",
+     "example": "stella"
+    },
+    {
+     "spelling": "str",
+     "example": "strada"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "u"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m",
+       "example": "mela"
+      },
+      {
+       "spelling": "l",
+       "example": "luna"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "s",
+       "example": "sole"
+      },
+      {
+       "spelling": "n",
+       "example": "naso"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "r",
+       "example": "rana"
+      },
+      {
+       "spelling": "v",
+       "example": "vaso"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "p",
+       "example": "pane"
+      },
+      {
+       "spelling": "t",
+       "example": "topo"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "f",
+       "example": "fata"
+      },
+      {
+       "spelling": "d",
+       "example": "dado"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "b",
+       "example": "banana"
+      },
+      {
+       "spelling": "z",
+       "example": "zaino"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sillaba chiusa",
+       "example": "orso"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ca",
+       "example": "casa"
+      },
+      {
+       "spelling": "chi",
+       "example": "chiave"
+      },
+      {
+       "spelling": "ga",
+       "example": "gatto"
+      },
+      {
+       "spelling": "ghi",
+       "example": "ghiro"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "ci",
+       "example": "cibo"
+      },
+      {
+       "spelling": "ce",
+       "example": "cena"
+      },
+      {
+       "spelling": "gi",
+       "example": "giro"
+      },
+      {
+       "spelling": "ge",
+       "example": "gelato"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "gn",
+       "example": "ragno"
+      },
+      {
+       "spelling": "gli",
+       "example": "foglia"
+      },
+      {
+       "spelling": "sc",
+       "example": "pesce"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "qu",
+       "example": "quadro"
+      },
+      {
+       "spelling": "cu",
+       "example": "cuore"
+      },
+      {
+       "spelling": "cqu",
+       "example": "acqua"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "doppia",
+       "example": "palla"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Libretti da stampare, tappa 14: tr, st e str | Classe prima",
+   "metaDescription": "Letture facili da stampare per la classe prima, tappa 14: tr, st e str. Ogni libretto si piega da un foglio e ha domande di cui parlare dopo la lettura.",
+   "books": [
+    {
+     "id": "un-mostro",
+     "title": "Un mostro",
+     "line": "Novità della tappa 14: due o tre consonanti insieme («mostro», «Bruno», «trema»).",
+     "pages": {
+      "book": "libretti-k628-unmostro",
+      "color": null,
+      "talk": "libretti-k631-unmostro"
+     }
+    },
+    {
+     "id": "il-treno-parte",
+     "title": "Il treno parte",
+     "line": "Novità della tappa 14: due o tre consonanti insieme («treno», «Greta», «tre», «finestrino»).",
+     "pages": {
+      "book": "libretti-k628-iltrenoparte",
+      "color": null,
+      "talk": "libretti-k631-iltrenoparte"
+     }
+    },
+    {
+     "id": "a-scuola-presto",
+     "title": "A scuola presto",
+     "line": "Novità della tappa 14: due o tre consonanti insieme («scuola», «primo», «Stefano», «aspetta»).",
+     "pages": {
+      "book": "libretti-k628-ascuolapresto",
+      "color": null,
+      "talk": "libretti-k631-ascuolapresto"
+     }
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "level": "A",
+   "slug": "livello-a",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Libretti con le figure, livello A | Letture classe prima",
+   "metaDescription": "Libretti con le figure da stampare, livello A: una frase breve per pagina, una struttura che si ripete e una figura chiara. Letture facili per la classe prima.",
+   "books": [
+    {
+     "id": "dove-sei",
+     "title": "Dove sei?",
+     "pictureWords": [
+      "letto",
+      "divano",
+      "gatto"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-dovesei",
+      "color": null,
+      "talk": "libretti-k631-dovesei"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "bed"
+     }
+    },
+    {
+     "id": "in-fattoria",
+     "title": "In fattoria",
+     "pictureWords": [
+      "mucca",
+      "maiale",
+      "pecora"
+     ],
+     "newWords": [
+      "fattoria"
+     ],
+     "pages": {
+      "book": "libretti-k629-infattoria",
+      "color": "libretti-k630-infattoria",
+      "talk": "libretti-k631-infattoria"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "pig"
+     }
+    },
+    {
+     "id": "la-mia-bici",
+     "title": "La mia bici",
+     "pictureWords": [
+      "bici",
+      "casco",
+      "monopattino"
+     ],
+     "newWords": [
+      "bici"
+     ],
+     "pages": {
+      "book": "libretti-k629-lamiabici",
+      "color": null,
+      "talk": "libretti-k631-lamiabici"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bicycle"
+     }
+    },
+    {
+     "id": "la-spesa",
+     "title": "La spesa",
+     "pictureWords": [
+      "latte",
+      "pane",
+      "gelato"
+     ],
+     "newWords": [
+      "spesa"
+     ],
+     "pages": {
+      "book": "libretti-k629-laspesa",
+      "color": null,
+      "talk": "libretti-k631-laspesa"
+     },
+     "cover": null
+    },
+    {
+     "id": "fa-freddo",
+     "title": "Fa freddo",
+     "pictureWords": [
+      "cappello",
+      "sciarpa",
+      "pupazzo"
+     ],
+     "newWords": [
+      "fa",
+      "freddo"
+     ],
+     "pages": {
+      "book": "libretti-k629-fafreddo",
+      "color": null,
+      "talk": "libretti-k631-fafreddo"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "hat"
+     }
+    },
+    {
+     "id": "al-parco",
+     "title": "Al parco",
+     "pictureWords": [
+      "scivolo",
+      "sabbia",
+      "palla"
+     ],
+     "newWords": [
+      "parco",
+      "alto"
+     ],
+     "pages": {
+      "book": "libretti-k629-alparco",
+      "color": null,
+      "talk": "libretti-k631-alparco"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "slide"
+     }
+    },
+    {
+     "id": "la-mia-famiglia",
+     "title": "La mia famiglia",
+     "pictureWords": [
+      "nonno",
+      "nonna",
+      "cena"
+     ],
+     "newWords": [
+      "famiglia"
+     ],
+     "pages": {
+      "book": "libretti-k629-lamiafamiglia",
+      "color": null,
+      "talk": "libretti-k631-lamiafamiglia"
+     },
+     "cover": null
+    }
+   ]
+  },
+  {
+   "level": "B",
+   "slug": "livello-b",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Libretti con le figure, livello B | Letture classe prima",
+   "metaDescription": "Libretti con le figure da stampare, livello B: frasi brevi e una struttura che cambia, spesso nell’ultima pagina. Letture facili per la classe prima.",
+   "books": [
+    {
+     "id": "il-presepe",
+     "title": "Il presepe",
+     "pictureWords": [
+      "bue",
+      "asinello",
+      "re",
+      "stella"
+     ],
+     "newWords": [
+      "presepe",
+      "lontani",
+      "Gesù"
+     ],
+     "pages": {
+      "book": "libretti-k629-ilpresepe",
+      "color": null,
+      "talk": "libretti-k631-ilpresepe"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "star"
+     }
+    },
+    {
+     "id": "la-minestra",
+     "title": "La minestra",
+     "pictureWords": [
+      "patata",
+      "carota",
+      "minestra"
+     ],
+     "newWords": [
+      "metto",
+      "pronta",
+      "scotta"
+     ],
+     "pages": {
+      "book": "libretti-k629-laminestra",
+      "color": null,
+      "talk": "libretti-k631-laminestra"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "carrot"
+     }
+    },
+    {
+     "id": "e-sera",
+     "title": "È sera",
+     "pictureWords": [
+      "pigiama",
+      "luna",
+      "gufo"
+     ],
+     "newWords": [
+      "dico",
+      "buonanotte",
+      "buongiorno"
+     ],
+     "pages": {
+      "book": "libretti-k629-esera",
+      "color": null,
+      "talk": "libretti-k631-esera"
+     },
+     "cover": null
+    },
+    {
+     "id": "chi-vola",
+     "title": "Chi vola?",
+     "pictureWords": [
+      "ape",
+      "farfalla",
+      "pinguino"
+     ],
+     "newWords": [
+      "bene"
+     ],
+     "pages": {
+      "book": "libretti-k629-chivola",
+      "color": null,
+      "talk": "libretti-k631-chivola"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "butterfly"
+     }
+    },
+    {
+     "id": "la-banda",
+     "title": "La banda",
+     "pictureWords": [
+      "tamburo",
+      "tromba",
+      "gatto"
+     ],
+     "newWords": [
+      "banda"
+     ],
+     "pages": {
+      "book": "libretti-k629-labanda",
+      "color": null,
+      "talk": "libretti-k631-labanda"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "drum"
+     }
+    },
+    {
+     "id": "al-mare",
+     "title": "Al mare",
+     "pictureWords": [
+      "secchio",
+      "conchiglia",
+      "granchio"
+     ],
+     "newWords": [
+      "sotto"
+     ],
+     "pages": {
+      "book": "libretti-k629-almare",
+      "color": "libretti-k630-almare",
+      "talk": "libretti-k631-almare"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "bucket"
+     }
+    },
+    {
+     "id": "sono-il-dottore",
+     "title": "Sono il dottore",
+     "pictureWords": [
+      "orso",
+      "letto",
+      "cerotto"
+     ],
+     "newWords": [
+      "dottore",
+      "dico"
+     ],
+     "pages": {
+      "book": "libretti-k629-sonoildottore",
+      "color": null,
+      "talk": "libretti-k631-sonoildottore"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "teddy_bear"
+     }
+    }
+   ]
+  },
+  {
+   "level": "C",
+   "slug": "livello-c",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Libretti con le figure, livello C | Letture classe prima",
+   "metaDescription": "Libretti con le figure da stampare, livello C: piccole storie e testi informativi, spesso con due frasi per pagina. Letture facili per la classe prima.",
+   "books": [
+    {
+     "id": "che-cosa-punge",
+     "title": "Che cosa punge?",
+     "pictureWords": [
+      "castagno",
+      "riccio",
+      "castagna"
+     ],
+     "newWords": [
+      "punge",
+      "bosco"
+     ],
+     "pages": {
+      "book": "libretti-k629-checosapunge",
+      "color": null,
+      "talk": "libretti-k631-checosapunge"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "hedgehog"
+     }
+    },
+    {
+     "id": "una-lettera",
+     "title": "Una lettera",
+     "pictureWords": [
+      "lettera",
+      "postino",
+      "nonno"
+     ],
+     "newWords": [
+      "domenica"
+     ],
+     "pages": {
+      "book": "libretti-k629-unalettera",
+      "color": null,
+      "talk": "libretti-k631-unalettera"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "envelope"
+     }
+    },
+    {
+     "id": "cric-cric",
+     "title": "Cric, cric!",
+     "pictureWords": [
+      "gallina",
+      "uovo",
+      "pulcino"
+     ],
+     "newWords": [
+      "cric",
+      "esce"
+     ],
+     "pages": {
+      "book": "libretti-k629-criccric",
+      "color": null,
+      "talk": "libretti-k631-criccric"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "hen"
+     }
+    },
+    {
+     "id": "a-ricreazione",
+     "title": "A ricreazione",
+     "pictureWords": [
+      "merenda",
+      "mela",
+      "palla"
+     ],
+     "newWords": [
+      "ricreazione",
+      "giochiamo"
+     ],
+     "pages": {
+      "book": "libretti-k629-aricreazione",
+      "color": null,
+      "talk": "libretti-k631-aricreazione"
+     },
+     "cover": null
+    },
+    {
+     "id": "il-temporale",
+     "title": "Il temporale",
+     "pictureWords": [
+      "finestra",
+      "lampo",
+      "arcobaleno"
+     ],
+     "newWords": [
+      "temporale"
+     ],
+     "pages": {
+      "book": "libretti-k629-iltemporale",
+      "color": null,
+      "talk": "libretti-k631-iltemporale"
+     },
+     "cover": null
+    },
+    {
+     "id": "il-gatto-parla",
+     "title": "Il gatto parla",
+     "pictureWords": [
+      "gatto"
+     ],
+     "newWords": [
+      "fusa",
+      "soffia"
+     ],
+     "pages": {
+      "book": "libretti-k629-ilgattoparla",
+      "color": null,
+      "talk": "libretti-k631-ilgattoparla"
+     },
+     "cover": null
+    },
+    {
+     "id": "e-carnevale",
+     "title": "È Carnevale!",
+     "pictureWords": [
+      "strega",
+      "robot",
+      "maschera"
+     ],
+     "newWords": [
+      "Carnevale",
+      "sorella",
+      "fratello"
+     ],
+     "pages": {
+      "book": "libretti-k629-ecarnevale",
+      "color": null,
+      "talk": "libretti-k631-ecarnevale"
+     },
+     "cover": null
+    }
+   ]
+  }
+ ]
+}

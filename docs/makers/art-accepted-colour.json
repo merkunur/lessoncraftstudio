@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 1162,
+ "count": 1217,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -1512,6 +1512,20 @@
    "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/adventskrans-fire-lys": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/adventskrans-fire-lys-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/adventsstjarna": {
    "kind": "new",
    "vocabKey": null,
@@ -1595,6 +1609,13 @@
    "page": true,
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/ambulans-norden-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/amsel": {
    "kind": "new",
@@ -2065,6 +2086,13 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/buchenblatt-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/buchenzweig": {
    "kind": "new",
    "vocabKey": null,
@@ -2247,6 +2275,76 @@
    "row": "art-3 part 1: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/da-busstoppested": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/da-busstoppested-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/da-foedselsdagsbord": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/da-foedselsdagsbord-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/da-gaekkebrev": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/da-gaekkebrev-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/da-nisse": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/da-nisse-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/da-politibil": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/da-politibil-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/daffodil-linje": {
    "kind": "new",
    "vocabKey": null,
@@ -2274,6 +2372,34 @@
    "page": true,
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/dannebrog-barn": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/dannebrog-barn-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/dannebrog-flagstang": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/dannebrog-flagstang-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/diya": {
    "kind": "new",
@@ -2344,6 +2470,20 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/egtvedpigen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/egtvedpigen-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/eibe": {
    "kind": "new",
@@ -2491,6 +2631,20 @@
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/fastelavn-toende": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/fastelavn-toende-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/fastelavnsbolle": {
    "kind": "new",
@@ -2904,6 +3058,13 @@
    "page": true,
    "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/grodyngel-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/gruenkohl": {
    "kind": "new",
@@ -3388,6 +3549,20 @@
    "row": "fi readers, review 2c (round 3)",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/jellingsten": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/jellingsten-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/juhannuskokko": {
    "kind": "new",
    "vocabKey": null,
@@ -3436,6 +3611,20 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/julehjerte": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/julehjerte-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/junan-ikkuna": {
    "kind": "new",
@@ -4445,6 +4634,20 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/madpakke-rugbrod": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/madpakke-rugbrod-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/maedchen-rollstuhl": {
    "kind": "new",
    "vocabKey": null,
@@ -4472,6 +4675,20 @@
    "page": true,
    "row": "fi readers, review 2c (round 3)",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/marsvin": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/marsvin-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/martin-reitet": {
    "kind": "new",
@@ -5138,6 +5355,20 @@
    "row": "fi-art-1 round 2: pictures the Finnish readers need",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/penalhus": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/penalhus-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/peniche-habitee": {
    "kind": "new",
    "vocabKey": null,
@@ -5292,6 +5523,13 @@
    "row": "fi readers, review 2c (round 3)",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/pistorasia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-defects: Finnish letter box, wall socket, taxi",
+   "accepted": "2026-12-27"
+  },
   "sachunterricht/plakat-opp-ned": {
    "kind": "new",
    "vocabKey": null,
@@ -5390,6 +5628,13 @@
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
   },
+  "sachunterricht/postilaatikko": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-defects: Finnish letter box, wall socket, taxi",
+   "accepted": "2026-12-27"
+  },
   "sachunterricht/postitorvi": {
    "kind": "new",
    "vocabKey": null,
@@ -5403,6 +5648,20 @@
    "page": true,
    "row": "fi readers, review 2c (round 3)",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/postkasse-hus": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/postkasse-hus-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/predikstol": {
    "kind": "new",
@@ -5481,6 +5740,20 @@
    "row": "fi-art-1 round 2: pictures the Finnish readers need",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/raadyr-hun": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/raadyr-hun-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/radiergummi": {
    "kind": "new",
    "vocabKey": null,
@@ -5501,6 +5774,13 @@
    "page": true,
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/radjur-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/rainy-linje": {
    "kind": "new",
@@ -5564,6 +5844,20 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/rav": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/rav-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/recht-bildung": {
    "kind": "new",
@@ -5635,6 +5929,20 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/regionaltog": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/regionaltog-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/regnjacka": {
    "kind": "new",
    "vocabKey": null,
@@ -5655,6 +5963,20 @@
    "page": true,
    "row": "fi maths review and readers (round 4)",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/risengrod": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/risengrod-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/river-linje": {
    "kind": "new",
@@ -5747,6 +6069,20 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/rundetaarn": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/rundetaarn-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/ryggsimmare": {
    "kind": "new",
    "vocabKey": null,
@@ -5816,6 +6152,20 @@
    "page": true,
    "row": "fi-art-1 round 2: pictures the Finnish readers need",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/sankthans-baal": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/sankthans-baal-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/sauebjelle": {
    "kind": "new",
@@ -6223,6 +6573,20 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/sommerfugl-puppe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/sommerfugl-puppe-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
   "sachunterricht/sonnenblumenkerne": {
    "kind": "new",
    "vocabKey": null,
@@ -6425,6 +6789,20 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/storebaeltsbroen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/storebaeltsbroen-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/storkbo": {
    "kind": "new",
@@ -6657,6 +7035,13 @@
    "row": "fi readers, review 2c (round 3)",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/taksi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-defects: Finnish letter box, wall socket, taxi",
+   "accepted": "2026-12-27"
+  },
   "sachunterricht/talgoxe-holk": {
    "kind": "new",
    "vocabKey": null,
@@ -6789,6 +7174,20 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/toendeslagning": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/toendeslagning-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/tooth-linje": {
    "kind": "new",
@@ -7216,6 +7615,13 @@
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/windrad-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "ART-5 Danish pictures",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/wollfaden": {
    "kind": "new",
@@ -7805,27 +8211,6 @@
    "vocabKey": "snake",
    "row": "#324 drawings-needed-10b.json, #324 new-drawings-10b.json",
    "accepted": "2026-12-06"
-  },
-  "sachunterricht/postilaatikko": {
-   "kind": "new",
-   "vocabKey": null,
-   "page": true,
-   "row": "fi-defects: Finnish letter box, wall socket, taxi",
-   "accepted": "2026-12-27"
-  },
-  "sachunterricht/pistorasia": {
-   "kind": "new",
-   "vocabKey": null,
-   "page": true,
-   "row": "fi-defects: Finnish letter box, wall socket, taxi",
-   "accepted": "2026-12-27"
-  },
-  "sachunterricht/taksi": {
-   "kind": "new",
-   "vocabKey": null,
-   "page": true,
-   "row": "fi-defects: Finnish letter box, wall socket, taxi",
-   "accepted": "2026-12-27"
   }
  }
 }

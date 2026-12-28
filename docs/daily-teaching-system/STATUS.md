@@ -207,11 +207,11 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Portuguese (Brazil) (pt)
 
-**Not complete. Open: Readers (0 of 300 books online (60 written)) · Units · Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Readers (60 of 300 books online) · Units · Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
-| Readers (Part 8): 300 books | 0 of 300 books online (60 written) | ❌ |
+| Readers (Part 8): 300 books | 60 of 300 books online, hubs live | ❌ |
 | Units (live, by subject) | 0 | ❌ |
 | Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 0 of 203 units, 0 of 1327 lessons; short (lessons, band subject): 1-3 math 0/186, K literacy 0/96, K math 0/64, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
 | Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 10 of 437 objectives taught or ruled out in 10 frameworks; no units: bncc-educacao-infantil, bncc-lingua-portuguesa, bncc-matematica, bncc-ciencias, bncc-geografia, bncc-historia, bncc-educacao-infantil-bem-pequenas, bncc-ensino-religioso, bncc-computacao-educacao-infantil, bncc-computacao | ❌ |

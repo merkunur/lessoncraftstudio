@@ -2991,6 +2991,7 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 
 - LIVE: Danish pages dansk 1. klasse (70 types, 1,050 copies) and 2. klasse (87 types, 1,305 copies); the Italian Reading Room (60 libretti, 122 pages) and the Mexican one (60 minilibros, 131 pages), each with its order of letters, word list, gate (254 and 282 planted faults caught) and a plan of 300.
 - LIVE: the first Danish units, dansk 0. klasse: 19 units, 121 lessons, 19 observations in two versions, 3 of the year, 43 substitute lessons. Review 29 must / 55 should, all done. The Danish homepage names the units now.
+- LIVE too (15:10): the Brazilian Reading Room, 60 livrinhos on 129 pages, 339 planted faults caught; review 19 must / 76 should, all done. The readers line of the ready list is done for it, es, pt.
 - 1,204 Danish interface texts read by a native teacher: 118 corrected, 14 added for 0. klasse. One word everywhere: arbejdsark; addresses with "boernehaveklassen".
 - K-875 (0. klasse) printed a plural that is coarse slang; replaced and republished the same hour.
 - Measured: a unit lane 2 h 36 min of writing, 33 min review, about 2 h fix round; a page batch about 2.5 h, review 20 min, fix round with ZIPs 50 min; a reading series 75 min, review 8 min, fix round 34 min. One agent uses about 5 units an hour, 1 % of the week = 15 units.

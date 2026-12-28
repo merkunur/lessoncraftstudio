@@ -47,10 +47,10 @@ then one fix round. Reviewing also runs without a browser; the pictures are look
 ## Ready list, per language (it, es, pt), complete before Sunday 12:00
 
 - [x] curriculum: every framework checked at its source and registered; crosswalk; every objective P-3 given to a unit or ruled out (it, es, pt: 28 December, 05:00 to 06:00; open lines and nearest siblings in `stage-p/<loc>/c1/`)
-- [ ] readers: reading order of that country, word list by rule, gate, plan of the 300 books, the first books written and reviewed
+- [x] readers: reading order of that country, word list by rule, gate, plan of the 300 books, the first 60 books written, reviewed and LIVE (it, es, pt: 28 December; books 61 to 300 from `stage-p/{it,es,pt}/PLAN-300.md` with the writers' rules in `progress/<loc>-rdr-1.md`)
 - [x] names, seasons, customs, money, school day, the words teachers use: one decided page (`stage-p/briefs/{IT,ES,PT}-COMMON.md`, `stage-p/platform/TERMS.*.md`; points marked (check) are confirmed by the writer who needs them)
 - [ ] lists of pages and units per subject and band, from the closest finished sibling; numbers and prefixes reserved
-- [x] product texts, types and programs know the language (8413a8626; hub texts of the readers: Italian done, es and pt with their reading series); credit line under the pages in that language
+- [x] product texts, types and programs know the language (8413a8626; hub texts of the readers done in all three); credit line under the pages in that language
 - [ ] drawings that the lists need: made and in the library
 - [ ] every text check runs for the language and catches a fault planted on purpose
 - [ ] briefs with the fault lists of Finnish and of Danish

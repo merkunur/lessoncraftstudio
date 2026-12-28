@@ -1,0 +1,620 @@
+{
+ "$comment": "3. klasse, natur, krop og sundhed: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "da3-nat-forsker",
+   "slug": "vi-undersoeger-3-klasse",
+   "title": "Vi undersøger: forventning, forsøg og svar",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Forsøg i 3. klasse: Forvent og test | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger, hvor eleverne skriver en forventning, tester retfærdigt og skiller stoffer i en blanding ad.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:investigation",
+     "types": [
+      "G3-400"
+     ],
+     "title": "Flyder eller synker? Min forsøgsrapport",
+     "line": "NT.4.K1 NT.4.K4"
+    },
+    {
+     "point": "3:fair-test-ramp",
+     "types": [
+      "G3-219"
+     ],
+     "title": "Et retfærdigt forsøg: Hvor langt ruller bilen?",
+     "line": "NT.4.K1 NT.4.K4"
+    },
+    {
+     "point": "3:changes-of-state",
+     "types": [
+      "G3-719"
+     ],
+     "title": "Is, vand og vanddamp",
+     "line": "NT.4.K1 NT.4.K4"
+    },
+    {
+     "point": "3:mixing-substances",
+     "types": [
+      "G3-024"
+     ],
+     "title": "Natron og eddike, olie og vand: Hvad sker der?",
+     "line": "NT.4.K1"
+    },
+    {
+     "point": "3:separate-a-mixture",
+     "types": [
+      "G3-025"
+     ],
+     "title": "Skil blandingen ad: clips, sand og salt",
+     "line": "NT.4.K1 NT.4.K4"
+    }
+   ]
+  },
+  {
+   "id": "da3-nat-soe-og-skov",
+   "slug": "soeen-og-skoven-3-klasse",
+   "title": "Feltarbejde ved søen og i skoven",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Feltarbejde i 3. klasse: Sø og skov | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger med net og spand ved vandhullet, dyr i jorden, et fødenet i skoven, camouflage og dyrenes vinter.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:pond-dipping-field-sheet",
+     "types": [
+      "G3-226"
+     ],
+     "title": "Feltark: Vi fanger smådyr i vandhullet",
+     "line": "NT.4.K1 NT.4.K4"
+    },
+    {
+     "point": "3:life-in-a-lake",
+     "types": [
+      "G3-224"
+     ],
+     "title": "Livet i søen og vandhullet",
+     "line": "NT.4.K1 NT.4.K3"
+    },
+    {
+     "point": "3:life-in-the-soil",
+     "types": [
+      "G3-121"
+     ],
+     "title": "Jorden lever: Hvem bor under bladene?",
+     "line": "NT.4.K1 NT.4.K3"
+    },
+    {
+     "point": "3:living-thing-id-card",
+     "types": [
+      "G3-119"
+     ],
+     "title": "Et dyrs identitetskort",
+     "line": "NT.4.K4 NT.4.K1"
+    },
+    {
+     "point": "3:forest-food-web",
+     "types": [
+      "G3-713"
+     ],
+     "title": "Fødenettet i skoven",
+     "line": "NT.4.K2 NT.4.K3"
+    },
+    {
+     "point": "3:camouflage",
+     "types": [
+      "G3-598"
+     ],
+     "title": "Camouflage: Gem dig, og overlev",
+     "line": "NT.4.K3 NT.4.K1"
+    },
+    {
+     "point": "3:migration-hibernation-dormancy",
+     "types": [
+      "G3-924"
+     ],
+     "title": "Træk, hi og vinterdvale",
+     "line": "NT.4.K3 NT.4.K4"
+    }
+   ]
+  },
+  {
+   "id": "da3-nat-krop",
+   "slug": "kroppen-i-arbejde-3-klasse",
+   "title": "Kroppen i arbejde: knogler, puls og lunger",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Kroppen i 3. klasse: Knogler og puls | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om kroppen i 3. klasse: {L} lektioner over {W} uger om skelet og muskler, puls, lunger, madens vej, kroppens forsvar og søvn og bevægelse.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:skeleton-muscles",
+     "types": [
+      "G3-215"
+     ],
+     "title": "Skelettet og musklerne",
+     "line": "NT.4.K2 NT.4.K4"
+    },
+    {
+     "point": "3:model-of-an-arm",
+     "types": [
+      "G3-123"
+     ],
+     "title": "En arm af pap: sådan trækker musklerne",
+     "line": "NT.4.K2"
+    },
+    {
+     "point": "3:measure-pulse",
+     "types": [
+      "G3-216"
+     ],
+     "title": "Hjertet og pulsen",
+     "line": "NT.4.K1 SSF.3.K1"
+    },
+    {
+     "point": "3:lungs-and-breathing",
+     "types": [
+      "G3-023"
+     ],
+     "title": "Lungerne: Hvad sker der, når vi trækker vejret?",
+     "line": "NT.4.K1 NT.4.K2"
+    },
+    {
+     "point": "3:way-of-the-food",
+     "types": [
+      "G3-217"
+     ],
+     "title": "Madens vej: fra mund til mave og videre",
+     "line": "NT.4.K2 NT.4.K4"
+    },
+    {
+     "point": "3:outer-defence",
+     "types": [
+      "G3-086"
+     ],
+     "title": "Kroppens eget forsvar",
+     "line": "SSF.3.K1 NT.4.K3"
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "types": [
+      "G3-604"
+     ],
+     "title": "Søvn, skærm og bevægelse",
+     "line": "SSF.3.K1 NT.4.K3"
+    }
+   ]
+  },
+  {
+   "id": "da3-nat-rum",
+   "slug": "jorden-og-solsystemet-3-klasse",
+   "title": "Jorden og solsystemet",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Solsystemet i 3. klasse: Planeter | Undervisningsforløb",
+   "metaDescription": "Solsystemet i 3. klasse: {L} lektioner over {W} uger om planeternes rækkefølge, en model af Solen, Jorden og Månen, årstiderne og mennesker i rummet.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:planets",
+     "types": [
+      "G3-394"
+     ],
+     "title": "Planeternes rækkefølge fra Solen",
+     "line": "NT.4.K2 NT.4.K4"
+    },
+    {
+     "point": "3:planets",
+     "id": "kaempeplaneter-og-stenplaneter",
+     "types": [
+      "G3-395"
+     ],
+     "title": "Kæmpeplaneter og stenplaneter",
+     "line": "NT.4.K3 NT.4.K4"
+    },
+    {
+     "point": "3:models-sun-earth-moon",
+     "types": [
+      "G3-916"
+     ],
+     "title": "En model af Solen, Jorden og Månen",
+     "line": "NT.4.K2"
+    },
+    {
+     "point": "3:why-the-seasons-change",
+     "types": [
+      "G3-082"
+     ],
+     "title": "Hvorfor skifter årstiderne?",
+     "line": "NT.4.K2 NT.4.K3"
+    },
+    {
+     "point": "3:people-in-space-timeline",
+     "types": [
+      "G3-220"
+     ],
+     "title": "Mennesker i rummet: en tidslinje",
+     "line": "HIS.4.K1 NT.4.K3"
+    }
+   ]
+  },
+  {
+   "id": "da3-nat-vand",
+   "slug": "vandets-kredsloeb-og-vejret-3-klasse",
+   "title": "Vandets kredsløb og vejret",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Vandets kredsløb i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om vand i 3. klasse: {L} lektioner over {W} uger om vandets kredsløb, grundvand og vandværk, det, der ikke må i kloakken, vejrdata og klima.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:water-cycle",
+     "types": [
+      "G3-385"
+     ],
+     "title": "Vandets kredsløb: sæt navnene på tegningen",
+     "line": "NT.4.K2 NT.4.K4"
+    },
+    {
+     "point": "3:drinking-water",
+     "types": [
+      "G3-067"
+     ],
+     "title": "Fra grundvand til vandhane",
+     "line": "NT.4.K3"
+    },
+    {
+     "point": "3:water-pollution",
+     "types": [
+      "G3-886"
+     ],
+     "title": "Hvad må ikke skylles ud?",
+     "line": "NT.4.K3"
+    },
+    {
+     "point": "3:weather-data",
+     "types": [
+      "G3-864"
+     ],
+     "title": "Vejrdata i tabel og diagram",
+     "line": "NT.4.K1 NT.4.K4"
+    },
+    {
+     "point": "3:weather-forecast-online",
+     "types": [
+      "G3-904"
+     ],
+     "title": "Vejrudsigten: Hvem har brug for den?",
+     "line": "NT.4.K4 NT.4.K3"
+    },
+    {
+     "point": "3:climate-is-changing",
+     "types": [
+      "G3-166"
+     ],
+     "title": "Vejr eller klima? Hvad har ændret sig i Danmark?",
+     "line": "NT.4.K4 NT.4.K3"
+    }
+   ]
+  },
+  {
+   "id": "da3-nat-energi",
+   "slug": "stroem-vind-og-energi-3-klasse",
+   "title": "Strøm, magneter og energi",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Strøm og energi i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger om det elektriske kredsløb, sikker brug af strøm, energi fra vind til lampe og magneter.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:electric-circuit",
+     "types": [
+      "G3-723"
+     ],
+     "title": "Det elektriske kredsløb",
+     "line": "NT.4.K1 NT.4.K2"
+    },
+    {
+     "point": "3:electricity-safety",
+     "types": [
+      "G3-724"
+     ],
+     "title": "Sikker med strøm",
+     "line": "FAE.3.K1 FAE.3.K2"
+    },
+    {
+     "point": "3:energy-sources",
+     "types": [
+      "G3-725"
+     ],
+     "title": "Vind, sol, biogas, olie og gas",
+     "line": "NT.4.K3 NT.4.K4"
+    },
+    {
+     "point": "3:energy-chains",
+     "types": [
+      "G3-089"
+     ],
+     "title": "Energikæder: fra vinden til lampen",
+     "line": "NT.4.K2 NT.4.K3"
+    },
+    {
+     "point": "3:how-a-device-works",
+     "types": [
+      "G3-428"
+     ],
+     "title": "Cykelklokken og cykellygten: Hvordan virker de?",
+     "line": "NT.4.K1 NT.4.K2"
+    },
+    {
+     "point": "3:magnet-poles",
+     "types": [
+      "G3-722"
+     ],
+     "title": "Nordpol og sydpol: magneter",
+     "line": "NT.4.K1"
+    },
+    {
+     "point": "3:controlled-by-a-program",
+     "types": [
+      "G3-222"
+     ],
+     "title": "Styret af et program",
+     "line": "NT.4.K3 NT.4.K4"
+    }
+   ]
+  },
+  {
+   "id": "da3-nat-design",
+   "slug": "fra-ide-til-produkt-3-klasse",
+   "title": "Fra idé til produkt",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Teknologi i 3. klasse: Idé til ting | Undervisningsforløb",
+   "metaDescription": "Teknologi i 3. klasse: {L} lektioner over {W} uger om stærkt papir, et foderhus efter krav, flaskeautomaten, en T-shirts rejse og mindre madspild.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:paper-profiles",
+     "types": [
+      "G3-421"
+     ],
+     "title": "Papir bliver stærkt: folde, rulle og bukke",
+     "line": "NT.4.K1 NT.4.K2"
+    },
+    {
+     "point": "3:improve-the-school-bag",
+     "types": [
+      "G3-027"
+     ],
+     "title": "Vi laver et foderhus efter krav",
+     "line": "NT.4.K1 NT.4.K4"
+    },
+    {
+     "point": "3:input-processing-output",
+     "types": [
+      "G3-209"
+     ],
+     "title": "Ind, behandling, ud: flaskeautomaten",
+     "line": "NT.4.K2 NT.4.K4"
+    },
+    {
+     "point": "3:mass-production-and-resources",
+     "types": [
+      "G3-202"
+     ],
+     "title": "En T-shirt: Hvad koster den jorden?",
+     "line": "NT.4.K3 UJ.3.K3"
+    },
+    {
+     "point": "3:weigh-food-waste",
+     "types": [
+      "G3-227"
+     ],
+     "title": "Vi vejer madspildet",
+     "line": "NT.4.K1 NT.4.K4"
+    }
+   ]
+  },
+  {
+   "id": "da3-nat-foraar",
+   "slug": "blomster-og-korn-3-klasse",
+   "title": "Blomster, kartofler og korn",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Planter i 3. klasse: Blomster og korn | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger om blomstens dele, en nøgle til planter, en bønne, der vokser, og vejen fra korn til rugbrød.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:flower-parts",
+     "types": [
+      "G3-392"
+     ],
+     "title": "Blomstens dele",
+     "line": "NT.4.K2 NT.4.K4"
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "types": [
+      "G3-393"
+     ],
+     "title": "Sommerfuglens og frøens livscyklus",
+     "line": "NT.4.K2 NT.4.K3"
+    },
+    {
+     "point": "3:identify-meadow-plants",
+     "types": [
+      "G3-213"
+     ],
+     "title": "Vi bestemmer planter med en nøgle",
+     "line": "NT.4.K1 NT.4.K4"
+    },
+    {
+     "point": "3:graph-a-growing-plant",
+     "types": [
+      "G3-127"
+     ],
+     "title": "Bønnen vokser: måling uge for uge",
+     "line": "NT.4.K1 NT.4.K4"
+    },
+    {
+     "point": "3:potato",
+     "types": [
+      "G3-869"
+     ],
+     "title": "Kartoflen: fra læggekartoffel til kartofler",
+     "line": "NT.4.K3 NT.4.K1"
+    },
+    {
+     "point": "3:grain-to-bread",
+     "types": [
+      "G3-716"
+     ],
+     "title": "Fra korn til rugbrød",
+     "line": "NT.4.K3 HIS.4.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-nat-vadehav",
+   "slug": "havet-og-vadehavet-3-klasse",
+   "title": "Havet, Vadehavet og de vilde dyr",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Vadehavet i 3. klasse: Dyr og tidevand | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger om ebbe og flod i Vadehavet, livet i havet, forsteninger, bæver og havørn og dyrevelfærd.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:wadden-sea-tides",
+     "types": [
+      "G3-066"
+     ],
+     "title": "Vadehavet: ebbe og flod",
+     "line": "NT.4.K2 NT.4.K1"
+    },
+    {
+     "point": "3:life-by-the-sea",
+     "types": [
+      "G3-225"
+     ],
+     "title": "Livet i havet omkring Danmark",
+     "line": "NT.4.K1 NT.4.K3"
+    },
+    {
+     "point": "3:fossils",
+     "types": [
+      "G3-600"
+     ],
+     "title": "Forsteninger: spor fra længe siden",
+     "line": "NT.4.K1 HIS.4.K2"
+    },
+    {
+     "point": "3:species-that-came-back",
+     "types": [
+      "G3-022"
+     ],
+     "title": "Arter, der kom tilbage: bæver og havørn",
+     "line": "NT.4.K4 NT.4.K3"
+    },
+    {
+     "point": "3:wolf-and-dog",
+     "types": [
+      "G3-928"
+     ],
+     "title": "Ulven og hunden",
+     "line": "NT.4.K3 NT.4.K4"
+    },
+    {
+     "point": "3:animal-welfare",
+     "types": [
+      "G3-085"
+     ],
+     "title": "God dyrevelfærd: høne, ko, gris og hund",
+     "line": "KRI.3.K1 NT.4.K3"
+    }
+   ]
+  },
+  {
+   "id": "da3-nat-kort",
+   "slug": "danmark-paa-kortet-3-klasse",
+   "title": "Danmark på kortet: landskaber og byer",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Danmarks geografi i 3. klasse: Kort | Undervisningsforløb",
+   "metaDescription": "Geografi i 3. klasse: {L} lektioner over {W} uger om målestok, kompas, klit, hede og fjord, hvor folk bor i Danmark, og verdens have og verdensdele.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:map-scale",
+     "types": [
+      "G3-729"
+     ],
+     "title": "Målestok: fra model til kort",
+     "line": "NT.4.K2 NT.4.K4"
+    },
+    {
+     "point": "3:compass-and-sun",
+     "types": [
+      "G3-432"
+     ],
+     "title": "Kompas og sol",
+     "line": "NT.4.K1"
+    },
+    {
+     "point": "3:landscape-types-of-sweden",
+     "types": [
+      "G3-042"
+     ],
+     "title": "Klit, hede, fjord og klippe: Danmarks landskaber",
+     "line": "NT.4.K2 NT.4.K3"
+    },
+    {
+     "point": "3:where-people-live-sweden",
+     "types": [
+      "G3-240"
+     ],
+     "title": "Hvor bor folk i Danmark, og hvorfor?",
+     "line": "NT.4.K3 UJ.3.K3"
+    },
+    {
+     "point": "3:dutch-provinces",
+     "types": [
+      "G3-071"
+     ],
+     "title": "Regioner, kommuner og vores egen kommune",
+     "line": "NT.4.K2 HIS.4.K1"
+    },
+    {
+     "point": "3:continents-oceans",
+     "types": [
+      "G3-396"
+     ],
+     "title": "Verdensdele og verdenshave",
+     "line": "NT.4.K2 NT.4.K4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "da3-nat-forsker",
+   "da3-nat-soe-og-skov",
+   "da3-nat-krop",
+   "da3-nat-rum",
+   "da3-nat-vand",
+   "da3-nat-energi",
+   "da3-nat-design",
+   "da3-nat-foraar",
+   "da3-nat-vadehav",
+   "da3-nat-kort"
+  ]
+ }
+}

@@ -1,0 +1,573 @@
+{
+ "$comment": "Børnehaveklassen (0. klasse), historie, kristendom, færdsel, job og fællesskab: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "dak-sam-klassen",
+   "slug": "vi-er-en-klasse-boernehaveklassen",
+   "title": "Vi er en klasse",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Skolestart i 0. klasse: Vi er en klasse | Forløb",
+   "metaDescription": "Skolestart i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene lærer hinanden og skolen at kende, laver klassens regler og øver venlige ord.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-750",
+      "K-887"
+     ],
+     "title": "Her er jeg, og her er min ven",
+     "line": "BH.0.K6"
+    },
+    {
+     "point": "K:class-rules",
+     "types": [
+      "K-712"
+     ],
+     "title": "Vores klasseregler",
+     "line": "BH.0.K6"
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-812"
+     ],
+     "title": "Rummene på skolen",
+     "line": "BH.0.K5"
+    },
+    {
+     "point": "K:school-helpers",
+     "types": [
+      "K-725"
+     ],
+     "title": "Hvem møder jeg på skolen?",
+     "line": "BH.0.K5 UJ.3.K2"
+    },
+    {
+     "point": "K:school-day-and-sfo",
+     "types": [
+      "K-559"
+     ],
+     "title": "Hvad sker der i skolen, og hvad sker der i SFO?",
+     "line": "BH.0.K5 BH.0.K6"
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "title": "Venlige ord og venlige hænder",
+     "line": "BH.0.K6"
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "title": "Når jeg får en ny ven",
+     "line": "BH.0.K6"
+    },
+    {
+     "point": "K:put-materials-back",
+     "types": [
+      "K-871"
+     ],
+     "title": "Alting har sin plads",
+     "line": "BH.0.K6"
+    }
+   ]
+  },
+  {
+   "id": "dak-sam-trafik",
+   "slug": "trafik-og-hjaelp-boernehaveklassen",
+   "title": "Sikkert på vej, og hjælp når det gælder",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Trafik i 0. klasse: skolevejen og 112 | Undervisningsforløb",
+   "metaDescription": "Færdselslære i børnehaveklassen: {L} lektioner over {W} uger om lyskryds, skolevej, hjelm og sikre legesteder, og om hvad man gør, når nogen slår sig.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-369",
+      "K-373"
+     ],
+     "title": "Rød mand, grøn mand: Vi øver lyskrydset",
+     "line": "BH.0.K5 FAE.3.K1"
+    },
+    {
+     "point": "K:road-safety",
+     "id": "stop-ved-kantstenen-hvor-gaar-vi",
+     "types": [
+      "K-374",
+      "G1-767"
+     ],
+     "title": "Stop ved kantstenen: Hvor går vi over?",
+     "line": "BH.0.K5 FAE.3.K1"
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "title": "Vi øver skolevejen",
+     "line": "BH.0.K5 FAE.3.K1"
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "title": "Sele, autostol og cykelhjelm",
+     "line": "BH.0.K5 FAE.3.K1"
+    },
+    {
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ],
+     "title": "Hvor er det sikkert at lege?",
+     "line": "FAE.3.K1 BH.0.K5"
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "title": "Jeg kan min adresse",
+     "line": "FAE.3.K2 BH.0.K6"
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "title": "1-1-2: Vi ringer efter hjælp",
+     "line": "FAE.3.K2"
+    },
+    {
+     "point": "K:when-someone-gets-hurt",
+     "needs": "da-social-1",
+     "title": "Når nogen slår sig på skolen",
+     "line": "FAE.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "dak-sam-foelelser",
+   "slug": "foelelser-og-venskab-boernehaveklassen",
+   "title": "Følelser og venskab",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Følelser i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om følelser i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene sætter ord på følelser, løser konflikter, siger stop og henter hjælp.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-319",
+      "K-331",
+      "K-333"
+     ],
+     "title": "Glad, ked af det, vred og bange",
+     "line": "BH.0.K6 SSF.3.K1"
+    },
+    {
+     "point": "K:feelings",
+     "id": "hvilket-ansigt-viser-foelelsen",
+     "types": [
+      "K-334",
+      "K-332"
+     ],
+     "title": "Hvilket ansigt viser følelsen?",
+     "line": "BH.0.K6 SSF.3.K1"
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "title": "Når følelserne bliver store",
+     "line": "BH.0.K6 SSF.3.K1"
+    },
+    {
+     "point": "K:solve-a-toy-problem",
+     "types": [
+      "K-873"
+     ],
+     "title": "To venner og ét legetøj",
+     "line": "BH.0.K6"
+    },
+    {
+     "point": "K:by-accident-or-on-purpose",
+     "types": [
+      "K-301"
+     ],
+     "title": "Med vilje eller et uheld? Bagefter gør vi det godt igen",
+     "line": "BH.0.K6"
+    },
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "title": "Jeg spørger først: Jeg bestemmer over min krop",
+     "line": "SSF.3.K1 BH.0.K6"
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "title": "Sig stop, hjælp, og sig det til en voksen",
+     "line": "BH.0.K6 SSF.3.K1"
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "title": "Voksne, jeg kan gå til",
+     "line": "SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-sam-familie",
+   "slug": "min-familie-foer-og-nu-boernehaveklassen",
+   "title": "Min familie, før og nu",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Min familie i 0. klasse: før og nu | Undervisningsforløb",
+   "metaDescription": "Familien i børnehaveklassen: {L} lektioner over {W} uger om, hvem der hører til, hvordan vi gør hjemme hos os, og hvordan her var, da bedsteforældrene var små.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:family",
+     "types": [
+      "K-370",
+      "K-375"
+     ],
+     "title": "Hvem er med i min familie?",
+     "line": "SSF.3.K2 BH.0.K1 HIS.4.K1"
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "title": "Familier er forskellige",
+     "line": "SSF.3.K2"
+    },
+    {
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
+     ],
+     "title": "Sådan gør vi hjemme hos os",
+     "line": "SSF.3.K2 BH.0.K1"
+    },
+    {
+     "point": "K:baby-in-the-belly",
+     "types": [
+      "K-216"
+     ],
+     "title": "En baby i maven",
+     "line": "SSF.3.K2"
+    },
+    {
+     "point": "K:human-life-cycle",
+     "types": [
+      "K-471"
+     ],
+     "title": "Fra baby til gammel: et menneskeliv",
+     "line": "SSF.3.K2 HIS.4.K1"
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "title": "Før og nu",
+     "line": "HIS.4.K1 HIS.4.K2"
+    },
+    {
+     "point": "K:our-place-long-ago",
+     "types": [
+      "K-105"
+     ],
+     "title": "Her, da bedsteforældrene var små",
+     "line": "HIS.4.K2 HIS.4.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-sam-rettigheder",
+   "slug": "boerns-rettigheder-boernehaveklassen",
+   "title": "Børns rettigheder og et godt fællesskab",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Børns rettigheder i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Børns rettigheder i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene lærer deres rettigheder at kende, stemmer sammen og ser, at alle er lige meget værd.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751",
+      "K-142"
+     ],
+     "title": "Alle børn har rettigheder",
+     "line": "SSF.3.K1 BH.0.K6"
+    },
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "title": "Hvad er retfærdigt?",
+     "line": "BH.0.K6"
+    },
+    {
+     "point": "K:wants-needs",
+     "types": [
+      "K-212"
+     ],
+     "title": "Hvad har alle børn brug for?",
+     "line": "SSF.3.K1 BH.0.K6"
+    },
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "title": "Børnemøde: Vi stemmer",
+     "line": "BH.0.K6 BH.0.K1"
+    },
+    {
+     "point": "K:things-for-everyone",
+     "types": [
+      "K-103"
+     ],
+     "title": "Alle må være Lucia",
+     "line": "BH.0.K6 SSF.3.K2"
+    },
+    {
+     "point": "K:different-and-equally-good",
+     "needs": "da-social-2",
+     "title": "Vi er forskellige og lige gode",
+     "line": "SSF.3.K2 BH.0.K6"
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "title": "At hjælpe: Hvem har brug for hvad?",
+     "line": "BH.0.K6 KRI.3.K1"
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "title": "Noget ubehageligt på skærmen? Vis det til en voksen",
+     "line": "SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-sam-fester",
+   "slug": "fester-og-store-spoergsmaal-boernehaveklassen",
+   "title": "Fester og store spørgsmål",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Fester i 0. klasse: jul og fastelavn | Undervisningsforløb",
+   "metaDescription": "Fester og undren i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene fortæller om fester hjemme, tænker over store spørgsmål og slår katten af tønden.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "title": "Fester i vores familier",
+     "line": "BH.0.K1 KRI.3.K3"
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "title": "Store spørgsmål: Hvad tænker du?",
+     "line": "KRI.3.K1 BH.0.K1"
+    },
+    {
+     "point": "K:many-answers-to-big-questions",
+     "types": [
+      "K-790"
+     ],
+     "title": "Ét spørgsmål, mange svar",
+     "line": "KRI.3.K1"
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "types": [
+      "K-791"
+     ],
+     "title": "Sange fra hele verden: vores sangkort",
+     "line": "BH.0.K4 BH.0.K1"
+    },
+    {
+     "point": "P:our-flag",
+     "types": [
+      "K-156"
+     ],
+     "title": "Dannebrog: det rød-hvide flag",
+     "line": "BH.0.K1 HIS.4.K1"
+    },
+    {
+     "point": "K:fastelavn",
+     "needs": "da-social-3",
+     "title": "Fastelavn: Vi slår katten af tønden",
+     "line": "BH.0.K1 BH.0.K4"
+    }
+   ]
+  },
+  {
+   "id": "dak-sam-byen",
+   "slug": "byen-og-jobs-boernehaveklassen",
+   "title": "Byen, jobs og butikken",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Jobs i 0. klasse: byen omkring os | Undervisningsforløb",
+   "metaDescription": "Uddannelse og job i børnehaveklassen: {L} lektioner over {W} uger om, hvem der arbejder i byen, kort over kvarteret, transport, en bagerleg og drømmejobbet.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "title": "Hvem arbejder i byen?",
+     "line": "UJ.3.K2"
+    },
+    {
+     "point": "K:community-helpers",
+     "id": "arbejde-hvor-vi-bor",
+     "types": [
+      "G2-687"
+     ],
+     "title": "Arbejde, hvor vi bor",
+     "line": "UJ.3.K2 UJ.3.K3"
+    },
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "K-377"
+     ],
+     "title": "Set fra siden og set oppefra",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "title": "Et kort over kvarteret",
+     "line": "BH.0.K2 FAE.3.K1"
+    },
+    {
+     "point": "K:town-and-country",
+     "types": [
+      "K-777"
+     ],
+     "title": "I byen eller på landet?",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:transport-flying",
+     "types": [
+      "K-210",
+      "K-206"
+     ],
+     "title": "På land, på vand og i luften",
+     "line": "BH.0.K1"
+    },
+    {
+     "point": "K:pretend-bakery",
+     "types": [
+      "K-888"
+     ],
+     "title": "Vi leger bager",
+     "line": "UJ.3.K3 BH.0.K6"
+    },
+    {
+     "point": "K:when-i-grow-up",
+     "needs": "da-social-4",
+     "title": "Når jeg bliver stor",
+     "line": "UJ.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-sam-snart",
+   "slug": "snart-i-1-klasse-boernehaveklassen",
+   "title": "Snart i 1. klasse",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Snart i 1. klasse: afslutning i 0. klasse | Forløb",
+   "metaDescription": "Afslutning i børnehaveklassen: {L} lektioner på {W} uge, hvor børnene viser, hvad de kan, prøver en gang til, glæder sig til 1. klasse og siger tak for året.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "title": "Det kan jeg!",
+     "line": "BH.0.K6 UJ.3.K1"
+    },
+    {
+     "point": "K:keep-trying",
+     "types": [
+      "K-870"
+     ],
+     "title": "Jeg prøver en gang til",
+     "line": "BH.0.K6"
+    },
+    {
+     "point": "K:looking-forward-to-school",
+     "types": [
+      "K-589"
+     ],
+     "title": "Jeg glæder mig, og jeg tænker på …",
+     "line": "BH.0.K6 UJ.3.K1"
+    },
+    {
+     "point": "K:goodbye-kindergarten",
+     "types": [
+      "K-590"
+     ],
+     "title": "Tak for et godt år i 0. klasse",
+     "line": "BH.0.K6 BH.0.K1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "dak-sam-klassen",
+   "dak-sam-trafik",
+   "dak-sam-foelelser",
+   "dak-sam-familie",
+   "dak-sam-rettigheder",
+   "dak-sam-fester",
+   "dak-sam-byen",
+   "dak-sam-snart"
+  ]
+ }
+}

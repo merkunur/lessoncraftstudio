@@ -1,0 +1,517 @@
+{
+ "$comment": "2. klasse, historie, kristendom, færdsel, job og fællesskab: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "da2-sam-demokrati",
+   "slug": "vi-bestemmer-sammen-2-klasse",
+   "title": "Vi bestemmer sammen",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Demokrati i 2. klasse: Vi stemmer | Undervisningsforløb",
+   "metaDescription": "Demokrati og fællesskab i 2. klasse: {L} lektioner over {W} uger om klasseaftale, afstemning og mindretal, love, børns rettigheder og hvem man siger det til.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:class-agreement",
+     "types": [
+      "G2-614"
+     ],
+     "title": "Min mening, din mening: klassens aftale",
+     "line": "KRI.3.K1 SSF.3.K1"
+    },
+    {
+     "point": "2:majority-decides-vote",
+     "types": [
+      "G2-747"
+     ],
+     "title": "Flertallet bestemmer. Og de andre?",
+     "line": "KRI.3.K1 SSF.3.K1"
+    },
+    {
+     "point": "2:community-laws",
+     "types": [
+      "G2-615"
+     ],
+     "title": "Love, vi alle følger",
+     "line": "SSF.3.K1 HIS.4.K1"
+    },
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "title": "Alle er lige meget værd",
+     "line": "SSF.3.K2 KRI.3.K1"
+    },
+    {
+     "point": "2:when-a-right-is-broken",
+     "types": [
+      "G2-138"
+     ],
+     "title": "Når en rettighed bliver brudt: Hvem siger jeg det til?",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "title": "Sladre eller sige det til en voksen?",
+     "line": "KRI.3.K1 SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-sam-trafik",
+   "slug": "trafik-brand-og-foerstehjaelp-2-klasse",
+   "title": "Trafik, brand og førstehjælp",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Førstehjælp og trafik i 2. klasse | Undervisningsforløb",
+   "metaDescription": "Færdselslære og førstehjælp i 2. klasse: {L} lektioner over {W} uger om tavler, cykelregler, skolebus, brandøvelse, opkald til 1-1-2 og fire trin ved en ulykke.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:road-signs",
+     "types": [
+      "G2-360",
+      "G2-361"
+     ],
+     "title": "Tavler: Pas på, du må ikke, du skal",
+     "line": "FAE.3.K1 NT.2.K4"
+    },
+    {
+     "point": "2:cycling-first-rules",
+     "types": [
+      "G2-117"
+     ],
+     "title": "På cykel: cykelsti, klokke og tegn med armen",
+     "line": "FAE.3.K1"
+    },
+    {
+     "point": "2:safe-by-bus",
+     "types": [
+      "G2-680"
+     ],
+     "title": "Sikker med bussen",
+     "line": "FAE.3.K1"
+    },
+    {
+     "point": "2:fire-useful-dangerous",
+     "types": [
+      "G2-684"
+     ],
+     "title": "Ild: nyttig og farlig",
+     "line": "FAE.3.K1 FAE.3.K2"
+    },
+    {
+     "point": "2:fire-protection-school",
+     "types": [
+      "G2-685"
+     ],
+     "title": "Brandøvelse på skolen",
+     "line": "FAE.3.K2"
+    },
+    {
+     "point": "2:emergency-call",
+     "types": [
+      "G2-686"
+     ],
+     "title": "Når du ringer 1-1-2",
+     "line": "FAE.3.K2"
+    },
+    {
+     "point": "2:first-aid-in-four-steps",
+     "needs": "da-social-10",
+     "title": "Når ulykken sker: fire trin",
+     "line": "FAE.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da2-kri-gt",
+   "slug": "det-gamle-testamente-2-klasse",
+   "title": "Fortællinger fra Det Gamle Testamente",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Bibelfortællinger til 2. klasse: Moses og Josef | Forløb",
+   "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger med Abraham, Josef og hans brødre, Moses og Jonas i hvalen og samtaler om mod og tilgivelse.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:abraham-three-religions",
+     "types": [
+      "G2-030"
+     ],
+     "title": "Abraham: én fortælling, tre religioner",
+     "line": "KRI.3.K2"
+    },
+    {
+     "point": "2:joseph-and-his-brothers",
+     "needs": "da-social-11",
+     "title": "Josef og hans brødre",
+     "line": "KRI.3.K2 KRI.3.K1"
+    },
+    {
+     "point": "2:moses-and-pesach",
+     "types": [
+      "G1-025"
+     ],
+     "title": "Moses: fra sivkurven til friheden",
+     "line": "KRI.3.K2"
+    },
+    {
+     "point": "2:jonah-and-the-whale",
+     "needs": "da-social-12",
+     "title": "Jonas og hvalen",
+     "line": "KRI.3.K2"
+    },
+    {
+     "point": "2:bible-stories-order",
+     "types": [
+      "G2-750"
+     ],
+     "title": "Hvem hører til hvilken fortælling?",
+     "line": "KRI.3.K2 KRI.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-sam-foer",
+   "slug": "da-bedsteforaeldrene-var-boern-2-klasse",
+   "title": "Da bedsteforældrene var børn",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Før og nu i 2. klasse: Da mormor var barn | Forløb",
+   "metaDescription": "Før og nu i 2. klasse: {L} lektioner over {W} uger, hvor eleverne bruger gamle billeder og ting som spor og sammenligner hjem, skole, penge og teknik før og nu.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:family-relationships",
+     "types": [
+      "G2-362"
+     ],
+     "title": "Mormor eller farmor? Gåder om familien",
+     "line": "HIS.4.K1 SSF.3.K2"
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "title": "Spørgsmål til et gammelt billede",
+     "line": "HIS.4.K2"
+    },
+    {
+     "point": "2:home-in-the-1960s",
+     "types": [
+      "G2-139"
+     ],
+     "title": "Hjemme i 1960'erne",
+     "line": "HIS.4.K1 HIS.4.K2"
+    },
+    {
+     "point": "2:school-hundred-years-ago",
+     "types": [
+      "G2-033"
+     ],
+     "title": "Skolen for hundrede år siden",
+     "line": "HIS.4.K1 HIS.4.K2"
+    },
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ],
+     "title": "Teknik før og nu",
+     "line": "HIS.4.K1 UJ.3.K3"
+    },
+    {
+     "point": "2:money-then-now",
+     "types": [
+      "G2-754"
+     ],
+     "title": "Penge før og nu: fra bytte til mobil",
+     "line": "HIS.4.K1 UJ.3.K3"
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-912"
+     ],
+     "title": "Vi laver en tidslinje",
+     "line": "HIS.4.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-kri-lys",
+   "slug": "lys-i-moerket-2-klasse",
+   "title": "Lys i mørket: allehelgen og jul",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Jul i 2. klasse: Krybbespil og salmer | Kristendomsforløb",
+   "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger om allehelgen og minder, lys i vintermørket, de vise mænd i en salme af Grundtvig og et lille krybbespil.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:when-someone-has-died",
+     "types": [
+      "G2-027"
+     ],
+     "title": "Når nogen er død: sorg og minder",
+     "line": "KRI.3.K1 KRI.3.K3"
+    },
+    {
+     "point": "2:winter-traditions",
+     "types": [
+      "G2-620"
+     ],
+     "title": "Lys i mørket: fester om vinteren",
+     "line": "KRI.3.K3 KRI.3.K1"
+    },
+    {
+     "point": "2:three-wise-men-hymn",
+     "needs": "da-social-13",
+     "title": "Dejlig er den himmel blå: de vise mænd og stjernen",
+     "line": "KRI.3.K3 KRI.3.K2"
+    },
+    {
+     "point": "2:nativity-play",
+     "needs": "da-social-14",
+     "title": "Krybbespillet: Vi spiller juleevangeliet",
+     "line": "KRI.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da2-sam-venner",
+   "slug": "venner-krop-og-net-2-klasse",
+   "title": "Venner, krop og nettet",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Trivsel i 2. klasse: Venner og krop | Undervisningsforløb",
+   "metaDescription": "Sundheds- og seksualundervisning i 2. klasse: {L} lektioner over {W} uger om venskab, jeg-sætninger, andres følelser, kroppe, der er forskellige, og svar på nettet.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "title": "En god ven, og hvordan vi bliver venner igen",
+     "line": "SSF.3.K1 KRI.3.K1"
+    },
+    {
+     "point": "2:thoughts-feelings-i-message",
+     "types": [
+      "G2-808"
+     ],
+     "title": "Jeg-sætninger: Sig, hvad du har brug for",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "2:reading-feelings-clues",
+     "types": [
+      "G2-809"
+     ],
+     "title": "Hvordan har den anden det?",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "2:every-body-is-unique",
+     "types": [
+      "G2-097"
+     ],
+     "title": "Alle kroppe er forskellige og vokser på hver sin måde",
+     "line": "SSF.3.K2"
+    },
+    {
+     "point": "2:my-two-trusted-adults",
+     "types": [
+      "G2-815"
+     ],
+     "title": "To voksne, jeg kan tale med",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ],
+     "title": "På nettet: Hvad svarer jeg?",
+     "line": "SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-kri-nt",
+   "slug": "jesus-fortaeller-2-klasse",
+   "title": "Jesus fortæller om at hjælpe",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Kristendom i 2. klasse: Lignelser | Undervisningsforløb",
+   "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger om den barmhjertige samaritaner, Zakæus i træet, den gyldne regel og løfter, man kan stole på.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:the-good-samaritan",
+     "needs": "da-social-15",
+     "title": "Den barmhjertige samaritaner",
+     "line": "KRI.3.K2 KRI.3.K1"
+    },
+    {
+     "point": "2:zacchaeus-in-the-tree",
+     "needs": "da-social-16",
+     "title": "Zakæus i træet",
+     "line": "KRI.3.K2 KRI.3.K1"
+    },
+    {
+     "point": "2:golden-rule",
+     "types": [
+      "G2-032"
+     ],
+     "title": "Den gyldne regel",
+     "line": "KRI.3.K1"
+    },
+    {
+     "point": "2:promise-and-trust",
+     "types": [
+      "G2-125"
+     ],
+     "title": "Et løfte og tillid",
+     "line": "KRI.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-sam-penge",
+   "slug": "penge-reklame-og-job-2-klasse",
+   "title": "Penge, reklamer og job",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Job og penge i 2. klasse | Undervisningsforløb",
+   "metaDescription": "Uddannelse og job i 2. klasse: {L} lektioner over {W} uger om lommepenge, reklamer, loppemarked, løn, redskaber og et interview med en, der arbejder.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:pocket-money",
+     "types": [
+      "G2-676"
+     ],
+     "title": "Lommepenge: Har jeg nok?",
+     "line": "UJ.3.K1 UJ.3.K3"
+    },
+    {
+     "point": "2:ad-detective",
+     "types": [
+      "G2-677"
+     ],
+     "title": "Reklamedetektiven",
+     "line": "SSF.3.K2 UJ.3.K1"
+    },
+    {
+     "point": "2:class-flea-market",
+     "types": [
+      "G2-906"
+     ],
+     "title": "Byttedag og loppemarked i klassen",
+     "line": "UJ.3.K3 NT.2.K3"
+    },
+    {
+     "point": "1:jobs-earning-money",
+     "types": [
+      "G1-667"
+     ],
+     "title": "Arbejde og løn",
+     "line": "UJ.3.K3"
+    },
+    {
+     "point": "2:tools-and-skills",
+     "types": [
+      "G2-627"
+     ],
+     "title": "Redskaber og evner i arbejdet",
+     "line": "UJ.3.K2"
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "types": [
+      "G2-757"
+     ],
+     "title": "Fodboldklubbens sommerfest: Hvem gør hvad?",
+     "line": "UJ.3.K3"
+    },
+    {
+     "point": "2:interview-a-worker",
+     "needs": "da-social-17",
+     "title": "Interview: Hvad laver du på arbejde?",
+     "line": "UJ.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da2-kri-livet",
+   "slug": "livets-fester-og-kirken-2-klasse",
+   "title": "Livets fester og kirkens rum",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Kristendom i 2. klasse: Dåb og pinse | Undervisningsforløb",
+   "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger om dåb, konfirmation, bryllup og begravelse, den gamle kirke, pinse, ramadan og religionernes tegn.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:feasts-of-life",
+     "types": [
+      "G2-126"
+     ],
+     "title": "Dåb, konfirmation, bryllup og begravelse",
+     "line": "KRI.3.K3"
+    },
+    {
+     "point": "2:local-church-long-ago",
+     "types": [
+      "G2-752"
+     ],
+     "title": "Den gamle kirke fortæller",
+     "line": "KRI.3.K3 HIS.4.K2"
+    },
+    {
+     "point": "2:pentecost",
+     "needs": "da-social-18",
+     "title": "Pinse: ild, vind og mange sprog",
+     "line": "KRI.3.K3 KRI.3.K2"
+    },
+    {
+     "point": "1:ramadan-and-eid",
+     "types": [
+      "G1-023"
+     ],
+     "title": "Ramadan og eid al-fitr",
+     "line": "KRI.3.K3 KRI.3.K1"
+    },
+    {
+     "point": "2:religions-symbols-places",
+     "types": [
+      "G2-751"
+     ],
+     "title": "Kristendom, jødedom og islam: bygning, bog og tegn",
+     "line": "KRI.3.K3 KRI.3.K1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "da2-sam-demokrati",
+   "da2-sam-trafik",
+   "da2-kri-gt",
+   "da2-sam-foer",
+   "da2-kri-lys",
+   "da2-sam-venner",
+   "da2-kri-nt",
+   "da2-sam-penge",
+   "da2-kri-livet"
+  ]
+ }
+}

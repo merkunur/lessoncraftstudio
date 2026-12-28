@@ -1,0 +1,637 @@
+{
+ "$comment": "2. klasse, natur, krop og sundhed: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "da2-nat-skov",
+   "slug": "skovens-dyr-og-planter-2-klasse",
+   "title": "Skoven: dyr, spor og fødekæder",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Skoven i 2. klasse: dyr og fødekæder | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 2. klasse: {L} lektioner over {W} uger, hvor eleverne går på artsjagt i skoven, finder spor, bygger fødekæder og ser, hvordan dyr er tilpasset.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:forest-species-hunt",
+     "types": [
+      "G2-742"
+     ],
+     "title": "Artsjagt i skoven: Hvem finder vi?",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "2:animal-signs-in-the-forest",
+     "types": [
+      "G2-017"
+     ],
+     "title": "Hvem har været her? Gnavede kogler og andre spor",
+     "line": "NT.2.K1 NT.2.K3"
+    },
+    {
+     "point": "2:food-chains",
+     "types": [
+      "G2-698"
+     ],
+     "title": "Hvem spiser hvem? Fødekæder i skoven",
+     "line": "NT.2.K2 NT.2.K3"
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G2-380",
+      "G2-381"
+     ],
+     "title": "Tilpasset til sit levested",
+     "line": "NT.2.K3 NT.2.K1"
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "title": "Frø på rejse",
+     "line": "NT.2.K1 NT.2.K3"
+    },
+    {
+     "point": "2:what-rots",
+     "types": [
+      "G2-023"
+     ],
+     "title": "Hvad rådner? Vi graver ned og graver op",
+     "line": "NT.2.K1 NT.2.K4"
+    }
+   ]
+  },
+  {
+   "id": "da2-nat-mad",
+   "slug": "fra-mark-til-bord-2-klasse",
+   "title": "Fra mark til bord",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Mad i 2. klasse: Fra mark til bord | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi og sundhed i 2. klasse: {L} lektioner over {W} uger om planter, vi spiser, årstidens råvarer, mælk og ost, grøntsagssuppe og mindre madspild.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:plant-parts",
+     "types": [
+      "G2-363",
+      "G2-364"
+     ],
+     "title": "Hvilken del af planten spiser vi?",
+     "line": "NT.2.K2 NT.2.K3"
+    },
+    {
+     "point": "2:where-it-comes-from",
+     "types": [
+      "G3-718"
+     ],
+     "title": "Hvad er i sæson? Danske råvarer året rundt",
+     "line": "NT.2.K3 NT.2.K4"
+    },
+    {
+     "point": "2:from-milk-to-cheese",
+     "types": [
+      "G2-123"
+     ],
+     "title": "Fra ko til mælk, smør og ost",
+     "line": "NT.2.K3 UJ.3.K2"
+    },
+    {
+     "point": "2:vegetable-soup",
+     "types": [
+      "G2-134"
+     ],
+     "title": "Vi laver grøntsagssuppe",
+     "line": "SSF.3.K1 NT.2.K3"
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "types": [
+      "G2-803"
+     ],
+     "title": "Hvad giver maden os?",
+     "line": "SSF.3.K1 NT.2.K3"
+    },
+    {
+     "point": "2:avoid-waste",
+     "types": [
+      "G2-693"
+     ],
+     "title": "Mindre affald i spisepausen",
+     "line": "NT.2.K3 SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-nat-krop",
+   "slug": "kroppen-indeni-2-klasse",
+   "title": "Kroppen: hjerte, tænder og sanser",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Kroppen i 2. klasse: organer og tænder | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om kroppen i 2. klasse: {L} lektioner over {W} uger om hjerte, lunger og mave, mælketænder og blivende tænder, vækst og dyrenes sanser.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:organs-in-my-body",
+     "types": [
+      "G2-018"
+     ],
+     "title": "Hjerne, hjerte, lunger og mave: Hvor sidder de?",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "2:milk-teeth-and-adult-teeth",
+     "types": [
+      "G2-064"
+     ],
+     "title": "Mælketænder og blivende tænder",
+     "line": "NT.2.K2 SSF.3.K1"
+    },
+    {
+     "point": "2:inside-a-tooth",
+     "types": [
+      "G2-065"
+     ],
+     "title": "Inde i en tand: emalje og nerve",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "2:measure-my-growth",
+     "types": [
+      "G2-063"
+     ],
+     "title": "Jeg måler mig selv: højde, fod og hånd",
+     "line": "NT.2.K1 SSF.3.K2"
+    },
+    {
+     "point": "2:animal-senses",
+     "types": [
+      "G2-067"
+     ],
+     "title": "Øje, øre, knurhår og følehorn: dyrenes sanser",
+     "line": "NT.2.K1 NT.2.K3"
+    },
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
+     ],
+     "title": "Pas på dine sanser",
+     "line": "SSF.3.K1 NT.2.K3"
+    }
+   ]
+  },
+  {
+   "id": "da2-nat-himmel",
+   "slug": "dag-nat-og-maane-2-klasse",
+   "title": "Dag, nat, måne og vejrvarsler",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Himlen i 2. klasse: Dag, nat og måne | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 2. klasse: {L} lektioner over {W} uger, hvor eleverne viser dag og nat med en globus, følger månen i en dagbog og tester gamle vejrvarsler.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:day-and-night",
+     "types": [
+      "G2-368"
+     ],
+     "title": "Hvorfor er der dag og nat?",
+     "line": "NT.2.K2 NT.2.K3"
+    },
+    {
+     "point": "1:moon-journal",
+     "types": [
+      "G1-635"
+     ],
+     "title": "Min månedagbog: Hvordan ser den ud i aften?",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "2:moon-phases",
+     "types": [
+      "G2-367"
+     ],
+     "title": "Månens faser: nymåne, halvmåne og fuldmåne",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "2:weather-signs",
+     "types": [
+      "G2-136"
+     ],
+     "title": "Vejrvarsler: Passer det?",
+     "line": "NT.2.K1 NT.2.K4"
+    }
+   ]
+  },
+  {
+   "id": "da2-nat-sund",
+   "slug": "syg-og-rask-2-klasse",
+   "title": "Syg og rask: Hvad hjælper?",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Sundhed i 2. klasse: Syg og rask | Undervisningsforløb",
+   "metaDescription": "Sundhed i 2. klasse: {L} lektioner over {W} uger om forkølelse og skoldkopper, smitte og vacciner, gode vaner, søvn, og hvem der hjælper, når man er syg.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:common-illnesses",
+     "types": [
+      "G2-133"
+     ],
+     "title": "Forkølet, ondt i maven eller skoldkopper?",
+     "line": "SSF.3.K1 NT.2.K4"
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "title": "Smitte og vacciner",
+     "line": "SSF.3.K1 NT.2.K3"
+    },
+    {
+     "point": "2:healthy-habits-why",
+     "types": [
+      "G2-379"
+     ],
+     "title": "Gode vaner: Hvorfor gør vi det?",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "2:why-we-sleep",
+     "types": [
+      "G2-019"
+     ],
+     "title": "Derfor sover vi: min søvn i en uge",
+     "line": "SSF.3.K1 NT.2.K1"
+    },
+    {
+     "point": "2:three-ways-healthy",
+     "types": [
+      "G2-605"
+     ],
+     "title": "Rask på tre måder: krop, tanker og venner",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "2:doctor-or-dentist",
+     "types": [
+      "G2-904"
+     ],
+     "title": "Læge, lægevagt, tandlæge eller sundhedsplejerske?",
+     "line": "FAE.3.K2 SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-nat-vand",
+   "slug": "vand-is-og-luft-2-klasse",
+   "title": "Vand, is og luft",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Vand i 2. klasse: is, damp og luft | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om vand i 2. klasse: {L} lektioner over {W} uger med forsøg om is, der smelter, vand, der forsvinder, snavset vand og luft, der fylder.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:ice-melt-fastest",
+     "types": [
+      "G2-595"
+     ],
+     "title": "Hvor smelter isterningen hurtigst?",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "2:melt-freeze-back",
+     "types": [
+      "G2-596"
+     ],
+     "title": "Smelte og fryse igen",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "2:dissolving",
+     "types": [
+      "G2-691"
+     ],
+     "title": "Hvad opløses i vand?",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "2:evaporation-diary",
+     "types": [
+      "G2-744"
+     ],
+     "title": "Hvor bliver vandet af?",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "2:filter-water",
+     "types": [
+      "G2-745"
+     ],
+     "title": "Vi renser snavset vand",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "2:air-takes-space",
+     "types": [
+      "G2-682"
+     ],
+     "title": "Luft er ikke ingenting",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "2:wind-is-moving-air",
+     "types": [
+      "G2-071"
+     ],
+     "title": "Vindfløj: Hvor kommer vinden fra?",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "2:thermometer-celsius",
+     "types": [
+      "G2-902"
+     ],
+     "title": "Vi læser termometeret",
+     "line": "NT.2.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-nat-teknik",
+   "slug": "vi-bygger-og-opfinder-2-klasse",
+   "title": "Vi bygger, tester og sparer på strømmen",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Teknologi i 2. klasse: Byg og test | Undervisningsforløb",
+   "metaDescription": "Teknologi i natur/teknologi i 2. klasse: {L} lektioner over {W} uger, hvor eleverne tester materialer, bygger tårne og biler og forstår vindmøllen.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "title": "Hvilket stof holder dig tør?",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "2:stable-tower",
+     "types": [
+      "G2-700"
+     ],
+     "title": "Tårnet, der bliver stående",
+     "line": "NT.2.K1 NT.2.K2"
+    },
+    {
+     "point": "2:simple-machines",
+     "types": [
+      "G2-746"
+     ],
+     "title": "Enkle maskiner: vægtstang, hjul og skråplan",
+     "line": "NT.2.K1 NT.2.K3"
+    },
+    {
+     "point": "2:rolling-vehicles",
+     "types": [
+      "G2-701"
+     ],
+     "title": "Vi bygger en bil, der kan rulle",
+     "line": "NT.2.K1 NT.2.K2"
+    },
+    {
+     "point": "2:take-apart-build",
+     "types": [
+      "G2-586"
+     ],
+     "title": "Skil ad, og byg noget nyt",
+     "line": "NT.2.K1 NT.2.K2"
+    },
+    {
+     "point": "2:windmill-at-work",
+     "types": [
+      "G2-115"
+     ],
+     "title": "Vindmøllen: Vinden arbejder",
+     "line": "NT.2.K3 NT.2.K2"
+    },
+    {
+     "point": "2:battery-or-socket",
+     "types": [
+      "G2-073"
+     ],
+     "title": "Batteri eller stikkontakt?",
+     "line": "NT.2.K3 FAE.3.K1"
+    },
+    {
+     "point": "2:save-water-energy",
+     "types": [
+      "G2-694"
+     ],
+     "title": "Spar på strøm og vand",
+     "line": "NT.2.K3 SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-nat-foraar",
+   "slug": "foraar-i-eng-og-have-2-klasse",
+   "title": "Forår i eng og have",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Forår i 2. klasse: Insekter og planter | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 2. klasse: {L} lektioner over {W} uger, hvor eleverne dyrker karse, ser humlebien arbejde, fanger smådyr og tæller arter ved skolen.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:plants-light-water",
+     "types": [
+      "G2-903"
+     ],
+     "title": "Karseforsøget: Har planter brug for lys og vand?",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "title": "Humlebien og blomsten: bestøvning",
+     "line": "NT.2.K1 NT.2.K3"
+    },
+    {
+     "point": "2:meadow-plants",
+     "types": [
+      "G2-696"
+     ],
+     "title": "Planter på engen og i vejkanten",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "types": [
+      "G2-743"
+     ],
+     "title": "Smådyr i græsset: net og lup",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "2:woodlouse-choice",
+     "types": [
+      "G2-066"
+     ],
+     "title": "Vådt eller tørt? Bænkebideren vælger",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "2:life-cycles",
+     "types": [
+      "G2-365",
+      "G2-366"
+     ],
+     "title": "Forvandling: fra larve til sommerfugl, fra haletudse til frø",
+     "line": "NT.2.K2 NT.2.K3"
+    },
+    {
+     "point": "2:schoolyard-survey",
+     "types": [
+      "G2-602"
+     ],
+     "title": "Hvor mange arter finder vi ved skolen?",
+     "line": "NT.2.K1 NT.2.K4"
+    }
+   ]
+  },
+  {
+   "id": "da2-nat-kyst",
+   "slug": "ved-stranden-2-klasse",
+   "title": "Ved stranden og i marsken",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Stranden i 2. klasse: dyr, diger og sikkerhed | Forløb",
+   "metaDescription": "Natur/teknologi i 2. klasse: {L} lektioner over {W} uger om dyr og tang ved stranden, et dige, der holder havet ude, baderåd, affald og ting, der kan bruges igen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:rocky-shore",
+     "types": [
+      "G2-137"
+     ],
+     "title": "Livet på stranden",
+     "line": "NT.2.K1 NT.2.K3"
+    },
+    {
+     "point": "2:build-a-dike",
+     "types": [
+      "G2-116"
+     ],
+     "title": "Vi bygger et dige: Hold havet ude",
+     "line": "NT.2.K1 NT.2.K2"
+    },
+    {
+     "point": "2:safe-near-water",
+     "types": [
+      "G2-118"
+     ],
+     "title": "Sikker ved vandet: baderåd",
+     "line": "FAE.3.K1 FAE.3.K2"
+    },
+    {
+     "point": "2:reduce-reuse-recycle-replant",
+     "types": [
+      "G2-885"
+     ],
+     "title": "Brug mindre, brug igen, sortér",
+     "line": "NT.2.K3 KRI.3.K1"
+    },
+    {
+     "point": "2:materials",
+     "types": [
+      "G2-348"
+     ],
+     "title": "Hvilken ting passer ikke i bunken?",
+     "line": "NT.2.K3 NT.2.K4"
+    }
+   ]
+  },
+  {
+   "id": "da2-nat-danmark",
+   "slug": "danmark-og-verden-paa-kort-2-klasse",
+   "title": "Danmark, Norden og verden på kort",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Danmark i 2. klasse: Kort og byer | Undervisningsforløb",
+   "metaDescription": "Kort i 2. klasse: {L} lektioner over {W} uger, hvor eleverne bruger verdenshjørner, finder byer og broer i Danmark, de nordiske lande og verdensdelene.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-369",
+      "G2-371"
+     ],
+     "title": "Nord, syd, øst og vest",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ],
+     "title": "En rute på kortet",
+     "line": "NT.2.K2 FAE.3.K1"
+    },
+    {
+     "point": "2:denmark-cities-and-bridges",
+     "needs": "da-social-19",
+     "title": "Danmarks landsdele, byer og broer",
+     "line": "NT.2.K2 NT.2.K3"
+    },
+    {
+     "point": "2:nordic-neighbours",
+     "types": [
+      "G2-028"
+     ],
+     "title": "Danmark og Norden",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "2:continents",
+     "types": [
+      "G2-370"
+     ],
+     "title": "Verdensdelene: skriv navnene på kortet",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "types": [
+      "G2-753"
+     ],
+     "title": "Natur eller menneskers værk? Vi læser et landskab",
+     "line": "NT.2.K3 NT.2.K2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "da2-nat-skov",
+   "da2-nat-mad",
+   "da2-nat-krop",
+   "da2-nat-himmel",
+   "da2-nat-sund",
+   "da2-nat-vand",
+   "da2-nat-teknik",
+   "da2-nat-foraar",
+   "da2-nat-kyst",
+   "da2-nat-danmark"
+  ]
+ }
+}

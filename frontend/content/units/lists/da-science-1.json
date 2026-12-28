@@ -1,0 +1,599 @@
+{
+ "$comment": "1. klasse, natur, krop og sundhed: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "da1-nat-efteraar",
+   "slug": "efteraar-i-naturen-1-klasse",
+   "title": "Efterår: træer, blade og svampe",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Natur/teknologi 1. klasse: Efterår | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 1. klasse: {L} lektioner over {W} uger, hvor eleverne stiller spørgsmål, følger et sted i naturen, kender træer på bladene og ser på svampe.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:i-wonder-i-find-out",
+     "types": [
+      "G1-971"
+     ],
+     "title": "Jeg undrer mig, jeg prøver, jeg fortæller",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "1:same-spot-four-seasons",
+     "types": [
+      "G1-011"
+     ],
+     "title": "Vores plet i naturen: samme sted fire gange",
+     "line": "NT.2.K1 NT.2.K3"
+    },
+    {
+     "point": "1:tree-parts",
+     "types": [
+      "G1-754"
+     ],
+     "title": "Løvtræ og nåletræ: rod, stamme og krone",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "types": [
+      "G1-764"
+     ],
+     "title": "Hvilket træ er det? Blade, frø og kogler",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "1:mushrooms-look-never-taste",
+     "types": [
+      "G1-769"
+     ],
+     "title": "Svampe: Vi kigger, men smager ikke",
+     "line": "NT.2.K1 NT.2.K3"
+    },
+    {
+     "point": "1:migrating-birds",
+     "types": [
+      "G1-952"
+     ],
+     "title": "Trækfugle og standfugle",
+     "line": "NT.2.K3 NT.2.K4"
+    },
+    {
+     "point": "K:seasons",
+     "id": "aarstidshjulet-foraar-sommer-efteraar-og-vinter",
+     "types": [
+      "K-338",
+      "K-339"
+     ],
+     "title": "Årstidshjulet: forår, sommer, efterår og vinter",
+     "line": "NT.2.K2 NT.2.K3"
+    }
+   ]
+  },
+  {
+   "id": "da1-nat-krop",
+   "slug": "kroppen-og-sanserne-1-klasse",
+   "title": "Kroppen og sanserne",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Kroppen i 1. klasse: Krop og sanser | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om kroppen i 1. klasse: {L} lektioner over {W} uger med kropsord, led og knogler, de fem sanser og smagsprøver, som eleverne undersøger.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:body-parts",
+     "types": [
+      "G1-356"
+     ],
+     "title": "Kroppens dele: Skriv ordene",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "1:joints-and-bones",
+     "types": [
+      "G1-065"
+     ],
+     "title": "Hals, albue og knæ: Her kan jeg bøje mig",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-357",
+      "G1-358"
+     ],
+     "title": "De fem sanser",
+     "line": "NT.2.K1 NT.2.K3"
+    },
+    {
+     "point": "1:five-senses",
+     "id": "hvilken-sans-bruger-du",
+     "types": [
+      "G1-359"
+     ],
+     "title": "Hvilken sans bruger du?",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "1:taste-tests",
+     "types": [
+      "G1-972"
+     ],
+     "title": "Sødt, salt, surt eller bittert? Smagsprøver",
+     "line": "NT.2.K1"
+    }
+   ]
+  },
+  {
+   "id": "da1-nat-himmel",
+   "slug": "vejret-og-himlen-1-klasse",
+   "title": "Vejret, dagen og himlen",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Natur/teknologi 1. klasse: Vejret | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om vejret i 1. klasse: {L} lektioner over {W} uger, hvor eleverne læser vejrudsigten, måler temperatur, følger dagens længde og ser på himlen.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:weather",
+     "types": [
+      "G1-362",
+      "G1-363"
+     ],
+     "title": "Vejrord og ugens vejrudsigt",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "1:weather-through-the-seasons",
+     "types": [
+      "G1-162"
+     ],
+     "title": "Vejret gennem året i Danmark",
+     "line": "NT.2.K2 NT.2.K3"
+    },
+    {
+     "point": "1:temperature-log",
+     "types": [
+      "G1-073"
+     ],
+     "title": "Vi måler: i klassen og i skolegården",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "1:daylight-hours",
+     "types": [
+      "G1-637"
+     ],
+     "title": "Hvor lang er dagen?",
+     "line": "NT.2.K2 NT.2.K3"
+    },
+    {
+     "point": "1:sun-earth-moon",
+     "types": [
+      "G1-378"
+     ],
+     "title": "Solen, Jorden og Månen",
+     "line": "NT.2.K2 NT.2.K3"
+    },
+    {
+     "point": "1:day-night-sky",
+     "types": [
+      "G1-636"
+     ],
+     "title": "Himlen om dagen og om natten",
+     "line": "NT.2.K3 NT.2.K4"
+    }
+   ]
+  },
+  {
+   "id": "da1-nat-vinterdyr",
+   "slug": "dyr-om-vinteren-1-klasse",
+   "title": "Dyr om vinteren",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Dyr om vinteren i 1. klasse | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 1. klasse: {L} lektioner over {W} uger om dyr i dvale, fugle på foderbrættet, spor i mudder og sne og tøj i flere lag til en våd dansk vinter.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:seasons",
+     "id": "dyrene-om-vinteren-hvem-sover-og",
+     "types": [
+      "G1-753"
+     ],
+     "title": "Dyrene om vinteren: Hvem sover, og hvem er vågen?",
+     "line": "NT.2.K3"
+    },
+    {
+     "point": "1:winter-birds",
+     "types": [
+      "G1-957"
+     ],
+     "title": "Fuglene på foderbrættet",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "1:animal-tracks",
+     "types": [
+      "G1-772"
+     ],
+     "title": "Spor i mudder og sne: Hvem har gået her?",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "1:dress-in-layers",
+     "types": [
+      "G1-042"
+     ],
+     "title": "En våd vinterdag: tøj i flere lag",
+     "line": "NT.2.K3 SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da1-nat-lys-lyd",
+   "slug": "lys-og-lyd-1-klasse",
+   "title": "Lys, skygge og lyd",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Lys og lyd 1. klasse | Undervisningsforløb i natur/teknologi",
+   "metaDescription": "Natur/teknologi i 1. klasse: {L} lektioner over {W} uger, hvor eleverne prøver, hvad lys går igennem, laver skygger og mærker, at lyd er noget, der dirrer.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:see-with-light",
+     "types": [
+      "G1-629"
+     ],
+     "title": "Kighullet: Kan man se i mørke?",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "1:light-through-materials",
+     "types": [
+      "G1-630"
+     ],
+     "title": "Går lyset igennem?",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "1:shadows-near-far",
+     "types": [
+      "G2-689"
+     ],
+     "title": "Sådan bliver en skygge til",
+     "line": "NT.2.K1 NT.2.K2"
+    },
+    {
+     "point": "1:vibrations-make-sound",
+     "types": [
+      "G1-626"
+     ],
+     "title": "Lydstationer: Mærk, at det dirrer",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "1:cup-telephone",
+     "types": [
+      "G1-628"
+     ],
+     "title": "Bægertelefonen",
+     "line": "NT.2.K1"
+    }
+   ]
+  },
+  {
+   "id": "da1-nat-ting",
+   "slug": "materialer-og-opfindelser-1-klasse",
+   "title": "Ting, materialer og opfindelser",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Teknologi 1. klasse: Materialer og opfindelser | Forløb",
+   "metaDescription": "Natur/teknologi i 1. klasse: {L} lektioner over {W} uger, hvor eleverne sorterer materialer, genbruger, prøver, hvad der flyder, og laver deres egen opfindelse.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:sort-by-property",
+     "types": [
+      "G1-898"
+     ],
+     "title": "Sortér efter egenskab: blød, hård, glat eller ru",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "1:materials-recycling",
+     "types": [
+      "G1-364",
+      "G1-365"
+     ],
+     "title": "Hvad er det lavet af? Vi sorterer affald",
+     "line": "NT.2.K3"
+    },
+    {
+     "point": "1:deposit-return",
+     "types": [
+      "G1-012"
+     ],
+     "title": "Pant: Dåsens og flaskens rejse",
+     "line": "NT.2.K3 UJ.3.K3"
+    },
+    {
+     "point": "1:hinge-lock-zipper",
+     "types": [
+      "G1-013"
+     ],
+     "title": "Hvordan åbner den? Hængsel, lås og lynlås",
+     "line": "NT.2.K1 NT.2.K2"
+    },
+    {
+     "point": "1:sink-float",
+     "types": [
+      "G1-204",
+      "G1-399"
+     ],
+     "title": "Flyder eller synker? Gæt og afprøv",
+     "line": "NT.2.K1"
+    },
+    {
+     "point": "1:sink-float",
+     "id": "tung-eller-let-synker-alt-det",
+     "types": [
+      "G1-408"
+     ],
+     "title": "Tung eller let: Synker alt det tunge?",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "1:design-a-raft",
+     "types": [
+      "G1-642"
+     ],
+     "title": "Vi bygger en tømmerflåde",
+     "line": "NT.2.K1 NT.2.K2"
+    },
+    {
+     "point": "1:my-invention",
+     "types": [
+      "G1-975"
+     ],
+     "title": "Min opfindelse",
+     "line": "NT.2.K2 NT.2.K4"
+    }
+   ]
+  },
+  {
+   "id": "da1-nat-foraar",
+   "slug": "foraar-og-livscyklus-1-klasse",
+   "title": "Forår: blomster og livscyklus",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Forår i 1. klasse: planter og dyr | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 1. klasse: {L} lektioner over {W} uger, hvor eleverne finder forårstegn, sår frø, tegner det, de ser, og følger livet fra frø til plante.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:spring-flowers",
+     "types": [
+      "G1-765"
+     ],
+     "title": "Forårstegn: vintergæk, erantis og anemone",
+     "line": "NT.2.K3 NT.2.K4"
+    },
+    {
+     "point": "1:plant-parts",
+     "types": [
+      "G1-376"
+     ],
+     "title": "Plantens dele",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "1:sow-and-plant",
+     "types": [
+      "G1-955"
+     ],
+     "title": "Så og plante: Hvad gør vi først?",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "1:draw-what-you-observe",
+     "types": [
+      "G1-068"
+     ],
+     "title": "Min første iagttagelsestegning: et smådyr",
+     "line": "NT.2.K1 NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-388"
+     ],
+     "title": "Fra frø til plante",
+     "line": "NT.2.K2 NT.2.K3"
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "fra-aeg-til-kylling-og-sommerfugl",
+     "types": [
+      "G1-203",
+      "G1-377"
+     ],
+     "title": "Fra æg til kylling og sommerfugl",
+     "line": "NT.2.K2 NT.2.K3"
+    },
+    {
+     "point": "1:like-parents",
+     "types": [
+      "G1-640"
+     ],
+     "title": "Ungen ligner, men er ikke helt ens",
+     "line": "NT.2.K3 NT.2.K2"
+    }
+   ]
+  },
+  {
+   "id": "da1-nat-dyr",
+   "slug": "dyr-i-danmark-1-klasse",
+   "title": "Dyr på gården og i naturen",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Dyr i natur/teknologi 1. klasse | Undervisningsforløb",
+   "metaDescription": "Dyr i Danmark i 1. klasse: {L} lektioner over {W} uger, hvor eleverne sorterer dyr, finder levesteder, kender gårdens familier og lærer at passe et kæledyr.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:animal-classes-coverings",
+     "types": [
+      "G1-201",
+      "G1-205"
+     ],
+     "title": "Pels, fjer eller skæl?",
+     "line": "NT.2.K1 NT.2.K4"
+    },
+    {
+     "point": "1:habitats-needs",
+     "types": [
+      "G1-202",
+      "G1-206"
+     ],
+     "title": "Hvor bor dyrene, og hvad spiser de?",
+     "line": "NT.2.K3"
+    },
+    {
+     "point": "1:habitats-needs",
+     "id": "skov-eng-soe-og-hav",
+     "types": [
+      "G1-398",
+      "G1-406"
+     ],
+     "title": "Skov, eng, sø og hav",
+     "line": "NT.2.K3 NT.2.K4"
+    },
+    {
+     "point": "1:farm-animal-families",
+     "types": [
+      "G1-014"
+     ],
+     "title": "Hane, høne og kylling: gårdens familier",
+     "line": "NT.2.K4 NT.2.K3"
+    },
+    {
+     "point": "1:animal-products",
+     "types": [
+      "G1-751"
+     ],
+     "title": "Hvad får vi fra dyrene?",
+     "line": "NT.2.K3"
+    },
+    {
+     "point": "1:pet-care",
+     "types": [
+      "G1-761"
+     ],
+     "title": "Vi passer et kæledyr",
+     "line": "NT.2.K3 KRI.3.K1"
+    },
+    {
+     "point": "1:dog-cat-body-language",
+     "types": [
+      "G1-768"
+     ],
+     "title": "Hvad viser hunden og katten?",
+     "line": "NT.2.K3 FAE.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da1-nat-sund",
+   "slug": "sundhed-og-madpakken-1-klasse",
+   "title": "Sunde vaner og madpakken",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Sundhed 1. klasse: Madpakken og gode vaner | Forløb",
+   "metaDescription": "Sundhed og familiekundskab i 1. klasse: {L} lektioner over {W} uger om tandbørstning, rene hænder, søvn, madpakken, spisepausen og hensyn til en ven med allergi.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:healthy-habits",
+     "types": [
+      "G1-403",
+      "G1-404"
+     ],
+     "title": "Rene tænder og rene hænder",
+     "line": "SSF.3.K1 NT.2.K3"
+    },
+    {
+     "point": "1:healthy-habits",
+     "id": "min-uge-med-gode-vaner",
+     "types": [
+      "G1-405"
+     ],
+     "title": "Min uge med gode vaner",
+     "line": "SSF.3.K1 NT.2.K3"
+    },
+    {
+     "point": "1:daily-rhythm",
+     "types": [
+      "G1-067"
+     ],
+     "title": "Dagens rytme: røre sig, tænke, spise og hvile",
+     "line": "SSF.3.K1 NT.2.K3"
+    },
+    {
+     "point": "1:food-groups",
+     "types": [
+      "G1-207"
+     ],
+     "title": "Vi sorterer maden",
+     "line": "NT.2.K3 SSF.3.K1"
+    },
+    {
+     "point": "1:healthy-lunchbox",
+     "types": [
+      "G1-954"
+     ],
+     "title": "Min madpakke: groft, pålæg og noget grønt",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "1:plate-model-lunch",
+     "types": [
+      "G1-771"
+     ],
+     "title": "Tallerkenen: mest af det grønne og det grove",
+     "line": "SSF.3.K1 NT.2.K3"
+    },
+    {
+     "point": "1:school-meal",
+     "types": [
+      "G1-973"
+     ],
+     "title": "Spisepausen i vores klasse",
+     "line": "SSF.3.K1 SSF.3.K2"
+    },
+    {
+     "point": "1:common-food-allergies",
+     "types": [
+      "G1-834"
+     ],
+     "title": "Allergi: Vi tager hensyn til hinanden",
+     "line": "SSF.3.K1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "da1-nat-efteraar",
+   "da1-nat-krop",
+   "da1-nat-himmel",
+   "da1-nat-vinterdyr",
+   "da1-nat-lys-lyd",
+   "da1-nat-ting",
+   "da1-nat-foraar",
+   "da1-nat-dyr",
+   "da1-nat-sund"
+  ]
+ }
+}

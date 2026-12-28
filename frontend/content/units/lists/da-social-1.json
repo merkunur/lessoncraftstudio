@@ -1,0 +1,502 @@
+{
+ "$comment": "1. klasse, historie, kristendom, færdsel, job og fællesskab: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "da1-sam-klassen",
+   "slug": "klassen-og-klassemoedet-1-klasse",
+   "title": "Vores klasse: regler, venner og klassemøde",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Trivsel 1. klasse: Regler, venner og klassemøde | Forløb",
+   "metaDescription": "Klassens fællesskab i 1. klasse: {L} lektioner over {W} uger om regler på forskellige steder, venskab, drilleri og mobning, klassemøde og hvorfor alle må være med.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:rules-in-places",
+     "types": [
+      "G1-653"
+     ],
+     "title": "Regler på forskellige steder",
+     "line": "KRI.3.K1 SSF.3.K1"
+    },
+    {
+     "point": "1:make-friends-solve-conflicts",
+     "types": [
+      "G1-836"
+     ],
+     "title": "At få venner og blive gode venner igen",
+     "line": "SSF.3.K1 KRI.3.K1"
+    },
+    {
+     "point": "1:teasing-or-bullying",
+     "types": [
+      "G1-838"
+     ],
+     "title": "Leg, drilleri eller mobning?",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "1:different-ways-to-learn",
+     "types": [
+      "G1-837"
+     ],
+     "title": "Vi lærer på hver vores måde",
+     "line": "SSF.3.K2 UJ.3.K1"
+    },
+    {
+     "point": "1:class-meeting",
+     "types": [
+      "G1-773"
+     ],
+     "title": "Klassemøde: forslag og afstemning",
+     "line": "KRI.3.K1 SSF.3.K1"
+    },
+    {
+     "point": "1:everyone-can",
+     "types": [
+      "G1-021"
+     ],
+     "title": "Hvem må? Alle må! Piger og drenge",
+     "line": "SSF.3.K2 UJ.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da1-sam-trafik",
+   "slug": "trafik-og-sikkerhed-1-klasse",
+   "title": "Sikkert til skole",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Trafik i 1. klasse: Skolevej og tavler | Undervisningsforløb",
+   "metaDescription": "Færdselslære i 1. klasse: {L} lektioner over {W} uger om tavler, kort over skolevejen, reflekser i mørket, øvelser på cykel og løbehjul og nødkortet med 1-1-2.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:road-signs",
+     "types": [
+      "G1-384"
+     ],
+     "title": "Færdselstavler på skolevejen",
+     "line": "FAE.3.K1"
+    },
+    {
+     "point": "1:my-way-to-school-map",
+     "types": [
+      "G1-777"
+     ],
+     "title": "Min skolevej: et kort",
+     "line": "FAE.3.K1 NT.2.K2"
+    },
+    {
+     "point": "1:be-seen-in-the-dark",
+     "types": [
+      "G1-758"
+     ],
+     "title": "Refleks: Bliver du set i mørket?",
+     "line": "FAE.3.K1"
+    },
+    {
+     "point": "2:scooter-course",
+     "types": [
+      "G2-681"
+     ],
+     "title": "Banen på løbehjul eller cykel: bremse og sving",
+     "line": "FAE.3.K1"
+    },
+    {
+     "point": "1:grown-ups-phone-number",
+     "types": [
+      "G1-950"
+     ],
+     "title": "Mit nødkort: 1-1-2 og et nummer til en voksen",
+     "line": "FAE.3.K2 SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da1-sam-familie",
+   "slug": "min-familie-i-gamle-dage-1-klasse",
+   "title": "Min familie før og nu",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Før og nu i 1. klasse: Familien | Undervisningsforløb",
+   "metaDescription": "Familien før og nu i 1. klasse: {L} lektioner over {W} uger, hvor eleverne ordner generationer, laver en tidslinje, spørger en ældre og ser på et gammelt postkort.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-385",
+      "G1-386"
+     ],
+     "title": "Børn, forældre og bedsteforældre",
+     "line": "HIS.4.K1 SSF.3.K2"
+    },
+    {
+     "point": "1:family-generations",
+     "id": "min-familie-som-den-er",
+     "types": [
+      "G1-387"
+     ],
+     "title": "Min familie, som den er",
+     "line": "HIS.4.K1 SSF.3.K2"
+    },
+    {
+     "point": "1:my-timeline",
+     "types": [
+      "G1-756"
+     ],
+     "title": "Min tidslinje: fra baby til i dag",
+     "line": "HIS.4.K1 SSF.3.K2"
+    },
+    {
+     "point": "1:ask-someone-older",
+     "types": [
+      "G1-657"
+     ],
+     "title": "Vi interviewer en voksen om barndommen",
+     "line": "HIS.4.K3 HIS.4.K2"
+    },
+    {
+     "point": "1:school-play-long-ago",
+     "types": [
+      "G1-658"
+     ],
+     "title": "Skole og leg før og nu",
+     "line": "HIS.4.K1 HIS.4.K2"
+    },
+    {
+     "point": "1:home-hundred-years-ago",
+     "types": [
+      "G1-022"
+     ],
+     "title": "Hjemme for hundrede år siden",
+     "line": "HIS.4.K1 HIS.4.K2"
+    },
+    {
+     "point": "1:old-postcard-clues",
+     "types": [
+      "G1-656"
+     ],
+     "title": "Hvad fortæller et gammelt postkort?",
+     "line": "HIS.4.K2"
+    }
+   ]
+  },
+  {
+   "id": "da1-kri-jul",
+   "slug": "morten-advent-og-jul-1-klasse",
+   "title": "Mortensaften, advent og jul",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Kristendom 1. klasse: Mortensaften, advent og jul | Forløb",
+   "metaDescription": "Kristendomsforløb til 1. klasse: {L} lektioner over {W} uger om årets højtider, historien om Morten og gæssene, advent, Lucia og juleevangeliet, fortalt i billeder.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:festivals-of-the-year",
+     "types": [
+      "G1-766"
+     ],
+     "title": "Årets højtider på årshjulet",
+     "line": "KRI.3.K3 KRI.3.K2"
+    },
+    {
+     "point": "1:saint-martin-and-the-geese",
+     "needs": "da-social-5",
+     "title": "Mortensaften: Morten og gæssene",
+     "line": "KRI.3.K2 KRI.3.K3"
+    },
+    {
+     "point": "1:advent-lucia-christmas",
+     "types": [
+      "G1-775"
+     ],
+     "title": "Advent, Lucia og jul",
+     "line": "KRI.3.K3 KRI.3.K2"
+    },
+    {
+     "point": "1:christmas-story",
+     "types": [
+      "G1-776"
+     ],
+     "title": "Juleevangeliet: Bibelen fortæller",
+     "line": "KRI.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da1-kri-undren",
+   "slug": "filosofi-og-ret-og-forkert-1-klasse",
+   "title": "Vi undrer os: venner, ret og forkert",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Filosofi i 1. klasse: Ret og forkert | Undervisningsforløb",
+   "metaDescription": "Livsfilosofi og etik i kristendom i 1. klasse: {L} lektioner over {W} uger med samtaler om venskab, ret og forkert, ærlighed og verdens begyndelse, uden facit.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:philosophical-circle",
+     "types": [
+      "G1-978"
+     ],
+     "title": "Samtalekredsen: Hvad er en ven?",
+     "line": "KRI.3.K1"
+    },
+    {
+     "point": "1:what-is-right",
+     "types": [
+      "G1-979"
+     ],
+     "title": "Hvad er rigtigt at gøre?",
+     "line": "KRI.3.K1"
+    },
+    {
+     "point": "1:good-citizen",
+     "types": [
+      "G1-654"
+     ],
+     "title": "Ærlig, hjælpsom og retfærdig",
+     "line": "KRI.3.K1"
+    },
+    {
+     "point": "1:how-the-world-began",
+     "types": [
+      "G1-980"
+     ],
+     "title": "Hvordan begyndte verden? Mange svar",
+     "line": "KRI.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da1-kri-bibel",
+   "slug": "bibelfortaellinger-1-klasse",
+   "title": "Bibelen fortæller: fire historier",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Bibelfortællinger til 1. klasse | Kristendom, forløb",
+   "metaDescription": "Kristendomsforløb til 1. klasse: {L} lektioner over {W} uger med Skabelsen, Noas ark, David og Goliat og det mistede får, i billeder og samtale.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:creation-in-seven-days",
+     "needs": "da-social-6",
+     "title": "Skabelsen: Bibelen fortæller om syv dage",
+     "line": "KRI.3.K2 KRI.3.K3"
+    },
+    {
+     "point": "1:noah-story",
+     "types": [
+      "G1-981"
+     ],
+     "title": "Noas ark",
+     "line": "KRI.3.K2"
+    },
+    {
+     "point": "1:david-and-goliath",
+     "needs": "da-social-7",
+     "title": "David og Goliat",
+     "line": "KRI.3.K2 KRI.3.K1"
+    },
+    {
+     "point": "1:lost-sheep",
+     "types": [
+      "G1-982"
+     ],
+     "title": "Det mistede får",
+     "line": "KRI.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da1-sam-krop",
+   "slug": "foelelser-krop-og-graenser-1-klasse",
+   "title": "Følelser, krop og grænser",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Krop og grænser i 1. klasse | Seksualundervisning",
+   "metaDescription": "Sundheds- og seksualundervisning i 1. klasse: {L} lektioner over {W} uger om følelser, ord for hele kroppen, grænser, privatliv og skærm. Passer til uge 6.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:big-feelings-and-stress",
+     "types": [
+      "G1-835"
+     ],
+     "title": "Store følelser i maven",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "1:my-body-belongs-to-me",
+     "types": [
+      "G1-953"
+     ],
+     "title": "Min krop er min: ord for hele kroppen",
+     "line": "SSF.3.K2 SSF.3.K1"
+    },
+    {
+     "point": "1:bodies-of-girls-and-boys",
+     "types": [
+      "G1-096"
+     ],
+     "title": "Piger og drenge: Det meste er ens",
+     "line": "SSF.3.K2"
+    },
+    {
+     "point": "1:say-no-go-tell",
+     "types": [
+      "G1-651"
+     ],
+     "title": "Sig nej, gå væk, sig det til en voksen",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "1:my-privacy",
+     "types": [
+      "G1-097"
+     ],
+     "title": "Privat: min krop, mine tanker og mine ting",
+     "line": "SSF.3.K1 SSF.3.K2"
+    },
+    {
+     "point": "1:online-feels-wrong-get-help",
+     "types": [
+      "G1-896"
+     ],
+     "title": "Noget på nettet føles forkert",
+     "line": "SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da1-kri-paaske",
+   "slug": "paaske-og-kirken-1-klasse",
+   "title": "Påske og kirken i vores by",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Kristendom 1. klasse: Påske og kirke | Undervisningsforløb",
+   "metaDescription": "Kristendomsforløb til 1. klasse: {L} lektioner over {W} uger om påskens fortælling og skikke, kirken indeni, dåb og navn og en families eid og en andens jul.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:easter-story-and-customs",
+     "types": [
+      "G1-024"
+     ],
+     "title": "Påske: Bibelen fortæller, og sådan gør vi",
+     "line": "KRI.3.K2 KRI.3.K3"
+    },
+    {
+     "point": "K:special-places-of-faith",
+     "types": [
+      "K-780"
+     ],
+     "title": "Kirke, moské og synagoge: hvor mødes man?",
+     "line": "KRI.3.K3 KRI.3.K1"
+    },
+    {
+     "point": "1:church-in-our-place",
+     "types": [
+      "G1-046"
+     ],
+     "title": "Vi besøger kirken og kirkegården",
+     "line": "KRI.3.K3"
+    },
+    {
+     "point": "3:birth-and-name",
+     "types": [
+      "G3-095"
+     ],
+     "title": "Når et barn får et navn: dåb og navnefest",
+     "line": "KRI.3.K3"
+    },
+    {
+     "point": "1:family-celebrations-traditions",
+     "types": [
+      "G2-910"
+     ],
+     "title": "To familier fejrer: eid og jul",
+     "line": "KRI.3.K3 KRI.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da1-sam-stedet",
+   "slug": "stedet-hvor-vi-bor-1-klasse",
+   "title": "Stedet, hvor vi bor, og Danmark",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Lokalområdet og Danmark i 1. klasse | Undervisningsforløb",
+   "metaDescription": "Lokalområdet i 1. klasse: {L} lektioner over {W} uger, hvor eleverne går på opdagelse, læser kort, finder Danmarks øer og ser, hvem der laver et rugbrød.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:explore-the-neighbourhood",
+     "types": [
+      "G1-778"
+     ],
+     "title": "På opdagelse i lokalområdet",
+     "line": "NT.2.K3 HIS.4.K2"
+    },
+    {
+     "point": "1:map-key",
+     "types": [
+      "G1-379"
+     ],
+     "title": "Kort og signaturforklaring",
+     "line": "NT.2.K2"
+    },
+    {
+     "point": "1:our-town-places",
+     "types": [
+      "G1-959"
+     ],
+     "title": "Steder i vores by",
+     "line": "NT.2.K3 UJ.3.K2"
+    },
+    {
+     "point": "1:many-jobs-one-good",
+     "types": [
+      "G1-855"
+     ],
+     "title": "Mange jobs, ét rugbrød",
+     "line": "UJ.3.K2 UJ.3.K3"
+    },
+    {
+     "point": "1:caring-for-places",
+     "types": [
+      "G1-661"
+     ],
+     "title": "Vi passer på vores sted",
+     "line": "NT.2.K3 KRI.3.K1"
+    },
+    {
+     "point": "1:denmark-first-map",
+     "needs": "da-social-8",
+     "title": "Danmark på kortet: Jylland og de mange øer",
+     "line": "NT.2.K2"
+    },
+    {
+     "point": "1:symbols-of-denmark",
+     "needs": "da-social-9",
+     "title": "Flaget, kongen og dronningen",
+     "line": "NT.2.K4 HIS.4.K1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "da1-sam-klassen",
+   "da1-sam-trafik",
+   "da1-sam-familie",
+   "da1-kri-jul",
+   "da1-kri-undren",
+   "da1-kri-bibel",
+   "da1-sam-krop",
+   "da1-kri-paaske",
+   "da1-sam-stedet"
+  ]
+ }
+}

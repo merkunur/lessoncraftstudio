@@ -1,0 +1,623 @@
+{
+ "$comment": "Børnehaveklassen (0. klasse), natur, krop og sundhed: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "dak-nat-efteraar",
+   "slug": "efteraar-i-skoven-boernehaveklassen",
+   "title": "Efterår i skoven: blade, dyr og svampe",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Efterår i 0. klasse: skoven | Undervisningsforløb",
+   "metaDescription": "Skovtur med børnehaveklassen: {L} lektioner over {W} uger, hvor børnene samler og sorterer fund, følger et træ og ser, hvordan dyrene gør sig klar til vinter.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "title": "Skovtur: Vi samler og sorterer",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "title": "Vores træ året rundt",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-322",
+      "K-341"
+     ],
+     "title": "De fire årstider",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:right-of-public-access",
+     "types": [
+      "K-746"
+     ],
+     "title": "Hvad må jeg i skoven?",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "P:mushroom-show-an-adult",
+     "types": [
+      "K-145"
+     ],
+     "title": "Svampe: kig, og vis en voksen",
+     "line": "BH.0.K3 FAE.3.K1"
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "title": "Dyrene gør sig klar til vinter",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209"
+     ],
+     "title": "Kæledyr, husdyr og vilde dyr",
+     "line": "BH.0.K3"
+    }
+   ]
+  },
+  {
+   "id": "dak-nat-mad",
+   "slug": "mad-fra-mark-og-hav-boernehaveklassen",
+   "title": "Mad fra mark, have og hav",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Mad i 0. klasse: fra jord til bord | Undervisningsforløb",
+   "metaDescription": "Mad i børnehaveklassen: {L} lektioner over {W} uger om, hvor maden kommer fra, hvordan vi dækker bord, og hvordan vi passer på en ven med allergi.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "title": "Vi høster: Hvor voksede maden?",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "title": "Frugt og grøntsager",
+     "line": "BH.0.K3 BH.0.K5"
+    },
+    {
+     "point": "K:from-the-farm-not-the-factory",
+     "types": [
+      "K-094"
+     ],
+     "title": "Fra koen til køleskabet: Mælken kommer ikke fra fabrikken",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:fish-to-table",
+     "types": [
+      "K-312"
+     ],
+     "title": "Fra havnen til middagsbordet",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "title": "Hverdagsmad og festmad",
+     "line": "BH.0.K5 SSF.3.K1"
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "title": "Vi dækker bord og smører rugbrød",
+     "line": "BH.0.K6 BH.0.K5"
+    },
+    {
+     "point": "K:food-allergies-keep-friends-safe",
+     "types": [
+      "K-802"
+     ],
+     "title": "Allergi: Vi passer på hinanden",
+     "line": "BH.0.K6 FAE.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "dak-nat-krop",
+   "slug": "kroppen-og-sundhed-boernehaveklassen",
+   "title": "Kroppen, sanserne og det sunde valg",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Kroppen i 0. klasse: sanser og sundhed | Forløb",
+   "metaDescription": "Krop og sundhed i børnehaveklassen: {L} lektioner over {W} uger om kroppens dele, sanser, rene hænder, tænder, søvn og bevægelse, som børnene selv vælger.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-354",
+      "K-363",
+      "K-344"
+     ],
+     "title": "Min krop",
+     "line": "BH.0.K5 SSF.3.K2"
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "title": "Mine fem sanser",
+     "line": "BH.0.K5 BH.0.K3"
+    },
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-382",
+      "K-380"
+     ],
+     "title": "Vi vasker hænder",
+     "line": "BH.0.K5 SSF.3.K1"
+    },
+    {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "title": "Hvordan smitter en forkølelse?",
+     "line": "BH.0.K5 SSF.3.K1"
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "title": "Tandbørstning morgen og aften",
+     "line": "BH.0.K5 SSF.3.K1"
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "title": "Søvn og leg",
+     "line": "BH.0.K5 SSF.3.K1"
+    },
+    {
+     "point": "K:sleep-and-move-week",
+     "types": [
+      "K-172"
+     ],
+     "title": "Min uge med søvn og bevægelse",
+     "line": "BH.0.K5 SSF.3.K1"
+    },
+    {
+     "point": "K:choose-how-i-move",
+     "needs": "da-science-1",
+     "title": "Bevægelsesbånd: Jeg vælger, hvordan jeg bevæger mig",
+     "line": "BH.0.K5"
+    }
+   ]
+  },
+  {
+   "id": "dak-nat-lys",
+   "slug": "lys-og-moerke-boernehaveklassen",
+   "title": "Lys, skygge og mørke",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Lys og mørke i 0. klasse | Undervisningsforløb med forsøg",
+   "metaDescription": "Lys og mørke i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene leger med skygger, tester reflekser og ser på dagen, natten, månen og stjernerne.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "title": "Dag og nat",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "title": "Lyst, tusmørke og mørkt: Lyset hjælper os med at se",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "title": "Skyggeleg med lommelygte",
+     "line": "BH.0.K3 BH.0.K4"
+    },
+    {
+     "point": "P:be-seen",
+     "types": [
+      "K-997"
+     ],
+     "title": "Refleksen lyser, når lyset rammer den",
+     "line": "BH.0.K5 FAE.3.K1"
+    },
+    {
+     "point": "K:sky-objects",
+     "types": [
+      "K-097"
+     ],
+     "title": "Himlen: solen, jorden, månen og stjernerne",
+     "line": "BH.0.K3"
+    }
+   ]
+  },
+  {
+   "id": "dak-nat-vejr",
+   "slug": "vejret-og-vinter-boernehaveklassen",
+   "title": "Vejret og den danske vinter",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Vejret i 0. klasse: vind og regn | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om vejret i børnehaveklassen: {L} lektioner over {W} uger med vejrdagbog, tøj til vejret, vindmåling, regnmåler og is, der smelter.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-356",
+      "K-364"
+     ],
+     "title": "Vejret i dag: tegn og vejrskema",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:weather-temperature",
+     "id": "koldt-varmt-eller-meget-varmt",
+     "types": [
+      "K-211",
+      "K-365"
+     ],
+     "title": "Koldt, varmt eller meget varmt?",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:weather-ready",
+     "types": [
+      "K-690"
+     ],
+     "title": "Klæd dig på til vejret",
+     "line": "BH.0.K3 BH.0.K5"
+    },
+    {
+     "point": "K:seasons",
+     "id": "sommertoej-og-vintertoej",
+     "types": [
+      "K-207"
+     ],
+     "title": "Sommertøj og vintertøj",
+     "line": "BH.0.K3 BH.0.K5"
+    },
+    {
+     "point": "K:wind-watch",
+     "types": [
+      "K-688"
+     ],
+     "title": "Vindvagten: Hvor meget blæser det?",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:rain-gauge",
+     "types": [
+      "K-689"
+     ],
+     "title": "Vi måler regnen",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "title": "Hvor smelter isen først?",
+     "line": "BH.0.K3"
+    }
+   ]
+  },
+  {
+   "id": "dak-nat-forsker",
+   "slug": "smaa-forskere-boernehaveklassen",
+   "title": "Små forskere: skubbe, trække og bygge",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Små forskere i 0. klasse: forsøg | Undervisningsforløb",
+   "metaDescription": "Forsøg i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene gætter først og prøver bagefter: skubbe og trække, ramper, magneter, både og vandtæt tøj.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:scientist-tools",
+     "types": [
+      "K-896"
+     ],
+     "title": "Forskerens redskaber: lup, vægt, lineal og målebæger",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "title": "Skubbe eller trække?",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:slippery-or-rough",
+     "types": [
+      "K-099"
+     ],
+     "title": "Glat eller ru? Vi undersøger friktion",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:ramp-to-target",
+     "types": [
+      "K-697"
+     ],
+     "title": "Rampen: Ram koppen!",
+     "line": "BH.0.K3 BH.0.K6"
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "title": "Hvad trækker magneten i?",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "title": "Hvilken båd bærer mest?",
+     "line": "BH.0.K3 BH.0.K6"
+    },
+    {
+     "point": "K:keeps-water-out",
+     "types": [
+      "K-055"
+     ],
+     "title": "Vandtæt eller ej? En regnfrakke til bamsen",
+     "line": "BH.0.K3"
+    }
+   ]
+  },
+  {
+   "id": "dak-nat-affald",
+   "slug": "affald-og-genbrug-boernehaveklassen",
+   "title": "Affald, genbrug og strøm",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Affaldssortering i 0. klasse: genbrug | Undervisningsforløb",
+   "metaDescription": "Affald og genbrug i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene sorterer affald, afleverer pant, reparerer ting og ser en skræl blive til jord.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357",
+      "K-366"
+     ],
+     "title": "Vi sorterer affald",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:recycling",
+     "id": "pant-eller-ej",
+     "types": [
+      "K-141"
+     ],
+     "title": "Pant eller ej?",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "title": "Vi reparerer i stedet for at smide ud",
+     "line": "BH.0.K3 BH.0.K4"
+    },
+    {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "title": "Strømdetektiverne",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "P:peel-to-soil",
+     "types": [
+      "K-151"
+     ],
+     "title": "Skrællen bliver til jord",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "title": "Godt for naturen i morgen",
+     "line": "BH.0.K3"
+    }
+   ]
+  },
+  {
+   "id": "dak-nat-foraar",
+   "slug": "foraar-spirer-og-smaadyr-boernehaveklassen",
+   "title": "Forår: spirer, smådyr og fugle",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Forår i 0. klasse: spirer og smådyr | Undervisningsforløb",
+   "metaDescription": "Forår i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene sår og passer planter, holder øje med fuglene og leder efter bænkebidere, regnorme og snegle.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "title": "Hvad har en plante brug for?",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "title": "Min spiredagbog",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "title": "Så, vand og høst i højbedet",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "title": "Smådyr: regnorm, snegl, mariehøne og bænkebider",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "P:caterpillar-to-butterfly",
+     "types": [
+      "K-996"
+     ],
+     "title": "Fra larve til sommerfugl",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "title": "Vi er forsigtige med dyrene",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "P:birds-that-leave",
+     "types": [
+      "K-158"
+     ],
+     "title": "Trækfuglene kommer tilbage",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "P:forest-bingo",
+     "types": [
+      "K-998"
+     ],
+     "title": "Forårsbingo i skoven",
+     "line": "BH.0.K3"
+    }
+   ]
+  },
+  {
+   "id": "dak-nat-sommer",
+   "slug": "strand-og-sommer-boernehaveklassen",
+   "title": "Sommer: strand, gård og bål",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Sommer i 0. klasse: strand og bål | Undervisningsforløb",
+   "metaDescription": "Sommer i børnehaveklassen: {L} lektioner over {W} uger om sikkerhed ved vandet, sten fra stranden, solens varme, dyreunger på gården og Sankt Hans-bålet.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "P:safe-at-the-water",
+     "types": [
+      "K-159"
+     ],
+     "title": "Altid en voksen ved vandet",
+     "line": "FAE.3.K1 BH.0.K3"
+    },
+    {
+     "point": "K:observe-rocks",
+     "types": [
+      "K-829"
+     ],
+     "title": "Vi kigger nøje på sten fra stranden",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "title": "Levende eller ikke levende?",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:sun-warms",
+     "types": [
+      "K-703"
+     ],
+     "title": "Solen varmer",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "title": "Dyreunger på gården og i skoven",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "P:bonfire-distance",
+     "types": [
+      "K-146"
+     ],
+     "title": "Sankt Hans: Vi står langt fra bålet",
+     "line": "BH.0.K3 FAE.3.K1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "dak-nat-efteraar",
+   "dak-nat-mad",
+   "dak-nat-krop",
+   "dak-nat-lys",
+   "dak-nat-vejr",
+   "dak-nat-forsker",
+   "dak-nat-affald",
+   "dak-nat-foraar",
+   "dak-nat-sommer"
+  ]
+ }
+}

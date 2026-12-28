@@ -1,0 +1,705 @@
+{
+ "$comment": "3. klasse, historie, kristendom, færdsel, job og fællesskab: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "da3-his-spor",
+   "slug": "spor-fra-fortiden-3-klasse",
+   "title": "Spor fra fortiden: Hvordan ved vi det?",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Historie i 3. klasse: Spor og kilder | Undervisningsforløb",
+   "metaDescription": "Historie i 3. klasse: {L} lektioner over {W} uger om levn og beretninger, museum og arkiv, årti og århundrede og en tidslinje over stedets historie.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:primary-secondary",
+     "types": [
+      "G3-735"
+     ],
+     "title": "Levn eller beretning? Spor fra fortiden",
+     "line": "HIS.4.K2"
+    },
+    {
+     "point": "3:museum-and-archive",
+     "types": [
+      "G3-417"
+     ],
+     "title": "Museum og arkiv",
+     "line": "HIS.4.K2"
+    },
+    {
+     "point": "3:timeline-decades",
+     "types": [
+      "G3-733"
+     ],
+     "title": "År, årti og århundrede",
+     "line": "HIS.4.K1 HIS.4.K2"
+    },
+    {
+     "point": "3:timeline-thousands-of-years",
+     "types": [
+      "G3-232"
+     ],
+     "title": "Tidslinjen: før og efter Kristi fødsel",
+     "line": "HIS.4.K1"
+    },
+    {
+     "point": "3:local-history-timeline",
+     "types": [
+      "G3-416"
+     ],
+     "title": "Vores bys historie på tidslinjen",
+     "line": "HIS.4.K1 HIS.4.K2"
+    }
+   ]
+  },
+  {
+   "id": "da3-his-oldtid",
+   "slug": "stenalder-og-bronzealder-3-klasse",
+   "title": "Stenalder og bronzealder",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Stenalder i 3. klasse: Jæger og bonde | Undervisningsforløb",
+   "metaDescription": "Historie i 3. klasse: {L} lektioner over {W} uger om jægere ved kysten, de første bønder, dysser og jættestuer, Solvognen og Egtvedpigen.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:ice-melts-first-people-north",
+     "types": [
+      "G3-231"
+     ],
+     "title": "Isen smelter: De første mennesker kommer",
+     "line": "HIS.4.K1"
+    },
+    {
+     "point": "3:stone-age",
+     "types": [
+      "G3-734"
+     ],
+     "title": "En dag i jægerstenalderen",
+     "line": "HIS.4.K1 HIS.4.K3"
+    },
+    {
+     "point": "3:kitchen-midden-ertebolle",
+     "needs": "da-social-20",
+     "title": "Ertebølle: Hvad fortæller en køkkenmødding?",
+     "line": "HIS.4.K2 HIS.4.K1"
+    },
+    {
+     "point": "3:first-farmers",
+     "types": [
+      "G3-131"
+     ],
+     "title": "De første bønder",
+     "line": "HIS.4.K1"
+    },
+    {
+     "point": "3:megalith-graves",
+     "types": [
+      "G3-032"
+     ],
+     "title": "Dysser og jættestuer: store sten, der husker",
+     "line": "HIS.4.K2 HIS.4.K1"
+    },
+    {
+     "point": "3:sun-chariot-and-egtved-girl",
+     "needs": "da-social-21",
+     "title": "Solvognen og Egtvedpigen: fund fra bronzealderen",
+     "line": "HIS.4.K2 HIS.4.K1 HIS.4.K3"
+    },
+    {
+     "point": "3:bronze-age-rock-carvings",
+     "types": [
+      "G3-233"
+     ],
+     "title": "Helleristninger: Vi læser billeder i sten",
+     "line": "HIS.4.K2 BIL.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da3-his-vikinger",
+   "slug": "vikingetiden-3-klasse",
+   "title": "Vikingetiden og Jellingstenene",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Vikingetiden i 3. klasse | Undervisningsforløb i historie",
+   "metaDescription": "Vikingetiden i 3. klasse: {L} lektioner over {W} uger om markedet i Ribe, runer, rejser og myter, de nordiske guder og de to Jellingsten.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:ribe-market-viking-age",
+     "needs": "da-social-22",
+     "title": "Ribe: En dag på markedet i vikingetiden",
+     "line": "HIS.4.K1 HIS.4.K3"
+    },
+    {
+     "point": "3:runes-younger-futhark",
+     "types": [
+      "G3-234"
+     ],
+     "title": "Runer: Skriv dit navn med 16 tegn",
+     "line": "HIS.4.K2"
+    },
+    {
+     "point": "3:vikings-journeys-and-myths",
+     "types": [
+      "G3-235"
+     ],
+     "title": "Vikingerne: rejser, fund og myter",
+     "line": "HIS.4.K1 HIS.4.K2"
+    },
+    {
+     "point": "3:norse-and-greek-gods",
+     "types": [
+      "G3-236"
+     ],
+     "title": "De nordiske guder: Odin, Thor og Freja",
+     "line": "HIS.4.K3 KRI.3.K2"
+    },
+    {
+     "point": "3:jelling-stones",
+     "needs": "da-social-23",
+     "title": "Jellingstenene: Danmarks navn på en sten",
+     "line": "HIS.4.K1 HIS.4.K2 KRI.3.K3"
+    }
+   ]
+  },
+  {
+   "id": "da3-his-boern",
+   "slug": "boerns-liv-foer-3-klasse",
+   "title": "Børns liv for hundrede år siden",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Børns liv før i 3. klasse | Undervisningsforløb i historie",
+   "metaDescription": "Historie i 3. klasse: {L} lektioner over {W} uger om livet for hundrede år siden, skoleloven af 1814, børn i fabrikken, vaskedag og opfindelser.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:then-and-now",
+     "types": [
+      "G3-626"
+     ],
+     "title": "Livet for hundrede år siden",
+     "line": "HIS.4.K1"
+    },
+    {
+     "point": "3:school-act-1814",
+     "needs": "da-social-24",
+     "title": "Skoleloven 1814: Alle børn skal undervises",
+     "line": "HIS.4.K1"
+    },
+    {
+     "point": "3:child-labour-law",
+     "types": [
+      "G3-079"
+     ],
+     "title": "Børn i fabrikken: loven af 1873",
+     "line": "HIS.4.K1 SSF.3.K1"
+    },
+    {
+     "point": "3:washboard-to-machine",
+     "types": [
+      "G3-426"
+     ],
+     "title": "Vaskedag: fra vaskebræt til vaskemaskine",
+     "line": "HIS.4.K1 HIS.4.K2"
+    },
+    {
+     "point": "3:inventions",
+     "types": [
+      "G3-736"
+     ],
+     "title": "Opfindelser, der ændrede hverdagen",
+     "line": "HIS.4.K1 NT.4.K3"
+    },
+    {
+     "point": "3:emigration-to-america",
+     "types": [
+      "G3-041"
+     ],
+     "title": "Da danskerne rejste til Amerika",
+     "line": "HIS.4.K1 HIS.4.K3"
+    }
+   ]
+  },
+  {
+   "id": "da3-his-besaettelse",
+   "slug": "besaettelsen-og-minder-3-klasse",
+   "title": "Besættelsen, og hvordan vi husker",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Besættelsen i 3. klasse: 4. maj | Undervisningsforløb",
+   "metaDescription": "Historie i 3. klasse: {L} lektioner over {W} uger om Danmark 1940–1945, lys i vinduerne den 4. maj, mindesten, gadenavne og gamle billeder.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:war-and-liberation",
+     "types": [
+      "G3-078"
+     ],
+     "title": "Besat og befriet: Danmark 1940–1945",
+     "line": "HIS.4.K1 HIS.4.K3"
+    },
+    {
+     "point": "3:candles-in-the-window",
+     "needs": "da-social-25",
+     "title": "Lys i vinduerne: Hvordan bruger vi historien?",
+     "line": "HIS.4.K3 HIS.4.K2 HIS.4.K1"
+    },
+    {
+     "point": "3:what-our-place-remembers",
+     "types": [
+      "G3-201"
+     ],
+     "title": "Hvad husker stedet? Mindesten og gadenavne",
+     "line": "HIS.4.K3 HIS.4.K2"
+    },
+    {
+     "point": "3:pictures-then-and-now",
+     "types": [
+      "G3-010"
+     ],
+     "title": "Billeder fortæller: før og nu fra samme sted",
+     "line": "HIS.4.K2 BIL.3.K2"
+    },
+    {
+     "point": "3:photo-assignment",
+     "types": [
+      "G3-009"
+     ],
+     "title": "Fotoopgave: nært, langt fra og oppefra",
+     "line": "BIL.3.K1 BIL.3.K3"
+    }
+   ]
+  },
+  {
+   "id": "da3-sam-folkestyre",
+   "slug": "grundloven-og-folkestyret-3-klasse",
+   "title": "Grundloven og folkestyret",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Folkestyret i 3. klasse: Grundloven | Undervisningsforløb",
+   "metaDescription": "Demokrati i 3. klasse: {L} lektioner over {W} uger om grundloven af 1849, Folketinget, regeringen og kongen, byrådet, skat, foreninger og hvordan man stemmer.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:constitution-1849",
+     "needs": "da-social-26",
+     "title": "Grundloven 1849: Hvem måtte være med?",
+     "line": "HIS.4.K1 HIS.4.K3 SSF.3.K1"
+    },
+    {
+     "point": "3:riksdag-government-king",
+     "types": [
+      "G3-037"
+     ],
+     "title": "Folketinget, regeringen og kongen",
+     "line": "HIS.4.K1 NT.4.K4"
+    },
+    {
+     "point": "3:mayor-and-council",
+     "types": [
+      "G3-415"
+     ],
+     "title": "Byrådet og borgmesteren",
+     "line": "HIS.4.K1 SSF.3.K1"
+    },
+    {
+     "point": "3:ways-to-decide",
+     "types": [
+      "G3-709"
+     ],
+     "title": "Vi stemmer og tæller op",
+     "line": "HIS.4.K1 KRI.3.K1"
+    },
+    {
+     "point": "3:taxes-pay-together",
+     "types": [
+      "G3-038"
+     ],
+     "title": "Skat: Vi betaler sammen",
+     "line": "UJ.3.K3 SSF.3.K1"
+    },
+    {
+     "point": "3:nonprofits-civic-groups",
+     "types": [
+      "G3-898"
+     ],
+     "title": "Foreninger og frivilligt arbejde",
+     "line": "UJ.3.K3"
+    }
+   ]
+  },
+  {
+   "id": "da3-kri-historie",
+   "slug": "kristendommens-historie-i-danmark-3-klasse",
+   "title": "Da Danmark blev kristent",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Kristendom i 3. klasse: Danmark bliver kristent | Forløb",
+   "metaDescription": "Kristendommens historie i 3. klasse: {L} lektioner over {W} uger om Ansgar og Harald Blåtand, reformationen, kalkmalerier i kirken og Grundtvigs salmer.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:ansgar-and-harald",
+     "needs": "da-social-28",
+     "title": "Ansgar og Harald Blåtand: ny tro i Danmark",
+     "line": "KRI.3.K3 HIS.4.K1"
+    },
+    {
+     "point": "3:reformation-1536",
+     "needs": "da-social-29",
+     "title": "Reformationen: Luther, kirken og det danske sprog",
+     "line": "KRI.3.K3 HIS.4.K1"
+    },
+    {
+     "point": "3:church-wall-paintings",
+     "needs": "da-social-30",
+     "title": "Kalkmalerier: billedbogen på væggen",
+     "line": "KRI.3.K3 BIL.3.K2 KRI.3.K2"
+    },
+    {
+     "point": "3:grundtvig-hymns",
+     "needs": "da-social-31",
+     "title": "Grundtvig: sange, vi stadig synger",
+     "line": "KRI.3.K3 HIS.4.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-kri-bibel",
+   "slug": "bibelen-i-3-klasse",
+   "title": "Bibelen: tilgivelse, bøn og håb",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Bibelfortællinger i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Kristendom i 3. klasse: {L} lektioner over {W} uger om Adam og Eva, den fortabte søn, Fadervor sætning for sætning og påskens dage fra sorg til håb.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:adam-and-eve",
+     "needs": "da-social-32",
+     "title": "Adam og Eva i haven",
+     "line": "KRI.3.K2 KRI.3.K3"
+    },
+    {
+     "point": "3:good-samaritan",
+     "types": [
+      "G3-043"
+     ],
+     "title": "Den fortabte søn",
+     "line": "KRI.3.K2 KRI.3.K1"
+    },
+    {
+     "point": "3:lords-prayer",
+     "needs": "da-social-33",
+     "title": "Fadervor: sætning for sætning",
+     "line": "KRI.3.K3 KRI.3.K1"
+    },
+    {
+     "point": "3:easter-days",
+     "needs": "da-social-34",
+     "title": "Påskens dage: fra sorg til håb",
+     "line": "KRI.3.K2 KRI.3.K3"
+    }
+   ]
+  },
+  {
+   "id": "da3-kri-filosofi",
+   "slug": "filosofi-og-etik-3-klasse",
+   "title": "Store spørgsmål, dilemmaer og tro",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Filosofi i 3. klasse: Dilemmaer | Undervisningsforløb",
+   "metaDescription": "Livsfilosofi og etik i 3. klasse: {L} lektioner over {W} uger med dilemmaer, gode begrundelser, menneskers værd og tre religioner side om side.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:dilemma-cards",
+     "types": [
+      "G3-044"
+     ],
+     "title": "Dilemma: Hvad ville du have gjort?",
+     "line": "KRI.3.K1"
+    },
+    {
+     "point": "3:claim-and-reason",
+     "types": [
+      "G3-192"
+     ],
+     "title": "Påstand og begrundelse: Hvad overbeviser?",
+     "line": "KRI.3.K1"
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "types": [
+      "G3-789"
+     ],
+     "title": "To meninger om den samme sag",
+     "line": "KRI.3.K1"
+    },
+    {
+     "point": "3:human-dignity",
+     "types": [
+      "G3-100"
+     ],
+     "title": "Alle mennesker er lige meget værd",
+     "line": "KRI.3.K1 KRI.3.K3"
+    },
+    {
+     "point": "3:childrens-rights",
+     "types": [
+      "G3-708"
+     ],
+     "title": "Børn har rettigheder: Hvad betyder det i praksis?",
+     "line": "SSF.3.K1 HIS.4.K1"
+    },
+    {
+     "point": "3:three-religions-together",
+     "types": [
+      "G3-191"
+     ],
+     "title": "Jødedom, kristendom og islam: Hvad har de fælles?",
+     "line": "KRI.3.K1 KRI.3.K2"
+    },
+    {
+     "point": "3:festivals-religions",
+     "types": [
+      "G3-710"
+     ],
+     "title": "Højtider hos vores klassekammerater",
+     "line": "KRI.3.K1 KRI.3.K3"
+    }
+   ]
+  },
+  {
+   "id": "da3-sam-krop",
+   "slug": "krop-graenser-og-net-3-klasse",
+   "title": "Krop, grænser og livet på nettet",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Seksualundervisning i 3. klasse: Krop | Forløb til uge 6",
+   "metaDescription": "Sundheds- og seksualundervisning i 3. klasse: {L} lektioner over {W} uger om nyt liv, grænser, hemmeligheder, mobning, retoucherede billeder og privatliv på nettet.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:new-life",
+     "types": [
+      "G3-087"
+     ],
+     "title": "Et nyt liv: fra befrugtet æg til baby",
+     "line": "SSF.3.K2"
+    },
+    {
+     "point": "3:alike-and-different",
+     "types": [
+      "G3-088"
+     ],
+     "title": "Pige, dreng eller bare mig? Det meste er ens",
+     "line": "SSF.3.K2"
+    },
+    {
+     "point": "3:boundaries",
+     "types": [
+      "G3-815"
+     ],
+     "title": "Mine grænser og dine",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "3:good-and-bad-secrets",
+     "types": [
+      "G3-728"
+     ],
+     "title": "Gode og dårlige hemmeligheder",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "3:who-can-help",
+     "types": [
+      "G3-608"
+     ],
+     "title": "Vold er aldrig barnets skyld",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ],
+     "title": "Mobning i skolen og på nettet: Hvad gør vi?",
+     "line": "SSF.3.K1"
+    },
+    {
+     "point": "3:beauty-ideals",
+     "types": [
+      "G3-902"
+     ],
+     "title": "Er billedet retoucheret? Kroppe i reklamer",
+     "line": "SSF.3.K2 BIL.3.K2"
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-882"
+     ],
+     "title": "Privatliv: Hvad deler jeg på nettet?",
+     "line": "SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-sam-trafik",
+   "slug": "cykel-og-foerstehjaelp-3-klasse",
+   "title": "På cykel i trafikken og førstehjælp",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Cykel og førstehjælp i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Færdselslære og førstehjælp i 3. klasse: {L} lektioner over {W} uger om en sikker cykel, tavler, blinde vinkler, små skader, stabilt sideleje og hjælp ved vandet.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:safe-bicycle",
+     "types": [
+      "G3-731"
+     ],
+     "title": "Er cyklen i orden? Tjek den selv",
+     "line": "FAE.3.K1"
+    },
+    {
+     "point": "3:cycling-signs-and-rules",
+     "types": [
+      "G3-214"
+     ],
+     "title": "Cykeltavler og regler",
+     "line": "FAE.3.K1"
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "types": [
+      "G3-732"
+     ],
+     "title": "Farer i trafikken: den blinde vinkel",
+     "line": "FAE.3.K1"
+    },
+    {
+     "point": "3:first-aid-small-injuries",
+     "types": [
+      "G3-887"
+     ],
+     "title": "Små skader: Hvad hjælper?",
+     "line": "FAE.3.K2"
+    },
+    {
+     "point": "3:recovery-position",
+     "needs": "da-social-35",
+     "title": "Stabilt sideleje: Vi øver med en voksen",
+     "line": "FAE.3.K2"
+    },
+    {
+     "point": "3:emergency-at-the-water",
+     "types": [
+      "G3-031"
+     ],
+     "title": "Hjælp ved vandet: forlæng armen",
+     "line": "FAE.3.K2"
+    },
+    {
+     "point": "3:fire-escape-plan",
+     "types": [
+      "G3-607"
+     ],
+     "title": "Hvis det brænder: ud, og ring 1-1-2",
+     "line": "FAE.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da3-sam-job",
+   "slug": "job-penge-og-fremtid-3-klasse",
+   "title": "Job, penge og drømme om fremtiden",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Uddannelse og job i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Uddannelse og job i 3. klasse: {L} lektioner over {W} uger om job for alle, håndværk og fabrik, budget, bæredygtige køb, et godt arbejde og elevens egne drømme.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:jobs-for-everyone",
+     "types": [
+      "G3-429"
+     ],
+     "title": "Job for alle: Hvem kan blive hvad?",
+     "line": "UJ.3.K1 UJ.3.K2"
+    },
+    {
+     "point": "3:craft-to-factory",
+     "types": [
+      "G3-427"
+     ],
+     "title": "Håndværk og fabrik: Sådan bliver tøj til",
+     "line": "UJ.3.K3 HIS.4.K1"
+    },
+    {
+     "point": "3:budget",
+     "types": [
+      "G3-894"
+     ],
+     "title": "Lommepenge, opsparing og et lille budget",
+     "line": "UJ.3.K1 UJ.3.K3"
+    },
+    {
+     "point": "3:sustainable-shopping",
+     "types": [
+      "G3-901"
+     ],
+     "title": "Køb med omtanke",
+     "line": "UJ.3.K1 NT.4.K3"
+    },
+    {
+     "point": "3:good-working-day",
+     "needs": "da-social-36",
+     "title": "En god arbejdsdag: tid, løn og sikkerhed",
+     "line": "UJ.3.K3"
+    },
+    {
+     "point": "3:my-future-goal",
+     "needs": "da-social-37",
+     "title": "Det vil jeg gerne: mål, vej og fordi",
+     "line": "UJ.3.K1 UJ.3.K2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "da3-his-spor",
+   "da3-his-oldtid",
+   "da3-his-vikinger",
+   "da3-his-boern",
+   "da3-his-besaettelse",
+   "da3-sam-folkestyre",
+   "da3-kri-historie",
+   "da3-kri-bibel",
+   "da3-kri-filosofi",
+   "da3-sam-krop",
+   "da3-sam-trafik",
+   "da3-sam-job"
+  ]
+ },
+ "held": [
+  {
+   "unit": "da3-sam-folkestyre",
+   "why": "waits for a reader from Greenland and a reader from the Faroe Islands",
+   "points": [
+    {
+     "point": "3:kingdom-greenland-faroe",
+     "needs": "da-social-27",
+     "title": "Ét kongerige: Danmark, Grønland og Færøerne",
+     "line": "HIS.4.K1 NT.4.K2"
+    }
+   ]
+  }
+ ]
+}

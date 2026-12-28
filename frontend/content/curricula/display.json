@@ -656,6 +656,26 @@
     "bncc-arte": {
      "short": "BNCC",
      "show": "code"
+    },
+    "bncc-educacao-infantil-bem-pequenas": {
+     "short": "BNCC",
+     "show": "code"
+    },
+    "bncc-educacao-fisica": {
+     "short": "BNCC",
+     "show": "code"
+    },
+    "bncc-ensino-religioso": {
+     "short": "BNCC",
+     "show": "code"
+    },
+    "bncc-computacao-educacao-infantil": {
+     "short": "BNCC Computação",
+     "show": "code"
+    },
+    "bncc-computacao": {
+     "short": "BNCC Computação",
+     "show": "code"
     }
    }
   },

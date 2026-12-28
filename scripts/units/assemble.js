@@ -200,19 +200,21 @@ function assemble(loc, opt = {}) {
     // unit, so an åk 1 lesson showed a förskoleklass area as its own objective (native review of Stage F-4 sv).
     const span = (g) => { if (loc === 'it' && g === 'P') g = 'P-K'; const xs = String(g || '').split('-').map((x) => YEARS.indexOf(YEAR_NAMES[x] || x)); return xs.length && xs.every((x) => x >= 0) ? [Math.min(...xs), Math.max(...xs)] : null; };
     const unitYear = YEARS.indexOf(String(d.grade));
-    const relIn = (r) => { if (r.rel !== 'teaches') return r.rel; const s = span(r.grade); if (!s || unitYear < 0) return 'teaches'; return s[1] < unitYear ? 'reviews' : s[0] > unitYear ? 'ahead' : 'teaches'; };
+    const relIn = (r) => { if (r.rel !== 'teaches') return r.rel; const s = span(gradeOf(r)); if (!s || unitYear < 0) return 'teaches'; return s[1] < unitYear ? 'reviews' : s[0] > unitYear ? 'ahead' : 'teaches'; };
     const RANK = { teaches: 0, reviews: 1, ahead: 2, prepares: 3, extends: 4 };
     // A row that only prepares for or extends an objective two or more years away is not shown (a Grade 4 code on a
     // Kindergarten lesson reads as a mistake). A lesson may also NAME the objectives its own pages teach (`standards`:
     // ids of the point's crosswalk rows), because a point is wider than the two or three pages one lesson hands out.
-    const far = (r) => { if (r.rel === 'teaches') return false; const sp = span(r.grade); return !!sp && unitYear >= 0 && (sp[0] - unitYear >= 2 || unitYear - sp[1] >= 2); };
+    // Brazil: EI03 (and the computing of educação infantil) is written for 4 AND 5 years, the preschool years and our K year; EI02 stays with the three-year-olds
+    const gradeOf = (r) => { const n = loc === 'pt' && r.grade === 'P' ? nodeById.get(r.id) : null; return n && (n.f === 'bncc-educacao-infantil' || n.f === 'bncc-computacao-educacao-infantil') ? 'P-K' : r.grade; };
+    const far = (r) => { if (r.rel === 'teaches') return false; const sp = span(gradeOf(r)); return !!sp && unitYear >= 0 && (sp[0] - unitYear >= 2 || unitYear - sp[1] >= 2); };
     // `standardsRel`: where a point of an earlier year is taught by a unit of a later one, the row that only
     // "prepares" for the later objective is, in THIS lesson, taught (the lesson says so; the registry row stays)
     if (L.standardsRel) for (const [id, rel] of Object.entries(L.standardsRel)) if (!['teaches', 'reviews', 'prepares', 'extends'].includes(rel) || !(L.standards || []).includes(id)) bad(lw + ': standardsRel ' + id + ' → ' + rel);
     if (L.standards) for (const id of L.standards) if (!(e.rows || []).some((r) => r.id === id)) bad(lw + ': ' + id + ' is not an objective of this teaching point in the registry');
     // (2026-12-14) a preschool objective (grade P: Head Start ELOF, BNCC educação infantil) is shown only in a preschool
     // unit: on a kindergarten lesson "reviews Head Start ELOF P-MATH 8" is noise beside the school standard it teaches
-    const preschoolOnly = (r) => { if (r.theme && unitYear !== 0) return false; const sp = span(r.grade); return !(sp && sp[1] === 0 && unitYear !== 0 && !(loc === 'es' && unitYear === 1)); };   // Mexico: the three years of preescolar are one fase, the third may look back
+    const preschoolOnly = (r) => { if (r.theme && unitYear !== 0) return false; const sp = span(gradeOf(r)); return !(sp && sp[1] === 0 && unitYear !== 0 && !(loc === 'es' && unitYear === 1)); };   // Mexico: the three years of preescolar are one fase, the third may look back
     const rows = (e.rows || []).filter((r) => !nodeById.has(r.id) || holds(reg, nodeById.get(r.id).f, d.grade)).filter(preschoolOnly).filter((r) => (L.standards ? L.standards.includes(r.id) : !far(r))).map((r) => Object.assign({}, r, { shown: (L.standardsRel && L.standardsRel[r.id]) || relIn(r) })).sort((a, b) => RANK[a.shown] - RANK[b.shown]).slice(0, 3);
     return rows.filter((r) => nodeById.has(r.id)).map((r) => { const s = shown(registry, nodeById.get(r.id)); return { rel: r.shown, framework: s.framework, code: s.code, title: (L.headings && L.headings[r.id]) || s.titles[s.titles.length - 1] || null, ...(L.goal ? { goal: L.goal } : {}) }; })
       // two rows that read the same (two objectives under one heading, in a registry without codes) are shown once

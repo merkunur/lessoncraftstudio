@@ -121,6 +121,91 @@
    "ids": "the BNCC's own alphanumeric codes",
    "citation": "BRASIL. Ministério da Educação. Base Nacional Comum Curricular. Brasília, 2018.",
    "checkedAgainstPdf": "26 objectives read, each from its own column under its code; the codes of every group run without a gap; every wording ends as a sentence"
+  },
+  {
+   "key": "bncc-educacao-infantil-bem-pequenas",
+   "short": "BNCC",
+   "subject": "preschool",
+   "title": "Base Nacional Comum Curricular (Educação Infantil e Ensino Fundamental)",
+   "publisher": "Ministério da Educação (Brasil)",
+   "year": "2018",
+   "officialDocument": "https://cdn.mec.gov.br/basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+   "readFrom": "https://cdn.mec.gov.br/basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "ad623d7b33986a4e87e1441a4e675064cd30db3650b86a75caefa476e802272b",
+   "version": "the final version published by the Ministry (file BNCC_EI_EF_110518_versaofinal_site.pdf)",
+   "band": "crianças bem pequenas (1 ano e 7 meses a 3 anos e 11 meses): P, the 3-year-olds",
+   "ids": "the BNCC's own alphanumeric codes",
+   "citation": "BRASIL. Ministério da Educação. Base Nacional Comum Curricular. Brasília, 2018.",
+   "checkedAgainstPdf": "32 objectives read, each from its own column under its code; the codes of every group run without a gap; every wording ends as a sentence, holds no trace of a broken line and stands in one piece after its code in a second reading of the PDF"
+  },
+  {
+   "key": "bncc-educacao-fisica",
+   "short": "BNCC",
+   "subject": "pe",
+   "title": "Base Nacional Comum Curricular (Educação Infantil e Ensino Fundamental)",
+   "publisher": "Ministério da Educação (Brasil)",
+   "year": "2018",
+   "officialDocument": "https://cdn.mec.gov.br/basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+   "readFrom": "https://cdn.mec.gov.br/basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "ad623d7b33986a4e87e1441a4e675064cd30db3650b86a75caefa476e802272b",
+   "version": "the final version published by the Ministry (file BNCC_EI_EF_110518_versaofinal_site.pdf)",
+   "band": "the blocks 1-2 and 3-5 the code names",
+   "ids": "the BNCC's own alphanumeric codes",
+   "citation": "BRASIL. Ministério da Educação. Base Nacional Comum Curricular. Brasília, 2018.",
+   "checkedAgainstPdf": "27 objectives read, each from its own column under its code; the codes of every group run without a gap; every wording ends as a sentence, holds no trace of a broken line and stands in one piece after its code in a second reading of the PDF"
+  },
+  {
+   "key": "bncc-ensino-religioso",
+   "short": "BNCC",
+   "subject": "social",
+   "title": "Base Nacional Comum Curricular (Educação Infantil e Ensino Fundamental)",
+   "publisher": "Ministério da Educação (Brasil)",
+   "year": "2018",
+   "officialDocument": "https://cdn.mec.gov.br/basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+   "readFrom": "https://cdn.mec.gov.br/basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "ad623d7b33986a4e87e1441a4e675064cd30db3650b86a75caefa476e802272b",
+   "version": "the final version published by the Ministry (file BNCC_EI_EF_110518_versaofinal_site.pdf)",
+   "band": "single years 1 to 5",
+   "ids": "the BNCC's own alphanumeric codes",
+   "citation": "BRASIL. Ministério da Educação. Base Nacional Comum Curricular. Brasília, 2018.",
+   "checkedAgainstPdf": "33 objectives read, each from its own column under its code; the codes of every group run without a gap; every wording ends as a sentence, holds no trace of a broken line and stands in one piece after its code in a second reading of the PDF"
+  },
+  {
+   "key": "bncc-computacao-educacao-infantil",
+   "short": "BNCC Computação",
+   "subject": "preschool",
+   "title": "Computação na Educação Básica: complemento à Base Nacional Comum Curricular",
+   "publisher": "Conselho Nacional de Educação / Ministério da Educação (Brasil)",
+   "year": "2022",
+   "officialDocument": "https://basenacionalcomum.mec.gov.br/images/historico/anexo_parecer_cneceb_n_2_2022_bncc_computacao.pdf",
+   "readFrom": "https://web.archive.org/web/20250518195405id_/https://basenacionalcomum.mec.gov.br/images/historico/anexo_parecer_cneceb_n_2_2022_bncc_computacao.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "60aab0b192acf867bc582dc06678cd8f3bc597e8f1b65256fc7bf04190bb793d",
+   "version": "annex of Parecer CNE/CEB 2/2022 and of Resolução CNE/CEB 1/2022 (DOU 6 October 2022); to be taught from 2026 on (Resolução CNE/CEB 2/2025, art. 36)",
+   "band": "crianças pequenas (4 anos a 5 anos e 11 meses): P",
+   "ids": "the codes of the annex; `domain` = its eixo",
+   "citation": "BRASIL. Conselho Nacional de Educação. Câmara de Educação Básica. Resolução CNE/CEB nº 1, de 4 de outubro de 2022: normas sobre Computação na Educação Básica, complemento à BNCC. Brasília, 2022.",
+   "checkedAgainstPdf": "11 objectives read, each from its own column under its code; the codes of every group run without a gap; every wording ends as a sentence, holds no trace of a broken line and stands in one piece after its code in a second reading of the PDF"
+  },
+  {
+   "key": "bncc-computacao",
+   "short": "BNCC Computação",
+   "subject": "science",
+   "title": "Computação na Educação Básica: complemento à Base Nacional Comum Curricular",
+   "publisher": "Conselho Nacional de Educação / Ministério da Educação (Brasil)",
+   "year": "2022",
+   "officialDocument": "https://basenacionalcomum.mec.gov.br/images/historico/anexo_parecer_cneceb_n_2_2022_bncc_computacao.pdf",
+   "readFrom": "https://web.archive.org/web/20250518195405id_/https://basenacionalcomum.mec.gov.br/images/historico/anexo_parecer_cneceb_n_2_2022_bncc_computacao.pdf",
+   "accessed": "2026-12-28",
+   "sha256": "60aab0b192acf867bc582dc06678cd8f3bc597e8f1b65256fc7bf04190bb793d",
+   "version": "annex of Parecer CNE/CEB 2/2022 and of Resolução CNE/CEB 1/2022 (DOU 6 October 2022); to be taught from 2026 on (Resolução CNE/CEB 2/2025, art. 36)",
+   "band": "single years 1 to 5, and the block 1-5 (EF15CO: the same content ordered for the stage as a whole)",
+   "ids": "the codes of the annex; `domain` = its eixo",
+   "citation": "BRASIL. Conselho Nacional de Educação. Câmara de Educação Básica. Resolução CNE/CEB nº 1, de 4 de outubro de 2022: normas sobre Computação na Educação Básica, complemento à BNCC. Brasília, 2022.",
+   "checkedAgainstPdf": "50 objectives read, each from its own column under its code; the codes of every group run without a gap; every wording ends as a sentence, holds no trace of a broken line and stands in one piece after its code in a second reading of the PDF"
   }
  ],
  "nodes": [
@@ -486,7 +571,7 @@
    "kind": "standard",
    "grade": "1",
    "parent": "EF01LP",
-   "text": "Planejar e produzir, em colaboração com os colegas e com a ajuda do professor, listas, agendas, calendários, avisos, convites, receitas, instruções de montagem e legendas para álbuns, fotos ou ilustrações (digitais ou impressos), dentre outros gêneros do campo da vida cotidiana, considerando a situação comunicativa e o tema/assunto/ finalidade do texto."
+   "text": "Planejar e produzir, em colaboração com os colegas e com a ajuda do professor, listas, agendas, calendários, avisos, convites, receitas, instruções de montagem e legendas para álbuns, fotos ou ilustrações (digitais ou impressos), dentre outros gêneros do campo da vida cotidiana, considerando a situação comunicativa e o tema/assunto/finalidade do texto."
   },
   {
    "id": "EF01LP18",
@@ -1201,7 +1286,7 @@
    "kind": "standard",
    "grade": "2",
    "parent": "EF02LP",
-   "text": "Planejar e produzir, em colaboração com os colegas e com a ajuda do professor, relatos de experimentos, registros de observação, entrevistas, dentre outros gêneros do campo investigativo, que possam ser repassados oralmente por meio de ferramentas digitais, em áudio ou vídeo, considerando a situação comunicativa e o tema/assunto/ finalidade do texto."
+   "text": "Planejar e produzir, em colaboração com os colegas e com a ajuda do professor, relatos de experimentos, registros de observação, entrevistas, dentre outros gêneros do campo investigativo, que possam ser repassados oralmente por meio de ferramentas digitais, em áudio ou vídeo, considerando a situação comunicativa e o tema/assunto/finalidade do texto."
   },
   {
    "id": "EF02LP25",
@@ -1812,7 +1897,7 @@
    "kind": "standard",
    "grade": "3",
    "parent": "EF03LP",
-   "text": "Ler e compreender, com autonomia, textos injuntivos instrucionais (receitas, instruções de montagem etc.), com a estrutura própria desses textos (verbos imperativos, indicação de passos a ser seguidos) e mesclando palavras, imagens e recursos gráfico- visuais, considerando a situação comunicativa e o tema/assunto do texto."
+   "text": "Ler e compreender, com autonomia, textos injuntivos instrucionais (receitas, instruções de montagem etc.), com a estrutura própria desses textos (verbos imperativos, indicação de passos a ser seguidos) e mesclando palavras, imagens e recursos gráfico-visuais, considerando a situação comunicativa e o tema/assunto do texto."
   },
   {
    "id": "EF03LP12",
@@ -1836,7 +1921,7 @@
    "kind": "standard",
    "grade": "3",
    "parent": "EF03LP",
-   "text": "Planejar e produzir textos injuntivos instrucionais, com a estrutura própria desses textos (verbos imperativos, indicação de passos a ser seguidos) e mesclando palavras, imagens e recursos gráfico-visuais, considerando a situação comunicativa e o tema/ assunto do texto."
+   "text": "Planejar e produzir textos injuntivos instrucionais, com a estrutura própria desses textos (verbos imperativos, indicação de passos a ser seguidos) e mesclando palavras, imagens e recursos gráfico-visuais, considerando a situação comunicativa e o tema/assunto do texto."
   },
   {
    "id": "EF03LP15",
@@ -1900,7 +1985,7 @@
    "kind": "standard",
    "grade": "3",
    "parent": "EF03LP",
-   "text": "Planejar e produzir, em colaboração com os colegas, telejornal para público infantil com algumas notícias e textos de campanhas que possam ser repassados oralmente ou em meio digital, em áudio ou vídeo, considerando a situação comunicativa, a organização específica da fala nesses gêneros e o tema/assunto/ finalidade dos textos."
+   "text": "Planejar e produzir, em colaboração com os colegas, telejornal para público infantil com algumas notícias e textos de campanhas que possam ser repassados oralmente ou em meio digital, em áudio ou vídeo, considerando a situação comunicativa, a organização específica da fala nesses gêneros e o tema/assunto/finalidade dos textos."
   },
   {
    "id": "EF03LP23",
@@ -2337,7 +2422,7 @@
    "kind": "standard",
    "grade": "4",
    "parent": "EF04GE",
-   "text": "Descrever e discutir o processo de produção (transformação de matérias- primas), circulação e consumo de diferentes produtos."
+   "text": "Descrever e discutir o processo de produção (transformação de matérias-primas), circulação e consumo de diferentes produtos."
   },
   {
    "id": "EF04GE09",
@@ -2471,7 +2556,7 @@
    "kind": "standard",
    "grade": "4",
    "parent": "EF04LP",
-   "text": "Grafar palavras utilizando regras de correspondência fonema- -grafema regulares diretas e contextuais."
+   "text": "Grafar palavras utilizando regras de correspondência fonema-grafema regulares diretas e contextuais."
   },
   {
    "id": "EF04LP02",
@@ -2567,7 +2652,7 @@
    "kind": "standard",
    "grade": "4",
    "parent": "EF04LP",
-   "text": "Identificar e reproduzir, em textos injuntivos instrucionais (instruções de jogos digitais ou impressos), a formatação própria desses textos (verbos imperativos, indicação de passos a ser seguidos) e formato específico dos textos orais ou escritos desses gêneros (lista/ apresentação de materiais e instruções/passos de jogo)."
+   "text": "Identificar e reproduzir, em textos injuntivos instrucionais (instruções de jogos digitais ou impressos), a formatação própria desses textos (verbos imperativos, indicação de passos a ser seguidos) e formato específico dos textos orais ou escritos desses gêneros (lista/apresentação de materiais e instruções/passos de jogo)."
   },
   {
    "id": "EF04LP14",
@@ -2615,7 +2700,7 @@
    "kind": "standard",
    "grade": "4",
    "parent": "EF04LP",
-   "text": "Ler e compreender textos expositivos de divulgação científica para crianças, considerando a situação comunicativa e o tema/ assunto do texto."
+   "text": "Ler e compreender textos expositivos de divulgação científica para crianças, considerando a situação comunicativa e o tema/assunto do texto."
   },
   {
    "id": "EF04LP20",
@@ -2639,7 +2724,7 @@
    "kind": "standard",
    "grade": "4",
    "parent": "EF04LP",
-   "text": "Planejar e produzir, com certa autonomia, verbetes de enciclopédia infantil, digitais ou impressos, considerando a situação comunicativa e o tema/ assunto/finalidade do texto."
+   "text": "Planejar e produzir, com certa autonomia, verbetes de enciclopédia infantil, digitais ou impressos, considerando a situação comunicativa e o tema/assunto/finalidade do texto."
   },
   {
    "id": "EF04LP23",
@@ -2647,7 +2732,7 @@
    "kind": "standard",
    "grade": "4",
    "parent": "EF04LP",
-   "text": "Identificar e reproduzir, em verbetes de enciclopédia infantil, digitais ou impressos, a formatação e diagramação específica desse gênero (título do verbete, definição, detalhamento, curiosidades), considerando a situação comunicativa e o tema/ assunto/finalidade do texto."
+   "text": "Identificar e reproduzir, em verbetes de enciclopédia infantil, digitais ou impressos, a formatação e diagramação específica desse gênero (título do verbete, definição, detalhamento, curiosidades), considerando a situação comunicativa e o tema/assunto/finalidade do texto."
   },
   {
    "id": "EF04LP24",
@@ -3226,7 +3311,7 @@
    "kind": "standard",
    "grade": "5",
    "parent": "EF05LP",
-   "text": "Grafar palavras utilizando regras de correspondência fonema- -grafema regulares, contextuais e morfológicas e palavras de uso frequente com correspondências irregulares."
+   "text": "Grafar palavras utilizando regras de correspondência fonema-grafema regulares, contextuais e morfológicas e palavras de uso frequente com correspondências irregulares."
   },
   {
    "id": "EF05LP02",
@@ -3362,7 +3447,7 @@
    "kind": "standard",
    "grade": "5",
    "parent": "EF05LP",
-   "text": "Roteirizar, produzir e editar vídeo para vlogs argumentativos sobre produtos de mídia para público infantil (filmes, desenhos animados, HQs, games etc.), com base em conhecimentos sobre os mesmos, de acordo com as convenções do gênero e considerando a situação comunicativa e o tema/ assunto/finalidade do texto."
+   "text": "Roteirizar, produzir e editar vídeo para vlogs argumentativos sobre produtos de mídia para público infantil (filmes, desenhos animados, HQs, games etc.), com base em conhecimentos sobre os mesmos, de acordo com as convenções do gênero e considerando a situação comunicativa e o tema/assunto/finalidade do texto."
   },
   {
    "id": "EF05LP19",
@@ -3752,7 +3837,7 @@
    "kind": "standard",
    "grade": "1-2",
    "parent": "EF12LP",
-   "text": "Escrever, em colaboração com os colegas e com a ajuda do professor, slogans, anúncios publicitários e textos de campanhas de conscientização destinados ao público infantil, dentre outros gêneros do campo publicitário, considerando a situação comunicativa e o tema/ assunto/finalidade do texto."
+   "text": "Escrever, em colaboração com os colegas e com a ajuda do professor, slogans, anúncios publicitários e textos de campanhas de conscientização destinados ao público infantil, dentre outros gêneros do campo publicitário, considerando a situação comunicativa e o tema/assunto/finalidade do texto."
   },
   {
    "id": "EF12LP13",
@@ -4729,6 +4814,1424 @@
    "grade": "P",
    "parent": "EI03TS",
    "text": "Reconhecer as qualidades do som (intensidade, duração, altura e timbre), utilizando-as em suas produções sonoras e ao ouvir músicas e sons."
+  },
+  {
+   "id": "EF01CO",
+   "f": "bncc-computacao",
+   "kind": "area",
+   "grade": "1",
+   "text": "Computação, 1º ano"
+  },
+  {
+   "id": "EF01CO01",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01CO",
+   "domain": "Pensamento Computacional",
+   "text": "Organizar objetos físicos ou digitais considerando diferentes características para esta organização, explicitando semelhanças (padrões) e diferenças."
+  },
+  {
+   "id": "EF01CO02",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01CO",
+   "domain": "Pensamento Computacional",
+   "text": "Identificar e seguir sequências de passos aplicados no dia a dia para resolver problemas."
+  },
+  {
+   "id": "EF01CO03",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01CO",
+   "domain": "Pensamento Computacional",
+   "text": "Reorganizar e criar sequências de passos em meios físicos ou digitais, relacionando essas sequências à palavra ‘Algoritmos’."
+  },
+  {
+   "id": "EF01CO04",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01CO",
+   "domain": "Mundo Digital",
+   "text": "Reconhecer o que é a informação, que ela pode ser armazenada, transmitida como mensagem por diversos meios e descrita em várias linguagens."
+  },
+  {
+   "id": "EF01CO05",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01CO",
+   "domain": "Mundo Digital",
+   "text": "Representar informação usando diferentes codificações."
+  },
+  {
+   "id": "EF01CO06",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01CO",
+   "domain": "Cultura Digital",
+   "text": "Reconhecer e explorar artefatos computacionais voltados a atender necessidades pessoais ou coletivas."
+  },
+  {
+   "id": "EF01CO07",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01CO",
+   "domain": "Cultura Digital",
+   "text": "Conhecer as possibilidades de uso seguro das tecnologias computacionais para proteção dos dados pessoais e para garantir a própria segurança."
+  },
+  {
+   "id": "EF01ER",
+   "f": "bncc-ensino-religioso",
+   "kind": "area",
+   "grade": "1",
+   "text": "ENSINO RELIGIOSO, 1º ano"
+  },
+  {
+   "id": "EF01ER01",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01ER",
+   "text": "Identificar e acolher as semelhanças e diferenças entre o eu, o outro e o nós."
+  },
+  {
+   "id": "EF01ER02",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01ER",
+   "text": "Reconhecer que o seu nome e o das demais pessoas os identificam e os diferenciam."
+  },
+  {
+   "id": "EF01ER03",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01ER",
+   "text": "Reconhecer e respeitar as características físicas e subjetivas de cada um."
+  },
+  {
+   "id": "EF01ER04",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01ER",
+   "text": "Valorizar a diversidade de formas de vida."
+  },
+  {
+   "id": "EF01ER05",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01ER",
+   "text": "Identificar e acolher sentimentos, lembranças, memórias e saberes de cada um."
+  },
+  {
+   "id": "EF01ER06",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "1",
+   "parent": "EF01ER",
+   "text": "Identificar as diferentes formas pelas quais as pessoas manifestam sentimentos, ideias, memórias, gostos e crenças em diferentes espaços."
+  },
+  {
+   "id": "EF02CO",
+   "f": "bncc-computacao",
+   "kind": "area",
+   "grade": "2",
+   "text": "Computação, 2º ano"
+  },
+  {
+   "id": "EF02CO01",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02CO",
+   "domain": "Pensamento Computacional",
+   "text": "Criar e comparar modelos (representações) de objetos, identificando padrões e atributos essenciais."
+  },
+  {
+   "id": "EF02CO02",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02CO",
+   "domain": "Pensamento Computacional",
+   "text": "Criar e simular algoritmos representados em linguagem oral, escrita ou pictográfica, construídos como sequências com repetições simples (iterações definidas) com base em instruções preestabelecidas ou criadas, analisando como a precisão da instrução impacta na execução do algoritmo."
+  },
+  {
+   "id": "EF02CO03",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02CO",
+   "domain": "Mundo Digital",
+   "text": "Identificar que máquinas diferentes executam conjuntos próprios de instruções e que podem ser usadas para definir algoritmos."
+  },
+  {
+   "id": "EF02CO04",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02CO",
+   "domain": "Mundo Digital",
+   "text": "Diferenciar componentes físicos (hardware) e programas que fornecem as instruções (software) para o hardware."
+  },
+  {
+   "id": "EF02CO05",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02CO",
+   "domain": "Cultura Digital",
+   "text": "Reconhecer as características e usos das tecnologias computacionais no cotidiano dentro e fora da escola."
+  },
+  {
+   "id": "EF02CO06",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02CO",
+   "domain": "Cultura Digital",
+   "text": "Reconhecer os cuidados com a segurança no uso de dispositivos computacionais."
+  },
+  {
+   "id": "EF02ER",
+   "f": "bncc-ensino-religioso",
+   "kind": "area",
+   "grade": "2",
+   "text": "ENSINO RELIGIOSO, 2º ano"
+  },
+  {
+   "id": "EF02ER01",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02ER",
+   "text": "Reconhecer os diferentes espaços de convivência."
+  },
+  {
+   "id": "EF02ER02",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02ER",
+   "text": "Identificar costumes, crenças e formas diversas de viver em variados ambientes de convivência."
+  },
+  {
+   "id": "EF02ER03",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02ER",
+   "text": "Identificar as diferentes formas de registro das memórias pessoais, familiares e escolares (fotos, músicas, narrativas, álbuns...)."
+  },
+  {
+   "id": "EF02ER04",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02ER",
+   "text": "Identificar os símbolos presentes nos variados espaços de convivência."
+  },
+  {
+   "id": "EF02ER05",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02ER",
+   "text": "Identificar, distinguir e respeitar símbolos religiosos de distintas manifestações, tradições e instituições religiosas."
+  },
+  {
+   "id": "EF02ER06",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02ER",
+   "text": "Exemplificar alimentos considerados sagrados por diferentes culturas, tradições e expressões religiosas."
+  },
+  {
+   "id": "EF02ER07",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "2",
+   "parent": "EF02ER",
+   "text": "Identificar significados atribuídos a alimentos em diferentes manifestações e tradições religiosas."
+  },
+  {
+   "id": "EF03CO",
+   "f": "bncc-computacao",
+   "kind": "area",
+   "grade": "3",
+   "text": "Computação, 3º ano"
+  },
+  {
+   "id": "EF03CO01",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03CO",
+   "domain": "Pensamento Computacional",
+   "text": "Associar os valores 'verdadeiro' e 'falso' a sentenças lógicas que dizem respeito a situações do dia a dia, fazendo uso de termos que indicam negação."
+  },
+  {
+   "id": "EF03CO02",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03CO",
+   "domain": "Pensamento Computacional",
+   "text": "Criar e simular algoritmos representados em linguagem oral, escrita ou pictográfica, que incluam sequências e repetições simples com condição (iterações indefinidas), para resolver problemas de forma independente e em colaboração."
+  },
+  {
+   "id": "EF03CO03",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03CO",
+   "domain": "Pensamento Computacional",
+   "text": "Aplicar a estratégia de decomposição para resolver problemas complexos, dividindo esse problema em partes menores, resolvendo-as e combinando suas soluções."
+  },
+  {
+   "id": "EF03CO04",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03CO",
+   "domain": "Mundo Digital",
+   "text": "Relacionar o conceito de informação com o de dado."
+  },
+  {
+   "id": "EF03CO05",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03CO",
+   "domain": "Mundo Digital",
+   "text": "Compreender que dados são estruturados em formatos específicos dependendo da informação armazenada."
+  },
+  {
+   "id": "EF03CO06",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03CO",
+   "domain": "Mundo Digital",
+   "text": "Reconhecer que, para um computador realizar tarefas, ele se comunica com o mundo exterior com o uso de interfaces físicas (dispositivos de entrada e saída)."
+  },
+  {
+   "id": "EF03CO07",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03CO",
+   "domain": "Cultura Digital",
+   "text": "Utilizar diferentes navegadores e ferramentas de busca para pesquisar e acessar informações."
+  },
+  {
+   "id": "EF03CO08",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03CO",
+   "domain": "Cultura Digital",
+   "text": "Usar ferramentas computacionais em situações didáticas para se expressar em diferentes formatos digitais."
+  },
+  {
+   "id": "EF03CO09",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03CO",
+   "domain": "Cultura Digital",
+   "text": "Reconhecer o potencial impacto do compartilhamento de informações pessoais ou de seus pares em meio digital."
+  },
+  {
+   "id": "EF03ER",
+   "f": "bncc-ensino-religioso",
+   "kind": "area",
+   "grade": "3",
+   "text": "ENSINO RELIGIOSO, 3º ano"
+  },
+  {
+   "id": "EF03ER01",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03ER",
+   "text": "Identificar e respeitar os diferentes espaços e territórios religiosos de diferentes tradições e movimentos religiosos."
+  },
+  {
+   "id": "EF03ER02",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03ER",
+   "text": "Caracterizar os espaços e territórios religiosos como locais de realização das práticas celebrativas."
+  },
+  {
+   "id": "EF03ER03",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03ER",
+   "text": "Identificar e respeitar práticas celebrativas (cerimônias, orações, festividades, peregrinações, entre outras) de diferentes tradições religiosas."
+  },
+  {
+   "id": "EF03ER04",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03ER",
+   "text": "Caracterizar as práticas celebrativas como parte integrante do conjunto das manifestações religiosas de diferentes culturas e sociedades."
+  },
+  {
+   "id": "EF03ER05",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03ER",
+   "text": "Reconhecer as indumentárias (roupas, acessórios, símbolos, pinturas corporais) utilizadas em diferentes manifestações e tradições religiosas."
+  },
+  {
+   "id": "EF03ER06",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "3",
+   "parent": "EF03ER",
+   "text": "Caracterizar as indumentárias como elementos integrantes das identidades religiosas."
+  },
+  {
+   "id": "EF04CO",
+   "f": "bncc-computacao",
+   "kind": "area",
+   "grade": "4",
+   "text": "Computação, 4º ano"
+  },
+  {
+   "id": "EF04CO01",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04CO",
+   "domain": "Pensamento Computacional",
+   "text": "Reconhecer objetos do mundo real e/ou digital que podem ser representados através de matrizes que estabelecem uma organização na qual cada componente está em uma posição definida por coordenadas, fazendo manipulações simples sobre estas representações."
+  },
+  {
+   "id": "EF04CO02",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04CO",
+   "domain": "Pensamento Computacional",
+   "text": "Reconhecer objetos do mundo real e/ou digital que podem ser representados através de registros que estabelecem uma organização na qual cada componente é identificado por um nome, fazendo manipulações sobre estas representações."
+  },
+  {
+   "id": "EF04CO03",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04CO",
+   "domain": "Pensamento Computacional",
+   "text": "Criar e simular algoritmos representados em linguagem oral, escrita ou pictográfica, que incluam sequências e repetições simples e aninhadas (iterações definidas e indefinidas), para resolver problemas de forma independente e em colaboração."
+  },
+  {
+   "id": "EF04CO04",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04CO",
+   "domain": "Mundo Digital",
+   "text": "Entender que para guardar, manipular e transmitir dados deve-se codificá-los de alguma forma que seja compreendida pela máquina (formato digital)."
+  },
+  {
+   "id": "EF04CO05",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04CO",
+   "domain": "Mundo Digital",
+   "text": "Codificar diferentes informações para representação em computador (binária, ASCII, atributos de pixel, como RGB etc.)."
+  },
+  {
+   "id": "EF04CO06",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04CO",
+   "domain": "Cultura Digital",
+   "text": "Usar diferentes ferramentas computacionais para criação de conteúdo (textos, apresentações, vídeos etc.)."
+  },
+  {
+   "id": "EF04CO07",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04CO",
+   "domain": "Cultura Digital",
+   "text": "Demonstrar postura ética nas atividades de coleta, transferência, guarda e uso de dados."
+  },
+  {
+   "id": "EF04CO08",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04CO",
+   "domain": "Cultura Digital",
+   "text": "Reconhecer a importância de verificar a confiabilidade das fontes de informações obtidas na Internet."
+  },
+  {
+   "id": "EF04ER",
+   "f": "bncc-ensino-religioso",
+   "kind": "area",
+   "grade": "4",
+   "text": "ENSINO RELIGIOSO, 4º ano"
+  },
+  {
+   "id": "EF04ER01",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04ER",
+   "text": "Identificar ritos presentes no cotidiano pessoal, familiar, escolar e comunitário."
+  },
+  {
+   "id": "EF04ER02",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04ER",
+   "text": "Identificar ritos e suas funções em diferentes manifestações e tradições religiosas."
+  },
+  {
+   "id": "EF04ER03",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04ER",
+   "text": "Caracterizar ritos de iniciação e de passagem em diversos grupos religiosos (nascimento, casamento e morte)."
+  },
+  {
+   "id": "EF04ER04",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04ER",
+   "text": "Identificar as diversas formas de expressão da espiritualidade (orações, cultos, gestos, cantos, dança, meditação) nas diferentes tradições religiosas."
+  },
+  {
+   "id": "EF04ER05",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04ER",
+   "text": "Identificar representações religiosas em diferentes expressões artísticas (pinturas, arquitetura, esculturas, ícones, símbolos, imagens), reconhecendo-as como parte da identidade de diferentes culturas e tradições religiosas."
+  },
+  {
+   "id": "EF04ER06",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04ER",
+   "text": "Identificar nomes, significados e representações de divindades nos contextos familiar e comunitário."
+  },
+  {
+   "id": "EF04ER07",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "4",
+   "parent": "EF04ER",
+   "text": "Reconhecer e respeitar as ideias de divindades de diferentes manifestações e tradições religiosas."
+  },
+  {
+   "id": "EF05CO",
+   "f": "bncc-computacao",
+   "kind": "area",
+   "grade": "5",
+   "text": "Computação, 5º ano"
+  },
+  {
+   "id": "EF05CO01",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05CO",
+   "domain": "Pensamento Computacional",
+   "text": "Reconhecer objetos do mundo real e/ou digital que podem ser representados através de listas que estabelecem uma organização na qual há um número variável de itens dispostos em sequência, fazendo manipulações simples sobre estas representações."
+  },
+  {
+   "id": "EF05CO02",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05CO",
+   "domain": "Pensamento Computacional",
+   "text": "Reconhecer objetos do mundo real e digital que podem ser representados através de grafos que estabelecem uma organização com uma quantidade variável de vértices conectados por arestas, fazendo manipulações simples sobre estas representações."
+  },
+  {
+   "id": "EF05CO03",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05CO",
+   "domain": "Pensamento Computacional",
+   "text": "Realizar operações de negação, conjunção e disjunção sobre sentenças lógicas e valores 'verdadeiro' e 'falso'."
+  },
+  {
+   "id": "EF05CO04",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05CO",
+   "domain": "Pensamento Computacional",
+   "text": "Criar e simular algoritmos representados em linguagem oral, escrita ou pictográfica, que incluam sequências, repetições e seleções condicionais para resolver problemas de forma independente e em colaboração."
+  },
+  {
+   "id": "EF05CO05",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05CO",
+   "domain": "Mundo Digital",
+   "text": "Identificar os componentes principais de um computador (dispositivos de entrada/saída, processadores e armazenamento)."
+  },
+  {
+   "id": "EF05CO06",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05CO",
+   "domain": "Mundo Digital",
+   "text": "Reconhecer que os dados podem ser armazenados em um dispositivo local ou remoto."
+  },
+  {
+   "id": "EF05CO07",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05CO",
+   "domain": "Mundo Digital",
+   "text": "Reconhecer a necessidade de um sistema operacional para a execução de programas e gerenciamento do hardware."
+  },
+  {
+   "id": "EF05CO08",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05CO",
+   "domain": "Cultura Digital",
+   "text": "Acessar as informações na Internet de forma crítica para distinguir os conteúdos confiáveis de não confiáveis."
+  },
+  {
+   "id": "EF05CO09",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05CO",
+   "domain": "Cultura Digital",
+   "text": "Usar informações considerando aplicações e limites dos direitos autorais em diferentes mídias digitais."
+  },
+  {
+   "id": "EF05CO10",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05CO",
+   "domain": "Cultura Digital",
+   "text": "Expressar-se crítica e criativamente na compreensão das mudanças tecnológicas no mundo do trabalho e sobre a evolução da sociedade."
+  },
+  {
+   "id": "EF05CO011",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05CO",
+   "domain": "Cultura Digital",
+   "text": "Identificar a adequação de diferentes tecnologias computacionais na resolução de problemas."
+  },
+  {
+   "id": "EF05ER",
+   "f": "bncc-ensino-religioso",
+   "kind": "area",
+   "grade": "5",
+   "text": "ENSINO RELIGIOSO, 5º ano"
+  },
+  {
+   "id": "EF05ER01",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05ER",
+   "text": "Identificar e respeitar acontecimentos sagrados de diferentes culturas e tradições religiosas como recurso para preservar a memória."
+  },
+  {
+   "id": "EF05ER02",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05ER",
+   "text": "Identificar mitos de criação em diferentes culturas e tradições religiosas."
+  },
+  {
+   "id": "EF05ER03",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05ER",
+   "text": "Reconhecer funções e mensagens religiosas contidas nos mitos de criação (concepções de mundo, natureza, ser humano, divindades, vida e morte)."
+  },
+  {
+   "id": "EF05ER04",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05ER",
+   "text": "Reconhecer a importância da tradição oral para preservar memórias e acontecimentos religiosos."
+  },
+  {
+   "id": "EF05ER05",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05ER",
+   "text": "Identificar elementos da tradição oral nas culturas e religiosidades indígenas, afro-brasileiras, ciganas, entre outras."
+  },
+  {
+   "id": "EF05ER06",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05ER",
+   "text": "Identificar o papel dos sábios e anciãos na comunicação e preservação da tradição oral."
+  },
+  {
+   "id": "EF05ER07",
+   "f": "bncc-ensino-religioso",
+   "kind": "standard",
+   "grade": "5",
+   "parent": "EF05ER",
+   "text": "Reconhecer, em textos orais, ensinamentos relacionados a modos de ser e viver."
+  },
+  {
+   "id": "EF12EF",
+   "f": "bncc-educacao-fisica",
+   "kind": "area",
+   "grade": "1-2",
+   "text": "LINGUAGENS – EDUCAÇÃO FÍSICA, 1º e 2º anos"
+  },
+  {
+   "id": "EF12EF01",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "EF12EF",
+   "text": "Experimentar, fruir e recriar diferentes brincadeiras e jogos da cultura popular presentes no contexto comunitário e regional, reconhecendo e respeitando as diferenças individuais de desempenho dos colegas."
+  },
+  {
+   "id": "EF12EF02",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "EF12EF",
+   "text": "Explicar, por meio de múltiplas linguagens (corporal, visual, oral e escrita), as brincadeiras e os jogos populares do contexto comunitário e regional, reconhecendo e valorizando a importância desses jogos e brincadeiras para suas culturas de origem."
+  },
+  {
+   "id": "EF12EF03",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "EF12EF",
+   "text": "Planejar e utilizar estratégias para resolver desafios de brincadeiras e jogos populares do contexto comunitário e regional, com base no reconhecimento das características dessas práticas."
+  },
+  {
+   "id": "EF12EF04",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "EF12EF",
+   "text": "Colaborar na proposição e na produção de alternativas para a prática, em outros momentos e espaços, de brincadeiras e jogos e demais práticas corporais tematizadas na escola, produzindo textos (orais, escritos, audiovisuais) para divulgá-las na escola e na comunidade."
+  },
+  {
+   "id": "EF12EF05",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "EF12EF",
+   "text": "Experimentar e fruir, prezando pelo trabalho coletivo e pelo protagonismo, a prática de esportes de marca e de precisão, identificando os elementos comuns a esses esportes."
+  },
+  {
+   "id": "EF12EF06",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "EF12EF",
+   "text": "Discutir a importância da observação das normas e das regras dos esportes de marca e de precisão para assegurar a integridade própria e as dos demais participantes."
+  },
+  {
+   "id": "EF12EF07",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "EF12EF",
+   "text": "Experimentar, fruir e identificar diferentes elementos básicos da ginástica (equilíbrios, saltos, giros, rotações, acrobacias, com e sem materiais) e da ginástica geral, de forma individual e em pequenos grupos, adotando procedimentos de segurança."
+  },
+  {
+   "id": "EF12EF08",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "EF12EF",
+   "text": "Planejar e utilizar estratégias para a execução de diferentes elementos básicos da ginástica e da ginástica geral."
+  },
+  {
+   "id": "EF12EF09",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "EF12EF",
+   "text": "Participar da ginástica geral, identificando as potencialidades e os limites do corpo, e respeitando as diferenças individuais e de desempenho corporal."
+  },
+  {
+   "id": "EF12EF10",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "EF12EF",
+   "text": "Descrever, por meio de múltiplas linguagens (corporal, oral, escrita e audiovisual), as características dos elementos básicos da ginástica e da ginástica geral, identificando a presença desses elementos em distintas práticas corporais."
+  },
+  {
+   "id": "EF12EF11",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "EF12EF",
+   "text": "Experimentar e fruir diferentes danças do contexto comunitário e regional (rodas cantadas, brincadeiras rítmicas e expressivas), e recriá-las, respeitando as diferenças individuais e de desempenho corporal."
+  },
+  {
+   "id": "EF12EF12",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "EF12EF",
+   "text": "Identificar os elementos constitutivos (ritmo, espaço, gestos) das danças do contexto comunitário e regional, valorizando e respeitando as manifestações de diferentes culturas."
+  },
+  {
+   "id": "EF15CO",
+   "f": "bncc-computacao",
+   "kind": "area",
+   "grade": "1-5",
+   "text": "Computação, 1º ao 5º ano"
+  },
+  {
+   "id": "EF15CO01",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EF15CO",
+   "domain": "Pensamento Computacional",
+   "text": "Identificar as principais formas de organizar e representar a informação de maneira estruturada (matrizes, registros, listas e grafos) ou não estruturada (números, palavras, valores verdade)."
+  },
+  {
+   "id": "EF15CO02",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EF15CO",
+   "domain": "Pensamento Computacional",
+   "text": "Construir e simular algoritmos, de forma independente ou em colaboração, que resolvam problemas simples e do cotidiano com uso de sequências, seleções condicionais e repetições de instruções."
+  },
+  {
+   "id": "EF15CO03",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EF15CO",
+   "domain": "Pensamento Computacional",
+   "text": "Realizar operações de negação, conjunção e disjunção sobre sentenças lógicas e valores 'verdadeiro' e 'falso'."
+  },
+  {
+   "id": "EF15CO04",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EF15CO",
+   "domain": "Pensamento Computacional",
+   "text": "Aplicar a estratégia de decomposição para resolver problemas complexos, dividindo esse problema em partes menores, resolvendo-as e combinando suas soluções."
+  },
+  {
+   "id": "EF15CO05",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EF15CO",
+   "domain": "Mundo Digital",
+   "text": "Codificar a informação de diferentes formas, entendendo a importância desta codificação para o armazenamento, manipulação e transmissão em dispositivos computacionais."
+  },
+  {
+   "id": "EF15CO06",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EF15CO",
+   "domain": "Mundo Digital",
+   "text": "Conhecer os componentes básicos de dispositivos computacionais, entendendo os princípios de seu funcionamento."
+  },
+  {
+   "id": "EF15CO07",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EF15CO",
+   "domain": "Mundo Digital",
+   "text": "Conhecer o conceito de Sistema Operacional e sua importância na integração entre software e hardware."
+  },
+  {
+   "id": "EF15CO08",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EF15CO",
+   "domain": "Cultura Digital",
+   "text": "Reconhecer e utilizar tecnologias computacionais para pesquisar e acessar informações, expressar-se crítica e criativamente e resolver problemas."
+  },
+  {
+   "id": "EF15CO09",
+   "f": "bncc-computacao",
+   "kind": "standard",
+   "grade": "1-5",
+   "parent": "EF15CO",
+   "domain": "Cultura Digital",
+   "text": "Entender que as tecnologias devem ser utilizadas de maneira segura, ética e responsável, respeitando direitos autorais, de imagem e as leis vigentes."
+  },
+  {
+   "id": "EF35EF",
+   "f": "bncc-educacao-fisica",
+   "kind": "area",
+   "grade": "3-5",
+   "text": "LINGUAGENS – EDUCAÇÃO FÍSICA, 3º ao 5º ano"
+  },
+  {
+   "id": "EF35EF01",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Experimentar e fruir brincadeiras e jogos populares do Brasil e do mundo, incluindo aqueles de matriz indígena e africana, e recriá-los, valorizando a importância desse patrimônio histórico cultural."
+  },
+  {
+   "id": "EF35EF02",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Planejar e utilizar estratégias para possibilitar a participação segura de todos os alunos em brincadeiras e jogos populares do Brasil e de matriz indígena e africana."
+  },
+  {
+   "id": "EF35EF03",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Descrever, por meio de múltiplas linguagens (corporal, oral, escrita, audiovisual), as brincadeiras e os jogos populares do Brasil e de matriz indígena e africana, explicando suas características e a importância desse patrimônio histórico cultural na preservação das diferentes culturas."
+  },
+  {
+   "id": "EF35EF04",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Recriar, individual e coletivamente, e experimentar, na escola e fora dela, brincadeiras e jogos populares do Brasil e do mundo, incluindo aqueles de matriz indígena e africana, e demais práticas corporais tematizadas na escola, adequando-as aos espaços públicos disponíveis."
+  },
+  {
+   "id": "EF35EF05",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Experimentar e fruir diversos tipos de esportes de campo e taco, rede/parede e invasão, identificando seus elementos comuns e criando estratégias individuais e coletivas básicas para sua execução, prezando pelo trabalho coletivo e pelo protagonismo."
+  },
+  {
+   "id": "EF35EF06",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Diferenciar os conceitos de jogo e esporte, identificando as características que os constituem na contemporaneidade e suas manifestações (profissional e comunitária/lazer)."
+  },
+  {
+   "id": "EF35EF07",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Experimentar e fruir, de forma coletiva, combinações de diferentes elementos da ginástica geral (equilíbrios, saltos, giros, rotações, acrobacias, com e sem materiais), propondo coreografias com diferentes temas do cotidiano."
+  },
+  {
+   "id": "EF35EF08",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Planejar e utilizar estratégias para resolver desafios na execução de elementos básicos de apresentações coletivas de ginástica geral, reconhecendo as potencialidades e os limites do corpo e adotando procedimentos de segurança."
+  },
+  {
+   "id": "EF35EF09",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Experimentar, recriar e fruir danças populares do Brasil e do mundo e danças de matriz indígena e africana, valorizando e respeitando os diferentes sentidos e significados dessas danças em suas culturas de origem."
+  },
+  {
+   "id": "EF35EF10",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Comparar e identificar os elementos constitutivos comuns e diferentes (ritmo, espaço, gestos) em danças populares do Brasil e do mundo e danças de matriz indígena e africana."
+  },
+  {
+   "id": "EF35EF11",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Formular e utilizar estratégias para a execução de elementos constitutivos das danças populares do Brasil e do mundo, e das danças de matriz indígena e africana."
+  },
+  {
+   "id": "EF35EF12",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Identificar situações de injustiça e preconceito geradas e/ou presentes no contexto das danças e demais práticas corporais e discutir alternativas para superá-las."
+  },
+  {
+   "id": "EF35EF13",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Experimentar, fruir e recriar diferentes lutas presentes no contexto comunitário e regional e lutas de matriz indígena e africana."
+  },
+  {
+   "id": "EF35EF14",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Planejar e utilizar estratégias básicas das lutas do contexto comunitário e regional e lutas de matriz indígena e africana experimentadas, respeitando o colega como oponente e as normas de segurança."
+  },
+  {
+   "id": "EF35EF15",
+   "f": "bncc-educacao-fisica",
+   "kind": "standard",
+   "grade": "3-5",
+   "parent": "EF35EF",
+   "text": "Identificar as características das lutas do contexto comunitário e regional e lutas de matriz indígena e africana, reconhecendo as diferenças entre lutas e brigas e entre lutas e as demais práticas corporais."
+  },
+  {
+   "id": "EI02CG",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "area",
+   "grade": "P",
+   "text": "Educação Infantil, crianças bem pequenas (1 ano e 7 meses a 3 anos e 11 meses): campo de experiências “CORPO, GESTOS E MOVIMENTOS”"
+  },
+  {
+   "id": "EI02CG01",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02CG",
+   "text": "Apropriar-se de gestos e movimentos de sua cultura no cuidado de si e nos jogos e brincadeiras."
+  },
+  {
+   "id": "EI02CG02",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02CG",
+   "text": "Deslocar seu corpo no espaço, orientando-se por noções como em frente, atrás, no alto, embaixo, dentro, fora etc., ao se envolver em brincadeiras e atividades de diferentes naturezas."
+  },
+  {
+   "id": "EI02CG03",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02CG",
+   "text": "Explorar formas de deslocamento no espaço (pular, saltar, dançar), combinando movimentos e seguindo orientações."
+  },
+  {
+   "id": "EI02CG04",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02CG",
+   "text": "Demonstrar progressiva independência no cuidado do seu corpo."
+  },
+  {
+   "id": "EI02CG05",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02CG",
+   "text": "Desenvolver progressivamente as habilidades manuais, adquirindo controle para desenhar, pintar, rasgar, folhear, entre outros."
+  },
+  {
+   "id": "EI02EF",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "area",
+   "grade": "P",
+   "text": "Educação Infantil, crianças bem pequenas (1 ano e 7 meses a 3 anos e 11 meses): campo de experiências “ESCUTA, FALA, PENSAMENTO E IMAGINAÇÃO”"
+  },
+  {
+   "id": "EI02EF01",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EF",
+   "text": "Dialogar com crianças e adultos, expressando seus desejos, necessidades, sentimentos e opiniões."
+  },
+  {
+   "id": "EI02EF02",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EF",
+   "text": "Identificar e criar diferentes sons e reconhecer rimas e aliterações em cantigas de roda e textos poéticos."
+  },
+  {
+   "id": "EI02EF03",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EF",
+   "text": "Demonstrar interesse e atenção ao ouvir a leitura de histórias e outros textos, diferenciando escrita de ilustrações, e acompanhando, com orientação do adulto-leitor, a direção da leitura (de cima para baixo, da esquerda para a direita)."
+  },
+  {
+   "id": "EI02EF04",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EF",
+   "text": "Formular e responder perguntas sobre fatos da história narrada, identificando cenários, personagens e principais acontecimentos."
+  },
+  {
+   "id": "EI02EF05",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EF",
+   "text": "Relatar experiências e fatos acontecidos, histórias ouvidas, filmes ou peças teatrais assistidos etc."
+  },
+  {
+   "id": "EI02EF06",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EF",
+   "text": "Criar e contar histórias oralmente, com base em imagens ou temas sugeridos."
+  },
+  {
+   "id": "EI02EF07",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EF",
+   "text": "Manusear diferentes portadores textuais, demonstrando reconhecer seus usos sociais."
+  },
+  {
+   "id": "EI02EF08",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EF",
+   "text": "Manipular textos e participar de situações de escuta para ampliar seu contato com diferentes gêneros textuais (parlendas, histórias de aventura, tirinhas, cartazes de sala, cardápios, notícias etc.)."
+  },
+  {
+   "id": "EI02EF09",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EF",
+   "text": "Manusear diferentes instrumentos e suportes de escrita para desenhar, traçar letras e outros sinais gráficos."
+  },
+  {
+   "id": "EI02EO",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "area",
+   "grade": "P",
+   "text": "Educação Infantil, crianças bem pequenas (1 ano e 7 meses a 3 anos e 11 meses): campo de experiências “O EU, O OUTRO E O NÓS”"
+  },
+  {
+   "id": "EI02EO01",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EO",
+   "text": "Demonstrar atitudes de cuidado e solidariedade na interação com crianças e adultos."
+  },
+  {
+   "id": "EI02EO02",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EO",
+   "text": "Demonstrar imagem positiva de si e confiança em sua capacidade para enfrentar dificuldades e desafios."
+  },
+  {
+   "id": "EI02EO03",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EO",
+   "text": "Compartilhar os objetos e os espaços com crianças da mesma faixa etária e adultos."
+  },
+  {
+   "id": "EI02EO04",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EO",
+   "text": "Comunicar-se com os colegas e os adultos, buscando compreendê-los e fazendo-se compreender."
+  },
+  {
+   "id": "EI02EO05",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EO",
+   "text": "Perceber que as pessoas têm características físicas diferentes, respeitando essas diferenças."
+  },
+  {
+   "id": "EI02EO06",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EO",
+   "text": "Respeitar regras básicas de convívio social nas interações e brincadeiras."
+  },
+  {
+   "id": "EI02EO07",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02EO",
+   "text": "Resolver conflitos nas interações e brincadeiras, com a orientação de um adulto."
+  },
+  {
+   "id": "EI02ET",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "area",
+   "grade": "P",
+   "text": "Educação Infantil, crianças bem pequenas (1 ano e 7 meses a 3 anos e 11 meses): campo de experiências “ESPAÇOS, TEMPOS, QUANTIDADES, RELAÇÕES E TRANSFORMAÇÕES”"
+  },
+  {
+   "id": "EI02ET01",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02ET",
+   "text": "Explorar e descrever semelhanças e diferenças entre as características e propriedades dos objetos (textura, massa, tamanho)."
+  },
+  {
+   "id": "EI02ET02",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02ET",
+   "text": "Observar, relatar e descrever incidentes do cotidiano e fenômenos naturais (luz solar, vento, chuva etc.)."
+  },
+  {
+   "id": "EI02ET03",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02ET",
+   "text": "Compartilhar, com outras crianças, situações de cuidado de plantas e animais nos espaços da instituição e fora dela."
+  },
+  {
+   "id": "EI02ET04",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02ET",
+   "text": "Identificar relações espaciais (dentro e fora, em cima, embaixo, acima, abaixo, entre e do lado) e temporais (antes, durante e depois)."
+  },
+  {
+   "id": "EI02ET05",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02ET",
+   "text": "Classificar objetos, considerando determinado atributo (tamanho, peso, cor, forma etc.)."
+  },
+  {
+   "id": "EI02ET06",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02ET",
+   "text": "Utilizar conceitos básicos de tempo (agora, antes, durante, depois, ontem, hoje, amanhã, lento, rápido, depressa, devagar)."
+  },
+  {
+   "id": "EI02ET07",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02ET",
+   "text": "Contar oralmente objetos, pessoas, livros etc., em contextos diversos."
+  },
+  {
+   "id": "EI02ET08",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02ET",
+   "text": "Registrar com números a quantidade de crianças (meninas e meninos, presentes e ausentes) e a quantidade de objetos da mesma natureza (bonecas, bolas, livros etc.)."
+  },
+  {
+   "id": "EI02TS",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "area",
+   "grade": "P",
+   "text": "Educação Infantil, crianças bem pequenas (1 ano e 7 meses a 3 anos e 11 meses): campo de experiências “TRAÇOS, SONS, CORES E FORMAS”"
+  },
+  {
+   "id": "EI02TS01",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02TS",
+   "text": "Criar sons com materiais, objetos e instrumentos musicais, para acompanhar diversos ritmos de música."
+  },
+  {
+   "id": "EI02TS02",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02TS",
+   "text": "Utilizar materiais variados com possibilidades de manipulação (argila, massa de modelar), explorando cores, texturas, superfícies, planos, formas e volumes ao criar objetos tridimensionais."
+  },
+  {
+   "id": "EI02TS03",
+   "f": "bncc-educacao-infantil-bem-pequenas",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI02TS",
+   "text": "Utilizar diferentes fontes sonoras disponíveis no ambiente em brincadeiras cantadas, canções, músicas e melodias."
+  },
+  {
+   "id": "EI03CO",
+   "f": "bncc-computacao-educacao-infantil",
+   "kind": "area",
+   "grade": "P",
+   "text": "Computação, Educação Infantil, crianças pequenas (4 anos a 5 anos e 11 meses)"
+  },
+  {
+   "id": "EI03CO01",
+   "f": "bncc-computacao-educacao-infantil",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI03CO",
+   "domain": "Pensamento Computacional",
+   "text": "Reconhecer padrão de repetição em sequência de sons, movimentos, desenhos."
+  },
+  {
+   "id": "EI03CO02",
+   "f": "bncc-computacao-educacao-infantil",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI03CO",
+   "domain": "Pensamento Computacional",
+   "text": "Expressar as etapas para a realização de uma tarefa de forma clara e ordenada."
+  },
+  {
+   "id": "EI03CO03",
+   "f": "bncc-computacao-educacao-infantil",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI03CO",
+   "domain": "Pensamento Computacional",
+   "text": "Experienciar a execução de algoritmos brincando com objetos (des)plugados."
+  },
+  {
+   "id": "EI03CO04",
+   "f": "bncc-computacao-educacao-infantil",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI03CO",
+   "domain": "Pensamento Computacional",
+   "text": "Criar e representar algoritmos para resolver problemas."
+  },
+  {
+   "id": "EI03CO05",
+   "f": "bncc-computacao-educacao-infantil",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI03CO",
+   "domain": "Pensamento Computacional",
+   "text": "Comparar soluções algorítmicas para resolver um mesmo problema."
+  },
+  {
+   "id": "EI03CO06",
+   "f": "bncc-computacao-educacao-infantil",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI03CO",
+   "domain": "Pensamento Computacional",
+   "text": "Compreender decisões em dois estados (verdadeiro ou falso)."
+  },
+  {
+   "id": "EI03CO07",
+   "f": "bncc-computacao-educacao-infantil",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI03CO",
+   "domain": "Mundo Digital",
+   "text": "Reconhecer dispositivos eletrônicos (e não-eletrônicos), identificando quando estão ligados ou desligados (abertos ou fechados)."
+  },
+  {
+   "id": "EI03CO08",
+   "f": "bncc-computacao-educacao-infantil",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI03CO",
+   "domain": "Mundo Digital",
+   "text": "Compreender o conceito de interfaces para comunicação com objetos (des)plugados."
+  },
+  {
+   "id": "EI03CO09",
+   "f": "bncc-computacao-educacao-infantil",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI03CO",
+   "domain": "Mundo Digital",
+   "text": "Identificar dispositivos computacionais e as diferentes formas de interação."
+  },
+  {
+   "id": "EI03CO10",
+   "f": "bncc-computacao-educacao-infantil",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI03CO",
+   "domain": "Cultura Digital",
+   "text": "Utilizar tecnologia digital de maneira segura, consciente e respeitosa."
+  },
+  {
+   "id": "EI03CO11",
+   "f": "bncc-computacao-educacao-infantil",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "EI03CO",
+   "domain": "Cultura Digital",
+   "text": "Adotar hábitos saudáveis de uso de artefatos computacionais, seguindo recomendações de órgãos de saúde competentes."
   }
  ]
 }

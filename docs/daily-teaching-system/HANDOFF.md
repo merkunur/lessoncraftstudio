@@ -8,10 +8,11 @@
    up to 3 Opus agents, one rehearsal with about 20. Sunday 15:00 to Monday 01:00: it, es, pt written side by side by 20 to 24 agents. Then at most 2 agents; what is not
    complete is finished one language at a time (it, es-MX, pt-BR) **under the same goal: it is reached only when all four are complete in status.js.** After pt-BR the second and last maker release.
    `node scripts/daily/status.js` names every open row, `usage-pace.js` the limit that is left; the measurement wins over any prose.
-   **State on 28 December, 02:30 (`stage-p/publish/AGENTS-DA.md` is the running log, newest at the end):** all Danish year lists 0. to 3. klasse stand (dansk 470 lessons, matematik 392, natur/teknologi + samfund 466; crosswalk
-   entered; open: the preschool years, package `da-adapt-p`). About 650 worksheet types to make native, cut into 12 packages in `stage-p/packages/da/`. Readers: 60 written and reviewed, fix round, then publish; 1b and 2a being written; 2b, 2c, drawings
-   (`da-art-5`) next. Programs open for da, it, es, pt (`stage-p/platform/HOWTO.md`, 28 December). Briefs of this run: `B/PAGES.md`, `B/UNITS.md`, `B/DEFECTS.md`, `B/{DA,IT,ES,PT}-COMMON.md`, `B/RDR-FOUNDATION-4.md`;
-   curriculum packages of the others: `packages/{it,es,pt}/*-c1.md`. General scripts for every language: `P/m/*.sh` with `LC=<loc>`, `P/inventory.js`, `P/crosswalk-in.js`, `scripts/units/year/place-ready-units.js --loc=`.
+   **State on 28 December, 04:15 (`stage-p/publish/AGENTS-DA.md` is the running log, newest at the end):** all Danish lists stand, preschool to 3. klasse, crosswalk entered. Readers 1-180 live; 2b (181-240) under review, 2c
+   (241-300) being written; a set goes live with `RDR_SKIP_PARTS=<unfinished> LC=da bash m/readers-live.sh <name> <READY-ids>`, then `release.sh da "<title>"`. About 700 worksheet types to make native, cut into 13 packages in
+   `stage-p/packages/da/` (da-lit-k in work; da-p-pages new). Then units (`B/UNITS.md`), checks, substitutes, defects (`B/DEFECTS.md`, `da/defects/KNOWN.md`), strings review (`platform/STRINGS.da.md`).
+   Programs open for da, it, es, pt (`stage-p/platform/HOWTO.md`). Briefs of this run: `B/PAGES.md`, `B/UNITS.md`, `B/DEFECTS.md`, `B/{DA,IT,ES,PT}-COMMON.md`, `B/RDR-FOUNDATION-4.md`; curriculum packages of the others:
+   `packages/{it,es,pt}/*-c1.md`. General scripts for every language: `P/m/*.sh` with `LC=<loc>`, `P/inventory.js`, `P/crosswalk-in.js`, `scripts/units/year/place-ready-units.js --loc=`.
 1. **Read** PLAN.md §0, the Danish rows of STATUS.md, the last LOG entry, TRAPS.md. Of LOG.md never more than the last entry.
 2. **Quality and completeness before cost.** Finish a milestone (reviewed, deployed, checked live, one LOG entry, this section current), then go
    straight on. Stop only when every STATUS row of the language is ✅.

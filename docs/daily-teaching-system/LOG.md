@@ -4,6 +4,17 @@
 > finished step, with its measured units (`node scripts/daily/session-cost.js`) against the PLAN §0.3 budget.
 > Read only the last entry; never read this file in full.
 
+## 2026-12-28 (2): Danish readers 1-180 live; the Danish year is planned from age 3 to class 3
+
+- Live: 180 of 300 minibøger (96 decodable in trin 2-17, 84 with pictures in niveau A-E), Læs og snak pages, 21 overview pages, the room on the homepage. Each set: one native reviewer, one fix round, samples read by the lead. Set 4 is under review, set 5 is being written.
+- Børnehave (3-5): 45 theme weeks, 256 lessons, 56 of 57 goals of the læreplan taught, DPL.6.9 ruled out. Every Danish list stands; crosswalk entered.
+- 26 Danish drawings with line twins (Dannebrog, fastelavn, Sankt Hans, Rundetårn, Jellingstenen, regional train, moving box ...), locked and on the server.
+- Speed: a writer makes 60 books in 45 to 55 minutes, a review takes 6 to 8 minutes, a fix round 10 to 16. One reader set costs about 5 units with everything.
+- Found by the reviews, again and again: a talk question answered by the title or the cover, or with a second answer in the picture; a figure in the teacher note from general knowledge; gender (en ufo).
+- Trap: release.sh staged no reader files, so the server refused the release (gate-hubs). The script now stops when a file is left out and when the deploy fails.
+- Trap: the word lists of it, es, pt took common words for pictures ("da soli", "ancora", "cerca", "meia", "pena"): listed as homographs; `node scripts/units/gates.js --poison --only=<loc>` passes for all four.
+- IDENTITY shows 3 wanted changes of the Finnish homepage; the baseline is taken again after the Danish homepage names its lessons.
+
 ## 12. Progress log (one entry per finished part or sub-part)
 
 **Part 0.1 — operator decisions — DONE 2026-11-11.** All rulings are in §11.

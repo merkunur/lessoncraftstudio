@@ -190,6 +190,7 @@
     - `levelSetWords` must name the TASKS of a copy, or every level keeps one copy.
     - A page title has 70 characters; a long lesson name goes into `printTitle`.
     - A type maps to a point in `type-additions.json`; a new point comes with its lessons (add-points script).
+    - **A new teaching point of ONE country, before its release (2026-12-28):** entry in `extra-points.json` and `type-additions.json` (the builder); then the lead: its place in `order.json`, what it needs in `prerequisites.json`, rows in that country's `crosswalk-authored.json`, and `node P/publish/m/none-points.js <loc> "<point>=<why the others do not have it>"` for the fourteen other registries; every `build-*.js`, `gates.js` of curricula and teaching graph. Entries of a batch that is still being written stay out of the commit (`after-pages.sh` leaves the four shared files out unless NEWPOINTS=1).
   - **Placing lessons:**
     - A lesson hands out only pages of its OWN point.
     - Every lesson needs two real assets: a page plus a tool that models the point, or a hands-on routine of at least

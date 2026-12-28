@@ -19841,6 +19841,14 @@
   "3:ending-ende-or-ene": {
    "none": "Danish spelling only: two endings with one pronunciation; no counterpart in this language.",
    "review": "lead, 2026-12-28"
+  },
+  "1:danish-tens-names": {
+   "none": "Only about the Danish names of the tens (halvtreds, tres, halvfjerds, firs, halvfems); the number words of this language have their own points and pages.",
+   "review": "lead, 2026-12-28"
+  },
+  "1:danish-ones-first": {
+   "none": "Only about reading and writing Danish number words, where the ones are spoken before the tens (syvogtredive); the number words of this language have their own points and pages.",
+   "review": "lead, 2026-12-28"
   }
  }
 }

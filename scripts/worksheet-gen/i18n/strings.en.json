@@ -14377,5 +14377,13 @@
   "G3-249": {
     "title": "-ende or -ene? Danish word endings",
     "instruction": "Write the word with the right ending."
+  },
+  "G1-182": {
+    "title": "Danish names of the tens: halvtreds, tres, halvfjerds",
+    "instruction": "Match the bundles of ten, the number and its Danish name."
+  },
+  "G1-181": {
+    "title": "Ones first: Danish number words to 99",
+    "instruction": "Read the number word with the ones first and write the number."
   }
 }

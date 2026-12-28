@@ -13185,6 +13185,20 @@
    "strand": "Language",
    "code": "READINESS:ending-ende-or-ene",
    "skill": "Write Danish words in -ende (what somebody does) and in -ene (several known things) with the right ending"
+  },
+  {
+   "tp": "1:danish-tens-names",
+   "grade": "1",
+   "strand": "Number & Operations in Base Ten",
+   "code": "READINESS:danish-tens-names",
+   "skill": "Know the Danish names of the tens (halvtreds, tres, halvfjerds, firs, halvfems) and match each with its number"
+  },
+  {
+   "tp": "1:danish-ones-first",
+   "grade": "1",
+   "strand": "Number & Operations in Base Ten",
+   "code": "READINESS:danish-ones-first",
+   "skill": "Read and write Danish number words to 99, in which the ones are said before the tens (syvogtredive is 37)"
   }
  ]
 }

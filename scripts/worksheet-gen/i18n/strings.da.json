@@ -6624,5 +6624,180 @@
     "title": "Ender ordet på -ende eller -ene?",
     "instruction": "Er det noget, man gør, eller er det flere ting?",
     "printTitle": "Ender ordet på ‑ende eller ‑ene?"
+  },
+  "K-157": {
+    "title": "Hvor mange er vi i dag?",
+    "instruction": "Hvor mange børn er der? Sæt ring om tallet."
+  },
+  "K-088": {
+    "title": "Hop, klap og tæl",
+    "instruction": "Gør det lige så mange gange, som terningen viser."
+  },
+  "K-129": {
+    "title": "Nul: ingen tilbage",
+    "instruction": "Hvor er der ingen tilbage? Sæt ring om den tomme tallerken."
+  },
+  "K-161": {
+    "title": "Hvad er der sket? Før og efter",
+    "instruction": "Se på før og efter. Hvor mange kom der til?"
+  },
+  "K-822": {
+    "title": "Stempl med klodser: hvilken form kommer der?",
+    "instruction": "Hvilken form laver bunden? Sæt ring om den.",
+    "printTitle": "Stempl med klodser: hvilken form kommer der?"
+  },
+  "K-153": {
+    "title": "Byg efter billedet",
+    "instruction": "Byg det, du ser. Hvilket lille billede er magen til?"
+  },
+  "K-154": {
+    "title": "Kogle, blad, kogle, blad: læg dit eget mønster",
+    "instruction": "Læg mønsteret videre i de tomme felter.",
+    "printTitle": "Kogle, blad, kogle, blad: læg dit eget mønster"
+  },
+  "K-958": {
+    "title": "Pileveje: vis bien vej",
+    "instruction": "Følg pilene. Hvor kommer bien hen?"
+  },
+  "K-955": {
+    "title": "Hvor er der tal omkring os?",
+    "instruction": "Find tallet på billedet, og sæt ring om det samme tal.",
+    "printTitle": "Hvor er der tal omkring os?"
+  },
+  "K-087": {
+    "title": "En hel og en halv",
+    "instruction": "Hvor er de to stykker lige store? Sæt ring om billedet."
+  },
+  "K-821": {
+    "title": "Vis og fortæl, hvordan du fandt ud af det",
+    "instruction": "Hør historien, tæl på billederne, og vis din måde.",
+    "printTitle": "Vis og fortæl, hvordan du fandt ud af det"
+  },
+  "K-180": {
+    "title": "Hvor mange fødder langt er tæppet?",
+    "instruction": "Tæl hænderne eller fødderne. Sæt ring om tallet.",
+    "printTitle": "Hvor mange fødder langt er tæppet?"
+  },
+  "K-956": {
+    "title": "Mål rigtigt: klodserne skal ligge tæt",
+    "instruction": "Hvilket billede er målt rigtigt? Sæt ring om det.",
+    "printTitle": "Mål rigtigt: klodserne skal ligge tæt"
+  },
+  "K-135": {
+    "title": "Vægten med to skåle",
+    "instruction": "Se på vægten, og hør efter: Hvad er tungest, eller hvad er lettest?"
+  },
+  "K-885": {
+    "title": "Hvor er der plads til mest vand?",
+    "instruction": "Sammenlign to ting. Hvor er der plads til mest vand?",
+    "printTitle": "Hvor er der plads til mest vand?"
+  },
+  "K-886": {
+    "title": "Morgen, middag, aften og nat",
+    "instruction": "Hvornår på dagen er det? Sæt ring om svaret."
+  },
+  "K-137": {
+    "title": "Hvor mange gange skal vi sove?",
+    "instruction": "Hør efter: Hvilken dag er det i morgen, eller hvilken dag var det i går?",
+    "printTitle": "Hvor mange gange skal vi sove?"
+  },
+  "K-138": {
+    "title": "Hvad tager længst tid?",
+    "instruction": "Sammenlign to ting, og hør efter: Hvad tager længst eller kortest tid?"
+  },
+  "K-823": {
+    "title": "Hvad fandt vi flest af? Lav et billeddiagram",
+    "instruction": "Se på søjlerne, og hør efter: Hvad er der flest eller færrest af?",
+    "printTitle": "Hvad fandt vi flest af? Lav et billeddiagram"
+  },
+  "K-160": {
+    "title": "Brætspil: frem og tilbage",
+    "instruction": "Ryk frem. Hvilket felt kommer brikken til?"
+  },
+  "K-181": {
+    "title": "Terning og streger: hvilket tal kom flest gange?",
+    "instruction": "Tæl stregerne, og hør efter: Hvilket tal kom flest eller færrest gange?",
+    "printTitle": "Terning og streger: hvilket tal kom flest gange?"
+  },
+  "K-139": {
+    "title": "Butiksleg: betal med kroner",
+    "instruction": "Betal med enkroner og tokroner."
+  },
+  "K-768": {
+    "title": "Hvad er væk? Huskeleg",
+    "instruction": "Husk tingene. Én er væk. Hvilken?"
+  },
+  "G1-988": {
+    "title": "Skriv tallene 0 til 9 i et ternet hæfte",
+    "instruction": "Hvilket tal er skrevet rigtigt? Skriv så ét tal i hvert felt.",
+    "printTitle": "Skriv tallene 0 til 9 i et ternet hæfte"
+  },
+  "G1-673": {
+    "title": "Nul i et regnestykke",
+    "instruction": "Regn med nul, og brug billederne."
+  },
+  "G1-989": {
+    "title": "Hvor er den? Foran, bagved, til venstre for",
+    "instruction": "Hvor er tingen? Sæt ring om det rigtige.",
+    "printTitle": "Hvor er den? Foran, bagved, til venstre for"
+  },
+  "G1-914": {
+    "title": "Terning, kasse, kugle, cylinder og kegle",
+    "instruction": "Hvilken figur ligner tingen? Sæt ring om navnet.",
+    "printTitle": "Terning, kasse, kugle, cylinder og kegle"
+  },
+  "G1-916": {
+    "title": "Byg med terninger efter en model",
+    "instruction": "Byg magen til. Hvor mange terninger skal du bruge?",
+    "printTitle": "Byg med terninger efter en model"
+  },
+  "G1-674": {
+    "title": "Hvordan regnede du 7 + 8? Sammenlign måder",
+    "instruction": "Prøv tre måder at lægge sammen på.",
+    "printTitle": "Hvordan regnede du 7 + 8? Sammenlign måder"
+  },
+  "G1-677": {
+    "title": "Forskellen: tæl op fra 8 til 12",
+    "instruction": "Hop på talrækken, og find forskellen.",
+    "printTitle": "Forskellen: tæl op fra 8 til 12"
+  },
+  "G1-909": {
+    "title": "En meter: hvad er kortere, hvad er længere?",
+    "instruction": "Er tingen kortere eller længere end en meter? Gæt først.",
+    "printTitle": "En meter: hvad er kortere, hvad er længere?"
+  },
+  "G1-910": {
+    "title": "Centimeter: mål og tegn med lineal",
+    "instruction": "Læs af på linealen, og tegn linjestykker.",
+    "printTitle": "Centimeter: mål og tegn med lineal"
+  },
+  "G1-911": {
+    "title": "Tungere, lettere eller lige tung?",
+    "instruction": "Se på vægten, og find de ord, der passer.",
+    "printTitle": "Tungere, lettere eller lige tung?"
+  },
+  "G1-912": {
+    "title": "Samme beløb på flere måder",
+    "instruction": "Find de penge, der giver det samme beløb."
+  },
+  "G1-671": {
+    "title": "I butikken: betal, og få penge tilbage",
+    "instruction": "Betal med en mønt. Hvor mange penge får du tilbage?",
+    "printTitle": "I butikken: betal, og få penge tilbage"
+  },
+  "G1-920": {
+    "title": "Vis robotten vej: frem og drej",
+    "instruction": "Følg beskederne. Hvor ender robotten?",
+    "printTitle": "Vis robotten vej: frem og drej"
+  },
+  "G1-182": {
+    "title": "Halvtreds, tres, halvfjerds, firs, halvfems",
+    "instruction": "Tæl bundterne, og find tallene fra 10 til 50.",
+    "printTitle": "Halvtreds, tres, halvfjerds, firs, halvfems"
+  },
+  "G1-181": {
+    "title": "Enerne først: syvogtredive er 37",
+    "instruction": "Del ordet i enere og tiere. Tallene er fra 21 til 39.",
+    "printTitle": "Enerne først: syvogtredive er 37"
   }
 }

@@ -20719,6 +20719,34 @@
    ],
    "why": "In »Løbende og løbene: -ende eller -ene?« (3. klasse) the pupil spells, sets marks and corrects (guiding area Korrektur). In »Løbende og løbene: -ende eller -ene?« (3. klasse) the pupil notices forms and kinds of words and plays with language (guiding area Sproglig bevidsthed).",
    "review": "da-lit-3-points"
+  },
+  "1:danish-tens-names": {
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Halvtreds, tres, halvfjerds, firs, halvfems« (1. klasse) the pupil reads, writes, orders and splits numbers (guiding area Tal). In »Halvtreds, tres, halvfjerds, firs, halvfems« (1. klasse) the pupil explains and compares ways of working with mathematical words (guiding area Kommunikation).",
+   "review": "da-math-points"
+  },
+  "1:danish-ones-first": {
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Enerne først: syvogtredive er 37« (1. klasse) the pupil reads, writes, orders and splits numbers (guiding area Tal). In »Enerne først: syvogtredive er 37« (1. klasse) the pupil explains and compares ways of working with mathematical words (guiding area Kommunikation).",
+   "review": "da-math-points"
   }
  }
 }

@@ -720,6 +720,8 @@
   ],
   "1:vowel-letter-two-sounds": ["1:long-or-short-vowel"],
   "1:soft-d": ["1:letter-sound-intro"],
+  "1:danish-tens-names": ["1:tens-and-ones"],
+  "1:danish-ones-first": ["1:danish-tens-names"],
   "2:present-tense-r": ["2:verb-forms"],
   "3:infinitive-or-present": ["2:present-tense-r"],
   "3:ending-ende-or-ene": ["3:plural-nouns"],

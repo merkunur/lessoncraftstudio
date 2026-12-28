@@ -78,6 +78,10 @@
     {
      "id": "F2.SPC.5.GP3.6",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP1.4",
+     "rel": "teaches"
     }
    ],
    "why": "Extending and filling a pattern is 'Distingue y reproduce patrones de repetición o crecimiento en una secuencia' (2° de preescolar). GP3 asks the child to create patterns ('Crea patrones de repetición y crecimiento'), which completing a given one only prepares.",
@@ -501,8 +505,14 @@
   },
   "K:mirror-image": {
    "none": "Reflection is not named before 3° de primaria (simetría, F4.SPC.15.G3.1); too far from a preschool picture task.",
-   "why": "No process of Fase 2 or Fase 3 mentions mirror images or symmetry.",
-   "review": "author-math"
+   "why": "The child compares the forms on both sides of a wing.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP2.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:odd-even-pairing": {
    "none": "Par / impar is not named anywhere in Fases 2 to 4.",
@@ -2329,6 +2339,10 @@
     {
      "id": "F2.HC.2.GP1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.9.GP1.2",
+     "rel": "teaches"
     }
    ],
    "why": "Fase 2 has no grafomotricidad process; controlled strokes are the step before 'Usa grafías para representar su nombre y otras palabras conocidas' (3° de preescolar).",
@@ -2343,6 +2357,14 @@
     {
      "id": "F2.LEN.1.GP3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.ENS.7.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.1.GP2.1",
+     "rel": "teaches"
     }
    ],
    "why": "A self-portrait and drawings of what I like and can do are 'la representación de emociones y experiencias' with 'recursos gráficos'; GP3.1 of contenido 1 asks the same content ('vivencias, gustos, preferencias') but 'de manera oral', so a page only prepares it.",
@@ -2518,6 +2540,10 @@
     {
      "id": "F3.LEN.3.G1.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.7.GP1.2",
+     "rel": "teaches"
     }
    ],
    "why": "Ordering pictures first-next-last is the step before 'Narra historias ... considerando los momentos de inicio, desarrollo y final' (oral, 3° de preescolar) and before 1°'s 'Identifica la secuencia de acciones ... en una historia'.",
@@ -2563,6 +2589,10 @@
     },
     {
      "id": "F2.LEN.4.GP3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.4.GP2.2",
      "rel": "teaches"
     }
    ],
@@ -3333,6 +3363,10 @@
     {
      "id": "F2.SPC.3.GP3.5",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.1.GP1.2",
+     "rel": "teaches"
     }
    ],
    "why": "'Observa y nombra ... las partes de su cuerpo' (preschool). First grade asks to 'Compara y representa las partes externas del cuerpo humano, explica su funcionamiento'.",
@@ -3453,6 +3487,10 @@
     {
      "id": "F2.SPC.8.GP3.5",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.7.GP2.1",
+     "rel": "teaches"
     }
    ],
    "why": "'Distingue los materiales de la naturaleza, de los fabricados por el ser humano'.",
@@ -3492,6 +3530,14 @@
     },
     {
      "id": "F2.ENS.2.GP3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.2.GP2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.7.GP2.2",
      "rel": "teaches"
     }
    ],
@@ -3870,6 +3916,10 @@
     {
      "id": "F3.ENS.17.G2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.7.GP2.1",
+     "rel": "teaches"
     }
    ],
    "why": "Transport is named only once in Fases 2 to 4, in 2° de primaria: changes and continuities in the community \"con relación a las comunicaciones y los transportes\". Sorting transport into land, water and air is the prior knowledge for that enquiry, not the enquiry about change over time. Nothing in preescolar names means of transport.",
@@ -4004,6 +4054,10 @@
     {
      "id": "F2.HC.6.GP3.1",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.6.GP1.1",
+     "rel": "teaches"
     }
    ],
    "why": "Ordering the hand-washing steps and choosing the right tool is the hygiene part of \"Propone acciones que contribuyen a mantener su salud y bienestar, relacionadas con higiene personal, limpieza y actividad física\" (3° de preescolar), at the level of choosing the right action on paper. 1° de primaria asks for the reason: \"Reconoce la importancia de la práctica de hábitos de higiene y limpieza … prevención de problemas de salud\"; knowing the habits comes before.",
@@ -4018,6 +4072,10 @@
     {
      "id": "F2.HC.8.GP2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.HC.8.GP1.2",
+     "rel": "teaches"
     }
    ],
    "why": "No process names the street, the traffic light or crossing. The nearest are in the contenido \"Medidas de prevención de accidentes y situaciones de riesgo\": \"Propone y lleva a cabo, acciones de seguridad\" (3° de preescolar) and \"Lleva a cabo acciones para prevenir accidentes y salvaguardar su bienestar y seguridad\" (2° de preescolar). Both ask the child to act; knowing the steps on paper prepares it (rule 5).",
@@ -4098,6 +4156,14 @@
     {
      "id": "F3.LEN.5.G1.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.HC.3.GP2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.9.GP1.2",
+     "rel": "teaches"
     }
    ],
    "why": "Guided drawing gives the child the 'líneas ... formas, imágenes' that GP3.1 expects in 'producciones creativas de expresión gráfica', but copying a model is not yet a creative production; 1° asks to 'Representa objetos, lugares y seres vivos de forma plástica'.",
@@ -4160,6 +4226,10 @@
    "rows": [
     {
      "id": "F2.SPC.5.GP3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.7.GP1.2",
      "rel": "teaches"
     }
    ]
@@ -4373,8 +4443,46 @@
   },
   "K:read-picture-book": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-13 for the English mini-books (Part 8); a language gets its own books, and no unit of this language teaches the point yet. Read it against the wording when the first books of this language are written.",
-   "review": "readers 2026-11-13"
+   "why": "The child listens to the little book, joins in and tells a piece of it. The child describes the place of the book and compares it with one it knows. The child explains with the picture what happened. The child tells the book in order with the pictures. The child finds out from the pictures what the book says. The child links the book with its own day. The child says what the book or the letter is for. The children tell what they know of rain and animals of the rain. The child describes the bird and what it looks for in the flower. The child follows in the book what the bean needs to grow.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.LEN.2.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.2.GP1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.2.GP1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.5.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.5.GP1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.5.GP2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.1.GP1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.1.GP2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.1.GP2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:read-decodable-text": {
    "none": "not yet read against this curriculum",
@@ -4448,8 +4556,18 @@
   },
   "K:fact-text-key-details": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-15 for the English fact texts of Kindergarten (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first fact texts of this language are written.",
-   "review": "year-design 2026-11-15"
+   "why": "The child listens to a text that tells something true and knows what it is for. The child looks in a book and in the picture for the answer to a question.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.LEN.5.GP2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.1.GP2.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:fact-text-main-topic": {
    "none": "not yet read against this curriculum",
@@ -5119,8 +5237,14 @@
   },
   "K:fact-draw-label-write": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the drawing and writing of Kindergarten (Part 12.3: an opinion with a reason, facts and labels, a small moment in order, a detail added in the author chair); the sentence frames and the word banks are English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "The child names the parts of an animal and says what they are for.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.SPC.1.GP2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:small-moment-draw-write": {
    "none": "not yet read against this curriculum",
@@ -5134,6 +5258,14 @@
    "rows": [
     {
      "id": "F2.LEN.6.GP3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.6.GP2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.9.GP2.2",
      "rel": "teaches"
     }
    ]
@@ -5150,8 +5282,14 @@
   },
   "K:compare-two-stories": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English reading of Kindergarten (Part 12.3: comparing the adventures of the characters in two read-aloud stories); the skill is not bound to English, but the stories are. Read it against the wording when the story units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "The child changes the wolf, the place or the end of a known tale.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.LEN.2.GP2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:first-middle-last-sound": {
    "none": "not yet read against this curriculum",
@@ -5165,8 +5303,14 @@
   },
   "K:wind-watch": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "The child looks at the same sign every day to know whether there is wind.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.SPC.3.GP1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:rain-gauge": {
    "none": "not yet read against this curriculum",
@@ -5235,8 +5379,18 @@
   },
   "K:boat-test": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "The child tries boats of different materials and finds out which one gets soaked. The child loads cubes one by one and tells what changed when the boat sank.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.SPC.8.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.8.GP2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:boat-compare": {
    "none": "not yet read against this curriculum",
@@ -5303,8 +5457,14 @@
   },
   "K:calm-down": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten health pages of the English year (Stage D-5 batch K2); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "The child notices that a friend is upset and breathes with the friend. The child learns to give space, a hand or a slow breath to somebody who needs it.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.HC.4.GP2.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:kind-words": {
    "none": "not yet read against this curriculum",
@@ -5866,6 +6026,26 @@
     {
      "id": "F2.ENS.7.GP3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.7.GP2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.6.GP2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.2.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.2.GP2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.2.GP2.2",
+     "rel": "teaches"
     }
    ]
   },
@@ -5881,8 +6061,18 @@
   },
   "K:goods-and-services": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "why": "The child sees whom cooking, repairing and driving help. The child hears what is done in other homes, told by who wants to. The child says why the work at home matters as much as the work outside.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.ENS.5.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.5.GP1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:our-flag": {
    "none": "not yet read against this curriculum",
@@ -5891,6 +6081,10 @@
    "rows": [
     {
      "id": "F2.ENS.3.GP3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.3.GP2.3",
      "rel": "teaches"
     }
    ]
@@ -6393,8 +6587,14 @@
   },
   "K:compare-capacity": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the Swedish year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "The child pours water from one vessel to another and says empty, half, full.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP1.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:units-give-different-numbers": {
    "none": "not yet read against this curriculum",
@@ -7521,6 +7721,10 @@
     {
      "id": "F2.HC.1.GP3.4",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.7.GP1.2",
+     "rel": "teaches"
     }
    ]
   },
@@ -7851,7 +8055,14 @@
   },
   "K:new-word-in-a-story": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "why": "The child guesses an unknown word from the rest of the rhyme.",
+   "rows": [
+    {
+     "id": "F2.LEN.3.GP2.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:new-word-in-a-fact-text": {
    "none": "not yet read against this curriculum",
@@ -8145,7 +8356,14 @@
   },
   "K:listen-and-follow-directions": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "why": "The child listens to the end and waits for its turn.",
+   "rows": [
+    {
+     "id": "F2.LEN.1.GP2.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:count-and-mark": {
    "none": "not yet read against this curriculum",
@@ -8203,7 +8421,14 @@
   },
   "K:food-allergies-keep-friends-safe": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "The child learns that a food good for one may harm another. The group agrees how to look after a friend with an allergy.",
+   "rows": [
+    {
+     "id": "F2.HC.8.GP1.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:safety-gear": {
    "none": "not yet read against this curriculum",
@@ -8211,7 +8436,14 @@
   },
   "K:safe-places-to-play": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "The children agree on rules for slide, swing and scissors.",
+   "rows": [
+    {
+     "id": "F2.HC.8.GP1.4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:my-home-address": {
    "none": "not yet read against this curriculum",
@@ -8465,7 +8697,14 @@
   },
   "K:places-on-the-school-map": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "The child finds places of the school by what is near them.",
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP2.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:how-needs-and-wants-are-met": {
    "none": "not yet read against this curriculum",
@@ -8698,7 +8937,14 @@
   },
   "K:make-a-picture-graph": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "The children lay what they found in rows and compare them.",
+   "rows": [
+    {
+     "id": "F2.SPC.7.GP2.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:income-or-gift": {
    "none": "not yet read against this curriculum",
@@ -9036,11 +9282,33 @@
   },
   "K:picture-dictionary": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "The child collects pictures of things that belong to the feast. The child meets new words of a rhyme and asks what they mean.",
+   "rows": [
+    {
+     "id": "F2.ENS.3.GP1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.3.GP1.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:characters-in-a-play": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "The child gives voice and face to a figure that is glad, afraid or surprised. The child tells the known tale in order with puppets.",
+   "rows": [
+    {
+     "id": "F2.HC.4.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.2.GP2.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:predict-and-find-clues": {
    "none": "not yet read against this curriculum",
@@ -9063,7 +9331,18 @@
   },
   "K:posters-persuade": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "The child makes a poster that asks others to look after water and plants. The child draws and dictates a message for everybody.",
+   "rows": [
+    {
+     "id": "F2.ENS.1.GP2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.7.GP2.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:class-research-plan": {
    "none": "not yet read against this curriculum",
@@ -9301,7 +9580,14 @@
   },
   "K:everyone-learns-their-way": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
+   "why": "The child sees that friends say the same with hands, drawings or song.",
+   "rows": [
+    {
+     "id": "F2.LEN.1.GP1.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:foods-that-help-me-grow": {
    "none": "not yet read against this curriculum",
@@ -9415,7 +9701,18 @@
   },
   "K:class-thank-you-note": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "why": "The child finds out that a drawn and dictated note reaches another person. The group sends its thanks to persons of the school and of the home.",
+   "rows": [
+    {
+     "id": "F2.LEN.7.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.7.GP2.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:share-and-celebrate": {
    "none": "not yet read against this curriculum",
@@ -9470,7 +9767,18 @@
   },
   "K:choose-a-book-and-read": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "The child chooses a book for a wish and says what it may be about. The child shows its favourite page to the others and says why it likes it.",
+   "rows": [
+    {
+     "id": "F2.LEN.5.GP2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.5.GP2.4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:my-new-words": {
    "none": "not yet read against this curriculum",
@@ -9508,7 +9816,14 @@
   },
   "K:solve-it-in-six-steps": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "Two children stop, say what they want and take turns.",
+   "rows": [
+    {
+     "id": "F2.HC.5.GP1.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-p"
   },
   "K:germs-spread-vaccines-help": {
    "none": "not yet read against this curriculum",
@@ -9872,8 +10187,14 @@
   },
   "K:dictate-a-story": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "The child dictates its sentence and sees it written word by word.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.LEN.7.GP2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:saint-martin-story": {
    "none": "not yet read against this curriculum",
@@ -10044,8 +10365,14 @@
   },
   "K:harvest-festival": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "The child finds out where maize, bean, squash and carrot grow.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.SPC.1.GP2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:our-tree-through-the-year": {
    "none": "not yet read against this curriculum",
@@ -10058,6 +10385,10 @@
     },
     {
      "id": "F2.SPC.7.GP3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.1.GP1.2",
      "rel": "teaches"
     }
    ]
@@ -10095,8 +10426,14 @@
   },
   "K:build-instruments": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "The child makes and plays an instrument heard at the feasts of its community.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.ENS.3.GP1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:electricity-detectives": {
    "none": "not yet read against this curriculum",
@@ -10125,8 +10462,14 @@
   },
   "P:caterpillar-to-butterfly": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "The child tells with its body and its words how the caterpillar changes.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.SPC.1.GP2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:be-seen": {
    "none": "not yet read against this curriculum",
@@ -10250,13 +10593,31 @@
     {
      "id": "F2.ENS.3.GP3.1",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.3.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.3.GP1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.3.GP2.5",
+     "rel": "teaches"
     }
    ]
   },
   "K:food-from-around-the-world": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "The child gets to know dishes of its place and of other regions.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.HC.7.GP2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:children-conference": {
    "none": "not yet read against this curriculum",
@@ -10275,8 +10636,14 @@
   },
   "K:repair-not-throw-away": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "The child helps to repair and takes the idea home.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.ENS.2.GP2.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:our-town-places": {
    "none": "not yet read against this curriculum",
@@ -10399,6 +10766,10 @@
     },
     {
      "id": "F2.HC.4.GP3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.8.GP1.1",
      "rel": "teaches"
     }
    ]
@@ -10861,8 +11232,14 @@
   },
   "K:treasure-map-for-a-friend": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "why": "The child finds a place by the things near it.",
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:sounds-from-moving-air": {
    "none": "not yet read against this curriculum",
@@ -11225,6 +11602,10 @@
     {
      "id": "F2.LEN.3.GP1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.3.GP1.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child puts the steps of a game in order, explains the game and its rules to others and plays it with them.",
@@ -11383,6 +11764,14 @@
     {
      "id": "F3.SPC.8.G1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.2.GP1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.2.GP2.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child names the sun, the earth, the moon and the stars and draws the sky by day and by night.",
@@ -11401,6 +11790,10 @@
     {
      "id": "F3.SPC.8.G2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.3.GP1.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child looks at the moon on several evenings, draws its lit part with the date and finds when it was roundest.",
@@ -11652,6 +12045,10 @@
     {
      "id": "F2.HC.5.GP1.3",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.1.GP1.1",
+     "rel": "teaches"
     }
    ],
    "why": "Children invent a game from a place, a thing, a movement and one rule, try it and teach it to another group.",
@@ -11744,6 +12141,10 @@
     {
      "id": "F2.LEN.6.GP3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.7.GP1.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child tries chalk, brush, clay, scissors and glue, chooses a tool for a purpose and makes a picture with it.",
@@ -12544,6 +12945,10 @@
     {
      "id": "F2.SPC.5.GP2.7",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP1.4",
+     "rel": "teaches"
     }
    ],
    "why": "The child continues a pattern of flowers round a midsummer wreath (AB, then ABB, then ABC).",
@@ -12601,7 +13006,18 @@
   },
   "P:peel-to-soil": {
    "none": "a point of the year before school: no goal of the documents registered here asks for it",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.ENS.2.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.1.GP2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sees that food comes from the earth and goes back to it. The child digs up the peel and says what happened to it."
   },
   "P:my-coat-hook": {
    "rows": [
@@ -12627,6 +13043,10 @@
    "rows": [
     {
      "id": "F2.HC.8.GP2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.8.GP1.2",
      "rel": "teaches"
     }
    ],
@@ -12681,6 +13101,10 @@
    "rows": [
     {
      "id": "F2.ENS.3.GP3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.3.GP2.3",
      "rel": "teaches"
     }
    ],
@@ -13311,6 +13735,14 @@
     {
      "id": "F3.SPC.11.G2.4",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.4.GP1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP2.6",
+     "rel": "teaches"
     }
    ],
    "why": "The child shares up to ten things among two or three children, sees when a share is not fair and says what is left over. A goal marked as prepared comes later or asks for more than this page.",
@@ -13318,7 +13750,14 @@
   },
   "K:grows-along": {
    "none": "no content of preschool to 3rd grade is about two sizes that grow together",
-   "review": "crosswalk-new-4, 2026-12-22"
+   "review": "es-adapt-p",
+   "rows": [
+    {
+     "id": "F2.SPC.7.GP1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares things in three sizes and lays them in order."
   },
   "K:recipe-for-two": {
    "rows": [
@@ -13401,6 +13840,10 @@
     {
      "id": "F2.SPC.6.GP3.6",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.6.GP2.5",
+     "rel": "teaches"
     }
    ],
    "why": "The child says which of two things takes longer and measures time with claps in a steady beat and with a sand timer.",
@@ -13433,6 +13876,10 @@
     {
      "id": "F3.SPC.3.G1.4",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.7.GP1.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child compares two cupboards and says what stands in the wrong place with above, below, next to and between. A goal marked as prepared comes later or asks for more than this page.",
@@ -13849,6 +14296,10 @@
     {
      "id": "F3.SPC.1.G1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.3.GP1.5",
+     "rel": "teaches"
     }
    ],
    "why": "The child bends the own body, shows and names the joints on itself and on a drawing and says bent or straight. A goal marked as prepared comes later or asks for more than this page.",
@@ -13922,6 +14373,10 @@
     },
     {
      "id": "F2.SPC.3.GP3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.1.GP2.1",
      "rel": "teaches"
     }
    ],
@@ -14073,6 +14528,10 @@
     {
      "id": "F2.SPC.6.GP3.6",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.4.GP1.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child sings the twelve months in order, fills the train of the year and reads how many children have a birthday in a month. A goal marked as prepared comes later or asks for more than this page.",
@@ -14087,6 +14546,10 @@
     {
      "id": "F3.SPC.15.G1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.6.GP2.5",
+     "rel": "teaches"
     }
    ],
    "why": "The child tells the year of the class, puts its big moments in order and finds a picture that is out of place. A goal marked as prepared comes later or asks for more than this page.",
@@ -14129,6 +14592,10 @@
     {
      "id": "F3.SPC.3.G1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.ENS.2.GP2.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child tells town from country, matches a home with its landscape, names shutters, balconies and roofs and draws a home. A goal marked as prepared comes later or asks for more than this page.",
@@ -14209,6 +14676,10 @@
     {
      "id": "F2.LEN.6.GP3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.7.GP1.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child makes a message with drawings, signs, arrows and letters and tells what each sign means.",
@@ -14246,6 +14717,14 @@
     },
     {
      "id": "F2.HC.4.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.2.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.2.GP1.3",
      "rel": "teaches"
     }
    ],
@@ -15378,7 +15857,11 @@
     },
     {
      "id": "F2.SPC.3.GP1.2",
-     "rel": "extends"
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.1.GP1.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child goes outside, colours what it saw, heard, felt and smelled, draws its finest find and shows it in the circle. A goal marked as extended is already passed: the page goes further.",
@@ -15396,6 +15879,14 @@
     },
     {
      "id": "F2.SPC.8.GP3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.2.GP1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.2.GP2.1",
      "rel": "teaches"
     }
    ],
@@ -15420,7 +15911,7 @@
     },
     {
      "id": "F2.HC.2.GP2.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child matches heart, lungs, stomach, muscles, knee and elbow to what they do and finds what goes faster after running. A goal marked as prepared comes later or asks for more than this page.",
@@ -15491,6 +15982,10 @@
     {
      "id": "F2.HC.3.GP3.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.9.GP2.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child tests a winding crane it built itself, finds things with a hinge and draws its own crane. A goal marked as prepared comes later or asks for more than this page.",
@@ -15879,7 +16374,11 @@
     },
     {
      "id": "F2.SPC.3.GP2.4",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.4.GP2.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up. A goal marked as prepared comes later or asks for more than this page.",
@@ -15921,6 +16420,14 @@
     },
     {
      "id": "F2.ENS.3.GP3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.3.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.3.GP2.3",
      "rel": "teaches"
     }
    ],
@@ -16840,6 +17347,10 @@
     },
     {
      "id": "F2.ENS.3.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.ENS.3.GP2.4",
      "rel": "teaches"
     }
    ],

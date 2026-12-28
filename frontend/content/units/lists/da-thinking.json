@@ -1,0 +1,294 @@
+{
+ "$comment": "Tænkeopgaver, 0.–3. klasse: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "dak-taenk-kig-og-find",
+   "slug": "kig-sammenlign-og-find-ud-af-det-boernehaveklassen",
+   "title": "Kig, sammenlign og find ud af det",
+   "grade": "K",
+   "subject": "thinking",
+   "metaTitle": "Tænkeopgaver til 0. klasse: Kig og find | Forløb",
+   "metaDescription": "Tænkeopgaver til børnehaveklassen: {L} lektioner over {W} uger med ens og forskellig, find fejl, skygger, labyrinter, huskeleg og billeder i kvadratnet.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ],
+     "title": "Ens eller forskellig?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ],
+     "title": "Find fejlene i billedet",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ],
+     "title": "Hvis skygge er det?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:what-is-missing",
+     "types": [
+      "K-768"
+     ],
+     "title": "Hvad er væk? Huskeleg",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405",
+      "K-406"
+     ],
+     "title": "Find vej i labyrinten",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-286",
+      "K-298"
+     ],
+     "title": "Tegn efter i kvadratnettet",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:matrix-logic",
+     "types": [
+      "K-068"
+     ],
+     "title": "Hvad passer i hullet?",
+     "line": "BH.0.K2"
+    }
+   ]
+  },
+  {
+   "id": "da1-taenk-gaader",
+   "slug": "gaader-koder-og-labyrinter-1-klasse",
+   "title": "Gåder, koder og labyrinter",
+   "grade": "1",
+   "subject": "thinking",
+   "metaTitle": "Tænkeopgaver til 1. klasse: Gåder og koder | Forløb",
+   "metaDescription": "Tænkeopgaver til 1. klasse: {L} lektioner over {W} uger med find fejl, labyrinter, billedsudoku, logiske gåder og en hemmelig kode, som eleverne selv knækker.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413",
+      "G1-415"
+     ],
+     "title": "Hvor mange fejl kan du finde?",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-422",
+      "G1-423"
+     ],
+     "title": "Find den korteste vej",
+     "line": "MAT.3.K1 MAT.3.K3"
+    },
+    {
+     "point": "1:picture-analogies",
+     "types": [
+      "G1-157"
+     ],
+     "title": "Billedgåder: hvad hører sammen?",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "1:picture-sudoku",
+     "types": [
+      "G1-158"
+     ],
+     "title": "Billedsudoku",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "title": "Læs sporene: hvem er det?",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "1:secret-code",
+     "types": [
+      "G1-540",
+      "G1-542"
+     ],
+     "title": "Hemmelig talkode: tal bliver til bogstaver",
+     "line": "MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-taenk-proev-dig-frem",
+   "slug": "proev-dig-frem-taenkeopgaver-2-klasse",
+   "title": "Prøv dig frem, og fortæl hvordan",
+   "grade": "2",
+   "subject": "thinking",
+   "metaTitle": "Tænkeopgaver til 2. klasse: Logik og gæt | Forløb",
+   "metaDescription": "Tænkeopgaver til 2. klasse: {L} lektioner over {W} uger, hvor eleverne prøver sig frem, finder alle muligheder, læser spor og fortæller, hvordan de tænkte.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ],
+     "title": "Find ti fejl, og skriv dem",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319"
+     ],
+     "title": "Tre spor, ét svar",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "2:logic-grid",
+     "id": "ja-nej-og-enten-eller",
+     "types": [
+      "G2-344"
+     ],
+     "title": "Ja, nej og enten-eller",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "2:find-all-combinations",
+     "types": [
+      "G2-943"
+     ],
+     "title": "Huer og vanter: find alle måder",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "2:guess-and-check",
+     "types": [
+      "G2-002"
+     ],
+     "title": "Gæt, prøv og ret",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "2:ask-and-write-story-problems",
+     "types": [
+      "G2-961"
+     ],
+     "title": "Hvad kan du regne ud? Find på din egen opgave",
+     "line": "MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-taenk-strategier",
+   "slug": "loes-problemer-med-strategier-3-klasse",
+   "title": "Løs problemer: vælg en vej, og begrund",
+   "grade": "3",
+   "subject": "thinking",
+   "metaTitle": "Problemløsning i 3. klasse: Strategier og logik | Forløb",
+   "metaDescription": "Problemløsning i 3. klasse: {L} lektioner over {W} uger, hvor eleverne vælger en strategi, løser logikopgaver, finder alle muligheder og begrunder deres svar.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ],
+     "title": "Sortér i to cirkler",
+     "line": "MAT.3.K1 MAT.3.K4"
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378",
+      "G3-379"
+     ],
+     "title": "Logikopgaver med mange spor",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "3:latin-square-sudoku",
+     "types": [
+      "G3-348"
+     ],
+     "title": "Stor billedsudoku",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "3:magic-squares",
+     "types": [
+      "G3-349"
+     ],
+     "title": "Magiske kvadrater",
+     "line": "MAT.3.K1 MAT.3.K2"
+    },
+    {
+     "point": "3:choose-a-strategy",
+     "types": [
+      "G3-006"
+     ],
+     "title": "Vælg en strategi: tegn, prøv, lav en tabel",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "3:count-all-possibilities",
+     "types": [
+      "G3-646"
+     ],
+     "title": "Alle muligheder i en tabel og et træ",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "3:always-sometimes-never",
+     "types": [
+      "G3-007"
+     ],
+     "title": "Altid, nogle gange eller aldrig?",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "3:invent-word-problems",
+     "types": [
+      "G3-290"
+     ],
+     "title": "Find på en regnehistorie til 24 : 4",
+     "line": "MAT.3.K1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "da1-taenk-gaader"
+  ],
+  "2": [
+   "da2-taenk-proev-dig-frem"
+  ],
+  "3": [
+   "da3-taenk-strategier"
+  ],
+  "K": [
+   "dak-taenk-kig-og-find"
+  ]
+ }
+}

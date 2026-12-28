@@ -50,6 +50,11 @@
   "K:arrow-code-paths": {
    "rows": [
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.12",
      "rel": "teaches",
      "grade": "P"
@@ -60,8 +65,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:what-is-in-the-wrong-place": {
    "rows": [
@@ -182,13 +186,22 @@
   "K:measure-fair": {
    "rows": [
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.9",
      "rel": "prepares",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:compare-area": {
    "rows": [
@@ -243,6 +256,16 @@
   "K:estimate-with-hands-and-feet": {
    "rows": [
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.9",
      "rel": "teaches",
      "grade": "P"
@@ -253,8 +276,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:measure-material-for-crafts": {
    "rows": [
@@ -275,6 +297,11 @@
   "K:which-holds-more": {
    "rows": [
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.9",
      "rel": "teaches",
      "grade": "P"
@@ -285,8 +312,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:pour-and-compare": {
    "rows": [
@@ -369,12 +395,12 @@
    "rows": [
     {
      "id": "BH.0.O2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "0"
     },
     {
      "id": "BH.0.K2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "0"
     },
     {
@@ -399,7 +425,7 @@
     },
     {
      "id": "BH.0.O2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "0"
     },
     {
@@ -473,6 +499,11 @@
      "grade": "0"
     },
     {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.12",
      "rel": "teaches",
      "grade": "P"
@@ -498,6 +529,11 @@
      "grade": "1-3"
     },
     {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.12",
      "rel": "teaches",
      "grade": "P"
@@ -513,6 +549,16 @@
   "K:numbers-around-us": {
    "rows": [
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.5",
      "rel": "teaches",
      "grade": "P"
@@ -523,8 +569,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:subitize": {
    "rows": [
@@ -649,6 +694,11 @@
      "grade": "1-3"
     },
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.12",
      "rel": "teaches",
      "grade": "P"
@@ -680,6 +730,11 @@
    "rows": [
     {
      "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K2",
      "rel": "teaches",
      "grade": "0"
     },
@@ -755,6 +810,16 @@
   "K:make-a-picture-graph": {
    "rows": [
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.11",
      "rel": "teaches",
      "grade": "P"
@@ -765,8 +830,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:income-or-gift": {
    "rows": [
@@ -794,6 +858,11 @@
      "id": "MAT.3.K2",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
     }
    ],
    "by": "authored"
@@ -811,6 +880,11 @@
      "grade": "1-3"
     },
     {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.12",
      "rel": "prepares",
      "grade": "P"
@@ -820,6 +894,11 @@
   },
   "K:faces-of-solids": {
    "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.5.12",
      "rel": "teaches",
@@ -831,8 +910,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:count-forward-missing": {
    "rows": [
@@ -845,6 +923,16 @@
      "id": "MAT.3.O1",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
     }
    ],
    "by": "authored"
@@ -853,6 +941,11 @@
    "rows": [
     {
      "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K2",
      "rel": "teaches",
      "grade": "0"
     },
@@ -922,6 +1015,11 @@
      "grade": "1-3"
     },
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.12",
      "rel": "prepares",
      "grade": "P"
@@ -987,6 +1085,11 @@
      "grade": "1-3"
     },
     {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.12",
      "rel": "teaches",
      "grade": "P"
@@ -1000,6 +1103,16 @@
      "id": "MAT.3.O3",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
     },
     {
      "id": "DPL.5.3",
@@ -1027,6 +1140,11 @@
      "grade": "1-3"
     },
     {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.3",
      "rel": "prepares",
      "grade": "P"
@@ -1042,6 +1160,11 @@
   "K:my-day": {
    "rows": [
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.3",
      "rel": "teaches",
      "grade": "P"
@@ -1052,8 +1175,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:read-a-day-plan": {
    "rows": [
@@ -1148,6 +1270,16 @@
   "K:dice-tally-which-more-often": {
    "rows": [
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.12",
      "rel": "teaches",
      "grade": "P"
@@ -1158,8 +1290,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:estimate": {
    "rows": [
@@ -1194,6 +1325,11 @@
      "grade": "1-3"
     },
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.11",
      "rel": "teaches",
      "grade": "P"
@@ -1217,6 +1353,11 @@
      "id": "MAT.3.O3",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "DPL.5.10",
+     "rel": "prepares",
+     "grade": "P"
     },
     {
      "id": "DPL.5.11",
@@ -1404,7 +1545,13 @@
    "by": "authored"
   },
   "K:explain-how-i-solved": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
    "by": "authored"
   },
   "K:count-on": {
@@ -1418,6 +1565,11 @@
      "id": "MAT.3.K2",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches",
+     "grade": "0"
     }
    ],
    "by": "authored"
@@ -1431,7 +1583,12 @@
     },
     {
      "id": "MAT.3.K2",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -1510,6 +1667,11 @@
      "grade": "1-3"
     },
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.12",
      "rel": "teaches",
      "grade": "P"
@@ -1548,6 +1710,11 @@
      "id": "MAT.3.O1",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
     }
    ],
    "by": "authored"
@@ -1586,7 +1753,12 @@
    "rows": [
     {
      "id": "BH.0.K2",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches",
      "grade": "0"
     },
     {
@@ -1648,7 +1820,7 @@
    "rows": [
     {
      "id": "BH.0.K2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "0"
     },
     {
@@ -1673,7 +1845,7 @@
    "rows": [
     {
      "id": "BH.0.K2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "0"
     },
     {
@@ -1870,7 +2042,13 @@
    "by": "authored"
   },
   "1:write-digits-clearly": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:quick-looks": {
@@ -1912,6 +2090,11 @@
      "id": "MAT.3.K2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -1922,6 +2105,11 @@
      "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -1930,7 +2118,7 @@
    "rows": [
     {
      "id": "MAT.3.K4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -1950,8 +2138,13 @@
     },
     {
      "id": "MAT.3.O2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
     }
    ],
    "by": "authored"
@@ -1981,7 +2174,13 @@
    "by": "authored"
   },
   "1:position-words-in-pictures": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:plan-of-the-classroom": {
@@ -1995,7 +2194,13 @@
    "by": "authored"
   },
   "1:code-a-path": {
-   "none": "no goal of these classes names a route or an instruction in steps",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:ordinal-numbers": {
@@ -2003,6 +2208,11 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -2013,6 +2223,16 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -2044,6 +2264,11 @@
      "id": "MAT.3.K2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
     }
    ],
    "by": "authored"
@@ -2086,7 +2311,7 @@
     },
     {
      "id": "MAT.3.O2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -2096,6 +2321,11 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -2113,6 +2343,11 @@
      "id": "MAT.3.O2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -2123,6 +2358,16 @@
      "id": "MAT.3.K2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -2131,6 +2376,11 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -2153,6 +2403,11 @@
      "id": "MAT.3.K2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -2163,6 +2418,11 @@
      "id": "MAT.3.K2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -2171,6 +2431,11 @@
    "rows": [
     {
      "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -2201,7 +2466,7 @@
    "rows": [
     {
      "id": "MAT.3.K3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -2211,13 +2476,18 @@
    "rows": [
     {
      "id": "MAT.3.O3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
      "id": "NT.2.K3",
      "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -2231,7 +2501,12 @@
     },
     {
      "id": "MAT.3.O3",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -2246,7 +2521,7 @@
     },
     {
      "id": "MAT.3.O3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -2285,7 +2560,7 @@
     },
     {
      "id": "MAT.3.O3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -2317,6 +2592,11 @@
      "id": "MAT.3.K2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -2329,6 +2609,11 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O2",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -2369,7 +2654,12 @@
     },
     {
      "id": "MAT.3.K2",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -2381,6 +2671,11 @@
      "id": "MAT.3.O1",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -2391,6 +2686,16 @@
      "id": "MAT.3.O1",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -2400,6 +2705,11 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -2429,6 +2739,16 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -2495,7 +2815,13 @@
    "by": "authored"
   },
   "1:change-money": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:spend-save-give": {
@@ -2512,6 +2838,11 @@
     {
      "id": "MAT.3.O2",
      "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -2571,7 +2902,12 @@
     },
     {
      "id": "MAT.3.K2",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -2596,6 +2932,11 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -2623,6 +2964,16 @@
      "id": "MAT.3.O1",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -2648,7 +2999,13 @@
    "by": "authored"
   },
   "2:lines-parallel-perpendicular": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:geometry-words": {
@@ -2672,7 +3029,13 @@
    "by": "authored"
   },
   "2:draw-shapes-on-grid": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:shapes-from-clues": {
@@ -2743,7 +3106,13 @@
    "by": "authored"
   },
   "2:ask-and-write-story-problems": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:choose-the-operation": {
@@ -2794,18 +3163,44 @@
      "id": "MAT.3.K3",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
   },
   "2:estimate-lengths": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:read-build-3-digit": {
    "rows": [
     {
      "id": "MAT.3.O1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -2816,6 +3211,16 @@
    "rows": [
     {
      "id": "MAT.3.O1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -2851,6 +3256,16 @@
    "rows": [
     {
      "id": "MAT.3.O1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -2897,6 +3312,11 @@
      "id": "MAT.3.O3",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -2922,6 +3342,11 @@
      "id": "MAT.3.K3",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
     },
     {
      "id": "DPL.5.12",
@@ -2950,7 +3375,13 @@
    "by": "authored"
   },
   "2:cube-buildings-plans": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:add-with-blocks": {
@@ -2962,6 +3393,11 @@
     },
     {
      "id": "MAT.3.O1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -2979,6 +3415,11 @@
      "id": "MAT.3.O1",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -2987,6 +3428,11 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -2998,7 +3444,18 @@
    "by": "authored"
   },
   "2:explain-strategies": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:math-vocabulary": {
@@ -3024,6 +3481,11 @@
     },
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O2",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -3140,6 +3602,11 @@
      "id": "MAT.3.K2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -3148,6 +3615,16 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K3",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -3194,16 +3671,43 @@
      "id": "MAT.3.K4",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
   },
   "2:what-the-graph-tells": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:chart-words-and-own-questions": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:pocket-money-survey": {
@@ -3221,7 +3725,13 @@
    "by": "authored"
   },
   "2:find-all-combinations": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:combinations-system-and-word": {
@@ -3234,6 +3744,16 @@
      "id": "MAT.3.K2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
     },
     {
      "id": "DPL.5.12",
@@ -3257,14 +3777,25 @@
     },
     {
      "id": "MAT.3.K2",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
    "by": "authored"
   },
   "2:more-parts-smaller-parts": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:fractions-same-denominator": {
@@ -3275,7 +3806,7 @@
    "rows": [
     {
      "id": "MAT.3.K2",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -3312,11 +3843,33 @@
    "by": "authored"
   },
   "2:routes-on-a-plan": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:program-a-path": {
-   "none": "no goal of these classes names a route or an instruction in steps",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:tangram-orientation": {
@@ -3350,11 +3903,43 @@
    "by": "authored"
   },
   "3:thousand-bundled": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:represent-numbers-to-1000": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:place-value-to-100000": {
@@ -3376,11 +3961,38 @@
    "by": "authored"
   },
   "3:mental-math-hundreds-tens": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:add-sub-by-place-value": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:clever-calculating": {
@@ -3398,7 +4010,13 @@
    "by": "authored"
   },
   "3:explain-written-addition": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:estimate-by-rounding": {
@@ -3417,17 +4035,44 @@
    "by": "authored"
   },
   "3:choose-method-exact-or-estimate": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:check-results": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:magic-squares": {
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -3440,6 +4085,11 @@
      "id": "MAT.3.K2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -3448,6 +4098,11 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -3475,6 +4130,11 @@
      "id": "MAT.3.K2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -3485,6 +4145,11 @@
      "id": "MAT.3.K2",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -3493,6 +4158,11 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -3524,7 +4194,13 @@
    "by": "authored"
   },
   "3:operation-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:multiply-multiples-of-10": {
@@ -3532,7 +4208,13 @@
    "by": "authored"
   },
   "3:multiply-in-steps": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:written-multiplication": {
@@ -3543,6 +4225,11 @@
    "rows": [
     {
      "id": "MAT.3.K4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -3569,6 +4256,11 @@
      "id": "MAT.3.K3",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -3588,7 +4280,18 @@
    "by": "authored"
   },
   "3:weights-benchmarks-weighing": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:gram-kilogram-tonne": {
@@ -3611,7 +4314,18 @@
    "by": "authored"
   },
   "3:kilometres-and-metres": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:choose-length-unit": {
@@ -3630,15 +4344,48 @@
    "by": "authored"
   },
   "3:tenths-and-decimals": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for decimal numbers in the first classes",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:comma-notation-money-length": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:add-subtract-prices": {
-   "none": "the Danish goals to class 3 calculate with natural numbers; no goal names money or the decimal comma",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:quantity-and-price": {
@@ -3646,7 +4393,18 @@
    "by": "authored"
   },
   "3:convert-and-order-quantities": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:old-body-measures": {
@@ -3667,6 +4425,11 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -3763,7 +4526,7 @@
    "rows": [
     {
      "id": "MAT.3.K1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -3773,14 +4536,20 @@
    "rows": [
     {
      "id": "MAT.3.K1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
    "by": "authored"
   },
   "3:invent-word-problems": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:input-output": {
@@ -3801,6 +4570,11 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -3843,12 +4617,33 @@
      "id": "MAT.3.O3",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
   },
   "3:timetables": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:questions-about-data": {
@@ -3859,7 +4654,7 @@
    "rows": [
     {
      "id": "MAT.3.K4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -3894,6 +4689,11 @@
      "id": "MAT.3.K3",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -3914,6 +4714,11 @@
      "id": "MAT.3.K3",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -3926,6 +4731,11 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -3950,6 +4760,11 @@
    "rows": [
     {
      "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -4025,7 +4840,7 @@
     },
     {
      "id": "MAT.3.K2",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -4045,7 +4860,12 @@
    "rows": [
     {
      "id": "MAT.3.K2",
-     "rel": "extends",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -4069,7 +4889,12 @@
    "rows": [
     {
      "id": "MAT.3.K2",
-     "rel": "extends",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -4099,7 +4924,7 @@
    "rows": [
     {
      "id": "MAT.3.K2",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -4121,7 +4946,13 @@
    "by": "authored"
   },
   "3:count-all-possibilities": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:pairings-and-codes": {
@@ -4134,12 +4965,23 @@
      "id": "MAT.3.K4",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
   },
   "3:chance-experiments": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MAT.3.K4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:volume-cubes": {
@@ -17434,6 +18276,16 @@
      "id": "NT.2.K2",
      "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -21737,6 +22589,11 @@
   "K:same-different-visual": {
    "rows": [
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.11",
      "rel": "teaches",
      "grade": "P"
@@ -21747,8 +22604,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "Visual discrimination of pictures is not a goal of børnehaveklassen."
+   "by": "authored"
   },
   "P:my-coat-hook": {
    "rows": [
@@ -21779,6 +22635,11 @@
      "grade": "0"
     },
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.1.1",
      "rel": "prepares",
      "grade": "P"
@@ -21794,6 +22655,11 @@
   "K:shadow-closure": {
    "rows": [
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.12",
      "rel": "prepares",
      "grade": "P"
@@ -21804,12 +22670,16 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "Shadow matching and visual closure are perception puzzles with no goal."
+   "by": "authored"
   },
   "K:spot-the-difference": {
    "rows": [
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.1.1",
      "rel": "prepares",
      "grade": "P"
@@ -21820,12 +22690,16 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "Spot-the-difference is a perception puzzle with no goal."
+   "by": "authored"
   },
   "K:what-is-missing": {
    "rows": [
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.1.1",
      "rel": "prepares",
      "grade": "P"
@@ -21836,11 +22710,15 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:matrix-logic": {
    "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.5.11",
      "rel": "teaches",
@@ -21852,8 +22730,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "A picture-logic grid is a thinking puzzle with no goal."
+   "by": "authored"
   },
   "K:picture-signs-for-order": {
    "rows": [
@@ -21884,6 +22761,11 @@
      "grade": "1-3"
     },
     {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.12",
      "rel": "prepares",
      "grade": "P"
@@ -21892,11 +22774,28 @@
    "by": "authored"
   },
   "1:find-the-differences": {
-   "none": "Finding differences between two pictures is a perception puzzle with no goal.",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:mazes": {
-   "none": "Picture mazes are puzzles with no goal.",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:grid-copy": {
@@ -21910,7 +22809,13 @@
    "by": "authored"
   },
   "1:picture-analogies": {
-   "none": "Picture analogies are a reasoning puzzle with no goal.",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:secret-code": {
@@ -21924,6 +22829,11 @@
      "id": "BH.0.O1",
      "rel": "teaches",
      "grade": "0"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "DPL.3.5",
@@ -21944,11 +22854,23 @@
    "by": "authored"
   },
   "1:picture-sudoku": {
-   "none": "Picture sudoku is a logic puzzle with no goal.",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:logic-picture-clues": {
-   "none": "A logic grid with picture clues is a puzzle with no goal.",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:find-differences": {
@@ -21957,18 +22879,34 @@
      "id": "DAN.2.K2",
      "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
   },
   "2:logic-grid": {
-   "none": "A logic grid is a deduction puzzle with no goal.",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:two-attribute-sort": {
    "rows": [
     {
      "id": "MAT.3.K4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -21986,7 +22924,13 @@
    "by": "authored"
   },
   "3:logic-grids": {
-   "none": "A logic grid is a deduction puzzle with no goal.",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:code-or-encryption": {
@@ -21994,7 +22938,13 @@
    "by": "authored"
   },
   "3:latin-square-sudoku": {
-   "none": "A 6x6 picture sudoku is a logic puzzle with no goal.",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:program-a-sequence": {

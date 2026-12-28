@@ -67,11 +67,11 @@
    "rows": [
     {
      "id": "BH.0.O2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "BH.0.K2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Pairing one to one uses no number yet; it is the step before 'antalsbestemmelse' in the point of attention and before 'anvende tal'.",
@@ -85,7 +85,7 @@
     },
     {
      "id": "BH.0.O2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "More / fewer / equal is 'anvende tal ... i hverdagssituationer'; done without numerals it only prepares 'ordne talsymbolerne'.",
@@ -170,6 +170,10 @@
     {
      "id": "BH.0.O2",
      "rel": "teaches"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
     }
    ],
    "why": "The point of attention asks the child to 'genkende ... talsymbolerne'; tracing and writing 0-20 practises the symbols (writing itself is not named, recognition is).",
@@ -212,6 +216,10 @@
     {
      "id": "MAT.3.K3",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
     }
    ],
    "why": "Counting the sides of a shape joins both halves of the goal: 'tal og geometrisk sprog'.",
@@ -226,6 +234,14 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
     }
    ],
    "why": "Filling a count strip is 'genkende og ordne talsymbolerne'; to 20 it prepares 'beskrive ... rækkefølge' with larger numbers.",
@@ -235,6 +251,10 @@
    "rows": [
     {
      "id": "BH.0.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.K2",
      "rel": "teaches"
     }
    ],
@@ -268,6 +288,10 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
     }
    ],
    "why": "Before / after / between and counting back is 'ordne talsymbolerne'.",
@@ -282,6 +306,10 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
     }
    ],
    "why": "Finding the 3rd in a line is using number for order in an everyday situation; MAT.3.O1 names 'rækkefølge' but with three-digit numbers.",
@@ -292,6 +320,14 @@
     {
      "id": "MAT.3.O3",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
     }
    ],
    "why": "The børnehaveklasse wording names only number and geometric language; the weekdays are a first step toward 'tid i enkle hverdagssammenhænge'.",
@@ -338,6 +374,10 @@
     {
      "id": "MAT.3.K3",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
     }
    ],
    "why": "The børnehaveklasse goal names 'tal og geometrisk sprog', not weight; comparing heavier and lighter is the step before 'anslå og måle ... vægt'.",
@@ -394,6 +434,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
     }
    ],
    "why": "Counting on from a known group is using number at børnehaveklasse level and the first calculation strategy toward 'metoder til beregninger'.",
@@ -407,7 +451,11 @@
     },
     {
      "id": "MAT.3.K2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Splitting numbers to 10 into two parts (talvenner) is using number; in Danish schools the systematic work sits in 1. klasse, where it founds 'metoder til beregninger'.",
@@ -432,6 +480,10 @@
     {
      "id": "MAT.3.K3",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
     }
    ],
    "why": "Recognising a mirror image needs no number or shape word, so the børnehaveklasse wording does not cover it; it prepares the concept of spejling under 'geometriske begreber'.",
@@ -460,6 +512,10 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
     }
    ],
    "why": "Reading 11-19 and using them for a quantity is 'talsymbolerne ... til antalsbestemmelse'; seeing them as ten and some more is the first step of place value toward 'trecifrede tal'.",
@@ -526,6 +582,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Writing the whole number sentence for a picture belongs to 'Tal og algebra': the written form of the calculation.",
@@ -536,6 +596,10 @@
     {
      "id": "MAT.3.K1",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
     }
    ],
    "why": "No goal names patterns; finding the rule of a pattern and filling the gaps is mathematical reasoning, the nearest wording is 'handle hensigtsmæssigt i situationer med matematik'.",
@@ -545,7 +609,7 @@
    "rows": [
     {
      "id": "MAT.3.K4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Sorting into groups is the step before counting and showing data in 'enkle statistiske undersøgelser'.",
@@ -559,7 +623,11 @@
     },
     {
      "id": "MAT.3.O2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
     }
    ],
    "why": "Tiervenner are the basis of the calculation methods of 1. klasse and of 'hovedregning'.",
@@ -580,6 +648,10 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
     }
    ],
    "why": "Ordinal numbers describe 'rækkefølge', but with small numbers, not the 'trecifrede tal' the point names.",
@@ -590,6 +662,14 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Placing numbers to 50 on a number line is 'beskrive ... rækkefølge' in a smaller range than 'trecifrede tal'.",
@@ -618,6 +698,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
     }
    ],
    "why": "A word problem is a 'situation med matematik' the pupil must act sensibly in, solved with addition and subtraction of natural numbers.",
@@ -641,7 +725,7 @@
     },
     {
      "id": "MAT.3.O2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Doubling and halving to 20 are calculation methods ('metoder til beregninger med naturlige tal').",
@@ -651,6 +735,10 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -666,6 +754,10 @@
     {
      "id": "MAT.3.O2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Solving 6 + 7 as a double plus one is a mental strategy: 'udvikle metoder' and 'addere ... med hovedregning'.",
@@ -676,6 +768,14 @@
     {
      "id": "MAT.3.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Adding three numbers is calculation with natural numbers at 1. klasse level.",
@@ -685,6 +785,10 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -706,6 +810,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "The meaning of the equal sign belongs to 'Tal og algebra'; the child calculates both sides. The goal's wording itself only names calculation.",
@@ -715,6 +823,10 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -726,6 +838,10 @@
     {
      "id": "MAT.3.K3",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Composing figures from shapes is 'anvende geometriske begreber'.",
@@ -735,10 +851,14 @@
    "rows": [
     {
      "id": "MAT.3.O3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "NT.2.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K3",
      "rel": "teaches"
     }
    ],
@@ -753,7 +873,11 @@
     },
     {
      "id": "MAT.3.O3",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
     }
    ],
    "why": "The season wheel is 'genkende natur ... i sin hverdag' (årstiderne); the months in order prepare 'tid i enkle hverdagssammenhænge'.",
@@ -767,7 +891,7 @@
     },
     {
      "id": "MAT.3.O3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Measuring with unit cubes is 'måle' at 1. klasse level; it comes before measuring length in standard units as the point of attention expects.",
@@ -796,6 +920,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Mental addition and subtraction within 20 is 'addere og subtrahere enkle naturlige tal med hovedregning'.",
@@ -805,6 +933,10 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O2",
      "rel": "teaches"
     }
    ],
@@ -843,7 +975,11 @@
     },
     {
      "id": "MAT.3.K2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Tens and ones is place value with two-digit numbers, the range below 'trecifrede tal', and the ground the calculation methods stand on.",
@@ -854,6 +990,10 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
     }
    ],
    "why": "Number names to 100 belong to knowing the numbers before 'trecifrede tal'. Danish number words (halvtreds, tres ...) are hard and deserve their own care.",
@@ -864,6 +1004,14 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Comparing and ordering is 'beskrive antal og rækkefølge', here with two-digit numbers, not yet three-digit.",
@@ -874,6 +1022,10 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
     }
    ],
    "why": "The hundred chart shows the order of the numbers to 100: the range below 'trecifrede tal'.",
@@ -898,6 +1050,14 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Showing one two-digit number in many ways is 'anvende ... tal til at beskrive antal' in a smaller range.",
@@ -954,6 +1114,10 @@
     {
      "id": "MAT.3.O2",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "The empty number line, where the child draws the jumps, is exactly 'udvikle metoder til beregninger'; it leads to 'hovedregning'.",
@@ -995,7 +1159,11 @@
     },
     {
      "id": "MAT.3.K2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Bundling ten ones is place value with two-digit numbers, the step before 'trecifrede tal' and before written calculation methods.",
@@ -1020,6 +1188,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Lige og ulige tal as two equal addends and by the ones digit belongs to 'Tal og algebra' (the wording itself only names calculation).",
@@ -1030,6 +1202,14 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Placing two-digit numbers on a cut number line is number order below the 'trecifrede tal' of the point.",
@@ -1096,6 +1276,10 @@
     {
      "id": "MAT.3.K3",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Measuring two objects and finding the difference is 'måle længde i enkle hverdagssammenhænge'.",
@@ -1106,6 +1290,14 @@
     {
      "id": "MAT.3.O1",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Reading and building three-digit numbers is the content of 'anvende trecifrede tal til at beskrive antal'.",
@@ -1115,6 +1307,14 @@
    "rows": [
     {
      "id": "MAT.3.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -1149,6 +1349,14 @@
    "rows": [
     {
      "id": "MAT.3.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -1188,6 +1396,10 @@
     {
      "id": "MAT.3.O3",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
     }
    ],
    "why": "Finding the weekday of a date and the days between two dates is 'måle ... tid i enkle hverdagssammenhænge'.",
@@ -1207,6 +1419,10 @@
    "rows": [
     {
      "id": "MAT.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.K2",
      "rel": "teaches"
     }
    ],
@@ -1232,6 +1448,10 @@
     {
      "id": "MAT.3.O1",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Adding with base-ten blocks is a concrete calculation method with three-digit numbers.",
@@ -1246,6 +1466,10 @@
     {
      "id": "MAT.3.O1",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Taking away base-ten blocks is a concrete calculation method with three-digit numbers.",
@@ -1255,6 +1479,10 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -1269,6 +1497,10 @@
     },
     {
      "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O2",
      "rel": "teaches"
     }
    ],
@@ -1348,6 +1580,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "From equal groups to repeated addition to the multiplication sentence is 'udvikle metoder til beregninger med naturlige tal'.",
@@ -1357,6 +1593,14 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K3",
      "rel": "teaches"
     }
    ],
@@ -1378,6 +1622,10 @@
     {
      "id": "MAT.3.K4",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Reading and making a pictograph where a picture stands for 2 is part of 'enkle statistiske undersøgelser'.",
@@ -1387,6 +1635,14 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.K2",
      "rel": "teaches"
     }
    ],
@@ -1401,7 +1657,7 @@
     },
     {
      "id": "MAT.3.K2",
-     "rel": "extends"
+     "rel": "teaches"
     }
    ],
    "why": "Cutting shapes into equal parts uses geometric concepts; naming the parts as fractions goes beyond 'beregninger med naturlige tal' (brøker belong to the goals efter 6. klassetrin, not in this list).",
@@ -1411,7 +1667,7 @@
    "rows": [
     {
      "id": "MAT.3.K2",
-     "rel": "extends"
+     "rel": "teaches"
     }
    ],
    "why": "The sharing itself is division with natural numbers, but the fraction notation 1/2, 1/3, 1/4 is beyond 'naturlige tal'.",
@@ -1506,6 +1762,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "A magic square is addition and finding missing addends with natural numbers.",
@@ -1516,6 +1776,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Reasoning about odd and even sums belongs to 'Tal og algebra'; the wording itself names only calculation.",
@@ -1525,6 +1789,10 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -1550,6 +1818,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Reading a product as equal groups or an array is a method for multiplication with natural numbers.",
@@ -1560,6 +1832,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Equal jumps on a number line are a method for multiplication.",
@@ -1569,6 +1845,10 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -1589,6 +1869,10 @@
    "rows": [
     {
      "id": "MAT.3.K4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -1619,6 +1903,10 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -1664,6 +1952,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Equations with an operation on both sides are early algebra under 'Tal og algebra'; the child calculates both sides.",
@@ -1702,6 +1994,10 @@
     {
      "id": "MAT.3.O3",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
     }
    ],
    "why": "Denmark writes digital time on the 24-hour clock, so moving between 'klokken 3 om eftermiddagen' and 15.00 is 'tid i enkle hverdagssammenhænge' (there is no a.m./p.m. in Danish).",
@@ -1726,6 +2022,10 @@
     {
      "id": "MAT.3.K3",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Rectangles with the same area and another shape: the concept of areal under 'Geometri og måling'.",
@@ -1746,6 +2046,10 @@
     {
      "id": "MAT.3.K3",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Telling omkreds from areal is 'anvende geometriske begreber og måle'.",
@@ -1755,6 +2059,10 @@
    "rows": [
     {
      "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -1775,6 +2083,10 @@
    "rows": [
     {
      "id": "MAT.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -1799,7 +2111,7 @@
     },
     {
      "id": "MAT.3.K2",
-     "rel": "extends"
+     "rel": "teaches"
     }
    ],
    "why": "Dividing a shape into equal areas uses geometric concepts; naming each part as a unit fraction goes beyond 'naturlige tal'.",
@@ -1809,7 +2121,11 @@
    "rows": [
     {
      "id": "MAT.3.K2",
-     "rel": "extends"
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Fractions a/b are not 'naturlige tal'; brøker belong to the goals efter 6. klassetrin, which this list does not hold.",
@@ -1829,7 +2145,11 @@
    "rows": [
     {
      "id": "MAT.3.K2",
-     "rel": "extends"
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "Fractions on the number line between 0 and 1 go beyond the natural numbers the goal names.",
@@ -1859,7 +2179,7 @@
    "rows": [
     {
      "id": "MAT.3.K2",
-     "rel": "extends"
+     "rel": "teaches"
     }
    ],
    "why": "1/3 of 12 is solved by dividing natural numbers, but the fraction notation is beyond 'naturlige tal'.",
@@ -3578,6 +3898,14 @@
     {
      "id": "NT.2.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ],
    "why": "A simple picture map with a key is a model of a place the child reads: 'anvende naturtro modeller'. The binding text no longer names maps.",
@@ -3773,8 +4101,14 @@
   },
   "K:same-different-visual": {
    "none": "Visual discrimination of pictures is not a goal of børnehaveklassen.",
-   "why": "It is readiness for seeing letter and number forms, but no wording names it.",
-   "review": "author-all"
+   "why": "In »Ens eller forskellig?« (0. klasse) the child uses words for place, size and time and explains its thinking (guiding area Sprog og tankegang).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:mazes": {
    "rows": [
@@ -3785,6 +4119,10 @@
     {
      "id": "BH.0.O1",
      "rel": "teaches"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
     }
    ],
    "why": "Only the number routes ('ordne talsymbolerne') and the letter and beginning-sound routes ('bogstavernes form ... og lyd') fit; the plain mazes have no goal.",
@@ -3792,24 +4130,46 @@
   },
   "K:shadow-closure": {
    "none": "Shadow matching and visual closure are perception puzzles with no goal.",
-   "why": "No wording of børnehaveklassen names visual perception.",
-   "review": "author-all"
+   "why": "In »Hvis skygge er det?« (0. klasse) the child names, builds and continues shapes and patterns (guiding area Figurer og mønstre).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:spot-the-difference": {
    "none": "Spot-the-difference is a perception puzzle with no goal.",
-   "why": "No wording of børnehaveklassen names visual comparison of pictures.",
-   "review": "author-all"
+   "why": "In »Find fejlene i billedet« (0. klasse) the child uses words for place, size and time and explains its thinking (guiding area Sprog og tankegang).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:matrix-logic": {
    "none": "A picture-logic grid is a thinking puzzle with no goal.",
-   "why": "It uses neither number nor geometric language, so BH.0.K2 does not fit.",
-   "review": "author-all"
+   "why": "In »Hvad passer i hullet?« (0. klasse) the child names, builds and continues shapes and patterns (guiding area Figurer og mønstre).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:grid-copy": {
    "rows": [
     {
      "id": "MAT.3.K3",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
     }
    ],
    "why": "Copying square by square trains position in a grid, a step before 'anvende geometriske begreber'; no børnehaveklasse wording covers it.",
@@ -3817,13 +4177,29 @@
   },
   "1:find-the-differences": {
    "none": "Finding differences between two pictures is a perception puzzle with no goal.",
-   "why": "Neither Danish nor mathematics names visual discrimination.",
-   "review": "author-all"
+   "why": "In »Hvor mange fejl kan du finde?« (1. klasse) the pupil finds a rule, gives a reason and judges whether an answer can be right (guiding area Ræsonnement og tankegang).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:mazes": {
    "none": "Picture mazes are puzzles with no goal.",
-   "why": "Finding a way through a maze is not 'en situation med matematik' in the sense of MAT.3.K1.",
-   "review": "author-all"
+   "why": "In »Find den korteste vej« (1. klasse) the pupil finds a way to solve an open task and tries it (guiding area Problembehandling). In »Find den korteste vej« (1. klasse) the pupil describes places, routes and mirror images (guiding area Placeringer og flytninger).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:grid-copy": {
    "rows": [
@@ -3837,8 +4213,14 @@
   },
   "1:picture-analogies": {
    "none": "Picture analogies are a reasoning puzzle with no goal.",
-   "why": "No wording in Danish or mathematics names analogies.",
-   "review": "author-all"
+   "why": "In »Billedgåder: hvad hører sammen?« (1. klasse) the pupil finds a rule, gives a reason and judges whether an answer can be right (guiding area Ræsonnement og tankegang).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:secret-code": {
    "none": "Decoding with a key is a puzzle with no goal.",
@@ -3852,23 +4234,43 @@
     {
      "id": "BH.0.O1",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
     }
    ]
   },
   "1:picture-sudoku": {
    "none": "Picture sudoku is a logic puzzle with no goal.",
-   "why": "It has no numbers or geometric content, so MAT.3.K1 does not really fit.",
-   "review": "author-all"
+   "why": "In »Billedsudoku« (1. klasse) the pupil finds a way to solve an open task and tries it (guiding area Problembehandling).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:logic-picture-clues": {
    "none": "A logic grid with picture clues is a puzzle with no goal.",
-   "why": "Deduction from clues is not named by any wording.",
-   "review": "author-all"
+   "why": "In »Læs sporene: hvem er det?« (1. klasse) the pupil finds a rule, gives a reason and judges whether an answer can be right (guiding area Ræsonnement og tankegang).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:find-differences": {
    "rows": [
     {
      "id": "DAN.2.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -3877,13 +4279,23 @@
   },
   "2:logic-grid": {
    "none": "A logic grid is a deduction puzzle with no goal.",
-   "why": "The clues are read, but the skill is deduction, which no wording names.",
-   "review": "author-all"
+   "why": "In »Tre spor, ét svar« (2. klasse) the pupil finds a rule, gives a reason and judges whether an answer can be right (guiding area Ræsonnement og tankegang).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:two-attribute-sort": {
    "rows": [
     {
      "id": "MAT.3.K4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -3902,13 +4314,25 @@
   },
   "3:logic-grids": {
    "none": "A logic grid is a deduction puzzle with no goal.",
-   "why": "Deduction from clues is not named by any wording.",
-   "review": "author-all"
+   "why": "In »Logikopgaver med mange spor« (3. klasse) the pupil finds a rule, gives a reason and judges whether an answer can be right (guiding area Ræsonnement og tankegang).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:latin-square-sudoku": {
    "none": "A 6x6 picture sudoku is a logic puzzle with no goal.",
-   "why": "It has no number or geometric content, so MAT.3.K1 does not really fit.",
-   "review": "author-all"
+   "why": "In »Stor billedsudoku« (3. klasse) the pupil finds a way to solve an open task and tries it (guiding area Problembehandling).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:feelings": {
    "rows": [
@@ -3931,13 +4355,33 @@
   },
   "2:estimate-lengths": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-13 for a lesson of the US school year that the teacher leads without a page; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "year-design 2026-11-13"
+   "why": "In »Meter og centimeter: gæt først, mål bagefter« (2. klasse) the pupil measures with a unit and says what it means (guiding area Måling). In »Meter og centimeter: gæt først, mål bagefter« (2. klasse) the pupil first estimates or reads and then measures length, time or weight (guiding area Måling).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:explain-strategies": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-13 for a lesson of the US school year that the teacher leads without a page; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "year-design 2026-11-13"
+   "why": "In »Min måde og din måde: sammenlign metoder« (2. klasse) the pupil explains and compares ways of working with mathematical words (guiding area Kommunikation). In »Min måde og din måde: sammenlign metoder« (2. klasse) the pupil develops and trains its own ways of calculating (guiding area Regnestrategier).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:read-picture-book": {
    "none": "not yet read against this curriculum",
@@ -3983,6 +4427,10 @@
    "rows": [
     {
      "id": "MAT.3.K4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
      "rel": "teaches"
     }
    ],
@@ -6085,13 +6533,37 @@
   },
   "3:mental-math-hundreds-tens": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the German year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "In »Regn med hundreder og tiere i hovedet« (3. klasse) the pupil develops and trains its own ways of calculating (guiding area Regnestrategier). In »Regn med hundreder og tiere i hovedet« (3. klasse) the pupil reads, writes, orders and splits numbers (guiding area Tal).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:add-sub-by-place-value": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the Swedish year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "In »Skriv dine mellemregninger: 247 + 135« (3. klasse) the pupil develops and trains its own ways of calculating (guiding area Regnestrategier). In »Skriv dine mellemregninger: 247 + 135« (3. klasse) the pupil explains and compares ways of working with mathematical words (guiding area Kommunikation).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:historical-numerals": {
    "none": "not yet read against this curriculum",
@@ -6105,8 +6577,14 @@
   },
   "3:multiply-in-steps": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the German year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "In »Del det op: 4 · 37« (3. klasse) the pupil develops and trains its own ways of calculating (guiding area Regnestrategier).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:divide-in-steps": {
    "none": "not yet read against this curriculum",
@@ -6120,13 +6598,33 @@
   },
   "3:kilometres-and-metres": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the German year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "In »Hvor langt er en kilometer?« (3. klasse) the pupil measures with a unit and says what it means (guiding area Måling). In »Hvor langt er en kilometer?« (3. klasse) the pupil first estimates or reads and then measures length, time or weight (guiding area Måling).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:comma-notation-money-length": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the German year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "In »Kommaet i priser og længder« (3. klasse) the pupil reads, writes, orders and splits numbers (guiding area Tal). In »Kommaet i priser og længder« (3. klasse) the pupil turns an everyday situation into a sum and back (guiding area Modellering).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:old-body-measures": {
    "none": "not yet read against this curriculum",
@@ -6140,8 +6638,14 @@
   },
   "3:count-all-possibilities": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the German year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "In »Alle muligheder i en tabel og et træ« (3. klasse) the pupil finds a way to solve an open task and tries it (guiding area Problembehandling).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:compare-capacity": {
    "none": "not yet read against this curriculum",
@@ -8654,7 +9158,14 @@
   },
   "K:what-is-missing": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "why": "In »Hvad er væk? Huskeleg« (0. klasse) the child uses words for place, size and time and explains its thinking (guiding area Sprog og tankegang).",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "da-adapt-math"
   },
   "K:plan-do-review": {
    "none": "not yet read against this curriculum",
@@ -9116,15 +9627,40 @@
   },
   "K:explain-how-i-solved": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In »Vis og fortæl, hvordan du fandt ud af det« (0. klasse) the child uses words for place, size and time and explains its thinking (guiding area Sprog og tankegang).",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "da-adapt-math"
   },
   "K:faces-of-solids": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In »Stempl med klodser: hvilken form kommer der?« (0. klasse) the child names, builds and continues shapes and patterns (guiding area Figurer og mønstre).",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "da-adapt-math"
   },
   "K:make-a-picture-graph": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In »Hvad fandt vi flest af? Lav et billeddiagram« (0. klasse) the child reads, writes and orders number symbols and says how many (guiding area Tal).",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "da-adapt-math"
   },
   "K:income-or-gift": {
    "none": "not yet read against this curriculum",
@@ -9224,7 +9760,18 @@
   },
   "2:more-parts-smaller-parts": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In »Flere dele, mindre stykker« (3. klasse) the pupil reads, writes, orders and splits numbers (guiding area Tal). In »Flere dele, mindre stykker« (3. klasse) the pupil finds a rule, gives a reason and judges whether an answer can be right (guiding area Ræsonnement og tankegang).",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "da-adapt-math"
   },
   "2:story-problems-within-1000": {
    "none": "not yet read against this curriculum",
@@ -9248,7 +9795,18 @@
   },
   "2:what-the-graph-tells": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In »Spørg klassen: hvad fortæller diagrammet?« (2. klasse) the pupil collects, orders and shows data and reads a diagram (guiding area Statistik). In »Spørg klassen: hvad fortæller diagrammet?« (2. klasse) the pupil explains and compares ways of working with mathematical words (guiding area Kommunikation).",
+   "rows": [
+    {
+     "id": "MAT.3.K4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "da-adapt-math"
   },
   "2:saving-deposits-withdrawals": {
    "none": "not yet read against this curriculum",
@@ -10032,11 +10590,25 @@
   },
   "K:which-holds-more": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "why": "In »Hvor er der plads til mest vand?« (0. klasse) the child uses words for place, size and time and explains its thinking (guiding area Sprog og tankegang).",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "da-adapt-math"
   },
   "K:my-day": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "why": "In »Morgen, middag, aften og nat« (0. klasse) the child uses words for place, size and time and explains its thinking (guiding area Sprog og tankegang).",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "da-adapt-math"
   },
   "K:pretend-bakery": {
    "none": "not yet read against this curriculum",
@@ -10206,13 +10778,29 @@
   },
   "K:arrow-code-paths": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In »Pileveje: vis bien vej« (0. klasse) the child names, builds and continues shapes and patterns (guiding area Figurer og mønstre).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:measure-fair": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In »Mål rigtigt: klodserne skal ligge tæt« (0. klasse) the child finds and compares amounts by counting, seeing, sharing and putting together (guiding area Antal).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:plan-count-measure": {
    "none": "not yet read against this curriculum",
@@ -10221,8 +10809,18 @@
   },
   "K:numbers-around-us": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In »Hvor er der tal omkring os?« (0. klasse) the child reads, writes and orders number symbols and says how many (guiding area Tal).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:harvest-table-count": {
    "none": "not yet read against this curriculum",
@@ -10256,13 +10854,25 @@
   },
   "2:lines-parallel-perpendicular": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In »Punkt, linjestykke og linje« (3. klasse) the pupil describes shapes and solids by their properties (guiding area Geometriske egenskaber).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:draw-shapes-on-grid": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In »Tegn former på kvadreret papir« (2. klasse) the pupil draws and builds after a model (guiding area Geometrisk tegning).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:operative-packets": {
    "none": "not yet read against this curriculum",
@@ -10271,8 +10881,14 @@
   },
   "2:ask-and-write-story-problems": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In »Hvad kan du regne ud? Find på din egen opgave« (2. klasse) the pupil turns an everyday situation into a sum and back (guiding area Modellering).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:views-of-objects": {
    "none": "not yet read against this curriculum",
@@ -10281,8 +10897,14 @@
   },
   "2:cube-buildings-plans": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In »Byg efter en byggetegning« (2. klasse) the pupil describes shapes and solids by their properties (guiding area Geometriske egenskaber).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:math-vocabulary": {
    "none": "not yet read against this curriculum",
@@ -10306,8 +10928,18 @@
   },
   "2:routes-on-a-plan": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In »Vejen på kortet: gå den, og fortæl den« (2. klasse) the pupil describes places, routes and mirror images (guiding area Placeringer og flytninger). In »Vejen på kortet: gå den, og fortæl den« (2. klasse) the pupil explains and compares ways of working with mathematical words (guiding area Kommunikation).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:clever-calculating": {
    "none": "not yet read against this curriculum",
@@ -10316,8 +10948,18 @@
   },
   "3:choose-method-exact-or-estimate": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In »Hoved, papir eller lommeregner?« (3. klasse) the pupil chooses and uses an aid such as the calculator or a table (guiding area Hjælpemidler).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:written-multiplication": {
    "none": "not yet read against this curriculum",
@@ -10326,8 +10968,18 @@
   },
   "3:convert-and-order-quantities": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In »Meter, centimeter og millimeter« (3. klasse) the pupil measures with a unit and says what it means (guiding area Måling). In »Meter, centimeter og millimeter« (3. klasse) the pupil first estimates or reads and then measures length, time or weight (guiding area Måling).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:divisibility-rules": {
    "none": "not yet read against this curriculum",
@@ -10351,8 +11003,22 @@
   },
   "3:timetables": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In »Hvornår kører bussen? Læs en køreplan« (3. klasse) the pupil measures with a unit and says what it means (guiding area Måling). In »Hvornår kører bussen? Læs en køreplan« (3. klasse) the pupil first estimates or reads and then measures length, time or weight (guiding area Måling). In »Hvornår kører bussen? Læs en køreplan« (3. klasse) the pupil finds a way to solve an open task and tries it (guiding area Problembehandling).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:enlarge-reduce-grid": {
    "none": "not yet read against this curriculum",
@@ -11017,8 +11683,18 @@
   },
   "K:estimate-with-hands-and-feet": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Hvor mange fødder langt er tæppet?« (0. klasse) the child finds and compares amounts by counting, seeing, sharing and putting together (guiding area Antal).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:measure-material-for-crafts": {
    "none": "not yet read against this curriculum",
@@ -11032,8 +11708,18 @@
   },
   "K:dice-tally-which-more-often": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Terning og streger: hvilket tal kom flest gange?« (0. klasse) the child reads, writes and orders number symbols and says how many (guiding area Tal).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:kitchen-lab": {
    "none": "not yet read against this curriculum",
@@ -11042,8 +11728,14 @@
   },
   "1:write-digits-clearly": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Skriv tallene 0–9 tydeligt i ternet hæfte« (1. klasse) the pupil reads, writes, orders and splits numbers (guiding area Tal).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:quick-look-say-how": {
    "none": "not yet read against this curriculum",
@@ -11052,13 +11744,25 @@
   },
   "1:position-words-in-pictures": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Hvor er den? Foran, bagved, til venstre for« (1. klasse) the pupil describes places, routes and mirror images (guiding area Placeringer og flytninger).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:change-money": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Samme beløb på flere måder« (1. klasse) the pupil turns an everyday situation into a sum and back (guiding area Modellering).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:body-measures-and-centimetres": {
    "none": "not yet read against this curriculum",
@@ -11077,8 +11781,18 @@
   },
   "2:chart-words-and-own-questions": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Tabel: række, kolonne og dit eget spørgsmål« (2. klasse) the pupil collects, orders and shows data and reads a diagram (guiding area Statistik). In »Tabel: række, kolonne og dit eget spørgsmål« (2. klasse) the pupil explains and compares ways of working with mathematical words (guiding area Kommunikation).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:pocket-money-survey": {
    "none": "not yet read against this curriculum",
@@ -11087,8 +11801,14 @@
   },
   "2:find-all-combinations": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Huer og vanter: find alle måder« (2. klasse) the pupil finds a way to solve an open task and tries it (guiding area Problembehandling).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:combinations-system-and-word": {
    "none": "not yet read against this curriculum",
@@ -11097,28 +11817,78 @@
   },
   "3:thousand-bundled": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Tusind: 10 hundreder er 100 tiere« (3. klasse) the pupil reads, writes, orders and splits numbers (guiding area Tal). In »Tusind: 10 hundreder er 100 tiere« (3. klasse) the pupil moves between things, drawing, words and symbols (guiding area Repræsentation og symbolbehandling).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:represent-numbers-to-1000": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Læs, skriv og vis tal til 1.000« (3. klasse) the pupil reads, writes, orders and splits numbers (guiding area Tal). In »Læs, skriv og vis tal til 1.000« (3. klasse) the pupil moves between things, drawing, words and symbols (guiding area Repræsentation og symbolbehandling).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:explain-written-addition": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Forklar trinnene, og find fejlen« (3. klasse) the pupil explains and compares ways of working with mathematical words (guiding area Kommunikation).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:check-results": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Tjek minus med plus« (3. klasse) the pupil finds a rule, gives a reason and judges whether an answer can be right (guiding area Ræsonnement og tankegang). In »Tjek minus med plus« (3. klasse) the pupil develops and trains its own ways of calculating (guiding area Regnestrategier).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:operation-words": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Sum, forskel, produkt og kvotient« (3. klasse) the pupil explains and compares ways of working with mathematical words (guiding area Kommunikation).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:misleading-charts": {
    "none": "not yet read against this curriculum",
@@ -11127,8 +11897,18 @@
   },
   "3:weights-benchmarks-weighing": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Gram og kilogram: gæt, og vej« (3. klasse) the pupil measures with a unit and says what it means (guiding area Måling). In »Gram og kilogram: gæt, og vej« (3. klasse) the pupil first estimates or reads and then measures length, time or weight (guiding area Måling).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:weight-word-problems": {
    "none": "not yet read against this curriculum",
@@ -11147,8 +11927,14 @@
   },
   "3:invent-word-problems": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Find på en regnehistorie til 24 : 4« (3. klasse) the pupil turns an everyday situation into a sum and back (guiding area Modellering).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:questions-about-data": {
    "none": "not yet read against this curriculum",
@@ -11192,8 +11978,14 @@
   },
   "3:chance-experiments": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In »Gæt, træk og sammenlign: chanceeksperiment« (3. klasse) the pupil talks about chance and tries it out (guiding area Sandsynlighed).",
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:my-favourite-media": {
    "none": "not yet read against this curriculum",
@@ -11739,6 +12531,10 @@
     {
      "id": "BH.0.K2",
      "rel": "teaches"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
     }
    ],
    "why": "The child throws a die, does that many jumps or claps while counting aloud, and adds the dots of two dice.",
@@ -11778,7 +12574,7 @@
    "rows": [
     {
      "id": "MAT.3.K1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "A statement about numbers is tested with several examples, judged always, sometimes or never true, and the judgement is explained.",
@@ -11788,7 +12584,7 @@
    "rows": [
     {
      "id": "MAT.3.K1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "One calculation is shown with blocks, as a drawing, in words and with symbols, and the child goes from one form to another.",
@@ -12959,7 +13755,11 @@
    "rows": [
     {
      "id": "BH.0.K2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
     }
    ],
    "why": "The child counts the children of the group and colours one figure for each child who is here.",
@@ -12999,7 +13799,7 @@
    "rows": [
     {
      "id": "BH.0.K2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child lays a pattern with real cones, leaves and stones on a mat and continues it (AB, then AAB, then ABC).",
@@ -13009,7 +13809,7 @@
    "rows": [
     {
      "id": "BH.0.K2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child builds with real blocks after a picture (three to six blocks) and tells what lies on top and below.",
@@ -13140,6 +13940,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
     }
    ],
    "why": "The child moves a pawn forward and back on a numbered track to 10 and finds the landing square, the move or the starting square. A goal marked as prepared comes later or asks for more than this page.",
@@ -13233,7 +14037,7 @@
     },
     {
      "id": "MAT.3.O3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child reads a balance, says heavier, lighter or the same mass and puts three things in order. A goal marked as prepared comes later or asks for more than this page.",
@@ -13263,7 +14067,7 @@
    "rows": [
     {
      "id": "MAT.3.K3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child builds with cubes what the picture shows, counts the hidden cubes too and names the solids of a tower from top to bottom. A goal marked as prepared comes later or asks for more than this page.",
@@ -13291,7 +14095,14 @@
   },
   "1:code-a-path": {
    "none": "no goal of these classes names a route or an instruction in steps",
-   "review": "crosswalk-new-4, 2026-12-22"
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Vis robotten vej: frem og drej« (1. klasse) the pupil describes places, routes and mirror images (guiding area Placeringer og flytninger)."
   },
   "1:equal-group-stories": {
    "rows": [
@@ -13395,7 +14206,18 @@
   },
   "2:program-a-path": {
    "none": "no goal of these classes names a route or an instruction in steps",
-   "review": "crosswalk-new-4, 2026-12-22"
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Skriv en rute til robotten« (2. klasse) the pupil describes places, routes and mirror images (guiding area Placeringer og flytninger). In »Skriv en rute til robotten« (2. klasse) the pupil finds a rule, gives a reason and judges whether an answer can be right (guiding area Ræsonnement og tankegang)."
   },
   "2:addition-tables-both-ways": {
    "rows": [
@@ -13461,7 +14283,18 @@
   },
   "3:add-subtract-prices": {
    "none": "the Danish goals to class 3 calculate with natural numbers; no goal names money or the decimal comma",
-   "review": "crosswalk-new-4, 2026-12-22"
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Læg priser sammen: komma under komma« (3. klasse) the pupil develops and trains its own ways of calculating (guiding area Regnestrategier). In »Læg priser sammen: komma under komma« (3. klasse) the pupil turns an everyday situation into a sum and back (guiding area Modellering)."
   },
   "3:construction-program": {
    "rows": [
@@ -13477,7 +14310,7 @@
    "rows": [
     {
      "id": "MAT.3.K4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child reads a two-way table, finds missing numbers and totals and fills a table from a text. A goal marked as prepared comes later or asks for more than this page.",
@@ -13757,6 +14590,10 @@
     {
      "id": "MAT.3.O1",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches"
     }
    ],
    "why": "The child writes 0 for a set with nothing in it and for what is left when all are gone, and meets 0 at the end of a countdown. A goal marked as prepared comes later or asks for more than this page.",
@@ -13841,6 +14678,10 @@
     {
      "id": "MAT.3.O3",
      "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.10",
+     "rel": "prepares"
     }
    ],
    "why": "The child reads a balance (heavier, lighter, the same), sees that big is not always heavy and weighs a thing with blocks. A goal marked as prepared comes later or asks for more than this page.",
@@ -13869,6 +14710,10 @@
     {
      "id": "MAT.3.O3",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
     }
    ],
    "why": "The child finds today, a day and a date on a week and a month calendar and counts how many sleeps are left. A goal marked as prepared comes later or asks for more than this page.",
@@ -13897,6 +14742,10 @@
     {
      "id": "MAT.3.K2",
      "rel": "prepares"
+    },
+    {
+     "id": "BH.0.O2",
+     "rel": "teaches"
     }
    ],
    "why": "The child pays a price of whole units exactly with coins and notes and says whether there is enough money and how much is missing. A goal marked as prepared comes later or asks for more than this page.",
@@ -16660,12 +17509,27 @@
   },
   "3:tenths-and-decimals": {
    "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for decimal numbers in the first classes",
-   "review": "fi-crosswalk 2026-12-25"
+   "review": "da-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Tiendedele: 0,1 og 1,5« (3. klasse) the pupil reads, writes, orders and splits numbers (guiding area Tal). In »Tiendedele: 0,1 og 1,5« (3. klasse) the pupil moves between things, drawing, words and symbols (guiding area Repræsentation og symbolbehandling)."
   },
   "3:temperatures-below-zero": {
    "rows": [
     {
      "id": "MAT.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.K2",
      "rel": "teaches"
     }
    ],

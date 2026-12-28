@@ -1,0 +1,809 @@
+{
+ "$comment": "Børnehaveklassen (0. klasse), matematik: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "dak-mat-hvor-er-den",
+   "slug": "hvor-er-den-boernehaveklassen",
+   "title": "Hvor er den, og hvor stor er den?",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Plads og størrelse i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene siger, hvor ting er, sammenligner stor og lille, lang og kort og ordner fra mindst til størst.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-064",
+      "K-066"
+     ],
+     "title": "Hvor er bamsen? På, under, øverst og nederst",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:position-words",
+     "id": "venstre-og-hoejre-inden-i-og",
+     "types": [
+      "K-065",
+      "K-067"
+     ],
+     "title": "Venstre og højre, inden i og uden for",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-032",
+      "K-035"
+     ],
+     "title": "Stor og lille, høj og lav",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "id": "lang-og-kort-og-find-alle",
+     "types": [
+      "K-037",
+      "K-040"
+     ],
+     "title": "Lang og kort, og find alle de store",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:order-by-size",
+     "types": [
+      "K-033",
+      "K-034"
+     ],
+     "title": "Fra mindst til størst",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:classify-count-kinds",
+     "types": [
+      "K-013",
+      "K-060"
+     ],
+     "title": "Sortér, og tæl hver slags",
+     "line": "BH.0.K2 BH.0.O2"
+    }
+   ]
+  },
+  {
+   "id": "dak-mat-antal-0-10",
+   "slug": "antal-fra-0-til-10-boernehaveklassen",
+   "title": "Hvor mange? Antal fra 0 til 10",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Antal og tælling i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene tæller hinanden, ting og hop, ser små antal uden at tælle og lærer, at nul er ingenting.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "P:how-many-are-we",
+     "types": [
+      "K-157"
+     ],
+     "title": "Hvor mange er vi i dag?",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:one-to-one",
+     "types": [
+      "K-012"
+     ],
+     "title": "En til hver: er der nok?",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-002",
+      "K-007"
+     ],
+     "title": "Tæl, og find tallet",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:move-and-count",
+     "types": [
+      "K-088"
+     ],
+     "title": "Hop, klap og tæl",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:subitize",
+     "types": [
+      "K-018",
+      "K-017"
+     ],
+     "title": "Se det med det samme: hvor mange?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:count-out-n",
+     "types": [
+      "K-011",
+      "K-005"
+     ],
+     "title": "Tag fem! Tæl den rigtige mængde op",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ],
+     "title": "Er der stadig lige mange?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:zero",
+     "types": [
+      "K-129"
+     ],
+     "title": "Nul: ingen tilbage",
+     "line": "BH.0.K2 BH.0.O2"
+    }
+   ]
+  },
+  {
+   "id": "dak-mat-flere-faerre",
+   "slug": "flere-faerre-lige-mange-boernehaveklassen",
+   "title": "Flere, færre eller lige mange",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Flere, færre og lige mange i 0. klasse | Forløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene laver par, sammenligner grupper, finder én mere og én færre og kommer med et godt gæt.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641"
+     ],
+     "title": "Lav par: er der nok til alle?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:compare-groups",
+     "id": "hvor-er-der-flest-hvor-er",
+     "types": [
+      "K-008",
+      "K-009"
+     ],
+     "title": "Hvor er der flest? Hvor er der færrest?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:compare-groups",
+     "id": "lige-mange-grupper-og-navne",
+     "types": [
+      "K-010",
+      "K-346"
+     ],
+     "title": "Lige mange: grupper og navne",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ],
+     "title": "En mere, en færre",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:find-the-change",
+     "types": [
+      "K-161"
+     ],
+     "title": "Hvad er der sket? Før og efter",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:estimate",
+     "types": [
+      "K-029"
+     ],
+     "title": "Gæt først, tæl bagefter",
+     "line": "BH.0.K2 BH.0.O2"
+    }
+   ]
+  },
+  {
+   "id": "dak-mat-former-byggeri",
+   "slug": "former-og-byggeri-boernehaveklassen",
+   "title": "Former og byggeri",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Former i 0. klasse: Geometri | Undervisningsforløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger med cirkel, trekant, firkant og kvadrat, kasser, kugler og dåser, tangram og byggeri efter et billede.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:shape-naming",
+     "types": [
+      "K-368",
+      "K-265"
+     ],
+     "title": "Cirkel, trekant, firkant og kvadrat",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-371",
+      "K-070"
+     ],
+     "title": "På jagt efter former i skolen",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:count-sides",
+     "types": [
+      "K-075",
+      "K-076"
+     ],
+     "title": "Hvor mange sider har formen?",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:compose-shapes",
+     "types": [
+      "K-358",
+      "K-353"
+     ],
+     "title": "Tangram: byg figurer af figurer",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "id": "kasse-kugle-og-daase-hvad-kan",
+     "types": [
+      "K-644"
+     ],
+     "title": "Kasse, kugle og dåse: hvad kan rulle?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:faces-of-solids",
+     "types": [
+      "K-822"
+     ],
+     "title": "Stempl med klodser: hvilken form kommer der?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "P:build-like-the-picture",
+     "types": [
+      "K-153"
+     ],
+     "title": "Byg efter billedet",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:mirror-image",
+     "types": [
+      "K-063"
+     ],
+     "title": "Spejl, spejl: den anden halvdel",
+     "line": "BH.0.K2"
+    }
+   ]
+  },
+  {
+   "id": "dak-mat-moenstre",
+   "slug": "moenstre-og-pileveje-boernehaveklassen",
+   "title": "Mønstre og pileveje",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Mønstre i 0. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene klapper, lægger og tegner mønstre, finder det, der gentager sig, og viser vej med pile.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-046",
+      "K-047"
+     ],
+     "title": "Hvad kommer nu?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:patterns",
+     "id": "goer-moenstret-faerdigt",
+     "types": [
+      "K-048",
+      "K-049"
+     ],
+     "title": "Gør mønstret færdigt",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:patterns",
+     "id": "moenstre-med-stor-og-lille-op",
+     "types": [
+      "K-050",
+      "K-052"
+     ],
+     "title": "Mønstre med stor og lille, op og ned",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:patterns",
+     "id": "moenstre-der-vokser",
+     "types": [
+      "K-053",
+      "K-077"
+     ],
+     "title": "Mønstre, der vokser",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "P:nature-pattern-mat",
+     "types": [
+      "K-154"
+     ],
+     "title": "Kogle, blad, kogle, blad: læg dit eget mønster",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:arrow-code-paths",
+     "types": [
+      "K-958"
+     ],
+     "title": "Pileveje: vis bien vej",
+     "line": "BH.0.K2"
+    }
+   ]
+  },
+  {
+   "id": "dak-mat-tallene-skrives",
+   "slug": "tallene-0-til-10-laes-og-skriv-boernehaveklassen",
+   "title": "Tallene 0–10: læs, skriv og stil i rækkefølge",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Tallene 0–10 i 0. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene finder tal omkring sig, skriver tallene fra 0 til 10 og stiller dem i rækkefølge forfra og bagfra.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:numbers-around-us",
+     "types": [
+      "K-955"
+     ],
+     "title": "Hvor er der tal omkring os?",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-249",
+      "K-467"
+     ],
+     "title": "Skriv tallene fra 0 til 4",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:numeral-formation",
+     "id": "skriv-tallene-fra-5-til-9",
+     "types": [
+      "K-250",
+      "K-237"
+     ],
+     "title": "Skriv tallene fra 5 til 9",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:count-forward-missing",
+     "id": "hvilket-tal-mangler-talraekken-til-10",
+     "types": [
+      "K-019"
+     ],
+     "title": "Hvilket tal mangler? Talrækken til 10",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-294"
+     ],
+     "title": "Fra prik til prik i talrækken",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-021",
+      "K-022"
+     ],
+     "title": "Tallet før, tallet efter og tallet imellem",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:before-after-back",
+     "id": "tael-ned-fra-10",
+     "types": [
+      "K-023",
+      "K-308"
+     ],
+     "title": "Tæl ned fra 10",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-030",
+      "K-320"
+     ],
+     "title": "Første, anden, tredje i køen",
+     "line": "BH.0.K2 BH.0.O2"
+    }
+   ]
+  },
+  {
+   "id": "dak-mat-talvenner-gemmeleg",
+   "slug": "talvenner-gemmeleg-med-tal-boernehaveklassen",
+   "title": "Gemmeleg med tal: talvenner",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Talvenner i 0. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene deler et antal i to dele, gemmer knapper i hånden og finder ud af, hvor mange der er væk.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:number-bonds-k",
+     "id": "del-et-antal-paa-mange-maader",
+     "types": [
+      "K-454",
+      "K-636"
+     ],
+     "title": "Del et antal på mange måder",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "hvor-mange-gemmer-sig-i-haanden",
+     "types": [
+      "K-635"
+     ],
+     "title": "Hvor mange gemmer sig i hånden?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "talhuse-hvem-bor-sammen",
+     "types": [
+      "K-456"
+     ],
+     "title": "Talhuse: hvem bor sammen?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "1:make-10",
+     "id": "ti-ting-paa-bordet-hvor-mange",
+     "types": [
+      "K-457"
+     ],
+     "title": "Ti ting på bordet: hvor mange er skjult?",
+     "line": "BH.0.K2"
+    }
+   ]
+  },
+  {
+   "id": "dak-mat-laeg-til-tag-vaek",
+   "slug": "laeg-til-tag-vaek-del-lige-boernehaveklassen",
+   "title": "Læg til, tag væk og del lige",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Læg til og tag væk i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger med små regnehistorier: børnene lægger ting sammen, tager væk, deler lige og viser, hvordan de fandt ud af det.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:combine-groups",
+     "types": [
+      "K-028"
+     ],
+     "title": "To grupper bliver til én",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-451"
+     ],
+     "title": "Tag væk: hvor mange er der tilbage?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "1:word-problems",
+     "id": "smaa-regnehistorier-leg-tegn-og-fortael",
+     "types": [
+      "K-643",
+      "K-642"
+     ],
+     "title": "Små regnehistorier: leg, tegn og fortæl",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "2:share-and-group",
+     "id": "en-til-dig-en-til-mig",
+     "types": [
+      "K-639"
+     ],
+     "title": "En til dig, en til mig: del lige",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:whole-and-half",
+     "types": [
+      "K-087"
+     ],
+     "title": "En hel og en halv",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:explain-how-i-solved",
+     "types": [
+      "K-821"
+     ],
+     "title": "Vis og fortæl, hvordan du fandt ud af det",
+     "line": "BH.0.K2"
+    }
+   ]
+  },
+  {
+   "id": "dak-mat-maal",
+   "slug": "maal-med-krop-og-klodser-boernehaveklassen",
+   "title": "Mål med krop og klodser",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Måling i 0. klasse: Længde og vægt | Undervisningsforløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene gætter og måler med hænder, fødder og klodser, vejer med en vægt og hælder vand fra glas til kande.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:estimate-with-hands-and-feet",
+     "types": [
+      "K-180"
+     ],
+     "title": "Hvor mange fødder langt er tæppet?",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:measure-fair",
+     "types": [
+      "K-956"
+     ],
+     "title": "Mål rigtigt: klodserne skal ligge tæt",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ],
+     "title": "Hvad vejer mest?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:weigh-with-a-balance",
+     "types": [
+      "K-135"
+     ],
+     "title": "Vægten med to skåle",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:which-holds-more",
+     "types": [
+      "K-885"
+     ],
+     "title": "Hvor er der plads til mest vand?",
+     "line": "BH.0.K2"
+    }
+   ]
+  },
+  {
+   "id": "dak-mat-dag-uge-data",
+   "slug": "dag-uge-og-optaelling-boernehaveklassen",
+   "title": "Dag, uge og det, vi har talt",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Dag, uge og optælling i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger med dagens gang, ugens dage, kalenderen, tællestreger og et billeddiagram over det, klassen har fundet.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:my-day",
+     "types": [
+      "K-886"
+     ],
+     "title": "Morgen, middag, aften og nat",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-321",
+      "K-337"
+     ],
+     "title": "Ugens syv dage",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:simple-calendar",
+     "types": [
+      "K-137"
+     ],
+     "title": "Hvor mange gange skal vi sove?",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:how-long-does-it-take",
+     "types": [
+      "K-138"
+     ],
+     "title": "Hvad tager længst tid?",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:tally-marks",
+     "types": [
+      "K-014",
+      "K-015"
+     ],
+     "title": "Tællestreger: fem i et bundt",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:make-a-picture-graph",
+     "types": [
+      "K-823"
+     ],
+     "title": "Hvad fandt vi flest af? Lav et billeddiagram",
+     "line": "BH.0.K2 BH.0.O2"
+    }
+   ]
+  },
+  {
+   "id": "dak-mat-tallene-11-20",
+   "slug": "tallene-11-til-20-boernehaveklassen",
+   "title": "Tallene fra 11 til 20",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Tallene 11–20 i 0. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene tæller til 20, ser ti og nogle til, finder tal, der mangler, og tæller videre fra et antal.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:count-how-many",
+     "id": "elleve-tolv-tretten-tael-til-20",
+     "types": [
+      "K-640"
+     ],
+     "title": "Elleve, tolv, tretten: tæl til 20",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-627",
+      "K-637"
+     ],
+     "title": "Ti og nogle til",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:teen-numbers",
+     "id": "tal-til-20-i-to-tierrammer",
+     "types": [
+      "K-448"
+     ],
+     "title": "Tal til 20 i to tierrammer",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:numeral-formation",
+     "id": "skriv-tallene-fra-11-til-20",
+     "types": [
+      "K-253"
+     ],
+     "title": "Skriv tallene fra 11 til 20",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:count-forward-missing",
+     "id": "hvilket-tal-mangler-talraekken-til-20",
+     "types": [
+      "K-020"
+     ],
+     "title": "Hvilket tal mangler? Talrækken til 20",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "id": "prik-til-prik-op-til-20",
+     "types": [
+      "K-285",
+      "K-295"
+     ],
+     "title": "Prik til prik op til 20",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-444"
+     ],
+     "title": "Tæl videre fra syv",
+     "line": "BH.0.K2 BH.0.O2"
+    }
+   ]
+  },
+  {
+   "id": "dak-mat-spil-butik",
+   "slug": "spil-og-butiksleg-boernehaveklassen",
+   "title": "Spil og butiksleg",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Matematik i leg i 0. klasse: Spil og butik | Forløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene flytter brikker, slår med terninger, finder lige og ulige og betaler med kroner i butikslegen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:moves-on-a-track",
+     "types": [
+      "K-160"
+     ],
+     "title": "Brætspil: frem og tilbage",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:odd-even-pairing",
+     "types": [
+      "K-016"
+     ],
+     "title": "Har alle en makker? Lige og ulige",
+     "line": "BH.0.K2"
+    },
+    {
+     "point": "K:dice-tally-which-more-often",
+     "types": [
+      "K-181"
+     ],
+     "title": "Terning og streger: hvilket tal kom flest gange?",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:pay-with-whole-euros",
+     "types": [
+      "K-139"
+     ],
+     "title": "Butiksleg: betal med kroner",
+     "line": "BH.0.K2 BH.0.O2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "dak-mat-hvor-er-den",
+   "dak-mat-antal-0-10",
+   "dak-mat-flere-faerre",
+   "dak-mat-former-byggeri",
+   "dak-mat-moenstre",
+   "dak-mat-tallene-skrives",
+   "dak-mat-talvenner-gemmeleg",
+   "dak-mat-laeg-til-tag-vaek",
+   "dak-mat-maal",
+   "dak-mat-dag-uge-data",
+   "dak-mat-tallene-11-20",
+   "dak-mat-spil-butik"
+  ]
+ }
+}

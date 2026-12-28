@@ -1,0 +1,980 @@
+{
+ "$comment": "3. klasse, matematik: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "da3-mat-tal-1000",
+   "slug": "tal-til-1000-og-afrunding-3-klasse",
+   "title": "Tal til 1.000 og afrunding",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Tal til 1.000 i 3. klasse: Afrunding | Forløb i matematik",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne læser og skriver trecifrede tal, regner med hundreder og runder af til tiere og hundreder.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:thousand-bundled",
+     "types": [
+      "G3-282"
+     ],
+     "title": "Tusind: 10 hundreder er 100 tiere",
+     "line": "MAT.3.K2 MAT.3.O1 MAT.3.K1"
+    },
+    {
+     "point": "3:represent-numbers-to-1000",
+     "types": [
+      "G3-283"
+     ],
+     "title": "Læs, skriv og vis tal til 1.000",
+     "line": "MAT.3.K2 MAT.3.O1 MAT.3.K1"
+    },
+    {
+     "point": "3:mental-math-hundreds-tens",
+     "types": [
+      "G3-633"
+     ],
+     "title": "Regn med hundreder og tiere i hovedet",
+     "line": "MAT.3.K2 MAT.3.O2 MAT.3.O1"
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "id": "hvilken-plads-afgoer-det-sammenlign-tal",
+     "types": [
+      "G2-399",
+      "G2-398"
+     ],
+     "title": "Hvilken plads afgør det? Sammenlign tal",
+     "line": "MAT.3.K2 MAT.3.O1 MAT.3.K1"
+    },
+    {
+     "point": "2:round-to-ten",
+     "types": [
+      "G2-221",
+      "G2-346"
+     ],
+     "title": "Afrund til nærmeste tier",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:rounding",
+     "types": [
+      "G3-388",
+      "G3-323"
+     ],
+     "title": "Afrund til nærmeste hundrede",
+     "line": "MAT.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-plus-1000",
+   "slug": "plus-med-trecifrede-tal-3-klasse",
+   "title": "Plus med trecifrede tal",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Plus med trecifrede tal i 3. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne regner med egne mellemregninger, prøver opstilling med mente og tjekker med overslag.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:add-sub-by-place-value",
+     "types": [
+      "G3-649"
+     ],
+     "title": "Skriv dine mellemregninger: 247 + 135",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-255",
+      "G2-258"
+     ],
+     "title": "Stil tallene op under hinanden",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-359"
+     ],
+     "title": "Plus med mente",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "trecifret-plus-med-mente",
+     "types": [
+      "G3-361"
+     ],
+     "title": "Trecifret plus med mente",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:explain-written-addition",
+     "types": [
+      "G3-291"
+     ],
+     "title": "Forklar trinnene, og find fejlen",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-389"
+     ],
+     "title": "Overslag: hvad bliver det cirka?",
+     "line": "MAT.3.K2 MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-minus-1000",
+   "slug": "minus-og-lommeregner-3-klasse",
+   "title": "Minus med trecifrede tal, og lommeregneren",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Minus i 3. klasse: Låne, veksle og tjekke | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne trækker trecifrede tal fra hinanden, veksler, tjekker med plus og bruger lommeregneren.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:column-method",
+     "id": "minus-med-opstilling-veksl-en-tier",
+     "types": [
+      "G2-256"
+     ],
+     "title": "Minus med opstilling: veksl en tier",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "2:column-method",
+     "id": "minus-med-veksling-op-til-1",
+     "types": [
+      "G2-502"
+     ],
+     "title": "Minus med veksling op til 1.000",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "minus-hen-over-et-nul",
+     "types": [
+      "G3-360",
+      "G3-362"
+     ],
+     "title": "Minus hen over et nul",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:check-results",
+     "types": [
+      "G3-292"
+     ],
+     "title": "Tjek minus med plus",
+     "line": "MAT.3.K1 MAT.3.K2"
+    },
+    {
+     "point": "3:use-a-calculator",
+     "needs": "da-math-5",
+     "title": "Lommeregneren: gæt, tast og tjek",
+     "line": "MAT.3.K1 MAT.3.O2"
+    },
+    {
+     "point": "3:choose-method-exact-or-estimate",
+     "types": [
+      "G3-990"
+     ],
+     "title": "Hoved, papir eller lommeregner?",
+     "line": "MAT.3.K1 MAT.3.O2"
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "types": [
+      "G3-485"
+     ],
+     "title": "Regnehistorier i to trin til 1.000",
+     "line": "MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-tabeller-2-5",
+   "slug": "gangetabeller-2-3-4-5-og-10-3-klasse",
+   "title": "Tabellerne 2, 3, 4, 5 og 10",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "2-, 3-, 4-, 5- og 10-tabellen i 3. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne lærer de første gangetabeller med grupper, hop på tallinjen og regnehistorier.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:mult-equal-groups",
+     "types": [
+      "G3-301",
+      "G3-302"
+     ],
+     "title": "Lige store grupper: hvor mange i alt?",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:mult-number-line",
+     "types": [
+      "G3-308"
+     ],
+     "title": "Gange som hop på tallinjen",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-364"
+     ],
+     "title": "2-tabellen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:times-tables",
+     "id": "5-tabellen-og-10-tabellen",
+     "types": [
+      "G3-365",
+      "G3-366"
+     ],
+     "title": "5-tabellen og 10-tabellen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3-tabellen",
+     "types": [
+      "G3-367"
+     ],
+     "title": "3-tabellen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:times-tables",
+     "id": "4-tabellen",
+     "types": [
+      "G3-368"
+     ],
+     "title": "4-tabellen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-371",
+      "G3-375"
+     ],
+     "title": "Regnehistorier med gange",
+     "line": "MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-tabeller-6-9",
+   "slug": "gangetabeller-6-7-8-og-9-3-klasse",
+   "title": "Tabellerne 6, 7, 8 og 9",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "6-, 7-, 8- og 9-tabellen i 3. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne bygger de store tabeller op af dem, de kan, bruger smarte tricks og udfylder gangetabellen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:times-tables",
+     "id": "6-tabellen-med-smarte-tricks",
+     "types": [
+      "G3-402",
+      "G3-482"
+     ],
+     "title": "6-tabellen med smarte tricks",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:times-tables",
+     "id": "7-tabellen",
+     "types": [
+      "G3-403"
+     ],
+     "title": "7-tabellen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:times-tables",
+     "id": "8-tabellen",
+     "types": [
+      "G3-404"
+     ],
+     "title": "8-tabellen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:times-tables",
+     "id": "9-tabellen",
+     "types": [
+      "G3-405"
+     ],
+     "title": "9-tabellen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:commutative",
+     "id": "brug-det-du-ved-tricks-i",
+     "types": [
+      "G3-410"
+     ],
+     "title": "Brug det, du ved: tricks i tabellerne",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:times-tables",
+     "id": "del-et-svaert-gangestykke-op",
+     "types": [
+      "G3-483",
+      "G3-407"
+     ],
+     "title": "Del et svært gangestykke op",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "id": "regnehistorier-tre-blandede-opgaver",
+     "types": [
+      "G3-376"
+     ],
+     "title": "Regnehistorier: tre blandede opgaver",
+     "line": "MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-division",
+   "slug": "division-og-rest-3-klasse",
+   "title": "Division: del ud, og lav grupper",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Division i 3. klasse: Del ligeligt og rest | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne deler ud, laver grupper, bruger gangetabellen baglæns og ser, hvad der bliver til overs.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:division-sharing",
+     "types": [
+      "G3-309"
+     ],
+     "title": "Del det op: hvor mange får hver?",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:division-repeated-subtraction",
+     "types": [
+      "G3-310"
+     ],
+     "title": "Hvor mange gange kan jeg trække fra?",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "types": [
+      "G3-311",
+      "G3-369"
+     ],
+     "title": "Gange og division hører sammen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "id": "find-den-manglende-faktor",
+     "types": [
+      "G3-312"
+     ],
+     "title": "Find den manglende faktor",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "id": "regnehistorier-del-ligeligt-eller-lav-grupper",
+     "types": [
+      "G3-372",
+      "G3-373"
+     ],
+     "title": "Regnehistorier: del ligeligt, eller lav grupper",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "3:division-remainder",
+     "types": [
+      "G3-380",
+      "G3-377"
+     ],
+     "title": "Hvad bliver der til overs?",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:operation-words",
+     "types": [
+      "G3-297"
+     ],
+     "title": "Sum, forskel, produkt og kvotient",
+     "line": "MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-statistik-chance",
+   "slug": "statistik-og-chance-3-klasse",
+   "title": "Undersøg selv: statistik og chance",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Statistik og chance i 3. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne aflæser og tegner diagrammer, laver deres egen undersøgelse og prøver chancer af.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-332",
+      "G3-334"
+     ],
+     "title": "Søjlediagrammer med spring i skalaen",
+     "line": "MAT.3.K4"
+    },
+    {
+     "point": "3:scaled-graphs",
+     "id": "naar-et-billede-betyder-fem",
+     "types": [
+      "G3-333"
+     ],
+     "title": "Når ét billede betyder fem",
+     "line": "MAT.3.K4 MAT.3.K1"
+    },
+    {
+     "point": "3:scaled-graphs",
+     "id": "min-egen-undersoegelse-fra-spoergsmaal-til",
+     "types": [
+      "G3-632"
+     ],
+     "title": "Min egen undersøgelse: fra spørgsmål til diagram",
+     "line": "MAT.3.K4 MAT.3.K1"
+    },
+    {
+     "point": "3:two-way-table",
+     "types": [
+      "G3-183"
+     ],
+     "title": "Aflæs en tabel med to veje",
+     "line": "MAT.3.K4"
+    },
+    {
+     "point": "3:chance-more-likely",
+     "types": [
+      "G3-484"
+     ],
+     "title": "Hvilken pose giver den største chance?",
+     "line": "MAT.3.K4 MAT.3.K1"
+    },
+    {
+     "point": "3:chance-experiments",
+     "types": [
+      "G3-288"
+     ],
+     "title": "Gæt, træk og sammenlign: chanceeksperiment",
+     "line": "MAT.3.K4"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-tid-temperatur",
+   "slug": "klokken-tid-og-temperatur-3-klasse",
+   "title": "Klokken på minuttet, tid og temperatur",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Klokken i 3. klasse: 24-timers ur og tid | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne læser uret på minuttet, bruger 24 timer, regner med tid og aflæser et termometer.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:time-to-minute",
+     "types": [
+      "G3-354"
+     ],
+     "title": "Klokken på minuttet",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "3:time-12-24",
+     "types": [
+      "G3-355"
+     ],
+     "title": "Klokken 7.30 om aftenen er 19.30",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "3:elapsed-duration",
+     "id": "hvor-lang-tid-er-der-gaaet",
+     "types": [
+      "G3-344",
+      "G3-475"
+     ],
+     "title": "Hvor lang tid er der gået?",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "3:add-subtract-time",
+     "types": [
+      "G3-356"
+     ],
+     "title": "Læg tid til, træk tid fra",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "3:timetables",
+     "types": [
+      "G3-850"
+     ],
+     "title": "Hvornår kører bussen? Læs en køreplan",
+     "line": "MAT.3.K3 MAT.3.O3 MAT.3.K1"
+    },
+    {
+     "point": "3:thermometer",
+     "types": [
+      "G3-345"
+     ],
+     "title": "Aflæs temperaturen i grader",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "3:temperatures-below-zero",
+     "types": [
+      "G3-196"
+     ],
+     "title": "Minusgrader: koldere end nul",
+     "line": "MAT.3.K3 MAT.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-broeker",
+   "slug": "broeker-i-hverdagen-3-klasse",
+   "title": "Brøker i hverdagen",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Brøker i 3. klasse: Halve, tredjedele og kvarte | Matematik",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne deler i lige store dele, skriver brøker, finder en del af en mængde og sætter brøker på tallinjen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:equal-shares-shapes",
+     "id": "halve-tredjedele-og-fjerdedele",
+     "types": [
+      "G2-229",
+      "G2-231"
+     ],
+     "title": "Halve, tredjedele og fjerdedele",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:partition-equal-areas",
+     "types": [
+      "G3-343"
+     ],
+     "title": "Er stykkerne lige store?",
+     "line": "MAT.3.K2 MAT.3.K3"
+    },
+    {
+     "point": "3:fraction-unit-build",
+     "types": [
+      "G3-315",
+      "G3-316"
+     ],
+     "title": "Navngiv brøken: tæller og nævner",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "2:more-parts-smaller-parts",
+     "types": [
+      "G2-841"
+     ],
+     "title": "Flere dele, mindre stykker",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:fraction-of-set",
+     "types": [
+      "G3-320"
+     ],
+     "title": "En brøkdel af en mængde",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:fraction-number-line",
+     "types": [
+      "G3-481",
+      "G3-317"
+     ],
+     "title": "Brøker på tallinjen fra 0 til 1",
+     "line": "MAT.3.K2 MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-decimaltal",
+   "slug": "decimaltal-og-penge-3-klasse",
+   "title": "Decimaltal i hverdagen: 12,50 kr. og 1,5 meter",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Decimaltal i 3. klasse: Penge og længde | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne møder kommaet i priser og længder, lægger priser sammen og vurderer, om pengene rækker.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:tenths-and-decimals",
+     "types": [
+      "G3-195"
+     ],
+     "title": "Tiendedele: 0,1 og 1,5",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:comma-notation-money-length",
+     "types": [
+      "G3-640"
+     ],
+     "title": "Kommaet i priser og længder",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:add-subtract-prices",
+     "types": [
+      "G3-181"
+     ],
+     "title": "Læg priser sammen: komma under komma",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "id": "er-der-penge-nok-lav-et",
+     "types": [
+      "G3-641"
+     ],
+     "title": "Er der penge nok? Lav et overslag",
+     "line": "MAT.3.K2 MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-laengde-areal",
+   "slug": "laengde-omkreds-og-areal-3-klasse",
+   "title": "Længde, omkreds og areal",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Omkreds og areal i 3. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne anslår og måler fra millimeter til kilometer, går langs kanten og tæller kvadrater.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:measure-with-ruler",
+     "id": "millimeter-maal-og-tegn-praecist",
+     "types": [
+      "G3-638"
+     ],
+     "title": "Millimeter: mål og tegn præcist",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "3:convert-and-order-quantities",
+     "types": [
+      "G3-176"
+     ],
+     "title": "Meter, centimeter og millimeter",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "3:kilometres-and-metres",
+     "types": [
+      "G3-639"
+     ],
+     "title": "Hvor langt er en kilometer?",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "3:perimeter",
+     "types": [
+      "G3-337"
+     ],
+     "title": "Omkreds: gå langs kanten",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "3:same-perimeter",
+     "types": [
+      "G3-339"
+     ],
+     "title": "Samme omkreds, ny form",
+     "line": "MAT.3.K3 MAT.3.K1"
+    },
+    {
+     "point": "3:area-model",
+     "types": [
+      "G3-313"
+     ],
+     "title": "Areal: tæl kvadraterne",
+     "line": "MAT.3.K3 MAT.3.K2"
+    },
+    {
+     "point": "3:area-model",
+     "id": "rektanglets-areal-laengde-gange-bredde",
+     "types": [
+      "G3-488"
+     ],
+     "title": "Rektanglets areal: længde gange bredde",
+     "line": "MAT.3.K3 MAT.3.K2"
+    },
+    {
+     "point": "3:same-area",
+     "types": [
+      "G3-338"
+     ],
+     "title": "Samme areal, ny form",
+     "line": "MAT.3.K3 MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-vaegt-rumfang",
+   "slug": "vaegt-og-rumfang-3-klasse",
+   "title": "Vægt og rumfang",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Vægt og rumfang i 3. klasse: kg, g, l, dl | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner på {W} uge, hvor eleverne anslår og vejer i gram og kilogram, måler i liter og deciliter og bygger tårne af klodser.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:weights-benchmarks-weighing",
+     "types": [
+      "G3-294"
+     ],
+     "title": "Gram og kilogram: gæt, og vej",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "2:mass-grams",
+     "id": "aflaes-vaegt-og-maalebaeger",
+     "types": [
+      "G2-262",
+      "G2-252"
+     ],
+     "title": "Aflæs vægt og målebæger",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "3:litre-decilitre-centilitre",
+     "types": [
+      "G3-180"
+     ],
+     "title": "Liter, deciliter og centiliter",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "3:volume-cubes",
+     "types": [
+      "G3-346"
+     ],
+     "title": "Klodstårne: hvor mange klodser?",
+     "line": "MAT.3.K3"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-geometri",
+   "slug": "vinkler-firkanter-og-spejling-3-klasse",
+   "title": "Vinkler, firkanter, spejling og net",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Geometri i 3. klasse: Vinkler og symmetri | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne finder rette vinkler, sorterer firkanter, spejler, folder kasser og læser koordinater.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:lines-parallel-perpendicular",
+     "types": [
+      "G2-963"
+     ],
+     "title": "Punkt, linjestykke og linje",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "3:right-angles",
+     "types": [
+      "G3-341"
+     ],
+     "title": "På jagt efter rette vinkler",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "3:classify-quadrilaterals",
+     "types": [
+      "G3-340"
+     ],
+     "title": "Firkanter: hvornår er det et rektangel?",
+     "line": "MAT.3.K3 MAT.3.K1"
+    },
+    {
+     "point": "3:symmetry",
+     "types": [
+      "G3-342"
+     ],
+     "title": "Hvor mange symmetriakser?",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "2:symmetry-complete",
+     "id": "spejling-tegn-den-anden-halvdel",
+     "types": [
+      "G2-268",
+      "G2-265"
+     ],
+     "title": "Spejling: tegn den anden halvdel",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "2:3d-faces-edges-vertices",
+     "id": "klip-og-fold-fra-udfoldning-til",
+     "types": [
+      "G2-478"
+     ],
+     "title": "Klip og fold: fra udfoldning til rumfigur",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "2:grid-coordinates",
+     "id": "koordinater-skriv-dem-selv",
+     "types": [
+      "G2-303",
+      "G2-308"
+     ],
+     "title": "Koordinater: skriv dem selv",
+     "line": "MAT.3.K3"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-moenstre",
+   "slug": "talmoenstre-og-figurfoelger-3-klasse",
+   "title": "Talmønstre, figurfølger og ligevægt",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Talmønstre og figurfølger i 3. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner på {W} uge, hvor eleverne finder regler i tal og figurer, bruger talmaskiner og får begge sider af lighedstegnet til at passe.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:arithmetic-patterns",
+     "types": [
+      "G3-329",
+      "G3-326"
+     ],
+     "title": "Knæk mønstret: find reglen",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:figure-sequences",
+     "needs": "da-math-6",
+     "title": "Figurfølger: hvordan ser den næste figur ud?",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:input-output",
+     "types": [
+      "G3-328"
+     ],
+     "title": "Talmaskiner: hvad gør maskinen?",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:balance-equations",
+     "types": [
+      "G3-350"
+     ],
+     "title": "Få begge sider til at passe",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "3:parity-of-sums",
+     "types": [
+      "G3-386"
+     ],
+     "title": "Lige eller ulige sum?",
+     "line": "MAT.3.K2 MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-mat-store-gangestykker",
+   "slug": "store-gangestykker-3-klasse",
+   "title": "Større gangestykker i små trin",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Gange med tiere i 3. klasse: 4 · 37 | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner på {W} uge, hvor eleverne ganger med tiere, deler et stort gangestykke op i små trin og løser regnehistorier i to trin.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:times-tables",
+     "id": "gang-med-tiere-4-30",
+     "types": [
+      "G3-491"
+     ],
+     "title": "Gang med tiere: 4 · 30",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:multiply-in-steps",
+     "types": [
+      "G3-636"
+     ],
+     "title": "Del det op: 4 · 37",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:four-representations",
+     "types": [
+      "G3-008"
+     ],
+     "title": "Vis det samme på fire måder",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "id": "regnehistorier-i-to-trin-gange-og",
+     "types": [
+      "G3-486"
+     ],
+     "title": "Regnehistorier i to trin: gange og dele",
+     "line": "MAT.3.K1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "da3-mat-tal-1000",
+   "da3-mat-plus-1000",
+   "da3-mat-minus-1000",
+   "da3-mat-tabeller-2-5",
+   "da3-mat-tabeller-6-9",
+   "da3-mat-division",
+   "da3-mat-statistik-chance",
+   "da3-mat-tid-temperatur",
+   "da3-mat-broeker",
+   "da3-mat-decimaltal",
+   "da3-mat-laengde-areal",
+   "da3-mat-vaegt-rumfang",
+   "da3-mat-geometri",
+   "da3-mat-moenstre",
+   "da3-mat-store-gangestykker"
+  ]
+ }
+}

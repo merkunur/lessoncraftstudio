@@ -1,0 +1,718 @@
+{
+ "$comment": "Børnehaven (3 to 5 years), five maths themes of one week: tal, mængder, form, mønster in play, authored 2026-12-28 on the pædagogiske læreplan (DPL). `copies` = [copy, age] of a type that has no Danish page yet; `pages` = published Danish pages; `goal` = what the adult does; `lines` = goals of the læreplan. The general theme year is da-boernehave-temaer.json. See docs/daily-teaching-system/year/YEAR-ADAPT.da.math.md.",
+ "units": [
+  {
+   "id": "dap-mat-tal-i-leg",
+   "slug": "tal-i-leg-boernehave",
+   "title": "Tal i leg: hvor mange er vi?",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Tal i leg: tema for børnehaven, 3–5 år",
+   "metaDescription": "Tema om tal i børnehaven: {L} aktiviteter, hvor vi tæller hinanden, hopper og klapper til tal, dækker bord og siger remser, uden at nogen skal kunne noget.",
+   "weeks": 1,
+   "why": "Børn kommer med en medfødt fornemmelse for tal. Vi giver dem anledninger til at bruge den, mange gange om dagen og uden at rette.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:finish-the-rhyme",
+     "id": "tema-tal-i-leg",
+     "title": "Hvordan ender remsen?",
+     "goal": "Vi siger remsen langsomt og holder en pause, så barnet selv kan sige det sidste ord.",
+     "activity": "»En, to, tre, …«: hvem siger det sidste ord, stille eller højt?",
+     "types": [
+      "K-187"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.1",
+      "DPL.6.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "tema-tal-i-leg",
+     "title": "Hvor mange er vi i dag?",
+     "goal": "Vi tæller højt sammen med børnene til samling og lader dem pege på hinanden.",
+     "activity": "Læg en klods i skålen for hvert barn, der er her. Hvem mangler?",
+     "types": [
+      "K-157"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.2.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "tema-tal-i-leg",
+     "title": "Hop, klap og tæl",
+     "goal": "Vi tæller højt, mens vi bevæger os, og følger barnets tempo.",
+     "activity": "Rul en stor terning på græsset: så mange hop!",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.4.M1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:one-to-one",
+     "id": "tema-tal-i-leg",
+     "title": "En til hver: er der nok?",
+     "goal": "Vi lader barnet dække bordet selv og finde ud af, om der er nok, uden at vi tæller for det.",
+     "activity": "Et krus til hver bamse. Er der et krus for lidt?",
+     "types": [
+      "K-012"
+     ],
+     "pages": [
+      "tael-billeder-dyr-k012"
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "tema-tal-i-leg",
+     "title": "Din tur, min tur",
+     "goal": "Vi leger med i lege, hvor man venter, og siger højt, hvis tur det er.",
+     "activity": "Rul bolden rundt i kredsen: så er det Ella, så er det Yusuf.",
+     "types": [
+      "K-713"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.2.4",
+      "DPL.2.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "tema-tal-i-leg",
+     "title": "Lær en ven din leg",
+     "goal": "Vi hjælper barnet med at vise reglerne med kroppen, når ordene ikke slår til.",
+     "activity": "Hinkerude på asfalten: et felt til hvert tal.",
+     "types": [
+      "K-086"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.2.5",
+      "DPL.3.M2",
+      "DPL.4.10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-mat-former-byggeri",
+   "slug": "former-og-byggeri-boernehave",
+   "title": "Former og byggeri",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Former og byggeri: tema for børnehaven, 3–5 år",
+   "metaDescription": "Tema om form og rum i børnehaven: {L} aktiviteter, hvor vi går på jagt efter runde og firkantede ting, bygger tårne og broer og laver tryk med klodser.",
+   "weeks": 1,
+   "why": "Rum og form læres med hænderne. Vi stiller store klodser, kasser og rør frem og bygger med i stedet for at vise, hvordan det skal være.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:listen-and-follow-directions",
+     "id": "tema-former-byggeri",
+     "title": "Lyt, og farv: huset og bilen",
+     "goal": "Vi siger én ting ad gangen og giver barnet god tid til at lytte og vælge farve.",
+     "activity": "Leg »kongen befaler« med over, under og ved siden af.",
+     "types": [
+      "K-933"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.4",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:scene-search",
+     "id": "tema-former-byggeri",
+     "title": "Rundt eller firkantet?",
+     "goal": "Vi går rundt i huset sammen med barnet og undrer os over formen på det, det finder.",
+     "activity": "Saml ting på to tæpper: et til de runde, et til de firkantede.",
+     "types": [
+      "K-371"
+     ],
+     "pages": [
+      "geometriske-figurer-let-k371-4"
+     ],
+     "lines": [
+      "DPL.1.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "tema-former-byggeri",
+     "title": "Byg efter billedet",
+     "goal": "Vi bygger ved siden af barnet og fortæller, hvor klodserne ligger.",
+     "activity": "Den ene bygger bag en skærm og fortæller, den anden bygger efter.",
+     "types": [
+      "K-153"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:faces-of-solids",
+     "id": "tema-former-byggeri",
+     "title": "Tryk med klodser: hvilken form kommer der?",
+     "goal": "Vi stiller maling og klodser frem og lader barnet gætte, før det trykker.",
+     "activity": "Tryk med en toiletrulle, en terning og en mælkekarton.",
+     "types": [
+      "K-822"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-towers-bridges",
+     "id": "tema-former-byggeri",
+     "title": "Et tårn og en bro",
+     "goal": "Vi roser forsøget og spørger, hvad barnet vil prøve nu, når tårnet er væltet.",
+     "activity": "Kan broen bære en bil? To biler?",
+     "types": [
+      "K-749"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.6",
+      "DPL.5.1",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "tema-former-byggeri",
+     "title": "Motorikbanen: over, under og igennem",
+     "goal": "Vi bygger banen sammen med børnene, så hvert barn finder en vej, der passer.",
+     "activity": "Over bænken, under bordet, igennem ringen.",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.4.M1",
+      "DPL.4.10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-mat-moenstre",
+   "slug": "moenstre-i-natur-og-hjem-boernehave",
+   "title": "Mønstre: igen og igen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Mønstre i børnehaven: tema for 3–5 år",
+   "metaDescription": "Tema om mønstre i børnehaven: {L} aktiviteter med kogler og blade, striber på sokker, lanterner på række, klappede rytmer og streger, der gentager sig.",
+   "weeks": 1,
+   "why": "Et mønster er noget, der kommer igen. Børnene finder det i naturen, i tøjet og i musikken, længe før de sætter ord på det.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "tema-moenstre",
+     "title": "Rytmen i remsen: klap med",
+     "goal": "Vi klapper og går i takt med remsen og lader børnene finde på nye bevægelser.",
+     "activity": "Klap, klap, tramp: hvem kan lave den næste rytme?",
+     "types": [
+      "K-910"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.1",
+      "DPL.6.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "tema-moenstre",
+     "title": "Kogle, blad, kogle, blad",
+     "goal": "Vi begynder en række og venter, til barnet selv lægger det næste.",
+     "activity": "Læg en lang række på skovbunden, og gå langs med den.",
+     "types": [
+      "K-154"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lantern-patterns",
+     "id": "tema-moenstre",
+     "title": "Lanterner på række",
+     "goal": "Vi hænger lanterner op sammen med børnene og spørger, hvad der mon kommer nu.",
+     "activity": "Rød, gul, rød, gul: tænd dem i rækkefølge.",
+     "types": [
+      "K-986"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:patterns-around-us",
+     "id": "tema-moenstre",
+     "title": "Striber og prikker: mønstre omkring os",
+     "goal": "Vi leder efter mønstre sammen med børnene og tegner dem, de viser os.",
+     "activity": "Hvem har striber på sokkerne i dag?",
+     "types": [
+      "K-182"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.9",
+      "DPL.6.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "tema-moenstre",
+     "title": "Fra naturen eller lavet af mennesker?",
+     "goal": "Vi samler ting på turen og lader børnene selv finde på, hvordan de kan sorteres.",
+     "activity": "To kurve: en til skovens ting, en til menneskenes ting.",
+     "types": [
+      "K-214"
+     ],
+     "pages": [
+      "sorter-i-naturen-let-k214-2"
+     ],
+     "lines": [
+      "DPL.5.11",
+      "DPL.5.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-moenstre",
+     "title": "Bladene hvirvler: følg vejen",
+     "goal": "Vi tegner store streger i luften og i sandet, før nogen får en blyant.",
+     "activity": "Dans som et blad, der falder.",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "tegn-efter-stregerne-let-k423-2"
+     ],
+     "lines": [
+      "DPL.3.6",
+      "DPL.4.M1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-mat-stor-lille-tung-let",
+   "slug": "stor-lille-tung-let-boernehave",
+   "title": "Stor og lille, tung og let",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Stor og lille, tung og let: tema, 3–5 år",
+   "metaDescription": "Tema om størrelser i børnehaven: {L} aktiviteter, hvor vi løfter, vejer, hælder vand, ser, hvad der synker, og går som mus og elefanter.",
+   "weeks": 1,
+   "why": "Læreplanen nævner ordpar som mange/få, stor/lille og tung/let. De læres med kroppen: først løftes der, så tales der.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:opposites",
+     "id": "tema-stor-lille-tung-let",
+     "title": "Stor og lille, varm og kold",
+     "goal": "Vi bruger ordparrene i alt, hvad vi laver, og siger begge ord.",
+     "activity": "Er suppen varm eller kold? Er støvlen stor eller lille?",
+     "types": [
+      "K-351"
+     ],
+     "pages": [
+      "modsaetninger-let-k351-2"
+     ],
+     "lines": [
+      "DPL.5.11",
+      "DPL.3.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "tema-stor-lille-tung-let",
+     "title": "Hvad er tungest?",
+     "goal": "Vi lader børnene mærke efter i armene, før vi siger noget om, hvad der er tungest.",
+     "activity": "To poser: en med fjer, en med sten. Løft dem begge.",
+     "types": [
+      "K-038"
+     ],
+     "pages": [
+      "maaling-let-skovdyr-k038-2"
+     ],
+     "lines": [
+      "DPL.5.11",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:weigh-with-a-balance",
+     "id": "tema-stor-lille-tung-let",
+     "title": "Vippen og vægten: hvem er tungest?",
+     "goal": "Vi vejer med en bøjle, en vippe og en digital køkkenvægt og undrer os over tallet sammen med børnene.",
+     "activity": "Hæng en pose i hver ende af bøjlen. Hvad sker der?",
+     "types": [
+      "K-135"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.11",
+      "DPL.5.M2",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "tema-stor-lille-tung-let",
+     "title": "Hvor er der plads til mest vand?",
+     "goal": "Vi giver børnene kander, skeer og tid ved vandet og tørrer op bagefter.",
+     "activity": "Hvor mange kopper vand kan spanden rumme?",
+     "types": [
+      "K-885"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.9",
+      "DPL.5.M2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "tema-stor-lille-tung-let",
+     "title": "Den største og den mindste",
+     "goal": "Vi spørger, hvordan barnet ser, at noget er størst, og hører på svaret.",
+     "activity": "Stil bamserne op efter størrelse.",
+     "types": [
+      "K-032"
+     ],
+     "pages": [
+      "stoerst-mindst-legetoj-k032"
+     ],
+     "lines": [
+      "DPL.5.11",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sink-float",
+     "id": "tema-stor-lille-tung-let",
+     "title": "Flyder det, eller synker det?",
+     "goal": "Vi spørger, hvad barnet tror, og lader det prøve selv, igen og igen.",
+     "activity": "Kork, sten, appelsin med og uden skræl.",
+     "types": [
+      "K-384"
+     ],
+     "pages": [
+      "flyde-eller-synke-forsoeg-k384"
+     ],
+     "lines": [
+      "DPL.5.M2",
+      "DPL.5.1",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "tema-stor-lille-tung-let",
+     "title": "Gå som en elefant, list som en mus",
+     "goal": "Vi går selv med og viser, at kroppen kan være både tung og let.",
+     "activity": "Tunge skridt til trommen, lette skridt til klokken.",
+     "types": [
+      "K-935"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.4.9",
+      "DPL.3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-mat-butik-spil",
+   "slug": "butiksleg-og-spil-boernehave",
+   "title": "Butiksleg og spil",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Butiksleg og spil: tema for børnehaven, 3–5 år",
+   "metaDescription": "Tema om tal i legen: {L} aktiviteter, hvor børnene åbner en butik, dækker op til fest, slår med terningen, flytter brikker og finder på deres egen leg.",
+   "weeks": 1,
+   "why": "I butikken og på spillepladen har tal en grund. Vi leger med og lader børnene bestemme priserne og reglerne.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "tema-butik-spil",
+     "title": "Hvad siger skiltet?",
+     "goal": "Vi laver skilte sammen med børnene og læser dem højt, når nogen kommer i butikken.",
+     "activity": "Lav et skilt med »åben« og »lukket«.",
+     "types": [
+      "K-905"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.3.5",
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:plan-count-measure",
+     "id": "tema-butik-spil",
+     "title": "Vi dækker op til fest: er der nok?",
+     "goal": "Vi planlægger festen højt og lader børnene hente det, der mangler.",
+     "activity": "Seks gæster, fire kopper. Hvor mange skal vi hente?",
+     "types": [
+      "K-781"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "tema-butik-spil",
+     "title": "Hvem har flest? Læg dem to og to",
+     "goal": "Vi lægger tingene over for hinanden sammen med barnet, så det kan se svaret.",
+     "activity": "To hylder i butikken: er der lige mange varer på hver?",
+     "types": [
+      "K-641"
+     ],
+     "pages": [
+      "flest-faerrest-let-legetoj-sh-2-k641-4"
+     ],
+     "lines": [
+      "DPL.5.9",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:moves-on-a-track",
+     "id": "tema-butik-spil",
+     "title": "Slå og flyt: et spil med store felter",
+     "goal": "Vi spiller med, venter på vores tur og taber uden at gøre et nummer ud af det.",
+     "activity": "Tegn spillepladen med kridt, og vær selv brikken.",
+     "types": [
+      "K-160"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.5.12",
+      "DPL.2.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "tema-butik-spil",
+     "title": "Opskriften i billeder",
+     "goal": "Vi lader børnene måle op, røre og smage og følger billederne i deres tempo.",
+     "activity": "To skeer, en kop, rør rundt: hvad skete der med dejen?",
+     "types": [
+      "K-796"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "DPL.5.M2",
+      "DPL.5.11",
+      "DPL.5.12"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:invent-a-game",
+     "id": "tema-butik-spil",
+     "title": "Vi finder på en leg",
+     "goal": "Vi skriver børnenes regler ned og leger legen præcis, som de siger.",
+     "activity": "Hvad må man, og hvornår er legen slut?",
+     "types": [
+      "K-100"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "DPL.2.1",
+      "DPL.2.4",
+      "DPL.2.5"
+     ]
+    }
+   ]
+  }
+ ]
+}

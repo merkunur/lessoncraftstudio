@@ -1,0 +1,939 @@
+{
+ "$comment": "1. klasse, matematik: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "da1-mat-tal-til-10",
+   "slug": "tal-til-10-og-talvenner-1-klasse",
+   "title": "Tallene 0–10 og talvenner",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Tal til 10 og talvenner i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne skriver tallene tydeligt, sammenligner tal og deler alle tal op til 10 i to dele: talvenner.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:write-digits-clearly",
+     "types": [
+      "G1-988"
+     ],
+     "title": "Skriv tallene 0–9 tydeligt i ternet hæfte",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "types": [
+      "G1-114"
+     ],
+     "title": "Større, mindre eller lig med",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-273",
+      "K-414"
+     ],
+     "title": "Talvenner til 5 og 6",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "talvenner-til-7-og-8",
+     "types": [
+      "K-415",
+      "K-416"
+     ],
+     "title": "Talvenner til 7 og 8",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "talvenner-til-9-find-alle-maader",
+     "types": [
+      "K-417",
+      "K-638"
+     ],
+     "title": "Talvenner til 9: find alle måder",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "G1-106",
+      "G1-427"
+     ],
+     "title": "Tiervenner: to tal, der giver 10",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "1:number-walls",
+     "types": [
+      "G1-266"
+     ],
+     "title": "Talpyramider til 10",
+     "line": "MAT.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-plus-minus-10",
+   "slug": "plus-og-minus-til-10-1-klasse",
+   "title": "Plus og minus til 10",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Plus og minus til 10 i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne lægger sammen og trækker fra med ting, tegninger og tallinje og skriver deres første regnestykker.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-101",
+      "G1-110"
+     ],
+     "title": "Læg sammen med billeder og dominobrikker",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:subtract-cross-out",
+     "types": [
+      "G1-103",
+      "G1-104"
+     ],
+     "title": "Træk fra: streg ud, og tæl resten",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:write-the-equation",
+     "types": [
+      "G1-444"
+     ],
+     "title": "Fra billede til regnestykke",
+     "line": "MAT.3.K1 MAT.3.K2"
+    },
+    {
+     "point": "1:add-within-10-models",
+     "id": "nul-i-et-regnestykke",
+     "types": [
+      "G1-673"
+     ],
+     "title": "Nul i et regnestykke",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-116",
+      "G1-117"
+     ],
+     "title": "Tæl videre og tæl tilbage på tallinjen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-219",
+      "G1-113"
+     ],
+     "title": "Talfamilier: plus og minus hører sammen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:missing-number-equations",
+     "types": [
+      "G1-218",
+      "G1-115"
+     ],
+     "title": "Hvilket tal mangler i regnestykket?",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-214"
+     ],
+     "title": "Hovedregning til 10",
+     "line": "MAT.3.K2 MAT.3.O2"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-historier-diagrammer",
+   "slug": "regnehistorier-og-diagrammer-1-klasse",
+   "title": "Regnehistorier og diagrammer",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Regnehistorier og diagrammer i 1. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne regner små historier med plus og minus, sorterer og tæller og tegner deres første søjlediagram.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-238",
+      "G1-213"
+     ],
+     "title": "Regnehistorier: der kommer flere til",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "1:word-problems",
+     "id": "regnehistorier-nogle-gaar-vaek",
+     "types": [
+      "G1-239",
+      "G1-240"
+     ],
+     "title": "Regnehistorier: nogle går væk",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "1:sort-three-groups",
+     "types": [
+      "G1-160"
+     ],
+     "title": "Sortér i tre grupper",
+     "line": "MAT.3.K4"
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "types": [
+      "G1-146",
+      "G1-141"
+     ],
+     "title": "Billeddiagram: sortér, tæl og aflæs",
+     "line": "MAT.3.K4"
+    },
+    {
+     "point": "1:bar-graphs",
+     "types": [
+      "G1-143",
+      "G1-147"
+     ],
+     "title": "Søjlediagram: aflæs og tegn",
+     "line": "MAT.3.K4"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-tal-til-20",
+   "slug": "tallene-0-til-20-1-klasse",
+   "title": "Tallene 0–20",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Tallene 0–20 i 1. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger med en tier og enere, talord til tyve, tallinjen, lige og ulige tal og ordenstal fra første til tyvende.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-564"
+     ],
+     "title": "Elleve til nitten: en tier og nogle enere",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:number-words",
+     "types": [
+      "G1-223",
+      "G1-227"
+     ],
+     "title": "Talord fra nul til tyve",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:number-line-placement",
+     "types": [
+      "G1-274",
+      "G1-275"
+     ],
+     "title": "Hvor på tallinjen bor tallet?",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:number-of-the-day",
+     "types": [
+      "G1-255"
+     ],
+     "title": "Dagens tal: 11 til 20",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:odd-even-pairs",
+     "types": [
+      "G1-370",
+      "G1-369"
+     ],
+     "title": "Lige og ulige tal",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "types": [
+      "G1-315",
+      "G1-318"
+     ],
+     "title": "Ordenstal: nummer et, to og tre i løbet",
+     "line": "MAT.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-former",
+   "slug": "former-rumfigurer-og-placering-1-klasse",
+   "title": "Former, rumfigurer og placering",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Former og rumfigurer i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne beskriver placering, kender former på sider og hjørner, bygger og tegner spejlbilleder.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:position-words-in-pictures",
+     "types": [
+      "G1-989"
+     ],
+     "title": "Hvor er den? Foran, bagved, til venstre for",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "1:shape-attributes",
+     "types": [
+      "G1-381",
+      "G1-383"
+     ],
+     "title": "Kend formen på sider og hjørner",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "1:shape-attributes",
+     "id": "skriv-formens-navn-trekant-kvadrat-rektangel",
+     "types": [
+      "G1-382"
+     ],
+     "title": "Skriv formens navn: trekant, kvadrat, rektangel",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "1:tangram-compose",
+     "types": [
+      "G1-354",
+      "G1-355"
+     ],
+     "title": "Tangram: læg figuren, og find brikken",
+     "line": "MAT.3.K3 MAT.3.K1"
+    },
+    {
+     "point": "1:solids-and-their-faces",
+     "types": [
+      "G1-914"
+     ],
+     "title": "Terning, kasse, kugle, cylinder og kegle",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "1:build-from-a-model",
+     "types": [
+      "G1-916"
+     ],
+     "title": "Byg med terninger efter en model",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "2:symmetry-complete",
+     "types": [
+      "G1-432"
+     ],
+     "title": "Spejlbilleder: tegn den anden halvdel",
+     "line": "MAT.3.K3"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-plus-20",
+   "slug": "plus-over-tieren-1-klasse",
+   "title": "Plus til 20: over tieren på din måde",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Plus til 20 med tierovergang i 1. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne bruger det dobbelte og tiervennerne til at lægge sammen over tieren og viser deres egen måde.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-287",
+      "G1-296"
+     ],
+     "title": "Det dobbelte: 6 + 6 og 7 + 7",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "1:near-doubles",
+     "types": [
+      "G1-449"
+     ],
+     "title": "Næsten det dobbelte: 6 + 7",
+     "line": "MAT.3.K2 MAT.3.O2 MAT.3.K1"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "foerst-til-tieren-saa-resten",
+     "types": [
+      "G1-439"
+     ],
+     "title": "Først til tieren, så resten",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "hvordan-regnede-du-7-8-sammenlign",
+     "types": [
+      "G1-674"
+     ],
+     "title": "Hvordan regnede du 7 + 8? Sammenlign måder",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:fact-families",
+     "id": "byt-om-paa-tallene-3-9",
+     "types": [
+      "G1-562"
+     ],
+     "title": "Byt om på tallene: 3 + 9 er 9 + 3",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:add-three-addends",
+     "types": [
+      "G1-445",
+      "G1-112"
+     ],
+     "title": "Tre tal: find tiervennerne først",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "oev-plus-til-20",
+     "types": [
+      "G1-216",
+      "G1-561"
+     ],
+     "title": "Øv plus til 20",
+     "line": "MAT.3.K2 MAT.3.O2"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-minus-20",
+   "slug": "minus-til-20-1-klasse",
+   "title": "Minus til 20: tæl op eller træk fra",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Minus til 20 med tierovergang i 1. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne trækker fra over tieren, tæller op til forskellen og bruger lighedstegnet som »det samme som«.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:fluency-within-20",
+     "id": "minus-ned-over-tieren",
+     "types": [
+      "G1-556"
+     ],
+     "title": "Minus ned over tieren",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "1:fact-families",
+     "id": "taenk-plus-naar-du-traekker-fra",
+     "types": [
+      "G1-566"
+     ],
+     "title": "Tænk plus, når du trækker fra",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "id": "forskellen-tael-op-fra-8-til",
+     "types": [
+      "G1-677"
+     ],
+     "title": "Forskellen: tæl op fra 8 til 12",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:doubles-halves",
+     "id": "det-halve-12-delt-i-to",
+     "types": [
+      "G1-288",
+      "G1-297"
+     ],
+     "title": "Det halve: 12 delt i to",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "1:fact-families",
+     "id": "talfamilier-til-20",
+     "types": [
+      "G1-220",
+      "G1-222"
+     ],
+     "title": "Talfamilier til 20",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:true-false-equations",
+     "types": [
+      "G1-453"
+     ],
+     "title": "Lighedstegnet: er der lige meget på begge sider?",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:missing-number-equations",
+     "id": "find-det-manglende-tal-til-20",
+     "types": [
+      "G1-215"
+     ],
+     "title": "Find det manglende tal til 20",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "oev-minus-til-20",
+     "types": [
+      "G1-217",
+      "G1-428"
+     ],
+     "title": "Øv minus til 20",
+     "line": "MAT.3.K2 MAT.3.O2"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-regnehistorier-20",
+   "slug": "regnehistorier-til-20-1-klasse",
+   "title": "Regnehistorier til 20",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Regnehistorier til 20 i 1. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne læser, tegner og regner historier med plus og minus, sammenligner antal og finder på spørgsmål.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:word-problems",
+     "id": "hvilken-del-mangler",
+     "types": [
+      "G1-567"
+     ],
+     "title": "Hvilken del mangler?",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "1:word-problems",
+     "id": "hvad-skete-der-i-midten",
+     "types": [
+      "G1-568"
+     ],
+     "title": "Hvad skete der i midten?",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "1:word-problems",
+     "id": "hvor-mange-flere-sammenlign",
+     "types": [
+      "G1-511"
+     ],
+     "title": "Hvor mange flere? Sammenlign",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "1:bar-model",
+     "types": [
+      "G1-448"
+     ],
+     "title": "Tegn historien som en bjælke",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "1:word-problems",
+     "id": "find-paa-spoergsmaalet-tegn-og-regn",
+     "types": [
+      "G1-571",
+      "G1-572"
+     ],
+     "title": "Find på spørgsmålet, tegn og regn",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "1:add-three-addends",
+     "id": "regnehistorier-med-tre-tal",
+     "types": [
+      "G1-570"
+     ],
+     "title": "Regnehistorier med tre tal",
+     "line": "MAT.3.K1 MAT.3.K2 MAT.3.O2"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-ur-kalender",
+   "slug": "klokken-og-kalenderen-1-klasse",
+   "title": "Klokken og kalenderen",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Klokken i 1. klasse: Hele og halve timer | Matematikforløb",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger med i går og i morgen, årets måneder, hele og halve timer og »halv tre« på det rigtige sted på uret.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-319",
+      "G1-322"
+     ],
+     "title": "I går, i dag og i morgen",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "1:days-months-seasons",
+     "id": "aarets-tolv-maaneder",
+     "types": [
+      "G1-320",
+      "G1-321"
+     ],
+     "title": "Årets tolv måneder",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "1:days-months-seasons~season-wheel",
+     "types": [
+      "G1-323"
+     ],
+     "title": "Måneder og årstider",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-148"
+     ],
+     "title": "Hele timer: klokken er tre",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "1:time-read",
+     "id": "halv-tre-er-2-30",
+     "types": [
+      "G1-149",
+      "G1-150"
+     ],
+     "title": "Halv tre er 2.30",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "1:time-set-hands",
+     "types": [
+      "G1-233",
+      "G1-234"
+     ],
+     "title": "Tegn viserne: hele og halve timer",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "1:time-read",
+     "id": "klokken-i-ord",
+     "types": [
+      "G1-477"
+     ],
+     "title": "Klokken i ord",
+     "line": "MAT.3.K3 MAT.3.O3"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-laengde-vaegt",
+   "slug": "laengde-og-vaegt-1-klasse",
+   "title": "Længde og vægt: gæt først, mål bagefter",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Mål længde og vægt i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne først anslår og så måler med klodser, meter og centimeter og vejer ting på en skålvægt.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-139",
+      "G1-574"
+     ],
+     "title": "Mål med klodser uden huller",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "fra-kortest-til-laengst",
+     "types": [
+      "G1-140"
+     ],
+     "title": "Fra kortest til længst",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "1:metre-and-centimetre",
+     "types": [
+      "G1-909"
+     ],
+     "title": "En meter: hvad er kortere, hvad er længere?",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "centimeter-maal-og-tegn-med-lineal",
+     "types": [
+      "G1-910"
+     ],
+     "title": "Centimeter: mål og tegn med lineal",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "1:compare-weights",
+     "types": [
+      "G1-911"
+     ],
+     "title": "Tungere, lettere eller lige tung?",
+     "line": "MAT.3.K3 MAT.3.O3"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-penge",
+   "slug": "moenter-og-kroner-1-klasse",
+   "title": "Mønter og kroner",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Mønter og penge i 1. klasse: Kroner | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne kender mønterne fra 1 til 20 kroner, betaler på flere måder og får penge tilbage i klassens butik.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:coins",
+     "types": [
+      "G1-228",
+      "G1-211"
+     ],
+     "title": "Kend mønterne, og tæl dem",
+     "line": "MAT.3.K1 MAT.3.K2"
+    },
+    {
+     "point": "1:coins",
+     "id": "hvilken-pung-har-flest-penge",
+     "types": [
+      "G1-232",
+      "G1-231"
+     ],
+     "title": "Hvilken pung har flest penge?",
+     "line": "MAT.3.K1 MAT.3.K2"
+    },
+    {
+     "point": "1:change-money",
+     "types": [
+      "G1-912"
+     ],
+     "title": "Samme beløb på flere måder",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G1-671"
+     ],
+     "title": "I butikken: betal, og få penge tilbage",
+     "line": "MAT.3.K1 MAT.3.K2 MAT.3.O2"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-tal-til-100",
+   "slug": "tallene-til-100-1-klasse",
+   "title": "Tallene til 100: tiere og enere",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Tallene til 100 i 1. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne tæller til 100, bundter i tiere og enere, tæller i spring og finder det største af to tal.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-632"
+     ],
+     "title": "Tæl videre til 100",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:hundreds-chart",
+     "types": [
+      "G1-129",
+      "K-633"
+     ],
+     "title": "Hundredtavlen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "id": "tael-i-tiere-10-20-30",
+     "types": [
+      "G1-563"
+     ],
+     "title": "Tæl i tiere: 10, 20, 30",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "id": "tiere-og-enere",
+     "types": [
+      "G1-120",
+      "G1-121"
+     ],
+     "title": "Tiere og enere",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:one-ten-more-less",
+     "types": [
+      "G1-131",
+      "G1-132"
+     ],
+     "title": "1 mere, 10 mere",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:skip-counting",
+     "types": [
+      "G1-123",
+      "G1-125"
+     ],
+     "title": "Tæl i spring på 10 og 2",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "id": "hvilket-tal-er-stoerst",
+     "types": [
+      "G1-137",
+      "G1-135"
+     ],
+     "title": "Hvilket tal er størst?",
+     "line": "MAT.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-talnavne",
+   "slug": "danske-talord-halvtreds-tres-1-klasse",
+   "title": "Tallenes navne: halvtreds, tres og halvfjerds",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Danske talord til 100 i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger om de danske tal, der er svære at høre: halvtreds, tres, halvfjerds, firs og halvfems, og enere, der siges først.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:danish-tens-names",
+     "needs": "da-math-1",
+     "title": "Halvtreds, tres, halvfjerds, firs, halvfems",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:number-words",
+     "id": "hele-tiere-med-ord",
+     "types": [
+      "G1-224"
+     ],
+     "title": "Hele tiere med ord",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:danish-ones-first",
+     "needs": "da-math-2",
+     "title": "Enerne først: syvogtredive er 37",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:number-words",
+     "id": "tal-og-talord-til-50",
+     "types": [
+      "G1-226",
+      "G1-225"
+     ],
+     "title": "Tal og talord til 50",
+     "line": "MAT.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-veje-chance",
+   "slug": "veje-moenstre-og-chance-1-klasse",
+   "title": "Veje, mønstre og chance",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Kort, mønstre og chance i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne følger og beskriver en vej, viser en robot vej, finder reglen i et mønster og taler om chance.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:map-key",
+     "types": [
+      "G1-528",
+      "G1-529"
+     ],
+     "title": "Skattekortet: følg og beskriv vejen",
+     "line": "MAT.3.K3 MAT.3.K1"
+    },
+    {
+     "point": "1:code-a-path",
+     "types": [
+      "G1-920"
+     ],
+     "title": "Vis robotten vej: frem og drej",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "1:patterns-missing",
+     "types": [
+      "G1-155"
+     ],
+     "title": "To mangler! Find reglen i mønstret",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "2:chance-certain-possible",
+     "types": [
+      "G2-507"
+     ],
+     "title": "Sikkert, muligt eller umuligt?",
+     "line": "MAT.3.K4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "da1-mat-tal-til-10",
+   "da1-mat-plus-minus-10",
+   "da1-mat-historier-diagrammer",
+   "da1-mat-tal-til-20",
+   "da1-mat-former",
+   "da1-mat-plus-20",
+   "da1-mat-minus-20",
+   "da1-mat-regnehistorier-20",
+   "da1-mat-ur-kalender",
+   "da1-mat-laengde-vaegt",
+   "da1-mat-penge",
+   "da1-mat-tal-til-100",
+   "da1-mat-talnavne",
+   "da1-mat-veje-chance"
+  ]
+ }
+}

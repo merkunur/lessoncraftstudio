@@ -1,0 +1,912 @@
+{
+ "$comment": "2. klasse, matematik: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "da2-mat-tal-100-igen",
+   "slug": "tallene-til-100-og-talord-2-klasse",
+   "title": "Tallene til 100: positionssystemet",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Tallene til 100 i 2. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne bundter tiere, hører og skriver tal som otteogtres og finder vej på hundredtavlen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:fluency-within-20",
+     "id": "kan-du-det-endnu-plus-og",
+     "types": [
+      "G1-208"
+     ],
+     "title": "Kan du det endnu? Plus og minus til 20",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "1:doubles-halves",
+     "id": "det-dobbelte-og-det-halve-til",
+     "types": [
+      "G1-271",
+      "G1-451"
+     ],
+     "title": "Det dobbelte og det halve til 20",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "2:bundle-ten-ones",
+     "types": [
+      "G1-560"
+     ],
+     "title": "Bundt ti: tiere og enere",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:number-words",
+     "id": "tal-og-talord-igen",
+     "types": [
+      "G1-210"
+     ],
+     "title": "Tal og talord igen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "2:number-dictation-danish",
+     "needs": "da-math-3",
+     "title": "Taldiktat: hør tallet, skriv tallet",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "types": [
+      "G2-321",
+      "G2-322"
+     ],
+     "title": "Hop på hundredtavlen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "2:number-line-not-from-zero",
+     "types": [
+      "G2-305",
+      "G2-395"
+     ],
+     "title": "Tallinjer, der ikke begynder ved nul",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "2:odd-even",
+     "types": [
+      "G2-352",
+      "G2-218"
+     ],
+     "title": "Lige og ulige tal til 100",
+     "line": "MAT.3.K2 MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-mat-plus-minus-100",
+   "slug": "plus-og-minus-til-100-2-klasse",
+   "title": "Plus og minus til 100 på din egen måde",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Plus og minus til 100 i 2. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne regner til 100 med hop på en tom tallinje, tiere og enere og finder deres egne metoder.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-558",
+      "G1-559"
+     ],
+     "title": "Læg tiere til, læg enere til",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "1:bonds-to-100",
+     "types": [
+      "G1-440"
+     ],
+     "title": "Hundredevenner: to tal, der giver 100",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "over-den-naeste-tier-38-5",
+     "types": [
+      "G1-557"
+     ],
+     "title": "Over den næste tier: 38 + 5",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G2-500"
+     ],
+     "title": "Plus med hop på den tomme tallinje",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:open-number-line",
+     "id": "minus-med-hop-paa-den-tomme",
+     "types": [
+      "G2-501"
+     ],
+     "title": "Minus med hop på den tomme tallinje",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "tiere-for-sig-enere-for-sig",
+     "types": [
+      "G2-504"
+     ],
+     "title": "Tiere for sig, enere for sig",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "2:add-with-blocks",
+     "types": [
+      "G1-573",
+      "G2-203"
+     ],
+     "title": "Plus med tierovergang: tegn tiere og enere",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "2:subtract-with-blocks",
+     "types": [
+      "G2-513",
+      "G2-205"
+     ],
+     "title": "Minus med tierovergang: veksl en tier",
+     "line": "MAT.3.K2 MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-mat-regnehistorier-100",
+   "slug": "regnehistorier-til-100-2-klasse",
+   "title": "Regnehistorier til 100",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Regnehistorier til 100 i 2. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne tegner historien som en blok, regner i ét og to trin, sammenligner metoder og svarer med ord.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-509"
+     ],
+     "title": "Tegn historien som en blok",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "hvor-mange-var-der-fra-start",
+     "types": [
+      "G2-510"
+     ],
+     "title": "Hvor mange var der fra start?",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "hvor-mange-flere-sammenlign-med-to",
+     "types": [
+      "G2-512"
+     ],
+     "title": "Hvor mange flere? Sammenlign med to blokke",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "2:explain-strategies",
+     "types": [
+      "G2-635"
+     ],
+     "title": "Min måde og din måde: sammenlign metoder",
+     "line": "MAT.3.K1 MAT.3.K2"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "hovedregning-til-100",
+     "types": [
+      "G1-446",
+      "G1-565"
+     ],
+     "title": "Hovedregning til 100",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "regnehistorier-i-to-trin",
+     "types": [
+      "G2-511",
+      "G2-489"
+     ],
+     "title": "Regnehistorier i to trin",
+     "line": "MAT.3.K1"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "spoergsmaal-regnestykke-og-svar",
+     "types": [
+      "G2-506"
+     ],
+     "title": "Spørgsmål, regnestykke og svar",
+     "line": "MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-mat-talmoenstre",
+   "slug": "talmoenstre-og-talpyramider-2-klasse",
+   "title": "Talmønstre og talpyramider",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Talmønstre i 2. klasse: Algebra | Undervisningsforløb",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne finder reglen i en talrække, bygger talpyramider, tæller i spring og finder tal, der mangler.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:patterns-missing",
+     "id": "find-reglen-i-talraekken",
+     "types": [
+      "G1-483"
+     ],
+     "title": "Find reglen i talrækken",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:number-walls",
+     "id": "talpyramider-find-den-manglende-sten",
+     "types": [
+      "G1-267",
+      "G1-268"
+     ],
+     "title": "Talpyramider: find den manglende sten",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "2:add-sub-within-100-practice",
+     "types": [
+      "G2-313",
+      "G2-393"
+     ],
+     "title": "Talpyramider med tocifrede tal",
+     "line": "MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "2:skip-count-5-10-100",
+     "types": [
+      "G2-304",
+      "G2-314"
+     ],
+     "title": "Tæl i spring på 5 og 10",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "id": "hvor-langt-er-der-mellem-tallene",
+     "types": [
+      "G2-323"
+     ],
+     "title": "Hvor langt er der mellem tallene?",
+     "line": "MAT.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da2-mat-former",
+   "slug": "former-rumfigurer-og-spejling-2-klasse",
+   "title": "Former, rumfigurer og spejling",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Geometri i 2. klasse: Former og spejling | Matematikforløb",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne sorterer former, tæller flader, kanter og hjørner, bygger efter tegning og tegner spejlbilleder.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:2d-attributes",
+     "types": [
+      "G2-241"
+     ],
+     "title": "Sortér former: sider, hjørner, lige lange",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "types": [
+      "G2-243"
+     ],
+     "title": "Rumfigurer omkring os",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "2:3d-faces-edges-vertices",
+     "types": [
+      "G2-242",
+      "G2-245",
+      "G2-246"
+     ],
+     "title": "Flader, kanter og hjørner",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "2:cube-buildings-plans",
+     "types": [
+      "G2-967"
+     ],
+     "title": "Byg efter en byggetegning",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "2:draw-shapes-on-grid",
+     "types": [
+      "G2-964"
+     ],
+     "title": "Tegn former på kvadreret papir",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "2:symmetry-line",
+     "types": [
+      "G2-248"
+     ],
+     "title": "Find spejlbilledet",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "2:symmetry-complete",
+     "id": "tegn-spejlbilledet-faerdigt",
+     "types": [
+      "G2-253",
+      "G2-264"
+     ],
+     "title": "Tegn spejlbilledet færdigt",
+     "line": "MAT.3.K3"
+    }
+   ]
+  },
+  {
+   "id": "da2-mat-gange",
+   "slug": "gange-som-gentaget-plus-2-klasse",
+   "title": "Gange: det samme mange gange",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Gange i 2. klasse: Gentaget plus | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne ser lige store grupper, skriver 5 + 5 + 5 som 3 · 5 og tæller i spring på vej mod tabellerne.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:equal-groups-times",
+     "types": [
+      "G2-209",
+      "G2-213"
+     ],
+     "title": "Lige store grupper: læg sammen igen og igen",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "2:equal-groups-times",
+     "id": "fra-plus-til-gange-5-5",
+     "types": [
+      "G2-210"
+     ],
+     "title": "Fra plus til gange: 5 + 5 + 5 = 3 · 5",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "2:arrays",
+     "types": [
+      "G2-211",
+      "G2-212"
+     ],
+     "title": "Rækker og kolonner",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "2:arrays",
+     "id": "hvor-mange-kvadrater-regn-med-gange",
+     "types": [
+      "G2-515"
+     ],
+     "title": "Hvor mange kvadrater? Regn med gange",
+     "line": "MAT.3.K2 MAT.3.K3"
+    },
+    {
+     "point": "1:skip-counting",
+     "id": "tael-i-grupper-paa-to-fem",
+     "types": [
+      "G1-126",
+      "G1-124"
+     ],
+     "title": "Tæl i grupper på to, fem og ti",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "2:skip-count-3-4",
+     "types": [
+      "G2-207",
+      "G2-208"
+     ],
+     "title": "Tæl i spring på 3 og 4",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "3:commutative",
+     "types": [
+      "G3-314"
+     ],
+     "title": "Vend det om: 3 · 5 og 5 · 3",
+     "line": "MAT.3.K2 MAT.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-mat-dele",
+   "slug": "dele-lige-og-halvere-2-klasse",
+   "title": "Del lige, halve og kvarte",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Dele i 2. klasse: Del lige og halvér | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne deler retfærdigt, laver lige store grupper og deler former og mængder i halve og kvarte.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "G2-216"
+     ],
+     "title": "Del retfærdigt: hvor mange får hver?",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "2:share-and-group",
+     "id": "hvor-mange-grupper-kan-vi-lave",
+     "types": [
+      "G2-217"
+     ],
+     "title": "Hvor mange grupper kan vi lave?",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "2:equal-shares-shapes",
+     "types": [
+      "G2-232",
+      "G2-228"
+     ],
+     "title": "Er delene lige store? Halve",
+     "line": "MAT.3.K2 MAT.3.K3"
+    },
+    {
+     "point": "2:equal-shares-shapes",
+     "id": "hvilken-figur-er-skaaret-rigtigt",
+     "types": [
+      "G2-234"
+     ],
+     "title": "Hvilken figur er skåret rigtigt?",
+     "line": "MAT.3.K2 MAT.3.K3"
+    },
+    {
+     "point": "2:fraction-of-a-set",
+     "types": [
+      "G2-233"
+     ],
+     "title": "En halv, en tredjedel og en fjerdedel af en mængde",
+     "line": "MAT.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da2-mat-statistik-chance",
+   "slug": "statistik-og-chance-2-klasse",
+   "title": "Spørg, tæl og vis: statistik og chance",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Statistik og chance i 2. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne spørger klassen, tæller med streger, tegner diagrammer og prøver chancen med en pose.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:bar-graphs",
+     "types": [
+      "G2-239",
+      "G2-237"
+     ],
+     "title": "Fra tællestreger til søjlediagram",
+     "line": "MAT.3.K4"
+    },
+    {
+     "point": "2:bar-graphs",
+     "id": "klassens-eget-diagram",
+     "types": [
+      "G1-481"
+     ],
+     "title": "Klassens eget diagram",
+     "line": "MAT.3.K4"
+    },
+    {
+     "point": "2:chart-words-and-own-questions",
+     "types": [
+      "G2-940"
+     ],
+     "title": "Tabel: række, kolonne og dit eget spørgsmål",
+     "line": "MAT.3.K4 MAT.3.K1"
+    },
+    {
+     "point": "2:scaled-pictograph",
+     "types": [
+      "G2-238"
+     ],
+     "title": "Når ét billede betyder to",
+     "line": "MAT.3.K4 MAT.3.K1"
+    },
+    {
+     "point": "2:what-the-graph-tells",
+     "types": [
+      "G2-971"
+     ],
+     "title": "Spørg klassen: hvad fortæller diagrammet?",
+     "line": "MAT.3.K4 MAT.3.K1"
+    },
+    {
+     "point": "2:chance-certain-possible",
+     "id": "chanceeksperiment-traek-fra-posen-og-tael",
+     "types": [
+      "G2-508"
+     ],
+     "title": "Chanceeksperiment: træk fra posen, og tæl",
+     "line": "MAT.3.K4"
+    }
+   ]
+  },
+  {
+   "id": "da2-mat-klokken",
+   "slug": "klokken-kvart-over-og-kalender-2-klasse",
+   "title": "Klokken: kvart over, kvart i og fem minutter",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Klokken i 2. klasse: Kvart over og kvart i | Matematikforløb",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger med kvart over, kvart i, fem minutter ad gangen, »fem i halv« på uret, datoer i kalenderen og tid, der går.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:time-set-hands",
+     "id": "tegn-viserne-kvart-over-og-kvart",
+     "types": [
+      "G1-235"
+     ],
+     "title": "Tegn viserne: kvart over og kvart i",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "2:time-5-min-quarter",
+     "types": [
+      "G2-250"
+     ],
+     "title": "Kvart over og kvart i",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "1:time-set-hands",
+     "id": "fem-minutter-ad-gangen",
+     "types": [
+      "G1-236"
+     ],
+     "title": "Fem minutter ad gangen",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "2:time-5-min-quarter",
+     "id": "hvad-er-klokken",
+     "types": [
+      "G2-249"
+     ],
+     "title": "Hvad er klokken?",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-277",
+      "G2-298"
+     ],
+     "title": "Læs kalenderen",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "2:calendar",
+     "id": "find-datoen-og-tael-dagene",
+     "types": [
+      "G2-312",
+      "G2-296"
+     ],
+     "title": "Find datoen, og tæl dagene",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "3:elapsed-duration",
+     "types": [
+      "G2-633"
+     ],
+     "title": "Hvor lang tid tager det? Gæt og tag tid",
+     "line": "MAT.3.K3 MAT.3.O3"
+    }
+   ]
+  },
+  {
+   "id": "da2-mat-maaling",
+   "slug": "maal-laengde-vaegt-og-rumfang-2-klasse",
+   "title": "Anslå og mål: længde, vægt og rumfang",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Måling i 2. klasse: Længde og vægt | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne først gætter og så måler i meter, centimeter, kilo, gram og deciliter og vælger enhed.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:estimate-lengths",
+     "types": [
+      "G2-637"
+     ],
+     "title": "Meter og centimeter: gæt først, mål bagefter",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "2:measure-with-ruler",
+     "types": [
+      "G2-235"
+     ],
+     "title": "Mål med lineal",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "2:compare-lengths",
+     "types": [
+      "G2-236",
+      "G2-518"
+     ],
+     "title": "Hvor meget længere?",
+     "line": "MAT.3.K3 MAT.3.O3 MAT.3.K1"
+    },
+    {
+     "point": "2:mass-grams",
+     "types": [
+      "G2-632"
+     ],
+     "title": "Et kilo: vej, og sammenlign",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "2:mass-grams",
+     "id": "aflaes-vaegten-i-gram",
+     "types": [
+      "G2-261"
+     ],
+     "title": "Aflæs vægten i gram",
+     "line": "MAT.3.K3 MAT.3.O3"
+    },
+    {
+     "point": "2:read-jugs",
+     "types": [
+      "G2-503"
+     ],
+     "title": "Aflæs målebægeret i deciliter",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "2:litre-and-decilitre",
+     "types": [
+      "G2-147"
+     ],
+     "title": "Liter og deciliter i køkkenet",
+     "line": "MAT.3.K3"
+    },
+    {
+     "point": "2:choose-units",
+     "types": [
+      "G2-477"
+     ],
+     "title": "Hvilken enhed passer?",
+     "line": "MAT.3.K3 MAT.3.O3"
+    }
+   ]
+  },
+  {
+   "id": "da2-mat-penge",
+   "slug": "kroner-og-oere-2-klasse",
+   "title": "Kroner, sedler og 50 øre",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Penge i 2. klasse: Kroner og øre | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne betaler med mønter og sedler, regner i butikken, får penge tilbage og lærer 50-øren at kende.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:shopping-money",
+     "id": "betal-det-praecise-beloeb",
+     "types": [
+      "G2-472",
+      "G2-291"
+     ],
+     "title": "Betal det præcise beløb",
+     "line": "MAT.3.K1 MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "hvor-meget-faar-du-tilbage",
+     "types": [
+      "G2-293",
+      "G2-294"
+     ],
+     "title": "Hvor meget får du tilbage?",
+     "line": "MAT.3.K1 MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "betal-med-sedler",
+     "types": [
+      "G2-631"
+     ],
+     "title": "Betal med sedler",
+     "line": "MAT.3.K1 MAT.3.K2 MAT.3.O2"
+    },
+    {
+     "point": "2:kroner-and-50-oere",
+     "needs": "da-math-4",
+     "title": "To 50-ører er en krone",
+     "line": "MAT.3.K1 MAT.3.K2"
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "hvor-meget-dyrere-er-det",
+     "types": [
+      "G2-295"
+     ],
+     "title": "Hvor meget dyrere er det?",
+     "line": "MAT.3.K1 MAT.3.K2 MAT.3.O2"
+    }
+   ]
+  },
+  {
+   "id": "da2-mat-tal-1000",
+   "slug": "trecifrede-tal-2-klasse",
+   "title": "Hundreder: tal til 1.000",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Trecifrede tal i 2. klasse: Tal til 1.000 | Matematikforløb",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne bygger trecifrede tal af hundreder, tiere og enere, læser dem højt og stiller dem på række.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:read-build-3-digit",
+     "types": [
+      "G2-222",
+      "G2-227"
+     ],
+     "title": "Læs klodserne: hundreder, tiere og enere",
+     "line": "MAT.3.K2 MAT.3.O1 MAT.3.K1"
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "id": "positionsskema-hvor-hoerer-cifferet-til",
+     "types": [
+      "G2-402",
+      "G2-224"
+     ],
+     "title": "Positionsskema: hvor hører cifferet til?",
+     "line": "MAT.3.K2 MAT.3.O1 MAT.3.K1"
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "id": "hvor-mange-tiere-er-der-i",
+     "types": [
+      "G2-403"
+     ],
+     "title": "Hvor mange tiere er der i 240?",
+     "line": "MAT.3.K2 MAT.3.O1"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-223",
+      "G2-401"
+     ],
+     "title": "Del tallet op: 347 = 300 + 40 + 7",
+     "line": "MAT.3.K2 MAT.3.O1"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "id": "cifferdetektiv-hvad-er-cifferet-vaerd",
+     "types": [
+      "G2-225"
+     ],
+     "title": "Cifferdetektiv: hvad er cifferet værd?",
+     "line": "MAT.3.K2 MAT.3.O1 MAT.3.K1"
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-219",
+      "G2-220"
+     ],
+     "title": "Stil trecifrede tal på række",
+     "line": "MAT.3.K2 MAT.3.O1"
+    },
+    {
+     "point": "2:hundred-more-less",
+     "types": [
+      "G2-226"
+     ],
+     "title": "100 mere, 100 mindre",
+     "line": "MAT.3.K2 MAT.3.O1"
+    }
+   ]
+  },
+  {
+   "id": "da2-mat-kort-koordinater",
+   "slug": "kort-veje-og-koordinater-2-klasse",
+   "title": "Kort, veje og koordinater",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Kort og koordinater i 2. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne beskriver en vej på et kort, viser en robot vej, finder en fejl og læser felter i et kvadratnet.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:routes-on-a-plan",
+     "types": [
+      "G2-962"
+     ],
+     "title": "Vejen på kortet: gå den, og fortæl den",
+     "line": "MAT.3.K3 MAT.3.K1"
+    },
+    {
+     "point": "2:program-a-path",
+     "types": [
+      "G2-167"
+     ],
+     "title": "Skriv en rute til robotten",
+     "line": "MAT.3.K3 MAT.3.K1"
+    },
+    {
+     "point": "1:map-key",
+     "id": "find-fejlen-i-ruten",
+     "types": [
+      "G2-505"
+     ],
+     "title": "Find fejlen i ruten",
+     "line": "MAT.3.K3 MAT.3.K1"
+    },
+    {
+     "point": "2:grid-coordinates",
+     "types": [
+      "G2-279",
+      "G2-302"
+     ],
+     "title": "Koordinater i kvadratnettet",
+     "line": "MAT.3.K3"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "da2-mat-tal-100-igen",
+   "da2-mat-plus-minus-100",
+   "da2-mat-regnehistorier-100",
+   "da2-mat-talmoenstre",
+   "da2-mat-former",
+   "da2-mat-gange",
+   "da2-mat-dele",
+   "da2-mat-statistik-chance",
+   "da2-mat-klokken",
+   "da2-mat-maaling",
+   "da2-mat-penge",
+   "da2-mat-tal-1000",
+   "da2-mat-kort-koordinater"
+  ]
+ }
+}

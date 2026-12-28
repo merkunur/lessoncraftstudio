@@ -5646,6 +5646,2787 @@
       "talk": "miniboeger-k631-nattensdyr"
      },
      "cover": null
+    },
+    {
+     "id": "vi-laver-aeblemost",
+     "title": "Vi laver æblemost",
+     "pictureWords": [
+      "træet",
+      "larve",
+      "æble"
+     ],
+     "newWords": [
+      "æblemost"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-vilaveraeblemost",
+      "color": null,
+      "talk": "miniboeger-k631-vilaveraeblemost"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "apple"
+     }
+    },
+    {
+     "id": "skojter-pa",
+     "title": "Skøjter på",
+     "pictureWords": [
+      "skøjter",
+      "Alma",
+      "kakao"
+     ],
+     "newWords": [
+      "skøjter",
+      "vej"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-skojterpa",
+      "color": null,
+      "talk": "miniboeger-k631-skojterpa"
+     },
+     "cover": null
+    }
+   ]
+  },
+  {
+   "level": "F",
+   "slug": "niveau-f",
+   "hasPage": true,
+   "grades": [
+    1,
+    2
+   ],
+   "metaTitle": "Minibøger med billeder til print, niveau F | 1. og 2. klasse",
+   "metaDescription": "Minibøger med billeder til print, niveau F: længere fortællinger og fagbøger med op til tre sætninger på siden. Til læsetræning i 1. og 2. klasse.",
+   "books": [
+    {
+     "id": "hvem-spiser-tulipanerne",
+     "title": "Hvem spiser tulipanerne?",
+     "pictureWords": [
+      "tulipan",
+      "rådyr",
+      "påskeliljer"
+     ],
+     "newWords": [
+      "tulipanerne"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hvemspisertulipanerne",
+      "color": "miniboeger-k630-hvemspisertulipanerne",
+      "talk": "miniboeger-k631-hvemspisertulipanerne"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "tulip"
+     }
+    },
+    {
+     "id": "pa-lejrskole",
+     "title": "På lejrskole",
+     "pictureWords": [
+      "sovepose",
+      "lygte",
+      "ugle"
+     ],
+     "newWords": [
+      "lejrskole",
+      "hvisker"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-palejrskole",
+      "color": "miniboeger-k630-palejrskole",
+      "talk": "miniboeger-k631-palejrskole"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "sleeping_bag"
+     }
+    },
+    {
+     "id": "hos-bageren-om-natten",
+     "title": "Hos bageren om natten",
+     "pictureWords": [
+      "bageren",
+      "dejen",
+      "bolle"
+     ],
+     "newWords": [
+      "bageren",
+      "hundrede",
+      "godnat"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hosbagerenomnatten",
+      "color": null,
+      "talk": "miniboeger-k631-hosbagerenomnatten"
+     },
+     "cover": null
+    },
+    {
+     "id": "tyve-taeer",
+     "title": "Tyve tæer",
+     "pictureWords": [
+      "fod",
+      "dør",
+      "seng"
+     ],
+     "newWords": [
+      "fryser"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-tyvetaeer",
+      "color": null,
+      "talk": "miniboeger-k631-tyvetaeer"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "foot"
+     }
+    },
+    {
+     "id": "solsorten-synger",
+     "title": "Solsorten synger",
+     "pictureWords": [
+      "solsorten",
+      "reden",
+      "katten"
+     ],
+     "newWords": [
+      "solsorten",
+      "synger"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-solsortensynger",
+      "color": null,
+      "talk": "miniboeger-k631-solsortensynger"
+     },
+     "cover": null
+    },
+    {
+     "id": "lus-i-klassen",
+     "title": "Lus i klassen",
+     "pictureWords": [
+      "lærer",
+      "kam",
+      "lus"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-lusiklassen",
+      "color": null,
+      "talk": "miniboeger-k631-lusiklassen"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "comb"
+     }
+    },
+    {
+     "id": "hos-dyrlaegen",
+     "title": "Hos dyrlægen",
+     "pictureWords": [
+      "katten",
+      "dyrlægen",
+      "bamse"
+     ],
+     "newWords": [
+      "dyrlægen",
+      "ondt",
+      "ind"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hosdyrlaegen",
+      "color": null,
+      "talk": "miniboeger-k631-hosdyrlaegen"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "cat"
+     }
+    },
+    {
+     "id": "manen-skifter-form",
+     "title": "Månen skifter form",
+     "pictureWords": [
+      "månen",
+      "kage"
+     ],
+     "newWords": [
+      "skifter",
+      "rund"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-manenskifterform",
+      "color": "miniboeger-k630-manenskifterform",
+      "talk": "miniboeger-k631-manenskifterform"
+     },
+     "cover": null
+    },
+    {
+     "id": "den-store-oprydning",
+     "title": "Den store oprydning",
+     "pictureWords": [
+      "seng",
+      "nøgle",
+      "cykel"
+     ],
+     "newWords": [
+      "oprydning",
+      "nøgle"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-denstoreoprydning",
+      "color": "miniboeger-k630-denstoreoprydning",
+      "talk": "miniboeger-k631-denstoreoprydning"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "bed"
+     }
+    },
+    {
+     "id": "vokser-chokolade-pa-traeer",
+     "title": "Vokser chokolade på træer?",
+     "pictureWords": [
+      "frugt",
+      "pulver",
+      "stykker"
+     ],
+     "newWords": [
+      "chokolade"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-vokserchokoladepatraeer",
+      "color": null,
+      "talk": "miniboeger-k631-vokserchokoladepatraeer"
+     },
+     "cover": null
+    },
+    {
+     "id": "teater-i-klassen",
+     "title": "Teater i klassen",
+     "pictureWords": [
+      "krone",
+      "tæppet",
+      "scenen"
+     ],
+     "newWords": [
+      "kongen",
+      "hvisker"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-teateriklassen",
+      "color": null,
+      "talk": "miniboeger-k631-teateriklassen"
+     },
+     "cover": null
+    },
+    {
+     "id": "sneglens-hus",
+     "title": "Sneglens hus",
+     "pictureWords": [
+      "sneglen",
+      "solen",
+      "regner"
+     ],
+     "newWords": [
+      "sneglens",
+      "sneglen",
+      "ind"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-sneglenshus",
+      "color": "miniboeger-k630-sneglenshus",
+      "talk": "miniboeger-k631-sneglenshus"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "snail"
+     }
+    },
+    {
+     "id": "pa-lobehjul",
+     "title": "På løbehjul",
+     "pictureWords": [
+      "Klara",
+      "armen",
+      "cykel"
+     ],
+     "newWords": [
+      "løbehjul",
+      "bag",
+      "tilbage"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-palobehjul",
+      "color": null,
+      "talk": "miniboeger-k631-palobehjul"
+     },
+     "cover": null
+    },
+    {
+     "id": "rav-efter-stormen",
+     "title": "Rav efter stormen",
+     "pictureWords": [
+      "bølgerne",
+      "sten",
+      "rav"
+     ],
+     "newWords": [
+      "stormen",
+      "rav"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-ravefterstormen",
+      "color": null,
+      "talk": "miniboeger-k631-ravefterstormen"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "wave"
+     }
+    },
+    {
+     "id": "brevduen",
+     "title": "Brevduen",
+     "pictureWords": [
+      "due",
+      "blyant",
+      "hus"
+     ],
+     "newWords": [
+      "brevduen",
+      "duen",
+      "brevet"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-brevduen",
+      "color": "miniboeger-k630-brevduen",
+      "talk": "miniboeger-k631-brevduen"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "pigeon"
+     }
+    },
+    {
+     "id": "farmors-gamle-skole",
+     "title": "Farmors gamle skole",
+     "pictureWords": [
+      "bord",
+      "hånd",
+      "mad"
+     ],
+     "newWords": [
+      "gamle",
+      "skole",
+      "højre"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-farmorsgamleskole",
+      "color": null,
+      "talk": "miniboeger-k631-farmorsgamleskole"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "desk"
+     }
+    },
+    {
+     "id": "myretuen",
+     "title": "Myretuen",
+     "pictureWords": [
+      "myrer",
+      "myre",
+      "bukser"
+     ],
+     "newWords": [
+      "myretuen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-myretuen",
+      "color": null,
+      "talk": "miniboeger-k631-myretuen"
+     },
+     "cover": null
+    },
+    {
+     "id": "da-lyset-gik-ud",
+     "title": "Da lyset gik ud",
+     "pictureWords": [
+      "film",
+      "lygte",
+      "is"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-dalysetgikud",
+      "color": null,
+      "talk": "miniboeger-k631-dalysetgikud"
+     },
+     "cover": {
+      "theme": "tools",
+      "noun": "flashlight"
+     }
+    },
+    {
+     "id": "fodboldkampen",
+     "title": "Fodboldkampen",
+     "pictureWords": [
+      "bolden",
+      "handske",
+      "hund"
+     ],
+     "newWords": [
+      "fodboldkampen",
+      "målmand"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-fodboldkampen",
+      "color": null,
+      "talk": "miniboeger-k631-fodboldkampen"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "soccer"
+     }
+    },
+    {
+     "id": "hullerne-i-osten",
+     "title": "Hullerne i osten",
+     "pictureWords": [
+      "mælk",
+      "gryde",
+      "osten"
+     ],
+     "newWords": [
+      "bakterier"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hullerneiosten",
+      "color": "miniboeger-k630-hullerneiosten",
+      "talk": "miniboeger-k631-hullerneiosten"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "cheese"
+     }
+    },
+    {
+     "id": "svalen-kommer-hjem",
+     "title": "Svalen kommer hjem",
+     "pictureWords": [
+      "sner",
+      "svalen",
+      "myg"
+     ],
+     "newWords": [
+      "svalen",
+      "stald"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-svalenkommerhjem",
+      "color": null,
+      "talk": "miniboeger-k631-svalenkommerhjem"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "swallow"
+     }
+    },
+    {
+     "id": "flaskepost",
+     "title": "Flaskepost",
+     "pictureWords": [
+      "flaske",
+      "blyant",
+      "telefon"
+     ],
+     "newWords": [
+      "flaskepost",
+      "brev"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-flaskepost",
+      "color": null,
+      "talk": "miniboeger-k631-flaskepost"
+     },
+     "cover": null
+    },
+    {
+     "id": "graevlingen",
+     "title": "Grævlingen",
+     "pictureWords": [
+      "striber",
+      "græs",
+      "orme"
+     ],
+     "newWords": [
+      "grævlingen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-graevlingen",
+      "color": null,
+      "talk": "miniboeger-k631-graevlingen"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "badger"
+     }
+    },
+    {
+     "id": "hos-frisoren",
+     "title": "Hos frisøren",
+     "pictureWords": [
+      "frisøren",
+      "saks",
+      "spejl"
+     ],
+     "newWords": [
+      "frisøren"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hosfrisoren",
+      "color": null,
+      "talk": "miniboeger-k631-hosfrisoren"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "barber"
+     }
+    },
+    {
+     "id": "vi-hejser-flaget",
+     "title": "Vi hejser flaget",
+     "pictureWords": [
+      "snoren",
+      "flaget",
+      "lys"
+     ],
+     "newWords": [
+      "hejser",
+      "flaget",
+      "halvfjerds"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-vihejserflaget",
+      "color": "miniboeger-k630-vihejserflaget",
+      "talk": "miniboeger-k631-vihejserflaget"
+     },
+     "cover": null
+    }
+   ]
+  },
+  {
+   "level": "G",
+   "slug": "niveau-g",
+   "hasPage": true,
+   "grades": [
+    2,
+    2
+   ],
+   "metaTitle": "Minibøger med billeder til print, niveau G | 2. klasse",
+   "metaDescription": "Minibøger med billeder til print, niveau G: bøger på syv sider med replikker og op til tre sætninger på siden. Til læsetræning i 2. klasse.",
+   "books": [
+    {
+     "id": "saelungen-pa-stranden",
+     "title": "Sælungen på stranden",
+     "pictureWords": [
+      "havet",
+      "sæl",
+      "hund",
+      "kikkert",
+      "bølge",
+      "fisk"
+     ],
+     "newWords": [
+      "sælungen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-saelungenpastranden",
+      "color": "miniboeger-k630-saelungenpastranden",
+      "talk": "miniboeger-k631-saelungenpastranden"
+     },
+     "cover": null
+    },
+    {
+     "id": "natten-i-fyrtarnet",
+     "title": "Natten i fyrtårnet",
+     "pictureWords": [
+      "fyrtårn",
+      "lampen",
+      "storm",
+      "skib",
+      "trappe",
+      "arm",
+      "solen"
+     ],
+     "newWords": [
+      "fyrtårnet",
+      "oldemor"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-nattenifyrtarnet",
+      "color": null,
+      "talk": "miniboeger-k631-nattenifyrtarnet"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "lighthouse"
+     }
+    },
+    {
+     "id": "ulven-er-kommet-tilbage",
+     "title": "Ulven er kommet tilbage",
+     "pictureWords": [
+      "ulven",
+      "bog",
+      "spor",
+      "ulv",
+      "rådyr",
+      "får",
+      "skoven"
+     ],
+     "newWords": [
+      "ulven",
+      "ulv",
+      "hegn"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-ulvenerkommettilbage",
+      "color": null,
+      "talk": "miniboeger-k631-ulvenerkommettilbage"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "wolf"
+     }
+    },
+    {
+     "id": "den-store-bagedag",
+     "title": "Den store bagedag",
+     "pictureWords": [
+      "skål",
+      "æg",
+      "kage",
+      "glasset",
+      "klokken",
+      "kakao",
+      "fadet"
+     ],
+     "newWords": [
+      "bagedag",
+      "morgen",
+      "opskriften"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-denstorebagedag",
+      "color": null,
+      "talk": "miniboeger-k631-denstorebagedag"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "bowl"
+     }
+    },
+    {
+     "id": "et-ar-med-et-bogetrae",
+     "title": "Et år med et bøgetræ",
+     "pictureWords": [
+      "grenen",
+      "blad",
+      "træet",
+      "bog",
+      "musen",
+      "sner",
+      "jorden"
+     ],
+     "newWords": [
+      "bøgetræ",
+      "bøgen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-etarmedetbogetrae",
+      "color": null,
+      "talk": "miniboeger-k631-etarmedetbogetrae"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "beech"
+     }
+    },
+    {
+     "id": "mor-pa-nattevagt",
+     "title": "Mor på nattevagt",
+     "pictureWords": [
+      "seng",
+      "sygeplejerske",
+      "ambulance",
+      "hånd",
+      "lægen",
+      "juice",
+      "grød"
+     ],
+     "newWords": [
+      "nattevagt",
+      "godmorgen",
+      "godnat"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-morpanattevagt",
+      "color": null,
+      "talk": "miniboeger-k631-morpanattevagt"
+     },
+     "cover": null
+    },
+    {
+     "id": "vandet-i-dit-glas",
+     "title": "Vandet i dit glas",
+     "pictureWords": [
+      "glas",
+      "hanen",
+      "sten",
+      "regn",
+      "sky",
+      "havet",
+      "toilet"
+     ],
+     "newWords": [
+      "begynder"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-vandetiditglas",
+      "color": null,
+      "talk": "miniboeger-k631-vandetiditglas"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "glass"
+     }
+    },
+    {
+     "id": "storken-pa-aero",
+     "title": "Storken på Ærø",
+     "pictureWords": [
+      "storke",
+      "frøer",
+      "tagene",
+      "rede",
+      "døren",
+      "storken",
+      "globus"
+     ],
+     "newWords": [
+      "storken",
+      "storke",
+      "Ærø"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-storkenpaaero",
+      "color": null,
+      "talk": "miniboeger-k631-storkenpaaero"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "stork"
+     }
+    },
+    {
+     "id": "alarm-pa-brandstationen",
+     "title": "Alarm på brandstationen",
+     "pictureWords": [
+      "suppe",
+      "hjelm",
+      "brandbil",
+      "lærer",
+      "brødristeren",
+      "næsen",
+      "pizza"
+     ],
+     "newWords": [
+      "brandstationen",
+      "alarm",
+      "røg"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-alarmpabrandstationen",
+      "color": null,
+      "talk": "miniboeger-k631-alarmpabrandstationen"
+     },
+     "cover": null
+    },
+    {
+     "id": "hvem-har-vaeret-i-hulen",
+     "title": "Hvem har været i hulen?",
+     "pictureWords": [
+      "skoven",
+      "kop",
+      "pude",
+      "blyant",
+      "træet",
+      "kikkert",
+      "kakao"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-hvemharvaeretihulen",
+      "color": null,
+      "talk": "miniboeger-k631-hvemharvaeretihulen"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "forest"
+     }
+    },
+    {
+     "id": "haven-i-ferien",
+     "title": "Haven i ferien",
+     "pictureWords": [
+      "frø",
+      "vandkande",
+      "bilen",
+      "solen",
+      "hegnet",
+      "agurk",
+      "pedel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-haveniferien",
+      "color": null,
+      "talk": "miniboeger-k631-haveniferien"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "watering_can"
+     }
+    },
+    {
+     "id": "fra-uld-til-troje",
+     "title": "Fra uld til trøje",
+     "pictureWords": [
+      "får",
+      "saks",
+      "spand",
+      "gryde",
+      "garn",
+      "trøje",
+      "Molly"
+     ],
+     "newWords": [
+      "trøje"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-frauldtiltroje",
+      "color": null,
+      "talk": "miniboeger-k631-frauldtiltroje"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "sheep"
+     }
+    },
+    {
+     "id": "klods-hans",
+     "title": "Klods-Hans",
+     "pictureWords": [
+      "slottet",
+      "ged",
+      "krage",
+      "træsko",
+      "krone",
+      "gryde",
+      "konge"
+     ],
+     "newWords": [
+      "Klods-Hans",
+      "stege",
+      "sovsen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-klodshans",
+      "color": null,
+      "talk": "miniboeger-k631-klodshans"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "goat"
+     }
+    },
+    {
+     "id": "den-hemmelige-klub",
+     "title": "Den hemmelige klub",
+     "pictureWords": [
+      "døren",
+      "blyant",
+      "papir",
+      "øje",
+      "lås",
+      "is",
+      "nøgle"
+     ],
+     "newWords": [
+      "hemmelige",
+      "bagfra",
+      "mok"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-denhemmeligeklub",
+      "color": null,
+      "talk": "miniboeger-k631-denhemmeligeklub"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "lock"
+     }
+    },
+    {
+     "id": "snobrod",
+     "title": "Snobrød",
+     "pictureWords": [
+      "bål",
+      "dejen",
+      "ilden",
+      "kul",
+      "ur",
+      "brød",
+      "syltetøj"
+     ],
+     "newWords": [
+      "snobrød"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-snobrod",
+      "color": null,
+      "talk": "miniboeger-k631-snobrod"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "campfire"
+     }
+    },
+    {
+     "id": "hvem-spiser-hvem",
+     "title": "Hvem spiser hvem?",
+     "pictureWords": [
+      "vandet",
+      "haletudse",
+      "larve",
+      "aborre",
+      "åkande",
+      "gedde",
+      "havørn"
+     ],
+     "newWords": [
+      "guldsmed"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hvemspiserhvem",
+      "color": null,
+      "talk": "miniboeger-k631-hvemspiserhvem"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "lake"
+     }
+    },
+    {
+     "id": "madpakketyven",
+     "title": "Madpakketyven",
+     "pictureWords": [
+      "taske",
+      "brød",
+      "æble",
+      "tænder",
+      "bænk",
+      "krage",
+      "døren"
+     ],
+     "newWords": [
+      "madpakketyven",
+      "tyven",
+      "lynlåsen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-madpakketyven",
+      "color": null,
+      "talk": "miniboeger-k631-madpakketyven"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "backpack"
+     }
+    },
+    {
+     "id": "muldvarpen",
+     "title": "Muldvarpen",
+     "pictureWords": [
+      "græsset",
+      "spade",
+      "radio",
+      "muldvarpen",
+      "orme",
+      "spand",
+      "tomat"
+     ],
+     "newWords": [
+      "muldvarpen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-muldvarpen",
+      "color": null,
+      "talk": "miniboeger-k631-muldvarpen"
+     },
+     "cover": null
+    },
+    {
+     "id": "toget-under-havet",
+     "title": "Toget under havet",
+     "pictureWords": [
+      "tog",
+      "bro",
+      "ører",
+      "bil",
+      "marsvin",
+      "ur",
+      "solen"
+     ],
+     "newWords": [
+      "toget"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-togetunderhavet",
+      "color": null,
+      "talk": "miniboeger-k631-togetunderhavet"
+     },
+     "cover": null
+    },
+    {
+     "id": "brevet-der-groede",
+     "title": "Brevet, der groede",
+     "pictureWords": [
+      "saks",
+      "spand",
+      "piskeris",
+      "frø",
+      "brev",
+      "vandkande",
+      "blomst"
+     ],
+     "newWords": [
+      "brevet",
+      "brev"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-brevetdergroede",
+      "color": "miniboeger-k630-brevetdergroede",
+      "talk": "miniboeger-k631-brevetdergroede"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "letter"
+     }
+    },
+    {
+     "id": "hvad-bliver-vejret",
+     "title": "Hvad bliver vejret?",
+     "pictureWords": [
+      "telefon",
+      "svale",
+      "myg",
+      "tæppe",
+      "sky",
+      "regn",
+      "paraply"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-hvadblivervejret",
+      "color": null,
+      "talk": "miniboeger-k631-hvadblivervejret"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "rainy"
+     }
+    },
+    {
+     "id": "julehjertet",
+     "title": "Julehjertet",
+     "pictureWords": [
+      "saks",
+      "papir",
+      "skrald",
+      "hånd",
+      "kage",
+      "hjertet",
+      "nødder"
+     ],
+     "newWords": [
+      "julehjertet"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-julehjertet",
+      "color": null,
+      "talk": "miniboeger-k631-julehjertet"
+     },
+     "cover": null
+    },
+    {
+     "id": "robotten-bip",
+     "title": "Robotten Bip",
+     "pictureWords": [
+      "robot",
+      "bold",
+      "skærm",
+      "øje",
+      "døren"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-robottenbip",
+      "color": "miniboeger-k630-robottenbip",
+      "talk": "miniboeger-k631-robottenbip"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "robot"
+     }
+    },
+    {
+     "id": "baeveren-bygger",
+     "title": "Bæveren bygger",
+     "pictureWords": [
+      "bæver",
+      "åen",
+      "birk",
+      "stamme",
+      "sten",
+      "hytte",
+      "solen"
+     ],
+     "newWords": [
+      "orange",
+      "godnat"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-baeverenbygger",
+      "color": null,
+      "talk": "miniboeger-k631-baeverenbygger"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "beaver"
+     }
+    },
+    {
+     "id": "en-nat-pa-museet",
+     "title": "En nat på museet",
+     "pictureWords": [
+      "sovepose",
+      "dinosaur",
+      "lampe",
+      "lygte",
+      "øre",
+      "lærer",
+      "brød"
+     ],
+     "newWords": [
+      "sove",
+      "vågen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-ennatpamuseet",
+      "color": null,
+      "talk": "miniboeger-k631-ennatpamuseet"
+     },
+     "cover": {
+      "theme": "dinosaurs",
+      "noun": "tyrannosaurus_rex"
+     }
+    },
+    {
+     "id": "flagermus-i-stuen",
+     "title": "Flagermus i stuen",
+     "pictureWords": [
+      "flagermus",
+      "hat",
+      "net",
+      "lamperne",
+      "ører",
+      "vinduet",
+      "myg"
+     ],
+     "newWords": [
+      "flagermus",
+      "flagermusen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-flagermusistuen",
+      "color": null,
+      "talk": "miniboeger-k631-flagermusistuen"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "bat"
+     }
+    },
+    {
+     "id": "skraldebilen",
+     "title": "Skraldebilen",
+     "pictureWords": [
+      "skraldebilen",
+      "bamsen",
+      "strømper",
+      "skraldemanden",
+      "kasse",
+      "bamse",
+      "vinduet"
+     ],
+     "newWords": [
+      "skraldebilen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-skraldebilen",
+      "color": null,
+      "talk": "miniboeger-k631-skraldebilen"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "garbage_truck"
+     }
+    },
+    {
+     "id": "prinsessen-pa-aerten",
+     "title": "Prinsessen på ærten",
+     "pictureWords": [
+      "krone",
+      "lyner",
+      "støvler",
+      "ært",
+      "seng",
+      "ring"
+     ],
+     "newWords": [
+      "ægte"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-prinsessenpaaerten",
+      "color": null,
+      "talk": "miniboeger-k631-prinsessenpaaerten"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "peas"
+     }
+    },
+    {
+     "id": "viggo-kan-ikke-flojte",
+     "title": "Viggo kan ikke fløjte",
+     "pictureWords": [
+      "mund",
+      "læber",
+      "badekarret",
+      "hund",
+      "skoven",
+      "tone",
+      "halen"
+     ],
+     "newWords": [
+      "fløjte",
+      "fløjter",
+      "logrer"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-viggokanikkeflojte",
+      "color": null,
+      "talk": "miniboeger-k631-viggokanikkeflojte"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "lip"
+     }
+    },
+    {
+     "id": "kattens-mange-navne",
+     "title": "Kattens mange navne",
+     "pictureWords": [
+      "kat",
+      "fisk",
+      "bolle",
+      "klaver",
+      "papir",
+      "døren"
+     ],
+     "newWords": [
+      "kattens",
+      "navne",
+      "Kaptajn"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-kattensmangenavne",
+      "color": null,
+      "talk": "miniboeger-k631-kattensmangenavne"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "cat"
+     }
+    }
+   ]
+  },
+  {
+   "level": "H",
+   "slug": "niveau-h",
+   "hasPage": true,
+   "grades": [
+    2,
+    2
+   ],
+   "metaTitle": "Minibøger med billeder til print, niveau H | 2. klasse",
+   "metaDescription": "Minibøger med billeder til print, niveau H: bøger på syv sider med længere fortællinger og fagtekster. Til læsetræning i 2. klasse.",
+   "books": [
+    {
+     "id": "skibene-pa-fjordens-bund",
+     "title": "Skibene på fjordens bund",
+     "pictureWords": [
+      "skibe",
+      "sten",
+      "bølgerne",
+      "spand",
+      "puslespil",
+      "økse",
+      "kort"
+     ],
+     "newWords": [
+      "skibene",
+      "fjordens",
+      "Roskilde"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-skibenepafjordensbund",
+      "color": null,
+      "talk": "miniboeger-k631-skibenepafjordensbund"
+     },
+     "cover": null
+    },
+    {
+     "id": "vadehavet",
+     "title": "Vadehavet",
+     "pictureWords": [
+      "traktor",
+      "bølgerne",
+      "sandorm",
+      "musling",
+      "gæs",
+      "ur",
+      "sæl"
+     ],
+     "newWords": [
+      "vadehavet",
+      "Mandø",
+      "guide"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-vadehavet",
+      "color": null,
+      "talk": "miniboeger-k631-vadehavet"
+     },
+     "cover": null
+    },
+    {
+     "id": "mollen-star-stille",
+     "title": "Møllen står stille",
+     "pictureWords": [
+      "mølle",
+      "skruenøgle",
+      "stige",
+      "køleskab",
+      "bolt",
+      "lampe"
+     ],
+     "newWords": [
+      "møllen",
+      "møller",
+      "vingerne"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-mollenstarstille",
+      "color": null,
+      "talk": "miniboeger-k631-mollenstarstille"
+     },
+     "cover": null
+    },
+    {
+     "id": "den-grimme-aelling",
+     "title": "Den grimme ælling",
+     "pictureWords": [
+      "æg",
+      "ælling",
+      "kat",
+      "sø",
+      "isen",
+      "solen",
+      "svane"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-dengrimmeaelling",
+      "color": null,
+      "talk": "miniboeger-k631-dengrimmeaelling"
+     },
+     "cover": null
+    },
+    {
+     "id": "tanden-i-sandet",
+     "title": "Tanden i sandet",
+     "pictureWords": [
+      "dinosaur",
+      "sand",
+      "øjet",
+      "seng",
+      "kort",
+      "spade"
+     ],
+     "newWords": [
+      "grusgrav",
+      "Bornholm"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-tandenisandet",
+      "color": null,
+      "talk": "miniboeger-k631-tandenisandet"
+     },
+     "cover": {
+      "theme": "dinosaurs",
+      "noun": "velociraptor"
+     }
+    },
+    {
+     "id": "vejen-til-neptun",
+     "title": "Vejen til Neptun",
+     "pictureWords": [
+      "bold",
+      "jorden",
+      "målebånd",
+      "Jupiter",
+      "cykel",
+      "Neptun",
+      "raket"
+     ],
+     "newWords": [
+      "Neptun",
+      "centimeter",
+      "millimeter"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-vejentilneptun",
+      "color": null,
+      "talk": "miniboeger-k631-vejentilneptun"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "neptune"
+     }
+    },
+    {
+     "id": "hvem-bestemmer-over-dig",
+     "title": "Hvem bestemmer over dig?",
+     "pictureWords": [
+      "hånd",
+      "hjerne",
+      "fod",
+      "øre",
+      "cykel",
+      "seng",
+      "bog"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-hvembestemmeroverdig",
+      "color": null,
+      "talk": "miniboeger-k631-hvembestemmeroverdig"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "hand"
+     }
+    },
+    {
+     "id": "byen-i-kassen",
+     "title": "Byen i kassen",
+     "pictureWords": [
+      "bistade",
+      "krone",
+      "honning",
+      "blomst",
+      "bi",
+      "æble",
+      "brød"
+     ],
+     "newWords": [
+      "nektar"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-byenikassen",
+      "color": null,
+      "talk": "miniboeger-k631-byenikassen"
+     },
+     "cover": null
+    },
+    {
+     "id": "den-store-rede",
+     "title": "Den store rede",
+     "pictureWords": [
+      "kikkert",
+      "havørn",
+      "fisk",
+      "mormor",
+      "kalender",
+      "hjerte",
+      "måge"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-denstorerede",
+      "color": null,
+      "talk": "miniboeger-k631-denstorerede"
+     },
+     "cover": null
+    },
+    {
+     "id": "nummer-ti",
+     "title": "Nummer ti",
+     "pictureWords": [
+      "færge",
+      "bord",
+      "bold",
+      "mælk",
+      "gryde",
+      "lys",
+      "hav"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-nummerti",
+      "color": null,
+      "talk": "miniboeger-k631-nummerti"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "ferry"
+     }
+    },
+    {
+     "id": "den-gamle-hest",
+     "title": "Den gamle hest",
+     "pictureWords": [
+      "hest",
+      "traktor",
+      "bil",
+      "nøgle",
+      "reb",
+      "støvler",
+      "gulerod"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-dengamlehest",
+      "color": null,
+      "talk": "miniboeger-k631-dengamlehest"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "horse"
+     }
+    },
+    {
+     "id": "noglen-uden-dor",
+     "title": "Nøglen uden dør",
+     "pictureWords": [
+      "nøgle",
+      "dør",
+      "lås",
+      "telefon",
+      "bus",
+      "klaver",
+      "node"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-noglenudendor",
+      "color": null,
+      "talk": "miniboeger-k631-noglenudendor"
+     },
+     "cover": null
+    },
+    {
+     "id": "skoen-der-floj",
+     "title": "Skoen, der fløj",
+     "pictureWords": [
+      "fløjte",
+      "løber",
+      "sko",
+      "strømpe",
+      "hånd",
+      "stopur",
+      "vand"
+     ],
+     "newWords": [
+      "stafet"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-skoenderfloj",
+      "color": null,
+      "talk": "miniboeger-k631-skoenderfloj"
+     },
+     "cover": null
+    },
+    {
+     "id": "borge-i-glasset",
+     "title": "Børge i glasset",
+     "pictureWords": [
+      "glas",
+      "ske",
+      "solen",
+      "seng",
+      "bordet",
+      "skål",
+      "brød"
+     ],
+     "newWords": [
+      "surdej"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-borgeiglasset",
+      "color": "miniboeger-k630-borgeiglasset",
+      "talk": "miniboeger-k631-borgeiglasset"
+     },
+     "cover": {
+      "theme": "kitchen tools",
+      "noun": "jar"
+     }
+    },
+    {
+     "id": "da-sneen-lukkede-doren",
+     "title": "Da sneen lukkede døren",
+     "pictureWords": [
+      "morfar",
+      "dør",
+      "vindue",
+      "tog",
+      "ovn",
+      "slæde",
+      "snefnug"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-dasneenlukkededoren",
+      "color": null,
+      "talk": "miniboeger-k631-dasneenlukkededoren"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "sled"
+     }
+    },
+    {
+     "id": "af-sted-pa-gudenaen",
+     "title": "Af sted på Gudenåen",
+     "pictureWords": [
+      "kort",
+      "redningsvest",
+      "kano",
+      "telt",
+      "sø",
+      "reb",
+      "hav"
+     ],
+     "newWords": [
+      "Gudenåen",
+      "kilometer",
+      "Tørring"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-afstedpagudenaen",
+      "color": null,
+      "talk": "miniboeger-k631-afstedpagudenaen"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "canoe"
+     }
+    },
+    {
+     "id": "natten-er-odderens",
+     "title": "Natten er odderens",
+     "pictureWords": [
+      "odder",
+      "fisk",
+      "regnjakke",
+      "træ",
+      "kort",
+      "bil",
+      "bro"
+     ],
+     "newWords": [
+      "odderen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-nattenerodderens",
+      "color": null,
+      "talk": "miniboeger-k631-nattenerodderens"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "otter"
+     }
+    },
+    {
+     "id": "en-hest-i-tarnet",
+     "title": "En hest i tårnet",
+     "pictureWords": [
+      "tårn",
+      "trappe",
+      "hest",
+      "hjul",
+      "kikkert",
+      "sko",
+      "due"
+     ],
+     "newWords": [
+      "København",
+      "zar"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-enhestitarnet",
+      "color": null,
+      "talk": "miniboeger-k631-enhestitarnet"
+     },
+     "cover": null
+    },
+    {
+     "id": "myre-edderkop-hone",
+     "title": "Myre, edderkop, høne",
+     "pictureWords": [
+      "tablet",
+      "papir",
+      "myre",
+      "edderkop",
+      "høne",
+      "finger",
+      "kat"
+     ],
+     "newWords": [
+      "edderkop"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-myreedderkophone",
+      "color": "miniboeger-k630-myreedderkophone",
+      "talk": "miniboeger-k631-myreedderkophone"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "spider"
+     }
+    },
+    {
+     "id": "en-fisk-af-skrald",
+     "title": "En fisk af skrald",
+     "pictureWords": [
+      "spand",
+      "flaske",
+      "reb",
+      "solbriller",
+      "bølge",
+      "måge",
+      "skraldespand"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-enfiskafskrald",
+      "color": null,
+      "talk": "miniboeger-k631-enfiskafskrald"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "sunglasses"
+     }
+    },
+    {
+     "id": "bogen-der-rejste",
+     "title": "Bogen, der rejste",
+     "pictureWords": [
+      "bog",
+      "bænk",
+      "fly",
+      "parasol",
+      "pakke",
+      "trappe",
+      "pen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-bogenderrejste",
+      "color": null,
+      "talk": "miniboeger-k631-bogenderrejste"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "airplane"
+     }
+    },
+    {
+     "id": "hvad-er-det-der-ryster",
+     "title": "Hvad er det, der ryster?",
+     "pictureWords": [
+      "øre",
+      "tromme",
+      "guitar",
+      "trompet",
+      "fløjte",
+      "glas",
+      "hals"
+     ],
+     "newWords": [
+      "instrument"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hvaderdetderryster",
+      "color": null,
+      "talk": "miniboeger-k631-hvaderdetderryster"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "guitar"
+     }
+    },
+    {
+     "id": "gaesten-fra-rummet",
+     "title": "Gæsten fra rummet",
+     "pictureWords": [
+      "himlen",
+      "meteor",
+      "hus",
+      "vægt",
+      "asteroide",
+      "pung",
+      "sten"
+     ],
+     "newWords": [
+      "februar"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-gaestenfrarummet",
+      "color": null,
+      "talk": "miniboeger-k631-gaestenfrarummet"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "meteor"
+     }
+    },
+    {
+     "id": "solen-pa-hjul",
+     "title": "Solen på hjul",
+     "pictureWords": [
+      "hest",
+      "bamse",
+      "hjul",
+      "solen",
+      "nat",
+      "gave",
+      "døren"
+     ],
+     "newWords": [
+      "legetøj",
+      "solvognen",
+      "København"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-solenpahjul",
+      "color": null,
+      "talk": "miniboeger-k631-solenpahjul"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "sun"
+     }
+    },
+    {
+     "id": "knaek",
+     "title": "Knæk!",
+     "pictureWords": [
+      "træ",
+      "læge",
+      "skelet",
+      "gips",
+      "kalender",
+      "arm",
+      "stige"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-knaek",
+      "color": null,
+      "talk": "miniboeger-k631-knaek"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "oak"
+     }
+    },
+    {
+     "id": "basse-griner-aldrig",
+     "title": "Basse griner aldrig",
+     "pictureWords": [
+      "hund",
+      "tæppe",
+      "bog",
+      "ur",
+      "pølse",
+      "stol",
+      "pige"
+     ],
+     "newWords": [
+      "biblioteket"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-bassegrineraldrig",
+      "color": "miniboeger-k630-bassegrineraldrig",
+      "talk": "miniboeger-k631-bassegrineraldrig"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "dog"
+     }
+    },
+    {
+     "id": "hvorfor-flyver-gaes-pa-skra",
+     "title": "Hvorfor flyver gæs på skrå?",
+     "pictureWords": [
+      "gås",
+      "cykel",
+      "hånd",
+      "medalje",
+      "kompas",
+      "sø",
+      "kikkert"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-hvorforflyvergaespaskra",
+      "color": null,
+      "talk": "miniboeger-k631-hvorforflyvergaespaskra"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "goose"
+     }
+    },
+    {
+     "id": "bogen-uden-slutning",
+     "title": "Bogen uden slutning",
+     "pictureWords": [
+      "papir",
+      "drage",
+      "lim",
+      "skraldespand",
+      "blyant",
+      "hylde",
+      "brandmand"
+     ],
+     "newWords": [
+      "biblioteket"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-bogenudenslutning",
+      "color": null,
+      "talk": "miniboeger-k631-bogenudenslutning"
+     },
+     "cover": {
+      "theme": "Things That Fly",
+      "noun": "dragon"
+     }
+    },
+    {
+     "id": "tre-meter-op",
+     "title": "Tre meter op",
+     "pictureWords": [
+      "bassin",
+      "stige",
+      "svømmer",
+      "fod",
+      "hjerte",
+      "næsen",
+      "svømmebriller"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-tremeterop",
+      "color": null,
+      "talk": "miniboeger-k631-tremeterop"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "pool"
+     }
+    },
+    {
+     "id": "skallen-er-for-lille",
+     "title": "Skallen er for lille",
+     "pictureWords": [
+      "krabbe",
+      "støvler",
+      "trøje",
+      "smør",
+      "måge",
+      "spand",
+      "hus"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-skallenerforlille",
+      "color": null,
+      "talk": "miniboeger-k631-skallenerforlille"
+     },
+     "cover": null
+    },
+    {
+     "id": "skole-nummer-nitten",
+     "title": "Skole nummer nitten",
+     "pictureWords": [
+      "vogn",
+      "taske",
+      "hæfte",
+      "bold",
+      "æble",
+      "blyant",
+      "kuvert"
+     ],
+     "newWords": [
+      "cirkus",
+      "frikvarteret"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-skolenummernitten",
+      "color": "miniboeger-k630-skolenummernitten",
+      "talk": "miniboeger-k631-skolenummernitten"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "camper"
+     }
+    }
+   ]
+  },
+  {
+   "level": "I",
+   "slug": "niveau-i",
+   "hasPage": true,
+   "grades": [
+    2,
+    3
+   ],
+   "metaTitle": "Minibøger med billeder til print, niveau I | 2. og 3. klasse",
+   "metaDescription": "Minibøger med billeder til print, niveau I: bøger på syv sider med længere tekster og flere nye ord. Til læsetræning i 2. og 3. klasse.",
+   "books": [
+    {
+     "id": "danmark-oppefra",
+     "title": "Danmark oppefra",
+     "pictureWords": [
+      "fly",
+      "hav",
+      "færge",
+      "bro",
+      "mark",
+      "bjerg",
+      "morfar"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-danmarkoppefra",
+      "color": null,
+      "talk": "miniboeger-k631-danmarkoppefra"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "airplane"
+     }
+    },
+    {
+     "id": "da-isen-la-her",
+     "title": "Da isen lå her",
+     "pictureWords": [
+      "is",
+      "sneplov",
+      "sten",
+      "isen",
+      "slæde",
+      "rensdyr"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-daisenlaher",
+      "color": null,
+      "talk": "miniboeger-k631-daisenlaher"
+     },
+     "cover": null
+    },
+    {
+     "id": "drengen-fra-odense",
+     "title": "Drengen fra Odense",
+     "pictureWords": [
+      "sko",
+      "teater",
+      "mønter",
+      "danser",
+      "ælling",
+      "saks",
+      "jorden"
+     ],
+     "newWords": [
+      "Christian",
+      "Andersen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-drengenfraodense",
+      "color": null,
+      "talk": "miniboeger-k631-drengenfraodense"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "scissors"
+     }
+    },
+    {
+     "id": "den-sidste-faerge",
+     "title": "Den sidste færge",
+     "pictureWords": [
+      "færge",
+      "bil",
+      "uret",
+      "tog",
+      "bro",
+      "kop",
+      "måge"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-densidstefaerge",
+      "color": null,
+      "talk": "miniboeger-k631-densidstefaerge"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "ferry"
+     }
+    },
+    {
+     "id": "bunken-ved-fjorden",
+     "title": "Bunken ved fjorden",
+     "pictureWords": [
+      "spade",
+      "østers",
+      "bølge",
+      "bål",
+      "bus",
+      "fisk",
+      "skraldespand"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-bunkenvedfjorden",
+      "color": null,
+      "talk": "miniboeger-k631-bunkenvedfjorden"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "oyster"
+     }
+    },
+    {
+     "id": "pigen-fra-egtved",
+     "title": "Pigen fra Egtved",
+     "pictureWords": [
+      "spade",
+      "egetræ",
+      "tøj",
+      "solen",
+      "blomst",
+      "honning",
+      "kam"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-pigenfraegtved",
+      "color": null,
+      "talk": "miniboeger-k631-pigenfraegtved"
+     },
+     "cover": null
+    },
+    {
+     "id": "kongen-i-telefonen",
+     "title": "Kongen i telefonen",
+     "pictureWords": [
+      "telefon",
+      "sten",
+      "krone",
+      "computer",
+      "bog",
+      "tand",
+      "node"
+     ],
+     "newWords": [
+      "Bluetooth"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-kongenitelefonen",
+      "color": "miniboeger-k630-kongenitelefonen",
+      "talk": "miniboeger-k631-kongenitelefonen"
+     },
+     "cover": null
+    },
+    {
+     "id": "flaget-der-faldt-ned",
+     "title": "Flaget, der faldt ned",
+     "pictureWords": [
+      "flag",
+      "skjold",
+      "hånd",
+      "sky",
+      "hjertet",
+      "bog"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-flagetderfaldtned",
+      "color": null,
+      "talk": "miniboeger-k631-flagetderfaldtned"
+     },
+     "cover": null
+    },
+    {
+     "id": "en-dansker-i-rummet",
+     "title": "En dansker i rummet",
+     "pictureWords": [
+      "astronaut",
+      "raket",
+      "solen",
+      "sovepose",
+      "vand",
+      "lyn",
+      "jorden"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-endanskerirummet",
+      "color": null,
+      "talk": "miniboeger-k631-endanskerirummet"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "astronaut"
+     }
+    },
+    {
+     "id": "to-slags-marsvin",
+     "title": "To slags marsvin",
+     "pictureWords": [
+      "marsvin",
+      "hval",
+      "fisk",
+      "lygte",
+      "hjerne",
+      "båd",
+      "svin"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-toslagsmarsvin",
+      "color": null,
+      "talk": "miniboeger-k631-toslagsmarsvin"
+     },
+     "cover": null
+    },
+    {
+     "id": "graes-fra-havet",
+     "title": "Græs fra havet",
+     "pictureWords": [
+      "salt",
+      "træ",
+      "hus",
+      "havet",
+      "stige",
+      "bil",
+      "farmor"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-graesfrahavet",
+      "color": null,
+      "talk": "miniboeger-k631-graesfrahavet"
+     },
+     "cover": null
+    },
+    {
+     "id": "lys-i-hvert-vindue",
+     "title": "Lys i hvert vindue",
+     "pictureWords": [
+      "gardiner",
+      "radio",
+      "dør",
+      "vindue",
+      "lys",
+      "oldefar",
+      "hus"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-lysihvertvindue",
+      "color": null,
+      "talk": "miniboeger-k631-lysihvertvindue"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "candle"
+     }
+    },
+    {
+     "id": "den-lille-bonde",
+     "title": "Den lille bonde",
+     "pictureWords": [
+      "skak",
+      "konge",
+      "kop",
+      "snegl",
+      "ur",
+      "krone",
+      "morfar"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-denlillebonde",
+      "color": null,
+      "talk": "miniboeger-k631-denlillebonde"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "chess"
+     }
+    },
+    {
+     "id": "en-beskidt-hund",
+     "title": "En beskidt hund",
+     "pictureWords": [
+      "hund",
+      "burrer",
+      "øje",
+      "ræv",
+      "jakke",
+      "flyverdragt",
+      "astronaut"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-enbeskidthund",
+      "color": null,
+      "talk": "miniboeger-k631-enbeskidthund"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "dog"
+     }
+    },
+    {
+     "id": "huset-uden-vaegge",
+     "title": "Huset uden vægge",
+     "pictureWords": [
+      "regndråbe",
+      "papegøje",
+      "abe",
+      "dovendyr",
+      "frø",
+      "jaguar",
+      "palme"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-husetudenvaegge",
+      "color": null,
+      "talk": "miniboeger-k631-husetudenvaegge"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "frog"
+     }
+    },
+    {
+     "id": "hvad-er-en-koral",
+     "title": "Hvad er en koral?",
+     "pictureWords": [
+      "koral",
+      "gople",
+      "mursten",
+      "solen",
+      "klovnfisk",
+      "termometer",
+      "hånd"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-hvaderenkoral",
+      "color": null,
+      "talk": "miniboeger-k631-hvaderenkoral"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "coral"
+     }
+    },
+    {
+     "id": "helt-igennem-jorden",
+     "title": "Helt igennem jorden",
+     "pictureWords": [
+      "spade",
+      "æg",
+      "boremaskine",
+      "vulkan",
+      "solen",
+      "bil",
+      "is"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-heltigennemjorden",
+      "color": null,
+      "talk": "miniboeger-k631-heltigennemjorden"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "spade"
+     }
+    },
+    {
+     "id": "kattens-ojne-og-dine",
+     "title": "Kattens øjne og dine",
+     "pictureWords": [
+      "øje",
+      "spejl",
+      "solen",
+      "kat",
+      "lygte",
+      "mus",
+      "blomst"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-kattensojneogdine",
+      "color": "miniboeger-k630-kattensojneogdine",
+      "talk": "miniboeger-k631-kattensojneogdine"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "cat"
+     }
+    },
+    {
+     "id": "det-sidste-brev",
+     "title": "Det sidste brev",
+     "pictureWords": [
+      "brev",
+      "horn",
+      "frimærke",
+      "postbud",
+      "telefon",
+      "kalender",
+      "pen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-detsidstebrev",
+      "color": null,
+      "talk": "miniboeger-k631-detsidstebrev"
+     },
+     "cover": null
+    },
+    {
+     "id": "klap-uden-lyd",
+     "title": "Klap uden lyd",
+     "pictureWords": [
+      "øre",
+      "hånd",
+      "bold",
+      "teater",
+      "lygte",
+      "tæppet",
+      "scene"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-klapudenlyd",
+      "color": null,
+      "talk": "miniboeger-k631-klapudenlyd"
+     },
+     "cover": null
+    },
+    {
+     "id": "seks-sma-prikker",
+     "title": "Seks små prikker",
+     "pictureWords": [
+      "bælte",
+      "øje",
+      "bog",
+      "lygte",
+      "finger",
+      "terning",
+      "elevator"
+     ],
+     "newWords": [
+      "Louis"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-sekssmaprikker",
+      "color": null,
+      "talk": "miniboeger-k631-sekssmaprikker"
+     },
+     "cover": null
+    },
+    {
+     "id": "hvor-blev-flasken-af",
+     "title": "Hvor blev flasken af?",
+     "pictureWords": [
+      "flaske",
+      "automat",
+      "lastbil",
+      "mursten",
+      "gryde",
+      "vand",
+      "køleskab"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-hvorblevflaskenaf",
+      "color": null,
+      "talk": "miniboeger-k631-hvorblevflaskenaf"
+     },
+     "cover": null
+    },
+    {
+     "id": "din-pizza-har-rejst-langt",
+     "title": "Din pizza har rejst langt",
+     "pictureWords": [
+      "pizza",
+      "hvede",
+      "tomat",
+      "ost",
+      "olie",
+      "ananas",
+      "globus"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-dinpizzaharrejstlangt",
+      "color": null,
+      "talk": "miniboeger-k631-dinpizzaharrejstlangt"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "pizza"
+     }
+    },
+    {
+     "id": "et-reb-ud-til-skibet",
+     "title": "Et reb ud til skibet",
+     "pictureWords": [
+      "skib",
+      "bølge",
+      "reb",
+      "bro",
+      "stol",
+      "hav",
+      "helikopter"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-etrebudtilskibet",
+      "color": null,
+      "talk": "miniboeger-k631-etrebudtilskibet"
+     },
+     "cover": null
+    },
+    {
+     "id": "to-horn-af-guld",
+     "title": "To horn af guld",
+     "pictureWords": [
+      "fod",
+      "spade",
+      "slange",
+      "nøgle",
+      "ring",
+      "lås",
+      "papir"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-tohornafguld",
+      "color": null,
+      "talk": "miniboeger-k631-tohornafguld"
+     },
+     "cover": null
+    },
+    {
+     "id": "sa-langt-man-kan-komme",
+     "title": "Så langt man kan komme",
+     "pictureWords": [
+      "cykel",
+      "regnjakke",
+      "hjul",
+      "bolle",
+      "fyrtårn",
+      "bølge",
+      "fod"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-salangtmankankomme",
+      "color": null,
+      "talk": "miniboeger-k631-salangtmankankomme"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bicycle"
+     }
+    },
+    {
+     "id": "kassen-under-gulvet",
+     "title": "Kassen under gulvet",
+     "pictureWords": [
+      "kasse",
+      "brev",
+      "fjernsyn",
+      "kort",
+      "pige",
+      "dukken",
+      "robot"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-kassenundergulvet",
+      "color": null,
+      "talk": "miniboeger-k631-kassenundergulvet"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "television"
+     }
+    },
+    {
+     "id": "kejserens-nye-klaeder",
+     "title": "Kejserens nye klæder",
+     "pictureWords": [
+      "frakke",
+      "saks",
+      "tråd",
+      "mund",
+      "spejl",
+      "barn",
+      "krone"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-kejserensnyeklaeder",
+      "color": null,
+      "talk": "miniboeger-k631-kejserensnyeklaeder"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "crown"
+     }
+    },
+    {
+     "id": "skovens-hemmelige-net",
+     "title": "Skovens hemmelige net",
+     "pictureWords": [
+      "kantareller",
+      "æble",
+      "spindelvæv",
+      "bøg",
+      "blad",
+      "gran",
+      "svamp"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-skovenshemmeligenet",
+      "color": null,
+      "talk": "miniboeger-k631-skovenshemmeligenet"
+     },
+     "cover": null
+    },
+    {
+     "id": "laksen-skal-hjem",
+     "title": "Laksen skal hjem",
+     "pictureWords": [
+      "å",
+      "næse",
+      "hav",
+      "kompas",
+      "laks",
+      "odder",
+      "sten"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-laksenskalhjem",
+      "color": null,
+      "talk": "miniboeger-k631-laksenskalhjem"
+     },
+     "cover": null
+    },
+    {
+     "id": "tycho-og-den-nye-stjerne",
+     "title": "Tycho og den nye stjerne",
+     "pictureWords": [
+      "næse",
+      "nøgle",
+      "himlen",
+      "stjerne",
+      "slot",
+      "kikkert",
+      "månen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-tychoogdennyestjerne",
+      "color": null,
+      "talk": "miniboeger-k631-tychoogdennyestjerne"
+     },
+     "cover": null
+    },
+    {
+     "id": "elleve-mod-elleve",
+     "title": "Elleve mod elleve",
+     "pictureWords": [
+      "bus",
+      "papir",
+      "tavle",
+      "øre",
+      "dør",
+      "tand",
+      "træ"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-ellevemodelleve",
+      "color": null,
+      "talk": "miniboeger-k631-ellevemodelleve"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "paper"
+     }
     }
    ]
   }

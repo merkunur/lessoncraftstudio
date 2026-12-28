@@ -924,6 +924,606 @@
      "copy": 1,
      "unit": "nattens-dyr",
      "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-laver-aeblemost",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skojter-pa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-spiser-tulipanerne",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-lejrskole",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hos-bageren-om-natten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tyve-taeer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "solsorten-synger",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lus-i-klassen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hos-dyrlaegen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "manen-skifter-form",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-store-oprydning",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vokser-chokolade-pa-traeer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "teater-i-klassen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sneglens-hus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-lobehjul",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "rav-efter-stormen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "brevduen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "farmors-gamle-skole",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "myretuen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "da-lyset-gik-ud",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fodboldkampen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hullerne-i-osten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "svalen-kommer-hjem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "flaskepost",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "graevlingen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hos-frisoren",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-hejser-flaget",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "saelungen-pa-stranden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "natten-i-fyrtarnet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ulven-er-kommet-tilbage",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-store-bagedag",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "et-ar-med-et-bogetrae",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mor-pa-nattevagt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vandet-i-dit-glas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "storken-pa-aero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "alarm-pa-brandstationen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-har-vaeret-i-hulen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "haven-i-ferien",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fra-uld-til-troje",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "klods-hans",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-hemmelige-klub",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "snobrod",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-spiser-hvem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "madpakketyven",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "muldvarpen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "toget-under-havet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "brevet-der-groede",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvad-bliver-vejret",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "julehjertet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "robotten-bip",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "baeveren-bygger",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-nat-pa-museet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "flagermus-i-stuen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skraldebilen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "prinsessen-pa-aerten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "viggo-kan-ikke-flojte",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kattens-mange-navne",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skibene-pa-fjordens-bund",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vadehavet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mollen-star-stille",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-grimme-aelling",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tanden-i-sandet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vejen-til-neptun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-bestemmer-over-dig",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "byen-i-kassen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-store-rede",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nummer-ti",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-gamle-hest",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "noglen-uden-dor",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skoen-der-floj",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "borge-i-glasset",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "da-sneen-lukkede-doren",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "af-sted-pa-gudenaen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "natten-er-odderens",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-hest-i-tarnet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "myre-edderkop-hone",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-fisk-af-skrald",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bogen-der-rejste",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvad-er-det-der-ryster",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gaesten-fra-rummet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "solen-pa-hjul",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "knaek",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "basse-griner-aldrig",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvorfor-flyver-gaes-pa-skra",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bogen-uden-slutning",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tre-meter-op",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skallen-er-for-lille",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skole-nummer-nitten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "danmark-oppefra",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "da-isen-la-her",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "drengen-fra-odense",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-sidste-faerge",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bunken-ved-fjorden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pigen-fra-egtved",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kongen-i-telefonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "flaget-der-faldt-ned",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-dansker-i-rummet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "to-slags-marsvin",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "graes-fra-havet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lys-i-hvert-vindue",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-lille-bonde",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-beskidt-hund",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "huset-uden-vaegge",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvad-er-en-koral",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "helt-igennem-jorden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kattens-ojne-og-dine",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "det-sidste-brev",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "klap-uden-lyd",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "seks-sma-prikker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvor-blev-flasken-af",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "din-pizza-har-rejst-langt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "et-reb-ud-til-skibet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "to-horn-af-guld",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sa-langt-man-kan-komme",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kassen-under-gulvet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kejserens-nye-klaeder",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skovens-hemmelige-net",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "laksen-skal-hjem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tycho-og-den-nye-stjerne",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "elleve-mod-elleve",
+     "seedVariant": 1
     }
    ]
   },
@@ -1022,6 +1622,91 @@
     {
      "copy": 1,
      "unit": "nattens-dyr",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-spiser-tulipanerne",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-lejrskole",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "manen-skifter-form",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-store-oprydning",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sneglens-hus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "brevduen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hullerne-i-osten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-hejser-flaget",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "saelungen-pa-stranden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "brevet-der-groede",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "robotten-bip",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "borge-i-glasset",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "myre-edderkop-hone",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "basse-griner-aldrig",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skole-nummer-nitten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kongen-i-telefonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kattens-ojne-og-dine",
      "seedVariant": 1
     }
    ]
@@ -1926,6 +2611,606 @@
     {
      "copy": 1,
      "unit": "nattens-dyr",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-laver-aeblemost",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skojter-pa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-spiser-tulipanerne",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-lejrskole",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hos-bageren-om-natten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tyve-taeer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "solsorten-synger",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lus-i-klassen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hos-dyrlaegen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "manen-skifter-form",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-store-oprydning",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vokser-chokolade-pa-traeer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "teater-i-klassen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sneglens-hus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-lobehjul",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "rav-efter-stormen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "brevduen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "farmors-gamle-skole",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "myretuen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "da-lyset-gik-ud",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fodboldkampen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hullerne-i-osten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "svalen-kommer-hjem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "flaskepost",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "graevlingen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hos-frisoren",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-hejser-flaget",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "saelungen-pa-stranden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "natten-i-fyrtarnet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ulven-er-kommet-tilbage",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-store-bagedag",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "et-ar-med-et-bogetrae",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mor-pa-nattevagt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vandet-i-dit-glas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "storken-pa-aero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "alarm-pa-brandstationen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-har-vaeret-i-hulen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "haven-i-ferien",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fra-uld-til-troje",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "klods-hans",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-hemmelige-klub",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "snobrod",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-spiser-hvem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "madpakketyven",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "muldvarpen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "toget-under-havet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "brevet-der-groede",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvad-bliver-vejret",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "julehjertet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "robotten-bip",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "baeveren-bygger",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-nat-pa-museet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "flagermus-i-stuen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skraldebilen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "prinsessen-pa-aerten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "viggo-kan-ikke-flojte",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kattens-mange-navne",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skibene-pa-fjordens-bund",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vadehavet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mollen-star-stille",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-grimme-aelling",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tanden-i-sandet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vejen-til-neptun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-bestemmer-over-dig",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "byen-i-kassen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-store-rede",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nummer-ti",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-gamle-hest",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "noglen-uden-dor",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skoen-der-floj",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "borge-i-glasset",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "da-sneen-lukkede-doren",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "af-sted-pa-gudenaen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "natten-er-odderens",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-hest-i-tarnet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "myre-edderkop-hone",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-fisk-af-skrald",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bogen-der-rejste",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvad-er-det-der-ryster",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gaesten-fra-rummet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "solen-pa-hjul",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "knaek",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "basse-griner-aldrig",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvorfor-flyver-gaes-pa-skra",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bogen-uden-slutning",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tre-meter-op",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skallen-er-for-lille",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skole-nummer-nitten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "danmark-oppefra",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "da-isen-la-her",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "drengen-fra-odense",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-sidste-faerge",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bunken-ved-fjorden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pigen-fra-egtved",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kongen-i-telefonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "flaget-der-faldt-ned",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-dansker-i-rummet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "to-slags-marsvin",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "graes-fra-havet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lys-i-hvert-vindue",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-lille-bonde",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-beskidt-hund",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "huset-uden-vaegge",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvad-er-en-koral",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "helt-igennem-jorden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kattens-ojne-og-dine",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "det-sidste-brev",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "klap-uden-lyd",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "seks-sma-prikker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvor-blev-flasken-af",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "din-pizza-har-rejst-langt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "et-reb-ud-til-skibet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "to-horn-af-guld",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sa-langt-man-kan-komme",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kassen-under-gulvet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kejserens-nye-klaeder",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "skovens-hemmelige-net",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "laksen-skal-hjem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tycho-og-den-nye-stjerne",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "elleve-mod-elleve",
      "seedVariant": 1
     }
    ]

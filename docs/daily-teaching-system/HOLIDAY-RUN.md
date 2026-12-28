@@ -53,7 +53,7 @@ then one fix round. Reviewing also runs without a browser; the pictures are look
 - [x] product texts, types and programs know the language (8413a8626; hub texts of the readers done in all three); credit line under the pages in that language
 - [ ] drawings that the lists need: made and in the library
 - [x] every text check runs for the language and catches a fault planted on purpose (28 December: `scripts/daily/textcheck.js <loc> <files>`, 57 rules proved with `--prove`; readers: `gate.<loc>.poison.js`; language rules: `languages.js`)
-- [ ] briefs with the fault lists of Finnish and of Danish
+- [x] briefs with the fault lists of Finnish and of Danish (`stage-p/briefs/PAGES.md` §3 and 3b, `UNITS.md` §3 and 3b; new lanes of Danish add theirs)
 - [ ] **one small subject written, reviewed, built and LIVE**, as the trial of the whole way
 - [x] packages cut: `stage-p/{it,es,pt}/PACKAGES-SUNDAY.md`, 35 + 36 + 33 packages, about 225 hours of writing
 

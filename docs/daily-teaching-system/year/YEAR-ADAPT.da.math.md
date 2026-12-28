@@ -730,7 +730,7 @@ metaTitle: Statistik og chance i 3. klasse | Forløb i matematik · metaDescript
 | 1 | Søjlediagrammer med spring i skalaen | 3:scaled-graphs · G3-332 G3-334 | existing | Norwegian no3-maling-og-diagram#6 | MAT.3.K4 (Statistik) |
 | 2 | Når ét billede betyder fem | 3:scaled-graphs #naar-et-billede-betyder-fem · G3-333 | existing | Norwegian no3-maling-og-diagram#6 | MAT.3.K4 MAT.3.K1 (Statistik, Repræsentation og symbolbehandling) |
 | 3 | Min egen undersøgelse: fra spørgsmål til diagram | 3:scaled-graphs #min-egen-undersoegelse-fra-spoergsmaal-til · G3-632 | sibling | added (page in sv, fi) | MAT.3.K4 MAT.3.K1 (Statistik, Hjælpemidler, Kommunikation) |
-| 4 | Aflæs en tabel med to veje | 3:two-way-table · G3-183 | sibling | added (page in fi, fr) | MAT.3.K4 (Statistik) |
+| 4 | Aflæs en tabel med rækker og kolonner | 3:two-way-table · G3-183 | sibling | added (page in fi, fr) | MAT.3.K4 (Statistik) |
 | 5 | Hvilken pose giver den største chance? | 3:chance-more-likely · G3-484 | existing | added (page in no, sv, fi, nl, de, fr, en) | MAT.3.K4 MAT.3.K1 (Sandsynlighed, Ræsonnement og tankegang) |
 | 6 | Gæt, træk og sammenlign: chanceeksperiment | 3:chance-experiments · G3-288 | sibling | added (page in de) | MAT.3.K4 (Sandsynlighed, Statistik) |
 
@@ -1052,7 +1052,7 @@ Workshop pages to publish: G1-440 (Hundredevenner: to tal, der giver 100; Worksh
 | G3-990 | Exact or estimate? Mental or written? (German) | de | Hoved, papir eller lommeregner? (da3-mat-minus-1000) | Three ways to choose from: i hovedet, på papir, med lommeregner; 300 + 200 is quicker in the head than on the keys. The German page has two ways; add the calculator, this lesson belongs to MAT.3.O2. |
 | G3-297 | Sum, difference, product, quotient: technical words (German) | fi, de, fr | Sum, forskel, produkt og kvotient (da3-mat-division) | Sum, forskel (differens), produkt, kvotient; the everyday words plus, minus, gange, dividere stand beside them. |
 | G3-632 | My Own Survey: From Question to Graph | sv, fi | Min egen undersøgelse: fra spørgsmål til diagram (da3-mat-statistik-chance) | Spørgsmål, optælling, tabel, søjlediagram, svar. A box for the teacher: the same table in a regneark (spreadsheet), as the guiding goals name it; paper stays the first way. |
-| G3-183 | two way table french | fi, fr | Aflæs en tabel med to veje (da3-mat-statistik-chance) | Række, kolonne, i alt; data about a Danish school (klasser og fritidsaktiviteter). |
+| G3-183 | two way table french | fi, fr | Aflæs en tabel med rækker og kolonner (da3-mat-statistik-chance) | Række, kolonne, i alt; data about a Danish school (klasser og fritidsaktiviteter). |
 | G3-288 | Drawing from the bag: guess, draw, compare (German) | de | Gæt, træk og sammenlign: chanceeksperiment (da3-mat-statistik-chance) | »Mit gæt«, »Det skete«, »Hvorfor blev det ikke det samme?«; drawing from a bag, tally marks, no reckoning with fractions of chance. |
 | G3-850 | Reading a timetable: departure, arrival and journey time (German) | fi, de | Hvornår kører bussen? Læs en køreplan (da3-mat-tid-temperatur) | Køreplan, afgang, ankomst; times 7.45 and 14.20 with a point; invented stops, no real company. |
 | G3-196 | temperatures below zero finnish | fi | Minusgrader: koldere end nul (da3-mat-tid-temperatur) | »Minus fem grader«, »fem graders frost«; −5 °C is colder than −2 °C. Believable Danish winter weather: −8 to 6 °C. |

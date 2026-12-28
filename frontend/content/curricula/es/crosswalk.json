@@ -15,6 +15,11 @@
      "grade": "1"
     },
     {
+     "id": "F2.SPC.5.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.SPC.5.GP2.3",
      "rel": "teaches",
      "grade": "P2"
@@ -28,6 +33,16 @@
      "id": "F2.SPC.5.GP3.4",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.5.GP1.3",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.SPC.5.GP2.6",
+     "rel": "teaches",
+     "grade": "P2"
     },
     {
      "id": "F2.SPC.5.GP2.5",
@@ -81,8 +96,13 @@
     },
     {
      "id": "F2.SPC.6.GP3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.6.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
     }
    ],
    "by": "authored"
@@ -165,7 +185,7 @@
     },
     {
      "id": "F3.SPC.14.G1.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     },
     {
@@ -265,7 +285,7 @@
     },
     {
      "id": "F2.SPC.5.GP3.6",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     }
    ],
@@ -315,8 +335,23 @@
    "rows": [
     {
      "id": "F2.SPC.4.GP3.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.4.GP1.3",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.SPC.4.GP2.6",
+     "rel": "teaches",
+     "grade": "P2"
     }
    ],
    "by": "authored"
@@ -332,12 +367,27 @@
      "id": "F2.SPC.4.GP2.4",
      "rel": "teaches",
      "grade": "P2"
+    },
+    {
+     "id": "F2.SPC.4.GP2.5",
+     "rel": "teaches",
+     "grade": "P2"
     }
    ],
    "by": "authored"
   },
   "K:plan-count-measure": {
    "rows": [
+    {
+     "id": "F2.SPC.4.GP1.4",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.SPC.4.GP2.6",
+     "rel": "teaches",
+     "grade": "P2"
+    },
     {
      "id": "F2.SPC.4.GP2.1",
      "rel": "teaches",
@@ -358,6 +408,11 @@
   },
   "K:compare-numbers-to-20": {
    "rows": [
+    {
+     "id": "F3.SPC.9.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
     {
      "id": "F2.SPC.4.GP3.3",
      "rel": "prepares",
@@ -397,6 +452,16 @@
      "id": "F2.SPC.4.GP3.2",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.4.GP1.2",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.SPC.4.GP2.2",
+     "rel": "teaches",
+     "grade": "P2"
     }
    ],
    "by": "authored"
@@ -414,6 +479,11 @@
      "grade": "2"
     },
     {
+     "id": "F2.SPC.4.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
      "id": "F2.SPC.4.GP1.3",
      "rel": "teaches",
      "grade": "P1"
@@ -423,6 +493,16 @@
   },
   "K:numbers-around-us": {
    "rows": [
+    {
+     "id": "F2.SPC.4.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.4.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.SPC.4.GP1.1",
      "rel": "teaches",
@@ -445,7 +525,7 @@
    "rows": [
     {
      "id": "F2.SPC.4.GP3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     }
    ],
@@ -504,6 +584,11 @@
      "grade": "P3"
     },
     {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.SPC.4.GP1.3",
      "rel": "teaches",
      "grade": "P1"
@@ -550,7 +635,7 @@
    "rows": [
     {
      "id": "F2.SPC.4.GP3.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     },
     {
@@ -563,6 +648,21 @@
   },
   "K:count-and-mark": {
    "rows": [
+    {
+     "id": "F2.SPC.4.GP2.8",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.SPC.4.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.SPC.4.GP1.5",
+     "rel": "teaches",
+     "grade": "P1"
+    },
     {
      "id": "F2.SPC.4.GP3.2",
      "rel": "teaches",
@@ -656,6 +756,16 @@
      "id": "F2.SPC.4.GP3.9",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.4.GP2.7",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.SPC.4.GP1.1",
+     "rel": "teaches",
+     "grade": "P1"
     }
    ],
    "by": "authored"
@@ -683,6 +793,21 @@
   "K:faces-of-solids": {
    "rows": [
     {
+     "id": "F2.SPC.5.GP3.7",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.5.GP2.5",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.SPC.5.GP1.3",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
      "id": "F2.SPC.5.GP3.4",
      "rel": "teaches",
      "grade": "P3"
@@ -704,7 +829,7 @@
     },
     {
      "id": "F3.SPC.9.G1.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -829,7 +954,7 @@
     },
     {
      "id": "F2.SPC.6.GP3.6",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P3"
     }
    ],
@@ -852,6 +977,11 @@
   },
   "K:my-day": {
    "rows": [
+    {
+     "id": "F2.SPC.6.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.SPC.6.GP2.5",
      "rel": "teaches",
@@ -921,6 +1051,11 @@
      "id": "F3.SPC.16.G1.1",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.SPC.4.GP3.7",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -958,6 +1093,11 @@
      "grade": "P3"
     },
     {
+     "id": "F2.SPC.4.GP3.10",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.SPC.6.GP1.2",
      "rel": "prepares",
      "grade": "P1"
@@ -984,8 +1124,13 @@
     },
     {
      "id": "F3.SPC.14.G1.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F2.SPC.6.GP2.3",
+     "rel": "teaches",
+     "grade": "P2"
     }
    ],
    "by": "authored"
@@ -1204,8 +1349,13 @@
     },
     {
      "id": "F3.SPC.10.G1.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -1226,6 +1376,11 @@
      "id": "F3.SPC.13.G1.1",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.SPC.5.GP3.7",
+     "rel": "teaches",
+     "grade": "P3"
     },
     {
      "id": "F2.SPC.5.GP2.8",
@@ -1292,8 +1447,13 @@
     },
     {
      "id": "F3.SPC.9.G1.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
     }
    ],
    "by": "authored"
@@ -1324,6 +1484,11 @@
      "id": "F2.SPC.4.GP3.8",
      "rel": "extends",
      "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.10.G1.3",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -1334,6 +1499,16 @@
      "id": "F2.SPC.4.GP3.2",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.4.GP1.5",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.SPC.4.GP2.3",
+     "rel": "teaches",
+     "grade": "P2"
     },
     {
      "id": "F2.SPC.4.GP2.8",
@@ -1366,6 +1541,21 @@
   "P:kitchen-lab": {
    "rows": [
     {
+     "id": "F2.SPC.8.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.HC.7.GP1.2",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.HC.7.GP1.3",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
      "id": "F2.SPC.4.GP2.3",
      "rel": "teaches",
      "grade": "P2"
@@ -1389,6 +1579,11 @@
      "id": "F2.SPC.5.GP2.7",
      "rel": "teaches",
      "grade": "P2"
+    },
+    {
+     "id": "F2.SPC.5.GP1.4",
+     "rel": "teaches",
+     "grade": "P1"
     }
    ],
    "by": "authored"
@@ -1399,6 +1594,21 @@
      "id": "F2.SPC.5.GP3.5",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.5.GP1.5",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.SPC.5.GP2.8",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.SPC.5.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
     }
    ],
    "by": "authored"
@@ -1544,6 +1754,11 @@
      "id": "F3.SPC.10.G1.2",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F3.SPC.10.G1.3",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -1579,7 +1794,13 @@
    "by": "authored"
   },
   "1:numbers-in-play-nature-music": {
-   "none": "counting small sets of the surroundings is a process of preschool; the processes of first grade start with the numbers to 100",
+   "rows": [
+    {
+     "id": "F3.SPC.9.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:quick-look-say-how": {
@@ -1628,6 +1849,11 @@
      "id": "F2.SPC.5.GP2.7",
      "rel": "teaches",
      "grade": "P2"
+    },
+    {
+     "id": "F3.SPC.9.G1.3",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -1642,6 +1868,11 @@
     {
      "id": "F3.SPC.5.G1.1",
      "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.16.G1.1",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -1674,6 +1905,11 @@
   },
   "1:shapes-on-dot-paper": {
    "rows": [
+    {
+     "id": "F3.SPC.13.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.SPC.13.G1.1",
      "rel": "teaches",
@@ -1748,6 +1984,11 @@
      "id": "F4.SPC.11.G3.2",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "F3.SPC.9.G1.2",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -1763,6 +2004,11 @@
      "id": "F3.SPC.10.G2.2",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.9.G1.3",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -1781,7 +2027,17 @@
     },
     {
      "id": "F3.SPC.9.G1.1",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.10.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.10.G1.3",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -1863,6 +2119,11 @@
      "id": "F3.SPC.11.G2.4",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.9.G1.3",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -1888,6 +2149,11 @@
      "id": "F3.SPC.10.G1.2",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F3.SPC.10.G1.3",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -1901,6 +2167,16 @@
     },
     {
      "id": "F3.SPC.10.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.10.G1.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.10.G1.1",
      "rel": "teaches",
      "grade": "1"
     }
@@ -1933,6 +2209,11 @@
      "id": "F3.SPC.10.G2.1",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.9.G2.3",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -1961,7 +2242,7 @@
     },
     {
      "id": "F3.SPC.13.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -1993,6 +2274,11 @@
      "id": "F4.SPC.14.G3.1",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F3.SPC.12.G1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -2008,6 +2294,11 @@
      "id": "F3.SPC.12.G2.1",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.12.G1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -2101,7 +2392,7 @@
    "rows": [
     {
      "id": "F3.SPC.14.G1.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -2111,13 +2402,18 @@
    "rows": [
     {
      "id": "F4.SPC.18.G3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     },
     {
      "id": "F2.SPC.6.GP3.6",
      "rel": "extends",
      "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.15.G1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -2203,6 +2499,11 @@
      "id": "F3.SPC.9.G2.2",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.9.G1.3",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -2236,6 +2537,11 @@
    "rows": [
     {
      "id": "F3.SPC.9.G1.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.9.G1.1",
      "rel": "teaches",
      "grade": "1"
     }
@@ -2301,7 +2607,7 @@
    "rows": [
     {
      "id": "F3.SPC.11.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -2366,8 +2672,18 @@
     },
     {
      "id": "F3.SPC.10.G2.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.10.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F4.SPC.12.G3.3",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2383,6 +2699,16 @@
      "id": "F3.SPC.10.G1.2",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F3.SPC.10.G1.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.9.G1.3",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -2391,7 +2717,7 @@
    "rows": [
     {
      "id": "F3.SPC.10.G2.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -2421,13 +2747,18 @@
     },
     {
      "id": "F3.SPC.9.G2.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     },
     {
      "id": "F3.SPC.10.G2.3",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.9.G1.3",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -2441,7 +2772,12 @@
     },
     {
      "id": "F3.SPC.10.G2.4",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.SPC.9.G2.2",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -2453,6 +2789,11 @@
      "id": "F3.SPC.9.G1.3",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F3.SPC.9.G2.2",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -2482,6 +2823,11 @@
     {
      "id": "F3.SPC.10.G2.2",
      "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F3.SPC.9.G2.2",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -2606,7 +2952,7 @@
    "rows": [
     {
      "id": "F3.SPC.10.G2.4",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "2"
     },
     {
@@ -2643,6 +2989,11 @@
      "id": "F3.SPC.10.G1.2",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F3.SPC.10.G2.4",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -2651,7 +3002,7 @@
    "rows": [
     {
      "id": "F3.SPC.10.G2.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -2678,12 +3029,27 @@
      "id": "F3.SPC.10.G2.3",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.11.G2.4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.SPC.11.G2.2",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
   },
   "2:missing-number-anywhere": {
    "rows": [
+    {
+     "id": "F3.SPC.10.G2.4",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.SPC.10.G2.3",
      "rel": "teaches",
@@ -2706,7 +3072,7 @@
    "rows": [
     {
      "id": "F4.SPC.16.G3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     },
     {
@@ -2833,6 +3199,11 @@
      "id": "F3.SPC.9.G1.3",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F3.SPC.9.G2.1",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -2848,6 +3219,11 @@
      "id": "F3.SPC.9.G2.2",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "F4.SPC.11.G3.3",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2878,6 +3254,11 @@
      "id": "F4.SPC.12.G3.3",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F3.SPC.9.G2.1",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -2903,6 +3284,11 @@
      "id": "F3.SPC.15.G2.1",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.16.G2.1",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -2916,7 +3302,7 @@
     },
     {
      "id": "F3.SPC.12.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -2931,7 +3317,7 @@
     },
     {
      "id": "F3.SPC.12.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -2946,7 +3332,7 @@
     },
     {
      "id": "F3.SPC.12.G2.1",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -3001,13 +3387,18 @@
    "rows": [
     {
      "id": "F3.SPC.10.G2.3",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "2"
     },
     {
      "id": "F4.SPC.12.G3.1",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F3.SPC.10.G2.1",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -3016,8 +3407,13 @@
    "rows": [
     {
      "id": "F4.SPC.12.G3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "F3.SPC.10.G2.1",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -3098,6 +3494,11 @@
      "id": "F4.SPC.13.G3.3",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F3.SPC.11.G2.3",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -3118,6 +3519,16 @@
      "id": "F2.SPC.4.GP3.9",
      "rel": "extends",
      "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.10.G2.4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F4.SPC.12.G3.3",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -3149,6 +3560,11 @@
   },
   "2:saving-deposits-withdrawals": {
    "rows": [
+    {
+     "id": "F3.SPC.10.G2.4",
+     "rel": "teaches",
+     "grade": "2"
+    },
     {
      "id": "F3.SPC.10.G2.3",
      "rel": "teaches",
@@ -3236,7 +3652,7 @@
    "rows": [
     {
      "id": "F4.SPC.16.G3.1",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "3"
     },
     {
@@ -3332,6 +3748,11 @@
     {
      "id": "F3.SPC.11.G2.3",
      "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F3.SPC.11.G2.1",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -3439,6 +3860,11 @@
   "2:find-all-combinations": {
    "rows": [
     {
+     "id": "F3.SPC.11.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "F3.SPC.16.G2.1",
      "rel": "prepares",
      "grade": "2"
@@ -3489,6 +3915,11 @@
   "2:more-parts-smaller-parts": {
    "rows": [
     {
+     "id": "F4.SPC.11.G3.5",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.SPC.11.G3.4",
      "rel": "prepares",
      "grade": "3"
@@ -3505,7 +3936,7 @@
    "rows": [
     {
      "id": "F4.SPC.12.G3.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -3522,6 +3953,11 @@
      "id": "F4.SPC.11.G4.5",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "F4.SPC.11.G3.5",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -3530,7 +3966,7 @@
    "rows": [
     {
      "id": "F4.SPC.15.G3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -3540,7 +3976,7 @@
    "rows": [
     {
      "id": "F4.SPC.15.G3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -3578,7 +4014,7 @@
    "rows": [
     {
      "id": "F3.SPC.13.G2.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -3712,6 +4148,16 @@
   "3:clever-calculating": {
    "rows": [
     {
+     "id": "F4.SPC.13.G3.4",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.SPC.13.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.SPC.12.G3.3",
      "rel": "teaches",
      "grade": "3"
@@ -3735,6 +4181,11 @@
      "id": "F4.SPC.12.G3.2",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "F3.SPC.10.G2.3",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -3753,6 +4204,11 @@
    "rows": [
     {
      "id": "F4.SPC.12.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.SPC.12.G3.1",
      "rel": "teaches",
      "grade": "3"
     }
@@ -3795,6 +4251,11 @@
      "id": "F3.SPC.10.G2.4",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "F4.SPC.12.G3.3",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -3814,6 +4275,11 @@
      "id": "F3.SPC.9.G1.3",
      "rel": "extends",
      "grade": "1"
+    },
+    {
+     "id": "F4.SPC.11.G3.1",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -3854,6 +4320,11 @@
      "id": "F4.SPC.13.G3.3",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F3.SPC.11.G2.3",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -3875,6 +4346,11 @@
   },
   "3:times-as-many": {
    "rows": [
+    {
+     "id": "F4.SPC.13.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.SPC.13.G3.3",
      "rel": "teaches",
@@ -3899,6 +4375,16 @@
      "id": "F4.SPC.13.G3.4",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "F3.SPC.11.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F4.SPC.13.G3.1",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -3915,6 +4401,11 @@
   },
   "3:operation-words": {
    "rows": [
+    {
+     "id": "F4.SPC.13.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.SPC.13.G3.3",
      "rel": "prepares",
@@ -4071,6 +4562,11 @@
   "3:weight-word-problems": {
    "rows": [
     {
+     "id": "F4.SPC.12.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.SPC.16.G3.1",
      "rel": "teaches",
      "grade": "3"
@@ -4135,6 +4631,11 @@
   },
   "3:quantity-and-price": {
    "rows": [
+    {
+     "id": "F4.SPC.13.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.SPC.13.G3.2",
      "rel": "teaches",
@@ -4253,6 +4754,16 @@
      "id": "F3.SPC.11.G2.1",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.11.G2.4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F4.SPC.13.G3.1",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -4337,6 +4848,11 @@
      "id": "F4.SPC.13.G3.2",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "F4.SPC.13.G3.1",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -4364,6 +4880,11 @@
   "3:word-problems-with-sketch": {
    "rows": [
     {
+     "id": "F4.SPC.12.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.SPC.16.G3.1",
      "rel": "teaches",
      "grade": "3"
@@ -4380,19 +4901,30 @@
    "rows": [
     {
      "id": "F4.SPC.12.G3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     },
     {
      "id": "F4.SPC.13.G3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
    "by": "authored"
   },
   "3:always-sometimes-never": {
-   "none": "no goal of this curriculum for these grades asks for a general statement to be tested and justified",
+   "rows": [
+    {
+     "id": "F4.SPC.13.G3.4",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.SPC.11.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:four-representations": {
@@ -4407,6 +4939,11 @@
   },
   "3:invent-word-problems": {
    "rows": [
+    {
+     "id": "F4.SPC.12.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "F4.SPC.13.G3.2",
      "rel": "teaches",
@@ -4469,7 +5006,7 @@
    "rows": [
     {
      "id": "F4.SPC.18.G3.1",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "3"
     },
     {
@@ -4528,6 +5065,11 @@
   "3:questions-about-data": {
    "rows": [
     {
+     "id": "F4.SPC.18.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "F4.SPC.19.G3.1",
      "rel": "teaches",
      "grade": "3"
@@ -4544,7 +5086,7 @@
    "rows": [
     {
      "id": "F4.SPC.19.G3.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -4959,6 +5501,11 @@
      "id": "F4.SPC.19.G3.1",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "F4.SPC.16.G3.1",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -5000,6 +5547,16 @@
      "id": "F2.LEN.9.GP3.1",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.HC.3.GP1.1",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.HC.2.GP1.2",
+     "rel": "teaches",
+     "grade": "P1"
     },
     {
      "id": "F2.HC.3.GP2.3",
@@ -5076,6 +5633,11 @@
   },
   "K:print-around-us": {
    "rows": [
+    {
+     "id": "F2.LEN.7.GP1.2",
+     "rel": "teaches",
+     "grade": "P1"
+    },
     {
      "id": "F2.LEN.5.GP3.3",
      "rel": "teaches",
@@ -5255,6 +5817,11 @@
      "id": "F2.LEN.3.GP3.2",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.3.GP2.2",
+     "rel": "teaches",
+     "grade": "P2"
     },
     {
      "id": "F2.LEN.3.GP1.1",
@@ -5643,7 +6210,18 @@
    "by": "authored"
   },
   "K:opposites": {
-   "none": "Antónimos are named only once, in 4° de primaria (F4.LEN.9.G4.1), inside an oral exposition process; too far from a preschool picture match.",
+   "rows": [
+    {
+     "id": "F2.LEN.1.GP1.1",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.LEN.3.GP1.3",
+     "rel": "teaches",
+     "grade": "P1"
+    }
+   ],
    "by": "authored"
   },
   "K:two-meanings": {
@@ -5683,6 +6261,16 @@
   },
   "K:act-out-verbs": {
    "rows": [
+    {
+     "id": "F2.HC.2.GP1.2",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.HC.2.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    },
     {
      "id": "F2.LEN.3.GP1.2",
      "rel": "teaches",
@@ -6224,6 +6812,21 @@
      "grade": "1"
     },
     {
+     "id": "F2.HC.2.GP1.1",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.HC.5.GP2.2",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.LEN.3.GP1.2",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
      "id": "F2.LEN.3.GP3.1",
      "rel": "prepares",
      "grade": "P3"
@@ -6369,6 +6972,16 @@
      "id": "F2.LEN.3.GP3.2",
      "rel": "teaches",
      "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.1.GP1.1",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.LEN.1.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
     },
     {
      "id": "F2.LEN.2.GP3.2",
@@ -16014,6 +16627,16 @@
   "K:build-towers-bridges": {
    "rows": [
     {
+     "id": "F2.SPC.8.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.SPC.9.GP1.3",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
      "id": "F2.SPC.5.GP1.5",
      "rel": "teaches",
      "grade": "P1"
@@ -16087,6 +16710,16 @@
      "id": "F2.SPC.8.GP3.2",
      "rel": "prepares",
      "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.8.GP1.1",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.SPC.8.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
     }
    ],
    "by": "authored"
@@ -19715,6 +20348,11 @@
      "grade": "P3"
     },
     {
+     "id": "F2.SPC.5.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.SPC.5.GP1.1",
      "rel": "teaches",
      "grade": "P1"
@@ -20208,6 +20846,11 @@
   },
   "K:take-turns-share": {
    "rows": [
+    {
+     "id": "F2.LEN.1.GP1.3",
+     "rel": "teaches",
+     "grade": "P1"
+    },
     {
      "id": "F2.HC.5.GP3.3",
      "rel": "teaches",
@@ -24452,6 +25095,21 @@
      "id": "F2.HC.2.GP3.1",
      "rel": "prepares",
      "grade": "P3"
+    },
+    {
+     "id": "F2.HC.2.GP1.1",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.SPC.5.GP1.1",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.SPC.5.GP2.2",
+     "rel": "teaches",
+     "grade": "P2"
     }
    ],
    "by": "authored"
@@ -24777,6 +25435,16 @@
      "id": "F3.HC.13.G1.1",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F2.HC.5.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.HC.5.GP1.3",
+     "rel": "teaches",
+     "grade": "P1"
     }
    ],
    "by": "authored"
@@ -27601,7 +28269,13 @@
    "by": "authored"
   },
   "K:same-different-visual": {
-   "none": "Visual discrimination is not an objective of this campo.",
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "P:my-coat-hook": {
@@ -27622,6 +28296,11 @@
   "K:mazes": {
    "rows": [
     {
+     "id": "F2.SPC.5.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
      "id": "F2.HC.3.GP2.3",
      "rel": "teaches",
      "grade": "P2"
@@ -27630,15 +28309,32 @@
    "by": "authored"
   },
   "K:shadow-closure": {
-   "none": "Visual closure and shadow matching are not objectives of this campo.",
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:spot-the-difference": {
-   "none": "Visual comparison of two pictures is not an objective of this campo.",
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:what-is-missing": {
    "rows": [
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    },
     {
      "id": "F2.SPC.7.GP1.2",
      "rel": "prepares",
@@ -27678,15 +28374,33 @@
    "by": "authored"
   },
   "K:grid-copy": {
-   "none": "Copying a picture on a grid is not named in Fase 2.",
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "1:find-the-differences": {
-   "none": "Visual discrimination is not an objective of this campo.",
+   "rows": [
+    {
+     "id": "F3.SPC.9.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:mazes": {
-   "none": "Mazes are not named in Fase 3.",
+   "rows": [
+    {
+     "id": "F3.SPC.14.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:grid-copy": {
@@ -27698,7 +28412,13 @@
    "by": "authored"
   },
   "1:secret-code": {
-   "none": "Decoding with a key is not an objective of this campo.",
+   "rows": [
+    {
+     "id": "F3.SPC.9.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:step-by-step-instructions": {
@@ -27717,11 +28437,23 @@
    "by": "authored"
   },
   "1:picture-sudoku": {
-   "none": "Logic puzzles are not named in Fase 3.",
+   "rows": [
+    {
+     "id": "F3.SPC.16.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:logic-picture-clues": {
-   "none": "Logic grids are not named in Fase 3.",
+   "rows": [
+    {
+     "id": "F3.SPC.16.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "2:find-differences": {
@@ -27730,12 +28462,23 @@
      "id": "F3.LEN.6.G2.4",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "F3.SPC.9.G2.2",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
   },
   "2:logic-grid": {
-   "none": "Logic grids are not named in Fase 3.",
+   "rows": [
+    {
+     "id": "F3.SPC.16.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "3:two-attribute-sort": {
@@ -27744,6 +28487,11 @@
      "id": "F2.SPC.7.GP2.1",
      "rel": "extends",
      "grade": "P2"
+    },
+    {
+     "id": "F4.SPC.15.G3.1",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -27759,7 +28507,13 @@
    "by": "authored"
   },
   "3:logic-grids": {
-   "none": "Logic grids are not named in Fase 4.",
+   "rows": [
+    {
+     "id": "F4.SPC.19.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:code-or-encryption": {
@@ -27773,7 +28527,13 @@
    "by": "authored"
   },
   "3:latin-square-sudoku": {
-   "none": "Logic puzzles are not named in Fase 4.",
+   "rows": [
+    {
+     "id": "F4.SPC.19.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:program-a-sequence": {

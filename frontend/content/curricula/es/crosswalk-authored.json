@@ -10,6 +10,10 @@
     {
      "id": "F3.SPC.3.G1.4",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.5.GP3.2",
+     "rel": "teaches"
     }
    ],
    "why": "GP3 asks the child to express 'la posición y ubicación de objetos ... con respecto a su cuerpo y a otros objetos; usa gradualmente referentes convencionales', which is what on/under/left/right sheets practise. First grade then uses the same 'referencias espaciales (enfrente, detrás, derecha, izquierda ...)' in drawings and croquis.",
@@ -19,6 +23,14 @@
    "rows": [
     {
      "id": "F2.SPC.5.GP3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP2.6",
      "rel": "teaches"
     }
    ],
@@ -33,7 +45,11 @@
     },
     {
      "id": "F2.SPC.6.GP3.1",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.6.GP2.1",
+     "rel": "teaches"
     }
    ],
    "why": "Picking the longest/tallest by eye is 'Compara a ojo y de manera perceptiva la longitud ... y dice cuál es más largo o corto' (1° de preescolar). GP3 wants the comparison 'con apoyo de un intermediario', which a picture row does not ask, so it only prepares it.",
@@ -61,7 +77,7 @@
     },
     {
      "id": "F2.SPC.5.GP3.6",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Extending and filling a pattern is 'Distingue y reproduce patrones de repetición o crecimiento en una secuencia' (2° de preescolar). GP3 asks the child to create patterns ('Crea patrones de repetición y crecimiento'), which completing a given one only prepares.",
@@ -71,7 +87,19 @@
    "rows": [
     {
      "id": "F2.SPC.4.GP3.3",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP2.6",
+     "rel": "teaches"
     }
    ],
    "why": "Pairing one to one is one of the 'distintas estrategias' by which collections are compared 'para determinar cuál tiene más o menos elementos'; the sheets practise the strategy before the comparison is asked.",
@@ -85,6 +113,10 @@
     },
     {
      "id": "F2.SPC.4.GP2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP2.5",
      "rel": "teaches"
     }
    ],
@@ -113,7 +145,7 @@
    "rows": [
     {
      "id": "F2.SPC.4.GP3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "No process names recognising a quantity at a glance; it is a readiness for 'Cuenta objetos y elementos de su entorno ... con diversos propósitos' (telling how many without counting one by one).",
@@ -138,6 +170,10 @@
     {
      "id": "F2.SPC.4.GP3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches"
     }
    ],
    "why": "Colouring exactly N is 'Construye colecciones' of a given size, and it is counting 'con diversos propósitos' (to make a set, not only to say how many).",
@@ -161,7 +197,7 @@
    "rows": [
     {
      "id": "F2.SPC.4.GP3.4",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.SPC.9.G1.2",
@@ -225,7 +261,7 @@
     },
     {
      "id": "F3.SPC.9.G1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The content is the number series in order: 'Dice la serie numérica en orden y amplía su rango de conteo' (the sheet asks it in writing). First grade takes the same series 'primero hasta 20, luego hasta 40 ... hasta 120'.",
@@ -299,7 +335,7 @@
     },
     {
      "id": "F2.SPC.6.GP3.6",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The programme places the days in 1° de primaria: 'reconoce que la semana está integrada por siete días que ocurren cíclicamente'. Knowing 'los nombres y orden de los días de la semana' is what F3.SPC.8.G1.2 uses to record changes, and preschool only asks the use of 'calendarios'.",
@@ -314,6 +350,10 @@
     {
      "id": "F3.SPC.16.G1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.4.GP3.7",
+     "rel": "teaches"
     }
    ],
    "why": "Tallies are a way to 'Representa cantidades, con dibujos, símbolos personales y numerales' and to read a record back ('interpreta los registros'). They prepare the 'registros de datos' of first grade.",
@@ -327,6 +367,10 @@
     },
     {
      "id": "F2.SPC.4.GP3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP3.10",
      "rel": "teaches"
     }
    ],
@@ -345,7 +389,11 @@
     },
     {
      "id": "F3.SPC.14.G1.2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.6.GP2.3",
+     "rel": "teaches"
     }
    ],
    "why": "'Distingue objetos pesados y ligeros' is the paper task. GP3 ('Usa balanzas o básculas para comparar el peso') and 1° ('Sopesa objetos ... comprueba su estimación con el apoyo de una balanza') need real objects, so a pictured balance only prepares them.",
@@ -419,7 +467,11 @@
     },
     {
      "id": "F3.SPC.10.G1.1",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches"
     }
    ],
    "why": "Splitting a number in two parts and finding the missing part are the actions 'juntar, ... separar, ... igualar cantidades' of GP3. They prepare first grade's situations of 'juntar ... y completar'.",
@@ -438,6 +490,10 @@
     {
      "id": "F3.SPC.13.G1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.5.GP3.7",
+     "rel": "teaches"
     }
    ],
    "why": "'Representa y reproduce objetos, animales y plantas con el tangram' (GP3) and 'Juega con el tangram para hacer composiciones' (2° de preescolar) name the tangram directly. First grade continues it with names and properties of the pieces.",
@@ -461,7 +517,11 @@
     },
     {
      "id": "F3.SPC.9.G1.2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches"
     }
    ],
    "why": "Two ten-frames are a way to 'Representa cantidades, con dibujos ... y numerales'. Ten and some more prepares first grade's 'representa de diferentes formas ... la cantidad de elementos' up to 100.",
@@ -490,6 +550,10 @@
     {
      "id": "F2.SPC.4.GP3.8",
      "rel": "extends"
+    },
+    {
+     "id": "F3.SPC.10.G1.3",
+     "rel": "teaches"
     }
    ],
    "why": "Bonds to 20 are part-whole work for 1°: situations of 'juntar ... y completar' showing that 'la suma es el total de dos o más cantidades'. The range is beyond what preschool's GP3.7 expects.",
@@ -503,6 +567,10 @@
     },
     {
      "id": "F3.SPC.10.G1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.10.G1.3",
      "rel": "teaches"
     }
    ],
@@ -538,6 +606,10 @@
     {
      "id": "F2.SPC.5.GP2.7",
      "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.9.G1.3",
+     "rel": "teaches"
     }
    ],
    "why": "Picture patterns live only in preschool: 'Distingue y reproduce patrones de repetición o crecimiento en una secuencia'. Fase 3 has no process on figure patterns (its 'regularidades' are about the number sequence).",
@@ -552,6 +624,10 @@
     {
      "id": "F3.SPC.5.G1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.16.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "'Compara y organiza elementos del entorno ... de acuerdo con uno o dos criterios' is sorting by a given criterion. First grade asks to classify real objects by characteristics 'con base en criterios propios o consensuados', which sorting pictures prepares. The skill line does not say what is sorted.",
@@ -590,6 +666,10 @@
     {
      "id": "F4.SPC.11.G3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.9.G1.2",
+     "rel": "teaches"
     }
    ],
    "why": "Fase 3 has no ordinal process. Preschool: 'usa números ordinales para expresar el lugar que ocupa cada elemento'; 3° de primaria: 'Identifica y usa los números ordinales, en español ... colección de hasta diez elementos', which the ordinal-word sheets meet.",
@@ -604,6 +684,10 @@
     {
      "id": "F3.SPC.10.G2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.9.G1.3",
+     "rel": "teaches"
     }
    ],
    "why": "Placing a number between its neighbours is 'ordena, representa de diferentes formas' quantities up to 100. Reading the line prepares 2°: 'avanzar (suma) y retroceder (resta) en la recta numérica'.",
@@ -621,7 +705,15 @@
     },
     {
      "id": "F3.SPC.9.G1.1",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.10.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.10.G1.3",
+     "rel": "teaches"
     }
    ],
    "why": "The programme names this in 2°: 'avanzar (suma) y retroceder (resta) en la recta numérica'. In 1° the hops are one of the 'diversas formas' of representing sums and restas, and counting back from 20 practises the series 'de manera ... descendente a partir de un número dado' (asked orally).",
@@ -674,6 +766,10 @@
     {
      "id": "F3.SPC.11.G2.4",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.9.G1.3",
+     "rel": "teaches"
     }
    ],
    "why": "Par / impar is not named in Fases 2 to 4. Sharing a group fairly between two is a first 'reparto', the step before 2°: 'problemas que implican repartos con divisores menores que 10'.",
@@ -698,6 +794,10 @@
     {
      "id": "F3.SPC.10.G1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.10.G1.3",
+     "rel": "teaches"
     }
    ],
    "why": "'la suma es el total de dos o más cantidades' covers three addends; the groups and the written sum are the representations of G1.2.",
@@ -711,6 +811,14 @@
     },
     {
      "id": "F3.SPC.10.G1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.10.G1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.10.G1.1",
      "rel": "teaches"
     }
    ],
@@ -740,6 +848,10 @@
     {
      "id": "F3.SPC.10.G2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.9.G2.3",
+     "rel": "teaches"
     }
    ],
    "why": "The meaning of '=' belongs to 'incluyendo los signos +, −, = y numerales'. Seeing 9 − 2 = 3 + 4 as two names for one amount prepares 2°: 'Representa con diferentes expresiones aditivas (suma y resta) cantidades'.",
@@ -767,7 +879,7 @@
     },
     {
      "id": "F3.SPC.13.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "'Representa animales, plantas u objetos utilizando el tangram y otras figuras geométricas' is the task. It prepares 2°: 'composiciones geométricas cada vez más complejas ... con el uso del tangram'.",
@@ -831,11 +943,15 @@
    "rows": [
     {
      "id": "F4.SPC.18.G3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F2.SPC.6.GP3.6",
      "rel": "extends"
+    },
+    {
+     "id": "F3.SPC.15.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "Clock reading is placed in 3° de primaria: 'Lee relojes de manecillas y digitales ... usando la hora, media hora, cuarto de hora y los minutos'; hour and half hour are its first part. Preschool only asks the use of 'relojes ... digitales y análogos' as instruments. Fase 3 has no clock process.",
@@ -902,6 +1018,10 @@
     {
      "id": "F3.SPC.9.G2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.9.G1.3",
+     "rel": "teaches"
     }
    ],
    "why": "Rods and cubes are 'representa de diferentes formas ... hasta 100 elementos'. The words decenas and unidades appear in 2°: 'regularidades en los números que representan unidades, decenas y centenas'.",
@@ -935,6 +1055,10 @@
    "rows": [
     {
      "id": "F3.SPC.9.G1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.9.G1.1",
      "rel": "teaches"
     }
    ],
@@ -1011,7 +1135,15 @@
     },
     {
      "id": "F3.SPC.10.G2.4",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.10.G1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.SPC.12.G3.3",
+     "rel": "teaches"
     }
    ],
    "why": "'avanzar (suma) y retroceder (resta) en la recta numérica' (2°). The jumps of tens and ones written down are the support for the mental strategies 'con números naturales de hasta dos cifras'.",
@@ -1025,6 +1157,14 @@
     },
     {
      "id": "F3.SPC.10.G1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.10.G1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.9.G1.3",
      "rel": "teaches"
     }
    ],
@@ -1053,11 +1193,15 @@
     },
     {
      "id": "F3.SPC.9.G2.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.SPC.10.G2.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.9.G1.3",
+     "rel": "teaches"
     }
    ],
    "why": "Bundling tens is a way to count and 'representa de diferentes formas' up to 100 (1°). It prepares the 2° reading of 'unidades, decenas y centenas' and the sums 'utilizando agrupamientos'.",
@@ -1071,7 +1215,11 @@
     },
     {
      "id": "F3.SPC.10.G2.4",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.9.G2.2",
+     "rel": "teaches"
     }
    ],
    "why": "Moves of 1 and 10 on the chart are 'regularidades en la sucesión numérica hasta 100'. Counting the jumps between two numbers prepares mental restas with two-digit numbers.",
@@ -1081,6 +1229,10 @@
    "rows": [
     {
      "id": "F3.SPC.9.G1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.9.G2.2",
      "rel": "teaches"
     }
    ],
@@ -1096,6 +1248,10 @@
     {
      "id": "F3.SPC.10.G2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.9.G2.2",
+     "rel": "teaches"
     }
    ],
    "why": "Locating a number between labelled ticks is 'ordena, representa de diferentes formas' numbers up to 100. It prepares the use of 'la recta numérica' to add and subtract in 2°.",
@@ -1130,6 +1286,10 @@
     {
      "id": "F3.SPC.10.G1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.10.G2.4",
+     "rel": "teaches"
     }
    ],
    "why": "2°: 'situaciones problemáticas vinculadas a su contexto que implican sumas ... con números de hasta dos cifras'; that process names only sums, so the subtraction problems rest on 1°: 'sumas o restas ... con cantidades de hasta dos dígitos'. Two steps are not mentioned in either.",
@@ -1139,7 +1299,7 @@
    "rows": [
     {
      "id": "F4.SPC.16.G3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.SPC.14.G2.1",
@@ -1210,6 +1370,10 @@
     {
      "id": "F3.SPC.9.G1.3",
      "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.9.G2.1",
+     "rel": "teaches"
     }
    ],
    "why": "Counting by 10s and 100s shows the regularities of 'decenas y centenas' below 1000; the 5s and 10s up to 100 are 'regularidades en la sucesión numérica hasta 100'.",
@@ -1223,6 +1387,10 @@
     },
     {
      "id": "F3.SPC.9.G2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.SPC.11.G3.3",
      "rel": "teaches"
     }
    ],
@@ -1238,6 +1406,10 @@
     {
      "id": "F4.SPC.12.G3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.9.G2.1",
+     "rel": "teaches"
     }
    ],
    "why": "100 more or less changes only the hundreds: 'regularidades en los números que representan unidades, decenas y centenas'. It prepares 3°: mental sums and restas 'de hasta tres cifras'.",
@@ -1262,6 +1434,10 @@
     {
      "id": "F3.SPC.15.G2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.16.G2.1",
+     "rel": "teaches"
     }
    ],
    "why": "Both processes work 'con el apoyo de calendarios': 1° on the week ('siete días que ocurren cíclicamente', so one week later is the same weekday), 2° on 'periodos (día, semana, mes y año)'.",
@@ -1275,7 +1451,7 @@
     },
     {
      "id": "F3.SPC.12.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "No process asks to tell figures from bodies, but the programme splits them into two contenidos and this one is 'Cuerpos geométricos y sus características'. Sorting flat from solid comes before 'Clasifica ... cuerpos geométricos de acuerdo con distintos criterios (caras planas o curvas, caras iguales)'.",
@@ -1289,7 +1465,7 @@
     },
     {
      "id": "F3.SPC.12.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The only wording on matching objects to solids is in preschool: 'características de forma en objetos cotidianos y las asocia con cuerpos geométricos'. In 2° the same objects and bodies are classified by their faces, which the matching prepares.",
@@ -1303,7 +1479,7 @@
     },
     {
      "id": "F3.SPC.12.G2.1",
-     "rel": "extends"
+     "rel": "teaches"
     }
    ],
    "why": "Counting them is a 4° process: 'características de distintos prismas rectos (números de vértices y aristas, número y formas de caras)'; pyramids, cylinders and cones are not named there. 2° only classifies by 'caras planas o curvas, caras iguales'.",
@@ -1313,11 +1489,15 @@
    "rows": [
     {
      "id": "F3.SPC.10.G2.3",
-     "rel": "extends"
+     "rel": "teaches"
     },
     {
      "id": "F4.SPC.12.G3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.10.G2.1",
+     "rel": "teaches"
     }
    ],
    "why": "2° adds 'utilizando agrupamientos ... con números de hasta dos cifras'; blocks within 1000 go beyond that range. Sums 'de hasta tres cifras' are a 3° process, with the algorithm, which the block model prepares.",
@@ -1327,7 +1507,11 @@
    "rows": [
     {
      "id": "F4.SPC.12.G3.2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.10.G2.1",
+     "rel": "teaches"
     }
    ],
    "why": "'restas de números naturales de hasta tres cifras utilizando agrupamientos y el algoritmo convencional' is 3°; taking blocks away is its model before the algorithm. Fase 3 has no process for subtraction with regrouping.",
@@ -1364,6 +1548,14 @@
     {
      "id": "F2.SPC.4.GP3.9",
      "rel": "extends"
+    },
+    {
+     "id": "F3.SPC.10.G2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.SPC.12.G3.3",
+     "rel": "teaches"
     }
    ],
    "why": "Prices are 'situaciones problemáticas vinculadas a su contexto' with sums (2°) and restas of two-digit amounts (1° wording, for change and how much more). 'estima para qué le alcanza' is the preschool start of the same line.",
@@ -1411,7 +1603,7 @@
    "rows": [
     {
      "id": "F4.SPC.16.G3.1",
-     "rel": "extends"
+     "rel": "teaches"
     },
     {
      "id": "F3.SPC.14.G2.2",
@@ -1482,6 +1674,10 @@
     {
      "id": "F3.SPC.11.G2.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.11.G2.1",
+     "rel": "teaches"
     }
    ],
    "why": "Counting by 3s and 4s is a regularity of the number sequence up to 100. It prepares 'calcular mentalmente multiplicaciones de números naturales menores que 10'.",
@@ -1538,6 +1734,10 @@
     {
      "id": "F4.SPC.11.G4.5",
      "rel": "prepares"
+    },
+    {
+     "id": "F4.SPC.11.G3.5",
+     "rel": "teaches"
     }
    ],
    "why": "A half or a quarter of a set is a fraction used 'para expresar el resultado de ... repartos' (3°: medios, cuartos); a third belongs to the 4° list.",
@@ -1547,7 +1747,7 @@
    "rows": [
     {
      "id": "F4.SPC.15.G3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Symmetry first appears in 3°: 'analiza y clasifica figuras geométricas a partir de sus lados y su simetría'. Judging a mirror line on pictures is the idea before that analysis.",
@@ -1557,7 +1757,7 @@
    "rows": [
     {
      "id": "F4.SPC.15.G3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Completing a half picture on a grid is a first use of 'retículas de ... cuadrados' to build a symmetric figure, before 3° asks to 'construye, analiza y clasifica figuras ... a partir de ... su simetría'.",
@@ -1572,7 +1772,7 @@
    "rows": [
     {
      "id": "F3.SPC.13.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "'Construye composiciones geométricas cada vez más complejas ... con el uso del tangram'; choosing the composition that fits a shadow is analysis of a composition, not its construction.",
@@ -1611,6 +1811,10 @@
     {
      "id": "F4.SPC.12.G3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.10.G2.3",
+     "rel": "teaches"
     }
    ],
    "why": "'sumas de números naturales de hasta tres cifras utilizando el algoritmo convencional' and 'restas ... de hasta tres cifras utilizando agrupamientos y el algoritmo convencional' (both set inside context problems).",
@@ -1621,6 +1825,10 @@
     {
      "id": "F4.SPC.12.G3.3",
      "rel": "teaches"
+    },
+    {
+     "id": "F4.SPC.12.G3.1",
+     "rel": "teaches"
     }
    ],
    "why": "Adding rounded numbers and judging an exact answer is to use and check a mental strategy: 'Utiliza, explica y comprueba sus estrategias para calcular mentalmente sumas o restas ... de hasta tres cifras'.",
@@ -1630,6 +1838,10 @@
    "rows": [
     {
      "id": "F3.SPC.10.G2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.SPC.12.G3.3",
      "rel": "teaches"
     }
    ],
@@ -1650,6 +1862,10 @@
     {
      "id": "F3.SPC.9.G1.3",
      "rel": "extends"
+    },
+    {
+     "id": "F4.SPC.11.G3.1",
+     "rel": "teaches"
     }
    ],
    "why": "Sequences with a constant step of 25, 50 or 100 show 'regularidades en los números que representan decenas, centenas y millares'. They continue the 'regularidades en la sucesión numérica hasta 100' of 1°.",
@@ -1688,6 +1904,10 @@
     {
      "id": "F4.SPC.13.G3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.11.G2.3",
+     "rel": "teaches"
     }
    ],
    "why": "Equal jumps from 0 are 'sumas iteradas' ('siempre se suma la misma cantidad', 2°). The multiples they give are the facts of the 3° 'repertorio multiplicativo'.",
@@ -1715,6 +1935,14 @@
     },
     {
      "id": "F4.SPC.13.G3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.11.G2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.SPC.13.G3.1",
      "rel": "teaches"
     }
    ],
@@ -1796,6 +2024,14 @@
     {
      "id": "F3.SPC.11.G2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.11.G2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.SPC.13.G3.1",
+     "rel": "teaches"
     }
    ],
    "why": "'situaciones problemáticas ... que implican divisiones (reparto y agrupamiento)' is the share vs make-groups distinction. The multiplication problems with equal groups are worded in 2° (numbers up to 10); 3° has no process for simple multiplication problems.",
@@ -1833,7 +2069,7 @@
    "rows": [
     {
      "id": "F4.SPC.18.G3.1",
-     "rel": "extends"
+     "rel": "teaches"
     },
     {
      "id": "F4.SPC.18.G4.1",
@@ -2062,6 +2298,10 @@
     {
      "id": "F4.SPC.19.G3.1",
      "rel": "teaches"
+    },
+    {
+     "id": "F4.SPC.16.G3.1",
+     "rel": "teaches"
     }
    ],
    "why": "Half units are 'medios ... para expresar el resultado de mediciones', and the plot is a way to 'organiza, representa e interpreta datos' (X marks read like a pictogram; the line plot is not named).",
@@ -2080,6 +2320,14 @@
     },
     {
      "id": "F2.LEN.9.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.3.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.2.GP1.2",
      "rel": "teaches"
     }
    ],
@@ -2234,8 +2482,18 @@
   },
   "K:opposites": {
    "none": "Antónimos are named only once, in 4° de primaria (F4.LEN.9.G4.1), inside an oral exposition process; too far from a preschool picture match.",
-   "why": "Fase 2 and Fase 3 hold no process on opposite meanings.",
-   "review": "author-lit"
+   "why": "In «Grande y pequeño, frío y caliente» (preescolar, 3 y 4 años) the child works at this goal: «Emplea palabras, gestos, señas, imágenes, sonidos o movimientos corporales que aprende en su comunidad, para …». In «Grande y pequeño, frío y caliente» (preescolar, 3 y 4 años) the child works at this goal: «Descubre en los juegos del lenguaje, palabras nuevas y se interesa por saber su significado».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.LEN.1.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.3.GP1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:alphabet-order": {
    "rows": [
@@ -3235,6 +3493,14 @@
     {
      "id": "F2.SPC.8.GP3.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.8.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.8.GP2.1",
+     "rel": "teaches"
     }
    ],
    "why": "Floating is not named; the process is an experiment ('Experimenta con distintos objetos para reconocer sus características y propiedades'), which a sheet can only prepare or follow up.",
@@ -3811,23 +4077,47 @@
   },
   "K:same-different-visual": {
    "none": "Visual discrimination is not an objective of this campo.",
-   "why": "The processes on 'semejanzas y diferencias' are about objects and living things of the environment, not about matching identical pictures.",
-   "review": "author-math"
+   "why": "In «¿Igual o diferente?» (3.º de preescolar) the child works at this goal: «Construye y compara colecciones, usando distintas estrategias».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:mazes": {
    "none": "Mazes are not named; the route processes are about real paths in the community.",
-   "why": "'recorridos y trayectorias con referentes espaciales' asks for interpreting and telling routes with near/far/left/right, which tracing a maze does not do.",
-   "review": "author-math"
+   "why": "In «Laberintos: encuentro el camino» (3.º de preescolar) the child works at this goal: «Interpreta y comunica en su lengua materna, recorridos y trayectorias con referentes espaciales de …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:shadow-closure": {
    "none": "Visual closure and shadow matching are not objectives of this campo.",
-   "why": "Nothing in Fase 2 names matching a picture to its silhouette.",
-   "review": "author-math"
+   "why": "In «¿De quién es la sombra?» (3.º de preescolar) the child works at this goal: «Observa y reconoce atributos geométricos en objetos y elementos de su entorno, y los describe con sus …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:spot-the-difference": {
    "none": "Visual comparison of two pictures is not an objective of this campo.",
-   "why": "No wording of Fase 2 fits finding what changed between two drawings.",
-   "review": "author-math"
+   "why": "In «Encuentro las diferencias» (3.º de preescolar) the child works at this goal: «Construye colecciones y las compara mediante distintas estrategias para determinar cuál tiene más o menos …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:matrix-logic": {
    "rows": [
@@ -3841,18 +4131,36 @@
   },
   "K:grid-copy": {
    "none": "Copying a picture on a grid is not named in Fase 2.",
-   "why": "Grids ('retículas') appear only in primary school, for building polygons.",
-   "review": "author-math"
+   "why": "In «Copio el dibujo en la cuadrícula» (3.º de preescolar) the child works at this goal: «Representa y reproduce objetos, animales y plantas con el tangram, bloques de construcción, modelado, doblado …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:find-the-differences": {
    "none": "Visual discrimination is not an objective of this campo.",
-   "why": "No process of Fase 3 fits finding differences between two pictures.",
-   "review": "author-math"
+   "why": "In «¿Cuántas diferencias hay?» (1.º de primaria) the child works at this goal: «A través de situaciones cotidianas, cuenta, ordena, representa de diferentes formas, interpreta, lee y …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F3.SPC.9.G1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:mazes": {
    "none": "Mazes are not named in Fase 3.",
-   "why": "The spatial wording of 1° is about croquis of the surroundings with spatial references, not about paths in a puzzle.",
-   "review": "author-math"
+   "why": "In «El camino más corto» (1.º de primaria) the child works at this goal: «Compara la longitud de objetos de manera directa e indirecta con apoyo de un intermediario (objetos o partes …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F3.SPC.14.G1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:grid-copy": {
    "none": "Copying a picture square by square is not named in Fase 3.",
@@ -3866,24 +4174,46 @@
   },
   "1:secret-code": {
    "none": "Decoding with a key is not an objective of this campo.",
-   "why": "The only 'códigos' in PART 2 are personal codes 'para representar datos en forma gráfica' (preschool), a different thing.",
-   "review": "author-math"
+   "why": "In «Código secreto: los números son letras» (1.º de primaria) the child works at this goal: «A través de situaciones cotidianas, cuenta, ordena, representa de diferentes formas, interpreta, lee y …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F3.SPC.9.G1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:picture-sudoku": {
    "none": "Logic puzzles are not named in Fase 3.",
-   "why": "No process fits a sudoku.",
-   "review": "author-math"
+   "why": "In «Sudoku de dibujos» (1.º de primaria) the child works at this goal: «Elabora registros de datos mediante distintos recursos como pictogramas o tablas para responder preguntas de …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F3.SPC.16.G1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:logic-picture-clues": {
    "none": "Logic grids are not named in Fase 3.",
-   "why": "The data processes ask for records of collected data, not deduction from clues.",
-   "review": "author-math"
+   "why": "In «Leo las pistas: ¿quién es?» (1.º de primaria) the child works at this goal: «Elabora registros de datos mediante distintos recursos como pictogramas o tablas para responder preguntas de …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F3.SPC.16.G1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:find-differences": {
    "rows": [
     {
      "id": "F3.LEN.6.G2.4",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.9.G2.2",
+     "rel": "teaches"
     }
    ],
    "why": "The mathematics reviewer left this point without a counterpart and said the sentence writing belongs to Lenguajes. The page asks for one written sentence about each difference; the only 2° process on writing conventions is F3.LEN.6.G2.4 (capitals, spaces between words, first punctuation marks), which the sentences practise without being its content: prepares. Finding the differences itself has no process.",
@@ -3897,14 +4227,24 @@
   },
   "2:logic-grid": {
    "none": "Logic grids are not named in Fase 3.",
-   "why": "Reading a table of yes/no marks is not the 'organiza, representa e interpreta datos' of collected data.",
-   "review": "author-math"
+   "why": "In «Tres pistas, una respuesta» (2.º de primaria) the child works at this goal: «Recolecta, organiza, representa e interpreta datos en tablas o pictogramas para responder preguntas de su …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F3.SPC.16.G2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:two-attribute-sort": {
    "rows": [
     {
      "id": "F2.SPC.7.GP2.1",
      "rel": "extends"
+    },
+    {
+     "id": "F4.SPC.15.G3.1",
+     "rel": "teaches"
     }
    ],
    "why": "The only wording on classifying by two criteria is in preschool: 'de acuerdo con uno o dos criterios definidos con sus pares: color, forma, tamaño'. Venn circles and two-way tables are a far more formal version; Fase 4 has no process on classification as such.",
@@ -3922,13 +4262,25 @@
   },
   "3:logic-grids": {
    "none": "Logic grids are not named in Fase 4.",
-   "why": "No process fits deduction from clues.",
-   "review": "author-math"
+   "why": "In «Muchas pistas, una solución» (3.º de primaria) the child works at this goal: «Recolecta, organiza, representa e interpreta datos en tablas de frecuencias o pictogramas para responder …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F4.SPC.19.G3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:latin-square-sudoku": {
    "none": "Logic puzzles are not named in Fase 4.",
-   "why": "No process fits a sudoku.",
-   "review": "author-math"
+   "why": "In «El gran sudoku de dibujos» (3.º de primaria) the child works at this goal: «Recolecta, organiza, representa e interpreta datos en tablas de frecuencias o pictogramas para responder …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F4.SPC.19.G3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:feelings": {
    "rows": [
@@ -3995,6 +4347,10 @@
     },
     {
      "id": "F4.SPC.13.G3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.SPC.13.G3.1",
      "rel": "teaches"
     }
    ],
@@ -5324,8 +5680,14 @@
   },
   "K:take-turns-share": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "why": "In «Te toca a ti, me toca a mí» (preescolar, 3 y 4 años) the child works at this goal: «Espera su turno al participar en una conversación con sus compañeras o compañeros».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.LEN.1.GP1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:many-kinds-of-families": {
    "none": "not yet read against this curriculum",
@@ -5679,8 +6041,18 @@
   },
   "K:act-out-verbs": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for an English lesson that waited for its page (acting out action words with close meanings; the rules of a book talk); read it against the wording when this language's units are designed.",
-   "review": "year-design 2026-11-25"
+   "why": "In «Me arrastro como serpiente, camino de puntitas» (preescolar, 3 y 4 años) the child works at this goal: «Imita y descubre movimientos y posturas, involucrando distintos segmentos corporales que favorecen el control …». In «Me arrastro como serpiente, camino de puntitas» (preescolar, 3 y 4 años) the child works at this goal: «Adapta sus movimientos y fortalece su lateralidad al desplazarse en espacios de la escuela, casa y comunidad …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.HC.2.GP1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.2.GP2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:book-talk": {
    "none": "not yet read against this curriculum",
@@ -6826,8 +7198,18 @@
   },
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Una torre y un puente» (preescolar, 3 y 4 años) the child works at this goal: «Percibe y describe cómo cambian los objetos y materiales de la naturaleza y de su entorno, al manipularlos o …». In «Una torre y un puente» (preescolar, 3 y 4 años) the child works at this goal: «Encuentra formas creativas de usar juguetes, objetos y artefactos tecnológicos que tiene a su alcance».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.SPC.8.GP2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.9.GP1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:me-and-a-friend": {
    "none": "not yet read against this curriculum",
@@ -7166,6 +7548,14 @@
     {
      "id": "F2.LEN.3.GP3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.1.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.1.GP2.1",
+     "rel": "teaches"
     }
    ],
    "review": "es-adapt-lit"
@@ -7388,7 +7778,14 @@
   },
   "K:what-is-missing": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "why": "In «¿Qué falta? El juego del pañuelo» (3.º de preescolar) the child works at this goal: «Construye y compara colecciones, usando distintas estrategias».",
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-math"
   },
   "K:plan-do-review": {
    "none": "not yet read against this curriculum",
@@ -7412,7 +7809,22 @@
   },
   "K:count-and-mark": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "why": "In «Contamos de muchas maneras» (preescolar, 3 y 4 años) the child works at this goal: «Intercambia con sus pares lo que ha aprendido sobre los números, para reconocer maneras más eficientes de …». In «Contamos de muchas maneras» (preescolar, 3 y 4 años) the child works at this goal: «Usa números con distintos propósitos y en distintas situaciones». In «Contamos de muchas maneras» (preescolar, 3 y 4 años) the child works at this goal: «Cuenta objetos de su hogar y escuela con diferentes propósitos».",
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP1.5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-math"
   },
   "K:what-makes-a-grown-up-trusted": {
    "none": "not yet read against this curriculum",
@@ -7828,7 +8240,14 @@
   },
   "K:compare-numbers-to-20": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «Es mayor que, es menor que, es igual a» (1.º de primaria) the child works at this goal: «A través de situaciones cotidianas, cuenta, ordena, representa de diferentes formas, interpreta, lee y …».",
+   "rows": [
+    {
+     "id": "F3.SPC.9.G1.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-math"
   },
   "K:explain-how-i-solved": {
    "none": "not yet read against this curriculum",
@@ -7836,7 +8255,22 @@
   },
   "K:faces-of-solids": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «Sellos de cuerpos: ¿qué huella dejan?» (3.º de preescolar) the child works at this goal: «Imagina y anticipa los cambios que ocurrirán al manipular, apilar, rasgar y transformar objetos, haciendo …». In «Sellos con cajas: ¿qué forma sale?» (preescolar, 3 y 4 años) the child works at this goal: «Reconoce semejanzas y diferencias entre las formas de los objetos de su entorno, explora y describe algunas …». In «Sellos con cajas: ¿qué forma sale?» (preescolar, 3 y 4 años) the child works at this goal: «Visualiza y describe con su propio lenguaje y en su lengua materna algunas características d",
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP1.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-math"
   },
   "K:make-a-picture-graph": {
    "none": "not yet read against this curriculum",
@@ -7876,7 +8310,14 @@
   },
   "1:shapes-on-dot-paper": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «El geoplano de papel: copio y termino figuras» (2.º de primaria) the child works at this goal: «Construye composiciones geométricas cada vez más complejas, por el tipo de figuras o por el número de …».",
+   "rows": [
+    {
+     "id": "F3.SPC.13.G2.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-math"
   },
   "1:spend-save-give": {
    "none": "not yet read against this curriculum",
@@ -7940,7 +8381,14 @@
   },
   "2:more-parts-smaller-parts": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «Doblo una tira: 1/2, 1/4, 1/8, 1/16» (3.º de primaria) the child works at this goal: «Representa, con apoyo de material concreto y modelos gráficos, fracciones: medios, cuartos, octavos …». In «Doblo una tira: 1/2, 1/4, 1/8, 1/16» (3.º de primaria) the child works at this goal: «Identifica la unidad de referencia en representaciones de medios, cuartos, octavos, dieciseisavos que …».",
+   "rows": [
+    {
+     "id": "F4.SPC.11.G3.5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-math"
   },
   "2:story-problems-within-1000": {
    "none": "not yet read against this curriculum",
@@ -7948,7 +8396,14 @@
   },
   "2:missing-number-anywhere": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «¿Qué falta: el inicio, el cambio o el final?» (2.º de primaria) the child works at this goal: «Utiliza, explica y comprueba sus estrategias para calcular mentalmente sumas o restas con números naturales …».",
+   "rows": [
+    {
+     "id": "F3.SPC.10.G2.4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-math"
   },
   "2:shapes-from-clues": {
    "none": "not yet read against this curriculum",
@@ -7968,7 +8423,14 @@
   },
   "2:saving-deposits-withdrawals": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «Mi alcancía: guardo y saco dinero» (2.º de primaria) the child works at this goal: «Utiliza, explica y comprueba sus estrategias para calcular mentalmente sumas o restas con números naturales …».",
+   "rows": [
+    {
+     "id": "F3.SPC.10.G2.4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-math"
   },
   "2:spend-save-borrow": {
    "none": "not yet read against this curriculum",
@@ -8032,7 +8494,14 @@
   },
   "3:times-as-many": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «El doble, el triple, cuatro veces más» (3.º de primaria) the child works at this goal: «Resuelve multiplicaciones cuyo producto es un número natural de tres cifras, mediante diversos procedimientos …». In «El doble, el triple, cuatro veces más» (3.º de primaria) the child works at this goal: «Resuelve situaciones problemáticas vinculadas a su contexto que implican divisiones (reparto y agrupamiento) …».",
+   "rows": [
+    {
+     "id": "F4.SPC.13.G3.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-math"
   },
   "3:faces-edges-vertices": {
    "none": "not yet read against this curriculum",
@@ -8513,7 +8982,14 @@
   },
   "K:my-day": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "why": "In «Mañana, tarde y noche» (3.º de preescolar) the child works at this goal: «Percibe el paso del tiempo mediante eventos y procesos, con apoyo de la observación de cambios en la …».",
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-math"
   },
   "K:pretend-bakery": {
    "none": "not yet read against this curriculum",
@@ -8686,13 +9162,33 @@
   },
   "K:plan-count-measure": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «La fiesta de los osos: ¿alcanza?» (preescolar, 3 y 4 años) the child works at this goal: «Interpreta situaciones numéricas que se le plantean y estima sus resultados». In «La fiesta de los osos: ¿alcanza?» (preescolar, 3 y 4 años) the child works at this goal: «Resuelve de manera colaborativa situaciones sencillas que involucran números y que implican juntar, agregar …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP2.6",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:numbers-around-us": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «¿Dónde viven los números?» (3.º de preescolar) the child works at this goal: «Representa cantidades, con dibujos, símbolos personales y numerales e interpreta los registros de sus pares». In «¿Dónde viven los números?» (3.º de preescolar) the child works at this goal: «Dice la serie numérica en orden y amplía su rango de conteo».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:harvest-table-count": {
    "none": "not yet read against this curriculum",
@@ -8781,8 +9277,18 @@
   },
   "3:clever-calculating": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Por 4 y por 8: doble y doble» (3.º de primaria) the child works at this goal: «Utiliza, explica y comprueba sus estrategias para calcular mentalmente productos de números naturales de una …». In «Por 4 y por 8: doble y doble» (3.º de primaria) the child works at this goal: «Construye y usa un repertorio multiplicativo de factores de una cifra, para resolver multiplicaciones y …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F4.SPC.13.G3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.SPC.13.G3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:choose-method-exact-or-estimate": {
    "none": "not yet read against this curriculum",
@@ -8816,8 +9322,14 @@
   },
   "3:word-problems-with-sketch": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Un esquema de barras para pensar» (3.º de primaria) the child works at this goal: «Resuelve situaciones problemáticas vinculadas a su contexto que implican sumas de números naturales de hasta …». In «Un esquema de barras para pensar» (3.º de primaria) the child works at this goal: «Resuelve situaciones problemáticas vinculadas a su contexto que implican restas de números naturales de hasta …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F4.SPC.12.G3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:timetables": {
    "none": "not yet read against this curriculum",
@@ -8852,8 +9364,14 @@
   },
   "K:print-around-us": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «¿Qué dice el letrero?» (preescolar, 3 y 4 años) the child works at this goal: «Elabora producciones gráficas (mensajes, avisos, recados, entre otros) con marcas propias, dibujos o por …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.LEN.7.GP1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:listening-to-noises": {
    "none": "not yet read against this curriculum",
@@ -9455,8 +9973,22 @@
   },
   "P:kitchen-lab": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «La receta con dibujos» (preescolar, 3 y 4 años) the child works at this goal: «Percibe y describe cómo cambian los objetos y materiales de la naturaleza y de su entorno, al manipularlos o …». In «La receta con dibujos» (preescolar, 3 y 4 años) the child works at this goal: «Reconoce, en las costumbres familiares, la preparación y consumo de alimentos y bebidas, e identifica los que …». In «La receta con dibujos» (preescolar, 3 y 4 años) the child works at this goal: «Practica hábitos de higiene y limpieza en el consumo y preparación de alimentos y bebidas».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F2.SPC.8.GP2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.7.GP1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.7.GP1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:write-digits-clearly": {
    "none": "not yet read against this curriculum",
@@ -9505,8 +10037,14 @@
   },
   "2:find-all-combinations": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Aguas y tortas: busco todas las maneras» (2.º de primaria) the child works at this goal: «Resuelve problemas vinculados a su contexto que requieren multiplicar con apoyo de material concreto, sumas …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F3.SPC.11.G2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:combinations-system-and-word": {
    "none": "not yet read against this curriculum",
@@ -9535,8 +10073,14 @@
   },
   "3:operation-words": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Dividendo, divisor, cociente» (3.º de primaria) the child works at this goal: «Resuelve situaciones problemáticas vinculadas a su contexto que implican divisiones (reparto y agrupamiento) …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F4.SPC.13.G3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:misleading-charts": {
    "none": "not yet read against this curriculum",
@@ -9550,13 +10094,25 @@
   },
   "3:weight-word-problems": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Problemas de kilos en el mercado» (3.º de primaria) the child works at this goal: «Resuelve situaciones problemáticas vinculadas a su contexto que implican sumas de números naturales de hasta …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F4.SPC.12.G3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:quantity-and-price": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Si 3 cuestan $24, ¿cuánto cuestan 5?» (3.º de primaria) the child works at this goal: «Resuelve multiplicaciones cuyo producto es un número natural de tres cifras, mediante diversos procedimientos …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F4.SPC.13.G3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:does-the-result-fit": {
    "none": "not yet read against this curriculum",
@@ -9565,13 +10121,25 @@
   },
   "3:invent-word-problems": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Invento problemas con una lista de precios» (3.º de primaria) the child works at this goal: «Resuelve situaciones problemáticas vinculadas a su contexto que implican sumas de números naturales de hasta …». In «Invento problemas con una lista de precios» (3.º de primaria) the child works at this goal: «Resuelve situaciones problemáticas vinculadas a su contexto que implican restas de números naturales de hasta …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F4.SPC.12.G3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:questions-about-data": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Preguntas a un horario y a una tabla» (3.º de primaria) the child works at this goal: «Lee relojes de manecillas y digitales; compara y ordena la duración de diferentes actividades cotidianas o …».",
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F4.SPC.18.G3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:geodreieck-parallel-perpendicular": {
    "none": "not yet read against this curriculum",
@@ -10035,6 +10603,14 @@
     {
      "id": "F2.SPC.4.GP3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP2.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child throws a die, does that many jumps or claps while counting aloud, and adds the dots of two dice.",
@@ -10058,7 +10634,7 @@
    "rows": [
     {
      "id": "F3.SPC.10.G2.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "A word problem is solved by trying a number, writing in a table whether it gives too much or too little, and trying again.",
@@ -10068,11 +10644,11 @@
    "rows": [
     {
      "id": "F4.SPC.12.G3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F4.SPC.13.G3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child chooses a way to solve a word problem, solves it, writes the answer as a sentence, judges whether it is reasonable and compares two ways.",
@@ -10080,7 +10656,18 @@
   },
   "3:always-sometimes-never": {
    "none": "no goal of this curriculum for these grades asks for a general statement to be tested and justified",
-   "review": "new-1, read against the goal texts 2026-12-22"
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F4.SPC.13.G3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.SPC.11.G3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «¿Siempre, a veces o nunca?» (3.º de primaria) the child works at this goal: «Utiliza, explica y comprueba sus estrategias para calcular mentalmente productos de números naturales de una …». In «¿Siempre, a veces o nunca?» (3.º de primaria) the child works at this goal: «A través de situaciones cotidianas cuenta, representa de diferentes formas, interpreta, ordena, lee y escribe …»."
   },
   "3:four-representations": {
    "rows": [
@@ -10097,6 +10684,18 @@
     {
      "id": "F3.LEN.9.G1.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.HC.2.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.5.GP2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.3.GP1.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child puts the steps of a game in order, explains the game and its rules to others and plays it with them.",
@@ -10485,6 +11084,14 @@
     {
      "id": "F3.HC.13.G1.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.HC.5.GP2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.5.GP1.3",
+     "rel": "teaches"
     }
    ],
    "why": "Children invent a game from a place, a thing, a movement and one rule, try it and teach it to another group.",
@@ -11323,6 +11930,14 @@
     {
      "id": "F2.SPC.4.GP3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP2.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child counts the children of the group and colours one figure for each child who is here.",
@@ -11367,6 +11982,10 @@
     {
      "id": "F2.SPC.5.GP2.7",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP1.4",
+     "rel": "teaches"
     }
    ],
    "why": "The child lays a pattern with real cones, leaves and stones on a mat and continues it (AB, then AAB, then ABC).",
@@ -11376,6 +11995,18 @@
    "rows": [
     {
      "id": "F2.SPC.5.GP3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP2.1",
      "rel": "teaches"
     }
    ],
@@ -11445,6 +12076,18 @@
     {
      "id": "F2.HC.2.GP3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.HC.2.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP2.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child plans an obstacle course: it chooses three to five ways to move, puts them in an order of its own and moves through it.",
@@ -11549,6 +12192,10 @@
     {
      "id": "F3.SPC.10.G2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.4.GP2.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child moves a pawn forward and back on a numbered track to 10 and finds the landing square, the move or the starting square. A goal marked as prepared comes later or asks for more than this page.",
@@ -11594,7 +12241,7 @@
     },
     {
      "id": "F3.SPC.14.G1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child compares lengths that cannot be laid side by side with a paper strip and makes a strip as long as a given thing. A goal marked as prepared comes later or asks for more than this page.",
@@ -11624,7 +12271,7 @@
    "rows": [
     {
      "id": "F3.SPC.14.G1.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child reads a balance, says heavier, lighter or the same mass and puts three things in order. A goal marked as prepared comes later or asks for more than this page.",
@@ -11653,6 +12300,10 @@
     {
      "id": "F4.SPC.14.G3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.12.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child chooses the faces for a cube and a cuboid, folds a first net and builds a cube from straws and clay balls. A goal marked as prepared comes later or asks for more than this page.",
@@ -11667,6 +12318,10 @@
     {
      "id": "F3.SPC.12.G2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.12.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child builds with cubes what the picture shows, counts the hidden cubes too and names the solids of a tower from top to bottom. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
@@ -11706,7 +12361,7 @@
    "rows": [
     {
      "id": "F3.SPC.11.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child draws or adds equal groups to 30 and finds the whole or the number of groups, without the times sign. A goal marked as prepared comes later or asks for more than this page.",
@@ -11716,7 +12371,7 @@
    "rows": [
     {
      "id": "F3.SPC.10.G2.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child adds two-digit numbers in columns, makes a ten from the ones and writes it above the tens. A goal marked as prepared comes later or asks for more than this page.",
@@ -11740,7 +12395,7 @@
    "rows": [
     {
      "id": "F4.SPC.12.G3.4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child names numerator and denominator, writes the coloured fraction of a bar and adds and subtracts fractions with the same denominator. A goal marked as prepared comes later or asks for more than this page.",
@@ -11760,7 +12415,7 @@
    "rows": [
     {
      "id": "F3.SPC.10.G2.4",
-     "rel": "extends"
+     "rel": "teaches"
     },
     {
      "id": "F4.SPC.12.G3.3",
@@ -11900,7 +12555,7 @@
    "rows": [
     {
      "id": "F4.SPC.19.G3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child reads a two-way table, finds missing numbers and totals and fills a table from a text. A goal marked as prepared comes later or asks for more than this page.",
@@ -12176,6 +12831,14 @@
    "rows": [
     {
      "id": "F2.SPC.4.GP3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.4.GP1.1",
      "rel": "teaches"
     }
    ],
@@ -12755,6 +13418,10 @@
     {
      "id": "F2.HC.2.GP3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "F2.SPC.5.GP3.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child does a gym course, reads its plan from left to right, puts the pictures in order and tells it with place words.",
@@ -13022,6 +13689,10 @@
    "rows": [
     {
      "id": "F2.LEN.3.GP3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.3.GP2.2",
      "rel": "teaches"
     }
    ],
@@ -14746,7 +15417,14 @@
   },
   "1:numbers-in-play-nature-music": {
    "none": "counting small sets of the surroundings is a process of preschool; the processes of first grade start with the numbers to 100",
-   "review": "gaps-nl-no, 2026-12-23"
+   "review": "es-adapt-math",
+   "rows": [
+    {
+     "id": "F3.SPC.9.G1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Números que veo y números que oigo» (1.º de primaria) the child works at this goal: «A través de situaciones cotidianas, cuenta, ordena, representa de diferentes formas, interpreta, lee y …»."
   },
   "2:peoples-of-norway-research": {
    "rows": [
@@ -14839,6 +15517,10 @@
     {
      "id": "F4.SPC.13.G3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.11.G2.3",
+     "rel": "teaches"
     }
    ],
    "why": "The tables of 1 to 5 and 10 are recalled in any order, with a missing factor. A goal marked as prepared comes later or asks for more than this page.",
@@ -14849,6 +15531,14 @@
     {
      "id": "F3.SPC.10.G2.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.SPC.11.G2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.11.G2.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child reads a short story, decides which of the four operations fits, writes the calculation and solves it. A goal marked as prepared comes later or asks for more than this page.",

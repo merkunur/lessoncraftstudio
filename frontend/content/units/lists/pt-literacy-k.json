@@ -1,0 +1,761 @@
+{
+ "$comment": "Educação infantil, último ano da pré-escola, Língua Portuguesa: the Brazilian year authored 2026-12-28 on BNCC, educação infantil, crianças pequenas (EI03). See docs/daily-teaching-system/year/YEAR-ADAPT.pt.literacy.md. \"units\" names the unit of a type that has one page set per unit (type G1-051, unit \"m-l\"): the builder turns it into \"prefer\" slugs. \"books\" names the livrinhos of the unit. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "ptk-lin-boas-vindas",
+   "slug": "boas-vindas-roda-de-conversa-educacao-infantil",
+   "title": "Boas-vindas: a gente se conhece e conversa",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Volta às aulas na educação infantil: roda de conversa",
+   "metaDescription": "Primeiras semanas da pré-escola: {L} atividades para imprimir em {W} semanas, com cumprimentos, combinados da turma, voz, escuta e casos para contar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:greet-ask-and-tell",
+     "types": [
+      "K-922"
+     ],
+     "title": "Oi, eu sou…: cumprimento e pergunto",
+     "line": "EI03EF01 EI03EO04"
+    },
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-923"
+     ],
+     "title": "Nossos combinados da roda",
+     "line": "EI03EF01 EI03EO03"
+    },
+    {
+     "point": "K:voice-that-fits",
+     "types": [
+      "K-930"
+     ],
+     "title": "Voz baixinha, voz normal, voz forte",
+     "line": "EI03EF01"
+    },
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-927"
+     ],
+     "title": "A mão que conta: quem, onde, o que houve",
+     "line": "EI03EF01"
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "title": "Eu sou assim: minhas coisas preferidas",
+     "line": "EI03EF01"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-meu-nome",
+   "slug": "nome-proprio-educacao-infantil-atividades",
+   "title": "Meu nome e os nomes da turma",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Nome próprio na educação infantil: atividades",
+   "metaDescription": "Atividades com o nome próprio para a pré-escola: {L} folhas em {W} semanas para reconhecer, montar, escrever e comparar o nome com o dos colegas da turma.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:write-my-name",
+     "id": "as-letras-do-meu-nome",
+     "types": [
+      "K-921"
+     ],
+     "title": "As letras do meu nome",
+     "line": "EI03EF09"
+    },
+    {
+     "point": "K:write-my-name",
+     "id": "meu-nome-letras-e-palmas",
+     "types": [
+      "K-736"
+     ],
+     "title": "Meu nome: letras e palmas",
+     "line": "EI03EF09"
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "escrevo-o-meu-nome-em-letra",
+     "types": [
+      "K-523"
+     ],
+     "title": "Escrevo o meu nome em letra bastão",
+     "line": "EI03EF09"
+    },
+    {
+     "point": "K:type-my-name",
+     "types": [
+      "K-169"
+     ],
+     "title": "Meu nome no teclado",
+     "line": "EI03EF09 EI03CO08"
+    },
+    {
+     "point": "K:make-a-list",
+     "types": [
+      "K-189"
+     ],
+     "title": "Lista de nomes: quem veio hoje?",
+     "line": "EI03EF09"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-tracos",
+   "slug": "tracos-coordenacao-motora-pre-escola",
+   "title": "Traços: minha mão passeia no papel",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Traçado na pré-escola: linhas, ondas e laços",
+   "metaDescription": "Traços e linhas para a pré-escola: {L} atividades para imprimir em {W} semanas, com caminhos, ondas, laços e formas, para a mão desenhar com firmeza.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:left-to-right",
+     "id": "da-esquerda-para-a-direita-a",
+     "types": [
+      "K-917"
+     ],
+     "title": "Da esquerda para a direita: a leitura anda",
+     "line": "EI03EF03"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-236",
+      "K-244"
+     ],
+     "title": "Caminhos e linhas retas",
+     "line": "EI03CG05"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "ondas-la-os-e-carac-is",
+     "types": [
+      "K-245",
+      "K-246"
+     ],
+     "title": "Ondas, laços e caracóis",
+     "line": "EI03CG05"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "c-rculos-cruzes-e-quadrados",
+     "types": [
+      "K-385",
+      "K-386"
+     ],
+     "title": "Círculos, cruzes e quadrados",
+     "line": "EI03CG05"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "completo-e-ligo-os-desenhos",
+     "types": [
+      "K-387",
+      "K-428"
+     ],
+     "title": "Completo e ligo os desenhos",
+     "line": "EI03CG05"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-parlendas-cantigas",
+   "slug": "parlendas-cantigas-rimas-educacao-infantil",
+   "title": "Parlendas, cantigas e rimas para brincar",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Parlendas e cantigas na educação infantil: atividades",
+   "metaDescription": "Parlendas, cantigas e rimas para a pré-escola: {L} atividades em {W} semanas para recitar, bater palmas, achar a rima e inventar versos com a turma.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "title": "Rei, capitão: palmas e rimas",
+     "line": "EI03EF02"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352",
+      "K-232"
+     ],
+     "title": "Rima ou não rima?",
+     "line": "EI03EF02"
+    },
+    {
+     "point": "K:finish-the-rhyme",
+     "types": [
+      "K-187"
+     ],
+     "title": "Complete a rima: que palavra falta?",
+     "line": "EI03EF02"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "jogo-da-mem-ria-das-rimas",
+     "types": [
+      "K-537"
+     ],
+     "title": "Jogo da memória das rimas",
+     "line": "EI03EF02"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "qual-n-o-rima-circule-a",
+     "types": [
+      "K-538"
+     ],
+     "title": "Qual não rima? Circule a palavra intrusa",
+     "line": "EI03EF02"
+    },
+    {
+     "point": "K:finger-rhymes",
+     "types": [
+      "K-170"
+     ],
+     "title": "Dedo mindinho: parlenda da mão",
+     "line": "EI03EF02 EI03CG03"
+    },
+    {
+     "point": "K:one-rhyme-two-ways",
+     "types": [
+      "K-855"
+     ],
+     "title": "Batatinha quando nasce: dois jeitos de dizer",
+     "line": "EI03EF02 EI03EO06"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-livros",
+   "slug": "livros-leitura-educacao-infantil-atividades",
+   "title": "O livro abre a porta: escolher, folhear, ouvir",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Dia do Livro na educação infantil: atividades",
+   "metaDescription": "Livros e leitura na pré-escola: {L} atividades em {W} semanas, perto de 18 de abril, para folhear, escolher, ouvir com atenção e contar do que gostou.",
+   "weeks": 3,
+   "books": "para a professora ou o professor ler em voz alta: Eu leio!, Na feira, Bom dia!, Cadê a meia?",
+   "points": [
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-925"
+     ],
+     "title": "O livro por fora e por dentro",
+     "line": "EI03EF03 EI03EF08"
+    },
+    {
+     "point": "K:whole-body-listening",
+     "types": [
+      "K-924"
+     ],
+     "title": "Escuto com os olhos, os ouvidos e o corpo",
+     "line": "EI03EF04 EI03CG02"
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ],
+     "title": "Escolho um livro: qual combina?",
+     "line": "EI03EF03 EI03EF08"
+    },
+    {
+     "point": "K:why-read-why-write",
+     "types": [
+      "K-831"
+     ],
+     "title": "Para que eu leio? Para que eu escrevo?",
+     "line": "EI03EF07"
+    },
+    {
+     "point": "K:opinion-favorite-why",
+     "types": [
+      "K-919"
+     ],
+     "title": "Meu livro preferido, porque…",
+     "line": "EI03EF01 EI03EF08"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-historias",
+   "slug": "contacao-de-historias-pre-escola-reconto",
+   "title": "Histórias para ouvir, imaginar e recontar",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Reconto de histórias na educação infantil: atividades",
+   "metaDescription": "Histórias para a pré-escola: {L} atividades em {W} semanas para achar personagens, seguir pistas, ordenar começo, meio e fim e recontar com as próprias palavras.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "K-742"
+     ],
+     "title": "Quem? Onde? O que aconteceu?",
+     "line": "EI03EF04"
+    },
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-379",
+      "K-381"
+     ],
+     "title": "Primeiro, depois, por fim",
+     "line": "EI03EF04"
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ],
+     "title": "Reconto com desenhos: Os três porquinhos",
+     "line": "EI03EF04 EI03EF05"
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ],
+     "title": "O que vai acontecer? Procuro pistas",
+     "line": "EI03EF04"
+    },
+    {
+     "point": "K:problem-and-solution",
+     "types": [
+      "K-942"
+     ],
+     "title": "Qual é o problema? Como se resolve?",
+     "line": "EI03EF04"
+    },
+    {
+     "point": "K:feel-with-a-character",
+     "types": [
+      "K-193"
+     ],
+     "title": "Como ele se sente? Por quê?",
+     "line": "EI03EO01 EI03EF01"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-silabas",
+   "slug": "consciencia-silabica-pre-escola-palmas",
+   "title": "Palavras compridas e curtas: as sílabas",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Sílabas na educação infantil: palmas e jogos",
+   "metaDescription": "Consciência silábica na pré-escola: {L} atividades em {W} semanas para bater palmas, contar palavras, juntar, tirar e trocar pedacinhos das palavras.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ],
+     "title": "Palavra comprida, palavra curta",
+     "line": "EI03EF02"
+    },
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-233",
+      "K-234"
+     ],
+     "title": "Conto as sílabas com palmas",
+     "line": "EI03EF02"
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "quantas-palmas",
+     "types": [
+      "K-541"
+     ],
+     "title": "Quantas palmas?",
+     "line": "EI03EF02"
+    },
+    {
+     "point": "K:how-many-words",
+     "types": [
+      "K-911"
+     ],
+     "title": "Quantas palavras eu falei?",
+     "line": "EI03EF02 EI03EF09"
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ],
+     "title": "Junto, tiro e troco sílabas",
+     "line": "EI03EF02"
+    },
+    {
+     "point": "K:same-syllable",
+     "types": [
+      "K-111"
+     ],
+     "title": "O mesmo pedacinho: BO de BOLA, BO de BOTA",
+     "line": "EI03EF02"
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ],
+     "title": "Duas palavras formam uma: guarda-chuva",
+     "line": "EI03EF02"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-placas-convites",
+   "slug": "placas-convites-cartazes-pre-escola",
+   "title": "Placas, cartazes e convites ao meu redor",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Placas, cartazes e convites na educação infantil",
+   "metaDescription": "Placas, cartazes, convites e receitas para a pré-escola: {L} atividades em {W} semanas para descobrir o que dizem, para que servem e fazer um também.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "title": "O que está escrito aqui? Placas da rua",
+     "line": "EI03EF07 EI03EF09"
+    },
+    {
+     "point": "K:text-layouts",
+     "types": [
+      "K-124"
+     ],
+     "title": "Que texto é este? Olho o jeito da página",
+     "line": "EI03EF07"
+    },
+    {
+     "point": "K:picture-signs-for-order",
+     "types": [
+      "K-782"
+     ],
+     "title": "Cada coisa no lugar: placas com desenho",
+     "line": "EI03EF07 EI03ET05"
+    },
+    {
+     "point": "K:posters-persuade",
+     "types": [
+      "K-949"
+     ],
+     "title": "O que o cartaz quer de mim?",
+     "line": "EI03EF07"
+    },
+    {
+     "point": "K:write-for-a-reason",
+     "types": [
+      "K-879"
+     ],
+     "title": "Escrevo do meu jeito: convite e recado",
+     "line": "EI03EF06 EI03EF09"
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ],
+     "title": "Passo a passo: salada de frutas",
+     "line": "EI03EF07 EI03EF06"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-folclore-brincar",
+   "slug": "folclore-brincadeiras-adivinhas-educacao-infantil",
+   "title": "Adivinhas, brincadeiras e jeitos de falar",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Folclore na educação infantil: adivinhas e brincadeiras",
+   "metaDescription": "Folclore para a pré-escola: {L} atividades em {W} semanas, perto de 22 de agosto, com adivinhas, brincadeira de roda, teatro de fantoches e palavras do Brasil.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "title": "O que é, o que é? Adivinho e dou pistas",
+     "line": "EI03EF01 EI03EF02"
+    },
+    {
+     "point": "K:teach-a-game",
+     "types": [
+      "K-086"
+     ],
+     "title": "Corre cutia: ensino uma brincadeira",
+     "line": "EI03EF01 EI03EF02 EI03EO03"
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ],
+     "title": "Teatro de fantoches: quem entra em cena?",
+     "line": "EI03EF04"
+    },
+    {
+     "point": "K:ways-of-speaking",
+     "types": [
+      "K-856"
+     ],
+     "title": "Um nome aqui, outro nome lá",
+     "line": "EI03EO06 EI03EF01"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-letras-sons",
+   "slug": "vogais-som-inicial-alfabeto-pre-escola",
+   "title": "Com que som começa? Vogais, letras e sons",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Vogais e som inicial na educação infantil: atividades",
+   "metaDescription": "Letras e sons na pré-escola: {L} atividades para imprimir em {W} semanas, com vogais, som inicial e alfabeto, partindo dos nomes da turma e de figuras.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:make-the-sounds",
+     "types": [
+      "K-186"
+     ],
+     "title": "Faço o som com a boca",
+     "line": "EI03EF02 EI03TS03"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-221",
+      "K-228"
+     ],
+     "title": "Com que som começa?",
+     "line": "EI03EF02"
+    },
+    {
+     "point": "K:vowels-consonants",
+     "id": "as-vogais-e-as-consoantes",
+     "types": [
+      "K-230"
+     ],
+     "title": "As vogais e as consoantes",
+     "line": "EI03EF09"
+    },
+    {
+     "point": "K:letter-identification",
+     "types": [
+      "K-229"
+     ],
+     "title": "Procuro letras no meio de muitas",
+     "line": "EI03EF09"
+    },
+    {
+     "point": "K:letter-case",
+     "id": "letra-grande-e-letra-pequena-os",
+     "types": [
+      "K-222"
+     ],
+     "title": "Letra grande e letra pequena: os pares",
+     "line": "EI03EF09"
+    },
+    {
+     "point": "K:alphabet-order",
+     "types": [
+      "K-223"
+     ],
+     "title": "O alfabeto em ordem",
+     "line": "EI03EF09"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-olho-opino",
+   "slug": "roda-de-conversa-opiniao-pre-escola",
+   "title": "Olho, escuto e digo o que penso",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Roda de conversa na educação infantil: dar opinião",
+   "metaDescription": "Olhar, escutar e dar opinião na pré-escola: {L} atividades em {W} semanas com imagens, histórias e conversas; cada criança diz o que pensa e por quê.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:picture-talk",
+     "types": [
+      "K-083"
+     ],
+     "title": "Olho a cena com calma: a feira livre",
+     "line": "EI03EF01"
+    },
+    {
+     "point": "K:story-reminds-me-of",
+     "types": [
+      "K-832"
+     ],
+     "title": "Isso me lembra…",
+     "line": "EI03EF01"
+    },
+    {
+     "point": "K:opinions-i-hear",
+     "types": [
+      "K-197"
+     ],
+     "title": "Eu acho, você acha: é igual?",
+     "line": "EI03EF01 EI03EO01 EI03EO04"
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ],
+     "title": "Pergunto e continuo a conversa",
+     "line": "EI03EF01 EI03EO04"
+    },
+    {
+     "point": "K:types-of-texts",
+     "types": [
+      "K-938"
+     ],
+     "title": "História, poema ou livro de fatos?",
+     "line": "EI03EF07 EI03EF08"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-escriba",
+   "slug": "producao-de-texto-coletivo-pre-escola",
+   "title": "Eu conto, você escreve: nossos textos",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Texto coletivo na educação infantil: atividades",
+   "metaDescription": "Escrita espontânea e texto coletivo na pré-escola: {L} atividades em {W} semanas para ditar, desenhar, planejar um vídeo e registrar do próprio jeito.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "title": "Eu falo, você escreve: minha história",
+     "line": "EI03EF05 EI03EF06"
+    },
+    {
+     "point": "K:small-moment-draw-write",
+     "types": [
+      "K-920"
+     ],
+     "title": "Desenho o que me aconteceu",
+     "line": "EI03EF01 EI03EF06"
+    },
+    {
+     "point": "K:film-storyboard",
+     "types": [
+      "K-085"
+     ],
+     "title": "Nosso vídeo: Os três porquinhos em quatro cenas",
+     "line": "EI03EF04"
+    },
+    {
+     "point": "K:spoken-written-words",
+     "types": [
+      "K-918"
+     ],
+     "title": "Palavra falada, palavra escrita",
+     "line": "EI03EF09 EI03EF03"
+    },
+    {
+     "point": "K:class-thank-you-note",
+     "types": [
+      "K-880"
+     ],
+     "title": "Um cartão para dizer obrigado",
+     "line": "EI03EF05"
+    }
+   ]
+  },
+  {
+   "id": "ptk-lin-despedida",
+   "slug": "mostra-fim-de-ano-educacao-infantil",
+   "title": "Nossa mostra: tudo o que a gente aprendeu",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Fim de ano na educação infantil: mostra da turma",
+   "metaDescription": "Fim de ano na pré-escola: {L} atividades em {W} semanas para escolher um trabalho, contar como fez, ouvir os colegas e se despedir da turma com carinho.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:authors-chair-add-detail",
+     "types": [
+      "K-679"
+     ],
+     "title": "O amigo pergunta, eu completo o desenho",
+     "line": "EI03EF06 EI03EO04"
+    },
+    {
+     "point": "K:authors-chair-add-detail",
+     "id": "todas-as-vozes-contam",
+     "types": [
+      "K-680"
+     ],
+     "title": "Todas as vozes contam",
+     "line": "EI03EF01 EI03EO04"
+    },
+    {
+     "point": "K:news-of-the-week",
+     "types": [
+      "K-174"
+     ],
+     "title": "As notícias da nossa semana",
+     "line": "EI03EF01 EI03EF05"
+    },
+    {
+     "point": "K:share-and-celebrate",
+     "types": [
+      "K-881"
+     ],
+     "title": "Nossa mostra: olho, comparo e conto",
+     "line": "EI03EF01 EI03EO04"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "ptk-lin-boas-vindas",
+   "ptk-lin-meu-nome",
+   "ptk-lin-tracos",
+   "ptk-lin-parlendas-cantigas",
+   "ptk-lin-livros",
+   "ptk-lin-historias",
+   "ptk-lin-silabas",
+   "ptk-lin-placas-convites",
+   "ptk-lin-folclore-brincar",
+   "ptk-lin-letras-sons",
+   "ptk-lin-olho-opino",
+   "ptk-lin-escriba",
+   "ptk-lin-despedida"
+  ]
+ }
+}

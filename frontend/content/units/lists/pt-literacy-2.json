@@ -1,0 +1,1226 @@
+{
+ "$comment": "2º ano, Língua Portuguesa: the Brazilian year authored 2026-12-28 on BNCC, Língua Portuguesa, EF02, EF12, EF15. See docs/daily-teaching-system/year/YEAR-ADAPT.pt.literacy.md. \"units\" names the unit of a type that has one page set per unit (type G1-051, unit \"m-l\"): the builder turns it into \"prefer\" slugs. \"books\" names the livrinhos of the unit. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "pt2-lin-de-volta",
+   "slug": "volta-as-aulas-2-ano-lingua-portuguesa",
+   "title": "De volta à escola: conto, escuto e combino",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Volta às aulas no 2º ano: língua portuguesa",
+   "metaDescription": "Volta às aulas no 2º ano: {L} aulas de língua portuguesa em {W} semanas para contar as férias, combinar a conversa, pedir com gentileza e escrever nomes próprios.",
+   "weeks": 2,
+   "books": "nível C: É Carnaval! · nível D: Laís e a piscina, A bola do outro lado",
+   "points": [
+    {
+     "point": "2:capitals-special-names",
+     "types": [
+      "G2-726"
+     ],
+     "title": "Nome e sobrenome com letra maiúscula",
+     "line": "EF02LP01"
+    },
+    {
+     "point": "2:tell-an-event-orally",
+     "types": [
+      "G2-728"
+     ],
+     "title": "Conto algo que aconteceu nas férias",
+     "line": "EF15LP13 EF02LP17"
+    },
+    {
+     "point": "2:true-story-plan-draft",
+     "types": [
+      "G2-669"
+     ],
+     "title": "Escrevo um pequeno relato",
+     "line": "EF02LP14 EF02LP17"
+    },
+    {
+     "point": "2:ask-to-clarify",
+     "types": [
+      "G2-655"
+     ],
+     "title": "Não entendi: pergunto de novo",
+     "line": "EF15LP10"
+    },
+    {
+     "point": "2:build-on-others-talk",
+     "types": [
+      "G2-727"
+     ],
+     "title": "Conversa em grupo: junto a minha ideia",
+     "line": "EF15LP10 EF15LP11"
+    },
+    {
+     "point": "2:polite-requests",
+     "types": [
+      "G2-659"
+     ],
+     "title": "Peço com gentileza",
+     "line": "EF15LP11 EF15LP13"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-silabas",
+   "slug": "silabas-2-ano-atividades-separacao-silabica",
+   "title": "Sílabas e letras: arrumo o que já sei",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Sílabas no 2º ano: atividades para imprimir",
+   "metaDescription": "Sílabas no 2º ano: {L} aulas em {W} semanas para separar, tirar e trocar sílabas, rever C e QU, G e GU, O e E no fim da palavra e os pares P e B, T e D, F e V.",
+   "weeks": 2,
+   "books": "etapa 17: O táxi parou, O código do vovô, O exame do urso, O hipopótamo bailarino, O quimono da vovó, Dois feijões",
+   "points": [
+    {
+     "point": "1:alphabetical-order",
+     "id": "o-nome-da-letra-ajuda",
+     "needs": "pt-literacy-1",
+     "title": "O nome da letra ajuda",
+     "line": "EF02LP06"
+    },
+    {
+     "point": "2:syllable-rules",
+     "types": [
+      "G2-003"
+     ],
+     "title": "Toda sílaba tem vogal",
+     "line": "EF02LP04 EF02LP02"
+    },
+    {
+     "point": "2:word-monsters",
+     "types": [
+      "G2-004"
+     ],
+     "title": "Palavras compridas: leio em pedaços",
+     "line": "EF02LP04 EF12LP01"
+    },
+    {
+     "point": "2:add-take-away-change-sound",
+     "types": [
+      "G2-871"
+     ],
+     "title": "Tiro, ponho e troco uma sílaba",
+     "line": "EF02LP02"
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "types": [
+      "G2-051"
+     ],
+     "units": {
+      "G2-051": "c-qu-g-gu"
+     },
+     "title": "ca, que, qui, co, cu; ga, gue, gui, go, gu",
+     "line": "EF02LP03"
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "id": "o-e-e-no-fim-bolo",
+     "types": [
+      "G2-051"
+     ],
+     "units": {
+      "G2-051": "o-e-final"
+     },
+     "title": "O e E no fim: bolo, leite",
+     "line": "EF02LP03"
+    },
+    {
+     "point": "2:dictation",
+     "types": [
+      "G2-053"
+     ],
+     "units": {
+      "G2-053": "p-b-t-d-f-v"
+     },
+     "title": "Ditado preparado: P ou B, T ou D, F ou V",
+     "line": "EF02LP03 EF02LP01"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-frase",
+   "slug": "pontuacao-letra-maiuscula-2-ano-atividades",
+   "title": "A frase: letra maiúscula, espaço e ponto",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Pontuação e letra maiúscula: atividades 2º ano",
+   "metaDescription": "Pontuação no 2º ano: {L} aulas em {W} semanas com letra maiúscula, espaço entre palavras, ponto final, interrogação e exclamação, perguntas e leitura em voz alta.",
+   "weeks": 2,
+   "books": "nível D: O mapa do tesouro, A arara e o espelho, A barraca na sala",
+   "points": [
+    {
+     "point": "2:sentence-boundaries",
+     "types": [
+      "G2-274",
+      "G2-281"
+     ],
+     "title": "Arrumo a frase: maiúscula e sinal final",
+     "line": "EF02LP09 EF02LP01"
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G2-725"
+     ],
+     "title": "Afirmo, pergunto ou me espanto?",
+     "line": "EF02LP09"
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "onde-a-frase-termina",
+     "types": [
+      "G2-307",
+      "G2-311"
+     ],
+     "title": "Onde a frase termina?",
+     "line": "EF02LP09 EF02LP01"
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "escolho-o-sinal-de-pontua-o",
+     "types": [
+      "G2-282"
+     ],
+     "title": "Escolho o sinal de pontuação",
+     "line": "EF02LP09"
+    },
+    {
+     "point": "2:sentence-dictation",
+     "types": [
+      "G2-180"
+     ],
+     "title": "Junto ou separado? Ditado de frases",
+     "line": "EF02LP08 EF02LP01"
+    },
+    {
+     "point": "2:question-words",
+     "types": [
+      "G2-356",
+      "G2-357"
+     ],
+     "title": "Escrevo a pergunta: quem, onde, por quê",
+     "line": "EF02LP01 EF02LP09"
+    },
+    {
+     "point": "2:read-aloud-with-marks",
+     "types": [
+      "G2-930"
+     ],
+     "title": "Leio em voz alta com sinais de pausa",
+     "line": "EF02LP09"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-ortografia-1",
+   "slug": "ortografia-2-ano-r-rr-s-ss-ch-x",
+   "title": "R ou RR, S ou SS, CH ou X",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Ortografia no 2º ano: R e RR, S e SS, CH e X",
+   "metaDescription": "Ortografia no 2º ano: {L} aulas em {W} semanas com R e RR, S e SS, CH e X, jeito de copiar sem erro, conversa sobre dúvidas de escrita e palavras de estudo.",
+   "weeks": 2,
+   "books": "nível D: O robô arruma tudo, Quem tomou banho?, A preguiça abraça, Um pacote e outro, A flor de plástico",
+   "points": [
+    {
+     "point": "2:spelling-rules",
+     "types": [
+      "G2-315",
+      "G2-324",
+      "G2-325",
+      "G2-326",
+      "G2-327"
+     ],
+     "units": {
+      "G2-315": "r-rr",
+      "G2-324": "r-rr",
+      "G2-325": "r-rr",
+      "G2-326": "r-rr",
+      "G2-327": "r-rr"
+     },
+     "title": "Um R ou dois?",
+     "line": "EF02LP03 EF02LP01"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "um-s-ou-dois",
+     "types": [
+      "G2-315",
+      "G2-324",
+      "G2-325",
+      "G2-326",
+      "G2-327"
+     ],
+     "units": {
+      "G2-315": "s-ss",
+      "G2-324": "s-ss",
+      "G2-325": "s-ss",
+      "G2-326": "s-ss",
+      "G2-327": "s-ss"
+     },
+     "title": "Um S ou dois?",
+     "line": "EF02LP03 EF02LP01"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "com-ch-ou-com-x",
+     "types": [
+      "G2-315",
+      "G2-324",
+      "G2-325",
+      "G2-326",
+      "G2-327"
+     ],
+     "units": {
+      "G2-315": "ch-x",
+      "G2-324": "ch-x",
+      "G2-325": "ch-x",
+      "G2-326": "ch-x",
+      "G2-327": "ch-x"
+     },
+     "title": "Com CH ou com X?",
+     "line": "EF02LP01 EF02LP08"
+    },
+    {
+     "point": "2:spelling-talk",
+     "types": [
+      "G2-650"
+     ],
+     "title": "Como se escreve? Conversa de ortografia",
+     "line": "EF02LP02 EF02LP03"
+    },
+    {
+     "point": "2:copy-correctly",
+     "types": [
+      "G2-642"
+     ],
+     "title": "Copio sem erro em cinco passos",
+     "line": "EF12LP03"
+    },
+    {
+     "point": "2:practise-learning-words",
+     "types": [
+      "G2-920"
+     ],
+     "title": "Minhas dez palavras de estudo",
+     "line": "EF12LP03 EF02LP01"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-recados",
+   "slug": "bilhete-carta-email-convite-2-ano",
+   "title": "Bilhete, carta, e-mail e convite",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Bilhete, carta e e-mail no 2º ano: atividades",
+   "metaDescription": "Bilhete, carta, e-mail e convite no 2º ano: {L} aulas em {W} semanas para escolher o texto certo, cuidar das partes, escrever para alguém e mandar de verdade.",
+   "weeks": 2,
+   "books": "nível E: A notícia do dia · nível F: Carta para a vovó",
+   "points": [
+    {
+     "point": "2:short-message",
+     "types": [
+      "G2-009"
+     ],
+     "title": "Bilhete e mensagem: só o necessário",
+     "line": "EF02LP13 EF02LP16"
+    },
+    {
+     "point": "2:friendly-letter",
+     "types": [
+      "G2-673"
+     ],
+     "title": "Escrevo uma carta: data, saudação, despedida",
+     "line": "EF02LP13 EF02LP16"
+    },
+    {
+     "point": "1:keyboard-writing",
+     "types": [
+      "G1-743"
+     ],
+     "title": "Escrevo um e-mail curto",
+     "line": "EF02LP13 EF02LP16 EF15LP08"
+    },
+    {
+     "point": "2:formal-and-informal-english",
+     "types": [
+      "G2-762"
+     ],
+     "title": "Para o amigo ou para a diretora?",
+     "line": "EF15LP11 EF02LP13"
+    },
+    {
+     "point": "2:write-an-invitation",
+     "types": [
+      "G2-672"
+     ],
+     "title": "O convite da nossa turma",
+     "line": "EF12LP04 EF12LP06 EF02LP16"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-leio-entendo",
+   "slug": "interpretacao-de-texto-2-ano-leitura",
+   "title": "Leio e entendo: pistas, palavras e perguntas",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Interpretação de texto no 2º ano: atividades",
+   "metaDescription": "Interpretação de texto no 2º ano: {L} aulas em {W} semanas para adivinhar o assunto, achar pistas, entender palavras novas, fazer perguntas e ler com fluência.",
+   "weeks": 2,
+   "books": "níveis D e E: A blusa da ovelha, O galo ficou rouco, Um pé de melancia, O abraço do polvo, O eco, Dez minutos, O livro mais velho, O varal voou, O corte do urso, A abelha perdida, Piquenique na chuva, O sol do bebê",
+   "points": [
+    {
+     "point": "2:predict-and-check",
+     "types": [
+      "G2-711"
+     ],
+     "title": "Do que o texto trata? Penso antes e confiro",
+     "line": "EF15LP02 EF02LP26"
+    },
+    {
+     "point": "2:read-and-answer",
+     "types": [
+      "G2-254",
+      "G2-269",
+      "G2-270"
+     ],
+     "title": "Leio e respondo: três histórias",
+     "line": "EF15LP03 EF02LP26"
+    },
+    {
+     "point": "2:hard-words-detective",
+     "types": [
+      "G2-712"
+     ],
+     "title": "Palavra difícil: procuro pistas no texto",
+     "line": "EF15LP03 EF12LP17"
+    },
+    {
+     "point": "2:pictures-in-the-head",
+     "types": [
+      "G2-713"
+     ],
+     "title": "Leio e vejo a cena na cabeça",
+     "line": "EF02LP26 EF15LP18"
+    },
+    {
+     "point": "2:questions-on-and-between-lines",
+     "types": [
+      "G2-714"
+     ],
+     "title": "Está escrito ou eu descubro?",
+     "line": "EF15LP03 EF02LP26"
+    },
+    {
+     "point": "2:reading-in-phrases",
+     "types": [
+      "G2-653"
+     ],
+     "title": "Leio em pedaços, não palavra por palavra",
+     "line": "EF12LP01"
+    },
+    {
+     "point": "2:repeated-reading",
+     "types": [
+      "G2-763"
+     ],
+     "title": "Leio três vezes: calmo, fluente, com voz",
+     "line": "EF12LP01 EF02LP26"
+    },
+    {
+     "point": "2:cloze-context",
+     "types": [
+      "G2-350"
+     ],
+     "title": "Completo a história com pistas",
+     "line": "EF02LP26 EF15LP18"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-cursiva",
+   "slug": "letra-cursiva-2-ano-atividades",
+   "title": "A letra cursiva",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Letra cursiva no 2º ano: atividades para imprimir",
+   "metaDescription": "Letra cursiva no 2º ano: {L} aulas em {W} semanas para conhecer o traço, ligar letras, escrever maiúsculas, nomes e palavras e ler um texto em letra cursiva.",
+   "weeks": 2,
+   "books": "nível E: O trem de cadeiras, Só um pedacinho",
+   "points": [
+    {
+     "point": "2:cursive-writing",
+     "types": [
+      "G2-640"
+     ],
+     "title": "As minúsculas em famílias de traço",
+     "line": "EF02LP07"
+    },
+    {
+     "point": "2:cursive-writing",
+     "id": "tra-o-letras-e-ligo-de",
+     "types": [
+      "G2-377",
+      "G2-385"
+     ],
+     "title": "Traço letras e ligo de duas em duas",
+     "line": "EF02LP07"
+    },
+    {
+     "point": "2:cursive-writing",
+     "id": "palavras-e-nomes-em-letra-cursiva",
+     "types": [
+      "G2-386",
+      "G2-384"
+     ],
+     "title": "Palavras e nomes em letra cursiva",
+     "line": "EF02LP07"
+    },
+    {
+     "point": "2:cursive-writing",
+     "id": "as-mai-sculas-ligo-ou-levanto",
+     "types": [
+      "G2-641"
+     ],
+     "title": "As maiúsculas: ligo ou levanto o lápis?",
+     "line": "EF02LP07 EF02LP01"
+    },
+    {
+     "point": "2:read-cursive",
+     "types": [
+      "G2-387",
+      "G2-482"
+     ],
+     "title": "Leio letra cursiva",
+     "line": "EF02LP07 EF12LP01"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-contos",
+   "slug": "contos-de-fadas-fabulas-2-ano-sequencia",
+   "title": "Contos de fadas e fábulas",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Contos de fadas e fábulas no 2º ano: sequência",
+   "metaDescription": "Contos de fadas e fábulas no 2º ano: {L} aulas em {W} semanas para achar o problema e a solução, descrever personagens, comparar versões, recontar e reescrever.",
+   "weeks": 2,
+   "books": "nível F: A lição da vovó, O gari e o urso, O bolo murchou · nível G: Sopa de pedra, A raposa volta atrás, O lobo e o livro",
+   "points": [
+    {
+     "point": "2:fairy-tale-features",
+     "types": [
+      "G2-666"
+     ],
+     "title": "Era uma vez: como é um conto de fadas",
+     "line": "EF15LP15 EF15LP16"
+    },
+    {
+     "point": "2:character-challenge",
+     "types": [
+      "G2-526"
+     ],
+     "title": "O problema e como ele se resolve",
+     "line": "EF02LP28"
+    },
+    {
+     "point": "2:describe-a-character",
+     "types": [
+      "G2-734"
+     ],
+     "title": "Como é a personagem? Por fora e por dentro",
+     "line": "EF02LP28"
+    },
+    {
+     "point": "2:two-versions-of-a-tale",
+     "types": [
+      "G2-889"
+     ],
+     "title": "Dois lobos, duas histórias",
+     "line": "EF15LP16 EF02LP28"
+    },
+    {
+     "point": "2:fable-lesson",
+     "types": [
+      "G2-528"
+     ],
+     "title": "A cigarra e a formiga: o que a fábula ensina?",
+     "line": "EF15LP16 EF15LP19"
+    },
+    {
+     "point": "2:retell-with-starters",
+     "types": [
+      "G2-378"
+     ],
+     "title": "Reconto com começos de frase",
+     "line": "EF12LP05 EF02LP17"
+    },
+    {
+     "point": "2:retell-with-starters",
+     "id": "reescrevo-um-conto-que-ouvi",
+     "types": [
+      "G2-667"
+     ],
+     "title": "Reescrevo um conto que ouvi",
+     "line": "EF02LP27 EF12LP05"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-poemas",
+   "slug": "poemas-cantigas-2-ano-rimas-atividades",
+   "title": "Poemas e cantigas: ritmo, rima e imagem",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Poemas no 2º ano: rima, ritmo e poema visual",
+   "metaDescription": "Poemas e cantigas no 2º ano: {L} aulas em {W} semanas com um poema de Olavo Bilac, uma cantiga de roda, poemas visuais e um poema para dizer de cor na roda.",
+   "weeks": 2,
+   "books": "níveis F e G, para ler em voz alta: O músico da praça, Boa noite, dinossauro, Barulho de casa",
+   "points": [
+    {
+     "point": "2:poem-parts",
+     "types": [
+      "G2-674"
+     ],
+     "title": "Verso, estrofe e rima: As formigas",
+     "line": "EF12LP18 EF12LP19"
+    },
+    {
+     "point": "2:rhyme-repeat-and-beat",
+     "types": [
+      "G2-768"
+     ],
+     "title": "Vamos cantar: Ciranda, cirandinha",
+     "line": "EF02LP12 EF02LP15 EF12LP07 EF12LP19"
+    },
+    {
+     "point": "2:how-poems-look",
+     "types": [
+      "G2-866"
+     ],
+     "title": "Poema visual: as palavras fazem o desenho",
+     "line": "EF02LP29 EF15LP17"
+    },
+    {
+     "point": "1:recite-poem",
+     "id": "um-poema-de-cor-semente",
+     "types": [
+      "G2-675"
+     ],
+     "title": "Um poema de cor: Semente",
+     "line": "EF12LP18 EF15LP09"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-instrucoes",
+   "slug": "receita-regras-instrucoes-2-ano",
+   "title": "Receitas, regras e instruções",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Receita e regras de jogo no 2º ano: atividades",
+   "metaDescription": "Receita, regras de jogo e instruções no 2º ano: {L} aulas em {W} semanas para ler e fazer, explicar em voz alta e escrever passo a passo, com partes claras.",
+   "weeks": 2,
+   "books": "nível G: O segredo da receita",
+   "points": [
+    {
+     "point": "2:vegetable-soup",
+     "types": [
+      "G2-134"
+     ],
+     "title": "Leio uma receita: caldo de abóbora",
+     "line": "EF12LP04 EF02LP16"
+    },
+    {
+     "point": "2:steps-in-order",
+     "types": [
+      "G2-740"
+     ],
+     "title": "Leio e faço: um barco de papel",
+     "line": "EF12LP04"
+    },
+    {
+     "point": "2:game-rules",
+     "types": [
+      "G2-014"
+     ],
+     "title": "As regras da queimada",
+     "line": "EF12LP04 EF12LP10"
+    },
+    {
+     "point": "2:give-oral-instructions",
+     "types": [
+      "G2-732"
+     ],
+     "title": "Desenhe o que eu digo",
+     "line": "EF12LP06 EF15LP09"
+    },
+    {
+     "point": "2:write-an-instruction",
+     "types": [
+      "G2-741"
+     ],
+     "title": "Escrevo as minhas instruções",
+     "line": "EF02LP16 EF12LP06"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-ortografia-2",
+   "slug": "cedilha-m-antes-de-p-b-til-2-ano",
+   "title": "Ç, M antes de P e B, til e N",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "M antes de P e B, Ç e til: atividades 2º ano",
+   "metaDescription": "Ortografia no 2º ano: {L} aulas em {W} semanas com C e Ç, M antes de P e B, til, M ou N, plural das palavras, ditado preparado e palavras com H.",
+   "weeks": 2,
+   "books": "nível E: A vitamina verde, As primas do céu, O banquinho bambo, O buraco na areia, Meias para todos",
+   "points": [
+    {
+     "point": "2:one-sound-several-spellings",
+     "id": "til-m-ou-n-o-som",
+     "types": [
+      "G2-051"
+     ],
+     "units": {
+      "G2-051": "til-m-n"
+     },
+     "title": "Til, M ou N? O som que passa pelo nariz",
+     "line": "EF02LP05"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "m-antes-de-p-e-b",
+     "types": [
+      "G2-315",
+      "G2-324",
+      "G2-325",
+      "G2-326",
+      "G2-327"
+     ],
+     "units": {
+      "G2-315": "m-antes-de-p-b",
+      "G2-324": "m-antes-de-p-b",
+      "G2-325": "m-antes-de-p-b",
+      "G2-326": "m-antes-de-p-b",
+      "G2-327": "m-antes-de-p-b"
+     },
+     "title": "M antes de P e B",
+     "line": "EF02LP05 EF02LP01"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "c-ou",
+     "types": [
+      "G2-315",
+      "G2-324",
+      "G2-325",
+      "G2-326",
+      "G2-327"
+     ],
+     "units": {
+      "G2-315": "c-ç",
+      "G2-324": "c-ç",
+      "G2-325": "c-ç",
+      "G2-326": "c-ç",
+      "G2-327": "c-ç"
+     },
+     "title": "C ou Ç?",
+     "line": "EF02LP03 EF02LP01"
+    },
+    {
+     "point": "2:dictation",
+     "id": "ditado-preparado-til-m-n-e",
+     "types": [
+      "G2-053"
+     ],
+     "units": {
+      "G2-053": "nasais-cedilha"
+     },
+     "title": "Ditado preparado: til, M, N e Ç",
+     "line": "EF02LP05 EF02LP01"
+    },
+    {
+     "point": "2:plural-nouns",
+     "types": [
+      "G2-349"
+     ],
+     "title": "Um, dois, muitos: palavras no plural",
+     "line": "EF12LP01 EF02LP01"
+    },
+    {
+     "point": "2:spell-frequent-words",
+     "types": [
+      "G2-921"
+     ],
+     "title": "Hora, homem, hoje: palavras com H e outras",
+     "line": "EF02LP01 EF12LP01"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-animal",
+   "slug": "verbete-pesquisa-animais-2-ano-apresentacao",
+   "title": "Pesquiso e apresento um animal",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Pesquisa sobre animais no 2º ano: texto e cartaz",
+   "metaDescription": "Pesquisa sobre animais no 2º ano: {L} aulas em {W} semanas com texto informativo, página da internet, ficha, comparação, cartaz e apresentação com cartões.",
+   "weeks": 3,
+   "books": "nível E: Um pinguim na praia, O ouriço quer abraço · nível H: A baleia espera, O peixe que sobe",
+   "points": [
+    {
+     "point": "2:text-features",
+     "types": [
+      "G2-660"
+     ],
+     "title": "Títulos e figuras me guiam: o tamanduá-bandeira",
+     "line": "EF12LP17 EF15LP04"
+    },
+    {
+     "point": "2:read-a-kids-web-page",
+     "types": [
+      "G2-975"
+     ],
+     "title": "Leio uma página da internet para crianças",
+     "line": "EF02LP21 EF12LP02"
+    },
+    {
+     "point": "2:animal-fact-file",
+     "types": [
+      "G2-339",
+      "G2-340"
+     ],
+     "units": {
+      "G2-339": "criaturas-da-floresta",
+      "G2-340": "criaturas-da-floresta"
+     },
+     "title": "Ficha de um animal: fatos certos",
+     "line": "EF02LP23 EF12LP17"
+    },
+    {
+     "point": "2:compare-two-animals",
+     "types": [
+      "G2-342"
+     ],
+     "title": "Comparo dois animais",
+     "line": "EF02LP23 EF12LP17"
+    },
+    {
+     "point": "2:research-class-report",
+     "types": [
+      "G2-570"
+     ],
+     "title": "Escrevo um verbete para a enciclopédia da turma",
+     "line": "EF02LP22 EF02LP25 EF02LP23"
+    },
+    {
+     "point": "2:animal-poster",
+     "types": [
+      "G2-661"
+     ],
+     "title": "O cartaz do meu animal",
+     "line": "EF02LP22 EF02LP25"
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "types": [
+      "G2-662"
+     ],
+     "title": "Apresento com cartões de palavras",
+     "line": "EF15LP09 EF02LP24"
+    },
+    {
+     "point": "2:mystery-animal",
+     "types": [
+      "G2-343"
+     ],
+     "title": "Quem sou eu? Animal misterioso",
+     "line": "EF12LP17"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-palavras",
+   "slug": "sinonimos-antonimos-diminutivo-aumentativo-2-ano",
+   "title": "Palavras que nascem de palavras",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Diminutivo, aumentativo, sinônimos: 2º ano",
+   "metaDescription": "Vocabulário no 2º ano: {L} aulas em {W} semanas com sinônimos, prefixos in-, im- e des-, diminutivo e aumentativo, família de palavras e palavras de dois sentidos.",
+   "weeks": 3,
+   "books": "nível G: A melhor desculpa · nível H: Palavras trocadas",
+   "points": [
+    {
+     "point": "2:synonyms",
+     "types": [
+      "G2-358",
+      "G2-373"
+     ],
+     "title": "Sinônimos: digo de outro jeito",
+     "line": "EF02LP10"
+    },
+    {
+     "point": "2:synonyms~doing-stage",
+     "types": [
+      "G2-374"
+     ],
+     "title": "Outras palavras para “disse”",
+     "line": "EF02LP10"
+    },
+    {
+     "point": "2:prefixes",
+     "types": [
+      "G2-320"
+     ],
+     "title": "O contrário com in-, im- e des-",
+     "line": "EF02LP10"
+    },
+    {
+     "point": "2:compound-words",
+     "types": [
+      "G2-316",
+      "G2-333",
+      "G2-332"
+     ],
+     "title": "Gatinho, gatão: diminutivo e aumentativo",
+     "line": "EF02LP11"
+    },
+    {
+     "point": "2:root-words",
+     "types": [
+      "G2-359",
+      "G2-375"
+     ],
+     "title": "Família de palavras: pedra, pedreiro, pedreira",
+     "line": "EF02LP01 EF02LP02"
+    },
+    {
+     "point": "2:two-meanings-in-sentences",
+     "types": [
+      "G2-724"
+     ],
+     "title": "Uma palavra, dois sentidos",
+     "line": "EF02LP26 EF12LP19"
+    },
+    {
+     "point": "2:describe-precisely-with-adjectives",
+     "types": [
+      "G2-983"
+     ],
+     "title": "Adivinhe o objeto: palavras que descrevem",
+     "line": "EF02LP10 EF02LP25"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-anuncio",
+   "slug": "anuncio-slogan-cartaz-campanha-2-ano",
+   "title": "Anúncio, slogan e campanha",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Anúncio e cartaz no 2º ano: sequência didática",
+   "metaDescription": "Anúncio, slogan, cartaz e folheto no 2º ano: {L} aulas em {W} semanas para descobrir como eles convencem, ler placas de trânsito e fazer uma campanha da turma.",
+   "weeks": 2,
+   "books": "nível F: A feira de trocas, O dia sem picolé",
+   "points": [
+    {
+     "point": "2:authors-purpose",
+     "types": [
+      "G2-766"
+     ],
+     "title": "Para que este texto foi escrito?",
+     "line": "EF15LP01 EF12LP10"
+    },
+    {
+     "point": "2:road-signs",
+     "types": [
+      "G2-360",
+      "G2-361"
+     ],
+     "title": "Placas de trânsito: o que elas dizem?",
+     "line": "EF15LP01 EF15LP04 EF12LP10"
+    },
+    {
+     "point": "2:ad-detective",
+     "types": [
+      "G2-677"
+     ],
+     "title": "Detetive de anúncios: o slogan",
+     "line": "EF12LP09 EF12LP15"
+    },
+    {
+     "point": "2:health-poster",
+     "types": [
+      "G2-613"
+     ],
+     "title": "Nossa campanha: água sem desperdício",
+     "line": "EF12LP12 EF12LP13 EF12LP16 EF02LP18"
+    },
+    {
+     "point": "3:make-a-poster",
+     "types": [
+      "G3-783"
+     ],
+     "title": "Cartaz e folheto da feira de livros",
+     "line": "EF02LP18"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-jornal",
+   "slug": "jornal-da-turma-noticia-2-ano",
+   "title": "O jornal da turma",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Notícia no 2º ano: jornal da turma, atividades",
+   "metaDescription": "Notícia no 2º ano: {L} aulas em {W} semanas para ler foto com legenda, manchete e notícia curta, escrever sobre a escola e apresentar um jornal falado.",
+   "weeks": 2,
+   "books": "nível F: A rua sem luz, De quem é a manga?",
+   "points": [
+    {
+     "point": "3:news-five-questions",
+     "needs": "pt-literacy-2",
+     "title": "Foto, legenda e manchete",
+     "line": "EF12LP08 EF12LP11 EF12LP14"
+    },
+    {
+     "point": "3:news-five-questions",
+     "id": "escrevo-uma-not-cia-curta",
+     "types": [
+      "G3-241"
+     ],
+     "title": "Escrevo uma notícia curta",
+     "line": "EF02LP19 EF12LP11 EF12LP08"
+    },
+    {
+     "point": "2:listen-with-a-purpose",
+     "types": [
+      "G2-656"
+     ],
+     "title": "Escuto a rádio da escola com uma tarefa",
+     "line": "EF15LP10 EF12LP08"
+    },
+    {
+     "point": "2:voice-and-effect",
+     "types": [
+      "G2-658"
+     ],
+     "title": "Voz de apresentador: forte, clara, sem pressa",
+     "line": "EF15LP12 EF02LP19"
+    },
+    {
+     "point": "2:what-the-picture-tells",
+     "types": [
+      "G2-769"
+     ],
+     "title": "Leio uma tirinha sem palavras",
+     "line": "EF15LP14 EF15LP18"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-registro",
+   "slug": "enquete-entrevista-experimento-2-ano",
+   "title": "Pergunto, experimento e registro",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Relato de experimento no 2º ano: atividades",
+   "metaDescription": "Enquete, entrevista e relato de experimento no 2º ano: {L} aulas em {W} semanas para perguntar bem, buscar respostas, anotar resultados e contar o que se viu.",
+   "weeks": 2,
+   "books": "nível F: Um minuto quietos, Sem vento, A alface da turma",
+   "points": [
+    {
+     "point": "2:research-questions-and-sources",
+     "types": [
+      "G2-925"
+     ],
+     "title": "Onde encontro a resposta?",
+     "line": "EF12LP02 EF02LP20"
+    },
+    {
+     "point": "2:good-question",
+     "types": [
+      "G2-124"
+     ],
+     "title": "Preparo uma boa pergunta para a entrevista",
+     "line": "EF02LP22 EF15LP10"
+    },
+    {
+     "point": "2:pocket-money-survey",
+     "types": [
+      "G2-941"
+     ],
+     "title": "Nossa enquete: qual brincadeira vence?",
+     "line": "EF02LP20 EF02LP23"
+    },
+    {
+     "point": "3:investigation",
+     "needs": "pt-literacy-3",
+     "title": "Registro de experimento: o que aconteceu?",
+     "line": "EF02LP22 EF02LP24 EF02LP25 EF12LP17"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-escrevo-conto",
+   "slug": "escrever-conto-2-ano-producao-de-texto",
+   "title": "Escrevo o meu conto: começo, meio e fim",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Produção de texto no 2º ano: escrever um conto",
+   "metaDescription": "Produção de texto no 2º ano: {L} aulas em {W} semanas para planejar a história, escrever começo, meio e fim, ler para um colega, melhorar e passar a limpo.",
+   "weeks": 3,
+   "books": "nível G: O bilhete no bolso, A pedra da rua, Atrás do arco-íris",
+   "points": [
+    {
+     "point": "2:plan-story-map",
+     "types": [
+      "G2-735"
+     ],
+     "title": "Planejo a história com um mapa",
+     "line": "EF15LP05 EF02LP28"
+    },
+    {
+     "point": "2:story-beginning-ending",
+     "types": [
+      "G2-733"
+     ],
+     "title": "Começo, meio e fim: junto as partes",
+     "line": "EF02LP28 EF02LP17"
+    },
+    {
+     "point": "2:write-story-three-parts",
+     "types": [
+      "G2-736"
+     ],
+     "title": "Escrevo a minha história",
+     "line": "EF02LP01 EF02LP17 EF15LP05"
+    },
+    {
+     "point": "2:character-voices",
+     "types": [
+      "G2-578"
+     ],
+     "title": "Quem está falando? As vozes da história",
+     "line": "EF02LP28 EF15LP15"
+    },
+    {
+     "point": "2:revise-edit-story",
+     "types": [
+      "G2-737"
+     ],
+     "title": "Leio para um colega e melhoro",
+     "line": "EF15LP06"
+    },
+    {
+     "point": "2:fair-copy",
+     "types": [
+      "G2-919"
+     ],
+     "title": "Passo a limpo e ilustro",
+     "line": "EF15LP07 EF02LP07"
+    },
+    {
+     "point": "2:publish-and-share",
+     "types": [
+      "G2-879"
+     ],
+     "title": "Roda de autores: leio o meu texto",
+     "line": "EF15LP07 EF15LP09"
+    }
+   ]
+  },
+  {
+   "id": "pt2-lin-biblioteca",
+   "slug": "biblioteca-diario-de-leitura-2-ano",
+   "title": "Leitores na biblioteca: escolho, leio e conto",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Biblioteca e diário de leitura no 2º ano",
+   "metaDescription": "Biblioteca e diário de leitura no 2º ano: {L} aulas em {W} semanas para escolher livros, conhecer autores, ler histórias mais longas e contar aos outros.",
+   "weeks": 3,
+   "books": "níveis G e H: A geladeira de livros, O skate de Naomi, Silêncio na lagoa, Tchau, trem!, Metade para cada um, A internet caiu, O detetive da água, As sementes viajam, O farol e a neblina, O rei sem sono",
+   "points": [
+    {
+     "point": "2:library-visit",
+     "types": [
+      "G2-663"
+     ],
+     "title": "Uma visita à biblioteca",
+     "line": "EF12LP02"
+    },
+    {
+     "point": "2:book-profile",
+     "types": [
+      "G2-716"
+     ],
+     "title": "Quem fez o livro? Autora e ilustrador",
+     "line": "EF15LP02 EF15LP18"
+    },
+    {
+     "point": "2:reading-journal",
+     "types": [
+      "G2-665"
+     ],
+     "title": "Meu diário de leitura",
+     "line": "EF02LP26 EF12LP02"
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "leio-hist-rias-mais-longas",
+     "types": [
+      "G2-271",
+      "G2-272",
+      "G2-273"
+     ],
+     "title": "Leio histórias mais longas",
+     "line": "EF15LP03 EF02LP26"
+    },
+    {
+     "point": "2:play-a-character",
+     "types": [
+      "G2-982"
+     ],
+     "title": "Leitura dramatizada: cada um com sua voz",
+     "line": "EF15LP15 EF15LP12"
+    },
+    {
+     "point": "2:talk-about-my-learning",
+     "types": [
+      "G2-916"
+     ],
+     "title": "Tudo o que eu já leio e escrevo",
+     "line": "EF15LP13 EF02LP14"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "pt2-lin-de-volta",
+   "pt2-lin-silabas",
+   "pt2-lin-frase",
+   "pt2-lin-ortografia-1",
+   "pt2-lin-recados",
+   "pt2-lin-leio-entendo",
+   "pt2-lin-cursiva",
+   "pt2-lin-contos",
+   "pt2-lin-poemas",
+   "pt2-lin-instrucoes",
+   "pt2-lin-ortografia-2",
+   "pt2-lin-animal",
+   "pt2-lin-palavras",
+   "pt2-lin-anuncio",
+   "pt2-lin-jornal",
+   "pt2-lin-registro",
+   "pt2-lin-escrevo-conto",
+   "pt2-lin-biblioteca"
+  ]
+ }
+}

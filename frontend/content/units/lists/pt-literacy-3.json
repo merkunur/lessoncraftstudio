@@ -1,0 +1,1064 @@
+{
+ "$comment": "3º ano, Língua Portuguesa: the Brazilian year authored 2026-12-28 on BNCC, Língua Portuguesa, EF03, EF35, EF15. See docs/daily-teaching-system/year/YEAR-ADAPT.pt.literacy.md. \"units\" names the unit of a type that has one page set per unit (type G1-051, unit \"m-l\"): the builder turns it into \"prefer\" slugs. \"books\" names the livrinhos of the unit. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "pt3-lin-retomada",
+   "slug": "retomada-3-ano-ortografia-silabas",
+   "title": "Retomada: sílabas e ortografia",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Retomada no 3º ano: ortografia e sílabas",
+   "metaDescription": "Retomada de língua portuguesa no 3º ano: {L} aulas em {W} semanas com sílabas, separação no fim da linha, C e QU, G e GU, R, S, CH, NH, LH e nasais.",
+   "weeks": 2,
+   "books": "nível G: Que horas são?, A torneira pinga",
+   "points": [
+    {
+     "point": "3:closed-open-syllables",
+     "types": [
+      "G3-512"
+     ],
+     "title": "Como é a sílaba por dentro?",
+     "line": "EF03LP02"
+    },
+    {
+     "point": "3:syllable-types-split-and-spell",
+     "types": [
+      "G3-932"
+     ],
+     "title": "Mono, di, tri, poli: conto as sílabas",
+     "line": "EF03LP05"
+    },
+    {
+     "point": "3:hyphenate-at-line-end",
+     "types": [
+      "G3-445"
+     ],
+     "title": "A palavra não coube: separo no fim da linha",
+     "line": "EF03LP05 EF35LP07"
+    },
+    {
+     "point": "3:frequent-words-by-heart",
+     "types": [
+      "G3-436"
+     ],
+     "title": "Palavras que guardo na memória",
+     "line": "EF35LP13"
+    },
+    {
+     "point": "3:dictation",
+     "types": [
+      "G3-055"
+     ],
+     "units": {
+      "G3-055": "retomada"
+     },
+     "title": "Ditado preparado: rr, ss, qu, gu, nh, lh, ch",
+     "line": "EF03LP01 EF03LP03 EF35LP07"
+    },
+    {
+     "point": "3:spell-common-words",
+     "types": [
+      "G3-770"
+     ],
+     "title": "Que letra uso? A regra me ajuda",
+     "line": "EF03LP01 EF35LP13"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-roda",
+   "slug": "debate-opiniao-assembleia-3-ano",
+   "title": "Falo, escuto e a gente decide",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Debate e assembleia no 3º ano: atividades",
+   "metaDescription": "Debate e assembleia no 3º ano: {L} aulas em {W} semanas para falar em grupo, dar opinião com motivo, recontar o que ouviu e decidir com a turma toda.",
+   "weeks": 2,
+   "books": "nível F: O time que perde · nível G: A segunda corrida",
+   "points": [
+    {
+     "point": "3:group-discussion",
+     "types": [
+      "G3-005"
+     ],
+     "title": "Conversa em grupo: cada um tem uma tarefa",
+     "line": "EF15LP10 EF15LP09"
+    },
+    {
+     "point": "3:opinion-and-reason-in-talk",
+     "types": [
+      "G3-773"
+     ],
+     "title": "Eu acho que… porque…",
+     "line": "EF35LP15"
+    },
+    {
+     "point": "3:ask-and-summarize",
+     "types": [
+      "G3-774"
+     ],
+     "title": "Escuto e digo com as minhas palavras",
+     "line": "EF35LP19 EF35LP18"
+    },
+    {
+     "point": "3:class-council",
+     "types": [
+      "G3-691"
+     ],
+     "title": "Assembleia da turma: proposta e votação",
+     "line": "EF35LP15 EF15LP11"
+    },
+    {
+     "point": "3:spoken-and-written",
+     "types": [
+      "G3-707"
+     ],
+     "title": "Jeitos de falar: telefone, entrevista, recado",
+     "line": "EF35LP10"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-dialogo",
+   "slug": "pontuacao-dialogo-travessao-3-ano",
+   "title": "Pontuação e diálogo: a voz no papel",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Pontuação e travessão no 3º ano: atividades",
+   "metaDescription": "Pontuação no 3º ano: {L} aulas em {W} semanas com ponto final, interrogação, exclamação, vírgula, dois-pontos e travessão, verbos de dizer e falas contadas.",
+   "weeks": 2,
+   "books": "nível G: Barulho no telhado, Dormir fora de casa",
+   "points": [
+    {
+     "point": "3:end-marks-own-texts",
+     "types": [
+      "G3-767"
+     ],
+     "title": "Uma ideia, uma frase, um ponto",
+     "line": "EF03LP07"
+    },
+    {
+     "point": "3:sentence-types-and-effect",
+     "types": [
+      "G3-443"
+     ],
+     "title": "O mesmo pedido, outro efeito",
+     "line": "EF03LP07 EF15LP12"
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-747"
+     ],
+     "title": "O diálogo usa dois-pontos e travessão",
+     "line": "EF03LP07 EF35LP22"
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "id": "ele-disse-que-conto-o-que",
+     "types": [
+      "G3-664"
+     ],
+     "title": "Ele disse que…: conto o que o outro falou",
+     "line": "EF35LP30 EF35LP22"
+    },
+    {
+     "point": "3:commas-in-lists",
+     "types": [
+      "G3-768"
+     ],
+     "title": "A vírgula na lista",
+     "line": "EF35LP07"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-leio-contos",
+   "slug": "leitura-interpretacao-contos-3-ano",
+   "title": "Leio contos: o que está dito e o que descubro",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Interpretação de texto no 3º ano: contos",
+   "metaDescription": "Interpretação de texto no 3º ano: {L} aulas em {W} semanas com contos, pistas, sentimentos dos personagens, mensagem, palavras novas e diário de um livro inteiro.",
+   "weeks": 3,
+   "books": "nível H: Xadrez na praça, O nome do cachorro, Quem mora na árvore?, Trovão no segundo tempo, O piano da estação, As marcas na porta, Recado da garrafa, Saudade no espaço, A praça de ninguém",
+   "points": [
+    {
+     "point": "3:choose-a-book",
+     "types": [
+      "G3-676"
+     ],
+     "title": "Escolho um livro: capa, quarta capa, primeira página",
+     "line": "EF35LP02 EF35LP21"
+    },
+    {
+     "point": "3:story-evidence",
+     "types": [
+      "G3-738"
+     ],
+     "title": "Está no texto ou eu concluo?",
+     "line": "EF35LP04 EF35LP26"
+    },
+    {
+     "point": "3:characters-actions",
+     "types": [
+      "G3-739"
+     ],
+     "title": "O que sente o personagem, e por que muda",
+     "line": "EF35LP26 EF35LP29"
+    },
+    {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ],
+     "title": "Palavra desconhecida: as pistas estão perto",
+     "line": "EF35LP05"
+    },
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-978"
+     ],
+     "title": "Fábula: o leão e o ratinho",
+     "line": "EF35LP03 EF15LP16"
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-741"
+     ],
+     "title": "Diário de um livro inteiro",
+     "line": "EF35LP02 EF35LP21 EF35LP01"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-carta-diario",
+   "slug": "carta-pessoal-diario-3-ano",
+   "title": "Cartas e diário: conto o que sinto",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Carta pessoal e diário no 3º ano: atividades",
+   "metaDescription": "Carta pessoal e diário no 3º ano: {L} aulas em {W} semanas para ler, sentir a voz de quem escreve, cuidar das partes, escrever para alguém e guardar segredos.",
+   "weeks": 2,
+   "books": "nível I: Os cadernos de Carolina, A carta de Belém",
+   "points": [
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "types": [
+      "G3-779"
+     ],
+     "title": "Leio uma carta e respondo",
+     "line": "EF03LP12 EF03LP13 EF03LP17"
+    },
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "id": "querido-diario",
+     "needs": "pt-literacy-4",
+     "title": "Querido diário",
+     "line": "EF03LP12 EF03LP13 EF03LP17"
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-704"
+     ],
+     "title": "Para quem eu escrevo?",
+     "line": "EF15LP05 EF03LP13"
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-882"
+     ],
+     "title": "O que eu não conto na internet",
+     "line": "EF03CO09 EF15CO09 EF15LP08"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-silaba-tonica",
+   "slug": "silaba-tonica-acentuacao-3-ano",
+   "title": "A sílaba tônica e o acento",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Sílaba tônica no 3º ano: atividades para imprimir",
+   "metaDescription": "Sílaba tônica e acentuação no 3º ano: {L} aulas em {W} semanas com oxítonas, paroxítonas e proparoxítonas, acento agudo e circunflexo, mas e mais, por que e porque.",
+   "weeks": 2,
+   "books": "nível H: Telefone de lata, O vovô canta",
+   "points": [
+    {
+     "point": "3:spell-common-words",
+     "id": "onde-a-voz-e-mais-forte",
+     "needs": "pt-literacy-5",
+     "title": "Onde a voz é mais forte: a sílaba tônica",
+     "line": "EF03LP06"
+    },
+    {
+     "point": "3:words-that-sound-alike",
+     "types": [
+      "G3-771"
+     ],
+     "title": "Pé, chá, você, sofá: acento no fim",
+     "line": "EF03LP04"
+    },
+    {
+     "point": "3:dictation",
+     "id": "ditado-escuto-a-s-laba-forte",
+     "types": [
+      "G3-055"
+     ],
+     "units": {
+      "G3-055": "acentos"
+     },
+     "title": "Ditado: escuto a sílaba forte",
+     "line": "EF03LP04 EF03LP06 EF35LP07"
+    },
+    {
+     "point": "3:homophones",
+     "types": [
+      "G3-062"
+     ],
+     "units": {
+      "G3-062": "mas-mais"
+     },
+     "title": "Mas ou mais? Traz ou atrás?",
+     "line": "EF35LP13 EF35LP07"
+    },
+    {
+     "point": "3:homophones",
+     "id": "por-que-ou-porque",
+     "types": [
+      "G3-062"
+     ],
+     "units": {
+      "G3-062": "por-que-porque"
+     },
+     "title": "Por que ou porque?",
+     "line": "EF35LP13 EF35LP07"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-poemas-cordel",
+   "slug": "poemas-cordel-3-ano-atividades",
+   "title": "Poemas, cordel e palavras que brincam",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Cordel e poemas no 3º ano: atividades",
+   "metaDescription": "Cordel e poemas no 3º ano: {L} aulas em {W} semanas com um poema de Olavo Bilac, sextilha de cordel, provérbios, metáforas e um poema escrito e declamado.",
+   "weeks": 2,
+   "books": "nível I: Cora, doces e versos, O papagaio esperto, Um dia sem mentira",
+   "points": [
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "types": [
+      "G3-755"
+     ],
+     "title": "Um poema que conta: A boneca, de Olavo Bilac",
+     "line": "EF35LP23 EF35LP27 EF35LP21"
+    },
+    {
+     "point": "3:rhyme-scheme-and-sound-devices",
+     "types": [
+      "G3-958"
+     ],
+     "title": "Cordel: a sextilha e a sua rima",
+     "line": "EF03LP27 EF35LP23 EF35LP31"
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ],
+     "title": "Provérbios: o que querem dizer?",
+     "line": "EF35LP27 EF35LP05"
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "id": "metafora-a-lua-e-um-queijo",
+     "types": [
+      "G3-576"
+     ],
+     "title": "Metáfora: a lua é um queijo?",
+     "line": "EF35LP31 EF35LP27"
+    },
+    {
+     "point": "3:write-a-poem",
+     "types": [
+      "G3-756"
+     ],
+     "title": "Meu poema: cinco versos e uma imagem",
+     "line": "EF35LP27 EF35LP31"
+    },
+    {
+     "point": "3:read-aloud-to-an-audience",
+     "types": [
+      "G3-687"
+     ],
+     "title": "Sarau: declamo um poema",
+     "line": "EF35LP28 EF03LP27"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-instrucoes",
+   "slug": "texto-instrucional-receita-3-ano",
+   "title": "Receitas, manuais e regras: o texto que ensina a fazer",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Texto instrucional no 3º ano: receita e manual",
+   "metaDescription": "Texto instrucional no 3º ano: {L} aulas em {W} semanas para ler receitas e manuais, reconhecer o imperativo, escrever instruções claras e testar com um colega.",
+   "weeks": 2,
+   "books": "nível I: Um mapa no prato, O museu do bolso",
+   "points": [
+    {
+     "point": "3:text-purposes",
+     "types": [
+      "G3-673"
+     ],
+     "title": "Contar, informar, ensinar a fazer: que texto é este?",
+     "line": "EF03LP11 EF15LP01"
+    },
+    {
+     "point": "2:steps-in-order",
+     "id": "leio-uma-receita-p-o-de",
+     "types": [
+      "G2-522"
+     ],
+     "title": "Leio uma receita: pão de queijo",
+     "line": "EF03LP11 EF03LP16"
+    },
+    {
+     "point": "3:write-instructions",
+     "types": [
+      "G3-706"
+     ],
+     "title": "Escrevo um manual: vaso de garrafa",
+     "line": "EF03LP14 EF03LP16"
+    },
+    {
+     "point": "3:write-building-instructions",
+     "types": [
+      "G3-204"
+     ],
+     "title": "Desenhos também dão instruções",
+     "line": "EF03LP14 EF03LP16"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-classes",
+   "slug": "substantivo-verbo-adjetivo-3-ano",
+   "title": "Substantivo, verbo e adjetivo em ação",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Substantivo, verbo e adjetivo: atividades 3º ano",
+   "metaDescription": "Substantivo, verbo e adjetivo no 3º ano: {L} aulas em {W} semanas para achar as palavras no texto, dizer quem faz o quê e descrever com precisão objetos e pessoas.",
+   "weeks": 2,
+   "books": "nível H: A lata que voltou, Luzes na janela",
+   "points": [
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-275",
+      "G2-285"
+     ],
+     "title": "Substantivo, verbo, adjetivo: três cores",
+     "line": "EF03LP08 EF03LP09"
+    },
+    {
+     "point": "3:parts-of-speech",
+     "types": [
+      "G3-743"
+     ],
+     "title": "Caça às palavras no texto: A feira de sábado",
+     "line": "EF03LP08 EF03LP09"
+    },
+    {
+     "point": "3:subject",
+     "types": [
+      "G3-661"
+     ],
+     "title": "Quem faz? O que faz? O quê?",
+     "line": "EF03LP08"
+    },
+    {
+     "point": "2:word-classes",
+     "id": "classes-de-palavras-sem-figuras",
+     "types": [
+      "G2-286",
+      "G2-287"
+     ],
+     "title": "Classes de palavras sem figuras",
+     "line": "EF03LP08 EF03LP09"
+    },
+    {
+     "point": "3:describe-an-object",
+     "types": [
+      "G3-705"
+     ],
+     "title": "Achados e perdidos: descrevo um objeto",
+     "line": "EF03LP09 EF35LP08"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-verbos-concordancia",
+   "slug": "verbos-concordancia-plural-3-ano",
+   "title": "O verbo combina, o plural combina",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Verbos e concordância no 3º ano: atividades",
+   "metaDescription": "Verbos e concordância no 3º ano: {L} aulas em {W} semanas com presente, passado e futuro, verbos ser, ter e ir, plural das palavras em -ão e frases que combinam.",
+   "weeks": 2,
+   "books": "nível H: A banana verde, Um peixe deste tamanho, O filhote na praia",
+   "points": [
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-317",
+      "G2-334"
+     ],
+     "title": "Eu canto, nós cantamos: o verbo no presente",
+     "line": "EF35LP07 EF03LP08"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "o-verbo-dentro-da-frase",
+     "types": [
+      "G2-335",
+      "G2-336",
+      "G2-337"
+     ],
+     "title": "O verbo dentro da frase",
+     "line": "EF35LP07 EF03LP08"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "acho-o-verbo-e-o-seu",
+     "types": [
+      "G2-338"
+     ],
+     "title": "Acho o verbo e o seu nome",
+     "line": "EF03LP08"
+    },
+    {
+     "point": "3:past-tense-verbs",
+     "types": [
+      "G3-261"
+     ],
+     "title": "Ontem, hoje, amanhã: quando acontece?",
+     "line": "EF03LP08 EF35LP08"
+    },
+    {
+     "point": "3:subject-verb-agreement",
+     "types": [
+      "G3-061"
+     ],
+     "units": {
+      "G3-061": "base"
+     },
+     "title": "O verbo combina com quem faz",
+     "line": "EF35LP07"
+    },
+    {
+     "point": "3:endings-that-agree",
+     "types": [
+      "G3-452"
+     ],
+     "title": "O grupo inteiro combina: as casas amarelas",
+     "line": "EF35LP07"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "p-o-m-o-avi-o",
+     "types": [
+      "G2-315",
+      "G2-324",
+      "G2-325",
+      "G2-326",
+      "G2-327",
+      "G2-328"
+     ],
+     "units": {
+      "G2-315": "plural-ao",
+      "G2-324": "plural-ao",
+      "G2-325": "plural-ao",
+      "G2-326": "plural-ao",
+      "G2-327": "plural-ao",
+      "G2-328": "plural-ao"
+     },
+     "title": "Pão, mão, avião: três plurais de -ão",
+     "line": "EF35LP07 EF35LP13"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-palavras",
+   "slug": "prefixos-sufixos-dicionario-3-ano",
+   "title": "Palavras por dentro: prefixo, sufixo, dicionário",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Prefixos e sufixos no 3º ano: atividades",
+   "metaDescription": "Prefixos, sufixos e dicionário no 3º ano: {L} aulas em {W} semanas para descobrir o sentido pelas partes, formar palavras novas e procurar palavras depressa.",
+   "weeks": 2,
+   "books": "nível I: O caçador de palavras",
+   "points": [
+    {
+     "point": "3:prefix-stem-suffix",
+     "types": [
+      "G3-450"
+     ],
+     "title": "Prefixo, raiz, sufixo: monto e desmonto",
+     "line": "EF03LP10"
+    },
+    {
+     "point": "3:person-words",
+     "types": [
+      "G3-398"
+     ],
+     "title": "Quem faz? Padeiro, pintora, dentista",
+     "line": "EF03LP10"
+    },
+    {
+     "point": "3:root-words-in-context",
+     "types": [
+      "G3-399"
+     ],
+     "title": "Família de palavras nas frases",
+     "line": "EF03LP10"
+    },
+    {
+     "point": "2:prefixes",
+     "id": "prefixos-re-pre-e-sub",
+     "types": [
+      "G2-376"
+     ],
+     "title": "Prefixos re-, pre- e sub-",
+     "line": "EF03LP10"
+    },
+    {
+     "point": "3:abc-order-third-letter",
+     "types": [
+      "G3-972"
+     ],
+     "title": "Ordem alfabética até a terceira letra",
+     "line": "EF35LP12"
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-665"
+     ],
+     "title": "Consulto o dicionário",
+     "line": "EF35LP12"
+    },
+    {
+     "point": "3:word-fields",
+     "types": [
+      "G3-397"
+     ],
+     "title": "Campo semântico: palavras vizinhas",
+     "line": "EF35LP05 EF35LP06"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-pronomes-variedades",
+   "slug": "pronomes-coesao-variacao-linguistica-3-ano",
+   "title": "Sem repetir, e do jeito de cada lugar",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Pronomes e variação linguística no 3º ano",
+   "metaDescription": "Pronomes e variação linguística no 3º ano: {L} aulas em {W} semanas para não repetir palavras, ligar ideias e respeitar os muitos jeitos de falar do Brasil.",
+   "weeks": 3,
+   "books": "nível I: A cidade sem placas, A ponte das duas vilas",
+   "points": [
+    {
+     "point": "2:pronouns",
+     "types": [
+      "G2-353",
+      "G2-355"
+     ],
+     "title": "Quem é “ele”? O pronome no lugar do nome",
+     "line": "EF35LP14 EF35LP06"
+    },
+    {
+     "point": "2:pronouns",
+     "id": "dele-dela-deles-delas",
+     "types": [
+      "G2-354"
+     ],
+     "title": "Dele, dela, deles, delas",
+     "line": "EF35LP14 EF35LP06"
+    },
+    {
+     "point": "3:who-is-it-chain",
+     "types": [
+      "G3-053"
+     ],
+     "title": "A corrente: quantos nomes para a mesma pessoa?",
+     "line": "EF35LP06 EF35LP08 EF35LP14"
+    },
+    {
+     "point": "3:joining-words",
+     "types": [
+      "G3-971"
+     ],
+     "title": "Ligo as ideias: e, mas, porque, quando, por isso",
+     "line": "EF35LP08"
+    },
+    {
+     "point": "3:dialect-colloquial-standard",
+     "types": [
+      "G3-262"
+     ],
+     "title": "Um nome aqui, outro nome lá",
+     "line": "EF35LP11"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-lendas-teatro",
+   "slug": "lendas-contos-populares-teatro-3-ano",
+   "title": "Lendas, narradores e teatro",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Lendas e teatro no 3º ano: atividades",
+   "metaDescription": "Lendas, contos populares e teatro no 3º ano: {L} aulas em {W} semanas para comparar tipos de história, descobrir quem narra, ler um texto dramático e encenar.",
+   "weeks": 2,
+   "books": "nível H: O dragão tira férias, A estátua espirrou · nível I: O jarro rachado, O preço do cheiro",
+   "points": [
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "title": "Lenda, fábula ou conto?",
+     "line": "EF35LP21 EF15LP16 EF35LP26"
+    },
+    {
+     "point": "3:point-of-view",
+     "types": [
+      "G3-574"
+     ],
+     "title": "Quem conta a história: eu ou ele?",
+     "line": "EF35LP29 EF35LP26"
+    },
+    {
+     "point": "3:chapters-scenes-stanzas",
+     "types": [
+      "G3-684"
+     ],
+     "title": "Conto, poema ou peça de teatro?",
+     "line": "EF35LP24 EF35LP23"
+    },
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "title": "Uma peça curta: a sopa que ninguém fez",
+     "line": "EF35LP24 EF15LP12"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-pesquisa",
+   "slug": "pesquisa-texto-expositivo-seminario-3-ano",
+   "title": "Pesquiso, escrevo e apresento",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Pesquisa e apresentação no 3º ano: atividades",
+   "metaDescription": "Pesquisa no 3º ano: {L} aulas em {W} semanas com fontes, palavras-chave, ideia central, tabela, parágrafos e apresentação oral sobre animais do Brasil para a turma.",
+   "weeks": 3,
+   "books": "nível I: Bertha e as rãs, Uma casa no gelo, Caça-asteroides",
+   "points": [
+    {
+     "point": "3:information-sources",
+     "types": [
+      "G3-674"
+     ],
+     "title": "Onde procuro? Livro, site, pessoa",
+     "line": "EF35LP17"
+    },
+    {
+     "point": "3:answer-with-evidence",
+     "types": [
+      "G3-760"
+     ],
+     "title": "O joão-de-barro: um pássaro que constrói",
+     "line": "EF03LP24 EF15LP03"
+    },
+    {
+     "point": "3:mark-key-words",
+     "types": [
+      "G3-671"
+     ],
+     "title": "Sublinho só o importante",
+     "line": "EF35LP03 EF35LP17"
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "title": "A ideia central de cada parágrafo",
+     "line": "EF35LP03 EF03LP24"
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "types": [
+      "G3-765"
+     ],
+     "title": "Uma tabela conta a história: quantos micos?",
+     "line": "EF03LP25 EF03LP26"
+    },
+    {
+     "point": "3:write-a-fact-text",
+     "types": [
+      "G3-766"
+     ],
+     "title": "Escrevo um texto que informa",
+     "line": "EF03LP25 EF35LP09"
+    },
+    {
+     "point": "3:paragraphs",
+     "types": [
+      "G3-004"
+     ],
+     "title": "Parágrafo: cada ideia no seu lugar",
+     "line": "EF35LP09"
+    },
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-776"
+     ],
+     "title": "Apresento a minha pesquisa: roteiro e retorno",
+     "line": "EF35LP20 EF35LP18"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-midia",
+   "slug": "noticia-carta-do-leitor-anuncio-3-ano",
+   "title": "Notícia, carta do leitor e anúncio",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Notícia e carta do leitor no 3º ano: atividades",
+   "metaDescription": "Notícia, carta do leitor, anúncio e telejornal no 3º ano: {L} aulas em {W} semanas para ler com olhos abertos, dar opinião e produzir para a comunidade.",
+   "weeks": 3,
+   "books": "nível I: O jornal de amanhã, A greve dos sapatos",
+   "points": [
+    {
+     "point": "3:write-a-report",
+     "types": [
+      "G3-703"
+     ],
+     "title": "Manchete, lide e corpo da notícia",
+     "line": "EF35LP16 EF03LP18"
+    },
+    {
+     "point": "3:story-report-opinion",
+     "types": [
+      "G3-456"
+     ],
+     "title": "Fato ou opinião?",
+     "line": "EF35LP15 EF03LP18"
+    },
+    {
+     "point": "3:check-sources",
+     "types": [
+      "G3-468"
+     ],
+     "title": "Notícia, anúncio ou boato?",
+     "line": "EF35LP17 EF15LP01"
+    },
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "id": "carta-do-leitor-e-carta-de",
+     "needs": "pt-literacy-6",
+     "title": "Carta do leitor e carta de reclamação",
+     "line": "EF03LP18 EF03LP20 EF03LP23 EF35LP16"
+    },
+    {
+     "point": "3:audience-purpose-message",
+     "types": [
+      "G3-946"
+     ],
+     "title": "O que o anúncio quer de mim?",
+     "line": "EF03LP19"
+    },
+    {
+     "point": "3:health-message",
+     "types": [
+      "G3-812"
+     ],
+     "title": "Nosso anúncio: uma campanha para o bairro",
+     "line": "EF03LP21 EF03LP19"
+    },
+    {
+     "point": "3:news-five-questions",
+     "id": "telejornal-da-turma-do-roteiro-a",
+     "needs": "pt-literacy-7",
+     "title": "Telejornal da turma: do roteiro à câmera",
+     "line": "EF03LP22 EF35LP20"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-escrevo-conto",
+   "slug": "producao-de-texto-narrativa-3-ano",
+   "title": "Escrevo um conto com problema e diálogo",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Produção de texto no 3º ano: narrativa",
+   "metaDescription": "Produção de texto narrativo no 3º ano: {L} aulas em {W} semanas para planejar, abrir bem, descrever o lugar, escrever diálogos, fechar a história e revisar.",
+   "weeks": 3,
+   "books": "nível I: A menina dos porquês, A ilha dos perdidos, O navio que virou casa, O livro sem fim",
+   "points": [
+    {
+     "point": "3:plan-a-story",
+     "types": [
+      "G3-698"
+     ],
+     "title": "Planejamos juntos: um problema e uma saída",
+     "line": "EF15LP05 EF35LP25"
+    },
+    {
+     "point": "3:story-opening",
+     "types": [
+      "G3-744"
+     ],
+     "title": "Um começo que prende",
+     "line": "EF35LP25 EF35LP29"
+    },
+    {
+     "point": "3:describe-the-setting",
+     "types": [
+      "G3-745"
+     ],
+     "title": "O lugar com os cinco sentidos",
+     "line": "EF35LP25"
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "types": [
+      "G3-746"
+     ],
+     "title": "Palavras que fazem a história andar",
+     "line": "EF35LP25 EF35LP08"
+    },
+    {
+     "point": "3:write-story-from-plan",
+     "types": [
+      "G3-748"
+     ],
+     "title": "Do plano ao conto",
+     "line": "EF35LP25 EF35LP22 EF35LP30"
+    },
+    {
+     "point": "3:story-endings",
+     "types": [
+      "G3-837"
+     ],
+     "title": "Um fim que fecha a história",
+     "line": "EF35LP25 EF35LP29"
+    },
+    {
+     "point": "3:revise-a-story",
+     "types": [
+      "G3-749"
+     ],
+     "title": "Acrescento, corto, troco",
+     "line": "EF15LP06 EF35LP07"
+    }
+   ]
+  },
+  {
+   "id": "pt3-lin-leitores",
+   "slug": "quadrinhos-resenha-leitura-3-ano",
+   "title": "Quadrinhos, resenha e balanço do ano",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Quadrinhos e resenha no 3º ano: atividades",
+   "metaDescription": "Quadrinhos, resenha e leitura em voz alta no 3º ano: {L} aulas em {W} semanas para ler tirinhas, recomendar livros, digitar o melhor texto e olhar o caminho.",
+   "weeks": 3,
+   "books": "nível I: A loja de sons, A abóbora gigante, Quem acende a luz?, Quatro anos-novos, O homem do 14-Bis, Enedina, engenheira, Chiquinha abre alas",
+   "points": [
+    {
+     "point": "3:comics-and-picture-books",
+     "types": [
+      "G3-758"
+     ],
+     "title": "Leio quadrinhos: balões, sons, movimento",
+     "line": "EF15LP14 EF15LP18"
+    },
+    {
+     "point": "3:book-review",
+     "types": [
+      "G3-780"
+     ],
+     "title": "Recomendo um livro: a minha resenha",
+     "line": "EF35LP02 EF35LP08"
+    },
+    {
+     "point": "3:story-discussion",
+     "types": [
+      "G3-678"
+     ],
+     "title": "Clube do livro: conversa sobre a história",
+     "line": "EF35LP02 EF15LP11"
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "types": [
+      "G3-737"
+     ],
+     "title": "Leio em voz alta para outra turma",
+     "line": "EF35LP01 EF35LP28"
+    },
+    {
+     "point": "3:write-on-a-computer",
+     "types": [
+      "G3-781"
+     ],
+     "title": "Digito e ilustro o meu melhor texto",
+     "line": "EF15LP08 EF15LP07"
+    },
+    {
+     "point": "3:reflect-on-learning",
+     "types": [
+      "G3-690"
+     ],
+     "title": "Meu caminho de leitor e de autor",
+     "line": "EF15LP13 EF35LP02"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "pt3-lin-retomada",
+   "pt3-lin-roda",
+   "pt3-lin-dialogo",
+   "pt3-lin-leio-contos",
+   "pt3-lin-carta-diario",
+   "pt3-lin-silaba-tonica",
+   "pt3-lin-poemas-cordel",
+   "pt3-lin-instrucoes",
+   "pt3-lin-classes",
+   "pt3-lin-verbos-concordancia",
+   "pt3-lin-palavras",
+   "pt3-lin-pronomes-variedades",
+   "pt3-lin-lendas-teatro",
+   "pt3-lin-pesquisa",
+   "pt3-lin-midia",
+   "pt3-lin-escrevo-conto",
+   "pt3-lin-leitores"
+  ]
+ }
+}

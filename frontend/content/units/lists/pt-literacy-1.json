@@ -1,0 +1,1484 @@
+{
+ "$comment": "1º ano, Língua Portuguesa: the Brazilian year authored 2026-12-28 on BNCC, Língua Portuguesa, EF01, EF12, EF15. See docs/daily-teaching-system/year/YEAR-ADAPT.pt.literacy.md. \"units\" names the unit of a type that has one page set per unit (type G1-051, unit \"m-l\"): the builder turns it into \"prefer\" slugs. \"books\" names the livrinhos of the unit. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "pt1-lin-primeiros-dias",
+   "slug": "meu-nome-primeiros-dias-1-ano",
+   "title": "Meu nome e a minha turma: os primeiros dias",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Nome próprio no 1º ano: plano de aula e atividades",
+   "metaDescription": "Primeiros dias do 1º ano: {L} aulas com atividades para imprimir em uma semana, para escrever o nome, combinar as regras da fala e segurar bem o lápis.",
+   "weeks": 1,
+   "books": "para ouvir, lidos pela professora ou pelo professor: Oi, oi!, Alô, alô!",
+   "points": [
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-882"
+     ],
+     "title": "Escrevo meu nome e marco o que é meu",
+     "line": "EF01LP11 EF01LP02"
+    },
+    {
+     "point": "1:talk-rules",
+     "types": [
+      "G1-679"
+     ],
+     "title": "Nossas regras para falar e escutar",
+     "line": "EF01LP21 EF15LP11"
+    },
+    {
+     "point": "1:sit-and-hold-the-pencil",
+     "types": [
+      "G1-964"
+     ],
+     "title": "Eu me sento bem e seguro o lápis",
+     "line": "EF01LP11"
+    },
+    {
+     "point": "1:pictures-numbers-letters",
+     "types": [
+      "G1-963"
+     ],
+     "title": "É desenho, número ou letra?",
+     "line": "EF01LP04"
+    },
+    {
+     "point": "K:left-to-right",
+     "types": [
+      "K-667"
+     ],
+     "title": "Da esquerda para a direita, de cima para baixo",
+     "line": "EF01LP01"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-vogais",
+   "slug": "vogais-a-e-i-o-u-1-ano-atividades",
+   "title": "As vogais: A, E, I, O, U",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Vogais no 1º ano: atividades para imprimir",
+   "metaDescription": "Vogais no 1º ano: {L} aulas com atividades em {W} semanas para ouvir, reconhecer, traçar e ler A, E, I, O, U e os encontros AI, EI, OI, EU em letra bastão.",
+   "weeks": 2,
+   "books": "para ouvir (a etapa 1 ainda não tem livrinho): Miau!",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "vogais"
+     },
+     "title": "A, E, I, O, U: abelha, escova, igreja, ovo, uva",
+     "line": "EF01LP08 EF01LP07 EF01LP10"
+    },
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-257",
+      "K-282"
+     ],
+     "title": "Traço as vogais em letra bastão",
+     "line": "EF01LP11"
+    },
+    {
+     "point": "1:handwriting-start-and-line",
+     "types": [
+      "G1-731"
+     ],
+     "title": "Começo no ponto e sigo a seta",
+     "line": "EF01LP11"
+    },
+    {
+     "point": "K:vowels-consonants",
+     "types": [
+      "K-533"
+     ],
+     "title": "Pinto as vogais",
+     "line": "EF01LP04 EF01LP10"
+    },
+    {
+     "point": "1:syllable-vowel",
+     "types": [
+      "G1-329"
+     ],
+     "title": "Que vogal você ouve na sílaba?",
+     "line": "EF01LP08 EF01LP13"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "leio-duas-vogais-juntas-ai-ei",
+     "types": [
+      "G1-052"
+     ],
+     "units": {
+      "G1-052": "vogais"
+     },
+     "title": "Leio duas vogais juntas: AI, EI, OI, EU",
+     "line": "EF01LP08 EF12LP01"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-m-l-p-v",
+   "slug": "letras-m-l-p-v-familias-silabicas-1-ano",
+   "title": "M, L, P, V: minhas primeiras palavras",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Sílabas com M, L, P e V: atividades para o 1º ano",
+   "metaDescription": "M, L, P e V no 1º ano: {L} aulas em {W} semanas para juntar som e letra, ler as primeiras sílabas, palavras e livrinhos em letra bastão e escrever.",
+   "weeks": 3,
+   "books": "etapa 2: Eu leio!, A lama, Miau!, Alô, alô!, Oi, oi!, A mala e a mula · etapa 3: O ovo, Uma luva, Pula, pula!, Uma uva pula, Lava o pé, Pavê de lama",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "m-e-l-mala-lua",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "m-l"
+     },
+     "title": "M e L: mala, lua",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-683"
+     ],
+     "title": "Do som à sílaba: MMM…A, MA",
+     "line": "EF01LP08 EF12LP01"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "p-e-v-pipa-vela",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "p-v"
+     },
+     "title": "P e V: pipa, vela",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "fam-lias-silabicas-ma-la-pa",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "units": {
+      "G1-306": "m-l-p-v",
+      "G1-330": "m-l-p-v"
+     },
+     "title": "Famílias silábicas: MA, LA, PA, VA",
+     "line": "EF12LP01 EF01LP08"
+    },
+    {
+     "point": "1:flash-words",
+     "types": [
+      "G1-967"
+     ],
+     "title": "Palavras que eu já conheço: UM, NÃO, COM, DE",
+     "line": "EF12LP01"
+    },
+    {
+     "point": "1:phoneme-boxes",
+     "types": [
+      "G1-312"
+     ],
+     "title": "Uma casinha para cada som",
+     "line": "EF01LP05 EF01LP07"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-2-3"
+     },
+     "title": "Meus primeiros livrinhos: etapas 2 e 3",
+     "line": "EF01LP08 EF12LP01 EF15LP03"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-parlendas-cantigas",
+   "slug": "parlendas-cantigas-quadrinhas-1-ano",
+   "title": "Parlendas, cantigas e quadrinhas",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Parlendas e cantigas no 1º ano: sequência didática",
+   "metaDescription": "Parlendas, cantigas e quadrinhas no 1º ano: {L} aulas em uma semana para recitar, achar rimas, completar versos e montar o caderno de textos da turma.",
+   "weeks": 1,
+   "books": "para ouvir e repetir em coro: É doce?, Sou grande?",
+   "points": [
+    {
+     "point": "1:rhyming",
+     "types": [
+      "G1-736"
+     ],
+     "title": "A barata diz que tem: canto e leio",
+     "line": "EF01LP16 EF12LP07 EF01LP13"
+    },
+    {
+     "point": "1:rhyming",
+     "id": "palavras-que-rimam-circulo-e-separo",
+     "types": [
+      "G1-309",
+      "G1-343"
+     ],
+     "title": "Palavras que rimam: circulo e separo",
+     "line": "EF01LP13"
+    },
+    {
+     "point": "1:rhyming",
+     "id": "complete-os-versos-com-a-rima",
+     "types": [
+      "G1-344"
+     ],
+     "title": "Complete os versos com a rima",
+     "line": "EF01LP13 EF12LP07"
+    },
+    {
+     "point": "1:counting-out-rhymes",
+     "types": [
+      "G1-002"
+     ],
+     "title": "Quem começa? Parlendas de escolher",
+     "line": "EF01LP18 EF01LP19 EF12LP05"
+    },
+    {
+     "point": "1:rhyming",
+     "id": "invento-as-minhas-rimas",
+     "types": [
+      "G1-346"
+     ],
+     "title": "Invento as minhas rimas",
+     "line": "EF01LP18 EF12LP05"
+    },
+    {
+     "point": "1:recite-poem",
+     "types": [
+      "G1-692"
+     ],
+     "title": "Digo de cor: Batatinha quando nasce",
+     "line": "EF01LP19 EF12LP18"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-t-n-b-s",
+   "slug": "letras-t-n-b-s-silabas-1-ano",
+   "title": "T, N, B, S: leio palavras novas",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Sílabas com T, N, B e S: atividades para o 1º ano",
+   "metaDescription": "T, N, B e S no 1º ano: {L} aulas em {W} semanas com som, letra e sílaba, ditado, casinhas de sons, espaços entre palavras e livrinhos para ler sozinho.",
+   "weeks": 3,
+   "books": "etapa 4: O tapete, A panela mia, O navio de Noé, A moto da tia, Nina, a piloto, O mato tem pé · etapa 5: A bota pula, Boa noite!, A boia, O boné do vovô, O sino do sapo, Sim ou não? · nível A: Na feira, Cadê a meia?",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "t-e-n-tatu-navio",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "t-n"
+     },
+     "title": "T e N: tatu, navio",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "b-e-s-bola-sapo",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "b-s"
+     },
+     "title": "B e S: bola, sapo",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "fam-lias-silabicas-ta-na-ba",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "units": {
+      "G1-306": "t-n-b-s",
+      "G1-330": "t-n-b-s"
+     },
+     "title": "Famílias silábicas: TA, NA, BA, SA",
+     "line": "EF12LP01 EF01LP08"
+    },
+    {
+     "point": "K:cvc-build",
+     "types": [
+      "K-231",
+      "K-224"
+     ],
+     "title": "Monto a palavra e acho a letra que falta",
+     "line": "EF01LP02 EF01LP08"
+    },
+    {
+     "point": "1:sound-dictation",
+     "types": [
+      "G1-163"
+     ],
+     "title": "Ditado de sílabas e palavras",
+     "line": "EF01LP02 EF01LP08"
+    },
+    {
+     "point": "1:finger-spaces-neat-printing",
+     "types": [
+      "G1-903"
+     ],
+     "title": "Um dedo entre uma palavra e outra",
+     "line": "EF01LP12"
+    },
+    {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-318",
+      "K-330"
+     ],
+     "title": "Ouço e escrevo som por som",
+     "line": "EF01LP07 EF01LP08"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "meus-livrinhos-etapas-4-e-5",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-4-5"
+     },
+     "title": "Meus livrinhos: etapas 4 e 5",
+     "line": "EF01LP08 EF12LP01 EF15LP03"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-listas-avisos-bilhetes",
+   "slug": "listas-avisos-bilhetes-1-ano",
+   "title": "Listas, avisos e bilhetes: escrever serve para quê?",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Lista, aviso e bilhete no 1º ano: sequência didática",
+   "metaDescription": "Listas, avisos, bilhetes e cartazes no 1º ano: {L} aulas em {W} semanas para entender para que servem, ler com a turma e escrever para alguém de verdade.",
+   "weeks": 2,
+   "books": "nível A: Vou de bota?, Quem come?, Vou à lua",
+   "points": [
+    {
+     "point": "1:writing-tells-something",
+     "types": [
+      "G1-970"
+     ],
+     "title": "Placas, cartazes e avisos da escola",
+     "line": "EF12LP10 EF15LP01 EF01LP05"
+    },
+    {
+     "point": "1:list-and-note",
+     "types": [
+      "G1-741"
+     ],
+     "title": "Minha lista e o meu bilhete",
+     "line": "EF01LP17 EF01LP20 EF12LP06"
+    },
+    {
+     "point": "1:info-text-key-details",
+     "types": [
+      "G1-575"
+     ],
+     "title": "Leio um convite e um calendário",
+     "line": "EF12LP04 EF15LP03 EF01LP20"
+    },
+    {
+     "point": "1:ask-to-clear-it-up",
+     "types": [
+      "G1-795"
+     ],
+     "title": "Não entendi: pode repetir?",
+     "line": "EF15LP10 EF15LP11"
+    },
+    {
+     "point": "1:describe-with-a-drawing",
+     "types": [
+      "G1-798"
+     ],
+     "title": "Desenho com legendas: minha escola",
+     "line": "EF01LP17 EF01LP20 EF01LP22"
+    },
+    {
+     "point": "1:book-talk",
+     "types": [
+      "G1-733"
+     ],
+     "title": "Conversa sobre o livro: antes, durante, depois",
+     "line": "EF15LP02 EF15LP10 EF15LP11"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-d-f-r",
+   "slug": "letras-d-f-r-silabas-1-ano",
+   "title": "D, F, R: dedo, foca, rato, arara",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Sílabas com D, F e R: atividades para o 1º ano",
+   "metaDescription": "D, F e R no 1º ano: {L} aulas em {W} semanas, com o R forte de rato e o R fraco de arara, ditado, leitura de palavras e livrinhos em letra bastão.",
+   "weeks": 2,
+   "books": "etapa 6: A foto, Que medo!, O dodói, A fila, O pedido da fada, Bolo de fubá · etapa 7: A arara fala, O robô de Rui, Na rede, Rema, rema!, Um furo no muro, O touro na rua · nível A: Bom dia!, Minha salada, Minha banda",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "d-e-f-dado-foca",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "d-f"
+     },
+     "title": "D e F: dado, foca",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "r-rato-e-arara",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "r"
+     },
+     "title": "R: rato e arara",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "fam-lias-silabicas-da-fa-ra",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "units": {
+      "G1-306": "d-f-r",
+      "G1-330": "d-f-r"
+     },
+     "title": "Famílias silábicas: DA, FA, RA",
+     "line": "EF12LP01 EF01LP08"
+    },
+    {
+     "point": "1:similar-sounds",
+     "types": [
+      "G1-699"
+     ],
+     "title": "P ou B? T ou D? F ou V?",
+     "line": "EF01LP07 EF01LP08"
+    },
+    {
+     "point": "1:spell-picture-words",
+     "types": [
+      "G1-723"
+     ],
+     "title": "Escrevo a palavra que ouço",
+     "line": "EF01LP02 EF01LP03"
+    },
+    {
+     "point": "1:follow-oral-instructions",
+     "types": [
+      "G1-738"
+     ],
+     "title": "Faça o que eu digo: dois e três passos",
+     "line": "EF01CO02 EF15LP10"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "meus-livrinhos-etapas-6-e-7",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-6-7"
+     },
+     "title": "Meus livrinhos: etapas 6 e 7",
+     "line": "EF01LP08 EF12LP01 EF15LP03"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-contos-escuto",
+   "slug": "contos-reconto-personagens-1-ano",
+   "title": "Contos: escuto, comento e reconto",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Contos e reconto no 1º ano: sequência didática",
+   "metaDescription": "Contos no 1º ano: {L} aulas em {W} semanas para escutar, achar personagens e lugares, ordenar os fatos, recontar e escrever o reconto com ajuda da turma.",
+   "weeks": 2,
+   "books": "para ouvir: Quem entra na água?, Dia de chuva",
+   "points": [
+    {
+     "point": "1:key-details-read-aloud",
+     "types": [
+      "G1-796"
+     ],
+     "title": "Escuto e respondo: A cabra e as abóboras",
+     "line": "EF15LP03 EF01LP26"
+    },
+    {
+     "point": "1:characters-setting-events",
+     "types": [
+      "G1-734"
+     ],
+     "title": "Quem aparece? Onde acontece? Quando?",
+     "line": "EF01LP26"
+    },
+    {
+     "point": "1:story-sequencing",
+     "types": [
+      "G1-400",
+      "G1-401",
+      "G1-402"
+     ],
+     "title": "Ordeno a história: começo, meio e fim",
+     "line": "EF01LP26 EF15LP18"
+    },
+    {
+     "point": "1:retell-and-lesson",
+     "types": [
+      "G1-581"
+     ],
+     "title": "A lebre e a tartaruga: reconto e o que ensina",
+     "line": "EF01LP25 EF15LP19"
+    },
+    {
+     "point": "1:connections-and-comments",
+     "types": [
+      "G1-886"
+     ],
+     "title": "Parece comigo, parece com outra história",
+     "line": "EF15LP02 EF15LP15"
+    },
+    {
+     "point": "1:show-and-tell",
+     "types": [
+      "G1-737"
+     ],
+     "title": "Mostro e conto: um objeto meu",
+     "line": "EF15LP09 EF15LP13"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-c-g-j-x-z",
+   "slug": "silabas-ca-co-cu-ga-go-gu-j-x-z",
+   "title": "CA, CO, CU, GA, GO, GU e J, X, Z",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "CA CO CU, GA GO GU, J, X, Z: atividades 1º ano",
+   "metaDescription": "CA, CO, CU, GA, GO, GU e J, X, Z no 1º ano: {L} aulas em {W} semanas com sílabas, tapetes de leitura, separação de palavras, ditado e livrinhos.",
+   "weeks": 3,
+   "books": "etapa 8: Cadê o gato?, A goiaba, O bigode, A cama do macaco, O cavalo de Caio, A boneca no lago · etapa 9: Não é lixo!, O rei abacaxi, É noite, O beijo do peixe, Zero a zero, A jaca · nível B: Hoje tem festa!, Cadê o mosquito?, Minha bicicleta",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "ca-co-cu-e-ga-go",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "ca-co-cu-ga-go-gu"
+     },
+     "title": "CA, CO, CU e GA, GO, GU: cama, gato",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "j-x-z-janela-peixe-zebu",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "j-x-z"
+     },
+     "title": "J, X, Z: janela, peixe, zebu",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "fam-lias-silabicas-ca-ga-ja",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "units": {
+      "G1-306": "c-g-j",
+      "G1-330": "c-g-j"
+     },
+     "title": "Famílias silábicas: CA, GA, JA, XA, ZA",
+     "line": "EF12LP01 EF01LP08"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "junto-s-labas-pinto-e-acho",
+     "types": [
+      "G1-331",
+      "G1-332",
+      "G1-334"
+     ],
+     "title": "Junto sílabas, pinto e acho a figura",
+     "line": "EF12LP01 EF01LP08"
+    },
+    {
+     "point": "1:syllables-split",
+     "types": [
+      "G1-305",
+      "G1-313"
+     ],
+     "title": "Separo palavras em sílabas",
+     "line": "EF01LP06"
+    },
+    {
+     "point": "1:dictation",
+     "types": [
+      "G1-053"
+     ],
+     "units": {
+      "G1-053": "c-g-j-x"
+     },
+     "title": "Ditado: C, G, J e X",
+     "line": "EF01LP02 EF01LP03"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "meus-livrinhos-etapas-8-e-9",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-8-9"
+     },
+     "title": "Meus livrinhos: etapas 8 e 9",
+     "line": "EF01LP08 EF12LP01 EF15LP03"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-festa-convite",
+   "slug": "convite-festa-junina-receita-1-ano",
+   "title": "Vai ter festa! Convite, programa e receita",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Convite e receita no 1º ano: festa da escola",
+   "metaDescription": "Convite, programa, receita e recado no 1º ano: {L} aulas em uma semana para ler, organizar e escrever tudo o que uma festa da turma precisa, juntos.",
+   "weeks": 1,
+   "books": "nível B: Vem, formiga!, O balde",
+   "points": [
+    {
+     "point": "1:spring-party-programme",
+     "types": [
+      "G1-007"
+     ],
+     "title": "Cartaz e programa da nossa festa",
+     "line": "EF01LP17 EF01LP20"
+    },
+    {
+     "point": "1:greeting-card",
+     "types": [
+      "G1-006"
+     ],
+     "title": "Convite dobrado para a família",
+     "line": "EF01LP17 EF12LP06"
+    },
+    {
+     "point": "1:read-picture-instructions",
+     "types": [
+      "G1-749"
+     ],
+     "title": "Leio uma receita: espetinho de frutas",
+     "line": "EF12LP04 EF15LP03"
+    },
+    {
+     "point": "1:class-how-to-book",
+     "types": [
+      "G1-800"
+     ],
+     "title": "Nosso livro de instruções",
+     "line": "EF01LP17 EF01LP20 EF12LP04"
+    },
+    {
+     "point": "1:read-and-follow",
+     "types": [
+      "G1-242",
+      "G1-251",
+      "G1-252"
+     ],
+     "title": "Leio e pinto",
+     "line": "EF12LP17 EF15LP03"
+    },
+    {
+     "point": "1:revise-and-edit-checklist",
+     "types": [
+      "G1-742"
+     ],
+     "title": "Leio em voz alta e completo",
+     "line": "EF15LP06 EF15LP05"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-letra-imprensa",
+   "slug": "letra-imprensa-minuscula-silabas-1-ano",
+   "title": "Letra pequena e sílabas que fecham: as, sol, mar",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Letra de imprensa minúscula no 1º ano: atividades",
+   "metaDescription": "Da letra bastão à letra de imprensa minúscula no 1º ano: {L} aulas em {W} semanas, com sílabas fechadas em S, L, R e Z, leitura, cópia e livrinhos.",
+   "weeks": 2,
+   "books": "etapa 10: O castelo de Artur, A lesma vai à festa, Que calor!, O farol, O lápis azul, O risco · nível B: Ele voa!, Já é dia!, Que peixe!, Para a mamãe",
+   "points": [
+    {
+     "point": "K:letter-case",
+     "types": [
+      "K-115"
+     ],
+     "title": "Uma palavra, três letras: bastão, imprensa, cursiva",
+     "line": "EF01LP11"
+    },
+    {
+     "point": "1:print-every-letter",
+     "types": [
+      "G1-779"
+     ],
+     "title": "Letra de imprensa: começo e linha",
+     "line": "EF01LP11"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "s-labas-fechadas-festa-sol-mar",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "as-sol-mar-luz"
+     },
+     "title": "Sílabas fechadas: festa, sol, mar, luz",
+     "line": "EF01LP08"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "leio-em-letra-de-imprensa",
+     "types": [
+      "G1-052"
+     ],
+     "units": {
+      "G1-052": "minuscula"
+     },
+     "title": "Leio em letra de imprensa",
+     "line": "EF12LP01 EF01LP11"
+    },
+    {
+     "point": "1:cloze",
+     "types": [
+      "G1-350",
+      "G1-366"
+     ],
+     "title": "Completo a frase com a palavra certa",
+     "line": "EF15LP18 EF12LP01"
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "escrevo-a-palavra-letra-por-letra",
+     "types": [
+      "G1-301",
+      "G1-303"
+     ],
+     "title": "Escrevo a palavra letra por letra",
+     "line": "EF01LP02"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "meus-livrinhos-etapa-10",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-10"
+     },
+     "title": "Meus livrinhos: etapa 10",
+     "line": "EF01LP08 EF12LP01 EF15LP03"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-adivinhas-trava-linguas",
+   "slug": "adivinhas-trava-linguas-folclore-1-ano",
+   "title": "Adivinhas, trava-línguas e versos do povo",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Folclore no 1º ano: adivinhas e trava-línguas",
+   "metaDescription": "Folclore no 1º ano: {L} aulas em {W} semanas com adivinhas, trava-línguas e contos do povo para escutar, recitar, brincar com sons e registrar.",
+   "weeks": 2,
+   "books": "nível B: O pato e o lago, Este chapéu · nível C: O mar da formiga, E agora, onça?",
+   "points": [
+    {
+     "point": "1:riddles",
+     "types": [
+      "G1-003"
+     ],
+     "title": "O que é, o que é?",
+     "line": "EF01LP16 EF12LP07"
+    },
+    {
+     "point": "2:tongue-twisters",
+     "types": [
+      "G2-008"
+     ],
+     "title": "Trava-línguas: digo devagar, digo ligeiro",
+     "line": "EF01LP16 EF01LP19 EF12LP07"
+    },
+    {
+     "point": "1:folktales-and-legends",
+     "types": [
+      "G1-851"
+     ],
+     "title": "O jabuti e a onça: um conto do povo",
+     "line": "EF15LP16 EF15LP15"
+    },
+    {
+     "point": "K:tale-characters",
+     "types": [
+      "K-121"
+     ],
+     "title": "Personagens que todo mundo conta",
+     "line": "EF01LP26 EF15LP15"
+    },
+    {
+     "point": "1:write-in-the-style-of",
+     "types": [
+      "G1-064"
+     ],
+     "title": "Escrevo uma quadrinha no mesmo jeito",
+     "line": "EF12LP05 EF01LP18"
+    },
+    {
+     "point": "1:read-with-punctuation",
+     "types": [
+      "G1-055"
+     ],
+     "title": "A voz sobe, a voz para: ? ! .",
+     "line": "EF01LP14"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-nasais",
+   "slug": "til-ao-an-en-m-n-nasais-1-ano",
+   "title": "Pelo nariz: ã, ão, an, en, om",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Til, ão, an, em: atividades de nasalização 1º ano",
+   "metaDescription": "Sons nasais no 1º ano: {L} aulas em {W} semanas com til, ão, an, en, in, on, un e em, ditado, leitura em voz alta e livrinhos para ler sozinho.",
+   "weeks": 2,
+   "books": "etapa 11: O nó do leão, Quem comeu o pão?, O vento, Tum, tum!, Dois na ponte, Um pão, dois irmãos · nível C: Faltou luz!, Suco para dois, Pim, pom!",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "o-an-en-in-on-un",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "ao-an-en"
+     },
+     "title": "ão, an, en, in, on, un: pão, manga, pente",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:first-middle-last-sound",
+     "types": [
+      "G1-624"
+     ],
+     "title": "Começo, meio ou fim? Onde está a sílaba",
+     "line": "EF01LP09 EF01LP13"
+    },
+    {
+     "point": "1:accents",
+     "types": [
+      "G1-059"
+     ],
+     "title": "Acento muda o som: vovó e vovô",
+     "line": "EF01LP14 EF01LP04"
+    },
+    {
+     "point": "1:dictation",
+     "id": "ditado-o-an-en-on",
+     "types": [
+      "G1-053"
+     ],
+     "units": {
+      "G1-053": "nasais"
+     },
+     "title": "Ditado: ão, an, en, on",
+     "line": "EF01LP02 EF01LP03"
+    },
+    {
+     "point": "1:write-a-sentence",
+     "types": [
+      "G1-708"
+     ],
+     "title": "Escrevo uma frase para a figura",
+     "line": "EF01LP02 EF01LP12"
+    },
+    {
+     "point": "1:cloze",
+     "id": "escolho-a-palavra-e-acho-a",
+     "types": [
+      "G1-367",
+      "G1-368"
+     ],
+     "title": "Escolho a palavra e acho a figura",
+     "line": "EF15LP18 EF12LP01"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "meus-livrinhos-etapa-11",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-11"
+     },
+     "title": "Meus livrinhos: etapa 11",
+     "line": "EF01LP08 EF12LP01 EF15LP03"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-investigo-animal",
+   "slug": "curiosidades-animais-pesquisa-1-ano",
+   "title": "Curiosidades: investigo um animal do Brasil",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Curiosidades sobre animais no 1º ano: pesquisa",
+   "metaDescription": "Texto de curiosidades no 1º ano: {L} aulas em {W} semanas para ler sobre a capivara e a onça-pintada, buscar respostas, entrevistar e escrever fatos.",
+   "weeks": 2,
+   "books": "nível B: Quem está na porta? · nível C: Uma noite na areia",
+   "points": [
+    {
+     "point": "1:info-text-key-details",
+     "id": "leio-sobre-a-capivara",
+     "types": [
+      "G1-745"
+     ],
+     "title": "Leio sobre a capivara",
+     "line": "EF12LP17 EF15LP03"
+    },
+    {
+     "point": "1:research-card",
+     "types": [
+      "G1-801"
+     ],
+     "title": "Ficha: procuro a resposta sobre a onça-pintada",
+     "line": "EF15LP03 EF12LP17"
+    },
+    {
+     "point": "1:all-about-a-topic",
+     "types": [
+      "G1-748"
+     ],
+     "title": "Escrevo fatos sobre um animal",
+     "line": "EF01LP22 EF12LP17"
+    },
+    {
+     "point": "1:my-research-plan",
+     "types": [
+      "G1-892"
+     ],
+     "title": "Nosso plano de pesquisa: pergunto, procuro, conto",
+     "line": "EF01LP22 EF12LP02"
+    },
+    {
+     "point": "1:ask-the-speaker",
+     "types": [
+      "G1-797"
+     ],
+     "title": "Entrevista: pergunto e escuto",
+     "line": "EF01LP23 EF01LP24 EF15LP10"
+    },
+    {
+     "point": "K:fact-text-key-details",
+     "types": [
+      "K-645"
+     ],
+     "title": "Verdade ou invenção? Curiosidades para o mural",
+     "line": "EF01LP24 EF01LP22"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-rr-ss-s",
+   "slug": "rr-ss-s-entre-vogais-1-ano",
+   "title": "rr, ss e o s de casa",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "RR, SS e S entre vogais: atividades para o 1º ano",
+   "metaDescription": "RR, SS e S entre vogais no 1º ano: {L} aulas em {W} semanas para ler carro, osso e casa, comparar pares de palavras, ordenar frases e escrever.",
+   "weeks": 2,
+   "books": "etapa 12: O osso, Casas, A corrida, Empurra, empurra!, Não pode rir!, A camisa rosa · nível C: O dente de Rui, O ônibus não sai",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "rr-ss-s-carro-osso-casa",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "rr-ss-s"
+     },
+     "title": "rr, ss, s: carro, osso, casa",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "types": [
+      "G1-249",
+      "G1-302"
+     ],
+     "title": "Ordeno as palavras da frase",
+     "line": "EF01LP12"
+    },
+    {
+     "point": "1:letters-that-change-sound",
+     "types": [
+      "G1-056"
+     ],
+     "title": "Um r ou dois? Um s ou dois?",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "leio-e-circulo-o-que-diz",
+     "types": [
+      "G1-338",
+      "G1-339",
+      "G1-340"
+     ],
+     "title": "Leio e circulo: o que diz a frase?",
+     "line": "EF12LP17 EF15LP03"
+    },
+    {
+     "point": "1:write-about-myself",
+     "types": [
+      "G1-740"
+     ],
+     "title": "Escrevo sobre mim",
+     "line": "EF01LP02 EF15LP05"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "meus-livrinhos-etapa-12",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-12"
+     },
+     "title": "Meus livrinhos: etapa 12",
+     "line": "EF01LP08 EF12LP01 EF15LP03"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-h-ch-nh-lh",
+   "slug": "ch-nh-lh-e-h-inicial-1-ano",
+   "title": "h, ch, nh, lh: duas letras, um som",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "CH, NH, LH e H inicial: atividades para o 1º ano",
+   "metaDescription": "CH, NH, LH e H inicial no 1º ano: {L} aulas em {W} semanas com figuras, sílabas, ditado, cópia sem erros e livrinhos para ler e conversar em casa.",
+   "weeks": 2,
+   "books": "etapa 13: O chapéu, Chá de folha, A folha anda, A chave, Banho de chuva, O milho da minhoca · nível C: Quem toca de noite?, A sombra anda, Três ovos",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "h-ch-nh-lh-hora-chave",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "h-ch-nh-lh"
+     },
+     "title": "h, ch, nh, lh: hora, chave, ninho, folha",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:articles",
+     "types": [
+      "G1-292"
+     ],
+     "title": "O, a, os, as",
+     "line": "EF12LP01"
+    },
+    {
+     "point": "1:digraphs",
+     "types": [
+      "G1-311"
+     ],
+     "title": "O som da semana: duas letras, um som",
+     "line": "EF01LP08 EF01LP07"
+    },
+    {
+     "point": "1:copy-words-and-sentences",
+     "types": [
+      "G1-054"
+     ],
+     "units": {
+      "G1-054": "imprensa"
+     },
+     "title": "Copio sem erro: leio, tampo, escrevo, confiro",
+     "line": "EF12LP03 EF01LP12"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "meus-livrinhos-etapa-13",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-13"
+     },
+     "title": "Meus livrinhos: etapa 13",
+     "line": "EF01LP08 EF12LP01 EF15LP03"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-palavras-e-frases",
+   "slug": "sinonimos-antonimos-frase-1-ano",
+   "title": "Palavras que se parecem, palavras contrárias",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Sinônimos e antônimos no 1º ano: atividades",
+   "metaDescription": "Palavras e frases no 1º ano: {L} aulas em uma semana com sinônimos, antônimos, ordem alfabética, perguntas e sinais de pontuação, com figuras.",
+   "weeks": 1,
+   "books": "nível D: Cabe mais um?, O elevador parou",
+   "points": [
+    {
+     "point": "1:opposites",
+     "types": [
+      "G1-307",
+      "G1-335",
+      "G1-336"
+     ],
+     "title": "Contrários: alto e baixo, cheio e vazio",
+     "line": "EF01LP15"
+    },
+    {
+     "point": "1:synonyms",
+     "types": [
+      "G1-395"
+     ],
+     "title": "Sinônimos: outra palavra, quase o mesmo",
+     "line": "EF01LP15"
+    },
+    {
+     "point": "1:alphabetical-order",
+     "types": [
+      "G1-245",
+      "G1-262",
+      "G1-263",
+      "G1-264"
+     ],
+     "title": "O alfabeto e as palavras em ordem",
+     "line": "EF01LP10"
+    },
+    {
+     "point": "1:question-words",
+     "types": [
+      "G1-353",
+      "G1-373"
+     ],
+     "title": "Quem? O quê? Onde?",
+     "line": "EF15LP03 EF15LP10"
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "id": "e-uma-frase-sim-ou-n",
+     "types": [
+      "G1-501"
+     ],
+     "title": "É uma frase? Sim ou não",
+     "line": "EF01LP12 EF01LP14"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-c-g-que-gue",
+   "slug": "ce-ci-c-cedilha-ge-gi-que-gui-1-ano",
+   "title": "ce, ci, ç, ge, gi e que, qui, gue, gui",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "CE CI Ç, GE GI, QUE QUI, GUE GUI: atividades",
+   "metaDescription": "CE, CI, Ç, GE, GI, QUE, QUI, GUE e GUI no 1º ano: {L} aulas em {W} semanas com figuras, escolha da sílaba, ditado, frases para completar e livrinhos.",
+   "weeks": 3,
+   "books": "etapa 14: A girafa no cinema, Não chore!, A mágica do gelo, Cem sapatos, A dança do jacaré, Quem acorda cedo? · etapa 15: O quati e o queijo, A guitarra de Guilherme, Até quinze, O foguete não sobe · nível D: O bolo da vizinha, A minhoca trabalha",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "ce-ci-e-cebola-cinema-po",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "ce-ci-c-cedilha"
+     },
+     "title": "ce, ci e ç: cebola, cinema, poço",
+     "line": "EF01LP08"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "ge-e-gi-gelo-girafa",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "ge-gi"
+     },
+     "title": "ge e gi: gelo, girafa",
+     "line": "EF01LP08"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "que-qui-gue-gui-queijo-guitarra",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "que-qui-gue-gui"
+     },
+     "title": "que, qui, gue, gui: queijo, guitarra",
+     "line": "EF01LP08"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "fam-lias-silabicas-cha-ce-ci",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "units": {
+      "G1-306": "ch-ce-ci",
+      "G1-330": "ch-ce-ci"
+     },
+     "title": "Famílias silábicas: CHA, CE, CI",
+     "line": "EF12LP01 EF01LP08"
+    },
+    {
+     "point": "1:dictation",
+     "id": "ditado-ce-ge-que-gue",
+     "types": [
+      "G1-053"
+     ],
+     "units": {
+      "G1-053": "ce-ge-que-gue"
+     },
+     "title": "Ditado: ce, ç, ge, que, gue",
+     "line": "EF01LP02 EF01LP03"
+    },
+    {
+     "point": "1:digraphs",
+     "id": "nh-lh-ou-qu-circulo-escrevo",
+     "types": [
+      "G1-380",
+      "G1-392",
+      "G1-393"
+     ],
+     "title": "nh, lh ou qu: circulo, escrevo e ligo",
+     "line": "EF01LP08"
+    },
+    {
+     "point": "1:word-classes",
+     "types": [
+      "G1-293"
+     ],
+     "title": "Nomes e ações: menina, pula",
+     "line": "EF12LP01 EF01LP15"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "meus-livrinhos-etapas-14-e-15",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-14-15"
+     },
+     "title": "Meus livrinhos: etapas 14 e 15",
+     "line": "EF01LP08 EF12LP01 EF15LP03"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-minha-historia",
+   "slug": "producao-de-texto-historia-1-ano",
+   "title": "Escrevo a minha história",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Produção de texto no 1º ano: escrever uma história",
+   "metaDescription": "Produção de texto no 1º ano: {L} aulas em {W} semanas para planejar com desenhos, escrever começo, meio e fim, fazer quadrinhos, revisar e publicar.",
+   "weeks": 2,
+   "books": "nível D: A pipa e a árvore, O segredo de Nina, Olha a nuvem!",
+   "points": [
+    {
+     "point": "1:true-story-plan-and-draft",
+     "types": [
+      "G1-616"
+     ],
+     "title": "Planejo: uma coisa que me aconteceu",
+     "line": "EF15LP05 EF01LP25"
+    },
+    {
+     "point": "1:story-writing",
+     "types": [
+      "G1-750"
+     ],
+     "title": "Minha história em três desenhos",
+     "line": "EF12LP05 EF15LP05"
+    },
+    {
+     "point": "1:story-writing",
+     "id": "fa-o-uma-tirinha",
+     "types": [
+      "G1-507"
+     ],
+     "title": "Faço uma tirinha",
+     "line": "EF12LP05 EF15LP14"
+    },
+    {
+     "point": "1:fix-spelling-and-publish",
+     "types": [
+      "G1-891"
+     ],
+     "title": "Comparo, corrijo e publico",
+     "line": "EF01LP03 EF15LP06 EF15LP07"
+    }
+   ]
+  },
+  {
+   "id": "pt1-lin-leio-sozinho",
+   "slug": "leitura-e-compreensao-1-ano-atividades",
+   "title": "Já leio sozinho: leio, releio e entendo",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Leitura e compreensão no 1º ano: atividades",
+   "metaDescription": "Leitura e compreensão no 1º ano: {L} aulas em {W} semanas com encontros consonantais, leitura repetida, textos curtos, perguntas e livrinhos de verdade.",
+   "weeks": 2,
+   "books": "etapa 16: Um prato a mais, O grilo e a estrela, A bruxa sem vassoura, O livro do dentista, O dragão resfriado, Um lugar no trem · níveis D e E: Picolé de manga, O trenzinho, O cheiro do pão, A caixa de Bento, Gol de vovó, Salada de frutas",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "encontros-consonantais-prato-trem-blusa-flor",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "encontros"
+     },
+     "title": "Encontros consonantais: prato, trem, blusa, flor",
+     "line": "EF01LP08"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "tapete-das-s-labas-com-encontro",
+     "types": [
+      "G1-333"
+     ],
+     "title": "Tapete das sílabas com encontro consonantal",
+     "line": "EF12LP01 EF01LP08"
+    },
+    {
+     "point": "1:repeated-reading",
+     "types": [
+      "G1-786"
+     ],
+     "title": "Leio três vezes: cada vez melhor",
+     "line": "EF12LP01 EF12LP18"
+    },
+    {
+     "point": "1:story-key-details",
+     "types": [
+      "G1-739"
+     ],
+     "title": "Leio um conto curto e respondo",
+     "line": "EF15LP03 EF01LP26"
+    },
+    {
+     "point": "1:fix-up-strategies",
+     "types": [
+      "G1-747"
+     ],
+     "title": "Travei! O que eu faço?",
+     "line": "EF15LP02 EF12LP01"
+    },
+    {
+     "point": "1:clues-and-smart-guesses",
+     "types": [
+      "G1-887"
+     ],
+     "title": "Pistas: descubro o que o texto não diz",
+     "line": "EF01LP26 EF15LP02"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "meus-livrinhos-etapa-16",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "etapa-16"
+     },
+     "title": "Meus livrinhos: etapa 16",
+     "line": "EF01LP08 EF12LP01 EF15LP03"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "pt1-lin-primeiros-dias",
+   "pt1-lin-vogais",
+   "pt1-lin-m-l-p-v",
+   "pt1-lin-parlendas-cantigas",
+   "pt1-lin-t-n-b-s",
+   "pt1-lin-listas-avisos-bilhetes",
+   "pt1-lin-d-f-r",
+   "pt1-lin-contos-escuto",
+   "pt1-lin-c-g-j-x-z",
+   "pt1-lin-festa-convite",
+   "pt1-lin-letra-imprensa",
+   "pt1-lin-adivinhas-trava-linguas",
+   "pt1-lin-nasais",
+   "pt1-lin-investigo-animal",
+   "pt1-lin-rr-ss-s",
+   "pt1-lin-h-ch-nh-lh",
+   "pt1-lin-palavras-e-frases",
+   "pt1-lin-c-g-que-gue",
+   "pt1-lin-minha-historia",
+   "pt1-lin-leio-sozinho"
+  ]
+ }
+}

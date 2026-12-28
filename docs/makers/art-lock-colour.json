@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 1217,
+ "count": 1219,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -431,6 +431,8 @@
   "sachunterricht/flaskpost": "b662ee05861cfb39915a60ea3acd3a6d6d0acf1c",
   "sachunterricht/flyttblock": "92bc6f2c4badc6ad07bc6a0c2bb819efadfea888",
   "sachunterricht/flyttblock-linje": "420b55f3af046a177727eedadbd93985dd0695b4",
+  "sachunterricht/flyttekasse": "bb445f28d691989a1e5281399cf2268d867cf95a",
+  "sachunterricht/flyttekasse-linje": "93b731235ccc72eb732b5c75b03b74cd33beb883",
   "sachunterricht/foot-linje": "683bd11f6064af717c5ff6f2f03b5c93230d861e",
   "sachunterricht/forest-linje": "ea8d150d29e0059da1819e8c439496428fbd2b8b",
   "sachunterricht/foto-verschicken": "6f02a6549df63a549f2daa79205f187b21bb7c28",
@@ -3990,6 +3992,20 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/flyttekasse": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "da-rdr-2a: moving box for Vi flytter, page 3",
+   "accepted": "2026-12-28"
+  },
+  "sachunterricht/flyttekasse-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "da-rdr-2a: moving box for Vi flytter, page 3",
+   "accepted": "2026-12-28"
   },
   "sachunterricht/foot-linje": {
    "kind": "new",

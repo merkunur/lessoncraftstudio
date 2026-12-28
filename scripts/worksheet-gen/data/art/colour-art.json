@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 1238,
+ "count": 1240,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -18673,6 +18673,86 @@
    },
    "review": {},
    "since": "2026-12-24"
+  },
+  "sachunterricht/flyttekasse": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "flyttekasse@3x.webp",
+   "page": true,
+   "svgSha1": "bb445f28d691989a1e5281399cf2268d867cf95a",
+   "render": {
+    "512": "b2d214585337041d5f546ef9e2e1ec38f0f7e992",
+    "3x": "741c40c9a06990e2c2030b0b6047cb1d4a167b89"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.736328125,
+     0.13541666666666666
+    ],
+    "masks": {
+     "a": "000000000000000000007c0007fff03ffffffffffffffffffffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffff80ffff07ffffe0ffff8000000000000000000",
+     "i": "00fc0003ffe01fffff7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffe7ffff80ffff07fffffffffff0ffff0"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.135,
+     "w": 0.952,
+     "h": 0.736,
+     "foot": 0.505
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
+  },
+  "sachunterricht/flyttekasse-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "flyttekasse-linje@3x.webp",
+   "page": true,
+   "svgSha1": "93b731235ccc72eb732b5c75b03b74cd33beb883",
+   "render": {
+    "512": "06e7a9640054b488981913994a6e0b90ffcef603",
+    "3x": "e8d64fa4ed76cefd1f3eeaf435f8372e6c420814"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.953125,
+     0.0234375,
+     0.7395833333333334,
+     0.13346354166666666
+    ],
+    "masks": {
+     "a": "00000000000000000000fc0007fff03ffffffffffffffffffffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffff80fffe000ff80000f00000000000000000000",
+     "i": "00fc0003ffe01fffff7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffe7ffff80ffff001ffc0007f80000f00"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.133,
+     "w": 0.953,
+     "h": 0.74,
+     "foot": 0.578
+    }
+   },
+   "review": {},
+   "since": "2026-12-28"
   },
   "sachunterricht/foot-linje": {
    "kind": "new",

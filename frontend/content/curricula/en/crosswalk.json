@@ -1969,6 +1969,10 @@
    ],
    "by": "review"
   },
+  "2:number-dictation-danish": {
+   "none": "the point names no standard of these documents (\"READINESS:number-dictation-danish\")",
+   "by": "code"
+  },
   "2:odd-even": {
    "rows": [
     {
@@ -2458,6 +2462,10 @@
    ],
    "by": "review"
   },
+  "2:kroner-and-50-oere": {
+   "none": "the point names no standard of these documents (\"READINESS:kroner-and-50-oere\")",
+   "by": "code"
+  },
   "2:convert-money-time-units": {
    "none": "the point names no standard of these documents (\"DE MA.1-2.3.1.4\")",
    "by": "code"
@@ -2925,6 +2933,10 @@
    "none": "the point names no standard of these documents (\"DE M.1.7.k1\")",
    "by": "code"
   },
+  "3:use-a-calculator": {
+   "none": "the point names no standard of these documents (\"READINESS:use-a-calculator\")",
+   "by": "code"
+  },
   "3:check-results": {
    "none": "the point names no standard of these documents (\"DE SN MA.3.2.4.3 / MA.3.2.11.2\")",
    "by": "code"
@@ -2957,6 +2969,10 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:figure-sequences": {
+   "none": "the point names no standard of these documents (\"READINESS:figure-sequences\")",
    "by": "code"
   },
   "3:time-to-minute": {

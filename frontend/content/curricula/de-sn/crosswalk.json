@@ -2250,6 +2250,10 @@
    ],
    "by": "authored"
   },
+  "2:number-dictation-danish": {
+   "none": "Only about hearing Danish number words, where the ones come first (seksoghalvtreds is 56), and writing the figures; the number words of this language have their own points.",
+   "by": "authored"
+  },
   "2:odd-even": {
    "rows": [
     {
@@ -2902,6 +2906,10 @@
    ],
    "by": "authored"
   },
+  "2:kroner-and-50-oere": {
+   "none": "Only about Danish money: the krone and the 50-øre coin; the money of this country has its own points and pages.",
+   "by": "authored"
+  },
   "2:convert-money-time-units": {
    "rows": [
     {
@@ -3543,6 +3551,10 @@
    ],
    "by": "authored"
   },
+  "3:use-a-calculator": {
+   "none": "A Danish objective (hjælpemidler, lommeregner); no page of this language is written for it, and the frameworks registered here are served by estimating and checking results.",
+   "by": "authored"
+  },
   "3:check-results": {
    "rows": [
     {
@@ -3606,6 +3618,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:figure-sequences": {
+   "none": "A Danish objective (figurfølger); this language teaches growing patterns with the points on number patterns and tables.",
    "by": "authored"
   },
   "3:time-to-minute": {

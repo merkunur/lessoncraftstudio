@@ -1,0 +1,761 @@
+{
+ "$comment": "Educação infantil, 3 and 4 years: five maths themes of one week (quantos somos, formas, padrões, comprido e pesado, mercadinho), authored 2026-12-28 on the BNCC (EI02 for 3 years, EI03 for 4 years). `copies` = [copy, age] of a type that has no Brazilian page yet; `pages` = published Portuguese pages; `goal` = what the adult does; `lines` = objetivos; `needs` = a page still to be designed. See docs/daily-teaching-system/year/YEAR-ADAPT.pt.math.md.",
+ "units": [
+  {
+   "id": "ptp-mat-quantos-somos",
+   "slug": "quantos-somos-contar-brincando-educacao-infantil",
+   "title": "Quantos somos hoje?",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Contar brincando na educação infantil: 3 e 4 anos",
+   "metaDescription": "Contar brincando com crianças de 3 e 4 anos: {L} atividades para contar a turma na roda, cantar números, dar um copo a cada um e brincar esperando a vez.",
+   "weeks": 1,
+   "why": "As crianças chegam com uma ideia dos números: duas mãos, três velas. Damos muitas ocasiões todos os dias, sem corrigir e sem examinar.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:finish-the-rhyme",
+     "id": "tema-quantos-somos",
+     "title": "Como termina a rima?",
+     "goal": "Dizemos a rima devagar e paramos antes da última palavra para que as crianças a digam.",
+     "activity": "«Na cozinha do João tem um pedaço de…» Quem diz a palavra que falta, bem baixinho ou bem forte?",
+     "types": [
+      "K-187"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI02EF02",
+      "EI03EF02"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "tema-quantos-somos",
+     "title": "Quantos vieram hoje?",
+     "goal": "Contamos em voz alta com as crianças na roda e deixamos que apontem os amigos.",
+     "activity": "Uma pedrinha na cesta para cada criança que veio. Quem falta hoje?",
+     "types": [
+      "K-157"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anos"
+      ],
+      [
+       1,
+       "4 anos"
+      ]
+     ],
+     "lines": [
+      "EI02ET08",
+      "EI02ET07",
+      "EI03ET07"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "tema-quantos-somos",
+     "title": "Números que a gente canta",
+     "goal": "Cantamos com as crianças e mostramos o número com o corpo: um dedo, um passo, uma palma.",
+     "activity": "Cantamos «Um elefante incomoda muita gente» e a cada volta entra mais um elefante na roda.",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI02ET07",
+      "EI02CG03"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:one-to-one",
+     "id": "tema-quantos-somos",
+     "title": "Um para cada um",
+     "goal": "Deixamos que as crianças ponham a mesa e descubram sozinhas se dá, sem contar por elas.",
+     "activity": "Um copo para cada ursinho. Falta um?",
+     "types": [
+      "K-012"
+     ],
+     "pages": [
+      "contar-figuras-animais-k012"
+     ],
+     "lines": [
+      "EI02ET07",
+      "EI03ET07"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:plan-count-measure",
+     "id": "tema-quantos-somos",
+     "title": "A festa dos ursos: vai dar?",
+     "goal": "Preparamos a festa em voz alta e deixamos que as crianças tragam o que falta.",
+     "activity": "Seis ursos e quatro copos. Quantos vamos buscar?",
+     "types": [
+      "K-781"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI03ET07",
+      "EI02ET07"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "tema-quantos-somos",
+     "title": "Agora é a sua vez, agora é a minha",
+     "goal": "Brincamos de jogos em que se espera e dizemos em voz alta de quem é a vez.",
+     "activity": "A bola rola pela roda: agora é a vez da Ayana, agora é a vez do Miguel.",
+     "types": [
+      "K-713"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI02EO03",
+      "EI03EO03"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "tema-quantos-somos",
+     "title": "Corre cutia",
+     "goal": "Sentamos na roda, cantamos e ajudamos quem quiser ensinar outra brincadeira.",
+     "activity": "No pátio: «Corre cutia, na casa da tia». Atrás de quem ficou o lencinho?",
+     "types": [
+      "K-086"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI02CG01",
+      "EI03EO03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ptp-mat-formas",
+   "slug": "formas-e-construcoes-educacao-infantil-3-4-anos",
+   "title": "Formas e construções",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Formas e construções para crianças de 3 e 4 anos",
+   "metaDescription": "Formas e construções para 3 e 4 anos: {L} atividades para procurar coisas redondas e quadradas, montar torres e pontes, carimbar com caixas e fazer um circuito.",
+   "weeks": 1,
+   "why": "O espaço se aprende com as mãos e com o corpo todo. Oferecemos blocos, caixas e tubos e construímos juntos, sem dizer como deve ficar.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:describe-and-say-more",
+     "id": "tema-formas",
+     "title": "O que é, o que é?",
+     "goal": "Damos uma pista de cada vez e deixamos tempo para pensar e para inventar outras.",
+     "activity": "Uma coisa redonda escondida no saco: a gente toca e diz como ela é.",
+     "types": [
+      "K-928"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI02EF01",
+      "EI03EF01"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:scene-search",
+     "id": "tema-formas",
+     "title": "Redondo ou quadrado?",
+     "goal": "Andamos pela sala com as crianças e nos encantamos com as formas que elas acham.",
+     "activity": "Dois tapetes: num, as coisas redondas; no outro, as quadradas.",
+     "types": [
+      "K-371"
+     ],
+     "pages": [
+      "figuras-geometricas-planas-facil-k371-4"
+     ],
+     "lines": [
+      "EI02ET05",
+      "EI03ET01"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "tema-formas",
+     "title": "Monto igual ao desenho",
+     "goal": "Construímos ao lado da criança e contamos em voz alta onde pomos cada bloco.",
+     "activity": "Um constrói atrás de uma caixa e conta; o outro constrói igual.",
+     "types": [
+      "K-153"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anos"
+      ],
+      [
+       1,
+       "4 anos"
+      ]
+     ],
+     "lines": [
+      "EI02ET04",
+      "EI03CO03"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:faces-of-solids",
+     "id": "tema-formas",
+     "title": "Carimbos com caixas: que forma sai?",
+     "goal": "Preparamos tinta e caixas e deixamos adivinhar antes de carimbar.",
+     "activity": "Um tubo de papelão, um cubo de madeira, uma caixa de leite: que marca eles deixam?",
+     "types": [
+      "K-822"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI02ET01",
+      "EI03ET05"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compose-shapes",
+     "id": "tema-formas",
+     "title": "Brincamos com o tangram",
+     "goal": "Deixamos as peças na mesa e admiramos o que as crianças inventam antes de mostrar um modelo.",
+     "activity": "Com sete peças grandes de EVA: uma casa, um peixe, uma coisa que não existe?",
+     "types": [
+      "K-353"
+     ],
+     "pages": [
+      "tangram-k353"
+     ],
+     "lines": [
+      "EI02ET05",
+      "EI03ET05"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-towers-bridges",
+     "id": "tema-formas",
+     "title": "Uma torre e uma ponte",
+     "goal": "Festejamos quando elas tentam e, se a torre cai, perguntamos: o que vamos tentar agora?",
+     "activity": "A ponte aguenta um carrinho? E dois?",
+     "types": [
+      "K-749"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI03ET02",
+      "EI02TS02"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "tema-formas",
+     "title": "O circuito: por cima, por baixo, por dentro",
+     "goal": "Montamos o circuito com as crianças para que cada uma ache o seu jeito de passar.",
+     "activity": "Em cima do banco, embaixo da mesa, dentro do bambolê, em volta do cone.",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anos"
+      ],
+      [
+       1,
+       "4 anos"
+      ]
+     ],
+     "lines": [
+      "EI02CG02",
+      "EI02CG03",
+      "EI03CG02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ptp-mat-padroes",
+   "slug": "padroes-bandeirinhas-educacao-infantil-3-4-anos",
+   "title": "Outra vez e outra vez: padrões",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Padrões na educação infantil: atividades 3 e 4 anos",
+   "metaDescription": "Padrões para crianças de 3 e 4 anos: {L} atividades com folhas e pedrinhas, bandeirinhas coloridas, listras na roupa, palmas e linhas, para tocar e dançar.",
+   "weeks": 1,
+   "why": "Um padrão é uma coisa que volta. As crianças o encontram na música, na roupa e na natureza muito antes de ter palavras para ele.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "tema-padroes",
+     "title": "Palmas e rimas: Rei, capitão",
+     "goal": "Batemos palmas, andamos no ritmo e deixamos que as crianças inventem os gestos.",
+     "activity": "Palma, palma, pé: quem inventa o ritmo que vem depois?",
+     "types": [
+      "K-910"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI02EF02",
+      "EI02TS03"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "tema-padroes",
+     "title": "Folha, pedra, folha, pedra",
+     "goal": "Começamos uma fila e esperamos as crianças porem o que vem depois.",
+     "activity": "Uma fila muito comprida no pátio: andamos ao lado dela.",
+     "types": [
+      "K-154"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anos"
+      ],
+      [
+       1,
+       "4 anos"
+      ]
+     ],
+     "lines": [
+      "EI03CO01",
+      "EI02ET05"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lantern-patterns",
+     "id": "tema-padroes",
+     "title": "O varal de bandeirinhas e lanternas",
+     "goal": "Penduramos o varal com as crianças e perguntamos: que cor vem agora?",
+     "activity": "Amarela, azul, amarela, azul: colamos bandeirinhas de papel no barbante.",
+     "types": [
+      "K-986"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anos"
+      ],
+      [
+       1,
+       "4 anos"
+      ]
+     ],
+     "lines": [
+      "EI03CO01",
+      "EI03TS02"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:patterns-around-us",
+     "id": "tema-padroes",
+     "title": "Listras e bolinhas em volta de mim",
+     "goal": "Procuramos padrões junto com as crianças e desenhamos os que elas nos mostram.",
+     "activity": "Quem veio com listras na meia hoje?",
+     "types": [
+      "K-182"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI03CO01",
+      "EI02ET01"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "tema-padroes",
+     "title": "Da natureza ou feito por pessoas?",
+     "goal": "Juntamos tesouros no pátio e deixamos que as crianças escolham como arrumá-los.",
+     "activity": "Duas cestas: numa, o que vem da natureza; na outra, o que as pessoas fizeram.",
+     "types": [
+      "K-214"
+     ],
+     "pages": [
+      "classificar-ciencias-facil-k214-2"
+     ],
+     "lines": [
+      "EI03ET05",
+      "EI02ET05"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-padroes",
+     "title": "Linhas no ar e no papel",
+     "goal": "Traçamos linhas grandes no ar e na areia antes de oferecer um giz de cera.",
+     "activity": "Dançamos com uma fita: como cai uma serpentina?",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "desenhos-pontilhados-facil-k423-2"
+     ],
+     "lines": [
+      "EI02CG05",
+      "EI02EF09",
+      "EI03CG05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ptp-mat-comprido-pesado",
+   "slug": "grande-comprido-pesado-educacao-infantil-3-4-anos",
+   "title": "Grande, comprido, pesado",
+   "grade": "P",
+   "subject": "theme",
+   "month": "August",
+   "metaTitle": "Comprido e curto, pesado e leve: 3 e 4 anos",
+   "metaDescription": "Medir brincando com crianças de 3 e 4 anos: {L} atividades para comparar tamanhos, carregar sacolas, encher baldes com água e testar o que boia e o que afunda.",
+   "weeks": 1,
+   "why": "Estas palavras se aprendem com os braços e com os pés: primeiro a gente carrega, depois conversa. Damos tempo para tentar de novo.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:opposites",
+     "id": "tema-comprido-pesado",
+     "title": "Grande e pequeno, frio e quente",
+     "goal": "Usamos os pares de palavras em tudo o que fazemos e dizemos sempre as duas.",
+     "activity": "A sopa está fria ou quente? A bota é grande ou pequena?",
+     "types": [
+      "K-351"
+     ],
+     "pages": [
+      "antonimos-facil-k351-2"
+     ],
+     "lines": [
+      "EI02EF01",
+      "EI02ET01"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "tema-comprido-pesado",
+     "title": "O maior e o menor",
+     "goal": "Perguntamos como a criança sabe qual é o maior e escutamos a resposta.",
+     "activity": "Pomos os ursinhos em fila, do menor ao maior.",
+     "types": [
+      "K-032"
+     ],
+     "pages": [
+      "comparar-tamanhos-brinquedos-k032"
+     ],
+     "lines": [
+      "EI02ET01",
+      "EI03ET01"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "tema-comprido-pesado",
+     "title": "Qual é mais pesado? Eu carrego",
+     "goal": "Deixamos sentir o peso nos braços antes de dizer qual pesa mais.",
+     "activity": "Duas sacolas: uma com penas, outra com pedras. Carregamos as duas.",
+     "types": [
+      "K-038"
+     ],
+     "pages": [
+      "medidas-facil-frutas-k038"
+     ],
+     "lines": [
+      "EI02ET01",
+      "EI03ET01"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-capacity",
+     "id": "tema-comprido-pesado",
+     "title": "Onde cabe mais água?",
+     "goal": "Damos jarras, copos e tempo para brincar com água e depois secamos juntos.",
+     "activity": "Quantos copos de água cabem no balde?",
+     "types": [
+      "K-727"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anos"
+      ],
+      [
+       1,
+       "4 anos"
+      ]
+     ],
+     "lines": [
+      "EI03ET01",
+      "EI02ET01"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sink-float",
+     "id": "tema-comprido-pesado",
+     "title": "Boia ou afunda?",
+     "goal": "Perguntamos o que ela acha que vai acontecer e deixamos testar muitas vezes.",
+     "activity": "Uma rolha, uma pedra, uma laranja com casca e outra sem casca.",
+     "types": [
+      "K-384"
+     ],
+     "pages": [
+      "experiencia-afunda-ou-flutua-k384"
+     ],
+     "lines": [
+      "EI02ET02",
+      "EI03ET02"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "tema-comprido-pesado",
+     "title": "Rastejo como a cobra, ando na ponta dos pés",
+     "goal": "Também nos mexemos e mostramos que o corpo pode ser pesado e leve.",
+     "activity": "Passos pesados de elefante com o tambor, passos leves de ratinho com o chocalho.",
+     "types": [
+      "K-935"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI02CG03",
+      "EI03CG03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ptp-mat-mercadinho",
+   "slug": "mercadinho-e-jogos-educacao-infantil-3-4-anos",
+   "title": "O mercadinho e os jogos",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Mercadinho na educação infantil: números no jogo",
+   "metaDescription": "Os números no jogo para 3 e 4 anos: {L} atividades para abrir um mercadinho, contar de muitos jeitos, jogar o dado, seguir uma receita e inventar um jogo.",
+   "weeks": 1,
+   "why": "No mercadinho e no tabuleiro os números servem de verdade. Brincamos com eles e deixamos que as crianças ponham os preços e as regras.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "tema-mercadinho",
+     "title": "O que diz a placa?",
+     "goal": "Fazemos as placas com as crianças e lemos em voz alta quando chega um freguês.",
+     "activity": "Uma placa ABERTO e outra FECHADO para o nosso mercadinho.",
+     "types": [
+      "K-905"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI02EF07",
+      "EI03EF07"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "tema-mercadinho",
+     "title": "Onde tem mais? De dois em dois",
+     "goal": "Pomos as coisas uma em frente da outra com a criança e assim a resposta aparece.",
+     "activity": "Colheres e panelas do nosso mercadinho: tem a mesma quantidade?",
+     "types": [
+      "K-641"
+     ],
+     "pages": [
+      "comparar-grupos-facil-utensilios-de-cozinha-k641-5"
+     ],
+     "lines": [
+      "EI02ET07",
+      "EI03ET07"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-and-mark",
+     "id": "tema-mercadinho",
+     "title": "Contamos de muitos jeitos",
+     "goal": "Contamos com dedos, com pedrinhas e com tracinhos e deixamos cada criança mostrar o seu jeito.",
+     "activity": "Como você contou? Um toca, outro empurra, outro faz uma bolinha para cada pão.",
+     "types": [
+      "K-772"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anos"
+      ],
+      [
+       1,
+       "4 anos"
+      ]
+     ],
+     "lines": [
+      "EI02ET07",
+      "EI02ET08",
+      "EI03ET07"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:pay-with-whole-euros",
+     "id": "tema-mercadinho",
+     "title": "Compro e vendo no mercadinho",
+     "goal": "Brincamos de freguês, pagamos com tampinhas e agradecemos.",
+     "activity": "Cada preço é um número grande: 1, 2 ou 3 tampinhas.",
+     "types": [
+      "K-139"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI03ET07",
+      "EI02ET07"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:moves-on-a-track",
+     "id": "tema-mercadinho",
+     "title": "Jogo o dado e ando",
+     "goal": "Também jogamos, esperamos a vez e perdemos sem fazer drama.",
+     "activity": "Riscamos a trilha com giz no pátio: o pino é você.",
+     "types": [
+      "K-160"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI03ET07",
+      "EI02EO06"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "tema-mercadinho",
+     "title": "A receita com desenhos",
+     "goal": "Deixamos medir, misturar e provar e seguimos os desenhos no ritmo das crianças.",
+     "activity": "Uma banana amassada, duas colheres de aveia, uma bolinha: o que acontece quando a gente mistura?",
+     "types": [
+      "K-796"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anos"
+      ],
+      [
+       1,
+       "4 anos"
+      ]
+     ],
+     "lines": [
+      "EI03ET07",
+      "EI03CO03",
+      "EI02CG05"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:invent-a-game",
+     "id": "tema-mercadinho",
+     "title": "Inventamos um jogo",
+     "goal": "Escrevemos as regras das crianças e jogamos exatamente como elas dizem.",
+     "activity": "O que pode fazer e quando o jogo acaba?",
+     "types": [
+      "K-100"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EI02EO06",
+      "EI03CG03",
+      "EI03EO03"
+     ]
+    }
+   ]
+  }
+ ]
+}

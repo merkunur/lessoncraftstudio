@@ -1,0 +1,925 @@
+{
+ "$comment": "3º ano, Matemática: the Brazilian year authored 2026-12-28 on the BNCC (Matemática, Espaços, tempos, quantidades, relações e transformações) and the BNCC Computação. See docs/daily-teaching-system/year/YEAR-ADAPT.pt.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines pt/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "pt3-mat-numeros-1000",
+   "slug": "numeros-ate-1000-revisao-3-ano",
+   "title": "Os números até 1.000: revisão",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Números até 1000 no 3º ano: revisão e atividades",
+   "metaDescription": "Revisão dos números até 1.000 no 3º ano: {L} aulas com atividades em {W} semanas, com ordens, cálculo mental, sequências e contas que dão o mesmo resultado.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:represent-numbers-to-1000",
+     "types": [
+      "G3-283"
+     ],
+     "title": "Leio e escrevo números até 1.000",
+     "line": "EF03MA01"
+    },
+    {
+     "point": "3:thousand-bundled",
+     "types": [
+      "G3-282"
+     ],
+     "title": "1.000 são 10 centenas, ou 100 dezenas",
+     "line": "EF03MA02"
+    },
+    {
+     "point": "3:mental-math-hundreds-tens",
+     "types": [
+      "G3-633"
+     ],
+     "title": "Somo e subtraio centenas e dezenas de cabeça",
+     "line": "EF03MA03 EF03MA05"
+    },
+    {
+     "point": "3:arithmetic-patterns",
+     "types": [
+      "G3-326",
+      "G3-327"
+     ],
+     "title": "Descubro a regra da sequência",
+     "line": "EF03MA10"
+    },
+    {
+     "point": "3:balance-equations",
+     "types": [
+      "G3-350"
+     ],
+     "title": "Contas diferentes, o mesmo resultado",
+     "line": "EF03MA11"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-adicao",
+   "slug": "adicao-com-3-algarismos-reagrupamento-3-ano",
+   "title": "A adição com três algarismos",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Adição com 3 algarismos no 3º ano: conta armada",
+   "metaDescription": "Adição com três algarismos no 3º ano: {L} aulas com atividades em {W} semanas para estimar, armar a conta com vai um, explicar cada passo e achar o erro.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-258"
+     ],
+     "title": "A conta armada com três algarismos",
+     "line": "EF03MA05"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-361"
+     ],
+     "title": "Vai um com três algarismos",
+     "line": "EF03MA05"
+    },
+    {
+     "point": "3:explain-written-addition",
+     "types": [
+      "G3-291"
+     ],
+     "title": "Explico cada passo e acho o erro",
+     "line": "EF03MA05"
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-389"
+     ],
+     "title": "Primeiro estimo a soma",
+     "line": "EF03MA06"
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-648"
+     ],
+     "title": "Este resultado é possível?",
+     "line": "EF03MA06 EF03MA05"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-subtracao",
+   "slug": "subtracao-com-reagrupamento-3-ano",
+   "title": "A subtração: troco e confiro",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Subtração com reagrupamento 3º ano: conta armada",
+   "metaDescription": "Subtração com reagrupamento no 3º ano: {L} aulas com atividades em {W} semanas para trocar com material dourado, armar a conta, vencer os zeros e conferir.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-502"
+     ],
+     "title": "Troco uma dezena por dez unidades",
+     "line": "EF03MA05"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-362"
+     ],
+     "title": "Quando há zeros: 500 − 236",
+     "line": "EF03MA05"
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G3-634"
+     ],
+     "title": "Tiro ou completo? Dois caminhos na reta",
+     "line": "EF03MA04 EF03MA05"
+    },
+    {
+     "point": "3:check-results",
+     "types": [
+      "G3-292"
+     ],
+     "title": "Confiro com a operação contrária",
+     "line": "EF03MA05"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-357",
+      "G3-363"
+     ],
+     "title": "Adição e subtração misturadas",
+     "line": "EF03MA05"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-problemas",
+   "slug": "problemas-de-adicao-e-subtracao-3-ano",
+   "title": "Problemas: dados, desenho, conta, resposta",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Problemas de adição e subtração no 3º ano: atividades",
+   "metaDescription": "Problemas de adição e subtração no 3º ano: {L} aulas em {W} semanas para achar os dados que servem, fazer um esquema, dar dois passos e inventar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:information-in-word-problems",
+     "types": [
+      "G3-992"
+     ],
+     "title": "De quais dados eu preciso?",
+     "line": "EF03MA06"
+    },
+    {
+     "point": "3:word-problems-with-sketch",
+     "types": [
+      "G3-175"
+     ],
+     "title": "Desenho um esquema de barras",
+     "line": "EF03MA06"
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "types": [
+      "G3-485"
+     ],
+     "title": "Problemas de duas etapas até 1.000",
+     "line": "EF03MA06"
+    },
+    {
+     "point": "3:invent-word-problems",
+     "types": [
+      "G3-290"
+     ],
+     "title": "Invento problemas com uma tabela",
+     "line": "EF03MA06"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-numeros-9999",
+   "slug": "numeros-de-quatro-algarismos-milhar-3-ano",
+   "title": "Milhares: os números até 9.999",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Unidade de milhar no 3º ano: números de 4 algarismos",
+   "metaDescription": "Números de quatro algarismos no 3º ano: {L} aulas com atividades em {W} semanas para formar milhares, ler, escrever, decompor, comparar e ordenar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:thousand-bundled",
+     "types": [
+      "G3-170"
+     ],
+     "title": "Milhar, centena, dezena, unidade",
+     "line": "EF03MA02"
+    },
+    {
+     "point": "3:thousand-bundled",
+     "types": [
+      "G3-171"
+     ],
+     "title": "Um número, muitas formas",
+     "line": "EF03MA01 EF03MA02"
+    },
+    {
+     "point": "3:compare-4-digit",
+     "types": [
+      "G3-325"
+     ],
+     "title": "Duelo dos milhares",
+     "line": "EF03MA01"
+    },
+    {
+     "point": "3:compare-order-to-10000",
+     "types": [
+      "G3-172"
+     ],
+     "title": "Os picos mais altos do Brasil",
+     "line": "EF03MA01 EF03MA04"
+    },
+    {
+     "point": "3:arithmetic-patterns",
+     "types": [
+      "G3-329"
+     ],
+     "title": "Conto em grandes saltos",
+     "line": "EF03MA10"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-tabuadas",
+   "slug": "tabuada-3-ano-do-6-ao-10-estrategias",
+   "title": "As tabuadas até o 10",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Tabuada no 3º ano: do 6 ao 10, truques e atividades",
+   "metaDescription": "A tabuada no 3º ano: {L} aulas com atividades em {W} semanas para construir as tabuadas até o 10 com saltos, linhas e colunas, dobros e decomposição.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:mult-number-line",
+     "types": [
+      "G3-308"
+     ],
+     "title": "Saltos iguais na reta",
+     "line": "EF03MA07 EF03MA10"
+    },
+    {
+     "point": "3:mult-equal-groups",
+     "types": [
+      "G3-301",
+      "G3-302"
+     ],
+     "title": "Linhas e colunas grandes",
+     "line": "EF03MA07"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-366",
+      "G3-358"
+     ],
+     "title": "A tabuada do 10 e a revisão do 2 ao 5",
+     "line": "EF03MA03 EF03MA07"
+    },
+    {
+     "point": "3:commutative",
+     "types": [
+      "G3-314",
+      "G3-410"
+     ],
+     "title": "Inverto a ordem e uso o que já sei",
+     "line": "EF03MA03 EF03MA07"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-402",
+      "G3-403"
+     ],
+     "title": "As tabuadas do 6 e do 7",
+     "line": "EF03MA03"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-404",
+      "G3-405"
+     ],
+     "title": "As tabuadas do 8 e do 9",
+     "line": "EF03MA03"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-482",
+      "G3-483"
+     ],
+     "title": "Decomponho uma multiplicação difícil",
+     "line": "EF03MA03"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-407"
+     ],
+     "title": "A tábua de multiplicação",
+     "line": "EF03MA03"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-multiplicacao",
+   "slug": "problemas-de-multiplicacao-3-ano-dezenas",
+   "title": "Multiplico dezenas, partes e problemas",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Problemas de multiplicação no 3º ano: atividades",
+   "metaDescription": "Multiplicação no 3º ano: {L} aulas com atividades em {W} semanas para multiplicar por dezenas inteiras, decompor o número maior e resolver e elaborar problemas.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-491"
+     ],
+     "title": "Multiplico por dezenas inteiras",
+     "line": "EF03MA03"
+    },
+    {
+     "point": "3:multiply-in-steps",
+     "types": [
+      "G3-636"
+     ],
+     "title": "Decomponho: 4 × 26 = 4 × 20 + 4 × 6",
+     "line": "EF03MA07"
+    },
+    {
+     "point": "3:times-as-many",
+     "types": [
+      "G3-910"
+     ],
+     "title": "Quatro vezes a quantidade",
+     "line": "EF03MA07"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-371",
+      "G3-375"
+     ],
+     "title": "Problemas de multiplicação",
+     "line": "EF03MA07"
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "types": [
+      "G3-487"
+     ],
+     "title": "Duas etapas: conta, estimativa, resposta",
+     "line": "EF03MA07 EF03MA06"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-divisao",
+   "slug": "divisao-3-ano-repartir-e-medir",
+   "title": "Divisão: reparto e formo grupos",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Divisão no 3º ano: repartir, formar grupos, atividades",
+   "metaDescription": "Divisão no 3º ano: {L} aulas com atividades em {W} semanas para repartir igualmente, formar grupos, usar a tabuada para dividir e resolver problemas.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:division-sharing",
+     "types": [
+      "G3-309"
+     ],
+     "title": "Reparto igualmente e escrevo 12 ÷ 3 = 4",
+     "line": "EF03MA08"
+    },
+    {
+     "point": "3:division-repeated-subtraction",
+     "types": [
+      "G3-310"
+     ],
+     "title": "Quantos grupos cabem? Salto até o zero",
+     "line": "EF03MA08"
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "types": [
+      "G3-311",
+      "G3-312"
+     ],
+     "title": "O fator que falta",
+     "line": "EF03MA08 EF03MA03"
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "types": [
+      "G3-369"
+     ],
+     "title": "Famílias de multiplicar e dividir",
+     "line": "EF03MA08"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-372",
+      "G3-373"
+     ],
+     "title": "Problemas de repartir e de formar grupos",
+     "line": "EF03MA08"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-374",
+      "G3-376"
+     ],
+     "title": "Multiplico ou divido?",
+     "line": "EF03MA07 EF03MA08"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-resto-partes",
+   "slug": "divisao-com-resto-3-ano-metade-terca-decima-parte",
+   "title": "O resto, a chave e as partes iguais",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Divisão com resto no 3º ano: atividades e a chave",
+   "metaDescription": "Divisão com resto no 3º ano: {L} aulas com atividades em {W} semanas para dizer quanto sobra, escrever na chave, decidir o que fazer com o resto e achar partes.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:division-remainder",
+     "types": [
+      "G3-380",
+      "G3-377"
+     ],
+     "title": "Quanto sobra?",
+     "line": "EF03MA08"
+    },
+    {
+     "point": "3:division-remainder",
+     "types": [
+      "G3-384",
+      "G3-382"
+     ],
+     "title": "Divisão exata ou não exata?",
+     "line": "EF03MA08"
+    },
+    {
+     "point": "3:division-remainder",
+     "types": [
+      "G3-383",
+      "G3-381"
+     ],
+     "title": "O resto é sempre menor que o divisor",
+     "line": "EF03MA08"
+    },
+    {
+     "point": "3:division-in-the-key",
+     "needs": "pt-math-9",
+     "title": "Escrevo a divisão na chave",
+     "line": "EF03MA08"
+    },
+    {
+     "point": "3:division-remainder",
+     "types": [
+      "G3-854"
+     ],
+     "title": "O que eu faço com o resto?",
+     "line": "EF03MA08"
+    },
+    {
+     "point": "3:named-parts-of-a-quantity",
+     "needs": "pt-math-10",
+     "title": "Metade, terça, quarta, quinta e décima parte",
+     "line": "EF03MA09"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-comprimento",
+   "slug": "medidas-de-comprimento-3-ano-unidades",
+   "title": "Medir comprimentos: qual unidade?",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Medidas de comprimento no 3º ano: m, cm e mm",
+   "metaDescription": "Medidas de comprimento no 3º ano: {L} aulas com atividades em {W} semanas para escolher a unidade e o instrumento, estimar e medir em m, cm e mm.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:units-give-different-numbers",
+     "types": [
+      "G1-676"
+     ],
+     "title": "O número depende da unidade",
+     "line": "EF03MA17"
+    },
+    {
+     "point": "2:choose-units",
+     "types": [
+      "G2-477"
+     ],
+     "title": "Qual unidade, qual instrumento?",
+     "line": "EF03MA18"
+    },
+    {
+     "point": "3:convert-and-order-quantities",
+     "types": [
+      "G3-176"
+     ],
+     "title": "Metro, centímetro, milímetro",
+     "line": "EF03MA19 EF03MA18"
+    },
+    {
+     "point": "3:line-plot-halves",
+     "types": [
+      "G3-493"
+     ],
+     "title": "Meço com meio centímetro",
+     "line": "EF03MA19"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-massa-capacidade",
+   "slug": "medidas-de-massa-e-capacidade-3-ano",
+   "title": "Rótulos e embalagens: L, mL, kg, g, mg",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Medidas de massa e capacidade no 3º ano: atividades",
+   "metaDescription": "Massa e capacidade no 3º ano: {L} aulas com atividades em {W} semanas para estimar, medir e ler rótulos e embalagens em litro, mililitro, quilo e grama.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:weights-benchmarks-weighing",
+     "types": [
+      "G3-294"
+     ],
+     "title": "Quanto pesa? Estimo e confiro",
+     "line": "EF03MA20"
+    },
+    {
+     "point": "3:read-the-label",
+     "needs": "pt-math-11",
+     "title": "Leio o rótulo: g, mg, mL",
+     "line": "EF03MA20"
+    },
+    {
+     "point": "3:liquid-volume-or-weight",
+     "types": [
+      "G3-949"
+     ],
+     "title": "Litro ou quilo? Escolho o que medir",
+     "line": "EF03MA18 EF03MA20"
+    },
+    {
+     "point": "3:weight-word-problems",
+     "types": [
+      "G3-295"
+     ],
+     "title": "Problemas de quilos no armazém",
+     "line": "EF03MA06 EF03MA08"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-figuras",
+   "slug": "figuras-planas-quadrilateros-congruentes-3-ano",
+   "title": "Figuras planas: lados, sobreposição, área",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Figuras planas no 3º ano: trapézio, paralelogramo, área",
+   "metaDescription": "Figuras planas no 3º ano: {L} aulas com atividades em {W} semanas para classificar pelos lados, reconhecer figuras congruentes e comparar qual cobre mais.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:classify-quadrilaterals",
+     "types": [
+      "G3-340"
+     ],
+     "title": "Quadrado e retângulo: qual é a diferença?",
+     "line": "EF03MA15"
+    },
+    {
+     "point": "3:trapezium-parallelogram",
+     "needs": "pt-math-12",
+     "title": "Trapézio e paralelogramo",
+     "line": "EF03MA15"
+    },
+    {
+     "point": "3:enlarge-reduce-grid",
+     "types": [
+      "G3-995"
+     ],
+     "title": "Figuras congruentes: mesma forma, mesmo tamanho",
+     "line": "EF03MA16"
+    },
+    {
+     "point": "3:unit-squares",
+     "types": [
+      "G3-785"
+     ],
+     "title": "Qual cobre mais? Comparo áreas",
+     "line": "EF03MA21"
+    },
+    {
+     "point": "3:same-area",
+     "types": [
+      "G3-338"
+     ],
+     "title": "O mesmo espaço, outra forma",
+     "line": "EF03MA21 EF03MA16"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-solidos-caminhos",
+   "slug": "planificacao-de-solidos-e-trajetos-3-ano",
+   "title": "Sólidos, planificações e trajetos",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Planificação de sólidos geométricos no 3º ano",
+   "metaDescription": "Sólidos e trajetos no 3º ano: {L} aulas com atividades em {W} semanas para nomear sólidos, reconhecer planificações e descrever caminhos em croquis.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:sort-solids-and-models",
+     "types": [
+      "G3-284"
+     ],
+     "title": "Os sólidos e os objetos do mundo",
+     "line": "EF03MA13"
+    },
+    {
+     "point": "3:faces-edges-vertices",
+     "types": [
+      "G3-911"
+     ],
+     "title": "Prismas e pirâmides: faces, arestas, vértices",
+     "line": "EF03MA14"
+    },
+    {
+     "point": "3:cube-and-cuboid-nets",
+     "types": [
+      "G3-285"
+     ],
+     "title": "A planificação: que sólido se forma?",
+     "line": "EF03MA14"
+    },
+    {
+     "point": "3:cube-nets-and-tipping",
+     "types": [
+      "G3-994"
+     ],
+     "title": "A planificação do cubo e o dado",
+     "line": "EF03MA14"
+    },
+    {
+     "point": "3:give-and-follow-directions",
+     "types": [
+      "G3-775"
+     ],
+     "title": "Dou e sigo um trajeto",
+     "line": "EF03MA12"
+    },
+    {
+     "point": "3:give-and-follow-directions",
+     "types": [
+      "G3-930"
+     ],
+     "title": "O croqui e a maquete da nossa escola",
+     "line": "EF03MA12"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-horas",
+   "slug": "horas-relogio-analogico-e-digital-3-ano",
+   "title": "Horas, minutos e segundos",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Horas no relógio analógico e digital: 3º ano",
+   "metaDescription": "Horas no 3º ano: {L} aulas com atividades em {W} semanas para ler relógios de ponteiros e digitais, anotar início e término e calcular a duração.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-148"
+     ],
+     "title": "O relógio de ponteiros: hora em ponto",
+     "line": "EF03MA23"
+    },
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-149",
+      "G1-150"
+     ],
+     "title": "E meia: ponteiros e relógio digital",
+     "line": "EF03MA23"
+    },
+    {
+     "point": "2:time-5-min-quarter",
+     "types": [
+      "G2-250",
+      "G2-249"
+     ],
+     "title": "De cinco em cinco minutos",
+     "line": "EF03MA23"
+    },
+    {
+     "point": "1:time-set-hands",
+     "types": [
+      "G1-235",
+      "G1-236"
+     ],
+     "title": "Desenho os ponteiros",
+     "line": "EF03MA23"
+    },
+    {
+     "point": "3:time-to-minute",
+     "types": [
+      "G3-354"
+     ],
+     "title": "A hora certa, minuto a minuto",
+     "line": "EF03MA23"
+    },
+    {
+     "point": "3:time-12-24",
+     "types": [
+      "G3-355"
+     ],
+     "title": "14 horas são 2 horas da tarde",
+     "line": "EF03MA23"
+    },
+    {
+     "point": "3:elapsed-duration",
+     "types": [
+      "G3-344",
+      "G3-475"
+     ],
+     "title": "Quanto tempo passou?",
+     "line": "EF03MA22"
+    },
+    {
+     "point": "3:add-subtract-time",
+     "types": [
+      "G3-356"
+     ],
+     "title": "A que horas começa? A que horas termina?",
+     "line": "EF03MA22 EF03MA23"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-dinheiro",
+   "slug": "sistema-monetario-3-ano-compra-venda-troco",
+   "title": "Comprar, vender, trocar, poupar",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Sistema monetário no 3º ano: compra, venda e troco",
+   "metaDescription": "Dinheiro no 3º ano: {L} aulas com atividades em {W} semanas para comparar valores, somar reais e centavos, conferir o troco e planejar uma compra.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:add-subtract-prices",
+     "types": [
+      "G3-181"
+     ],
+     "title": "Somo reais com reais, centavos com centavos",
+     "line": "EF03MA24"
+    },
+    {
+     "point": "3:quantity-and-price",
+     "types": [
+      "G3-280"
+     ],
+     "title": "Se 3 custam 24 reais, quanto custam 5?",
+     "line": "EF03MA24 EF03MA08"
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-641"
+     ],
+     "title": "O dinheiro dá? Faço uma estimativa",
+     "line": "EF03MA24 EF03MA06"
+    },
+    {
+     "point": "3:savings-plans-decisions",
+     "types": [
+      "G3-908"
+     ],
+     "title": "O plano de compra da turma",
+     "line": "EF03MA24"
+    }
+   ]
+  },
+  {
+   "id": "pt3-mat-dados-acaso",
+   "slug": "graficos-tabelas-e-chance-3-ano",
+   "title": "Dados e chance",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Gráficos, tabelas e chance no 3º ano: atividades",
+   "metaDescription": "Dados e chance no 3º ano: {L} aulas com atividades em {W} semanas para ler gráficos de barras e tabelas, fazer uma pesquisa e listar resultados possíveis.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-332",
+      "G3-334"
+     ],
+     "title": "Gráficos com escala: leio e monto",
+     "line": "EF03MA26 EF03MA27"
+    },
+    {
+     "point": "3:two-way-table",
+     "types": [
+      "G3-183"
+     ],
+     "title": "A tabela de dupla entrada",
+     "line": "EF03MA26 EF03MA27"
+    },
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-645"
+     ],
+     "title": "Leio o gráfico com atenção: o que ele mostra mesmo?",
+     "line": "EF03MA27"
+    },
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-632"
+     ],
+     "title": "A nossa pesquisa com até 50 pessoas",
+     "line": "EF03MA28"
+    },
+    {
+     "point": "3:chance-more-likely",
+     "types": [
+      "G3-484"
+     ],
+     "title": "De qual sacola é mais provável?",
+     "line": "EF03MA25"
+    },
+    {
+     "point": "3:chance-experiments",
+     "types": [
+      "G3-288"
+     ],
+     "title": "Faço uma previsão, sorteio e comparo",
+     "line": "EF03MA25"
+    },
+    {
+     "point": "3:count-all-possibilities",
+     "types": [
+      "G3-646"
+     ],
+     "title": "Quais são todos os resultados possíveis?",
+     "line": "EF03MA25"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "pt3-mat-numeros-1000",
+   "pt3-mat-adicao",
+   "pt3-mat-subtracao",
+   "pt3-mat-problemas",
+   "pt3-mat-numeros-9999",
+   "pt3-mat-tabuadas",
+   "pt3-mat-multiplicacao",
+   "pt3-mat-divisao",
+   "pt3-mat-resto-partes",
+   "pt3-mat-comprimento",
+   "pt3-mat-massa-capacidade",
+   "pt3-mat-figuras",
+   "pt3-mat-solidos-caminhos",
+   "pt3-mat-horas",
+   "pt3-mat-dinheiro",
+   "pt3-mat-dados-acaso"
+  ]
+ }
+}

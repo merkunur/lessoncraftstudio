@@ -1,0 +1,527 @@
+{
+ "$comment": "Raciocínio, estratégia e computação desplugada, educação infantil to 3º ano: the Brazilian year authored 2026-12-28 on the BNCC (Matemática, Espaços, tempos, quantidades, relações e transformações) and the BNCC Computação. See docs/daily-teaching-system/year/YEAR-ADAPT.pt.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines pt/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "ptk-rac-observo",
+   "slug": "jogos-de-logica-e-atencao-educacao-infantil",
+   "title": "Observo, comparo e penso",
+   "grade": "K",
+   "subject": "thinking",
+   "metaTitle": "Jogos de lógica e atenção na educação infantil",
+   "metaDescription": "Lógica na educação infantil: {L} aulas com atividades em {W} semanas com iguais e diferentes, jogo dos erros, sombras e labirintos para observar e pensar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ],
+     "title": "Igual ou diferente?",
+     "line": "EI03ET01"
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ],
+     "title": "Acho as diferenças",
+     "line": "EI03ET01"
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ],
+     "title": "De quem é a sombra?",
+     "line": "EI03ET01"
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405",
+      "K-406"
+     ],
+     "title": "Labirintos: acho o caminho",
+     "line": "EI03CO03"
+    }
+   ]
+  },
+  {
+   "id": "ptk-com-passos",
+   "slug": "computacao-desplugada-educacao-infantil-passos",
+   "title": "Passo a passo: brinco de robô",
+   "grade": "K",
+   "subject": "thinking",
+   "metaTitle": "Computação desplugada na educação infantil",
+   "metaDescription": "Computação desplugada na educação infantil: {L} aulas com atividades em {W} semanas para seguir passos, guiar a joaninha com setas e comparar soluções.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:follow-steps-in-order",
+     "types": [
+      "K-934"
+     ],
+     "title": "Escuto e faço: um passo depois do outro",
+     "line": "EI03CO02"
+    },
+    {
+     "point": "K:arrow-code-paths",
+     "types": [
+      "K-958"
+     ],
+     "title": "A joaninha anda com setas",
+     "line": "EI03CO03"
+    },
+    {
+     "point": "K:treasure-map-for-a-friend",
+     "types": [
+      "K-183"
+     ],
+     "title": "O mapa do tesouro para um amigo",
+     "line": "EI03CO04"
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "title": "Dois barcos: qual leva mais?",
+     "line": "EI03CO05"
+    }
+   ]
+  },
+  {
+   "id": "ptk-com-maquinas",
+   "slug": "maquinas-ligado-desligado-telas-educacao-infantil",
+   "title": "Máquinas, botões e telas",
+   "grade": "K",
+   "subject": "thinking",
+   "metaTitle": "Máquinas e telas na educação infantil: atividades",
+   "metaDescription": "Máquinas e telas na educação infantil: {L} aulas com atividades em {W} semanas sobre ligado e desligado, botões e voz, verdade ou mentira e cuidado com telas.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "title": "Ligado ou desligado? Precisa de energia?",
+     "line": "EI03CO07"
+    },
+    {
+     "point": "K:how-i-talk-to-a-machine",
+     "needs": "pt-math-14",
+     "title": "Como eu falo com a máquina?",
+     "line": "EI03CO08"
+    },
+    {
+     "point": "K:digital-tools-safely",
+     "types": [
+      "K-889"
+     ],
+     "title": "Para que serve? Uso com um adulto",
+     "line": "EI03CO09 EI03CO10"
+    },
+    {
+     "point": "K:real-or-made-up",
+     "types": [
+      "K-192"
+     ],
+     "title": "Verdade ou mentira? O gato está na caixa",
+     "line": "EI03CO06"
+    },
+    {
+     "point": "K:what-to-share-online",
+     "types": [
+      "K-740"
+     ],
+     "title": "O que eu posso mostrar? Peço antes",
+     "line": "EI03CO10"
+    },
+    {
+     "point": "K:my-favourite-media",
+     "types": [
+      "K-789"
+     ],
+     "title": "Livro, música, tela, brincadeira",
+     "line": "EI03CO11"
+    }
+   ]
+  },
+  {
+   "id": "pt1-rac-pistas",
+   "slug": "jogos-de-logica-1-ano-sudoku-labirintos",
+   "title": "Pistas, labirintos e sudoku",
+   "grade": "1",
+   "subject": "thinking",
+   "metaTitle": "Jogos de lógica no 1º ano: sudoku e labirintos",
+   "metaDescription": "Jogos de lógica no 1º ano: {L} aulas com atividades em uma semana com jogo dos erros, labirintos, sudoku de figuras e pistas para riscar e descobrir quem é.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413",
+      "G1-415"
+     ],
+     "title": "Quantas diferenças eu encontro?",
+     "line": "EF01MA02"
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-422",
+      "G1-423"
+     ],
+     "title": "O caminho mais curto",
+     "line": "EF01CO02"
+    },
+    {
+     "point": "1:picture-sudoku",
+     "types": [
+      "G1-158",
+      "G1-471"
+     ],
+     "title": "Sudoku de figuras",
+     "line": "EF01MA10"
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "title": "Leio as pistas: quem é?",
+     "line": "EF01MA09"
+    }
+   ]
+  },
+  {
+   "id": "pt1-com-passos",
+   "slug": "computacao-desplugada-1-ano-algoritmos",
+   "title": "Algoritmos, mensagens e códigos",
+   "grade": "1",
+   "subject": "thinking",
+   "metaTitle": "Computação desplugada no 1º ano: algoritmos e códigos",
+   "metaDescription": "Computação desplugada no 1º ano: {L} aulas com atividades em {W} semanas para seguir e criar passos, organizar objetos, mandar mensagens e usar códigos.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:sort-by-property",
+     "types": [
+      "G1-898"
+     ],
+     "title": "Organizo pela forma, pela cor",
+     "line": "EF01CO01 EF01MA09"
+    },
+    {
+     "point": "1:code-a-path",
+     "types": [
+      "G1-920"
+     ],
+     "title": "O robô: avance, vire, avance",
+     "line": "EF01CO02 EF01CO03 EF15CO02"
+    },
+    {
+     "point": "K:ways-to-send-a-message",
+     "types": [
+      "K-739"
+     ],
+     "title": "Como a mensagem chega?",
+     "line": "EF01CO04"
+    },
+    {
+     "point": "1:light-messages",
+     "types": [
+      "G1-633"
+     ],
+     "title": "Mensagens com luz: o nosso código",
+     "line": "EF01CO05 EF15CO05"
+    },
+    {
+     "point": "1:media-in-my-day",
+     "types": [
+      "G1-958"
+     ],
+     "title": "Tecnologias que ajudam pessoas",
+     "line": "EF01CO06"
+    },
+    {
+     "point": "1:online-feels-wrong-get-help",
+     "types": [
+      "G1-896"
+     ],
+     "title": "Algo estranho na tela: peço ajuda",
+     "line": "EF01CO07"
+    }
+   ]
+  },
+  {
+   "id": "pt2-rac-tentativas",
+   "slug": "desafios-de-raciocinio-logico-2-ano",
+   "title": "Tento, confiro e explico",
+   "grade": "2",
+   "subject": "thinking",
+   "metaTitle": "Desafios de raciocínio lógico no 2º ano: atividades",
+   "metaDescription": "Desafios de lógica no 2º ano: {L} aulas com atividades em uma semana para achar dez diferenças, usar pistas, buscar todos os jeitos e tentar até dar certo.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ],
+     "title": "Dez diferenças no jardim",
+     "line": "EF02CO01"
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319",
+      "G2-344"
+     ],
+     "title": "Três pistas, uma resposta",
+     "line": "EF02MA22"
+    },
+    {
+     "point": "2:find-all-combinations",
+     "types": [
+      "G2-943"
+     ],
+     "title": "Suco e lanche: acho todos os jeitos",
+     "line": "EF02MA21"
+    },
+    {
+     "point": "2:guess-and-check",
+     "types": [
+      "G2-002"
+     ],
+     "title": "Tento, confiro, corrijo",
+     "line": "EF02MA06"
+    }
+   ]
+  },
+  {
+   "id": "pt2-com-programas",
+   "slug": "computacao-desplugada-2-ano-repeticao-hardware",
+   "title": "Modelos, repetições e máquinas",
+   "grade": "2",
+   "subject": "thinking",
+   "metaTitle": "Computação desplugada no 2º ano: repetição e máquinas",
+   "metaDescription": "Computação desplugada no 2º ano: {L} aulas com atividades em {W} semanas sobre modelos, repetir passos, máquinas programadas, hardware e software e segurança.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:models-of-land-water",
+     "types": [
+      "G2-853"
+     ],
+     "title": "O modelo mostra o quê?",
+     "line": "EF02CO01"
+    },
+    {
+     "point": "3:block-program-repeat",
+     "types": [
+      "G3-197"
+     ],
+     "title": "Repita 3 vezes: programas mais curtos",
+     "line": "EF02CO02 EF15CO02"
+    },
+    {
+     "point": "3:input-processing-output",
+     "types": [
+      "G3-209"
+     ],
+     "title": "O que a máquina recebe e o que ela devolve",
+     "line": "EF02CO03"
+    },
+    {
+     "point": "3:controlled-by-a-program",
+     "types": [
+      "G3-222"
+     ],
+     "title": "Hardware e software: a parte que toco e o programa",
+     "line": "EF02CO04 EF02CO05"
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ],
+     "title": "Este pedido é seguro?",
+     "line": "EF02CO06"
+    }
+   ]
+  },
+  {
+   "id": "pt3-rac-estrategias",
+   "slug": "desafios-de-matematica-3-ano-logica-estrategias",
+   "title": "Escolho uma estratégia",
+   "grade": "3",
+   "subject": "thinking",
+   "metaTitle": "Desafios de lógica e matemática no 3º ano: atividades",
+   "metaDescription": "Desafios de lógica no 3º ano: {L} aulas com atividades em uma semana com dois círculos, muitas pistas, sudoku, quadrados mágicos e quatro estratégias.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ],
+     "title": "Classifico em dois círculos",
+     "line": "EF03MA15"
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378",
+      "G3-379"
+     ],
+     "title": "Muitas pistas, uma solução",
+     "line": "EF03MA26"
+    },
+    {
+     "point": "3:magic-squares",
+     "types": [
+      "G3-349"
+     ],
+     "title": "Quadrados mágicos",
+     "line": "EF03MA03 EF03MA11"
+    },
+    {
+     "point": "3:latin-square-sudoku",
+     "types": [
+      "G3-348"
+     ],
+     "title": "O grande sudoku de figuras",
+     "line": "EF03MA10"
+    },
+    {
+     "point": "3:choose-a-strategy",
+     "types": [
+      "G3-006"
+     ],
+     "title": "Desenho, tento, faço uma tabela, começo pelo fim",
+     "line": "EF03MA06 EF03MA08"
+    }
+   ]
+  },
+  {
+   "id": "pt3-com-programo",
+   "slug": "computacao-desplugada-3-ano-programar",
+   "title": "Verdadeiro ou falso? Programo e testo",
+   "grade": "3",
+   "subject": "thinking",
+   "metaTitle": "Computação desplugada no 3º ano: programar sem computador",
+   "metaDescription": "Computação desplugada no 3º ano: {L} aulas com atividades em {W} semanas para usar verdadeiro e falso, repetir até chegar, dividir problemas e codificar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:check-statements-against-text",
+     "types": [
+      "G3-465"
+     ],
+     "title": "Verdadeiro ou falso? E com «não»?",
+     "line": "EF03CO01"
+    },
+    {
+     "point": "3:program-a-sequence",
+     "types": [
+      "G3-210"
+     ],
+     "title": "Repita até chegar: o robô e a parede",
+     "line": "EF03CO02"
+    },
+    {
+     "point": "3:program-a-traffic-light",
+     "types": [
+      "G3-223"
+     ],
+     "title": "Divido o problema: o semáforo da nossa rua",
+     "line": "EF03CO03 EF15CO02"
+    },
+    {
+     "point": "3:computer-in-out-store",
+     "types": [
+      "G3-221"
+     ],
+     "title": "Partes do computador: entrada, saída, memória",
+     "line": "EF03CO06 EF15CO06"
+    },
+    {
+     "point": "3:code-or-encryption",
+     "types": [
+      "G3-206"
+     ],
+     "title": "Código aberto ou código secreto?",
+     "line": "EF15CO05"
+    }
+   ]
+  },
+  {
+   "id": "pt3-com-dados",
+   "slug": "dados-e-informacao-3-ano-pesquisa-na-internet",
+   "title": "Dados, arquivos e busca",
+   "grade": "3",
+   "subject": "thinking",
+   "metaTitle": "Dados e informação no 3º ano: computação desplugada",
+   "metaDescription": "Dados e informação no 3º ano: {L} aulas com atividades em {W} semanas para transformar dados em informação, escolher o formato, buscar e pedir permissão.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:questions-about-data",
+     "types": [
+      "G3-287"
+     ],
+     "title": "Dos dados à informação",
+     "line": "EF03CO04 EF15CO01"
+    },
+    {
+     "point": "3:text-photo-sound-video",
+     "needs": "pt-math-15",
+     "title": "Texto, foto, som, vídeo",
+     "line": "EF03CO05 EF03CO08"
+    },
+    {
+     "point": "3:search-words",
+     "types": [
+      "G3-762"
+     ],
+     "title": "Busco na internet com boas palavras",
+     "line": "EF03CO07 EF15CO08"
+    },
+    {
+     "point": "3:may-i-use-the-picture",
+     "types": [
+      "G3-012"
+     ],
+     "title": "Posso usar esta foto? A quem eu pergunto?",
+     "line": "EF15CO09"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "pt1-rac-pistas",
+   "pt1-com-passos"
+  ],
+  "2": [
+   "pt2-rac-tentativas",
+   "pt2-com-programas"
+  ],
+  "3": [
+   "pt3-rac-estrategias",
+   "pt3-com-programo",
+   "pt3-com-dados"
+  ],
+  "K": [
+   "ptk-rac-observo",
+   "ptk-com-passos",
+   "ptk-com-maquinas"
+  ]
+ }
+}

@@ -1,0 +1,1050 @@
+{
+ "$comment": "2º ano, Matemática: the Brazilian year authored 2026-12-28 on the BNCC (Matemática, Espaços, tempos, quantidades, relações e transformações) and the BNCC Computação. See docs/daily-teaching-system/year/YEAR-ADAPT.pt.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines pt/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "pt2-mat-numeros-100",
+   "slug": "numeros-ate-100-revisao-2-ano",
+   "title": "Os números até 100: revisão",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Números até 100 no 2º ano: revisão e atividades",
+   "metaDescription": "Revisão dos números até 100 no 2º ano: {L} aulas com atividades em {W} semanas, com dezenas e unidades, quadro numérico, par e ímpar, reta e sinais < e >.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:bundle-ten-ones",
+     "types": [
+      "G1-560",
+      "G2-404"
+     ],
+     "title": "Agrupo de dez em dez",
+     "line": "EF02MA04"
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "types": [
+      "G2-321",
+      "G2-322"
+     ],
+     "title": "Saltos no quadro numérico",
+     "line": "EF02MA09 EF02MA10"
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "types": [
+      "G2-323"
+     ],
+     "title": "Quantos saltos há de 34 a 57?",
+     "line": "EF02MA09"
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "types": [
+      "G1-137",
+      "G1-114"
+     ],
+     "title": "Os sinais < e >: qual é maior?",
+     "line": "EF02MA01"
+    },
+    {
+     "point": "1:true-false-equations",
+     "types": [
+      "G1-453"
+     ],
+     "title": "O sinal =: os dois lados valem o mesmo",
+     "line": "EF02MA05"
+    },
+    {
+     "point": "2:odd-even",
+     "types": [
+      "G2-351",
+      "G2-352"
+     ],
+     "title": "Par ou ímpar? Olho as unidades",
+     "line": "EF02MA10"
+    },
+    {
+     "point": "2:number-line-not-from-zero",
+     "types": [
+      "G2-305",
+      "G2-310"
+     ],
+     "title": "Uma reta que não começa no 0",
+     "line": "EF02MA01"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-calendario",
+   "slug": "calendario-meses-datas-2-ano-atividades",
+   "title": "Calendário: quantos dias faltam?",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Calendário no 2º ano: atividades com datas e duração",
+   "metaDescription": "Calendário no 2º ano: {L} aulas com atividades em uma semana para ler o mês, contar os dias entre duas datas e planejar a agenda da turma durante o ano.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-277",
+      "G2-296"
+     ],
+     "title": "Leio o calendário do mês",
+     "line": "EF02MA18"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G1-086"
+     ],
+     "title": "A agenda da nossa turma",
+     "line": "EF02MA18"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-297"
+     ],
+     "title": "Um mês cheio de compromissos",
+     "line": "EF02MA18"
+    },
+    {
+     "point": "2:from-this-date-to-that",
+     "needs": "pt-math-2",
+     "title": "De uma data até a outra",
+     "line": "EF02MA18"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-calculo-mental",
+   "slug": "calculo-mental-ate-100-2-ano",
+   "title": "Cálculo mental até 100",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Cálculo mental no 2º ano: estratégias e atividades",
+   "metaDescription": "Cálculo mental no 2º ano: {L} aulas com atividades em {W} semanas para somar e subtrair de cabeça até 100, explicar o seu jeito e conferir o resultado.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:addition-tables-both-ways",
+     "types": [
+      "G2-168"
+     ],
+     "title": "A tábua de adição, de ida e de volta",
+     "line": "EF02MA05"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-557"
+     ],
+     "title": "Somo passando pela dezena: 28 + 5",
+     "line": "EF02MA05"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G2-504"
+     ],
+     "title": "Somo dezenas e unidades: 34 + 25",
+     "line": "EF02MA05"
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G2-500",
+      "G2-501"
+     ],
+     "title": "Somo e subtraio na reta vazia",
+     "line": "EF02MA05 EF02MA06"
+    },
+    {
+     "point": "2:add-9-19-29",
+     "types": [
+      "G2-157"
+     ],
+     "title": "Somo 9, 19 e 29; subtraio 9",
+     "line": "EF02MA05"
+    },
+    {
+     "point": "2:explain-strategies",
+     "types": [
+      "G2-635"
+     ],
+     "title": "O seu jeito e o meu jeito: 47 + 28",
+     "line": "EF02MA05 EF02MA06"
+    },
+    {
+     "point": "1:bonds-to-100",
+     "types": [
+      "G1-440"
+     ],
+     "title": "Os amigos do 100",
+     "line": "EF02MA04 EF02MA05"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-problemas-100",
+   "slug": "probleminhas-ate-100-adicao-subtracao-2-ano",
+   "title": "Problemas até 100: pergunta, conta, resposta",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Problemas de adição e subtração no 2º ano: atividades",
+   "metaDescription": "Problemas até 100 no 2º ano: {L} aulas em {W} semanas para juntar, acrescentar, separar e retirar, achar o dado que falta, fazer duas etapas e inventar perguntas.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-506"
+     ],
+     "title": "Pergunta, conta e resposta",
+     "line": "EF02MA06"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-510"
+     ],
+     "title": "Quantos havia no começo?",
+     "line": "EF02MA06"
+    },
+    {
+     "point": "2:missing-number-anywhere",
+     "types": [
+      "G2-843"
+     ],
+     "title": "O que falta: o começo, a mudança ou o fim?",
+     "line": "EF02MA06"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-512"
+     ],
+     "title": "Quem tem mais? Quantos a mais?",
+     "line": "EF02MA03 EF02MA06"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-509"
+     ],
+     "title": "Desenho uma barra para entender",
+     "line": "EF02MA06"
+    },
+    {
+     "point": "2:ask-and-write-story-problems",
+     "types": [
+      "G2-961"
+     ],
+     "title": "O que dá para calcular? Invento a pergunta",
+     "line": "EF02MA06"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-489",
+      "G2-511"
+     ],
+     "title": "Problemas de duas etapas",
+     "line": "EF02MA06"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-caminhos-plantas",
+   "slug": "localizacao-trajetos-plantas-2-ano-atividades",
+   "title": "Caminhos e plantas: por onde eu vou?",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Localização e deslocamento no 2º ano: atividades",
+   "metaDescription": "Localização no 2º ano: {L} aulas com atividades em {W} semanas para descrever caminhos, virar à direita e à esquerda, ler uma planta e esboçar o próprio roteiro.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:routes-on-a-plan",
+     "types": [
+      "G2-962"
+     ],
+     "title": "Sigo o caminho e digo onde cheguei",
+     "line": "EF02MA12 EF02MA13"
+    },
+    {
+     "point": "2:program-a-path",
+     "types": [
+      "G2-167"
+     ],
+     "title": "O robô no quadriculado: siga, escolha, escreva",
+     "line": "EF02MA12"
+    },
+    {
+     "point": "3:plans-and-perspectives",
+     "types": [
+      "G3-998"
+     ],
+     "title": "A planta de um cômodo e o meu roteiro",
+     "line": "EF02MA13 EF02MA12"
+    },
+    {
+     "point": "2:views-of-objects",
+     "types": [
+      "G2-965"
+     ],
+     "title": "Visto de cima, de frente, do lado",
+     "line": "EF02MA12"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-centenas",
+   "slug": "centena-dezena-unidade-2-ano-atividades",
+   "title": "Centenas, dezenas e unidades",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Centena, dezena e unidade no 2º ano: atividades",
+   "metaDescription": "Centenas, dezenas e unidades no 2º ano: {L} aulas com atividades em {W} semanas para formar, ler, escrever e decompor números de três algarismos.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:read-build-3-digit",
+     "types": [
+      "G2-756"
+     ],
+     "title": "As centenas: de 100 a 900",
+     "line": "EF02MA04 EF02MA01"
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "types": [
+      "G2-222",
+      "G2-227",
+      "G2-224"
+     ],
+     "title": "Leio os blocos e escrevo o número",
+     "line": "EF02MA04"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-223"
+     ],
+     "title": "Quantas centenas, dezenas e unidades?",
+     "line": "EF02MA04 EF02MA01"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-225"
+     ],
+     "title": "Quanto vale o 4 neste número?",
+     "line": "EF02MA01"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-401"
+     ],
+     "title": "Componho e decomponho: 134 = 100 + 30 + 4",
+     "line": "EF02MA04"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-491"
+     ],
+     "title": "De 101 a 999 por extenso",
+     "line": "EF02MA04"
+    },
+    {
+     "point": "2:guess-then-count-to-1000",
+     "needs": "pt-math-3",
+     "title": "Quantos você acha que tem?",
+     "line": "EF02MA02 EF02MA03"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-ate-1000",
+   "slug": "comparar-e-ordenar-numeros-ate-1000-2-ano",
+   "title": "Comparo, ordeno e sigo a regra até 1.000",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Números até 1000 no 2º ano: comparar, ordenar, sequências",
+   "metaDescription": "Números até 1.000 no 2º ano: {L} aulas com atividades em {W} semanas para comparar pela ordem que decide, ordenar e completar sequências numéricas.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:chart-within-1000",
+     "types": [
+      "G2-394"
+     ],
+     "title": "Digo a sequência de 1 em 1 até 1.000",
+     "line": "EF02MA09"
+    },
+    {
+     "point": "2:hundred-more-less",
+     "types": [
+      "G2-226"
+     ],
+     "title": "100 a mais, 100 a menos",
+     "line": "EF02MA09 EF02MA01"
+    },
+    {
+     "point": "2:skip-count-5-10-100",
+     "types": [
+      "G2-304",
+      "G2-314"
+     ],
+     "title": "Conto de 5 em 5 e de 10 em 10",
+     "line": "EF02MA09"
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-219"
+     ],
+     "title": "Duelo de números de três algarismos",
+     "line": "EF02MA01"
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-399"
+     ],
+     "title": "Qual ordem decide?",
+     "line": "EF02MA01"
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-220",
+      "G2-398"
+     ],
+     "title": "Ordeno números e formo o maior",
+     "line": "EF02MA01"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-405"
+     ],
+     "title": "Quem sou eu? Charadas com números",
+     "line": "EF02MA01 EF02MA04"
+    },
+    {
+     "point": "2:operative-packets",
+     "types": [
+      "G2-960"
+     ],
+     "title": "Contas que se parecem: o que você descobre?",
+     "line": "EF02MA10 EF02MA11"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-figuras-solidos",
+   "slug": "figuras-planas-e-solidos-geometricos-2-ano",
+   "title": "Figuras planas e sólidos: comparo e classifico",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Figuras planas e sólidos no 2º ano: atividades",
+   "metaDescription": "Figuras planas e sólidos no 2º ano: {L} aulas com atividades em {W} semanas para reconhecer, comparar e nomear cubo, pirâmide, cone, cilindro, esfera e figuras.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:solids-in-real-life",
+     "types": [
+      "G2-243",
+      "K-644"
+     ],
+     "title": "Sólidos geométricos ao meu redor",
+     "line": "EF02MA14"
+    },
+    {
+     "point": "2:flat-or-solid",
+     "types": [
+      "G2-244"
+     ],
+     "title": "É figura plana ou sólido?",
+     "line": "EF02MA14 EF02MA15"
+    },
+    {
+     "point": "2:3d-faces-edges-vertices",
+     "types": [
+      "G2-164"
+     ],
+     "title": "Cubo, bloco retangular e pirâmide: conto as faces",
+     "line": "EF02MA14"
+    },
+    {
+     "point": "2:2d-attributes",
+     "types": [
+      "G2-241"
+     ],
+     "title": "Separo as figuras pelos lados",
+     "line": "EF02MA15"
+    },
+    {
+     "point": "2:draw-shapes-on-grid",
+     "types": [
+      "G2-964"
+     ],
+     "title": "Desenho figuras no papel quadriculado",
+     "line": "EF02MA15"
+    },
+    {
+     "point": "1:tangram-compose",
+     "types": [
+      "G1-489"
+     ],
+     "title": "Que figura dá para montar com estas peças?",
+     "line": "EF02MA15"
+    },
+    {
+     "point": "2:shapes-from-clues",
+     "types": [
+      "G2-844"
+     ],
+     "title": "Quem sou eu? Pistas de lados e vértices",
+     "line": "EF02MA15"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-adicao-armada",
+   "slug": "adicao-com-reagrupamento-vai-um-2-ano",
+   "title": "A conta armada: vai um",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Adição com reagrupamento 2º ano: vai um, atividades",
+   "metaDescription": "Adição com reagrupamento no 2º ano: {L} aulas em {W} semanas para trocar dez unidades por uma dezena, armar a conta, escrever o vai um e resolver problemas.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:add-with-blocks",
+     "types": [
+      "G1-573"
+     ],
+     "title": "Dez unidades viram uma dezena",
+     "line": "EF02MA06"
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-255"
+     ],
+     "title": "Armo a conta: unidade embaixo de unidade",
+     "line": "EF02MA05"
+    },
+    {
+     "point": "1:column-addition-with-a-carry",
+     "types": [
+      "G1-923"
+     ],
+     "title": "Onde escrevo o «vai um»?",
+     "line": "EF02MA05 EF02MA06"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-359"
+     ],
+     "title": "Pratico a adição com vai um",
+     "line": "EF02MA05"
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-514"
+     ],
+     "title": "Três números numa conta armada",
+     "line": "EF02MA05"
+    },
+    {
+     "point": "2:story-problems-within-1000",
+     "types": [
+      "G2-842"
+     ],
+     "title": "Problemas de juntar e acrescentar",
+     "line": "EF02MA06"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-subtracao-armada",
+   "slug": "subtracao-com-reagrupamento-2-ano",
+   "title": "A subtração: troco uma dezena por dez",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Subtração com reagrupamento 2º ano: atividades",
+   "metaDescription": "Subtração com reagrupamento no 2º ano: {L} aulas com atividades em {W} semanas para trocar uma barra por dez cubinhos, armar a conta e conferir com a adição.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:subtract-with-blocks",
+     "types": [
+      "G2-205"
+     ],
+     "title": "Tiro os blocos",
+     "line": "EF02MA06"
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-256"
+     ],
+     "title": "Armo a subtração",
+     "line": "EF02MA05"
+    },
+    {
+     "point": "2:subtract-with-blocks",
+     "types": [
+      "G2-513"
+     ],
+     "title": "Dá para tirar? Troco uma dezena por 10 unidades",
+     "line": "EF02MA06"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-360"
+     ],
+     "title": "Subtração com troca",
+     "line": "EF02MA05"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-multiplicacao",
+   "slug": "multiplicacao-2-ano-grupos-iguais-tabuada",
+   "title": "Multiplicação: a mesma quantidade muitas vezes",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Multiplicação no 2º ano: grupos iguais e tabuada, atividades",
+   "metaDescription": "Multiplicação no 2º ano: {L} aulas com atividades em {W} semanas, com parcelas iguais, linhas e colunas, o sinal × e as tabuadas do 2, do 3, do 4 e do 5.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:skip-count-3-4",
+     "types": [
+      "G2-207",
+      "G2-208"
+     ],
+     "title": "Conto de 3 em 3 e de 4 em 4",
+     "line": "EF02MA09 EF02MA11 EF02MA07"
+    },
+    {
+     "point": "2:equal-groups-times",
+     "types": [
+      "G2-209"
+     ],
+     "title": "Somo parcelas iguais",
+     "line": "EF02MA07"
+    },
+    {
+     "point": "2:equal-groups-times",
+     "types": [
+      "G2-210",
+      "G2-213"
+     ],
+     "title": "Da adição de parcelas iguais ao sinal ×",
+     "line": "EF02MA07"
+    },
+    {
+     "point": "2:arrays",
+     "types": [
+      "G2-211",
+      "G2-212"
+     ],
+     "title": "Linhas e colunas",
+     "line": "EF02MA07"
+    },
+    {
+     "point": "1:equal-group-stories",
+     "types": [
+      "G1-922"
+     ],
+     "title": "Problemas de grupos iguais",
+     "line": "EF02MA07"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-364",
+      "G3-365"
+     ],
+     "title": "A tabuada do 2 e a tabuada do 5",
+     "line": "EF02MA07"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-367",
+      "G3-368"
+     ],
+     "title": "A tabuada do 3 e a tabuada do 4",
+     "line": "EF02MA07"
+    },
+    {
+     "point": "2:choose-the-operation",
+     "types": [
+      "G2-146"
+     ],
+     "title": "Somo, subtraio, multiplico ou reparto?",
+     "line": "EF02MA06 EF02MA07"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-dobro-metade",
+   "slug": "dobro-metade-triplo-terca-parte-2-ano",
+   "title": "Dobro, metade, triplo e terça parte",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Dobro, metade, triplo e terça parte 2º ano: atividades",
+   "metaDescription": "Dobro, metade, triplo e terça parte no 2º ano: {L} aulas com atividades em {W} semanas para desenhar, repartir em partes iguais e resolver problemas.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-270",
+      "G1-247"
+     ],
+     "title": "O dobro e a metade",
+     "line": "EF02MA08"
+    },
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-298",
+      "G1-299"
+     ],
+     "title": "Dobro e metade só com números",
+     "line": "EF02MA08"
+    },
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "G2-216",
+      "K-639"
+     ],
+     "title": "Reparto em partes iguais",
+     "line": "EF02MA08"
+    },
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "G2-217"
+     ],
+     "title": "Quantos grupos dá para fazer?",
+     "line": "EF02MA08"
+    },
+    {
+     "point": "2:triple-and-a-third",
+     "needs": "pt-math-4",
+     "title": "O triplo e a terça parte",
+     "line": "EF02MA08"
+    },
+    {
+     "point": "3:double-halve-two-digit",
+     "types": [
+      "G3-185"
+     ],
+     "title": "Dobro e metade de números maiores",
+     "line": "EF02MA08"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-comprimento",
+   "slug": "medidas-de-comprimento-metro-centimetro-2-ano",
+   "title": "Metro, centímetro, milímetro",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Medidas de comprimento no 2º ano: metro e centímetro",
+   "metaDescription": "Medidas de comprimento no 2º ano: {L} aulas com atividades em {W} semanas para estimar, medir com a régua e a fita métrica e comparar os lados da sala.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:body-measures-and-centimetres",
+     "types": [
+      "G2-939"
+     ],
+     "title": "Por que medimos em centímetros?",
+     "line": "EF02MA16"
+    },
+    {
+     "point": "2:measure-with-ruler",
+     "types": [
+      "G2-235"
+     ],
+     "title": "Meço com a régua",
+     "line": "EF02MA16"
+    },
+    {
+     "point": "2:measure-with-ruler",
+     "types": [
+      "G3-638"
+     ],
+     "title": "O milímetro: os risquinhos da régua",
+     "line": "EF02MA16"
+    },
+    {
+     "point": "2:estimate-lengths",
+     "types": [
+      "G2-637"
+     ],
+     "title": "Metro ou centímetro? Primeiro estimo",
+     "line": "EF02MA16"
+    },
+    {
+     "point": "2:compare-lengths",
+     "types": [
+      "G2-236",
+      "G2-518"
+     ],
+     "title": "Quanto mais comprido?",
+     "line": "EF02MA16"
+    },
+    {
+     "point": "2:walk-round-the-room",
+     "needs": "pt-math-5",
+     "title": "O contorno da sala: meço os lados",
+     "line": "EF02MA16"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-massa-capacidade",
+   "slug": "medidas-de-massa-e-capacidade-2-ano",
+   "title": "Quilo, grama, litro, mililitro",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Medidas de massa e capacidade no 2º ano: atividades",
+   "metaDescription": "Massa e capacidade no 2º ano: {L} aulas com atividades em {W} semanas para estimar, medir e comparar com balança, jarra e copos, em kg, g, L e mL.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:mass-grams",
+     "types": [
+      "G2-632"
+     ],
+     "title": "O quilo: mais ou menos que 1 kg?",
+     "line": "EF02MA17"
+    },
+    {
+     "point": "2:mass-grams",
+     "types": [
+      "G2-161"
+     ],
+     "title": "O grama: coisas leves na balança",
+     "line": "EF02MA17"
+    },
+    {
+     "point": "2:mass-grams",
+     "types": [
+      "G2-261"
+     ],
+     "title": "Leio a balança em gramas",
+     "line": "EF02MA17"
+    },
+    {
+     "point": "2:read-jugs",
+     "types": [
+      "G2-260",
+      "G2-263"
+     ],
+     "title": "Leio a jarra em mililitros",
+     "line": "EF02MA17"
+    },
+    {
+     "point": "2:mass-grams",
+     "types": [
+      "G2-252"
+     ],
+     "title": "Jarra e balança: qual é a unidade?",
+     "line": "EF02MA17"
+    },
+    {
+     "point": "2:litre-and-glasses",
+     "needs": "pt-math-6",
+     "title": "Um litro dá quantos copos?",
+     "line": "EF02MA17"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-dinheiro",
+   "slug": "sistema-monetario-2-ano-cedulas-moedas-troco",
+   "title": "Preço, pagamento e troco",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Sistema monetário no 2º ano: cédulas, moedas e troco",
+   "metaDescription": "Dinheiro no 2º ano: {L} aulas com atividades em {W} semanas para trocar cédulas e moedas de mesmo valor, pagar o preço exato, conferir o troco e poupar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-472"
+     ],
+     "title": "Pago o valor exato",
+     "line": "EF02MA20"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-471"
+     ],
+     "title": "O menor número de moedas",
+     "line": "EF02MA20"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-291",
+      "G2-293"
+     ],
+     "title": "Somo os preços e confiro o troco",
+     "line": "EF02MA20 EF02MA06"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-294",
+      "G2-295"
+     ],
+     "title": "O dinheiro dá? Quanto mais caro?",
+     "line": "EF02MA20"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-631"
+     ],
+     "title": "Qual cédula basta? Cédulas de 2 a 200 reais",
+     "line": "EF02MA20"
+    },
+    {
+     "point": "2:saving-deposits-withdrawals",
+     "types": [
+      "G2-848"
+     ],
+     "title": "Meu cofrinho: guardo e tiro",
+     "line": "EF02MA20 EF02MA06"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-graficos-pesquisa",
+   "slug": "tabelas-e-graficos-pesquisa-2-ano",
+   "title": "Nossa pesquisa: tabela de dupla entrada e gráfico",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Tabelas e gráficos no 2º ano: pesquisa e atividades",
+   "metaDescription": "Tabelas e gráficos no 2º ano: {L} aulas com atividades em {W} semanas para pesquisar, organizar em listas e tabelas, montar gráficos de colunas e tirar conclusões.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:bar-graphs",
+     "types": [
+      "G2-237",
+      "G2-239"
+     ],
+     "title": "Dos tracinhos ao gráfico de colunas",
+     "line": "EF02MA22 EF02MA23"
+    },
+    {
+     "point": "2:chart-words-and-own-questions",
+     "types": [
+      "G2-940"
+     ],
+     "title": "A tabela: linha, coluna e a minha pergunta",
+     "line": "EF02MA22"
+    },
+    {
+     "point": "2:what-the-graph-tells",
+     "types": [
+      "G2-847"
+     ],
+     "title": "O gráfico diz isso?",
+     "line": "EF02MA22"
+    },
+    {
+     "point": "2:what-the-graph-tells",
+     "types": [
+      "G2-971"
+     ],
+     "title": "Pesquiso, organizo, conto o que descobri",
+     "line": "EF02MA23 EF02MA22"
+    }
+   ]
+  },
+  {
+   "id": "pt2-mat-tempo-acaso",
+   "slug": "duracao-relogio-digital-acaso-2-ano",
+   "title": "Quanto durou? É provável?",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Relógio digital, duração e acaso no 2º ano: atividades",
+   "metaDescription": "Duração e acaso no 2º ano: {L} aulas com atividades em {W} semanas para ler o relógio digital, anotar começo e fim e dizer se algo é provável ou impossível.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:how-long-does-it-take",
+     "types": [
+      "K-138"
+     ],
+     "title": "Rápido ou demorado? Segundos, minutos, horas",
+     "line": "EF02MA19"
+    },
+    {
+     "point": "2:start-end-lasted",
+     "needs": "pt-math-7",
+     "title": "Começou, terminou, durou",
+     "line": "EF02MA19"
+    },
+    {
+     "point": "2:chance-certain-possible",
+     "types": [
+      "G2-508"
+     ],
+     "title": "Experimento da sacola: sorteio e anoto",
+     "line": "EF02MA21"
+    },
+    {
+     "point": "2:likely-unlikely",
+     "needs": "pt-math-8",
+     "title": "Pouco provável, muito provável, impossível",
+     "line": "EF02MA21"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "pt2-mat-numeros-100",
+   "pt2-mat-calendario",
+   "pt2-mat-calculo-mental",
+   "pt2-mat-problemas-100",
+   "pt2-mat-caminhos-plantas",
+   "pt2-mat-centenas",
+   "pt2-mat-ate-1000",
+   "pt2-mat-figuras-solidos",
+   "pt2-mat-adicao-armada",
+   "pt2-mat-subtracao-armada",
+   "pt2-mat-multiplicacao",
+   "pt2-mat-dobro-metade",
+   "pt2-mat-comprimento",
+   "pt2-mat-massa-capacidade",
+   "pt2-mat-dinheiro",
+   "pt2-mat-graficos-pesquisa",
+   "pt2-mat-tempo-acaso"
+  ]
+ }
+}

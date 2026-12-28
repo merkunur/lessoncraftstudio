@@ -1,0 +1,1131 @@
+{
+ "$comment": "1º ano, Matemática: the Brazilian year authored 2026-12-28 on the BNCC (Matemática, Espaços, tempos, quantidades, relações e transformações) and the BNCC Computação. See docs/daily-teaching-system/year/YEAR-ADAPT.pt.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines pt/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "pt1-mat-numeros-10",
+   "slug": "numeros-de-0-a-10-1-ano-atividades",
+   "title": "Números de 0 a 10: conto, escrevo, comparo",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Números de 0 a 10 no 1º ano: plano de aula e atividades",
+   "metaDescription": "Números de 0 a 10 no 1º ano: {L} aulas com atividades em {W} semanas para contar, escrever os algarismos, comparar quantidades e usar a reta numérica.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:numbers-around-us",
+     "types": [
+      "K-955"
+     ],
+     "title": "Para que serve este número?",
+     "line": "EF01MA01"
+    },
+    {
+     "point": "1:write-digits-clearly",
+     "types": [
+      "G1-988"
+     ],
+     "title": "Escrevo os algarismos no quadradinho",
+     "line": "EF01MA04 EF01MA02"
+    },
+    {
+     "point": "1:numbers-in-play-nature-music",
+     "types": [
+      "K-168"
+     ],
+     "title": "Números na brincadeira e na natureza",
+     "line": "EF01MA02"
+    },
+    {
+     "point": "1:quick-look-say-how",
+     "types": [
+      "G1-987"
+     ],
+     "title": "Num piscar de olhos: como você viu o 8?",
+     "line": "EF01MA07"
+    },
+    {
+     "point": "1:number-line-placement",
+     "types": [
+      "G1-274",
+      "G1-138"
+     ],
+     "title": "A reta numérica de 0 a 10",
+     "line": "EF01MA05"
+    },
+    {
+     "point": "K:compare-numbers-to-20",
+     "types": [
+      "K-820"
+     ],
+     "title": "É maior, é menor ou é igual?",
+     "line": "EF01MA05 EF01MA03"
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-116",
+      "G1-117"
+     ],
+     "title": "Conto para a frente e para trás",
+     "line": "EF01MA06 EF01MA10"
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "types": [
+      "G1-315",
+      "G1-318"
+     ],
+     "title": "Primeiro, segundo, terceiro: quem chegou antes?",
+     "line": "EF01MA01"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-onde-esta",
+   "slug": "direita-esquerda-localizacao-1-ano",
+   "title": "Direita, esquerda, em frente, atrás",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Localização no espaço 1º ano: direita e esquerda, atividades",
+   "metaDescription": "Localização no 1º ano: {L} aulas em uma semana para dizer onde está uma pessoa ou um objeto, usar direita e esquerda e ler a planta da sala de aula.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "K:my-left-my-right",
+     "types": [
+      "K-089"
+     ],
+     "title": "A minha direita e a minha esquerda",
+     "line": "EF01MA11"
+    },
+    {
+     "point": "1:position-words-in-pictures",
+     "types": [
+      "G1-989"
+     ],
+     "title": "Onde está? À direita de quem?",
+     "line": "EF01MA11 EF01MA12"
+    },
+    {
+     "point": "1:plan-of-the-classroom",
+     "types": [
+      "G1-919"
+     ],
+     "title": "A planta da sala: quem senta onde?",
+     "line": "EF01MA12 EF01MA11"
+    },
+    {
+     "point": "1:map-key",
+     "types": [
+      "G1-528",
+      "G1-529"
+     ],
+     "title": "Caça ao tesouro: siga os passos",
+     "line": "EF01MA11 EF01MA12"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-amigos-do-10",
+   "slug": "juntar-separar-numeros-amigos-do-10-1-ano",
+   "title": "Junto e separo: os amigos do 10",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Amigos do 10 no 1º ano: atividades para imprimir",
+   "metaDescription": "Amigos do 10 no 1º ano: {L} aulas com atividades em {W} semanas para separar os números de 5 a 9, descobrir o que falta para 10 e montar pirâmides.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-273",
+      "K-414"
+     ],
+     "title": "Separo o 5 e o 6",
+     "line": "EF01MA06 EF01MA07"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-415",
+      "K-416"
+     ],
+     "title": "Separo o 7 e o 8",
+     "line": "EF01MA06 EF01MA07"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-417",
+      "K-638"
+     ],
+     "title": "O 9: acho todos os jeitos",
+     "line": "EF01MA06 EF01MA07"
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "G1-106",
+      "G1-427"
+     ],
+     "title": "Os amigos do 10",
+     "line": "EF01MA06 EF01MA07"
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "K-457"
+     ],
+     "title": "Quantas estão escondidas?",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:number-walls",
+     "types": [
+      "G1-266"
+     ],
+     "title": "Pirâmides de números até 10",
+     "line": "EF01MA06"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-mais-menos-10",
+   "slug": "adicao-subtracao-ate-10-1-ano-atividades",
+   "title": "Adição e subtração até 10",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Adição e subtração até 10 no 1º ano: atividades",
+   "metaDescription": "Adição e subtração até 10 no 1º ano: {L} aulas com atividades em {W} semanas, com objetos, desenhos, dominó e reta numérica, e os sinais +, − e =.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-101",
+      "G1-105"
+     ],
+     "title": "Junto e acrescento: o sinal +",
+     "line": "EF01MA06 EF01MA08"
+    },
+    {
+     "point": "1:subtract-cross-out",
+     "types": [
+      "G1-103",
+      "G1-104"
+     ],
+     "title": "Tiro e vejo quantos ficam: o sinal −",
+     "line": "EF01MA08"
+    },
+    {
+     "point": "1:write-the-equation",
+     "types": [
+      "G1-444"
+     ],
+     "title": "Do desenho para a continha",
+     "line": "EF01MA08"
+    },
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-110",
+      "G1-102"
+     ],
+     "title": "Adições com dominó e com desenhos",
+     "line": "EF01MA06 EF01MA08"
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-118",
+      "G1-119"
+     ],
+     "title": "Salto para a frente, salto para trás",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-673"
+     ],
+     "title": "O zero na adição e na subtração",
+     "line": "EF01MA06 EF01MA08"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-219",
+      "G1-113"
+     ],
+     "title": "Três números, quatro contas",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:missing-number-equations",
+     "types": [
+      "G1-218",
+      "G1-115"
+     ],
+     "title": "Que número está faltando?",
+     "line": "EF01MA06"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-problemas-10",
+   "slug": "probleminhas-de-adicao-e-subtracao-1-ano",
+   "title": "Meus primeiros probleminhas",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Probleminhas de adição e subtração 1º ano: atividades",
+   "metaDescription": "Primeiros probleminhas no 1º ano: {L} aulas em {W} semanas para ouvir uma história, desenhar, decidir se junta ou tira, registrar do seu jeito e responder.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:stories-for-number-sentences",
+     "types": [
+      "G1-960"
+     ],
+     "title": "Que pergunta eu respondo contando?",
+     "line": "EF01MA08"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-213",
+      "G1-240"
+     ],
+     "title": "Olho, conto e resolvo",
+     "line": "EF01MA08"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-238",
+      "G1-239"
+     ],
+     "title": "Junta ou tira?",
+     "line": "EF01MA08"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "K-642",
+      "K-643"
+     ],
+     "title": "Desenho o problema e resolvo do meu jeito",
+     "line": "EF01MA08"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-512",
+      "G1-513"
+     ],
+     "title": "Escolho a conta e invento um problema",
+     "line": "EF01MA08"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-calendario",
+   "slug": "dias-da-semana-meses-calendario-1-ano",
+   "title": "O dia, a semana, o mês, a data",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Calendário e dias da semana 1º ano: plano de aula",
+   "metaDescription": "Calendário no 1º ano: {L} aulas com atividades em {W} semanas para contar o dia em ordem, ler a semana e os meses e escrever a data de hoje com dia, mês e ano.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:my-day",
+     "types": [
+      "G1-755"
+     ],
+     "title": "O meu dia em ordem",
+     "line": "EF01MA16"
+    },
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-319",
+      "G1-322"
+     ],
+     "title": "Ontem, hoje, amanhã e os sete dias",
+     "line": "EF01MA17"
+    },
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-320",
+      "G1-321"
+     ],
+     "title": "Os doze meses do ano",
+     "line": "EF01MA17"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-298",
+      "G2-312"
+     ],
+     "title": "Leio o calendário do mês",
+     "line": "EF01MA17 EF01MA18"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G1-526"
+     ],
+     "title": "Escrevo a data de hoje",
+     "line": "EF01MA18"
+    },
+    {
+     "point": "1:many-kinds-of-calendars",
+     "types": [
+      "G1-085"
+     ],
+     "title": "Folhinha, agenda, calendário: para que serve?",
+     "line": "EF01MA17 EF01MA18"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-dezena-20",
+   "slug": "dezena-numeros-ate-20-1-ano-atividades",
+   "title": "A dezena e os números até 20",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Números até 20 e a dezena no 1º ano: atividades",
+   "metaDescription": "A dezena no 1º ano: {L} aulas com atividades em {W} semanas para juntar de dez em dez, ler e escrever os números até 20 e formar pares.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:bundle-ten-ones",
+     "types": [
+      "G2-206"
+     ],
+     "title": "Dez unidades formam uma dezena",
+     "line": "EF01MA02 EF01MA07"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-564"
+     ],
+     "title": "De 11 a 19: uma dezena e unidades",
+     "line": "EF01MA07"
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-448",
+      "K-637"
+     ],
+     "title": "Encho dois quadros de dez",
+     "line": "EF01MA07"
+    },
+    {
+     "point": "1:number-words",
+     "types": [
+      "G1-223",
+      "G1-227"
+     ],
+     "title": "Os números por extenso até 20",
+     "line": "EF01MA04"
+    },
+    {
+     "point": "1:number-line-placement",
+     "types": [
+      "G1-275"
+     ],
+     "title": "A reta numérica de 0 a 20",
+     "line": "EF01MA05"
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-632"
+     ],
+     "title": "Conto a partir de qualquer número",
+     "line": "EF01MA10"
+    },
+    {
+     "point": "1:odd-even-pairs",
+     "types": [
+      "G1-370",
+      "G1-369"
+     ],
+     "title": "De dois em dois: sobra um?",
+     "line": "EF01MA02"
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "types": [
+      "G1-905"
+     ],
+     "title": "Na fila da quadrilha: quantos vêm antes?",
+     "line": "EF01MA01"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-figuras-solidos",
+   "slug": "figuras-planas-e-solidos-geometricos-1-ano",
+   "title": "Figuras planas e sólidos geométricos",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Figuras planas e sólidos geométricos 1º ano: atividades",
+   "metaDescription": "Figuras planas e sólidos no 1º ano: {L} aulas com atividades em {W} semanas para reconhecer círculo, quadrado, retângulo, triângulo, cone, cilindro e esfera.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:shape-attributes",
+     "types": [
+      "G1-381",
+      "G1-383"
+     ],
+     "title": "Reconheço as figuras planas",
+     "line": "EF01MA14"
+    },
+    {
+     "point": "1:shape-attributes",
+     "types": [
+      "G1-382"
+     ],
+     "title": "Escrevo o nome das figuras",
+     "line": "EF01MA14"
+    },
+    {
+     "point": "1:tangram-compose",
+     "types": [
+      "G1-354",
+      "G1-355"
+     ],
+     "title": "Tangram: monto bichos e objetos",
+     "line": "EF01MA14"
+    },
+    {
+     "point": "1:sort-three-groups",
+     "types": [
+      "G1-160"
+     ],
+     "title": "Separo em três grupos",
+     "line": "EF01MA09"
+    },
+    {
+     "point": "1:solids-and-their-faces",
+     "types": [
+      "G1-914"
+     ],
+     "title": "Bloco retangular, esfera, cilindro, cone",
+     "line": "EF01MA13"
+    },
+    {
+     "point": "K:faces-of-solids",
+     "types": [
+      "K-822"
+     ],
+     "title": "Que figura aparece no carimbo?",
+     "line": "EF01MA14 EF01MA13"
+    },
+    {
+     "point": "1:build-from-a-model",
+     "types": [
+      "G1-916"
+     ],
+     "title": "Construo com blocos e copio o modelo",
+     "line": "EF01MA13"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-adicao-20",
+   "slug": "adicao-ate-20-calculo-mental-1-ano",
+   "title": "Adição até 20: penso e explico",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Adição até 20 no 1º ano: cálculo mental e atividades",
+   "metaDescription": "Adição até 20 no 1º ano: {L} aulas com atividades em {W} semanas, com dobros, quase dobros, a passagem pela dezena e três jeitos de calcular para comparar.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-287",
+      "G1-296"
+     ],
+     "title": "Os dobros: 6 + 6, 7 + 7, 8 + 8",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:near-doubles",
+     "types": [
+      "G1-449"
+     ],
+     "title": "Quase dobros: 6 + 7 vem de 6 + 6",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-439"
+     ],
+     "title": "Primeiro chego ao 10, depois continuo",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-674"
+     ],
+     "title": "Como você faz 7 + 8? Comparo jeitos",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-562"
+     ],
+     "title": "Troco a ordem: 3 + 9 e 9 + 3",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:add-three-addends",
+     "types": [
+      "G1-445",
+      "G1-112"
+     ],
+     "title": "Três números: primeiro os amigos do 10",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-216",
+      "G1-561"
+     ],
+     "title": "Pratico a adição até 20",
+     "line": "EF01MA06"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-subtracao-20",
+   "slug": "subtracao-ate-20-calculo-mental-1-ano",
+   "title": "Subtração até 20: penso e explico",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Subtração até 20 no 1º ano: estratégias e atividades",
+   "metaDescription": "Subtração até 20 no 1º ano: {L} aulas em {W} semanas para tirar passando pelo 10, contar a diferença, achar a metade e conferir o resultado com a adição.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-556"
+     ],
+     "title": "Tiro passando pela dezena",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-566"
+     ],
+     "title": "Penso na adição para subtrair",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-677"
+     ],
+     "title": "A diferença: conto do 8 até o 12",
+     "line": "EF01MA06 EF01MA08"
+    },
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-288",
+      "G1-297"
+     ],
+     "title": "A metade: divido 12 para dois",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-220",
+      "G1-222"
+     ],
+     "title": "Famílias de contas até 20",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:missing-number-equations",
+     "types": [
+      "G1-215"
+     ],
+     "title": "Descubro o número que falta até 20",
+     "line": "EF01MA06"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-217",
+      "G1-428"
+     ],
+     "title": "Pratico a subtração até 20",
+     "line": "EF01MA06"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-pesquisa-graficos",
+   "slug": "tabelas-e-graficos-de-colunas-1-ano",
+   "title": "Nossa pesquisa: tabelas e gráficos",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Tabelas e gráficos no 1º ano: atividades e pesquisa",
+   "metaDescription": "Tabelas e gráficos no 1º ano: {L} aulas com atividades em {W} semanas para perguntar à turma, contar as respostas, montar e ler gráficos de colunas.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:picture-graphs-sort-count",
+     "types": [
+      "G1-146",
+      "G1-141"
+     ],
+     "title": "Da tabela ao gráfico de figuras",
+     "line": "EF01MA21"
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "types": [
+      "G1-142"
+     ],
+     "title": "O que tem mais? Quantos a mais?",
+     "line": "EF01MA21 EF01MA03"
+    },
+    {
+     "point": "1:bar-graphs",
+     "types": [
+      "G1-143",
+      "G1-144"
+     ],
+     "title": "Leio um gráfico de colunas",
+     "line": "EF01MA21"
+    },
+    {
+     "point": "1:bar-graphs",
+     "types": [
+      "G1-147"
+     ],
+     "title": "Conto e pinto as colunas",
+     "line": "EF01MA21 EF01MA22"
+    },
+    {
+     "point": "K:make-a-picture-graph",
+     "types": [
+      "K-823"
+     ],
+     "title": "Pergunto à turma: brincadeira preferida",
+     "line": "EF01MA22"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G1-525"
+     ],
+     "title": "O gráfico dos nossos aniversários",
+     "line": "EF01MA22 EF01MA17"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-problemas-20",
+   "slug": "probleminhas-ate-20-1-ano",
+   "title": "Probleminhas até 20: acrescentar, tirar, juntar",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Probleminhas de matemática 1º ano: adição e subtração",
+   "metaDescription": "Probleminhas até 20 no 1º ano: {L} aulas em {W} semanas para juntar, acrescentar, separar, retirar e comparar com desenhos, barras e contas próprias.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-567"
+     ],
+     "title": "Que parte está faltando?",
+     "line": "EF01MA08"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-568",
+      "G1-569"
+     ],
+     "title": "O que aconteceu? Quantos havia antes?",
+     "line": "EF01MA08"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-511"
+     ],
+     "title": "Quantos a mais? Probleminhas de comparar",
+     "line": "EF01MA08 EF01MA03"
+    },
+    {
+     "point": "1:bar-model",
+     "types": [
+      "G1-448"
+     ],
+     "title": "O probleminha vira uma barra",
+     "line": "EF01MA08 EF01MA07"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-571",
+      "G1-572"
+     ],
+     "title": "Escrevo a pergunta, desenho e respondo",
+     "line": "EF01MA08"
+    },
+    {
+     "point": "1:add-three-addends",
+     "types": [
+      "G1-570"
+     ],
+     "title": "Probleminhas com três números",
+     "line": "EF01MA06 EF01MA08"
+    },
+    {
+     "point": "1:two-step-word-problems",
+     "types": [
+      "G1-908"
+     ],
+     "title": "Primeiro isto, depois aquilo: duas contas",
+     "line": "EF01MA08"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-medidas",
+   "slug": "comprido-pesado-cabe-mais-medidas-1-ano",
+   "title": "Mais comprido, mais pesado, cabe mais",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Medidas no 1º ano: comprimento, massa e capacidade",
+   "metaDescription": "Medidas no 1º ano: {L} aulas com atividades em {W} semanas para comparar comprimentos, massas e capacidades com o corpo, uma tira de papel, a balança e copos.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-140"
+     ],
+     "title": "Do mais curto ao mais comprido",
+     "line": "EF01MA15"
+    },
+    {
+     "point": "K:compare-with-a-strip",
+     "types": [
+      "K-164"
+     ],
+     "title": "A tira de papel conta quem é maior",
+     "line": "EF01MA15"
+    },
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-675"
+     ],
+     "title": "Palmos, pés e passos: primeiro estimo",
+     "line": "EF01MA15"
+    },
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-139",
+      "G1-574"
+     ],
+     "title": "Meço sem deixar espaço",
+     "line": "EF01MA15"
+    },
+    {
+     "point": "1:compare-weights",
+     "types": [
+      "G1-911"
+     ],
+     "title": "A balança mostra qual é mais pesado",
+     "line": "EF01MA15"
+    },
+    {
+     "point": "K:which-holds-more",
+     "types": [
+      "K-885"
+     ],
+     "title": "Onde cabe mais?",
+     "line": "EF01MA15"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-dinheiro",
+   "slug": "dinheiro-moedas-cedulas-1-ano-atividades",
+   "title": "O nosso dinheiro: moedas e cédulas",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Sistema monetário 1º ano: moedas e cédulas, atividades",
+   "metaDescription": "Moedas e cédulas do real no 1º ano: {L} aulas com atividades em {W} semanas para reconhecer valores, trocar moedas, formar um preço e receber o troco.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:coins",
+     "types": [
+      "G1-228",
+      "G1-231"
+     ],
+     "title": "Conto as moedas de centavos",
+     "line": "EF01MA19"
+    },
+    {
+     "point": "1:coins",
+     "types": [
+      "G1-232"
+     ],
+     "title": "Qual carteira tem mais dinheiro?",
+     "line": "EF01MA19"
+    },
+    {
+     "point": "1:coins",
+     "types": [
+      "G1-921"
+     ],
+     "title": "Vale 1 real? Troco moedas e cédulas",
+     "line": "EF01MA19"
+    },
+    {
+     "point": "1:change-money",
+     "types": [
+      "G1-912"
+     ],
+     "title": "Pago certo e confiro o troco",
+     "line": "EF01MA19"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G1-671"
+     ],
+     "title": "A barraca de brinquedos: compro e recebo troco",
+     "line": "EF01MA19 EF01MA08"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-numeros-100",
+   "slug": "numeros-ate-100-dezenas-e-unidades-1-ano",
+   "title": "Os números até 100",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Números até 100 no 1º ano: dezenas e unidades, atividades",
+   "metaDescription": "Números até 100 no 1º ano: {L} aulas com atividades em {W} semanas, com dezenas e unidades, quadro numérico e contagem de 2 em 2, 5 em 5 e 10 em 10.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:hundreds-chart",
+     "types": [
+      "K-633",
+      "G1-129"
+     ],
+     "title": "O quadro numérico: descubro regularidades",
+     "line": "EF01MA10"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-563"
+     ],
+     "title": "Conto as dezenas: 10, 20, 30",
+     "line": "EF01MA07 EF01MA04"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-904"
+     ],
+     "title": "Contamos até 100: faço grupos de dez",
+     "line": "EF01MA04 EF01MA07"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-120",
+      "G1-121"
+     ],
+     "title": "Dezenas e unidades",
+     "line": "EF01MA07"
+    },
+    {
+     "point": "1:number-words",
+     "types": [
+      "G1-224",
+      "G1-226"
+     ],
+     "title": "Trinta, quarenta, cinquenta: por extenso",
+     "line": "EF01MA04"
+    },
+    {
+     "point": "1:one-ten-more-less",
+     "types": [
+      "G1-131",
+      "G1-132"
+     ],
+     "title": "1 a mais, 1 a menos, 10 a mais, 10 a menos",
+     "line": "EF01MA07 EF01MA10"
+    },
+    {
+     "point": "1:skip-counting",
+     "types": [
+      "G1-125",
+      "G1-124",
+      "G1-123"
+     ],
+     "title": "Conto de 2 em 2, de 5 em 5 e de 10 em 10",
+     "line": "EF01MA02"
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "types": [
+      "G1-135",
+      "G1-136"
+     ],
+     "title": "Do menor ao maior",
+     "line": "EF01MA05"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-dezenas-calculo",
+   "slug": "somar-e-subtrair-dezenas-1-ano",
+   "title": "Somo e subtraio dezenas e unidades",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Adição e subtração de dezenas no 1º ano: atividades",
+   "metaDescription": "Cálculo com dezenas no 1º ano: {L} aulas com atividades em {W} semanas para somar e subtrair com material dourado, quadro numérico e reta numérica vazia.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-558",
+      "G1-565"
+     ],
+     "title": "Somo e subtraio dezenas inteiras",
+     "line": "EF01MA08 EF01MA06"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-559"
+     ],
+     "title": "Somo e subtraio unidades",
+     "line": "EF01MA08"
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G1-438"
+     ],
+     "title": "Saltos na reta numérica vazia",
+     "line": "EF01MA08"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-906"
+     ],
+     "title": "Somar 9: mais 10, menos 1",
+     "line": "EF01MA06 EF01MA10"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-907"
+     ],
+     "title": "Tiro de uma dezena inteira: 50 − 6",
+     "line": "EF01MA08"
+    }
+   ]
+  },
+  {
+   "id": "pt1-mat-acaso-sequencias",
+   "slug": "acaso-sequencias-numericas-1-ano",
+   "title": "Com certeza, talvez, impossível; e o que vem depois?",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Acaso e sequências numéricas no 1º ano: atividades",
+   "metaDescription": "Acaso e sequências no 1º ano: {L} aulas com atividades em {W} semanas para dizer o que acontece com certeza, talvez ou nunca e achar o que falta numa sequência.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:chance-certain-possible",
+     "types": [
+      "G2-507"
+     ],
+     "title": "Com certeza, talvez, impossível",
+     "line": "EF01MA20"
+    },
+    {
+     "point": "1:chance-in-my-day",
+     "needs": "pt-math-1",
+     "title": "Acontece com certeza? Talvez? Nunca?",
+     "line": "EF01MA20"
+    },
+    {
+     "point": "1:patterns-missing",
+     "types": [
+      "G1-155",
+      "G1-483"
+     ],
+     "title": "O que falta na sequência?",
+     "line": "EF01MA10"
+    },
+    {
+     "point": "K:number-bonds-20",
+     "types": [
+      "K-275"
+     ],
+     "title": "Os amigos do 20: revisão",
+     "line": "EF01MA06 EF01MA07"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "pt1-mat-numeros-10",
+   "pt1-mat-onde-esta",
+   "pt1-mat-amigos-do-10",
+   "pt1-mat-mais-menos-10",
+   "pt1-mat-problemas-10",
+   "pt1-mat-calendario",
+   "pt1-mat-dezena-20",
+   "pt1-mat-figuras-solidos",
+   "pt1-mat-adicao-20",
+   "pt1-mat-subtracao-20",
+   "pt1-mat-pesquisa-graficos",
+   "pt1-mat-problemas-20",
+   "pt1-mat-medidas",
+   "pt1-mat-dinheiro",
+   "pt1-mat-numeros-100",
+   "pt1-mat-dezenas-calculo",
+   "pt1-mat-acaso-sequencias"
+  ]
+ }
+}

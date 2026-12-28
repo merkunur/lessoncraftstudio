@@ -1,0 +1,581 @@
+{
+ "$comment": "Educação infantil, último ano, Matemática: the Brazilian year authored 2026-12-28 on the BNCC (Matemática, Espaços, tempos, quantidades, relações e transformações) and the BNCC Computação. See docs/daily-teaching-system/year/YEAR-ADAPT.pt.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines pt/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "ptk-mat-onde-tamanhos",
+   "slug": "em-cima-embaixo-grande-pequeno-educacao-infantil",
+   "title": "Onde está? De que tamanho é?",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Noções espaciais e tamanhos na educação infantil",
+   "metaDescription": "Noções espaciais e tamanhos na educação infantil: {L} aulas em {W} semanas para dizer em cima, embaixo, dentro e fora, comparar e ordenar do menor ao maior.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-064",
+      "K-066"
+     ],
+     "title": "Em cima, embaixo, ao lado, no meio",
+     "line": "EI03ET04"
+    },
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-067",
+      "K-065"
+     ],
+     "title": "Dentro e fora, esquerda e direita",
+     "line": "EI03ET04"
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-032",
+      "K-035"
+     ],
+     "title": "Grande e pequeno, alto e baixo",
+     "line": "EI03ET01"
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-037",
+      "K-040"
+     ],
+     "title": "Comprido e curto",
+     "line": "EI03ET01"
+    },
+    {
+     "point": "K:order-by-size",
+     "types": [
+      "K-033",
+      "K-034"
+     ],
+     "title": "Do menor ao maior",
+     "line": "EI03ET01"
+    }
+   ]
+  },
+  {
+   "id": "ptk-mat-conto-10",
+   "slug": "contar-ate-10-quantidades-educacao-infantil",
+   "title": "Conto, junto e comparo até 10",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Contar até 10 na educação infantil: atividades",
+   "metaDescription": "Contar até 10 na educação infantil: {L} aulas com atividades em {W} semanas para dar um a cada um, ver de relance, separar a quantidade certa e comparar grupos.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:one-to-one",
+     "types": [
+      "K-012"
+     ],
+     "title": "Um para cada um: vai dar?",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-007",
+      "K-002"
+     ],
+     "title": "Quantos são? Conto e ligo",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:subitize",
+     "types": [
+      "K-018",
+      "K-017"
+     ],
+     "title": "Vejo de relance, como no dado",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:count-out-n",
+     "types": [
+      "K-005",
+      "K-011"
+     ],
+     "title": "Separo a quantidade certa",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:zero",
+     "types": [
+      "K-129"
+     ],
+     "title": "O zero: não sobrou nada",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641",
+      "K-010"
+     ],
+     "title": "Formo pares: tem a mesma quantidade?",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-008",
+      "K-009"
+     ],
+     "title": "Onde tem mais? Onde tem menos?",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ],
+     "title": "Espalhei: ainda é a mesma quantidade?",
+     "line": "EI03ET07"
+    }
+   ]
+  },
+  {
+   "id": "ptk-mat-numeros-10",
+   "slug": "numeros-de-0-a-10-antes-depois-entre",
+   "title": "Os números de 0 a 10",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Números de 0 a 10 na educação infantil: atividades",
+   "metaDescription": "Números de 0 a 10 na educação infantil: {L} aulas com atividades em {W} semanas para traçar, contar para a frente e para trás e dizer antes, depois e entre.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-249",
+      "K-467"
+     ],
+     "title": "Traço os números de 0 a 4",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-250",
+      "K-237"
+     ],
+     "title": "Traço os números de 5 a 9",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-019"
+     ],
+     "title": "Que número falta?",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-021",
+      "K-022"
+     ],
+     "title": "Antes, depois e entre",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-023",
+      "K-308"
+     ],
+     "title": "Conto para trás: dez, nove, oito",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-030",
+      "K-320"
+     ],
+     "title": "Primeiro, segundo, terceiro da fila",
+     "line": "EI03ET07"
+    }
+   ]
+  },
+  {
+   "id": "ptk-mat-figuras",
+   "slug": "figuras-geometricas-educacao-infantil-tangram",
+   "title": "Figuras, lados e tangram",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Figuras geométricas na educação infantil: tangram",
+   "metaDescription": "Figuras geométricas na educação infantil: {L} aulas com atividades em {W} semanas para achar figuras nos objetos, contar lados, classificar e montar o tangram.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:shape-naming",
+     "types": [
+      "K-368",
+      "K-265"
+     ],
+     "title": "Círculo, quadrado, triângulo, retângulo",
+     "line": "EI03ET05"
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-371",
+      "K-070"
+     ],
+     "title": "Procuro figuras nos objetos",
+     "line": "EI03ET01"
+    },
+    {
+     "point": "K:count-sides",
+     "types": [
+      "K-075",
+      "K-076"
+     ],
+     "title": "Quantos lados tem? Separo pelos lados",
+     "line": "EI03ET05"
+    },
+    {
+     "point": "K:draw-shapes",
+     "types": [
+      "K-372"
+     ],
+     "title": "Desenho figuras nos pontinhos",
+     "line": "EI03ET04"
+    },
+    {
+     "point": "K:compose-shapes",
+     "types": [
+      "K-358",
+      "K-353"
+     ],
+     "title": "Monto com o tangram",
+     "line": "EI03ET05"
+    }
+   ]
+  },
+  {
+   "id": "ptk-mat-classifico",
+   "slug": "classificar-tracinhos-grafico-educacao-infantil",
+   "title": "Separo, conto e registro",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Classificar e registrar na educação infantil",
+   "metaDescription": "Classificar e registrar na educação infantil: {L} aulas com atividades em {W} semanas para separar por semelhança, contar com tracinhos e montar um gráfico.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:classify-count-kinds",
+     "types": [
+      "K-013",
+      "K-060"
+     ],
+     "title": "Conto cada tipo",
+     "line": "EI03ET05 EI03ET07"
+    },
+    {
+     "point": "K:tally-marks",
+     "types": [
+      "K-014",
+      "K-015"
+     ],
+     "title": "Conto com tracinhos",
+     "line": "EI03ET04 EI03ET07"
+    },
+    {
+     "point": "K:dice-tally-which-more-often",
+     "types": [
+      "K-181"
+     ],
+     "title": "Jogo o dado e marco",
+     "line": "EI03ET04 EI03ET07"
+    },
+    {
+     "point": "K:measure-and-graph",
+     "needs": "pt-math-13",
+     "title": "O gráfico do nosso tamanho",
+     "line": "EI03ET08 EI03ET04"
+    }
+   ]
+  },
+  {
+   "id": "ptk-mat-padroes",
+   "slug": "sequencias-e-padroes-educacao-infantil",
+   "title": "Padrões que se repetem",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Sequências e padrões na educação infantil",
+   "metaDescription": "Sequências e padrões na educação infantil: {L} aulas com atividades em {W} semanas para continuar, completar e inventar padrões de cores, formas e sons.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-046",
+      "K-047"
+     ],
+     "title": "O que vem depois?",
+     "line": "EI03CO01"
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-048",
+      "K-049"
+     ],
+     "title": "Completo o padrão",
+     "line": "EI03CO01"
+    },
+    {
+     "point": "K:patterns-around-us",
+     "types": [
+      "K-182"
+     ],
+     "title": "Padrões nas bandeirinhas e na calçada",
+     "line": "EI03CO01 EI03ET04"
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-053",
+      "K-050"
+     ],
+     "title": "Padrões que crescem",
+     "line": "EI03CO01"
+    }
+   ]
+  },
+  {
+   "id": "ptk-mat-junto-tiro",
+   "slug": "problemas-juntar-acrescentar-tirar-educacao-infantil",
+   "title": "Junto, acrescento e tiro",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Juntar e tirar na educação infantil: probleminhas",
+   "metaDescription": "Juntar e tirar na educação infantil: {L} aulas com atividades em {W} semanas com histórias brincadas, objetos escondidos na mão e o jeito de cada criança.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:combine-groups",
+     "types": [
+      "K-028"
+     ],
+     "title": "Junto dois grupos",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ],
+     "title": "Um a mais, um a menos",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:find-the-change",
+     "types": [
+      "K-161"
+     ],
+     "title": "O que mudou? Chegaram ou foram embora?",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-451"
+     ],
+     "title": "Tiro: quantos sobram?",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-454",
+      "K-636"
+     ],
+     "title": "Separo um número de muitos jeitos",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-635"
+     ],
+     "title": "Quantos escondi na mão?",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:explain-how-i-solved",
+     "types": [
+      "K-821"
+     ],
+     "title": "Conto como eu fiz",
+     "line": "EI03ET04 EI03ET07"
+    }
+   ]
+  },
+  {
+   "id": "ptk-mat-meco",
+   "slug": "medir-e-comparar-educacao-infantil-balanca",
+   "title": "Meço, peso e encho",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Medir na educação infantil: mãos, balança e água",
+   "metaDescription": "Medir e comparar na educação infantil: {L} aulas com atividades em {W} semanas com mãos, passos, tiras, balança, areia e água, sempre com palpite primeiro.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:estimate-with-hands-and-feet",
+     "types": [
+      "K-180"
+     ],
+     "title": "Quantas mãos mede? Quantos passos?",
+     "line": "EI03ET04 EI03ET01"
+    },
+    {
+     "point": "K:measure-material-for-crafts",
+     "types": [
+      "K-792"
+     ],
+     "title": "Quantas tiras de papel para o varal?",
+     "line": "EI03ET04 EI03ET01"
+    },
+    {
+     "point": "K:compare-area",
+     "types": [
+      "K-133"
+     ],
+     "title": "Qual tapete cobre mais?",
+     "line": "EI03ET01"
+    },
+    {
+     "point": "K:weigh-with-a-balance",
+     "types": [
+      "K-135"
+     ],
+     "title": "A balança: pesado ou leve?",
+     "line": "EI03ET01 EI03ET04"
+    },
+    {
+     "point": "K:pour-and-compare",
+     "types": [
+      "K-134"
+     ],
+     "title": "Copo alto, copo largo: é a mesma água?",
+     "line": "EI03ET01"
+    }
+   ]
+  },
+  {
+   "id": "ptk-mat-tempo",
+   "slug": "dias-da-semana-calendario-educacao-infantil",
+   "title": "O dia, a semana, o calendário",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Dias da semana e calendário na educação infantil",
+   "metaDescription": "Dias da semana e calendário na educação infantil: {L} aulas com atividades em {W} semanas para falar de manhã, tarde e noite, usar o calendário e contar os dias.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:my-day",
+     "types": [
+      "K-886"
+     ],
+     "title": "Manhã, tarde e noite",
+     "line": "EI03ET01"
+    },
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-321",
+      "K-337"
+     ],
+     "title": "Os sete dias da semana",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:simple-calendar",
+     "types": [
+      "K-137"
+     ],
+     "title": "Quantas noites faltam para a festa?",
+     "line": "EI03ET07 EI03ET04"
+    },
+    {
+     "point": "K:read-a-day-plan",
+     "types": [
+      "K-110"
+     ],
+     "title": "A rotina do nosso dia",
+     "line": "EI03ET04"
+    }
+   ]
+  },
+  {
+   "id": "ptk-mat-mercadinho-20",
+   "slug": "numeros-ate-20-mercadinho-educacao-infantil",
+   "title": "O mercadinho e os números até 20",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Números até 20 na educação infantil: atividades",
+   "metaDescription": "Números até 20 na educação infantil: {L} aulas com atividades em {W} semanas para brincar de mercadinho, contar coleções grandes e ver dez e mais alguns.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:count-to-30",
+     "types": [
+      "K-884"
+     ],
+     "title": "Digo os números até 30",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-640",
+      "K-027"
+     ],
+     "title": "Conto coleções grandes",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-634",
+      "K-627"
+     ],
+     "title": "Dez e mais alguns",
+     "line": "EI03ET07"
+    },
+    {
+     "point": "K:pay-with-whole-euros",
+     "types": [
+      "K-139"
+     ],
+     "title": "O mercadinho: que moedas pagam?",
+     "line": "EI03ET07 EI03ET04"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "ptk-mat-onde-tamanhos",
+   "ptk-mat-conto-10",
+   "ptk-mat-numeros-10",
+   "ptk-mat-figuras",
+   "ptk-mat-classifico",
+   "ptk-mat-padroes",
+   "ptk-mat-junto-tiro",
+   "ptk-mat-meco",
+   "ptk-mat-tempo",
+   "ptk-mat-mercadinho-20"
+  ]
+ }
+}

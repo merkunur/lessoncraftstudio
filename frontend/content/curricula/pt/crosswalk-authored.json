@@ -10,6 +10,10 @@
     {
      "id": "EF01MA11",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03ET04",
+     "rel": "teaches"
     }
    ],
    "why": "No EI03 objective names position words. EF01MA12 asks the child to 'descrever a localização ... segundo um dado ponto de referência' with 'direita, esquerda, em cima, em baixo', and EF01MA11 uses 'à direita, à esquerda, em frente, atrás'; the pre-school sheets practise the words on pictures before the child describes and states the reference.",
@@ -24,6 +28,10 @@
     {
      "id": "EF01MA14",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET05",
+     "rel": "teaches"
     }
    ],
    "why": "Finding every picture like the target is 'estabelecer relações de comparação entre objetos, observando suas propriedades'. The shape sheets are a step before 'identificar e nomear figuras planas ... em diferentes disposições' (EF01MA14): the child finds the shapes but does not name them.",
@@ -88,6 +96,14 @@
     {
      "id": "EF01MA02",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03ET07",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02ET07",
+     "rel": "teaches"
     }
    ],
    "why": "EF01MA03 compares two sets 'por correspondência (um a um ...)' and EF01MA02 counts with 'o pareamento'; giving each one a partner is the idea these two use, before any comparison or count is asked.",
@@ -98,6 +114,14 @@
     {
      "id": "EF01MA03",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03ET07",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02ET07",
+     "rel": "teaches"
     }
    ],
    "why": "EF01MA03: compare two sets 'para indicar tem mais, tem menos ou tem a mesma quantidade', but with sets 'em torno de 20 elementos'. The skill line gives no range; pre-school sets are small (to about 10), so it prepares.",
@@ -182,6 +206,10 @@
     {
      "id": "EF01MA04",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03ET07",
+     "rel": "teaches"
     }
    ],
    "why": "No objective names forming numerals. Writing them is the tool for 'registro por números' (EI03ET04) and for the 'registros ... simbólicos' of a count (EF01MA04), so it prepares both.",
@@ -241,7 +269,7 @@
     },
     {
      "id": "EF01MA10",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Filling gaps in the count is 'identificar o antes, o depois e o entre em uma sequência' (EI03ET07). EF01MA10 asks for 'os elementos ausentes em sequências recursivas de números naturais' after stating the pattern; counting by ones to 20 is the first case.",
@@ -286,6 +314,10 @@
     {
      "id": "EF01MA01",
      "rel": "teaches"
+    },
+    {
+     "id": "EI03ET07",
+     "rel": "teaches"
     }
    ],
    "why": "EF01MA01: 'utilizar números naturais como indicador de quantidade ou de ordem'. The sheets teach the 'ordem' part (1st to 10th in a line); the BNCC places it in the 1º ano and no EI03 objective names ordinals.",
@@ -295,6 +327,10 @@
    "rows": [
     {
      "id": "EF01MA17",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET07",
      "rel": "teaches"
     }
    ],
@@ -360,6 +396,10 @@
     {
      "id": "EF02MA15",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03ET04",
+     "rel": "teaches"
     }
    ],
    "why": "No objective of these years asks the child to draw shapes. Drawing a named shape from its sides and corners prepares 'identificar e nomear figuras planas' (EF01MA14) and recognising them 'por meio de características comuns' (EF02MA15).",
@@ -415,7 +455,11 @@
     },
     {
      "id": "EF01MA07",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET07",
+     "rel": "teaches"
     }
    ],
    "why": "Splitting numbers to 10 into two parts and making ten builds the 'fatos básicos da adição' (EF01MA06, placed in the 1º ano). EF01MA07 composes and decomposes numbers 'de até duas ordens' to understand the decimal system; bonds of one-digit numbers are the step before.",
@@ -426,6 +470,14 @@
     {
      "id": "EF01MA14",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03ET05",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02ET05",
+     "rel": "teaches"
     }
    ],
    "why": "No objective of these years names composing figures. Fitting tangram pieces makes the child see triangles and squares 'em diferentes disposições', a step before identifying and naming them (EF01MA14).",
@@ -459,7 +511,7 @@
     },
     {
      "id": "EF01MA07",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Counting 13 on two ten-frames relates the number to its quantity (EI03ET07). Seeing 13 as 10 + 3 is the first case of 'compor e decompor número de até duas ordens ... contribuindo para a compreensão ... do sistema de numeração decimal' (EF01MA07).",
@@ -539,7 +591,7 @@
     },
     {
      "id": "EF01MA10",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The BNCC puts missing elements of 'sequências repetitivas ... de objetos ou figuras' in the 2º ano (EF02MA11). The 1º ano objective (EF01MA10) speaks only of 'sequências recursivas'; the repeating pattern is the easier step toward it.",
@@ -601,7 +653,7 @@
     },
     {
      "id": "EF01MA05",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The BNCC names the link between numbers and points of the line only in the 3º ano (EF03MA04: 'estabelecer a relação entre números naturais e pontos da reta numérica'); lines to 50 are the step before. They also give the 'suporte da reta numérica' that EF01MA05 uses for comparing.",
@@ -620,6 +672,14 @@
     {
      "id": "EF02MA05",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01MA10",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01MA08",
+     "rel": "teaches"
     }
    ],
    "why": "Hops on the line are a calculation procedure for the basic facts (EF01MA06) and are what EF03MA04 describes: 'construção de fatos da adição e da subtração, relacionando-os com deslocamentos para a direita ou para a esquerda' (placed in the 3º ano). Counting back builds toward the subtraction facts of EF02MA05.",
@@ -629,6 +689,10 @@
    "rows": [
     {
      "id": "EF01MA08",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01MA03",
      "rel": "teaches"
     }
    ],
@@ -648,6 +712,10 @@
     {
      "id": "EF02MA22",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01MA03",
+     "rel": "teaches"
     }
    ],
    "why": "Reading a table and a one-picture-per-thing graph is 'ler dados expressos em tabelas e em gráficos de colunas simples' (EF01MA21; the picture columns are read as simple columns). Sorting into a table is the organising step of the survey in EF01MA22, and 'how many more' starts the comparison of information of EF02MA22.",
@@ -671,7 +739,7 @@
    "rows": [
     {
      "id": "EF01MA02",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EF02MA08",
@@ -700,6 +768,10 @@
     {
      "id": "EF01MA06",
      "rel": "teaches"
+    },
+    {
+     "id": "EF01MA08",
+     "rel": "teaches"
     }
    ],
    "why": "Adding three small numbers uses the basic facts 'em procedimentos de cálculo' (EF01MA06). No objective names three addends as such.",
@@ -714,6 +786,10 @@
     {
      "id": "EF04MA13",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01MA06",
+     "rel": "teaches"
     }
    ],
    "why": "The four facts are 'fatos básicos da adição e subtração' (EF02MA05, 2º ano). That the two operations undo each other is named only in the 4º ano: 'relações inversas entre as operações de adição e de subtração' (EF04MA13).",
@@ -728,6 +804,10 @@
     {
      "id": "EF04MA15",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01MA06",
+     "rel": "teaches"
     }
    ],
    "why": "Finding the gap uses addition and subtraction facts 'no cálculo mental ou escrito' (EF02MA05). 'Determinar o número desconhecido que torna verdadeira uma igualdade' is a 4º ano habilidade (EF04MA15); within 10/20 it is the step before.",
@@ -738,6 +818,10 @@
     {
      "id": "EF03MA11",
      "rel": "prepares"
+    },
+    {
+     "id": "EF02MA05",
+     "rel": "teaches"
     }
    ],
    "why": "EF03MA11 (3º ano): 'compreender a ideia de igualdade para escrever diferentes sentenças de adições ou de subtrações ... que resultem na mesma soma ou diferença'. Judging 9 - 2 = 3 + 4 true or false builds that idea before the child writes such sentences.",
@@ -752,6 +836,10 @@
     {
      "id": "EF03MA06",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01MA08",
+     "rel": "teaches"
     }
    ],
    "why": "A part-part-whole bar composes and decomposes a number by additions (EF01MA07; the bar stands in for the 'material manipulável'). Comparing two bars and finding the missing part are the meanings 'comparar e completar quantidades', which the BNCC names in the 3º ano (EF03MA06).",
@@ -762,6 +850,14 @@
     {
      "id": "EF03MA16",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01MA14",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02MA15",
+     "rel": "teaches"
     }
    ],
    "why": "No objective of these years names composing figures. Choosing the piece that fills a gap is matching by laying one shape over another, a step toward 'reconhecer figuras congruentes, usando sobreposição' (EF03MA16).",
@@ -805,7 +901,7 @@
    "rows": [
     {
      "id": "EF03MA23",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EF02MA19",
@@ -866,6 +962,10 @@
     {
      "id": "EF02MA23",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01MA22",
+     "rel": "teaches"
     }
    ],
    "why": "Reading a bar graph is 'ler dados expressos em ... gráficos de colunas simples' (EF01MA21). Colouring a graph from counts prepares organising data in 'gráficos de colunas simples' (EF02MA23), which there follows a survey the class runs.",
@@ -875,6 +975,10 @@
    "rows": [
     {
      "id": "EF01MA07",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01MA04",
      "rel": "teaches"
     }
    ],
@@ -889,7 +993,7 @@
     },
     {
      "id": "EF01MA04",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The link between numerals and number words is named in the 3º ano: 'estabelecendo relações entre os registros numéricos e em língua materna' (EF03MA01, numbers to the thousands); words to 100 are the step before. They also serve the 'registros verbais e simbólicos' of EF01MA04.",
@@ -907,7 +1011,7 @@
     },
     {
      "id": "EF02MA01",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "EF01MA05: 'comparar números naturais de até duas ordens'. The picture-group sheets are EF01MA03 ('tem mais, tem menos ou tem a mesma quantidade'). Ordering by place value is asked in the 2º ano for numbers to the hundreds (EF02MA01).",
@@ -935,7 +1039,11 @@
     },
     {
      "id": "EF01MA07",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01MA10",
+     "rel": "teaches"
     }
    ],
    "why": "No objective names 1 more / 10 more as such. One step up or down is the unit of the sequences of EF02MA09 ('ordem crescente ou decrescente a partir de um número qualquer'), and adding or removing a ten supports the understanding of the decimal system in EF01MA07.",
@@ -1005,7 +1113,19 @@
     },
     {
      "id": "EF03MA05",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01MA08",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02MA05",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02MA06",
+     "rel": "teaches"
     }
    ],
    "why": "The child's own jumps are additions and subtractions shown as 'deslocamentos para a direita ou para a esquerda' on the line (EF03MA04, 3º ano). Jumping tens then ones is one of the 'diferentes procedimentos de cálculo mental e escrito' of EF03MA05, here without a problem to solve.",
@@ -1020,6 +1140,18 @@
     {
      "id": "EF03MA05",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01MA08",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01MA06",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01MA10",
+     "rel": "teaches"
     }
    ],
    "why": "34 + 20 and 56 - 4 use the basic facts 'no cálculo mental' (EF02MA05). The 3º ano asks for 'diferentes procedimentos de cálculo mental' to solve problems (EF03MA05).",
@@ -1034,6 +1166,10 @@
     {
      "id": "EF01MA07",
      "rel": "extends"
+    },
+    {
+     "id": "EF02MA05",
+     "rel": "teaches"
     }
    ],
    "why": "The partners of 100 decompose a three-digit number 'por meio de diferentes adições' (EF02MA04, 2º ano). It goes beyond the two-digit numbers of EF01MA07 on the same line.",
@@ -1048,6 +1184,10 @@
     {
      "id": "EF01MA02",
      "rel": "teaches"
+    },
+    {
+     "id": "EF02MA04",
+     "rel": "teaches"
     }
    ],
    "why": "The BNCC places this in the 1º ano: composing two-digit numbers for 'a compreensão de características do sistema de numeração decimal' (EF01MA07) and counting with 'agrupamentos' (EF01MA02).",
@@ -1061,7 +1201,7 @@
     },
     {
      "id": "EF02MA10",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Moving by +1 and +10 from any square builds sequences 'a partir de um número qualquer, utilizando uma regularidade estabelecida' (EF02MA09). Reading the arrows as rules prepares describing a pattern 'por meio de palavras, símbolos ou desenhos' (EF02MA10).",
@@ -1076,6 +1216,10 @@
     {
      "id": "EF04MA12",
      "rel": "prepares"
+    },
+    {
+     "id": "EF02MA10",
+     "rel": "teaches"
     }
    ],
    "why": "No habilidade in PART 2 names odd and even. Two equal addends are the 'dobro' and 'metade' of EF02MA08, and odd / even are the two remainder classes of division by 2 that EF04MA12 has pupils find ('divisões por um determinado número resultam em restos iguais').",
@@ -1085,6 +1229,10 @@
    "rows": [
     {
      "id": "EF03MA04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02MA01",
      "rel": "teaches"
     }
    ],
@@ -1128,6 +1276,10 @@
     {
      "id": "EF03MA06",
      "rel": "prepares"
+    },
+    {
+     "id": "EF02MA03",
+     "rel": "teaches"
     }
    ],
    "why": "EF02MA06: 'resolver ... problemas de adição e de subtração, envolvendo números de até três ordens, com os significados de juntar, acrescentar, separar, retirar'. The 3º ano adds 'comparar e completar quantidades' (EF03MA06).",
@@ -1170,6 +1322,10 @@
     {
      "id": "EF03MA01",
      "rel": "prepares"
+    },
+    {
+     "id": "EF02MA01",
+     "rel": "teaches"
     }
    ],
    "why": "EF02MA04: 'compor e decompor números naturais de até três ordens, com suporte de material manipulável'. Reading and writing numbers is named in the 3º ano up to the thousands (EF03MA01).",
@@ -1183,7 +1339,7 @@
     },
     {
      "id": "EF02MA01",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EF03MA02",
@@ -1235,11 +1391,15 @@
    "rows": [
     {
      "id": "EF02MA09",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EF02MA04",
      "rel": "prepares"
+    },
+    {
+     "id": "EF02MA01",
+     "rel": "teaches"
     }
    ],
    "why": "No objective names 100 more / 100 less as such. It is one step of the sequences of EF02MA09 and rests on composing three-digit numbers by additions (EF02MA04).",
@@ -1263,6 +1423,14 @@
     },
     {
      "id": "EF02MA18",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01MA17",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01MA22",
      "rel": "teaches"
     }
    ],
@@ -1309,7 +1477,7 @@
     },
     {
      "id": "EF02MA14",
-     "rel": "extends"
+     "rel": "teaches"
     }
    ],
    "why": "Counting faces, edges and vertices is 'descrever características de algumas figuras geométricas espaciais (prismas retos, pirâmides, cilindros, cones)' (EF03MA14); the link to nets ('planificações') in the same objective is not covered. It goes beyond recognising and naming the solids (EF02MA14).",
@@ -1369,7 +1537,19 @@
     },
     {
      "id": "EF02MA20",
-     "rel": "extends"
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01MA19",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01MA08",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02MA06",
+     "rel": "teaches"
     }
    ],
    "why": "Enough money or not and how much more are 'comparação ... de valores monetários ... em situações de compra' (EF03MA24, 3º ano). Change is named in the 4º ano ('termos como troco', EF04MA25). The sheets go beyond the coin-and-note equivalences of EF02MA20.",
@@ -1387,7 +1567,7 @@
     },
     {
      "id": "EF02MA23",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The compare questions are 'comparar informações ... em gráficos de colunas simples ou barras' (EF02MA22) and the put-together questions are problems 'cujos dados estão apresentados em ... gráficos de barras ou de colunas' (EF03MA26). Drawing the graph from given data prepares EF02MA23, where the class collects the data in a survey.",
@@ -1495,7 +1675,7 @@
     },
     {
      "id": "EF02MA07",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Counting by 3s and 4s builds sequences with a rule (EF02MA09), and filling the gaps is 'os elementos ausentes em ... sequências recursivas de números naturais' (EF02MA11). It prepares multiplication by 3 and 4 (EF02MA07).",
@@ -1527,7 +1707,7 @@
     },
     {
      "id": "EF02MA08",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Sharing into bins and counting equal groups are the two meanings of division, 'repartição equitativa e de medida', named in the 3º ano (EF03MA08); the sheets are readiness, without division sentences. Sharing between 2 or 3 is the idea of 'metade' and 'terça parte' (EF02MA08); the skill line does not give the number of bins.",
@@ -1646,6 +1826,10 @@
     {
      "id": "EF03MA05",
      "rel": "teaches"
+    },
+    {
+     "id": "EF02MA05",
+     "rel": "teaches"
     }
    ],
    "why": "EF03MA05: 'procedimentos de cálculo mental e escrito, inclusive os convencionais' for addition and subtraction; the column method with carrying and borrowing is the conventional one. The sheets practise the procedure, with or without a problem context.",
@@ -1660,6 +1844,14 @@
     {
      "id": "EF04MA03",
      "rel": "prepares"
+    },
+    {
+     "id": "EF03MA05",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF03MA24",
+     "rel": "teaches"
     }
    ],
    "why": "Adding rounded numbers is the 'cálculo ... aproximado' that EF03MA06 lists among its strategies. Judging an exact answer against the estimate is 'fazer estimativas do resultado', named in the 4º ano (EF04MA03).",
@@ -1673,7 +1865,7 @@
     },
     {
      "id": "EF03MA11",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The square is practice in using addition facts 'para o cálculo mental ou escrito' (EF03MA03). Rows and columns are different additions with the same sum, the idea of EF03MA11 ('diferentes sentenças de adições ... que resultem na mesma soma'), there with two numbers and written by the child.",
@@ -1750,6 +1942,10 @@
     {
      "id": "EF04MA05",
      "rel": "prepares"
+    },
+    {
+     "id": "EF03MA03",
+     "rel": "teaches"
     }
    ],
    "why": "Turning the array works with the 'disposição retangular' meaning of EF03MA07. The property as a tool is named in the 4º ano: 'utilizar as propriedades das operações para desenvolver estratégias de cálculo' (EF04MA05).",
@@ -1759,6 +1955,14 @@
    "rows": [
     {
      "id": "EF03MA03",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02MA07",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF03MA07",
      "rel": "teaches"
     }
    ],
@@ -1773,11 +1977,15 @@
     },
     {
      "id": "EF03MA28",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EF04MA27",
      "rel": "prepares"
+    },
+    {
+     "id": "EF03MA26",
+     "rel": "teaches"
     }
    ],
    "why": "Reading scaled bar graphs is 'ler, interpretar e comparar dados apresentados em ... gráficos de barras ou de colunas' (EF03MA27). Building one prepares EF03MA28, where the data come from a class survey. Picture graphs are named in the 4º ano (EF04MA27).",
@@ -1830,6 +2038,10 @@
     {
      "id": "EF04MA15",
      "rel": "prepares"
+    },
+    {
+     "id": "EF03MA08",
+     "rel": "teaches"
     }
    ],
    "why": "The four related facts use the 'fatos básicos ... da multiplicação' (EF03MA03). The inverse relation between multiplication and division (EF04MA13) and finding 'o número desconhecido que torna verdadeira uma igualdade' (EF04MA15) are 4º ano habilidades.",
@@ -1945,7 +2157,11 @@
     },
     {
      "id": "EF03MA21",
-     "rel": "extends"
+     "rel": "teaches"
+    },
+    {
+     "id": "EF03MA16",
+     "rel": "teaches"
     }
    ],
    "why": "EF04MA21 says it in its last clause: 'reconhecendo que duas figuras com formatos diferentes podem ter a mesma medida de área'. It goes beyond the visual comparison of areas of EF03MA21.",
@@ -2126,6 +2342,14 @@
     {
      "id": "EI03CG05",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02CG05",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EF09",
+     "rel": "teaches"
     }
    ],
    "why": "Lines, zigzags, loops and paths are fine-motor practice: 'Coordenar suas habilidades manuais'. No Educação Infantil objective names pre-writing strokes themselves.",
@@ -2274,6 +2498,14 @@
     {
      "id": "EF01LP15",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02EF01",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02ET01",
+     "rel": "teaches"
     }
    ],
    "why": "EF01LP15 asks to 'separar palavras pelo critério de oposição de significado (antonímia)'; matching opposite pictures is the idea before it is done with words. No Educação Infantil objective names opposites.",
@@ -3411,6 +3643,10 @@
     {
      "id": "EF01CI01",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET05",
+     "rel": "teaches"
     }
    ],
    "why": "Sorting natural from made is classification of figures; it is the idea before 'discutindo sua origem' of materials in EF01CI01.",
@@ -3463,6 +3699,14 @@
     {
      "id": "EF05CI01",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02ET02",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET02",
+     "rel": "teaches"
     }
    ],
    "why": "Sorting what floats from what sinks compares objects 'observando suas propriedades' and classifies them. The only objective naming the property behind it is 'densidade' in the 5º ano.",
@@ -3801,6 +4045,14 @@
     {
      "id": "EF03GE07",
      "rel": "teaches"
+    },
+    {
+     "id": "EF01MA11",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01MA12",
+     "rel": "teaches"
     }
    ],
    "why": "Reading a key and finding its symbols is the 'Reconhecer ... legendas com símbolos' part of EF03GE07 (not making a legend, not different scales). The BNCC places it in the 3º ano, two years above the worksheets.",
@@ -4075,8 +4327,14 @@
   },
   "1:find-the-differences": {
    "none": "No Ensino Fundamental objective in PART 2 names visual discrimination.",
-   "why": "Comparison by observing properties is a pre-school objective (EI03ET01); the mathematics habilidades of the 1º ano have no counterpart.",
-   "review": "author-math"
+   "why": "In «Quantas diferenças eu encontro?» (1º ano) the child works at this goal: «Contar de maneira exata ou aproximada, utilizando diferentes estratégias como o pareamento e outros …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF01MA02",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:mazes": {
    "none": "No objective names finding a path through a maze.",
@@ -4110,13 +4368,25 @@
   },
   "1:picture-sudoku": {
    "none": "No objective names sudoku or this kind of deduction.",
-   "why": "Nothing in the wording of PART 2 covers placing each picture once in every row, column and box.",
-   "review": "author-math"
+   "why": "In «Sudoku de figuras» (1º ano) the child works at this goal: «Descrever, após o reconhecimento e a explicitação de um padrão (ou regularidade), os elementos ausentes em …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF01MA10",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:logic-picture-clues": {
    "none": "No objective names deduction from clues.",
-   "why": "The tables of the 1º ano (EF01MA21) are for reading data, not for ruling out possibilities.",
-   "review": "author-math"
+   "why": "In «Leio as pistas: quem é?» (1º ano) the child works at this goal: «Organizar e ordenar objetos familiares ou representações por figuras, por meio de atributos, tais como cor …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF01MA09",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:find-differences": {
    "rows": [
@@ -4127,6 +4397,10 @@
     {
      "id": "EF02LP01",
      "rel": "prepares"
+    },
+    {
+     "id": "EF02CO01",
+     "rel": "teaches"
     }
    ],
    "why": "The mathematics reviewer had only Matemática and left this point without a counterpart, saying the sentence writing belongs to Língua Portuguesa. It does: the page asks the child to write one sentence about each difference, which is 'Escrever palavras, frases, textos curtos' (EF02LP07, 2º ano); capitals and the full stop of EF02LP01 are practised on the way. Finding the differences itself has no objective.",
@@ -4140,8 +4414,14 @@
   },
   "2:logic-grid": {
    "none": "No objective names deduction from clues.",
-   "why": "The double-entry tables of EF02MA22 hold survey data to compare; a logic grid is used to rule out possibilities, which is a different demand.",
-   "review": "author-math"
+   "why": "In «Três pistas, uma resposta» (2º ano) the child works at this goal: «Comparar informações de pesquisas apresentadas por meio de tabelas de dupla entrada e em gráficos de colunas …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF02MA22",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:two-attribute-sort": {
    "rows": [
@@ -4152,6 +4432,10 @@
     {
      "id": "EF03MA27",
      "rel": "prepares"
+    },
+    {
+     "id": "EF03MA15",
+     "rel": "teaches"
     }
    ],
    "why": "A row-by-column sort is a 'tabela de dupla entrada': it prepares organising data by two variables in such a table (EF03MA28, there after a survey) and reading one (EF03MA27). The Venn diagram is not named by the BNCC.",
@@ -4173,13 +4457,25 @@
   },
   "3:logic-grids": {
    "none": "No objective names deduction from clues.",
-   "why": "The tables of EF03MA26 and EF03MA27 hold data to read and compare; a logic grid is a different demand.",
-   "review": "author-math"
+   "why": "In «Muitas pistas, uma solução» (3º ano) the child works at this goal: «Resolver problemas cujos dados estão apresentados em tabelas de dupla entrada, gráficos de barras ou de …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF03MA26",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:latin-square-sudoku": {
    "none": "No objective names sudoku or this kind of deduction.",
-   "why": "Nothing in the wording of PART 2 covers placing each picture once in every row, column and box.",
-   "review": "author-math"
+   "why": "In «O grande sudoku de figuras» (3º ano) the child works at this goal: «Identificar regularidades em sequências ordenadas de números naturais, resultantes da realização de adições …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF03MA10",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:feelings": {
    "rows": [
@@ -4238,7 +4534,7 @@
     },
     {
      "id": "EF02MA21",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The three headings are the classes of EF01MA20: «acontecerá com certeza», «talvez aconteça», «é impossível acontecer»; a bag in which all but one piece are alike prepares «pouco prováveis, muito prováveis».",
@@ -5962,8 +6258,14 @@
   },
   "K:act-out-verbs": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for an English lesson that waited for its page (acting out action words with close meanings; the rules of a book talk); read it against the wording when this language's units are designed.",
-   "review": "year-design 2026-11-25"
+   "why": "In «Rastejo como a cobra, ando na ponta dos pés» (educação infantil, 3 e 4 anos) the child works at this goal: «Explorar formas de deslocamento no espaço (pular, saltar, dançar), combinando movimentos e seguindo …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EI02CG03",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:book-talk": {
    "none": "not yet read against this curriculum",
@@ -6038,8 +6340,14 @@
   },
   "K:compare-capacity": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the Swedish year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "In «Onde cabe mais água?» (educação infantil, 3 e 4 anos) the child works at this goal: «Explorar e descrever semelhanças e diferenças entre as características e propriedades dos objetos (textura …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EI02ET01",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:units-give-different-numbers": {
    "none": "not yet read against this curriculum",
@@ -7295,8 +7603,14 @@
   },
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Uma torre e uma ponte» (educação infantil, 3 e 4 anos) the child works at this goal: «Utilizar materiais variados com possibilidades de manipulação (argila, massa de modelar), explorando cores …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EI02TS02",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:me-and-a-friend": {
    "none": "not yet read against this curriculum",
@@ -7649,6 +7963,10 @@
     {
      "id": "EI03EF02",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02EF01",
+     "rel": "teaches"
     }
    ],
    "review": "pt-adapt-lit"
@@ -7971,7 +8289,18 @@
   },
   "K:count-and-mark": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "why": "In «Contamos de muitos jeitos» (educação infantil, 3 e 4 anos) the child works at this goal: «Contar oralmente objetos, pessoas, livros etc., em contextos diversos». In «Contamos de muitos jeitos» (educação infantil, 3 e 4 anos) the child works at this goal: «Registrar com números a quantidade de crianças (meninas e meninos, presentes e ausentes) e a quantidade de …».",
+   "rows": [
+    {
+     "id": "EI02ET07",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02ET08",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-math"
   },
   "K:what-makes-a-grown-up-trusted": {
    "none": "not yet read against this curriculum",
@@ -8203,7 +8532,14 @@
   },
   "3:read-the-label": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In «Leio o rótulo: g, mg, mL» (3º ano) the child works at this goal: «Estimar e medir capacidade e massa, utilizando unidades de medida não padronizadas e padronizadas mais usuais …».",
+   "rows": [
+    {
+     "id": "EF03MA20",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-math"
   },
   "3:body-systems-and-saying-no": {
    "none": "not yet read against this curriculum",
@@ -8398,11 +8734,33 @@
   },
   "K:explain-how-i-solved": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «Conto como eu fiz» (último ano da educação infantil) the child works at this goal: «Registrar observações, manipulações e medidas, usando múltiplas linguagens (desenho, registro por números ou …». In «Conto como eu fiz» (último ano da educação infantil) the child works at this goal: «Relacionar números às suas respectivas quantidades e identificar o antes, o depois e o entre em uma sequência».",
+   "rows": [
+    {
+     "id": "EI03ET04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET07",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-math"
   },
   "K:faces-of-solids": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «Que figura aparece no carimbo?» (1º ano) the child works at this goal: «Relacionar figuras geométricas espaciais (cones, cilindros, esferas e blocos retangulares) a objetos …». In «Carimbos com caixas: que forma sai?» (educação infantil, 3 e 4 anos) the child works at this goal: «Explorar e descrever semelhanças e diferenças entre as características e propriedades dos objetos (textura …». In «Carimbos com caixas: que forma sai?» (educação infantil, 3 e 4 anos) the child works at this goal: «Classificar objetos e figuras de acordo com suas semelhanças e diferenças».",
+   "rows": [
+    {
+     "id": "EI02ET01",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET05",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-math"
   },
   "K:make-a-picture-graph": {
    "none": "not yet read against this curriculum",
@@ -8530,11 +8888,25 @@
   },
   "2:what-the-graph-tells": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «Pesquiso, organizo, conto o que descobri» (2º ano) the child works at this goal: «Realizar pesquisa em universo de até 30 elementos, escolhendo até três variáveis categóricas de seu …».",
+   "rows": [
+    {
+     "id": "EF02MA23",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-math"
   },
   "2:saving-deposits-withdrawals": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «Meu cofrinho: guardo e tiro» (2º ano) the child works at this goal: «Estabelecer a equivalência de valores entre moedas e cédulas do sistema monetário brasileiro para resolver …». In «Meu cofrinho: guardo e tiro» (2º ano) the child works at this goal: «Resolver e elaborar problemas de adição e de subtração, envolvendo números de até três ordens, com os …».",
+   "rows": [
+    {
+     "id": "EF02MA20",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-math"
   },
   "2:spend-save-borrow": {
    "none": "not yet read against this curriculum",
@@ -8594,7 +8966,14 @@
   },
   "3:savings-plans-decisions": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «O plano de compra da turma» (3º ano) the child works at this goal: «Resolver e elaborar problemas que envolvam a comparação e a equivalência de valores monetários do sistema …».",
+   "rows": [
+    {
+     "id": "EF03MA24",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-math"
   },
   "3:times-as-many": {
    "none": "not yet read against this curriculum",
@@ -8689,7 +9068,14 @@
   },
   "K:rhyme-and-beat-in-poems": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "In «Palmas e rimas: Rei, capitão» (educação infantil, 3 e 4 anos) the child works at this goal: «Utilizar diferentes fontes sonoras disponíveis no ambiente em brincadeiras cantadas, canções, músicas e …».",
+   "rows": [
+    {
+     "id": "EI02TS03",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-math"
   },
   "K:story-reminds-me-of": {
    "none": "not yet read against this curriculum",
@@ -9160,7 +9546,14 @@
   },
   "K:my-day": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "why": "In «Manhã, tarde e noite» (último ano da educação infantil) the child works at this goal: «Estabelecer relações de comparação entre objetos, observando suas propriedades».",
+   "rows": [
+    {
+     "id": "EI03ET01",
+     "rel": "teaches"
+    }
+   ],
+   "review": "pt-adapt-math"
   },
   "K:pretend-bakery": {
    "none": "not yet read against this curriculum",
@@ -9340,8 +9733,14 @@
   },
   "K:plan-count-measure": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «A festa dos ursos: vai dar?» (educação infantil, 3 e 4 anos) the child works at this goal: «Contar oralmente objetos, pessoas, livros etc., em contextos diversos».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EI02ET07",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:numbers-around-us": {
    "none": "not yet read against this curriculum",
@@ -9355,8 +9754,14 @@
   },
   "P:lantern-patterns": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «O varal de bandeirinhas e lanternas» (educação infantil, 3 e 4 anos) the child works at this goal: «Expressar-se livremente por meio de desenho, pintura, colagem, dobradura e escultura, criando produções …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EI03TS02",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:advent-wreath-count": {
    "none": "not yet read against this curriculum",
@@ -9390,8 +9795,14 @@
   },
   "2:operative-packets": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Contas que se parecem: o que você descobre?» (2º ano) the child works at this goal: «Descrever os elementos ausentes em sequências repetitivas e em sequências recursivas de números naturais …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF02MA11",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:ask-and-write-story-problems": {
    "none": "not yet read against this curriculum",
@@ -9495,8 +9906,14 @@
   },
   "3:plans-and-perspectives": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «A planta de um cômodo e o meu roteiro» (2º ano) the child works at this goal: «Identificar e registrar, em linguagem verbal ou não verbal, a localização e os deslocamentos de pessoas e de …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF02MA12",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:print-around-us": {
    "none": "not yet read against this curriculum",
@@ -10109,8 +10526,14 @@
   },
   "K:estimate-with-hands-and-feet": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Quantas mãos mede? Quantos passos?» (último ano da educação infantil) the child works at this goal: «Estabelecer relações de comparação entre objetos, observando suas propriedades».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EI03ET01",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:measure-material-for-crafts": {
    "none": "not yet read against this curriculum",
@@ -10119,23 +10542,51 @@
   },
   "K:patterns-around-us": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Padrões nas bandeirinhas e na calçada» (último ano da educação infantil) the child works at this goal: «Registrar observações, manipulações e medidas, usando múltiplas linguagens (desenho, registro por números ou …». In «Listras e bolinhas em volta de mim» (educação infantil, 3 e 4 anos) the child works at this goal: «Explorar e descrever semelhanças e diferenças entre as características e propriedades dos objetos (textura …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EI03ET04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02ET01",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:dice-tally-which-more-often": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Jogo o dado e marco» (último ano da educação infantil) the child works at this goal: «Relacionar números às suas respectivas quantidades e identificar o antes, o depois e o entre em uma sequência».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EI03ET07",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:kitchen-lab": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «A receita com desenhos» (educação infantil, 3 e 4 anos) the child works at this goal: «Desenvolver progressivamente as habilidades manuais, adquirindo controle para desenhar, pintar, rasgar …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EI02CG05",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:write-digits-clearly": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Escrevo os algarismos no quadradinho» (1º ano) the child works at this goal: «Contar a quantidade de objetos de coleções até 100 unidades e apresentar o resultado por registros verbais e …». In «Escrevo os algarismos no quadradinho» (1º ano) the child works at this goal: «Contar de maneira exata ou aproximada, utilizando diferentes estratégias como o pareamento e outros …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF01MA02",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:quick-look-say-how": {
    "none": "not yet read against this curriculum",
@@ -10185,8 +10636,14 @@
   },
   "2:find-all-combinations": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Suco e lanche: acho todos os jeitos» (2º ano) the child works at this goal: «Classificar resultados de eventos cotidianos aleatórios como “pouco prováveis”, “muito prováveis” …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF02MA21",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:combinations-system-and-word": {
    "none": "not yet read against this curriculum",
@@ -10230,13 +10687,29 @@
   },
   "3:weight-word-problems": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Problemas de quilos no armazém» (3º ano) the child works at this goal: «Resolver e elaborar problemas de adição e subtração com os significados de juntar, acrescentar, separar …». In «Problemas de quilos no armazém» (3º ano) the child works at this goal: «Resolver e elaborar problemas de divisão de um número natural por outro (até 10), com resto zero e com resto …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF03MA06",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF03MA08",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:quantity-and-price": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Se 3 custam 24 reais, quanto custam 5?» (3º ano) the child works at this goal: «Resolver e elaborar problemas de divisão de um número natural por outro (até 10), com resto zero e com resto …».",
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF03MA08",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:does-the-result-fit": {
    "none": "not yet read against this curriculum",
@@ -10775,6 +11248,10 @@
     {
      "id": "EF03MA06",
      "rel": "teaches"
+    },
+    {
+     "id": "EF03MA08",
+     "rel": "teaches"
     }
    ],
    "why": "The child chooses a way to solve a word problem, solves it, writes the answer as a sentence, judges whether it is reasonable and compares two ways.",
@@ -10810,6 +11287,10 @@
     },
     {
      "id": "EI03EF02",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02CG01",
      "rel": "teaches"
     }
    ],
@@ -11196,6 +11677,10 @@
     },
     {
      "id": "EI03EO03",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EO06",
      "rel": "teaches"
     }
    ],
@@ -12018,6 +12503,10 @@
     {
      "id": "EI03ET07",
      "rel": "teaches"
+    },
+    {
+     "id": "EI02ET07",
+     "rel": "teaches"
     }
    ],
    "why": "The child counts the children of the group and colours one figure for each child who is here.",
@@ -12043,7 +12532,14 @@
   },
   "P:nature-pattern-mat": {
    "none": "a point of the year before school: no goal of the documents registered here asks for it",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EI02ET05",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Folha, pedra, folha, pedra» (educação infantil, 3 e 4 anos) the child works at this goal: «Classificar objetos, considerando determinado atributo (tamanho, peso, cor, forma etc.)»."
   },
   "P:build-like-the-picture": {
    "none": "a point of the year before school: no goal of the documents registered here asks for it",
@@ -12087,7 +12583,11 @@
    "rows": [
     {
      "id": "EI03CG02",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02CG02",
+     "rel": "teaches"
     }
    ],
    "why": "The child plans an obstacle course: it chooses three to five ways to move, puts them in an order of its own and moves through it.",
@@ -12192,6 +12692,10 @@
     {
      "id": "EF03MA04",
      "rel": "prepares"
+    },
+    {
+     "id": "EI02EO06",
+     "rel": "teaches"
     }
    ],
    "why": "The child moves a pawn forward and back on a numbered track to 10 and finds the landing square, the move or the starting square. A goal marked as prepared comes later or asks for more than this page.",
@@ -12243,7 +12747,7 @@
     },
     {
      "id": "EF01MA15",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child compares lengths that cannot be laid side by side with a paper strip and makes a strip as long as a given thing. A goal marked as prepared comes later or asks for more than this page.",
@@ -12308,6 +12812,10 @@
     {
      "id": "EF02MA14",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01MA13",
+     "rel": "teaches"
     }
    ],
    "why": "The child builds with cubes what the picture shows, counts the hidden cubes too and names the solids of a tower from top to bottom. A goal marked as prepared comes later or asks for more than this page.",
@@ -12326,6 +12834,10 @@
     {
      "id": "EF02MA13",
      "rel": "prepares"
+    },
+    {
+     "id": "EF01MA11",
+     "rel": "teaches"
     }
    ],
    "why": "The child reads a plan of the classroom seen from above, says who sits in front, behind, left and right, and draws a plan of its own class. A goal marked as prepared comes later or asks for more than this page.",
@@ -12345,7 +12857,7 @@
    "rows": [
     {
      "id": "EF02MA07",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child draws or adds equal groups to 30 and finds the whole or the number of groups, without the times sign. A goal marked as prepared comes later or asks for more than this page.",
@@ -12356,6 +12868,14 @@
     {
      "id": "EF03MA05",
      "rel": "prepares"
+    },
+    {
+     "id": "EF02MA05",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02MA06",
+     "rel": "teaches"
     }
    ],
    "why": "The child adds two-digit numbers in columns, makes a ten from the ones and writes it above the tens. A goal marked as prepared comes later or asks for more than this page.",
@@ -12477,6 +12997,10 @@
    "rows": [
     {
      "id": "EF03MA01",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF03MA04",
      "rel": "teaches"
     }
    ],
@@ -12798,6 +13322,10 @@
     {
      "id": "EF01MA15",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03ET04",
+     "rel": "teaches"
     }
    ],
    "why": "The child reads a balance (heavier, lighter, the same), sees that big is not always heavy and weighs a thing with blocks. A goal marked as prepared comes later or asks for more than this page.",
@@ -12826,6 +13354,14 @@
     {
      "id": "EF01MA18",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03ET07",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET04",
+     "rel": "teaches"
     }
    ],
    "why": "The child finds today, a day and a date on a week and a month calendar and counts how many sleeps are left. A goal marked as prepared comes later or asks for more than this page.",
@@ -12835,7 +13371,7 @@
    "rows": [
     {
      "id": "EF02MA19",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child says which of two things takes longer and measures time with claps in a steady beat and with a sand timer. A goal marked as prepared comes later or asks for more than this page.",
@@ -12846,6 +13382,18 @@
     {
      "id": "EF01MA19",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03ET07",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI03ET04",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02ET07",
+     "rel": "teaches"
     }
    ],
    "why": "The child pays a price of whole units exactly with coins and notes and says whether there is enough money and how much is missing. A goal marked as prepared comes later or asks for more than this page.",
@@ -12884,6 +13432,10 @@
     {
      "id": "EF01MA21",
      "rel": "prepares"
+    },
+    {
+     "id": "EI03ET04",
+     "rel": "teaches"
     }
    ],
    "why": "The child reads a day plan and a simple week table: what comes first, what comes next and on which day. A goal marked as prepared comes later or asks for more than this page.",
@@ -13117,7 +13669,7 @@
     },
     {
      "id": "EF01MA18",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child reads a day block, a wheel of days, a timetable and a month calendar and chooses the right one for a question. A goal marked as prepared comes later or asks for more than this page.",
@@ -13387,7 +13939,7 @@
    "rows": [
     {
      "id": "EF01MA11",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EF01GE09",
@@ -13641,6 +14193,10 @@
    "rows": [
     {
      "id": "EI03EF02",
+     "rel": "teaches"
+    },
+    {
+     "id": "EI02EF02",
      "rel": "teaches"
     }
    ],
@@ -15483,7 +16039,14 @@
   },
   "3:block-program-repeat": {
    "none": "no skill of the BNCC registered here asks for programs with a repeat; programming is not part of the documents registered here for these classes",
-   "review": "fi-crosswalk 2026-12-25"
+   "review": "pt-adapt-math",
+   "rows": [
+    {
+     "id": "EF15CO02",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Repita 3 vezes: programas mais curtos» (2º ano) the child works at this goal: «Construir e simular algoritmos, de forma independente ou em colaboração, que resolvam problemas simples e do …»."
   },
   "1:step-by-step-instructions": {
    "rows": [

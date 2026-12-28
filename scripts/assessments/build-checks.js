@@ -119,6 +119,12 @@ const rulesFor = (unitId) => {
   return out;
 };
 let rules = baseRules;
+// (2026-12-28) A LANGUAGE WHOSE FIRST READING IS IN CAPITALS (Italian stampato maiuscolo, Brazilian letra bastão: scripts/daily/languages.js,
+// `capitals`, the grades): the cards of those grades print their words in capitals, on the form, the screen and the key; the data keep the
+// small letters. Not in mathematics (3 cm is no 3 CM). The team turns it on or off, lists/<loc>.<lane>.json →
+//   "capitals": { "<unit id or worksheet type>": "off: the task is about small letters" }      or "on: …"; a type counts before its unit
+const { LANGUAGES: NEWER } = require('../daily/languages.js'), { gradeOf: gradeOfId } = require('./lib/lang');
+const capsFor = (unit, unitId, typeId) => { const c = baseRules.capitals || {}, own = c[typeId] || c[unitId]; return own ? /^on\b/.test(own) : unit.subject !== 'math' && ((NEWER[loc] || {}).capitals || []).includes(gradeOfId(unitId)); };
 // (fr-math-checks, 2026-12-22) cards a language wrote itself where a review asks for exact numbers (authored/<loc>.js; authored/kit.js):
 // a language without that file builds as before
 const AUTHORED = fs.existsSync(path.join(__dirname, 'authored', loc + '.js')) ? { kit: require('./authored/kit.js'), P: require('./authored/' + loc + '.js').P } : null;
@@ -282,7 +288,7 @@ const madeBy = (html) => (ui.madeWith ? html.split(require(path.join(WG, 'page',
 const cardType = (html) => (loc === 'fr' ? html.replace(/<style[^]*?<\/style>|<svg[^]*?<\/svg>|data-tc-says="[^"]*"|>[^<]+/g, (m) => (m[1] === 's' ? m : m.replace(/(\p{L})'/gu, '$1\u2019'))) : html);
 const withArrow = (html) => require('./lib/arrow-font').arrowFont(html) + html;   // the arrow in a typeface of the site
 const pageHtml = (title, sections, first, opts) => madeBy(cardType(buildPage({
-  title, instruction: PAGE_INSTR || ui.pageInstruction, locale: loc, pageSize: loc === 'en' ? 'letter' : 'a4', ...(opts || {}),
+  title, instruction: PAGE_INSTR || ui.pageInstruction, locale: loc, pageSize: loc === 'en' || loc === 'es' ? 'letter' : 'a4', ...(opts || {}),
   bodyHtml: withArrow(STYLE + BESIDE_CSS + `<div class="tc-wrap${opts && opts.keyLabel ? ' tc-key' : ''}">` + sections.map((s, i) => sectionHtml(s, first + i, !!(opts && opts.keyLabel))).join('') + '</div>'),
 })));
 // the key: every answer the cards carry, written where the child writes it
@@ -292,7 +298,7 @@ const showAnswers = () => {
   document.querySelectorAll('[data-lcs-answer]').forEach((el) => {
     // (fi, 2026-12-25) a time is written the way the language writes it: 3.00 in Finnish, 3 h in French, never the 3:00 a program reads
     const lang = document.documentElement.lang.slice(0, 2);
-    const answer = el.dataset.lcsAnswer.replace(/^(\d{1,2}):(\d{2})$/, (m, h, x) => (lang === 'fi' ? h + '.' + x : lang === 'fr' ? +h + '\u00a0h' + (x === '00' ? '' : '\u00a0' + x) : m));
+    const answer = el.dataset.lcsAnswer.replace(/^(\d{1,2}):(\d{2})$/, (m, h, x) => (lang === 'fi' || lang === 'da' ? h + '.' + x : lang === 'pt' ? +h + 'h' + (x === '00' ? '' : x) : lang === 'fr' ? +h + '\u00a0h' + (x === '00' ? '' : '\u00a0' + x) : m));
     if (answer === '') return;                                             // a box without an answer of its own (the type's key card fills it)
     if (el.namespaceURI === SVG) {
       // an answer that sits in a drawing (the empty circle of a number bond, the empty brick of a number wall): the
@@ -897,12 +903,13 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
           // the level the lesson hands out to everyone (its page for everyone is level 2 unless the lesson names another)
           // (fix round 2026-11-23) a ruling `level` (checks of the year and placement only): the page of another level of the lesson's
           // own worksheet (its hard page, where the end of the year asks more than the lesson's first page)
+          const caps = capsFor(u, l.unitId || u.id, typeId);
           const lv = (rules.level || {})[typeId] || ((l.paper || []).find((x) => x.type === typeId) || {}).level || 2;
           let cols = 0; const cards = [], seen = new Set(), styles = [], keyStyles = [];
           // (a ruling `seeds`, for the checks of the year only: a type whose pages hold few different tasks builds more pages to
           // choose from, once the unit check's boxes are taken out)
           for (let k = 1; k <= ((rules.seeds || {})[typeId] || SEEDS); k++) {
-            const r = await cached({ file, typeId: type.id + (lv === 2 ? '' : '@' + lv), seed: 'check|' + u.id + '|' + form + (k > 1 ? k : ''), theme: (rules.theme || {})[typeId] || THEMES[form] }, (seed) => cutCards(page, { type, strings: strings[p.type], locale: loc, seed, theme: (rules.theme || {})[typeId] || THEMES[form], outDir: dir, difficulty: lv }));
+            const r = await cached({ file, typeId: type.id + (lv === 2 ? '' : '@' + lv) + (caps ? '@caps' : ''), seed: 'check|' + u.id + '|' + form + (k > 1 ? k : ''), theme: (rules.theme || {})[typeId] || THEMES[form] }, (seed) => cutCards(page, { type, strings: strings[p.type], locale: loc, seed, theme: (rules.theme || {})[typeId] || THEMES[form], outDir: dir, difficulty: lv, ...(caps ? { caps } : {}) }));
             if (r.refused) return r;
             if (cols && r.cols !== cols) return { refused: 'its page changes its columns' };
             cols = r.cols;
@@ -917,7 +924,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
           return { cols, cards, styles, keyStyles, instruction: strings[p.type].instruction, title: strings[p.type].printTitle || strings[p.type].title };
         };
         const pool = !own ? (form) => poolOf(p.type, form) : own.A
-          ? async (form) => { const r = await cutCards(page, { type: AUTHORED.kit.pseudoType(own, form, p.type), strings: { instruction: own.instr || 'x', title: String(strings[p.type].title).replace(/\{[A-Za-z_]+\}/g, '') }, locale: loc, seed: 'authored', theme: null, outDir: dir }); if (!r.refused) r.cards = r.cards.slice(0, own[form].length); if (r.refused || r.cards.length !== own[form].length) throw new Error(u.id + ' ' + p.type + ' ' + form + ': the authored cards were not cut (' + (r.refused || r.cards.length) + ')'); return Object.assign(r, { instruction: strings[p.type].instruction, title: strings[p.type].printTitle || strings[p.type].title }); }
+          ? async (form) => { const r = await cutCards(page, { type: AUTHORED.kit.pseudoType(own, form, p.type), strings: { instruction: own.instr || 'x', title: String(strings[p.type].title).replace(/\{[A-Za-z_]+\}/g, '') }, locale: loc, seed: 'authored', theme: null, outDir: dir, ...(capsFor(u, l.unitId || u.id, p.type) ? { caps: true } : {}) }); if (!r.refused) r.cards = r.cards.slice(0, own[form].length); if (r.refused || r.cards.length !== own[form].length) throw new Error(u.id + ' ' + p.type + ' ' + form + ': the authored cards were not cut (' + (r.refused || r.cards.length) + ')'); return Object.assign(r, { instruction: strings[p.type].instruction, title: strings[p.type].printTitle || strings[p.type].title }); }
           : (form) => poolOf(p.type, form);
         const a = await pool('A');
         if (a.refused) { why.push(p.type + ': ' + a.refused); continue; }

@@ -29,6 +29,14 @@ const NAMES = {
   no: { grade: { K: 'Skolestart', 1: '1. trinn', 2: '2. trinn', 3: '3. trinn' }, subject: { math: 'Matematikk', literacy: 'Norsk', science: 'Naturfag', social: 'Samfunnsfag' }, head: 'NORWEGIAN WEEK LESSONS (vikartimer, one Matematikk and one Norsk per school week)' },
   fi: { grade: { K: 'Esiopetus', 1: '1. luokka', 2: '2. luokka', 3: '3. luokka' }, subject: { math: 'Matematiikka', literacy: 'Äidinkieli', science: 'Ympäristöoppi', social: 'Yhteiskunta ja katsomusaineet' }, head: 'FINNISH WEEK LESSONS (sijaistunnit, esiopetus sijaistuokiot, one per subject and school week)' },
 };
+// (2026-12-28) da, it, es, pt: the names of <loc>-lessons.js; the words of a spare page stand in SPARE
+if (require('../daily/languages.js').LOCS.includes(loc)) { const c = require('./lists/' + loc + '-lessons.js'), words = (o) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, v.word])); NAMES[loc] = { grade: words(c.GRADES), subject: words(c.SUBJECTS), head: loc.toUpperCase() + ' WEEK LESSONS (one per subject and school week)' }; }
+const SPARE = {
+  da: { open: 'Fælles start ', close: 'Fælles afslutning ', pause: 'efter arket nedenfor) Bevægelsespause', extra: 'Ekstra ark (til dem, der er færdige)' },
+  it: { open: 'Inizio insieme ', close: 'Chiusura insieme ', pause: 'dopo la scheda qui sotto) Pausa di movimento', extra: 'Scheda in più (per chi finisce prima)' },
+  es: { open: 'Inicio con todo el grupo ', close: 'Cierre con todo el grupo ', pause: 'después de la ficha de abajo) Pausa activa', extra: 'Ficha extra (para quien termina antes)' },
+  pt: { open: 'Começo com a turma toda ', close: 'Encerramento com a turma toda ', pause: 'depois da ficha abaixo) Pausa para se mexer', extra: 'Ficha extra (para quem termina antes)' },
+}[loc];
 const GRADE = NAMES[loc] ? NAMES[loc].grade : loc === 'de' ? { 1: 'Klasse 1', 2: 'Klasse 2', 3: 'Klasse 3' } : loc === 'sv' ? { K: 'Förskoleklass', 1: 'Åk 1', 2: 'Åk 2', 3: 'Åk 3' } : { K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };
 const SUBJECT = NAMES[loc] ? NAMES[loc].subject : loc === 'sv' ? { math: 'Matematik', literacy: 'Svenska', science: 'NO', social: 'SO' } : { math: 'Mathe', literacy: 'Deutsch', sachunterricht: 'Sachunterricht' };
 // point → field → text → set of "type (page)" that get it
@@ -53,9 +61,9 @@ for (const p of packs) {
   for (const b of p.blocks) {
     const t = b.type + (b.level === 'hard' ? '+' : '');
     // the Swedish NO and SO lessons end with the class together; the page of that block is for children who finish early
-    if (b.spare) L.push('  ' + (loc === 'nl' ? (b.key === 'morning' ? 'Start met de hele groep ' : 'Samen afsluiten ') : loc === 'fi' ? (b.key === 'morning' ? 'Yhteinen aloitus ' : 'Yhteinen lopetus ') : b.key === 'morning' ? 'Lek i ringen ' : 'Avslutning tillsammans ') + b.minutes + ' min · ' + b.together);
-    if (b.pause) L.push((loc === 'nl' ? '  (na het blad hieronder) Even bewegen · ' : loc === 'fi' ? '  (alla olevan arkin jälkeen) Liikuntatauko · ' : '  (efter bladet nedan) Rörelsepaus · ') + b.pause);
-    L.push('  ' + (b.spare ? (loc === 'nl' ? 'Extra blad (wie eerder klaar is)' : loc === 'fi' ? 'Lisäarkki (nopeille)' : 'Extra blad (den som blir klar tidigt)') : ui['block_' + b.key] + ' ' + b.minutes + ' min') + ' · ' + b.point + ' · ' + t + ' · ' + b.core + ' · "' + b.title + '" · ' + b.instruction);
+    if (b.spare) L.push('  ' + (SPARE ? (b.key === 'morning' ? SPARE.open : SPARE.close) : loc === 'nl' ? (b.key === 'morning' ? 'Start met de hele groep ' : 'Samen afsluiten ') : loc === 'fi' ? (b.key === 'morning' ? 'Yhteinen aloitus ' : 'Yhteinen lopetus ') : b.key === 'morning' ? 'Lek i ringen ' : 'Avslutning tillsammans ') + b.minutes + ' min · ' + b.together);
+    if (b.pause) L.push((SPARE ? '  (' + SPARE.pause + ' · ' : loc === 'nl' ? '  (na het blad hieronder) Even bewegen · ' : loc === 'fi' ? '  (alla olevan arkin jälkeen) Liikuntatauko · ' : '  (efter bladet nedan) Rörelsepaus · ') + b.pause);
+    L.push('  ' + (b.spare ? (SPARE ? SPARE.extra : loc === 'nl' ? 'Extra blad (wie eerder klaar is)' : loc === 'fi' ? 'Lisäarkki (nopeille)' : 'Extra blad (den som blir klar tidigt)') : ui['block_' + b.key] + ' ' + b.minutes + ' min') + ' · ' + b.point + ' · ' + t + ' · ' + b.core + ' · "' + b.title + '" · ' + b.instruction);
     if (!byPoint.has(b.point)) byPoint.set(b.point, { say: new Map(), first: new Map(), stuck: new Map() });
     const P = byPoint.get(b.point);
     for (const k of ['say', 'first', 'stuck']) { const m = P[k]; if (!m.has(b.script[k])) m.set(b.script[k], new Set()); m.get(b.script[k]).add(t + ' ' + b.core); }

@@ -17,6 +17,7 @@ const path = require('path');
 const REPO = path.join(__dirname, '..', '..', '..');
 const { pagesOf } = require('../../units/catalog.js');
 const { planWeeks, refused, holidayPage, SKIP_PAGE } = require('../position.js');
+const { LOCS: NEWER, inSeason, weeksIn } = require('../../daily/languages.js');   // (2026-12-28) da, it, es, pt: the school year and its seasons
 const PLAN_ONLY = process.argv.includes('--plan');
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 
@@ -34,7 +35,7 @@ function parsePool(grade, subject) {
     for (const raw of text.split(';').map((x) => x.trim()).filter(Boolean)) {
       const [point, type, ...rest] = raw.split(/\s+/);
       const e = { kind, point, type, order: out.length };
-      for (const r of rest) { if (r === 'once') e.once = true; else if (/^to\d+$/.test(r)) e.to = Number(r.slice(2)); else if (/^from\d+$/.test(r)) e.from = Number(r.slice(4)); else if (r === 'last') e.last = true; else if (r.startsWith('pg:')) e.pin = r.slice(3); else throw new Error(grade + ' ' + subject + ' ' + raw + ': unknown "' + r + '"'); }
+      for (const r of rest) { if (r === 'once') e.once = true; else if (/^to\d+$/.test(r)) e.to = Number(r.slice(2)); else if (/^from\d+$/.test(r)) e.from = Number(r.slice(4)); else if (r === 'last') e.last = true; else if (r.startsWith('pg:')) e.pin = r.slice(3); else if (r.startsWith('in:')) e.in = r.slice(3).split('+').flatMap((x) => weeksIn(loc, x)); else throw new Error(grade + ' ' + subject + ' ' + raw + ': unknown "' + r + '"'); }
       out.push(e);
     }
   }
@@ -61,13 +62,13 @@ const planOf = (grade, subject) => unitsFile.plans.find((p) => p.id === 'plan-' 
 /** the assembler's way of handing out pages (scripts/sub-plans/assemble.js): core (or hard), then hard, then easy */
 // and the pages one school year's lessons of one subject do not hand out (skip-pages-lessons.json, as assemble.js)
 const SKIP_IN = (() => { const f = path.join(__dirname, '..', 'skip-pages-lessons.json'); const out = {}; if (!fs.existsSync(f)) return out; for (const [scope, list] of Object.entries(readJson(f)[loc] || {})) out[scope] = new Set(list.map((x) => x.slug)); return out; })();
-let SCOPE = '';
+let SCOPE = '', WEEK;   // WEEK: undefined in a lesson for a third of the year
 const { lessonsUpTo, lessonsOf } = require('../assemble.js');
-const free = (used) => (y) => !((FRESH.own || []).includes(loc + ' ' + SCOPE) && lessonsOf(loc, unitsFile.units, SCOPE.split(' ')[0]).has(y.slug)) && !((FRESH.never || []).includes(loc + ' ' + SCOPE) && lessonsUpTo(loc, unitsFile.units, SCOPE.split(' ')[0]).has(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
+const free = (used) => (y) => !((FRESH.own || []).includes(loc + ' ' + SCOPE) && lessonsOf(loc, unitsFile.units, SCOPE.split(' ')[0]).has(y.slug)) && !((FRESH.never || []).includes(loc + ' ' + SCOPE) && lessonsUpTo(loc, unitsFile.units, SCOPE.split(' ')[0]).has(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && inSeason(loc, y.slug, WEEK) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
 // (fr-units-2, 2026-12-22) the planner hands out the copy assemble.js will: no copy of a lesson, where fresh-copies.json says so
 const FRESH = readJson(path.join(__dirname, '..', 'fresh-copies.json')), ALL_LESSON_COPIES = require('../assemble.js').lessonPages(unitsFile.units);
 // (fi-units-lit-k) fi: a sheet of a lesson of esiopetus is another class's sheet for 1. to 3. luokka (assemble.js schoolCopies)
-const SCHOOL_COPIES = loc === 'fi' ? require('../assemble.js').lessonPages(unitsFile.units.filter((u) => !/^[PK]$/.test(u.grade))) : null, lessonCopiesHere = () => (SCHOOL_COPIES && !/^[PK]/.test(SCOPE) ? SCHOOL_COPIES : ALL_LESSON_COPIES);
+const SCHOOL_COPIES = loc === 'fi' || NEWER.includes(loc) ? require('../assemble.js').lessonPages(unitsFile.units.filter((u) => !/^[PK]$/.test(u.grade))) : null, lessonCopiesHere = () => (SCHOOL_COPIES && !/^[PK]/.test(SCOPE) ? SCHOOL_COPIES : ALL_LESSON_COPIES);
 const ACROSS = (FRESH.acrossYears || []).includes(loc) ? new Map() : null;
 const freshHere = () => FRESH.locales.includes(loc) || (FRESH.years || []).includes(loc + ' ' + SCOPE);
 // (nl-math-checks review, 2026-12-22) cfg.preferFresh: points off for a type whose next page a lesson of this language hands out already (or another school year does), so another type of the same time of year comes first
@@ -97,7 +98,7 @@ const yearOf = (grade) => { if (!YEAR.has(grade)) YEAR.set(grade, { used: new Se
 for (const [what, grade, subject] of ORDER) {
   if (!planOf(grade, subject)) { console.log('note  ' + what + ' ' + grade + ' ' + subject + ': no plan in units.' + loc + '.json yet, skipped'); continue; }
   const { used, kindTypeUses, typeUses } = yearOf(grade);
-  SCOPE = grade + ' ' + subject;
+  SCOPE = grade + ' ' + subject; WEEK = undefined;
   const S = SUBJECTS[subject], G = GRADES[grade];
   if (what === 'fixed') {
     for (const d of file.packs.filter((x) => x.position !== 'week' && String(x.grade) === grade && x.subject === subject)) {
@@ -136,6 +137,7 @@ for (const [what, grade, subject] of ORDER) {
   const lastUse = new Map(), entryUses = new Map(), perSubject = (v) => (typeof v === 'function' ? v(grade, subject) : v);
   let prev = new Set();
   for (let w = 1; w <= N; w++) {
+    WEEK = w;
     const today = new Set(), todayTypes = [], todayKinds = new Set(), blocks = [];
     const id = S.id + G.id + '-' + cfg.weekSlug + '-' + w;
     // a re-run keeps the type each slot had in the lessons already reviewed wherever that type is still allowed
@@ -147,7 +149,7 @@ for (const [what, grade, subject] of ORDER) {
       for (const e of pool) {
         if (!allowedKinds.includes(e.kind) || todayKinds.has(e.kind)) continue;
         const f = firstWeek.get(e.point);
-        if (f == null || w < f || (e.from && w < e.from) || (e.to && w > e.to)) continue;
+        if (f == null || w < f || (e.from && w < e.from) || (e.to && w > e.to) || (e.in && !e.in.includes(w))) continue;
         if (today.has(e.point) || prev.has(e.point)) continue;
         if (e.once && entryUses.get(e)) continue;
         const ktu = kindTypeUses.get(e.kind + ' ' + e.type) || 0;
@@ -168,7 +170,7 @@ for (const [what, grade, subject] of ORDER) {
         if (!best || score > best.score) best = { e, score, fresh };
       }
       if (!best) {
-        const why = pool.filter((e) => allowedKinds.includes(e.kind)).map((e) => e.type + (today.has(e.point) ? ' (point today)' : prev.has(e.point) ? ' (point last week)' : firstWeek.get(e.point) == null || w < firstWeek.get(e.point) ? ' (not taught yet)' : (e.from && w < e.from) || (e.to && w > e.to) ? ' (from/to)' : todayKinds.has(e.kind) ? ' (kind today)' : familyClash(e.type, todayTypes) === true ? ' (family today)' : !hasPage(used, e.type) ? ' (no page left)' : ' (cap or once)'));
+        const why = pool.filter((e) => allowedKinds.includes(e.kind)).map((e) => e.type + (today.has(e.point) ? ' (point today)' : prev.has(e.point) ? ' (point last week)' : firstWeek.get(e.point) == null || w < firstWeek.get(e.point) ? ' (not taught yet)' : (e.from && w < e.from) || (e.to && w > e.to) || (e.in && !e.in.includes(w)) ? ' (from/to/in)' : todayKinds.has(e.kind) ? ' (kind today)' : familyClash(e.type, todayTypes) === true ? ' (family today)' : !hasPage(used, e.type) ? ' (no page left)' : ' (cap or once)'));
         problems.push(grade + ' ' + subject + ' week ' + w + ': no point is left for the phase ' + kinds + ': ' + why.join(', '));
         continue;
       }

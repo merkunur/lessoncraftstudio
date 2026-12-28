@@ -153,7 +153,7 @@ const check = (ok, what) => { n++; if (!ok) { bad++; console.log('FAIL  ' + what
   if (land) { const r = await req('/' + loc + '/worksheets/' + land.slug); check(r.status === 200 && r.body.includes('/' + loc + '/units/' + land.unit.slug + '#lesson-'), 'the worksheet page ' + land.slug + ' does not link to its unit (' + r.status + ')'); }
   if (act) { const r = await req('/' + loc + '/activities/' + act.slug); check(r.status === 200 && r.body.includes('/' + loc + '/units/' + act.unit.slug + '#lesson-'), 'the activity page ' + act.slug + ' does not link to its unit (' + r.status + ')'); }
   // a language without units has no hub
-  const other = ['fi', 'da', 'no'].find((l) => l !== loc && !fs.existsSync(path.join(C, 'units', 'units.' + l + '.json')));
+  const other = ['fi', 'da', 'no', 'it', 'es', 'pt'].find((l) => { const f = path.join(C, 'units', 'units.' + l + '.json'); return l !== loc && (!fs.existsSync(f) || !JSON.parse(fs.readFileSync(f, 'utf8')).units.some((u) => u.status === 'live')); });
   if (other) { const r = await req('/' + other + '/units'); check(r.status === 404, 'the hub of a language without units (' + other + ') answers ' + r.status); }
   const none = await req('/' + loc + '/units/no-such-unit-here');
   check(none.status === 404, 'an address that names no unit answers ' + none.status);

@@ -20,6 +20,8 @@ const L = (words, flags = 'iu') => new RegExp('(?<!\\p{L})(?:' + words + ')(?!\\
 /** the word "free" in Finnish, one rule for every gate. Not a match: ilmaisu (expression), ilmaista as a verb, maksutapa */
 const FREE_FI = /(?<!\p{L})(?:ilmai(?:nen|se(?:n|na|t|en|ksi|ssa|sta|lla|lta|lle)|si(?:a|en|in|na|ksi|ssa|sta|lla|lta|lle))|maksut(?:on|ta|to\p{L}*))(?!\p{L})|(?<!\p{L})ilmaista (?:materiaali|tehtäv|moniste|arkk|tiedosto|opetusmateriaali|minikirj|pikkukirj)/iu;
 
+const { LANGUAGES: NEWER } = require('../../daily/languages.js');
+
 const LANG = {
   en: {
     alphabet: 'abcdefghijklmnopqrstuvwxyz',
@@ -161,6 +163,108 @@ const LANG = {
       'sight-words': 'lahtotasokartoitus-tavalliset-sanat',
       'spelling-patterns': 'lahtotasokartoitus-oikeinkirjoitus',
       'sentence-writing': 'lahtotasokartoitus-lauseiden-kirjoittaminen',
+    },
+  },
+  // ---- 2026-12-28: Danish, Italian, Mexican Spanish, Brazilian Portuguese. "Free" is the word list of scripts/daily/languages.js ----
+  da: {
+    alphabet: 'abcdefghijklmnopqrstuvwxyzæøåé',
+    // "tjek", "evaluering" and "niveautjek" are everyday words. "Nationale test", "Folkeskolens Nationale Færdighedstest", "sprogvurdering"
+    // and the risk tests of the first class are tests the law names, and DVO, ST and SL are the readers' tests of a publisher
+    banned: new RegExp(NEWER.da.free.source + '|' + L('percentil\\p{L}*|diagnos\\p{L}*|diagnostisk\\p{L}*|nationale?t? (?:test\\p{L}*|prøve\\p{L}*)|færdighedstest\\p{L}*|sprogvurdering\\p{L}*|risikotest\\p{L}*|ordblindetest\\p{L}*|bekymringsgrænse\\p{L}*|officiel\\p{L}*').source, 'iu'),
+    stopRule: [L('efter det første trin'), L('to opgaver')],
+    entryWords: [L('hvad (?:barnet|eleven) kan i forvejen'), L('ikke det, I har arbejdet med')],
+    // børnehaveklassen is compulsory, but it has areas and no subjects: the check of August in 1. klasse asks what a child knows, not what was taught
+    entryGrades: ['1'],
+    notStandardized: L('ikke en standardiseret test'),
+    notReplaces: /erstatter ikke den obligatoriske sprogvurdering/gu,
+    standardized: /standardiser\p{L}*|normeret?\p{L}*/giu,
+    yearSlug: { grade: { K: 'bornehaveklassen', 1: '1-klasse', 2: '2-klasse', 3: '3-klasse' }, subject: { math: 'matematik', literacy: 'dansk', science: 'natur-teknologi', social: 'historie-kristendom-samfund' },
+      of: (g, s) => 'evaluering-' + ((g === 'bornehaveklassen' && { dansk: 'sprog', 'natur-teknologi': 'natur', 'historie-kristendom-samfund': 'faellesskab-og-hverdag' }[s]) || s) + '-' + g },
+    placementSlug: {
+      'counting-number-sense': 'niveautjek-tal-og-taelling',
+      'addition-subtraction-facts': 'niveautjek-plus-og-minus',
+      'place-value': 'niveautjek-enere-tiere-hundreder',
+      'multiplication-facts': 'niveautjek-gangetabeller',
+      'letters-sounds': 'niveautjek-bogstaver-og-lyde',
+      'blending-decoding': 'niveautjek-laese-ord',
+      'sight-words': 'niveautjek-hyppige-ord',
+      'spelling-patterns': 'niveautjek-stavning',
+      'sentence-writing': 'niveautjek-skrive-saetninger',
+    },
+  },
+  it: {
+    alphabet: 'abcdefghijklmnopqrstuvwxyzàèéìòù',
+    // "prove d'ingresso, intermedie, finali" and "verifica" are the school's own words; INVALSI (with its "prove nazionali") and the names of the
+    // reading tests of the clinic (MT, DDE) are others', and a diagnosis is no word for a page of exercises
+    banned: new RegExp(NEWER.it.free.source + '|' + L('percentil\\p{L}*|diagnos\\p{L}*|diagnostic\\p{L}*|invalsi|prov[ae] nazional[ei]|prove mt|screening|ufficial[ei]|ministerial[ei]').source, 'iu'),
+    stopRule: [L('dopo il primo gradino'), L('due esercizi')],
+    entryWords: [L('che cosa (?:il bambino|l[’\']alunno) sa già'), L('non ciò che avete (?:già )?insegnato')],
+    // the scuola dell'infanzia is not compulsory: the check of September in the first class asks what a child brings
+    entryGrades: ['1'],
+    notStandardized: L('non (?:è|sono) (?:una prova|un test|prove) standardizzat[aoe]'),
+    standardized: /standardizzat\p{L}*|normat[aoie](?!\p{L})/giu,
+    yearSlug: { grade: { K: 'infanzia-5-anni', 1: 'classe-prima', 2: 'classe-seconda', 3: 'classe-terza' }, subject: { math: 'matematica', literacy: 'italiano', science: 'scienze', social: 'storia-e-geografia' },
+      of: (g, s) => (g === 'infanzia-5-anni' ? 'osservazioni-' + ({ italiano: 'discorsi-e-parole', scienze: 'conoscenza-del-mondo', 'storia-e-geografia': 'il-se-e-l-altro' }[s] || s) : 'prove-di-ingresso-intermedie-finali-' + s) + '-' + g },
+    placementSlug: {
+      'counting-number-sense': 'prova-di-livello-numeri-e-conteggio',
+      'addition-subtraction-facts': 'prova-di-livello-addizioni-e-sottrazioni',
+      'place-value': 'prova-di-livello-decine-e-unita',
+      'multiplication-facts': 'prova-di-livello-tabelline',
+      'letters-sounds': 'prova-di-livello-lettere-e-suoni',
+      'blending-decoding': 'prova-di-livello-sillabe-e-parole',
+      'sight-words': 'prova-di-livello-parole-frequenti',
+      'spelling-patterns': 'prova-di-livello-ortografia',
+      'sentence-writing': 'prova-di-livello-scrivere-frasi',
+    },
+  },
+  es: {
+    alphabet: 'abcdefghijklmnopqrstuvwxyzáéíóúüñ',
+    // Mexico: "evaluación diagnóstica" is the everyday name of the test of the first weeks, so the adjective stays; a diagnosis (noun), PLANEA,
+    // SisAT, MEJOREDU, "Evaluación Diagnóstica Nacional" and the national tests never stand on a page of ours
+    banned: new RegExp(NEWER.es.free.source + '|' + L('percentil\\p{L}*|diagnóstico clínico|diagnosticar\\p{L}*|trastorno\\p{L}*|prueba planea|sisat|prueba enlace|excale|mejoredu|inee|pruebas? nacional(?:es)?|evaluaci(?:ón|ones) (?:diagnósticas? )?nacional(?:es)?|oficial(?:es)?|tamizaje').source, 'iu'),
+    stopRule: [L('después del primer escalón'), L('dos ejercicios')],
+    entryWords: [L('lo que (?:el niño|el alumno|la niña o el niño) ya sabe'), L('no lo que ya (?:enseñó|vieron)')],
+    // none: preescolar is compulsory in Mexico
+    entryGrades: [],
+    notStandardized: L('no (?:es|son) (?:una prueba|pruebas|un examen) estandarizad[ao]s?'),
+    standardized: /estandarizad\p{L}*|baremad\p{L}*/giu,
+    yearSlug: { grade: { K: 'preescolar-3', 1: 'primer-grado', 2: 'segundo-grado', 3: 'tercer-grado' }, subject: { math: 'matematicas', literacy: 'lenguajes', science: 'ciencias-naturales', social: 'etica-y-sociedades' },
+      of: (g, s) => (g === 'preescolar-3' ? 'observacion-' + ({ 'ciencias-naturales': 'naturaleza', 'etica-y-sociedades': 'convivencia' }[s] || s) : 'evaluacion-diagnostica-intermedia-y-final-' + s) + '-' + g },
+    placementSlug: {
+      'counting-number-sense': 'prueba-de-nivel-numeros-y-conteo',
+      'addition-subtraction-facts': 'prueba-de-nivel-sumas-y-restas',
+      'place-value': 'prueba-de-nivel-unidades-decenas-centenas',
+      'multiplication-facts': 'prueba-de-nivel-tablas-de-multiplicar',
+      'letters-sounds': 'prueba-de-nivel-letras-y-sonidos',
+      'blending-decoding': 'prueba-de-nivel-silabas-y-palabras',
+      'sight-words': 'prueba-de-nivel-palabras-frecuentes',
+      'spelling-patterns': 'prueba-de-nivel-ortografia',
+      'sentence-writing': 'prueba-de-nivel-escribir-oraciones',
+    },
+  },
+  pt: {
+    alphabet: 'abcdefghijklmnopqrstuvwxyzáâãàçéêíóôõú',
+    // Brazil: "avaliação diagnóstica" and "sondagem" are the teacher's everyday words, so the adjective stays; a diagnosis, Saeb, Provinha
+    // Brasil, ANA, Inep, "Avalia" and the national and state tests never stand on a page of ours
+    banned: new RegExp(NEWER.pt.free.source + '|' + L('percentil\\p{L}*|percentis|diagnóstico clínico|diagnosticar\\p{L}*|transtorno\\p{L}*|saeb|saresp|provinha brasil|prova brasil|inep|avaliaç(?:ão|ões) (?:nacional|nacionais|estadual|estaduais)|prova nacional|provas nacionais|oficia(?:l|is)|rastreamento|rastreio').source, 'iu'),
+    stopRule: [L('depois do primeiro degrau'), L('duas atividades')],
+    entryWords: [L('o que (?:a criança|o aluno|o estudante) já sabe'), L('não o que (?:você )?já ensinou')],
+    // none: school is compulsory from the age of four
+    entryGrades: [],
+    notStandardized: L('não (?:é|são) (?:uma prova|provas|um teste) padronizad[ao]s?'),
+    standardized: /padronizad\p{L}*|normatizad\p{L}*/giu,
+    yearSlug: { grade: { K: 'educacao-infantil-5-anos', 1: '1-ano', 2: '2-ano', 3: '3-ano' }, subject: { math: 'matematica', literacy: 'lingua-portuguesa', science: 'ciencias', social: 'historia-e-geografia' },
+      of: (g, s) => (g === 'educacao-infantil-5-anos' ? 'observacao-' + ({ 'lingua-portuguesa': 'linguagem', ciencias: 'natureza', 'historia-e-geografia': 'convivencia' }[s] || s) : 'avaliacao-diagnostica-' + s) + '-' + g },
+    placementSlug: {
+      'counting-number-sense': 'sondagem-numeros-e-contagem',
+      'addition-subtraction-facts': 'sondagem-adicao-e-subtracao',
+      'place-value': 'sondagem-unidades-dezenas-centenas',
+      'multiplication-facts': 'sondagem-tabuada',
+      'letters-sounds': 'sondagem-letras-e-sons',
+      'blending-decoding': 'sondagem-silabas-e-palavras',
+      'sight-words': 'sondagem-palavras-frequentes',
+      'spelling-patterns': 'sondagem-ortografia',
+      'sentence-writing': 'sondagem-escrita-de-frases',
     },
   },
 };

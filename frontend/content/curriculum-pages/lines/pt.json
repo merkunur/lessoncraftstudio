@@ -1,0 +1,4 @@
+{
+ "$comment": "The page reviewer's rulings on single lines: \"<page id> / <part key>\" → { verdict: drop | prepares | extends, text }. Written by scripts/curriculum-pages/apply-review.js.",
+ "lines": {}
+}

@@ -40,6 +40,7 @@ const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k
 const has = (k) => process.argv.includes('--' + k);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const { planWeeks, refused, holidayPage, SKIP_PAGE, packShape, PRESCHOOL_BLOCKS } = require('./position.js');
+const { LOCS: NEWER, inSeason } = require('../daily/languages.js');   // (2026-12-28) da, it, es, pt: a winter page only in the winter weeks of their own school year
 const { versionsOf, VERSION_LOCALES } = require('./versions.js');
 const BLOCKS = ['morning', 'reading', 'phonics', 'writing', 'math', 'numbers', 'problems', 'science', 'social', 'logic', 'drawing', 'closing', 'sprache', ...PRESCHOOL_BLOCKS];  // sprache: the German Vorschule language block (2026-12-20)
 // pages that the lessons of ONE school year and subject of a language do not hand out (skip-pages-lessons.json,
@@ -62,7 +63,7 @@ const PAGE_TITLES = readJson(path.join(__dirname, 'page-titles.json')).titles;  
 const PRINTED = (() => { const f = path.join(__dirname, 'page-instructions.json'); return fs.existsSync(f) ? readJson(f) : {}; })();
 // (sub-directions, 2026-12-22) the languages whose page texts were all read again: a block is named by the title its own page prints, also
 // where the definitions still carry the title of the page the block had before, or an older title of the page
-const TITLE_READ = new Set(['no', 'sv', 'de', 'en', 'nl', 'fr', 'fi']);
+const TITLE_READ = new Set(['no', 'sv', 'de', 'en', 'nl', 'fr', 'fi', ...NEWER]);
 // (fr-units-world-k, 2026-12-22) French: the plan names the page it meant; when another copy of the type is handed out, its own title is printed
 const TITLE_ROOT = (c) => c.replace(/-\d+$/, '');
 const printedTitle = (loc, core, own, s) => { const type = s.printTitle || s.title; if (loc === 'fr' && PAGE_TITLES[core]) return PAGE_TITLES[core]; if (loc === 'fr' && own && Object.keys(PAGE_TITLES).some((c) => c !== core && TITLE_ROOT(c) === TITLE_ROOT(core) && PAGE_TITLES[c] === own) && !/\{[A-Za-z_]+\}/.test(type)) return type; return TITLE_READ.has(loc) ? PAGE_TITLES[core] || (/\{[A-Za-z_]+\}/.test(type) ? own || type : type) : own || (PRINTED[loc] && (loc !== 'fr' || PRINTED.fr[core]) && PAGE_TITLES[core]) || type; };
@@ -97,8 +98,8 @@ function assemble(loc, opt = {}) {
   const weeks = planWeeks(unitsFile);
   const unitById = new Map((unitsFile.units || []).map((u) => [u.id, u]));
   const packs = [], seen = new Set();
-  const lessonCopies = (opt.fresh || FRESH.has(loc) || [...FRESH_YEARS].some((x) => x.startsWith(loc + ' '))) ? lessonPages(['fr', 'nl', 'fi'].includes(loc) ? unitsFile.units.filter((u) => u.grade !== 'P') : unitsFile.units) : null;   // (fr-units-p) a sheet of the theme year of petite and moyenne section is another class's sheet; (nl-themes-p) and of peuters and groep 1 for groep 2 to 5
-  const schoolCopies = ['no', 'fi'].includes(loc) && lessonCopies ? lessonPages(unitsFile.units.filter((u) => (loc === 'fi' ? !/^[PK]$/.test(u.grade) : !/^nok-nor-/.test(u.id)))) : null;   // (fi-units-lit-k) and a sheet of esiopetus is one for 1. to 3. luokka
+  const lessonCopies = (opt.fresh || FRESH.has(loc) || [...FRESH_YEARS].some((x) => x.startsWith(loc + ' '))) ? lessonPages(['fr', 'nl', 'fi', ...NEWER].includes(loc) ? unitsFile.units.filter((u) => u.grade !== 'P') : unitsFile.units) : null;   // (fr-units-p) a sheet of the theme year of petite and moyenne section is another class's sheet; (nl-themes-p) and of peuters and groep 1 for groep 2 to 5
+  const schoolCopies = ['no', 'fi', ...NEWER].includes(loc) && lessonCopies ? lessonPages(unitsFile.units.filter((u) => (loc !== 'no' ? !/^[PK]$/.test(u.grade) : !/^nok-nor-/.test(u.id)))) : null;   // (fi-units-lit-k) and a sheet of esiopetus is one for 1. to 3. luokka
     // (no-units-k) a sheet of språk in barnehage is another class's sheet for 1. to 3. trinn
   // --units=<file> --out=<file>: a trial run, the Swedish NO and SO lessons judged by the units of a year being placed
   const trial = loc === 'sv' && opt.units ? readJson(opt.units) : unitsFile, weeksTrial = trial === unitsFile ? weeks : planWeeks(trial);
@@ -188,7 +189,7 @@ function assemble(loc, opt = {}) {
       if (!b.title && /\{[A-Za-z_]+\}/.test(s.printTitle || s.title)) { bad(bw + ': the title of type ' + b.type + ' carries a placeholder (' + (s.printTitle || s.title) + ')'); continue; }
       // (fr-units-1) pin: the block's page is one of a sound or a word taught by then (lists/<loc>-weeks-pools.js pg:)
       const pin = b.pin ? new RegExp(b.pin) : null;
-      const free = (y) => (!pin || pin.test(y.slug)) && !(OWN.has(loc + ' ' + d.grade + ' ' + d.subject) && lessonsOf(loc, unitsFile.units, String(d.grade)).has(y.slug)) && !(lessonCopies && NEVER.has(loc + ' ' + d.grade + ' ' + d.subject) && lessonsUpTo(loc, unitsFile.units, String(d.grade)).has(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug);
+      const free = (y) => (!pin || pin.test(y.slug)) && !(OWN.has(loc + ' ' + d.grade + ' ' + d.subject) && lessonsOf(loc, unitsFile.units, String(d.grade)).has(y.slug)) && !(lessonCopies && NEVER.has(loc + ' ' + d.grade + ' ' + d.subject) && lessonsUpTo(loc, unitsFile.units, String(d.grade)).has(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && inSeason(loc, y.slug, d.week) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug);
       const inLessons = (opt.fresh || FRESH.has(loc) || FRESH_YEARS.has(loc + ' ' + d.grade + ' ' + d.subject)) ? (NEVER.has(loc + ' ' + d.grade + ' ' + d.subject) ? lessonsUpTo(loc, unitsFile.units, String(d.grade)) : schoolCopies && String(d.grade) !== 'K' ? schoolCopies : lessonCopies) : null;
       const elsewhere = (y) => across && across.has(y.slug) && across.get(y.slug) !== String(d.grade);
       const pick = (r) => { let x = (inLessons && across && pg[r].find((y) => free(y) && !inLessons.has(y.slug) && !elsewhere(y))) || (inLessons && pg[r].find((y) => free(y) && !inLessons.has(y.slug))) || (across && pg[r].find((y) => free(y) && !elsewhere(y))) || pg[r].find(free); x = notExit(loc, unitsFile.units, String(d.grade), pg[r], free, x); if (x) { used.add(x.slug); if (across && !across.has(x.slug)) across.set(x.slug, String(d.grade)); } return x ? x.slug : null; };

@@ -55,6 +55,11 @@ const SHEETS = {
   nl: { two: /\btwee (?:vellen|bladen|blaadjes)/i, one: 'Kleine boekjes. Elk boekje is één vel papier dat je vouwt tot een voorkant en drie bladzijden.' },
   no: { two: /\bto ark/i, one: 'Små bøker. Hver bok er ett ark som brettes til en forside og tre sider.' },
   fi: { two: /(?<!\p{L})kaksi arkkia/iu, one: 'Pieniä kirjoja. Jokainen kirja on yksi arkki, joka taitellaan kanneksi ja kolmeksi sivuksi.' },
+  // (2026-12-28)
+  da: { two: /\bto ark/i, one: 'Små bøger. Hver bog er ét ark papir, der foldes til en forside og tre sider.' },
+  it: { two: /\bdue fogli/i, one: 'Piccoli libri. Ogni libretto è un foglio che si piega in una copertina e tre pagine.' },
+  es: { two: /\bdos hojas/i, one: 'Libros pequeños. Cada minilibro es una hoja que se dobla en una portada y tres páginas.' },
+  pt: { two: /\bduas folhas/i, one: 'Livros pequenos. Cada livrinho é uma folha que se dobra em uma capa e três páginas.' },
 };
 /** what differs per language: the deck prefix, the hub slugs, the metadata files of the site, the "about Level" rule */
 const LANG = {
@@ -66,13 +71,18 @@ const LANG = {
   nl: { prefix: 'leesboekjes', setSlug: (n) => `stap-${n}`, levelSlug: (l) => `niveau-${String(l).toLowerCase()}`, aboutRule: false, guess: /(?<!\p{L})(?:raad|raadt|raden|geraden|gok|gokt|gokken)(?!\p{L})/iu, poison: ['Kosteloos te printen.', 'Laat het kind het woord raden.'] },
   no: { prefix: 'smaboker', setSlug: (n) => `steg-${n}`, levelSlug: (l) => `niva-${String(l).toLowerCase()}`, aboutRule: false, guess: /(?<!\p{L})gjett\p{L}*/iu, poison: ['Helt kostnadsfritt.', 'La barnet gjette ordet.'] },
   fi: { prefix: 'minikirjat', setSlug: (n) => `vaihe-${n}`, levelSlug: (l) => `taso-${String(l).toLowerCase()}`, aboutRule: false, guess: /(?<!\p{L})(?:arvaa|arvaat|arvaavat|arvata|arvaamaan|arvaamalla|arvatkaa|arvailla|arvaile\p{L}*)(?!\p{L})/iu, poison: ['Ilmaiseksi tulostettavia.', 'Anna lapsen arvata sana.'] },
+  // (2026-12-28) the prefix is the slug of the readers in topics-taxonomy.json
+  da: { prefix: 'miniboeger', setSlug: (n) => `trin-${n}`, levelSlug: (l) => `niveau-${String(l).toLowerCase()}`, aboutRule: false, guess: /(?<!\p{L})gæt\p{L}*/iu, poison: ['Omkostningsfrit til print.', 'Lad barnet gætte ordet.'] },
+  it: { prefix: 'libretti', setSlug: (n) => `tappa-${n}`, levelSlug: (l) => `livello-${String(l).toLowerCase()}`, aboutRule: false, guess: /(?<!\p{L})indovin\p{L}*/iu, poison: ['Libretti gratuiti.', 'Lasciate che il bambino indovini la parola.'] },
+  es: { prefix: 'minilibros', setSlug: (n) => `etapa-${n}`, levelSlug: (l) => `nivel-${String(l).toLowerCase()}`, aboutRule: false, guess: /(?<!\p{L})adivin\p{L}*/iu, poison: ['Minilibros sin costo.', 'Deje que el niño adivine la palabra.'] },
+  pt: { prefix: 'livrinhos', setSlug: (n) => `etapa-${n}`, levelSlug: (l) => `nivel-${String(l).toLowerCase()}`, aboutRule: false, guess: /(?<!\p{L})adivinh\p{L}*/iu, poison: ['Livrinhos de graça.', 'Deixe a criança adivinhar a palavra.'] },
 };
 let LOC = 'en';
 const L = () => LANG[LOC];
 /** the LEVELS of the language's gate */
 const levelsOfLoc = () => { const own = path.join(__dirname, `gate.${LOC}.js`); return require(fs.existsSync(own) ? own : path.join(__dirname, 'gate.js')).LEVELS; };
 /** "free" may stand in metadata only (a download is metered), in either language */
-const SAYS_FREE = /\bfree\b|\bkostenlos|\bgratis\b|\bumsonst\b|(?<!\p{L})(?:avgiftsfri|gratuit|kosteloos|kosteloze|kostnadsfri|vederlagsfri)\p{L}*|(?<!\p{L})(?:ilmai(?:nen|se(?:n|t|en|ksi)|sia|sten)|maksut(?:on|ta|to\p{L}*))(?!\p{L})/iu;
+const SAYS_FREE = /\bfree\b|\bkostenlos|\bgratis\b|\bumsonst\b|(?<!\p{L})(?:avgiftsfri|gratuit|kosteloos|kosteloze|kostnadsfri|vederlagsfri)\p{L}*|(?<!\p{L})(?:ilmai(?:nen|se(?:n|t|en|ksi)|sia|sten)|maksut(?:on|ta|to\p{L}*)|omkostningsfri\p{L}*|gratuit\p{L}*|grátis|de graça|sin costo|sem custo|senza pagare|sin pagar|sem pagar)(?!\p{L})/iu;
 /** nothing asks the child to guess from the picture */
 const GUESS_WORDS = /\bguess|\berrat|\bratet\b|\braten\b|(?<!\p{L})giss\p{L}*/iu;
 /** a book's own title («Gjett hva jeg har!», a guessing game) and ONE quoted example word of a new sound (gj «gjett») are not
@@ -378,7 +388,7 @@ function poison(base) {
     ['a level with 2 books and no page', (c) => { const g = page(c); while (g.books.length > 2) dropFromLive(c, g.books.pop()); g.hasPage = false; }],
   ];
   let bad = 0;
-  const h9 = run((c) => { withBooklets(c); c.ui.indexLead = { en: 'Some have two sheets.', de: 'Manche haben zwei Blätter.', sv: 'Några har två papper.', fr: 'Certains ont deux feuilles.', nl: 'Sommige hebben twee vellen.', no: 'Noen har to ark.', fi: 'Joissakin on kaksi arkkia.' }[LOC]; }).filter((x) => x.rule === 'H9');
+  const h9 = run((c) => { withBooklets(c); c.ui.indexLead = { en: 'Some have two sheets.', de: 'Manche haben zwei Blätter.', sv: 'Några har två papper.', fr: 'Certains ont deux feuilles.', nl: 'Sommige hebben twee vellen.', no: 'Noen har to ark.', fi: 'Joissakin on kaksi arkkia.', da: 'Nogle har to ark.', it: 'Alcuni hanno due fogli.', es: 'Algunos tienen dos hojas.', pt: 'Alguns têm duas folhas.' }[LOC]; }).filter((x) => x.rule === 'H9');
   if (h9.length) bad++;
   console.log(`${h9.length ? 'WRONGLY FAILED' : 'passes '} control: booklets of two sheets whose texts say so`);
   for (const [rule, name, mut] of cases) {

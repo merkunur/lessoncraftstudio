@@ -1,0 +1,4 @@
+{
+ "$comment": "What the readers of the checks ruled, for Brazilian Portuguese: rulings for the whole language only; each team keeps its own in lists/pt.<lane>.json (math-k … math-3, lit-k … lit-3, world-k … world-3), merged in by build-checks.js. The kinds of ruling are explained in lists/en.json, lists/de.json and lists/sv.json; rulings about numbers and pictures may be carried over from another language, rulings about words are the native reader's own. sayWords: the key names the word of a picture that prints none. The words of a card stand in capitals in K and class 1 (not in mathematics); capitals: { \"<unit id or worksheet type>\": \"off: <why>\" } turns that off, for a task about small letters and from the unit on in which the class reads small print.",
+ "sayWords": true
+}

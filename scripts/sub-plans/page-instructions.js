@@ -46,11 +46,11 @@ const bare = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}{}]/gu, '');
 /** the direction as the page prints it: after the name and date lines (the date line may stand in the middle of it), or between the title and
  *  the name line; up to the first numbered task */
 const readDirection = (type, title, text) => {
-  const t = text.replace(/[\u2060\u200b\u00ad]/g, '').replace(/ \p{Lu}\p{L}+ \p{L}+ LessonCraftStudio.*$/u, ''), parts = t.split(/(?:Navn|Namn|Name|Nimi): ?/);
+  const t = text.replace(/[\u2060\u200b\u00ad]/g, '').replace(/ \p{Lu}\p{L}+ \p{L}+ LessonCraftStudio.*$/u, ''), parts = t.split(/(?:Navn|Namn|Name|Nimi|Nome|Nombre): ?/);
   const titles = [title, strings[type].printTitle, strings[type].title].filter(Boolean).map(flat);
   const head = titles.filter((x) => (parts[0] || '').startsWith(x)).sort((a, b) => b.length - a.length)[0];
   for (const part of [head ? parts[0].slice(head.length) : '', parts.slice(1).join(' ')]) {
-    const p = flat(part.replace(/(?:^| )(?:Dato|Datum|Date|Päivämäärä|Päiväys|Pvm): ?/, ' ')).replace(/^(?:\d+ )+(?=\p{Lu})/u, '').replace(/ \d+ (?=\p{Lu}[^.!?]*[.!?:]).*$/u, '').replace(READ.note || /$^/, '');
+    const p = flat(part.replace(/(?:^| )(?:Dato|Datum|Date|Data|Fecha|Päivämäärä|Päiväys|Pvm): ?/, ' ')).replace(/^(?:\d+ )+(?=\p{Lu})/u, '').replace(/ \d+ (?=\p{Lu}[^.!?]*[.!?:]).*$/u, '').replace(READ.note || /$^/, '');
     const m = p.match(/^(?:[\p{Lu}¡¿"“”„«][^.!?]*[.!?][”“"»)]*(?:\s+|$))+/u);
     if (!m) continue;
     const list = flat(m[0]).match(/[^.!?]*[.!?]+[”“"»)]*/gu).map((x) => x.trim());
@@ -61,6 +61,7 @@ const readDirection = (type, title, text) => {
 // (fr-units-world-k, 2026-12-22) read on the page by hand: the song of the page stands right after the direction
 // fi-units-lit-2: the direction under the name line of the native Finnish pages (lists/sub-hand.fi-lit-2.js)
 const HAND = { fi: require('./lists/sub-hand.fi-lit-2.js'), fr: { 'lecture-de-consignes-k086-2': 'Écoute le loup. Colorie un rond pour chaque habit qu’il met.', 'lecture-de-consignes-k086-4': 'Écoute le loup. Colorie un rond pour chaque habit qu’il met.', 'droite-numerique-k160-3': 'Compte les points du dé. Avance ou recule, puis colorie la case d’arrivée.', 'droite-numerique-k160-4': 'Compte les points du dé. Avance ou recule, puis colorie la case d’arrivée.', 'droite-numerique-k160-5': 'Compte les points du dé. Avance ou recule, puis colorie la case d’arrivée.' } }[loc] || {};
+if (require('../daily/languages.js').LOCS.includes(loc)) Object.assign(HAND, require('./lists/_lanes.js').hand(loc));   // (2026-12-28) every lane file sub-hand.<loc>-<lane>.js of the language
 if (loc === 'fi') Object.assign(HAND, require('./lists/sub-hand.fi-lit-3.js'));   // (fi-units-lit-3) the direction under the name line of the native pages of 3. luokka
 if (loc === 'fi') Object.assign(HAND, require('./lists/sub-hand.fi-world-k.js')); // (fi-units-world-k)
 // native pages with a direction in quite other words than the type's; each read on its printed page (2026-12-23)

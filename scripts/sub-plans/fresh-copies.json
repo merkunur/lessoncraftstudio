@@ -4,11 +4,19 @@
   "no",
   "nl",
   "sv",
-  "fi"
+  "fi",
+  "da",
+  "it",
+  "es",
+  "pt"
  ],
  "acrossYears": [
   "nl",
-  "fi"
+  "fi",
+  "da",
+  "it",
+  "es",
+  "pt"
  ],
  "years": [
   "fr 2 literacy",
@@ -66,6 +74,10 @@
   "no",
   "de",
   "en",
-  "fi"
+  "fi",
+  "da",
+  "it",
+  "es",
+  "pt"
  ]
 }

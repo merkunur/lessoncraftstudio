@@ -43,7 +43,8 @@ const targetWeeks = (subject, grade) => {
 const TIMES = ['beginning', 'middle', 'end'];
 const PATHS = ['counting-number-sense', 'addition-subtraction-facts', 'place-value', 'multiplication-facts', 'letters-sounds', 'blending-decoding', 'sight-words', 'spelling-patterns', 'sentence-writing'];
 // a skill path that the schools of the language do not teach owes no placement check; the report prints the reason
-const PATHS_NOT_TAUGHT = { fi: { 'sight-words': 'not taught in Finnish schools (one letter = one sound: words are read by syllables, never as whole pictures); no check owed' } };
+const PATHS_NOT_TAUGHT = { fi: { 'sight-words': 'not taught in Finnish schools (one letter = one sound: words are read by syllables, never as whole pictures); no check owed' },
+  it: { 'sight-words': 'not taught in Italian schools (letters and syllables are read as they are written, never whole words as pictures); no check owed' } };
 const NOT_TAUGHT = PATHS_NOT_TAUGHT[loc] || {};
 const PATH_WORDS = { 'counting-number-sense': 'Counting and number sense', 'addition-subtraction-facts': 'Addition and subtraction facts', 'place-value': 'Place value', 'multiplication-facts': 'Multiplication facts', 'letters-sounds': 'Letters and sounds', 'blending-decoding': 'Blending and decoding', 'sight-words': 'Sight words', 'spelling-patterns': 'Spelling patterns', 'sentence-writing': 'Sentence writing' };
 const GRADE_WORDS = { P: 'Preschool', K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };

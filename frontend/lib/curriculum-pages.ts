@@ -92,10 +92,12 @@ export const groupAnchor = (s: string) => 'area-' + s.toLowerCase().normalize('N
 export const codeAnchor = (code: string) => 'code-' + code.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 /** the school years a page is for, in the letters a unit uses (M5, the French grande section, is a K unit) */
+// Danish børnehaveklasse is "0" in Fælles Mål; Mexican preescolar has three years, the third is the one before school
+const YEAR_NAMES: Record<string, string> = { M5: 'K', 0: 'K', P1: 'P', P2: 'P', P3: 'K' };
 const pageYears = (p: CurriculumPageData): string[] => ([] as string[]).concat(p.grade || []).flatMap((g) => String(g).split(',')).flatMap((g) => {
   const [a, b] = g.trim().split('-');
-  if (b && /^\d+$/.test(a) && /^\d+$/.test(b)) return Array.from({ length: Number(b) - Number(a) + 1 }, (_, i) => String(Number(a) + i));
-  return [a === 'M5' ? 'K' : a];
+  if (b && /^\d+$/.test(a) && /^\d+$/.test(b)) return Array.from({ length: Number(b) - Number(a) + 1 }, (_, i) => YEAR_NAMES[Number(a) + i] || String(Number(a) + i));
+  return [YEAR_NAMES[a] || a];
 });
 
 /**

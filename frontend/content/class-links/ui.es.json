@@ -80,9 +80,9 @@
   "pricingLine": "Enlaces del grupo: un enlace para tu grupo y los resultados de cada alumno en tu pantalla",
   "pricingLink": "Cómo funcionan los enlaces del grupo",
   "checkName": "Evaluaciones en pantalla",
-  "checkSee": "Los puntos de cada niño en cada parte de la evaluación, la lección de la parte y qué hacer después. Las versiones A y B lado a lado. Una evaluación diagnóstica muestra dónde empieza el niño.",
+  "checkSee": "Los puntos de cada alumno en cada parte de la evaluación, la sesión a la que pertenece la parte y qué hacer después. Las evaluaciones A y B, lado a lado. Una prueba de nivel muestra dónde empieza el alumno.",
   "checkNote": "Cada respuesta se revisa cuando el niño toca “Ya terminé”; el niño no ve ninguna calificación. Una parte que la pantalla no puede presentar (dibujar, colorear, escribir a mano, escuchar) se queda en papel.",
   "viewCheckTitle": "Por evaluación",
-  "viewCheckText": "Los niños en filas, las partes de una evaluación en columnas, las versiones A y B lado a lado. Abajo, para cada parte en la que un niño no tiene todos los puntos: quién, la lección para volver a enseñar, una hoja más fácil y la práctica en pantalla.",
+  "viewCheckText": "Los alumnos en filas, las partes de una evaluación en columnas, las evaluaciones A y B lado a lado. Abajo, para cada parte en la que a un alumno le faltan puntos: quién es, la sesión que conviene retomar, una hoja más fácil y la práctica en pantalla.",
   "assignCheckBtn": "Asignar la evaluación {form} a mi grupo"
 }

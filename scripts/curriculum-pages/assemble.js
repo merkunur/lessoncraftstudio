@@ -35,6 +35,7 @@ const fs = require('fs');
 const path = require('path');
 const REPO = path.join(__dirname, '..', '..');
 const { shown } = require('../curricula/show.js');
+const { heading } = require('../daily/languages.js');
 const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.split('=').slice(1).join('=') : d; };
 const has = (k) => process.argv.includes('--' + k);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -45,6 +46,7 @@ const MIN_COMPLETE = 8, COMPLETE_SHARE = 0.8;
 const thin = (taught, lines) => taught < MIN_TAUGHT && !(taught >= MIN_COMPLETE && taught >= COMPLETE_SHARE * lines);
 // a page of numbered goals (the Dutch kerndoelen: 15 to 20 broad goals for the whole primary school) is measured by the
 // goals we teach AND the lessons that stand under them
+// (da, 2026-12-28: `fewGoals` in the page's definition says the same of Fælles Mål: 6 to 13 broad goals a subject)
 const MIN_NUMBERED = 6, MIN_LESSONS = 30;
 const thinParts = (partBy, c) => (partBy === 'label' ? c.taught < MIN_NUMBERED || c.lessons < MIN_LESSONS 
   // (no, 2026-12-22) … or a whole area of a document that has few points: every one of its points has lessons (the fagområde of the Rammeplan: 7 of 7)
@@ -269,10 +271,11 @@ function assemble(loc, opts = {}) {
     }
     for (const k of omitted) if (k && !usedOmits.has(k)) bad(where + ': the omit ' + k + ' takes nothing out');
     const kept = groups.filter((g) => g.items.length || g.open.length).map((g) => { const o = { title: g.title, items: g.items }; if (g.open.length) o.openParts = g.open; return o; });
-    if (thinParts(d.partBy, { taught, objectives, lessons: lessonKeys.size })) bad(where + ': ' + taught + ' taught objectives with ' + lessonKeys.size + ' lessons (a page needs ' + (d.partBy === 'label' ? MIN_NUMBERED + ' and ' + MIN_LESSONS + ' lessons' : MIN_TAUGHT) + ')');
+    const measured = d.fewGoals ? 'label' : d.partBy;
+    if (thinParts(measured, { taught, objectives, lessons: lessonKeys.size })) bad(where + ': ' + taught + ' taught objectives with ' + lessonKeys.size + ' lessons (a page needs ' + (measured === 'label' ? MIN_NUMBERED + ' and ' + MIN_LESSONS + ' lessons' : MIN_TAUGHT) + ')');
     for (const k of ['gradeLabel']) if (!d[k]) bad(where + ': no ' + k);
     return {
-      id: d.id, slug: d.slug, status: d.status || 'pilot', mode: 'parts', ...(d.partBy ? { partBy: d.partBy } : {}), ...(d.byGrade ? { byGrade: true } : {}), registry: d.registry, framework: d.framework, frameworkShort: meta.short, frameworkTitle: meta.title, publisher: meta.publisher, year: meta.year, officialDocument: String(meta.officialDocument).split(' ')[grades.length === 1 && d.documentIndex ? d.documentIndex : 0],
+      id: d.id, slug: d.slug, status: d.status || 'pilot', mode: 'parts', ...(d.partBy ? { partBy: d.partBy } : {}), ...(d.fewGoals ? { fewGoals: true } : {}), ...(d.byGrade ? { byGrade: true } : {}), registry: d.registry, framework: d.framework, frameworkShort: meta.short, frameworkTitle: meta.title, publisher: meta.publisher, year: meta.year, officialDocument: String(meta.officialDocument).split(' ')[grades.length === 1 && d.documentIndex ? d.documentIndex : 0],
       grade: grades.join(','), gradeLabel: d.gradeLabel, subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription,
       counts: { objectives, taught, near: nNear, open: nOpen, lessons: lessonKeys.size, parts: nTaught + nNear + nOpen, partsTaught: nTaught }, groups: kept,
     };
@@ -291,9 +294,13 @@ function assemble(loc, opts = {}) {
     const meta = R.fw.frameworks.find((f) => f.key === d.framework);
     if (!meta) { bad(where + ': the registry has no framework ' + d.framework); continue; }
     if ((display[d.registry].frameworks[d.framework] || {}).show !== 'code') { pages.push(partsPage(d, R, meta, where)); continue; }
-    const nodes = R.fw.nodes.filter((n) => n.f === d.framework && String(n.grade) === String(d.grade));
+    // (pt, 2026-12-28) the codes of the BNCC name one year or several (EF01, EF12, EF15): such a page lists its `grades`, may join
+    // `frameworks` (história, geografia), shows only the lessons of its own school years (`unitGrades`), and stands them under the
+    // document's own headings
+    const frames = [d.framework, ...(d.frameworks || [])], years = (d.grades || [d.grade]).map(String);
+    const nodes = R.fw.nodes.filter((n) => frames.includes(n.f) && years.includes(String(n.grade)));
     // a pre-K page: its own theme lessons first, then the Kindergarten lessons that also teach a line
-    const LO = String(d.grade) !== 'P' ? lessonsOf : { get: (pt) => [...(themeLessonsOf.get(pt) || []), ...(lessonsOf.get(pt) || [])] };
+    const LO = d.grades ? { get: (pt) => [...(themeLessonsOf.get(pt) || []), ...(lessonsOf.get(pt) || [])].filter((l) => (d.unitGrades || years).includes(String(l.unitGrade))) } : String(d.grade) !== 'P' ? lessonsOf : { get: (pt) => [...(themeLessonsOf.get(pt) || []), ...(lessonsOf.get(pt) || [])] };
     const groups = [], byTitle = new Map();
     const groupOf = (n) => {
       let title = null, order = 0;
@@ -310,6 +317,10 @@ function assemble(loc, opts = {}) {
         let top = n; for (let g = 0; top.parent && g < 12; g++) top = R.byId.get(top.parent);
         if (d.framework === 'c3') { title = top.text; order = ['Civ', 'Eco', 'Geo', 'His'].indexOf(top.id.split('.')[1]); }
         else { const k = Number(top.id.split('.')[1]); title = 'Standard ' + k + ': ' + top.text.replace(/\.$/, ''); order = k; }
+      }
+      else if (d.grades) {
+        let top = n; for (let g = 0; top.parent && g < 12; g++) top = R.byId.get(top.parent);
+        title = heading(loc, top.text); order = frames.indexOf(n.f) * 100 + years.indexOf(String(n.grade)) + (years.length === 1 ? nodes.indexOf(n) / 1000 : 0);
       }
       else {
         let top = n; for (let g = 0; top.parent && g < 12; g++) top = R.byId.get(top.parent);
@@ -362,7 +373,8 @@ function assemble(loc, opts = {}) {
         const ls = (LO.get(r.point) || []).filter((l) => !l.own || d.registry !== loc || l.own.includes(n.id));
         for (const l of ls) { const k = l.unit + '#' + l.n; if (lessons.some((x) => x.unit + '#' + x.n === k)) continue; lessons.push({ unit: l.unit, unitTitle: l.unitTitle, unitGrade: l.unitGrade, n: l.n, title: l.title }); lessonKeys.add(k); cands.push(l.objective); }
         if (!ls.length) for (const t of p.types) { const a = assets.types[t], s = strings[t]; if (a && a.p && a.p[1] > 0 && a.base && s && s.title && !/\{[A-Za-z_]+\}/.test(s.printTitle || s.title) && papers.length < 3 && !papers.some((x) => x.core === a.base)) papers.push({ title: s.printTitle || s.title, core: a.base }); }
-        if (!skillText && !ls.length) skillText = p.skill.replace(/[.]?$/, '.');
+        // the skill of a teaching point is written in English: a line without a lesson gets its text in lines/<loc>.json (verdict "describe")
+        if (!skillText && !ls.length && loc === 'en') skillText = p.skill.replace(/[.]?$/, '.');
       }
       if (!lessons.length && !papers.length) { g.open.push(code); open++; continue; }   // a row, and nothing published for it in this language
       let lessonText = null;
@@ -384,10 +396,10 @@ function assemble(loc, opts = {}) {
     for (const g of groups) { g.items.sort((a, b) => natural(a.code, b.code)); g.open.sort(natural); }
     const kept = groups.filter((g) => g.items.length || g.open.length).map((g) => { const o = { title: g.title, items: g.items }; if (g.open.length) o.open = g.open; return o; });
     if (thin(taught, taught + near + open)) bad(where + ': ' + taught + ' taught objectives of ' + (taught + near + open) + ' (a page needs ' + MIN_TAUGHT + ', or ' + MIN_COMPLETE + ' that are ' + COMPLETE_SHARE * 100 + '% of its lines)');
-    for (const g of kept) for (const it of g.items) if (!it.text) bad(where + ': ' + it.code + ' has no description');
+    for (const g of kept) for (const it of g.items) if (!it.text) bad(where + ': ' + it.code + ' has no description' + (loc === 'en' ? '' : ' (worksheets but no lesson: describe it in lines/' + loc + '.json, "' + d.id + ' / ' + it.code + '")'));
     pages.push({
       id: d.id, slug: d.slug, status: d.status || 'pilot', registry: d.registry, framework: d.framework, frameworkShort: meta.short, frameworkTitle: meta.title, publisher: meta.publisher, year: meta.year, officialDocument: meta.officialDocument,
-      grade: String(d.grade), ...(d.gradeLabel ? { gradeLabel: d.gradeLabel } : {}), subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription,
+      grade: d.grades ? (d.unitGrades || years).join(',') : String(d.grade), ...(d.gradeLabel ? { gradeLabel: d.gradeLabel } : {}), subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription,
       counts: { objectives: taught + near + open, taught, near, open, lessons: lessonKeys.size }, groups: kept,
     });
   }

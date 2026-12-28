@@ -29,13 +29,14 @@ const C = path.join(REPO, 'frontend', 'content');
 const DUMP = path.join(REPO, 'out', 'teaching-graph', 'decks.tsv');
 const haveDump = () => fs.existsSync(DUMP);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
+const NEWER = require('../daily/languages.js');   // (2026-12-28) da, it, es, pt
 // (en: 'a free prize' is the trick of a pretend ad the health lesson takes apart, not a claim about our material)
-const FREE = { en: /\bfree\b(?! prizes?\b)/i, de: /\b(kostenlos|gratis|umsonst)\b/i, sv: /\b(gratis|kostnadsfri\w*)\b/i, fr: /\b(gratuit\w*|gratis)\b/i, nl: /\b(gratis|kosteloos)\b/i, no: /\b(gratis|kostnadsfri\w*|vederlagsfri\w*)\b/i, fi: require('../assessments/lib/lang.js').FREE_FI };
+const FREE = { en: /\bfree\b(?! prizes?\b)/i, de: /\b(kostenlos|gratis|umsonst)\b/i, sv: /\b(gratis|kostnadsfri\w*)\b/i, fr: /\b(gratuit\w*|gratis)\b/i, nl: /\b(gratis|kosteloos)\b/i, no: /\b(gratis|kostnadsfri\w*|vederlagsfri\w*)\b/i, fi: require('../assessments/lib/lang.js').FREE_FI, ...NEWER.each('free') };
 // one official code as the name of a page: K.CC.A.1, 2.NBT.B.5, RF.1.3.a, 1.2.B
 const ONE_CODE = /(^|[\s(])(?:[K1-5]\.[A-Z]{1,3}\.[A-Z]\.\d+|[A-Z]{1,2}\.[K1-5]\.\d+(?:\.[a-z])?|[K1-5]\.\d+\.[A-Z])(?=$|[\s),:])/;
-const CLAIM = /\b(approved|endorsed|certified|published|authorized) by\b|\b(genehmigt|geprüft|zugelassen|anerkannt|empfohlen|herausgegeben) (von|vom|durch)\b|\b(godkän\w+|granskad\w*|rekommendera\w+|utgiv\w+) av\b|(?<![\p{L}])(approuvée?s?|validée?s?|agréée?s?|recommandée?s?|publiée?s?|certifiée?s?) par(?![\p{L}])|\b(goedgekeurd|erkend|aanbevolen|gecertificeerd|uitgegeven|vastgesteld) door\b|\b(godkjent|anbefalt|sertifisert|utgitt|kvalitetssikret) av\b|(?<![\p{L}])(?:opetushallituksen|oph:n|ministeriön|opetusministeriön) (?:hyväksym|laati|suosittele|julkaise|tarkista|vahvista)\p{L}*|(?<![\p{L}])(?:opetushallitus|oph) (?:on )?(?:hyväksy|suosittele|vahvista|tarkasta|tarkista)\p{L}*/iu;
+const CLAIM = NEWER.anyOf('claim', /\b(approved|endorsed|certified|published|authorized) by\b|\b(genehmigt|geprüft|zugelassen|anerkannt|empfohlen|herausgegeben) (von|vom|durch)\b|\b(godkän\w+|granskad\w*|rekommendera\w+|utgiv\w+) av\b|(?<![\p{L}])(approuvée?s?|validée?s?|agréée?s?|recommandée?s?|publiée?s?|certifiée?s?) par(?![\p{L}])|\b(goedgekeurd|erkend|aanbevolen|gecertificeerd|uitgegeven|vastgesteld) door\b|\b(godkjent|anbefalt|sertifisert|utgitt|kvalitetssikret) av\b|(?<![\p{L}])(?:opetushallituksen|oph:n|ministeriön|opetusministeriön) (?:hyväksym|laati|suosittele|julkaise|tarkista|vahvista)\p{L}*|(?<![\p{L}])(?:opetushallitus|oph) (?:on )?(?:hyväksy|suosittele|vahvista|tarkasta|tarkista)\p{L}*/iu);
 // the hub note says that the pages are NOT the publishers' (the word that says so, per language)
-const NOT = { en: /\bnot\b/i, de: /\bnicht\b/i, sv: /\binte\b/i, fr: /\bne\b|\bn['’]|\bni\b/i, nl: /\b(niet|geen)\b/i, no: /\bikke\b/i, fi: /(?<!\p{L})(?:ei|eivät)(?!\p{L})/iu };
+const NOT = { en: /\bnot\b/i, de: /\bnicht\b/i, sv: /\binte\b/i, fr: /\bne\b|\bn['’]|\bni\b/i, nl: /\b(niet|geen)\b/i, no: /\bikke\b/i, fi: /(?<!\p{L})(?:ei|eivät)(?!\p{L})/iu, ...NEWER.each('not') };
 // the strings a page of parts reads (a framework without public codes), besides the ones every page reads
 const PARTS_KEYS = ['factParts', 'factObjectives', 'partCount', 'unitLine', 'hubPageFactsParts'];
 const norm = (s) => String(s).toLowerCase().replace(/[^a-z0-9äöüßåéèáíóúñçàâêëîïôùûœæø]+/gi, ' ').trim();
@@ -94,7 +95,7 @@ function run(d, opt = {}) {
     for (const p of L.pages) {
       const w = loc + ' page ' + p.id;
       const official = wordingOf(p.registry);
-      if (p.mode === 'parts' ? thinParts(p.partBy, p.counts) : thin(p.counts.taught, p.counts.taught + p.counts.near + p.counts.open)) fail('Q4', w + ': ' + p.counts.taught + ' taught objectives');
+      if (p.mode === 'parts' ? thinParts(p.fewGoals ? 'label' : p.partBy, p.counts) : thin(p.counts.taught, p.counts.taught + p.counts.near + p.counts.open)) fail('Q4', w + ': ' + p.counts.taught + ' taught objectives');
       // Q7: the per-code pages (/standards/<code>) own the search for one code; a checklist is named by framework,
       // grade and subject, and no two checklists share a title
       for (const s of [p.title, p.metaTitle]) { if (ONE_CODE.test(s)) fail('Q7', w + ': "' + s.slice(0, 50) + '" is titled with one code'); }
@@ -136,7 +137,7 @@ const POISONS = [
   ['a missing string', 'Q8', (d) => { if (!d.de) return 'skip'; delete d.de.ui.partCount; }, { skipGenerated: true }],
   ['a hub note that does not say not', 'Q6', (d) => { d.en.ui.hubNote = 'These checklists match lessons to standards.'; }, { skipGenerated: true }],
   // French, Dutch, Norwegian (2026-12-21) and Finnish, each in its own words; the numbered goals of the kerndoelen
-  ...Object.entries({ fr: [' Page gratuite.', ' Validée par le ministère.', 'Ces listes relient les leçons au programme.'], nl: [' Gratis te printen.', ' Goedgekeurd door SLO.', 'Deze overzichten koppelen lessen aan de kerndoelen.'], no: [' Helt gratis.', ' Godkjent av Utdanningsdirektoratet.', 'Oversiktene kobler økter til kompetansemålene.'], fi: [' Ilmaiseksi tulostettavissa.', ' Opetushallituksen hyväksymä.', 'Sivut yhdistävät oppitunnit tavoitteisiin.'] }).flatMap(([l, W]) => [
+  ...Object.entries({ fr: [' Page gratuite.', ' Validée par le ministère.', 'Ces listes relient les leçons au programme.'], nl: [' Gratis te printen.', ' Goedgekeurd door SLO.', 'Deze overzichten koppelen lessen aan de kerndoelen.'], no: [' Helt gratis.', ' Godkjent av Utdanningsdirektoratet.', 'Oversiktene kobler økter til kompetansemålene.'], fi: [' Ilmaiseksi tulostettavissa.', ' Opetushallituksen hyväksymä.', 'Sivut yhdistävät oppitunnit tavoitteisiin.'], ...NEWER.each('poison', (p) => [' ' + p.free, ' ' + p.claim, p.yes]) }).flatMap(([l, W]) => [
     [l + ': a string that says free', 'Q5', (d) => { d[l].ui.hubLead += W[0]; }, { skipGenerated: true }],
     [l + ': a string that claims an approval', 'Q6', (d) => { d[l].ui.hubLead += W[1]; }, { skipGenerated: true }],
     [l + ': a hub note that does not say not', 'Q6', (d) => { d[l].ui.hubNote = W[2]; }, { skipGenerated: true }],

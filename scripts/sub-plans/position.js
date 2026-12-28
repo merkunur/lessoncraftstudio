@@ -165,7 +165,8 @@ const HOLIDAY_PAGE_OF = {
   // Finnish (2026-12-24): the holiday words of its picture themes, then the days a school keeps, for a page that gets one later
   fi: /(?:^|-)(?:joulu|joulun|jouluaatto|joulukuusi|joulupukki|joulukalenteri|paasiainen|paasiaisen|paasiaismuna|paasiaismunat|ystavanpaiva|ystavanpaivan|kiitospaiva|kiitospaivan|heinakuun-4|halloween|vappu|vapun|juhannus|itsenaisyyspaiva|laskiainen|aitienpaiva|isanpaiva|lucia|uusivuosi|pikkujoulu|pyhainpaiva|ystavyyden-paiva)(?:-|$)/,
   sv: /(?:^|-)(?:jul|julafton|julenarhar|pask|alla-hjartans-dag|4-juli|lucia|midsommar)(?:-|$)/,
-  de: /(?:^|-)4-juli(?:-|$)/ };
+  de: /(?:^|-)4-juli(?:-|$)/,
+  ...require('../daily/languages.js').HOLIDAY };   // (2026-12-28) da, it, es, pt
 /** true when a page of this language belongs to a holiday (HOLIDAY_PAGE, and the language's own holiday words) */
 const holidayPage = (loc, slug) => HOLIDAY_PAGE.test(slug) || !!(HOLIDAY_PAGE_OF[loc] && HOLIDAY_PAGE_OF[loc].test(slug));
 /** the parts of a preschool theme day, in the order of the day (2026-12-14) */

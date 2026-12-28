@@ -15,12 +15,13 @@ const fs = require('fs');
 const path = require('path');
 const C = path.join(__dirname, '..', '..', 'frontend', 'content', 'units');
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
+const NEWER = require('../daily/languages.js');   // da, it, es, pt: how they name a length in weeks
 const WORD = {
   en: ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'],
   de: ['', 'Eine', 'Zwei', 'Drei', 'Vier', 'Fünf', 'Sechs', 'Sieben', 'Acht', 'Neun', 'Zehn'],
   sv: ['', 'en', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio'],
   // French, Dutch, Norwegian (2026-12-21) and Finnish descriptions write the number in digits
-  ...Object.fromEntries(['fr', 'nl', 'no', 'fi'].map((l) => [l, ['', ...Array.from({ length: 10 }, (_, i) => String(i + 1))]])),
+  ...Object.fromEntries(['fr', 'nl', 'no', 'fi', ...NEWER.LOCS].map((l) => [l, ['', ...Array.from({ length: 10 }, (_, i) => String(i + 1))]])),
 };
 // how each language's descriptions name the length, and how to say it for n weeks
 const PHRASE = {
@@ -32,10 +33,11 @@ const PHRASE = {
   no: [{ re: /\bover \d+ uker?\b/, say: (n) => 'over ' + n + (n === 1 ? ' uke' : ' uker') }],
   // one form for every number: "1 viikon jakso", "4 viikon jakso", "5 viikossa"
   fi: [{ re: /\b\d+ viikon(?!\p{L})/u, say: (n) => n + ' viikon' }, { re: /\b\d+ viikossa(?!\p{L})/u, say: (n) => n + ' viikossa' }, { re: /\b\d+ viikoksi(?!\p{L})/u, say: (n) => n + ' viikoksi' }],
+  ...NEWER.each('week', (w) => [w]),   // (their say() keeps the preposition of the text)
 };
 const MENTIONS = { en: /week/i, de: /Woche/i, sv: /veck/i, fr: /semaine/i, nl: /\bwe(?:ek|ken)\b/i, no: /\buker?\b/i,
   // (a length, never "viikonpäivät" or "joka viikko")
-  fi: /(?:\d|(?<!\p{L})(?:yhde|kahde|kolme|neljä|viide|kuude|seitsemä|kahdeksa|yhdeksä|kymmene)(?:n|ssa|ksi)) ?viik(?:on|ossa|oksi|koa)(?!\p{L})/iu };
+  fi: /(?:\d|(?<!\p{L})(?:yhde|kahde|kolme|neljä|viide|kuude|seitsemä|kahdeksa|yhdeksä|kymmene)(?:n|ssa|ksi)) ?viik(?:on|ossa|oksi|koa)(?!\p{L})/iu, ...NEWER.each('week', (w) => w.mention) };
 const check = process.argv.includes('--check');
 let problems = 0, changed = 0;
 for (const loc of Object.keys(WORD)) {
@@ -52,7 +54,7 @@ for (const loc of Object.keys(WORD)) {
       // "{W}" is filled with the counted weeks when the page is built: nothing to put in (2026-12-17); a Kita theme of one
       // week says so in words ("für eine Woche"), right as long as the theme takes one week
       // a one-week unit cannot say "{W} Wochen" (it would read "1 Wochen"): reported, written in words by hand (2026-12-20)
-      if (t.includes('{W}') && n === 1 && /\{W\} (Wochen|weeks|veckor|semaines|weken|uker)/.test(t)) { problems++; console.log('PROBLEM  ' + loc + ' ' + d.id + ' ' + k + ': one week, but "{W}" stands before a plural'); continue; }
+      if (t.includes('{W}') && n === 1 && /\{W\} (Wochen|weeks|veckor|semaines|weken|uker|uger|settimane|semanas)/.test(t)) { problems++; console.log('PROBLEM  ' + loc + ' ' + d.id + ' ' + k + ': one week, but "{W}" stands before a plural'); continue; }
       if (t.includes('{W}')) continue;
       const fuer = loc === 'de' && /für (\S+) Wochen?\b/.exec(t);
       if (fuer && fuer[1].toLowerCase() === String(WORD.de[n] || '').toLowerCase()) continue;
@@ -63,7 +65,7 @@ for (const loc of Object.keys(WORD)) {
       if (!p && k !== 'metaDescription') continue; // a title may say 'Days of the Week': that is no length
       if (!p) { problems++; console.log('PROBLEM  ' + loc + ' ' + d.id + ' ' + k + ' names weeks in a way the script does not know: ' + t.slice(0, 120)); continue; }
       if (n > 10) { problems++; console.log('PROBLEM  ' + loc + ' ' + d.id + ': ' + n + ' weeks has no word'); continue; }
-      let next = t.replace(p.re, p.say(n));
+      let next = t.replace(p.re, p.say(n, t));
       if (loc === 'en' && n === 8) next = next.replace(/\bA eight-week\b/, 'An eight-week');
       if (next !== t) { d[k] = next; changed++; }
     }

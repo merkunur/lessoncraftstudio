@@ -509,6 +509,11 @@ const READERS_ROOM_TEXT: Record<string, { title: string; tag: string; cta: strin
   nl: { title: 'Leesboekjes voor kinderen die leren lezen', tag: 'Stap {n}', cta: 'Bekijk alle {n} leesboekjes' },
   no: { title: 'Småbøker for barn som lærer å lese', tag: 'Steg {n}', cta: 'Se alle {n} småbøkene' },
   fi: { title: 'Minikirjoja lapsille, jotka opettelevat lukemaan', tag: 'Vaihe {n}', cta: 'Katso kaikki {n} minikirjaa' },
+  // (2026-12-28)
+  da: { title: 'Minibøger til børn, der er ved at lære at læse', tag: 'Trin {n}', cta: 'Se alle {n} minibøger' },
+  it: { title: 'Libretti per i bambini che imparano a leggere', tag: 'Tappa {n}', cta: 'Guarda tutti i {n} libretti' },
+  es: { title: 'Minilibros para niños que están aprendiendo a leer', tag: 'Etapa {n}', cta: 'Ver los {n} minilibros' },
+  pt: { title: 'Livrinhos para crianças que estão aprendendo a ler', tag: 'Etapa {n}', cta: 'Ver todos os {n} livrinhos' },
 };
 async function readersRoom(locale: string): Promise<ReadersRoomData | null> {
   const R = READERS_ROOM_TEXT[locale];

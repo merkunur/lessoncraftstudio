@@ -50,8 +50,8 @@ const { pagesOf, codeOfSlug, typeIdOf } = require('./catalog.js');
 const { CALENDAR, startWeek, lessonDays, unitDays, unitWeeks, sessionsAWeek, THEME_SUBJECT, themeDays } = require('./pacing.js');
 /** the four daily blocks of a preschool theme week, in their order (Stage D-4, plan decision 5) */
 const THEME_STRANDS = ['literacy', 'math', 'science', 'motor'];
-/** the months of a US school year, in order: a theme plan runs through them (the plan page groups its weeks by month) */
-const SCHOOL_MONTHS = ['August', 'September', 'October', 'November', 'December', 'January', 'February', 'March', 'April', 'May', 'June', 'July'];
+// what a language's own rules say (2026-12-28: da, it, es, pt): its holidays, its grade names, the first month of its school year
+const { monthsOf, gradeFree, heading, HOLIDAY: HOLIDAY_WORDS, LOCS: RULED } = require('../daily/languages.js');
 const MIN_LESSONS = 4;
 /** the picture themes of a holiday, as the pages' addresses name them in en, de, sv, fr, no and nl (fr/no/nl added 2026-12-07, fi 2026-12-24) */
 const HOLIDAY_COPY = /(?:^|-)(?:christmas|easter|thanksgiving|valentine|halloween|4th-of-july|weihnachten|ostern|erntedankfest|valentinstag|4-juli|jul|pask|alla-hjartans-dag|noel|paques|action-de-grace|saint-valentin|4-juillet|paske|valentinsdag|kerstmis|pasen|joulu|joulun|paasiainen|paasiaisen|ystavanpaiva|kiitospaiva|heinakuun-4)(?:-|$)/;
@@ -113,7 +113,8 @@ function assemble(loc, opt = {}) {
   const fw = readJson(path.join(C, reg, 'framework.json'));
   const cw = readJson(path.join(C, reg, 'crosswalk.json')).points;
   const registry = { framework: fw, display: readJson(path.join(C, 'display.json')).registries[reg] };
-  const { shown } = require('../curricula/show.js');
+  const { shown: shownIn } = require('../curricula/show.js');
+  const shown = (r, node) => { const s = shownIn(r, node); return { ...s, titles: s.titles.map((t) => heading(loc, t)) }; };
   const nodeById = new Map(fw.nodes.map((n) => [n.id, n]));
 
   // activities: id → { slug, title } in this language
@@ -132,7 +133,8 @@ function assemble(loc, opt = {}) {
   const pages = pagesOf(loc, opt.decksText);
   // A lesson is taught in any week of the year: a copy whose pictures belong to a holiday (a Christmas page in
   // October, a 4th of July page in a German class) is handed out only when the type has no other copy at that level.
-  for (const t of pages.values()) for (const r of ['easy', 'core', 'hard']) t[r] = t[r].filter((x) => !HOLIDAY_COPY.test(x.slug)).concat(t[r].filter((x) => HOLIDAY_COPY.test(x.slug)));
+  const ofHoliday = (x) => HOLIDAY_COPY.test(x.slug) || !!(HOLIDAY_WORDS[loc] && HOLIDAY_WORDS[loc].test(x.slug));
+  for (const t of pages.values()) for (const r of ['easy', 'core', 'hard']) t[r] = t[r].filter((x) => !ofHoliday(x)).concat(t[r].filter(ofHoliday));
 
   // The national objective, at most three, shown as the site shows an objective. A row that says "teaches" is true
   // AT THE YEAR OF ITS OBJECTIVE: in a unit of another year it is shown for what it is there — an objective of an
@@ -191,9 +193,11 @@ function assemble(loc, opt = {}) {
       return seen.slice(0, 2);
     }
     const YEARS = ['P', 'K', '1', '2', '3', '4', '5', '6'];
+    // Danish børnehaveklasse "0"; Mexican preescolar P1 to P3 (P3 = the year before school)
+    const YEAR_NAMES = { F: 'K', 0: 'K', P1: 'P', P2: 'P', P3: 'K' };
     // 2026-11-30: Lgr22's förskoleklass rows carry the grade "F" — the K year. Unknown, it read as "teaches" in every
     // unit, so an åk 1 lesson showed a förskoleklass area as its own objective (native review of Stage F-4 sv).
-    const span = (g) => { const xs = String(g || '').split('-').map((x) => YEARS.indexOf(x === 'F' ? 'K' : x)); return xs.length && xs.every((x) => x >= 0) ? [Math.min(...xs), Math.max(...xs)] : null; };
+    const span = (g) => { const xs = String(g || '').split('-').map((x) => YEARS.indexOf(YEAR_NAMES[x] || x)); return xs.length && xs.every((x) => x >= 0) ? [Math.min(...xs), Math.max(...xs)] : null; };
     const unitYear = YEARS.indexOf(String(d.grade));
     const relIn = (r) => { if (r.rel !== 'teaches') return r.rel; const s = span(r.grade); if (!s || unitYear < 0) return 'teaches'; return s[1] < unitYear ? 'reviews' : s[0] > unitYear ? 'ahead' : 'teaches'; };
     const RANK = { teaches: 0, reviews: 1, ahead: 2, prepares: 3, extends: 4 };
@@ -311,7 +315,7 @@ function assemble(loc, opt = {}) {
     if (themeUnit) {
       if (String(d.grade) !== 'P') bad(where + ': a theme unit is a preschool unit (grade P)');
       if (![1, 2].includes(d.weeks)) bad(where + ': a theme unit is one or two weeks (weeks ' + d.weeks + ')');
-      if (!SCHOOL_MONTHS.includes(d.month)) bad(where + ': a theme unit names its month of the school year (' + d.month + ')');
+      if (!monthsOf(loc).includes(d.month)) bad(where + ': a theme unit names its month of the school year (' + d.month + ')');
       const strands = d.lessons.map((L) => L.strand), at = strands.map((s) => THEME_STRANDS.indexOf(s));
       const inOrder = at.every((x, i) => x >= 0 && (i === 0 || x >= at[i - 1])) && THEME_STRANDS.every((s) => strands.includes(s));
       const tooMany = THEME_STRANDS.some((s) => strands.filter((x) => x === s).length > 4);
@@ -417,6 +421,7 @@ function assemble(loc, opt = {}) {
           if (loc === 'sv') screen.title = svActivityName(screen.title);
           // French, Norwegian, Dutch (2026-12-07): the same for "… | groep 3", "… | 1. trinn", "… | Maternelle"
           if (GRADE_TAIL[loc]) screen.title = tailFreeActivityName(screen.title, GRADE_TAIL[loc]);
+          if (RULED.includes(loc)) screen.title = gradeFree(loc, screen.title);
         }
         else if (L.activity) bad(lw + ': activity ' + actId + ' is not live in this language');
       }
@@ -529,7 +534,7 @@ function assemble(loc, opt = {}) {
       // a theme plan runs through the months of the school year in order: the plan page groups its weeks by month
       if (u.month) {
         const prev = rows.length ? rows[rows.length - 1].month : null;
-        if (prev && SCHOOL_MONTHS.indexOf(u.month) < SCHOOL_MONTHS.indexOf(prev)) bad(where + ': ' + u.id + ' (' + u.month + ') comes after a unit of ' + prev);
+        if (prev && monthsOf(loc).indexOf(u.month) < monthsOf(loc).indexOf(prev)) bad(where + ': ' + u.id + ' (' + u.month + ') comes after a unit of ' + prev);
         row.month = u.month;
       }
       rows.push(row);

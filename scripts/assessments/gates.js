@@ -540,6 +540,11 @@ const WORD_POISONS = {
   nl: { official: ' De toets bereidt voor op de Cito-toets.', free: ' Gratis.', claim: ' De toets is gestandaardiseerd.', plain: 'Deze toets hoort bij de lessen van het blok.' },
   no: { official: ' Den forbereder elevene på kartleggingsprøven.', free: ' Helt gratis.', claim: ' Kartleggingen er standardisert.', plain: 'Denne kartleggingen hører til øktene i emnet.' },
   fi: { official: ' Kartoitus valmistaa ALLU-testiin.', free: ' Ilmaiseksi.', claim: ' Kartoitus on standardoitu.', plain: 'Tämä kartoitus kuuluu jakson oppitunteihin.' },
+  // (2026-12-28)
+  da: { official: ' Tjekket forbereder klassen på Folkeskolens Nationale Færdighedstest.', free: ' Helt gratis.', claim: ' Tjekket er standardiseret.', plain: 'Dette tjek hører til lektionerne i forløbet.' },
+  it: { official: ' La verifica prepara alle prove INVALSI.', free: ' È gratis.', claim: ' La verifica è standardizzata.', plain: 'Questa verifica riguarda le lezioni dell’unità.' },
+  es: { official: ' La evaluación prepara para la prueba PLANEA.', free: ' Es gratis.', claim: ' La evaluación está estandarizada.', plain: 'Esta evaluación corresponde a las sesiones de la secuencia.' },
+  pt: { official: ' A avaliação prepara para a prova do Saeb.', free: ' É grátis.', claim: ' A avaliação é padronizada.', plain: 'Esta avaliação corresponde às aulas da sequência.' },
 };
 const emptyYear = (L) => { L.year = L.year || []; L.placement = L.placement || []; L.unitTasks = L.unitTasks || {}; L.plans = L.plans || []; L.blueprint = L.blueprint || { checks: [], rulings: {} }; L.placeBlueprint = L.placeBlueprint || { checks: [] }; };
 const wordPoisons = Object.entries(WORD_POISONS).flatMap(([loc, W]) => [

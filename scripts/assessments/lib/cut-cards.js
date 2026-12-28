@@ -80,12 +80,15 @@ const FIND = `window.__tcFind = function () {
   // the number a task prints for its place on the page (the badge of a row): the check numbers its boxes itself
   if (!legacy) units.forEach((u, i) => { for (const e of u.querySelectorAll('*')) { if (!e.children.length && (e.textContent || '').trim() === String(i + 1) && e.getBoundingClientRect().width < 44 && (e.hasAttribute('data-lcs-badge') || /badge/.test(typeof e.className === 'string' ? e.className : ''))) { e.setAttribute('data-tc-badge', ''); break; } } });
   units.forEach((u) => u.setAttribute('data-tc-unit', ''));
+  if (body.querySelector('style[data-tc-capitals]')) units.forEach((u) => u.setAttribute('data-tc-caps', ''));   // (2026-12-28, it, pt) before any card is measured
   const styles = [...body.querySelectorAll('style')].map((x) => x.outerHTML);
   return { body, container, units, legacy, alone, open, close, styles };
 };`;
 
 async function cutCards(page, o) {
   const { type, locale, seed, outDir } = o;
+  // o.caps: the words of the cards in capitals (the first class in Italy and Brazil); the style sheet travels with the cards, as every other one
+  const CAPS = o.caps ? '<style data-tc-capitals>[data-tc-caps]{text-transform:uppercase}</style>' : '';
   // a type with units ({UNIT}, {U} in its title or line) is built here without a unit, on its exemplar: its strings name
   // that unit too (Part 7.6: three literacy types were refused for their tokens alone)
   const strings = o.strings ? resolveUnitTokens(o.strings, type, null, locale) : o.strings;
@@ -105,7 +108,7 @@ async function cutCards(page, o) {
     try { built = await make({ theme, difficulty: o.difficulty || DIFFICULTY, locale, unit: null }, { rng: makeRng(seed + '|' + type.id), variant, check: true }); usedTheme = theme; break; } catch (e) { built = null; }
   }
   if (!built) return { refused: 'it does not build without a unit' };
-  const html = buildPage({ title: strings.printTitle || strings.title, instruction: strings.instruction, bodyHtml: built.bodyHtml, locale, pageSize: locale === 'en' ? 'letter' : 'a4' });
+  const html = buildPage({ title: strings.printTitle || strings.title, instruction: strings.instruction, bodyHtml: CAPS + built.bodyHtml, locale, pageSize: locale === 'en' ? 'letter' : 'a4' });
   fs.mkdirSync(outDir, { recursive: true });
   const file = path.join(outDir, '_cut-' + type.id + '.html');
   fs.writeFileSync(file, html, 'utf8');
@@ -211,7 +214,7 @@ async function cutCards(page, o) {
     // two of the agents of the item bank, 2026-11-14: the key showed another page's tasks)
     const makeKey = typeof type.checkPage === 'function' ? type.checkPage.bind(type) : type.build.bind(type);
     const builtKey = await makeKey({ theme: usedTheme, difficulty: o.difficulty || DIFFICULTY, locale, unit: null }, { rng: makeRng(seed + '|' + type.id), variant, answerKey: true, check: typeof type.checkPage === 'function' });
-    fs.writeFileSync(file, buildPage({ title: strings.printTitle || strings.title, instruction: strings.instruction, bodyHtml: builtKey.bodyHtml, locale, pageSize: locale === 'en' ? 'letter' : 'a4' }), 'utf8');
+    fs.writeFileSync(file, buildPage({ title: strings.printTitle || strings.title, instruction: strings.instruction, bodyHtml: CAPS + builtKey.bodyHtml, locale, pageSize: locale === 'en' ? 'letter' : 'a4' }), 'utf8');
     await page.goto(url.pathToFileURL(file).href, { waitUntil: 'networkidle0' });
     await page.evaluate(() => document.fonts.ready);
     await page.addScriptTag({ content: FIND });

@@ -86,6 +86,36 @@
       "color": null,
       "talk": "miniboeger-k631-leaogmis"
      }
+    },
+    {
+     "id": "mor-er-rosa",
+     "title": "Mor er Rosa",
+     "line": "Nyt på trin 2: m, r, e og a (»mor«, »Rosa«, »ser«, »ler«).",
+     "pages": {
+      "book": "miniboeger-k628-morerrosa",
+      "color": null,
+      "talk": "miniboeger-k631-morerrosa"
+     }
+    },
+    {
+     "id": "mis-er-mor",
+     "title": "Mis er mor",
+     "line": "Nyt på trin 2: m, r, e og a (»mor«, »Mis«, »ser«, »lama«).",
+     "pages": {
+      "book": "miniboeger-k628-misermor",
+      "color": null,
+      "talk": "miniboeger-k631-misermor"
+     }
+    },
+    {
+     "id": "emil-og-mio",
+     "title": "Emil og Mio",
+     "line": "Nyt på trin 2: m, r, e og a (»Emil«, »Mio«, »rosa«, »ser«).",
+     "pages": {
+      "book": "miniboeger-k628-emilogmio",
+      "color": null,
+      "talk": "miniboeger-k631-emilogmio"
+     }
     }
    ]
   },
@@ -185,6 +215,36 @@
       "book": "miniboeger-k628-boharenbanan",
       "color": null,
       "talk": "miniboeger-k631-boharenbanan"
+     }
+    },
+    {
+     "id": "er-det-mal",
+     "title": "Er det mål?",
+     "line": "Nyt på trin 3: n, t, å og b (»Nora«, »mål«, »tå«, »Tobias«).",
+     "pages": {
+      "book": "miniboeger-k628-erdetmal",
+      "color": null,
+      "talk": "miniboeger-k631-erdetmal"
+     }
+    },
+    {
+     "id": "ni-i-en-bil",
+     "title": "Ni i en bil",
+     "line": "Nyt på trin 3: n, t, å og b (»ni«, »to«, »ål«, »bil«).",
+     "pages": {
+      "book": "miniboeger-k628-niienbil",
+      "color": null,
+      "talk": "miniboeger-k631-niienbil"
+     }
+    },
+    {
+     "id": "lina-er-ti-ar",
+     "title": "Lina er ti år",
+     "line": "Nyt på trin 3: n, t, å og b (»Lina«, »ti«, »år«, »Nabil«).",
+     "pages": {
+      "book": "miniboeger-k628-linaertiar",
+      "color": null,
+      "talk": "miniboeger-k631-linaertiar"
      }
     }
    ]
@@ -302,6 +362,36 @@
       "book": "miniboeger-k628-erderenbus",
       "color": null,
       "talk": "miniboeger-k631-erderenbus"
+     }
+    },
+    {
+     "id": "en-ufo",
+     "title": "En ufo",
+     "line": "Nyt på trin 4: v, u, f og h (»Eva«, »ufo«, »far«, »hus«, »hat«).",
+     "pages": {
+      "book": "miniboeger-k628-enufo",
+      "color": null,
+      "talk": "miniboeger-k631-enufo"
+     }
+    },
+    {
+     "id": "et-foto",
+     "title": "Et foto",
+     "line": "Nyt på trin 4: u og f (»Luna«, »foto«, »far«).",
+     "pages": {
+      "book": "miniboeger-k628-etfoto",
+      "color": null,
+      "talk": "miniboeger-k631-etfoto"
+     }
+    },
+    {
+     "id": "far-far-far",
+     "title": "Får får får?",
+     "line": "Nyt på trin 4: f, h og u (»får«, »far«, »har«, »lur«).",
+     "pages": {
+      "book": "miniboeger-k628-farfarfar",
+      "color": null,
+      "talk": "miniboeger-k631-farfarfar"
      }
     }
    ]
@@ -436,6 +526,36 @@
       "book": "miniboeger-k628-kanidaga",
       "color": null,
       "talk": "miniboeger-k631-kanidaga"
+     }
+    },
+    {
+     "id": "din-kat-min-kat",
+     "title": "Din kat, min kat",
+     "line": "Nyt på trin 5: k og d (»kat«, »din«, »Kira«, »Lukas«).",
+     "pages": {
+      "book": "miniboeger-k628-dinkatminkat",
+      "color": null,
+      "talk": "miniboeger-k631-dinkatminkat"
+     }
+    },
+    {
+     "id": "en-to-nu",
+     "title": "En, to, nu!",
+     "line": "Nyt på trin 5: k og p (»papir«, »kanin«, »ko«, »Malik«).",
+     "pages": {
+      "book": "miniboeger-k628-entonu",
+      "color": null,
+      "talk": "miniboeger-k631-entonu"
+     }
+    },
+    {
+     "id": "ga-dora",
+     "title": "Gå, Dora!",
+     "line": "Nyt på trin 5: d og g (»Dora«, »gås«, »gå«, »går«).",
+     "pages": {
+      "book": "miniboeger-k628-gadora",
+      "color": null,
+      "talk": "miniboeger-k631-gadora"
      }
     }
    ]
@@ -587,6 +707,36 @@
       "book": "miniboeger-k628-etlyn",
       "color": null,
       "talk": "miniboeger-k631-etlyn"
+     }
+    },
+    {
+     "id": "er-det-jul",
+     "title": "Er det jul?",
+     "line": "Nyt på trin 6: j (»jul«, »Julia«).",
+     "pages": {
+      "book": "miniboeger-k628-erdetjul",
+      "color": null,
+      "talk": "miniboeger-k631-erdetjul"
+     }
+    },
+    {
+     "id": "tor-du",
+     "title": "Tør du?",
+     "line": "Nyt på trin 6: ø og y (»tør«, »gør«, »Tyra«).",
+     "pages": {
+      "book": "miniboeger-k628-tordu",
+      "color": null,
+      "talk": "miniboeger-k631-tordu"
+     }
+    },
+    {
+     "id": "en-ko-i-ko",
+     "title": "En ko i kø",
+     "line": "Nyt på trin 6: ø og y (»kø«, »hø«, »føl«, »tyr«).",
+     "pages": {
+      "book": "miniboeger-k628-enkoiko",
+      "color": null,
+      "talk": "miniboeger-k631-enkoiko"
      }
     }
    ]
@@ -742,6 +892,36 @@
       "book": "miniboeger-k628-klarastarklar",
       "color": null,
       "talk": "miniboeger-k631-klarastarklar"
+     }
+    },
+    {
+     "id": "er-det-en-bjorn",
+     "title": "Er det en bjørn?",
+     "line": "Nyt på trin 7: to konsonanter sammen (»spor«, »bjørn«, »sko«, »Asta«).",
+     "pages": {
+      "book": "miniboeger-k628-erdetenbjorn",
+      "color": null,
+      "talk": "miniboeger-k631-erdetenbjorn"
+     }
+    },
+    {
+     "id": "bla-og-gul",
+     "title": "Blå og gul",
+     "line": "Nyt på trin 7: to konsonanter sammen (»blå«, »grønt«, »træ«, »stol«).",
+     "pages": {
+      "book": "miniboeger-k628-blaoggul",
+      "color": null,
+      "talk": "miniboeger-k631-blaoggul"
+     }
+    },
+    {
+     "id": "mit-skib",
+     "title": "Mit skib",
+     "line": "Nyt på trin 7: to konsonanter sammen (»skib«, »tre«, »blæst«, »plask«).",
+     "pages": {
+      "book": "miniboeger-k628-mitskib",
+      "color": null,
+      "talk": "miniboeger-k631-mitskib"
      }
     }
    ]
@@ -907,6 +1087,36 @@
       "book": "miniboeger-k628-sofielaeser",
       "color": null,
       "talk": "miniboeger-k631-sofielaeser"
+     }
+    },
+    {
+     "id": "hvor-er-solen",
+     "title": "Hvor er solen?",
+     "line": "Nyt på trin 8: det svage e til sidst i ordet (»solen«, »blæser«, »Asger«).",
+     "pages": {
+      "book": "miniboeger-k628-hvorersolen",
+      "color": null,
+      "talk": "miniboeger-k631-hvorersolen"
+     }
+    },
+    {
+     "id": "haren-lober",
+     "title": "Haren løber",
+     "line": "Nyt på trin 8: det svage e til sidst i ordet (»haren«, »løber«, »musen«, »hale«).",
+     "pages": {
+      "book": "miniboeger-k628-harenlober",
+      "color": null,
+      "talk": "miniboeger-k631-harenlober"
+     }
+    },
+    {
+     "id": "samir-maler",
+     "title": "Samir maler",
+     "line": "Nyt på trin 8: det svage e til sidst i ordet (»maler«, »løve«, »mane«, »brøler«).",
+     "pages": {
+      "book": "miniboeger-k628-samirmaler",
+      "color": null,
+      "talk": "miniboeger-k631-samirmaler"
      }
     }
    ]
@@ -1084,6 +1294,36 @@
       "book": "miniboeger-k628-teltihaven",
       "color": null,
       "talk": "miniboeger-k631-teltihaven"
+     }
+    },
+    {
+     "id": "en-blomst-til-mor",
+     "title": "En blomst til mor",
+     "line": "Nyt på trin 9: o, der siger å (»blomst«, »os«), og e, der siger æ (»Elsa«, »venter«).",
+     "pages": {
+      "book": "miniboeger-k628-enblomsttilmor",
+      "color": null,
+      "talk": "miniboeger-k631-enblomsttilmor"
+     }
+    },
+    {
+     "id": "hej-ta",
+     "title": "Hej, tå!",
+     "line": "Nyt på trin 9: o, der siger å (»sok«, »op«), og e, der siger æ (»fem«).",
+     "pages": {
+      "book": "miniboeger-k628-hejta",
+      "color": null,
+      "talk": "miniboeger-k631-hejta"
+     }
+    },
+    {
+     "id": "kom-orm",
+     "title": "Kom, orm!",
+     "line": "Nyt på trin 9: o, der siger å (»kom«, »for«), og e, der siger æ (»Elmo«, »hen«).",
+     "pages": {
+      "book": "miniboeger-k628-komorm",
+      "color": null,
+      "talk": "miniboeger-k631-komorm"
      }
     }
    ]
@@ -1298,6 +1538,36 @@
       "book": "miniboeger-k628-kassenerenbil",
       "color": null,
       "talk": "miniboeger-k631-kassenerenbil"
+     }
+    },
+    {
+     "id": "sokker-pa-en-snor",
+     "title": "Sokker på en snor",
+     "line": "Nyt på trin 10: dobbelt konsonant (»sokker«, »otte«, »kommer«, »katten«).",
+     "pages": {
+      "book": "miniboeger-k628-sokkerpaensnor",
+      "color": null,
+      "talk": "miniboeger-k631-sokkerpaensnor"
+     }
+    },
+    {
+     "id": "mormor-snakker",
+     "title": "Mormor snakker",
+     "line": "Nyt på trin 10: dobbelt konsonant (»snakker«, »klokken«).",
+     "pages": {
+      "book": "miniboeger-k628-mormorsnakker",
+      "color": null,
+      "talk": "miniboeger-k631-mormorsnakker"
+     }
+    },
+    {
+     "id": "en-stor-pakke",
+     "title": "En stor pakke",
+     "line": "Nyt på trin 10: dobbelt konsonant (»pakke«, »pakker«, »kommer«, »lille«).",
+     "pages": {
+      "book": "miniboeger-k628-enstorpakke",
+      "color": null,
+      "talk": "miniboeger-k631-enstorpakke"
      }
     }
    ]
@@ -1529,6 +1799,36 @@
       "book": "miniboeger-k628-etkystilalle",
       "color": null,
       "talk": "miniboeger-k631-etkystilalle"
+     }
+    },
+    {
+     "id": "rikke-har-hikke",
+     "title": "Rikke har hikke",
+     "line": "Nyt på trin 11: i, der siger e (»hikke«, »Rikke«, »drik«).",
+     "pages": {
+      "book": "miniboeger-k628-rikkeharhikke",
+      "color": null,
+      "talk": "miniboeger-k631-rikkeharhikke"
+     }
+    },
+    {
+     "id": "klip-klip",
+     "title": "Klip, klip!",
+     "line": "Nyt på trin 11: i, der siger e (»klip«, »klipper«), u, der siger å (»dukken«, »kun«, »smuk«), og y, der siger ø (»Lykke«).",
+     "pages": {
+      "book": "miniboeger-k628-klipklip",
+      "color": null,
+      "talk": "miniboeger-k631-klipklip"
+     }
+    },
+    {
+     "id": "sytten-brikker",
+     "title": "Sytten brikker",
+     "line": "Nyt på trin 11: y, der siger ø (»sytten«), i, der siger e (»brikker«, »brik«, »ligger«), og u, der siger å (»hul«).",
+     "pages": {
+      "book": "miniboeger-k628-syttenbrikker",
+      "color": null,
+      "talk": "miniboeger-k631-syttenbrikker"
      }
     }
    ]
@@ -1776,6 +2076,36 @@
       "book": "miniboeger-k628-enbadafetblad",
       "color": null,
       "talk": "miniboeger-k631-enbadafetblad"
+     }
+    },
+    {
+     "id": "rod-og-sod",
+     "title": "Rød og sød",
+     "line": "Nyt på trin 12: blødt d (»rød«, »sød«, »sidder«).",
+     "pages": {
+      "book": "miniboeger-k628-rodogsod",
+      "color": null,
+      "talk": "miniboeger-k631-rodogsod"
+     }
+    },
+    {
+     "id": "huset-ved-soen",
+     "title": "Huset ved søen",
+     "line": "Nyt på trin 12: endelsen -et (»huset«) og blødt d (»ved«).",
+     "pages": {
+      "book": "miniboeger-k628-husetvedsoen",
+      "color": null,
+      "talk": "miniboeger-k631-husetvedsoen"
+     }
+    },
+    {
+     "id": "vi-spiser-ude",
+     "title": "Vi spiser ude",
+     "line": "Nyt på trin 12: blødt d (»ude«, »ud«, »maden«, »våd«, »videre«).",
+     "pages": {
+      "book": "miniboeger-k628-vispiserude",
+      "color": null,
+      "talk": "miniboeger-k631-vispiserude"
      }
     }
    ]
@@ -2034,6 +2364,36 @@
       "book": "miniboeger-k628-gyngen",
       "color": null,
       "talk": "miniboeger-k631-gyngen"
+     }
+    },
+    {
+     "id": "kongen-er-sulten",
+     "title": "Kongen er sulten",
+     "line": "Nyt på trin 13: ng (»kongen«, »ingen«, »synger«).",
+     "pages": {
+      "book": "miniboeger-k628-kongenersulten",
+      "color": null,
+      "talk": "miniboeger-k631-kongenersulten"
+     }
+    },
+    {
+     "id": "ingen-pa-baenken",
+     "title": "Ingen på bænken",
+     "line": "Nyt på trin 13: ng og nk (»ingen«, »bænken«, »onkel«).",
+     "pages": {
+      "book": "miniboeger-k628-ingenpabaenken",
+      "color": null,
+      "talk": "miniboeger-k631-ingenpabaenken"
+     }
+    },
+    {
+     "id": "en-gang-til",
+     "title": "En gang til",
+     "line": "Nyt på trin 13: ng (»gang«, »bang«).",
+     "pages": {
+      "book": "miniboeger-k628-engangtil",
+      "color": null,
+      "talk": "miniboeger-k631-engangtil"
      }
     }
    ]
@@ -2333,6 +2693,1243 @@
       "color": null,
       "talk": "miniboeger-k631-kartoflerijorden"
      }
+    },
+    {
+     "id": "hunden-og-hatten",
+     "title": "Hunden og hatten",
+     "line": "Nyt på trin 14: bogstaver, man ikke hører: d i »hunden«, g i »kage« og »ligner« og v i »halv«.",
+     "pages": {
+      "book": "miniboeger-k628-hundenoghatten",
+      "color": null,
+      "talk": "miniboeger-k631-hundenoghatten"
+     }
+    },
+    {
+     "id": "under-bordet",
+     "title": "Under bordet",
+     "line": "Nyt på trin 14: bogstaver, man ikke hører: d i »hånd«, »under« og »bordet« og g i »dag«, »kage« og »tager«.",
+     "pages": {
+      "book": "miniboeger-k628-underbordet",
+      "color": null,
+      "talk": "miniboeger-k631-underbordet"
+     }
+    },
+    {
+     "id": "en-kold-hand",
+     "title": "En kold hånd",
+     "line": "Nyt på trin 14: et d, man ikke hører (»hånd«, »kold«), og et stumt g (»tag«).",
+     "pages": {
+      "book": "miniboeger-k628-enkoldhand",
+      "color": null,
+      "talk": "miniboeger-k631-enkoldhand"
+     }
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "trin-15",
+   "hasPage": true,
+   "skill": "ej, øj, av og ov",
+   "sounds": [
+    {
+     "spelling": "ej"
+    },
+    {
+     "spelling": "aj"
+    },
+    {
+     "spelling": "øj"
+    },
+    {
+     "spelling": "oj"
+    },
+    {
+     "spelling": "eg"
+    },
+    {
+     "spelling": "øg"
+    },
+    {
+     "spelling": "og"
+    },
+    {
+     "spelling": "av"
+    },
+    {
+     "spelling": "ov"
+    },
+    {
+     "spelling": "v",
+     "example": "liv"
+    },
+    {
+     "spelling": "g",
+     "example": "sælge"
+    }
+   ],
+   "heart": [
+    "selv"
+   ],
+   "blends": false,
+   "grades": [
+    2,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ø"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": []
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "pige"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "hest"
+      },
+      {
+       "spelling": "o",
+       "example": "kop"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "i",
+       "example": "fisk"
+      },
+      {
+       "spelling": "u",
+       "example": "tung"
+      },
+      {
+       "spelling": "y",
+       "example": "kys"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "mad"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "t",
+       "example": "huset"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "hv"
+      },
+      {
+       "spelling": "hj"
+      },
+      {
+       "spelling": "nd"
+      },
+      {
+       "spelling": "ld"
+      },
+      {
+       "spelling": "rd"
+      },
+      {
+       "spelling": "ds"
+      },
+      {
+       "spelling": "dt"
+      },
+      {
+       "spelling": "d",
+       "example": "bedst"
+      },
+      {
+       "spelling": "g",
+       "example": "kage"
+      },
+      {
+       "spelling": "lv"
+      },
+      {
+       "spelling": "ig"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minibøger til 2. klasse, trin 15: ej, øj, av og ov",
+   "metaDescription": "Minibøger til print, 2. klasse, trin 15: ej, øj, av og ov. Ordbillede: »selv«. Hver bog foldes af et ark papir og har spørgsmål at tale om efter læsningen.",
+   "books": [
+    {
+     "id": "toget-er-vaek",
+     "title": "Toget er væk",
+     "line": "Nyt på trin 15: ej (»Freja«, »nej«), øv (»øv«) og o og g, der tilsammen siger åw (»toget«).",
+     "pages": {
+      "book": "miniboeger-k628-togetervaek",
+      "color": null,
+      "talk": "miniboeger-k631-togetervaek"
+     }
+    },
+    {
+     "id": "raeven-i-skoven",
+     "title": "Ræven i skoven",
+     "line": "Nyt på trin 15: ov, ej og øj (»skoven«, »vej«, »nøjes«).",
+     "pages": {
+      "book": "miniboeger-k628-raeveniskoven",
+      "color": null,
+      "talk": "miniboeger-k631-raeveniskoven"
+     }
+    },
+    {
+     "id": "et-brev-til-farmor",
+     "title": "Et brev til farmor",
+     "line": "Nyt på trin 15: av i »savner« og v, der siger u, i »brev«.",
+     "pages": {
+      "book": "miniboeger-k628-etbrevtilfarmor",
+      "color": null,
+      "talk": "miniboeger-k631-etbrevtilfarmor"
+     }
+    },
+    {
+     "id": "log-i-ojet",
+     "title": "Løg i øjet",
+     "line": "Nyt på trin 15: øg og øj, der begge siger åj (»løg«, »øjet«), og ej (»nej«).",
+     "pages": {
+      "book": "miniboeger-k628-logiojet",
+      "color": null,
+      "talk": "miniboeger-k631-logiojet"
+     }
+    },
+    {
+     "id": "sov-nu-bamse",
+     "title": "Sov nu, bamse!",
+     "line": "Nyt på trin 15: ov (»sov«, »sover«) og øj (»øjne«).",
+     "pages": {
+      "book": "miniboeger-k628-sovnubamse",
+      "color": null,
+      "talk": "miniboeger-k631-sovnubamse"
+     }
+    },
+    {
+     "id": "hoj-som-et-trae",
+     "title": "Høj som et træ",
+     "line": "Nyt på trin 15: øj og ej, der er to lyde i ét træk (»høj«, »højt«, »hej«).",
+     "pages": {
+      "book": "miniboeger-k628-hojsomettrae",
+      "color": null,
+      "talk": "miniboeger-k631-hojsomettrae"
+     }
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "slug": "trin-16",
+   "hasPage": true,
+   "skill": "sj, ch, c, x, z og w",
+   "sounds": [
+    {
+     "spelling": "sj"
+    },
+    {
+     "spelling": "ch"
+    },
+    {
+     "spelling": "c",
+     "example": "cykel"
+    },
+    {
+     "spelling": "c",
+     "example": "cacao"
+    },
+    {
+     "spelling": "x",
+     "example": "taxa"
+    },
+    {
+     "spelling": "x",
+     "example": "xylofon"
+    },
+    {
+     "spelling": "z"
+    },
+    {
+     "spelling": "w"
+    },
+    {
+     "spelling": "q"
+    },
+    {
+     "spelling": "tion"
+    },
+    {
+     "spelling": "sch"
+    },
+    {
+     "spelling": "sh"
+    },
+    {
+     "spelling": "g",
+     "example": "giraf"
+    },
+    {
+     "spelling": "j",
+     "example": "journalist"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    2,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ø"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": []
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "pige"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "hest"
+      },
+      {
+       "spelling": "o",
+       "example": "kop"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "i",
+       "example": "fisk"
+      },
+      {
+       "spelling": "u",
+       "example": "tung"
+      },
+      {
+       "spelling": "y",
+       "example": "kys"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "mad"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "t",
+       "example": "huset"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "hv"
+      },
+      {
+       "spelling": "hj"
+      },
+      {
+       "spelling": "nd"
+      },
+      {
+       "spelling": "ld"
+      },
+      {
+       "spelling": "rd"
+      },
+      {
+       "spelling": "ds"
+      },
+      {
+       "spelling": "dt"
+      },
+      {
+       "spelling": "d",
+       "example": "bedst"
+      },
+      {
+       "spelling": "g",
+       "example": "kage"
+      },
+      {
+       "spelling": "lv"
+      },
+      {
+       "spelling": "ig"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "ej"
+      },
+      {
+       "spelling": "aj"
+      },
+      {
+       "spelling": "øj"
+      },
+      {
+       "spelling": "oj"
+      },
+      {
+       "spelling": "eg"
+      },
+      {
+       "spelling": "øg"
+      },
+      {
+       "spelling": "og"
+      },
+      {
+       "spelling": "av"
+      },
+      {
+       "spelling": "ov"
+      },
+      {
+       "spelling": "v",
+       "example": "liv"
+      },
+      {
+       "spelling": "g",
+       "example": "sælge"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minibøger til 2. klasse, trin 16: sj, ch, c, x, z og w",
+   "metaDescription": "Minibøger til print, 2. klasse, trin 16: sj, ch, c, x, z og w. Hver bog foldes af et ark papir og har spørgsmål at tale om efter læsningen.",
+   "books": [
+    {
+     "id": "en-zebra-i-taxaen",
+     "title": "En zebra i taxaen",
+     "line": "Nyt på trin 16: z (»zebra«), x (»taxa«) og c (»cirkus«).",
+     "pages": {
+      "book": "miniboeger-k628-enzebraitaxaen",
+      "color": null,
+      "talk": "miniboeger-k631-enzebraitaxaen"
+     }
+    },
+    {
+     "id": "cykel-uden-klokke",
+     "title": "Cykel uden klokke",
+     "line": "Nyt på trin 16: c, der siger s (»cykel«).",
+     "pages": {
+      "book": "miniboeger-k628-cykeludenklokke",
+      "color": null,
+      "talk": "miniboeger-k631-cykeludenklokke"
+     }
+    },
+    {
+     "id": "sjov-med-saebe",
+     "title": "Sjov med sæbe",
+     "line": "Nyt på trin 16: sj (»sjov«, »sjovt«) og z (»Zara«).",
+     "pages": {
+      "book": "miniboeger-k628-sjovmedsaebe",
+      "color": null,
+      "talk": "miniboeger-k631-sjovmedsaebe"
+     }
+    },
+    {
+     "id": "chips-til-alle",
+     "title": "Chips til alle",
+     "line": "Nyt på trin 16: ch (»chips«) og x (»Max«).",
+     "pages": {
+      "book": "miniboeger-k628-chipstilalle",
+      "color": null,
+      "talk": "miniboeger-k631-chipstilalle"
+     }
+    },
+    {
+     "id": "chef-for-en-dag",
+     "title": "Chef for en dag",
+     "line": "Nyt på trin 16: ch, der siger sj (»chef«, »chefen«), og c, der siger k (»Oscar«).",
+     "pages": {
+      "book": "miniboeger-k628-chefforendag",
+      "color": null,
+      "talk": "miniboeger-k631-chefforendag"
+     }
+    },
+    {
+     "id": "en-station-i-stuen",
+     "title": "En station i stuen",
+     "line": "Nyt på trin 16: -tion, der siger sjon (»station«).",
+     "pages": {
+      "book": "miniboeger-k628-enstationistuen",
+      "color": null,
+      "talk": "miniboeger-k631-enstationistuen"
+     }
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "slug": "trin-17",
+   "hasPage": true,
+   "skill": "lange ord",
+   "sounds": [],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    2,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "å"
+      },
+      {
+       "spelling": "b"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ø"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "æ"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": []
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "pige"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "hest"
+      },
+      {
+       "spelling": "o",
+       "example": "kop"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "i",
+       "example": "fisk"
+      },
+      {
+       "spelling": "u",
+       "example": "tung"
+      },
+      {
+       "spelling": "y",
+       "example": "kys"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "d",
+       "example": "mad"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "t",
+       "example": "huset"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ng"
+      },
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "hv"
+      },
+      {
+       "spelling": "hj"
+      },
+      {
+       "spelling": "nd"
+      },
+      {
+       "spelling": "ld"
+      },
+      {
+       "spelling": "rd"
+      },
+      {
+       "spelling": "ds"
+      },
+      {
+       "spelling": "dt"
+      },
+      {
+       "spelling": "d",
+       "example": "bedst"
+      },
+      {
+       "spelling": "g",
+       "example": "kage"
+      },
+      {
+       "spelling": "lv"
+      },
+      {
+       "spelling": "ig"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "ej"
+      },
+      {
+       "spelling": "aj"
+      },
+      {
+       "spelling": "øj"
+      },
+      {
+       "spelling": "oj"
+      },
+      {
+       "spelling": "eg"
+      },
+      {
+       "spelling": "øg"
+      },
+      {
+       "spelling": "og"
+      },
+      {
+       "spelling": "av"
+      },
+      {
+       "spelling": "ov"
+      },
+      {
+       "spelling": "v",
+       "example": "liv"
+      },
+      {
+       "spelling": "g",
+       "example": "sælge"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "sounds": [
+      {
+       "spelling": "sj"
+      },
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "c",
+       "example": "cykel"
+      },
+      {
+       "spelling": "c",
+       "example": "cacao"
+      },
+      {
+       "spelling": "x",
+       "example": "taxa"
+      },
+      {
+       "spelling": "x",
+       "example": "xylofon"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "q"
+      },
+      {
+       "spelling": "tion"
+      },
+      {
+       "spelling": "sch"
+      },
+      {
+       "spelling": "sh"
+      },
+      {
+       "spelling": "g",
+       "example": "giraf"
+      },
+      {
+       "spelling": "j",
+       "example": "journalist"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Minibøger til 2. klasse, trin 17: lange ord",
+   "metaDescription": "Minibøger til print, 2. klasse, trin 17: lange ord. Hver bog foldes af et ark papir og har spørgsmål at tale om efter læsningen.",
+   "books": [
+    {
+     "id": "snemanden-smelter",
+     "title": "Snemanden smelter",
+     "line": "Nyt på trin 17: lange ord, der er sat sammen (»snemand«, »gulerod«, »vandpyt«).",
+     "pages": {
+      "book": "miniboeger-k628-snemandensmelter",
+      "color": null,
+      "talk": "miniboeger-k631-snemandensmelter"
+     }
+    },
+    {
+     "id": "dryp-i-teltet",
+     "title": "Dryp i teltet",
+     "line": "Nyt på trin 17: lange ord, der er sat sammen (»sovepose«, »lommelygte«, »vandflaske«).",
+     "pages": {
+      "book": "miniboeger-k628-drypiteltet",
+      "color": null,
+      "talk": "miniboeger-k631-drypiteltet"
+     }
+    },
+    {
+     "id": "elefanten-i-elevatoren",
+     "title": "Elefanten i elevatoren",
+     "line": "Nyt på trin 17: lange ord (»elefanten«, »elevatoren«).",
+     "pages": {
+      "book": "miniboeger-k628-elefantenielevatoren",
+      "color": null,
+      "talk": "miniboeger-k631-elefantenielevatoren"
+     }
+    },
+    {
+     "id": "mormors-solbriller",
+     "title": "Mormors solbriller",
+     "line": "Nyt på trin 17: lange ord, der er sat sammen (»solbriller«, »håndtasken«, »køleskabet«, »postkassen«).",
+     "pages": {
+      "book": "miniboeger-k628-mormorssolbriller",
+      "color": null,
+      "talk": "miniboeger-k631-mormorssolbriller"
+     }
+    },
+    {
+     "id": "chokolade-pa-naesen",
+     "title": "Chokolade på næsen",
+     "line": "Nyt på trin 17: lange ord (»chokoladekagen«, »køkkenbordet«, »storebror«).",
+     "pages": {
+      "book": "miniboeger-k628-chokoladepanaesen",
+      "color": null,
+      "talk": "miniboeger-k631-chokoladepanaesen"
+     }
+    },
+    {
+     "id": "fodbold-i-mudder",
+     "title": "Fodbold i mudder",
+     "line": "Nyt på trin 17: lange ord, der er sat sammen (»fodbold«, »fodboldbanen«).",
+     "pages": {
+      "book": "miniboeger-k628-fodboldimudder",
+      "color": null,
+      "talk": "miniboeger-k631-fodboldimudder"
+     }
     }
    ]
   }
@@ -2480,6 +4077,111 @@
       "talk": "miniboeger-k631-iskoven"
      },
      "cover": null
+    },
+    {
+     "id": "mit-vaerelse",
+     "title": "Mit værelse",
+     "pictureWords": [
+      "seng",
+      "lampe",
+      "kat"
+     ],
+     "newWords": [
+      "værelse"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-mitvaerelse",
+      "color": "miniboeger-k630-mitvaerelse",
+      "talk": "miniboeger-k631-mitvaerelse"
+     },
+     "cover": {
+      "theme": "furniture",
+      "noun": "bed"
+     }
+    },
+    {
+     "id": "frugt-i-skalen",
+     "title": "Frugt i skålen",
+     "pictureWords": [
+      "æble",
+      "pære",
+      "skålen"
+     ],
+     "newWords": [
+      "frugt",
+      "skålen",
+      "tom"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-frugtiskalen",
+      "color": "miniboeger-k630-frugtiskalen",
+      "talk": "miniboeger-k631-frugtiskalen"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "pear"
+     }
+    },
+    {
+     "id": "i-zoologisk-have",
+     "title": "I zoologisk have",
+     "pictureWords": [
+      "elefant",
+      "abe",
+      "løve"
+     ],
+     "newWords": [
+      "zoologisk",
+      "have",
+      "mig"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-izoologiskhave",
+      "color": "miniboeger-k630-izoologiskhave",
+      "talk": "miniboeger-k631-izoologiskhave"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "monkey"
+     }
+    },
+    {
+     "id": "mit-penalhus",
+     "title": "Mit penalhus",
+     "pictureWords": [
+      "penalhus",
+      "viskelæder",
+      "mariehøne"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-mitpenalhus",
+      "color": "miniboeger-k630-mitpenalhus",
+      "talk": "miniboeger-k631-mitpenalhus"
+     },
+     "cover": null
+    },
+    {
+     "id": "biler-pa-vejen",
+     "title": "Biler på vejen",
+     "pictureWords": [
+      "bus",
+      "skraldebil",
+      "brandbil"
+     ],
+     "newWords": [
+      "biler",
+      "vejen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-bilerpavejen",
+      "color": "miniboeger-k630-bilerpavejen",
+      "talk": "miniboeger-k631-bilerpavejen"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bus"
+     }
     }
    ]
   },
@@ -2631,6 +4333,108 @@
       "theme": "spring",
       "noun": "snail"
      }
+    },
+    {
+     "id": "min-fodselsdag",
+     "title": "Min fødselsdag",
+     "pictureWords": [
+      "ballon",
+      "hat",
+      "lagkage"
+     ],
+     "newWords": [
+      "fødselsdag",
+      "syv"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-minfodselsdag",
+      "color": null,
+      "talk": "miniboeger-k631-minfodselsdag"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "balloon"
+     }
+    },
+    {
+     "id": "jeg-er-syg",
+     "title": "Jeg er syg",
+     "pictureWords": [
+      "termometer",
+      "te",
+      "bamse"
+     ],
+     "newWords": [
+      "syg"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-jegersyg",
+      "color": null,
+      "talk": "miniboeger-k631-jegersyg"
+     },
+     "cover": {
+      "theme": "hospital",
+      "noun": "thermometer"
+     }
+    },
+    {
+     "id": "brod-i-ovnen",
+     "title": "Brød i ovnen",
+     "pictureWords": [
+      "dej",
+      "ovnen",
+      "brød"
+     ],
+     "newWords": [
+      "brød",
+      "ælter",
+      "brødet"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-brodiovnen",
+      "color": null,
+      "talk": "miniboeger-k631-brodiovnen"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "oven"
+     }
+    },
+    {
+     "id": "hvad-siger-hunden",
+     "title": "Hvad siger hunden?",
+     "pictureWords": [
+      "glad",
+      "bange",
+      "vred"
+     ],
+     "newWords": [
+      "hunden"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hvadsigerhunden",
+      "color": null,
+      "talk": "miniboeger-k631-hvadsigerhunden"
+     },
+     "cover": null
+    },
+    {
+     "id": "min-familie",
+     "title": "Min familie",
+     "pictureWords": [
+      "familie",
+      "morfar",
+      "kat"
+     ],
+     "newWords": [
+      "fire"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-minfamilie",
+      "color": null,
+      "talk": "miniboeger-k631-minfamilie"
+     },
+     "cover": null
     }
    ]
   },
@@ -2786,6 +4590,1060 @@
       "book": "miniboeger-k629-vibesogerfarmor",
       "color": null,
       "talk": "miniboeger-k631-vibesogerfarmor"
+     },
+     "cover": null
+    },
+    {
+     "id": "lucia",
+     "title": "Lucia",
+     "pictureWords": [
+      "luciaoptoget",
+      "krans",
+      "luciabrød"
+     ],
+     "newWords": [
+      "Lucia",
+      "hvidt",
+      "synger"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-lucia",
+      "color": null,
+      "talk": "miniboeger-k631-lucia"
+     },
+     "cover": null
+    },
+    {
+     "id": "en-ny-tand",
+     "title": "En ny tand",
+     "pictureWords": [
+      "tand",
+      "tænder"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-ennytand",
+      "color": null,
+      "talk": "miniboeger-k631-ennytand"
+     },
+     "cover": null
+    },
+    {
+     "id": "sommerfuglen",
+     "title": "Sommerfuglen",
+     "pictureWords": [
+      "larve",
+      "puppe",
+      "sommerfugl"
+     ],
+     "newWords": [
+      "dag"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-sommerfuglen",
+      "color": "miniboeger-k630-sommerfuglen",
+      "talk": "miniboeger-k631-sommerfuglen"
+     },
+     "cover": {
+      "theme": "easter",
+      "noun": "butterfly"
+     }
+    },
+    {
+     "id": "i-svommehallen",
+     "title": "I svømmehallen",
+     "pictureWords": [
+      "bruseren",
+      "svømmebriller",
+      "svømmer"
+     ],
+     "newWords": [
+      "svømmehallen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-isvommehallen",
+      "color": null,
+      "talk": "miniboeger-k631-isvommehallen"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "goggles"
+     }
+    },
+    {
+     "id": "det-blaeser",
+     "title": "Det blæser",
+     "pictureWords": [
+      "bladene",
+      "paraply",
+      "drage"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-detblaeser",
+      "color": null,
+      "talk": "miniboeger-k631-detblaeser"
+     },
+     "cover": null
+    }
+   ]
+  },
+  {
+   "level": "D",
+   "slug": "niveau-d",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Minibøger med billeder til print, niveau D | 1. klasse",
+   "metaDescription": "Minibøger med billeder til print, niveau D: fortællinger og fagbøger med to sætninger på siden og mindre hjælp fra billedet. Til læsetræning i 1. klasse.",
+   "books": [
+    {
+     "id": "skoven-om-foraret",
+     "title": "Skoven om foråret",
+     "pictureWords": [
+      "anemonerne",
+      "blade",
+      "rådyr"
+     ],
+     "newWords": [
+      "skoven",
+      "foråret",
+      "bøgen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-skovenomforaret",
+      "color": null,
+      "talk": "miniboeger-k631-skovenomforaret"
+     },
+     "cover": null
+    },
+    {
+     "id": "hos-tandlaegen",
+     "title": "Hos tandlægen",
+     "pictureWords": [
+      "tandbørste",
+      "munden",
+      "tand"
+     ],
+     "newWords": [
+      "tandlægen",
+      "børster",
+      "tænder"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hostandlaegen",
+      "color": null,
+      "talk": "miniboeger-k631-hostandlaegen"
+     },
+     "cover": null
+    },
+    {
+     "id": "en-legeaftale",
+     "title": "En legeaftale",
+     "pictureWords": [
+      "døren",
+      "klodser",
+      "sko"
+     ],
+     "newWords": [
+      "legeaftale",
+      "ringer",
+      "én"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-enlegeaftale",
+      "color": null,
+      "talk": "miniboeger-k631-enlegeaftale"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "blocks"
+     }
+    },
+    {
+     "id": "fuglekassen",
+     "title": "Fuglekassen",
+     "pictureWords": [
+      "sav",
+      "hammeren",
+      "blåmejse"
+     ],
+     "newWords": [
+      "fuglekassen",
+      "ind"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-fuglekassen",
+      "color": "miniboeger-k630-fuglekassen",
+      "talk": "miniboeger-k631-fuglekassen"
+     },
+     "cover": null
+    },
+    {
+     "id": "vi-cykler-til-skole",
+     "title": "Vi cykler til skole",
+     "pictureWords": [
+      "hjelm",
+      "trafiklys",
+      "cykel"
+     ],
+     "newWords": [
+      "cykler"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-vicyklertilskole",
+      "color": null,
+      "talk": "miniboeger-k631-vicyklertilskole"
+     },
+     "cover": null
+    },
+    {
+     "id": "pindsvinet-i-haven",
+     "title": "Pindsvinet i haven",
+     "pictureWords": [
+      "pindsvin",
+      "snegl",
+      "blade"
+     ],
+     "newWords": [
+      "pindsvinet",
+      "finder"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-pindsvinetihaven",
+      "color": "miniboeger-k630-pindsvinetihaven",
+      "talk": "miniboeger-k631-pindsvinetihaven"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "hedgehog"
+     }
+    },
+    {
+     "id": "sankt-hans",
+     "title": "Sankt Hans",
+     "pictureWords": [
+      "bål",
+      "synger",
+      "klokken",
+      "ur"
+     ],
+     "newWords": [
+      "Sankt",
+      "sangen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-sankthans",
+      "color": null,
+      "talk": "miniboeger-k631-sankthans"
+     },
+     "cover": null
+    },
+    {
+     "id": "kartoffelferie",
+     "title": "Kartoffelferie",
+     "pictureWords": [
+      "spade",
+      "kartoffel",
+      "spand"
+     ],
+     "newWords": [
+      "kartoffelferie",
+      "fuld"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-kartoffelferie",
+      "color": null,
+      "talk": "miniboeger-k631-kartoffelferie"
+     },
+     "cover": null
+    },
+    {
+     "id": "musvitten-har-travlt",
+     "title": "Musvitten har travlt",
+     "pictureWords": [
+      "musvitten",
+      "larver",
+      "træet"
+     ],
+     "newWords": [
+      "travlt",
+      "unger"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-musvittenhartravlt",
+      "color": null,
+      "talk": "miniboeger-k631-musvittenhartravlt"
+     },
+     "cover": null
+    },
+    {
+     "id": "is-pa-havnen",
+     "title": "Is på havnen",
+     "pictureWords": [
+      "båd",
+      "is",
+      "hund"
+     ],
+     "newWords": [
+      "havnen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-ispahavnen",
+      "color": null,
+      "talk": "miniboeger-k631-ispahavnen"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "ice_cream"
+     }
+    },
+    {
+     "id": "en-dag-i-sfo",
+     "title": "En dag i SFO",
+     "pictureWords": [
+      "kort",
+      "klokken",
+      "domino"
+     ],
+     "newWords": [
+      "SFO"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-endagisfo",
+      "color": null,
+      "talk": "miniboeger-k631-endagisfo"
+     },
+     "cover": null
+    },
+    {
+     "id": "om-kap-med-en-snegl",
+     "title": "Om kap med en snegl",
+     "pictureWords": [
+      "snegl",
+      "salat",
+      "spand"
+     ],
+     "newWords": [
+      "målet"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-omkapmedensnegl",
+      "color": null,
+      "talk": "miniboeger-k631-omkapmedensnegl"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "snail"
+     }
+    },
+    {
+     "id": "kastanjer-i-lommen",
+     "title": "Kastanjer i lommen",
+     "pictureWords": [
+      "træ",
+      "kastanjen",
+      "lommen"
+     ],
+     "newWords": [
+      "kastanjer"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-kastanjerilommen",
+      "color": null,
+      "talk": "miniboeger-k631-kastanjerilommen"
+     },
+     "cover": null
+    },
+    {
+     "id": "tur-med-bussen",
+     "title": "Tur med bussen",
+     "pictureWords": [
+      "bussen",
+      "stang",
+      "taske"
+     ],
+     "newWords": [
+      "holder"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-turmedbussen",
+      "color": null,
+      "talk": "miniboeger-k631-turmedbussen"
+     },
+     "cover": null
+    },
+    {
+     "id": "min-bedste-ven",
+     "title": "Min bedste ven",
+     "pictureWords": [
+      "skak",
+      "kakao",
+      "farfar"
+     ],
+     "newWords": [
+      "bedste"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-minbedsteven",
+      "color": null,
+      "talk": "miniboeger-k631-minbedsteven"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "chess"
+     }
+    },
+    {
+     "id": "teltturen",
+     "title": "Teltturen",
+     "pictureWords": [
+      "telt",
+      "sovepose",
+      "stjerner"
+     ],
+     "newWords": [
+      "teltturen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-teltturen",
+      "color": null,
+      "talk": "miniboeger-k631-teltturen"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "tent"
+     }
+    },
+    {
+     "id": "brandbilen",
+     "title": "Brandbilen",
+     "pictureWords": [
+      "brandbil",
+      "brandmand",
+      "slangen"
+     ],
+     "newWords": [
+      "tung",
+      "hjelm"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-brandbilen",
+      "color": null,
+      "talk": "miniboeger-k631-brandbilen"
+     },
+     "cover": null
+    },
+    {
+     "id": "gaekkebrevet",
+     "title": "Gækkebrevet",
+     "pictureWords": [
+      "brev",
+      "vintergæk",
+      "påskeæg"
+     ],
+     "newWords": [
+      "gækkebrevet"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-gaekkebrevet",
+      "color": null,
+      "talk": "miniboeger-k631-gaekkebrevet"
+     },
+     "cover": null
+    },
+    {
+     "id": "koer-pa-graes",
+     "title": "Køer på græs",
+     "pictureWords": [
+      "koen",
+      "græs",
+      "kalv"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-koerpagraes",
+      "color": null,
+      "talk": "miniboeger-k631-koerpagraes"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "cow"
+     }
+    },
+    {
+     "id": "vi-bager-pizza",
+     "title": "Vi bager pizza",
+     "pictureWords": [
+      "dej",
+      "ost",
+      "pizza"
+     ],
+     "newWords": [
+      "bager",
+      "dej",
+      "håret"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-vibagerpizza",
+      "color": null,
+      "talk": "miniboeger-k631-vibagerpizza"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "pizza"
+     }
+    },
+    {
+     "id": "en-drage-i-luften",
+     "title": "En drage i luften",
+     "pictureWords": [
+      "drage",
+      "dragen",
+      "måge"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-endrageiluften",
+      "color": null,
+      "talk": "miniboeger-k631-endrageiluften"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "kite"
+     }
+    },
+    {
+     "id": "solsikken-vokser",
+     "title": "Solsikken vokser",
+     "pictureWords": [
+      "frø",
+      "jorden",
+      "solsikke"
+     ],
+     "newWords": [
+      "vand"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-solsikkenvokser",
+      "color": null,
+      "talk": "miniboeger-k631-solsikkenvokser"
+     },
+     "cover": {
+      "theme": "flowers",
+      "noun": "sunflower"
+     }
+    },
+    {
+     "id": "hvor-er-killingen",
+     "title": "Hvor er killingen?",
+     "pictureWords": [
+      "kurven",
+      "sofaen",
+      "killingen"
+     ],
+     "newWords": [
+      "tøj",
+      "leder"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hvorerkillingen",
+      "color": "miniboeger-k630-hvorerkillingen",
+      "talk": "miniboeger-k631-hvorerkillingen"
+     },
+     "cover": null
+    },
+    {
+     "id": "postbudet-kommer",
+     "title": "Postbudet kommer",
+     "pictureWords": [
+      "postbudet",
+      "brev",
+      "hunden"
+     ],
+     "newWords": [
+      "dyrlægen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-postbudetkommer",
+      "color": null,
+      "talk": "miniboeger-k631-postbudetkommer"
+     },
+     "cover": null
+    },
+    {
+     "id": "kan-du-se-mig",
+     "title": "Kan du se mig?",
+     "pictureWords": [
+      "mørkt",
+      "refleks"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-kandusemig",
+      "color": null,
+      "talk": "miniboeger-k631-kandusemig"
+     },
+     "cover": null
+    }
+   ]
+  },
+  {
+   "level": "E",
+   "slug": "niveau-e",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Minibøger med billeder til print, niveau E | 1. klasse",
+   "metaDescription": "Minibøger med billeder til print, niveau E: fortællinger og fagbøger med to sætninger og op til tolv ord på siden. Til læsetræning i 1. klasse.",
+   "books": [
+    {
+     "id": "fra-fro-til-gulerod",
+     "title": "Fra frø til gulerod",
+     "pictureWords": [
+      "frøene",
+      "vandkanden",
+      "gulerod"
+     ],
+     "newWords": [
+      "tung"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-frafrotilgulerod",
+      "color": "miniboeger-k630-frafrotilgulerod",
+      "talk": "miniboeger-k631-frafrotilgulerod"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "carrot"
+     }
+    },
+    {
+     "id": "egernet-gemmer-nodder",
+     "title": "Egernet gemmer nødder",
+     "pictureWords": [
+      "egernet",
+      "nødder",
+      "busk"
+     ],
+     "newWords": [
+      "travlt"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-egernetgemmernodder",
+      "color": null,
+      "talk": "miniboeger-k631-egernetgemmernodder"
+     },
+     "cover": null
+    },
+    {
+     "id": "kutteren-kommer-hjem",
+     "title": "Kutteren kommer hjem",
+     "pictureWords": [
+      "kutteren",
+      "sild",
+      "mågen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-kutterenkommerhjem",
+      "color": null,
+      "talk": "miniboeger-k631-kutterenkommerhjem"
+     },
+     "cover": null
+    },
+    {
+     "id": "pebernodder",
+     "title": "Pebernødder",
+     "pictureWords": [
+      "dej",
+      "pebernødder",
+      "skålen"
+     ],
+     "newWords": [
+      "bage"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-pebernodder",
+      "color": null,
+      "talk": "miniboeger-k631-pebernodder"
+     },
+     "cover": null
+    },
+    {
+     "id": "fugle-om-vinteren",
+     "title": "Fugle om vinteren",
+     "pictureWords": [
+      "blåmejsen",
+      "rødhals",
+      "skade"
+     ],
+     "newWords": [
+      "fugle",
+      "synger"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-fugleomvinteren",
+      "color": null,
+      "talk": "miniboeger-k631-fugleomvinteren"
+     },
+     "cover": null
+    },
+    {
+     "id": "skildpadden-i-klassen",
+     "title": "Skildpadden i klassen",
+     "pictureWords": [
+      "skildpadde",
+      "salat",
+      "døren"
+     ],
+     "newWords": [
+      "tager"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-skildpaddeniklassen",
+      "color": null,
+      "talk": "miniboeger-k631-skildpaddeniklassen"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "tortoise"
+     }
+    },
+    {
+     "id": "orme-i-et-glas",
+     "title": "Orme i et glas",
+     "pictureWords": [
+      "spade",
+      "glas",
+      "orm"
+     ],
+     "newWords": [
+      "ind",
+      "jord",
+      "uge"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-ormeietglas",
+      "color": null,
+      "talk": "miniboeger-k631-ormeietglas"
+     },
+     "cover": null
+    },
+    {
+     "id": "hunden-skal-i-bad",
+     "title": "Hunden skal i bad",
+     "pictureWords": [
+      "badekarret",
+      "hunden",
+      "bruseren"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-hundenskalibad",
+      "color": null,
+      "talk": "miniboeger-k631-hundenskalibad"
+     },
+     "cover": null
+    },
+    {
+     "id": "forste-skoledag",
+     "title": "Første skoledag",
+     "pictureWords": [
+      "taske",
+      "lærer",
+      "pyjamas"
+     ],
+     "newWords": [
+      "skoledag",
+      "morgen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-forsteskoledag",
+      "color": "miniboeger-k630-forsteskoledag",
+      "talk": "miniboeger-k631-forsteskoledag"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "backpack"
+     }
+    },
+    {
+     "id": "morfars-vaerksted",
+     "title": "Morfars værksted",
+     "pictureWords": [
+      "stol",
+      "skruetrækker",
+      "bamse"
+     ],
+     "newWords": [
+      "værksted"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-morfarsvaerksted",
+      "color": "miniboeger-k630-morfarsvaerksted",
+      "talk": "miniboeger-k631-morfarsvaerksted"
+     },
+     "cover": {
+      "theme": "tools",
+      "noun": "screwdriver"
+     }
+    },
+    {
+     "id": "pa-loppemarked",
+     "title": "På loppemarked",
+     "pictureWords": [
+      "bod",
+      "bold",
+      "pung",
+      "bog"
+     ],
+     "newWords": [
+      "loppemarked",
+      "sælger",
+      "pungen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-paloppemarked",
+      "color": null,
+      "talk": "miniboeger-k631-paloppemarked"
+     },
+     "cover": null
+    },
+    {
+     "id": "edderkoppens-net",
+     "title": "Edderkoppens net",
+     "pictureWords": [
+      "edderkoppen",
+      "myg"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-edderkoppensnet",
+      "color": null,
+      "talk": "miniboeger-k631-edderkoppensnet"
+     },
+     "cover": null
+    },
+    {
+     "id": "med-faergen-til-oen",
+     "title": "Med færgen til øen",
+     "pictureWords": [
+      "færgen",
+      "fyrtårn",
+      "cykel"
+     ],
+     "newWords": [
+      "ingen"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-medfaergentiloen",
+      "color": "miniboeger-k630-medfaergentiloen",
+      "talk": "miniboeger-k631-medfaergentiloen"
+     },
+     "cover": null
+    },
+    {
+     "id": "nar-det-tordner",
+     "title": "Når det tordner",
+     "pictureWords": [
+      "vinduet",
+      "katten",
+      "bog"
+     ],
+     "newWords": [
+      "tordner",
+      "bange",
+      "rolig"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-nardettordner",
+      "color": null,
+      "talk": "miniboeger-k631-nardettordner"
+     },
+     "cover": null
+    },
+    {
+     "id": "froen-ved-soen",
+     "title": "Frøen ved søen",
+     "pictureWords": [
+      "frøen",
+      "guldsmed",
+      "åkande"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "miniboeger-k629-froenvedsoen",
+      "color": null,
+      "talk": "miniboeger-k631-froenvedsoen"
+     },
+     "cover": null
+    },
+    {
+     "id": "klassens-hons",
+     "title": "Klassens høns",
+     "pictureWords": [
+      "høns",
+      "æg",
+      "kylling"
+     ],
+     "newWords": [
+      "hvide",
+      "uger"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-klassenshons",
+      "color": null,
+      "talk": "miniboeger-k631-klassenshons"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "chicken"
+     }
+    },
+    {
+     "id": "hop-ind-i-det-nye-ar",
+     "title": "Hop ind i det nye år",
+     "pictureWords": [
+      "hat",
+      "stol",
+      "nytår"
+     ],
+     "newWords": [
+      "ind",
+      "tolv"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hopindidetnyear",
+      "color": null,
+      "talk": "miniboeger-k631-hopindidetnyear"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "party_hat"
+     }
+    },
+    {
+     "id": "vi-flytter",
+     "title": "Vi flytter",
+     "pictureWords": [
+      "lastbil",
+      "kasse",
+      "bamse"
+     ],
+     "newWords": [
+      "hvilken"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-viflytter",
+      "color": null,
+      "talk": "miniboeger-k631-viflytter"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "truck"
+     }
+    },
+    {
+     "id": "vi-fanger-krabber",
+     "title": "Vi fanger krabber",
+     "pictureWords": [
+      "musling",
+      "krabbe",
+      "spanden"
+     ],
+     "newWords": [
+      "fanger",
+      "binder"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-vifangerkrabber",
+      "color": null,
+      "talk": "miniboeger-k631-vifangerkrabber"
+     },
+     "cover": null
+    },
+    {
+     "id": "bladene-falder",
+     "title": "Bladene falder",
+     "pictureWords": [
+      "blad",
+      "rive",
+      "blade"
+     ],
+     "newWords": [
+      "falder",
+      "bunke"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-bladenefalder",
+      "color": null,
+      "talk": "miniboeger-k631-bladenefalder"
+     },
+     "cover": null
+    },
+    {
+     "id": "den-nye-i-klassen",
+     "title": "Den nye i klassen",
+     "pictureWords": [
+      "William",
+      "skriver",
+      "fly"
+     ],
+     "newWords": [
+      "folder",
+      "lander"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-dennyeiklassen",
+      "color": null,
+      "talk": "miniboeger-k631-dennyeiklassen"
+     },
+     "cover": null
+    },
+    {
+     "id": "hvad-banker",
+     "title": "Hvad banker?",
+     "pictureWords": [
+      "løber",
+      "hjerte",
+      "vand"
+     ],
+     "newWords": [
+      "banker",
+      "roligt"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-hvadbanker",
+      "color": null,
+      "talk": "miniboeger-k631-hvadbanker"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "running"
+     }
+    },
+    {
+     "id": "nattens-dyr",
+     "title": "Nattens dyr",
+     "pictureWords": [
+      "uglen",
+      "flagermusen",
+      "seng"
+     ],
+     "newWords": [
+      "vågner",
+      "myg",
+      "vågne"
+     ],
+     "pages": {
+      "book": "miniboeger-k629-nattensdyr",
+      "color": "miniboeger-k630-nattensdyr",
+      "talk": "miniboeger-k631-nattensdyr"
      },
      "cover": null
     }

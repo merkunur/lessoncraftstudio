@@ -1,0 +1,515 @@
+{
+ "$comment": "Classe seconda, storia, geografia, educazione civica, emozioni e convivenza: the Italian year authored 2026-12-28 on Indicazioni nazionali 2012 and Linee guida educazione civica 2024. See docs/daily-teaching-system/year/YEAR-ADAPT.it.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines it/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "it2-soc-classe",
+   "slug": "classe-regole-amicizia-seconda",
+   "title": "La nostra classe: patti, voti, amicizia",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Regole e amicizia in classe seconda: schede e UDA",
+   "metaDescription": "Convivenza in classe seconda: {L} lezioni di educazione civica in {W} settimane su patto di classe, voto a maggioranza, emozioni degli altri, amicizia e aiuto.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:class-agreement",
+     "types": [
+      "G2-614"
+     ],
+     "title": "Il patto della nostra classe",
+     "line": "CIV.3.1 CIV.1.3 CIV.1.2"
+    },
+    {
+     "point": "2:majority-decides-vote",
+     "types": [
+      "G2-747"
+     ],
+     "title": "Votiamo: decide la maggioranza, e gli altri?",
+     "line": "CIV.3.1 CIV.3.2"
+    },
+    {
+     "point": "2:reading-feelings-clues",
+     "types": [
+      "G2-809"
+     ],
+     "title": "Leggo le emozioni degli altri",
+     "line": "CIV.1.8 CIV.1.5"
+    },
+    {
+     "point": "2:in-your-shoes",
+     "types": [
+      "G2-082"
+     ],
+     "title": "Al tuo posto mi sentirei…",
+     "line": "CIV.1.8 CIV.1.6"
+    },
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "title": "Che cosa fa un buon amico?",
+     "line": "CIV.1.5 CIV.1.6"
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "title": "Fare la spia o chiedere aiuto?",
+     "line": "CIV.1.6 CIV.3.3"
+    }
+   ]
+  },
+  {
+   "id": "it2-soc-carte",
+   "slug": "mappe-paesaggi-classe-seconda",
+   "title": "Mappe, punti cardinali e paesaggi",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Geografia in classe seconda: mappe e paesaggi",
+   "metaDescription": "Geografia in classe seconda: {L} lezioni in {W} settimane su mappa mentale, legenda, punti cardinali, paesaggi d’Italia e fiume dalla sorgente alla foce.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:my-mental-map",
+     "types": [
+      "G2-034"
+     ],
+     "title": "La mappa che ho in testa",
+     "line": "GEO.3.1 GEO.3.4 GEO.T1"
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ],
+     "title": "Una mappa con legenda e percorso",
+     "line": "GEO.3.3 GEO.3.2 GEO.T2"
+    },
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-369",
+      "G2-371"
+     ],
+     "title": "I punti cardinali e la rosa dei venti",
+     "line": "GEO.T1 GEO.3.1"
+    },
+    {
+     "point": "2:landscapes-of-italy",
+     "needs": "it-social-10",
+     "title": "Paesaggi d’Italia: come li riconosco?",
+     "line": "GEO.T4 GEO.3.5 GEO.T3"
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "types": [
+      "G2-753"
+     ],
+     "title": "Leggo un paesaggio: vicino, in mezzo, lontano",
+     "line": "GEO.3.5 GEO.T4"
+    },
+    {
+     "point": "2:river-or-tributary",
+     "types": [
+      "G2-096"
+     ],
+     "title": "Il Po, dalla sorgente alla foce",
+     "line": "GEO.T3 SCI.3.6 GEO.3.5"
+    },
+    {
+     "point": "2:places-change",
+     "types": [
+      "G2-618"
+     ],
+     "title": "Come è cambiato un luogo",
+     "line": "GEO.3.6 GEO.3.7 CIV.5.6"
+    },
+    {
+     "point": "2:people-change-the-land",
+     "types": [
+      "G2-886"
+     ],
+     "title": "Siepe, strada, lampione: effetti buoni e cattivi",
+     "line": "GEO.3.7 GEO.3.6 CIV.5.6"
+    }
+   ]
+  },
+  {
+   "id": "it2-soc-tempo",
+   "slug": "linea-del-tempo-fonti-seconda",
+   "title": "La linea del tempo e le fonti",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Linea del tempo e fonti in classe seconda: schede",
+   "metaDescription": "Storia in classe seconda: {L} lezioni in {W} settimane su passato vicino e lontano, linea del tempo, foto antiche, due racconti dello stesso fatto e scavo a strati.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:past-present-future",
+     "types": [
+      "G2-911"
+     ],
+     "title": "Ieri, tanto tempo fa, tantissimo tempo fa",
+     "line": "STO.3.4"
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-912"
+     ],
+     "title": "Leggo e completo una linea del tempo",
+     "line": "STO.3.5 STO.3.7"
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "title": "Una vecchia foto: vedo, penso, mi chiedo",
+     "line": "STO.3.2 STO.3.1"
+    },
+    {
+     "point": "2:two-accounts",
+     "types": [
+      "G2-624"
+     ],
+     "title": "Due racconti dello stesso giorno",
+     "line": "STO.3.2 STO.3.10 STO.T2"
+    },
+    {
+     "point": "2:dig-layer-by-layer",
+     "types": [
+      "G2-092"
+     ],
+     "title": "Lo scavo: più è profondo, più è antico",
+     "line": "STO.3.2 STO.3.1"
+    },
+    {
+     "point": "2:my-school-memory-book",
+     "types": [
+      "G2-417"
+     ],
+     "title": "Il mio libro dei ricordi di scuola",
+     "line": "STO.3.3 STO.3.9 STO.3.1"
+    },
+    {
+     "point": "2:local-church-long-ago",
+     "types": [
+      "G2-752"
+     ],
+     "title": "La pieve racconta: un edificio antico",
+     "line": "STO.3.1 STO.T1 CIV.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it2-soc-una-volta",
+   "slug": "vita-di-una-volta-classe-seconda",
+   "title": "Una volta e oggi: casa, scuola, denaro",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Ieri e oggi in classe seconda: storia, schede e UDA",
+   "metaDescription": "Una volta e oggi in classe seconda: {L} lezioni di storia in {W} settimane su telefono e trasporti, casa degli anni Sessanta, scuola per tutti, castelli e denaro.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ],
+     "title": "Telefoni, treni e giochi: ieri e oggi",
+     "line": "STO.3.8 STO.3.4"
+    },
+    {
+     "point": "2:home-in-the-1960s",
+     "types": [
+      "G2-139"
+     ],
+     "title": "Una casa degli anni Sessanta",
+     "line": "STO.3.8 STO.3.1"
+    },
+    {
+     "point": "2:school-hundred-years-ago",
+     "types": [
+      "G2-033"
+     ],
+     "title": "La scuola diventa per tutti",
+     "line": "STO.3.8 STO.3.4 CIV.2.8"
+    },
+    {
+     "point": "2:famous-buildings",
+     "types": [
+      "G2-901"
+     ],
+     "title": "Castello, mura, mulino: a che cosa servivano?",
+     "line": "STO.3.2 STO.T1 CIV.7.1"
+    },
+    {
+     "point": "2:money-then-now",
+     "types": [
+      "G2-754"
+     ],
+     "title": "A che cosa serve il denaro?",
+     "line": "CIV.8.4 CIV.8.1 STO.3.7"
+    }
+   ]
+  },
+  {
+   "id": "it2-soc-italia",
+   "slug": "nascita-italia-inno-classe-seconda",
+   "title": "Come è nata l’Italia: storie di coraggio",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Come è nata l’Italia: storia in classe seconda",
+   "metaDescription": "Come è nata l’Italia in classe seconda: {L} lezioni in {W} settimane su Risorgimento, inno, i ragazzi di Milano, una staffetta partigiana e grandi del passato.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:figures-of-history",
+     "types": [
+      "G2-089"
+     ],
+     "title": "Due grandi del passato: Colombo e Levi-Montalcini",
+     "line": "STO.3.6 STO.3.7 SCI.T9"
+    },
+    {
+     "point": "2:birth-of-italy-1861",
+     "needs": "it-social-11",
+     "title": "Come è nata l’Italia: 1861",
+     "line": "STO.3.6 STO.3.7 CIV.2.3"
+    },
+    {
+     "point": "2:anthem-of-italy",
+     "needs": "it-social-12",
+     "title": "Il Canto degli Italiani",
+     "line": "CIV.2.3 CIV.2.4 STO.3.6"
+    },
+    {
+     "point": "2:five-days-of-milan-1848",
+     "needs": "it-social-13",
+     "title": "I ragazzi delle Cinque Giornate di Milano",
+     "line": "STO.3.6 STO.3.3"
+    },
+    {
+     "point": "2:tina-anselmi-25-april",
+     "needs": "it-social-14",
+     "title": "Una ragazza coraggiosa: il 25 aprile",
+     "line": "STO.3.6 CIV.1.1"
+    },
+    {
+     "point": "1:flag-and-national-symbols",
+     "types": [
+      "G2-083"
+     ],
+     "title": "Stella, ruota, ulivo, quercia: l’emblema",
+     "line": "CIV.2.3 CIV.2.4"
+    }
+   ]
+  },
+  {
+   "id": "it2-soc-sicurezza",
+   "slug": "sicurezza-strada-casa-classe-seconda",
+   "title": "Sicuri in strada, a casa, a scuola",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Sicurezza in classe seconda: strada, fuoco, terremoto",
+   "metaDescription": "Sicurezza in classe seconda: {L} lezioni in {W} settimane su segnali, autobus, bici e monopattino, chiamata al 112, prova di evacuazione, fuoco e terremoto.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:road-signs",
+     "types": [
+      "G2-360",
+      "G2-361"
+     ],
+     "title": "Pericolo, divieto, obbligo: i segnali",
+     "line": "CIV.3.4"
+    },
+    {
+     "point": "2:safe-by-bus",
+     "types": [
+      "G2-680"
+     ],
+     "title": "Sicuri in auto e in autobus",
+     "line": "CIV.3.4 CIV.3.3"
+    },
+    {
+     "point": "2:cycling-first-rules",
+     "types": [
+      "G2-117"
+     ],
+     "title": "In bici e sul monopattino dei piccoli",
+     "line": "CIV.3.4 CIV.3.3"
+    },
+    {
+     "point": "2:emergency-call",
+     "types": [
+      "G2-686"
+     ],
+     "title": "Chiamo il 112: che cosa dico?",
+     "line": "CIV.3.3 CIV.1.8 CIV.6.1"
+    },
+    {
+     "point": "2:fire-protection-school",
+     "types": [
+      "G2-685"
+     ],
+     "title": "Prova di evacuazione a scuola",
+     "line": "CIV.3.3 CIV.6.1"
+    },
+    {
+     "point": "2:fire-useful-dangerous",
+     "types": [
+      "G2-684"
+     ],
+     "title": "Il fuoco: utile e pericoloso",
+     "line": "CIV.3.3 CIV.4.1 TEC.T1"
+    },
+    {
+     "point": "2:disaster-ready",
+     "types": [
+      "G2-619"
+     ],
+     "title": "Se la terra trema: che cosa faccio",
+     "line": "CIV.6.1 GEO.3.7 SCI.3.7"
+    }
+   ]
+  },
+  {
+   "id": "it2-soc-lavoro",
+   "slug": "lavori-comune-servizi-seconda",
+   "title": "Il Comune, i servizi e il lavoro",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Il Comune e il lavoro in classe seconda: schede",
+   "metaDescription": "Il Comune e il lavoro in classe seconda: {L} lezioni di educazione civica in {W} settimane su sindaco e Giunta, servizi, leggi, chi produce e pubblicità.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:mayor-governor-president",
+     "types": [
+      "G2-822"
+     ],
+     "title": "Comune, Regione, Stato: chi decide che cosa?",
+     "line": "CIV.2.1 CIV.2.2"
+    },
+    {
+     "point": "2:government-services",
+     "types": [
+      "G2-617"
+     ],
+     "title": "Che cosa fa il Comune per noi",
+     "line": "CIV.2.1 CIV.5.3"
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "types": [
+      "G2-757"
+     ],
+     "title": "Un giorno in municipio",
+     "line": "CIV.5.3 CIV.5.4 CIV.2.1"
+    },
+    {
+     "point": "2:community-laws",
+     "types": [
+      "G2-615"
+     ],
+     "title": "Regole e leggi nel nostro Comune",
+     "line": "CIV.9.3 CIV.3.1 CIV.1.3"
+    },
+    {
+     "point": "2:producers-consumers",
+     "types": [
+      "G2-835"
+     ],
+     "title": "Chi produce, chi compra?",
+     "line": "CIV.5.3 CIV.8.1 CIV.5.5 CIV.5.4"
+    },
+    {
+     "point": "2:ad-detective",
+     "types": [
+      "G2-677"
+     ],
+     "title": "Il detective della pubblicità",
+     "line": "CIV.10.1 CIV.8.1 TEC.T4"
+    }
+   ]
+  },
+  {
+   "id": "it2-soc-costituzione",
+   "slug": "costituzione-rete-classe-seconda",
+   "title": "Costituzione, rispetto e rete",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "La Costituzione in classe seconda: schede e UDA",
+   "metaDescription": "La Costituzione in classe seconda: {L} lezioni in {W} settimane su articoli spiegati ai bambini, 2 giugno, messaggi digitali, dati personali e adulti di fiducia.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:constitution-for-children",
+     "needs": "it-social-15",
+     "title": "La Costituzione per noi: quattro articoli",
+     "line": "CIV.1.1 CIV.1.2"
+    },
+    {
+     "point": "2:republic-day-2-june",
+     "needs": "it-social-16",
+     "title": "2 giugno: è nata la Repubblica",
+     "line": "CIV.2.2 CIV.2.4 STO.3.6"
+    },
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "title": "Diversi e uguali: che cosa faccio davanti a un’ingiustizia?",
+     "line": "CIV.1.5 CIV.3.2 CIV.1.6"
+    },
+    {
+     "point": "2:choose-the-medium",
+     "needs": "it-social-17",
+     "title": "Scrivo, telefono o mando una voce?",
+     "line": "CIV.11.1 CIV.11.2 TEC.T5"
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ],
+     "title": "Quello che tengo per me in rete",
+     "line": "CIV.12.1 CIV.12.2 CIV.11.2"
+    },
+    {
+     "point": "2:strangers-and-unsafe-situations",
+     "types": [
+      "G2-813"
+     ],
+     "title": "Una situazione strana: che cosa faccio?",
+     "line": "CIV.3.3 CIV.12.2"
+    },
+    {
+     "point": "2:my-two-trusted-adults",
+     "types": [
+      "G2-815"
+     ],
+     "title": "I miei adulti di fiducia",
+     "line": "CIV.3.3 CIV.12.2 CIV.4.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "it2-soc-classe",
+   "it2-soc-carte",
+   "it2-soc-tempo",
+   "it2-soc-una-volta",
+   "it2-soc-italia",
+   "it2-soc-sicurezza",
+   "it2-soc-lavoro",
+   "it2-soc-costituzione"
+  ]
+ }
+}

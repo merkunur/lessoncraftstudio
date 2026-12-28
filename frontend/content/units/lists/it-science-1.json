@@ -1,0 +1,595 @@
+{
+ "$comment": "Classe prima, scienze, tecnologia, corpo e salute, sicurezza: the Italian year authored 2026-12-28 on Indicazioni nazionali 2025 and Linee guida educazione civica 2024. See docs/daily-teaching-system/year/YEAR-ADAPT.it.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines it/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "it1-sci-autunno",
+   "slug": "autunno-classe-prima-scienze",
+   "title": "Autunno: alberi, foglie e tracce",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Autunno in classe prima: scienze, UDA e schede",
+   "metaDescription": "L’autunno in classe prima: {L} lezioni di scienze in {W} settimane su parti dell’albero, foglie e frutti, funghi, tracce di animali e uccelli che partono.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:tree-parts",
+     "types": [
+      "G1-754"
+     ],
+     "title": "L’albero: le sue parti, latifoglia o conifera",
+     "line": "SCI25.1 SCI25.11"
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "types": [
+      "G1-764"
+     ],
+     "title": "A ogni albero la sua foglia e il suo frutto",
+     "line": "SCI25.1"
+    },
+    {
+     "point": "1:mushrooms-look-never-taste",
+     "types": [
+      "G1-769"
+     ],
+     "title": "I funghi del bosco",
+     "line": "SCI25.1 CIV.3.3"
+    },
+    {
+     "point": "1:same-spot-four-seasons",
+     "types": [
+      "G1-011"
+     ],
+     "title": "Il nostro angolo di natura nelle quattro stagioni",
+     "line": "SCI25.2 SCI25.1 CIV.1.7"
+    },
+    {
+     "point": "1:animal-tracks",
+     "types": [
+      "G1-772"
+     ],
+     "title": "Chi è passato di qui? Le tracce degli animali",
+     "line": "SCI25.1 SCI25.11"
+    },
+    {
+     "point": "1:migrating-birds",
+     "types": [
+      "G1-952"
+     ],
+     "title": "Chi parte e chi resta? La rondine e il pettirosso",
+     "line": "SCI25.11 SCI25.2"
+    }
+   ]
+  },
+  {
+   "id": "it1-sci-corpo",
+   "slug": "corpo-e-sensi-classe-prima",
+   "title": "Il corpo e i cinque sensi",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Il corpo umano e i 5 sensi in classe prima: schede",
+   "metaDescription": "Il corpo e i cinque sensi in classe prima: {L} lezioni in {W} settimane per dare un nome alle parti del corpo, provare i sensi e capire i segnali del corpo.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:body-parts",
+     "types": [
+      "G1-356"
+     ],
+     "title": "Le parti del mio corpo",
+     "line": "SCI25.13.1"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-357",
+      "G1-358",
+      "G1-359"
+     ],
+     "title": "I cinque sensi: quale uso?",
+     "line": "SCI25.13.2"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-360",
+      "G1-361"
+     ],
+     "title": "Gli organi di senso: occhi, orecchie, naso, lingua, pelle",
+     "line": "SCI25.13.2"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-770"
+     ],
+     "title": "Prove con i sensi: annuso, tocco, ascolto",
+     "line": "SCI25.13.2 SCI25.C1"
+    },
+    {
+     "point": "1:joints-and-bones",
+     "types": [
+      "G1-065"
+     ],
+     "title": "Dove mi piego: le articolazioni e qualche osso",
+     "line": "SCI25.13.1"
+    },
+    {
+     "point": "1:signals-of-my-body",
+     "needs": "it-science-2",
+     "title": "Che cosa mi dice il mio corpo",
+     "line": "SCI25.12 CIV.4.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-sci-materiali",
+   "slug": "oggetti-e-materiali-classe-prima",
+   "title": "Oggetti e materiali: provo e scopro",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Oggetti e materiali in classe prima: schede e UDA",
+   "metaDescription": "Oggetti e materiali in classe prima: {L} lezioni in {W} settimane per ordinare, provare, prevedere che cosa galleggia, seguire la lana e riparare.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:i-wonder-i-find-out",
+     "types": [
+      "G1-971"
+     ],
+     "title": "Mi chiedo, provo, racconto",
+     "line": "SCI25.C1"
+    },
+    {
+     "point": "1:sort-by-property",
+     "types": [
+      "G1-898"
+     ],
+     "title": "Metto in ordine: forma, colore, superficie",
+     "line": "SCI25.4"
+    },
+    {
+     "point": "1:materials-recycling",
+     "types": [
+      "G1-364",
+      "G1-365"
+     ],
+     "title": "Di che cosa è fatto? E dove lo butto?",
+     "line": "SCI25.4 SCI25.15"
+    },
+    {
+     "point": "1:sink-float",
+     "types": [
+      "G1-399",
+      "G1-204",
+      "G1-408"
+     ],
+     "title": "Galleggia o affonda?",
+     "line": "SCI25.4 SCI25.C1"
+    },
+    {
+     "point": "1:hinge-lock-zipper",
+     "types": [
+      "G1-013"
+     ],
+     "title": "Come si apre? Cerniera, serratura, bottone",
+     "line": "TEC25.1 TEC25.C1"
+    },
+    {
+     "point": "1:raw-material-to-object",
+     "types": [
+      "G1-077"
+     ],
+     "title": "Dalla lana al maglione, dall’argilla al vaso",
+     "line": "TEC25.2 STO25.S6"
+    },
+    {
+     "point": "1:design-a-raft",
+     "types": [
+      "G1-642"
+     ],
+     "title": "Progetto una zattera",
+     "line": "TEC25.3 TEC25.5"
+    },
+    {
+     "point": "1:repair-school-things",
+     "needs": "it-science-3",
+     "title": "Riparo e decoro le mie cose di scuola",
+     "line": "TEC25.6 CIV.5.7 CIV.1.7"
+    }
+   ]
+  },
+  {
+   "id": "it1-sci-inverno",
+   "slug": "tempo-e-inverno-classe-prima",
+   "title": "Il tempo che fa e l’inverno",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Il tempo atmosferico in classe prima: schede e UDA",
+   "metaDescription": "Il tempo che fa in classe prima: {L} lezioni di scienze in {W} settimane su simboli del tempo, temperatura misurata, ore di luce e uccelli in inverno.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:weather",
+     "types": [
+      "G1-362",
+      "G1-363"
+     ],
+     "title": "Le parole del tempo che fa",
+     "line": "SCI25.2"
+    },
+    {
+     "point": "1:weather-through-the-seasons",
+     "types": [
+      "G1-162"
+     ],
+     "title": "Il tempo in un anno",
+     "line": "SCI25.2"
+    },
+    {
+     "point": "1:temperature-log",
+     "types": [
+      "G1-073"
+     ],
+     "title": "Misuro la temperatura: in classe e in cortile",
+     "line": "TEC25.4 SCI25.2"
+    },
+    {
+     "point": "1:daylight-hours",
+     "types": [
+      "G1-637"
+     ],
+     "title": "Quanto è lungo il giorno?",
+     "line": "SCI25.2"
+    },
+    {
+     "point": "1:winter-birds",
+     "types": [
+      "G1-957"
+     ],
+     "title": "Alla mangiatoia: li riconosco e li conto",
+     "line": "SCI25.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-sci-luce-suono",
+   "slug": "luce-ombre-e-suoni-classe-prima",
+   "title": "Luce, ombre e suoni",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Luce, ombre e suoni in classe prima: esperimenti",
+   "metaDescription": "Luce, ombre e suoni in classe prima: {L} lezioni con esperimenti in {W} settimane su che cosa fa luce, ombre del sole, vibrazioni e telefono con i bicchieri.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:see-with-light",
+     "types": [
+      "G1-629"
+     ],
+     "title": "Senza luce non vedo: la scatola buia",
+     "line": "SCI25.10"
+    },
+    {
+     "point": "1:light-through-materials",
+     "types": [
+      "G1-630"
+     ],
+     "title": "La luce passa oppure no",
+     "line": "SCI25.4"
+    },
+    {
+     "point": "1:shadows-near-far",
+     "types": [
+      "G2-689"
+     ],
+     "title": "Come nasce un’ombra",
+     "line": "SCI25.10"
+    },
+    {
+     "point": "1:shadow-through-day",
+     "types": [
+      "G1-634"
+     ],
+     "title": "La mia ombra durante la giornata",
+     "line": "SCI25.3 SCI25.2"
+    },
+    {
+     "point": "1:sun-earth-moon",
+     "types": [
+      "G1-378",
+      "G1-391"
+     ],
+     "title": "Sole, Terra e Luna",
+     "line": "SCI25.3"
+    },
+    {
+     "point": "1:vibrations-make-sound",
+     "types": [
+      "G1-626"
+     ],
+     "title": "Che cosa trema quando sento un suono?",
+     "line": "SCI25.9"
+    },
+    {
+     "point": "1:cup-telephone",
+     "types": [
+      "G1-628"
+     ],
+     "title": "Il telefono con i bicchieri",
+     "line": "SCI25.9 TEC25.3"
+    }
+   ]
+  },
+  {
+   "id": "it1-sci-animali",
+   "slug": "animali-viventi-classe-prima",
+   "title": "Viventi e animali: come vivono",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Viventi e animali in classe prima: schede e UDA",
+   "metaDescription": "Viventi e animali in classe prima: {L} lezioni in {W} settimane su viventi e non viventi, classi di animali, ambienti, cibo, genitori e piccoli, cane e gatto.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:living-nonliving-or-made-by-living",
+     "types": [
+      "G1-072"
+     ],
+     "title": "Vivente, non vivente o fatto da un vivente?",
+     "line": "SCI25.11 SCI25.1"
+    },
+    {
+     "point": "1:animal-classes-coverings",
+     "types": [
+      "G1-201",
+      "G1-205"
+     ],
+     "title": "Pelo, piume, squame: classifico gli animali",
+     "line": "SCI25.1 SCI25.11"
+    },
+    {
+     "point": "1:habitats-needs",
+     "types": [
+      "G1-202",
+      "G1-398",
+      "G1-406"
+     ],
+     "title": "Dove vivono gli animali?",
+     "line": "SCI25.11"
+    },
+    {
+     "point": "1:habitats-needs",
+     "types": [
+      "G1-206",
+      "G1-407"
+     ],
+     "title": "Che cosa mangiano e di che cosa hanno bisogno?",
+     "line": "SCI25.11"
+    },
+    {
+     "point": "1:animal-parents",
+     "types": [
+      "G1-638"
+     ],
+     "title": "I genitori si prendono cura dei piccoli",
+     "line": "SCI25.11"
+    },
+    {
+     "point": "1:pet-care",
+     "types": [
+      "G1-761"
+     ],
+     "title": "Mi prendo cura di un animale ogni giorno",
+     "line": "CIV.1.7"
+    },
+    {
+     "point": "1:dog-cat-body-language",
+     "types": [
+      "G1-768"
+     ],
+     "title": "Che cosa mi dicono il cane e il gatto?",
+     "line": "SCI25.11 CIV.3.3"
+    },
+    {
+     "point": "1:terrarium-living-nonliving",
+     "types": [
+      "G1-876"
+     ],
+     "title": "Nel terrario delle lumache",
+     "line": "SCI25.C2"
+    }
+   ]
+  },
+  {
+   "id": "it1-sci-primavera",
+   "slug": "primavera-e-piante-classe-prima",
+   "title": "Primavera: semi, piante e cicli di vita",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Le piante in classe prima: schede e UDA",
+   "metaDescription": "Primavera e piante in classe prima: {L} lezioni in {W} settimane su parti della pianta, semina a scuola, fiori, cicli di vita e disegno dal vero.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:plant-parts",
+     "types": [
+      "G1-376"
+     ],
+     "title": "Le parti della pianta",
+     "line": "SCI25.11"
+    },
+    {
+     "point": "1:sow-and-plant",
+     "types": [
+      "G1-955"
+     ],
+     "title": "Semino nell’orto della scuola",
+     "line": "SCI25.11 TEC25.3"
+    },
+    {
+     "point": "1:spring-flowers",
+     "types": [
+      "G1-765"
+     ],
+     "title": "I primi fiori della primavera",
+     "line": "SCI25.1 SCI25.2"
+    },
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-388",
+      "G1-389",
+      "G1-377"
+     ],
+     "title": "Cicli di vita: pianta, rana, farfalla",
+     "line": "SCI25.11"
+    },
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-203",
+      "G1-390"
+     ],
+     "title": "Che cosa viene dopo? Gallina, farfalla, coccinella",
+     "line": "SCI25.11"
+    },
+    {
+     "point": "1:draw-what-you-observe",
+     "types": [
+      "G2-076"
+     ],
+     "title": "Disegno dal vero: la mia piantina di fagiolo",
+     "line": "SCI25.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-sci-salute",
+   "slug": "salute-e-cibo-classe-prima",
+   "title": "Sto bene: denti, cibo, riposo, medicine",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Igiene e alimentazione in classe prima: schede",
+   "metaDescription": "Salute in classe prima: {L} lezioni in {W} settimane su denti, germi, gruppi di alimenti, merenda, medicine solo dai grandi e un compagno con allergia.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:healthy-habits",
+     "types": [
+      "G1-752",
+      "G1-403"
+     ],
+     "title": "Mi lavo bene i denti",
+     "line": "CIV.4.1 SCI25.14"
+    },
+    {
+     "point": "1:healthy-habits",
+     "types": [
+      "G1-404",
+      "G1-405"
+     ],
+     "title": "Stop ai germi: la mia settimana",
+     "line": "CIV.4.1 SCI25.14"
+    },
+    {
+     "point": "1:food-groups",
+     "types": [
+      "G1-207"
+     ],
+     "title": "I gruppi di alimenti",
+     "line": "SCI25.14"
+    },
+    {
+     "point": "1:healthy-lunchbox",
+     "types": [
+      "G1-954"
+     ],
+     "title": "La mia merenda: cambio ogni giorno",
+     "line": "SCI25.14 CIV.4.1"
+    },
+    {
+     "point": "1:medicine-safety",
+     "types": [
+      "G1-841"
+     ],
+     "title": "Medicine: chi me le dà?",
+     "line": "CIV.4.1"
+    },
+    {
+     "point": "1:common-food-allergies",
+     "types": [
+      "G1-834"
+     ],
+     "title": "Il mio compagno ha un’allergia",
+     "line": "CIV.4.1 CIV.1.8"
+    },
+    {
+     "point": "1:daily-rhythm",
+     "types": [
+      "G1-067"
+     ],
+     "title": "Il ritmo della mia giornata: muoversi, pensare, riposare",
+     "line": "STO25.S1 SCI25.14"
+    }
+   ]
+  },
+  {
+   "id": "it1-sci-ambiente",
+   "slug": "terra-acqua-e-ambiente-classe-prima",
+   "title": "Terra, acqua, sassi: li uso e li proteggo",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Terra, acqua e ambiente in classe prima: schede",
+   "metaDescription": "Terra e acqua in classe prima: {L} lezioni in {W} settimane su suolo osservato con la lente, sassi, acqua dalla pozzanghera al mare e cibi dagli animali.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:soil-detectives",
+     "types": [
+      "G1-874"
+     ],
+     "title": "Detective del suolo",
+     "line": "SCI25.1"
+    },
+    {
+     "point": "1:rocks-soil-water-uses",
+     "types": [
+      "G1-875"
+     ],
+     "title": "A che cosa servono sassi, terra e acqua?",
+     "line": "CIV.7.2"
+    },
+    {
+     "point": "1:puddle-to-ocean",
+     "types": [
+      "G1-899"
+     ],
+     "title": "Dalla pozzanghera al mare",
+     "line": "GEO25.7 SCI25.1"
+    },
+    {
+     "point": "1:animal-products",
+     "types": [
+      "G1-751"
+     ],
+     "title": "Latte, uovo, lana, miele: di quale animale?",
+     "line": "SCI25.11 TEC25.2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "it1-sci-autunno",
+   "it1-sci-corpo",
+   "it1-sci-materiali",
+   "it1-sci-inverno",
+   "it1-sci-luce-suono",
+   "it1-sci-animali",
+   "it1-sci-primavera",
+   "it1-sci-salute",
+   "it1-sci-ambiente"
+  ]
+ }
+}

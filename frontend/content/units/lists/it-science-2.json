@@ -1,0 +1,584 @@
+{
+ "$comment": "Classe seconda, scienze, tecnologia, corpo e salute, sicurezza: the Italian year authored 2026-12-28 on Indicazioni nazionali 2012 and Linee guida educazione civica 2024. See docs/daily-teaching-system/year/YEAR-ADAPT.it.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines it/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "it2-sci-autunno",
+   "slug": "bosco-semi-suolo-classe-seconda",
+   "title": "Autunno: semi in viaggio, bosco e suolo",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Autunno in classe seconda: scienze, UDA e schede",
+   "metaDescription": "L’autunno in classe seconda: {L} lezioni di scienze in {W} settimane su semi che viaggiano, tracce nel bosco, foglie che si decompongono e tipi di terreno.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "title": "Il viaggio dei semi",
+     "line": "SCI.3.5 SCI.T5"
+    },
+    {
+     "point": "2:forest-species-hunt",
+     "types": [
+      "G2-742"
+     ],
+     "title": "Caccia alle specie nel bosco o nel parco",
+     "line": "SCI.3.9 SCI.T7"
+    },
+    {
+     "point": "2:animal-signs-in-the-forest",
+     "types": [
+      "G2-017"
+     ],
+     "title": "Chi ha mangiato la pigna?",
+     "line": "SCI.3.9"
+    },
+    {
+     "point": "2:what-rots",
+     "types": [
+      "G2-023"
+     ],
+     "title": "Che cosa si decompone sotto terra?",
+     "line": "SCI.3.7 CIV.5.7"
+    },
+    {
+     "point": "2:three-soils-and-water",
+     "needs": "it-science-4",
+     "title": "Sabbia, argilla, terra dell’orto",
+     "line": "SCI.3.6 SCI.3.2"
+    }
+   ]
+  },
+  {
+   "id": "it2-sci-corpo",
+   "slug": "corpo-salute-classe-seconda",
+   "title": "Dentro il corpo e come lo curo",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Il corpo umano in classe seconda: schede e UDA",
+   "metaDescription": "Il corpo umano in classe seconda: {L} lezioni in {W} settimane su organi, denti da latte, crescita, sensi, sonno, microbi, vaccini e un piatto equilibrato.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:organs-in-my-body",
+     "types": [
+      "G2-018"
+     ],
+     "title": "Cervello, cuore, polmoni, stomaco: dove sono?",
+     "line": "SCI.3.10 SCI.T6"
+    },
+    {
+     "point": "2:milk-teeth-and-adult-teeth",
+     "types": [
+      "G2-064"
+     ],
+     "title": "Denti da latte e denti permanenti",
+     "line": "CIV.4.1 SCI.3.10"
+    },
+    {
+     "point": "2:measure-my-growth",
+     "types": [
+      "G2-063"
+     ],
+     "title": "Quanto sono cresciuto? Mi misuro",
+     "line": "SCI.3.3 SCI.T3"
+    },
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
+     ],
+     "title": "Proteggo i miei sensi",
+     "line": "CIV.4.1 SCI.3.10"
+    },
+    {
+     "point": "2:why-we-sleep",
+     "types": [
+      "G2-019"
+     ],
+     "title": "Perché dormiamo?",
+     "line": "CIV.4.1 CIV.12.3 SCI.3.10"
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "title": "Microbi, mani pulite e vaccini",
+     "line": "CIV.4.1 SCI.T6"
+    },
+    {
+     "point": "2:healthy-habits-why",
+     "types": [
+      "G2-379"
+     ],
+     "title": "Buone abitudini: perché le facciamo?",
+     "line": "CIV.4.1"
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "types": [
+      "G2-803"
+     ],
+     "title": "Che cosa mi dà il cibo?",
+     "line": "CIV.4.1 SCI.T6"
+    }
+   ]
+  },
+  {
+   "id": "it2-sci-acqua",
+   "slug": "acqua-stati-soluzioni-classe-seconda",
+   "title": "Esperimenti con l’acqua",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "L’acqua in classe seconda: esperimenti e schede",
+   "metaDescription": "L’acqua in classe seconda: {L} lezioni con esperimenti in {W} settimane su solidi e liquidi, fusione, evaporazione, soluzioni, filtri e galleggiamento.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:water-is-liquid",
+     "types": [
+      "G2-690"
+     ],
+     "title": "Solido o liquido?",
+     "line": "SCI.3.4 SCI.3.2"
+    },
+    {
+     "point": "2:ice-melt-fastest",
+     "types": [
+      "G2-595"
+     ],
+     "title": "Dove si scioglie prima il ghiaccio?",
+     "line": "SCI.3.4 SCI.T2 SCI.T3"
+    },
+    {
+     "point": "2:melt-freeze-back",
+     "types": [
+      "G2-596"
+     ],
+     "title": "Sciogliere e tornare solido",
+     "line": "SCI.3.4"
+    },
+    {
+     "point": "2:evaporation-diary",
+     "types": [
+      "G2-744"
+     ],
+     "title": "Dove va l’acqua della pozzanghera?",
+     "line": "SCI.3.4 SCI.3.8 SCI.T3 SCI.T4"
+    },
+    {
+     "point": "2:dissolving",
+     "types": [
+      "G2-691"
+     ],
+     "title": "Che cosa si scioglie nell’acqua?",
+     "line": "SCI.3.4 SCI.T8"
+    },
+    {
+     "point": "2:filter-water",
+     "types": [
+      "G2-745"
+     ],
+     "title": "Filtro l’acqua torbida",
+     "line": "SCI.3.4 CIV.7.2"
+    },
+    {
+     "point": "2:water-on-earth",
+     "types": [
+      "G1-074"
+     ],
+     "title": "Pioggia, neve, ghiacciaio, fiume: solida o liquida?",
+     "line": "SCI.3.6"
+    },
+    {
+     "point": "2:sink-float",
+     "types": [
+      "G2-382",
+      "G2-383"
+     ],
+     "title": "La barchetta di plastilina",
+     "line": "SCI.3.4"
+    }
+   ]
+  },
+  {
+   "id": "it2-sci-aria-cielo",
+   "slug": "aria-tempo-cielo-classe-seconda",
+   "title": "Aria, vento, giorno e notte",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Aria, tempo e cielo in classe seconda: schede, UDA",
+   "metaDescription": "Aria e cielo in classe seconda: {L} lezioni in {W} settimane con esperimenti su aria e vento, termometro, segni del tempo, giorno e notte e fasi lunari.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:air-takes-space",
+     "types": [
+      "G2-682"
+     ],
+     "title": "Il mistero del bicchiere capovolto",
+     "line": "SCI.3.4 SCI.T2"
+    },
+    {
+     "point": "2:wind-is-moving-air",
+     "types": [
+      "G2-071"
+     ],
+     "title": "La banderuola: da dove viene il vento?",
+     "line": "SCI.3.8"
+    },
+    {
+     "point": "2:thermometer-celsius",
+     "types": [
+      "G2-902"
+     ],
+     "title": "Leggo il termometro",
+     "line": "SCI.3.3 SCI.T3"
+    },
+    {
+     "point": "2:weather-signs",
+     "types": [
+      "G2-136"
+     ],
+     "title": "Nuvole e proverbi: indovinano il tempo?",
+     "line": "SCI.3.8 SCI.T2 SCI.T3"
+    },
+    {
+     "point": "2:clean-air",
+     "types": [
+      "G2-900"
+     ],
+     "title": "L’aria che respiro",
+     "line": "CIV.5.7 CIV.4.1"
+    },
+    {
+     "point": "2:day-and-night",
+     "types": [
+      "G2-368"
+     ],
+     "title": "Perché ci sono il giorno e la notte?",
+     "line": "SCI.3.8"
+    },
+    {
+     "point": "2:moon-phases",
+     "types": [
+      "G2-367"
+     ],
+     "title": "Le fasi della Luna",
+     "line": "SCI.3.8"
+    }
+   ]
+  },
+  {
+   "id": "it2-sci-costruire",
+   "slug": "costruire-attrezzi-classe-seconda",
+   "title": "Materiali, attrezzi e costruzioni",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Materiali e tecnologia in classe seconda: schede",
+   "metaDescription": "Materiali e tecnologia in classe seconda: {L} lezioni in {W} settimane per descrivere, scegliere il materiale adatto, usare attrezzi e costruire da un disegno.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:describe-materials",
+     "types": [
+      "G2-584"
+     ],
+     "title": "Liscio, ruvido, flessibile: descrivo i materiali",
+     "line": "SCI.3.1 SCI.3.2"
+    },
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "title": "Il materiale giusto per ogni oggetto",
+     "line": "SCI.3.2 TEC.T3"
+    },
+    {
+     "point": "2:tool-safety",
+     "types": [
+      "G2-699"
+     ],
+     "title": "Uso bene gli attrezzi",
+     "line": "CIV.3.3 TEC.T3 SCI.3.1"
+    },
+    {
+     "point": "2:simple-machines",
+     "types": [
+      "G2-746"
+     ],
+     "title": "Leva, ruota e piano inclinato",
+     "line": "SCI.3.4 TEC.T3"
+    },
+    {
+     "point": "2:stable-tower",
+     "types": [
+      "G2-700"
+     ],
+     "title": "Una torre che resta in piedi",
+     "line": "SCI.3.1"
+    },
+    {
+     "point": "2:build-to-plan",
+     "types": [
+      "G2-702"
+     ],
+     "title": "Costruisco seguendo il disegno",
+     "line": "TEC.T6 SCI.3.1"
+    },
+    {
+     "point": "2:rolling-vehicles",
+     "types": [
+      "G2-701"
+     ],
+     "title": "Un veicolo che rotola lontano",
+     "line": "SCI.3.3 SCI.3.4"
+    }
+   ]
+  },
+  {
+   "id": "it2-sci-energia",
+   "slug": "energia-risorse-rifiuti-classe-seconda",
+   "title": "Energia, risorse e rifiuti",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Energia e rifiuti in classe seconda: schede e UDA",
+   "metaDescription": "Energia e rifiuti in classe seconda: {L} lezioni in {W} settimane su corrente e pile, acqua e luce da non sprecare, latte e formaggio e raccolta differenziata.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:with-or-without-electricity",
+     "types": [
+      "G2-072"
+     ],
+     "title": "Con la corrente o senza?",
+     "line": "TEC.T1 TEC.T3"
+    },
+    {
+     "point": "2:battery-or-socket",
+     "types": [
+      "G2-073"
+     ],
+     "title": "Pila o presa?",
+     "line": "CIV.3.3 TEC.T3"
+    },
+    {
+     "point": "2:save-water-energy",
+     "types": [
+      "G2-694"
+     ],
+     "title": "Acqua e luce: non spreco",
+     "line": "CIV.5.7 CIV.7.2 TEC.T2"
+    },
+    {
+     "point": "2:from-milk-to-cheese",
+     "types": [
+      "G2-123"
+     ],
+     "title": "Dal latte al formaggio",
+     "line": "SCI.3.4 TEC.T2"
+    },
+    {
+     "point": "2:materials",
+     "types": [
+      "G2-348"
+     ],
+     "title": "Raccolta differenziata: l’intruso",
+     "line": "SCI.3.2 CIV.5.7"
+    },
+    {
+     "point": "2:avoid-waste",
+     "types": [
+      "G2-693"
+     ],
+     "title": "Una merenda senza rifiuti",
+     "line": "CIV.5.7 SCI.T7"
+    }
+   ]
+  },
+  {
+   "id": "it2-sci-piante",
+   "slug": "piante-insetti-classe-seconda",
+   "title": "Piante e piccoli animali del prato",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Le piante in classe seconda: esperimenti e schede",
+   "metaDescription": "Piante e prato in classe seconda: {L} lezioni in {W} settimane su luce e acqua, parti della pianta e del cibo, impollinazione, erbe e piccoli animali.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:plants-light-water",
+     "types": [
+      "G2-903"
+     ],
+     "title": "Quattro vasi, un esperimento: luce e acqua",
+     "line": "SCI.3.5 SCI.T2 SCI.T3"
+    },
+    {
+     "point": "2:plant-parts",
+     "types": [
+      "G2-363",
+      "G2-364"
+     ],
+     "title": "Parti della pianta: funzioni e cibo",
+     "line": "SCI.3.5 SCI.3.11"
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "title": "L’ape e il fiore",
+     "line": "SCI.3.5"
+    },
+    {
+     "point": "2:meadow-plants",
+     "types": [
+      "G2-696"
+     ],
+     "title": "Tarassaco, trifoglio, papavero: le erbe del prato",
+     "line": "SCI.3.9"
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "types": [
+      "G2-743"
+     ],
+     "title": "Quante zampe? I piccoli animali del prato",
+     "line": "SCI.3.5 SCI.T5"
+    },
+    {
+     "point": "1:feel-nature",
+     "types": [
+      "G2-081"
+     ],
+     "title": "Il mio taccuino del prato: vedo, sento, provo",
+     "line": "GEO.3.4"
+    }
+   ]
+  },
+  {
+   "id": "it2-sci-animali",
+   "slug": "animali-ambienti-classe-seconda",
+   "title": "Animali: sensi, cibo, catene",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Gli animali in classe seconda: schede e UDA",
+   "metaDescription": "Gli animali in classe seconda: {L} lezioni in {W} settimane su metamorfosi, adattamento, sensi, becchi e denti, scelta del porcellino di terra e catene alimentari.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:life-cycles",
+     "types": [
+      "G2-365",
+      "G2-366"
+     ],
+     "title": "Metamorfosi: la farfalla e gli altri",
+     "line": "SCI.3.5"
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G2-380",
+      "G2-381"
+     ],
+     "title": "Animali adatti al loro ambiente",
+     "line": "SCI.3.11 SCI.T5"
+    },
+    {
+     "point": "2:animal-senses",
+     "types": [
+      "G2-067"
+     ],
+     "title": "I sensi degli animali",
+     "line": "SCI.3.11 SCI.T5"
+    },
+    {
+     "point": "2:body-parts-food-water-air",
+     "types": [
+      "G2-857"
+     ],
+     "title": "Becchi, denti e proboscidi: come mangiano",
+     "line": "SCI.3.11 SCI.T5"
+    },
+    {
+     "point": "2:woodlouse-choice",
+     "types": [
+      "G2-066"
+     ],
+     "title": "Asciutto o umido? Il porcellino di terra sceglie",
+     "line": "SCI.3.11 SCI.T2 SCI.T3"
+    },
+    {
+     "point": "2:food-chains",
+     "types": [
+      "G2-698"
+     ],
+     "title": "Chi mangia chi? La catena alimentare",
+     "line": "SCI.3.11"
+    }
+   ]
+  },
+  {
+   "id": "it2-sci-estate",
+   "slug": "estate-sicura-classe-seconda",
+   "title": "Prima dell’estate: sole, acqua, zecche",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Estate sicura in classe seconda: schede e UDA",
+   "metaDescription": "Estate sicura in classe seconda: {L} lezioni in {W} settimane su sole e caldo, comportamenti in acqua, zecche e punture e come fermarsi a pensare prima di agire.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:sun-heat-cold",
+     "types": [
+      "G2-612"
+     ],
+     "title": "Sole forte, caldo e freddo: mi proteggo",
+     "line": "CIV.4.1 SCI.3.10"
+    },
+    {
+     "point": "2:safe-near-water",
+     "types": [
+      "G2-118"
+     ],
+     "title": "In acqua con prudenza",
+     "line": "CIV.3.3 CIV.6.1"
+    },
+    {
+     "point": "2:signs-after-a-bite",
+     "types": [
+      "G2-802"
+     ],
+     "title": "Zecche e punture: controllo e lo dico",
+     "line": "CIV.4.1"
+    },
+    {
+     "point": "2:stop-think-choose",
+     "types": [
+      "G2-611"
+     ],
+     "title": "Mi fermo, penso, scelgo",
+     "line": "CIV.3.3 CIV.4.1"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "it2-sci-autunno",
+   "it2-sci-corpo",
+   "it2-sci-acqua",
+   "it2-sci-aria-cielo",
+   "it2-sci-costruire",
+   "it2-sci-energia",
+   "it2-sci-piante",
+   "it2-sci-animali",
+   "it2-sci-estate"
+  ]
+ }
+}

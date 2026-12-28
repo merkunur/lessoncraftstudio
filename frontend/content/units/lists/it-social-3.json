@@ -1,0 +1,556 @@
+{
+ "$comment": "Classe terza, storia, geografia, educazione civica, emozioni e convivenza: the Italian year authored 2026-12-28 on Indicazioni nazionali 2012 and Linee guida educazione civica 2024. See docs/daily-teaching-system/year/YEAR-ADAPT.it.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines it/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "it3-soc-fonti",
+   "slug": "fonti-storiche-classe-terza",
+   "title": "Come lavora chi studia la storia",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Le fonti storiche in classe terza: schede e UDA",
+   "metaDescription": "Le fonti storiche in classe terza: {L} lezioni in {W} settimane su archeologi e archivisti, tipi di fonte, chi l’ha fatta e perché, secoli e date avanti Cristo.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:museum-and-archive",
+     "types": [
+      "G3-417"
+     ],
+     "title": "Archeologo, storica, archivista: chi fa che cosa?",
+     "line": "STO.3.2 STO.T1 CIV.5.8"
+    },
+    {
+     "point": "3:primary-secondary",
+     "types": [
+      "G3-735"
+     ],
+     "title": "Fonti materiali, scritte, visive, orali",
+     "line": "STO.3.2 STO.3.1"
+    },
+    {
+     "point": "3:who-made-a-source",
+     "types": [
+      "G3-861"
+     ],
+     "title": "Chi ha fatto questa fonte, e perché?",
+     "line": "STO.3.2 STO.3.10 STO.T2"
+    },
+    {
+     "point": "3:timeline-decades",
+     "types": [
+      "G3-733"
+     ],
+     "title": "Anno, decennio, secolo, millennio",
+     "line": "STO.3.5 STO.3.7"
+    },
+    {
+     "point": "3:timeline-thousands-of-years",
+     "types": [
+      "G3-232"
+     ],
+     "title": "Avanti Cristo, dopo Cristo: leggo le date",
+     "line": "STO.3.7 STO.3.5"
+    }
+   ]
+  },
+  {
+   "id": "it3-soc-preistoria",
+   "slug": "preistoria-classe-terza",
+   "title": "La preistoria: dalla pietra ai metalli",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "La preistoria in classe terza: schede e UDA",
+   "metaDescription": "La preistoria in classe terza: {L} lezioni in {W} settimane su primi uomini, nomadi, grotte dipinte, primi contadini, Ötzi, incisioni della Valcamonica e nuraghi.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:first-humans",
+     "types": [
+      "G3-230"
+     ],
+     "title": "I primi uomini: il fuoco e la pietra",
+     "line": "STO.T2 STO.3.8 STO.3.6"
+    },
+    {
+     "point": "3:ice-melts-first-people-north",
+     "types": [
+      "G3-231"
+     ],
+     "title": "Cacciatori, raccoglitori, nomadi",
+     "line": "STO.3.8 STO.T2"
+    },
+    {
+     "point": "3:bronze-age-rock-carvings",
+     "types": [
+      "G3-233"
+     ],
+     "title": "Le grotte dipinte: leggo un’immagine",
+     "line": "STO.3.2 STO.3.9 STO.T1"
+    },
+    {
+     "point": "3:first-farmers",
+     "types": [
+      "G3-131"
+     ],
+     "title": "I primi contadini del Neolitico",
+     "line": "STO.3.8 STO.T2"
+    },
+    {
+     "point": "3:stone-age",
+     "types": [
+      "G3-734"
+     ],
+     "title": "Paleolitico o Neolitico? Confronto",
+     "line": "STO.3.8 STO.3.9 STO.3.7"
+    },
+    {
+     "point": "3:otzi-and-first-metals",
+     "types": [
+      "G3-132"
+     ],
+     "title": "Ötzi, l’uomo venuto dal ghiaccio",
+     "line": "STO.3.2 STO.T1 STO.3.6"
+    },
+    {
+     "point": "3:finnish-rock-paintings",
+     "types": [
+      "G3-188"
+     ],
+     "title": "Le incisioni della Valcamonica",
+     "line": "STO.3.2 STO.3.1 STO.T1 CIV.7.1"
+    },
+    {
+     "point": "3:hunebedden",
+     "types": [
+      "G3-068"
+     ],
+     "title": "I nuraghi: torri di pietra della Sardegna",
+     "line": "STO.3.2 STO.T1 CIV.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it3-soc-civilta",
+   "slug": "scrittura-prime-civilta-terza",
+   "title": "La scrittura e le prime civiltà",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Scrittura e prime civiltà in classe terza: schede",
+   "metaDescription": "La scrittura e le prime civiltà in classe terza: {L} lezioni in {W} settimane su Sumeri, Egizi, alfabeto fenicio, Cretesi, Ebrei e invenzioni nel tempo.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:why-people-write",
+     "needs": "it-social-18",
+     "title": "Perché si scrive? La nascita della scrittura",
+     "line": "STO.T2 STO.3.2 STO.3.6"
+    },
+    {
+     "point": "3:kinds-of-writing",
+     "needs": "it-social-19",
+     "title": "Cuneiforme, geroglifici, alfabeto",
+     "line": "STO.T2 STO.3.8"
+    },
+    {
+     "point": "3:river-civilisations",
+     "needs": "it-social-20",
+     "title": "Tra i fiumi e lungo il Nilo: Sumeri ed Egizi",
+     "line": "STO.T2 STO.3.8 STO.3.7"
+    },
+    {
+     "point": "3:peoples-of-the-sea",
+     "needs": "it-social-21",
+     "title": "Popoli del mare: Cretesi, Fenici, Ebrei",
+     "line": "STO.T2 STO.3.6"
+    },
+    {
+     "point": "3:inventions",
+     "types": [
+      "G3-736"
+     ],
+     "title": "Ruota, scrittura, stampa, treno: invenzioni in ordine",
+     "line": "STO.3.7 STO.3.4"
+    },
+    {
+     "point": "3:history-in-media",
+     "types": [
+      "G3-418"
+     ],
+     "title": "La preistoria nei film: vero o inventato?",
+     "line": "STO.3.2 STO.3.10 CIV.10.1 STO.T2"
+    }
+   ]
+  },
+  {
+   "id": "it3-soc-carte",
+   "slug": "carte-scala-bussola-classe-terza",
+   "title": "Carte, scala e bussola",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Carte geografiche in classe terza: scala e legenda",
+   "metaDescription": "Carte geografiche in classe terza: {L} lezioni in {W} settimane su tipi di carta, scala, reticolo, bussola e sole, orientamento in cortile e continenti.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:map-types",
+     "types": [
+      "G3-888"
+     ],
+     "title": "Quale carta mi serve?",
+     "line": "GEO.T2 GEO.3.3"
+    },
+    {
+     "point": "3:map-scale",
+     "types": [
+      "G3-729"
+     ],
+     "title": "Dal modello alla carta: la scala",
+     "line": "GEO.T2 GEO.3.2 SCI.3.3"
+    },
+    {
+     "point": "3:grid-map",
+     "types": [
+      "G3-616"
+     ],
+     "title": "Il reticolo: B3, che cosa c’è?",
+     "line": "GEO.3.3 GEO.T2"
+    },
+    {
+     "point": "3:compass-and-sun",
+     "types": [
+      "G3-432"
+     ],
+     "title": "La bussola e il sole",
+     "line": "GEO.T1"
+    },
+    {
+     "point": "3:orienteering-schoolyard",
+     "types": [
+      "G3-029"
+     ],
+     "title": "Orienteering in cortile",
+     "line": "GEO.3.1 GEO.T1"
+    },
+    {
+     "point": "3:continents-oceans",
+     "types": [
+      "G3-396"
+     ],
+     "title": "Continenti e oceani",
+     "line": "GEO.T2 GEO.T3"
+    }
+   ]
+  },
+  {
+   "id": "it3-soc-italia",
+   "slug": "italia-regioni-fiumi-citta-terza",
+   "title": "L’Italia: regioni, monti, mari, città",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "L’Italia in classe terza: regioni e città, schede",
+   "metaDescription": "L’Italia in classe terza: {L} lezioni in {W} settimane su penisola e isole, monti, fiumi e laghi, venti regioni, città, dove si vive e patrimonio UNESCO.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:italy-peninsula-and-islands",
+     "needs": "it-social-22",
+     "title": "La penisola, i mari, le isole",
+     "line": "GEO.T3 GEO.T2"
+    },
+    {
+     "point": "3:landscape-types-of-sweden",
+     "types": [
+      "G3-042"
+     ],
+     "title": "Alpi, Appennini e pianure",
+     "line": "GEO.3.5 GEO.T3 GEO.T4"
+    },
+    {
+     "point": "3:regional-traffic-routes",
+     "types": [
+      "G3-414"
+     ],
+     "title": "I grandi fiumi e i laghi",
+     "line": "GEO.T3 GEO.3.5"
+    },
+    {
+     "point": "3:twenty-regions-of-italy",
+     "needs": "it-social-23",
+     "title": "Le venti regioni e i loro capoluoghi",
+     "line": "GEO.T2 CIV.1.4 CIV.2.1"
+    },
+    {
+     "point": "3:five-biggest-cities-of-france",
+     "types": [
+      "G3-133"
+     ],
+     "title": "Le città più grandi d’Italia",
+     "line": "GEO.T2 SCI.3.3"
+    },
+    {
+     "point": "3:where-people-live",
+     "types": [
+      "G3-866"
+     ],
+     "title": "Dove vive la gente in Italia, e perché?",
+     "line": "GEO.3.6 GEO.T2"
+    },
+    {
+     "point": "3:work-landscapes",
+     "types": [
+      "G3-150"
+     ],
+     "title": "Un paese di turisti: quando gli altri sono in vacanza",
+     "line": "GEO.3.6 GEO.3.7 CIV.5.3"
+    },
+    {
+     "point": "3:landmarks-nature-and-technique",
+     "types": [
+      "G3-205"
+     ],
+     "title": "Tesori d’Italia: siti UNESCO",
+     "line": "STO.T1 CIV.7.1 GEO.T4"
+    }
+   ]
+  },
+  {
+   "id": "it3-soc-stato",
+   "slug": "stato-italiano-europa-classe-terza",
+   "title": "Lo Stato, l’Europa, il mondo",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Lo Stato italiano in classe terza: schede e UDA",
+   "metaDescription": "Lo Stato in classe terza: {L} lezioni di educazione civica in {W} settimane su Comune, elezioni, Parlamento e Governo, tasse, Patria, Unione europea e ONU.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:mayor-and-council",
+     "types": [
+      "G3-415"
+     ],
+     "title": "Il sindaco, la Giunta, il Consiglio comunale",
+     "line": "CIV.2.1 CIV.5.3"
+    },
+    {
+     "point": "3:ways-to-decide",
+     "types": [
+      "G3-709"
+     ],
+     "title": "Eleggo un rappresentante: un voto vero",
+     "line": "CIV.3.1 CIV.2.1"
+    },
+    {
+     "point": "3:riksdag-government-king",
+     "types": [
+      "G3-037"
+     ],
+     "title": "Chi governa l’Italia?",
+     "line": "CIV.2.2 CIV.1.2"
+    },
+    {
+     "point": "3:taxes-services",
+     "types": [
+      "G3-621"
+     ],
+     "title": "Le tasse: paghiamo insieme",
+     "line": "CIV.2.1 CIV.9.3"
+    },
+    {
+     "point": "3:symbols-homeland-community",
+     "needs": "it-social-24",
+     "title": "Stemmi, bandiere e la parola Patria",
+     "line": "CIV.2.5 CIV.2.4 CIV.2.3 CIV.1.4"
+    },
+    {
+     "point": "3:european-union-and-un",
+     "needs": "it-social-25",
+     "title": "L’Unione europea e l’ONU",
+     "line": "CIV.2.6 CIV.1.4"
+    },
+    {
+     "point": "3:neighbours-and-europe",
+     "types": [
+      "G3-073"
+     ],
+     "title": "I vicini dell’Italia e l’Europa",
+     "line": "CIV.1.4 GEO.T2"
+    }
+   ]
+  },
+  {
+   "id": "it3-soc-diritti",
+   "slug": "diritti-rispetto-rete-terza",
+   "title": "Diritti, rispetto e vita in rete",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Diritti e bullismo in classe terza: schede e UDA",
+   "metaDescription": "Diritti e rispetto in classe terza: {L} lezioni in {W} settimane su Convenzione, lavoro minorile di ieri, litigi, inclusione, bullismo e regole per la rete.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:childrens-rights",
+     "types": [
+      "G3-708"
+     ],
+     "title": "La Convenzione sui diritti dell’infanzia",
+     "line": "CIV.2.7 CIV.2.8 CIV.1.2"
+    },
+    {
+     "point": "3:child-labour-law",
+     "types": [
+      "G3-079"
+     ],
+     "title": "Bambini al lavoro: le leggi di una volta",
+     "line": "STO.3.8 CIV.2.7 STO.3.2"
+    },
+    {
+     "point": "3:solve-a-conflict",
+     "types": [
+      "G3-610"
+     ],
+     "title": "Risolvo un litigio in modo giusto",
+     "line": "CIV.1.6 CIV.3.1"
+    },
+    {
+     "point": "3:support-and-acceptance",
+     "types": [
+      "G3-878"
+     ],
+     "title": "C’è posto per tutti: cambio la regola del gioco",
+     "line": "CIV.1.8 CIV.3.2 CIV.1.5"
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ],
+     "title": "Vittima, bullo, chi guarda: fermare il bullismo",
+     "line": "CIV.1.6 CIV.12.4 CIV.1.8"
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-882"
+     ],
+     "title": "I miei dati in rete e chi mi aiuta",
+     "line": "CIV.12.1 CIV.12.2"
+    },
+    {
+     "point": "3:kind-words-online",
+     "types": [
+      "G3-816"
+     ],
+     "title": "Parole gentili, dette e scritte",
+     "line": "CIV.12.4 CIV.11.2 CIV.11.1"
+    }
+   ]
+  },
+  {
+   "id": "it3-soc-lavoro",
+   "slug": "lavoro-economia-classe-terza",
+   "title": "Il lavoro: ieri, oggi, in Italia",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Il lavoro in classe terza: schede, educazione civica",
+   "metaDescription": "Il lavoro in classe terza: {L} lezioni di educazione civica in {W} settimane su artigiano e fabbrica, mestieri per tutti, dal grano alla pasta e made in Italy.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:craft-to-factory",
+     "types": [
+      "G3-427"
+     ],
+     "title": "Dall’artigiano alla fabbrica",
+     "line": "CIV.5.5 STO.3.8 STO.3.4"
+    },
+    {
+     "point": "3:grain-to-bread",
+     "types": [
+      "G3-716"
+     ],
+     "title": "Dal grano alla pasta: mestieri in fila",
+     "line": "STO.3.4 CIV.5.3"
+    },
+    {
+     "point": "3:jobs-for-everyone",
+     "types": [
+      "G3-429"
+     ],
+     "title": "Mestieri per tutte e per tutti",
+     "line": "CIV.5.3 CIV.5.4 CIV.1.5"
+    },
+    {
+     "point": "3:made-in-italy-research",
+     "needs": "it-social-26",
+     "title": "Fatto in Italia: una piccola ricerca",
+     "line": "CIV.5.5 CIV.10.3 SCI.T9 STO.3.10"
+    }
+   ]
+  },
+  {
+   "id": "it3-soc-patrimonio",
+   "slug": "patrimonio-territorio-classe-terza",
+   "title": "Il nostro territorio: curarlo insieme",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Patrimonio e ambiente in classe terza: schede",
+   "metaDescription": "Il nostro territorio in classe terza: {L} lezioni in {W} settimane su monumenti e lapidi, feste e ricette, trasporti, problemi del Comune e progetto ambiente.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:what-our-place-remembers",
+     "types": [
+      "G3-201"
+     ],
+     "title": "Statue, lapidi, vie: che cosa ricorda il mio paese?",
+     "line": "CIV.5.8 STO.T1 STO.3.1"
+    },
+    {
+     "point": "3:research-customs-and-food",
+     "types": [
+      "G3-207"
+     ],
+     "title": "Una festa, una ricetta: ricerca in famiglia",
+     "line": "CIV.7.1 STO.T1 CIV.3.2 STO.3.10"
+    },
+    {
+     "point": "3:compare-transport",
+     "types": [
+      "G3-430"
+     ],
+     "title": "A piedi, in bici, in autobus, in auto",
+     "line": "CIV.5.7 CIV.5.9 SCI.T3"
+    },
+    {
+     "point": "3:community-problem",
+     "types": [
+      "G3-623"
+     ],
+     "title": "Un problema del nostro Comune: indagine e proposta",
+     "line": "CIV.5.9 GEO.3.7 CIV.3.1"
+    },
+    {
+     "point": "3:class-environment-plan",
+     "types": [
+      "G3-228"
+     ],
+     "title": "Il nostro progetto per l’ambiente",
+     "line": "SCI.T7 CIV.5.7 GEO.3.7 CIV.5.6"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "it3-soc-fonti",
+   "it3-soc-preistoria",
+   "it3-soc-civilta",
+   "it3-soc-carte",
+   "it3-soc-italia",
+   "it3-soc-stato",
+   "it3-soc-diritti",
+   "it3-soc-lavoro",
+   "it3-soc-patrimonio"
+  ]
+ }
+}

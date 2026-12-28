@@ -1,0 +1,545 @@
+{
+ "$comment": "Scuola dell’infanzia, ultimo anno, storia, geografia, educazione civica, emozioni e convivenza: the Italian year authored 2026-12-28 on Indicazioni nazionali 2025 (scuola dell’infanzia) and Linee guida educazione civica 2024. See docs/daily-teaching-system/year/YEAR-ADAPT.it.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines it/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "itk-soc-accoglienza",
+   "slug": "accoglienza-scuola-infanzia-5-anni",
+   "title": "Di nuovo insieme: la sezione e gli amici",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Accoglienza infanzia: schede per i 5 anni",
+   "metaDescription": "L’accoglienza per l’ultimo anno di scuola dell’infanzia: {L} lezioni in {W} settimane su regole della sezione, chi lavora a scuola, i luoghi, un nuovo amico.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:kita-group-rules",
+     "types": [
+      "K-960"
+     ],
+     "title": "Le regole della nostra sezione",
+     "line": "CIVI.5 INF25.1.C3"
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-981"
+     ],
+     "title": "I luoghi della scuola: che cosa ci faccio?",
+     "line": "INF25.5.O3 INF25.5.C3 INF25.F8"
+    },
+    {
+     "point": "K:school-helpers",
+     "types": [
+      "K-961"
+     ],
+     "title": "Chi lavora nella nostra scuola?",
+     "line": "CIVI.7"
+    },
+    {
+     "point": "K:put-materials-back",
+     "types": [
+      "K-871"
+     ],
+     "title": "Ogni cosa al suo posto",
+     "line": "CIVI.6 INF25.F4"
+    },
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-887",
+      "K-750"
+     ],
+     "title": "Io e te: uguali e diversi",
+     "line": "INF25.1.C1 CIVI.4 INF25.F6"
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "title": "Vuoi giocare con me?",
+     "line": "INF25.F6 INF25.4.C1"
+    }
+   ]
+  },
+  {
+   "id": "itk-soc-famiglia",
+   "slug": "la-mia-famiglia-infanzia-5-anni",
+   "title": "La mia famiglia e la mia storia",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "La mia famiglia: schede scuola dell’infanzia",
+   "metaDescription": "La famiglia per bambini di 5 anni: {L} lezioni in {W} settimane su chi vive con me, tante famiglie diverse, le abitudini di casa e com’era una volta.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:family",
+     "types": [
+      "K-370",
+      "K-375"
+     ],
+     "title": "La mia famiglia",
+     "line": "INF25.1.C2 INF25.F7"
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "title": "Tante famiglie, tutte famiglie",
+     "line": "INF25.1.C2 CIVI.4"
+    },
+    {
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
+     ],
+     "title": "In casa nostra facciamo così",
+     "line": "INF25.1.C2 INF25.1.O6"
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "title": "Una volta e oggi",
+     "line": "INF25.1.O5 INF25.5.C1"
+    }
+   ]
+  },
+  {
+   "id": "itk-soc-emozioni",
+   "slug": "emozioni-e-amicizia-infanzia-5-anni",
+   "title": "Come mi sento, come ti senti",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Le emozioni nella scuola dell’infanzia: schede",
+   "metaDescription": "Le emozioni per bambini di 5 anni: {L} lezioni in {W} settimane per dare un nome a ciò che sento, calmarmi, scegliere parole gentili e fare pace.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-319",
+      "K-331",
+      "K-334"
+     ],
+     "title": "Che faccia hai? Le emozioni",
+     "line": "INF25.1.O1 INF25.F1 CIVI.3"
+    },
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-332",
+      "K-333",
+      "K-335"
+     ],
+     "title": "Come mi sento oggi?",
+     "line": "INF25.1.O1 INF25.F1 CIVI.3"
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "title": "Ritrovo la calma e chiedo aiuto",
+     "line": "INF25.2.O5 INF25.F20"
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "title": "Parole che fanno bene, parole che fanno male",
+     "line": "INF25.F6 CIVI.3 INF25.4.C1"
+    },
+    {
+     "point": "K:solve-a-toy-problem",
+     "types": [
+      "K-873"
+     ],
+     "title": "Un gioco per due: troviamo l’accordo",
+     "line": "INF25.1.O4 CIVI.5 INF25.1.C4"
+    },
+    {
+     "point": "K:by-accident-or-on-purpose",
+     "types": [
+      "K-301"
+     ],
+     "title": "Apposta o per sbaglio? Poi si rimedia",
+     "line": "INF25.1.C1"
+    },
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "title": "Prima chiedo: la mia bolla, la tua bolla",
+     "line": "CIVI.5 CIVI.3"
+    },
+    {
+     "point": "K:keep-trying",
+     "types": [
+      "K-870"
+     ],
+     "title": "Sbaglio, ci riprovo",
+     "line": "INF25.1.C1 INF25.F4"
+    }
+   ]
+  },
+  {
+   "id": "itk-soc-tempo",
+   "slug": "giorni-mesi-e-feste-infanzia",
+   "title": "Il tempo che passa: giorni, mesi, feste",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Giorni e mesi dell’anno: schede infanzia 5 anni",
+   "metaDescription": "Il tempo per bambini di 5 anni: {L} lezioni in {W} settimane su ieri, oggi e domani, data, mesi e compleanni, tanto tempo fa, feste e Befana.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:yesterday-today-tomorrow",
+     "types": [
+      "K-072"
+     ],
+     "title": "Ieri, oggi, domani",
+     "line": "INF25.1.O5"
+    },
+    {
+     "point": "K:say-the-date",
+     "types": [
+      "K-073"
+     ],
+     "title": "Che giorno è oggi?",
+     "line": "INF25.5.C2 INF25.5.O2"
+    },
+    {
+     "point": "K:months-and-birthdays",
+     "types": [
+      "K-091"
+     ],
+     "title": "I mesi e i nostri compleanni",
+     "line": "INF25.5.C2"
+    },
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "title": "Feste da noi e in altre famiglie",
+     "line": "INF25.1.O6 INF25.F15"
+    },
+    {
+     "point": "K:very-long-ago",
+     "types": [
+      "K-095"
+     ],
+     "title": "Tanto, tanto tempo fa",
+     "line": "INF25.1.O5"
+    },
+    {
+     "point": "K:festivals-of-the-world",
+     "needs": "it-social-1",
+     "title": "La Befana: un racconto dell’Epifania",
+     "line": "INF25.1.O6 CIVI.7 INF25.5.C2 INF25.1.O5"
+    }
+   ]
+  },
+  {
+   "id": "itk-soc-sicurezza",
+   "slug": "sicurezza-e-strada-infanzia-5-anni",
+   "title": "Al sicuro: strada, casa e chi mi aiuta",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Educazione stradale e sicurezza, infanzia 5 anni",
+   "metaDescription": "La sicurezza per bambini di 5 anni: {L} lezioni in {W} settimane su semaforo, strisce, casco e seggiolino, pericoli in casa, il 112 e gli adulti di cui mi fido.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-369",
+      "K-373",
+      "K-374"
+     ],
+     "title": "Il semaforo e le strisce",
+     "line": "CIVI.2"
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "title": "La strada per andare a scuola",
+     "line": "CIVI.2 INF25.5.C3"
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "title": "Casco, cintura, seggiolino",
+     "line": "CIVI.2"
+    },
+    {
+     "point": "K:keep-away-from-harmful-things",
+     "types": [
+      "K-806"
+     ],
+     "title": "In casa: questo non lo tocco",
+     "line": "CIVI.2"
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "title": "Il 112: chiamo aiuto",
+     "line": "CIVI.2"
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "title": "Un segreto che pesa lo racconto",
+     "line": "CIVI.2"
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "title": "So il mio indirizzo",
+     "line": "CIVI.2 INF25.1.C1"
+    }
+   ]
+  },
+  {
+   "id": "itk-soc-paese",
+   "slug": "il-mio-paese-e-litalia-infanzia",
+   "title": "Il mio paese, i mestieri, l’Italia",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Il mio paese e l’Italia: schede scuola infanzia",
+   "metaDescription": "Il mio paese per bambini di 5 anni: {L} lezioni in {W} settimane su quartiere, visita vicina, mestieri, mare e monti e l’Italia a forma di stivale.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "title": "La mappa del quartiere",
+     "line": "INF25.5.O3 INF25.5.C3"
+    },
+    {
+     "point": "K:visit-nearby",
+     "types": [
+      "K-173"
+     ],
+     "title": "Andiamo in biblioteca, al mercato, in piazza",
+     "line": "CIVI.7 CIVI.5 INF25.F5"
+    },
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "title": "I mestieri e i loro strumenti",
+     "line": "CIVI.7 INF25.F5"
+    },
+    {
+     "point": "K:what-is-this-place-like",
+     "types": [
+      "K-982"
+     ],
+     "title": "Mare, montagna, pianura, città",
+     "line": "INF25.5.C1 CIVI.7"
+    },
+    {
+     "point": "K:our-country-on-the-map",
+     "needs": "it-social-2",
+     "title": "L’Italia ha la forma di uno stivale",
+     "line": "CIVI.7 INF25.5.O1 INF25.1.O6"
+    }
+   ]
+  },
+  {
+   "id": "itk-soc-insieme",
+   "slug": "insieme-diritti-e-scambio-infanzia",
+   "title": "Insieme: decidiamo, aiutiamo, scambiamo",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Educazione civica nella scuola dell’infanzia: schede",
+   "metaDescription": "Educazione civica per bambini di 5 anni: {L} lezioni in {W} settimane su voto, diritti, aiuto, che cosa è giusto, il gioco del mercato, desideri e bisogni.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "title": "Decidiamo insieme: si vota",
+     "line": "INF25.F5 INF25.1.C3"
+    },
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751",
+      "K-142"
+     ],
+     "title": "Ho dei diritti, come tutti i bambini",
+     "line": "INF25.F5 INF25.1.C1"
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "title": "Chi ha bisogno di una mano?",
+     "line": "CIVI.6 CIVI.3 INF25.1.C4"
+    },
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "title": "Che cosa è giusto per tutti?",
+     "line": "INF25.1.C1 CIVI.5"
+    },
+    {
+     "point": "K:wants-needs",
+     "types": [
+      "K-212"
+     ],
+     "title": "Desideri e bisogni",
+     "line": "CIVI.9"
+    },
+    {
+     "point": "K:pretend-bakery",
+     "types": [
+      "K-888"
+     ],
+     "title": "Giochiamo al mercato",
+     "line": "CIVI.9 INF25.1.O3"
+    },
+    {
+     "point": "K:pretend-bakery",
+     "needs": "it-social-3",
+     "title": "Ti do, mi dai: il baratto",
+     "line": "CIVI.9 INF25.1.O3 INF25.F6"
+    }
+   ]
+  },
+  {
+   "id": "itk-soc-mondo",
+   "slug": "lingue-schermi-e-suoni-infanzia",
+   "title": "Suoni, lingue e schermi",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Suoni, lingue e schermi: schede infanzia 5 anni",
+   "metaDescription": "Suoni e lingue per bambini di 5 anni: {L} lezioni in {W} settimane con strumenti costruiti, una storia di suoni, saluti del mondo e schermi con prudenza.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:build-instruments",
+     "types": [
+      "K-784"
+     ],
+     "title": "Costruisco uno strumento",
+     "line": "INF25.3.O1"
+    },
+    {
+     "point": "K:sound-story",
+     "types": [
+      "K-084"
+     ],
+     "title": "Suoniamo una storia",
+     "line": "INF25.3.O2 INF25.3.O3 INF25.F13"
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "types": [
+      "K-791"
+     ],
+     "title": "Canzoni e saluti da tutto il mondo",
+     "line": "INF25.4.C4 INF25.4.O5 INF25.F15"
+    },
+    {
+     "point": "K:digital-tools-safely",
+     "types": [
+      "K-889"
+     ],
+     "title": "Il tablet: quando, quanto, con chi",
+     "line": "CIVI.10"
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "title": "Uno schermo mi fa paura? Spengo e lo dico",
+     "line": "CIVI.10 CIVI.3"
+    }
+   ]
+  },
+  {
+   "id": "itk-soc-saluto",
+   "slug": "verso-la-scuola-primaria-infanzia",
+   "title": "Sono grande: verso la scuola primaria",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Continuità infanzia–primaria: schede per i 5 anni",
+   "metaDescription": "Verso la scuola primaria: {L} lezioni in {W} settimane per bambini di 5 anni su che cosa so fare, domande grandi, il ricordo dell’infanzia e la scuola nuova.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "title": "So fare, e prima non lo sapevo",
+     "line": "INF25.1.C1 INF25.F9"
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "title": "Che cosa vuol dire diventare grandi?",
+     "line": "INF25.1.O2 INF25.F2 INF25.1.C3"
+    },
+    {
+     "point": "K:looking-forward-to-school",
+     "types": [
+      "K-589"
+     ],
+     "title": "Che cosa mi aspetto dalla prima?",
+     "line": "INF25.4.O3 INF25.1.O5"
+    },
+    {
+     "point": "K:goodbye-kindergarten",
+     "types": [
+      "K-590"
+     ],
+     "title": "Ciao, scuola dell’infanzia: il mio ricordo",
+     "line": "INF25.1.C2 INF25.F7 INF25.F14"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "itk-soc-accoglienza",
+   "itk-soc-famiglia",
+   "itk-soc-emozioni",
+   "itk-soc-tempo",
+   "itk-soc-sicurezza",
+   "itk-soc-paese",
+   "itk-soc-insieme",
+   "itk-soc-mondo",
+   "itk-soc-saluto"
+  ]
+ }
+}

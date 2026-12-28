@@ -1,0 +1,534 @@
+{
+ "$comment": "Scuola dell’infanzia, ultimo anno, scienze, tecnologia, corpo e salute, sicurezza: the Italian year authored 2026-12-28 on Indicazioni nazionali 2025 (scuola dell’infanzia) and Linee guida educazione civica 2024. See docs/daily-teaching-system/year/YEAR-ADAPT.it.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines it/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "itk-sci-autunno",
+   "slug": "autunno-scuola-infanzia-5-anni",
+   "title": "Autunno: foglie, frutti e semi",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Autunno nella scuola dell’infanzia: schede 5 anni",
+   "metaDescription": "L’autunno per l’ultimo anno di scuola dell’infanzia: {L} lezioni in {W} settimane con foglie e semi, frutta di stagione, l’albero del cortile e gli animali.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "title": "Che cosa abbiamo trovato? Foglie, semi e frutti",
+     "line": "INF25.5.O5 INF25.5.O1"
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "title": "L’albero del nostro cortile, una stagione dopo l’altra",
+     "line": "INF25.5.C1 INF25.5.O1 INF25.F19 INF25.5.O2 INF25.5.C2"
+    },
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "title": "Dove cresce? Sotto terra, sulla pianta, sull’albero",
+     "line": "INF25.5.O5 INF25.5.C1"
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "title": "Frutta e verdura",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-322",
+      "K-338",
+      "K-339",
+      "K-340",
+      "K-341"
+     ],
+     "title": "Le quattro stagioni",
+     "line": "INF25.5.O2 INF25.5.C1 INF25.F19"
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "title": "Che cosa fanno gli animali in inverno?",
+     "line": "INF25.5.C1 INF25.F19"
+    }
+   ]
+  },
+  {
+   "id": "itk-sci-corpo",
+   "slug": "corpo-e-cinque-sensi-infanzia",
+   "title": "Il mio corpo e i cinque sensi",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Il corpo e i 5 sensi: schede scuola dell’infanzia",
+   "metaDescription": "Il corpo e i cinque sensi per bambini di 5 anni: {L} lezioni in {W} settimane su parti del corpo, viso, articolazioni, respiro e battito, bisogni e crescita.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-354",
+      "K-360",
+      "K-362"
+     ],
+     "title": "Il mio corpo dalla testa ai piedi",
+     "line": "INF25.2.C4 INF25.2.O4 INF25.F10"
+    },
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-344",
+      "K-361",
+      "K-363"
+     ],
+     "title": "Il mio viso e le parti in coppia",
+     "line": "INF25.2.C4 INF25.2.O4 INF25.F10"
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "title": "I cinque sensi",
+     "line": "INF25.3.O1 INF25.5.O1"
+    },
+    {
+     "point": "K:joints-where-i-bend",
+     "types": [
+      "K-001"
+     ],
+     "title": "Dove si piega il mio corpo?",
+     "line": "INF25.2.O4 INF25.2.C4 INF25.F10"
+    },
+    {
+     "point": "K:what-my-body-does",
+     "types": [
+      "K-096"
+     ],
+     "title": "Corro, salto, riposo: che cosa sento?",
+     "line": "INF25.F11 INF25.2.O4"
+    },
+    {
+     "point": "K:body-needs",
+     "types": [
+      "K-687"
+     ],
+     "title": "Di che cosa ha bisogno il mio corpo?",
+     "line": "INF25.2.O4"
+    },
+    {
+     "point": "K:human-life-cycle",
+     "types": [
+      "K-471"
+     ],
+     "title": "Da neonato a nonno: come si cresce",
+     "line": "INF25.5.O1 INF25.F7 INF25.F11"
+    }
+   ]
+  },
+  {
+   "id": "itk-sci-salute",
+   "slug": "igiene-e-salute-infanzia-5-anni",
+   "title": "Mi curo di me: mani, denti, sonno e cibo",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Igiene e salute nella scuola dell’infanzia: schede",
+   "metaDescription": "Igiene e salute per bambini di 5 anni: {L} lezioni in {W} settimane su mani pulite, denti, sonno, cibo vario, starnuti e su come dire a un adulto che sto male.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-380",
+      "K-382"
+     ],
+     "title": "Mani pulite e buone abitudini",
+     "line": "CIVI.1 INF25.2.O4"
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "title": "Mi lavo i denti, mattina e sera",
+     "line": "CIVI.1 INF25.2.O4"
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "title": "Dormire, giocare, riposare: la mia sera",
+     "line": "CIVI.1 INF25.2.O4"
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "title": "Cibi sani e cibi poco sani",
+     "line": "CIVI.1"
+    },
+    {
+     "point": "K:foods-that-help-me-grow",
+     "types": [
+      "K-853"
+     ],
+     "title": "Assaggio di tutto un po’",
+     "line": "CIVI.1"
+    },
+    {
+     "point": "K:germ-busters",
+     "types": [
+      "K-711"
+     ],
+     "title": "Starnutisco nel gomito",
+     "line": "CIVI.1"
+    },
+    {
+     "point": "K:body-needs",
+     "needs": "it-science-1",
+     "title": "Sto bene o sto male? Lo dico a un grande",
+     "line": "INF25.F12 INF25.2.O4 CIVI.1"
+    }
+   ]
+  },
+  {
+   "id": "itk-sci-inverno",
+   "slug": "inverno-acqua-e-ghiaccio-infanzia",
+   "title": "Inverno: tempo, acqua e ghiaccio",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Inverno e acqua: esperimenti e schede, 5 anni",
+   "metaDescription": "L’inverno per bambini di 5 anni: {L} lezioni in {W} settimane su vestiti, tempo che fa, caldo e freddo e un esperimento con il ghiaccio che si scioglie.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-207"
+     ],
+     "title": "Vestiti dell’estate e dell’inverno",
+     "line": "INF25.5.O2 INF25.5.C1 INF25.F19"
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-356",
+      "K-364"
+     ],
+     "title": "Che tempo fa? La mia settimana",
+     "line": "INF25.5.O1 INF25.5.C1"
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-211",
+      "K-365"
+     ],
+     "title": "Caldo o freddo?",
+     "line": "INF25.5.O5 INF25.5.O1"
+    },
+    {
+     "point": "K:weather-ready",
+     "types": [
+      "K-690"
+     ],
+     "title": "Pronto per ogni tempo",
+     "line": "INF25.2.C5"
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "title": "Dove si scioglie prima il ghiaccio?",
+     "line": "INF25.5.O1 INF25.5.C1 INF25.5.C4"
+    }
+   ]
+  },
+  {
+   "id": "itk-sci-materiali",
+   "slug": "esperimenti-acqua-aria-materiali-infanzia",
+   "title": "Provo, costruisco, scopro",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Esperimenti scuola dell’infanzia: acqua e materiali",
+   "metaDescription": "Esperimenti per bambini di 5 anni: {L} lezioni in {W} settimane su che cosa si scioglie, impermeabile o no, aria, scivoli, calamite e una girandola.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "K:air-is-there",
+     "types": [
+      "K-051"
+     ],
+     "title": "L’aria c’è: sacchetto, cannuccia, palloncino",
+     "line": "INF25.5.O1"
+    },
+    {
+     "point": "K:what-dissolves",
+     "types": [
+      "K-045"
+     ],
+     "title": "Zucchero, sale, sabbia, riso: che cosa si scioglie?",
+     "line": "INF25.5.O1"
+    },
+    {
+     "point": "K:keeps-water-out",
+     "types": [
+      "K-055"
+     ],
+     "title": "Impermeabile o no? Il cappotto di pioggia per l’orso",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:ramp-to-target",
+     "types": [
+      "K-697"
+     ],
+     "title": "La palla e lo scivolo: colpisci il bersaglio",
+     "line": "INF25.F18"
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "title": "La calamita: che cosa attira?",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "title": "Spingo o tiro?",
+     "line": "INF25.5.O5 INF25.5.O1"
+    },
+    {
+     "point": "K:what-things-are-for",
+     "types": [
+      "K-748"
+     ],
+     "title": "A che cosa serve?",
+     "line": "INF25.5.O5 INF25.F4"
+    },
+    {
+     "point": "K:follow-a-build-sheet",
+     "types": [
+      "K-026"
+     ],
+     "title": "Costruisco una girandola seguendo le figure",
+     "line": "INF25.F18"
+    }
+   ]
+  },
+  {
+   "id": "itk-sci-luce",
+   "slug": "luce-ombre-giorno-e-notte-infanzia",
+   "title": "Luce, ombre, giorno e notte",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Luce e ombre, giorno e notte: schede infanzia",
+   "metaDescription": "Luce e cielo per bambini di 5 anni: {L} lezioni in {W} settimane su giorno e notte, ombre con la torcia, sole che scalda e che cosa c’è in cielo.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "title": "Giorno e notte",
+     "line": "INF25.5.C2"
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "title": "Giochi d’ombra con la torcia",
+     "line": "INF25.5.O1 INF25.F18"
+    },
+    {
+     "point": "K:sun-warms",
+     "types": [
+      "K-703"
+     ],
+     "title": "Sole o ombra: dove fa più caldo?",
+     "line": "INF25.5.O1"
+    },
+    {
+     "point": "K:sky-objects",
+     "types": [
+      "K-097"
+     ],
+     "title": "Che cosa c’è in cielo?",
+     "line": "INF25.5.O1 INF25.5.O5"
+    }
+   ]
+  },
+  {
+   "id": "itk-sci-primavera",
+   "slug": "primavera-orto-e-animali-infanzia",
+   "title": "Primavera: orto, semi e piccoli animali",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Primavera e orto a scuola: schede infanzia 5 anni",
+   "metaDescription": "La primavera per bambini di 5 anni: {L} lezioni in {W} settimane su semina, diario del fagiolo, bruco e farfalla, zampe da contare, rondini e cuccioli.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "title": "Il diario del mio fagiolo",
+     "line": "INF25.5.O1 INF25.5.C1 INF25.F19 INF25.5.C4"
+    },
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "title": "Semino, annaffio, raccolgo",
+     "line": "CIVI.8 INF25.5.O1 INF25.F3"
+    },
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "title": "Di che cosa ha bisogno una pianta per crescere",
+     "line": "INF25.5.O1"
+    },
+    {
+     "point": "P:caterpillar-to-butterfly",
+     "types": [
+      "K-996"
+     ],
+     "title": "Dal bruco alla farfalla",
+     "line": "INF25.5.C1 INF25.5.O1 INF25.F19"
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "title": "Quante zampe hai?",
+     "line": "INF25.5.O1"
+    },
+    {
+     "point": "P:birds-that-leave",
+     "types": [
+      "K-158"
+     ],
+     "title": "Le rondini tornano",
+     "line": "INF25.5.C1 INF25.5.O2"
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "title": "I cuccioli degli animali",
+     "line": "INF25.5.O1"
+    }
+   ]
+  },
+  {
+   "id": "itk-sci-animali",
+   "slug": "animali-e-ambiente-infanzia-5-anni",
+   "title": "Animali e ambiente: li conosco, li rispetto",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Animali e ambiente: schede scuola dell’infanzia",
+   "metaDescription": "Animali e ambiente per bambini di 5 anni: {L} lezioni in {W} settimane su case e cibo degli animali, viventi, rifiuti, compost, acqua e luce.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209",
+      "K-383"
+     ],
+     "title": "Domestici, della fattoria, selvatici: dove vivono?",
+     "line": "INF25.5.O5 INF25.5.O1"
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "title": "Che cosa mangiano gli animali?",
+     "line": "INF25.5.O1 INF25.5.C4"
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "title": "Mi prendo cura di un animale",
+     "line": "CIVI.8 INF25.1.C4 INF25.F3"
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "title": "Esseri viventi e non viventi",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357",
+      "K-366",
+      "K-367"
+     ],
+     "title": "Raccolta differenziata: ogni cosa al suo posto",
+     "line": "CIVI.8"
+    },
+    {
+     "point": "P:peel-to-soil",
+     "types": [
+      "K-151"
+     ],
+     "title": "Dove vanno le bucce?",
+     "line": "INF25.F19 CIVI.8"
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "title": "Acqua, luce, carta: non spreco",
+     "line": "CIVI.8 INF25.1.C4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "itk-sci-autunno",
+   "itk-sci-corpo",
+   "itk-sci-salute",
+   "itk-sci-inverno",
+   "itk-sci-materiali",
+   "itk-sci-luce",
+   "itk-sci-primavera",
+   "itk-sci-animali"
+  ]
+ }
+}

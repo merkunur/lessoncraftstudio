@@ -1,0 +1,594 @@
+{
+ "$comment": "Classe prima, storia, geografia, educazione civica, emozioni e convivenza: the Italian year authored 2026-12-28 on Indicazioni nazionali 2025 and Linee guida educazione civica 2024. See docs/daily-teaching-system/year/YEAR-ADAPT.it.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines it/adapt-world/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "it1-soc-scuola",
+   "slug": "accoglienza-e-regole-classe-prima",
+   "title": "Benvenuti in prima: la scuola e le sue regole",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Accoglienza in classe prima: schede e UDA",
+   "metaDescription": "Accoglienza e regole in classe prima: {L} lezioni in {W} settimane sugli spazi della scuola, le regole di ogni luogo, il mio posto in classe, incarichi e assemblea.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:rules-in-places",
+     "types": [
+      "G1-653"
+     ],
+     "title": "Aula, cortile, mensa: ogni luogo ha la sua regola",
+     "line": "GEO25.13 CIV.3.1 GEO25.1"
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "G1-084"
+     ],
+     "title": "I luoghi della scuola sulla pianta",
+     "line": "GEO25.1 GEO25.5 GEO25.3"
+    },
+    {
+     "point": "1:where-in-the-classroom",
+     "types": [
+      "G1-852"
+     ],
+     "title": "Dov’è? A destra, a sinistra, in fondo all’aula",
+     "line": "GEO25.2.1 GEO25.5"
+    },
+    {
+     "point": "1:good-citizen",
+     "types": [
+      "G1-654"
+     ],
+     "title": "Un incarico per la classe",
+     "line": "CIV.1.8 CIV.3.1 CIV.1.3 CIV.1.7"
+    },
+    {
+     "point": "1:rights-and-duties-at-school",
+     "types": [
+      "G1-081"
+     ],
+     "title": "I miei diritti e i miei doveri a scuola",
+     "line": "CIV.1.2 CIV.2.8"
+    },
+    {
+     "point": "1:class-meeting",
+     "types": [
+      "G1-773"
+     ],
+     "title": "L’assemblea di classe",
+     "line": "CIV.3.1 CIV.1.3"
+    }
+   ]
+  },
+  {
+   "id": "it1-soc-tempo",
+   "slug": "il-tempo-che-passa-classe-prima",
+   "title": "Prima, dopo, intanto: il tempo che passa",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Storia in classe prima: prima, dopo, durata, schede",
+   "metaDescription": "Il tempo in classe prima: {L} lezioni di storia in {W} settimane su prima e dopo, contemporaneità, durata, giorni e mesi, cause ed effetti con schede e giochi.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:my-day",
+     "types": [
+      "G1-755"
+     ],
+     "title": "La striscia della mia giornata",
+     "line": "STO25.S6 STO25.S1"
+    },
+    {
+     "point": "1:before-after-same-time",
+     "types": [
+      "G1-092"
+     ],
+     "title": "Prima, dopo, nello stesso momento",
+     "line": "STO25.S1 STO25.S6"
+    },
+    {
+     "point": "1:tools-that-measure-time",
+     "types": [
+      "G1-091"
+     ],
+     "title": "Dura tanto o dura poco? Clessidra e orologio",
+     "line": "STO25.S2"
+    },
+    {
+     "point": "1:many-kinds-of-calendars",
+     "types": [
+      "G1-085"
+     ],
+     "title": "Calendari e ruota dei giorni",
+     "line": "STO25.S3"
+    },
+    {
+     "point": "1:time-comes-back-time-goes-on",
+     "types": [
+      "G1-090"
+     ],
+     "title": "La ruota e la linea: il tempo torna, il tempo passa",
+     "line": "STO25.S3 STO25.S4"
+    },
+    {
+     "point": "1:cause-and-effect-in-time",
+     "needs": "it-social-4",
+     "title": "Perché è successo? Causa ed effetto",
+     "line": "STO25.S5 STO25.S6"
+    }
+   ]
+  },
+  {
+   "id": "it1-soc-strada",
+   "slug": "sicurezza-stradale-classe-prima",
+   "title": "Sulla strada: segnali, luci, percorso",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Educazione stradale in classe prima: schede e UDA",
+   "metaDescription": "Educazione stradale in classe prima: {L} lezioni in {W} settimane sul percorso casa-scuola, i segnali, farsi vedere al buio e che cosa fare se c’è un incendio.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:my-way-to-school-map",
+     "types": [
+      "G1-777"
+     ],
+     "title": "La mia strada da casa a scuola",
+     "line": "GEO25.3 CIV.3.4 GEO25.2.1"
+    },
+    {
+     "point": "1:road-signs",
+     "types": [
+      "G1-384"
+     ],
+     "title": "I segnali stradali",
+     "line": "CIV.3.4"
+    },
+    {
+     "point": "1:road-signs",
+     "types": [
+      "G1-759"
+     ],
+     "title": "Sulla mia strada: segnali e punti pericolosi",
+     "line": "CIV.3.4"
+    },
+    {
+     "point": "1:be-seen-in-the-dark",
+     "types": [
+      "G1-758"
+     ],
+     "title": "Mi vedono quando è buio?",
+     "line": "CIV.3.4"
+    },
+    {
+     "point": "1:fire-safety-911",
+     "types": [
+      "G1-650"
+     ],
+     "title": "C’è fumo! Che cosa faccio?",
+     "line": "CIV.3.3 CIV.6.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-soc-famiglia",
+   "slug": "storia-della-mia-famiglia-classe-prima",
+   "title": "La mia storia e la mia famiglia",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "La mia storia personale in classe prima: schede",
+   "metaDescription": "La storia personale in classe prima: {L} lezioni in {W} settimane su linea del tempo, generazioni, domande ai nonni, scuola e giochi di una volta e invenzioni.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:my-timeline",
+     "types": [
+      "G1-756"
+     ],
+     "title": "Da neonato a sei anni: come sono cresciuto",
+     "line": "STO25.1.2 STO25.S7 STO25.S4"
+    },
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-385",
+      "G1-386"
+     ],
+     "title": "Nonni, genitori, figli: le generazioni",
+     "line": "STO25.A1 STO25.S7"
+    },
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-387"
+     ],
+     "title": "Il mio albero della famiglia",
+     "line": "STO25.A1 STO25.S7"
+    },
+    {
+     "point": "1:ask-someone-older",
+     "types": [
+      "G1-657",
+      "G1-774"
+     ],
+     "title": "Com’eri da piccolo? Un’intervista",
+     "line": "STO25.S7"
+    },
+    {
+     "point": "1:school-play-long-ago",
+     "types": [
+      "G1-658"
+     ],
+     "title": "La scuola e i giochi di una volta",
+     "line": "STO25.S4"
+    },
+    {
+     "point": "1:home-hundred-years-ago",
+     "types": [
+      "G1-022"
+     ],
+     "title": "Una casa di cento anni fa",
+     "line": "STO25.S4 STO25.A1"
+    },
+    {
+     "point": "1:inventions-changed-family-life",
+     "types": [
+      "G1-847"
+     ],
+     "title": "Invenzioni italiane che hanno cambiato la vita",
+     "line": "TEC25.C1 STO25.S6 CIV.5.5"
+    }
+   ]
+  },
+  {
+   "id": "it1-soc-feste",
+   "slug": "feste-dell-anno-classe-prima",
+   "title": "Le feste dell’anno",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Feste e Carnevale in classe prima: schede e UDA",
+   "metaDescription": "Le feste in classe prima: {L} lezioni in {W} settimane su calendario delle feste, Santa Lucia, Natale, Capodanno, Ramadan e le maschere di Carnevale.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:festivals-of-the-year",
+     "types": [
+      "G1-766"
+     ],
+     "title": "Le feste sul calendario",
+     "line": "STO25.S3"
+    },
+    {
+     "point": "1:advent-lucia-christmas",
+     "types": [
+      "G1-775"
+     ],
+     "title": "Dicembre: Santa Lucia, il presepe, l’albero",
+     "line": "STO25.S3 STO25.A1 CIV.7.1"
+    },
+    {
+     "point": "1:christmas-story",
+     "types": [
+      "G1-776"
+     ],
+     "title": "Il racconto di Natale nella Bibbia",
+     "line": "STO25.A3"
+    },
+    {
+     "point": "1:family-celebrations-traditions",
+     "types": [
+      "G2-910"
+     ],
+     "title": "Capodanno: come lo festeggiamo?",
+     "line": "STO25.S3 STO25.A1 CIV.7.1"
+    },
+    {
+     "point": "1:ramadan-and-eid",
+     "types": [
+      "G1-023"
+     ],
+     "title": "Ramadan ed Eid: Amir racconta",
+     "line": "STO25.A1 CIV.3.2 STO25.S3"
+    },
+    {
+     "point": "1:carnival-masks",
+     "needs": "it-social-5",
+     "title": "Arlecchino, Pulcinella e le maschere di Carnevale",
+     "line": "STO25.S3 STO25.A1 CIV.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-soc-paese",
+   "slug": "il-mio-paese-classe-prima",
+   "title": "Il mio paese: piazza, luoghi, persone",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Il mio paese in classe prima: schede e UDA",
+   "metaDescription": "Il mio paese in classe prima: {L} lezioni in {W} settimane su passeggiata nel quartiere, piazza, luoghi pubblici, legenda, città e paese, mestieri e Comune.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:explore-the-neighbourhood",
+     "types": [
+      "G1-778"
+     ],
+     "title": "Passeggiata nel quartiere: annoto quello che vedo",
+     "line": "STO25.1.1 STO25.A2 GEO25.4"
+    },
+    {
+     "point": "1:our-town-places",
+     "types": [
+      "G1-959"
+     ],
+     "title": "Comune, posta, biblioteca, piazza: a che cosa servono?",
+     "line": "STO25.A2 GEO25.12 CIV.2.1 GEO25.13"
+    },
+    {
+     "point": "1:places-that-matter",
+     "types": [
+      "G1-029"
+     ],
+     "title": "Un luogo che mi sta a cuore",
+     "line": "GEO25.10"
+    },
+    {
+     "point": "1:map-key",
+     "types": [
+      "G1-379"
+     ],
+     "title": "La legenda: i segni sulla mappa",
+     "line": "GEO25.6"
+    },
+    {
+     "point": "1:city-suburb-town",
+     "types": [
+      "G2-679"
+     ],
+     "title": "Città o paese? Confronto due luoghi",
+     "line": "GEO25.15 GEO25.8"
+    },
+    {
+     "point": "1:caring-for-places",
+     "types": [
+      "G1-661",
+      "G2-695"
+     ],
+     "title": "Il nostro cortile: lo uso e lo curo",
+     "line": "GEO25.13 CIV.1.7 GEO25.12"
+    },
+    {
+     "point": "1:leaders-jobs",
+     "types": [
+      "G1-655"
+     ],
+     "title": "Chi decide? Maestra, dirigente, sindaca",
+     "line": "CIV.2.1 STO25.A6"
+    }
+   ]
+  },
+  {
+   "id": "it1-soc-racconti",
+   "slug": "racconti-antichi-classe-prima",
+   "title": "Racconti antichi: Ulisse, Enea, Noè",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Racconti antichi in classe prima: Ulisse, Enea, Noè",
+   "metaDescription": "Racconti antichi in classe prima: {L} lezioni in {W} settimane con l’arca di Noè, il cavallo di Troia, Ulisse e Polifemo ed Enea in parole semplici.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:noah-story",
+     "types": [
+      "G1-981"
+     ],
+     "title": "L’arca di Noè",
+     "line": "STO25.A3"
+    },
+    {
+     "point": "1:trojan-horse",
+     "needs": "it-social-6",
+     "title": "Il cavallo di Troia",
+     "line": "STO25.A3 STO25.S6"
+    },
+    {
+     "point": "1:ulysses-and-polyphemus",
+     "needs": "it-social-7",
+     "title": "Ulisse e Polifemo",
+     "line": "STO25.A3 STO25.S5"
+    },
+    {
+     "point": "1:aeneas-leaves-troy",
+     "needs": "it-social-8",
+     "title": "Enea porta via il padre e il figlio",
+     "line": "STO25.A3 STO25.A1"
+    }
+   ]
+  },
+  {
+   "id": "it1-soc-italia",
+   "slug": "italia-prima-carta-classe-prima",
+   "title": "L’Italia: la prima carta, mare e monti",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "L’Italia in classe prima: carta, bandiera, paesaggi",
+   "metaDescription": "L’Italia in classe prima: {L} lezioni in {W} settimane sulla forma dell’Italia, il luogo dove vivo, mare, montagna, pianura, bandiera, stagioni e mappamondo.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:italy-first-map",
+     "needs": "it-social-9",
+     "title": "La carta d’Italia: dove siamo noi?",
+     "line": "STO25.A4 GEO25.6 GEO25.14"
+    },
+    {
+     "point": "1:landforms-water-weather",
+     "types": [
+      "G1-854"
+     ],
+     "title": "Montagna, collina, pianura, mare",
+     "line": "GEO25.7 GEO25.8 STO25.A5"
+    },
+    {
+     "point": "1:work-fits-land",
+     "types": [
+      "G1-660"
+     ],
+     "title": "Un lavoro per ogni paesaggio",
+     "line": "GEO25.11"
+    },
+    {
+     "point": "1:seasons-where-i-live",
+     "types": [
+      "G1-089"
+     ],
+     "title": "Febbraio in montagna e febbraio in Sicilia",
+     "line": "SCI25.2 GEO25.11"
+    },
+    {
+     "point": "1:flag-and-national-symbols",
+     "types": [
+      "G1-028"
+     ],
+     "title": "Verde, bianco, rosso: la nostra bandiera",
+     "line": "CIV.2.3 CIV.2.4 STO25.A10"
+    },
+    {
+     "point": "1:from-globe-to-planisphere",
+     "types": [
+      "G1-098"
+     ],
+     "title": "Dal mappamondo al planisfero",
+     "line": "GEO25.6 GEO25.17"
+    }
+   ]
+  },
+  {
+   "id": "it1-soc-insieme",
+   "slug": "diritti-e-amicizia-classe-prima",
+   "title": "Stare bene insieme: diritti, amici, litigi",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Diritti e convivenza in classe prima: schede e UDA",
+   "metaDescription": "Stare bene insieme in classe prima: {L} lezioni in {W} settimane su diritti dei bambini, giochi per tutti, emozioni forti, fare pace, prese in giro e dire di no.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:rights-of-the-child-week",
+     "types": [
+      "G1-043"
+     ],
+     "title": "I diritti dei bambini",
+     "line": "CIV.2.7"
+    },
+    {
+     "point": "1:everyone-can",
+     "types": [
+      "G1-021"
+     ],
+     "title": "Giochi per tutti: niente è solo da maschi o da femmine",
+     "line": "CIV.3.2 CIV.1.5"
+    },
+    {
+     "point": "1:big-feelings-and-stress",
+     "types": [
+      "G1-835"
+     ],
+     "title": "Quando l’emozione è troppo forte",
+     "line": "MOT25.10 CIV.4.1"
+    },
+    {
+     "point": "1:make-friends-solve-conflicts",
+     "types": [
+      "G1-836"
+     ],
+     "title": "Litigare e fare pace",
+     "line": "MOT25.9 CIV.1.6"
+    },
+    {
+     "point": "1:teasing-or-bullying",
+     "types": [
+      "G1-838"
+     ],
+     "title": "Scherzo, presa in giro o prepotenza?",
+     "line": "CIV.1.6 CIV.12.4"
+    },
+    {
+     "point": "1:say-no-go-tell",
+     "types": [
+      "G1-651"
+     ],
+     "title": "Dico no, vado via, lo racconto",
+     "line": "CIV.3.3"
+    },
+    {
+     "point": "1:my-body-belongs-to-me",
+     "types": [
+      "G1-953"
+     ],
+     "title": "Il mio corpo è mio: le parole giuste",
+     "line": "SCI25.13.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-soc-lavoro",
+   "slug": "lavoro-e-schermi-classe-prima",
+   "title": "Il lavoro dei grandi e gli schermi",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Lavoro e schermi in classe prima: schede, educ. civica",
+   "metaDescription": "Lavoro e schermi in classe prima: {L} lezioni di educazione civica in {W} settimane su chi fa il pane, lavoro, schermi nella giornata e regole del tablet.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:many-jobs-one-good",
+     "types": [
+      "G1-855"
+     ],
+     "title": "Quanti lavori per un pezzo di pane!",
+     "line": "TEC25.2 CIV.5.3 CIV.5.4"
+    },
+    {
+     "point": "1:jobs-earning-money",
+     "types": [
+      "G1-667"
+     ],
+     "title": "Lavorare e guadagnare",
+     "line": "CIV.5.3 CIV.8.3 CIV.5.4"
+    },
+    {
+     "point": "1:media-in-my-day",
+     "types": [
+      "G1-958"
+     ],
+     "title": "Gli schermi nella mia giornata",
+     "line": "TEC25.C3 CIV.11.1"
+    },
+    {
+     "point": "1:online-feels-wrong-get-help",
+     "types": [
+      "G1-896"
+     ],
+     "title": "Le regole del tablet, e se qualcosa non va",
+     "line": "TEC25.7 CIV.12.3 CIV.11.2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "it1-soc-scuola",
+   "it1-soc-tempo",
+   "it1-soc-strada",
+   "it1-soc-famiglia",
+   "it1-soc-feste",
+   "it1-soc-paese",
+   "it1-soc-racconti",
+   "it1-soc-italia",
+   "it1-soc-insieme",
+   "it1-soc-lavoro"
+  ]
+ }
+}

@@ -1,0 +1,664 @@
+{
+ "id": "wave-rdr-da",
+ "_note": "Minibøger (Daily Teaching System, Part 8): the Danish series, begun 2026-12-28 with batch 1: 39 lydrette minibøger (trin 2 to 14) and 21 minibøger med billeder (niveau A to C), their versions to colour (where every picture has its line-art twin), and the Read and Talk page of every book. Lesson pages: not for search engines. The books a child reads carry a page-turn screen.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "da"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-628",
+  "K-629",
+  "K-630",
+  "K-631"
+ ],
+ "levels": {
+  "K-628": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "mia-og-leo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ro-mor",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lea-og-mis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-bi-i-en-bil",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ti-ben",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bo-har-en-banan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-ta-i-en-hat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "har-far-har",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "er-der-en-bus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "er-du-her-mis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "adam-er-en-ko",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kan-ida-ga",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "et-aeg-til-far",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-mus-til-mis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "et-lyn",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "et-fro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "alma-kan-ikke-na",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "klara-star-klar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "manen-gar-med",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "stine-og-paeren",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sofie-laeser",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-alt-for-stor-ost",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hop-fro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "telt-i-haven",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvor-er-ella",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "klokken-er-fem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kassen-er-en-bil",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "laererens-briller",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-lille-fisk",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "et-kys-til-alle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "grod-til-nissen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mudder-pa-stien",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-bad-af-et-blad",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "onkels-kuffert",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-lyd-i-aegget",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gyngen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "flag-pa-bordet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "emma-er-syg",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kartofler-i-jorden",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-629": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "min-madpakke",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-bondegarden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "min-cykel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-legepladsen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mit-regntoj",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fugle-i-haven",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-skoven",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fastelavn",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-koger-suppe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sov-godt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-biblioteket",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-kan-svomme",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-spiller-musik",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-bor-her",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "det-sner",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-er-jeg",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bien-og-blomsten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "juleaften",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-frikvarteret",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-stranden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-besoger-farmor",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-630": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "pa-bondegarden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-spiller-musik",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-bor-her",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bien-og-blomsten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "juleaften",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-631": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "mia-og-leo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ro-mor",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lea-og-mis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-bi-i-en-bil",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ti-ben",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bo-har-en-banan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-ta-i-en-hat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "har-far-har",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "er-der-en-bus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "er-du-her-mis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "adam-er-en-ko",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kan-ida-ga",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "et-aeg-til-far",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-mus-til-mis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "et-lyn",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "et-fro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "alma-kan-ikke-na",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "klara-star-klar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "manen-gar-med",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "stine-og-paeren",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sofie-laeser",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-alt-for-stor-ost",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hop-fro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "telt-i-haven",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvor-er-ella",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "klokken-er-fem",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kassen-er-en-bil",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "laererens-briller",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "den-lille-fisk",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "et-kys-til-alle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "grod-til-nissen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mudder-pa-stien",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-bad-af-et-blad",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "onkels-kuffert",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "en-lyd-i-aegget",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gyngen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "flag-pa-bordet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "emma-er-syg",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kartofler-i-jorden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "min-madpakke",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-bondegarden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "min-cykel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-legepladsen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mit-regntoj",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fugle-i-haven",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-skoven",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fastelavn",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-koger-suppe",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sov-godt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-biblioteket",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-kan-svomme",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-spiller-musik",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-bor-her",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "det-sner",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hvem-er-jeg",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bien-og-blomsten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "juleaften",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-frikvarteret",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pa-stranden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-besoger-farmor",
+     "seedVariant": 1
+    }
+   ]
+  }
+ }
+}

@@ -459,5 +459,10 @@
   "picture-tracing": {
     "full": "At tegne efter stregerne på hele billeder træner finmotorikken, en rolig blyantføring og samarbejdet mellem øje og hånd, før barnet skal skrive.",
     "short": "Finmotorik og blyantføring med hele billeder"
+  },
+  "readers": {
+    "full": "En lille bog, som barnet selv kan læse, giver mod på at læse mere: Hvert ord kan læses med de bogstaver, barnet har lært, eller det er et ordbillede eller et billedord, som I siger sammen først.",
+    "short": "En lille bog, som barnet folder, læser selv og tager med hjem.",
+    "levelSetShort": "En lille bog, som barnet folder, læser selv og tager med hjem."
   }
 }

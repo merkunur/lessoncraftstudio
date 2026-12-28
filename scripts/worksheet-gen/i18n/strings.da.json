@@ -5032,5 +5032,21 @@
   "G2-518": {
     "title": "Regnehistorier med længder",
     "instruction": "Læs hver regnehistorie. Skriv i blokmodellen de to længder, du kender, og et spørgsmålstegn for den længde, du skal finde. Den største længde skal stå i den øverste blok. Skriv et regnestykke. Skriv så svaret."
+  },
+  "K-628": {
+    "title": "{U}",
+    "instruction": "Fold den øverste halvdel bagud og så den venstre halvdel bagud. Så har du en lille bog. Læs hver side, og tegn det, der sker."
+  },
+  "K-629": {
+    "title": "{U}",
+    "instruction": "Fold den øverste halvdel bagud og så den venstre halvdel bagud. Så har du en lille bog. Sæt ord på billederne sammen. Læs så, og peg på hvert ord."
+  },
+  "K-630": {
+    "title": "{U}",
+    "instruction": "Fold den øverste halvdel bagud og så den venstre halvdel bagud. Så har du en lille bog. Sæt ord på billederne sammen. Læs hver side, og farvelæg billederne."
+  },
+  "K-631": {
+    "title": "{U}: Læs og snak",
+    "instruction": "Læs bogen en gang til. Snak så om den med en voksen."
   }
 }

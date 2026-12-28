@@ -139,6 +139,12 @@ const SCREEN_UI = {
     done: 'Luit koko kirjan!', again: 'Lue uudelleen', print: 'Tulosta kirja',
     retell: 'Kerro nyt jollekin, mitä kirjassa tapahtui.',
   },
+  // Danish (2026-12-28)
+  da: {
+    back: 'Tilbage', next: 'Næste', end: 'Slut', page: 'Side {n} af {total}', cover: 'Forside',
+    done: 'Du har læst hele bogen!', again: 'Læs igen', print: 'Print bogen',
+    retell: 'Fortæl nu nogen, hvad der sker i bogen.',
+  },
 };
 /* The booklet's paper strings (2026-12-13): the fold-and-nest instruction of the picture reader and of its version to
    colour, the heading of sheet 2, the heading of the second page of Read and Talk. Only a language with booklets has them. */
@@ -191,6 +197,13 @@ const BOOKLET_UI = {
     sheet2: '{T}: arkki 2 (tulee arkin 1 sisään)',
     words: '{T}: kirjan sanat',
   },
+  // Danish (2026-12-28: niveau G to I)
+  da: {
+    theme: 'Fold hvert ark: først den øverste halvdel bagud, så den venstre halvdel bagud. Læg ark 2 ind i ark 1, og hæft eller lim i ryggen. Sæt ord på billederne sammen. Læs så side for side.',
+    color: 'Fold hvert ark: først den øverste halvdel bagud, så den venstre halvdel bagud. Læg ark 2 ind i ark 1, og hæft eller lim i ryggen. Sæt ord på billederne sammen, læs hver side, og farvelæg.',
+    sheet2: '{T}: ark 2 (lægges ind i ark 1)',
+    words: '{T}: ordene i bogen',
+  },
 };
 /* Levels F to I (2026-12-23, six languages): the finger under every word belongs to the first levels (A to E); a child at Level F
    reads in phrases. `mini` = the line of the one-sheet book (Level F; the booklets of G to I have theirs above), `screen` =
@@ -204,6 +217,7 @@ const NO_FINGER = {
   fr: { mini: 'Plie la moitié du haut vers l’arrière, puis la moitié gauche vers l’arrière : voilà un petit livre. Nommez d’abord les images ensemble. Puis lis le livre page par page.', screen: 'Nommez d’abord l’image ensemble. Lis ensuite la page. Puis touche Suivant.' },
   nl: { mini: 'Vouw eerst de bovenste helft naar achteren, dan de linkerhelft. Zo krijg je een klein boekje. Benoem samen de plaatjes. Lees dan bladzijde voor bladzijde.', screen: 'Benoem eerst samen het plaatje. Lees dan de bladzijde. Tik daarna op Volgende.' },
   fi: { mini: 'Taita ensin yläpuolisko taakse ja sitten vasen puolisko taakse, niin saat pienen kirjan. Nimetkää kuvat yhdessä. Lue sitten sivu kerrallaan.', screen: 'Nimetkää kuva ensin yhdessä. Lue sitten sivu. Paina Seuraava.' },
+  da: { mini: 'Fold den øverste halvdel bagud og så den venstre halvdel bagud. Så har du en lille bog. Sæt ord på billederne sammen. Læs så side for side.', screen: 'Sæt først ord på billedet sammen. Læs så siden. Tryk på Næste.' },
 };
 const noFinger = (loc, b, cfg) => (cfg.mode === 'theme' && !cfg.bw && b.level >= NO_FINGER_FROM && NO_FINGER[loc]) || null;
 const bookletUi = (loc) => {
@@ -266,6 +280,8 @@ function makeReaderBook(cfg) {
     bookDescription: (unit, loc, grade) => {
       const own = cfg.i18n[loc], b = own && own.desc && booksOf(loc).find((x) => x.id === unit); if (!b) return null;
       const text = own.descFrom && b.series === 'first' && b.stage >= own.seoNameFrom.stage ? own.descFrom : own.descBooklet && b.pages.length === 7 ? own.descBooklet : own.desc;
+      // (da 2026-12-28) "til børnehaveklassen", "til 1. klasse"
+      if (loc === 'da') return sheetTitle(text, b.title).replace('{G}', String(grade).replace(/^Børnehaveklasse$/, 'børnehaveklassen')).replace('{N}', b.stage).replace('{Q}', { 2: 'to', 3: 'tre', 4: 'fire' }[b.talk.length]) + ' PDF til print.';
       const t = sheetTitle(text, b.title).replace('{G}', String(grade).replace(/luokka$/, 'luokalle')).replace('{N}', b.stage).replace('{Q}', { 2: 'kaksi', 3: 'kolme', 4: 'neljä' }[b.talk.length]);
       return t + ' Tulostettava PDF.';   // never "free": a download needs an account (2026-12-23)
     },
@@ -316,7 +332,9 @@ function makeReaderBook(cfg) {
           (loc === 'no' && (b.series === 'first' ? b.stage >= 15 : !['A', 'B', 'C'].includes(b.level))) ||
           (loc === 'fr' && (b.series === 'first' ? b.stage >= 15 || b.pages.join('').length > 130 : !['A', 'B', 'C'].includes(b.level))) ||
           // Finnish (2026-12-24): taso D on, and the minikirjat of vaihe 11 on (long words, their chips printed in syllables)
-          (loc === 'fi' && (b.series === 'first' ? b.stage >= 11 : !['A', 'B', 'C'].includes(b.level)));
+          (loc === 'fi' && (b.series === 'first' ? b.stage >= 11 : !['A', 'B', 'C'].includes(b.level))) ||
+          // Danish (2026-12-28): niveau D on, and the minibøger of trin 15 to 17
+          (loc === 'da' && (b.series === 'first' ? b.stage >= 15 : !['A', 'B', 'C'].includes(b.level)));
         const fiFirst = loc === 'fi' && b.series === 'first';   // Finnish names the letters AND the new kind of syllable, a line each
         const kinds = b.series === 'first' ? [['decodable', S('wSound')], ['heart', svNew ? 'Hjärtord' : S('wHeart')]] : [['new', (w.new && w.new.length === 1 && (cfg.i18n[loc] || {}).wNew1) || S('wNew')], ['picture', S('wPicture')], ['sight', S('wSight')], ['decodable', S('wSound')]];
         if (numbers.length) { w.number = numbers; if (!w.new.length) kinds.splice(0, 1, ['number', S(numbers.length === 1 ? 'wNumber1' : 'wNumber')]); }   // beside new words the numbers stand under them, in the same cell
@@ -363,7 +381,7 @@ function makeReaderBook(cfg) {
         // German picture readers from Lesestufe D on (G2a): a page of four lines shows its picture smaller on the screen, so
         // the lines stay in the square card on a phone (gate-screen S4 at 320-412 px); every other page as before
         // (Swedish nivå D on the same, 2026-12-21)
-        const screenSmall = (t) => (loc === 'de' || loc === 'sv' || loc === 'nl' || loc === 'fr' || loc === 'fi') && b.series === 'theme' && !['A', 'B', 'C'].includes(b.level) && linesOf(t).length >= 4;
+        const screenSmall = (t) => (loc === 'de' || loc === 'sv' || loc === 'nl' || loc === 'fr' || loc === 'fi' || loc === 'da') && b.series === 'theme' && !['A', 'B', 'C'].includes(b.level) && linesOf(t).length >= 4;
         // Dutch books before the capitals are taught print their cover in small letters (coverLines): the screen cover too
         const screenTitle = loc === 'nl' && b.coverLines ? gate.plain(b.coverLines) : b.title;
         const book = {

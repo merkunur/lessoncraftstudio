@@ -4896,7 +4896,11 @@
           "nl": "leesboekjes",
           "fr": "petits-livres",
           "no": "smaboker",
-          "fi": "minikirjat"
+          "fi": "minikirjat",
+          "da": "miniboeger",
+          "it": "libretti",
+          "es": "minilibros",
+          "pt": "livrinhos"
         },
         "name": {
           "en": "Readers",
@@ -4905,7 +4909,11 @@
           "nl": "Leesboekjes",
           "fr": "Petits livres",
           "no": "Småbøker",
-          "fi": "Minikirjat"
+          "fi": "Minikirjat",
+          "da": "Minibøger",
+          "it": "Libretti",
+          "es": "Minilibros",
+          "pt": "Livrinhos"
         }
       },
       "secret-code": {

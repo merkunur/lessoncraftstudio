@@ -4165,6 +4165,16 @@
      "grade": "1-2"
     },
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K4",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "prepares",
      "grade": "P"
@@ -4190,6 +4200,21 @@
      "grade": "1-2"
     },
     {
+     "id": "BH.0.O1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.1.M1",
      "rel": "teaches",
      "grade": "P"
@@ -4210,16 +4235,25 @@
   "K:book-parts": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:books-screens-sounds": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.6.4",
      "rel": "teaches",
@@ -4236,8 +4270,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:my-favourite-media": {
    "rows": [
@@ -4263,6 +4296,11 @@
   "K:print-around-us": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.5",
      "rel": "teaches",
      "grade": "P"
@@ -4273,8 +4311,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:class-tools": {
    "rows": [
@@ -4290,13 +4327,17 @@
   "K:left-to-right": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:letter-or-word": {
    "rows": [
@@ -4312,6 +4353,11 @@
   "K:write-for-a-reason": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "teaches",
      "grade": "P"
@@ -4322,8 +4368,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:make-a-list": {
    "rows": [
@@ -4353,20 +4398,40 @@
   "K:spoken-written-words": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:spaces-between-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:listening-to-noises": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.4.7",
      "rel": "teaches",
@@ -4378,8 +4443,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:rhyme": {
    "rows": [
@@ -4391,6 +4455,11 @@
     {
      "id": "BH.0.O1",
      "rel": "prepares",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
      "grade": "0"
     },
     {
@@ -4425,6 +4494,11 @@
    "rows": [
     {
      "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K4",
      "rel": "teaches",
      "grade": "0"
     },
@@ -4469,6 +4543,11 @@
   "K:same-or-different-words": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.1",
      "rel": "teaches",
      "grade": "P"
@@ -4479,8 +4558,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:say-close-sounds": {
    "rows": [
@@ -4501,7 +4579,7 @@
    "rows": [
     {
      "id": "BH.0.O1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "0"
     },
     {
@@ -4520,6 +4598,11 @@
   "K:how-many-words": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.1",
      "rel": "teaches",
      "grade": "P"
@@ -4530,19 +4613,22 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:long-and-short-words": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.1",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:category-sort": {
    "rows": [
@@ -4572,6 +4658,16 @@
      "grade": "0"
     },
     {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "prepares",
      "grade": "P"
@@ -4588,8 +4684,23 @@
     },
     {
      "id": "DAN.2.K2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
     },
     {
      "id": "DPL.3.6",
@@ -4602,6 +4713,16 @@
   "K:write-my-name": {
    "rows": [
     {
+     "id": "BH.0.O1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "teaches",
      "grade": "P"
@@ -4612,14 +4733,18 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:type-my-name": {
    "rows": [
     {
      "id": "BH.0.O1",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
      "grade": "0"
     },
     {
@@ -4678,16 +4803,25 @@
   "K:syllable-blend-take-away-swap": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.1",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:two-words-make-one": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.1",
      "rel": "teaches",
@@ -4699,30 +4833,37 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:onset-rime-blend": {
    "rows": [
     {
-     "id": "DPL.3.1",
-     "rel": "prepares",
-     "grade": "P"
-    }
-   ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
-  },
-  "K:push-the-sounds": {
-   "rows": [
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.1",
      "rel": "prepares",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
+  },
+  "K:push-the-sounds": {
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "DPL.3.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
   },
   "K:letter-case": {
    "rows": [
@@ -4760,6 +4901,21 @@
      "grade": "0"
     },
     {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
      "id": "DPL.3.1",
      "rel": "teaches",
      "grade": "P"
@@ -4775,6 +4931,16 @@
   "K:label-first-sounds": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.O1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "prepares",
      "grade": "P"
@@ -4785,8 +4951,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:category-odd-one-out": {
    "rows": [
@@ -4829,7 +4994,13 @@
    "by": "authored"
   },
   "K:two-meanings": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
    "by": "authored"
   },
   "K:decorate-a-word": {
@@ -4855,6 +5026,16 @@
   "K:act-out-verbs": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K4",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.4",
      "rel": "teaches",
      "grade": "P"
@@ -4870,11 +5051,15 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:real-life-word-connections": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.4",
      "rel": "teaches",
@@ -4886,15 +5071,24 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:alphabet-order": {
    "rows": [
     {
      "id": "BH.0.O1",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "0"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -4962,6 +5156,11 @@
      "grade": "1-2"
     },
     {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.6.5",
      "rel": "teaches",
      "grade": "P"
@@ -4982,13 +5181,17 @@
   "K:story-who-where": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:story-that-repeats": {
    "rows": [
@@ -5018,6 +5221,16 @@
   "K:characters-in-a-play": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K4",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.6.4",
      "rel": "teaches",
      "grade": "P"
@@ -5033,11 +5246,15 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:retell-beginning-middle-end": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.1",
      "rel": "teaches",
@@ -5054,11 +5271,15 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:problem-and-solution": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.6",
      "rel": "teaches",
@@ -5070,8 +5291,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:story-questions": {
    "rows": [
@@ -5142,6 +5362,11 @@
   "K:predict-and-find-clues": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "teaches",
      "grade": "P"
@@ -5152,8 +5377,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:fix-up-tools": {
    "none": "not yet read against this curriculum",
@@ -5161,6 +5385,11 @@
   },
   "K:new-word-in-a-story": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.4",
      "rel": "teaches",
@@ -5172,8 +5401,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:author-illustrator-story": {
    "rows": [
@@ -5205,6 +5433,11 @@
   "K:choose-a-book-and-read": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "teaches",
      "grade": "P"
@@ -5220,11 +5453,20 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:whole-body-listening": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.3",
      "rel": "teaches",
@@ -5236,11 +5478,15 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:listen-and-follow-directions": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.4",
      "rel": "teaches",
@@ -5252,8 +5498,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:listen-to-an-explanation": {
    "rows": [
@@ -5278,6 +5523,16 @@
   "K:talk-rules": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.3",
      "rel": "teaches",
      "grade": "P"
@@ -5298,8 +5553,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:opinions-i-hear": {
    "rows": [
@@ -5354,6 +5608,16 @@
   "K:voice-that-fits": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.2",
      "rel": "teaches",
      "grade": "P"
@@ -5364,11 +5628,15 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:keep-a-conversation-going": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.3",
      "rel": "teaches",
@@ -5385,8 +5653,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:why-we-talk": {
    "rows": [
@@ -5411,6 +5678,16 @@
   "K:greet-ask-and-tell": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.2.3",
      "rel": "teaches",
      "grade": "P"
@@ -5431,11 +5708,20 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:follow-steps-in-order": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.4",
      "rel": "teaches",
@@ -5447,13 +5733,17 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:teach-a-game": {
    "rows": [
     {
      "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K1",
      "rel": "teaches",
      "grade": "0"
     },
@@ -5478,6 +5768,16 @@
   "K:ask-for-help": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.2",
      "rel": "teaches",
      "grade": "P"
@@ -5493,11 +5793,15 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:tell-an-experience": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.M2",
      "rel": "teaches",
@@ -5509,8 +5813,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:news-of-the-week": {
    "rows": [
@@ -5612,6 +5915,11 @@
   "K:dictate-a-story": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "teaches",
      "grade": "P"
@@ -5627,11 +5935,15 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:describe-and-say-more": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.4",
      "rel": "teaches",
@@ -5643,8 +5955,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:my-new-words": {
    "rows": [
@@ -5685,6 +5996,16 @@
   "K:speak-clearly": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.M2",
      "rel": "teaches",
      "grade": "P"
@@ -5695,8 +6016,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:watch-your-listeners": {
    "rows": [
@@ -5726,16 +6046,30 @@
   "K:pictures-and-words": {
    "rows": [
     {
+     "id": "BH.0.K4",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:compare-two-stories": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.6",
      "rel": "prepares",
@@ -5747,8 +6081,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:same-tale-two-languages": {
    "rows": [
@@ -5801,6 +6134,11 @@
   "K:fairy-tale-fable-rhyme": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.6.4",
      "rel": "prepares",
      "grade": "P"
@@ -5811,11 +6149,20 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:rhyme-and-beat-in-poems": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K4",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.1",
      "rel": "teaches",
@@ -5832,11 +6179,15 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:story-reminds-me-of": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.6.5",
      "rel": "teaches",
@@ -5848,8 +6199,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:naming-and-action-words": {
    "none": "not yet read against this curriculum",
@@ -5862,6 +6212,16 @@
   "K:place-words": {
    "rows": [
     {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.5.11",
      "rel": "teaches",
      "grade": "P"
@@ -5872,11 +6232,26 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:capital-letter": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:period-or-question-mark": {
@@ -5893,13 +6268,17 @@
   "K:make-the-sentence-longer": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.4",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:sound-position": {
    "rows": [
@@ -5930,12 +6309,22 @@
    "rows": [
     {
      "id": "BH.0.O1",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "0"
     },
     {
      "id": "DAN.2.O3",
      "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -5995,12 +6384,22 @@
     },
     {
      "id": "DAN.2.O3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     },
     {
      "id": "DAN.2.O1",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
      "grade": "1-2"
     },
     {
@@ -6015,13 +6414,28 @@
    "rows": [
     {
      "id": "BH.0.O1",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "0"
     },
     {
      "id": "DAN.2.O3",
      "rel": "prepares",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
     }
    ],
    "by": "authored"
@@ -6035,8 +6449,18 @@
     },
     {
      "id": "DAN.2.O1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
     },
     {
      "id": "DPL.3.6",
@@ -6059,6 +6483,11 @@
      "grade": "0"
     },
     {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
      "id": "DPL.3.4",
      "rel": "teaches",
      "grade": "P"
@@ -6069,13 +6498,17 @@
   "K:say-it-right": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.4",
      "rel": "prepares",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:word-parts-s-un-less": {
    "none": "not yet read against this curriculum",
@@ -6115,13 +6548,18 @@
    "rows": [
     {
      "id": "DAN.2.O1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     },
     {
      "id": "DAN.2.K1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
     }
    ],
    "by": "authored"
@@ -6131,26 +6569,62 @@
    "by": "authored"
   },
   "K:picture-dictionary": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "BH.0.O1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
    "by": "authored"
   },
   "K:read-picture-book": {
    "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.6",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:read-decodable-text": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:fact-text-key-details": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.6",
      "rel": "teaches",
@@ -6162,8 +6636,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:new-word-in-a-fact-text": {
    "rows": [
@@ -6195,24 +6668,32 @@
   "K:fact-book-or-story-book": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.6",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:is-it-true-in-media": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.6.10",
      "rel": "prepares",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for what is true in pictures, videos and advertisements"
+   "by": "authored"
   },
   "K:true-tale-or-ad": {
    "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for advertisements or the truth of pictures",
@@ -6236,6 +6717,11 @@
   "K:posters-persuade": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.6.10",
      "rel": "prepares",
      "grade": "P"
@@ -6246,19 +6732,22 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:pictures-and-text": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.6",
      "rel": "prepares",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:first-then": {
    "rows": [
@@ -6279,6 +6768,11 @@
   "K:numbered-steps-how-to": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.5",
      "rel": "teaches",
      "grade": "P"
@@ -6289,8 +6783,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:two-texts-one-topic": {
    "none": "not yet read against this curriculum",
@@ -6298,6 +6791,16 @@
   },
   "K:opinion-favorite-why": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.M2",
      "rel": "teaches",
@@ -6309,8 +6812,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:author-study": {
    "rows": [
@@ -6365,6 +6867,11 @@
   "K:small-moment-draw-write": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.M2",
      "rel": "teaches",
      "grade": "P"
@@ -6375,11 +6882,15 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:ways-to-send-a-message": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.5",
      "rel": "teaches",
@@ -6391,8 +6902,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:my-own-message": {
    "rows": [
@@ -6422,6 +6932,16 @@
   "K:what-to-share-online": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.6.10",
      "rel": "teaches",
      "grade": "P"
@@ -6432,8 +6952,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:authors-chair-add-detail": {
    "none": "not yet read against this curriculum",
@@ -6441,6 +6960,16 @@
   },
   "K:share-and-celebrate": {
    "rows": [
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K4",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.1.1",
      "rel": "teaches",
@@ -6457,11 +6986,20 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:class-thank-you-note": {
    "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
     {
      "id": "DPL.3.6",
      "rel": "teaches",
@@ -6478,8 +7016,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:fix-the-spelling": {
    "none": "not yet read against this curriculum",
@@ -6494,8 +7031,23 @@
     },
     {
      "id": "DAN.2.K2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
     },
     {
      "id": "DPL.3.6",
@@ -6511,6 +7063,11 @@
      "id": "BH.0.K1",
      "rel": "teaches",
      "grade": "0"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -6597,18 +7154,50 @@
     },
     {
      "id": "DAN.2.O3",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
    "by": "authored"
   },
   "1:counting-out-rhymes": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for counting-out rhymes said by heart",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:riddles": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for riddles",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:pictures-numbers-letters": {
@@ -6616,7 +7205,28 @@
    "by": "authored"
   },
   "1:letter-sound-intro": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:front-or-back-vowel": {
@@ -6624,11 +7234,23 @@
    "by": "authored"
   },
   "1:sit-and-hold-the-pencil": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:handwriting-start-and-line": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:print-every-letter": {
@@ -6650,6 +7272,11 @@
      "id": "DAN.2.O1",
      "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -6659,7 +7286,18 @@
    "by": "authored"
   },
   "1:add-change-take-away-a-sound": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:sound-dictation": {
@@ -6700,7 +7338,18 @@
    "by": "authored"
   },
   "1:blends-start": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:blends-end": {
@@ -6711,6 +7360,21 @@
    "rows": [
     {
      "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
      "rel": "teaches",
      "grade": "1-2"
     }
@@ -6728,6 +7392,11 @@
      "id": "DAN.2.O3",
      "rel": "prepares",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -6740,12 +7409,17 @@
    "rows": [
     {
      "id": "DAN.2.O1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     },
     {
      "id": "DAN.2.O3",
      "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -6756,7 +7430,18 @@
    "by": "authored"
   },
   "1:two-syllable-words-soft-e": {
-   "none": "a point of Dutch reading: the soft e of words like bakker, water and geluk",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:be-ge-ver-je-ig-lijk": {
@@ -6764,11 +7449,33 @@
    "by": "authored"
   },
   "1:tricky-words-said-was-of-could": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:flash-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:write-function-words": {
@@ -6798,7 +7505,17 @@
     },
     {
      "id": "DAN.2.K1",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -6845,11 +7562,38 @@
    "by": "authored"
   },
   "1:fix-up-strategies": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:repeated-reading": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:read-with-punctuation": {
@@ -6868,6 +7612,11 @@
      "id": "BH.0.O1",
      "rel": "extends",
      "grade": "0"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -6876,7 +7625,7 @@
    "rows": [
     {
      "id": "DAN.2.K1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     },
     {
@@ -6891,7 +7640,7 @@
    "rows": [
     {
      "id": "DAN.2.K4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -6921,7 +7670,7 @@
    "rows": [
     {
      "id": "DAN.2.K1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     },
     {
@@ -6936,12 +7685,22 @@
    "rows": [
     {
      "id": "DAN.2.K2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     },
     {
      "id": "DAN.2.O2",
      "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -6971,7 +7730,12 @@
     },
     {
      "id": "DAN.2.K3",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -6986,7 +7750,13 @@
    "by": "authored"
   },
   "1:story-key-details": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:clues-and-smart-guesses": {
@@ -6994,15 +7764,37 @@
    "by": "authored"
   },
   "1:characters-setting-events": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:characters-and-setting-in-a-play": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:retell-and-lesson": {
    "rows": [
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
     {
      "id": "DPL.3.6",
      "rel": "prepares",
@@ -7014,8 +7806,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "1:show-a-story-your-way": {
    "rows": [
@@ -7026,14 +7817,30 @@
     },
     {
      "id": "DAN.2.K3",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
    "by": "authored"
   },
   "1:feeling-and-sense-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:who-tells-the-story": {
@@ -7053,14 +7860,21 @@
    "by": "authored"
   },
   "1:book-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:borrow-a-library-book": {
-   "none": "no goal of this curriculum for these grades names the library",
-   "by": "authored"
-  },
-  "1:reading-bingo": {
    "rows": [
     {
      "id": "DAN.2.K1",
@@ -7070,24 +7884,84 @@
    ],
    "by": "authored"
   },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:my-reading-story": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:connections-and-comments": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:talk-rules": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:ask-to-clear-it-up": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:show-and-tell": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:ask-the-speaker": {
@@ -7107,7 +7981,13 @@
    "by": "authored"
   },
   "1:follow-oral-instructions": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:key-details-read-aloud": {
@@ -7115,15 +7995,38 @@
    "by": "authored"
   },
   "1:language-portrait": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:listen-to-nynorsk": {
-   "none": "a point of Norwegian: nynorsk, the second written form of the language",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:recite-poem": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:write-in-the-style-of": {
@@ -7141,7 +8044,18 @@
    "by": "authored"
   },
   "1:long-or-short-vowel": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:first-double-consonants": {
@@ -7153,7 +8067,17 @@
     },
     {
      "id": "DAN.2.O3",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -7183,7 +8107,7 @@
    "rows": [
     {
      "id": "DAN.2.K4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -7193,7 +8117,12 @@
    "rows": [
     {
      "id": "DAN.2.K4",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -7216,7 +8145,18 @@
    "by": "authored"
   },
   "1:joining-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:complete-sentences": {
@@ -7260,11 +8200,33 @@
    "by": "authored"
   },
   "1:opinion-and-reason": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:all-about-a-topic": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:class-how-to-book": {
@@ -7280,7 +8242,18 @@
    "by": "authored"
   },
   "1:revise-and-edit-checklist": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:fix-spelling-and-publish": {
@@ -7296,7 +8269,7 @@
     },
     {
      "id": "DAN.2.K1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -7307,19 +8280,35 @@
    "by": "authored"
   },
   "1:words-by-category": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:root-words": {
    "rows": [
     {
      "id": "DAN.2.O3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     },
     {
      "id": "DAN.2.O1",
      "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -7353,15 +8342,38 @@
    "by": "authored"
   },
   "1:write-a-sentence": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:write-about-myself": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:list-and-note": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:greeting-card": {
@@ -7390,11 +8402,28 @@
    "by": "authored"
   },
   "1:keyboard-writing": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:info-text-key-details": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:connect-two-things": {
@@ -7410,15 +8439,33 @@
    "by": "authored"
   },
   "1:story-or-fact-text": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:read-picture-instructions": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:writing-tells-something": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:main-topic-key-details": {
@@ -7430,7 +8477,18 @@
    "by": "authored"
   },
   "1:parts-of-digital-texts": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:key-idea-from-pictures": {
@@ -7442,7 +8500,13 @@
    "by": "authored"
   },
   "1:text-features": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:compare-two-texts": {
@@ -7460,11 +8524,43 @@
    "by": "authored"
   },
   "2:one-sound-several-spellings": {
-   "none": "a point of French spelling: one sound that is written in several ways",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:short-or-long-vowel": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:add-take-away-change-sound": {
@@ -7472,7 +8568,28 @@
    "by": "authored"
   },
   "2:vowel-length-word-pairs": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:hard-and-soft-vowels": {
@@ -7480,7 +8597,28 @@
    "by": "authored"
   },
   "2:sj-sound": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:tj-sound": {
@@ -7488,7 +8626,28 @@
    "by": "authored"
   },
   "2:j-sound": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:sj-or-tj": {
@@ -7570,6 +8729,11 @@
      "id": "DAN.2.O2",
      "rel": "prepares",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -7583,7 +8747,18 @@
    "by": "authored"
   },
   "2:sentence-types": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:negative-exclamative": {
@@ -7596,20 +8771,48 @@
      "id": "DAN.2.K2",
      "rel": "prepares",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
   },
   "2:writing-tools-and-legible-script": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:copy-correctly": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:fair-copy": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:cloze-context": {
@@ -7632,6 +8835,11 @@
     {
      "id": "DAN.2.K4",
      "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -7673,7 +8881,13 @@
    "by": "authored"
   },
   "2:predict-and-check": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:what-i-knew-what-i-learned": {
@@ -7681,39 +8895,136 @@
    "by": "authored"
   },
   "2:hard-words-detective": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:pictures-in-the-head": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:questions-on-and-between-lines": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:tell-the-most-important": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:reading-in-phrases": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:partner-reading": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:repeated-reading": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:word-classes": {
    "rows": [
     {
      "id": "DAN.2.K4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -7733,7 +9044,23 @@
    "by": "authored"
   },
   "2:articles-definite-indefinite": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:plural-nouns": {
@@ -7745,7 +9072,12 @@
     },
     {
      "id": "DAN.2.K4",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -7769,24 +9101,103 @@
      "id": "DAN.2.O3",
      "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
   },
   "2:ei-sound-eg-egn": {
-   "none": "a point of Norwegian spelling: the ei sound written ei, eg or egn",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:hv-words": {
-   "none": "a point of Norwegian spelling: the silent h before v (hva, hvem, hval)",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:silent-t-and-g": {
-   "none": "a point of Norwegian spelling: the silent t in huset and det and the silent g in words on ig",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:short-o-for-aa": {
-   "none": "a point of Norwegian spelling: the short å sound written with o",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:hear-r-after-vowel": {
@@ -7798,11 +9209,38 @@
    "by": "authored"
   },
   "2:m-or-mm": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:dictation-vowel-length": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:syllable-rules": {
@@ -7834,11 +9272,33 @@
    "by": "authored"
   },
   "2:practise-learning-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:typing-fluency": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for typing on a keyboard in these classes",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:dictation": {
@@ -7857,6 +9317,11 @@
      "id": "DAN.2.O3",
      "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -7865,7 +9330,7 @@
    "rows": [
     {
      "id": "DAN.2.K1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     },
     {
@@ -7877,19 +9342,25 @@
    "by": "authored"
   },
   "2:two-meanings-in-sentences": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:synonyms~doing-stage": {
    "rows": [
     {
      "id": "DAN.2.K1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     },
     {
      "id": "DAN.2.K2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -7904,7 +9375,13 @@
    "by": "authored"
   },
   "2:compare-with-adjectives": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:describe-precisely-with-adjectives": {
@@ -7919,13 +9396,28 @@
    "rows": [
     {
      "id": "DAN.2.K4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     },
     {
      "id": "DAN.2.O3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -7943,20 +9435,41 @@
    "by": "authored"
   },
   "2:expansion-test": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:pronouns": {
    "rows": [
     {
      "id": "DAN.2.K4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-2"
     },
     {
      "id": "DAN.2.K1",
      "rel": "prepares",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -7974,7 +9487,28 @@
    "by": "authored"
   },
   "2:silent-letters": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:long-vowels-two-syllable-words": {
@@ -7990,7 +9524,18 @@
    "by": "authored"
   },
   "2:spell-frequent-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:read-cursive": {
@@ -7999,12 +9544,43 @@
      "id": "DAN.2.K1",
      "rel": "prepares",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O1",
+     "rel": "teaches",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
   },
   "2:read-aloud-with-marks": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:compound-words": {
@@ -8018,6 +9594,16 @@
      "id": "DAN.2.K4",
      "rel": "prepares",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O1",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -8026,7 +9612,17 @@
    "rows": [
     {
      "id": "DAN.2.O3",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -8043,6 +9639,16 @@
      "id": "DAN.2.O1",
      "rel": "prepares",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -8070,6 +9676,11 @@
      "id": "DAN.2.O1",
      "rel": "prepares",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -8132,7 +9743,18 @@
    "by": "authored"
   },
   "2:revise-edit-story": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:feedback-and-writing-goal": {
@@ -8175,7 +9797,13 @@
    "by": "authored"
   },
   "2:text-features": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:bold-words-in-a-text": {
@@ -8195,7 +9823,13 @@
    "by": "authored"
   },
   "2:steps-in-order": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:reasons-support-a-point": {
@@ -8203,7 +9837,18 @@
    "by": "authored"
   },
   "2:write-an-instruction": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:compare-two-animals": {
@@ -8241,12 +9886,28 @@
      "id": "DAN.4.K2",
      "rel": "prepares",
      "grade": "3-4"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O2",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
   },
   "2:animal-poster": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:digital-story": {
@@ -8260,6 +9921,11 @@
      "id": "BIL.3.K1",
      "rel": "teaches",
      "grade": "2-3"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -8290,27 +9956,68 @@
    "by": "authored"
   },
   "2:present-with-cue-cards": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:listen-and-comment": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:give-oral-instructions": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:spoken-and-written-language": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:read-nynorsk-text": {
-   "none": "a text in nynorsk, the second written form of Norwegian; no other language is met",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:dialects-ikke": {
-   "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:languages-around-us": {
@@ -8330,7 +10037,18 @@
    "by": "authored"
   },
   "2:draft-facts-closing": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:research-class-report": {
@@ -8342,7 +10060,18 @@
    "by": "authored"
   },
   "2:story-beginning-ending": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:why-the-setting-matters": {
@@ -8350,15 +10079,43 @@
    "by": "authored"
   },
   "2:describe-a-character": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:plan-story-map": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:write-story-three-parts": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:character-voices": {
@@ -8366,7 +10123,18 @@
    "by": "authored"
   },
   "2:play-a-character": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:write-short-fairy-tale": {
@@ -8385,35 +10153,93 @@
    "by": "authored"
   },
   "2:two-versions-of-a-tale": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:library-visit": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:book-profile": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:reading-journal": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:fairy-tale-features": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:poem-parts": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:rhyme-repeat-and-beat": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:tongue-twisters": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for play with the sounds of words as in tongue twisters in the second class",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:how-poems-look": {
@@ -8421,11 +10247,28 @@
    "by": "authored"
   },
   "2:build-on-others-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:tell-an-event-orally": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:ask-to-clarify": {
@@ -8449,7 +10292,13 @@
    "by": "authored"
   },
   "2:polite-requests": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:body-language-and-views": {
@@ -8461,7 +10310,18 @@
    "by": "authored"
   },
   "2:my-practice-plan": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:formal-and-informal-english": {
@@ -8477,7 +10337,18 @@
    "by": "authored"
   },
   "2:friendly-letter": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:short-message": {
@@ -8486,16 +10357,43 @@
      "id": "DAN.2.K2",
      "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
   },
   "2:write-an-invitation": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:capitals-special-names": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "3:closed-open-syllables": {
@@ -8547,7 +10445,13 @@
    "by": "authored"
   },
   "3:spell-common-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:ia-or-ija": {
@@ -8591,11 +10495,28 @@
    "by": "authored"
   },
   "3:e-or-ae": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the choice between e and æ, a point of Norwegian spelling",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:double-consonant-before-ending": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:proofread-and-publish": {
@@ -8622,6 +10543,11 @@
      "id": "DAN.2.O3",
      "rel": "extends",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -8631,7 +10557,23 @@
    "by": "authored"
   },
   "3:compound-nouns-and-linking-letters": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:hyphen-in-compounds": {
@@ -8639,14 +10581,25 @@
    "by": "authored"
   },
   "3:words-that-sound-alike": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:cursive-sentences": {
    "rows": [
     {
      "id": "DAN.4.K2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -8664,12 +10617,12 @@
    "rows": [
     {
      "id": "DAN.4.K2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3-4"
     },
     {
      "id": "DAN.4.K1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -8680,6 +10633,16 @@
     {
      "id": "DAN.4.K2",
      "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O1",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -8701,7 +10664,7 @@
    "rows": [
     {
      "id": "DAN.4.K1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3-4"
     },
     {
@@ -8716,13 +10679,18 @@
    "rows": [
     {
      "id": "DAN.4.K2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3-4"
     },
     {
      "id": "DAN.2.O3",
      "rel": "extends",
      "grade": "1-2"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -8732,7 +10700,13 @@
    "by": "authored"
   },
   "3:superordinate-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:root-clue-to-new-word": {
@@ -8744,7 +10718,13 @@
    "by": "authored"
   },
   "3:context-clues": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:word-partners-in-a-text": {
@@ -8752,7 +10732,18 @@
    "by": "authored"
   },
   "3:dictionary-glossary": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:look-up-base-form": {
@@ -8764,11 +10755,28 @@
    "by": "authored"
   },
   "3:proofread-own-text": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:story-evidence": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:purpose-predict-check": {
@@ -8792,11 +10800,23 @@
    "by": "authored"
   },
   "3:central-message": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:kinds-of-traditional-tales": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:kalevala-tales": {
@@ -8810,26 +10830,48 @@
    "by": "authored"
   },
   "3:folk-tale-features": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:tales-from-around-the-world": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:norse-myths": {
    "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
     {
      "id": "KRI.3.K3",
      "rel": "prepares",
      "grade": "1-3"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "3:characters-actions": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:major-minor-characters": {
@@ -8840,7 +10882,7 @@
    "rows": [
     {
      "id": "DAN.4.K1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -8851,15 +10893,38 @@
    "by": "authored"
   },
   "3:choose-a-book": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:find-a-book-in-the-library": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:chapter-book-log": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:book-presentation": {
@@ -8871,7 +10936,18 @@
    "by": "authored"
   },
   "3:story-discussion": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:discussion-rules": {
@@ -8901,19 +10977,58 @@
    "by": "authored"
   },
   "3:opinion-and-reason-in-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:ask-and-summarize": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:listen-for-main-idea": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:give-and-follow-directions": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:du-or-sie": {
@@ -8925,15 +11040,38 @@
    "by": "authored"
   },
   "3:compare-languages": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:nordic-neighbours": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the comparison of Norwegian, Swedish and Danish",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:short-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:tell-with-a-story-card": {
@@ -8941,7 +11079,18 @@
    "by": "authored"
   },
   "3:feedback-on-a-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:compare-solutions-and-team-feedback": {
@@ -8957,15 +11106,38 @@
    "by": "authored"
   },
   "3:tone-and-body-language": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:interview": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:answer-with-evidence": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:check-statements-against-text": {
@@ -8973,19 +11145,43 @@
    "by": "authored"
   },
   "3:prior-knowledge": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:mark-key-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:main-idea-key-details": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:text-features-search-tools": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:comic-web-page-audiobook": {
@@ -9001,14 +11197,21 @@
    "by": "authored"
   },
   "3:search-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:maps-diagrams-photos": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
-  },
-  "3:mind-map": {
    "rows": [
     {
      "id": "DAN.4.K1",
@@ -9018,8 +11221,29 @@
    ],
    "by": "authored"
   },
+  "3:mind-map": {
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:events-cause-effect": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:how-sentences-connect": {
@@ -9039,14 +11263,20 @@
    "by": "authored"
   },
   "3:who-wrote-it-and-why": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:check-a-claim": {
    "rows": [
     {
      "id": "DAN.4.K1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -9069,7 +11299,28 @@
    "by": "authored"
   },
   "3:opinion-and-reasons": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:linking-words": {
@@ -9089,7 +11340,13 @@
    "by": "authored"
   },
   "3:parts-of-speech": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:adverbs": {
@@ -9101,7 +11358,18 @@
    "by": "authored"
   },
   "3:plural-nouns": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:common-and-proper-nouns": {
@@ -9109,7 +11377,18 @@
    "by": "authored"
   },
   "3:noun-four-forms": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:what-the-ending-tells": {
@@ -9145,7 +11424,18 @@
    "by": "authored"
   },
   "3:past-tense-endings": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:verb-table": {
@@ -9157,11 +11447,23 @@
    "by": "authored"
   },
   "3:perfect-tense": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:future-tense": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:third-group-verbs": {
@@ -9169,7 +11471,18 @@
    "by": "authored"
   },
   "3:transform-a-text": {
-   "none": "no goal of this curriculum for these grades names the tenses of the verb",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:sentence-parts": {
@@ -9181,11 +11494,23 @@
    "by": "authored"
   },
   "3:predicate": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:subject": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:subject-verb-agreement": {
@@ -9193,11 +11518,33 @@
    "by": "authored"
   },
   "3:endings-that-agree": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:take-notes-and-sort": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:introduce-and-group": {
@@ -9209,7 +11556,18 @@
    "by": "authored"
   },
   "3:write-a-fact-text": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:short-research-report": {
@@ -9225,11 +11583,28 @@
    "by": "authored"
   },
   "3:joining-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:och-or-att": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:simple-compound-complex": {
@@ -9249,7 +11624,13 @@
    "by": "authored"
   },
   "3:comparing-adjectives-adverbs": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:adjective-with-or-without-e": {
@@ -9257,7 +11638,18 @@
    "by": "authored"
   },
   "3:adjective-suffixes-ig-lich": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:prepositional-phrases": {
@@ -9273,11 +11665,33 @@
    "by": "authored"
   },
   "3:sin-or-hans": {
-   "none": "a point of Swedish grammar: sin, sitt, sina beside hans, hennes, deras",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:de-or-dem": {
-   "none": "a point of Swedish grammar and spelling: de and dem, which sound alike in speech",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:homophones": {
@@ -9285,7 +11699,13 @@
    "by": "authored"
   },
   "3:end-marks-own-texts": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:capitals-in-titles": {
@@ -9297,19 +11717,48 @@
    "by": "authored"
   },
   "3:capital-or-small-letter": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:commas-in-lists": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:da-or-naar": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the choice between da and når, a point of Norwegian word use",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:comma-before-men": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the comma between two sentences joined by but",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:commas-in-addresses": {
@@ -9330,6 +11779,11 @@
      "id": "DAN.4.O2",
      "rel": "teaches",
      "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -9339,27 +11793,78 @@
    "by": "authored"
   },
   "3:story-opening": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:describe-the-setting": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:dialogue-and-description": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:time-words-in-stories": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:write-story-from-plan": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:story-endings": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:write-poems-with-craft": {
@@ -9367,7 +11872,23 @@
    "by": "authored"
   },
   "3:write-a-fairy-tale": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:words-for-effect": {
@@ -9379,43 +11900,133 @@
    "by": "authored"
   },
   "3:revise-a-story": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:final-copy": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:write-on-a-computer": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:write-a-report": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:write-for-a-reader": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:ask-permission-and-name-the-maker": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for permission to use the work of other people",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:write-a-letter-or-invitation": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:book-review": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:make-a-poster": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:describe-an-object": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:write-instructions": {
@@ -9423,15 +12034,33 @@
    "by": "authored"
   },
   "3:spoken-and-written": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:dialect-colloquial-standard": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:bokmaal-nynorsk-words": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the two written forms of Norwegian",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:bokmaal-nynorsk-sentences": {
@@ -9439,15 +12068,43 @@
    "by": "authored"
   },
   "3:read-nynorsk": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for a text in nynorsk",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:old-and-new-words": {
-   "none": "about words of the Dutch language that went out of use or are new; no other language is met",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:chapters-scenes-stanzas": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:rhyme-scheme-and-sound-devices": {
@@ -9455,18 +12112,35 @@
    "by": "authored"
   },
   "3:poem-rhyme-simile-repetition": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:wordplay": {
-   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for tongue twisters, riddles and puns",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:song-lyrics": {
    "rows": [
     {
      "id": "DAN.4.K3",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -9477,7 +12151,18 @@
    "by": "authored"
   },
   "3:write-a-poem": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:write-a-spell": {
@@ -9491,27 +12176,98 @@
    "by": "authored"
   },
   "3:prepare-reading-aloud": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:read-aloud-in-tandem": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:read-aloud-to-an-audience": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:measure-reading-fluency": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.O1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:freeze-frames": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:perform-a-play": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:point-of-view": {
@@ -9523,7 +12279,18 @@
    "by": "authored"
   },
   "3:literal-nonliteral": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:authors-tools": {
@@ -9539,11 +12306,33 @@
    "by": "authored"
   },
   "3:know-an-author": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:comics-and-picture-books": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:what-the-picture-adds": {
@@ -18646,7 +21435,13 @@
    "by": "authored"
   },
   "3:kind-words-online": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:respond-to-bullying": {
@@ -18698,6 +21493,11 @@
    "rows": [
     {
      "id": "BH.0.K4",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K1",
      "rel": "teaches",
      "grade": "0"
     },
@@ -18775,6 +21575,16 @@
      "id": "BIL.3.K2",
      "rel": "prepares",
      "grade": "2-3"
+    },
+    {
+     "id": "BH.0.K4",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
     },
     {
      "id": "DPL.6.4",
@@ -19106,13 +21916,22 @@
   "1:secret-code": {
    "rows": [
     {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.O1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
      "id": "DPL.3.5",
      "rel": "prepares",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "Decoding with a key is a puzzle with no goal."
+   "by": "authored"
   },
   "1:step-by-step-instructions": {
    "rows": [

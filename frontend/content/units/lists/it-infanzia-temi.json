@@ -1,0 +1,5204 @@
+{
+ "$comment": "Theme year of the scuola dell’infanzia (3 to 5 years, band P, the 3-year-olds first): 36 themes of one week, September to June, authored 2026-12-28 on the Indicazioni nazionali 2025 (INF25) and the Linee guida for educazione civica (CIVI); the five maths weeks of it-math-p.json are placed by plans.P. `settimana` = the frame of the week (cerchio, filastrocca, fuori, gioco, mani, libro, osservo, cura). `copies`: [copy, label] of a type; `needs` with copies = an easy copy of a type the world package builds. Source: stage-p/it/adapt-p.",
+ "plans": {
+  "P": [
+   "itp-benvenuti",
+   "itp-questo-sono-io",
+   "itp-amici",
+   "itp-frutta",
+   "itp-mat-quanti-siamo",
+   "itp-bosco",
+   "itp-animali-del-bosco",
+   "itp-pioggia-e-vento",
+   "itp-il-mio-corpo",
+   "itp-mat-forme",
+   "itp-diritti",
+   "itp-la-mia-casa",
+   "itp-luce-e-buio",
+   "itp-aspettando-natale",
+   "itp-feste",
+   "itp-befana",
+   "itp-inverno",
+   "itp-faccio-da-solo",
+   "itp-uccellini",
+   "itp-mat-ritmi",
+   "itp-carnevale",
+   "itp-colori",
+   "itp-emozioni",
+   "itp-musica",
+   "itp-salute",
+   "itp-mestieri",
+   "itp-pasqua",
+   "itp-mat-pesante-leggero",
+   "itp-primavera",
+   "itp-orto",
+   "itp-terra",
+   "itp-fiabe",
+   "itp-fattoria",
+   "itp-piccoli-animali",
+   "itp-mat-bottega",
+   "itp-paese",
+   "itp-lingue-e-cibi",
+   "itp-acqua",
+   "itp-cielo",
+   "itp-mare",
+   "itp-ciao"
+  ]
+ },
+ "units": [
+  {
+   "id": "itp-benvenuti",
+   "slug": "accoglienza-scuola-infanzia-3-anni",
+   "title": "Benvenuti, piccoli e grandi",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Accoglienza alla scuola dell’infanzia: attività 3 anni",
+   "metaDescription": "Accoglienza alla scuola dell’infanzia, 3 e 4 anni: {L} attività per salutarsi, trovare il proprio gancio, conoscere gli spazi e rimettere a posto i giochi.",
+   "weeks": 1,
+   "why": "I primi giorni un bambino di tre anni impara tre cose: chi c’è, dove sono le cose, che cosa succede dopo. Andiamo piano, sempre nello stesso ordine, e lasciamo il tempo di salutare chi va via.",
+   "settimana": {
+    "cerchio": "Seduti in cerchio facciamo rotolare una palla morbida: chi la riceve dice il suo nome, oppure lo diciamo noi insieme. Chi non vuole parlare fa ciao con la mano.",
+    "filastrocca": "Nostra, si dice battendo le mani: «Ciao manine, ciao nasino, / ciao a te che sei vicino! / Ciao a chi viene e a chi va: / oggi stiamo tutti qua!»",
+    "fuori": "Facciamo il giro del giardino in fila con una corda lunga: ogni bambino tiene un nodo. Ci fermiamo davanti all’albero, alla sabbiera, al cancello, e diciamo che cosa sono.",
+    "gioco": "La casetta e la cucina sono pronte all’arrivo, con pochi oggetti: due pentole, due bambole, un telefono. Un adulto è seduto lì per terra e gioca.",
+    "mani": "Impronte: una mano nel colore a tempera lavabile, una mano sul foglio grande della porta. Accanto scriviamo il nome in stampato maiuscolo.",
+    "libro": "Guardiamo un libro di figure sulla giornata a scuola, senza leggere tutto: «Qui che cosa fanno? Lo facciamo anche noi?»",
+    "osservo": "Osserviamo a che cosa si aggrappa ogni bambino quando saluta (un oggetto, una persona, un angolo) e glielo teniamo pronto anche domani.",
+    "cura": "Il distacco ha un gesto suo, sempre uguale: un bacio, un ciao alla finestra. Chi accompagna può essere chiunque: chiediamo «Chi viene con te oggi?», mai «Dov’è la mamma?»."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:greet-ask-and-tell",
+     "id": "tema-benvenuti",
+     "title": "Ciao, mi chiamo Emma. E tu?",
+     "goal": "Salutiamo ogni bambino per nome, alla sua altezza, e aspettiamo la sua risposta: un ciao, uno sguardo, una mano.",
+     "activity": "Il pupazzo della sezione bussa alla porta: «Buongiorno! Come ti chiami?» Chi vuole gli stringe la zampa.",
+     "types": [
+      "K-922"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.C1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:my-coat-hook",
+     "id": "tema-benvenuti",
+     "title": "Il mio attaccapanni",
+     "goal": "Mettiamo una figura accanto a ogni nome e la usiamo ogni giorno, sempre la stessa.",
+     "activity": "«Cerca la tua figura!» Ogni bambino porta la giacca al suo gancio e poi aiuta un amico a trovare il suo.",
+     "types": [
+      "K-149"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.O6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:what-is-in-the-wrong-place",
+     "id": "tema-benvenuti",
+     "title": "L’armadio dei giochi: che cosa è fuori posto?",
+     "goal": "Prepariamo scaffali bassi con pochi giochi e una foto davanti a ogni scatola, così tutti sanno dove va.",
+     "activity": "Un pupazzo dispettoso ha messo una scarpa tra i libri! Chi la trova?",
+     "types": [
+      "K-140"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:put-materials-back",
+     "id": "tema-benvenuti",
+     "title": "Ogni gioco torna a casa",
+     "goal": "Riordiniamo insieme ai bambini cantando, e nominiamo ogni cosa mentre la mettiamo a posto.",
+     "activity": "«I libri dormono qui, i cubi dormono lì»: ognuno porta a letto un gioco.",
+     "types": [
+      "K-871"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "CIVI.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:places-on-the-school-map",
+     "id": "tema-benvenuti",
+     "title": "Dove mangio? Dove mi lavo le mani?",
+     "goal": "Visitiamo una stanza al giorno, piano, e torniamo sempre alla nostra sezione.",
+     "activity": "Il pupazzo ha fame, il pupazzo ha le mani sporche: dove lo portiamo?",
+     "types": [
+      "K-981"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-benvenuti",
+     "title": "Di corsa verso l’altalena",
+     "goal": "Disegniamo una strada larga con il gesso e la percorriamo insieme, avanti e indietro.",
+     "activity": "In giardino: si cammina sulla strada di gesso fino all’altalena. Chi vuole tiene la mano di un amico.",
+     "types": [
+      "K-406"
+     ],
+     "pages": [
+      "percorsi-e-labirinti-facile-k406-4"
+     ],
+     "lines": [
+      "INF25.5.C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-questo-sono-io",
+   "slug": "questo-sono-io-scuola-infanzia-3-anni",
+   "title": "Questo sono io",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Questo sono io: attività per bambini di 3 e 4 anni",
+   "metaDescription": "Questo sono io, 3 e 4 anni: {L} attività per guardarsi allo specchio, dire che cosa piace, raccontare la propria giornata e scoprire che cosa si sa già fare.",
+   "weeks": 1,
+   "why": "A tre anni «io» è una parola nuova e grandissima. Le diamo spazio: uno specchio, un nome, una cosa che mi piace. Nessuno viene paragonato a un altro.",
+   "settimana": {
+    "cerchio": "Lo specchio passa di mano in mano (uno di plastica infrangibile): «Chi c’è lì dentro?» Ognuno saluta la propria faccia.",
+    "filastrocca": "Nostra, si tocca la parte del viso: «Ho due occhi per guardare, / ho due orecchie per ascoltare, / ho un nasino e una boccuccia / che ti manda una pernacchiuccia!»",
+    "fuori": "«Chi sa saltare a piedi uniti? Chi sa rotolare?» Ognuno mostra una cosa che sa fare, gli altri provano.",
+    "gioco": "Una scatola di cappelli, sciarpe e borse davanti allo specchio: chi sono adesso?",
+    "mani": "Un foglio alto come il bambino, disteso per terra: seguiamo il contorno del corpo con un pastello grosso, poi il bambino lo colora come vuole.",
+    "libro": "Un libro fatto da noi: una foto per ogni bambino (con il permesso della famiglia), un nome, una cosa che gli piace.",
+    "osservo": "Osserviamo che cosa sceglie un bambino quando può scegliere tutto, e glielo diciamo: «Ho visto che ti piace costruire».",
+    "cura": "Capelli, pelle, occhiali, apparecchi: nominiamo le differenze con parole semplici e belle, come si nomina un colore. Pastelli per la pelle in molte tonalità, sempre nel barattolo."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:all-about-me-personal",
+     "id": "tema-questo-sono-io",
+     "title": "Mi presento: che cosa mi piace",
+     "goal": "Chiediamo «Che cosa ti piace?» e scriviamo la risposta con le sue parole, sotto il disegno.",
+     "activity": "«A me piace… la banana!» Chi piace la stessa cosa si alza e batte le mani.",
+     "types": [
+      "K-323"
+     ],
+     "pages": [
+      "mi-presento-k323"
+     ],
+     "lines": [
+      "INF25.4.O3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:my-day",
+     "id": "tema-questo-sono-io",
+     "title": "La mia giornata a scuola",
+     "goal": "Appendiamo la giornata in figure e la guardiamo insieme ogni mattina: adesso siamo qui.",
+     "activity": "Una molletta grande cammina sulle figure: accoglienza, cerchio, merenda, giardino, pranzo. Chi la sposta oggi?",
+     "types": [
+      "K-886"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:human-body",
+     "id": "tema-questo-sono-io",
+     "title": "La mia faccia allo specchio",
+     "goal": "Mettiamo gli specchi all’altezza dei bambini e diciamo i nomi delle parti del viso mentre giochiamo.",
+     "activity": "Facce buffe: occhi grandi, bocca stretta, guance piene d’aria. Poi si disegna la propria.",
+     "types": [
+      "K-344"
+     ],
+     "pages": [
+      "mi-presento-facile-k344"
+     ],
+     "lines": [
+      "INF25.2.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:i-can",
+     "id": "tema-questo-sono-io",
+     "title": "So fare!",
+     "goal": "Diciamo a ogni bambino una cosa che ha imparato, precisa e vera.",
+     "activity": "«Io so… saltare! Io so… versare l’acqua!» Tutti fanno il gesto insieme.",
+     "types": [
+      "K-705"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.C1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:turn-a-shape-into-a-picture",
+     "id": "tema-questo-sono-io",
+     "title": "Il cerchio che diventa…",
+     "goal": "Offriamo un foglio con un cerchio già disegnato e aspettiamo l’idea del bambino, senza suggerirla.",
+     "activity": "Un cerchio di corda per terra: è una pizza? un lago? il sole? Ognuno dice che cosa vede.",
+     "types": [
+      "K-770"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.3.C2",
+      "INF25.4.C6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "tema-questo-sono-io",
+     "title": "Il percorso di chi sono io: salto, striscio, rotolo",
+     "goal": "Prepariamo tre ostacoli bassi e lasciamo che ogni bambino scelga il suo modo di passare.",
+     "activity": "Un cuscino, un tunnel di sedie, una riga di nastro: come passi tu?",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       7,
+       "3 anni"
+      ],
+      [
+       2,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.2.C2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-amici",
+   "slug": "amici-e-giochi-insieme-3-4-anni",
+   "title": "Amici: giochiamo insieme",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Amici e giochi insieme: attività per 3 e 4 anni",
+   "metaDescription": "Amici e giochi insieme, 3 e 4 anni: {L} attività per invitare un compagno, dividere la merenda, fare la pace dopo un litigio e dipingere un quadro di tutti.",
+   "weeks": 1,
+   "why": "Giocare vicini è già giocare insieme. Mostriamo parole brevi per entrare in un gioco, per dire di no e per fare la pace.",
+   "settimana": {
+    "cerchio": "Il saluto del giorno cambia: con il gomito, con il pollice, con un sorriso. Ognuno sceglie come vuole essere salutato.",
+    "filastrocca": "Nostra, a coppie, mano contro mano: «Una mano a te, / una mano a me, / batti con me: / uno, due, tre!»",
+    "fuori": "«Trova un amico e fate…»: un ponte con le braccia, un trenino, un girotondo piccolo. Chi preferisce guardare è il capostazione.",
+    "gioco": "Due vassoi uguali con lo stesso gioco: a tre anni è più facile giocare insieme quando le cose sono due.",
+    "mani": "Un foglio lungo per terra e pennelli grossi: si dipinge fianco a fianco, e le strade di colore si incontrano.",
+    "libro": "Il libretto «A ricreazione» della nostra Sala di lettura: Marco non ha niente per merenda, e poi?",
+    "osservo": "Osserviamo chi cerca chi, e chi resta a guardare. A chi guarda ci sediamo vicino e guardiamo con lui.",
+    "cura": "Un litigio si risolve in due minuti, con noi in ginocchio in mezzo: diciamo quello che vediamo, non chi ha ragione. A casa non diciamo «ha litigato» ma «ha fatto la pace»."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-amici",
+     "title": "A ricreazione: vuoi una mela?",
+     "goal": "Leggiamo il libretto due volte, piano, e lasciamo che i bambini finiscano le frasi.",
+     "activity": "Con due piattini e una mela di stoffa rifacciamo la storia: chi offre? chi dice sì?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-aricreazione",
+      "libretti-k631-aricreazione"
+     ],
+     "titles": {
+      "libretti-k629-aricreazione": "Libretto: A ricreazione",
+      "libretti-k631-aricreazione": "Leggo e parlo: A ricreazione"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:fair-shares",
+     "id": "tema-amici",
+     "title": "Uno a te, uno a me",
+     "goal": "Diciamo ad alta voce «uno a te, uno a me» mentre dividiamo, e guardiamo se è venuto uguale.",
+     "activity": "Merenda delle bambole: sei fette di mela di stoffa per due bambole. Uno a te, uno a me…",
+     "types": [
+      "K-130"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:me-and-a-friend",
+     "id": "tema-amici",
+     "title": "Io e te: che cosa ci piace?",
+     "goal": "Mettiamo due bambini davanti alle stesse figure e ascoltiamo che cosa si dicono.",
+     "activity": "«A te piace lo scivolo? Anche a me!» A coppie, si va insieme nel gioco scelto.",
+     "types": [
+      "K-750"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.C1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:making-a-new-friend",
+     "id": "tema-amici",
+     "title": "Giochi con me?",
+     "goal": "Diamo al bambino una frase corta e lo accompagniamo a dirla.",
+     "activity": "Due pupazzi: uno ha la palla, uno è solo sulla panchina. Che cosa può dire?",
+     "types": [
+      "K-807"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.C1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:solve-a-toy-problem",
+     "id": "tema-amici",
+     "title": "Pace fatta: un triciclo per due",
+     "goal": "Ci mettiamo in mezzo, diciamo che cosa vediamo e cerchiamo con i bambini un modo che vada bene a tutti e due.",
+     "activity": "L’angolo della pace: due cuscini e tre figure (a turno, insieme, un altro gioco). Chi litiga ne sceglie una.",
+     "types": [
+      "K-873"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.O4",
+      "INF25.1.C4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:art-materials-and-tools",
+     "id": "tema-amici",
+     "title": "Un quadro grande di tutti",
+     "goal": "Mettiamo per terra un foglio enorme e lasciamo che ognuno scelga lo strumento e il posto.",
+     "activity": "Pennelli, spugne, rulli: si comincia ognuno da un lato e ci si incontra al centro.",
+     "types": [
+      "K-082"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.3.C2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-frutta",
+   "slug": "frutta-uva-e-vendemmia-3-anni",
+   "title": "La frutta e la vendemmia",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "La frutta e la vendemmia: attività per 3 e 4 anni",
+   "metaDescription": "La frutta e la vendemmia, 3 e 4 anni: {L} attività per scoprire l’uva, contare la frutta sul tavolo, indovinare al tatto e riconoscere frutta e verdura.",
+   "weeks": 1,
+   "why": "In autunno l’uva è dappertutto: al mercato, sul balcone, nelle vigne. La guardiamo, la tocchiamo, la pigiamo con le mani: dal grappolo esce il succo.",
+   "settimana": {
+    "cerchio": "Il sacchetto misterioso: dentro c’è un frutto vero. Una mano entra, tocca e racconta: è liscio, è tondo, ha il picciolo.",
+    "filastrocca": "Nostra: «Pera, mela, uva nera, / chi le mangia questa sera? / Una a te e una a me, / la più bella tocca a te!»",
+    "fuori": "Al mercato o davanti al fruttivendolo: guardiamo i colori, annusiamo, compriamo un grappolo e due mele. Se si può, andiamo a vedere una vigna o un pergolato.",
+    "gioco": "La bancarella con cassette di cartone e frutta di stoffa: «Buongiorno, che cosa desidera?»",
+    "mani": "Timbri con mezza mela e mezza patata asciugate, tempera rossa e gialla su carta grande.",
+    "libro": "Un libro di figure sull’uva o sul mercato: contiamo i grappoli, cerchiamo la vespa, il cesto, le foglie.",
+    "osservo": "Osserviamo chi assaggia con gli occhi, chi con le dita, chi con la bocca: sono tutti modi di conoscere un frutto.",
+    "cura": "A tavola seduti: gli acini si tagliano per il lungo in quattro e si tolgono i semi, la mela si dà a fette sottili. Controlliamo le allergie della sezione prima di comprare. Nessuno è obbligato ad assaggiare."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:describe-and-say-more",
+     "id": "tema-frutta",
+     "title": "Indovina il frutto",
+     "goal": "Diciamo tre indizi, uno alla volta, e lasciamo il tempo di pensare.",
+     "activity": "«È giallo, è lungo, si sbuccia…» Poi un bambino guarda nel sacchetto e dà lui un indizio.",
+     "types": [
+      "K-928"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.C1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "tema-frutta",
+     "title": "Le carte della frutta",
+     "goal": "Giochiamo con poche carte alla volta e diciamo il nome del frutto insieme al bambino.",
+     "activity": "Carte coperte sul tappeto: ne giri una, dici che cos’è e fai finta di mangiarla.",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "carte-illustrate-facile-frutta-k324-50"
+     ],
+     "lines": [
+      "INF25.4.O2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:harvest-table-count",
+     "id": "tema-frutta",
+     "title": "Il tavolo del raccolto",
+     "goal": "Contiamo toccando ogni frutto con il dito e diciamo il numero ad alta voce.",
+     "activity": "Sul tavolo tre ceste vere: due pere, tre mele, un melograno. Quante pere? Contiamo toccando!",
+     "types": [
+      "K-984"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:from-the-farm-not-the-factory",
+     "id": "tema-frutta",
+     "title": "Dal grappolo al succo",
+     "goal": "Pigiamo l’uva insieme ai bambini e diciamo che cosa vediamo cambiare.",
+     "activity": "Uva lavata in un sacchetto trasparente ben chiuso: si preme con le mani. Che cosa esce?",
+     "needs": "it-theme-1",
+     "lines": [
+      "INF25.5.C1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:fruit-vegetable",
+     "id": "tema-frutta",
+     "title": "Frutta o verdura?",
+     "goal": "Diciamo i nomi e lasciamo che siano i bambini a scegliere la cesta.",
+     "activity": "Due ceste sul tappeto, una per la frutta e una per la verdura: dove va la carota?",
+     "types": [
+      "K-202"
+     ],
+     "pages": [
+      "classifichiamo-le-scienze-facile-k202-2"
+     ],
+     "lines": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-frutta",
+     "title": "Fino al frutto, senza fretta",
+     "goal": "Facciamo prima la linea grande nell’aria con tutto il braccio, poi sul foglio.",
+     "activity": "Una corda va dal cesto alla mela: la seguiamo con i piedi, poi con un dito.",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "pregrafismo-facile-frutta-k236-50"
+     ],
+     "lines": [
+      "INF25.2.O3",
+      "INF25.4.C6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-bosco",
+   "slug": "foglie-castagne-e-bosco-3-anni",
+   "title": "Foglie, castagne e funghi",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Foglie, castagne e funghi: il bosco a 3 e 4 anni",
+   "metaDescription": "Il bosco d’autunno, 3 e 4 anni: {L} attività con foglie, castagne e pigne per raccogliere, contare, fare ritmi e sapere che un fungo si guarda e non si tocca.",
+   "weeks": 1,
+   "why": "Un parco con tre alberi basta: sotto c’è già tutto il bosco. Raccogliamo, portiamo dentro, mettiamo in fila. E impariamo una regola seria: il fungo si guarda e si chiama un grande.",
+   "settimana": {
+    "cerchio": "Al centro un cesto con le cose trovate fuori: ognuno ne prende una e dice com’è. Punge? Rotola? Profuma?",
+    "filastrocca": "Nostra, le mani scendono piano: «Foglia gialla, foglia rossa, / scendi giù senza una scossa. / Scendi piano, scendi giù, / dormi sotto anche tu!»",
+    "fuori": "Nel parco con un secchiello a testa: foglie grandi, pigne, sassi più grandi di un pugno. Camminiamo nelle foglie secche e ascoltiamo il rumore.",
+    "gioco": "La tana: una coperta sul tavolo, foglie di stoffa, tre animali di peluche che vanno a dormire.",
+    "mani": "Strofinamento: una foglia sotto il foglio, sopra si passa il pastello di cera steso. La foglia appare!",
+    "libro": "Il libretto «Che cosa punge?»: nel bosco ci sono due ricci, uno è un animale e l’altro è la casa della castagna.",
+    "osservo": "Osserviamo che cosa raccoglie ogni bambino: chi cerca solo foglie rosse, chi solo sassi. È già un modo di ordinare il mondo.",
+    "cura": "Le castagne matte non si mangiano e quelle buone sono dure: con i più piccoli le usiamo solo seduti con un adulto, contate prima e dopo. Bacche e funghi restano dove sono. Mani lavate al ritorno."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-bosco",
+     "title": "Che cosa punge?",
+     "goal": "Leggiamo con la voce bassa e ci fermiamo prima di girare pagina: «Che cosa sarà?»",
+     "activity": "Una spazzola, una pigna, una spugna sotto un telo: quale punge?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-checosapunge",
+      "libretti-k631-checosapunge"
+     ],
+     "titles": {
+      "libretti-k629-checosapunge": "Libretto: Che cosa punge?",
+      "libretti-k631-checosapunge": "Leggo e parlo: Che cosa punge?"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "tema-bosco",
+     "title": "Castagna, foglia, castagna",
+     "goal": "Cominciamo noi la fila e la diciamo cantando, poi ci fermiamo e aspettiamo.",
+     "activity": "Una fila lunga sul pavimento: pigna, foglia, pigna… Che cosa viene adesso?",
+     "types": [
+      "K-154"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:autumn-finds-sort",
+     "id": "tema-bosco",
+     "title": "È una foglia o no?",
+     "goal": "Diciamo il nome di ogni cosa trovata mentre la passiamo di mano in mano.",
+     "activity": "Due cerchi per terra: qui le foglie, qui tutto il resto. Ognuno porta un tesoro.",
+     "types": [
+      "K-745"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.O5",
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:mushroom-show-an-adult",
+     "id": "tema-bosco",
+     "title": "Un fungo! Lo guardo e chiamo un grande",
+     "goal": "Mostriamo con il corpo che cosa si fa: mi fermo, guardo, tengo le mani dietro, chiamo.",
+     "activity": "Il gioco del fungo: un fungo di cartone nel giardino. Chi lo vede si ferma, mette le mani dietro e chiama «Maestra, un fungo!»",
+     "types": [
+      "K-145"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.2.C5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:forest-bingo",
+     "id": "tema-bosco",
+     "title": "La tombola del bosco",
+     "goal": "Andiamo fuori con la cartella e cerchiamo insieme, senza gara.",
+     "activity": "Una cartella ogni due bambini e una molletta da mettere sulla figura trovata. Che cosa abbiamo visto oggi?",
+     "types": [
+      "K-998"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O1",
+      "INF25.5.O5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-animali-del-bosco",
+   "slug": "animali-del-bosco-in-autunno-3-anni",
+   "title": "Gli animali del bosco",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Gli animali del bosco in autunno: 3 e 4 anni",
+   "metaDescription": "Gli animali del bosco in autunno, 3 e 4 anni: {L} attività sul riccio, lo scoiattolo, la volpe e la rondine: dove vivono, chi dorme, chi parte, come camminano.",
+   "weeks": 1,
+   "why": "Il riccio cerca un mucchio di foglie, lo scoiattolo nasconde le ghiande, la rondine è già partita. I bambini lo capiscono con il corpo: ci si accuccia, si corre, si vola.",
+   "settimana": {
+    "cerchio": "Un animale di peluche sta nascosto sotto un telo: vediamo solo la coda. Chi è?",
+    "filastrocca": "Nostra, sottovoce: «Riccio riccio, dove vai? / Tra le foglie dormirai. / Fuori piove, dentro no: / a primavera tornerò!»",
+    "fuori": "Facciamo un mucchio di foglie in un angolo del giardino e lo lasciamo lì tutto l’inverno: è una casa per il riccio, se passa.",
+    "gioco": "La tana, il nido, il buco nell’albero: scatole di cartone grandi con un cuscino. Chi abita qui?",
+    "mani": "Il riccio di pasta di sale: una palla schiacciata e tanti rametti corti piantati da un adulto e dai bambini insieme.",
+    "libro": "Un libro di figure sugli animali del bosco: prima cerchiamo l’animale, poi la sua casa.",
+    "osservo": "Osserviamo chi ha paura degli animali, anche finti: può guardare da lontano, in braccio, e decidere lui quando avvicinarsi.",
+    "cura": "Un animale vero non si tocca e non gli si dà il latte: chiamiamo un grande. Lo diciamo sempre allo stesso modo."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:new-word-in-a-story",
+     "id": "tema-animali-del-bosco",
+     "title": "La volpe si accuccia: che cosa vorrà dire?",
+     "goal": "Diciamo una parola nuova dentro una frase, facciamo il gesto e chiediamo «Secondo te che cosa fa?»",
+     "activity": "«La volpe entra nella tana e si accuccia.» Proviamo tutti: ci accucciamo sotto il tavolo!",
+     "types": [
+      "K-926"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.O4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:act-out-verbs",
+     "id": "tema-animali-del-bosco",
+     "title": "Come si muove? Lo faccio io",
+     "goal": "Diciamo il verbo e lo facciamo con tutto il corpo insieme ai bambini.",
+     "activity": "Si trotta come la volpe, si saltella come il passero, si striscia come il serpente. Quando il tamburello tace, ci si ferma.",
+     "types": [
+      "K-935"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "INF25.4.O2",
+      "INF25.2.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-with-a-strip",
+     "id": "tema-animali-del-bosco",
+     "title": "Quale coda è più lunga?",
+     "goal": "Mettiamo una striscia di carta vicino alle cose e confrontiamo, senza numeri.",
+     "activity": "Code di stoffa attaccate ai pantaloni: quale tocca terra? Quale è la più corta?",
+     "types": [
+      "K-164"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animals-prepare-for-winter",
+     "id": "tema-animali-del-bosco",
+     "title": "Chi dorme e chi parte?",
+     "goal": "Raccontiamo che cosa fa ogni animale quando arriva il freddo, con le figure in mano.",
+     "activity": "Il riccio si copre di foglie, la rondine vola via: metà gruppo dorme, metà vola. Poi si cambia.",
+     "types": [
+      "K-963"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "tema-animali-del-bosco",
+     "title": "Dove abita?",
+     "goal": "Diciamo «tana», «nido», «stagno» e lasciamo che i bambini portino l’animale a casa.",
+     "activity": "Tre case sul tappeto: un cestino, una scatola buia, un telo blu. Dove va la rana?",
+     "types": [
+      "K-383"
+     ],
+     "pages": [
+      "ambienti-degli-animali-k383"
+     ],
+     "lines": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-animali-del-bosco",
+     "title": "Lo scoiattolo cerca la pigna",
+     "goal": "Seguiamo prima la strada con il dito, senza matita, e ci fermiamo dove si chiude.",
+     "activity": "Una pista di corda sul pavimento con due strade: una porta alla pigna, l’altra al muro.",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "percorsi-e-labirinti-facile-k405-4"
+     ],
+     "lines": [
+      "INF25.5.C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-pioggia-e-vento",
+   "slug": "pioggia-vento-e-san-martino-3-anni",
+   "title": "Pioggia, vento e un mantello a metà",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Pioggia, vento e San Martino: attività 3 e 4 anni",
+   "metaDescription": "Pioggia, vento e San Martino, 3 e 4 anni: {L} attività per suonare un temporale, trovare gli stivali, guardare la girandola e ascoltare la storia del mantello.",
+   "weeks": 1,
+   "why": "A novembre piove: è il momento giusto per uscire. Con gli stivali si ascolta la pioggia, con una girandola si vede il vento. L’11 novembre chi festeggia San Martino racconta la storia di un mantello diviso in due.",
+   "settimana": {
+    "cerchio": "Apriamo la finestra un minuto e stiamo zitti: che cosa si sente fuori? Vento, pioggia, niente?",
+    "filastrocca": "Tradizionale, si dice piano piano: «Piove, piove, / la gatta non si muove, / si accende la candela, / si dice buonasera!»",
+    "fuori": "Usciamo sotto una pioggia leggera con stivali e mantella: ascoltiamo la pioggia sull’ombrello, cerchiamo le pozzanghere, ci saltiamo dentro.",
+    "gioco": "La giornata del vento: fazzoletti leggeri e un ventaglio di cartone. Chi fa volare il fazzoletto fino al muro?",
+    "mani": "La girandola: quattro ali di carta già tagliate, la punta con il fermacampione la mette l’adulto, il colore lo mettono i bambini.",
+    "libro": "Il libretto «Il temporale»: Linda va via dalla finestra. E dopo il tuono, che cosa arriva?",
+    "osservo": "Osserviamo chi ha paura del tuono: gli diamo un compito, battere il tamburo del temporale quando lo dice lui.",
+    "cura": "Calzini di ricambio per tutti nell’armadietto. Se c’è temporale con i lampi si resta dentro. La storia di Martino la racconta chi la festeggia; chi non la conosce la ascolta come una storia di freddo e di aiuto."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-pioggia-e-vento",
+     "title": "Il temporale: un lampo, e poi?",
+     "goal": "Leggiamo il libretto e facciamo il tuono con le mani sul tavolo.",
+     "activity": "Una torcia fa il lampo, il tamburo fa il tuono, un nastro colorato fa l’arcobaleno.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-iltemporale",
+      "libretti-k631-iltemporale"
+     ],
+     "titles": {
+      "libretti-k629-iltemporale": "Libretto: Il temporale",
+      "libretti-k631-iltemporale": "Leggo e parlo: Il temporale"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:saint-martin-story",
+     "id": "tema-pioggia-e-vento",
+     "title": "Il mantello di Martino",
+     "goal": "Raccontiamo la storia piano, con un mantello rosso in mano, e lo dividiamo davvero in due.",
+     "activity": "Con una coperta rossa rifacciamo la storia: uno ha freddo, uno ha il mantello. E adesso?",
+     "types": [
+      "K-985"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:boot-pairs",
+     "id": "tema-pioggia-e-vento",
+     "title": "Stivali a due a due",
+     "goal": "Mescoliamo gli stivali e aspettiamo che i bambini trovino la coppia.",
+     "activity": "Tutti gli stivali in mezzo alla stanza: chi trova due stivali uguali li mette vicini, con le punte avanti.",
+     "types": [
+      "K-989"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:wind-watch",
+     "id": "tema-pioggia-e-vento",
+     "title": "C’è vento? Lo dice la girandola",
+     "goal": "Portiamo fuori una girandola ogni giorno alla stessa ora e guardiamo insieme.",
+     "activity": "La girandola gira o sta ferma? E i nostri capelli? E l’albero?",
+     "types": [
+      "K-688"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-ready",
+     "id": "tema-pioggia-e-vento",
+     "title": "Pronti per la pioggia",
+     "goal": "Prepariamo i vestiti con i bambini e diciamo a che cosa servono.",
+     "activity": "La valigia della pioggia: stivali, mantella, sandali, occhiali da sole. Che cosa mettiamo per uscire oggi?",
+     "types": [
+      "K-690"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.2.C5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:sound-story",
+     "id": "tema-pioggia-e-vento",
+     "title": "Suoniamo un temporale con le mani",
+     "goal": "Dirigiamo l’orchestra con le mani: in basso piano, in alto forte.",
+     "activity": "Dita sul tavolo, mani sulle gambe, piedi per terra… e poi silenzio: è tornato il sole.",
+     "types": [
+      "K-084"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.3.O2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-il-mio-corpo",
+   "slug": "il-corpo-e-i-cinque-sensi-3-anni",
+   "title": "Il mio corpo sente tutto",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Il corpo e i cinque sensi: attività 3 e 4 anni",
+   "metaDescription": "Il corpo e i cinque sensi, 3 e 4 anni: {L} attività per ascoltare rumori, sentire liscio e ruvido sotto i piedi, contare occhi e mani, muovere un burattino.",
+   "weeks": 1,
+   "why": "Prima si sente, poi si dice. Un tappeto da calpestare a piedi nudi, un rumore dietro un telo, un odore in un barattolo: le parole del corpo arrivano da sole.",
+   "settimana": {
+    "cerchio": "«Tocca… il ginocchio! Tocca… il gomito del tuo vicino, se vuole!» Prima piano, poi un po’ più in fretta.",
+    "filastrocca": "Tradizionale, tutti in cerchio, si va giù all’ultimo verso: «Giro giro tondo, / casca il mondo, / casca la terra, / tutti giù per terra!»",
+    "fuori": "Passeggiata delle orecchie: camminiamo in silenzio e a ogni rumore nuovo alziamo una mano.",
+    "gioco": "Gli animali che dormono: tutti sdraiati e fermi, chi sente il triangolo si sveglia piano.",
+    "mani": "Barattoli degli odori con il coperchio bucato: arancia, menta, cannella, caffè. Si annusa e basta, il barattolo lo tiene l’adulto.",
+    "libro": "Un libro da toccare fatto con noi: una pagina di velluto, una di carta vetrata fine, una di spugna.",
+    "osservo": "Osserviamo chi non sopporta certi rumori o certe cose sotto le dita: può farlo con le calze, con un bastoncino, oppure guardare.",
+    "cura": "Niente bende sugli occhi se il bambino non vuole: basta chiuderli o guardare in su. Chi usa occhiali o apparecchi acustici li mostra solo se ne ha voglia."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:listening-to-noises",
+     "id": "tema-il-mio-corpo",
+     "title": "Che rumore è?",
+     "goal": "Facciamo un rumore dietro un telo e aspettiamo in silenzio.",
+     "activity": "Chiavi, carta strappata, acqua versata: chi indovina fa il rumore dopo.",
+     "types": [
+      "K-903"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.3.O1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:human-body",
+     "id": "tema-il-mio-corpo",
+     "title": "Quante mani? Quanti nasi?",
+     "goal": "Contiamo sul corpo dei bambini, con il loro permesso, e sul foglio scriviamo noi il numero.",
+     "activity": "«Fammi vedere due! Fammi vedere uno!» Due mani, un naso, due piedi, una pancia.",
+     "types": [
+      "K-360"
+     ],
+     "pages": [
+      "il-corpo-umano-k360"
+     ],
+     "lines": [
+      "INF25.5.O5",
+      "INF25.2.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "tema-il-mio-corpo",
+     "title": "Con che cosa lo sento?",
+     "goal": "Portiamo cose vere da guardare, annusare e toccare e diciamo quale parte del corpo lavora.",
+     "activity": "Una campanella, un fiore, un limone: con che cosa lo senti? Indica!",
+     "types": [
+      "K-355"
+     ],
+     "pages": [
+      "i-cinque-sensi-facile-k355-7"
+     ],
+     "lines": [
+      "INF25.5.O1",
+      "INF25.3.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:slippery-or-rough",
+     "id": "tema-il-mio-corpo",
+     "title": "Liscio o ruvido? Il tappeto dei piedi",
+     "goal": "Prepariamo un sentiero di materiali e lo facciamo a piedi nudi insieme ai bambini.",
+     "activity": "Gommapiuma, zerbino, plastica con le bolle, tappeto: dove scivola il piede? Dove no?",
+     "types": [
+      "K-099"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.3.O1",
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:body-needs",
+     "id": "tema-il-mio-corpo",
+     "title": "Sto bene o sto male? Mi fa male qui",
+     "goal": "Ci chiniamo, chiediamo «Dove ti fa male?» e crediamo a quello che il bambino mostra.",
+     "activity": "L’orsetto ha la bua: dove? Un bambino mette il cerotto di carta sul punto giusto.",
+     "needs": "it-science-1",
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.2.O4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:body-in-motion",
+     "id": "tema-il-mio-corpo",
+     "title": "Il burattino che si piega",
+     "goal": "Muoviamo un braccio alla volta davanti allo specchio e diciamo dove si piega.",
+     "activity": "«Il burattino alza un braccio, il burattino si siede!» Uno comanda, tutti si muovono così.",
+     "types": [
+      "K-003"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.2.C4",
+      "INF25.2.C2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:my-left-my-right",
+     "id": "tema-il-mio-corpo",
+     "title": "Vicino, dietro, in mezzo ai miei amici",
+     "goal": "Diciamo dove siamo mentre ci mettiamo: accanto a, dietro a, in mezzo a.",
+     "activity": "«Mettiti dietro a un amico! Mettiti in mezzo a due amici!» Cambia il comando, cambia il posto.",
+     "types": [
+      "K-089"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.2.C3",
+      "INF25.5.O3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-diritti",
+   "slug": "i-diritti-dei-bambini-3-4-anni",
+   "title": "Ogni bambino ha dei diritti",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "I diritti dei bambini a 3 e 4 anni: attività",
+   "metaDescription": "I diritti dei bambini, 3 e 4 anni, per il 20 novembre: {L} attività per ascoltarsi, votare un gioco, giocare tutti e dire «prima chiedimi».",
+   "weeks": 1,
+   "why": "Il 20 novembre è la giornata dei diritti dei bambini. A tre anni un diritto è una cosa concreta: il mio nome, il mio posto a tavola, il mio no.",
+   "settimana": {
+    "cerchio": "Il bastone della parola gira: chi lo tiene parla, tutti ascoltano. Si può anche passarlo in silenzio.",
+    "filastrocca": "Nostra: «Ho un nome tutto mio, / ho un posto dove sto io. / Posso dire sì o no: / tu mi ascolti, io ti ascolterò!»",
+    "fuori": "Scegliamo insieme che cosa fare in giardino: tre figure, un voto con un sasso grande a testa, si fa quello che ha più sassi. Domani si fa l’altro.",
+    "gioco": "Un gioco che si può fare in molti modi: la palla si lancia, si fa rotolare, si spinge con un bastone. Così giocano tutti.",
+    "mani": "La mano di ognuno su un foglio grande intorno a un cerchio: «Eccoci tutti».",
+    "libro": "Un libro di figure sui bambini del mondo: guardiamo che cosa fanno di uguale a noi.",
+    "osservo": "Osserviamo quante volte al giorno un bambino può decidere davvero qualcosa. Proviamo ad aggiungerne una.",
+    "cura": "Non parliamo di diritti negati con i più piccoli. Se un bambino racconta una cosa pesante, lo ascoltiamo subito e poi parliamo con la coordinatrice, non con gli altri bambini."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:talk-rules",
+     "id": "tema-diritti",
+     "title": "Alzo la mano, ascolto, poi tocca a me",
+     "goal": "Ascoltiamo fino in fondo, anche quando la frase è lunga e il bambino cerca le parole.",
+     "activity": "Il microfono di cartone: chi lo ha in mano racconta che cosa ha mangiato a merenda.",
+     "types": [
+      "K-923"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.C1",
+      "CIVI.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:children-conference",
+     "id": "tema-diritti",
+     "title": "Si vota: palla o nascondino?",
+     "goal": "Facciamo votare con un oggetto grande e contiamo insieme davanti a tutti.",
+     "activity": "Un cubo a testa: lo metti sulla torre della palla o su quella del nascondino. Quale torre è più alta?",
+     "types": [
+      "K-966"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.C3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:rights-of-every-child",
+     "id": "tema-diritti",
+     "title": "Giocare, imparare, essere curato",
+     "goal": "Colleghiamo ogni diritto a una cosa che il bambino fa davvero ogni giorno.",
+     "activity": "Tre figure appese: chi gioca, chi è malato e viene curato, chi va a scuola. «Io ho il diritto di…»",
+     "types": [
+      "K-751"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.C1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:things-for-everyone",
+     "id": "tema-diritti",
+     "title": "I giochi sono di tutti",
+     "goal": "Mettiamo bambole, macchinine e cucina nello stesso spazio e giochiamo anche noi con tutto.",
+     "activity": "Il gioco del «Chi può?»: chi può spingere il passeggino? Chi può guidare il camion? Tutti!",
+     "types": [
+      "K-103"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "CIVI.4",
+      "INF25.1.C3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:space-bubble",
+     "id": "tema-diritti",
+     "title": "La mia bolla: prima chiedimi",
+     "goal": "Chiediamo anche noi il permesso prima di un abbraccio, e accettiamo il no con un sorriso.",
+     "activity": "Ognuno dentro un cerchio di plastica: si va in giro senza toccare le bolle degli altri. «Posso entrare?»",
+     "types": [
+      "K-710"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "CIVI.5",
+      "CIVI.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-la-mia-casa",
+   "slug": "casa-e-famiglia-scuola-infanzia-3-anni",
+   "title": "Casa, dolce casa",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Casa e famiglia: attività per bambini di 3 e 4 anni",
+   "metaDescription": "Casa e famiglia, 3 e 4 anni: {L} attività su tante case e tante famiglie diverse, la tavola da apparecchiare, le cose che scottano e una casa da costruire.",
+   "weeks": 1,
+   "why": "Ogni casa ha il suo odore, i suoi rumori, le sue persone. Noi non chiediamo com’è la famiglia: lasciamo che il bambino la racconti, se vuole, come vuole.",
+   "settimana": {
+    "cerchio": "«A casa mia si sente…»: ognuno fa un rumore di casa sua. Il rubinetto, il cane, la televisione, la nonna che canta.",
+    "filastrocca": "Nostra, le mani fanno il tetto: «La mia casa ha un tetto su, / una porta e in fondo tu. / Toc toc toc, chi c’è? Chi è? / Entra, qui c’è un posto per te!»",
+    "fuori": "Giro dell’isolato: portoni, balconi, campanelli, cassette della posta. Quante case diverse!",
+    "gioco": "Il trasloco: scatoloni vuoti, un tappeto, due coperte. Si costruisce una casa, ci si abita, poi si cambia.",
+    "mani": "Una casa per la famiglia di dita: scatola da scarpe, finestre ritagliate dall’adulto, stoffe da incollare.",
+    "libro": "Il libretto «La mia famiglia»: il nonno, la nonna, e poi tutti a cena. A casa tua chi c’è a cena? Racconta solo chi ha voglia.",
+    "osservo": "Osserviamo nel gioco della casa quali parole e quali gesti porta ogni bambino, senza fare domande.",
+    "cura": "Diciamo «le persone che vivono con te», non «mamma e papà». Un bambino può disegnare una casa sola, due case, una casa lontana. Nessun disegno viene corretto."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-la-mia-casa",
+     "title": "La mia famiglia: tutti a cena",
+     "goal": "Leggiamo il libretto e lasciamo che ognuno aggiunga chi vuole alla tavola.",
+     "activity": "Piattini e pupazzi: chi si siede a cena stasera? Aggiungi un posto!",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-lamiafamiglia",
+      "libretti-k631-lamiafamiglia"
+     ],
+     "titles": {
+      "libretti-k629-lamiafamiglia": "Libretto: La mia famiglia",
+      "libretti-k631-lamiafamiglia": "Leggo e parlo: La mia famiglia"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shared-meal",
+     "id": "tema-la-mia-casa",
+     "title": "Apparecchiamo: ce n’è per tutti?",
+     "goal": "Diamo ai bambini compiti veri: portare i tovaglioli, un bicchiere per ciascuno.",
+     "activity": "Quattro sedie, quattro bicchieri… manca un piatto! Chi lo porta?",
+     "types": [
+      "K-969"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C2",
+      "INF25.5.C4",
+      "CIVI.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:many-kinds-of-families",
+     "id": "tema-la-mia-casa",
+     "title": "Chi abita in casa? Ogni famiglia è diversa",
+     "goal": "Mostriamo figure di famiglie diverse e diciamo la stessa frase per tutte: «Questa è una famiglia».",
+     "activity": "Le bambole della casetta cambiano: oggi due nonni e un bambino, domani una mamma e tre figli.",
+     "types": [
+      "K-714"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.C2",
+      "CIVI.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:moving-house",
+     "id": "tema-la-mia-casa",
+     "title": "Nella casa nuova: che cosa viene con me?",
+     "goal": "Raccontiamo di una bambina che cambia casa e chiediamo che cosa metterebbero loro nello scatolone.",
+     "activity": "Uno scatolone grande: ognuno ci mette una cosa della sezione che vorrebbe portare con sé.",
+     "types": [
+      "K-305"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.1.C2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:keep-away-from-harmful-things",
+     "id": "tema-la-mia-casa",
+     "title": "Scotta! Questo lo fa un grande",
+     "goal": "Diciamo «scotta» e mostriamo la distanza, con la voce calma.",
+     "activity": "Nella cucina dei giochi un foglio rosso è il fornello: chi passa fa un passo largo intorno.",
+     "types": [
+      "K-806"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "CIVI.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:build-by-steps",
+     "id": "tema-la-mia-casa",
+     "title": "Costruisco una casa: prima, poi, alla fine",
+     "goal": "Costruiamo accanto al bambino, un pezzo alla volta, e diciamo «sotto», «sopra», «accanto».",
+     "activity": "La casa di cubi per il topolino: prima il pavimento, poi i muri, alla fine il tetto. Ci entra?",
+     "types": [
+      "K-106"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-luce-e-buio",
+   "slug": "luce-e-buio-santa-lucia-3-anni",
+   "title": "Luce e buio",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Luce, buio e Santa Lucia: attività 3 e 4 anni",
+   "metaDescription": "Luce, buio e Santa Lucia, 3 e 4 anni: {L} attività con la torcia per giocare con le ombre, distinguere giorno e notte e farsi vedere quando fuori è scuro.",
+   "weeks": 1,
+   "why": "A dicembre fa buio presto. Non spieghiamo la paura: accendiamo una torcia e ci giochiamo dentro. Il 13 dicembre chi festeggia Santa Lucia racconta chi arriva di notte con l’asinello.",
+   "settimana": {
+    "cerchio": "Chiudiamo le tende, accendiamo una sola lampada e parliamo sottovoce: che cosa si vede ancora?",
+    "filastrocca": "Nostra, da dire piano: «Buio buio, dove sei? / Sotto il letto? Vieni, dai! / Con la luce che ho qui in mano / te ne vai piano pianino!»",
+    "fuori": "Quando fa quasi buio, o al mattino presto, guardiamo quali luci sono accese nella strada: lampioni, finestre, fari, semaforo.",
+    "gioco": "La grotta: una coperta su due sedie e una torcia per volta. Si entra in due, si racconta una storia piccola.",
+    "mani": "La lanterna di carta: un barattolo di plastica trasparente, carta velina colorata da incollare, dentro una lucina a pile chiusa.",
+    "libro": "Il libretto «È sera»: la bambina dice buonanotte alla luna. E il gufo che cosa dice?",
+    "osservo": "Osserviamo chi vuole tenere la mano nel buio e chi vuole tenere la torcia: diamo a ognuno quello che gli serve.",
+    "cura": "Solo luci a pile, con lo sportellino avvitato: mai candele accese né pile a bottone in mano ai bambini. La torcia non si punta negli occhi. Di Santa Lucia parla chi la festeggia: in molte città del Nord porta i doni, a Siracusa è la festa della città."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-luce-e-buio",
+     "title": "È sera: buonanotte, luna",
+     "goal": "Leggiamo il libretto con la luce bassa e la voce bassa.",
+     "activity": "Tutti si sdraiano, un bambino fa la luna con la torcia e passa a dare la buonanotte.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-esera",
+      "libretti-k631-esera"
+     ],
+     "titles": {
+      "libretti-k629-esera": "Libretto: È sera",
+      "libretti-k631-esera": "Leggo e parlo: È sera"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "tema-luce-e-buio",
+     "title": "Di chi è questa sagoma?",
+     "goal": "Mettiamo un oggetto davanti alla torcia e aspettiamo che i bambini dicano che cos’è.",
+     "activity": "Una tazza, un cucchiaio, una mela dietro un telo bianco: chi li riconosce?",
+     "types": [
+      "K-057"
+     ],
+     "pages": [
+      "abbinamenti-visivi-facile-colazione-k057-2"
+     ],
+     "lines": [
+      "INF25.5.C5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:flashlight-shadows",
+     "id": "tema-luce-e-buio",
+     "title": "Gioco con la mia ombra",
+     "goal": "Muoviamo la mano davanti alla torcia insieme ai bambini e lasciamo che scoprano grande e piccola.",
+     "activity": "Le mani fanno un cane, un uccello, un coniglio sul muro. L’ombra ti segue: scappa!",
+     "types": [
+      "K-967"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:day-night",
+     "id": "tema-luce-e-buio",
+     "title": "Di giorno o di notte?",
+     "goal": "Raccontiamo che cosa si fa di giorno e che cosa si fa di notte con parole di tutti i giorni.",
+     "activity": "Quando la luce è accesa ci si sveglia, quando si spegne si dorme: giorno, notte, giorno!",
+     "types": [
+      "K-208"
+     ],
+     "pages": [
+      "classifichiamo-le-scienze-facile-k208-2"
+     ],
+     "lines": [
+      "INF25.5.C2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:be-seen",
+     "id": "tema-luce-e-buio",
+     "title": "Mi vedono anche al buio",
+     "goal": "Proviamo con la torcia quali vestiti brillano e quali spariscono.",
+     "activity": "Stanza buia, una giacca scura e una con la striscia riflettente: quale vedi per prima?",
+     "types": [
+      "K-997"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.2.C5",
+      "CIVI.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:film-storyboard",
+     "id": "tema-luce-e-buio",
+     "title": "Il teatro delle ombre: prima, poi",
+     "goal": "Stendiamo un lenzuolo, mettiamo la lampada dietro e facciamo noi la prima scena.",
+     "activity": "Un gatto di cartone cammina, trova una palla, la palla scappa. Chi muove la palla? Chi fa il miao?",
+     "types": [
+      "K-085"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.3.O2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-aspettando-natale",
+   "slug": "aspettando-il-natale-scuola-infanzia-3-anni",
+   "title": "Aspettando il Natale",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Aspettando il Natale: attività per 3 e 4 anni",
+   "metaDescription": "Aspettando il Natale, 3 e 4 anni: {L} attività per impastare biscotti, preparare la lista, ascoltare la storia del presepe e cercare le figure uguali.",
+   "weeks": 1,
+   "why": "Aspettare è difficile a tre anni. Lo rendiamo visibile: una cosa piccola al giorno, un profumo di biscotti, una storia. Chi festeggia racconta, chi non festeggia impasta e ascolta con noi.",
+   "settimana": {
+    "cerchio": "La scatola dell’attesa: ogni mattina si apre una casella con un gesto da fare insieme, non un regalo: un canto, un abbraccio a chi lo vuole, una passeggiata.",
+    "filastrocca": "Nostra: «Impasta impasta la farina, / una manina, un’altra manina, / uno stellino, un cuoricino, / e il forno scalda il biscottino!»",
+    "fuori": "Cerchiamo le luci e le vetrine del quartiere, e un pino vero: come punge, come profuma?",
+    "gioco": "La bottega dei pacchetti: scatole, carta di giornale, nastri larghi. Si incarta, si regala, si apre, si ricomincia.",
+    "mani": "Decorazioni di pasta di sale: stelle e cuori con gli stampi, il buco per il nastro lo fa l’adulto.",
+    "libro": "Il libretto «Il presepe»: il bue e l’asinello ci sono già, i tre re sono lontani. Chi arriva?",
+    "osservo": "Osserviamo chi si stanca della festa: luci, musica, attesa sono tante. Un angolo senza decorazioni resta tranquillo.",
+    "cura": "Per i biscotti controlliamo le allergie (uova, latte, glutine, frutta a guscio) e scegliamo una ricetta che possano mangiare tutti. Bacche e vischio restano fuori dalla sezione. La Stella e il presepe sono il racconto di chi crede: lo diciamo così."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-aspettando-natale",
+     "title": "Il presepe: chi è ancora lontano?",
+     "goal": "Leggiamo il libretto accanto a un presepe o alle sue figure e lasciamo toccare.",
+     "activity": "Le statuine di legno partono da lontano: ogni giorno i tre re fanno un passo.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-ilpresepe",
+      "libretti-k631-ilpresepe"
+     ],
+     "titles": {
+      "libretti-k629-ilpresepe": "Libretto: Il presepe",
+      "libretti-k631-ilpresepe": "Leggo e parlo: Il presepe"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:make-a-list",
+     "id": "tema-aspettando-natale",
+     "title": "La lista per i biscotti",
+     "goal": "Scriviamo la lista davanti ai bambini, con un disegno accanto a ogni parola.",
+     "activity": "«Che cosa ci manca?» Con la lista in mano andiamo in cucina a cercare la farina, le uova, lo zucchero.",
+     "types": [
+      "K-189"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.C5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "tema-aspettando-natale",
+     "title": "Quale è diverso dagli altri?",
+     "goal": "Mettiamo in fila poche decorazioni uguali e una diversa, e aspettiamo che la trovino.",
+     "activity": "Tre stelle e una campana in fila: chi non è come gli altri? Un bambino prepara la fila dopo.",
+     "types": [
+      "K-039"
+     ],
+     "pages": [
+      "discriminazione-visiva-facile-natale-k039-3"
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "tema-aspettando-natale",
+     "title": "I biscotti: prima, poi, alla fine",
+     "goal": "Impastiamo con i bambini e diciamo ogni passo: prima, poi, alla fine.",
+     "activity": "Mani lavate, maniche su! Uno versa la farina, uno mescola, tutti schiacciano la pasta.",
+     "types": [
+      "K-987"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-aspettando-natale",
+     "title": "Seguo la strada delle stelle",
+     "goal": "Stendiamo un filo di lana sul tavolo e lo seguiamo con il dito prima di prendere il pastello.",
+     "activity": "Un nastro lungo per terra porta all’albero: lo percorriamo con un pacchetto in mano senza farlo cadere.",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "pregrafismo-facile-natale-k236-29"
+     ],
+     "lines": [
+      "INF25.2.O3",
+      "INF25.4.C6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-feste",
+   "slug": "feste-nelle-famiglie-scuola-infanzia-3-anni",
+   "title": "Le nostre feste",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Le feste nelle nostre famiglie: 3 e 4 anni",
+   "metaDescription": "Le feste nelle nostre famiglie, 3 e 4 anni: {L} attività per raccontare come si fa festa, preparare un messaggio, ballare in cerchio e contare i compleanni.",
+   "weeks": 1,
+   "why": "Ogni famiglia ha le sue feste: Natale, Eid al-fitr, il Capodanno cinese, un compleanno. Chi le festeggia racconta che cosa si mangia, che cosa si canta. Gli altri ascoltano e fanno domande.",
+   "settimana": {
+    "cerchio": "«Racconta una festa»: chi vuole porta un oggetto da casa (un piatto, un nastro, una canzone sul telefono di chi accompagna) e lo mostra.",
+    "filastrocca": "Nostra, si batte il tempo sulle gambe: «Festa a casa tua, / festa a casa mia: / chi porta il pane, / chi l’allegria!»",
+    "fuori": "Prepariamo un albero del giardino a festa: strisce di stoffa che si muovono al vento.",
+    "gioco": "La festa della bambola: si apparecchia, si balla, si soffia su candele di legno.",
+    "mani": "Una ghirlanda di mani: ognuno disegna e colora la propria, l’adulto ritaglia, insieme si incolla in cerchio.",
+    "libro": "Un libro di fotografie della sezione: feste vere delle nostre famiglie, con il loro permesso, una frase per foto.",
+    "osservo": "Osserviamo chi non racconta: forse a casa quest’anno non c’è festa. Gli diamo un compito bello, non una domanda.",
+    "cura": "Chiediamo prima alle famiglie che cosa desiderano condividere e che cosa no. Non diamo a un bambino il compito di spiegare la sua religione. Cibo portato da casa: ingredienti scritti, allergie controllate."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "tema-feste",
+     "title": "Giro giro tondo in quattro figure",
+     "goal": "Cantiamo la canzone e mostriamo una figura a ogni verso.",
+     "activity": "Mano nella mano: si gira, si trema, si va giù! Poi un bambino mostra la figura e tutti fanno il gesto.",
+     "types": [
+      "K-155"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.C2",
+      "INF25.4.C3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:months-and-birthdays",
+     "id": "tema-feste",
+     "title": "Il treno dei compleanni",
+     "goal": "Appendiamo il treno dei mesi con le foto e lo guardiamo insieme quando c’è un compleanno.",
+     "activity": "Chi compie gli anni sale sul treno: tutti attaccati, ciuf ciuf, fino al suo vagone.",
+     "types": [
+      "K-091"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:festivals-of-the-world",
+     "id": "tema-feste",
+     "title": "Chi la festeggia racconta",
+     "goal": "Invitiamo chi festeggia a raccontare una cosa sola: un cibo, un canto, un vestito.",
+     "activity": "Coriandoli, lanterne, dolci: tre scatole, tre feste. Che cosa c’è dentro?",
+     "types": [
+      "K-965"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.O6",
+      "CIVI.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:family-traditions",
+     "id": "tema-feste",
+     "title": "A casa nostra si fa così",
+     "goal": "Ascoltiamo le abitudini di casa e diciamo «Da te si fa così, da me si fa cosà».",
+     "activity": "«Quando è il mio compleanno io…» Si soffia, si canta, si mangia la pasta della nonna: ognuno mima la sua.",
+     "types": [
+      "K-978"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.C2",
+      "INF25.1.O6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:my-own-message",
+     "id": "tema-feste",
+     "title": "Un messaggio per te",
+     "goal": "Offriamo carta e pastelli belli, scriviamo sotto dettatura e leggiamo ad alta voce che cosa c’è scritto.",
+     "activity": "La posta della sezione: una scatola con la fessura. Metti il tuo messaggio, il postino lo porta!",
+     "types": [
+      "K-190"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.C5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-befana",
+   "slug": "befana-e-ritorno-a-scuola-3-anni",
+   "title": "La Befana e il ritorno",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "La Befana e il ritorno a scuola: 3 e 4 anni",
+   "metaDescription": "La Befana e il ritorno a scuola, 3 e 4 anni: {L} attività per ascoltare il racconto, smontare l’albero, aggiustare un gioco e dire i giorni della settimana.",
+   "weeks": 1,
+   "why": "Si torna dopo le vacanze: qualcuno piange come a settembre, ed è normale. Riprendiamo le abitudini una per volta. Si racconta che la Befana sia passata di notte con la scopa: è una storia, e le storie si ascoltano tutte.",
+   "settimana": {
+    "cerchio": "Ci salutiamo come il primo giorno, con la palla che rotola. Poi chi vuole racconta una cosa delle vacanze, anche piccola: «Ho dormito».",
+    "filastrocca": "Tradizionale: «La Befana vien di notte / con le scarpe tutte rotte, / con le toppe alla sottana: / viva, viva la Befana!»",
+    "fuori": "In cerca di gemme: gli alberi sembrano vuoti, ma guardiamo bene la punta dei rami.",
+    "gioco": "Una scopa piccola, un fazzoletto da testa, una gonna lunga: chi vuole vola per la stanza.",
+    "mani": "Una calza di carta grande da decorare con stoffe e pastelli: è un sacchetto per i disegni, non per i dolci.",
+    "libro": "Raccontiamo noi, senza libro: «Una vecchina con la scopa cerca le case nel buio. Lascia qualcosa nella calza e se ne va piano». E voi, l’avete sentita?",
+    "osservo": "Osserviamo chi ha bisogno di ricominciare da capo con il distacco: per una settimana torniamo ai saluti lunghi di settembre.",
+    "cura": "Non chiediamo «Che cosa ti ha portato la Befana?»: non arriva in tutte le case. Nessun bambino è stato «cattivo», il carbone è un dolce per scherzo. Caramelle dure e piccole non entrano in sezione."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:festivals-of-the-world",
+     "id": "tema-befana",
+     "title": "La Befana: si racconta che…",
+     "goal": "Raccontiamo la storia con una scopa e un fazzoletto, e diciamo sempre «Si racconta che…».",
+     "activity": "Tre cose sotto un telo: una scopa, una calza, un fazzoletto. Di chi sono?",
+     "needs": "it-social-1",
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.O6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:tree-coming-down",
+     "id": "tema-befana",
+     "title": "Smontiamo l’albero",
+     "goal": "Togliamo gli addobbi insieme ai bambini e li contiamo mentre tornano nella scatola.",
+     "activity": "Chi trova una stella? Una stella nella scatola, una stella ancora sull’albero: quante ne restano?",
+     "types": [
+      "K-144"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:days-of-week",
+     "id": "tema-befana",
+     "title": "Coloro il giorno di oggi",
+     "goal": "Diciamo il giorno ogni mattina e lo coloriamo insieme, sempre alla stessa ora.",
+     "activity": "Sette cuscini in fila, uno per giorno: si salta da lunedì a domenica cantando i nomi. Oggi dove ci fermiamo?",
+     "types": [
+      "K-613"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:yesterday-today-tomorrow",
+     "id": "tema-befana",
+     "title": "Ieri, oggi",
+     "goal": "Diciamo ogni giorno una cosa di ieri e una di oggi, con una foto.",
+     "activity": "Due sedie: su una si siede «ieri», sull’altra «oggi». Ieri che cosa abbiamo fatto?",
+     "types": [
+      "K-072"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:repair-not-throw-away",
+     "id": "tema-befana",
+     "title": "Si aggiusta!",
+     "goal": "Aggiustiamo un gioco rotto davanti ai bambini, con calma, e chiediamo il loro aiuto.",
+     "activity": "L’officina dei giochi: un libro con la pagina strappata, un orsetto scucito, un camion senza ruota. Chi mi passa lo scotch?",
+     "types": [
+      "K-976"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "CIVI.8",
+      "INF25.1.C4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "tema-befana",
+     "title": "Ripasso l’orsetto e poi lo disegno io",
+     "goal": "Ripassiamo prima con il dito, poi con il pastello, e accettiamo ogni orsetto come viene.",
+     "activity": "Con la pasta morbida: una palla grande, una piccola, due orecchie. Ecco l’orso!",
+     "types": [
+      "K-402"
+     ],
+     "pages": [
+      "disegno-guidato-facile-k402-2"
+     ],
+     "lines": [
+      "INF25.4.C6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-inverno",
+   "slug": "inverno-ghiaccio-e-neve-3-anni",
+   "title": "Che freddo! Il ghiaccio",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Inverno e ghiaccio: attività per 3 e 4 anni",
+   "metaDescription": "Inverno e ghiaccio, 3 e 4 anni: {L} attività per toccare il ghiaccio che si scioglie, leggere le impronte nel fango, contare i guanti e muoversi con ogni tempo.",
+   "weeks": 1,
+   "why": "Non nevica dappertutto, ma il freddo arriva ovunque: il fiato che fuma, la brina sull’erba, un cubetto che si scioglie in mano. Usciamo anche oggi, basta vestirsi.",
+   "settimana": {
+    "cerchio": "Un cubetto di ghiaccio grande in una ciotola passa in cerchio: chi vuole lo tocca con un dito. Alla fine del cerchio è più piccolo!",
+    "filastrocca": "Nostra, con le mani che si strofinano: «Freddo al naso, freddo al piede, / soffia il fiato e lui si vede! / Strofi strofi le manine, / calde calde, piccoline!»",
+    "fuori": "Fiato che fuma, erba che scricchiola, pozzanghera con la pelle di ghiaccio: la tocchiamo con un bastone, non ci saliamo sopra.",
+    "gioco": "Gli orsi nella tana: si dorme sotto la coperta, poi si esce a cercare una pigna, poi si torna a dormire.",
+    "mani": "Ghiaccio colorato: acqua e colorante alimentare in stampi grandi; il giorno dopo si dipinge con il cubetto infilato su un bastoncino largo.",
+    "libro": "Il libretto «Fa freddo»: il cappello, la sciarpa… e chi altro ha freddo?",
+    "osservo": "Osserviamo le mani: chi le ha fredde e non lo dice. Le scaldiamo noi con le nostre.",
+    "cura": "Prima di uscire cappello e guanti per tutti, con una scorta in sezione per chi non li ha, senza commenti. Il ghiaccio non si mette in bocca. Su uno stagno gelato non si va mai."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-inverno",
+     "title": "Fa freddo: chi altro ha freddo?",
+     "goal": "Leggiamo il libretto e facciamo mettere cappello e sciarpa a un pupazzo.",
+     "activity": "Una valigia di cose calde: pesca e metti! E il pupazzo di carta ha freddo?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-fafreddo",
+      "libretti-k631-fafreddo"
+     ],
+     "titles": {
+      "libretti-k629-fafreddo": "Libretto: Fa freddo",
+      "libretti-k631-fafreddo": "Leggo e parlo: Fa freddo"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:check-more-fewer-same",
+     "id": "tema-inverno",
+     "title": "Guanti e bambini: di più, di meno, uguale",
+     "goal": "Accoppiamo le cose una per una con i bambini, prima di dire quale gruppo è più grande.",
+     "activity": "Tre bambini, due sciarpe: bastano? Ognuno prende, e si vede.",
+     "types": [
+      "K-128"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:snow-ice-melt",
+     "id": "tema-inverno",
+     "title": "Ghiaccio o acqua?",
+     "goal": "Mettiamo il ghiaccio in un posto caldo e torniamo a guardare con i bambini, più volte.",
+     "activity": "Un pesce di plastica chiuso nel ghiaccio: come lo liberiamo? Con le mani, con l’acqua tiepida?",
+     "types": [
+      "K-747"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C1",
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:snow-tracks",
+     "id": "tema-inverno",
+     "title": "Chi è passato di qui?",
+     "goal": "Cerchiamo impronte nel fango o nella neve e chiediamo «Chi sarà passato?».",
+     "activity": "In una vasca di sabbia umida premiamo una scarpa, una mano, la zampa di un animale di plastica.",
+     "types": [
+      "K-990"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:move-in-all-weathers",
+     "id": "tema-inverno",
+     "title": "Fuori con ogni tempo: come mi muovo?",
+     "goal": "Usciamo ogni giorno, anche per poco, e proponiamo un movimento che scalda.",
+     "activity": "Con il freddo si marcia, con il vento si corre con un nastro, con la pioggia si salta nella pozzanghera!",
+     "types": [
+      "K-101"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "CIVI.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-faccio-da-solo",
+   "slug": "mi-vesto-da-solo-autonomia-3-anni",
+   "title": "Mi vesto da solo",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Mi vesto da solo: autonomia a 3 e 4 anni",
+   "metaDescription": "Mi vesto da solo, 3 e 4 anni: {L} attività per mettere calze e scarpe nell’ordine giusto, chiedere aiuto, riprovare e ascoltare una cosa alla volta.",
+   "weeks": 1,
+   "why": "Infilare un braccio nella manica è un lavoro serio. Diamo tempo: dieci minuti in più prima di uscire valgono più di una scheda. E se non riesce ancora, diciamo «ancora».",
+   "settimana": {
+    "cerchio": "Il cappotto magico: lo mettiamo per terra a rovescio, il colletto verso i piedi, mani nelle maniche… e hop, sopra la testa! Proviamo tutti.",
+    "filastrocca": "Nostra: «Prima il piede dentro il calzino, / poi nella scarpa, bel pulcino. / Una mano qua, una mano là, / tira su la zip: eccomi qua!»",
+    "fuori": "Chi è pronto aspetta sulla panchina e guarda gli altri: non è una gara, si parte tutti insieme.",
+    "gioco": "La lavanderia: bacinelle, molle da bucato grandi, un filo basso. Si stendono calze vere e si cercano le coppie.",
+    "mani": "Il quadro delle chiusure: su un cartone una zip grande, un velcro, un bottone largo quanto un palmo.",
+    "libro": "Raccontiamo noi: «Tommaso mette la scarpa. È stretta! Aspetta… è l’altro piede!». I bambini ridono e guardano i loro piedi.",
+    "osservo": "Osserviamo dove si ferma ognuno e aiutiamo solo lì: teniamo ferma la giacca, la mano la infila lui.",
+    "cura": "«Mi aiuti?» è una frase da grandi. Chi si bagna o si sporca si cambia in un posto riservato, senza parole davanti agli altri. Nessuna tabella con le stelline."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:follow-steps-in-order",
+     "id": "tema-faccio-da-solo",
+     "title": "Ascolto e faccio: prima questo, poi quello",
+     "goal": "Diciamo una cosa alla volta, la facciamo vedere una volta e poi aspettiamo.",
+     "activity": "«Prima il cappello, poi un salto!» Si gioca in piedi, tutti insieme, poi un bambino comanda.",
+     "types": [
+      "K-934"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.O1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:ask-for-help",
+     "id": "tema-faccio-da-solo",
+     "title": "Mi aiuti, per favore?",
+     "goal": "Aspettiamo un momento prima di aiutare e insegniamo la frase che serve.",
+     "activity": "Un barattolo che non si apre, una zip bloccata: «Mi aiuti, per favore?» E l’aiuto arriva.",
+     "types": [
+      "K-932"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.C1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:grows-along",
+     "id": "tema-faccio-da-solo",
+     "title": "Piccolo, medio, grande: di chi è?",
+     "goal": "Portiamo scarpe e calze di grandezze diverse e lasciamo che i bambini scoprano di chi sono.",
+     "activity": "Tre scarpe: del bambolotto, mia, della maestra. A chi va bene questa?",
+     "types": [
+      "K-131"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:dressing-order",
+     "id": "tema-faccio-da-solo",
+     "title": "Prima le calze, poi le scarpe",
+     "goal": "Lasciamo tempo per provare, anche nell’ordine sbagliato, e ne ridiamo insieme.",
+     "activity": "La scarpa sotto e la calza sopra? Proviamo con la bambola e guardiamo che cosa succede!",
+     "types": [
+      "K-991"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C2",
+      "CIVI.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:keep-trying",
+     "id": "tema-faccio-da-solo",
+     "title": "Non ci riesco… ancora!",
+     "goal": "Diciamo «ancora» alla fine della frase e torniamo a provare domani.",
+     "activity": "Una torre che cade: «Oh! Ancora una volta!» La ricostruiamo ridendo.",
+     "types": [
+      "K-870"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.C1",
+      "INF25.2.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "tema-faccio-da-solo",
+     "title": "Il percorso del vestito: maniche, buchi, tunnel",
+     "goal": "Costruiamo un percorso in cui ci si infila, come in una manica.",
+     "activity": "Dentro il tunnel, un piede per cerchio, fuori dal maglione gigante!",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       8,
+       "3 anni"
+      ],
+      [
+       3,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C3",
+      "INF25.2.C2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-uccellini",
+   "slug": "uccellini-in-inverno-scuola-infanzia-3-anni",
+   "title": "Gli uccellini d’inverno",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Gli uccellini in inverno: attività 3 e 4 anni",
+   "metaDescription": "Gli uccellini in inverno, 3 e 4 anni: {L} attività per conoscere il pettirosso, contare gli uccelli alla mangiatoia e confrontare ali e braccia.",
+   "weeks": 1,
+   "why": "Con il freddo gli uccelli si avvicinano alle case. Basta un davanzale, una mangiatoia e un minuto di silenzio: il pettirosso ha il petto arancione, il merlo il becco giallo.",
+   "settimana": {
+    "cerchio": "Facciamo il verso: cip cip piano, cra cra forte. Poi un minuto di silenzio alla finestra: ne sentiamo uno vero?",
+    "filastrocca": "Nostra, le dita sono uccellini: «Due uccellini sul rametto, / uno Gino, uno Carletto. / Vola Gino, vola via! / Torna, Gino, a casa mia!»",
+    "fuori": "Appendiamo la mangiatoia lontano dal posto dei gatti e vicino a un cespuglio. Ogni giorno la stessa ora, lo stesso posto per guardare.",
+    "gioco": "Il nido: un cerchio di cuscini, uova di stoffa, chi cova e chi porta da mangiare.",
+    "mani": "La mangiatoia: una bottiglia di plastica tagliata dall’adulto, due rami infilati; i bambini versano i semi con un misurino.",
+    "libro": "Il libretto «Chi vola?», poi un libro con foto grandi di uccelli: ne scegliamo tre e impariamo solo quei tre nomi.",
+    "osservo": "Osserviamo chi riesce a stare fermo a lungo quando c’è qualcosa di vero da vedere: spesso è chi in cerchio non sta fermo mai.",
+    "cura": "Nella mangiatoia semi non salati, niente pane né avanzi. I semi non sono per i bambini: arachidi e semi interi possono soffocare e dare allergie, li versa chi non è allergico, seduto, con l’adulto. Mani lavate dopo."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-uccellini",
+     "title": "Chi vola? Il pinguino no!",
+     "goal": "Leggiamo il libretto e voliamo con le braccia a ogni sì.",
+     "activity": "Ape, farfalla, pinguino: chi vola fa il giro della stanza, chi nuota si sdraia e nuota.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-chivola",
+      "libretti-k631-chivola"
+     ],
+     "titles": {
+      "libretti-k629-chivola": "Libretto: Chi vola? Il pinguino no!",
+      "libretti-k631-chivola": "Leggo e parlo: Chi vola? Il pinguino no!"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:fact-text-key-details",
+     "id": "tema-uccellini",
+     "title": "Il pettirosso: ascolto e scopro",
+     "goal": "Leggiamo tre frasi vere, una alla volta, con la figura davanti.",
+     "activity": "Chi ha il petto arancione? Mettiamo un fazzoletto arancione sotto il mento e saltelliamo.",
+     "types": [
+      "K-945"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.O1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:bird-table-count",
+     "id": "tema-uccellini",
+     "title": "Alla mangiatoia: dove ce ne sono di più?",
+     "goal": "Guardiamo la mangiatoia, contiamo sottovoce e confrontiamo ieri e oggi.",
+     "activity": "Uccellini di cartone sulla mangiatoia: ne arrivano due, ne parte uno. Dove ce ne sono di più?",
+     "types": [
+      "K-150"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:people-and-animal-bodies",
+     "id": "tema-uccellini",
+     "title": "Ali e braccia, becco e bocca",
+     "goal": "Confrontiamo il corpo dell’uccello con il nostro toccando il nostro.",
+     "activity": "«Io ho le braccia, lui ha le ali!» Uno dice la parte dell’uccello, tutti toccano la propria.",
+     "types": [
+      "K-215"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-uccellini",
+     "title": "Il gufo torna alla sua quercia",
+     "goal": "Lasciamo che il bambino provi con il dito, si fermi e torni indietro senza cancellare.",
+     "activity": "Con le braccia aperte voliamo tra le sedie senza toccarle, fino al nido.",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "percorsi-e-labirinti-facile-k405-7"
+     ],
+     "lines": [
+      "INF25.5.C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-carnevale",
+   "slug": "carnevale-scuola-infanzia-3-anni",
+   "title": "È Carnevale!",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Carnevale: maschere e Arlecchino a 3 e 4 anni",
+   "metaDescription": "Carnevale alla scuola dell’infanzia, 3 e 4 anni: {L} attività con maschere uguali da due parti, parole di festa, coriandoli e il vestito di Arlecchino.",
+   "weeks": 1,
+   "why": "Travestirsi è diventare un altro e sapere che si può tornare. Una maschera si toglie, un cappello si scambia. Chi non vuole travestirsi lancia i coriandoli.",
+   "settimana": {
+    "cerchio": "Chi c’è sotto il cappello? Un bambino si copre con un velo, gli altri indovinano dalla voce, se lui vuole.",
+    "filastrocca": "Nostra: «Una toppa verde, una toppa blu, / una toppa gialla la metti tu! / Cuci cuci in fretta e poi / balla Arlecchino insieme a noi!»",
+    "fuori": "La sfilata intorno alla scuola con tamburi di barattolo e nastri. Chi ha paura del rumore apre la fila con la maestra, davanti a tutti.",
+    "gioco": "Il baule dei travestimenti con cose vere: camicie, cappelli, cravatte, gonne, occhiali senza lenti. Lo specchio è vicino.",
+    "mani": "Coriandoli fatti da noi: strappiamo carta colorata in pezzi grandi, poi li lanciamo e li raccogliamo con la paletta.",
+    "libro": "Il libretto «È Carnevale!»: chi è la strega? Chi è il robot? E la maschera di chi è?",
+    "osservo": "Osserviamo le facce quando un adulto si traveste: ci travestiamo davanti ai bambini, mai fuori dalla porta.",
+    "cura": "Maschere con elastico largo e buchi grandi, oppure trucco sulla mano invece che sul viso. Niente bombolette e stelle filanti spray. Le chiacchiere contengono uova e glutine: controlliamo le allergie. Non tutte le famiglie festeggiano: chi resta senza costume ha un cappello pronto."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-carnevale",
+     "title": "È Carnevale: chi c’è sotto?",
+     "goal": "Leggiamo il libretto coprendo la figura con la mano e poi la scopriamo.",
+     "activity": "Una maschera di cartone sul bastone: la metti, dici «Chi sono?», la togli: «Sono io!»",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-ecarnevale",
+      "libretti-k631-ecarnevale"
+     ],
+     "titles": {
+      "libretti-k629-ecarnevale": "Libretto: È Carnevale",
+      "libretti-k631-ecarnevale": "Leggo e parlo: È Carnevale"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:story-that-repeats",
+     "id": "tema-carnevale",
+     "title": "Il vestito di Arlecchino",
+     "goal": "Raccontiamo la storia con le stoffe in mano e aspettiamo che i bambini dicano la frase che torna.",
+     "activity": "Ogni bambino porta una stoffa colorata e dice «Ecco la mia, è per te!». Alla fine il vestito è di tutti.",
+     "needs": "it-theme-3",
+     "lines": [
+      "INF25.4.C2",
+      "INF25.4.C3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:carnival-word-cards",
+     "id": "tema-carnevale",
+     "title": "Le parole di Carnevale",
+     "goal": "Mostriamo la cosa vera, diciamo il nome e lasciamo che i bambini la usino.",
+     "activity": "In un sacchetto: una maschera, una trombetta, un coriandolo gigante. Peschi, dici il nome e fai il rumore.",
+     "types": [
+      "K-993"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.O2",
+      "INF25.1.O6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:carnival-mask-mirror",
+     "id": "tema-carnevale",
+     "title": "Una maschera uguale dalle due parti",
+     "goal": "Pieghiamo un foglio con una macchia di colore e lo apriamo insieme: uguale, uguale!",
+     "activity": "Foglio piegato a metà, un po’ di tempera da una parte, si chiude, si preme, si apre. Magia!",
+     "types": [
+      "K-992"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:real-or-made-up",
+     "id": "tema-carnevale",
+     "title": "Per finta o davvero?",
+     "goal": "Giochiamo a far finta e poi torniamo al vero, dicendolo ogni volta.",
+     "activity": "«Per finta sono un leone: roar! Davvero sono Lorenzo.» Ognuno dice le due frasi.",
+     "types": [
+      "K-192"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.O1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-carnevale",
+     "title": "Nastri nell’aria, nastri sul foglio",
+     "goal": "Balliamo con un nastro e poi lasciamo che la mano rifaccia il giro sul foglio.",
+     "activity": "Un nastro per mano e una musica: grandi giri, onde, zigzag. Poi si disegnano.",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "pregrafismo-facile-colori-k236-34"
+     ],
+     "lines": [
+      "INF25.2.O3",
+      "INF25.4.C6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-colori",
+   "slug": "colori-e-mescolanze-scuola-infanzia-3-anni",
+   "title": "I colori si mescolano",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "I colori: attività e mescolanze a 3 e 4 anni",
+   "metaDescription": "I colori, 3 e 4 anni: {L} attività per mescolare giallo e blu, guardare attraverso la carta velina, giocare a memoria e disegnare un camaleonte.",
+   "weeks": 1,
+   "why": "Giallo e blu si incontrano e nasce il verde: per un bambino di tre anni è una scoperta, non una lezione. Prepariamo i colori, mettiamo le maniche su e stiamo a guardare.",
+   "settimana": {
+    "cerchio": "Il colore del giorno: chi ha addosso qualcosa di giallo si alza e fa un giro. Domani tocca al blu.",
+    "filastrocca": "Nostra: «Giallo e blu si son trovati, / si son tutti mescolati. / Gira gira, che ci sarà? / Un bel verde, eccolo qua!»",
+    "fuori": "Caccia ai colori: ogni coppia ha un cartoncino colorato e cerca una cosa uguale in giardino.",
+    "gioco": "La gelateria dei colori: coppette, palline di stoffa, «Lo vuole rosso o verde?».",
+    "mani": "Dipingere senza sporcarsi: due colori in un sacchetto trasparente ben sigillato con lo scotch, si schiaccia con le dita sul vetro della finestra.",
+    "libro": "Un libro senza parole: giriamo le pagine e diciamo solo i colori che vediamo.",
+    "osservo": "Osserviamo chi dice i colori e chi li sa indicare ma non dire: basta che li usi, il nome arriva.",
+    "cura": "Tempere lavabili e atossiche, grembiuli o magliette vecchie. Se un bambino confonde spesso rosso e verde lo diciamo alla famiglia con calma: può essere daltonico, e non è un errore."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:bilingual-cards",
+     "id": "tema-colori",
+     "title": "I colori anche in inglese",
+     "goal": "Diciamo il colore in italiano e in inglese giocando, senza chiedere di ripetere.",
+     "activity": "«Rosso, red! Blu, blue!» Si tocca qualcosa di quel colore. Chi lo sa dire in un’altra lingua ancora?",
+     "types": [
+      "K-350"
+     ],
+     "pages": [
+      "carte-illustrate-facile-colori-k350-3-en"
+     ],
+     "lines": [
+      "INF25.4.O5",
+      "INF25.4.C4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:what-is-missing",
+     "id": "tema-colori",
+     "title": "Che cosa è sparito?",
+     "goal": "Mettiamo poche cose sotto un telo, ne togliamo una e lasciamo il tempo di pensare.",
+     "activity": "Tre pastelli grandi: rosso, giallo, blu. Chiudi gli occhi… quale manca?",
+     "types": [
+      "K-768"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:art-materials-and-tools",
+     "id": "tema-colori",
+     "title": "Giallo e blu fanno verde",
+     "goal": "Diamo solo due colori alla volta e lasciamo che i bambini scoprano il terzo.",
+     "activity": "Una mano gialla, una mano blu: le strofini, le batti sul foglio… sono verdi!",
+     "needs": "it-theme-2",
+     "lines": [
+      "INF25.3.C2",
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:see-through-or-not",
+     "id": "tema-colori",
+     "title": "Si vede attraverso?",
+     "goal": "Proviamo con i bambini a guardare attraverso le cose e diciamo che cosa succede.",
+     "activity": "La finestra magica: un telaio di cartone con carta velina rossa. Com’è diventato il giardino?",
+     "types": [
+      "K-054"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "tema-colori",
+     "title": "Il camaleonte cambia colore",
+     "goal": "Disegniamo insieme il camaleonte e poi ognuno sceglie i suoi colori.",
+     "activity": "Un camaleonte di cartone bianco si nasconde sulla stoffa: di che colore deve diventare?",
+     "types": [
+      "K-401"
+     ],
+     "pages": [
+      "disegno-guidato-facile-k401-3"
+     ],
+     "lines": [
+      "INF25.4.C6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-emozioni",
+   "slug": "emozioni-scuola-infanzia-3-anni",
+   "title": "Come mi sento?",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Le emozioni: attività per bambini di 3 e 4 anni",
+   "metaDescription": "Le emozioni, 3 e 4 anni: {L} attività per dire come sto, capire come sta un amico, ritrovare la calma e fermarsi come una statua prima di arrabbiarsi.",
+   "weeks": 1,
+   "why": "Un’emozione è grande quanto il bambino. Noi le diamo un nome e restiamo lì. Non ci sono emozioni brutte: ci sono cose che si possono fare e cose che non si possono fare.",
+   "settimana": {
+    "cerchio": "Il tempo dentro di me: sole, nuvola, temporale, arcobaleno. Ognuno indica una figura, chi vuole dice perché.",
+    "filastrocca": "Nostra, con la faccia giusta: «Se sono contento faccio un saltino, / se sono triste vieni vicino. / Se sono arrabbiato pesto i piedi, / poi ti racconto, se ti siedi.»",
+    "fuori": "L’albero della rabbia: si spinge forte con le mani un tronco grosso, si urla una volta sola tutti insieme, poi si respira.",
+    "gioco": "La bambola è triste: che cosa le serve? Una coperta, una storia, stare in pace?",
+    "mani": "Facce di pasta morbida: la bocca su, la bocca giù, gli occhi grandi. Si cambiano con un dito.",
+    "libro": "Raccontiamo noi: «Un anatroccolo perde la mamma nell’erba alta. La cerca. Eccola!». Com’è la sua faccia adesso?",
+    "osservo": "Osserviamo che cosa calma ogni bambino e lo scriviamo in un quaderno che tutti gli adulti della sezione leggono.",
+    "cura": "Non diciamo «Non è niente» e nemmeno «Fai un sorriso». Diciamo «Vedo che sei arrabbiato. Sono qui». L’angolo morbido è un posto bello, mai un castigo."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:feel-with-a-character",
+     "id": "tema-emozioni",
+     "title": "L’anatroccolo: come sta adesso?",
+     "goal": "Raccontiamo la storia con un pupazzo e ci fermiamo a guardare la sua faccia.",
+     "activity": "L’anatroccolo ha perso la mamma. Come sta? E adesso che l’ha trovata?",
+     "types": [
+      "K-193"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.1.O1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:speak-clearly",
+     "id": "tema-emozioni",
+     "title": "Mi sento… perché…",
+     "goal": "Diciamo anche noi come stiamo e perché, con una frase corta.",
+     "activity": "Il sacchetto delle facce: peschi la faccia contenta e dici «Sono contento perché…».",
+     "types": [
+      "K-931"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.O3",
+      "INF25.4.O1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:how-long-does-it-take",
+     "id": "tema-emozioni",
+     "title": "Quanto dura? Un attimo o tanto",
+     "goal": "Usiamo una clessidra e diciamo «Quando la sabbia è scesa, tocca a te».",
+     "activity": "Restiamo fermi finché la sabbia scende: è tanto o è un attimo?",
+     "types": [
+      "K-138"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings-and-what-helps",
+     "id": "tema-emozioni",
+     "title": "La stessa cosa, due emozioni",
+     "goal": "Diciamo ad alta voce che due bambini possono sentire cose diverse e che va bene.",
+     "activity": "Arriva un cane di peluche: chi si avvicina ride, chi si allontana non ride. Che cosa aiuta?",
+     "types": [
+      "K-872"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.1.O1",
+      "CIVI.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:calm-down",
+     "id": "tema-emozioni",
+     "title": "Soffio sulla candela e ritrovo la calma",
+     "goal": "Respiriamo noi per primi, piano, e il bambino respira con noi.",
+     "activity": "Una piuma grande sulla mano: soffia così piano che si muove e non cade.",
+     "types": [
+      "K-708"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.2.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:stop-think-do",
+     "id": "tema-emozioni",
+     "title": "Fermo come una statua!",
+     "goal": "Giochiamo spesso a fermarci: chi sa fermarsi nel gioco ci riesce anche quando è arrabbiato.",
+     "activity": "Musica: si balla. Silenzio: statue! Una statua alta, una statua piccola, una statua che ride.",
+     "types": [
+      "K-219"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.2.O5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-musica",
+   "slug": "musica-e-suoni-scuola-infanzia-3-anni",
+   "title": "La musica nelle mani",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Musica e suoni: attività per 3 e 4 anni",
+   "metaDescription": "Musica e suoni, 3 e 4 anni: {L} attività per costruire una maraca, distinguere piano e forte, battere il ritmo e dire la stessa filastrocca in due modi.",
+   "weeks": 1,
+   "why": "La musica comincia dal corpo: un piede che batte, una mano sulla pancia. Poi arrivano i barattoli, il riso, i coperchi. Non facciamo un saggio: facciamo un concerto in pigiama, ogni giorno.",
+   "settimana": {
+    "cerchio": "Il direttore d’orchestra: mani in alto forte, mani in basso piano, pugno chiuso silenzio. Dirige un bambino.",
+    "filastrocca": "Nostra, si battono le sillabe: «Tam tam tam, fa il tamburino, / din din din, il campanellino, / cicì ciù, la maraca va: / zitti zitti… e poi pum pà!»",
+    "fuori": "Suoniamo il giardino: un bastone sulla ringhiera, sul tronco, sulla panchina. Che cosa suona meglio?",
+    "gioco": "Un tappeto e una scatola di strumenti: si suona solo lì sopra, così chi suona sceglie e chi non vuole sentire si allontana.",
+    "mani": "La maraca: una bottiglietta di plastica, due cucchiai di riso, il tappo chiuso e fermato dall’adulto con lo scotch, fuori si decora.",
+    "libro": "Il libretto «La banda»: il tamburo, la tromba… e il gatto ha paura.",
+    "osservo": "Osserviamo chi si tappa le orecchie: ha il posto lontano dal tamburo e le cuffie, se le vuole.",
+    "cura": "Il riso e i fagioli secchi li versa l’adulto e il tappo si incolla: niente semi sciolti in mano ai bambini. Musica dal vivo e registrata a volume basso. Le ninne nanne delle famiglie, in qualunque lingua, entrano nella raccolta della sezione."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-musica",
+     "title": "La banda: io suono il tamburo",
+     "goal": "Leggiamo il libretto e a ogni strumento facciamo il gesto e il suono.",
+     "activity": "In fila dietro al tamburo: chi suona la tromba con la mano? E il gatto, dov’è scappato?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-labanda",
+      "libretti-k631-labanda"
+     ],
+     "titles": {
+      "libretti-k629-labanda": "Libretto: La banda",
+      "libretti-k631-labanda": "Leggo e parlo: La banda"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:real-life-word-connections",
+     "id": "tema-musica",
+     "title": "Piano e forte, morbido e duro",
+     "goal": "Tocchiamo e ascoltiamo cose vere mentre diciamo le parole.",
+     "activity": "Un cuscino, un sasso, un sussurro, un tamburo: chi è morbido? Chi è forte?",
+     "types": [
+      "K-936"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.O2",
+      "INF25.3.O1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:one-rhyme-two-ways",
+     "id": "tema-musica",
+     "title": "La stessa conta in due modi",
+     "goal": "Diciamo la conta come la sappiamo noi e poi come la dicono altri, senza correggere nessuno.",
+     "activity": "«Ambarabà ciccì coccò» detta piano come un topo, detta grossa come un orso. È la stessa?",
+     "types": [
+      "K-855"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.C3",
+      "INF25.4.C4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "tema-musica",
+     "title": "Uno, due, tre: batto le mani",
+     "goal": "Contiamo ad alta voce mentre battiamo, e ci fermiamo tutti insieme.",
+     "activity": "Il dado dice tre: tre volte le mani! Il dado dice uno: una volta sola, attenti!",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-instruments",
+     "id": "tema-musica",
+     "title": "La mia maraca: quale scuoto?",
+     "goal": "Prepariamo i pezzi, chiudiamo noi il tappo e poi suoniamo insieme.",
+     "activity": "Bottiglia vuota, bottiglia con il riso: senti la differenza? Scuotile!",
+     "types": [
+      "K-784"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.3.O1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:body-in-motion",
+     "id": "tema-musica",
+     "title": "La danza del burattino",
+     "goal": "Mettiamo una musica lenta e una veloce e balliamo anche noi.",
+     "activity": "Musica lenta: il burattino si sveglia piano. Musica veloce: balla con tutto il corpo!",
+     "types": [
+      "K-003"
+     ],
+     "copies": [
+      [
+       7,
+       "3 anni"
+      ],
+      [
+       2,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.2.C2",
+      "INF25.2.C4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-salute",
+   "slug": "ospedale-dei-pupazzi-salute-3-anni",
+   "title": "L’ospedale dei pupazzi",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Salute e igiene: l’ospedale dei pupazzi, 3 e 4 anni",
+   "metaDescription": "L’ospedale dei pupazzi, 3 e 4 anni: {L} attività per giocare al dottore, lavarsi mani e denti, bere acqua e scoprire dove si piega il corpo.",
+   "weeks": 1,
+   "why": "Chi ha curato un orsetto ha meno paura del dottore. Apriamo un ospedale in un angolo: un letto, un cerotto di carta, una sala d’attesa. E intanto impariamo a lavarci bene le mani.",
+   "settimana": {
+    "cerchio": "«Come stai oggi?» lo chiediamo ai pupazzi: uno ha mal di pancia, uno sta benissimo. Chi lo cura?",
+    "filastrocca": "Nostra, si canta mentre ci si lava, finché la schiuma è dappertutto: «Sopra, sotto, in mezzo ai diti, / via i microbi, son spariti! / Acqua, bolle, sciacqua via: / che profumo, mano mia!»",
+    "fuori": "Camminata lunga: a metà ci sediamo e ascoltiamo il cuore con una mano sul petto. Dopo la corsa batte più in fretta?",
+    "gioco": "L’ospedale dei pupazzi: lettino, benda di stoffa, cerotti di carta, un telefono, la sala d’attesa con i libri.",
+    "mani": "Cerotti di carta colorati da attaccare sulla sagoma di un orso: uno sul ginocchio, uno sull’orecchio.",
+    "libro": "Il libretto «Sono il dottore»: l’orso non sta bene. E il cerotto alla fine di chi è?",
+    "osservo": "Osserviamo nel gioco che cosa racconta un bambino sul dottore e sull’ospedale: a volte cura il pupazzo per curare un ricordo.",
+    "cura": "Nell’angolo non ci sono medicine vere né scatole vuote di medicine. Siringa giocattolo solo senza ago. Chi porta un cerotto, un tutore o un apparecchio lo racconta solo se ne ha voglia."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-salute",
+     "title": "Sono il dottore: su, a letto!",
+     "goal": "Leggiamo il libretto e poi lasciamo che i bambini lo recitino con un pupazzo.",
+     "activity": "«Dove ti fa male, orso?» Una benda, una coperta, una carezza. Ora sta bene!",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-sonoildottore",
+      "libretti-k631-sonoildottore"
+     ],
+     "titles": {
+      "libretti-k629-sonoildottore": "Libretto: Sono il dottore",
+      "libretti-k631-sonoildottore": "Leggo e parlo: Sono il dottore"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "tema-salute",
+     "title": "Se ne vede solo un pezzetto: che cos’è?",
+     "goal": "Copriamo una cosa del dottore con un panno, ne lasciamo fuori un pezzetto e aspettiamo.",
+     "activity": "Dal panno esce un pezzetto di benda, un angolo di coperta: che cosa c’è sotto? Tira!",
+     "types": [
+      "K-069"
+     ],
+     "pages": [
+      "discriminazione-visiva-facile-ospedale-k069-3"
+     ],
+     "lines": [
+      "INF25.5.C5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:hygiene-habits",
+     "id": "tema-salute",
+     "title": "Mi lavo le mani: sopra, sotto, in mezzo",
+     "goal": "Ci laviamo le mani accanto ai bambini, con la stessa filastrocca ogni volta.",
+     "activity": "Le mani con la tempera azzurra: si lavano finché l’azzurro è andato via dappertutto.",
+     "types": [
+      "K-382"
+     ],
+     "pages": [
+      "igiene-e-buone-abitudini-k382"
+     ],
+     "lines": [
+      "INF25.2.O4",
+      "CIVI.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:tooth-brushing",
+     "id": "tema-salute",
+     "title": "Lo spazzolino mattina e sera",
+     "goal": "Mostriamo il movimento su un modello grande di denti e poi con il dito.",
+     "activity": "Una fila di bicchierini bianchi capovolti è una bocca: con uno spazzolino vero la laviamo tutta.",
+     "types": [
+      "K-968"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.2.O4",
+      "CIVI.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:water-and-just-right-portions",
+     "id": "tema-salute",
+     "title": "Ho sete: bevo acqua",
+     "goal": "Teniamo una brocca bassa e bicchieri a portata di mano e beviamo insieme ai bambini.",
+     "activity": "La stazione dell’acqua: ognuno versa per un amico. Dopo la corsa chi ha sete?",
+     "types": [
+      "K-801"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "CIVI.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:germ-busters",
+     "id": "tema-salute",
+     "title": "Starnuto nel gomito",
+     "goal": "Lo facciamo anche noi, ogni volta, e diciamo «Nel gomito!».",
+     "activity": "Etciù! Una spruzzata d’acqua con il vaporizzatore mostra quanto vola uno starnuto.",
+     "types": [
+      "K-711"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "CIVI.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:joints-where-i-bend",
+     "id": "tema-salute",
+     "title": "Dove mi piego?",
+     "goal": "Facciamo una mossa, ci fermiamo e tocchiamo il punto che si è piegato.",
+     "activity": "Siamo di legno: gambe dure, braccia dure! Poi il ginocchio si sveglia, poi il gomito…",
+     "types": [
+      "K-001"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.2.C4",
+      "INF25.2.O4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-mestieri",
+   "slug": "mestieri-e-persone-care-scuola-infanzia-3-anni",
+   "title": "Chi lavora per noi?",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Mestieri: attività per bambini di 3 e 4 anni",
+   "metaDescription": "I mestieri, 3 e 4 anni: {L} attività per conoscere pompieri, postini e cuoche, trovare gli attrezzi giusti e preparare una sorpresa per chi ci vuole bene.",
+   "weeks": 1,
+   "why": "Il mondo è pieno di persone che fanno cose: chi porta le lettere, chi spegne gli incendi, chi cucina per noi. Andiamo a trovarle in cucina e in portineria, prima che lontano.",
+   "settimana": {
+    "cerchio": "Una borsa con dentro un attrezzo: un mestolo, una lettera, un metro. Chi lo usa? Per fare che cosa?",
+    "filastrocca": "Nostra, con i gesti: «Chi impasta il pane? Il fornaio! / Chi cura i fiori? Il giardinaio! / Chi porta posta in quantità? / Il postino: eccolo qua!»",
+    "fuori": "Andiamo a vedere un lavoro vero: il camion dei rifiuti, l’orto del vicino, il forno. Facciamo una domanda preparata insieme.",
+    "gioco": "Tre angoli da scambiare: la posta, l’officina, la cucina. Tutti possono fare tutto.",
+    "mani": "La borsa del mestiere: un sacchetto di carta con i manici, dentro tre attrezzi disegnati, colorati e ritagliati dall’adulto.",
+    "libro": "Il libretto «Una lettera»: il postino la porta lontano lontano. Chi viene domenica?",
+    "osservo": "Osserviamo quali lavori i bambini danno ai maschi e quali alle femmine nel gioco, e mostriamo una pompiera, un maestro, un’autista.",
+    "cura": "Il 19 marzo in Italia è la festa del papà: la proponiamo come «una sorpresa per chi mi vuole bene», così va bene per ogni bambino. Non chiediamo che lavoro fanno i genitori: qualcuno non lavora adesso."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-mestieri",
+     "title": "Una lettera per il nonno",
+     "goal": "Leggiamo il libretto e poi scriviamo e spediamo una lettera vera della sezione.",
+     "activity": "Il postino suona: din don! Che cosa c’è nella busta? Ognuno riceve un disegno.",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-unalettera",
+      "libretti-k631-unalettera"
+     ],
+     "titles": {
+      "libretti-k629-unalettera": "Libretto: Una lettera per il nonno",
+      "libretti-k631-unalettera": "Leggo e parlo: Una lettera per il nonno"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "tema-mestieri",
+     "title": "Attrezzi in fila: quale è più grande o più piccolo?",
+     "goal": "Mettiamo in fila attrezzi uguali e uno di un’altra grandezza, e aspettiamo che lo trovino.",
+     "activity": "Tre cucchiai di legno grandi e uno piccolo: chi è il piccolino? Un bambino prepara la fila dopo.",
+     "types": [
+      "K-044"
+     ],
+     "pages": [
+      "discriminazione-visiva-facile-attrezzi-k044"
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:community-helpers",
+     "id": "tema-mestieri",
+     "title": "Chi lo usa per lavorare?",
+     "goal": "Diciamo il nome del lavoro e facciamo il gesto con i bambini.",
+     "activity": "Un cappello da cuoco, una borsa da postino, un casco: lo metti e fai il lavoro. Chi sei?",
+     "types": [
+      "K-213"
+     ],
+     "pages": [
+      "abbinamenti-di-scienze-facile-k213-2"
+     ],
+     "lines": [
+      "CIVI.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:fire-brigade-kit",
+     "id": "tema-mestieri",
+     "title": "I pompieri: che cosa serve?",
+     "goal": "Giochiamo ai pompieri e ripetiamo due cose sole: esco e chiamo un grande.",
+     "activity": "Il camion è una fila di sedie. Casco, tubo di stoffa, scala disegnata: pronti, si parte!",
+     "types": [
+      "K-994"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "CIVI.7",
+      "CIVI.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:helping-others",
+     "id": "tema-mestieri",
+     "title": "Ti do una mano",
+     "goal": "Offriamo un compito vero a chi vuole aiutare, e ringraziamo con una frase precisa.",
+     "activity": "Una torre di cubi è caduta: chi si inginocchia e aiuta?",
+     "types": [
+      "K-786"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.C4",
+      "CIVI.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-mestieri",
+     "title": "Il pompiere cerca la sua autopompa",
+     "goal": "Seguiamo la strada con il dito e facciamo la sirena piano piano.",
+     "activity": "Un percorso di sedie: il pompiere passa senza far cadere niente e arriva al camion.",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "percorsi-e-labirinti-facile-k405-8"
+     ],
+     "lines": [
+      "INF25.5.C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-pasqua",
+   "slug": "pasqua-uova-e-pulcini-3-anni",
+   "title": "Uova, pulcini, Pasqua",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Pasqua, uova e pulcini: attività 3 e 4 anni",
+   "metaDescription": "Pasqua, uova e pulcini, 3 e 4 anni: {L} attività per scoprire chi esce dall’uovo, colorare righe a ritmo, trovare i cuccioli e fare un esperimento con l’acqua.",
+   "weeks": 1,
+   "why": "Un uovo è una sorpresa perfetta: è chiuso, è tiepido, e dentro c’è qualcuno. Lo guardiamo da vicino. Chi festeggia la Pasqua racconta come si fa a casa sua; il pulcino nasce per tutti.",
+   "settimana": {
+    "cerchio": "Un uovo sodo passa di mano in mano: com’è? Liscio, freddo, ovale. E se rotola, dove va?",
+    "filastrocca": "Nostra, le mani si aprono piano: «Cric crac, che cosa c’è? / Il pulcino è qui per te! / Fuori il becco, fuori l’ala: / salta giù, che festa e gala!»",
+    "fuori": "Caccia alle uova di carta grandi come una mano, una a testa: chi trova la sua aiuta un amico.",
+    "gioco": "La gallina cova: un cesto, uova di legno, chi sta seduto sul nido e chi porta il mangime.",
+    "mani": "Uova di cartone da decorare a righe con pennelli larghi: prima una striscia, poi un’altra, poi di nuovo la prima.",
+    "libro": "Il libretto «Cric, cric!»: la gallina è ferma sul nido. Chi esce?",
+    "osservo": "Osserviamo chi aspetta bene una sorpresa e chi ha bisogno di vederla subito: gliela mostriamo prima, in segreto.",
+    "cura": "Attenzione alle allergie all’uovo: guscio e uova sode si toccano solo se nessuno è allergico, poi mani lavate. Uova di cioccolato: le sorprese piccole restano a casa, e l’ovetto intero non si mette in bocca. La Pasqua la racconta chi la festeggia."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-pasqua",
+     "title": "Cric, cric! Chi esce?",
+     "goal": "Leggiamo sottovoce e facciamo il rumore del guscio con due dita.",
+     "activity": "Sotto una coperta c’è un bambino-pulcino: cric, cric… esce il becco, esce un’ala, eccolo!",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-criccric",
+      "libretti-k631-criccric"
+     ],
+     "titles": {
+      "libretti-k629-criccric": "Libretto: Cric, cric! Chi esce?",
+      "libretti-k631-criccric": "Leggo e parlo: Cric, cric! Chi esce?"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:easter-egg-patterns",
+     "id": "tema-pasqua",
+     "title": "L’uovo a righe: che colore viene adesso?",
+     "goal": "Diciamo i colori dall’alto in basso, cantando, e ci fermiamo prima di quello che manca.",
+     "activity": "Strisce di stoffa in fila sul tappeto: gialla, rossa, gialla, rossa… la prossima quale prendi?",
+     "types": [
+      "K-995"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-babies",
+     "id": "tema-pasqua",
+     "title": "La mamma e il suo piccolo",
+     "goal": "Diciamo il nome dei cuccioli e facciamo la loro voce.",
+     "activity": "Metà gruppo fa le mucche, metà i vitelli: muu! Ognuno trova il suo.",
+     "types": [
+      "K-205"
+     ],
+     "pages": [
+      "abbinamenti-di-scienze-facile-k205-2"
+     ],
+     "lines": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:predict-and-observe",
+     "id": "tema-pasqua",
+     "title": "Che cosa succede? Penso, provo, vedo",
+     "goal": "Chiediamo «Secondo te?» prima di provare e poi guardiamo insieme, senza dire chi ha indovinato.",
+     "activity": "Una spugna asciutta e una ciotola d’acqua: che cosa succede se la spugna beve? Proviamo!",
+     "types": [
+      "K-771"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "tema-pasqua",
+     "title": "Che cosa manca all’anatroccolo? Lo completo",
+     "goal": "Guardiamo insieme la figura intera, poi quella che non è finita, e lasciamo disegnare.",
+     "activity": "Pulcini con le mani: pollice e indice fanno il becco, pio pio! Che cosa becca?",
+     "types": [
+      "K-403"
+     ],
+     "pages": [
+      "disegno-guidato-facile-k403-3"
+     ],
+     "lines": [
+      "INF25.4.C6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-primavera",
+   "slug": "primavera-fiori-e-rondini-3-anni",
+   "title": "È primavera",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Primavera, fiori e rondini: attività 3 e 4 anni",
+   "metaDescription": "Primavera, fiori e rondini, 3 e 4 anni: {L} attività per cercare i primi fiori, riconoscere la rondine, intrecciare una corona e imparare parole nuove.",
+   "weeks": 1,
+   "why": "Un giorno l’albero ha le foglie e nessuno l’ha visto succedere. Torniamo ogni giorno allo stesso ramo, così lo vediamo. E guardiamo in su: sono tornate le rondini.",
+   "settimana": {
+    "cerchio": "Il ramo nel vaso: ieri era chiuso, oggi si vede il verde. Ognuno dice una cosa che è cambiata.",
+    "filastrocca": "Nostra, le mani si aprono come un fiore: «Dorme dorme il semino, / poi si sveglia un pochino. / Allunga il collo e guarda in su: / buongiorno, sole! Ci sei tu?»",
+    "fuori": "Stesi sull’erba guardiamo il cielo: chi passa? Contiamo i fiori senza raccoglierli tutti: uno per il vaso, gli altri per le api.",
+    "gioco": "Il prato: teli verdi, fiori di stoffa, chi fa l’ape e chi fa il fiore che si apre.",
+    "mani": "Fiori stampati con il fondo di una bottiglia di plastica: si preme nella tempera, si preme sul foglio.",
+    "libro": "Un libro sulle stagioni: cerchiamo la stessa finestra e lo stesso albero in ogni pagina.",
+    "osservo": "Osserviamo chi ha il naso che cola e gli occhi rossi: in primavera può essere il polline, lo diciamo alla famiglia.",
+    "cura": "Prima di uscire: chi è allergico alle api o ai pollini? I fiori non si assaggiano: mughetto e oleandro sono velenosi. Se troviamo un nido lo guardiamo da lontano."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:use-new-words-in-talk",
+     "id": "tema-primavera",
+     "title": "Gemma, petalo, germoglio: parole nuove",
+     "goal": "Usiamo la parola nuova più volte al giorno, quando la cosa è davanti a noi.",
+     "activity": "«Dov’è la gemma?» Con la lente grande la cerchiamo sul ramo e la tocchiamo con un dito.",
+     "types": [
+      "K-188"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.O2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:flower-wreath-pattern",
+     "id": "tema-primavera",
+     "title": "La corona di fiori: che cosa manca?",
+     "goal": "Diciamo la corona cantando, girando con il dito: margherita, foglia, margherita, foglia…",
+     "activity": "Intorno a un cerchio di corda mettiamo fiori e foglie di stoffa: chi trova il posto vuoto?",
+     "types": [
+      "K-147"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seasons",
+     "id": "tema-primavera",
+     "title": "Che stagione è fuori dalla finestra?",
+     "goal": "Guardiamo dalla stessa finestra e confrontiamo con la foto dell’inverno.",
+     "activity": "Quattro cestini: guanti, fiori, secchiello, foglie secche. In quale stagione siamo adesso?",
+     "types": [
+      "K-322"
+     ],
+     "pages": [
+      "le-stagioni-facile-k322-7"
+     ],
+     "lines": [
+      "INF25.5.O2",
+      "INF25.5.C1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:birds-that-leave",
+     "id": "tema-primavera",
+     "title": "È tornata la rondine",
+     "goal": "Alziamo gli occhi insieme e chiediamo «Da dove arriva?».",
+     "activity": "Le rondini con la coda a forbice volano per la stanza e tornano al nido sotto il tetto.",
+     "types": [
+      "K-158"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.O2",
+      "INF25.5.C1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:our-tree-through-the-year",
+     "id": "tema-primavera",
+     "title": "Il nostro albero ha le foglie nuove",
+     "goal": "Andiamo dallo stesso albero in ogni stagione, facciamo una foto e la appendiamo.",
+     "activity": "Siamo alberi: rami nudi, poi le gemme, poi si aprono le foglie delle dita.",
+     "types": [
+      "K-962"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C1",
+      "INF25.5.O2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-primavera",
+     "title": "La coccinella va al girasole",
+     "goal": "Lasciamo che il dito cammini piano come una coccinella.",
+     "activity": "Una coccinella di carta sulla mano: sale lungo il braccio, arriva alla spalla, vola via!",
+     "types": [
+      "K-406"
+     ],
+     "pages": [
+      "percorsi-e-labirinti-facile-k406-3"
+     ],
+     "lines": [
+      "INF25.5.C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-orto",
+   "slug": "semi-e-orto-scuola-infanzia-3-anni",
+   "title": "Semi e orto",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Semi e orto: attività per bambini di 3 e 4 anni",
+   "metaDescription": "Semi e orto, 3 e 4 anni: {L} attività per piantare un fagiolo, riempire l’annaffiatoio, ascoltare che cosa serve e fare la guardia alle piantine.",
+   "weeks": 1,
+   "why": "Un seme chiede quattro cose: terra, acqua, luce e pazienza. La pazienza è la più difficile. Guardiamo ogni mattina, anche quando non succede niente.",
+   "settimana": {
+    "cerchio": "Un fagiolo gigante di cartapesta passa in cerchio: che cosa c’è dentro? Ognuno lo dice a modo suo.",
+    "filastrocca": "Nostra, si comincia accucciati e si finisce in punta di piedi: «Zappa zappa, buco giù, / dentro il seme, e poi non più! / Acqua acqua, sole d’oro: / spunta il verde, che tesoro!»",
+    "fuori": "Prepariamo una cassetta sul balcone o un’aiuola: palette corte, annaffiatoi piccoli, un cartello con il disegno di che cosa c’è sotto.",
+    "gioco": "Il vivaio: vasetti, etichette, terra asciutta in una bacinella, chi vende e chi compra piante di carta.",
+    "mani": "Palline di terra e semi di fiori impastate dall’adulto e dai bambini, da lanciare nell’aiuola.",
+    "libro": "Un libro di figure su una pianta che cresce: giriamo le pagine piano e anche all’indietro.",
+    "osservo": "Osserviamo chi torna da solo a guardare il suo vasetto: gli affidiamo l’annaffiatoio del mattino.",
+    "cura": "I semi li mette nel buco il bambino con l’adulto accanto, uno alla volta, e si contano: non in bocca, non nel naso. I fagioli crudi non si mangiano. Terriccio senza concime chimico, mani lavate alla fine."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:listen-to-an-explanation",
+     "id": "tema-orto",
+     "title": "Che cosa serve per seminare?",
+     "goal": "Spieghiamo che cosa faremo prima di cominciare, con tre frasi e tre oggetti in mano.",
+     "activity": "Sul vassoio ci sono sei cose, ne servono tre: chi le prende e le porta alla cassetta?",
+     "types": [
+      "K-185"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.O1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-capacity",
+     "id": "tema-orto",
+     "title": "Vuoto, mezzo pieno, pieno",
+     "goal": "Riempiamo gli annaffiatoi con i bambini e ci fermiamo a guardare: a che punto è?",
+     "activity": "Tre bicchieri di plastica trasparente: uno vuoto, uno a metà, uno pieno. Quale dai a chi ha tanta sete?",
+     "types": [
+      "K-727"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seed-journal",
+     "id": "tema-orto",
+     "title": "Il mio fagiolo: seme o piantina?",
+     "goal": "Guardiamo il bicchiere ogni mattina e disegniamo solo quando è cambiato qualcosa.",
+     "activity": "Accucciati come semi: arriva l’acqua, arriva il sole… piano piano ci alziamo!",
+     "types": [
+      "K-702"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.O1",
+      "INF25.5.C1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:kita-garden",
+     "id": "tema-orto",
+     "title": "Il nostro orto: chi fa che cosa?",
+     "goal": "Lavoriamo con i bambini, con attrezzi veri a misura loro.",
+     "activity": "La paletta fa il buco, l’annaffiatoio dà da bere: chi mi passa l’attrezzo giusto?",
+     "types": [
+      "K-972"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "CIVI.8",
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:finger-rhymes",
+     "id": "tema-orto",
+     "title": "Cinque dita nell’orto",
+     "goal": "Diciamo la filastrocca toccando un dito alla volta, piano, su ogni mano.",
+     "activity": "Ogni dito è un contadino: il pollice ha fame, il mignolo ride. Chi lavora adesso?",
+     "types": [
+      "K-170"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.C3",
+      "INF25.2.O3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-terra",
+   "slug": "terra-e-raccolta-differenziata-3-anni",
+   "title": "Cura della Terra",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Cura della Terra: riciclo e acqua a 3 e 4 anni",
+   "metaDescription": "Cura della Terra, 3 e 4 anni: {L} attività per dividere carta e plastica, dare le bucce alla terra, chiudere il rubinetto e fare un cartello per il giardino.",
+   "weeks": 1,
+   "why": "Il 22 aprile è la Giornata della Terra. Un bambino di tre anni non salva il pianeta: chiude un rubinetto, porta una buccia, raccoglie una carta con i guanti. Basta così, ed è vero.",
+   "settimana": {
+    "cerchio": "Un mappamondo morbido passa di mano in mano: «Questa è casa nostra». Ognuno gli fa una carezza.",
+    "filastrocca": "Nostra: «Carta qui e plastica là, / ogni cosa al posto va. / E la buccia? Giù nel vaso: / fa la terra, prova il naso!»",
+    "fuori": "Puliamo il nostro giardino con guanti e pinze: solo carta e plastica, il resto lo prende l’adulto.",
+    "gioco": "Il camion della raccolta: una scatola con le ruote, tre bidoni di colore diverso, chi guida e chi carica.",
+    "mani": "Una città di scatole usate: cartoni, tubi, coperchi larghi. Che cosa può diventare?",
+    "libro": "Un libro di figure sui rifiuti o sul mare: guardiamo dove vanno a finire le cose.",
+    "osservo": "Osserviamo che cosa i bambini correggono a noi: «Hai lasciato la luce accesa!». Vuol dire che hanno capito.",
+    "cura": "Mai vetro, lattine aperte, pile e siringhe in mano ai bambini: se le vediamo per terra ci fermiamo e chiamiamo un grande. I colori dei bidoni cambiano da un Comune all’altro: usiamo i nostri."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:posters-persuade",
+     "id": "tema-terra",
+     "title": "Un cartello per il giardino",
+     "goal": "Chiediamo ai bambini che cosa vogliono dire a chi passa e lo scriviamo in grande.",
+     "activity": "Un disegno e una parola su un cartello: «ATTENTI AI FIORI!» Lo piantiamo insieme.",
+     "types": [
+      "K-949"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.C5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:recycling",
+     "id": "tema-terra",
+     "title": "Dove lo metto? Carta o plastica?",
+     "goal": "Mettiamo tre scatole con una figura davanti e buttiamo insieme ai bambini.",
+     "activity": "Una scatola di cartone, una bottiglia, un giornale: ognuno porta una cosa al suo bidone.",
+     "types": [
+      "K-357"
+     ],
+     "pages": [
+      "raccolta-differenziata-facile-k357-7"
+     ],
+     "lines": [
+      "INF25.5.O5",
+      "CIVI.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:peel-to-soil",
+     "id": "tema-terra",
+     "title": "La buccia torna terra",
+     "goal": "Mettiamo le bucce della merenda in una cassetta e la apriamo una volta alla settimana.",
+     "activity": "Una buccia e un tappo sotto la terra del vaso: tra un mese andiamo a vedere!",
+     "types": [
+      "K-151"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C1",
+      "CIVI.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:good-for-tomorrow",
+     "id": "tema-terra",
+     "title": "Chiudo il rubinetto",
+     "goal": "Lo facciamo noi per primi e ringraziamo chi se ne accorge.",
+     "activity": "Il custode della luce: ogni giorno un bambino spegne quando usciamo.",
+     "types": [
+      "K-778"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "CIVI.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:invent-a-game",
+     "id": "tema-terra",
+     "title": "Un gioco nuovo con le scatole",
+     "goal": "Mettiamo a disposizione materiali da recuperare e aspettiamo le regole dei bambini.",
+     "activity": "Quattro scatole e una palla morbida: come si gioca? Lo decidono loro.",
+     "types": [
+      "K-100"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "INF25.1.O3",
+      "INF25.1.C4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-fiabe",
+   "slug": "fiabe-tre-orsi-scuola-infanzia-3-anni",
+   "title": "C’era una volta",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Le fiabe a 3 e 4 anni: orsi, lupi e porcellini",
+   "metaDescription": "Le fiabe alla scuola dell’infanzia, 3 e 4 anni: {L} attività con i tre orsi, Cappuccetto Rosso e i tre porcellini per ascoltare, recitare e mettere in ordine.",
+   "weeks": 1,
+   "why": "Una fiaba si racconta tante volte, uguale. Alla decima volta i bambini la raccontano a noi. Prima ascoltiamo, poi giochiamo la storia con il corpo, solo alla fine arriva la figura.",
+   "settimana": {
+    "cerchio": "La sedia della storia ha una coperta sopra: quando la togliamo, comincia il racconto. «C’era una volta…» e tutti dicono «…tanto tempo fa!».",
+    "filastrocca": "Nostra: «C’era una volta un orso bruno / che non faceva paura a nessuno. / Mangiava la pappa, puliva il piatto, / poi si metteva a dormire col gatto!»",
+    "fuori": "Le tre casette: un cerchio di paglia, uno di rami, uno di sassi grandi. Il lupo soffia: dove si corre?",
+    "gioco": "La casa dei tre orsi: tre ciotole, tre sedie, tre coperte, grande, media, piccola. Chi si siede dove?",
+    "mani": "Il lupo di carta: due mani disegnate fanno le orecchie e il muso, si colora, si attacca al bastoncino a punta tonda.",
+    "libro": "La stessa fiaba ogni giorno per una settimana, letta da noi e poi raccontata dai bambini con le figure.",
+    "osservo": "Osserviamo chi vuole che il lupo se ne vada e chi vuole fare il lupo: tutti e due stanno lavorando sulla paura.",
+    "cura": "Raccontiamo la versione in cui tutti si salvano. Se un bambino ha paura facciamo vedere come finisce la storia prima di cominciare."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:story-sequencing",
+     "id": "tema-fiabe",
+     "title": "I tre orsi: piccolo, medio, grande",
+     "goal": "Raccontiamo la storia con tre ciotole vere e lasciamo che i bambini dicano «Troppo caldo! Troppo freddo! Giusto!».",
+     "activity": "Tre sedie, tre orsi: la voce grossa, la voce media, la vocina. Chi ha mangiato la mia pappa?",
+     "types": [
+      "K-743"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:characters-in-a-play",
+     "id": "tema-fiabe",
+     "title": "Cappuccetto Rosso con i pupazzi",
+     "goal": "Prestiamo la voce ai pupazzi e poi li passiamo ai bambini.",
+     "activity": "«Che occhi grandi hai!» Un dito fa Cappuccetto, un dito fa il lupo: chi parla?",
+     "types": [
+      "K-944"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.C2",
+      "INF25.3.O2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:retell-beginning-middle-end",
+     "id": "tema-fiabe",
+     "title": "I tre porcellini: chi soffia?",
+     "goal": "Raccontiamo la storia guardandoli negli occhi, senza libro, con le mani e la voce.",
+     "activity": "Soffiamo tutti insieme sulla casa di paglia di carta: fuuu! E su quella di mattoni?",
+     "types": [
+      "K-941"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:order-by-size",
+     "id": "tema-fiabe",
+     "title": "Dal piccolo al grande",
+     "goal": "Diciamo piccolo, medio, grande mentre mettiamo in fila le cose della storia.",
+     "activity": "Tre ciotole, tre cucchiai, tre orsi: mettiamoli in fila come una scala!",
+     "types": [
+      "K-033"
+     ],
+     "pages": [
+      "confronto-grandezze-animali-k033"
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:air-is-there",
+     "id": "tema-fiabe",
+     "title": "Soffio come il lupo",
+     "goal": "Proviamo a soffiare su cose diverse e guardiamo che cosa si muove.",
+     "activity": "Una piuma, una foglia, un mattone di cartone, un sasso grande: chi vola via se soffi?",
+     "types": [
+      "K-051"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "tema-fiabe",
+     "title": "Cammino come l’orso, scappo come il porcellino",
+     "goal": "Raccontiamo la storia con il corpo e cambiamo passo quando cambia il personaggio.",
+     "activity": "Passi pesanti, passi piccoli, passi zitti: chi sta arrivando nel bosco?",
+     "types": [
+      "K-935"
+     ],
+     "copies": [
+      [
+       9
+      ]
+     ],
+     "lines": [
+      "INF25.2.C2",
+      "INF25.4.O2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-fattoria",
+   "slug": "animali-della-fattoria-scuola-infanzia-3-anni",
+   "title": "In fattoria",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "La fattoria: attività per bambini di 3 e 4 anni",
+   "metaDescription": "La fattoria, 3 e 4 anni: {L} attività per riconoscere le voci degli animali, contare le galline, scoprire che cosa mangiano e accompagnare l’agnellino al fieno.",
+   "weeks": 1,
+   "why": "Muu, bee, coccodè: la fattoria si comincia dalla voce. Se possiamo ne visitiamo una vera, altrimenti basta una gallina incontrata in campagna e raccontata bene.",
+   "settimana": {
+    "cerchio": "Un animale di plastica grande sotto il telo: ascoltiamo la voce che gli facciamo noi. Chi è?",
+    "filastrocca": "Nostra, ognuno fa una voce: «Muu fa la mucca nel mattino, / bee fa la pecora col piccolino, / coccodè dice la gallina: / ho fatto l’uovo stamattina!»",
+    "fuori": "Visita a una fattoria didattica, o passeggiata a cercare galline, pecore, un trattore. Guardiamo, annusiamo, ascoltiamo; tocchiamo solo se il contadino dice di sì.",
+    "gioco": "La stalla di cartone: paglia di carta, secchi, un cavallo di legno. Chi porta il fieno? Chi munge il guanto di plastica pieno d’acqua?",
+    "mani": "La lana: batuffoli da incollare sulla sagoma di una pecora, poi un gomitolo da srotolare tutti insieme.",
+    "libro": "Il libretto «In fattoria»: la mucca, il maiale… e la pecora che cosa fa?",
+    "osservo": "Osserviamo chi si avvicina agli animali e chi resta vicino al recinto: ognuno decide la sua distanza.",
+    "cura": "Alla fattoria si va con scarpe chiuse, si sta davanti agli animali e non dietro, ci si lavano le mani subito dopo e prima di mangiare. Chiediamo le allergie al pelo e alla paglia. Latte e uova crudi non si assaggiano."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-fattoria",
+     "title": "In fattoria: chi mi vede?",
+     "goal": "Leggiamo il libretto e aspettiamo che i bambini dicano la voce dell’animale.",
+     "activity": "«Vedo la mucca!» Un bambino fa la mucca, gli altri rispondono in coro: muu!",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-infattoria",
+      "libretti-k631-infattoria"
+     ],
+     "titles": {
+      "libretti-k629-infattoria": "Libretto: In fattoria",
+      "libretti-k631-infattoria": "Leggo e parlo: In fattoria"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-and-mark",
+     "id": "tema-fattoria",
+     "title": "Conto le galline, una per una",
+     "goal": "Tocchiamo ogni animale una volta sola e diciamo un numero per ciascuno.",
+     "activity": "Le galline di stoffa escono dal pollaio una alla volta: ne contiamo una per ogni passo.",
+     "types": [
+      "K-772"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-food",
+     "id": "tema-fattoria",
+     "title": "Che cosa mangia la mucca?",
+     "goal": "Diciamo che cosa mangia ogni animale e correggiamo anche i cartoni animati: il coniglio mangia fieno.",
+     "activity": "Una cassetta d’erba, una ciotola di mais: chi viene a mangiare?",
+     "types": [
+      "K-691"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "tema-fattoria",
+     "title": "Fattoria o bosco?",
+     "goal": "Diciamo «vive con le persone» e «vive da solo nel bosco» con le figure in mano.",
+     "activity": "Due tappeti: il cortile e il bosco. La volpe dove va? E la pecora?",
+     "types": [
+      "K-209"
+     ],
+     "pages": [
+      "classifichiamo-le-scienze-facile-k209-2"
+     ],
+     "lines": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-fattoria",
+     "title": "L’agnellino va al fieno",
+     "goal": "Seguiamo la strada con il dito e ci fermiamo dove il recinto è chiuso.",
+     "activity": "Un gregge di bambini segue il pastore tra le sedie senza perdersi. Chi fa il pastore?",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "percorsi-e-labirinti-facile-k405-2"
+     ],
+     "lines": [
+      "INF25.5.C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-piccoli-animali",
+   "slug": "insetti-bruchi-e-farfalle-3-anni",
+   "title": "Piccoli animali sotto le foglie",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Insetti, bruchi e farfalle: attività 3 e 4 anni",
+   "metaDescription": "Insetti, bruchi e farfalle, 3 e 4 anni: {L} attività per seguire una formica, scoprire chi diventa farfalla, contare le zampe e costruire una casetta.",
+   "weeks": 1,
+   "why": "Per un bambino di tre anni una formica è alta quanto un interesse intero. Ci stendiamo per terra, prendiamo una lente grande e guardiamo dove va. Poi la lasciamo andare.",
+   "settimana": {
+    "cerchio": "Una scatola con il coperchio trasparente: dentro c’è una lumaca, solo per stamattina. Che cosa vediamo?",
+    "filastrocca": "Nostra, l’indice sale sul braccio: «Bruco bruchino, sali piano, / dal gomito fino alla mano. / Dormi un po’ nel tuo lettino… / vola via, farfallino!»",
+    "fuori": "Alziamo un vaso o un sasso piatto: chi c’è sotto? Guardiamo, e lo rimettiamo com’era.",
+    "gioco": "Il formicaio: un tunnel di stoffa, briciole di carta, si cammina in fila seguendo chi è davanti.",
+    "mani": "Farfalle: un foglio piegato, colore da un lato, si schiaccia, si apre. L’adulto ritaglia le ali.",
+    "libro": "Un libro sugli insetti: contiamo le zampe con il dito, una per una.",
+    "osservo": "Osserviamo chi schiaccia gli insetti: quasi sempre è paura. Diamo un bicchiere trasparente e una lente, e la paura diventa curiosità.",
+    "cura": "Api e vespe si guardano senza muovere le mani; se un bambino è allergico alle punture teniamo con noi quello che serve. Dopo l’erba guardiamo insieme se c’è una zecca, senza spaventare nessuno. Gli animali tornano dov’erano prima di pranzo."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:picture-dictionary",
+     "id": "tema-piccoli-animali",
+     "title": "Il mio libretto degli insetti",
+     "goal": "Incolliamo e disegniamo un insetto alla volta e scriviamo il nome davanti al bambino.",
+     "activity": "Un libretto di quattro pagine: ognuno ci mette un animale piccolo che ha visto davvero.",
+     "types": [
+      "K-913"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.4.O2",
+      "INF25.4.O6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:mirror-image",
+     "id": "tema-piccoli-animali",
+     "title": "Le ali della farfalla: due parti uguali",
+     "goal": "Guardiamo le due ali e cerchiamo insieme se sono proprio uguali.",
+     "activity": "Uno specchio infrangibile accanto a mezza farfalla: ecco l’altra metà!",
+     "types": [
+      "K-108"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:caterpillar-to-butterfly",
+     "id": "tema-piccoli-animali",
+     "title": "Mi arrotolo, dormo, volo: il bruco",
+     "goal": "Raccontiamo con il corpo le quattro cose che succedono, senza fretta.",
+     "activity": "Mi arrotolo nella coperta, sto fermo fermo… esco e ho le ali!",
+     "types": [
+      "K-996"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C1",
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:garden-minibeasts",
+     "id": "tema-piccoli-animali",
+     "title": "Ha le zampe o no?",
+     "goal": "Contiamo le zampe guardando un animale vero o una foto grande.",
+     "activity": "La lumaca striscia, la formica cammina: come ti muovi tu adesso?",
+     "types": [
+      "K-973"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:home-for-minibeasts",
+     "id": "tema-piccoli-animali",
+     "title": "Una casetta per i piccoli animali",
+     "goal": "Costruiamo la casetta con i bambini e la mettiamo in un posto asciutto, dove possiamo guardarla.",
+     "activity": "Una cassetta di legno, canne, paglia, pigne: chi verrà ad abitarci?",
+     "types": [
+      "K-071"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "CIVI.8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-paese",
+   "slug": "strade-piazza-e-mezzi-scuola-infanzia-3-anni",
+   "title": "Le strade del mio paese",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Strade, piazza e mezzi: attività 3 e 4 anni",
+   "metaDescription": "Strade, piazza e mezzi, 3 e 4 anni: {L} attività per attraversare con un grande, leggere i cartelli, scegliere dove giocare e vedere il paese di una volta.",
+   "weeks": 1,
+   "why": "La strada davanti alla scuola è un libro aperto: ci sono la piazza, il forno, la fermata, il semaforo. La percorriamo tante volte, mano nella mano, e ogni volta vediamo una cosa in più.",
+   "settimana": {
+    "cerchio": "Che cosa hai visto venendo qui stamattina? Un cane, un camion, la pioggia: tutto vale.",
+    "filastrocca": "Nostra, ci si ferma sul «rosso»: «Rosso, stai fermo qua, / verde, piano si va. / Dammi la mano, guarda in giù, / guarda di là… adesso anche tu!»",
+    "fuori": "Il giro della piazza: ci sediamo un minuto sulla panchina e contiamo chi passa. Poi compriamo il pane insieme.",
+    "gioco": "La città sul tappeto: strade di nastro adesivo, case di cartone, macchinine grandi, un semaforo di stoffa.",
+    "mani": "Il semaforo: tre cerchi grandi da colorare e incollare nell’ordine giusto, rosso in alto.",
+    "libro": "Il libretto «La mia bici»: che cosa serve per la testa? E la nonna con che cosa va?",
+    "osservo": "Osserviamo chi scappa in avanti: in strada tiene la mano di un adulto, sempre, e lo sa prima di partire.",
+    "cura": "Un adulto davanti, uno dietro, giubbini chiari, un elenco dei bambini in tasca. A tre anni non si attraversa mai da soli, nemmeno con il verde."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-paese",
+     "title": "La mia bici: il casco!",
+     "goal": "Leggiamo il libretto e proviamo un casco vero sulla testa.",
+     "activity": "Tre cappelli e un casco: con quale si va in bici? Allaccia, clic!",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-lamiabici",
+      "libretti-k631-lamiabici"
+     ],
+     "titles": {
+      "libretti-k629-lamiabici": "Libretto: La mia bici",
+      "libretti-k631-lamiabici": "Leggo e parlo: La mia bici"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "tema-paese",
+     "title": "Cartelli da leggere senza saper leggere",
+     "goal": "Ci fermiamo davanti ai cartelli e chiediamo «Secondo te che cosa dice?».",
+     "activity": "Il cartello STOP sulla porta della casetta: chi arriva si ferma. Poi si può entrare!",
+     "types": [
+      "K-905"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "INF25.4.O6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:birds-eye-view",
+     "id": "tema-paese",
+     "title": "Vista dall’alto, vista di lato",
+     "goal": "Mettiamo la stessa cosa sul tavolo e per terra e la guardiamo da sopra e di lato.",
+     "activity": "Saliamo su un gradino tenendoci per mano: com’è il secchiello visto da qui?",
+     "types": [
+      "K-377"
+     ],
+     "pages": [
+      "mappe-e-punti-cardinali-facile-k377-7"
+     ],
+     "lines": [
+      "INF25.5.O3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:road-safety",
+     "id": "tema-paese",
+     "title": "Rosso mi fermo, verde do la mano",
+     "goal": "Lo facciamo davvero, ogni volta che usciamo, e diciamo ad alta voce che cosa guardiamo.",
+     "activity": "Due fazzoletti, uno rosso e uno verde: quando esce il rosso siamo statue!",
+     "types": [
+      "K-369"
+     ],
+     "pages": [
+      "educazione-stradale-facile-k369-7"
+     ],
+     "lines": [
+      "CIVI.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:safe-places-to-play",
+     "id": "tema-paese",
+     "title": "Dove si può giocare?",
+     "goal": "Mostriamo dove si gioca e dove si passa soltanto, e diamo sempre un posto buono in cambio.",
+     "activity": "Una riga di gesso divide il cortile: di qua si gioca, di là passano le macchine. Dove va la palla?",
+     "types": [
+      "K-804"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "CIVI.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:our-place-long-ago",
+     "id": "tema-paese",
+     "title": "La nostra piazza una volta",
+     "goal": "Mostriamo una foto vecchia del paese e chiediamo che cosa c’è ancora.",
+     "activity": "Una foto di ieri e una di oggi: dove sono finiti i cavalli? La fontana c’è ancora!",
+     "types": [
+      "K-105"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.1.O5",
+      "CIVI.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:safety-gear",
+     "id": "tema-paese",
+     "title": "Seggiolino e casco",
+     "goal": "Allacciamo il casco insieme ai bambini e lasciamo due dita sotto il laccio.",
+     "activity": "Il pupazzo va in bici: che cosa gli manca? Un cappello di paglia non basta!",
+     "types": [
+      "K-803"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "CIVI.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:school-way-practice",
+     "id": "tema-paese",
+     "title": "Dove attraverso?",
+     "goal": "Percorriamo la strada con i bambini e ci fermiamo in tutti i punti dove bisogna guardare.",
+     "activity": "Strisce di stoffa in cortile: ci si ferma sul bordo, si dà la mano, si guarda di qua e di là, si passa.",
+     "types": [
+      "K-977"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C3",
+      "CIVI.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-lingue-e-cibi",
+   "slug": "lingue-e-cibi-del-mondo-3-anni",
+   "title": "Tante lingue, tanti sapori",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Lingue e cibi del mondo: attività 3 e 4 anni",
+   "metaDescription": "Lingue e cibi del mondo, 3 e 4 anni: {L} attività per salutarsi in molte lingue, vedere come si mangia, rispettare chi è allergico e preparare una macedonia.",
+   "weeks": 1,
+   "why": "Nella nostra sezione si parla in più di una lingua, anche se non ce ne accorgiamo. Le parole che un bambino porta da casa sono un regalo: le diciamo tutti insieme.",
+   "settimana": {
+    "cerchio": "Ci salutiamo nelle lingue della sezione. Chi conosce un saluto lo insegna, noi lo ripetiamo e chiediamo se l’abbiamo detto bene.",
+    "filastrocca": "Nostra, si saluta con la mano: «Ciao, hello, hola, salam, / una mano e poi andiam! / Ciao, bonjour, bună, che bello: / questo mondo è il mio ombrello!»",
+    "fuori": "Il picnic: ognuno porta una tovaglia o un telo, si mangia per terra e si guarda che cosa c’è nei piatti di tutti.",
+    "gioco": "Il ristorante: piatti piani, ciotole, bacchette da adulti fissate con un elastico, un menù disegnato.",
+    "mani": "Il pane: farina, acqua, un pizzico di sale e lievito; ognuno fa la forma che si fa a casa sua, schiacciata, lunga o rotonda.",
+    "libro": "Un libro in due lingue letto da un genitore, da un nonno o da una registrazione: ascoltiamo la musica delle parole.",
+    "osservo": "Osserviamo chi risponde in un’altra lingua o chi non parla ancora in italiano: capisce già molto. Gli parliamo normale, con i gesti e con calma.",
+    "cura": "Prima di cucinare: allergie, e che cosa non si mangia in ogni famiglia. Nessun cibo «fa schifo»: si dice «Non mi piace, grazie». Non chiediamo a un bambino di tradurre per gli adulti."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:songs-from-around-the-world",
+     "id": "tema-lingue-e-cibi",
+     "title": "Ciao, hello, hola!",
+     "goal": "Impariamo noi per primi il saluto che ci insegna un bambino o una famiglia.",
+     "activity": "Un gomitolo passa da uno all’altro: chi lo riceve saluta come vuole, nella lingua che vuole.",
+     "types": [
+      "K-791"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.O5",
+      "INF25.4.C4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:kitchen-lab",
+     "id": "tema-lingue-e-cibi",
+     "title": "La macedonia: la ricetta con i disegni",
+     "goal": "Contiamo i pezzi ad alta voce mentre la prepariamo, e tagliamo noi la frutta tonda.",
+     "activity": "Una fragola a te, una fragola nella ciotola: quante ce ne vogliono? Guarda la ricetta!",
+     "types": [
+      "K-796"
+     ],
+     "copies": [
+      [
+       7,
+       "3 anni"
+      ],
+      [
+       2,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:food-from-around-the-world",
+     "id": "tema-lingue-e-cibi",
+     "title": "Con che cosa si mangia?",
+     "goal": "Mettiamo in tavola modi diversi di mangiare e li proviamo, senza dire quale è quello giusto.",
+     "activity": "Una zuppa: con il cucchiaio o bevendo dalla ciotola? Il riso: forchetta o bacchette? Proviamo!",
+     "types": [
+      "K-779"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "CIVI.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:food-allergies-keep-friends-safe",
+     "id": "tema-lingue-e-cibi",
+     "title": "Questo non posso mangiarlo",
+     "goal": "Diciamo chiaramente a tutta la sezione chi non può mangiare che cosa, con il permesso della famiglia.",
+     "activity": "La bambola non può bere il latte: che cosa le offriamo alla festa? Cerchiamo insieme!",
+     "types": [
+      "K-802"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "CIVI.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:everyone-learns-their-way",
+     "id": "tema-lingue-e-cibi",
+     "title": "Ognuno a modo suo",
+     "goal": "Mostriamo modi diversi di fare la stessa cosa e diciamo che vanno bene tutti.",
+     "activity": "Chi salta, chi rotola, chi batte le mani: tutti arrivano al muro. Come ci arrivi oggi?",
+     "types": [
+      "K-852"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "CIVI.4",
+      "INF25.1.C1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-acqua",
+   "slug": "giochi-d-acqua-scuola-infanzia-3-anni",
+   "title": "Giochi d’acqua",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Giochi d’acqua: attività per 3 e 4 anni",
+   "metaDescription": "Giochi d’acqua, 3 e 4 anni: {L} attività per versare, svuotare, costruire una barchetta, scoprire che cosa scorre e che cosa resta fermo.",
+   "weeks": 1,
+   "why": "Una bacinella, tre bicchieri e un pomeriggio caldo: non serve altro. Travasare per dieci minuti è già misurare, prevedere, sapersi fermare.",
+   "settimana": {
+    "cerchio": "Una brocca passa in cerchio: ognuno versa un po’ d’acqua nel vaso del vicino, senza fretta.",
+    "filastrocca": "Nostra, si muovono le mani come l’acqua: «Acqua che scende, acqua che sale, / corri corri fino al mare! / Metto una mano, fermati un po’… / no no no, io me ne vo!»",
+    "fuori": "Bacinelle basse, spugne, imbuti, brocche. Laviamo i sassi, i giochi, le sedie: serve davvero.",
+    "gioco": "Il porto: bacinella con barchette di sughero grandi e un faro di cartone. Chi attracca?",
+    "mani": "La barchetta: un pezzo di sughero grande, una vela di stoffa infilata dall’adulto su un legnetto.",
+    "libro": "Un libro sul fiume o sul mare: seguiamo l’acqua con il dito dalla montagna alla spiaggia.",
+    "osservo": "Osserviamo chi versa piano e chi rovescia tutto: tutti e due stanno imparando quando fermarsi.",
+    "cura": "Un adulto sempre accanto alla bacinella, anche a quella piccola, e alla fine l’acqua si butta subito: un bambino può annegare in pochi centimetri. Creme e cappelli prima di uscire, pavimento asciugato, vestiti di ricambio."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:opposites",
+     "id": "tema-acqua",
+     "title": "Dentro e fuori, pieno e vuoto",
+     "goal": "Facciamo la cosa e diciamo la parola nello stesso momento.",
+     "activity": "La spugna è piena d’acqua, la strizzo: è vuota! E la mia mano è bagnata o asciutta?",
+     "types": [
+      "K-351"
+     ],
+     "pages": [
+      "i-contrari-facile-k351-3"
+     ],
+     "lines": [
+      "INF25.4.O2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:pour-and-compare",
+     "id": "tema-acqua",
+     "title": "Bicchiere alto, bicchiere largo",
+     "goal": "Versiamo davanti ai bambini e aspettiamo che dicano che cosa pensano, senza correggere.",
+     "activity": "La stessa acqua nel bicchiere alto e in quello largo: è di più? Versiamola indietro e guardiamo!",
+     "types": [
+      "K-134"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:boat-test",
+     "id": "tema-acqua",
+     "title": "La barchetta tiene l’orso?",
+     "goal": "Costruiamo barchette con i bambini e le proviamo, dicendo prima che cosa pensiamo.",
+     "activity": "Un vassoio di carta stagnola: sale un cubo, sale un altro… quando va giù?",
+     "types": [
+      "K-700"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:water-liquid-or-solid",
+     "id": "tema-acqua",
+     "title": "Che cosa cola e che cosa sta fermo?",
+     "goal": "Rovesciamo piano le cose in un vassoio e chiediamo che cosa succede.",
+     "activity": "Acqua, un cubo di legno, il miele: chi scappa sul vassoio e chi resta fermo?",
+     "types": [
+      "K-041"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-acqua",
+     "title": "La barca a vela va all’isola",
+     "goal": "Seguiamo la strada d’acqua con il dito e facciamo il vento con la bocca.",
+     "activity": "Una pista di teli blu: la barca passa dove si apre, soffiando piano.",
+     "types": [
+      "K-407"
+     ],
+     "pages": [
+      "percorsi-e-labirinti-facile-k407-3"
+     ],
+     "lines": [
+      "INF25.5.C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-cielo",
+   "slug": "cielo-stelle-e-grandi-domande-3-anni",
+   "title": "Il cielo e le grandi domande",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Il cielo e le grandi domande: 3 e 4 anni",
+   "metaDescription": "Il cielo e le grandi domande, 3 e 4 anni: {L} attività per guardare la luna, cercare che cosa c’è in cielo e pensare insieme a domande senza una sola risposta.",
+   "weeks": 1,
+   "why": "Dove va il sole la sera? Chi lo ha acceso? A tre anni si fanno le domande più grandi. Non dobbiamo sapere tutto: possiamo dire «Che bella domanda» e pensarci insieme.",
+   "settimana": {
+    "cerchio": "La scatola delle domande: un bambino la apre, noi leggiamo la domanda, tutti dicono che cosa pensano. Nessuna risposta è sbagliata.",
+    "filastrocca": "Nostra, si alzano le mani al cielo: «Luna luna, vieni qua, / dimmi quanti anni hai già! / Io ne ho tre, tu quanti? / La luna ride: tanti tanti!»",
+    "fuori": "Sdraiati sull’erba guardiamo le nuvole: a che cosa somigliano? Di sera, a casa, chi vuole cerca la luna.",
+    "gioco": "Il razzo: scatole grandi, un oblò, il conto alla rovescia da tre. Dove si va?",
+    "mani": "Il cielo di notte: carta nera, tempera bianca a gocce, una luna di carta strappata.",
+    "libro": "Un libro sulla notte: lo leggiamo piano piano, con la luce bassa.",
+    "osservo": "Osserviamo le domande vere di ogni bambino e le scriviamo: la settimana prossima torniamo sulla più bella.",
+    "cura": "Se un bambino chiede della morte, rispondiamo con poche parole vere e chiediamo che cosa pensa lui. Le famiglie rispondono in modi diversi: diciamo «Alcune persone credono che… altre pensano che…»."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:many-answers-to-big-questions",
+     "id": "tema-cielo",
+     "title": "Una domanda grande, tante risposte",
+     "goal": "Facciamo la domanda, ascoltiamo tutti e non diciamo quale risposta è giusta.",
+     "activity": "«Che cosa ti rende felice?» Ognuno risponde o disegna: nessuna risposta è uguale all’altra.",
+     "types": [
+      "K-790"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.1.O2",
+      "CIVI.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "tema-cielo",
+     "title": "In volo: chi è più grande o più piccolo?",
+     "goal": "Mettiamo in fila figure uguali e una di un’altra grandezza, e aspettiamo che la trovino.",
+     "activity": "Tre aerei di carta grandi e uno piccolo: quale è diverso? Falli volare tutti!",
+     "types": [
+      "K-044"
+     ],
+     "pages": [
+      "discriminazione-visiva-facile-cose-che-volano-k044-3"
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sky-objects",
+     "id": "tema-cielo",
+     "title": "In cielo di giorno, in cielo di notte",
+     "goal": "Guardiamo fuori a ore diverse e diciamo che cosa c’è e che cosa non c’è.",
+     "activity": "La luna di cartone sale, il sole va via: buonanotte! Poi si cambia di nuovo.",
+     "types": [
+      "K-097"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:moon-watch",
+     "id": "tema-cielo",
+     "title": "La luna di stasera",
+     "goal": "Diamo la pagina a casa e chiediamo il giorno dopo che cosa hanno visto, se hanno voglia di dirlo.",
+     "activity": "Una torcia e un cerchio di cartone: la luna è tonda, la copro un po’… com’è diventata?",
+     "types": [
+      "K-098"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:pictures-of-the-great",
+     "id": "tema-cielo",
+     "title": "Le cose più importanti per me",
+     "goal": "Offriamo un foglio bello e il tempo di pensare, e scriviamo le parole che il bambino ci dice.",
+     "activity": "«Che cosa porteresti con te sulla luna?» Ognuno risponde con un gesto o con un disegno.",
+     "types": [
+      "K-795"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.1.O2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-mare",
+   "slug": "il-mare-e-la-sicurezza-3-anni",
+   "title": "Il mare",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Il mare: attività e regole per 3 e 4 anni",
+   "metaDescription": "Il mare, 3 e 4 anni: {L} attività per scoprire granchi e conchiglie, sapere che in acqua si va solo con un grande e trovare l’ombra quando il sole picchia.",
+   "weeks": 1,
+   "why": "Non tutti andranno al mare, e va bene: il mare si può suonare, versare in una bacinella, raccontare. Impariamo una regola sola e la ripetiamo sempre: in acqua solo con un grande vicino.",
+   "settimana": {
+    "cerchio": "Una conchiglia grande all’orecchio: che cosa senti? Una scatola di sabbia passa di mano in mano: è calda, è fredda, scappa via.",
+    "filastrocca": "Nostra, le mani fanno l’onda: «Onda onda, vieni qua, / bagni i piedi e poi va’! / Corri avanti, torna indietro, / nel secchiello c’è un segreto!»",
+    "fuori": "La spiaggia in cortile: sabbia bagnata, secchielli, formine, un telo blu come mare.",
+    "gioco": "La barca: tre cuscini in fila, un remo di cartone, il capitano dice dove si va.",
+    "mani": "Sabbia e colla su un foglio grande, conchiglie grandi da premere: ne esce una spiaggia.",
+    "libro": "Il libretto «Al mare»: il secchio, la conchiglia… e sotto chi c’è?",
+    "osservo": "Osserviamo chi ha paura dell’acqua: entra quando vuole, tocca con un piede, si ferma. Nessuno lo porta in braccio dentro.",
+    "cura": "In acqua e vicino all’acqua un adulto a un braccio di distanza, sempre, anche in piscina e anche con i braccioli. Dalle undici alle diciassette all’ombra, cappello, maglietta e crema ogni due ore. Bere spesso. Meduse e ricci di mare si guardano."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-mare",
+     "title": "Al mare: chi c’è sotto?",
+     "goal": "Leggiamo il libretto e poi nascondiamo un granchio di stoffa sotto la sabbia.",
+     "activity": "Scava, scava… una conchiglia! E sotto? Un granchio! Come cammina? Di lato!",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "libretti-k629-almare",
+      "libretti-k631-almare"
+     ],
+     "titles": {
+      "libretti-k629-almare": "Libretto: Al mare",
+      "libretti-k631-almare": "Leggo e parlo: Al mare"
+     },
+     "lines": [
+      "INF25.4.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:find-the-change",
+     "id": "tema-mare",
+     "title": "Quante conchiglie sono arrivate?",
+     "goal": "Aggiungiamo o togliamo una cosa davanti ai bambini e chiediamo che cosa è cambiato.",
+     "activity": "Nel secchio ci sono due conchiglie. L’onda ne porta altre due: quante sono adesso?",
+     "types": [
+      "K-161"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:safe-at-the-water",
+     "id": "tema-mare",
+     "title": "In acqua solo con un grande",
+     "goal": "Ripetiamo la regola ogni volta con le stesse parole e la recitiamo come un gioco.",
+     "activity": "Il telo blu è il mare: ci si va solo tenendo la mano della maestra. Chi viene?",
+     "types": [
+      "K-159"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.2.C5",
+      "CIVI.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:make-shade",
+     "id": "tema-mare",
+     "title": "Un po’ d’ombra",
+     "goal": "Costruiamo l’ombra con i bambini e ci sediamo sotto con loro.",
+     "activity": "Un telo su due sedie: sotto è fresco? Metti la mano, senti la differenza!",
+     "types": [
+      "K-704"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O1",
+      "CIVI.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "tema-mare",
+     "title": "Ripasso la stella marina e poi la disegno",
+     "goal": "Ripassiamo con il dito, contiamo le punte insieme e poi lasciamo disegnare.",
+     "activity": "Con cinque dita aperte facciamo la stella marina: aperta, chiusa, ferma sul fondo.",
+     "types": [
+      "K-402"
+     ],
+     "pages": [
+      "disegno-guidato-facile-k402-6"
+     ],
+     "lines": [
+      "INF25.4.C6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-ciao",
+   "slug": "ciao-estate-e-saluti-scuola-infanzia-3-anni",
+   "title": "Ciao! Buone vacanze",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Ultimi giorni di scuola: attività 3 e 4 anni",
+   "metaDescription": "Ultimi giorni di scuola, 3 e 4 anni: {L} attività per ricordare l’anno, salutare i grandi che vanno a scuola, vedere quanto si è cresciuti e trovare un tesoro.",
+   "weeks": 1,
+   "why": "A giugno si guarda indietro: la pianta è alta, i pantaloni sono corti, il compagno più grande va a scuola. Salutarsi bene è un regalo che ci si fa per settembre.",
+   "settimana": {
+    "cerchio": "«Che cosa ti ricordi?» Ognuno prende una foto dell’anno e la mette in mezzo.",
+    "filastrocca": "Nostra, si batte il tempo e si dà la mano: «Ciao ai grandi, ciao ai piccini, / ciao ai giochi e ai lettini! / Buone vacanze, buon riposo: / torno grande e curioso!»",
+    "fuori": "La festa in giardino con le famiglie: una bacinella, bolle di sapone, un gioco che i bambini insegnano ai genitori.",
+    "gioco": "La valigia: che cosa metto per le vacanze? Un cappello, un libro, un orso… e si parte per il corridoio.",
+    "mani": "La mano dell’anno: l’impronta di giugno accanto a quella di settembre. Chi è cresciuto?",
+    "libro": "Il libro della nostra sezione: una pagina per ogni mese, fatta con le foto. Lo guardiamo e poi va a casa a turno.",
+    "osservo": "Osserviamo chi si chiude nei giorni dei saluti: gli diciamo con precisione quando torna, e chi troverà.",
+    "cura": "Chi cambia scuola o città ha una pagina scritta da tutti. Non promettiamo «Ci rivediamo qui» se non è vero. Le schede del bambino vanno a casa in una cartellina con il suo nome."
+   },
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:goodbye-kindergarten",
+     "id": "tema-ciao",
+     "title": "Il mio ricordo più bello",
+     "goal": "Chiediamo «Che cosa ti è piaciuto?» e scriviamo la frase come la dice lui.",
+     "activity": "Il libro dei ricordi passa in cerchio: ognuno lo apre alla sua pagina e la mostra.",
+     "types": [
+      "K-590"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.C2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:school-year-frieze",
+     "id": "tema-ciao",
+     "title": "Il nostro anno in quattro figure",
+     "goal": "Mettiamo in fila le foto dell’anno insieme ai bambini e raccontiamo.",
+     "activity": "Quattro foto per terra: le foglie, le luci, il fiore, il mare. Quale è venuta prima?",
+     "types": [
+      "K-092"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C2",
+      "INF25.1.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:human-life-cycle",
+     "id": "tema-ciao",
+     "title": "Sono cresciuto!",
+     "goal": "Mettiamo vicine le impronte di settembre e di giugno e lasciamo che siano loro a dirlo.",
+     "activity": "Una scarpa di settembre: ci entra ancora il piede? È stretta! Siamo cresciuti!",
+     "types": [
+      "K-471"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.O1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:looking-forward-to-school",
+     "id": "tema-ciao",
+     "title": "I grandi vanno a scuola",
+     "goal": "Accompagniamo i grandi a vedere la scuola e raccontiamo ai piccoli dove vanno.",
+     "activity": "Uno zaino vero: che cosa ci mettiamo dentro? L’orsacchiotto ci sta?",
+     "types": [
+      "K-589"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.O5",
+      "INF25.1.C2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:treasure-map-for-a-friend",
+     "id": "tema-ciao",
+     "title": "La mappa del tesoro in giardino",
+     "goal": "Nascondiamo una cosa e la cerchiamo insieme seguendo una mappa grande.",
+     "activity": "«Tre passi verso l’albero, poi dietro la panchina!» Chi trova il tesoro lo nasconde per gli altri.",
+     "types": [
+      "K-183"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O3"
+     ]
+    }
+   ]
+  }
+ ]
+}

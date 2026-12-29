@@ -331,6 +331,19 @@ const LOC_PICTURES = {
     'around the house/mailbox': 'sachunterricht/postilaatikko', 'post office/mailbox': 'sachunterricht/postilaatikko', 'around the house/outlet': 'sachunterricht/pistorasia',
     '4th of july/flag': { to: 'sachunterricht/suomen-lippu', notTheme: '4th of july' },   // « lippu » is the flag of Finland; the pages of the American holiday keep theirs
   },
+  // (2026-12-29) es, it, pt: where the page asks what is glass, a jar of honey (the library picture is honey on a comb: false content). Their other rows come with their own correction batch
+  es: {
+    ...SHARED_PICTURES,
+    'breakfast/honey': { to: 'fr-images/pot-de-miel', types: ['K-357', 'K-366', 'K-367', 'G1-364', 'G2-348'] },
+  },
+  it: {
+    ...SHARED_PICTURES,
+    'breakfast/honey': { to: 'fr-images/pot-de-miel', types: ['K-357', 'K-366', 'K-367', 'G1-364', 'G2-348'] },
+  },
+  pt: {
+    ...SHARED_PICTURES,
+    'breakfast/honey': { to: 'fr-images/pot-de-miel', types: ['K-357', 'K-366', 'K-367', 'G1-364', 'G2-348'] },
+  },
 };
 /** { theme, noun, page } of the picture the language of the page building now shows instead of theme/noun, or null */
 function localPicture(theme, noun) {

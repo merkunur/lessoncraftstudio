@@ -152,14 +152,14 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 71, math 54, thinking 4 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 129 of 203 units, 829 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 0/375, P theme 0/204 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 57 of 106 objectives taught or ruled out in 10 frameworks; no units: faelles-maal-natur-teknologi, faelles-maal-historie, faelles-maal-kristendomskundskab, faelles-maal-faerdselslaere, faelles-maal-sundhed, faelles-maal-uddannelse-og-job | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 129 of 129 | ✅ |
-| Checks of the year | math 12, literacy 12 | ✅ |
+| Units (live, by subject) | literacy 71, math 54, thinking 4, science 9, social 9 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 147 of 203 units, 934 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 105/375, P theme 0/204 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 73 of 106 objectives taught or ruled out in 10 frameworks | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 147 of 147 | ✅ |
+| Checks of the year | math 12, literacy 12, science 3, social 3 | ✅ |
 | Placement checks | 9 | ✅ |
-| Sub plans (Vertretung etc.) | literacy 172, math 172 | ✅ |
-| Checklist / curriculum pages | 2 live; owed by the taught subjects: none | ✅ |
+| Sub plans (Vertretung etc.) | literacy 172, math 172, science 43, social 43 | ✅ |
+| Checklist / curriculum pages | 2 live; owed by the taught subjects: none (too few taught for a page: da/faelles-maal-natur-teknologi, da/faelles-maal-historie, da/faelles-maal-kristendomskundskab, da/faelles-maal-uddannelse-og-job) | ✅ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.da.md) | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 

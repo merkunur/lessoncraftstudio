@@ -2987,6 +2987,14 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-29 (9): Danish units for nature, history, Christianity and society in 1. klasse live (4db87cdd4); a false picture cured in four languages
+
+- LIVE: 18 units, 105 lessons with notes, 18 unit checks and 6 checks of the year (A/B, screens), 86 substitute lessons. Danish now 147 units. One review (28 must, 38 should), one fix round, samples read by the lead; 18 unit pages, 6 hubs and 400 links answer 200; text fit 23 pages, 0 findings.
+- FALSE CONTENT cured and live the same day: on recycling sheets "glass" showed honey on a comb: da 34 pages, es 10, it 29, pt 29 (`breakfast/honey` in `lib/colour-art.js`; da, es, it, pt have a picture table of their own now).
+- Danish correction batch (da-defects): 923 older types read, 2,980 pages to renew; read by one reviewer (4 must, 22 should), sources committed a6fe3792d; the five groups go live one after the other. Rhymes: port is no rhyme for kort, frost none for ost.
+- Decided: 14,000 live Danish descriptions that begin "Gratis" stay (no mass rewriting of indexed pages).
+- **Traps:** when a page correction batch is open during a unit release: `EXCL='worksheet-gen/(data|lib)/|types/[gkp][0-9]*/|types/_shared/[^/]*\.js|extra-points|type-additions'`. The first lists of renewal: visible and hidden pages apart, the staging folder of guessfix-regen has them already (`<loc>-idx`, `<loc>-noidx`).
+
 ## 2026-12-29 (8): Danish pages for the world around us in 1. klasse live (be82d9ef5)
 
 - LIVE: 83 types, 1,245 sheets (prefix yth, paper only, not for search): natur/teknologi, kristendomskundskab, samfund, trafik, sundhed. Five new Danish types (map of Denmark, flag and royal house, Morten and the geese, the creation, David and Goliath) with their teaching points and curriculum rows.

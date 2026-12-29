@@ -2987,6 +2987,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-30 (1): the Danish correction batch is live: 3,014 older worksheet pages, 70 guides, 201 substitute packs (6cf1da0cc)
+
+- LIVE: 396 pages open to Google and 2,618 copies renewed in place (wording, commas, false rhymes, ship on letter pages, ja/nej, rækker og kolonner, a false sentence about a bull); 0 failed. Units and packs follow the new wording; no lesson got another sheet. Danish defects of the older pages are closed; what stays is in DEFECT-QUEUE and `P/da/defects/LEAD.md` §4.
+- **Fault made and cured the same hour:** 47 indexed pages lost the end of their search title, because chain.sh restores only the state of 18 November and the prune took the replaced version away. Titles given back with fix-deck-heads.js (without "gratis"). `small-live.sh` now restores from the version just replaced and STOPS before the prune while a title is missing; the next 2,509 pages lost none.
+- **Way that works after a page batch:** points, notes/apply, units assemble, then the substitute chain up to page-directions WITHOUT build-pack, compare packs and units with the copy from before (field by field), then `build-lang.sh <loc> <guides> <packs> 4` for the changed ones and those that small-live names, then rel-units.sh. 271 files: about 6 minutes.
+
 ## 2026-12-29 (9): Danish units for nature, history, Christianity and society in 1. klasse live (4db87cdd4); a false picture cured in four languages
 
 - LIVE: 18 units, 105 lessons with notes, 18 unit checks and 6 checks of the year (A/B, screens), 86 substitute lessons. Danish now 147 units. One review (28 must, 38 should), one fix round, samples read by the lead; 18 unit pages, 6 hubs and 400 links answer 200; text fit 23 pages, 0 findings.

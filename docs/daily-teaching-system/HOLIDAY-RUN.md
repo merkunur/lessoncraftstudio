@@ -54,7 +54,7 @@ then one fix round. Reviewing also runs without a browser; the pictures are look
 - [ ] drawings that the lists need: made and in the library
 - [x] every text check runs for the language and catches a fault planted on purpose (28 December: `scripts/daily/textcheck.js <loc> <files>`, 57 rules proved with `--prove`; readers: `gate.<loc>.poison.js`; language rules: `languages.js`)
 - [x] briefs with the fault lists of Finnish and of Danish (`stage-p/briefs/PAGES.md` §3 and 3b, `UNITS.md` §3 and 3b; new lanes of Danish add theirs)
-- [ ] **one small subject written, reviewed, built and LIVE**, as the trial of the whole way
+- [ ] **one small subject written, reviewed, built and LIVE**, as the trial of the whole way (it: DONE 29 December 13:33, two units; es, pt: in the rehearsal)
 - [x] packages cut: `stage-p/{it,es,pt}/PACKAGES-SUNDAY.md`, 35 + 36 + 33 packages, about 225 hours of writing
 
 **Go or no-go on Sunday at 12:00, per language:** trial subject live with no open fault, checks catch planted faults, packages cut. A language that is not ready gets fewer agents

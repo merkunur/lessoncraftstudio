@@ -2987,12 +2987,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
-## 2026-12-29 (7): Danish maths of 2. and 3. klasse live; the first Italian pages live, their unit waits for a second one
+## 2026-12-29 (7): Danish maths of 2. and 3. klasse live; the first two Italian units live (13:33)
 - Live and checked: 32 Danish maths and thinking units, the page Fælles Mål i matematik, substitute lessons (48 addresses answer, text fit 0 findings at four widths).
 - Live: the first Italian unit pages (4 types, 60 sheets, measuring in classe prima).
 - The Italian unit is placed and looked at, NOT live: a language sells the plan only with two live units (teacher-gate P5: the lines are plural). The gate stays; "Amici del 10" is written now, its pages are all live. The Spanish and Portuguese trials got a second unit too.
 - Found by the trial and now steps of the programs: preview pictures (`build-looks.js`, in `place-lanes.sh`), short true overview texts for the first units (`scripts/daily/hub-texts.js <loc> first`, and `full` before the next lanes).
-- Order: the Italian homepage names the units already (bffa8a0a7), so the Italian release comes before any other.
+- **Both Italian units are LIVE (ea266a237):** Amici del 10, Misuro lunghezze e confronto pesi, with checks and three substitute lessons; all links answer, text fit 0 findings. The second unit took 35 minutes to write, 3 to review (2 musts, 9 shoulds), 17 to correct, 9 to place, 20 to release.
+- Trap: a release takes new type files of a batch that is still being written: `EXCL='<batch>|types/[gkp][0-9]*/|extra-points|type-additions'` (rel-units.sh says so).
 
 ## 2026-12-29 (6): Danish mathematics complete; the first Italian subject goes the whole way
 

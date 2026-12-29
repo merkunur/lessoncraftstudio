@@ -11588,15 +11588,18 @@
   "G1-675": {
     "1": {
       "en": "First guess how many hand spans, feet or steps long each thing is. Then measure and write the number. The picture shows what you measure with. In the last row you measure something you choose. Below, compare your number for the table with the number of another child.",
-      "de": "Schätze zuerst: Wie viele Handspannen, Füße oder Schritte lang ist das Ding? Miss dann nach und schreibe die Zahl auf. Das Bild zeigt dir, womit du misst. In der letzten Zeile misst du etwas, das du dir aussuchst. Vergleiche unten deine Zahl für den Tisch mit der von einem anderen Kind."
+      "de": "Schätze zuerst: Wie viele Handspannen, Füße oder Schritte lang ist das Ding? Miss dann nach und schreibe die Zahl auf. Das Bild zeigt dir, womit du misst. In der letzten Zeile misst du etwas, das du dir aussuchst. Vergleiche unten deine Zahl für den Tisch mit der von einem anderen Kind.",
+      "it": "Pensa a un numero, poi misura con le mani, i piedi e i passi."
     },
     "2": {
       "en": "First guess how many hand spans, feet or steps long each thing is. Then measure and write the number. The picture shows what you measure with. Also write what your partner measured. Below, compare your number for the table with the number of another child and explain.",
-      "de": "Schätze zuerst: Wie viele Handspannen, Füße oder Schritte lang ist das Ding? Miss dann nach und schreibe die Zahl auf. Das Bild zeigt dir, womit du misst. Schreibe auch auf, was dein Partnerkind gemessen hat. Vergleiche unten deine Zahl für den Tisch mit der von einem anderen Kind und erkläre."
+      "de": "Schätze zuerst: Wie viele Handspannen, Füße oder Schritte lang ist das Ding? Miss dann nach und schreibe die Zahl auf. Das Bild zeigt dir, womit du misst. Schreibe auch auf, was dein Partnerkind gemessen hat. Vergleiche unten deine Zahl für den Tisch mit der von einem anderen Kind und erkläre.",
+      "it": "Scegli come misurare. Poi misura e confronta con un compagno."
     },
     "3": {
       "en": "For each thing, tick what you measure with. First guess, then measure. In the last column write how far your guess was off. Below, compare your number for the table with the number of another child and explain.",
-      "de": "Kreuze bei jedem Ding an, womit du misst. Schätze zuerst. Miss dann nach. Schreibe in die letzte Spalte, wie weit deine Schätzung daneben lag. Vergleiche unten deine Zahl für den Tisch mit der von einem anderen Kind und erkläre."
+      "de": "Kreuze bei jedem Ding an, womit du misst. Schätze zuerst. Miss dann nach. Schreibe in die letzte Spalte, wie weit deine Schätzung daneben lag. Vergleiche unten deine Zahl für den Tisch mit der von einem anderen Kind und erkläre.",
+      "it": "Quanto è vicino il numero che hai pensato? Misura, poi ragiona."
     }
   },
   "G2-634": {
@@ -40037,19 +40040,22 @@
       "en": "Metre or centimetre? Choose the unit.",
       "fr": "Mètre ou centimètre ? Choisis l’unité.",
       "fi": "Mitataanko se senttimetreinä vai metreinä? Ympyröi.",
-      "da": "Er tingen kortere eller længere end en meter? Gæt først."
+      "da": "Er tingen kortere eller længere end en meter? Gæt først.",
+      "it": "Pensa alle cose vere: si misurano in centimetri o in metri?"
     },
     "2": {
       "en": "Find the possible length and complete 1 m.",
       "fr": "Trouve la longueur possible et complète 1 m.",
       "fi": "Mikä mitta voi olla totta? Arvioi ja mittaa sitten itse.",
-      "da": "Hvilket mål kan passe? Gæt, og mål så selv."
+      "da": "Hvilket mål kan passe? Gæt, og mål så selv.",
+      "it": "Quale misura è possibile? Poi completa il metro."
     },
     "3": {
       "en": "True or false? Order the lengths, then solve.",
       "fr": "Vrai ou faux ? Range les longueurs, puis résous.",
       "fi": "Vertaa pituuksia ja täydennä metriksi.",
-      "da": "Gæt længden ud fra en meter, og sammenlign mål."
+      "da": "Gæt længden ud fra en meter, og sammenlign mål.",
+      "it": "Vero o falso? Poi metti in ordine le misure."
     }
   },
   "G1-910": {
@@ -40057,19 +40063,22 @@
       "en": "Circle the longer segment.",
       "fr": "Entoure le segment le plus long.",
       "fi": "Lue pituus viivaimesta. Piirrä sitten janat.",
-      "da": "Læs af på linealen, og tegn linjestykker."
+      "da": "Læs af på linealen, og tegn linjestykker.",
+      "it": "Leggi i centimetri e trova il segmento più lungo."
     },
     "2": {
       "en": "Measure the segments with your ruler.",
       "fr": "Mesure les segments avec ta règle.",
       "fi": "Mittaa janat omalla viivaimella. Piirrä sitten uusia.",
-      "da": "Mål linjestykkerne med din egen lineal, og tegn nye."
+      "da": "Mål linjestykkerne med din egen lineal, og tegn nye.",
+      "it": "Misura i segmenti con il righello e disegnane altri."
     },
     "3": {
       "en": "Measure, then draw segments.",
       "fr": "Mesure, puis trace des segments.",
       "fi": "Mittaa tarkasti, vaikka esine ei ala nollan kohdalta.",
-      "da": "Mål, når tingen ikke begynder ved nul."
+      "da": "Mål, når tingen ikke begynder ved nul.",
+      "it": "Trova i segmenti uguali e scopri l’errore di misura."
     }
   },
   "G1-911": {
@@ -40077,19 +40086,22 @@
       "en": "Look at the scales and choose the right word.",
       "fr": "Regarde la balance et choisis le mot juste.",
       "fi": "Katso vaakaa ja ympyröi oikea sana.",
-      "da": "Se på vægten, og find de ord, der passer."
+      "da": "Se på vægten, og find de ord, der passer.",
+      "it": "Guarda i piatti della bilancia e completa le frasi."
     },
     "2": {
       "en": "Compare the weights, then write the word.",
       "fr": "Compare les masses, puis écris le mot.",
       "fi": "Katso kaksi vaakaa. Päättele kolmen esineen järjestys.",
-      "da": "To vægte, tre ting. Hvilken er tungest?"
+      "da": "To vægte, tre ting. Hvilken er tungest?",
+      "it": "Due pesate, tre oggetti: metti in ordine dal più leggero."
     },
     "3": {
       "en": "Read two weighings: true or false?",
       "fr": "Lis deux pesées : vrai ou faux ?",
       "fi": "Punnitse kuutioilla ja laske, montako puuttuu.",
-      "da": "Vej med klodser, og find forskellen."
+      "da": "Vej med klodser, og find forskellen.",
+      "it": "Leggi le due bilance e ragiona: vero o falso?"
     }
   },
   "G1-912": {

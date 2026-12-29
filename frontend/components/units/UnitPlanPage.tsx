@@ -26,7 +26,7 @@ export default async function UnitPlanPage({ locale, plan, ui: texts }: { locale
     getTranslations({ locale, namespace: 'pricingPage.tier' }),
     getTranslations({ locale, namespace: 'topicPage.breadcrumb' }),
   ]);
-  const gradeLabel = ui.gradeName ? ui.gradeName : LEVEL_KEY[plan.grade] ? tLevel(LEVEL_KEY[plan.grade]) : plan.grade;
+  const gradeLabel = ui.gradeName ? ui.gradeName : ui[`gradeName_${plan.grade}`] ? ui[`gradeName_${plan.grade}`] : LEVEL_KEY[plan.grade] ? tLevel(LEVEL_KEY[plan.grade]) : plan.grade;
   const gate = await getTeacherGate(locale);
   const subjectLabel = ui[`subject_${plan.subject}_${plan.grade}`] || ui[`subject_${plan.subject}`] || plan.subject;
   const url = canonicalUrl(localePath(locale, 'units', plan.slug));

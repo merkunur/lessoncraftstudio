@@ -772,7 +772,7 @@ Type → what must be native. Every page is written new in Brazilian Portuguese:
 
 ## Not sure
 
-- Guia Alimentar para a População Brasileira (2014): known from searches only (bvsms and gov.br gave an empty page). G2-803, G3-603 and the food page of the 1º ano are drawn after the builder has opened the guide or a printed copy.
+- Guia Alimentar para a População Brasileira (2014): read on 29 December 2026 (full PDF at nupens.fsp.usp.br); quotes, pages and the group of each food in stage-p/pt/adapt-world/GUIA-ALIMENTAR.md.
 - planalto.gov.br refuses the honest name of our program: laws were read at www2.camara.leg.br, some of them earlier on planalto.gov.br. Not opened, only seen in searches: Lei 11.635/2007 (21 January), Lei 13.185/2015 (bullying), Lei 12.031/2009 (anthem once a week). They stand only in the text for teachers and are compared once before print.
 - 192, 193, 199 and Disque 100 were read on official pages; 190 is common knowledge and was seen in searches only.
 - The rule 60 % volume and 60 minutes for headphones is quoted from a leaflet of Fiocruz that names the WHO; decibel values of G2-859 are a sample.

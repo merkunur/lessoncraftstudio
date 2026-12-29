@@ -5049,5 +5049,25 @@
   "K-631": {
     "title": "{U}: Leggi e parla",
     "instruction": "Rileggi il libretto. Poi parlane con un adulto."
+  },
+  "G1-675": {
+    "title": "Misurare con spanne, piedi e passi",
+    "instruction": "Pensa a un numero, poi misura con le mani, i piedi e i passi.",
+    "printTitle": "Misurare con spanne, piedi e passi"
+  },
+  "G1-910": {
+    "title": "Misurare con il righello: i centimetri",
+    "instruction": "Leggi i centimetri e trova il segmento più lungo.",
+    "printTitle": "Misurare con il righello: i centimetri"
+  },
+  "G1-909": {
+    "title": "Metro o centimetro? Scelgo la misura giusta",
+    "instruction": "Pensa alle cose vere: si misurano in centimetri o in metri?",
+    "printTitle": "Metro o centimetro? Scelgo la misura giusta"
+  },
+  "G1-911": {
+    "title": "La bilancia: più pesante, più leggero, uguale",
+    "instruction": "Guarda i piatti della bilancia e completa le frasi.",
+    "printTitle": "La bilancia: più pesante, più leggero, uguale"
   }
 }

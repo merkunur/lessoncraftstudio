@@ -93,7 +93,7 @@ const docOf = (title, body) => '<!doctype html><html lang="' + loc + '"><head><m
 
 function html(unit) {
   textsFor(unit);
-  const grade = ui.gradeName || messages.seo.educational_level[LEVEL_KEY[unit.grade]] || unit.grade;   // (no-units-k) gradeName_K: «Siste år i barnehagen», no school year
+  const grade = ui.gradeName || ui['gradeName_' + unit.grade] || messages.seo.educational_level[LEVEL_KEY[unit.grade]] || unit.grade;   // (no-units-k) gradeName_K: «Siste år i barnehagen», no school year
   const subject = ui['subject_' + unit.subject + '_' + unit.grade] || ui['subject_' + unit.subject] || unit.subject;
   // (the table at a glance lists a lesson's OWN standards; what it reviews or reaches ahead to is on the lesson's page)
   // (a framework without codes, such as the German Bildungsstandards, is named by the heading the objective stands under)

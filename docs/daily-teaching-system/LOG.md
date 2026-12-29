@@ -2987,6 +2987,16 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-29 (6): Danish mathematics complete; the first Italian subject goes the whole way
+
+- LIVE: 32 units of mathematics for 2. and 3. klasse and "Tænk og ræsonnér" (202 lessons, a check in two forms each, 6 checks of the year, 4 placement checks, 86 substitute lessons) and the page Fælles Mål i matematik (7 of 7 goals, 280 lessons). Danish now: 129 units, 829 lessons, 344 substitute lessons. Two reviews, all rows done.
+- LIVE: 97 page types for natur and fællesskab in 0. klasse (1,455 sheets), five new Danish teaching points in every curriculum register.
+- LIVE in 11 languages: 169 symmetry pages renewed in place (one row had no right answer), 24 guides and substitute lessons printed again.
+- **Trial it-trial (one Italian unit "misure", classe prima, pages + unit + check + substitute lessons): 85 minutes for one builder.** Reviewer: 4 must, 18 should, every key right. It found what would have stopped twenty writers on Sunday; repaired the same morning: 420 lessons of it, es and pt had no key of their own (`scripts/daily/list-ids.js`); one unit of a list can be placed alone (`only:`); substitute lessons of a class without a year plan (`beforePlan`); class names "Classe prima" (`gradeName_1`..`_3`; the indexed worksheet titles keep "Prima elementare"); answer key texts per subject; 1 day and 2 days say how long a day is; "In cerchio / En asamblea" only before school; a lesson that only prepares for a goal says so in the guide. All patterns stand in `stage-p/briefs/UNITS.md`, `PAGES.md`, `IT-COMMON.md`; the whole list `stage-p/it/trial/TRIAL.md`.
+- **Traps:** renewed pages of ANY language leave the cache of page texts empty; `page-pictures.js` then writes nothing for every language and the unit gates show hundreds of failures: `fetch-pages.js --loc=en|de|sv --text --manifest --packs` (in place-subs.sh now). A changed component outside the folders release.sh knows stops the release (frontend/components/units and sub-plans added). A sentence of a lesson script corrected AFTER the packs were built: rebuild those packs (`pknl.sh`).
+- Brazil: the Guia Alimentar is read (`stage-p/pt/adapt-world/GUIA-ALIMENTAR.md`, food by food).
+- Rehearsal: all 20 places have a package (`stage-p/packages/REHEARSAL.md`); it starts early on Wednesday 30 December.
+
 ## 2026-12-29 (5): ten more Danish maths types and the curriculum page for dansk live; symmetry pages corrected in 11 languages
 
 - **Live 06:42:** ten matematik types for 2. and 3. klasse (150 pages, prefix ytn): hundredevenner, find the rule, secret codes, digit cards, place value, nets to fold, time spans. Review: 2 must, 9 should, all done. **Curriculum page »Fælles Mål i dansk, 1.-3. klasse«** and the Danish hub: 424 live checks pass, text fit 0 findings.

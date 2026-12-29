@@ -460,7 +460,7 @@ Added (in none of the three years, or new for Brazil; 23 lessons): Depois de cor
 |---|---|---|
 | Goals of Ciências EF01CI01 to EF03CI10, and EI03 for the last year of educação infantil | Every goal has a lesson; no new ruling was needed | The ten rulings of pt-c1 stand in curriculum-rulings/pt.json. EI01 and EI02 belong to the theme weeks (pt-adapt-p). |
 | Health lessons in 2º and 3º ano | Kept few, marked with the nearest goal | The BNCC names in these years only prevention of accidents (EF02CI03), hearing and sight (EF03CI03). LDB art. 26 § 9-A asks for food education and for prevention of violence across the subjects. The nearest code says where a teacher files the page, not that the goal is “health”. |
-| Food | Guia Alimentar: comida de verdade first; no calories, no weight, no lunch box is judged | The guide could not be opened by the planner (SOURCES.md): the builder of G2-803 and G3-603 opens it first. |
+| Food | Guia Alimentar: comida de verdade first; no calories, no weight, no lunch box is judged | Read: stage-p/pt/adapt-world/GUIA-ALIMENTAR.md. |
 | Seasons and sky | Year from February; rainy months and dry months stand beside the four seasons; Moon and Cruzeiro do Sul as seen in the southern half of the Earth: on day 9 of the Moon the LEFT half is bright | A northern picture would be wrong for every child in Brazil. |
 | Experiments | The values of a sample trial are printed; own results stand beside them and are never marked wrong; heat, blades, lens in the Sun only by the adult; standing water never outdoors and never longer than four days | One right answer is possible only for the printed trial; dengue. |
 | Birth (3º ano, EF03CI05 “inclusive o homem”) | One calm page (G3-087): the baby grows in the womb; families are told before | The goal names the human being. The act itself is not explained. |
@@ -641,7 +641,7 @@ Type → what must be native. Every page is written new in Brazilian Portuguese:
 
 ## Not sure
 
-- Guia Alimentar para a População Brasileira (2014): known from searches only (bvsms and gov.br gave an empty page). G2-803, G3-603 and the food page of the 1º ano are drawn after the builder has opened the guide or a printed copy.
+- Guia Alimentar para a População Brasileira (2014): read on 29 December 2026 (full PDF at nupens.fsp.usp.br); quotes, pages and the group of each food in stage-p/pt/adapt-world/GUIA-ALIMENTAR.md.
 - planalto.gov.br refuses the honest name of our program: laws were read at www2.camara.leg.br, some of them earlier on planalto.gov.br. Not opened, only seen in searches: Lei 11.635/2007 (21 January), Lei 13.185/2015 (bullying), Lei 12.031/2009 (anthem once a week). They stand only in the text for teachers and are compared once before print.
 - 192, 193, 199 and Disque 100 were read on official pages; 190 is common knowledge and was seen in searches only.
 - The rule 60 % volume and 60 minutes for headphones is quoted from a leaflet of Fiocruz that names the WHO; decibel values of G2-859 are a sample.

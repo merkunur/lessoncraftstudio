@@ -18,6 +18,9 @@
  * 2026-12-23 (no-defects): the pair of flip-flops, the cymbals and the keyboard mirror and were keyed "not" (two right answers on a row); the pan
  * with its handle, the glass with the orange slice, the honey dipper, the spoon in the porridge, the carton with its straw, the bookshelf, the
  * hair slide and the present drawn from its corner were keyed "same on both sides" and are not.
+ * 2026-12-29 (Danish review of G2-248 fruits: a row without a right answer): keyed "same on both sides" and are not: the blueberry with one leaf,
+ * the supermarket blueberry (crown to the left), jam jar (drip), orange (bent stem), the jar with its clasp, the whiteboard with its eraser, the
+ * cupcake with its cherry stem, the owl on the leafy branch. Keyed "not" and arguable: the bead bracelet, the starfish. All other pictures seen again.
  * borrow: "folder/noun" — a picture from another colour folder that its own folder keys symmetric and that is the same
  * kind of thing as this theme (a butterfly is an animal). Used when a theme's own folder has too few: the animals folder
  * has none whose parts mirror.
@@ -30,7 +33,8 @@ module.exports = {
     asym: ['antelope', 'camel', 'dog', 'dolphin', 'donkey', 'duck', 'fox', 'giraffe', 'iguana', 'horse', 'jaguar', 'moose', 'rabbit', 'raccoon', 'seagull', 'reindeer', 'swan', 'vulture', 'wolf', 'woodpecker', 'whale', 'zebra'],
   },
   fruits: {
-    sym: ['blueberry', 'watermelon'],
+    sym: ['watermelon'],
+    borrow: ['At the Supermarket/pineapple'],
     asym: ['apple', 'apricot', 'banana', 'cherry', 'clementine', 'coconut', 'cranberry', 'dragonfruit', 'grapefruit', 'kiwi', 'lime', 'mango', 'nectarine', 'orange', 'papaya', 'plum'],
   },
   'around the house': {
@@ -38,15 +42,16 @@ module.exports = {
     asym: ['bed', 'broom', 'chair', 'comb', 'desk', 'dustpan', 'faucet', 'hammer', 'grill', 'hose', 'knife', 'mop', 'pan', 'pen', 'pencil', 'spoon', 'toilet', 'toothpaste'],
   },
   'At the Supermarket': {
-    sym: ['bagel', 'blueberry', 'jam', 'milk', 'muffin', 'orange', 'pasta', 'sauce', 'salt', 'water'],
+    sym: ['bagel', 'pineapple', 'milk', 'muffin', 'pasta', 'sauce', 'salt', 'water'],
     asym: ['bacon', 'banana', 'carrot', 'corn', 'cucumber', 'fish', 'grapes', 'melon', 'peas', 'pie', 'sausage', 'toothbrush'],
   },
   'kitchen tools': {
-    sym: ['bottle', 'bowl', 'colander', 'jar', 'plate', 'pot'],
+    sym: ['bottle', 'bowl', 'colander', 'plate', 'pot'],
     asym: ['jug', 'knife', 'ladle', 'pitcher', 'saucepan', 'spatula', 'tongs', 'whisk'],
   },
   classroom: {
-    sym: ['crayon', 'whiteboard'],
+    sym: ['crayon'],
+    borrow: ['around the house/window'],
     asym: ['chair', 'marker', 'pencil', 'ruler', 'tape'],
   },
   christmas: {
@@ -62,7 +67,7 @@ module.exports = {
     asym: ['candy', 'carrot', 'chocolate', 'daffodil', 'duckling', 'feather', 'lily', 'lamb'],
   },
   bakery: {
-    sym: ['bagel', 'cupcake', 'muffin', 'pretzel', 'toast', 'waffle'],
+    sym: ['bagel', 'muffin', 'pretzel', 'toast', 'waffle'],
     asym: ['baguette', 'cheesecake', 'croissant', 'eclair'],
   },
   breakfast: {
@@ -71,18 +76,19 @@ module.exports = {
   },
   summer: {
     sym: ['bucket', 'butterfly', 'rainbow', 'seashell', 'shorts', 'sunglasses', 'surfboard'],
-    asym: ['cap', 'dolphin', 'lemonade', 'starfish'],
+    asym: ['cap', 'dolphin', 'lemonade', 'spade'],
   },
   accessories: {
     sym: ['badge', 'apron', 'headband', 'medal', 'sunglasses', 'suspenders', 'tiara'],
-    asym: ['bracelet', 'sock', 'whistle'],
+    asym: ['barrette', 'sock', 'whistle'],
   },
   'forest creatures': {
     sym: ['butterfly', 'dragonfly', 'owl', 'spider', 'toad'],
     asym: ['ant', 'bat', 'badger', 'beaver', 'bee', 'cardinal', 'caterpillar', 'deer', 'eagle', 'earthworm', 'finch', 'firefly', 'fox', 'frog', 'grasshopper', 'hawk', 'lizard', 'moose', 'rabbit', 'raccoon', 'slug', 'turkey', 'turtle', 'weasel', 'wolf', 'woodpecker'],
   },
   'Things That Fly': {
-    sym: ['bat', 'balloon', 'dragonfly', 'frisbee', 'owl'],
+    sym: ['bat', 'balloon', 'dragonfly', 'frisbee'],
+    borrow: ['forest creatures/owl'],
     asym: ['airplane', 'bee', 'bird', 'dragon', 'eagle', 'firefly', 'flamingo', 'goose', 'grasshopper', 'hawk', 'helicopter', 'hummingbird', 'jet', 'parrot', 'mosquito', 'pegasus', 'pigeon', 'pelican', 'robin', 'swan', 'seagull', 'toucan', 'wasp'],
   },
   music: {

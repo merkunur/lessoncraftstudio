@@ -2987,6 +2987,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-29 (5): ten more Danish maths types and the curriculum page for dansk live; symmetry pages corrected in 11 languages
+
+- **Live 06:42:** ten matematik types for 2. and 3. klasse (150 pages, prefix ytn): hundredevenner, find the rule, secret codes, digit cards, place value, nets to fold, time spans. Review: 2 must, 9 should, all done. **Curriculum page »Fælles Mål i dansk, 1.-3. klasse«** and the Danish hub: 424 live checks pass, text fit 0 findings.
+- **A false page found by the reviewer and corrected at its source:** G2-248 (find the symmetric picture), theme fruits, had a row without a right answer in ALL 11 languages: the blueberry has one leaf. All 94 pictures keyed symmetric and 199 keyed lopsided were looked at again: eight left the symmetric list, two the lopsided list (`scripts/worksheet-gen/data/symmetry-review.js`, reasons in its head). 169 live pages of G2-247 and G2-248 rebuilt and renewed in place.
+- **Trap:** `small-live.sh` takes only pages of one kind (open to Google or hidden); `guessfix-regen.js` already sorts them into `<loc>-idx` and `<loc>-noidx`: publish the two folders apart.
+- Units matematik 2. and 3. klasse and thinking: 202 lessons reviewed (19 must, 31 should), fix round and checks in work. Pages nature and society of 0. klasse: all 97 types written, own checks in work.
+
 ## 2026-12-29 (4): Danish units for matematik in 0. and 1. klasse live; the first Danish curriculum page
 
 - **Live 06:00 (cbfe29d25):** 26 units, 159 lessons, 26 checks, 6 checks of the year, 86 substitute lessons. Danish now: 97 units, 627 lessons, 258 substitute lessons. One review (35 must, 44 should), all done, and 48 further places the writer found in a second reading with the answers beside the notes.

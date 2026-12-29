@@ -13853,6 +13853,10 @@
    "none": "the point names no standard of these documents (\"DE BG 6.6.3\")",
    "by": "code"
   },
+  "K:fastelavn": {
+   "none": "the point names no standard of these documents (\"READINESS:fastelavn\")",
+   "by": "code"
+  },
   "K:food-from-around-the-world": {
    "none": "the point names no standard of these documents (\"DE BG 3.6.5\")",
    "by": "code"
@@ -14046,6 +14050,10 @@
    ],
    "by": "review"
   },
+  "K:different-and-equally-good": {
+   "none": "the point names no standard of these documents (\"READINESS:different-and-equally-good\")",
+   "by": "code"
+  },
   "K:solve-it-in-six-steps": {
    "none": "C3 names the steps of solving a problem only in its dimension Taking Informed Action (D4), which the registry does not hold; no K-2 standard of its dimension 2 names them.",
    "by": "review"
@@ -14201,6 +14209,10 @@
     }
    ],
    "by": "review"
+  },
+  "K:when-i-grow-up": {
+   "none": "the point names no standard of these documents (\"READINESS:when-i-grow-up\")",
+   "by": "code"
   },
   "K:helping-others": {
    "none": "the point names no standard of these documents (\"DE BG 4.2.1 / 6.4.4\")",
@@ -17521,6 +17533,10 @@
    ],
    "by": "review"
   },
+  "K:choose-how-i-move": {
+   "none": "the point names no standard of these documents (\"READINESS:choose-how-i-move\")",
+   "by": "code"
+  },
   "P:movement-course": {
    "rows": [
     {
@@ -17606,6 +17622,10 @@
   },
   "K:emergency-112": {
    "none": "the point names no standard of these documents (\"READINESS:emergency-112\")",
+   "by": "code"
+  },
+  "K:when-someone-gets-hurt": {
+   "none": "the point names no standard of these documents (\"READINESS:when-someone-gets-hurt\")",
    "by": "code"
   },
   "K:keep-away-from-harmful-things": {

@@ -19284,6 +19284,10 @@
    ],
    "by": "authored"
   },
+  "K:fastelavn": {
+   "none": "a Danish custom (knocking the barrel, king and queen of cats, the fastelavn bun); no goal here names it, and goals about feasts are carried by the points on the feasts of the world and of this country",
+   "by": "authored"
+  },
   "K:food-from-around-the-world": {
    "rows": [
     {
@@ -19647,6 +19651,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:different-and-equally-good": {
+   "none": "made for the Danish goals on diversity and on taking part; goals here about equal worth and being different are carried by the points on the rights of every child, fairness, many kinds of families and everyone learning in their own way",
    "by": "authored"
   },
   "K:solve-it-in-six-steps": {
@@ -20030,6 +20038,10 @@
      "grade": "K"
     }
    ],
+   "by": "authored"
+  },
+  "K:when-i-grow-up": {
+   "none": "made for the Danish topic Uddannelse og job (own dreams and expectations), which counts from class 0 to 3; no goal here asks a child of this age about its own future, and goals about work are carried by the points on people who work in the town",
    "by": "authored"
   },
   "K:helping-others": {
@@ -24087,6 +24099,10 @@
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
+  "K:choose-how-i-move": {
+   "none": "made for the Danish school day, where the class has a movement break and the child chooses its own movement; goals about moving here are carried by the points on sleep and play, moving in all weathers and the movement course",
+   "by": "authored"
+  },
   "P:movement-course": {
    "rows": [
     {
@@ -24303,6 +24319,10 @@
      "theme": true
     }
    ],
+   "by": "authored"
+  },
+  "K:when-someone-gets-hurt": {
+   "none": "no goal registered here asks a child of this age what to do when a classmate gets hurt at school; goals about accidents and danger are carried by the points on the emergency number, road safety and safety gear",
    "by": "authored"
   },
   "K:keep-away-from-harmful-things": {

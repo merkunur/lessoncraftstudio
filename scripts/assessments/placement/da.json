@@ -1,0 +1,425 @@
+{
+ "$comment": "The blueprint of the placement checks (da). DRAFTED by scripts/assessments/placement/draft.js from its STEPS, the units (units.da.json) and the live unit checks (checks.da.json); read by build-checks.js --placement. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop, with a reason).",
+ "locale": "da",
+ "rules": {
+  "order": "steps in teaching order: grade, the unit's place in its plan, the lesson",
+  "alternates": "the other lessons of the step's unit that teach the same skill (the same point before \"#\")",
+  "stop": "stop after the first step in which the child misses two tasks, or the only task of a one-task step"
+ },
+ "checks": [
+  {
+   "id": "placement-letters-sounds",
+   "path": "letters-sounds",
+   "subject": "literacy",
+   "slug": "niveautjek-bogstaver-og-lyde",
+   "grades": [
+    "1"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "da1-dan-bogstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "n": 2,
+     "title": "S, O, L og I",
+     "type": "G1-710",
+     "grade": "1"
+    },
+    {
+     "unit": "da1-dan-bogstaver-2",
+     "lesson": "1:letter-sound-intro#n-t-aa-og-b",
+     "n": 1,
+     "title": "N, T, Å og B",
+     "type": "G1-714",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-dan-bogstaver-1",
+      "unitSlug": "bogstaver-og-lyde-1-klasse-s-o-l-i-m-r-e-a",
+      "unitTitle": "Bogstaverne s, o, l, i, m, r, e og a",
+      "lesson": "1:letter-sound-intro#m-r-e-og-a",
+      "n": 4,
+      "title": "M, R, E og A",
+      "grade": "1",
+      "reason": "M, R, E and A have no part in the unit check and so no step. A child who stops at N, T, Å and B has shown S, O, L and I only: it starts at M, R, E and A, the first letters no step has asked."
+     }
+    },
+    {
+     "unit": "da1-dan-bogstaver-2",
+     "lesson": "1:letter-sound-intro#v-u-f-og-h",
+     "n": 2,
+     "title": "V, U, F og H",
+     "type": "G1-716",
+     "grade": "1"
+    },
+    {
+     "unit": "da1-dan-bogstaver-3",
+     "lesson": "K:letter-identification",
+     "n": 3,
+     "title": "B, d og p: lette at forveksle",
+     "type": "G1-726",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-dan-bogstaver-3",
+      "unitSlug": "hele-alfabetet-1-klasse",
+      "unitTitle": "Bogstaverne k, d, g, p, j, ø, y, æ og hele alfabetet",
+      "lesson": "1:letter-sound-intro#k-og-d",
+      "n": 1,
+      "title": "K og D",
+      "grade": "1",
+      "reason": "B, d and p are told apart after K, D, G and P are taught (lessons 1 and 2). A child who stops here starts at K and D, the first letters after V, U, F and H."
+     }
+    },
+    {
+     "unit": "da1-dan-bogstaver-3",
+     "lesson": "K:alphabet-order",
+     "n": 10,
+     "title": "Hvilket bogstav kommer før og efter?",
+     "type": "K-223",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-dan-bogstaver-3",
+      "unitSlug": "hele-alfabetet-1-klasse",
+      "unitTitle": "Bogstaverne k, d, g, p, j, ø, y, æ og hele alfabetet",
+      "lesson": "1:letter-sound-intro#j-og-oe",
+      "n": 4,
+      "title": "J og Ø",
+      "grade": "1",
+      "reason": "The missing letters of this step are J, Y, Æ and Ø, which lessons 4 and 5 teach and which have no part in the unit check. A child who stops here starts at J and Ø."
+     }
+    },
+    {
+     "unit": "da1-dan-blodt-d",
+     "lesson": "1:soft-d",
+     "n": 1,
+     "title": "Mad, rød og gade: det bløde d",
+     "type": "G1-183",
+     "grade": "1"
+    },
+    {
+     "unit": "da1-dan-blodt-d",
+     "lesson": "1:letter-sound-intro#ng-og-nk-seng-ring-og",
+     "n": 2,
+     "title": "Ng og nk: seng, ring og bænk",
+     "type": "G1-706",
+     "grade": "1"
+    }
+   ]
+  },
+  {
+   "id": "placement-blending-decoding",
+   "path": "blending-decoding",
+   "subject": "literacy",
+   "slug": "niveautjek-laese-ord",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "da1-dan-bogstaver-1",
+     "lesson": "K:segment-phonemes",
+     "n": 6,
+     "title": "Træk lydene sammen: sol, mel og ris",
+     "type": "K-732",
+     "grade": "1"
+    },
+    {
+     "unit": "da1-dan-bogstaver-3",
+     "lesson": "1:word-families-syllable-reading",
+     "n": 8,
+     "title": "Lydrette ord: læs og skriv",
+     "type": "G1-330",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-dan-bogstaver-2",
+      "unitSlug": "bogstaver-og-lydrette-ord-1-klasse",
+      "unitTitle": "Bogstaverne n, t, å, b, v, u, f og h",
+      "lesson": "K:cvc-build",
+      "n": 3,
+      "title": "Byg ord med tre lyde",
+      "grade": "1",
+      "reason": "Between this step and the one before stands the lesson that builds words of three sounds; it has no part in the unit check and so no step. A child who cannot read hue and hest starts there."
+     }
+    },
+    {
+     "unit": "da1-dan-ord",
+     "lesson": "1:word-families-syllable-reading#laes-ord-i-bidder",
+     "n": 4,
+     "title": "Læs ord i bidder",
+     "type": "G1-331",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-dan-ord",
+      "unitSlug": "laese-og-stave-ord-1-klasse",
+      "unitTitle": "Læse og stave ord",
+      "lesson": "1:blends-start",
+      "n": 2,
+      "title": "To konsonanter først: sko, bro og flag",
+      "grade": "1",
+      "reason": "Words with two consonants at the start (lesson 2) come between the short words of the step before and the long words of this one and have no step. A child who stops here starts there."
+     }
+    },
+    {
+     "unit": "da1-dan-saetninger",
+     "lesson": "1:read-and-follow#passer-det-laes-og-svar",
+     "n": 5,
+     "title": "Passer det? Læs og svar",
+     "type": "G1-341",
+     "grade": "1"
+    },
+    {
+     "unit": "da1-dan-historier",
+     "lesson": "1:story-key-details",
+     "n": 3,
+     "title": "Læs en kort historie, og find svaret",
+     "type": "G1-739",
+     "grade": "1"
+    },
+    {
+     "unit": "da2-dan-laesestrategier",
+     "lesson": "2:questions-on-and-between-lines",
+     "n": 5,
+     "title": "Svaret på linjen og mellem linjerne",
+     "type": "G2-714",
+     "grade": "2"
+    },
+    {
+     "unit": "da3-dan-boger",
+     "lesson": "3:story-evidence",
+     "n": 4,
+     "title": "Svaret står i teksten eller mellem linjerne",
+     "type": "G3-738",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-sight-words",
+   "path": "sight-words",
+   "subject": "literacy",
+   "slug": "niveautjek-hyppige-ord",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "da1-dan-bogstaver-2",
+     "lesson": "1:tricky-words-said-was-of-could#de-hyppige-ord-det-paa-ikke",
+     "n": 4,
+     "title": "De hyppige ord: det, på, ikke, har, med og til",
+     "type": "G1-717",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-dan-bogstaver-1",
+      "unitSlug": "bogstaver-og-lyde-1-klasse-s-o-l-i-m-r-e-a",
+      "unitTitle": "Bogstaverne s, o, l, i, m, r, e og a",
+      "lesson": "1:tricky-words-said-was-of-could",
+      "n": 8,
+      "title": "De hyppige ord: og, er, en og jeg",
+      "grade": "1",
+      "reason": "The very first words (og, er, en, jeg) have no part in the unit check. A child who stops at the first step starts with them."
+     }
+    },
+    {
+     "unit": "da1-dan-blodt-d",
+     "lesson": "1:tricky-words-said-was-of-could#de-hyppige-ord-ogsaa-mig-dig",
+     "n": 3,
+     "title": "De hyppige ord: også, mig, dig, sig, hvem, af og at",
+     "type": "G1-728",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-dan-bogstaver-3",
+      "unitSlug": "hele-alfabetet-1-klasse",
+      "unitTitle": "Bogstaverne k, d, g, p, j, ø, y, æ og hele alfabetet",
+      "lesson": "1:tricky-words-said-was-of-could#de-hyppige-ord-de-den-her",
+      "n": 6,
+      "title": "De hyppige ord: de, den, her, hvad, hvor og siger",
+      "grade": "1",
+      "reason": "The words de, den, her, hvad, hvor and siger come before this step and have no part in the unit check. A child who stops here starts with them."
+     }
+    },
+    {
+     "unit": "da2-dan-lyde",
+     "lesson": "2:spell-frequent-words",
+     "n": 6,
+     "title": "De hyppige ord: skriv dem rigtigt",
+     "type": "G2-921",
+     "grade": "2"
+    },
+    {
+     "unit": "da3-dan-laesehastighed",
+     "lesson": "3:word-fluency",
+     "n": 2,
+     "title": "Ord, jeg kender med det samme",
+     "type": "G3-064",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-spelling-patterns",
+   "path": "spelling-patterns",
+   "subject": "literacy",
+   "slug": "niveautjek-stavning",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "da1-dan-ord",
+     "lesson": "1:spell-picture-words",
+     "n": 6,
+     "title": "Skriv ordet med ordbank og bogstavfelter",
+     "type": "G1-301",
+     "grade": "1"
+    },
+    {
+     "unit": "da1-dan-vokaler",
+     "lesson": "1:first-double-consonants",
+     "n": 5,
+     "title": "Hoppe, sokker og kasse: to ens bogstaver",
+     "type": "G1-806",
+     "grade": "1"
+    },
+    {
+     "unit": "da2-dan-dobbelt",
+     "lesson": "2:spelling-rules",
+     "n": 2,
+     "title": "Kort vokal foran to ens konsonanter",
+     "type": "G2-704",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#kort-vokal-foran-to-forskellige-konsonanter",
+       "n": 3,
+       "title": "Kort vokal foran to forskellige konsonanter",
+       "type": "G2-705"
+      }
+     ],
+     "startAt": {
+      "unit": "da2-dan-dobbelt",
+      "unitSlug": "dobbeltkonsonant-2-klasse",
+      "unitTitle": "Lang og kort vokal, enkelt og dobbelt konsonant",
+      "lesson": "2:short-or-long-vowel",
+      "n": 1,
+      "title": "Lang eller kort vokal? Lyt, og sæt mærke",
+      "grade": "2",
+      "reason": "A child who writes hope or løbbe does not hear yet whether the vowel is long or short. That is lesson 1 of the same unit, which no step asks."
+     }
+    },
+    {
+     "unit": "da2-dan-stumme",
+     "lesson": "2:silent-letters",
+     "n": 3,
+     "title": "Det stumme d: vi skriver det, men hører det ikke",
+     "type": "G2-872",
+     "grade": "2"
+    },
+    {
+     "unit": "da2-dan-lyde",
+     "lesson": "2:short-o-for-aa",
+     "n": 3,
+     "title": "O eller å? Vi hører det samme",
+     "type": "G2-179",
+     "grade": "2"
+    },
+    {
+     "unit": "da3-dan-udsagnsord",
+     "lesson": "3:infinitive-or-present",
+     "n": 2,
+     "title": "Køre eller kører? R eller ikke r",
+     "type": "G3-246",
+     "grade": "3"
+    },
+    {
+     "unit": "da3-dan-stavning",
+     "lesson": "3:words-that-sound-alike",
+     "n": 2,
+     "title": "Samme lyd, to ord: hvilket er det?",
+     "type": "G3-771",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-sentence-writing",
+   "path": "sentence-writing",
+   "subject": "literacy",
+   "slug": "niveautjek-skrive-saetninger",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "da1-dan-saetninger",
+     "lesson": "K:capital-letter",
+     "n": 1,
+     "title": "Sætninger med stort bogstav og punktum",
+     "type": "G1-718",
+     "grade": "1"
+    },
+    {
+     "unit": "da1-dan-skrive",
+     "lesson": "K:spaces-between-words",
+     "n": 1,
+     "title": "Mellemrum mellem ordene",
+     "type": "G1-730",
+     "grade": "1"
+    },
+    {
+     "unit": "da2-dan-saetninger",
+     "lesson": "2:sentence-boundaries",
+     "n": 2,
+     "title": "Stort bogstav og punktum",
+     "type": "G2-274",
+     "grade": "2"
+    },
+    {
+     "unit": "da2-dan-saetninger",
+     "lesson": "2:sentence-types",
+     "n": 3,
+     "title": "Punktum, spørgsmålstegn eller udråbstegn?",
+     "type": "G2-725",
+     "grade": "2"
+    },
+    {
+     "unit": "da2-dan-saetninger",
+     "lesson": "1:joining-words",
+     "n": 7,
+     "title": "Bind sætningerne sammen: og, men, for, så",
+     "type": "G1-594",
+     "grade": "2"
+    },
+    {
+     "unit": "da3-dan-tegn",
+     "lesson": "3:commas-in-lists",
+     "n": 3,
+     "title": "Komma, når vi remser op",
+     "type": "G3-768",
+     "grade": "3"
+    },
+    {
+     "unit": "da3-dan-tegn",
+     "lesson": "3:dialogue-and-description",
+     "n": 7,
+     "title": "Replikker: når personerne taler",
+     "type": "G3-747",
+     "grade": "3"
+    }
+   ],
+   "writing": "placement-sentence-writing"
+  }
+ ],
+ "rulings": {}
+}

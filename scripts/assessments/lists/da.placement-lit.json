@@ -1,0 +1,16 @@
+{
+ "$comment": "Rulings for the placement checks of dansk, 1. to 3. klasse (cards: authored/da.js). The key note of a unit check speaks of ITS cards; these ladders print other cards of the same lesson, so three notes are worded for them.",
+ "checks": {
+  "placement-letters-sounds": {
+   "keyNote": {
+    "G1-710": "Eleven skal selv finde bogstavet. Sig gerne ordet til billedet, men ikke lyden alene.",
+    "G1-183": "Lad eleven sige ordene højt. Ved et blødt d rører tungespidsen ikke ganen."
+   }
+  },
+  "placement-spelling-patterns": {
+   "keyNote": {
+    "G3-771": "I nogle dele af landet lyder ordene ikke ens. Det gør kun opgaven lettere; svaret er det samme."
+   }
+  }
+ }
+}

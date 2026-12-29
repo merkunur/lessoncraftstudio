@@ -1,3 +1,197 @@
 {
- "$comment": "The ladders of the Danish placement checks, easiest step first: \"<path>\": [[\"<unit id>\", \"<lesson key>\", {\"startAt\": n, \"reason\": \"...\"}], ...]; the third part only where the child starts at another lesson than the step's. Paths and page addresses: lib/lang.js placementSlug. A path left out has no placement check."
+ "$comment": "The ladders of the Danish placement checks, easiest step first: \"<path>\": [[\"<unit id>\", \"<lesson key>\", {\"startAt\": n, \"reason\": \"...\"}], ...]; the third part only where the child starts at another lesson than the step's. Paths and page addresses: lib/lang.js placementSlug. A path left out has no placement check.",
+ "letters-sounds": [
+  [
+   "da1-dan-bogstaver-1",
+   "1:letter-sound-intro"
+  ],
+  [
+   "da1-dan-bogstaver-2",
+   "1:letter-sound-intro#n-t-aa-og-b",
+   {
+    "startAt": [
+     "da1-dan-bogstaver-1",
+     "1:letter-sound-intro#m-r-e-og-a"
+    ],
+    "reason": "M, R, E and A have no part in the unit check and so no step. A child who stops at N, T, Å and B has shown S, O, L and I only: it starts at M, R, E and A, the first letters no step has asked."
+   }
+  ],
+  [
+   "da1-dan-bogstaver-2",
+   "1:letter-sound-intro#v-u-f-og-h"
+  ],
+  [
+   "da1-dan-bogstaver-3",
+   "K:letter-identification",
+   {
+    "startAt": [
+     "da1-dan-bogstaver-3",
+     "1:letter-sound-intro#k-og-d"
+    ],
+    "reason": "B, d and p are told apart after K, D, G and P are taught (lessons 1 and 2). A child who stops here starts at K and D, the first letters after V, U, F and H."
+   }
+  ],
+  [
+   "da1-dan-bogstaver-3",
+   "K:alphabet-order",
+   {
+    "startAt": [
+     "da1-dan-bogstaver-3",
+     "1:letter-sound-intro#j-og-oe"
+    ],
+    "reason": "The missing letters of this step are J, Y, Æ and Ø, which lessons 4 and 5 teach and which have no part in the unit check. A child who stops here starts at J and Ø."
+   }
+  ],
+  [
+   "da1-dan-blodt-d",
+   "1:soft-d"
+  ],
+  [
+   "da1-dan-blodt-d",
+   "1:letter-sound-intro#ng-og-nk-seng-ring-og"
+  ]
+ ],
+ "blending-decoding": [
+  [
+   "da1-dan-bogstaver-1",
+   "K:segment-phonemes"
+  ],
+  [
+   "da1-dan-bogstaver-3",
+   "1:word-families-syllable-reading",
+   {
+    "startAt": [
+     "da1-dan-bogstaver-2",
+     "K:cvc-build"
+    ],
+    "reason": "Between this step and the one before stands the lesson that builds words of three sounds; it has no part in the unit check and so no step. A child who cannot read hue and hest starts there."
+   }
+  ],
+  [
+   "da1-dan-ord",
+   "1:word-families-syllable-reading#laes-ord-i-bidder",
+   {
+    "startAt": [
+     "da1-dan-ord",
+     "1:blends-start"
+    ],
+    "reason": "Words with two consonants at the start (lesson 2) come between the short words of the step before and the long words of this one and have no step. A child who stops here starts there."
+   }
+  ],
+  [
+   "da1-dan-saetninger",
+   "1:read-and-follow#passer-det-laes-og-svar"
+  ],
+  [
+   "da1-dan-historier",
+   "1:story-key-details"
+  ],
+  [
+   "da2-dan-laesestrategier",
+   "2:questions-on-and-between-lines"
+  ],
+  [
+   "da3-dan-boger",
+   "3:story-evidence"
+  ]
+ ],
+ "sight-words": [
+  [
+   "da1-dan-bogstaver-2",
+   "1:tricky-words-said-was-of-could#de-hyppige-ord-det-paa-ikke",
+   {
+    "startAt": [
+     "da1-dan-bogstaver-1",
+     "1:tricky-words-said-was-of-could"
+    ],
+    "reason": "The very first words (og, er, en, jeg) have no part in the unit check. A child who stops at the first step starts with them."
+   }
+  ],
+  [
+   "da1-dan-blodt-d",
+   "1:tricky-words-said-was-of-could#de-hyppige-ord-ogsaa-mig-dig",
+   {
+    "startAt": [
+     "da1-dan-bogstaver-3",
+     "1:tricky-words-said-was-of-could#de-hyppige-ord-de-den-her"
+    ],
+    "reason": "The words de, den, her, hvad, hvor and siger come before this step and have no part in the unit check. A child who stops here starts with them."
+   }
+  ],
+  [
+   "da2-dan-lyde",
+   "2:spell-frequent-words"
+  ],
+  [
+   "da3-dan-laesehastighed",
+   "3:word-fluency"
+  ]
+ ],
+ "spelling-patterns": [
+  [
+   "da1-dan-ord",
+   "1:spell-picture-words"
+  ],
+  [
+   "da1-dan-vokaler",
+   "1:first-double-consonants"
+  ],
+  [
+   "da2-dan-dobbelt",
+   "2:spelling-rules",
+   {
+    "startAt": [
+     "da2-dan-dobbelt",
+     "2:short-or-long-vowel"
+    ],
+    "reason": "A child who writes hope or løbbe does not hear yet whether the vowel is long or short. That is lesson 1 of the same unit, which no step asks."
+   }
+  ],
+  [
+   "da2-dan-stumme",
+   "2:silent-letters"
+  ],
+  [
+   "da2-dan-lyde",
+   "2:short-o-for-aa"
+  ],
+  [
+   "da3-dan-udsagnsord",
+   "3:infinitive-or-present"
+  ],
+  [
+   "da3-dan-stavning",
+   "3:words-that-sound-alike"
+  ]
+ ],
+ "sentence-writing": [
+  [
+   "da1-dan-saetninger",
+   "K:capital-letter"
+  ],
+  [
+   "da1-dan-skrive",
+   "K:spaces-between-words"
+  ],
+  [
+   "da2-dan-saetninger",
+   "2:sentence-boundaries"
+  ],
+  [
+   "da2-dan-saetninger",
+   "2:sentence-types"
+  ],
+  [
+   "da2-dan-saetninger",
+   "1:joining-words"
+  ],
+  [
+   "da3-dan-tegn",
+   "3:commas-in-lists"
+  ],
+  [
+   "da3-dan-tegn",
+   "3:dialogue-and-description"
+  ]
+ ]
 }

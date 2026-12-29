@@ -112,7 +112,7 @@ function rubricSection(W, R, ui = uiAll) {
     + '<tr><th>' + esc(ui.tpWrExample) + '</th>' + LV.map(([l]) => '<td class="ex">' + esc(p[l].example) + '</td>').join('') + '</tr>'
     + '<tr><th>' + esc(ui.tpWrNext) + '</th>' + LV.map(([l]) => '<td>' + esc(p.next[l]) + '</td>').join('') + '</tr>'
     + '</tbody></table></div>';
-  return '<section class="newpage"><h2>' + esc(wui(W, 'wrScoreTitle')) + '</h2><p class="lead">' + esc(wui(W, 'tpWrLead')) + '</p>' + (R.teacherNote ? '<p class="lead">' + esc(R.teacherNote) + '</p>' : '') + '<p class="lead tasks">' + esc(fill(ui.tpWrTasks, { a: inQ(shortTask(W.promptA)), b: inQ(shortTask(W.promptB)) })) + '</p>'
+  return '<section class="newpage"><h2>' + esc(wui(W, 'wrScoreTitle')) + '</h2><p class="lead">' + esc(W.lead || wui(W, 'tpWrLead')) + '</p>' + (R.teacherNote ? '<p class="lead">' + esc(R.teacherNote) + '</p>' : '') + '<p class="lead tasks">' + esc(fill(ui.tpWrTasks, { a: inQ(shortTask(W.promptA)), b: inQ(shortTask(W.promptB)) })) + '</p>'
     + R.points.map(point).join('') + '</section>';
 }
 

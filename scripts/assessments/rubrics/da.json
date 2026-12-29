@@ -3305,5 +3305,86 @@
     }
    }
   ]
+ },
+ "placement-sentence-writing": {
+  "type": "G2-737",
+  "level": 2,
+  "taskA": "ude:vinter",
+  "taskB": "ude:sommer",
+  "lines": 5,
+  "grade": "2",
+  "instruction": "Lyt til opgaven. Skriv selv.",
+  "teacherNote": "Dette er skrivedelen af niveautjekket. Giv den til alle, også til elever, der stoppede tidligt: Den er ikke et trin på trappen. Læs opgaven højt. Eleven skriver selv, og du staver ikke ord. En elev, der til daglig skriver på en computer, må også gøre det nu, uden stavekontrol. Har eleven 2 point ved alle tre punkter, kan I begynde med historierne i 2. klasse.",
+  "points": [
+   {
+    "id": "om-opgaven",
+    "name": "Skriver om det, opgaven spørger om",
+    "kind": "content",
+    "label": "Indhold",
+    "notYet": {
+     "shows": "Der står enkelte ord eller noget, der ikke har med opgaven at gøre.",
+     "example": "»sne mor«"
+    },
+    "nearly": {
+     "shows": "Én sætning svarer på opgaven.",
+     "example": "»Jeg kan lide at kælke.«"
+    },
+    "secure": {
+     "shows": "To eller tre sætninger fortæller hver sin ting.",
+     "example": "»Jeg kan lide at kælke. Jeg kælker med min søster. Det går hurtigt!«"
+    },
+    "next": {
+     "notYet": "Forløbet »Skrive egne tekster« (1. klasse), lektion 2, »Skriv en sætning til billedet«.",
+     "nearly": "Forløbet »Skrive egne tekster« (1. klasse), lektion 3, »Skriv om dig selv«.",
+     "secure": "Begynd med forløbet »Skrive en historie« (2. klasse), lektion 1, »Skriv til billedet«."
+    }
+   },
+   {
+    "id": "hele-saetninger",
+    "name": "Skriver hele sætninger",
+    "kind": "conventions",
+    "label": "Sætninger",
+    "notYet": {
+     "shows": "Ordene er ikke sat sammen til en sætning, eller der er ikke mellemrum mellem dem.",
+     "example": "»jegkan likælke«"
+    },
+    "nearly": {
+     "shows": "Mindst én sætning er hel, men der mangler et ord i en anden.",
+     "example": "»Jeg kan lide at bade. Vandet koldt.«"
+    },
+    "secure": {
+     "shows": "Alle sætninger er hele, og man forstår dem med det samme.",
+     "example": "»Vi laver en stor snemand. Den får en gulerod som næse.«"
+    },
+    "next": {
+     "notYet": "Forløbet »Skrive egne tekster« (1. klasse), lektion 1, »Mellemrum mellem ordene«.",
+     "nearly": "Forløbet »Læse sætninger og gøre det, der står« (1. klasse), lektion 8, »Sæt ordene i rækkefølge«.",
+     "secure": "Eleven har ikke brug for at øve det her nu."
+    }
+   },
+   {
+    "id": "stort-og-punktum",
+    "name": "Stort bogstav og punktum",
+    "kind": "conventions",
+    "label": "Tegn",
+    "notYet": {
+     "shows": "Der er hverken stort bogstav først eller punktum til sidst.",
+     "example": "»vi bader«"
+    },
+    "nearly": {
+     "shows": "Nogle sætninger har stort bogstav og punktum, andre har ikke, eller der er kun det ene af de to.",
+     "example": "»Vi bader i søen. vandet er koldt«"
+    },
+    "secure": {
+     "shows": "Hver sætning begynder med stort bogstav og slutter med et tegn.",
+     "example": "»Vi bader i søen. Vandet er koldt!«"
+    },
+    "next": {
+     "notYet": "Forløbet »Læse sætninger og gøre det, der står« (1. klasse), lektion 1, »Sætninger med stort bogstav og punktum«.",
+     "nearly": "Forløbet »Sætninger, tegn og store bogstaver« (2. klasse), lektion 2, »Stort bogstav og punktum«.",
+     "secure": "Eleven har ikke brug for at øve det her nu."
+    }
+   }
+  ]
  }
 }

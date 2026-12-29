@@ -2987,6 +2987,10 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-29 (3): DANISH placement checks of dansk live
+- LIVE 03:25 (ef31c425f): five ladders for 1. to 3. klasse (letters and sounds, from sounds to words and text, frequent words, spelling, writing sentences), forms A and B, 192 new cards. Review 5 must, 23 should, all done. None for børnehaveklassen: nobody places a child of that age by a test. The ladders of mathematics come with its units.
+- New program `scripts/daily/notecheck.js`: each teacher's note beside its main sheet, and the words of the note that are answers on a copy the class gets; in `briefs/UNITS.md` for all writers and reviewers of Sunday. Dansk 3. klasse took eleven seconds.
+
 ## 2026-12-29 (2): the DANISH units of dansk are whole, 0. to 3. klasse
 - LIVE 02:20 (0a331e21b): dansk 3. klasse, 19 units, 128 lessons, 19 checks, three evaluations, 43 substitute lessons. Danish now: 71 units, 468 lessons, 172 substitute lessons. Review 45 must, 55 should, all done; 22 pages opened, text at four widths: 0 findings.
 - Commonest fault again: the note describes another level than the main sheet, and the board words of the opening are answers on the copies. Both stand in `briefs/UNITS.md` 3b; the writer now reads each note beside its main sheet before handing over.

@@ -147,7 +147,7 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Danish (da)
 
-**Not complete. Open: Breadth like English · Curriculum lines · Placement checks · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines · Checklist / curriculum pages · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
@@ -157,7 +157,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 41 of 106 objectives taught or ruled out in 10 frameworks; no units: faelles-maal-matematik, faelles-maal-natur-teknologi, faelles-maal-historie, faelles-maal-kristendomskundskab, faelles-maal-faerdselslaere, faelles-maal-sundhed, faelles-maal-uddannelse-og-job | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 71 of 71 | ✅ |
 | Checks of the year | literacy 12 | ✅ |
-| Placement checks | 0 | ❌ |
+| Placement checks | 5 | ✅ |
 | Sub plans (Vertretung etc.) | literacy 172 | ✅ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: da/faelles-maal-dansk | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.da.md) | ❌ |

@@ -3611,6 +3611,16 @@
     }
    ],
    "why": "The child tells and draws one piece of news of the week: what happened, where, and how it felt."
+  },
+  "K:when-someone-gets-hurt": {
+   "rows": [
+    {
+     "id": "BG.3.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "BG.3.4.1: what to do when a child gets hurt (stop, fetch an adult, cool, plaster) is first aid learned through play.",
+   "review": "lead, 2026-12-29"
   }
  }
 }

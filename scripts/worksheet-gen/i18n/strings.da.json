@@ -7025,5 +7025,418 @@
     "title": "Figurfølger: tegn den næste figur",
     "instruction": "Tegn den næste figur, og tæl.",
     "printTitle": "Figurfølger: tegn den næste figur"
+  },
+  "K-745": {
+    "title": "Skovtur: Vi samler og sorterer",
+    "instruction": "Blad, kogle eller frø? Farv den rigtige ring i hver række.",
+    "printTitle": "Skovtur: Vi samler og sorterer"
+  },
+  "K-962": {
+    "title": "Vores træ året rundt",
+    "instruction": "Ét billede har allerede fået nummer 1. Skriv 2, 3 og 4 i de andre, så året går i den rigtige rækkefølge."
+  },
+  "K-746": {
+    "title": "Hvad må jeg i skoven?",
+    "instruction": "Sæt ring om tommel op eller tommel ned. Sæt til sidst ring om det affald, der skal med hjem."
+  },
+  "K-145": {
+    "title": "Svampe: Kig, og vis en voksen",
+    "instruction": "Lyt. Sæt ring om den svamp, du hører om.",
+    "printTitle": "Svampe: Kig, og vis en voksen"
+  },
+  "K-963": {
+    "title": "Dyrene gør sig klar til vinter",
+    "instruction": "Sover dyret, rejser det væk, eller er det ude hele vinteren? Farv den rigtige ring."
+  },
+  "K-998": {
+    "title": "Forårsbingo i skoven",
+    "instruction": "Se, lyt og føl. Farv ringen under det, du finder."
+  },
+  "K-094": {
+    "title": "Fra koen til køleskabet",
+    "instruction": "Skriv 1, 2, 3 og 4. Sæt så ring om den mad, der er lavet af mælk."
+  },
+  "K-964": {
+    "title": "Vi høster: Hvor voksede maden?",
+    "instruction": "I jorden, lavt over jorden eller på et træ? Farv den rigtige ring i hver række.",
+    "printTitle": "Vi høster: Hvor voksede maden?"
+  },
+  "K-312": {
+    "title": "Fra havnen til middagsbordet",
+    "instruction": "Skriv 1, 2, 3 og 4. Farv så ringen under den mad med fisk, du har smagt."
+  },
+  "K-969": {
+    "title": "Vi dækker bord og smører rugbrød",
+    "instruction": "Lyt. Hvad skal du bruge? Sæt ring om én ting i hver række."
+  },
+  "K-802": {
+    "title": "Allergi: Vi passer på hinanden",
+    "instruction": "Lyt. Hvad må barnet ikke spise? Sæt ring om det.",
+    "printTitle": "Allergi: Vi passer på hinanden"
+  },
+  "K-901": {
+    "title": "Hvordan smitter en forkølelse?",
+    "instruction": "Sådan vasker vi hænder. Skriv 1, 2, 3, 4 og 5. Lyt så: Skal du vaske hænder nu? Sæt ring om en tommel."
+  },
+  "K-968": {
+    "title": "Tandbørstning morgen og aften",
+    "instruction": "Hvad hjælper os, når vi børster tænder? Sæt ring om fire ting."
+  },
+  "K-706": {
+    "title": "Søvn og leg giver kræfter",
+    "instruction": "Bevæger kroppen sig meget, eller hviler den? Farv den rigtige ring."
+  },
+  "K-172": {
+    "title": "Min uge med søvn og bevægelse",
+    "instruction": "Farv månen om morgenen og skoen efter leg. Farv ringen under det ansigt, der passer."
+  },
+  "K-898": {
+    "title": "Lyst, tusmørke og mørkt: Lyset hjælper os",
+    "instruction": "Kommer der lys fra det? Farv den rigtige ring.",
+    "printTitle": "Lyst, tusmørke og mørkt: Lyset hjælper os"
+  },
+  "K-967": {
+    "title": "Skyggeleg med lommelygte",
+    "instruction": "Er skyggen på den rigtige side? Sæt ring om tommel op eller tommel ned."
+  },
+  "K-997": {
+    "title": "Refleksen lyser, når lyset rammer den",
+    "instruction": "Hvad hjælper andre med at se dig i mørke? Sæt ring om tre ting."
+  },
+  "K-097": {
+    "title": "Himlen: solen, jorden, månen og stjernerne",
+    "instruction": "Lyt til gåderne, og sæt ring om billederne. Tegn nederst himlen om dagen og om natten."
+  },
+  "K-690": {
+    "title": "Klæd dig på til vejret",
+    "instruction": "Se på vejret. Hvad bliver hjemme i dag? Sæt ring om det."
+  },
+  "K-688": {
+    "title": "Vindvagten: Hvor meget blæser det?",
+    "instruction": "Vindstille, let vind eller blæser det? Farv den rigtige ring.",
+    "printTitle": "Vindvagten: Hvor meget blæser det?"
+  },
+  "K-689": {
+    "title": "Vi måler regnen",
+    "instruction": "Tæl stregerne. Hvor højt står vandet? Sæt ring om tallet."
+  },
+  "K-747": {
+    "title": "Hvor smelter isen først?",
+    "instruction": "Hvor smelter isterningen først? Skriv 1. Skriv så 2, og skriv 3 dér, hvor den holder længst."
+  },
+  "K-896": {
+    "title": "Forskerens redskaber: lup, vægt og lineal",
+    "instruction": "Hvad finder vi ud af det med? Farv ringen. Sæt nederst ring om det, forskeren brugte.",
+    "printTitle": "Forskerens redskaber: lup, vægt og lineal"
+  },
+  "K-694": {
+    "title": "Skubbe eller trække?",
+    "instruction": "Bliver der skubbet eller trukket? Farv den rigtige ring."
+  },
+  "K-099": {
+    "title": "Glat eller ru? Vi undersøger friktion",
+    "instruction": "Glider skoen let, eller bremser den? Farv først dit gæt og så det, du så.",
+    "printTitle": "Glat eller ru? Vi undersøger friktion"
+  },
+  "K-697": {
+    "title": "Rampen: Ram koppen!",
+    "instruction": "Gæt, og prøv: Hvor mange klodser langt ruller bolden? Farv felterne.",
+    "printTitle": "Rampen: Ram koppen!"
+  },
+  "K-897": {
+    "title": "Hvad trækker magneten i?",
+    "instruction": "Hvilke fire ting sidder fast på magneten? Sæt ring om dem."
+  },
+  "K-974": {
+    "title": "Hvilken båd bærer mest?",
+    "instruction": "Færrest kugler er nummer 1. Skriv 1, 2, 3 og 4."
+  },
+  "K-055": {
+    "title": "Vandtæt eller ej? En regnfrakke til bamsen",
+    "instruction": "Er det vandtæt? Farv den rigtige ring. Hjælp så bamsen: Sæt ring om det, der holder den tør.",
+    "printTitle": "Vandtæt eller ej? En regnfrakke til bamsen"
+  },
+  "K-141": {
+    "title": "Pant eller ej?",
+    "instruction": "Find pantmærket. Er det A, B eller C? Farv den rigtige ring."
+  },
+  "K-976": {
+    "title": "Vi reparerer i stedet for at smide ud",
+    "instruction": "Find den samme ting, når den er lavet. Tegn en streg fra prik til prik."
+  },
+  "K-975": {
+    "title": "Strømdetektiverne",
+    "instruction": "Stikkontakt, batteri eller ingen strøm? Farv den rigtige ring."
+  },
+  "K-151": {
+    "title": "Skrællen bliver til jord",
+    "instruction": "Hvad sker der i glasset? Skriv 1, 2, 3 og 4. Sæt så ring om de tre dyr, der hjælper til."
+  },
+  "K-778": {
+    "title": "Godt for naturen i morgen",
+    "instruction": "Hvad er bedst for naturen? Sæt ring om ét billede i hver række."
+  },
+  "K-702": {
+    "title": "Min spiredagbog",
+    "instruction": "Tegn din plante fire gange. Er den vokset siden sidst? Farv den rigtige ring hver gang."
+  },
+  "K-972": {
+    "title": "Så, vand og høst i højbedet",
+    "instruction": "Hvad kommer først? Skriv 2, 3 og 4 i hver række."
+  },
+  "K-973": {
+    "title": "Smådyr: regnorm, snegl, mariehøne og bænkebider",
+    "instruction": "Hvor mange ben har dyret? Farv den rigtige ring."
+  },
+  "K-996": {
+    "title": "Fra larve til sommerfugl",
+    "instruction": "Æggene er nummer 1. Skriv 2, 3 og 4. Lyt så til spørgsmålene, og sæt ring om billedet."
+  },
+  "K-971": {
+    "title": "Vi er forsigtige med dyrene",
+    "instruction": "Hvad har dyret brug for? Sæt ring om ét billede i hver række."
+  },
+  "K-158": {
+    "title": "Trækfuglene kommer tilbage",
+    "instruction": "Lyt til, hvad fuglen spiser. Bliver den, eller rejser den? Farv ringen."
+  },
+  "K-159": {
+    "title": "Altid en voksen ved vandet",
+    "instruction": "Hvem er klar til at gå om bord i båden? Se godt efter. Sæt ring om ét billede i hver række."
+  },
+  "K-829": {
+    "title": "Vi kigger nøje på sten fra stranden",
+    "instruction": "Lyt til sporet. Hvilken af de tre sten er det? Sæt ring om den."
+  },
+  "K-703": {
+    "title": "Solen varmer",
+    "instruction": "Hvad bliver varmt i solen? Farv først dit gæt og så det, du mærkede."
+  },
+  "K-146": {
+    "title": "Sankt Hans: Vi står langt fra bålet",
+    "instruction": "Hvilke tre ting ligger inden for rebet? Sæt ring om dem.",
+    "printTitle": "Sankt Hans: Vi står langt fra bålet"
+  },
+  "K-750": {
+    "title": "Her er jeg: Det kan jeg godt lide",
+    "instruction": "Farv i hver række ringen under det, du bedst kan lide. Tegn noget andet i det tomme felt.",
+    "printTitle": "Her er jeg: Det kan jeg godt lide"
+  },
+  "K-887": {
+    "title": "Her er min ven: ens og forskellige",
+    "instruction": "Farv én ring til venstre i hver række. Din ven farver én ring til højre.",
+    "printTitle": "Her er min ven: ens og forskellige"
+  },
+  "K-712": {
+    "title": "Vores klasseregler",
+    "instruction": "Følger børnene vores regler? Sæt ring om en tommel."
+  },
+  "K-812": {
+    "title": "Rummene på skolen",
+    "instruction": "Hvor hører tingen til? Tegn en streg til det rigtige rum."
+  },
+  "K-725": {
+    "title": "Hvem møder jeg på skolen?",
+    "instruction": "Lyt til, hvem der er i rækken. Hvad bruger den voksne? Tegn en streg til tingen."
+  },
+  "K-559": {
+    "title": "Hvad sker der i skolen, og hvad sker der i SFO?",
+    "instruction": "I skoletiden, i SFO eller begge steder? Farv den rigtige ring."
+  },
+  "K-709": {
+    "title": "Venlige ord og venlige hænder",
+    "instruction": "Lyt. Er det sagt venligt? Sæt ring om en tommel."
+  },
+  "K-807": {
+    "title": "Når jeg får en ny ven",
+    "instruction": "Hvordan kommer børnene til at lege sammen? Skriv 1, 2, 3 og 4 under billederne."
+  },
+  "K-871": {
+    "title": "Alting har sin plads",
+    "instruction": "Hvor hører tingen hjemme? Tegn en streg til det rigtige sted."
+  },
+  "G1-767": {
+    "title": "Stop ved kantstenen: Hvor går vi over?",
+    "instruction": "Hvad gør de først, når de skal over vejen? Skriv 1, 2, 3 og 4 under billederne.",
+    "printTitle": "Stop ved kantstenen: Hvor går vi over?"
+  },
+  "K-977": {
+    "title": "Vi øver skolevejen",
+    "instruction": "Går de sikkert? Sæt ring om en tommel."
+  },
+  "K-803": {
+    "title": "Sele, autostol og cykelhjelm",
+    "instruction": "Se godt efter. Er det sikkert? Sæt ring om en tommel."
+  },
+  "K-804": {
+    "title": "Hvor er det sikkert at lege?",
+    "instruction": "Se på billederne, og lyt til sætningerne. Er det sikkert? Sæt ring om en tommel."
+  },
+  "K-983": {
+    "title": "Jeg kan min adresse",
+    "instruction": "Et bud begynder ved det laveste nummer på vejen. Skriv 1, 2, 3 og 4."
+  },
+  "K-970": {
+    "title": "1-1-2: Vi ringer efter hjælp",
+    "instruction": "Har vi brug for 1-1-2, eller kan vi klare det sammen? Farv den rigtige ring.",
+    "printTitle": "1-1-2: Vi ringer efter hjælp"
+  },
+  "K-708": {
+    "title": "Når følelserne bliver store",
+    "instruction": "Hvad sker der først? Skriv 1, 2, 3 og 4 under billederne."
+  },
+  "K-873": {
+    "title": "To venner og ét legetøj",
+    "instruction": "To børn vil have det samme. Hvad hjælper? Sæt ring om fire billeder."
+  },
+  "K-301": {
+    "title": "Med vilje eller et uheld? Bagefter gør vi det godt igen",
+    "instruction": "Se på de seks billeder. Et uheld eller med vilje? Sæt ring om det rigtige ansigt.",
+    "printTitle": "Med vilje eller et uheld? Bagefter gør vi det godt igen"
+  },
+  "K-710": {
+    "title": "Jeg spørger først: Jeg bestemmer over min krop",
+    "instruction": "Hvordan kan man hilse uden at røre hinanden? Sæt ring om tre billeder.",
+    "printTitle": "Jeg spørger først: Jeg bestemmer over min krop"
+  },
+  "K-808": {
+    "title": "Sig stop, hjælp, og sig det til en voksen",
+    "instruction": "Hvad sker der først, og hvad sker der så? Skriv 1, 2, 3 og 4 under billederne."
+  },
+  "K-707": {
+    "title": "Voksne, jeg kan gå til",
+    "instruction": "Tegn voksne, du er tryg ved, i fingrene. Farv én ring i rækken nederst."
+  },
+  "K-714": {
+    "title": "Familier er forskellige",
+    "instruction": "Hvor mange mennesker bor her? Tæl, og sæt ring om det rigtige tal."
+  },
+  "K-978": {
+    "title": "Sådan gør vi hjemme hos os",
+    "instruction": "Lyt til gåden. Hvad gør familien? Sæt ring om billedet. Tegn noget, du godt kan lide at gøre."
+  },
+  "K-716": {
+    "title": "Før og nu",
+    "instruction": "Er tingen fra før eller fra nu? Farv den rigtige ring."
+  },
+  "K-105": {
+    "title": "Her, da bedsteforældrene var små",
+    "instruction": "Hvilket billede viser det samme i dag? Tegn en streg fra det gamle til det nye."
+  },
+  "K-471": {
+    "title": "Fra baby til gammel: et menneskeliv",
+    "instruction": "Skriv 1 ved den yngste og 5 ved den ældste. Der mangler en. Tegn ham eller hende i det tomme felt.",
+    "printTitle": "Fra baby til gammel: et menneskeliv"
+  },
+  "K-216": {
+    "title": "En baby i maven",
+    "instruction": "Hvem bliver født hos hvem? Tegn en streg fra den store til den lille."
+  },
+  "K-965": {
+    "title": "Fester i vores familier",
+    "instruction": "Lyt til festens navn. Hvilket billede hører til den? Sæt ring om det."
+  },
+  "K-785": {
+    "title": "Store spørgsmål: Hvad tænker du?",
+    "instruction": "Lyt til spørgsmålene. Tegn, hvad du tænker, og hvad en ven tænker.",
+    "printTitle": "Store spørgsmål: Hvad tænker du?"
+  },
+  "K-790": {
+    "title": "Ét spørgsmål, mange svar",
+    "instruction": "Farv én ring til venstre i hver række. Din ven farver én ring til højre."
+  },
+  "K-791": {
+    "title": "Sange fra hele verden: vores sangkort",
+    "instruction": "Hvad kommer så? Sæt ring om det. Lyt til sangen. Farv én ring i række 3 og 4.",
+    "printTitle": "Sange fra hele verden: vores sangkort"
+  },
+  "K-156": {
+    "title": "Dannebrog: det rød-hvide flag",
+    "instruction": "Hvilke flag er ens? Tegn en streg mellem dem.",
+    "printTitle": "Dannebrog: det rød-hvide flag"
+  },
+  "K-751": {
+    "title": "Alle børn har rettigheder",
+    "instruction": "Hvilket billede viser en ret, alle børn har? Sæt ring om ét i hver række."
+  },
+  "K-142": {
+    "title": "Børnerettighedsdagen den 20. november",
+    "instruction": "Hvad er vigtigst for dig? Farv én ring i hver række."
+  },
+  "K-966": {
+    "title": "Børnemøde: Vi stemmer",
+    "instruction": "Tæl prikkerne i alle tre rækker. Hvad fik flest stemmer? Sæt ring om det.",
+    "printTitle": "Børnemøde: Vi stemmer"
+  },
+  "K-721": {
+    "title": "Hvad er retfærdigt?",
+    "instruction": "Del kiksene, så alle får lige mange. Tegn dem på tallerkenerne."
+  },
+  "K-103": {
+    "title": "Alle må være Lucia",
+    "instruction": "Farv én ring til venstre i hver række. Din ven farver én ring til højre."
+  },
+  "K-786": {
+    "title": "At hjælpe: Hvem har brug for hvad?",
+    "instruction": "Hvad har de hver især brug for? Tegn en streg til den rigtige hjælp.",
+    "printTitle": "At hjælpe: Hvem har brug for hvad?"
+  },
+  "K-854": {
+    "title": "Ubehageligt på skærmen? Vis det til en voksen",
+    "instruction": "Hvad sker først, og hvad sker så? Skriv 1, 2, 3 og 4.",
+    "printTitle": "Ubehageligt på skærmen? Vis det til en voksen"
+  },
+  "G2-687": {
+    "title": "Arbejde, hvor vi bor",
+    "instruction": "Lyt til gåden. Hvem er det? Sæt ring om den rigtige."
+  },
+  "K-723": {
+    "title": "Find vej i kvarteret",
+    "instruction": "Gå med fingeren hen ad vejen. Hvor er du nu? Sæt ring om stedet."
+  },
+  "K-777": {
+    "title": "I byen eller på landet?",
+    "instruction": "Ser man det mest i byen, mest på landet eller begge steder? Farv den rigtige ring."
+  },
+  "K-888": {
+    "title": "Vi leger bager",
+    "instruction": "Hvad koster det? Se på prisen, og sæt ring om de rigtige mønter."
+  },
+  "K-705": {
+    "title": "Det kan jeg!",
+    "instruction": "Kan du det selv, med hjælp, eller øver du dig? Farv én ring i hver række."
+  },
+  "K-870": {
+    "title": "Jeg prøver en gang til",
+    "instruction": "Skriv 1, 2, 3 og 4 i hver række. Tegn noget, du ikke kan endnu."
+  },
+  "K-589": {
+    "title": "Jeg glæder mig, og jeg tænker på …",
+    "instruction": "Hvad glæder du dig til? Hvad tænker du på? Farv én ring i hver række. Tegn dit spørgsmål."
+  },
+  "K-590": {
+    "title": "Tak for et godt år i 0. klasse",
+    "instruction": "Lyt. Tegn to minder og en, du vil sige tak til. Billedet i hjørnet hjælper dig."
+  },
+  "K-605": {
+    "title": "Bevægelsesbånd: Jeg vælger, hvordan jeg bevæger mig",
+    "instruction": "Prøv de fire bevægelser. Farv ringen under det hjerte, der passer. Farv ringen ved stjernen ud for det, du bedst kan lide."
+  },
+  "K-200": {
+    "title": "Når nogen slår sig på skolen",
+    "instruction": "Hvad sker først? Skriv 1, 2, 3 og 4. Tegn så en streg fra det, der gør ondt, til det, der hjælper."
+  },
+  "K-178": {
+    "title": "Fastelavn: Vi slår katten af tønden",
+    "instruction": "Hvad sker først? Skriv 1, 2, 3 og 4. Hvad hører til fastelavn? Sæt ring om tre billeder.",
+    "printTitle": "Fastelavn: Vi slår katten af tønden"
+  },
+  "K-179": {
+    "title": "Vi er forskellige og lige gode",
+    "instruction": "Hvad kan barnet lide? Lyt, og sæt ring om det. Tegn dig selv og noget, du kan lide."
+  },
+  "K-177": {
+    "title": "Når jeg bliver stor",
+    "instruction": "Hvilke job kan du lide? Farv alle de ringe, du vil. Tegn dig selv på arbejde, og fortæl."
   }
 }

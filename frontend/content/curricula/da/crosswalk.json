@@ -18946,6 +18946,21 @@
    ],
    "by": "authored"
   },
+  "K:fastelavn": {
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K4",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
   "K:food-from-around-the-world": {
    "rows": [
     {
@@ -19223,6 +19238,21 @@
      "id": "DPL.1.M1",
      "rel": "prepares",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:different-and-equally-good": {
+   "rows": [
+    {
+     "id": "SSF.3.K2",
+     "rel": "teaches",
+     "grade": "0-3"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
     }
    ],
    "by": "authored"
@@ -19563,6 +19593,16 @@
      "id": "DPL.6.1",
      "rel": "prepares",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:when-i-grow-up": {
+   "rows": [
+    {
+     "id": "UJ.3.K1",
+     "rel": "teaches",
+     "grade": "0-3"
     }
    ],
    "by": "authored"
@@ -23112,6 +23152,16 @@
    ],
    "by": "authored"
   },
+  "K:choose-how-i-move": {
+   "rows": [
+    {
+     "id": "BH.0.K5",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
   "P:movement-course": {
    "rows": [
     {
@@ -23275,6 +23325,16 @@
      "id": "DPL.2.6",
      "rel": "prepares",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:when-someone-gets-hurt": {
+   "rows": [
+    {
+     "id": "FAE.3.K2",
+     "rel": "teaches",
+     "grade": "0-3"
     }
    ],
    "by": "authored"

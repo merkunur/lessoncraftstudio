@@ -718,19 +718,53 @@
   "3:logic-grids": [
    "2:logic-grid"
   ],
-  "1:vowel-letter-two-sounds": ["1:long-or-short-vowel"],
-  "1:soft-d": ["1:letter-sound-intro"],
-  "1:danish-tens-names": ["1:tens-and-ones"],
-  "1:danish-ones-first": ["1:danish-tens-names"],
-  "2:number-dictation-danish": ["1:danish-ones-first"],
-  "2:kroner-and-50-oere": ["2:price-with-a-comma"],
-  "3:use-a-calculator": ["3:estimate-by-rounding"],
-  "3:figure-sequences": ["3:arithmetic-patterns"],
-  "2:present-tense-r": ["2:verb-forms"],
-  "3:infinitive-or-present": ["2:present-tense-r"],
-  "3:ending-ende-or-ene": ["3:plural-nouns"],
+  "1:vowel-letter-two-sounds": [
+   "1:long-or-short-vowel"
+  ],
+  "1:soft-d": [
+   "1:letter-sound-intro"
+  ],
+  "1:danish-tens-names": [
+   "1:tens-and-ones"
+  ],
+  "1:danish-ones-first": [
+   "1:danish-tens-names"
+  ],
+  "2:number-dictation-danish": [
+   "1:danish-ones-first"
+  ],
+  "2:kroner-and-50-oere": [
+   "2:price-with-a-comma"
+  ],
+  "3:use-a-calculator": [
+   "3:estimate-by-rounding"
+  ],
+  "3:figure-sequences": [
+   "3:arithmetic-patterns"
+  ],
+  "2:present-tense-r": [
+   "2:verb-forms"
+  ],
+  "3:infinitive-or-present": [
+   "2:present-tense-r"
+  ],
+  "3:ending-ende-or-ene": [
+   "3:plural-nouns"
+  ],
   "3:latin-square-sudoku": [
    "1:picture-sudoku"
+  ],
+  "K:choose-how-i-move": [
+   "K:sleep-and-move-week"
+  ],
+  "K:when-someone-gets-hurt": [
+   "K:emergency-112"
+  ],
+  "K:different-and-equally-good": [
+   "K:fair-for-everyone"
+  ],
+  "K:when-i-grow-up": [
+   "K:community-helpers"
   ]
  }
 }

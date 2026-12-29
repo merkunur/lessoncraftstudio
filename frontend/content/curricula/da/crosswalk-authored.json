@@ -20803,6 +20803,64 @@
    ],
    "why": "In »Figurfølger: hvordan ser den næste figur ud?« (3. klasse) the pupil finds patterns, uses the equals sign and the rules of calculating (guiding area Algebra). In »Figurfølger: hvordan ser den næste figur ud?« (3. klasse) the pupil finds a rule, gives a reason and judges whether an answer can be right (guiding area Ræsonnement og tankegang).",
    "review": "da-math-23"
+  },
+  "K:choose-how-i-move": {
+   "rows": [
+    {
+     "id": "BH.0.K5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Bevægelsesbånd: Jeg vælger, hvordan jeg bevæger mig« (0. klasse) the child finds ways to move during the day (guiding area Fysisk aktivitet).",
+   "review": "da-world-k"
+  },
+  "K:when-someone-gets-hurt": {
+   "rows": [
+    {
+     "id": "FAE.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Når nogen slår sig på skolen« (0. klasse) the pupil practises simple first aid (guiding area Førstehjælp).",
+   "review": "da-world-k"
+  },
+  "K:different-and-equally-good": {
+   "rows": [
+    {
+     "id": "SSF.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Vi er forskellige og lige gode« (0. klasse) the pupil questions a norm or an ideal (guiding area Normer og idealer). In »Vi er forskellige og lige gode« (0. klasse) the child tells about itself and what it can (guiding area Selvopfattelse).",
+   "review": "da-world-k"
+  },
+  "K:fastelavn": {
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.K4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Fastelavn: Vi slår katten af tønden« (0. klasse) the child listens and tells in a talk (guiding area Samtale). In »Fastelavn: Vi slår katten af tønden« (0. klasse) the child sings, listens or looks and tells about it (guiding area Oplevelse).",
+   "review": "da-world-k"
+  },
+  "K:when-i-grow-up": {
+   "rows": [
+    {
+     "id": "UJ.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Når jeg bliver stor« (0. klasse) the pupil sets a small goal (guiding area Mine mål).",
+   "review": "da-world-k"
   }
  }
 }

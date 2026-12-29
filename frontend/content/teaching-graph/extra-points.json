@@ -13227,6 +13227,41 @@
    "strand": "Operations & Algebraic Thinking",
    "code": "READINESS:figure-sequences",
    "skill": "Continue a sequence of growing figures, count the parts and say the rule"
+  },
+  {
+   "tp": "K:choose-how-i-move",
+   "grade": "K",
+   "strand": "Health",
+   "code": "READINESS:choose-how-i-move",
+   "skill": "Try different movements, feel what they do to the heart and the breath, and choose and invent a movement of one's own"
+  },
+  {
+   "tp": "K:when-someone-gets-hurt",
+   "grade": "K",
+   "strand": "Social Studies / Safety",
+   "code": "READINESS:when-someone-gets-hurt",
+   "skill": "Know what to do when somebody gets hurt at school: stay with the child, call an adult, tell what happened and where it hurts"
+  },
+  {
+   "tp": "K:fastelavn",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:fastelavn",
+   "skill": "Tell in order what happens when the class knocks the barrel at fastelavn, know what belongs to the custom, and draw a costume"
+  },
+  {
+   "tp": "K:different-and-equally-good",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:different-and-equally-good",
+   "skill": "Notice what is the same and what is different about oneself and others and know that everybody is worth the same and can join in"
+  },
+  {
+   "tp": "K:when-i-grow-up",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:when-i-grow-up",
+   "skill": "Choose jobs one finds interesting, draw oneself at work and tell what one would like to be and why"
   }
  ]
 }

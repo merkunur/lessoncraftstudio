@@ -10957,15 +10957,16 @@
     "signedExclusive": true
    },
    {
-    "id": "tyr-roedt",
+    "id": "tyr-far",
     "noun": "bull",
     "form": "sg",
-    "text": "En {gap} bliver vred, når den ser rødt.",
+    "text": "En {gap} er far til en lille kalv.",
     "fits": [
      "bull"
     ],
     "foil": "horse",
-    "predicateKind": "verb",
+    "predicateKind": "copula",
+    "exclusiveWhy": "the father of a calf is a bull (2026-12-29: a bull does not see red, the old sentence was false)",
     "pic": {
      "theme": "farm animals",
      "noun": "bull"

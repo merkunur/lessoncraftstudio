@@ -93,6 +93,7 @@
    "points": [
     {
      "point": "K:number-bonds-k",
+     "id": "separo-el-5-y-el-6",
      "types": [
       "K-273",
       "K-414"
@@ -102,6 +103,7 @@
     },
     {
      "point": "K:number-bonds-k",
+     "id": "separo-el-7-y-el-8",
      "types": [
       "K-415",
       "K-416"
@@ -111,6 +113,7 @@
     },
     {
      "point": "K:number-bonds-k",
+     "id": "el-9-encuentro-todas-las-maneras",
      "types": [
       "K-417",
       "K-638"
@@ -129,6 +132,7 @@
     },
     {
      "point": "1:make-10",
+     "id": "cuantos-estan-escondidos",
      "types": [
       "K-457"
      ],
@@ -183,6 +187,7 @@
     },
     {
      "point": "1:add-within-10-models",
+     "id": "sumas-con-domino-y-con-dibujos",
      "types": [
       "G1-110",
       "G1-102"
@@ -192,6 +197,7 @@
     },
     {
      "point": "1:count-on-back-hops",
+     "id": "salto-adelante-y-salto-atras-en",
      "types": [
       "G1-118",
       "G1-119"
@@ -201,6 +207,7 @@
     },
     {
      "point": "1:add-within-10-models",
+     "id": "el-cero-en-las-sumas-y",
      "types": [
       "G1-673"
      ],
@@ -256,6 +263,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "sumo-o-resto",
      "types": [
       "G1-238",
       "G1-239"
@@ -265,6 +273,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "dibujo-el-problema-y-lo-resuelvo",
      "types": [
       "K-642",
       "K-643"
@@ -274,6 +283,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "escojo-la-operacion-e-invento-un",
      "types": [
       "G1-512",
       "G1-513"
@@ -304,6 +314,7 @@
     },
     {
      "point": "2:calendar",
+     "id": "el-calendario-del-mes-siete-dias",
      "types": [
       "G2-298",
       "G2-312"
@@ -313,6 +324,7 @@
     },
     {
      "point": "2:calendar",
+     "id": "la-fecha-de-hoy",
      "types": [
       "G1-526"
      ],
@@ -321,6 +333,7 @@
     },
     {
      "point": "1:days-months-seasons",
+     "id": "nuestro-horario-de-la-semana",
      "types": [
       "G1-527"
      ],
@@ -337,6 +350,7 @@
     },
     {
      "point": "1:time-read",
+     "id": "que-hora-es-cuando-mi-dia",
      "types": [
       "G1-913"
      ],
@@ -357,6 +371,7 @@
    "points": [
     {
      "point": "2:bundle-ten-ones",
+     "id": "diez-unidades-hacen-una-decena",
      "types": [
       "G2-206"
      ],
@@ -373,6 +388,7 @@
     },
     {
      "point": "K:teen-numbers",
+     "id": "lleno-dos-marcos-de-diez",
      "types": [
       "K-448",
       "K-637"
@@ -391,6 +407,7 @@
     },
     {
      "point": "1:number-line-placement",
+     "id": "la-recta-numerica-del-0-al",
      "types": [
       "G1-275"
      ],
@@ -399,6 +416,7 @@
     },
     {
      "point": "K:count-forward-missing",
+     "id": "cuento-desde-cualquier-numero",
      "types": [
       "K-632"
      ],
@@ -416,6 +434,7 @@
     },
     {
      "point": "1:ordinal-numbers",
+     "id": "en-la-fila-cuantos-hay-antes",
      "types": [
       "G1-905"
      ],
@@ -451,6 +470,7 @@
     },
     {
      "point": "1:shape-attributes",
+     "id": "escribo-los-nombres-de-las-figuras",
      "types": [
       "G1-382"
      ],
@@ -537,6 +557,7 @@
     },
     {
      "point": "1:fluency-within-20",
+     "id": "como-calculas-7-8-comparo-estrategias",
      "types": [
       "G1-674"
      ],
@@ -545,6 +566,7 @@
     },
     {
      "point": "1:fact-families",
+     "id": "cambio-el-orden-3-9-y",
      "types": [
       "G1-562"
      ],
@@ -570,6 +592,7 @@
     },
     {
      "point": "1:fluency-within-20",
+     "id": "practico-las-sumas-hasta-20",
      "types": [
       "G1-216",
       "G1-561"
@@ -591,6 +614,7 @@
    "points": [
     {
      "point": "1:fluency-within-20",
+     "id": "resto-pasando-por-el-10",
      "types": [
       "G1-556"
      ],
@@ -599,6 +623,7 @@
     },
     {
      "point": "1:fact-families",
+     "id": "pienso-en-la-suma-para-restar",
      "types": [
       "G1-566"
      ],
@@ -607,6 +632,7 @@
     },
     {
      "point": "1:count-on-back-hops",
+     "id": "la-diferencia-cuento-del-8-al",
      "types": [
       "G1-677"
      ],
@@ -615,6 +641,7 @@
     },
     {
      "point": "1:doubles-halves",
+     "id": "la-mitad-reparto-12-entre-dos",
      "types": [
       "G1-288",
       "G1-297"
@@ -624,6 +651,7 @@
     },
     {
      "point": "1:fact-families",
+     "id": "familias-de-operaciones-hasta-20",
      "types": [
       "G1-220",
       "G1-222"
@@ -633,6 +661,7 @@
     },
     {
      "point": "1:missing-number-equations",
+     "id": "encuentro-el-numero-que-falta-hasta",
      "types": [
       "G1-215"
      ],
@@ -641,6 +670,7 @@
     },
     {
      "point": "1:fluency-within-20",
+     "id": "practico-las-restas-hasta-20",
      "types": [
       "G1-217",
       "G1-428"
@@ -679,6 +709,7 @@
     },
     {
      "point": "1:picture-graphs-sort-count",
+     "id": "cual-tiene-mas-cuantos-mas",
      "types": [
       "G1-142"
      ],
@@ -687,6 +718,7 @@
     },
     {
      "point": "1:picture-graphs-sort-count",
+     "id": "cuento-y-hago-mi-grafica-de",
      "types": [
       "G1-482"
      ],
@@ -707,6 +739,7 @@
    "points": [
     {
      "point": "1:word-problems",
+     "id": "que-parte-falta",
      "types": [
       "G1-567"
      ],
@@ -715,6 +748,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "que-paso-cuantos-habia-antes",
      "types": [
       "G1-568",
       "G1-569"
@@ -724,6 +758,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "cuantos-mas-problemas-de-comparar",
      "types": [
       "G1-511"
      ],
@@ -740,6 +775,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "escribo-la-pregunta-dibujo-y-contesto",
      "types": [
       "G1-571",
       "G1-572"
@@ -749,6 +785,7 @@
     },
     {
      "point": "1:add-three-addends",
+     "id": "problemas-con-tres-numeros",
      "types": [
       "G1-570"
      ],
@@ -793,6 +830,7 @@
     },
     {
      "point": "1:measure-length-units",
+     "id": "cuartas-pies-y-pasos-primero-estimo",
      "types": [
       "G1-675"
      ],
@@ -801,6 +839,7 @@
     },
     {
      "point": "1:measure-length-units",
+     "id": "mido-sin-dejar-huecos",
      "types": [
       "G1-139",
       "G1-574"
@@ -855,6 +894,7 @@
     },
     {
      "point": "1:coins",
+     "id": "que-monedero-tiene-mas-dinero",
      "types": [
       "G1-232"
      ],
@@ -863,6 +903,7 @@
     },
     {
      "point": "1:coins",
+     "id": "vale-lo-mismo-cambio-monedas",
      "types": [
       "G1-921"
      ],
@@ -879,6 +920,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "la-kermes-de-la-escuela-compro",
      "types": [
       "G1-671"
      ],
@@ -908,6 +950,7 @@
     },
     {
      "point": "1:tens-and-ones",
+     "id": "cuento-por-decenas-10-20-30",
      "types": [
       "G1-563"
      ],
@@ -916,6 +959,7 @@
     },
     {
      "point": "1:tens-and-ones",
+     "id": "hago-paquetes-de-diez",
      "types": [
       "G1-904"
      ],
@@ -924,6 +968,7 @@
     },
     {
      "point": "1:tens-and-ones",
+     "id": "decenas-y-unidades",
      "types": [
       "G1-120",
       "G1-121"
@@ -933,6 +978,7 @@
     },
     {
      "point": "1:number-words",
+     "id": "treinta-cuarenta-cincuenta-con-letra",
      "types": [
       "G1-224",
       "G1-226"
@@ -991,6 +1037,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "sumo-y-resto-unidades",
      "types": [
       "G1-559"
      ],
@@ -1007,6 +1054,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "sumo-9-mas-10-menos-1",
      "types": [
       "G1-906"
      ],
@@ -1015,6 +1063,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "resto-de-una-decena-completa-50",
      "types": [
       "G1-907"
      ],
@@ -1043,6 +1092,7 @@
     },
     {
      "point": "1:hundreds-chart",
+     "id": "el-cuadro-del-91-al-120",
      "types": [
       "G1-434"
      ],
@@ -1051,6 +1101,7 @@
     },
     {
      "point": "1:skip-counting",
+     "id": "la-recta-del-0-al-120",
      "types": [
       "G1-281"
      ],

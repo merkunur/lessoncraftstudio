@@ -49,9 +49,11 @@
     },
     {
      "point": "2:number-dictation-danish",
-     "needs": "da-math-3",
      "title": "Taldiktat: hør tallet, skriv tallet",
-     "line": "MAT.3.K2 MAT.3.K1"
+     "line": "MAT.3.K2 MAT.3.K1",
+     "types": [
+      "G2-201"
+     ]
     },
     {
      "point": "2:hundreds-chart-moves",
@@ -637,6 +639,81 @@
    ]
   },
   {
+   "id": "da2-mat-tal-1000",
+   "slug": "trecifrede-tal-2-klasse",
+   "title": "Hundreder: tal til 1.000",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Trecifrede tal i 2. klasse: Tal til 1.000 | Matematikforløb",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne bygger trecifrede tal af hundreder, tiere og enere, læser dem højt og stiller dem på række.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:read-build-3-digit",
+     "types": [
+      "G2-222",
+      "G2-227"
+     ],
+     "title": "Læs klodserne: hundreder, tiere og enere",
+     "line": "MAT.3.K2 MAT.3.O1 MAT.3.K1"
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "id": "positionsskema-hvor-hoerer-cifferet-til",
+     "types": [
+      "G2-402",
+      "G2-224"
+     ],
+     "title": "Positionsskema: hvor hører cifferet til?",
+     "line": "MAT.3.K2 MAT.3.O1 MAT.3.K1"
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "id": "hvor-mange-tiere-er-der-i",
+     "types": [
+      "G2-403"
+     ],
+     "title": "Hvor mange tiere er der i 240?",
+     "line": "MAT.3.K2 MAT.3.O1"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-223",
+      "G2-401"
+     ],
+     "title": "Del tallet op: 347 = 300 + 40 + 7",
+     "line": "MAT.3.K2 MAT.3.O1"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "id": "cifferdetektiv-hvad-er-cifferet-vaerd",
+     "types": [
+      "G2-225"
+     ],
+     "title": "Cifferdetektiv: hvad er cifferet værd?",
+     "line": "MAT.3.K2 MAT.3.O1 MAT.3.K1"
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-219",
+      "G2-220"
+     ],
+     "title": "Stil trecifrede tal på række",
+     "line": "MAT.3.K2 MAT.3.O1"
+    },
+    {
+     "point": "2:hundred-more-less",
+     "types": [
+      "G2-226"
+     ],
+     "title": "100 mere, 100 mindre",
+     "line": "MAT.3.K2 MAT.3.O1"
+    }
+   ]
+  },
+  {
    "id": "da2-mat-maaling",
    "slug": "maal-laengde-vaegt-og-rumfang-2-klasse",
    "title": "Anslå og mål: længde, vægt og rumfang",
@@ -755,9 +832,11 @@
     },
     {
      "point": "2:kroner-and-50-oere",
-     "needs": "da-math-4",
      "title": "To 50-ører er en krone",
-     "line": "MAT.3.K1 MAT.3.K2"
+     "line": "MAT.3.K1 MAT.3.K2",
+     "types": [
+      "G2-200"
+     ]
     },
     {
      "point": "2:shopping-money",
@@ -767,81 +846,6 @@
      ],
      "title": "Hvor meget dyrere er det?",
      "line": "MAT.3.K1 MAT.3.K2 MAT.3.O2"
-    }
-   ]
-  },
-  {
-   "id": "da2-mat-tal-1000",
-   "slug": "trecifrede-tal-2-klasse",
-   "title": "Hundreder: tal til 1.000",
-   "grade": "2",
-   "subject": "math",
-   "metaTitle": "Trecifrede tal i 2. klasse: Tal til 1.000 | Matematikforløb",
-   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne bygger trecifrede tal af hundreder, tiere og enere, læser dem højt og stiller dem på række.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "2:read-build-3-digit",
-     "types": [
-      "G2-222",
-      "G2-227"
-     ],
-     "title": "Læs klodserne: hundreder, tiere og enere",
-     "line": "MAT.3.K2 MAT.3.O1 MAT.3.K1"
-    },
-    {
-     "point": "2:read-build-3-digit",
-     "id": "positionsskema-hvor-hoerer-cifferet-til",
-     "types": [
-      "G2-402",
-      "G2-224"
-     ],
-     "title": "Positionsskema: hvor hører cifferet til?",
-     "line": "MAT.3.K2 MAT.3.O1 MAT.3.K1"
-    },
-    {
-     "point": "2:read-build-3-digit",
-     "id": "hvor-mange-tiere-er-der-i",
-     "types": [
-      "G2-403"
-     ],
-     "title": "Hvor mange tiere er der i 240?",
-     "line": "MAT.3.K2 MAT.3.O1"
-    },
-    {
-     "point": "2:expanded-form-digit-value",
-     "types": [
-      "G2-223",
-      "G2-401"
-     ],
-     "title": "Del tallet op: 347 = 300 + 40 + 7",
-     "line": "MAT.3.K2 MAT.3.O1"
-    },
-    {
-     "point": "2:expanded-form-digit-value",
-     "id": "cifferdetektiv-hvad-er-cifferet-vaerd",
-     "types": [
-      "G2-225"
-     ],
-     "title": "Cifferdetektiv: hvad er cifferet værd?",
-     "line": "MAT.3.K2 MAT.3.O1 MAT.3.K1"
-    },
-    {
-     "point": "2:compare-order-3-digit",
-     "types": [
-      "G2-219",
-      "G2-220"
-     ],
-     "title": "Stil trecifrede tal på række",
-     "line": "MAT.3.K2 MAT.3.O1"
-    },
-    {
-     "point": "2:hundred-more-less",
-     "types": [
-      "G2-226"
-     ],
-     "title": "100 mere, 100 mindre",
-     "line": "MAT.3.K2 MAT.3.O1"
     }
    ]
   },

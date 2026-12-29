@@ -4166,5 +4166,70 @@
     }
    }
   ]
+ },
+ "dak-taenk-kig-og-find": {
+  "type": "K-768",
+  "level": 2,
+  "taskA": "klud",
+  "taskB": "kasse",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Kig godt på de fem ting. Luk øjnene. Hvad er væk?",
+  "childNote": "Man må gerne kigge længe, før øjnene bliver lukket.",
+  "teacherNote": "Læg fem kendte ting på en bakke og et viskestykke ved siden af. I A er det en nøgle, en ske, en kogle, en bold og en sok, i B en kam, en kop, en sten, en klods og en vante. Sig navnene sammen. Dæk til, tag én ting væk i smug, og løft klædet. Leg det tre gange med hvert barn, og læg tingen tilbage hver gang. Først til sidst bytter du også om på pladserne.",
+  "ui": {
+   "observeLine": "Del {part}: en huskeleg. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet leger huskeleg",
+   "tpObsPart": "En huskeleg"
+  },
+  "points": [
+   {
+    "id": "kigge",
+    "name": "Kigger alle tingene igennem",
+    "kind": "content",
+    "label": "Se efter",
+    "notYet": {
+     "shows": "Blikket bliver hængende ved én ting, eller øjnene lukker sig med det samme.",
+     "example": "»Bolden! Nu er jeg klar.«"
+    },
+    "nearly": {
+     "shows": "Barnet ser på dem alle sammen, når du peger.",
+     "example": "»Nøgle, ske … og hvad er det?« »En kogle.«"
+    },
+    "secure": {
+     "shows": "Barnet tager dem en ad gangen, fra den ene ende til den anden.",
+     "example": "Det hvisker navnene for sig selv."
+    },
+    "next": {
+     "notYet": "Begynd med tre ting, og sig navnene to gange: lektion 4, »Hvad er væk? Huskeleg«.",
+     "nearly": "Aftal, hvor øjnene skal begynde, og hvilken vej de går: lektion 2, »Find fejlene i billedet«.",
+     "secure": "Læg en ting til, eller lad barnet selv lægge tingene frem for en ven."
+    }
+   },
+   {
+    "id": "huske",
+    "name": "Siger, hvad der er væk",
+    "kind": "conventions",
+    "label": "Huske",
+    "notYet": {
+     "shows": "Barnet siger noget, som stadig ligger der.",
+     "example": "»Skeen!« Den ligger lige foran det."
+    },
+    "nearly": {
+     "shows": "Barnet finder det, når I siger navnene igen sammen.",
+     "example": "»Nøgle, ske, bold, sok … koglen!«"
+    },
+    "secure": {
+     "shows": "Barnet siger det selv, også når tingene har byttet plads.",
+     "example": "»Det er skeen. Den lå der, hvor sokken er nu.«"
+    },
+    "next": {
+     "notYet": "Gem noget stort i rummet, og lad børnene finde ud af hvad: lektion 4, »Hvad er væk? Huskeleg«.",
+     "nearly": "Lad barnet røre ved hver ting, mens I siger navnene.",
+     "secure": "Barnet leder efter to, der er helt ens, i en stor bunke: lektion 1, »Ens eller forskellig?«."
+    }
+   }
+  ]
  }
 }

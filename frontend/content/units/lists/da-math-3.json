@@ -143,7 +143,7 @@
      "types": [
       "G2-256"
      ],
-     "title": "Minus med opstilling: veksl en tier",
+     "title": "Minus med opstilling: øverst det, du har",
      "line": "MAT.3.K2 MAT.3.K1"
     },
     {
@@ -159,8 +159,8 @@
      "point": "3:column-regrouping",
      "id": "minus-hen-over-et-nul",
      "types": [
-      "G3-360",
-      "G3-362"
+      "G3-362",
+      "G3-360"
      ],
      "title": "Minus hen over et nul",
      "line": "MAT.3.K2"
@@ -175,9 +175,11 @@
     },
     {
      "point": "3:use-a-calculator",
-     "needs": "da-math-5",
      "title": "Lommeregneren: gæt, tast og tjek",
-     "line": "MAT.3.K1 MAT.3.O2"
+     "line": "MAT.3.K1 MAT.3.O2",
+     "types": [
+      "G3-245"
+     ]
     },
     {
      "point": "3:choose-method-exact-or-estimate",
@@ -748,7 +750,7 @@
    "grade": "3",
    "subject": "math",
    "metaTitle": "Vægt og rumfang i 3. klasse: kg, g, l, dl | Matematikforløb",
-   "metaDescription": "Matematik i 3. klasse: {L} lektioner på {W} uge, hvor eleverne anslår og vejer i gram og kilogram, måler i liter og deciliter og bygger tårne af klodser.",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne anslår og vejer i gram og kilogram, måler i liter og deciliter og bygger tårne af klodser.",
    "weeks": 1,
    "points": [
     {
@@ -867,7 +869,7 @@
    "grade": "3",
    "subject": "math",
    "metaTitle": "Talmønstre og figurfølger i 3. klasse | Matematikforløb",
-   "metaDescription": "Matematik i 3. klasse: {L} lektioner på {W} uge, hvor eleverne finder regler i tal og figurer, bruger talmaskiner og får begge sider af lighedstegnet til at passe.",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne finder regler i tal og figurer, bruger talmaskiner og får begge sider af lighedstegnet til at passe.",
    "weeks": 1,
    "points": [
     {
@@ -881,9 +883,11 @@
     },
     {
      "point": "3:figure-sequences",
-     "needs": "da-math-6",
      "title": "Figurfølger: hvordan ser den næste figur ud?",
-     "line": "MAT.3.K2 MAT.3.K1"
+     "line": "MAT.3.K2 MAT.3.K1",
+     "types": [
+      "G3-244"
+     ]
     },
     {
      "point": "3:input-output",
@@ -918,7 +922,7 @@
    "grade": "3",
    "subject": "math",
    "metaTitle": "Gange med tiere i 3. klasse: 4 · 37 | Matematikforløb",
-   "metaDescription": "Matematik i 3. klasse: {L} lektioner på {W} uge, hvor eleverne ganger med tiere, deler et stort gangestykke op i små trin og løser regnehistorier i to trin.",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne ganger med tiere, deler et stort gangestykke op i små trin og løser regnehistorier i to trin.",
    "weeks": 1,
    "points": [
     {
@@ -927,7 +931,7 @@
      "types": [
       "G3-491"
      ],
-     "title": "Gang med tiere: 4 · 30",
+     "title": "Gang med hele tiere",
      "line": "MAT.3.K2"
     },
     {

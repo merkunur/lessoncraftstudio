@@ -193,5 +193,274 @@
    "da3-dan-tegn",
    "3:dialogue-and-description"
   ]
+ ],
+ "counting-number-sense": [
+  [
+   "da1-mat-tal-til-10",
+   "1:compare-order-two-digit",
+   {
+    "startAt": [
+     "da1-mat-tal-til-10",
+     "1:write-digits-clearly"
+    ],
+    "reason": "The first step of the ladder: a child who cannot tell which of two numbers to 10 is bigger starts with the first lesson of 1. klasse, the numerals 0 to 9."
+   }
+  ],
+  [
+   "da1-mat-tal-til-20",
+   "1:number-line-placement",
+   {
+    "startAt": [
+     "da1-mat-tal-til-20",
+     "1:tens-and-ones"
+    ],
+    "reason": "Lessons 1 and 2 of the unit teach the numbers 11 to 19 and their names; no step of this ladder has asked them. A child who cannot place the numbers on the line starts there."
+   }
+  ],
+  [
+   "da1-mat-tal-til-100",
+   "1:skip-counting",
+   {
+    "startAt": [
+     "da1-mat-tal-til-100",
+     "K:count-forward-missing"
+    ],
+    "reason": "Counting on to 100, the hundred chart and counting in tens (lessons 1 to 3) come before counting in steps and have no step."
+   }
+  ],
+  [
+   "da1-mat-tal-til-100",
+   "1:compare-order-two-digit#hvilket-tal-er-stoerst"
+  ],
+  [
+   "da1-mat-talnavne",
+   "1:danish-ones-first",
+   {
+    "startAt": [
+     "da1-mat-talnavne",
+     "1:danish-tens-names"
+    ],
+    "reason": "The names of the tens (halvtreds, tres, halvfjerds …) are taught in lesson 1 and have no step. A child who mixes the names up starts there."
+   }
+  ],
+  [
+   "da2-mat-tal-100-igen",
+   "2:hundreds-chart-moves"
+  ],
+  [
+   "da2-mat-tal-100-igen",
+   "2:number-line-not-from-zero"
+  ],
+  [
+   "da2-mat-tal-1000",
+   "2:hundred-more-less",
+   {
+    "startAt": [
+     "da2-mat-tal-1000",
+     "2:read-build-3-digit"
+    ],
+    "reason": "The hundreds begin in lesson 1 of this unit and this ladder has asked none of its lessons before."
+   }
+  ]
+ ],
+ "addition-subtraction-facts": [
+  [
+   "da1-mat-tal-til-10",
+   "1:make-10",
+   {
+    "startAt": [
+     "da1-mat-tal-til-10",
+     "K:number-bonds-k"
+    ],
+    "reason": "The pairs that make 5 to 9 (lessons 3 to 5) come before the pairs that make 10 and have no step."
+   }
+  ],
+  [
+   "da1-mat-plus-minus-10",
+   "1:fluency-within-20",
+   {
+    "startAt": [
+     "da1-mat-plus-minus-10",
+     "1:add-within-10-models"
+    ],
+    "reason": "The step asks the last lesson of the unit, where the facts to 10 are practised. A child who does not know them starts with adding and taking away with pictures."
+   }
+  ],
+  [
+   "da1-mat-plus-20",
+   "1:fluency-within-20#foerst-til-tieren-saa-resten"
+  ],
+  [
+   "da1-mat-minus-20",
+   "1:fluency-within-20#minus-ned-over-tieren"
+  ],
+  [
+   "da2-mat-plus-minus-100",
+   "1:open-number-line",
+   {
+    "startAt": [
+     "da2-mat-plus-minus-100",
+     "1:mental-math-to-100"
+    ],
+    "reason": "Adding tens and going over the next ten (lessons 1 and 2) come before two numbers of two digits and have no step."
+   }
+  ],
+  [
+   "da2-mat-plus-minus-100",
+   "1:open-number-line#minus-med-hop-paa-den-tomme"
+  ],
+  [
+   "da3-mat-plus-1000",
+   "3:column-regrouping#trecifret-plus-med-mente",
+   {
+    "startAt": [
+     "da3-mat-plus-1000",
+     "3:add-sub-by-place-value"
+    ],
+    "reason": "The unit builds the written ways up from hundreds, tens and ones apart; no step has asked them. A child who stops here starts at lesson 1."
+   }
+  ],
+  [
+   "da3-mat-minus-1000",
+   "2:column-method#minus-med-veksling-op-til-1",
+   {
+    "startAt": [
+     "da3-mat-minus-1000",
+     "2:column-method#minus-med-opstilling-veksl-en-tier"
+    ],
+    "reason": "Lesson 1 of the unit teaches the exchange of one ten with two-digit numbers and has no step."
+   }
+  ]
+ ],
+ "place-value": [
+  [
+   "da1-mat-tal-til-20",
+   "1:tens-and-ones"
+  ],
+  [
+   "da1-mat-tal-til-100",
+   "1:tens-and-ones#tiere-og-enere",
+   {
+    "startAt": [
+     "da1-mat-tal-til-100",
+     "1:tens-and-ones#tael-i-tiere-10-20-30"
+    ],
+    "reason": "Counting in tens is lesson 3, right before this one, and has no step. A child who does not see the tens starts there."
+   }
+  ],
+  [
+   "da1-mat-tal-til-100",
+   "1:one-ten-more-less"
+  ],
+  [
+   "da2-mat-tal-100-igen",
+   "2:bundle-ten-ones"
+  ],
+  [
+   "da2-mat-tal-1000",
+   "2:read-build-3-digit"
+  ],
+  [
+   "da2-mat-tal-1000",
+   "2:expanded-form-digit-value#cifferdetektiv-hvad-er-cifferet-vaerd",
+   {
+    "startAt": [
+     "da2-mat-tal-1000",
+     "2:expanded-form-digit-value"
+    ],
+    "reason": "Taking a number apart into hundreds, tens and ones (lesson 4) comes before the value of one digit and has no step."
+   }
+  ],
+  [
+   "da3-mat-tal-1000",
+   "3:thousand-bundled"
+  ],
+  [
+   "da3-mat-tal-1000",
+   "3:rounding",
+   {
+    "startAt": [
+     "da3-mat-tal-1000",
+     "2:round-to-ten"
+    ],
+    "reason": "Rounding to the nearest ten is lesson 5, right before this one, and has no step. A child who cannot round to a hundred starts with the ten."
+   }
+  ]
+ ],
+ "multiplication-facts": [
+  [
+   "da2-mat-gange",
+   "2:equal-groups-times#fra-plus-til-gange-5-5",
+   {
+    "startAt": [
+     "da2-mat-gange",
+     "2:equal-groups-times"
+    ],
+    "reason": "A child who does not see that 3 · 4 is 4 + 4 + 4 starts with groups of the same size, the first lesson of the unit."
+   }
+  ],
+  [
+   "da2-mat-gange",
+   "2:skip-count-3-4",
+   {
+    "startAt": [
+     "da2-mat-gange",
+     "1:skip-counting#tael-i-grupper-paa-to-fem"
+    ],
+    "reason": "Counting in twos, fives and tens is lesson 5, right before this one, and has no step."
+   }
+  ],
+  [
+   "da3-mat-tabeller-2-5",
+   "3:times-tables#5-tabellen-og-10-tabellen",
+   {
+    "startAt": [
+     "da3-mat-tabeller-2-5",
+     "3:mult-equal-groups"
+    ],
+    "reason": "The step is the first one that asks a table. A child who does not know 5 and 10 starts with the first lesson of the unit."
+   }
+  ],
+  [
+   "da3-mat-tabeller-2-5",
+   "3:times-tables#4-tabellen",
+   {
+    "startAt": [
+     "da3-mat-tabeller-2-5",
+     "3:times-tables#3-tabellen"
+    ],
+    "reason": "The table of 3 is lesson 5, right before this one, and has no step."
+   }
+  ],
+  [
+   "da3-mat-tabeller-6-9",
+   "3:times-tables#6-tabellen-med-smarte-tricks"
+  ],
+  [
+   "da3-mat-tabeller-6-9",
+   "3:times-tables#8-tabellen",
+   {
+    "startAt": [
+     "da3-mat-tabeller-6-9",
+     "3:times-tables#7-tabellen"
+    ],
+    "reason": "The table of 7 is lesson 2, right before this one, and has no step."
+   }
+  ],
+  [
+   "da3-mat-tabeller-6-9",
+   "3:times-tables#9-tabellen"
+  ],
+  [
+   "da3-mat-division",
+   "3:mult-div-relationship#find-den-manglende-faktor",
+   {
+    "startAt": [
+     "da3-mat-division",
+     "3:division-sharing"
+    ],
+    "reason": "Division starts in lesson 1 of this unit and no step has asked it. A child who knows the tables but cannot find the missing factor starts there."
+   }
+  ]
  ]
 }

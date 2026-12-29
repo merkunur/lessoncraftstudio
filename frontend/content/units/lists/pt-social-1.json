@@ -290,6 +290,7 @@
     },
     {
      "point": "1:map-key",
+     "id": "a-legenda-do-mapa",
      "types": [
       "G1-379"
      ],
@@ -322,6 +323,7 @@
     },
     {
      "point": "K:road-safety",
+     "id": "atravessar-lugar-seguro-ou-perigoso",
      "types": [
       "G1-767"
      ],
@@ -330,6 +332,7 @@
     },
     {
      "point": "1:road-signs",
+     "id": "perigos-escondidos-na-minha-rua",
      "types": [
       "G1-759"
      ],

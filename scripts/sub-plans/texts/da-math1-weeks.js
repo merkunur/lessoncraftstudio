@@ -43,7 +43,7 @@ add('1:hundreds-chart', 'G1-129',
   'Læs ruden før, og sig det næste tal. Tjek med ruden ovenover: Der er tallet ti mindre.');
 add('1:one-ten-more-less', 'G1-131',
   '»I midten står et tal. Skriv det, der er 1 mindre, og det, der er 1 mere.«',
-  'Skriv et tal på tavlen, og stil dig midt i det på en tænkt tallinje: et skridt til højre er 1 mere, et skridt til venstre er 1 mindre. Prøv med 7 og med 40. Tag det første tal på arket sammen.',
+  'Skriv et tal på tavlen, og stil dig midt i det på en tænkt tallinje: et skridt til højre er 1 mere, et skridt til venstre er 1 mindre. Prøv med 12 og med 60. Tag det første tal på arket sammen.',
   'Tæl fra et tal lidt før, og hør efter, hvad der kommer lige før og lige efter. En hundredtavle på væggen må gerne bruges.');
 add('1:skip-counting', 'G1-123',
   '»I dag tæller vi med ti ad gangen. Nogle af tallene mangler. Hvad skal der stå?«',
@@ -114,8 +114,8 @@ add('1:fluency-within-20', 'G1-561',
   'Skriv 6 − 2 og lige under 16 − 2. »Hvad er ens, og hvad er forskelligt?« Tieren er bare med hele vejen. Lad eleverne finde på et par mere, og tag så det første par på arket.',
   'Dæk tieren til med en finger. Regn det, der er tilbage, og tag tieren med igen.');
 add('1:fact-families', 'G1-222',
-  '»Tre tal hører sammen. I hvert regnestykke mangler det midterste. Brug kun de tre tal på taget.«',
-  'Skriv 6, 7 og 13 på et tag på tavlen. Skriv 6 + __ = 13 og 13 − __ = 6. Lad eleverne finde tallet i begge. Hvad opdagede de? Tag det første hus på arket på samme måde.',
+  '»Tre tal hører sammen. I hvert regnestykke mangler der et tal. Brug kun de tre tal på taget.«',
+  'Skriv 6, 8 og 14 på et tag på tavlen. Skriv 6 + __ = 14 og 14 − __ = 6. Lad eleverne finde tallet i begge. Hvad opdagede de? Tag det første hus på arket på samme måde.',
   'Sæt en finger på de to tal, der allerede står i regnestykket. Hvem af de tre er ikke brugt endnu?');
 add('1:fact-families', 'G1-566',
   '»Et minusstykke kan regnes med plus. Hvad skal der lægges til, for at vi når det store tal?«',
@@ -127,7 +127,7 @@ add('1:true-false-equations', 'G1-443',
   'Regn den ene side ud, og skriv tallet over den. Gør det samme med den anden side. Er de to tal ens?');
 add('1:missing-number-equations', 'G1-215',
   '»Et tal er gået i skjul i hvert regnestykke. Find ud af, hvad der skal stå i kassen.«',
-  'Skriv 9 + __ = 15 på tavlen. Lad to elever fortælle, hvordan de ville finde tallet. Man kan tælle op fra 9, eller man kan gå til 10 først. Sæt tallet ind, og kontroller, at det passer.',
+  'Skriv 7 + __ = 12 på tavlen. Lad to elever fortælle, hvordan de ville finde tallet. Man kan tælle op fra 7, eller man kan gå til 10 først. Sæt tallet ind, og kontroller, at det passer.',
   'Læs regnestykket højt, og sig »noget« ved kassen. Prøv et tal. Blev det for stort eller for lille?');
 add('1:word-problems', 'G1-567',
   '»Vi ved, hvor mange der er i alt, og vi kender den ene del. Hvor stor er den anden?«',
@@ -181,7 +181,7 @@ add('1:compare-weights', 'G1-911',
   'Find den ting, der er på begge vægte. Er de to andre tungere eller lettere end den? Skriv det ved hver af dem, før I sætter tal på.');
 add('1:coins', 'G1-228',
   '»I hver pung ligger der mønter. Begynd med den største, og læg dem sammen én ad gangen.«',
-  'Skriv 5, 2 og 1 på tavlen, og tegn en cirkel om hvert tal. Tæl højt, mens du peger: »fem … syv … otte kroner«. Lad eleverne prøve med 10, 2 og 2. Tag så den første pung på arket sammen.',
+  'Skriv 10, 5 og 1 på tavlen, og tegn en cirkel om hvert tal. Tæl højt, mens du peger: »ti … femten … seksten kroner«. Lad eleverne prøve med 10, 2 og 2. Tag så den første pung på arket sammen.',
   'Skriv det, I er nået til, under hver mønt. En toer er to skridt videre.');
 add('1:map-key', 'G1-528',
   '»Stil fingeren på flaget. Følg trinnene ét ad gangen. Hvor ender du?«',
@@ -191,7 +191,7 @@ add('1:map-key', 'G1-528',
 // --- opmærksomhed og tanke (reserveark)
 add('1:mazes', 'G1-423',
   '»Snorene er filtret ind i hinanden. Følg hver af dem fra den ene ende til den anden, og skriv tallet.«',
-  'Læg to snore over kors på et bord. »Hvor ender den her?« En elev følger den med fingeren. På arket gør man det samme. Vis, at man går lige videre, når to snore krydser hinanden.',
+  'Tegn to snore, der krydser hinanden, på tavlen. »Hvor ender den her?« En elev følger den med fingeren. På arket gør man det samme. Vis, at man går lige videre, når to snore krydser hinanden.',
   'Tegn snoren over med en farve. Så forsvinder den ikke, når de krydser hinanden.');
 add('1:picture-sudoku', 'G1-158',
   '»I hver række, i hver søjle og i hver kasse skal hvert billede være med én gang. Hvem mangler?«',
@@ -200,13 +200,13 @@ add('1:picture-sudoku', 'G1-158',
 add('1:picture-analogies', 'G1-157',
   '»Se på de to første. Hvad er der sket fra det ene til det andet? Det samme skal ske med det næste.«',
   'Tegn en stor bold og en lille bold på tavlen. Tegn så en stor stjerne. »Hvad skal der stå ved siden af?« Lad eleverne sige reglen: »Den bliver lille.« Sæt så ord på det første par på arket.',
-  'Spørg: »Er det blevet større, drejet eller fået en anden farve?« Sig det i én sætning, før I vælger.');
+  'Spørg: »Er det blevet større eller mindre? Er det drejet? Har det fået en anden farve?« Sig det i én sætning, før I vælger.');
 add('1:make-10', 'G1-427',
   '»Vi må kun træde på de sten, hvor de to tal bliver ti. Find vejen fra start til mål.«',
   'Råb et tal fra nul til ti, og lad klassen svare med det, der mangler op til ti, på fingrene. Gør det fem gange. Find så begyndelsen på arket: »Hvilken sten lige ved siden af giver ti?«',
   'Skriv tiervennerne i hjørnet af arket. Regn kun de sten, der rører den, I står på.');
 add('1:logic-picture-clues', 'G1-349',
-  '»Billederne giver spor. Er et billede streget over, har barnet den ikke. Er der ring om, har barnet den.«',
+  '»Billederne giver spor. Er et billede streget over, har barnet det ikke. Er der ring om, har barnet det.«',
   'Leg det med tre elever og tre ting: »Aya har ikke bogen. Omar har kuglen.« Hvem har så hvad? Læs så det første spor på arket, og sæt krydset i skemaet sammen.',
   'Tag ét spor ad gangen, og sæt krydset med det samme. Er der kun ét felt tilbage i en række, er det svaret.');
 add('1:count-on-back-hops', 'G1-294',
@@ -215,7 +215,7 @@ add('1:count-on-back-hops', 'G1-294',
   'Streg tallet ud i talrækken, når det er brugt. Det næste i rækken er det, du leder efter.');
 add('1:secret-code', 'G1-539',
   '»Hvert billede står for et bogstav. Find bogstavet i nøglen, og skriv det. Hvad står der?«',
-  'Skriv en lille kode på tavlen: en sol er S, en stjerne er I, og en måne er L. Tegn sol, stjerne, måne, og læs ordet: »sil«. Find så nøglen på arket, og læs det første bogstav sammen.',
+  'Skriv en lille kode på tavlen: en fisk er F, en abe er A, og en ring er R. Tegn fisk, abe, ring, og læs ordet: »far«. Find så nøglen på arket, og læs det første bogstav sammen.',
   'Sæt en finger på billedet og en finger på det samme billede i nøglen. Skriv bogstavet med det samme.');
 add('K:dot-to-dot-sequence', 'K-295',
   '»Vi begynder ved elleve og tæller videre. Tegn en streg til det næste tal, og se, hvad det bliver.«',

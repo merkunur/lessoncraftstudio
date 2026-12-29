@@ -29,6 +29,7 @@
     },
     {
      "point": "2:compare-order-3-digit",
+     "id": "quale-cifra-decide-confronto-i-numeri",
      "types": [
       "G2-398",
       "G2-399"
@@ -102,6 +103,7 @@
     },
     {
      "point": "3:column-regrouping",
+     "id": "sottrazioni-in-colonna-con-il-prestito",
      "types": [
       "G3-360"
      ],
@@ -110,6 +112,7 @@
     },
     {
      "point": "3:column-regrouping",
+     "id": "sottrazioni-con-lo-zero-500-236",
      "types": [
       "G3-362"
      ],
@@ -142,6 +145,7 @@
     },
     {
      "point": "3:column-regrouping",
+     "id": "mi-alleno-riporto-e-prestito-insieme",
      "types": [
       "G3-357",
       "G3-363"
@@ -171,6 +175,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "la-tabellina-del-6-e-quella",
      "types": [
       "G3-402",
       "G3-482"
@@ -180,6 +185,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "mi-alleno-con-la-tabellina-del",
      "types": [
       "G3-403"
      ],
@@ -188,6 +194,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "la-tabellina-dell-8",
      "types": [
       "G3-404"
      ],
@@ -196,6 +203,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "la-tabellina-del-9",
      "types": [
       "G3-405"
      ],
@@ -212,6 +220,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "scompongo-7-8-e-completo-la",
      "types": [
       "G3-483",
       "G3-407"
@@ -259,6 +268,7 @@
     },
     {
      "point": "3:muldiv-word-problems",
+     "id": "distribuisco-o-raggruppo-due-tipi-di",
      "types": [
       "G3-372",
       "G3-373"
@@ -277,6 +287,7 @@
     },
     {
      "point": "3:division-remainder",
+     "id": "divisioni-con-il-resto-in-riga",
      "types": [
       "G3-384",
       "G3-381"
@@ -286,6 +297,7 @@
     },
     {
      "point": "3:division-remainder",
+     "id": "il-resto-e-sempre-minore-del",
      "types": [
       "G3-382",
       "G3-383"
@@ -347,6 +359,7 @@
     },
     {
      "point": "3:two-step-word-problems",
+     "id": "due-operazioni-moltiplico-e-divido",
      "types": [
       "G3-486"
      ],
@@ -389,6 +402,7 @@
     },
     {
      "point": "3:muldiv-word-problems",
+     "id": "problemi-moltiplico-o-divido",
      "types": [
       "G3-374",
       "G3-370"
@@ -398,6 +412,7 @@
     },
     {
      "point": "3:muldiv-word-problems",
+     "id": "tre-problemi-misti-in-un-foglio",
      "types": [
       "G3-376"
      ],
@@ -418,6 +433,7 @@
    "points": [
     {
      "point": "3:thousand-bundled",
+     "id": "migliaia-centinaia-decine-unita",
      "types": [
       "G3-170"
      ],
@@ -442,6 +458,7 @@
     },
     {
      "point": "3:rounding",
+     "id": "arrotondo-alla-decina-e-al-centinaio",
      "types": [
       "G3-390",
       "G3-391"
@@ -451,6 +468,7 @@
     },
     {
      "point": "3:mental-math-hundreds-tens",
+     "id": "aggiungo-38-tolgo-29-passo-dalla",
      "types": [
       "G3-173"
      ],
@@ -555,6 +573,7 @@
     },
     {
      "point": "3:perimeter",
+     "id": "misuro-i-lati-e-calcolo-il",
      "types": [
       "G3-179",
       "G3-490"
@@ -580,6 +599,7 @@
     },
     {
      "point": "3:area-model",
+     "id": "l-area-del-rettangolo-moltiplico-i",
      "types": [
       "G3-488"
      ],
@@ -608,6 +628,7 @@
    "points": [
     {
      "point": "2:measure-with-ruler",
+     "id": "i-millimetri-misuro-con-precisione",
      "types": [
       "G3-638"
      ],
@@ -769,6 +790,7 @@
     },
     {
      "point": "3:estimate-by-rounding",
+     "id": "bastano-i-soldi-arrotondo-agli-euro",
      "types": [
       "G3-641"
      ],
@@ -814,6 +836,7 @@
     },
     {
      "point": "3:scaled-graphs",
+     "id": "un-disegno-vale-cinque",
      "types": [
       "G3-333"
      ],
@@ -830,6 +853,7 @@
     },
     {
      "point": "3:scaled-graphs",
+     "id": "la-mia-indagine-dalla-domanda-al",
      "types": [
       "G3-632"
      ],
@@ -945,6 +969,7 @@
    "points": [
     {
      "point": "2:grid-coordinates",
+     "id": "scrivo-le-coordinate-da-solo",
      "types": [
       "G2-303",
       "G2-308"

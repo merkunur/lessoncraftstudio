@@ -1951,6 +1951,9 @@
   "G2-233": {
    "family": "fractions"
   },
+  "G2-234": {
+   "family": "fractions"
+  },
   "G2-235": {
    "family": "measurement"
   },
@@ -3476,6 +3479,9 @@
   "G3-181": {
    "family": "money"
   },
+  "G3-183": {
+   "family": "graphing-data"
+  },
   "G3-184": {
    "family": "multiplication-tables"
   },
@@ -3491,6 +3497,9 @@
   "G3-193": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G3-195": {
+   "family": "fractions"
   },
   "G3-201": {
    "family": "matching"
@@ -3621,6 +3630,12 @@
   },
   "G3-269": {
    "family": "alphabetical-order"
+  },
+  "G3-283": {
+   "family": "base-ten"
+  },
+  "G3-292": {
+   "family": "mental-math"
   },
   "G3-301": {
    "family": "arrays-multiplication"
@@ -4636,6 +4651,9 @@
   "G3-837": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G3-850": {
+   "family": "telling-time"
   },
   "G3-860": {
    "family": "family"

@@ -96,7 +96,7 @@ const TYPES_TAKEN = new Set(), POINTS_TAKEN = new Set(), REUSE = Number((process
 const YEAR = new Map();
 const yearOf = (grade) => { if (!YEAR.has(grade)) YEAR.set(grade, { used: new Set(), kindTypeUses: new Map(), typeUses: new Map() }); return YEAR.get(grade); };
 for (const [what, grade, subject] of ORDER) {
-  if (!planOf(grade, subject)) { console.log('note  ' + what + ' ' + grade + ' ' + subject + ': no plan in units.' + loc + '.json yet, skipped'); continue; }
+  if (!planOf(grade, subject) && !(what === 'fixed' && cfg.beforePlan && cfg.beforePlan(grade, subject))) { console.log('note  ' + what + ' ' + grade + ' ' + subject + ': no plan in units.' + loc + '.json yet, skipped'); continue; }
   const { used, kindTypeUses, typeUses } = yearOf(grade);
   SCOPE = grade + ' ' + subject; WEEK = undefined;
   const S = SUBJECTS[subject], G = GRADES[grade];

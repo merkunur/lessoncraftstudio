@@ -2430,6 +2430,106 @@
    "weeks": 3
   },
   {
+   "id": "dak-taenk-kig-og-find",
+   "slug": "kig-sammenlign-og-find-ud-af-det-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "thinking",
+   "title": "Kig, sammenlign og find ud af det",
+   "metaTitle": "Tænkeopgaver til 0. klasse: Kig og find | Forløb",
+   "metaDescription": "Tænkeopgaver til børnehaveklassen: {L} lektioner over {W} uger med ens og forskellig, find fejl, skygger, labyrinter, huskeleg og billeder i kvadratnet.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "find-fem-fejl-k397-19",
+      "find-fem-fejl-k399-14"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "find-forskellen-morgenmad-k069-5"
+     ]
+    },
+    {
+     "point": "K:what-is-missing",
+     "types": [
+      "K-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405",
+      "K-406"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "labyrintopgaver-k405-17",
+      "labyrintopgaver-k405-15",
+      "labyrintopgaver-k405-16",
+      "labyrintopgaver-let-k406-5",
+      "labyrintopgaver-svaer-k406-13"
+     ],
+     "titles": {
+      "K-405": "Find vej i labyrinten",
+      "K-406": "Følg den brede vej"
+     }
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-286",
+      "K-298"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:matrix-logic",
+     "types": [
+      "K-068"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
    "id": "da1-dan-bogstaver-1",
    "slug": "bogstaver-og-lyde-1-klasse-s-o-l-i-m-r-e-a",
    "status": "live",
@@ -4861,6 +4961,93 @@
    "weeks": 2
   },
   {
+   "id": "da1-taenk-gaader",
+   "slug": "gaader-koder-og-labyrinter-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "thinking",
+   "title": "Gåder, koder og labyrinter",
+   "metaTitle": "Tænkeopgaver til 1. klasse: Gåder og koder | Forløb",
+   "metaDescription": "Tænkeopgaver til 1. klasse: {L} lektioner over {W} uger med find fejl, labyrinter, billedsudoku, logiske gåder og en hemmelig kode, som eleverne selv knækker.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413",
+      "G1-415"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "find-fem-fejl-g1413-17",
+      "find-fem-fejl-g1413-15",
+      "find-fem-fejl-g1413-16",
+      "find-fem-fejl-g1415-12"
+     ]
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-422",
+      "G1-423"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "labyrintopgaver-g1422-7"
+     ],
+     "titles": {
+      "G1-422": "Find den korteste vej"
+     }
+    },
+    {
+     "point": "1:picture-analogies",
+     "types": [
+      "G1-157"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:picture-sudoku",
+     "types": [
+      "G1-158"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "avoid": [
+      "visuel-logik-let-vinter-g1158"
+     ]
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:secret-code",
+     "id": "1:secret-code#hemmelig-talkode",
+     "types": [
+      "G1-540",
+      "G1-542"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
    "id": "da2-dan-laesestrategier",
    "slug": "laesestrategier-2-klasse",
    "status": "live",
@@ -6154,6 +6341,1112 @@
     }
    ],
    "weeks": 1
+  },
+  {
+   "id": "da2-mat-tal-100-igen",
+   "slug": "tallene-til-100-og-talord-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Tallene til 100: positionssystemet",
+   "metaTitle": "Tallene til 100 i 2. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne bundter tiere, hører og skriver tal som otteogtres og finder vej på hundredtavlen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#kan-du-det-endnu-plus-og",
+     "types": [
+      "G1-208"
+     ],
+     "tool": "rekenrek",
+     "activity": "ten-stones.add-sub-within-20.1-oa-c-6",
+     "planDays": 2
+    },
+    {
+     "point": "1:doubles-halves",
+     "id": "1:doubles-halves#det-dobbelte-og-det-halve-til",
+     "types": [
+      "G1-271",
+      "G1-451"
+     ],
+     "tool": "doubling-mirror",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:bundle-ten-ones",
+     "types": [
+      "G1-560"
+     ],
+     "tool": "counting-cups",
+     "activity": "bundle-bot.bundle-machine.1-nbt-b-2-a",
+     "planDays": 2
+    },
+    {
+     "point": "1:number-words",
+     "id": "1:number-words#tal-og-talord-igen",
+     "types": [
+      "G1-210"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:number-dictation-danish",
+     "types": [
+      "G2-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "types": [
+      "G2-321",
+      "G2-322"
+     ],
+     "tool": "number-hotel",
+     "activity": "choice-board.ten-more-less.1-nbt-c-5",
+     "planDays": 2,
+     "noHard": [
+      "G2-321",
+      "G2-322"
+     ]
+    },
+    {
+     "point": "2:number-line-not-from-zero",
+     "types": [
+      "G2-305",
+      "G2-395"
+     ],
+     "tool": "landing-strip",
+     "activity": null,
+     "planDays": 2,
+     "noHard": [
+      "G2-395"
+     ]
+    },
+    {
+     "point": "2:odd-even",
+     "types": [
+      "G2-352",
+      "G2-218"
+     ],
+     "tool": "pair-gate",
+     "activity": "choice-board.even-odd.2-oa-c-3",
+     "planDays": 2,
+     "noHard": [
+      "G2-218"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-mat-plus-minus-100",
+   "slug": "plus-og-minus-til-100-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Plus og minus til 100 på din egen måde",
+   "metaTitle": "Plus og minus til 100 i 2. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne regner til 100 med hop på en tom tallinje, tiere og enere og finder deres egne metoder.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-558",
+      "G1-559"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:bonds-to-100",
+     "types": [
+      "G1-440"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#over-den-naeste-tier-38-5",
+     "types": [
+      "G1-557"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G2-500"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:open-number-line",
+     "id": "1:open-number-line#minus-med-hop-paa-den-tomme",
+     "types": [
+      "G2-501"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#tiere-for-sig-enere-for-sig",
+     "types": [
+      "G2-504"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:add-with-blocks",
+     "types": [
+      "G1-573",
+      "G2-203"
+     ],
+     "tool": null,
+     "activity": "place-value-regroup.add-compose-ten.1-nbt-c-4",
+     "planDays": 2
+    },
+    {
+     "point": "2:subtract-with-blocks",
+     "types": [
+      "G2-513",
+      "G2-205"
+     ],
+     "tool": "exchange-machine",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-mat-regnehistorier-100",
+   "slug": "regnehistorier-til-100-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Regnehistorier til 100",
+   "metaTitle": "Regnehistorier til 100 i 2. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne tegner historien som en blok, regner i ét og to trin, sammenligner metoder og svarer med ord.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-509"
+     ],
+     "tool": "missing-question",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#hvor-mange-var-der-fra-start",
+     "types": [
+      "G2-510"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#hvor-mange-flere-sammenlign-med-to",
+     "types": [
+      "G2-512"
+     ],
+     "tool": "comparison-planks",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:explain-strategies",
+     "types": [
+      "G2-635"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#hovedregning-til-100",
+     "types": [
+      "G1-446",
+      "G1-565"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#regnehistorier-i-to-trin",
+     "types": [
+      "G2-511",
+      "G2-489"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#spoergsmaal-regnestykke-og-svar",
+     "types": [
+      "G2-506"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-mat-talmoenstre",
+   "slug": "talmoenstre-og-talpyramider-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Talmønstre og talpyramider",
+   "metaTitle": "Talmønstre i 2. klasse: Algebra | Undervisningsforløb",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne finder reglen i en talrække, bygger talpyramider, tæller i spring og finder tal, der mangler.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:patterns-missing",
+     "id": "1:patterns-missing#find-reglen-i-talraekken",
+     "types": [
+      "G1-483"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:number-walls",
+     "id": "1:number-walls#talpyramider-find-den-manglende-sten",
+     "types": [
+      "G1-267",
+      "G1-268"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:add-sub-within-100-practice",
+     "types": [
+      "G2-313",
+      "G2-393"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:skip-count-5-10-100",
+     "types": [
+      "G2-304",
+      "G2-314"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "id": "2:hundreds-chart-moves#hvor-langt-er-der-mellem-tallene",
+     "types": [
+      "G2-323"
+     ],
+     "tool": "number-hotel",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da2-mat-former",
+   "slug": "former-rumfigurer-og-spejling-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Former, rumfigurer og spejling",
+   "metaTitle": "Geometri i 2. klasse: Former og spejling | Matematikforløb",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne sorterer former, tæller flader, kanter og hjørner, bygger efter tegning og tegner spejlbilleder.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:2d-attributes",
+     "types": [
+      "G2-241"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "types": [
+      "G2-243"
+     ],
+     "tool": null,
+     "activity": "choice-board.flat-solid.k-g-a-3",
+     "planDays": 2
+    },
+    {
+     "point": "2:3d-faces-edges-vertices",
+     "types": [
+      "G2-242",
+      "G2-245",
+      "G2-246"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:cube-buildings-plans",
+     "types": [
+      "G2-967"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:draw-shapes-on-grid",
+     "types": [
+      "G2-964"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:symmetry-line",
+     "types": [
+      "G2-248"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "geometri-morgenmad-g2248-2",
+      "geometri-let-rundt-i-huset-g2248-2",
+      "geometri-svaer-toj-g2248-2",
+      "geometri-skovdyr-g2248-5"
+     ]
+    },
+    {
+     "point": "2:symmetry-complete",
+     "id": "2:symmetry-complete#tegn-spejlbilledet-faerdigt",
+     "types": [
+      "G2-253",
+      "G2-264"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-mat-gange",
+   "slug": "gange-som-gentaget-plus-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Gange: det samme mange gange",
+   "metaTitle": "Gange i 2. klasse: Gentaget plus | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne ser lige store grupper, skriver 5 + 5 + 5 som 3 · 5 og tæller i spring på vej mod tabellerne.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:equal-groups-times",
+     "types": [
+      "G2-209",
+      "G2-213"
+     ],
+     "tool": null,
+     "activity": "array.equal-groups.2-oa-c-4",
+     "planDays": 2,
+     "avoid": [
+      "gange-tabel-let-strand-g2213"
+     ]
+    },
+    {
+     "point": "2:equal-groups-times",
+     "id": "2:equal-groups-times#fra-plus-til-gange-5-5",
+     "types": [
+      "G2-210"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:arrays",
+     "types": [
+      "G2-211",
+      "G2-212"
+     ],
+     "tool": "baking-tray",
+     "activity": "array.build-array.2-oa-c-4",
+     "planDays": 2
+    },
+    {
+     "point": "2:arrays",
+     "id": "2:arrays#hvor-mange-kvadrater-regn-med-gange",
+     "types": [
+      "G2-515"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:skip-counting",
+     "id": "1:skip-counting#tael-i-grupper-paa-to-fem",
+     "types": [
+      "G1-126",
+      "G1-124"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:skip-count-3-4",
+     "types": [
+      "G2-207",
+      "G2-208"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 2,
+     "noHard": [
+      "G2-207",
+      "G2-208"
+     ]
+    },
+    {
+     "point": "3:commutative",
+     "types": [
+      "G3-314"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-mat-dele",
+   "slug": "dele-lige-og-halvere-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Del lige, halve og kvarte",
+   "metaTitle": "Dele i 2. klasse: Del lige og halvér | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne deler retfærdigt, laver lige store grupper og deler former og mængder i halve og kvarte.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "G2-216"
+     ],
+     "tool": null,
+     "activity": "winter-piles.draw-partition.2-oa-c-4",
+     "planDays": 2
+    },
+    {
+     "point": "2:share-and-group",
+     "id": "2:share-and-group#hvor-mange-grupper-kan-vi-lave",
+     "types": [
+      "G2-217"
+     ],
+     "tool": "lids",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:equal-shares-shapes",
+     "types": [
+      "G2-232",
+      "G2-228"
+     ],
+     "tool": "fraction-kitchen",
+     "activity": "fractions.partition-equal-shares.1-g-a-3",
+     "planDays": 2
+    },
+    {
+     "point": "2:equal-shares-shapes",
+     "id": "2:equal-shares-shapes#hvilken-figur-er-skaaret-rigtigt",
+     "types": [
+      "G2-234"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:fraction-of-a-set",
+     "types": [
+      "G2-233"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-mat-statistik-chance",
+   "slug": "statistik-og-chance-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Spørg, tæl og vis: statistik og chance",
+   "metaTitle": "Statistik og chance i 2. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne spørger klassen, tæller med streger, tegner diagrammer og prøver chancen med en pose.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:bar-graphs",
+     "types": [
+      "G2-239",
+      "G2-237"
+     ],
+     "tool": "class-graph",
+     "activity": "graph-it.bar-graph.2-md-d-10",
+     "planDays": 2,
+     "avoid": [
+      "diagrammer-let-strand-g2239"
+     ]
+    },
+    {
+     "point": "2:bar-graphs",
+     "id": "2:bar-graphs#klassens-eget-diagram",
+     "types": [
+      "G1-481"
+     ],
+     "tool": "class-graph",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:chart-words-and-own-questions",
+     "types": [
+      "G2-940"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:scaled-pictograph",
+     "types": [
+      "G2-238"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:what-the-graph-tells",
+     "types": [
+      "G2-971"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:chance-certain-possible",
+     "id": "2:chance-certain-possible#chanceeksperiment-traek-fra-posen-og-tael",
+     "types": [
+      "G2-508"
+     ],
+     "tool": "draw-bag",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-mat-klokken",
+   "slug": "klokken-kvart-over-og-kalender-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Klokken: kvart over, kvart i og fem minutter",
+   "metaTitle": "Klokken i 2. klasse: Kvart over og kvart i | Matematikforløb",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger med kvart over, kvart i, fem minutter ad gangen, »fem i halv« på uret, datoer i kalenderen og tid, der går.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:time-set-hands",
+     "id": "1:time-set-hands#tegn-viserne-kvart-over-og-kvart",
+     "types": [
+      "G1-235"
+     ],
+     "tool": "learning-clock",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:time-5-min-quarter",
+     "types": [
+      "G2-250"
+     ],
+     "tool": "learning-clock",
+     "activity": "clock-digital.read-quarter-hour.2-md-c-7",
+     "planDays": 2
+    },
+    {
+     "point": "1:time-set-hands",
+     "id": "1:time-set-hands#fem-minutter-ad-gangen",
+     "types": [
+      "G1-236"
+     ],
+     "tool": "learning-clock",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:time-5-min-quarter",
+     "id": "2:time-5-min-quarter#hvad-er-klokken",
+     "types": [
+      "G2-249"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-277",
+      "G2-298"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:calendar",
+     "id": "2:calendar#find-datoen-og-tael-dagene",
+     "types": [
+      "G2-312",
+      "G2-296"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:elapsed-duration",
+     "types": [
+      "G2-633"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-mat-tal-1000",
+   "slug": "trecifrede-tal-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Hundreder: tal til 1.000",
+   "metaTitle": "Trecifrede tal i 2. klasse: Tal til 1.000 | Matematikforløb",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne bygger trecifrede tal af hundreder, tiere og enere, læser dem højt og stiller dem på række.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:read-build-3-digit",
+     "types": [
+      "G2-222",
+      "G2-227"
+     ],
+     "tool": "place-value-lab",
+     "activity": "place-value.hundreds-tens-and-ones.2-nbt-a-1",
+     "planDays": 2
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "id": "2:read-build-3-digit#positionsskema-hvor-hoerer-cifferet-til",
+     "types": [
+      "G2-402",
+      "G2-224"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "id": "2:read-build-3-digit#hvor-mange-tiere-er-der-i",
+     "types": [
+      "G2-403"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-223",
+      "G2-401"
+     ],
+     "tool": null,
+     "activity": "match-pairs.three-ways-to-show-a-number.2-nbt-a-3",
+     "planDays": 2
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "id": "2:expanded-form-digit-value#cifferdetektiv-hvad-er-cifferet-vaerd",
+     "types": [
+      "G2-225"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-219",
+      "G2-220"
+     ],
+     "tool": null,
+     "activity": "match-pairs.compare-three-digit-numbers.2-nbt-a-4",
+     "planDays": 2
+    },
+    {
+     "point": "2:hundred-more-less",
+     "types": [
+      "G2-226"
+     ],
+     "tool": null,
+     "activity": "comet-kangaroo.tens-hundreds.2-nbt-b-8",
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-mat-maaling",
+   "slug": "maal-laengde-vaegt-og-rumfang-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Anslå og mål: længde, vægt og rumfang",
+   "metaTitle": "Måling i 2. klasse: Længde og vægt | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne først gætter og så måler i meter, centimeter, kilo, gram og deciliter og vælger enhed.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:estimate-lengths",
+     "types": [
+      "G2-637"
+     ],
+     "tool": "ruler",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:measure-with-ruler",
+     "types": [
+      "G2-235"
+     ],
+     "tool": "ruler",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:compare-lengths",
+     "types": [
+      "G2-236",
+      "G2-518"
+     ],
+     "tool": null,
+     "activity": "span-length-gap.how-much-longer.2-md-a-4",
+     "planDays": 2
+    },
+    {
+     "point": "2:mass-grams",
+     "types": [
+      "G2-632"
+     ],
+     "tool": "measurement-bench",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:mass-grams",
+     "id": "2:mass-grams#aflaes-vaegten-i-gram",
+     "types": [
+      "G2-261"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:read-jugs",
+     "types": [
+      "G2-503"
+     ],
+     "tool": "measurement-bench",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:litre-and-decilitre",
+     "types": [
+      "G2-147"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:choose-units",
+     "types": [
+      "G2-477"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-mat-penge",
+   "slug": "kroner-og-oere-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Kroner, sedler og 50 øre",
+   "metaTitle": "Penge i 2. klasse: Kroner og øre | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne betaler med mønter og sedler, regner i butikken, får penge tilbage og lærer 50-øren at kende.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#betal-det-praecise-beloeb",
+     "types": [
+      "G2-472",
+      "G2-291"
+     ],
+     "tool": "money-mat",
+     "activity": "money.count-out.2-md-c-8",
+     "planDays": 2
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#hvor-meget-faar-du-tilbage",
+     "types": [
+      "G2-293",
+      "G2-294"
+     ],
+     "tool": "money-mat",
+     "activity": "money.make-change.2-md-c-8",
+     "planDays": 2
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#betal-med-sedler",
+     "types": [
+      "G2-631"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:kroner-and-50-oere",
+     "types": [
+      "G2-200"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#hvor-meget-dyrere-er-det",
+     "types": [
+      "G2-295"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da2-mat-kort-koordinater",
+   "slug": "kort-veje-og-koordinater-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Kort, veje og koordinater",
+   "metaTitle": "Kort og koordinater i 2. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 2. klasse: {L} lektioner over {W} uger, hvor eleverne beskriver en vej på et kort, viser en robot vej, finder en fejl og læser felter i et kvadratnet.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:routes-on-a-plan",
+     "types": [
+      "G2-962"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:program-a-path",
+     "types": [
+      "G2-167"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#find-fejlen-i-ruten",
+     "types": [
+      "G2-505"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:grid-coordinates",
+     "types": [
+      "G2-279",
+      "G2-302"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da2-taenk-proev-dig-frem",
+   "slug": "proev-dig-frem-taenkeopgaver-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "thinking",
+   "title": "Prøv dig frem, og fortæl hvordan",
+   "metaTitle": "Tænkeopgaver til 2. klasse: Logik og gæt | Forløb",
+   "metaDescription": "Tænkeopgaver til 2. klasse: {L} lektioner over {W} uger, hvor eleverne prøver sig frem, finder alle muligheder, læser spor og fortæller, hvordan de tænkte.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "find-fem-fejl-g2389-12"
+     ],
+     "titles": {
+      "G2-388": "Find ti fejl"
+     }
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:logic-grid",
+     "id": "2:logic-grid#ja-nej-og-enten-eller",
+     "types": [
+      "G2-344"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:find-all-combinations",
+     "types": [
+      "G2-943"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:guess-and-check",
+     "types": [
+      "G2-002"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:ask-and-write-story-problems",
+     "types": [
+      "G2-961"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
   },
   {
    "id": "da3-dan-boger",
@@ -7589,6 +8882,1181 @@
     }
    ],
    "weeks": 2
+  },
+  {
+   "id": "da3-mat-tal-1000",
+   "slug": "tal-til-1000-og-afrunding-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Tal til 1.000 og afrunding",
+   "metaTitle": "Tal til 1.000 i 3. klasse: Afrunding | Forløb i matematik",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne læser og skriver trecifrede tal, regner med hundreder og runder af til tiere og hundreder.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:thousand-bundled",
+     "types": [
+      "G3-282"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:represent-numbers-to-1000",
+     "types": [
+      "G3-283"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:mental-math-hundreds-tens",
+     "types": [
+      "G3-633"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "id": "2:compare-order-3-digit#hvilken-plads-afgoer-det-sammenlign-tal",
+     "types": [
+      "G2-399",
+      "G2-398"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:round-to-ten",
+     "types": [
+      "G2-221",
+      "G2-346"
+     ],
+     "tool": "rounding-hill",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:rounding",
+     "types": [
+      "G3-388",
+      "G3-323"
+     ],
+     "tool": "rounding-hill",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-mat-plus-1000",
+   "slug": "plus-med-trecifrede-tal-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Plus med trecifrede tal",
+   "metaTitle": "Plus med trecifrede tal i 3. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne regner med egne mellemregninger, prøver opstilling med mente og tjekker med overslag.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:add-sub-by-place-value",
+     "types": [
+      "G3-649"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-255",
+      "G2-258"
+     ],
+     "tool": "exchange-machine",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-359"
+     ],
+     "tool": "exchange-machine",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#trecifret-plus-med-mente",
+     "types": [
+      "G3-361"
+     ],
+     "tool": null,
+     "activity": "place-value-regroup.add-compose-hundred.2-nbt-b-7",
+     "planDays": 2
+    },
+    {
+     "point": "3:explain-written-addition",
+     "types": [
+      "G3-291"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-389"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-mat-minus-1000",
+   "slug": "minus-og-lommeregner-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Minus med trecifrede tal, og lommeregneren",
+   "metaTitle": "Minus i 3. klasse: Låne, veksle og tjekke | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne trækker trecifrede tal fra hinanden, veksler, tjekker med plus og bruger lommeregneren.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:column-method",
+     "id": "2:column-method#minus-med-opstilling-veksl-en-tier",
+     "types": [
+      "G2-256"
+     ],
+     "tool": "exchange-machine",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:column-method",
+     "id": "2:column-method#minus-med-veksling-op-til-1",
+     "types": [
+      "G2-502"
+     ],
+     "tool": "exchange-machine",
+     "activity": "place-value-regroup.subtract-decompose.2-nbt-b-7",
+     "planDays": 2
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#minus-hen-over-et-nul",
+     "types": [
+      "G3-362",
+      "G3-360"
+     ],
+     "tool": "exchange-machine",
+     "activity": "place-value-regroup.subtract-decompose-hundred.2-nbt-b-7",
+     "planDays": 2
+    },
+    {
+     "point": "3:check-results",
+     "types": [
+      "G3-292"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:use-a-calculator",
+     "types": [
+      "G3-245"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:choose-method-exact-or-estimate",
+     "types": [
+      "G3-990"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "types": [
+      "G3-485"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-mat-tabeller-2-5",
+   "slug": "gangetabeller-2-3-4-5-og-10-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Tabellerne 2, 3, 4, 5 og 10",
+   "metaTitle": "2-, 3-, 4-, 5- og 10-tabellen i 3. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne lærer de første gangetabeller med grupper, hop på tallinjen og regnehistorier.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:mult-equal-groups",
+     "types": [
+      "G3-301",
+      "G3-302"
+     ],
+     "tool": null,
+     "activity": "array.equal-groups.2-oa-c-4",
+     "planDays": 2
+    },
+    {
+     "point": "3:mult-number-line",
+     "types": [
+      "G3-308"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-364"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#5-tabellen-og-10-tabellen",
+     "types": [
+      "G3-365",
+      "G3-366"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#3-tabellen",
+     "types": [
+      "G3-367"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#4-tabellen",
+     "types": [
+      "G3-368"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-371",
+      "G3-375"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-mat-tabeller-6-9",
+   "slug": "gangetabeller-6-7-8-og-9-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Tabellerne 6, 7, 8 og 9",
+   "metaTitle": "6-, 7-, 8- og 9-tabellen i 3. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne bygger de store tabeller op af dem, de kan, bruger smarte tricks og udfylder gangetabellen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#6-tabellen-med-smarte-tricks",
+     "types": [
+      "G3-402",
+      "G3-482"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#7-tabellen",
+     "types": [
+      "G3-403"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#8-tabellen",
+     "types": [
+      "G3-404"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#9-tabellen",
+     "types": [
+      "G3-405"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:commutative",
+     "id": "3:commutative#brug-det-du-ved-tricks-i",
+     "types": [
+      "G3-410"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#del-et-svaert-gangestykke-op",
+     "types": [
+      "G3-483",
+      "G3-407"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "id": "3:muldiv-word-problems#regnehistorier-tre-blandede-opgaver",
+     "types": [
+      "G3-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da3-mat-division",
+   "slug": "division-og-rest-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Division: del ud, og lav grupper",
+   "metaTitle": "Division i 3. klasse: Del ligeligt og rest | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne deler ud, laver grupper, bruger gangetabellen baglæns og ser, hvad der bliver til overs.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:division-sharing",
+     "types": [
+      "G3-309"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:division-repeated-subtraction",
+     "types": [
+      "G3-310"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "types": [
+      "G3-311",
+      "G3-369"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "id": "3:mult-div-relationship#find-den-manglende-faktor",
+     "types": [
+      "G3-312"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "id": "3:muldiv-word-problems#regnehistorier-del-ligeligt-eller-lav-grupper",
+     "types": [
+      "G3-372",
+      "G3-373"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:division-remainder",
+     "types": [
+      "G3-380",
+      "G3-377"
+     ],
+     "tool": "lids",
+     "activity": null,
+     "planDays": 2,
+     "avoid": [
+      "division-med-rest-svaer-sommer-g3380",
+      "division-med-rest-strand-g3380-2"
+     ]
+    },
+    {
+     "point": "3:operation-words",
+     "types": [
+      "G3-297"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-mat-statistik-chance",
+   "slug": "statistik-og-chance-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Undersøg selv: statistik og chance",
+   "metaTitle": "Statistik og chance i 3. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne aflæser og tegner diagrammer, laver deres egen undersøgelse og prøver chancer af.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-332",
+      "G3-334"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "avoid": [
+      "diagrammer-svaer-strand-g3332"
+     ]
+    },
+    {
+     "point": "3:scaled-graphs",
+     "id": "3:scaled-graphs#naar-et-billede-betyder-fem",
+     "types": [
+      "G3-333"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:scaled-graphs",
+     "id": "3:scaled-graphs#min-egen-undersoegelse-fra-spoergsmaal-til",
+     "types": [
+      "G3-632"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:two-way-table",
+     "types": [
+      "G3-183"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:chance-more-likely",
+     "types": [
+      "G3-484"
+     ],
+     "tool": "draw-bag",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:chance-experiments",
+     "types": [
+      "G3-288"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-mat-tid-temperatur",
+   "slug": "klokken-tid-og-temperatur-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Klokken på minuttet, tid og temperatur",
+   "metaTitle": "Klokken i 3. klasse: 24-timers ur og tid | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne læser uret på minuttet, bruger 24 timer, regner med tid og aflæser et termometer.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:time-to-minute",
+     "types": [
+      "G3-354"
+     ],
+     "tool": "learning-clock",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:time-12-24",
+     "types": [
+      "G3-355"
+     ],
+     "tool": null,
+     "activity": "clock-convert.12-24.2-md-c-7",
+     "planDays": 1
+    },
+    {
+     "point": "3:elapsed-duration",
+     "id": "3:elapsed-duration#hvor-lang-tid-er-der-gaaet",
+     "types": [
+      "G3-344",
+      "G3-475"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:add-subtract-time",
+     "types": [
+      "G3-356"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:timetables",
+     "types": [
+      "G3-850"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:thermometer",
+     "types": [
+      "G3-345"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:temperatures-below-zero",
+     "types": [
+      "G3-196"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-mat-broeker",
+   "slug": "broeker-i-hverdagen-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Brøker i hverdagen",
+   "metaTitle": "Brøker i 3. klasse: Halve, tredjedele og kvarte | Matematik",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne deler i lige store dele, skriver brøker, finder en del af en mængde og sætter brøker på tallinjen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:equal-shares-shapes",
+     "id": "2:equal-shares-shapes#halve-tredjedele-og-fjerdedele",
+     "types": [
+      "G2-229",
+      "G2-231"
+     ],
+     "tool": "fraction-kitchen",
+     "activity": "fractions.partition-thirds.2-g-a-3",
+     "planDays": 2
+    },
+    {
+     "point": "3:partition-equal-areas",
+     "types": [
+      "G3-343"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:fraction-unit-build",
+     "types": [
+      "G3-315",
+      "G3-316"
+     ],
+     "tool": "fraction-kitchen",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:more-parts-smaller-parts",
+     "types": [
+      "G2-841"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:fraction-of-set",
+     "types": [
+      "G3-320"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:fraction-number-line",
+     "types": [
+      "G3-481",
+      "G3-317"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-mat-decimaltal",
+   "slug": "decimaltal-og-penge-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Decimaltal i hverdagen: 12,50 kr. og 1,5 meter",
+   "metaTitle": "Decimaltal i 3. klasse: Penge og længde | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne møder kommaet i priser og længder, lægger priser sammen og vurderer, om pengene rækker.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:tenths-and-decimals",
+     "types": [
+      "G3-195"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:comma-notation-money-length",
+     "types": [
+      "G3-640"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:add-subtract-prices",
+     "types": [
+      "G3-181"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "id": "3:estimate-by-rounding#er-der-penge-nok-lav-et",
+     "types": [
+      "G3-641"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-mat-laengde-areal",
+   "slug": "laengde-omkreds-og-areal-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Længde, omkreds og areal",
+   "metaTitle": "Omkreds og areal i 3. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne anslår og måler fra millimeter til kilometer, går langs kanten og tæller kvadrater.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:measure-with-ruler",
+     "id": "2:measure-with-ruler#millimeter-maal-og-tegn-praecist",
+     "types": [
+      "G3-638"
+     ],
+     "tool": "ruler",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:convert-and-order-quantities",
+     "types": [
+      "G3-176"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:kilometres-and-metres",
+     "types": [
+      "G3-639"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:perimeter",
+     "types": [
+      "G3-337"
+     ],
+     "tool": "unroll-tape",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:same-perimeter",
+     "types": [
+      "G3-339"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:area-model",
+     "types": [
+      "G3-313"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:area-model",
+     "id": "3:area-model#rektanglets-areal-laengde-gange-bredde",
+     "types": [
+      "G3-488"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:same-area",
+     "types": [
+      "G3-338"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-mat-vaegt-rumfang",
+   "slug": "vaegt-og-rumfang-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Vægt og rumfang",
+   "metaTitle": "Vægt og rumfang i 3. klasse: kg, g, l, dl | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne anslår og vejer i gram og kilogram, måler i liter og deciliter og bygger tårne af klodser.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:weights-benchmarks-weighing",
+     "types": [
+      "G3-294"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:mass-grams",
+     "id": "2:mass-grams#aflaes-vaegt-og-maalebaeger",
+     "types": [
+      "G2-262",
+      "G2-252"
+     ],
+     "tool": "measurement-bench",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:litre-decilitre-centilitre",
+     "types": [
+      "G3-180"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:volume-cubes",
+     "types": [
+      "G3-346"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-mat-geometri",
+   "slug": "vinkler-firkanter-og-spejling-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Vinkler, firkanter, spejling og net",
+   "metaTitle": "Geometri i 3. klasse: Vinkler og symmetri | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne finder rette vinkler, sorterer firkanter, spejler, folder kasser og læser koordinater.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:lines-parallel-perpendicular",
+     "types": [
+      "G2-963"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:right-angles",
+     "types": [
+      "G3-341"
+     ],
+     "tool": "shape-stretcher",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:classify-quadrilaterals",
+     "types": [
+      "G3-340"
+     ],
+     "tool": "shape-stretcher",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:symmetry",
+     "types": [
+      "G3-342"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:symmetry-complete",
+     "id": "2:symmetry-complete#spejling-tegn-den-anden-halvdel",
+     "types": [
+      "G2-268",
+      "G2-265"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:3d-faces-edges-vertices",
+     "id": "2:3d-faces-edges-vertices#klip-og-fold-fra-udfoldning-til",
+     "types": [
+      "G2-478"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:grid-coordinates",
+     "id": "2:grid-coordinates#koordinater-skriv-dem-selv",
+     "types": [
+      "G2-303",
+      "G2-308"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-mat-moenstre",
+   "slug": "talmoenstre-og-figurfoelger-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Talmønstre, figurfølger og ligevægt",
+   "metaTitle": "Talmønstre og figurfølger i 3. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne finder regler i tal og figurer, bruger talmaskiner og får begge sider af lighedstegnet til at passe.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:arithmetic-patterns",
+     "types": [
+      "G3-329",
+      "G3-326"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:figure-sequences",
+     "types": [
+      "G3-244"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:input-output",
+     "types": [
+      "G3-328"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:balance-equations",
+     "types": [
+      "G3-350"
+     ],
+     "tool": "number-balance",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:parity-of-sums",
+     "types": [
+      "G3-386"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-mat-store-gangestykker",
+   "slug": "store-gangestykker-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Større gangestykker i små trin",
+   "metaTitle": "Gange med tiere i 3. klasse: 4 · 37 | Matematikforløb",
+   "metaDescription": "Matematik i 3. klasse: {L} lektioner over {W} uger, hvor eleverne ganger med tiere, deler et stort gangestykke op i små trin og løser regnehistorier i to trin.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#gang-med-tiere-4-30",
+     "types": [
+      "G3-491"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:multiply-in-steps",
+     "types": [
+      "G3-636"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:four-representations",
+     "types": [
+      "G3-008"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "id": "3:two-step-word-problems#regnehistorier-i-to-trin-gange-og",
+     "types": [
+      "G3-486"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-taenk-strategier",
+   "slug": "loes-problemer-med-strategier-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "thinking",
+   "title": "Løs problemer: vælg en vej, og begrund",
+   "metaTitle": "Problemløsning i 3. klasse: Strategier og logik | Forløb",
+   "metaDescription": "Problemløsning i 3. klasse: {L} lektioner over {W} uger, hvor eleverne vælger en strategi, løser logikopgaver, finder alle muligheder og begrunder deres svar.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ],
+     "tool": "sorting-hoops",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378",
+      "G3-379"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:latin-square-sudoku",
+     "types": [
+      "G3-348"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:magic-squares",
+     "types": [
+      "G3-349"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:choose-a-strategy",
+     "types": [
+      "G3-006"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:count-all-possibilities",
+     "types": [
+      "G3-646"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:always-sometimes-never",
+     "types": [
+      "G3-007"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:invent-word-problems",
+     "types": [
+      "G3-290"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
   }
  ],
  "plans": [
@@ -7726,6 +10194,30 @@
    ]
   },
   {
+   "id": "plan-2-math",
+   "slug": "aarsplan-matematik-2-klasse",
+   "grade": "2",
+   "subject": "math",
+   "title": "Matematik i 2. klasse: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for matematik i 2. klasse: {units} forløb uge for uge",
+   "metaDescription": "Årsplan for matematik i 2. klasse: {units} forløb med plus og minus til 100, gange, dele, klokken, måling, penge og tal til 1.000 fordelt på {weeks} skoleuger.",
+   "units": [
+    "da2-mat-tal-100-igen",
+    "da2-mat-plus-minus-100",
+    "da2-mat-regnehistorier-100",
+    "da2-mat-talmoenstre",
+    "da2-mat-former",
+    "da2-mat-gange",
+    "da2-mat-dele",
+    "da2-mat-statistik-chance",
+    "da2-mat-klokken",
+    "da2-mat-tal-1000",
+    "da2-mat-maaling",
+    "da2-mat-penge",
+    "da2-mat-kort-koordinater"
+   ]
+  },
+  {
    "id": "plan-3-literacy",
    "slug": "aarsplan-dansk-3-klasse",
    "grade": "3",
@@ -7753,6 +10245,32 @@
     "da3-dan-net",
     "da3-dan-skrift",
     "da3-dan-norden"
+   ]
+  },
+  {
+   "id": "plan-3-math",
+   "slug": "aarsplan-matematik-3-klasse",
+   "grade": "3",
+   "subject": "math",
+   "title": "Matematik i 3. klasse: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for matematik i 3. klasse: {units} forløb uge for uge",
+   "metaDescription": "Årsplan for matematik i 3. klasse: {units} forløb med tal til 1.000, opstilling, gangetabeller, division, brøker, decimaltal og areal fordelt på {weeks} skoleuger.",
+   "units": [
+    "da3-mat-tal-1000",
+    "da3-mat-plus-1000",
+    "da3-mat-minus-1000",
+    "da3-mat-tabeller-2-5",
+    "da3-mat-tabeller-6-9",
+    "da3-mat-division",
+    "da3-mat-statistik-chance",
+    "da3-mat-tid-temperatur",
+    "da3-mat-broeker",
+    "da3-mat-decimaltal",
+    "da3-mat-laengde-areal",
+    "da3-mat-vaegt-rumfang",
+    "da3-mat-geometri",
+    "da3-mat-moenstre",
+    "da3-mat-store-gangestykker"
    ]
   }
  ],

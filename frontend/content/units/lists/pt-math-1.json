@@ -137,6 +137,7 @@
    "points": [
     {
      "point": "K:number-bonds-k",
+     "id": "separo-o-5-e-o-6",
      "types": [
       "K-273",
       "K-414"
@@ -146,6 +147,7 @@
     },
     {
      "point": "K:number-bonds-k",
+     "id": "separo-o-7-e-o-8",
      "types": [
       "K-415",
       "K-416"
@@ -155,6 +157,7 @@
     },
     {
      "point": "K:number-bonds-k",
+     "id": "o-9-acho-todos-os-jeitos",
      "types": [
       "K-417",
       "K-638"
@@ -173,6 +176,7 @@
     },
     {
      "point": "1:make-10",
+     "id": "quantas-estao-escondidas",
      "types": [
       "K-457"
      ],
@@ -227,6 +231,7 @@
     },
     {
      "point": "1:add-within-10-models",
+     "id": "adicoes-com-domino-e-com-desenhos",
      "types": [
       "G1-110",
       "G1-102"
@@ -236,6 +241,7 @@
     },
     {
      "point": "1:count-on-back-hops",
+     "id": "salto-para-a-frente-salto-para",
      "types": [
       "G1-118",
       "G1-119"
@@ -245,6 +251,7 @@
     },
     {
      "point": "1:add-within-10-models",
+     "id": "o-zero-na-adicao-e-na",
      "types": [
       "G1-673"
      ],
@@ -300,6 +307,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "junta-ou-tira",
      "types": [
       "G1-238",
       "G1-239"
@@ -309,6 +317,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "desenho-o-problema-e-resolvo-do",
      "types": [
       "K-642",
       "K-643"
@@ -318,6 +327,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "escolho-a-conta-e-invento-um",
      "types": [
       "G1-512",
       "G1-513"
@@ -356,6 +366,7 @@
     },
     {
      "point": "1:days-months-seasons",
+     "id": "os-doze-meses-do-ano",
      "types": [
       "G1-320",
       "G1-321"
@@ -365,6 +376,7 @@
     },
     {
      "point": "2:calendar",
+     "id": "leio-o-calendario-do-mes",
      "types": [
       "G2-298",
       "G2-312"
@@ -374,6 +386,7 @@
     },
     {
      "point": "2:calendar",
+     "id": "escrevo-a-data-de-hoje",
      "types": [
       "G1-526"
      ],
@@ -402,6 +415,7 @@
    "points": [
     {
      "point": "2:bundle-ten-ones",
+     "id": "dez-unidades-formam-uma-dezena",
      "types": [
       "G2-206"
      ],
@@ -418,6 +432,7 @@
     },
     {
      "point": "K:teen-numbers",
+     "id": "encho-dois-quadros-de-dez",
      "types": [
       "K-448",
       "K-637"
@@ -436,6 +451,7 @@
     },
     {
      "point": "1:number-line-placement",
+     "id": "a-reta-numerica-de-0-a",
      "types": [
       "G1-275"
      ],
@@ -444,6 +460,7 @@
     },
     {
      "point": "K:count-forward-missing",
+     "id": "conto-a-partir-de-qualquer-numero",
      "types": [
       "K-632"
      ],
@@ -461,6 +478,7 @@
     },
     {
      "point": "1:ordinal-numbers",
+     "id": "na-fila-da-quadrilha-quantos-vem",
      "types": [
       "G1-905"
      ],
@@ -490,6 +508,7 @@
     },
     {
      "point": "1:shape-attributes",
+     "id": "escrevo-o-nome-das-figuras",
      "types": [
       "G1-382"
      ],
@@ -576,6 +595,7 @@
     },
     {
      "point": "1:fluency-within-20",
+     "id": "como-voce-faz-7-8-comparo",
      "types": [
       "G1-674"
      ],
@@ -584,6 +604,7 @@
     },
     {
      "point": "1:fact-families",
+     "id": "troco-a-ordem-3-9-e",
      "types": [
       "G1-562"
      ],
@@ -601,6 +622,7 @@
     },
     {
      "point": "1:fluency-within-20",
+     "id": "pratico-a-adicao-ate-20",
      "types": [
       "G1-216",
       "G1-561"
@@ -622,6 +644,7 @@
    "points": [
     {
      "point": "1:fluency-within-20",
+     "id": "tiro-passando-pela-dezena",
      "types": [
       "G1-556"
      ],
@@ -630,6 +653,7 @@
     },
     {
      "point": "1:fact-families",
+     "id": "penso-na-adicao-para-subtrair",
      "types": [
       "G1-566"
      ],
@@ -638,6 +662,7 @@
     },
     {
      "point": "1:count-on-back-hops",
+     "id": "a-diferenca-conto-do-8-ate",
      "types": [
       "G1-677"
      ],
@@ -646,6 +671,7 @@
     },
     {
      "point": "1:doubles-halves",
+     "id": "a-metade-divido-12-para-dois",
      "types": [
       "G1-288",
       "G1-297"
@@ -655,6 +681,7 @@
     },
     {
      "point": "1:fact-families",
+     "id": "familias-de-contas-ate-20",
      "types": [
       "G1-220",
       "G1-222"
@@ -664,6 +691,7 @@
     },
     {
      "point": "1:missing-number-equations",
+     "id": "descubro-o-numero-que-falta-ate",
      "types": [
       "G1-215"
      ],
@@ -672,6 +700,7 @@
     },
     {
      "point": "1:fluency-within-20",
+     "id": "pratico-a-subtracao-ate-20",
      "types": [
       "G1-217",
       "G1-428"
@@ -702,6 +731,7 @@
     },
     {
      "point": "1:picture-graphs-sort-count",
+     "id": "o-que-tem-mais-quantos-a",
      "types": [
       "G1-142"
      ],
@@ -719,6 +749,7 @@
     },
     {
      "point": "1:bar-graphs",
+     "id": "conto-e-pinto-as-colunas",
      "types": [
       "G1-147"
      ],
@@ -735,6 +766,7 @@
     },
     {
      "point": "2:calendar",
+     "id": "o-grafico-dos-nossos-aniversarios",
      "types": [
       "G1-525"
      ],
@@ -755,6 +787,7 @@
    "points": [
     {
      "point": "1:word-problems",
+     "id": "que-parte-esta-faltando",
      "types": [
       "G1-567"
      ],
@@ -763,6 +796,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "o-que-aconteceu-quantos-havia-antes",
      "types": [
       "G1-568",
       "G1-569"
@@ -772,6 +806,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "quantos-a-mais-probleminhas-de-comparar",
      "types": [
       "G1-511"
      ],
@@ -788,6 +823,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "escrevo-a-pergunta-desenho-e-respondo",
      "types": [
       "G1-571",
       "G1-572"
@@ -797,6 +833,7 @@
     },
     {
      "point": "1:add-three-addends",
+     "id": "probleminhas-com-tres-numeros",
      "types": [
       "G1-570"
      ],
@@ -841,6 +878,7 @@
     },
     {
      "point": "1:measure-length-units",
+     "id": "palmos-pes-e-passos-primeiro-estimo",
      "types": [
       "G1-675"
      ],
@@ -849,6 +887,7 @@
     },
     {
      "point": "1:measure-length-units",
+     "id": "meco-sem-deixar-espaco",
      "types": [
       "G1-139",
       "G1-574"
@@ -895,6 +934,7 @@
     },
     {
      "point": "1:coins",
+     "id": "qual-carteira-tem-mais-dinheiro",
      "types": [
       "G1-232"
      ],
@@ -903,6 +943,7 @@
     },
     {
      "point": "1:coins",
+     "id": "vale-1-real-troco-moedas-e",
      "types": [
       "G1-921"
      ],
@@ -919,6 +960,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "a-barraca-de-brinquedos-compro-e",
      "types": [
       "G1-671"
      ],
@@ -948,6 +990,7 @@
     },
     {
      "point": "1:tens-and-ones",
+     "id": "conto-as-dezenas-10-20-30",
      "types": [
       "G1-563"
      ],
@@ -956,6 +999,7 @@
     },
     {
      "point": "1:tens-and-ones",
+     "id": "contamos-ate-100-faco-grupos-de",
      "types": [
       "G1-904"
      ],
@@ -964,6 +1008,7 @@
     },
     {
      "point": "1:tens-and-ones",
+     "id": "dezenas-e-unidades",
      "types": [
       "G1-120",
       "G1-121"
@@ -973,6 +1018,7 @@
     },
     {
      "point": "1:number-words",
+     "id": "trinta-quarenta-cinquenta-por-extenso",
      "types": [
       "G1-224",
       "G1-226"
@@ -1031,6 +1077,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "somo-e-subtraio-unidades",
      "types": [
       "G1-559"
      ],
@@ -1047,6 +1094,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "somar-9-mais-10-menos-1",
      "types": [
       "G1-906"
      ],
@@ -1055,6 +1103,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "tiro-de-uma-dezena-inteira-50",
      "types": [
       "G1-907"
      ],
@@ -1075,6 +1124,7 @@
    "points": [
     {
      "point": "2:chance-certain-possible",
+     "id": "com-certeza-talvez-impossivel",
      "types": [
       "G2-507"
      ],

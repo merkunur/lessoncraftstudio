@@ -73,6 +73,7 @@
     },
     {
      "point": "3:read-the-label",
+     "id": "leo-la-etiqueta-sellos-y-alergenos",
      "types": [
       "G3-884"
      ],

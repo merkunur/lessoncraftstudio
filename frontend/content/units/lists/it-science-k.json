@@ -87,6 +87,7 @@
     },
     {
      "point": "K:human-body",
+     "id": "il-mio-viso-e-le-parti",
      "types": [
       "K-344",
       "K-361",
@@ -198,6 +199,7 @@
     },
     {
      "point": "K:body-needs",
+     "id": "sto-bene-o-sto-male-lo",
      "needs": "it-science-1",
      "title": "Sto bene o sto male? Lo dico a un grande",
      "line": "INF25.F12 INF25.2.O4 CIVI.1"
@@ -216,6 +218,7 @@
    "points": [
     {
      "point": "K:seasons",
+     "id": "vestiti-dell-estate-e-dell-inverno",
      "types": [
       "K-207"
      ],
@@ -233,6 +236,7 @@
     },
     {
      "point": "K:weather-temperature",
+     "id": "caldo-o-freddo",
      "types": [
       "K-211",
       "K-365"

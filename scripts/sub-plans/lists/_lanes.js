@@ -16,7 +16,8 @@
  *                                 module.exports = { LESSONS: { math: { early: [[kind, minutes, point, type] × 4], middle: …, late: … } },
  *                                   typeCap: 4, capClosing: 5, capLowerG3: 6, preferFresh: 30, easyFor, lastResort, workshop, keyOf, text };
  *                                 a number, or a function with the arguments _lesson-weeks.js gives it; `text(t, S, G)` may change the three texts
- *                                 of its lessons; late: true puts the lane at the end of the order (its class's other lanes keep their pages).
+ *                                 of its lessons; beforePlan: true (2026-12-29) lets the three lessons for any day stand while the class has no plan of the year yet
+ *                                 (its first unit alone; a plan has at least 3 units): take it out when the plan is placed; late: true puts the lane at the end of the order (its class's other lanes keep their pages).
  *   <loc>-rings-<lane>.js         module.exports = (grade, subject, week or time of year, kind) => what the class does together without a sheet
  *                                 in that phase, or null (its sheet becomes a spare one); module.exports.pause the same for a movement break.
  *   sub-hand.<loc>-<lane>.js      address of a page → the direction it prints, where page-instructions.js cannot read it.
@@ -91,6 +92,7 @@ function language(words) {
     ORDER: [...order.filter((x) => !late(x)), ...order.filter(late)],
     LESSONS,
     typeCap: hook('typeCap'), capClosing: hook('capClosing'), capLowerG3: hook('capLowerG3'), preferFresh: hook('preferFresh'),
+    beforePlan: (g, s) => !!at(g, s).lessons.beforePlan,
     easyFor: (...a) => hook('easyFor')(...a) || null, lastResort: (...a) => hook('lastResort')(...a) || '', workshop: (...a) => hook('workshop')(...a) || null,
     keyOf: (subject, e) => { const f = at(String(e.point).split(':')[0], subject).lessons.keyOf; return f ? f(subject, e) : null; },
     oral: (g, s, ...a) => { const r = at(g, s).rings; return (r && r(g, s, ...a)) || null; },

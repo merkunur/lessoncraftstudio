@@ -419,7 +419,634 @@
     }
    ],
    "writing": "placement-sentence-writing"
+  },
+  {
+   "id": "placement-counting-number-sense",
+   "path": "counting-number-sense",
+   "subject": "math",
+   "slug": "niveautjek-tal-og-taelling",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "da1-mat-tal-til-10",
+     "lesson": "1:compare-order-two-digit",
+     "n": 2,
+     "title": "Større, mindre eller lig med",
+     "type": "G1-114",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-mat-tal-til-10",
+      "unitSlug": "tal-til-10-og-talvenner-1-klasse",
+      "unitTitle": "Tallene 0–10 og talvenner",
+      "lesson": "1:write-digits-clearly",
+      "n": 1,
+      "title": "Skriv tallene 0 til 9 i et ternet hæfte",
+      "grade": "1",
+      "reason": "The first step of the ladder: a child who cannot tell which of two numbers to 10 is bigger starts with the first lesson of 1. klasse, the numerals 0 to 9."
+     }
+    },
+    {
+     "unit": "da1-mat-tal-til-20",
+     "lesson": "1:number-line-placement",
+     "n": 3,
+     "title": "Hvor på tallinjen bor tallet?",
+     "type": "G1-274",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-mat-tal-til-20",
+      "unitSlug": "tallene-0-til-20-1-klasse",
+      "unitTitle": "Tallene 0–20",
+      "lesson": "1:tens-and-ones",
+      "n": 1,
+      "title": "Elleve til nitten: en tier og nogle enere",
+      "grade": "1",
+      "reason": "Lessons 1 and 2 of the unit teach the numbers 11 to 19 and their names; no step of this ladder has asked them. A child who cannot place the numbers on the line starts there."
+     }
+    },
+    {
+     "unit": "da1-mat-tal-til-100",
+     "lesson": "1:skip-counting",
+     "n": 6,
+     "title": "Tæl i spring på 10 og 2",
+     "type": "G1-123",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-mat-tal-til-100",
+      "unitSlug": "tallene-til-100-1-klasse",
+      "unitTitle": "Tallene til 100: tiere og enere",
+      "lesson": "K:count-forward-missing",
+      "n": 1,
+      "title": "Tæl videre til 100",
+      "grade": "1",
+      "reason": "Counting on to 100, the hundred chart and counting in tens (lessons 1 to 3) come before counting in steps and have no step."
+     }
+    },
+    {
+     "unit": "da1-mat-tal-til-100",
+     "lesson": "1:compare-order-two-digit#hvilket-tal-er-stoerst",
+     "n": 7,
+     "title": "Hvilket tal er størst?",
+     "type": "G1-137",
+     "grade": "1"
+    },
+    {
+     "unit": "da1-mat-talnavne",
+     "lesson": "1:danish-ones-first",
+     "n": 3,
+     "title": "Enerne først: syvogtredive er 37",
+     "type": "G1-181",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-mat-talnavne",
+      "unitSlug": "danske-talord-halvtreds-tres-1-klasse",
+      "unitTitle": "Tallenes navne: halvtreds, tres og halvfjerds",
+      "lesson": "1:danish-tens-names",
+      "n": 1,
+      "title": "Halvtreds, tres, halvfjerds, firs, halvfems",
+      "grade": "1",
+      "reason": "The names of the tens (halvtreds, tres, halvfjerds …) are taught in lesson 1 and have no step. A child who mixes the names up starts there."
+     }
+    },
+    {
+     "unit": "da2-mat-tal-100-igen",
+     "lesson": "2:hundreds-chart-moves",
+     "n": 6,
+     "title": "Hop på hundredtavlen",
+     "type": "G2-321",
+     "grade": "2"
+    },
+    {
+     "unit": "da2-mat-tal-100-igen",
+     "lesson": "2:number-line-not-from-zero",
+     "n": 7,
+     "title": "Tallinjer, der ikke begynder ved nul",
+     "type": "G2-305",
+     "grade": "2"
+    },
+    {
+     "unit": "da2-mat-tal-1000",
+     "lesson": "2:hundred-more-less",
+     "n": 7,
+     "title": "100 mere, 100 mindre",
+     "type": "G2-226",
+     "grade": "2",
+     "startAt": {
+      "unit": "da2-mat-tal-1000",
+      "unitSlug": "trecifrede-tal-2-klasse",
+      "unitTitle": "Hundreder: tal til 1.000",
+      "lesson": "2:read-build-3-digit",
+      "n": 1,
+      "title": "Læs klodserne: hundreder, tiere og enere",
+      "grade": "2",
+      "reason": "The hundreds begin in lesson 1 of this unit and this ladder has asked none of its lessons before."
+     }
+    }
+   ]
+  },
+  {
+   "id": "placement-addition-subtraction-facts",
+   "path": "addition-subtraction-facts",
+   "subject": "math",
+   "slug": "niveautjek-plus-og-minus",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "da1-mat-tal-til-10",
+     "lesson": "1:make-10",
+     "n": 6,
+     "title": "Tiervenner: to tal, der giver 10",
+     "type": "G1-106",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-mat-tal-til-10",
+      "unitSlug": "tal-til-10-og-talvenner-1-klasse",
+      "unitTitle": "Tallene 0–10 og talvenner",
+      "lesson": "K:number-bonds-k",
+      "n": 3,
+      "title": "Talvenner til 5 og 6",
+      "grade": "1",
+      "reason": "The pairs that make 5 to 9 (lessons 3 to 5) come before the pairs that make 10 and have no step."
+     }
+    },
+    {
+     "unit": "da1-mat-plus-minus-10",
+     "lesson": "1:fluency-within-20",
+     "n": 8,
+     "title": "Hovedregning til 10",
+     "type": "G1-214",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-mat-plus-minus-10",
+      "unitSlug": "plus-og-minus-til-10-1-klasse",
+      "unitTitle": "Plus og minus til 10",
+      "lesson": "1:add-within-10-models",
+      "n": 1,
+      "title": "Læg sammen med billeder og dominobrikker",
+      "grade": "1",
+      "reason": "The step asks the last lesson of the unit, where the facts to 10 are practised. A child who does not know them starts with adding and taking away with pictures."
+     }
+    },
+    {
+     "unit": "da1-mat-plus-20",
+     "lesson": "1:fluency-within-20#foerst-til-tieren-saa-resten",
+     "n": 3,
+     "title": "Først til tieren, så resten",
+     "type": "G1-439",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:fluency-within-20#oev-plus-til-20",
+       "n": 7,
+       "title": "Øv plus til 20",
+       "type": "G1-216"
+      }
+     ]
+    },
+    {
+     "unit": "da1-mat-minus-20",
+     "lesson": "1:fluency-within-20#minus-ned-over-tieren",
+     "n": 1,
+     "title": "Minus ned over tieren",
+     "type": "G1-556",
+     "grade": "1"
+    },
+    {
+     "unit": "da2-mat-plus-minus-100",
+     "lesson": "1:open-number-line",
+     "n": 4,
+     "title": "Plus med hop på den tomme tallinje",
+     "type": "G2-500",
+     "grade": "2",
+     "startAt": {
+      "unit": "da2-mat-plus-minus-100",
+      "unitSlug": "plus-og-minus-til-100-2-klasse",
+      "unitTitle": "Plus og minus til 100 på din egen måde",
+      "lesson": "1:mental-math-to-100",
+      "n": 1,
+      "title": "Læg tiere til, læg enere til",
+      "grade": "2",
+      "reason": "Adding tens and going over the next ten (lessons 1 and 2) come before two numbers of two digits and have no step."
+     }
+    },
+    {
+     "unit": "da2-mat-plus-minus-100",
+     "lesson": "1:open-number-line#minus-med-hop-paa-den-tomme",
+     "n": 5,
+     "title": "Minus med hop på den tomme tallinje",
+     "type": "G2-501",
+     "grade": "2"
+    },
+    {
+     "unit": "da3-mat-plus-1000",
+     "lesson": "3:column-regrouping#trecifret-plus-med-mente",
+     "n": 4,
+     "title": "Trecifret plus med mente",
+     "type": "G3-361",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:column-regrouping",
+       "n": 3,
+       "title": "Plus med mente",
+       "type": "G3-359"
+      }
+     ],
+     "startAt": {
+      "unit": "da3-mat-plus-1000",
+      "unitSlug": "plus-med-trecifrede-tal-3-klasse",
+      "unitTitle": "Plus med trecifrede tal",
+      "lesson": "3:add-sub-by-place-value",
+      "n": 1,
+      "title": "Skriv dine mellemregninger: 247 + 135",
+      "grade": "3",
+      "reason": "The unit builds the written ways up from hundreds, tens and ones apart; no step has asked them. A child who stops here starts at lesson 1."
+     }
+    },
+    {
+     "unit": "da3-mat-minus-1000",
+     "lesson": "2:column-method#minus-med-veksling-op-til-1",
+     "n": 2,
+     "title": "Minus med veksling op til 1.000",
+     "type": "G2-502",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "2:column-method#minus-med-opstilling-veksl-en-tier",
+       "n": 1,
+       "title": "Minus med opstilling: øverst det, du har",
+       "type": "G2-256"
+      }
+     ],
+     "startAt": {
+      "unit": "da3-mat-minus-1000",
+      "unitSlug": "minus-og-lommeregner-3-klasse",
+      "unitTitle": "Minus med trecifrede tal, og lommeregneren",
+      "lesson": "2:column-method#minus-med-opstilling-veksl-en-tier",
+      "n": 1,
+      "title": "Minus med opstilling: øverst det, du har",
+      "grade": "3",
+      "reason": "Lesson 1 of the unit teaches the exchange of one ten with two-digit numbers and has no step."
+     }
+    }
+   ],
+   "looseOfUnits": "(da-units-math-23, 2026-12-29) Plus and minus to 10 and over the ten are a small set of facts, and the unit checks and the checks of the year of 1. klasse ask nearly all of them. Facts are learned by heart and asked again on purpose, and a placement check is given once, at the start of the year or when a child joins the class, so a step may ask a fact a unit check asks; forms A and B never share one."
+  },
+  {
+   "id": "placement-place-value",
+   "path": "place-value",
+   "subject": "math",
+   "slug": "niveautjek-enere-tiere-hundreder",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "da1-mat-tal-til-20",
+     "lesson": "1:tens-and-ones",
+     "n": 1,
+     "title": "Elleve til nitten: en tier og nogle enere",
+     "type": "G1-564",
+     "grade": "1"
+    },
+    {
+     "unit": "da1-mat-tal-til-100",
+     "lesson": "1:tens-and-ones#tiere-og-enere",
+     "n": 4,
+     "title": "Tiere og enere",
+     "type": "G1-120",
+     "grade": "1",
+     "startAt": {
+      "unit": "da1-mat-tal-til-100",
+      "unitSlug": "tallene-til-100-1-klasse",
+      "unitTitle": "Tallene til 100: tiere og enere",
+      "lesson": "1:tens-and-ones#tael-i-tiere-10-20-30",
+      "n": 3,
+      "title": "Tæl i tiere: 10, 20, 30",
+      "grade": "1",
+      "reason": "Counting in tens is lesson 3, right before this one, and has no step. A child who does not see the tens starts there."
+     }
+    },
+    {
+     "unit": "da1-mat-tal-til-100",
+     "lesson": "1:one-ten-more-less",
+     "n": 5,
+     "title": "1 mere, 10 mere",
+     "type": "G1-131",
+     "grade": "1"
+    },
+    {
+     "unit": "da2-mat-tal-100-igen",
+     "lesson": "2:bundle-ten-ones",
+     "n": 3,
+     "title": "Bundt ti: tiere og enere",
+     "type": "G1-560",
+     "grade": "2"
+    },
+    {
+     "unit": "da2-mat-tal-1000",
+     "lesson": "2:read-build-3-digit",
+     "n": 1,
+     "title": "Læs klodserne: hundreder, tiere og enere",
+     "type": "G2-222",
+     "grade": "2"
+    },
+    {
+     "unit": "da2-mat-tal-1000",
+     "lesson": "2:expanded-form-digit-value#cifferdetektiv-hvad-er-cifferet-vaerd",
+     "n": 5,
+     "title": "Cifferdetektiv: hvad er cifferet værd?",
+     "type": "G2-225",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:expanded-form-digit-value",
+       "n": 4,
+       "title": "Del tallet op: 347 = 300 + 40 + 7",
+       "type": "G2-223"
+      }
+     ],
+     "startAt": {
+      "unit": "da2-mat-tal-1000",
+      "unitSlug": "trecifrede-tal-2-klasse",
+      "unitTitle": "Hundreder: tal til 1.000",
+      "lesson": "2:expanded-form-digit-value",
+      "n": 4,
+      "title": "Del tallet op: 347 = 300 + 40 + 7",
+      "grade": "2",
+      "reason": "Taking a number apart into hundreds, tens and ones (lesson 4) comes before the value of one digit and has no step."
+     }
+    },
+    {
+     "unit": "da3-mat-tal-1000",
+     "lesson": "3:thousand-bundled",
+     "n": 1,
+     "title": "Tusind: 10 hundreder er 100 tiere",
+     "type": "G3-282",
+     "grade": "3"
+    },
+    {
+     "unit": "da3-mat-tal-1000",
+     "lesson": "3:rounding",
+     "n": 6,
+     "title": "Afrund til nærmeste hundrede",
+     "type": "G3-388",
+     "grade": "3",
+     "startAt": {
+      "unit": "da3-mat-tal-1000",
+      "unitSlug": "tal-til-1000-og-afrunding-3-klasse",
+      "unitTitle": "Tal til 1.000 og afrunding",
+      "lesson": "2:round-to-ten",
+      "n": 5,
+      "title": "Afrund til nærmeste tier",
+      "grade": "3",
+      "reason": "Rounding to the nearest ten is lesson 5, right before this one, and has no step. A child who cannot round to a hundred starts with the ten."
+     }
+    }
+   ]
+  },
+  {
+   "id": "placement-multiplication-facts",
+   "path": "multiplication-facts",
+   "subject": "math",
+   "slug": "niveautjek-gangetabeller",
+   "grades": [
+    "2",
+    "3"
+   ],
+   "grade": "2",
+   "parts": [
+    {
+     "unit": "da2-mat-gange",
+     "lesson": "2:equal-groups-times#fra-plus-til-gange-5-5",
+     "n": 2,
+     "title": "Fra plus til gange: 5 + 5 + 5 = 3 · 5",
+     "type": "G2-210",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:equal-groups-times",
+       "n": 1,
+       "title": "Lige store grupper: læg sammen igen og igen",
+       "type": "G2-209"
+      }
+     ],
+     "startAt": {
+      "unit": "da2-mat-gange",
+      "unitSlug": "gange-som-gentaget-plus-2-klasse",
+      "unitTitle": "Gange: det samme mange gange",
+      "lesson": "2:equal-groups-times",
+      "n": 1,
+      "title": "Lige store grupper: læg sammen igen og igen",
+      "grade": "2",
+      "reason": "A child who does not see that 3 · 4 is 4 + 4 + 4 starts with groups of the same size, the first lesson of the unit."
+     }
+    },
+    {
+     "unit": "da2-mat-gange",
+     "lesson": "2:skip-count-3-4",
+     "n": 6,
+     "title": "Tæl i spring på 3 og 4",
+     "type": "G2-207",
+     "grade": "2",
+     "startAt": {
+      "unit": "da2-mat-gange",
+      "unitSlug": "gange-som-gentaget-plus-2-klasse",
+      "unitTitle": "Gange: det samme mange gange",
+      "lesson": "1:skip-counting#tael-i-grupper-paa-to-fem",
+      "n": 5,
+      "title": "Tæl i grupper på to, fem og ti",
+      "grade": "2",
+      "reason": "Counting in twos, fives and tens is lesson 5, right before this one, and has no step."
+     }
+    },
+    {
+     "unit": "da3-mat-tabeller-2-5",
+     "lesson": "3:times-tables#5-tabellen-og-10-tabellen",
+     "n": 4,
+     "title": "5-tabellen og 10-tabellen",
+     "type": "G3-365",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables",
+       "n": 3,
+       "title": "2-tabellen",
+       "type": "G3-364"
+      },
+      {
+       "lesson": "3:times-tables#3-tabellen",
+       "n": 5,
+       "title": "3-tabellen",
+       "type": "G3-367"
+      }
+     ],
+     "startAt": {
+      "unit": "da3-mat-tabeller-2-5",
+      "unitSlug": "gangetabeller-2-3-4-5-og-10-3-klasse",
+      "unitTitle": "Tabellerne 2, 3, 4, 5 og 10",
+      "lesson": "3:mult-equal-groups",
+      "n": 1,
+      "title": "Lige store grupper: hvor mange i alt?",
+      "grade": "3",
+      "reason": "The step is the first one that asks a table. A child who does not know 5 and 10 starts with the first lesson of the unit."
+     }
+    },
+    {
+     "unit": "da3-mat-tabeller-2-5",
+     "lesson": "3:times-tables#4-tabellen",
+     "n": 6,
+     "title": "4-tabellen",
+     "type": "G3-368",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables",
+       "n": 3,
+       "title": "2-tabellen",
+       "type": "G3-364"
+      },
+      {
+       "lesson": "3:times-tables#3-tabellen",
+       "n": 5,
+       "title": "3-tabellen",
+       "type": "G3-367"
+      }
+     ],
+     "startAt": {
+      "unit": "da3-mat-tabeller-2-5",
+      "unitSlug": "gangetabeller-2-3-4-5-og-10-3-klasse",
+      "unitTitle": "Tabellerne 2, 3, 4, 5 og 10",
+      "lesson": "3:times-tables#3-tabellen",
+      "n": 5,
+      "title": "3-tabellen",
+      "grade": "3",
+      "reason": "The table of 3 is lesson 5, right before this one, and has no step."
+     }
+    },
+    {
+     "unit": "da3-mat-tabeller-6-9",
+     "lesson": "3:times-tables#6-tabellen-med-smarte-tricks",
+     "n": 1,
+     "title": "6-tabellen med smarte tricks",
+     "type": "G3-402",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables#7-tabellen",
+       "n": 2,
+       "title": "7-tabellen",
+       "type": "G3-403"
+      },
+      {
+       "lesson": "3:times-tables#del-et-svaert-gangestykke-op",
+       "n": 6,
+       "title": "Del et svært gangestykke op",
+       "type": "G3-483"
+      }
+     ]
+    },
+    {
+     "unit": "da3-mat-tabeller-6-9",
+     "lesson": "3:times-tables#8-tabellen",
+     "n": 3,
+     "title": "8-tabellen",
+     "type": "G3-404",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables#7-tabellen",
+       "n": 2,
+       "title": "7-tabellen",
+       "type": "G3-403"
+      },
+      {
+       "lesson": "3:times-tables#del-et-svaert-gangestykke-op",
+       "n": 6,
+       "title": "Del et svært gangestykke op",
+       "type": "G3-483"
+      }
+     ],
+     "startAt": {
+      "unit": "da3-mat-tabeller-6-9",
+      "unitSlug": "gangetabeller-6-7-8-og-9-3-klasse",
+      "unitTitle": "Tabellerne 6, 7, 8 og 9",
+      "lesson": "3:times-tables#7-tabellen",
+      "n": 2,
+      "title": "7-tabellen",
+      "grade": "3",
+      "reason": "The table of 7 is lesson 2, right before this one, and has no step."
+     }
+    },
+    {
+     "unit": "da3-mat-tabeller-6-9",
+     "lesson": "3:times-tables#9-tabellen",
+     "n": 4,
+     "title": "9-tabellen",
+     "type": "G3-405",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables#7-tabellen",
+       "n": 2,
+       "title": "7-tabellen",
+       "type": "G3-403"
+      },
+      {
+       "lesson": "3:times-tables#del-et-svaert-gangestykke-op",
+       "n": 6,
+       "title": "Del et svært gangestykke op",
+       "type": "G3-483"
+      }
+     ]
+    },
+    {
+     "unit": "da3-mat-division",
+     "lesson": "3:mult-div-relationship#find-den-manglende-faktor",
+     "n": 4,
+     "title": "Find den manglende faktor",
+     "type": "G3-312",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:mult-div-relationship",
+       "n": 3,
+       "title": "Gange og division hører sammen",
+       "type": "G3-311"
+      }
+     ],
+     "startAt": {
+      "unit": "da3-mat-division",
+      "unitSlug": "division-og-rest-3-klasse",
+      "unitTitle": "Division: del ud, og lav grupper",
+      "lesson": "3:division-sharing",
+      "n": 1,
+      "title": "Del det op: hvor mange får hver?",
+      "grade": "3",
+      "reason": "Division starts in lesson 1 of this unit and no step has asked it. A child who knows the tables but cannot find the missing factor starts there."
+     }
+    }
+   ],
+   "looseOfUnits": "(da-units-math-23, 2026-12-29) A table has ten facts, and the unit checks of the tables and the checks of the year of 3. klasse ask all but the easiest of them. Tables are learned by heart and asked again on purpose, and a placement check is given once, at the start of the year or when a child joins the class, so a step may ask a fact a unit check asks; forms A and B never share one."
   }
  ],
- "rulings": {}
+ "rulings": {
+  "placement-multiplication-facts": {
+   "looseOfUnits": "(da-units-math-23, 2026-12-29) A table has ten facts, and the unit checks of the tables and the checks of the year of 3. klasse ask all but the easiest of them. Tables are learned by heart and asked again on purpose, and a placement check is given once, at the start of the year or when a child joins the class, so a step may ask a fact a unit check asks; forms A and B never share one."
+  },
+  "placement-addition-subtraction-facts": {
+   "looseOfUnits": "(da-units-math-23, 2026-12-29) Plus and minus to 10 and over the ten are a small set of facts, and the unit checks and the checks of the year of 1. klasse ask nearly all of them. Facts are learned by heart and asked again on purpose, and a placement check is given once, at the start of the year or when a child joins the class, so a step may ask a fact a unit check asks; forms A and B never share one."
+  }
+ }
 }

@@ -1376,6 +1376,356 @@
    "firstWeeks": 14
   },
   {
+   "id": "year-2-math-end",
+   "grade": "2",
+   "subject": "math",
+   "time": "end",
+   "slug": "evaluering-matematik-2-klasse",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "da2-mat-gange",
+     "lesson": "2:arrays",
+     "n": 3,
+     "title": "Rækker og kolonner",
+     "type": "G2-211",
+     "rank": null,
+     "placed": "Rows and columns: 3. klasse builds its tables on them."
+    },
+    {
+     "unit": "da2-mat-dele",
+     "lesson": "2:share-and-group",
+     "n": 1,
+     "title": "Del retfærdigt: hvor mange får hver?",
+     "type": "G2-216",
+     "rank": null,
+     "placed": "Sharing so that everyone gets the same."
+    },
+    {
+     "unit": "da2-mat-statistik-chance",
+     "lesson": "2:bar-graphs",
+     "n": 1,
+     "title": "Fra tællestreger til søjlediagram",
+     "type": "G2-239",
+     "rank": null,
+     "placed": "Reading a diagram (statistik)."
+    },
+    {
+     "unit": "da2-mat-klokken",
+     "lesson": "2:time-5-min-quarter#hvad-er-klokken",
+     "n": 4,
+     "title": "Hvad er klokken?",
+     "type": "G2-249",
+     "rank": null,
+     "placed": "The clock in quarters and minutes."
+    },
+    {
+     "unit": "da2-mat-tal-1000",
+     "lesson": "2:read-build-3-digit",
+     "n": 1,
+     "title": "Læs klodserne: hundreder, tiere og enere",
+     "type": "G2-222",
+     "rank": null,
+     "placed": "Hundreds, tens and ones: the first unit of 3. klasse starts here."
+    },
+    {
+     "unit": "da2-mat-tal-1000",
+     "lesson": "2:compare-order-3-digit",
+     "n": 6,
+     "title": "Stil trecifrede tal på række",
+     "type": "G2-219",
+     "rank": null,
+     "ruled": "Comparing numbers of three figures."
+    },
+    {
+     "unit": "da2-mat-maaling",
+     "lesson": "2:measure-with-ruler",
+     "n": 2,
+     "title": "Mål med lineal",
+     "type": "G2-235",
+     "rank": null,
+     "placed": "Reading a ruler."
+    },
+    {
+     "unit": "da2-mat-penge",
+     "lesson": "2:shopping-money#hvor-meget-faar-du-tilbage",
+     "n": 2,
+     "title": "Hvor meget får du tilbage?",
+     "type": "G2-293",
+     "rank": null,
+     "placed": "Change up to 100 kroner; it asks minus to 100 as well."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da2-mat-tal-100-igen",
+     "lesson": "2:bundle-ten-ones",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 2. klasse."
+    },
+    {
+     "unit": "da2-mat-plus-minus-100",
+     "lesson": "1:mental-math-to-100",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 2. klasse."
+    },
+    {
+     "unit": "da2-mat-regnehistorier-100",
+     "lesson": "1:mental-math-to-100#hovedregning-til-100",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 2. klasse."
+    },
+    {
+     "unit": "da2-mat-talmoenstre",
+     "lesson": "1:number-walls#talpyramider-find-den-manglende-sten",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 2. klasse."
+    },
+    {
+     "unit": "da2-mat-former",
+     "lesson": "2:2d-attributes",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 2. klasse."
+    },
+    {
+     "unit": "da2-mat-kort-koordinater",
+     "lesson": "2:program-a-path",
+     "reason": "The unit runs in the last two weeks, at the same time as the evaluering."
+    }
+   ]
+  },
+  {
+   "id": "year-2-math-middle",
+   "grade": "2",
+   "subject": "math",
+   "time": "middle",
+   "slug": "evaluering-matematik-2-klasse",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "da2-mat-tal-100-igen",
+     "lesson": "2:number-line-not-from-zero",
+     "n": 7,
+     "title": "Tallinjer, der ikke begynder ved nul",
+     "type": "G2-305",
+     "rank": null,
+     "placed": "The place of a number to 100."
+    },
+    {
+     "unit": "da2-mat-plus-minus-100",
+     "lesson": "1:open-number-line#minus-med-hop-paa-den-tomme",
+     "n": 5,
+     "title": "Minus med hop på den tomme tallinje",
+     "type": "G2-501",
+     "rank": null,
+     "placed": "Plus and minus to 100 in the way of the pupil: the core of the autumn."
+    },
+    {
+     "unit": "da2-mat-regnehistorier-100",
+     "lesson": "2:two-step-word-problems#regnehistorier-i-to-trin",
+     "n": 6,
+     "title": "Regnehistorier i to trin",
+     "type": "G2-511",
+     "rank": null,
+     "placed": "A story in two steps."
+    },
+    {
+     "unit": "da2-mat-talmoenstre",
+     "lesson": "2:skip-count-5-10-100",
+     "n": 4,
+     "title": "Tæl i spring på 5 og 10",
+     "type": "G2-304",
+     "rank": null,
+     "placed": "Steps of 5 and 10, also from a number that is not round."
+    },
+    {
+     "unit": "da2-mat-former",
+     "lesson": "2:2d-attributes",
+     "n": 1,
+     "title": "Sortér former: sider, hjørner, lige lange",
+     "type": "G2-241",
+     "rank": null,
+     "placed": "Sides and corners."
+    },
+    {
+     "unit": "da2-mat-gange",
+     "lesson": "2:equal-groups-times",
+     "n": 1,
+     "title": "Lige store grupper: læg sammen igen og igen",
+     "type": "G2-209",
+     "rank": null,
+     "placed": "Groups of the same size: the way into multiplication."
+    }
+   ],
+   "taughtBy": {
+    "half": 103,
+    "of": 206,
+    "units": [
+     {
+      "unit": "da2-mat-tal-100-igen",
+      "lastDay": 19
+     },
+     {
+      "unit": "da2-mat-plus-minus-100",
+      "lastDay": 38
+     },
+     {
+      "unit": "da2-mat-regnehistorier-100",
+      "lastDay": 55
+     },
+     {
+      "unit": "da2-mat-talmoenstre",
+      "lastDay": 68
+     },
+     {
+      "unit": "da2-mat-former",
+      "lastDay": 85
+     },
+     {
+      "unit": "da2-mat-gange",
+      "lastDay": 102
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-math-beginning",
+   "grade": "2",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "evaluering-matematik-2-klasse",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "da1-mat-plus-20",
+     "lesson": "1:fluency-within-20#oev-plus-til-20",
+     "n": 7,
+     "title": "Øv plus til 20",
+     "type": "G1-216",
+     "rank": null,
+     "placed": "Plus to 20: 2. klasse adds to 100 with it."
+    },
+    {
+     "unit": "da1-mat-minus-20",
+     "lesson": "1:fluency-within-20#minus-ned-over-tieren",
+     "n": 1,
+     "title": "Minus ned over tieren",
+     "type": "G1-556",
+     "rank": null,
+     "placed": "Minus down over the ten: the fact that slips most over the summer."
+    },
+    {
+     "unit": "da1-mat-regnehistorier-20",
+     "lesson": "1:word-problems#hvilken-del-mangler",
+     "n": 1,
+     "title": "Hvilken del mangler?",
+     "type": "G1-567",
+     "rank": null,
+     "placed": "The story with a missing part: the autumn takes the stories on to 100."
+    },
+    {
+     "unit": "da1-mat-ur-kalender",
+     "lesson": "1:time-read#halv-tre-er-2-30",
+     "n": 5,
+     "title": "Halv tre er 2.30",
+     "type": "G1-149",
+     "rank": null,
+     "ruled": "Half past, before the quarters and the five minutes."
+    },
+    {
+     "unit": "da1-mat-tal-til-100",
+     "lesson": "1:tens-and-ones#tiere-og-enere",
+     "n": 4,
+     "title": "Tiere og enere",
+     "type": "G1-120",
+     "rank": null,
+     "ruled": "Tens and ones open the year in 2. klasse."
+    },
+    {
+     "unit": "da1-mat-tal-til-100",
+     "lesson": "1:skip-counting",
+     "n": 6,
+     "title": "Tæl i spring på 10 og 2",
+     "type": "G1-123",
+     "rank": null,
+     "ruled": "Counting in steps leads to groups that are the same size."
+    },
+    {
+     "unit": "da1-mat-talnavne",
+     "lesson": "1:danish-ones-first",
+     "n": 3,
+     "title": "Enerne først: syvogtredive er 37",
+     "type": "G1-181",
+     "rank": null,
+     "ruled": "The ones are said first: the Danish difficulty."
+    },
+    {
+     "unit": "da1-mat-penge",
+     "lesson": "1:coins",
+     "n": 1,
+     "title": "Kend mønterne, og tæl dem",
+     "type": "G1-228",
+     "rank": null,
+     "ruled": "Coins, before notes and change."
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "da1-mat-ur-kalender",
+     "lesson": "1:days-months-seasons",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "da1-mat-tal-til-100",
+     "lesson": "1:tens-and-ones#tiere-og-enere",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "da1-mat-talnavne",
+     "lesson": "1:danish-tens-names",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "da1-mat-laengde-vaegt",
+     "lesson": "1:measure-length-units",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "da1-mat-penge",
+     "lesson": "1:coins",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "da1-mat-veje-chance",
+     "lesson": "1:map-key",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da1-mat-tal-til-10",
+     "lesson": "1:compare-order-two-digit",
+     "reason": "In August the check asks what 2. klasse builds on in the first months; this unit comes back in a lesson of its own."
+    },
+    {
+     "unit": "da1-mat-plus-minus-10",
+     "lesson": "1:missing-number-equations",
+     "reason": "In August the check asks what 2. klasse builds on in the first months; this unit comes back in a lesson of its own."
+    },
+    {
+     "unit": "da1-mat-historier-diagrammer",
+     "lesson": "1:word-problems",
+     "reason": "In August the check asks what 2. klasse builds on in the first months; this unit comes back in a lesson of its own."
+    },
+    {
+     "unit": "da1-mat-tal-til-20",
+     "lesson": "1:tens-and-ones",
+     "reason": "In August the check asks what 2. klasse builds on in the first months; this unit comes back in a lesson of its own."
+    },
+    {
+     "unit": "da1-mat-former",
+     "lesson": "1:position-words-in-pictures",
+     "reason": "In August the check asks what 2. klasse builds on in the first months; this unit comes back in a lesson of its own."
+    }
+   ]
+  },
+  {
    "id": "year-2-literacy-end",
    "grade": "2",
    "subject": "literacy",
@@ -1803,6 +2153,356 @@
      "unit": "da1-dan-haandskrift",
      "lesson": "K:letter-formation",
      "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
+    }
+   ]
+  },
+  {
+   "id": "year-3-math-end",
+   "grade": "3",
+   "subject": "math",
+   "time": "end",
+   "slug": "evaluering-matematik-3-klasse",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "da3-mat-tabeller-6-9",
+     "lesson": "3:muldiv-word-problems#regnehistorier-tre-blandede-opgaver",
+     "n": 7,
+     "title": "Regnehistorier: tre blandede opgaver",
+     "type": "G3-376",
+     "rank": null,
+     "placed": "Choosing how to calculate in a story."
+    },
+    {
+     "unit": "da3-mat-statistik-chance",
+     "lesson": "3:scaled-graphs",
+     "n": 1,
+     "title": "Søjlediagrammer med spring i skalaen",
+     "type": "G3-332",
+     "rank": null,
+     "placed": "A diagram with steps on its scale."
+    },
+    {
+     "unit": "da3-mat-tid-temperatur",
+     "lesson": "3:elapsed-duration#hvor-lang-tid-er-der-gaaet",
+     "n": 3,
+     "title": "Hvor lang tid er der gået?",
+     "type": "G3-344",
+     "rank": null,
+     "placed": "How much time has gone by."
+    },
+    {
+     "unit": "da3-mat-broeker",
+     "lesson": "3:fraction-unit-build",
+     "n": 3,
+     "title": "Navngiv brøken: tæller og nævner",
+     "type": "G3-315",
+     "rank": null,
+     "placed": "Naming a fraction."
+    },
+    {
+     "unit": "da3-mat-decimaltal",
+     "lesson": "3:comma-notation-money-length",
+     "n": 2,
+     "title": "Kommaet i priser og længder",
+     "type": "G3-640",
+     "rank": null,
+     "placed": "The decimal comma in prices and lengths."
+    },
+    {
+     "unit": "da3-mat-laengde-areal",
+     "lesson": "3:perimeter",
+     "n": 4,
+     "title": "Omkreds: gå langs kanten",
+     "type": "G3-337",
+     "rank": null,
+     "placed": "The way round a shape."
+    },
+    {
+     "unit": "da3-mat-vaegt-rumfang",
+     "lesson": "3:weights-benchmarks-weighing",
+     "n": 1,
+     "title": "Gram og kilogram: gæt, og vej",
+     "type": "G3-294",
+     "rank": null,
+     "placed": "Grams and kilograms."
+    },
+    {
+     "unit": "da3-mat-geometri",
+     "lesson": "3:classify-quadrilaterals",
+     "n": 3,
+     "title": "Firkanter: hvornår er det et rektangel?",
+     "type": "G3-340",
+     "rank": null,
+     "placed": "Quadrilaterals by their sides and angles."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da3-mat-tal-1000",
+     "lesson": "3:thousand-bundled",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 3. klasse."
+    },
+    {
+     "unit": "da3-mat-plus-1000",
+     "lesson": "3:add-sub-by-place-value",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 3. klasse."
+    },
+    {
+     "unit": "da3-mat-minus-1000",
+     "lesson": "2:column-method#minus-med-opstilling-veksl-en-tier",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 3. klasse."
+    },
+    {
+     "unit": "da3-mat-tabeller-2-5",
+     "lesson": "3:mult-number-line",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 3. klasse."
+    },
+    {
+     "unit": "da3-mat-division",
+     "lesson": "3:division-sharing",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 3. klasse."
+    },
+    {
+     "unit": "da3-mat-moenstre",
+     "lesson": "3:arithmetic-patterns",
+     "reason": "The unit runs in the last weeks, at the same time as the evaluering."
+    },
+    {
+     "unit": "da3-mat-store-gangestykker",
+     "lesson": "3:times-tables#gang-med-tiere-4-30",
+     "reason": "The unit runs in the last weeks, at the same time as the evaluering."
+    }
+   ]
+  },
+  {
+   "id": "year-3-math-middle",
+   "grade": "3",
+   "subject": "math",
+   "time": "middle",
+   "slug": "evaluering-matematik-3-klasse",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "da3-mat-tal-1000",
+     "lesson": "3:rounding",
+     "n": 6,
+     "title": "Afrund til nærmeste hundrede",
+     "type": "G3-388",
+     "rank": null,
+     "placed": "Rounding: every estimate of the year needs it."
+    },
+    {
+     "unit": "da3-mat-plus-1000",
+     "lesson": "3:column-regrouping#trecifret-plus-med-mente",
+     "n": 4,
+     "title": "Trecifret plus med mente",
+     "type": "G3-361",
+     "rank": null,
+     "placed": "Plus with numbers of three figures."
+    },
+    {
+     "unit": "da3-mat-minus-1000",
+     "lesson": "2:column-method#minus-med-veksling-op-til-1",
+     "n": 2,
+     "title": "Minus med veksling op til 1.000",
+     "type": "G2-502",
+     "rank": null,
+     "placed": "Minus with an exchange."
+    },
+    {
+     "unit": "da3-mat-minus-1000",
+     "lesson": "3:two-step-word-problems",
+     "n": 7,
+     "title": "Regnehistorier i to trin til 1.000",
+     "type": "G3-485",
+     "rank": null,
+     "ruled": "A story in two steps."
+    },
+    {
+     "unit": "da3-mat-tabeller-2-5",
+     "lesson": "3:times-tables#4-tabellen",
+     "n": 6,
+     "title": "4-tabellen",
+     "type": "G3-368",
+     "rank": null,
+     "placed": "The tables of 2, 3, 4 and 5."
+    },
+    {
+     "unit": "da3-mat-tabeller-6-9",
+     "lesson": "3:times-tables#8-tabellen",
+     "n": 3,
+     "title": "8-tabellen",
+     "type": "G3-404",
+     "rank": null,
+     "placed": "The tables of 6 to 9."
+    },
+    {
+     "unit": "da3-mat-division",
+     "lesson": "3:mult-div-relationship",
+     "n": 3,
+     "title": "Gange og division hører sammen",
+     "type": "G3-311",
+     "rank": null,
+     "placed": "Division with the help of multiplication."
+    }
+   ],
+   "taughtBy": {
+    "half": 104.5,
+    "of": 209,
+    "units": [
+     {
+      "unit": "da3-mat-tal-1000",
+      "lastDay": 14
+     },
+     {
+      "unit": "da3-mat-plus-1000",
+      "lastDay": 28
+     },
+     {
+      "unit": "da3-mat-minus-1000",
+      "lastDay": 43
+     },
+     {
+      "unit": "da3-mat-tabeller-2-5",
+      "lastDay": 59
+     },
+     {
+      "unit": "da3-mat-tabeller-6-9",
+      "lastDay": 76
+     },
+     {
+      "unit": "da3-mat-division",
+      "lastDay": 91
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-math-beginning",
+   "grade": "3",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "evaluering-matematik-3-klasse",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "da2-mat-plus-minus-100",
+     "lesson": "1:open-number-line",
+     "n": 4,
+     "title": "Plus med hop på den tomme tallinje",
+     "type": "G2-500",
+     "rank": null,
+     "placed": "Plus to 100 in the way of the pupil, before the column layout."
+    },
+    {
+     "unit": "da2-mat-plus-minus-100",
+     "lesson": "1:open-number-line#minus-med-hop-paa-den-tomme",
+     "n": 5,
+     "title": "Minus med hop på den tomme tallinje",
+     "type": "G2-501",
+     "rank": null,
+     "ruled": "Minus to 100, before the exchange in columns."
+    },
+    {
+     "unit": "da2-mat-gange",
+     "lesson": "2:equal-groups-times",
+     "n": 1,
+     "title": "Lige store grupper: læg sammen igen og igen",
+     "type": "G2-209",
+     "rank": null,
+     "placed": "Groups of the same size: the tables start here."
+    },
+    {
+     "unit": "da2-mat-dele",
+     "lesson": "2:share-and-group",
+     "n": 1,
+     "title": "Del retfærdigt: hvor mange får hver?",
+     "type": "G2-216",
+     "rank": null,
+     "placed": "Sharing so that everyone gets the same."
+    },
+    {
+     "unit": "da2-mat-dele",
+     "lesson": "2:equal-shares-shapes#hvilken-figur-er-skaaret-rigtigt",
+     "n": 4,
+     "title": "Hvilken figur er skåret rigtigt?",
+     "type": "G2-234",
+     "rank": null,
+     "ruled": "Parts of the same size, before the fractions get names."
+    },
+    {
+     "unit": "da2-mat-klokken",
+     "lesson": "2:time-5-min-quarter#hvad-er-klokken",
+     "n": 4,
+     "title": "Hvad er klokken?",
+     "type": "G2-249",
+     "rank": null,
+     "ruled": "The clock, before the minutes and the 24 hours."
+    },
+    {
+     "unit": "da2-mat-tal-1000",
+     "lesson": "2:expanded-form-digit-value",
+     "n": 4,
+     "title": "Del tallet op: 347 = 300 + 40 + 7",
+     "type": "G2-223",
+     "rank": null,
+     "ruled": "What a figure is worth: every written way needs it."
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "da2-mat-klokken",
+     "lesson": "2:time-5-min-quarter",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "da2-mat-tal-1000",
+     "lesson": "2:read-build-3-digit",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "da2-mat-maaling",
+     "lesson": "2:estimate-lengths",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "da2-mat-penge",
+     "lesson": "2:shopping-money#betal-det-praecise-beloeb",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "da2-mat-kort-koordinater",
+     "lesson": "2:program-a-path",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da2-mat-tal-100-igen",
+     "lesson": "2:bundle-ten-ones",
+     "reason": "In August the check asks what 3. klasse builds on; this unit is taken up again in a unit of its own later in the year."
+    },
+    {
+     "unit": "da2-mat-regnehistorier-100",
+     "lesson": "1:mental-math-to-100#hovedregning-til-100",
+     "reason": "In August the check asks what 3. klasse builds on; this unit is taken up again in a unit of its own later in the year."
+    },
+    {
+     "unit": "da2-mat-talmoenstre",
+     "lesson": "1:number-walls#talpyramider-find-den-manglende-sten",
+     "reason": "In August the check asks what 3. klasse builds on; this unit is taken up again in a unit of its own later in the year."
+    },
+    {
+     "unit": "da2-mat-former",
+     "lesson": "2:2d-attributes",
+     "reason": "In August the check asks what 3. klasse builds on; this unit is taken up again in a unit of its own later in the year."
+    },
+    {
+     "unit": "da2-mat-statistik-chance",
+     "lesson": "2:bar-graphs",
+     "reason": "In August the check asks what 3. klasse builds on; this unit is taken up again in a unit of its own later in the year."
     }
    ]
   },
@@ -3405,6 +4105,447 @@
       "1:coins"
      ],
      "reason": "Adding coins."
+    }
+   ]
+  },
+  "year-2-math-beginning": {
+   "drop": [
+    {
+     "unit": "da1-mat-tal-til-10",
+     "lesson": "1:compare-order-two-digit",
+     "reason": "In August the check asks what 2. klasse builds on in the first months; this unit comes back in a lesson of its own."
+    },
+    {
+     "unit": "da1-mat-plus-minus-10",
+     "lesson": "1:missing-number-equations",
+     "reason": "In August the check asks what 2. klasse builds on in the first months; this unit comes back in a lesson of its own."
+    },
+    {
+     "unit": "da1-mat-historier-diagrammer",
+     "lesson": "1:word-problems",
+     "reason": "In August the check asks what 2. klasse builds on in the first months; this unit comes back in a lesson of its own."
+    },
+    {
+     "unit": "da1-mat-tal-til-20",
+     "lesson": "1:tens-and-ones",
+     "reason": "In August the check asks what 2. klasse builds on in the first months; this unit comes back in a lesson of its own."
+    },
+    {
+     "unit": "da1-mat-former",
+     "lesson": "1:position-words-in-pictures",
+     "reason": "In August the check asks what 2. klasse builds on in the first months; this unit comes back in a lesson of its own."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da1-mat-plus-20",
+     "lessons": [
+      "1:fluency-within-20#oev-plus-til-20"
+     ],
+     "reason": "Plus to 20: 2. klasse adds to 100 with it."
+    },
+    {
+     "unit": "da1-mat-minus-20",
+     "lessons": [
+      "1:fluency-within-20#minus-ned-over-tieren"
+     ],
+     "reason": "Minus down over the ten: the fact that slips most over the summer."
+    },
+    {
+     "unit": "da1-mat-regnehistorier-20",
+     "lessons": [
+      "1:word-problems#hvilken-del-mangler"
+     ],
+     "reason": "The story with a missing part: the autumn takes the stories on to 100."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da1-mat-ur-kalender",
+     "lesson": "1:time-read#halv-tre-er-2-30",
+     "reason": "Half past, before the quarters and the five minutes."
+    },
+    {
+     "unit": "da1-mat-tal-til-100",
+     "lesson": "1:tens-and-ones#tiere-og-enere",
+     "reason": "Tens and ones open the year in 2. klasse."
+    },
+    {
+     "unit": "da1-mat-tal-til-100",
+     "lesson": "1:skip-counting",
+     "reason": "Counting in steps leads to groups that are the same size."
+    },
+    {
+     "unit": "da1-mat-talnavne",
+     "lesson": "1:danish-ones-first",
+     "reason": "The ones are said first: the Danish difficulty."
+    },
+    {
+     "unit": "da1-mat-penge",
+     "lesson": "1:coins",
+     "reason": "Coins, before notes and change."
+    }
+   ]
+  },
+  "year-2-math-middle": {
+   "place": [
+    {
+     "unit": "da2-mat-tal-100-igen",
+     "lessons": [
+      "2:number-line-not-from-zero"
+     ],
+     "reason": "The place of a number to 100."
+    },
+    {
+     "unit": "da2-mat-plus-minus-100",
+     "lessons": [
+      "1:open-number-line#minus-med-hop-paa-den-tomme"
+     ],
+     "reason": "Plus and minus to 100 in the way of the pupil: the core of the autumn."
+    },
+    {
+     "unit": "da2-mat-regnehistorier-100",
+     "lessons": [
+      "2:two-step-word-problems#regnehistorier-i-to-trin"
+     ],
+     "reason": "A story in two steps."
+    },
+    {
+     "unit": "da2-mat-talmoenstre",
+     "lessons": [
+      "2:skip-count-5-10-100"
+     ],
+     "reason": "Steps of 5 and 10, also from a number that is not round."
+    },
+    {
+     "unit": "da2-mat-former",
+     "lessons": [
+      "2:2d-attributes"
+     ],
+     "reason": "Sides and corners."
+    },
+    {
+     "unit": "da2-mat-gange",
+     "lessons": [
+      "2:equal-groups-times"
+     ],
+     "reason": "Groups of the same size: the way into multiplication."
+    }
+   ]
+  },
+  "year-2-math-end": {
+   "drop": [
+    {
+     "unit": "da2-mat-tal-100-igen",
+     "lesson": "2:bundle-ten-ones",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 2. klasse."
+    },
+    {
+     "unit": "da2-mat-plus-minus-100",
+     "lesson": "1:mental-math-to-100",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 2. klasse."
+    },
+    {
+     "unit": "da2-mat-regnehistorier-100",
+     "lesson": "1:mental-math-to-100#hovedregning-til-100",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 2. klasse."
+    },
+    {
+     "unit": "da2-mat-talmoenstre",
+     "lesson": "1:number-walls#talpyramider-find-den-manglende-sten",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 2. klasse."
+    },
+    {
+     "unit": "da2-mat-former",
+     "lesson": "2:2d-attributes",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 2. klasse."
+    },
+    {
+     "unit": "da2-mat-kort-koordinater",
+     "lesson": "2:program-a-path",
+     "reason": "The unit runs in the last two weeks, at the same time as the evaluering."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da2-mat-gange",
+     "lessons": [
+      "2:arrays"
+     ],
+     "reason": "Rows and columns: 3. klasse builds its tables on them."
+    },
+    {
+     "unit": "da2-mat-dele",
+     "lessons": [
+      "2:share-and-group"
+     ],
+     "reason": "Sharing so that everyone gets the same."
+    },
+    {
+     "unit": "da2-mat-statistik-chance",
+     "lessons": [
+      "2:bar-graphs"
+     ],
+     "reason": "Reading a diagram (statistik)."
+    },
+    {
+     "unit": "da2-mat-klokken",
+     "lessons": [
+      "2:time-5-min-quarter#hvad-er-klokken"
+     ],
+     "reason": "The clock in quarters and minutes."
+    },
+    {
+     "unit": "da2-mat-tal-1000",
+     "lessons": [
+      "2:read-build-3-digit"
+     ],
+     "reason": "Hundreds, tens and ones: the first unit of 3. klasse starts here."
+    },
+    {
+     "unit": "da2-mat-maaling",
+     "lessons": [
+      "2:measure-with-ruler"
+     ],
+     "reason": "Reading a ruler."
+    },
+    {
+     "unit": "da2-mat-penge",
+     "lessons": [
+      "2:shopping-money#hvor-meget-faar-du-tilbage"
+     ],
+     "reason": "Change up to 100 kroner; it asks minus to 100 as well."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da2-mat-tal-1000",
+     "lesson": "2:compare-order-3-digit",
+     "reason": "Comparing numbers of three figures."
+    }
+   ]
+  },
+  "year-3-math-beginning": {
+   "drop": [
+    {
+     "unit": "da2-mat-tal-100-igen",
+     "lesson": "2:bundle-ten-ones",
+     "reason": "In August the check asks what 3. klasse builds on; this unit is taken up again in a unit of its own later in the year."
+    },
+    {
+     "unit": "da2-mat-regnehistorier-100",
+     "lesson": "1:mental-math-to-100#hovedregning-til-100",
+     "reason": "In August the check asks what 3. klasse builds on; this unit is taken up again in a unit of its own later in the year."
+    },
+    {
+     "unit": "da2-mat-talmoenstre",
+     "lesson": "1:number-walls#talpyramider-find-den-manglende-sten",
+     "reason": "In August the check asks what 3. klasse builds on; this unit is taken up again in a unit of its own later in the year."
+    },
+    {
+     "unit": "da2-mat-former",
+     "lesson": "2:2d-attributes",
+     "reason": "In August the check asks what 3. klasse builds on; this unit is taken up again in a unit of its own later in the year."
+    },
+    {
+     "unit": "da2-mat-statistik-chance",
+     "lesson": "2:bar-graphs",
+     "reason": "In August the check asks what 3. klasse builds on; this unit is taken up again in a unit of its own later in the year."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da2-mat-plus-minus-100",
+     "lessons": [
+      "1:open-number-line"
+     ],
+     "reason": "Plus to 100 in the way of the pupil, before the column layout."
+    },
+    {
+     "unit": "da2-mat-gange",
+     "lessons": [
+      "2:equal-groups-times"
+     ],
+     "reason": "Groups of the same size: the tables start here."
+    },
+    {
+     "unit": "da2-mat-dele",
+     "lessons": [
+      "2:share-and-group"
+     ],
+     "reason": "Sharing so that everyone gets the same."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da2-mat-plus-minus-100",
+     "lesson": "1:open-number-line#minus-med-hop-paa-den-tomme",
+     "reason": "Minus to 100, before the exchange in columns."
+    },
+    {
+     "unit": "da2-mat-dele",
+     "lesson": "2:equal-shares-shapes#hvilken-figur-er-skaaret-rigtigt",
+     "reason": "Parts of the same size, before the fractions get names."
+    },
+    {
+     "unit": "da2-mat-klokken",
+     "lesson": "2:time-5-min-quarter#hvad-er-klokken",
+     "reason": "The clock, before the minutes and the 24 hours."
+    },
+    {
+     "unit": "da2-mat-tal-1000",
+     "lesson": "2:expanded-form-digit-value",
+     "reason": "What a figure is worth: every written way needs it."
+    }
+   ]
+  },
+  "year-3-math-middle": {
+   "place": [
+    {
+     "unit": "da3-mat-tal-1000",
+     "lessons": [
+      "3:rounding"
+     ],
+     "reason": "Rounding: every estimate of the year needs it."
+    },
+    {
+     "unit": "da3-mat-plus-1000",
+     "lessons": [
+      "3:column-regrouping#trecifret-plus-med-mente"
+     ],
+     "reason": "Plus with numbers of three figures."
+    },
+    {
+     "unit": "da3-mat-minus-1000",
+     "lessons": [
+      "2:column-method#minus-med-veksling-op-til-1"
+     ],
+     "reason": "Minus with an exchange."
+    },
+    {
+     "unit": "da3-mat-tabeller-2-5",
+     "lessons": [
+      "3:times-tables#4-tabellen"
+     ],
+     "reason": "The tables of 2, 3, 4 and 5."
+    },
+    {
+     "unit": "da3-mat-tabeller-6-9",
+     "lessons": [
+      "3:times-tables#8-tabellen"
+     ],
+     "reason": "The tables of 6 to 9."
+    },
+    {
+     "unit": "da3-mat-division",
+     "lessons": [
+      "3:mult-div-relationship"
+     ],
+     "reason": "Division with the help of multiplication."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da3-mat-minus-1000",
+     "lesson": "3:two-step-word-problems",
+     "reason": "A story in two steps."
+    }
+   ]
+  },
+  "year-3-math-end": {
+   "drop": [
+    {
+     "unit": "da3-mat-tal-1000",
+     "lesson": "3:thousand-bundled",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 3. klasse."
+    },
+    {
+     "unit": "da3-mat-plus-1000",
+     "lesson": "3:add-sub-by-place-value",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 3. klasse."
+    },
+    {
+     "unit": "da3-mat-minus-1000",
+     "lesson": "2:column-method#minus-med-opstilling-veksl-en-tier",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 3. klasse."
+    },
+    {
+     "unit": "da3-mat-tabeller-2-5",
+     "lesson": "3:mult-number-line",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 3. klasse."
+    },
+    {
+     "unit": "da3-mat-division",
+     "lesson": "3:division-sharing",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 3. klasse."
+    },
+    {
+     "unit": "da3-mat-moenstre",
+     "lesson": "3:arithmetic-patterns",
+     "reason": "The unit runs in the last weeks, at the same time as the evaluering."
+    },
+    {
+     "unit": "da3-mat-store-gangestykker",
+     "lesson": "3:times-tables#gang-med-tiere-4-30",
+     "reason": "The unit runs in the last weeks, at the same time as the evaluering."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da3-mat-tabeller-6-9",
+     "lessons": [
+      "3:muldiv-word-problems#regnehistorier-tre-blandede-opgaver"
+     ],
+     "reason": "Choosing how to calculate in a story."
+    },
+    {
+     "unit": "da3-mat-statistik-chance",
+     "lessons": [
+      "3:scaled-graphs"
+     ],
+     "reason": "A diagram with steps on its scale."
+    },
+    {
+     "unit": "da3-mat-tid-temperatur",
+     "lessons": [
+      "3:elapsed-duration#hvor-lang-tid-er-der-gaaet"
+     ],
+     "reason": "How much time has gone by."
+    },
+    {
+     "unit": "da3-mat-broeker",
+     "lessons": [
+      "3:fraction-unit-build"
+     ],
+     "reason": "Naming a fraction."
+    },
+    {
+     "unit": "da3-mat-decimaltal",
+     "lessons": [
+      "3:comma-notation-money-length"
+     ],
+     "reason": "The decimal comma in prices and lengths."
+    },
+    {
+     "unit": "da3-mat-laengde-areal",
+     "lessons": [
+      "3:perimeter"
+     ],
+     "reason": "The way round a shape."
+    },
+    {
+     "unit": "da3-mat-vaegt-rumfang",
+     "lessons": [
+      "3:weights-benchmarks-weighing"
+     ],
+     "reason": "Grams and kilograms."
+    },
+    {
+     "unit": "da3-mat-geometri",
+     "lessons": [
+      "3:classify-quadrilaterals"
+     ],
+     "reason": "Quadrilaterals by their sides and angles."
     }
    ]
   }

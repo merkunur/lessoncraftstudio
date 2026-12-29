@@ -22,6 +22,7 @@
     },
     {
      "point": "K:position-words",
+     "id": "dentro-y-fuera-izquierda-y-derecha",
      "types": [
       "K-067",
       "K-065"
@@ -121,6 +122,7 @@
     },
     {
      "point": "K:compare-groups",
+     "id": "donde-hay-mas-donde-hay-menos",
      "types": [
       "K-008",
       "K-009"
@@ -168,6 +170,7 @@
     },
     {
      "point": "K:numeral-formation",
+     "id": "trazo-los-numeros-del-5-al",
      "types": [
       "K-250",
       "K-237"
@@ -194,6 +197,7 @@
     },
     {
      "point": "K:before-after-back",
+     "id": "cuento-hacia-atras-diez-nueve-ocho",
      "types": [
       "K-023",
       "K-308"
@@ -289,6 +293,7 @@
     },
     {
      "point": "K:patterns",
+     "id": "completo-el-patron",
      "types": [
       "K-048",
       "K-049"
@@ -298,6 +303,7 @@
     },
     {
      "point": "K:patterns",
+     "id": "patrones-que-crecen",
      "types": [
       "K-053"
      ],
@@ -314,6 +320,7 @@
     },
     {
      "point": "K:patterns",
+     "id": "grande-y-pequeno-arriba-y-abajo",
      "types": [
       "K-050",
       "K-052"
@@ -376,6 +383,7 @@
     },
     {
      "point": "K:number-bonds-k",
+     "id": "cuantos-escondo-en-la-mano",
      "types": [
       "K-635"
      ],
@@ -412,6 +420,7 @@
    "points": [
     {
      "point": "K:compare-size-extremes",
+     "id": "largo-y-corto",
      "types": [
       "K-037",
       "K-040"
@@ -577,6 +586,7 @@
     },
     {
      "point": "K:count-how-many",
+     "id": "cuento-colecciones-grandes",
      "types": [
       "K-640",
       "K-027"
@@ -594,6 +604,7 @@
     },
     {
      "point": "K:count-forward-missing",
+     "id": "los-numeros-que-faltan-hasta-el",
      "types": [
       "K-020"
      ],

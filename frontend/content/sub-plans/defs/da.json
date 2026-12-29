@@ -11357,8 +11357,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "1:mental-math-to-100",
-     "type": "G1-565"
+     "point": "1:days-months-seasons",
+     "type": "G1-321"
     },
     {
      "key": "closing",
@@ -11590,6 +11590,3816 @@
      "type": "G1-413",
      "spare": true,
      "together": "Sommerens tal: Hver elev siger et tal, de har brugt i år, og hvad det var godt for. Skriv dem på tavlen. Tegn en sol rundt om dem alle, og ønsk hinanden god sommer."
+    }
+   ]
+  },
+  {
+   "id": "damat2-early",
+   "slug": "vikartime-matematik-2-klasse-efterar",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: efterår",
+   "metaTitle": "Vikartime i matematik til 2. klasse, efterår",
+   "metaDescription": "Vikartime i matematik til 2. klasse, efterår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Tal på hånden: To elever viser hver et tal på fingrene. Læg tallene sammen, og find så forskellen. Skift, til alle, der har lyst, har prøvet. Hvilke to tal giver 15?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fluency-within-20",
+     "type": "G1-216",
+     "pause": "Ryst den ene hånd, så den anden, så begge fødder. Stands alle på samme tid."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-129"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "spare": true,
+     "together": "Hop og lyt: Sig et tal under 20. Er det lige, hopper alle to hop. Er det ulige, står alle stille. Tag syv tal, og lad to elever finde på de næste."
+    }
+   ]
+  },
+  {
+   "id": "damat2-middle",
+   "slug": "vikartime-matematik-2-klasse-vinter",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: vinter",
+   "metaTitle": "Vikartime i matematik til 2. klasse, vinter",
+   "metaDescription": "Vikartime i matematik til 2. klasse, vinter: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "spare": true,
+     "together": "Svaret er 50: Hvilke regnestykker giver 50? Skriv alle forslag på tavlen, og sæt ring om et, der er helt anderledes end de andre. Kan nogen finde et med både plus og minus?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-500",
+     "pause": "Klap på lårene, klap i hænderne, og knips. Gør det ti gange, og bliv hurtigere og hurtigere."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-218"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "spare": true,
+     "together": "Det bedste stykke: Fortæl naboen om et regnestykke, du blev glad for i dag. Naboen siger det igen med svaret. Hør tre af dem højt, og skriv det ene på tavlen."
+    }
+   ]
+  },
+  {
+   "id": "damat2-late",
+   "slug": "vikartime-matematik-2-klasse-forar",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: forår",
+   "metaTitle": "Vikartime i matematik til 2. klasse, forår",
+   "metaDescription": "Vikartime i matematik til 2. klasse, forår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Tæl i takt: Vælg et tal mellem 2 og 5, og tæl opad med det, så langt I kan. Bank i bordet for hvert tal. Når I er over 40, vender I om og tæller tilbage til nul."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-groups-times",
+     "type": "G2-210",
+     "pause": "Hop på stedet, mens I tæller med to ad gangen til tyve. Pust ud, og sæt jer."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:bar-graphs",
+     "type": "G2-237"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-392",
+     "spare": true,
+     "together": "Fem ting på vejen: Hvad kan man tælle på vej gennem skolen: døre, trin, vinduer? Skriv fem ting på tavlen, og gæt, hvor mange der er af hver. Tæl efter, når I går ud."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-1",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 1",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 1",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 1: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Dagens hold: Hvor mange er vi i klassen i dag? Gæt først, og tæl så med to ad gangen, mens parrene stiller sig ved siden af hinanden. Er der en, der ikke har en makker, er tallet ulige. Skriv det på tavlen."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fluency-within-20",
+     "type": "G1-216",
+     "pause": "Hop på stedet, mens I tæller med to ad gangen til tyve. Pust ud, og sæt jer."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-129"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Hvis drage eller ballon er det?",
+     "spare": true,
+     "together": "Farvel med tal: Tæl ned fra 20 med to ad gangen. For hvert tal pakker I en ting væk. Når I er ved nul, skal bordet være ryddet. Hvor mange ting nåede I?"
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-2",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 2",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 2",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 2: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Byt cifrene: Skriv 34 på tavlen. En elev bytter om på cifrene. Hvilket af de to tal er størst, og hvordan kan man se det? Tag fem tal mere. Kan I finde et tal, der ikke ændrer sig?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fact-families",
+     "type": "G1-222",
+     "pause": "Tag fat om stolesædet, og løft fødderne fra gulvet, mens I tæller til otte."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427",
+     "spare": true,
+     "together": "Mit hemmelige tal: Skriv et tal under 100 på en seddel. Giv et spor: »Det har fire tiere.« Klassen spørger om enerne. Når tallet er fundet, er det næste elevs tur."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-3",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 3",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 3",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 3: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "spare": true,
+     "together": "Tallet i midten: Skriv 40 og 60 i hver sin side af tavlen. Hvilket tal ligger midt imellem? Lad eleverne vise med hænderne, hvor 42 og 58 skal stå. Fortsæt med 10 og 90."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:add-three-addends",
+     "type": "G1-445",
+     "pause": "Stræk den ene arm mod vinduet og den anden mod døren. Byt om fem gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: I landsbyen",
+     "spare": true,
+     "together": "Stil jer op efter tal: Seks elever vælger hver et tal under 100. De stiller sig op, så det mindste tal står forrest. Læs rækken højt. Er der noget, der skal byttes om?"
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-4",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 4",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 4",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 4: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-539",
+     "spare": true,
+     "together": "Den usynlige hundredtavle: Tegn et stort felt i luften. Begynd ved 45. »Ned, ned, til højre.« Alle flytter fingeren og siger tallet: 66. Lad en elev styre de næste tre ture."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:word-problems",
+     "type": "G1-567",
+     "pause": "Gå rundt om jeres egen stol tre gange, og sæt jer, så det ikke kan høres."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:coins",
+     "type": "G1-228"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Hvis drage eller ballon er det?",
+     "spare": true,
+     "together": "Tårnet på 100: En elev siger et helt tiertal under 100. Resten finder det tal, der får tårnet op på 100. Skriv de to oven på hinanden. Tag fem tårne, og visk det sidste ud sammen."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-5",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 5",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 5",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 5: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "spare": true,
+     "together": "Hop til tieren: Sig et tal, for eksempel 27. Eleverne viser på fingrene, hvor meget der mangler op til den næste hele tier. Tag 34, 61, 88 og 95, og hør, om nogen har et trick."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:missing-number-equations",
+     "type": "G1-215",
+     "pause": "Bøj jer ned, og rør ved skoene. Rul langsomt op igen, lidt ad gangen."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-218"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427",
+     "spare": true,
+     "together": "Ulige på omgang: Sig et ulige tal, når det er din tur, men ikke et, der er sagt før. Stop, når alle, der har lyst, har sagt et. Hvad var det største?"
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-6",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 6",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 6",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 6: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "spare": true,
+     "together": "Regn med stemmen: Høj stemme er en tier, lav stemme er en ener. Sig »ti, ti, ti, en, en«. Hvilket tal var det? Sig så to tal efter hinanden, og lad klassen lægge dem sammen."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G1-557",
+     "pause": "Gnid hænderne, til de er varme, og læg dem over øjnene, mens I tæller til ti."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:shape-attributes",
+     "type": "G1-383"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Hvis drage eller ballon er det?",
+     "spare": true,
+     "together": "Vis mig svaret: Sig et stykke, for eksempel 43 + 20. Eleverne skriver svaret på bordet med fingeren, tierne først. Sig det i kor. Tag seks stykker, og slut med et på 100."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-7",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 7",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 7",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 7: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-271",
+     "spare": true,
+     "together": "To veje til 52: Skriv 28 + 24 på tavlen. Halvdelen hopper på en tom tallinje, og den anden halvdel deler op i tiere og enere. Fortæl hinanden, hvad I gjorde. Kom I frem til det samme?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-500",
+     "pause": "Stå på højre ben i ti slag og på venstre ben i ti slag. Hold gerne ved bordet."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-210"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "spare": true,
+     "together": "Forklar det til svampen: En elev holder tavlesvampen og forklarer den, hvordan man regner 36 + 17. Svampen forstår ikke noget med det samme. Hjælp til, så den er med til sidst."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-8",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 8",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 8",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 8: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Vekselbanken: To elever er bank. De andre kommer to og to og viser ti fingre, og banken giver en streg på tavlen for hver tier. Hvor mange tiere og enere bliver det, når alle har været der?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-with-blocks",
+     "type": "G1-573",
+     "pause": "Lav en stor cirkel med armene fem gange frem og fem gange tilbage."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427",
+     "spare": true,
+     "together": "Du siger, vi svarer: Du siger »60 minus 20«, og klassen svarer. Så siger klassen et stykke, og du svarer. Svar forkert én gang. Hvem opdager det, og hvordan kan de se det?"
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-9",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 9",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 9",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 9: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Historien på tavlen: Tegn en bus med et tal på siden. Hvert bord finder på noget, der sker, så tallet ændrer sig. Skriv det nye tal efter hver historie. Slut, når bussen er tom."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:subtract-with-blocks",
+     "type": "G2-513",
+     "pause": "Ryst den ene hånd, så den anden, så begge fødder. Stands alle på samme tid."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hjælp skildpadden med at finde vandmelonen",
+     "spare": true,
+     "together": "Dagens overslag: Hvor mange blyanter er der i klassen lige nu? Hør nogle bud. Tæl et bords blyanter, og brug det tal til at gætte bedre. Til sidst lægges de på plads."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-10",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 10",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 10",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 10: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "spare": true,
+     "together": "Spørgsmålet mangler: Fortæl en historie uden spørgsmål: »Der står 30 stole. Vi henter 12 mere.« Hvad kan man spørge om? Saml tre spørgsmål, og regn det, I bedst kan lide."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:two-step-word-problems",
+     "type": "G2-510",
+     "pause": "Sid ret op, og drej overkroppen til den ene side og til den anden. Gør det seks gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: På bondegården",
+     "spare": true,
+     "together": "Klap ved et tal: Fortæl en historie med to tal, og lad klassen klappe, hver gang de hører noget, man kan regne med. Hvad vil de helst vide? Regn det til sidst."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-11",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 11",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 11",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 11: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-539",
+     "spare": true,
+     "together": "To rækker: Tre elever og otte elever stiller sig på to rækker over for hinanden. Hvor mange flere er der i den ene? Lav nye rækker, og sig både »flere« og »færre« hver gang."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-with-blocks",
+     "type": "G1-573",
+     "pause": "Klap på lårene, klap i hænderne, og knips. Gør det ti gange, og bliv hurtigere og hurtigere."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:coins",
+     "type": "G1-228"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427",
+     "spare": true,
+     "together": "Seks færre: Hold noget op i hver hånd, for eksempel fire kridt og ti papirclips. Sig: »Der er seks færre her.« Passer det? Lad en elev finde det næste par ting."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-12",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 12",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 12",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 12: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "spare": true,
+     "together": "Mønster med kroppen: Klap, klap, knips, stamp. Klassen gentager, til mønsteret sidder fast. Hvad er nummer ti? Regn det ud uden at gøre det, og prøv så efter."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:two-step-word-problems",
+     "type": "G2-509",
+     "pause": "Rejs jer, og skriv tallet 8 i luften med næsen, først stort og så lille."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-218"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "spare": true,
+     "together": "Talpyramiden på gulvet: Tre elever siger hver et tal, og de to næste lægger naboerne sammen. En sidste elev siger toppen. Skriv den på tavlen, og prøv, om en anden rækkefølge giver mere."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-13",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 13",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 13",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 13: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "spare": true,
+     "together": "Fem, ti, femten: Tæl højt med fem ad gangen, og ræk en hånd op for hver femmer. Hvor mange hænder skal der til for at nå 50? Gæt, og lad så hænderne komme op én for én."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-313",
+     "pause": "Hop på stedet, mens I tæller med to ad gangen til tyve. Pust ud, og sæt jer."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:shape-attributes",
+     "type": "G1-383"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-285",
+     "spare": true,
+     "together": "Spring med fødderne: Sig 10, 20, 30, og tag et skridt på stedet for hvert tal. Når I når 100, vender I jer om og går tilbage igen. Så lander alle på nul samtidig."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-14",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 14",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 14",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 14: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "spare": true,
+     "together": "Tegn min gåde: »Jeg har fire sider, og to af dem er lange.« Eleverne tegner på et papir og holder det op. Kan flere tegninger være rigtige? Tag tre gåder om former."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-walls",
+     "type": "G1-268",
+     "pause": "Tag fat om stolesædet, og løft fødderne fra gulvet, mens I tæller til otte."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-210"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: På bondegården",
+     "spare": true,
+     "together": "Formen i skyen: Tegn en form i luften, langsomt og stort. Naboen siger, hvor mange sider den har. Tag fire hver. Slut med en form, der ingen hjørner har."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-15",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 15",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 15",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 15: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-271",
+     "spare": true,
+     "together": "Mærk på en kasse: Find noget i lokalet, der har flader, kanter og hjørner. Lad fingeren løbe langs en kant, og stop i et hjørne. Hvor mange hjørner er der på en tyk bog?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-313",
+     "pause": "Stræk den ene arm mod vinduet og den anden mod døren. Byt om fem gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:2d-attributes",
+     "type": "G2-241"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hjælp bien med at samle alle solsikker",
+     "spare": true,
+     "together": "Kan den trille? Peg på ting i lokalet: en flaske, en bog, en rulle tape. »Kan den trille, kan den glide, eller kan den begge dele?« Prøv nogle, der kan tåle det, og sæt dem på plads."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-16",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 16",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 16",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 16: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Halve bogstaver: Skriv A, M, T og F på tavlen. Hvilke kan foldes, så siderne passer sammen? Tegn linjen. Find flere bogstaver, og hold øje med dem, der snyder."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G1-557",
+     "pause": "Gå rundt om jeres egen stol tre gange, og sæt jer, så det ikke kan høres."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:flat-or-solid",
+     "type": "G2-244"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-392",
+     "title": "Tæl 5 ad gangen hen til bjerget",
+     "spare": true,
+     "together": "Spejling med papir: Fold et stykke papir, og riv en form i folden. Hvad bliver det, når det foldes ud? Alle gætter, og så ser vi efter. Lad dem, der har lyst, rive en ny."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-17",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 17",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 17",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 17: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "spare": true,
+     "together": "Tegn det, vi siger: En elev står ved tavlen med ryggen til klassen. Du viser de andre en figur, og de forklarer den uden at sige navnet. Eleven tegner. Hvor tæt kom vi på?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-500",
+     "pause": "Bøj jer ned, og rør ved skoene. Rul langsomt op igen, lidt ad gangen."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: I parken",
+     "spare": true,
+     "together": "Byg det, jeg siger: Læg tre bøger frem, og forklar: »Den ene ligger ned. Den anden står op bag den.« En elev bygger. Når alle er enige, forklarer en ny."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-18",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 18",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 18",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 18: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Grupper på gulvet: »Gå sammen i grupper på tre.« Hvor mange grupper blev det, og er der nogen til overs? De går med i en gruppe. Prøv med to og fire, og skriv regnestykkerne."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:subtract-with-blocks",
+     "type": "G2-513",
+     "pause": "Gnid hænderne, til de er varme, og læg dem over øjnene, mens I tæller til ti."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "spare": true,
+     "together": "Lige mange til alle: To elever viser det samme antal fingre. Klassen siger gangestykket: »2 gange 4.« Fortsæt med tre og med fem elever. Hvilket gav det største tal?"
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-19",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 19",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 19",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 19: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "spare": true,
+     "together": "Rækker af elever: Otte elever stiller sig i lige lange rækker. På hvor mange måder kan det gøres? Skriv et gangestykke for hver måde. Prøv med ti elever, hvis der er tid."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-groups-times",
+     "type": "G2-210",
+     "pause": "Stå på højre ben i ti slag og på venstre ben i ti slag. Hold gerne ved bordet."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "spare": true,
+     "together": "Tabellen på gulvet: Tramp to gange, og sig 2. Tramp to gange mere, og sig 4. Fortsæt til 20 så roligt, at alle er med. Sæt jer uden en lyd på det sidste tal."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-20",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 20",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 20",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 20: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-539",
+     "spare": true,
+     "together": "Hvisketabellen: Tæl med én ad gangen, men sig kun hvert tredje tal højt: hvisk, hvisk, 3, hvisk, hvisk, 6. Gå til 30. Skift så til hvert fjerde tal, og lad en elev slå takten."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:arrays",
+     "type": "G2-211",
+     "pause": "Lav en stor cirkel med armene fem gange frem og fem gange tilbage."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:coins",
+     "type": "G1-228"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Stille tal: Sig tretabellen inde i hovedet, mens du slår takten. Ved fjerde slag stopper du. »Hvor er vi?« 12! Prøv igen med et andet antal slag."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-21",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 21",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 21",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 21: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "spare": true,
+     "together": "Retfærdig deling: Tolv blyanter skal deles mellem to, tre og fire elever. Hvor mange får hver? Skriv de tre stykker under hinanden. Hvad sker der, jo flere man er om det?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-groups-times",
+     "type": "G2-210",
+     "pause": "Ryst den ene hånd, så den anden, så begge fødder. Stands alle på samme tid."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "spare": true,
+     "together": "Del en appelsin: Lad, som om du skræller en appelsin med ti både. Hvor mange får hver, hvis I er to? Fem? Og hvad, hvis I er tre? Hør, hvad man kan gøre med den sidste."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-22",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 22",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 22",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 22: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Halvt eller ikke halvt? Tegn fire figurer på tavlen, og del dem med en streg. Eleverne lægger armene over kors, hvis delene ikke er lige store. Lad to elever tegne nye."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:share-and-group",
+     "type": "G2-216",
+     "pause": "Sid ret op, og drej overkroppen til den ene side og til den anden. Gør det seks gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-218"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Få fisken sikkert hen til koralen",
+     "spare": true,
+     "together": "Fold og gæt: Fold et papir på midten og på midten igen. Hvor mange dele er der? Skriv tallene ned, og fold en gang til. Hvad tror I, det næste tal bliver?"
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-23",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 23",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 23",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 23: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Fold til fjerdedele: Fold et papir to gange, og fold det ud. Så er der fire lige store dele. Kan klassen stille sig i fire lige store grupper? Hvad gør man, hvis det ikke går op?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-with-blocks",
+     "type": "G1-573",
+     "pause": "Klap på lårene, klap i hænderne, og knips. Gør det ti gange, og bliv hurtigere og hurtigere."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:equal-shares-shapes",
+     "type": "G2-234"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247",
+     "spare": true,
+     "together": "En fjerdedel væk: Læg otte ting på række. »Tag en fjerdedel væk.« En elev viser det, og resten tæller, hvad der er tilbage. Gør det samme med halvdelen af det, der ligger der nu."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-24",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 24",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 24",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 24: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "spare": true,
+     "together": "Levende søjler: »Vil du helst regne i hovedet, tegne eller bruge klodser?« Stil jer på tre lige rækker. Tegn søjlerne på tavlen. Hvad kan man se med det samme?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:share-and-group",
+     "type": "G2-216",
+     "pause": "Rejs jer, og skriv tallet 8 i luften med næsen, først stort og så lille."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:fraction-of-a-set",
+     "type": "G2-233"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Regn undervejs hen til hveden",
+     "spare": true,
+     "together": "Søjlen, der vokser: Tegn plads til to søjler på tavlen: »mest regning« og »mest tegning«. Hvad var timen i dag? De elever, der har lyst, tegner en firkant hver. Hvad viser det?"
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-25",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 25",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 25",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 25: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "spare": true,
+     "together": "Hvad fortæller det? Tegn et diagram med fire søjler, men uden overskrift. Hvad kunne det handle om? Hør tre forslag, vælg et, og skriv navnene under søjlerne sammen."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:two-step-word-problems",
+     "type": "G2-509",
+     "pause": "Hop på stedet, mens I tæller med to ad gangen til tyve. Pust ud, og sæt jer."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:bar-graphs",
+     "type": "G2-237"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Tre tal: Skriv 24, 7 og 4 på tavlen. Hvad kan de handle om? Timer i et døgn, dage i en uge og årstider. Lad eleverne finde på en ny gåde med tre tal."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-26",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 26",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 26",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 26: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-539",
+     "spare": true,
+     "together": "Sikkert, muligt, umuligt: Sig noget: »I morgen kommer der en ny dag.« »Bogen på bordet begynder at flyve.« Rejs jer for sikkert, sæt jer på hug for muligt, og bliv siddende for umuligt."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-walls",
+     "type": "G1-268",
+     "pause": "Tag fat om stolesædet, og løft fødderne fra gulvet, mens I tæller til otte."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-210"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "spare": true,
+     "together": "Træk uden at kigge: Læg to blå og fire røde ting i et tomt penalhus. Hvilken farve kommer op? Gæt, træk, og læg tilbage. Gør det ti gange, og sæt streger. Blev det, som I troede?"
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-27",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 27",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 27",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 27: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "spare": true,
+     "together": "Hele klassen er et ur: Tolv elever står i en stor kreds og er tallene. To er visere. Sig »kvart over fire« og »halv ni«, og lad viserne gå på plads. Byt roller."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G1-557",
+     "pause": "Stræk den ene arm mod vinduet og den anden mod døren. Byt om fem gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:2d-attributes",
+     "type": "G2-241"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Få myren sikkert hen til småkagen",
+     "spare": true,
+     "together": "Hvad er klokken om lidt? »Klokken er halv et. Hvad er den om en halv time?« Tag kvarte og hele timer også, og lad eleverne svare i kor. Slut med tiden lige nu."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-28",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 28",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 28",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 28: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Fem minutter ad gangen: Tegn et ur, og tæl minutterne rundt: 5, 10, 15. Stop midt i det hele: »Hvor mange minutter er der igen til hel?« Prøv fire gange."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:subtract-with-blocks",
+     "type": "G2-513",
+     "pause": "Gå rundt om jeres egen stol tre gange, og sæt jer, så det ikke kan høres."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:flat-or-solid",
+     "type": "G2-244"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Regn undervejs hen til rygsækken",
+     "spare": true,
+     "together": "Ét minut i ro: Læg hovedet på armene. Når du tror, der er gået et minut, løfter du hånden. Den voksne siger til, når tiden er gået. Var det kort eller langt?"
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-29",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 29",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 29",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 29: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Måneden på tavlen: Skriv datoen i dag. Hvilken dato er det om en uge? Hvad med for to uger siden? Tegn et hop på syv dage hver gang, og find ugedagen."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-501",
+     "pause": "Bøj jer ned, og rør ved skoene. Rul langsomt op igen, lidt ad gangen."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247",
+     "spare": true,
+     "together": "Ugen baglæns: Sig ugedagene baglæns fra søndag, og klap mellem dem. Hvilken dag er det om tre dage? Sig så månederne baglæns fra december til august."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-30",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 30",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 30",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 30: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "spare": true,
+     "together": "Tre cifre: Skriv 3, 7 og 1 på tavlen. Hvilket er det største tal, man kan lave med dem alle tre? Og det mindste? Find dem alle sammen. Hvordan ved I, at I har dem alle?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:arrays",
+     "type": "G2-211",
+     "pause": "Gnid hænderne, til de er varme, og læg dem over øjnene, mens I tæller til ti."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-250"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Tusind på vej: Skriv 400 på tavlen. Hver elev lægger 100 eller 50 til og siger det nye tal. Hvor mange skal der til for at nå 1.000? Prøv igen, og se, om det kan blive færre."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-31",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 31",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 31",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 31: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-539",
+     "spare": true,
+     "together": "Hundrede mere: Sig 256. Første elev siger tallet, der er 100 større, og den næste lægger 100 til igen. Når I er over 900, går I den anden vej. Hvilket ciffer er det, der skifter?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-groups-times",
+     "type": "G2-210",
+     "pause": "Stå på højre ben i ti slag og på venstre ben i ti slag. Hold gerne ved bordet."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "spare": true,
+     "together": "Cifrene bytter plads: Tre elever holder hver et ciffer på et papir. Hvilket tal er det? De bytter plads, og klassen læser igen. Find det tal, der er tættest på 500."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-32",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 32",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 32",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 32: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "spare": true,
+     "together": "Læg mig på linjen: Tegn en tallinje fra 0 til 1.000 på tavlen. En elev sætter 500 på. Hvor skal 250, 900 og 480 være? Skift tegner, og snak om, hvad der er tæt på."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:share-and-group",
+     "type": "G2-216",
+     "pause": "Lav en stor cirkel med armene fem gange frem og fem gange tilbage."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Hjælp regnormen hen til bladet",
+     "spare": true,
+     "together": "Kortest vej: Sig 370. Ligger det tættest på 300 eller 400? Eleverne peger op eller ned. Tag 420, 810 og 690 også. Find så et tal, der ligger lige midt imellem."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-33",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 33",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 33",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 33: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-314",
+     "spare": true,
+     "together": "Find en meter: Hvad i lokalet er omtrent en meter? Alle peger på et bud. Mål et par af dem med en lineal. Hvad er meget længere, og hvad er meget kortere?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-walls",
+     "type": "G1-268",
+     "pause": "Ryst den ene hånd, så den anden, så begge fødder. Stands alle på samme tid."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-218"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247",
+     "spare": true,
+     "together": "Fra gulv til loft: Hvor mange meter er der til loftet? Skriv buddene ned. Hold en meterlineal eller din arm op ad væggen til hjælp, og ret buddene til. Hvilket tal bliver vi enige om?"
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-34",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 34",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 34",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 34: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Mit eget mål: Spred fingrene ud, og mål bordet i håndspænd. Skriv nogle af tallene på tavlen. Hvorfor er centimeter bedre, når man skal købe et nyt bord?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:two-step-word-problems",
+     "type": "G2-512",
+     "pause": "Sid ret op, og drej overkroppen til den ene side og til den anden. Gør det seks gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:measure-with-ruler",
+     "type": "G2-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Langsomt som en snegl: Gå en meter så langsomt, du kan, uden at stå stille. Gå den så med to skridt. Hvor mange museskridt ville det blive? Vis dem med to fingre på bordet."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-35",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-35",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 35",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 35",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 35: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "spare": true,
+     "together": "Et kilo i hånden: En liter mælk vejer cirka et kilo. Send en stak bøger rundt. Er den tungere eller lettere end et kilo? Vis det med tommelen. Læg til eller tag fra, til I er enige."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-313",
+     "pause": "Klap på lårene, klap i hænderne, og knips. Gør det ti gange, og bliv hurtigere og hurtigere."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:equal-shares-shapes",
+     "type": "G2-234"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "spare": true,
+     "together": "Løft let, løft tungt: Lad, som om du løfter en vandmelon, en fjer og en spand vand. Klassen gætter, hvad det er. Vejer det over eller under et kilo? Lad fire elever prøve."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-36",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-36",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 36",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 36",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 36: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-314",
+     "spare": true,
+     "together": "Hvilken enhed? Sig, hvad I vil måle: hvor lang en flod er, hvor lang en myre er, hvor meget en spand kan rumme, hvor tung en cykel er. Eleverne svarer med en enhed. Hør, hvorfor."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G1-558",
+     "pause": "Rejs jer, og skriv tallet 8 i luften med næsen, først stort og så lille."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:fraction-of-a-set",
+     "type": "G2-233"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "spare": true,
+     "together": "Deciliter i luften: Hæld fra en usynlig liter ned i usynlige glas på 2 deciliter. Hvor mange glas bliver der? Tæl med: 2, 4, 6, 8, 10. Hvad nu, hvis glassene er på 5?"
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-37",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-37",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 37",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 37",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 37: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "spare": true,
+     "together": "Pengene på tavlen: Tegn fire mønter: 10, 5, 2 og 2. Hvor meget er det? Tegn så 5, 2, 2 og 1. Kan det beløb betales med færre mønter? Lad en elev tegne de næste fire."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-501",
+     "pause": "Hop på stedet, mens I tæller med to ad gangen til tyve. Pust ud, og sæt jer."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:bar-graphs",
+     "type": "G2-237"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Pungen med lyd: Klap for ti kroner, knips for fem og bank for en krone. Lav et beløb, og lad naboen sige det. Skift tur, og slut med, at alle laver 20 kroner på hver sin måde."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-38",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-38",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 38",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 38",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 38: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344",
+     "spare": true,
+     "together": "Pris og penge tilbage: Find på en pris til fire ting i lokalet. En elev køber og betaler med 50 kroner. Klassen tæller op fra prisen, og den, der sælger, giver tilbage i luften."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:shopping-money",
+     "type": "G2-293",
+     "pause": "Tag fat om stolesædet, og løft fødderne fra gulvet, mens I tæller til otte."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:choose-units",
+     "type": "G2-477"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247",
+     "spare": true,
+     "together": "Butikken lukker: Der er 100 kroner i pungen. Eleverne siger på skift, hvad de køber, og hvad det koster, og en skriver på tavlen, hvor meget der er tilbage. Stop ved nul."
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-39",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-39",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 39",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 39",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 39: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-314",
+     "spare": true,
+     "together": "Skattejagt i felter: Tegn et net på tavlen med bogstaverne A til E foroven og 1 til 5 i siden. Skriv et felt på en seddel. Eleverne gætter: »C4!« Svar kun »tæt på« eller »langt fra«."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:arrays",
+     "type": "G2-211",
+     "pause": "Stræk den ene arm mod vinduet og den anden mod døren. Byt om fem gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:2d-attributes",
+     "type": "G2-241"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "Den korteste vej hen til drengen",
+     "spare": true,
+     "together": "Vis vej til døren: En elev giver ordrer: »To frem, drej til højre.« En anden følger dem uden at sige noget. Når døren er nået, bytter de. Hvor få ordrer kan man nøjes med?"
+    }
+   ]
+  },
+  {
+   "id": "damat2-skoleuge-40",
+   "slug": "vikartime-matematik-2-klasse-skoleuge-40",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 2. klasse: skoleuge 40",
+   "metaTitle": "Vikartime i matematik til 2. klasse, skoleuge 40",
+   "metaDescription": "Vikartime i matematik til 2. klasse, skoleuge 40: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344",
+     "spare": true,
+     "together": "Årets bedste trick: Hvilket regnetrick har I brugt mest i år? To og to viser et på tavlen med et eksempel. Skriv en liste til dem, der begynder i 2. klasse efter ferien."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:share-and-group",
+     "type": "G2-216",
+     "pause": "Gå rundt om jeres egen stol tre gange, og sæt jer, så det ikke kan høres."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:flat-or-solid",
+     "type": "G2-244"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Tak for tallene: Skriv fem tal fra i år på tavlen, for eksempel 100 og 24. Hvad kan man bruge dem til? Tæl så ned fra ti sammen, og vink til tavlen, når I siger nul."
+    }
+   ]
+  },
+  {
+   "id": "damat3-early",
+   "slug": "vikartime-matematik-3-klasse-efterar",
+   "status": "live",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: efterår",
+   "metaTitle": "Vikartime i matematik til 3. klasse, efterår",
+   "metaDescription": "Vikartime i matematik til 3. klasse, efterår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "spare": true,
+     "together": "Tre elever, ét tal: Tre elever stiller sig med ryggen til og siger hvert et ciffer. Klassen skriver tallet og læser det. Hvilket tal ville det blive, hvis de byttede plads?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-500",
+     "pause": "Hop med samlede ben: frem, tilbage, til højre, til venstre. Gør det tre gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:round-to-ten",
+     "type": "G2-346"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "spare": true,
+     "together": "Kast et tal: En elev siger et tal under 500. Den næste lægger 100 til og sender det videre. Når nogen kommer over 1.000, begynder en ny. Hvor mange nåede at være med?"
+    }
+   ]
+  },
+  {
+   "id": "damat3-middle",
+   "slug": "vikartime-matematik-3-klasse-vinter",
+   "status": "live",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: vinter",
+   "metaTitle": "Vikartime i matematik til 3. klasse, vinter",
+   "metaDescription": "Vikartime i matematik til 3. klasse, vinter: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351",
+     "spare": true,
+     "together": "Gange fra hoften: Sig 6. Klassen finder alle de tabeller, der har 6 som svar. Tag 12, 15 og 16. Hvilket tal er med i flest tabeller? Lad det tal stå på tavlen, til timen er slut."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-361",
+     "pause": "Byt plads med øjnene: Se på noget tæt på, så noget langt væk. Gør det ti gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-391"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "spare": true,
+     "together": "Gæt mit gangestykke: »Svaret er 40, og det ene tal er 5.« Klassen finder det andet. Lad tre elever lave hver sin gåde, og skriv den sværeste på tavlen."
+    }
+   ]
+  },
+  {
+   "id": "damat3-late",
+   "slug": "vikartime-matematik-3-klasse-forar",
+   "status": "live",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: forår",
+   "metaTitle": "Vikartime i matematik til 3. klasse, forår",
+   "metaDescription": "Vikartime i matematik til 3. klasse, forår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348",
+     "spare": true,
+     "together": "Dagens spørgsmål: Hvor mange minutter har vi været her i dag? Lav først et overslag. Regn så på det to og to, og skriv jeres vej til svaret, ikke kun tallet."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:times-tables",
+     "type": "G3-358",
+     "pause": "Tegn et stort liggende ottetal i luften, først med højre hånd og så med venstre."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:scaled-graphs",
+     "type": "G3-332"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "spare": true,
+     "together": "Forsiden: Hvis timen var en avis, hvad stod der så med store bogstaver? Der skal være et tal med. Hør nogle forslag, og skriv det, der siger mest om i dag."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-1",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-1",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 1",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 1",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 1: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348",
+     "spare": true,
+     "together": "Klassens tal: Alle vælger et tal mellem 100 og 999 og skriver det stort på et papir. Fem ad gangen stiller sig i rækkefølge uden at tale. Resten læser tallene højt og siger til, hvis noget skal byttes."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-501",
+     "pause": "Tegn et stort liggende ottetal i luften, først med højre hånd og så med venstre."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Hvis drage eller ballon er det?",
+     "spare": true,
+     "together": "Lyt og skriv: Sig fem tal under 1.000, og lad eleverne skrive dem med fingeren på bordet. Sig så et, hvor der er et nul i midten. Hvad er det, der er let at glemme?"
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-2",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-2",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 2",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 2",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 2: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351",
+     "spare": true,
+     "together": "Hvad er jeg værd? Skriv 555 på tavlen. Peg på et af femtallene: »Hvad er det værd?« 500, 50 eller 5. Tag 707 og 330, og lad en elev finde det næste tal og pege."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-313",
+     "pause": "Rul skuldrene bagud fem gange, og lad så armene hænge helt slapt."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-218"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-392",
+     "spare": true,
+     "together": "Nedtælling fra tusind: Begynd ved 1.000, og tæl ned med 100 ad gangen. Ved hver hundreder lægger I en ting på plads. Når I er ved nul, er bordet ryddet."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-3",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-3",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 3",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 3",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 3: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344",
+     "spare": true,
+     "together": "Rund af med kroppen: Sig et tal, for eksempel 340. Er det tættest på 300, sætter I jer på hug, og er det tættest på 400, strækker I jer op. Hvad gør vi med 350? Bliv enige om reglen."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:two-step-word-problems",
+     "type": "G2-512",
+     "pause": "Gå på stedet i tyve skridt, og løft knæene, så de når op til hånden."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:round-to-ten",
+     "type": "G2-346"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "spare": true,
+     "together": "Mellem to tal: Sig to tal, for eksempel 300 og 400. Fem elever finder hver et tal imellem. Bliv ved, til to af tallene er naboer. Hvor mange gange skal der til?"
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-4",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-4",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 4",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 4",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 4: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-539",
+     "spare": true,
+     "together": "Tæt på: Skriv 298 + 105 på tavlen. Ingen må regne, kun sige et tal, der er tæt på. Hvem brugte 300 + 100? Tag tre stykker mere, og hør, hvordan de blev gjort lette."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G1-446",
+     "pause": "Stil jer op, og gør jer så lange, I kan, mens I tæller til otte. Bliv så små, I kan, mens I tæller tilbage."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-391"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "spare": true,
+     "together": "Regnehilsen: Giv naboen et plusstykke med hele hundreder i stedet for at sige farvel: »300 plus 400!« Naboen svarer og giver et igen. Gå videre til en ny."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-5",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-5",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 5",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 5",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 5: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353",
+     "spare": true,
+     "together": "Samme svar, nyt stykke: 199 + 60 er det samme som 200 + 59. Hvorfor? Flyt én fra det ene tal til det andet, og prøv med 298 + 40. Lad eleverne lave et til hinanden."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mental-math-hundreds-tens",
+     "type": "G3-633",
+     "pause": "Tryk håndfladerne mod hinanden, så hårdt I kan, i otte slag. Slip, og ryst dem."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-250"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247",
+     "spare": true,
+     "together": "Overslag på bøgerne: Gæt, hvor mange bøger der er på hylden. Tæl kun en lille del, og gæt igen. Hvor meget kom I tættere på? Ret ryggene på bøgerne, inden I går."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-6",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-6",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 6",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 6",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 6: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-378",
+     "spare": true,
+     "together": "Regn på tre måder: Skriv 145 + 238. Et bord tegner, et bord deler op i hundreder, tiere og enere, og et bord bruger tallinjen. Vis de tre måder ved siden af hinanden."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-361",
+     "pause": "Stil jer bag stolen, og bred armene ud som en ørn. Svæv til højre og til venstre."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:fraction-of-a-set",
+     "type": "G2-233"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Hvis drage eller ballon er det?",
+     "spare": true,
+     "together": "Sig, hvad du så: Vælg et stykke fra timen. To elever fortæller, hvordan de regnede det. Hvad var ens, og hvad var forskelligt? Klap for begge måder på samme tid."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-7",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-7",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 7",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 7",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 7: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348",
+     "spare": true,
+     "together": "Hvor langt er der? Skriv 198 og 205. Tæl op i stedet for at trække fra: 2 og 5 er 7. Tag 395 og 402, og lad en elev finde to tal, der også ligger tæt."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-sub-by-place-value",
+     "type": "G3-649",
+     "pause": "Bøj knæene, som om I sad på en stol. Hold den, mens I tæller med fem ad gangen til halvtreds."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:measure-with-ruler",
+     "type": "G2-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-392",
+     "title": "Tæl 5 ad gangen hen til bjerget",
+     "spare": true,
+     "together": "Trappen til nul: Begynd ved 200. Hver elev må trække 5, 10 eller 20 fra. Hvem lander på nul? Kommer man under, må man vælge noget mindre. Prøv én gang til."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-8",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-8",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 8",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 8",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 8: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351",
+     "spare": true,
+     "together": "Minus baglæns: »Jeg tænkte på et tal, trak 40 fra og fik 110.« Hvad var tallet? Lad eleverne forklare, hvorfor man lægger til. Tag tre gåder, og lad en elev lave den næste."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389",
+     "pause": "Læg hovedet roligt først mod den ene skulder og så mod den anden, fire gange. Pust ud imellem."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Regn undervejs hen til rygsækken",
+     "spare": true,
+     "together": "Byt en hundreder: En elev har tre usynlige hundredkronesedler. »Jeg vil gerne have 40.« Hvad må man gøre med en af sedlerne? Lad en, der er bank, veksle i luften."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-9",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-9",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 9",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 9",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 9: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344",
+     "spare": true,
+     "together": "Fejlen på tavlen: Skriv 503 − 97 = 596. Hvordan kan man se, at det er galt, uden at regne det helt ud? Hør mindst tre grunde, og find så det rigtige svar sammen."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:check-results",
+     "type": "G3-292",
+     "pause": "Hop med samlede ben: frem, tilbage, til højre, til venstre. Gør det tre gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:calendar",
+     "type": "G2-312"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: På bondegården",
+     "spare": true,
+     "together": "Passer det? Skriv tre minusstykker med svar på tavlen, hvor det ene er forkert. Tjek med plus, og sæt en prik ved det, der skal rettes. Ret det, og visk det hele ud."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-10",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-10",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 10",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 10",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 10: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-539",
+     "spare": true,
+     "together": "Femtabellen i hænderne: En elev ad gangen rækker en hånd op, og klassen siger fem, ti, femten. Hvad er tallet, når ti hænder er oppe? Hvordan skriver man det som gange?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:two-step-word-problems",
+     "type": "G3-485",
+     "pause": "Åbn og luk hænderne tyve gange, og stræk så fingrene op mod loftet."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:represent-numbers-to-1000",
+     "type": "G3-283"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "spare": true,
+     "together": "Gåsegang: Gå på række gennem lokalet, og tæl skridtene med 2 ad gangen. Stop ved 20, og skift til 10 ad gangen. Hvor langt når I på fem skridt? Slut ved bordene."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-11",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-11",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 11",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 11",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 11: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353",
+     "spare": true,
+     "together": "Rejs dig på tre: Tæl rundt i klassen. Alle, der får et tal i tretabellen, rejser sig, mens de siger det. Hvem tror I, det bliver, før vi når rundt? Tag så firetabellen."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-equal-groups",
+     "type": "G3-301",
+     "pause": "Byt plads med øjnene: Se på noget tæt på, så noget langt væk. Gør det ti gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-391"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247",
+     "spare": true,
+     "together": "Tre klap: Sig et tal. Er det med i tretabellen, klapper alle tre gange, og ellers er her helt stille. Prøv 9, 14, 21, 22 og 30. Lad en elev finde det sidste."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-12",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-12",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 12",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 12",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 12: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-378",
+     "spare": true,
+     "together": "Dobbelt og dobbelt igen: Sig et tal under 10. Klassen fordobler det og fordobler svaret. »Så har I ganget med 4!« Hvorfor passer det? Tegn det med prikker på tavlen."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-number-line",
+     "type": "G3-308",
+     "pause": "Rejs jer, og stå på tæer. Sænk hælene, så langsomt I kan, mens I tæller ned fra ti."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-250"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Hvis drage eller ballon er det?",
+     "spare": true,
+     "together": "Fra regnestykke til tegning: Skriv 4 · 3. Alle tegner det på et minut. Hold tegningerne op. Hvor mange forskellige slags er der? Er det rigtigt alle sammen?"
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-13",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-13",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 13",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 13",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 13: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348",
+     "spare": true,
+     "together": "Niertricket: Hold ti fingre frem, og bøj finger nummer tre. Der er to før og syv efter: 3 gange 9 er 27. Prøv med fire og syv. Hvorfor virker det mon? Hør nogle bud."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-371",
+     "pause": "Tegn et stort liggende ottetal i luften, først med højre hånd og så med venstre."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:fraction-of-a-set",
+     "type": "G2-233"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "spare": true,
+     "together": "Den svære: Hvilket gangestykke vil du gerne huske? Sig det til en makker, og sig, hvordan du finder svaret. Makkeren spørger dig én gang til, før I går ud."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-14",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-14",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 14",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 14",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 14: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351",
+     "spare": true,
+     "together": "Den samme på to måder: Tegn 3 rækker med 6 prikker, og vend så papiret. Nu er der 6 rækker med 3. Lad to og to finde et andet par og forklare, hvorfor antallet er det samme."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:times-tables",
+     "type": "G3-482",
+     "pause": "Rul skuldrene bagud fem gange, og lad så armene hænge helt slapt."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:measure-with-ruler",
+     "type": "G2-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "spare": true,
+     "together": "Halvt kor: Den ene side af klassen siger regnestykket, den anden svaret: 7 gange 2, 7 gange 3 og så videre. Byt ved 7 gange 5. Slut med at hviske det sidste sammen."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-15",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-15",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 15",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 15",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 15: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "spare": true,
+     "together": "Nabohjælp: Skriv 5 · 7 = 35 på tavlen. Hvad er så 6 · 7? Kun én syver mere. Giv klassen 10 · 8 = 80, og spørg om 9 · 8. Find to stykker, der kan hjælpe hinanden."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-375",
+     "pause": "Gå på stedet i tyve skridt, og løft knæene, så de når op til hånden."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: På bondegården",
+     "spare": true,
+     "together": "Dæk et tal: Skriv en tabel på tavlen, og visk ét tal ud ad gangen, mens klassen læser den højt hver gang. Kan I sige den, når der kun er lighedstegn tilbage?"
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-16",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-16",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 16",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 16",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 16: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353",
+     "spare": true,
+     "together": "Svaret er 24: Hvilke gangestykker giver 24? Skriv dem på tavlen, til I er sikre på, at I har alle. Gør det samme med 36. Hvordan ved man, at der ikke mangler et?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:column-method",
+     "type": "G2-502",
+     "pause": "Stil jer op, og gør jer så lange, I kan, mens I tæller til otte. Bliv så små, I kan, mens I tæller tilbage."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:calendar",
+     "type": "G2-312"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "spare": true,
+     "together": "Rektangler i luften: Vis et rektangel med hænderne, og sig, hvor mange tern det har på hver led. Naboen siger, hvor mange det bliver i alt. Tag tre hver."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-17",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-17",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 17",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 17",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 17: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-378",
+     "spare": true,
+     "together": "Del klassen: Hvor mange hold på fire kan vi blive? Regn først, og stil jer så op. Er der nogen til overs, går de med på et hold. Prøv med hold på tre og fem."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:commutative",
+     "type": "G3-410",
+     "pause": "Tryk håndfladerne mod hinanden, så hårdt I kan, i otte slag. Slip, og ryst dem."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:represent-numbers-to-1000",
+     "type": "G3-283"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247",
+     "spare": true,
+     "together": "Karameller til alle: Der er 18 karameller i en tænkt skål. To deler. Tre deler. Seks deler. Hvor mange får hver? Hvorfor er det ikke så godt at være mange?"
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-18",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-18",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 18",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 18",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 18: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351",
+     "spare": true,
+     "together": "Gange på hovedet: Sig 42 divideret med 6. Klassen tænker: »Hvor mange seksere?« Vis svaret på fingrene, når du siger til. Tag seks stykker, og lad en elev tage over."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-sharing",
+     "type": "G3-309",
+     "pause": "Stil jer bag stolen, og bred armene ud som en ørn. Svæv til højre og til venstre."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-391"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hjælp kaninen med at finde kålen",
+     "spare": true,
+     "together": "Fire i familie: Skriv 3, 8 og 24. Klassen siger de fire regnestykker, der hører til, to med gange og to med division. Lad en elev finde tre nye tal."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-19",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-19",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 19",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 19",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 19: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353",
+     "spare": true,
+     "together": "Resten: Skriv tallene 12, 13 og 14 på tavlen, og del dem med 4. Hvor meget bliver der til overs? Hvad med 15 og 16? Kan resten nogensinde blive 4? Hvorfor ikke?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-311",
+     "pause": "Bøj knæene, som om I sad på en stol. Hold den, mens I tæller med fem ad gangen til halvtreds."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-249"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "spare": true,
+     "together": "Bilerne kører: 14 børn skal køre i biler med plads til 4. Hvor mange biler skal der til? Fire, for ingen skal stå tilbage. Find en historie, hvor resten må blive liggende."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-20",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-20",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 20",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 20",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 20: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-407",
+     "spare": true,
+     "together": "Hurtig undersøgelse: »Hvor mange bogstaver er der i dit fornavn?« Hver elev sætter en streg i et skema på tavlen. Hvilket tal er der flest af? Hvem kunne have gættet det?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-381",
+     "pause": "Læg hovedet roligt først mod den ene skulder og så mod den anden, fire gange. Pust ud imellem."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:represent-numbers-to-1000",
+     "type": "G3-283"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: I parken",
+     "spare": true,
+     "together": "Dagens søjle: Skriv regning, tegning og snak på tavlen. Hvad har vi brugt mest tid på? Sæt streger, og sig én ting, som tallene ikke kan fortælle."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-21",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-21",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 21",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 21",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 21: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351",
+     "spare": true,
+     "together": "Hvad er en streg værd? Tegn et diagram, hvor tallene går 0, 5, 10, 15. En søjle stopper midt mellem 5 og 10. Hvad kan den vise? Er vi sikre? Tegn to søjler til."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-311",
+     "pause": "Hop med samlede ben: frem, tilbage, til højre, til venstre. Gør det tre gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:scaled-graphs",
+     "type": "G3-332"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "spare": true,
+     "together": "Sandt om diagrammet: Tegn tre søjler. Hver række siger én ting, der er sand, og én, der ikke er. Resten finder den falske. Tegn en søjle mere, hvis det går for let."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-22",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-22",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 22",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 22",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 22: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-319",
+     "spare": true,
+     "together": "Sikkert eller ej: Læg otte ens sedler i en kasse, og sæt kryds på to af dem. Er chancen for et kryds stor eller lille? Hvor mange kryds skal der til, før den er lige så stor som for en seddel uden?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-381",
+     "pause": "Åbn og luk hænderne tyve gange, og stræk så fingrene op mod loftet."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:two-way-table",
+     "type": "G3-183"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247",
+     "spare": true,
+     "together": "Plat eller krone: Kast en mønt eller et viskelæder med kryds på den ene side ti gange. Skriv, hvad der kom op. Kan man vide, hvad nummer elleve bliver?"
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-23",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-23",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 23",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 23",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 23: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353",
+     "spare": true,
+     "together": "Klokken har to navne: Sig et klokkeslæt om eftermiddagen, for eksempel tre. Klassen svarer 15. Tag fem, halv otte og ti. Vend den om: »Klokken er 21.30.« Hvad siger vi så?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mental-math-hundreds-tens",
+     "type": "G3-633",
+     "pause": "Byt plads med øjnene: Se på noget tæt på, så noget langt væk. Gør det ti gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:chance-more-likely",
+     "type": "G3-484"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hjælp skildpadden med at finde vandmelonen",
+     "spare": true,
+     "together": "Når klokken ringer: Hvad er klokken, når I har fri i dag? Sig den på to måder, med 12 og med 24 timer. Hvor mange minutter er der til? Hold øje med uret, og tjek det."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-24",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-24",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 24",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 24",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 24: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-407",
+     "spare": true,
+     "together": "Fra nu til så: Skriv klokken lige nu på tavlen. Hvor lang tid er der, til den er hel? Hvad er klokken to timer senere? Tegn hoppene på en tidslinje."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-sub-by-place-value",
+     "type": "G3-649",
+     "pause": "Rejs jer, og stå på tæer. Sænk hælene, så langsomt I kan, mens I tæller ned fra ti."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-to-minute",
+     "type": "G3-354"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "spare": true,
+     "together": "Ti sekunder: Luk øjnene, og åbn dem, når der er gået ti sekunder. Prøv så med tredive. Hvad gør man for at holde takten? Lad en elev være den, der ser på uret."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-25",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-25",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 25",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 25",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 25: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351",
+     "spare": true,
+     "together": "Varmt og koldt: Tegn et stort termometer på tavlen. Hvor varmt er der en sommerdag, i et køleskab og i kogende vand? Sæt mærker, og snak om, hvilket I er mest i tvivl om."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-361",
+     "pause": "Tegn et stort liggende ottetal i luften, først med højre hånd og så med venstre."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-12-24",
+     "type": "G3-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: Ved åen",
+     "spare": true,
+     "together": "Døgnet i lokalet: Den ene væg er midnat, og den modsatte er næste midnat. Hvor er klokken 12? Peg også på klokken 6, 18 og 21. Hvor er vi lige nu?"
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-26",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-26",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 26",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 26",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 26: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-387",
+     "spare": true,
+     "together": "Fold en brøk: Fold et papir til fire dele og et andet til otte. Farv en del på hver. Hvilken er størst? Et ottetal er større end et firetal, men hvad med delene?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:check-results",
+     "type": "G3-292",
+     "pause": "Rul skuldrene bagud fem gange, og lad så armene hænge helt slapt."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:timetables",
+     "type": "G3-850"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "spare": true,
+     "together": "Brøker i salen: Rejs dig, hvis du sidder i den halvdel, der er nærmest vinduet. Er det præcis halvdelen? Hvad med en fjerdedel? Sæt jer, når I er enige."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-27",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-27",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 27",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 27",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 27: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-319",
+     "spare": true,
+     "together": "Mig på linjen: Den ene væg er 0, og den modsatte er 1. En elev stiller sig ved en halv. Hvor er en fjerdedel og tre fjerdedele? Klassen siger til, hvis nogen skal flytte sig lidt."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389",
+     "pause": "Gå på stedet i tyve skridt, og løft knæene, så de når op til hånden."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:equal-shares-shapes",
+     "type": "G2-229"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247",
+     "spare": true,
+     "together": "Læs stregen: Skriv tre brøker på tavlen, og lad klassen læse dem i kor. Hvad fortæller tallet nederst? Tegn den mindste som et stykke kage, og spis den i tankerne."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-28",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-28",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 28",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 28",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 28: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:partition-equal-areas",
+     "type": "G3-343",
+     "spare": true,
+     "together": "En del af os: Tolv elever kommer frem. En tredjedel af dem sætter sig. Hvor mange er det? Halvdelen af dem, der står, vender sig om. Fortsæt med en anden brøk."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:two-step-word-problems",
+     "type": "G3-485",
+     "pause": "Stil jer op, og gør jer så lange, I kan, mens I tæller til otte. Bliv så små, I kan, mens I tæller tilbage."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:thermometer",
+     "type": "G3-345"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hjælp mågen med at finde båden",
+     "spare": true,
+     "together": "Det halve glas: Tegn et fuldt glas på tavlen. Drik halvdelen, og tegn, hvad der er tilbage. Drik så halvdelen af resten. Hvor meget er der nu? Bliver glasset nogensinde tomt?"
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-29",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-29",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 29",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 29",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 29: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:fraction-unit-build",
+     "type": "G3-316",
+     "spare": true,
+     "together": "Kommaet flytter ikke: Skriv 2,50 kr. på tavlen. Hvad er 2-tallet, og hvad er 50? Læs 7,05 og 7,50 højt. Hvad koster mest? Lad en elev skrive en pris, der ligger imellem."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-equal-groups",
+     "type": "G3-301",
+     "pause": "Tryk håndfladerne mod hinanden, så hårdt I kan, i otte slag. Slip, og ryst dem."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:elapsed-duration",
+     "type": "G3-344"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "spare": true,
+     "together": "Prisen, tak: Peg på en ting i lokalet. En elev finder på en pris med komma, og en anden læser den højt: »Fjorten kroner og halvtreds øre.« Tag fem ting, og læg to af dem sammen."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-30",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 30",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 30",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 30: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-407",
+     "spare": true,
+     "together": "Tre varer: Skriv 9,50 kr., 12 kr. og 4,50 kr. på tavlen. Er 30 kroner nok? Lav et overslag først. Hvilke to er lettest at lægge sammen, og hvorfor?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:column-method",
+     "type": "G2-502",
+     "pause": "Stil jer bag stolen, og bred armene ud som en ørn. Svæv til højre og til venstre."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:fraction-number-line",
+     "type": "G3-317"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Op til hel krone: Sig 3,50 kr. Hvor meget mangler der op til 4 kroner? Tag 7,25 kr. og 9,75 kr., og regn med øre. Slut med den pris, I synes er sværest."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-31",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 31",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 31",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 31: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-387",
+     "spare": true,
+     "together": "Gæt en længde: En elev tegner en streg på tavlen på øjemål: »Den her er 40 centimeter.« Alle siger, om den er for lang eller for kort. Mål efter. Tag 10 cm og 1 m bagefter."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-subtract-prices",
+     "type": "G3-181",
+     "pause": "Bøj knæene, som om I sad på en stol. Hold den, mens I tæller med fem ad gangen til halvtreds."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:fraction-of-set",
+     "type": "G3-320"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hjælp bien med at samle alle solsikker",
+     "spare": true,
+     "together": "Den længste sti: Hvor langt har du gået inde i klassen i dag? Meter, centimeter eller kilometer? Gæt, og gå så ud ad døren med skridt på cirka en halv meter."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-32",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 32",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 32",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 32: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:partition-equal-areas",
+     "type": "G3-343",
+     "spare": true,
+     "together": "Rundt om bordet: Gæt, hvor lang vejen er hele vejen rundt om jeres bord. Mål to sider. Behøver man at måle de to andre? Skriv det som et stykke på tavlen."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-number-line",
+     "type": "G3-308",
+     "pause": "Læg hovedet roligt først mod den ene skulder og så mod den anden, fire gange. Pust ud imellem."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:comma-notation-money-length",
+     "type": "G3-640"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "spare": true,
+     "together": "Hele vejen rundt: Gå rundt langs væggene i lokalet på en lang række, og tæl skridtene. Hvilken væg var længst? Sig vejens længde i skridt og cirka i meter."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-33",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-33",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 33",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 33",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 33: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:fraction-unit-build",
+     "type": "G3-316",
+     "spare": true,
+     "together": "Rektangler af tern: Tegn et rektangel på 3 gange 5 tern på tavlen. Hvor mange tern er der? Find et andet rektangel med det samme antal. Er der også det samme rundt om?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-subtract-prices",
+     "type": "G3-181",
+     "pause": "Hop med samlede ben: frem, tilbage, til højre, til venstre. Gør det tre gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:scaled-graphs",
+     "type": "G3-332"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Tern på tavlen: En elev tegner en figur af otte tern. En anden tegner en ny med det samme antal. Er de lige store? Ser de sådan ud? Hør, hvad der snyder øjet."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-34",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-34",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 34",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 34",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 34: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:same-area",
+     "type": "G3-338",
+     "spare": true,
+     "together": "Vægten i hovedet: Skriv 1 g, 100 g, 1 kg og 10 kg på tavlen. Find en ting i lokalet til hver af dem. Løft forsigtigt to, som I er uenige om, og bestem jer for et gæt."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-375",
+     "pause": "Åbn og luk hænderne tyve gange, og stræk så fingrene op mod loftet."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:two-way-table",
+     "type": "G3-183"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hjælp krabben med at samle alle muslingeskaller",
+     "spare": true,
+     "together": "Kilo eller gram? Sig en ting: en kat, et brev, en stol, en rosin. Klassen svarer i kor med kilo eller gram. Find en ting, hvor man godt kunne bruge begge dele."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-35",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-35",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 35",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 35",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 35: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:same-perimeter",
+     "type": "G3-339",
+     "spare": true,
+     "together": "Hvor meget kan den rumme? Peg på en spand, en kop og en ske, eller tegn dem. Rummer de mest liter eller deciliter? Skriv et bud ved hver, og ret dem, når I har talt om det."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:commutative",
+     "type": "G3-410",
+     "pause": "Byt plads med øjnene: Se på noget tæt på, så noget langt væk. Gør det ti gange."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:chance-more-likely",
+     "type": "G3-484"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-314",
+     "spare": true,
+     "together": "Liter i tankerne: Hvad er der i et badekar, en flaske og en dråbe? Stil dem i orden fra mindst til mest. Drik en slurk vand, og gæt, hvor meget den var."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-36",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-36",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 36",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 36",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 36: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-407",
+     "spare": true,
+     "together": "Hjørnet af et papir: Et hjørne på et ark er en ret vinkel. Gå rundt med arket, og find fem rette vinkler i lokalet. Find også en, der er mindre, og en, der er større."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-sharing",
+     "type": "G3-309",
+     "pause": "Rejs jer, og stå på tæer. Sænk hælene, så langsomt I kan, mens I tæller ned fra ti."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-to-minute",
+     "type": "G3-354"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Vinkler med armene: Lav en ret vinkel med armen, så en mindre og så en større. En elev siger, hvilken det skal være næste gang. Slut med armene ned langs siden."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-37",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-37",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 37",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 37",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 37: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348",
+     "spare": true,
+     "together": "Gæt firkanten: »Alle mine sider er lige lange, men jeg har ingen rette vinkler.« Lad eleverne tegne den. Hvad hedder den? Lav to gåder mere om figurer med fire sider."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mental-math-hundreds-tens",
+     "type": "G3-633",
+     "pause": "Tegn et stort liggende ottetal i luften, først med højre hånd og så med venstre."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-12-24",
+     "type": "G3-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hjælp lemuren med at samle alle bananer",
+     "spare": true,
+     "together": "Spejlet i døren: To elever står over for hinanden med en streg imellem. Den ene stiller sig på en bestemt måde, og den anden finder spejlbilledet. Hvad blev byttet om?"
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-38",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-38",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 38",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 38",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 38: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327",
+     "spare": true,
+     "together": "Talmaskinen: Du er en maskine. Eleverne siger et tal, og du svarer med det dobbelte og en til. 3 bliver 7, 10 bliver 21. Hvem kender reglen? Så er det en anden, der er maskine."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-sub-by-place-value",
+     "type": "G3-649",
+     "pause": "Rul skuldrene bagud fem gange, og lad så armene hænge helt slapt."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:timetables",
+     "type": "G3-850"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-314",
+     "spare": true,
+     "together": "Skift reglen: Sig 3, 6, 9. Fortsæt, til du klapper. Så skifter reglen: læg 5 til hver gang. Klap igen, og lad en elev vælge en ny regel, der gør tallene mindre."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-39",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-39",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 39",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 39",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 39: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-387",
+     "spare": true,
+     "together": "Vægten skal passe: Skriv 20 + 5 = 30 − □ på tavlen. Hvad står der i kassen? Hvad ville der ske, hvis det var 20 + 6? Lad to og to lave en vægt til naboen."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-361",
+     "pause": "Gå på stedet i tyve skridt, og løft knæene, så de når op til hånden."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:equal-shares-shapes",
+     "type": "G2-229"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Lige på begge sider: Sig 12 plus 8. Klassen finder et andet regnestykke, der giver det samme. Skriv dem med et lighedstegn imellem, og byg en lang kæde."
+    }
+   ]
+  },
+  {
+   "id": "damat3-skoleuge-40",
+   "slug": "vikartime-matematik-3-klasse-skoleuge-40",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vikartime i matematik, 3. klasse: skoleuge 40",
+   "metaTitle": "Vikartime i matematik til 3. klasse, skoleuge 40",
+   "metaDescription": "Vikartime i matematik til 3. klasse, skoleuge 40: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:parity-of-sums",
+     "type": "G3-386",
+     "spare": true,
+     "together": "Stort i små bidder: 4 gange 23 lyder svært. Del det op i 4 gange 20 og 4 gange 3. Prøv med 3 gange 32, og lad en elev vælge det næste. Skriv bidderne på tavlen."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:check-results",
+     "type": "G3-292",
+     "pause": "Stil jer op, og gør jer så lange, I kan, mens I tæller til otte. Bliv så små, I kan, mens I tæller tilbage."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:thermometer",
+     "type": "G3-345"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hjælp føllet med at samle alle æbler",
+     "spare": true,
+     "together": "Det kan vi nu: Find et regnestykke, der ville have været svært i august. Skriv det på tavlen, og regn det sammen. Klap for det, og ønsk hinanden god sommer."
     }
    ]
   }

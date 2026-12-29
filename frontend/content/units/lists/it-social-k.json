@@ -129,6 +129,7 @@
     },
     {
      "point": "K:feelings",
+     "id": "come-mi-sento-oggi",
      "types": [
       "K-332",
       "K-333",
@@ -239,6 +240,7 @@
     },
     {
      "point": "K:festivals-of-the-world",
+     "id": "la-befana-un-racconto-dell-epifania",
      "needs": "it-social-1",
      "title": "La Befana: un racconto dell’Epifania",
      "line": "INF25.1.O6 CIVI.7 INF25.5.C2 INF25.1.O5"
@@ -426,6 +428,7 @@
     },
     {
      "point": "K:pretend-bakery",
+     "id": "ti-do-mi-dai-il-baratto",
      "needs": "it-social-3",
      "title": "Ti do, mi dai: il baratto",
      "line": "CIVI.9 INF25.1.O3 INF25.F6"

@@ -132,6 +132,7 @@
     },
     {
      "point": "1:family-celebrations-traditions",
+     "id": "ano-novo-como-cada-um-faz",
      "types": [
       "G2-910"
      ],
@@ -362,6 +363,7 @@
     },
     {
      "point": "1:flag-and-national-symbols",
+     "id": "os-simbolos-do-brasil",
      "types": [
       "G2-083"
      ],

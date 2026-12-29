@@ -69,7 +69,7 @@ function html(pack, ver) {
   // `workshop` (French grande section, REVIEW-3): a main block played with things of the classroom; its texts come before those of `spare`
   const shop = blocks.find((b) => b.workshop);
   const lead = (k) => (shop && ui['verShop_' + k + '_' + pack.grade]) || (spare && (ui['verSpare_' + k + '_' + pack.grade + '_' + pack.subject] || ui['verSpare_' + k + '_' + pack.grade] || ui['verSpare_' + k])) || t(k);   // (+ '_1': the CP, fr-units-1)
-  for (const b of blocks) rows.push([blockName(b), b.workshop ? fill(ui.verShopPage, { title: b.together }) : b.spare ? (b.key === 'morning' && ui.verRingPage) || ui.verTogetherPage : b.title, b.minutes]);
+  for (const b of blocks) rows.push([blockName(b), b.workshop ? fill(ui.verShopPage, { title: b.together }) : b.spare ? (b.key === 'morning' && (ui['verRingPage_' + pack.grade] || ui.verRingPage)) || ui.verTogetherPage : b.title, b.minutes]);
   if (kind === 'lesson') rows.push([ui.verBlockClose, ui.verClosePage, ver.close]);
   const day = rows.map((r, i) => row(i + 1, r[0], r[1], r[2])).join('') + (shop ? [{ title: spares.map((s) => s.title).join(' ; ') }] : spares).map((s) => '<tr><td class="n"></td><td><b>' + esc((shop && ui.verSpareNames) || ui.verSpareName) + '</b></td><td>' + esc(s.title) + '</td><td class="m"></td><td class="box"></td></tr>').join('');
   // grades 2 and 3 have their own wording where the text for the youngest does not fit (key + '_23')
@@ -113,7 +113,7 @@ function html(pack, ver) {
     }
     if (b.spare) {
       const opens = morningGreet(b) ? '<dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(ui.pdfMorningSay) + '</dd><dt>' + esc(ui.pdfFirst) + '</dt><dd>' + esc(lead('pdfMorningDo')) + '</dd>' : '';
-      articles.push([b.key, blockName(b), b.minutes, opens + '<dt>' + esc((b.key === 'morning' && ui.verRingTitle) || ui.verTogetherTitle) + '</dt><dd>' + esc(b.together) + '</dd>' + (b.key === 'morning' ? '' : '<dt>' + esc(ui.pdfBellTitle) + '</dt><dd class="bell">' + esc(lead('pdfBell')) + '</dd>')]);
+      articles.push([b.key, blockName(b), b.minutes, opens + '<dt>' + esc((b.key === 'morning' && (ui['verRingTitle_' + pack.grade] || ui.verRingTitle)) || ui.verTogetherTitle) + '</dt><dd>' + esc(b.together) + '</dd>' + (b.key === 'morning' ? '' : '<dt>' + esc(ui.pdfBellTitle) + '</dt><dd class="bell">' + esc(lead('pdfBell')) + '</dd>')]);
       continue;
     }
     const g = greet(b), mg = morningGreet(b), end = ending(b);

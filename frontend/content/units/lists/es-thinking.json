@@ -151,6 +151,7 @@
     },
     {
      "point": "2:logic-grid",
+     "id": "si-no-o-pistas-mas-dificiles",
      "types": [
       "G2-344",
       "G2-345"

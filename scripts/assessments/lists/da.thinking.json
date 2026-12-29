@@ -1,0 +1,365 @@
+{
+ "$comment": "What the observation of børnehaveklassen and the tjek of 1. to 3. klasse in tænkeopgaver take (batch da-units-math-23, 2026-12-29). Laid over lists/da.json by build-checks.js. Written by drafts/checks.build.js of the batch.",
+ "listenMark": "^dak-taenk",
+ "pickCards": {
+  "dak-taenk-kig-og-find|K-058": {
+   "A": [
+    "^(?=.*Kig\\s*på\\s*hver\\s*ramme\\.\\s*Hvor\\s*er\\s*de\\s*to\\s*billeder\\s*ens\\?).*→\\s*to\\s*katte$",
+    "^(?=.*Kig\\s*på\\s*hver\\s*ramme\\.\\s*Hvor\\s*er\\s*de\\s*to\\s*billeder\\s*forskellige\\?).*→\\s*et\\s*æble\\s*og\\s*en\\s*pære$"
+   ],
+   "B": [
+    "^(?=.*Kig\\s*på\\s*hver\\s*ramme\\.\\s*Hvor\\s*er\\s*de\\s*to\\s*ting\\s*ens\\?).*→\\s*to\\s*bolde$",
+    "^(?=.*Kig\\s*på\\s*hver\\s*ramme\\.\\s*Hvor\\s*er\\s*de\\s*to\\s*ting\\s*forskellige\\?).*→\\s*en\\s*bil\\s*og\\s*en\\s*robot$"
+   ]
+  },
+  "dak-taenk-kig-og-find|K-057": {
+   "A": [
+    "^(?=.*Hvis\\s*skygge\\s*er\\s*det\\?).*→\\s*kanin$",
+    "^(?=.*Hvilken\\s*frugt\\s*har\\s*sådan\\s*en\\s*skygge\\?).*→\\s*banan$"
+   ],
+   "B": [
+    "^(?=.*Hvis\\s*skygge\\s*er\\s*det\\?).*→\\s*and$",
+    "^(?=.*Hvilken\\s*ting\\s*har\\s*sådan\\s*en\\s*skygge\\?).*→\\s*drage$"
+   ]
+  },
+  "dak-taenk-kig-og-find|K-068": {
+   "A": [
+    "^(?=.*Kig\\s*på\\s*frugterne\\.\\s*Hvilket\\s*billede\\s*passer\\s*i\\s*hullet\\?).*→\\s*pære$",
+    "^(?=.*Kig\\s*på\\s*legetøjet\\.\\s*Hvilket\\s*billede\\s*passer\\s*i\\s*hullet\\?).*→\\s*bold$"
+   ],
+   "B": [
+    "^(?=.*Kig\\s*på\\s*dyrene\\.\\s*Hvilket\\s*billede\\s*passer\\s*i\\s*hullet\\?).*→\\s*kanin$",
+    "^(?=.*Kig\\s*på\\s*tingene\\.\\s*Hvilket\\s*billede\\s*passer\\s*i\\s*hullet\\?).*→\\s*æble$"
+   ]
+  },
+  "da1-taenk-gaader|G1-157": {
+   "A": [
+    "^(?=.*Hvad\\s*hører\\s*sammen\\s*på\\s*samme\\s*måde\\?).*→\\s*gulerod$",
+    "^(?=.*Hvad\\s*hører\\s*sammen\\s*på\\s*samme\\s*måde\\?).*→\\s*hoved$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*hører\\s*sammen\\s*på\\s*samme\\s*måde\\?).*→\\s*mælk$",
+    "^(?=.*Hvad\\s*hører\\s*sammen\\s*på\\s*samme\\s*måde\\?).*→\\s*solbriller$"
+   ]
+  },
+  "da1-taenk-gaader|G1-158": {
+   "A": [
+    "^(?=.*Hvilket\\s*billede\\s*mangler\\s*i\\s*det\\s*gule\\s*felt\\?).*→\\s*æble$",
+    "^(?=.*Hvilket\\s*billede\\s*mangler\\s*i\\s*det\\s*gule\\s*felt\\?).*→\\s*kanin$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*billede\\s*mangler\\s*i\\s*det\\s*gule\\s*felt\\?).*→\\s*bold$",
+    "^(?=.*Hvilket\\s*billede\\s*mangler\\s*i\\s*det\\s*gule\\s*felt\\?).*→\\s*kat$"
+   ]
+  },
+  "da1-taenk-gaader|G1-349": {
+   "A": [
+    "^(?=.*Den\\s*har\\s*fjer\\s*og\\s*næb\\.\\s*Den\\s*kan\\s*svømme\\.\\s*Hvem\\s*er\\s*det\\?).*→\\s*and$",
+    "^(?=.*Mange\\s*kan\\s*køre\\s*med\\.\\s*Man\\s*kører\\s*på\\s*skinner\\.\\s*Hvad\\s*er\\s*det\\?).*→\\s*tog$"
+   ],
+   "B": [
+    "^(?=.*Man\\s*kan\\s*spise\\s*den\\.\\s*Den\\s*er\\s*gul\\s*og\\s*sur\\.\\s*Hvad\\s*er\\s*det\\?).*→\\s*citron$",
+    "^(?=.*Den\\s*har\\s*fire\\s*ben\\.\\s*Den\\s*har\\s*lange\\s*ører\\.\\s*Hvem\\s*er\\s*det\\?).*→\\s*kanin$"
+   ]
+  },
+  "da2-taenk-proev-dig-frem|G2-319": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*det\\?)(?=.*Tallet\\s*er\\s*større\\s*end\\s*20\\.\\s*Det\\s*er\\s*mindre\\s*end\\s*30\\.\\s*Det\\s*er\\s*et\\s*lige\\s*tal\\.).*→\\s*26$",
+    "^(?=.*Hvem\\s*har\\s*hunden\\?)(?=.*Ida,\\s*Omar\\s*og\\s*Liv\\s*har\\s*hvert\\s*sit\\s*dyr\\.\\s*Ida\\s*har\\s*katten\\.\\s*Liv\\s*har\\s*ikke\\s*hunden\\.).*→\\s*Omar$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*det\\?)(?=.*Tallet\\s*er\\s*mindre\\s*end\\s*40\\.\\s*Det\\s*er\\s*større\\s*end\\s*30\\.\\s*Det\\s*er\\s*et\\s*ulige\\s*tal\\.).*→\\s*35$",
+    "^(?=.*Hvem\\s*har\\s*den\\s*røde\\s*hue\\?)(?=.*Ali,\\s*Maja\\s*og\\s*Bo\\s*har\\s*hver\\s*sin\\s*hue\\.\\s*Maja\\s*har\\s*den\\s*blå\\.\\s*Bo\\s*har\\s*ikke\\s*den\\s*røde\\.).*→\\s*Ali$"
+   ]
+  },
+  "da2-taenk-proev-dig-frem|G2-344": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*der\\s*i\\s*tasken\\?)(?=.*Der\\s*er\\s*enten\\s*en\\s*banan\\s*eller\\s*en\\s*bolle\\s*i\\s*tasken\\.\\s*Der\\s*er\\s*ikke\\s*en\\s*banan\\.).*→\\s*en\\s*bolle$",
+    "^(?=.*Hvor\\s*er\\s*nøglen\\?)(?=.*Nøglen\\s*er\\s*enten\\s*i\\s*jakken\\s*eller\\s*på\\s*bordet\\.\\s*Den\\s*er\\s*ikke\\s*i\\s*jakken\\.).*→\\s*på\\s*bordet$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*spiller\\s*Emil\\?)(?=.*Emil\\s*spiller\\s*enten\\s*fløjte\\s*eller\\s*tromme\\.\\s*Han\\s*spiller\\s*ikke\\s*fløjte\\.).*→\\s*tromme$",
+    "^(?=.*Hvor\\s*gemmer\\s*katten\\s*sig\\?)(?=.*Katten\\s*er\\s*enten\\s*under\\s*sofaen\\s*eller\\s*bag\\s*døren\\.\\s*Den\\s*er\\s*ikke\\s*bag\\s*døren\\.).*→\\s*under\\s*sofaen$"
+   ]
+  },
+  "da2-taenk-proev-dig-frem|G2-943": {
+   "A": [
+    "^(?=.*På\\s*hvor\\s*mange\\s*måder\\s*kan\\s*du\\s*klæde\\s*dig\\s*på\\?)(?=.*Du\\s*har\\s*en\\s*rød\\s*og\\s*en\\s*blå\\s*hue\\s*og\\s*en\\s*hvid\\s*og\\s*en\\s*sort\\s*trøje\\.\\s*Du\\s*tager\\s*en\\s*hue\\s*og\\s*en\\s*trøje\\s*på\\.).*→\\s*4$",
+    "^(?=.*På\\s*hvor\\s*mange\\s*måder\\s*kan\\s*du\\s*vælge\\?)(?=.*Du\\s*kan\\s*vælge\\s*brød\\s*eller\\s*bolle,\\s*og\\s*du\\s*kan\\s*vælge\\s*ost,\\s*æg\\s*eller\\s*tomat\\s*på\\.).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*På\\s*hvor\\s*mange\\s*måder\\s*kan\\s*du\\s*klæde\\s*dig\\s*på\\?)(?=.*Du\\s*har\\s*tre\\s*huer\\s*og\\s*to\\s*par\\s*vanter\\.\\s*Du\\s*tager\\s*en\\s*hue\\s*og\\s*et\\s*par\\s*vanter\\s*på\\.).*→\\s*6$",
+    "^(?=.*På\\s*hvor\\s*mange\\s*måder\\s*kan\\s*du\\s*vælge\\?)(?=.*Du\\s*kan\\s*vælge\\s*vand\\s*eller\\s*mælk,\\s*og\\s*du\\s*kan\\s*vælge\\s*en\\s*pære\\s*eller\\s*et\\s*æble\\s*til\\.).*→\\s*4$"
+   ]
+  },
+  "da2-taenk-proev-dig-frem|G2-002": {
+   "A": [
+    "^(?=.*To\\s*tal\\s*er\\s*tilsammen\\s*12\\.\\s*Det\\s*ene\\s*er\\s*2\\s*større\\s*end\\s*det\\s*andet\\.\\s*Hvad\\s*er\\s*det\\s*største\\s*tal\\?).*→\\s*7$",
+    "^(?=.*Der\\s*er\\s*10\\s*hjul\\s*i\\s*alt\\.\\s*Der\\s*er\\s*1\\s*bil\\s*og\\s*nogle\\s*cykler\\.\\s*Hvor\\s*mange\\s*cykler\\s*er\\s*der\\?).*→\\s*3$"
+   ],
+   "B": [
+    "^(?=.*To\\s*tal\\s*er\\s*tilsammen\\s*14\\.\\s*Det\\s*ene\\s*er\\s*4\\s*større\\s*end\\s*det\\s*andet\\.\\s*Hvad\\s*er\\s*det\\s*største\\s*tal\\?).*→\\s*9$",
+    "^(?=.*Der\\s*er\\s*12\\s*ben\\s*i\\s*alt\\.\\s*Der\\s*er\\s*1\\s*hund\\s*og\\s*nogle\\s*høns\\.\\s*Hvor\\s*mange\\s*høns\\s*er\\s*der\\?).*→\\s*4$"
+   ]
+  },
+  "da2-taenk-proev-dig-frem|G2-961": {
+   "A": [
+    "^(?=.*Hvad\\s*kan\\s*du\\s*regne\\s*ud\\?)(?=.*Der\\s*er\\s*24\\s*børn\\s*i\\s*klassen\\.\\s*11\\s*er\\s*piger\\.).*→\\s*Hvor\\s*mange\\s*er\\s*drenge\\?$",
+    "^(?=.*Hvad\\s*kan\\s*du\\s*regne\\s*ud\\?)(?=.*En\\s*bold\\s*koster\\s*45\\s*kr\\.\\s*Sofie\\s*har\\s*30\\s*kr\\.).*→\\s*Hvor\\s*mange\\s*kroner\\s*mangler\\s*hun\\?$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*kan\\s*du\\s*regne\\s*ud\\?)(?=.*Der\\s*er\\s*18\\s*høns\\s*på\\s*gården\\.\\s*5\\s*er\\s*hvide,\\s*og\\s*resten\\s*er\\s*brune\\.).*→\\s*Hvor\\s*mange\\s*er\\s*brune\\?$",
+    "^(?=.*Hvad\\s*kan\\s*du\\s*regne\\s*ud\\?)(?=.*Elias\\s*har\\s*26\\s*kort\\.\\s*Han\\s*giver\\s*6\\s*væk\\.).*→\\s*Hvor\\s*mange\\s*har\\s*han\\s*tilbage\\?$"
+   ]
+  },
+  "da3-taenk-strategier|G3-353": {
+   "A": [
+    "^(?=.*Hvor\\s*hører\\s*40\\s*hjemme\\?)(?=.*Den\\s*ene\\s*cirkel\\s*er\\s*lige\\s*tal\\.\\s*Den\\s*anden\\s*cirkel\\s*er\\s*tal\\s*i\\s*5-tabellen\\.).*→\\s*i\\s*begge\\s*cirkler$",
+    "^(?=.*Hvor\\s*hører\\s*15\\s*hjemme\\?)(?=.*Den\\s*ene\\s*cirkel\\s*er\\s*lige\\s*tal\\.\\s*Den\\s*anden\\s*cirkel\\s*er\\s*tal\\s*i\\s*5-tabellen\\.).*→\\s*kun\\s*5-tabellen$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*hører\\s*18\\s*hjemme\\?)(?=.*Den\\s*ene\\s*cirkel\\s*er\\s*lige\\s*tal\\.\\s*Den\\s*anden\\s*cirkel\\s*er\\s*tal\\s*i\\s*5-tabellen\\.).*→\\s*kun\\s*lige\\s*tal$",
+    "^(?=.*Hvor\\s*hører\\s*20\\s*hjemme\\?)(?=.*Den\\s*ene\\s*cirkel\\s*er\\s*lige\\s*tal\\.\\s*Den\\s*anden\\s*cirkel\\s*er\\s*tal\\s*i\\s*5-tabellen\\.).*→\\s*i\\s*begge\\s*cirkler$"
+   ]
+  },
+  "da3-taenk-strategier|G3-378": {
+   "A": [
+    "^(?=.*Hvem\\s*kom\\s*først\\s*i\\s*mål\\?)(?=.*Asta,\\s*Bo\\s*og\\s*Carl\\s*løber\\s*om\\s*kap\\.\\s*Bo\\s*kom\\s*ikke\\s*først\\.\\s*Carl\\s*kom\\s*sidst\\.).*→\\s*Asta$",
+    "^(?=.*Hvad\\s*har\\s*Nina\\s*valgt\\?)(?=.*Lars,\\s*Nina\\s*og\\s*Omar\\s*har\\s*valgt\\s*hver\\s*sin\\s*ting:\\s*bold,\\s*bog\\s*og\\s*spil\\.\\s*Lars\\s*har\\s*bogen\\.\\s*Omar\\s*har\\s*ikke\\s*bolden\\.).*→\\s*bolden$"
+   ],
+   "B": [
+    "^(?=.*Hvem\\s*er\\s*højest\\?)(?=.*Ea\\s*er\\s*højere\\s*end\\s*Finn\\.\\s*Gry\\s*er\\s*højere\\s*end\\s*Ea\\.).*→\\s*Gry$",
+    "^(?=.*Hvad\\s*drikker\\s*Ida\\?)(?=.*Ida,\\s*Per\\s*og\\s*Sara\\s*drikker\\s*hver\\s*sin\\s*ting:\\s*vand,\\s*mælk\\s*og\\s*saft\\.\\s*Per\\s*drikker\\s*vand\\.\\s*Sara\\s*drikker\\s*ikke\\s*mælk\\.).*→\\s*mælk$"
+   ]
+  },
+  "da3-taenk-strategier|G3-349": {
+   "A": [
+    "^(?=.*Alle\\s*rækker\\s*og\\s*kolonner\\s*giver\\s*15\\.\\s*Hvilket\\s*tal\\s*skal\\s*stå\\s*i\\s*det\\s*gule\\s*felt\\?).*→\\s*8$",
+    "^(?=.*Alle\\s*rækker\\s*og\\s*kolonner\\s*giver\\s*18\\.\\s*Hvilket\\s*tal\\s*skal\\s*stå\\s*i\\s*det\\s*gule\\s*felt\\?).*→\\s*7$"
+   ],
+   "B": [
+    "^(?=.*Alle\\s*rækker\\s*og\\s*kolonner\\s*giver\\s*15\\.\\s*Hvilket\\s*tal\\s*skal\\s*stå\\s*i\\s*det\\s*gule\\s*felt\\?).*→\\s*1$",
+    "^(?=.*Alle\\s*rækker\\s*og\\s*kolonner\\s*giver\\s*18\\.\\s*Hvilket\\s*tal\\s*skal\\s*stå\\s*i\\s*det\\s*gule\\s*felt\\?).*→\\s*8$"
+   ]
+  },
+  "da3-taenk-strategier|G3-006": {
+   "A": [
+    "^(?=.*Et\\s*hegn\\s*er\\s*12\\s*meter\\.\\s*Der\\s*står\\s*en\\s*pæl\\s*for\\s*hver\\s*3\\s*meter\\s*og\\s*en\\s*i\\s*hver\\s*ende\\.\\s*Hvor\\s*mange\\s*pæle\\s*er\\s*der\\?).*→\\s*5$",
+    "^(?=.*Der\\s*er\\s*køer\\s*og\\s*høns\\s*på\\s*marken:\\s*7\\s*hoveder\\s*og\\s*20\\s*ben\\.\\s*Hvor\\s*mange\\s*køer\\s*er\\s*der\\?).*→\\s*3$"
+   ],
+   "B": [
+    "^(?=.*En\\s*sti\\s*er\\s*10\\s*meter\\.\\s*Der\\s*står\\s*en\\s*lygte\\s*for\\s*hver\\s*2\\s*meter\\s*og\\s*en\\s*i\\s*hver\\s*ende\\.\\s*Hvor\\s*mange\\s*lygter\\s*er\\s*der\\?).*→\\s*6$",
+    "^(?=.*Der\\s*er\\s*biler\\s*og\\s*cykler\\s*i\\s*gården:\\s*7\\s*køretøjer\\s*og\\s*22\\s*hjul\\.\\s*Hvor\\s*mange\\s*biler\\s*er\\s*der\\?).*→\\s*4$"
+   ]
+  },
+  "da3-taenk-strategier|G3-646": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*tal\\s*kan\\s*du\\s*lave\\?)(?=.*Du\\s*skal\\s*lave\\s*tocifrede\\s*tal\\s*af\\s*cifrene\\s*2,\\s*5\\s*og\\s*9\\.\\s*Hvert\\s*ciffer\\s*må\\s*kun\\s*bruges\\s*én\\s*gang\\s*i\\s*et\\s*tal\\.).*→\\s*6$",
+    "^(?=.*Hvor\\s*mange\\s*forskellige\\s*is\\s*kan\\s*du\\s*lave\\?)(?=.*Der\\s*er\\s*4\\s*slags\\s*is\\s*og\\s*2\\s*slags\\s*drys\\.\\s*Du\\s*vælger\\s*en\\s*af\\s*hver\\.).*→\\s*8$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*tal\\s*kan\\s*du\\s*lave\\?)(?=.*Du\\s*skal\\s*lave\\s*tocifrede\\s*tal\\s*af\\s*cifrene\\s*1,\\s*4\\s*og\\s*7\\.\\s*Hvert\\s*ciffer\\s*må\\s*kun\\s*bruges\\s*én\\s*gang\\s*i\\s*et\\s*tal\\.).*→\\s*6$",
+    "^(?=.*Hvor\\s*mange\\s*forskellige\\s*boller\\s*kan\\s*du\\s*lave\\?)(?=.*Der\\s*er\\s*3\\s*slags\\s*boller\\s*og\\s*3\\s*slags\\s*pålæg\\.\\s*Du\\s*vælger\\s*en\\s*af\\s*hver\\.).*→\\s*9$"
+   ]
+  },
+  "da3-taenk-strategier|G3-007": {
+   "A": [
+    "^(?=.*To\\s*lige\\s*tal\\s*lagt\\s*sammen\\s*giver\\s*et\\s*lige\\s*tal\\.).*→\\s*altid$",
+    "^(?=.*En\\s*trekant\\s*har\\s*fire\\s*hjørner\\.).*→\\s*aldrig$"
+   ],
+   "B": [
+    "^(?=.*Et\\s*tal\\s*i\\s*4-tabellen\\s*er\\s*et\\s*lige\\s*tal\\.).*→\\s*altid$",
+    "^(?=.*Et\\s*tal\\s*i\\s*3-tabellen\\s*er\\s*et\\s*lige\\s*tal\\.).*→\\s*nogle\\s*gange$"
+   ]
+  }
+ },
+ "units": {
+  "dak-taenk-kig-og-find": {
+   "instruction": {
+    "K-058": "Lyt, og sæt ring om det rigtige.",
+    "K-057": "Lyt, og sæt ring om det rigtige.",
+    "K-068": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-058": 2,
+    "K-057": 2,
+    "K-068": 2
+   },
+   "seeds": {
+    "K-058": 3,
+    "K-057": 3,
+    "K-068": 3
+   },
+   "kindOnly": {
+    "K-058": "fk",
+    "K-057": "fk",
+    "K-068": "fk"
+   },
+   "keyAttr": {
+    "K-058": "mk",
+    "K-057": "mk",
+    "K-068": "mk"
+   },
+   "shapesOk": [
+    "K-058",
+    "K-057",
+    "K-068"
+   ],
+   "dropType": {
+    "K-039": "The part of this lesson takes its cards from its other sheet.",
+    "K-069": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-taenk-gaader": {
+   "instruction": {
+    "G1-157": "Find ud af, hvad de to første har med hinanden at gøre. Hvad passer til den tredje?",
+    "G1-158": "Hvert billede står én gang i hver række og én gang i hver kolonne. Hvad mangler?",
+    "G1-349": "Læs sporene. Hvem eller hvad er det?"
+   },
+   "take": {
+    "G1-157": 2,
+    "G1-158": 2,
+    "G1-349": 2
+   },
+   "seeds": {
+    "G1-157": 3,
+    "G1-158": 3,
+    "G1-349": 3
+   },
+   "kindOnly": {
+    "G1-157": "fk",
+    "G1-158": "fk",
+    "G1-349": "fk"
+   },
+   "keyAttr": {
+    "G1-157": "mk",
+    "G1-158": "mk",
+    "G1-349": "mk"
+   },
+   "shapesOk": [
+    "G1-157",
+    "G1-158",
+    "G1-349"
+   ],
+   "dropType": {}
+  },
+  "da2-taenk-proev-dig-frem": {
+   "instruction": {
+    "G2-319": "Læs alle sporene. Hvem eller hvad er det?",
+    "G2-344": "Brug sporene. Sæt ring om det, der er sandt.",
+    "G2-943": "Find alle måderne. Skriv, hvor mange der er.",
+    "G2-002": "Gæt, prøv, og ret. Skriv svaret.",
+    "G2-961": "Hvad kan du regne ud? Sæt ring om spørgsmålet."
+   },
+   "take": {
+    "G2-319": 2,
+    "G2-344": 2,
+    "G2-943": 2,
+    "G2-002": 2,
+    "G2-961": 2
+   },
+   "seeds": {
+    "G2-319": 3,
+    "G2-344": 3,
+    "G2-943": 3,
+    "G2-002": 3,
+    "G2-961": 3
+   },
+   "kindOnly": {
+    "G2-319": "fk",
+    "G2-344": "fk",
+    "G2-943": "fk",
+    "G2-002": "fk",
+    "G2-961": "fk"
+   },
+   "keyAttr": {
+    "G2-319": "mk",
+    "G2-344": "mk",
+    "G2-943": "mk",
+    "G2-002": "mk",
+    "G2-961": "mk"
+   },
+   "shapesOk": [
+    "G2-319",
+    "G2-344",
+    "G2-943",
+    "G2-002",
+    "G2-961"
+   ],
+   "dropType": {}
+  },
+  "da3-taenk-strategier": {
+   "instruction": {
+    "G3-353": "Der er to cirkler, og de går ind over hinanden. Hvor hører tallet hjemme?",
+    "G3-378": "Læs alle sporene. Sæt ring om svaret.",
+    "G3-349": "Læg sammen vandret og lodret. Det skal altid give det samme.",
+    "G3-006": "Tegn, prøv dig frem, eller lav en tabel. Skriv svaret.",
+    "G3-646": "Find alle muligheder. Skriv, hvor mange der er.",
+    "G3-007": "Altid, nogle gange eller aldrig? Prøv med flere tal eller figurer."
+   },
+   "take": {
+    "G3-353": 2,
+    "G3-378": 2,
+    "G3-349": 2,
+    "G3-006": 2,
+    "G3-646": 2,
+    "G3-007": 2
+   },
+   "seeds": {
+    "G3-353": 3,
+    "G3-378": 3,
+    "G3-349": 3,
+    "G3-006": 3,
+    "G3-646": 3,
+    "G3-007": 3
+   },
+   "kindOnly": {
+    "G3-353": "fk",
+    "G3-378": "fk",
+    "G3-349": "fk",
+    "G3-006": "fk",
+    "G3-646": "fk",
+    "G3-007": "fk"
+   },
+   "keyAttr": {
+    "G3-353": "mk",
+    "G3-378": "mk",
+    "G3-349": "mk",
+    "G3-006": "mk",
+    "G3-646": "mk",
+    "G3-007": "mk"
+   },
+   "shapesOk": [
+    "G3-353",
+    "G3-378",
+    "G3-349",
+    "G3-006",
+    "G3-646",
+    "G3-007"
+   ],
+   "dropType": {
+    "G3-379": "The part of this lesson takes its cards from its other sheet."
+   }
+  }
+ },
+ "drop": {
+  "dak-taenk-kig-og-find": {
+   "K:spot-the-difference": "[da-units-math-23] Looking for differences takes patience, not a score; the sheet itself shows what the child found.",
+   "K:what-is-missing": "[da-units-math-23] Seen in the part the adult watches at the end of this observation.",
+   "K:mazes": "[da-units-math-23] A maze shows its own answer: the line comes through or it does not.",
+   "K:grid-copy": "[da-units-math-23] The work of the hand shows on the sheet of the lesson: copying in squares."
+  },
+  "da1-taenk-gaader": {
+   "1:find-the-differences": "[da-units-math-23] The sheet itself shows how many differences the child found.",
+   "1:mazes": "[da-units-math-23] A maze shows its own answer: the line comes through or it does not.",
+   "1:secret-code#hemmelig-talkode": "[da-units-math-23] Length: a tjek has a few short parts; this lesson practises the same kind of task or is not among those that show most."
+  },
+  "da2-taenk-proev-dig-frem": {
+   "2:find-differences": "[da-units-math-23] The sheet itself shows how many differences the pupil found."
+  },
+  "da3-taenk-strategier": {
+   "3:latin-square-sudoku": "[da-units-math-23] A large sudoku takes a whole lesson; the magic square asks the same patience.",
+   "3:invent-word-problems": "[da-units-math-23] A story of the pupil has no key."
+  }
+ }
+}

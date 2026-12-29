@@ -91,6 +91,7 @@
     },
     {
      "point": "1:five-senses",
+     "id": "gli-organi-di-senso-occhi-orecchie",
      "types": [
       "G1-360",
       "G1-361"
@@ -100,6 +101,7 @@
     },
     {
      "point": "1:five-senses",
+     "id": "prove-con-i-sensi-annuso-tocco",
      "types": [
       "G1-770"
      ],
@@ -360,6 +362,7 @@
     },
     {
      "point": "1:habitats-needs",
+     "id": "che-cosa-mangiano-e-di-che",
      "types": [
       "G1-206",
       "G1-407"
@@ -447,6 +450,7 @@
     },
     {
      "point": "1:life-cycles",
+     "id": "che-cosa-viene-dopo-gallina-farfalla",
      "types": [
       "G1-203",
       "G1-390"
@@ -485,6 +489,7 @@
     },
     {
      "point": "1:healthy-habits",
+     "id": "stop-ai-germi-la-mia-settimana",
      "types": [
       "G1-404",
       "G1-405"

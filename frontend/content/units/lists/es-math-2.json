@@ -31,6 +31,7 @@
     },
     {
      "point": "2:hundreds-chart-moves",
+     "id": "cuantos-saltos-hay-de-34-a",
      "types": [
       "G2-323"
      ],
@@ -39,6 +40,7 @@
     },
     {
      "point": "1:compare-order-two-digit",
+     "id": "los-signos-y-cual-es-mayor",
      "types": [
       "G1-137",
       "G1-114"
@@ -86,6 +88,7 @@
    "points": [
     {
      "point": "1:days-months-seasons",
+     "id": "los-doce-meses-en-orden",
      "types": [
       "G1-320",
       "G1-321"
@@ -112,6 +115,7 @@
     },
     {
      "point": "2:calendar",
+     "id": "las-fechas-de-nuestro-grupo",
      "types": [
       "G1-086"
      ],
@@ -120,6 +124,7 @@
     },
     {
      "point": "2:calendar",
+     "id": "un-mes-muy-ocupado",
      "types": [
       "G2-297"
      ],
@@ -128,6 +133,7 @@
     },
     {
      "point": "2:calendar",
+     "id": "en-que-mes-cumplimos-anos",
      "types": [
       "G1-525"
      ],
@@ -156,6 +162,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "sumo-pasando-por-la-decena-28",
      "types": [
       "G1-557"
      ],
@@ -164,6 +171,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "sumo-decenas-y-unidades-34-25",
      "types": [
       "G2-504"
      ],
@@ -172,6 +180,7 @@
     },
     {
      "point": "1:open-number-line",
+     "id": "sumo-y-resto-en-la-recta",
      "types": [
       "G2-500",
       "G2-501"
@@ -225,6 +234,7 @@
     },
     {
      "point": "2:two-step-word-problems",
+     "id": "cuantos-habia-al-principio",
      "types": [
       "G2-510"
      ],
@@ -241,6 +251,7 @@
     },
     {
      "point": "2:two-step-word-problems",
+     "id": "cuantos-mas-que-dos-barras",
      "types": [
       "G2-512"
      ],
@@ -249,6 +260,7 @@
     },
     {
      "point": "2:two-step-word-problems",
+     "id": "dibujo-una-barra-para-entender",
      "types": [
       "G2-509"
      ],
@@ -265,6 +277,7 @@
     },
     {
      "point": "2:two-step-word-problems",
+     "id": "problemas-de-dos-pasos",
      "types": [
       "G2-489",
       "G2-511"
@@ -294,6 +307,7 @@
     },
     {
      "point": "2:read-build-3-digit",
+     "id": "leo-los-bloques-y-escribo-el",
      "types": [
       "G2-222",
       "G2-227",
@@ -312,6 +326,7 @@
     },
     {
      "point": "2:expanded-form-digit-value",
+     "id": "detective-de-digitos-cuanto-vale-el",
      "types": [
       "G2-225"
      ],
@@ -320,6 +335,7 @@
     },
     {
      "point": "2:expanded-form-digit-value",
+     "id": "compongo-y-descompongo-134-100-30",
      "types": [
       "G2-401"
      ],
@@ -328,6 +344,7 @@
     },
     {
      "point": "2:read-build-3-digit",
+     "id": "una-coleccion-grande-cajas-bolsas-y",
      "types": [
       "G2-151"
      ],
@@ -336,6 +353,7 @@
     },
     {
      "point": "2:expanded-form-digit-value",
+     "id": "del-101-al-999-con-letra",
      "types": [
       "G2-491"
      ],
@@ -389,6 +407,7 @@
     },
     {
      "point": "2:compare-order-3-digit",
+     "id": "que-posicion-decide",
      "types": [
       "G2-399"
      ],
@@ -397,6 +416,7 @@
     },
     {
      "point": "2:compare-order-3-digit",
+     "id": "ordeno-numeros-y-formo-el-mayor",
      "types": [
       "G2-220",
       "G2-398"
@@ -414,6 +434,7 @@
     },
     {
      "point": "2:expanded-form-digit-value",
+     "id": "quien-soy-adivinanzas-de-numeros",
      "types": [
       "G2-405"
      ],
@@ -458,6 +479,7 @@
     },
     {
      "point": "3:column-regrouping",
+     "id": "practico-las-sumas-llevando",
      "types": [
       "G3-359"
      ],
@@ -466,6 +488,7 @@
     },
     {
      "point": "2:column-method",
+     "id": "tres-sumandos-en-columnas",
      "types": [
       "G2-514"
      ],
@@ -494,6 +517,7 @@
    "points": [
     {
      "point": "2:add-with-blocks",
+     "id": "sumo-los-bloques",
      "types": [
       "G2-203"
      ],
@@ -559,6 +583,7 @@
     },
     {
      "point": "2:equal-groups-times",
+     "id": "de-la-suma-repetida-al-signo",
      "types": [
       "G2-210",
       "G2-213"
@@ -583,6 +608,7 @@
     },
     {
      "point": "2:arrays",
+     "id": "rectangulos-de-cuadritos-cuantos-hay",
      "types": [
       "G2-515"
      ],
@@ -619,6 +645,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "la-tabla-del-2-los-dobles",
      "types": [
       "G3-364"
      ],
@@ -627,6 +654,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "las-tablas-del-5-y-del",
      "types": [
       "G3-365",
       "G3-366"
@@ -681,6 +709,7 @@
     },
     {
      "point": "2:share-and-group",
+     "id": "cuantos-grupos-puedo-hacer",
      "types": [
       "G2-217"
      ],
@@ -689,6 +718,7 @@
     },
     {
      "point": "3:muldiv-word-problems",
+     "id": "problemas-de-repartir",
      "types": [
       "G3-372"
      ],
@@ -725,6 +755,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "cuanto-es-todo-sumo-los-precios",
      "types": [
       "G2-291",
       "G2-292"
@@ -734,6 +765,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "cuanto-me-dan-de-cambio",
      "types": [
       "G2-293"
      ],
@@ -742,6 +774,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "me-alcanza-cuanto-mas-cuesta",
      "types": [
       "G2-294",
       "G2-295"
@@ -751,6 +784,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "pago-con-billetes-en-el-mercado",
      "types": [
       "G2-631"
      ],
@@ -820,6 +854,7 @@
     },
     {
      "point": "2:3d-faces-edges-vertices",
+     "id": "recorto-y-armo-un-dado",
      "types": [
       "G2-478"
      ],
@@ -864,6 +899,7 @@
     },
     {
      "point": "1:shapes-on-dot-paper",
+     "id": "el-geoplano-de-papel-copio-y",
      "types": [
       "G1-918"
      ],
@@ -888,6 +924,7 @@
     },
     {
      "point": "1:tangram-compose",
+     "id": "que-figura-puedo-armar-con-estas",
      "types": [
       "G1-489"
      ],
@@ -908,6 +945,7 @@
    "points": [
     {
      "point": "1:measure-length-units",
+     "id": "el-mismo-liston-dos-unidades",
      "types": [
       "G2-517"
      ],
@@ -916,6 +954,7 @@
     },
     {
      "point": "1:units-give-different-numbers",
+     "id": "por-que-salen-numeros-diferentes",
      "types": [
       "G1-862"
      ],
@@ -980,6 +1019,7 @@
     },
     {
      "point": "2:what-the-graph-tells",
+     "id": "nuestra-encuesta-de-principio-a-fin",
      "types": [
       "G2-971"
      ],

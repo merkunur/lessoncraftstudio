@@ -26,7 +26,7 @@
     "taught": 13,
     "near": 0,
     "open": 0,
-    "lessons": 347,
+    "lessons": 348,
     "parts": 2,
     "partsTaught": 2
    },
@@ -1152,6 +1152,17 @@
          ]
         },
         {
+         "unit": "proev-dig-frem-taenkeopgaver-2-klasse",
+         "unitTitle": "Prøv dig frem, og fortæl hvordan",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Find ti fejl, og skriv dem"
+          }
+         ]
+        },
+        {
          "unit": "navneord-og-tillaegsord-3-klasse",
          "unitTitle": "Bøje navneord og tillægsord",
          "unitGrade": "3",
@@ -1872,6 +1883,1489 @@
           {
            "n": 7,
            "title": "Tale og skrift: hvad er forskellen?"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faelles-maal-matematik",
+   "slug": "faelles-maal-matematik-1-3-klasse",
+   "status": "live",
+   "mode": "parts",
+   "fewGoals": true,
+   "registry": "da",
+   "framework": "faelles-maal-matematik",
+   "frameworkShort": "Fælles Mål",
+   "frameworkTitle": "Bekendtgørelse om formål, kompetencemål og opmærksomhedspunkter for folkeskolens fag og emner (Fælles Mål), Bilag 11: Matematik",
+   "publisher": "Børne- og Undervisningsministeriet (Styrelsen for Undervisning og Kvalitet)",
+   "year": "2024",
+   "officialDocument": "https://www.retsinformation.dk/eli/lta/2024/1715",
+   "grade": "1-3",
+   "gradeLabel": "1.–3. klasse",
+   "subject": "math",
+   "title": "Fælles Mål i matematik for 1.–3. klasse med vores lektioner og ark",
+   "metaTitle": "Fælles Mål i matematik, 1.–3. klasse: mål og lektioner",
+   "metaDescription": "Fælles Mål i matematik efter 3. klasse: matematiske kompetencer, tal og algebra, geometri og måling, statistik. Se lektioner og arbejdsark til hvert mål.",
+   "counts": {
+    "objectives": 7,
+    "taught": 7,
+    "near": 0,
+    "open": 0,
+    "lessons": 280,
+    "parts": 1,
+    "partsTaught": 1
+   },
+   "groups": [
+    {
+     "title": "Matematik",
+     "items": [
+      {
+       "code": "",
+       "title": "Matematik, efter 3. klassetrin",
+       "key": "part-mat-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "tal-til-10-og-talvenner-1-klasse",
+         "unitTitle": "Tallene 0–10 og talvenner",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skriv tallene 0 til 9 i et ternet hæfte"
+          },
+          {
+           "n": 2,
+           "title": "Større, mindre eller lig med"
+          },
+          {
+           "n": 3,
+           "title": "Talvenner til 5 og 6"
+          },
+          {
+           "n": 4,
+           "title": "Talvenner til 7 og 8"
+          },
+          {
+           "n": 5,
+           "title": "Talvenner til 9: find alle måder"
+          },
+          {
+           "n": 6,
+           "title": "Tiervenner: to tal, der giver 10"
+          },
+          {
+           "n": 7,
+           "title": "Talpyramider til 10"
+          }
+         ]
+        },
+        {
+         "unit": "plus-og-minus-til-10-1-klasse",
+         "unitTitle": "Plus og minus til 10",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Læg sammen med billeder og dominobrikker"
+          },
+          {
+           "n": 2,
+           "title": "Træk fra: streg ud, og tæl resten"
+          },
+          {
+           "n": 3,
+           "title": "Fra billede til regnestykke"
+          },
+          {
+           "n": 4,
+           "title": "Nul i et regnestykke"
+          },
+          {
+           "n": 5,
+           "title": "Tæl videre og tæl tilbage på tallinjen"
+          },
+          {
+           "n": 6,
+           "title": "Talfamilier: plus og minus hører sammen"
+          },
+          {
+           "n": 7,
+           "title": "Hvilket tal mangler i regnestykket?"
+          },
+          {
+           "n": 8,
+           "title": "Hovedregning til 10"
+          }
+         ]
+        },
+        {
+         "unit": "regnehistorier-og-diagrammer-1-klasse",
+         "unitTitle": "Regnehistorier og diagrammer",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Regnehistorier: der kommer flere til"
+          },
+          {
+           "n": 2,
+           "title": "Regnehistorier: nogle går væk"
+          },
+          {
+           "n": 3,
+           "title": "Sortér i tre grupper"
+          },
+          {
+           "n": 4,
+           "title": "Billeddiagram: sortér, tæl og aflæs"
+          },
+          {
+           "n": 5,
+           "title": "Søjlediagram: aflæs og tegn"
+          }
+         ]
+        },
+        {
+         "unit": "tallene-0-til-20-1-klasse",
+         "unitTitle": "Tallene 0–20",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Elleve til nitten: en tier og nogle enere"
+          },
+          {
+           "n": 2,
+           "title": "Talord fra nul til tyve"
+          },
+          {
+           "n": 3,
+           "title": "Hvor på tallinjen bor tallet?"
+          },
+          {
+           "n": 4,
+           "title": "Dagens tal: 11 til 20"
+          },
+          {
+           "n": 5,
+           "title": "Lige og ulige tal"
+          },
+          {
+           "n": 6,
+           "title": "Ordenstal: nummer et, to og tre i løbet"
+          }
+         ]
+        },
+        {
+         "unit": "former-rumfigurer-og-placering-1-klasse",
+         "unitTitle": "Former, rumfigurer og placering",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvor er den? Foran, bagved, til venstre for"
+          },
+          {
+           "n": 2,
+           "title": "Kend formen på sider og hjørner"
+          },
+          {
+           "n": 3,
+           "title": "Skriv formens navn: trekant, kvadrat, rektangel"
+          },
+          {
+           "n": 4,
+           "title": "Tangram: læg figuren, og find brikken"
+          },
+          {
+           "n": 5,
+           "title": "Terning, kasse, kugle, cylinder og kegle"
+          },
+          {
+           "n": 6,
+           "title": "Byg med terninger efter en model"
+          },
+          {
+           "n": 7,
+           "title": "Spejlbilleder: tegn den anden halvdel"
+          }
+         ]
+        },
+        {
+         "unit": "plus-over-tieren-1-klasse",
+         "unitTitle": "Plus til 20: over tieren på din måde",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Det dobbelte: lige så mange en gang til"
+          },
+          {
+           "n": 2,
+           "title": "Næsten det dobbelte"
+          },
+          {
+           "n": 3,
+           "title": "Først til tieren, så resten"
+          },
+          {
+           "n": 4,
+           "title": "Hvordan regnede du 7 + 8? Sammenlign måder"
+          },
+          {
+           "n": 5,
+           "title": "Byt om på tallene: 3 + 9 er 9 + 3"
+          },
+          {
+           "n": 6,
+           "title": "Tre tal: find tiervennerne først"
+          },
+          {
+           "n": 7,
+           "title": "Øv plus til 20"
+          }
+         ]
+        },
+        {
+         "unit": "minus-til-20-1-klasse",
+         "unitTitle": "Minus til 20: tæl op eller træk fra",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Minus ned over tieren"
+          },
+          {
+           "n": 2,
+           "title": "Tænk plus, når du trækker fra"
+          },
+          {
+           "n": 3,
+           "title": "Forskellen: tæl op fra 8 til 12"
+          },
+          {
+           "n": 4,
+           "title": "Det halve: 12 delt i to"
+          },
+          {
+           "n": 5,
+           "title": "Talfamilier til 20"
+          },
+          {
+           "n": 6,
+           "title": "Lighedstegnet: er der lige meget på begge sider?"
+          },
+          {
+           "n": 7,
+           "title": "Find det manglende tal til 20"
+          },
+          {
+           "n": 8,
+           "title": "Øv minus til 20"
+          }
+         ]
+        },
+        {
+         "unit": "regnehistorier-til-20-1-klasse",
+         "unitTitle": "Regnehistorier til 20",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvilken del mangler?"
+          },
+          {
+           "n": 2,
+           "title": "Hvad skete der i midten?"
+          },
+          {
+           "n": 3,
+           "title": "Hvor mange flere? Sammenlign"
+          },
+          {
+           "n": 4,
+           "title": "Tegn historien som en bjælke"
+          },
+          {
+           "n": 5,
+           "title": "Find på spørgsmålet, tegn og regn"
+          },
+          {
+           "n": 6,
+           "title": "Regnehistorier med tre tal"
+          }
+         ]
+        },
+        {
+         "unit": "klokken-og-kalenderen-1-klasse",
+         "unitTitle": "Klokken og kalenderen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "I går, i dag og i morgen"
+          },
+          {
+           "n": 2,
+           "title": "Årets tolv måneder"
+          },
+          {
+           "n": 3,
+           "title": "Måneder og årstider"
+          },
+          {
+           "n": 4,
+           "title": "Hele timer: klokken er tre"
+          },
+          {
+           "n": 5,
+           "title": "Halv tre er 2.30"
+          },
+          {
+           "n": 6,
+           "title": "Tegn viserne: hele og halve timer"
+          },
+          {
+           "n": 7,
+           "title": "Klokken i ord"
+          }
+         ]
+        },
+        {
+         "unit": "tallene-til-100-1-klasse",
+         "unitTitle": "Tallene til 100: tiere og enere",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tæl videre til 100"
+          },
+          {
+           "n": 2,
+           "title": "Hundredtavlen"
+          },
+          {
+           "n": 3,
+           "title": "Tæl i tiere: 10, 20, 30"
+          },
+          {
+           "n": 4,
+           "title": "Tiere og enere"
+          },
+          {
+           "n": 5,
+           "title": "1 mere, 10 mere"
+          },
+          {
+           "n": 6,
+           "title": "Tæl i spring på 10 og 2"
+          },
+          {
+           "n": 7,
+           "title": "Hvilket tal er størst?"
+          }
+         ]
+        },
+        {
+         "unit": "danske-talord-halvtreds-tres-1-klasse",
+         "unitTitle": "Tallenes navne: halvtreds, tres og halvfjerds",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Halvtreds, tres, halvfjerds, firs, halvfems"
+          },
+          {
+           "n": 2,
+           "title": "Hele tiere med ord"
+          },
+          {
+           "n": 3,
+           "title": "Enerne først: syvogtredive er 37"
+          },
+          {
+           "n": 4,
+           "title": "Tal og talord til 50"
+          }
+         ]
+        },
+        {
+         "unit": "laengde-og-vaegt-1-klasse",
+         "unitTitle": "Længde og vægt: gæt først, mål bagefter",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mål med klodser uden huller"
+          },
+          {
+           "n": 2,
+           "title": "Fra kortest til længst"
+          },
+          {
+           "n": 3,
+           "title": "En meter: hvad er kortere, hvad er længere?"
+          },
+          {
+           "n": 4,
+           "title": "Centimeter: mål og tegn med lineal"
+          },
+          {
+           "n": 5,
+           "title": "Tungere, lettere eller lige tung?"
+          }
+         ]
+        },
+        {
+         "unit": "moenter-og-kroner-1-klasse",
+         "unitTitle": "Mønter og kroner",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kend mønterne, og tæl dem"
+          },
+          {
+           "n": 2,
+           "title": "Hvilken pung har flest penge?"
+          },
+          {
+           "n": 3,
+           "title": "Samme beløb på flere måder"
+          },
+          {
+           "n": 4,
+           "title": "I butikken: betal, og få penge tilbage"
+          }
+         ]
+        },
+        {
+         "unit": "veje-moenstre-og-chance-1-klasse",
+         "unitTitle": "Veje, mønstre og chance",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skattekortet: følg og beskriv vejen"
+          },
+          {
+           "n": 2,
+           "title": "Vis robotten vej: frem og drej"
+          },
+          {
+           "n": 3,
+           "title": "To mangler! Find reglen i mønstret"
+          },
+          {
+           "n": 4,
+           "title": "Sikkert, muligt eller umuligt?"
+          }
+         ]
+        },
+        {
+         "unit": "gaader-koder-og-labyrinter-1-klasse",
+         "unitTitle": "Gåder, koder og labyrinter",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvor mange fejl kan du finde?"
+          },
+          {
+           "n": 2,
+           "title": "Find den korteste vej"
+          },
+          {
+           "n": 3,
+           "title": "Billedgåder: hvad hører sammen?"
+          },
+          {
+           "n": 4,
+           "title": "Billedsudoku"
+          },
+          {
+           "n": 5,
+           "title": "Læs sporene: hvem er det?"
+          },
+          {
+           "n": 6,
+           "title": "Hemmelig talkode: tal bliver til bogstaver"
+          }
+         ]
+        },
+        {
+         "unit": "tallene-til-100-og-talord-2-klasse",
+         "unitTitle": "Tallene til 100: positionssystemet",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kan du det endnu? Plus og minus til 20"
+          },
+          {
+           "n": 2,
+           "title": "Det dobbelte og det halve til 20"
+          },
+          {
+           "n": 3,
+           "title": "Bundt ti: tiere og enere"
+          },
+          {
+           "n": 4,
+           "title": "Tal og talord igen"
+          },
+          {
+           "n": 5,
+           "title": "Taldiktat: hør tallet, skriv tallet"
+          },
+          {
+           "n": 6,
+           "title": "Hop på hundredtavlen"
+          },
+          {
+           "n": 7,
+           "title": "Tallinjer, der ikke begynder ved nul"
+          },
+          {
+           "n": 8,
+           "title": "Lige og ulige tal til 100"
+          }
+         ]
+        },
+        {
+         "unit": "plus-og-minus-til-100-2-klasse",
+         "unitTitle": "Plus og minus til 100 på din egen måde",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Læg tiere til, læg enere til"
+          },
+          {
+           "n": 2,
+           "title": "Hundredevenner: to tal, der giver 100"
+          },
+          {
+           "n": 3,
+           "title": "Over den næste tier: 38 + 5"
+          },
+          {
+           "n": 4,
+           "title": "Plus med hop på den tomme tallinje"
+          },
+          {
+           "n": 5,
+           "title": "Minus med hop på den tomme tallinje"
+          },
+          {
+           "n": 6,
+           "title": "Tiere for sig, enere for sig"
+          },
+          {
+           "n": 7,
+           "title": "Plus med tierovergang: tegn tiere og enere"
+          },
+          {
+           "n": 8,
+           "title": "Minus med tierovergang: veksl en tier"
+          }
+         ]
+        },
+        {
+         "unit": "regnehistorier-til-100-2-klasse",
+         "unitTitle": "Regnehistorier til 100",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tegn historien som en blok"
+          },
+          {
+           "n": 2,
+           "title": "Hvor mange var der fra start?"
+          },
+          {
+           "n": 3,
+           "title": "Hvor mange flere? Sammenlign med to blokke"
+          },
+          {
+           "n": 4,
+           "title": "Min måde og din måde: sammenlign metoder"
+          },
+          {
+           "n": 5,
+           "title": "Hovedregning til 100"
+          },
+          {
+           "n": 6,
+           "title": "Regnehistorier i to trin"
+          },
+          {
+           "n": 7,
+           "title": "Spørgsmål, regnestykke og svar"
+          }
+         ]
+        },
+        {
+         "unit": "talmoenstre-og-talpyramider-2-klasse",
+         "unitTitle": "Talmønstre og talpyramider",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Find reglen i talrækken"
+          },
+          {
+           "n": 2,
+           "title": "Talpyramider: find den manglende sten"
+          },
+          {
+           "n": 3,
+           "title": "Talpyramider med tocifrede tal"
+          },
+          {
+           "n": 4,
+           "title": "Tæl i spring på 5 og 10"
+          },
+          {
+           "n": 5,
+           "title": "Hvor langt er der mellem tallene?"
+          }
+         ]
+        },
+        {
+         "unit": "former-rumfigurer-og-spejling-2-klasse",
+         "unitTitle": "Former, rumfigurer og spejling",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sortér former: sider, hjørner, lige lange"
+          },
+          {
+           "n": 2,
+           "title": "Rumfigurer omkring os"
+          },
+          {
+           "n": 3,
+           "title": "Flader, kanter og hjørner"
+          },
+          {
+           "n": 4,
+           "title": "Byg efter en byggetegning"
+          },
+          {
+           "n": 5,
+           "title": "Tegn former på kvadreret papir"
+          },
+          {
+           "n": 6,
+           "title": "Find spejlbilledet"
+          },
+          {
+           "n": 7,
+           "title": "Tegn spejlbilledet færdigt"
+          }
+         ]
+        },
+        {
+         "unit": "gange-som-gentaget-plus-2-klasse",
+         "unitTitle": "Gange: det samme mange gange",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lige store grupper: læg sammen igen og igen"
+          },
+          {
+           "n": 2,
+           "title": "Fra plus til gange: 5 + 5 + 5 = 3 · 5"
+          },
+          {
+           "n": 3,
+           "title": "Rækker og kolonner"
+          },
+          {
+           "n": 4,
+           "title": "Hvor mange kvadrater? Regn med gange"
+          },
+          {
+           "n": 5,
+           "title": "Tæl i grupper på to, fem og ti"
+          },
+          {
+           "n": 6,
+           "title": "Tæl i spring på 3 og 4"
+          },
+          {
+           "n": 7,
+           "title": "Vend det om: 3 · 5 og 5 · 3"
+          }
+         ]
+        },
+        {
+         "unit": "dele-lige-og-halvere-2-klasse",
+         "unitTitle": "Del lige, halve og kvarte",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Del retfærdigt: hvor mange får hver?"
+          },
+          {
+           "n": 2,
+           "title": "Hvor mange grupper kan vi lave?"
+          },
+          {
+           "n": 3,
+           "title": "Er delene lige store? Halve"
+          },
+          {
+           "n": 4,
+           "title": "Hvilken figur er skåret rigtigt?"
+          },
+          {
+           "n": 5,
+           "title": "En halv, en tredjedel og en fjerdedel af en mængde"
+          }
+         ]
+        },
+        {
+         "unit": "statistik-og-chance-2-klasse",
+         "unitTitle": "Spørg, tæl og vis: statistik og chance",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Fra tællestreger til søjlediagram"
+          },
+          {
+           "n": 2,
+           "title": "Klassens eget diagram"
+          },
+          {
+           "n": 3,
+           "title": "Tabel: række, kolonne og dit eget spørgsmål"
+          },
+          {
+           "n": 4,
+           "title": "Når ét billede betyder to"
+          },
+          {
+           "n": 5,
+           "title": "Spørg klassen: hvad fortæller diagrammet?"
+          },
+          {
+           "n": 6,
+           "title": "Chanceeksperiment: træk fra posen, og tæl"
+          }
+         ]
+        },
+        {
+         "unit": "klokken-kvart-over-og-kalender-2-klasse",
+         "unitTitle": "Klokken: kvart over, kvart i og fem minutter",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tegn viserne: kvart over og kvart i"
+          },
+          {
+           "n": 2,
+           "title": "Kvart over og kvart i"
+          },
+          {
+           "n": 3,
+           "title": "Fem minutter ad gangen"
+          },
+          {
+           "n": 4,
+           "title": "Hvad er klokken?"
+          },
+          {
+           "n": 5,
+           "title": "Læs kalenderen"
+          },
+          {
+           "n": 6,
+           "title": "Find datoen, og tæl dagene"
+          },
+          {
+           "n": 7,
+           "title": "Hvor lang tid tager det? Gæt og tag tid"
+          }
+         ]
+        },
+        {
+         "unit": "trecifrede-tal-2-klasse",
+         "unitTitle": "Hundreder: tal til 1.000",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Læs klodserne: hundreder, tiere og enere"
+          },
+          {
+           "n": 2,
+           "title": "Positionsskema: hvor hører cifferet til?"
+          },
+          {
+           "n": 3,
+           "title": "Hvor mange tiere er der i 240?"
+          },
+          {
+           "n": 4,
+           "title": "Del tallet op: 347 = 300 + 40 + 7"
+          },
+          {
+           "n": 5,
+           "title": "Cifferdetektiv: hvad er cifferet værd?"
+          },
+          {
+           "n": 6,
+           "title": "Stil trecifrede tal på række"
+          },
+          {
+           "n": 7,
+           "title": "100 mere, 100 mindre"
+          }
+         ]
+        },
+        {
+         "unit": "maal-laengde-vaegt-og-rumfang-2-klasse",
+         "unitTitle": "Anslå og mål: længde, vægt og rumfang",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Meter og centimeter: gæt først, mål bagefter"
+          },
+          {
+           "n": 2,
+           "title": "Mål med lineal"
+          },
+          {
+           "n": 3,
+           "title": "Hvor meget længere?"
+          },
+          {
+           "n": 4,
+           "title": "Et kilo: vej, og sammenlign"
+          },
+          {
+           "n": 5,
+           "title": "Aflæs vægten i gram"
+          },
+          {
+           "n": 6,
+           "title": "Aflæs målebægeret i deciliter"
+          },
+          {
+           "n": 7,
+           "title": "Liter og deciliter i køkkenet"
+          },
+          {
+           "n": 8,
+           "title": "Hvilken enhed passer?"
+          }
+         ]
+        },
+        {
+         "unit": "kroner-og-oere-2-klasse",
+         "unitTitle": "Kroner, sedler og 50 øre",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Betal det præcise beløb"
+          },
+          {
+           "n": 2,
+           "title": "Hvor meget får du tilbage?"
+          },
+          {
+           "n": 3,
+           "title": "Betal med sedler"
+          },
+          {
+           "n": 4,
+           "title": "To 50-ører er en krone"
+          },
+          {
+           "n": 5,
+           "title": "Hvor meget dyrere er det?"
+          }
+         ]
+        },
+        {
+         "unit": "kort-veje-og-koordinater-2-klasse",
+         "unitTitle": "Kort, veje og koordinater",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vejen på kortet: gå den, og forklar den"
+          },
+          {
+           "n": 2,
+           "title": "Skriv en rute til robotten"
+          },
+          {
+           "n": 3,
+           "title": "Find fejlen i ruten"
+          },
+          {
+           "n": 4,
+           "title": "Koordinater i kvadratnettet"
+          }
+         ]
+        },
+        {
+         "unit": "proev-dig-frem-taenkeopgaver-2-klasse",
+         "unitTitle": "Prøv dig frem, og fortæl hvordan",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Find ti fejl, og skriv dem"
+          },
+          {
+           "n": 2,
+           "title": "Tre spor, ét svar"
+          },
+          {
+           "n": 3,
+           "title": "Ja, nej og enten-eller"
+          },
+          {
+           "n": 4,
+           "title": "Huer og vanter: find alle måder"
+          },
+          {
+           "n": 5,
+           "title": "Gæt, prøv og ret"
+          },
+          {
+           "n": 6,
+           "title": "Hvad kan du regne ud? Find på din egen opgave"
+          }
+         ]
+        },
+        {
+         "unit": "tal-til-1000-og-afrunding-3-klasse",
+         "unitTitle": "Tal til 1.000 og afrunding",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tusind: 10 hundreder er 100 tiere"
+          },
+          {
+           "n": 2,
+           "title": "Læs, skriv og vis tal til 1.000"
+          },
+          {
+           "n": 3,
+           "title": "Regn med hundreder og tiere i hovedet"
+          },
+          {
+           "n": 4,
+           "title": "Hvilken plads afgør det? Sammenlign tal"
+          },
+          {
+           "n": 5,
+           "title": "Afrund til nærmeste tier"
+          },
+          {
+           "n": 6,
+           "title": "Afrund til nærmeste hundrede"
+          }
+         ]
+        },
+        {
+         "unit": "plus-med-trecifrede-tal-3-klasse",
+         "unitTitle": "Plus med trecifrede tal",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skriv dine mellemregninger: 247 + 135"
+          },
+          {
+           "n": 2,
+           "title": "Stil tallene op under hinanden"
+          },
+          {
+           "n": 3,
+           "title": "Plus med mente"
+          },
+          {
+           "n": 4,
+           "title": "Trecifret plus med mente"
+          },
+          {
+           "n": 5,
+           "title": "Forklar trinnene, og find fejlen"
+          },
+          {
+           "n": 6,
+           "title": "Overslag: hvad bliver det cirka?"
+          }
+         ]
+        },
+        {
+         "unit": "minus-og-lommeregner-3-klasse",
+         "unitTitle": "Minus med trecifrede tal, og lommeregneren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Minus med opstilling: øverst det, du har"
+          },
+          {
+           "n": 2,
+           "title": "Minus med veksling op til 1.000"
+          },
+          {
+           "n": 3,
+           "title": "Minus hen over et nul"
+          },
+          {
+           "n": 4,
+           "title": "Tjek minus med plus"
+          },
+          {
+           "n": 5,
+           "title": "Lommeregneren: gæt, tast og tjek"
+          },
+          {
+           "n": 6,
+           "title": "Hoved, papir eller lommeregner?"
+          },
+          {
+           "n": 7,
+           "title": "Regnehistorier i to trin til 1.000"
+          }
+         ]
+        },
+        {
+         "unit": "gangetabeller-2-3-4-5-og-10-3-klasse",
+         "unitTitle": "Tabellerne 2, 3, 4, 5 og 10",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lige store grupper: hvor mange i alt?"
+          },
+          {
+           "n": 2,
+           "title": "Gange som hop på tallinjen"
+          },
+          {
+           "n": 3,
+           "title": "2-tabellen"
+          },
+          {
+           "n": 4,
+           "title": "5-tabellen og 10-tabellen"
+          },
+          {
+           "n": 5,
+           "title": "3-tabellen"
+          },
+          {
+           "n": 6,
+           "title": "4-tabellen"
+          },
+          {
+           "n": 7,
+           "title": "Regnehistorier med gange"
+          }
+         ]
+        },
+        {
+         "unit": "gangetabeller-6-7-8-og-9-3-klasse",
+         "unitTitle": "Tabellerne 6, 7, 8 og 9",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "6-tabellen med smarte tricks"
+          },
+          {
+           "n": 2,
+           "title": "7-tabellen"
+          },
+          {
+           "n": 3,
+           "title": "8-tabellen"
+          },
+          {
+           "n": 4,
+           "title": "9-tabellen"
+          },
+          {
+           "n": 5,
+           "title": "Brug det, du ved: tricks i tabellerne"
+          },
+          {
+           "n": 6,
+           "title": "Del et svært gangestykke op"
+          },
+          {
+           "n": 7,
+           "title": "Regnehistorier: tre blandede opgaver"
+          }
+         ]
+        },
+        {
+         "unit": "division-og-rest-3-klasse",
+         "unitTitle": "Division: del ud, og lav grupper",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Del det op: hvor mange får hver?"
+          },
+          {
+           "n": 2,
+           "title": "Hvor mange gange kan jeg trække fra?"
+          },
+          {
+           "n": 3,
+           "title": "Gange og division hører sammen"
+          },
+          {
+           "n": 4,
+           "title": "Find den manglende faktor"
+          },
+          {
+           "n": 5,
+           "title": "Regnehistorier: del ligeligt, eller lav grupper"
+          },
+          {
+           "n": 6,
+           "title": "Hvad bliver der til overs?"
+          },
+          {
+           "n": 7,
+           "title": "Sum, forskel, produkt og kvotient"
+          }
+         ]
+        },
+        {
+         "unit": "statistik-og-chance-3-klasse",
+         "unitTitle": "Undersøg selv: statistik og chance",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Søjlediagrammer med spring i skalaen"
+          },
+          {
+           "n": 2,
+           "title": "Når ét billede betyder fem"
+          },
+          {
+           "n": 3,
+           "title": "Min egen undersøgelse: fra spørgsmål til diagram"
+          },
+          {
+           "n": 4,
+           "title": "Aflæs en tabel med rækker og kolonner"
+          },
+          {
+           "n": 5,
+           "title": "Hvilken pose giver den største chance?"
+          },
+          {
+           "n": 6,
+           "title": "Gæt, træk og sammenlign: chanceeksperiment"
+          }
+         ]
+        },
+        {
+         "unit": "klokken-tid-og-temperatur-3-klasse",
+         "unitTitle": "Klokken på minuttet, tid og temperatur",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Klokken på minuttet"
+          },
+          {
+           "n": 2,
+           "title": "Klokken 7.30 om aftenen er 19.30"
+          },
+          {
+           "n": 3,
+           "title": "Hvor lang tid er der gået?"
+          },
+          {
+           "n": 4,
+           "title": "Læg tid til, træk tid fra"
+          },
+          {
+           "n": 5,
+           "title": "Hvornår kører bussen? Læs en køreplan"
+          },
+          {
+           "n": 6,
+           "title": "Aflæs temperaturen i grader"
+          },
+          {
+           "n": 7,
+           "title": "Minusgrader: koldere end nul"
+          }
+         ]
+        },
+        {
+         "unit": "broeker-i-hverdagen-3-klasse",
+         "unitTitle": "Brøker i hverdagen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Halve, tredjedele og fjerdedele"
+          },
+          {
+           "n": 2,
+           "title": "Er stykkerne lige store?"
+          },
+          {
+           "n": 3,
+           "title": "Navngiv brøken: tæller og nævner"
+          },
+          {
+           "n": 4,
+           "title": "Flere dele, mindre stykker"
+          },
+          {
+           "n": 5,
+           "title": "En brøkdel af en mængde"
+          },
+          {
+           "n": 6,
+           "title": "Brøker på tallinjen fra 0 til 1"
+          }
+         ]
+        },
+        {
+         "unit": "decimaltal-og-penge-3-klasse",
+         "unitTitle": "Decimaltal i hverdagen: 12,50 kr. og 1,5 meter",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tiendedele: 0,1 og 1,5"
+          },
+          {
+           "n": 2,
+           "title": "Kommaet i priser og længder"
+          },
+          {
+           "n": 3,
+           "title": "Læg priser sammen: komma under komma"
+          },
+          {
+           "n": 4,
+           "title": "Er der penge nok? Lav et overslag"
+          }
+         ]
+        },
+        {
+         "unit": "laengde-omkreds-og-areal-3-klasse",
+         "unitTitle": "Længde, omkreds og areal",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Millimeter: mål og tegn præcist"
+          },
+          {
+           "n": 2,
+           "title": "Meter, centimeter og millimeter"
+          },
+          {
+           "n": 3,
+           "title": "Hvor langt er en kilometer?"
+          },
+          {
+           "n": 4,
+           "title": "Omkreds: gå langs kanten"
+          },
+          {
+           "n": 5,
+           "title": "Samme omkreds, ny form"
+          },
+          {
+           "n": 6,
+           "title": "Areal: tæl kvadraterne"
+          },
+          {
+           "n": 7,
+           "title": "Rektanglets areal: længde gange bredde"
+          },
+          {
+           "n": 8,
+           "title": "Samme areal, ny form"
+          }
+         ]
+        },
+        {
+         "unit": "vaegt-og-rumfang-3-klasse",
+         "unitTitle": "Vægt og rumfang",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Gram og kilogram: gæt, og vej"
+          },
+          {
+           "n": 2,
+           "title": "Aflæs vægt og målebæger"
+          },
+          {
+           "n": 3,
+           "title": "Liter, deciliter og centiliter"
+          },
+          {
+           "n": 4,
+           "title": "Klodstårne: hvor mange klodser?"
+          }
+         ]
+        },
+        {
+         "unit": "vinkler-firkanter-og-spejling-3-klasse",
+         "unitTitle": "Vinkler, firkanter, spejling og net",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Punkt, linjestykke og linje"
+          },
+          {
+           "n": 2,
+           "title": "På jagt efter rette vinkler"
+          },
+          {
+           "n": 3,
+           "title": "Firkanter: hvornår er det et rektangel?"
+          },
+          {
+           "n": 4,
+           "title": "Hvor mange symmetriakser?"
+          },
+          {
+           "n": 5,
+           "title": "Spejling: tegn den anden halvdel"
+          },
+          {
+           "n": 6,
+           "title": "Klip og fold: fra udfoldning til rumfigur"
+          },
+          {
+           "n": 7,
+           "title": "Koordinater: skriv dem selv"
+          }
+         ]
+        },
+        {
+         "unit": "talmoenstre-og-figurfoelger-3-klasse",
+         "unitTitle": "Talmønstre, figurfølger og ligevægt",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Knæk mønstret: find reglen"
+          },
+          {
+           "n": 2,
+           "title": "Figurfølger: hvordan ser den næste figur ud?"
+          },
+          {
+           "n": 3,
+           "title": "Talmaskiner: hvad gør maskinen?"
+          },
+          {
+           "n": 4,
+           "title": "Få begge sider til at passe"
+          },
+          {
+           "n": 5,
+           "title": "Lige eller ulige sum?"
+          }
+         ]
+        },
+        {
+         "unit": "store-gangestykker-3-klasse",
+         "unitTitle": "Større gangestykker i små trin",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Gang med hele tiere"
+          },
+          {
+           "n": 2,
+           "title": "Del det op: 4 · 37"
+          },
+          {
+           "n": 3,
+           "title": "Vis det samme på fire måder"
+          },
+          {
+           "n": 4,
+           "title": "Regnehistorier i to trin: gange og dele"
+          }
+         ]
+        },
+        {
+         "unit": "loes-problemer-med-strategier-3-klasse",
+         "unitTitle": "Løs problemer: vælg en vej, og begrund",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sortér i to cirkler"
+          },
+          {
+           "n": 2,
+           "title": "Logikopgaver med mange spor"
+          },
+          {
+           "n": 3,
+           "title": "Stor billedsudoku"
+          },
+          {
+           "n": 4,
+           "title": "Magiske kvadrater"
+          },
+          {
+           "n": 5,
+           "title": "Vælg en strategi: tegn, prøv, lav en tabel"
+          },
+          {
+           "n": 6,
+           "title": "Alle muligheder i en tabel og et træ"
+          },
+          {
+           "n": 7,
+           "title": "Altid, nogle gange eller aldrig?"
+          },
+          {
+           "n": 8,
+           "title": "Find på en regnehistorie til 24 : 4"
           }
          ]
         }

@@ -241,6 +241,7 @@
     },
     {
      "point": "K:weather-temperature",
+     "id": "frio-templado-o-caliente",
      "types": [
       "K-211",
       "K-365"

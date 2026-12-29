@@ -22,6 +22,7 @@
     },
     {
      "point": "K:position-words",
+     "id": "dentro-e-fuori-destra-e-sinistra",
      "types": [
       "K-067",
       "K-065"
@@ -56,6 +57,7 @@
     },
     {
      "point": "K:compare-size-extremes",
+     "id": "lungo-e-corto-trovo-tutti-i",
      "types": [
       "K-037",
       "K-040"
@@ -183,6 +185,7 @@
     },
     {
      "point": "K:compare-groups",
+     "id": "dove-sono-di-piu-dove-sono",
      "types": [
       "K-008",
       "K-009"
@@ -309,6 +312,7 @@
     },
     {
      "point": "K:patterns",
+     "id": "completo-la-sequenza",
      "types": [
       "K-048",
       "K-049"
@@ -318,6 +322,7 @@
     },
     {
      "point": "K:patterns",
+     "id": "grande-e-piccolo-su-e-giu",
      "types": [
       "K-050",
       "K-052"
@@ -380,6 +385,7 @@
     },
     {
      "point": "K:numeral-formation",
+     "id": "traccio-i-numeri-da-5-a",
      "types": [
       "K-250",
       "K-237"
@@ -406,6 +412,7 @@
     },
     {
      "point": "K:before-after-back",
+     "id": "conto-all-indietro-dieci-nove-otto",
      "types": [
       "K-023",
       "K-308"
@@ -445,6 +452,7 @@
     },
     {
      "point": "K:number-bonds-k",
+     "id": "quanti-sono-nascosti-nella-mano",
      "types": [
       "K-635"
      ],
@@ -453,6 +461,7 @@
     },
     {
      "point": "K:number-bonds-k",
+     "id": "le-casette-dei-numeri",
      "types": [
       "K-456"
      ],
@@ -461,6 +470,7 @@
     },
     {
      "point": "1:make-10",
+     "id": "dieci-dita-quante-sono-piegate",
      "types": [
       "K-457"
      ],
@@ -497,6 +507,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "piccole-storie-con-i-numeri",
      "types": [
       "K-643",
       "K-642"
@@ -506,6 +517,7 @@
     },
     {
      "point": "2:share-and-group",
+     "id": "uno-a-te-uno-a-me",
      "types": [
       "K-639"
      ],
@@ -656,6 +668,7 @@
    "points": [
     {
      "point": "K:count-how-many",
+     "id": "undici-dodici-tredici-conto-fino-a",
      "types": [
       "K-640"
      ],
@@ -673,6 +686,7 @@
     },
     {
      "point": "K:numeral-formation",
+     "id": "traccio-i-numeri-da-11-a",
      "types": [
       "K-253"
      ],
@@ -681,6 +695,7 @@
     },
     {
      "point": "K:count-forward-missing",
+     "id": "quale-numero-manca-la-fila-fino",
      "types": [
       "K-020"
      ],

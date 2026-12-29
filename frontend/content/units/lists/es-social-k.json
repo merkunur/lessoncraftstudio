@@ -126,6 +126,7 @@
     },
     {
      "point": "K:family-traditions",
+     "id": "en-esta-casa-lo-hacemos-asi",
      "types": [
       "K-978"
      ],
@@ -230,6 +231,7 @@
     },
     {
      "point": "K:rights-of-every-child",
+     "id": "nuestro-cartel-de-los-derechos",
      "types": [
       "K-142"
      ],

@@ -234,7 +234,7 @@ add('1:opposites', 'G1-307', '»Hvert ord har en modsætning. Hvem finder den?«
 add('2:find-differences', 'G2-388', '»De to billeder i et par ligner hinanden, men der er noget galt. Hvem har skarpe øjne?«',
   'Læs på arket, hvor mange forskelle I skal finde. Find den første sammen, sæt ring om den, og sæt kryds i en boks.', 'Dæk til, så kun et hjørne kan ses på begge billeder. Flyt papiret lidt ad gangen.');
 add('2:find-differences', 'G2-389', '»Se på det ene billede, så på det andet, og tilbage igen. Hvad har ændret sig?«',
-  'Læs overskriften og opgaven sammen. Find den første forskel i fællesskab. Så leder alle stille i et par minutter.', 'Vælg én ting ad gangen: først farverne, så det, der er blevet væk, og så det, der er vendt.');
+  'Læs overskriften og opgaven sammen. Find den første forskel i fællesskab, og skriv sætningen på tavlen med ordene fra de to rammer. Så leder og skriver alle stille.', 'Vælg én ting ad gangen: først farverne, så det, der er blevet væk, og så det, der er vendt.');
 add('1:shades-of-meaning', 'G1-396', '»Lunt, varmt, brændende. Det er næsten det samme, men ikke lige stærkt.«',
   'Sig de tre ord: »lunt, varmt, brændende«, og lad eleverne vise styrken med hænderne. Læs så den første række på arket, og sæt tal på sammen.', 'Find først det stærkeste ord. Så er der kun to tilbage.');
 add('1:synonyms', 'G1-395', '»To af ordene under billedet betyder det samme. Find begge to.«',

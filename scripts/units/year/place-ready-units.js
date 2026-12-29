@@ -3,6 +3,8 @@
  * Daily Teaching System (2026-12-28, every language; made from the Finnish one): puts the units of ONE batch from frontend/content/units/lists/<loc>-*.json into defs/<loc>.json.
  * One program for every batch of --loc=; what a batch decides stands in place-ready-<loc>-<batch>.options.js beside it:
  *   lists   the list files (without .json); grade: only the units of this school year are taken
+ *   only    [unit ids]: this batch places just these units of the lists (2026-12-29); the others belong to another batch or have no notes yet. A plan may
+ *           then name units another batch has placed
  *   UNITS   { <unit id>: { title, metaTitle, metaDescription, slug, endDays, order } }   words that differ from the list ({L} lessons, {W} weeks: counted)
  *   PLANS   the year plans, `units` in teaching order, `free` = the weeks of a planned school year that hold no unit (pacing.js)
  *   OPT     { <lesson key: the id's part after #, or the point>: { types, core, noEasy, noHard, prefer, avoid, tool, activity, planDays, titles, standards … } }
@@ -24,7 +26,7 @@ const loc = (process.argv.find((a) => a.startsWith('--loc=')) || '').slice(6);
 if (!/^[a-z]{2}$/.test(loc)) throw new Error('--loc=<language>');
 const batch = (process.argv.find((a) => a.startsWith('--batch=')) || '').slice(8);
 if (!batch) throw new Error('--batch=<name> (place-ready-<loc>-<name>.options.js)');
-const { lists, grade, UNITS = {}, PLANS = [], OPT = {} } = require('./place-ready-' + loc + '-' + batch + '.options.js');
+const { lists, grade, only, UNITS = {}, PLANS = [], OPT = {} } = require('./place-ready-' + loc + '-' + batch + '.options.js');
 const { pagesOf } = require(path.join(REPO, 'scripts', 'units', 'catalog.js'));
 const DF = 'frontend/content/units/defs/' + loc + '.json';
 const points = new Map(J('frontend/content/teaching-graph/points.json').points.map((p) => [p.id, p]));
@@ -44,7 +46,8 @@ const lessonOf = (p) => {
   for (const k of ['prefer', 'avoid']) if (o[k]) l[k] = o[k].map(full);
   return l;
 };
-const defs = J(DF), listed = lists.flatMap((f) => J('frontend/content/units/lists/' + f + '.json').units).filter((u) => String(u.grade) === String(grade));
+const defs = J(DF), listed = lists.flatMap((f) => J('frontend/content/units/lists/' + f + '.json').units).filter((u) => String(u.grade) === String(grade) && (!only || only.includes(u.id)));
+for (const id of only || []) if (!listed.some((u) => u.id === id)) throw new Error('only: ' + id + ' is not in the lists');
 const newIds = new Set(listed.map((u) => u.id)), keys = new Set(listed.flatMap((u) => u.points.map(keyOf)));
 for (const k of Object.keys(OPT)) if (!keys.has(k)) throw new Error('options for a lesson the list does not hold: ' + k);
 for (const k of Object.keys(UNITS)) if (!newIds.has(k)) throw new Error('words for a unit the list does not hold: ' + k);
@@ -53,7 +56,7 @@ defs.units = defs.units.filter((u) => !newIds.has(u.id));
 defs.plans = defs.plans.filter((p) => !PLANS.some((q) => q.id === p.id));
 const seen = new Set(defs.units.flatMap((u) => u.lessons.map((l) => l.id || l.point))), slugs = new Set(defs.units.map((u) => u.slug));
 const rank = new Map(PLANS.flatMap((p) => p.units).map((id, i) => [id, i]));
-for (const p of PLANS) for (const id of p.units) if (!newIds.has(id)) throw new Error(p.id + ': ' + id + ' is not in the lists');
+for (const p of PLANS) for (const id of p.units) if (!newIds.has(id) && !(only && defs.units.some((u) => u.id === id))) throw new Error(p.id + ': ' + id + ' is not in the lists');
 const made = listed.map((lu) => {
   const m = UNITS[lu.id] || {};
   const u = { id: lu.id, slug: m.slug || lu.slug, status: 'live', grade: String(lu.grade), subject: lu.subject, title: m.title || lu.title, metaTitle: m.metaTitle || lu.metaTitle, metaDescription: m.metaDescription || lu.metaDescription, endDays: m.endDays || 2, lessons: lu.points.map(lessonOf) };

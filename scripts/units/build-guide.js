@@ -98,11 +98,13 @@ function html(unit) {
   // (the table at a glance lists a lesson's OWN standards; what it reviews or reaches ahead to is on the lesson's page)
   // (a framework without codes, such as the German Bildungsstandards, is named by the heading the objective stands under)
   const std = (l) => [...new Set(l.standards.filter((s) => s.rel === 'teaches' || (ui.guideColStandards && s.rel === 'extends')).map((s) => (s.code ? standardName(s.framework, s.code) : (s.title || s.framework))).filter(Boolean))];
+  // (it-trial review, 2026-12-29) a lesson that only prepares for a line says so, instead of an empty cell
+  const prepOnly = (l) => { const t = [...new Set(l.standards.filter((s) => s.rel === 'prepares').map((s) => (s.code ? standardName(s.framework, s.code) : (s.title || s.framework))).filter(Boolean))]; return t.length && ui.standardPrepares ? ui.standardPrepares + ': ' + t.slice(0, 2).join(', ') : ''; };
   // a PRESCHOOL THEME week (Stage D-4): its four daily blocks by strand, with each block's line of the observation checklist
   const theme = unit.subject === 'theme';
   const glance = theme
     ? unit.lessons.map((l) => '<tr><td class="n">' + l.n + '</td><td><b>' + esc(l.title) + '</b><br><span class="strand">' + esc(ui['strand_' + l.strand] || '') + '</span></td><td>' + esc(l.paper.map((p) => p.title).join(', ')) + '</td><td class="s">' + esc(l.check || '') + '</td></tr>').join('')
-    : unit.lessons.map((l) => '<tr><td class="n">' + l.n + '</td><td><b>' + esc(l.title) + '</b></td><td>' + esc(l.led ? ui.guideNoPage : l.paper.map((p) => p.title).join(', ')) + '</td><td class="s' + (l.standards.some((x) => x.rel === 'teaches' && x.code) ? '' : ' w') + '">' + esc(std(l).join(', ')) + '</td></tr>').join('');
+    : unit.lessons.map((l) => '<tr><td class="n">' + l.n + '</td><td><b>' + esc(l.title) + '</b></td><td>' + esc(l.led ? ui.guideNoPage : l.paper.map((p) => p.title).join(', ')) + '</td><td class="s' + (l.standards.some((x) => x.rel === 'teaches' && x.code) ? '' : ' w') + '">' + esc(std(l).join(', ') || prepOnly(l)) + '</td></tr>').join('');
   // a planned school year (pacing.js): the lessons that count, the place of the others, the days at the end (as UnitPage.tsx)
   const counted = unit.lessons.filter((l) => !l.extra && !l.start).length, extra = unit.lessons.length - counted;
   const place = (l) => { const pair = unit.lessons.find((x) => x.withLesson === l.n); return l.extra ? ui.lessonExtra : l.start ? l.start : l.withLesson ? fill(ui.lessonWith, { n: l.withLesson }) : pair ? fill(ui.lessonHasWith, { n: l.days, with: pair.n }) : ''; };

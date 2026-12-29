@@ -1,5 +1,5 @@
 {
- "$comment": "languages whose substitute lessons take a copy that no lesson of the year hands out (assemble.js, 2026-12-22); years = one school year and subject of a language, \"fr 2 literacy\"; own = one school year and subject of a language that never takes a copy or screen page of a lesson of the same school year (fr-last, 2026-12-23); exit = languages whose substitute lessons never hand out the exit sheet of a lesson of the same class (sv-fr-defects-3, 2026-12-23)",
+ "$comment": "languages whose substitute lessons take a copy that no lesson of the year hands out (assemble.js, 2026-12-22); years = one school year and subject of a language, \"fr 2 literacy\"; own = one school year and subject of a language that never takes a copy or screen page of a lesson of the same school year (fr-last, 2026-12-23); exit = languages whose substitute lessons never hand out the exit sheet of a lesson of the same class (sv-fr-defects-3, 2026-12-23); beside = units outside the year plan, written after the substitute lessons of their class: their sheets do not take a copy from a lesson that is live (da-units-math-23, 2026-12-29)",
  "locales": [
   "no",
   "nl",
@@ -53,7 +53,14 @@
   "fr 3 science",
   "fr 3 social"
  ],
+ "beside": [
+  "dak-taenk-kig-og-find",
+  "da1-taenk-gaader",
+  "da2-taenk-proev-dig-frem"
+ ],
  "own": [
+  "da 3 math",
+  "da 2 math",
   "da 1 math",
   "da K math",
   "da 3 literacy",

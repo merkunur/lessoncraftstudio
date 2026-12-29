@@ -1061,6 +1061,7 @@
     },
     {
      "point": "3:investigation",
+     "id": "registro-de-experimento-o-que-aconteceu",
      "needs": "pt-literacy-3",
      "title": "Registro de experimento: o que aconteceu?",
      "line": "EF02LP22 EF02LP24 EF02LP25 EF12LP17"

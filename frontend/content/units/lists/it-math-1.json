@@ -84,6 +84,7 @@
    "points": [
     {
      "point": "K:number-bonds-k",
+     "id": "scompongo-il-5-e-il-6",
      "types": [
       "K-273",
       "K-414"
@@ -93,6 +94,7 @@
     },
     {
      "point": "K:number-bonds-k",
+     "id": "scompongo-il-7-e-l-8",
      "types": [
       "K-415",
       "K-416"
@@ -102,6 +104,7 @@
     },
     {
      "point": "K:number-bonds-k",
+     "id": "il-9-trovo-tutti-i-modi",
      "types": [
       "K-417",
       "K-638"
@@ -166,6 +169,7 @@
     },
     {
      "point": "1:count-on-back-hops",
+     "id": "salti-avanti-e-salti-indietro-sulla",
      "types": [
       "G1-118",
       "G1-119"
@@ -175,6 +179,7 @@
     },
     {
      "point": "1:add-within-10-models",
+     "id": "lo-zero-nelle-operazioni",
      "types": [
       "G1-673"
      ],
@@ -238,6 +243,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "aggiungo-o-tolgo-decido-io",
      "types": [
       "G1-238",
       "G1-239"
@@ -336,6 +342,7 @@
    "points": [
     {
      "point": "2:bundle-ten-ones",
+     "id": "dieci-unita-fanno-una-decina",
      "types": [
       "G2-206"
      ],
@@ -367,6 +374,7 @@
     },
     {
      "point": "1:number-line-placement",
+     "id": "la-linea-dei-numeri-fino-a",
      "types": [
       "G1-275"
      ],
@@ -392,6 +400,7 @@
     },
     {
      "point": "1:ordinal-numbers",
+     "id": "in-fila-quanti-sono-davanti-a",
      "types": [
       "G1-905"
      ],
@@ -421,6 +430,7 @@
     },
     {
      "point": "1:shape-attributes",
+     "id": "scrivo-i-nomi-triangolo-quadrato-rettangolo",
      "types": [
       "G1-382"
      ],
@@ -462,6 +472,7 @@
     },
     {
      "point": "2:symmetry-complete",
+     "id": "l-altra-meta-disegno-la-figura",
      "types": [
       "G1-432"
      ],
@@ -499,6 +510,7 @@
     },
     {
      "point": "1:fluency-within-20",
+     "id": "prima-arrivo-a-10-poi-vado",
      "types": [
       "G1-439"
      ],
@@ -507,6 +519,7 @@
     },
     {
      "point": "1:fluency-within-20",
+     "id": "come-calcoli-7-8-confronto-le",
      "types": [
       "G1-674"
      ],
@@ -515,6 +528,7 @@
     },
     {
      "point": "1:fact-families",
+     "id": "scambio-gli-addendi-3-9-e",
      "types": [
       "G1-562"
      ],
@@ -532,6 +546,7 @@
     },
     {
      "point": "1:fluency-within-20",
+     "id": "mi-alleno-addizioni-entro-il-20",
      "types": [
       "G1-216",
       "G1-561"
@@ -553,6 +568,7 @@
    "points": [
     {
      "point": "1:fluency-within-20",
+     "id": "tolgo-passando-dal-10",
      "types": [
       "G1-556"
      ],
@@ -561,6 +577,7 @@
     },
     {
      "point": "1:fact-families",
+     "id": "penso-all-addizione-per-sottrarre",
      "types": [
       "G1-566"
      ],
@@ -569,6 +586,7 @@
     },
     {
      "point": "1:count-on-back-hops",
+     "id": "la-differenza-conto-in-avanti-da",
      "types": [
       "G1-677"
      ],
@@ -577,6 +595,7 @@
     },
     {
      "point": "1:doubles-halves",
+     "id": "la-meta-12-diviso-in-due",
      "types": [
       "G1-288",
       "G1-297"
@@ -586,6 +605,7 @@
     },
     {
      "point": "1:fact-families",
+     "id": "famiglie-di-operazioni-fino-a-20",
      "types": [
       "G1-220",
       "G1-222"
@@ -603,6 +623,7 @@
     },
     {
      "point": "1:missing-number-equations",
+     "id": "trovo-il-numero-che-manca-fino",
      "types": [
       "G1-215"
      ],
@@ -611,6 +632,7 @@
     },
     {
      "point": "1:fluency-within-20",
+     "id": "mi-alleno-sottrazioni-entro-il-20",
      "types": [
       "G1-217",
       "G1-428"
@@ -632,6 +654,7 @@
    "points": [
     {
      "point": "1:word-problems",
+     "id": "quale-parte-manca",
      "types": [
       "G1-567"
      ],
@@ -640,6 +663,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "che-cosa-e-successo-quanti-erano",
      "types": [
       "G1-568",
       "G1-569"
@@ -649,6 +673,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "quanti-in-piu-problemi-di-confronto",
      "types": [
       "G1-511"
      ],
@@ -665,6 +690,7 @@
     },
     {
      "point": "1:word-problems",
+     "id": "scrivo-la-domanda-disegno-e-rispondo",
      "types": [
       "G1-571",
       "G1-572"
@@ -674,6 +700,7 @@
     },
     {
      "point": "1:add-three-addends",
+     "id": "problemi-con-tre-numeri",
      "types": [
       "G1-570"
      ],
@@ -718,6 +745,7 @@
     },
     {
      "point": "1:measure-length-units",
+     "id": "misuro-senza-spazi-e-senza-sovrapposizioni",
      "types": [
       "G1-139",
       "G1-574"
@@ -727,6 +755,7 @@
     },
     {
      "point": "1:measure-length-units",
+     "id": "il-righello-centimetri",
      "types": [
       "G1-910"
      ],
@@ -772,6 +801,7 @@
     },
     {
      "point": "1:days-months-seasons",
+     "id": "i-dodici-mesi-dell-anno",
      "types": [
       "G1-320",
       "G1-321"
@@ -797,6 +827,7 @@
     },
     {
      "point": "1:time-read",
+     "id": "e-mezza-la-lancetta-corta-sta",
      "types": [
       "G1-149",
       "G1-150"
@@ -815,6 +846,7 @@
     },
     {
      "point": "1:time-read",
+     "id": "l-ora-in-parole",
      "types": [
       "G1-477"
      ],
@@ -823,6 +855,7 @@
     },
     {
      "point": "1:time-read",
+     "id": "che-ora-e-quando",
      "types": [
       "G1-913"
      ],
@@ -860,6 +893,7 @@
     },
     {
      "point": "1:coins",
+     "id": "quale-portafoglio-vale-di-piu",
      "types": [
       "G1-921"
      ],
@@ -868,6 +902,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "al-mercatino-compro-e-calcolo-il",
      "types": [
       "G1-671"
      ],
@@ -897,6 +932,7 @@
     },
     {
      "point": "1:tens-and-ones",
+     "id": "conto-per-decine-10-20-30",
      "types": [
       "G1-563",
       "G1-904"
@@ -906,6 +942,7 @@
     },
     {
      "point": "1:tens-and-ones",
+     "id": "decine-e-unita",
      "types": [
       "G1-120",
       "G1-121"
@@ -915,6 +952,7 @@
     },
     {
      "point": "1:number-words",
+     "id": "venti-trenta-quaranta-i-numeri-in",
      "types": [
       "G1-224",
       "G1-226"
@@ -942,6 +980,7 @@
     },
     {
      "point": "1:compare-order-two-digit",
+     "id": "qual-e-il-numero-maggiore",
      "types": [
       "G1-137",
       "G1-135"
@@ -972,6 +1011,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "aggiungo-e-tolgo-unita",
      "types": [
       "G1-559"
      ],
@@ -988,6 +1028,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "aggiungo-9-piu-10-meno-1",
      "types": [
       "G1-906"
      ],
@@ -996,6 +1037,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "tolgo-da-una-decina-intera-50",
      "types": [
       "G1-907"
      ],
@@ -1016,6 +1058,7 @@
    "points": [
     {
      "point": "2:bar-graphs",
+     "id": "il-grafico-della-nostra-classe",
      "types": [
       "G1-481"
      ],
@@ -1024,6 +1067,7 @@
     },
     {
      "point": "1:picture-graphs-sort-count",
+     "id": "conto-disegno-il-grafico-confronto",
      "types": [
       "G1-142",
       "G1-482"
@@ -1041,6 +1085,7 @@
     },
     {
      "point": "2:chance-certain-possible",
+     "id": "certo-possibile-impossibile",
      "types": [
       "G2-507"
      ],

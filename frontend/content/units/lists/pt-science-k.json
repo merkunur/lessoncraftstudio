@@ -24,6 +24,7 @@
     },
     {
      "point": "K:human-body",
+     "id": "meu-rosto-e-as-partes-que",
      "types": [
       "K-344",
       "K-363"
@@ -269,6 +270,7 @@
     },
     {
      "point": "K:weather-temperature",
+     "id": "quente-morno-ou-frio",
      "types": [
       "K-211",
       "K-365"

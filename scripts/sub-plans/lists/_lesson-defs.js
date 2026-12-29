@@ -24,7 +24,7 @@ const packs = [], problems = [];
 for (const grade of Object.keys(GRADES)) for (const subject of Object.keys(SUBJECTS)) {
   const L = (LESSONS[grade] || {})[subject];
   if (!L) continue;
-  if (!unitsFile.plans.some((p) => p.id === 'plan-' + grade.toLowerCase() + '-' + subject)) { problems.push(grade + ' ' + subject + ': no plan in units.' + loc + '.json'); continue; }
+  if (!unitsFile.plans.some((p) => p.id === 'plan-' + grade.toLowerCase() + '-' + subject) && !(cfg.beforePlan && cfg.beforePlan(grade, subject))) { problems.push(grade + ' ' + subject + ': no plan in units.' + loc + '.json'); continue; }
   for (const [position, P] of Object.entries(POSITIONS)) {
     if (!L[position]) { problems.push(grade + ' ' + subject + ': no lesson for ' + position); continue; }
     const S = SUBJECTS[subject], G = GRADES[grade], blocks = L[position];

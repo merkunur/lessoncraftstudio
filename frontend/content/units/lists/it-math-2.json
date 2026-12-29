@@ -13,6 +13,7 @@
    "points": [
     {
      "point": "1:fluency-within-20",
+     "id": "me-lo-ricordo-ancora-calcolo-fino",
      "types": [
       "G1-208"
      ],
@@ -21,6 +22,7 @@
     },
     {
      "point": "1:doubles-halves",
+     "id": "il-doppio-e-la-meta-fino",
      "types": [
       "G1-271",
       "G1-451"
@@ -38,6 +40,7 @@
     },
     {
      "point": "1:number-words",
+     "id": "numeri-in-parole-ventotto-trentatre",
      "types": [
       "G1-210",
       "G1-225"
@@ -47,6 +50,7 @@
     },
     {
      "point": "1:number-of-the-day",
+     "id": "il-numero-del-giorno-fino-a",
      "types": [
       "G1-257"
      ],
@@ -110,6 +114,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "passo-la-decina-38-5",
      "types": [
       "G1-557"
      ],
@@ -118,6 +123,7 @@
     },
     {
      "point": "1:open-number-line",
+     "id": "addizioni-a-salti-sulla-linea-vuota",
      "types": [
       "G2-500"
      ],
@@ -126,6 +132,7 @@
     },
     {
      "point": "1:open-number-line",
+     "id": "sottrazioni-a-salti-sulla-linea-vuota",
      "types": [
       "G2-501"
      ],
@@ -134,6 +141,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "decine-con-decine-unita-con-unita",
      "types": [
       "G2-504"
      ],
@@ -150,6 +158,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "mi-alleno-calcolo-a-mente-fino",
      "types": [
       "G1-446"
      ],
@@ -195,6 +204,7 @@
     },
     {
      "point": "2:column-method",
+     "id": "addizioni-in-colonna-con-il-riporto",
      "types": [
       "G2-255"
      ],
@@ -212,6 +222,7 @@
     },
     {
      "point": "2:column-method",
+     "id": "sottrazioni-in-colonna-con-il-prestito",
      "types": [
       "G2-256"
      ],
@@ -220,6 +231,7 @@
     },
     {
      "point": "2:column-method",
+     "id": "tre-e-quattro-addendi-in-colonna",
      "types": [
       "G2-514"
      ],
@@ -248,6 +260,7 @@
     },
     {
      "point": "2:two-step-word-problems",
+     "id": "disegno-il-problema-con-le-barre",
      "types": [
       "G2-509"
      ],
@@ -256,6 +269,7 @@
     },
     {
      "point": "2:two-step-word-problems",
+     "id": "quanti-erano-all-inizio",
      "types": [
       "G2-510"
      ],
@@ -264,6 +278,7 @@
     },
     {
      "point": "2:two-step-word-problems",
+     "id": "quanti-in-piu-quanti-in-meno",
      "types": [
       "G2-512"
      ],
@@ -272,6 +287,7 @@
     },
     {
      "point": "2:two-step-word-problems",
+     "id": "problemi-con-due-operazioni",
      "types": [
       "G2-511",
       "G2-489"
@@ -449,6 +465,7 @@
     },
     {
      "point": "2:equal-groups-times",
+     "id": "dall-addizione-alla-moltiplicazione-il-segno",
      "types": [
       "G2-210"
      ],
@@ -466,6 +483,7 @@
     },
     {
      "point": "2:arrays",
+     "id": "quanti-quadrati-uso-la-moltiplicazione",
      "types": [
       "G2-515"
      ],
@@ -474,6 +492,7 @@
     },
     {
      "point": "3:commutative",
+     "id": "giro-lo-schieramento-3-5-e",
      "types": [
       "G3-314"
      ],
@@ -510,6 +529,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "la-tabellina-del-2",
      "types": [
       "G3-364"
      ],
@@ -518,6 +538,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "la-tabellina-del-10-e-quella",
      "types": [
       "G3-366",
       "G3-365"
@@ -536,6 +557,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "la-tabellina-del-3",
      "types": [
       "G3-367"
      ],
@@ -544,6 +566,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "la-tabellina-del-4",
      "types": [
       "G3-368"
      ],
@@ -580,6 +603,7 @@
     },
     {
      "point": "2:share-and-group",
+     "id": "raggruppo-quanti-gruppi-vengono",
      "types": [
       "G2-217"
      ],
@@ -596,6 +620,7 @@
     },
     {
      "point": "3:mult-div-relationship",
+     "id": "moltiplicazione-e-divisione-sono-legate",
      "types": [
       "G3-311"
      ],
@@ -663,6 +688,7 @@
     },
     {
      "point": "2:mass-grams",
+     "id": "il-peso-in-grammi",
      "types": [
       "G2-261"
      ],
@@ -700,6 +726,7 @@
    "points": [
     {
      "point": "1:time-set-hands",
+     "id": "disegno-le-lancette-i-quarti-d",
      "types": [
       "G1-235"
      ],
@@ -716,6 +743,7 @@
     },
     {
      "point": "1:time-set-hands",
+     "id": "di-cinque-in-cinque-minuti",
      "types": [
       "G1-236"
      ],
@@ -724,6 +752,7 @@
     },
     {
      "point": "2:time-5-min-quarter",
+     "id": "che-ora-e",
      "types": [
       "G2-249"
      ],
@@ -741,6 +770,7 @@
     },
     {
      "point": "2:calendar",
+     "id": "trovo-la-data-e-conto-i",
      "types": [
       "G2-312",
       "G2-296"
@@ -750,6 +780,7 @@
     },
     {
      "point": "3:elapsed-duration",
+     "id": "quanto-dura-dall-inizio-alla-fine",
      "types": [
       "G2-633"
      ],
@@ -779,6 +810,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "il-borsellino-euro-e-centesimi",
      "types": [
       "G2-162"
      ],
@@ -795,6 +827,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "quanto-resto-bastano-i-soldi",
      "types": [
       "G2-293",
       "G2-294"
@@ -804,6 +837,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "pago-con-le-banconote-e-controllo",
      "types": [
       "G2-631"
      ],
@@ -856,6 +890,7 @@
     },
     {
      "point": "2:expanded-form-digit-value",
+     "id": "quanto-vale-questa-cifra",
      "types": [
       "G2-225"
      ],
@@ -909,6 +944,7 @@
     },
     {
      "point": "1:map-key",
+     "id": "correggo-il-programma-di-frecce",
      "types": [
       "G2-505"
      ],

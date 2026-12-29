@@ -31,6 +31,7 @@
     },
     {
      "point": "2:hundreds-chart-moves",
+     "id": "quantos-saltos-ha-de-34-a",
      "types": [
       "G2-323"
      ],
@@ -39,6 +40,7 @@
     },
     {
      "point": "1:compare-order-two-digit",
+     "id": "os-sinais-e-qual-e-maior",
      "types": [
       "G1-137",
       "G1-114"
@@ -95,6 +97,7 @@
     },
     {
      "point": "2:calendar",
+     "id": "a-agenda-da-nossa-turma",
      "types": [
       "G1-086"
      ],
@@ -103,6 +106,7 @@
     },
     {
      "point": "2:calendar",
+     "id": "um-mes-cheio-de-compromissos",
      "types": [
       "G2-297"
      ],
@@ -137,6 +141,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "somo-passando-pela-dezena-28-5",
      "types": [
       "G1-557"
      ],
@@ -145,6 +150,7 @@
     },
     {
      "point": "1:mental-math-to-100",
+     "id": "somo-dezenas-e-unidades-34-25",
      "types": [
       "G2-504"
      ],
@@ -153,6 +159,7 @@
     },
     {
      "point": "1:open-number-line",
+     "id": "somo-e-subtraio-na-reta-vazia",
      "types": [
       "G2-500",
       "G2-501"
@@ -206,6 +213,7 @@
     },
     {
      "point": "2:two-step-word-problems",
+     "id": "quantos-havia-no-comeco",
      "types": [
       "G2-510"
      ],
@@ -222,6 +230,7 @@
     },
     {
      "point": "2:two-step-word-problems",
+     "id": "quem-tem-mais-quantos-a-mais",
      "types": [
       "G2-512"
      ],
@@ -230,6 +239,7 @@
     },
     {
      "point": "2:two-step-word-problems",
+     "id": "desenho-uma-barra-para-entender",
      "types": [
       "G2-509"
      ],
@@ -246,6 +256,7 @@
     },
     {
      "point": "2:two-step-word-problems",
+     "id": "problemas-de-duas-etapas",
      "types": [
       "G2-489",
       "G2-511"
@@ -319,6 +330,7 @@
     },
     {
      "point": "2:read-build-3-digit",
+     "id": "leio-os-blocos-e-escrevo-o",
      "types": [
       "G2-222",
       "G2-227",
@@ -337,6 +349,7 @@
     },
     {
      "point": "2:expanded-form-digit-value",
+     "id": "quanto-vale-o-4-neste-numero",
      "types": [
       "G2-225"
      ],
@@ -345,6 +358,7 @@
     },
     {
      "point": "2:expanded-form-digit-value",
+     "id": "componho-e-decomponho-134-100-30",
      "types": [
       "G2-401"
      ],
@@ -353,6 +367,7 @@
     },
     {
      "point": "2:expanded-form-digit-value",
+     "id": "de-101-a-999-por-extenso",
      "types": [
       "G2-491"
      ],
@@ -412,6 +427,7 @@
     },
     {
      "point": "2:compare-order-3-digit",
+     "id": "qual-ordem-decide",
      "types": [
       "G2-399"
      ],
@@ -420,6 +436,7 @@
     },
     {
      "point": "2:compare-order-3-digit",
+     "id": "ordeno-numeros-e-formo-o-maior",
      "types": [
       "G2-220",
       "G2-398"
@@ -429,6 +446,7 @@
     },
     {
      "point": "2:expanded-form-digit-value",
+     "id": "quem-sou-eu-charadas-com-numeros",
      "types": [
       "G2-405"
      ],
@@ -498,6 +516,7 @@
     },
     {
      "point": "1:tangram-compose",
+     "id": "que-figura-da-para-montar-com",
      "types": [
       "G1-489"
      ],
@@ -550,6 +569,7 @@
     },
     {
      "point": "3:column-regrouping",
+     "id": "pratico-a-adicao-com-vai-um",
      "types": [
       "G3-359"
      ],
@@ -558,6 +578,7 @@
     },
     {
      "point": "2:column-method",
+     "id": "tres-numeros-numa-conta-armada",
      "types": [
       "G2-514"
      ],
@@ -594,6 +615,7 @@
     },
     {
      "point": "2:column-method",
+     "id": "armo-a-subtracao",
      "types": [
       "G2-256"
      ],
@@ -602,6 +624,7 @@
     },
     {
      "point": "2:subtract-with-blocks",
+     "id": "da-para-tirar-troco-uma-dezena",
      "types": [
       "G2-513"
      ],
@@ -610,6 +633,7 @@
     },
     {
      "point": "3:column-regrouping",
+     "id": "subtracao-com-troca",
      "types": [
       "G3-360"
      ],
@@ -647,6 +671,7 @@
     },
     {
      "point": "2:equal-groups-times",
+     "id": "da-adicao-de-parcelas-iguais-ao",
      "types": [
       "G2-210",
       "G2-213"
@@ -673,6 +698,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "a-tabuada-do-2-e-a",
      "types": [
       "G3-364",
       "G3-365"
@@ -682,6 +708,7 @@
     },
     {
      "point": "3:times-tables",
+     "id": "a-tabuada-do-3-e-a",
      "types": [
       "G3-367",
       "G3-368"
@@ -711,6 +738,7 @@
    "points": [
     {
      "point": "1:doubles-halves",
+     "id": "o-dobro-e-a-metade",
      "types": [
       "G1-270",
       "G1-247"
@@ -720,6 +748,7 @@
     },
     {
      "point": "1:doubles-halves",
+     "id": "dobro-e-metade-so-com-numeros",
      "types": [
       "G1-298",
       "G1-299"
@@ -738,6 +767,7 @@
     },
     {
      "point": "2:share-and-group",
+     "id": "quantos-grupos-da-para-fazer",
      "types": [
       "G2-217"
      ],
@@ -788,6 +818,7 @@
     },
     {
      "point": "2:measure-with-ruler",
+     "id": "o-milimetro-os-risquinhos-da-regua",
      "types": [
       "G3-638"
      ],
@@ -839,6 +870,7 @@
     },
     {
      "point": "2:mass-grams",
+     "id": "o-grama-coisas-leves-na-balanca",
      "types": [
       "G2-161"
      ],
@@ -847,6 +879,7 @@
     },
     {
      "point": "2:mass-grams",
+     "id": "leio-a-balanca-em-gramas",
      "types": [
       "G2-261"
      ],
@@ -864,6 +897,7 @@
     },
     {
      "point": "2:mass-grams",
+     "id": "jarra-e-balanca-qual-e-a",
      "types": [
       "G2-252"
      ],
@@ -898,6 +932,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "o-menor-numero-de-moedas",
      "types": [
       "G2-471"
      ],
@@ -906,6 +941,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "somo-os-precos-e-confiro-o",
      "types": [
       "G2-291",
       "G2-293"
@@ -915,6 +951,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "o-dinheiro-da-quanto-mais-caro",
      "types": [
       "G2-294",
       "G2-295"
@@ -924,6 +961,7 @@
     },
     {
      "point": "2:shopping-money",
+     "id": "qual-cedula-basta-cedulas-de-2",
      "types": [
       "G2-631"
      ],
@@ -977,6 +1015,7 @@
     },
     {
      "point": "2:what-the-graph-tells",
+     "id": "pesquiso-organizo-conto-o-que-descobri",
      "types": [
       "G2-971"
      ],

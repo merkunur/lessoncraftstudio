@@ -81,6 +81,7 @@
     },
     {
      "point": "1:feel-nature",
+     "id": "mi-cuaderno-de-naturaleza-veo-y",
      "types": [
       "G2-081"
      ],
@@ -133,6 +134,7 @@
     },
     {
      "point": "K:many-kinds-of-families",
+     "id": "familias-distintas-el-mismo-carino",
      "types": [
       "G1-093"
      ],
@@ -329,6 +331,7 @@
    "points": [
     {
      "point": "1:flag-and-national-symbols",
+     "id": "los-tres-simbolos-patrios",
      "types": [
       "G2-083"
      ],

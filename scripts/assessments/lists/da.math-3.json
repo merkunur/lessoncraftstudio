@@ -1,3 +1,1914 @@
 {
- "$comment": "Rulings of the lane math-3, Danish (kinds: lists/en.json, lists/fi.math-3.json). Only this lane's team writes here."
+ "$comment": "What the tjek and evalueringer of 3. klasse in matematik take (batch da-units-math-23, 2026-12-29). Laid over lists/da.json by build-checks.js. Written by drafts/checks.build.js of the batch.",
+ "pickCards": {
+  "da3-mat-tal-1000|G3-282": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*det\\?)(?=.*60\\s*tiere\\s*er).*→\\s*600$",
+    "^(?=.*Hvor\\s*mange\\s*tiere\\s*er\\s*det\\?)(?=.*800\\s*er).*→\\s*80$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*det\\?)(?=.*70\\s*tiere\\s*er).*→\\s*700$",
+    "^(?=.*Hvor\\s*mange\\s*tiere\\s*er\\s*det\\?)(?=.*900\\s*er).*→\\s*90$"
+   ]
+  },
+  "da3-mat-tal-1000|G3-283": {
+   "A": [
+    "^(?=.*Skriv\\s*tallet\\s*fire\\s*hundrede\\s*og\\s*seksogtres\\.).*→\\s*466$",
+    "^(?=.*Saml\\s*tallet\\.)(?=.*700\\s*\\+\\s*20\\s*\\+\\s*9\\s*=).*→\\s*729$"
+   ],
+   "B": [
+    "^(?=.*Skriv\\s*tallet\\s*fem\\s*hundrede\\s*og\\s*treoghalvtreds\\.).*→\\s*553$",
+    "^(?=.*Saml\\s*tallet\\.)(?=.*800\\s*\\+\\s*40\\s*\\+\\s*6\\s*=).*→\\s*846$"
+   ]
+  },
+  "da3-mat-tal-1000|G3-633": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*340\\s*\\+\\s*200\\s*=).*→\\s*540$",
+    "^(?=.*Regn\\.)(?=.*680\\s*−\\s*50\\s*=).*→\\s*630$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*320\\s*\\+\\s*300\\s*=).*→\\s*620$",
+    "^(?=.*Regn\\.)(?=.*790\\s*−\\s*60\\s*=).*→\\s*730$"
+   ]
+  },
+  "da3-mat-tal-1000|G2-221": {
+   "A": [
+    "^(?=.*Afrund\\s*til\\s*nærmeste\\s*tier\\.)(?=.*67\\s*bliver\\s*til).*→\\s*70$",
+    "^(?=.*Afrund\\s*til\\s*nærmeste\\s*tier\\.)(?=.*34\\s*bliver\\s*til).*→\\s*30$"
+   ],
+   "B": [
+    "^(?=.*Afrund\\s*til\\s*nærmeste\\s*tier\\.)(?=.*58\\s*bliver\\s*til).*→\\s*60$",
+    "^(?=.*Afrund\\s*til\\s*nærmeste\\s*tier\\.)(?=.*41\\s*bliver\\s*til).*→\\s*40$"
+   ]
+  },
+  "da3-mat-tal-1000|G3-388": {
+   "A": [
+    "^(?=.*Afrund\\s*til\\s*nærmeste\\s*hundrede\\.)(?=.*370\\s*bliver\\s*til).*→\\s*400$",
+    "^(?=.*Afrund\\s*til\\s*nærmeste\\s*hundrede\\.)(?=.*520\\s*bliver\\s*til).*→\\s*500$"
+   ],
+   "B": [
+    "^(?=.*Afrund\\s*til\\s*nærmeste\\s*hundrede\\.)(?=.*380\\s*bliver\\s*til).*→\\s*400$",
+    "^(?=.*Afrund\\s*til\\s*nærmeste\\s*hundrede\\.)(?=.*610\\s*bliver\\s*til).*→\\s*600$"
+   ]
+  },
+  "da3-mat-plus-1000|G3-649": {
+   "A": [
+    "^(?=.*Hvad\\s*mangler\\s*i\\s*346\\s*\\+\\s*233\\?)(?=.*500\\s*\\+\\s*70\\s*\\+).*→\\s*9$",
+    "^(?=.*Hvad\\s*mangler\\s*i\\s*425\\s*\\+\\s*264\\?)(?=.*600\\s*\\+).*→\\s*80$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*mangler\\s*i\\s*253\\s*\\+\\s*324\\?)(?=.*500\\s*\\+\\s*70\\s*\\+).*→\\s*7$",
+    "^(?=.*Hvad\\s*mangler\\s*i\\s*512\\s*\\+\\s*276\\?)(?=.*700\\s*\\+).*→\\s*80$"
+   ]
+  },
+  "da3-mat-plus-1000|G3-359": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*47\\s*\\+\\s*35\\?).*→\\s*82$",
+    "^(?=.*Hvad\\s*er\\s*68\\s*\\+\\s*24\\?).*→\\s*92$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*29\\s*\\+\\s*43\\?).*→\\s*72$",
+    "^(?=.*Hvad\\s*er\\s*56\\s*\\+\\s*38\\?).*→\\s*94$"
+   ]
+  },
+  "da3-mat-plus-1000|G3-361": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*367\\s*\\+\\s*218\\?).*→\\s*585$",
+    "^(?=.*Hvad\\s*er\\s*284\\s*\\+\\s*453\\?).*→\\s*737$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*439\\s*\\+\\s*246\\?).*→\\s*685$",
+    "^(?=.*Hvad\\s*er\\s*462\\s*\\+\\s*365\\?).*→\\s*827$"
+   ]
+  },
+  "da3-mat-plus-1000|G3-291": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*galt\\?)(?=.*48\\s*\\+\\s*27\\s*=\\s*65).*→\\s*Menten\\s*blev\\s*glemt\\.$",
+    "^(?=.*Hvad\\s*er\\s*galt\\?)(?=.*63\\s*\\+\\s*25\\s*=\\s*38).*→\\s*Der\\s*blev\\s*regnet\\s*minus\\.$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*galt\\?)(?=.*57\\s*\\+\\s*36\\s*=\\s*83).*→\\s*Menten\\s*blev\\s*glemt\\.$",
+    "^(?=.*Hvad\\s*er\\s*galt\\?)(?=.*74\\s*\\+\\s*22\\s*=\\s*52).*→\\s*Der\\s*blev\\s*regnet\\s*minus\\.$"
+   ]
+  },
+  "da3-mat-plus-1000|G3-389": {
+   "A": [
+    "^(?=.*Lav\\s*et\\s*overslag\\.)(?=.*289\\s*\\+\\s*412\\s*er\\s*cirka).*→\\s*700$",
+    "^(?=.*Lav\\s*et\\s*overslag\\.)(?=.*198\\s*\\+\\s*307\\s*er\\s*cirka).*→\\s*500$"
+   ],
+   "B": [
+    "^(?=.*Lav\\s*et\\s*overslag\\.)(?=.*492\\s*\\+\\s*206\\s*er\\s*cirka).*→\\s*700$",
+    "^(?=.*Lav\\s*et\\s*overslag\\.)(?=.*315\\s*\\+\\s*288\\s*er\\s*cirka).*→\\s*600$"
+   ]
+  },
+  "da3-mat-minus-1000|G2-256": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*72\\s*−\\s*38\\?).*→\\s*34$",
+    "^(?=.*Hvad\\s*er\\s*83\\s*−\\s*46\\?).*→\\s*37$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*64\\s*−\\s*27\\?).*→\\s*37$",
+    "^(?=.*Hvad\\s*er\\s*91\\s*−\\s*55\\?).*→\\s*36$"
+   ]
+  },
+  "da3-mat-minus-1000|G2-502": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*681\\s*−\\s*354\\?).*→\\s*327$",
+    "^(?=.*Hvad\\s*er\\s*748\\s*−\\s*365\\?).*→\\s*383$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*563\\s*−\\s*238\\?).*→\\s*325$",
+    "^(?=.*Hvad\\s*er\\s*836\\s*−\\s*472\\?).*→\\s*364$"
+   ]
+  },
+  "da3-mat-minus-1000|G3-362": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*504\\s*−\\s*239\\?).*→\\s*265$",
+    "^(?=.*Hvad\\s*er\\s*602\\s*−\\s*257\\?).*→\\s*345$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*403\\s*−\\s*168\\?).*→\\s*235$",
+    "^(?=.*Hvad\\s*er\\s*706\\s*−\\s*348\\?).*→\\s*358$"
+   ]
+  },
+  "da3-mat-minus-1000|G3-292": {
+   "A": [
+    "^(?=.*Hvordan\\s*tjekker\\s*du\\s*74\\s*−\\s*28\\s*=\\s*46\\?).*→\\s*46\\s*\\+\\s*28$",
+    "^(?=.*Hvordan\\s*tjekker\\s*du\\s*91\\s*−\\s*35\\s*=\\s*56\\?).*→\\s*56\\s*\\+\\s*35$"
+   ],
+   "B": [
+    "^(?=.*Hvordan\\s*tjekker\\s*du\\s*83\\s*−\\s*47\\s*=\\s*36\\?).*→\\s*36\\s*\\+\\s*47$",
+    "^(?=.*Hvordan\\s*tjekker\\s*du\\s*62\\s*−\\s*19\\s*=\\s*43\\?).*→\\s*43\\s*\\+\\s*19$"
+   ]
+  },
+  "da3-mat-minus-1000|G3-485": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*billetter\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*er\\s*350\\s*billetter\\.\\s*Om\\s*lørdagen\\s*bliver\\s*der\\s*solgt\\s*120,\\s*og\\s*om\\s*søndagen\\s*80\\.).*→\\s*150$",
+    "^(?=.*Hvor\\s*mange\\s*sider\\s*mangler\\s*hun\\?)(?=.*En\\s*bog\\s*har\\s*240\\s*sider\\.\\s*Eva\\s*læser\\s*60\\s*sider\\s*i\\s*januar\\s*og\\s*90\\s*sider\\s*i\\s*februar\\.).*→\\s*90$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*pladser\\s*er\\s*tomme\\?)(?=.*Der\\s*er\\s*420\\s*pladser\\s*i\\s*salen\\.\\s*150\\s*voksne\\s*og\\s*200\\s*børn\\s*sætter\\s*sig\\.).*→\\s*70$",
+    "^(?=.*Hvor\\s*mange\\s*æbler\\s*er\\s*der\\s*tilbage\\?)(?=.*Skolen\\s*har\\s*280\\s*æbler\\.\\s*110\\s*bliver\\s*spist\\s*mandag\\s*og\\s*90\\s*tirsdag\\.).*→\\s*80$"
+   ]
+  },
+  "da3-mat-tabeller-2-5|G3-308": {
+   "A": [
+    "^(?=.*Lav\\s*6\\s*hop\\s*på\\s*3\\.\\s*Hvor\\s*lander\\s*du\\?).*→\\s*18$",
+    "^(?=.*Lav\\s*3\\s*hop\\s*på\\s*5\\.\\s*Hvor\\s*lander\\s*du\\?).*→\\s*15$"
+   ],
+   "B": [
+    "^(?=.*Lav\\s*5\\s*hop\\s*på\\s*4\\.\\s*Hvor\\s*lander\\s*du\\?).*→\\s*20$",
+    "^(?=.*Lav\\s*4\\s*hop\\s*på\\s*3\\.\\s*Hvor\\s*lander\\s*du\\?).*→\\s*12$"
+   ]
+  },
+  "da3-mat-tabeller-2-5|G3-364": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*7\\s*·\\s*2\\s*=).*→\\s*14$",
+    "^(?=.*Regn\\.)(?=.*9\\s*·\\s*2\\s*=).*→\\s*18$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*6\\s*·\\s*2\\s*=).*→\\s*12$",
+    "^(?=.*Regn\\.)(?=.*8\\s*·\\s*2\\s*=).*→\\s*16$"
+   ]
+  },
+  "da3-mat-tabeller-2-5|G3-365": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*6\\s*·\\s*5\\s*=).*→\\s*30$",
+    "^(?=.*Regn\\.)(?=.*8\\s*·\\s*5\\s*=).*→\\s*40$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*7\\s*·\\s*5\\s*=).*→\\s*35$",
+    "^(?=.*Regn\\.)(?=.*9\\s*·\\s*5\\s*=).*→\\s*45$"
+   ]
+  },
+  "da3-mat-tabeller-2-5|G3-367": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*7\\s*·\\s*3\\s*=).*→\\s*21$",
+    "^(?=.*Regn\\.)(?=.*9\\s*·\\s*3\\s*=).*→\\s*27$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*6\\s*·\\s*3\\s*=).*→\\s*18$",
+    "^(?=.*Regn\\.)(?=.*8\\s*·\\s*3\\s*=).*→\\s*24$"
+   ]
+  },
+  "da3-mat-tabeller-2-5|G3-368": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*6\\s*·\\s*4\\s*=).*→\\s*24$",
+    "^(?=.*Regn\\.)(?=.*9\\s*·\\s*4\\s*=).*→\\s*36$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*7\\s*·\\s*4\\s*=).*→\\s*28$",
+    "^(?=.*Regn\\.)(?=.*8\\s*·\\s*4\\s*=).*→\\s*32$"
+   ]
+  },
+  "da3-mat-tabeller-2-5|G3-371": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*børn\\s*er\\s*der\\s*i\\s*alt\\?)(?=.*Der\\s*er\\s*7\\s*borde\\s*i\\s*klassen\\.\\s*Der\\s*sidder\\s*4\\s*børn\\s*ved\\s*hvert\\s*bord\\.).*→\\s*28$",
+    "^(?=.*Hvor\\s*mange\\s*personer\\s*er\\s*der\\s*i\\s*alt\\?)(?=.*Der\\s*holder\\s*8\\s*biler\\.\\s*Der\\s*sidder\\s*4\\s*personer\\s*i\\s*hver\\s*bil\\.).*→\\s*32$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*boller\\s*køber\\s*han\\?)(?=.*Far\\s*køber\\s*3\\s*poser\\s*med\\s*9\\s*boller\\s*i\\s*hver\\.).*→\\s*27$",
+    "^(?=.*Hvor\\s*mange\\s*æg\\s*køber\\s*hun\\?)(?=.*Mor\\s*køber\\s*5\\s*bakker\\s*med\\s*6\\s*æg\\s*i\\s*hver\\.).*→\\s*30$"
+   ]
+  },
+  "da3-mat-tabeller-6-9|G3-402": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*7\\s*·\\s*6\\s*=).*→\\s*42$",
+    "^(?=.*Regn\\.)(?=.*9\\s*·\\s*6\\s*=).*→\\s*54$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*6\\s*·\\s*6\\s*=).*→\\s*36$",
+    "^(?=.*Regn\\.)(?=.*8\\s*·\\s*6\\s*=).*→\\s*48$"
+   ]
+  },
+  "da3-mat-tabeller-6-9|G3-403": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*5\\s*·\\s*7\\s*=).*→\\s*35$",
+    "^(?=.*Regn\\.)(?=.*8\\s*·\\s*7\\s*=).*→\\s*56$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*4\\s*·\\s*7\\s*=).*→\\s*28$",
+    "^(?=.*Regn\\.)(?=.*9\\s*·\\s*7\\s*=).*→\\s*63$"
+   ]
+  },
+  "da3-mat-tabeller-6-9|G3-404": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*6\\s*·\\s*8\\s*=).*→\\s*48$",
+    "^(?=.*Regn\\.)(?=.*9\\s*·\\s*8\\s*=).*→\\s*72$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*5\\s*·\\s*8\\s*=).*→\\s*40$",
+    "^(?=.*Regn\\.)(?=.*8\\s*·\\s*8\\s*=).*→\\s*64$"
+   ]
+  },
+  "da3-mat-tabeller-6-9|G3-405": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*5\\s*·\\s*9\\s*=).*→\\s*45$",
+    "^(?=.*Regn\\.)(?=.*7\\s*·\\s*9\\s*=).*→\\s*63$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*4\\s*·\\s*9\\s*=).*→\\s*36$",
+    "^(?=.*Regn\\.)(?=.*6\\s*·\\s*9\\s*=).*→\\s*54$"
+   ]
+  },
+  "da3-mat-tabeller-6-9|G3-483": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*mangler\\?)(?=.*7\\s*·\\s*8\\s*=\\s*5\\s*·\\s*8\\s*\\+\\s*2\\s*·).*→\\s*8$",
+    "^(?=.*Hvilket\\s*tal\\s*mangler\\?)(?=.*9\\s*·\\s*6\\s*=\\s*5\\s*·\\s*6\\s*\\+\\s*4\\s*·).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*mangler\\?)(?=.*7\\s*·\\s*6\\s*=\\s*5\\s*·\\s*6\\s*\\+\\s*2\\s*·).*→\\s*6$",
+    "^(?=.*Hvilket\\s*tal\\s*mangler\\?)(?=.*8\\s*·\\s*7\\s*=\\s*5\\s*·\\s*7\\s*\\+\\s*3\\s*·).*→\\s*7$"
+   ]
+  },
+  "da3-mat-tabeller-6-9|G3-376": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*børn\\s*er\\s*der\\s*i\\s*alt\\?)(?=.*Der\\s*er\\s*7\\s*hold\\s*med\\s*7\\s*børn\\s*på\\s*hvert\\s*hold\\.).*→\\s*49$",
+    "^(?=.*Hvor\\s*mange\\s*børn\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*er\\s*56\\s*børn\\s*i\\s*svømmehallen\\.\\s*9\\s*går\\s*hjem\\.).*→\\s*47$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*stole\\s*er\\s*der\\s*i\\s*alt\\?)(?=.*Der\\s*er\\s*7\\s*rækker\\s*med\\s*8\\s*stole\\s*i\\s*hver\\.).*→\\s*56$",
+    "^(?=.*Hvor\\s*mange\\s*børn\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*er\\s*63\\s*børn\\s*i\\s*skoven\\.\\s*8\\s*går\\s*hjem\\.).*→\\s*55$"
+   ]
+  },
+  "da3-mat-division|G3-309": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*kort\\s*får\\s*hvert\\s*barn\\?)(?=.*4\\s*børn\\s*deler\\s*28\\s*kort\\s*lige\\.).*→\\s*7$",
+    "^(?=.*Hvor\\s*mange\\s*perler\\s*får\\s*hvert\\s*barn\\?)(?=.*5\\s*børn\\s*deler\\s*35\\s*perler\\s*lige\\.).*→\\s*7$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*kugler\\s*får\\s*hver\\?)(?=.*3\\s*venner\\s*deler\\s*24\\s*kugler\\s*lige\\.).*→\\s*8$",
+    "^(?=.*Hvor\\s*mange\\s*jordbær\\s*får\\s*hver\\?)(?=.*4\\s*venner\\s*deler\\s*36\\s*jordbær\\s*lige\\.).*→\\s*9$"
+   ]
+  },
+  "da3-mat-division|G3-311": {
+   "A": [
+    "^(?=.*Brug\\s*6\\s*·\\s*7\\s*=\\s*42\\.)(?=.*42\\s*:\\s*7\\s*=).*→\\s*6$",
+    "^(?=.*Brug\\s*8\\s*·\\s*4\\s*=\\s*32\\.)(?=.*32\\s*:\\s*4\\s*=).*→\\s*8$"
+   ],
+   "B": [
+    "^(?=.*Brug\\s*9\\s*·\\s*5\\s*=\\s*45\\.)(?=.*45\\s*:\\s*5\\s*=).*→\\s*9$",
+    "^(?=.*Brug\\s*7\\s*·\\s*4\\s*=\\s*28\\.)(?=.*28\\s*:\\s*4\\s*=).*→\\s*7$"
+   ]
+  },
+  "da3-mat-division|G3-312": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*mangler\\?)(?=.*3\\s*·).*→\\s*8$",
+    "^(?=.*Hvilket\\s*tal\\s*mangler\\?).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*mangler\\?)(?=.*3\\s*·).*→\\s*7$",
+    "^(?=.*Hvilket\\s*tal\\s*mangler\\?).*→\\s*5$"
+   ]
+  },
+  "da3-mat-division|G3-372": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*grupper\\s*bliver\\s*det\\?)(?=.*30\\s*børn\\s*går\\s*sammen\\s*i\\s*grupper\\s*med\\s*5\\s*i\\s*hver\\.).*→\\s*6$",
+    "^(?=.*Hvor\\s*mange\\s*boller\\s*er\\s*der\\s*på\\s*hvert\\s*fad\\?)(?=.*36\\s*boller\\s*bliver\\s*lagt\\s*på\\s*4\\s*fade\\s*med\\s*lige\\s*mange\\s*på\\s*hvert\\.).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*bakker\\s*skal\\s*der\\s*bruges\\?)(?=.*24\\s*æg\\s*skal\\s*i\\s*bakker\\s*med\\s*6\\s*i\\s*hver\\.).*→\\s*4$",
+    "^(?=.*Hvor\\s*mange\\s*bolde\\s*er\\s*der\\s*i\\s*hvert\\s*net\\?)(?=.*32\\s*bolde\\s*bliver\\s*lagt\\s*i\\s*4\\s*net\\s*med\\s*lige\\s*mange\\s*i\\s*hvert\\.).*→\\s*8$"
+   ]
+  },
+  "da3-mat-division|G3-380": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*perler\\s*bliver\\s*der\\s*til\\s*overs\\?)(?=.*4\\s*børn\\s*deler\\s*18\\s*perler\\s*lige\\.).*→\\s*2$",
+    "^(?=.*Hvor\\s*mange\\s*kugler\\s*bliver\\s*der\\s*til\\s*overs\\?)(?=.*5\\s*børn\\s*deler\\s*21\\s*kugler\\s*lige\\.).*→\\s*1$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*kort\\s*bliver\\s*der\\s*til\\s*overs\\?)(?=.*3\\s*børn\\s*deler\\s*14\\s*kort\\s*lige\\.).*→\\s*2$",
+    "^(?=.*Hvor\\s*mange\\s*kort\\s*bliver\\s*der\\s*til\\s*overs\\?)(?=.*6\\s*børn\\s*deler\\s*25\\s*kort\\s*lige\\.).*→\\s*1$"
+   ]
+  },
+  "da3-mat-division|G3-297": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*produktet\\s*af\\s*3\\s*og\\s*9\\?).*→\\s*27$",
+    "^(?=.*Hvad\\s*er\\s*forskellen\\s*på\\s*42\\s*og\\s*30\\?).*→\\s*12$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*kvotienten,\\s*når\\s*du\\s*regner\\s*30\\s*:\\s*5\\?).*→\\s*6$",
+    "^(?=.*Hvad\\s*er\\s*summen\\s*af\\s*25\\s*og\\s*20\\?).*→\\s*45$"
+   ]
+  },
+  "da3-mat-statistik-chance|G3-332": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*stemmer\\s*fik\\s*dans\\?).*→\\s*25$",
+    "^(?=.*Hvor\\s*mange\\s*flere\\s*stemmer\\s*fik\\s*hunden\\s*end\\s*katten\\?).*→\\s*10$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*stemmer\\s*fik\\s*sang\\?).*→\\s*30$",
+    "^(?=.*Hvor\\s*mange\\s*flere\\s*stemmer\\s*fik\\s*pæren\\s*end\\s*bananen\\?).*→\\s*10$"
+   ]
+  },
+  "da3-mat-statistik-chance|G3-333": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*stemmer\\s*fik\\s*skoven\\?).*→\\s*25$",
+    "^(?=.*Hvor\\s*mange\\s*stemmer\\s*fik\\s*løven\\?).*→\\s*15$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*stemmer\\s*fik\\s*toget\\?).*→\\s*20$",
+    "^(?=.*Hvor\\s*mange\\s*stemmer\\s*fik\\s*suppen\\?).*→\\s*15$"
+   ]
+  },
+  "da3-mat-statistik-chance|G3-183": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*elever\\s*er\\s*der\\s*i\\s*3\\.B\\?).*→\\s*24$",
+    "^(?=.*Hvor\\s*mange\\s*kaniner\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*15$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*kort\\s*har\\s*Yusuf\\s*i\\s*alt\\?).*→\\s*25$",
+    "^(?=.*Hvor\\s*mange\\s*cykler\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*18$"
+   ]
+  },
+  "da3-mat-statistik-chance|G3-484": {
+   "A": [
+    "^(?=.*Hvor\\s*er\\s*chancen\\s*for\\s*en\\s*sort\\s*kugle\\s*størst\\?).*→\\s*to\\s*hvide\\s*og\\s*fem\\s*sorte$",
+    "^(?=.*Hvor\\s*er\\s*chancen\\s*for\\s*en\\s*sort\\s*kugle\\s*størst\\?).*→\\s*en\\s*hvid\\s*og\\s*fem\\s*sorte$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*chancen\\s*for\\s*en\\s*sort\\s*kugle\\s*størst\\?).*→\\s*to\\s*hvide\\s*og\\s*seks\\s*sorte$",
+    "^(?=.*Hvor\\s*er\\s*chancen\\s*for\\s*en\\s*sort\\s*kugle\\s*størst\\?).*→\\s*en\\s*hvid\\s*og\\s*fire\\s*sorte$"
+   ]
+  },
+  "da3-mat-tid-temperatur|G3-354": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*klokken\\?).*→\\s*3\\.12$",
+    "^(?=.*Hvad\\s*er\\s*klokken\\?).*→\\s*8\\.37$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*klokken\\?).*→\\s*6\\.23$",
+    "^(?=.*Hvad\\s*er\\s*klokken\\?).*→\\s*10\\.48$"
+   ]
+  },
+  "da3-mat-tid-temperatur|G3-355": {
+   "A": [
+    "^(?=.*Hvad\\s*viser\\s*det\\s*digitale\\s*ur\\?)(?=.*Klokken\\s*er\\s*5\\.30\\s*om\\s*eftermiddagen\\.).*→\\s*17$",
+    "^(?=.*Hvad\\s*viser\\s*det\\s*digitale\\s*ur\\?)(?=.*Klokken\\s*er\\s*9\\.35\\s*om\\s*aftenen\\.).*→\\s*21$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*viser\\s*det\\s*digitale\\s*ur\\?)(?=.*Klokken\\s*er\\s*3\\.25\\s*om\\s*eftermiddagen\\.).*→\\s*15$",
+    "^(?=.*Hvad\\s*viser\\s*det\\s*digitale\\s*ur\\?)(?=.*Klokken\\s*er\\s*10\\.40\\s*om\\s*aftenen\\.).*→\\s*22$"
+   ]
+  },
+  "da3-mat-tid-temperatur|G3-344": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*minutter\\s*varer\\s*filmen\\?)(?=.*Filmen\\s*begynder\\s*kl\\.\\s*10\\.00\\s*og\\s*slutter\\s*kl\\.\\s*10\\.45\\.).*→\\s*45$",
+    "^(?=.*Hvor\\s*mange\\s*minutter\\s*tager\\s*turen\\?)(?=.*Tove\\s*går\\s*hjemmefra\\s*kl\\.\\s*7\\.40\\s*og\\s*er\\s*på\\s*skolen\\s*kl\\.\\s*8\\.05\\.).*→\\s*25$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*minutter\\s*varer\\s*legen\\?)(?=.*Legen\\s*begynder\\s*kl\\.\\s*13\\.15\\s*og\\s*slutter\\s*kl\\.\\s*13\\.50\\.).*→\\s*35$",
+    "^(?=.*Hvor\\s*mange\\s*minutter\\s*tager\\s*turen\\?)(?=.*Karl\\s*cykler\\s*hjemmefra\\s*kl\\.\\s*9\\.45\\s*og\\s*er\\s*i\\s*hallen\\s*kl\\.\\s*10\\.05\\.).*→\\s*20$"
+   ]
+  },
+  "da3-mat-tid-temperatur|G3-850": {
+   "A": [
+    "^(?=.*Du\\s*står\\s*ved\\s*Skolen\\s*kl\\.\\s*8\\.10\\.\\s*Hvor\\s*mange\\s*minutter\\s*skal\\s*du\\s*vente\\s*på\\s*den\\s*næste\\s*bus\\?).*→\\s*5$",
+    "^(?=.*Hvor\\s*mange\\s*minutter\\s*kører\\s*bussen\\s*fra\\s*Havnen\\s*til\\s*Museet\\?).*→\\s*12$"
+   ],
+   "B": [
+    "^(?=.*Du\\s*står\\s*ved\\s*Hallen\\s*kl\\.\\s*14\\.09\\.\\s*Hvor\\s*mange\\s*minutter\\s*skal\\s*du\\s*vente\\s*på\\s*den\\s*næste\\s*bus\\?).*→\\s*8$",
+    "^(?=.*Hvor\\s*mange\\s*minutter\\s*kører\\s*bussen\\s*fra\\s*Skoven\\s*til\\s*Stranden\\?).*→\\s*15$"
+   ]
+  },
+  "da3-mat-tid-temperatur|G3-345": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*grader\\s*viser\\s*termometeret\\?).*→\\s*12$",
+    "^(?=.*Hvor\\s*mange\\s*grader\\s*viser\\s*termometeret\\?).*→\\s*24$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*grader\\s*viser\\s*termometeret\\?).*→\\s*14$",
+    "^(?=.*Hvor\\s*mange\\s*grader\\s*viser\\s*termometeret\\?).*→\\s*26$"
+   ]
+  },
+  "da3-mat-tid-temperatur|G3-196": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*koldest\\?).*→\\s*−8\\s*grader$",
+    "^(?=.*Hvad\\s*er\\s*koldest\\?).*→\\s*−5\\s*grader$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*koldest\\?).*→\\s*−10\\s*grader$",
+    "^(?=.*Hvad\\s*er\\s*koldest\\?).*→\\s*−7\\s*grader$"
+   ]
+  },
+  "da3-mat-broeker|G2-229": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*kagen\\s*delt\\s*i\\?).*→\\s*tredjedele$",
+    "^(?=.*Hvad\\s*er\\s*pizzaen\\s*delt\\s*i\\?).*→\\s*fjerdedele$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*kagen\\s*delt\\s*i\\?).*→\\s*fjerdedele$",
+    "^(?=.*Hvad\\s*er\\s*pizzaen\\s*delt\\s*i\\?).*→\\s*halve$"
+   ]
+  },
+  "da3-mat-broeker|G3-315": {
+   "A": [
+    "^(?=.*Hvor\\s*stor\\s*en\\s*del\\s*er\\s*farvet\\?).*→\\s*2/?5$",
+    "^(?=.*Hvor\\s*stor\\s*en\\s*del\\s*er\\s*farvet\\?).*→\\s*5/?6$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*stor\\s*en\\s*del\\s*er\\s*farvet\\?).*→\\s*3/?4$",
+    "^(?=.*Hvor\\s*stor\\s*en\\s*del\\s*er\\s*farvet\\?).*→\\s*3/?8$"
+   ]
+  },
+  "da3-mat-broeker|G2-841": {
+   "A": [
+    "^(?=.*Hvilket\\s*stykke\\s*af\\s*kagen\\s*er\\s*størst\\?).*→\\s*en\\s*halv$",
+    "^(?=.*Hvilket\\s*stykke\\s*af\\s*pizzaen\\s*er\\s*størst\\?).*→\\s*en\\s*tredjedel$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*stykke\\s*af\\s*kagen\\s*er\\s*størst\\?).*→\\s*en\\s*tredjedel$",
+    "^(?=.*Hvilket\\s*stykke\\s*af\\s*pizzaen\\s*er\\s*størst\\?).*→\\s*en\\s*halv$"
+   ]
+  },
+  "da3-mat-broeker|G3-320": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*er\\s*en\\s*tredjedel\\s*af\\s*æblerne\\?).*→\\s*4$",
+    "^(?=.*Hvor\\s*mange\\s*er\\s*en\\s*fjerdedel\\s*af\\s*boldene\\?).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*er\\s*en\\s*tredjedel\\s*af\\s*pærerne\\?).*→\\s*5$",
+    "^(?=.*Hvor\\s*mange\\s*er\\s*en\\s*fjerdedel\\s*af\\s*bilerne\\?).*→\\s*4$"
+   ]
+  },
+  "da3-mat-broeker|G3-481": {
+   "A": [
+    "^(?=.*Hvilken\\s*brøk\\s*peger\\s*pilen\\s*på\\?).*→\\s*1/?4$",
+    "^(?=.*Hvilken\\s*brøk\\s*peger\\s*pilen\\s*på\\?).*→\\s*3/?5$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*brøk\\s*peger\\s*pilen\\s*på\\?).*→\\s*3/?4$",
+    "^(?=.*Hvilken\\s*brøk\\s*peger\\s*pilen\\s*på\\?).*→\\s*5/?6$"
+   ]
+  },
+  "da3-mat-decimaltal|G3-195": {
+   "A": [
+    "^(?=.*Hvor\\s*stor\\s*en\\s*del\\s*er\\s*farvet\\?)(?=.*0,).*→\\s*3$",
+    "^(?=.*1\\s*hel\\s*og\\s*6\\s*tiendedele\\.\\s*Skriv\\s*tallet\\.)(?=.*1,).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*stor\\s*en\\s*del\\s*er\\s*farvet\\?)(?=.*0,).*→\\s*5$",
+    "^(?=.*1\\s*hel\\s*og\\s*4\\s*tiendedele\\.\\s*Skriv\\s*tallet\\.)(?=.*1,).*→\\s*4$"
+   ]
+  },
+  "da3-mat-decimaltal|G3-640": {
+   "A": [
+    "^(?=.*Hvordan\\s*skriver\\s*du\\s*8\\s*kroner\\s*og\\s*50\\s*øre\\?).*→\\s*8,50\\s*kr\\.$",
+    "^(?=.*Hvor\\s*langt\\s*er\\s*1\\s*meter\\s*og\\s*25\\s*centimeter\\?).*→\\s*1,25\\s*m$"
+   ],
+   "B": [
+    "^(?=.*Hvordan\\s*skriver\\s*du\\s*14\\s*kroner\\s*og\\s*50\\s*øre\\?).*→\\s*14,50\\s*kr\\.$",
+    "^(?=.*Hvor\\s*langt\\s*er\\s*2\\s*meter\\s*og\\s*40\\s*centimeter\\?).*→\\s*2,40\\s*m$"
+   ]
+  },
+  "da3-mat-decimaltal|G3-181": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*12,50\\s*\\+\\s*7,50\\?).*→\\s*20,00$",
+    "^(?=.*Hvad\\s*er\\s*24,50\\s*\\+\\s*13,00\\?).*→\\s*37,50$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*16,50\\s*\\+\\s*8,50\\?).*→\\s*25,00$",
+    "^(?=.*Hvad\\s*er\\s*31,50\\s*\\+\\s*14,00\\?).*→\\s*45,50$"
+   ]
+  },
+  "da3-mat-decimaltal|G3-641": {
+   "A": [
+    "^(?=.*Er\\s*der\\s*penge\\s*nok\\?)(?=.*Du\\s*har\\s*50\\s*kr\\.\\s*Du\\s*vil\\s*købe\\s*en\\s*bog\\s*til\\s*29,50\\s*kr\\.\\s*og\\s*et\\s*hæfte\\s*til\\s*9,50\\s*kr\\.).*→\\s*ja$",
+    "^(?=.*Er\\s*der\\s*penge\\s*nok\\?)(?=.*Du\\s*har\\s*20\\s*kr\\.\\s*Du\\s*vil\\s*købe\\s*en\\s*saft\\s*til\\s*11,50\\s*kr\\.\\s*og\\s*en\\s*bolle\\s*til\\s*12,50\\s*kr\\.).*→\\s*nej$"
+   ],
+   "B": [
+    "^(?=.*Er\\s*der\\s*penge\\s*nok\\?)(?=.*Du\\s*har\\s*30\\s*kr\\.\\s*Du\\s*vil\\s*købe\\s*et\\s*brød\\s*til\\s*19,50\\s*kr\\.\\s*og\\s*en\\s*mælk\\s*til\\s*15,50\\s*kr\\.).*→\\s*nej$",
+    "^(?=.*Er\\s*der\\s*penge\\s*nok\\?)(?=.*Du\\s*har\\s*100\\s*kr\\.\\s*Du\\s*vil\\s*købe\\s*en\\s*bold\\s*til\\s*49,50\\s*kr\\.\\s*og\\s*en\\s*hue\\s*til\\s*39,50\\s*kr\\.).*→\\s*ja$"
+   ]
+  },
+  "da3-mat-laengde-areal|G3-638": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*millimeter\\s*lang\\s*er\\s*stregen\\?).*→\\s*36$",
+    "^(?=.*Hvor\\s*mange\\s*millimeter\\s*lang\\s*er\\s*stregen\\?).*→\\s*52$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*millimeter\\s*lang\\s*er\\s*stregen\\?).*→\\s*43$",
+    "^(?=.*Hvor\\s*mange\\s*millimeter\\s*lang\\s*er\\s*stregen\\?).*→\\s*58$"
+   ]
+  },
+  "da3-mat-laengde-areal|G3-176": {
+   "A": [
+    "^(?=.*Hvor\\s*langt\\s*er\\s*det\\?)(?=.*5\\s*m\\s*=).*→\\s*500$",
+    "^(?=.*Hvor\\s*langt\\s*er\\s*det\\?)(?=.*60\\s*mm\\s*=).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*langt\\s*er\\s*det\\?)(?=.*6\\s*m\\s*=).*→\\s*600$",
+    "^(?=.*Hvor\\s*langt\\s*er\\s*det\\?)(?=.*70\\s*mm\\s*=).*→\\s*7$"
+   ]
+  },
+  "da3-mat-laengde-areal|G3-639": {
+   "A": [
+    "^(?=.*Hvor\\s*langt\\s*løber\\s*man\\s*i\\s*en\\s*time\\s*cirka\\?).*→\\s*8\\s*km$",
+    "^(?=.*Hvor\\s*langt\\s*er\\s*et\\s*svømmebassin\\s*cirka\\?).*→\\s*25\\s*m$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*langt\\s*cykler\\s*man\\s*på\\s*en\\s*time\\s*cirka\\?).*→\\s*15\\s*km$",
+    "^(?=.*Hvor\\s*langt\\s*er\\s*der\\s*på\\s*tværs\\s*af\\s*en\\s*gade\\s*cirka\\?).*→\\s*10\\s*m$"
+   ]
+  },
+  "da3-mat-laengde-areal|G3-337": {
+   "A": [
+    "^(?=.*Hvor\\s*lang\\s*er\\s*omkredsen\\?).*→\\s*18$",
+    "^(?=.*Hvor\\s*lang\\s*er\\s*omkredsen\\?).*→\\s*20$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*lang\\s*er\\s*omkredsen\\?).*→\\s*14$",
+    "^(?=.*Hvor\\s*lang\\s*er\\s*omkredsen\\?).*→\\s*24$"
+   ]
+  },
+  "da3-mat-laengde-areal|G3-313": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*kvadrater\\s*fylder\\s*figuren\\?).*→\\s*10$",
+    "^(?=.*Hvor\\s*mange\\s*kvadrater\\s*fylder\\s*figuren\\?).*→\\s*11$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*kvadrater\\s*fylder\\s*figuren\\?).*→\\s*12$",
+    "^(?=.*Hvor\\s*mange\\s*kvadrater\\s*fylder\\s*figuren\\?).*→\\s*13$"
+   ]
+  },
+  "da3-mat-laengde-areal|G3-488": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*kvadratcentimeter\\s*er\\s*arealet\\?).*→\\s*21$",
+    "^(?=.*Hvor\\s*mange\\s*kvadratcentimeter\\s*er\\s*arealet\\?).*→\\s*24$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*kvadratcentimeter\\s*er\\s*arealet\\?).*→\\s*20$",
+    "^(?=.*Hvor\\s*mange\\s*kvadratcentimeter\\s*er\\s*arealet\\?).*→\\s*28$"
+   ]
+  },
+  "da3-mat-vaegt-rumfang|G3-294": {
+   "A": [
+    "^(?=.*Hvad\\s*vejer\\s*et\\s*æble\\s*cirka\\?).*→\\s*150\\s*g$",
+    "^(?=.*Hvad\\s*vejer\\s*en\\s*stor\\s*hund\\s*cirka\\?).*→\\s*30\\s*kg$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*vejer\\s*en\\s*bolle\\s*cirka\\?).*→\\s*60\\s*g$",
+    "^(?=.*Hvad\\s*vejer\\s*et\\s*barn\\s*på\\s*ni\\s*år\\s*cirka\\?).*→\\s*30\\s*kg$"
+   ]
+  },
+  "da3-mat-vaegt-rumfang|G2-262": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*kilogram\\s*viser\\s*vægten\\?).*→\\s*4$",
+    "^(?=.*Hvor\\s*mange\\s*kilogram\\s*viser\\s*vægten\\?).*→\\s*7$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*kilogram\\s*viser\\s*vægten\\?).*→\\s*3$",
+    "^(?=.*Hvor\\s*mange\\s*kilogram\\s*viser\\s*vægten\\?).*→\\s*6$"
+   ]
+  },
+  "da3-mat-vaegt-rumfang|G3-180": {
+   "A": [
+    "^(?=.*Hvor\\s*meget\\s*er\\s*det\\?)(?=.*5\\s*liter\\s*=).*→\\s*50$",
+    "^(?=.*Hvor\\s*meget\\s*er\\s*det\\?)(?=.*7\\s*dl\\s*=).*→\\s*70$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*meget\\s*er\\s*det\\?)(?=.*6\\s*liter\\s*=).*→\\s*60$",
+    "^(?=.*Hvor\\s*meget\\s*er\\s*det\\?)(?=.*8\\s*dl\\s*=).*→\\s*80$"
+   ]
+  },
+  "da3-mat-vaegt-rumfang|G3-346": {
+   "A": [
+    "^(?=.*Klodserne\\s*står\\s*tæt\\s*i\\s*lag\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*16$",
+    "^(?=.*Klodserne\\s*står\\s*tæt\\s*i\\s*lag\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*20$"
+   ],
+   "B": [
+    "^(?=.*Klodserne\\s*står\\s*tæt\\s*i\\s*lag\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*18$",
+    "^(?=.*Klodserne\\s*står\\s*tæt\\s*i\\s*lag\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*24$"
+   ]
+  },
+  "da3-mat-geometri|G2-963": {
+   "A": [
+    "^(?=.*Hvad\\s*viser\\s*tegningen\\?).*→\\s*linjestykke$",
+    "^(?=.*Hvad\\s*er\\s*der\\s*tegnet\\s*her\\?).*→\\s*linje$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*viser\\s*tegningen\\?).*→\\s*punkt$",
+    "^(?=.*Hvad\\s*er\\s*der\\s*tegnet\\s*her\\?).*→\\s*linjestykke$"
+   ]
+  },
+  "da3-mat-geometri|G3-341": {
+   "A": [
+    "^(?=.*Hvilken\\s*vinkel\\s*er\\s*ret\\?).*→\\s*en\\s*ret\\s*vinkel$",
+    "^(?=.*Hvilken\\s*vinkel\\s*er\\s*mindre\\s*end\\s*en\\s*ret\\s*vinkel\\?).*→\\s*en\\s*spids\\s*vinkel$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*vinkel\\s*passer\\s*til\\s*hjørnet\\s*på\\s*et\\s*ark\\s*papir\\?).*→\\s*en\\s*ret\\s*vinkel$",
+    "^(?=.*Hvilken\\s*vinkel\\s*er\\s*større\\s*end\\s*en\\s*ret\\s*vinkel\\?).*→\\s*en\\s*stump\\s*vinkel$"
+   ]
+  },
+  "da3-mat-geometri|G3-340": {
+   "A": [
+    "^(?=.*Hvilken\\s*firkant\\s*er\\s*et\\s*rektangel\\?).*→\\s*rektangel$",
+    "^(?=.*Hvilken\\s*firkant\\s*har\\s*fire\\s*lige\\s*lange\\s*sider\\?).*→\\s*rombe$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*firkant\\s*er\\s*et\\s*kvadrat\\?).*→\\s*kvadrat$",
+    "^(?=.*Hvilken\\s*firkant\\s*har\\s*fire\\s*rette\\s*vinkler\\?).*→\\s*rektangel$"
+   ]
+  },
+  "da3-mat-geometri|G3-342": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*symmetriakser\\s*har\\s*rektanglet\\?).*→\\s*2$",
+    "^(?=.*Hvor\\s*mange\\s*symmetriakser\\s*har\\s*hjertet\\?).*→\\s*1$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*symmetriakser\\s*har\\s*kvadratet\\?).*→\\s*4$",
+    "^(?=.*Hvor\\s*mange\\s*symmetriakser\\s*har\\s*pilen\\?).*→\\s*1$"
+   ]
+  },
+  "da3-mat-geometri|G2-303": {
+   "A": [
+    "^(?=.*Hvad\\s*ligger\\s*i\\s*felt\\s*D3\\?).*→\\s*bold$",
+    "^(?=.*Hvilket\\s*felt\\s*ligger\\s*bilen\\s*i\\?).*→\\s*E5$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*ligger\\s*i\\s*felt\\s*F2\\?).*→\\s*kat$",
+    "^(?=.*Hvilket\\s*felt\\s*ligger\\s*æblet\\s*i\\?).*→\\s*C6$"
+   ]
+  },
+  "da3-mat-moenstre|G3-329": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*nu\\?)(?=.*4,\\s*10,\\s*16,\\s*22,).*→\\s*28$",
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*nu\\?)(?=.*50,\\s*43,\\s*36,\\s*29,).*→\\s*22$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*nu\\?)(?=.*5,\\s*12,\\s*19,\\s*26,).*→\\s*33$",
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*nu\\?)(?=.*60,\\s*54,\\s*48,\\s*42,).*→\\s*36$"
+   ]
+  },
+  "da3-mat-moenstre|G3-244": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*fliser\\s*skal\\s*figur\\s*4\\s*have\\?).*→\\s*10$",
+    "^(?=.*Hvor\\s*mange\\s*fliser\\s*skal\\s*figur\\s*4\\s*have\\?).*→\\s*7$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*fliser\\s*skal\\s*figur\\s*4\\s*have\\?).*→\\s*12$",
+    "^(?=.*Hvor\\s*mange\\s*fliser\\s*skal\\s*figur\\s*4\\s*have\\?).*→\\s*8$"
+   ]
+  },
+  "da3-mat-moenstre|G3-328": {
+   "A": [
+    "^(?=.*Hvad\\s*gør\\s*maskinen\\?).*→\\s*ganger\\s*med\\s*3$",
+    "^(?=.*Hvad\\s*gør\\s*maskinen\\?).*→\\s*lægger\\s*7\\s*til$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*gør\\s*maskinen\\?).*→\\s*ganger\\s*med\\s*5$",
+    "^(?=.*Hvad\\s*gør\\s*maskinen\\?).*→\\s*trækker\\s*6\\s*fra$"
+   ]
+  },
+  "da3-mat-moenstre|G3-350": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*mangler\\?)(?=.*8\\s*\\+\\s*7\\s*=\\s*10\\s*\\+).*→\\s*5$",
+    "^(?=.*Hvilket\\s*tal\\s*mangler\\?)(?=.*4\\s*·\\s*5\\s*=).*→\\s*12$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*mangler\\?)(?=.*9\\s*\\+\\s*6\\s*=\\s*12\\s*\\+).*→\\s*3$",
+    "^(?=.*Hvilket\\s*tal\\s*mangler\\?)(?=.*3\\s*·\\s*6\\s*=).*→\\s*10$"
+   ]
+  },
+  "da3-mat-moenstre|G3-386": {
+   "A": [
+    "^(?=.*Bliver\\s*summen\\s*lige\\s*eller\\s*ulige\\?)(?=.*37\\s*\\+\\s*24).*→\\s*ulige$",
+    "^(?=.*Bliver\\s*summen\\s*lige\\s*eller\\s*ulige\\?)(?=.*46\\s*\\+\\s*32).*→\\s*lige$"
+   ],
+   "B": [
+    "^(?=.*Bliver\\s*summen\\s*lige\\s*eller\\s*ulige\\?)(?=.*53\\s*\\+\\s*29).*→\\s*lige$",
+    "^(?=.*Bliver\\s*summen\\s*lige\\s*eller\\s*ulige\\?)(?=.*64\\s*\\+\\s*17).*→\\s*ulige$"
+   ]
+  },
+  "da3-mat-store-gangestykker|G3-491": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*3\\s*·\\s*40\\s*=).*→\\s*120$",
+    "^(?=.*Regn\\.)(?=.*4\\s*·\\s*60\\s*=).*→\\s*240$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*6\\s*·\\s*20\\s*=).*→\\s*120$",
+    "^(?=.*Regn\\.)(?=.*7\\s*·\\s*30\\s*=).*→\\s*210$"
+   ]
+  },
+  "da3-mat-store-gangestykker|G3-636": {
+   "A": [
+    "^(?=.*4\\s*·\\s*23\\s*=\\s*80\\s*\\+\\s*12\\.\\s*Hvad\\s*er\\s*4\\s*·\\s*23\\?).*→\\s*92$",
+    "^(?=.*Regn\\s*i\\s*trin\\.)(?=.*3\\s*·\\s*35\\s*=).*→\\s*105$"
+   ],
+   "B": [
+    "^(?=.*5\\s*·\\s*16\\s*=\\s*50\\s*\\+\\s*30\\.\\s*Hvad\\s*er\\s*5\\s*·\\s*16\\?).*→\\s*80$",
+    "^(?=.*Regn\\s*i\\s*trin\\.)(?=.*4\\s*·\\s*28\\s*=).*→\\s*112$"
+   ]
+  },
+  "da3-mat-store-gangestykker|G3-008": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*det\\s*samme\\s*som\\s*4\\s*·\\s*12\\?).*→\\s*4\\s*·\\s*10\\s*\\+\\s*4\\s*·\\s*2$",
+    "^(?=.*Hvad\\s*er\\s*det\\s*samme\\s*som\\s*3\\s*·\\s*15\\?).*→\\s*15\\s*\\+\\s*15\\s*\\+\\s*15$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*det\\s*samme\\s*som\\s*5\\s*·\\s*13\\?).*→\\s*5\\s*·\\s*10\\s*\\+\\s*5\\s*·\\s*3$",
+    "^(?=.*Hvad\\s*er\\s*det\\s*samme\\s*som\\s*4\\s*·\\s*11\\?).*→\\s*11\\s*\\+\\s*11\\s*\\+\\s*11\\s*\\+\\s*11$"
+   ]
+  },
+  "da3-mat-store-gangestykker|G3-486": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*sodavand\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*er\\s*3\\s*kasser\\s*med\\s*20\\s*sodavand\\s*i\\s*hver\\.\\s*15\\s*bliver\\s*drukket\\.).*→\\s*45$",
+    "^(?=.*Hvor\\s*mange\\s*boller\\s*får\\s*hvert\\s*barn\\?)(?=.*Der\\s*er\\s*4\\s*pakker\\s*med\\s*6\\s*boller\\s*i\\s*hver\\.\\s*3\\s*børn\\s*deler\\s*dem\\s*lige\\.).*→\\s*8$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*perler\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*er\\s*4\\s*poser\\s*med\\s*20\\s*perler\\s*i\\s*hver\\.\\s*30\\s*bliver\\s*brugt\\.).*→\\s*50$",
+    "^(?=.*Hvor\\s*mange\\s*æg\\s*får\\s*hver\\s*familie\\?)(?=.*Der\\s*er\\s*3\\s*bakker\\s*med\\s*10\\s*æg\\s*i\\s*hver\\.\\s*5\\s*familier\\s*deler\\s*dem\\s*lige\\.).*→\\s*6$"
+   ]
+  },
+  "year-3-math-beginning|G2-500": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*36\\s*\\+\\s*27\\s*=).*→\\s*63$",
+    "^(?=.*Regn\\.)(?=.*46\\s*\\+\\s*37\\s*=).*→\\s*83$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*28\\s*\\+\\s*46\\s*=).*→\\s*74$",
+    "^(?=.*Regn\\.)(?=.*57\\s*\\+\\s*34\\s*=).*→\\s*91$"
+   ]
+  },
+  "year-3-math-beginning|G2-501": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*54\\s*−\\s*18\\s*=).*→\\s*36$",
+    "^(?=.*Regn\\.)(?=.*82\\s*−\\s*26\\s*=).*→\\s*56$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*63\\s*−\\s*25\\s*=).*→\\s*38$",
+    "^(?=.*Regn\\.)(?=.*71\\s*−\\s*47\\s*=).*→\\s*24$"
+   ]
+  },
+  "year-3-math-beginning|G2-209": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*æbler\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*18$",
+    "^(?=.*Hvor\\s*mange\\s*citroner\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*20$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*pærer\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*16$",
+    "^(?=.*Hvor\\s*mange\\s*bolde\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*24$"
+   ]
+  },
+  "year-3-math-beginning|G2-216": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*perler\\s*får\\s*hvert\\s*barn\\?)(?=.*2\\s*børn\\s*deler\\s*12\\s*perler\\s*lige\\.).*→\\s*6$",
+    "^(?=.*Hvor\\s*mange\\s*boller\\s*får\\s*hver\\?)(?=.*5\\s*venner\\s*deler\\s*10\\s*boller\\s*lige\\.).*→\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*kort\\s*får\\s*hvert\\s*barn\\?)(?=.*2\\s*børn\\s*deler\\s*14\\s*kort\\s*lige\\.).*→\\s*7$",
+    "^(?=.*Hvor\\s*mange\\s*jordbær\\s*får\\s*hver\\?)(?=.*3\\s*venner\\s*deler\\s*9\\s*jordbær\\s*lige\\.).*→\\s*3$"
+   ]
+  },
+  "year-3-math-beginning|G2-234": {
+   "A": [
+    "^(?=.*Hvilket\\s*rektangel\\s*er\\s*delt\\s*i\\s*tredjedele\\?).*→\\s*et\\s*rektangel\\s*med\\s*tre\\s*lige\\s*store\\s*dele$",
+    "^(?=.*Hvilken\\s*cirkel\\s*er\\s*delt\\s*i\\s*fjerdedele\\?).*→\\s*en\\s*cirkel\\s*med\\s*fire\\s*lige\\s*store\\s*dele$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*rektangel\\s*er\\s*delt\\s*i\\s*to\\s*halve\\?).*→\\s*et\\s*rektangel\\s*med\\s*to\\s*lige\\s*store\\s*dele$",
+    "^(?=.*Hvilken\\s*cirkel\\s*er\\s*delt\\s*i\\s*tredjedele\\?).*→\\s*en\\s*cirkel\\s*med\\s*tre\\s*lige\\s*store\\s*dele$"
+   ]
+  },
+  "year-3-math-beginning|G2-249": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*klokken\\?).*→\\s*kvart\\s*over\\s*6$",
+    "^(?=.*Hvad\\s*er\\s*klokken\\?).*→\\s*10\\s*minutter\\s*i\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*klokken\\?).*→\\s*kvart\\s*i\\s*10$",
+    "^(?=.*Hvad\\s*er\\s*klokken\\?).*→\\s*20\\s*minutter\\s*over\\s*1$"
+   ]
+  },
+  "year-3-math-beginning|G2-223": {
+   "A": [
+    "^(?=.*Hvilken\\s*del\\s*mangler\\?)(?=.*328\\s*=\\s*300\\s*\\+).*→\\s*20$",
+    "^(?=.*Saml\\s*tallet\\.)(?=.*600\\s*\\+\\s*50\\s*\\+\\s*4\\s*=).*→\\s*654$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*del\\s*mangler\\?)(?=.*362\\s*=\\s*300\\s*\\+).*→\\s*60$",
+    "^(?=.*Saml\\s*tallet\\.)(?=.*700\\s*\\+\\s*30\\s*\\+\\s*8\\s*=).*→\\s*738$"
+   ]
+  },
+  "year-3-math-middle|G3-388": {
+   "A": [
+    "^(?=.*Afrund\\s*til\\s*nærmeste\\s*hundrede\\.)(?=.*430\\s*bliver\\s*til).*→\\s*400$",
+    "^(?=.*Afrund\\s*til\\s*nærmeste\\s*hundrede\\.)(?=.*780\\s*bliver\\s*til).*→\\s*800$"
+   ],
+   "B": [
+    "^(?=.*Afrund\\s*til\\s*nærmeste\\s*hundrede\\.)(?=.*510\\s*bliver\\s*til).*→\\s*500$",
+    "^(?=.*Afrund\\s*til\\s*nærmeste\\s*hundrede\\.)(?=.*670\\s*bliver\\s*til).*→\\s*700$"
+   ]
+  },
+  "year-3-math-middle|G3-361": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*348\\s*\\+\\s*226\\?).*→\\s*574$",
+    "^(?=.*Hvad\\s*er\\s*263\\s*\\+\\s*475\\?).*→\\s*738$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*527\\s*\\+\\s*136\\?).*→\\s*663$",
+    "^(?=.*Hvad\\s*er\\s*384\\s*\\+\\s*252\\?).*→\\s*636$"
+   ]
+  },
+  "year-3-math-middle|G2-502": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*584\\s*−\\s*239\\?).*→\\s*345$",
+    "^(?=.*Hvad\\s*er\\s*637\\s*−\\s*274\\?).*→\\s*363$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*472\\s*−\\s*158\\?).*→\\s*314$",
+    "^(?=.*Hvad\\s*er\\s*749\\s*−\\s*485\\?).*→\\s*264$"
+   ]
+  },
+  "year-3-math-middle|G3-485": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*pladser\\s*er\\s*tomme\\?)(?=.*Et\\s*tog\\s*har\\s*300\\s*pladser\\.\\s*140\\s*voksne\\s*og\\s*90\\s*børn\\s*sætter\\s*sig\\.).*→\\s*70$",
+    "^(?=.*Hvor\\s*mange\\s*sæder\\s*er\\s*tomme\\?)(?=.*Der\\s*er\\s*400\\s*sæder\\s*i\\s*biografen\\.\\s*210\\s*voksne\\s*og\\s*150\\s*børn\\s*sætter\\s*sig\\.).*→\\s*40$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*kastanjer\\s*er\\s*der\\s*tilbage\\?)(?=.*Klassen\\s*samler\\s*250\\s*kastanjer\\.\\s*60\\s*bliver\\s*brugt\\s*mandag\\s*og\\s*70\\s*tirsdag\\.).*→\\s*120$",
+    "^(?=.*Hvor\\s*mange\\s*bøger\\s*er\\s*der\\s*tilbage\\?)(?=.*Skolen\\s*har\\s*320\\s*bøger\\.\\s*80\\s*bliver\\s*lånt\\s*mandag\\s*og\\s*90\\s*tirsdag\\.).*→\\s*150$"
+   ]
+  },
+  "year-3-math-middle|G3-368": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*5\\s*gange\\s*4\\?).*→\\s*20$",
+    "^(?=.*Hvad\\s*er\\s*7\\s*gange\\s*4\\?).*→\\s*28$",
+    "^(?=.*Hvad\\s*er\\s*9\\s*gange\\s*4\\?).*→\\s*36$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*4\\s*gange\\s*4\\?).*→\\s*16$",
+    "^(?=.*Hvad\\s*er\\s*6\\s*gange\\s*4\\?).*→\\s*24$",
+    "^(?=.*Hvad\\s*er\\s*10\\s*gange\\s*4\\?).*→\\s*40$"
+   ]
+  },
+  "year-3-math-middle|G3-404": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*5\\s*gange\\s*8\\?).*→\\s*40$",
+    "^(?=.*Hvad\\s*er\\s*6\\s*gange\\s*8\\?).*→\\s*48$",
+    "^(?=.*Hvad\\s*er\\s*8\\s*gange\\s*8\\?).*→\\s*64$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*4\\s*gange\\s*8\\?).*→\\s*32$",
+    "^(?=.*Hvad\\s*er\\s*7\\s*gange\\s*8\\?).*→\\s*56$",
+    "^(?=.*Hvad\\s*er\\s*9\\s*gange\\s*8\\?).*→\\s*72$"
+   ]
+  },
+  "year-3-math-middle|G3-311": {
+   "A": [
+    "^(?=.*Brug\\s*7\\s*·\\s*6\\s*=\\s*42\\.)(?=.*42\\s*:\\s*6\\s*=).*→\\s*7$",
+    "^(?=.*Brug\\s*9\\s*·\\s*3\\s*=\\s*27\\.)(?=.*27\\s*:\\s*3\\s*=).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Brug\\s*7\\s*·\\s*5\\s*=\\s*35\\.)(?=.*35\\s*:\\s*5\\s*=).*→\\s*7$",
+    "^(?=.*Brug\\s*6\\s*·\\s*5\\s*=\\s*30\\.)(?=.*30\\s*:\\s*5\\s*=).*→\\s*6$"
+   ]
+  },
+  "year-3-math-end|G3-332": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*stemmer\\s*fik\\s*håndbold\\?).*→\\s*30$",
+    "^(?=.*Hvor\\s*mange\\s*flere\\s*stemmer\\s*fik\\s*toget\\s*end\\s*bussen\\?).*→\\s*15$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*stemmer\\s*fik\\s*foråret\\?).*→\\s*25$",
+    "^(?=.*Hvor\\s*mange\\s*flere\\s*stemmer\\s*fik\\s*suppen\\s*end\\s*fisken\\?).*→\\s*15$"
+   ]
+  },
+  "year-3-math-end|G3-344": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*minutter\\s*tager\\s*turen\\?)(?=.*Bussen\\s*kører\\s*kl\\.\\s*14\\.10\\s*og\\s*er\\s*fremme\\s*kl\\.\\s*14\\.50\\.).*→\\s*40$",
+    "^(?=.*Hvor\\s*mange\\s*minutter\\s*varer\\s*spillet\\?)(?=.*Spillet\\s*begynder\\s*kl\\.\\s*9\\.40\\s*og\\s*slutter\\s*kl\\.\\s*10\\.15\\.).*→\\s*35$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*minutter\\s*varer\\s*koncerten\\?)(?=.*Koncerten\\s*begynder\\s*kl\\.\\s*11\\.05\\s*og\\s*slutter\\s*kl\\.\\s*11\\.50\\.).*→\\s*45$",
+    "^(?=.*Hvor\\s*mange\\s*minutter\\s*tager\\s*turen\\?)(?=.*Færgen\\s*sejler\\s*kl\\.\\s*15\\.45\\s*og\\s*er\\s*fremme\\s*kl\\.\\s*16\\.15\\.).*→\\s*30$"
+   ]
+  },
+  "year-3-math-end|G3-315": {
+   "A": [
+    "^(?=.*Hvilken\\s*brøk\\s*viser\\s*den\\s*farvede\\s*del\\?).*→\\s*3/?5$",
+    "^(?=.*Hvilken\\s*brøk\\s*viser\\s*den\\s*farvede\\s*del\\?).*→\\s*1/?4$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*brøk\\s*viser\\s*den\\s*farvede\\s*del\\?).*→\\s*2/?6$",
+    "^(?=.*Hvilken\\s*brøk\\s*viser\\s*den\\s*farvede\\s*del\\?).*→\\s*2/?3$"
+   ]
+  },
+  "year-3-math-end|G3-640": {
+   "A": [
+    "^(?=.*Hvordan\\s*skriver\\s*du\\s*6\\s*kroner\\s*og\\s*50\\s*øre\\?).*→\\s*6,50\\s*kr\\.$",
+    "^(?=.*Hvor\\s*langt\\s*er\\s*3\\s*meter\\s*og\\s*15\\s*centimeter\\?).*→\\s*3,15\\s*m$"
+   ],
+   "B": [
+    "^(?=.*Hvordan\\s*skriver\\s*du\\s*21\\s*kroner\\s*og\\s*50\\s*øre\\?).*→\\s*21,50\\s*kr\\.$",
+    "^(?=.*Hvor\\s*langt\\s*er\\s*1\\s*meter\\s*og\\s*60\\s*centimeter\\?).*→\\s*1,60\\s*m$"
+   ]
+  },
+  "year-3-math-end|G3-337": {
+   "A": [
+    "^(?=.*Hvor\\s*lang\\s*er\\s*omkredsen\\s*af\\s*figuren\\?).*→\\s*22$",
+    "^(?=.*Hvor\\s*lang\\s*er\\s*omkredsen\\s*af\\s*figuren\\?).*→\\s*14$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*lang\\s*er\\s*omkredsen\\s*af\\s*figuren\\?).*→\\s*20$",
+    "^(?=.*Hvor\\s*lang\\s*er\\s*omkredsen\\s*af\\s*figuren\\?).*→\\s*16$"
+   ]
+  },
+  "year-3-math-end|G3-294": {
+   "A": [
+    "^(?=.*Hvad\\s*vejer\\s*en\\s*cykel\\s*cirka\\?).*→\\s*12\\s*kg$",
+    "^(?=.*Hvad\\s*vejer\\s*et\\s*æg\\s*cirka\\?).*→\\s*60\\s*g$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*vejer\\s*en\\s*voksen\\s*cirka\\?).*→\\s*70\\s*kg$",
+    "^(?=.*Hvad\\s*vejer\\s*en\\s*banan\\s*cirka\\?).*→\\s*120\\s*g$"
+   ]
+  },
+  "year-3-math-end|G3-340": {
+   "A": [
+    "^(?=.*Hvilken\\s*firkant\\s*har\\s*fire\\s*rette\\s*vinkler\\s*og\\s*fire\\s*lige\\s*lange\\s*sider\\?).*→\\s*kvadrat$",
+    "^(?=.*Hvilken\\s*firkant\\s*har\\s*kun\\s*rette\\s*vinkler\\?).*→\\s*rektangel$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*firkant\\s*har\\s*fire\\s*lige\\s*lange\\s*sider,\\s*men\\s*ingen\\s*rette\\s*vinkler\\?).*→\\s*rombe$",
+    "^(?=.*Hvilken\\s*af\\s*firkanterne\\s*er\\s*et\\s*rektangel\\?).*→\\s*rektangel$"
+   ]
+  },
+  "year-3-math-end|G3-376": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*børn\\s*er\\s*der\\s*i\\s*alt\\?)(?=.*Der\\s*er\\s*8\\s*telte\\s*med\\s*4\\s*børn\\s*i\\s*hvert\\.).*→\\s*32$",
+    "^(?=.*Hvor\\s*mange\\s*bolde\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*er\\s*72\\s*bolde\\s*i\\s*skuret\\.\\s*9\\s*bliver\\s*hentet\\.).*→\\s*63$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*planter\\s*er\\s*der\\s*i\\s*alt\\?)(?=.*Der\\s*er\\s*7\\s*bakker\\s*med\\s*5\\s*planter\\s*i\\s*hver\\.).*→\\s*35$",
+    "^(?=.*Hvor\\s*mange\\s*cykler\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*er\\s*64\\s*cykler\\s*i\\s*skuret\\.\\s*8\\s*bliver\\s*hentet\\.).*→\\s*56$"
+   ]
+  }
+ },
+ "units": {
+  "da3-mat-tal-1000": {
+   "instruction": {
+    "G3-282": "Husk: 10 enere er 1 tier, og 10 tiere er 1 hundrede. Skriv tallet.",
+    "G3-283": "Skriv tallet med cifre.",
+    "G3-633": "Regn i hovedet med hundreder og tiere. Skriv svaret.",
+    "G2-221": "Afrund til nærmeste tier. Skriv tallet.",
+    "G3-388": "Afrund til nærmeste hundrede. Skriv tallet."
+   },
+   "take": {
+    "G3-282": 2,
+    "G3-283": 2,
+    "G3-633": 2,
+    "G2-221": 2,
+    "G3-388": 2
+   },
+   "seeds": {
+    "G3-282": 3,
+    "G3-283": 3,
+    "G3-633": 3,
+    "G2-221": 3,
+    "G3-388": 3
+   },
+   "kindOnly": {
+    "G3-282": "fk",
+    "G3-283": "fk",
+    "G3-633": "fk",
+    "G2-221": "fk",
+    "G3-388": "fk"
+   },
+   "keyAttr": {
+    "G3-282": "mk",
+    "G3-283": "mk",
+    "G3-633": "mk",
+    "G2-221": "mk",
+    "G3-388": "mk"
+   },
+   "shapesOk": [
+    "G3-282",
+    "G3-283",
+    "G3-633",
+    "G2-221",
+    "G3-388"
+   ],
+   "dropType": {
+    "G2-346": "The part of this lesson takes its cards from its other sheet.",
+    "G3-323": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da3-mat-plus-1000": {
+   "instruction": {
+    "G3-649": "Hundreder for sig, tiere for sig, enere for sig. Skriv det, der mangler.",
+    "G3-359": "Plus med mente. Regn ud, og skriv svaret.",
+    "G3-361": "Plus med mente. Regn ud, og skriv svaret.",
+    "G3-291": "Hvad er galt i regnestykket? Sæt ring.",
+    "G3-389": "Afrund til hele hundreder, og læg sammen. Skriv dit overslag."
+   },
+   "take": {
+    "G3-649": 2,
+    "G3-359": 2,
+    "G3-361": 2,
+    "G3-291": 2,
+    "G3-389": 2
+   },
+   "seeds": {
+    "G3-649": 3,
+    "G3-359": 3,
+    "G3-361": 3,
+    "G3-291": 3,
+    "G3-389": 3
+   },
+   "kindOnly": {
+    "G3-649": "fk",
+    "G3-359": "fk",
+    "G3-361": "fk",
+    "G3-291": "fk",
+    "G3-389": "fk"
+   },
+   "keyAttr": {
+    "G3-649": "mk",
+    "G3-359": "mk",
+    "G3-361": "mk",
+    "G3-291": "mk",
+    "G3-389": "mk"
+   },
+   "shapesOk": [
+    "G3-649",
+    "G3-359",
+    "G3-361",
+    "G3-291",
+    "G3-389"
+   ],
+   "dropType": {}
+  },
+  "da3-mat-minus-1000": {
+   "instruction": {
+    "G2-256": "Minus med opstilling. Veksl en tier, når du mangler enere.",
+    "G2-502": "Minus med opstilling. Veksl, når du mangler.",
+    "G3-362": "Minus hen over et nul. Regn ud, og skriv svaret.",
+    "G3-292": "Tjek et minusstykke med plus. Hvilket plusstykke viser, om svaret er rigtigt?",
+    "G3-485": "Regn i to trin. Skriv svaret."
+   },
+   "take": {
+    "G2-256": 2,
+    "G2-502": 2,
+    "G3-362": 2,
+    "G3-292": 2,
+    "G3-485": 2
+   },
+   "seeds": {
+    "G2-256": 3,
+    "G2-502": 3,
+    "G3-362": 3,
+    "G3-292": 3,
+    "G3-485": 3
+   },
+   "kindOnly": {
+    "G2-256": "fk",
+    "G2-502": "fk",
+    "G3-362": "fk",
+    "G3-292": "fk",
+    "G3-485": "fk"
+   },
+   "keyAttr": {
+    "G2-256": "mk",
+    "G2-502": "mk",
+    "G3-362": "mk",
+    "G3-292": "mk",
+    "G3-485": "mk"
+   },
+   "shapesOk": [
+    "G2-256",
+    "G2-502",
+    "G3-362",
+    "G3-292",
+    "G3-485"
+   ],
+   "dropType": {
+    "G3-360": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da3-mat-tabeller-2-5": {
+   "instruction": {
+    "G3-308": "Hop på tallinjen. Skriv det tal, du lander på.",
+    "G3-364": "Regn i hovedet. Skriv svaret.",
+    "G3-365": "Regn i hovedet. Skriv svaret.",
+    "G3-367": "Regn i hovedet. Skriv svaret.",
+    "G3-368": "Regn i hovedet. Skriv svaret.",
+    "G3-371": "Læs historien. Regn med gange, og skriv svaret."
+   },
+   "take": {
+    "G3-308": 2,
+    "G3-364": 2,
+    "G3-365": 2,
+    "G3-367": 2,
+    "G3-368": 2,
+    "G3-371": 2
+   },
+   "seeds": {
+    "G3-308": 3,
+    "G3-364": 3,
+    "G3-365": 3,
+    "G3-367": 3,
+    "G3-368": 3,
+    "G3-371": 3
+   },
+   "kindOnly": {
+    "G3-308": "fk",
+    "G3-364": "fk",
+    "G3-365": "fk",
+    "G3-367": "fk",
+    "G3-368": "fk",
+    "G3-371": "fk"
+   },
+   "keyAttr": {
+    "G3-308": "mk",
+    "G3-364": "mk",
+    "G3-365": "mk",
+    "G3-367": "mk",
+    "G3-368": "mk",
+    "G3-371": "mk"
+   },
+   "shapesOk": [
+    "G3-308",
+    "G3-364",
+    "G3-365",
+    "G3-367",
+    "G3-368",
+    "G3-371"
+   ],
+   "dropType": {
+    "G3-366": "The part of this lesson takes its cards from its other sheet.",
+    "G3-375": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da3-mat-tabeller-6-9": {
+   "instruction": {
+    "G3-402": "Regn i hovedet. Skriv svaret.",
+    "G3-403": "Regn i hovedet. Skriv svaret.",
+    "G3-404": "Regn i hovedet. Skriv svaret.",
+    "G3-405": "Regn i hovedet. Skriv svaret.",
+    "G3-483": "Del gangestykket i to lettere. Skriv det, der mangler.",
+    "G3-376": "Gange, plus eller minus? Vælg selv, og skriv svaret."
+   },
+   "take": {
+    "G3-402": 2,
+    "G3-403": 2,
+    "G3-404": 2,
+    "G3-405": 2,
+    "G3-483": 2,
+    "G3-376": 2
+   },
+   "seeds": {
+    "G3-402": 3,
+    "G3-403": 3,
+    "G3-404": 3,
+    "G3-405": 3,
+    "G3-483": 3,
+    "G3-376": 3
+   },
+   "kindOnly": {
+    "G3-402": "fk",
+    "G3-403": "fk",
+    "G3-404": "fk",
+    "G3-405": "fk",
+    "G3-483": "fk",
+    "G3-376": "fk"
+   },
+   "keyAttr": {
+    "G3-402": "mk",
+    "G3-403": "mk",
+    "G3-404": "mk",
+    "G3-405": "mk",
+    "G3-483": "mk",
+    "G3-376": "mk"
+   },
+   "shapesOk": [
+    "G3-402",
+    "G3-403",
+    "G3-404",
+    "G3-405",
+    "G3-483",
+    "G3-376"
+   ],
+   "dropType": {
+    "G3-482": "The part of this lesson takes its cards from its other sheet.",
+    "G3-407": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da3-mat-division": {
+   "instruction": {
+    "G3-309": "Del lige. Hvor mange får hver?",
+    "G3-311": "Brug gangestykket. Skriv svaret.",
+    "G3-312": "Find det tal, der mangler.",
+    "G3-372": "Læs historien. Regn med division, og skriv svaret.",
+    "G3-380": "Del lige. Hvor mange bliver der til overs?",
+    "G3-297": "Hvad betyder ordet? Skriv svaret."
+   },
+   "take": {
+    "G3-309": 2,
+    "G3-311": 2,
+    "G3-312": 2,
+    "G3-372": 2,
+    "G3-380": 2,
+    "G3-297": 2
+   },
+   "seeds": {
+    "G3-309": 3,
+    "G3-311": 3,
+    "G3-312": 3,
+    "G3-372": 3,
+    "G3-380": 3,
+    "G3-297": 3
+   },
+   "kindOnly": {
+    "G3-309": "fk",
+    "G3-311": "fk",
+    "G3-312": "fk",
+    "G3-372": "fk",
+    "G3-380": "fk",
+    "G3-297": "fk"
+   },
+   "keyAttr": {
+    "G3-309": "mk",
+    "G3-311": "mk",
+    "G3-312": "mk",
+    "G3-372": "mk",
+    "G3-380": "mk",
+    "G3-297": "mk"
+   },
+   "shapesOk": [
+    "G3-309",
+    "G3-311",
+    "G3-312",
+    "G3-372",
+    "G3-380",
+    "G3-297"
+   ],
+   "dropType": {
+    "G3-369": "The part of this lesson takes its cards from its other sheet.",
+    "G3-373": "The part of this lesson takes its cards from its other sheet.",
+    "G3-377": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da3-mat-statistik-chance": {
+   "instruction": {
+    "G3-332": "Se godt på skalaen. Skriv svaret.",
+    "G3-333": "Se, hvad ét billede betyder. Skriv svaret.",
+    "G3-183": "Læs rækker og kolonner. Skriv svaret.",
+    "G3-484": "Hvilken pose giver den største chance for en sort kugle?"
+   },
+   "take": {
+    "G3-332": 2,
+    "G3-333": 2,
+    "G3-183": 2,
+    "G3-484": 2
+   },
+   "seeds": {
+    "G3-332": 3,
+    "G3-333": 3,
+    "G3-183": 3,
+    "G3-484": 3
+   },
+   "kindOnly": {
+    "G3-332": "fk",
+    "G3-333": "fk",
+    "G3-183": "fk",
+    "G3-484": "fk"
+   },
+   "keyAttr": {
+    "G3-332": "mk",
+    "G3-333": "mk",
+    "G3-183": "mk",
+    "G3-484": "mk"
+   },
+   "shapesOk": [
+    "G3-332",
+    "G3-333",
+    "G3-183",
+    "G3-484"
+   ],
+   "dropType": {
+    "G3-334": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da3-mat-tid-temperatur": {
+   "instruction": {
+    "G3-354": "Aflæs uret på minuttet. Sæt ring om det rigtige.",
+    "G3-355": "Skriv klokkeslættet, som et digitalt ur viser det.",
+    "G3-344": "Hvor lang tid er der gået? Skriv minutterne.",
+    "G3-850": "Læs køreplanen. Skriv svaret.",
+    "G3-345": "Aflæs termometeret. Skriv, hvor mange grader det viser.",
+    "G3-196": "Læs temperaturerne. Hvor er det koldest?"
+   },
+   "take": {
+    "G3-354": 2,
+    "G3-355": 2,
+    "G3-344": 2,
+    "G3-850": 2,
+    "G3-345": 2,
+    "G3-196": 2
+   },
+   "seeds": {
+    "G3-354": 3,
+    "G3-355": 3,
+    "G3-344": 3,
+    "G3-850": 3,
+    "G3-345": 3,
+    "G3-196": 3
+   },
+   "kindOnly": {
+    "G3-354": "fk",
+    "G3-355": "fk",
+    "G3-344": "fk",
+    "G3-850": "fk",
+    "G3-345": "fk",
+    "G3-196": "fk"
+   },
+   "keyAttr": {
+    "G3-354": "mk",
+    "G3-355": "mk",
+    "G3-344": "mk",
+    "G3-850": "mk",
+    "G3-345": "mk",
+    "G3-196": "mk"
+   },
+   "shapesOk": [
+    "G3-354",
+    "G3-355",
+    "G3-344",
+    "G3-850",
+    "G3-345",
+    "G3-196"
+   ],
+   "dropType": {
+    "G3-475": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da3-mat-broeker": {
+   "instruction": {
+    "G2-229": "Halve, tredjedele eller fjerdedele? Sæt ring.",
+    "G3-315": "Hvor stor en del er farvet? Sæt ring om brøken.",
+    "G2-841": "Kagerne er lige store. Hvor er det største stykke?",
+    "G3-320": "Find en brøkdel af tingene. Skriv antallet.",
+    "G3-481": "Hvilken brøk peger pilen på? Sæt ring."
+   },
+   "take": {
+    "G2-229": 2,
+    "G3-315": 2,
+    "G2-841": 2,
+    "G3-320": 2,
+    "G3-481": 2
+   },
+   "seeds": {
+    "G2-229": 3,
+    "G3-315": 3,
+    "G2-841": 3,
+    "G3-320": 3,
+    "G3-481": 3
+   },
+   "kindOnly": {
+    "G2-229": "fk",
+    "G3-315": "fk",
+    "G2-841": "fk",
+    "G3-320": "fk",
+    "G3-481": "fk"
+   },
+   "keyAttr": {
+    "G2-229": "mk",
+    "G3-315": "mk",
+    "G2-841": "mk",
+    "G3-320": "mk",
+    "G3-481": "mk"
+   },
+   "shapesOk": [
+    "G2-229",
+    "G3-315",
+    "G2-841",
+    "G3-320",
+    "G3-481"
+   ],
+   "dropType": {
+    "G2-231": "The part of this lesson takes its cards from its other sheet.",
+    "G3-316": "The part of this lesson takes its cards from its other sheet.",
+    "G3-317": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da3-mat-decimaltal": {
+   "instruction": {
+    "G3-195": "Hele og tiendedele. Skriv decimaltallet.",
+    "G3-640": "Læg mærke til kommaet. Sæt ring om det rigtige.",
+    "G3-181": "Læg priserne sammen. Komma under komma. Skriv svaret.",
+    "G3-641": "Lav et overslag. Er der penge nok?"
+   },
+   "take": {
+    "G3-195": 2,
+    "G3-640": 2,
+    "G3-181": 2,
+    "G3-641": 2
+   },
+   "seeds": {
+    "G3-195": 3,
+    "G3-640": 3,
+    "G3-181": 3,
+    "G3-641": 3
+   },
+   "kindOnly": {
+    "G3-195": "fk",
+    "G3-640": "fk",
+    "G3-181": "fk",
+    "G3-641": "fk"
+   },
+   "keyAttr": {
+    "G3-195": "mk",
+    "G3-640": "mk",
+    "G3-181": "mk",
+    "G3-641": "mk"
+   },
+   "shapesOk": [
+    "G3-195",
+    "G3-640",
+    "G3-181",
+    "G3-641"
+   ],
+   "dropType": {}
+  },
+  "da3-mat-laengde-areal": {
+   "instruction": {
+    "G3-638": "Aflæs linealen i millimeter. Skriv længden.",
+    "G3-176": "Husk: 1 m = 100 cm, og 1 cm = 10 mm. Skriv tallet.",
+    "G3-639": "Meter eller kilometer? Sæt ring om det, der passer.",
+    "G3-337": "Gå langs kanten hele vejen rundt. Hvor lang er omkredsen?",
+    "G3-313": "Tæl kvadraterne. Hvor stort er arealet?",
+    "G3-488": "Gang længden med bredden. Hvor stort er arealet?"
+   },
+   "take": {
+    "G3-638": 2,
+    "G3-176": 2,
+    "G3-639": 2,
+    "G3-337": 2,
+    "G3-313": 2,
+    "G3-488": 2
+   },
+   "seeds": {
+    "G3-638": 3,
+    "G3-176": 3,
+    "G3-639": 3,
+    "G3-337": 3,
+    "G3-313": 3,
+    "G3-488": 3
+   },
+   "kindOnly": {
+    "G3-638": "fk",
+    "G3-176": "fk",
+    "G3-639": "fk",
+    "G3-337": "fk",
+    "G3-313": "fk",
+    "G3-488": "fk"
+   },
+   "keyAttr": {
+    "G3-638": "mk",
+    "G3-176": "mk",
+    "G3-639": "mk",
+    "G3-337": "mk",
+    "G3-313": "mk",
+    "G3-488": "mk"
+   },
+   "shapesOk": [
+    "G3-638",
+    "G3-176",
+    "G3-639",
+    "G3-337",
+    "G3-313",
+    "G3-488"
+   ],
+   "dropType": {}
+  },
+  "da3-mat-vaegt-rumfang": {
+   "instruction": {
+    "G3-294": "Gram eller kilogram? Sæt ring om det, der passer.",
+    "G2-262": "Aflæs vægten. Skriv, hvad den viser.",
+    "G3-180": "Husk: 1 liter = 10 deciliter, og 1 deciliter = 10 centiliter. Skriv tallet.",
+    "G3-346": "Tæl klodserne. Husk dem, du ikke kan se. Skriv antallet."
+   },
+   "take": {
+    "G3-294": 2,
+    "G2-262": 2,
+    "G3-180": 2,
+    "G3-346": 2
+   },
+   "seeds": {
+    "G3-294": 3,
+    "G2-262": 3,
+    "G3-180": 3,
+    "G3-346": 3
+   },
+   "kindOnly": {
+    "G3-294": "fk",
+    "G2-262": "fk",
+    "G3-180": "fk",
+    "G3-346": "fk"
+   },
+   "keyAttr": {
+    "G3-294": "mk",
+    "G2-262": "mk",
+    "G3-180": "mk",
+    "G3-346": "mk"
+   },
+   "shapesOk": [
+    "G3-294",
+    "G2-262",
+    "G3-180",
+    "G3-346"
+   ],
+   "dropType": {
+    "G2-252": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da3-mat-geometri": {
+   "instruction": {
+    "G2-963": "Punkt, linjestykke eller linje? Sæt ring.",
+    "G3-341": "Sammenlign med hjørnet på et ark papir. Sæt ring om den rigtige vinkel.",
+    "G3-340": "Tænk på sider og hjørner. Sæt ring om den rigtige firkant.",
+    "G3-342": "Hvor mange symmetriakser har figuren? Skriv antallet.",
+    "G2-303": "Bogstavet først, så tallet. Sæt ring."
+   },
+   "take": {
+    "G2-963": 2,
+    "G3-341": 2,
+    "G3-340": 2,
+    "G3-342": 2,
+    "G2-303": 2
+   },
+   "seeds": {
+    "G2-963": 3,
+    "G3-341": 3,
+    "G3-340": 3,
+    "G3-342": 3,
+    "G2-303": 3
+   },
+   "kindOnly": {
+    "G2-963": "fk",
+    "G3-341": "fk",
+    "G3-340": "fk",
+    "G3-342": "fk",
+    "G2-303": "fk"
+   },
+   "keyAttr": {
+    "G2-963": "mk",
+    "G3-341": "mk",
+    "G3-340": "mk",
+    "G3-342": "mk",
+    "G2-303": "mk"
+   },
+   "shapesOk": [
+    "G2-963",
+    "G3-341",
+    "G3-340",
+    "G3-342",
+    "G2-303"
+   ],
+   "dropType": {
+    "G2-308": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da3-mat-moenstre": {
+   "instruction": {
+    "G3-329": "Find reglen i talrækken. Skriv det næste tal.",
+    "G3-244": "Figurerne vokser. Hvor mange fliser skal den næste have?",
+    "G3-328": "Hvad gør maskinen ved tallene? Sæt ring.",
+    "G3-350": "Der skal være lige meget på begge sider. Skriv det tal, der mangler.",
+    "G3-386": "Bliver summen lige eller ulige? Sæt ring."
+   },
+   "take": {
+    "G3-329": 2,
+    "G3-244": 2,
+    "G3-328": 2,
+    "G3-350": 2,
+    "G3-386": 2
+   },
+   "seeds": {
+    "G3-329": 3,
+    "G3-244": 3,
+    "G3-328": 3,
+    "G3-350": 3,
+    "G3-386": 3
+   },
+   "kindOnly": {
+    "G3-329": "fk",
+    "G3-244": "fk",
+    "G3-328": "fk",
+    "G3-350": "fk",
+    "G3-386": "fk"
+   },
+   "keyAttr": {
+    "G3-329": "mk",
+    "G3-244": "mk",
+    "G3-328": "mk",
+    "G3-350": "mk",
+    "G3-386": "mk"
+   },
+   "shapesOk": [
+    "G3-329",
+    "G3-244",
+    "G3-328",
+    "G3-350",
+    "G3-386"
+   ],
+   "dropType": {
+    "G3-326": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da3-mat-store-gangestykker": {
+   "instruction": {
+    "G3-491": "Gang med hele tiere. Skriv svaret.",
+    "G3-636": "Del gangestykket op i tiere og enere. Skriv svaret.",
+    "G3-008": "Hvad viser det samme? Sæt ring.",
+    "G3-486": "Regn i to trin. Skriv svaret."
+   },
+   "take": {
+    "G3-491": 2,
+    "G3-636": 2,
+    "G3-008": 2,
+    "G3-486": 2
+   },
+   "seeds": {
+    "G3-491": 3,
+    "G3-636": 3,
+    "G3-008": 3,
+    "G3-486": 3
+   },
+   "kindOnly": {
+    "G3-491": "fk",
+    "G3-636": "fk",
+    "G3-008": "fk",
+    "G3-486": "fk"
+   },
+   "keyAttr": {
+    "G3-491": "mk",
+    "G3-636": "mk",
+    "G3-008": "mk",
+    "G3-486": "mk"
+   },
+   "shapesOk": [
+    "G3-491",
+    "G3-636",
+    "G3-008",
+    "G3-486"
+   ],
+   "dropType": {}
+  },
+  "year-3-math-beginning": {
+   "instruction": {
+    "G2-500": "Regn på din egen måde. Skriv svaret.",
+    "G2-501": "Regn på din egen måde. Skriv svaret.",
+    "G2-209": "Grupperne er lige store. Hvor mange er der i alt?",
+    "G2-216": "Del lige. Hvor mange får hver?",
+    "G2-234": "Er delene lige store? Sæt ring om det rigtige billede.",
+    "G2-249": "Hvad er klokken? Sæt ring om det rigtige.",
+    "G2-223": "Hvor mange hundreder, tiere og enere er der? Skriv det, der mangler."
+   },
+   "take": {
+    "G2-500": 2,
+    "G2-501": 2,
+    "G2-209": 2,
+    "G2-216": 2,
+    "G2-234": 2,
+    "G2-249": 2,
+    "G2-223": 2
+   },
+   "seeds": {
+    "G2-500": 3,
+    "G2-501": 3,
+    "G2-209": 3,
+    "G2-216": 3,
+    "G2-234": 3,
+    "G2-249": 3,
+    "G2-223": 3
+   },
+   "kindOnly": {
+    "G2-500": "fk",
+    "G2-501": "fk",
+    "G2-209": "fk",
+    "G2-216": "fk",
+    "G2-234": "fk",
+    "G2-249": "fk",
+    "G2-223": "fk"
+   },
+   "keyAttr": {
+    "G2-500": "mk",
+    "G2-501": "mk",
+    "G2-209": "mk",
+    "G2-216": "mk",
+    "G2-234": "mk",
+    "G2-249": "mk",
+    "G2-223": "mk"
+   },
+   "shapesOk": [
+    "G2-500",
+    "G2-501",
+    "G2-209",
+    "G2-216",
+    "G2-234",
+    "G2-249",
+    "G2-223"
+   ]
+  },
+  "year-3-math-middle": {
+   "instruction": {
+    "G3-388": "Afrund til nærmeste hundrede. Skriv tallet.",
+    "G3-361": "Plus op til 1.000. Regn på din egen måde.",
+    "G2-502": "Minus op til 1.000. Regn på din egen måde.",
+    "G3-485": "Regn i to trin. Skriv svaret.",
+    "G3-368": "Regn i hovedet. Skriv svaret.",
+    "G3-404": "Regn i hovedet. Skriv svaret.",
+    "G3-311": "Brug gangestykket. Skriv svaret."
+   },
+   "take": {
+    "G3-388": 2,
+    "G3-361": 2,
+    "G2-502": 2,
+    "G3-485": 2,
+    "G3-368": 3,
+    "G3-404": 3,
+    "G3-311": 2
+   },
+   "seeds": {
+    "G3-388": 3,
+    "G3-361": 3,
+    "G2-502": 3,
+    "G3-485": 3,
+    "G3-368": 3,
+    "G3-404": 3,
+    "G3-311": 3
+   },
+   "kindOnly": {
+    "G3-388": "fk",
+    "G3-361": "fk",
+    "G2-502": "fk",
+    "G3-485": "fk",
+    "G3-368": "fk",
+    "G3-404": "fk",
+    "G3-311": "fk"
+   },
+   "keyAttr": {
+    "G3-388": "mk",
+    "G3-361": "mk",
+    "G2-502": "mk",
+    "G3-485": "mk",
+    "G3-368": "mk",
+    "G3-404": "mk",
+    "G3-311": "mk"
+   },
+   "shapesOk": [
+    "G3-388",
+    "G3-361",
+    "G2-502",
+    "G3-485",
+    "G3-368",
+    "G3-404",
+    "G3-311"
+   ]
+  },
+  "year-3-math-end": {
+   "instruction": {
+    "G3-332": "Se godt på skalaen. Skriv svaret.",
+    "G3-344": "Hvor lang tid er der gået? Skriv minutterne.",
+    "G3-315": "Hvor stor en del er farvet? Sæt ring om brøken.",
+    "G3-640": "Læg mærke til kommaet. Sæt ring om det rigtige.",
+    "G3-337": "Gå langs kanten hele vejen rundt. Hvor lang er omkredsen?",
+    "G3-294": "Gram eller kilogram? Sæt ring om det, der passer.",
+    "G3-340": "Tænk på sider og hjørner. Sæt ring om den rigtige firkant.",
+    "G3-376": "Gange, plus eller minus? Vælg selv, og skriv svaret."
+   },
+   "take": {
+    "G3-332": 2,
+    "G3-344": 2,
+    "G3-315": 2,
+    "G3-640": 2,
+    "G3-337": 2,
+    "G3-294": 2,
+    "G3-340": 2,
+    "G3-376": 2
+   },
+   "seeds": {
+    "G3-332": 3,
+    "G3-344": 3,
+    "G3-315": 3,
+    "G3-640": 3,
+    "G3-337": 3,
+    "G3-294": 3,
+    "G3-340": 3,
+    "G3-376": 3
+   },
+   "kindOnly": {
+    "G3-332": "fk",
+    "G3-344": "fk",
+    "G3-315": "fk",
+    "G3-640": "fk",
+    "G3-337": "fk",
+    "G3-294": "fk",
+    "G3-340": "fk",
+    "G3-376": "fk"
+   },
+   "keyAttr": {
+    "G3-332": "mk",
+    "G3-344": "mk",
+    "G3-315": "mk",
+    "G3-640": "mk",
+    "G3-337": "mk",
+    "G3-294": "mk",
+    "G3-340": "mk",
+    "G3-376": "mk"
+   },
+   "shapesOk": [
+    "G3-332",
+    "G3-344",
+    "G3-315",
+    "G3-640",
+    "G3-337",
+    "G3-294",
+    "G3-340",
+    "G3-376"
+   ]
+  }
+ },
+ "drop": {
+  "da3-mat-tal-1000": {
+   "2:compare-order-3-digit#hvilken-plads-afgoer-det-sammenlign-tal": "[da-units-math-23] Length: a tjek has a few short parts; this lesson practises the same kind of task or is not among those that show most."
+  },
+  "da3-mat-plus-1000": {
+   "2:column-method": "[da-units-math-23] The column layout is asked where it is used: with plus and with minus."
+  },
+  "da3-mat-minus-1000": {
+   "3:use-a-calculator": "[da-units-math-23] The calculator stays in the drawer during the tjek; the lesson shows whether the pupil estimates first.",
+   "3:choose-method-exact-or-estimate": "[da-units-math-23] Which way is sensible is talked over; more than one can be right."
+  },
+  "da3-mat-tabeller-2-5": {
+   "3:mult-equal-groups": "[da-units-math-23] Equal groups are asked in the evaluering at the beginning of the year."
+  },
+  "da3-mat-tabeller-6-9": {
+   "3:commutative#brug-det-du-ved-tricks-i": "[da-units-math-23] A trick is a way, not a goal; the tjek asks the tables themselves."
+  },
+  "da3-mat-division": {
+   "3:division-repeated-subtraction": "[da-units-math-23] Taking away again and again is one way to divide; the tjek leaves the way free."
+  },
+  "da3-mat-statistik-chance": {
+   "3:scaled-graphs#min-egen-undersoegelse-fra-spoergsmaal-til": "[da-units-math-23] A survey of the pupil has no key.",
+   "3:chance-experiments": "[da-units-math-23] What comes out of the bag is different each time."
+  },
+  "da3-mat-tid-temperatur": {
+   "3:add-subtract-time": "[da-units-math-23] The tjek asks the time that has gone by; adding time is the same thinking the other way."
+  },
+  "da3-mat-broeker": {
+   "3:partition-equal-areas": "[da-units-math-23] Equal pieces are asked with halves, thirds and quarters."
+  },
+  "da3-mat-laengde-areal": {
+   "3:same-perimeter": "[da-units-math-23] Drawing another shape has many right answers.",
+   "3:same-area": "[da-units-math-23] Drawing another shape has many right answers."
+  },
+  "da3-mat-geometri": {
+   "2:symmetry-complete#spejling-tegn-den-anden-halvdel": "[da-units-math-23] The work of the hand shows on the sheet of the lesson: the finished mirror picture.",
+   "2:3d-faces-edges-vertices#klip-og-fold-fra-udfoldning-til": "[da-units-math-23] Length: a tjek has a few short parts; this lesson practises the same kind of task or is not among those that show most."
+  }
+ }
 }

@@ -21,6 +21,7 @@
     },
     {
      "point": "K:places-on-the-school-map",
+     "id": "i-luoghi-della-scuola-sulla-pianta",
      "types": [
       "G1-084"
      ],
@@ -147,6 +148,7 @@
     },
     {
      "point": "1:road-signs",
+     "id": "sulla-mia-strada-segnali-e-punti",
      "types": [
       "G1-759"
      ],
@@ -200,6 +202,7 @@
     },
     {
      "point": "1:family-generations",
+     "id": "il-mio-albero-della-famiglia",
      "types": [
       "G1-387"
      ],
@@ -335,6 +338,7 @@
     },
     {
      "point": "1:map-key",
+     "id": "la-legenda-i-segni-sulla-mappa",
      "types": [
       "G1-379"
      ],

@@ -397,6 +397,7 @@
     },
     {
      "point": "3:read-the-label",
+     "id": "a-lupa-no-rotulo",
      "types": [
       "G3-419"
      ],

@@ -3222,6 +3222,3028 @@
      ]
     }
    }
+  },
+  {
+   "id": "placement-counting-number-sense",
+   "path": "counting-number-sense",
+   "subject": "math",
+   "slug": "niveautjek-tal-og-taelling",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "status": "live",
+   "steps": [
+    {
+     "step": 1,
+     "slot": 1,
+     "unit": "da1-mat-tal-til-10",
+     "unitSlug": "tal-til-10-og-talvenner-1-klasse",
+     "lesson": 2,
+     "key": "1:compare-order-two-digit",
+     "title": "Større, mindre eller lig med",
+     "type": "G1-114",
+     "grade": "1",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da1-mat-tal-til-10",
+      "unitSlug": "tal-til-10-og-talvenner-1-klasse",
+      "lesson": 1,
+      "key": "1:write-digits-clearly",
+      "title": "Skriv tallene 0 til 9 i et ternet hæfte",
+      "grade": "1"
+     }
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "da1-mat-tal-til-20",
+     "unitSlug": "tallene-0-til-20-1-klasse",
+     "lesson": 3,
+     "key": "1:number-line-placement",
+     "title": "Hvor på tallinjen bor tallet?",
+     "type": "G1-274",
+     "grade": "1",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da1-mat-tal-til-20",
+      "unitSlug": "tallene-0-til-20-1-klasse",
+      "lesson": 1,
+      "key": "1:tens-and-ones",
+      "title": "Elleve til nitten: en tier og nogle enere",
+      "grade": "1"
+     }
+    },
+    {
+     "step": 3,
+     "slot": 3,
+     "unit": "da1-mat-tal-til-100",
+     "unitSlug": "tallene-til-100-1-klasse",
+     "lesson": 6,
+     "key": "1:skip-counting",
+     "title": "Tæl i spring på 10 og 2",
+     "type": "G1-123",
+     "grade": "1",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da1-mat-tal-til-100",
+      "unitSlug": "tallene-til-100-1-klasse",
+      "lesson": 1,
+      "key": "K:count-forward-missing",
+      "title": "Tæl videre til 100",
+      "grade": "1"
+     }
+    },
+    {
+     "step": 4,
+     "slot": 4,
+     "unit": "da1-mat-tal-til-100",
+     "unitSlug": "tallene-til-100-1-klasse",
+     "lesson": 7,
+     "key": "1:compare-order-two-digit#hvilket-tal-er-stoerst",
+     "title": "Hvilket tal er størst?",
+     "type": "G1-137",
+     "grade": "1",
+     "tasks": 3
+    },
+    {
+     "step": 5,
+     "slot": 5,
+     "unit": "da1-mat-talnavne",
+     "unitSlug": "danske-talord-halvtreds-tres-1-klasse",
+     "lesson": 3,
+     "key": "1:danish-ones-first",
+     "title": "Enerne først: syvogtredive er 37",
+     "type": "G1-181",
+     "grade": "1",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da1-mat-talnavne",
+      "unitSlug": "danske-talord-halvtreds-tres-1-klasse",
+      "lesson": 1,
+      "key": "1:danish-tens-names",
+      "title": "Halvtreds, tres, halvfjerds, firs, halvfems",
+      "grade": "1"
+     }
+    },
+    {
+     "step": 6,
+     "slot": 6,
+     "unit": "da2-mat-tal-100-igen",
+     "unitSlug": "tallene-til-100-og-talord-2-klasse",
+     "lesson": 6,
+     "key": "2:hundreds-chart-moves",
+     "title": "Hop på hundredtavlen",
+     "type": "G2-321",
+     "grade": "2",
+     "tasks": 3
+    },
+    {
+     "step": 7,
+     "slot": 7,
+     "unit": "da2-mat-tal-100-igen",
+     "unitSlug": "tallene-til-100-og-talord-2-klasse",
+     "lesson": 7,
+     "key": "2:number-line-not-from-zero",
+     "title": "Tallinjer, der ikke begynder ved nul",
+     "type": "G2-305",
+     "grade": "2",
+     "tasks": 3
+    },
+    {
+     "step": 8,
+     "slot": 8,
+     "unit": "da2-mat-tal-1000",
+     "unitSlug": "trecifrede-tal-2-klasse",
+     "lesson": 7,
+     "key": "2:hundred-more-less",
+     "title": "100 mere, 100 mindre",
+     "type": "G2-226",
+     "grade": "2",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da2-mat-tal-1000",
+      "unitSlug": "trecifrede-tal-2-klasse",
+      "lesson": 1,
+      "key": "2:read-build-3-digit",
+      "title": "Læs klodserne: hundreder, tiere og enere",
+      "grade": "2"
+     }
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "654b409d6c04e316",
+       "62951ba524ebb19d",
+       "a5cf4a182ed99a25"
+      ],
+      [
+       "89e6877229f77e2c",
+       "8a1f47f8ba00f823",
+       "fc58a49648ac730c"
+      ],
+      [
+       "20f4f34aeb4b088d",
+       "4ebf906193a09d5f",
+       "f051dd1eeeda4911"
+      ],
+      [
+       "cbcdd7fcfc0a4c4e",
+       "74b061cc84002633",
+       "c1ecb4c85ad59591"
+      ],
+      [
+       "3d26c1f52af40f8c",
+       "3252c6a5412f6524",
+       "adbbf5710ca3afdf"
+      ],
+      [
+       "0a3af13c03100ee7",
+       "c0687f1ce72f41a8",
+       "1377a34a722900d3"
+      ],
+      [
+       "58a8297e6e9c0531",
+       "4a2553ae27f08d28",
+       "65e5caa68efb0f4e"
+      ],
+      [
+       "e8437763ac2e8eaa",
+       "0e3e9ed921536df8",
+       "d076555222f5709d"
+      ]
+     ],
+     "tasks": [
+      [
+       "e005c40902dfcde9",
+       "5635c72261829344",
+       "83be2019e6b75952"
+      ],
+      [
+       "c5b2b186b670b323",
+       "449ad69b2ba8c40a",
+       "2199285505600554"
+      ],
+      [
+       "9be93675ddfa961e",
+       "6f2deb4a656ae9b6",
+       "235f74d20d13d6fa"
+      ],
+      [
+       "2a880df54ff10345",
+       "d90916027d54c86a",
+       "89e07e658962ea81"
+      ],
+      [
+       "e326486d374644de",
+       "f0c5871e88d68114",
+       "11c5947254499560"
+      ],
+      [
+       "7c182b21d64629f3",
+       "1a90709f21fa3391",
+       "e7f84fa2a92018cb"
+      ],
+      [
+       "1ca797ad364094e4",
+       "85a9da7f9fc948ac",
+       "f33a481bd91044a9"
+      ],
+      [
+       "7679c326789d309b",
+       "daf2eae73784f944",
+       "7e6e50e954f9b7a7"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:949609bc3a91ed34"
+       ],
+       [
+        "tk:1da67a7c3b65af25"
+       ],
+       [
+        "tk:07202da499c2b5db"
+       ]
+      ],
+      [
+       [
+        "tk:9117f23e26f978db"
+       ],
+       [
+        "tk:d48d98e9b27738bd"
+       ],
+       [
+        "tk:caceca1f1dfc46ef"
+       ]
+      ],
+      [
+       [
+        "tk:535721a848b50e54"
+       ],
+       [
+        "tk:8389cf6f7489910d"
+       ],
+       [
+        "tk:ec9ddacc6097d681"
+       ]
+      ],
+      [
+       [
+        "tk:2995407522729ff6"
+       ],
+       [
+        "tk:f1851f18af7cb727"
+       ],
+       [
+        "tk:095a640e2f36c399"
+       ]
+      ],
+      [
+       [
+        "tk:58d8fa6252a08340"
+       ],
+       [
+        "tk:862f78aed3171bc0"
+       ],
+       [
+        "tk:c636434c778f5b32"
+       ]
+      ],
+      [
+       [
+        "tk:28fdeaffdd1f6777"
+       ],
+       [
+        "tk:15c7b8c045a72543"
+       ],
+       [
+        "tk:84c8276101c96344"
+       ]
+      ],
+      [
+       [
+        "tk:c0cb79a8bfc58407"
+       ],
+       [
+        "tk:61f6308da9599ee3"
+       ],
+       [
+        "tk:755f05d5279eb247"
+       ]
+      ],
+      [
+       [
+        "tk:d7328f62f04cd54c"
+       ],
+       [
+        "tk:50d7accac928992a"
+       ],
+       [
+        "tk:1d6f24dc272c46b5"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "ba20bdf53e196048",
+       "e672995dc8947bef",
+       "8f4ccdea604169da"
+      ],
+      [
+       "f69eb2f3376eac0f",
+       "ec0c968e79466606",
+       "18b386e9de8cc6a3"
+      ],
+      [
+       "349d3c92e742d45e",
+       "26201ea336d11b87",
+       "68f81771128f7eb6"
+      ],
+      [
+       "8b34b3ce515f0592",
+       "f7772c7f8a88c8c4",
+       "093402b5f0587b8e"
+      ],
+      [
+       "dd9f8db2dc5be8d4",
+       "ea9b55666ae0ef46",
+       "d1b5ccd2df8534e1"
+      ],
+      [
+       "6b8d2498c9c70d58",
+       "b3d8114855bbdc87",
+       "0b8a18a4411a1c84"
+      ],
+      [
+       "737bb81e7723c052",
+       "a5c35811de3bf237",
+       "cd43e402b3a11f68"
+      ],
+      [
+       "f4f3683e1897b60e",
+       "90291b7292c3db19",
+       "ef1e9e193dfb02ed"
+      ]
+     ],
+     "tasks": [
+      [
+       "049f17e7c8a1a19f",
+       "f81aa8ec189dfbdf",
+       "ae8f87ba9cfda192"
+      ],
+      [
+       "9880ad23f01c6a06",
+       "1aec445baa28f9bc",
+       "7d6e8e607e9a6e06"
+      ],
+      [
+       "1e080c04becea929",
+       "04062cc7aa842c41",
+       "7295ae09353044ac"
+      ],
+      [
+       "8629574f80653a2e",
+       "32c016b73e908939",
+       "4e94c0c62b8b2d4a"
+      ],
+      [
+       "49b671098a84072a",
+       "811b5dabce176170",
+       "9cd95def2f563bf6"
+      ],
+      [
+       "3ae9bbd4f282a6a7",
+       "6147fb18a908000c",
+       "2a2a2f7b6e002ba5"
+      ],
+      [
+       "a49f7845f4e19c8b",
+       "373d70cc46e8b10d",
+       "34ee9c2a6b533622"
+      ],
+      [
+       "6c84d7094b04c522",
+       "2cb5510f081f0d63",
+       "e7cbeef321b05321"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:6dddc8d75c7e18fe"
+       ],
+       [
+        "tk:1d353d20b1d0dfed"
+       ],
+       [
+        "tk:1bfd444563d45005"
+       ]
+      ],
+      [
+       [
+        "tk:b16b6dc2043d7d06"
+       ],
+       [
+        "tk:0b22ad6033dcc772"
+       ],
+       [
+        "tk:528a1e84bbc14aba"
+       ]
+      ],
+      [
+       [
+        "tk:de991934fb63459a"
+       ],
+       [
+        "tk:5a2b4837b02670c4"
+       ],
+       [
+        "tk:ce2f76a75f53b738"
+       ]
+      ],
+      [
+       [
+        "tk:9bbf7feb5b2d574c"
+       ],
+       [
+        "tk:642eba2c5e49052e"
+       ],
+       [
+        "tk:84554ee63714a24d"
+       ]
+      ],
+      [
+       [
+        "tk:9db6fddcf93ab684"
+       ],
+       [
+        "tk:94eb3779ee1cac82"
+       ],
+       [
+        "tk:6f55ed1a4d7c3580"
+       ]
+      ],
+      [
+       [
+        "tk:ac61e113c92546b5"
+       ],
+       [
+        "tk:da832bfdb3fabc87"
+       ],
+       [
+        "tk:3a8410baecb3ef57"
+       ]
+      ],
+      [
+       [
+        "tk:98e7056c77580718"
+       ],
+       [
+        "tk:67fee9edc7462c2d"
+       ],
+       [
+        "tk:7249f078927eb96e"
+       ]
+      ],
+      [
+       [
+        "tk:3cdfbcb4a06b5b18"
+       ],
+       [
+        "tk:53153dc64611bf23"
+       ],
+       [
+        "tk:0a7d9b6d9de9eb56"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "placement-addition-subtraction-facts",
+   "path": "addition-subtraction-facts",
+   "subject": "math",
+   "slug": "niveautjek-plus-og-minus",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "status": "live",
+   "steps": [
+    {
+     "step": 1,
+     "slot": 1,
+     "unit": "da1-mat-tal-til-10",
+     "unitSlug": "tal-til-10-og-talvenner-1-klasse",
+     "lesson": 6,
+     "key": "1:make-10",
+     "title": "Tiervenner: to tal, der giver 10",
+     "type": "G1-106",
+     "grade": "1",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da1-mat-tal-til-10",
+      "unitSlug": "tal-til-10-og-talvenner-1-klasse",
+      "lesson": 3,
+      "key": "K:number-bonds-k",
+      "title": "Talvenner til 5 og 6",
+      "grade": "1"
+     }
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "da1-mat-plus-minus-10",
+     "unitSlug": "plus-og-minus-til-10-1-klasse",
+     "lesson": 8,
+     "key": "1:fluency-within-20",
+     "title": "Hovedregning til 10",
+     "type": "G1-214",
+     "grade": "1",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da1-mat-plus-minus-10",
+      "unitSlug": "plus-og-minus-til-10-1-klasse",
+      "lesson": 1,
+      "key": "1:add-within-10-models",
+      "title": "Læg sammen med billeder og dominobrikker",
+      "grade": "1"
+     }
+    },
+    {
+     "step": 3,
+     "slot": 3,
+     "unit": "da1-mat-plus-20",
+     "unitSlug": "plus-over-tieren-1-klasse",
+     "lesson": 3,
+     "key": "1:fluency-within-20#foerst-til-tieren-saa-resten",
+     "title": "Først til tieren, så resten",
+     "type": "G1-439",
+     "grade": "1",
+     "tasks": 3
+    },
+    {
+     "step": 4,
+     "slot": 4,
+     "unit": "da1-mat-minus-20",
+     "unitSlug": "minus-til-20-1-klasse",
+     "lesson": 1,
+     "key": "1:fluency-within-20#minus-ned-over-tieren",
+     "title": "Minus ned over tieren",
+     "type": "G1-556",
+     "grade": "1",
+     "tasks": 3
+    },
+    {
+     "step": 5,
+     "slot": 5,
+     "unit": "da2-mat-plus-minus-100",
+     "unitSlug": "plus-og-minus-til-100-2-klasse",
+     "lesson": 4,
+     "key": "1:open-number-line",
+     "title": "Plus med hop på den tomme tallinje",
+     "type": "G2-500",
+     "grade": "2",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da2-mat-plus-minus-100",
+      "unitSlug": "plus-og-minus-til-100-2-klasse",
+      "lesson": 1,
+      "key": "1:mental-math-to-100",
+      "title": "Læg tiere til, læg enere til",
+      "grade": "2"
+     }
+    },
+    {
+     "step": 6,
+     "slot": 6,
+     "unit": "da2-mat-plus-minus-100",
+     "unitSlug": "plus-og-minus-til-100-2-klasse",
+     "lesson": 5,
+     "key": "1:open-number-line#minus-med-hop-paa-den-tomme",
+     "title": "Minus med hop på den tomme tallinje",
+     "type": "G2-501",
+     "grade": "2",
+     "tasks": 3
+    },
+    {
+     "step": 7,
+     "slot": 7,
+     "unit": "da3-mat-plus-1000",
+     "unitSlug": "plus-med-trecifrede-tal-3-klasse",
+     "lesson": 4,
+     "key": "3:column-regrouping#trecifret-plus-med-mente",
+     "title": "Trecifret plus med mente",
+     "type": "G3-361",
+     "grade": "3",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da3-mat-plus-1000",
+      "unitSlug": "plus-med-trecifrede-tal-3-klasse",
+      "lesson": 1,
+      "key": "3:add-sub-by-place-value",
+      "title": "Skriv dine mellemregninger: 247 + 135",
+      "grade": "3"
+     }
+    },
+    {
+     "step": 8,
+     "slot": 8,
+     "unit": "da3-mat-minus-1000",
+     "unitSlug": "minus-og-lommeregner-3-klasse",
+     "lesson": 2,
+     "key": "2:column-method#minus-med-veksling-op-til-1",
+     "title": "Minus med veksling op til 1.000",
+     "type": "G2-502",
+     "grade": "3",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da3-mat-minus-1000",
+      "unitSlug": "minus-og-lommeregner-3-klasse",
+      "lesson": 1,
+      "key": "2:column-method#minus-med-opstilling-veksl-en-tier",
+      "title": "Minus med opstilling: øverst det, du har",
+      "grade": "3"
+     }
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "2d93fba66283f8ee",
+       "2c59097995ae7e22",
+       "9006c8cb2fa662d3"
+      ],
+      [
+       "26ae1d54f6a7fdb7",
+       "746aaea0ac88ab9e",
+       "44fe85e9ec1cc77e"
+      ],
+      [
+       "12fb5d6050cf0c32",
+       "5e30c96a884fd424",
+       "b75a99eba323b212"
+      ],
+      [
+       "5b7f118df1025a11",
+       "786f12f504d26dae",
+       "21ef2183e70666ff"
+      ],
+      [
+       "73f225ca6c717f63",
+       "2cf1893f1fe96521",
+       "a985fb2cc9a68a1d"
+      ],
+      [
+       "417ef5abf11d65f9",
+       "d7f1135e16b2b0ef",
+       "0b264df588f28d2c"
+      ],
+      [
+       "6e374d19e3e8c31c",
+       "89378778f0f5a16e",
+       "d4f6e7686663551a"
+      ],
+      [
+       "a23aaf7f277042fb",
+       "670636763de07427",
+       "06386c14ca7f5389"
+      ]
+     ],
+     "tasks": [
+      [
+       "0086a511d5bc8f0c",
+       "e63feee6d6985651",
+       "fb5910e2b78bee8f"
+      ],
+      [
+       "0118bb7593a14db0",
+       "ab5601761b6ba25f",
+       "964ec8deab4e39a4"
+      ],
+      [
+       "178586dc2b8e2f19",
+       "172b61638ff90b96",
+       "50b8e247db13ebb8"
+      ],
+      [
+       "fa0c5363834513ff",
+       "a3863b72bf5831f1",
+       "059422d89341dae7"
+      ],
+      [
+       "779547f214bd2c16",
+       "7a4c6c87f1e4ab17",
+       "b9cbc1724ef2959a"
+      ],
+      [
+       "584c587693459efb",
+       "952d46ad48ca2f46",
+       "6fe23ec4435ac99e"
+      ],
+      [
+       "d1f69d0d741a8962",
+       "d845eb6620606b7f",
+       "42240baa23987fb4"
+      ],
+      [
+       "2345ecdd0967ce54",
+       "d38081d1ac401541",
+       "624cf5d95c969154"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:5f3a92ce111002d0"
+       ],
+       [
+        "tk:26be2c6aa36d6f4e"
+       ],
+       [
+        "tk:b1df660942ae569f"
+       ]
+      ],
+      [
+       [
+        "tk:b5642cf9a3e0b2d6"
+       ],
+       [
+        "tk:c5424b2e552491c4"
+       ],
+       [
+        "tk:130f84b59e320f94"
+       ]
+      ],
+      [
+       [
+        "tk:bcea0584fd6460b5"
+       ],
+       [
+        "tk:e3446109172d38a2"
+       ],
+       [
+        "tk:89f34d616bca12f1"
+       ]
+      ],
+      [
+       [
+        "tk:0da673949c142bd6"
+       ],
+       [
+        "tk:7137f85caf5a3451"
+       ],
+       [
+        "tk:063b65105142af1e"
+       ]
+      ],
+      [
+       [
+        "tk:ef666ccee94dd6a8"
+       ],
+       [
+        "tk:6635388eefb4b831"
+       ],
+       [
+        "tk:c1a0fdb13f366c1f"
+       ]
+      ],
+      [
+       [
+        "tk:eee2d42419ae68e6"
+       ],
+       [
+        "tk:60941e69dd196d35"
+       ],
+       [
+        "tk:637f39cf248bb46c"
+       ]
+      ],
+      [
+       [
+        "tk:1e83eeba0fb16a6d"
+       ],
+       [
+        "tk:b485a95c85df6972"
+       ],
+       [
+        "tk:e61d6f5a7d5488cb"
+       ]
+      ],
+      [
+       [
+        "tk:8ae3fde2293b89fb"
+       ],
+       [
+        "tk:9bad9bd737ffcc08"
+       ],
+       [
+        "tk:f6e978e452282b01"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own + 1/1 r0 · 1",
+       "own − 1/1 r0 · 1",
+       "own − 1/1 r0 · 1"
+      ],
+      [
+       "own + 1/1 r1 · 1",
+       "own + 1/1 r1 · 1",
+       "own + 1/1 r1 · 1"
+      ],
+      [
+       "own − 2/1 r1 · 1",
+       "own − 2/1 r1 · 1",
+       "own − 2/1 r1 · 1"
+      ],
+      [
+       "own + 2/2 r1 · 1",
+       "own + 2/2 r1 · 1",
+       "own + 2/2 r0 · 1"
+      ],
+      [
+       "own − 2/2 r1 · 1",
+       "own − 2/2 r1 · 1",
+       "own − 2/2 r0 · 1"
+      ],
+      [
+       "own + 3/3 r1 · 1",
+       "own + 3/3 r1 · 1",
+       "own + 3/3 r1 · 1"
+      ],
+      [
+       "own − 3/3 r1 · 1",
+       "own − 3/3 r1 · 1",
+       "own − 3/3 r1 · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "def0400536300c63",
+       "a8a9cf34a8b931cd",
+       "b7986b94490b81a8"
+      ],
+      [
+       "b1a4b55c6d112e20",
+       "96893a95c627cd9a",
+       "5d8ae2337e5482ec"
+      ],
+      [
+       "c327df700fe437fa",
+       "1afee40025d8e5c1",
+       "fe12032282347cd0"
+      ],
+      [
+       "c8b0a04823863b5b",
+       "097198c22ab19420",
+       "b747baa5c8d01c56"
+      ],
+      [
+       "9be90e1b1560521d",
+       "7d0459542e031866",
+       "438c2049c61e0ecf"
+      ],
+      [
+       "61746b43afadb1bf",
+       "7df0cb09e455d333",
+       "c3feada6f5648e1f"
+      ],
+      [
+       "e242ef57c9021134",
+       "90fb20f804990bcb",
+       "c9008212c8a2402f"
+      ],
+      [
+       "17706ce134e02729",
+       "7134f305ea20da5d",
+       "1404fe39a4217671"
+      ]
+     ],
+     "tasks": [
+      [
+       "41ba181e502bee9e",
+       "248cb5eae3e42a4f",
+       "475871e812654984"
+      ],
+      [
+       "4b5a3258426f170e",
+       "a14c8a4e6ba95144",
+       "aa734fc5d030ddb9"
+      ],
+      [
+       "9af707443b3da464",
+       "93543ce7b27f1289",
+       "400fef837ed7e109"
+      ],
+      [
+       "67f42a280643087c",
+       "943e54c88ddf3243",
+       "a167e258b931a41c"
+      ],
+      [
+       "bd2d5c14d127d8e2",
+       "cf46710de58925c6",
+       "4de8961af826bf52"
+      ],
+      [
+       "3935e4c992e23bc0",
+       "8230cb59fdd4cd90",
+       "6215c4974c9b5882"
+      ],
+      [
+       "bac2397189e48709",
+       "62cea79cd35a1c81",
+       "1914560bb23caaa9"
+      ],
+      [
+       "33df81680377386a",
+       "fd57b5a6c59f9377",
+       "64bbe60a5760b8b1"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:f74d57a4cfc135fb"
+       ],
+       [
+        "tk:799a9d4cf97e4e85"
+       ],
+       [
+        "tk:2636226b36efdecd"
+       ]
+      ],
+      [
+       [
+        "tk:ed64486cb3f756e7"
+       ],
+       [
+        "tk:0cc90e950d6789ae"
+       ],
+       [
+        "tk:f2212b632ee76f36"
+       ]
+      ],
+      [
+       [
+        "tk:24124a988c61c835"
+       ],
+       [
+        "tk:ebee26a17d319d8a"
+       ],
+       [
+        "tk:504ba90b3536cbfd"
+       ]
+      ],
+      [
+       [
+        "tk:ca996aa0c54fae40"
+       ],
+       [
+        "tk:04aef6dd4babd983"
+       ],
+       [
+        "tk:926fb3a184b1a577"
+       ]
+      ],
+      [
+       [
+        "tk:c6463a0e009b7881"
+       ],
+       [
+        "tk:23c8e13892bd24fa"
+       ],
+       [
+        "tk:e759ea3d11819894"
+       ]
+      ],
+      [
+       [
+        "tk:f4c168c15f7372c1"
+       ],
+       [
+        "tk:56e389cbb517f7c6"
+       ],
+       [
+        "tk:977e174c21bb5e68"
+       ]
+      ],
+      [
+       [
+        "tk:d0aa1c4cb1ba8b7a"
+       ],
+       [
+        "tk:a3af114cfde2b229"
+       ],
+       [
+        "tk:ac9af96755a828c6"
+       ]
+      ],
+      [
+       [
+        "tk:819fef9205bf214a"
+       ],
+       [
+        "tk:07b21ed6e306b09d"
+       ],
+       [
+        "tk:441a229dfcd519d1"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own + 1/1 r0 · 1",
+       "own − 1/1 r0 · 1",
+       "own − 1/1 r0 · 1"
+      ],
+      [
+       "own + 1/1 r1 · 1",
+       "own + 1/1 r1 · 1",
+       "own + 1/1 r1 · 1"
+      ],
+      [
+       "own − 2/1 r1 · 1",
+       "own − 2/1 r1 · 1",
+       "own − 2/1 r1 · 1"
+      ],
+      [
+       "own + 2/2 r1 · 1",
+       "own + 2/2 r1 · 1",
+       "own + 2/2 r0 · 1"
+      ],
+      [
+       "own − 2/2 r1 · 1",
+       "own − 2/2 r1 · 1",
+       "own − 2/2 r0 · 1"
+      ],
+      [
+       "own + 3/3 r1 · 1",
+       "own + 3/3 r1 · 1",
+       "own + 3/3 r1 · 1"
+      ],
+      [
+       "own − 3/3 r1 · 1",
+       "own − 3/3 r1 · 1",
+       "own − 3/3 r1 · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "placement-place-value",
+   "path": "place-value",
+   "subject": "math",
+   "slug": "niveautjek-enere-tiere-hundreder",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "status": "live",
+   "steps": [
+    {
+     "step": 1,
+     "slot": 1,
+     "unit": "da1-mat-tal-til-20",
+     "unitSlug": "tallene-0-til-20-1-klasse",
+     "lesson": 1,
+     "key": "1:tens-and-ones",
+     "title": "Elleve til nitten: en tier og nogle enere",
+     "type": "G1-564",
+     "grade": "1",
+     "tasks": 3
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "da1-mat-tal-til-100",
+     "unitSlug": "tallene-til-100-1-klasse",
+     "lesson": 4,
+     "key": "1:tens-and-ones#tiere-og-enere",
+     "title": "Tiere og enere",
+     "type": "G1-120",
+     "grade": "1",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da1-mat-tal-til-100",
+      "unitSlug": "tallene-til-100-1-klasse",
+      "lesson": 3,
+      "key": "1:tens-and-ones#tael-i-tiere-10-20-30",
+      "title": "Tæl i tiere: 10, 20, 30",
+      "grade": "1"
+     }
+    },
+    {
+     "step": 3,
+     "slot": 3,
+     "unit": "da1-mat-tal-til-100",
+     "unitSlug": "tallene-til-100-1-klasse",
+     "lesson": 5,
+     "key": "1:one-ten-more-less",
+     "title": "1 mere, 10 mere",
+     "type": "G1-131",
+     "grade": "1",
+     "tasks": 3
+    },
+    {
+     "step": 4,
+     "slot": 4,
+     "unit": "da2-mat-tal-100-igen",
+     "unitSlug": "tallene-til-100-og-talord-2-klasse",
+     "lesson": 3,
+     "key": "2:bundle-ten-ones",
+     "title": "Bundt ti: tiere og enere",
+     "type": "G1-560",
+     "grade": "2",
+     "tasks": 3
+    },
+    {
+     "step": 5,
+     "slot": 5,
+     "unit": "da2-mat-tal-1000",
+     "unitSlug": "trecifrede-tal-2-klasse",
+     "lesson": 1,
+     "key": "2:read-build-3-digit",
+     "title": "Læs klodserne: hundreder, tiere og enere",
+     "type": "G2-222",
+     "grade": "2",
+     "tasks": 3
+    },
+    {
+     "step": 6,
+     "slot": 6,
+     "unit": "da2-mat-tal-1000",
+     "unitSlug": "trecifrede-tal-2-klasse",
+     "lesson": 5,
+     "key": "2:expanded-form-digit-value#cifferdetektiv-hvad-er-cifferet-vaerd",
+     "title": "Cifferdetektiv: hvad er cifferet værd?",
+     "type": "G2-225",
+     "grade": "2",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da2-mat-tal-1000",
+      "unitSlug": "trecifrede-tal-2-klasse",
+      "lesson": 4,
+      "key": "2:expanded-form-digit-value",
+      "title": "Del tallet op: 347 = 300 + 40 + 7",
+      "grade": "2"
+     }
+    },
+    {
+     "step": 7,
+     "slot": 7,
+     "unit": "da3-mat-tal-1000",
+     "unitSlug": "tal-til-1000-og-afrunding-3-klasse",
+     "lesson": 1,
+     "key": "3:thousand-bundled",
+     "title": "Tusind: 10 hundreder er 100 tiere",
+     "type": "G3-282",
+     "grade": "3",
+     "tasks": 3
+    },
+    {
+     "step": 8,
+     "slot": 8,
+     "unit": "da3-mat-tal-1000",
+     "unitSlug": "tal-til-1000-og-afrunding-3-klasse",
+     "lesson": 6,
+     "key": "3:rounding",
+     "title": "Afrund til nærmeste hundrede",
+     "type": "G3-388",
+     "grade": "3",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da3-mat-tal-1000",
+      "unitSlug": "tal-til-1000-og-afrunding-3-klasse",
+      "lesson": 5,
+      "key": "2:round-to-ten",
+      "title": "Afrund til nærmeste tier",
+      "grade": "3"
+     }
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "00f51ec5e0b38912",
+       "30c96c43a19bb4eb",
+       "0278d2194a3a688f"
+      ],
+      [
+       "1add1518e2f19de7",
+       "952d3bd80325b733",
+       "0d6c9c88066043a3"
+      ],
+      [
+       "125bbc95d454735b",
+       "675946ce0770f087",
+       "ab0e5239f1a32573"
+      ],
+      [
+       "cd5b8dce690a2a99",
+       "097bb3e997da5cbf",
+       "57bf3432710a8ad1"
+      ],
+      [
+       "b04fdda1eadcde84",
+       "4666f7d346f56fc9",
+       "625d98147ba932c1"
+      ],
+      [
+       "4fec7e5402287e85",
+       "9d12b8abd9c2e137",
+       "204ff8311713b933"
+      ],
+      [
+       "c419f6e201e9dff7",
+       "d2ebeab8b786c2e8",
+       "7cde5633202f2057"
+      ],
+      [
+       "1ba4d1e0c858f716",
+       "c0023b4442fc91f4",
+       "b607fd96608db1e4"
+      ]
+     ],
+     "tasks": [
+      [
+       "39f92a43a74527f2",
+       "931dc3d818e2d571",
+       "67acdebc0b507453"
+      ],
+      [
+       "9067b3b1afcd25e0",
+       "a53f26fd3e2839a3",
+       "fdf6dc1b25debcbf"
+      ],
+      [
+       "62efe7eed784dbb0",
+       "9dd8e40b9382deea",
+       "2c500a12fd43b068"
+      ],
+      [
+       "6b794f776fa2ce38",
+       "daa55c2212b6c830",
+       "2881dda5f0335c31"
+      ],
+      [
+       "6c1f1b52048446dc",
+       "9f85d1eb91a123b0",
+       "3de599145767ccc8"
+      ],
+      [
+       "c5b0dfb68a0af626",
+       "075972cea95d63fb",
+       "73c297e055a20eea"
+      ],
+      [
+       "45fc2e6c2c31d8f2",
+       "898ea112916f9174",
+       "a20a358db1108212"
+      ],
+      [
+       "f185ab8438a85d08",
+       "117e66cfae110c25",
+       "f6b6cfd1f909cd2e"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:2cb53319c6576826"
+       ],
+       [
+        "tk:f1ea238afd2533d0"
+       ],
+       [
+        "tk:0692cc77bfafea8a"
+       ]
+      ],
+      [
+       [
+        "tk:bfe17a55539884b3"
+       ],
+       [
+        "tk:c32352a5a546e48b"
+       ],
+       [
+        "tk:ecba48fdce9579bd"
+       ]
+      ],
+      [
+       [
+        "tk:b2aff7f7b3c2e7a9"
+       ],
+       [
+        "tk:df73b77ac84fb7cf"
+       ],
+       [
+        "tk:bfc51e05eff14b72"
+       ]
+      ],
+      [
+       [
+        "tk:11d5d61f8dfc6f1c"
+       ],
+       [
+        "tk:056afb554c38f361"
+       ],
+       [
+        "tk:bc5496a6b209fd23"
+       ]
+      ],
+      [
+       [
+        "tk:0dda61f2fd746314"
+       ],
+       [
+        "tk:f82af522976388c7"
+       ],
+       [
+        "tk:360c4a9cae464649"
+       ]
+      ],
+      [
+       [
+        "tk:56b1ba3e45aeba49"
+       ],
+       [
+        "tk:b84000bb6f0d2f79"
+       ],
+       [
+        "tk:31c6d86384788eed"
+       ]
+      ],
+      [
+       [
+        "tk:5b64f0350debc3d9"
+       ],
+       [
+        "tk:031049bc038351a3"
+       ],
+       [
+        "tk:b24ed9fef0e218f4"
+       ]
+      ],
+      [
+       [
+        "tk:5207360c5d6d8d6e"
+       ],
+       [
+        "tk:050236be76c1a95c"
+       ],
+       [
+        "tk:d91b419f4b54d135"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "b707820e8e91dea3",
+       "f9418b095da45c76",
+       "01bb2f1024abf3ae"
+      ],
+      [
+       "e339954eab4df6ae",
+       "edebe82379c912c5",
+       "52489fd1988b53c6"
+      ],
+      [
+       "769d556d0eb7c45d",
+       "8307e7ec79fe6862",
+       "541346d9cff95294"
+      ],
+      [
+       "6ed5c6c347d1f0c3",
+       "37410929df62b586",
+       "f0966d836cc815e7"
+      ],
+      [
+       "d6414cd2fb62ae2e",
+       "67ae542d9b4aaf93",
+       "108a10060fae98a2"
+      ],
+      [
+       "fdba5f7453454fc8",
+       "2b2cfd0931ee044c",
+       "e55d1f82bcb5e603"
+      ],
+      [
+       "9bbf431ed16b0fa9",
+       "a455d7770b253952",
+       "54ecc23e8fc32cb1"
+      ],
+      [
+       "32801c6299689759",
+       "7279bd5402c71560",
+       "f7590cead98f56a0"
+      ]
+     ],
+     "tasks": [
+      [
+       "cf7e258ec2176da5",
+       "d9623c7f73a38847",
+       "74e987299a8b3a01"
+      ],
+      [
+       "48544eebbe112d11",
+       "8c11f369822d9519",
+       "f0a56c5cc21b64c3"
+      ],
+      [
+       "d13dc6607d8bc8b7",
+       "cdd1bf74cf731e67",
+       "4ac90645eca61d59"
+      ],
+      [
+       "2328ed561e9bb7cb",
+       "282f883d750a52b3",
+       "4b6f982b32f78e59"
+      ],
+      [
+       "c753339fd5810851",
+       "1607f544812134a4",
+       "efeed4afaf62b771"
+      ],
+      [
+       "9c0f38c65b4c51b5",
+       "ea17c99fa16b9642",
+       "e7af2c2a94ac4e18"
+      ],
+      [
+       "0c74b43a9974331a",
+       "8c4c480233ca2cc9",
+       "33fd195102f8ab0e"
+      ],
+      [
+       "813002e81d412100",
+       "4c89b9581bcff108",
+       "b64f6081cfb2a14d"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:b3fbc605e9396dfb"
+       ],
+       [
+        "tk:879ef146ee69b119"
+       ],
+       [
+        "tk:55b4a5067dbd6287"
+       ]
+      ],
+      [
+       [
+        "tk:1d63038ad2a4b5cf"
+       ],
+       [
+        "tk:1dd928cdbb56222d"
+       ],
+       [
+        "tk:98229541dbe37dd7"
+       ]
+      ],
+      [
+       [
+        "tk:a6df8d4b4fc6de52"
+       ],
+       [
+        "tk:16d14a03a0b196d1"
+       ],
+       [
+        "tk:c66f7ef3a8dd7362"
+       ]
+      ],
+      [
+       [
+        "tk:7d0ca6ff047e9e1e"
+       ],
+       [
+        "tk:349c0f9b36ae89de"
+       ],
+       [
+        "tk:c448c78fc4d37736"
+       ]
+      ],
+      [
+       [
+        "tk:a46d285e110a25e2"
+       ],
+       [
+        "tk:3ab6904a92ce6f86"
+       ],
+       [
+        "tk:bdbf82328e5c5c25"
+       ]
+      ],
+      [
+       [
+        "tk:4f1e86115af52dbf"
+       ],
+       [
+        "tk:f6f2ead91104b7f3"
+       ],
+       [
+        "tk:88567affa9a88076"
+       ]
+      ],
+      [
+       [
+        "tk:6a29c7a9bbbd89b7"
+       ],
+       [
+        "tk:7caa25015a76a23f"
+       ],
+       [
+        "tk:760f44b1d11d236d"
+       ]
+      ],
+      [
+       [
+        "tk:8521e39152e50c67"
+       ],
+       [
+        "tk:3a47be73a6f2db39"
+       ],
+       [
+        "tk:fdc0ec8e509f8c8d"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "placement-multiplication-facts",
+   "path": "multiplication-facts",
+   "subject": "math",
+   "slug": "niveautjek-gangetabeller",
+   "grades": [
+    "2",
+    "3"
+   ],
+   "status": "live",
+   "steps": [
+    {
+     "step": 1,
+     "slot": 1,
+     "unit": "da2-mat-gange",
+     "unitSlug": "gange-som-gentaget-plus-2-klasse",
+     "lesson": 2,
+     "key": "2:equal-groups-times#fra-plus-til-gange-5-5",
+     "title": "Fra plus til gange: 5 + 5 + 5 = 3 · 5",
+     "type": "G2-210",
+     "grade": "2",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da2-mat-gange",
+      "unitSlug": "gange-som-gentaget-plus-2-klasse",
+      "lesson": 1,
+      "key": "2:equal-groups-times",
+      "title": "Lige store grupper: læg sammen igen og igen",
+      "grade": "2"
+     }
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "da2-mat-gange",
+     "unitSlug": "gange-som-gentaget-plus-2-klasse",
+     "lesson": 6,
+     "key": "2:skip-count-3-4",
+     "title": "Tæl i spring på 3 og 4",
+     "type": "G2-207",
+     "grade": "2",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da2-mat-gange",
+      "unitSlug": "gange-som-gentaget-plus-2-klasse",
+      "lesson": 5,
+      "key": "1:skip-counting#tael-i-grupper-paa-to-fem",
+      "title": "Tæl i grupper på to, fem og ti",
+      "grade": "2"
+     }
+    },
+    {
+     "step": 3,
+     "slot": 3,
+     "unit": "da3-mat-tabeller-2-5",
+     "unitSlug": "gangetabeller-2-3-4-5-og-10-3-klasse",
+     "lesson": 4,
+     "key": "3:times-tables#5-tabellen-og-10-tabellen",
+     "title": "5-tabellen og 10-tabellen",
+     "type": "G3-365",
+     "grade": "3",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da3-mat-tabeller-2-5",
+      "unitSlug": "gangetabeller-2-3-4-5-og-10-3-klasse",
+      "lesson": 1,
+      "key": "3:mult-equal-groups",
+      "title": "Lige store grupper: hvor mange i alt?",
+      "grade": "3"
+     }
+    },
+    {
+     "step": 4,
+     "slot": 4,
+     "unit": "da3-mat-tabeller-2-5",
+     "unitSlug": "gangetabeller-2-3-4-5-og-10-3-klasse",
+     "lesson": 6,
+     "key": "3:times-tables#4-tabellen",
+     "title": "4-tabellen",
+     "type": "G3-368",
+     "grade": "3",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da3-mat-tabeller-2-5",
+      "unitSlug": "gangetabeller-2-3-4-5-og-10-3-klasse",
+      "lesson": 5,
+      "key": "3:times-tables#3-tabellen",
+      "title": "3-tabellen",
+      "grade": "3"
+     }
+    },
+    {
+     "step": 5,
+     "slot": 5,
+     "unit": "da3-mat-tabeller-6-9",
+     "unitSlug": "gangetabeller-6-7-8-og-9-3-klasse",
+     "lesson": 1,
+     "key": "3:times-tables#6-tabellen-med-smarte-tricks",
+     "title": "6-tabellen med smarte tricks",
+     "type": "G3-402",
+     "grade": "3",
+     "tasks": 3
+    },
+    {
+     "step": 6,
+     "slot": 6,
+     "unit": "da3-mat-tabeller-6-9",
+     "unitSlug": "gangetabeller-6-7-8-og-9-3-klasse",
+     "lesson": 3,
+     "key": "3:times-tables#8-tabellen",
+     "title": "8-tabellen",
+     "type": "G3-404",
+     "grade": "3",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da3-mat-tabeller-6-9",
+      "unitSlug": "gangetabeller-6-7-8-og-9-3-klasse",
+      "lesson": 2,
+      "key": "3:times-tables#7-tabellen",
+      "title": "7-tabellen",
+      "grade": "3"
+     }
+    },
+    {
+     "step": 7,
+     "slot": 7,
+     "unit": "da3-mat-tabeller-6-9",
+     "unitSlug": "gangetabeller-6-7-8-og-9-3-klasse",
+     "lesson": 4,
+     "key": "3:times-tables#9-tabellen",
+     "title": "9-tabellen",
+     "type": "G3-405",
+     "grade": "3",
+     "tasks": 3
+    },
+    {
+     "step": 8,
+     "slot": 8,
+     "unit": "da3-mat-division",
+     "unitSlug": "division-og-rest-3-klasse",
+     "lesson": 4,
+     "key": "3:mult-div-relationship#find-den-manglende-faktor",
+     "title": "Find den manglende faktor",
+     "type": "G3-312",
+     "grade": "3",
+     "tasks": 3,
+     "startAt": {
+      "unit": "da3-mat-division",
+      "unitSlug": "division-og-rest-3-klasse",
+      "lesson": 1,
+      "key": "3:division-sharing",
+      "title": "Del det op: hvor mange får hver?",
+      "grade": "3"
+     }
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "646ffa3137ef7238",
+       "8584a5e59e29cbeb",
+       "55d1f320572ad703"
+      ],
+      [
+       "7deb647e06061661",
+       "d8b99051afa0f6ac",
+       "c70f58d6d2c6c7fd"
+      ],
+      [
+       "dec9aba6b5ab6d1a",
+       "eeaaee1c24db9bbc",
+       "ed216ee4349dd541"
+      ],
+      [
+       "ec0a80e8ee325261",
+       "e4d4ad5a0841a019",
+       "7be2699cabfab0ab"
+      ],
+      [
+       "11194fc5b7d37dbf",
+       "6bb91edac7219eb7",
+       "15c4fb0d83efe3c0"
+      ],
+      [
+       "c4e9020eeec74b23",
+       "318a5c630bc9fdff",
+       "37cbbefc86c87c7a"
+      ],
+      [
+       "844130670311958a",
+       "232f94f76482c2c1",
+       "acf619b6b4c0d9a4"
+      ],
+      [
+       "b918821ba1df9543",
+       "ba15acebe06a2cd8",
+       "d5bd4f2a02aeb415"
+      ]
+     ],
+     "tasks": [
+      [
+       "fcf7486847bd9138",
+       "ca167c5c6e0a2b6d",
+       "c4339902160e5b7f"
+      ],
+      [
+       "810f4b999923a56b",
+       "5e6256f50437190f",
+       "c4d768b81f04bed7"
+      ],
+      [
+       "ba1d793e1be8b871",
+       "816c4fed3e967484",
+       "9fe884db2b21ca8e"
+      ],
+      [
+       "913771511559e10a",
+       "492599f640ffc75d",
+       "f9b22f57ac0f128e"
+      ],
+      [
+       "1208a56e932b1b7f",
+       "cf077dcd6762f722",
+       "ae81cdd0e09fb3af"
+      ],
+      [
+       "978809d2a2740158",
+       "b8cd135955ae48b6",
+       "7e23ba45a9f8594a"
+      ],
+      [
+       "c41ad6c5694e0d33",
+       "7f47505ff664bd3c",
+       "24dc2739f60f92b9"
+      ],
+      [
+       "d028bb8254e428fb",
+       "254817e8913dbd49",
+       "281ecd68ee5fb9fa"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:4246bd525d6b703f"
+       ],
+       [
+        "tk:bc2839bab3f94e08"
+       ],
+       [
+        "tk:6ed915a40874e40b"
+       ]
+      ],
+      [
+       [
+        "tk:bec6286518626b75"
+       ],
+       [
+        "tk:1bc0044555c608e3"
+       ],
+       [
+        "tk:7e808903fbed703a"
+       ]
+      ],
+      [
+       [
+        "tk:32d1318c38a6d1f0"
+       ],
+       [
+        "tk:1ce18bd32b2de9c1"
+       ],
+       [
+        "tk:ff6790769c6294af"
+       ]
+      ],
+      [
+       [
+        "tk:002129a213facf24"
+       ],
+       [
+        "tk:cca3cbadd2335d22"
+       ],
+       [
+        "tk:311e793884e85759"
+       ]
+      ],
+      [
+       [
+        "tk:3aa083cb473dcb2d"
+       ],
+       [
+        "tk:322400cc321718a3"
+       ],
+       [
+        "tk:6188ccdff00fe109"
+       ]
+      ],
+      [
+       [
+        "tk:d0fa990d2eea0a25"
+       ],
+       [
+        "tk:8166cc5173dff8e5"
+       ],
+       [
+        "tk:7615426278bcabd5"
+       ]
+      ],
+      [
+       [
+        "tk:d7db7cd40e1271af"
+       ],
+       [
+        "tk:0aeac17240eac97d"
+       ],
+       [
+        "tk:311e793884e85759"
+       ]
+      ],
+      [
+       [
+        "tk:275d46250b5bc373"
+       ],
+       [
+        "tk:a1098e2efbfbe0fa"
+       ],
+       [
+        "tk:7ecfa539f24c0e2d"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "own + + + + 2/1 r0 · 1",
+       "own + 1/1 r1 + 2/1 r0 · 1",
+       "own + + + + 2/2 r1 · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "676f4631c0d65e66",
+       "bb89445b37cc6271",
+       "fa2b64d24cada790"
+      ],
+      [
+       "6eb8a10df0a275d7",
+       "87bdf66ecc889492",
+       "1ec17efce10bb3b9"
+      ],
+      [
+       "78881641d587e661",
+       "faf52ff20b35f1da",
+       "bf27954706b6b535"
+      ],
+      [
+       "928291e8b5c0693d",
+       "d40e876f9c6f0554",
+       "b5af21c06b45a25b"
+      ],
+      [
+       "ce759d3b88b6b99f",
+       "271edb6203fcc47a",
+       "450105673039703c"
+      ],
+      [
+       "7edda0e3c9cc40a8",
+       "f503b59dde8df2c7",
+       "1fa070d27dbe243a"
+      ],
+      [
+       "d6497cb1bfe3aca4",
+       "e33dea77c2398494",
+       "c2904cbe9846ddfa"
+      ],
+      [
+       "5ca93b48a09ee142",
+       "0e55380956f64ba1",
+       "b0c2eace8cab6bbe"
+      ]
+     ],
+     "tasks": [
+      [
+       "e85df35f2bfd9546",
+       "123cf784c51bf4b4",
+       "9695744c8dc595f2"
+      ],
+      [
+       "6670b0150e285f07",
+       "2e434cccec45cb2c",
+       "36b85f05fa26cfe1"
+      ],
+      [
+       "e9c1df331e67504a",
+       "4474419459e50474",
+       "0902e2af57b5ff44"
+      ],
+      [
+       "0f4ccbeb2c910578",
+       "222b53affba1c504",
+       "267befecc74fe251"
+      ],
+      [
+       "aada3de5d582ad7f",
+       "4ced45d2103295de",
+       "cd13f6e81f11f674"
+      ],
+      [
+       "68a4084194985e3f",
+       "5498cc686d17f0e9",
+       "842834830ca6ad2c"
+      ],
+      [
+       "17a37c74297ae18a",
+       "890e7c3fc44f2693",
+       "748a949d49a61638"
+      ],
+      [
+       "ab99ed1d60625125",
+       "8929c6905a903d65",
+       "072271b13169000c"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:b4d791e4bed44d72"
+       ],
+       [
+        "tk:554f650475732b5a"
+       ],
+       [
+        "tk:0b621d6d402adaae"
+       ]
+      ],
+      [
+       [
+        "tk:68f9a65b4806cd01"
+       ],
+       [
+        "tk:e8f1b363fa83d926"
+       ],
+       [
+        "tk:2eabf6ebfcfc9d37"
+       ]
+      ],
+      [
+       [
+        "tk:57ff42f769e04254"
+       ],
+       [
+        "tk:78a396393d1c1c65"
+       ],
+       [
+        "tk:4d1fda40f4d7ce42"
+       ]
+      ],
+      [
+       [
+        "tk:6188ccdff00fe109"
+       ],
+       [
+        "tk:feefd76958ed0e1b"
+       ],
+       [
+        "tk:8166cc5173dff8e5"
+       ]
+      ],
+      [
+       [
+        "tk:b7623af2ac895eb3"
+       ],
+       [
+        "tk:d7db7cd40e1271af"
+       ],
+       [
+        "tk:7d3f940a435e93cf"
+       ]
+      ],
+      [
+       [
+        "tk:322400cc321718a3"
+       ],
+       [
+        "tk:9537b3a164f32f58"
+       ],
+       [
+        "tk:d7b9063b1857224f"
+       ]
+      ],
+      [
+       [
+        "tk:49202bf946b2124e"
+       ],
+       [
+        "tk:7615426278bcabd5"
+       ],
+       [
+        "tk:ff6790769c6294af"
+       ]
+      ],
+      [
+       [
+        "tk:664f0767caf4831f"
+       ],
+       [
+        "tk:ed9bd9a8bd985d76"
+       ],
+       [
+        "tk:6c0f392dde587442"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "own + + + + 2/1 r0 · 1",
+       "own + 1/1 r1 + 2/1 r0 · 1",
+       "own + + + + 2/2 r1 · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
   }
  ]
 }

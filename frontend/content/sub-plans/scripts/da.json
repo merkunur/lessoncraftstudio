@@ -2135,7 +2135,7 @@
     },
     "G1-423": {
      "say": "»Snorene er filtret ind i hinanden. Følg hver af dem fra den ene ende til den anden, og skriv tallet.«",
-     "first": "Læg to snore over kors på et bord. »Hvor ender den her?« En elev følger den med fingeren. På arket gør man det samme. Vis, at man går lige videre, når to snore krydser hinanden.",
+     "first": "Tegn to snore, der krydser hinanden, på tavlen. »Hvor ender den her?« En elev følger den med fingeren. På arket gør man det samme. Vis, at man går lige videre, når to snore krydser hinanden.",
      "stuck": "Tegn snoren over med en farve. Så forsvinder den ikke, når de krydser hinanden."
     }
    }
@@ -2716,7 +2716,7 @@
     },
     "G2-389": {
      "say": "»Se på det ene billede, så på det andet, og tilbage igen. Hvad har ændret sig?«",
-     "first": "Læs overskriften og opgaven sammen. Find den første forskel i fællesskab. Så leder alle stille i et par minutter.",
+     "first": "Læs overskriften og opgaven sammen. Find den første forskel i fællesskab, og skriv sætningen på tavlen med ordene fra de to rammer. Så leder og skriver alle stille.",
      "stuck": "Vælg én ting ad gangen: først farverne, så det, der er blevet væk, og så det, der er vendt."
     }
    }
@@ -3354,6 +3354,11 @@
      "say": "»Her står et tal og nogle ord. Hvilket ord passer til tallet? Læs dem alle, før du sætter ring.«",
      "first": "Skriv 2, 6 og 14 på tavlen og ordene ved siden af i en anden rækkefølge. Læs ordene sammen, og tegn stregerne i fællesskab. Vis, at man kan nøjes med at kigge efter den første lyd, når man er i tvivl.",
      "stuck": "Sig tallet højt og langsomt. Hvilken lyd begynder det med? Find det ord, der begynder med den lyd, og læs resten."
+    },
+    "G1-210": {
+     "say": "»Tallet står med cifre, og ordene står nedenunder. Hvilket ord er det rigtige? På dansk siger vi enerne først.«",
+     "first": "Skriv 56 på tavlen. »Vi siger seks-og-halvtreds. Hvad hører I først?« Skriv også 65, og sig det. Cifrene er de samme, men ordene er ikke. Lad eleverne finde på to tal, der er lette at bytte om på, og læs så ordene ved det første tal på arket.",
+     "stuck": "Læs det første led i ordet, og sammenlign med enerne. Læs så slutningen, og sammenlign med tierne."
     }
    }
   },
@@ -3402,7 +3407,7 @@
    "byType": {
     "G1-131": {
      "say": "»I midten står et tal. Skriv det, der er 1 mindre, og det, der er 1 mere.«",
-     "first": "Skriv et tal på tavlen, og stil dig midt i det på en tænkt tallinje: et skridt til højre er 1 mere, et skridt til venstre er 1 mindre. Prøv med 7 og med 40. Tag det første tal på arket sammen.",
+     "first": "Skriv et tal på tavlen, og stil dig midt i det på en tænkt tallinje: et skridt til højre er 1 mere, et skridt til venstre er 1 mindre. Prøv med 12 og med 60. Tag det første tal på arket sammen.",
      "stuck": "Tæl fra et tal lidt før, og hør efter, hvad der kommer lige før og lige efter. En hundredtavle på væggen må gerne bruges."
     }
    }
@@ -3413,6 +3418,11 @@
      "say": "»I dag tæller vi med ti ad gangen. Nogle af tallene mangler. Hvad skal der stå?«",
      "first": "Tæl sammen fra nul med ti ad gangen, og vis alle ti fingre hver gang. Skriv tallene på tavlen, efterhånden som de bliver sagt. Hvad er ens ved dem alle? Læs så den første række på arket.",
      "stuck": "Se på tierne: Hvor mange tiere var der i det sidste tal? Nu er der én mere."
+    },
+    "G1-285": {
+     "say": "»Prikkerne går to op hver gang. Begynd ved 2, og tegn fra lige tal til lige tal.«",
+     "first": "Hvisk de ulige tal, og sig de lige højt: 2, 4, 6 og helt til 20. Find den orange prik på arket. Tegn de to første streger sammen, og stop så. »Hvad kan det blive til?« Lad eleverne gætte, før de tegner videre.",
+     "stuck": "Se på talrækken nederst på arket, og streg det tal ud, du er kommet til."
     }
    }
   },
@@ -3422,6 +3432,21 @@
      "say": "»Tiere tages fra tiere. Når man kan 5 minus 2, kan man også 50 minus 20.«",
      "first": "Tegn fem lange stænger på tavlen: »Fem tiere. Hvilket tal er det?« Streg to af dem over. »Hvor mange tiere er der tilbage? Hvad hedder tallet nu?« Skriv 50 − 20 = 30. Tag så den første opgave på arket på samme måde.",
      "stuck": "Lad eleven tælle stængerne med ti ad gangen, strege over og tælle resten på samme måde."
+    },
+    "G1-557": {
+     "say": "»Vi hopper til den næste hele tier og hviler os der. Så hopper vi resten.«",
+     "first": "Tegn en tallinje fra 30 til 50 på tavlen, og sæt en prik ved 38. »Vi skal 7 frem. Hvor langt er der til 40?« Hop 2, og spørg, hvor meget der er tilbage af de 7. Så er det 5 mere. Skriv 38 + 2 + 5 under tegningen.",
+     "stuck": "Find først den næste hele tier på linjen, og tæl stregerne derhen. Resten af hoppet kommer bagefter."
+    },
+    "G1-558": {
+     "say": "»Når man regner med hele tiere, bliver enerne stående. Det er kun tierne, der ændrer sig.«",
+     "first": "Skriv 26 på tavlen, og tegn to stænger og seks prikker. Tegn tre stænger mere: »Hvad er der nu?« Prikkerne har ikke rørt sig. Gå så den anden vej med 86, og streg fire stænger over. Hvad er ens ved de to stykker?",
+     "stuck": "Dæk enerne til med en finger. Regn med tierne, og tag fingeren væk igen."
+    },
+    "G1-446": {
+     "say": "»Her er alt blandet. Se på tegnet, og spørg dig selv: Er det tierne eller enerne, der ændrer sig?«",
+     "first": "Skriv 45 + 30, 45 + 3 og 45 − 30 på tavlen. Lad eleverne sige, hvad der sker med tierne og enerne i hvert af dem, før de regner. Tag så et stykke som 45 + 8, hvor begge dele ændrer sig, og hør to måder.",
+     "stuck": "Sæt en streg under det ciffer, der bliver ændret. Går stykket over tieren, så hop først til den næste hele tier og så resten."
     }
    }
   },
@@ -3431,6 +3456,11 @@
      "say": "»Hver sten er lige så stor som de to under den tilsammen. Begynd forneden, og byg op til toppen.«",
      "first": "Tegn tre felter på tavlen, to nederst og ét ovenpå. Skriv 3 og 5 forneden. »Hvad skal der stå øverst?« Skriv så 3 og 5 i omvendt orden. Bliver toppen en anden? Tag så den første pyramide sammen.",
      "stuck": "Dæk alt til undtagen to sten, der ligger ved siden af hinanden, og den ovenover. Læg klodser for de to tal, og tæl dem."
+    },
+    "G1-268": {
+     "say": "»En sten er væk i den nederste række. Brug den sten, der ligger ovenpå, til at finde den.«",
+     "first": "Tegn tre felter på tavlen: 13 øverst og 4 forneden til venstre. »4 og noget er 13. Hvad skal der stå?« Skriv 9. Byg så en række mere ovenpå sammen. Når bunden er hel, går det bare opad.",
+     "stuck": "Find det sted, hvor to af de tre sten har et tal. Dér kan den tredje regnes ud."
     }
    }
   },
@@ -3460,8 +3490,8 @@
      "stuck": "Læg det største tal i klodser, og del dem i de to andre tal. Flyt dem sammen, og tag dem fra hinanden igen."
     },
     "G1-222": {
-     "say": "»Tre tal hører sammen. I hvert regnestykke mangler det midterste. Brug kun de tre tal på taget.«",
-     "first": "Skriv 6, 7 og 13 på et tag på tavlen. Skriv 6 + __ = 13 og 13 − __ = 6. Lad eleverne finde tallet i begge. Hvad opdagede de? Tag det første hus på arket på samme måde.",
+     "say": "»Tre tal hører sammen. I hvert regnestykke mangler der et tal. Brug kun de tre tal på taget.«",
+     "first": "Skriv 6, 8 og 14 på et tag på tavlen. Skriv 6 + __ = 14 og 14 − __ = 6. Lad eleverne finde tallet i begge. Hvad opdagede de? Tag det første hus på arket på samme måde.",
      "stuck": "Sæt en finger på de to tal, der allerede står i regnestykket. Hvem af de tre er ikke brugt endnu?"
     }
    }
@@ -3482,6 +3512,11 @@
      "say": "»Den lille opgave hjælper med den store. Regn den lille først, og se så godt på den, der står under.«",
      "first": "Skriv 6 − 2 og lige under 16 − 2. »Hvad er ens, og hvad er forskelligt?« Tieren er bare med hele vejen. Lad eleverne finde på et par mere, og tag så det første par på arket.",
      "stuck": "Dæk tieren til med en finger. Regn det, der er tilbage, og tag tieren med igen."
+    },
+    "G1-216": {
+     "say": "»Vi varmer op med plusstykker. Regn dem i hovedet, og brug den måde, du er tryg ved.«",
+     "first": "Skriv 7 + 7 på tavlen. »Hvem gik først til 10? Hvem talte videre? Hvem vidste det bare?« Lad tre elever vise deres måde, og skriv dem op under hinanden. Bliv enige om at begynde med de stykker på arket, man kan i søvne.",
+     "stuck": "Begynd ved det største tal. Hvor meget mangler der op til 10, og hvad er der tilbage at lægge til?"
     }
    }
   },
@@ -3494,7 +3529,7 @@
     },
     "G1-215": {
      "say": "»Et tal er gået i skjul i hvert regnestykke. Find ud af, hvad der skal stå i kassen.«",
-     "first": "Skriv 9 + __ = 15 på tavlen. Lad to elever fortælle, hvordan de ville finde tallet. Man kan tælle op fra 9, eller man kan gå til 10 først. Sæt tallet ind, og kontroller, at det passer.",
+     "first": "Skriv 7 + __ = 12 på tavlen. Lad to elever fortælle, hvordan de ville finde tallet. Man kan tælle op fra 7, eller man kan gå til 10 først. Sæt tallet ind, og kontroller, at det passer.",
      "stuck": "Læs regnestykket højt, og sig »noget« ved kassen. Prøv et tal. Blev det for stort eller for lille?"
     }
    }
@@ -3557,6 +3592,11 @@
      "say": "»Læs godt efter: Nogle gange skal du finde det dobbelte og andre gange det halve.«",
      "first": "Læg en klods frem. Læg en til: »Det dobbelte.« Læg så to klodser frem, og del dem i to lige store dele: »Det halve.« Find de to ord på arket sammen, før eleverne går i gang.",
      "stuck": "Spørg: »Bliver der flere eller færre?« Læg klodserne, og gør det, ordet siger."
+    },
+    "G1-271": {
+     "say": "»På den ene side finder du det dobbelte og på den anden det halve. Hold øje med, hvilken side du er på.«",
+     "first": "Lad to elever vise fire fingre hver. »Det dobbelte af 4 er 8.« Lad dem så begge gå hver til sit: »Det halve af 8 er 4.« Skriv det på tavlen som to regnestykker, og se, at det er de samme tal på en ny måde.",
+     "stuck": "Læg det store tal i blyanter, og del dem i to lige lange rækker. Den ene række er det halve."
     }
    }
   },
@@ -3660,7 +3700,7 @@
    "byType": {
     "G1-228": {
      "say": "»I hver pung ligger der mønter. Begynd med den største, og læg dem sammen én ad gangen.«",
-     "first": "Skriv 5, 2 og 1 på tavlen, og tegn en cirkel om hvert tal. Tæl højt, mens du peger: »fem … syv … otte kroner«. Lad eleverne prøve med 10, 2 og 2. Tag så den første pung på arket sammen.",
+     "first": "Skriv 10, 5 og 1 på tavlen, og tegn en cirkel om hvert tal. Tæl højt, mens du peger: »ti … femten … seksten kroner«. Lad eleverne prøve med 10, 2 og 2. Tag så den første pung på arket sammen.",
      "stuck": "Skriv det, I er nået til, under hver mønt. En toer er to skridt videre."
     }
    }
@@ -3688,7 +3728,7 @@
     "G1-157": {
      "say": "»Se på de to første. Hvad er der sket fra det ene til det andet? Det samme skal ske med det næste.«",
      "first": "Tegn en stor bold og en lille bold på tavlen. Tegn så en stor stjerne. »Hvad skal der stå ved siden af?« Lad eleverne sige reglen: »Den bliver lille.« Sæt så ord på det første par på arket.",
-     "stuck": "Spørg: »Er det blevet større, drejet eller fået en anden farve?« Sig det i én sætning, før I vælger."
+     "stuck": "Spørg: »Er det blevet større eller mindre? Er det drejet? Har det fået en anden farve?« Sig det i én sætning, før I vælger."
     }
    }
   },
@@ -3704,7 +3744,7 @@
   "1:logic-picture-clues": {
    "byType": {
     "G1-349": {
-     "say": "»Billederne giver spor. Er et billede streget over, har barnet den ikke. Er der ring om, har barnet den.«",
+     "say": "»Billederne giver spor. Er et billede streget over, har barnet det ikke. Er der ring om, har barnet det.«",
      "first": "Leg det med tre elever og tre ting: »Aya har ikke bogen. Omar har kuglen.« Hvem har så hvad? Læs så det første spor på arket, og sæt krydset i skemaet sammen.",
      "stuck": "Tag ét spor ad gangen, og sæt krydset med det samme. Er der kun ét felt tilbage i en række, er det svaret."
     }
@@ -3714,7 +3754,7 @@
    "byType": {
     "G1-539": {
      "say": "»Hvert billede står for et bogstav. Find bogstavet i nøglen, og skriv det. Hvad står der?«",
-     "first": "Skriv en lille kode på tavlen: en sol er S, en stjerne er I, og en måne er L. Tegn sol, stjerne, måne, og læs ordet: »sil«. Find så nøglen på arket, og læs det første bogstav sammen.",
+     "first": "Skriv en lille kode på tavlen: en fisk er F, en abe er A, og en ring er R. Tegn fisk, abe, ring, og læs ordet: »far«. Find så nøglen på arket, og læs det første bogstav sammen.",
      "stuck": "Sæt en finger på billedet og en finger på det samme billede i nøglen. Skriv bogstavet med det samme."
     }
    }
@@ -4166,6 +4206,679 @@
      "say": "»Tingene har byttet plads, og én er væk. Se på den første gruppe og så på den anden. Hvem mangler?«",
      "first": "Leg det først med fire ting på et bord. Børnene lukker øjnene, du flytter rundt og gemmer én. »Hvad er væk?« Se så på den første opgave på arket, og sæt ord på alle tingene, før I leder.",
      "stuck": "Tag tingene én ad gangen fra den første gruppe: »Er båden her stadig? Er bogen?« Sæt en finger på hver, I finder."
+    }
+   }
+  },
+  "1:open-number-line": {
+   "byType": {
+    "G2-500": {
+     "say": "»Linjen er tom, og det er dig, der bestemmer hoppene. Store hop er hurtige, små hop er sikre.«",
+     "first": "Skriv 37 + 25 på tavlen, og tegn en tom linje. Sæt 37 i begyndelsen. En elev hopper først 20 og så 5. En anden hopper 3, så 20 og så 2. De lander samme sted. Skriv hoppenes længde over buerne, og lad eleverne vælge deres egen vej på arket.",
+     "stuck": "Skriv det første tal på linjen. Hop tierne først, én ad gangen, hvis det er rarest."
+    },
+    "G2-501": {
+     "say": "»Nu går det den anden vej. Begynd ude til højre, og hop tilbage.«",
+     "first": "Tegn en tom linje på tavlen, og skriv 82 helt ude til højre. Stykket hedder 82 − 35. »Hvad vil I tage først?« Prøv 30 og så 5, og prøv bagefter 2, 30 og 3. Skriv det tal, I lander på, hver gang. Hvorfor ender begge veje på 47?",
+     "stuck": "Tag én tier ad gangen, og skriv tallet hver gang. Enerne kommer til sidst."
+    }
+   }
+  },
+  "2:add-with-blocks": {
+   "byType": {
+    "G1-573": {
+     "say": "»En streg er en tier, og en prik er en ener. Når der er ti prikker, bliver de til en ny streg.«",
+     "first": "Tegn 26 og 17 på tavlen med streger og prikker. Tæl prikkerne: Der er mere end ti! Sæt ring om ti af dem, og tegn en ny streg. »Hvor mange streger er der nu, og hvor mange prikker er der til overs?« Skriv 26 + 17 = 43.",
+     "stuck": "Tæl prikkerne højt, og stop ved ti. Sæt ringen dér, og tegn stregen med det samme."
+    }
+   }
+  },
+  "2:subtract-with-blocks": {
+   "byType": {
+    "G2-513": {
+     "say": "»Er der ikke enere nok, veksler vi en tier. Så får vi ti enere at tage af.«",
+     "first": "Tegn 42 på tavlen med fire streger og to prikker. Nu skal der 15 væk. »Kan jeg tage fem prikker?« Nej. Sæt kryds over en streg, og tegn ti prikker for den. Tag de fem prikker og så en streg. Tilbage er 27. Svar sammen på spørgsmålet om ja eller nej i den første opgave.",
+     "stuck": "Tegn altid de ti nye prikker i en række for sig. Så er de lette at tælle og lette at strege ud."
+    }
+   }
+  },
+  "2:column-method": {
+   "byType": {
+    "G2-502": {
+     "say": "»Vi skriver tallene under hinanden og begynder med enerne. Kan man ikke trække fra, veksler man.«",
+     "first": "Skriv 352 − 128 på tavlen i en opstilling. »2 minus 8 går ikke. Hvad gør vi?« Veksl en af de fem tiere til ti enere: Der står 12 enere og 4 tiere. Regn færdig, og læs svaret højt. Er det omtrent det, man ville gætte på?",
+     "stuck": "Lad eleven sige hver kolonne højt for sig: »Kan jeg, eller skal jeg veksle?« Først så bliver der skrevet."
+    }
+   }
+  },
+  "2:add-sub-within-100-practice": {
+   "byType": {
+    "G2-313": {
+     "say": "»To naboer lægges sammen, og svaret skrives på stenen over dem. Tallene bliver store på vej op.«",
+     "first": "Tegn en pyramide med 6, 9 og 11 forneden. Regn 15 og 20 sammen, og spørg så: »Hvad bliver toppen?« Lad eleverne vise, hvordan de lagde 15 og 20 sammen. Find ud af på arket, hvor den største top mon er, før der bliver regnet.",
+     "stuck": "Skriv regnestykket ved siden af pyramiden. Tierne kan lægges sammen først og enerne bagefter."
+    },
+    "G2-393": {
+     "say": "»Du tager et tal med på turen. Ved hver boks regner du og skriver det nye tal.«",
+     "first": "Skriv 20 på tavlen, og tegn tre bokse efter hinanden: +5, −1 og +10. Gå turen sammen, og skriv tallet i hver boks. Peg så på arket: »Her begynder du, og det tal skal du ende på.« Passer det ikke, går man tilbage til det sidste kryds og prøver den anden vej.",
+     "stuck": "Skriv tallet i boksen med blyant, før du går videre. Så er det let at finde tilbage."
+    }
+   }
+  },
+  "2:two-step-word-problems": {
+   "byType": {
+    "G2-509": {
+     "say": "»Læs historien, og find de to tal, vi kender. Spørgsmålstegnet står for det, vi vil vide.«",
+     "first": "Fortæl: »Der er 45 kugler i en skål. Selma lægger 20 til.« Tegn en blok med to dele på tavlen, og skriv 45 og 20. Hvor skal spørgsmålstegnet stå? I det store felt, for det er alle kuglerne. Læs så den første historie på arket højt.",
+     "stuck": "Læs en sætning ad gangen, og spørg: »Kommer der flere, eller bliver der færre?« Skriv tallet i blokken, før du læser videre."
+    },
+    "G2-510": {
+     "say": "»Vi kender slutningen, men ikke begyndelsen. Hvor mange var der fra start?«",
+     "first": "Fortæl historien baglæns: »Jeg havde nogle kridt. Jeg gav 12 væk, og nu har jeg 30.« Hvor mange havde jeg? Tegn blokken: 12 og 30 er de to dele. Lad eleverne prøve svaret ved at fortælle historien forfra med tallet i.",
+     "stuck": "Spil historien med et par blyanter og små tal. Så bliver det tydeligt, hvad der mangler."
+    },
+    "G2-512": {
+     "say": "»To mængder bliver sammenlignet. Den lange blok er den, der er flest af.«",
+     "first": "Tegn to blokke under hinanden på tavlen, en lang og en kort. Stil ti elever på én række og syv på en anden: »Hvor mange flere er der i den lange?« Det er stykket, der stikker ud. Læs den første historie, og bliv enige om, hvilken kasse der har flest.",
+     "stuck": "Læs kun den sætning, hvor der står flere eller færre. Hvem har flest? Den får den lange blok."
+    }
+   }
+  },
+  "2:equal-groups-times": {
+   "byType": {
+    "G2-210": {
+     "say": "»Er der lige mange i hver gruppe, kan man skrive det kort med gange.«",
+     "first": "Tegn fem ringe på tavlen med to prikker i hver. Skriv 2 + 2 + 2 + 2 + 2 og under det 5 · 2. »Fem gange to: fem grupper med to i hver.« Tag en prik ud af en af ringene. Kan man stadig skrive gange? Nej, for nu er de ikke lige store.",
+     "stuck": "Spørg først: »Hvor mange grupper?« og så: »Hvor mange i hver?« Læg så sammen, en gruppe ad gangen."
+    }
+   }
+  },
+  "2:arrays": {
+   "byType": {
+    "G2-211": {
+     "say": "»Tingene står på lige linjer. Tæl rækkerne, og tæl, hvor mange der er i hver række.«",
+     "first": "Tegn fire rækker med fem prikker på tavlen. »Fire rækker med fem. Hvordan skriver vi det?« Skriv 4 · 5. Tæl så nedad i stedet: Der er fem kolonner med fire. På arket hedder de søjler. Det giver lige mange. Lad en elev finde en række i det første billede med fingeren.",
+     "stuck": "Læg en lineal under den første række, og tæl den. Flyt linealen ned, og læg den næste række til."
+    }
+   }
+  },
+  "2:share-and-group": {
+   "byType": {
+    "G2-216": {
+     "say": "»Alle kasser skal have lige mange. Del ud, en til hver, til der ikke er flere.«",
+     "first": "Læg fjorten blyanter på bordet, og kald to elever frem: »Del dem, så I får lige mange.« Klassen tæller med, mens de tager en hver ad gangen. Skriv 14 : 2 = 7 på tavlen. Vis på arket, at man kan strege tingene ud, når de er delt.",
+     "stuck": "Sæt en prik i hver kasse på skift, og streg én ting ud for hver prik. Tæl prikkerne i den ene kasse til sidst."
+    }
+   }
+  },
+  "2:skip-count-3-4": {
+   "byType": {
+    "G2-207": {
+     "say": "»Vi tæller tre ad gangen. Se på tallene, der står, og skriv dem, der er blevet væk.«",
+     "first": "Tæl sammen: hvisk 1, hvisk 2, og sig 3 højt. Bliv ved til 30. Skriv kun de høje tal på tavlen. »Hvor langt er der fra det ene til det næste?« Rækkerne på arket begynder ikke altid ved 3, så se først på det tal, der står forrest.",
+     "stuck": "Hop tre frem på fingrene fra det tal, der står lige før hullet. Tjek med det næste tal, der er skrevet."
+    }
+   }
+  },
+  "2:hundreds-chart-moves": {
+   "byType": {
+    "G2-321": {
+     "say": "»Forestil dig hundredtavlen. En pil ned er ti mere, en pil op er ti mindre, og til siden er det én.«",
+     "first": "Tegn et lille stykke af hundredtavlen på tavlen med 34, 35, 36 og rækken under. Begynd ved 35, og følg to pile sammen: ned og til højre. Hvor er I nu? Skriv hvert tal undervejs. Prøv så at bytte om på pilene. Lander man samme sted?",
+     "stuck": "Regn en pil ad gangen, og skriv tallet over pilen. En hundredtavle på væggen må gerne bruges."
+    }
+   }
+  },
+  "2:odd-even": {
+   "byType": {
+    "G2-218": {
+     "say": "»Det sidste ciffer afgør det hele. Er det 1, 3, 5, 7 eller 9, så er tallet ulige.«",
+     "first": "Skriv 26 og 27 på tavlen. »Hvem af dem kan deles i par, uden at der bliver én til overs?« Prøv med 7 prikker og 6 prikker. Tierne går altid op, så man behøver kun se på enerne. Find det første ulige tal på arket sammen.",
+     "stuck": "Dæk alle cifre til undtagen det sidste. Tegn så mange prikker, og sæt ring om dem to og to."
+    }
+   }
+  },
+  "2:number-line-not-from-zero": {
+   "byType": {
+    "G2-305": {
+     "say": "»Tallinjen begynder ved 40. Find det nærmeste tal, der er skrevet, og tæl derfra hen til pilen.«",
+     "first": "Tegn en tallinje fra 20 til 40 med lange streger ved hver femmer. Sæt en finger midt imellem to af tallene: »Hvor er vi?« Lad en elev tælle fra venstre og en anden tælle baglæns fra højre. Kommer de frem til det samme?",
+     "stuck": "Sig tallet ved den nærmeste lange streg. Flyt fingeren en streg ad gangen, og sig tallene højt."
+    }
+   }
+  },
+  "2:2d-attributes": {
+   "byType": {
+    "G2-241": {
+     "say": "»Tæl siderne på hver figur, og tegn en streg til det rigtige tal. En figur må gerne stå skævt.«",
+     "first": "Tegn en trekant på tavlen, og tegn den igen på hovedet. Er det stadig en trekant? Tæl siderne sammen, og sæt et lille mærke på hver side, så ingen bliver talt to gange. Tegn så en figur med fire skæve sider, og lad eleverne sige tallet.",
+     "stuck": "Begynd i et hjørne, og sæt et lille mærke på hver side. Stop, når du er tilbage ved det første mærke."
+    }
+   }
+  },
+  "2:flat-or-solid": {
+   "byType": {
+    "G2-244": {
+     "say": "»Nogle figurer er flade som papir. Andre fylder noget, og dem kan man holde om. Hvor hører de til?«",
+     "first": "Hold et stykke papir op og bagefter en æske eller en bog. »Hvad er forskellen, når man rører ved dem?« Tegn en firkant og en kasse ved siden af hinanden på tavlen. Hvad er det på tegningen, der fortæller, at kassen er tyk? Vis på arket, hvor de flade figurer skal hen, og hvor rumfigurerne skal hen, før stregerne bliver tegnet.",
+     "stuck": "Spørg: »Kunne der være noget inde i den?« Er svaret ja, er det en rumfigur."
+    }
+   }
+  },
+  "2:symmetry-line": {
+   "byType": {
+    "G2-247": {
+     "say": "»Hvis man folder langs linjen, skal de to halvdele dække hinanden. Gør de det?«",
+     "first": "Fold et stykke papir, og klip en form i folden. Fold ud: Linjen er en symmetriakse. Fold så et rektangel fra hjørne til hjørne. Siderne passer ikke, selv om halvdelene er lige store. Bliv enige om, at fluebenet betyder ja, og krydset betyder nej.",
+     "stuck": "Vælg noget på den ene side, for eksempel et øje eller en spids. Er der noget magen til på den anden side og lige så langt fra linjen?"
+    }
+   }
+  },
+  "2:symmetry-complete": {
+   "byType": {
+    "G1-432": {
+     "say": "»Den ene halvdel er tegnet færdig. Tegn den anden efter de stiplede streger, så siderne bliver ens.«",
+     "first": "Tegn en lodret linje på tavlen og et halvt hjerte til venstre for den. Lad en elev tegne den anden halvdel. Hvor begynder man? Øverst ved linjen. På arket er der stiplede streger at følge, så blyanten skal gå langsomt og ikke løftes for tit.",
+     "stuck": "Drej papiret, så hånden ikke dækker for stregerne. Tegn et lille stykke, og hvil hånden."
+    }
+   }
+  },
+  "2:equal-shares-shapes": {
+   "byType": {
+    "G2-234": {
+     "say": "»Tallet under stregen siger, hvor mange lige store dele der er. Tallet over siger, hvor mange der er farvet.«",
+     "first": "Tegn en cirkel på tavlen, del den i fire lige store dele, og farv én. Skriv brøken en fjerdedel ved siden af. Farv en del mere: »Hvad hedder det nu?« Tegn så en cirkel, der er delt skævt. Kan den vise en fjerdedel? Nej, delene skal være lige store.",
+     "stuck": "Tæl først alle delene i figuren. Passer det med tallet under stregen? Tæl så de farvede."
+    },
+    "G2-229": {
+     "say": "»Brøken fortæller, hvor meget der skal farves. Tallet under stregen er alle delene, og tallet over er dine.«",
+     "first": "Fold et papir i otte lige store dele, og fold det ud. »Hvor mange dele? Så står der 8 under stregen.« Farv tre af dem, og skriv tre ottendedele. Hvor meget mangler for at få det hele? Bed en elev læse den første brøk på arket med ord.",
+     "stuck": "Sæt en prik i lige så mange dele, som det øverste tal siger. Farv dem bagefter."
+    }
+   }
+  },
+  "2:fraction-of-a-set": {
+   "byType": {
+    "G2-233": {
+     "say": "»En brøk kan også være en del af en flok. Del flokken i lige store grupper, og sæt ring om den del, brøken viser.«",
+     "first": "Læg seksten blyanter på et bord. »Vi skal finde halvdelen.« Del dem i to lige store bunker, og tæl den ene. Prøv så en fjerdedel: Nu skal der være fire bunker. Skriv brøkerne på tavlen, og peg på det nederste tal, hver gang I laver bunkerne.",
+     "stuck": "Se på tallet under stregen, og tegn lige så mange ringe på en lap papir. Del billederne ud i ringene, en ad gangen."
+    }
+   }
+  },
+  "2:bar-graphs": {
+   "byType": {
+    "G2-237": {
+     "say": "»Søjlerne fortæller, hvor mange der er. Læs dem først, og regn så med tallene.«",
+     "first": "Tegn tre søjler på tavlen med højderne 2, 5 og 4, og sæt et navn under hver. »Hvor høj er den midterste? Hvordan ved I det?« Følg med fingeren fra toppen og ud til tallene. Regn så forskellen på to af dem. Skriv på arket tallet ved hver søjle, før der bliver regnet.",
+     "stuck": "Læg en lineal vandret fra toppen af søjlen og ud til tallene. Skriv tallet oven på søjlen."
+    }
+   }
+  },
+  "2:scaled-pictograph": {
+   "byType": {
+    "G2-238": {
+     "say": "»Hvert billede tæller for to. Fire billeder er altså ikke fire, men otte.«",
+     "first": "Tegn tre bolde på tavlen, og skriv under dem: en bold er 10. »Hvor mange er det?« Tæl med ti ad gangen, og peg på en bold hver gang. Find så det sted på arket, hvor der står, hvad et billede er værd. Her er det 2. Det første billede i rækken er kun navnet på rækken og tæller ikke med.",
+     "stuck": "Sæt fingeren på hvert billede efter navnet, og tæl to ad gangen: to, fire, seks."
+    }
+   }
+  },
+  "2:time-5-min-quarter": {
+   "byType": {
+    "G2-250": {
+     "say": "»Den store viser peger på minutterne. Når den står på 3, er det kvart over, og på 9 er det kvart i.«",
+     "first": "Tegn et stort ur på tavlen, og del det i fire lige store stykker. Skriv hel, kvart over, halv og kvart i. Sæt viserne på kvart i otte. Den lille er næsten fremme ved 8, og derfor står der 7 som det første tal. Læs det første ur på arket sammen, og prøv de tre tider af.",
+     "stuck": "Se på den lille viser først: Hvilket tal er den kommet forbi? Så er der kun minutterne tilbage."
+    },
+    "G2-249": {
+     "say": "»Den lille viser siger timen, og den store siger minutterne. Fra tal til tal er der fem minutter.«",
+     "first": "Tegn et ur på tavlen, og tæl rundt i kanten sammen: 5, 10, 15 og hele vejen til 60. Sæt den store viser på 4. »Hvor mange minutter er det over?« Sæt så den lille lidt efter 8. Klokken er tyve minutter over otte. Lad eleverne stryge de tider, der ikke kan passe.",
+     "stuck": "Tæl fem ad gangen fra 12-tallet hen til den store viser. Skriv minutterne, før du ser på timen."
+    }
+   }
+  },
+  "2:calendar": {
+   "byType": {
+    "G2-312": {
+     "say": "»En kalender er en slags tabel. Ugens dage står øverst, og tallene er datoerne.«",
+     "first": "Skriv ugedagene på tavlen med forkortelser, og læs dem sammen. Find den første dag i måneden på arket. »Hvilken ugedag er det?« Gå så lige ned: Hvad står der under? Det er en uge senere, altså syv dage. Læs det første spørgsmål højt, og find billedet i kalenderen.",
+     "stuck": "Sæt en finger på dagen i spørgsmålet, og hop et felt ad gangen. Dagen, man begynder på, tæller man ikke med."
+    }
+   }
+  },
+  "2:measure-with-ruler": {
+   "byType": {
+    "G2-235": {
+     "say": "»Tingen begynder ved 0. Find ud af, hvor den slutter, og læs tallet dér.«",
+     "first": "Hold en lineal op, og vis, hvor nullet er. Det er ikke altid helt ude på kanten. Læg en blyant langs den, og lad en elev læse tallet ved spidsen. Skub så blyanten to frem: Er den blevet længere? Lad eleverne gætte på længden i den første opgave, før de læser den.",
+     "stuck": "Tegn en lige streg ned fra enden af tingen til linealen. Læs tallet, hvor stregen rammer."
+    }
+   }
+  },
+  "2:shopping-money": {
+   "byType": {
+    "G2-293": {
+     "say": "»Hvad betaler man med, og hvad koster varen? Det, der er til overs, får man tilbage.«",
+     "first": "Leg købmand med en elev: Et viskelæder koster 7 kroner, og du betaler med en tier. Tæl op fra prisen, som man gør i en butik: »7 … 8, 9, 10.« Det er tre kroner tilbage. Find prisskiltene øverst på arket, og læs den første opgave sammen.",
+     "stuck": "Begynd ved prisen, og tæl op til det beløb, der bliver betalt med. Sæt en streg for hver krone."
+    }
+   }
+  },
+  "2:logic-grid": {
+   "byType": {
+    "G2-345": {
+     "say": "»Skemaet er løst. Nu skal vi læse det og afgøre, om sætningerne passer.«",
+     "first": "Tegn et lille skema på tavlen med to navne og to ting, og sæt et flueben og et kryds i hver række. Sig: »Oscar har bolden. Passer det?« Find rækken med navnet, og gå hen til tingen. Flueben betyder ja. Tag også en sætning med ordet »ikke«, for dem er der flere af på arket.",
+     "stuck": "Find navnet i skemaet, og læg en finger på rækken. Find fluebenet, og sig hele sætningen: »Hun har …«"
+    },
+    "G2-344": {
+     "say": "»Læs sporene, og sæt dem ind i skemaet. Et flueben for ja, et kryds for nej.«",
+     "first": "Leg det først: Tre elever og tre ting. »Den ene har enten bogen eller bolden.« Hvad ved vi så? At personen ikke har den tredje ting. Tegn skemaet på tavlen, og sæt krydset. Når der er et flueben, kan der sættes kryds i resten af rækken og resten af kolonnen.",
+     "stuck": "Begynd med det spor, der siger mest. Sæt mærket med det samme, og se efter rækker, hvor kun et felt er tomt."
+    },
+    "G2-319": {
+     "say": "»Tre spor er nok til at finde ud af, hvem der har hvad. Streg det ud, der ikke kan passe.«",
+     "first": "Kald tre elever frem, og giv dem hver en ting, som klassen ikke må se. Giv spor: »Den første har ikke nøglen.« Hvad kan man slutte? Skriv krydser på tavlen, til der kun er en mulighed. Find så skemaet på arket, og sæt det første kryds sammen.",
+     "stuck": "Læs sporet, og peg på både navnet og billedet. Hvor de to mødes i skemaet, skal krydset stå."
+    }
+   }
+  },
+  "2:skip-count-5-10-100": {
+   "byType": {
+    "G2-304": {
+     "say": "»Prikkerne er femmere. Tegn fra 5 til 10 til 15, og se, hvad det bliver.«",
+     "first": "Tæl højt sammen fra 5 til 50, og klap ved hvert tal. Find den orange prik på arket, hvor turen begynder. Tegn den første streg i fællesskab, og lad eleverne gætte på billedet, når de er kommet halvvejs. Brug en lineal, hvis I har en ved hånden.",
+     "stuck": "Se på talrækken nederst på arket. Streg tallet ud, når du er nået frem til det."
+    },
+    "G2-314": {
+     "say": "»Vi hopper med tiere helt op til 100. Hvilket tal kommer efter 10?«",
+     "first": "Vis ti fingre for hver tier, og tæl sammen til 100. Find den orange prik på arket. Fortæl, at stregerne skal være lige og ikke behøver gå gennem tegningen. Hvor mange streger bliver det i alt? Lad eleverne gætte, og tæl dem bagefter.",
+     "stuck": "Sig rækken højt fra begyndelsen, og peg på hvert tal nederst på arket. Stop ved det tal, du mangler."
+    },
+    "G2-392": {
+     "say": "»Find vejen ved at tælle fem ad gangen. Står der et forkert tal, er det ikke den vej.«",
+     "first": "Tæl fem ad gangen sammen: 5, 10, 15 og videre til 100. Skriv de første fire på tavlen. Find så begyndelsen på arket, og se på de steder, der ligger lige ved siden af. Hvor kan man gå hen? Kører man fast, går man tilbage til det sidste tal, der passede.",
+     "stuck": "Skriv femmerne op på en lap papir, og streg dem ud undervejs. Så er det klart, hvilket tal der er det næste."
+    }
+   }
+  },
+  "2:choose-units": {
+   "byType": {
+    "G2-477": {
+     "say": "»Små ting måler man med en lille enhed og store ting med en stor. Hvilken af de to passer bedst til billedet?«",
+     "first": "Hold et viskelæder op, og peg på gulvet fra væg til væg. »Hvad ville I måle i centimeter, og hvad i meter?« Tænk så på tingene i virkelig størrelse, ikke som de er tegnet, for på arket er alle billeder lige store. Læs de to enheder ved det første billede højt, og lad en elev begrunde valget.",
+     "stuck": "Lad eleven vise med hænderne, hvor stor tingen er i virkeligheden, eller sige, om man kan løfte den."
+    }
+   }
+  },
+  "3:represent-numbers-to-1000": {
+   "byType": {
+    "G3-283": {
+     "say": "»Et tal kan skrives med cifre, siges med ord og findes på tallinjen. I dag øver vi det hele med tal under tusind.«",
+     "first": "Skriv 408 på tavlen. »Hvordan siger man det?« Lad også en elev skrive fire hundrede og firs med cifre. Hvad er forskellen på de to tal? Tegn hundreder som kvadrater, tiere som streger og enere som prikker for hvert af dem. Kig så på den første opgave på arket.",
+     "stuck": "Tegn tre felter med overskrifterne hundreder, tiere og enere. Er der ingen af en slags, skal der stå 0."
+    }
+   }
+  },
+  "2:round-to-ten": {
+   "byType": {
+    "G2-346": {
+     "say": "»Vi runder af til den nærmeste tier. Er der 5 enere eller flere, går vi op, og er der færre, går vi ned.«",
+     "first": "Tegn en tallinje fra 50 til 60 på tavlen, og sæt en prik ved 53. »Er der kortest vej til 50 eller til 60?« Flyt prikken til 58 og bagefter til 55. Midt imellem runder man op. Læs reglen øverst på arket, og tag det første tal sammen.",
+     "stuck": "Sæt en streg under enerne. Skriv de to hele tiere, tallet ligger imellem, og vælg så."
+    }
+   }
+  },
+  "3:rounding": {
+   "byType": {
+    "G3-391": {
+     "say": "»Det samme tal rundes af to gange. Først kigger vi på enerne, og næste gang på tierne.«",
+     "first": "Skriv 638 på tavlen. »Hvilken tier er nærmest? 640.« Begynd så forfra med det samme tal: »Hvilket hundrede er nærmest? 600.« Hvorfor går det op den ene gang og ned den anden? Lad eleverne forklare det for hinanden, og se på overskrifterne over felterne på arket.",
+     "stuck": "Dæk det felt til, du ikke arbejder med. Sæt ring om det ciffer, der bestemmer."
+    },
+    "G3-387": {
+     "say": "»Nogle tal rundes op, og andre rundes ned. Find ud af det, og skriv tallet i den kasse, det hører til.«",
+     "first": "Skriv 62 og 67 på tavlen, og tegn en pil ned og en pil op. Hvor skal de hen? Bed klassen vise det med hænderne: ned mod bordet eller op mod loftet. Tag også et tal, der ender på 5. Læs så pilene på kasserne på arket, før eleverne begynder.",
+     "stuck": "Kig kun på det sidste ciffer. Er det 0, 1, 2, 3 eller 4, går pilen ned."
+    }
+   }
+  },
+  "3:mental-math-hundreds-tens": {
+   "byType": {
+    "G3-633": {
+     "say": "»Store runde tal kan regnes i hovedet, når man kan de små. 2 plus 7 hjælper med 200 plus 700.«",
+     "first": "Skriv 2 + 6, 20 + 60 og 200 + 600 under hinanden på tavlen. Hvad er ens? Skriv så 80 + 40, og gå til 100 først: 80 + 20 + 20. Lad en elev vise en anden vej. Tag den første opgave på arket sammen, og sig højt, om det er hundrederne eller tierne, der bliver ændret.",
+     "stuck": "Læg tallene som hundredkvadrater og stænger, eller tegn dem. Regn så med antallet af stænger."
+    }
+   }
+  },
+  "3:add-sub-by-place-value": {
+   "byType": {
+    "G3-649": {
+     "say": "»Skriv det, du tænker undervejs. Så kan man se, hvordan du er kommet frem til svaret.«",
+     "first": "Skriv 573 + 315 på tavlen. »Hvilke dele kan vi lægge sammen for sig?« Skriv 500 + 300, 70 + 10 og 3 + 5 under hinanden, og læg de tre svar sammen til sidst. Prøv at begynde med enerne i stedet. Er svaret det samme? Så er der frit valg på arket.",
+     "stuck": "Skriv det ene tal over det andet, og tegn streger ned mellem hundreder, tiere og enere. Regn et bånd ad gangen."
+    }
+   }
+  },
+  "3:column-regrouping": {
+   "byType": {
+    "G3-361": {
+     "say": "»Bliver der ti eller flere i en kolonne, veksler man og tager én med over til den næste.«",
+     "first": "Skriv 256 + 178 i en opstilling på tavlen. »6 og 8 er 14. Hvor skal tieren hen?« Skriv et lille 1 over tierne. Gør det samme med tierne, for der bliver også for mange. Læs svaret, og sammenlign det med et hurtigt overslag: 300 + 200.",
+     "stuck": "Skriv det lille tal over den næste kolonne med det samme, før du skriver enerne under stregen."
+    }
+   }
+  },
+  "3:estimate-by-rounding": {
+   "byType": {
+    "G3-389": {
+     "say": "»Et overslag er et hurtigt svar, der er tæt på. Rund tallene af først, og læg dem så sammen.«",
+     "first": "Skriv 58 + 21 på tavlen. »Hvem kan sige cirka, hvad det giver?« Rund af til 60 og 20, og skriv 80. Regn også det rigtige svar, og se, hvor tæt I kom på. Tegnet med de to bølger betyder cirka. Hvornår er det nok at vide det cirka? Når man skal se, om pengene rækker.",
+     "stuck": "Skriv den nærmeste tier over hvert tal. Regn kun med dem, og glem de gamle tal imens."
+    }
+   }
+  },
+  "3:check-results": {
+   "byType": {
+    "G3-292": {
+     "say": "»Plus kan kontrollere minus. Lægger man det, der blev trukket fra, til svaret, kommer man tilbage til begyndelsen.«",
+     "first": "Skriv 85 − 32 = 53 på tavlen. »Passer det? Læg 32 til 53, og se.« Skriv så med vilje et forkert svar: 74 − 28 = 54. Hvad sker der, når I lægger 28 til? Det bliver 82, og så ved man, at der er en fejl. Læs den første opgave på arket, og tjek den sammen med plus.",
+     "stuck": "Tegn en pil fra svaret tilbage til det tal, stykket begyndte med. Pilen siger plus."
+    }
+   }
+  },
+  "3:two-step-word-problems": {
+   "byType": {
+    "G3-485": {
+     "say": "»Historien har to trin. Det første svar skal bruges i det næste stykke.«",
+     "first": "Fortæl: »Et bibliotek har 300 bøger på en hylde. 120 bliver lånt, og 40 kommer tilbage.« Lad eleverne tegne hylden på en tallinje, før de regner. Skriv de to stykker op med en pil imellem. Læs så den første historie på arket højt, og find de tre tal.",
+     "stuck": "Skriv »først« og »bagefter« i margenen ud for de to trin. Regn det første færdigt, før du læser videre."
+    }
+   }
+  },
+  "3:mult-equal-groups": {
+   "byType": {
+    "G3-301": {
+     "say": "»Der er mange, men de står i rækker. Så behøver man ikke tælle dem en for en.«",
+     "first": "Tegn fire rækker med ni prikker på tavlen. »Hvor mange er der i en række, og hvor mange rækker er der?« Lad to elever fortælle, hvordan de fandt frem til svaret. En lagde måske 9 og 9 sammen to gange. En anden delte rækkerne midt over.",
+     "stuck": "Dæk alle rækker til undtagen den første. Tæl den, og skyd papiret en række ned ad gangen."
+    }
+   }
+  },
+  "3:mult-number-line": {
+   "byType": {
+    "G3-308": {
+     "say": "»Hoppene er lige lange. Følg dem fra nul, og skriv, hvor hvert hop lander.«",
+     "first": "Tegn en tallinje på tavlen, og hop 20 ad gangen fra nul. Skriv landingstallene: 20, 40, 60. »Tre hop på tyve. Hvordan skriver man det med gange?« Bed en elev hoppe lige så mange gange med 30. Find ud af på arket, hvor langt det første hop er.",
+     "stuck": "Tæl stregerne fra nul til den første landing. Læg det samme tal til hver gang."
+    }
+   }
+  },
+  "3:muldiv-word-problems": {
+   "byType": {
+    "G3-371": {
+     "say": "»Der er lige mange i hver gruppe. Find ud af, hvor mange grupper der er, og hvor mange der er i hver.«",
+     "first": "Fortæl: »Der er fem æsker med seks farver i hver.« Lad eleverne tegne det hurtigt med firkanter og tal i. Hvilket gangestykke passer? Skriv 5 · 6. Læs så den første historie på arket højt, og peg på det tal i teksten, der hører til hver gruppe. Tallet skrives i feltet.",
+     "stuck": "Lad eleven sige historien med egne ord og bruge billedet. Tæl grupperne, og læg sammen en gruppe ad gangen."
+    },
+    "G3-375": {
+     "say": "»To historier, men ikke den samme slags. Bliver der samlet grupper, eller bliver noget delt ud i grupper?«",
+     "first": "Fortæl to korte historier: »Tre poser med fire boller« og »Tolv boller i poser med fire«. Tegn dem på tavlen ved siden af hinanden. Tallene er de samme, men det, man leder efter, er et andet. Lad eleverne sige »gange« eller »dele«, før de regner på arket.",
+     "stuck": "Spørg: »Kender vi det hele, eller er det netop det, vi skal finde?« Kender man det hele, skal der deles."
+    }
+   }
+  },
+  "3:times-tables": {
+   "byType": {
+    "G3-482": {
+     "say": "»En svær tabel kan bygges af en, man kan. Gange 6 er gange 5 og så én gang til.«",
+     "first": "Skriv 10 · 6 på tavlen. »10 gange 5 er 50. Så mangler der kun en tier.« Skriv 50 + 10 = 60. Prøv det samme med 10 · 7: gange 5 og gange 2. Tegn et felt med prikker, og del det med en streg, så alle kan se de to dele. Læs så den første linje på arket fra venstre mod højre.",
+     "stuck": "Dæk det sidste af linjen til. Udfyld et felt, og flyt papiret til det næste."
+    },
+    "G3-358": {
+     "say": "»Tabellerne er blandet. Tag først dem, du kan med det samme, og vend så tilbage til resten.«",
+     "first": "Sig fem gangestykker højt, og lad eleverne vise svaret på et stykke papir. Tag et af de svære frem, for eksempel 6 · 8, og saml to måder at finde det på. Der er ingen, der tager tid. Bliv enige om et lille mærke til de stykker, man vil øve mere.",
+     "stuck": "Vend stykket om, hvis det hjælper: 3 · 8 er det samme som 8 · 3. Eller begynd ved et, du kan, og læg til."
+    },
+    "G3-407": {
+     "say": "»Et tal i siden og et tal foroven mødes i et felt. Dér skriver man, hvad de giver, når de bliver ganget.«",
+     "first": "Tegn et lille skema på tavlen med 2 og 3 i siden og 20 og 30 foroven. Følg rækken og kolonnen med to fingre, til de mødes. Skriv de fire svar. Se så på arket efter rækker, der er næsten fulde, for dér kan man tælle sig frem til de tomme felter. På arket hedder kolonnerne søjler.",
+     "stuck": "Brug to lapper papir som linealer, en langs rækken og en langs kolonnen. Læg tallet i siden til det felt, der står til venstre."
+    }
+   }
+  },
+  "3:commutative": {
+   "byType": {
+    "G3-410": {
+     "say": "»Hver linje viser et smart trick. Følg det, og udfyld felterne et for et.«",
+     "first": "Skriv 4 · 9 på tavlen. »4 gange 10 er 40. Det er en firer for meget.« Skriv 40 − 4 = 36. Tag også et trick med det dobbelte: 4 gange er det dobbelte af 2 gange. Bed eleverne sige, hvilket trick den første linje på arket bruger, før de skriver.",
+     "stuck": "Læs linjen højt, og sig »er det samme som«, hver gang der står et lighedstegn."
+    }
+   }
+  },
+  "3:division-sharing": {
+   "byType": {
+    "G3-309": {
+     "say": "»Bunken skal deles, så der er lige mange i hver kasse. Hvor mange bliver det?«",
+     "first": "Læg enogtyve blyanter frem, og tegn tre ringe. Del dem ud på skift, og skriv 21 : 3 = 7. Spørg bagefter: »Hvilket gangestykke passer til?« 3 · 7. Med tabellen går det hurtigere end at dele ud en for en. Begge dele er i orden på arket.",
+     "stuck": "Sig tabellen for antallet af kasser, til du når det store tal. Hvor mange gange blev det?"
+    }
+   }
+  },
+  "3:mult-div-relationship": {
+   "byType": {
+    "G3-311": {
+     "say": "»Den samme opstilling fortæller fire regnestykker: to med gange og to med division.«",
+     "first": "Tegn tre rækker med syv prikker på tavlen. Hvad kan man skrive om dem? Saml forslag, til alle fire er der: 3 · 7, 7 · 3, 21 : 3 og 21 : 7. Hvorfor begynder divisionen altid med 21? Find så rækkerne i det første billede på arket.",
+     "stuck": "Tæl rækkerne, og tæl, hvor mange der er i en række. Skriv de to tal ved siden af billedet, og brug dem i alle fire."
+    }
+   }
+  },
+  "3:division-remainder": {
+   "byType": {
+    "G3-381": {
+     "say": "»Tallene går ikke op. Noget bliver til overs, og det kalder vi resten.«",
+     "first": "Lad elleve elever stille sig i grupper på tre. Hvor mange grupper blev der, og hvor mange stod tilbage? Skriv 11 : 3 = 3 rest 2 på tavlen. Resten må aldrig være så stor, at den kan blive til en gruppe mere. Tag så det første stykke på arket sammen.",
+     "stuck": "Sig tabellen, og stop ved det sidste tal, der er mindre. Træk det fra: Det er resten."
+    }
+   }
+  },
+  "3:scaled-graphs": {
+   "byType": {
+    "G3-332": {
+     "say": "»Tallene ved siden af diagrammet springer 5 ad gangen. Læs søjlens top, og skriv tallet.«",
+     "first": "Tegn en søjle på tavlen, der når til tredje streg, og skriv 2, 4 og 6 ved stregerne. »Er søjlen 3 eller 6 høj?« Lad eleverne forklare det. Sæt så en ny søjle ved siden af, og spørg, hvor meget højere den er. Læs så tallene op langs siden af diagrammet på arket: Dér er der 5 fra streg til streg.",
+     "stuck": "Læg en lineal vandret fra toppen af søjlen og ud til tallene."
+    }
+   }
+  },
+  "3:two-way-table": {
+   "byType": {
+    "G3-183": {
+     "say": "»I en tabel skal man læse på to leder: hen ad rækken og ned ad kolonnen. Hvor de mødes, står tallet.«",
+     "first": "Tegn en tabel på tavlen med to klasser og to dage, og sæt fire tal ind. Hvad skal der stå i kolonnen »i alt«? Regn det sammen, og regn også rækken forneden. Hjørnet til sidst bliver det samme, uanset hvilken vej man lægger sammen. Se det første tomme felt på arket.",
+     "stuck": "Find den række eller kolonne, hvor der kun mangler et tal. Begynd dér."
+    }
+   }
+  },
+  "3:chance-more-likely": {
+   "byType": {
+    "G3-484": {
+     "say": "»Man trækker uden at kigge. Fra hvilken pose er chancen størst for at få brikken til venstre?«",
+     "first": "Tegn to poser på tavlen: en med tre cirkler og en firkant, en anden med en cirkel og tre firkanter. »Jeg vil gerne have en cirkel. Hvilken pose vælger I?« Hør begrundelserne. Er man så sikker på at få den? Nej, chancen er bare større. Tæl brikkerne i de to første poser på arket.",
+     "stuck": "Tæl kun den slags brikker, det handler om, i begge poser. Tæl så dem, der ikke er den slags."
+    }
+   }
+  },
+  "3:elapsed-duration": {
+   "byType": {
+    "G3-344": {
+     "say": "»Det første ur viser, hvornår noget begynder. Det andet viser, hvornår det slutter. Hvor mange timer gik der?«",
+     "first": "Tegn to ure på tavlen: klokken 2 og klokken 5. Lad en elev flytte den lille viser på det første ur i luften, mens klassen tæller timerne. Tag så et eksempel med halve timer: fra halv to til halv fire. Minutterne er de samme, så det er kun timerne, man tæller.",
+     "stuck": "Skriv tiden under hvert ur. Hop en time ad gangen fra den første til den anden."
+    }
+   }
+  },
+  "3:time-to-minute": {
+   "byType": {
+    "G3-354": {
+     "say": "»I dag læser vi uret helt præcist. Hver lille streg er et minut.«",
+     "first": "Tegn et ur på tavlen med små streger mellem 12 og 3. Sæt den store viser to streger efter 2-tallet. »10 minutter og 2 til.« Se bagefter på den lille viser: Hvilken time er den i gang med? Læs den første tid på arket, og stryg de forslag, der ikke kan passe.",
+     "stuck": "Tæl fem ad gangen til det sidste tal, viseren er forbi. Tæl så de små streger én ad gangen."
+    }
+   }
+  },
+  "3:time-12-24": {
+   "byType": {
+    "G3-355": {
+     "say": "»Om eftermiddagen tæller det digitale ur videre fra 12. Så bliver klokken 1 til 13.«",
+     "first": "Skriv 12.00 på tavlen, og fortsæt sammen: 13, 14, 15 og helt til 24. »Hvad er klokken 10 om aftenen?« Læg 12 til. Gå så den anden vej: »Hvad er 17.00?« Træk 12 fra. Om morgenen er tallet det samme på begge ure, men tit med et 0 foran.",
+     "stuck": "Spørg først, om det er før eller efter middag. Først så ved man, om der skal lægges 12 til."
+    }
+   }
+  },
+  "3:timetables": {
+   "byType": {
+    "G3-850": {
+     "say": "»En køreplan er en tabel. Hver kolonne er en bus, og nedad kan man se, hvornår den holder ved stoppestederne.«",
+     "first": "Skriv en lille køreplan på tavlen: Skolen 10.05, Torvet 10.12, Søen 10.20. Hvor lang tid er bussen om at komme fra Skolen til Torvet? Tæl minutterne op. Find så det første stoppested på arket, og følg en bus ned gennem kolonnen med fingeren.",
+     "stuck": "Læg et stykke papir langs den kolonne, det handler om. Så er de andre busser ikke i vejen."
+    }
+   }
+  },
+  "3:thermometer": {
+   "byType": {
+    "G3-345": {
+     "say": "»Se, hvor højt den farvede søjle når op, og læs tallet ved siden af. Det er graderne.«",
+     "first": "Tegn et termometer på tavlen med tallene 0, 10 og 20 og fire små streger imellem. Farv op til 14: »Hvor varmt er der? Skal man have jakke på?« Farv lidt videre, og læs igen. Se så på termometrene på arket: Hvor meget er der fra det ene tal til det næste?",
+     "stuck": "Læg et papir vandret fra toppen af søjlen. Skriv tallet, og sæt et lille gradtegn efter det."
+    }
+   }
+  },
+  "3:partition-equal-areas": {
+   "byType": {
+    "G3-343": {
+     "say": "»Se efter, om delene er lige store. Er bare en af dem større, passer det ikke.«",
+     "first": "Tegn to ens firkanter på tavlen. Del den ene i tre lige store dele og den anden i tre skæve. Begge har tre stykker, men er det tredjedele i dem begge? Tag så en, hvor delene er lige store, men har en anden form. Hvordan kan man være sikker?",
+     "stuck": "Forestil dig, at du klipper et stykke ud og lægger det oven på det næste. Ville det passe?"
+    }
+   }
+  },
+  "3:fraction-unit-build": {
+   "byType": {
+    "G3-316": {
+     "say": "»Læs brøken, og farv lige så mange dele. Der må gerne være hvide dele tilbage.«",
+     "first": "Tegn en bjælke på tavlen, og del den i fem lige store dele. Skriv to femtedele, og lad en elev farve. Spil så den anden vej: Du farver, og klassen siger brøken. Kan man vælge, hvilke dele man vil farve? Ja, det er antallet, der tæller.",
+     "stuck": "Tæl delene i figuren, og se, om det er det samme tal, der står under stregen. Farv så en del ad gangen."
+    }
+   }
+  },
+  "3:fraction-number-line": {
+   "byType": {
+    "G3-317": {
+     "say": "»Mellem 0 og 1 er der også plads. Linjen er delt i lige store stykker, og prikken viser en brøk.«",
+     "first": "Tegn en linje fra 0 til 1 på tavlen, og del den i fire lige store stykker. Tæl stykkerne, ikke stregerne. Sæt en prik efter det tredje: »Tre af fire. Hvad hedder det?« Lad eleverne finde ud af, hvor mange stykker den første linje på arket er delt i.",
+     "stuck": "Tegn små buer fra streg til streg, og tæl dem alle. Tæl så dem, der fører hen til prikken."
+    }
+   }
+  },
+  "3:fraction-of-set": {
+   "byType": {
+    "G3-320": {
+     "say": "»Del flokken i lige store grupper, og sæt ring om den del, brøken siger.«",
+     "first": "Læg tolv blyanter på et bord. Find en tredjedel: Der skal være tre lige store bunker, og en af dem er svaret. »Hvor mange er to tredjedele?« Så tager man to af bunkerne. Skriv brøkerne på tavlen, og peg på, hvad hvert af de to tal fortæller.",
+     "stuck": "Del først med tallet under stregen. Sæt streger mellem grupperne, før du sætter ringen."
+    }
+   }
+  },
+  "3:comma-notation-money-length": {
+   "byType": {
+    "G3-640": {
+     "say": "»Kommaet skiller de hele fra resten. I priser er det kroner og øre, og i længder er det meter og centimeter.«",
+     "first": "Skriv 7,50 kr. på tavlen. »Hvor mange kroner, og hvor mange øre?« Skriv så 3 m 7 cm. Er det 3,7 m eller 3,07 m? Der er hundrede centimeter på en meter, så 7 cm skal stå på den anden plads efter kommaet. Læs den første opgave på arket sammen.",
+     "stuck": "Tegn en streg under det, der står før kommaet, og en under det, der står efter. Skriv kr. og øre eller m og cm under dem."
+    }
+   }
+  },
+  "3:add-subtract-prices": {
+   "byType": {
+    "G3-181": {
+     "say": "»Priserne skrives under hinanden med komma under komma. Så hører kroner til kroner og øre til øre.«",
+     "first": "Skriv 6,50 kr. og 3,50 kr. under hinanden på tavlen, men sæt først kommaerne skævt. Hvad er der galt? Ret det, og regn sammen: 50 øre og 50 øre er 1 krone. Lav et overslag, før I skriver svaret. Så ved man, om det er helt ved siden af. På det sværeste ark må man gerne tjekke med en lommeregner, hvis klassen har nogle.",
+     "stuck": "Sæt kommaet i svaret først, lige under de andre. Regn så ørerne, og tag en krone med over, hvis de bliver til 100."
+    }
+   }
+  },
+  "3:same-area": {
+   "byType": {
+    "G3-338": {
+     "say": "»Find det rektangel, der fylder det samme antal tern. Det må gerne have en anden form.«",
+     "first": "Tegn et rektangel på 2 gange 8 tern på tavlen og et på 4 gange 4. Hvilket er størst? Tæl dem begge: De fylder lige meget, selv om det ene ser længere ud. Tæl ternene i den første figur på arket, og skriv tallet ved siden af, før I ser på de andre.",
+     "stuck": "Tæl ternene i en række, og gang med antallet af rækker. Skriv tallet i figuren."
+    }
+   }
+  },
+  "3:same-perimeter": {
+   "byType": {
+    "G3-339": {
+     "say": "»Et hegn går hele vejen rundt om haven. Find den have, der skal bruge lige så meget hegn.«",
+     "first": "Tegn et rektangel på tavlen med siderne 2 og 7. Gå rundt langs kanten med fingeren, og tæl højt til 18. Tegn så et med siderne 4 og 5. Det er også 18 rundt om. Hvad skal man passe på ved hjørnerne? Man tæller kanter, ikke tern.",
+     "stuck": "Tæl kanterne på ternene langs hver side. Skriv tallet ved alle fire sider, og læg dem sammen."
+    }
+   }
+  },
+  "3:arithmetic-patterns": {
+   "byType": {
+    "G3-327": {
+     "say": "»Tallene bliver mindre, og springet er lige stort hver gang. Hvor stort er det?«",
+     "first": "Skriv 60, 54, 48 på tavlen. »Hvad sker der hver gang?« Skriv −6 på buer mellem tallene, og find de to næste. Dæk så et tal i midten, og find det fra begge sider. På arket leder man efter to tal, der står lige ved siden af hinanden, for de afslører springet.",
+     "stuck": "Træk det mindste fra det største af de to naboer. Skriv springet forrest i rækken, og brug det hver gang."
+    }
+   }
+  },
+  "3:parity-of-sums": {
+   "byType": {
+    "G3-386": {
+     "say": "»Bliver svaret lige eller ulige? Det kan man vide uden at regne det ud.«",
+     "first": "Lad fire elever stå i par og tre andre stå i par, så langt det går. Når de går sammen, er der én, der stadig mangler en makker. Lige og ulige bliver ulige. Hvad med ulige og ulige? De to, der er til overs, finder hinanden. Brug kun det sidste ciffer i tallene på arket.",
+     "stuck": "Skriv et L eller et U over hvert tal. Se så på de to bogstaver, og tænk på makkerne."
+    }
+   }
+  },
+  "3:two-attribute-sort~logic-cabinet": {
+   "byType": {
+    "G3-351": {
+     "say": "»Et felt er tomt. Se både hen ad rækken og ned ad kolonnen: Hvad er det samme, og hvad skifter?«",
+     "first": "Tegn et lille skema på tavlen: en stor og en lille stjerne, og under dem en stor cirkel og et tomt felt. »Hvad skal der stå?« En lille cirkel. Lad en elev sige begge regler højt. Den ene handler om billedet, den anden om størrelsen. Læs dem så ud af arket. På arket hedder kolonnerne søjler.",
+     "stuck": "Beskriv det, der mangler, med to ord, før du ser på mulighederne. Stryg dem, der kun passer med det ene."
+    }
+   }
+  },
+  "3:latin-square-sudoku": {
+   "byType": {
+    "G3-348": {
+     "say": "»I hver række, hver kolonne og hver kasse skal alle seks billeder være der én gang.«",
+     "first": "Tegn de seks billeder nederst på arket op på tavlen med et bogstav hver, så man kan skrive i stedet for at tegne. Find den række, hvor der mangler færrest. Hvem er det? Tjek kolonnen og kassen, før bogstavet bliver skrevet. Brug blyant, for man må gerne ombestemme sig. På arket hedder kolonnerne søjler.",
+     "stuck": "Gå de seks bogstaver igennem for et enkelt tomt felt, og stryg dem, der allerede står i rækken, kolonnen eller kassen."
+    }
+   }
+  },
+  "3:two-attribute-sort": {
+   "byType": {
+    "G3-353": {
+     "say": "»To cirkler går ind over hinanden. I midten står det, der passer i dem begge, og udenfor det, der ikke passer nogen steder.«",
+     "first": "Tegn to cirkler over hinanden på tavlen. Den ene er til tal under 10, og den anden er til lige tal. Hvor skal 4 stå? Og 7? Og 15? Læs så overskrifterne over cirklerne på arket. Den ene handler om, hvad billedet viser, og den anden om, hvor stort det er.",
+     "stuck": "Stil to spørgsmål til hvert billede, og svar ja eller nej på dem. To gange ja er midten."
+    }
+   }
+  },
+  "3:logic-grids": {
+   "byType": {
+    "G3-378": {
+     "say": "»Fire børn og fire ting. Sporene fortæller, hvem der har hvad, hvis man skriver det ned undervejs.«",
+     "first": "Tegn skemaet på tavlen med fire rækker og fire kolonner. Læs et spor, hvor nogen har noget: Sæt et flueben, og sæt krydser i resten af rækken og kolonnen. Et spor med »ikke« giver kun et kryds. Læs sporene en gang til, når I er igennem dem alle, for nu siger de mere.",
+     "stuck": "Find en række med tre krydser. Det felt, der er tilbage, skal have fluebenet."
     }
    }
   }

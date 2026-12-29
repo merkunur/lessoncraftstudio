@@ -5217,6 +5217,183 @@
    }
   },
   {
+   "unit": "dak-taenk-kig-og-find",
+   "slug": "kig-sammenlign-og-find-ud-af-det-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ens eller forskellig?",
+     "type": "K-058",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Hvis skygge er det?",
+     "type": "K-057",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Hvad passer i hullet?",
+     "type": "K-068",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "96edf80a4d0e75a7",
+       "699fca46a5e4a169"
+      ],
+      [
+       "4d820c98913eff2c",
+       "29e013f4b13189cb"
+      ],
+      [
+       "d395255b61a995a4",
+       "b35a0b7f767c8161"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d282a1c2252ab171",
+       "ec0960501a54a13e"
+      ],
+      [
+       "b0e4e6e91b7a6c65",
+       "ddba31ac446203c1"
+      ],
+      [
+       "93121257728b3a54",
+       "f064c24ff7b74f7c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-768",
+    "level": 2,
+    "taskA": "klud",
+    "taskB": "kasse",
+    "points": [
+     {
+      "id": "kigge",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "huske",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: en huskeleg. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
    "unit": "da1-dan-bogstaver-1",
    "slug": "bogstaver-og-lyde-1-klasse-s-o-l-i-m-r-e-a",
    "status": "live",
@@ -10959,6 +11136,159 @@
    }
   },
   {
+   "unit": "da1-taenk-gaader",
+   "slug": "gaader-koder-og-labyrinter-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Billedgåder: hvad hører sammen?",
+     "type": "G1-157",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Billedsudoku",
+     "type": "G1-158",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Læs sporene: hvem er det?",
+     "type": "G1-349",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "f28bc224ae72d66f",
+       "7d647d2f0c788113"
+      ],
+      [
+       "4e318b991777b1ba",
+       "3985ba68146d350e"
+      ],
+      [
+       "85b9af65d9334ea0",
+       "f39ac7254a73d2f3"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "57e9a39bc212494b",
+       "c01cec2e6ff635df"
+      ],
+      [
+       "07dba6c225228928",
+       "4a2204a088b88166"
+      ],
+      [
+       "ba3d918be6288660",
+       "5d8f152cb0ea09bc"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "unit": "da2-dan-laesestrategier",
    "slug": "laesestrategier-2-klasse",
    "status": "live",
@@ -14669,6 +14999,2930 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-tal-100-igen",
+   "slug": "tallene-til-100-og-talord-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Bundt ti: tiere og enere",
+     "type": "G1-560",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Taldiktat: hør tallet, skriv tallet",
+     "type": "G2-201",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Hop på hundredtavlen",
+     "type": "G2-321",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Tallinjer, der ikke begynder ved nul",
+     "type": "G2-305",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Lige og ulige tal til 100",
+     "type": "G2-352",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f24851b14fef36d2",
+       "877259e1df6445f8"
+      ],
+      [
+       "273b19a8d0982671",
+       "14bfd947cd9c8393"
+      ],
+      [
+       "11479cb7e12b57d8",
+       "d38dc38cdbb5d140"
+      ],
+      [
+       "af3378ad40cdea89",
+       "219570b791c71aeb"
+      ],
+      [
+       "7efae8ac92fee294",
+       "2afd0de68b7e9bee"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       47,
+       42
+      ],
+      [
+       58,
+       83
+      ],
+      [
+       45,
+       69
+      ],
+      [
+       53,
+       76
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a2d5c675c4e8e9c0",
+       "55e5b319bf265a96"
+      ],
+      [
+       "bc465bd1d795aa27",
+       "379d25c3f47fa310"
+      ],
+      [
+       "e154207d3d290711",
+       "38ea5dbb2066c8da"
+      ],
+      [
+       "f69c5d323188e4b8",
+       "879495ca1b0867f5"
+      ],
+      [
+       "6a690d3119f5a11a",
+       "eaa26e01b004c84f"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       54,
+       35
+      ],
+      [
+       65,
+       97
+      ],
+      [
+       54,
+       83
+      ],
+      [
+       44,
+       74
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-plus-minus-100",
+   "slug": "plus-og-minus-til-100-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Læg tiere til, læg enere til",
+     "type": "G1-558",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Over den næste tier: 38 + 5",
+     "type": "G1-557",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Plus med hop på den tomme tallinje",
+     "type": "G2-500",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Minus med hop på den tomme tallinje",
+     "type": "G2-501",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Tiere for sig, enere for sig",
+     "type": "G2-504",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "a9388bc46f304efb",
+       "3efab606b7e3ea5c"
+      ],
+      [
+       "7c2a3289c37d1d30",
+       "60e53ef8cf97f89f"
+      ],
+      [
+       "1b5bf001644f9cca",
+       "31cdc3f35f445028"
+      ],
+      [
+       "8b543a37548c002b",
+       "239f70d74fb15152"
+      ],
+      [
+       "6a83360006a844f4",
+       "1f34ea9a6bb4fe5b"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       54,
+       78
+      ],
+      [
+       53,
+       73
+      ],
+      [
+       69,
+       83
+      ],
+      [
+       68,
+       73
+      ],
+      [
+       60,
+       80
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "525420f8d25e28c4",
+       "752f58f3c5218bf8"
+      ],
+      [
+       "ab640a841626f4c8",
+       "887d5918caef911c"
+      ],
+      [
+       "29a2b3476df315ff",
+       "e47032cf2f391f52"
+      ],
+      [
+       "82fd0f8a0868f2b6",
+       "6cc668d09f0a66bb"
+      ],
+      [
+       "37ee30b88cd38c63",
+       "9ecbfda903ace187"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       63,
+       92
+      ],
+      [
+       43,
+       63
+      ],
+      [
+       78,
+       83
+      ],
+      [
+       79,
+       64
+      ],
+      [
+       60,
+       80
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-regnehistorier-100",
+   "slug": "regnehistorier-til-100-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Hvor mange var der fra start?",
+     "type": "G2-510",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Hvor mange flere? Sammenlign med to blokke",
+     "type": "G2-512",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Hovedregning til 100",
+     "type": "G1-446",
+     "tasks": 4
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Regnehistorier i to trin",
+     "type": "G2-511",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Spørgsmål, regnestykke og svar",
+     "type": "G2-506",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8951bd61f84890d5",
+       "7f2c375b278fa27b"
+      ],
+      [
+       "e9cbdd4fc83c01d0",
+       "1b3f8ebb274c02f3"
+      ],
+      [
+       "2b1a0b0058b38a12",
+       "543d029a662f1591",
+       "fa18a2d84a6f8688",
+       "a0d073ca6eabf7aa"
+      ],
+      [
+       "b345b5f66c5fa3fa",
+       "12812eee5aa8b9b5"
+      ],
+      [
+       "9e0b6bd94040f21c",
+       "60f20d55d18aaa86"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       39,
+       28
+      ],
+      [
+       35,
+       47
+      ],
+      [
+       75,
+       60,
+       35,
+       84
+      ],
+      [
+       24,
+       38
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9be32f9ec183144c",
+       "28160988590ce4e7"
+      ],
+      [
+       "8b5d7be329855703",
+       "bc1c8428c0b80445"
+      ],
+      [
+       "0e274b1499757364",
+       "ddfafb82eed5724a",
+       "3ebd8e8f3368669f",
+       "2e46ca10e39de78f"
+      ],
+      [
+       "6bcf84b0f34a3ff3",
+       "b74491d76f17e596"
+      ],
+      [
+       "b3630d04562bdf66",
+       "8fd2c9067075b1bb"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       47,
+       28
+      ],
+      [
+       28,
+       39
+      ],
+      [
+       77,
+       70,
+       37,
+       96
+      ],
+      [
+       28,
+       40
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-talmoenstre",
+   "slug": "talmoenstre-og-talpyramider-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Talpyramider: find den manglende sten",
+     "type": "G1-267",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Talpyramider med tocifrede tal",
+     "type": "G2-313",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Tæl i spring på 5 og 10",
+     "type": "G2-304",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Hvor langt er der mellem tallene?",
+     "type": "G2-323",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "271608aeebacc1ae",
+       "e1e373a6f45c3958"
+      ],
+      [
+       "fceaabca0566540f",
+       "6b18597128c0b172"
+      ],
+      [
+       "5f99bece69a52ee7",
+       "6408d48018f890af"
+      ],
+      [
+       "22e7c0633cf4f9f4",
+       "165ea2af83629f34"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       15
+      ],
+      [
+       59,
+       80
+      ],
+      [
+       50,
+       90
+      ],
+      [
+       50,
+       75
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "03a19fbae05c82d0",
+       "9f097b9575e33220"
+      ],
+      [
+       "425a5962da508295",
+       "3f46657e3e6c8224"
+      ],
+      [
+       "295dea93fc7d42a9",
+       "6ea94937b761de90"
+      ],
+      [
+       "775c1885bb1ebba0",
+       "67afbe23d4fa7d6d"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       15
+      ],
+      [
+       68,
+       70
+      ],
+      [
+       55,
+       100
+      ],
+      [
+       40,
+       72
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-former",
+   "slug": "former-rumfigurer-og-spejling-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sortér former: sider, hjørner, lige lange",
+     "type": "G2-241",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Rumfigurer omkring os",
+     "type": "G2-243",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Flader, kanter og hjørner",
+     "type": "G2-242",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Byg efter en byggetegning",
+     "type": "G2-967",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Find spejlbilledet",
+     "type": "G2-248",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "801d27c9fc39bdcb",
+       "f08752f75e1919d6"
+      ],
+      [
+       "0b82e5b10991c835",
+       "d10af36d9ddb5501"
+      ],
+      [
+       "d146ba5774128e71",
+       "b779862aa409da51"
+      ],
+      [
+       "954386f008141d9c",
+       "fdfe8e3cc7d62365"
+      ],
+      [
+       "cb12c734978b9f36",
+       "072a34cc4514130a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       12
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "43daaba2d43530ad",
+       "d1a9725d8a9fcc4b"
+      ],
+      [
+       "b3f45b242e4c381d",
+       "e77d78dd591b9146"
+      ],
+      [
+       "655b81395e19d1e9",
+       "576a3d4a6f49a839"
+      ],
+      [
+       "566b89caf68350ab",
+       "9921731831ff6100"
+      ],
+      [
+       "91126edd7cbf99dd",
+       "576ae664784fbbdf"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       12
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-gange",
+   "slug": "gange-som-gentaget-plus-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Lige store grupper: læg sammen igen og igen",
+     "type": "G2-209",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Fra plus til gange: 5 + 5 + 5 = 3 · 5",
+     "type": "G2-210",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Rækker og kolonner",
+     "type": "G2-211",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Tæl i spring på 3 og 4",
+     "type": "G2-207",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Vend det om: 3 · 5 og 5 · 3",
+     "type": "G3-314",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "76b39e2d6cc3a425",
+       "ad4e487f6506463c"
+      ],
+      [
+       "12a560b62b2a8ec5",
+       "da8e50e5a95c0ead"
+      ],
+      [
+       "e5b472dc93e8447c",
+       "c1725a4e70368bc6"
+      ],
+      [
+       "3d1c292d1ae1cff1",
+       "7b367c28b78dae77"
+      ],
+      [
+       "4f1eedf83c806af1",
+       "48532c94fac4571a"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       15
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       15,
+       24
+      ],
+      [
+       15,
+       20
+      ],
+      [
+       5,
+       7
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ff237865304c46c4",
+       "a8540199e16bf542"
+      ],
+      [
+       "dfff0213a3602118",
+       "c2bd98e29a4745b5"
+      ],
+      [
+       "a6e374896b24d721",
+       "823f065f06797b93"
+      ],
+      [
+       "630f9d6f86206961",
+       "149fedfb03fe5cb0"
+      ],
+      [
+       "d9da55a278e2b7b7",
+       "e107b73e3c464a32"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       15
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       16,
+       21
+      ],
+      [
+       18,
+       16
+      ],
+      [
+       5,
+       8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-dele",
+   "slug": "dele-lige-og-halvere-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Del retfærdigt: hvor mange får hver?",
+     "type": "G2-216",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hvor mange grupper kan vi lave?",
+     "type": "G2-217",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Hvilken figur er skåret rigtigt?",
+     "type": "G2-234",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "En halv, en tredjedel og en fjerdedel af en mængde",
+     "type": "G2-233",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "086064083b2eb61b",
+       "d7bb76ce42cbfb4e"
+      ],
+      [
+       "d62b0d53a7fe9031",
+       "ac46545172106dab"
+      ],
+      [
+       "7f70ec1eacbde237",
+       "3dfbe021f92ee4ab"
+      ],
+      [
+       "84a2385c42150181",
+       "5563ed2e5517ad89"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       15,
+       16
+      ],
+      [
+       12,
+       20
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       2
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8e89257470205128",
+       "aea0dc158b04b6b1"
+      ],
+      [
+       "1406cf321c1709a1",
+       "3c3e28dbe84ea12b"
+      ],
+      [
+       "c56bedf65101a329",
+       "88f1434f5ae9bbb4"
+      ],
+      [
+       "6371c7614752f7d0",
+       "93755cc39664a172"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       18
+      ],
+      [
+       14,
+       24
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       3
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-statistik-chance",
+   "slug": "statistik-og-chance-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Fra tællestreger til søjlediagram",
+     "type": "G2-239",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Tabel: række, kolonne og dit eget spørgsmål",
+     "type": "G2-940",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Når ét billede betyder to",
+     "type": "G2-238",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Chanceeksperiment: træk fra posen, og tæl",
+     "type": "G2-508",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "94544a4d6ae6342a",
+       "272bd0fabab98a37"
+      ],
+      [
+       "a9a4c9226808c46a",
+       "2f9202396651da3a"
+      ],
+      [
+       "7ecb4f7ad3aa8f15",
+       "366b74d52e6abf86"
+      ],
+      [
+       "54ac6c580d02deb3",
+       "c936475725445de2"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       4,
+       11
+      ],
+      [
+       14,
+       10
+      ],
+      [
+       8,
+       6
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "af6746b86cf6d996",
+       "450bcced3531e343"
+      ],
+      [
+       "94ab360754446eae",
+       "6006b9b8897140d8"
+      ],
+      [
+       "7c95be0b0e27ac4f",
+       "a09fc53fc40e218b"
+      ],
+      [
+       "88ddea5d9aa4cb2b",
+       "d82e80b3f0cebe67"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       3,
+       12
+      ],
+      [
+       13,
+       9
+      ],
+      [
+       10,
+       4
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-klokken",
+   "slug": "klokken-kvart-over-og-kalender-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Kvart over og kvart i",
+     "type": "G2-250",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Hvad er klokken?",
+     "type": "G2-249",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Find datoen, og tæl dagene",
+     "type": "G2-312",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Hvor lang tid tager det? Gæt og tag tid",
+     "type": "G2-633",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "85694ea2de605e37",
+       "100c56dcd78c0178"
+      ],
+      [
+       "191acc56b2292516",
+       "e1bd91b658fed0ae"
+      ],
+      [
+       "aea905715061cbae",
+       "ee04b2181c503f89"
+      ],
+      [
+       "0b6e1d2c290ea135",
+       "e206134d2ad071b3"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       14,
+       13
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5d36d7bcf2dfa0f2",
+       "9e2a43a8fbf9bcad"
+      ],
+      [
+       "18d5479b6d6e62cc",
+       "86f9e21b864ec6eb"
+      ],
+      [
+       "15ff94afa0e46d5f",
+       "78cf9808116b8729"
+      ],
+      [
+       "c9ab3661b1174b3f",
+       "13a3d850953d29ce"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       13,
+       15
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-tal-1000",
+   "slug": "trecifrede-tal-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Læs klodserne: hundreder, tiere og enere",
+     "type": "G2-222",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Del tallet op: 347 = 300 + 40 + 7",
+     "type": "G2-223",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Cifferdetektiv: hvad er cifferet værd?",
+     "type": "G2-225",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Stil trecifrede tal på række",
+     "type": "G2-219",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "100 mere, 100 mindre",
+     "type": "G2-226",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "bce1a7ceb63133e6",
+       "5f1f298de361ff96"
+      ],
+      [
+       "24afc9685f1266ba",
+       "08e7d50d4506b121"
+      ],
+      [
+       "03587aba2f5f9cb3",
+       "857044d0959d2f52"
+      ],
+      [
+       "ca0bc420937d1f2a",
+       "55bb6dd403d9d88c"
+      ],
+      [
+       "c874850332325a5b",
+       "5a66bbd6b73eb1d0"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       235,
+       406
+      ],
+      [
+       538,
+       204
+      ],
+      [
+       600,
+       815
+      ],
+      [
+       431,
+       820
+      ],
+      [
+       465,
+       724
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6bcde46ae37565c6",
+       "57e801282470c7b6"
+      ],
+      [
+       "708d1aabfab62509",
+       "5b96a2abcb873fa5"
+      ],
+      [
+       "e82cb659fe3d757b",
+       "12027b89e60026a6"
+      ],
+      [
+       "8b7a00adfe962ef9",
+       "7981784e53801202"
+      ],
+      [
+       "48b9d88b54b2940d",
+       "20cbf28b3caa6ea9"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       264,
+       430
+      ],
+      [
+       621,
+       207
+      ],
+      [
+       542,
+       736
+      ],
+      [
+       465,
+       710
+      ],
+      [
+       538,
+       817
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-maaling",
+   "slug": "maal-laengde-vaegt-og-rumfang-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Meter og centimeter: gæt først, mål bagefter",
+     "type": "G2-637",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Mål med lineal",
+     "type": "G2-235",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Et kilo: vej, og sammenlign",
+     "type": "G2-632",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Aflæs målebægeret i deciliter",
+     "type": "G2-503",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e44e2bed4575859d",
+       "6558613e24e9f96d"
+      ],
+      [
+       "e0175c28288334d0",
+       "82d77fa0023cb92a"
+      ],
+      [
+       "3fadbac51479f586",
+       "8a481dcc8357fc1c"
+      ],
+      [
+       "18a859c71898a0a4",
+       "335eedd43dc903b7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       5
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       3
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5036feb03c89e708",
+       "66a195f63e7a7add"
+      ],
+      [
+       "9211b657d250cd61",
+       "9bbaf5a649917acb"
+      ],
+      [
+       "cd0aae2f683d2cc4",
+       "694766f829475950"
+      ],
+      [
+       "e5379c0a6f5f0d9f",
+       "ecc382a32e082dfd"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       7
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       4
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-penge",
+   "slug": "kroner-og-oere-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Betal det præcise beløb",
+     "type": "G2-472",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hvor meget får du tilbage?",
+     "type": "G2-293",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "To 50-ører er en krone",
+     "type": "G2-200",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Hvor meget dyrere er det?",
+     "type": "G2-295",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b950ad84463475c9",
+       "13fa54cfcf330b0c"
+      ],
+      [
+       "438cdc93c6e2fe48",
+       "69240d6052e2e116"
+      ],
+      [
+       "fc4add9585cc88e6",
+       "6f7652bf315b45e8"
+      ],
+      [
+       "826da877205ec222",
+       "c87cd1c31410e68e"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       46,
+       62
+      ],
+      [
+       20,
+       50
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       65,
+       28
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3bcfface479c770e",
+       "7c7b627bd8cedd27"
+      ],
+      [
+       "ce1792c9db103493",
+       "02bf9817a500e859"
+      ],
+      [
+       "8940dd879a08ce4f",
+       "21185d2598fa1512"
+      ],
+      [
+       "c69257b97bbe28d7",
+       "39052ab70fb92dbb"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       37,
+       73
+      ],
+      [
+       20,
+       50
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       75,
+       34
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-mat-kort-koordinater",
+   "slug": "kort-veje-og-koordinater-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Skriv en rute til robotten",
+     "type": "G2-167",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Find fejlen i ruten",
+     "type": "G2-505",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Koordinater i kvadratnettet",
+     "type": "G2-279",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "dd3c59e6ed6dc3af",
+       "d77224c12ed8728e"
+      ],
+      [
+       "3abf04f5e2dced1c",
+       "12cbc067ac8eb1ef"
+      ],
+      [
+       "86c5a0fbe5cee383",
+       "9fdef2102c77e04b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "23c627c601f17510",
+       "eb81b49a7c66ea38"
+      ],
+      [
+       "6c86b3fcad3c100d",
+       "a7de2c3186a3388d"
+      ],
+      [
+       "ac368dc57c996155",
+       "298b53c4933b03ae"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da2-taenk-proev-dig-frem",
+   "slug": "proev-dig-frem-taenkeopgaver-2-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Tre spor, ét svar",
+     "type": "G2-319",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Ja, nej og enten-eller",
+     "type": "G2-344",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Huer og vanter: find alle måder",
+     "type": "G2-943",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Gæt, prøv og ret",
+     "type": "G2-002",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Hvad kan du regne ud? Find på din egen opgave",
+     "type": "G2-961",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "32bf5ae69b7218f5",
+       "22dd09e504dd32e1"
+      ],
+      [
+       "115293894d05386d",
+       "d9986072165ef0ca"
+      ],
+      [
+       "4b1daf8c5ca0e526",
+       "903d09173e6e3501"
+      ],
+      [
+       "9e92c1bb7b66fc47",
+       "3907322c08410b9c"
+      ],
+      [
+       "a96abab86e0f0e4f",
+       "083ba90cf3a196ee"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       36,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "644d16c5cd655a55",
+       "84215a966ee87fd2"
+      ],
+      [
+       "b6e72af5281160ce",
+       "9608741723ac3fbe"
+      ],
+      [
+       "9aad9fb985b7dd9c",
+       "223979bbca31f970"
+      ],
+      [
+       "f06938688d1dc68a",
+       "91174894516ee667"
+      ],
+      [
+       "3d7a65f155ba2b64",
+       "5c08ca725b27ddf1"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       43,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       4
+      ],
+      [
+       14,
+       12
       ],
       [
        0,
@@ -18541,6 +21795,3745 @@
       [
        0,
        0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-tal-1000",
+   "slug": "tal-til-1000-og-afrunding-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tusind: 10 hundreder er 100 tiere",
+     "type": "G3-282",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Læs, skriv og vis tal til 1.000",
+     "type": "G3-283",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Regn med hundreder og tiere i hovedet",
+     "type": "G3-633",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Afrund til nærmeste tier",
+     "type": "G2-221",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Afrund til nærmeste hundrede",
+     "type": "G3-388",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "910461ef91a5f65b",
+       "43eda35624fd6a14"
+      ],
+      [
+       "598a8eac015c0e74",
+       "797b5be69b822d2f"
+      ],
+      [
+       "fcae5434b8fdd566",
+       "6e9b7cacbb4d0ece"
+      ],
+      [
+       "161361192ed1c3fc",
+       "76e9f396ef7fcf07"
+      ],
+      [
+       "d1a7908b98135021",
+       "bb64a9a66646eaa6"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       600,
+       800
+      ],
+      [
+       466,
+       729
+      ],
+      [
+       540,
+       680
+      ],
+      [
+       70,
+       34
+      ],
+      [
+       400,
+       520
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "27049aac32ec6f65",
+       "de8dd140e7225a22"
+      ],
+      [
+       "55d1b391245586c8",
+       "9184d62fd1b03681"
+      ],
+      [
+       "b35daf851787066d",
+       "2921fe5ba769c2b2"
+      ],
+      [
+       "ca3963a626f5a3eb",
+       "f5d3dd123c26a9f9"
+      ],
+      [
+       "c5234d008e70c283",
+       "66554f61d4797bf5"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       700,
+       900
+      ],
+      [
+       553,
+       846
+      ],
+      [
+       620,
+       790
+      ],
+      [
+       60,
+       41
+      ],
+      [
+       400,
+       610
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-plus-1000",
+   "slug": "plus-med-trecifrede-tal-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Skriv dine mellemregninger: 247 + 135",
+     "type": "G3-649",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Plus med mente",
+     "type": "G3-359",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Trecifret plus med mente",
+     "type": "G3-361",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Forklar trinnene, og find fejlen",
+     "type": "G3-291",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Overslag: hvad bliver det cirka?",
+     "type": "G3-389",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e27207ec7e7ae883",
+       "269574f75ff4d8a3"
+      ],
+      [
+       "21a3b69eb20c64d0",
+       "e27e8bb9af8d5acf"
+      ],
+      [
+       "7b01a83d7c159090",
+       "cd768162d5a8e00b"
+      ],
+      [
+       "02040d773b307d2f",
+       "f0ac0d2284c07263"
+      ],
+      [
+       "896d61d5b9843caa",
+       "22ad19c0f2b8fca9"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       500,
+       600
+      ],
+      [
+       82,
+       92
+      ],
+      [
+       585,
+       737
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       700,
+       500
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "25692d9d3a325262",
+       "b42ce9a7350565a3"
+      ],
+      [
+       "f402cf942f7eee7a",
+       "cacbf2eb0bd1e4af"
+      ],
+      [
+       "15e4e0bccf8d1982",
+       "4a57e5a0049a6314"
+      ],
+      [
+       "e56e56c4bd417d9e",
+       "ed4f8f25e8c29de7"
+      ],
+      [
+       "93040054803519e4",
+       "dc8be6ec4ab36d90"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       500,
+       700
+      ],
+      [
+       72,
+       94
+      ],
+      [
+       685,
+       827
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       700,
+       600
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-minus-1000",
+   "slug": "minus-og-lommeregner-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Minus med opstilling: øverst det, du har",
+     "type": "G2-256",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Minus med veksling op til 1.000",
+     "type": "G2-502",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Minus hen over et nul",
+     "type": "G3-362",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Tjek minus med plus",
+     "type": "G3-292",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Regnehistorier i to trin til 1.000",
+     "type": "G3-485",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0c5e69117419d49f",
+       "b54e9371dc58979c"
+      ],
+      [
+       "57ec1c091dcab456",
+       "e9af4dc2c723c281"
+      ],
+      [
+       "7ca6f3e867d5a796",
+       "61f76dfe03138c3a"
+      ],
+      [
+       "4e8f218cc201eb4b",
+       "b48e18255a5c4f86"
+      ],
+      [
+       "91531a10b736aef0",
+       "23adc5751b977916"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       72,
+       83
+      ],
+      [
+       681,
+       748
+      ],
+      [
+       504,
+       602
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       350,
+       240
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "71a90583aa2b3795",
+       "331d640ea13968f5"
+      ],
+      [
+       "9aef9210f6de81e9",
+       "34166c2db1031f41"
+      ],
+      [
+       "f1797b80e71622a8",
+       "7beaa56ef81fc252"
+      ],
+      [
+       "f9465a03d258b1fa",
+       "3019d3bb283b9e67"
+      ],
+      [
+       "24359fe5380a1a98",
+       "1d594b33d5a24c8a"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       64,
+       91
+      ],
+      [
+       563,
+       836
+      ],
+      [
+       403,
+       706
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       420,
+       280
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-tabeller-2-5",
+   "slug": "gangetabeller-2-3-4-5-og-10-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Gange som hop på tallinjen",
+     "type": "G3-308",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "2-tabellen",
+     "type": "G3-364",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "5-tabellen og 10-tabellen",
+     "type": "G3-365",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "3-tabellen",
+     "type": "G3-367",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "4-tabellen",
+     "type": "G3-368",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Regnehistorier med gange",
+     "type": "G3-371",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ccaf9886cfb436dd",
+       "322b1cf48d8ea75a"
+      ],
+      [
+       "0cd6e4417e64a0ea",
+       "88ab7f0f75533b32"
+      ],
+      [
+       "f1b70729037a465d",
+       "1a6bf8f39e840096"
+      ],
+      [
+       "d7c6fd0693dfb244",
+       "029a6a85b5c94c87"
+      ],
+      [
+       "20dce63a2a1f6238",
+       "c1f9aa84b7554d6a"
+      ],
+      [
+       "8658c05f1674d8f8",
+       "4a4768f244dcc285"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       18,
+       15
+      ],
+      [
+       14,
+       18
+      ],
+      [
+       30,
+       40
+      ],
+      [
+       21,
+       27
+      ],
+      [
+       24,
+       36
+      ],
+      [
+       28,
+       32
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6e92303b421d0373",
+       "9b49d8b67b806576"
+      ],
+      [
+       "003cabad0ae1c248",
+       "0f3560409da928d3"
+      ],
+      [
+       "18e0224060d944df",
+       "cec1dfff91a41170"
+      ],
+      [
+       "e20b527960b35d53",
+       "fb64a55969d29efb"
+      ],
+      [
+       "4e5e59c086688172",
+       "199ac00c202405d1"
+      ],
+      [
+       "306605174b873e87",
+       "4ba1c7656af95c3e"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       20,
+       12
+      ],
+      [
+       12,
+       16
+      ],
+      [
+       35,
+       45
+      ],
+      [
+       18,
+       24
+      ],
+      [
+       28,
+       32
+      ],
+      [
+       27,
+       30
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-tabeller-6-9",
+   "slug": "gangetabeller-6-7-8-og-9-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "6-tabellen med smarte tricks",
+     "type": "G3-402",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "7-tabellen",
+     "type": "G3-403",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "8-tabellen",
+     "type": "G3-404",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "9-tabellen",
+     "type": "G3-405",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Del et svært gangestykke op",
+     "type": "G3-483",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Regnehistorier: tre blandede opgaver",
+     "type": "G3-376",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d92cb14af1ab5154",
+       "cb10f631961c8ce0"
+      ],
+      [
+       "d0f4a219f21148ce",
+       "8efe144f4e6508ac"
+      ],
+      [
+       "6f778a5b33dd0680",
+       "744c2840f1cf631e"
+      ],
+      [
+       "f88442feb29410c5",
+       "033a01e813d57c0f"
+      ],
+      [
+       "4bf1104ebfdb1ec8",
+       "820d3153002ab4bd"
+      ],
+      [
+       "8f5cde9717814ade",
+       "0e0438f0f6770b50"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       42,
+       54
+      ],
+      [
+       35,
+       56
+      ],
+      [
+       48,
+       72
+      ],
+      [
+       45,
+       63
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       49,
+       56
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8a1fae6903b87d09",
+       "07d901f390ccf7b6"
+      ],
+      [
+       "fb7cbf865555223b",
+       "fc61c9245a6c3b86"
+      ],
+      [
+       "3a9d2a7b00155e28",
+       "c020b229c71e650a"
+      ],
+      [
+       "45e486f9b06b4d20",
+       "fd00fc215976fc34"
+      ],
+      [
+       "4a56f8360d93e18e",
+       "5dd577b9a6f4b9bc"
+      ],
+      [
+       "a50873b64da1e7c2",
+       "401da286efd89703"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       36,
+       48
+      ],
+      [
+       28,
+       63
+      ],
+      [
+       40,
+       64
+      ],
+      [
+       36,
+       54
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       56,
+       63
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-division",
+   "slug": "division-og-rest-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Del det op: hvor mange får hver?",
+     "type": "G3-309",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Gange og division hører sammen",
+     "type": "G3-311",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Find den manglende faktor",
+     "type": "G3-312",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Regnehistorier: del ligeligt, eller lav grupper",
+     "type": "G3-372",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Hvad bliver der til overs?",
+     "type": "G3-380",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Sum, forskel, produkt og kvotient",
+     "type": "G3-297",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "33dbc0897884764b",
+       "a4dad7789320714c"
+      ],
+      [
+       "33a2fa8b8f290c20",
+       "b6f9b219a3bc2146"
+      ],
+      [
+       "bfb4640b52f571fc",
+       "994a71c51300986a"
+      ],
+      [
+       "0f9ce1aa4fc8b677",
+       "4303ed1158540b80"
+      ],
+      [
+       "e5eb2a6bc4d37e4e",
+       "3f688480a1376f83"
+      ],
+      [
+       "03b79b7177a01f25",
+       "673c8c948600b863"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       28,
+       35
+      ],
+      [
+       42,
+       32
+      ],
+      [
+       24,
+       48
+      ],
+      [
+       30,
+       36
+      ],
+      [
+       18,
+       21
+      ],
+      [
+       27,
+       42
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "eb33fc6deb5d3c98",
+       "e69c06c1d63030ea"
+      ],
+      [
+       "c4845b8c0ef20a76",
+       "36d0e38bed315497"
+      ],
+      [
+       "d16a8110fb7d8c03",
+       "c097797e5dd75c7a"
+      ],
+      [
+       "98fe055f1d70acf6",
+       "80417b97561879e1"
+      ],
+      [
+       "25ec7fa69b9fcb5d",
+       "9630f7d9521a7522"
+      ],
+      [
+       "8c02cdf0087463c6",
+       "c7d802e31413df2c"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       24,
+       36
+      ],
+      [
+       45,
+       28
+      ],
+      [
+       21,
+       40
+      ],
+      [
+       24,
+       32
+      ],
+      [
+       14,
+       25
+      ],
+      [
+       30,
+       45
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-statistik-chance",
+   "slug": "statistik-og-chance-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Søjlediagrammer med spring i skalaen",
+     "type": "G3-332",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Når ét billede betyder fem",
+     "type": "G3-333",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Aflæs en tabel med rækker og kolonner",
+     "type": "G3-183",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Hvilken pose giver den største chance?",
+     "type": "G3-484",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2ddb33027131bb7d",
+       "7dcfcc4f422dd9f9"
+      ],
+      [
+       "d181f03a9cc04e2b",
+       "e5bd39560db0ae2b"
+      ],
+      [
+       "007286e299e2c197",
+       "4d0f9655d3dc6ed3"
+      ],
+      [
+       "680c2d4910ccb205",
+       "39fbd84b93e49caf"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       25,
+       10
+      ],
+      [
+       25,
+       15
+      ],
+      [
+       24,
+       15
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6f4f7c7436fa010e",
+       "b63931fe6e86719d"
+      ],
+      [
+       "e561d9cb17d0347b",
+       "e38ad35108e9cbfa"
+      ],
+      [
+       "f7e92f124a2447df",
+       "48aecad00125d697"
+      ],
+      [
+       "0cf00cf661434a35",
+       "32814ecfcba5c472"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       30,
+       10
+      ],
+      [
+       20,
+       15
+      ],
+      [
+       25,
+       18
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-tid-temperatur",
+   "slug": "klokken-tid-og-temperatur-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Klokken på minuttet",
+     "type": "G3-354",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Klokken 7.30 om aftenen er 19.30",
+     "type": "G3-355",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Hvor lang tid er der gået?",
+     "type": "G3-344",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Hvornår kører bussen? Læs en køreplan",
+     "type": "G3-850",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Aflæs temperaturen i grader",
+     "type": "G3-345",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Minusgrader: koldere end nul",
+     "type": "G3-196",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "ea6e0d4276ff5033",
+       "2b05b21871c3b2d6"
+      ],
+      [
+       "073bcffc6cd0d07b",
+       "67fbbb2824178084"
+      ],
+      [
+       "bf08f160e703406d",
+       "33aa251626788536"
+      ],
+      [
+       "af3eeadf8226020c",
+       "779e5df474ac709c"
+      ],
+      [
+       "929abad8baabd868",
+       "06ee5961bd20550f"
+      ],
+      [
+       "267d6effc57f9ea0",
+       "ca4057f0ade12915"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       30,
+       35
+      ],
+      [
+       45,
+       40
+      ],
+      [
+       45,
+       52
+      ],
+      [
+       12,
+       24
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "f1131aa1ac1d1658",
+       "ad633334aa148f5d"
+      ],
+      [
+       "d214f3a7306cedbd",
+       "99f8aa075b27c7a6"
+      ],
+      [
+       "84746d22415f02eb",
+       "513ca4320b8046bd"
+      ],
+      [
+       "18e8130dd13f79f0",
+       "65460a5c5e4bb4d5"
+      ],
+      [
+       "a46784ded7571072",
+       "84a5c1bf03624c20"
+      ],
+      [
+       "466b458abf2fef03",
+       "f99b5f9f628dba6d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       25,
+       40
+      ],
+      [
+       50,
+       45
+      ],
+      [
+       47,
+       50
+      ],
+      [
+       14,
+       26
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-broeker",
+   "slug": "broeker-i-hverdagen-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Halve, tredjedele og fjerdedele",
+     "type": "G2-229",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Navngiv brøken: tæller og nævner",
+     "type": "G3-315",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Flere dele, mindre stykker",
+     "type": "G2-841",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "En brøkdel af en mængde",
+     "type": "G3-320",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Brøker på tallinjen fra 0 til 1",
+     "type": "G3-481",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e4b29eed4d7a60b1",
+       "e92af9c80db51908"
+      ],
+      [
+       "ac0959dd37ef0df4",
+       "9dfc425737566006"
+      ],
+      [
+       "547fdb66c4a59b7b",
+       "1bd32d237230d86f"
+      ],
+      [
+       "d565526730c3d945",
+       "6f696e523d217f46"
+      ],
+      [
+       "26582e2b77eddec7",
+       "220853cad8a23091"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "bc2f3505b92f279b",
+       "a18d17cee2208c19"
+      ],
+      [
+       "4ca0ccb17c7d4d75",
+       "3c9cc95e20bfddfb"
+      ],
+      [
+       "288d6a9da7570baa",
+       "60ee9da4807164f8"
+      ],
+      [
+       "92317341f8a84aca",
+       "bea13614dc899ae3"
+      ],
+      [
+       "fc847b8d577324ab",
+       "6070f6131068216c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       6,
+       8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-decimaltal",
+   "slug": "decimaltal-og-penge-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tiendedele: 0,1 og 1,5",
+     "type": "G3-195",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kommaet i priser og længder",
+     "type": "G3-640",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Læg priser sammen: komma under komma",
+     "type": "G3-181",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Er der penge nok? Lav et overslag",
+     "type": "G3-641",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c5b487cb2c3ad8eb",
+       "e11dfdc8098a8fa3"
+      ],
+      [
+       "b03277e6378c6a27",
+       "1ffa5ba6ccb3f2d0"
+      ],
+      [
+       "0d2cc5b77a9eb2d1",
+       "77455c6a1554d1a1"
+      ],
+      [
+       "42984a834b154f01",
+       "1824e981f8574598"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       3,
+       6
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a17ad7ef96d02f7b",
+       "890f1aee564a44c4"
+      ],
+      [
+       "094b8211f2549b70",
+       "f3b9e28d5f7560a4"
+      ],
+      [
+       "afd2ec504ce04509",
+       "2b1fefc6666bb1e7"
+      ],
+      [
+       "70ec646d952f3f1a",
+       "bed57a87e06b9860"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       5,
+       4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-laengde-areal",
+   "slug": "laengde-omkreds-og-areal-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Millimeter: mål og tegn præcist",
+     "type": "G3-638",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Meter, centimeter og millimeter",
+     "type": "G3-176",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Hvor langt er en kilometer?",
+     "type": "G3-639",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Omkreds: gå langs kanten",
+     "type": "G3-337",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Areal: tæl kvadraterne",
+     "type": "G3-313",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Rektanglets areal: længde gange bredde",
+     "type": "G3-488",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "44d72b70addaa687",
+       "13a4128e37fb659b"
+      ],
+      [
+       "c67291abdfc9eff3",
+       "7d79a6c0fa3aa608"
+      ],
+      [
+       "e75f4154045d4c0f",
+       "092120f59f829a2c"
+      ],
+      [
+       "a891538831a63d6c",
+       "82d77074fa51d481"
+      ],
+      [
+       "cdb6c1f210ecae88",
+       "da80d52d72ba2483"
+      ],
+      [
+       "86a49c32a0a8bb1c",
+       "996e1fdcb6a53a02"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       36,
+       52
+      ],
+      [
+       500,
+       60
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       18,
+       20
+      ],
+      [
+       10,
+       11
+      ],
+      [
+       21,
+       24
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "b672a7e82265b361",
+       "ab05d6e1c197da7a"
+      ],
+      [
+       "7ed6ebf17f126d13",
+       "757ba889f6c09912"
+      ],
+      [
+       "0594c156eff76f4a",
+       "ccc88d808d1e4932"
+      ],
+      [
+       "e0ace5499a773548",
+       "52d84bd4125ac9c7"
+      ],
+      [
+       "ebba90f542eb4aad",
+       "f9b96830d0249fc5"
+      ],
+      [
+       "b861306adb12d6d2",
+       "7257390fcb3a43f4"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       43,
+       58
+      ],
+      [
+       600,
+       70
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       14,
+       24
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       20,
+       28
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-vaegt-rumfang",
+   "slug": "vaegt-og-rumfang-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Gram og kilogram: gæt, og vej",
+     "type": "G3-294",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Aflæs vægt og målebæger",
+     "type": "G2-262",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Liter, deciliter og centiliter",
+     "type": "G3-180",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Klodstårne: hvor mange klodser?",
+     "type": "G3-346",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "fb007e4993cfafcf",
+       "229f02a2ca62bef4"
+      ],
+      [
+       "9a892806d4fa4e20",
+       "335845cacf4d5750"
+      ],
+      [
+       "744dc2914a567e55",
+       "d0c4e9502c3bb53c"
+      ],
+      [
+       "aed798285f779b9a",
+       "5307b717c737e2ac"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       50,
+       70
+      ],
+      [
+       16,
+       20
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "624f0ce6985855f4",
+       "4e892933f9da78d8"
+      ],
+      [
+       "09f4d9767f17cc48",
+       "e3ef886e57d7157a"
+      ],
+      [
+       "566d0d4ec622fc65",
+       "5fdb0b1f9cc0c3e6"
+      ],
+      [
+       "be6d82ed3ec9e6af",
+       "ed9e5f10fd6281b2"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       60,
+       80
+      ],
+      [
+       18,
+       24
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-geometri",
+   "slug": "vinkler-firkanter-og-spejling-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Punkt, linjestykke og linje",
+     "type": "G2-963",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "På jagt efter rette vinkler",
+     "type": "G3-341",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Firkanter: hvornår er det et rektangel?",
+     "type": "G3-340",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Hvor mange symmetriakser?",
+     "type": "G3-342",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Koordinater: skriv dem selv",
+     "type": "G2-303",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b2a1e7d39b0c6c9c",
+       "ce980a55901440fc"
+      ],
+      [
+       "c6d7087928dc05d8",
+       "ee708a39567e5bbf"
+      ],
+      [
+       "1dc8170f1d495d7d",
+       "9d17c5c2347710a0"
+      ],
+      [
+       "3ee12f3c5580f242",
+       "0856c083f965eef6"
+      ],
+      [
+       "b86d2dd93b119dec",
+       "54280d985d685859"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "93f1ee119b574d85",
+       "4b594ca472317aab"
+      ],
+      [
+       "20d533d775c76e8c",
+       "b3c6805dfba36d31"
+      ],
+      [
+       "15bf594cdc20ceee",
+       "2ebbb61cc67a7065"
+      ],
+      [
+       "cb6cd5f2304158c8",
+       "4152826074c0ebda"
+      ],
+      [
+       "561bf1ef9c973e35",
+       "39624c9a744bea72"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-moenstre",
+   "slug": "talmoenstre-og-figurfoelger-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Knæk mønstret: find reglen",
+     "type": "G3-329",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Figurfølger: hvordan ser den næste figur ud?",
+     "type": "G3-244",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Talmaskiner: hvad gør maskinen?",
+     "type": "G3-328",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Få begge sider til at passe",
+     "type": "G3-350",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Lige eller ulige sum?",
+     "type": "G3-386",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "558c46dd4c5a80d6",
+       "70eab67993a1a373"
+      ],
+      [
+       "b29e738ab8de7fed",
+       "0424211cab9f59f3"
+      ],
+      [
+       "734c62fe27d64f6f",
+       "fa24bd0d26578fb2"
+      ],
+      [
+       "a834f8a48e0ff92d",
+       "518be924c37743b3"
+      ],
+      [
+       "3984294d281ad7c1",
+       "3621779302857cde"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       28,
+       50
+      ],
+      [
+       10,
+       7
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3857070b7fac8225",
+       "5a7943823a120996"
+      ],
+      [
+       "70373e7f2a54ab79",
+       "bf13d4de578cac96"
+      ],
+      [
+       "145bc4a8855f6118",
+       "ab2c4baa1362ac25"
+      ],
+      [
+       "d9dc2b4e6f374b13",
+       "29a98833a3c7d9db"
+      ],
+      [
+       "3955b8663268ffc7",
+       "374965b00736b6b3"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       33,
+       60
+      ],
+      [
+       12,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-mat-store-gangestykker",
+   "slug": "store-gangestykker-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Gang med hele tiere",
+     "type": "G3-491",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Del det op: 4 · 37",
+     "type": "G3-636",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Vis det samme på fire måder",
+     "type": "G3-008",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Regnehistorier i to trin: gange og dele",
+     "type": "G3-486",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "8b680dde127a1321",
+       "4811b9191333f4a2"
+      ],
+      [
+       "817eacb36485b96a",
+       "64afea6dd8f72343"
+      ],
+      [
+       "f4c69547530bf4e7",
+       "38b792514f436e4d"
+      ],
+      [
+       "989808acc489d7d2",
+       "c3267d197ccdbfdc"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       120,
+       240
+      ],
+      [
+       92,
+       105
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       45,
+       8
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "2786e2147a1927a8",
+       "4e4ddb38268a60eb"
+      ],
+      [
+       "cbf58f81c48dcad0",
+       "74ca270c7c85f7ba"
+      ],
+      [
+       "3c6d1cd3c6f8ca36",
+       "d3940101e4bfb1fe"
+      ],
+      [
+       "f71207bc514a838f",
+       "4e42e57ab51cb122"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       120,
+       210
+      ],
+      [
+       80,
+       112
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       50,
+       10
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-taenk-strategier",
+   "slug": "loes-problemer-med-strategier-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sortér i to cirkler",
+     "type": "G3-353",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Logikopgaver med mange spor",
+     "type": "G3-378",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Magiske kvadrater",
+     "type": "G3-349",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Vælg en strategi: tegn, prøv, lav en tabel",
+     "type": "G3-006",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Alle muligheder i en tabel og et træ",
+     "type": "G3-646",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Altid, nogle gange eller aldrig?",
+     "type": "G3-007",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "f941ee0c4eaa1077",
+       "45ffbca9be6e05a8"
+      ],
+      [
+       "c3ebdc40b6524078",
+       "b7db6bf3cf48fe4e"
+      ],
+      [
+       "c180799a61121353",
+       "92661d7050788f39"
+      ],
+      [
+       "14e5d43cedd511cc",
+       "06b8d48adea506f3"
+      ],
+      [
+       "11bac5b88489dbe6",
+       "709ce5605fe200db"
+      ],
+      [
+       "0c6ccb5ae70991a6",
+       "3c3ea87b9a76e7b4"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       15,
+       18
+      ],
+      [
+       12,
+       20
+      ],
+      [
+       9,
+       8
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "5eb60e3c4dbbe33b",
+       "cc94be65e96468fc"
+      ],
+      [
+       "a5af799ae1e3edd6",
+       "07dc3cdd940d7f77"
+      ],
+      [
+       "34378218ae05370c",
+       "bd7d84745a14a466"
+      ],
+      [
+       "e23617f458c2be5f",
+       "b512e796e5a1204e"
+      ],
+      [
+       "046679dae2912667",
+       "93c4bc3dc29a5e24"
+      ],
+      [
+       "26585eb87b08f32e",
+       "dad45a3b28c2c801"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       15,
+       18
+      ],
+      [
+       10,
+       22
+      ],
+      [
+       7,
+       9
       ],
       [
        0,

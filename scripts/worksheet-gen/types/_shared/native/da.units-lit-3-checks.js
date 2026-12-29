@@ -1,0 +1,95 @@
+/**
+ * da.units-lit-3-checks.js: the cards of the evalueringer in the units for dansk of the 3. klasse (Daily Teaching System, batch da-units-lit-3,
+ * 2026-12-28; form of the Norwegian sister file). Items: _da-units-lit-3-checks-data.js. The pages of these types are whole-page tasks, so
+ * each type gives the unit checks cards of its own by `chain` (lib/native-pages.js); no page is touched. The direction stands once
+ * over the part (scripts/assessments/lists/da.lit-3.json: instructionLesson), so a card carries only what differs. One page holds
+ * every card of a type (ruling seeds: 1); data-nt names the lesson a card belongs to (ruling onlyHtmlLesson), data-lcs-nt its kind
+ * (kindOnly). Loads without the picture cache: pictures are read when a card is drawn.
+ */
+'use strict';
+const KIT = require('../de-check-kit.js');
+const P = require('../../../data/literacy/da-lit-2-billeder.js');
+const { ITEMS, WRITE } = require('./_da-units-lit-3-checks-data.js');
+const { esc, INK, TEAL } = KIT;
+const F = `font-family:'Nunito',sans-serif;`;
+const CSS = `[data-dec] .nt-t{${F}font-weight:700;font-size:16.5px;line-height:1.36;color:${INK}}
+[data-dec] .nt-box{padding:5px 10px;border:2px solid #C8BFAE;border-radius:12px;background:#FFFDF8;align-self:flex-start;box-sizing:border-box;max-width:100%}
+[data-dec] .nt-ord .nt-box{white-space:nowrap}[data-dec] .nt-ord{${F}font-weight:800;font-size:22px;line-height:28px;color:${INK}}
+[data-dec] .nt-h{color:${TEAL};font-weight:800}
+[data-dec] .nt-q{${F}font-weight:800;font-size:16px;line-height:1.28;color:${TEAL}}
+[data-dec] .nt-gap{display:inline-block;box-sizing:border-box;height:25px;border:2px dashed #B5A88F;border-radius:7px;background:#FFFFFF;vertical-align:middle;margin:0 2px}
+[data-dec] .nt-row{display:flex;align-items:center;gap:12px}
+[data-dec] .nt-opts .dec-opts{gap:7px}[data-dec] .nt-opts .dec-opts.col .dec-o{font-size:16px;line-height:1.25;text-align:left}
+[data-dec] .nt-pics .dec-o{padding:2px 7px;border-radius:14px}
+[data-dec] .nt-small .dec-opts{gap:5px}[data-dec] .nt-small .dec-opts.col{gap:8px}[data-dec] .nt-small .dec-o{padding:3px 8px;min-width:0;font-size:16.5px}
+[data-dec] .nt-write{display:block;box-sizing:border-box;height:46px;border:2px solid #8A8276;border-radius:8px;background:#FFFFFF}
+[data-dec] .nt-fakta{display:grid;grid-template-columns:auto 1fr;gap:0 12px}[data-dec] .nt-fakta b{color:${TEAL};font-weight:800}
+[data-dec] .nt-to{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-self:stretch}[data-dec] .nt-to .nt-box{align-self:stretch;font-size:15px;padding:5px 8px}
+[data-dec] .nt-ear{flex:0 0 30px;width:30px;height:30px;display:flex;align-items:center;justify-content:center;line-height:0}
+[data-dec] .nt-n::before{content:attr(data-n) '. ';font-weight:800;color:${TEAL}}
+[data-dec] .dec-card{padding:5px}`;
+const EAR = `<svg width="22" height="22" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 7.5 a4.5 4.5 0 1 1 9 0 c0 2.6 -2.6 3.4 -2.6 5.6 a2.4 2.4 0 0 1 -4.4 1.3" fill="none" stroke="${TEAL}" stroke-width="2" stroke-linecap="round"/><path d="M8 7.6 a1.6 1.6 0 1 1 3 .6" fill="none" stroke="${TEAL}" stroke-width="1.8" stroke-linecap="round"/></svg>`;
+const hash = (s) => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0; return h.toString(16); };
+const pathOf = (x) => { const p = P[x] && P[x].p; if (!p) throw new Error('da.units-lit-3-checks: no picture for »' + x + '«'); return p; };
+const img = (x, px) => (/^(art|d):/.test(pathOf(x)) ? require('./_da-lit-1-kit.js').fig(pathOf(x), px) : KIT.picImg(pathOf(x), px));
+const gap = (px) => `<span class="nt-gap" style="width:${px}px"></span>`;
+const nob = (h) => `<span style="white-space:nowrap">${h}</span>`;
+/* a line of text: _ is an open place (it stays with the mark behind it), the underlined word of a card */
+const line = (t, it) => { const h = esc(t).replace(/(\S*)_(\S*)/, (m, a, b) => nob(esc('').concat(a, gap(it.wit || 70), b))); return it.strek ? h.replace(new RegExp(`(^|[^\\p{L}])(${it.strek})(?![\\p{L}])`, 'u'), '$1<span style="border-bottom:2.5px solid ' + TEAL + '">$2</span>') : h; };
+const box = (h, cls = '') => `<div class="nt-box nt-t ${cls}">${h}</div>`;
+
+function top(t) {
+  const o = [];
+  if (t.pic && t.hull) o.push(`<div class="nt-row">${img(t.pic, 50)}<span class="nt-ord">${esc(t.hull[0])}${gap(40)}${esc(t.hull[1])}</span></div>`);
+  else if (t.pic && !t.write) o.push(`<div class="nt-row">${img(t.pic, 52)}</div>`);
+  if (t.ord) o.push(`<div class="nt-box ${t.setning || t.linje ? 'nt-t' : 'nt-ord'}">${esc(t.ord)}</div>`);
+  if (t.pil) o.push(`<div class="nt-row nt-ord"><span class="nt-box">${esc(t.pil)}</span><span style="color:${TEAL}">→</span>${gap(84)}</div>`);
+  if (t.setn) { const [a, b] = t.setn, tail = /^[.?!,]/.test(b) ? b : b, m = /^(\S*)(.*)$/.exec(tail);
+    o.push(`<div class="nt-t${t.svar ? ' nt-box' : ''}">${esc(a)} ${nob(gap(t.wit || 78) + esc(m[1]))}${esc(m[2])}${t.svar ? `<div>– ${esc(t.svar)}</div>` : ''}</div>`); }
+  if (t.head || t.tekst) o.push(box(`${t.head ? `<div class="nt-h">${esc(t.head)}</div>` : ''}${(t.tekst || []).map((l) => (l ? (/^\d /.test(l) ? `<div class="nt-n" data-n="${l[0]}">${line(l.slice(2), t)}</div>` : `<div>${line(l, t)}</div>`) : '<div style="height:9px"></div>')).join('')}${t.list ? `<div class="nt-fakta">${t.list.map(([a, b]) => (t.sider ? `<span>${esc(a)}</span><b>${esc(b)}</b>` : `<b>${esc(a)}</b><span>${esc(b)}</span>`)).join('')}</div>` : ''}`));
+  if (t.to) o.push(`<div class="nt-to">${t.to.map(([h, ...f]) => box(`<div class="nt-h">${esc(h)}</div>${f.map((x) => `<div>${esc(x)}</div>`).join('')}`)).join('')}</div>`);
+  return o.join('');
+}
+const COLS = Object.fromEntries('G2-275 G3-398'.split(' ').map((t) => [t, 3]));
+for (const t of 'G3-060 G3-103'.split(' ')) COLS[t] = 1;
+/** the width of a word in average letters: m and w are wide, i, l, t narrow */
+const em = (x) => [...String(x)].reduce((n, c) => n + (/[mwæ]/.test(c) ? 1.5 : /[A-ZÆØÅ]/.test(c) ? 1.3 : /[iljtfr.,! ]/.test(c) ? 0.6 : 1), 0);
+const placed = (row, ok, at) => { if (at == null) return row; const r = row.filter((x) => x !== ok); r.splice(at, 0, ok); return r; };
+function card(rng, it) {
+  const all = it.pics || it.opts, row = it.write ? [] : it.fast ? it.fast.slice() : placed(rng.shuffle(all.slice()), all[0], it.at), cols = COLS[it.type] || 2, W = cols === 4 ? 126 : cols === 3 ? 180 : cols === 1 ? 600 : it.says ? 282 : 292;
+  const attrs = `data-nt="${it.les}" data-lcs-nt="${it.kind}" data-fc-item="${hash(JSON.stringify(it))}"${it.says ? ` data-lcs-teacher-reads="${esc(it.says)}"` : ''}${it.says && (it.pic || it.pics) ? ` data-lcs-word="${esc(it.pics ? row.join(', ') : it.pic)}"` : ''}${it.pic || it.pics ? ` data-lcs-names="${esc([it.pic, ...(it.pics ? row : [])].filter(Boolean).join(', '))}"` : ''}`;
+  const pieces = [top(it)];
+  if (it.q) pieces.push(`<div class="nt-q">${esc(it.q)}</div>`);
+  if (it.write) {
+    const wr = `<span class="nt-write" data-lcs-answer="${esc(it.write)}" style="width:${it.setning ? 540 : it.lang ? 280 : 190}px${it.setning ? ';height:52px' : ''}"></span>`;
+    if (it.pic) pieces[0] = `<div class="nt-row">${img(it.pic, 54)}${wr}</div>`;
+    else if (it.says) pieces[0] = `<div class="nt-row"><span class="nt-ear">${EAR}</span>${wr}</div>`;
+    else pieces.push(wr);
+    return KIT.card(`<div style="display:flex;flex-direction:column;gap:7px;width:${W}px">${pieces.join('')}</div>`, attrs);
+  }
+  const right = all[0];
+  if (new Set(all).size !== all.length || all.length < 2) throw new Error('da.units-lit-3-checks: to like svar: ' + all.join(' / '));
+  if (it.fast && (row.length !== all.length || row.some((x) => !all.includes(x)))) throw new Error('da.units-lit-3-checks: ' + it.type + ' ' + JSON.stringify(it));
+  const opts = row.map((x) => ({ choice: x, ok: x === right, html: it.pics ? img(x, 54) : esc(x) }));
+  const wide = all.reduce((n, x) => n + (cols >= 3 ? 8.8 * em(x) + 21 : 9.4 * em(x) + 24), 0), col = !it.pics && !it.fast && (wide > (cols >= 3 ? 165 : cols === 2 ? 246 : W) || Math.max(...all.map((x) => x.length)) > 13), fastCol = it.fast && (wide > W || (it.says && it.pic));
+  const inner = `<div class="dec-opts${col || fastCol ? ' col' : ''}${it.pics ? ' nt-pics' : ''}">${opts.map(KIT.opt).join('')}</div>`;
+  if (it.says) return KIT.card(`<div class="nt-opts nt-row" style="width:${W}px"><span class="nt-ear">${EAR}</span>${it.pic ? img(it.pic, 58) : ''}${inner}</div>`, attrs);
+  return KIT.card(`<div class="nt-opts${cols >= 3 ? ' nt-small' : ''}" style="display:flex;flex-direction:column;gap:7px;width:${W}px">${pieces.join('')}${inner}</div>`, attrs);
+}
+
+const dansk = (a, self, id) => String((a || {}).locale || 'en').slice(0, 2) === 'da' && (!self || !self.id || self.id === id);
+const entry = (id) => ({ chain(spec) {
+  const own = typeof spec.checkPage === 'function' ? spec.checkPage : null, ownW = typeof spec.checkWrite === 'function' ? spec.checkWrite : null, items = ITEMS.filter((x) => x.type === id), o = {};
+  if (items.length) o.checkPage = function (args, ctx) {
+    const a = args || {}, x = ctx || {};
+    if (dansk(a, this, id)) return KIT.page(x.rng.shuffle(items.slice()).map((it) => card(x.rng, it)), { cols: COLS[id] || 2, css: CSS });
+    if (own) return own.call(this, a, x);
+    return this.build(a, x.answerKey ? Object.assign({}, x, { check: false }) : x);
+  };
+  if (WRITE[id]) o.checkWrite = function (args, ctx) {
+    if (dansk(args, this, id)) return { tasks: WRITE[id].map(([tid, prompt]) => ({ id: tid, prompt, picture: null })) };
+    return ownW ? ownW.call(this, args, ctx) : { tasks: [] };
+  };
+  return o;
+} });
+module.exports = Object.fromEntries([...new Set([...ITEMS.map((x) => x.type), ...Object.keys(WRITE)])].map((id) => [id, entry(id)]));

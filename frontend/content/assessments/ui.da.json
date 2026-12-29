@@ -92,7 +92,7 @@
  "tpWrExample": "Eksempel",
  "tpWrNext": "Det næste skridt",
  "tpWrPointRef": "S{n}",
- "tpWrGridKey": "Punkter til skrivning, 0 til 2 point til hvert: {list}.",
+ "tpWrGridKey": "Punkter i skemaet, 0 til 2 point til hvert: {list}.",
  "observeLine": "Del {part}: mundtlig. Læreren lytter og vurderer med skemaet på lærersiderne ({n} punkter, 0 til 2 point til hvert)",
  "obsScoreTitle": "Sådan vurderer du den mundtlige del",
  "tpObsPart": "Mundtlig",
@@ -355,5 +355,10 @@
  "tpYearHow_beginning_2_literacy": "Tjekket handler om indholdet fra {prev}. Giv det i skoleårets anden uge, før forløbet om lange og korte vokaler begynder i uge 3. Brug svarene til at vælge, hvad I skal tage op igen. Efter en lang ferie er noget gledet ud hos de fleste; tjekket siger ikke, om en elev er bagud.",
  "tpYearHow_end_2_literacy": "Tjekket har {n} dele. Giv det i de sidste uger af skoleåret, og fordel det over to dage: del 1 til 5 den første dag og del 6 til 10 den næste, aldrig det hele på én gang. Disse forløb har ikke deres egen del: »Sætninger, tegn og store bogstaver«, »Eventyr: der var engang«, »Tale, lytte og fremlægge«, »Digte, remser og sprogene omkring os«, »Læs højt, og skriv tydeligt«, »Invitation, brev og plakat« og »Film, spil og digitale historier«.",
  "yearLead_end_2_literacy": "Hele skoleåret i ti korte dele, fordelt på to dage: del 1 til 5 den første dag og del 6 til 10 den næste.",
- "yearLead_beginning_2_literacy": "Det, der gerne skal sidde fast, når eleven begynder i 2. klasse: indholdet fra {prev}. Giv tjekket i skoleårets anden uge, og brug svarene til at vælge, hvad I skal tage op igen."
+ "yearLead_beginning_2_literacy": "Det, der gerne skal sidde fast, når eleven begynder i 2. klasse: indholdet fra {prev}. Giv tjekket i skoleårets anden uge, og brug svarene til at vælge, hvad I skal tage op igen.",
+ "markLead_3_literacy": "Hvert af disse kort har et mærke. Sig mærket først, vent, til alle har fundet det, og læs så, gerne to gange. Eleverne svarer på deres eget ark, som opgaven siger.",
+ "tpYearHow_beginning_3_literacy": "Tjekket handler om indholdet fra {prev}. Giv det i skoleårets anden uge, før forløbet »Læse for at lære« begynder i uge 3. Brug svarene til at vælge, hvad I skal tage op igen. Efter en lang ferie er noget gledet ud hos de fleste; tjekket siger ikke, om en elev er bagud.",
+ "tpYearHow_end_3_literacy": "Tjekket har {n} dele. Giv det i de sidste uger af skoleåret, og fordel det over to dage: del 1 til 5 den første dag og del 6 til 10 den næste, aldrig det hele på én gang. Disse forløb har ikke deres egen del: »Skrive en spændende historie«, »Eventyr, sagn og nordiske guder«, »Digte, sange og ordspil«, »Samtale, begrunde og fremlægge«, »Læs hurtigt og sikkert«, »Tegneserie, plakat og teater«, »På nettet: kilder, billeder og beskeder«, »Sammenbundet håndskrift« og »Dansk, norsk og svensk: sprog i Norden«.",
+ "yearLead_end_3_literacy": "Hele skoleåret i ti korte dele, fordelt på to dage: del 1 til 5 den første dag og del 6 til 10 den næste.",
+ "yearLead_beginning_3_literacy": "Det, der gerne skal sidde fast, når eleven begynder i 3. klasse: indholdet fra {prev}. Giv tjekket i skoleårets anden uge, og brug svarene til at vælge, hvad I skal tage op igen."
 }

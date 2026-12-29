@@ -4111,6 +4111,1441 @@
     }
    ],
    "weeks": 1
+  },
+  {
+   "id": "da3-dan-boger",
+   "slug": "laese-historier-og-vaelge-boeger-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Læse historier og vælge bøger",
+   "metaTitle": "Læse og vælge bøger i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger, hvor eleverne vælger en bog, finder den på hylden, læser med flyd, finder svar mellem linjerne og fører læselog.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:choose-a-book",
+     "types": [
+      "G3-676"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:find-a-book-in-the-library",
+     "types": [
+      "G3-269"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "types": [
+      "G3-737"
+     ],
+     "tool": "reading-easel",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:story-evidence",
+     "types": [
+      "G3-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:characters-actions",
+     "types": [
+      "G3-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:story-discussion",
+     "types": [
+      "G3-678"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-dan-laese-laere",
+   "slug": "laese-for-at-laere-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Læse for at lære",
+   "metaTitle": "Læseforståelse i 3. klasse: Fagtekster | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger med strategier til fagtekster: forhåndsviden, nøgleord, tankekort, ukendte ord, årsag og virkning, fakta og mening.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:prior-knowledge",
+     "types": [
+      "G3-670"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:mark-key-words",
+     "types": [
+      "G3-671"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:mind-map",
+     "types": [
+      "G3-003"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:events-cause-effect",
+     "types": [
+      "G3-501"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "types": [
+      "G3-548"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-dan-navneord",
+   "slug": "navneord-og-tillaegsord-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Bøje navneord og tillægsord",
+   "metaTitle": "Navneord og tillægsord i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger med navneordets fire former, bog og bøger, rød, rødt og røde, mere og mest spændende og jagt på ordklasser.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:word-classes",
+     "id": "2:word-classes#navneord-udsagnsord-og-tillaegsord",
+     "types": [
+      "G2-275",
+      "G2-286"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:noun-four-forms",
+     "types": [
+      "G3-151"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:plural-nouns",
+     "types": [
+      "G3-533",
+      "G3-532"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:endings-that-agree",
+     "types": [
+      "G3-452"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:comparing-adjectives-adverbs",
+     "types": [
+      "G3-657"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:adjective-suffixes-ig-lich",
+     "types": [
+      "G3-984"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:parts-of-speech",
+     "types": [
+      "G3-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-dan-udsagnsord",
+   "slug": "udsagnsord-nutid-datid-foernutid-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Udsagnsord: nutid, datid og førnutid",
+   "metaTitle": "Udsagnsord i 3. klasse: Nutid og datid | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger med udsagnsord i nutid, datid og førnutid, endelserne -ede og -te og nutids-r i køre og kører.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#nu-og-i-gaar-nutid-og",
+     "types": [
+      "G2-317",
+      "G2-336"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:infinitive-or-present",
+     "types": [
+      "G3-246"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:past-tense-endings",
+     "types": [
+      "G3-152"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#skema-over-udsagnsord-at-laese-laeser",
+     "types": [
+      "G2-485"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:perfect-tense",
+     "types": [
+      "G3-656"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:future-tense",
+     "types": [
+      "G3-742"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:transform-a-text",
+     "types": [
+      "G3-060"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-dan-spaending",
+   "slug": "skrive-spaendende-historie-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Skrive en spændende historie",
+   "metaTitle": "Skrive spændende historie i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger fra indledning og miljø til en færdig historie i afsnit med plan, respons og en slutning, der binder det hele sammen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:story-opening",
+     "types": [
+      "G3-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:describe-the-setting",
+     "types": [
+      "G3-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-story-from-plan",
+     "types": [
+      "G3-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "types": [
+      "G3-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:paragraphs",
+     "types": [
+      "G3-004"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:story-endings",
+     "types": [
+      "G3-837"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:revise-a-story",
+     "types": [
+      "G3-749"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "3:revise-a-story#to-stjerner-og-et-oenske-respons",
+     "types": [
+      "G3-750"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-dan-stavning",
+   "slug": "retskrivning-3-klasse-og-eller-at",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Retskrivning: ord, man skal tænke over",
+   "metaTitle": "Retskrivning i 3. klasse: Og eller at? | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger med og eller at, hjul og jul, e eller æ, gammel og gamle, opslag i ordbogen, diktat og korrektur på egen tekst.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:och-or-att",
+     "types": [
+      "G3-759"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:words-that-sound-alike",
+     "types": [
+      "G3-771"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:e-or-ae",
+     "types": [
+      "G3-153"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:double-consonant-before-ending",
+     "types": [
+      "G3-154"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:spell-common-words",
+     "types": [
+      "G3-770"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-772"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:sentence-dictation",
+     "types": [
+      "G3-103"
+     ],
+     "tool": "dictation-desk",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:proofread-own-text",
+     "types": [
+      "G3-668"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-dan-eventyr",
+   "slug": "eventyr-sagn-og-nordiske-guder-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Eventyr, sagn og nordiske guder",
+   "metaTitle": "Eventyr og nordiske guder i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger med folkeeventyr, sagn, Thor, Odin og Loke, eventyr fra andre lande, H.C. Andersen og elevernes egne eventyr.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:folk-tale-features",
+     "types": [
+      "G3-751"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:tales-from-around-the-world",
+     "types": [
+      "G3-752"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:norse-myths",
+     "types": [
+      "G3-754"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "3:know-an-author",
+     "types": [
+      "G3-757"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:write-a-fairy-tale",
+     "types": [
+      "G3-753"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-dan-smaaord",
+   "slug": "smaa-ord-der-driller-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Små ord, der driller",
+   "metaTitle": "Nogen eller nogle, ligge eller lægge | Forløb, 3. klasse",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger om nogen og nogle, ligge og lægge, -ende og -ene, sin og hans, de og dem, da og når og stedord, der peger tilbage.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:pronouns",
+     "id": "2:pronouns#hvem-er-hun-stedord-i-saetninger",
+     "types": [
+      "G2-353",
+      "G2-355"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:sin-or-hans",
+     "types": [
+      "G3-001"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:de-or-dem",
+     "types": [
+      "G3-002"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:nogen-or-nogle",
+     "types": [
+      "G3-247"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:ligge-or-laegge",
+     "types": [
+      "G3-248"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:ending-ende-or-ene",
+     "types": [
+      "G3-249"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:da-or-naar",
+     "types": [
+      "G3-155"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-dan-fakta",
+   "slug": "laese-og-skrive-fagtekster-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Læse og skrive fagtekster",
+   "metaTitle": "Fagtekster i 3. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger, hvor eleverne læser fakta, bruger register, søger på nettet, tager noter, interviewer og skriver en fagtekst.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:answer-with-evidence",
+     "types": [
+      "G3-760"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:text-features-search-tools",
+     "types": [
+      "G3-761"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:search-words",
+     "types": [
+      "G3-762"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:who-wrote-it-and-why",
+     "types": [
+      "G3-763"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "types": [
+      "G3-764"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "types": [
+      "G3-765"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:interview",
+     "types": [
+      "G3-683"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:write-a-fact-text",
+     "types": [
+      "G3-766"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-dan-tegn",
+   "slug": "tegnsaetning-og-komma-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Tegn, komma og sætningens led",
+   "metaTitle": "Komma og tegnsætning i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger med punktum og spørgsmålstegn i egne tekster, komma i opremsninger og foran men, replikker og kryds og bolle.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:end-marks-own-texts",
+     "types": [
+      "G3-767"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:capital-or-small-letter",
+     "types": [
+      "G3-769"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:commas-in-lists",
+     "types": [
+      "G3-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:predicate",
+     "types": [
+      "G3-660"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:subject",
+     "types": [
+      "G3-661"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:comma-before-men",
+     "types": [
+      "G3-156"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:joining-words",
+     "types": [
+      "G3-971"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-dan-digte",
+   "slug": "digte-sange-og-ordspil-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Digte, sange og ordspil",
+   "metaTitle": "Digte i 3. klasse: Rim og ordspil | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger, hvor eleverne undersøger rim, rytme og billeder i digte, synger en gammel sang, leger med ord og skriver digte.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "types": [
+      "G3-755"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:write-a-poem",
+     "types": [
+      "G3-756"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:song-lyrics",
+     "types": [
+      "G3-158"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:wordplay",
+     "types": [
+      "G3-157"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:chapters-scenes-stanzas",
+     "types": [
+      "G3-684"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-dan-mundtlig",
+   "slug": "fremlaeggelse-og-samtale-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Samtale, begrunde og fremlægge",
+   "metaTitle": "Mundtlig fremlæggelse i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger, hvor eleverne begrunder meninger, spørger ind, giver vejbeskrivelser og holder en fremlæggelse med stikord.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:opinion-and-reason-in-talk",
+     "types": [
+      "G3-773"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:group-discussion",
+     "types": [
+      "G3-005"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:ask-and-summarize",
+     "types": [
+      "G3-774"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:listen-for-main-idea",
+     "types": [
+      "G3-976"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:give-and-follow-directions",
+     "types": [
+      "G3-775"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-776"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "types": [
+      "G3-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:tone-and-body-language",
+     "types": [
+      "G3-778"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-dan-ordkundskab",
+   "slug": "ordkundskab-og-talemaader-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Ordene: rod, forstavelse og talemåder",
+   "metaTitle": "Talemåder og ordkundskab i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger med rodord, forstavelser og endelser, ord for at gå og se, sammensatte ord med e og s, overbegreber og talemåder.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:root-words",
+     "types": [
+      "G2-375",
+      "G2-359"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:prefixes",
+     "types": [
+      "G2-320",
+      "G2-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:person-words",
+     "types": [
+      "G3-398"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:root-words-in-context",
+     "types": [
+      "G3-399"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:word-fields",
+     "types": [
+      "G3-397"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:compound-nouns-and-linking-letters",
+     "types": [
+      "G3-441"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:superordinate-words",
+     "types": [
+      "G3-442"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-dan-laesehastighed",
+   "slug": "laes-hurtigt-og-sikkert-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Læs hurtigt og sikkert",
+   "metaTitle": "Læsehastighed i 3. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner, hvor eleverne læser mere sikkert og flydende: makkerlæsning, ord, man kender med det samme, samme tekst flere gange og hvem er hvem.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:read-aloud-in-tandem",
+     "types": [
+      "G3-268"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:word-fluency",
+     "types": [
+      "G3-064"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:measure-reading-fluency",
+     "types": [
+      "G3-267"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:who-is-it-chain",
+     "types": [
+      "G3-053"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "da3-dan-tegneserie",
+   "slug": "tegneserie-og-teater-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Tegneserie, plakat og teater",
+   "metaTitle": "Tegneserie og teater i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger, hvor eleverne fortæller med tegneserie, plakat, frosne billeder, et lille skuespil og højtlæsning for andre.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:comics-and-picture-books",
+     "types": [
+      "G3-758"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "id": "3:comics-and-picture-books#lav-en-tegneserie-af-en-fabel",
+     "types": [
+      "G3-266"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:make-a-poster",
+     "types": [
+      "G3-783"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:freeze-frames",
+     "types": [
+      "G3-688"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:read-aloud-to-an-audience",
+     "types": [
+      "G3-687"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-dan-modtager",
+   "slug": "brev-anmeldelse-og-nyhed-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Skrive til nogen: brev, anmeldelse og nyhed",
+   "metaTitle": "Boganmeldelse og brev i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger, hvor eleverne skriver brev, boganmeldelse, en nyhed fra skolen, en begrundet mening og et opslag om en fundet ting.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "types": [
+      "G3-779"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-704"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:book-review",
+     "types": [
+      "G3-780"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:write-a-report",
+     "types": [
+      "G3-703"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "id": "3:opinion-and-reasons#jeg-mener-at-skriv-og-begrund",
+     "types": [
+      "G3-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:describe-an-object",
+     "types": [
+      "G3-705"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da3-dan-net",
+   "slug": "skrive-paa-nettet-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "På nettet: kilder, billeder og beskeder",
+   "metaTitle": "Kilder og beskeder på nettet | 3. klasse, dansk forløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner, hvor eleverne tjekker en påstand, spørger, før de bruger et billede, skriver på computer og tænker på den, der får beskeden.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:check-a-claim",
+     "types": [
+      "G3-047"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:ask-permission-and-name-the-maker",
+     "types": [
+      "G3-020"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:write-on-a-computer",
+     "types": [
+      "G3-781"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "id": "3:write-for-a-reader#taenk-paa-modtageren-naar-du-skriver",
+     "types": [
+      "G3-784"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:kind-words-online",
+     "types": [
+      "G3-816"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "da3-dan-skrift",
+   "slug": "sammenbundet-haandskrift-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Sammenbundet håndskrift",
+   "metaTitle": "Sammenhængende håndskrift i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner, hvor eleverne binder bogstaverne sammen, skriver ord og sætninger, læser håndskrift og finder en skrift, andre kan læse.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:cursive-writing",
+     "types": [
+      "G2-377",
+      "G2-385"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:cursive-writing",
+     "id": "2:cursive-writing#store-bogstaver-og-hele-ord",
+     "types": [
+      "G2-384",
+      "G2-386"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:read-cursive",
+     "types": [
+      "G2-387"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:cursive-sentences",
+     "types": [
+      "G3-401"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:final-copy",
+     "types": [
+      "G3-782"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "da3-dan-norden",
+   "slug": "dansk-norsk-svensk-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Dansk, norsk og svensk: sprog i Norden",
+   "metaTitle": "Norsk og svensk i 3. klasse: Nabosprog | Undervisningsforløb",
+   "metaDescription": "Dansk i 3. klasse: {L} lektioner over {W} uger om nabosprogene norsk og svensk, dialekter i Danmark, gamle og nye ord og forskellen på tale og skrift.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:nordic-neighbours",
+     "types": [
+      "G3-162"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:bokmaal-nynorsk-words",
+     "types": [
+      "G3-159"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:read-nynorsk",
+     "types": [
+      "G3-161"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:dialect-colloquial-standard",
+     "types": [
+      "G3-262"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:compare-languages",
+     "types": [
+      "G3-986"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:old-and-new-words",
+     "types": [
+      "G3-113"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:spoken-and-written",
+     "types": [
+      "G3-707"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
   }
  ],
  "plans": [
@@ -4197,6 +5632,36 @@
     "da2-dan-fakta",
     "da2-dan-breve",
     "da2-dan-film"
+   ]
+  },
+  {
+   "id": "plan-3-literacy",
+   "slug": "aarsplan-dansk-3-klasse",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Dansk i 3. klasse: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for dansk i 3. klasse: {units} forløb uge for uge",
+   "metaDescription": "Årsplan for dansk i 3. klasse: {units} forløb med bøger, fagtekster, ordklasser, retskrivning, eventyr, komma, digte, fremlæggelse og nabosprog fordelt på {weeks} skoleuger.",
+   "units": [
+    "da3-dan-boger",
+    "da3-dan-laese-laere",
+    "da3-dan-navneord",
+    "da3-dan-udsagnsord",
+    "da3-dan-spaending",
+    "da3-dan-stavning",
+    "da3-dan-eventyr",
+    "da3-dan-smaaord",
+    "da3-dan-fakta",
+    "da3-dan-tegn",
+    "da3-dan-digte",
+    "da3-dan-mundtlig",
+    "da3-dan-ordkundskab",
+    "da3-dan-laesehastighed",
+    "da3-dan-tegneserie",
+    "da3-dan-modtager",
+    "da3-dan-net",
+    "da3-dan-skrift",
+    "da3-dan-norden"
    ]
   }
  ],

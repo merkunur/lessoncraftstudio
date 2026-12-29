@@ -8985,7 +8985,7 @@
      "script": {
       "say": "»Bag hvert billede er der en historie. I dag er det jer, der finder den.«",
       "first": "Se på billedet, og spørg: »Hvem kunne komme forbi her, og hvad sker der så?« Hør tre idéer. Læs ordbanken i kor, og lad eleverne skrive deres egen historie.",
-      "stuck": "Lad eleven fortælle dig den første sætning. Skriv det første ord for den, så er den i gang. Stavningen kan vente til bagefter."
+      "stuck": "Lad eleven fortælle dig den første sætning. Skriv det første ord, så er eleven i gang. Stavningen kan vente til bagefter."
      }
     },
     {
@@ -9384,10 +9384,10 @@
      "type": "G2-317",
      "title": "Udsagnsord: nutid og datid",
      "instruction": "Se på billedet, og læs udsagnsordet. Skriv dets nutid og datid i de stiplede kasser, og gør så sætningerne færdige.",
-     "core": "udsagnsord-nutid-og-datid-g2317",
+     "core": "udsagnsord-nutid-og-datid-g2317-3",
      "pause": "Hop på stedet, én gang for hver stavelse: vand-me-lon, cy-kel, bog. Så sidder vi igen.",
-     "hard": "udsagnsord-nutid-og-datid-svaer-g2317-12",
-     "easy": "udsagnsord-nutid-og-datid-let-g2317-7",
+     "hard": "udsagnsord-nutid-og-datid-svaer-g2317-13",
+     "easy": "udsagnsord-nutid-og-datid-let-g2317-8",
      "script": {
       "say": "»Udsagnsord skifter tøj, når tiden skifter. I dag danser jeg, i går dansede jeg.«",
       "first": "Sig »nu« og »i går« med »lave«: »Nu laver jeg …«, »I går lavede jeg …« Se så på det første billede på arket, og skriv de former, der mangler, sammen.",
@@ -10136,7 +10136,7 @@
      "script": {
       "say": "»Hvert ord skal finde sig selv i går.«",
       "first": "Sig »Jeg vinker«. Hvad gjorde jeg i går? »Jeg vinkede.« Læs så ordene på arket højt, begge rækker. Tag det første sammen, og træk stregen.",
-      "stuck": "Lad eleven sige »I går …« og selv høre, hvilket ord der kommer. Så leder den efter det i højre række."
+      "stuck": "Lad eleven sige »I går …« og selv høre, hvilket ord der kommer. Så leder eleven efter det i højre række."
      }
     },
     {
@@ -10396,6 +10396,3486 @@
       "say": "»De små bogstaver viser vej fra a til å.«",
       "first": "Find a sammen, og sig, hvad der kommer bagefter. Gå til den næste sten, og fortsæt på samme måde.",
       "stuck": "Sig de sidste tre bogstaver, I har været ved. Så kommer det næste af sig selv."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-early",
+   "slug": "vikartime-dansk-3-klasse-efterar",
+   "status": "live",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: efterår",
+   "metaTitle": "Vikartime i dansk til 3. klasse, efterår",
+   "metaDescription": "Vikartime i dansk til 3. klasse, efterår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388",
+     "title": "Find ti fejl i haven: svær",
+     "instruction": "Sæt en ring om de 10 fejl, 5 i hvert billedpar, og sæt kryds i en boks under parret for hver fejl, du finder.",
+     "core": "find-fem-fejl-g2388",
+     "spare": true,
+     "together": "Hvad laver den? Læg en ting i midten, som alle kender, for eksempel en lineal. Hvad kunne den ellers bruges til? En bro for myrer, en åre, en taktstok. Tag kredsen rundt, og skift så tingen ud.",
+     "script": {
+      "say": "»De to billeder i et par ligner hinanden, men der er noget galt. Hvem har skarpe øjne?«",
+      "first": "Læs på arket, hvor mange forskelle I skal finde. Find den første sammen, sæt ring om den, og sæt kryds i en boks.",
+      "stuck": "Dæk til, så kun et hjørne kan ses på begge billeder. Flyt papiret lidt ad gangen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-and-answer",
+     "type": "G2-270",
+     "title": "Læseforståelse: Frederik spiller fodbold",
+     "instruction": "Læs historien grundigt. Sæt derefter en ring om det rigtige svar til hvert spørgsmål.",
+     "core": "laeseforstaaelse-g2270-4",
+     "pause": "Kig på noget langt væk ud ad vinduet, og tæl til femten. Rul så med hovedet, blødt til begge sider.",
+     "hard": "laeseforstaaelse-svaer-g2270-14",
+     "easy": "laeseforstaaelse-let-g2270-9",
+     "script": {
+      "say": "»Læs roligt. Det er den, der læser to gange, som finder flest ting.«",
+      "first": "Læs overskriften, og gæt sammen, hvad historien handler om. Eleverne læser den to og to, en sætning hver. Tag det første spørgsmål i fællesskab.",
+      "stuck": "Lad eleven fortælle historien med egne ord. Så kommer svaret ofte af sig selv."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:compare-with-adjectives",
+     "type": "G2-718",
+     "title": "Vi sammenligner: ny, nyere, nyest",
+     "instruction": "Skriv det ord, der mangler i rækken.",
+     "core": "ordklasser-g2718-4",
+     "hard": "ordklasser-svaer-g2718-13",
+     "easy": "ordklasser-let-g2718-8",
+     "script": {
+      "say": "»Lang, længere, længst. Ordene vokser, når vi sammenligner.«",
+      "first": "Læg tre blyanter på bordet, og sig lang, længere og længst, mens du peger. Tag så »glad«. Læs den første opgave på arket sammen.",
+      "stuck": "Er der to, der sammenlignes, så prøv med -ere. Er det den, der har mest af alle, så prøv med -est."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-character",
+     "type": "G2-734",
+     "title": "Beskriv en person",
+     "instruction": "Find ordet, der passer til personen.",
+     "core": "laeseforstaaelse-g2734-4",
+     "spare": true,
+     "together": "Læs en historie, og del klassen i to halvkredse. Den ene side siger, hvad der var godt for hovedpersonen, den anden, hvad der var svært. Skiftes til at sige én ting. Læs det sted igen, som begge sider talte om.",
+     "script": {
+      "say": "»Hvordan ser en person ud, og hvordan er personen? Det er to forskellige ting.«",
+      "first": "Skriv to sætninger: »Han har et langt skæg.« »Han glemmer altid sine nøgler.« Hvilken fortæller, hvordan han ser ud, og hvilken fortæller, hvordan han er? Tag så den første opgave sammen.",
+      "stuck": "Kan man se det på et foto? Så er det, hvordan personen ser ud. Hvis ikke, er det, hvordan personen er."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-middle",
+   "slug": "vikartime-dansk-3-klasse-vinter",
+   "status": "live",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: vinter",
+   "metaTitle": "Vikartime i dansk til 3. klasse, vinter",
+   "metaDescription": "Vikartime i dansk til 3. klasse, vinter: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358",
+     "title": "Synonymer: find ordet, der betyder det samme",
+     "instruction": "Læs det store ord på hvert kort, og sæt ring om det ord under det, der betyder det samme.",
+     "core": "synonymer-g2358-3",
+     "spare": true,
+     "together": "Vejret i ord: Se ud ad vinduet. Hver elev siger ét ord om det, man kan se eller høre derude. Skriv ti på tavlen. Lav sammen tre linjer, der ikke behøver at rime, og læs dem i kor med rolig stemme.",
+     "script": {
+      "say": "»Nogle ord betyder næsten det samme. Så kan man vælge det, man bedst kan lide.«",
+      "first": "Skriv »venlig« på tavlen, og find sammen et ord til: »flink«, »rar«. Læs så det første store ord på arket. Hvilket af ordene under det kunne man sige i stedet?",
+      "stuck": "Sæt det store ord ind i en sætning, og byt det ud med hvert af de andre. Kun ét af dem siger det samme."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:double-consonant-before-ending",
+     "type": "G3-154",
+     "title": "Når den dobbelte konsonant forsvinder",
+     "instruction": "Skriv ordet i den form, der passer i sætningen.",
+     "core": "staveregler-g3154-3",
+     "pause": "Gå rundt om din egen stol den ene vej, og så den anden. Skub stolen ind og ud uden en lyd.",
+     "hard": "staveregler-svaer-g3154-12",
+     "easy": "staveregler-let-g3154-7",
+     "script": {
+      "say": "»Nogle ord har to ens bogstaver, som bliver til ét, når ordet får en ny slutning.«",
+      "first": "Skriv »gammel« på tavlen og under det »gamle«. Hvad forsvandt? Når der kommer en konsonant mere lige efter, ryger den ene. Prøv også »skummel – skumle«. Tag så den første opgave sammen.",
+      "stuck": "Lad eleven tælle konsonanterne i midten af ordet. Er der tre i træk, og er to af dem ens, skal den ene væk."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:time-words-in-stories",
+     "type": "G3-746",
+     "title": "Forbindere, der driver historien frem",
+     "instruction": "Begynd sætningen med tidsordet, og skriv den igen.",
+     "core": "byg-saetninger-g3746-3",
+     "hard": "byg-saetninger-svaer-g3746-12",
+     "easy": "byg-saetninger-let-g3746-7",
+     "script": {
+      "say": "»Pludselig, til sidst, næste morgen … Små ord holder styr på tiden i en historie.«",
+      "first": "Skriv »Alarmen hylede.« på tavlen. Sæt »Pludselig« foran: »Pludselig hylede alarmen.« To ord byttede plads! Prøv med »Klokken tre«. Tag så den første opgave på arket sammen.",
+      "stuck": "Lad eleven sige sætningen højt. Efter tidsordet kommer det, nogen gør. Klip eventuelt ordene ud, og flyt dem."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Få myren sikkert hen til småkagen",
+     "instruction": "Hjælp myren hen til småkagen. Tag ingen vej, hvor der er en vandpyt eller en edderkop.",
+     "core": "labyrintopgaver-g1425-9",
+     "spare": true,
+     "together": "Læs en tekst om is, sne eller mørke, eller en historie om en rejse. Eleverne lytter efter det sted, hvor de selv helst ville være med. Bagefter siger de, der har lyst, hvor det var, og hvad de ville gøre.",
+     "script": {
+      "say": "»Nogle veje er farlige. Læs, hvad I skal holde jer fra.«",
+      "first": "Læs opgaven sammen, og find de steder, der ikke må røres. Følg så en sikker vej med fingeren.",
+      "stuck": "Lad eleven sætte et kryds over de veje, der er spærret. Så er der færre tilbage."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-late",
+   "slug": "vikartime-dansk-3-klasse-forar",
+   "status": "live",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: forår",
+   "metaTitle": "Vikartime i dansk til 3. klasse, forår",
+   "metaDescription": "Vikartime i dansk til 3. klasse, forår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-263",
+     "title": "Alfabetisk rækkefølge: nummerér og skriv",
+     "instruction": "Nummerér kortene, og skriv så ordene i rækkefølge.",
+     "core": "alfabetisk-raekkefoelge-koretojer-g1263",
+     "spare": true,
+     "together": "Ordbogsgåden: Slå op på en tilfældig side i en ordbog, og læs en forklaring højt uden at sige ordet. Klassen gætter. Tag fem ord. Så er det eleverne, der på skift finder ordet og læser.",
+     "script": {
+      "say": "»Hvilket ord kommer først i en ordbog? Bogstaverne bestemmer.«",
+      "first": "Skriv »myre« og »bi« på tavlen. Hvilket kommer først? Se på det første bogstav. Tag så den første opgave på arket sammen.",
+      "stuck": "Sig alfabetet stille sammen, og løft en finger ved det første af de to bogstaver."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:answer-with-evidence",
+     "type": "G3-760",
+     "title": "Læs og forstå en fagtekst",
+     "instruction": "Find svarene på hele siden, og skriv dem.",
+     "core": "laeseforstaaelse-g3760-3",
+     "pause": "Lad, som om du klatrer op ad et tov. Ti tag op, og så langsomt ned igen.",
+     "hard": "laeseforstaaelse-svaer-g3760-12",
+     "easy": "laeseforstaaelse-let-g3760-7",
+     "script": {
+      "say": "»Læs det hele, også de små tekster ved siden af. Svaret kan gemme sig alle steder.«",
+      "first": "Lad eleverne pege: Hvor er teksten? Hvor er faktaboksen? Hvor er billedteksten? Læs overskrifterne i kor. Tag det første spørgsmål sammen, og sig, hvor på siden beviset står.",
+      "stuck": "Find det vigtigste ord i spørgsmålet, og led efter netop det ord eller noget, der ligner, på siden."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:commas-in-lists",
+     "type": "G3-768",
+     "title": "Komma, når vi remser op",
+     "instruction": "Skriv en sætning, hvor du remser op.",
+     "core": "stort-bogstav-og-punktum-g3768-3",
+     "hard": "stort-bogstav-og-punktum-svaer-g3768-12",
+     "easy": "stort-bogstav-og-punktum-let-g3768-7",
+     "script": {
+      "say": "»Når vi nævner flere ting, skal de holdes adskilt. Det sørger kommaet for.«",
+      "first": "Skriv »Jeg har en saks en lineal og en blyant« på tavlen, og læs det i ét stræk. Hvor mangler der noget? Der er komma mellem tingene, men ikke foran det sidste »og«. Tag den første på arket.",
+      "stuck": "Lad eleven tælle tingene på fingrene og sætte et komma i hvert mellemrum, hvor der ikke står »og« eller »eller«."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:wordplay",
+     "type": "G3-157",
+     "title": "Får får får? Bogstavrim, vittigheder og gåder",
+     "instruction": "Find det ord, der betyder to ting i vitsen.",
+     "core": "laeseforstaaelse-g3157-3",
+     "spare": true,
+     "together": "Læs udendørs, hvis skolen siger ja til det, ellers ved det åbne vindue. Læs et kort kapitel, og hør efter, hvilke lyde udefra der blander sig i historien. Kan en af dem få en rolle i den? Fortæl videre med lyden i.",
+     "script": {
+      "say": "»Den bedste vits er den, hvor et ord snyder én. Hvilket ord er det?«",
+      "first": "Fortæl: »Hvilket horn kan ingen spille på? Et næsehorns.« Hvad kan »horn« betyde? Tegn begge dele på tavlen. Læs så den første tekst på arket. Hvilket ord snyder os der?",
+      "stuck": "Lad eleven tegne begge betydninger som små streger. Så kan man se, hvad der er sjovt."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-1",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-1",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 1",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 1",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 1: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "title": "Skriv, hvad der er anderledes",
+     "instruction": "Sæt en ring om de 3 fejl (noget kan mangle), og skriv så en sætning om hver fejl på linjerne med ordene fra de to rammer.",
+     "core": "find-fem-fejl-g2389-12",
+     "spare": true,
+     "together": "Navneskiltet: Skriv dit navn på tavlen lodret, ét bogstav under det andet. Klassen finder et ord til hvert bogstav. Bagefter gør eleverne det samme med deres eget navn på et stykke papir og læser det for sidemanden.",
+     "script": {
+      "say": "»Se på det ene billede, så på det andet, og tilbage igen. Hvad har ændret sig?«",
+      "first": "Læs overskriften og opgaven sammen. Find den første forskel i fællesskab. Så leder alle stille i et par minutter.",
+      "stuck": "Vælg én ting ad gangen: først farverne, så det, der er blevet væk, og så det, der er vendt."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714",
+     "title": "Svaret på linjen og mellem linjerne",
+     "instruction": "Hvor finder du svaret? Vælg det rigtige tegn.",
+     "core": "laeseforstaaelse-g2714-5",
+     "pause": "Lad, som om du klatrer op ad et tov. Ti tag op, og så langsomt ned igen.",
+     "hard": "laeseforstaaelse-svaer-g2714-14",
+     "easy": "laeseforstaaelse-let-g2714-9",
+     "script": {
+      "say": "»Nogle svar står på linjen. Andre skal man tænke sig til, for de gemmer sig mellem linjerne.«",
+      "first": "Sig: »Oskar kommer ind med vådt hår og drypper på gulvet.« Hvem kommer ind? Det blev sagt. Hvordan er vejret? Det må vi tænke os til. Læs så teksten sammen, og tag det første spørgsmål i fællesskab.",
+      "stuck": "Lad eleven sætte fingeren på den linje, der hjælper, og spørge: »Står det her, eller tænker jeg det?«"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:capitals-special-names",
+     "type": "G2-726",
+     "title": "Stort bogstav i navne",
+     "instruction": "Hvilke ord skal have stort begyndelsesbogstav?",
+     "core": "stort-bogstav-og-punktum-g2726-5",
+     "hard": "stort-bogstav-og-punktum-svaer-g2726-14",
+     "easy": "stort-bogstav-og-punktum-let-g2726-9",
+     "script": {
+      "say": "»Navne skal have stort bogstav. Men hvad er egentlig et navn?«",
+      "first": "Skriv »pige« og »Vera«. Det ene er alle piger, det andet er én bestemt. Tag så »Italien« og »italiensk«: Kun landet er et navn. Læs den første opgave sammen.",
+      "stuck": "Spørg: »Er det navnet på ét menneske, ét dyr eller ét sted?« Hvis ja, så stort bogstav. Dage og måneder skriver vi med lille."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:drawing",
+     "type": "G2-391",
+     "title": "Tegn et sandslot efter hukommelsen",
+     "instruction": "Kig på billedet, fold papiret bagud langs den stiplede linje, så du ikke kan se det, og tegn det efter hukommelsen i den store boks.",
+     "core": "tegn-trin-for-trin-g2391-8",
+     "spare": true,
+     "together": "Læs begyndelsen af en længere bog, som klassen kan låne. Stop efter ti minutter, midt i noget. Hvad vil I helst vide? Skriv tre spørgsmål på en seddel, og læg den i bogen til den, der låner den først.",
+     "script": {
+      "say": "»I dag tegner I noget, I ikke må se på imens. Så husk godt!«",
+      "first": "Se på billedet i et halvt minut. Hvor mange dele er der? Fold papiret, som der står på arket, og tegn. Kig først, når I er færdige.",
+      "stuck": "Lad eleven kigge én gang til og sige tre ting højt om billedet, før tegningen fortsætter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-2",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-2",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 2",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 2",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 2: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "title": "Synonymer: forbind ordparrene",
+     "instruction": "Tegn en streg fra hvert ord til venstre til det ord til højre, der betyder det samme.",
+     "core": "synonymer-g2373-3",
+     "spare": true,
+     "together": "Enten eller: Sig »bog eller film«, »nat eller morgen«, »hav eller skov«. Eleverne går til den side af lokalet, de vælger, og fortæller en, der står tæt på, hvorfor. Lad til sidst tre elever finde på et nyt par.",
+     "script": {
+      "say": "»Hvert ord har en makker, der betyder det samme. Find makkeren på den anden side.«",
+      "first": "Læs begge rækker højt. Tag det første par sammen, og træk stregen. Så finder eleverne de par, de er sikre på, og gemmer de svære til sidst.",
+      "stuck": "Kender eleven ikke ordet, så brug det i en sætning. Når de lette par er fundet, er der færre at vælge mellem."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:spell-frequent-words",
+     "type": "G2-921",
+     "title": "De hyppige ord: skriv dem rigtigt",
+     "instruction": "Læs, dæk til, skriv, og brug ordene.",
+     "core": "hyppige-ord-g2921-4",
+     "hard": "hyppige-ord-svaer-g2921-13",
+     "easy": "hyppige-ord-let-g2921-8",
+     "script": {
+      "say": "»Disse ord er med i næsten alle historier. Når de sidder fast, bliver det lettere at skrive.«",
+      "first": "Skriv »mange« på tavlen. Alle ser på det, lukker øjnene, staver det for sig selv og ser efter. Læs så ordene på arket i kor, og begynd på den første opgave.",
+      "stuck": "Læs, dæk til, skriv og se efter. Tag ét ord ad gangen, og vælg hellere tre ord, der bliver husket, end alle på én gang."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:steps-in-order",
+     "type": "G2-740",
+     "title": "Læs, og følg en opskrift",
+     "instruction": "Sæt trinnene i den rigtige rækkefølge.",
+     "core": "laeseforstaaelse-g2740-4",
+     "pause": "Gå på stedet, og sig ugens dage. Løft knæene højt ved lørdag og søndag.",
+     "hard": "laeseforstaaelse-svaer-g2740-13",
+     "easy": "laeseforstaaelse-let-g2740-8",
+     "script": {
+      "say": "»En opskrift er kun god, når trinnene kommer i den rigtige orden.«",
+      "first": "Spørg: »Hvad gør man først, når man skal børste tænder?« Tag tre trin. Læs så opskriften på arket, og se på billederne sammen. Der er ikke tid til at lave den i timen; det kan klassen gøre en anden dag.",
+      "stuck": "Peg på et billede, og spørg: »Hvad er der sket her, som ikke var sket før?« Find sætningen, der siger det."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724",
+     "title": "Ét ord, to betydninger",
+     "instruction": "Find det ord, der passer begge steder.",
+     "core": "ordforraad-g2724-4",
+     "spare": true,
+     "together": "Anmelderne: Læs en billedbog. Bagefter viser eleverne med én til fem fingre, hvor godt de kunne lide den, og siger én grund. Det er helt i orden at være uenige. Hvem i verden skulle have den bog i gave?",
+     "script": {
+      "say": "»Ét ord, to ting. Hvordan ved man, hvilken det er?«",
+      "first": "Skriv »Jeg syr med en nål.« og »Træet taber en nål.« Tegn begge slags nåle. Det er resten af sætningen, der hjælper. Læs så den første opgave sammen.",
+      "stuck": "Læs hele sætningen, og spørg: »Hvad handler den om?« Prøv så hver af betydningerne. Den ene bliver noget vrøvl."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-3",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-3",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 3",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 3",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 3: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms~doing-stage",
+     "type": "G2-374",
+     "title": "Andre ord for »siger«: vælg det ord, der passer",
+     "instruction": "Læs hver sætning, og skriv det ord fra taleboblen, der passer bedst, i feltet i stedet for »siger«.",
+     "core": "synonymer-g2374-3",
+     "spare": true,
+     "together": "Første sætning: Læs den første sætning i fem bøger fra hylden uden at vise forsiden. Hvilken gør jer mest nysgerrige? Eleverne rækker op og siger, hvilket ord der fangede dem. Vis så forsiderne, og se, om de passer.",
+     "script": {
+      "say": "»Siger, siger, siger … Det bliver kedeligt i en historie. Der findes bedre ord.«",
+      "first": "Sig »Kom herhen« på tre måder: hviskende, råbende og syngende. Hvad gjorde stemmen? Skriv hvisker, råber og synger. Læs så ordene i taleboblen, og tag den første sætning sammen.",
+      "stuck": "Læs det, personen siger, højt med den stemme, det skal have. Hvad gjorde du med stemmen? Se, om ordet står i taleboblen."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:compare-with-adjectives",
+     "type": "G2-718",
+     "title": "Vi sammenligner: ny, nyere, nyest",
+     "instruction": "Skriv det ord, der mangler i rækken.",
+     "core": "ordklasser-g2718-5",
+     "hard": "ordklasser-svaer-g2718-14",
+     "easy": "ordklasser-let-g2718-9",
+     "script": {
+      "say": "»Lang, længere, længst. Ordene vokser, når vi sammenligner.«",
+      "first": "Læg tre blyanter på bordet, og sig lang, længere og længst, mens du peger. Tag så »glad«. Læs den første opgave på arket sammen.",
+      "stuck": "Er der to, der sammenlignes, så prøv med -ere. Er det den, der har mest af alle, så prøv med -est."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:story-evidence",
+     "type": "G3-738",
+     "title": "Svaret står i teksten eller mellem linjerne",
+     "instruction": "Find ud af, om svaret står der, eller om du skal tænke.",
+     "core": "laeseforstaaelse-g3738-3",
+     "pause": "Tegn en stor cirkel i luften med den ene hånd og en firkant med den anden. Byt.",
+     "hard": "laeseforstaaelse-svaer-g3738-12",
+     "easy": "laeseforstaaelse-let-g3738-7",
+     "script": {
+      "say": "»I dag er det ikke nok at have ret. I skal også kunne pege på det sted, der viser det.«",
+      "first": "Læs historien højt, mens eleverne følger med. Lad dem læse den igen for sig selv. Tag det første spørgsmål sammen, og bed alle lægge en finger på den linje, der hjælper, før nogen svarer.",
+      "stuck": "Læs spørgsmålet højt, og dæk halvdelen af teksten til. »Er det her eller i den anden halvdel?« Så er der kun lidt at lede i."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410",
+     "title": "Læs og farvelæg: hulter til bulter",
+     "instruction": "Læs hver sætning. Find billederne i det store felt, og farvelæg præcis det, sætningen siger.",
+     "core": "laes-og-farvelaeg-sport-sh-g1410-3",
+     "spare": true,
+     "together": "Pausen er vigtig: Læs en side, og hold en lang pause før det vigtigste ord. Hvad gør den? Læs to sider mere, hvor eleverne med en hånd i vejret bestemmer, hvor du skal holde pause.",
+     "script": {
+      "say": "»Alt ligger hulter til bulter. Find det, sætningen beder om, og farv kun det.«",
+      "first": "Læs den første sætning i kor, og peg på de rigtige billeder, før nogen farver.",
+      "stuck": "Lad eleven lede efter én slags ting ad gangen og sætte en prik ved hver."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-4",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-4",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 4",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 4",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 4: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-264",
+     "title": "Alfabetisk rækkefølge: samme første bogstav",
+     "instruction": "Nogle ord begynder med det samme bogstav. Se på det andet bogstav, og nummerér ordene i alfabetisk rækkefølge.",
+     "core": "alfabetisk-raekkefoelge-bondegardsdyr-sh-g1264-2",
+     "spare": true,
+     "together": "To sider af sagen: Sig: »En ulv bankede på.« To og to finder eleverne ud af, hvad ulven tænker, og hvad den, der bor i huset, tænker. Hør fire par. Kan det være den samme historie, selv om de to fortæller den forskelligt?",
+     "script": {
+      "say": "»Alfabetet har en fast rækkefølge. Kan I få ordene til at følge den?«",
+      "first": "Sig alfabetet i kor, og stop ved ø: Hvad kommer efter? Læs så ordene på arket, og find det første sammen.",
+      "stuck": "Lad eleven finde det første bogstav i hvert ord på alfabetet på væggen eller på arket og se, hvad der kommer først."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:characters-actions",
+     "type": "G3-739",
+     "title": "Hvad føler hovedpersonen?",
+     "instruction": "Find de ord, der viser, hvad personerne føler.",
+     "core": "foelelser-g3739-3",
+     "pause": "Stå, som om stolen var der, men uden at sidde på den. Tæl til ti, og ryst så benene.",
+     "hard": "foelelser-svaer-g3739-12",
+     "easy": "foelelser-let-g3739-7",
+     "script": {
+      "say": "»En forfatter skriver sjældent: Han var glad. I stedet viser forfatteren det med det, personen gør.«",
+      "first": "Vis uden ord, at du er genert: Se ned, og træk ærmerne ud over hænderne. Hvad så eleverne, og hvad tænkte de? Læs så historien højt, og find det første sted, hvor en person gør noget, der viser en følelse.",
+      "stuck": "Lad eleven stille sig, som personen står i historien. »Hvordan har man det, når man står sådan?«"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:write-an-instruction",
+     "type": "G2-741",
+     "title": "Skriv en opskrift: sådan gør du",
+     "instruction": "Se på billederne, og skriv opskriften.",
+     "core": "byg-saetninger-g2741-4",
+     "hard": "byg-saetninger-svaer-g2741-13",
+     "easy": "byg-saetninger-let-g2741-8",
+     "script": {
+      "say": "»Læs! Klip! Hæld! Det første ord siger, hvad man skal gøre.«",
+      "first": "Giv klassen en opskrift på at rejse sig: »Skub stolen ud. Rejs dig. Ret ryggen.« Hvilke ord siger, hvad man skal gøre? Læs så den første opgave sammen.",
+      "stuck": "Lad eleven vise med hænderne, hvad man gør. Det ord, der passer til bevægelsen, er det, eleven leder efter."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:poem-parts",
+     "type": "G2-674",
+     "title": "Vers, linje og rim",
+     "instruction": "Find de ord, der rimer to og to.",
+     "core": "rimord-g2674-4",
+     "spare": true,
+     "together": "Interview med en bog: En elev, der har lyst, er en person fra en historie, I lige har læst. De andre spørger: »Hvorfor løb du?« Personen svarer, som personen i historien ville gøre. Tag tre personer. Hvem af dem havde mest at sige?",
+     "script": {
+      "say": "»Et digt har linjer og vers, og somme tider rimer det. Vi læser det først, bare fordi det lyder godt.«",
+      "first": "Læs digtet højt to gange, anden gang med hele klassen. Peg på en linje og på et vers, og vis luften imellem. Tag så den første opgave sammen.",
+      "stuck": "Læs to linjer højt, og hold lidt på det sidste ord i hver. Lyder de ens til sidst? Så rimer de."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-5",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-5",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 5",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 5",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 5: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-357",
+     "title": "Spørg om billedet: hvorfor og hvordan",
+     "instruction": "Se på billedet. Gør hvert spørgsmål færdigt. Start med det ord, der allerede står på linjen.",
+     "core": "hv-ord-g2357-4",
+     "spare": true,
+     "together": "Overskriftsjagten: Sig fire ting, der hører sammen: »løbesko, fløjte, mål, tilskuere.« Eleverne finder overskriften. Lav fem mere, og lad så eleverne lave deres egne to og to. Overskriften må gerne have mere end ét ord.",
+     "script": {
+      "say": "»Et billede kan gemme på mange spørgsmål. I dag er det jer, der spørger.«",
+      "first": "Se på billedet i et halvt minut uden at sige noget. Stil så ét spørgsmål selv, og lad tre elever stille hver sit. Læs det første ord på linjen, og gør spørgsmålet færdigt sammen.",
+      "stuck": "Lad eleven sige spørgsmålet højt, før det bliver skrevet. Svaret behøver ikke at stå nogen steder; det er spørgsmålet, der tæller."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:main-idea-key-details",
+     "type": "G3-672",
+     "title": "Hvad handler afsnittet om?",
+     "instruction": "Sæt den rigtige overskrift på hvert afsnit.",
+     "core": "laeseforstaaelse-g3672-3",
+     "pause": "Vær en vaskemaskine: Drej kroppen fra side til side, først langsomt, så hurtigt, og så er den færdig.",
+     "hard": "laeseforstaaelse-svaer-g3672-12",
+     "easy": "laeseforstaaelse-let-g3672-7",
+     "script": {
+      "say": "»Et afsnit handler om én ting. Finder I den, har I også overskriften.«",
+      "first": "Sig: »gynge, rutsjebane, sandkasse«. Hvad er overskriften? Læs så det første afsnit på arket højt. Hvad handler alle sætningerne om? Bliv enige om et svar, før eleverne arbejder videre.",
+      "stuck": "Læs én sætning ad gangen, og spørg: »Hvad handler den om?« Det, der bliver nævnt igen og igen, er hovedsagen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:compound-or-two-words",
+     "type": "G2-001",
+     "title": "Ét ord eller to? Pas på mellemrummet",
+     "instruction": "Sæt ordene sammen, og find fejlen.",
+     "core": "staveregler-g2001-4",
+     "hard": "staveregler-svaer-g2001-13",
+     "easy": "staveregler-let-g2001-8",
+     "script": {
+      "say": "»Ét mellemrum kan ændre alt. Hør selv.«",
+      "first": "Skriv »en lang bold« og »langbold«, og læs dem højt. Det første er en bold, der er lang. Det andet er en leg, og det siges uden pause, så det er ét ord. Tag så den første opgave sammen.",
+      "stuck": "Lad eleven sige det højt. Er der en pause midt i? Så er det to ord. Er der ingen, skrives det sammen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-300",
+     "title": "Skriv til billedet med dine egne ord",
+     "instruction": "Der er ingen sætningsstartere. Skriv din egen historie.",
+     "core": "skriv-til-billedet-klassevaerelse-g2300-3",
+     "spare": true,
+     "together": "Læs en fagtekst på en halv side. Eleverne lytter og skriver højst fem ord ned. Læg blyanten. Fortæl teksten tilbage sammen, kun ud fra ordene. Hvad manglede? Læs den en gang til, og hør efter netop det.",
+     "script": {
+      "say": "»Bag hvert billede er der en historie. I dag er det jer, der finder den.«",
+      "first": "Se på billedet, og spørg: »Hvem kunne komme forbi her, og hvad sker der så?« Hør tre idéer. Læs ordbanken i kor, og lad eleverne skrive deres egen historie.",
+      "stuck": "Lad eleven fortælle dig den første sætning. Skriv det første ord, så er eleven i gang. Stavningen kan vente til bagefter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-6",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-6",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 6",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 6",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 6: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:pronouns",
+     "type": "G2-354",
+     "title": "Ejestedord: hans, hendes eller deres",
+     "instruction": "Se hvem tingen tilhører. Sæt ring om det ord, der viser, at den hører til den person.",
+     "core": "personlige-stedord-g2354-3",
+     "spare": true,
+     "together": "Vrøvleordet: Sig: »Min grufle er våd, så jeg slog den op i gangen, for at den kunne tørre.« Hvad er en grufle? Hvilke ord røbede det? Find sammen på et vrøvleord mere, og sig tre sætninger, der afslører det.",
+     "script": {
+      "say": "»Hvis er det? Er det hans, hendes eller deres?«",
+      "first": "Læg en blyant på bordet, og sig: »Det er Karls blyant. Det er hans.« Så læser I den første opgave på arket sammen. Hvem ejer tingen, og er det én eller to?",
+      "stuck": "Spørg: »Er det én eller to, der ejer den?« Er det to, er svaret deres. Kender eleven ikke navnet, siger du, om det er en han eller en hun."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:events-cause-effect",
+     "type": "G3-501",
+     "title": "Find årsag og virkning",
+     "instruction": "Vælg fordi eller derfor, og skriv årsagen.",
+     "core": "laeseforstaaelse-g3501-3",
+     "pause": "Klap på knæene, klap i hænderne, knips. Hold den rytme otte gange, og slut helt stille.",
+     "hard": "laeseforstaaelse-svaer-g3501-12",
+     "easy": "laeseforstaaelse-let-g3501-7",
+     "script": {
+      "say": "»Hvorfor skete det, og hvad skete der så? De to spørgsmål går vi på jagt med i dag.«",
+      "first": "Slip en blyant. »Den faldt, fordi jeg gav slip.« Skriv årsag og virkning på tavlen, og sæt de to dele på plads. Læs teksten på arket højt, og find den første årsag sammen.",
+      "stuck": "Prøv at sætte »fordi« mellem de to dele. Giver det mening? Så står årsagen lige efter »fordi«."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-334",
+     "title": "Forbind udsagnsordet med dets datid",
+     "instruction": "Læs hvert udsagnsord til venstre. Tegn en streg til dets datid til højre, én streg til hvert ord.",
+     "core": "udsagnsord-nutid-og-datid-g2334-3",
+     "hard": "udsagnsord-nutid-og-datid-svaer-g2334-14",
+     "easy": "udsagnsord-nutid-og-datid-let-g2334-9",
+     "script": {
+      "say": "»Hvert ord skal finde sig selv i går.«",
+      "first": "Sig »Jeg vinker«. Hvad gjorde jeg i går? »Jeg vinkede.« Læs så ordene på arket højt, begge rækker. Tag det første sammen, og træk stregen.",
+      "stuck": "Lad eleven sige »I går …« og selv høre, hvilket ord der kommer. Så leder eleven efter det i højre række."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-251",
+     "title": "Læs og farvelæg: fire sætninger",
+     "instruction": "Læs hver af de fire sætninger, og farvelæg præcis det, der står.",
+     "core": "laes-og-farvelaeg-strand-sh-2-g1251-6",
+     "spare": true,
+     "together": "Nyhed på ti sekunder: To og to vælger eleverne noget, der skete i timen, og siger det som en nyhed i radioen på højst ti sekunder. De andre lytter efter, hvem det handlede om, og hvad der skete.",
+     "script": {
+      "say": "»Fire sætninger og fire farver. Den, der læser godt, farver rigtigt.«",
+      "first": "Find farverne øverst, og læs ordene. Læs så den første sætning sammen, og farv det, der står.",
+      "stuck": "Læs sætningen højt, og lad eleven pege på tallet, på tingen og på farven."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-7",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-7",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 7",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 7",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 7: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388",
+     "title": "Find ti fejl: I parken",
+     "instruction": "Sæt en ring om de 10 fejl, 5 i hvert billedpar, og sæt kryds i en boks under parret for hver fejl, du finder.",
+     "core": "find-fem-fejl-g2388-4",
+     "spare": true,
+     "together": "Fordi-kæden: Sig »Bussen kom for sent.« Den første elev siger hvorfor, og den næste siger, hvorfor det skete. Gå fem led tilbage. Hvor endte I? Begynd forfra med »Der lå en gulerod på klaveret.«",
+     "script": {
+      "say": "»De to billeder i et par ligner hinanden, men der er noget galt. Hvem har skarpe øjne?«",
+      "first": "Læs på arket, hvor mange forskelle I skal finde. Find den første sammen, sæt ring om den, og sæt kryds i en boks.",
+      "stuck": "Dæk til, så kun et hjørne kan ses på begge billeder. Flyt papiret lidt ad gangen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:context-clues",
+     "type": "G3-973",
+     "title": "Ukendte ord: led efter spor i teksten",
+     "instruction": "Skriv, hvad ordet betyder, og hvad der hjalp dig.",
+     "core": "laeseforstaaelse-g3973-3",
+     "pause": "Stil dig på tæer, og bliv stående, mens du puster ud. Kom ned. Gør det fem gange.",
+     "hard": "laeseforstaaelse-svaer-g3973-12",
+     "easy": "laeseforstaaelse-let-g3973-7",
+     "script": {
+      "say": "»Ukendte ord er ikke farlige. Resten af teksten har spor, og dem skal I finde i dag.«",
+      "first": "Skriv på tavlen: »Muren var så skrøbelig, at den faldt, da katten sprang op på den.« Hvad betyder »skrøbelig«? Sæt streg under det, der hjælper. Gør så det samme med det første ord på arket.",
+      "stuck": "Lad eleven læse sætningen med »noget« i stedet for ordet. Hvad kunne der stå? Prøv svaret i sætningen bagefter."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:noun-four-forms",
+     "type": "G3-151",
+     "title": "Navneordets fire former",
+     "instruction": "Skriv navneordet i alle fire former.",
+     "core": "ental-og-flertal-g3151-3",
+     "hard": "ental-og-flertal-svaer-g3151-12",
+     "easy": "ental-og-flertal-let-g3151-7",
+     "script": {
+      "say": "»Et navneord har fire slags tøj. I dag skifter vi på dem.«",
+      "first": "Skriv »en bil, bilen, biler, bilerne« på tavlen. Hvor mange er der hver gang, og er det nogle bestemte? Tag så »kat« på samme måde, og hør, hvad der sker med t. Find den første form på arket sammen.",
+      "stuck": "Lad eleven sige: »Der er én … Den der … Der er to … Alle de …« Så kommer formerne i rækkefølge."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:drawing",
+     "type": "G2-390",
+     "title": "Tegn et næsehorn, og skriv om tegningen",
+     "instruction": "Tegn billedet med trinnene, og skriv så tre sætninger om din tegning på linjerne; begynd med de ord, der allerede står der.",
+     "core": "tegn-trin-for-trin-g2390-12",
+     "spare": true,
+     "together": "Hele historien på et blad: Fold et stykke papir i fire felter. Læs en kort historie, og tegn med hurtige streger, hvad der sker i hver fjerdedel. Vis bladet til sidemanden, og fortæl historien ud fra det.",
+     "script": {
+      "say": "»Først tegner I, trin for trin. Bagefter fortæller I om tegningen med ord.«",
+      "first": "Se på trinnene sammen. Tegn det første på tavlen, mens eleverne tegner med. Giv dem to minutter til sidst til at skrive.",
+      "stuck": "Tegn kun det nye, der er kommet på i hvert trin. En tegning, der bliver anderledes, er også god."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-8",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-8",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 8",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 8",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 8: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:parts-of-speech",
+     "type": "G3-743",
+     "title": "Jagt på ordklasser i en tekst",
+     "instruction": "Streg ordene i tre farver, og sortér dem.",
+     "core": "ordklasser-g3743-3",
+     "spare": true,
+     "together": "Kan man tjekke det? Sig ti sætninger, for eksempel »Giraffen har lang hals« og »Giraffen er sødest«. Kan man tjekke dem, stiller alle sig op; er det en mening, bliver de siddende. Lad fire elever sige hver en sætning.",
+     "script": {
+      "say": "»Navneord, udsagnsord, tillægsord: Hvert ord i sætningen har et arbejde.«",
+      "first": "Skriv »Den gamle hund snorker.« på tavlen. Hvad er tingen? Hvad gør den? Hvordan er den? Læs så teksten på arket højt, og find ét ord af hver slags, før eleverne arbejder videre.",
+      "stuck": "Prøv med »en« eller »et« foran, med »jeg« foran og med »meget« foran. Det, der lyder rigtigt, viser ordklassen."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:plural-nouns",
+     "type": "G3-532",
+     "title": "Tre slags flertal",
+     "instruction": "Sæt ordene i den rigtige kolonne, og skriv flertal.",
+     "core": "ental-og-flertal-g3532-2",
+     "hard": "ental-og-flertal-svaer-g3532-12",
+     "easy": "ental-og-flertal-let-g3532-7",
+     "script": {
+      "say": "»Flertal er ikke altid bare at sætte noget på. Nogle ord snyder.«",
+      "first": "Kast en bold til en elev, og sig »én hest«. Eleven siger »to heste«. Tag også »ét lam« og »én ko«. Skriv de tre på tavlen: en endelse, det samme ord, en ny vokal. Tag så den første opgave.",
+      "stuck": "Sæt »to« foran ordet, og sig det højt. Hvad skete der med det: i midten, til sidst eller slet ingenting?"
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:opinion-and-reasons",
+     "type": "G3-548",
+     "title": "Fakta eller mening?",
+     "instruction": "Find ud af, hvordan man tjekker, og kend en mening.",
+     "core": "laeseforstaaelse-g3548-3",
+     "pause": "Lad, som om du ror en båd over en sø. Så blæser det op, og til sidst er vandet blankt.",
+     "hard": "laeseforstaaelse-svaer-g3548-12",
+     "easy": "laeseforstaaelse-let-g3548-7",
+     "script": {
+      "say": "»Et faktum kan man tjekke. En mening kan man være uenig i. Vi øver os i at høre forskellen.«",
+      "first": "Sig to sætninger: »Bordet har fire ben.« »Bordet er grimt.« Hvilken kan vi måle eller tælle os frem til? Læs så den første opgave på arket sammen, og bliv enige om, hvordan man kan tjekke den.",
+      "stuck": "Spørg: »Kunne to mennesker sige hver sit og begge have ret?« Hvis ja, er det en mening."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-411",
+     "title": "Læs og farvelæg: kun så mange",
+     "instruction": "Der er flere billeder, end sætningen beder om. Læs tallet, og farvelæg kun så mange.",
+     "core": "laes-og-farvelaeg-hjem-og-natur-sh-g1411-3",
+     "spare": true,
+     "together": "Læs en historie, hvor nogen træffer et valg. Stop, før I hører, hvad det bliver. Hvad ville I råde til? De enige samler sig og finder en grund. Læs så videre. Var det et godt valg?",
+     "script": {
+      "say": "»Pas på! Der er flere billeder, end I skal bruge. Tallet bestemmer.«",
+      "first": "Læs den første sætning, og find tallet. Tæl højt sammen, mens I peger, og stop i tide.",
+      "stuck": "Lad eleven skrive tallet ved siden af og sætte et lille mærke, hver gang et billede er farvet."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-9",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-9",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 9",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 9",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 9: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:noun-four-forms",
+     "type": "G3-151",
+     "title": "Navneordets fire former",
+     "instruction": "Skriv navneordet i alle fire former.",
+     "core": "ental-og-flertal-g3151-4",
+     "spare": true,
+     "together": "Den kræsne kunde: Du er kunde i en butik og siger kun nej: »Den er for blå. Den er for larmende.« Eleverne sælger dig en ting fra lokalet med tillægsord. Køb til sidst den, der blev beskrevet bedst. Byt så roller.",
+     "script": {
+      "say": "»Et navneord har fire slags tøj. I dag skifter vi på dem.«",
+      "first": "Skriv »en bil, bilen, biler, bilerne« på tavlen. Hvor mange er der hver gang, og er det nogle bestemte? Tag så »kat« på samme måde, og hør, hvad der sker med t. Find den første form på arket sammen.",
+      "stuck": "Lad eleven sige: »Der er én … Den der … Der er to … Alle de …« Så kommer formerne i rækkefølge."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:endings-that-agree",
+     "type": "G3-452",
+     "title": "Bøj tillægsordet",
+     "instruction": "Skriv tillægsordet, så det passer til navneordet.",
+     "core": "udsagnsord-nutid-og-datid-g3452-3",
+     "hard": "udsagnsord-nutid-og-datid-svaer-g3452-12",
+     "easy": "udsagnsord-nutid-og-datid-let-g3452-7",
+     "script": {
+      "say": "»Tillægsordet retter sig efter det, det handler om. Hør forskellen!«",
+      "first": "Skriv »en tung taske, et tungt bord, to tunge tasker« på tavlen. Hvad kom der på? Peg så på ting i lokalet, og lad eleverne sige dem med en farve. Tag den første opgave på arket sammen.",
+      "stuck": "Find først ud af, om det er en, et eller flere. Sig så ordene sammen, uden resten af sætningen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:mark-key-words",
+     "type": "G3-671",
+     "title": "Mens jeg læser: find nøgleordene",
+     "instruction": "Se, hvordan man gør, og find selv nøgleordene.",
+     "core": "laeseforstaaelse-g3671-3",
+     "pause": "Kig på noget langt væk ud ad vinduet, og tæl til femten. Rul så med hovedet, blødt til begge sider.",
+     "hard": "laeseforstaaelse-svaer-g3671-12",
+     "easy": "laeseforstaaelse-let-g3671-7",
+     "script": {
+      "say": "»Hvis I sætter streg under alt, har I ikke valgt noget. I dag skal hver streg være et valg.«",
+      "first": "Skriv en sætning fra en fagbog på tavlen. Eleverne siger, hvilke to ord man skal huske, og I sætter streg under dem. Læs så det første afsnit på arket højt, og vælg nøgleordene i fællesskab.",
+      "stuck": "Læs afsnittet, og læg papiret væk. Det ord, eleven husker, er ofte et nøgleord."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-299",
+     "title": "Skriv til billedet med sætningsstartere",
+     "instruction": "Skriv om billedet. Sætningsstarterne og ordbanken hjælper dig i gang.",
+     "core": "skriv-til-billedet-krybdyr-og-padder-g2299-5",
+     "spare": true,
+     "together": "Tegn sætningen: Sig: »En lille hund bar en meget lang gren.« Alle tegner i ét minut. Se på tegningerne: Hvilke ord fik alle med? Byt tillægsordene om, og tegn igen: »En meget lang hund …«",
+     "script": {
+      "say": "»Billedet er fuldt af ting. Vælg det, I synes er mest spændende, og skriv om det.«",
+      "first": "Se på billedet sammen, og læs ordene i ordbanken. Lad to og to sige en sætning til hinanden med den første begyndelse. Så skriver alle.",
+      "stuck": "Lad eleven pege på én ting og sige: »Den er …« Det, eleven lige sagde, kan skrives ned. To gode sætninger er bedre end mange halve."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-10",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-10",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 10",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 10",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 10: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:adjective-suffixes-ig-lich",
+     "type": "G3-984",
+     "title": "Tillægsord på ‑ig og ‑lig",
+     "instruction": "Lav tillægsord, der passer i sætningerne.",
+     "core": "forstavelser-endelser-og-rodord-g3984-3",
+     "spare": true,
+     "together": "Hvem af dem? Vælg uden at sige det en af fem ting på et bord. Eleverne må kun spørge med ord som »større«, »tungere« og »rundere«: »Er den tungere end saksen?« Når de har fundet den, vælger en elev den næste.",
+     "script": {
+      "say": "»Det sidste g i mange ord kan ingen høre. Det skal med alligevel.«",
+      "first": "Skriv »gift« på tavlen, og sæt »ig« på: »giftig«. Lad alle sige det. Hvor blev g af? Gør det samme med »ven« og »lig«. Tag så det første ord på arket.",
+      "stuck": "Find det korte ord inde i det lange. Så er det kun slutningen, der skal på plads."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:past-tense-endings",
+     "type": "G3-152",
+     "title": "Tre slags datid",
+     "instruction": "Skriv udsagnsordene i datid, og sortér dem.",
+     "core": "udsagnsord-nutid-og-datid-g3152-3",
+     "hard": "udsagnsord-nutid-og-datid-svaer-g3152-12",
+     "easy": "udsagnsord-nutid-og-datid-let-g3152-7",
+     "script": {
+      "say": "»Det er sket. Hvordan kan man se det på udsagnsordet?«",
+      "first": "Skriv »I går …« på tavlen, og lad eleverne sige noget, de lavede i skolen. Skriv ordene op: Nogle ender på -ede, andre på -te, og nogle bliver helt nye. Tag den første opgave på arket sammen.",
+      "stuck": "Sig »I går …« foran, og lyt. Er eleven i tvivl mellem -ede og -te, så slå ordet op sammen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:central-message",
+     "type": "G3-740",
+     "title": "Hvad vil historien fortælle os?",
+     "instruction": "Find temaet i tre små historier og en lang.",
+     "core": "laeseforstaaelse-g3740-3",
+     "pause": "Giv dig selv et klem, så langt armene kan nå. Skift, så den anden arm er øverst. Slip, og ryst hænderne.",
+     "hard": "laeseforstaaelse-svaer-g3740-12",
+     "easy": "laeseforstaaelse-let-g3740-7",
+     "script": {
+      "say": "»En historie handler om det, der sker. Men tit handler den også om noget større. Det kalder vi temaet.«",
+      "first": "Fortæl »Skildpadden og haren« på fire sætninger. Hvad sker der? Og hvad kan man lære? Skriv de to svar i hver sin kolonne på tavlen. Læs så den første historie på arket sammen.",
+      "stuck": "Spørg: »Hvad ved personen til sidst, som personen ikke vidste i begyndelsen?« Svaret er tit tæt på temaet."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "title": "Læs og farvelæg: to sætninger",
+     "instruction": "Hvert felt har to sætninger. Læs dem begge. Farvelæg præcis de billeder, hver sætning siger.",
+     "core": "laes-og-farvelaeg-hjem-sh-g1409-4",
+     "spare": true,
+     "together": "Papiret går rundt: Hver gruppe får et stykke papir. Den første skriver et navneord, den næste et tillægsord, der passer til, og den tredje et udsagnsord. Læs sætningen højt, og send papiret videre til den næste runde.",
+     "script": {
+      "say": "»Der er to sætninger i hvert felt. Læs begge, før I tager en farve.«",
+      "first": "Læs den første sætning sammen: Hvor mange, hvad og hvilken farve? Farv det, og læs så den næste.",
+      "stuck": "Lad eleven sætte en lille prik ved de billeder, der skal farves, og tælle prikkerne."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-11",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-11",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 11",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 11",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 11: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:plural-nouns",
+     "type": "G3-532",
+     "title": "Tre slags flertal",
+     "instruction": "Sæt ordene i den rigtige kolonne, og skriv flertal.",
+     "core": "ental-og-flertal-g3532-3",
+     "spare": true,
+     "together": "Ordklassebussen: Et hjørne er til navneord, et til udsagnsord og et til tillægsord. Sig et ord. Alle peger på det hjørne, det skal køre til. Tag »skygge«, »gnaver«, »klatre«. Er der nogle, der kan køre to steder hen?",
+     "script": {
+      "say": "»Flertal er ikke altid bare at sætte noget på. Nogle ord snyder.«",
+      "first": "Kast en bold til en elev, og sig »én hest«. Eleven siger »to heste«. Tag også »ét lam« og »én ko«. Skriv de tre på tavlen: en endelse, det samme ord, en ny vokal. Tag så den første opgave.",
+      "stuck": "Sæt »to« foran ordet, og sig det højt. Hvad skete der med det: i midten, til sidst eller slet ingenting?"
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:describe-a-character",
+     "type": "G2-734",
+     "title": "Beskriv en person",
+     "instruction": "Find ordet, der passer til personen.",
+     "core": "laeseforstaaelse-g2734-5",
+     "hard": "laeseforstaaelse-svaer-g2734-13",
+     "easy": "laeseforstaaelse-let-g2734-8",
+     "script": {
+      "say": "»Hvordan ser en person ud, og hvordan er personen? Det er to forskellige ting.«",
+      "first": "Skriv to sætninger: »Han har et langt skæg.« »Han glemmer altid sine nøgler.« Hvilken fortæller, hvordan han ser ud, og hvilken fortæller, hvordan han er? Tag så den første opgave sammen.",
+      "stuck": "Kan man se det på et foto? Så er det, hvordan personen ser ud. Hvis ikke, er det, hvordan personen er."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:parts-of-speech",
+     "type": "G3-743",
+     "title": "Jagt på ordklasser i en tekst",
+     "instruction": "Streg ordene i tre farver, og sortér dem.",
+     "core": "ordklasser-g3743-4",
+     "pause": "Gå rundt om din egen stol den ene vej, og så den anden. Skub stolen ind og ud uden en lyd.",
+     "hard": "ordklasser-svaer-g3743-12",
+     "easy": "ordklasser-let-g3743-7",
+     "script": {
+      "say": "»Navneord, udsagnsord, tillægsord: Hvert ord i sætningen har et arbejde.«",
+      "first": "Skriv »Den gamle hund snorker.« på tavlen. Hvad er tingen? Hvad gør den? Hvordan er den? Læs så teksten på arket højt, og find ét ord af hver slags, før eleverne arbejder videre.",
+      "stuck": "Prøv med »en« eller »et« foran, med »jeg« foran og med »meget« foran. Det, der lyder rigtigt, viser ordklassen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278",
+     "title": "Skriv til billedet",
+     "instruction": "Se godt på billedet. Brug ordbanken, og skriv, hvad du ser, og hvad der sker.",
+     "core": "skriv-til-billedet-koretojer-g2278",
+     "spare": true,
+     "together": "Gårsdagens avis: Du siger noget, der sker nu: »En ko går over vejen.« Klassen siger det, som det ville stå i avisen i morgen: »En ko gik over vejen.« Tag otte. De, der har lyst, finder selv på de sidste.",
+     "script": {
+      "say": "»Et billede kan fortælle en hel historie. I bestemmer hvilken.«",
+      "first": "Lad eleverne se stille på billedet i et halvt minut. Hvad er der på det, og hvad er der lige sket? Læs ordene i ordbanken i kor, og sig den første sætning sammen, før de skriver.",
+      "stuck": "Peg på én ting på billedet, og spørg: »Hvad laver den?« Skriv det første ord, og lad eleven gøre sætningen færdig."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-12",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-12",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 12",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 12",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 12: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358",
+     "title": "Synonymer: find ordet, der betyder det samme",
+     "instruction": "Læs det store ord på hvert kort, og sæt ring om det ord under det, der betyder det samme.",
+     "core": "synonymer-g2358-5",
+     "spare": true,
+     "together": "Mime i tid: En elev viser, hvad nogen gør. Klassen siger det tre gange: »Hun maler. Hun malede. Hun har malet.« Skift, så seks elever, der har lyst, kommer til. Skriv det udsagnsord op, der var sværest.",
+     "script": {
+      "say": "»Nogle ord betyder næsten det samme. Så kan man vælge det, man bedst kan lide.«",
+      "first": "Skriv »venlig« på tavlen, og find sammen et ord til: »flink«, »rar«. Læs så det første store ord på arket. Hvilket af ordene under det kunne man sige i stedet?",
+      "stuck": "Sæt det store ord ind i en sætning, og byt det ud med hvert af de andre. Kun ét af dem siger det samme."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:perfect-tense",
+     "type": "G3-656",
+     "title": "Førnutid: skal der stå har eller er?",
+     "instruction": "Skriv begge ord, så sætningen står i førnutid.",
+     "core": "udsagnsord-nutid-og-datid-g3656-3",
+     "hard": "udsagnsord-nutid-og-datid-svaer-g3656-12",
+     "easy": "udsagnsord-nutid-og-datid-let-g3656-7",
+     "script": {
+      "say": "»Har eller er? Det kommer an på, hvad der er sket.«",
+      "first": "Skriv »Jeg har læst« og »Skibet er sejlet« på tavlen. Hvor har noget flyttet sig? Der bruger vi »er«. Hør, om klassen kan finde et eksempel mere til hver. Tag så den første opgave.",
+      "stuck": "Spørg: »Er noget kommet et andet sted hen eller blevet anderledes?« Så prøv med »er«, og hør, hvordan det lyder."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:adjective-suffixes-ig-lich",
+     "type": "G3-984",
+     "title": "Tillægsord på ‑ig og ‑lig",
+     "instruction": "Lav tillægsord, der passer i sætningerne.",
+     "core": "forstavelser-endelser-og-rodord-g3984-4",
+     "pause": "Rejs jer. Stræk jer efter noget på den øverste hylde, først med den ene arm og så med den anden. Fire gange.",
+     "hard": "forstavelser-endelser-og-rodord-svaer-g3984-12",
+     "easy": "forstavelser-endelser-og-rodord-let-g3984-7",
+     "script": {
+      "say": "»Det sidste g i mange ord kan ingen høre. Det skal med alligevel.«",
+      "first": "Skriv »gift« på tavlen, og sæt »ig« på: »giftig«. Lad alle sige det. Hvor blev g af? Gør det samme med »ven« og »lig«. Tag så det første ord på arket.",
+      "stuck": "Find det korte ord inde i det lange. Så er det kun slutningen, der skal på plads."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768",
+     "title": "Digtet klinger: rim, rytme og gentagelse",
+     "instruction": "Skriv rimordet, og find linjen, der kommer igen.",
+     "core": "laeseforstaaelse-g2768-4",
+     "spare": true,
+     "together": "Læs et kapitel, hvor der er meget dialog. Vælg fire elever, der læser, hvad personerne siger, mens du læser resten. Læs den bedste side en gang til med nye læsere. Hvad gjorde stemmerne ved personerne?",
+     "script": {
+      "say": "»Dette digt vil gerne høres. Klap med, mens vi læser det.«",
+      "first": "Læs digtet højt, og klap takten stille på lårene. Læs det igen, og lad alle være med. Find så sammen det sidste ord i de to første linjer, før eleverne går i gang.",
+      "stuck": "Sig ordet højt, og sig så det sidste ord i de andre linjer. Det, der klinger ens, er rimet."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-13",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-13",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 13",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 13",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 13: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-263",
+     "title": "Alfabetisk rækkefølge: nummerér og skriv",
+     "instruction": "Nummerér kortene, og skriv så ordene i rækkefølge.",
+     "core": "alfabetisk-raekkefoelge-objekter-sh-g1263-2",
+     "spare": true,
+     "together": "Den ene ting ad gangen: Fortæl en historie sammen, hvor hver elev kun må sige tre ord. »En våd kat / stod uden for / den lukkede bager.« Gå kredsen rundt to gange. Skriv den bedste sætning ned til klassens lærer.",
+     "script": {
+      "say": "»Hvilket ord kommer først i en ordbog? Bogstaverne bestemmer.«",
+      "first": "Skriv »myre« og »bi« på tavlen. Hvilket kommer først? Se på det første bogstav. Tag så den første opgave på arket sammen.",
+      "stuck": "Sig alfabetet stille sammen, og løft en finger ved det første af de to bogstaver."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-endings",
+     "type": "G3-837",
+     "title": "En slutning, der binder det sammen",
+     "instruction": "Skriv en slutning, og tjek, om den passer.",
+     "core": "laeseforstaaelse-g3837-3",
+     "pause": "Lad, som om du klatrer op ad et tov. Ti tag op, og så langsomt ned igen.",
+     "hard": "laeseforstaaelse-svaer-g3837-12",
+     "easy": "laeseforstaaelse-let-g3837-7",
+     "script": {
+      "say": "»En slutning skal svare på det, læseren går og venter på. Den må gerne overraske.«",
+      "first": "Læs historien på arket højt. Spørg: »Hvad vil I gerne vide nu?« Skriv spørgsmålet på tavlen. Hør tre idéer, der svarer på det. Så skriver hver elev sin egen.",
+      "stuck": "Lad eleven fortælle slutningen højt først. Skriv det første ord for eleven, og lad resten komme."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:infinitive-or-present",
+     "type": "G3-246",
+     "title": "Køre eller kører? R eller ikke r",
+     "instruction": "Skriv ordet, og find det, der viser vej.",
+     "core": "udsagnsord-nutid-og-datid-g3246-3",
+     "hard": "udsagnsord-nutid-og-datid-svaer-g3246-12",
+     "easy": "udsagnsord-nutid-og-datid-let-g3246-7",
+     "script": {
+      "say": "»Man kan ikke høre, om der er et r til sidst. Men der er et trick.«",
+      "first": "Skriv »Han kører« og »Han vil køre« på tavlen. Sig sætningerne med »hoppe« i stedet: »Han hopper. Han vil hoppe.« Nu kan man høre r’et! Brug tricket på den første opgave sammen.",
+      "stuck": "Skift ordet ud med »hoppe« eller »hopper«, og læs sætningen højt. Hører man et r, skal det skrives."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "Den korteste vej hen til den grønne bil",
+     "instruction": "Mange gader fører hen til den grønne bil. Tegn den korteste vej for kranbilen, og skriv, hvor mange gadestykker den kører.",
+     "core": "labyrintopgaver-g1422",
+     "spare": true,
+     "together": "Musik til en historie: Læs en side, hvor stemningen skifter. Hvilken slags lyd passer til begyndelsen, og hvilken til slutningen? Lav lydene med fingre og borde. Læs siden igen, mens klassen spiller til.",
+     "script": {
+      "say": "»Der er mange veje, men én er kortest. Hvordan finder man ud af det?«",
+      "first": "Læs opgaven sammen. Prøv to veje med fingeren, og tæl stykkerne. Tegn først, når den korteste er fundet.",
+      "stuck": "Lad eleven tegne et lille mærke for hvert stykke og tælle bagefter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-14",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-14",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 14",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 14",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 14: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:endings-that-agree",
+     "type": "G3-452",
+     "title": "Bøj tillægsordet",
+     "instruction": "Skriv tillægsordet, så det passer til navneordet.",
+     "core": "udsagnsord-nutid-og-datid-g3452-4",
+     "spare": true,
+     "together": "Kameraet: Luk øjnene, og sig: »Jeg står i en kælder. Det drypper.« Eleverne siger, hvad de ser, hører og lugter, én ting hver. Tag et nyt sted bagefter: en tom biograf eller et skib i tåge. Hvilke ord gjorde stedet levende?",
+     "script": {
+      "say": "»Tillægsordet retter sig efter det, det handler om. Hør forskellen!«",
+      "first": "Skriv »en tung taske, et tungt bord, to tunge tasker« på tavlen. Hvad kom der på? Peg så på ting i lokalet, og lad eleverne sige dem med en farve. Tag den første opgave på arket sammen.",
+      "stuck": "Find først ud af, om det er en, et eller flere. Sig så ordene sammen, uden resten af sætningen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:events-cause-effect",
+     "type": "G3-501",
+     "title": "Find årsag og virkning",
+     "instruction": "Vælg fordi eller derfor, og skriv årsagen.",
+     "core": "laeseforstaaelse-g3501-4",
+     "pause": "Gå på stedet, og sig ugens dage. Løft knæene højt ved lørdag og søndag.",
+     "hard": "laeseforstaaelse-svaer-g3501-13",
+     "easy": "laeseforstaaelse-let-g3501-8",
+     "script": {
+      "say": "»Hvorfor skete det, og hvad skete der så? De to spørgsmål går vi på jagt med i dag.«",
+      "first": "Slip en blyant. »Den faldt, fordi jeg gav slip.« Skriv årsag og virkning på tavlen, og sæt de to dele på plads. Læs teksten på arket højt, og find den første årsag sammen.",
+      "stuck": "Prøv at sætte »fordi« mellem de to dele. Giver det mening? Så står årsagen lige efter »fordi«."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:plural-nouns",
+     "type": "G3-533",
+     "title": "Når vokalen skifter",
+     "instruction": "Skriv ordet i flertal med den nye vokal.",
+     "core": "ental-og-flertal-g3533-3",
+     "hard": "ental-og-flertal-svaer-g3533-12",
+     "easy": "ental-og-flertal-let-g3533-7",
+     "script": {
+      "say": "»Nogle ord skifter en vokal, når der bliver flere. Dem skal vi kende.«",
+      "first": "Skriv »en bonde, to bønder« på tavlen. Hvilket bogstav skiftede? Saml to mere, som klassen kender. Læs så den første opgave på arket sammen, og sig svaret højt, før nogen skriver det.",
+      "stuck": "Sig »mange …«, og lyt. Lad eleven skrive ordet i ental lige over og sætte ring om den vokal, der blev ny."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724",
+     "title": "Ét ord, to betydninger",
+     "instruction": "Find det ord, der passer begge steder.",
+     "core": "ordforraad-g2724-5",
+     "spare": true,
+     "together": "Kedelig eller spændende: Sig »Der var en dør.« Lad eleverne gøre den mere og mere spændende, ét ord ad gangen: »Der var en gammel dør.« Stop, når den er for lang. Hvilke ord kunne I godt undvære?",
+     "script": {
+      "say": "»Ét ord, to ting. Hvordan ved man, hvilken det er?«",
+      "first": "Skriv »Jeg syr med en nål.« og »Træet taber en nål.« Tegn begge slags nåle. Det er resten af sætningen, der hjælper. Læs så den første opgave sammen.",
+      "stuck": "Læs hele sætningen, og spørg: »Hvad handler den om?« Prøv så hver af betydningerne. Den ene bliver noget vrøvl."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-15",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-15",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 15",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 15",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 15: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-356",
+     "title": "Stil et spørgsmål",
+     "instruction": "Læs svaret. Se på de markerede ord. Skriv det spørgsmål, der spørger efter dem, på linjen.",
+     "core": "hv-ord-g2356-3",
+     "spare": true,
+     "together": "Tidsordene bestemmer: Skriv »pludselig«, »lidt efter«, »til sidst« og »imens« på fire sedler. Begynd en historie. Hver gang du holder en seddel op, siger en elev det, der sker nu, og bruger ordet først i sætningen.",
+     "script": {
+      "say": "»Her står svarene, men nogen har glemt at spørge. Hvad var spørgsmålet?«",
+      "first": "Sig: »Bogen ligger på hylden.« Hvad kunne man have spurgt om? »Hvor ligger bogen?« Læs så det første svar på arket, og find de ord, der er fremhævet.",
+      "stuck": "Se på de fremhævede ord. Er det en person, en ting, et sted eller et klokkeslæt? Så ved man, om det er hvem, hvad, hvor eller hvornår."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:story-opening",
+     "type": "G3-744",
+     "title": "En indledning, der fanger",
+     "instruction": "Gør en kedelig begyndelse spændende på tre måder.",
+     "core": "billedserier-g3744-3",
+     "pause": "Tegn en stor cirkel i luften med den ene hånd og en firkant med den anden. Byt.",
+     "hard": "billedserier-svaer-g3744-12",
+     "easy": "billedserier-let-g3744-7",
+     "script": {
+      "say": "»De første tre linjer afgør, om nogen læser videre. Hvordan fanger man en læser?«",
+      "first": "Læs begyndelsen af to bøger fra klassens hylde. Hvilken gør mest nysgerrig, og hvorfor? Læs så opgaven på arket, og find sammen på én begyndelse, hvor nogen siger noget. Skriv den på tavlen.",
+      "stuck": "Lad eleven tænke på det mest spændende øjeblik i historien og begynde lige før det."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:main-idea-key-details",
+     "type": "G3-672",
+     "title": "Hvad handler afsnittet om?",
+     "instruction": "Sæt den rigtige overskrift på hvert afsnit.",
+     "core": "laeseforstaaelse-g3672-4",
+     "hard": "laeseforstaaelse-svaer-g3672-13",
+     "easy": "laeseforstaaelse-let-g3672-8",
+     "script": {
+      "say": "»Et afsnit handler om én ting. Finder I den, har I også overskriften.«",
+      "first": "Sig: »gynge, rutsjebane, sandkasse«. Hvad er overskriften? Læs så det første afsnit på arket højt. Hvad handler alle sætningerne om? Bliv enige om et svar, før eleverne arbejder videre.",
+      "stuck": "Læs én sætning ad gangen, og spørg: »Hvad handler den om?« Det, der bliver nævnt igen og igen, er hovedsagen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hjælp kaninen med at samle alle gulerødder",
+     "instruction": "Hjælp kaninen hen til spanden, og saml hver gulerod uden at gå den samme vej to gange. Sæt kryds i en cirkel for hver gulerod.",
+     "core": "labyrintopgaver-g1424",
+     "spare": true,
+     "together": "Det sidste, vi hører: Læs den sidste side af tre bøger. Hvad mon der er sket før? To og to vælger én af dem og finder på to sætninger om det. Sig til sidst, hvilken bog I nu gerne vil læse forfra.",
+     "script": {
+      "say": "»Alt skal samles op på vejen, og ingen vej må bruges to gange.«",
+      "first": "Find de ting, der skal samles. Følg en vej med fingeren, og se, om alle kom med. Sæt et kryds for hver.",
+      "stuck": "Mangler der én, så gå tilbage til det sidste sted, hvor vejen delte sig."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-16",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-16",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 16",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 16",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 16: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms~doing-stage",
+     "type": "G2-374",
+     "title": "Andre ord for »siger«: vælg det ord, der passer",
+     "instruction": "Læs hver sætning, og skriv det ord fra taleboblen, der passer bedst, i feltet i stedet for »siger«.",
+     "core": "synonymer-g2374-5",
+     "spare": true,
+     "together": "Stav den i kor: Sig »mellem«. Klassen staver ordet med ét bogstav fra hver elev, hele vejen rundt. Tag »hjerte«, »måske« og »aldrig«. Bliver nogen i tvivl, kigger I i en ordbog, før I går videre.",
+     "script": {
+      "say": "»Siger, siger, siger … Det bliver kedeligt i en historie. Der findes bedre ord.«",
+      "first": "Sig »Kom herhen« på tre måder: hviskende, råbende og syngende. Hvad gjorde stemmen? Skriv hvisker, råber og synger. Læs så ordene i taleboblen, og tag den første sætning sammen.",
+      "stuck": "Læs det, personen siger, højt med den stemme, det skal have. Hvad gjorde du med stemmen? Se, om ordet står i taleboblen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:e-or-ae",
+     "type": "G3-153",
+     "title": "E eller æ? Spørg ordets familie",
+     "instruction": "Skriv hele ordet, og find det ord, der hjælper.",
+     "core": "staveregler-g3153-3",
+     "pause": "Stå, som om stolen var der, men uden at sidde på den. Tæl til ti, og ryst så benene.",
+     "hard": "staveregler-svaer-g3153-12",
+     "easy": "staveregler-let-g3153-7",
+     "script": {
+      "say": "»Skal der stå e eller æ? Ordets familie kan røbe det.«",
+      "first": "Skriv »t_nder« på tavlen. Hvad hedder én? En tand, med a. Så er det æ. Skriv også »v_nte«: Der er intet ord med a i familien, så det er e. Tag det første på arket på samme måde.",
+      "stuck": "Spørg: »Kender du et ord i familien med a eller å?« Find det, og skriv det ved siden af."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:time-words-in-stories",
+     "type": "G3-746",
+     "title": "Forbindere, der driver historien frem",
+     "instruction": "Begynd sætningen med tidsordet, og skriv den igen.",
+     "core": "byg-saetninger-g3746-4",
+     "hard": "byg-saetninger-svaer-g3746-13",
+     "easy": "byg-saetninger-let-g3746-8",
+     "script": {
+      "say": "»Pludselig, til sidst, næste morgen … Små ord holder styr på tiden i en historie.«",
+      "first": "Skriv »Alarmen hylede.« på tavlen. Sæt »Pludselig« foran: »Pludselig hylede alarmen.« To ord byttede plads! Prøv med »Klokken tre«. Tag så den første opgave på arket sammen.",
+      "stuck": "Lad eleven sige sætningen højt. Efter tidsordet kommer det, nogen gør. Klip eventuelt ordene ud, og flyt dem."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-character",
+     "type": "G2-734",
+     "title": "Beskriv en person",
+     "instruction": "Find ordet, der passer til personen.",
+     "core": "laeseforstaaelse-g2734-3",
+     "spare": true,
+     "together": "Hemmelige bogstaver: Skriv fire ord på ryggen af hinanden med fingeren, to og to. Den, der mærker, staver ordet højt. Byt efter hvert ord. Den, der ikke vil have nogen på ryggen, bruger håndfladen.",
+     "script": {
+      "say": "»Hvordan ser en person ud, og hvordan er personen? Det er to forskellige ting.«",
+      "first": "Skriv to sætninger: »Han har et langt skæg.« »Han glemmer altid sine nøgler.« Hvilken fortæller, hvordan han ser ud, og hvilken fortæller, hvordan han er? Tag så den første opgave sammen.",
+      "stuck": "Kan man se det på et foto? Så er det, hvordan personen ser ud. Hvis ikke, er det, hvordan personen er."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-17",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-17",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 17",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 17",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 17: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "title": "Skriv, hvad der er anderledes",
+     "instruction": "Sæt en ring om de 3 fejl (noget kan mangle), og skriv så en sætning om hver fejl på linjerne med ordene fra de to rammer.",
+     "core": "find-fem-fejl-g2389-13",
+     "spare": true,
+     "together": "Ens i øret: Sig »hver« og »vejr«. Eleverne siger en sætning med hvert ord, så man kan høre, hvad det betyder. Tag også »hjul – jul« og »hvid – vid«. Lad til sidst to elever finde hvert sit par og sige en sætning til det.",
+     "script": {
+      "say": "»Se på det ene billede, så på det andet, og tilbage igen. Hvad har ændret sig?«",
+      "first": "Læs overskriften og opgaven sammen. Find den første forskel i fællesskab. Så leder alle stille i et par minutter.",
+      "stuck": "Vælg én ting ad gangen: først farverne, så det, der er blevet væk, og så det, der er vendt."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-evidence",
+     "type": "G3-738",
+     "title": "Svaret står i teksten eller mellem linjerne",
+     "instruction": "Find ud af, om svaret står der, eller om du skal tænke.",
+     "core": "laeseforstaaelse-g3738-4",
+     "pause": "Vær en vaskemaskine: Drej kroppen fra side til side, først langsomt, så hurtigt, og så er den færdig.",
+     "hard": "laeseforstaaelse-svaer-g3738-13",
+     "easy": "laeseforstaaelse-let-g3738-8",
+     "script": {
+      "say": "»I dag er det ikke nok at have ret. I skal også kunne pege på det sted, der viser det.«",
+      "first": "Læs historien højt, mens eleverne følger med. Lad dem læse den igen for sig selv. Tag det første spørgsmål sammen, og bed alle lægge en finger på den linje, der hjælper, før nogen svarer.",
+      "stuck": "Læs spørgsmålet højt, og dæk halvdelen af teksten til. »Er det her eller i den anden halvdel?« Så er der kun lidt at lede i."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:words-that-sound-alike",
+     "type": "G3-771",
+     "title": "Samme lyd, to ord: hvilket er det?",
+     "instruction": "Skriv det rigtige af to ord, der lyder ens.",
+     "core": "staveregler-g3771-3",
+     "hard": "staveregler-svaer-g3771-12",
+     "easy": "staveregler-let-g3771-7",
+     "script": {
+      "say": "»Ørerne kan ikke hjælpe jer i dag. I må tænke på, hvad ordet betyder.«",
+      "first": "Sig »ville« og »vilde«, og lad eleverne skrive begge. Hvordan ved man, hvilket der er hvilket? Man skal høre hele sætningen. Læs så den første opgave på arket, og vælg sammen.",
+      "stuck": "Lad eleven sige, hvad sætningen handler om, og tegne tingen. Så hører den rigtige stavemåde til tegningen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "title": "Læs og farvelæg: seks sætninger",
+     "instruction": "Seks sætninger og seks farver: Læs grundigt, før du farvelægger.",
+     "core": "laes-og-farvelaeg-fugle-s-h-g1252-3",
+     "spare": true,
+     "together": "Ordbogens skatte: Slå op i en ordbog på en bestemt side. Find det mærkeligste ord. Gæt først, hvad det betyder, og læs så forklaringen højt. Tag tre sider. Brug til sidst alle tre ord i den samme sætning.",
+     "script": {
+      "say": "»Seks sætninger venter. Læs dem roligt, og farv kun det, de siger.«",
+      "first": "Læs den første sætning sammen, og find farven øverst på arket. Så arbejder alle i ro.",
+      "stuck": "Tag én sætning ad gangen, og dæk de andre til. Det er helt i orden ikke at nå dem alle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-18",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-18",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 18",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 18",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 18: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:pronouns",
+     "type": "G2-354",
+     "title": "Ejestedord: hans, hendes eller deres",
+     "instruction": "Se hvem tingen tilhører. Sæt ring om det ord, der viser, at den hører til den person.",
+     "core": "personlige-stedord-g2354-5",
+     "spare": true,
+     "together": "Hvor gemmer fejlen sig? Skriv en sætning på tavlen med én fejl: »Vi hopede i sneen i går.« To og to finder eleverne fejlen og siger reglen. Skriv tre mere. Lad så en elev skrive en sætning, hvor I skal lede.",
+     "script": {
+      "say": "»Hvis er det? Er det hans, hendes eller deres?«",
+      "first": "Læg en blyant på bordet, og sig: »Det er Karls blyant. Det er hans.« Så læser I den første opgave på arket sammen. Hvem ejer tingen, og er det én eller to?",
+      "stuck": "Spørg: »Er det én eller to, der ejer den?« Er det to, er svaret deres. Kender eleven ikke navnet, siger du, om det er en han eller en hun."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:double-consonant-before-ending",
+     "type": "G3-154",
+     "title": "Når den dobbelte konsonant forsvinder",
+     "instruction": "Skriv ordet i den form, der passer i sætningen.",
+     "core": "staveregler-g3154-4",
+     "pause": "Klap på knæene, klap i hænderne, knips. Hold den rytme otte gange, og slut helt stille.",
+     "hard": "staveregler-svaer-g3154-13",
+     "easy": "staveregler-let-g3154-8",
+     "script": {
+      "say": "»Nogle ord har to ens bogstaver, som bliver til ét, når ordet får en ny slutning.«",
+      "first": "Skriv »gammel« på tavlen og under det »gamle«. Hvad forsvandt? Når der kommer en konsonant mere lige efter, ryger den ene. Prøv også »skummel – skumle«. Tag så den første opgave sammen.",
+      "stuck": "Lad eleven tælle konsonanterne i midten af ordet. Er der tre i træk, og er to af dem ens, skal den ene væk."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:transform-a-text",
+     "type": "G3-060",
+     "title": "Flyt historien til i går",
+     "instruction": "Skriv hele historien, som om den skete i går.",
+     "core": "udsagnsord-nutid-og-datid-g3060-3",
+     "hard": "udsagnsord-nutid-og-datid-svaer-g3060-12",
+     "easy": "udsagnsord-nutid-og-datid-let-g3060-7",
+     "script": {
+      "say": "»I dag laver vi en historie om. Alt skal følge med, ellers bliver læseren forvirret.«",
+      "first": "Læs historien på arket højt. Læs så opgaven: Hvad skal skiftes ud? Skriv den første sætning om på tavlen sammen, og sæt ring om de ord, der blev nye. Derfra arbejder eleverne selv.",
+      "stuck": "Tag én sætning ad gangen. Lad eleven sætte streg under de ord, der skal laves om, før den nye sætning skrives."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768",
+     "title": "Digtet klinger: rim, rytme og gentagelse",
+     "instruction": "Skriv rimordet, og find linjen, der kommer igen.",
+     "core": "laeseforstaaelse-g2768-5",
+     "spare": true,
+     "together": "Læs en billedbog for de små, og læs den, som om I skulle læse den for 0. klasse: langsomt, med store øjne og sjove stemmer. Tag en side hver. Hvad skal man gøre, for at de små bliver siddende?",
+     "script": {
+      "say": "»Dette digt vil gerne høres. Klap med, mens vi læser det.«",
+      "first": "Læs digtet højt, og klap takten stille på lårene. Læs det igen, og lad alle være med. Find så sammen det sidste ord i de to første linjer, før eleverne går i gang.",
+      "stuck": "Sig ordet højt, og sig så det sidste ord i de andre linjer. Det, der klinger ens, er rimet."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-19",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-19",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 19",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 19",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 19: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:words-that-sound-alike",
+     "type": "G3-771",
+     "title": "Samme lyd, to ord: hvilket er det?",
+     "instruction": "Skriv det rigtige af to ord, der lyder ens.",
+     "core": "staveregler-g3771-4",
+     "spare": true,
+     "together": "Eventyrets ingredienser: Skriv »helt«, »ønske«, »forhindring« og »hjælper« på tavlen. Eleverne siger ét forslag til hver. Vælg ét af hvert, og fortæl eventyret på fem sætninger. Skift så forhindringen ud. Hvad bliver nyt?",
+     "script": {
+      "say": "»Ørerne kan ikke hjælpe jer i dag. I må tænke på, hvad ordet betyder.«",
+      "first": "Sig »ville« og »vilde«, og lad eleverne skrive begge. Hvordan ved man, hvilket der er hvilket? Man skal høre hele sætningen. Læs så den første opgave på arket, og vælg sammen.",
+      "stuck": "Lad eleven sige, hvad sætningen handler om, og tegne tingen. Så hører den rigtige stavemåde til tegningen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:folk-tale-features",
+     "type": "G3-751",
+     "title": "Folkeeventyrets kendetegn",
+     "instruction": "Læs eventyret, og fyld skemaet ud.",
+     "core": "laeseforstaaelse-g3751-3",
+     "pause": "Stil dig på tæer, og bliv stående, mens du puster ud. Kom ned. Gør det fem gange.",
+     "hard": "laeseforstaaelse-svaer-g3751-12",
+     "easy": "laeseforstaaelse-let-g3751-7",
+     "script": {
+      "say": "»Eventyr ligner hinanden, og det er der en grund til. I dag leder vi efter det, der går igen.«",
+      "first": "Lad klassen nævne eventyr, og spørg: »Hvem er ond? Hvad er der tre af? Er der noget magisk?« Læs så eventyret på arket højt, og find det første kendetegn sammen.",
+      "stuck": "Stil ét spørgsmål ad gangen: »Hvem hjælper?« Lad eleven finde personen i teksten, før svaret skrives."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:och-or-att",
+     "type": "G3-759",
+     "title": "Og eller at?",
+     "instruction": "Skriv det lille ord, der mangler.",
+     "core": "indsaet-det-rigtige-ord-g3759-3",
+     "hard": "indsaet-det-rigtige-ord-svaer-g3759-12",
+     "easy": "indsaet-det-rigtige-ord-let-g3759-7",
+     "script": {
+      "say": "»To små ord lyder ens, når vi taler hurtigt. På papiret skal de ikke byttes om.«",
+      "first": "Skriv »Jeg sidder og læser« og »Jeg prøver at læse« på tavlen. Hvor gør jeg to ting? Der skal stå »og«. Læs den første opgave på arket højt, og find ud af det sammen.",
+      "stuck": "Prøv at skifte »og« ud med »og så« eller »og også«. Går det, er »og« rigtigt. Ellers er det »at«."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:drawing",
+     "type": "G2-391",
+     "title": "Tegn en and efter hukommelsen",
+     "instruction": "Kig på billedet, fold papiret bagud langs den stiplede linje, så du ikke kan se det, og tegn det efter hukommelsen i den store boks.",
+     "core": "tegn-trin-for-trin-g2391-9",
+     "spare": true,
+     "together": "Tre brødre på tur: Fortæl et eventyr med tre brødre, hvor klassen siger, hvad den tredje gør anderledes. Hør tre forslag, vælg ét, og fortæl det til ende. Slut med den sætning, alle eventyr kan slutte med.",
+     "script": {
+      "say": "»I dag tegner I noget, I ikke må se på imens. Så husk godt!«",
+      "first": "Se på billedet i et halvt minut. Hvor mange dele er der? Fold papiret, som der står på arket, og tegn. Kig først, når I er færdige.",
+      "stuck": "Lad eleven kigge én gang til og sige tre ting højt om billedet, før tegningen fortsætter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-20",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-20",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 20",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 20",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 20: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:parts-of-speech",
+     "type": "G3-743",
+     "title": "Jagt på ordklasser i en tekst",
+     "instruction": "Streg ordene i tre farver, og sortér dem.",
+     "core": "ordklasser-g3743-5",
+     "spare": true,
+     "together": "Fablens dyr: Hvordan er ræven i fabler? Og løven, og musen? Skriv et ord til hver. Vælg to af dyrene, og lad to elever tale sammen som dem om et stykke ost. Hvad kunne man lære af historien?",
+     "script": {
+      "say": "»Navneord, udsagnsord, tillægsord: Hvert ord i sætningen har et arbejde.«",
+      "first": "Skriv »Den gamle hund snorker.« på tavlen. Hvad er tingen? Hvad gør den? Hvordan er den? Læs så teksten på arket højt, og find ét ord af hver slags, før eleverne arbejder videre.",
+      "stuck": "Prøv med »en« eller »et« foran, med »jeg« foran og med »meget« foran. Det, der lyder rigtigt, viser ordklassen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:spell-common-words",
+     "type": "G3-770",
+     "title": "Ord, mange staver forkert",
+     "instruction": "Skriv det ord, der mangler i sætningen.",
+     "core": "staveregler-g3770-3",
+     "hard": "staveregler-svaer-g3770-12",
+     "easy": "staveregler-let-g3770-7",
+     "script": {
+      "say": "»Der er ord, vi skriver hver dag, som ikke staves, som de lyder. Dem lærer vi med øjnene.«",
+      "first": "Skriv »tusind« på tavlen. Se på det, luk øjnene, stav det, og se efter. Hvilken del er svær? Læs så ordene på arket i kor, og tag den første opgave sammen.",
+      "stuck": "Lad eleven sætte en prik over det bogstav, der driller, og skrive hele ordet uden at kigge."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:kinds-of-traditional-tales",
+     "type": "G3-979",
+     "title": "Eventyr, fabel eller sagn?",
+     "instruction": "Læs en fabel og et sagn, og find forskellen.",
+     "core": "laeseforstaaelse-g3979-3",
+     "pause": "Lad, som om du ror en båd over en sø. Så blæser det op, og til sidst er vandet blankt.",
+     "hard": "laeseforstaaelse-svaer-g3979-12",
+     "easy": "laeseforstaaelse-let-g3979-7",
+     "script": {
+      "say": "»En fabel, et sagn og et eventyr er alle sammen gamle fortællinger. Men de vil ikke det samme.«",
+      "first": "Skriv på tavlen: fabel = dyr og noget at lære, sagn = hører til et bestemt sted. Læs den første tekst på arket. Hvem er med? Er der et stednavn? Så ved I, hvad det er.",
+      "stuck": "Led efter to ting: et dyr, der taler eller tænker, og et navn på et sted. Det ene er spor efter en fabel, det andet efter et sagn."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-300",
+     "title": "Skriv til billedet med dine egne ord",
+     "instruction": "Der er ingen sætningsstartere. Skriv din egen historie.",
+     "core": "skriv-til-billedet-legetoj-sh-2-g2300-4",
+     "spare": true,
+     "together": "Læs en fabel højt uden den sidste linje. Hvad vil den lære os? Skriv elevernes forslag på tavlen. Læs så slutningen. Er der et af klassens forslag, der passer lige så godt eller bedre?",
+     "script": {
+      "say": "»Bag hvert billede er der en historie. I dag er det jer, der finder den.«",
+      "first": "Se på billedet, og spørg: »Hvem kunne komme forbi her, og hvad sker der så?« Hør tre idéer. Læs ordbanken i kor, og lad eleverne skrive deres egen historie.",
+      "stuck": "Lad eleven fortælle dig den første sætning. Skriv det første ord, så er eleven i gang. Stavningen kan vente til bagefter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-21",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-21",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 21",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 21",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 21: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:e-or-ae",
+     "type": "G3-153",
+     "title": "E eller æ? Spørg ordets familie",
+     "instruction": "Skriv hele ordet, og find det ord, der hjælper.",
+     "core": "staveregler-g3153-4",
+     "spare": true,
+     "together": "Gudernes ting: Fortæl, at Thors hammer altid kom tilbage, når han kastede den. Eleverne finder på en ting med sin egen kraft, et navn til den og én ulempe. Hør seks. Hvilken ulempe ville give den bedste historie?",
+     "script": {
+      "say": "»Skal der stå e eller æ? Ordets familie kan røbe det.«",
+      "first": "Skriv »t_nder« på tavlen. Hvad hedder én? En tand, med a. Så er det æ. Skriv også »v_nte«: Der er intet ord med a i familien, så det er e. Tag det første på arket på samme måde.",
+      "stuck": "Spørg: »Kender du et ord i familien med a eller å?« Find det, og skriv det ved siden af."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:sin-or-hans",
+     "type": "G3-001",
+     "title": "Sin, hans eller hendes?",
+     "instruction": "Skriv det ord, der viser, hvem der ejer tingen.",
+     "core": "personlige-stedord-g3001-3",
+     "hard": "personlige-stedord-svaer-g3001-12",
+     "easy": "personlige-stedord-let-g3001-7",
+     "script": {
+      "say": "»Karl tager sin hat. Eller tager han hans hat? Hvis er den så?«",
+      "first": "Spil det: Tag din egen blyant, og sig: »Læreren tager sin blyant.« Tag en elevs, hvis du må: »Læreren tager hans« eller »hendes blyant«. Hvad er forskellen? Tag så den første opgave sammen.",
+      "stuck": "Find den, der gør noget i sætningen, og spørg: »Er det den samme, der ejer tingen?« Ja betyder sin, sit eller sine."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:norse-myths",
+     "type": "G3-754",
+     "title": "Nordiske guder",
+     "instruction": "Læs myten, kend guderne, og fortæl den selv.",
+     "core": "laeseforstaaelse-g3754-3",
+     "pause": "Kig på noget langt væk ud ad vinduet, og tæl til femten. Rul så med hovedet, blødt til begge sider.",
+     "hard": "laeseforstaaelse-svaer-g3754-12",
+     "easy": "laeseforstaaelse-let-g3754-7",
+     "script": {
+      "say": "»Vikingerne fortalte om guder, der både var stærke, kloge og ret så dumme. Her er en af historierne.«",
+      "first": "Skriv de navne op, der er på arket, og sig dem sammen. Læs myten højt som en spændende historie. Tal om, hvem der gør hvad, før eleverne går i gang med opgaverne.",
+      "stuck": "Lad eleven tegne en lille figur for hver person og skrive navnet ved. Så er det lettere at holde styr på dem."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410",
+     "title": "Læs og farvelæg: hulter til bulter",
+     "instruction": "Læs hver sætning. Find billederne i det store felt, og farvelæg præcis det, sætningen siger.",
+     "core": "laes-og-farvelaeg-mobler-sh-g1410-4",
+     "spare": true,
+     "together": "Fortæl i mørke: Sluk lyset, og fortæl med rolig stemme en myte eller et sagn, du kender, eller læs et fra en bog. Stop to gange, og spørg: »Hvad ser I?« Tænd igen, og hør tre billeder fra dem, der har lyst.",
+     "script": {
+      "say": "»Alt ligger hulter til bulter. Find det, sætningen beder om, og farv kun det.«",
+      "first": "Læs den første sætning i kor, og peg på de rigtige billeder, før nogen farver.",
+      "stuck": "Lad eleven lede efter én slags ting ad gangen og sætte en prik ved hver."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-22",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-22",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 22",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 22",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 22: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:noun-four-forms",
+     "type": "G3-151",
+     "title": "Navneordets fire former",
+     "instruction": "Skriv navneordet i alle fire former.",
+     "core": "ental-og-flertal-g3151-5",
+     "spare": true,
+     "together": "Nogen eller nogle? Skriv de to ord på hver sin side af tavlen. Sig sætninger med et hul: »Er der … hjemme?« »Der ligger … nødder.« Alle peger. Den, der har lyst, siger en ny sætning med hul til de andre.",
+     "script": {
+      "say": "»Et navneord har fire slags tøj. I dag skifter vi på dem.«",
+      "first": "Skriv »en bil, bilen, biler, bilerne« på tavlen. Hvor mange er der hver gang, og er det nogle bestemte? Tag så »kat« på samme måde, og hør, hvad der sker med t. Find den første form på arket sammen.",
+      "stuck": "Lad eleven sige: »Der er én … Den der … Der er to … Alle de …« Så kommer formerne i rækkefølge."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:nogen-or-nogle",
+     "type": "G3-247",
+     "title": "Nogen eller nogle?",
+     "instruction": "Skriv det rigtige ord, og find det, der hjælper dig.",
+     "core": "staveregler-g3247-3",
+     "pause": "Giv dig selv et klem, så langt armene kan nå. Skift, så den anden arm er øverst. Slip, og ryst hænderne.",
+     "hard": "staveregler-svaer-g3247-12",
+     "easy": "staveregler-let-g3247-7",
+     "script": {
+      "say": "»Nogen og nogle lyder ens, men de betyder ikke det samme. I dag finder vi forskellen.«",
+      "first": "Skriv »Der ligger nogle sko i gangen« og »Er der nogen, der har en lineal?« på tavlen. »Nogle« er flere, man kunne tælle. »Nogen« bruger vi i spørgsmål og sammen med »ikke«. Tag så den første sætning på arket.",
+      "stuck": "Skift ordet ud med »et par«. Lyder sætningen rigtig, skal der stå »nogle«."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:context-clues",
+     "type": "G3-973",
+     "title": "Ukendte ord: led efter spor i teksten",
+     "instruction": "Skriv, hvad ordet betyder, og hvad der hjalp dig.",
+     "core": "laeseforstaaelse-g3973-4",
+     "hard": "laeseforstaaelse-svaer-g3973-13",
+     "easy": "laeseforstaaelse-let-g3973-8",
+     "script": {
+      "say": "»Ukendte ord er ikke farlige. Resten af teksten har spor, og dem skal I finde i dag.«",
+      "first": "Skriv på tavlen: »Muren var så skrøbelig, at den faldt, da katten sprang op på den.« Hvad betyder »skrøbelig«? Sæt streg under det, der hjælper. Gør så det samme med det første ord på arket.",
+      "stuck": "Lad eleven læse sætningen med »noget« i stedet for ordet. Hvad kunne der stå? Prøv svaret i sætningen bagefter."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:drawing",
+     "type": "G2-390",
+     "title": "Tegn en bjørn, og skriv om den",
+     "instruction": "Tegn bjørnen med trinnene, og skriv så tre sætninger om din bjørn på linjerne; begynd med de ord, der allerede står der.",
+     "core": "tegn-trin-for-trin-g2390",
+     "spare": true,
+     "together": "Sætningsbyggerne: Hver gruppe får fem ord fra tavlen og skal bruge dem alle i én sætning, der giver mening. Læs sætningerne højt. Klassen siger, hvilket ord der var sværest at få med, og hvordan det lykkedes.",
+     "script": {
+      "say": "»Først tegner I, trin for trin. Bagefter fortæller I om tegningen med ord.«",
+      "first": "Se på trinnene sammen. Tegn det første på tavlen, mens eleverne tegner med. Giv dem to minutter til sidst til at skrive.",
+      "stuck": "Tegn kun det nye, der er kommet på i hvert trin. En tegning, der bliver anderledes, er også god."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-23",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-23",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 23",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 23",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 23: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:spell-common-words",
+     "type": "G3-770",
+     "title": "Ord, mange staver forkert",
+     "instruction": "Skriv det ord, der mangler i sætningen.",
+     "core": "staveregler-g3770-4",
+     "spare": true,
+     "together": "Gør det, og sig det: Læg en bog på bordet, stil en flaske, sæt dig. Eleverne siger, hvad du gør, og så, hvordan tingene er nu: »Du lægger bogen. Bogen ligger.« Så gør en elev noget, og klassen siger det.",
+     "script": {
+      "say": "»Der er ord, vi skriver hver dag, som ikke staves, som de lyder. Dem lærer vi med øjnene.«",
+      "first": "Skriv »tusind« på tavlen. Se på det, luk øjnene, stav det, og se efter. Hvilken del er svær? Læs så ordene på arket i kor, og tag den første opgave sammen.",
+      "stuck": "Lad eleven sætte en prik over det bogstav, der driller, og skrive hele ordet uden at kigge."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:ligge-or-laegge",
+     "type": "G3-248",
+     "title": "Ligge eller lægge, sidde eller sætte?",
+     "instruction": "Skriv det rigtige af de fire ord.",
+     "core": "udsagnsord-nutid-og-datid-g3248-3",
+     "hard": "udsagnsord-nutid-og-datid-svaer-g3248-12",
+     "easy": "udsagnsord-nutid-og-datid-let-g3248-7",
+     "script": {
+      "say": "»Ligger bogen, eller lægger bogen? Det kommer an på, om nogen gør noget ved den.«",
+      "first": "Læg en bog på bordet, og sig: »Jeg lægger bogen. Nu ligger den.« Sæt så en stol frem: »Jeg sætter stolen.« Sæt dig: »Jeg sidder.« Eleverne siger efter. Tag den første opgave sammen.",
+      "stuck": "Spørg: »Flytter nogen på noget?« Så er det »lægger« eller »sætter«. Er alt i ro, er det »ligger« eller »sidder«."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:tales-from-around-the-world",
+     "type": "G3-752",
+     "title": "Eventyr fra forskellige lande",
+     "instruction": "Læs to eventyr, og sammenlign dem.",
+     "core": "laeseforstaaelse-g3752-3",
+     "pause": "Gå rundt om din egen stol den ene vej, og så den anden. Skub stolen ind og ud uden en lyd.",
+     "hard": "laeseforstaaelse-svaer-g3752-12",
+     "easy": "laeseforstaaelse-let-g3752-7",
+     "script": {
+      "say": "»Mennesker fortæller eventyr i alle lande, og tit handler de om det samme.«",
+      "first": "Find de lande, der er nævnt på arket, på et kort eller en globus. Læs det første eventyr højt, og lad en elev genfortælle det på tre sætninger. Så svarer eleverne på spørgsmålene.",
+      "stuck": "Læs slutningen en gang til. »Hvem klarede sig bedst, og hvorfor?« Det fører tit til svaret."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-299",
+     "title": "Skriv til billedet med sætningsstartere",
+     "instruction": "Skriv om billedet. Sætningsstarterne og ordbanken hjælper dig i gang.",
+     "core": "skriv-til-billedet-hospital-g2299-3",
+     "spare": true,
+     "together": "Stole og svar: Stil spørgsmål om dagens arbejde. Eleverne svarer med hele kroppen: op at stå for ja, sidde for nej, hånden på bordet for »det kommer an på«. Hør altid én, der valgte det sidste.",
+     "script": {
+      "say": "»Billedet er fuldt af ting. Vælg det, I synes er mest spændende, og skriv om det.«",
+      "first": "Se på billedet sammen, og læs ordene i ordbanken. Lad to og to sige en sætning til hinanden med den første begyndelse. Så skriver alle.",
+      "stuck": "Lad eleven pege på én ting og sige: »Den er …« Det, eleven lige sagde, kan skrives ned. To gode sætninger er bedre end mange halve."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-24",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-24",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 24",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 24",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 24: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "title": "Synonymer: forbind ordparrene",
+     "instruction": "Tegn en streg fra hvert ord til venstre til det ord til højre, der betyder det samme.",
+     "core": "synonymer-g2373-4",
+     "spare": true,
+     "together": "Hvor står det? Læs en side af en fagbog højt to gange. Sig så noget, der enten står der eller ikke gør: Eleverne svarer »Det stod der« eller »Det fandt du på«. Læs stedet op, hver gang I er uenige.",
+     "script": {
+      "say": "»Hvert ord har en makker, der betyder det samme. Find makkeren på den anden side.«",
+      "first": "Læs begge rækker højt. Tag det første par sammen, og træk stregen. Så finder eleverne de par, de er sikre på, og gemmer de svære til sidst.",
+      "stuck": "Kender eleven ikke ordet, så brug det i en sætning. Når de lette par er fundet, er der færre at vælge mellem."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:answer-with-evidence",
+     "type": "G3-760",
+     "title": "Læs og forstå en fagtekst",
+     "instruction": "Find svarene på hele siden, og skriv dem.",
+     "core": "laeseforstaaelse-g3760-4",
+     "pause": "Rejs jer. Stræk jer efter noget på den øverste hylde, først med den ene arm og så med den anden. Fire gange.",
+     "hard": "laeseforstaaelse-svaer-g3760-13",
+     "easy": "laeseforstaaelse-let-g3760-8",
+     "script": {
+      "say": "»Læs det hele, også de små tekster ved siden af. Svaret kan gemme sig alle steder.«",
+      "first": "Lad eleverne pege: Hvor er teksten? Hvor er faktaboksen? Hvor er billedteksten? Læs overskrifterne i kor. Tag det første spørgsmål sammen, og sig, hvor på siden beviset står.",
+      "stuck": "Find det vigtigste ord i spørgsmålet, og led efter netop det ord eller noget, der ligner, på siden."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:ending-ende-or-ene",
+     "type": "G3-249",
+     "title": "Ender ordet på ‑ende eller ‑ene?",
+     "instruction": "Skriv hele ordet med den rigtige endelse.",
+     "core": "staveregler-g3249-3",
+     "hard": "staveregler-svaer-g3249-12",
+     "easy": "staveregler-let-g3249-7",
+     "script": {
+      "say": "»To slutninger lyder næsten ens. Den ene fortæller om flere ting, den anden om noget, der er i gang.«",
+      "first": "Skriv »telte« og »brum« på tavlen. »Alle de telte: teltene.« »En bi, der brummer: en brummende bi.« Prøv med »alle de« foran ordet. Tag så det første ord på arket sammen.",
+      "stuck": "Sig »alle de …« foran. Kan man det, er slutningen -ene. Er det noget, nogen gør, er den -ende."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-411",
+     "title": "Læs og farvelæg: kun så mange",
+     "instruction": "Der er flere billeder, end sætningen beder om. Læs tallet, og farvelæg kun så mange.",
+     "core": "laes-og-farvelaeg-vaerktoj-sh-g1411-4",
+     "spare": true,
+     "together": "Læs to sider i en fagbog, og stop efter hvert afsnit. Sidemændene siger afsnittet til hinanden med én sætning. Bliver den for lang, så prøv igen. Hvad er det vigtigste i det hele?",
+     "script": {
+      "say": "»Pas på! Der er flere billeder, end I skal bruge. Tallet bestemmer.«",
+      "first": "Læs den første sætning, og find tallet. Tæl højt sammen, mens I peger, og stop i tide.",
+      "stuck": "Lad eleven skrive tallet ved siden af og sætte et lille mærke, hver gang et billede er farvet."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-25",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-25",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 25",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 25",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 25: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:double-consonant-before-ending",
+     "type": "G3-154",
+     "title": "Når den dobbelte konsonant forsvinder",
+     "instruction": "Skriv ordet i den form, der passer i sætningen.",
+     "core": "staveregler-g3154-5",
+     "spare": true,
+     "together": "Indholdet afslører: Læs kun kapitlernes navne fra en fagbog. Hvad handler bogen om? Hvilket kapitel ville I begynde med, hvis I skulle vide noget om føde, farer eller unger? Slå op, og se, om I fik ret.",
+     "script": {
+      "say": "»Nogle ord har to ens bogstaver, som bliver til ét, når ordet får en ny slutning.«",
+      "first": "Skriv »gammel« på tavlen og under det »gamle«. Hvad forsvandt? Når der kommer en konsonant mere lige efter, ryger den ene. Prøv også »skummel – skumle«. Tag så den første opgave sammen.",
+      "stuck": "Lad eleven tælle konsonanterne i midten af ordet. Er der tre i træk, og er to af dem ens, skal den ene væk."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:who-wrote-it-and-why",
+     "type": "G3-763",
+     "title": "Hvem har skrevet teksten, og hvorfor?",
+     "instruction": "Læs to tekster, og find afsender og modtager.",
+     "core": "laeseforstaaelse-g3763-3",
+     "pause": "Lad, som om du klatrer op ad et tov. Ti tag op, og så langsomt ned igen.",
+     "hard": "laeseforstaaelse-svaer-g3763-12",
+     "easy": "laeseforstaaelse-let-g3763-7",
+     "script": {
+      "say": "»Alle tekster vil noget. Nogle vil fortælle, nogle vil more os, og nogle vil have os til at gøre noget.«",
+      "first": "Skriv informere, underholde og overtale på tavlen, og giv et eksempel på hver: en køreplan, en vits og en reklame. Læs den første tekst på arket. »Hvad vil den med os?«",
+      "stuck": "Spørg: »Hvad gør du, når du har læst den? Griner du, ved du noget nyt, eller får du lyst til noget?«"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:da-or-naar",
+     "type": "G3-155",
+     "title": "Da eller når?",
+     "instruction": "Skriv det ord for tiden, der passer.",
+     "core": "indsaet-det-rigtige-ord-g3155-3",
+     "hard": "indsaet-det-rigtige-ord-svaer-g3155-12",
+     "easy": "indsaet-det-rigtige-ord-let-g3155-7",
+     "script": {
+      "say": "»Da skete det. Når sker det? To små ord, og kun det ene passer.«",
+      "first": "Skriv »Da jeg kom i dag, var døren låst« og »Når det ringer, går vi ud« på tavlen. Hvilken skete én gang? Hvilken sker hver gang? Tag så den første opgave på arket sammen.",
+      "stuck": "Spørg: »Skete det kun én gang?« Så er det »da«. Sker det igen og igen eller først senere, er det »når«."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278",
+     "title": "Skriv til billedet",
+     "instruction": "Se godt på billedet. Brug ordbanken, og skriv, hvad du ser, og hvad der sker.",
+     "core": "skriv-til-billedet-i-supermarkedet-g2278-101",
+     "spare": true,
+     "together": "Kortet i hovedet: Eleverne lukker øjnene. Beskriv en vej gennem skolen: »Ud ad døren, til højre, ned ad ni trin.« Hvor er vi? Så beskriver en elev en ny vej, og de andre går med i tankerne.",
+     "script": {
+      "say": "»Et billede kan fortælle en hel historie. I bestemmer hvilken.«",
+      "first": "Lad eleverne se stille på billedet i et halvt minut. Hvad er der på det, og hvad er der lige sket? Læs ordene i ordbanken i kor, og sig den første sætning sammen, før de skriver.",
+      "stuck": "Peg på én ting på billedet, og spørg: »Hvad laver den?« Skriv det første ord, og lad eleven gøre sætningen færdig."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-26",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-26",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 26",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 26",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 26: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:nogen-or-nogle",
+     "type": "G3-247",
+     "title": "Nogen eller nogle?",
+     "instruction": "Skriv det rigtige ord, og find det, der hjælper dig.",
+     "core": "staveregler-g3247-4",
+     "spare": true,
+     "together": "Reklame eller råd? Sig tre sætninger om en cykelhjelm: en fra en reklame, en fra en lærebog og en fra en historie. Hvem taler hvornår? Lad så eleverne lave tre sætninger om en banan på samme måde, to og to.",
+     "script": {
+      "say": "»Nogen og nogle lyder ens, men de betyder ikke det samme. I dag finder vi forskellen.«",
+      "first": "Skriv »Der ligger nogle sko i gangen« og »Er der nogen, der har en lineal?« på tavlen. »Nogle« er flere, man kunne tælle. »Nogen« bruger vi i spørgsmål og sammen med »ikke«. Tag så den første sætning på arket.",
+      "stuck": "Skift ordet ud med »et par«. Lyder sætningen rigtig, skal der stå »nogle«."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:commas-in-lists",
+     "type": "G3-768",
+     "title": "Komma, når vi remser op",
+     "instruction": "Skriv en sætning, hvor du remser op.",
+     "core": "stort-bogstav-og-punktum-g3768-4",
+     "hard": "stort-bogstav-og-punktum-svaer-g3768-13",
+     "easy": "stort-bogstav-og-punktum-let-g3768-8",
+     "script": {
+      "say": "»Når vi nævner flere ting, skal de holdes adskilt. Det sørger kommaet for.«",
+      "first": "Skriv »Jeg har en saks en lineal og en blyant« på tavlen, og læs det i ét stræk. Hvor mangler der noget? Der er komma mellem tingene, men ikke foran det sidste »og«. Tag den første på arket.",
+      "stuck": "Lad eleven tælle tingene på fingrene og sætte et komma i hvert mellemrum, hvor der ikke står »og« eller »eller«."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:maps-diagrams-photos",
+     "type": "G3-765",
+     "title": "Tabeller og diagrammer i fagtekster",
+     "instruction": "Læs diagrammet, og skriv svarene.",
+     "core": "laeseforstaaelse-g3765-3",
+     "pause": "Gå på stedet, og sig ugens dage. Løft knæene højt ved lørdag og søndag.",
+     "hard": "laeseforstaaelse-svaer-g3765-12",
+     "easy": "laeseforstaaelse-let-g3765-7",
+     "script": {
+      "say": "»Tal kan fortælle en historie, når man ved, hvordan man læser dem.«",
+      "first": "Læs overskriften sammen, og find ud af, hvad tallene måler: grader, timer eller noget helt andet. Peg på én række eller én søjle, og sig den som en hel sætning. Tag så det første spørgsmål.",
+      "stuck": "Lad eleven lægge en lineal under rækken eller ved toppen af søjlen, så blikket ikke hopper."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "title": "Læs og farvelæg: to sætninger",
+     "instruction": "Hvert felt har to sætninger. Læs dem begge. Farvelæg præcis de billeder, hver sætning siger.",
+     "core": "laes-og-farvelaeg-uddannelse-sh-g1409-5",
+     "spare": true,
+     "together": "Læs en opskrift eller en brugsanvisning, som om den var et uhyggeligt eventyr. Læs den så, som om den var en sportskamp. Lad eleverne vælge den tredje måde. Hvad er det, der laver stemningen: ordene eller stemmen?",
+     "script": {
+      "say": "»Der er to sætninger i hvert felt. Læs begge, før I tager en farve.«",
+      "first": "Læs den første sætning sammen: Hvor mange, hvad og hvilken farve? Farv det, og læs så den næste.",
+      "stuck": "Lad eleven sætte en lille prik ved de billeder, der skal farves, og tælle prikkerne."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-27",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-27",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 27",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 27",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 27: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:ligge-or-laegge",
+     "type": "G3-248",
+     "title": "Ligge eller lægge, sidde eller sætte?",
+     "instruction": "Skriv det rigtige af de fire ord.",
+     "core": "udsagnsord-nutid-og-datid-g3248-4",
+     "spare": true,
+     "together": "Kommaet hopper: Fem elever holder hver sin seddel: »æbler«, »pærer«, »ost«, »og« og »,«. Kommaet stiller sig, hvor det skal stå. Læs højt. Byt om på maden, og find ud af, om kommaet skal flytte sig.",
+     "script": {
+      "say": "»Ligger bogen, eller lægger bogen? Det kommer an på, om nogen gør noget ved den.«",
+      "first": "Læg en bog på bordet, og sig: »Jeg lægger bogen. Nu ligger den.« Sæt så en stol frem: »Jeg sætter stolen.« Sæt dig: »Jeg sidder.« Eleverne siger efter. Tag den første opgave sammen.",
+      "stuck": "Spørg: »Flytter nogen på noget?« Så er det »lægger« eller »sætter«. Er alt i ro, er det »ligger« eller »sidder«."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:predicate",
+     "type": "G3-660",
+     "title": "Bolle: find udsagnsleddet",
+     "instruction": "Skriv udsagnsleddet, og byt det ud.",
+     "core": "byg-saetninger-g3660-3",
+     "hard": "byg-saetninger-svaer-g3660-12",
+     "easy": "byg-saetninger-let-g3660-7",
+     "script": {
+      "say": "»I hver sætning er der noget, der sker. Det led finder vi i dag.«",
+      "first": "Skriv »Katten drikker mælk« på tavlen. Sig sætningen i går: »Katten drak mælk.« Hvilket ord skiftede? Det er udsagnsleddet, og det får en bolle. Find det i den første sætning på arket sammen.",
+      "stuck": "Lad eleven flytte sætningen fra nu til i går. Det ord, der bliver anderledes, er det, eleven leder efter."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:text-features-search-tools",
+     "type": "G3-761",
+     "title": "Indholdsfortegnelse og stikordsregister",
+     "instruction": "Find ordene i registeret, og sæt nye ord ind.",
+     "core": "laeseforstaaelse-g3761-3",
+     "pause": "Tegn en stor cirkel i luften med den ene hånd og en firkant med den anden. Byt.",
+     "hard": "laeseforstaaelse-svaer-g3761-12",
+     "easy": "laeseforstaaelse-let-g3761-7",
+     "script": {
+      "say": "»Ingen læser en fagbog fra ende til anden for at finde ét svar. Man slår op.«",
+      "first": "Tag en fagbog fra klassen, og vis indholdet forrest og stikordsregisteret bagest. Slå ét ord op sammen. Se så på arket: Hvilken slags liste er det? Tag det første spørgsmål i fællesskab.",
+      "stuck": "Lad eleven køre fingeren ned ad listen, til ordet er der, og så læse tallet ud for det."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:poem-parts",
+     "type": "G2-674",
+     "title": "Vers, linje og rim",
+     "instruction": "Find de ord, der rimer to og to.",
+     "core": "rimord-g2674-5",
+     "spare": true,
+     "together": "Punktumløbet: Fire elever læser hver én sætning fra den samme side og giver læsningen videre, når de når til punktummet. Så fire nye. Hør efter, om det lyder som én læser. Prøv siden igen, og gør det blødere.",
+     "script": {
+      "say": "»Et digt har linjer og vers, og somme tider rimer det. Vi læser det først, bare fordi det lyder godt.«",
+      "first": "Læs digtet højt to gange, anden gang med hele klassen. Peg på en linje og på et vers, og vis luften imellem. Tag så den første opgave sammen.",
+      "stuck": "Læs to linjer højt, og hold lidt på det sidste ord i hver. Lyder de ens til sidst? Så rimer de."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-28",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-28",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 28",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 28",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 28: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:ending-ende-or-ene",
+     "type": "G3-249",
+     "title": "Ender ordet på ‑ende eller ‑ene?",
+     "instruction": "Skriv hele ordet med den rigtige endelse.",
+     "core": "staveregler-g3249-4",
+     "spare": true,
+     "together": "Bytte plads: Skriv »Fuglen synger om morgenen.« på tavlen. Hvilke ord kan stå først? Prøv hver mulighed højt. Hvad sker der med »fuglen«? Prøv det samme med en sætning, som en elev finder på.",
+     "script": {
+      "say": "»To slutninger lyder næsten ens. Den ene fortæller om flere ting, den anden om noget, der er i gang.«",
+      "first": "Skriv »telte« og »brum« på tavlen. »Alle de telte: teltene.« »En bi, der brummer: en brummende bi.« Prøv med »alle de« foran ordet. Tag så det første ord på arket sammen.",
+      "stuck": "Sig »alle de …« foran. Kan man det, er slutningen -ene. Er det noget, nogen gør, er den -ende."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:poem-rhyme-simile-repetition",
+     "type": "G3-755",
+     "title": "Digte: rim, rytme og sproglige billeder",
+     "instruction": "Læs digtet, og forklar det sproglige billede.",
+     "core": "rimord-g3755-3",
+     "pause": "Stå, som om stolen var der, men uden at sidde på den. Tæl til ti, og ryst så benene.",
+     "hard": "rimord-svaer-g3755-12",
+     "easy": "rimord-let-g3755-7",
+     "script": {
+      "say": "»Et digt skal høres. Vi læser det højt først og undersøger det bagefter.«",
+      "first": "Læs digtet to gange: først du, så hele klassen. Hvilke billeder kom der i hovedet? Find et sted, hvor noget bliver sammenlignet med noget andet. Så arbejder eleverne videre selv.",
+      "stuck": "Læs to linjer højt, og hold lidt på det sidste ord. Lyder de ens? Er der noget, der »er« noget, det ikke kan være, så er det et sprogligt billede."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:subject",
+     "type": "G3-661",
+     "title": "Kryds: find grundleddet",
+     "instruction": "Skriv hele grundleddet, også når det er langt.",
+     "core": "byg-saetninger-g3661-3",
+     "hard": "byg-saetninger-svaer-g3661-12",
+     "easy": "byg-saetninger-let-g3661-7",
+     "script": {
+      "say": "»Hvem gør det? Når I kan svare på det, har I fundet grundleddet.«",
+      "first": "Skriv »Under bordet sover en kat« på tavlen. Spørg: »Hvem eller hvad sover?« En kat! Den står ikke først, men den er grundled alligevel. Tag så den første sætning på arket.",
+      "stuck": "Find udsagnsleddet først. Sæt »hvem« eller »hvad« foran det, og lad eleven svare med ord fra sætningen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:joining-words",
+     "type": "G3-971",
+     "title": "Fordi, men, derfor: bind sætningerne sammen",
+     "instruction": "Skriv sætningerne sammen, og flyt om på ordene.",
+     "core": "ordklasser-g3971-3",
+     "spare": true,
+     "together": "Læs et eventyr, og lad klassen finde ud af, hvem der er grundled i hele historien: Hvem gør mest? Tæl på fingrene, hver gang en af personerne gør noget. Er det den samme, historien handler om?",
+     "script": {
+      "say": "»Fordi, derfor, men: Små ord fortæller, hvordan to ting hænger sammen.«",
+      "first": "Skriv »Det regnede« og »Vi blev inde« på tavlen. Bind dem sammen med »fordi« og så med »derfor«. Hvad sker der med rækkefølgen? Tag den første opgave på arket i fællesskab.",
+      "stuck": "Lad eleven sige begge sætninger højt og finde ud af, hvilken der er grunden. Den står efter »fordi«."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-29",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-29",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 29",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 29",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 29: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:adjective-suffixes-ig-lich",
+     "type": "G3-984",
+     "title": "Tillægsord på ‑ig og ‑lig",
+     "instruction": "Lav tillægsord, der passer i sætningerne.",
+     "core": "forstavelser-endelser-og-rodord-g3984-5",
+     "spare": true,
+     "together": "Rytmen i digtet: Klap en rytme, og sig en linje til den: »Regnen trommer på et tag.« Klassen gentager. Hver gruppe finder på én linje mere, der passer til rytmen. Læg linjerne sammen til et vers, og sig det to gange.",
+     "script": {
+      "say": "»Det sidste g i mange ord kan ingen høre. Det skal med alligevel.«",
+      "first": "Skriv »gift« på tavlen, og sæt »ig« på: »giftig«. Lad alle sige det. Hvor blev g af? Gør det samme med »ven« og »lig«. Tag så det første ord på arket.",
+      "stuck": "Find det korte ord inde i det lange. Så er det kun slutningen, der skal på plads."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:chapters-scenes-stanzas",
+     "type": "G3-684",
+     "title": "Historie, digt eller skuespil?",
+     "instruction": "Sæt ordene ved den slags tekst, de hører til.",
+     "core": "laeseforstaaelse-g3684-3",
+     "pause": "Vær en vaskemaskine: Drej kroppen fra side til side, først langsomt, så hurtigt, og så er den færdig.",
+     "hard": "laeseforstaaelse-svaer-g3684-12",
+     "easy": "laeseforstaaelse-let-g3684-7",
+     "script": {
+      "say": "»Man kan se, hvad en tekst er, før man har læst et eneste ord. Se på formen!«",
+      "first": "Hold arket op på afstand. Er der korte linjer? Står der navne med store bogstaver? Læs teksterne højt, og lad to elever, der har lyst, læse replikkerne. Tag så den første opgave sammen.",
+      "stuck": "Led efter tre spor: korte linjer, navne foran det, der bliver sagt, eller sætninger, der fylder hele linjen."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:comma-before-men",
+     "type": "G3-156",
+     "title": "Komma foran men, for og så",
+     "instruction": "Skriv de to sætninger sammen med komma.",
+     "core": "stort-bogstav-og-punktum-g3156-3",
+     "hard": "stort-bogstav-og-punktum-svaer-g3156-12",
+     "easy": "stort-bogstav-og-punktum-let-g3156-7",
+     "script": {
+      "say": "»Men, for og så binder to sætninger sammen, og de har et komma med.«",
+      "first": "Skriv »Solen skinnede« og »Vi frøs« på tavlen. Hvilket lille ord passer imellem? Skriv det med komma foran. Prøv også med »for« og »så«. Tag så den første opgave på arket sammen.",
+      "stuck": "Læs begge sætninger højt med »men«, »for« og »så« imellem. Kun ét af dem giver god mening."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:predicate",
+     "type": "G3-660",
+     "title": "Bolle: find udsagnsleddet",
+     "instruction": "Skriv udsagnsleddet, og byt det ud.",
+     "core": "byg-saetninger-g3660-4",
+     "spare": true,
+     "together": "Digt på gulvet: Alle skriver ét ord, de godt kan lide lyden af, på en seddel. Læg sedlerne på gulvet, og flyt rundt på dem, til de bliver til et digt. Læs det højt. Er der et sted, hvor der mangler et ord?",
+     "script": {
+      "say": "»I hver sætning er der noget, der sker. Det led finder vi i dag.«",
+      "first": "Skriv »Katten drikker mælk« på tavlen. Sig sætningen i går: »Katten drak mælk.« Hvilket ord skiftede? Det er udsagnsleddet, og det får en bolle. Find det i den første sætning på arket sammen.",
+      "stuck": "Lad eleven flytte sætningen fra nu til i går. Det ord, der bliver anderledes, er det, eleven leder efter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-30",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 30",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 30",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 30: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-264",
+     "title": "Alfabetisk rækkefølge: samme første bogstav",
+     "instruction": "Nogle ord begynder med det samme bogstav. Se på det andet bogstav, og nummerér ordene i alfabetisk rækkefølge.",
+     "core": "alfabetisk-raekkefoelge-hjem-sh-g1264-4",
+     "spare": true,
+     "together": "Som en …: Sig: »Stille som …« Eleverne gør den færdig på nye måder. »Mus« er brugt; hvad med »stille som en trappe om natten«? Tag også »gammel som …« og »hurtig som …«. Skriv den bedste til hver på tavlen.",
+     "script": {
+      "say": "»Alfabetet har en fast rækkefølge. Kan I få ordene til at følge den?«",
+      "first": "Sig alfabetet i kor, og stop ved ø: Hvad kommer efter? Læs så ordene på arket, og find det første sammen.",
+      "stuck": "Lad eleven finde det første bogstav i hvert ord på alfabetet på væggen eller på arket og se, hvad der kommer først."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:wordplay",
+     "type": "G3-157",
+     "title": "Får får får? Bogstavrim, vittigheder og gåder",
+     "instruction": "Find det ord, der betyder to ting i vitsen.",
+     "core": "laeseforstaaelse-g3157-4",
+     "pause": "Klap på knæene, klap i hænderne, knips. Hold den rytme otte gange, og slut helt stille.",
+     "hard": "laeseforstaaelse-svaer-g3157-12",
+     "easy": "laeseforstaaelse-let-g3157-7",
+     "script": {
+      "say": "»Den bedste vits er den, hvor et ord snyder én. Hvilket ord er det?«",
+      "first": "Fortæl: »Hvilket horn kan ingen spille på? Et næsehorns.« Hvad kan »horn« betyde? Tegn begge dele på tavlen. Læs så den første tekst på arket. Hvilket ord snyder os der?",
+      "stuck": "Lad eleven tegne begge betydninger som små streger. Så kan man se, hvad der er sjovt."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:dialogue-and-description",
+     "type": "G3-747",
+     "title": "Replikker: når personerne taler",
+     "instruction": "Skriv det, personen siger, som en replik.",
+     "core": "stort-bogstav-og-punktum-g3747-3",
+     "hard": "stort-bogstav-og-punktum-svaer-g3747-12",
+     "easy": "stort-bogstav-og-punktum-let-g3747-7",
+     "script": {
+      "say": "»Hvem taler? Anførselstegnene viser, præcis hvad der blev sagt.«",
+      "first": "Bed en elev sige noget, og skriv det på tavlen med tegn: »Jeg er klar,« sagde … Hvad blev sagt højt? Kun det står mellem tegnene. Tag så den første opgave på arket sammen.",
+      "stuck": "Lad eleven tegne en taleboble om det, der bliver sagt. Boblens to ender er der, hvor tegnene skal stå."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-251",
+     "title": "Læs og farvelæg: fire sætninger",
+     "instruction": "Læs hver af de fire sætninger, og farvelæg præcis det, der står.",
+     "core": "laes-og-farvelaeg-frugter-sh-g1251-3",
+     "spare": true,
+     "together": "Læs et digt tre gange: hviskende, som en nyhed og til sidst, som digtet selv vil læses. Hvilke ord fik mest plads den sidste gang? Lad to, der har lyst, læse det på hver deres måde.",
+     "script": {
+      "say": "»Fire sætninger og fire farver. Den, der læser godt, farver rigtigt.«",
+      "first": "Find farverne øverst, og læs ordene. Læs så den første sætning sammen, og farv det, der står.",
+      "stuck": "Læs sætningen højt, og lad eleven pege på tallet, på tingen og på farven."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-31",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 31",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 31",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 31: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:capital-or-small-letter",
+     "type": "G3-769",
+     "title": "Stort eller lille begyndelsesbogstav?",
+     "instruction": "Skriv ordene, og kend forskel på I og i.",
+     "core": "stort-bogstav-og-punktum-g3769-3",
+     "spare": true,
+     "together": "Først enig, så uenig: Sig: »Frikvarteret skal ligge om morgenen.« Alle finder én grund for med sidemanden. Så bytter I: nu én grund imod. Hør fire af hver. Var der en grund, ingen havde tænkt på?",
+     "script": {
+      "say": "»Hvem fortjener et stort bogstav midt i en sætning? Ikke alle!«",
+      "first": "Skriv »anna, tirsdag, norge, dansk, maj« på tavlen. Hvilke skal have stort bogstav? Navne på personer, byer og lande; ikke dage, måneder og sprog. Læs så den første opgave på arket sammen.",
+      "stuck": "Spørg: »Er det navnet på en person eller et sted?« Hvis nej, er det lille, når det ikke står først i sætningen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:give-and-follow-directions",
+     "type": "G3-775",
+     "title": "Vejbeskrivelse: giv, og følg den",
+     "instruction": "Skriv vejen, så en fremmed kan finde den.",
+     "core": "kort-og-verdenshjoerner-g3775-3",
+     "pause": "Stil dig på tæer, og bliv stående, mens du puster ud. Kom ned. Gør det fem gange.",
+     "hard": "kort-og-verdenshjoerner-svaer-g3775-12",
+     "easy": "kort-og-verdenshjoerner-let-g3775-7",
+     "script": {
+      "say": "»Kunne en, der aldrig har været her, finde vej med jeres ord? Det er prøven.«",
+      "first": "Lad en elev guide dig fra tavlen til døren med »lige ud«, »højre« og »venstre«. Gå præcis, som der bliver sagt. Se så på opgaven på arket, og sig de to første skridt i fællesskab.",
+      "stuck": "Lad eleven dreje papiret, så næsen peger den vej, man går. Så er højre på kortet også højre hånd."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:joining-words",
+     "type": "G3-971",
+     "title": "Fordi, men, derfor: bind sætningerne sammen",
+     "instruction": "Skriv sætningerne sammen, og flyt om på ordene.",
+     "core": "ordklasser-g3971-4",
+     "hard": "ordklasser-svaer-g3971-12",
+     "easy": "ordklasser-let-g3971-7",
+     "script": {
+      "say": "»Fordi, derfor, men: Små ord fortæller, hvordan to ting hænger sammen.«",
+      "first": "Skriv »Det regnede« og »Vi blev inde« på tavlen. Bind dem sammen med »fordi« og så med »derfor«. Hvad sker der med rækkefølgen? Tag den første opgave på arket i fællesskab.",
+      "stuck": "Lad eleven sige begge sætninger højt og finde ud af, hvilken der er grunden. Den står efter »fordi«."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:maps-diagrams-photos",
+     "type": "G3-765",
+     "title": "Tabeller og diagrammer i fagtekster",
+     "instruction": "Læs diagrammet, og skriv svarene.",
+     "core": "laeseforstaaelse-g3765-4",
+     "spare": true,
+     "together": "Talestenen: Den, der har en bestemt ting i hånden, må tale. Spørg: »Hvad gør en klasse til et godt sted at læse?« Man kan sende tingen videre uden at sige noget. Saml til sidst tre af idéerne.",
+     "script": {
+      "say": "»Tal kan fortælle en historie, når man ved, hvordan man læser dem.«",
+      "first": "Læs overskriften sammen, og find ud af, hvad tallene måler: grader, timer eller noget helt andet. Peg på én række eller én søjle, og sig den som en hel sætning. Tag så det første spørgsmål.",
+      "stuck": "Lad eleven lægge en lineal under rækken eller ved toppen af søjlen, så blikket ikke hopper."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-32",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 32",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 32",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 32: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:plural-nouns",
+     "type": "G3-532",
+     "title": "Tre slags flertal",
+     "instruction": "Sæt ordene i den rigtige kolonne, og skriv flertal.",
+     "core": "ental-og-flertal-g3532-4",
+     "spare": true,
+     "together": "Genfortælleren: Fortæl på et minut, hvordan man koger et æg. En elev siger det igen med tre sætninger. Var det vigtigste med? Så fortæller en ny elev, hvordan man gør noget, og en anden samler det op.",
+     "script": {
+      "say": "»Flertal er ikke altid bare at sætte noget på. Nogle ord snyder.«",
+      "first": "Kast en bold til en elev, og sig »én hest«. Eleven siger »to heste«. Tag også »ét lam« og »én ko«. Skriv de tre på tavlen: en endelse, det samme ord, en ny vokal. Tag så den første opgave.",
+      "stuck": "Sæt »to« foran ordet, og sig det højt. Hvad skete der med det: i midten, til sidst eller slet ingenting?"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:compound-nouns-and-linking-letters",
+     "type": "G3-441",
+     "title": "Et ord af to ord: med e, s eller ingenting",
+     "instruction": "Find de to ord, og vælg en eller et.",
+     "core": "sammensatte-ord-g3441-3",
+     "pause": "Lad, som om du ror en båd over en sø. Så blæser det op, og til sidst er vandet blankt.",
+     "hard": "sammensatte-ord-svaer-g3441-12",
+     "easy": "sammensatte-ord-let-g3441-7",
+     "script": {
+      "say": "»To ord kan blive til ét langt. Somme tider skal der lidt lim imellem.«",
+      "first": "Skriv »land« og »vej« på tavlen. Hvad hedder en vej ude på landet? »Landevej«: Der kom et e ind. En eller et? Det sidste ord bestemmer: »en vej«, altså »en landevej«. Tag så det første på arket sammen.",
+      "stuck": "Dæk den ene del af det lange ord til og så den anden. Hvilke to ord er det, og hvad fortæller det sidste?"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:end-marks-own-texts",
+     "type": "G3-767",
+     "title": "Hvilket tegn mangler?",
+     "instruction": "Sæt de seks tegn, der mangler i teksten.",
+     "core": "stort-bogstav-og-punktum-g3767-3",
+     "hard": "stort-bogstav-og-punktum-svaer-g3767-12",
+     "easy": "stort-bogstav-og-punktum-let-g3767-7",
+     "script": {
+      "say": "»En tekst uden tegn er som en gade uden lys. I dag tænder vi det.«",
+      "first": "Læs teksten på arket højt uden at trække vejret. Læs den igen, og lad eleverne klappe, hver gang en sætning er slut. Er det et spørgsmål? Sæt det første tegn sammen.",
+      "stuck": "Læs én sætning højt for eleven, og stop, når stemmen falder. Der skal tegnet stå, og det næste ord får stort bogstav."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:wordplay",
+     "type": "G3-157",
+     "title": "Får får får? Bogstavrim, vittigheder og gåder",
+     "instruction": "Find det ord, der betyder to ting i vitsen.",
+     "core": "laeseforstaaelse-g3157-5",
+     "spare": true,
+     "together": "Gæt ud fra et halvt minut: En elev taler et halvt minut om en ting i lokalet uden at nævne den. De andre tegner, hvad de hører. Vis tegningerne. Hvilken oplysning hjalp mest? Tag to elever mere.",
+     "script": {
+      "say": "»Den bedste vits er den, hvor et ord snyder én. Hvilket ord er det?«",
+      "first": "Fortæl: »Hvilket horn kan ingen spille på? Et næsehorns.« Hvad kan »horn« betyde? Tegn begge dele på tavlen. Læs så den første tekst på arket. Hvilket ord snyder os der?",
+      "stuck": "Lad eleven tegne begge betydninger som små streger. Så kan man se, hvad der er sjovt."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-33",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-33",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 33",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 33",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 33: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:commas-in-lists",
+     "type": "G3-768",
+     "title": "Komma, når vi remser op",
+     "instruction": "Skriv en sætning, hvor du remser op.",
+     "core": "stort-bogstav-og-punktum-g3768-5",
+     "spare": true,
+     "together": "Ordmaskinen: Skriv ordet »bold« på tavlen. Klassen sætter noget foran eller bagved: »fodbold«, »boldbane«. Hvor mange kan I finde? Skift så til »vand«. Hvilke af dem står i ordbogen, og hvilke fandt I selv på?",
+     "script": {
+      "say": "»Når vi nævner flere ting, skal de holdes adskilt. Det sørger kommaet for.«",
+      "first": "Skriv »Jeg har en saks en lineal og en blyant« på tavlen, og læs det i ét stræk. Hvor mangler der noget? Der er komma mellem tingene, men ikke foran det sidste »og«. Tag den første på arket.",
+      "stuck": "Lad eleven tælle tingene på fingrene og sætte et komma i hvert mellemrum, hvor der ikke står »og« eller »eller«."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:superordinate-words",
+     "type": "G3-442",
+     "title": "Overbegreb og underbegreb",
+     "instruction": "Sæt ordene fra det store til det lille.",
+     "core": "hvilken-passer-ikke-g3442-3",
+     "hard": "hvilken-passer-ikke-svaer-g3442-12",
+     "easy": "hvilken-passer-ikke-let-g3442-7",
+     "script": {
+      "say": "»Nogle ord er som kasser, og andre ord kan ligge ned i dem. Hvilken kasse passer?«",
+      "first": "Tegn en kasse på tavlen, og skriv »instrumenter« på den. Eleverne fylder den med fire ord. Tegn så en mindre kasse inden i den til »strengeinstrumenter«. Tag den første opgave på arket sammen.",
+      "stuck": "Spørg: »Er en … en slags …?« Går sætningen op, er det sidste ord det store."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:central-message",
+     "type": "G3-740",
+     "title": "Hvad vil historien fortælle os?",
+     "instruction": "Find temaet i tre små historier og en lang.",
+     "core": "laeseforstaaelse-g3740-4",
+     "pause": "Kig på noget langt væk ud ad vinduet, og tæl til femten. Rul så med hovedet, blødt til begge sider.",
+     "hard": "laeseforstaaelse-svaer-g3740-13",
+     "easy": "laeseforstaaelse-let-g3740-8",
+     "script": {
+      "say": "»En historie handler om det, der sker. Men tit handler den også om noget større. Det kalder vi temaet.«",
+      "first": "Fortæl »Skildpadden og haren« på fire sætninger. Hvad sker der? Og hvad kan man lære? Skriv de to svar i hver sin kolonne på tavlen. Læs så den første historie på arket sammen.",
+      "stuck": "Spørg: »Hvad ved personen til sidst, som personen ikke vidste i begyndelsen?« Svaret er tit tæt på temaet."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:give-and-follow-directions",
+     "type": "G3-775",
+     "title": "Vejbeskrivelse: giv, og følg den",
+     "instruction": "Skriv vejen, så en fremmed kan finde den.",
+     "core": "kort-og-verdenshjoerner-g3775-4",
+     "spare": true,
+     "together": "Læs en side, og stop ved lange ord. Hvor kan man dele dem? Skriv tre af dem på tavlen, og sæt en streg mellem delene. Hvad betyder hver del for sig? Læs siden igen, nu uden at stoppe.",
+     "script": {
+      "say": "»Kunne en, der aldrig har været her, finde vej med jeres ord? Det er prøven.«",
+      "first": "Lad en elev guide dig fra tavlen til døren med »lige ud«, »højre« og »venstre«. Gå præcis, som der bliver sagt. Se så på opgaven på arket, og sig de to første skridt i fællesskab.",
+      "stuck": "Lad eleven dreje papiret, så næsen peger den vej, man går. Så er højre på kortet også højre hånd."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-34",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-34",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 34",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 34",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 34: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:end-marks-own-texts",
+     "type": "G3-767",
+     "title": "Hvilket tegn mangler?",
+     "instruction": "Sæt de seks tegn, der mangler i teksten.",
+     "core": "stort-bogstav-og-punktum-g3767-4",
+     "spare": true,
+     "together": "Læsekoret: Vælg fire linjer fra en bog. Én elev læser den første linje, to læser den næste, fire den tredje og alle den fjerde. Hvad gør det ved teksten? Læs dem igen den anden vej, fra alle til én.",
+     "script": {
+      "say": "»En tekst uden tegn er som en gade uden lys. I dag tænder vi det.«",
+      "first": "Læs teksten på arket højt uden at trække vejret. Læs den igen, og lad eleverne klappe, hver gang en sætning er slut. Er det et spørgsmål? Sæt det første tegn sammen.",
+      "stuck": "Læs én sætning højt for eleven, og stop, når stemmen falder. Der skal tegnet stå, og det næste ord får stort bogstav."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:word-fields",
+     "type": "G3-397",
+     "title": "Ordfelter: ord for »gå« og »se«",
+     "instruction": "Læs de ti ord, og skriv hvert ord i feltet for det ord, det betyder næsten det samme som.",
+     "core": "synonymer-g3397-4",
+     "hard": "synonymer-svaer-g3397-13",
+     "easy": "synonymer-let-g3397-8",
+     "script": {
+      "say": "»Man kan gå på tyve måder og se på tyve måder. Der er et ord til dem alle.«",
+      "first": "Lad fem elever, der har lyst, gå hen over gulvet på hver sin måde. Klassen finder ord: humper, løber, slentrer. Skriv dem op. Læs så ordene på arket i kor, og sæt det første på plads.",
+      "stuck": "Vis ordet med kroppen eller med øjnene. Hvad brugte du? Det fortæller, hvor ordet hører til."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:who-is-it-chain",
+     "type": "G3-053",
+     "title": "Hvem er hvem? Følg personen i teksten",
+     "instruction": "Skriv, hvem eller hvad ordene står for.",
+     "core": "laeseforstaaelse-g3053-3",
+     "pause": "Giv dig selv et klem, så langt armene kan nå. Skift, så den anden arm er øverst. Slip, og ryst hænderne.",
+     "hard": "laeseforstaaelse-svaer-g3053-12",
+     "easy": "laeseforstaaelse-let-g3053-7",
+     "script": {
+      "say": "»Han, hun, den og det er små ord, der peger tilbage. I dag følger vi dem.«",
+      "first": "Skriv: »Ida fandt en krabbe. Hun kildede den.« Træk en pil fra »hun« til Ida og fra »den« til krabben. Læs så teksten på arket højt, og tag det første ord sammen.",
+      "stuck": "Sæt navnet ind i stedet for det lille ord, og læs sætningen. Lyder den rigtig, er det den rigtige."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "title": "Læs og farvelæg: seks sætninger",
+     "instruction": "Seks sætninger og seks farver: Læs grundigt, før du farvelægger.",
+     "core": "laes-og-farvelaeg-zoodyr-sh-g1252-4",
+     "spare": true,
+     "together": "Læs med fart: To og to læser de samme fem linjer for hinanden to gange. Anden gang gælder det om at få det til at lyde, som man taler. Den, der lytter, siger ét sted, der lød godt. Ingen tager tid.",
+     "script": {
+      "say": "»Seks sætninger venter. Læs dem roligt, og farv kun det, de siger.«",
+      "first": "Læs den første sætning sammen, og find farven øverst på arket. Så arbejder alle i ro.",
+      "stuck": "Tag én sætning ad gangen, og dæk de andre til. Det er helt i orden ikke at nå dem alle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-35",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-35",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 35",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 35",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 35: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:superordinate-words",
+     "type": "G3-442",
+     "title": "Overbegreb og underbegreb",
+     "instruction": "Sæt ordene fra det store til det lille.",
+     "core": "hvilken-passer-ikke-g3442-4",
+     "spare": true,
+     "together": "Tre billeder: Vælg en historie, klassen kender. En gruppe viser begyndelsen som et frosset billede, en anden midten og en tredje slutningen. Rør en skulder, hvis eleven har sagt ja til det: Så siger figuren, hvad den tænker.",
+     "script": {
+      "say": "»Nogle ord er som kasser, og andre ord kan ligge ned i dem. Hvilken kasse passer?«",
+      "first": "Tegn en kasse på tavlen, og skriv »instrumenter« på den. Eleverne fylder den med fire ord. Tegn så en mindre kasse inden i den til »strengeinstrumenter«. Tag den første opgave på arket sammen.",
+      "stuck": "Spørg: »Er en … en slags …?« Går sætningen op, er det sidste ord det store."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:comics-and-picture-books",
+     "type": "G3-758",
+     "title": "Tegneserier og billedbøger: ord og billede sammen",
+     "instruction": "Læs tegneserien, og lav to ruder mere.",
+     "core": "laeseforstaaelse-g3758-3",
+     "pause": "Gå rundt om din egen stol den ene vej, og så den anden. Skub stolen ind og ud uden en lyd.",
+     "hard": "laeseforstaaelse-svaer-g3758-12",
+     "easy": "laeseforstaaelse-let-g3758-7",
+     "script": {
+      "say": "»I en tegneserie må man læse to ting på én gang: ordene og det, man ser.«",
+      "first": "Læs ruderne i rækkefølge. Forskellige elever læser boblerne, og alle laver lydordene. »Hvad skete der mellem to af ruderne?« Tag så den første opgave sammen.",
+      "stuck": "Lad eleven pege på formen af boblen. Er der små cirkler, eller er der en spids? Det fortæller, om nogen tænker eller taler."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:capital-or-small-letter",
+     "type": "G3-769",
+     "title": "Stort eller lille begyndelsesbogstav?",
+     "instruction": "Skriv ordene, og kend forskel på I og i.",
+     "core": "stort-bogstav-og-punktum-g3769-4",
+     "hard": "stort-bogstav-og-punktum-svaer-g3769-12",
+     "easy": "stort-bogstav-og-punktum-let-g3769-7",
+     "script": {
+      "say": "»Hvem fortjener et stort bogstav midt i en sætning? Ikke alle!«",
+      "first": "Skriv »anna, tirsdag, norge, dansk, maj« på tavlen. Hvilke skal have stort bogstav? Navne på personer, byer og lande; ikke dage, måneder og sprog. Læs så den første opgave på arket sammen.",
+      "stuck": "Spørg: »Er det navnet på en person eller et sted?« Hvis nej, er det lille, når det ikke står først i sætningen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:joining-words",
+     "type": "G3-971",
+     "title": "Fordi, men, derfor: bind sætningerne sammen",
+     "instruction": "Skriv sætningerne sammen, og flyt om på ordene.",
+     "core": "ordklasser-g3971-5",
+     "spare": true,
+     "together": "Stumfilm: En gruppe spiller et kort optrin uden lyd: Nogen har glemt noget vigtigt. De andre lægger stemmer til. Spil det igen med nye stemmer. Blev det en anden historie, da ordene blev skiftet ud?",
+     "script": {
+      "say": "»Fordi, derfor, men: Små ord fortæller, hvordan to ting hænger sammen.«",
+      "first": "Skriv »Det regnede« og »Vi blev inde« på tavlen. Bind dem sammen med »fordi« og så med »derfor«. Hvad sker der med rækkefølgen? Tag den første opgave på arket i fællesskab.",
+      "stuck": "Lad eleven sige begge sætninger højt og finde ud af, hvilken der er grunden. Den står efter »fordi«."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-36",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-36",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 36",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 36",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 36: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:compound-nouns-and-linking-letters",
+     "type": "G3-441",
+     "title": "Et ord af to ord: med e, s eller ingenting",
+     "instruction": "Find de to ord, og vælg en eller et.",
+     "core": "sammensatte-ord-g3441-4",
+     "spare": true,
+     "together": "Boblerne: Tegn to stregfigurer på tavlen med hver sin taleboble. Hvad siger de? Saml tre forslag. Skift så den ene boble ud med en tankeboble. Hvad tænker figuren, som den ikke siger højt?",
+     "script": {
+      "say": "»To ord kan blive til ét langt. Somme tider skal der lidt lim imellem.«",
+      "first": "Skriv »land« og »vej« på tavlen. Hvad hedder en vej ude på landet? »Landevej«: Der kom et e ind. En eller et? Det sidste ord bestemmer: »en vej«, altså »en landevej«. Tag så det første på arket sammen.",
+      "stuck": "Dæk den ene del af det lange ord til og så den anden. Hvilke to ord er det, og hvad fortæller det sidste?"
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:characters-actions",
+     "type": "G3-739",
+     "title": "Hvad føler hovedpersonen?",
+     "instruction": "Find de ord, der viser, hvad personerne føler.",
+     "core": "foelelser-g3739-4",
+     "hard": "foelelser-svaer-g3739-13",
+     "easy": "foelelser-let-g3739-8",
+     "script": {
+      "say": "»En forfatter skriver sjældent: Han var glad. I stedet viser forfatteren det med det, personen gør.«",
+      "first": "Vis uden ord, at du er genert: Se ned, og træk ærmerne ud over hænderne. Hvad så eleverne, og hvad tænkte de? Læs så historien højt, og find det første sted, hvor en person gør noget, der viser en følelse.",
+      "stuck": "Lad eleven stille sig, som personen står i historien. »Hvordan har man det, når man står sådan?«"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:word-fluency",
+     "type": "G3-064",
+     "title": "Ord, jeg kender med det samme",
+     "instruction": "Find den rigtige endelse, og skriv hele ordet.",
+     "core": "indsaet-det-rigtige-ord-g3064-3",
+     "pause": "Rejs jer. Stræk jer efter noget på den øverste hylde, først med den ene arm og så med den anden. Fire gange.",
+     "hard": "indsaet-det-rigtige-ord-svaer-g3064-12",
+     "easy": "indsaet-det-rigtige-ord-let-g3064-7",
+     "script": {
+      "say": "»Når øjnene kender et ord, går læsningen af sig selv. Vi træner øjnene i dag.«",
+      "first": "Skriv »syn«, »synlig«, »frisk« og »friskhed« på tavlen, og læs dem i kor, først langsomt og så hurtigt. Hvad kom der på? Tag så den første opgave på arket sammen.",
+      "stuck": "Dæk den sidste del af ordet til, og læs begyndelsen. Tag papiret væk, og læs det hele."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:who-is-it-chain",
+     "type": "G3-053",
+     "title": "Hvem er hvem? Følg personen i teksten",
+     "instruction": "Skriv, hvem eller hvad ordene står for.",
+     "core": "laeseforstaaelse-g3053-4",
+     "spare": true,
+     "together": "Lydordene: Læs et par sider i en tegneserie, eller tegn en rude på tavlen. Hvilke lydord passer til en dør, en våd støvle og en vred gås? Skriv dem, så bogstaverne ligner lyden. Læs dem højt til sidst.",
+     "script": {
+      "say": "»Han, hun, den og det er små ord, der peger tilbage. I dag følger vi dem.«",
+      "first": "Skriv: »Ida fandt en krabbe. Hun kildede den.« Træk en pil fra »hun« til Ida og fra »den« til krabben. Læs så teksten på arket højt, og tag det første ord sammen.",
+      "stuck": "Sæt navnet ind i stedet for det lille ord, og læs sætningen. Lyder den rigtig, er det den rigtige."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-37",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-37",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 37",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 37",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 37: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:word-fields",
+     "type": "G3-397",
+     "title": "Ordfelter: ord for »gå« og »se«",
+     "instruction": "Læs de ti ord, og skriv hvert ord i feltet for det ord, det betyder næsten det samme som.",
+     "core": "synonymer-g3397-5",
+     "spare": true,
+     "together": "Til hvem? Sig den samme besked på to måder: »Mødet er flyttet« til en direktør og til en ven. Eleverne gætter modtageren. Giv dem en ny besked: »Der er kage i køkkenet.« Hvordan ville en kaptajn sige det?",
+     "script": {
+      "say": "»Man kan gå på tyve måder og se på tyve måder. Der er et ord til dem alle.«",
+      "first": "Lad fem elever, der har lyst, gå hen over gulvet på hver sin måde. Klassen finder ord: humper, løber, slentrer. Skriv dem op. Læs så ordene på arket i kor, og sæt det første på plads.",
+      "stuck": "Vis ordet med kroppen eller med øjnene. Hvad brugte du? Det fortæller, hvor ordet hører til."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:describe-an-object",
+     "type": "G3-705",
+     "title": "Glemmekassen: beskriv en ting nøjagtigt",
+     "instruction": "Beskriv tingen, og skriv et opslag om den.",
+     "core": "laeseforstaaelse-g3705-3",
+     "pause": "Lad, som om du klatrer op ad et tov. Ti tag op, og så langsomt ned igen.",
+     "hard": "laeseforstaaelse-svaer-g3705-12",
+     "easy": "laeseforstaaelse-let-g3705-7",
+     "script": {
+      "say": "»Kan I beskrive en ting så godt, at andre kan finde den mellem hundrede?«",
+      "first": "Hold en blyant op. Eleverne beskriver den: farve, form, størrelse, materiale. Ville man kunne kende den fra en anden blyant? Find et særligt kendetegn. Læs så den første opgave sammen.",
+      "stuck": "Stil spørgsmålene ét for ét: »Hvilken farve? Hvor stor? Hvad er den lavet af? Er der et mærke på den?«"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399",
+     "title": "Rodord i sætninger",
+     "instruction": "Skriv hvert af de fire ord fra kortene ind i den sætning, det passer i.",
+     "core": "forstavelser-endelser-og-rodord-g3399-4",
+     "hard": "forstavelser-endelser-og-rodord-svaer-g3399-13",
+     "easy": "forstavelser-endelser-og-rodord-let-g3399-8",
+     "script": {
+      "say": "»Ord med den samme rod er i familie. Men kun ét af dem passer i sætningen.«",
+      "first": "Skriv »lys, lyser, lysende, belysning« på tavlen, og sæt streg under »lys« i dem alle. Hvilket passer her: »Månen … over søen«? Læs så ordene på arket, og tag den første sætning sammen.",
+      "stuck": "Læs sætningen med hvert af ordene. Det rigtige kan man høre, og man streger det ud, når det er brugt."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:predicate",
+     "type": "G3-660",
+     "title": "Bolle: find udsagnsleddet",
+     "instruction": "Skriv udsagnsleddet, og byt det ud.",
+     "core": "byg-saetninger-g3660-5",
+     "spare": true,
+     "together": "Læs en bog, og skriv sammen en besked på fire linjer til forfatteren: noget, I kunne lide, og noget, I undrer jer over. Læs den højt. Lad en elev skrive den pænt af til klassens lærer.",
+     "script": {
+      "say": "»I hver sætning er der noget, der sker. Det led finder vi i dag.«",
+      "first": "Skriv »Katten drikker mælk« på tavlen. Sig sætningen i går: »Katten drak mælk.« Hvilket ord skiftede? Det er udsagnsleddet, og det får en bolle. Find det i den første sætning på arket sammen.",
+      "stuck": "Lad eleven flytte sætningen fra nu til i går. Det ord, der bliver anderledes, er det, eleven leder efter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-38",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-38",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 38",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 38",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 38: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:word-fluency",
+     "type": "G3-064",
+     "title": "Ord, jeg kender med det samme",
+     "instruction": "Find den rigtige endelse, og skriv hele ordet.",
+     "core": "indsaet-det-rigtige-ord-g3064-4",
+     "spare": true,
+     "together": "Er det sandt? Sig: »En blæksprutte har tre hjerter.« Tror I på det? Hvor kunne man se efter? Slå det op i en bog, hvis klassen har en om dyr. Lad to elever sige noget, de er sikre på, og hvor de ved det fra.",
+     "script": {
+      "say": "»Når øjnene kender et ord, går læsningen af sig selv. Vi træner øjnene i dag.«",
+      "first": "Skriv »syn«, »synlig«, »frisk« og »friskhed« på tavlen, og læs dem i kor, først langsomt og så hurtigt. Hvad kom der på? Tag så den første opgave på arket sammen.",
+      "stuck": "Dæk den sidste del af ordet til, og læs begyndelsen. Tag papiret væk, og læs det hele."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:check-a-claim",
+     "type": "G3-047",
+     "title": "Passer det? Tjek en påstand",
+     "instruction": "Stil spørgsmål til kilderne, og find det rigtige.",
+     "core": "laeseforstaaelse-g3047-3",
+     "pause": "Gå på stedet, og sig ugens dage. Løft knæene højt ved lørdag og søndag.",
+     "hard": "laeseforstaaelse-svaer-g3047-12",
+     "easy": "laeseforstaaelse-let-g3047-7",
+     "script": {
+      "say": "»At noget står skrevet, gør det ikke sandt. Hvordan finder man ud af det?«",
+      "first": "Sig: »En struds stikker hovedet i sandet.« Mange tror det. Hvem kunne man spørge? Skriv forslagene op, og sæt et plus ved dem, man kan stole på. Læs så den første opgave på arket sammen.",
+      "stuck": "Stil tre spørgsmål om hver kilde: »Hvem siger det? Hvornår? Vil de sælge noget?«"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:write-for-a-reader",
+     "type": "G3-704",
+     "title": "Til skolelederen eller til en ven?",
+     "instruction": "Skriv beskeden om, så den passer til skolelederen.",
+     "core": "skriv-til-billedet-g3704-3",
+     "hard": "skriv-til-billedet-svaer-g3704-12",
+     "easy": "skriv-til-billedet-let-g3704-7",
+     "script": {
+      "say": "»Man skriver ikke til skolelederen, som man skriver til sin bedste ven.«",
+      "first": "Sig »Hej, kommer du?« med to stemmer: til en ven og til en, du ikke kender. Hvad ville du ændre? Læs så den første besked på arket. Hvem er den til, og hvordan kan man se det?",
+      "stuck": "Lad eleven forestille sig, at modtageren sidder på den anden side af bordet, og sige sætningen højt først."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:give-and-follow-directions",
+     "type": "G3-775",
+     "title": "Vejbeskrivelse: giv, og følg den",
+     "instruction": "Skriv vejen, så en fremmed kan finde den.",
+     "core": "kort-og-verdenshjoerner-g3775-5",
+     "spare": true,
+     "together": "Spørg en ekspert: Læs en side om et dyr. En elev, der har lyst, er eksperten, og de andre stiller spørgsmål. Ved eksperten det ikke, siger eleven: »Det må vi undersøge.« Det er også et klogt svar.",
+     "script": {
+      "say": "»Kunne en, der aldrig har været her, finde vej med jeres ord? Det er prøven.«",
+      "first": "Lad en elev guide dig fra tavlen til døren med »lige ud«, »højre« og »venstre«. Gå præcis, som der bliver sagt. Se så på opgaven på arket, og sig de to første skridt i fællesskab.",
+      "stuck": "Lad eleven dreje papiret, så næsen peger den vej, man går. Så er højre på kortet også højre hånd."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-39",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-39",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 39",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 39",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 39: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399",
+     "title": "Rodord i sætninger",
+     "instruction": "Skriv hvert af de fire ord fra kortene ind i den sætning, det passer i.",
+     "core": "forstavelser-endelser-og-rodord-g3399-5",
+     "spare": true,
+     "together": "Nabosprog i skoven: Skriv »bok, hus, skole, eple« på tavlen, og fortæl, at det er norsk. Hvilke er næsten som på dansk? Gæt »eple« (æble). Sig så »takk«, »god morgen« og »ha det«. Hvad mon det sidste betyder? (farvel)",
+     "script": {
+      "say": "»Ord med den samme rod er i familie. Men kun ét af dem passer i sætningen.«",
+      "first": "Skriv »lys, lyser, lysende, belysning« på tavlen, og sæt streg under »lys« i dem alle. Hvilket passer her: »Månen … over søen«? Læs så ordene på arket, og tag den første sætning sammen.",
+      "stuck": "Læs sætningen med hvert af ordene. Det rigtige kan man høre, og man streger det ud, når det er brugt."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:ask-permission-and-name-the-maker",
+     "type": "G3-020",
+     "title": "Hvis billede, hvis tekst? Spørg først",
+     "instruction": "Skriv, hvem der har lavet billedet, og hvor det er fra.",
+     "core": "laeseforstaaelse-g3020-3",
+     "pause": "Tegn en stor cirkel i luften med den ene hånd og en firkant med den anden. Byt.",
+     "hard": "laeseforstaaelse-svaer-g3020-12",
+     "easy": "laeseforstaaelse-let-g3020-7",
+     "script": {
+      "say": "»Den, der har lavet et billede eller en tekst, bestemmer over det. Derfor spørger vi, og vi skriver navnet.«",
+      "first": "Tegn en hurtig figur på tavlen. »Må I sætte jeres navn på den?« Hvad ville være i orden? Læs så den første opgave på arket, og hør, hvad to forskellige elever svarer.",
+      "stuck": "Spørg: »Hvem har lavet det? Ved den person, at du bruger det?« Er svaret nej, skal man spørge først."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:de-or-dem",
+     "type": "G3-002",
+     "title": "De eller dem?",
+     "instruction": "Skriv det rigtige af de to ord.",
+     "core": "personlige-stedord-g3002-3",
+     "hard": "personlige-stedord-svaer-g3002-12",
+     "easy": "personlige-stedord-let-g3002-7",
+     "script": {
+      "say": "»De eller dem? Ørerne snyder, men der er en prøve, der altid hjælper.«",
+      "first": "Skriv »De griner« og »Jeg griner ad dem« på tavlen. Byt ud med »vi« og »os«: »Vi griner. Jeg griner ad os.« Hvor man kan sige »vi«, skal der stå »de«. Brug prøven på den første sætning.",
+      "stuck": "Lad eleven læse sætningen med »vi« og så med »os«. Den, der lyder rigtig, viser svaret."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:superordinate-words",
+     "type": "G3-442",
+     "title": "Overbegreb og underbegreb",
+     "instruction": "Sæt ordene fra det store til det lille.",
+     "core": "hvilken-passer-ikke-g3442-5",
+     "spare": true,
+     "together": "Den smukkeste linje: Skriv en linje fra en bog på tavlen. Alle skriver den af med deres pæneste skrift og pynter kun det første bogstav. Læg linjerne på et bord, og gå en stille tur rundt om dem.",
+     "script": {
+      "say": "»Nogle ord er som kasser, og andre ord kan ligge ned i dem. Hvilken kasse passer?«",
+      "first": "Tegn en kasse på tavlen, og skriv »instrumenter« på den. Eleverne fylder den med fire ord. Tegn så en mindre kasse inden i den til »strengeinstrumenter«. Tag den første opgave på arket sammen.",
+      "stuck": "Spørg: »Er en … en slags …?« Går sætningen op, er det sidste ord det store."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan3-skoleuge-40",
+   "slug": "vikartime-dansk-3-klasse-skoleuge-40",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 3. klasse: skoleuge 40",
+   "metaTitle": "Vikartime i dansk til 3. klasse, skoleuge 40",
+   "metaDescription": "Vikartime i dansk til 3. klasse, skoleuge 40: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-357",
+     "title": "Spørg om billedet: hvorfor og hvordan",
+     "instruction": "Se på billedet. Gør hvert spørgsmål færdigt. Start med det ord, der allerede står på linjen.",
+     "core": "hv-ord-g2357-5",
+     "spare": true,
+     "together": "Tre år i ord: Klassen finder ord, den ikke kunne skrive eller forklare, da den gik i 1. klasse. Skriv ti på tavlen. Vælg tre, og lad eleverne lave en sætning med dem alle tre. Slut med at læse sætningerne højt.",
+     "script": {
+      "say": "»Et billede kan gemme på mange spørgsmål. I dag er det jer, der spørger.«",
+      "first": "Se på billedet i et halvt minut uden at sige noget. Stil så ét spørgsmål selv, og lad tre elever stille hver sit. Læs det første ord på linjen, og gør spørgsmålet færdigt sammen.",
+      "stuck": "Lad eleven sige spørgsmålet højt, før det bliver skrevet. Svaret behøver ikke at stå nogen steder; det er spørgsmålet, der tæller."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:song-lyrics",
+     "type": "G3-158",
+     "title": "En sangtekst er også et digt",
+     "instruction": "Læs verset, og skriv, hvad det handler om.",
+     "core": "rimord-g3158-3",
+     "pause": "Stå, som om stolen var der, men uden at sidde på den. Tæl til ti, og ryst så benene.",
+     "hard": "rimord-svaer-g3158-12",
+     "easy": "rimord-let-g3158-7",
+     "script": {
+      "say": "»En sangtekst er næsten et digt. I dag læser vi den uden musik.«",
+      "first": "Læs verset højt i kor. Er der ord, ingen bruger mere? Gæt på dem sammen. Kender klassen sangen, så syng den en enkelt gang. Bagefter arbejder eleverne med arket.",
+      "stuck": "Forklar det svære ord med et nyt. Lad så eleven læse linjen igen med det nye ord i."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:write-a-report",
+     "type": "G3-703",
+     "title": "En nyhed fra skolen: hvad, hvem, hvornår?",
+     "instruction": "Find svarene, og skriv en nyhed ud fra stikord.",
+     "core": "skriv-til-billedet-g3703-3",
+     "hard": "skriv-til-billedet-svaer-g3703-12",
+     "easy": "skriv-til-billedet-let-g3703-7",
+     "script": {
+      "say": "»En journalist har fem spørgsmål i lommen: hvem, hvad, hvor, hvornår og hvorfor.«",
+      "first": "Skriv spørgsmålene på tavlen. Fortæl en lille nyhed: »I morges sad der en due i gangen på skolen.« Hvilke spørgsmål fik vi svar på? Læs så den første opgave på arket sammen.",
+      "stuck": "Tag ét spørgsmål ad gangen, og svar med få ord. Bagefter bliver svarene til sætninger."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:comics-and-picture-books",
+     "type": "G3-758",
+     "title": "Tegneserier og billedbøger: ord og billede sammen",
+     "instruction": "Læs tegneserien, og lav to ruder mere.",
+     "core": "laeseforstaaelse-g3758-4",
+     "spare": true,
+     "together": "Tidskapslen: Hver elev skriver en sætning til sig selv om et år: noget, eleven er blevet god til, og en bog, der er værd at huske. Fold sedlen, og skriv navn udenpå. Klassens lærer gemmer dem.",
+     "script": {
+      "say": "»I en tegneserie må man læse to ting på én gang: ordene og det, man ser.«",
+      "first": "Læs ruderne i rækkefølge. Forskellige elever læser boblerne, og alle laver lydordene. »Hvad skete der mellem to af ruderne?« Tag så den første opgave sammen.",
+      "stuck": "Lad eleven pege på formen af boblen. Er der små cirkler, eller er der en spids? Det fortæller, om nogen tænker eller taler."
      }
     }
    ]

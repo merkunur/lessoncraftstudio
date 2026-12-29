@@ -181,7 +181,7 @@ add('2:describe-a-picture', 'G2-299', '»Billedet er fuldt af ting. Vælg det, I
   'Lad eleven pege på én ting og sige: »Den er …« Det, eleven lige sagde, kan skrives ned. To gode sætninger er bedre end mange halve.');
 add('2:describe-a-picture', 'G2-300', '»Bag hvert billede er der en historie. I dag er det jer, der finder den.«',
   'Se på billedet, og spørg: »Hvem kunne komme forbi her, og hvad sker der så?« Hør tre idéer. Læs ordbanken i kor, og lad eleverne skrive deres egen historie.',
-  'Lad eleven fortælle dig den første sætning. Skriv det første ord for den, så er den i gang. Stavningen kan vente til bagefter.');
+  'Lad eleven fortælle dig den første sætning. Skriv det første ord, så er eleven i gang. Stavningen kan vente til bagefter.');
 add('2:retell-with-starters', 'G2-378', '»Fire billeder, én historie. Hvad sker der først, og hvad sker der til sidst?«',
   'Lad fire elever sige hver sin sætning, én til hvert billede. Peg på begyndelserne på linjerne, hvis de står der. Så skriver eleverne selv til det første billede.',
   'Dæk de andre billeder til. »Hvad gør personen lige nu?« Lad eleven sige det og skrive det ned.');
@@ -202,7 +202,7 @@ add('2:verb-forms', 'G2-317', '»Udsagnsord skifter tøj, når tiden skifter. I 
   'Lad eleven begynde med »I går …« og sige sætningen. Nogle ord laver om på hele sig selv, og dem siger du gerne højt.');
 add('2:verb-forms', 'G2-334', '»Hvert ord skal finde sig selv i går.«',
   'Sig »Jeg vinker«. Hvad gjorde jeg i går? »Jeg vinkede.« Læs så ordene på arket højt, begge rækker. Tag det første sammen, og træk stregen.',
-  'Lad eleven sige »I går …« og selv høre, hvilket ord der kommer. Så leder den efter det i højre række.');
+  'Lad eleven sige »I går …« og selv høre, hvilket ord der kommer. Så leder eleven efter det i højre række.');
 add('1:pronouns', 'G1-352', '»I stedet for et navn kan vi sige han, hun eller de. Så slipper vi for at gentage os selv.«',
   'Se på det første billede, og læs navnet eller navnene. Er det én eller to? Hvad kan vi sige i stedet? Eleverne siger det i en hel sætning: »Hun smiler.«',
   'Er der to navne, er svaret de. Er der ét navn, læser du det højt og ser på billedet sammen med eleven.');

@@ -2570,5 +2570,740 @@
     }
    }
   ]
+ },
+ "da3-dan-boger": {
+  "type": "G3-741",
+  "level": 2,
+  "taskA": "bog:historie",
+  "taskB": "bog:person",
+  "lines": 9,
+  "grade": "3",
+  "instruction": "Læs opgaven. Skriv om bogen.",
+  "teacherNote": "Læs opgaven højt. En historie, I har læst højt i klassen, eller en minibog tæller lige så meget som en tyk bog. Lad eleverne se bogen eller læseloggen, så titlen kan skrives af. Du staver ikke ord. En elev, der til daglig skriver på en computer, må også gøre det nu, uden stavekontrol.",
+  "points": [
+   {
+    "id": "handling",
+    "name": "Fortæller det vigtigste",
+    "kind": "content",
+    "label": "Indhold",
+    "notYet": {
+     "shows": "Man får kun titlen eller et løst indtryk.",
+     "example": "»Den hedder Drageflugten. Den er god.«"
+    },
+    "nearly": {
+     "shows": "Der er noget af handlingen, men det vigtigste mangler, eller alt er lige vigtigt.",
+     "example": "»De står op, og de spiser, og så går de ud, og så …«"
+    },
+    "secure": {
+     "shows": "Man får at vide, hvem den handler om, og hvad der er det vigtigste, der sker.",
+     "example": "»Den handler om Tea, der gemmer en ulveunge for sin far.«"
+    },
+    "next": {
+     "notYet": "Lektion 8, »Kapitelbog og læselog«: Eleven siger én sætning om hvert kapitel højt, før den skrives.",
+     "nearly": "Eleven sletter det, historien kan undvære, og ser, hvad der er tilbage.",
+     "secure": "Lektion 6, »Hvad vil historien fortælle os?«: Eleven skriver også, hvad temaet er."
+    }
+   },
+   {
+    "id": "mening",
+    "name": "Siger sin mening og begrunder den",
+    "kind": "content",
+    "label": "Mening",
+    "notYet": {
+     "shows": "Der er ingen mening.",
+     "example": "Teksten stopper efter handlingen."
+    },
+    "nearly": {
+     "shows": "Der er en mening, men grunden kunne passe til alle bøger.",
+     "example": "»Den er god, fordi den er spændende.«"
+    },
+    "secure": {
+     "shows": "Grunden kommer fra bogen selv.",
+     "example": "»Jeg blev ved med at læse, fordi faren var lige ved at finde ulven.«"
+    },
+    "next": {
+     "notYet": "Spørg: »Hvilket sted vil du helst læse igen?«, og lad eleven skrive det ned.",
+     "nearly": "Lektion 4, »Svaret står i teksten eller mellem linjerne«: Eleven finder det sted i bogen, der viser det.",
+     "secure": "Forløbet »Skrive til nogen: brev, anmeldelse og nyhed«, lektion 3: Eleven bruger det samme i en hel anmeldelse."
+    }
+   },
+   {
+    "id": "saetninger",
+    "name": "Hele sætninger, der kan læses",
+    "kind": "conventions",
+    "label": "Stavning og tegn",
+    "notYet": {
+     "shows": "Det er svært at se, hvor sætningerne slutter, eller mange ord kan ikke læses.",
+     "example": "»den handler om en pie som finer en ul«"
+    },
+    "nearly": {
+     "shows": "De fleste ord er rigtige. Tegn og store bogstaver mangler nogle steder.",
+     "example": "»Den handler om en pige. hun finder en ulv«"
+    },
+    "secure": {
+     "shows": "Næsten alle sætninger har stort bogstav og punktum, og de almindelige ord er rigtige.",
+     "example": "»Hun finder en ulveunge i skoven.«"
+    },
+    "next": {
+     "notYet": "Eleven læser teksten højt og sætter punktum, hvor stemmen stopper.",
+     "nearly": "Forløbet »Retskrivning: ord, man skal tænke over«, lektion 8: Eleven læser teksten igennem for én slags fejl ad gangen.",
+     "secure": "Eleven vælger to ord og slår dem op."
+    }
+   }
+  ]
+ },
+ "da3-dan-spaending": {
+  "type": "G3-745",
+  "level": 2,
+  "taskA": "sted:loft",
+  "taskB": "sted:havn",
+  "lines": 9,
+  "grade": "3",
+  "instruction": "Læs opgaven. Beskriv stedet, så læseren kan se det for sig.",
+  "teacherNote": "Læs opgaven højt, og giv et minut med lukkede øjne, før nogen skriver. Det skal ikke være en hel historie; det er stedet og stemningen, du ser på. Der behøver ikke ske noget farligt. Du staver ikke ord. En elev, der til daglig skriver på en computer, må også gøre det nu, uden stavekontrol.",
+  "points": [
+   {
+    "id": "sanser",
+    "name": "Bruger sanserne",
+    "kind": "content",
+    "label": "Indhold",
+    "notYet": {
+     "shows": "Stedet bliver nævnt, men ikke beskrevet.",
+     "example": "»Jeg er på et loft. Det er uhyggeligt.«"
+    },
+    "nearly": {
+     "shows": "Man får at vide, hvordan der ser ud.",
+     "example": "»Der er mørkt, og der står mange kasser.«"
+    },
+    "secure": {
+     "shows": "Mindst to sanser er med, så læseren er på stedet.",
+     "example": "»Der lugter af støv. Noget pusler bag kasserne.«"
+    },
+    "next": {
+     "notYet": "Lektion 2, »Hvor er vi? Beskriv med sanserne«: Eleven siger tre ting højt: Jeg ser, jeg hører, jeg lugter.",
+     "nearly": "Spørg: »Hvad ville du høre, hvis du stod helt stille?«",
+     "secure": "Eleven skriver det samme sted om dagen, så det bliver rart at være der."
+    }
+   },
+   {
+    "id": "ordvalg",
+    "name": "Vælger ord, der gør det spændende",
+    "kind": "content",
+    "label": "Ordvalg",
+    "notYet": {
+     "shows": "De samme få ord kommer igen.",
+     "example": "»Der er mørkt. Der er meget mørkt.«"
+    },
+    "nearly": {
+     "shows": "Der er et eller to præcise ord.",
+     "example": "»Døren knirker.«"
+    },
+    "secure": {
+     "shows": "Flere præcise ord eller et billede skaber stemningen.",
+     "example": "»Døren knirker som en gammel hoste.«"
+    },
+    "next": {
+     "notYet": "Forløbet »Ordene: rod, forstavelse og talemåder«, lektion 5: Eleven samler fem ord, der passer til et mørkt sted, og bruger to af dem.",
+     "nearly": "Skift »er« ud med et ord, der gør noget: »Kasserne står og venter.«",
+     "secure": "Eleven læser højt for en makker, der bagefter siger, hvilket ord der virkede bedst."
+    }
+   },
+   {
+    "id": "sprog",
+    "name": "Sætninger og tegn",
+    "kind": "conventions",
+    "label": "Stavning og tegn",
+    "notYet": {
+     "shows": "Det er svært at se, hvor sætningerne slutter.",
+     "example": "»det er mørkt jeg kan ikke se noget der er en lyd«"
+    },
+    "nearly": {
+     "shows": "De fleste sætninger har punktum. Næsten alle begynder ens.",
+     "example": "»Der er en kasse. Der er en lampe.«"
+    },
+    "secure": {
+     "shows": "Sætningerne har stort bogstav og tegn, og de begynder på flere måder.",
+     "example": "»Under vinduet står en kiste. Er den låst?«"
+    },
+    "next": {
+     "notYet": "Eleven læser højt og sætter punktum, hvor stemmen stopper.",
+     "nearly": "Lektion 4, »Forbindere, der driver historien frem«: Eleven flytter et ord forrest i to af sætningerne.",
+     "secure": "Lektion 5, »Del teksten i afsnit«: Eleven deler en længere tekst i afsnit."
+    }
+   }
+  ]
+ },
+ "da3-dan-eventyr": {
+  "type": "G3-753",
+  "level": 2,
+  "taskA": "eventyr:trold",
+  "taskB": "eventyr:heks",
+  "lines": 11,
+  "grade": "3",
+  "instruction": "Læs opgaven. Skriv eventyret med begyndelse, midte og slutning.",
+  "teacherNote": "Læs opgaven højt. Kender en elev ikke eventyret, fortæller du det først i tre sætninger. Lad eleverne fortælle deres omvendte udgave til en makker, før de skriver. Du staver ikke ord. En elev, der til daglig skriver på en computer, må også gøre det nu, uden stavekontrol. Teksten må gerne blive færdig dagen efter.",
+  "points": [
+   {
+    "id": "omvendt",
+    "name": "Vender eventyret om",
+    "kind": "content",
+    "label": "Indhold",
+    "notYet": {
+     "shows": "Eventyret er det gamle, eller teksten gentager opgaven.",
+     "example": "»Trolden sagde: Hvem går over min bro?«"
+    },
+    "nearly": {
+     "shows": "Noget er vendt om, men det betyder ikke noget for det, der sker.",
+     "example": "»Trolden var bange. Så gik bukkene over.«"
+    },
+    "secure": {
+     "shows": "Det omvendte styrer historien.",
+     "example": "»Trolden gemte sig under en balje. Den mindste buk hentede et tæppe til den.«"
+    },
+    "next": {
+     "notYet": "Spørg: »Hvad gør trolden, når den er bange?«, og lad eleven tegne det først.",
+     "nearly": "Lektion 6, »Skriv dit eget eventyr«: Eleven skriver to ting mere, der sker, fordi rollerne er byttet om.",
+     "secure": "Eleven vender et tredje eventyr om uden hjælp."
+    }
+   },
+   {
+    "id": "opbygning",
+    "name": "Begyndelse, midte og slutning",
+    "kind": "content",
+    "label": "Opbygning",
+    "notYet": {
+     "shows": "Teksten stopper, før der er sket noget.",
+     "example": "»Der var engang en trold, der var bange.«"
+    },
+    "nearly": {
+     "shows": "Der sker noget, men problemet bliver ikke løst.",
+     "example": "»Bukkene råbte, og trolden græd.«"
+    },
+    "secure": {
+     "shows": "Der er et problem, og vi får at vide, hvordan det bliver løst.",
+     "example": "»Til sidst byggede de en bro mere, så alle kunne komme over.«"
+    },
+    "next": {
+     "notYet": "Eleven fortæller eventyret på tre fingre: først, så og til sidst.",
+     "nearly": "Forløbet »Skrive en spændende historie«, lektion 6: Eleven skriver to slutninger og vælger den bedste.",
+     "secure": "Forløbet »Skrive en spændende historie«, lektion 5: Eleven sætter afsnit, hvor der kommer et nyt sted eller en ny tid."
+    }
+   },
+   {
+    "id": "sprog",
+    "name": "Stavning, tegn og replikker",
+    "kind": "conventions",
+    "label": "Stavning og tegn",
+    "notYet": {
+     "shows": "Mange ord kan ikke læses, og sætningerne har ingen tegn.",
+     "example": "»troln vil ike op«"
+    },
+    "nearly": {
+     "shows": "De fleste ord er rigtige. Man kan ikke altid se, hvem der taler.",
+     "example": "»Kom op sagde bukken. jeg tør ikke.«"
+    },
+    "secure": {
+     "shows": "Næsten alle sætninger har stort bogstav og tegn, og man kan se, hvem der taler.",
+     "example": "»Kom op!« sagde bukken. »Jeg tør ikke,« peb trolden."
+    },
+    "next": {
+     "notYet": "Eleven læser højt for dig og retter de ord, der driller.",
+     "nearly": "Forløbet »Tegn, komma og sætningens led«, lektion 7: Eleven farver det, der bliver sagt, og sætter tegnene bagefter.",
+     "secure": "Eleven læser eventyret op for en yngre klasse."
+    }
+   }
+  ]
+ },
+ "da3-dan-fakta": {
+  "type": "G3-766",
+  "level": 2,
+  "taskA": "fakta:spaette",
+  "taskB": "fakta:odder",
+  "lines": 12,
+  "grade": "3",
+  "instruction": "Læs stikordene. Skriv en fagtekst med en indledning og to afsnit med overskrifter.",
+  "teacherNote": "Skriv stikordene på tavlen, og læs dem højt, så alle forstår ordene. Eleven må gerne bruge andre fakta, når de er rigtige. Du staver ikke ord, der ikke står på tavlen. En elev, der til daglig skriver på en computer, må også gøre det nu, uden stavekontrol.",
+  "points": [
+   {
+    "id": "fakta",
+    "name": "Skriver rigtige fakta med egne ord",
+    "kind": "content",
+    "label": "Indhold",
+    "notYet": {
+     "shows": "Stikordene er skrevet af, som de står.",
+     "example": "»næb som en mejsel«"
+    },
+    "nearly": {
+     "shows": "Nogle fakta står i hele sætninger, andre er skrevet af.",
+     "example": "»Spætten hakker hul. spiser larver«"
+    },
+    "secure": {
+     "shows": "Mindst fire fakta står i hele sætninger med elevens egne ord.",
+     "example": "»Med sit hårde næb hakker spætten et hul i træet. Der lægger den sine æg.«"
+    },
+    "next": {
+     "notYet": "Eleven vælger ét stikord og fortæller det til dig, som om du aldrig har set en spætte.",
+     "nearly": "Lektion 5, »Stikord: notér det vigtigste«: Eleven streger hvert stikord ud, når det er brugt.",
+     "secure": "Eleven finder et faktum mere i en bog og skriver, hvor det står."
+    }
+   },
+   {
+    "id": "orden",
+    "name": "Indledning, overskrifter og afsnit",
+    "kind": "content",
+    "label": "Opbygning",
+    "notYet": {
+     "shows": "Alt står i ét stykke uden overskrifter.",
+     "example": "Mad, udseende og rede står mellem hinanden."
+    },
+    "nearly": {
+     "shows": "Der er overskrifter, men et faktum står det forkerte sted, eller indledningen mangler.",
+     "example": "Under »Mad« står der: »Den trommer på træer.«"
+    },
+    "secure": {
+     "shows": "Indledningen siger, hvad teksten handler om, og hvert afsnit passer til sin overskrift.",
+     "example": "»Hører du nogen tromme i skoven? Så er det nok en flagspætte.«"
+    },
+    "next": {
+     "notYet": "Forløbet »Læse for at lære«, lektion 3: Klip stikordene ud, og læg dem i to bunker først.",
+     "nearly": "Eleven læser hvert afsnit og spørger: »Svarer det på overskriften?«",
+     "secure": "Lektion 2, »Indholdsfortegnelse og stikordsregister«: Eleven laver også en billedtekst eller en faktaboks."
+    }
+   },
+   {
+    "id": "sprog",
+    "name": "Sætninger, stavning og tegn",
+    "kind": "conventions",
+    "label": "Stavning og tegn",
+    "notYet": {
+     "shows": "Det er svært at se, hvor sætningerne slutter.",
+     "example": "»den er sort hvid den har et næb«"
+    },
+    "nearly": {
+     "shows": "De fleste sætninger er rigtige, men de begynder ens.",
+     "example": "»Den er sort. Den spiser larver. Den hakker.«"
+    },
+    "secure": {
+     "shows": "Sætningerne har stort bogstav og tegn, og de begynder på flere måder.",
+     "example": "»Om foråret trommer den på træerne.«"
+    },
+    "next": {
+     "notYet": "Forløbet »Tegn, komma og sætningens led«, lektion 1: Eleven læser højt og sætter punktum, hvor stemmen stopper.",
+     "nearly": "Eleven skifter »den« ud med dyrets navn eller flytter et ord forrest.",
+     "secure": "Forløbet »Retskrivning: ord, man skal tænke over«, lektion 8: Eleven læser teksten baglæns, sætning for sætning, og leder efter stavefejl."
+    }
+   }
+  ]
+ },
+ "da3-dan-mundtlig": {
+  "type": "G3-776",
+  "level": 2,
+  "taskA": "oplaeg:kan",
+  "taskB": "oplaeg:ting",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Fortæl ud fra tre stikordskort. Læreren lytter.",
+  "childNote": "Skriv kun få ord på kortene. Øv dig to gange, før du begynder.",
+  "teacherNote": "Læs opgaven højt dagen før, og giv tid til kortene. Lyt til tre eller fire elever om dagen, i en lille gruppe eller for dig alene; det behøver ikke være foran klassen. Går fortællingen i stå, spørger du: »Hvad står der på det næste kort?« Fortæller et barn om vold eller andre overgreb, så lyt roligt, spørg ikke ud, og lov ikke at holde det hemmeligt. Skriv barnets egne ord ned, og underret straks kommunen. Pligten er din egen, også når du har talt med din leder. Peger mistanken på en forælder, er det kommunen, der taler med hjemmet, ikke dig. Er barnet i fare nu, så ring 112.",
+  "points": [
+   {
+    "id": "indhold",
+    "name": "Har noget at fortælle",
+    "kind": "content",
+    "label": "Indhold",
+    "notYet": {
+     "shows": "Der kommer én eller to sætninger, og så er det slut.",
+     "example": "»Jeg kan spille fodbold. Det er sjovt.«"
+    },
+    "nearly": {
+     "shows": "Der er flere oplysninger, men de kommer lidt tilfældigt.",
+     "example": "»Man skal have en kniv. Nå ja, først skal man finde en pind.«"
+    },
+    "secure": {
+     "shows": "Man lærer noget, og det kommer i en rækkefølge, man kan følge.",
+     "example": "»Først vælger du en frisk gren. Så skærer du altid væk fra dig selv.«"
+    },
+    "next": {
+     "notYet": "Lektion 6, »Forbered en fremlæggelse med stikord og billede«: Eleven tegner det vigtigste på kortet og siger to sætninger om det.",
+     "nearly": "Eleven lægger kortene i rækkefølge og prøver dem af på en makker.",
+     "secure": "Eleven tager et billede eller en ting med og viser det på det rigtige tidspunkt."
+    }
+   },
+   {
+    "id": "kort",
+    "name": "Taler frit ud fra kortene",
+    "kind": "conventions",
+    "label": "Fremlæggelse",
+    "notYet": {
+     "shows": "Alt bliver læst op ord for ord, eller kortene bliver ikke brugt.",
+     "example": "»Kniv. Gren. Skær. Færdig.«"
+    },
+    "nearly": {
+     "shows": "Noget bliver fortalt, noget bliver læst op.",
+     "example": "Eleven begynder hver sætning med det, der står på kortet."
+    },
+    "secure": {
+     "shows": "Kortene er en hjælp, og eleven taler til dem, der lytter.",
+     "example": "Ét ord på kortet bliver til to eller tre sætninger."
+    },
+    "next": {
+     "notYet": "Skriv sætningerne om til ét ord hver.",
+     "nearly": "Eleven øver sig stående, med kortene liggende på bordet.",
+     "secure": "Lektion 7, »Hold fremlæggelsen: stemme, øjne og krop«: Eleven beder selv om ét råd og bruger det næste gang."
+    }
+   },
+   {
+    "id": "stemme",
+    "name": "Er til at forstå",
+    "kind": "conventions",
+    "label": "Tale",
+    "notYet": {
+     "shows": "Meget er svært at forstå, også for den, der sidder tæt på.",
+     "example": "Ordene løber sammen."
+    },
+    "nearly": {
+     "shows": "Man kan forstå det, men alt lyder ens.",
+     "example": "Det sjove og det alvorlige har samme stemme."
+    },
+    "secure": {
+     "shows": "Tempo, pauser og tryk hjælper dem, der lytter.",
+     "example": "Der er en lille pause før det vigtigste."
+    },
+    "next": {
+     "notYet": "Eleven fortæller for en makker og holder en pause efter hver sætning.",
+     "nearly": "Lektion 8, »Samme sætning på forskellige måder«: Eleven prøver den samme sætning med tryk på tre forskellige ord.",
+     "secure": "Eleven lægger selv mærke til, hvornår de andre lytter mest."
+    }
+   }
+  ]
+ },
+ "da3-dan-laesehastighed": {
+  "type": "G3-267",
+  "level": 2,
+  "taskA": "laes:faergen",
+  "taskB": "laes:uret",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Læs teksten højt. Læreren lytter.",
+  "childNote": "Læs først teksten stille for dig selv. Sig til, når du er klar.",
+  "teacherNote": "Giv eleven teksten til stille læsning først. Lyt til tre eller fire elever om dagen et sted, hvor de andre ikke hører med. Går eleven i stå, venter du fem sekunder, før du siger ordet. Tag kun tid, hvis det hjælper dig, og vis den ikke til eleven. Teksten har omkring 80 ord; efter 4. klasse er målet cirka 120 ord i minuttet, så der er god tid endnu. En elev, der er ny i dansk, må gerne høre teksten læst højt først.",
+  "points": [
+   {
+    "id": "ordene",
+    "name": "Læser ordene sikkert",
+    "kind": "content",
+    "label": "Ord",
+    "notYet": {
+     "shows": "Mange ord bliver lydt bogstav for bogstav.",
+     "example": "»t – e – r – m … termo … kande.«"
+    },
+    "nearly": {
+     "shows": "De fleste ord kommer af sig selv. De lange ord skal deles.",
+     "example": "»tand – hjul, tandhjul.«"
+    },
+    "secure": {
+     "shows": "Næsten alle ord kommer af sig selv, og eleven retter sig selv, når det ikke giver mening.",
+     "example": "»… i hendes hånd … nej, hår.«"
+    },
+    "next": {
+     "notYet": "Lektion 1, »Makkerlæsning: kor, ekko og på skift«: Eleven læser den samme lille tekst sammen med en makker tre dage i træk.",
+     "nearly": "Lektion 2, »Ord, jeg kender med det samme«: Eleven øver ordenes slutning og deler de lange ord med en streg.",
+     "secure": "Eleven vælger en bog, der er et trin sværere."
+    }
+   },
+   {
+    "id": "flyd",
+    "name": "Læser, så det lyder som tale",
+    "kind": "conventions",
+    "label": "Flyd",
+    "notYet": {
+     "shows": "Der er en pause efter hvert ord eller hvert andet ord.",
+     "example": "»Vinden … rev … i hendes …«"
+    },
+    "nearly": {
+     "shows": "Ordene hænger sammen, men stemmen går hen over punktum og komma.",
+     "example": "To sætninger bliver til én."
+    },
+    "secure": {
+     "shows": "Der er pauser ved tegnene, og replikkerne lyder, som om nogen siger dem.",
+     "example": "»Hvem har lavet det?« lyder som et spørgsmål."
+    },
+    "next": {
+     "notYet": "Læs selv en sætning, og lad eleven læse den samme bagefter.",
+     "nearly": "Forløbet »Tegneserie, plakat og teater«, lektion 6: Eleven sætter streger for korte og lange pauser.",
+     "secure": "Eleven indtaler en minibog til en yngre klasse."
+    }
+   },
+   {
+    "id": "forstaar",
+    "name": "Forstår teksten",
+    "kind": "content",
+    "label": "Forståelse",
+    "notYet": {
+     "shows": "Eleven kan ikke fortælle, hvad der skete.",
+     "example": "»Det var om en båd.«"
+    },
+    "nearly": {
+     "shows": "Eleven husker én ting fra teksten.",
+     "example": "»Der var kakao i tasken.«"
+    },
+    "secure": {
+     "shows": "Eleven fortæller det vigtigste og kan forklare noget, der ikke står direkte.",
+     "example": "»Malik havde repareret uret, men det var der ingen, der vidste.«"
+    },
+    "next": {
+     "notYet": "Eleven stopper efter hver tredje sætning og siger, hvem det handler om nu.",
+     "nearly": "Lektion 4, »Hvem er hvem? Følg personen gennem teksten«: Eleven finder ud af, hvem »han« og »den« er.",
+     "secure": "Forløbet »Læse historier og vælge bøger«, lektion 4: Eleven stiller selv et spørgsmål mellem linjerne."
+    }
+   }
+  ]
+ },
+ "da3-dan-tegneserie": {
+  "type": "G3-687",
+  "level": 2,
+  "taskA": "hoejt:historie",
+  "taskB": "hoejt:digt",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Fortæl først, hvorfor du har valgt teksten. Læs den så højt.",
+  "childNote": "Et halvt minut er nok. Øv mindst tre gange, før du læser for andre.",
+  "teacherNote": "Eleven vælger selv teksten og får to dage til at øve sig. Lyt til fire eller fem elever om dagen: for dig alene, for en lille gruppe eller for en yngre klasse, som eleven helst vil. Teksten må også være på et andet sprog; så fortæller eleven kort på dansk, hvad den handler om. Lyt, når klassen læser for 0. klasse eller for en lille gruppe, så hver elev ikke skal høres alene to gange på tre uger. En elev, der ikke har lyst til at stå foran andre, kan indtale stykket og lade dig høre optagelsen.",
+  "points": [
+   {
+    "id": "valg",
+    "name": "Vælger en tekst og siger hvorfor",
+    "kind": "content",
+    "label": "Valg af tekst",
+    "notYet": {
+     "shows": "Eleven kan ikke sige, hvad teksten handler om.",
+     "example": "»Det var bare den øverste.«"
+    },
+    "nearly": {
+     "shows": "Eleven siger, at teksten er god, men ikke hvorfor.",
+     "example": "»Den er sjov.«"
+    },
+    "secure": {
+     "shows": "Eleven siger, hvorfor det blev lige netop det stykke.",
+     "example": "»Jeg valgte det, fordi heksen bliver narret af en gås.«"
+    },
+    "next": {
+     "notYet": "Læg tre korte stykker frem, og lad eleven vælge ét.",
+     "nearly": "Eleven begynder med »Jeg valgte det, fordi …«.",
+     "secure": "Forløbet »Skrive til nogen: brev, anmeldelse og nyhed«, lektion 3: Eleven anbefaler bogen skriftligt."
+    }
+   },
+   {
+    "id": "pauser",
+    "name": "Holder pauser, så andre kan følge med",
+    "kind": "conventions",
+    "label": "Pauser",
+    "notYet": {
+     "shows": "Eleven læser uden pauser eller stopper midt i ordene.",
+     "example": "»Så – gik hek – sen ud og lukkede døren hun …«"
+    },
+    "nearly": {
+     "shows": "Der er pause ved punktum, men ikke andre steder.",
+     "example": "Listen med fire ting bliver læst i ét åndedrag."
+    },
+    "secure": {
+     "shows": "Pauserne ligger ved tegnene, og der er en lang pause, hvor det bliver spændende.",
+     "example": "»Så gik døren op … og der stod gåsen.«"
+    },
+    "next": {
+     "notYet": "Forløbet »Læs hurtigt og sikkert«, lektion 1: Vælg et kortere stykke, og læs det sammen først.",
+     "nearly": "Lektion 6, »Læs dit yndlingsstykke højt«: Eleven sætter streger for pauser i teksten og læser den igen.",
+     "secure": "Eleven læser stykket for en, der ikke har bogen, og spørger, hvad der blev spændende."
+    }
+   },
+   {
+    "id": "stemme",
+    "name": "Bruger stemmen til teksten",
+    "kind": "conventions",
+    "label": "Stemme",
+    "notYet": {
+     "shows": "Alt bliver læst med samme stemme, og det er svært at høre, hvem der taler.",
+     "example": "Heksen og gåsen lyder ens."
+    },
+    "nearly": {
+     "shows": "Nogle steder skifter stemmen, for eksempel når nogen råber.",
+     "example": "»STOP!« bliver råbt, svaret bagefter lyder som før."
+    },
+    "secure": {
+     "shows": "Man kan høre, hvem der taler, og om det er uhyggeligt, sjovt eller trist.",
+     "example": "Heksen hvæser, og gåsen svarer roligt."
+    },
+    "next": {
+     "notYet": "Læs én replik på tre måder, og lad eleven vælge en af dem.",
+     "nearly": "Forløbet »Samtale, begrunde og fremlægge«, lektion 8: Eleven øver to replikker med hver sin stemme.",
+     "secure": "Lektion 5, »Vi læser og spiller et lille skuespil«: Eleven tager en stor rolle, næste gang I læser skuespil."
+    }
+   }
+  ]
+ },
+ "da3-dan-modtager": {
+  "type": "G3-779",
+  "level": 2,
+  "taskA": "brev:museum",
+  "taskB": "brev:bibliotek",
+  "lines": 11,
+  "grade": "3",
+  "instruction": "Læs opgaven. Skriv brevet med alle dets dele.",
+  "teacherNote": "Læs opgaven højt. Skriv skolens by på tavlen, så eleverne kan bruge den øverst i brevet. Vælg gerne et af brevene bagefter, og send det rigtigt, kun med fornavne og klasse. Du staver ikke ord. En elev, der til daglig skriver på en computer, må også gøre det nu, uden stavekontrol.",
+  "points": [
+   {
+    "id": "aerinde",
+    "name": "Siger, hvem der skriver, og hvorfor",
+    "kind": "content",
+    "label": "Indhold",
+    "notYet": {
+     "shows": "Læseren kan ikke se, hvad brevet handler om.",
+     "example": "»Hej. Vi vil gerne komme.«"
+    },
+    "nearly": {
+     "shows": "Det er klart, hvad eleven vil, men grunden eller spørgsmålet mangler.",
+     "example": "»Vi vil gerne besøge jer. Vi går i 3. klasse.«"
+    },
+    "secure": {
+     "shows": "Læseren får at vide, hvem der skriver, hvad og hvorfor, og der er et spørgsmål at svare på.",
+     "example": "»Vi læser om vikinger i 3. klasse. Må vi komme og se jeres skib?«"
+    },
+    "next": {
+     "notYet": "Spørg: »Hvem er du? Hvad vil du? Hvorfor?«, og lad eleven svare højt først.",
+     "nearly": "Lektion 5, »Jeg mener, at …: skriv, og begrund«: Eleven tilføjer en begrundelse, der betyder noget for modtageren.",
+     "secure": "Eleven skriver også det svar, museet måske vil give."
+    }
+   },
+   {
+    "id": "dele",
+    "name": "Har alle brevets dele",
+    "kind": "content",
+    "label": "Opbygning",
+    "notYet": {
+     "shows": "Teksten begynder og slutter uden hilsen.",
+     "example": "»Må vi komme på besøg?«"
+    },
+    "nearly": {
+     "shows": "Nogle dele mangler, for eksempel datoen eller navnet.",
+     "example": "»Kære museum«, men intet navn til sidst."
+    },
+    "secure": {
+     "shows": "Sted og dato, hilsen, afslutning og navn står, hvor de skal.",
+     "example": "»Ribe, den 4. april. Kære museum … Med venlig hilsen Nora, 3.a«"
+    },
+    "next": {
+     "notYet": "Lektion 1, »Skriv et brev til en, du ikke kender«: Læg brevets dele i rækkefølge, før eleven skriver.",
+     "nearly": "Eleven sætter et flueben ved hver del i sit eget brev.",
+     "secure": "Eleven laver konvolutten med navn og adresse."
+    }
+   },
+   {
+    "id": "tone",
+    "name": "Skriver høfligt og klart",
+    "kind": "conventions",
+    "label": "Sprog",
+    "notYet": {
+     "shows": "Det er skrevet som til en god ven.",
+     "example": "»Hey! Vi kommer på fredag, ik’?«"
+    },
+    "nearly": {
+     "shows": "Tonen er høflig det meste af vejen. Nogle ord kan ikke læses, eller tegn mangler.",
+     "example": "»Vi vil gerne komme på besøg har I tid«"
+    },
+    "secure": {
+     "shows": "Tonen passer til en, man ikke kender, og sætningerne har stort bogstav og tegn.",
+     "example": "»Vi håber, I har tid. Hvornår passer det jer?«"
+    },
+    "next": {
+     "notYet": "Lektion 2, »Til skolelederen eller til en ven?«: Eleven skriver den samme besked til en ven og til skolelederen.",
+     "nearly": "Eleven læser brevet højt og sætter de tegn, der mangler.",
+     "secure": "Eleven hjælper en anden med at gøre et brev venligere."
+    }
+   }
+  ]
+ },
+ "da3-dan-skrift": {
+  "type": "G3-782",
+  "level": 2,
+  "taskA": "renskrift:efteraar",
+  "taskB": "renskrift:sommer",
+  "lines": 7,
+  "grade": "3",
+  "instruction": "Skriv teksten af med din bedste håndskrift.",
+  "teacherNote": "Skriv teksten på tavlen, og læs den højt. Eleven vælger selv, om bogstaverne skal hænge sammen alle steder eller kun nogle; det vigtige er, at andre kan læse det. Se på hånden undervejs: Hvor bliver blyanten løftet, og hvor hårdt trykker den? Det kan du ikke se på papiret bagefter. En elev, der skriver med venstre hånd, sidder, så albuen er fri. En elev, der til daglig skriver på en computer, skriver kun overskriften i hånden.",
+  "points": [
+   {
+    "id": "form",
+    "name": "Bogstaverne er tydelige",
+    "kind": "content",
+    "label": "Form",
+    "notYet": {
+     "shows": "Flere bogstaver kan ikke kendes fra hinanden.",
+     "example": "n og u er ens, og r ligner v."
+    },
+    "nearly": {
+     "shows": "De fleste er tydelige. Nogle høje og lave bogstaver er lige store.",
+     "example": "l og e har samme højde."
+    },
+    "secure": {
+     "shows": "Alle bogstaver er tydelige, og de høje og lave er lette at skelne.",
+     "example": "g går ned under linjen, og l når op til toppen."
+    },
+    "next": {
+     "notYet": "Lektion 1, »Bogstaver, der hænger sammen«: Vælg to bogstaver, der driller, og skriv dem stort først.",
+     "nearly": "Eleven sætter en prik under de bogstaver, der er for høje eller for lave.",
+     "secure": "Eleven skriver en tekst, der kan hænge på gangen."
+    }
+   },
+   {
+    "id": "sammen",
+    "name": "Hånden bevæger sig jævnt",
+    "kind": "conventions",
+    "label": "Bevægelse",
+    "notYet": {
+     "shows": "Blyanten bliver løftet efter hver streg, og skriften hakker.",
+     "example": "Et ord tager lige så lang tid, som en hel sætning burde."
+    },
+    "nearly": {
+     "shows": "Nogle bogstaver hænger sammen. Andre steder stopper hånden midt i ordet.",
+     "example": "»fal – der«"
+    },
+    "secure": {
+     "shows": "Skriften flyder, og løftene ligger, hvor de passer.",
+     "example": "Ordet »langsomt« bliver skrevet næsten uden stop."
+    },
+    "next": {
+     "notYet": "Lektion 5, »En håndskrift, andre kan læse«: Øv ét par bogstaver ad gangen, til hånden kan det.",
+     "nearly": "Lektion 4, »Skriv sætninger af«: Eleven skriver den samme sætning tre gange og vælger den bedste.",
+     "secure": "Eleven skriver en besked til en makker, som skal kunne læse den med det samme."
+    }
+   },
+   {
+    "id": "opstilling",
+    "name": "Der er luft og orden",
+    "kind": "conventions",
+    "label": "Opstilling",
+    "notYet": {
+     "shows": "Ordene hænger sammen, og linjerne går op og ned.",
+     "example": "»Bladenefalder langsomtned.«"
+    },
+    "nearly": {
+     "shows": "Der er luft mellem ordene, men overskriften drukner, eller linjerne er skæve.",
+     "example": "»Efterår Bladene falder …«"
+    },
+    "secure": {
+     "shows": "Overskriften har sin egen linje, der er luft mellem ordene, og alt er skrevet rigtigt af.",
+     "example": "Teksten er let at læse på en meters afstand."
+    },
+    "next": {
+     "notYet": "Læg en finger efter hvert ord.",
+     "nearly": "Eleven folder papiret i venstre side og begynder hver linje dér.",
+     "secure": "Eleven renskriver en af sine egne tekster til klassens bog."
+    }
+   }
+  ]
  }
 }

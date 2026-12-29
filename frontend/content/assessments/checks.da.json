@@ -9833,6 +9833,3878 @@
      ]
     }
    }
+  },
+  {
+   "unit": "da3-dan-boger",
+   "slug": "laese-historier-og-vaelge-boeger-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Find bogen på biblioteket",
+     "type": "G3-269",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Svaret står i teksten eller mellem linjerne",
+     "type": "G3-738",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Hvad føler hovedpersonen?",
+     "type": "G3-739",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Hvad vil historien fortælle os?",
+     "type": "G3-740",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "239e869ec6a55699",
+       "638f9d9c182e4989"
+      ],
+      [
+       "c3db8a370a020f1f",
+       "7b2550a98ee8214c"
+      ],
+      [
+       "a7bcf2f3b0a3a023",
+       "793b35b83cb6ab18"
+      ],
+      [
+       "e5c18a6595ed0590",
+       "a50ecc41418ac256"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·fagbog",
+       "·raekke"
+      ],
+      [
+       "·linjen",
+       "·mellem"
+      ],
+      [
+       "·let",
+       "·svaer"
+      ],
+      [
+       "·boern",
+       "·dyr"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "40e5b536252ee172",
+       "c2874a431d5365e2"
+      ],
+      [
+       "9c2ce42b00c11fe9",
+       "c277c23f726c7082"
+      ],
+      [
+       "dc9de406471b1b83",
+       "14b7cd0fdab6231d"
+      ],
+      [
+       "122c678594b80641",
+       "19b2dfb8410a7c2e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·raekke",
+       "·fagbog"
+      ],
+      [
+       "·mellem",
+       "·linjen"
+      ],
+      [
+       "·svaer",
+       "·let"
+      ],
+      [
+       "·dyr",
+       "·boern"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-741",
+    "level": 2,
+    "taskA": "bog:historie",
+    "taskB": "bog:person",
+    "points": [
+     {
+      "id": "handling",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "mening",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "saetninger",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "da3-dan-laese-laere",
+   "slug": "laese-for-at-laere-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Mens jeg læser: find nøgleordene",
+     "type": "G3-671",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Hvad handler afsnittet om?",
+     "type": "G3-672",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Ukendte ord: led efter spor i teksten",
+     "type": "G3-973",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Årsag og virkning i en fagtekst",
+     "type": "G3-501",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Fakta eller mening?",
+     "type": "G3-548",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1273e914bf63de0c",
+       "5f91e3a327d12b4c"
+      ],
+      [
+       "c1e9dc1326df0d48",
+       "1da090226b91d091"
+      ],
+      [
+       "315162fd656d5c52",
+       "9ddbb1beb348e6e7"
+      ],
+      [
+       "b4c63e58494c225f",
+       "deef5856c2e6d642"
+      ],
+      [
+       "5f9ef82784c795bb",
+       "2721f6e167bb11a7"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·dyr",
+       "·ting"
+      ],
+      [
+       "·ting",
+       "·dyr"
+      ],
+      [
+       "·goere",
+       "·ting"
+      ],
+      [
+       "·aarsag",
+       "·virkning"
+      ],
+      [
+       "·k-fakta",
+       "·k-mening"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f7668fc341f7fd84",
+       "b1ab53951d36c2e0"
+      ],
+      [
+       "364175824f68a70c",
+       "5cbfefe93c5c662e"
+      ],
+      [
+       "a5c11401f53f91bb",
+       "730f2191a1b0630f"
+      ],
+      [
+       "61feffd54eab6f2a",
+       "1d73bb26ea957697"
+      ],
+      [
+       "49e2e7397689b341",
+       "a78e7e4577bf019b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·ting",
+       "·dyr"
+      ],
+      [
+       "·dyr",
+       "·ting"
+      ],
+      [
+       "·ting",
+       "·goere"
+      ],
+      [
+       "·virkning",
+       "·aarsag"
+      ],
+      [
+       "·k-mening",
+       "·k-fakta"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-dan-navneord",
+   "slug": "navneord-og-tillaegsord-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Navneord, udsagnsord og tillægsord",
+     "type": "G2-275",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "En bil, bilen, biler, bilerne: fire former",
+     "type": "G3-151",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Bog og bøger, mand og mænd: særlige flertalsformer",
+     "type": "G3-532",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Rød bil, rødt hus, røde biler",
+     "type": "G3-452",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Mere spændende, mest spændende",
+     "type": "G3-657",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c48d604ead6fdb13",
+       "bda767d0f7d030e3",
+       "69fe3ff536230645"
+      ],
+      [
+       "fe0219ddb5891c2f",
+       "548df0ed85b96115",
+       "23706ed17acf391d"
+      ],
+      [
+       "7c7ff9cf516cde7f",
+       "9ce097ab575b8e9e"
+      ],
+      [
+       "f4ec086cd8c375f1",
+       "d934c8d3a784051d"
+      ],
+      [
+       "52ffcacedc8a7c44",
+       "8b92dda63578ddcc"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·k-udsagnsord",
+       "·k-navneord",
+       "·k-tillaegsord"
+      ],
+      [
+       "·flere",
+       "·en",
+       "·fleste"
+      ],
+      [
+       "·ens",
+       "·skifter"
+      ],
+      [
+       "·flere",
+       "·et"
+      ],
+      [
+       "·end",
+       "·af-alle"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "dd6c22b244d7ebf9",
+       "4f2745154159a4e0",
+       "df9553ee31cfa273"
+      ],
+      [
+       "91af1b9c4953d49c",
+       "bc3ac356ac2ac45a",
+       "b51763d37bb4e953"
+      ],
+      [
+       "224c0e3fcbeaf16d",
+       "f887949e6e6c925f"
+      ],
+      [
+       "4635f7948031d45e",
+       "ce97cd155c5bfd67"
+      ],
+      [
+       "f56cab449be9d836",
+       "9ca0a6c61caca8f6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·k-navneord",
+       "·k-udsagnsord",
+       "·k-tillaegsord"
+      ],
+      [
+       "·flere",
+       "·fleste",
+       "·en"
+      ],
+      [
+       "·skifter",
+       "·ens"
+      ],
+      [
+       "·et",
+       "·flere"
+      ],
+      [
+       "·af-alle",
+       "·end"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-dan-udsagnsord",
+   "slug": "udsagnsord-nutid-datid-foernutid-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Køre eller kører? R eller ikke r",
+     "type": "G3-246",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Tre slags datid: -ede, -te og en ny form",
+     "type": "G3-152",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Skema over udsagnsord: at læse, læser, læste, har læst",
+     "type": "G2-485",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Førnutid: skal der stå har eller er?",
+     "type": "G3-656",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Flyt historien til i går",
+     "type": "G3-060",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "96be31e46947b185",
+       "9a318a84d0477172"
+      ],
+      [
+       "297c2f8446e29da4",
+       "29e657215fcd3a40"
+      ],
+      [
+       "48456047bb0a3f62",
+       "571adae5e32c45a8"
+      ],
+      [
+       "56569c955df825e0",
+       "c4601bea613624c8"
+      ],
+      [
+       "2bbc9b7e07e19252",
+       "47a0a9d2ef3d0c6d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·uden",
+       "·med"
+      ],
+      [
+       "·regel",
+       "·ny"
+      ],
+      [
+       "·datid",
+       "·foernutid"
+      ],
+      [
+       "·k-har",
+       "·k-er"
+      ],
+      [
+       "·ny",
+       "·regel"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "033f333ce805c193",
+       "f9af299a0b8d0aa6"
+      ],
+      [
+       "9afda18a140a6cc9",
+       "d784e9ce1efd930c"
+      ],
+      [
+       "7d7674294d6e5074",
+       "5a5ac5c6f9b7c01c"
+      ],
+      [
+       "72b0463d24bddcab",
+       "09c35d90f6b374bb"
+      ],
+      [
+       "9a7230881aa26dc6",
+       "df40ec194ff9c8bb"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·med",
+       "·uden"
+      ],
+      [
+       "·ny",
+       "·regel"
+      ],
+      [
+       "·foernutid",
+       "·datid"
+      ],
+      [
+       "·k-er",
+       "·k-har"
+      ],
+      [
+       "·regel",
+       "·ny"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-dan-spaending",
+   "slug": "skrive-spaendende-historie-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "En indledning, der fanger",
+     "type": "G3-744",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Forbindere, der driver historien frem",
+     "type": "G3-746",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Del teksten i afsnit",
+     "type": "G3-004",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "En slutning, der binder historien sammen",
+     "type": "G3-837",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "3b2b4ef3a4c5150a",
+       "46f1dee2a2421dc6"
+      ],
+      [
+       "6a39e512b99964dc",
+       "985904cda66d801a"
+      ],
+      [
+       "7ffc4b15bce5240f"
+      ],
+      [
+       "dbe1c25fd9ac42bf",
+       "8aa10fd40d40196c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·hvad",
+       "·slags"
+      ],
+      [
+       "·lang",
+       "·kort"
+      ],
+      [
+       "·historie"
+      ],
+      [
+       "·vaek",
+       "·loeser"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "37d96351863612b1",
+       "a480d8e2458a7b0c"
+      ],
+      [
+       "8138ce1a707b9ce3",
+       "c9baa9196c259741"
+      ],
+      [
+       "6b7991cf1db09c0c"
+      ],
+      [
+       "2d9ba0f00cbca63b",
+       "2d7913142056b803"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·slags",
+       "·hvad"
+      ],
+      [
+       "·kort",
+       "·lang"
+      ],
+      [
+       "·historie"
+      ],
+      [
+       "·loeser",
+       "·vaek"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-745",
+    "level": 2,
+    "taskA": "sted:loft",
+    "taskB": "sted:havn",
+    "points": [
+     {
+      "id": "sanser",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ordvalg",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sprog",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "da3-dan-stavning",
+   "slug": "retskrivning-3-klasse-og-eller-at",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Og eller at?",
+     "type": "G3-759",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Samme lyd, to ord: hvilket er det?",
+     "type": "G3-771",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "E eller æ? Spørg ordets familie",
+     "type": "G3-153",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Gammel og gamle: når den dobbelte forsvinder",
+     "type": "G3-154",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Sætningsdiktat: lyt, skriv, og ret",
+     "type": "G3-103",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d3032ec82749f49c",
+       "b9119f2226426bcb"
+      ],
+      [
+       "ff0c7168d129c708",
+       "85552feb90e1acf2"
+      ],
+      [
+       "ec6da8d2df333f6c",
+       "71749a39eb043e31"
+      ],
+      [
+       "9a98ec1774d37c1c",
+       "c173abe39ffe0f9e"
+      ],
+      [
+       "a1d04faec447cf7d",
+       "103a84f71eb7251f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·k-at",
+       "·k-og"
+      ],
+      [
+       "·d",
+       "·andet"
+      ],
+      [
+       "·e",
+       "·ae"
+      ],
+      [
+       "·ting",
+       "·goere"
+      ],
+      [
+       "·lang",
+       "·kort"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c0c3398b693115b6",
+       "0362eae94b43eeef"
+      ],
+      [
+       "00ed006739d65f41",
+       "c0b3d28cba316f84"
+      ],
+      [
+       "ce95cbde73c9cfe4",
+       "5d240a2995d3f96d"
+      ],
+      [
+       "c3758b3afb907adf",
+       "db7444dacb253d9d"
+      ],
+      [
+       "963975a3b1af9a63",
+       "efd30a65b9ec8625"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·k-og",
+       "·k-at"
+      ],
+      [
+       "·andet",
+       "·d"
+      ],
+      [
+       "·ae",
+       "·e"
+      ],
+      [
+       "·goere",
+       "·ting"
+      ],
+      [
+       "·kort",
+       "·lang"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-dan-eventyr",
+   "slug": "eventyr-sagn-og-nordiske-guder-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Folkeeventyrets kendetegn",
+     "type": "G3-751",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Eventyr, fabel eller sagn?",
+     "type": "G3-979",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Nordiske guder: Thor, Odin og Loke",
+     "type": "G3-754",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e3415755ee823ede",
+       "7826fe8911592cea"
+      ],
+      [
+       "154339ac42a8bd87",
+       "a90b6c833fc0f787"
+      ],
+      [
+       "63d477783e0c0cba",
+       "74becb628831426c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·folk",
+       "·ting"
+      ],
+      [
+       "·k-sagn",
+       "·k-fabel"
+      ],
+      [
+       "·guder",
+       "·verden"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9df5297e61485f8f",
+       "fcd2dd560ac4adef"
+      ],
+      [
+       "986b05b4735460bb",
+       "8861b9971c4c16b0"
+      ],
+      [
+       "cade56b2ac530011",
+       "91a9369c9f1f4809"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·ting",
+       "·folk"
+      ],
+      [
+       "·k-fabel",
+       "·k-sagn"
+      ],
+      [
+       "·verden",
+       "·guder"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-753",
+    "level": 2,
+    "taskA": "eventyr:trold",
+    "taskB": "eventyr:heks",
+    "points": [
+     {
+      "id": "omvendt",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "opbygning",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sprog",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "da3-dan-smaaord",
+   "slug": "smaa-ord-der-driller-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Sin, hans eller hendes?",
+     "type": "G3-001",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Nogen eller nogle?",
+     "type": "G3-247",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Ligge eller lægge, sidde eller sætte?",
+     "type": "G3-248",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Ender ordet på -ende eller -ene?",
+     "type": "G3-249",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Da eller når?",
+     "type": "G3-155",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "34c971889dc1b68c",
+       "0b4e1bcffe55c49e",
+       "2da2482092b9fc45"
+      ],
+      [
+       "eb48f22a522ac002",
+       "c36f913fcc2a5399"
+      ],
+      [
+       "e05aaebec0137f0b",
+       "59374f596a8723e7"
+      ],
+      [
+       "7cf948dca3db56bc",
+       "4e58a229be029197"
+      ],
+      [
+       "8fdd028d15755ebe",
+       "a88f199cae2ec03c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·andens",
+       "·flere",
+       "·egen"
+      ],
+      [
+       "·k-nogle",
+       "·k-nogen"
+      ],
+      [
+       "·sidder",
+       "·ligger"
+      ],
+      [
+       "·ende",
+       "·ene"
+      ],
+      [
+       "·k-naar",
+       "·k-da"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "4eeb9ceaaae40dd6",
+       "be80198fcc7a7119",
+       "4d3e02faa649add4"
+      ],
+      [
+       "3d8bc1c392100809",
+       "b5c0557d709a9b3e"
+      ],
+      [
+       "93ba323010999727",
+       "56e30f918f3cc92d"
+      ],
+      [
+       "ece48735740dd641",
+       "5aae8743d14bead1"
+      ],
+      [
+       "5a26632ea72556fc",
+       "6c0f814fa6721e50"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·andens",
+       "·egen",
+       "·flere"
+      ],
+      [
+       "·k-nogen",
+       "·k-nogle"
+      ],
+      [
+       "·ligger",
+       "·sidder"
+      ],
+      [
+       "·ene",
+       "·ende"
+      ],
+      [
+       "·k-da",
+       "·k-naar"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-dan-fakta",
+   "slug": "laese-og-skrive-fagtekster-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Læs og forstå en fagtekst",
+     "type": "G3-760",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Søg på nettet med gode søgeord",
+     "type": "G3-762",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Hvem har skrevet teksten, og hvorfor?",
+     "type": "G3-763",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Tabeller og diagrammer i fagtekster",
+     "type": "G3-765",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    5,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "947ff2ff319197bd",
+       "6f9333b6031c6ab2"
+      ],
+      [
+       "f667ee09d0a0a1c3",
+       "65599e8e9be06828"
+      ],
+      [
+       "7682abfd0172fb05",
+       "2e59b0aa38749850",
+       "94d1e71121187f04"
+      ],
+      [
+       "455ef088639bb0e6",
+       "6093d69553ceb8aa"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·svar",
+       "·linje"
+      ],
+      [
+       "·dyr",
+       "·andet"
+      ],
+      [
+       "·k-overtale",
+       "·k-informere",
+       "·k-underholde"
+      ],
+      [
+       "·regn",
+       "·find"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       55,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "137b90d4253236a9",
+       "e898476b93090558"
+      ],
+      [
+       "864d77e08815ed95",
+       "41410933c4eb7aae"
+      ],
+      [
+       "60883df9b480d22d",
+       "490db11fdf88ecf4",
+       "db24e95ba64a64be"
+      ],
+      [
+       "687a2e44f5636bbc",
+       "267d7e49b01c1aa9"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·linje",
+       "·svar"
+      ],
+      [
+       "·andet",
+       "·dyr"
+      ],
+      [
+       "·k-informere",
+       "·k-overtale",
+       "·k-underholde"
+      ],
+      [
+       "·find",
+       "·regn"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       50
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-766",
+    "level": 2,
+    "taskA": "fakta:spaette",
+    "taskB": "fakta:odder",
+    "points": [
+     {
+      "id": "fakta",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "orden",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sprog",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "da3-dan-tegn",
+   "slug": "tegnsaetning-og-komma-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Komma, når vi remser op",
+     "type": "G3-768",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Bolle: find udsagnsleddet",
+     "type": "G3-660",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Kryds: find grundleddet",
+     "type": "G3-661",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Komma foran men, for og så",
+     "type": "G3-156",
+     "tasks": 3
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Replikker: når personerne taler",
+     "type": "G3-747",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "211a3cded30e0fcb",
+       "a4987450401838e4"
+      ],
+      [
+       "770a67ead1b56786",
+       "4136efb1d014f193"
+      ],
+      [
+       "f8914f3a9c6af7e1",
+       "5f3e961c5b21679f"
+      ],
+      [
+       "1690dc4a68c1c77d",
+       "33cb24929e1dc5f2",
+       "7d31f9ddb0932f84"
+      ],
+      [
+       "38340a8ce0ad903c",
+       "eaa160620103f10d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·andet",
+       "·ting"
+      ],
+      [
+       "·foerst",
+       "·omvendt"
+      ],
+      [
+       "·foerst",
+       "·omvendt"
+      ],
+      [
+       "·k-men",
+       "·k-for",
+       "·k-saa"
+      ],
+      [
+       "·raab",
+       "·spoerg"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d0083385e0250b56",
+       "e1a27de964155a28"
+      ],
+      [
+       "9c648bbbb749213c",
+       "e0afe894ec607b92"
+      ],
+      [
+       "e46db346eca4e6e5",
+       "1de8b5706df84940"
+      ],
+      [
+       "33ae4e00384e32c2",
+       "25d014451689534c",
+       "763fb06fddd31eb5"
+      ],
+      [
+       "f1b773ae77bbc15b",
+       "6285c2cf29925f75"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·ting",
+       "·andet"
+      ],
+      [
+       "·omvendt",
+       "·foerst"
+      ],
+      [
+       "·omvendt",
+       "·foerst"
+      ],
+      [
+       "·k-for",
+       "·k-men",
+       "·k-saa"
+      ],
+      [
+       "·spoerg",
+       "·raab"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-dan-digte",
+   "slug": "digte-sange-og-ordspil-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Digte: rim, rytme og sproglige billeder",
+     "type": "G3-755",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Får får får? Bogstavrim, vittigheder og gåder",
+     "type": "G3-157",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Historie, digt eller skuespil?",
+     "type": "G3-684",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "944159901f9d3e04",
+       "8f25c34aaa140c6c"
+      ],
+      [
+       "70f791bf5bda2bf5",
+       "0126aab190317404"
+      ],
+      [
+       "9ad42bfc744795bd",
+       "52043711961c2a88",
+       "fe783340a7f070f1"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·billede",
+       "·rim"
+      ],
+      [
+       "·har",
+       "·er"
+      ],
+      [
+       "·k-historie",
+       "·k-skuespil",
+       "·k-digt"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "00fc0fb230c7a0f0",
+       "3ce7d9df61a00f6c"
+      ],
+      [
+       "dc3ab4700780cd52",
+       "3770073fffff6306"
+      ],
+      [
+       "b70bd799e3dd17da",
+       "9259ef55e8388fc2",
+       "8581c108321ea6b8"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·rim",
+       "·billede"
+      ],
+      [
+       "·er",
+       "·har"
+      ],
+      [
+       "·k-skuespil",
+       "·k-historie",
+       "·k-digt"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-dan-mundtlig",
+   "slug": "fremlaeggelse-og-samtale-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Lyt, og hør det vigtigste",
+     "type": "G3-976",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Vejbeskrivelse: giv, og følg den",
+     "type": "G3-775",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Hold fremlæggelsen: stemme, øjne og krop",
+     "type": "G3-777",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "Samme sætning på forskellige måder",
+     "type": "G3-778",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "4e68da499e117b81",
+       "3613759a66d4af86"
+      ],
+      [
+       "c8abe552c76e4ae2",
+       "0e8e802ee19cadf6"
+      ],
+      [
+       "5f9d9534011a99b8",
+       "a7dd753e6a731f78"
+      ],
+      [
+       "616da1b067ec7819",
+       "47826512383bdce7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·folk",
+       "·dyr"
+      ],
+      [
+       "·foelg",
+       "·klart"
+      ],
+      [
+       "·ros",
+       "·raad"
+      ],
+      [
+       "·andet",
+       "·foerst"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "cab3ba8804e3b8fb",
+       "4f401bf49229042e"
+      ],
+      [
+       "fa09168f88b0c822",
+       "bc3e1c1c21161b19"
+      ],
+      [
+       "a4596fa7f5bd1dc5",
+       "5cf2582f9a0d5e24"
+      ],
+      [
+       "68bd8d04768865a7",
+       "a042e054679f0ade"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·dyr",
+       "·folk"
+      ],
+      [
+       "·klart",
+       "·foelg"
+      ],
+      [
+       "·raad",
+       "·ros"
+      ],
+      [
+       "·foerst",
+       "·andet"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-776",
+    "level": 2,
+    "taskA": "oplaeg:kan",
+    "taskB": "oplaeg:ting",
+    "points": [
+     {
+      "id": "indhold",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "kort",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "stemme",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "da3-dan-ordkundskab",
+   "slug": "ordkundskab-og-talemaader-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Hvem gør det? Bager, lærer, cyklist",
+     "type": "G3-398",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Ord for at gå og ord for at se",
+     "type": "G3-397",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Et ord af to ord: med e, s eller ingenting",
+     "type": "G3-441",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Overbegreb og underbegreb",
+     "type": "G3-442",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Talemåder: hvad betyder de egentlig?",
+     "type": "G3-970",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "20e406174fa2c67c",
+       "54d951e6648e1cc9"
+      ],
+      [
+       "5c8080e69bcf17cc",
+       "be2c4271d8d7e911"
+      ],
+      [
+       "4ece33df700bfae0",
+       "1871d2eeb74d8bdc"
+      ],
+      [
+       "69637384dba6ca6a",
+       "f627fa8b5a48391e"
+      ],
+      [
+       "cd57df1d5dcb9052",
+       "37a3e2aa0dc6ea4e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·er",
+       "·andet"
+      ],
+      [
+       "·goere",
+       "·ting"
+      ],
+      [
+       "·bind",
+       "·en-et"
+      ],
+      [
+       "·over",
+       "·under"
+      ],
+      [
+       "·andet",
+       "·krop"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "24126b93ccfd1c77",
+       "dbc1ef61af8a24e8"
+      ],
+      [
+       "8e3d82a4f2e3ff8a",
+       "74876063e2d7113a"
+      ],
+      [
+       "7802baae4da37ca5",
+       "bcc48264cc2783e9"
+      ],
+      [
+       "5dc567af690e55a9",
+       "c4c686c180f537d1"
+      ],
+      [
+       "fba64c8270f9f53e",
+       "ac4bf085c052af87"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·andet",
+       "·er"
+      ],
+      [
+       "·ting",
+       "·goere"
+      ],
+      [
+       "·en-et",
+       "·bind"
+      ],
+      [
+       "·under",
+       "·over"
+      ],
+      [
+       "·krop",
+       "·andet"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-dan-laesehastighed",
+   "slug": "laes-hurtigt-og-sikkert-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Ord, jeg kender med det samme",
+     "type": "G3-064",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Hvem er hvem? Følg personen gennem teksten",
+     "type": "G3-053",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "6316bc4722f0b6f5",
+       "de407f8a86fcf7f2",
+       "bedbb7236cd24654"
+      ],
+      [
+       "4c311cd6c9097a13",
+       "7c02b14bd7b37279"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·k-ende",
+       "·k-hed",
+       "·k-lig"
+      ],
+      [
+       "·ting",
+       "·folk"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "61740d87714c47ce",
+       "83f80353e5669e37",
+       "939db72cb486ed0a"
+      ],
+      [
+       "7c291495f365a677",
+       "f0038bf3a409c253"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·k-hed",
+       "·k-ende",
+       "·k-lig"
+      ],
+      [
+       "·folk",
+       "·ting"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G3-267",
+    "level": 2,
+    "taskA": "laes:faergen",
+    "taskB": "laes:uret",
+    "points": [
+     {
+      "id": "ordene",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "flyd",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "forstaar",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "da3-dan-tegneserie",
+   "slug": "tegneserie-og-teater-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tegneserier og billedbøger: ord og billede sammen",
+     "type": "G3-758",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Lav en plakat med ord og billede",
+     "type": "G3-783",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Læs dit yndlingsstykke højt",
+     "type": "G3-687",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8d63f3eec01b0ea3",
+       "6972db76a910e1f4"
+      ],
+      [
+       "5c397994cb47647e",
+       "79718d4c8c5ee600"
+      ],
+      [
+       "7e3a8b9ad774f06a",
+       "fcbbbc7d99c8064d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·mellem",
+       "·boble"
+      ],
+      [
+       "·mangler",
+       "·stoerst"
+      ],
+      [
+       "·stemme",
+       "·pause"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6d1e28d83c30109e",
+       "55556c99a06ae029"
+      ],
+      [
+       "2eb48e2c53a317f2",
+       "516f711dac140ec6"
+      ],
+      [
+       "cb40493dd9ff0e87",
+       "def9398b3fb776be"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·boble",
+       "·mellem"
+      ],
+      [
+       "·stoerst",
+       "·mangler"
+      ],
+      [
+       "·pause",
+       "·stemme"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-687",
+    "level": 2,
+    "taskA": "hoejt:historie",
+    "taskB": "hoejt:digt",
+    "points": [
+     {
+      "id": "valg",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "pauser",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "stemme",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "da3-dan-modtager",
+   "slug": "brev-anmeldelse-og-nyhed-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Til skolelederen eller til en ven?",
+     "type": "G3-704",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "En nyhed fra skolen: hvad, hvem, hvornår?",
+     "type": "G3-703",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Jeg mener, at …: skriv, og begrund",
+     "type": "G3-694",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Glemmekassen: beskriv en ting nøjagtigt",
+     "type": "G3-705",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "d551d0014898c69e",
+       "062f430c6976a8ad"
+      ],
+      [
+       "ab8af3f657f5e81a",
+       "b4402cfebda80058"
+      ],
+      [
+       "1b1717a18ba106e2",
+       "7c5abfbc43fceff5"
+      ],
+      [
+       "787dd4232e3810ad",
+       "753009a2d53be818"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·ukendt",
+       "·leder"
+      ],
+      [
+       "·svar",
+       "·rubrik"
+      ],
+      [
+       "·eksempel",
+       "·grund"
+      ],
+      [
+       "·ord",
+       "·finde"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "003240781ba0ca22",
+       "7353617f421418ca"
+      ],
+      [
+       "895ebfee43f0df8f",
+       "96256d96b52d0784"
+      ],
+      [
+       "f8f4a0f558ffd930",
+       "efd97880d2e9ddf0"
+      ],
+      [
+       "f750ceda5af9b648",
+       "40c0c6f5ba196e8d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·leder",
+       "·ukendt"
+      ],
+      [
+       "·rubrik",
+       "·svar"
+      ],
+      [
+       "·grund",
+       "·eksempel"
+      ],
+      [
+       "·finde",
+       "·ord"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-779",
+    "level": 2,
+    "taskA": "brev:museum",
+    "taskB": "brev:bibliotek",
+    "points": [
+     {
+      "id": "aerinde",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "dele",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "tone",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "da3-dan-net",
+   "slug": "skrive-paa-nettet-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Passer det? Tjek en påstand",
+     "type": "G3-047",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hvis billede, hvis tekst? Spørg først",
+     "type": "G3-020",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Tænk på modtageren, når du skriver på nettet",
+     "type": "G3-784",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f2b160a0265ee0ae",
+       "e34aaf406537115a"
+      ],
+      [
+       "8391ba998d36aedc",
+       "0a4d64c7cf42323f"
+      ],
+      [
+       "6e1fadeb7188ed79",
+       "af782648dabacd2e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·hvem",
+       "·tjek"
+      ],
+      [
+       "·mangler",
+       "·maa"
+      ],
+      [
+       "·klar",
+       "·hjaelp"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e9863019c239a31a",
+       "d8f343f7e531058e"
+      ],
+      [
+       "bcfa25b1b2ed5a63",
+       "d8231480176a214e"
+      ],
+      [
+       "31be36c95eb99793",
+       "ec7900f870fa136a"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·tjek",
+       "·hvem"
+      ],
+      [
+       "·maa",
+       "·mangler"
+      ],
+      [
+       "·hjaelp",
+       "·klar"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da3-dan-skrift",
+   "slug": "sammenbundet-haandskrift-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Store bogstaver og hele ord",
+     "type": "G2-384",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Skriv sætninger af",
+     "type": "G3-401",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "7b2e5a63a342e18e",
+       "8377451e12939546"
+      ],
+      [
+       "1925281e7c0f91ee",
+       "f1784e3c992cfca6"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·op",
+       "·ned"
+      ],
+      [
+       "·kort",
+       "·lang"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "bc32039caff7839e",
+       "3e6c56606c735ef2"
+      ],
+      [
+       "5b7686a437caed5d",
+       "779c99ac576bd51b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·ned",
+       "·op"
+      ],
+      [
+       "·lang",
+       "·kort"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G3-782",
+    "level": 2,
+    "taskA": "renskrift:efteraar",
+    "taskB": "renskrift:sommer",
+    "points": [
+     {
+      "id": "form",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sammen",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "opstilling",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "da3-dan-norden",
+   "slug": "dansk-norsk-svensk-3-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Dansk, norsk og svensk: forstår vi hinanden?",
+     "type": "G3-162",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ordtvillinger på dansk og svensk",
+     "type": "G3-159",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Læs en tekst på norsk",
+     "type": "G3-161",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Tale og skrift: hvad er forskellen?",
+     "type": "G3-707",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "81818ab27d1e561e",
+       "81e1c2b27578f8b1"
+      ],
+      [
+       "a623178f579ddafb",
+       "c003f080562acb41"
+      ],
+      [
+       "de86b67456180086",
+       "b5067054e308ab09"
+      ],
+      [
+       "20a9f758f3bbdcb4",
+       "c72b2210c93503be"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·svensk",
+       "·norsk"
+      ],
+      [
+       "·moenster",
+       "·laes"
+      ],
+      [
+       "·sker",
+       "·ting"
+      ],
+      [
+       "·fyld",
+       "·kort"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "654b3cb4b7ecc24d",
+       "3c67dfc39a86c83d"
+      ],
+      [
+       "ca6de376c2dd2485",
+       "4f5674d0a75079cb"
+      ],
+      [
+       "f5c996ba91f13984",
+       "4edcfc0f51751f3a"
+      ],
+      [
+       "1a433f19af1a4fa0",
+       "1c76c97b4bea3d2f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·norsk",
+       "·svensk"
+      ],
+      [
+       "·laes",
+       "·moenster"
+      ],
+      [
+       "·ting",
+       "·sker"
+      ],
+      [
+       "·kort",
+       "·fyld"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
   }
  ]
 }

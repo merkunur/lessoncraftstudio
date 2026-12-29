@@ -3178,6 +3178,9 @@
   "G3-063": {
    "family": "synonyms"
   },
+  "G3-064": {
+   "family": "cloze"
+  },
   "G3-065": {
    "family": "reading-comprehension",
    "kind": "lesson"
@@ -3573,6 +3576,18 @@
   "G3-241": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G3-246": {
+   "family": "verb-forms"
+  },
+  "G3-247": {
+   "family": "spelling-rules"
+  },
+  "G3-248": {
+   "family": "verb-forms"
+  },
+  "G3-249": {
+   "family": "spelling-rules"
   },
   "G3-261": {
    "family": "verb-forms"

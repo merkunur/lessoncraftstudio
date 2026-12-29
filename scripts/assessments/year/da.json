@@ -1206,6 +1206,471 @@
      "reason": "Learned for good in the first half of 1. klasse: in August of 2. klasse the check asks what the summer loosens."
     }
    ]
+  },
+  {
+   "id": "year-3-literacy-end",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "evaluering-dansk-3-klasse",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "da3-dan-boger",
+     "lesson": "3:central-message",
+     "n": 6,
+     "title": "Hvad vil historien fortælle os?",
+     "type": "G3-740",
+     "rank": null,
+     "placed": "What the story is really about: the step from 2. klasse.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-laese-laere",
+     "lesson": "3:main-idea-key-details",
+     "n": 3,
+     "title": "Hvad handler afsnittet om?",
+     "type": "G3-672",
+     "rank": null,
+     "placed": "What a paragraph is about: the child needs it in every subject of 4. klasse.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-navneord",
+     "lesson": "3:plural-nouns",
+     "n": 3,
+     "title": "Bog og bøger, mand og mænd: særlige flertalsformer",
+     "type": "G3-532",
+     "rank": null,
+     "placed": "The plural that changes its vowel or stays the same.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-udsagnsord",
+     "lesson": "3:past-tense-endings",
+     "n": 3,
+     "title": "Tre slags datid: -ede, -te og en ny form",
+     "type": "G3-152",
+     "rank": null,
+     "placed": "The three kinds of past tense; the r was asked in January.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-stavning",
+     "lesson": "3:double-consonant-before-ending",
+     "n": 4,
+     "title": "Gammel og gamle: når den dobbelte forsvinder",
+     "type": "G3-154",
+     "rank": null,
+     "placed": "The rule used on a word that grows; og and at were asked in January.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-smaaord",
+     "lesson": "3:nogen-or-nogle",
+     "n": 4,
+     "title": "Nogen eller nogle?",
+     "type": "G3-247",
+     "rank": null,
+     "placed": "A pair no ear can tell apart.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-fakta",
+     "lesson": "3:answer-with-evidence",
+     "n": 1,
+     "title": "Læs og forstå en fagtekst",
+     "type": "G3-760",
+     "rank": null,
+     "placed": "The answer and the line that proves it.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-tegn",
+     "lesson": "3:commas-in-lists",
+     "n": 3,
+     "title": "Komma, når vi remser op",
+     "type": "G3-768",
+     "rank": null,
+     "placed": "The first comma every child must be sure of.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-ordkundskab",
+     "lesson": "3:compound-nouns-and-linking-letters",
+     "n": 6,
+     "title": "Et ord af to ord: med e, s eller ingenting",
+     "type": "G3-441",
+     "rank": null,
+     "placed": "The long words and the letter between them.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-modtager",
+     "lesson": "3:write-for-a-reader",
+     "n": 2,
+     "title": "Til skolelederen eller til en ven?",
+     "type": "G3-704",
+     "rank": null,
+     "placed": "Who will read it decides how it is written.",
+     "level": 2
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da3-dan-spaending",
+     "lesson": "3:story-opening",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da3-dan-eventyr",
+     "lesson": "3:folk-tale-features",
+     "reason": "An evaluering of 3. klasse stays at ten short parts."
+    },
+    {
+     "unit": "da3-dan-digte",
+     "lesson": "3:chapters-scenes-stanzas",
+     "reason": "An evaluering of 3. klasse stays at ten short parts."
+    },
+    {
+     "unit": "da3-dan-mundtlig",
+     "lesson": "3:listen-for-main-idea",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da3-dan-laesehastighed",
+     "lesson": "3:word-fluency",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da3-dan-tegneserie",
+     "lesson": "3:comics-and-picture-books",
+     "reason": "An evaluering of 3. klasse stays at ten short parts."
+    },
+    {
+     "unit": "da3-dan-net",
+     "lesson": "3:check-a-claim",
+     "reason": "An evaluering of 3. klasse stays at ten short parts."
+    },
+    {
+     "unit": "da3-dan-skrift",
+     "lesson": "2:cursive-writing#store-bogstaver-og-hele-ord",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da3-dan-norden",
+     "lesson": "3:nordic-neighbours",
+     "reason": "Taught in the last two weeks of the year; the check of the unit asks it."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-middle",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "evaluering-dansk-3-klasse",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "da3-dan-boger",
+     "lesson": "3:story-evidence",
+     "n": 4,
+     "title": "Svaret står i teksten eller mellem linjerne",
+     "type": "G3-738",
+     "rank": null,
+     "placed": "The answer on the line and between the lines: every story of the autumn asked it.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-laese-laere",
+     "lesson": "3:context-clues",
+     "n": 5,
+     "title": "Ukendte ord: led efter spor i teksten",
+     "type": "G3-973",
+     "rank": null,
+     "placed": "Finding out what a word means from the words around it.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-navneord",
+     "lesson": "3:endings-that-agree",
+     "n": 4,
+     "title": "Rød bil, rødt hus, røde biler",
+     "type": "G3-452",
+     "rank": null,
+     "placed": "The ending of the adjective, in every text the child writes.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-udsagnsord",
+     "lesson": "3:infinitive-or-present",
+     "n": 2,
+     "title": "Køre eller kører? R eller ikke r",
+     "type": "G3-246",
+     "rank": null,
+     "placed": "The r that is not heard.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-spaending",
+     "lesson": "3:paragraphs",
+     "n": 5,
+     "title": "Del teksten i afsnit",
+     "type": "G3-004",
+     "rank": null,
+     "placed": "Where a new paragraph begins: used again in the fact texts after New Year.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-stavning",
+     "lesson": "3:och-or-att",
+     "n": 1,
+     "title": "Og eller at?",
+     "type": "G3-759",
+     "rank": null,
+     "placed": "og or at, the fault that stays longest.",
+     "level": 2
+    },
+    {
+     "unit": "da3-dan-smaaord",
+     "lesson": "3:sin-or-hans",
+     "n": 2,
+     "title": "Sin, hans eller hendes?",
+     "type": "G3-001",
+     "rank": null,
+     "placed": "Taught in the last weeks before the check.",
+     "level": 2
+    }
+   ],
+   "taughtBy": {
+    "half": 157.5,
+    "of": 315,
+    "units": [
+     {
+      "unit": "da3-dan-boger",
+      "lastDay": 16
+     },
+     {
+      "unit": "da3-dan-laese-laere",
+      "lastDay": 32
+     },
+     {
+      "unit": "da3-dan-navneord",
+      "lastDay": 48
+     },
+     {
+      "unit": "da3-dan-udsagnsord",
+      "lastDay": 71
+     },
+     {
+      "unit": "da3-dan-spaending",
+      "lastDay": 94
+     },
+     {
+      "unit": "da3-dan-stavning",
+      "lastDay": 117
+     },
+     {
+      "unit": "da3-dan-eventyr",
+      "lastDay": 140
+     },
+     {
+      "unit": "da3-dan-smaaord",
+      "lastDay": 156
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "da3-dan-eventyr",
+     "lesson": "3:folk-tale-features",
+     "reason": "Asked in the check of the unit, which ends just before."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-beginning",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "evaluering-dansk-3-klasse",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "da2-dan-dobbelt",
+     "lesson": "2:spelling-rules",
+     "n": 2,
+     "title": "Kort vokal foran to ens konsonanter",
+     "type": "G2-704",
+     "rank": null,
+     "ruled": "The double consonant after a short vowel: the rule comes back with a new step in week 13."
+    },
+    {
+     "unit": "da2-dan-saetninger",
+     "lesson": "2:sentence-boundaries",
+     "n": 2,
+     "title": "Stort bogstav og punktum",
+     "type": "G2-274",
+     "rank": null,
+     "ruled": "Where a sentence stops: every text of the year needs it."
+    },
+    {
+     "unit": "da2-dan-stumme",
+     "lesson": "2:silent-t-and-g",
+     "n": 4,
+     "title": "Stumt g og t: bogstaver, vi ikke hører",
+     "type": "G2-177",
+     "rank": null,
+     "ruled": "The ending -ig, where the letter is not heard: week 6 of 3. klasse builds on it."
+    },
+    {
+     "unit": "da2-dan-laes-svar",
+     "lesson": "2:read-and-answer#laes-og-svar-bageren-og-skovturen",
+     "n": 1,
+     "title": "Læs og svar: bageren og skovturen",
+     "type": "G2-272",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:read-and-answer",
+       "n": 2,
+       "title": "Læs og svar: en dag på stranden",
+       "type": "G2-254"
+      },
+      {
+       "lesson": "2:read-and-answer#rigtigt-eller-forkert-find-det-i",
+       "n": 3,
+       "title": "Rigtigt eller forkert? Find det i teksten",
+       "type": "G1-504"
+      },
+      {
+       "lesson": "2:cloze-context",
+       "n": 4,
+       "title": "Sæt ordene ind i historien",
+       "type": "G2-350"
+      },
+      {
+       "lesson": "2:library-visit",
+       "n": 5,
+       "title": "Vi besøger biblioteket",
+       "type": "G2-663"
+      }
+     ]
+    },
+    {
+     "unit": "da2-dan-navneord",
+     "lesson": "2:compare-with-adjectives",
+     "n": 5,
+     "title": "Vi sammenligner: ny, nyere, nyest",
+     "type": "G2-718",
+     "rank": null,
+     "ruled": "Week 5 of 3. klasse builds on it."
+    },
+    {
+     "unit": "da2-dan-udsagnsord",
+     "lesson": "2:verb-forms#nutid-og-datid-i-saetninger",
+     "n": 3,
+     "title": "Nutid og datid i sætninger",
+     "type": "G2-334",
+     "rank": null,
+     "ruled": "Now and yesterday: weeks 7 to 9 build on it."
+    },
+    {
+     "unit": "da2-dan-ordkundskab",
+     "lesson": "2:synonyms",
+     "n": 2,
+     "title": "Synonymer",
+     "type": "G2-358",
+     "rank": null,
+     "ruled": "Another word for the same: needed for finding out new words in weeks 3 and 4."
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "da2-dan-mundtlig",
+     "lesson": "2:build-on-others-talk",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "da2-dan-navneord",
+     "lesson": "1:word-classes",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "da2-dan-udsagnsord",
+     "lesson": "1:pronouns",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "da2-dan-ordkundskab",
+     "lesson": "1:alphabetical-order",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "da2-dan-digte",
+     "lesson": "2:spoken-and-written-language",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "da2-dan-laese-hoejt",
+     "lesson": "2:read-aloud-with-marks",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "da2-dan-fakta",
+     "lesson": "2:animal-fact-file",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "da2-dan-breve",
+     "lesson": "2:write-an-invitation",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "da2-dan-film",
+     "lesson": "2:talk-about-a-film",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da2-dan-laesestrategier",
+     "lesson": "2:hard-words-detective",
+     "reason": "Learned in the autumn of 2. klasse and used in every text since: in August of 3. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da2-dan-dobbelt",
+     "lesson": "2:dictation-vowel-length",
+     "reason": "A dictation in the second week finds everything at once and shows no single gap."
+    },
+    {
+     "unit": "da2-dan-saetninger",
+     "lesson": "2:sentence-types",
+     "reason": "Learned in the autumn of 2. klasse and used in every text since: in August of 3. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da2-dan-stumme",
+     "lesson": "2:hv-words",
+     "reason": "Learned in the autumn of 2. klasse and used in every text since: in August of 3. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da2-dan-lyde",
+     "lesson": "2:ei-sound-eg-egn",
+     "reason": "Learned in the autumn of 2. klasse and used in every text since: in August of 3. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da2-dan-eventyr",
+     "lesson": "2:fairy-tale-features",
+     "reason": "Fairy tales come back from the ground in week 16."
+    },
+    {
+     "unit": "da2-dan-skrive",
+     "lesson": "2:revise-edit-story",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    }
+   ]
   }
  ],
  "rulings": {
@@ -1820,6 +2285,275 @@
      ],
      "level": 2,
      "reason": "Finding the right page in a book."
+    }
+   ]
+  },
+  "year-3-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "da2-dan-laesestrategier",
+     "lesson": "2:hard-words-detective",
+     "reason": "Learned in the autumn of 2. klasse and used in every text since: in August of 3. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da2-dan-dobbelt",
+     "lesson": "2:dictation-vowel-length",
+     "reason": "A dictation in the second week finds everything at once and shows no single gap."
+    },
+    {
+     "unit": "da2-dan-saetninger",
+     "lesson": "2:sentence-types",
+     "reason": "Learned in the autumn of 2. klasse and used in every text since: in August of 3. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da2-dan-stumme",
+     "lesson": "2:hv-words",
+     "reason": "Learned in the autumn of 2. klasse and used in every text since: in August of 3. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da2-dan-lyde",
+     "lesson": "2:ei-sound-eg-egn",
+     "reason": "Learned in the autumn of 2. klasse and used in every text since: in August of 3. klasse the check asks what the summer loosens."
+    },
+    {
+     "unit": "da2-dan-eventyr",
+     "lesson": "2:fairy-tale-features",
+     "reason": "Fairy tales come back from the ground in week 16."
+    },
+    {
+     "unit": "da2-dan-skrive",
+     "lesson": "2:revise-edit-story",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da2-dan-dobbelt",
+     "lesson": "2:spelling-rules",
+     "reason": "The double consonant after a short vowel: the rule comes back with a new step in week 13."
+    },
+    {
+     "unit": "da2-dan-stumme",
+     "lesson": "2:silent-t-and-g",
+     "reason": "The ending -ig, where the letter is not heard: week 6 of 3. klasse builds on it."
+    },
+    {
+     "unit": "da2-dan-saetninger",
+     "lesson": "2:sentence-boundaries",
+     "reason": "Where a sentence stops: every text of the year needs it."
+    },
+    {
+     "unit": "da2-dan-navneord",
+     "lesson": "2:compare-with-adjectives",
+     "reason": "Week 5 of 3. klasse builds on it."
+    },
+    {
+     "unit": "da2-dan-udsagnsord",
+     "lesson": "2:verb-forms#nutid-og-datid-i-saetninger",
+     "reason": "Now and yesterday: weeks 7 to 9 build on it."
+    },
+    {
+     "unit": "da2-dan-ordkundskab",
+     "lesson": "2:synonyms",
+     "reason": "Another word for the same: needed for finding out new words in weeks 3 and 4."
+    }
+   ]
+  },
+  "year-3-literacy-middle": {
+   "drop": [
+    {
+     "unit": "da3-dan-eventyr",
+     "lesson": "3:folk-tale-features",
+     "reason": "Asked in the check of the unit, which ends just before."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da3-dan-boger",
+     "lessons": [
+      "3:story-evidence"
+     ],
+     "level": 2,
+     "reason": "The answer on the line and between the lines: every story of the autumn asked it."
+    },
+    {
+     "unit": "da3-dan-laese-laere",
+     "lessons": [
+      "3:context-clues"
+     ],
+     "level": 2,
+     "reason": "Finding out what a word means from the words around it."
+    },
+    {
+     "unit": "da3-dan-navneord",
+     "lessons": [
+      "3:endings-that-agree"
+     ],
+     "level": 2,
+     "reason": "The ending of the adjective, in every text the child writes."
+    },
+    {
+     "unit": "da3-dan-udsagnsord",
+     "lessons": [
+      "3:infinitive-or-present"
+     ],
+     "level": 2,
+     "reason": "The r that is not heard."
+    },
+    {
+     "unit": "da3-dan-spaending",
+     "lessons": [
+      "3:paragraphs"
+     ],
+     "level": 2,
+     "reason": "Where a new paragraph begins: used again in the fact texts after New Year."
+    },
+    {
+     "unit": "da3-dan-stavning",
+     "lessons": [
+      "3:och-or-att"
+     ],
+     "level": 2,
+     "reason": "og or at, the fault that stays longest."
+    },
+    {
+     "unit": "da3-dan-smaaord",
+     "lessons": [
+      "3:sin-or-hans"
+     ],
+     "level": 2,
+     "reason": "Taught in the last weeks before the check."
+    }
+   ]
+  },
+  "year-3-literacy-end": {
+   "drop": [
+    {
+     "unit": "da3-dan-spaending",
+     "lesson": "3:story-opening",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da3-dan-eventyr",
+     "lesson": "3:folk-tale-features",
+     "reason": "An evaluering of 3. klasse stays at ten short parts."
+    },
+    {
+     "unit": "da3-dan-digte",
+     "lesson": "3:chapters-scenes-stanzas",
+     "reason": "An evaluering of 3. klasse stays at ten short parts."
+    },
+    {
+     "unit": "da3-dan-mundtlig",
+     "lesson": "3:listen-for-main-idea",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da3-dan-laesehastighed",
+     "lesson": "3:word-fluency",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da3-dan-tegneserie",
+     "lesson": "3:comics-and-picture-books",
+     "reason": "An evaluering of 3. klasse stays at ten short parts."
+    },
+    {
+     "unit": "da3-dan-net",
+     "lesson": "3:check-a-claim",
+     "reason": "An evaluering of 3. klasse stays at ten short parts."
+    },
+    {
+     "unit": "da3-dan-skrift",
+     "lesson": "2:cursive-writing#store-bogstaver-og-hele-ord",
+     "reason": "The teacher sees this in the last part of the unit check, where the child speaks, reads aloud or writes itself."
+    },
+    {
+     "unit": "da3-dan-norden",
+     "lesson": "3:nordic-neighbours",
+     "reason": "Taught in the last two weeks of the year; the check of the unit asks it."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da3-dan-boger",
+     "lessons": [
+      "3:central-message"
+     ],
+     "level": 2,
+     "reason": "What the story is really about: the step from 2. klasse."
+    },
+    {
+     "unit": "da3-dan-laese-laere",
+     "lessons": [
+      "3:main-idea-key-details"
+     ],
+     "level": 2,
+     "reason": "What a paragraph is about: the child needs it in every subject of 4. klasse."
+    },
+    {
+     "unit": "da3-dan-navneord",
+     "lessons": [
+      "3:plural-nouns"
+     ],
+     "level": 2,
+     "reason": "The plural that changes its vowel or stays the same."
+    },
+    {
+     "unit": "da3-dan-udsagnsord",
+     "lessons": [
+      "3:past-tense-endings"
+     ],
+     "level": 2,
+     "reason": "The three kinds of past tense; the r was asked in January."
+    },
+    {
+     "unit": "da3-dan-stavning",
+     "lessons": [
+      "3:double-consonant-before-ending"
+     ],
+     "level": 2,
+     "reason": "The rule used on a word that grows; og and at were asked in January."
+    },
+    {
+     "unit": "da3-dan-smaaord",
+     "lessons": [
+      "3:nogen-or-nogle"
+     ],
+     "level": 2,
+     "reason": "A pair no ear can tell apart."
+    },
+    {
+     "unit": "da3-dan-fakta",
+     "lessons": [
+      "3:answer-with-evidence"
+     ],
+     "level": 2,
+     "reason": "The answer and the line that proves it."
+    },
+    {
+     "unit": "da3-dan-tegn",
+     "lessons": [
+      "3:commas-in-lists"
+     ],
+     "level": 2,
+     "reason": "The first comma every child must be sure of."
+    },
+    {
+     "unit": "da3-dan-ordkundskab",
+     "lessons": [
+      "3:compound-nouns-and-linking-letters"
+     ],
+     "level": 2,
+     "reason": "The long words and the letter between them."
+    },
+    {
+     "unit": "da3-dan-modtager",
+     "lessons": [
+      "3:write-for-a-reader"
+     ],
+     "level": 2,
+     "reason": "Who will read it decides how it is written."
     }
    ]
   }

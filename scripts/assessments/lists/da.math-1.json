@@ -1,3 +1,1626 @@
 {
- "$comment": "Rulings of the lane math-1, Danish (kinds: lists/en.json, lists/fi.math-1.json). Only this lane's team writes here."
+ "$comment": "What the tjek and evalueringer of 1. klasse in matematik take (batch da-units-math-k1, 2026-12-29). Laid over lists/da.json by build-checks.js. Written by drafts/checks.build.js of the batch.",
+ "listenMark": "^(da1-mat-|year-1-math)",
+ "pickCards": {
+  "year-1-math-beginning|G1-114": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*størst\\?).*→\\s*9$",
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*mindst\\?).*→\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*størst\\?).*→\\s*8$",
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*mindst\\?).*→\\s*2$"
+   ]
+  },
+  "year-1-math-beginning|G1-106": {
+   "A": [
+    "^(?=.*Fem\\s*felter\\s*er\\s*fyldt\\.\\s*Hvor\\s*mange\\s*mangler\\s*der\\s*for\\s*at\\s*få\\s*ti\\?).*→\\s*5$",
+    "^(?=.*Otte\\s*felter\\s*er\\s*fyldt\\.\\s*Hvor\\s*mange\\s*mangler\\s*der\\s*for\\s*at\\s*få\\s*ti\\?).*→\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Tre\\s*felter\\s*er\\s*fyldt\\.\\s*Hvor\\s*mange\\s*mangler\\s*der\\s*for\\s*at\\s*få\\s*ti\\?).*→\\s*7$",
+    "^(?=.*Ni\\s*felter\\s*er\\s*fyldt\\.\\s*Hvor\\s*mange\\s*mangler\\s*der\\s*for\\s*at\\s*få\\s*ti\\?).*→\\s*1$"
+   ]
+  },
+  "year-1-math-beginning|G1-444": {
+   "A": [
+    "^(?=.*Der\\s*var\\s*syv\\s*balloner\\.\\s*Tre\\s*sprang\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*tilbage\\?).*→\\s*4$",
+    "^(?=.*Der\\s*holdt\\s*seks\\s*busser\\.\\s*En\\s*kørte\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*tilbage\\?).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Der\\s*sad\\s*otte\\s*katte\\s*på\\s*muren\\.\\s*Fire\\s*hoppede\\s*ned\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*tilbage\\?).*→\\s*4$",
+    "^(?=.*Der\\s*lå\\s*syv\\s*pærer\\s*i\\s*skålen\\.\\s*To\\s*blev\\s*spist\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*tilbage\\?).*→\\s*5$"
+   ]
+  },
+  "year-1-math-beginning|G1-564": {
+   "A": [
+    "^(?=.*Tæl\\s*bamserne\\.\\s*Hvor\\s*mange\\s*er\\s*der\\?).*→\\s*12$",
+    "^(?=.*Tæl\\s*bananerne\\.\\s*Hvor\\s*mange\\s*er\\s*der\\?).*→\\s*15$"
+   ],
+   "B": [
+    "^(?=.*Tæl\\s*bøgerne\\.\\s*Hvor\\s*mange\\s*er\\s*der\\?).*→\\s*11$",
+    "^(?=.*Tæl\\s*hundene\\.\\s*Hvor\\s*mange\\s*er\\s*der\\?).*→\\s*14$"
+   ]
+  },
+  "year-1-math-beginning|G1-381": {
+   "A": [
+    "^(?=.*Hvilken\\s*form\\s*er\\s*en\\s*trekant\\?).*→\\s*en\\s*trekant$",
+    "^(?=.*Hvilken\\s*form\\s*er\\s*et\\s*kvadrat\\?).*→\\s*et\\s*kvadrat$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*form\\s*er\\s*en\\s*cirkel\\?).*→\\s*en\\s*cirkel$",
+    "^(?=.*Hvilken\\s*form\\s*er\\s*en\\s*firkant\\?).*→\\s*en\\s*firkant$"
+   ]
+  },
+  "year-1-math-beginning|G1-146": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*biler\\s*er\\s*der\\?).*→\\s*6$",
+    "^(?=.*Hvor\\s*mange\\s*kaniner\\s*er\\s*der\\?).*→\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*får\\s*er\\s*der\\?).*→\\s*5$",
+    "^(?=.*Hvor\\s*mange\\s*drager\\s*er\\s*der\\?).*→\\s*4$"
+   ]
+  },
+  "da1-mat-tal-til-10|G1-114": {
+   "A": [
+    "^(?=.*Hvilket\\s*tegn\\s*passer\\?)(?=.*7\\s*\\s*__\\s*\\s*4).*→\\s*>$",
+    "^(?=.*Hvilket\\s*tegn\\s*passer\\?)(?=.*3\\s*\\s*__\\s*\\s*8).*→\\s*<$",
+    "^(?=.*Hvilket\\s*tegn\\s*passer\\?)(?=.*5\\s*\\s*__\\s*\\s*5).*→\\s*=$",
+    "^(?=.*Hvilket\\s*tegn\\s*passer\\?)(?=.*6\\s*\\s*__\\s*\\s*9).*→\\s*<$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tegn\\s*passer\\?)(?=.*8\\s*\\s*__\\s*\\s*3).*→\\s*>$",
+    "^(?=.*Hvilket\\s*tegn\\s*passer\\?)(?=.*2\\s*\\s*__\\s*\\s*6).*→\\s*<$",
+    "^(?=.*Hvilket\\s*tegn\\s*passer\\?)(?=.*9\\s*\\s*__\\s*\\s*7).*→\\s*>$",
+    "^(?=.*Hvilket\\s*tegn\\s*passer\\?)(?=.*4\\s*\\s*__\\s*\\s*4).*→\\s*=$"
+   ]
+  },
+  "da1-mat-tal-til-10|K-415": {
+   "A": [
+    "^(?=.*Del\\s*tallet\\s*i\\s*to\\.)(?=.*7\\s*er\\s*3\\s*og).*→\\s*4$",
+    "^(?=.*Del\\s*tallet\\s*i\\s*to\\.)(?=.*8\\s*er\\s*6\\s*og).*→\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Del\\s*tallet\\s*i\\s*to\\.)(?=.*7\\s*er\\s*2\\s*og).*→\\s*5$",
+    "^(?=.*Del\\s*tallet\\s*i\\s*to\\.)(?=.*8\\s*er\\s*5\\s*og).*→\\s*3$"
+   ]
+  },
+  "da1-mat-tal-til-10|G1-106": {
+   "A": [
+    "^(?=.*Hvem\\s*mangler\\?)(?=.*7\\s*og).*→\\s*3$",
+    "^(?=.*Hvem\\s*mangler\\?)(?=.*4\\s*og).*→\\s*6$",
+    "^(?=.*Hvem\\s*mangler\\?)(?=.*9\\s*og).*→\\s*1$",
+    "^(?=.*Hvem\\s*mangler\\?)(?=.*5\\s*og).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Hvem\\s*mangler\\?)(?=.*8\\s*og).*→\\s*2$",
+    "^(?=.*Hvem\\s*mangler\\?)(?=.*3\\s*og).*→\\s*7$",
+    "^(?=.*Hvem\\s*mangler\\?)(?=.*1\\s*og).*→\\s*9$",
+    "^(?=.*Hvem\\s*mangler\\?)(?=.*6\\s*og).*→\\s*4$"
+   ]
+  },
+  "da1-mat-tal-til-10|G1-266": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*skal\\s*stå\\s*øverst\\?).*→\\s*7$",
+    "^(?=.*Hvilket\\s*tal\\s*skal\\s*stå\\s*øverst\\?).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*skal\\s*stå\\s*øverst\\?).*→\\s*8$",
+    "^(?=.*Hvilket\\s*tal\\s*skal\\s*stå\\s*øverst\\?).*→\\s*10$"
+   ]
+  },
+  "da1-mat-plus-minus-10|G1-444": {
+   "A": [
+    "^(?=.*Hvilket\\s*regnestykke\\s*passer\\s*til\\s*billedet\\?).*→\\s*4\\s*\\+\\s*3\\s*=\\s*7$",
+    "^(?=.*Hvilket\\s*regnestykke\\s*passer\\s*til\\s*billedet\\?).*→\\s*8\\s*−\\s*2\\s*=\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*regnestykke\\s*passer\\s*til\\s*billedet\\?).*→\\s*5\\s*\\+\\s*2\\s*=\\s*7$",
+    "^(?=.*Hvilket\\s*regnestykke\\s*passer\\s*til\\s*billedet\\?).*→\\s*7\\s*−\\s*3\\s*=\\s*4$"
+   ]
+  },
+  "da1-mat-plus-minus-10|G1-116": {
+   "A": [
+    "^(?=.*Begynd\\s*på\\s*3,\\s*og\\s*hop\\s*4\\s*frem\\.\\s*Hvor\\s*lander\\s*du\\?).*→\\s*7$",
+    "^(?=.*Begynd\\s*på\\s*9,\\s*og\\s*hop\\s*4\\s*tilbage\\.\\s*Hvor\\s*lander\\s*du\\?).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Begynd\\s*på\\s*2,\\s*og\\s*hop\\s*6\\s*frem\\.\\s*Hvor\\s*lander\\s*du\\?).*→\\s*8$",
+    "^(?=.*Begynd\\s*på\\s*10,\\s*og\\s*hop\\s*5\\s*tilbage\\.\\s*Hvor\\s*lander\\s*du\\?).*→\\s*5$"
+   ]
+  },
+  "da1-mat-plus-minus-10|G1-218": {
+   "A": [
+    "^(?=.*Find\\s*tallet\\.)(?=.*3\\s*\\+).*→\\s*6$",
+    "^(?=.*Find\\s*tallet\\.)(?=.*8\\s*−).*→\\s*5$",
+    "^(?=.*Find\\s*tallet\\.)(?=.*5\\s*\\+).*→\\s*2$",
+    "^(?=.*Find\\s*tallet\\.)(?=.*10\\s*−).*→\\s*4$"
+   ],
+   "B": [
+    "^(?=.*Find\\s*tallet\\.)(?=.*2\\s*\\+).*→\\s*7$",
+    "^(?=.*Find\\s*tallet\\.)(?=.*7\\s*−).*→\\s*3$",
+    "^(?=.*Find\\s*tallet\\.)(?=.*4\\s*\\+).*→\\s*4$",
+    "^(?=.*Find\\s*tallet\\.)(?=.*10\\s*−).*→\\s*1$"
+   ]
+  },
+  "da1-mat-plus-minus-10|G1-214": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*7\\s*\\+\\s*2\\s*=).*→\\s*9$",
+    "^(?=.*Regn\\.)(?=.*8\\s*−\\s*2\\s*=).*→\\s*6$",
+    "^(?=.*Regn\\.)(?=.*1\\s*\\+\\s*6\\s*=).*→\\s*7$",
+    "^(?=.*Regn\\.)(?=.*10\\s*−\\s*2\\s*=).*→\\s*8$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*5\\s*\\+\\s*4\\s*=).*→\\s*9$",
+    "^(?=.*Regn\\.)(?=.*8\\s*−\\s*3\\s*=).*→\\s*5$",
+    "^(?=.*Regn\\.)(?=.*2\\s*\\+\\s*5\\s*=).*→\\s*7$",
+    "^(?=.*Regn\\.)(?=.*10\\s*−\\s*4\\s*=).*→\\s*6$"
+   ]
+  },
+  "da1-mat-historier-diagrammer|G1-238": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*kort\\s*har\\s*hun\\s*nu\\?)(?=.*Ida\\s*har\\s*5\\s*kort\\.\\s*Hun\\s*får\\s*3\\s*mere\\.).*→\\s*8$",
+    "^(?=.*Hvor\\s*mange\\s*børn\\s*er\\s*der\\s*nu\\?)(?=.*Der\\s*er\\s*4\\s*børn\\s*på\\s*gyngerne\\.\\s*Så\\s*kommer\\s*der\\s*5\\s*mere\\.).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*biler\\s*har\\s*han\\s*nu\\?)(?=.*Omar\\s*har\\s*6\\s*biler\\.\\s*Han\\s*får\\s*2\\s*mere\\.).*→\\s*8$",
+    "^(?=.*Hvor\\s*mange\\s*fugle\\s*er\\s*der\\s*nu\\?)(?=.*Der\\s*sidder\\s*3\\s*fugle\\s*i\\s*træet\\.\\s*Så\\s*kommer\\s*der\\s*4\\s*mere\\.).*→\\s*7$"
+   ]
+  },
+  "da1-mat-historier-diagrammer|G1-239": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*boller\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*ligger\\s*9\\s*boller\\s*på\\s*pladen\\.\\s*4\\s*bliver\\s*spist\\.).*→\\s*5$",
+    "^(?=.*Hvor\\s*mange\\s*klistermærker\\s*har\\s*Sofie\\s*tilbage\\?)(?=.*Sofie\\s*har\\s*7\\s*klistermærker\\.\\s*Hun\\s*giver\\s*1\\s*til\\s*Ali\\.).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*cykler\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*holder\\s*10\\s*cykler\\s*ved\\s*skolen\\.\\s*6\\s*kører\\s*væk\\.).*→\\s*4$",
+    "^(?=.*Hvor\\s*mange\\s*æbler\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*ligger\\s*8\\s*æbler\\s*i\\s*skålen\\.\\s*3\\s*bliver\\s*spist\\.).*→\\s*5$"
+   ]
+  },
+  "da1-mat-historier-diagrammer|G1-146": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*hunde\\s*er\\s*der\\?).*→\\s*5$",
+    "^(?=.*Hvad\\s*er\\s*der\\s*flest\\s*af\\?).*→\\s*pærer$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*busser\\s*er\\s*der\\?).*→\\s*4$",
+    "^(?=.*Hvad\\s*er\\s*der\\s*færrest\\s*af\\?).*→\\s*dukker$"
+   ]
+  },
+  "da1-mat-historier-diagrammer|G1-143": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*valgte\\s*æblet\\?).*→\\s*6$",
+    "^(?=.*Hvad\\s*fik\\s*færrest\\s*stemmer\\?).*→\\s*robotten$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*valgte\\s*katten\\?).*→\\s*5$",
+    "^(?=.*Hvad\\s*fik\\s*flest\\s*stemmer\\?).*→\\s*cyklen$"
+   ]
+  },
+  "da1-mat-tal-til-20|G1-564": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*viser\\s*klodserne\\?).*→\\s*14$",
+    "^(?=.*Del\\s*tallet\\s*i\\s*en\\s*tier\\s*og\\s*enere\\.)(?=.*16\\s*er\\s*10\\s*og).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*viser\\s*klodserne\\?).*→\\s*17$",
+    "^(?=.*Del\\s*tallet\\s*i\\s*en\\s*tier\\s*og\\s*enere\\.)(?=.*13\\s*er\\s*10\\s*og).*→\\s*3$"
+   ]
+  },
+  "da1-mat-tal-til-20|G1-223": {
+   "A": [
+    "^(?=.*Læs\\s*ordet\\.\\s*Hvilket\\s*tal\\s*er\\s*det\\?)(?=.*sytten).*→\\s*17$",
+    "^(?=.*Læs\\s*ordet\\.\\s*Hvilket\\s*tal\\s*er\\s*det\\?)(?=.*tolv).*→\\s*12$"
+   ],
+   "B": [
+    "^(?=.*Læs\\s*ordet\\.\\s*Hvilket\\s*tal\\s*er\\s*det\\?)(?=.*tretten).*→\\s*13$",
+    "^(?=.*Læs\\s*ordet\\.\\s*Hvilket\\s*tal\\s*er\\s*det\\?)(?=.*nitten).*→\\s*19$"
+   ]
+  },
+  "da1-mat-tal-til-20|G1-274": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*peger\\s*pilen\\s*på\\?).*→\\s*13$",
+    "^(?=.*Hvilket\\s*tal\\s*peger\\s*pilen\\s*på\\?).*→\\s*18$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*peger\\s*pilen\\s*på\\?).*→\\s*12$",
+    "^(?=.*Hvilket\\s*tal\\s*peger\\s*pilen\\s*på\\?).*→\\s*17$"
+   ]
+  },
+  "da1-mat-tal-til-20|G1-370": {
+   "A": [
+    "^(?=.*Er\\s*14\\s*lige\\s*eller\\s*ulige\\?)(?=.*14).*→\\s*lige$",
+    "^(?=.*Er\\s*17\\s*lige\\s*eller\\s*ulige\\?)(?=.*17).*→\\s*ulige$"
+   ],
+   "B": [
+    "^(?=.*Er\\s*11\\s*lige\\s*eller\\s*ulige\\?)(?=.*11).*→\\s*ulige$",
+    "^(?=.*Er\\s*16\\s*lige\\s*eller\\s*ulige\\?)(?=.*16).*→\\s*lige$"
+   ]
+  },
+  "da1-mat-former|G1-989": {
+   "A": [
+    "^(?=.*Hvad\\s*ligger\\s*lige\\s*over\\s*bolden\\?).*→\\s*æblet$",
+    "^(?=.*Hvad\\s*ligger\\s*til\\s*højre\\s*for\\s*bilen\\?).*→\\s*pæren$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*ligger\\s*lige\\s*under\\s*dukken\\?).*→\\s*bolden$",
+    "^(?=.*Hvad\\s*ligger\\s*til\\s*venstre\\s*for\\s*bogen\\?).*→\\s*anden$"
+   ]
+  },
+  "da1-mat-former|G1-381": {
+   "A": [
+    "^(?=.*Jeg\\s*har\\s*3\\s*sider\\s*og\\s*3\\s*hjørner\\.\\s*Hvem\\s*er\\s*jeg\\?).*→\\s*trekant$",
+    "^(?=.*Jeg\\s*har\\s*4\\s*hjørner\\.\\s*To\\s*af\\s*mine\\s*sider\\s*er\\s*lange,\\s*og\\s*to\\s*er\\s*korte\\.\\s*Hvem\\s*er\\s*jeg\\?).*→\\s*rektangel$"
+   ],
+   "B": [
+    "^(?=.*Jeg\\s*er\\s*rund\\s*og\\s*har\\s*ingen\\s*hjørner\\.\\s*Hvem\\s*er\\s*jeg\\?).*→\\s*cirkel$",
+    "^(?=.*Jeg\\s*har\\s*4\\s*sider,\\s*og\\s*de\\s*er\\s*alle\\s*lige\\s*lange\\.\\s*Hvem\\s*er\\s*jeg\\?).*→\\s*kvadrat$"
+   ]
+  },
+  "da1-mat-former|G1-914": {
+   "A": [
+    "^(?=.*Hvad\\s*hedder\\s*figuren\\?).*→\\s*kugle$",
+    "^(?=.*Hvad\\s*hedder\\s*figuren\\?).*→\\s*cylinder$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*hedder\\s*figuren\\?).*→\\s*kegle$",
+    "^(?=.*Hvad\\s*hedder\\s*figuren\\?).*→\\s*terning$"
+   ]
+  },
+  "da1-mat-former|G1-432": {
+   "A": [
+    "^(?=.*Hvilken\\s*halvdel\\s*mangler,\\s*så\\s*huset\\s*bliver\\s*helt\\s*ens\\s*på\\s*begge\\s*sider\\?).*→\\s*den\\s*spejlede\\s*halvdel$",
+    "^(?=.*Hvilken\\s*halvdel\\s*mangler,\\s*så\\s*hjertet\\s*bliver\\s*helt\\s*ens\\s*på\\s*begge\\s*sider\\?).*→\\s*den\\s*spejlede\\s*halvdel$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*halvdel\\s*mangler,\\s*så\\s*grantræet\\s*bliver\\s*helt\\s*ens\\s*på\\s*begge\\s*sider\\?).*→\\s*den\\s*spejlede\\s*halvdel$",
+    "^(?=.*Hvilken\\s*halvdel\\s*mangler,\\s*så\\s*bladet\\s*bliver\\s*helt\\s*ens\\s*på\\s*begge\\s*sider\\?).*→\\s*den\\s*spejlede\\s*halvdel$"
+   ]
+  },
+  "da1-mat-plus-20|G1-287": {
+   "A": [
+    "^(?=.*Lige\\s*så\\s*mange\\s*en\\s*gang\\s*til\\.)(?=.*Det\\s*dobbelte\\s*af\\s*6\\s*er).*→\\s*12$",
+    "^(?=.*Lige\\s*så\\s*mange\\s*en\\s*gang\\s*til\\.)(?=.*Det\\s*dobbelte\\s*af\\s*9\\s*er).*→\\s*18$"
+   ],
+   "B": [
+    "^(?=.*Lige\\s*så\\s*mange\\s*en\\s*gang\\s*til\\.)(?=.*Det\\s*dobbelte\\s*af\\s*7\\s*er).*→\\s*14$",
+    "^(?=.*Lige\\s*så\\s*mange\\s*en\\s*gang\\s*til\\.)(?=.*Det\\s*dobbelte\\s*af\\s*8\\s*er).*→\\s*16$"
+   ]
+  },
+  "da1-mat-plus-20|G1-439": {
+   "A": [
+    "^(?=.*Del\\s*det\\s*sidste\\s*tal\\.)(?=.*8\\s*\\+\\s*5\\s*=\\s*8\\s*\\+\\s*2\\s*\\+).*→\\s*3$",
+    "^(?=.*Del\\s*det\\s*sidste\\s*tal\\.)(?=.*9\\s*\\+\\s*7\\s*=\\s*9\\s*\\+\\s*1\\s*\\+).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Del\\s*det\\s*sidste\\s*tal\\.)(?=.*9\\s*\\+\\s*4\\s*=\\s*9\\s*\\+\\s*1\\s*\\+).*→\\s*3$",
+    "^(?=.*Del\\s*det\\s*sidste\\s*tal\\.)(?=.*8\\s*\\+\\s*6\\s*=\\s*8\\s*\\+\\s*2\\s*\\+).*→\\s*4$"
+   ]
+  },
+  "da1-mat-plus-20|G1-445": {
+   "A": [
+    "^(?=.*Regn\\s*med\\s*tre\\s*tal\\.)(?=.*6\\s*\\+\\s*4\\s*\\+\\s*5\\s*=).*→\\s*15$",
+    "^(?=.*Regn\\s*med\\s*tre\\s*tal\\.)(?=.*3\\s*\\+\\s*8\\s*\\+\\s*7\\s*=).*→\\s*18$"
+   ],
+   "B": [
+    "^(?=.*Regn\\s*med\\s*tre\\s*tal\\.)(?=.*2\\s*\\+\\s*8\\s*\\+\\s*4\\s*=).*→\\s*14$",
+    "^(?=.*Regn\\s*med\\s*tre\\s*tal\\.)(?=.*5\\s*\\+\\s*9\\s*\\+\\s*5\\s*=).*→\\s*19$"
+   ]
+  },
+  "da1-mat-plus-20|G1-216": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*7\\s*\\+\\s*6\\s*=).*→\\s*13$",
+    "^(?=.*Regn\\.)(?=.*9\\s*\\+\\s*8\\s*=).*→\\s*17$",
+    "^(?=.*Regn\\.)(?=.*12\\s*\\+\\s*4\\s*=).*→\\s*16$",
+    "^(?=.*Regn\\.)(?=.*3\\s*\\+\\s*9\\s*=).*→\\s*12$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*8\\s*\\+\\s*7\\s*=).*→\\s*15$",
+    "^(?=.*Regn\\.)(?=.*9\\s*\\+\\s*9\\s*=).*→\\s*18$",
+    "^(?=.*Regn\\.)(?=.*13\\s*\\+\\s*4\\s*=).*→\\s*17$",
+    "^(?=.*Regn\\.)(?=.*5\\s*\\+\\s*8\\s*=).*→\\s*13$"
+   ]
+  },
+  "da1-mat-minus-20|G1-556": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*13\\s*−\\s*5\\s*=).*→\\s*8$",
+    "^(?=.*Regn\\.)(?=.*14\\s*−\\s*9\\s*=).*→\\s*5$",
+    "^(?=.*Regn\\.)(?=.*12\\s*−\\s*3\\s*=).*→\\s*9$",
+    "^(?=.*Regn\\.)(?=.*15\\s*−\\s*8\\s*=).*→\\s*7$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*13\\s*−\\s*7\\s*=).*→\\s*6$",
+    "^(?=.*Regn\\.)(?=.*16\\s*−\\s*9\\s*=).*→\\s*7$",
+    "^(?=.*Regn\\.)(?=.*11\\s*−\\s*3\\s*=).*→\\s*8$",
+    "^(?=.*Regn\\.)(?=.*15\\s*−\\s*6\\s*=).*→\\s*9$"
+   ]
+  },
+  "da1-mat-minus-20|G1-677": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*forskellen\\s*på\\s*9\\s*og\\s*13\\?).*→\\s*4$",
+    "^(?=.*Hvad\\s*er\\s*forskellen\\s*på\\s*17\\s*og\\s*19\\?).*→\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*forskellen\\s*på\\s*8\\s*og\\s*11\\?).*→\\s*3$",
+    "^(?=.*Hvad\\s*er\\s*forskellen\\s*på\\s*14\\s*og\\s*19\\?).*→\\s*5$"
+   ]
+  },
+  "da1-mat-minus-20|G1-288": {
+   "A": [
+    "^(?=.*Del\\s*i\\s*to\\s*lige\\s*store\\s*dele\\.)(?=.*Det\\s*halve\\s*af\\s*14\\s*er).*→\\s*7$",
+    "^(?=.*Del\\s*i\\s*to\\s*lige\\s*store\\s*dele\\.)(?=.*Det\\s*halve\\s*af\\s*8\\s*er).*→\\s*4$"
+   ],
+   "B": [
+    "^(?=.*Del\\s*i\\s*to\\s*lige\\s*store\\s*dele\\.)(?=.*Det\\s*halve\\s*af\\s*16\\s*er).*→\\s*8$",
+    "^(?=.*Del\\s*i\\s*to\\s*lige\\s*store\\s*dele\\.)(?=.*Det\\s*halve\\s*af\\s*10\\s*er).*→\\s*5$"
+   ]
+  },
+  "da1-mat-minus-20|G1-443": {
+   "A": [
+    "^(?=.*Passer\\s*det,\\s*at\\s*7\\s*\\+\\s*5\\s*=\\s*6\\s*\\+\\s*6\\?)(?=.*7\\s*\\+\\s*5\\s*=\\s*6\\s*\\+\\s*6).*→\\s*ja$",
+    "^(?=.*Passer\\s*det,\\s*at\\s*9\\s*=\\s*4\\s*\\+\\s*4\\?)(?=.*9\\s*=\\s*4\\s*\\+\\s*4).*→\\s*nej$"
+   ],
+   "B": [
+    "^(?=.*Passer\\s*det,\\s*at\\s*3\\s*\\+\\s*8\\s*=\\s*13\\?)(?=.*3\\s*\\+\\s*8\\s*=\\s*13).*→\\s*nej$",
+    "^(?=.*Passer\\s*det,\\s*at\\s*8\\s*\\+\\s*6\\s*=\\s*7\\s*\\+\\s*7\\?)(?=.*8\\s*\\+\\s*6\\s*=\\s*7\\s*\\+\\s*7).*→\\s*ja$"
+   ]
+  },
+  "da1-mat-regnehistorier-20|G1-567": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*pærer\\s*er\\s*der\\?)(?=.*Der\\s*ligger\\s*12\\s*frugter\\s*i\\s*skålen\\.\\s*7\\s*er\\s*æbler,\\s*og\\s*resten\\s*er\\s*pærer\\.).*→\\s*5$",
+    "^(?=.*Hvor\\s*mange\\s*blå\\s*bolde\\s*er\\s*der\\?)(?=.*Klassen\\s*har\\s*15\\s*bolde\\.\\s*9\\s*er\\s*røde,\\s*og\\s*resten\\s*er\\s*blå\\.).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*er\\s*af\\s*huse\\?)(?=.*Der\\s*hænger\\s*13\\s*tegninger\\s*på\\s*væggen\\.\\s*8\\s*er\\s*af\\s*dyr,\\s*og\\s*resten\\s*er\\s*af\\s*huse\\.).*→\\s*5$",
+    "^(?=.*Hvor\\s*mange\\s*små\\s*fisk\\s*er\\s*der\\?)(?=.*Der\\s*svømmer\\s*14\\s*fisk\\s*i\\s*søen\\.\\s*6\\s*er\\s*store,\\s*og\\s*resten\\s*er\\s*små\\.).*→\\s*8$"
+   ]
+  },
+  "da1-mat-regnehistorier-20|G1-511": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*flere\\s*kort\\s*har\\s*Alma\\?)(?=.*Alma\\s*har\\s*11\\s*kort\\.\\s*Elias\\s*har\\s*8\\.).*→\\s*3$",
+    "^(?=.*Hvor\\s*mange\\s*færre\\s*er\\s*der\\s*til\\s*sang\\?)(?=.*Der\\s*er\\s*14\\s*børn\\s*til\\s*fodbold\\s*og\\s*9\\s*børn\\s*til\\s*sang\\.).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*flere\\s*perler\\s*har\\s*Lærke\\?)(?=.*Lærke\\s*har\\s*12\\s*perler\\.\\s*Adam\\s*har\\s*5\\.).*→\\s*7$",
+    "^(?=.*Hvor\\s*mange\\s*færre\\s*er\\s*der\\s*i\\s*den\\s*anden\\s*kurv\\?)(?=.*Der\\s*er\\s*16\\s*agern\\s*i\\s*den\\s*ene\\s*kurv\\s*og\\s*10\\s*i\\s*den\\s*anden\\.).*→\\s*6$"
+   ]
+  },
+  "da1-mat-regnehistorier-20|G1-448": {
+   "A": [
+    "^(?=.*Hvor\\s*stor\\s*er\\s*den\\s*anden\\s*del\\?).*→\\s*5$",
+    "^(?=.*Hvor\\s*lang\\s*er\\s*hele\\s*bjælken\\?).*→\\s*11$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*stor\\s*er\\s*den\\s*anden\\s*del\\?).*→\\s*6$",
+    "^(?=.*Hvor\\s*lang\\s*er\\s*hele\\s*bjælken\\?).*→\\s*12$"
+   ]
+  },
+  "da1-mat-regnehistorier-20|G1-570": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*børn\\s*er\\s*der\\s*nu\\?)(?=.*Der\\s*er\\s*6\\s*børn\\s*i\\s*bussen\\.\\s*Først\\s*kommer\\s*der\\s*4\\s*mere\\s*og\\s*så\\s*3\\s*mere\\.).*→\\s*13$",
+    "^(?=.*Hvor\\s*mange\\s*muslinger\\s*har\\s*hun\\s*nu\\?)(?=.*Aya\\s*har\\s*12\\s*muslinger\\.\\s*Hun\\s*finder\\s*3\\s*mere\\s*og\\s*giver\\s*så\\s*5\\s*væk\\.).*→\\s*10$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*bøger\\s*er\\s*der\\s*nu\\?)(?=.*Der\\s*ligger\\s*5\\s*bøger\\s*på\\s*bordet\\.\\s*Vi\\s*lægger\\s*5\\s*mere\\s*og\\s*så\\s*4\\s*mere\\.).*→\\s*14$",
+    "^(?=.*Hvor\\s*mange\\s*boller\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*er\\s*12\\s*boller\\.\\s*Først\\s*bliver\\s*2\\s*spist\\s*og\\s*så\\s*3\\.).*→\\s*7$"
+   ]
+  },
+  "da1-mat-ur-kalender|G1-319": {
+   "A": [
+    "^(?=.*I\\s*dag\\s*er\\s*det\\s*onsdag\\.\\s*Hvilken\\s*dag\\s*er\\s*det\\s*i\\s*morgen\\?).*→\\s*torsdag$",
+    "^(?=.*I\\s*dag\\s*er\\s*det\\s*mandag\\.\\s*Hvilken\\s*dag\\s*var\\s*det\\s*i\\s*går\\?).*→\\s*søndag$"
+   ],
+   "B": [
+    "^(?=.*I\\s*dag\\s*er\\s*det\\s*fredag\\.\\s*Hvilken\\s*dag\\s*er\\s*det\\s*i\\s*morgen\\?).*→\\s*lørdag$",
+    "^(?=.*I\\s*dag\\s*er\\s*det\\s*torsdag\\.\\s*Hvilken\\s*dag\\s*var\\s*det\\s*i\\s*går\\?).*→\\s*onsdag$"
+   ]
+  },
+  "da1-mat-ur-kalender|G1-320": {
+   "A": [
+    "^(?=.*Hvilken\\s*måned\\s*kommer\\s*lige\\s*efter\\s*marts\\?).*→\\s*april$",
+    "^(?=.*Hvilken\\s*måned\\s*kommer\\s*lige\\s*før\\s*september\\?).*→\\s*august$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*måned\\s*kommer\\s*lige\\s*efter\\s*juni\\?).*→\\s*juli$",
+    "^(?=.*Hvilken\\s*måned\\s*kommer\\s*lige\\s*før\\s*december\\?).*→\\s*november$"
+   ]
+  },
+  "da1-mat-ur-kalender|G1-148": {
+   "A": [
+    "^(?=.*Se\\s*på\\s*uret\\.\\s*Hvad\\s*er\\s*klokken\\?).*→\\s*kl\\.\\s*4$",
+    "^(?=.*Se\\s*på\\s*uret\\.\\s*Hvad\\s*er\\s*klokken\\?).*→\\s*kl\\.\\s*10$"
+   ],
+   "B": [
+    "^(?=.*Se\\s*på\\s*uret\\.\\s*Hvad\\s*er\\s*klokken\\?).*→\\s*kl\\.\\s*7$",
+    "^(?=.*Se\\s*på\\s*uret\\.\\s*Hvad\\s*er\\s*klokken\\?).*→\\s*kl\\.\\s*2$"
+   ]
+  },
+  "da1-mat-ur-kalender|G1-149": {
+   "A": [
+    "^(?=.*Se\\s*på\\s*den\\s*korte\\s*viser\\.\\s*Hvad\\s*er\\s*klokken\\?).*→\\s*halv\\s*3$",
+    "^(?=.*Se\\s*på\\s*den\\s*korte\\s*viser\\.\\s*Hvad\\s*er\\s*klokken\\?).*→\\s*halv\\s*7$"
+   ],
+   "B": [
+    "^(?=.*Se\\s*på\\s*den\\s*korte\\s*viser\\.\\s*Hvad\\s*er\\s*klokken\\?).*→\\s*halv\\s*5$",
+    "^(?=.*Se\\s*på\\s*den\\s*korte\\s*viser\\.\\s*Hvad\\s*er\\s*klokken\\?).*→\\s*halv\\s*10$"
+   ]
+  },
+  "da1-mat-tal-til-100|G1-120": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*viser\\s*klodserne\\?).*→\\s*43$",
+    "^(?=.*Hvilket\\s*tal\\s*viser\\s*klodserne\\?).*→\\s*26$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*viser\\s*klodserne\\?).*→\\s*35$",
+    "^(?=.*Hvilket\\s*tal\\s*viser\\s*klodserne\\?).*→\\s*24$"
+   ]
+  },
+  "da1-mat-tal-til-100|G1-131": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*det\\?)(?=.*1\\s*mere\\s*end\\s*49\\s*er).*→\\s*50$",
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*det\\?)(?=.*10\\s*mere\\s*end\\s*34\\s*er).*→\\s*44$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*det\\?)(?=.*1\\s*mere\\s*end\\s*59\\s*er).*→\\s*60$",
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*det\\?)(?=.*10\\s*mere\\s*end\\s*42\\s*er).*→\\s*52$"
+   ]
+  },
+  "da1-mat-tal-til-100|G1-123": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*nu\\?).*→\\s*50$",
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*nu\\?).*→\\s*18$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*nu\\?).*→\\s*60$",
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*nu\\?).*→\\s*16$"
+   ]
+  },
+  "da1-mat-tal-til-100|G1-137": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*størst\\?).*→\\s*74$",
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*mindst\\?).*→\\s*28$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*størst\\?).*→\\s*83$",
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*mindst\\?).*→\\s*37$"
+   ]
+  },
+  "da1-mat-talnavne|G1-182": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*halvtreds\\?).*→\\s*50$",
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*firs\\?).*→\\s*80$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*tres\\?).*→\\s*60$",
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*halvfems\\?).*→\\s*90$"
+   ]
+  },
+  "da1-mat-talnavne|G1-224": {
+   "A": [
+    "^(?=.*Skriv\\s*det\\s*med\\s*tal\\.)(?=.*tres).*→\\s*60$",
+    "^(?=.*Skriv\\s*det\\s*med\\s*tal\\.)(?=.*halvfjerds).*→\\s*70$"
+   ],
+   "B": [
+    "^(?=.*Skriv\\s*det\\s*med\\s*tal\\.)(?=.*halvtreds).*→\\s*50$",
+    "^(?=.*Skriv\\s*det\\s*med\\s*tal\\.)(?=.*firs).*→\\s*80$"
+   ]
+  },
+  "da1-mat-talnavne|G1-181": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*toogfyrre\\?).*→\\s*42$",
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*seksogtredive\\?).*→\\s*36$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*treogfyrre\\?).*→\\s*43$",
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*femogtyve\\?).*→\\s*25$"
+   ]
+  },
+  "da1-mat-talnavne|G1-226": {
+   "A": [
+    "^(?=.*Hvordan\\s*siger\\s*vi\\s*tallet\\?)(?=.*34).*→\\s*fireogtredive$",
+    "^(?=.*Hvordan\\s*siger\\s*vi\\s*tallet\\?)(?=.*21).*→\\s*enogtyve$"
+   ],
+   "B": [
+    "^(?=.*Hvordan\\s*siger\\s*vi\\s*tallet\\?)(?=.*45).*→\\s*femogfyrre$",
+    "^(?=.*Hvordan\\s*siger\\s*vi\\s*tallet\\?)(?=.*29).*→\\s*niogtyve$"
+   ]
+  },
+  "da1-mat-laengde-vaegt|G1-139": {
+   "A": [
+    "^(?=.*Hvor\\s*er\\s*halstørklædet\\s*målt\\s*rigtigt\\?).*→\\s*klodserne\\s*ligger\\s*tæt\\s*fra\\s*ende\\s*til\\s*ende$",
+    "^(?=.*Hvor\\s*mange\\s*klodser\\s*lang\\s*er\\s*blyanten\\?).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*pinden\\s*målt\\s*rigtigt\\?).*→\\s*klodserne\\s*ligger\\s*tæt\\s*fra\\s*ende\\s*til\\s*ende$",
+    "^(?=.*Hvor\\s*mange\\s*klodser\\s*langt\\s*er\\s*båndet\\?).*→\\s*7$"
+   ]
+  },
+  "da1-mat-laengde-vaegt|G1-909": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*længere\\s*end\\s*1\\s*meter\\?).*→\\s*en\\s*bus$",
+    "^(?=.*Hvad\\s*er\\s*kortere\\s*end\\s*1\\s*meter\\?).*→\\s*en\\s*banan$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*længere\\s*end\\s*1\\s*meter\\s*i\\s*virkeligheden\\?).*→\\s*et\\s*tog$",
+    "^(?=.*Hvad\\s*er\\s*kortere\\s*end\\s*1\\s*meter\\s*i\\s*virkeligheden\\?).*→\\s*et\\s*krus$"
+   ]
+  },
+  "da1-mat-laengde-vaegt|G1-910": {
+   "A": [
+    "^(?=.*Hvor\\s*lang\\s*er\\s*blyanten\\?).*→\\s*7$",
+    "^(?=.*Hvor\\s*langt\\s*er\\s*båndet\\?).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*lang\\s*er\\s*pinden\\?).*→\\s*8$",
+    "^(?=.*Hvor\\s*lang\\s*er\\s*regnormen\\?).*→\\s*10$"
+   ]
+  },
+  "da1-mat-laengde-vaegt|G1-911": {
+   "A": [
+    "^(?=.*Hvad\\s*er\\s*tungest,\\s*ananassen\\s*eller\\s*jordbærret\\?).*→\\s*ananassen$",
+    "^(?=.*Hvad\\s*er\\s*lettest,\\s*hatten\\s*eller\\s*hammeren\\?).*→\\s*hatten$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*er\\s*tungest,\\s*skoen\\s*eller\\s*vanten\\?).*→\\s*skoen$",
+    "^(?=.*Hvad\\s*er\\s*lettest,\\s*bogen\\s*eller\\s*blyanten\\?).*→\\s*blyanten$"
+   ]
+  },
+  "da1-mat-penge|G1-228": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*kroner\\s*er\\s*der\\?).*→\\s*8$",
+    "^(?=.*Hvor\\s*mange\\s*kroner\\s*er\\s*der\\?).*→\\s*17$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*kroner\\s*er\\s*der\\?).*→\\s*9$",
+    "^(?=.*Hvor\\s*mange\\s*kroner\\s*er\\s*der\\?).*→\\s*15$"
+   ]
+  },
+  "da1-mat-penge|G1-232": {
+   "A": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*flest\\s*penge\\?).*→\\s*10\\s*kr\\.\\s*og\\s*1\\s*kr\\.$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*flest\\s*penge\\?).*→\\s*5\\s*kr\\.\\s*og\\s*5\\s*kr\\.\\s*og\\s*1\\s*kr\\.$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*flest\\s*penge\\?).*→\\s*10\\s*kr\\.\\s*og\\s*2\\s*kr\\.$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*flest\\s*penge\\?).*→\\s*5\\s*kr\\.\\s*og\\s*2\\s*kr\\.\\s*og\\s*2\\s*kr\\.$"
+   ]
+  },
+  "da1-mat-penge|G1-912": {
+   "A": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*penge\\?).*→\\s*5\\s*kr\\.\\s*og\\s*5\\s*kr\\.$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*penge\\?).*→\\s*2\\s*kr\\.\\s*og\\s*2\\s*kr\\.\\s*og\\s*1\\s*kr\\.$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*penge\\?).*→\\s*5\\s*kr\\.\\s*og\\s*5\\s*kr\\.\\s*og\\s*2\\s*kr\\.$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*penge\\?).*→\\s*5\\s*kr\\.\\s*og\\s*1\\s*kr\\.$"
+   ]
+  },
+  "da1-mat-penge|G1-671": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*penge\\s*får\\s*du\\s*tilbage\\?)(?=.*Bolden\\s*koster\\s*7\\s*kr\\.\\s*Du\\s*betaler\\s*med\\s*10\\s*kr\\.).*→\\s*3$",
+    "^(?=.*Hvor\\s*mange\\s*penge\\s*får\\s*du\\s*tilbage\\?)(?=.*Bogen\\s*koster\\s*15\\s*kr\\.\\s*Du\\s*betaler\\s*med\\s*20\\s*kr\\.).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*penge\\s*får\\s*du\\s*tilbage\\?)(?=.*Dragen\\s*koster\\s*6\\s*kr\\.\\s*Du\\s*betaler\\s*med\\s*10\\s*kr\\.).*→\\s*4$",
+    "^(?=.*Hvor\\s*mange\\s*penge\\s*får\\s*du\\s*tilbage\\?)(?=.*Bamsen\\s*koster\\s*18\\s*kr\\.\\s*Du\\s*betaler\\s*med\\s*20\\s*kr\\.).*→\\s*2$"
+   ]
+  },
+  "da1-mat-veje-chance|G1-528": {
+   "A": [
+    "^(?=.*Gå\\s*2\\s*felter\\s*til\\s*højre\\s*og\\s*1\\s*felt\\s*op\\.\\s*Hvor\\s*er\\s*du\\?).*→\\s*bolden$",
+    "^(?=.*Gå\\s*1\\s*felt\\s*til\\s*venstre\\s*og\\s*2\\s*felter\\s*ned\\.\\s*Hvor\\s*er\\s*du\\?).*→\\s*bilen$"
+   ],
+   "B": [
+    "^(?=.*Gå\\s*1\\s*felt\\s*til\\s*højre\\s*og\\s*2\\s*felter\\s*op\\.\\s*Hvor\\s*er\\s*du\\?).*→\\s*dragen$",
+    "^(?=.*Gå\\s*2\\s*felter\\s*til\\s*venstre\\s*og\\s*1\\s*felt\\s*ned\\.\\s*Hvor\\s*er\\s*du\\?).*→\\s*toget$"
+   ]
+  },
+  "da1-mat-veje-chance|G1-920": {
+   "A": [
+    "^(?=.*Robotten\\s*er\\s*på\\s*vej\\s*op\\.\\s*Så\\s*drejer\\s*den\\s*til\\s*højre\\.).*→\\s*pilen\\s*peger\\s*til\\s*højre$",
+    "^(?=.*Robotten\\s*er\\s*på\\s*vej\\s*til\\s*højre\\.\\s*Så\\s*drejer\\s*den\\s*til\\s*venstre\\.).*→\\s*pilen\\s*peger\\s*op$"
+   ],
+   "B": [
+    "^(?=.*Robotten\\s*er\\s*på\\s*vej\\s*op\\.\\s*Så\\s*drejer\\s*den\\s*til\\s*venstre\\.).*→\\s*pilen\\s*peger\\s*til\\s*venstre$",
+    "^(?=.*Robotten\\s*er\\s*på\\s*vej\\s*til\\s*venstre\\.\\s*Så\\s*drejer\\s*den\\s*til\\s*højre\\.).*→\\s*pilen\\s*peger\\s*op$"
+   ]
+  },
+  "da1-mat-veje-chance|G1-155": {
+   "A": [
+    "^(?=.*Se\\s*på\\s*rækken\\s*med\\s*legetøj\\.\\s*Hvad\\s*skal\\s*stå\\s*i\\s*det\\s*første\\s*tomme\\s*felt\\?).*→\\s*bilen$",
+    "^(?=.*Se\\s*på\\s*rækken\\s*med\\s*frugt\\.\\s*Hvad\\s*skal\\s*stå\\s*i\\s*det\\s*første\\s*tomme\\s*felt\\?).*→\\s*æblet$"
+   ],
+   "B": [
+    "^(?=.*Se\\s*på\\s*rækken\\s*med\\s*dyr\\.\\s*Hvad\\s*skal\\s*stå\\s*i\\s*det\\s*første\\s*tomme\\s*felt\\?).*→\\s*katten$",
+    "^(?=.*Se\\s*på\\s*rækken\\s*med\\s*busser\\s*og\\s*cykler\\.\\s*Hvad\\s*skal\\s*stå\\s*i\\s*det\\s*første\\s*tomme\\s*felt\\?).*→\\s*cyklen$"
+   ]
+  },
+  "da1-mat-veje-chance|G2-507": {
+   "A": [
+    "^(?=.*Du\\s*tager\\s*en\\s*kugle\\s*uden\\s*at\\s*se\\.\\s*Er\\s*det\\s*sikkert,\\s*muligt\\s*eller\\s*umuligt,\\s*at\\s*den\\s*er\\s*hvid\\?).*→\\s*sikkert$",
+    "^(?=.*Du\\s*tager\\s*en\\s*kugle\\s*uden\\s*at\\s*se\\.\\s*Er\\s*det\\s*sikkert,\\s*muligt\\s*eller\\s*umuligt,\\s*at\\s*den\\s*er\\s*sort\\?).*→\\s*muligt$"
+   ],
+   "B": [
+    "^(?=.*Du\\s*tager\\s*en\\s*kugle\\s*uden\\s*at\\s*se\\.\\s*Er\\s*det\\s*sikkert,\\s*muligt\\s*eller\\s*umuligt,\\s*at\\s*den\\s*er\\s*hvid\\?).*→\\s*umuligt$",
+    "^(?=.*Du\\s*tager\\s*en\\s*kugle\\s*uden\\s*at\\s*se\\.\\s*Er\\s*det\\s*sikkert,\\s*muligt\\s*eller\\s*umuligt,\\s*at\\s*den\\s*er\\s*hvid\\?).*→\\s*muligt$"
+   ]
+  },
+  "year-1-math-middle|G1-439": {
+   "A": [
+    "^(?=.*Del\\s*det\\s*sidste\\s*tal\\.)(?=.*9\\s*\\+\\s*6\\s*=\\s*9\\s*\\+\\s*1\\s*\\+).*→\\s*5$",
+    "^(?=.*Del\\s*det\\s*sidste\\s*tal\\.)(?=.*7\\s*\\+\\s*5\\s*=\\s*7\\s*\\+\\s*3\\s*\\+).*→\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Del\\s*det\\s*sidste\\s*tal\\.)(?=.*8\\s*\\+\\s*8\\s*=\\s*8\\s*\\+\\s*2\\s*\\+).*→\\s*6$",
+    "^(?=.*Del\\s*det\\s*sidste\\s*tal\\.)(?=.*7\\s*\\+\\s*6\\s*=\\s*7\\s*\\+\\s*3\\s*\\+).*→\\s*3$"
+   ]
+  },
+  "year-1-math-middle|G1-106": {
+   "A": [
+    "^(?=.*Sammen\\s*giver\\s*de\\s*ti\\.)(?=.*2\\s*og).*→\\s*8$",
+    "^(?=.*Sammen\\s*giver\\s*de\\s*ti\\.)(?=.*5\\s*og).*→\\s*5$",
+    "^(?=.*Sammen\\s*giver\\s*de\\s*ti\\.)(?=.*3\\s*og).*→\\s*7$",
+    "^(?=.*Sammen\\s*giver\\s*de\\s*ti\\.)(?=.*9\\s*og).*→\\s*1$"
+   ],
+   "B": [
+    "^(?=.*Sammen\\s*giver\\s*de\\s*ti\\.)(?=.*1\\s*og).*→\\s*9$",
+    "^(?=.*Sammen\\s*giver\\s*de\\s*ti\\.)(?=.*4\\s*og).*→\\s*6$",
+    "^(?=.*Sammen\\s*giver\\s*de\\s*ti\\.)(?=.*8\\s*og).*→\\s*2$",
+    "^(?=.*Sammen\\s*giver\\s*de\\s*ti\\.)(?=.*7\\s*og).*→\\s*3$"
+   ]
+  },
+  "year-1-math-middle|G1-214": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*7\\s*\\+\\s*3\\s*=).*→\\s*10$",
+    "^(?=.*Regn\\.)(?=.*8\\s*−\\s*6\\s*=).*→\\s*2$",
+    "^(?=.*Regn\\.)(?=.*4\\s*\\+\\s*3\\s*=).*→\\s*7$",
+    "^(?=.*Regn\\.)(?=.*9\\s*−\\s*3\\s*=).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*3\\s*\\+\\s*6\\s*=).*→\\s*9$",
+    "^(?=.*Regn\\.)(?=.*7\\s*−\\s*4\\s*=).*→\\s*3$",
+    "^(?=.*Regn\\.)(?=.*6\\s*\\+\\s*2\\s*=).*→\\s*8$",
+    "^(?=.*Regn\\.)(?=.*10\\s*−\\s*6\\s*=).*→\\s*4$"
+   ]
+  },
+  "year-1-math-middle|G1-239": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*balloner\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*er\\s*8\\s*balloner\\.\\s*5\\s*springer\\.).*→\\s*3$",
+    "^(?=.*Hvor\\s*mange\\s*kugler\\s*har\\s*Mads\\s*tilbage\\?)(?=.*Mads\\s*har\\s*9\\s*kugler\\.\\s*Han\\s*giver\\s*2\\s*væk\\.).*→\\s*7$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*pærer\\s*er\\s*der\\s*tilbage\\?)(?=.*Der\\s*ligger\\s*7\\s*pærer\\s*i\\s*kurven\\.\\s*3\\s*bliver\\s*spist\\.).*→\\s*4$",
+    "^(?=.*Hvor\\s*mange\\s*blyanter\\s*har\\s*Freja\\s*tilbage\\?)(?=.*Freja\\s*har\\s*10\\s*blyanter\\.\\s*Hun\\s*låner\\s*2\\s*ud\\.).*→\\s*8$"
+   ]
+  },
+  "year-1-math-middle|G1-143": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*valgte\\s*hunden\\?).*→\\s*7$",
+    "^(?=.*Hvad\\s*blev\\s*valgt\\s*af\\s*færrest\\?).*→\\s*citronen$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*valgte\\s*toget\\?).*→\\s*4$",
+    "^(?=.*Hvad\\s*blev\\s*valgt\\s*af\\s*flest\\?).*→\\s*bilen$"
+   ]
+  },
+  "year-1-math-middle|G1-564": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*viser\\s*klodserne\\?).*→\\s*18$",
+    "^(?=.*Del\\s*tallet\\s*i\\s*en\\s*tier\\s*og\\s*enere\\.)(?=.*15\\s*er\\s*10\\s*og).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*viser\\s*klodserne\\?).*→\\s*19$",
+    "^(?=.*Del\\s*tallet\\s*i\\s*en\\s*tier\\s*og\\s*enere\\.)(?=.*12\\s*er\\s*10\\s*og).*→\\s*2$"
+   ]
+  },
+  "year-1-math-middle|G1-914": {
+   "A": [
+    "^(?=.*Hvad\\s*har\\s*samme\\s*form\\s*som\\s*en\\s*bold\\?).*→\\s*kugle$",
+    "^(?=.*Hvad\\s*har\\s*samme\\s*form\\s*som\\s*en\\s*dåse\\?).*→\\s*cylinder$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*har\\s*samme\\s*form\\s*som\\s*en\\s*vaffel\\s*til\\s*is\\?).*→\\s*kegle$",
+    "^(?=.*Hvad\\s*har\\s*samme\\s*form\\s*som\\s*en\\s*sukkerknald\\?).*→\\s*terning$"
+   ]
+  },
+  "year-1-math-end|G1-216": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*8\\s*\\+\\s*4\\s*=).*→\\s*12$",
+    "^(?=.*Regn\\.)(?=.*7\\s*\\+\\s*9\\s*=).*→\\s*16$",
+    "^(?=.*Regn\\.)(?=.*6\\s*\\+\\s*8\\s*=).*→\\s*14$",
+    "^(?=.*Regn\\.)(?=.*11\\s*\\+\\s*7\\s*=).*→\\s*18$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*9\\s*\\+\\s*5\\s*=).*→\\s*14$",
+    "^(?=.*Regn\\.)(?=.*6\\s*\\+\\s*9\\s*=).*→\\s*15$",
+    "^(?=.*Regn\\.)(?=.*5\\s*\\+\\s*7\\s*=).*→\\s*12$",
+    "^(?=.*Regn\\.)(?=.*14\\s*\\+\\s*5\\s*=).*→\\s*19$"
+   ]
+  },
+  "year-1-math-end|G1-556": {
+   "A": [
+    "^(?=.*Regn\\.)(?=.*14\\s*−\\s*5\\s*=).*→\\s*9$",
+    "^(?=.*Regn\\.)(?=.*12\\s*−\\s*7\\s*=).*→\\s*5$",
+    "^(?=.*Regn\\.)(?=.*16\\s*−\\s*8\\s*=).*→\\s*8$",
+    "^(?=.*Regn\\.)(?=.*19\\s*−\\s*6\\s*=).*→\\s*13$"
+   ],
+   "B": [
+    "^(?=.*Regn\\.)(?=.*13\\s*−\\s*4\\s*=).*→\\s*9$",
+    "^(?=.*Regn\\.)(?=.*11\\s*−\\s*6\\s*=).*→\\s*5$",
+    "^(?=.*Regn\\.)(?=.*14\\s*−\\s*7\\s*=).*→\\s*7$",
+    "^(?=.*Regn\\.)(?=.*18\\s*−\\s*5\\s*=).*→\\s*13$"
+   ]
+  },
+  "year-1-math-end|G1-567": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*børn\\s*leger\\s*inde\\?)(?=.*Der\\s*er\\s*16\\s*børn\\s*i\\s*klassen\\.\\s*9\\s*leger\\s*ude,\\s*og\\s*resten\\s*leger\\s*inde\\.).*→\\s*7$",
+    "^(?=.*Hvor\\s*mange\\s*gule\\s*blomster\\s*er\\s*der\\?)(?=.*Der\\s*er\\s*11\\s*blomster\\s*i\\s*vasen\\.\\s*6\\s*er\\s*røde,\\s*og\\s*resten\\s*er\\s*gule\\.).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*får\\s*er\\s*der\\?)(?=.*Der\\s*er\\s*14\\s*dyr\\s*på\\s*gården\\.\\s*8\\s*er\\s*høns,\\s*og\\s*resten\\s*er\\s*får\\.).*→\\s*6$",
+    "^(?=.*Hvor\\s*mange\\s*tykke\\s*bøger\\s*er\\s*der\\?)(?=.*Der\\s*ligger\\s*12\\s*bøger\\s*på\\s*hylden\\.\\s*4\\s*er\\s*tynde,\\s*og\\s*resten\\s*er\\s*tykke\\.).*→\\s*8$"
+   ]
+  },
+  "year-1-math-end|G1-149": {
+   "A": [
+    "^(?=.*Kig\\s*godt\\s*efter\\.\\s*Hvad\\s*er\\s*klokken\\?).*→\\s*halv\\s*8$",
+    "^(?=.*Kig\\s*godt\\s*efter\\.\\s*Hvad\\s*er\\s*klokken\\?).*→\\s*halv\\s*4$"
+   ],
+   "B": [
+    "^(?=.*Kig\\s*godt\\s*efter\\.\\s*Hvad\\s*er\\s*klokken\\?).*→\\s*halv\\s*2$",
+    "^(?=.*Kig\\s*godt\\s*efter\\.\\s*Hvad\\s*er\\s*klokken\\?).*→\\s*halv\\s*11$"
+   ]
+  },
+  "year-1-math-end|G1-120": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*viser\\s*klodserne\\?).*→\\s*64$",
+    "^(?=.*Hvilket\\s*tal\\s*viser\\s*klodserne\\?).*→\\s*38$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*viser\\s*klodserne\\?).*→\\s*73$",
+    "^(?=.*Hvilket\\s*tal\\s*viser\\s*klodserne\\?).*→\\s*46$"
+   ]
+  },
+  "year-1-math-end|G1-181": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*treogtyve\\?).*→\\s*23$",
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*syvogfyrre\\?).*→\\s*47$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*toogtredive\\?).*→\\s*32$",
+    "^(?=.*Hvilket\\s*tal\\s*er\\s*syvogtres\\?).*→\\s*67$"
+   ]
+  },
+  "year-1-math-end|G1-910": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*centimeter\\s*lang\\s*er\\s*blyanten\\?).*→\\s*9$",
+    "^(?=.*Hvor\\s*mange\\s*centimeter\\s*langt\\s*er\\s*halstørklædet\\?).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*centimeter\\s*lang\\s*er\\s*pinden\\?).*→\\s*10$",
+    "^(?=.*Hvor\\s*mange\\s*centimeter\\s*langt\\s*er\\s*båndet\\?).*→\\s*7$"
+   ]
+  },
+  "year-1-math-end|G1-228": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*kroner\\s*er\\s*der\\?).*→\\s*11$",
+    "^(?=.*Hvor\\s*mange\\s*kroner\\s*er\\s*der\\?).*→\\s*14$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*kroner\\s*er\\s*der\\?).*→\\s*10$",
+    "^(?=.*Hvor\\s*mange\\s*kroner\\s*er\\s*der\\?).*→\\s*16$"
+   ]
+  }
+ },
+ "units": {
+  "year-1-math-beginning": {
+   "instruction": {
+    "G1-114": "Lyt, og sæt ring om det rigtige.",
+    "G1-106": "Lyt, og sæt ring om det rigtige.",
+    "G1-444": "Lyt, og sæt ring om det rigtige.",
+    "G1-564": "Lyt, og sæt ring om det rigtige.",
+    "G1-381": "Lyt, og sæt ring om det rigtige.",
+    "G1-146": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "G1-114": 2,
+    "G1-106": 2,
+    "G1-444": 2,
+    "G1-564": 2,
+    "G1-381": 2,
+    "G1-146": 2
+   },
+   "seeds": {
+    "G1-114": 3,
+    "G1-106": 3,
+    "G1-444": 3,
+    "G1-564": 3,
+    "G1-381": 3,
+    "G1-146": 3
+   },
+   "kindOnly": {
+    "G1-114": "fk",
+    "G1-106": "fk",
+    "G1-444": "fk",
+    "G1-564": "fk",
+    "G1-381": "fk",
+    "G1-146": "fk"
+   },
+   "keyAttr": {
+    "G1-114": "mk",
+    "G1-106": "mk",
+    "G1-444": "mk",
+    "G1-564": "mk",
+    "G1-381": "mk",
+    "G1-146": "mk"
+   },
+   "shapesOk": [
+    "G1-114",
+    "G1-106",
+    "G1-444",
+    "G1-564",
+    "G1-381",
+    "G1-146"
+   ]
+  },
+  "da1-mat-tal-til-10": {
+   "instruction": {
+    "G1-114": "Sammenlign tallene. Sæt ring om det, der passer.",
+    "K-415": "Hvilket tal mangler? Skriv det.",
+    "G1-106": "Find tallet, der mangler op til ti.",
+    "G1-266": "Læg to tal sammen, og find tallet over dem. Skriv det tal, der skal stå ved spørgsmålstegnet."
+   },
+   "take": {
+    "G1-114": 4,
+    "K-415": 2,
+    "G1-106": 4,
+    "G1-266": 2
+   },
+   "seeds": {
+    "G1-114": 3,
+    "K-415": 3,
+    "G1-106": 3,
+    "G1-266": 3
+   },
+   "kindOnly": {
+    "G1-114": "fk",
+    "K-415": "fk",
+    "G1-106": "fk",
+    "G1-266": "fk"
+   },
+   "keyAttr": {
+    "G1-114": "mk",
+    "K-415": "mk",
+    "G1-106": "mk",
+    "G1-266": "mk"
+   },
+   "shapesOk": [
+    "G1-114",
+    "K-415",
+    "G1-106",
+    "G1-266"
+   ],
+   "dropType": {
+    "K-416": "The part of this lesson takes its cards from its other sheet.",
+    "G1-427": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-mat-plus-minus-10": {
+   "instruction": {
+    "G1-444": "Se på billedet. Sæt ring om det, der passer.",
+    "G1-116": "Brug tallinjen. Skriv det tal, du lander på.",
+    "G1-218": "Hvilket tal mangler? Skriv det.",
+    "G1-214": "Regn i hovedet. Du må gerne bruge fingrene."
+   },
+   "take": {
+    "G1-444": 2,
+    "G1-116": 2,
+    "G1-218": 4,
+    "G1-214": 4
+   },
+   "seeds": {
+    "G1-444": 3,
+    "G1-116": 3,
+    "G1-218": 3,
+    "G1-214": 3
+   },
+   "kindOnly": {
+    "G1-444": "fk",
+    "G1-116": "fk",
+    "G1-218": "fk",
+    "G1-214": "fk"
+   },
+   "keyAttr": {
+    "G1-444": "mk",
+    "G1-116": "mk",
+    "G1-218": "mk",
+    "G1-214": "mk"
+   },
+   "shapesOk": [
+    "G1-444",
+    "G1-116",
+    "G1-218",
+    "G1-214"
+   ],
+   "dropType": {
+    "G1-117": "The part of this lesson takes its cards from its other sheet.",
+    "G1-115": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-mat-historier-diagrammer": {
+   "instruction": {
+    "G1-238": "Lyt til historien. Skriv svaret.",
+    "G1-239": "Lyt til historien. Skriv, hvor mange der er tilbage.",
+    "G1-146": "Se på billeddiagrammet. Svar på spørgsmålet.",
+    "G1-143": "Aflæs søjlerne. Svar på spørgsmålet."
+   },
+   "take": {
+    "G1-238": 2,
+    "G1-239": 2,
+    "G1-146": 2,
+    "G1-143": 2
+   },
+   "seeds": {
+    "G1-238": 3,
+    "G1-239": 3,
+    "G1-146": 3,
+    "G1-143": 3
+   },
+   "kindOnly": {
+    "G1-238": "fk",
+    "G1-239": "fk",
+    "G1-146": "fk",
+    "G1-143": "fk"
+   },
+   "keyAttr": {
+    "G1-238": "mk",
+    "G1-239": "mk",
+    "G1-146": "mk",
+    "G1-143": "mk"
+   },
+   "shapesOk": [
+    "G1-238",
+    "G1-239",
+    "G1-146",
+    "G1-143"
+   ],
+   "dropType": {
+    "G1-213": "The part of this lesson takes its cards from its other sheet.",
+    "G1-240": "The part of this lesson takes its cards from its other sheet.",
+    "G1-141": "The part of this lesson takes its cards from its other sheet.",
+    "G1-147": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-mat-tal-til-20": {
+   "instruction": {
+    "G1-564": "Se på billedet. Find tallet.",
+    "G1-223": "Læs talordet. Sæt ring om tallet.",
+    "G1-274": "Hvilket tal peger pilen på? Skriv det.",
+    "G1-370": "Er tallet lige eller ulige? Sæt ring."
+   },
+   "take": {
+    "G1-564": 2,
+    "G1-223": 2,
+    "G1-274": 2,
+    "G1-370": 2
+   },
+   "seeds": {
+    "G1-564": 3,
+    "G1-223": 3,
+    "G1-274": 3,
+    "G1-370": 3
+   },
+   "kindOnly": {
+    "G1-564": "fk",
+    "G1-223": "fk",
+    "G1-274": "fk",
+    "G1-370": "fk"
+   },
+   "keyAttr": {
+    "G1-564": "mk",
+    "G1-223": "mk",
+    "G1-274": "mk",
+    "G1-370": "mk"
+   },
+   "shapesOk": [
+    "G1-564",
+    "G1-223",
+    "G1-274",
+    "G1-370"
+   ],
+   "dropType": {
+    "G1-227": "The part of this lesson takes its cards from its other sheet.",
+    "G1-275": "The part of this lesson takes its cards from its other sheet.",
+    "G1-369": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-mat-former": {
+   "instruction": {
+    "G1-989": "Se på hylderne. Sæt ring om det rigtige billede.",
+    "G1-381": "Lyt. Sæt ring om den rigtige form.",
+    "G1-914": "Hvad hedder figuren? Sæt ring om ordet.",
+    "G1-432": "Se på den halve tegning. Sæt ring om den halvdel, der mangler."
+   },
+   "take": {
+    "G1-989": 2,
+    "G1-381": 2,
+    "G1-914": 2,
+    "G1-432": 2
+   },
+   "seeds": {
+    "G1-989": 3,
+    "G1-381": 3,
+    "G1-914": 3,
+    "G1-432": 3
+   },
+   "kindOnly": {
+    "G1-989": "fk",
+    "G1-381": "fk",
+    "G1-914": "fk",
+    "G1-432": "fk"
+   },
+   "keyAttr": {
+    "G1-989": "mk",
+    "G1-381": "mk",
+    "G1-914": "mk",
+    "G1-432": "mk"
+   },
+   "shapesOk": [
+    "G1-989",
+    "G1-381",
+    "G1-914",
+    "G1-432"
+   ],
+   "dropType": {
+    "G1-383": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-mat-plus-20": {
+   "instruction": {
+    "G1-287": "Find det dobbelte. Skriv tallet.",
+    "G1-439": "Fyld op til ti først. Hvor mange er der så tilbage at lægge til?",
+    "G1-445": "Find to tal, der giver ti. Skriv, hvor meget det bliver i alt.",
+    "G1-216": "Regn på den måde, du synes er bedst."
+   },
+   "take": {
+    "G1-287": 2,
+    "G1-439": 2,
+    "G1-445": 2,
+    "G1-216": 4
+   },
+   "seeds": {
+    "G1-287": 3,
+    "G1-439": 3,
+    "G1-445": 3,
+    "G1-216": 3
+   },
+   "kindOnly": {
+    "G1-287": "fk",
+    "G1-439": "fk",
+    "G1-445": "fk",
+    "G1-216": "fk"
+   },
+   "keyAttr": {
+    "G1-287": "mk",
+    "G1-439": "mk",
+    "G1-445": "mk",
+    "G1-216": "mk"
+   },
+   "shapesOk": [
+    "G1-287",
+    "G1-439",
+    "G1-445",
+    "G1-216"
+   ],
+   "dropType": {
+    "G1-296": "The part of this lesson takes its cards from its other sheet.",
+    "G1-112": "The part of this lesson takes its cards from its other sheet.",
+    "G1-561": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-mat-minus-20": {
+   "instruction": {
+    "G1-556": "Regn på den måde, du synes er bedst.",
+    "G1-677": "Hvor langt er der mellem de to tal? Skriv forskellen.",
+    "G1-288": "Find det halve. Skriv tallet.",
+    "G1-443": "Er der lige meget på begge sider? Sæt ring om ja eller nej."
+   },
+   "take": {
+    "G1-556": 4,
+    "G1-677": 2,
+    "G1-288": 2,
+    "G1-443": 2
+   },
+   "seeds": {
+    "G1-556": 3,
+    "G1-677": 3,
+    "G1-288": 3,
+    "G1-443": 3
+   },
+   "kindOnly": {
+    "G1-556": "fk",
+    "G1-677": "fk",
+    "G1-288": "fk",
+    "G1-443": "fk"
+   },
+   "keyAttr": {
+    "G1-556": "mk",
+    "G1-677": "mk",
+    "G1-288": "mk",
+    "G1-443": "mk"
+   },
+   "shapesOk": [
+    "G1-556",
+    "G1-677",
+    "G1-288",
+    "G1-443"
+   ],
+   "dropType": {
+    "G1-297": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-mat-regnehistorier-20": {
+   "instruction": {
+    "G1-567": "Lyt til historien. Skriv den del, der mangler.",
+    "G1-511": "Sammenlign. Skriv, hvor stor forskellen er.",
+    "G1-448": "Se på bjælken. Skriv det tal, der skal stå ved spørgsmålstegnet.",
+    "G1-570": "Lyt til historien. Der sker to ting. Skriv svaret."
+   },
+   "take": {
+    "G1-567": 2,
+    "G1-511": 2,
+    "G1-448": 2,
+    "G1-570": 2
+   },
+   "seeds": {
+    "G1-567": 3,
+    "G1-511": 3,
+    "G1-448": 3,
+    "G1-570": 3
+   },
+   "kindOnly": {
+    "G1-567": "fk",
+    "G1-511": "fk",
+    "G1-448": "fk",
+    "G1-570": "fk"
+   },
+   "keyAttr": {
+    "G1-567": "mk",
+    "G1-511": "mk",
+    "G1-448": "mk",
+    "G1-570": "mk"
+   },
+   "shapesOk": [
+    "G1-567",
+    "G1-511",
+    "G1-448",
+    "G1-570"
+   ],
+   "dropType": {}
+  },
+  "da1-mat-ur-kalender": {
+   "instruction": {
+    "G1-319": "Sæt ring om den rigtige dag.",
+    "G1-320": "Sæt ring om den rigtige måned.",
+    "G1-148": "Hvad er klokken? Sæt ring.",
+    "G1-149": "Klokken er halv. Sæt ring om det rigtige."
+   },
+   "take": {
+    "G1-319": 2,
+    "G1-320": 2,
+    "G1-148": 2,
+    "G1-149": 2
+   },
+   "seeds": {
+    "G1-319": 3,
+    "G1-320": 3,
+    "G1-148": 3,
+    "G1-149": 3
+   },
+   "kindOnly": {
+    "G1-319": "fk",
+    "G1-320": "fk",
+    "G1-148": "fk",
+    "G1-149": "fk"
+   },
+   "keyAttr": {
+    "G1-319": "mk",
+    "G1-320": "mk",
+    "G1-148": "mk",
+    "G1-149": "mk"
+   },
+   "shapesOk": [
+    "G1-319",
+    "G1-320",
+    "G1-148",
+    "G1-149"
+   ],
+   "dropType": {
+    "G1-322": "The part of this lesson takes its cards from its other sheet.",
+    "G1-321": "The part of this lesson takes its cards from its other sheet.",
+    "G1-150": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-mat-tal-til-100": {
+   "instruction": {
+    "G1-120": "Hvor mange tiere og enere er der? Skriv tallet.",
+    "G1-131": "Skriv det nye tal.",
+    "G1-123": "Tæl i spring. Skriv det næste tal.",
+    "G1-137": "Sammenlign tallene. Sæt ring."
+   },
+   "take": {
+    "G1-120": 2,
+    "G1-131": 2,
+    "G1-123": 2,
+    "G1-137": 2
+   },
+   "seeds": {
+    "G1-120": 3,
+    "G1-131": 3,
+    "G1-123": 3,
+    "G1-137": 3
+   },
+   "kindOnly": {
+    "G1-120": "fk",
+    "G1-131": "fk",
+    "G1-123": "fk",
+    "G1-137": "fk"
+   },
+   "keyAttr": {
+    "G1-120": "mk",
+    "G1-131": "mk",
+    "G1-123": "mk",
+    "G1-137": "mk"
+   },
+   "shapesOk": [
+    "G1-120",
+    "G1-131",
+    "G1-123",
+    "G1-137"
+   ],
+   "dropType": {
+    "G1-121": "The part of this lesson takes its cards from its other sheet.",
+    "G1-132": "The part of this lesson takes its cards from its other sheet.",
+    "G1-125": "The part of this lesson takes its cards from its other sheet.",
+    "G1-135": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-mat-talnavne": {
+   "instruction": {
+    "G1-182": "Lyt til navnet. Sæt ring om tallet.",
+    "G1-224": "Læs ordet. Skriv tallet.",
+    "G1-181": "Enerne kommer først, når vi siger tallet. Sæt ring om det rigtige tal.",
+    "G1-226": "Se på tallet. Sæt ring om det rigtige ord."
+   },
+   "take": {
+    "G1-182": 2,
+    "G1-224": 2,
+    "G1-181": 2,
+    "G1-226": 2
+   },
+   "seeds": {
+    "G1-182": 3,
+    "G1-224": 3,
+    "G1-181": 3,
+    "G1-226": 3
+   },
+   "kindOnly": {
+    "G1-182": "fk",
+    "G1-224": "fk",
+    "G1-181": "fk",
+    "G1-226": "fk"
+   },
+   "keyAttr": {
+    "G1-182": "mk",
+    "G1-224": "mk",
+    "G1-181": "mk",
+    "G1-226": "mk"
+   },
+   "shapesOk": [
+    "G1-182",
+    "G1-224",
+    "G1-181",
+    "G1-226"
+   ],
+   "dropType": {
+    "G1-225": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-mat-laengde-vaegt": {
+   "instruction": {
+    "G1-139": "Mål med klodser. Klodserne skal ligge tæt.",
+    "G1-909": "Tænk på tingene i virkeligheden. Sæt ring.",
+    "G1-910": "Aflæs linealen. Skriv, hvor mange centimeter det er.",
+    "G1-911": "Se på vægten. Sæt ring."
+   },
+   "take": {
+    "G1-139": 2,
+    "G1-909": 2,
+    "G1-910": 2,
+    "G1-911": 2
+   },
+   "seeds": {
+    "G1-139": 3,
+    "G1-909": 3,
+    "G1-910": 3,
+    "G1-911": 3
+   },
+   "kindOnly": {
+    "G1-139": "fk",
+    "G1-909": "fk",
+    "G1-910": "fk",
+    "G1-911": "fk"
+   },
+   "keyAttr": {
+    "G1-139": "mk",
+    "G1-909": "mk",
+    "G1-910": "mk",
+    "G1-911": "mk"
+   },
+   "shapesOk": [
+    "G1-139",
+    "G1-909",
+    "G1-910",
+    "G1-911"
+   ],
+   "dropType": {
+    "G1-574": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-mat-penge": {
+   "instruction": {
+    "G1-228": "Læg mønterne sammen. Skriv, hvor mange kroner det er.",
+    "G1-232": "Læg sammen først. Sæt så ring om det, der er mest værd.",
+    "G1-912": "Find det samme beløb med andre mønter. Sæt ring.",
+    "G1-671": "Læs eller lyt. Skriv, hvor mange kroner du får tilbage."
+   },
+   "take": {
+    "G1-228": 2,
+    "G1-232": 2,
+    "G1-912": 2,
+    "G1-671": 2
+   },
+   "seeds": {
+    "G1-228": 3,
+    "G1-232": 3,
+    "G1-912": 3,
+    "G1-671": 3
+   },
+   "kindOnly": {
+    "G1-228": "fk",
+    "G1-232": "fk",
+    "G1-912": "fk",
+    "G1-671": "fk"
+   },
+   "keyAttr": {
+    "G1-228": "mk",
+    "G1-232": "mk",
+    "G1-912": "mk",
+    "G1-671": "mk"
+   },
+   "shapesOk": [
+    "G1-228",
+    "G1-232",
+    "G1-912",
+    "G1-671"
+   ],
+   "dropType": {
+    "G1-211": "The part of this lesson takes its cards from its other sheet.",
+    "G1-231": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "da1-mat-veje-chance": {
+   "instruction": {
+    "G1-528": "Start ved prikken. Følg vejen, og sæt ring om det, du kommer til.",
+    "G1-920": "Pilen viser, hvor robotten er på vej hen. Hvor peger pilen, når den har drejet?",
+    "G1-155": "Der mangler to billeder. Find reglen, og sæt ring om det første, der mangler.",
+    "G2-507": "Se, hvad der er i posen. Sæt ring om sikkert, muligt eller umuligt."
+   },
+   "take": {
+    "G1-528": 2,
+    "G1-920": 2,
+    "G1-155": 2,
+    "G2-507": 2
+   },
+   "seeds": {
+    "G1-528": 3,
+    "G1-920": 3,
+    "G1-155": 3,
+    "G2-507": 3
+   },
+   "kindOnly": {
+    "G1-528": "fk",
+    "G1-920": "fk",
+    "G1-155": "fk",
+    "G2-507": "fk"
+   },
+   "keyAttr": {
+    "G1-528": "mk",
+    "G1-920": "mk",
+    "G1-155": "mk",
+    "G2-507": "mk"
+   },
+   "shapesOk": [
+    "G1-528",
+    "G1-920",
+    "G1-155",
+    "G2-507"
+   ],
+   "dropType": {
+    "G1-529": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "year-1-math-middle": {
+   "instruction": {
+    "G1-439": "Fyld op til ti først. Hvor mange er der så tilbage at lægge til?",
+    "G1-106": "Find tallet, der mangler op til ti.",
+    "G1-214": "Regn i hovedet. Du må gerne bruge fingrene.",
+    "G1-239": "Lyt til historien. Skriv, hvor mange der er tilbage.",
+    "G1-143": "Aflæs søjlerne. Svar på spørgsmålet.",
+    "G1-564": "Se på billedet. Find tallet.",
+    "G1-914": "Hvad hedder figuren? Sæt ring om ordet."
+   },
+   "take": {
+    "G1-439": 2,
+    "G1-106": 4,
+    "G1-214": 4,
+    "G1-239": 2,
+    "G1-143": 2,
+    "G1-564": 2,
+    "G1-914": 2
+   },
+   "seeds": {
+    "G1-439": 3,
+    "G1-106": 3,
+    "G1-214": 3,
+    "G1-239": 3,
+    "G1-143": 3,
+    "G1-564": 3,
+    "G1-914": 3
+   },
+   "kindOnly": {
+    "G1-439": "fk",
+    "G1-106": "fk",
+    "G1-214": "fk",
+    "G1-239": "fk",
+    "G1-143": "fk",
+    "G1-564": "fk",
+    "G1-914": "fk"
+   },
+   "keyAttr": {
+    "G1-439": "mk",
+    "G1-106": "mk",
+    "G1-214": "mk",
+    "G1-239": "mk",
+    "G1-143": "mk",
+    "G1-564": "mk",
+    "G1-914": "mk"
+   },
+   "shapesOk": [
+    "G1-439",
+    "G1-106",
+    "G1-214",
+    "G1-239",
+    "G1-143",
+    "G1-564",
+    "G1-914"
+   ]
+  },
+  "year-1-math-end": {
+   "instruction": {
+    "G1-216": "Regn på den måde, du synes er bedst.",
+    "G1-556": "Regn på den måde, du synes er bedst.",
+    "G1-567": "Lyt til historien. Skriv den del, der mangler.",
+    "G1-149": "Klokken er halv. Sæt ring om det rigtige.",
+    "G1-120": "Hvor mange tiere og enere er der? Skriv tallet.",
+    "G1-181": "Enerne kommer først, når vi siger tallet. Sæt ring om det rigtige tal.",
+    "G1-910": "Aflæs linealen. Skriv, hvor mange centimeter det er.",
+    "G1-228": "Læg mønterne sammen. Skriv, hvor mange kroner det er."
+   },
+   "take": {
+    "G1-216": 4,
+    "G1-556": 4,
+    "G1-567": 2,
+    "G1-149": 2,
+    "G1-120": 2,
+    "G1-181": 2,
+    "G1-910": 2,
+    "G1-228": 2
+   },
+   "seeds": {
+    "G1-216": 3,
+    "G1-556": 3,
+    "G1-567": 3,
+    "G1-149": 3,
+    "G1-120": 3,
+    "G1-181": 3,
+    "G1-910": 3,
+    "G1-228": 3
+   },
+   "kindOnly": {
+    "G1-216": "fk",
+    "G1-556": "fk",
+    "G1-567": "fk",
+    "G1-149": "fk",
+    "G1-120": "fk",
+    "G1-181": "fk",
+    "G1-910": "fk",
+    "G1-228": "fk"
+   },
+   "keyAttr": {
+    "G1-216": "mk",
+    "G1-556": "mk",
+    "G1-567": "mk",
+    "G1-149": "mk",
+    "G1-120": "mk",
+    "G1-181": "mk",
+    "G1-910": "mk",
+    "G1-228": "mk"
+   },
+   "shapesOk": [
+    "G1-216",
+    "G1-556",
+    "G1-567",
+    "G1-149",
+    "G1-120",
+    "G1-181",
+    "G1-910",
+    "G1-228"
+   ]
+  }
+ },
+ "drop": {
+  "da1-mat-tal-til-10": {
+   "1:write-digits-clearly": "[da-units-math-k1] The hand is seen while it writes; every tjek in which numbers are written shows it.",
+   "K:number-bonds-k": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "K:number-bonds-k#talvenner-til-9-find-alle-maader": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most."
+  },
+  "da1-mat-plus-minus-10": {
+   "1:add-within-10-models": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "1:subtract-cross-out": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "1:add-within-10-models#nul-i-et-regnestykke": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "1:fact-families": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most."
+  },
+  "da1-mat-historier-diagrammer": {
+   "1:sort-three-groups": "[da-units-math-k1] Sorting is seen with real things."
+  },
+  "da1-mat-tal-til-20": {
+   "1:number-of-the-day": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "1:ordinal-numbers": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most."
+  },
+  "da1-mat-former": {
+   "1:shape-attributes#skriv-formens-navn-trekant-kvadrat-rektangel": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "1:tangram-compose": "[da-units-math-k1] Putting shapes together needs pieces in the hand.",
+   "1:build-from-a-model": "[da-units-math-k1] Building needs cubes in the hand."
+  },
+  "da1-mat-plus-20": {
+   "1:near-doubles": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "1:fluency-within-20#hvordan-regnede-du-7-8-sammenlign": "[da-units-math-k1] Every way is right: it is talked over, not marked.",
+   "1:fact-families#byt-om-paa-tallene-3-9": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most."
+  },
+  "da1-mat-minus-20": {
+   "1:fact-families#taenk-plus-naar-du-traekker-fra": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "1:fact-families#talfamilier-til-20": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "1:missing-number-equations#find-det-manglende-tal-til-20": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "1:fluency-within-20#oev-minus-til-20": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most."
+  },
+  "da1-mat-regnehistorier-20": {
+   "1:word-problems#hvad-skete-der-i-midten": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "1:word-problems#find-paa-spoergsmaalet-tegn-og-regn": "[da-units-math-k1] A question of the child has no key."
+  },
+  "da1-mat-ur-kalender": {
+   "1:days-months-seasons~season-wheel": "[da-units-math-k1] The year is talked over with the wheel on the wall.",
+   "1:time-set-hands": "[da-units-math-k1] Drawing hands is seen on the sheet of the lesson; the tjek asks the reading of the clock.",
+   "1:time-read#klokken-i-ord": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most."
+  },
+  "da1-mat-tal-til-100": {
+   "K:count-forward-missing": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "1:hundreds-chart": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most.",
+   "1:tens-and-ones#tael-i-tiere-10-20-30": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most."
+  },
+  "da1-mat-laengde-vaegt": {
+   "1:measure-length-units#fra-kortest-til-laengst": "[da-units-math-k1] Length: a tjek of 1. klasse has four short parts; this lesson practises the same kind of task or is not among those that show most."
+  }
+ }
 }

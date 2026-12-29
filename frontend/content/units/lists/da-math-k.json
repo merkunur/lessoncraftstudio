@@ -4,7 +4,7 @@
   {
    "id": "dak-mat-hvor-er-den",
    "slug": "hvor-er-den-boernehaveklassen",
-   "title": "Hvor er den, og hvor stor er den?",
+   "title": "Hvor er den? Sted og størrelse",
    "grade": "K",
    "subject": "math",
    "metaTitle": "Plads og størrelse i 0. klasse | Undervisningsforløb",
@@ -288,7 +288,7 @@
      "types": [
       "K-063"
      ],
-     "title": "Spejl, spejl: den anden halvdel",
+     "title": "Spejl, spejl: hvilket billede er spejlet?",
      "line": "BH.0.K2"
     }
    ]
@@ -557,6 +557,81 @@
    ]
   },
   {
+   "id": "dak-mat-tallene-11-20",
+   "slug": "tallene-11-til-20-boernehaveklassen",
+   "title": "Tallene fra 11 til 20",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Tallene 11–20 i 0. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene tæller til 20, ser ti og nogle til, finder tal, der mangler, og tæller videre fra et antal.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:count-how-many",
+     "id": "elleve-tolv-tretten-tael-til-20",
+     "types": [
+      "K-640"
+     ],
+     "title": "Elleve, tolv, tretten: tæl til 20",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-627",
+      "K-637"
+     ],
+     "title": "Ti og nogle til",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:teen-numbers",
+     "id": "tal-til-20-i-to-tierrammer",
+     "types": [
+      "K-448"
+     ],
+     "title": "Tal til 20 i to tierrammer",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:numeral-formation",
+     "id": "skriv-tallene-fra-11-til-20",
+     "types": [
+      "K-253"
+     ],
+     "title": "Skriv tallene fra 11 til 20",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:count-forward-missing",
+     "id": "hvilket-tal-mangler-talraekken-til-20",
+     "types": [
+      "K-020"
+     ],
+     "title": "Hvilket tal mangler? Talrækken til 20",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "id": "prik-til-prik-op-til-20",
+     "types": [
+      "K-285",
+      "K-295"
+     ],
+     "title": "Prik til prik op til 20",
+     "line": "BH.0.K2 BH.0.O2"
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-444"
+     ],
+     "title": "Tæl videre fra syv",
+     "line": "BH.0.K2 BH.0.O2"
+    }
+   ]
+  },
+  {
    "id": "dak-mat-maal",
    "slug": "maal-med-krop-og-klodser-boernehaveklassen",
    "title": "Mål med krop og klodser",
@@ -666,81 +741,6 @@
       "K-823"
      ],
      "title": "Hvad fandt vi flest af? Lav et billeddiagram",
-     "line": "BH.0.K2 BH.0.O2"
-    }
-   ]
-  },
-  {
-   "id": "dak-mat-tallene-11-20",
-   "slug": "tallene-11-til-20-boernehaveklassen",
-   "title": "Tallene fra 11 til 20",
-   "grade": "K",
-   "subject": "math",
-   "metaTitle": "Tallene 11–20 i 0. klasse | Undervisningsforløb matematik",
-   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene tæller til 20, ser ti og nogle til, finder tal, der mangler, og tæller videre fra et antal.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "K:count-how-many",
-     "id": "elleve-tolv-tretten-tael-til-20",
-     "types": [
-      "K-640"
-     ],
-     "title": "Elleve, tolv, tretten: tæl til 20",
-     "line": "BH.0.K2 BH.0.O2"
-    },
-    {
-     "point": "K:teen-numbers",
-     "types": [
-      "K-627",
-      "K-637"
-     ],
-     "title": "Ti og nogle til",
-     "line": "BH.0.K2 BH.0.O2"
-    },
-    {
-     "point": "K:teen-numbers",
-     "id": "tal-til-20-i-to-tierrammer",
-     "types": [
-      "K-448"
-     ],
-     "title": "Tal til 20 i to tierrammer",
-     "line": "BH.0.K2 BH.0.O2"
-    },
-    {
-     "point": "K:numeral-formation",
-     "id": "skriv-tallene-fra-11-til-20",
-     "types": [
-      "K-253"
-     ],
-     "title": "Skriv tallene fra 11 til 20",
-     "line": "BH.0.K2 BH.0.O2"
-    },
-    {
-     "point": "K:count-forward-missing",
-     "id": "hvilket-tal-mangler-talraekken-til-20",
-     "types": [
-      "K-020"
-     ],
-     "title": "Hvilket tal mangler? Talrækken til 20",
-     "line": "BH.0.K2 BH.0.O2"
-    },
-    {
-     "point": "K:dot-to-dot-sequence",
-     "id": "prik-til-prik-op-til-20",
-     "types": [
-      "K-285",
-      "K-295"
-     ],
-     "title": "Prik til prik op til 20",
-     "line": "BH.0.K2 BH.0.O2"
-    },
-    {
-     "point": "K:count-on",
-     "types": [
-      "K-444"
-     ],
-     "title": "Tæl videre fra syv",
      "line": "BH.0.K2 BH.0.O2"
     }
    ]

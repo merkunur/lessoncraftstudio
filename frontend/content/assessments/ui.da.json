@@ -377,5 +377,6 @@
  "tpPlaceNote_blending-decoding": "Læs kun selve instruktionen højt. Kender eleven ikke et billede i trin 1 til 3, siger du, hvad alle billederne i opgaven hedder. Stavelser, ord, sætninger og tekster læser eleven selv; ellers viser trinet ikke, om eleven kan læse dem.",
  "tpPlaceNote_sight-words": "I trin 1 og 2 siger du ordene; de står under »Det læser du højt«. I trin 3 og 4 læser eleven selv sætningen og de tre ord. Trin 3 handler om at stave ordene: Stopper eleven dér, men læser let, så giv også trin 4. Går det godt, er det kun stavningen, I tager op.",
  "tpPlaceNote_spelling-patterns": "Niveautjekket handler om stavning, ikke om læsning. Sig først, hvad billederne i trin 1 og 2 hedder; ordene står i facit. Læs gerne sætningerne i trin 3 til 7 højt for en elev, der læser langsomt, men læs ikke de tre svar højt.",
- "tpPlaceNote_sentence-writing": "Læs ikke svarene højt i trin 1, 2, 3, 6 og 7: Eleven skal selv se, hvor mellemrum og tegn står. Sætningerne i trin 4 og 5 må du gerne læse højt."
+ "tpPlaceNote_sentence-writing": "Læs ikke svarene højt i trin 1, 2, 3, 6 og 7: Eleven skal selv se, hvor mellemrum og tegn står. Sætningerne i trin 4 og 5 må du gerne læse højt.",
+ "markLead_1_math": "Hvert af disse kort har et mærke. Sig mærket først, vent, til alle har fundet det, og læs så, gerne to gange. Eleverne svarer på deres eget ark, som opgaven siger."
 }

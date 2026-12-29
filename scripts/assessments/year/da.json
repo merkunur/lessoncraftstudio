@@ -4,9 +4,306 @@
  "rules": {
   "end": "one part per unit: the part with the most tasks in its unit check (tie: the earlier part)",
   "middle": "one part per unit whose last class day (lessons days||2, +3 per unit) is within the first half of the plan; topped up to 6 with second-best parts",
-  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Grade undefined: an entry check of  at level 1"
+  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Kindergarten: an entry check of  at level 1"
  },
  "checks": [
+  {
+   "id": "year-k-math-end",
+   "grade": "K",
+   "subject": "math",
+   "time": "end",
+   "slug": "evaluering-matematik-boernehaveklassen",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "dak-mat-former-byggeri",
+     "lesson": "K:count-sides",
+     "n": 3,
+     "title": "Hvor mange sider har formen?",
+     "type": "K-075",
+     "rank": null,
+     "placed": "Sides and corners: winter asks the names of the shapes."
+    },
+    {
+     "unit": "dak-mat-tallene-skrives",
+     "lesson": "K:before-after-back",
+     "n": 6,
+     "title": "Tallet før, tallet efter og tallet imellem",
+     "type": "K-021",
+     "rank": null,
+     "placed": "The order of the numbers: BH.0.O2 asks the child to order the written numbers."
+    },
+    {
+     "unit": "dak-mat-talvenner-gemmeleg",
+     "lesson": "K:number-bonds-k#del-et-antal-paa-mange-maader",
+     "n": 1,
+     "title": "Del et antal på mange måder",
+     "type": "K-454",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:number-bonds-k#hvor-mange-gemmer-sig-i-haanden",
+       "n": 2,
+       "title": "Hvor mange gemmer sig i hånden?",
+       "type": "K-635"
+      },
+      {
+       "lesson": "1:make-10#ti-ting-paa-bordet-hvor-mange",
+       "n": 4,
+       "title": "Ti ting på bordet: hvor mange er skjult?",
+       "type": "K-457"
+      }
+     ]
+    },
+    {
+     "unit": "dak-mat-laeg-til-tag-vaek",
+     "lesson": "K:take-away",
+     "n": 2,
+     "title": "Tag væk: hvor mange er der tilbage?",
+     "type": "K-451",
+     "rank": null,
+     "placed": "Taking away in a small story shows both ideas of the unit."
+    },
+    {
+     "unit": "dak-mat-tallene-11-20",
+     "lesson": "K:teen-numbers",
+     "n": 2,
+     "title": "Ti og nogle til",
+     "type": "K-627",
+     "rank": null,
+     "placed": "Ten and some more is what 1. klasse builds on."
+    },
+    {
+     "unit": "dak-mat-maal",
+     "lesson": "K:weigh-with-a-balance",
+     "n": 4,
+     "title": "Vægten med to skåle",
+     "type": "K-135",
+     "rank": null,
+     "placed": "Weight is new since winter; length was asked then."
+    },
+    {
+     "unit": "dak-mat-dag-uge-data",
+     "lesson": "K:make-a-picture-graph",
+     "n": 6,
+     "title": "Hvad fandt vi flest af? Lav et billeddiagram",
+     "type": "K-823",
+     "rank": null,
+     "placed": "Reading a picture graph is the matematisk opmærksomhed of the unit."
+    },
+    {
+     "unit": "dak-mat-spil-butik",
+     "lesson": "K:pay-with-whole-euros",
+     "n": 4,
+     "title": "Butiksleg: betal med kroner",
+     "type": "K-139",
+     "rank": null,
+     "placed": "Paying with whole kroner uses all the counting of the year."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "dak-mat-hvor-er-den",
+     "lesson": "K:position-words",
+     "reason": "The observation in winter asks this unit; the summer asks what the children can now, at the end of børnehaveklassen."
+    },
+    {
+     "unit": "dak-mat-antal-0-10",
+     "lesson": "K:count-how-many",
+     "reason": "The observation in winter asks this unit; the summer asks what the children can now, at the end of børnehaveklassen."
+    },
+    {
+     "unit": "dak-mat-flere-faerre",
+     "lesson": "K:compare-groups#hvor-er-der-flest-hvor-er",
+     "reason": "The observation in winter asks this unit; the summer asks what the children can now, at the end of børnehaveklassen."
+    },
+    {
+     "unit": "dak-mat-moenstre",
+     "lesson": "K:patterns",
+     "reason": "The observation in winter asks this unit; the summer asks what the children can now, at the end of børnehaveklassen."
+    }
+   ]
+  },
+  {
+   "id": "year-k-math-middle",
+   "grade": "K",
+   "subject": "math",
+   "time": "middle",
+   "slug": "evaluering-matematik-boernehaveklassen",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "dak-mat-hvor-er-den",
+     "lesson": "K:compare-size-extremes#lang-og-kort-og-find-alle",
+     "n": 4,
+     "title": "Lang og kort, og find alle de store",
+     "type": "K-037",
+     "rank": null,
+     "placed": "Length: autumn asks big and small."
+    },
+    {
+     "unit": "dak-mat-antal-0-10",
+     "lesson": "K:subitize",
+     "n": 5,
+     "title": "Se det med det samme: hvor mange?",
+     "type": "K-018",
+     "rank": null,
+     "placed": "Seeing a small number at a glance is the core of the unit and no other observation of the year asks it."
+    },
+    {
+     "unit": "dak-mat-flere-faerre",
+     "lesson": "K:compare-groups#lige-mange-grupper-og-navne",
+     "n": 3,
+     "title": "Lige mange: grupper og navne",
+     "type": "K-010",
+     "rank": null,
+     "ruled": "As many as: the third relation beside more and fewer."
+    },
+    {
+     "unit": "dak-mat-flere-faerre",
+     "lesson": "K:one-more-one-less",
+     "n": 4,
+     "title": "En mere, en færre",
+     "type": "K-443",
+     "rank": null,
+     "placed": "One more and one fewer; autumn asks where there are most."
+    },
+    {
+     "unit": "dak-mat-former-byggeri",
+     "lesson": "K:shape-naming",
+     "n": 1,
+     "title": "Cirkel, trekant, firkant og kvadrat",
+     "type": "K-368",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-sides",
+       "n": 3,
+       "title": "Hvor mange sider har formen?",
+       "type": "K-075"
+      },
+      {
+       "lesson": "2:solids-in-real-life#kasse-kugle-og-daase-hvad-kan",
+       "n": 5,
+       "title": "Kasse, kugle og dåse: hvad kan rulle?",
+       "type": "K-644"
+      }
+     ]
+    },
+    {
+     "unit": "dak-mat-moenstre",
+     "lesson": "K:patterns",
+     "n": 1,
+     "title": "Hvad kommer nu?",
+     "type": "K-046",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:patterns#goer-moenstret-faerdigt",
+       "n": 2,
+       "title": "Gør mønstret færdigt",
+       "type": "K-048"
+      },
+      {
+       "lesson": "K:patterns#moenstre-med-stor-og-lille-op",
+       "n": 3,
+       "title": "Mønstre med stor og lille, op og ned",
+       "type": "K-050"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 70,
+    "of": 140,
+    "units": [
+     {
+      "unit": "dak-mat-hvor-er-den",
+      "lastDay": 10
+     },
+     {
+      "unit": "dak-mat-antal-0-10",
+      "lastDay": 23
+     },
+     {
+      "unit": "dak-mat-flere-faerre",
+      "lastDay": 34
+     },
+     {
+      "unit": "dak-mat-former-byggeri",
+      "lastDay": 47
+     },
+     {
+      "unit": "dak-mat-moenstre",
+      "lastDay": 59
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "dak-mat-hvor-er-den",
+     "lesson": "K:position-words",
+     "reason": "The observation of autumn asks the places; winter asks length, the newer half of the unit."
+    }
+   ]
+  },
+  {
+   "id": "year-k-math-beginning",
+   "grade": "K",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "evaluering-matematik-boernehaveklassen",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "dak-mat-hvor-er-den",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Hvor er bamsen? På, under, øverst og nederst",
+     "type": "K-064",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "dak-mat-hvor-er-den",
+     "lesson": "K:compare-size-extremes",
+     "n": 3,
+     "title": "Stor og lille, høj og lav",
+     "type": "K-032",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "dak-mat-antal-0-10",
+     "lesson": "K:count-how-many",
+     "n": 3,
+     "title": "Tæl, og find tallet",
+     "type": "K-002",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "dak-mat-flere-faerre",
+     "lesson": "K:compare-groups#hvor-er-der-flest-hvor-er",
+     "n": 2,
+     "title": "Hvor er der flest? Hvor er der færrest?",
+     "type": "K-008",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "dak-mat-former-byggeri",
+     "lesson": "K:shape-naming",
+     "n": 1,
+     "title": "Cirkel, trekant, firkant og kvadrat",
+     "type": "K-368",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 14
+  },
   {
    "id": "year-k-literacy-end",
    "grade": "K",
@@ -357,6 +654,308 @@
      "type": "K-928",
      "rank": null,
      "ruled": "A riddle shows whether the child listens to the end.",
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 14
+  },
+  {
+   "id": "year-1-math-end",
+   "grade": "1",
+   "subject": "math",
+   "time": "end",
+   "slug": "evaluering-matematik-1-klasse",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "da1-mat-plus-20",
+     "lesson": "1:fluency-within-20#oev-plus-til-20",
+     "n": 7,
+     "title": "Øv plus til 20",
+     "type": "G1-216",
+     "rank": null,
+     "placed": "Plus to 20 in the way the child likes best."
+    },
+    {
+     "unit": "da1-mat-minus-20",
+     "lesson": "1:fluency-within-20#minus-ned-over-tieren",
+     "n": 1,
+     "title": "Minus ned over tieren",
+     "type": "G1-556",
+     "rank": null,
+     "placed": "Minus to 20."
+    },
+    {
+     "unit": "da1-mat-regnehistorier-20",
+     "lesson": "1:word-problems#hvilken-del-mangler",
+     "n": 1,
+     "title": "Hvilken del mangler?",
+     "type": "G1-567",
+     "rank": null,
+     "placed": "The story with a missing part."
+    },
+    {
+     "unit": "da1-mat-ur-kalender",
+     "lesson": "1:time-read#halv-tre-er-2-30",
+     "n": 5,
+     "title": "Halv tre er 2.30",
+     "type": "G1-149",
+     "rank": null,
+     "placed": "Half past is what the class has learned newest and needs in 2. klasse."
+    },
+    {
+     "unit": "da1-mat-tal-til-100",
+     "lesson": "1:tens-and-ones#tiere-og-enere",
+     "n": 4,
+     "title": "Tiere og enere",
+     "type": "G1-120",
+     "rank": null,
+     "placed": "Tens and ones carry the numbers to 100."
+    },
+    {
+     "unit": "da1-mat-talnavne",
+     "lesson": "1:danish-ones-first",
+     "n": 3,
+     "title": "Enerne først: syvogtredive er 37",
+     "type": "G1-181",
+     "rank": null,
+     "placed": "The ones are said first: the Danish difficulty of the year."
+    },
+    {
+     "unit": "da1-mat-laengde-vaegt",
+     "lesson": "1:measure-length-units#centimeter-maal-og-tegn-med-lineal",
+     "n": 4,
+     "title": "Centimeter: mål og tegn med lineal",
+     "type": "G1-910",
+     "rank": null,
+     "placed": "Reading a ruler (MAT.3.O3)."
+    },
+    {
+     "unit": "da1-mat-penge",
+     "lesson": "1:coins",
+     "n": 1,
+     "title": "Kend mønterne, og tæl dem",
+     "type": "G1-228",
+     "rank": null,
+     "placed": "Adding coins."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da1-mat-tal-til-10",
+     "lesson": "1:compare-order-two-digit",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 1. klasse."
+    },
+    {
+     "unit": "da1-mat-plus-minus-10",
+     "lesson": "1:missing-number-equations",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 1. klasse."
+    },
+    {
+     "unit": "da1-mat-historier-diagrammer",
+     "lesson": "1:word-problems",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 1. klasse."
+    },
+    {
+     "unit": "da1-mat-tal-til-20",
+     "lesson": "1:tens-and-ones",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 1. klasse."
+    },
+    {
+     "unit": "da1-mat-former",
+     "lesson": "1:position-words-in-pictures",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 1. klasse."
+    },
+    {
+     "unit": "da1-mat-veje-chance",
+     "lesson": "1:map-key",
+     "reason": "The unit runs in the last two weeks, at the same time as the evaluering."
+    }
+   ]
+  },
+  {
+   "id": "year-1-math-middle",
+   "grade": "1",
+   "subject": "math",
+   "time": "middle",
+   "slug": "evaluering-matematik-1-klasse",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "da1-mat-tal-til-10",
+     "lesson": "1:make-10",
+     "n": 6,
+     "title": "Tiervenner: to tal, der giver 10",
+     "type": "G1-106",
+     "rank": null,
+     "placed": "The friends of ten carry all adding of the spring."
+    },
+    {
+     "unit": "da1-mat-plus-minus-10",
+     "lesson": "1:fluency-within-20",
+     "n": 8,
+     "title": "Hovedregning til 10",
+     "type": "G1-214",
+     "rank": null,
+     "placed": "Plus and minus to 10 in the head is the core of the unit."
+    },
+    {
+     "unit": "da1-mat-historier-diagrammer",
+     "lesson": "1:word-problems#regnehistorier-nogle-gaar-vaek",
+     "n": 2,
+     "title": "Regnehistorier: nogle går væk",
+     "type": "G1-239",
+     "rank": null,
+     "placed": "A story in which some go away: the harder of the two."
+    },
+    {
+     "unit": "da1-mat-historier-diagrammer",
+     "lesson": "1:bar-graphs",
+     "n": 5,
+     "title": "Søjlediagram: aflæs og tegn",
+     "type": "G1-143",
+     "rank": null,
+     "ruled": "Reading a diagram is a second area of the unit (Fælles Mål: statistik)."
+    },
+    {
+     "unit": "da1-mat-tal-til-20",
+     "lesson": "1:tens-and-ones",
+     "n": 1,
+     "title": "Elleve til nitten: en tier og nogle enere",
+     "type": "G1-564",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:number-words",
+       "n": 2,
+       "title": "Talord fra nul til tyve",
+       "type": "G1-223"
+      },
+      {
+       "lesson": "1:number-line-placement",
+       "n": 3,
+       "title": "Hvor på tallinjen bor tallet?",
+       "type": "G1-274"
+      },
+      {
+       "lesson": "1:odd-even-pairs",
+       "n": 5,
+       "title": "Lige og ulige tal",
+       "type": "G1-370"
+      }
+     ]
+    },
+    {
+     "unit": "da1-mat-former",
+     "lesson": "1:solids-and-their-faces",
+     "n": 5,
+     "title": "Terning, kasse, kugle, cylinder og kegle",
+     "type": "G1-914",
+     "rank": null,
+     "placed": "Solids are new in 1. klasse; autumn asks the flat shapes."
+    },
+    {
+     "unit": "da1-mat-plus-20",
+     "lesson": "1:fluency-within-20#foerst-til-tieren-saa-resten",
+     "n": 3,
+     "title": "Først til tieren, så resten",
+     "type": "G1-439",
+     "rank": null,
+     "placed": "Up to ten first is the new idea of the unit."
+    }
+   ],
+   "taughtBy": {
+    "half": 103,
+    "of": 206,
+    "units": [
+     {
+      "unit": "da1-mat-tal-til-10",
+      "lastDay": 16
+     },
+     {
+      "unit": "da1-mat-plus-minus-10",
+      "lastDay": 35
+     },
+     {
+      "unit": "da1-mat-historier-diagrammer",
+      "lastDay": 48
+     },
+     {
+      "unit": "da1-mat-tal-til-20",
+      "lastDay": 62
+     },
+     {
+      "unit": "da1-mat-former",
+      "lastDay": 81
+     },
+     {
+      "unit": "da1-mat-plus-20",
+      "lastDay": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-math-beginning",
+   "grade": "1",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "evaluering-matematik-1-klasse",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "da1-mat-tal-til-10",
+     "lesson": "1:compare-order-two-digit",
+     "n": 2,
+     "title": "Større, mindre eller lig med",
+     "type": "G1-114",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "da1-mat-tal-til-10",
+     "lesson": "1:make-10",
+     "n": 6,
+     "title": "Tiervenner: to tal, der giver 10",
+     "type": "G1-106",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "da1-mat-plus-minus-10",
+     "lesson": "1:write-the-equation",
+     "n": 3,
+     "title": "Fra billede til regnestykke",
+     "type": "G1-444",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "da1-mat-historier-diagrammer",
+     "lesson": "1:picture-graphs-sort-count",
+     "n": 4,
+     "title": "Billeddiagram: sortér, tæl og aflæs",
+     "type": "G1-146",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "da1-mat-tal-til-20",
+     "lesson": "1:tens-and-ones",
+     "n": 1,
+     "title": "Elleve til nitten: en tier og nogle enere",
+     "type": "G1-564",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "da1-mat-former",
+     "lesson": "1:shape-attributes",
+     "n": 2,
+     "title": "Kend formen på sider og hjørner",
+     "type": "G1-381",
+     "rank": null,
      "level": 1
     }
    ],
@@ -2554,6 +3153,258 @@
      ],
      "level": 2,
      "reason": "Who will read it decides how it is written."
+    }
+   ]
+  },
+  "year-k-math-middle": {
+   "drop": [
+    {
+     "unit": "dak-mat-hvor-er-den",
+     "lesson": "K:position-words",
+     "reason": "The observation of autumn asks the places; winter asks length, the newer half of the unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "dak-mat-hvor-er-den",
+     "lessons": [
+      "K:compare-size-extremes#lang-og-kort-og-find-alle"
+     ],
+     "reason": "Length: autumn asks big and small."
+    },
+    {
+     "unit": "dak-mat-antal-0-10",
+     "lessons": [
+      "K:subitize"
+     ],
+     "reason": "Seeing a small number at a glance is the core of the unit and no other observation of the year asks it."
+    },
+    {
+     "unit": "dak-mat-flere-faerre",
+     "lessons": [
+      "K:one-more-one-less"
+     ],
+     "reason": "One more and one fewer; autumn asks where there are most."
+    }
+   ],
+   "add": [
+    {
+     "unit": "dak-mat-flere-faerre",
+     "lesson": "K:compare-groups#lige-mange-grupper-og-navne",
+     "reason": "As many as: the third relation beside more and fewer."
+    }
+   ]
+  },
+  "year-k-math-end": {
+   "drop": [
+    {
+     "unit": "dak-mat-hvor-er-den",
+     "lesson": "K:position-words",
+     "reason": "The observation in winter asks this unit; the summer asks what the children can now, at the end of børnehaveklassen."
+    },
+    {
+     "unit": "dak-mat-antal-0-10",
+     "lesson": "K:count-how-many",
+     "reason": "The observation in winter asks this unit; the summer asks what the children can now, at the end of børnehaveklassen."
+    },
+    {
+     "unit": "dak-mat-flere-faerre",
+     "lesson": "K:compare-groups#hvor-er-der-flest-hvor-er",
+     "reason": "The observation in winter asks this unit; the summer asks what the children can now, at the end of børnehaveklassen."
+    },
+    {
+     "unit": "dak-mat-moenstre",
+     "lesson": "K:patterns",
+     "reason": "The observation in winter asks this unit; the summer asks what the children can now, at the end of børnehaveklassen."
+    }
+   ],
+   "place": [
+    {
+     "unit": "dak-mat-former-byggeri",
+     "lessons": [
+      "K:count-sides"
+     ],
+     "reason": "Sides and corners: winter asks the names of the shapes."
+    },
+    {
+     "unit": "dak-mat-tallene-skrives",
+     "lessons": [
+      "K:before-after-back"
+     ],
+     "reason": "The order of the numbers: BH.0.O2 asks the child to order the written numbers."
+    },
+    {
+     "unit": "dak-mat-laeg-til-tag-vaek",
+     "lessons": [
+      "K:take-away"
+     ],
+     "reason": "Taking away in a small story shows both ideas of the unit."
+    },
+    {
+     "unit": "dak-mat-tallene-11-20",
+     "lessons": [
+      "K:teen-numbers"
+     ],
+     "reason": "Ten and some more is what 1. klasse builds on."
+    },
+    {
+     "unit": "dak-mat-maal",
+     "lessons": [
+      "K:weigh-with-a-balance"
+     ],
+     "reason": "Weight is new since winter; length was asked then."
+    },
+    {
+     "unit": "dak-mat-dag-uge-data",
+     "lessons": [
+      "K:make-a-picture-graph"
+     ],
+     "reason": "Reading a picture graph is the matematisk opmærksomhed of the unit."
+    },
+    {
+     "unit": "dak-mat-spil-butik",
+     "lessons": [
+      "K:pay-with-whole-euros"
+     ],
+     "reason": "Paying with whole kroner uses all the counting of the year."
+    }
+   ]
+  },
+  "year-1-math-middle": {
+   "place": [
+    {
+     "unit": "da1-mat-tal-til-10",
+     "lessons": [
+      "1:make-10"
+     ],
+     "reason": "The friends of ten carry all adding of the spring."
+    },
+    {
+     "unit": "da1-mat-plus-minus-10",
+     "lessons": [
+      "1:fluency-within-20"
+     ],
+     "reason": "Plus and minus to 10 in the head is the core of the unit."
+    },
+    {
+     "unit": "da1-mat-historier-diagrammer",
+     "lessons": [
+      "1:word-problems#regnehistorier-nogle-gaar-vaek"
+     ],
+     "reason": "A story in which some go away: the harder of the two."
+    },
+    {
+     "unit": "da1-mat-former",
+     "lessons": [
+      "1:solids-and-their-faces"
+     ],
+     "reason": "Solids are new in 1. klasse; autumn asks the flat shapes."
+    },
+    {
+     "unit": "da1-mat-plus-20",
+     "lessons": [
+      "1:fluency-within-20#foerst-til-tieren-saa-resten"
+     ],
+     "reason": "Up to ten first is the new idea of the unit."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da1-mat-historier-diagrammer",
+     "lesson": "1:bar-graphs",
+     "reason": "Reading a diagram is a second area of the unit (Fælles Mål: statistik)."
+    }
+   ]
+  },
+  "year-1-math-end": {
+   "drop": [
+    {
+     "unit": "da1-mat-tal-til-10",
+     "lesson": "1:compare-order-two-digit",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 1. klasse."
+    },
+    {
+     "unit": "da1-mat-plus-minus-10",
+     "lesson": "1:missing-number-equations",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 1. klasse."
+    },
+    {
+     "unit": "da1-mat-historier-diagrammer",
+     "lesson": "1:word-problems",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 1. klasse."
+    },
+    {
+     "unit": "da1-mat-tal-til-20",
+     "lesson": "1:tens-and-ones",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 1. klasse."
+    },
+    {
+     "unit": "da1-mat-former",
+     "lesson": "1:position-words-in-pictures",
+     "reason": "The evaluering of winter asks this unit; the evaluering of summer asks where the class stands at the end of 1. klasse."
+    },
+    {
+     "unit": "da1-mat-veje-chance",
+     "lesson": "1:map-key",
+     "reason": "The unit runs in the last two weeks, at the same time as the evaluering."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da1-mat-plus-20",
+     "lessons": [
+      "1:fluency-within-20#oev-plus-til-20"
+     ],
+     "reason": "Plus to 20 in the way the child likes best."
+    },
+    {
+     "unit": "da1-mat-minus-20",
+     "lessons": [
+      "1:fluency-within-20#minus-ned-over-tieren"
+     ],
+     "reason": "Minus to 20."
+    },
+    {
+     "unit": "da1-mat-regnehistorier-20",
+     "lessons": [
+      "1:word-problems#hvilken-del-mangler"
+     ],
+     "reason": "The story with a missing part."
+    },
+    {
+     "unit": "da1-mat-ur-kalender",
+     "lessons": [
+      "1:time-read#halv-tre-er-2-30"
+     ],
+     "reason": "Half past is what the class has learned newest and needs in 2. klasse."
+    },
+    {
+     "unit": "da1-mat-tal-til-100",
+     "lessons": [
+      "1:tens-and-ones#tiere-og-enere"
+     ],
+     "reason": "Tens and ones carry the numbers to 100."
+    },
+    {
+     "unit": "da1-mat-talnavne",
+     "lessons": [
+      "1:danish-ones-first"
+     ],
+     "reason": "The ones are said first: the Danish difficulty of the year."
+    },
+    {
+     "unit": "da1-mat-laengde-vaegt",
+     "lessons": [
+      "1:measure-length-units#centimeter-maal-og-tegn-med-lineal"
+     ],
+     "reason": "Reading a ruler (MAT.3.O3)."
+    },
+    {
+     "unit": "da1-mat-penge",
+     "lessons": [
+      "1:coins"
+     ],
+     "reason": "Adding coins."
     }
    ]
   }

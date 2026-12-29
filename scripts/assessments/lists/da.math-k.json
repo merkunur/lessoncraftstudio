@@ -1,3 +1,1200 @@
 {
- "$comment": "Rulings of the lane math-k, Danish (kinds: lists/en.json, lists/fi.math-k.json). Only this lane's team writes here."
+ "$comment": "What the observations of børnehaveklassen in matematisk opmærksomhed take (batch da-units-math-k1, 2026-12-29). Laid over lists/da.json by build-checks.js. Written by drafts/checks.build.js of the batch.",
+ "listenMark": "^(dak-mat-|year-k-math)",
+ "pickCards": {
+  "dak-mat-hvor-er-den|K-064": {
+   "A": [
+    "^(?=.*På\\s*hvilket\\s*billede\\s*ligger\\s*bolden\\s*under\\s*bordet\\?).*→\\s*under\\s*bordet$",
+    "^(?=.*På\\s*hvilket\\s*billede\\s*er\\s*katten\\s*på\\s*stolen\\?).*→\\s*på\\s*stolen$"
+   ],
+   "B": [
+    "^(?=.*På\\s*hvilket\\s*billede\\s*er\\s*bamsen\\s*ved\\s*siden\\s*af\\s*bordet\\?).*→\\s*ved\\s*siden\\s*af\\s*bordet$",
+    "^(?=.*På\\s*hvilket\\s*billede\\s*er\\s*hunden\\s*under\\s*stolen\\?).*→\\s*under\\s*stolen$"
+   ]
+  },
+  "dak-mat-hvor-er-den|K-032": {
+   "A": [
+    "^(?=.*Hvilken\\s*bold\\s*er\\s*størst\\?).*→\\s*den\\s*største$",
+    "^(?=.*Hvilken\\s*fisk\\s*er\\s*mindst\\?).*→\\s*den\\s*mindste$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*bil\\s*er\\s*størst\\?).*→\\s*den\\s*største$",
+    "^(?=.*Hvilket\\s*æble\\s*er\\s*mindst\\?).*→\\s*det\\s*mindste$"
+   ]
+  },
+  "dak-mat-hvor-er-den|K-037": {
+   "A": [
+    "^(?=.*Hvilken\\s*blyant\\s*er\\s*længst\\?).*→\\s*den\\s*længste$",
+    "^(?=.*Hvilket\\s*halstørklæde\\s*er\\s*kortest\\?).*→\\s*det\\s*korteste$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*regnorm\\s*er\\s*længst\\?).*→\\s*den\\s*længste$",
+    "^(?=.*Hvilket\\s*bånd\\s*er\\s*kortest\\?).*→\\s*det\\s*korteste$"
+   ]
+  },
+  "dak-mat-antal-0-10|K-002": {
+   "A": [
+    "^(?=.*Tæl\\s*papegøjerne\\.\\s*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*prikker\\?).*→\\s*6\\s*prikker$",
+    "^(?=.*Tæl\\s*æblerne\\.\\s*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*prikker\\?).*→\\s*9\\s*prikker$"
+   ],
+   "B": [
+    "^(?=.*Tæl\\s*fiskene\\.\\s*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*prikker\\?).*→\\s*8\\s*prikker$",
+    "^(?=.*Tæl\\s*tulipanerne\\.\\s*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*prikker\\?).*→\\s*7\\s*prikker$"
+   ]
+  },
+  "dak-mat-antal-0-10|K-018": {
+   "A": [
+    "^(?=.*Se\\s*hurtigt\\s*på\\s*dem\\s*alle\\.\\s*Hvor\\s*er\\s*der\\s*fem\\s*prikker\\?).*→\\s*5\\s*prikker$",
+    "^(?=.*Se\\s*hurtigt\\s*på\\s*dem\\s*alle\\.\\s*Hvor\\s*er\\s*der\\s*fire\\s*prikker\\?).*→\\s*4\\s*prikker$"
+   ],
+   "B": [
+    "^(?=.*Se\\s*hurtigt\\s*på\\s*dem\\s*alle\\.\\s*Hvor\\s*er\\s*der\\s*seks\\s*prikker\\?).*→\\s*6\\s*prikker$",
+    "^(?=.*Se\\s*hurtigt\\s*på\\s*dem\\s*alle\\.\\s*Hvor\\s*er\\s*der\\s*tre\\s*prikker\\?).*→\\s*3\\s*prikker$"
+   ]
+  },
+  "dak-mat-antal-0-10|K-129": {
+   "A": [
+    "^(?=.*I\\s*hvilken\\s*kurv\\s*er\\s*der\\s*nul\\s*æbler\\?).*→\\s*en\\s*tom\\s*kurv$",
+    "^(?=.*På\\s*hvilken\\s*tallerken\\s*er\\s*der\\s*ingen\\s*småkager\\?).*→\\s*en\\s*tom\\s*tallerken$"
+   ],
+   "B": [
+    "^(?=.*I\\s*hvilken\\s*kasse\\s*er\\s*der\\s*nul\\s*bolde\\?).*→\\s*en\\s*tom\\s*kasse$",
+    "^(?=.*I\\s*hvilket\\s*glas\\s*er\\s*der\\s*ingen\\s*jordbær\\?).*→\\s*et\\s*tomt\\s*glas$"
+   ]
+  },
+  "dak-mat-flere-faerre|K-008": {
+   "A": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*flest\\s*tulipaner\\?).*→\\s*7\\s*tulipaner$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*færrest\\s*æbler\\?).*→\\s*4\\s*æbler$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*flest\\s*bolde\\?).*→\\s*8\\s*bolde$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*færrest\\s*fisk\\?).*→\\s*5\\s*fisk$"
+   ]
+  },
+  "dak-mat-flere-faerre|K-010": {
+   "A": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*tallerkener\\s*som\\s*krus\\?).*→\\s*5\\s*tallerkener$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*gulerødder\\s*som\\s*kaniner\\?).*→\\s*4\\s*gulerødder$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*æbler\\s*som\\s*heste\\?).*→\\s*4\\s*æbler$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*bolde\\s*som\\s*hunde\\?).*→\\s*5\\s*bolde$"
+   ]
+  },
+  "dak-mat-flere-faerre|K-443": {
+   "A": [
+    "^(?=.*Der\\s*er\\s*fem\\s*ænder\\.\\s*Så\\s*kommer\\s*der\\s*en\\s*mere\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*nu\\?).*→\\s*6\\s*prikker$",
+    "^(?=.*Der\\s*er\\s*otte\\s*småkager\\.\\s*En\\s*bliver\\s*spist\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*nu\\?).*→\\s*7\\s*prikker$"
+   ],
+   "B": [
+    "^(?=.*Der\\s*er\\s*seks\\s*biler\\.\\s*Så\\s*kommer\\s*der\\s*en\\s*mere\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*nu\\?).*→\\s*7\\s*prikker$",
+    "^(?=.*Der\\s*er\\s*ni\\s*balloner\\.\\s*En\\s*springer\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*nu\\?).*→\\s*8\\s*prikker$"
+   ]
+  },
+  "dak-mat-former-byggeri|K-368": {
+   "A": [
+    "^(?=.*Hvilken\\s*af\\s*dem\\s*er\\s*en\\s*trekant\\?).*→\\s*en\\s*trekant$",
+    "^(?=.*Hvilken\\s*af\\s*dem\\s*er\\s*et\\s*kvadrat\\?).*→\\s*et\\s*kvadrat$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*af\\s*dem\\s*er\\s*en\\s*cirkel\\?).*→\\s*en\\s*cirkel$",
+    "^(?=.*Hvilken\\s*af\\s*dem\\s*er\\s*en\\s*firkant\\?).*→\\s*en\\s*firkant$"
+   ]
+  },
+  "dak-mat-former-byggeri|K-075": {
+   "A": [
+    "^(?=.*Følg\\s*kanten\\s*med\\s*fingeren\\.\\s*Hvor\\s*mange\\s*sider\\s*har\\s*formen\\?).*→\\s*3\\s*prikker$",
+    "^(?=.*Kør\\s*fingeren\\s*hele\\s*vejen\\s*rundt\\s*om\\s*huset\\.\\s*Hvor\\s*mange\\s*sider\\s*har\\s*det\\?).*→\\s*5\\s*prikker$"
+   ],
+   "B": [
+    "^(?=.*Følg\\s*hele\\s*kanten\\s*med\\s*fingeren\\.\\s*Hvor\\s*mange\\s*sider\\s*har\\s*denne\\s*form\\?).*→\\s*4\\s*prikker$",
+    "^(?=.*Kør\\s*fingeren\\s*hele\\s*vejen\\s*rundt\\s*om\\s*formen\\.\\s*Hvor\\s*mange\\s*sider\\s*har\\s*den\\?).*→\\s*6\\s*prikker$"
+   ]
+  },
+  "dak-mat-former-byggeri|K-644": {
+   "A": [
+    "^(?=.*Hvilken\\s*ting\\s*har\\s*samme\\s*form\\s*som\\s*figuren\\?).*→\\s*en\\s*dåse$",
+    "^(?=.*Se\\s*på\\s*figuren\\.\\s*Hvilken\\s*ting\\s*har\\s*den\\s*samme\\s*form\\?).*→\\s*en\\s*terning$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*ting\\s*ligner\\s*figuren\\?).*→\\s*en\\s*festhat$",
+    "^(?=.*Se\\s*på\\s*figuren\\.\\s*Hvilken\\s*ting\\s*ligner\\s*den\\?).*→\\s*en\\s*appelsin$"
+   ]
+  },
+  "dak-mat-moenstre|K-046": {
+   "A": [
+    "^(?=.*Se\\s*på\\s*rækken\\s*med\\s*frugt\\.\\s*Hvad\\s*kommer\\s*nu\\?).*→\\s*en\\s*banan$",
+    "^(?=.*Se\\s*på\\s*rækken\\s*med\\s*dyr\\.\\s*Hvem\\s*kommer\\s*nu\\?).*→\\s*en\\s*kat$"
+   ],
+   "B": [
+    "^(?=.*Se,\\s*hvad\\s*der\\s*kører\\s*forbi\\.\\s*Hvad\\s*kommer\\s*nu\\?).*→\\s*en\\s*cykel$",
+    "^(?=.*Se\\s*på\\s*rækken\\s*med\\s*legetøj\\.\\s*Hvad\\s*kommer\\s*nu\\?).*→\\s*en\\s*bold$"
+   ]
+  },
+  "dak-mat-moenstre|K-048": {
+   "A": [
+    "^(?=.*Se\\s*på\\s*rækken\\s*med\\s*blomster\\.\\s*Hvad\\s*mangler\\?).*→\\s*en\\s*solsikke$",
+    "^(?=.*Se\\s*på\\s*dyrene\\s*i\\s*rækken\\.\\s*Hvem\\s*mangler\\?).*→\\s*en\\s*and$"
+   ],
+   "B": [
+    "^(?=.*Se\\s*på\\s*rækken\\s*med\\s*grøntsager\\.\\s*Hvad\\s*mangler\\?).*→\\s*en\\s*gulerod$",
+    "^(?=.*Se\\s*på\\s*rækken\\s*med\\s*tøj\\.\\s*Hvad\\s*mangler\\?).*→\\s*en\\s*vante$"
+   ]
+  },
+  "dak-mat-moenstre|K-050": {
+   "A": [
+    "^(?=.*Se,\\s*hvordan\\s*boldene\\s*skifter\\.\\s*Hvilken\\s*bold\\s*kommer\\s*nu\\?).*→\\s*en\\s*lille\\s*bold$",
+    "^(?=.*Se\\s*på\\s*pilene\\.\\s*Hvilken\\s*pil\\s*kommer\\s*nu\\?).*→\\s*en\\s*pil\\s*til\\s*højre$"
+   ],
+   "B": [
+    "^(?=.*Se,\\s*hvordan\\s*fiskene\\s*skifter\\.\\s*Hvilken\\s*fisk\\s*kommer\\s*nu\\?).*→\\s*en\\s*stor\\s*fisk$",
+    "^(?=.*Pilene\\s*skifter\\.\\s*Hvilken\\s*pil\\s*er\\s*den\\s*næste\\?).*→\\s*en\\s*pil\\s*til\\s*venstre$"
+   ]
+  },
+  "dak-mat-tallene-skrives|K-019": {
+   "A": [
+    "^(?=.*Rækken\\s*begynder\\s*med\\s*to\\.\\s*Hvilket\\s*tal\\s*mangler\\?).*→\\s*4$",
+    "^(?=.*Rækken\\s*begynder\\s*med\\s*seks\\.\\s*Hvilket\\s*tal\\s*mangler\\?).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Rækken\\s*begynder\\s*med\\s*tre\\.\\s*Hvilket\\s*tal\\s*mangler\\?).*→\\s*6$",
+    "^(?=.*Rækken\\s*begynder\\s*med\\s*fem\\.\\s*Hvilket\\s*tal\\s*mangler\\?).*→\\s*7$"
+   ]
+  },
+  "dak-mat-tallene-skrives|K-021": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*lige\\s*efter\\s*fem\\?).*→\\s*6$",
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*lige\\s*før\\s*otte\\?).*→\\s*7$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*lige\\s*efter\\s*syv\\?).*→\\s*8$",
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*lige\\s*før\\s*seks\\?).*→\\s*5$"
+   ]
+  },
+  "dak-mat-tallene-skrives|K-030": {
+   "A": [
+    "^(?=.*Køen\\s*begynder\\s*ved\\s*huset\\.\\s*Hvem\\s*er\\s*den\\s*tredje\\s*i\\s*køen\\?).*→\\s*hunden$",
+    "^(?=.*Køen\\s*begynder\\s*ved\\s*huset\\.\\s*Hvem\\s*er\\s*den\\s*fjerde\\s*i\\s*køen\\?).*→\\s*ræven$"
+   ],
+   "B": [
+    "^(?=.*Køen\\s*begynder\\s*ved\\s*huset\\.\\s*Hvem\\s*er\\s*den\\s*anden\\s*i\\s*køen\\?).*→\\s*kaninen$",
+    "^(?=.*Køen\\s*begynder\\s*ved\\s*huset\\.\\s*Hvem\\s*er\\s*den\\s*femte\\s*i\\s*køen\\?).*→\\s*hesten$"
+   ]
+  },
+  "dak-mat-talvenner-gemmeleg|K-635": {
+   "A": [
+    "^(?=.*Der\\s*er\\s*fem\\s*bolde\\s*i\\s*alt\\.\\s*To\\s*kan\\s*du\\s*se\\.\\s*Hvor\\s*mange\\s*er\\s*i\\s*kassen\\?).*→\\s*3$",
+    "^(?=.*Der\\s*er\\s*syv\\s*biler\\s*i\\s*alt\\.\\s*Fem\\s*kan\\s*du\\s*se\\.\\s*Hvor\\s*mange\\s*er\\s*i\\s*kassen\\?).*→\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Der\\s*er\\s*seks\\s*æbler\\s*i\\s*alt\\.\\s*Fire\\s*kan\\s*du\\s*se\\.\\s*Hvor\\s*mange\\s*er\\s*i\\s*kassen\\?).*→\\s*2$",
+    "^(?=.*Der\\s*er\\s*fem\\s*bamser\\s*i\\s*alt\\.\\s*En\\s*kan\\s*du\\s*se\\.\\s*Hvor\\s*mange\\s*er\\s*i\\s*kassen\\?).*→\\s*4$"
+   ]
+  },
+  "dak-mat-talvenner-gemmeleg|K-457": {
+   "A": [
+    "^(?=.*Syv\\s*felter\\s*er\\s*fyldt\\.\\s*Hvor\\s*mange\\s*mangler\\s*der,\\s*før\\s*der\\s*er\\s*ti\\?).*→\\s*3$",
+    "^(?=.*Ni\\s*felter\\s*er\\s*fyldt\\.\\s*Hvor\\s*mange\\s*mangler\\s*der,\\s*før\\s*der\\s*er\\s*ti\\?).*→\\s*1$"
+   ],
+   "B": [
+    "^(?=.*Seks\\s*felter\\s*er\\s*fyldt\\.\\s*Hvor\\s*mange\\s*mangler\\s*der,\\s*før\\s*der\\s*er\\s*ti\\?).*→\\s*4$",
+    "^(?=.*Otte\\s*felter\\s*er\\s*fyldt\\.\\s*Hvor\\s*mange\\s*mangler\\s*der,\\s*før\\s*der\\s*er\\s*ti\\?).*→\\s*2$"
+   ]
+  },
+  "dak-mat-talvenner-gemmeleg|K-454": {
+   "A": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*seks\\s*kugler\\s*i\\s*alt\\?).*→\\s*4\\s*og\\s*2$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*syv\\s*kugler\\s*i\\s*alt\\?).*→\\s*5\\s*og\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*fem\\s*kugler\\s*i\\s*alt\\?).*→\\s*4\\s*og\\s*1$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*otte\\s*kugler\\s*i\\s*alt\\?).*→\\s*5\\s*og\\s*3$"
+   ]
+  },
+  "dak-mat-laeg-til-tag-vaek|K-028": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*æbler\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*7$",
+    "^(?=.*Hvor\\s*mange\\s*bøger\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*8$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*tulipaner\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*6$",
+    "^(?=.*Hvor\\s*mange\\s*biler\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*9$"
+   ]
+  },
+  "dak-mat-laeg-til-tag-vaek|K-451": {
+   "A": [
+    "^(?=.*Der\\s*sad\\s*seks\\s*papegøjer\\s*på\\s*en\\s*gren\\.\\s*To\\s*fløj\\s*væk\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*tilbage\\?).*→\\s*4$",
+    "^(?=.*Der\\s*lå\\s*otte\\s*småkager\\s*på\\s*et\\s*fad\\.\\s*Tre\\s*blev\\s*spist\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*tilbage\\?).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Der\\s*lå\\s*syv\\s*bolde\\s*i\\s*gården\\.\\s*To\\s*blev\\s*båret\\s*ind\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*tilbage\\?).*→\\s*5$",
+    "^(?=.*Der\\s*lå\\s*ni\\s*æbler\\s*i\\s*en\\s*kurv\\.\\s*Tre\\s*blev\\s*spist\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*tilbage\\?).*→\\s*6$"
+   ]
+  },
+  "dak-mat-laeg-til-tag-vaek|K-087": {
+   "A": [
+    "^(?=.*Hvilken\\s*pizza\\s*er\\s*delt\\s*i\\s*to\\s*halve\\?).*→\\s*to\\s*halve$",
+    "^(?=.*Hvilket\\s*brød\\s*er\\s*delt\\s*i\\s*to\\s*halve\\?).*→\\s*to\\s*halve$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*kage\\s*er\\s*delt\\s*i\\s*to\\s*halve\\?).*→\\s*to\\s*halve$",
+    "^(?=.*Hvilken\\s*sandwich\\s*er\\s*delt\\s*i\\s*to\\s*halve\\?).*→\\s*to\\s*halve$"
+   ]
+  },
+  "dak-mat-tallene-11-20|K-640": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*tulipaner\\s*er\\s*der\\?).*→\\s*13$",
+    "^(?=.*Hvor\\s*mange\\s*fisk\\s*er\\s*der\\?).*→\\s*17$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*æbler\\s*er\\s*der\\?).*→\\s*16$",
+    "^(?=.*Hvor\\s*mange\\s*biler\\s*er\\s*der\\?).*→\\s*14$"
+   ]
+  },
+  "dak-mat-tallene-11-20|K-627": {
+   "A": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*tretten\\s*kugler\\?).*→\\s*13\\s*kugler$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*elleve\\s*kugler\\?).*→\\s*11\\s*kugler$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*fjorten\\s*kugler\\?).*→\\s*14\\s*kugler$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*tolv\\s*kugler\\?).*→\\s*12\\s*kugler$"
+   ]
+  },
+  "dak-mat-tallene-11-20|K-444": {
+   "A": [
+    "^(?=.*Der\\s*er\\s*seks\\s*bolde\\s*i\\s*kassen\\.\\s*Tæl\\s*videre\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*8$",
+    "^(?=.*Der\\s*er\\s*ni\\s*biler\\s*i\\s*kassen\\.\\s*Tæl\\s*videre\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*12$"
+   ],
+   "B": [
+    "^(?=.*Der\\s*er\\s*syv\\s*æbler\\s*i\\s*kassen\\.\\s*Tæl\\s*videre\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*9$",
+    "^(?=.*Der\\s*er\\s*otte\\s*bamser\\s*i\\s*kassen\\.\\s*Tæl\\s*videre\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*i\\s*alt\\?).*→\\s*11$"
+   ]
+  },
+  "dak-mat-maal|K-956": {
+   "A": [
+    "^(?=.*Hvor\\s*er\\s*blyanten\\s*målt\\s*rigtigt\\s*med\\s*klodser\\?).*→\\s*klodserne\\s*ligger\\s*tæt\\s*fra\\s*ende\\s*til\\s*ende$",
+    "^(?=.*Hvor\\s*mange\\s*klodser\\s*langt\\s*er\\s*halstørklædet\\?).*→\\s*7$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*båndet\\s*målt\\s*rigtigt\\s*med\\s*klodser\\?).*→\\s*klodserne\\s*ligger\\s*tæt\\s*fra\\s*ende\\s*til\\s*ende$",
+    "^(?=.*Hvor\\s*mange\\s*klodser\\s*lang\\s*er\\s*pinden\\?).*→\\s*8$"
+   ]
+  },
+  "dak-mat-maal|K-135": {
+   "A": [
+    "^(?=.*Se\\s*på\\s*vægten\\.\\s*Hvad\\s*vejer\\s*mest,\\s*æblet\\s*eller\\s*kruset\\?).*→\\s*kruset$",
+    "^(?=.*Se\\s*på\\s*vægten\\.\\s*Hvad\\s*er\\s*lettest,\\s*bogen\\s*eller\\s*bolden\\?).*→\\s*bolden$"
+   ],
+   "B": [
+    "^(?=.*Se\\s*på\\s*vægten\\.\\s*Hvad\\s*vejer\\s*mest,\\s*skoen\\s*eller\\s*pæren\\?).*→\\s*skoen$",
+    "^(?=.*Se\\s*på\\s*vægten\\.\\s*Hvad\\s*er\\s*lettest,\\s*ballonen\\s*eller\\s*kartoflen\\?).*→\\s*ballonen$"
+   ]
+  },
+  "dak-mat-maal|K-885": {
+   "A": [
+    "^(?=.*Tæl\\s*krusene\\s*under\\s*tingene\\.\\s*Hvor\\s*er\\s*der\\s*plads\\s*til\\s*mest\\s*vand\\?).*→\\s*en\\s*spand,\\s*7\\s*krus$",
+    "^(?=.*Tæl\\s*krusene\\s*under\\s*tingene\\.\\s*Hvor\\s*er\\s*der\\s*plads\\s*til\\s*mindst\\s*vand\\?).*→\\s*en\\s*vase,\\s*3\\s*krus$"
+   ],
+   "B": [
+    "^(?=.*Tæl\\s*krusene\\.\\s*Hvor\\s*er\\s*der\\s*plads\\s*til\\s*mest\\?).*→\\s*et\\s*fad,\\s*8\\s*krus$",
+    "^(?=.*Tæl\\s*krusene\\.\\s*Hvor\\s*er\\s*der\\s*plads\\s*til\\s*mindst\\?).*→\\s*en\\s*vase,\\s*4\\s*krus$"
+   ]
+  },
+  "dak-mat-dag-uge-data|K-886": {
+   "A": [
+    "^(?=.*Solen\\s*står\\s*op\\.\\s*Ada\\s*vågner\\s*og\\s*spiser\\s*havregrød\\.\\s*Er\\s*det\\s*morgen,\\s*dag\\s*eller\\s*nat\\?).*→\\s*morgen$",
+    "^(?=.*Månen\\s*skinner\\.\\s*Alle\\s*i\\s*huset\\s*sover\\.\\s*Er\\s*det\\s*morgen,\\s*dag\\s*eller\\s*nat\\?).*→\\s*nat$"
+   ],
+   "B": [
+    "^(?=.*Solen\\s*står\\s*højt\\s*på\\s*himlen\\.\\s*Børnene\\s*leger\\s*i\\s*skolegården\\.\\s*Er\\s*det\\s*morgen,\\s*dag\\s*eller\\s*nat\\?).*→\\s*dag$",
+    "^(?=.*Ude\\s*er\\s*det\\s*helt\\s*mørkt\\.\\s*Uglen\\s*flyver,\\s*og\\s*Karl\\s*drømmer\\.\\s*Er\\s*det\\s*morgen,\\s*dag\\s*eller\\s*nat\\?).*→\\s*nat$"
+   ]
+  },
+  "dak-mat-dag-uge-data|K-015": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*papegøjer\\s*blev\\s*der\\s*talt\\?\\s*Læs\\s*stregerne\\.).*→\\s*7$",
+    "^(?=.*Hvor\\s*mange\\s*cykler\\s*kørte\\s*forbi\\?\\s*Læs\\s*stregerne\\.).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*mange\\s*hunde\\s*kom\\s*forbi\\?\\s*Læs\\s*stregerne\\.).*→\\s*6$",
+    "^(?=.*Hvor\\s*mange\\s*busser\\s*kørte\\s*forbi\\?\\s*Læs\\s*stregerne\\.).*→\\s*8$"
+   ]
+  },
+  "dak-mat-dag-uge-data|K-823": {
+   "A": [
+    "^(?=.*Hvad\\s*fandt\\s*vi\\s*flest\\s*af\\?).*→\\s*kogler$",
+    "^(?=.*Hvad\\s*fandt\\s*vi\\s*færrest\\s*af\\?).*→\\s*agern$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*legetøj\\s*valgte\\s*flest\\?).*→\\s*dukken$",
+    "^(?=.*Hvilket\\s*legetøj\\s*valgte\\s*færrest\\?).*→\\s*bamsen$"
+   ]
+  },
+  "dak-mat-spil-butik|K-016": {
+   "A": [
+    "^(?=.*På\\s*hvilket\\s*billede\\s*har\\s*alle\\s*ænder\\s*en\\s*makker\\?).*→\\s*6\\s*ænder$",
+    "^(?=.*På\\s*hvilket\\s*billede\\s*er\\s*der\\s*en\\s*vante\\s*uden\\s*makker\\?).*→\\s*7\\s*vanter$"
+   ],
+   "B": [
+    "^(?=.*På\\s*hvilket\\s*billede\\s*har\\s*alle\\s*katte\\s*en\\s*makker\\?).*→\\s*8\\s*katte$",
+    "^(?=.*På\\s*hvilket\\s*billede\\s*er\\s*der\\s*en\\s*sko\\s*uden\\s*makker\\?).*→\\s*5\\s*sko$"
+   ]
+  },
+  "dak-mat-spil-butik|K-181": {
+   "A": [
+    "^(?=.*De\\s*slog\\s*med\\s*terningen\\s*og\\s*satte\\s*streger\\.\\s*Hvad\\s*kom\\s*flest\\s*gange\\?).*→\\s*4$",
+    "^(?=.*De\\s*slog\\s*med\\s*terningen\\s*og\\s*satte\\s*streger\\.\\s*Hvad\\s*kom\\s*færrest\\s*gange\\?).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Tæl\\s*stregerne\\s*ved\\s*hver\\s*terning\\.\\s*Hvad\\s*kom\\s*flest\\s*gange\\?).*→\\s*2$",
+    "^(?=.*Tæl\\s*stregerne\\s*ved\\s*hver\\s*terning\\.\\s*Hvad\\s*kom\\s*færrest\\s*gange\\?).*→\\s*3$"
+   ]
+  },
+  "dak-mat-spil-butik|K-139": {
+   "A": [
+    "^(?=.*Bolden\\s*koster\\s*fire\\s*kroner\\.\\s*Hvor\\s*er\\s*der\\s*præcis\\s*fire\\s*kroner\\?).*→\\s*2\\s*kr\\.\\s*og\\s*2\\s*kr\\.$",
+    "^(?=.*Bogen\\s*koster\\s*syv\\s*kroner\\.\\s*Hvor\\s*er\\s*der\\s*præcis\\s*syv\\s*kroner\\?).*→\\s*5\\s*kr\\.\\s*og\\s*2\\s*kr\\.$"
+   ],
+   "B": [
+    "^(?=.*Bilen\\s*koster\\s*fem\\s*kroner\\.\\s*Hvor\\s*er\\s*der\\s*præcis\\s*fem\\s*kroner\\?).*→\\s*2\\s*kr\\.\\s*og\\s*2\\s*kr\\.\\s*og\\s*1\\s*kr\\.$",
+    "^(?=.*Dukken\\s*koster\\s*otte\\s*kroner\\.\\s*Hvor\\s*er\\s*der\\s*præcis\\s*otte\\s*kroner\\?).*→\\s*5\\s*kr\\.\\s*og\\s*2\\s*kr\\.\\s*og\\s*1\\s*kr\\.$"
+   ]
+  },
+  "year-k-math-beginning|K-064": {
+   "A": [
+    "^(?=.*På\\s*hvilket\\s*billede\\s*er\\s*hunden\\s*i\\s*kassen\\?).*→\\s*i\\s*kassen$",
+    "^(?=.*På\\s*hvilket\\s*billede\\s*ligger\\s*bolden\\s*på\\s*bordet\\?).*→\\s*på\\s*bordet$"
+   ],
+   "B": [
+    "^(?=.*På\\s*hvilket\\s*billede\\s*er\\s*katten\\s*ved\\s*siden\\s*af\\s*kassen\\?).*→\\s*ved\\s*siden\\s*af\\s*kassen$",
+    "^(?=.*På\\s*hvilket\\s*billede\\s*er\\s*bamsen\\s*under\\s*stolen\\?).*→\\s*under\\s*stolen$"
+   ]
+  },
+  "year-k-math-beginning|K-032": {
+   "A": [
+    "^(?=.*Hvilket\\s*tårn\\s*er\\s*højest\\?).*→\\s*det\\s*højeste$",
+    "^(?=.*Hvilket\\s*tårn\\s*er\\s*lavest\\?).*→\\s*det\\s*laveste$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*af\\s*tårnene\\s*er\\s*højest\\?).*→\\s*det\\s*højeste$",
+    "^(?=.*Hvilket\\s*af\\s*tårnene\\s*er\\s*lavest\\?).*→\\s*det\\s*laveste$"
+   ]
+  },
+  "year-k-math-beginning|K-002": {
+   "A": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*tre\\s*æbler\\?).*→\\s*3\\s*æbler$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*fem\\s*bolde\\?).*→\\s*5\\s*bolde$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*fire\\s*fisk\\?).*→\\s*4\\s*fisk$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*fem\\s*tulipaner\\?).*→\\s*5\\s*tulipaner$"
+   ]
+  },
+  "year-k-math-beginning|K-008": {
+   "A": [
+    "^(?=.*På\\s*hvilken\\s*tallerken\\s*er\\s*der\\s*flest\\s*småkager\\?).*→\\s*4\\s*småkager$",
+    "^(?=.*I\\s*hvilken\\s*kurv\\s*er\\s*der\\s*færrest\\s*æbler\\?).*→\\s*1\\s*æble$"
+   ],
+   "B": [
+    "^(?=.*I\\s*hvilken\\s*kasse\\s*er\\s*der\\s*flest\\s*bolde\\?).*→\\s*4\\s*bolde$",
+    "^(?=.*På\\s*hvilken\\s*tallerken\\s*er\\s*der\\s*færrest\\s*jordbær\\?).*→\\s*2\\s*jordbær$"
+   ]
+  },
+  "year-k-math-beginning|K-368": {
+   "A": [
+    "^(?=.*Hvilken\\s*figur\\s*er\\s*en\\s*cirkel\\?).*→\\s*en\\s*cirkel$",
+    "^(?=.*Hvilken\\s*figur\\s*er\\s*en\\s*trekant\\?).*→\\s*en\\s*trekant$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*trekanten\\?).*→\\s*en\\s*trekant$",
+    "^(?=.*Hvor\\s*er\\s*firkanten\\?).*→\\s*en\\s*firkant$"
+   ]
+  },
+  "year-k-math-middle|K-010": {
+   "A": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*hatte\\s*som\\s*katte\\?).*→\\s*4\\s*hatte$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*bananer\\s*som\\s*elefanter\\?).*→\\s*5\\s*bananer$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*citroner\\s*som\\s*ænder\\?).*→\\s*5\\s*citroner$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*lige\\s*så\\s*mange\\s*pærer\\s*som\\s*grise\\?).*→\\s*4\\s*pærer$"
+   ]
+  },
+  "year-k-math-middle|K-037": {
+   "A": [
+    "^(?=.*Hvilken\\s*pind\\s*er\\s*længst\\?).*→\\s*den\\s*længste$",
+    "^(?=.*Hvilken\\s*af\\s*blyanterne\\s*er\\s*kortest\\?).*→\\s*den\\s*korteste$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*af\\s*båndene\\s*er\\s*længst\\?).*→\\s*det\\s*længste$",
+    "^(?=.*Hvilken\\s*regnorm\\s*er\\s*kortest\\?).*→\\s*den\\s*korteste$"
+   ]
+  },
+  "year-k-math-middle|K-018": {
+   "A": [
+    "^(?=.*Kig\\s*hurtigt\\.\\s*Hvor\\s*er\\s*der\\s*seks\\s*prikker\\?).*→\\s*6\\s*prikker$",
+    "^(?=.*Kig\\s*hurtigt\\.\\s*Hvor\\s*er\\s*der\\s*fire\\s*prikker\\?).*→\\s*4\\s*prikker$"
+   ],
+   "B": [
+    "^(?=.*Kig\\s*hurtigt\\.\\s*Hvor\\s*er\\s*der\\s*fem\\s*prikker\\?).*→\\s*5\\s*prikker$",
+    "^(?=.*Kig\\s*hurtigt\\.\\s*Hvor\\s*er\\s*der\\s*tre\\s*prikker\\?).*→\\s*3\\s*prikker$"
+   ]
+  },
+  "year-k-math-middle|K-443": {
+   "A": [
+    "^(?=.*Der\\s*er\\s*syv\\s*drager\\.\\s*Så\\s*kommer\\s*der\\s*en\\s*mere\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*nu\\?).*→\\s*8\\s*prikker$",
+    "^(?=.*Der\\s*er\\s*seks\\s*jordbær\\.\\s*Et\\s*bliver\\s*spist\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*nu\\?).*→\\s*5\\s*prikker$"
+   ],
+   "B": [
+    "^(?=.*Der\\s*er\\s*otte\\s*får\\.\\s*Så\\s*kommer\\s*der\\s*et\\s*mere\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*nu\\?).*→\\s*9\\s*prikker$",
+    "^(?=.*Der\\s*er\\s*fem\\s*bøger\\.\\s*En\\s*bliver\\s*lånt\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*nu\\?).*→\\s*4\\s*prikker$"
+   ]
+  },
+  "year-k-math-middle|K-368": {
+   "A": [
+    "^(?=.*Hvad\\s*har\\s*form\\s*som\\s*en\\s*cirkel\\?).*→\\s*en\\s*tallerken$",
+    "^(?=.*Hvad\\s*har\\s*form\\s*som\\s*en\\s*firkant\\?).*→\\s*en\\s*dør$"
+   ],
+   "B": [
+    "^(?=.*Hvad\\s*har\\s*form\\s*som\\s*en\\s*cirkel,\\s*ligesom\\s*en\\s*mønt\\?).*→\\s*et\\s*ur$",
+    "^(?=.*Hvad\\s*har\\s*form\\s*som\\s*en\\s*firkant,\\s*ligesom\\s*et\\s*stykke\\s*papir\\?).*→\\s*en\\s*tablet$"
+   ]
+  },
+  "year-k-math-middle|K-046": {
+   "A": [
+    "^(?=.*Se\\s*på\\s*fuglene\\.\\s*Hvem\\s*kommer\\s*nu\\?).*→\\s*en\\s*ugle$",
+    "^(?=.*Se\\s*på\\s*instrumenterne\\.\\s*Hvad\\s*kommer\\s*nu\\?).*→\\s*en\\s*tromme$"
+   ],
+   "B": [
+    "^(?=.*Se\\s*på\\s*dyrene\\s*fra\\s*gården\\.\\s*Hvem\\s*kommer\\s*nu\\?).*→\\s*en\\s*hest$",
+    "^(?=.*Se\\s*på\\s*værktøjet\\.\\s*Hvad\\s*kommer\\s*nu\\?).*→\\s*en\\s*hammer$"
+   ]
+  },
+  "year-k-math-end|K-021": {
+   "A": [
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*lige\\s*efter\\s*otte\\?).*→\\s*9$",
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*lige\\s*før\\s*syv\\?).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*lige\\s*efter\\s*seks\\?).*→\\s*7$",
+    "^(?=.*Hvilket\\s*tal\\s*kommer\\s*lige\\s*før\\s*ni\\?).*→\\s*8$"
+   ]
+  },
+  "year-k-math-end|K-075": {
+   "A": [
+    "^(?=.*Hvor\\s*mange\\s*sider\\s*har\\s*formen\\s*her\\?).*→\\s*5$",
+    "^(?=.*Formen\\s*står\\s*skævt\\.\\s*Hvor\\s*mange\\s*sider\\s*har\\s*den\\?).*→\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Tæl\\s*siderne\\s*på\\s*formen\\.\\s*Hvor\\s*mange\\s*er\\s*der\\?).*→\\s*6$",
+    "^(?=.*Formen\\s*står\\s*på\\s*spidsen\\.\\s*Hvor\\s*mange\\s*sider\\s*har\\s*den\\?).*→\\s*4$"
+   ]
+  },
+  "year-k-math-end|K-454": {
+   "A": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*syv\\s*kugler,\\s*når\\s*du\\s*tæller\\s*dem\\s*alle\\?).*→\\s*4\\s*og\\s*3$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*ni\\s*kugler,\\s*når\\s*du\\s*tæller\\s*dem\\s*alle\\?).*→\\s*6\\s*og\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Hvor\\s*er\\s*der\\s*otte\\s*kugler,\\s*når\\s*du\\s*tæller\\s*dem\\s*alle\\?).*→\\s*6\\s*og\\s*2$",
+    "^(?=.*Hvor\\s*er\\s*der\\s*ti\\s*kugler,\\s*når\\s*du\\s*tæller\\s*dem\\s*alle\\?).*→\\s*6\\s*og\\s*4$"
+   ]
+  },
+  "year-k-math-end|K-451": {
+   "A": [
+    "^(?=.*Der\\s*svømmede\\s*fem\\s*ænder\\s*i\\s*søen\\.\\s*To\\s*gik\\s*på\\s*land\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*tilbage\\?).*→\\s*3$",
+    "^(?=.*Der\\s*stod\\s*otte\\s*får\\s*på\\s*marken\\.\\s*To\\s*gik\\s*i\\s*stalden\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*tilbage\\?).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Der\\s*lå\\s*seks\\s*jordbær\\s*i\\s*bakken\\.\\s*Et\\s*blev\\s*spist\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*tilbage\\?).*→\\s*5$",
+    "^(?=.*Der\\s*stod\\s*ni\\s*biler\\s*på\\s*hylden\\.\\s*To\\s*blev\\s*taget\\s*ned\\.\\s*Hvor\\s*mange\\s*er\\s*der\\s*tilbage\\?).*→\\s*7$"
+   ]
+  },
+  "year-k-math-end|K-627": {
+   "A": [
+    "^(?=.*Den\\s*øverste\\s*ramme\\s*er\\s*fuld\\.\\s*Hvor\\s*er\\s*der\\s*seksten\\s*kugler\\?).*→\\s*16\\s*kugler$",
+    "^(?=.*Den\\s*øverste\\s*ramme\\s*er\\s*fuld\\.\\s*Hvor\\s*er\\s*der\\s*tolv\\s*kugler\\?).*→\\s*12\\s*kugler$"
+   ],
+   "B": [
+    "^(?=.*Den\\s*øverste\\s*ramme\\s*er\\s*fuld\\.\\s*Hvor\\s*er\\s*der\\s*sytten\\s*kugler\\?).*→\\s*17\\s*kugler$",
+    "^(?=.*Den\\s*øverste\\s*ramme\\s*er\\s*fuld\\.\\s*Hvor\\s*er\\s*der\\s*tretten\\s*kugler\\?).*→\\s*13\\s*kugler$"
+   ]
+  },
+  "year-k-math-end|K-135": {
+   "A": [
+    "^(?=.*Se\\s*på\\s*vægten\\.\\s*Hvad\\s*vejer\\s*mest,\\s*legetøjsbilen\\s*eller\\s*bananen\\?).*→\\s*bananen$",
+    "^(?=.*Se\\s*på\\s*vægten\\.\\s*Hvad\\s*er\\s*lettest,\\s*panden\\s*eller\\s*huen\\?).*→\\s*huen$"
+   ],
+   "B": [
+    "^(?=.*Se\\s*på\\s*vægten\\.\\s*Hvad\\s*vejer\\s*mest,\\s*guleroden\\s*eller\\s*løget\\?).*→\\s*løget$",
+    "^(?=.*Se\\s*på\\s*vægten\\.\\s*Hvad\\s*er\\s*lettest,\\s*vanten\\s*eller\\s*bogen\\?).*→\\s*vanten$"
+   ]
+  },
+  "year-k-math-end|K-823": {
+   "A": [
+    "^(?=.*Hvilket\\s*instrument\\s*prøvede\\s*flest\\s*børn\\?).*→\\s*trommen$",
+    "^(?=.*Hvilket\\s*dyr\\s*så\\s*vi\\s*færrest\\s*af\\?).*→\\s*kaninen$"
+   ],
+   "B": [
+    "^(?=.*Hvilken\\s*grøntsag\\s*kan\\s*flest\\s*børn\\s*lide\\?).*→\\s*guleroden$",
+    "^(?=.*Hvilken\\s*frugt\\s*spiste\\s*vi\\s*færrest\\s*af\\?).*→\\s*bananen$"
+   ]
+  },
+  "year-k-math-end|K-139": {
+   "A": [
+    "^(?=.*Dragen\\s*koster\\s*seks\\s*kroner\\.\\s*Hvor\\s*er\\s*der\\s*præcis\\s*seks\\s*kroner\\?).*→\\s*5\\s*kr\\.\\s*og\\s*1\\s*kr\\.$",
+    "^(?=.*Toget\\s*koster\\s*ni\\s*kroner\\.\\s*Hvor\\s*er\\s*der\\s*præcis\\s*ni\\s*kroner\\?).*→\\s*5\\s*kr\\.\\s*og\\s*2\\s*kr\\.\\s*og\\s*2\\s*kr\\.$"
+   ],
+   "B": [
+    "^(?=.*Båden\\s*koster\\s*tre\\s*kroner\\.\\s*Hvor\\s*er\\s*der\\s*præcis\\s*tre\\s*kroner\\?).*→\\s*2\\s*kr\\.\\s*og\\s*1\\s*kr\\.$",
+    "^(?=.*Robotten\\s*koster\\s*syv\\s*kroner\\.\\s*Hvor\\s*er\\s*der\\s*præcis\\s*syv\\s*kroner\\?).*→\\s*5\\s*kr\\.\\s*og\\s*1\\s*kr\\.\\s*og\\s*1\\s*kr\\.$"
+   ]
+  }
+ },
+ "units": {
+  "dak-mat-hvor-er-den": {
+   "instruction": {
+    "K-064": "Lyt, og sæt ring om det rigtige.",
+    "K-032": "Lyt, og sæt ring om det rigtige.",
+    "K-037": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-064": 2,
+    "K-032": 2,
+    "K-037": 2
+   },
+   "seeds": {
+    "K-064": 3,
+    "K-032": 3,
+    "K-037": 3
+   },
+   "kindOnly": {
+    "K-064": "fk",
+    "K-032": "fk",
+    "K-037": "fk"
+   },
+   "keyAttr": {
+    "K-064": "mk",
+    "K-032": "mk",
+    "K-037": "mk"
+   },
+   "shapesOk": [
+    "K-064",
+    "K-032",
+    "K-037"
+   ],
+   "dropType": {
+    "K-066": "The part of this lesson takes its cards from its other sheet.",
+    "K-035": "The part of this lesson takes its cards from its other sheet.",
+    "K-040": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "dak-mat-antal-0-10": {
+   "instruction": {
+    "K-002": "Lyt, og sæt ring om det rigtige.",
+    "K-018": "Lyt, og sæt ring om det rigtige.",
+    "K-129": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-002": 2,
+    "K-018": 2,
+    "K-129": 2
+   },
+   "seeds": {
+    "K-002": 3,
+    "K-018": 3,
+    "K-129": 3
+   },
+   "kindOnly": {
+    "K-002": "fk",
+    "K-018": "fk",
+    "K-129": "fk"
+   },
+   "keyAttr": {
+    "K-002": "mk",
+    "K-018": "mk",
+    "K-129": "mk"
+   },
+   "shapesOk": [
+    "K-002",
+    "K-018",
+    "K-129"
+   ],
+   "dropType": {
+    "K-007": "The part of this lesson takes its cards from its other sheet.",
+    "K-017": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "dak-mat-flere-faerre": {
+   "instruction": {
+    "K-008": "Lyt, og sæt ring om det rigtige.",
+    "K-010": "Lyt, og sæt ring om det rigtige.",
+    "K-443": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-008": 2,
+    "K-010": 2,
+    "K-443": 2
+   },
+   "seeds": {
+    "K-008": 3,
+    "K-010": 3,
+    "K-443": 3
+   },
+   "kindOnly": {
+    "K-008": "fk",
+    "K-010": "fk",
+    "K-443": "fk"
+   },
+   "keyAttr": {
+    "K-008": "mk",
+    "K-010": "mk",
+    "K-443": "mk"
+   },
+   "shapesOk": [
+    "K-008",
+    "K-010",
+    "K-443"
+   ],
+   "dropType": {
+    "K-009": "The part of this lesson takes its cards from its other sheet.",
+    "K-346": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "dak-mat-former-byggeri": {
+   "instruction": {
+    "K-368": "Lyt, og sæt ring om det rigtige.",
+    "K-075": "Lyt, og sæt ring om det rigtige.",
+    "K-644": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-368": 2,
+    "K-075": 2,
+    "K-644": 2
+   },
+   "seeds": {
+    "K-368": 3,
+    "K-075": 3,
+    "K-644": 3
+   },
+   "kindOnly": {
+    "K-368": "fk",
+    "K-075": "fk",
+    "K-644": "fk"
+   },
+   "keyAttr": {
+    "K-368": "mk",
+    "K-075": "mk",
+    "K-644": "mk"
+   },
+   "shapesOk": [
+    "K-368",
+    "K-075",
+    "K-644"
+   ],
+   "dropType": {
+    "K-265": "The part of this lesson takes its cards from its other sheet.",
+    "K-076": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "dak-mat-moenstre": {
+   "instruction": {
+    "K-046": "Lyt, og sæt ring om det rigtige.",
+    "K-048": "Lyt, og sæt ring om det rigtige.",
+    "K-050": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-046": 2,
+    "K-048": 2,
+    "K-050": 2
+   },
+   "seeds": {
+    "K-046": 3,
+    "K-048": 3,
+    "K-050": 3
+   },
+   "kindOnly": {
+    "K-046": "fk",
+    "K-048": "fk",
+    "K-050": "fk"
+   },
+   "keyAttr": {
+    "K-046": "mk",
+    "K-048": "mk",
+    "K-050": "mk"
+   },
+   "shapesOk": [
+    "K-046",
+    "K-048",
+    "K-050"
+   ],
+   "dropType": {
+    "K-047": "The part of this lesson takes its cards from its other sheet.",
+    "K-049": "The part of this lesson takes its cards from its other sheet.",
+    "K-052": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "dak-mat-tallene-skrives": {
+   "instruction": {
+    "K-019": "Lyt, og sæt ring om det rigtige.",
+    "K-021": "Lyt, og sæt ring om det rigtige.",
+    "K-030": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-019": 2,
+    "K-021": 2,
+    "K-030": 2
+   },
+   "seeds": {
+    "K-019": 3,
+    "K-021": 3,
+    "K-030": 3
+   },
+   "kindOnly": {
+    "K-019": "fk",
+    "K-021": "fk",
+    "K-030": "fk"
+   },
+   "keyAttr": {
+    "K-019": "mk",
+    "K-021": "mk",
+    "K-030": "mk"
+   },
+   "shapesOk": [
+    "K-019",
+    "K-021",
+    "K-030"
+   ],
+   "dropType": {
+    "K-022": "The part of this lesson takes its cards from its other sheet.",
+    "K-320": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "dak-mat-talvenner-gemmeleg": {
+   "instruction": {
+    "K-635": "Lyt, og sæt ring om det rigtige.",
+    "K-457": "Lyt, og sæt ring om det rigtige.",
+    "K-454": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-635": 2,
+    "K-457": 2,
+    "K-454": 2
+   },
+   "seeds": {
+    "K-635": 3,
+    "K-457": 3,
+    "K-454": 3
+   },
+   "kindOnly": {
+    "K-635": "fk",
+    "K-457": "fk",
+    "K-454": "fk"
+   },
+   "keyAttr": {
+    "K-635": "mk",
+    "K-457": "mk",
+    "K-454": "mk"
+   },
+   "shapesOk": [
+    "K-635",
+    "K-457",
+    "K-454"
+   ],
+   "dropType": {
+    "K-636": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "dak-mat-laeg-til-tag-vaek": {
+   "instruction": {
+    "K-028": "Lyt, og sæt ring om det rigtige.",
+    "K-451": "Lyt, og sæt ring om det rigtige.",
+    "K-087": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-028": 2,
+    "K-451": 2,
+    "K-087": 2
+   },
+   "seeds": {
+    "K-028": 3,
+    "K-451": 3,
+    "K-087": 3
+   },
+   "kindOnly": {
+    "K-028": "fk",
+    "K-451": "fk",
+    "K-087": "fk"
+   },
+   "keyAttr": {
+    "K-028": "mk",
+    "K-451": "mk",
+    "K-087": "mk"
+   },
+   "shapesOk": [
+    "K-028",
+    "K-451",
+    "K-087"
+   ],
+   "dropType": {}
+  },
+  "dak-mat-tallene-11-20": {
+   "instruction": {
+    "K-640": "Lyt, og sæt ring om det rigtige.",
+    "K-627": "Lyt, og sæt ring om det rigtige.",
+    "K-444": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-640": 2,
+    "K-627": 2,
+    "K-444": 2
+   },
+   "seeds": {
+    "K-640": 3,
+    "K-627": 3,
+    "K-444": 3
+   },
+   "kindOnly": {
+    "K-640": "fk",
+    "K-627": "fk",
+    "K-444": "fk"
+   },
+   "keyAttr": {
+    "K-640": "mk",
+    "K-627": "mk",
+    "K-444": "mk"
+   },
+   "shapesOk": [
+    "K-640",
+    "K-627",
+    "K-444"
+   ],
+   "dropType": {
+    "K-637": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "dak-mat-maal": {
+   "instruction": {
+    "K-956": "Lyt, og sæt ring om det rigtige.",
+    "K-135": "Lyt, og sæt ring om det rigtige.",
+    "K-885": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-956": 2,
+    "K-135": 2,
+    "K-885": 2
+   },
+   "seeds": {
+    "K-956": 3,
+    "K-135": 3,
+    "K-885": 3
+   },
+   "kindOnly": {
+    "K-956": "fk",
+    "K-135": "fk",
+    "K-885": "fk"
+   },
+   "keyAttr": {
+    "K-956": "mk",
+    "K-135": "mk",
+    "K-885": "mk"
+   },
+   "shapesOk": [
+    "K-956",
+    "K-135",
+    "K-885"
+   ],
+   "dropType": {}
+  },
+  "dak-mat-dag-uge-data": {
+   "instruction": {
+    "K-886": "Lyt, og sæt ring om det rigtige.",
+    "K-015": "Lyt, og sæt ring om det rigtige.",
+    "K-823": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-886": 2,
+    "K-015": 2,
+    "K-823": 2
+   },
+   "seeds": {
+    "K-886": 3,
+    "K-015": 3,
+    "K-823": 3
+   },
+   "kindOnly": {
+    "K-886": "fk",
+    "K-015": "fk",
+    "K-823": "fk"
+   },
+   "keyAttr": {
+    "K-886": "mk",
+    "K-015": "mk",
+    "K-823": "mk"
+   },
+   "shapesOk": [
+    "K-886",
+    "K-015",
+    "K-823"
+   ],
+   "dropType": {
+    "K-014": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "dak-mat-spil-butik": {
+   "instruction": {
+    "K-016": "Lyt, og sæt ring om det rigtige.",
+    "K-181": "Lyt, og sæt ring om det rigtige.",
+    "K-139": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-016": 2,
+    "K-181": 2,
+    "K-139": 2
+   },
+   "seeds": {
+    "K-016": 3,
+    "K-181": 3,
+    "K-139": 3
+   },
+   "kindOnly": {
+    "K-016": "fk",
+    "K-181": "fk",
+    "K-139": "fk"
+   },
+   "keyAttr": {
+    "K-016": "mk",
+    "K-181": "mk",
+    "K-139": "mk"
+   },
+   "shapesOk": [
+    "K-016",
+    "K-181",
+    "K-139"
+   ],
+   "dropType": {}
+  },
+  "year-k-math-beginning": {
+   "instruction": {
+    "K-064": "Lyt, og sæt ring om det rigtige.",
+    "K-032": "Lyt, og sæt ring om det rigtige.",
+    "K-002": "Lyt, og sæt ring om det rigtige.",
+    "K-008": "Lyt, og sæt ring om det rigtige.",
+    "K-368": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-064": 2,
+    "K-032": 2,
+    "K-002": 2,
+    "K-008": 2,
+    "K-368": 2
+   },
+   "seeds": {
+    "K-064": 3,
+    "K-032": 3,
+    "K-002": 3,
+    "K-008": 3,
+    "K-368": 3
+   },
+   "kindOnly": {
+    "K-064": "fk",
+    "K-032": "fk",
+    "K-002": "fk",
+    "K-008": "fk",
+    "K-368": "fk"
+   },
+   "keyAttr": {
+    "K-064": "mk",
+    "K-032": "mk",
+    "K-002": "mk",
+    "K-008": "mk",
+    "K-368": "mk"
+   },
+   "shapesOk": [
+    "K-064",
+    "K-032",
+    "K-002",
+    "K-008",
+    "K-368"
+   ]
+  },
+  "year-k-math-middle": {
+   "instruction": {
+    "K-010": "Lyt, og sæt ring om det rigtige.",
+    "K-037": "Lyt, og sæt ring om det rigtige.",
+    "K-018": "Lyt, og sæt ring om det rigtige.",
+    "K-443": "Lyt, og sæt ring om det rigtige.",
+    "K-368": "Lyt, og sæt ring om det rigtige.",
+    "K-046": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-010": 2,
+    "K-037": 2,
+    "K-018": 2,
+    "K-443": 2,
+    "K-368": 2,
+    "K-046": 2
+   },
+   "seeds": {
+    "K-010": 3,
+    "K-037": 3,
+    "K-018": 3,
+    "K-443": 3,
+    "K-368": 3,
+    "K-046": 3
+   },
+   "kindOnly": {
+    "K-010": "fk",
+    "K-037": "fk",
+    "K-018": "fk",
+    "K-443": "fk",
+    "K-368": "fk",
+    "K-046": "fk"
+   },
+   "keyAttr": {
+    "K-010": "mk",
+    "K-037": "mk",
+    "K-018": "mk",
+    "K-443": "mk",
+    "K-368": "mk",
+    "K-046": "mk"
+   },
+   "shapesOk": [
+    "K-010",
+    "K-037",
+    "K-018",
+    "K-443",
+    "K-368",
+    "K-046"
+   ]
+  },
+  "year-k-math-end": {
+   "instruction": {
+    "K-021": "Lyt, og sæt ring om det rigtige.",
+    "K-075": "Lyt, og sæt ring om det rigtige.",
+    "K-454": "Lyt, og sæt ring om det rigtige.",
+    "K-451": "Lyt, og sæt ring om det rigtige.",
+    "K-627": "Lyt, og sæt ring om det rigtige.",
+    "K-135": "Lyt, og sæt ring om det rigtige.",
+    "K-823": "Lyt, og sæt ring om det rigtige.",
+    "K-139": "Lyt, og sæt ring om det rigtige."
+   },
+   "take": {
+    "K-021": 2,
+    "K-075": 2,
+    "K-454": 2,
+    "K-451": 2,
+    "K-627": 2,
+    "K-135": 2,
+    "K-823": 2,
+    "K-139": 2
+   },
+   "seeds": {
+    "K-021": 3,
+    "K-075": 3,
+    "K-454": 3,
+    "K-451": 3,
+    "K-627": 3,
+    "K-135": 3,
+    "K-823": 3,
+    "K-139": 3
+   },
+   "kindOnly": {
+    "K-021": "fk",
+    "K-075": "fk",
+    "K-454": "fk",
+    "K-451": "fk",
+    "K-627": "fk",
+    "K-135": "fk",
+    "K-823": "fk",
+    "K-139": "fk"
+   },
+   "keyAttr": {
+    "K-021": "mk",
+    "K-075": "mk",
+    "K-454": "mk",
+    "K-451": "mk",
+    "K-627": "mk",
+    "K-135": "mk",
+    "K-823": "mk",
+    "K-139": "mk"
+   },
+   "shapesOk": [
+    "K-021",
+    "K-075",
+    "K-454",
+    "K-451",
+    "K-627",
+    "K-135",
+    "K-823",
+    "K-139"
+   ]
+  }
+ },
+ "drop": {
+  "dak-mat-hvor-er-den": {
+   "K:position-words#venstre-og-hoejre-inden-i-og": "[da-units-math-k1] Left and right are shown with the whole body in the room; on paper a child would answer about the page.",
+   "K:order-by-size": "[da-units-math-k1] Putting things in order is seen best with real things.",
+   "K:classify-count-kinds": "[da-units-math-k1] Seen in the part the adult watches at the end of this observation."
+  },
+  "dak-mat-antal-0-10": {
+   "P:how-many-are-we": "[da-units-math-k1] Counting the class is done every morning; no card can show it.",
+   "K:one-to-one": "[da-units-math-k1] One word for each thing is seen in the part the adult watches.",
+   "K:move-and-count": "[da-units-math-k1] Moving and counting is done in the hall, not on paper.",
+   "K:count-out-n": "[da-units-math-k1] Seen in the part the adult watches at the end of this observation.",
+   "K:conservation": "[da-units-math-k1] The adult asks it with real things while playing."
+  },
+  "dak-mat-flere-faerre": {
+   "K:compare-groups": "[da-units-math-k1] Seen in the part the adult watches at the end of this observation.",
+   "K:find-the-change": "[da-units-math-k1] Length: three short parts with cards are enough for a child of this age; the lesson is seen while the children play.",
+   "K:estimate": "[da-units-math-k1] An estimate has no right answer that could be marked."
+  },
+  "dak-mat-former-byggeri": {
+   "K:scene-search": "[da-units-math-k1] Length: three short parts with cards are enough for a child of this age; the lesson is seen while the children play.",
+   "K:compose-shapes": "[da-units-math-k1] Putting shapes together needs pieces in the hand.",
+   "K:faces-of-solids": "[da-units-math-k1] Printing with a block needs paint.",
+   "P:build-like-the-picture": "[da-units-math-k1] Seen in the part the adult watches at the end of this observation.",
+   "K:mirror-image": "[da-units-math-k1] Length: three short parts with cards are enough for a child of this age; the lesson is seen while the children play."
+  },
+  "dak-mat-moenstre": {
+   "K:patterns#moenstre-der-vokser": "[da-units-math-k1] A growing row is a first meeting in this unit, not something every child should do already.",
+   "P:nature-pattern-mat": "[da-units-math-k1] Seen in the part the adult watches at the end of this observation.",
+   "K:arrow-code-paths": "[da-units-math-k1] Giving and testing a route is done on the floor with a friend."
+  },
+  "dak-mat-tallene-skrives": {
+   "K:numbers-around-us": "[da-units-math-k1] What a number is for is talked about on a walk.",
+   "K:numeral-formation": "[da-units-math-k1] Seen in the part the adult watches at the end of this observation.",
+   "K:numeral-formation#skriv-tallene-fra-5-til-9": "[da-units-math-k1] Length: three short parts with cards are enough for a child of this age; the lesson is seen while the children play.",
+   "K:dot-to-dot-sequence": "[da-units-math-k1] The sheet itself shows whether the child follows the numbers.",
+   "K:before-after-back#tael-ned-fra-10": "[da-units-math-k1] Counting back is heard in the part the adult watches."
+  },
+  "dak-mat-talvenner-gemmeleg": {
+   "K:number-bonds-k#talhuse-hvem-bor-sammen": "[da-units-math-k1] Seen in the part the adult watches at the end of this observation."
+  },
+  "dak-mat-laeg-til-tag-vaek": {
+   "1:word-problems#smaa-regnehistorier-leg-tegn-og-fortael": "[da-units-math-k1] Drawing and telling a story has many right answers.",
+   "2:share-and-group#en-til-dig-en-til-mig": "[da-units-math-k1] Seen in the part the adult watches at the end of this observation.",
+   "K:explain-how-i-solved": "[da-units-math-k1] Telling how one did it belongs to every watched part."
+  },
+  "dak-mat-tallene-11-20": {
+   "K:teen-numbers#tal-til-20-i-to-tierrammer": "[da-units-math-k1] Length: three short parts with cards are enough for a child of this age; the lesson is seen while the children play.",
+   "K:numeral-formation#skriv-tallene-fra-11-til-20": "[da-units-math-k1] Length: three short parts with cards are enough for a child of this age; the lesson is seen while the children play.",
+   "K:count-forward-missing#hvilket-tal-mangler-talraekken-til-20": "[da-units-math-k1] Seen in the part the adult watches at the end of this observation.",
+   "K:dot-to-dot-sequence#prik-til-prik-op-til-20": "[da-units-math-k1] The sheet itself shows whether the child follows the numbers."
+  },
+  "dak-mat-maal": {
+   "K:estimate-with-hands-and-feet": "[da-units-math-k1] Seen in the part the adult watches at the end of this observation.",
+   "K:heavy-light": "[da-units-math-k1] Heavy and light are asked with the pair of scales; without lifting the child would only guess."
+  },
+  "dak-mat-dag-uge-data": {
+   "K:days-of-week": "[da-units-math-k1] Seen in the part the adult watches at the end of this observation.",
+   "K:simple-calendar": "[da-units-math-k1] The nights that are left are counted on the calendar of the class.",
+   "K:how-long-does-it-take": "[da-units-math-k1] How long something takes is felt by doing it."
+  },
+  "dak-mat-spil-butik": {
+   "K:moves-on-a-track": "[da-units-math-k1] Seen in the part the adult watches at the end of this observation."
+  }
+ }
 }

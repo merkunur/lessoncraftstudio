@@ -471,6 +471,9 @@
   "G1-246": {
    "family": "number-walls"
   },
+  "G1-247": {
+   "family": "doubles-halves"
+  },
   "G1-248": {
    "family": "number-lines"
   },
@@ -640,6 +643,9 @@
    "family": "ordinal-numbers"
   },
   "G1-317": {
+   "family": "ordinal-numbers"
+  },
+  "G1-318": {
    "family": "ordinal-numbers"
   },
   "G1-319": {
@@ -1034,6 +1040,9 @@
   "G1-537": {
    "family": "crossword"
   },
+  "G1-539": {
+   "family": "secret-code"
+  },
   "G1-552": {
    "family": "word-building"
   },
@@ -1204,6 +1213,12 @@
   },
   "G1-670": {
    "family": "money"
+  },
+  "G1-673": {
+   "family": "mental-math"
+  },
+  "G1-674": {
+   "family": "mental-math"
   },
   "G1-676": {
    "family": "measurement"
@@ -1531,6 +1546,12 @@
    "family": "word-problems"
   },
   "G1-909": {
+   "family": "measurement"
+  },
+  "G1-910": {
+   "family": "measurement"
+  },
+  "G1-911": {
    "family": "measurement"
   },
   "G1-912": {
@@ -5418,6 +5439,9 @@
   "K-296": {
    "family": "dot-to-dot"
   },
+  "K-298": {
+   "family": "grid-copy"
+  },
   "K-299": {
    "family": "grid-copy"
   },
@@ -6134,6 +6158,9 @@
   },
   "K-875": {
    "family": "singular-plural"
+  },
+  "K-885": {
+   "family": "measurement"
   },
   "K-886": {
    "family": "calendar"

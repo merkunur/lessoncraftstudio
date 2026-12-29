@@ -8,12 +8,27 @@
     "1:syllables-split",
     "1:phoneme-boxes",
     "1:letter-sound-intro"
+   ],
+   "math": [
+    "1:compare-order-two-digit",
+    "1:make-10",
+    "1:write-the-equation",
+    "1:picture-graphs-sort-count",
+    "1:tens-and-ones",
+    "1:shape-attributes"
    ]
   },
   "K": {
    "literacy": [
     "K:listening-to-noises",
     "K:rhyme"
+   ],
+   "math": [
+    "K:position-words",
+    "K:compare-size-extremes",
+    "K:count-how-many",
+    "K:compare-groups#hvor-er-der-flest-hvor-er",
+    "K:shape-naming"
    ]
   }
  }

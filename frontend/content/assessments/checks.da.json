@@ -3103,6 +3103,2120 @@
    }
   },
   {
+   "unit": "dak-mat-hvor-er-den",
+   "slug": "hvor-er-den-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hvor er bamsen? På, under, øverst og nederst",
+     "type": "K-064",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Stor og lille, høj og lav",
+     "type": "K-032",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Lang og kort, og find alle de store",
+     "type": "K-037",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b18b8a2b0fb62330",
+       "2e6cce171d528620"
+      ],
+      [
+       "384f632a0942c280",
+       "268d06ed44e8e451"
+      ],
+      [
+       "d081d38d928005fa",
+       "5dab111f662c1adb"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0e583554894fc1ed",
+       "8a5a7594dde1ecc6"
+      ],
+      [
+       "62bfeba3fd2c842c",
+       "beb1b6aa7730b275"
+      ],
+      [
+       "ee537aaafb7edeb3",
+       "c0fce185f0c11fe8"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-013",
+    "level": 2,
+    "taskA": "sten",
+    "taskB": "klodser",
+    "points": [
+     {
+      "id": "grupper",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sted",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: sortere og fortælle. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-mat-antal-0-10",
+   "slug": "antal-fra-0-til-10-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Tæl, og find tallet",
+     "type": "K-002",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Se det med det samme: hvor mange?",
+     "type": "K-018",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 8,
+     "title": "Nul: ingen tilbage",
+     "type": "K-129",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "cc454eb9cfb11a29",
+       "726704c26e0b9851"
+      ],
+      [
+       "177df0187d4087b0",
+       "0654980e73a2c558"
+      ],
+      [
+       "56dea941dddc20db",
+       "2d5b1d310b277603"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "39b546b37f6fd2a8",
+       "e08b2e41b44c11bf"
+      ],
+      [
+       "0ef05e694cf92331",
+       "a17e1d651b099997"
+      ],
+      [
+       "232911d8bc949877",
+       "74971bb311862ddd"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-011",
+    "level": 2,
+    "taskA": "syv",
+    "taskB": "otte",
+    "points": [
+     {
+      "id": "en-til-en",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hvor-mange",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: tage det rigtige antal. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-mat-flere-faerre",
+   "slug": "flere-faerre-lige-mange-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Hvor er der flest? Hvor er der færrest?",
+     "type": "K-008",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Lige mange: grupper og navne",
+     "type": "K-010",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "En mere, en færre",
+     "type": "K-443",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4aa9071d8edfad94",
+       "61d4a61efcc499ae"
+      ],
+      [
+       "74915db2f4a860bc",
+       "212140170fd65dbd"
+      ],
+      [
+       "705a4185c5d76707",
+       "a90fcb22ec4670ff"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "363811058f3b090b",
+       "5e815679eb4cc2c8"
+      ],
+      [
+       "8fe98f6645a072ba",
+       "6ceb4901496de198"
+      ],
+      [
+       "cf9de2a164bb7ddd",
+       "5b67a8bc7661ab12"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-641",
+    "level": 2,
+    "taskA": "bamser",
+    "taskB": "dukker",
+    "points": [
+     {
+      "id": "par",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ord",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: er der nok til alle?. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-mat-former-byggeri",
+   "slug": "former-og-byggeri-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Cirkel, trekant, firkant og kvadrat",
+     "type": "K-368",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Hvor mange sider har formen?",
+     "type": "K-075",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Kasse, kugle og dåse: hvad kan rulle?",
+     "type": "K-644",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f214a555d31e2d18",
+       "774cb1321d85533c"
+      ],
+      [
+       "1d18c5100a565941",
+       "2304f8f47a03d5f7"
+      ],
+      [
+       "dbfc7d6f14ce5d75",
+       "6f44d0d4765c4b12"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "216663b58952e5d3",
+       "9af5381dbd88df44"
+      ],
+      [
+       "f60d03ffa9c3683a",
+       "2e1cb333947e0890"
+      ],
+      [
+       "763760aa611f8fe9",
+       "fbe1615b9dc9601b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-153",
+    "level": 2,
+    "taskA": "hus",
+    "taskB": "bro",
+    "points": [
+     {
+      "id": "bygge",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "navne",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: byg efter et forbillede. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-mat-moenstre",
+   "slug": "moenstre-og-pileveje-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hvad kommer nu?",
+     "type": "K-046",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Gør mønstret færdigt",
+     "type": "K-048",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Mønstre med stor og lille, op og ned",
+     "type": "K-050",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "6c23252aedb1d9d3",
+       "d41f4e95940fc57c"
+      ],
+      [
+       "f6362199aaea7df3",
+       "80bd6f00e1eeb6ab"
+      ],
+      [
+       "8a117b6fd92a1521",
+       "73ef3d6c6f7f1ce0"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3eec0e800c69716b",
+       "5b8253ed1a524273"
+      ],
+      [
+       "67b5836954128ee3",
+       "f273a80cc119707b"
+      ],
+      [
+       "64a72fc049962b4a",
+       "53daf8d97447f69f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-154",
+    "level": 2,
+    "taskA": "kogler",
+    "taskB": "klodser",
+    "points": [
+     {
+      "id": "gentager",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "regel",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: mit eget mønster. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-mat-tallene-skrives",
+   "slug": "tallene-0-til-10-laes-og-skriv-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Hvilket tal mangler? Talrækken til 10",
+     "type": "K-019",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Tallet før, tallet efter og tallet imellem",
+     "type": "K-021",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 8,
+     "title": "Første, anden, tredje i køen",
+     "type": "K-030",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c8b13607d4696d10",
+       "41c89ba9a5235ef5"
+      ],
+      [
+       "69ed061864bc0f6d",
+       "81e1f3e629e2d024"
+      ],
+      [
+       "be76d00f211ca12b",
+       "fd2d0ae21a4c9c89"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       7,
+       10
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6bc81478ee418170",
+       "43b2fbf3e6cd5b67"
+      ],
+      [
+       "9980683c2147f096",
+       "a6d282d4d0c89ebb"
+      ],
+      [
+       "370e2218758ed748",
+       "6f5835bc9cd136b8"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       10
+      ],
+      [
+       9,
+       7
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-249",
+    "level": 2,
+    "taskA": "to-tre",
+    "taskB": "et-fire",
+    "points": [
+     {
+      "id": "tal",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "raekke",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: tal i sandet. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-mat-talvenner-gemmeleg",
+   "slug": "talvenner-gemmeleg-med-tal-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Del et antal på mange måder",
+     "type": "K-454",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hvor mange gemmer sig i hånden?",
+     "type": "K-635",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Ti ting på bordet: hvor mange er skjult?",
+     "type": "K-457",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "9daa27e8d45319c0",
+       "9384898d797ceeea"
+      ],
+      [
+       "1f22294964de6dda",
+       "54ab2089aaddcd0a"
+      ],
+      [
+       "85d22d1aed64070d",
+       "1fac883a30a28171"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       7,
+       9
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5cabe88d83d928c0",
+       "75d9cdab3756bacd"
+      ],
+      [
+       "d5ca8034ef54f99f",
+       "dabd1ddbb10b1c33"
+      ],
+      [
+       "84dabdc0477043fd",
+       "7ea9048c963d5651"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       5
+      ],
+      [
+       6,
+       8
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-456",
+    "level": 2,
+    "taskA": "seks",
+    "taskB": "syv",
+    "points": [
+     {
+      "id": "gemt",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "maader",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: gemmeleg med sten. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-mat-laeg-til-tag-vaek",
+   "slug": "laeg-til-tag-vaek-del-lige-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "To grupper bliver til én",
+     "type": "K-028",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Tag væk: hvor mange er der tilbage?",
+     "type": "K-451",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "En hel og en halv",
+     "type": "K-087",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "09e1782983dd9963",
+       "33f4ed8d9e66106c"
+      ],
+      [
+       "4819263693ca31ad",
+       "a29da777a488c09d"
+      ],
+      [
+       "764f0269a4b4afa8",
+       "3c5607ba3d90ba8d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       9
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0da1fd384cc8e169",
+       "a2b12819bf1a2ff0"
+      ],
+      [
+       "f0a0dd00246a6b54",
+       "f4f6a3787194c8b1"
+      ],
+      [
+       "d12088260f8f4446",
+       "c7fac679baa01622"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       7,
+       9
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-639",
+    "level": 2,
+    "taskA": "seks",
+    "taskB": "otte",
+    "points": [
+     {
+      "id": "dele",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "forklare",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: dele lige. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-mat-tallene-11-20",
+   "slug": "tallene-11-til-20-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Elleve, tolv, tretten: tæl til 20",
+     "type": "K-640",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ti og nogle til",
+     "type": "K-627",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Tæl videre fra syv",
+     "type": "K-444",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "178ac830dcefa2fe",
+       "bc4a89839bdbe9f7"
+      ],
+      [
+       "6d3dbbda08e7572b",
+       "723d7817f3e02c15"
+      ],
+      [
+       "9b4af7c11f2b5a4c",
+       "de2f0b511d2182ef"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       14,
+       17
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       12
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2a3c1c73695889a9",
+       "1bc362b8435ab2ed"
+      ],
+      [
+       "d763de682f2f64af",
+       "b9291d386cc2bf56"
+      ],
+      [
+       "1f2bb34765b18329",
+       "a07e0bc9020f8d2c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       14
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       9,
+       11
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-020",
+    "level": 2,
+    "taskA": "elleve",
+    "taskB": "tolv",
+    "points": [
+     {
+      "id": "videre",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "kort",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: tælle videre over ti. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-mat-maal",
+   "slug": "maal-med-krop-og-klodser-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Mål rigtigt: klodserne skal ligge tæt",
+     "type": "K-956",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Vægten med to skåle",
+     "type": "K-135",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Hvor er der plads til mest vand?",
+     "type": "K-885",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d8f034049eeb9148",
+       "ff72edfd3333d577"
+      ],
+      [
+       "ea058a7132e147cd",
+       "44d5de0dcd3b6c36"
+      ],
+      [
+       "80546b1c7e58be5d",
+       "eb546f3d99f9bfd2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c5271822f6ef1635",
+       "e6431c7a20cfd0eb"
+      ],
+      [
+       "c6b262d266bacca9",
+       "879dd01f9c61b982"
+      ],
+      [
+       "0dcd7cf2717908be",
+       "5576cb0f68f671e8"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       9
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-180",
+    "level": 2,
+    "taskA": "taeppe",
+    "taskB": "baenk",
+    "points": [
+     {
+      "id": "maale",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "gaet",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: måle med kroppen. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-mat-dag-uge-data",
+   "slug": "dag-uge-og-optaelling-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Morgen, middag, aften og nat",
+     "type": "K-886",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Tællestreger: fem i et bundt",
+     "type": "K-015",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Hvad fandt vi flest af? Lav et billeddiagram",
+     "type": "K-823",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4943d6f70ccc9ad3",
+       "f634034edf7a7a94"
+      ],
+      [
+       "e15b880b36babd8c",
+       "041242bc57899210"
+      ],
+      [
+       "139961897d3bb098",
+       "198a750a5c033be0"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "777533c9d3a8946c",
+       "1a89a253eeceb4e1"
+      ],
+      [
+       "a13c8043809b17a6",
+       "21b711e54406237e"
+      ],
+      [
+       "8044c614e1a31dcc",
+       "0e616a4b1835be90"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-321",
+    "level": 2,
+    "taskA": "i-dag",
+    "taskB": "i-gaar",
+    "points": [
+     {
+      "id": "orden",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "tid",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: ugens dage. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-mat-spil-butik",
+   "slug": "spil-og-butiksleg-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Har alle en makker? Lige og ulige",
+     "type": "K-016",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Terning og streger: hvilket tal kom flest gange?",
+     "type": "K-181",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Butiksleg: betal med kroner",
+     "type": "K-139",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ea62882bff72e907",
+       "094ee3ba24ab995a"
+      ],
+      [
+       "1ce80b41cb04c11b",
+       "6644f21f025f53c9"
+      ],
+      [
+       "08647d1f58cf822a",
+       "4ee9a3c3f8e3258e"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "90ee6bdf36f46b50",
+       "d33607d7e6860f6b"
+      ],
+      [
+       "2d339c638609d516",
+       "9c733f5e6a1bba19"
+      ],
+      [
+       "558013c7da941f34",
+       "a7cfb3afe3509fdd"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-160",
+    "level": 2,
+    "taskA": "bane-a",
+    "taskB": "bane-b",
+    "points": [
+     {
+      "id": "flytte",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "terning",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: et brætspil. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
    "unit": "da1-dan-bogstaver-1",
    "slug": "bogstaver-og-lyde-1-klasse-s-o-l-i-m-r-e-a",
    "status": "live",
@@ -6112,6 +8226,2736 @@
      }
     ],
     "observe": true
+   }
+  },
+  {
+   "unit": "da1-mat-tal-til-10",
+   "slug": "tal-til-10-og-talvenner-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Større, mindre eller lig med",
+     "type": "G1-114",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Talvenner til 7 og 8",
+     "type": "K-415",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Tiervenner: to tal, der giver 10",
+     "type": "G1-106",
+     "tasks": 4
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Talpyramider til 10",
+     "type": "G1-266",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c3bf25daeb8cebf9",
+       "264dc853f8299821",
+       "b4b50d80f63b18b0",
+       "54181b79f3474dc8"
+      ],
+      [
+       "8a6db94b59c84e50",
+       "ec537b25865f28d5"
+      ],
+      [
+       "d92079dd829352c0",
+       "da007c67f09ebd4e",
+       "de61006aca411a22",
+       "0bf83b5f43a125c9"
+      ],
+      [
+       "1d698a7c0931121c",
+       "6463633a8d9ed6f1"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       7,
+       6,
+       9,
+       5
+      ],
+      [
+       7,
+       9
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "febfcfbe781489ad",
+       "9d9ab4c5b2cd80d8",
+       "8116f872ee631367",
+       "175328cfd4204f13"
+      ],
+      [
+       "f50e277c70fbe039",
+       "7cfb91872b3970c1"
+      ],
+      [
+       "323611c9d072b013",
+       "c08ca64537dc805c",
+       "f5cc7226d55ad65c",
+       "affb6afe56029f30"
+      ],
+      [
+       "0621f6c4a7ead187",
+       "bccaccff29248d5f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       8,
+       7,
+       9,
+       6
+      ],
+      [
+       8,
+       10
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-plus-minus-10",
+   "slug": "plus-og-minus-til-10-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Fra billede til regnestykke",
+     "type": "G1-444",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Tæl videre og tæl tilbage på tallinjen",
+     "type": "G1-116",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Hvilket tal mangler i regnestykket?",
+     "type": "G1-218",
+     "tasks": 4
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "Hovedregning til 10",
+     "type": "G1-214",
+     "tasks": 4
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d1c3154e2ccb3c3f",
+       "f70dc6efd2fea75e"
+      ],
+      [
+       "bfc4af2dffc2312b",
+       "0c1887b1ad99b082"
+      ],
+      [
+       "5133c7aef06c3d78",
+       "c244b1b7fe777471",
+       "a9cb6ba4456a8198",
+       "12d095ef9a0ad98b"
+      ],
+      [
+       "5ae5a3f95e38b4c1",
+       "51c72477aedec5eb",
+       "33bd2d3df93e552d",
+       "ef0688ec9f87ee5b"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       9,
+       8,
+       7,
+       10
+      ],
+      [
+       9,
+       8,
+       7,
+       10
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c8786b05559b22c9",
+       "cc2b1539e11fac77"
+      ],
+      [
+       "996f7a8c8d888af3",
+       "be2484eee14c874d"
+      ],
+      [
+       "ab0c2a706b3c3333",
+       "054cc26c161b5c54",
+       "b919277db3ebe32e",
+       "95396d05cd9f1bfb"
+      ],
+      [
+       "e603a9fec064bb0c",
+       "27136e29ec8d0d30",
+       "0cc4f15a63d5be7b",
+       "a947cfb11fa10ee0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       9,
+       7,
+       8,
+       10
+      ],
+      [
+       9,
+       8,
+       7,
+       10
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-historier-diagrammer",
+   "slug": "regnehistorier-og-diagrammer-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Regnehistorier: der kommer flere til",
+     "type": "G1-238",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Regnehistorier: nogle går væk",
+     "type": "G1-239",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Billeddiagram: sortér, tæl og aflæs",
+     "type": "G1-146",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Søjlediagram: aflæs og tegn",
+     "type": "G1-143",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0346dcec7c4a820f",
+       "b3dac72b79ba1113"
+      ],
+      [
+       "2ff99e02e92f9660",
+       "65a7675cc771968b"
+      ],
+      [
+       "9560ab10ba088a6c",
+       "0e24c5494b3a9d43"
+      ],
+      [
+       "eb6282687fb2e0d7",
+       "76d25844c4759002"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       null,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       9
+      ],
+      [
+       9,
+       7
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       8,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b95f3dfe25226f4b",
+       "5400f403bbe5c2c8"
+      ],
+      [
+       "248152838af3ce31",
+       "822195a5b3920909"
+      ],
+      [
+       "f3215c68f1a9febe",
+       "06bbc5f44141a33a"
+      ],
+      [
+       "fa622b0252a2372e",
+       "cd728f25c2439048"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       null,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       7
+      ],
+      [
+       10,
+       8
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       8,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-tal-til-20",
+   "slug": "tallene-0-til-20-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Elleve til nitten: en tier og nogle enere",
+     "type": "G1-564",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Talord fra nul til tyve",
+     "type": "G1-223",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Hvor på tallinjen bor tallet?",
+     "type": "G1-274",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Lige og ulige tal",
+     "type": "G1-370",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "46cc9173a5be662f",
+       "7512f015d9f82fd8"
+      ],
+      [
+       "8f008e2e40c84ec6",
+       "1755286f44019bd5"
+      ],
+      [
+       "52337c925858dfe2",
+       "ac56a5cf00e5615f"
+      ],
+      [
+       "345c71fc6433a67e",
+       "179d32c1d6dcce5e"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       14,
+       16
+      ],
+      [
+       17,
+       20
+      ],
+      [
+       13,
+       18
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "cd72d3a12b6fc1cf",
+       "ede3abce9af0120b"
+      ],
+      [
+       "4048061b5de57bf6",
+       "b965c370f2ddc5f2"
+      ],
+      [
+       "4cd918220de5ca86",
+       "b6cee4925a99211e"
+      ],
+      [
+       "e2fed6752a833ef7",
+       "9a3caa59ccc88bc5"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       17,
+       13
+      ],
+      [
+       14,
+       19
+      ],
+      [
+       12,
+       17
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-former",
+   "slug": "former-rumfigurer-og-placering-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hvor er den? Foran, bagved, til venstre for",
+     "type": "G1-989",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kend formen på sider og hjørner",
+     "type": "G1-381",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Terning, kasse, kugle, cylinder og kegle",
+     "type": "G1-914",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Spejlbilleder: tegn den anden halvdel",
+     "type": "G1-432",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "35499e3f5fcc4f82",
+       "067fe283fb6fc917"
+      ],
+      [
+       "ea0ee5252e7dfd3b",
+       "91a568380fe624dd"
+      ],
+      [
+       "0d3867d0d6aeab75",
+       "cb6d295e0900c514"
+      ],
+      [
+       "1c89385c20156dc7",
+       "5047f5adc0fb19fa"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c33307bb8fe08a74",
+       "aa69b39411e9bba3"
+      ],
+      [
+       "bde4bfda91f5ac62",
+       "f72351c0d33812e1"
+      ],
+      [
+       "5998d556fba63b6d",
+       "e8dcb8aeb49adf31"
+      ],
+      [
+       "3f3850b32fde9929",
+       "83f3004c0ffb9aab"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-plus-20",
+   "slug": "plus-over-tieren-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Det dobbelte: lige så mange en gang til",
+     "type": "G1-287",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Først til tieren, så resten",
+     "type": "G1-439",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Tre tal: find tiervennerne først",
+     "type": "G1-445",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Øv plus til 20",
+     "type": "G1-216",
+     "tasks": 4
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "bfca81496bd974b3",
+       "f2aafefeb7bdba5d"
+      ],
+      [
+       "949a9945f6d1c088",
+       "bce4eb76914ea303"
+      ],
+      [
+       "938399353c8a29fd",
+       "a2037034497ff491"
+      ],
+      [
+       "662063c54441afee",
+       "a4328720aac86cd6",
+       "6f1f8f89d2a1646a",
+       "dad1f8c8ef67326a"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       18
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       15,
+       18
+      ],
+      [
+       13,
+       17,
+       16,
+       12
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "19889364e37be7da",
+       "5f8f794222ca23f5"
+      ],
+      [
+       "0f045d534c9b5fd0",
+       "fd72800ad837cdaf"
+      ],
+      [
+       "1f2f97318c74bfbb",
+       "eec506f2544e1c85"
+      ],
+      [
+       "37f9e14e3ffbb077",
+       "89d51fbb287169ea",
+       "f586ec5bf32ca646",
+       "5339199c9ee063b7"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       14,
+       16
+      ],
+      [
+       9,
+       8
+      ],
+      [
+       14,
+       19
+      ],
+      [
+       15,
+       18,
+       17,
+       13
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-minus-20",
+   "slug": "minus-til-20-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Minus ned over tieren",
+     "type": "G1-556",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Forskellen: tæl op fra 8 til 12",
+     "type": "G1-677",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Det halve: 12 delt i to",
+     "type": "G1-288",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Lighedstegnet: er der lige meget på begge sider?",
+     "type": "G1-443",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    5,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "093d804a1e5e9c56",
+       "3f81786408e1b488",
+       "03c4b3672ac7a578",
+       "9288c67f887cea8c"
+      ],
+      [
+       "d429673a45807296",
+       "a5915a3ab4653c0c"
+      ],
+      [
+       "0dcfd8bb294f8ab7",
+       "19fcfc8ed3efb2c8"
+      ],
+      [
+       "f632295627c0cad3",
+       "261327e189c03477"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       13,
+       14,
+       12,
+       15
+      ],
+      [
+       13,
+       19
+      ],
+      [
+       14,
+       8
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d6f90d7779b6cb8c",
+       "6ae6417c69a08a87",
+       "1d99ba403529ed10",
+       "08b364570c1e3f90"
+      ],
+      [
+       "87ba0cb251cad006",
+       "6654a613dd9bcee0"
+      ],
+      [
+       "fe4ccb177683c24f",
+       "69ed5ede621e5b2a"
+      ],
+      [
+       "c4c9e01365c4e05e",
+       "5e55a23a795d1c58"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       13,
+       16,
+       11,
+       15
+      ],
+      [
+       11,
+       19
+      ],
+      [
+       16,
+       10
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-regnehistorier-20",
+   "slug": "regnehistorier-til-20-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hvilken del mangler?",
+     "type": "G1-567",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Hvor mange flere? Sammenlign",
+     "type": "G1-511",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Tegn historien som en bjælke",
+     "type": "G1-448",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "ad1f8dcf6d90bf5c",
+       "6bf761e96a3c9fb9"
+      ],
+      [
+       "56f009956fcdd71e",
+       "703a602bf991a049"
+      ],
+      [
+       "9d29ba23d546b1cf",
+       "c24a1d1f7f85f66c"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       15
+      ],
+      [
+       11,
+       14
+      ],
+      [
+       13,
+       11
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "30d08550e5a066d8",
+       "fbe25f7ae861bf84"
+      ],
+      [
+       "762422e2e006d042",
+       "f440e22350c0f8e4"
+      ],
+      [
+       "09a3d95184da8e68",
+       "edee079b259c8b50"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       13,
+       14
+      ],
+      [
+       12,
+       16
+      ],
+      [
+       15,
+       12
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-ur-kalender",
+   "slug": "klokken-og-kalenderen-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "I går, i dag og i morgen",
+     "type": "G1-319",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Årets tolv måneder",
+     "type": "G1-320",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Hele timer: klokken er tre",
+     "type": "G1-148",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Halv tre er 2.30",
+     "type": "G1-149",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "38c1e706b666bbc7",
+       "72001e184caea765"
+      ],
+      [
+       "8c90b6e5bebe0262",
+       "9e0d535a76ab291a"
+      ],
+      [
+       "9044184f890df60e",
+       "7f900bd4db926853"
+      ],
+      [
+       "ca892ab74ec8826e",
+       "8b347e7a0deb05fe"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6f227f65944c6997",
+       "933ca9426d0acaeb"
+      ],
+      [
+       "3b656b7e5d7e6bbd",
+       "626bbca2974c69db"
+      ],
+      [
+       "b028cae996382710",
+       "41de3ccb231bea6c"
+      ],
+      [
+       "aabda20394398642",
+       "10bec30442c392eb"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-tal-til-100",
+   "slug": "tallene-til-100-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Tiere og enere",
+     "type": "G1-120",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "1 mere, 10 mere",
+     "type": "G1-131",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Tæl i spring på 10 og 2",
+     "type": "G1-123",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Hvilket tal er størst?",
+     "type": "G1-137",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1cea943414e91499",
+       "cf90712fd609949c"
+      ],
+      [
+       "3fc625223e44d6b9",
+       "6d901cbd5410bd67"
+      ],
+      [
+       "a836cfc3a2a99f3d",
+       "650a42c73f8970ce"
+      ],
+      [
+       "214a16b9c8e7a0d5",
+       "49d70d18d0bf339a"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       43,
+       26
+      ],
+      [
+       50,
+       44
+      ],
+      [
+       50,
+       18
+      ],
+      [
+       74,
+       82
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ddf6cf2b69b87fa8",
+       "c119d9aa12b4ad1e"
+      ],
+      [
+       "62944be159ec13d7",
+       "dafee0362b2e5eb6"
+      ],
+      [
+       "494503a66179bf6b",
+       "0bc4849b3a08611a"
+      ],
+      [
+       "b39d3036c37a3869",
+       "718dedf898310e0e"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       35,
+       24
+      ],
+      [
+       60,
+       52
+      ],
+      [
+       60,
+       16
+      ],
+      [
+       83,
+       73
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-talnavne",
+   "slug": "danske-talord-halvtreds-tres-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Halvtreds, tres, halvfjerds, firs, halvfems",
+     "type": "G1-182",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hele tiere med ord",
+     "type": "G1-224",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Enerne først: syvogtredive er 37",
+     "type": "G1-181",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Tal og talord til 50",
+     "type": "G1-226",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "51d73e97b785e09f",
+       "76d04f5f5a534792"
+      ],
+      [
+       "e44928a7fe21e051",
+       "b2e7a2dd06ca5c79"
+      ],
+      [
+       "a2449d38bdde7f60",
+       "383a917ddbec9281"
+      ],
+      [
+       "7d542193398a0f3a",
+       "3a0fbb0a26024a3c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       60,
+       90
+      ],
+      [
+       60,
+       70
+      ],
+      [
+       44,
+       63
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "99e7d4a9fbd41d96",
+       "f4e5a9701ff8d153"
+      ],
+      [
+       "8bdf0faf26f75bd7",
+       "3e8059724e995146"
+      ],
+      [
+       "682b937806d934b4",
+       "4cddba8276b4fde3"
+      ],
+      [
+       "94c74b3c01c3d8f8",
+       "cbce5ff4cece74fb"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       60,
+       90
+      ],
+      [
+       50,
+       80
+      ],
+      [
+       43,
+       55
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-laengde-vaegt",
+   "slug": "laengde-og-vaegt-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mål med klodser uden huller",
+     "type": "G1-139",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "En meter: hvad er kortere, hvad er længere?",
+     "type": "G1-909",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Centimeter: mål og tegn med lineal",
+     "type": "G1-910",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Tungere, lettere eller lige tung?",
+     "type": "G1-911",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f8b1ef216fe42ebb",
+       "764ce18829c49d51"
+      ],
+      [
+       "f55ecdf9e43c5123",
+       "0ec8dd731fe104a8"
+      ],
+      [
+       "38d6c0af9033e64c",
+       "610cf9daf04320f9"
+      ],
+      [
+       "7a68ff59f4488f41",
+       "f2be7ce63f7c24ff"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       null
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       9
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f73ee972013335a2",
+       "e0a02d7d290b4997"
+      ],
+      [
+       "9405b99082ce2cf7",
+       "607f46647c927c64"
+      ],
+      [
+       "1dbe49fe073973bb",
+       "6901711f43fa852d"
+      ],
+      [
+       "27fb6a793cd09b0d",
+       "239b85f602ce2202"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       7
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-penge",
+   "slug": "moenter-og-kroner-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kend mønterne, og tæl dem",
+     "type": "G1-228",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hvilken pung har flest penge?",
+     "type": "G1-232",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Samme beløb på flere måder",
+     "type": "G1-912",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "I butikken: betal, og få penge tilbage",
+     "type": "G1-671",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7a7e3317c207a6eb",
+       "725c0e26c02fa80b"
+      ],
+      [
+       "c22d022e58a4b339",
+       "1d27cbddf077f5a0"
+      ],
+      [
+       "94e91f5a511e29eb",
+       "d817b55c42613075"
+      ],
+      [
+       "0fedfe88f21b0744",
+       "e8cb8f7df5e6d4d1"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       17
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       20
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b2f111a553a1c3ea",
+       "5db716166710fe1e"
+      ],
+      [
+       "9b7b967a5d0c68e5",
+       "77a8fb1e7c4ac563"
+      ],
+      [
+       "f5d365874ef92977",
+       "f966e8aa8febd3de"
+      ],
+      [
+       "602e627e3f8eecca",
+       "95245e18e30fe7ff"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       9,
+       15
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       20
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-mat-veje-chance",
+   "slug": "veje-moenstre-og-chance-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Skattekortet: følg og beskriv vejen",
+     "type": "G1-528",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vis robotten vej: frem og drej",
+     "type": "G1-920",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "To mangler! Find reglen i mønstret",
+     "type": "G1-155",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Sikkert, muligt eller umuligt?",
+     "type": "G2-507",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "52d59d23e2137f43",
+       "6fa7d5dfafcaa103"
+      ],
+      [
+       "6e890588e37c4ea9",
+       "51a1470a98f05e35"
+      ],
+      [
+       "3e16adcd30efdec7",
+       "d2249c05346400c6"
+      ],
+      [
+       "e3750464ec3ebca1",
+       "555be9b75264b819"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a5e01f7924a6c79b",
+       "1c133cfd2f61b806"
+      ],
+      [
+       "73918a86e8b90e5e",
+       "ed9383bde2644703"
+      ],
+      [
+       "967d184d9374374a",
+       "0179b88d7944e38a"
+      ],
+      [
+       "993e8ea3b82c40e8",
+       "3fc25a59e8194360"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
    }
   },
   {

@@ -3386,5 +3386,785 @@
     }
    }
   ]
+ },
+ "dak-mat-hvor-er-den": {
+  "type": "K-013",
+  "level": 2,
+  "taskA": "sten",
+  "taskB": "klodser",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Sortér tingene, og fortæl, hvor de ligger.",
+  "childNote": "Du bestemmer selv, hvor de skal ligge.",
+  "teacherNote": "Læg en blandet bunke frem og to tomme bakker. I A er det fem sten og seks kogler, i B fem klodser og seks skeer. Tag et eller to børn ad gangen. Spørg til sidst: »Hvor ligger de henne? Hvad er der ved siden af?«",
+  "ui": {
+   "observeLine": "Del {part}: sortere og fortælle. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet sorterer",
+   "tpObsPart": "Sortere og fortælle"
+  },
+  "points": [
+   {
+    "id": "grupper",
+    "name": "Sorterer i to grupper",
+    "kind": "content",
+    "label": "Sortering",
+    "notYet": {
+     "shows": "Barnet leger med tingene eller samler dem i én bunke.",
+     "example": "Alle koglerne bliver til en skov."
+    },
+    "nearly": {
+     "shows": "Barnet sorterer, når I er begyndt sammen.",
+     "example": "»Skal den her også derover?«"
+    },
+    "secure": {
+     "shows": "Barnet deler alle tingene i to grupper og siger hvorfor.",
+     "example": "»De her er hårde, og de her stikker.«"
+    },
+    "next": {
+     "notYet": "Læg to hulahopringe på gulvet, én til hver slags: lektion 6, »Sortér, og tæl hver slags«.",
+     "nearly": "Lad barnet vise en ven, hvor den næste skal hen.",
+     "secure": "Bed barnet sortere de samme ting på en helt ny måde."
+    }
+   },
+   {
+    "id": "sted",
+    "name": "Fortæller, hvor tingene er",
+    "kind": "conventions",
+    "label": "Sted",
+    "notYet": {
+     "shows": "Barnet peger.",
+     "example": "»Der!«"
+    },
+    "nearly": {
+     "shows": "Barnet bruger et enkelt ord for stedet.",
+     "example": "»I den.«"
+    },
+    "secure": {
+     "shows": "Barnet fortæller det, så man kan finde stedet uden at se fingeren.",
+     "example": "»De ligger i bakken ved siden af vinduet.«"
+    },
+    "next": {
+     "notYet": "Lad bamsen gemme sig, og find den sammen: lektion 1, »Hvor er bamsen? På, under, øverst og nederst«.",
+     "nearly": "Lad barnet give dig en ordre om, hvor bamsen skal sidde, og gør præcis det, det siger.",
+     "secure": "Barnet styrer en ven gennem rummet: lektion 2, »Venstre og højre, inden i og uden for«."
+    }
+   }
+  ]
+ },
+ "dak-mat-antal-0-10": {
+  "type": "K-011",
+  "level": 2,
+  "taskA": "syv",
+  "taskB": "otte",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Tag præcis så mange, som jeg siger.",
+  "childNote": "Tæl højt, så jeg kan høre det.",
+  "teacherNote": "Der er mindst femten kogler (A) eller klodser (B) i kurven og en tom tallerken ved siden af. Sig antallet én gang, og én gang til, hvis barnet beder om det. Spørg bagefter: »Hvor mange er der nu?« Tæl ikke selv med. Børnene behøver ikke at kende skrevne tal endnu. Derfor vælger de mellem rammer med prikker, og det er helt i orden at tælle prikkerne.",
+  "ui": {
+   "observeLine": "Del {part}: tage det rigtige antal. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet tæller op",
+   "tpObsPart": "Tage det rigtige antal"
+  },
+  "points": [
+   {
+    "id": "en-til-en",
+    "name": "Siger ét talord for hver ting",
+    "kind": "content",
+    "label": "Tælle",
+    "notYet": {
+     "shows": "Ordene og hænderne følges ikke ad.",
+     "example": "Barnet siger »fire«, og der ligger to."
+    },
+    "nearly": {
+     "shows": "Det passer i begyndelsen, men til sidst ryger der to med på én gang.",
+     "example": "Den femte og den sjette falder ned sammen."
+    },
+    "secure": {
+     "shows": "Hver ting får ét ord, og barnet stopper det rigtige sted.",
+     "example": "»… fem, seks, syv. Færdig!«"
+    },
+    "next": {
+     "notYet": "Dæk bord til dukkerne, én tallerken ad gangen: lektion 2, »En til hver: er der nok?«.",
+     "nearly": "Flyt koglen i samme øjeblik, som ordet bliver sagt: lektion 6, »Tag fem! Tæl den rigtige mængde op«.",
+     "secure": "Barnet bestiller et antal hos dig og kontrollerer, om du har talt rigtigt."
+    }
+   },
+   {
+    "id": "hvor-mange",
+    "name": "Ved, hvor mange der er, når det har talt",
+    "kind": "conventions",
+    "label": "Antal",
+    "notYet": {
+     "shows": "Barnet begynder forfra, når du spørger.",
+     "example": "»Hvor mange?« »En, to, tre …«"
+    },
+    "nearly": {
+     "shows": "Barnet siger det rigtige antal, men er i tvivl.",
+     "example": "»Syv? Tror jeg.«"
+    },
+    "secure": {
+     "shows": "Barnet svarer med det samme.",
+     "example": "»Syv. Det har jeg jo talt.«"
+    },
+    "next": {
+     "notYet": "Kør hånden rundt om dem alle, og sig antallet en gang til: lektion 3, »Tæl, og find tallet«.",
+     "nearly": "Flyt rundt på koglerne, og spørg igen: lektion 7, »Er der stadig lige mange?«.",
+     "secure": "Tag to væk, mens barnet ser på det, og spørg, hvor mange der er tilbage."
+    }
+   }
+  ]
+ },
+ "dak-mat-flere-faerre": {
+  "type": "K-641",
+  "level": 2,
+  "taskA": "bamser",
+  "taskB": "dukker",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Find ud af, om der er nok til alle.",
+  "childNote": "Du må flytte tingene, som du vil.",
+  "teacherNote": "I A sidder seks bamser på række, og der er fem krus i en bunke. I B er det syv dukker og seks skeer. Sig ikke, hvor mange der er. Spørg til sidst: »Hvor mange mangler der?« Børnene behøver ikke at kende skrevne tal endnu. Derfor vælger de mellem rammer med prikker, og det er helt i orden at tælle prikkerne.",
+  "ui": {
+   "observeLine": "Del {part}: er der nok til alle?. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet sammenligner",
+   "tpObsPart": "Er der nok til alle?"
+  },
+  "points": [
+   {
+    "id": "par",
+    "name": "Finder ud af det ved at lave par eller tælle",
+    "kind": "content",
+    "label": "Sammenligne",
+    "notYet": {
+     "shows": "Barnet gætter uden at flytte noget.",
+     "example": "»Ja, der er nok!«"
+    },
+    "nearly": {
+     "shows": "Barnet deler nogle ud og svarer, før det er færdigt.",
+     "example": "Fire bamser har fået: »Der er nok.«"
+    },
+    "secure": {
+     "shows": "Barnet giver én til hver eller tæller begge grupper.",
+     "example": "»Ham her fik ikke noget.«"
+    },
+    "next": {
+     "notYet": "Læg en snor fra hver bamse til dens krus: lektion 1, »Lav par: er der nok til alle?«.",
+     "nearly": "Bed barnet vise dig, hvem der allerede har fået.",
+     "secure": "Barnet finder selv på en opgave til dig."
+    }
+   },
+   {
+    "id": "ord",
+    "name": "Bruger ordene flere og færre",
+    "kind": "conventions",
+    "label": "Ord",
+    "notYet": {
+     "shows": "Barnet siger »mange« om det hele.",
+     "example": "»Der er mange krus.«"
+    },
+    "nearly": {
+     "shows": "Barnet peger rigtigt, men bytter om på ordene.",
+     "example": "Det peger på bamserne: »Dem er der færrest af.«"
+    },
+    "secure": {
+     "shows": "Barnet bruger ordene rigtigt.",
+     "example": "»Der er flest bamser. Der mangler et krus.«"
+    },
+    "next": {
+     "notYet": "Byg to tårne, og sig, hvor der er flest klodser: lektion 2, »Hvor er der flest? Hvor er der færrest?«.",
+     "nearly": "Byt om på grupperne, og spørg om det samme igen.",
+     "secure": "Hvad skal der til, for at der er lige mange? Lektion 4, »En mere, en færre«."
+    }
+   }
+  ]
+ },
+ "dak-mat-former-byggeri": {
+  "type": "K-153",
+  "level": 2,
+  "taskA": "hus",
+  "taskB": "bro",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Byg noget, der ligner det, jeg har bygget.",
+  "childNote": "Du må gå rundt om det og prøve mange gange.",
+  "teacherNote": "Byg på forhånd et hus (A) eller en bro (B) af syv klodser. Mindst én af dem er lang og ligger på tværs. Giv barnet de samme klodser og tre ekstra. Det, du har bygget, bliver stående. Spørg: »Hvilke former har klodserne?« Børnene behøver ikke at kende skrevne tal endnu. Derfor vælger de mellem rammer med prikker, og det er helt i orden at tælle prikkerne.",
+  "ui": {
+   "observeLine": "Del {part}: byg efter et forbillede. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet bygger",
+   "tpObsPart": "Byg efter et forbillede"
+  },
+  "points": [
+   {
+    "id": "bygge",
+    "name": "Bygger det, det ser",
+    "kind": "content",
+    "label": "Bygge",
+    "notYet": {
+     "shows": "Barnet bygger noget, det selv finder på.",
+     "example": "Alle klodserne bliver til et tårn."
+    },
+    "nearly": {
+     "shows": "Det meste passer, men en klods sidder et andet sted.",
+     "example": "Taget er på, men døren mangler."
+    },
+    "secure": {
+     "shows": "Bygningen ligner, og barnet kontrollerer selv.",
+     "example": "»Der skal være to ved siden af hinanden.«"
+    },
+    "next": {
+     "notYet": "Byg på samme tid, en klods ad gangen: lektion 7, »Byg efter billedet«.",
+     "nearly": "Se på de to bygninger oppefra og ned, og find sammen det sted, der er anderledes.",
+     "secure": "Barnet fortæller en ven, hvordan bygningen skal se ud."
+    }
+   },
+   {
+    "id": "navne",
+    "name": "Sætter ord på formerne",
+    "kind": "conventions",
+    "label": "Former",
+    "notYet": {
+     "shows": "Barnet siger farven eller peger.",
+     "example": "»Den røde.«"
+    },
+    "nearly": {
+     "shows": "Barnet kender en eller to former.",
+     "example": "»Det er en firkant … og sådan en lang en.«"
+    },
+    "secure": {
+     "shows": "Barnet nævner flere former eller siger, hvad klodserne kan.",
+     "example": "»Den her er rund for enden, så den kan trille.«"
+    },
+    "next": {
+     "notYet": "Find én ting af hver slags i lokalet: lektion 5, »Kasse, kugle og dåse: hvad kan rulle?«.",
+     "nearly": "Hvilken form laver klodsen i malingen? Lektion 6, »Stempl med klodser: hvilken form kommer der?«.",
+     "secure": "Spørg, hvilke af klodserne der kan trille, og hvorfor."
+    }
+   }
+  ]
+ },
+ "dak-mat-moenstre": {
+  "type": "K-154",
+  "level": 2,
+  "taskA": "kogler",
+  "taskB": "klodser",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Læg et mønster, og fortæl om det.",
+  "childNote": "Mønstret må se ud, præcis som du vil have det.",
+  "teacherNote": "I A har barnet kogler og sten, i B klodser og skeer, mindst otte af hver slags. Spørg, når mønstret er lagt: »Hvad kommer nu? Hvordan ved du det?« Kan barnet ikke komme i gang, så læg de to første, og skriv ned, at du hjalp.",
+  "ui": {
+   "observeLine": "Del {part}: mit eget mønster. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet lægger mønster",
+   "tpObsPart": "Mit eget mønster"
+  },
+  "points": [
+   {
+    "id": "gentager",
+    "name": "Lægger noget, der gentager sig",
+    "kind": "content",
+    "label": "Mønster",
+    "notYet": {
+     "shows": "Tingene ligger på række, men intet kommer igen.",
+     "example": "Kogle, kogle, sten, sten, sten, kogle."
+    },
+    "nearly": {
+     "shows": "Det gentager sig to gange og går så i stykker.",
+     "example": "Kogle, sten, kogle, sten, sten."
+    },
+    "secure": {
+     "shows": "Den samme del kommer mindst tre gange.",
+     "example": "Kogle, sten, sten, kogle, sten, sten, kogle, sten, sten."
+    },
+    "next": {
+     "notYet": "Syng mønstret, og læg det sammen: lektion 5, »Kogle, blad, kogle, blad: læg dit eget mønster«.",
+     "nearly": "Find stedet, hvor det går i stykker: lektion 2, »Gør mønstret færdigt«.",
+     "secure": "Barnet lægger et mønster, der bliver større: lektion 4, »Mønstre, der vokser«."
+    }
+   },
+   {
+    "id": "regel",
+    "name": "Fortæller, hvordan det går videre",
+    "kind": "conventions",
+    "label": "Regel",
+    "notYet": {
+     "shows": "Barnet fortæller om tingene.",
+     "example": "»Den kogle er sej.«"
+    },
+    "nearly": {
+     "shows": "Barnet lægger den næste rigtigt, men kan ikke sige hvorfor.",
+     "example": "»Det skal bare være en sten.«"
+    },
+    "secure": {
+     "shows": "Barnet siger, hvad der gentager sig.",
+     "example": "»Altid to sten og så en kogle.«"
+    },
+    "next": {
+     "notYet": "Peg, og sig rækken højt fra begyndelsen: lektion 1, »Hvad kommer nu?«.",
+     "nearly": "Spørg, hvor det begynder forfra.",
+     "secure": "Barnet laver det samme mønster med klap og tramp."
+    }
+   }
+  ]
+ },
+ "dak-mat-tallene-skrives": {
+  "type": "K-249",
+  "level": 2,
+  "taskA": "to-tre",
+  "taskB": "et-fire",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Tegn det tal i sandet, som jeg siger.",
+  "childNote": "Sandet kan altid glattes ud igen.",
+  "teacherNote": "Hav et fladt fad med et tyndt lag sand. Sig ét tal, vent, og vis talkortet, hvis barnet har brug for det. Skriv ned, at det fik kortet. Bed bagefter barnet tælle højt til ti og ned igen.",
+  "ui": {
+   "observeLine": "Del {part}: tal i sandet. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet tegner tal",
+   "tpObsPart": "Tal i sandet"
+  },
+  "points": [
+   {
+    "id": "tal",
+    "name": "Tegner tallene",
+    "kind": "content",
+    "label": "Tal",
+    "notYet": {
+     "shows": "Der kommer streger eller en form.",
+     "example": "Barnet tegner en cirkel og siger »tre«."
+    },
+    "nearly": {
+     "shows": "Man kan se, hvilket tal det er. Det må gerne være spejlvendt eller tegnet efter kortet.",
+     "example": "Tretallet vender den anden vej."
+    },
+    "secure": {
+     "shows": "Barnet tegner begge tal, som det husker dem.",
+     "example": "»Først en bue og så en streg hen.«"
+    },
+    "next": {
+     "notYet": "Tegn tallet stort i luften først og så i sandet: lektion 2, »Skriv tallene fra 0 til 4«.",
+     "nearly": "Vis, hvor fingeren skal begynde. Spejlvendte tal er helt almindelige i denne alder.",
+     "secure": "Barnet laver talkort til hylder og kasser i lokalet."
+    }
+   },
+   {
+    "id": "raekke",
+    "name": "Tæller til ti og ned igen",
+    "kind": "conventions",
+    "label": "Talrække",
+    "notYet": {
+     "shows": "Nogle af talordene kommer, men ikke i rækkefølge.",
+     "example": "»En, to, fem, ti!«"
+    },
+    "nearly": {
+     "shows": "Det går godt opad, men ned skal der hjælp til.",
+     "example": "»Ti, ni … hvad kom så?«"
+    },
+    "secure": {
+     "shows": "Barnet tæller begge veje.",
+     "example": "»… tre, to, en, start!«"
+    },
+    "next": {
+     "notYet": "Gå på talkort på gulvet, og sig dem højt: lektion 4, »Hvilket tal mangler? Talrækken til 10«.",
+     "nearly": "Send en raket af sted hver dag: lektion 7, »Tæl ned fra 10«.",
+     "secure": "Barnet tæller ned fra et tal, du siger."
+    }
+   }
+  ]
+ },
+ "dak-mat-talvenner-gemmeleg": {
+  "type": "K-456",
+  "level": 2,
+  "taskA": "seks",
+  "taskB": "syv",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Leg gemmeleg med stenene sammen med mig.",
+  "childNote": "Nogle gange ved du svaret, og nogle gange ved jeg det.",
+  "teacherNote": "Hav seks (A) eller syv (B) ens sten og et bæger, man ikke kan se igennem. De to første gange gemmer barnet, og du gætter én gang rigtigt og én gang forkert, så barnet kan rette dig. De to næste gange gemmer du. Spørg til sidst: »Hvordan kan vi ellers dele dem?«",
+  "ui": {
+   "observeLine": "Del {part}: gemmeleg med sten. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når I leger gemmeleg",
+   "tpObsPart": "Gemmeleg med sten"
+  },
+  "points": [
+   {
+    "id": "gemt",
+    "name": "Ved, hvor mange der er gemt",
+    "kind": "content",
+    "label": "Gemt",
+    "notYet": {
+     "shows": "Barnet vil løfte bægeret og tælle.",
+     "example": "»Det ved jeg ikke. Vi kigger.«"
+    },
+    "nearly": {
+     "shows": "Barnet ved det, når der kun er gemt en eller to.",
+     "example": "»En! Men den anden ved jeg ikke.«"
+    },
+    "secure": {
+     "shows": "Barnet finder ud af det ved at se på de sten, der ligger fremme.",
+     "example": "»Jeg kan se fire, så er der to under.«"
+    },
+    "next": {
+     "notYet": "Begynd med kun fire sten: lektion 2, »Hvor mange gemmer sig i hånden?«.",
+     "nearly": "Tæl videre på fingrene fra dem, I kan se.",
+     "secure": "Leg det samme med ti ting: lektion 4, »Ti ting på bordet: hvor mange er skjult?«."
+    }
+   },
+   {
+    "id": "maader",
+    "name": "Finder flere måder at dele på",
+    "kind": "conventions",
+    "label": "Måder",
+    "notYet": {
+     "shows": "Barnet gemmer lige mange hver gang.",
+     "example": "Altid én sten under bægeret."
+    },
+    "nearly": {
+     "shows": "Barnet gemmer forskelligt de to gange.",
+     "example": "Først én, så to."
+    },
+    "secure": {
+     "shows": "Barnet finder en måde mere og ser, at der stadig er lige mange i alt.",
+     "example": "»Der er altid seks, også når jeg bytter.«"
+    },
+    "next": {
+     "notYet": "Kast knapper med to farver: lektion 1, »Del et antal på mange måder«.",
+     "nearly": "Fyld et hus ud, én etage ad gangen: lektion 3, »Talhuse: hvem bor sammen?«.",
+     "secure": "Spørg: »Hvordan ved du, at du har fundet dem alle?«"
+    }
+   }
+  ]
+ },
+ "dak-mat-laeg-til-tag-vaek": {
+  "type": "K-639",
+  "level": 2,
+  "taskA": "seks",
+  "taskB": "otte",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Del, så de får lige mange.",
+  "childNote": "Fortæl, hvad du gør.",
+  "teacherNote": "I A er der to bamser og seks kogler, i B to dukker og otte klodser. Spørg, når der er delt: »Hvordan kan du se, at de har fået lige mange?« Tag så én fra den ene, og spørg, om det stadig er delt lige.",
+  "ui": {
+   "observeLine": "Del {part}: dele lige. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet deler",
+   "tpObsPart": "Dele lige"
+  },
+  "points": [
+   {
+    "id": "dele",
+    "name": "Deler alt, så der er lige mange",
+    "kind": "content",
+    "label": "Dele",
+    "notYet": {
+     "shows": "Den ene får mange flere.",
+     "example": "Den bamse, barnet bedst kan lide, får fem."
+    },
+    "nearly": {
+     "shows": "Det bliver lige, når du minder om, hvis tur det er.",
+     "example": "Barnet giver to og to og stopper så op."
+    },
+    "secure": {
+     "shows": "Barnet deler det hele lige på egen hånd.",
+     "example": "»En til dig, og en til dig …«"
+    },
+    "next": {
+     "notYet": "Del frugt på to tallerkener, når I spiser: lektion 4, »En til dig, en til mig: del lige«.",
+     "nearly": "Bliver der noget til overs, så find sammen ud af, hvad der skal ske med det.",
+     "secure": "Del det samme antal mellem tre."
+    }
+   },
+   {
+    "id": "forklare",
+    "name": "Forklarer, hvordan man kan se det",
+    "kind": "conventions",
+    "label": "Forklare",
+    "notYet": {
+     "shows": "Barnet siger, at det bare er sådan.",
+     "example": "»Fordi det er rigtigt.«"
+    },
+    "nearly": {
+     "shows": "Barnet tæller den ene bunke og regner med, at den anden er lige sådan.",
+     "example": "»Her er der tre. Også der.«"
+    },
+    "secure": {
+     "shows": "Barnet tæller begge eller lægger dem over for hinanden.",
+     "example": "»Se, alle koglerne har en ven.«"
+    },
+    "next": {
+     "notYet": "Tæl begge bunker højt: lektion 1, »To grupper bliver til én«.",
+     "nearly": "Lad barnet tegne, hvad det gjorde: lektion 6, »Vis og fortæl, hvordan du fandt ud af det«.",
+     "secure": "Spørg, om man kan dele fem kogler lige mellem to."
+    }
+   }
+  ]
+ },
+ "dak-mat-tallene-11-20": {
+  "type": "K-020",
+  "level": 2,
+  "taskA": "elleve",
+  "taskB": "tolv",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Tæl videre, og find kortene imens.",
+  "childNote": "Kortene ligger hulter til bulter på gulvet.",
+  "teacherNote": "Talkortene fra 11 til 20 ligger spredt på gulvet. Barnet tæller videre fra det tal, opgaven siger, og lægger kortene på række. Ti kort er mange: Det er nok at se fem. Finder barnet ikke et kort, må det gerne tælle videre uden.",
+  "ui": {
+   "observeLine": "Del {part}: tælle videre over ti. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet tæller videre",
+   "tpObsPart": "Tælle videre over ti"
+  },
+  "points": [
+   {
+    "id": "videre",
+    "name": "Tæller videre fra et tal",
+    "kind": "content",
+    "label": "Tælle videre",
+    "notYet": {
+     "shows": "Barnet begynder ved en og stopper ved ti.",
+     "example": "»… ni, ti. Ikke flere.«"
+    },
+    "nearly": {
+     "shows": "Et af tallene bliver sprunget over.",
+     "example": "»Tretten, femten, seksten.«"
+    },
+    "secure": {
+     "shows": "Barnet tæller helt til tyve.",
+     "example": "»… atten, nitten, tyve!«"
+    },
+    "next": {
+     "notYet": "Tæl trapper eller pinde hver dag, lidt længere hver gang: lektion 1, »Elleve, tolv, tretten: tæl til 20«.",
+     "nearly": "Hop på en talslange, og stop ved det svære sted: lektion 5, »Hvilket tal mangler? Talrækken til 20«.",
+     "secure": "Barnet tæller ned fra tyve."
+    }
+   },
+   {
+    "id": "kort",
+    "name": "Finder det kort, der passer til ordet",
+    "kind": "conventions",
+    "label": "Talkort",
+    "notYet": {
+     "shows": "Barnet tager et tilfældigt kort.",
+     "example": "Det siger »tolv« og tager 20."
+    },
+    "nearly": {
+     "shows": "Barnet finder kortet, når det må lede længe eller se på en talrække.",
+     "example": "Det sammenligner 13 og 15."
+    },
+    "secure": {
+     "shows": "Barnet finder de rigtige kort.",
+     "example": "»Der er et sekstal til sidst, så det er seksten.«"
+    },
+    "next": {
+     "notYet": "Læg et bundt på ti pinde og de løse ved siden af kortet: lektion 2, »Ti og nogle til«.",
+     "nearly": "Lav en let tegning sammen: lektion 6, »Prik til prik op til 20«.",
+     "secure": "Barnet trækker et kort og viser tallet med pinde."
+    }
+   }
+  ]
+ },
+ "dak-mat-maal": {
+  "type": "K-180",
+  "level": 2,
+  "taskA": "taeppe",
+  "taskB": "baenk",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Gæt først, og mål bagefter.",
+  "childNote": "Dit gæt behøver ikke at passe.",
+  "teacherNote": "I A måler barnet et tæppe med sine fødder, i B en bænk med sine hænder. Skriv gættet på en seddel, før I måler. Et barn, der ikke kan måle med fødderne, bruger hænderne i A også.",
+  "ui": {
+   "observeLine": "Del {part}: måle med kroppen. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når barnet måler",
+   "tpObsPart": "Måle med kroppen"
+  },
+  "points": [
+   {
+    "id": "maale",
+    "name": "Måler fra ende til anden uden huller",
+    "kind": "content",
+    "label": "Måle",
+    "notYet": {
+     "shows": "Barnet går hen over tæppet med almindelige skridt.",
+     "example": "»Tre!«"
+    },
+    "nearly": {
+     "shows": "Det er omhyggeligt i begyndelsen og går for hurtigt til sidst.",
+     "example": "De to sidste fødder rører ikke hinanden."
+    },
+    "secure": {
+     "shows": "Hælen rører tæerne hver gang, hele vejen.",
+     "example": "»En mere, og så er der ikke mere tæppe.«"
+    },
+    "next": {
+     "notYet": "Læg fødder af papir på række på gulvet: lektion 1, »Hvor mange fødder langt er tæppet?«.",
+     "nearly": "Led efter hullerne sammen: lektion 2, »Mål rigtigt: klodserne skal ligge tæt«.",
+     "secure": "Barnet måler det samme tæppe med en voksens sko og fortæller, hvorfor det blev et andet tal."
+    }
+   },
+   {
+    "id": "gaet",
+    "name": "Sammenligner med sit gæt",
+    "kind": "conventions",
+    "label": "Gæt",
+    "notYet": {
+     "shows": "Barnet glemmer gættet eller laver det om.",
+     "example": "»Jeg sagde ti!«"
+    },
+    "nearly": {
+     "shows": "Barnet siger, hvad det blev, men ser ikke på gættet.",
+     "example": "»Det blev ni.«"
+    },
+    "secure": {
+     "shows": "Barnet siger, om det blev flere eller færre.",
+     "example": "»Jeg troede seks, og det blev ni. Det var længere.«"
+    },
+    "next": {
+     "notYet": "Skriv gættet sammen, før nogen begynder at måle.",
+     "nearly": "Gæt, og mål med vand: lektion 5, »Hvor er der plads til mest vand?«.",
+     "secure": "Barnet gætter, hvor mange fødder lang gangen er, og siger, hvordan det tænkte."
+    }
+   }
+  ]
+ },
+ "dak-mat-dag-uge-data": {
+  "type": "K-321",
+  "level": 2,
+  "taskA": "i-dag",
+  "taskB": "i-gaar",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Fortæl om ugens dage.",
+  "childNote": "Du må gerne bruge ugetavlen.",
+  "teacherNote": "Gør det ved ugetavlen, når dagen er skiftet. A spørger om i dag, B om i går. Spørg også, hvad I plejer at lave på en bestemt dag i skolen.",
+  "ui": {
+   "observeLine": "Del {part}: ugens dage. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det hører du efter, når barnet fortæller om ugen",
+   "tpObsPart": "Ugens dage"
+  },
+  "points": [
+   {
+    "id": "orden",
+    "name": "Siger dagene i rækkefølge",
+    "kind": "content",
+    "label": "Rækkefølge",
+    "notYet": {
+     "shows": "Barnet kender en eller to dage.",
+     "example": "»Mandag og … lørdag!«"
+    },
+    "nearly": {
+     "shows": "Rækkefølgen kommer med en sang eller tavlen som hjælp.",
+     "example": "Onsdag mangler, men barnet finder den på tavlen."
+    },
+    "secure": {
+     "shows": "Barnet siger de syv dage fra en hvilken som helst dag.",
+     "example": "»Torsdag, fredag, lørdag, søndag og så mandag igen.«"
+    },
+    "next": {
+     "notYet": "Hop gennem ugen hver morgen: lektion 2, »Ugens syv dage«.",
+     "nearly": "Dæk én dag til på tavlen, og lad barnet finde ud af, hvilken der mangler.",
+     "secure": "Barnet skifter dagen på tavlen i en uge og fortæller det til de andre."
+    }
+   },
+   {
+    "id": "tid",
+    "name": "Bruger ordene i går, i dag og i morgen",
+    "kind": "conventions",
+    "label": "Tid",
+    "notYet": {
+     "shows": "Ordene bytter plads.",
+     "example": "»I går skal vi i hallen.«"
+    },
+    "nearly": {
+     "shows": "I dag er let, men de to andre bliver af og til blandet sammen.",
+     "example": "»I morgen var der gymnastik. Nej, i går.«"
+    },
+    "secure": {
+     "shows": "Barnet fortæller, hvad der skete i går, og hvad der skal ske i morgen.",
+     "example": "»I går regnede det, og i morgen skal vi i skoven.«"
+    },
+    "next": {
+     "notYet": "Flyt mærket på kalenderen sammen: lektion 3, »Hvor mange gange skal vi sove?«.",
+     "nearly": "Fortæl hver morgen én ting fra i går og én, der skal ske i morgen.",
+     "secure": "Spørg, hvilken dag det er i overmorgen."
+    }
+   }
+  ]
+ },
+ "dak-mat-spil-butik": {
+  "type": "K-160",
+  "level": 2,
+  "taskA": "bane-a",
+  "taskB": "bane-b",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Spil et lille spil med mig.",
+  "childNote": "Man ved aldrig, hvordan et spil ender, og sådan skal det være.",
+  "teacherNote": "Tegn en bane med 20 felter. Sæt et kryds på felt 6 og 13 i A og på felt 8 og 15 i B. Lander man på et kryds, går man to felter tilbage. Spil to eller tre runder. Skriv kun ned, hvordan barnet flytter og læser terningen, ikke hvem der vinder, eller hvem der bliver ked af det.",
+  "ui": {
+   "observeLine": "Del {part}: et brætspil. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter).",
+   "obsScoreTitle": "Det ser du efter, når I spiller",
+   "tpObsPart": "Et brætspil"
+  },
+  "points": [
+   {
+    "id": "flytte",
+    "name": "Flytter ét felt for hvert tal",
+    "kind": "content",
+    "label": "Flytte",
+    "notYet": {
+     "shows": "Brikken glider hen, hvor det passer.",
+     "example": "Terningen viser tre, og brikken går i mål."
+    },
+    "nearly": {
+     "shows": "Barnet tæller det felt med, som brikken står på.",
+     "example": "Det siger »en«, før brikken har flyttet sig."
+    },
+    "secure": {
+     "shows": "Hvert felt får ét tal, og brikken stopper rigtigt.",
+     "example": "»En, to, tre, fire. Her.«"
+    },
+    "next": {
+     "notYet": "Leg spillet ude, hvor barnet selv er brikken: lektion 1, »Brætspil: frem og tilbage«.",
+     "nearly": "Tag det første hop sammen, og sig først »en«, når I er landet.",
+     "secure": "Barnet finder på en ny regel til banen."
+    }
+   },
+   {
+    "id": "terning",
+    "name": "Læser terningen",
+    "kind": "conventions",
+    "label": "Terning",
+    "notYet": {
+     "shows": "Barnet tæller prikkerne og får ikke det samme hver gang.",
+     "example": "Fire bliver nogle gange til fem."
+    },
+    "nearly": {
+     "shows": "Barnet kender de små med det samme og tæller de store.",
+     "example": "»To! … fire, fem, seks.«"
+    },
+    "secure": {
+     "shows": "Barnet kan se det uden at tælle.",
+     "example": "»Femmer!«"
+    },
+    "next": {
+     "notYet": "Slå med en stor terning, og råb tallet: lektion 3, »Terning og streger: hvilket tal kom flest gange?«.",
+     "nearly": "Led kun efter femmere og seksere en gang.",
+     "secure": "Spil med to terninger."
+    }
+   }
+  ]
  }
 }

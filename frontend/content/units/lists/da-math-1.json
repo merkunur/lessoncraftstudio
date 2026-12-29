@@ -365,7 +365,7 @@
       "G1-287",
       "G1-296"
      ],
-     "title": "Det dobbelte: 6 + 6 og 7 + 7",
+     "title": "Det dobbelte: lige så mange en gang til",
      "line": "MAT.3.K2 MAT.3.O2"
     },
     {
@@ -373,7 +373,7 @@
      "types": [
       "G1-449"
      ],
-     "title": "Næsten det dobbelte: 6 + 7",
+     "title": "Næsten det dobbelte",
      "line": "MAT.3.K2 MAT.3.O2 MAT.3.K1"
     },
     {
@@ -484,7 +484,7 @@
     {
      "point": "1:true-false-equations",
      "types": [
-      "G1-453"
+      "G1-443"
      ],
      "title": "Lighedstegnet: er der lige meget på begge sider?",
      "line": "MAT.3.K2 MAT.3.K1"
@@ -652,6 +652,129 @@
    ]
   },
   {
+   "id": "da1-mat-tal-til-100",
+   "slug": "tallene-til-100-1-klasse",
+   "title": "Tallene til 100: tiere og enere",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Tallene til 100 i 1. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne tæller til 100, bundter i tiere og enere, tæller i spring og finder det største af to tal.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-632"
+     ],
+     "title": "Tæl videre til 100",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:hundreds-chart",
+     "types": [
+      "G1-129",
+      "K-633"
+     ],
+     "title": "Hundredtavlen",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "id": "tael-i-tiere-10-20-30",
+     "types": [
+      "G1-563"
+     ],
+     "title": "Tæl i tiere: 10, 20, 30",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "id": "tiere-og-enere",
+     "types": [
+      "G1-120",
+      "G1-121"
+     ],
+     "title": "Tiere og enere",
+     "line": "MAT.3.K2 MAT.3.K1"
+    },
+    {
+     "point": "1:one-ten-more-less",
+     "types": [
+      "G1-131",
+      "G1-132"
+     ],
+     "title": "1 mere, 10 mere",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:skip-counting",
+     "types": [
+      "G1-123",
+      "G1-125"
+     ],
+     "title": "Tæl i spring på 10 og 2",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "id": "hvilket-tal-er-stoerst",
+     "types": [
+      "G1-137",
+      "G1-135"
+     ],
+     "title": "Hvilket tal er størst?",
+     "line": "MAT.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da1-mat-talnavne",
+   "slug": "danske-talord-halvtreds-tres-1-klasse",
+   "title": "Tallenes navne: halvtreds, tres og halvfjerds",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Danske talord til 100 i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger om de danske tal, der er svære at høre: halvtreds, tres, halvfjerds, firs og halvfems, og enere, der siges først.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:danish-tens-names",
+     "title": "Halvtreds, tres, halvfjerds, firs, halvfems",
+     "line": "MAT.3.K2 MAT.3.K1",
+     "types": [
+      "G1-182"
+     ]
+    },
+    {
+     "point": "1:number-words",
+     "id": "hele-tiere-med-ord",
+     "types": [
+      "G1-224"
+     ],
+     "title": "Hele tiere med ord",
+     "line": "MAT.3.K2"
+    },
+    {
+     "point": "1:danish-ones-first",
+     "title": "Enerne først: syvogtredive er 37",
+     "line": "MAT.3.K2 MAT.3.K1",
+     "types": [
+      "G1-181"
+     ]
+    },
+    {
+     "point": "1:number-words",
+     "id": "tal-og-talord-til-50",
+     "types": [
+      "G1-226",
+      "G1-225"
+     ],
+     "title": "Tal og talord til 50",
+     "line": "MAT.3.K2"
+    }
+   ]
+  },
+  {
    "id": "da1-mat-laengde-vaegt",
    "slug": "laengde-og-vaegt-1-klasse",
    "title": "Længde og vægt: gæt først, mål bagefter",
@@ -750,125 +873,6 @@
      ],
      "title": "I butikken: betal, og få penge tilbage",
      "line": "MAT.3.K1 MAT.3.K2 MAT.3.O2"
-    }
-   ]
-  },
-  {
-   "id": "da1-mat-tal-til-100",
-   "slug": "tallene-til-100-1-klasse",
-   "title": "Tallene til 100: tiere og enere",
-   "grade": "1",
-   "subject": "math",
-   "metaTitle": "Tallene til 100 i 1. klasse | Undervisningsforløb matematik",
-   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne tæller til 100, bundter i tiere og enere, tæller i spring og finder det største af to tal.",
-   "weeks": 2,
-   "points": [
-    {
-     "point": "K:count-forward-missing",
-     "types": [
-      "K-632"
-     ],
-     "title": "Tæl videre til 100",
-     "line": "MAT.3.K2"
-    },
-    {
-     "point": "1:hundreds-chart",
-     "types": [
-      "G1-129",
-      "K-633"
-     ],
-     "title": "Hundredtavlen",
-     "line": "MAT.3.K2"
-    },
-    {
-     "point": "1:tens-and-ones",
-     "id": "tael-i-tiere-10-20-30",
-     "types": [
-      "G1-563"
-     ],
-     "title": "Tæl i tiere: 10, 20, 30",
-     "line": "MAT.3.K2"
-    },
-    {
-     "point": "1:tens-and-ones",
-     "id": "tiere-og-enere",
-     "types": [
-      "G1-120",
-      "G1-121"
-     ],
-     "title": "Tiere og enere",
-     "line": "MAT.3.K2 MAT.3.K1"
-    },
-    {
-     "point": "1:one-ten-more-less",
-     "types": [
-      "G1-131",
-      "G1-132"
-     ],
-     "title": "1 mere, 10 mere",
-     "line": "MAT.3.K2"
-    },
-    {
-     "point": "1:skip-counting",
-     "types": [
-      "G1-123",
-      "G1-125"
-     ],
-     "title": "Tæl i spring på 10 og 2",
-     "line": "MAT.3.K2"
-    },
-    {
-     "point": "1:compare-order-two-digit",
-     "id": "hvilket-tal-er-stoerst",
-     "types": [
-      "G1-137",
-      "G1-135"
-     ],
-     "title": "Hvilket tal er størst?",
-     "line": "MAT.3.K2"
-    }
-   ]
-  },
-  {
-   "id": "da1-mat-talnavne",
-   "slug": "danske-talord-halvtreds-tres-1-klasse",
-   "title": "Tallenes navne: halvtreds, tres og halvfjerds",
-   "grade": "1",
-   "subject": "math",
-   "metaTitle": "Danske talord til 100 i 1. klasse | Forløb i matematik",
-   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger om de danske tal, der er svære at høre: halvtreds, tres, halvfjerds, firs og halvfems, og enere, der siges først.",
-   "weeks": 2,
-   "points": [
-    {
-     "point": "1:danish-tens-names",
-     "needs": "da-math-1",
-     "title": "Halvtreds, tres, halvfjerds, firs, halvfems",
-     "line": "MAT.3.K2 MAT.3.K1"
-    },
-    {
-     "point": "1:number-words",
-     "id": "hele-tiere-med-ord",
-     "types": [
-      "G1-224"
-     ],
-     "title": "Hele tiere med ord",
-     "line": "MAT.3.K2"
-    },
-    {
-     "point": "1:danish-ones-first",
-     "needs": "da-math-2",
-     "title": "Enerne først: syvogtredive er 37",
-     "line": "MAT.3.K2 MAT.3.K1"
-    },
-    {
-     "point": "1:number-words",
-     "id": "tal-og-talord-til-50",
-     "types": [
-      "G1-226",
-      "G1-225"
-     ],
-     "title": "Tal og talord til 50",
-     "line": "MAT.3.K2"
     }
    ]
   },

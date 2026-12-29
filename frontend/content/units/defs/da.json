@@ -1499,6 +1499,937 @@
    "weeks": 1
   },
   {
+   "id": "dak-mat-hvor-er-den",
+   "slug": "hvor-er-den-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Hvor er den? Sted og størrelse",
+   "metaTitle": "Plads og størrelse i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene siger, hvor ting er, sammenligner stor og lille, lang og kort og ordner fra mindst til størst.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-064",
+      "K-066"
+     ],
+     "tool": null,
+     "activity": "parking-tower.place-by-relation.k-g-a-1",
+     "planDays": 1
+    },
+    {
+     "point": "K:position-words",
+     "id": "K:position-words#venstre-og-hoejre-inden-i-og",
+     "types": [
+      "K-065",
+      "K-067"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-032",
+      "K-035"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#lang-og-kort-og-find-alle",
+     "types": [
+      "K-037",
+      "K-040"
+     ],
+     "tool": null,
+     "activity": "choice-board.compare-length.k-md-2",
+     "planDays": 1
+    },
+    {
+     "point": "K:order-by-size",
+     "types": [
+      "K-033",
+      "K-034"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:classify-count-kinds",
+     "types": [
+      "K-013",
+      "K-060"
+     ],
+     "tool": null,
+     "activity": "choice-board.sort-count.k-md-b-3",
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "dak-mat-antal-0-10",
+   "slug": "antal-fra-0-til-10-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Hvor mange? Antal fra 0 til 10",
+   "metaTitle": "Antal og tælling i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene tæller hinanden, ting og hop, ser små antal uden at tælle og lærer, at nul er ingenting.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "P:how-many-are-we",
+     "types": [
+      "K-157"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:one-to-one",
+     "types": [
+      "K-012"
+     ],
+     "tool": "ten-frame",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-002",
+      "K-007"
+     ],
+     "tool": null,
+     "activity": "ten-frame.how-many.0-10.animals",
+     "planDays": 2
+    },
+    {
+     "point": "K:move-and-count",
+     "types": [
+      "K-088"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:subitize",
+     "types": [
+      "K-018",
+      "K-017"
+     ],
+     "tool": "number-talk-easel",
+     "activity": "choice-board.how-many-group.k-c-c-b-5",
+     "planDays": 1
+    },
+    {
+     "point": "K:count-out-n",
+     "types": [
+      "K-011",
+      "K-005"
+     ],
+     "tool": null,
+     "activity": "ten-frame.count-to-10.make-n.animals",
+     "planDays": 2
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:zero",
+     "types": [
+      "K-129"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "dak-mat-flere-faerre",
+   "slug": "flere-faerre-lige-mange-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Flere, færre eller lige mange",
+   "metaTitle": "Flere, færre og lige mange i 0. klasse | Forløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene laver par, sammenligner grupper, finder én mere og én færre og kommer med et godt gæt.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "flest-faerrest-dessert-s-h-k641",
+      "flest-faerrest-let-camping-k641",
+      "flest-faerrest-svaer-desserter-og-slik-k641-5",
+      "flest-faerrest-objekter-sh-k641-5"
+     ]
+    },
+    {
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#hvor-er-der-flest-hvor-er",
+     "types": [
+      "K-008",
+      "K-009"
+     ],
+     "tool": null,
+     "activity": "choice-board.which-more.k-c-c-6",
+     "planDays": 2
+    },
+    {
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#lige-mange-grupper-og-navne",
+     "types": [
+      "K-010",
+      "K-346"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ],
+     "tool": "ten-frame",
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "tael-billeder-dessert-s-h-k443",
+      "tael-billeder-let-camping-k443",
+      "tael-billeder-svaer-desserter-og-slik-k443-5",
+      "tael-billeder-objekter-sh-k443-5"
+     ]
+    },
+    {
+     "point": "K:find-the-change",
+     "types": [
+      "K-161"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:estimate",
+     "types": [
+      "K-029"
+     ],
+     "tool": "estimation-jar",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "dak-mat-former-byggeri",
+   "slug": "former-og-byggeri-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Former og byggeri",
+   "metaTitle": "Former i 0. klasse: Geometri | Undervisningsforløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger med cirkel, trekant, firkant og kvadrat, kasser, kugler og dåser, tangram og byggeri efter et billede.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:shape-naming",
+     "types": [
+      "K-368",
+      "K-265"
+     ],
+     "tool": "shape-stretcher",
+     "activity": "choice-board.shape-id.k-g-a-2",
+     "planDays": 2
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-371",
+      "K-070"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:count-sides",
+     "types": [
+      "K-075",
+      "K-076"
+     ],
+     "tool": null,
+     "activity": "choice-board.count-sides.k-g-b-4",
+     "planDays": 1
+    },
+    {
+     "point": "K:compose-shapes",
+     "types": [
+      "K-358",
+      "K-353"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "id": "2:solids-in-real-life#kasse-kugle-og-daase-hvad-kan",
+     "types": [
+      "K-644"
+     ],
+     "tool": null,
+     "activity": "choice-board.flat-solid.k-g-a-3",
+     "planDays": 1
+    },
+    {
+     "point": "K:faces-of-solids",
+     "types": [
+      "K-822"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:build-like-the-picture",
+     "types": [
+      "K-153"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:mirror-image",
+     "types": [
+      "K-063"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "dak-mat-moenstre",
+   "slug": "moenstre-og-pileveje-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Mønstre og pileveje",
+   "metaTitle": "Mønstre i 0. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene klapper, lægger og tegner mønstre, finder det, der gentager sig, og viser vej med pile.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-046",
+      "K-047"
+     ],
+     "tool": "pattern-bench",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#goer-moenstret-faerdigt",
+     "types": [
+      "K-048",
+      "K-049"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#moenstre-med-stor-og-lille-op",
+     "types": [
+      "K-050",
+      "K-052"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#moenstre-der-vokser",
+     "types": [
+      "K-053",
+      "K-077"
+     ],
+     "tool": "pattern-bench",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "P:nature-pattern-mat",
+     "types": [
+      "K-154"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:arrow-code-paths",
+     "types": [
+      "K-958"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "dak-mat-tallene-skrives",
+   "slug": "tallene-0-til-10-laes-og-skriv-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Tallene 0–10: læs, skriv og stil i rækkefølge",
+   "metaTitle": "Tallene 0–10 i 0. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene finder tal omkring sig, skriver tallene fra 0 til 10 og stiller dem i rækkefølge forfra og bagfra.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:numbers-around-us",
+     "types": [
+      "K-955"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-249",
+      "K-467"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "K-467": 1
+     },
+     "noHard": [
+      "K-467"
+     ]
+    },
+    {
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#skriv-tallene-fra-5-til-9",
+     "types": [
+      "K-250",
+      "K-237"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:count-forward-missing",
+     "id": "K:count-forward-missing#hvilket-tal-mangler-talraekken-til-10",
+     "types": [
+      "K-019"
+     ],
+     "tool": "choral-counting",
+     "activity": "choice-board.next-number.k-cc-a-2",
+     "planDays": 1
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-294"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-021",
+      "K-022"
+     ],
+     "tool": "number-line",
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "K-021": 1,
+      "K-022": 1
+     },
+     "noHard": [
+      "K-021",
+      "K-022"
+     ]
+    },
+    {
+     "point": "K:before-after-back",
+     "id": "K:before-after-back#tael-ned-fra-10",
+     "types": [
+      "K-023",
+      "K-308"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-030",
+      "K-320"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "dak-mat-talvenner-gemmeleg",
+   "slug": "talvenner-gemmeleg-med-tal-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Gemmeleg med tal: talvenner",
+   "metaTitle": "Talvenner i 0. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene deler et antal i to dele, gemmer knapper i hånden og finder ud af, hvor mange der er væk.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#del-et-antal-paa-mange-maader",
+     "types": [
+      "K-454",
+      "K-636"
+     ],
+     "tool": "rekenrek",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "K-454": 1,
+      "K-636": 1
+     }
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#hvor-mange-gemmer-sig-i-haanden",
+     "types": [
+      "K-635"
+     ],
+     "tool": "part-whole-frame",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#talhuse-hvem-bor-sammen",
+     "types": [
+      "K-456"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "K-456": 1
+     }
+    },
+    {
+     "point": "1:make-10",
+     "id": "1:make-10#ti-ting-paa-bordet-hvor-mange",
+     "types": [
+      "K-457"
+     ],
+     "tool": "ten-frame",
+     "activity": "numberbond.make-ten.k-oa-a-4",
+     "planDays": 1,
+     "noHard": [
+      "K-457"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "dak-mat-laeg-til-tag-vaek",
+   "slug": "laeg-til-tag-vaek-del-lige-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Læg til, tag væk og del lige",
+   "metaTitle": "Læg til og tag væk i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger med små regnehistorier: børnene lægger ting sammen, tager væk, deler lige og viser, hvordan de fandt ud af det.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:combine-groups",
+     "types": [
+      "K-028"
+     ],
+     "tool": null,
+     "activity": "ten-frame.show-the-operation.k-oa-a-1",
+     "planDays": 1
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-451"
+     ],
+     "tool": "ten-frame",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#smaa-regnehistorier-leg-tegn-og-fortael",
+     "types": [
+      "K-643",
+      "K-642"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:share-and-group",
+     "id": "2:share-and-group#en-til-dig-en-til-mig",
+     "types": [
+      "K-639"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:whole-and-half",
+     "types": [
+      "K-087"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:explain-how-i-solved",
+     "types": [
+      "K-821"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "dak-mat-tallene-11-20",
+   "slug": "tallene-11-til-20-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Tallene fra 11 til 20",
+   "metaTitle": "Tallene 11–20 i 0. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene tæller til 20, ser ti og nogle til, finder tal, der mangler, og tæller videre fra et antal.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#elleve-tolv-tretten-tael-til-20",
+     "types": [
+      "K-640"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-627",
+      "K-637"
+     ],
+     "tool": "counting-cups",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:teen-numbers",
+     "id": "K:teen-numbers#tal-til-20-i-to-tierrammer",
+     "types": [
+      "K-448"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#skriv-tallene-fra-11-til-20",
+     "types": [
+      "K-253"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:count-forward-missing",
+     "id": "K:count-forward-missing#hvilket-tal-mangler-talraekken-til-20",
+     "types": [
+      "K-020"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "id": "K:dot-to-dot-sequence#prik-til-prik-op-til-20",
+     "types": [
+      "K-285",
+      "K-295"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-444"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "tael-billeder-mad-sh-3-k444-5",
+      "tael-billeder-let-ting-der-flyver-k444",
+      "tael-billeder-svaer-musik-k444",
+      "tael-billeder-fugle-s-h-k444-3"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "dak-mat-maal",
+   "slug": "maal-med-krop-og-klodser-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Mål med krop og klodser",
+   "metaTitle": "Måling i 0. klasse: Længde og vægt | Undervisningsforløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene gætter og måler med hænder, fødder og klodser, vejer med en vægt og hælder vand fra glas til kande.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:estimate-with-hands-and-feet",
+     "types": [
+      "K-180"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:measure-fair",
+     "types": [
+      "K-956"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:weigh-with-a-balance",
+     "types": [
+      "K-135"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:which-holds-more",
+     "types": [
+      "K-885"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "dak-mat-dag-uge-data",
+   "slug": "dag-uge-og-optaelling-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Dag, uge og det, vi har talt",
+   "metaTitle": "Dag, uge og optælling i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger med dagens gang, ugens dage, kalenderen, tællestreger og et billeddiagram over det, klassen har fundet.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:my-day",
+     "types": [
+      "K-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-321",
+      "K-337"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "K-337": 1
+     }
+    },
+    {
+     "point": "K:simple-calendar",
+     "types": [
+      "K-137"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:how-long-does-it-take",
+     "types": [
+      "K-138"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:tally-marks",
+     "types": [
+      "K-014",
+      "K-015"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:make-a-picture-graph",
+     "types": [
+      "K-823"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "dak-mat-spil-butik",
+   "slug": "spil-og-butiksleg-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Spil og butiksleg",
+   "metaTitle": "Matematik i leg i 0. klasse: Spil og butik | Forløb",
+   "metaDescription": "Matematik i 0. klasse: {L} lektioner over {W} uger, hvor børnene flytter brikker, slår med terninger, finder lige og ulige og betaler med kroner i butikslegen.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:moves-on-a-track",
+     "types": [
+      "K-160"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:odd-even-pairing",
+     "types": [
+      "K-016"
+     ],
+     "tool": "pair-gate",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:dice-tally-which-more-often",
+     "types": [
+      "K-181"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:pay-with-whole-euros",
+     "types": [
+      "K-139"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
    "id": "da1-dan-bogstaver-1",
    "slug": "bogstaver-og-lyde-1-klasse-s-o-l-i-m-r-e-a",
    "status": "live",
@@ -2813,6 +3744,1118 @@
      "tool": null,
      "activity": null,
      "planDays": 4
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da1-mat-tal-til-10",
+   "slug": "tal-til-10-og-talvenner-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Tallene 0–10 og talvenner",
+   "metaTitle": "Tal til 10 og talvenner i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne skriver tallene tydeligt, sammenligner tal og deler alle tal op til 10 i to dele: talvenner.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:write-digits-clearly",
+     "types": [
+      "G1-988"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "types": [
+      "G1-114"
+     ],
+     "tool": null,
+     "activity": "friendship-bridge.compare-balance.k-cc-c-6",
+     "planDays": 2
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-273",
+      "K-414"
+     ],
+     "tool": "rekenrek",
+     "activity": null,
+     "planDays": 2,
+     "exitType": "K-414"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#talvenner-til-7-og-8",
+     "types": [
+      "K-415",
+      "K-416"
+     ],
+     "tool": null,
+     "activity": "match-pairs.make-the-number.k-oa-a-3",
+     "planDays": 2
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#talvenner-til-9-find-alle-maader",
+     "types": [
+      "K-417",
+      "K-638"
+     ],
+     "tool": "part-whole-frame",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "G1-106",
+      "G1-427"
+     ],
+     "tool": "ten-frame",
+     "activity": "numberbond.make-ten.k-oa-a-4",
+     "planDays": 2,
+     "exitType": "G1-427"
+    },
+    {
+     "point": "1:number-walls",
+     "types": [
+      "G1-266"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-mat-plus-minus-10",
+   "slug": "plus-og-minus-til-10-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Plus og minus til 10",
+   "metaTitle": "Plus og minus til 10 i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne lægger sammen og trækker fra med ting, tegninger og tallinje og skriver deres første regnestykker.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-101",
+      "G1-110"
+     ],
+     "tool": null,
+     "activity": "ten-frame.show-the-operation.k-oa-a-1",
+     "planDays": 2,
+     "prefer": [
+      "gange-tabel-g1110-2",
+      "gange-tabel-g1110-3",
+      "gange-tabel-g1110-4"
+     ],
+     "noHard": [
+      "G1-110"
+     ]
+    },
+    {
+     "point": "1:subtract-cross-out",
+     "types": [
+      "G1-103",
+      "G1-104"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:write-the-equation",
+     "types": [
+      "G1-444"
+     ],
+     "tool": "missing-question",
+     "activity": null,
+     "planDays": 2,
+     "noEasy": [
+      "G1-444"
+     ]
+    },
+    {
+     "point": "1:add-within-10-models",
+     "id": "1:add-within-10-models#nul-i-et-regnestykke",
+     "types": [
+      "G1-673"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-116",
+      "G1-117"
+     ],
+     "tool": "number-line",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-116": 1,
+      "G1-117": 1
+     },
+     "noHard": [
+      "G1-116",
+      "G1-117"
+     ]
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-219",
+      "G1-113"
+     ],
+     "tool": "number-balance",
+     "activity": "match-pairs.addition-and-subtraction-pairs.1-oa-d-7",
+     "planDays": 2
+    },
+    {
+     "point": "1:missing-number-equations",
+     "types": [
+      "G1-218",
+      "G1-115"
+     ],
+     "tool": "the-gap",
+     "activity": "match-pairs.find-the-missing-number.1-oa-d-8",
+     "planDays": 2
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-214"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da1-mat-historier-diagrammer",
+   "slug": "regnehistorier-og-diagrammer-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Regnehistorier og diagrammer",
+   "metaTitle": "Regnehistorier og diagrammer i 1. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne regner små historier med plus og minus, sorterer og tæller og tegner deres første søjlediagram.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-238",
+      "G1-213"
+     ],
+     "tool": "part-whole-frame",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-238": 1,
+      "G1-213": 1
+     },
+     "noHard": [
+      "G1-213"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#regnehistorier-nogle-gaar-vaek",
+     "types": [
+      "G1-239",
+      "G1-240"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-239": 1
+     }
+    },
+    {
+     "point": "1:sort-three-groups",
+     "types": [
+      "G1-160"
+     ],
+     "tool": null,
+     "activity": "mims-baskets.category-sort.l-k-5-a",
+     "planDays": 2
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "types": [
+      "G1-146",
+      "G1-141"
+     ],
+     "tool": null,
+     "activity": "choice-board.sort-count.k-md-b-3",
+     "planDays": 2
+    },
+    {
+     "point": "1:bar-graphs",
+     "types": [
+      "G1-143",
+      "G1-147"
+     ],
+     "tool": "class-graph",
+     "activity": "graph-it.bar-graph.2-md-d-10",
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-mat-tal-til-20",
+   "slug": "tallene-0-til-20-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Tallene 0–20",
+   "metaTitle": "Tallene 0–20 i 1. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger med en tier og enere, talord til tyve, tallinjen, lige og ulige tal og ordenstal fra første til tyvende.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-564"
+     ],
+     "tool": "counting-cups",
+     "activity": "bundle-bot.bundle-machine.1-nbt-b-2-a",
+     "planDays": 2
+    },
+    {
+     "point": "1:number-words",
+     "types": [
+      "G1-223",
+      "G1-227"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:number-line-placement",
+     "types": [
+      "G1-274",
+      "G1-275"
+     ],
+     "tool": "landing-strip",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:number-of-the-day",
+     "types": [
+      "G1-255"
+     ],
+     "tool": null,
+     "activity": "ten-frame.teen-numbers.make-n",
+     "planDays": 2,
+     "noHard": [
+      "G1-255"
+     ]
+    },
+    {
+     "point": "1:odd-even-pairs",
+     "types": [
+      "G1-370",
+      "G1-369"
+     ],
+     "tool": "pair-gate",
+     "activity": "choice-board.even-odd.2-oa-c-3",
+     "planDays": 2
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "types": [
+      "G1-315",
+      "G1-318"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-mat-former",
+   "slug": "former-rumfigurer-og-placering-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Former, rumfigurer og placering",
+   "metaTitle": "Former og rumfigurer i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne beskriver placering, kender former på sider og hjørner, bygger og tegner spejlbilleder.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:position-words-in-pictures",
+     "types": [
+      "G1-989"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:shape-attributes",
+     "types": [
+      "G1-381",
+      "G1-383"
+     ],
+     "tool": "wodb",
+     "activity": "sort-bins.defining-attributes.1-g-a-1",
+     "planDays": 2
+    },
+    {
+     "point": "1:shape-attributes",
+     "id": "1:shape-attributes#skriv-formens-navn-trekant-kvadrat-rektangel",
+     "types": [
+      "G1-382"
+     ],
+     "tool": "shape-stretcher",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:tangram-compose",
+     "types": [
+      "G1-354",
+      "G1-355"
+     ],
+     "tool": null,
+     "activity": "shapeforge.compose.1-g-a-2",
+     "planDays": 3
+    },
+    {
+     "point": "1:solids-and-their-faces",
+     "types": [
+      "G1-914"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:build-from-a-model",
+     "types": [
+      "G1-916"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:symmetry-complete",
+     "types": [
+      "G1-432"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da1-mat-plus-20",
+   "slug": "plus-over-tieren-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Plus til 20: over tieren på din måde",
+   "metaTitle": "Plus til 20 med tierovergang i 1. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne bruger det dobbelte og tiervennerne til at lægge sammen over tieren og viser deres egen måde.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-287",
+      "G1-296"
+     ],
+     "tool": "doubling-mirror",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:near-doubles",
+     "types": [
+      "G1-449"
+     ],
+     "tool": "doubling-mirror",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-449": 1
+     }
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#foerst-til-tieren-saa-resten",
+     "types": [
+      "G1-439"
+     ],
+     "tool": "rekenrek",
+     "activity": "numberbond.make-ten-to-add.1-oa-c-6",
+     "planDays": 3,
+     "core": {
+      "G1-439": 1
+     },
+     "noHard": [
+      "G1-439"
+     ]
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#hvordan-regnede-du-7-8-sammenlign",
+     "types": [
+      "G1-674"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#byt-om-paa-tallene-3-9",
+     "types": [
+      "G1-562"
+     ],
+     "tool": "number-balance",
+     "activity": "match-pairs.add-it-both-ways.1-oa-b-3",
+     "planDays": 2
+    },
+    {
+     "point": "1:add-three-addends",
+     "types": [
+      "G1-445",
+      "G1-112"
+     ],
+     "tool": null,
+     "activity": "numberbond.add-three.1-oa-a-2",
+     "planDays": 2
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#oev-plus-til-20",
+     "types": [
+      "G1-216",
+      "G1-561"
+     ],
+     "tool": null,
+     "activity": "match-pairs.match-facts-to-20.2-oa-b-2",
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da1-mat-minus-20",
+   "slug": "minus-til-20-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Minus til 20: tæl op eller træk fra",
+   "metaTitle": "Minus til 20 med tierovergang i 1. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne trækker fra over tieren, tæller op til forskellen og bruger lighedstegnet som »det samme som«.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#minus-ned-over-tieren",
+     "types": [
+      "G1-556"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "planDays": 3,
+     "core": {
+      "G1-556": 1
+     }
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#taenk-plus-naar-du-traekker-fra",
+     "types": [
+      "G1-566"
+     ],
+     "tool": null,
+     "activity": "numberbond.subtraction-unknown-addend.1-oa-b-4",
+     "planDays": 2
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "id": "1:count-on-back-hops#forskellen-tael-op-fra-8-til",
+     "types": [
+      "G1-677"
+     ],
+     "tool": "number-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:doubles-halves",
+     "id": "1:doubles-halves#det-halve-12-delt-i-to",
+     "types": [
+      "G1-288",
+      "G1-297"
+     ],
+     "tool": "doubling-mirror",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#talfamilier-til-20",
+     "types": [
+      "G1-220",
+      "G1-222"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:true-false-equations",
+     "types": [
+      "G1-443"
+     ],
+     "tool": "number-balance",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:missing-number-equations",
+     "id": "1:missing-number-equations#find-det-manglende-tal-til-20",
+     "types": [
+      "G1-215"
+     ],
+     "tool": "lids",
+     "activity": "fix-it-corner.missing-part.1-oa-d-8",
+     "planDays": 2
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#oev-minus-til-20",
+     "types": [
+      "G1-217",
+      "G1-428"
+     ],
+     "tool": null,
+     "activity": "ten-stones.add-sub-within-20.1-oa-c-6",
+     "planDays": 2,
+     "prefer": [
+      "labyrintopgaver-g1428-6",
+      "labyrintopgaver-svaer-g1428-9",
+      "labyrintopgaver-let-g1428-3"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da1-mat-regnehistorier-20",
+   "slug": "regnehistorier-til-20-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Regnehistorier til 20",
+   "metaTitle": "Regnehistorier til 20 i 1. klasse | Matematikforløb",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne læser, tegner og regner historier med plus og minus, sammenligner antal og finder på spørgsmål.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#hvilken-del-mangler",
+     "types": [
+      "G1-567"
+     ],
+     "tool": "part-whole-frame",
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G1-567"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#hvad-skete-der-i-midten",
+     "types": [
+      "G1-568"
+     ],
+     "tool": null,
+     "activity": "vet-diagnosis.word-problems.1-oa-a-1",
+     "planDays": 1,
+     "noHard": [
+      "G1-568"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#hvor-mange-flere-sammenlign",
+     "types": [
+      "G1-511"
+     ],
+     "tool": "comparison-planks",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:bar-model",
+     "types": [
+      "G1-448"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-448": 1
+     },
+     "noHard": [
+      "G1-448"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#find-paa-spoergsmaalet-tegn-og-regn",
+     "types": [
+      "G1-571",
+      "G1-572"
+     ],
+     "tool": "missing-question",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:add-three-addends",
+     "id": "1:add-three-addends#regnehistorier-med-tre-tal",
+     "types": [
+      "G1-570"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da1-mat-ur-kalender",
+   "slug": "klokken-og-kalenderen-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Klokken og kalenderen",
+   "metaTitle": "Klokken i 1. klasse: Hele og halve timer | Matematikforløb",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger med i går og i morgen, årets måneder, hele og halve timer og »halv tre« på det rigtige sted på uret.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-319",
+      "G1-322"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:days-months-seasons",
+     "id": "1:days-months-seasons#aarets-tolv-maaneder",
+     "types": [
+      "G1-320",
+      "G1-321"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:days-months-seasons~season-wheel",
+     "types": [
+      "G1-323"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-148"
+     ],
+     "tool": "learning-clock",
+     "activity": "clock-digital.read-hour.1-md-b-3",
+     "planDays": 2
+    },
+    {
+     "point": "1:time-read",
+     "id": "1:time-read#halv-tre-er-2-30",
+     "types": [
+      "G1-149",
+      "G1-150"
+     ],
+     "tool": "learning-clock",
+     "activity": "clock-digital.read-half-hour.1-md-b-3",
+     "planDays": 2,
+     "noEasy": [
+      "G1-150"
+     ]
+    },
+    {
+     "point": "1:time-set-hands",
+     "types": [
+      "G1-233",
+      "G1-234"
+     ],
+     "tool": null,
+     "activity": "clock.set-clock.1-md-b-3",
+     "planDays": 2
+    },
+    {
+     "point": "1:time-read",
+     "id": "1:time-read#klokken-i-ord",
+     "types": [
+      "G1-477"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-477": 1
+     },
+     "noHard": [
+      "G1-477"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-mat-tal-til-100",
+   "slug": "tallene-til-100-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Tallene til 100: tiere og enere",
+   "metaTitle": "Tallene til 100 i 1. klasse | Undervisningsforløb matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne tæller til 100, bundter i tiere og enere, tæller i spring og finder det største af to tal.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-632"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:hundreds-chart",
+     "types": [
+      "G1-129",
+      "K-633"
+     ],
+     "tool": "number-hotel",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:tens-and-ones",
+     "id": "1:tens-and-ones#tael-i-tiere-10-20-30",
+     "types": [
+      "G1-563"
+     ],
+     "tool": "counting-cups",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:tens-and-ones",
+     "id": "1:tens-and-ones#tiere-og-enere",
+     "types": [
+      "G1-120",
+      "G1-121"
+     ],
+     "tool": "place-value-lab",
+     "activity": "bos-berry-pantry.slingshot-tens.1-nbt-b-2",
+     "planDays": 2
+    },
+    {
+     "point": "1:one-ten-more-less",
+     "types": [
+      "G1-131",
+      "G1-132"
+     ],
+     "tool": "number-hotel",
+     "activity": "choice-board.ten-more-less.1-nbt-c-5",
+     "planDays": 2,
+     "noHard": [
+      "G1-131",
+      "G1-132"
+     ]
+    },
+    {
+     "point": "1:skip-counting",
+     "types": [
+      "G1-123",
+      "G1-125"
+     ],
+     "tool": "choral-counting",
+     "activity": "posy-egg-cartons.count-tens.k-cc-a-1",
+     "planDays": 2,
+     "noHard": [
+      "G1-123"
+     ]
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "id": "1:compare-order-two-digit#hvilket-tal-er-stoerst",
+     "types": [
+      "G1-137",
+      "G1-135"
+     ],
+     "tool": null,
+     "activity": "choice-board.compare-two-digit.1-nbt-b-3",
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-mat-talnavne",
+   "slug": "danske-talord-halvtreds-tres-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Tallenes navne: halvtreds, tres og halvfjerds",
+   "metaTitle": "Danske talord til 100 i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger om de danske tal, der er svære at høre: halvtreds, tres, halvfjerds, firs og halvfems, og enere, der siges først.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:danish-tens-names",
+     "types": [
+      "G1-182"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:number-words",
+     "id": "1:number-words#hele-tiere-med-ord",
+     "types": [
+      "G1-224"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:danish-ones-first",
+     "types": [
+      "G1-181"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:number-words",
+     "id": "1:number-words#tal-og-talord-til-50",
+     "types": [
+      "G1-226",
+      "G1-225"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da1-mat-laengde-vaegt",
+   "slug": "laengde-og-vaegt-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Længde og vægt: gæt først, mål bagefter",
+   "metaTitle": "Mål længde og vægt i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne først anslår og så måler med klodser, meter og centimeter og vejer ting på en skålvægt.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-139",
+      "G1-574"
+     ],
+     "tool": "measurement-bench",
+     "activity": "lay-units.measure.1-md-a-2",
+     "planDays": 2
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#fra-kortest-til-laengst",
+     "types": [
+      "G1-140"
+     ],
+     "tool": null,
+     "activity": "seriation.compare-length.1-md-a-1",
+     "planDays": 2
+    },
+    {
+     "point": "1:metre-and-centimetre",
+     "types": [
+      "G1-909"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#centimeter-maal-og-tegn-med-lineal",
+     "types": [
+      "G1-910"
+     ],
+     "tool": "unit-handle",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:compare-weights",
+     "types": [
+      "G1-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-mat-penge",
+   "slug": "moenter-og-kroner-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Mønter og kroner",
+   "metaTitle": "Mønter og penge i 1. klasse: Kroner | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne kender mønterne fra 1 til 20 kroner, betaler på flere måder og får penge tilbage i klassens butik.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:coins",
+     "types": [
+      "G1-228",
+      "G1-211"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:coins",
+     "id": "1:coins#hvilken-pung-har-flest-penge",
+     "types": [
+      "G1-232",
+      "G1-231"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:change-money",
+     "types": [
+      "G1-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G1-671"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da1-mat-veje-chance",
+   "slug": "veje-moenstre-og-chance-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Veje, mønstre og chance",
+   "metaTitle": "Kort, mønstre og chance i 1. klasse | Forløb i matematik",
+   "metaDescription": "Matematik i 1. klasse: {L} lektioner over {W} uger, hvor eleverne følger og beskriver en vej, viser en robot vej, finder reglen i et mønster og taler om chance.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:map-key",
+     "types": [
+      "G1-528",
+      "G1-529"
+     ],
+     "tool": "arrow-strip",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:code-a-path",
+     "types": [
+      "G1-920"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:patterns-missing",
+     "types": [
+      "G1-155"
+     ],
+     "tool": "pattern-bench",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:chance-certain-possible",
+     "types": [
+      "G2-507"
+     ],
+     "tool": "draw-bag",
+     "activity": null,
+     "planDays": 1
     }
    ],
    "weeks": 2
@@ -5580,6 +7623,29 @@
    ]
   },
   {
+   "id": "plan-k-math",
+   "slug": "aarsplan-matematik-boernehaveklassen",
+   "grade": "K",
+   "subject": "math",
+   "title": "Matematik i børnehaveklassen: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for matematik i 0. klasse: {units} forløb",
+   "metaDescription": "Årsplan for matematik i børnehaveklassen: {units} forløb med antal, former, mønstre, tallene til 20, måling og butiksleg fordelt på {weeks} skoleuger, med leg først.",
+   "units": [
+    "dak-mat-hvor-er-den",
+    "dak-mat-antal-0-10",
+    "dak-mat-flere-faerre",
+    "dak-mat-former-byggeri",
+    "dak-mat-moenstre",
+    "dak-mat-tallene-skrives",
+    "dak-mat-talvenner-gemmeleg",
+    "dak-mat-laeg-til-tag-vaek",
+    "dak-mat-tallene-11-20",
+    "dak-mat-maal",
+    "dak-mat-dag-uge-data",
+    "dak-mat-spil-butik"
+   ]
+  },
+  {
    "id": "plan-1-literacy",
    "slug": "aarsplan-dansk-1-klasse",
    "grade": "1",
@@ -5604,6 +7670,31 @@
     "da1-dan-fakta",
     "da1-dan-ordene",
     "da1-dan-leg"
+   ]
+  },
+  {
+   "id": "plan-1-math",
+   "slug": "aarsplan-matematik-1-klasse",
+   "grade": "1",
+   "subject": "math",
+   "title": "Matematik i 1. klasse: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for matematik i 1. klasse: {units} forløb uge for uge",
+   "metaDescription": "Årsplan for matematik i 1. klasse: {units} forløb med talvenner, plus og minus til 20, former, klokken, mønter og de danske talord til 100 fordelt på {weeks} skoleuger.",
+   "units": [
+    "da1-mat-tal-til-10",
+    "da1-mat-plus-minus-10",
+    "da1-mat-historier-diagrammer",
+    "da1-mat-tal-til-20",
+    "da1-mat-former",
+    "da1-mat-plus-20",
+    "da1-mat-minus-20",
+    "da1-mat-regnehistorier-20",
+    "da1-mat-ur-kalender",
+    "da1-mat-tal-til-100",
+    "da1-mat-talnavne",
+    "da1-mat-laengde-vaegt",
+    "da1-mat-penge",
+    "da1-mat-veje-chance"
    ]
   },
   {

@@ -5,6 +5,7 @@
  *   lists   the list files (without .json); grade: only the units of this school year are taken
  *   only    [unit ids]: this batch places just these units of the lists (2026-12-29); the others belong to another batch or have no notes yet. A plan may
  *           then name units another batch has placed
+ *   before  <unit id>: the batch's units stand in front of this one (2026-12-29); while a class has no plan of the year, the hub shows its units in this order
  *   UNITS   { <unit id>: { title, metaTitle, metaDescription, slug, endDays, order } }   words that differ from the list ({L} lessons, {W} weeks: counted)
  *   PLANS   the year plans, `units` in teaching order, `free` = the weeks of a planned school year that hold no unit (pacing.js)
  *   OPT     { <lesson key: the id's part after #, or the point>: { types, core, noEasy, noHard, prefer, avoid, tool, activity, planDays, titles, standards … } }
@@ -26,7 +27,7 @@ const loc = (process.argv.find((a) => a.startsWith('--loc=')) || '').slice(6);
 if (!/^[a-z]{2}$/.test(loc)) throw new Error('--loc=<language>');
 const batch = (process.argv.find((a) => a.startsWith('--batch=')) || '').slice(8);
 if (!batch) throw new Error('--batch=<name> (place-ready-<loc>-<name>.options.js)');
-const { lists, grade, only, UNITS = {}, PLANS = [], OPT = {} } = require('./place-ready-' + loc + '-' + batch + '.options.js');
+const { lists, grade, only, before, UNITS = {}, PLANS = [], OPT = {} } = require('./place-ready-' + loc + '-' + batch + '.options.js');
 const { pagesOf } = require(path.join(REPO, 'scripts', 'units', 'catalog.js'));
 const DF = 'frontend/content/units/defs/' + loc + '.json';
 const points = new Map(J('frontend/content/teaching-graph/points.json').points.map((p) => [p.id, p]));
@@ -68,8 +69,9 @@ const made = listed.map((lu) => {
 }).sort((a, b) => (rank.has(a.id) ? rank.get(a.id) : 999) - (rank.has(b.id) ? rank.get(b.id) : 999));
 if (has('list')) { for (const u of made) for (const l of u.lessons) console.log(u.id + ' | ' + (l.id || l.point) + ' | ' + l.types.join(',') + ' | ' + l.planDays + ' | ' + (l.tool || '-') + ' | ' + (l.activity || '-')); process.exit(0); }
 // the units stand by school year, inside it by subject as the batches came
-const YEARS = ['P', 'K', '1', '2', '3'], at = defs.units.reduce((n, u, i) => (YEARS.indexOf(u.grade) <= YEARS.indexOf(String(grade)) ? i + 1 : n), 0);
-defs.units.splice(at, 0, ...made);
+const YEARS = ['P', 'K', '1', '2', '3'], at = defs.units.reduce((n, u, i) => (YEARS.indexOf(u.grade) <= YEARS.indexOf(String(grade)) ? i + 1 : n), 0), bf = before ? defs.units.findIndex((u) => u.id === before) : -1;
+if (before && bf < 0) throw new Error('before: ' + before + ' is not placed');
+defs.units.splice(before ? bf : at, 0, ...made);
 const pt = defs.plans.reduce((n, p, i) => (YEARS.indexOf(p.grade) <= YEARS.indexOf(String(grade)) ? i + 1 : n), 0);
 defs.plans.splice(pt, 0, ...PLANS);
 fs.writeFileSync(path.join(REPO, DF), JSON.stringify(defs, null, 1) + '\n');

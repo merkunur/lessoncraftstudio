@@ -1,3 +1,138 @@
 {
- "$comment": "Italian writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part."
+ "$comment": "Italian writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part.",
+ "it1-mat-misure": {
+  "type": "G1-675",
+  "level": 2,
+  "taskA": "misure-a",
+  "taskB": "misure-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Di’ prima un numero, poi misura e racconta quanto è lungo.",
+  "childNote": "Puoi contare ad alta voce.",
+  "teacherNote": "Lavora con due o tre alunni alla volta, mentre gli altri completano le parti con i riquadri. Prima di ogni misura chiedi: «Secondo te, quanti?» Annota la stima, ma non valutarla. I piedi si mettono in fila sul pavimento, accanto al tappeto o sotto la lavagna. Se nella tua aula manca una delle cose, scegline un’altra lunga più o meno uguale. Chi non misura con i piedi può usare un’altra parte del corpo o un giro di ruota.",
+  "ui": {
+   "tpHow1": "Dai la verifica A prima di iniziare l’unità e la verifica B alla fine. Hanno lo stesso tipo di esercizi, con numeri, parole e figure diversi. Prima della verifica A di’ agli alunni che molte cose non le hanno ancora imparate e che possono saltare una parte. Stampa la verifica al 100 %, senza adattarla alla pagina: nella parte 2 il righello è a grandezza vera.",
+   "observeLine": "Parte {part}: misurare con le spanne e con i piedi. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno misura",
+   "tpObsPart": "Misurare con le spanne e con i piedi",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno misura, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno misura e racconta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "misura",
+    "name": "Mette le unità una dopo l’altra",
+    "kind": "content",
+    "label": "Misura",
+    "notYet": {
+     "shows": "Comincia in un punto qualsiasi o lascia spazi tra una spanna e l’altra.",
+     "example": "La mano salta in avanti di mezzo banco."
+    },
+    "nearly": {
+     "shows": "Parte dal bordo, ma verso la fine le spanne si accorciano o si accavallano.",
+     "example": "Le ultime due mani si coprono a metà."
+    },
+    "secure": {
+     "shows": "Parte dal bordo, ogni unità tocca quella prima e il conto finisce al bordo opposto.",
+     "example": "«Il pollice va qui, dove era arrivato il mignolo.»"
+    },
+    "next": {
+     "notYet": "Rimetti a posto insieme all’alunno una fila di cartoncini con i buchi: lezione 2, «Misuro senza spazi e senza sovrapposizioni».",
+     "nearly": "Segna con la matita dove arriva ogni spanna e fai ripartire la mano dal segno.",
+     "secure": "Fagli misurare la stessa cosa con un’unità più piccola e chiedi se il numero salirà o scenderà."
+    }
+   },
+   {
+    "id": "risultato",
+    "name": "Dice il numero insieme all’unità",
+    "kind": "conventions",
+    "label": "Risultato",
+    "notYet": {
+     "shows": "Dice un numero che non corrisponde al conto, oppure ricomincia da capo.",
+     "example": "«Tanto!»"
+    },
+    "nearly": {
+     "shows": "Dice il numero giusto, ma senza unità, o la aggiunge solo quando glielo chiedi.",
+     "example": "«Sette.» «Sette che cosa?» «Mani.»"
+    },
+    "secure": {
+     "shows": "Dice da solo numero e unità; se avanza un pezzetto, lo dice.",
+     "example": "«Sono sette spanne e un pezzettino.»"
+    },
+    "next": {
+     "notYet": "Contate insieme ad alta voce mentre misura un compagno: lezione 1, «Spanne, piedi e passi: prima stimo, poi misuro».",
+     "nearly": "Fagli completare la frase «Il banco è lungo … spanne» e poi «Il tappeto è lungo … piedi».",
+     "secure": "Fagli confrontare il suo risultato con quello di un compagno e spiegare perché è diverso."
+    }
+   }
+  ]
+ },
+ "it1-mat-amici-del-10": {
+  "type": "K-638",
+  "level": 2,
+  "taskA": "amici-a",
+  "taskB": "amici-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Sposta gli oggetti e di’ ogni volta i due numeri.",
+  "childNote": "Puoi ricominciare quando vuoi.",
+  "teacherNote": "Chiama alla cattedra un alunno alla volta, mentre gli altri lavorano. Bastano quattro o cinque alunni al giorno: per la verifica B comincia già durante le lezioni 4 e 5. Metti gli oggetti sulla cattedra e scrivi tu i modi che l’alunno racconta, uno sotto l’altro, così può rivederli. Dopo il secondo modo non aiutare: chiedi soltanto «Ce ne sono altri?» Una volta, subito dopo uno spostamento, chiedi anche: «E adesso, in tutto, quanti sono?» Guarda se risponde subito o se li riconta. Per contare i modi: «4 e 2» e «2 e 4» sono due modi diversi. Con almeno un oggetto per parte sono cinque per i 6 tappi (1 e 5, 2 e 4, 3 e 3, 4 e 2, 5 e 1) e sei per i 7 pastelli (1 e 6, 2 e 5, 3 e 4, 4 e 3, 5 e 2, 6 e 1). Li ha trovati tutti anche chi ne dice tre e ti spiega che gli altri sono gli stessi, girati. Il gruppo vuoto si può contare, ma non è obbligatorio.",
+  "ui": {
+   "observeLine": "Parte {part}: dividere un numero in due gruppi. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno divide",
+   "tpObsPart": "Dividere un numero in due gruppi",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno sposta gli oggetti, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno sposta e racconta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "modi",
+    "name": "Trova i modi di dividere il numero",
+    "kind": "content",
+    "label": "Modi",
+    "notYet": {
+     "shows": "Divide gli oggetti una o due volte e si ferma.",
+     "example": "«Così. Ho finito.»"
+    },
+    "nearly": {
+     "shows": "Trova almeno tre modi, ma ne salta qualcuno oppure conta due volte lo stesso.",
+     "example": "«Quattro e due, due e quattro, tre e tre… e ancora quattro e due.»"
+    },
+    "secure": {
+     "shows": "Trova tutti i modi, quasi sempre seguendo un ordine suo. Se ne ripete uno, se ne accorge.",
+     "example": "«Ne sposto uno alla volta, così non ne dimentico.»"
+    },
+    "next": {
+     "notYet": "Rifate insieme il gioco dei tappi nascosti e scrivi tu ogni coppia che esce: lezione 1, «Scompongo il 5 e il 6».",
+     "nearly": "Scrivi i suoi modi su foglietti, metteteli in fila e cercate dove c’è un buco: lezione 3, «Il 9: trovo tutti i modi».",
+     "secure": "Chiedigli quanti modi ci saranno con un oggetto in più, prima di provare."
+    }
+   },
+   {
+    "id": "parti",
+    "name": "Dice le due parti e sa il tutto",
+    "kind": "conventions",
+    "label": "Parti e tutto",
+    "notYet": {
+     "shows": "Dice il numero di un gruppo solo, oppure non sa dire quanti sono in tutto.",
+     "example": "«Qui due.» «E in tutto?» «Non lo so.»"
+    },
+    "nearly": {
+     "shows": "Dice i due numeri, ma per dire quanti sono in tutto li riconta.",
+     "example": "«Due e quattro.» «E in tutto?» «Aspetta, li riconto.»"
+    },
+    "secure": {
+     "shows": "Dice i due numeri e, senza ricontare, sa che in tutto sono sempre gli stessi.",
+     "example": "«Sono sempre gli stessi, li ho solo spostati.»"
+    },
+    "next": {
+     "notYet": "Copri uno dei due gruppi con la mano e fagli dire quanti sono nascosti: lezione 2, «Scompongo il 7 e l’8».",
+     "nearly": "Dopo ogni spostamento chiedi: «Ne ho aggiunti? Ne ho tolti? E allora quanti sono?»",
+     "secure": "Fagli scrivere i modi in una casetta con il suo tetto e spiegare la casetta a un compagno."
+    }
+   }
+  ]
+ }
 }

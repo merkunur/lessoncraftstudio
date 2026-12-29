@@ -1,0 +1,99 @@
+{
+ "$comment": "What the unit check of the pairs of numbers in classe prima takes (it-units-amici, 2026-12-29). A list of its own beside lists/it.math-1.json (measures); build-checks.js lays both over lists/it.json. Written by stage-p/tools-units/checks-list.js.",
+ "listenMark": "^it1-mat-amici",
+ "capitals": {
+  "it1-mat-amici-del-10": "on: October, the class reads capitals only (stampato maiuscolo until the end of January)"
+ },
+ "pickCards": {
+  "it1-mat-amici-del-10|K-414": {
+   "A": [
+    "^(?=.*In\\s*tutto\\s*sono\\s*6\\.\\s*Quale\\s*numero\\s*manca\\?).*→\\s*1$",
+    "^(?=.*Quale\\s*tessera\\s*ha\\s*5\\s*puntini\\s*in\\s*tutto\\?).*→\\s*la\\s*tessera\\s*con\\s*3\\s*e\\s*2$"
+   ],
+   "B": [
+    "^(?=.*In\\s*tutto\\s*sono\\s*6\\.\\s*Quale\\s*numero\\s*manca\\?).*→\\s*2$",
+    "^(?=.*Quale\\s*tessera\\s*ha\\s*6\\s*puntini\\s*in\\s*tutto\\?).*→\\s*la\\s*tessera\\s*con\\s*2\\s*e\\s*4$"
+   ]
+  },
+  "it1-mat-amici-del-10|K-416": {
+   "A": [
+    "^(?=.*In\\s*tutto\\s*ci\\s*sono\\s*8\\s*tappi\\.\\s*Quanti\\s*sono\\s*sotto\\s*il\\s*bicchiere\\?).*→\\s*2$",
+    "^(?=.*In\\s*tutto\\s*sono\\s*7\\.\\s*Quale\\s*numero\\s*manca\\?).*→\\s*4$"
+   ],
+   "B": [
+    "^(?=.*In\\s*tutto\\s*ci\\s*sono\\s*8\\s*tappi\\.\\s*Quanti\\s*sono\\s*sotto\\s*il\\s*bicchiere\\?).*→\\s*3$",
+    "^(?=.*In\\s*tutto\\s*sono\\s*7\\.\\s*Quale\\s*numero\\s*manca\\?).*→\\s*5$"
+   ]
+  },
+  "it1-mat-amici-del-10|G1-106": {
+   "A": [
+    "^(?=.*Qui\\s*ce\\s*ne\\s*sono\\s*7\\.\\s*Quanti\\s*ne\\s*mancano\\s*per\\s*arrivare\\s*a\\s*10\\?).*→\\s*3$",
+    "^(?=.*Quale\\s*coppia\\s*fa\\s*10\\?).*→\\s*4\\s*e\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Qui\\s*ce\\s*ne\\s*sono\\s*6\\.\\s*Quanti\\s*ne\\s*mancano\\s*per\\s*arrivare\\s*a\\s*10\\?).*→\\s*4$",
+    "^(?=.*Quale\\s*coppia\\s*fa\\s*10\\?).*→\\s*2\\s*e\\s*8$"
+   ]
+  },
+  "it1-mat-amici-del-10|G1-266": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*va\\s*al\\s*posto\\s*del\\s*punto\\s*di\\s*domanda\\?).*→\\s*8$",
+    "^(?=.*Quale\\s*numero\\s*va\\s*in\\s*cima\\s*alla\\s*piramide\\?).*→\\s*10$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*va\\s*al\\s*posto\\s*del\\s*punto\\s*di\\s*domanda\\?).*→\\s*7$",
+    "^(?=.*Quale\\s*numero\\s*va\\s*in\\s*cima\\s*alla\\s*piramide\\?).*→\\s*9$"
+   ]
+  }
+ },
+ "units": {
+  "it1-mat-amici-del-10": {
+   "instruction": {
+    "K-414": "Guarda il disegno. Scrivi il numero o cerchia la tessera giusta.",
+    "K-416": "Guarda il disegno e scrivi il numero che manca.",
+    "G1-106": "Scrivi il numero o cerchia la coppia giusta.",
+    "G1-266": "Guarda i mattoni e scrivi il numero che manca."
+   },
+   "take": {
+    "K-414": 2,
+    "K-416": 2,
+    "G1-106": 2,
+    "G1-266": 2
+   },
+   "seeds": {
+    "K-414": 3,
+    "K-416": 3,
+    "G1-106": 3,
+    "G1-266": 3
+   },
+   "kindOnly": {
+    "K-414": "fk",
+    "K-416": "fk",
+    "G1-106": "fk",
+    "G1-266": "fk"
+   },
+   "keyAttr": {
+    "K-414": "mk",
+    "K-416": "mk",
+    "G1-106": "mk",
+    "G1-266": "mk"
+   },
+   "shapesOk": [
+    "K-414",
+    "K-416",
+    "G1-106",
+    "G1-266"
+   ],
+   "dropType": {
+    "K-273": "The part of this lesson takes its cards from its other sheet.",
+    "K-415": "The part of this lesson takes its cards from its other sheet.",
+    "G1-427": "The part of this lesson takes its cards from its other sheet."
+   }
+  }
+ },
+ "drop": {
+  "it1-mat-amici-del-10": {
+   "K:number-bonds-k#il-9-trovo-tutti-i-modi": "[units-amici] Seen in the part the teacher watches at the end of this check."
+  }
+ }
+}

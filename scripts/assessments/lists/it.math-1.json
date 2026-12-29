@@ -1,3 +1,94 @@
 {
- "$comment": "Rulings of the lane math-1, Italian (kinds: lists/en.json, lists/fi.math-1.json). Only this lane's team writes here."
+ "$comment": "What the unit check of the measures in classe prima takes (it-units-trial, 2026-12-29). Laid over lists/it.json by build-checks.js. Written by stage-p/tools-units/checks-list.js; UM2 writes this file again with all units of the class.",
+ "listenMark": "^(it1-mat-|year-1-math)",
+ "pickCards": {
+  "it1-mat-misure|G1-574": {
+   "A": [
+    "^(?=.*Dove\\s*è\\s*misurata\\s*bene\\s*la\\s*sciarpa\\?).*→\\s*quadretti\\s*da\\s*un\\s*capo\\s*all’altro,\\s*senza\\s*spazi$",
+    "^(?=.*Quanti\\s*quadretti\\s*è\\s*lunga\\s*la\\s*matita\\?).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*è\\s*misurato\\s*bene\\s*il\\s*bastoncino\\?).*→\\s*quadretti\\s*da\\s*un\\s*capo\\s*all’altro,\\s*senza\\s*spazi$",
+    "^(?=.*Quanti\\s*quadretti\\s*è\\s*lungo\\s*il\\s*nastro\\?).*→\\s*8$"
+   ]
+  },
+  "it1-mat-misure|G1-910": {
+   "A": [
+    "^(?=.*Quanti\\s*centimetri\\s*è\\s*lunga\\s*la\\s*sciarpa\\s*della\\s*bambola\\?).*→\\s*8$",
+    "^(?=.*Dove\\s*è\\s*messo\\s*bene\\s*il\\s*righello\\?).*→\\s*la\\s*matita\\s*comincia\\s*dallo\\s*0$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*centimetri\\s*è\\s*lungo\\s*il\\s*nastro\\?).*→\\s*9$",
+    "^(?=.*Dove\\s*è\\s*messo\\s*bene\\s*il\\s*righello\\?).*→\\s*il\\s*bastoncino\\s*comincia\\s*dallo\\s*0$"
+   ]
+  },
+  "it1-mat-misure|G1-909": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*è\\s*più\\s*lungo\\s*di\\s*1\\s*metro\\?).*→\\s*una\\s*barca$",
+    "^(?=.*Quanto\\s*può\\s*essere\\s*lunga\\s*la\\s*scarpa\\s*di\\s*un\\s*bambino\\?).*→\\s*20\\s*cm$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*è\\s*più\\s*corto\\s*di\\s*1\\s*metro\\?).*→\\s*una\\s*forchetta$",
+    "^(?=.*Quanto\\s*può\\s*essere\\s*lunga\\s*una\\s*bicicletta\\?).*→\\s*2\\s*m$"
+   ]
+  },
+  "it1-mat-misure|G1-911": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*pesa\\s*di\\s*meno,\\s*il\\s*calzino\\s*o\\s*il\\s*libro\\?).*→\\s*il\\s*calzino$",
+    "^(?=.*Che\\s*cosa\\s*dice\\s*la\\s*bilancia\\?).*→\\s*Pesano\\s*uguale\\.$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*pesa\\s*di\\s*meno,\\s*il\\s*cappello\\s*o\\s*il\\s*martello\\?).*→\\s*il\\s*cappello$",
+    "^(?=.*Che\\s*cosa\\s*dice\\s*la\\s*bilancia\\?).*→\\s*La\\s*scarpa\\s*pesa\\s*di\\s*più\\.$"
+   ]
+  }
+ },
+ "units": {
+  "it1-mat-misure": {
+   "instruction": {
+    "G1-574": "Guarda bene i quadretti. Cerchia la misura fatta bene o scrivi il numero.",
+    "G1-910": "Guarda bene il righello. Scrivi quanti centimetri sono o cerchia la figura giusta.",
+    "G1-909": "Pensa alle cose vere, non al disegno. Cerchia la risposta giusta.",
+    "G1-911": "Guarda la bilancia e cerchia la risposta giusta."
+   },
+   "take": {
+    "G1-574": 2,
+    "G1-910": 2,
+    "G1-909": 2,
+    "G1-911": 2
+   },
+   "seeds": {
+    "G1-574": 3,
+    "G1-910": 3,
+    "G1-909": 3,
+    "G1-911": 3
+   },
+   "kindOnly": {
+    "G1-574": "fk",
+    "G1-910": "fk",
+    "G1-909": "fk",
+    "G1-911": "fk"
+   },
+   "keyAttr": {
+    "G1-574": "mk",
+    "G1-910": "mk",
+    "G1-909": "mk",
+    "G1-911": "mk"
+   },
+   "shapesOk": [
+    "G1-574",
+    "G1-910",
+    "G1-909",
+    "G1-911"
+   ],
+   "dropType": {
+    "G1-139": "The part of this lesson takes its cards from its other sheet."
+   }
+  }
+ },
+ "drop": {
+  "it1-mat-misure": {
+   "1:measure-length-units": "[units-trial] Seen in the part the teacher watches at the end of this check."
+  }
+ }
 }

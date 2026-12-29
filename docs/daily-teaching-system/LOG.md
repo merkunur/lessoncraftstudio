@@ -2987,6 +2987,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-29 (7): Danish maths of 2. and 3. klasse live; the first Italian pages live, their unit waits for a second one
+- Live and checked: 32 Danish maths and thinking units, the page Fælles Mål i matematik, substitute lessons (48 addresses answer, text fit 0 findings at four widths).
+- Live: the first Italian unit pages (4 types, 60 sheets, measuring in classe prima).
+- The Italian unit is placed and looked at, NOT live: a language sells the plan only with two live units (teacher-gate P5: the lines are plural). The gate stays; "Amici del 10" is written now, its pages are all live. The Spanish and Portuguese trials got a second unit too.
+- Found by the trial and now steps of the programs: preview pictures (`build-looks.js`, in `place-lanes.sh`), short true overview texts for the first units (`scripts/daily/hub-texts.js <loc> first`, and `full` before the next lanes).
+- Order: the Italian homepage names the units already (bffa8a0a7), so the Italian release comes before any other.
+
 ## 2026-12-29 (6): Danish mathematics complete; the first Italian subject goes the whole way
 
 - LIVE: 32 units of mathematics for 2. and 3. klasse and "Tænk og ræsonnér" (202 lessons, a check in two forms each, 6 checks of the year, 4 placement checks, 86 substitute lessons) and the page Fælles Mål i matematik (7 of 7 goals, 280 lessons). Danish now: 129 units, 829 lessons, 344 substitute lessons. Two reviews, all rows done.

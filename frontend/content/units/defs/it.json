@@ -1,5 +1,139 @@
 {
- "units": [],
+ "units": [
+  {
+   "id": "it1-mat-amici-del-10",
+   "slug": "amici-del-10-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Amici del 10 e altre coppie",
+   "metaTitle": "Gli amici del 10 in classe prima: schede e UDA",
+   "metaDescription": "Gli amici del 10 in classe prima: {L} lezioni in {W} settimane per scomporre i numeri da 5 a 9, trovare le coppie che fanno 10 e costruire le piramidi di numeri.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#scompongo-il-5-e-il-6",
+     "types": [
+      "K-273",
+      "K-414"
+     ],
+     "tool": "part-whole-frame",
+     "activity": "chuffer.rail-decompose.k-oa-a-3",
+     "planDays": 2,
+     "exitType": "K-414"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#scompongo-il-7-e-l-8",
+     "types": [
+      "K-415",
+      "K-416"
+     ],
+     "tool": "rekenrek",
+     "activity": null,
+     "planDays": 2,
+     "exitType": "K-416"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#il-9-trovo-tutti-i-modi",
+     "types": [
+      "K-417",
+      "K-638"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "exitType": "K-417"
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "G1-106",
+      "G1-427"
+     ],
+     "tool": "ten-frame",
+     "activity": null,
+     "planDays": 2,
+     "exitType": "G1-427"
+    },
+    {
+     "point": "1:number-walls",
+     "types": [
+      "G1-266"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-mat-misure",
+   "slug": "misurare-lunghezze-e-pesi-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Misuro lunghezze e confronto pesi",
+   "metaTitle": "Misure in classe prima: lunghezza e peso, UDA e schede",
+   "metaDescription": "Le misure in classe prima: {L} lezioni in {W} settimane per stimare e misurare con passi, spanne, righello e metro e per confrontare i pesi con la bilancia.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-675"
+     ],
+     "tool": "unit-handle",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#misuro-senza-spazi-e-senza-sovrapposizioni",
+     "types": [
+      "G1-139",
+      "G1-574"
+     ],
+     "tool": "measurement-bench",
+     "activity": "lay-units.measure.1-md-a-2",
+     "planDays": 2,
+     "exitType": "G1-574"
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#il-righello-centimetri",
+     "types": [
+      "G1-910"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:metre-and-centimetre",
+     "types": [
+      "G1-909"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:compare-weights",
+     "types": [
+      "G1-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  }
+ ],
  "plans": [],
  "$comment": "Unità di apprendimento per l’Italia (infanzia 5 anni, classi prima, seconda e terza, temi 3-4 anni). Written from lists/it-*.json by scripts/units/year/place-ready-units.js --loc=it."
 }

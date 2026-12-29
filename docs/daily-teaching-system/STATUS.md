@@ -152,14 +152,14 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 71, math 26 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 97 of 203 units, 627 of 1327 lessons; short (lessons, band subject): 1-3 math 85/186, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 56 of 106 objectives taught or ruled out in 10 frameworks; no units: faelles-maal-natur-teknologi, faelles-maal-historie, faelles-maal-kristendomskundskab, faelles-maal-faerdselslaere, faelles-maal-sundhed, faelles-maal-uddannelse-og-job | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 97 of 97 | ✅ |
-| Checks of the year | math 6, literacy 12 | ✅ |
-| Placement checks | 5 | ✅ |
-| Sub plans (Vertretung etc.) | literacy 172, math 86 | ✅ |
-| Checklist / curriculum pages | 1 live; owed by the taught subjects: none (too few taught for a page: da/faelles-maal-matematik) | ✅ |
+| Units (live, by subject) | literacy 71, math 54, thinking 4 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 129 of 203 units, 829 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 0/375, P theme 0/204 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 57 of 106 objectives taught or ruled out in 10 frameworks; no units: faelles-maal-natur-teknologi, faelles-maal-historie, faelles-maal-kristendomskundskab, faelles-maal-faerdselslaere, faelles-maal-sundhed, faelles-maal-uddannelse-og-job | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 129 of 129 | ✅ |
+| Checks of the year | math 12, literacy 12 | ✅ |
+| Placement checks | 9 | ✅ |
+| Sub plans (Vertretung etc.) | literacy 172, math 172 | ✅ |
+| Checklist / curriculum pages | 2 live; owed by the taught subjects: none | ✅ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.da.md) | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
@@ -167,19 +167,19 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Italian (it)
 
-**Not complete. Open: Readers (60 of 300 books online) · Units · Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Readers (60 of 300 books online) · Breadth like English · Curriculum lines · Checks of the year · Placement checks · Checklist / curriculum pages · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 60 of 300 books online, hubs live | ❌ |
-| Units (live, by subject) | 0 | ❌ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 0 of 203 units, 0 of 1327 lessons; short (lessons, band subject): 1-3 math 0/186, K literacy 0/96, K math 0/64, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 8 of 343 objectives taught or ruled out in 21 frameworks; no units: indicazioni-2012-italiano, indicazioni-2012-storia, indicazioni-2012-geografia, indicazioni-2012-matematica, indicazioni-2012-scienze, indicazioni-2012-tecnologia, indicazioni-2025-italiano, indicazioni-2025-storia, indicazioni-2025-geografia, indicazioni-2025-matematica, indicazioni-2025-scienze, indicazioni-2025-tecnologia, indicazioni-2025-infanzia, linee-guida-2024-educazione-civica, linee-guida-2024-educazione-civica-infanzia, indicazioni-2012-italiano-traguardi, indicazioni-2012-storia-traguardi, indicazioni-2012-geografia-traguardi, indicazioni-2012-matematica-traguardi, indicazioni-2012-scienze-traguardi, indicazioni-2012-tecnologia-traguardi | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 0 | ❌ |
+| Units (live, by subject) | math 1 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 1 of 203 units, 5 of 1327 lessons; short (lessons, band subject): 1-3 math 5/186, K literacy 0/96, K math 0/64, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 11 of 343 objectives taught or ruled out in 21 frameworks; no units: indicazioni-2012-italiano, indicazioni-2012-storia, indicazioni-2012-geografia, indicazioni-2012-scienze, indicazioni-2012-tecnologia, indicazioni-2025-italiano, indicazioni-2025-storia, indicazioni-2025-geografia, indicazioni-2025-scienze, indicazioni-2025-tecnologia, indicazioni-2025-infanzia, linee-guida-2024-educazione-civica, linee-guida-2024-educazione-civica-infanzia, indicazioni-2012-italiano-traguardi, indicazioni-2012-storia-traguardi, indicazioni-2012-geografia-traguardi, indicazioni-2012-scienze-traguardi, indicazioni-2012-tecnologia-traguardi | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 1 of 1 | ✅ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
-| Checklist / curriculum pages | 0 live; owed by the taught subjects: none | ❌ |
+| Sub plans (Vertretung etc.) | math 3 | ✅ |
+| Checklist / curriculum pages | 0 live; owed by the taught subjects: none (too few taught for a page: it/indicazioni-2012-matematica, it/indicazioni-2025-matematica, it/indicazioni-2012-matematica-traguardi) | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.it.md) | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 

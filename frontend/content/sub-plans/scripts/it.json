@@ -1,4 +1,109 @@
 {
  "$comment": "Guest teacher scripts of the sub packs, language it: one per teaching point (say, first, stuck; byType for one worksheet type). Written by scripts/sub-plans/apply-texts.js from scripts/sub-plans/texts/it-<grade>-weeks.js.",
- "points": {}
+ "points": {
+  "K:matrix-logic": {
+   "byType": {
+    "K-068": {
+     "say": "«In ogni fila c’è sempre la stessa immagine. In una fila manca un pezzo: quale? Cercatelo tra le tre immagini e cerchiatelo.»",
+     "first": "Metti in fila sulla cattedra tre matite, e sotto tre gomme. Sotto ancora metti una penna, lascia uno spazio vuoto e metti un’altra penna. Che cosa va nello spazio?",
+     "stuck": "Leggete insieme la fila ad alta voce, con il dito su ogni immagine, e fermatevi davanti al vuoto."
+    }
+   }
+  },
+  "K:compare-groups": {
+   "byType": {
+    "K-641": {
+     "say": "«Unite ogni figura della fila di sopra a una figura della fila di sotto. Qualcuna resta senza compagna? Allora cerchiate la fila che ne ha di più. Se nessuna resta sola, colorate la stella.»",
+     "first": "Fai venire davanti cinque bambini e metti tre sedie. Ogni bambino cerca una sedia: chi resta in piedi? «I bambini sono di più.» Poi fate insieme la prima riga della scheda, una linea alla volta.",
+     "stuck": "Fai mettere un dito su una figura di sopra e un dito su una di sotto, e poi tirare la linea. Alla fine chiedi: «Chi è rimasto solo?»"
+    }
+   }
+  },
+  "K:count-sides": {
+   "byType": {
+    "K-075": {
+     "say": "«Passate il dito sul bordo di ogni figura. Quando il dito gira, comincia un altro lato. Quanti lati ha la figura? Scrivete il numero.»",
+     "first": "Disegna alla lavagna il contorno di una grossa L. Fai un segno sul lato da cui parti e conta con la classe, un lato per ogni pezzo dritto. Sono sei.",
+     "stuck": "Fagli mettere un puntino sul lato da cui comincia: quando ci torna, ha finito. Può anche fare un trattino su ogni lato già contato."
+    }
+   }
+  },
+  "1:mazes": {
+   "byType": {
+    "G1-423": {
+     "say": "«Ogni filo parte da un animale e sale fino in alto. Seguitelo con il dito, senza staccarlo. Poi scrivete il numero dell’animale nella casella in cima.»",
+     "first": "Disegna alla lavagna due linee che si incrociano, con 1 e 2 in basso. Un bambino segue la prima con il dito. All’incrocio si va dritti: non si cambia filo.",
+     "stuck": "Fagli ripassare un solo filo con una matita colorata, sempre partendo dal basso. Poi l’altro con un colore diverso."
+    },
+    "G1-421": {
+     "say": "«Cercate la strada nelle gallerie, prima con il dito e poi con la matita. Non si attraversa la terra.»",
+     "first": "Fai trovare a tutti la partenza, dove c’è la freccia, e l’arrivo, dove c’è la bandierina. Chi vuole può studiare la strada anche al contrario.",
+     "stuck": "Se la galleria è chiusa, si torna all’ultimo bivio e si prova dall’altra parte. Copri con un foglio la zona già provata."
+    }
+   }
+  },
+  "1:picture-sudoku": {
+   "byType": {
+    "G1-158": {
+     "say": "«In ogni fila, in ogni colonna e in ogni riquadro ci vanno tutte e quattro le immagini, una volta sola. Disegnate quelle che mancano, anche in modo molto semplice.»",
+     "first": "Cercate insieme il punto dove ci sono già più immagini: lì è più facile. Quali immagini vedete? Quale non può andare in quella casella, perché nella fila c’è già?",
+     "stuck": "Di’ con l’alunno i nomi delle quattro immagini sotto la griglia. Quelle che nella fila ci sono già si coprono con un dito. Che cosa resta?"
+    }
+   }
+  },
+  "1:make-10": {
+   "byType": {
+    "K-457": {
+     "say": "«Nel cerchio c’è scritto quanti sono in tutto. Contate quelli che si vedono. Gli altri sono sotto il bicchiere: quanti sono? Scrivete il numero nella casella.»",
+     "first": "Conta con la classe sei gessetti, poi coprine alcuni con un foglio e lasciane in vista quattro. «Erano sei. Quanti ce ne sono sotto?» Due bambini spiegano come l’hanno trovato.",
+     "stuck": "Fagli disegnare un pallino alla volta accanto a quelli che vede, contando avanti fino al numero nel cerchio. I pallini nuovi sono quelli nascosti."
+    }
+   }
+  },
+  "1:bar-graphs": {
+   "byType": {
+    "G1-144": {
+     "say": "«Ogni barra racconta quanti sono. Qual è la barra più alta? Cerchiate qui sotto la sua immagine. Poi raccontate al compagno che cosa dicono le altre barre.»",
+     "first": "Chiedi chi preferisce il rosso, chi il giallo e chi il blu. Alla lavagna disegna una barra per ogni colore, un quadretto per ogni mano alzata. Che cosa si vede subito, senza contare?",
+     "stuck": "Fagli appoggiare il righello sopra le barre e farlo scendere piano. La prima barra che tocca è la più alta."
+    }
+   }
+  },
+  "K:dot-to-dot-sequence": {
+   "byType": {
+    "K-285": {
+     "say": "«Cercate l’1: si parte da lì. Seguite i numeri in ordine, senza saltarne nessuno. Che cosa compare?»",
+     "first": "Contate insieme fino a 20. Poi cercate sulla scheda l’1 e il 2 e tirate tutti insieme la prima linea.",
+     "stuck": "Fagli barrare nella striscia in fondo ogni numero già unito. Il primo che non è barrato è quello da cercare."
+    }
+   }
+  },
+  "1:picture-analogies": {
+   "byType": {
+    "G1-157": {
+     "say": "«Guardate la prima coppia: che cosa è cambiato? La seconda coppia deve cambiare nello stesso modo. Cerchiate l’immagine giusta.»",
+     "first": "Disegna alla lavagna un cerchio grande e uno piccolo. Accanto disegna un quadrato grande e un punto di domanda. Che cosa ci va? E perché non un altro cerchio?",
+     "stuck": "Copri le risposte con la mano. «Com’era prima? E dopo?» Quando ha detto che cosa cambia, scopri le risposte."
+    }
+   }
+  },
+  "1:true-false-equations": {
+   "byType": {
+    "G1-443": {
+     "say": "«Calcolate e confrontate. Se prima e dopo l’uguale c’è lo stesso numero, è vero: cerchiate il segno di spunta. Se i numeri sono diversi, è falso: cerchiate la croce.»",
+     "first": "Scrivi alla lavagna due uguaglianze, una vera e una falsa: 8 + 6 = 14 e 15 = 7 + 9. Chi dice «vero» alza la mano, chi dice «falso» incrocia le braccia. Il risultato può stare anche prima dell’uguale.",
+     "stuck": "Fagli scrivere il risultato, piccolo, sotto il calcolo. Poi confronta i due numeri: sono uguali?"
+    }
+   }
+  },
+  "1:measure-length-units": {
+   "byType": {
+    "G1-140": {
+     "say": "«Contate quanti quadretti è lungo ogni oggetto. Poi scrivete 1 accanto al più corto, 2 a quello di mezzo e 3 al più lungo.»",
+     "first": "Prendi tre cose da un astuccio e mettile sulla cattedra in ordine, dalla più corta alla più lunga, tutte con un capo sulla stessa riga. Sulla scheda si contano solo i quadretti che stanno sotto il disegno.",
+     "stuck": "Fagli scrivere accanto a ogni disegno, in piccolo, quanti quadretti misura. Poi si confrontano quei tre numeri."
+    }
+   }
+  }
+ }
 }

@@ -1,4 +1,134 @@
 {
- "$comment": "The sub packs of this language: written by scripts/sub-plans/lists/build-it-defs.js and build-it-weeks.js (names: lists/it-lessons.js; pages and lessons: the lane files, lists/_lanes.js). Never edited by hand.",
- "packs": []
+ "$comment": "The sub packs of this language: ONE 45-minute lesson of REVIEW for one subject and one school year, for one time of year (written by scripts/sub-plans/lists/build-it-defs.js) or for one week of a plan (position 'week', written by scripts/sub-plans/lists/build-it-weeks.js, which also sets the order of this file). Everything else is filled by scripts/sub-plans/assemble.js. status 'pilot' = noindex and linked from nowhere.",
+ "packs": [
+  {
+   "id": "itmat1-early",
+   "slug": "supplenza-matematica-classe-prima-autunno",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: autunno",
+   "metaTitle": "Supplenza di matematica, classe prima, autunno",
+   "metaDescription": "Supplenza di matematica, classe prima, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Numeri battuti: batti piano le nocche sulla cattedra, da una a dieci volte. I bambini ascoltano in silenzio e poi mostrano il numero con le dita. Dopo tre volte batte un bambino."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-groups",
+     "type": "K-641",
+     "pause": "In piedi! Di’ un numero fino a cinque: tutti fanno tanti saltelli sul posto, leggeri. Poi ci si siede piano, contando da cinque a zero."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "spare": true,
+     "together": "La fila che cambia: chiama cinque bambini in fila. La classe li guarda bene e chiude gli occhi, e intanto due si scambiano di posto. Chi si è spostato? Dov’era prima e dov’è adesso?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-middle",
+   "slug": "supplenza-matematica-classe-prima-inverno",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: inverno",
+   "metaTitle": "Supplenza di matematica, classe prima, inverno",
+   "metaDescription": "Supplenza di matematica, classe prima, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Indovina il numero: scrivi un numero fino a 20 su un foglietto e tienilo nascosto. I bambini fanno domande a cui si risponde solo sì o no: «È più grande di 10?» Segna alla lavagna quello che si è capito."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:make-10",
+     "type": "K-457",
+     "pause": "Marcia sul posto: venti passi contati insieme ad alta voce. Al venti tutti si fermano come statue e fanno un respiro lungo."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:bar-graphs",
+     "type": "G1-144"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Quante ne mancano a dieci? A coppie, uno mostra alcune dita e l’altro mostra quelle che mancano per arrivare a 10. Dopo cinque volte si cambia compagno."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-late",
+   "slug": "supplenza-matematica-classe-prima-primavera",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: primavera",
+   "metaTitle": "Supplenza di matematica, classe prima, primavera",
+   "metaDescription": "Supplenza di matematica, classe prima, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Il numero di oggi: scrivi 16 alla lavagna. A coppie i bambini cercano più calcoli possibili che danno 16. Raccoglietene otto e leggeteli insieme. La classe sceglie quello che nessuno si aspettava."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:true-false-equations",
+     "type": "G1-443",
+     "pause": "Allungatevi: prima più alti che potete, poi più larghi, poi piccoli piccoli. Tre respiri lenti e ci si siede."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:measure-length-units",
+     "type": "G1-140"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "spare": true,
+     "together": "Più lungo o più corto del banco? Di’ il nome di una cosa che si vede in classe. Chi pensa che sia più lunga del banco alza le braccia, chi pensa che sia più corta incrocia le braccia. Alla fine controllate le due più difficili con le spanne."
+    }
+   ]
+  }
+ ]
 }

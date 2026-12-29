@@ -2987,6 +2987,11 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-29 (1): DANISH mathematics pages of 2. and 3. klasse live
+- LIVE 01:00 (13a0f4cec): matematik 2. and 3. klasse with the thinking pages, 49 types, 735 sheets; four types and teaching points only for Danish (number dictation, the 50-øre coin, the calculator, figure sequences). Review 7 must, 49 should, all done; no key was wrong. 24 pages opened live.
+- New `stage-p/publish/m/registers.sh "<title>"`: after a commit with new points it rebuilds every curriculum register, runs the gates, commits and brings the server up to date (before: ten steps by hand).
+- Units dansk 3. klasse (19 units, 128 lessons): reviewed (45 must, 55 should), in the fix round. Units matematik 0. and 1. klasse: being written.
+
 ## 2026-12-28 (8): DANISH mathematics of 0. and 1. klasse, units of 2. klasse live; the Brazilian year whole; every package for Sunday cut
 - LIVE 21:20 (b0c66c173): matematik 0. and 1. klasse, 38 types, 570 sheets; two types only for Danish (ones first; names of the tens).
 - LIVE 23:55 (c5b98eda9): dansk 2. klasse, 17 units, 110 lessons, 17 checks, three evaluations of the year, 43 substitute lessons. Now 52 Danish units, 340 lessons. 20 pages opened, text measured at four widths: 0 findings.

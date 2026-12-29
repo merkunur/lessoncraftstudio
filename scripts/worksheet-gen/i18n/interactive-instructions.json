@@ -344,7 +344,7 @@
       "pt": "Toque na palavra que completa cada frase: o antônimo.",
       "nl": "Lees elke zin. Tik op het woord dat de zin afmaakt: het tegenovergestelde.",
       "sv": "Läs varje mening. Tryck på motsatsen till ordet efter \"inte\".",
-      "da": "Læs hver sætning. Tryk på det modsatte af ordet efter \"ikke\".",
+      "da": "Læs hver sætning. Tryk på det modsatte af ordet efter »ikke«.",
       "no": "Les hver setning. Trykk på ordet som fullfører setningen: det motsatte.",
       "fi": "Lue lause. Napauta sanaa, joka on sanan \"ei\" jälkeen tulevan sanan vastakohta."
     },
@@ -689,7 +689,7 @@
       "nl": "Rijmen de twee woorden? Tik op het vinkje of op het kruisje.",
       "sv": "Rimmar de två orden? Tryck på bocken eller krysset.",
       "no": "Rimer de to ordene? Trykk på haken eller krysset.",
-      "da": "Rimer de to ord? Tryk på fluebenet eller krydset.",
+      "da": "Rimer de to ord? Tryk på ja eller nej.",
       "fi": "Rimmaavatko sanat? Napauta O (oikein), jos ne rimmaavat, tai V (väärin), jos eivät."
     },
     "sort": {
@@ -1427,7 +1427,7 @@
       "pt": "Leia a multiplicação. Toque na matriz que combina com ela.",
       "nl": "Lees de keersom. Tik het rooster aan dat erbij past.",
       "sv": "Läs multiplikationen. Tryck på rutnätet som passar den.",
-      "da": "Læs multiplikationen. Tryk på den opstilling, der passer til den.",
+      "da": "Læs gangestykket. Tryk på den opstilling, der passer til det.",
       "no": "Les multiplikasjonen. Trykk på rutenettet som passer til den.",
       "fi": "Lue kertolasku. Napauta ruudukkoa, joka vastaa sitä."
     },
@@ -1595,7 +1595,7 @@
       "pt": "Resolva cada divisão. Toque na resposta com o resto correto.",
       "nl": "Reken elke deelsom uit. Tik het antwoord met de goede rest aan.",
       "sv": "Räkna ut varje division. Tryck på svaret med rätt rest.",
-      "da": "Regn hver division ud. Tryk på svaret med den rigtige rest.",
+      "da": "Regn hvert divisionsstykke ud. Tryk på svaret med den rigtige rest.",
       "no": "Regn ut hver divisjon. Trykk på svaret med riktig rest.",
       "fi": "Laske jokainen jakolasku. Napauta vastausta, jossa jakojäännös on pienempi kuin jakaja."
     }
@@ -1640,7 +1640,7 @@
       "pt": "Toque na figura que mostra a fração.",
       "nl": "Tik op het plaatje dat de breuk laat zien.",
       "sv": "Tryck på bilden som visar bråket.",
-      "da": "Tryk på billedet, der viser brøken.",
+      "da": "Tryk på det billede, der viser brøken.",
       "no": "Trykk på bildet som viser brøken.",
       "fi": "Napauta kuvaa, joka näyttää murtoluvun."
     },
@@ -1666,7 +1666,7 @@
       "pt": "A barra pequena é uma parte. Toque na barra que mostra o inteiro.",
       "nl": "De kleine staaf is één deel. Tik op de staaf die het geheel toont.",
       "sv": "Den lilla stapeln är en del. Tryck på stapeln som visar det hela.",
-      "da": "Den lille bjælke er én del. Tryk på bjælken, der viser det hele.",
+      "da": "Den lille bjælke er én del. Tryk på den bjælke, der viser det hele.",
       "no": "Den korte søylen er én del. Trykk på søylen som viser det hele.",
       "fi": "Pieni palkki on yksi osa. Napauta palkkia, joka näyttää kokonaisen."
     },
@@ -1679,7 +1679,7 @@
       "pt": "A barra pequena mostra a fração. Toque na barra que mostra o inteiro.",
       "nl": "De kleine staaf toont de breuk. Tik op de staaf die het geheel toont.",
       "sv": "Den lilla stapeln visar bråket. Tryck på stapeln som visar det hela.",
-      "da": "Den lille bjælke viser brøken. Tryk på bjælken, der viser det hele.",
+      "da": "Den lille bjælke viser brøken. Tryk på den bjælke, der viser det hele.",
       "no": "Den korte søylen viser brøken. Trykk på søylen som viser det hele.",
       "fi": "Pieni palkki näyttää murtoluvun. Napauta palkkia, joka näyttää kokonaisen."
     },
@@ -1876,7 +1876,7 @@
       "pt": "Toque na figura que é igual dos dois lados.",
       "nl": "Tik op het plaatje dat aan beide kanten hetzelfde is.",
       "sv": "Tryck på bilden som är likadan på båda sidor.",
-      "da": "Tryk på billedet, der er ens på begge sider.",
+      "da": "Tryk på det billede, der er ens på begge sider.",
       "no": "Trykk på bildet som er likt på begge sider.",
       "fi": "Napauta kuvaa, joka on molemmilta puolilta samanlainen."
     },
@@ -2021,7 +2021,7 @@
       "pt": "Cuidado — a escala conta de 5 em 5! Toque no valor de cada barra.",
       "nl": "Let op — de schaal gaat met sprongen van 5! Tik op de waarde van elke staaf.",
       "sv": "Se upp — skalan går i steg om 5! Tryck på värdet för varje stapel.",
-      "da": "Pas på — skalaen går i spring på 5! Tryk på værdien af hver søjle.",
+      "da": "Pas på: Skalaen går i spring på 5! Tryk på værdien af hver søjle.",
       "no": "Pass på — skalaen går i steg på 5! Trykk på verdien til hver søyle.",
       "fi": "Huomaa: asteikko etenee viiden välein! Napauta jokaisen pylvään arvoa."
     },
@@ -2073,7 +2073,7 @@
       "pt": "Conte os X acima de cada número. Toque em quantos são.",
       "nl": "Tel de kruisjes boven elk getal. Tik op hoeveel.",
       "sv": "Räkna X-en ovanför varje tal. Tryck på hur många.",
-      "da": "Tæl X-mærkerne over hvert tal. Tryk på hvor mange.",
+      "da": "Tæl krydserne over hvert tal. Tryk på det rigtige tal.",
       "no": "Tell kryssene over hvert tall. Trykk på hvor mange.",
       "fi": "Laske X-merkit jokaisen luvun yllä. Napauta, montako."
     },
@@ -2125,7 +2125,7 @@
       "pt": "Leia o quadro de tracinhos. Toque em uma caixa para cada tracinho e monte cada barra.",
       "nl": "Lees de turftabel. Tik voor elk turfje een vakje aan en bouw zo elke staaf.",
       "sv": "Läs strecktabellen. Tryck på en ruta för varje streck och bygg varje stapel.",
-      "da": "Læs tællestregskemaet. Tryk på en rude for hver streg og byg hver søjle.",
+      "da": "Læs tællestregskemaet. Tryk på en rude for hver streg, og byg hver søjle.",
       "no": "Les tellestrektabellen. Trykk på en rute for hver strek og bygg hver søyle.",
       "fi": "Lue tukkimiehen kirjanpito. Napauta yksi ruutu jokaista merkkiä kohti ja rakenna pylväät."
     },
@@ -2259,7 +2259,7 @@
       "pt": "Meça os dois objetos. Toque no número de unidades que um deles tem a mais.",
       "nl": "Meet beide voorwerpen. Tik op het aantal eenheden dat het ene voorwerp langer is dan het andere.",
       "sv": "Mät båda sakerna. Tryck på hur många enheter längre den ena är.",
-      "da": "Mål begge ting. Tryk på, hvor mange enheder længere den ene er.",
+      "da": "Mål begge ting. Tryk på, hvor mange enheder den ene er længere end den anden.",
       "no": "Mål begge tingene. Trykk på hvor mange enheter lengre den ene er.",
       "fi": "Laske, montako ruutua pitkiä esineet ovat. Napauta lukua, joka kertoo, montako ruutua pidempi toinen on."
     },
@@ -2285,7 +2285,7 @@
       "pt": "Leia cada termômetro. Toque na temperatura que ele mostra.",
       "nl": "Lees elke thermometer. Tik op de temperatuur die hij toont.",
       "sv": "Läs varje termometer. Tryck på temperaturen den visar.",
-      "da": "Læs hvert termometer. Tryk på temperaturen, den viser.",
+      "da": "Læs hvert termometer. Tryk på den temperatur, det viser.",
       "no": "Les hvert termometer. Trykk på temperaturen det viser.",
       "fi": "Lue jokainen lämpömittari. Napauta lämpötilaa, jonka se näyttää."
     },
@@ -2471,7 +2471,7 @@
       "it": "Tocca l’immagine diversa. Quando hai finito, tocca «Controlla risposte».",
       "nl": "Tik op het plaatje dat anders is. Ben je klaar? Tik dan op ‘Antwoorden controleren’.",
       "sv": "Tryck på bilden som är annorlunda. Tryck på ”Kontrollera svar” när du är klar.",
-      "da": "Tryk på det billede, der er anderledes. Tryk på ”Kontroller svar”, når du er færdig.",
+      "da": "Tryk på det billede, der er anderledes. Tryk på »Kontroller svar«, når du er færdig.",
       "no": "Trykk på bildet som er annerledes. Trykk på «Sjekk svar» når du er ferdig.",
       "fi": "Napauta kuvaa, joka on erilainen. Kun olet valmis, napauta ”Tarkista vastaukset” -painiketta."
     },
@@ -2484,7 +2484,7 @@
       "it": "Guarda l’immagine 1 per tutto il tempo che vuoi, poi toccala per nasconderla. Ora tocca ogni cambiamento nell’immagine 2. Quando hai finito, tocca «Controlla risposte».",
       "nl": "Kijk zo lang als je wilt naar plaatje 1 en tik er dan op om het te verstoppen. Tik nu op elke verandering in plaatje 2. Ben je klaar? Tik dan op ‘Antwoorden controleren’.",
       "sv": "Titta på bild 1 så länge du vill och tryck sedan på den för att gömma den. Tryck nu på varje ändring i bild 2. Tryck på ”Kontrollera svar” när du är klar.",
-      "da": "Kig på billede 1, så længe du vil, og tryk så på det for at skjule det. Tryk nu på hver ændring i billede 2. Tryk på ”Kontroller svar”, når du er færdig.",
+      "da": "Kig på billede 1, så længe du vil, og tryk så på det for at skjule det. Tryk nu på hver ændring i billede 2. Tryk på »Kontroller svar«, når du er færdig.",
       "no": "Se på bilde 1 så lenge du vil, og trykk så på det for å skjule det. Trykk nå på hver endring i bilde 2. Trykk på «Sjekk svar» når du er ferdig.",
       "fi": "Katso kuvaa 1 niin kauan kuin haluat ja piilota se sitten napauttamalla sitä. Napauta nyt jokaista kuvan 2 muutosta. Kun olet valmis, napauta ”Tarkista vastaukset” -painiketta."
     },
@@ -2497,7 +2497,7 @@
       "it": "Tocca le due immagini identiche. Quando hai finito, tocca «Controlla risposte».",
       "nl": "Tik op de twee plaatjes die precies hetzelfde zijn. Ben je klaar? Tik dan op ‘Antwoorden controleren’.",
       "sv": "Tryck på de två bilder som är precis likadana. Tryck på ”Kontrollera svar” när du är klar.",
-      "da": "Tryk på de to billeder, der er helt ens. Tryk på ”Kontroller svar”, når du er færdig.",
+      "da": "Tryk på de to billeder, der er helt ens. Tryk på »Kontroller svar«, når du er færdig.",
       "no": "Trykk på de to bildene som er helt like. Trykk på «Sjekk svar» når du er ferdig.",
       "fi": "Napauta kahta kuvaa, jotka ovat täsmälleen samanlaiset. Kun olet valmis, napauta ”Tarkista vastaukset” -painiketta."
     }
@@ -2936,7 +2936,7 @@
       "pt": "Olhe o ponto. Toque na dezena mais próxima dele.",
       "nl": "Kijk naar de stip. Tik op het tiental waar het dichter bij ligt.",
       "sv": "Titta på pricken. Tryck på tiotalet som den är närmast.",
-      "da": "Se på prikken. Tryk på den tier, den er tættest på.",
+      "da": "Se på prikken. Tryk på den tier, prikken er tættest på.",
       "no": "Se på prikken. Trykk på tieren den er nærmest.",
       "fi": "Katso pistettä. Napauta kymmenlukua, jota se on lähempänä."
     },
@@ -2949,7 +2949,7 @@
       "pt": "Olhe o ponto. Toque na centena mais próxima dele.",
       "nl": "Kijk naar de stip. Tik op het honderdtal waar het dichter bij ligt.",
       "sv": "Titta på pricken. Tryck på hundratalet som den är närmast.",
-      "da": "Se på prikken. Tryk på det hundrede, den er tættest på.",
+      "da": "Se på prikken. Tryk på det hele hundrede, prikken er tættest på.",
       "no": "Se på prikken. Trykk på hundreren den er nærmest.",
       "fi": "Katso pistettä. Napauta satalukua, jota se on lähempänä."
     },
@@ -3031,7 +3031,7 @@
       "pt": "Procure a palavra certa no banco de palavras. Toque no quadrinho e escreva a palavra.",
       "nl": "Zoek het goede woord in de woordenlijst bovenaan. Tik op het vak en typ het woord.",
       "sv": "Hitta rätt ord i ordbanken. Tryck på rutan och skriv ordet.",
-      "da": "Find det ord i ordbanken, der passer til tallet. Tryk på feltet, og skriv ordet.",
+      "da": "Find det ord i ordkassen, der passer til tallet. Tryk på feltet, og skriv ordet.",
       "no": "Finn det riktige tallordet i ordbanken øverst. Trykk på ruten og skriv det.",
       "fi": "Etsi sanapankista oikea lukusana. Napauta ruutua ja kirjoita sana."
     }
@@ -3072,7 +3072,7 @@
       "pt": "Divida as figuras entre os dois amigos. Digite quantas cada um recebe e quantas sobram. O total de figuras é par ou ímpar? Toque na resposta.",
       "nl": "Verdeel de plaatjes tussen de twee vrienden. Typ hoeveel elk kind krijgt en wat er overblijft. Is het aantal plaatjes even of oneven? Tik op het goede woord.",
       "sv": "Dela bilderna mellan de två kompisarna. Skriv in hur många var och en får och hur många som blir över. Är antalet bilder udda eller jämnt? Tryck på rätt ord.",
-      "da": "Del billederne mellem de to venner. Skriv hvor mange hver får, og hvad der er til overs. Er antallet af billeder lige eller ulige? Tryk på det rigtige ord.",
+      "da": "Del billederne mellem de to venner. Skriv, hvor mange hver får, og hvad der er til overs. Er antallet lige eller ulige? Tryk på det rigtige ord.",
       "no": "Del bildene likt mellom de to vennene. Skriv inn hvor mange hver får og hvor mange som blir til overs. Er antallet bilder partall eller oddetall? Trykk på riktig ord.",
       "fi": "Jaa kuvat kahden kaverin kesken. Kirjoita, montako kumpikin saa ja montako jää yli. Onko kuvien määrä parillinen vai pariton? Napauta oikeaa sanaa."
     },
@@ -3085,7 +3085,7 @@
       "pt": "Conte as figuras de dois em dois. Digite quantos pares você fez. O número de figuras é par ou ímpar? Toque na resposta.",
       "nl": "Tel de plaatjes in paren. Typ hoeveel paren je hebt gemaakt. Is het aantal plaatjes even of oneven? Tik op het goede woord.",
       "sv": "Räkna bilderna två och två. Skriv in hur många par du gjorde. Är antalet bilder udda eller jämnt? Tryck på rätt ord.",
-      "da": "Tæl billederne to og to. Skriv hvor mange par du har lavet. Er antallet af billeder lige eller ulige? Tryk på det rigtige ord.",
+      "da": "Tæl billederne to og to. Skriv, hvor mange par du har lavet. Er antallet lige eller ulige? Tryk på det rigtige ord.",
       "no": "Tell bildene to og to. Skriv inn hvor mange par du fikk. Er antallet bilder partall eller oddetall? Trykk på riktig ord.",
       "fi": "Laske kuvat pareittain. Kirjoita, montako paria sait. Onko kuvien määrä parillinen vai pariton? Napauta oikeaa sanaa."
     },
@@ -3273,7 +3273,7 @@
       "pt": "Toque em um quadrinho e digite quantas horas passaram.",
       "nl": "Tik op een vakje en typ hoeveel uur er voorbij is.",
       "sv": "Tryck på en ruta och skriv in hur många timmar som gick.",
-      "da": "Tryk på et felt, og skriv hvor mange timer der gik.",
+      "da": "Tryk på et felt, og skriv, hvor mange timer der er gået.",
       "no": "Trykk på en rute og skriv inn hvor mange timer som gikk.",
       "fi": "Napauta ruutua ja kirjoita, montako tuntia kului."
     },
@@ -3448,7 +3448,7 @@
       "pt": "Toque no certo se a frase for verdadeira ou no xis se for falsa.",
       "nl": "Tik op het vinkje als de zin klopt, of op het kruisje als hij niet klopt.",
       "sv": "Tryck på bocken om meningen stämmer, eller på krysset om den inte stämmer.",
-      "da": "Tryk på fluebenet, hvis sætningen er rigtig, eller på krydset, hvis den er forkert.",
+      "da": "Er sætningen rigtig? Tryk på ja eller nej.",
       "no": "Trykk på haken hvis setningen er sann, eller på krysset hvis den er usann.",
       "fi": "Ruudukossa O tarkoittaa kyllä ja V ei. Napauta O (oikein), jos lause on totta, tai V (väärin), jos se ei ole totta."
     }

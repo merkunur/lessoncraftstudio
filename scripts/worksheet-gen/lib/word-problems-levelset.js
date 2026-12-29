@@ -71,7 +71,8 @@ function nounsFor(theme, loc) {
   const B2 = require('./b2-common.js');
   for (const n of labelSafeNouns(theme)) {
     if (!allow.has(n.noun)) continue;
-    if (n.noun === 'tiara' && loc === 'fi') continue;   // (2026-12-27) the picture is a crown; the other languages follow with their renewal (DEFECT-QUEUE.md)
+    if (n.noun === 'crown' && loc === 'da') continue;   // (2026-12-29) «5 kroner» is money
+    if (n.noun === 'tiara' && (loc === 'fi' || loc === 'da')) continue;   // (2026-12-27) the picture is a crown; the other languages follow with their renewal (DEFECT-QUEUE.md)
     // (2026-11-30, BRIEF-4 item 21: the locale's exclusions of every label page — the plum drawn as an apple, pt «clementina»)
     if (B2.excluded(n.vocabKey, loc) || B2.picExcluded(theme, n.noun, loc)) continue;
     const en = labels(n.vocabKey, 'en');
@@ -142,6 +143,7 @@ const CONTAINER = {
 // theme the plate frames speak of shelves. One row per language; a language without a row keeps its frames.
 const PLATE_THEMES = /^(fruits|bakery|desserts and sweets|food)\b/i;
 const SHELF = { no: [[/tallerkenene/g, 'hyllene'], [/tallerkener/g, 'hyller'], [/tallerken/g, 'hylle']],
+  da: [[/tallerkenerne/g, 'hylderne'], [/tallerkener/g, 'hylder'], [/tallerken/g, 'hylde']],   // (2026-12-29, da-defects) « 6 rygsække på tallerkener »
   // Finnish: boxes ("Pöydällä on 3 hyllyä" is none); a box is entered, so the case changes with the word
   fi: [[/jokaiselle lautaselle/g, 'jokaiseen laatikkoon'], [/lautaselle/g, 'laatikkoon'], [/lautasille/g, 'laatikoihin'], [/lautasilla/g, 'laatikoissa'], [/lautasta/g, 'laatikkoa']] };
 // (2026-12-27, fi-defects) things no child hands out to friends and no shop sells by the packet ("3 lasta jakaa 12 tiaraa", "Jokainen lapsi saa 6 purkkia",
@@ -154,7 +156,10 @@ const FI_BOX = [[/\{name\} jakaa (\{n1\} \{noun\}) tasan \{n2\} kaverille\. Kuin
   [/\{name\} jakaa kaikki (\{n1\} \{noun\})\. Jokainen lapsi saa \{n2\} \{noun\}\. Kuinka monta lasta saa \{n2\} \{noun\}\?/, '{name} pakkaa kaikki $1. Jokaiseen laatikkoon tulee {n2} {noun}. Kuinka monta laatikkoa {name} tarvitsee?'],
   [/\{name\} ostaa \{n1\} pakettia\. Jokaisessa paketissa on (\{n2\} \{noun\})\. Kuinka monta \{noun\} \{name\} ostaa yhteensä\?/, 'Varastossa on {n1} laatikkoa. Jokaisessa laatikossa on $1. Kuinka monta {noun} laatikoissa on yhteensä?']];
 /** the frame of a NEW page as its theme needs it: plates for things eaten from one, shelves for everything else; fi: as its noun needs it (FI_STORED) */
-function plateOrShelf(tpl, theme, loc, noun) { const t = !SHELF[loc] || PLATE_THEMES.test(theme) ? tpl : SHELF[loc].reduce((s, [a, b]) => s.replace(a, b), tpl); return loc === 'fi' && FI_STORED.has(noun) ? FI_BOX.reduce((s, [a, b]) => s.replace(a, b), t) : t; }
+// (2026-12-29, da) what is eaten keeps its plate whatever the theme: vegetables, and the food among the toys and feasts
+const EATEN = /^(candy|candy_cane|chocolate|chocolate_bar|cookie|egg|carrot|gingerbread|gingerbread_man|lollipop|bread)$/;
+const eaten = (theme, loc, noun) => loc === 'da' && (/^vegetables\b/i.test(theme) || EATEN.test(noun || ''));
+function plateOrShelf(tpl, theme, loc, noun) { const t = !SHELF[loc] || PLATE_THEMES.test(theme) || eaten(theme, loc, noun) ? tpl : SHELF[loc].reduce((s, [a, b]) => s.replace(a, b), tpl); return loc === 'fi' && FI_STORED.has(noun) ? FI_BOX.reduce((s, [a, b]) => s.replace(a, b), t) : t; }
 /** true when a frame suits the noun (a NEW page): no big thing in a bag or a basket */
 function frameFits(tpl, noun, loc) { return !(LARGE.has(noun) && CONTAINER[loc] && CONTAINER[loc].test(tpl)); }
 /** the largest count of a noun on a NEW page: a small thing up to max, anything else up to 20 */

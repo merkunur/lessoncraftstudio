@@ -34,8 +34,8 @@
    "smallest": "Ympyröi joka rivin PIENIN."
   },
   "da": {
-   "largest": "Indkreds den STØRSTE i hver række.",
-   "smallest": "Indkreds den MINDSTE i hver række."
+   "largest": "Sæt ring om den STØRSTE i hver række.",
+   "smallest": "Sæt ring om den MINDSTE i hver række."
   },
   "it": {
    "largest": "Cerchia quello PIÙ GRANDE in ogni fila.",
@@ -84,8 +84,8 @@
    "smallest": "Ympyröi joka rivin MATALIN."
   },
   "da": {
-   "largest": "Indkreds den HØJESTE i hver række.",
-   "smallest": "Indkreds den LAVESTE i hver række."
+   "largest": "Sæt ring om den HØJESTE i hver række.",
+   "smallest": "Sæt ring om den LAVESTE i hver række."
   },
   "it": {
    "largest": "Cerchia quello PIÙ ALTO in ogni fila.",
@@ -134,8 +134,8 @@
    "smallest": "Ympyröi joka rivin LYHYIN."
   },
   "da": {
-   "largest": "Indkreds den LÆNGSTE i hver række.",
-   "smallest": "Indkreds den KORTESTE i hver række."
+   "largest": "Sæt ring om den LÆNGSTE i hver række.",
+   "smallest": "Sæt ring om den KORTESTE i hver række."
   },
   "it": {
    "largest": "Cerchia quello PIÙ LUNGO in ogni fila.",
@@ -184,8 +184,8 @@
    "smallest": "Ympyröi joka rivin PIENIN muoto."
   },
   "da": {
-   "largest": "Indkreds den STØRSTE figur i hver række.",
-   "smallest": "Indkreds den MINDSTE figur i hver række."
+   "largest": "Sæt ring om den STØRSTE figur i hver række.",
+   "smallest": "Sæt ring om den MINDSTE figur i hver række."
   },
   "it": {
    "largest": "Cerchia la forma PIÙ GRANDE in ogni fila.",
@@ -234,8 +234,8 @@
    "lighter": "Mieti oikeaa elämää! Ympyröi KEVYEMPI."
   },
   "da": {
-   "heavier": "Tænk på det virkelige liv! Indkreds den TUNGESTE.",
-   "lighter": "Tænk på det virkelige liv! Indkreds den LETTESTE."
+   "heavier": "Tænk på, hvor meget de vejer i virkeligheden! Sæt ring om den TUNGESTE.",
+   "lighter": "Tænk på, hvor meget de vejer i virkeligheden! Sæt ring om den LETTESTE."
   },
   "it": {
    "heavier": "Pensa alla vita reale! Cerchia quello PIÙ PESANTE.",
@@ -330,8 +330,8 @@
    "fewer": "Katso molempia ryhmiä. Ympyröi ryhmä, jossa on VÄHEMMÄN."
   },
   "da": {
-   "more": "Se på begge grupper. Indkreds den gruppe, der har FLEST.",
-   "fewer": "Se på begge grupper. Indkreds den gruppe, der har FÆRREST."
+   "more": "Se på begge grupper. Sæt ring om den gruppe, der har FLEST.",
+   "fewer": "Se på begge grupper. Sæt ring om den gruppe, der har FÆRREST."
   },
   "it": {
    "more": "Guarda i due gruppi. Cerchia il gruppo che ne ha DI PIÙ.",

@@ -47,7 +47,7 @@
     },
     "mirror-pair": {
       "title": "Spejlvendt billede: find fejlene",
-      "instruction": "Billede 2 er spejlvendt: Sæt en ring om de 4 ting, der stadig er anderledes (noget kan mangle), sæt kryds for hver, og fold langs linjen og tjek."
+      "instruction": "Billede 2 er spejlvendt: Sæt en ring om de 4 ting, der stadig er anderledes (noget kan mangle), sæt kryds for hver, fold langs linjen, og tjek."
     },
     "missing": {
       "title": "Hvad mangler i billedet?",

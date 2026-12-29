@@ -26,15 +26,15 @@
   "strings": {
     "K-355": {
       "title": "De fem sanser",
-      "instruction": "Tegn en streg fra hvert billede til den del af kroppen, du bruger til det."
+      "instruction": "Hvilken sans bruger du mest til hver ting? Tegn en streg fra hvert billede til den del af kroppen, du sanser med."
     },
     "G1-357": {
       "title": "Sanserne: sortér efter sansen",
-      "instruction": "Se på hvert billede, og tegn en streg fra prikken til kassen med den sans, du bruger til det."
+      "instruction": "Hvilken sans bruger du mest til hver ting? Tegn en streg fra prikken til kassen med den sans."
     },
     "G1-358": {
       "title": "Sanserne: hvilken sans bruger du?",
-      "instruction": "Hvilken sans bruger du til hvert billede? Sæt ring om den del af kroppen, du bruger."
+      "instruction": "Hvilken sans bruger du mest til hver ting? Sæt ring om den del af kroppen, du sanser med."
     },
     "G1-359": {
       "title": "Sanserne: hvilket billede passer ikke?",
@@ -46,7 +46,7 @@
     },
     "G1-361": {
       "title": "Sanserne: jeg kan høre ...",
-      "instruction": "Gør hver sætning færdig. Skriv hvad du kan høre, se, lugte, smage og føle."
+      "instruction": "Gør hver sætning færdig. Skriv, hvad du kan høre, se, lugte, smage og føle."
     }
   },
   "strand": "Natur/teknologi"

@@ -586,7 +586,7 @@
     },
     "G2-340": {
       "title": "Faktakort med ordbank: {L}",
-      "instruction": "Find hver rigtig oplysning i ordbanken, og skriv den i den rigtige række på faktakortet. Gør så sætningen nederst færdig."
+      "instruction": "Find hver rigtig oplysning i ordkassen, og skriv den i den rigtige række på faktakortet. Gør så sætningen nederst færdig."
     },
     "G2-341": {
       "title": "Faktakort: skriv tre sætninger om {L}",

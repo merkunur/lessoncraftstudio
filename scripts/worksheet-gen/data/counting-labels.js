@@ -17,7 +17,7 @@ module.exports = {
   it: { oneMore: '1 in più', oneLess: '1 in meno', same: 'Stessa quantità?', example: 'Esempio' },
   nl: { oneMore: '1 meer', oneLess: '1 minder', same: 'Evenveel?', example: 'Voorbeeld' },
   sv: { oneMore: '1 till', oneLess: '1 färre', same: 'Lika många?', yes: 'ja', no: 'nej', example: 'Exempel' },
-  da: { oneMore: '1 mere', oneLess: '1 færre', same: 'Lige mange?', example: 'Eksempel' },
+  da: { oneMore: '1 mere', oneLess: '1 færre', same: 'Lige mange?', yes: 'ja', no: 'nej', example: 'Eksempel' },
   no: { oneMore: '1 til', oneLess: '1 færre', same: 'Like mange?', example: 'Eksempel' },
   fi: { oneMore: '1 lisää', oneLess: '1 vähemmän', same: 'Yhtä monta?', yes: 'kyllä', no: 'ei', example: 'Esimerkki' },
 };

@@ -466,7 +466,8 @@ module.exports = {
    * [min, max] and the slack under the last row).
    */
   async _verifyFace(page) {
-    return page.evaluate(() => {
+    return page.evaluate((LS) => {
+      const own = (noun, file) => !!(((LS || {})[(document.documentElement.lang || '').slice(0, 2)] || {})[noun] || []).includes(file);   // a language's own picture
       const fails = [];
       const SENSES = ['hear', 'see', 'smell', 'taste', 'touch'];
       const ORGANS = ['eye', 'ear', 'nose', 'tongue', 'hand'];
@@ -511,7 +512,7 @@ module.exports = {
         if (nouns.has(noun)) fails.push(`${what}: noun "${noun}" appears twice on the page`);
         nouns.add(noun);
         const p = pic(el, what, minPx);
-        if (p && p.file !== noun) fails.push(`${what}: picture "${p.file}" ≠ stamped noun "${noun}"`);
+        if (p && p.file !== noun && !own(noun, p.file)) fails.push(`${what}: picture "${p.file}" ≠ stamped noun "${noun}"`);
         if (p && p.dir === 'body parts') fails.push(`${what}: an organ picture as an object`);
         return { sense: s, noun, p };
       };
@@ -633,7 +634,7 @@ module.exports = {
           if (nouns.has(noun)) fails.push(`${what}: noun "${noun}" appears twice on the page`);
           nouns.add(noun);
           const p = pic(obj, what + ' object', picPx);
-          if (p && p.file !== noun) fails.push(`${what}: picture "${p.file}" ≠ stamped noun "${noun}"`);
+          if (p && p.file !== noun && !own(noun, p.file)) fails.push(`${what}: picture "${p.file}" ≠ stamped noun "${noun}"`);
           if (p && p.dir === 'body parts') fails.push(`${what}: an organ picture as the object`);
           count[s] = (count[s] || 0) + 1;
           const strip = row.querySelector('[data-lcs-chips]');
@@ -840,14 +841,15 @@ module.exports = {
         return fails;
       }
       return [`unknown layout "${layout}"`];
-    });
+    }, require('../../lib/colour-art.js').localFileStems());
   },
 
   /** Re-derives the whole base from the stamps + geometry (runs in page.evaluate: no require); a face root (data-lcs-layout ≠ base) is handed to _verifyFace. */
   async verify(page) {
     const layout = await page.evaluate(() => { const r = document.querySelector('[data-ws-content][data-lcs-five-senses]'); return r ? (r.dataset.lcsLayout || null) : null; });
     if (layout && layout !== 'base') return this._verifyFace(page);
-    return page.evaluate(() => {
+    return page.evaluate((LS) => {
+      const own = (noun, file) => !!(((LS || {})[(document.documentElement.lang || '').slice(0, 2)] || {})[noun] || []).includes(file);   // a language's own picture
       const fails = [];
       const SENSES = ['hear', 'see', 'smell', 'taste', 'touch'];
       const ORGAN_OF = { hear: 'ear', see: 'eye', smell: 'nose', taste: 'tongue', touch: 'hand' };
@@ -890,7 +892,7 @@ module.exports = {
         if (nouns.has(noun)) fails.push(`${what}: noun "${noun}" appears twice`);
         nouns.add(noun);
         const p = pic(el, what);
-        if (p && p.file !== noun) fails.push(`${what}: picture "${p.file}" ≠ stamped noun "${noun}"`);
+        if (p && p.file !== noun && !own(noun, p.file)) fails.push(`${what}: picture "${p.file}" ≠ stamped noun "${noun}"`);
         if (p && p.dir === 'body parts') fails.push(`${what}: an organ picture on the object side`);
         if (el.textContent.trim()) fails.push(`${what}: prints text`);
       });
@@ -930,7 +932,7 @@ module.exports = {
       const ld = left[0] && left[0].querySelector('.ws-match-dot--right'), rd = right[0] && right[0].querySelector('.ws-match-dot--left');
       if (ld && rd) { const zone = rd.getBoundingClientRect().left - ld.getBoundingClientRect().right; if (zone < 120) fails.push(`line zone ${Math.round(zone)} px < 120`); }
       return fails;
-    });
+    }, require('../../lib/colour-art.js').localFileStems());
   },
 };
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-355'));

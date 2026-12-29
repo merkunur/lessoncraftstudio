@@ -91,22 +91,6 @@
           ]
         },
         {
-          "theme": "vehicles",
-          "noun": "ship",
-          "key": "ship",
-          "word": "skib",
-          "graphemes": [
-            "s",
-            "k",
-            "i",
-            "b"
-          ],
-          "pos": 0,
-          "split": [
-            "skib"
-          ]
-        },
-        {
           "theme": "furniture",
           "noun": "chair",
           "key": "chair",

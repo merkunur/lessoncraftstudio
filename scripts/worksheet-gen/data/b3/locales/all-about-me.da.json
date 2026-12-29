@@ -21,7 +21,7 @@
       "pet": "Mit yndlingskæledyr",
       "instrument": "Mit yndlingsinstrument",
       "hobby": "Min yndlingshobby",
-      "treat": "Min yndlingsguf",
+      "treat": "Mit yndlingsguf",
       "bird": "Min yndlingsfugl",
       "bug": "Mit yndlingssmådyr",
       "sea": "Mit yndlingshavdyr",
@@ -269,7 +269,7 @@
     },
     "K-344": {
       "title": "Det er mig: sæt ord på ansigtet",
-      "instruction": "Skriv hvert ord fra ordbanken på den linje, der peger på den del af ansigtet. Tegn så dit eget ansigt."
+      "instruction": "Skriv hvert ord fra ordkassen på den linje, der peger på den del af ansigtet. Tegn så dit eget ansigt."
     },
     "K-345": {
       "title": "Jeg kan: sæt kryds ved det, du kan",

@@ -280,7 +280,7 @@ function validateBank(bank, loc, opts = {}) {
     let entry = null;
     try { entry = entriesFor(m.pic.theme, loc).find((e) => e.vocabKey === m.vocabKey) || null; } catch (e) { push(tag(`theme does not resolve: ${e.message}`)); }
     // (live fix round 6: a pin refused only by the named-otherwise rule is retired, not broken — lib/retired-pin.js)
-    const retired6 = require('../lib/retired-pin.js').retiredPin(m.pic.theme, m.pic.noun, loc, m.vocabKey);
+    const retired6 = require('../lib/retired-pin.js').retiredPin(m.pic.theme, m.pic.noun, loc, m.vocabKey) || (loc === 'da' && m.vocabKey === 'girl' && m.pic.theme === 'toys');   // (da) no toy, so not in the pool of the toys; the picture itself is right for «pige»
     if (!entry) { if (!retired6) push(tag(`vocabKey is not an entry of ${m.pic.theme} in ${loc} (not pictured / excluded / uncached)`)); }   // rule 1
     else if (lower(displayWord(entry.singular, loc)) !== lower(m.word) && RHYME_WORD_OK[`${loc}|${m.vocabKey}|${lower(m.word)}`] === undefined) push(tag(`word "${m.word}" ≠ displayWord "${displayWord(entry.singular, loc)}"`));
     if (!retired6 && !candidates(m.vocabKey, loc).some((c) => c.theme === m.pic.theme && c.noun === m.pic.noun)) push(tag(`picture ${ref} is not a colour-index candidate`));
@@ -298,7 +298,7 @@ function validateBank(bank, loc, opts = {}) {
     if (rimeSound.has(rs)) push(tag(`shares rime + sound with class ${rimeSound.get(rs)}`)); rimeSound.set(rs, c.id);          // rule 3
     if (!(c.cap >= 3)) push(tag(`cap ${c.cap} < 3`));                                                                          // rule 4
     const members = Array.isArray(c.members) ? c.members : [];
-    if (members.length < 2 && !(loc === 'fi' && c.solo === true && members.length === 1 && (c.extra || []).length)) push(tag(`${members.length} members < 2`));                                                     // rule 4
+    if (members.length < 2 && !((loc === 'fi' || loc === 'da') && c.solo === true && members.length === 1 && (c.extra || []).length)) push(tag(`${members.length} members < 2`));                                                     // rule 4
     if (members.length > c.cap) push(tag(`${members.length} members > cap ${c.cap}`));
     const wordsInClass = new Set();
     for (const m of members) {

@@ -131,7 +131,7 @@ module.exports = {
       return SBL_SCREEN.screenOrKey(built, ctx, loc);
     }
     const laneMeta = [];
-    const entries = entriesFor(theme, loc).filter(countable).filter((e) => !/\s/.test(e.singular.trim()) && !/\s/.test(e.plural.trim()))
+    const entries = entriesFor(theme, loc).filter(countable).filter((e) => !(loc === 'da' && e.vocabKey === 'crown')).filter((e) => !/\s/.test(e.singular.trim()) && !/\s/.test(e.plural.trim()))   // («fire kroner» is money, 2026-12-29)
       // Level Set (new pages only): a Grade 1 child must be able to READ the noun — no 11+-letter words
       // (a Danish dinosaur page printed "argentinosauruser")
       .filter((e) => published || ([...e.plural.trim()].length <= 10 && [...e.singular.trim()].length <= 10))

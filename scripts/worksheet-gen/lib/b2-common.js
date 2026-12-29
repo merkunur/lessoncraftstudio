@@ -56,19 +56,27 @@ const KICK_SCOOTER = ['fr', 'it', 'pt', 'nl', 'sv', 'da', 'no', 'fi'];
 // pictures that do not belong to their theme in a language. sv, 2026-12-22 (defect queue): a farm page never shows a crab or a camel; the
 // pocket gopher lives in no Swedish wood. The other languages carry the same farm theme: they follow with their own batch (add the
 // locale here, then rebuild its pages). offTheme() is for the types that take a theme without entriesFor (K-236)
-const OFF_THEME = { ...Object.fromEntries(['antelope', 'camel', 'crab', 'fish', 'swan', 'unicorn', 'yak'].map((n) => ['farm animals bw/' + n, n === 'swan' ? ['sv'] : ['sv', 'fr', 'nl', 'no', 'en', 'de', 'fi']])), 'forest creatures/gopher': ['sv', 'fr', 'nl', 'no', 'de', 'fi'], 'forest creatures/raccoon': ['sv', 'fr', 'nl', 'no', 'fi'], 'forest creatures/eagle': ['sv', 'fr', 'nl', 'no', 'de', 'fi'],// (the eagle is the American bald eagle)
+const OFF_THEME = { ...Object.fromEntries(['antelope', 'camel', 'crab', 'fish', 'swan', 'unicorn', 'yak'].map((n) => ['farm animals bw/' + n, n === 'swan' ? ['sv'] : ['sv', 'fr', 'nl', 'no', 'en', 'de', 'fi', 'da']])), 'forest creatures/gopher': ['sv', 'fr', 'nl', 'no', 'de', 'fi', 'da'], 'forest creatures/raccoon': ['sv', 'fr', 'nl', 'no', 'fi', 'da'], 'forest creatures/eagle': ['sv', 'fr', 'nl', 'no', 'de', 'fi', 'da'],// (the eagle is the American bald eagle)
   // the drawing is another animal: a smooth green frog called «padda», an alpine chough with a red beak called «kråka» (art/WISHES.md)
   'forest creatures/toad': ['sv', 'fr'], 'birds 2/crow': ['sv'], 'miscellaneous/crow': ['sv'],   // (misc: a blackbird; fr shows its own black crow, lib/colour-art.js LOC_PICTURES)
-  'colors/orange': ['sv', 'fr', 'nl', 'no', 'de', 'fi'], 'colors/peach': ['sv', 'fr', 'nl', 'no', 'de', 'fi'],   // (a drop of paint called «apelsin», «persika» …
+  'colors/orange': ['sv', 'fr', 'nl', 'no', 'de', 'fi', 'da'], 'colors/peach': ['sv', 'fr', 'nl', 'no', 'de', 'fi', 'da'],   // (a drop of paint called «apelsin», «persika» …
   // … and, 2026-12-23, «viol» / «violette» / «Veilchen», «korall» / «corail», «lime» / «citron vert» / «Limette»: words for a flower, a sea
   //  animal and a fruit, not for a colour, in these languages; en keeps the names, its sentence pages leave them out: G2-274)
-  ...Object.fromEntries(['violet', 'coral', 'lime'].map((n) => ['colors/' + n, ['sv', 'fr', 'nl', 'no', 'de', 'fi']])),
+  ...Object.fromEntries(['violet', 'coral', 'lime'].map((n) => ['colors/' + n, ['sv', 'fr', 'nl', 'no', 'de', 'fi', 'da']])),
   'kitchen tools/kettle': ['fi'], 'camping/kettle': ['fi'], 'objects bw/kettle': ['fi'],   // (fi: a coffee pot, a stove kettle and a teapot, the word is vedenkeitin)
   'easter/cross': ['fi'], 'easter bw/cross': ['fi'], 'easter bw/bible': ['fi'],   // (fi: a sign of faith is no thing to count or to colour in a maths or word page)
-  'birds 2/crane': ['fi'],   // (fi: the drawing is a white stork, the word is kurki)
-  'colors/scarlet': ['no', 'fr', 'fi'] };   // beside the red drop a child of the age sees two red ones
+  'colors/scarlet': ['no', 'fr', 'fi', 'da'],
+  // (2026-12-29, da-defects) the drawing is not what the Danish word says: a seal «hvalros», a coin purse «håndtaske», a child «pige» among the toys, a lidded glass
+  //  «krukke», a dough scraper «paletkniv», a long-sleeved top «skjorte», a wardrobe «garderobe» (a cloakroom), a chilli «peberfrugt», a beach parasol «paraply», an egg
+  //  «engel», a lamp «lys», a crown «tiara», swimming goggles named «skibriller», a red forget-me-not, a star flower «blåklokke»; and out of their place:
+  //  a raccoon in a Danish wood, an owl among the farm animals, a rain umbrella on the beach. «Lunefuld», «væmmet» and «karmin» are no words of this age
+  ...Object.fromEntries(['sea life bw/walrus', 'accessories/purse', 'toys/girl', 'kitchen bw/jar', 'kitchen bw/spatula', 'kitchen tools/spatula', 'apparel bw/shirt', 'around the house/wardrobe',
+    'furniture bw/wardrobe', 'home bw 2/wardrobe', 'around the house/heater', 'vegetables bw 2/pepper', 'beach bw/umbrella', 'beach bw 2/umbrella', 'beach/umbrella', 'summer/umbrella', 'easter bw 2/angel',
+    'household bw/light', 'household bw/curtain', 'accessories/tiara', 'accessories/goggles', 'flowers/forget-me-not', 'flowers/bluebell', 'flowers/snowdrop', 'flowers/trillium',
+    'camping/raccoon', 'farm animals/owl', 'emotions/capricious', 'emotions/disgusted', 'colors/crimson', 'birds 2/crane', '4th of july/liberty'].map((k) => [k, k === 'birds 2/crane' ? ['fi', 'da'] : ['da']])) };   // scarlet: beside the red drop a child of the age sees two red ones
 const offTheme = (theme, noun, loc) => (OFF_THEME[(String(theme) + '/' + String(noun)).toLowerCase()] || []).includes(loc);
 const B2_EXCLUDE_PIC = { 'vehicles/scooter': KICK_SCOOTER, 'toys/scooter': KICK_SCOOTER, 'sports bw/scooter': KICK_SCOOTER, 'vehicles bw/scooter': KICK_SCOOTER, ...OFF_THEME };
+delete B2_EXCLUDE_PIC['toys/girl'];   // no toy: out of the theme toys (safeNouns); a rhyme page may show her («pige» – «stige»)
 // 2026-11-30 (BRIEF-4 items 18-21, lib/picture-rules-r4.js NAMED_PIC): a dartboard printed «pil» / «Dartpfeil», a bat
 // printed «baseboll», four storks filed as «pelican», nl «straaljager» under a cartoon plane, pt «clementina»
 const R4 = require('./picture-rules-r4.js');
@@ -125,7 +133,7 @@ function picExcluded(theme, noun, loc) {
   return R4.namedPic(theme, noun, loc, keyOfPic(theme, noun));
 }
 /** labelSafeNouns minus the locale's exclusions — every b2 type that picks nouns goes through this. */
-function safeNouns(theme, loc) { return labelSafeNouns(theme).filter((n) => !excluded(n.vocabKey, loc) && !picExcluded(theme, n.noun, loc)); }
+function safeNouns(theme, loc) { return labelSafeNouns(theme).filter((n) => !excluded(n.vocabKey, loc) && !picExcluded(theme, n.noun, loc) && !(n.noun === 'girl' && offTheme(theme, n.noun, loc))); }
 
 // (live fix round 10b, RULINGS-10b B: a listed page's `poolAdd` — lib/in-place-grid.js added — joins drawings of another theme to
 // its theme pool; every other page: none, its pool as before)

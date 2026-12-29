@@ -22,7 +22,7 @@
   "qPrefix": "",
   "sortThingForm": "unique",
   "genderFilter": {},
-  "excludeThings": [],
+  "excludeThings": ["girl"],
   "avoidThings": ["bear", "nectarine", "lime"],
   "chipWidths": {
     "Hvem": 79.5,
@@ -334,12 +334,9 @@
     }
   ],
   "thingThemes": [
-    "animals",
     "fruits",
     "vehicles",
-    "toys",
-    "zoo animals",
-    "farm animals"
+    "toys"
   ],
   "numbers": [
     2,

@@ -9,7 +9,7 @@
     "no": { "left": "Sett ring rundt hvert bilde på VENSTRE side av streken.", "right": "Sett ring rundt hvert bilde på HØYRE side av streken." },
     "nl": { "left": "Omcirkel elk plaatje aan de LINKERkant van de lijn.", "right": "Omcirkel elk plaatje aan de RECHTERkant van de lijn." },
     "fi": { "left": "Ympyröi jokainen kuva viivan VASEMMALLA puolella.", "right": "Ympyröi jokainen kuva viivan OIKEALLA puolella." },
-    "da": { "left": "Indkreds hvert billede på VENSTRE side af stregen.", "right": "Indkreds hvert billede på HØJRE side af stregen." },
+    "da": { "left": "Sæt ring om hvert billede på VENSTRE side af stregen.", "right": "Sæt ring om hvert billede på HØJRE side af stregen." },
     "it": { "left": "Cerchia ogni immagine a SINISTRA della linea.", "right": "Cerchia ogni immagine a DESTRA della linea." },
     "es": { "left": "Encierra cada dibujo del lado IZQUIERDO de la línea.", "right": "Encierra cada dibujo del lado DERECHO de la línea." },
     "pt": { "left": "Circule cada figura do lado ESQUERDO da linha.", "right": "Circule cada figura do lado DIREITO da linha." }
@@ -23,7 +23,7 @@
     "no": { "top": "Sett ring rundt hvert bilde i ØVERSTE rad.", "middle": "Sett ring rundt hvert bilde i MIDTERSTE rad.", "bottom": "Sett ring rundt hvert bilde i NEDERSTE rad." },
     "nl": { "top": "Omcirkel elk plaatje in de BOVENSTE rij.", "middle": "Omcirkel elk plaatje in de MIDDELSTE rij.", "bottom": "Omcirkel elk plaatje in de ONDERSTE rij." },
     "fi": { "top": "Ympyröi jokainen kuva YLIMMÄLLÄ rivillä.", "middle": "Ympyröi jokainen kuva KESKIMMÄISELLÄ rivillä.", "bottom": "Ympyröi jokainen kuva ALIMMALLA rivillä." },
-    "da": { "top": "Indkreds hvert billede i den ØVERSTE række.", "middle": "Indkreds hvert billede i den MIDTERSTE række.", "bottom": "Indkreds hvert billede i den NEDERSTE række." },
+    "da": { "top": "Sæt ring om hvert billede i den ØVERSTE række.", "middle": "Sæt ring om hvert billede i den MIDTERSTE række.", "bottom": "Sæt ring om hvert billede i den NEDERSTE række." },
     "it": { "top": "Cerchia ogni immagine nella fila IN ALTO.", "middle": "Cerchia ogni immagine nella fila DI MEZZO.", "bottom": "Cerchia ogni immagine nella fila IN BASSO." },
     "es": { "top": "Encierra cada dibujo de la fila DE ARRIBA.", "middle": "Encierra cada dibujo de la fila DEL MEDIO.", "bottom": "Encierra cada dibujo de la fila DE ABAJO." },
     "pt": { "top": "Circule cada figura da fileira de CIMA.", "middle": "Circule cada figura da fileira do MEIO.", "bottom": "Circule cada figura da fileira de BAIXO." }
@@ -37,7 +37,7 @@
     "no": { "inside": "Sett ring rundt hvert bilde INNI den store figuren.", "outside": "Sett ring rundt hvert bilde UTENFOR den store figuren." },
     "nl": { "inside": "Omcirkel elk plaatje BINNEN de grote vorm.", "outside": "Omcirkel elk plaatje BUITEN de grote vorm." },
     "fi": { "inside": "Ympyröi jokainen kuva ison kuvion SISÄLLÄ.", "outside": "Ympyröi jokainen kuva ison kuvion ULKOPUOLELLA." },
-    "da": { "inside": "Indkreds hvert billede INDEN I den store figur.", "outside": "Indkreds hvert billede UDEN FOR den store figur." },
+    "da": { "inside": "Sæt ring om hvert billede INDEN I den store figur.", "outside": "Sæt ring om hvert billede UDEN FOR den store figur." },
     "it": { "inside": "Cerchia ogni immagine DENTRO la forma grande.", "outside": "Cerchia ogni immagine FUORI dalla forma grande." },
     "es": { "inside": "Encierra en un círculo cada dibujo que está DENTRO de la figura grande.", "outside": "Encierra en un círculo cada dibujo que está FUERA de la figura grande." },
     "pt": { "inside": "Circule cada figura que está DENTRO da forma grande.", "outside": "Circule cada figura que está FORA da forma grande." }

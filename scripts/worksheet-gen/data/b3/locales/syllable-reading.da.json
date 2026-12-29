@@ -1990,7 +1990,7 @@
     },
     "G1-334": {
       "title": "Læs stavelserne, og find billedet",
-      "instruction": "Læs hvert ord stavelse for stavelse. Find billedet i banken øverst, og skriv billedets nummer i kassen."
+      "instruction": "Læs hvert ord stavelse for stavelse. Find billedet i rækken øverst, og skriv dets nummer i kassen."
     }
   }
 }

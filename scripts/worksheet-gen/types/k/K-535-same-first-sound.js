@@ -86,7 +86,7 @@ module.exports = {
 
     const mark = !!(ctx && (ctx.answerKey || ctx.screen));
     const chip = (kind, right, path) => `<span class="ws-chip" style="width:${d.chip}px;height:${d.chip}px;padding:0;flex:0 0 auto" data-lcs-chip="${kind}"${mark && right ? ' data-lcs-correct="1"' : ''}>` +
-      `<svg xmlns="http://www.w3.org/2000/svg" width="${Math.round(d.chip * 0.72)}" height="${Math.round(d.chip * 0.72)}" viewBox="0 0 52 52" aria-hidden="true"><path d="${path}" fill="none" stroke="${T.teal}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
+      require('../../lib/yes-mark.js').wordMark(kind, d.chip, `<svg xmlns="http://www.w3.org/2000/svg" width="${Math.round(d.chip * 0.72)}" height="${Math.round(d.chip * 0.72)}" viewBox="0 0 52 52" aria-hidden="true"><path d="${path}" fill="none" stroke="${T.teal}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`) + '</span>';
     const img = (e, t) => `<img class="ws-icon" src="${fileUri(e.theme, e.noun)}" alt=""${t || ''} style="width:${d.px}px;height:${d.px}px;flex:0 0 auto">`;
     const html = order.map((c, ci) => `<div class="ws-card-stage" style="flex-direction:column;justify-content:center;align-items:center;padding:0;gap:0;min-width:0" data-ws-content data-lcs-first="1" data-lcs-same="${c.same ? 1 : 0}" data-lcs-letter-a="${c.a.letter}" data-lcs-letter-b="${c.b.letter}" data-lcs-word-a="${c.a.word}" data-lcs-word-b="${c.b.word}">` +
       `<div style="display:flex;align-items:center;gap:${Math.round(d.px * 0.35)}px;flex:0 0 auto">${img(c.a, KS.tap(2 * ci))}${img(c.b, KS.tap(2 * ci + 1))}</div>` +

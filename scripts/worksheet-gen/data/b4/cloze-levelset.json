@@ -10804,7 +10804,7 @@
     "id": "hund-postbud",
     "noun": "dog",
     "form": "sg",
-    "text": "En {gap} gør ad postbuddet.",
+    "text": "En {gap} gør ad pakkebuddet.",
     "fits": [
      "dog"
     ],
@@ -11164,7 +11164,7 @@
     "id": "kamel-pukkel",
     "noun": "camel",
     "form": "sg",
-    "text": "En {gap} har en pukkel og går i ørkenen.",
+    "text": "En {gap} har to pukler og går i ørkenen.",
     "fits": [
      "camel"
     ],

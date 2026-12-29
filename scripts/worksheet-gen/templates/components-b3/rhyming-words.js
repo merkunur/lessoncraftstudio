@@ -152,8 +152,8 @@ function yesNoChips({ px = 56, gap = 14 } = {}) {
   if (!(px >= 40)) throw new Error('yesNoChips: chip ' + px + ' px is below the tap floor');
   const glyph = Math.round(px * 0.72);
   const chip = (kind, d) => `<span class="ws-chip" style="width:${px}px;height:${px}px;padding:0;flex:0 0 auto" data-lcs-chip="${kind}">` +
-    svgRoot({ width: glyph, height: glyph, viewBox: '0 0 52 52', label: kind },
-      el('path', { d, fill: 'none', stroke: T.teal, 'stroke-width': 3.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }), { 'aria-hidden': 'true' }) +
+    require('../../lib/yes-mark.js').wordMark(kind, px, svgRoot({ width: glyph, height: glyph, viewBox: '0 0 52 52', label: kind },
+      el('path', { d, fill: 'none', stroke: T.teal, 'stroke-width': 3.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }), { 'aria-hidden': 'true' })) +
     '</span>';
   return `<div class="ws-choices" style="gap:${gap}px;padding-top:8px" data-lcs-yesno="1">${chip('yes', require('../../lib/yes-mark.js').yesMark('M14 27 l9 9 l17 -18', 52))}${chip('no', require('../../lib/yes-mark.js').noMark('M16 16 l20 20 M36 16 l-20 20', 52))}</div>`;
 }

@@ -217,6 +217,7 @@ const NO_WORD_TYPES = ['G1-143', 'G1-142', 'G2-209', 'G2-210', 'G2-211', 'G2-212
 // (2026-12-23, closing) the six languages alike: a nest with eggs (the library one shows two hens), a grown moose (two library drawings read as deer), a
 // peach that is no apple. Not where the page asks for a mirror line (G2-247, G2-248).
 const NOT_MIRROR = ['G2-247', 'G2-248'];
+const DUCKLING_STAYS = [...NOT_MIRROR, 'K-628', 'K-629', 'K-630', 'K-631', 'G2-235', 'G2-236', 'G1-139', 'G1-140'];   // (da) the readers tell of the duckling itself; a measured picture is not named, its page keeps its things
 const SHARED_PICTURES = {
   'spring/nest': { to: 'camping/nest', notTypes: NOT_MIRROR }, 'animals/moose': { to: 'zoo animals/moose', notTypes: NOT_MIRROR },
   'forest creatures/moose': { to: 'zoo animals/moose', notTypes: NOT_MIRROR }, 'at the supermarket/peach': 'fruits/peach',
@@ -317,6 +318,9 @@ const LOC_PICTURES = {
     'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
     'vehicles/taxi': 'sachunterricht/taxi-europa', 'vehicles/ambulance': 'sachunterricht/ambulans-norden', 'hospital/ambulance': 'sachunterricht/ambulans-norden',
     'around the house/mailbox': 'sachunterricht/postkasse-hus', 'post office/mailbox': 'sachunterricht/postkasse-hus',
+    'camping/rock': { to: 'sachunterricht/kivi', types: ['K-355', 'G1-357', 'G1-358', 'G1-359'] },   // a stone one can feel, not a rock face with a flower
+    // «and»: the grown duck (the library ones are yellow ducklings, « ælling »); « høne »: a living hen (the Easter one is a roast on a dish)
+    'animals/duck': { to: 'farm animals/duck', notTypes: DUCKLING_STAYS }, 'birds 2/duck': { to: 'farm animals/duck', notTypes: DUCKLING_STAYS }, 'things that fly/duck': { to: 'farm animals/duck', notTypes: DUCKLING_STAYS }, 'easter bw 2/chicken': 'farm animals bw/chicken',
   },
   fi: {
     ...SHARED_PICTURES,

@@ -87,7 +87,7 @@
     },
     "moon-phase-names": {
       "title": "Månens faser: skriv navnene",
-      "instruction": "Se på hver måne, og skriv dens navn på linjerne; brug hvert ord fra ordboksen to gange."
+      "instruction": "Se på hver måne, og skriv dens navn på linjerne; brug hvert ord fra ordkassen to gange."
     },
     "day-and-night-model": {
       "title": "Hvorfor er der dag og nat?",
@@ -95,7 +95,7 @@
     },
     "planets-in-order": {
       "title": "Planeternes rækkefølge fra Solen",
-      "instruction": "Skriv navnet på hver planet på dens linje; begynd ved Solen, og brug hvert navn fra boksen én gang."
+      "instruction": "Skriv navnet på hver planet på dens linje; begynd ved Solen, og brug hvert navn fra ordkassen én gang."
     },
     "planet-sizes": {
       "title": "Kæmpeplaneter og stenplaneter",

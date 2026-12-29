@@ -1,7 +1,8 @@
 {
   "K-002": {
     "title": "Tæl og indkreds",
-    "instruction": "Tæl billederne i hver rude. Indkreds det rigtige tal."
+    "instruction": "Tæl billederne i hver rude. Sæt ring om det rigtige tal.",
+    "printTitle": "Tæl, og sæt ring om tallet"
   },
   "K-004": {
     "title": "Tæl i tierrammen",
@@ -21,15 +22,15 @@
   },
   "K-008": {
     "title": "Flest eller færrest?",
-    "instruction": "Se på begge grupper. Indkreds den gruppe, der har FLEST."
+    "instruction": "Se på begge grupper. Sæt ring om den gruppe, der har FLEST."
   },
   "K-009": {
     "title": "Hvem har færrest?",
-    "instruction": "Se på begge grupper. Indkreds den gruppe, der har FÆRREST."
+    "instruction": "Se på begge grupper. Sæt ring om den gruppe, der har FÆRREST."
   },
   "K-010": {
     "title": "Find lige store grupper",
-    "instruction": "To grupper har det samme antal. Indkreds dem begge."
+    "instruction": "To grupper har det samme antal. Sæt ring om dem begge."
   },
   "K-011": {
     "title": "Tæl og farvelæg",
@@ -57,11 +58,11 @@
   },
   "K-017": {
     "title": "Hurtigt kig!",
-    "instruction": "Tæl ikke en for en! Kig hurtigt, og indkreds hvor mange."
+    "instruction": "Tæl ikke en for en! Kig hurtigt, og sæt ring om det tal, der passer."
   },
   "K-018": {
     "title": "Hvor mange? Hurtigt!",
-    "instruction": "Kig hurtigt, og indkreds hvor mange du ser."
+    "instruction": "Kig hurtigt. Hvor mange ser du? Sæt ring om tallet."
   },
   "K-019": {
     "title": "Manglende tal til 10",
@@ -93,20 +94,20 @@
   },
   "K-027": {
     "title": "Tæl i tabellen",
-    "instruction": "Tæl alle billederne. Skriv hvor mange der er i alt.",
-    "printTitle": "Tæl billederne i rækker og søjler"
+    "instruction": "Tæl alle billederne. Skriv, hvor mange der er i alt.",
+    "printTitle": "Tæl billederne i rækker og kolonner"
   },
   "K-028": {
     "title": "Hvor mange i alt?",
-    "instruction": "Tæl begge grupper sammen. Skriv hvor mange i alt."
+    "instruction": "Tæl begge grupper sammen. Skriv, hvor mange der er i alt."
   },
   "K-029": {
     "title": "Gæt godt!",
-    "instruction": "Vurder først, tæl ikke! Indkreds det bedste gæt, tjek så ved at tælle."
+    "instruction": "Gæt først, tæl ikke! Sæt ring om det bedste gæt. Tæl bagefter, og se, hvor tæt du kom på."
   },
   "K-030": {
     "title": "Første, anden, tredje",
-    "instruction": "Start ved pilen. Indkreds billedet på den viste plads."
+    "instruction": "Start ved pilen. Sæt ring om billedet på den viste plads."
   },
   "K-031": {
     "title": "Hvilken plads?",
@@ -114,7 +115,7 @@
   },
   "K-032": {
     "title": "Stor og lille",
-    "instruction": "Indkreds den STØRSTE i hver række."
+    "instruction": "Sæt ring om den STØRSTE i hver række."
   },
   "K-033": {
     "title": "Lille, mellem, stor",
@@ -126,7 +127,7 @@
   },
   "K-035": {
     "title": "Høj og lav",
-    "instruction": "Indkreds den HØJESTE i hver række."
+    "instruction": "Sæt ring om den HØJESTE i hver række."
   },
   "K-036": {
     "title": "Lav til høj",
@@ -134,11 +135,11 @@
   },
   "K-037": {
     "title": "Lang og kort",
-    "instruction": "Indkreds den LÆNGSTE i hver række."
+    "instruction": "Sæt ring om den LÆNGSTE i hver række."
   },
   "K-038": {
     "title": "Hvad vejer mest?",
-    "instruction": "Tænk på det virkelige liv! Indkreds den TUNGESTE.",
+    "instruction": "Tænk på, hvor meget de vejer i virkeligheden! Sæt ring om den TUNGESTE.",
     "printTitle": "Tung eller let?"
   },
   "K-039": {
@@ -147,7 +148,7 @@
   },
   "K-040": {
     "title": "Kun de store",
-    "instruction": "Indkreds hvert STORT billede. Lad de små være."
+    "instruction": "Sæt ring om hvert STORT billede. Spring de små over."
   },
   "K-042": {
     "title": "Sortér det",
@@ -164,32 +165,32 @@
   },
   "K-046": {
     "title": "Hvad kommer nu?",
-    "instruction": "Se på mønstret. Indkreds, hvad der kommer nu."
+    "instruction": "Se på mønstret. Sæt ring om det, der kommer nu."
   },
   "K-047": {
     "title": "ABC-mønstre",
-    "instruction": "Se på mønstret. Indkreds, hvad der kommer nu."
+    "instruction": "Se på mønstret. Sæt ring om det, der kommer nu."
   },
   "K-048": {
     "title": "AABB-mønstre",
-    "instruction": "Se på mønstret. Indkreds, hvad der kommer nu."
+    "instruction": "Se på mønstret. Sæt ring om det, der kommer nu."
   },
   "K-049": {
     "title": "Færdiggør mønstret",
-    "instruction": "Et billede mangler. Indkreds det billede, der skal stå i det tomme felt."
+    "instruction": "Et billede mangler. Sæt ring om det billede, der skal stå i det tomme felt."
   },
   "K-050": {
     "title": "Store og små mønstre",
-    "instruction": "Se på mønstret. Indkreds, hvad der kommer nu."
+    "instruction": "Se på mønstret. Sæt ring om det, der kommer nu."
   },
   "K-052": {
     "title": "Op og ned-mønstre",
-    "instruction": "Se på mønstret. Indkreds, hvad der kommer nu.",
-    "printTitle": "Op-og-ned-mønstre"
+    "instruction": "Se på mønstret. Sæt ring om det, der kommer nu.",
+    "printTitle": "Op og ned: hvad kommer nu?"
   },
   "K-053": {
     "title": "Voksende mønstre",
-    "instruction": "Mønstret vokser. Indkreds gruppen, der kommer nu."
+    "instruction": "Mønstret vokser. Sæt ring om den gruppe, der kommer nu."
   },
   "K-057": {
     "title": "Find skyggen",
@@ -201,7 +202,8 @@
   },
   "K-059": {
     "title": "Find og indkreds",
-    "instruction": "Find hvert billede magen til det i ruden. Indkreds dem alle."
+    "instruction": "Find hvert billede, der er magen til det i ruden. Sæt ring om dem alle.",
+    "printTitle": "Find dem, der er magen til"
   },
   "K-060": {
     "title": "Jeg ser, jeg ser",
@@ -225,20 +227,20 @@
   },
   "K-065": {
     "title": "Venstre og højre",
-    "instruction": "Indkreds hvert billede på VENSTRE side af stregen."
+    "instruction": "Sæt ring om hvert billede på VENSTRE side af stregen."
   },
   "K-066": {
     "title": "Øverst, midt, nederst",
-    "instruction": "Indkreds hvert billede i den MIDTERSTE række.",
+    "instruction": "Sæt ring om hvert billede i den MIDTERSTE række.",
     "printTitle": "Øverst, midterst, nederst"
   },
   "K-067": {
     "title": "Inden i og uden for",
-    "instruction": "Indkreds hvert billede INDEN I den store figur."
+    "instruction": "Sæt ring om hvert billede INDEN I den store figur."
   },
   "K-068": {
     "title": "Hvad passer i hullet?",
-    "instruction": "Hver række viser en slags billede. Indkreds brikken, der passer i den tomme rude."
+    "instruction": "Hver række viser én slags billede. Sæt ring om den brik, der passer i den tomme rude."
   },
   "K-069": {
     "title": "Hvad er det?",
@@ -246,7 +248,7 @@
   },
   "K-070": {
     "title": "Figurjagt",
-    "instruction": "Find hver figur magen til den i ruden. Indkreds dem alle."
+    "instruction": "Find hver figur, der er magen til den i ruden. Sæt ring om dem alle."
   },
   "K-075": {
     "title": "Tæl siderne",
@@ -258,7 +260,7 @@
   },
   "K-077": {
     "title": "Figurmønstre",
-    "instruction": "Se på mønstret. Indkreds figuren, der kommer nu."
+    "instruction": "Se på mønstret. Sæt ring om den figur, der kommer nu."
   },
   "K-078": {
     "title": "Figurtvillinger",
@@ -266,7 +268,7 @@
   },
   "K-079": {
     "title": "Store og små figurer",
-    "instruction": "Indkreds den STØRSTE figur i hver række."
+    "instruction": "Sæt ring om den STØRSTE figur i hver række."
   },
   "K-080": {
     "title": "Hvilken figur passer ikke?",
@@ -274,19 +276,19 @@
   },
   "G1-101": {
     "title": "Læg billederne sammen",
-    "instruction": "Tæl begge grupper. Skriv hvor mange i alt."
+    "instruction": "Tæl begge grupper. Skriv, hvor mange der er i alt."
   },
   "G1-102": {
     "title": "Billedaddition",
-    "instruction": "Tæl begge grupper. Skriv hvor mange i alt."
+    "instruction": "Tæl begge grupper. Skriv, hvor mange der er i alt."
   },
   "G1-103": {
     "title": "Streg over og træk fra",
-    "instruction": "Nogle billeder er streget over. Skriv hvor mange der er tilbage."
+    "instruction": "Nogle billeder er streget over. Skriv, hvor mange der er tilbage."
   },
   "G1-104": {
     "title": "Billedsubtraktion",
-    "instruction": "Nogle billeder er streget over. Skriv hvor mange der er tilbage."
+    "instruction": "Nogle billeder er streget over. Skriv, hvor mange der er tilbage."
   },
   "G1-105": {
     "title": "Tierrammeaddition",
@@ -314,7 +316,7 @@
   },
   "G1-114": {
     "title": "Større, mindre eller lig?",
-    "instruction": "Sammenlign de to grupper. Indkreds det rigtige tegn.",
+    "instruction": "Sammenlign de to grupper. Sæt ring om det rigtige tegn.",
     "printTitle": "Større, mindre eller lig med?"
   },
   "G1-115": {
@@ -323,11 +325,11 @@
   },
   "G1-116": {
     "title": "Tæl videre!",
-    "instruction": "Start ved prikken. Hop fremad, og skriv hvor du lander."
+    "instruction": "Start ved prikken. Hop fremad, og skriv, hvor du lander."
   },
   "G1-117": {
     "title": "Tæl tilbage!",
-    "instruction": "Start ved prikken. Hop baglæns, og skriv hvor du lander."
+    "instruction": "Start ved prikken. Hop baglæns, og skriv, hvor du lander."
   },
   "G1-118": {
     "title": "Hop langs linjen!",
@@ -343,7 +345,7 @@
   },
   "G1-121": {
     "title": "Byg det rigtigt",
-    "instruction": "Indkreds klodserne, der viser tallet."
+    "instruction": "Sæt ring om de klodser, der viser tallet."
   },
   "G1-122": {
     "title": "Hvor mange tiere?",
@@ -363,12 +365,12 @@
   },
   "G1-126": {
     "title": "Tæl i grupper",
-    "instruction": "Hver kasse har det samme antal. Tæl i spring, og skriv den løbende sum."
+    "instruction": "Hver kasse har det samme antal. Tæl i spring, og skriv, hvor langt du er nået, under hver kasse."
   },
   "G1-129": {
     "title": "Hundredtabellen",
-    "printTitle": "Hundredetavlen",
-    "instruction": "Nogle tal gemmer sig. Skriv hvert manglende tal i dets rude."
+    "printTitle": "Hundredtavlen",
+    "instruction": "Nogle tal gemmer sig. Skriv hvert tal, der mangler, i dets rude."
   },
   "G1-130": {
     "title": "Farv tællestien",
@@ -384,7 +386,7 @@
   },
   "G1-133": {
     "title": "Stræk tallet ud",
-    "instruction": "Se på klodserne. Indkreds den udvidede form, der passer."
+    "instruction": "Se på klodserne. Sæt ring om det plusstykke, der passer."
   },
   "G1-135": {
     "title": "Mindst først",
@@ -396,11 +398,11 @@
   },
   "G1-137": {
     "title": "Større eller mindre?",
-    "instruction": "Sammenlign tallene. Indkreds det rigtige tegn."
+    "instruction": "Sammenlign tallene. Sæt ring om det rigtige tegn."
   },
   "G1-138": {
     "title": "Hvor bor tallet?",
-    "instruction": "Find tallet på linjen. Indkreds dets prik."
+    "instruction": "Find tallet på linjen. Sæt ring om dets prik."
   },
   "G1-139": {
     "title": "Felt for felt",
@@ -416,7 +418,7 @@
   },
   "G1-142": {
     "title": "Flest af alle",
-    "instruction": "Se på diagrammet. Indkreds den med FLEST."
+    "instruction": "Se på diagrammet. Sæt ring om den med FLEST."
   },
   "G1-143": {
     "title": "Læs søjlediagrammet",
@@ -424,7 +426,7 @@
   },
   "G1-144": {
     "title": "Den højeste søjle",
-    "instruction": "Se på søjlerne. Indkreds den med flest."
+    "instruction": "Se på søjlerne. Sæt ring om den med flest."
   },
   "G1-146": {
     "title": "Sortér og tæl",
@@ -436,11 +438,11 @@
   },
   "G1-148": {
     "title": "Hele timer",
-    "instruction": "Læs hvert ur. Indkreds det rigtige klokkeslæt."
+    "instruction": "Læs hvert ur. Sæt ring om det rigtige klokkeslæt."
   },
   "G1-149": {
     "title": "Halv hvad?",
-    "instruction": "Læs hvert ur. Indkreds det rigtige klokkeslæt."
+    "instruction": "Læs hvert ur. Sæt ring om det rigtige klokkeslæt."
   },
   "G1-150": {
     "title": "Urmakkere",
@@ -448,15 +450,15 @@
   },
   "G1-155": {
     "title": "To mangler!",
-    "instruction": "To billeder mangler. Tegn en streg fra hvert billede til dets tomme rude."
+    "instruction": "To billeder mangler. Tegn en streg fra det rigtige billede til hver tom rude. Du skal ikke bruge alle billederne."
   },
   "G1-157": {
     "title": "Billedgåder",
-    "instruction": "Se på det første par. Indkreds, hvad der fuldender det andet par på samme måde."
+    "instruction": "Se på det første par. Sæt ring om det, der gør det andet par færdigt på samme måde."
   },
   "G1-158": {
     "title": "Billedsudoku",
-    "instruction": "Hver række, søjle og kasse skal have alle fire billeder. Tegn eller skriv i hver tom rude."
+    "instruction": "Hver række, kolonne og kasse skal have alle fire billeder. Tegn eller skriv i hver tom rude."
   },
   "G1-160": {
     "title": "Tre grupper",
@@ -472,7 +474,7 @@
   },
   "G2-206": {
     "title": "Lav en tier!",
-    "instruction": "Indkreds 10 enere for at bundte en tier. Skriv hvor mange tiere og enere."
+    "instruction": "Sæt ring om 10 enere, så de bliver til en tier. Skriv, hvor mange tiere og enere der er."
   },
   "G2-207": {
     "title": "Tæl med treere",
@@ -484,41 +486,42 @@
   },
   "G2-209": {
     "title": "Læg sammen igen",
-    "instruction": "Hver ring har det samme antal. Færdiggør additionen."
+    "instruction": "Hver ring har det samme antal. Skriv de tal, der mangler, i plusstykket."
   },
   "G2-210": {
     "title": "Fra plus til gange",
-    "instruction": "Tæl de lige store grupper. Færdiggør multiplikationen."
+    "instruction": "Tæl de lige store grupper. Skriv resten af gangestykket."
   },
   "G2-211": {
     "title": "Rækker og søjler",
-    "instruction": "Tæl rækkerne og søjlerne. Færdiggør multiplikationsstykket."
+    "instruction": "Tæl rækkerne og kolonnerne. Skriv resten af gangestykket.",
+    "printTitle": "Rækker og kolonner"
   },
   "G2-212": {
     "title": "Vælg tabellen",
-    "instruction": "Indkreds den opstilling, der passer til multiplikationen.",
+    "instruction": "Sæt ring om den opstilling, der passer til gangestykket.",
     "printTitle": "Vælg den rigtige opstilling"
   },
   "G2-213": {
     "title": "Nemme grupper",
-    "instruction": "Tæl de lige store grupper. Færdiggør multiplikationen."
+    "instruction": "Tæl de lige store grupper. Skriv resten af gangestykket."
   },
   "G2-216": {
     "title": "Del retfærdigt",
-    "instruction": "Del bunken ligeligt i kasserne. Skriv hvor mange hver får."
+    "instruction": "Del bunken ligeligt i kasserne. Skriv, hvor mange hver kasse får."
   },
   "G2-217": {
     "title": "Hvor mange grupper?",
-    "instruction": "Ringene laver lige store grupper. Skriv hvor mange grupper der er."
+    "instruction": "Ringene laver lige store grupper. Skriv, hvor mange grupper der er."
   },
   "G2-218": {
     "title": "Ulige tal-jagt",
-    "instruction": "Indkreds hvert ULIGE tal. Se på sidste ciffer for at afgøre det.",
+    "instruction": "Sæt ring om hvert ULIGE tal. Se på det sidste ciffer.",
     "printTitle": "Jagt på ulige tal"
   },
   "G2-219": {
     "title": "Store tal-dyst",
-    "instruction": "Sammenlign tallene. Indkreds det rigtige tegn.",
+    "instruction": "Sammenlign tallene. Sæt ring om det rigtige tegn.",
     "printTitle": "Dyst med store tal"
   },
   "G2-220": {
@@ -527,7 +530,7 @@
   },
   "G2-221": {
     "title": "Rund af!",
-    "instruction": "Se på prikken. Indkreds den tier, den er tættest på."
+    "instruction": "Se på prikken. Sæt ring om den tier, prikken er tættest på."
   },
   "G2-222": {
     "title": "Læs klodserne",
@@ -535,7 +538,7 @@
   },
   "G2-223": {
     "title": "Hundreder, tiere, enere",
-    "instruction": "Se på klodserne. Indkreds den udvidede form, der passer."
+    "instruction": "Se på klodserne. Sæt ring om det plusstykke, der passer."
   },
   "G2-224": {
     "title": "Sortér pladserne",
@@ -543,7 +546,7 @@
   },
   "G2-225": {
     "title": "Cifferdetektiv",
-    "instruction": "Se på det understregede ciffer. Indkreds dets værdi."
+    "instruction": "Se på det understregede ciffer. Sæt ring om dets værdi."
   },
   "G2-226": {
     "title": "100 mere, 100 mindre",
@@ -551,7 +554,7 @@
   },
   "G2-227": {
     "title": "Find klodserne",
-    "instruction": "Indkreds klodserne, der viser tallet."
+    "instruction": "Sæt ring om de klodser, der viser tallet."
   },
   "G2-228": {
     "title": "Halvt og halvt",
@@ -563,7 +566,7 @@
   },
   "G2-230": {
     "title": "Find brøken",
-    "instruction": "Indkreds figuren, der viser brøken."
+    "instruction": "Sæt ring om den figur, der viser brøken."
   },
   "G2-231": {
     "title": "Brøkvenner",
@@ -571,23 +574,23 @@
   },
   "G2-232": {
     "title": "Lige store dele?",
-    "instruction": "Indkreds hver figur, der er delt i LIGE store dele."
+    "instruction": "Sæt ring om hver figur, der er delt i LIGE store dele."
   },
   "G2-233": {
     "title": "Del mængden",
-    "instruction": "Indkreds brøkdelen af billederne. Skriv hvor mange det er."
+    "instruction": "Sæt ring om brøkdelen af billederne. Skriv, hvor mange det er."
   },
   "G2-234": {
     "title": "Skær rigtigt",
-    "instruction": "Indkreds figuren, der viser brøken."
+    "instruction": "Sæt ring om den figur, der viser brøken."
   },
   "G2-235": {
     "title": "Mål det!",
-    "instruction": "Hver ting starter ved 0. Læs linealen, og skriv hvor mange enheder lang den er."
+    "instruction": "Hver ting starter ved 0. Læs linealen, og skriv, hvor mange enheder lang den er."
   },
   "G2-236": {
     "title": "Hvor meget længere?",
-    "instruction": "Mål begge ting. Skriv hvor mange enheder længere den ene er."
+    "instruction": "Mål begge ting. Skriv, hvor mange enheder den ene er længere end den anden."
   },
   "G2-237": {
     "title": "Diagramdetektiv",
@@ -603,7 +606,7 @@
   },
   "G2-240": {
     "title": "Læs prikdiagrammet",
-    "instruction": "Tæl X-mærkerne over hvert tal. Skriv hvor mange."
+    "instruction": "Tæl krydserne over hvert tal. Skriv, hvor mange der er."
   },
   "G2-241": {
     "title": "Figursortering",
@@ -611,7 +614,7 @@
   },
   "G2-242": {
     "title": "Tæl fladerne",
-    "instruction": "Skriv hvor mange flade sider hver rumfigur har."
+    "instruction": "Skriv, hvor mange flade sider hver rumfigur har."
   },
   "G2-243": {
     "title": "Rumfigurer omkring os",
@@ -623,50 +626,50 @@
   },
   "G2-245": {
     "title": "Tæl kanterne",
-    "instruction": "Skriv hvor mange kanter hver rumfigur har."
+    "instruction": "Skriv, hvor mange kanter hver rumfigur har."
   },
   "G2-246": {
     "title": "Tæl hjørnerne",
-    "instruction": "Skriv hvor mange hjørner hver rumfigur har."
+    "instruction": "Skriv, hvor mange hjørner hver rumfigur har."
   },
   "G2-247": {
     "title": "Spejllinje?",
-    "instruction": "Er den stiplede linje en symmetriakse? Indkreds fluebenet eller krydset.",
+    "instruction": "Er den stiplede linje en symmetriakse? Sæt ring om ja eller nej.",
     "printTitle": "Symmetriakse?"
   },
   "G2-248": {
     "title": "Find spejlbilledet",
-    "instruction": "Indkreds billedet, der er ens på begge sider.",
+    "instruction": "Sæt ring om det billede, der er ens på begge sider.",
     "printTitle": "Find det symmetriske billede"
   },
   "G2-249": {
     "title": "Hvad er klokken?",
-    "instruction": "Læs hvert ur. Indkreds det rigtige klokkeslæt."
+    "instruction": "Læs hvert ur. Sæt ring om det rigtige klokkeslæt."
   },
   "G2-250": {
     "title": "Kvart over og kvart i",
-    "instruction": "Læs hvert ur. Indkreds det rigtige klokkeslæt."
+    "instruction": "Læs hvert ur. Sæt ring om det rigtige klokkeslæt."
   },
   "G3-301": {
     "title": "Store tabeller",
-    "instruction": "Tæl alle billederne. Skriv hvor mange der er i alt.",
+    "instruction": "Tæl alle billederne. Skriv, hvor mange der er i alt.",
     "printTitle": "Store opstillinger"
   },
   "G3-302": {
     "title": "Drilske grupper",
-    "instruction": "Tæl de lige store grupper. Færdiggør multiplikationen."
+    "instruction": "Tæl de lige store grupper. Skriv resten af gangestykket."
   },
   "G3-308": {
     "title": "Gangehop",
-    "instruction": "Følg de lige store hop fra nul. Skriv hvert landingstal."
+    "instruction": "Følg de lige store hop fra nul. Skriv hvert tal, du lander på."
   },
   "G3-309": {
     "title": "Del det op",
-    "instruction": "Del bunken ligeligt i kasserne. Skriv hvor mange hver får."
+    "instruction": "Del bunken ligeligt i kasserne. Skriv, hvor mange hver kasse får."
   },
   "G3-310": {
     "title": "Hop ned til nul",
-    "instruction": "Tæl de lige store hop tilbage til nul. Skriv hvor mange hop det tager."
+    "instruction": "Tæl de lige store hop tilbage til nul. Skriv, hvor mange hop det tager."
   },
   "G3-311": {
     "title": "Gangefamilier",
@@ -678,7 +681,7 @@
   },
   "G3-313": {
     "title": "Tæl kvadraterne",
-    "instruction": "Tæl kvadraterne i rektanglet. Færdiggør multiplikationen."
+    "instruction": "Tæl kvadraterne i rektanglet. Skriv resten af gangestykket."
   },
   "G3-314": {
     "title": "Vend det om",
@@ -686,7 +689,8 @@
   },
   "G3-315": {
     "title": "Navngiv brøken",
-    "instruction": "Skriv brøken, de skraverede dele viser."
+    "instruction": "Skriv den brøk, de farvede dele viser.",
+    "printTitle": "Hvilken brøk er farvet?"
   },
   "G3-316": {
     "title": "Skravér brøken",
@@ -695,7 +699,7 @@
   },
   "G3-317": {
     "title": "Brøker på linjen",
-    "instruction": "Prikken markerer en brøk. Indkreds den brøk.",
+    "instruction": "Prikken viser en brøk. Sæt ring om den brøk.",
     "printTitle": "Brøker på tallinjen"
   },
   "G3-318": {
@@ -704,15 +708,15 @@
   },
   "G3-319": {
     "title": "Hvilken er størst?",
-    "instruction": "Se på begge bjælker. Indkreds den største brøk."
+    "instruction": "Se på begge bjælker. Sæt ring om den største brøk."
   },
   "G3-320": {
     "title": "Brøkdel af gruppen",
-    "instruction": "Indkreds brøkdelen af billederne. Skriv hvor mange det er."
+    "instruction": "Sæt ring om brøkdelen af billederne. Skriv, hvor mange det er."
   },
   "G3-321": {
     "title": "Find det hele",
-    "instruction": "Den lille bjælke er én del. Indkreds bjælken, der viser DET HELE."
+    "instruction": "Den lille bjælke er én del. Sæt ring om den bjælke, der viser DET HELE."
   },
   "G3-322": {
     "title": "Lige partnere",
@@ -720,12 +724,12 @@
   },
   "G3-323": {
     "title": "Rund til hundrede",
-    "instruction": "Se på prikken. Indkreds det hundrede, den er tættest på.",
-    "printTitle": "Rund af til hundrede"
+    "instruction": "Se på prikken. Sæt ring om det hele hundrede, prikken er tættest på.",
+    "printTitle": "Rund af til hele hundreder"
   },
   "G3-325": {
     "title": "Tusind-dyst",
-    "instruction": "Sammenlign tallene. Indkreds det rigtige tegn."
+    "instruction": "Sammenlign tallene. Sæt ring om det rigtige tegn."
   },
   "G3-326": {
     "title": "Knæk mønstret",
@@ -745,7 +749,7 @@
   },
   "G3-332": {
     "title": "Store skalasøjler",
-    "instruction": "Pas på — skalaen går i spring på 5! Skriv værdien af hver søjle.",
+    "instruction": "Pas på: Skalaen går i spring på 5! Skriv værdien af hver søjle.",
     "printTitle": "Søjler i femmerspring"
   },
   "G3-333": {
@@ -758,7 +762,7 @@
   },
   "G3-335": {
     "title": "Halvvejsmærker",
-    "instruction": "Tæl X-mærkerne over hvert tal. Skriv hvor mange.",
+    "instruction": "Tæl krydserne over hvert tal. Skriv, hvor mange der er.",
     "printTitle": "Prikdiagram med halve"
   },
   "G3-337": {
@@ -767,11 +771,11 @@
   },
   "G3-338": {
     "title": "Samme plads, ny form",
-    "instruction": "Indkreds rektanglet, der dækker det SAMME antal tern."
+    "instruction": "Sæt ring om det rektangel, der dækker det SAMME antal tern."
   },
   "G3-339": {
     "title": "Samme hegn, ny have",
-    "instruction": "Indkreds rektanglet med den SAMME afstand rundt om."
+    "instruction": "Sæt ring om det rektangel, der har den SAMME omkreds."
   },
   "G3-340": {
     "title": "Firkantholdet",
@@ -784,16 +788,16 @@
   },
   "G3-342": {
     "title": "Hvor mange spejllinjer?",
-    "instruction": "Skriv hvor mange symmetriakser hver figur har.",
+    "instruction": "Skriv, hvor mange symmetriakser hver figur har.",
     "printTitle": "Hvor mange symmetriakser?"
   },
   "G3-343": {
     "title": "Lige store stykker",
-    "instruction": "Indkreds hver figur, der er delt i LIGE store dele."
+    "instruction": "Sæt ring om hver figur, der er delt i LIGE store dele."
   },
   "G3-344": {
     "title": "Hvor lang tid gik?",
-    "instruction": "Sammenlign de to ure. Skriv hvor mange timer der gik."
+    "instruction": "Sammenlign de to ure. Skriv, hvor mange timer der er gået."
   },
   "G3-345": {
     "title": "Varm eller kold?",
@@ -805,11 +809,11 @@
   },
   "G3-354": {
     "title": "Helt nøjagtigt klokkeslæt",
-    "instruction": "Læs hvert ur. Indkreds det rigtige klokkeslæt."
+    "instruction": "Læs hvert ur. Sæt ring om det rigtige klokkeslæt."
   },
   "G3-355": {
     "title": "12-timer og 24-timer",
-    "instruction": "Skift mellem 12-timers og 24-timers ur. Indkreds det rigtige klokkeslæt.",
+    "instruction": "Skift mellem 12-timers og 24-timers ur. Sæt ring om det rigtige klokkeslæt.",
     "printTitle": "12-timers og 24-timers ur"
   },
   "G3-356": {
@@ -818,11 +822,11 @@
   },
   "G3-348": {
     "title": "Stor billedsudoku",
-    "instruction": "Hver række, søjle og kasse skal have alle seks billeder — udfyld de tomme celler."
+    "instruction": "Hver række, kolonne og kasse skal have alle seks billeder. Udfyld de tomme felter."
   },
   "G3-349": {
     "title": "Magiske kvadrater",
-    "instruction": "Hver række og søjle giver det magiske tal. Udfyld de tomme celler."
+    "instruction": "Hver række og kolonne giver det magiske tal. Udfyld de tomme felter."
   },
   "G3-350": {
     "title": "Få det til at balancere",
@@ -830,7 +834,8 @@
   },
   "G3-351": {
     "title": "Hvad fuldender gåden?",
-    "instruction": "I hver række er billedet det samme, og i hver søjle er størrelsen den samme. Indkreds, hvad der passer i den tomme celle."
+    "instruction": "I hver række er billedet det samme, og i hver kolonne er størrelsen den samme. Sæt ring om det, der passer i det tomme felt.",
+    "printTitle": "Billedgåde med rækker og kolonner"
   },
   "G3-353": {
     "title": "Sortér i to cirkler",
@@ -846,7 +851,8 @@
   },
   "K-203": {
     "title": "Sund og usund mad",
-    "instruction": "Tegn en streg fra hvert billede til den gruppe, det hører til."
+    "instruction": "Tegn en streg fra hvert billede til den gruppe, det hører til.",
+    "printTitle": "Spis mere, spis mindre"
   },
   "K-204": {
     "title": "Kæledyr og vilde dyr",
@@ -1190,7 +1196,8 @@
   },
   "K-275": {
     "title": "Tyvevenner – par der giver 20",
-    "instruction": "Find det tal, der mangler, og skriv det i den stiplede cirkel. De to dele skal tilsammen give det store tal."
+    "instruction": "Find det tal, der mangler, og skriv det i den stiplede cirkel. De to dele skal tilsammen give det store tal.",
+    "printTitle": "Talvenner: par, der giver 20"
   },
   "K-276": {
     "title": "Find det hele tal",
@@ -1255,7 +1262,7 @@
   },
   "G1-227": {
     "title": "Skriv talordene",
-    "instruction": "Find det ord i ordbanken, der passer til tallet, og skriv det på linjen."
+    "instruction": "Find det ord i ordkassen, der passer til tallet, og skriv det på linjen."
   },
   "G1-228": {
     "title": "Tæl penge: nem start",
@@ -1347,7 +1354,8 @@
   },
   "G2-263": {
     "title": "Målebægre op til 2000 ml",
-    "instruction": "Aflæs skalaen på hvert målebæger. Skriv, hvor mange milliliter der er i."
+    "instruction": "Aflæs skalaen på hvert målebæger. Skriv, hvor mange milliliter der er i.",
+    "printTitle": "Målebægre op til 2.000 ml"
   },
   "G2-264": {
     "title": "Nem symmetritegning",
@@ -1527,7 +1535,7 @@
   },
   "G2-278": {
     "title": "Skriv til billedet",
-    "instruction": "Se godt på billedet. Brug ordbanken, og skriv, hvad du ser, og hvad der sker."
+    "instruction": "Se godt på billedet. Brug ordkassen, og skriv, hvad du ser, og hvad der sker."
   },
   "G2-279": {
     "title": "Koordinater i kvadratnet",
@@ -1571,7 +1579,8 @@
   },
   "K-300": {
     "title": "Tegn efter i et 8x8-kvadratnet",
-    "instruction": "Et større kvadratnet: Find hvert felt med bogstav og tal, og farvelæg det samme felt til højre."
+    "instruction": "Et større kvadratnet: Find hvert felt med bogstav og tal, og farvelæg det samme felt til højre.",
+    "printTitle": "Tegn efter i et kvadratnet på 8 x 8"
   },
   "K-302": {
     "title": "Ental og flertal: de første ord",
@@ -1611,15 +1620,18 @@
   },
   "G1-258": {
     "title": "Skriv ordet med ordbank og første bogstav",
-    "instruction": "Brug ordbanken. Skriv resten af ordet efter det første bogstav."
+    "instruction": "Brug ordkassen. Skriv resten af ordet efter det første bogstav.",
+    "printTitle": "Skriv ordet med ordkasse og første bogstav"
   },
   "G1-259": {
     "title": "Skriv ordet: vælg fra ordbanken",
-    "instruction": "Alle ordene står i ordbanken. Skriv det rigtige ved hvert billede."
+    "instruction": "Alle ordene står i ordkassen. Skriv det rigtige ved hvert billede.",
+    "printTitle": "Skriv ordet: vælg fra ordkassen"
   },
   "G1-260": {
     "title": "Skriv ordet uden ordbank",
-    "instruction": "Der er ingen ordbank. Skriv selv ordet til hvert billede."
+    "instruction": "Der er ingen ordkasse. Skriv selv ordet til hvert billede.",
+    "printTitle": "Skriv ordet uden ordkasse"
   },
   "G1-262": {
     "title": "Alfabetisk rækkefølge: nummerér fire ord",
@@ -1751,11 +1763,11 @@
   },
   "G2-298": {
     "title": "Læs kalenderen: ugedagene",
-    "instruction": "Alle spørgsmålene handler om ugedagene. Læs nedad i søjlerne."
+    "instruction": "Alle spørgsmålene handler om ugedagene. Læs nedad i kolonnerne."
   },
   "G2-299": {
     "title": "Skriv til billedet med sætningsstartere",
-    "instruction": "Skriv om billedet. Sætningsstarterne og ordbanken hjælper dig i gang."
+    "instruction": "Skriv om billedet. Sætningsstarterne og ordkassen hjælper dig i gang."
   },
   "G2-300": {
     "title": "Skriv til billedet med dine egne ord",
@@ -1763,11 +1775,13 @@
   },
   "G2-302": {
     "title": "Koordinater i et 6x6-kvadratnet",
-    "instruction": "Find hvert felt ud fra bogstav og tal, og farvelæg det i kvadratnettet."
+    "instruction": "Find hvert felt ud fra bogstav og tal, og farvelæg det i kvadratnettet.",
+    "printTitle": "Koordinater i et kvadratnet på 6 x 6"
   },
   "G2-303": {
     "title": "Koordinater i et 10x10-kvadratnet",
-    "instruction": "Find hvert felt i det store kvadratnet ud fra bogstav og tal, og farvelæg det, til billedet kommer frem."
+    "instruction": "Find hvert felt i det store kvadratnet ud fra bogstav og tal, og farvelæg det, til billedet kommer frem.",
+    "printTitle": "Koordinater i et kvadratnet på 10 x 10"
   },
   "G3-371": {
     "title": "Regnehistorier med gange",
@@ -1815,7 +1829,7 @@
   },
   "G1-291": {
     "title": "Skriv ordet: kun det første bogstav er givet",
-    "instruction": "Ingen ordbank: Skriv ordet videre fra det første bogstav."
+    "instruction": "Ingen ordkasse: Skriv ordet videre fra det første bogstav."
   },
   "G1-286": {
     "title": "Det dobbelte og det halve med billeder til 20",
@@ -1827,7 +1841,7 @@
   },
   "G2-310": {
     "title": "Aflæs tallinjen fra 60 til 100",
-    "instruction": "Tallinjen begynder ved 60. Hvert femte tal står på linjen — tæl videre."
+    "instruction": "Tallinjen begynder ved 60. Hvert femte tal står på linjen. Tæl videre."
   },
   "G1-295": {
     "title": "Aflæs tallinjen fra 20 til 40",
@@ -1899,7 +1913,8 @@
   },
   "G1-301": {
     "title": "Skriv ordet: ordbank og bogstavfelter",
-    "instruction": "Find ordet i ordbanken, og skriv ét bogstav i hvert felt."
+    "instruction": "Find ordet i ordkassen, og skriv ét bogstav i hvert felt.",
+    "printTitle": "Skriv ordet: ordkasse og bogstavfelter"
   },
   "G2-311": {
     "title": "To sætninger og to tegn til sidst",
@@ -1907,7 +1922,8 @@
   },
   "G2-312": {
     "title": "Læs kalenderen: find datoen og tæl dagene",
-    "instruction": "Fire spørgsmål: Find datoen, tæl dagene fra det ene billede til det andet, og find ugedagen."
+    "instruction": "Fire spørgsmål: Find datoen, tæl dagene fra det ene billede til det andet, og find ugedagen.",
+    "printTitle": "Læs kalenderen: find datoen, og tæl dagene"
   },
   "G2-314": {
     "title": "Prik til prik: tæl med tiere til 100",
@@ -1923,7 +1939,7 @@
   },
   "G2-313": {
     "title": "Talpyramider med tocifrede tal",
-    "instruction": "Kun den nederste række er givet. Læg sammen opad — tallene bliver tocifrede."
+    "instruction": "Kun den nederste række er givet. Læg sammen opad. Tallene bliver tocifrede."
   },
   "G1-302": {
     "title": "Sæt ordene i rækkefølge: find starten",
@@ -1935,7 +1951,7 @@
   },
   "G1-304": {
     "title": "Skriv ordet med hjælp hele vejen",
-    "instruction": "Brug ordbanken, bogstavfelterne og det første bogstav, og skriv ordet."
+    "instruction": "Brug ordkassen, bogstavfelterne og det første bogstav, og skriv ordet."
   },
   "K-317": {
     "title": "Ugens bogstav: {U}{L}",
@@ -1979,7 +1995,7 @@
   },
   "G1-307": {
     "title": "Modsætninger: skriv det modsatte ord",
-    "instruction": "Læs ordet på hvert kort. Find det modsatte ord i ordbanken, og skriv det på linjen."
+    "instruction": "Læs ordet på hvert kort. Find det modsatte ord i ordkassen, og skriv det på linjen."
   },
   "G1-308": {
     "title": "Læs og gør: følg instruktionerne",
@@ -2095,7 +2111,7 @@
   },
   "K-337": {
     "title": "Manglende ugedage: skriv ugen i rækkefølge",
-    "instruction": "Nogle dage står allerede på stigen. Skriv de dage, der mangler, fra ordbanken på de rigtige pladser."
+    "instruction": "Nogle dage står allerede på stigen. Skriv de dage, der mangler, fra ordkassen på de rigtige pladser."
   },
   "G1-319": {
     "title": "I går, i dag og i morgen",
@@ -2143,7 +2159,7 @@
   },
   "K-344": {
     "title": "Det er mig: sæt ord på ansigtet",
-    "instruction": "Skriv hvert ord fra ordbanken på den linje, der peger på den del af ansigtet. Tegn så dit eget ansigt."
+    "instruction": "Skriv hvert ord fra ordkassen på den linje, der peger på den del af ansigtet. Tegn så dit eget ansigt."
   },
   "K-345": {
     "title": "Jeg kan: sæt kryds ved det, du kan",
@@ -2187,7 +2203,7 @@
   },
   "G1-328": {
     "title": "To eller tre stavelser? Del og sortér",
-    "instruction": "Klap hvert ord i ordbanken. Skriv det med en streg mellem stavelserne i kolonnen for 2 eller for 3."
+    "instruction": "Klap hvert ord i ordkassen. Skriv det med en streg mellem stavelserne i kolonnen for 2 eller for 3."
   },
   "G1-329": {
     "title": "Vokalen i hver stavelse",
@@ -2211,7 +2227,7 @@
   },
   "G1-334": {
     "title": "Læs stavelserne, og find billedet",
-    "instruction": "Læs hvert ord stavelse for stavelse. Find billedet i banken øverst, og skriv billedets nummer i kassen."
+    "instruction": "Læs hvert ord stavelse for stavelse. Find billedet i rækken øverst, og skriv dets nummer i kassen."
   },
   "K-351": {
     "title": "Modsætninger med billeder: find par",
@@ -2219,7 +2235,7 @@
   },
   "G1-335": {
     "title": "Modsætninger i en sætning",
-    "instruction": "Læs hver sætning. Skriv det modsatte af ordet efter \"ikke\" på linjen. Ordbanken hjælper dig."
+    "instruction": "Læs hver sætning. Skriv det modsatte af ordet efter »ikke« på linjen. Ordkassen hjælper dig."
   },
   "G1-336": {
     "title": "Find modsætningsparrene",
@@ -2239,7 +2255,7 @@
   },
   "G1-339": {
     "title": "Læs og gør: to ting efter hinanden",
-    "instruction": "Hver sætning siger to ting, du skal gøre. Læs den til ende, før du starter, og gør så begge dele i billedrækken."
+    "instruction": "Hver sætning siger to ting, du skal gøre. Læs den til ende, før du starter. Gør så begge ting i billedrækken."
   },
   "G1-340": {
     "title": "Læs og gør: første, anden og mellem",
@@ -2255,11 +2271,11 @@
   },
   "K-352": {
     "title": "Rimord eller ej? Rimer de to ord?",
-    "instruction": "Sig navnene på begge billeder højt. Rimer de to ord, så sæt ring om fluebenet. Rimer de ikke, så sæt ring om krydset."
+    "instruction": "Sig navnene på begge billeder højt. Rimer de to ord? Sæt ring om ja eller nej."
   },
   "G1-343": {
     "title": "Sortér rimordene",
-    "instruction": "Sig, hvad hvert billede i banken hedder. Find det store billede, det rimer på, og skriv ordet på en linje under det."
+    "instruction": "Sig, hvad hvert lille billede hedder. Find det store billede, det rimer på, og skriv ordet på en linje under det."
   },
   "G1-344": {
     "title": "Rimord: gør rimet færdigt",
@@ -2267,7 +2283,7 @@
   },
   "G1-345": {
     "title": "Rimord i kæder",
-    "instruction": "Sig, hvad hvert billede hedder. Find de to ord i banken, der rimer på det, og skriv dem på linjerne. Nogle ord passer ingen steder."
+    "instruction": "Sig, hvad hvert billede hedder. Find de to ord i ordkassen, der rimer på det, og skriv dem på linjerne. Nogle ord passer ingen steder."
   },
   "G1-346": {
     "title": "Skriv dine egne rimord",
@@ -2360,7 +2376,8 @@
   },
   "G2-340": {
     "title": "Faktakort med ordbank: {L}",
-    "instruction": "Find hver rigtig oplysning i ordbanken, og skriv den i den rigtige række på faktakortet. Gør så sætningen nederst færdig."
+    "instruction": "Find hver rigtig oplysning i ordkassen, og skriv den i den rigtige række på faktakortet. Gør så sætningen nederst færdig.",
+    "printTitle": "Faktakort med ordkasse: {L}"
   },
   "G2-341": {
     "title": "Faktakort: skriv tre sætninger om {L}",
@@ -2384,7 +2401,8 @@
   },
   "G1-349": {
     "title": "Logikopgaver med billedspor: streg ud, og find",
-    "instruction": "Et overstreget billede betyder, at barnet ikke har det. Et indringet betyder, at barnet har det. Sæt kryds i skemaet, og sæt ring om hvert svar."
+    "instruction": "Et overstreget billede betyder, at barnet ikke har det. En ring om et billede betyder, at barnet har det. Sæt kryds i skemaet, og sæt ring om hvert svar.",
+    "printTitle": "Logikopgaver med billeder: streg ud, og find"
   },
   "G3-379": {
     "title": "Logikopgaver med to ting til hvert barn",
@@ -2392,7 +2410,7 @@
   },
   "G2-345": {
     "title": "Læs logikskemaet: rigtigt eller forkert",
-    "instruction": "Skemaet er allerede løst. Læs det, og sæt ring om fluebenet, hvis sætningen er rigtig, eller om krydset, hvis den er forkert."
+    "instruction": "Skemaet er allerede løst. Læs det. Er sætningen rigtig? Sæt ring om ja eller nej."
   },
   "G3-380": {
     "title": "Del ud: hvad bliver der til overs?",
@@ -2416,7 +2434,8 @@
   },
   "K-353": {
     "title": "Tangram: klip de 7 brikker ud og læg to figurer",
-    "instruction": "Farvelæg brikkerne som i farveforklaringen, klip dem ud langs stregerne, og læg dem præcis på de to figurer nedenunder."
+    "instruction": "Farvelæg brikkerne som i farveforklaringen, klip dem ud langs stregerne, og læg dem præcis på de to figurer nedenunder.",
+    "printTitle": "Tangram: klip de 7 brikker ud, og læg to figurer"
   },
   "K-354": {
     "title": "Kroppens dele",
@@ -2424,7 +2443,7 @@
   },
   "K-355": {
     "title": "De fem sanser",
-    "instruction": "Tegn en streg fra hvert billede til den del af kroppen, du bruger til det."
+    "instruction": "Hvilken sans bruger du mest til hver ting? Tegn en streg fra hvert billede til den del af kroppen, du sanser med."
   },
   "K-356": {
     "title": "Vejrsymboler",
@@ -2456,7 +2475,7 @@
   },
   "K-358": {
     "title": "Nemme tangramfigurer af 2 og 3 brikker: tegn stregerne",
-    "instruction": "Se på brikkerne over hver figur. Tegn stregerne inde i figuren, der hvor brikkerne mødes."
+    "instruction": "Se på brikkerne over hver figur. Tegn stregerne inde i figuren dér, hvor brikkerne mødes."
   },
   "G1-354": {
     "title": "Tangramfigurer: læg fire skyggebilleder",
@@ -2496,11 +2515,11 @@
   },
   "G1-357": {
     "title": "Sanserne: sortér efter sansen",
-    "instruction": "Se på hvert billede, og tegn en streg fra prikken til kassen med den sans, du bruger til det."
+    "instruction": "Hvilken sans bruger du mest til hver ting? Tegn en streg fra prikken til kassen med den sans."
   },
   "G1-358": {
     "title": "Sanserne: hvilken sans bruger du?",
-    "instruction": "Hvilken sans bruger du til hvert billede? Sæt ring om den del af kroppen, du bruger."
+    "instruction": "Hvilken sans bruger du mest til hver ting? Sæt ring om den del af kroppen, du sanser med."
   },
   "G1-359": {
     "title": "Sanserne: hvilket billede passer ikke?",
@@ -2512,7 +2531,7 @@
   },
   "G1-361": {
     "title": "Sanserne: jeg kan høre ...",
-    "instruction": "Gør hver sætning færdig. Skriv hvad du kan høre, se, lugte, smage og føle."
+    "instruction": "Gør hver sætning færdig. Skriv, hvad du kan høre, se, lugte, smage og føle."
   },
   "G1-362": {
     "title": "Vejrsymboler: skriv vejrordet",
@@ -2548,7 +2567,8 @@
   },
   "G1-365": {
     "title": "Affaldssortering: tre ting jeg sorterer derhjemme",
-    "instruction": "Tegn tre ting, du sorterer derhjemme, og skriv hvad hver ting er."
+    "instruction": "Tegn tre ting, du sorterer derhjemme, og skriv, hvad hver ting er.",
+    "printTitle": "Affaldssortering: tre ting, jeg sorterer derhjemme"
   },
   "G1-366": {
     "title": "Indsæt det rigtige ord i bogstavfelter",
@@ -2572,7 +2592,7 @@
   },
   "G1-369": {
     "title": "Kan to venner dele ligeligt?",
-    "instruction": "Del billederne mellem vennerne, én ad gangen. Skriv hvor mange hver får, og hvad der er til overs. Lige eller ulige? Sæt ring om det rigtige ord."
+    "instruction": "Del billederne mellem vennerne, ét ad gangen. Skriv, hvor mange hver får, og hvad der er til overs. Lige eller ulige? Sæt ring om det rigtige ord."
   },
   "G2-352": {
     "title": "Lige og ulige tal op til 100: se på enerfeltet",
@@ -2584,7 +2604,7 @@
   },
   "G1-370": {
     "title": "Lige eller ulige? Tæl billederne to og to",
-    "instruction": "Tæl billederne, og sæt ring om dem to og to. Skriv hvor mange par du har lavet. Er antallet af billeder lige eller ulige? Sæt ring om det rigtige ord."
+    "instruction": "Tæl billederne, og sæt ring om dem to og to. Skriv, hvor mange par du har lavet. Er antallet lige eller ulige? Sæt ring om det rigtige ord."
   },
   "G1-371": {
     "title": "Sæt et stedord i stedet for navnet",
@@ -2596,7 +2616,7 @@
   },
   "G2-354": {
     "title": "Ejestedord: hans, hendes eller deres",
-    "instruction": "Se hvem tingen tilhører. Sæt ring om det ord, der viser, at den hører til den person."
+    "instruction": "Se, hvem tingen tilhører. Sæt ring om det ord, der viser, at den hører til den person."
   },
   "G1-372": {
     "title": "Sortér navnene: han, hun eller de",
@@ -2662,11 +2682,11 @@
   },
   "G1-376": {
     "title": "Plantens dele",
-    "instruction": "Følg hver streg fra tallet hen til planten, og skriv navnet på delen fra ordboksen på linjen med samme tal."
+    "instruction": "Følg hver streg fra tallet hen til planten, og skriv navnet på delen fra ordkassen på linjen med samme tal."
   },
   "G1-377": {
     "title": "Sommerfuglens livscyklus",
-    "instruction": "Ægget er 1: skriv 2, 3 og 4 under billederne, i den rækkefølge ægget udvikler sig, og i det sidste felt tallet på billedet efter sommerfuglen."
+    "instruction": "Ægget er 1: skriv 2, 3 og 4 under billederne, i den rækkefølge, ægget udvikler sig, og i det sidste felt tallet på billedet efter sommerfuglen."
   },
   "G1-378": {
     "title": "Solen, Jorden og Månen",
@@ -2694,7 +2714,7 @@
   },
   "G1-382": {
     "title": "Geometriske figurer: skriv navnene",
-    "instruction": "Se på hver figur, og skriv dens navn på linjen; navnene står i boksen."
+    "instruction": "Se på hver figur, og skriv dens navn på linjen; navnene står i ordkassen."
   },
   "G1-383": {
     "title": "Gåder om geometriske figurer",
@@ -2730,7 +2750,8 @@
   },
   "K-375": {
     "title": "Familieord: skriv efter og skriv selv",
-    "instruction": "Find personen med samme tal i stamtræet, skriv familieordet efter, og skriv det igen på linjen."
+    "instruction": "Find personen med samme tal i stamtræet, skriv familieordet efter, og skriv det igen på linjen.",
+    "printTitle": "Familieord: skriv efter, og skriv selv"
   },
   "G1-386": {
     "title": "Stamtræet: læs ledetrådene",
@@ -2738,15 +2759,17 @@
   },
   "G2-362": {
     "title": "Mormor eller farmor? Gåder om familien",
-    "instruction": "Læs hver gåde, og skriv det rigtige familieord fra boksen på linjen."
+    "instruction": "Læs hver gåde, og skriv det rigtige familieord fra ordkassen på linjen."
   },
   "G1-387": {
     "title": "Stamtræ-skabelon til børn",
-    "instruction": "Tegn de mennesker, der betyder noget for dig, i rammerne, og skriv deres navne på linjerne."
+    "instruction": "Tegn de mennesker, der betyder noget for dig, i rammerne, og skriv deres navne på linjerne.",
+    "printTitle": "Mit stamtræ"
   },
   "K-376": {
     "title": "Hvad har planter brug for for at vokse?",
-    "instruction": "Sæt ring om den ene plante i hver række, der får begge de ting, den har brug for for at vokse."
+    "instruction": "Hvilken plante får begge de ting, den skal have for at vokse? Sæt ring om den ene plante i hver række.",
+    "printTitle": "Hvad skal en plante have for at vokse?"
   },
   "G1-388": {
     "title": "Fra frø til plante: læg billederne i rækkefølge",
@@ -2758,7 +2781,8 @@
   },
   "G2-364": {
     "title": "Plantens dele og hvad de gør",
-    "instruction": "Læs, hvad hver del gør, find delen på planten, og skriv tallet fra dens skilt i feltet."
+    "instruction": "Læs, hvad hver del gør, find delen på planten, og skriv tallet fra dens skilt i feltet.",
+    "printTitle": "Plantens dele, og hvad de gør"
   },
   "G3-392": {
     "title": "Blomstens dele",
@@ -2766,11 +2790,12 @@
   },
   "G1-389": {
     "title": "Frøens livscyklus: klip ud og lim på",
-    "instruction": "Klip de fire firkanter ud, og lim hver af dem på sit åkandeblad, rundt om dammen fra frøæggene til frøen."
+    "instruction": "Klip de fire firkanter ud, og lim hver af dem på sit åkandeblad, rundt om dammen fra frøæggene til frøen.",
+    "printTitle": "Frøens livscyklus: klip ud, og lim på"
   },
   "G2-365": {
     "title": "Sommerfuglens livscyklus: skriv stadierne",
-    "instruction": "Skriv de fire stadier fra ordboksen på linjerne under billederne, og streg det ene ord ud, der ikke hører til."
+    "instruction": "Skriv de fire stadier fra ordkassen på linjerne under billederne, og streg det ene ord ud, der ikke hører til."
   },
   "G2-366": {
     "title": "Metamorfose: hvilket dyr bliver det til?",
@@ -2790,7 +2815,7 @@
   },
   "G2-367": {
     "title": "Månens faser: skriv navnene",
-    "instruction": "Se på hver måne, og skriv dens navn på linjerne; brug hvert ord fra ordboksen to gange."
+    "instruction": "Se på hver måne, og skriv dens navn på linjerne; brug hvert ord fra ordkassen to gange."
   },
   "G2-368": {
     "title": "Hvorfor er der dag og nat?",
@@ -2798,7 +2823,7 @@
   },
   "G3-394": {
     "title": "Planeternes rækkefølge fra Solen",
-    "instruction": "Skriv navnet på hver planet på dens linje; begynd ved Solen, og brug hvert navn fra boksen én gang."
+    "instruction": "Skriv navnet på hver planet på dens linje; begynd ved Solen, og brug hvert navn fra ordkassen én gang."
   },
   "G3-395": {
     "title": "Kæmpeplaneter og stenplaneter",
@@ -2814,7 +2839,7 @@
   },
   "G2-370": {
     "title": "Verdensdele: skriv navnene på kortet",
-    "instruction": "Skriv navnet på hver nummereret verdensdel på dens linje; navnene står i boksen."
+    "instruction": "Skriv navnet på hver nummereret verdensdel på dens linje; navnene står i ordkassen."
   },
   "G3-396": {
     "title": "Verdensdele og verdenshave",
@@ -3058,7 +3083,8 @@
   },
   "G2-388": {
     "title": "Find ti fejl i haven: svær",
-    "instruction": "Sæt en ring om de 10 fejl, 5 i hvert billedpar, og sæt kryds i en boks under parret for hver fejl, du finder."
+    "instruction": "Sæt en ring om de 10 fejl, 5 i hvert billedpar, og sæt kryds i en boks under parret for hver fejl, du finder.",
+    "printTitle": "Find ti fejl i haven"
   },
   "G1-413": {
     "title": "Hvor mange fejl kan du finde?",
@@ -3070,7 +3096,7 @@
   },
   "G1-415": {
     "title": "Spejlvendt billede: find fejlene",
-    "instruction": "Billede 2 er spejlvendt: Sæt en ring om de 4 ting, der stadig er anderledes (noget kan mangle), sæt kryds for hver, og fold langs linjen og tjek."
+    "instruction": "Billede 2 er spejlvendt: Sæt en ring om de 4 ting, der stadig er anderledes (noget kan mangle), sæt kryds for hver, fold langs linjen, og tjek."
   },
   "K-399": {
     "title": "Hvad mangler i billedet?",
@@ -3406,7 +3432,7 @@
   },
   "K-445": {
     "title": "Lige mange?",
-    "instruction": "Tæl hver gruppe, og skriv, hvor mange der er. Er der lige mange i begge grupper? Sæt ring om ✓ for ja eller ✗ for nej."
+    "instruction": "Tæl hver gruppe, og skriv, hvor mange der er. Er der lige mange i begge grupper? Sæt ring om ja eller nej."
   },
   "K-446": {
     "title": "Tegn så mange",
@@ -3484,7 +3510,7 @@
   },
   "G3-406": {
     "title": "Brøker på tallinjen",
-    "instruction": "Hver tallinje er delt i lige store dele. Tegn en prik, der hvor brøken hører til."
+    "instruction": "Hver tallinje er delt i lige store dele. Tegn en prik dér, hvor brøken hører til."
   },
   "K-455": {
     "title": "Tallinjer til bordet",
@@ -3516,7 +3542,7 @@
   },
   "G1-443": {
     "title": "Sandt eller falsk?",
-    "instruction": "Passer regnestykket? Sæt ring om fluebenet, hvis det passer, og om krydset, hvis det ikke passer."
+    "instruction": "Passer regnestykket? Sæt ring om ja eller nej."
   },
   "G1-444": {
     "title": "Skriv regnestykket til billedet",
@@ -3556,7 +3582,7 @@
   },
   "G1-451": {
     "title": "Fordoblings- og halveringsmaskiner",
-    "instruction": "Maskinen ”det dobbelte” fordobler hvert tal. Maskinen ”det halve” halverer det. Udfyld de tomme felter."
+    "instruction": "Maskinen »det dobbelte« fordobler hvert tal. Maskinen »det halve« halverer det. Udfyld de tomme felter."
   },
   "G1-452": {
     "title": "Vendespil med det dobbelte",
@@ -3600,7 +3626,8 @@
   },
   "G2-401": {
     "title": "Del tal op og sæt dem sammen",
-    "instruction": "Sæt delene sammen, eller del hvert tal op i hundreder, tiere og enere. Skriv tallene i felterne."
+    "instruction": "Sæt delene sammen, eller del hvert tal op i hundreder, tiere og enere. Skriv tallene i felterne.",
+    "printTitle": "Del tal op, og sæt dem sammen"
   },
   "G2-402": {
     "title": "Positionsskema med cifferkort",
@@ -3640,7 +3667,7 @@
   },
   "G3-407": {
     "title": "Udfyld gangetabellen",
-    "instruction": "Gang tallet i starten af rækken med tallet øverst i søjlen. Skriv resultatet i hvert tomt felt."
+    "instruction": "Gang tallet i starten af rækken med tallet øverst i kolonnen. Skriv resultatet i hvert tomt felt."
   },
   "G3-408": {
     "title": "Division",
@@ -4122,7 +4149,7 @@
   },
   "K-535": {
     "title": "Samme første lyd?",
-    "instruction": "Sig, hvad de to billeder hedder. Hvis de begynder med den samme lyd, så sæt ring om fluebenet. Hvis ikke, så sæt ring om krydset."
+    "instruction": "Sig, hvad de to billeder hedder. Begynder de med den samme lyd? Sæt ring om ja eller nej."
   },
   "K-536": {
     "title": "Klemmekort: den første lyd",
@@ -4234,7 +4261,7 @@
   },
   "G1-501": {
     "title": "Sætning eller ej?",
-    "instruction": "Læs hver ordgruppe. Sæt ring om fluebenet, hvis det er en hel sætning. Sæt ring om krydset, hvis det ikke er det."
+    "instruction": "Læs hver ordgruppe. Er det en hel sætning? Sæt ring om ja eller nej."
   },
   "G1-502": {
     "title": "Sætningshalvdele",
@@ -4250,7 +4277,7 @@
   },
   "G1-505": {
     "title": "Rigtigt eller forkert?",
-    "instruction": "Læs historien. Læs så hvert spørgsmål og svaret. Sæt ring om fluebenet, hvis svaret er rigtigt. Sæt ring om krydset, hvis det er forkert."
+    "instruction": "Læs historien. Læs så hvert spørgsmål og svaret. Er svaret rigtigt? Sæt ring om ja eller nej."
   },
   "G2-488": {
     "title": "Hvilken overskrift passer?",
@@ -4811,7 +4838,7 @@
   },
   "K-633": {
     "title": "Taltavlen til 50",
-    "instruction": "Nogle tal gemmer sig. Skriv hvert manglende tal i dets rude."
+    "instruction": "Nogle tal gemmer sig. Skriv hvert tal, der mangler, i dets rude."
   },
   "K-634": {
     "title": "Ti og hvor mange til?",
@@ -4823,7 +4850,8 @@
   },
   "G2-502": {
     "title": "Minus med veksling op til 1000",
-    "instruction": "Regn hvert stykke med opstilling. Husk at veksle, når du ikke kan trække fra."
+    "instruction": "Regn hvert stykke med opstilling. Husk at veksle, når du ikke kan trække fra.",
+    "printTitle": "Minus med veksling op til 1.000"
   },
   "K-636": {
     "title": "Del tallene 6 og 7 op",
@@ -4835,7 +4863,7 @@
   },
   "K-638": {
     "title": "Talhuse: find alle måder",
-    "instruction": "Taget viser tallet. Find alle måder at dele tallet i to dele på. Skriv én måde på hver etage."
+    "instruction": "Taget viser tallet. Find alle måder at dele tallet i to dele på, uden 0. Skriv én måde på hver etage."
   },
   "K-639": {
     "title": "En til dig, en til mig: del lige",
@@ -4863,7 +4891,7 @@
   },
   "K-640": {
     "title": "Tæl og skriv: 11 til 20",
-    "instruction": "Tæl alle billederne. Skriv hvor mange der er i alt."
+    "instruction": "Tæl alle billederne. Skriv, hvor mange der er i alt."
   },
   "K-641": {
     "title": "Lav par: flere, færre eller lige mange",
@@ -4959,7 +4987,8 @@
   },
   "G3-485": {
     "title": "Regnehistorier i to trin til 1000",
-    "instruction": "Læs hver regnehistorie. Regn først det første trin og så det andet. Skriv tallene i felterne."
+    "instruction": "Læs hver regnehistorie. Regn først det første trin og så det andet. Skriv tallene i felterne.",
+    "printTitle": "Regnehistorier i to trin op til 1.000"
   },
   "G3-486": {
     "title": "Regnehistorier i to trin: gange og dele",

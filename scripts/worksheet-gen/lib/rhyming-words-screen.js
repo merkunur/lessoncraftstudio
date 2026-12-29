@@ -110,8 +110,9 @@ function screenOrKey(mode, built, ctx, loc, bank) {
           opts(keys.map((k, j) => picOpt(j, k, srcOf(L, k), j === r.pos)).join('')));
       });
     } else if (mode === 'judge') {
+      const YM = require('./yes-mark.js');
       items = m.cards.map((c) => item(`data-lcs-given="${esc(c.a)}" data-lcs-given-b="${esc(c.b)}"`, `${img(srcOf(L, c.a), 140)}${mark()}${img(srcOf(L, c.b), 140)}`,
-        opts(markOpt(0, 'yes', require('./yes-mark.js').yesMark(TICK, 52), c.rhyme) + markOpt(1, 'no', require('./yes-mark.js').noMark(CROSS, 52), !c.rhyme))));
+        opts(markOpt(0, 'yes', YM.wordMark('yes', 110, YM.yesMark(TICK, 52)), c.rhyme) + markOpt(1, 'no', YM.wordMark('no', 110, YM.noMark(CROSS, 52)), !c.rhyme))));
     } else if (mode === 'sort') {
       const heads = m.bins.map((b) => b.head);
       const none = Array.isArray(m.extras) && m.extras.length;

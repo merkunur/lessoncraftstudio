@@ -15186,7 +15186,6 @@
     "extra": [
      "pelikan",
      "vulkan",
-     "kran",
      "orkan"
     ],
     "nearMiss": [
@@ -15308,8 +15307,7 @@
     ],
     "extra": [
      "ris",
-     "pris",
-     "iris"
+     "pris"
     ],
     "nearMiss": [
      {
@@ -15362,9 +15360,8 @@
      }
     ],
     "extra": [
-     "kød",
-     "nød",
-     "glød"
+     "rød",
+     "nød"
     ],
     "nearMiss": [
      {
@@ -15394,17 +15391,6 @@
     "cap": 8,
     "members": [
      {
-      "vocabKey": "skeleton",
-      "word": "skelet",
-      "pic": {
-       "theme": "body parts",
-       "noun": "skeleton"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
-     },
-     {
       "vocabKey": "planet",
       "word": "planet",
       "pic": {
@@ -15417,17 +15403,17 @@
      }
     ],
     "extra": [
+     "tapet",
      "komet",
-     "magnet",
-     "tapet"
+     "magnet"
     ],
     "nearMiss": [
      {
-      "vocabKey": "rocket",
-      "word": "raket",
+      "vocabKey": "robot",
+      "word": "robot",
       "pic": {
-       "theme": "vehicles",
-       "noun": "rocket"
+       "theme": "toys",
+       "noun": "robot"
       },
       "picOpened": true
      },
@@ -15440,7 +15426,8 @@
       },
       "picOpened": true
      }
-    ]
+    ],
+    "solo": true
    },
    {
     "id": "ls-aar",
@@ -15936,11 +15923,11 @@
    ],
    "et": [
     {
-     "vocabKey": "skeleton",
-     "word": "skelet",
+     "vocabKey": "robot",
+     "word": "robot",
      "pic": {
-      "theme": "body parts",
-      "noun": "skeleton"
+      "theme": "toys",
+      "noun": "robot"
      },
      "picOpened": true
     },
@@ -16201,27 +16188,27 @@
     "cueFree": false
    },
    {
-    "id": "ls-bort-port",
+    "id": "ls-negl-snegl",
     "lines": [
-     "Hunden løb hurtigt bort,",
-     "ud gennem den åbne ___."
+     "Der er mudder under min negl,",
+     "for jeg har leget med en ___."
     ],
     "answer": {
-     "vocabKey": "gate"
+     "vocabKey": "snail"
     },
-    "rhymeWith": "bort",
+    "rhymeWith": "negl",
     "cueFree": false
    },
    {
-    "id": "ls-fort-kort",
+    "id": "ls-bort-kort",
     "lines": [
-     "Vi spiser vores mad så fort,",
-     "for bagefter skal vi spille ___."
+     "Vinden kom og blæste dem bort,",
+     "alle mine fine, nye ___."
     ],
     "answer": {
      "vocabKey": "cards"
     },
-    "rhymeWith": "fort",
+    "rhymeWith": "bort",
     "cueFree": false
    },
    {
@@ -16345,15 +16332,15 @@
     "cueFree": false
    },
    {
-    "id": "ls-trekant-elefant",
+    "id": "ls-sandt-elefant",
     "lines": [
-     "Jeg tegner en stor trekant",
-     "og en grå ___ med lang snabel."
+     "Det lyder sjovt, men det er sandt:",
+     "I haven står en ___."
     ],
     "answer": {
      "vocabKey": "elephant"
     },
-    "rhymeWith": "trekant",
+    "rhymeWith": "sandt",
     "cueFree": false
    },
    {
@@ -16501,15 +16488,15 @@
     "cueFree": false
    },
    {
-    "id": "ls-planet-skelet",
+    "id": "ls-tapet-planet",
     "lines": [
-     "Jorden er vores planet,",
-     "i kroppen har vi et ___."
+     "På mit værelse er der nyt tapet",
+     "med stjerner og en stor ___."
     ],
     "answer": {
-     "vocabKey": "skeleton"
+     "vocabKey": "planet"
     },
-    "rhymeWith": "planet",
+    "rhymeWith": "tapet",
     "cueFree": false
    },
    {

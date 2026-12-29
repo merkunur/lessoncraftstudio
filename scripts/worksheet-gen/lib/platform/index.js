@@ -152,8 +152,9 @@ module.exports = {
   exists: (p) => fs.existsSync(p),
   fileHref: (p) => url.pathToFileURL(p).href,
   sha1Bytes: (s) => crypto.createHash('sha1').update(s).digest(),
+  // da: the only drawing of the key goggles that a Danish page may show is a ski mask (sports bw); the vocabulary says safety glasses (2026-12-29)
   // sv: the pages print the plural mangor and the school's word klot (Lgr22); the vocabulary file (operator-locked) stores «Mangos» and «Sfär» (2026-12-22)
-  vocab: () => { const v = require('../../../publish-cli/deck-rich-alt.js').loadVocab(); if (v.mango && v.mango.sv && v.mango.sv[1] === 'Mangos') v.mango.sv = ['Mango', 'Mangor', v.mango.sv[2]]; if (v.sphere && v.sphere.sv && v.sphere.sv[0] === 'Sfär') v.sphere.sv = ['Klot', 'Klot', 't']; return v; },
+  vocab: () => { const v = require('../../../publish-cli/deck-rich-alt.js').loadVocab(); if (v.mango && v.mango.sv && v.mango.sv[1] === 'Mangos') v.mango.sv = ['Mango', 'Mangor', v.mango.sv[2]]; if (v.sphere && v.sphere.sv && v.sphere.sv[0] === 'Sfär') v.sphere.sv = ['Klot', 'Klot', 't']; if (v.goggles && v.goggles.da && v.goggles.da[0] === 'Beskyttelsesbriller') v.goggles.da = ['Skibriller', 'Skibriller', 'n']; return v; },
   requireData: (p) => require(p),
   slugify: (v) => require('../../../publish-cli/slug.js').slugify(v),
   miniCore(file, win) {

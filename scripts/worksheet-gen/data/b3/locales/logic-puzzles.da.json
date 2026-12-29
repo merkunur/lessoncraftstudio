@@ -86,7 +86,7 @@
     },
     "F3": {
       "title": "Logikopgaver med billedspor: streg ud, og find",
-      "instruction": "Et overstreget billede betyder, at barnet ikke har det. Et indringet betyder, at barnet har det. Sæt kryds i skemaet, og sæt ring om hvert svar."
+      "instruction": "Et overstreget billede betyder, at barnet ikke har det. En ring om et billede betyder, at barnet har det. Sæt kryds i skemaet, og sæt ring om hvert svar."
     },
     "F4": {
       "title": "Logikopgaver med to ting til hvert barn",
@@ -94,7 +94,7 @@
     },
     "F5": {
       "title": "Læs logikskemaet: rigtigt eller forkert",
-      "instruction": "Skemaet er allerede løst. Læs det, og sæt ring om fluebenet, hvis sætningen er rigtig, eller om krydset, hvis den er forkert."
+      "instruction": "Skemaet er allerede løst. Læs det. Er sætningen rigtig? Sæt ring om ja eller nej."
     }
   }
 }

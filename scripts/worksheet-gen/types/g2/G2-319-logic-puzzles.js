@@ -1047,7 +1047,8 @@ function verifyFaceInPage(SETS) {
           const cs = getComputedStyle(g);
           if (cs.backgroundColor !== 'rgb(255, 255, 255)') fails.push(`${P}: statement ${i + 1} glyph ${g.dataset.lcsGlyph} is filled (${cs.backgroundColor}) — an answer hint`);
           const r = g.getBoundingClientRect(); if (r.width < cfg.glyph - 0.6 || r.width < floor) fails.push(`${P}: glyph chip ${r.width.toFixed(0)} < ${cfg.glyph}`);
-          const mk = g.querySelector('[data-lcs-glyphmark]'); if (!mk || mk.dataset.lcsGlyphmark !== g.dataset.lcsGlyph) fails.push(`${P}: glyph chip ${g.dataset.lcsGlyph} draws the wrong mark`);
+          const say = g.querySelector('[data-lcs-markword]');   // a Danish page writes ja / nej in the chip
+          const mk = g.querySelector('[data-lcs-glyphmark]'); if (say ? say.dataset.lcsMarkword !== g.dataset.lcsGlyph || say.textContent.trim() !== (g.dataset.lcsGlyph === 'yes' ? 'ja' : 'nej') : !mk || mk.dataset.lcsGlyphmark !== g.dataset.lcsGlyph) fails.push(`${P}: glyph chip ${g.dataset.lcsGlyph} draws the wrong mark`);
         });
         const rr = row.getBoundingClientRect();
         if (rr.height > 66) fails.push(`${P}: statement ${i + 1} row ${rr.height.toFixed(0)} px > 66`);

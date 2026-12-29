@@ -696,7 +696,7 @@ function makeClockType(cfg) {
           const answer = KIT.clockTime(loc, Math.floor(eMin / 60), eMin % 60);
           const durH2 = Math.floor(delta / 60), durM2 = delta % 60;
           // (2026-11-19, review en-1119-math: an American page writes "2 hours", not "2 h"; the other languages keep h / min; nl, 2026-12-23: Dutch schools write "2 uur 30 min")
-          const hr = (n) => (loc === 'en' ? `${n} hour${n > 1 ? 's' : ''}` : loc === 'nl' ? `${n} uur` : loc === 'no' ? `${n} time${n > 1 ? 'r' : ''}` : `${n} h`), mn = (n) => (loc === 'en' ? `${n} minutes` : `${n} min`);
+          const hr = (n) => (loc === 'en' ? `${n} hour${n > 1 ? 's' : ''}` : loc === 'nl' ? `${n} uur` : loc === 'no' || loc === 'da' ? `${n} time${n > 1 ? 'r' : ''}` : `${n} h`), mn = (n) => (loc === 'en' ? `${n} minutes` : `${n} min`);
           const durLabel = durM2 ? (durH2 ? `${hr(durH2)} ${mn(durM2)}` : mn(durM2)) : hr(durH2);
           const opColor = op === '+' ? '#146B5E' : '#F2784B';
           data.push({ h: sH, m: sM, op, delta });

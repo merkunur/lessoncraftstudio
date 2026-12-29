@@ -23,7 +23,7 @@ function postcard(level, { sun = [110, 100, 44], seaItems = [], beach = [], beac
   return { ...BAND[level], decor: FRAME, motifs, items: [stamp(stampSrc), ...seaItems.map((it) => ({ halo: 8, ...it })), ...(beach.length ? row(beachY, beach, 44, 631, level === 3 ? 14 : 18) : []), ...items] };
 }
 /** (fi 2026-12-24) no drink with alcohol on a child's page: the Finnish lagoon shows a bucket in place of the cocktail */
-const drink = () => ((require('../../lib/colour-art.js').ctxNow() || {}).loc === 'fi' ? { src: 'beach bw 2/bucket', h: 150 } : { src: 'beach bw 2/cocktail', h: 140 });
+const drink = () => (['fi', 'da'].includes((require('../../lib/colour-art.js').ctxNow() || {}).loc) ? { src: 'beach bw 2/bucket', h: 150 } : { src: 'beach bw 2/cocktail', h: 140 });
 const copy = (id, level, name, spec) => ({ id: 'ptx-K-431-' + id, face: 'K-431', level, name: { en: name }, skin: () => postcard(level, typeof spec === 'function' ? spec() : spec) });
 const SCENES = [
   // ── L1 — the horizon, one big wave, three big pictures ──────────────────────────────────────────────────────────────

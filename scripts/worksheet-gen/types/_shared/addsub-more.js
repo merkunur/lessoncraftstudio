@@ -87,7 +87,7 @@ const val = (a, op, b) => (op === '+' ? a + b : a - b);
 function chip(kind, correct) {
   const path = kind === 'yes' ? require('../../lib/yes-mark.js').yesMark('M10 21 L17 28 L30 12', 40) : require('../../lib/yes-mark.js').noMark('M12 12 L28 28 M28 12 L12 28', 40);
   return `<span data-lcs-chip="${kind}"${correct ? ' data-lcs-correct="1"' : ''} style="flex:0 0 auto;display:inline-flex;width:46px;height:46px;border-radius:50%;border:2.5px solid ${GRID};background:#FFFFFF;align-items:center;justify-content:center">` +
-    `<svg width="34" height="34" viewBox="0 0 40 40"><path d="${path}" fill="none" stroke="${kind === 'yes' ? TEAL : CORAL}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
+    require('../../lib/yes-mark.js').wordMark(kind, 46, `<svg width="34" height="34" viewBox="0 0 40 40"><path d="${path}" fill="none" stroke="${kind === 'yes' ? TEAL : CORAL}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`) + '</span>';
 }
 
 /** one digit cell of the column page (the style of column-arithmetic.js) */

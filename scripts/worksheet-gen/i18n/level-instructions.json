@@ -352,7 +352,7 @@
       "pt": "Leia a palavra de cada cartão. Pense no antônimo dela e escreva na linha. Desta vez não há banco de palavras.",
       "nl": "Lees het woord op elke kaart. Schrijf het tegenovergestelde op de lijn. Er is geen woordenlijst: je weet het zelf!",
       "sv": "Läs ordet på varje kort. Skriv motsatsordet på raden. Den här gången finns ingen ordbank.",
-      "da": "Læs ordet på hvert kort. Skriv det modsatte ord på linjen. Denne gang er der ingen ordbank.",
+      "da": "Læs ordet på hvert kort. Skriv det modsatte ord på linjen. Denne gang er der ingen ordkasse.",
       "no": "Les ordet på hvert kort. Skriv det motsatte ordet på linja. Her er det ingen ordbank – du må huske det selv!",
       "fi": "Lue kortin sana. Kirjoita sen vastakohta viivalle. Tällä kertaa sanapankkia ei ole."
     }
@@ -367,7 +367,7 @@
       "pt": "Leia cada frase. No fim dela há duas palavras. Circule a que quer dizer o contrário da palavra que vem depois de \"não\".",
       "nl": "Lees elke zin. Omcirkel aan het eind het woord dat het tegenovergestelde is van het woord na \"niet\" of \"geen\".",
       "sv": "Läs varje mening. Två ord står i slutet. Ringa in motsatsen till ordet efter \"inte\".",
-      "da": "Læs hver sætning. Sæt ring om det af de to ord, der er det modsatte af ordet efter \"ikke\".",
+      "da": "Læs hver sætning. Sæt ring om det af de to ord, der er det modsatte af ordet efter »ikke«.",
       "no": "Les hver setning. Sett ring rundt det av de to ordene som er det motsatte av ordet etter «ikke».",
       "fi": "Lue lause. Lauseen lopussa on kaksi sanaa. Ympyröi se, joka on ei-sanan kieltämän sanan vastakohta."
     },
@@ -380,7 +380,7 @@
       "pt": "Leia cada frase. Escreva na linha o antônimo da palavra que vem depois de \"não\". Desta vez não há banco de palavras.",
       "nl": "Lees elke zin. Schrijf het tegenovergestelde van het woord na \"niet\" of \"geen\" op de lijn. Er is geen woordenlijst.",
       "sv": "Läs varje mening. Skriv motsatsen till ordet efter \"inte\" på raden. Den här gången finns ingen ordbank.",
-      "da": "Læs hver sætning. Skriv det modsatte af ordet efter \"ikke\" på linjen. Denne gang er der ingen ordbank.",
+      "da": "Læs hver sætning. Skriv det modsatte af ordet efter »ikke« på linjen. Denne gang er der ingen ordkasse.",
       "no": "Les hver setning. Skriv det motsatte av ordet etter «ikke» på linja. Her er det ingen ordbank.",
       "fi": "Lue lause. Kirjoita viivalle sen sanan vastakohta, jota ei-sana kieltää. Tällä kertaa sanapankkia ei ole."
     }
@@ -651,7 +651,7 @@
       "pt": "Observe a imagem. Use o banco de palavras para ajudar a escrever sobre o que você vê.",
       "nl": "Kijk goed naar het plaatje. Gebruik de woorden uit het woordvak en schrijf op wat je ziet en wat er gebeurt.",
       "sv": "Titta noga på bilden. Ta hjälp av ordbanken och skriv vad du ser och vad som händer.",
-      "da": "Se godt på billedet. Brug ordbanken, og skriv, hvad du ser, og hvad der sker.",
+      "da": "Se godt på billedet. Brug ordkassen, og skriv, hvad du ser, og hvad der sker.",
       "no": "Se nøye på bildet. Bruk ordbanken, og skriv hva du ser og hva som skjer.",
       "fi": "Katso kuvaa. Kirjoita, mitä kuvassa näkyy ja tapahtuu. Käytä sanapankin sanoja apuna."
     }
@@ -666,7 +666,7 @@
       "pt": "O começo da primeira frase já está pronto. Use o banco de palavras e escreva sua historinha.",
       "nl": "De eerste startzin staat er al. Gebruik het woordvak en schrijf zelf een verhaal.",
       "sv": "Första meningen är redan påbörjad. Ta hjälp av ordbanken och skriv en egen text om bilden.",
-      "da": "Den første sætning er startet for dig. Brug ordbanken, og skriv din egen historie.",
+      "da": "Den første sætning er startet for dig. Brug ordkassen, og skriv din egen historie.",
       "no": "Den første setningen er påbegynt for deg. Bruk ordbanken og skriv videre selv.",
       "fi": "Ensimmäinen lause on jo aloitettu. Jatka tarinaa omin sanoin ja käytä sanapankin sanoja apuna."
     },
@@ -679,7 +679,7 @@
       "pt": "Escreva sua historinha. Use pelo menos três palavras do banco e marque o quadradinho de cada palavra que usar.",
       "nl": "Schrijf zelf een verhaal. Gebruik minstens drie woorden uit het woordvak en zet een vinkje bij elk woord dat je gebruikt.",
       "sv": "Skriv en egen text om bilden. Använd minst tre ord från ordbanken och kryssa i rutan vid varje ord du använder.",
-      "da": "Skriv din egen historie. Brug mindst tre ord fra ordbanken, og sæt kryds ved hvert ord, du bruger.",
+      "da": "Skriv din egen historie. Brug mindst tre ord fra ordkassen, og sæt kryds ved hvert ord, du bruger.",
       "no": "Skriv med egne ord. Bruk minst tre ord fra ordbanken, og sett kryss ved hvert ord du bruker.",
       "fi": "Kirjoita kuvasta omin sanoin. Käytä vähintään kolmea sanapankin sanaa ja rastita jokainen käyttämäsi sana."
     }
@@ -1695,7 +1695,7 @@
         "instruction": "Si hva hvert bilde i bildebanken heter. Finn det store bildet det rimer på, og skriv ordet på en linje under det store bildet. To av bildene rimer ikke på noen av de store bildene. Kryss dem ut."
       },
       "da": {
-        "instruction": "Sig, hvad hvert billede i banken hedder. Find det store billede, det rimer på, og skriv ordet på en linje under det store billede. To billeder rimer ikke på nogen af de store billeder – streg dem ud."
+        "instruction": "Sig, hvad hvert lille billede hedder. Find det store billede, det rimer på, og skriv ordet på en linje under det. To billeder rimer ikke på nogen af de store billeder: Streg dem ud."
       },
       "fi": {
         "instruction": "Sano jokaisen sanapankin kuvan nimi. Etsi iso kuva, jonka nimen kanssa se rimmaa, ja kirjoita sana viivalle sen ison kuvan alle. Kaksi kuvaa ei rimmaa minkään ison kuvan kanssa – yliviivaa ne."
@@ -1767,7 +1767,7 @@
         "instruction": "Les de to linjene høyt. Finn ordet i boksen som rimer og passer i verset, og skriv det på linja. To av ordene i boksen passer ingen steder."
       },
       "da": {
-        "instruction": "Læs de to linjer højt. Find det ord i kassen, der rimer og gør verset færdigt, og skriv det på linjen. To af ordene i kassen passer ingen steder."
+        "instruction": "Læs de to linjer højt. Find det ord i ordkassen, der rimer og gør verset færdigt, og skriv det på linjen. To af ordene i ordkassen passer ingen steder."
       },
       "fi": {
         "instruction": "Lue lorun kaksi riviä ääneen. Etsi laatikosta sana, joka rimmaa ja sopii loruun, ja kirjoita se viivalle. Kaksi laatikon sanaa ei sovi mihinkään loruun."
@@ -1804,7 +1804,7 @@
         "instruction": "Si hva hvert bilde heter. Finn de to ordene i ordbanken som rimer på det, og skriv dem på linjene."
       },
       "da": {
-        "instruction": "Sig, hvad hvert billede hedder. Find de to ord i banken, der rimer på det, og skriv dem på linjerne."
+        "instruction": "Sig, hvad hvert billede hedder. Find de to ord i ordkassen, der rimer på det, og skriv dem på linjerne."
       },
       "fi": {
         "instruction": "Sano jokaisen kuvan nimi. Etsi sanapankista kaksi sanaa, jotka rimmaavat sen kanssa, ja kirjoita ne kuvan viivoille."
@@ -1842,7 +1842,7 @@
         "instruction": "Säg vad varje bild föreställer. Hitta de två orden i banken som rimmar på den och skriv dem på raderna. Några ord passar ingenstans."
       },
       "da": {
-        "instruction": "Sig hvert billede. Find de to ord i banken, der rimer på det, og skriv dem på linjerne. Nogle ord passer ingen steder."
+        "instruction": "Sig, hvad hvert billede hedder. Find de to ord i ordkassen, der rimer på det, og skriv dem på linjerne. Nogle ord passer ingen steder."
       },
       "no": {
         "instruction": "Si hvert bilde. Finn de to ordene i ordbanken som rimer på det, og skriv dem på linjene. Noen ord passer ingen steder."
@@ -2950,7 +2950,7 @@
       "pt": "A barra pequena mostra a fração. Circule a barra que mostra o INTEIRO.",
       "nl": "De kleine staaf laat de breuk zien. Omcirkel de staaf die het GEHEEL is.",
       "sv": "Den lilla stapeln visar bråket. Ringa in stapeln som visar det HELA.",
-      "da": "Den lille bjælke viser brøken. Indkreds bjælken, der viser DET HELE.",
+      "da": "Den lille bjælke viser brøken. Sæt ring om den bjælke, der viser DET HELE.",
       "no": "Den korte staven viser brøken. Sett ring rundt staven som viser det HELE.",
       "fi": "Pieni palkki näyttää murtoluvun. Ympyröi palkki, joka näyttää KOKONAISEN."
     }
@@ -3581,7 +3581,7 @@
       "pt": "Dois nomes já estão escritos. Escreva o nome dos outros continentes numerados na linha de cada um, usando os nomes do quadro.",
       "nl": "Twee namen staan er al. Schrijf de namen van de andere genummerde werelddelen op hun lijn, de namen staan in het kader.",
       "sv": "Två namn är redan skrivna. Skriv namnen på de andra numrerade världsdelarna på deras rader och ta namnen från rutan.",
-      "da": "To navne er allerede skrevet. Skriv navnene på de andre nummererede verdensdele på deres linjer; navnene står i boksen.",
+      "da": "To navne er allerede skrevet. Skriv navnene på de andre nummererede verdensdele på deres linjer; navnene står i ordkassen.",
       "no": "To navn er allerede skrevet. Skriv navnene på de andre nummererte verdensdelene på strekene. Navnene står i ruta.",
       "fi": "Kaksi nimeä on jo kirjoitettu. Kirjoita muiden numeroitujen maanosien nimet viivoille. Ota nimet laatikosta."
     },
@@ -3680,7 +3680,7 @@
       "pt": "Uma figura circulada quer dizer que a criança tem. Risque na tabela e depois circule cada resposta.",
       "nl": "Een omcirkeld plaatje betekent dat het kind het heeft. Streep door in het rooster en omcirkel dan elk antwoord.",
       "sv": "En inringad bild betyder att barnet har den. Kryssa över i rutnätet och ringa sedan in varje svar.",
-      "da": "Et indringet billede betyder, at barnet har det. Sæt kryds i skemaet, og sæt ring om hvert svar.",
+      "da": "En ring om et billede betyder, at barnet har det. Sæt kryds i skemaet, og sæt ring om hvert svar.",
       "no": "Et bilde med ring rundt betyr: Barnet har det. Stryk ut i tabellen, og sett så ring rundt hvert svar.",
       "fi": "Ympyröity kuva: lapsella on se. Merkitse ruudukkoon O (oikein) tai V (väärin). Ympyröi sitten vastaukset."
     },
@@ -4063,7 +4063,7 @@
       "it": "La macchina «il doppio» raddoppia ogni numero. La macchina «la metà» lo dimezza. Completa i riquadri vuoti. A volte manca il numero che entra: ragiona al contrario.",
       "nl": "De machine „verdubbelen” verdubbelt elk getal. De machine „halveren” halveert het. Vul de lege vakjes in. Soms ontbreekt het getal dat erin gaat: denk achteruit.",
       "sv": "Maskinen ”dubbelt” dubblar varje tal. Maskinen ”hälften” halverar det. Fyll i de tomma rutorna. Ibland saknas talet som går in: tänk baklänges.",
-      "da": "Maskinen ”det dobbelte” fordobler hvert tal. Maskinen ”det halve” halverer det. Udfyld de tomme felter. Nogle gange mangler tallet, der går ind: Tænk baglæns.",
+      "da": "Maskinen »det dobbelte« fordobler hvert tal. Maskinen »det halve« halverer det. Udfyld de tomme felter. Nogle gange mangler tallet, der går ind: Tænk baglæns.",
       "no": "Maskinen «det dobbelte» dobler hvert tall. Maskinen «halvparten» halverer det. Fyll inn de tomme rutene. Noen ganger mangler tallet som går inn: Tenk baklengs.",
       "fi": "Tuplakone tuplaa jokaisen luvun. Puolituskone puolittaa sen. Täytä tyhjät laatikot. Joskus puuttuu luku, joka menee sisään: ajattele takaperin."
     },
@@ -4076,7 +4076,7 @@
       "it": "La macchina «il doppio» raddoppia ogni numero. La macchina «la metà» lo dimezza. Completa i riquadri vuoti. A volte manca il numero che entra: ragiona al contrario.",
       "nl": "De machine „verdubbelen” verdubbelt elk getal. De machine „halveren” halveert het. Vul de lege vakjes in. Soms ontbreekt het getal dat erin gaat: denk achteruit.",
       "sv": "Maskinen ”dubbelt” dubblar varje tal. Maskinen ”hälften” halverar det. Fyll i de tomma rutorna. Ibland saknas talet som går in: tänk baklänges.",
-      "da": "Maskinen ”det dobbelte” fordobler hvert tal. Maskinen ”det halve” halverer det. Udfyld de tomme felter. Nogle gange mangler tallet, der går ind: Tænk baglæns.",
+      "da": "Maskinen »det dobbelte« fordobler hvert tal. Maskinen »det halve« halverer det. Udfyld de tomme felter. Nogle gange mangler tallet, der går ind: Tænk baglæns.",
       "no": "Maskinen «det dobbelte» dobler hvert tall. Maskinen «halvparten» halverer det. Fyll inn de tomme rutene. Noen ganger mangler tallet som går inn: Tenk baklengs.",
       "fi": "Tuplakone tuplaa jokaisen luvun. Puolituskone puolittaa sen. Täytä tyhjät laatikot. Joskus puuttuu luku, joka menee sisään: ajattele takaperin."
     }
@@ -5718,7 +5718,7 @@
       "it": "Leggi ogni gruppo di parole. Cerchia la spunta se è una frase completa. Cerchia la X se non lo è. Se non lo è, completalo sulla riga per formare una frase.",
       "nl": "Lees elke woordgroep. Omcirkel het vinkje als het een hele zin is. Omcirkel het kruisje als het geen zin is. Is het geen zin, maak hem dan af op de lijn.",
       "sv": "Läs varje ordgrupp. Ringa in bocken om det är en hel mening. Ringa in krysset om det inte är det. Om det inte är en mening, skriv en hel mening av den på linjen.",
-      "da": "Læs hver ordgruppe. Sæt ring om fluebenet, hvis det er en hel sætning. Sæt ring om krydset, hvis det ikke er det. Hvis det ikke er en sætning, så skriv en hel sætning på linjen.",
+      "da": "Læs hver ordgruppe. Er det en hel sætning? Sæt ring om ja eller nej. Er det ikke en sætning, så skriv en hel sætning på linjen.",
       "no": "Les hver ordgruppe. Sett ring rundt haken hvis det er en hel setning. Sett ring rundt krysset hvis det ikke er det. Hvis det ikke er en setning, skriv en hel setning på linjen.",
       "fi": "Lue jokainen sanaryhmä. Onko se kokonainen lause? Ympyröi O (oikein), jos on, tai V (väärin), jos ei ole. Jos se ei ole lause, täydennä se viivalle."
     }
@@ -8622,7 +8622,7 @@
       "pt": "O ovo é o 1 e a borboleta é o 4: escreva 2 e 3 nos quadrinhos na ordem em que ela cresce.",
       "nl": "Het ei is 1 en de vlinder is 4: schrijf 2 en 3 in de lege vakjes, in de goede volgorde.",
       "sv": "Ägget är 1 och fjärilen är 4: skriv 2 och 3 i rutorna i rätt ordning.",
-      "da": "Ægget er 1, og sommerfuglen er 4: skriv 2 og 3 i de tomme felter, i den rækkefølge ægget udvikler sig.",
+      "da": "Ægget er 1, og sommerfuglen er 4: skriv 2 og 3 i de tomme felter, i den rækkefølge, ægget udvikler sig.",
       "no": "Egget er 1, og sommerfuglen er 4: skriv 2 og 3 i de tomme rutene i riktig rekkefølge.",
       "fi": "Muna on 1 ja perhonen on 4: kirjoita ruutuihin 2 ja 3 oikeassa järjestyksessä."
     }
@@ -14677,7 +14677,7 @@
       "fr": "Choisis tes idées et écris ton conte.",
       "nl": "Lees twee sprookjes, kies ja of nee en vertel over een sprookje dat jij kent.",
       "fi": "Kirjoita, mistä tunnistat sadun.",
-      "da": "Hvilken tekst er et eventyr? Vis hvorfor."
+      "da": "Hvilken tekst er et eventyr? Vis, hvorfor."
     }
   },
   "G2-667": {
@@ -14701,7 +14701,7 @@
       "no": "Vis hva du syntes om boka, og si hvorfor.",
       "nl": "Lees het verhaal en kleur de sterren. Kies een woord dat bij jouw mening past.",
       "fi": "Kerro, piditkö kirjasta, ja näytä miksi.",
-      "da": "Vis, hvad du synes om bogen, og sig hvorfor."
+      "da": "Vis, hvad du synes om bogen, og sig, hvorfor."
     },
     "2": {
       "en": "Color in stars and write the title. Tick a sentence start and write your opinion with \"because\". Draw your favorite part.",
@@ -33912,7 +33912,7 @@
       "nl": "Wat denk jij? Kleur een rondje en vertel waarom.",
       "no": "Hva tenker du? Fargelegg én ring, og fortell hvorfor.",
       "fi": "Mitä sinä ajattelet? Väritä joka riviltä yksi ympyrä ja kerro miksi.",
-      "da": "Hvad tænker du? Farv én ring i hver række. Fortæl hvorfor."
+      "da": "Hvad tænker du? Farv én ring i hver række. Fortæl, hvorfor."
     },
     "2": {
       "en": "Listen, tick the answers you know and draw what you think yourself.",
@@ -44603,7 +44603,7 @@
       "en": "Mark a face before and after the talk. Write one reason.",
       "no": "Er du enig? Sett ring før og etter samtalen. Skriv hvorfor. Tegn.",
       "fi": "Ympyröi ennen keskustelua ja sen jälkeen. Kirjoita syy. Piirrä.",
-      "da": "Sæt ring om din mening før og efter samtalen. Skriv hvorfor. Tegn."
+      "da": "Sæt ring om din mening før og efter samtalen. Skriv, hvorfor. Tegn."
     }
   },
   "G1-979": {
@@ -46259,7 +46259,7 @@
       "it": "Di' il nome delle due figure. Se cominciano con lo stesso suono, cerchia la spunta. Se no, cerchia la X.",
       "nl": "Zeg wat je op de twee plaatjes ziet. Beginnen ze met dezelfde klank? Omcirkel dan het vinkje. Zo niet, omcirkel dan het kruisje.",
       "sv": "Säg vad de två bilderna heter. Om de börjar med samma ljud, ringa in bocken. Om inte, ringa in krysset.",
-      "da": "Sig, hvad de to billeder hedder. Hvis de begynder med den samme lyd, så sæt ring om fluebenet. Hvis ikke, så sæt ring om krydset.",
+      "da": "Sig, hvad de to billeder hedder. Begynder de med den samme lyd? Sæt ring om ja eller nej.",
       "no": "Si hva de to bildene heter. Hvis de begynner med samme lyd, setter du ring rundt haken. Hvis ikke, setter du ring rundt krysset."
     },
     "2": {
@@ -46272,7 +46272,7 @@
       "it": "Di' il nome delle due figure. Se cominciano con lo stesso suono, cerchia la spunta. Se no, cerchia la X.",
       "nl": "Zeg wat je op de twee plaatjes ziet. Beginnen ze met dezelfde klank? Omcirkel dan het vinkje. Zo niet, omcirkel dan het kruisje.",
       "sv": "Säg vad de två bilderna heter. Om de börjar med samma ljud, ringa in bocken. Om inte, ringa in krysset.",
-      "da": "Sig, hvad de to billeder hedder. Hvis de begynder med den samme lyd, så sæt ring om fluebenet. Hvis ikke, så sæt ring om krydset.",
+      "da": "Sig, hvad de to billeder hedder. Begynder de med den samme lyd? Sæt ring om ja eller nej.",
       "no": "Si hva de to bildene heter. Hvis de begynner med samme lyd, setter du ring rundt haken. Hvis ikke, setter du ring rundt krysset."
     },
     "3": {
@@ -46285,7 +46285,7 @@
       "it": "Di' il nome delle due figure. Se cominciano con lo stesso suono, cerchia la spunta. Se no, cerchia la X.",
       "nl": "Zeg wat je op de twee plaatjes ziet. Beginnen ze met dezelfde klank? Omcirkel dan het vinkje. Zo niet, omcirkel dan het kruisje.",
       "sv": "Säg vad de två bilderna heter. Om de börjar med samma ljud, ringa in bocken. Om inte, ringa in krysset.",
-      "da": "Sig, hvad de to billeder hedder. Hvis de begynder med den samme lyd, så sæt ring om fluebenet. Hvis ikke, så sæt ring om krydset.",
+      "da": "Sig, hvad de to billeder hedder. Begynder de med den samme lyd? Sæt ring om ja eller nej.",
       "no": "Si hva de to bildene heter. Hvis de begynner med samme lyd, setter du ring rundt haken. Hvis ikke, setter du ring rundt krysset."
     }
   },

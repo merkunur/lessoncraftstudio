@@ -62,7 +62,7 @@ module.exports = {
     }
     // sv, 2026-12-22: «Skogsdjur» shows animals a Swedish child can meet in the woods (review of the sub days: gopher and cardinal on a page of forest animals)
     if (loc === 'sv' && theme === 'forest creatures') pool = pool.filter((e) => !NOT_IN_SWEDISH_WOODS.includes(e.vocabKey));
-    if (loc === 'fi' && pool.length === d.nouns - 1) d = { ...d, nouns: pool.length };   // fi: five farm animals are left when camel, crab and unicorn are off the farm
+    if ((loc === 'fi' || loc === 'da') && pool.length === d.nouns - 1) d = { ...d, nouns: pool.length };   // fi, da: five farm animals (da: five pieces of furniture) are left when camel, crab and unicorn are off the farm
     if (pool.length < d.nouns) throw new Error(`G2-278: theme ${theme}/${loc} has ${pool.length} nouns < ${d.nouns}`);
     let drawn = rng.sample(pool, d.nouns);
     // the red and the scarlet drop look the same to a child: never both in one word bank

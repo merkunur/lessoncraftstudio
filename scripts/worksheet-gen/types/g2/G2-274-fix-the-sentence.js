@@ -215,7 +215,7 @@ module.exports = {
     // Level Set: new copies draw only nouns every noun-form table of the bank covers (fi partitive …) —
     // one uncovered noun used to fail the whole page. The published page keeps its original draw.
     const tables = Object.values(bank.nounForms || {});
-    const entries = entriesFor(theme, loc).filter(countable)
+    const entries = entriesFor(theme, loc).filter(countable).filter((e) => !(loc === 'da' && e.vocabKey === 'crown'))   // («fire kroner» is money, 2026-12-29)
       .filter((e) => published || tables.every((t) => t[e.vocabKey]));
     const extra = published ? [] : (levelSetFrames()[loc] || []);
     const own = (THEME_FRAMES[loc] || {})[String(theme).replace(/_/g, ' ').toLowerCase()];

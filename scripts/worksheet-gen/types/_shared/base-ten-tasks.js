@@ -248,7 +248,7 @@ function makeBaseTenType(cfg) {
           const wrongs = [...rng.shuffle(below).slice(0, rank), ...above.slice(0, 2 - rank)];
           const chips = rng.shuffle([value, ...wrongs]).map((c) =>
             `<span class="ws-chip" style="width:auto;min-width:70px;height:48px;font-size:22px;padding:0 12px;border-radius:24px" ` +
-            `data-lcs-choice="${c}"${c === value ? ' data-lcs-correct="1"' : ''}>${c}</span>`).join('');
+            `data-lcs-choice="${c}"${c === value ? ' data-lcs-correct="1"' : ''}>${String(locale || '').slice(0, 2) === 'da' && c >= 1000 ? String(c).replace(/(\d)(?=(\d{3})+$)/g, '$1.') : c}</span>`).join('');   // (2026-12-29) da: 5.000, 50.000
           stage = `<div class="ws-card-stage" style="gap:26px;justify-content:space-between;padding:8px 20px" data-lcs-digitvalue="${value}">` +
             `<span style="font-family:'Baloo 2';font-weight:700;font-size:46px;color:#3A3530" data-lcs-shown="${v}" data-lcs-idx="${idx}">${shown}</span>` +
             `<div class="ws-choices">${chips}</div></div>`;

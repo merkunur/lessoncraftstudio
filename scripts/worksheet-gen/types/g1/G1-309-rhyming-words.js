@@ -1316,6 +1316,12 @@ module.exports = {
             const kinds = chips.map((c) => c.dataset.lcsChip).sort().join(',');
             if (kinds !== 'no,yes') tag(`chips [${kinds}] ≠ yes + no`);
             chips.forEach((c) => {
+              const say = c.querySelector('[data-lcs-markword]');   // a Danish page writes ja / nej in the chip (2026-12-29)
+              if (say) {
+                if (say.dataset.lcsMarkword !== c.dataset.lcsChip || c.textContent.trim() !== (c.dataset.lcsChip === 'yes' ? 'ja' : 'nej')) tag(`chip "${c.dataset.lcsChip}" says "${c.textContent.trim()}"`);
+                const rs = rect(c); if (Math.min(rs.width, rs.height) < chipPx - 0.6) tag(`chip ${Math.round(Math.min(rs.width, rs.height))} px < ${chipPx}`);
+                return;
+              }
               if (c.textContent.trim()) tag(`chip "${c.dataset.lcsChip}" carries text "${c.textContent.trim()}"`);
               if (!c.querySelector('svg path')) tag(`chip "${c.dataset.lcsChip}" has no mark`);
               const r = rect(c);

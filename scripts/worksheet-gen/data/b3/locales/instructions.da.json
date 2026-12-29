@@ -8,23 +8,28 @@
   "verbs": [
     {
       "id": "circle",
-      "frame": "Sæt ring om {obj}."
+      "frame": "Sæt ring om {obj}.",
+      "joinComma": true
     },
     {
       "id": "cross",
-      "frame": "Streg {allDef} ud."
+      "frame": "Streg {allDef} ud.",
+      "joinComma": true
     },
     {
       "id": "underline",
-      "frame": "Sæt streg under {obj}."
+      "frame": "Sæt streg under {obj}.",
+      "joinComma": true
     },
     {
       "id": "line",
-      "frame": "Tegn en streg fra {def} til {def2}."
+      "frame": "Tegn en streg fra {def} til {def2}.",
+      "joinComma": true
     },
     {
       "id": "mark",
-      "frame": "Sæt kryds ved {def}."
+      "frame": "Sæt kryds ved {def}.",
+      "joinComma": true
     },
     {
       "id": "write",
@@ -2411,7 +2416,7 @@
     },
     "F2": {
       "title": "Læs og gør: to ting efter hinanden",
-      "instruction": "Hver sætning siger to ting, du skal gøre. Læs den til ende, før du starter, og gør så begge dele i billedrækken."
+      "instruction": "Hver sætning siger to ting, du skal gøre. Læs den til ende, før du starter. Gør så begge ting i billedrækken."
     },
     "F3": {
       "title": "Læs og gør: første, anden og mellem",

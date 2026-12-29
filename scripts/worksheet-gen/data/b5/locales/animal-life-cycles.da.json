@@ -96,7 +96,7 @@
   "strings": {
     "G1-377": {
       "title": "Sommerfuglens livscyklus",
-      "instruction": "Ægget er 1: skriv 2, 3 og 4 under billederne, i den rækkefølge ægget udvikler sig, og i det sidste felt tallet på billedet efter sommerfuglen."
+      "instruction": "Ægget er 1: skriv 2, 3 og 4 under billederne, i den rækkefølge, ægget udvikler sig, og i det sidste felt tallet på billedet efter sommerfuglen."
     },
     "G1-389": {
       "title": "Frøens livscyklus: klip ud og lim på",
@@ -104,7 +104,7 @@
     },
     "G2-365": {
       "title": "Sommerfuglens livscyklus: skriv stadierne",
-      "instruction": "Skriv de fire stadier fra ordboksen på linjerne under billederne, og streg det ene ord ud, der ikke hører til."
+      "instruction": "Skriv de fire stadier fra ordkassen på linjerne under billederne, og streg det ene ord ud, der ikke hører til."
     },
     "G2-366": {
       "title": "Metamorfose: hvilket dyr bliver det til?",

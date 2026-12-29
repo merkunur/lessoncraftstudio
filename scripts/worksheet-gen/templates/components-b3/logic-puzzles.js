@@ -98,13 +98,13 @@ function glyphChip({ kind, px = 40, attrs = '', on = false }) {
   if (kind !== 'yes' && kind !== 'no') throw new Error('glyphChip: kind must be yes|no');
   if (!(px >= 36)) throw new Error('glyphChip: ' + px + ' < the G2 floor 36');
   return `<span data-lcs-glyph="${kind}"${attrs ? ' ' + attrs : ''} style="display:inline-flex;align-items:center;justify-content:center;width:${px}px;height:${px}px;flex:0 0 ${px}px;` +
-    `border-radius:50%;border:2px solid ${T.teal};background:${T.white};box-sizing:border-box;line-height:0${on ? `;box-shadow:0 0 0 4px ${T.teal}` : ''}">${markGlyph(kind, px - 8)}</span>`;
+    `border-radius:50%;border:2px solid ${T.teal};background:${T.white};box-sizing:border-box;line-height:0${on ? `;box-shadow:0 0 0 4px ${T.teal}` : ''}">${require('../../lib/yes-mark.js').wordMark(kind, px, markGlyph(kind, px - 8))}</span>`;
 }
 
 function statementRow({ n, html, glyph = 40, truth = null, mode = null, px }) {
   // Level Set (2026-10-15): mode 'screen' stamps the true glyph data-lcs-correct (the tap-choice answer) + a label on both;
   // mode 'key' circles the true glyph. Absent = byte-identical.
-  const ga = (k) => (mode === 'screen' ? `data-lcs-label="${k === 'yes' ? require('../../lib/yes-mark.js').yesMark('✓', 24) === '✓' ? '✓' : 'O' : require('../../lib/yes-mark.js').yesMark('✓', 24) === '✓' ? '✗' : 'V'}"${(truth ? 'yes' : 'no') === k ? ' data-lcs-correct' : ''}` : '');
+  const ga = (k) => (mode === 'screen' ? `data-lcs-label="${require('../../lib/yes-mark.js').markWord(k) || (k === 'yes' ? require('../../lib/yes-mark.js').yesMark('✓', 24) === '✓' ? '✓' : 'O' : require('../../lib/yes-mark.js').yesMark('✓', 24) === '✓' ? '✗' : 'V')}"${(truth ? 'yes' : 'no') === k ? ' data-lcs-correct' : ''}` : '');
   const gon = (k) => mode === 'key' && (truth ? 'yes' : 'no') === k;
   if (!(n >= 1)) throw new Error('statementRow: n must be >= 1');
   if (typeof html !== 'string' || !html.trim()) throw new Error('statementRow: html must be a non-empty string');

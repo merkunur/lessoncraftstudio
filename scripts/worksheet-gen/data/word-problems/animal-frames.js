@@ -48,6 +48,13 @@ const ANIMALS = {
     share: ['{name} piirtää {n1} {noun} {n2} yhtä suureen ryhmään. Kuinka monta {noun} jokaisessa ryhmässä on?', '{n1} {noun} jakautuu {n2} yhtä suureen ryhmään. Kuinka monta {noun} jokaisessa ryhmässä on?'],
     group: ['Sadussa on {n1} {noun}. Jokaisessa ryhmässä on {n2} {noun}. Kuinka monta ryhmää sadussa on?', '{name} piirtää {n1} {noun}. Jokaiseen ryhmään tulee {n2} {noun}. Kuinka monta ryhmää {name} piirtää?'],
   },
+  da: {
+    add: ['{name} ser {n1} {noun}. Så kommer der {n2} {noun} til. Hvor mange {noun} ser {name} nu?', '{name} tæller først {n1} {noun} og så {n2} {noun} til. Hvor mange {noun} er det tilsammen?'],
+    sub: ['{name} ser {n1} {noun}. {n2} {noun} gemmer sig. Hvor mange {noun} kan {name} se nu?', 'Der er {n1} {noun}. {n2} {noun} sover. Hvor mange {noun} er vågne?'],
+    mul: ['{name} ser {n1} grupper med {n2} {noun} i hver gruppe. Hvor mange {noun} ser {name}?', '{name} tegner {n1} grupper med {n2} {noun} i hver gruppe. Hvor mange {noun} tegner {name}?'],
+    share: ['{name} tegner {n1} {noun} i {n2} lige store grupper. Hvor mange {noun} er der i hver gruppe?', '{n1} {noun} deler sig i {n2} lige store grupper. Hvor mange {noun} er der i hver gruppe?'],
+    group: ['Der er {n1} {noun}. De deler sig i grupper med {n2} {noun} i hver. Hvor mange grupper bliver det?', '{name} tegner {n1} {noun} med {n2} {noun} i hver gruppe. Hvor mange grupper bliver det?'],
+  },
 };
 /** the frames of the published draw for a theme and a language: the animals' own, or the bank's */
 const framesOf = (bank, op, theme, loc) => (theme === 'animals' && ANIMALS[loc] ? ANIMALS[loc][op] : bank.frames[op]);

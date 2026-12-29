@@ -2,6 +2,9 @@
  * lib/yes-mark.js: the drawn mark for "yes, right" (fi-defects, 2026-12-24). In a Finnish school the tick (väkänen) has always marked a
  * MISTAKE, so a Finnish page shows O (oikein) for right and V (väärin) for wrong, and its instructions say both words. Every other
  * language keeps the tick and the cross: the mark comes back untouched.
+ * In a Danish school the tick also stands beside a mistake, and the tasks of the books ask for ja or nej: an answer chip of a Danish page shows
+ * the word (wordMark, 2026-12-29). Marks that a page is FILLED IN with (logic grids) stay drawn in Danish.
+ *   wordMark('yes'|'no', chipPx, drawn)                the word for a Danish page, else `drawn` untouched; markWord(kind) the bare word or ''
  *   yesMark(pathOrSvg, box) / noMark(pathOrSvg, box)   a path `d` or an svg string drawn in a box of 24, 40, 52 or 60 units
  */
 'use strict';
@@ -14,4 +17,7 @@ const swap = (tbl) => (s, box, loc) => {
   return s.includes(' d="') ? s.replace(/ d="[^"]*"/, ` d="${tbl[box]}"`) : tbl[box];
 };
 const yesMark = swap(RING), noMark = swap(VEE);
-module.exports = { yesMark, noMark, RING, VEE };
+const WORD = { da: { yes: 'ja', no: 'nej' } };
+const markWord = (kind, loc) => ((WORD[String(loc || (require('./colour-art.js').ctxNow() || {}).loc || '').slice(0, 2)] || {})[kind] || '');
+const wordMark = (kind, px, drawn, loc) => { const w = markWord(kind, loc); return w ? `<span data-lcs-markword="${kind}" style="font-family:'Baloo 2';font-weight:700;font-size:${Math.round(px * 0.42)}px;line-height:1;color:#3A3530">${w}</span>` : drawn; };
+module.exports = { yesMark, noMark, RING, VEE, wordMark, markWord };

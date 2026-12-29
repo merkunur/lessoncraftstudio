@@ -305,7 +305,7 @@ function solidSvg(kind, px) {
 
 /** yes / no chips: ✓ and ✗ — but in Swedish and Finnish schools a tick (bock / rasti) marks a WRONG answer, so there
  * the chips are the words (2026-10-08 native review) */
-const YES_NO_WORDS = { sv: ['ja', 'nej'], fi: ['kyllä', 'ei'] };
+const YES_NO_WORDS = { sv: ['ja', 'nej'], fi: ['kyllä', 'ei'], da: ['ja', 'nej'] };
 function yesNoChips(sym, loc) {
   const w = YES_NO_WORDS[loc];
   const chip = (val, ok, txt) => `<span class="ws-chip" style="${w ? 'min-width:52px;width:auto;padding:0 10px;font-size:20px' : 'width:52px;font-size:24px'};height:52px" data-lcs-val="${val}"${ok ? ' data-lcs-correct="1"' : ''}>${txt}</span>`;

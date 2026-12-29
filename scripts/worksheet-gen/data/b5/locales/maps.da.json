@@ -140,7 +140,7 @@
     },
     "continents": {
       "title": "Verdensdele: skriv navnene på kortet",
-      "instruction": "Skriv navnet på hver nummereret verdensdel på dens linje; navnene står i boksen."
+      "instruction": "Skriv navnet på hver nummereret verdensdel på dens linje; navnene står i ordkassen."
     },
     "continents-oceans": {
       "title": "Verdensdele og verdenshave",

@@ -9,7 +9,7 @@
    "subject": "social",
    "metaTitle": "Trivsel 1. klasse: Regler, venner og klassemøde | Forløb",
    "metaDescription": "Klassens fællesskab i 1. klasse: {L} lektioner over {W} uger om regler på forskellige steder, venskab, drilleri og mobning, klassemøde og hvorfor alle må være med.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "1:rules-in-places",
@@ -69,7 +69,7 @@
    "subject": "social",
    "metaTitle": "Trafik i 1. klasse: Skolevej og tavler | Undervisningsforløb",
    "metaDescription": "Færdselslære i 1. klasse: {L} lektioner over {W} uger om tavler, kort over skolevejen, reflekser i mørket, øvelser på cykel og løbehjul og nødkortet med 1-1-2.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "1:road-signs",
@@ -108,7 +108,7 @@
      "types": [
       "G1-950"
      ],
-     "title": "Mit nødkort: 1-1-2 og et nummer til en voksen",
+     "title": "1-1-2: mit nødkort med et nummer til en voksen",
      "line": "FAE.3.K2 SSF.3.K1"
     }
    ]
@@ -191,8 +191,16 @@
    "subject": "social",
    "metaTitle": "Kristendom 1. klasse: Mortensaften, advent og jul | Forløb",
    "metaDescription": "Kristendomsforløb til 1. klasse: {L} lektioner over {W} uger om årets højtider, historien om Morten og gæssene, advent, Lucia og juleevangeliet, fortalt i billeder.",
-   "weeks": 3,
+   "weeks": 6,
    "points": [
+    {
+     "point": "1:saint-martin-and-the-geese",
+     "types": [
+      "G1-180"
+     ],
+     "title": "Mortensaften: Morten og gæssene",
+     "line": "KRI.3.K2 KRI.3.K3"
+    },
     {
      "point": "1:festivals-of-the-year",
      "types": [
@@ -200,12 +208,6 @@
      ],
      "title": "Årets højtider på årshjulet",
      "line": "KRI.3.K3 KRI.3.K2"
-    },
-    {
-     "point": "1:saint-martin-and-the-geese",
-     "needs": "da-social-5",
-     "title": "Mortensaften: Morten og gæssene",
-     "line": "KRI.3.K2 KRI.3.K3"
     },
     {
      "point": "1:advent-lucia-christmas",
@@ -233,7 +235,7 @@
    "subject": "social",
    "metaTitle": "Filosofi i 1. klasse: Ret og forkert | Undervisningsforløb",
    "metaDescription": "Livsfilosofi og etik i kristendom i 1. klasse: {L} lektioner over {W} uger med samtaler om venskab, ret og forkert, ærlighed og verdens begyndelse, uden facit.",
-   "weeks": 2,
+   "weeks": 3,
    "points": [
     {
      "point": "1:philosophical-circle",
@@ -270,46 +272,6 @@
    ]
   },
   {
-   "id": "da1-kri-bibel",
-   "slug": "bibelfortaellinger-1-klasse",
-   "title": "Bibelen fortæller: fire historier",
-   "grade": "1",
-   "subject": "social",
-   "metaTitle": "Bibelfortællinger til 1. klasse | Kristendom, forløb",
-   "metaDescription": "Kristendomsforløb til 1. klasse: {L} lektioner over {W} uger med Skabelsen, Noas ark, David og Goliat og det mistede får, i billeder og samtale.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "1:creation-in-seven-days",
-     "needs": "da-social-6",
-     "title": "Skabelsen: Bibelen fortæller om syv dage",
-     "line": "KRI.3.K2 KRI.3.K3"
-    },
-    {
-     "point": "1:noah-story",
-     "types": [
-      "G1-981"
-     ],
-     "title": "Noas ark",
-     "line": "KRI.3.K2"
-    },
-    {
-     "point": "1:david-and-goliath",
-     "needs": "da-social-7",
-     "title": "David og Goliat",
-     "line": "KRI.3.K2 KRI.3.K1"
-    },
-    {
-     "point": "1:lost-sheep",
-     "types": [
-      "G1-982"
-     ],
-     "title": "Det mistede får",
-     "line": "KRI.3.K2"
-    }
-   ]
-  },
-  {
    "id": "da1-sam-krop",
    "slug": "foelelser-krop-og-graenser-1-klasse",
    "title": "Følelser, krop og grænser",
@@ -317,7 +279,7 @@
    "subject": "social",
    "metaTitle": "Krop og grænser i 1. klasse | Seksualundervisning",
    "metaDescription": "Sundheds- og seksualundervisning i 1. klasse: {L} lektioner over {W} uger om følelser, ord for hele kroppen, grænser, privatliv og skærm. Passer til uge 6.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "1:big-feelings-and-stress",
@@ -422,6 +384,50 @@
    ]
   },
   {
+   "id": "da1-kri-bibel",
+   "slug": "bibelfortaellinger-1-klasse",
+   "title": "Bibelen fortæller: fire historier",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Bibelfortællinger til 1. klasse | Kristendom, forløb",
+   "metaDescription": "Kristendomsforløb til 1. klasse: {L} lektioner over {W} uger med Skabelsen, Noas ark, David og Goliat og det mistede får, i billeder og samtale.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:creation-in-seven-days",
+     "types": [
+      "G1-179"
+     ],
+     "title": "Skabelsen: Bibelen fortæller om syv dage",
+     "line": "KRI.3.K2 KRI.3.K3"
+    },
+    {
+     "point": "1:noah-story",
+     "types": [
+      "G1-981"
+     ],
+     "title": "Noas ark",
+     "line": "KRI.3.K2"
+    },
+    {
+     "point": "1:david-and-goliath",
+     "types": [
+      "G1-178"
+     ],
+     "title": "David og Goliat",
+     "line": "KRI.3.K2 KRI.3.K1"
+    },
+    {
+     "point": "1:lost-sheep",
+     "types": [
+      "G1-982"
+     ],
+     "title": "Det mistede får",
+     "line": "KRI.3.K2"
+    }
+   ]
+  },
+  {
    "id": "da1-sam-stedet",
    "slug": "stedet-hvor-vi-bor-1-klasse",
    "title": "Stedet, hvor vi bor, og Danmark",
@@ -429,7 +435,7 @@
    "subject": "social",
    "metaTitle": "Lokalområdet og Danmark i 1. klasse | Undervisningsforløb",
    "metaDescription": "Lokalområdet i 1. klasse: {L} lektioner over {W} uger, hvor eleverne går på opdagelse, læser kort, finder Danmarks øer og ser, hvem der laver et rugbrød.",
-   "weeks": 4,
+   "weeks": 7,
    "points": [
     {
      "point": "1:explore-the-neighbourhood",
@@ -441,6 +447,7 @@
     },
     {
      "point": "1:map-key",
+     "id": "kort-og-signaturforklaring",
      "types": [
       "G1-379"
      ],
@@ -473,13 +480,17 @@
     },
     {
      "point": "1:denmark-first-map",
-     "needs": "da-social-8",
+     "types": [
+      "G1-177"
+     ],
      "title": "Danmark på kortet: Jylland og de mange øer",
      "line": "NT.2.K2"
     },
     {
      "point": "1:symbols-of-denmark",
-     "needs": "da-social-9",
+     "types": [
+      "G1-176"
+     ],
      "title": "Flaget, kongen og dronningen",
      "line": "NT.2.K4 HIS.4.K1"
     }
@@ -493,9 +504,9 @@
    "da1-sam-familie",
    "da1-kri-jul",
    "da1-kri-undren",
-   "da1-kri-bibel",
    "da1-sam-krop",
    "da1-kri-paaske",
+   "da1-kri-bibel",
    "da1-sam-stedet"
   ]
  }

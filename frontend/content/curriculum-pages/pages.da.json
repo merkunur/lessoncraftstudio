@@ -1916,7 +1916,7 @@
     "taught": 7,
     "near": 0,
     "open": 0,
-    "lessons": 280,
+    "lessons": 281,
     "parts": 1,
     "partsTaught": 1
    },
@@ -2400,6 +2400,17 @@
           {
            "n": 6,
            "title": "Hemmelig talkode: tal bliver til bogstaver"
+          }
+         ]
+        },
+        {
+         "unit": "stedet-hvor-vi-bor-1-klasse",
+         "unitTitle": "Stedet, hvor vi bor, og Danmark",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Kort og signaturforklaring"
           }
          ]
         },

@@ -393,5 +393,10 @@
  "tpPlaceTitle_placement_math": "{check} (lærersider)",
  "tpColPart_placement_math": "Trin",
  "tpPlaceNote_place-value": "Går eleven i stå ved tegningerne i trin 1, 2 eller 5, så læg tallet med rigtige klodser, og prøv igen. Så ser du, om det er tegningen eller tallet, der driller.",
- "tpPlaceNote_multiplication-facts": "Sæt en lille prik ved de gangestykker i trin 3 til 7, som eleven tæller sig frem til. Er der flest prikker på et trin, så begynd dér, selv om svarene er rigtige."
+ "tpPlaceNote_multiplication-facts": "Sæt en lille prik ved de gangestykker i trin 3 til 7, som eleven tæller sig frem til. Er der flest prikker på et trin, så begynd dér, selv om svarene er rigtige.",
+ "markLead_1_science": "Hvert af disse kort har et mærke. Sig mærket først, vent, til alle har fundet det, og læs så, gerne to gange. Eleverne svarer på deres eget ark, som opgaven siger.",
+ "markLead_1_social": "Hvert af disse kort har et mærke. Sig mærket først, vent, til alle har fundet det, og læs så, gerne to gange. Eleverne svarer på deres eget ark, som opgaven siger.",
+ "yearLeadEntry_1_science": "Tjekket ved skolestart viser, hvad eleven kan i forvejen om årstiderne, kroppen og vejret, og ikke det, I har arbejdet med.",
+ "yearLeadEntry_1_social": "Tjekket ved skolestart viser, hvad eleven kan i forvejen, og ikke det, I har arbejdet med: regler på forskellige steder, at være en god ven og færdselstavler.",
+ "tpYearHow_end_1_social": "Tjekket har {n} dele. Giv det i de sidste uger af skoleåret, og fordel det over tre eller fire dage med højst tre dele ad gangen. Læs alt højt, også svarene. Kortene om at sige nej og om en tryg voksen tager I ikke sidst på dagen, så der er tid til at tale med dig bagefter."
 }

@@ -1376,6 +1376,491 @@
    "firstWeeks": 14
   },
   {
+   "id": "year-1-science-end",
+   "grade": "1",
+   "subject": "science",
+   "time": "end",
+   "slug": "evaluering-natur-teknologi-1-klasse",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "da1-nat-efteraar",
+     "lesson": "1:migrating-birds",
+     "n": 3,
+     "title": "Trækfugle og standfugle",
+     "type": "G1-952",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-himmel",
+     "lesson": "1:daylight-hours",
+     "n": 4,
+     "title": "Hvor lang er dagen?",
+     "type": "G1-637",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-vinterdyr",
+     "lesson": "1:animal-tracks",
+     "n": 3,
+     "title": "Spor i mudder og sne: Hvem har gået her?",
+     "type": "G1-772",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-sund",
+     "lesson": "1:food-groups",
+     "n": 4,
+     "title": "Madgrupper: Hvad hører sammen?",
+     "type": "G1-207",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-lys-lyd",
+     "lesson": "1:light-through-materials",
+     "n": 2,
+     "title": "Går lyset igennem?",
+     "type": "G1-630",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-foraar",
+     "lesson": "1:plant-parts",
+     "n": 2,
+     "title": "Plantens dele: rod, stængel, blad og blomst",
+     "type": "G1-376",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-ting",
+     "lesson": "1:materials-recycling",
+     "n": 2,
+     "title": "Affaldssortering: Hvad er det lavet af?",
+     "type": "G1-364",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-dyr",
+     "lesson": "1:animal-classes-coverings",
+     "n": 1,
+     "title": "Pattedyr, fugle og krybdyr",
+     "type": "G1-201",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da1-nat-krop",
+     "lesson": "1:body-parts",
+     "reason": "The body is asked at the beginning and in January; eight parts are the most a child of seven can do in May."
+    }
+   ]
+  },
+  {
+   "id": "year-1-science-middle",
+   "grade": "1",
+   "subject": "science",
+   "time": "middle",
+   "slug": "evaluering-natur-teknologi-1-klasse",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "da1-nat-efteraar",
+     "lesson": "1:mushrooms-look-never-taste",
+     "n": 4,
+     "title": "Svampe: Vi kigger, men smager ikke",
+     "type": "G1-769",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:migrating-birds",
+       "n": 3,
+       "title": "Trækfugle og standfugle",
+       "type": "G1-952"
+      },
+      {
+       "lesson": "1:tree-leaves-fruits",
+       "n": 6,
+       "title": "Hvilket træ er det? Blade, frø og kogler",
+       "type": "G1-764"
+      },
+      {
+       "lesson": "K:seasons#aarstidshjulet-foraar-sommer-efteraar-og-vinter",
+       "n": 7,
+       "title": "Årstidshjulet: forår, sommer, efterår og vinter",
+       "type": "K-338"
+      }
+     ]
+    },
+    {
+     "unit": "da1-nat-efteraar",
+     "lesson": "1:tree-parts",
+     "n": 5,
+     "title": "Løvtræ og nåletræ: rod, stamme og krone",
+     "type": "G1-754",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da1-nat-krop",
+     "lesson": "1:joints-and-bones",
+     "n": 2,
+     "title": "Hals, albue og knæ: Her kan jeg bøje mig",
+     "type": "G1-065",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:body-parts",
+       "n": 1,
+       "title": "Kroppens dele: Skriv ordene",
+       "type": "G1-356"
+      }
+     ]
+    },
+    {
+     "unit": "da1-nat-krop",
+     "lesson": "1:five-senses",
+     "n": 3,
+     "title": "De fem sanser",
+     "type": "G1-357",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da1-nat-himmel",
+     "lesson": "1:sun-earth-moon",
+     "n": 5,
+     "title": "Solen, Jorden og Månen",
+     "type": "G1-378",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da1-nat-vinterdyr",
+     "lesson": "K:seasons#dyrene-om-vinteren-hvem-sover-og",
+     "n": 1,
+     "title": "Dyrene om vinteren: Hvem sover, og hvem er vågen?",
+     "type": "G1-753",
+     "rank": null,
+     "placed": "The lesson of the last weeks before January."
+    }
+   ],
+   "taughtBy": {
+    "half": 47.5,
+    "of": 95,
+    "units": [
+     {
+      "unit": "da1-nat-efteraar",
+      "lastDay": 17
+     },
+     {
+      "unit": "da1-nat-krop",
+      "lastDay": 25
+     },
+     {
+      "unit": "da1-nat-himmel",
+      "lastDay": 36
+     },
+     {
+      "unit": "da1-nat-vinterdyr",
+      "lastDay": 44
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-science-beginning",
+   "grade": "1",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "evaluering-natur-teknologi-1-klasse",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "da1-nat-efteraar",
+     "lesson": "K:seasons#aarstidshjulet-foraar-sommer-efteraar-og-vinter",
+     "n": 7,
+     "title": "Årstidshjulet: forår, sommer, efterår og vinter",
+     "type": "K-338",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "da1-nat-krop",
+     "lesson": "1:body-parts",
+     "n": 1,
+     "title": "Kroppens dele: Skriv ordene",
+     "type": "G1-356",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "da1-nat-himmel",
+     "lesson": "1:weather",
+     "n": 1,
+     "title": "Vejrord og ugens vejrudsigt",
+     "type": "G1-362",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 14
+  },
+  {
+   "id": "year-1-social-end",
+   "grade": "1",
+   "subject": "social",
+   "time": "end",
+   "slug": "evaluering-historie-kristendom-samfund-1-klasse",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "da1-sam-klassen",
+     "lesson": "1:class-meeting",
+     "n": 5,
+     "title": "Klassemøde: forslag og afstemning",
+     "type": "G1-773",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-sam-trafik",
+     "lesson": "1:be-seen-in-the-dark",
+     "n": 3,
+     "title": "Refleks: Bliver du set i mørket?",
+     "type": "G1-758",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-sam-familie",
+     "lesson": "1:family-generations",
+     "n": 1,
+     "title": "Generationer og stamtræ",
+     "type": "G1-385",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-kri-jul",
+     "lesson": "1:festivals-of-the-year",
+     "n": 2,
+     "title": "Årets højtider på årshjulet",
+     "type": "G1-766",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-kri-undren",
+     "lesson": "1:what-is-right",
+     "n": 2,
+     "title": "Hvad er rigtigt at gøre?",
+     "type": "G1-979",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-sam-krop",
+     "lesson": "1:say-no-go-tell",
+     "n": 4,
+     "title": "Sig nej, gå væk, sig det til en voksen",
+     "type": "G1-651",
+     "rank": null,
+     "placed": "A safety rule that must sit before the next year."
+    },
+    {
+     "unit": "da1-kri-paaske",
+     "lesson": "K:special-places-of-faith",
+     "n": 2,
+     "title": "Kirke, moské og synagoge: Hvor mødes man?",
+     "type": "K-780",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-kri-bibel",
+     "lesson": "1:noah-story",
+     "n": 2,
+     "title": "Noas ark",
+     "type": "G1-981",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-sam-stedet",
+     "lesson": "1:map-key#kort-og-signaturforklaring",
+     "n": 2,
+     "title": "Kort og signaturforklaring",
+     "type": "G1-379",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 2. klasse builds on."
+    },
+    {
+     "unit": "da1-sam-stedet",
+     "lesson": "1:denmark-first-map",
+     "n": 6,
+     "title": "Danmark på kortet: Jylland og de mange øer",
+     "type": "G1-177",
+     "rank": null,
+     "placed": "What a class of 2. klasse builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-1-social-middle",
+   "grade": "1",
+   "subject": "social",
+   "time": "middle",
+   "slug": "evaluering-historie-kristendom-samfund-1-klasse",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "da1-sam-klassen",
+     "lesson": "1:make-friends-solve-conflicts",
+     "n": 2,
+     "title": "At få venner og blive gode venner igen",
+     "type": "G1-836",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:rules-in-places",
+       "n": 1,
+       "title": "Regler på forskellige steder",
+       "type": "G1-653"
+      },
+      {
+       "lesson": "1:class-meeting",
+       "n": 5,
+       "title": "Klassemøde: forslag og afstemning",
+       "type": "G1-773"
+      }
+     ]
+    },
+    {
+     "unit": "da1-sam-klassen",
+     "lesson": "1:teasing-or-bullying",
+     "n": 3,
+     "title": "Leg, drilleri eller mobning?",
+     "type": "G1-838",
+     "rank": null,
+     "placed": "The rule against bullying must sit: asked again in January."
+    },
+    {
+     "unit": "da1-sam-trafik",
+     "lesson": "1:be-seen-in-the-dark",
+     "n": 3,
+     "title": "Refleks: Bliver du set i mørket?",
+     "type": "G1-758",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:road-signs",
+       "n": 1,
+       "title": "Færdselstavler, som børn skal kende",
+       "type": "G1-384"
+      }
+     ]
+    },
+    {
+     "unit": "da1-sam-trafik",
+     "lesson": "1:grown-ups-phone-number",
+     "n": 5,
+     "title": "112: mit nødkort med et nummer til en voksen",
+     "type": "G1-950",
+     "rank": null,
+     "placed": "The emergency number must sit: asked again in January."
+    },
+    {
+     "unit": "da1-sam-familie",
+     "lesson": "1:school-play-long-ago",
+     "n": 5,
+     "title": "Skole og leg før og nu",
+     "type": "G1-658",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da1-kri-jul",
+     "lesson": "1:advent-lucia-christmas",
+     "n": 3,
+     "title": "Advent, Lucia og jul",
+     "type": "G1-775",
+     "rank": null,
+     "placed": "The lesson of the last weeks before January."
+    }
+   ],
+   "taughtBy": {
+    "half": 47.5,
+    "of": 95,
+    "units": [
+     {
+      "unit": "da1-sam-klassen",
+      "lastDay": 10
+     },
+     {
+      "unit": "da1-sam-trafik",
+      "lastDay": 20
+     },
+     {
+      "unit": "da1-sam-familie",
+      "lastDay": 30
+     },
+     {
+      "unit": "da1-kri-jul",
+      "lastDay": 43
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-social-beginning",
+   "grade": "1",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "evaluering-historie-kristendom-samfund-1-klasse",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "da1-sam-klassen",
+     "lesson": "1:rules-in-places",
+     "n": 1,
+     "title": "Regler på forskellige steder",
+     "type": "G1-653",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "da1-sam-klassen",
+     "lesson": "1:make-friends-solve-conflicts",
+     "n": 2,
+     "title": "At få venner og blive gode venner igen",
+     "type": "G1-836",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "da1-sam-trafik",
+     "lesson": "1:road-signs",
+     "n": 1,
+     "title": "Færdselstavler, som børn skal kende",
+     "type": "G1-384",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 14
+  },
+  {
    "id": "year-2-math-end",
    "grade": "2",
    "subject": "math",
@@ -4546,6 +5031,215 @@
       "3:classify-quadrilaterals"
      ],
      "reason": "Quadrilaterals by their sides and angles."
+    }
+   ]
+  },
+  "year-1-science-middle": {
+   "drop": [],
+   "place": [
+    {
+     "unit": "da1-nat-efteraar",
+     "lessons": [
+      "1:tree-parts"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da1-nat-krop",
+     "lessons": [
+      "1:five-senses"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da1-nat-himmel",
+     "lessons": [
+      "1:sun-earth-moon"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da1-nat-vinterdyr",
+     "lessons": [
+      "K:seasons#dyrene-om-vinteren-hvem-sover-og"
+     ],
+     "reason": "The lesson of the last weeks before January."
+    }
+   ],
+   "add": []
+  },
+  "year-1-science-end": {
+   "drop": [
+    {
+     "unit": "da1-nat-krop",
+     "lesson": "1:body-parts",
+     "reason": "The body is asked at the beginning and in January; eight parts are the most a child of seven can do in May."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da1-nat-efteraar",
+     "lessons": [
+      "1:migrating-birds"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-himmel",
+     "lessons": [
+      "1:daylight-hours"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-vinterdyr",
+     "lessons": [
+      "1:animal-tracks"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-sund",
+     "lessons": [
+      "1:food-groups"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-lys-lyd",
+     "lessons": [
+      "1:light-through-materials"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-foraar",
+     "lessons": [
+      "1:plant-parts"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-ting",
+     "lessons": [
+      "1:materials-recycling"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-nat-dyr",
+     "lessons": [
+      "1:animal-classes-coverings"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    }
+   ]
+  },
+  "year-1-social-middle": {
+   "drop": [],
+   "place": [
+    {
+     "unit": "da1-sam-klassen",
+     "lessons": [
+      "1:teasing-or-bullying"
+     ],
+     "reason": "The rule against bullying must sit: asked again in January."
+    },
+    {
+     "unit": "da1-sam-trafik",
+     "lessons": [
+      "1:grown-ups-phone-number"
+     ],
+     "reason": "The emergency number must sit: asked again in January."
+    },
+    {
+     "unit": "da1-sam-familie",
+     "lessons": [
+      "1:school-play-long-ago"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da1-kri-jul",
+     "lessons": [
+      "1:advent-lucia-christmas"
+     ],
+     "reason": "The lesson of the last weeks before January."
+    }
+   ]
+  },
+  "year-1-social-end": {
+   "drop": [],
+   "place": [
+    {
+     "unit": "da1-sam-klassen",
+     "lessons": [
+      "1:class-meeting"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-sam-trafik",
+     "lessons": [
+      "1:be-seen-in-the-dark"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-sam-familie",
+     "lessons": [
+      "1:family-generations"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-kri-jul",
+     "lessons": [
+      "1:festivals-of-the-year"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-kri-undren",
+     "lessons": [
+      "1:what-is-right"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-sam-krop",
+     "lessons": [
+      "1:say-no-go-tell"
+     ],
+     "reason": "A safety rule that must sit before the next year."
+    },
+    {
+     "unit": "da1-kri-paaske",
+     "lessons": [
+      "K:special-places-of-faith"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-kri-bibel",
+     "lessons": [
+      "1:noah-story"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    },
+    {
+     "unit": "da1-sam-stedet",
+     "lessons": [
+      "1:denmark-first-map"
+     ],
+     "reason": "What a class of 2. klasse builds on."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da1-sam-stedet",
+     "lesson": "1:map-key#kort-og-signaturforklaring",
+     "reason": "A second part of a long unit: another lesson of the year that 2. klasse builds on."
     }
    ]
   }

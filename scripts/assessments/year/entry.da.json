@@ -16,6 +16,16 @@
     "1:picture-graphs-sort-count",
     "1:tens-and-ones",
     "1:shape-attributes"
+   ],
+   "science": [
+    "K:seasons#aarstidshjulet-foraar-sommer-efteraar-og-vinter",
+    "1:body-parts",
+    "1:weather"
+   ],
+   "social": [
+    "1:rules-in-places",
+    "1:make-friends-solve-conflicts",
+    "1:road-signs"
    ]
   },
   "K": {

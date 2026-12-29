@@ -5048,6 +5048,1223 @@
    "weeks": 3
   },
   {
+   "id": "da1-nat-efteraar",
+   "slug": "efteraar-i-naturen-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Efterår: træer, blade og svampe",
+   "metaTitle": "Natur/teknologi 1. klasse: Efterår | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 1. klasse: {L} lektioner over {W} uger, hvor eleverne stiller spørgsmål, følger et sted i naturen, kender træer på bladene og ser på svampe.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:i-wonder-i-find-out",
+     "types": [
+      "G1-971"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:same-spot-four-seasons",
+     "types": [
+      "G1-011"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:migrating-birds",
+     "types": [
+      "G1-952"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:mushrooms-look-never-taste",
+     "types": [
+      "G1-769"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:tree-parts",
+     "types": [
+      "G1-754"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "types": [
+      "G1-764"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#aarstidshjulet-foraar-sommer-efteraar-og-vinter",
+     "types": [
+      "K-338",
+      "K-339"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 8
+  },
+  {
+   "id": "da1-nat-krop",
+   "slug": "kroppen-og-sanserne-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Kroppen og sanserne",
+   "metaTitle": "Kroppen i 1. klasse: Krop og sanser | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om kroppen i 1. klasse: {L} lektioner over {W} uger med kropsord, led og knogler, de fem sanser og smagsprøver, som eleverne undersøger.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:body-parts",
+     "types": [
+      "G1-356"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:joints-and-bones",
+     "types": [
+      "G1-065"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-357",
+      "G1-358"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:five-senses",
+     "id": "1:five-senses#hvilken-sans-bruger-du",
+     "types": [
+      "G1-359"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:taste-tests",
+     "types": [
+      "G1-972"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-nat-himmel",
+   "slug": "vejret-og-himlen-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Vejret, dagen og himlen",
+   "metaTitle": "Natur/teknologi 1. klasse: Vejret | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om vejret i 1. klasse: {L} lektioner over {W} uger, hvor eleverne læser vejrudsigten, måler temperatur, følger dagens længde og ser på himlen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:weather",
+     "types": [
+      "G1-362",
+      "G1-363"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:weather-through-the-seasons",
+     "types": [
+      "G1-162"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:temperature-log",
+     "types": [
+      "G1-073"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:daylight-hours",
+     "types": [
+      "G1-637"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:sun-earth-moon",
+     "types": [
+      "G1-378"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:day-night-sky",
+     "types": [
+      "G1-636"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "da1-nat-vinterdyr",
+   "slug": "dyr-om-vinteren-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Dyr om vinteren",
+   "metaTitle": "Dyr om vinteren i 1. klasse | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 1. klasse: {L} lektioner over {W} uger om dyr i dvale, fugle på foderbrættet, spor i mudder og sne og tøj i flere lag til en våd dansk vinter.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#dyrene-om-vinteren-hvem-sover-og",
+     "types": [
+      "G1-753"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:winter-birds",
+     "types": [
+      "G1-957"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:animal-tracks",
+     "types": [
+      "G1-772"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:dress-in-layers",
+     "types": [
+      "G1-042"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-nat-sund",
+   "slug": "sundhed-og-madpakken-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Sunde vaner og madpakken",
+   "metaTitle": "Sundhed 1. klasse: Madpakken og gode vaner | Forløb",
+   "metaDescription": "Sundhed og familiekundskab i 1. klasse: {L} lektioner over {W} uger om tandbørstning, rene hænder, søvn, madpakken, spisepausen og hensyn til en ven med allergi.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:healthy-habits",
+     "types": [
+      "G1-403",
+      "G1-404"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:healthy-habits",
+     "id": "1:healthy-habits#min-uge-med-gode-vaner",
+     "types": [
+      "G1-405"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:daily-rhythm",
+     "types": [
+      "G1-067"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:food-groups",
+     "types": [
+      "G1-207"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:healthy-lunchbox",
+     "types": [
+      "G1-954"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:plate-model-lunch",
+     "types": [
+      "G1-771"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:school-meal",
+     "types": [
+      "G1-973"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:common-food-allergies",
+     "types": [
+      "G1-834"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "da1-nat-lys-lyd",
+   "slug": "lys-og-lyd-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Lys, skygge og lyd",
+   "metaTitle": "Lys og lyd 1. klasse | Undervisningsforløb i natur/teknologi",
+   "metaDescription": "Natur/teknologi i 1. klasse: {L} lektioner over {W} uger, hvor eleverne prøver, hvad lys går igennem, laver skygger og mærker, at lyd er noget, der dirrer.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:see-with-light",
+     "types": [
+      "G1-629"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:light-through-materials",
+     "types": [
+      "G1-630"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:shadows-near-far",
+     "types": [
+      "G2-689"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:vibrations-make-sound",
+     "types": [
+      "G1-626"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:cup-telephone",
+     "types": [
+      "G1-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-nat-foraar",
+   "slug": "foraar-og-livscyklus-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Forår: blomster og livscyklus",
+   "metaTitle": "Forår i 1. klasse: planter og dyr | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 1. klasse: {L} lektioner over {W} uger, hvor eleverne finder forårstegn, sår frø, tegner det, de ser, og følger livet fra frø til plante.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:spring-flowers",
+     "types": [
+      "G1-765"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:plant-parts",
+     "types": [
+      "G1-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:sow-and-plant",
+     "types": [
+      "G1-955"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:draw-what-you-observe",
+     "types": [
+      "G1-068"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-388"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "1:life-cycles#fra-aeg-til-kylling-og-sommerfugl",
+     "types": [
+      "G1-203",
+      "G1-377"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:like-parents",
+     "types": [
+      "G1-640"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da1-nat-ting",
+   "slug": "materialer-og-opfindelser-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Ting, materialer og opfindelser",
+   "metaTitle": "Teknologi 1. klasse: Materialer og opfindelser | Forløb",
+   "metaDescription": "Natur/teknologi i 1. klasse: {L} lektioner over {W} uger, hvor eleverne sorterer materialer, genbruger, prøver, hvad der flyder, og laver deres egen opfindelse.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:sort-by-property",
+     "types": [
+      "G1-898"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:materials-recycling",
+     "types": [
+      "G1-364",
+      "G1-365"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:deposit-return",
+     "types": [
+      "G1-012"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:hinge-lock-zipper",
+     "types": [
+      "G1-013"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:sink-float",
+     "types": [
+      "G1-204",
+      "G1-399"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:sink-float",
+     "id": "1:sink-float#tung-eller-let-synker-alt-det",
+     "types": [
+      "G1-408"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:design-a-raft",
+     "types": [
+      "G1-642"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:my-invention",
+     "types": [
+      "G1-975"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "da1-nat-dyr",
+   "slug": "dyr-i-danmark-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Dyr på gården og i naturen",
+   "metaTitle": "Dyr i natur/teknologi 1. klasse | Undervisningsforløb",
+   "metaDescription": "Dyr i Danmark i 1. klasse: {L} lektioner over {W} uger, hvor eleverne sorterer dyr, finder levesteder, kender gårdens familier og lærer at passe et kæledyr.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:animal-classes-coverings",
+     "types": [
+      "G1-201",
+      "G1-205"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:habitats-needs",
+     "types": [
+      "G1-202",
+      "G1-206"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:habitats-needs",
+     "id": "1:habitats-needs#skov-eng-soe-og-hav",
+     "types": [
+      "G1-398",
+      "G1-406"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:farm-animal-families",
+     "types": [
+      "G1-014"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:animal-products",
+     "types": [
+      "G1-751"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:pet-care",
+     "types": [
+      "G1-761"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:dog-cat-body-language",
+     "types": [
+      "G1-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da1-sam-klassen",
+   "slug": "klassen-og-klassemoedet-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Vores klasse: regler, venner og klassemøde",
+   "metaTitle": "Trivsel 1. klasse: Regler, venner og klassemøde | Forløb",
+   "metaDescription": "Klassens fællesskab i 1. klasse: {L} lektioner over {W} uger om regler på forskellige steder, venskab, drilleri og mobning, klassemøde og hvorfor alle må være med.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:rules-in-places",
+     "types": [
+      "G1-653"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:make-friends-solve-conflicts",
+     "types": [
+      "G1-836"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:teasing-or-bullying",
+     "types": [
+      "G1-838"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:different-ways-to-learn",
+     "types": [
+      "G1-837"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:class-meeting",
+     "types": [
+      "G1-773"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:everyone-can",
+     "types": [
+      "G1-021"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da1-sam-trafik",
+   "slug": "trafik-og-sikkerhed-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Sikkert til skole",
+   "metaTitle": "Trafik i 1. klasse: Skolevej og tavler | Undervisningsforløb",
+   "metaDescription": "Færdselslære i 1. klasse: {L} lektioner over {W} uger om tavler, kort over skolevejen, reflekser i mørket, øvelser på cykel og løbehjul og nødkortet med 1-1-2.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:road-signs",
+     "types": [
+      "G1-384"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:my-way-to-school-map",
+     "types": [
+      "G1-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:be-seen-in-the-dark",
+     "types": [
+      "G1-758"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:scooter-course",
+     "types": [
+      "G2-681"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:grown-ups-phone-number",
+     "types": [
+      "G1-950"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da1-sam-familie",
+   "slug": "min-familie-i-gamle-dage-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Min familie før og nu",
+   "metaTitle": "Før og nu i 1. klasse: Familien | Undervisningsforløb",
+   "metaDescription": "Familien før og nu i 1. klasse: {L} lektioner over {W} uger, hvor eleverne ordner generationer, laver en tidslinje, spørger en ældre og ser på et gammelt postkort.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-385",
+      "G1-386"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:family-generations",
+     "id": "1:family-generations#min-familie-som-den-er",
+     "types": [
+      "G1-387"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:my-timeline",
+     "types": [
+      "G1-756"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:ask-someone-older",
+     "types": [
+      "G1-657"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:school-play-long-ago",
+     "types": [
+      "G1-658"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:home-hundred-years-ago",
+     "types": [
+      "G1-022"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:old-postcard-clues",
+     "types": [
+      "G1-656"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da1-kri-jul",
+   "slug": "morten-advent-og-jul-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Mortensaften, advent og jul",
+   "metaTitle": "Kristendom 1. klasse: Mortensaften, advent og jul | Forløb",
+   "metaDescription": "Kristendomsforløb til 1. klasse: {L} lektioner over {W} uger om årets højtider, historien om Morten og gæssene, advent, Lucia og juleevangeliet, fortalt i billeder.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:saint-martin-and-the-geese",
+     "types": [
+      "G1-180"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:festivals-of-the-year",
+     "types": [
+      "G1-766"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:advent-lucia-christmas",
+     "types": [
+      "G1-775"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "1:christmas-story",
+     "types": [
+      "G1-776"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "da1-kri-undren",
+   "slug": "filosofi-og-ret-og-forkert-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Vi undrer os: venner, ret og forkert",
+   "metaTitle": "Filosofi i 1. klasse: Ret og forkert | Undervisningsforløb",
+   "metaDescription": "Livsfilosofi og etik i kristendom i 1. klasse: {L} lektioner over {W} uger med samtaler om venskab, ret og forkert, ærlighed og verdens begyndelse, uden facit.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:philosophical-circle",
+     "types": [
+      "G1-978"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:what-is-right",
+     "types": [
+      "G1-979"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:good-citizen",
+     "types": [
+      "G1-654"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:how-the-world-began",
+     "types": [
+      "G1-980"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-sam-krop",
+   "slug": "foelelser-krop-og-graenser-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Følelser, krop og grænser",
+   "metaTitle": "Krop og grænser i 1. klasse | Seksualundervisning",
+   "metaDescription": "Sundheds- og seksualundervisning i 1. klasse: {L} lektioner over {W} uger om følelser, ord for hele kroppen, grænser, privatliv og skærm. Passer til uge 6.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:big-feelings-and-stress",
+     "types": [
+      "G1-835"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:my-body-belongs-to-me",
+     "types": [
+      "G1-953"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:bodies-of-girls-and-boys",
+     "types": [
+      "G1-096"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:say-no-go-tell",
+     "types": [
+      "G1-651"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:my-privacy",
+     "types": [
+      "G1-097"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:online-feels-wrong-get-help",
+     "types": [
+      "G1-896"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da1-kri-paaske",
+   "slug": "paaske-og-kirken-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Påske og kirken i vores by",
+   "metaTitle": "Kristendom 1. klasse: Påske og kirke | Undervisningsforløb",
+   "metaDescription": "Kristendomsforløb til 1. klasse: {L} lektioner over {W} uger om påskens fortælling og skikke, kirken indeni, dåb og navn og en families eid og en andens jul.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:easter-story-and-customs",
+     "types": [
+      "G1-024"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:special-places-of-faith",
+     "types": [
+      "K-780"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:church-in-our-place",
+     "types": [
+      "G1-046"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:birth-and-name",
+     "types": [
+      "G3-095"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:family-celebrations-traditions",
+     "types": [
+      "G2-910"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-kri-bibel",
+   "slug": "bibelfortaellinger-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Bibelen fortæller: fire historier",
+   "metaTitle": "Bibelfortællinger til 1. klasse | Kristendom, forløb",
+   "metaDescription": "Kristendomsforløb til 1. klasse: {L} lektioner over {W} uger med Skabelsen, Noas ark, David og Goliat og det mistede får, i billeder og samtale.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:creation-in-seven-days",
+     "types": [
+      "G1-179"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:noah-story",
+     "types": [
+      "G1-981"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:david-and-goliath",
+     "types": [
+      "G1-178"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:lost-sheep",
+     "types": [
+      "G1-982"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "da1-sam-stedet",
+   "slug": "stedet-hvor-vi-bor-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Stedet, hvor vi bor, og Danmark",
+   "metaTitle": "Lokalområdet og Danmark i 1. klasse | Undervisningsforløb",
+   "metaDescription": "Lokalområdet i 1. klasse: {L} lektioner over {W} uger, hvor eleverne går på opdagelse, læser kort, finder Danmarks øer og ser, hvem der laver et rugbrød.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:explore-the-neighbourhood",
+     "types": [
+      "G1-778"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#kort-og-signaturforklaring",
+     "types": [
+      "G1-379"
+     ],
+     "tool": "arrow-strip",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:our-town-places",
+     "types": [
+      "G1-959"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:many-jobs-one-good",
+     "types": [
+      "G1-855"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:caring-for-places",
+     "types": [
+      "G1-661"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:denmark-first-map",
+     "types": [
+      "G1-177"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:symbols-of-denmark",
+     "types": [
+      "G1-176"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 7
+  },
+  {
    "id": "da2-dan-laesestrategier",
    "slug": "laesestrategier-2-klasse",
    "status": "live",
@@ -10163,6 +11380,46 @@
     "da1-mat-laengde-vaegt",
     "da1-mat-penge",
     "da1-mat-veje-chance"
+   ]
+  },
+  {
+   "id": "plan-1-science",
+   "slug": "aarsplan-natur-teknologi-1-klasse",
+   "grade": "1",
+   "subject": "science",
+   "title": "Natur/teknologi i 1. klasse: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for natur/teknologi i 1. klasse, uge for uge",
+   "metaDescription": "Årsplan for natur/teknologi i 1. klasse: {units} forløb fra efterårets træer og svampe til gårdens dyr, med lektioner og arbejdsark for {weeks} skoleuger.",
+   "units": [
+    "da1-nat-efteraar",
+    "da1-nat-krop",
+    "da1-nat-himmel",
+    "da1-nat-vinterdyr",
+    "da1-nat-sund",
+    "da1-nat-lys-lyd",
+    "da1-nat-foraar",
+    "da1-nat-ting",
+    "da1-nat-dyr"
+   ]
+  },
+  {
+   "id": "plan-1-social",
+   "slug": "aarsplan-kristendom-historie-samfund-1-klasse",
+   "grade": "1",
+   "subject": "social",
+   "title": "Historie, kristendom og samfund i 1. klasse: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for kristendom og samfund i 1. klasse",
+   "metaDescription": "Årsplan for 1. klasse: {units} forløb om klassen, trafik, familien før og nu, højtider, Bibelens fortællinger, krop og grænser og Danmark, for {weeks} skoleuger.",
+   "units": [
+    "da1-sam-klassen",
+    "da1-sam-trafik",
+    "da1-sam-familie",
+    "da1-kri-jul",
+    "da1-kri-undren",
+    "da1-sam-krop",
+    "da1-kri-paaske",
+    "da1-kri-bibel",
+    "da1-sam-stedet"
    ]
   },
   {

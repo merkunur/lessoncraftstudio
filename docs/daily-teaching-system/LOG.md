@@ -2987,6 +2987,11 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-29 (2): the DANISH units of dansk are whole, 0. to 3. klasse
+- LIVE 02:20 (0a331e21b): dansk 3. klasse, 19 units, 128 lessons, 19 checks, three evaluations, 43 substitute lessons. Danish now: 71 units, 468 lessons, 172 substitute lessons. Review 45 must, 55 should, all done; 22 pages opened, text at four widths: 0 findings.
+- Commonest fault again: the note describes another level than the main sheet, and the board words of the opening are answers on the copies. Both stand in `briefs/UNITS.md` 3b; the writer now reads each note beside its main sheet before handing over.
+- In work: placement checks of dansk (1. to 3. klasse), units matematik 0. and 1. klasse.
+
 ## 2026-12-29 (1): DANISH mathematics pages of 2. and 3. klasse live
 - LIVE 01:00 (13a0f4cec): matematik 2. and 3. klasse with the thinking pages, 49 types, 735 sheets; four types and teaching points only for Danish (number dictation, the 50-øre coin, the calculator, figure sequences). Review 7 must, 49 should, all done; no key was wrong. 24 pages opened live.
 - New `stage-p/publish/m/registers.sh "<title>"`: after a commit with new points it rebuilds every curriculum register, runs the gates, commits and brings the server up to date (before: ten steps by hand).

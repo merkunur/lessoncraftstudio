@@ -61,7 +61,13 @@
   "excludeItems": {
     "toothbrush": "En tandbørste er restaffald i Danmark, og der er ingen spand til restaffald på siden.",
     "bucket": "Ordet spand er spandens eget navn på siden: en spand i tingrækken gør spørgsmålet tvetydigt.",
-    "water": "Plastflasker med pant går tilbage til butikken, ikke i plastspanden."
+    "water": "Plastflasker med pant går tilbage til butikken, ikke i plastspanden.",
+    "honey": "Billedet viser honning i en bikage, ikke et glas.",
+    "jam": "Glasset på billedet er fuldt af syltetøj. Alt på siden er tomt.",
+    "cereal": "Pakken på billedet er fuld. Alt på siden er tomt.",
+    "glue": "Limflasken ser fuld ud og har et låg af et andet materiale.",
+    "can": "Dåsen på billedet er lukket. Den tomme, åbne konservesdåse står i stedet.",
+    "package": "En pakke med snor og frimærke er på vej til nogen. Den er ikke tom."
   },
   "materialWords": {
     "paper": "papir",
@@ -99,5 +105,110 @@
       "instruction": "Tegn tre ting, du sorterer derhjemme, og skriv hvad hver ting er."
     }
   },
-  "strand": "Natur/teknologi"
+  "strand": "Natur/teknologi",
+  "extraItemsOn": [
+    "K-357",
+    "K-366"
+  ],
+  "extraItems": [
+    {
+      "id": "tidning",
+      "theme": "recycling-art-sv",
+      "noun": "tidning",
+      "vocabKey": "own:tidning",
+      "material": "paper",
+      "packaging": false,
+      "family": "sv-tidning",
+      "picOpened": true,
+      "note": "en avis"
+    },
+    {
+      "id": "ritpapper",
+      "theme": "recycling-art-sv",
+      "noun": "ritpapper",
+      "vocabKey": "own:ritpapper",
+      "material": "paper",
+      "packaging": false,
+      "family": "sv-ritpapper",
+      "picOpened": true,
+      "note": "en børnetegning på et løst ark"
+    },
+    {
+      "id": "aggkartong",
+      "theme": "recycling-art-sv",
+      "noun": "aggkartong",
+      "vocabKey": "own:aggkartong",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-aggkartong",
+      "picOpened": true,
+      "note": "en tom æggebakke af pap"
+    },
+    {
+      "id": "toarulle",
+      "theme": "recycling-art-sv",
+      "noun": "toarulle",
+      "vocabKey": "own:toarulle",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-toarulle",
+      "picOpened": true,
+      "note": "en tom toiletrulle"
+    },
+    {
+      "id": "glasburk",
+      "theme": "recycling-art-sv",
+      "noun": "glasburk",
+      "vocabKey": "own:glasburk",
+      "material": "glass",
+      "packaging": true,
+      "family": "sv-glasburk",
+      "picOpened": true,
+      "note": "et tomt syltetøjsglas"
+    },
+    {
+      "id": "glasflaska",
+      "theme": "recycling-art-sv",
+      "noun": "glasflaska",
+      "vocabKey": "own:glasflaska",
+      "material": "glass",
+      "packaging": true,
+      "family": "sv-glasflaska",
+      "picOpened": true,
+      "note": "en tom glasflaske uden pant"
+    },
+    {
+      "id": "yoghurtburk",
+      "theme": "recycling-art-sv",
+      "noun": "yoghurtburk",
+      "vocabKey": "own:yoghurtburk",
+      "material": "plastic",
+      "packaging": true,
+      "family": "sv-yoghurtburk",
+      "picOpened": true,
+      "note": "et tomt yoghurtbæger"
+    },
+    {
+      "id": "plastpase",
+      "theme": "recycling-art-sv",
+      "noun": "plastpase",
+      "vocabKey": "own:plastpase",
+      "material": "plastic",
+      "packaging": true,
+      "family": "sv-plastpase",
+      "picOpened": true,
+      "note": "en plastpose"
+    },
+    {
+      "id": "konservburk",
+      "theme": "recycling-art-sv",
+      "noun": "konservburk",
+      "vocabKey": "own:konservburk",
+      "material": "metal",
+      "packaging": true,
+      "family": "sv-konservburk",
+      "picOpened": true,
+      "note": "en tom, åben konservesdåse"
+    }
+  ]
 }

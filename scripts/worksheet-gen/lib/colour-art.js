@@ -301,6 +301,23 @@ const LOC_PICTURES = {
     'animals bw 5/camel': 'fr-images/chameau-trait', 'farm animals bw/camel': 'fr-images/chameau-trait',
     'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
   },
+  // (2026-12-29, da-defects) Danish: a cone with a point, a true cube, a jaguar with rosettes; Dannebrog; the hooded crow of Denmark; a toad that is no green frog; a comb that
+  // is no brush; a thin pancake; a kamel has two humps; a salt cellar without an English word; no alcohol; a jar of honey where the page asks what is glass; the blue
+  // kornblomst; the yellow ambulance, the taxi and the letter box of Denmark
+  da: {
+    ...SHARED_PICTURES,
+    'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
+    '4th of july/flag': { to: 'sachunterricht/dannebrog-flagstang', notTheme: '4th of july' }, 'birds 2/crow': 'sachunterricht/krake', 'miscellaneous/crow': 'sachunterricht/krake',
+    'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] }, 'around the house/comb': 'nl-images/kam', 'at the supermarket/salt': 'fr-images/sel',
+    'around the house/glass': 'kitchen tools/glass', 'beach bw 2/cocktail': 'food bw 3/glass',
+    'breakfast/honey': { to: 'fr-images/pot-de-miel', types: ['K-357', 'K-366', 'K-367', 'G1-364', 'G2-348'] },
+    'desserts and sweets/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES }, 'breakfast/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES },
+    'animals/camel': 'fr-images/chameau', 'zoo animals/camel': 'fr-images/chameau', 'animals bw/camel': 'fr-images/chameau-trait', 'animals bw 3/camel': 'fr-images/chameau-trait',
+    'animals bw 5/camel': 'fr-images/chameau-trait', 'farm animals bw/camel': 'fr-images/chameau-trait', 'flowers/cornflower': 'nl-images/korenbloem',
+    'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
+    'vehicles/taxi': 'sachunterricht/taxi-europa', 'vehicles/ambulance': 'sachunterricht/ambulans-norden', 'hospital/ambulance': 'sachunterricht/ambulans-norden',
+    'around the house/mailbox': 'sachunterricht/postkasse-hus', 'post office/mailbox': 'sachunterricht/postkasse-hus',
+  },
   fi: {
     ...SHARED_PICTURES,
     'around the house/glass': 'kitchen tools/glass', 'beach bw 2/cocktail': 'food bw 3/glass',   // (2026-12-25: a glass of red wine, a cocktail: no alcohol on a child's page)

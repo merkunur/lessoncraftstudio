@@ -15,7 +15,7 @@
     },
     "crossing": {
       "code": "E 17",
-      "regRef": "Bekendtgørelse om vejtavler, E-tavler (oplysningstavler): E 17 Fodgængerovergang, blå firkant med hvid trekant og fodgænger",
+      "regRef": "Bekendtgørelse om vejtavler, E-tavler (oplysningstavler): E 17 Fodgængerfelt, blå firkant med hvid trekant og fodgænger",
       "shape": "square",
       "rim": "white",
       "field": "blue",
@@ -187,8 +187,8 @@
     }
   },
   "meanings": {
-    "stop": "Alle biler skal holde helt stille her og se sig for.",
-    "crossing": "Her er en fodgængerovergang, hvor man går over vejen.",
+    "stop": "Her skal alle, der kører eller cykler, standse helt og se sig for.",
+    "crossing": "Her er et fodgængerfelt, hvor man går over vejen.",
     "children": "Pas på, her kan børn løbe ud på vejen.",
     "no-entry": "Her må ingen køre ind.",
     "footpath": "Denne sti er kun for dem, der går.",

@@ -2987,6 +2987,14 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-29 (4): Danish units for matematik in 0. and 1. klasse live; the first Danish curriculum page
+
+- **Live 06:00 (cbfe29d25):** 26 units, 159 lessons, 26 checks, 6 checks of the year, 86 substitute lessons. Danish now: 97 units, 627 lessons, 258 substitute lessons. One review (35 must, 44 should), all done, and 48 further places the writer found in a second reading with the answers beside the notes.
+- 97 units placed in 36 minutes without a fault; 29 pages answer; text fit at four widths: 0 findings; ten printed pages recalculated by the lead.
+- **Curriculum page »Fælles Mål i dansk, 1.-3. klasse« built** (13 of 13 goals have lessons): set live in `defs/da.json`, goes out with the next release. `build-da-defs.js --only=<all ready pages>`: matematik is added when the units for 2. and 3. klasse are placed.
+- The theme pages of it, es and pt that no Sunday package seemed to name are all described in `YEAR-ADAPT.<loc>.themes.md`; packages PT1 and PT2 point there. No gap.
+- In work: ten matematik page types for 2. and 3. klasse (reviewed: 2 must, 9 should; fix round), units matematik 2. and 3. klasse with thinking (202 lessons written, in review), pages nature and society of 0. klasse.
+
 ## 2026-12-29 (3): DANISH placement checks of dansk live
 - LIVE 03:25 (ef31c425f): five ladders for 1. to 3. klasse (letters and sounds, from sounds to words and text, frequent words, spelling, writing sentences), forms A and B, 192 new cards. Review 5 must, 23 should, all done. None for børnehaveklassen: nobody places a child of that age by a test. The ladders of mathematics come with its units.
 - New program `scripts/daily/notecheck.js`: each teacher's note beside its main sheet, and the words of the note that are answers on a copy the class gets; in `briefs/UNITS.md` for all writers and reviewers of Sunday. Dansk 3. klasse took eleven seconds.

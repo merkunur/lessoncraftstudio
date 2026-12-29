@@ -147,19 +147,19 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Danish (da)
 
-**Not complete. Open: Breadth like English · Curriculum lines · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 71 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 71 of 203 units, 468 of 1327 lessons; short (lessons, band subject): 1-3 math 0/186, K math 0/64, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 41 of 106 objectives taught or ruled out in 10 frameworks; no units: faelles-maal-matematik, faelles-maal-natur-teknologi, faelles-maal-historie, faelles-maal-kristendomskundskab, faelles-maal-faerdselslaere, faelles-maal-sundhed, faelles-maal-uddannelse-og-job | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 71 of 71 | ✅ |
-| Checks of the year | literacy 12 | ✅ |
+| Units (live, by subject) | literacy 71, math 26 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 97 of 203 units, 627 of 1327 lessons; short (lessons, band subject): 1-3 math 85/186, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 56 of 106 objectives taught or ruled out in 10 frameworks; no units: faelles-maal-natur-teknologi, faelles-maal-historie, faelles-maal-kristendomskundskab, faelles-maal-faerdselslaere, faelles-maal-sundhed, faelles-maal-uddannelse-og-job | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 97 of 97 | ✅ |
+| Checks of the year | math 6, literacy 12 | ✅ |
 | Placement checks | 5 | ✅ |
-| Sub plans (Vertretung etc.) | literacy 172 | ✅ |
-| Checklist / curriculum pages | 0 live; owed by the taught subjects: da/faelles-maal-dansk | ❌ |
+| Sub plans (Vertretung etc.) | literacy 172, math 86 | ✅ |
+| Checklist / curriculum pages | 1 live; owed by the taught subjects: none (too few taught for a page: da/faelles-maal-matematik) | ✅ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.da.md) | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 

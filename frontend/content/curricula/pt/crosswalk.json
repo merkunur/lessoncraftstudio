@@ -24163,6 +24163,10 @@
    "none": "no skill of the BNCC registered here asks for the symbols of the Norwegian state",
    "by": "authored"
   },
+  "1:symbols-of-denmark": {
+   "none": "the flag, the king and the queen of Denmark; goals here about national symbols are carried by the points on the symbols of this country",
+   "by": "authored"
+  },
   "1:christmas-story": {
    "rows": [
     {
@@ -24186,6 +24190,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "1:denmark-first-map": {
+   "none": "the map of Denmark; goals here about the map of one's own country are carried by the points on this country's map and on the way to school",
    "by": "authored"
   },
   "1:explore-the-neighbourhood": {
@@ -24570,6 +24578,10 @@
    ],
    "by": "authored"
   },
+  "1:saint-martin-and-the-geese": {
+   "none": "the Danish evening before Saint Martin's day (goose, now duck); goals here about feasts and legends are carried by the points on the feasts of the year and of this country",
+   "by": "authored"
+  },
   "1:easter-story-and-customs": {
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
@@ -24919,12 +24931,20 @@
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
   },
+  "1:creation-in-seven-days": {
+   "none": "made for the Danish subject kristendomskundskab, where the Bible stories are told one by one; goals here about stories of the religions are carried by the points on how the world began and on Noah",
+   "by": "authored"
+  },
   "1:noah-story": {
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
   },
   "1:lost-sheep": {
    "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:david-and-goliath": {
+   "none": "made for the Danish subject kristendomskundskab, where the Bible stories are told one by one; goals here about stories of the religions are carried by the points on Noah and the lost sheep",
    "by": "authored"
   },
   "1:the-crying-camel": {

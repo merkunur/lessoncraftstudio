@@ -9164,12 +9164,14 @@
       "de": "Kreise an jeder Station ein, ob du das Zittern gespürt oder gesehen hast, oder beides.",
       "nl": "Wat trilt er? Trek een lijn. Voel aan je keel terwijl je zoemt. Teken.",
       "no": "Prøv stasjonene. Kryss av det du merket. Tegn stasjonen du likte best.",
-      "fi": "Kokeile. Rastita, mitä huomasit. Piirrä yksi piste."
+      "fi": "Kokeile. Rastita, mitä huomasit. Piirrä yksi piste.",
+      "da": "Prøv. Sæt kryds ved det, du opdagede. Tegn en station."
     },
     "2": {
       "nl": "Doe drie proefjes: trilt het? Zet een kruis. Is het waar? Kruis aan.",
       "no": "Prøv stasjonene. Kryss av. Hva dirrer? Kryss av.",
-      "fi": "Kokeile ja rastita. Mitä tapahtuu? Rastita."
+      "fi": "Kokeile ja rastita. Mitä tapahtuu? Rastita.",
+      "da": "Prøv, og sæt kryds. Hvad sker der? Sæt kryds."
     },
     "3": {
       "en": "At each station, circle what you noticed and draw the part that moved. Then finish the sentence.",
@@ -9177,7 +9179,8 @@
       "de": "Kreise an jeder Station ein, was du bemerkt hast, und male den Teil, der sich bewegt hat. Schreibe dann den Satz zu Ende.",
       "nl": "Doe de proefjes. Schrijf op wat er trilt. Trek een lijn. Maak de zin af.",
       "no": "Prøv stasjonene. Kryss av. Hva dirrer? Kryss av. Skriv.",
-      "fi": "Kokeile ja rastita. Mitä tapahtuu? Rastita. Kirjoita."
+      "fi": "Kokeile ja rastita. Mitä tapahtuu? Rastita. Kirjoita.",
+      "da": "Prøv, og sæt kryds. Hvad sker der? Sæt kryds. Skriv."
     }
   },
   "G1-627": {
@@ -9200,13 +9203,15 @@
       "sv": "När hör man bäst? Kryssa. Pröva er telefon och rita den.",
       "nl": "Hoe maak je hem? Schrijf 1, 2, 3, 4. Werkt het zo? Kruis aan.",
       "no": "Hva gjør vi først? Skriv 1, 2 og 3. Når hører vi best? Kryss av. Tegn.",
-      "fi": "Mitä teet ensin? Kirjoita 1, 2 ja 3. Lue ja rastita. Piirrä."
+      "fi": "Mitä teet ensin? Kirjoita 1, 2 ja 3. Lue ja rastita. Piirrä.",
+      "da": "Hvad gør du først? Skriv 1, 2 og 3. Læs, og sæt kryds. Tegn."
     },
     "2": {
       "sv": "Skriv 1, 2 och 3 och gör telefonen. Stämmer det? Kryssa.",
       "nl": "Schrijf 1, 2, 3, 4. Test de telefoon. Kun je elkaar horen? Zet een kruis.",
       "no": "Skriv 1, 2 og 3. Sant eller usant? Kryss av. Mål snora.",
-      "fi": "Kirjoita 1, 2 ja 3. Kirjoita O (oikein) tai V (väärin). Mittaa naru."
+      "fi": "Kirjoita 1, 2 ja 3. Kirjoita O (oikein) tai V (väärin). Mittaa naru.",
+      "da": "Skriv 1, 2 og 3. Rigtigt eller forkert? Sæt ring om. Mål snoren."
     },
     "3": {
       "en": "Circle what we used and draw our telephone. Circle “I heard it” or “I did not hear it” for each test. Then write one change that helped.",
@@ -9214,7 +9219,8 @@
       "sv": "Pröva tre långa snören. Kryssa. Skriv varför snöret ska vara spänt.",
       "nl": "Test de telefoon drie keer. Schrijf op wat je hoort. Maak hem beter.",
       "no": "Sant eller usant? Kryss av. Mål og skriv det dere fant ut.",
-      "fi": "Kirjoita O (oikein) tai V (väärin). Rastita. Mittaa ja kirjoita."
+      "fi": "Kirjoita O (oikein) tai V (väärin). Rastita. Mittaa ja kirjoita.",
+      "da": "Rigtigt eller forkert? Sæt ring om. Sæt kryds. Mål, og skriv."
     }
   },
   "G1-629": {
@@ -9223,31 +9229,36 @@
       "de": "Schau durch das Loch in jedem Kasten. Kreise ein, ob du es gesehen hast.",
       "sv": "Titta på bilderna och kryssa. Pröva själv och rita vad du ser genom hålet.",
       "nl": "Wat zie je in de doos? Kruis aan. Kijk in je eigen doos en teken. Is het waar?",
-      "fi": "Näetkö, mitä laatikossa on? Rastita. Kurkista ja piirrä."
+      "fi": "Näetkö, mitä laatikossa on? Rastita. Kurkista ja piirrä.",
+      "da": "Kan du se, hvad der er i kassen? Sæt ring om. Kig, og tegn."
     },
     "2": {
       "sv": "Titta genom hålet två gånger och rita. Kryssa och skriv färdigt.",
       "nl": "Schrijf 1, 2, 3. Kijk in de doos en teken wat je ziet. Is het waar? Kruis aan.",
-      "fi": "Kurkista kaksi kertaa ja piirrä. Kirjoita O (oikein) tai V (väärin). Kirjoita."
+      "fi": "Kurkista kaksi kertaa ja piirrä. Kirjoita O (oikein) tai V (väärin). Kirjoita.",
+      "da": "Kig to gange, og tegn. Rigtigt eller forkert? Sæt ring om. Skriv."
     },
     "3": {
       "en": "Look through the hole of each box. Circle “I saw it” or “I did not see it,” and draw what you saw. Then finish the sentence.",
       "de": "Schau durch das Loch in jedem Kasten. Kreise ein, ob du es gesehen hast, und male, was du gesehen hast. Schreibe dann den Satz zu Ende.",
       "sv": "Skriv 1 till 4. Gör försöket och rita. Skriv varför man inte ser något.",
       "nl": "Kijk twee keer in de doos en teken. Maak de zin af. Lees en kruis aan.",
-      "fi": "Kirjoita 1, 2, 3 ja 4. Tee koe ja piirrä. Vastaa. Kirjoita."
+      "fi": "Kirjoita 1, 2, 3 ja 4. Tee koe ja piirrä. Vastaa. Kirjoita.",
+      "da": "Skriv 1, 2, 3 og 4. Lav forsøget, og tegn. Skriv, hvorfor."
     }
   },
   "G1-630": {
     "1": {
       "nl": "Gaat er licht door? Kruis aan. Test het zelf met een zaklamp.",
       "no": "Slipper det lys gjennom? Kryss av. Prøv med lommelykt.",
-      "fi": "Pääseekö valo läpi? Ympyröi. Kokeile taskulampulla ja rastita."
+      "fi": "Pääseekö valo läpi? Ympyröi. Kokeile taskulampulla ja rastita.",
+      "da": "Går lyset igennem? Sæt ring om. Prøv med en lygte, og sæt kryds."
     },
     "2": {
       "nl": "Veel licht, een beetje licht of geen licht? Denk eerst, test dan en kruis aan.",
       "no": "Prøv med lommelykt. Kryss av det dere så. Hva er riktig? Kryss av.",
-      "fi": "Kokeile taskulampulla. Rastita, mitä näit. Mikä on oikein? Rastita."
+      "fi": "Kokeile taskulampulla. Rastita, mitä näit. Mikä on oikein? Rastita.",
+      "da": "Prøv med en lygte. Sæt kryds ved det, du så. Hvad er rigtigt? Sæt kryds."
     },
     "3": {
       "en": "Shine the flashlight at each thing. Write “clear,” “cloudy,” or “blocks” on its line. Then test one more thing: draw it in the box and write its name.",
@@ -9255,7 +9266,8 @@
       "sv": "Lys med ficklampan på varje sak, aldrig i någons ögon. Skriv ”genomskinlig”, ”halvgenomskinlig” eller ”ogenomskinlig” på raden. Testa sedan en sak till: rita den i rutan och skriv vad den heter.",
       "nl": "Test vier dingen. Schrijf op wat je test en zet een kruis. Wat kies je? Kruis aan.",
       "no": "Prøv med lommelykt. Kryss av. Skriv om det dere fant ut.",
-      "fi": "Arvaa ensin. Kokeile taskulampulla ja rastita. Kirjoita kokeesta."
+      "fi": "Arvaa ensin. Kokeile taskulampulla ja rastita. Kirjoita kokeesta.",
+      "da": "Gæt først. Prøv med en lygte, og sæt kryds. Skriv om forsøget."
     }
   },
   "G1-631": {
@@ -9339,19 +9351,22 @@
       "de": "Male, was du am Himmel am Tag und in der Nacht sehen kannst. Die Bilder helfen dir.",
       "sv": "När ser du det bäst? Kryssa. Rita himlen på dagen och på natten.",
       "no": "Når ser vi det? Kryss av. Tegn himmelen om dagen og om natta.",
-      "fi": "Milloin sen näkee parhaiten? Rastita. Piirrä taivas päivällä ja yöllä."
+      "fi": "Milloin sen näkee parhaiten? Rastita. Piirrä taivas päivällä ja yöllä.",
+      "da": "Hvornår kan du bedst se det? Sæt kryds. Tegn himlen dag og nat."
     },
     "2": {
       "sv": "Rita himlen på dagen och på natten. Stämmer meningarna? Kryssa.",
       "no": "Tegn himmelen om dagen og om natta. Sant eller usant? Kryss av.",
-      "fi": "Piirrä taivas päivällä ja yöllä. Kirjoita O (oikein) tai V (väärin)."
+      "fi": "Piirrä taivas päivällä ja yöllä. Kirjoita O (oikein) tai V (väärin).",
+      "da": "Tegn himlen dag og nat. Rigtigt eller forkert? Sæt ring om."
     },
     "3": {
       "en": "Draw what you can see in the day sky and in the night sky. Then finish the sentence.",
       "de": "Male, was du am Himmel am Tag und in der Nacht sehen kannst. Schreibe dann den Satz zu Ende.",
       "sv": "Rita himlen på dagen och på natten. Kryssa. Skriv varför stjärnorna inte syns.",
       "no": "Sant eller usant? Kryss av. Tegn og skriv om himmelen om natta.",
-      "fi": "Kirjoita O (oikein) tai V (väärin). Piirrä tähtitaivas. Kirjoita taivaasta."
+      "fi": "Kirjoita O (oikein) tai V (väärin). Piirrä tähtitaivas. Kirjoita taivaasta.",
+      "da": "Rigtigt eller forkert? Sæt ring om. Tegn nattehimlen. Skriv om den."
     }
   },
   "G1-637": {
@@ -9361,13 +9376,15 @@
       "sv": "Titta i tabellen. Färglägg en ruta för varje timme. Kryssa.",
       "nl": "Tel de gele vakjes. Hoeveel uur is het licht? Schrijf op en kruis aan.",
       "no": "Gult: Sola er oppe. Blått: Sola er nede. Se på stripene. Kryss av og tegn.",
-      "fi": "Keltainen: aurinko on ylhäällä. Sininen: aurinko on laskenut. Rastita. Piirrä."
+      "fi": "Keltainen: aurinko on ylhäällä. Sininen: aurinko on laskenut. Rastita. Piirrä.",
+      "da": "Gul: Solen er oppe. Blå: Solen er nede. Sæt kryds. Tegn."
     },
     "2": {
       "sv": "Titta i tabellen och färglägg rutorna. Kryssa vad staplarna visar.",
       "nl": "Kleur voor elk uur een vakje. Lees het diagram en kruis aan.",
       "no": "Les tallene og fargelegg timene med sol. Kryss av.",
-      "fi": "Lue luvut ja väritä aurinkoiset tunnit keltaisiksi. Rastita."
+      "fi": "Lue luvut ja väritä aurinkoiset tunnit keltaisiksi. Rastita.",
+      "da": "Farv de timer gule, hvor solen er oppe. Sæt kryds."
     },
     "3": {
       "en": "Write the hours, color the bars, and draw a dashed guess for April. Circle the month with the shortest day. If months are the same, circle all of them.",
@@ -9375,7 +9392,8 @@
       "sv": "Färglägg rutorna och kryssa. Skriv vad du tror om april.",
       "nl": "Kleur de vakjes. Lees het diagram, reken uit en schrijf op.",
       "no": "Fargelegg timene med sol i Oslo og Tromsø. Kryss av og skriv.",
-      "fi": "Väritä tunnit, joina aurinko on ylhäällä. Rastita. Kirjoita."
+      "fi": "Väritä tunnit, joina aurinko on ylhäällä. Rastita. Kirjoita.",
+      "da": "Farv timerne gule. Hvordan ændrer dagen sig? Sæt kryds. Skriv."
     }
   },
   "G1-638": {
@@ -9408,19 +9426,22 @@
     "1": {
       "nl": "Welk jong hoort bij welk dier? Trek een lijn. Teken een jong dier.",
       "no": "Hvem hører sammen? Trekk strek. Tegn et dyr og ungen.",
-      "fi": "Kuka on kenenkin poikanen? Yhdistä viivalla. Piirrä eläin ja poikanen."
+      "fi": "Kuka on kenenkin poikanen? Yhdistä viivalla. Piirrä eläin ja poikanen.",
+      "da": "Hvilken unge hører til dyret? Træk streger. Tegn et dyr og dets unge."
     },
     "2": {
       "nl": "Welk jong hoort erbij? Trek een lijn. Wat is hetzelfde, wat is anders? Kruis aan.",
       "no": "Hvem hører sammen? Trekk strek. Likt eller ulikt? Kryss av.",
-      "fi": "Kuka on kenenkin poikanen? Yhdistä viivalla. Samaa vai erilaista? Rastita."
+      "fi": "Kuka on kenenkin poikanen? Yhdistä viivalla. Samaa vai erilaista? Rastita.",
+      "da": "Hvilken unge hører til? Træk streger. Ens eller forskelligt? Sæt ring om."
     },
     "3": {
       "en": "Circle each clue that is the same and cross out each clue that is different. Then finish the sentences.",
       "de": "Kreise ein, was gleich ist, und streiche durch, was anders ist. Schreibe dann die Sätze zu Ende.",
       "nl": "Schrijf de naam van het jong. Vergelijk ouder en jong. Schrijf twee zinnen.",
       "no": "Hva heter ungen? Skriv. Likt eller ulikt? Kryss av. Skriv om et dyr.",
-      "fi": "Mikä poikasen nimi on? Kirjoita. Samaa vai erilaista? Rastita. Kirjoita."
+      "fi": "Mikä poikasen nimi on? Kirjoita. Samaa vai erilaista? Rastita. Kirjoita.",
+      "da": "Hvad hedder ungen? Skriv. Ens eller forskelligt? Sæt ring om. Skriv."
     }
   },
   "G1-641": {
@@ -9445,13 +9466,15 @@
       "sv": "Kryssa vad ni bygger av. Rita er flotte. Gissa, pröva och räkna mynten.",
       "nl": "Drijft het? Kruis aan. Teken je vlot. Test het in het water en zet een kruis.",
       "no": "Hva flyter? Kryss av. Bygg en flåte og tegn den. Tell og skriv.",
-      "fi": "Mikä kelluu? Rastita. Rakenna lautta ja piirrä se. Laske ja kirjoita."
+      "fi": "Mikä kelluu? Rastita. Rakenna lautta ja piirrä se. Laske ja kirjoita.",
+      "da": "Hvad flyder? Sæt to krydser. Byg og tegn flåden. Skriv tallet."
     },
     "2": {
       "sv": "Gissa och pröva. Rita er flotte och räkna mynten.",
       "nl": "Drijft het? Kruis aan. Teken je vlot, bouw het en tel de munten.",
       "no": "Hva bruker dere? Kryss av. Tegn flåten. Sant eller usant? Tell og skriv.",
-      "fi": "Mitä käytätte? Rastita. Piirrä. Kirjoita O (oikein) tai V (väärin). Laske."
+      "fi": "Mitä käytätte? Rastita. Piirrä. Kirjoita O (oikein) tai V (väärin). Laske.",
+      "da": "Vælg materialer. Tegn flåden. Sæt ring om. Byg, prøv, og skriv tallet."
     },
     "3": {
       "en": "Check the materials you used. Draw your raft, label three parts, and tell why it will float.",
@@ -9459,7 +9482,8 @@
       "sv": "Gissa och pröva. Rita flotten och räkna mynten. Skriv hur den kan bli bättre.",
       "nl": "Waar maak je het van? Kruis aan. Teken je plan. Bouw, test en maak het beter.",
       "no": "Tegn flåten og skriv navn på delene. Kryss av. Hva kan bli bedre? Skriv.",
-      "fi": "Piirrä lautta ja kirjoita osien nimet. Kirjoita O (oikein) tai V (väärin)."
+      "fi": "Piirrä lautta ja kirjoita osien nimet. Kirjoita O (oikein) tai V (väärin).",
+      "da": "Tegn, og skriv delenes navne. Sæt ring om. Byg, prøv, og skriv."
     }
   },
   "G1-643": {
@@ -9519,13 +9543,15 @@
       "fr": "D’accord tous les deux ? Coche. Range : écris 1, 2, 3.",
       "nl": "Wat doe je als iets niet goed voelt? Schrijf 1, 2, 3. Teken wie jou helpt.",
       "no": "Hvem hjelper her? Trekk strek. Tegn to voksne du kan snakke med.",
-      "fi": "Lue, mitä tapahtuu. Mitä teet ensin? Kirjoita 1, 2 ja 3. Piirrä kuva."
+      "fi": "Lue, mitä tapahtuu. Mitä teet ensin? Kirjoita 1, 2 ja 3. Piirrä kuva.",
+      "da": "Hvad gør du først? Skriv 1, 2 og 3. Tegn."
     },
     "2": {
       "fr": "Range les trois gestes. Que peux-tu faire ? Coche.",
       "nl": "Schrijf 1, 2, 3. Goed of slecht geheim? Kruis aan. Wat doe je?",
       "no": "Hva gjør du? Kryss av. Tegn og skriv på hånda di.",
-      "fi": "Mitä teet? Rastita. Piirrä tai kirjoita turvallinen aikuinen sormille."
+      "fi": "Mitä teet? Rastita. Piirrä tai kirjoita turvallinen aikuinen sormille.",
+      "da": "Hvad gør du? Sæt kryds. Tegn eller skriv dine trygge voksne på fingrene."
     },
     "3": {
       "en": "Write 1, 2, 3 under the steps. Write who you can tell at school, at recess, and at home. Then finish the sentence.",
@@ -9533,7 +9559,8 @@
       "fr": "Que peux-tu faire ? Coche. Vrai ou faux ? Coche. Écris le nom de tes adultes de confiance.",
       "nl": "Goed of slecht geheim? Kruis aan. Wat doe je? Schrijf drie helpers op.",
       "no": "Hva gjør du? Kryss av. Skriv hvem du kan snakke med på hver finger.",
-      "fi": "Mitä teet? Rastita. Kirjoita turvallinen aikuinen joka sormelle. Vastaa."
+      "fi": "Mitä teet? Rastita. Kirjoita turvallinen aikuinen joka sormelle. Vastaa.",
+      "da": "Hvad gør du? Sæt kryds. Skriv dine trygge voksne på fingrene. Skriv færdig."
     }
   },
   "G1-652": {
@@ -10708,14 +10735,16 @@
       "fr": "Écoute la règle. Relie-la à son lieu. Suit-on la règle ? Coche.",
       "nl": "Bij welke plek hoort het? Trek een lijn. Is het goed? Kruis aan.",
       "no": "Hvilken regel passer på stedet? Trekk strek. Tegn et sted og en regel.",
-      "fi": "Mikä sääntö sopii paikkaan? Yhdistä viivalla. Piirrä paikka ja sääntö."
+      "fi": "Mikä sääntö sopii paikkaan? Yhdistä viivalla. Piirrä paikka ja sääntö.",
+      "da": "Hvilken regel passer til stedet? Træk streger. Tegn et sted og en regel."
     },
     "2": {
       "sv": "Dra streck från regeln till platsen. Varför finns regeln? Kryssa.",
       "fr": "Relie chaque règle à son lieu. À quoi sert la règle ? Coche.",
       "nl": "Bij welke plek hoort de regel? Kruis aan. Waarom? Trek een lijn.",
       "no": "Hvilken regel passer? Trekk strek. Hvor er barna? Les og kryss av.",
-      "fi": "Mikä sääntö sopii? Yhdistä viivalla. Missä lapset ovat? Rastita."
+      "fi": "Mikä sääntö sopii? Yhdistä viivalla. Missä lapset ovat? Rastita.",
+      "da": "Hvilken regel passer? Træk streger. Hvor er børnene? Sæt kryds."
     },
     "3": {
       "en": "Draw a line from each rule to its place. Then write a rule for the playground: We ___ so that ___.",
@@ -10724,7 +10753,8 @@
       "fr": "Relie chaque règle à son lieu. Coche. Écris une règle pour ta classe.",
       "nl": "Lees de regel. Waarom is hij er? Kruis aan. Schrijf een regel voor een plek.",
       "no": "Hvor er barna? Kryss av. Hvorfor har vi regelen? Kryss av. Skriv en regel.",
-      "fi": "Missä lapset ovat? Rastita. Miksi sääntö on tehty? Rastita. Kirjoita."
+      "fi": "Missä lapset ovat? Rastita. Miksi sääntö on tehty? Rastita. Kirjoita.",
+      "da": "Hvor er børnene? Sæt kryds. Hvorfor har vi reglen? Sæt kryds. Skriv."
     }
   },
   "G1-654": {
@@ -10734,13 +10764,15 @@
       "fr": "Est-ce que cela aide ? Coche. Choisis ton service de la semaine. Coche.",
       "nl": "Is dat fijn voor de ander? Kruis aan. Teken hoe jij iemand helpt.",
       "no": "Er det greit? Kryss av. Tegn en gang du hjalp noen.",
-      "fi": "Onko se hyvä tapa toimia? Ympyröi. Piirrä, kun autoit jotakuta."
+      "fi": "Onko se hyvä tapa toimia? Ympyröi. Piirrä, kun autoit jotakuta.",
+      "da": "Er det godt gjort? Sæt ring om. Tegn en gang, hvor du hjalp nogen."
     },
     "2": {
       "fr": "Est-ce que cela aide ? Coche. Que fais-tu ? Coche.",
       "nl": "Wat laat het kind zien? Kruis aan. Wat doe jij? Kruis aan.",
       "no": "Ærlig, hjelpsom eller rettferdig? Trekk strek. Hva gjør du? Kryss av.",
-      "fi": "Mikä sana sopii? Yhdistä viivalla. Mitä teet? Rastita."
+      "fi": "Mikä sana sopii? Yhdistä viivalla. Mitä teet? Rastita.",
+      "da": "Hvilket ord passer? Træk streger. Hvad gør du? Sæt kryds."
     },
     "3": {
       "en": "Circle what a good citizen does and the word that tells how. Then write what you would do.",
@@ -10748,7 +10780,8 @@
       "fr": "Que fais-tu ? Coche. Choisis un service, dessine-le et écris-le.",
       "nl": "Lees het verhaal. Kruis aan wat eerlijk is. Schrijf over jezelf.",
       "no": "Les. Hvilket ord passer? Skriv. Hva gjør du? Kryss av. Skriv om deg selv.",
-      "fi": "Mikä sana sopii? Kirjoita. Mitä teet? Rastita. Kirjoita itsestäsi."
+      "fi": "Mikä sana sopii? Kirjoita. Mitä teet? Rastita. Kirjoita itsestäsi.",
+      "da": "Hvilket ord passer? Skriv. Hvad gør du? Sæt kryds. Skriv om dig selv."
     }
   },
   "G1-655": {
@@ -10764,17 +10797,20 @@
       "en": "Look at the front and the back of this old postcard. The clues are circled. Circle the answer to each question.",
       "de": "Schau dir die Vorderseite und die Rückseite der alten Postkarte an. Die Hinweise sind eingekreist. Kreise bei jeder Frage die Antwort ein.",
       "nl": "Wat zie je op de kaart? Kruis vier dingen aan. Teken zelf een kaart.",
-      "no": "Se på tegningen av en gate i 1905. Hva ser du? Kryss av. Tegn."
+      "no": "Se på tegningen av en gate i 1905. Hva ser du? Kryss av. Tegn.",
+      "da": "Se på gaden fra 1905. Hvad ser du? Sæt kryds. Tegn en gade nu."
     },
     "2": {
       "nl": "Kijk goed naar de kaart. Klopt het? Kruis aan. Teken jezelf op dat strand.",
-      "no": "Se på postkortet. Finn stedet, året og hvem som skrev. Kryss av."
+      "no": "Se på postkortet. Finn stedet, året og hvem som skrev. Kryss av.",
+      "da": "Se på postkortet. Find stedet, året og navnet. Sæt kryds."
     },
     "3": {
       "en": "Find the clues on the old postcard and circle the answers. Then write one thing the picture shows about life long ago.",
       "de": "Finde die Hinweise auf der alten Postkarte und kreise die Antworten ein. Schreibe dann etwas, das das Bild über das Leben früher zeigt.",
       "nl": "Lees de kaart. Kruis aan. Hoe weet je dat hij oud is? Schrijf een kaart.",
-      "no": "Se på postkortet. Kryss av. Skriv et postkort til en venn."
+      "no": "Se på postkortet. Kryss av. Skriv et postkort til en venn.",
+      "da": "Se på postkortet. Sæt kryds. Skriv et postkort til en ven."
     }
   },
   "G1-657": {
@@ -10784,13 +10820,15 @@
       "fr": "Est-ce une question sur autrefois ? Coche. Dessine ce que tu as appris.",
       "nl": "Luister naar oma Riet. Wat hoort bij vroeger? Kruis aan. Teken.",
       "no": "Hvem kan fortelle? Kryss av. Velg et spørsmål. Tegn svaret.",
-      "fi": "Kuka muistaa vanhoja aikoja? Rastita. Valitse kysymys. Piirrä vastaus."
+      "fi": "Kuka muistaa vanhoja aikoja? Rastita. Valitse kysymys. Piirrä vastaus.",
+      "da": "Hvem kan huske gamle dage? Sæt kryds. Vælg et spørgsmål. Tegn svaret."
     },
     "2": {
       "fr": "Pose les questions. Écris les réponses. Autrefois ou aujourd’hui ? Coche.",
       "nl": "Lees wat oma Riet vertelt. Kruis het goede antwoord aan. Klopt het? Kruis aan.",
       "no": "Får du vite noe om livet før? Kryss av. Velg et spørsmål. Tegn svaret.",
-      "fi": "Kertooko vastaus vanhasta ajasta? Ympyröi. Valitse kysymys. Piirrä."
+      "fi": "Kertooko vastaus vanhasta ajasta? Ympyröi. Valitse kysymys. Piirrä.",
+      "da": "Handler spørgsmålet om gamle dage? Sæt ring om. Vælg ét. Tegn svaret."
     },
     "3": {
       "en": "Ask an older person you know. Write the answers and your own question. Then write what you learned.",
@@ -10798,7 +10836,8 @@
       "fr": "Écris tes questions, puis les réponses. Coche. Compare avec aujourd’hui.",
       "nl": "Lees wat oma Riet vertelt. Kruis aan. Wat is nu anders? Schrijf op.",
       "no": "Får du vite noe om livet før? Kryss av. Skriv et spørsmål. Tegn svaret.",
-      "fi": "Kertooko vastaus vanhasta ajasta? Ympyröi. Kirjoita kysymys. Piirrä vastaus."
+      "fi": "Kertooko vastaus vanhasta ajasta? Ympyröi. Kirjoita kysymys. Piirrä vastaus.",
+      "da": "Handler det om gamle dage? Sæt ring om. Skriv et spørgsmål. Tegn svaret."
     }
   },
   "G1-658": {
@@ -10809,13 +10848,15 @@
       "fr": "L’école d’autrefois ou l’école d’aujourd’hui ? Coche. Dessine.",
       "nl": "Is het van vroeger of van nu? Kruis aan. Teken een spel dat je kent.",
       "no": "Er det skolen før eller skolen nå? Kryss av. Tegn klasserommet ditt.",
-      "fi": "Mitä koulussa oli ennen ja mitä on nyt? Rastita. Piirrä oma luokkasi."
+      "fi": "Mitä koulussa oli ennen ja mitä on nyt? Rastita. Piirrä oma luokkasi.",
+      "da": "Før eller nu? Sæt ring om. Tegn jeres egen klasse."
     },
     "2": {
       "fr": "Autrefois ou aujourd’hui ? Coche. À quoi cela servait-il ? Relie.",
       "nl": "Vroeger en nu: wat hoort bij elkaar? Trek een lijn. Lees en kruis aan.",
       "no": "Før eller nå? Kryss av. Hva har vi i stedet nå? Trekk strek.",
-      "fi": "Ennen vai nyt? Rastita. Mitä käytämme nyt? Yhdistä viivalla."
+      "fi": "Ennen vai nyt? Rastita. Mitä käytämme nyt? Yhdistä viivalla.",
+      "da": "Før eller nu? Sæt ring om. Hvad bruger vi nu i stedet? Træk streger."
     },
     "3": {
       "en": "Circle long ago or today for each picture and sentence. Then write which school you would like and why.",
@@ -10824,7 +10865,8 @@
       "fr": "À quoi cela servait-il ? Relie. Lis et coche. Écris ce que tu préfères.",
       "nl": "Vroeger of nu? Kruis aan. Lees en kruis aan. Schrijf op wat er anders is.",
       "no": "Hva har vi i stedet nå? Trekk strek. Bare før, eller nå også? Kryss av. Skriv.",
-      "fi": "Yhdistä viivalla. Vain ennen vai myös nyt? Rastita. Kirjoita mielipiteesi."
+      "fi": "Yhdistä viivalla. Vain ennen vai myös nyt? Rastita. Kirjoita mielipiteesi.",
+      "da": "Træk streger. Kun før eller også nu? Sæt ring om. Skriv, hvad du synes."
     }
   },
   "G1-659": {
@@ -10851,19 +10893,22 @@
       "de": "Schau dir den Park am Morgen und am Abend an. Kreise die 3 Dinge ein, die Menschen am Abend verändert haben.",
       "nl": "Mag dat in het park? Kruis aan. Teken wat jij doet voor het park.",
       "no": "Finn fem ting som ikke hører til i parken. Sett ring rundt. Kryss av.",
-      "fi": "Etsi viisi roskaa ja ympyröi ne. Pidetäänkö paikasta huolta? Ympyröi."
+      "fi": "Etsi viisi roskaa ja ympyröi ne. Pidetäänkö paikasta huolta? Ympyröi.",
+      "da": "Find fem stykker affald, og sæt ring om dem. Passer vi på? Sæt ring om."
     },
     "2": {
       "nl": "Mag dat in het park? Kruis aan. Waar hoort het afval? Kruis aan.",
       "no": "Finn sju ting som må ryddes. Tar vi vare på stedet? Kryss av. Tegn.",
-      "fi": "Etsi seitsemän roskaa. Pidetäänkö paikasta huolta? Ympyröi. Piirrä."
+      "fi": "Etsi seitsemän roskaa. Pidetäänkö paikasta huolta? Ympyröi. Piirrä.",
+      "da": "Find syv stykker affald. Passer vi på stedet? Sæt ring om. Tegn."
     },
     "3": {
       "en": "Circle the 5 changes people made in picture 2 and the people who help in picture 3. Then write how our class can help.",
       "de": "Kreise die 5 Dinge ein, die Menschen auf Bild 2 verändert haben, und alle, die auf Bild 3 helfen. Schreibe dann, wie wir auf unserem Schulhof helfen können.",
       "nl": "Lees. Wat kun je doen? Kruis aan. Schrijf een bordje voor het park.",
       "no": "Finn sju ting. Hvor kaster vi det? Kryss av. Skriv et løfte.",
-      "fi": "Etsi seitsemän roskaa. Mihin roskat viedään? Rastita. Kirjoita lupaus."
+      "fi": "Etsi seitsemän roskaa. Mihin roskat viedään? Rastita. Kirjoita lupaus.",
+      "da": "Find syv stykker affald. Hvor skal det hen? Sæt kryds. Skriv et løfte."
     }
   },
   "G1-662": {
@@ -16013,7 +16058,8 @@
       "fr": "Que donne chaque animal ? Relie. Vrai ou faux ? Coche.",
       "nl": "Wat krijgen we van het dier? Trek een lijn. Is het waar? Kruis aan.",
       "no": "Hva får vi fra dyret? Trekk strek. Hva kommer fra et dyr? Kryss av.",
-      "fi": "Mitä saamme eläimeltä? Yhdistä viivalla. Mikä tulee eläimeltä? Rastita."
+      "fi": "Mitä saamme eläimeltä? Yhdistä viivalla. Mikä tulee eläimeltä? Rastita.",
+      "da": "Hvad får vi fra dyret? Træk streger. Hvad kommer fra et dyr? Sæt kryds."
     },
     "2": {
       "en": "Which animal does it come from? Check one animal in each row. Then check which animal gives us wool.",
@@ -16022,7 +16068,8 @@
       "fr": "Que donne chaque animal ? Relie. Lis et coche.",
       "nl": "Wat krijgen we van het dier? Trek een lijn. Waar is het van gemaakt? Kruis aan.",
       "no": "Hva får vi fra dyret? Trekk strek. Sant eller usant? Kryss av.",
-      "fi": "Mikä kuuluu yhteen? Yhdistä viivalla. Kirjoita O (oikein) tai V (väärin)."
+      "fi": "Mikä kuuluu yhteen? Yhdistä viivalla. Kirjoita O (oikein) tai V (väärin).",
+      "da": "Hvad hører sammen? Træk streger. Rigtigt eller forkert? Sæt ring om."
     },
     "3": {
       "en": "What comes first? Write the numbers in the boxes. Then draw your own chain from the animal to your plate.",
@@ -16031,7 +16078,8 @@
       "fr": "Numérote les étapes. Lis et coche. Termine la phrase.",
       "nl": "Van schaap tot trui: schrijf 1, 2, 3, 4. Lees en kruis aan. Schrijf.",
       "no": "Skriv navnet på dyret. Sant eller usant? Kryss av. Skriv om et dyr.",
-      "fi": "Kirjoita eläimen nimi. Kirjoita O (oikein) tai V (väärin). Kirjoita eläimestä."
+      "fi": "Kirjoita eläimen nimi. Kirjoita O (oikein) tai V (väärin). Kirjoita eläimestä.",
+      "da": "Hvilket dyr er det? Skriv. Rigtigt eller forkert? Sæt ring om. Skriv."
     }
   },
   "G1-752": {
@@ -16062,7 +16110,8 @@
       "fr": "L’animal hiberne-t-il ou reste-t-il actif ? Coche.",
       "nl": "Slaapt het dier de hele winter? Kruis aan. Teken een warm nest voor de egel.",
       "no": "Sover dyret, eller er det våkent om vinteren? Kryss av. Tegn.",
-      "fi": "Nukkuuko eläin vai onko se hereillä talvella? Rastita. Piirrä."
+      "fi": "Nukkuuko eläin vai onko se hereillä talvella? Rastita. Piirrä.",
+      "da": "Sover dyret, eller er det vågent om vinteren? Sæt kryds. Tegn."
     },
     "2": {
       "en": "How does the animal spend the winter? Check. Then check the answer to the question.",
@@ -16071,7 +16120,8 @@
       "fr": "Lis ce que fait chaque animal. Coche la bonne colonne.",
       "nl": "Slaapt het dier, blijft het wakker of gaat het weg? Kruis aan.",
       "no": "Sover dyret, eller er det våkent? Kryss av. Hva gjør dyret? Trekk strek.",
-      "fi": "Nukkuuko eläin vai onko se hereillä? Rastita. Mitä se tekee? Yhdistä viivalla."
+      "fi": "Nukkuuko eläin vai onko se hereillä? Rastita. Mitä se tekee? Yhdistä viivalla.",
+      "da": "Sover dyret, eller er det vågent? Sæt kryds. Hvad gør det? Træk streger."
     },
     "3": {
       "en": "How does the animal spend the winter? Check in each row: flies away, hibernates, winter rest or stays awake.",
@@ -16080,7 +16130,8 @@
       "fr": "Lis le texte sur le hérisson, réponds et explique.",
       "nl": "Wat doet het dier in de winter? Kruis aan. Lees en kruis aan. Schrijf.",
       "no": "Hvem er det? Skriv. Sant eller usant? Kryss av. Skriv om et dyr.",
-      "fi": "Kuka se on? Kirjoita. Kirjoita O (oikein) tai V (väärin). Kirjoita eläimestä."
+      "fi": "Kuka se on? Kirjoita. Kirjoita O (oikein) tai V (väärin). Kirjoita eläimestä.",
+      "da": "Hvem er det? Skriv. Rigtigt eller forkert? Sæt ring om. Skriv om et dyr."
     }
   },
   "G1-754": {
@@ -16091,7 +16142,8 @@
       "fr": "Écris la bonne lettre. Feuillu ou conifère ? Coche.",
       "nl": "Schrijf de letter bij elk deel van de boom. Hoort het bij een boom? Kruis aan.",
       "no": "Se på trærne. Skriv bokstaven til hver del. Løvtre eller bartre? Kryss av.",
-      "fi": "Katso puita. Kirjoita osan kirjain. Lehtipuu vai havupuu? Rastita."
+      "fi": "Katso puita. Kirjoita osan kirjain. Lehtipuu vai havupuu? Rastita.",
+      "da": "Skriv bogstavet for hver del. Løvtræ eller nåletræ? Sæt ring om."
     },
     "2": {
       "en": "Write the words next to the numbers. Then check: broadleaf tree or conifer?",
@@ -16100,7 +16152,8 @@
       "fr": "Écris la lettre de chaque partie de l’arbre. Feuillu ou conifère ? Coche.",
       "nl": "Schrijf de letter bij elk deel. Wat doet het deel? Trek een lijn.",
       "no": "Skriv bokstaven til hver del. Hva gjør delen? Trekk strek.",
-      "fi": "Kirjoita osan kirjain. Mitä osa tekee? Yhdistä viivalla."
+      "fi": "Kirjoita osan kirjain. Mitä osa tekee? Yhdistä viivalla.",
+      "da": "Skriv bogstavet for hver del. Hvad gør delen? Træk streger."
     },
     "3": {
       "en": "Write the words next to the numbers. Then read each row and check: broadleaf tree or conifer?",
@@ -16109,7 +16162,8 @@
       "fr": "Écris les noms des parties de l’arbre. Vrai ou faux ? Coche. Dessine un arbre.",
       "nl": "Schrijf het woord bij elke letter. Is het waar? Kruis aan. Teken een boom.",
       "no": "Skriv ordet til hver bokstav. Sant eller usant? Kryss av. Tegn et tre.",
-      "fi": "Kirjoita sana viereen. Kirjoita O (oikein) tai V (väärin). Piirrä puu."
+      "fi": "Kirjoita sana viereen. Kirjoita O (oikein) tai V (väärin). Piirrä puu.",
+      "da": "Skriv delens navn. Rigtigt eller forkert? Sæt ring om. Tegn et træ."
     }
   },
   "G1-755": {
@@ -16140,7 +16194,8 @@
       "fr": "L’enfant grandit. Écris 1, 2, 3 dans l’ordre.",
       "no": "Hva skjer først i livet til Nora? Skriv 1 til 3. Tegn deg selv før og nå.",
       "nl": "Van klein naar groot: schrijf 1, 2, 3 en 4.",
-      "fi": "Mitä lapsen elämässä tapahtui ensin? Kirjoita 1, 2 ja 3. Piirrä itsesi."
+      "fi": "Mitä lapsen elämässä tapahtui ensin? Kirjoita 1, 2 ja 3. Piirrä itsesi.",
+      "da": "Hvad skete først? Skriv 1, 2 og 3. Tegn dig selv som mindre og nu."
     },
     "2": {
       "en": "What comes first? Write 1 to 5 in the boxes. Check the picture that fits you today.",
@@ -16149,7 +16204,8 @@
       "fr": "Du plus petit au plus grand : écris 1, 2, 3, 4, 5.",
       "no": "Hva skjer først i livet til Nora? Skriv 1 til 5. Tegn på tidslinja di.",
       "nl": "Wat hoort bij wie? Trek een lijn. Schrijf dan 1, 2 en 3.",
-      "fi": "Mitä tapahtui ensin? Kirjoita 1–5. Piirrä oma aikajanasi."
+      "fi": "Mitä tapahtui ensin? Kirjoita 1–5. Piirrä oma aikajanasi.",
+      "da": "Hvad skete først? Skriv 1 til 5. Tegn din egen tidslinje."
     },
     "3": {
       "en": "Draw yourself as a baby, in kindergarten, today and when you are grown up. Write how old you are in each picture.",
@@ -16158,7 +16214,8 @@
       "fr": "Pour un bébé ou pour un enfant de grande section ? Colorie. Puis dessine-toi.",
       "no": "Hva skjer først i livet til Nora? Skriv 1 til 5. Lag din egen tidslinje.",
       "nl": "Teken jezelf als baby, nu en later als je groot bent.",
-      "fi": "Lue iät ja kirjoita 1–5. Tee oma aikajana. Kirjoita jostakin muistosta."
+      "fi": "Lue iät ja kirjoita 1–5. Tee oma aikajana. Kirjoita jostakin muistosta.",
+      "da": "Læs om alderen. Skriv 1 til 5. Lav din egen tidslinje. Skriv et minde."
     }
   },
   "G1-757": {
@@ -16192,7 +16249,8 @@
       "fr": "Voit-on bien cet enfant ? Coche. Colorie le gilet et le cartable.",
       "nl": "Zie je het goed in het donker? Kruis aan. Teken jezelf met licht.",
       "no": "Hvem er lett å se i mørket? Kryss av. Tegn refleks på barnet.",
-      "fi": "Mikä auttaa pimeässä? Rastita. Piirrä heijastimet paikoilleen."
+      "fi": "Mikä auttaa pimeässä? Rastita. Piirrä heijastimet paikoilleen.",
+      "da": "Bliver man set i mørket? Sæt kryds. Tegn reflekserne, hvor de skal være."
     },
     "2": {
       "en": "Is it true? Check. Then check what helps people see you in the dark.",
@@ -16201,7 +16259,8 @@
       "fr": "Que choisis-tu pour être vu ? Coche. Lis et coche.",
       "nl": "Valt het op in het donker? Kruis aan. Kleur de lampen van de fiets.",
       "no": "Hvem er lett å se i mørket? Kryss av. Sant eller usant? Kryss av. Tegn.",
-      "fi": "Kirjoita O (oikein) tai V (väärin). Piirrä sitten heijastimet."
+      "fi": "Kirjoita O (oikein) tai V (väärin). Piirrä sitten heijastimet.",
+      "da": "Rigtigt eller forkert? Sæt ring om. Tegn reflekserne."
     },
     "3": {
       "en": "Color the child so it can be seen well in the dark. Check what is true for you. Then check whether each sentence is true.",
@@ -16210,7 +16269,8 @@
       "fr": "Lis et coche. Prépare ta tenue pour un matin d’hiver : dessine et écris.",
       "nl": "Lees en kruis aan. Kleur de lampen. Schrijf een tip op.",
       "no": "Sant eller usant? Kryss av. Tegn refleks på barnet. Skriv et råd.",
-      "fi": "Kirjoita O (oikein) tai V (väärin). Piirrä heijastimet. Kirjoita neuvo."
+      "fi": "Kirjoita O (oikein) tai V (väärin). Piirrä heijastimet. Kirjoita neuvo.",
+      "da": "Rigtigt eller forkert? Sæt ring om. Tegn reflekserne. Skriv et råd."
     }
   },
   "G1-759": {
@@ -16252,7 +16312,8 @@
       "fr": "De quoi l’animal a-t-il besoin ? Coche quatre choses. Vrai ou faux ? Coche.",
       "nl": "Wat heeft het dier nodig? Kruis vier dingen aan. Is dat goed? Kruis aan.",
       "no": "Hva trenger dyret? Kryss av. Tegn et dyr som har det godt.",
-      "fi": "Mitä eläin tarvitsee? Rastita. Piirrä eläin, jolla on hyvä olla."
+      "fi": "Mitä eläin tarvitsee? Rastita. Piirrä eläin, jolla on hyvä olla.",
+      "da": "Hvad skal dyret bruge? Sæt to krydser. Tegn dyret, når det har det godt."
     },
     "2": {
       "en": "How often do you need to do it? Check. Check off in the weekly plan what you have done.",
@@ -16261,7 +16322,8 @@
       "fr": "Chaque jour ou chaque semaine ? Coche. Vrai ou faux ? Coche.",
       "nl": "Elke dag of elke week? Kruis aan. Is het waar? Kruis aan.",
       "no": "Hva trenger dyret? Kryss av. Er det godt stell? Kryss av.",
-      "fi": "Mitä eläin tarvitsee? Rastita. Onko se hyvää hoitoa? Ympyröi."
+      "fi": "Mitä eläin tarvitsee? Rastita. Onko se hyvää hoitoa? Ympyröi.",
+      "da": "Hvad skal dyret bruge? Sæt tre krydser. Er det god pasning? Sæt ring om."
     },
     "3": {
       "en": "Circle your animal. Write your care plan and check it off every day.",
@@ -16270,7 +16332,8 @@
       "fr": "Chaque jour ou chaque semaine ? Coche. Fais un tableau pour la semaine. Écris.",
       "nl": "Elke dag of elke week? Kruis aan. Maak een plan voor de week en schrijf.",
       "no": "Hva trenger dyret? Kryss av. Er det godt stell? Kryss av. Lag en plan.",
-      "fi": "Mitä eläin tarvitsee? Rastita. Kuinka usein? Rastita. Kirjoita."
+      "fi": "Mitä eläin tarvitsee? Rastita. Kuinka usein? Rastita. Kirjoita.",
+      "da": "Sæt kryds. Hvor tit gør man det? Sæt kryds. Hvad er vigtigst? Skriv."
     }
   },
   "G1-762": {
@@ -16315,7 +16378,8 @@
       "fr": "Relie chaque feuille à son fruit. Colle ou dessine une feuille que tu as ramassée.",
       "nl": "Welk blad hoort bij de vrucht? Trek een lijn. Plak of teken een blad.",
       "no": "Hvilket blad eller hvilken kvist hører til? Trekk strek. Lim inn eller tegn.",
-      "fi": "Mikä kuuluu yhteen? Yhdistä viivalla. Liimaa tai piirrä lehti."
+      "fi": "Mikä kuuluu yhteen? Yhdistä viivalla. Liimaa tai piirrä lehti.",
+      "da": "Hvad hører sammen? Træk streger. Lim eller tegn et blad."
     },
     "2": {
       "en": "Which fruit goes with which leaf? Draw a line. Then draw a leaf you found.",
@@ -16324,7 +16388,8 @@
       "fr": "Relie chaque feuille à son fruit. Quel arbre est-ce ? Coche.",
       "nl": "Trek een lijn van de vrucht naar het blad. Welke boom is het? Kruis aan.",
       "no": "Hva hører til samme tre? Trekk strek. Hvilket tre er det? Kryss av.",
-      "fi": "Mikä kuuluu samaan puuhun? Yhdistä viivalla. Mikä puu minä olen? Rastita."
+      "fi": "Mikä kuuluu samaan puuhun? Yhdistä viivalla. Mikä puu minä olen? Rastita.",
+      "da": "Hvad hører til det samme træ? Træk streger. Hvilket træ er jeg? Sæt kryds."
     },
     "3": {
       "en": "Which fruit goes with which leaf? Draw a line. Then write the name of each tree.",
@@ -16333,7 +16398,8 @@
       "fr": "Écris le nom de l’arbre. Lis et coche. Dessine et décris ta feuille.",
       "nl": "Schrijf op van welke boom het blad is. Lees en kruis aan. Teken je eigen blad.",
       "no": "Hvilket tre er det fra? Skriv. Les og kryss av. Tegn ditt eget blad.",
-      "fi": "Mistä puusta lehti on? Kirjoita. Lue ja rastita. Piirrä oma lehtesi."
+      "fi": "Mistä puusta lehti on? Kirjoita. Lue ja rastita. Piirrä oma lehtesi.",
+      "da": "Hvilket træ er det? Skriv. Læs, og sæt kryds. Tegn dit eget blad."
     }
   },
   "G1-765": {
@@ -16344,7 +16410,8 @@
       "fr": "Écoute et relie. Que fais-tu devant une fleur ? Coche. Dessine une fleur.",
       "nl": "Luister: welke bloem is het? Trek een lijn. Kruis aan wat je doet. Teken.",
       "no": "Hvordan ser den ut? Trekk strek. Tegn et vårtegn.",
-      "fi": "Mikä kevään merkki se on? Yhdistä viivalla. Piirrä kevään merkki."
+      "fi": "Mikä kevään merkki se on? Yhdistä viivalla. Piirrä kevään merkki.",
+      "da": "Hvad hedder forårstegnet? Træk streger. Tegn et, du har set."
     },
     "2": {
       "en": "What is the flower called? Draw a line. Then write the matching number next to each word.",
@@ -16353,7 +16420,8 @@
       "fr": "Lis et relie. Que fais-tu devant une fleur ? Coche.",
       "nl": "Lees. Welke bloem is het? Trek een lijn. Wat doe je bij een bloem? Kruis aan.",
       "no": "Hvordan ser den ut? Trekk strek. Er det et vårtegn? Kryss av.",
-      "fi": "Mikä kevään merkki se on? Yhdistä viivalla. Onko se kevään merkki? Ympyröi."
+      "fi": "Mikä kevään merkki se on? Yhdistä viivalla. Onko se kevään merkki? Ympyröi.",
+      "da": "Hvad passer til forårstegnet? Træk streger. Er det forår? Sæt ring om."
     },
     "3": {
       "en": "Write the matching number next to each word. Write the names of the flowers. Check the answer.",
@@ -16362,7 +16430,8 @@
       "fr": "Écris le nom des fleurs. Lis et coche. Décris ta fleur préférée.",
       "nl": "Schrijf de naam van de bloem. Lees en kruis aan. Schrijf over jouw bloem.",
       "no": "Skriv navnet på blomsten. Sant eller usant? Kryss av. Skriv.",
-      "fi": "Kirjoita kasvin nimi. Kirjoita O (oikein) tai V (väärin). Kirjoita."
+      "fi": "Kirjoita kasvin nimi. Kirjoita O (oikein) tai V (väärin). Kirjoita.",
+      "da": "Hvad hedder blomsten? Skriv. Hvad kommer først? Skriv 1, 2 og 3."
     }
   },
   "G1-766": {
@@ -16372,7 +16441,8 @@
       "sv": "Vilken högtid är det? Dra streck. Rita en dag som du tycker om.",
       "nl": "Kijk naar de kring. In welke maand is het feest? Kruis aan. Teken een feest.",
       "no": "Hvilket ord hører til bildet? Trekk strek. Tegn en dag du feirer.",
-      "fi": "Mikä juhla se on? Yhdistä viivalla. Piirrä päivä, joka on sinulle tärkeä."
+      "fi": "Mikä juhla se on? Yhdistä viivalla. Piirrä päivä, joka on sinulle tärkeä.",
+      "da": "Hvilken fest er det? Træk streger. Tegn en dag, der er vigtig for dig."
     },
     "2": {
       "en": "Which festival comes first in the school year? Write 1 to 5 in the boxes. Then draw a festival your family celebrates.",
@@ -16380,7 +16450,8 @@
       "sv": "Vilken högtid kommer först? Skriv 1 till 5. Rita en dag som du tycker om.",
       "nl": "Lees de kring. In welke maand is het feest? Kruis aan. Lees en kruis aan.",
       "no": "Hvem feirer, og hva? Trekk strek. Er det en religiøs høytid? Kryss av.",
-      "fi": "Mikä juhla on vuoden alussa? Kirjoita 1–5. Milloin juhla on? Yhdistä."
+      "fi": "Mikä juhla on vuoden alussa? Kirjoita 1–5. Milloin juhla on? Yhdistä.",
+      "da": "Se på årshjulet. Skriv bogstavet ved festen. Hvornår er den? Sæt kryds."
     },
     "3": {
       "en": "Write 1 to 6 in the boxes. Write your birthday month. Draw a festival your family celebrates.",
@@ -16388,7 +16459,8 @@
       "sv": "Skriv 1 till 4. När är högtiden? Dra streck. Skriv när du fyller år.",
       "nl": "Lees de kring en kruis aan. Schrijf over een feest dat jullie thuis vieren.",
       "no": "Hvilken høytid er det? Skriv. Hvem feirer? Kryss av. Skriv om en feiring.",
-      "fi": "Kouluvuosi alkaa elokuusta. Kirjoita 1–5. Rastita. Kirjoita juhlasta."
+      "fi": "Kouluvuosi alkaa elokuusta. Kirjoita 1–5. Rastita. Kirjoita juhlasta.",
+      "da": "Skoleåret begynder i august. Skriv 1 til 5. Sæt kryds. Skriv om en fest."
     }
   },
   "G1-767": {
@@ -16430,7 +16502,8 @@
       "sv": "Vill djuret leka eller vara i fred? Kryssa. Är det ett bra sätt? Kryssa.",
       "fr": "L’animal est-il content ou faut-il le laisser tranquille ? Coche. Que fais-tu ? Coche.",
       "nl": "Is het dier blij of wil het rust? Kruis aan. Wat doe jij? Kruis aan.",
-      "fi": "Onko eläimellä hyvä olla vai haluaako se rauhaa? Rastita. Mitä teet?"
+      "fi": "Onko eläimellä hyvä olla vai haluaako se rauhaa? Rastita. Mitä teet?",
+      "da": "Vil dyret være med, eller vil det have ro? Sæt kryds. Hvad gør du?"
     },
     "2": {
       "en": "What is the animal showing? Check in each row.",
@@ -16438,7 +16511,8 @@
       "sv": "Hur känner sig djuret? Kryssa. Är det ett bra sätt mot djuret? Kryssa.",
       "fr": "Comment va l’animal ? Coche. Que fais-tu ? Coche.",
       "nl": "Is het dier blij of wil het rust? Kruis aan. Lees dan twee vragen en kruis aan.",
-      "fi": "Onko eläimellä hyvä olla vai haluaako se rauhaa? Rastita. Miksi? Rastita."
+      "fi": "Onko eläimellä hyvä olla vai haluaako se rauhaa? Rastita. Miksi? Rastita.",
+      "da": "Vil dyret være med, eller vil det have ro? Sæt kryds. Hvorfor? Sæt kryds."
     },
     "3": {
       "en": "What is the animal showing? Check. Check whether each sentence is true. Then write what you do.",
@@ -16446,7 +16520,8 @@
       "sv": "Kryssa i båda delarna. En hund morrar. Skriv vad du gör.",
       "fr": "Relie le signe à ce qu’il veut dire. Que fais-tu ? Coche. Écris un conseil.",
       "nl": "Wat zegt het dier? Trek een lijn. Wat doe jij? Kruis aan. Schrijf een tip.",
-      "fi": "Mitä eläin kertoo? Yhdistä viivalla. Mitä teet? Rastita. Kirjoita neuvo."
+      "fi": "Mitä eläin kertoo? Yhdistä viivalla. Mitä teet? Rastita. Kirjoita neuvo.",
+      "da": "Hvad siger dyret? Træk streger. Hvad gør du? Sæt kryds. Skriv et råd."
     }
   },
   "G2-676": {
@@ -16578,19 +16653,22 @@
       "en": "Which station is it? Draw a line. Color each station you managed on your course card, and draw yourself on the scooter.",
       "de": "Welche Station ist das? Verbinde. Male in der Laufkarte jede Station aus, die du geschafft hast, und male dich auf dem Roller.",
       "sv": "Titta på banan. Skriv rätt bokstav. Vad gör du först? Kryssa.",
-      "fi": "Tutki rataa ja kirjoita kirjaimet. Rastita, mitä teet ennen lähtöä."
+      "fi": "Tutki rataa ja kirjoita kirjaimet. Rastita, mitä teet ennen lähtöä.",
+      "da": "Se på banen. Skriv bogstaverne. Hvad gør du, før du kører? Sæt kryds."
     },
     "2": {
       "en": "What do you do at this station? Draw a line. Check whether each sentence is true, and color your course card.",
       "de": "Was tust du an dieser Station? Verbinde. Kreuze an, ob der Satz stimmt, und male deine Laufkarte aus.",
       "sv": "Titta på banan. Skriv rätt bokstav. Åker du säkert? Kryssa.",
-      "fi": "Tutki rataa ja kirjoita kirjaimet. Onko se turvallista? Ympyröi."
+      "fi": "Tutki rataa ja kirjoita kirjaimet. Onko se turvallista? Ympyröi.",
+      "da": "Se på banen. Skriv bogstaverne. Er det sikkert? Sæt ring om."
     },
     "3": {
       "en": "Is each sentence true? Check. Color your course card and write which station was hard for you.",
       "de": "Stimmt der Satz? Kreuze an. Male deine Laufkarte aus und schreibe, welche Station schwer für dich war.",
       "sv": "Skriv 1 till 5. Åker du säkert? Kryssa. Rita en egen bana.",
-      "fi": "Numeroi vaiheet. Rastita. Piirrä oma rata pihalle."
+      "fi": "Numeroi vaiheet. Rastita. Piirrä oma rata pihalle.",
+      "da": "Skriv 1 til 5. Hvad gør du? Sæt kryds. Tegn din egen bane."
     }
   },
   "G2-682": {
@@ -16770,7 +16848,8 @@
       "sv": "Kryssa bilden där skuggan hamnar rätt och rita en lampa, en sak och skuggan.",
       "no": "Er skyggen på rett sted? Kryss av. Gå ut og tegn skyggen din.",
       "nl": "Kijk waar de lamp staat. Welke schaduw is het grootst? Kruis aan wat klopt.",
-      "fi": "Onko varjo oikeassa paikassa? Ympyröi. Piirrä oma varjosi ulkona."
+      "fi": "Onko varjo oikeassa paikassa? Ympyröi. Piirrä oma varjosi ulkona.",
+      "da": "Er skyggen på det rigtige sted? Sæt ring om. Tegn din skygge ude."
     },
     "2": {
       "en": "Where is the shadow in the right place? Check. Then check where the shadow on the wall is bigger, and whether each sentence is true.",
@@ -16778,7 +16857,8 @@
       "sv": "Kryssa bilden där skuggan hamnar rätt och var skuggan på väggen blir störst eller minst.",
       "no": "Er skyggen på rett sted? Kryss av. Hva skjer med skyggen? Kryss av.",
       "nl": "Wat laat licht door? Kruis aan. Kijk naar de proef en vul de woorden in.",
-      "fi": "Onko varjo oikeassa paikassa? Ympyröi. Mitä varjolle tapahtuu? Rastita."
+      "fi": "Onko varjo oikeassa paikassa? Ympyröi. Mitä varjolle tapahtuu? Rastita.",
+      "da": "Er skyggen på det rigtige sted? Sæt ring om. Hvad sker der? Sæt kryds."
     },
     "3": {
       "en": "Is each sentence true? Check. Then check the bigger shadow, and draw your own shadow in the morning and at noon.",
@@ -16786,7 +16866,8 @@
       "sv": "Kryssa var skuggan blir störst eller minst, kryssa om meningarna stämmer och skriv hur du kan göra skuggan större.",
       "no": "Skriv ordene som mangler. Kryss av. Tegn skyggen på veggen.",
       "nl": "Doe de proef met een zaklamp. Meet de schaduw en schrijf op wat je ontdekt.",
-      "fi": "Kirjoita puuttuvat sanat. Rastita. Piirrä varjo seinälle."
+      "fi": "Kirjoita puuttuvat sanat. Rastita. Piirrä varjo seinälle.",
+      "da": "Skriv de ord, der mangler. Sæt kryds. Tegn skyggen på væggen."
     }
   },
   "G2-690": {
@@ -20054,7 +20135,8 @@
       "fr": "Écris la bonne lettre. Que fais-tu en forêt ? Coche.",
       "nl": "Schrijf de letter bij elk deel. Mag dat in het bos? Kruis aan.",
       "no": "Skriv bokstaven til hver del. Er det lurt? Kryss av.",
-      "fi": "Kirjoita osan kirjain. Onko se viisasta? Ympyröi."
+      "fi": "Kirjoita osan kirjain. Onko se viisasta? Ympyröi.",
+      "da": "Skriv bogstavet for hver del. Er det klogt? Sæt ring om."
     },
     "2": {
       "en": "Write the parts of the mushroom. Check: is it a mushroom or a plant?",
@@ -20063,7 +20145,8 @@
       "fr": "Écris la bonne lettre. Vrai ou faux ? Coche. Que fais-tu ? Coche.",
       "nl": "Schrijf de letter bij elk deel. Is het waar? Kruis aan. Wat doe je? Kruis aan.",
       "no": "Skriv bokstaven til hver del. Hva gjør du? Kryss av.",
-      "fi": "Kirjoita osan kirjain. Mitä sinä teet? Rastita."
+      "fi": "Kirjoita osan kirjain. Mitä sinä teet? Rastita.",
+      "da": "Skriv bogstavet for hver del. Hvad gør du? Sæt kryds."
     },
     "3": {
       "en": "Write the parts of the mushroom. Check: mushroom or plant? Write why you never taste a mushroom you find.",
@@ -20072,7 +20155,8 @@
       "fr": "Complète les étiquettes. Vrai ou faux ? Coche. Écris un conseil pour un ami.",
       "nl": "Schrijf het woord bij de letter. Is het waar? Kruis aan. Geef een goede raad.",
       "no": "Skriv ordet til bokstaven. Sant eller usant? Kryss av. Skriv et godt råd.",
-      "fi": "Kirjoita sana viereen. Kirjoita O (oikein) tai V (väärin). Kirjoita ohje."
+      "fi": "Kirjoita sana viereen. Kirjoita O (oikein) tai V (väärin). Kirjoita ohje.",
+      "da": "Skriv delens navn. Rigtigt eller forkert? Sæt ring om. Skriv et råd."
     }
   },
   "G1-770": {
@@ -20103,19 +20187,22 @@
       "en": "Look at the plate. Where does the food go? Check 1, 2 or 3.",
       "sv": "Titta på tallriken. Var ska maten ligga? Kryssa 1, 2 eller 3.",
       "no": "Hvor hører maten hjemme? Skriv A, B eller C. Tegn maten din.",
-      "fi": "Mihin kohtaan ruoka kuuluu? Kirjoita A, B tai C. Piirrä oma lautasesi."
+      "fi": "Mihin kohtaan ruoka kuuluu? Kirjoita A, B tai C. Piirrä oma lautasesi.",
+      "da": "Hvor hører maden til? Skriv A, B eller C. Tegn din tallerken."
     },
     "2": {
       "en": "Look at the plate. Write something to eat on each part. Circle a drink.",
       "sv": "Titta på tallriken. Skriv något att äta på varje del. Ringa in en dryck.",
       "no": "Hvor hører maten hjemme? Skriv A, B eller C. Hva er riktig? Kryss av.",
-      "fi": "Mihin kohtaan ruoka kuuluu? Kirjoita A, B tai C. Mikä on oikein? Rastita."
+      "fi": "Mihin kohtaan ruoka kuuluu? Kirjoita A, B tai C. Mikä on oikein? Rastita.",
+      "da": "Hvor hører maden til? Skriv A, B eller C. Hvad mangler? Sæt kryds."
     },
     "3": {
       "en": "Where does the food go? Check 1, 2 or 3. Then plan your own lunch and what you drink with it.",
       "sv": "Var ska maten ligga? Kryssa 1, 2 eller 3. Lägg sedan upp din egen lunch och skriv vad du dricker till.",
       "no": "Skriv A, B eller C. Fyll tallerkenen din. Skriv hva du har på den.",
-      "fi": "Mitä lautaselta puuttuu? Rastita. Piirrä lautasesi. Kirjoita siitä."
+      "fi": "Mitä lautaselta puuttuu? Rastita. Piirrä lautasesi. Kirjoita siitä.",
+      "da": "Hvad er rigtigt? Sæt kryds. Tegn din tallerken. Skriv, hvad der er på."
     }
   },
   "G1-772": {
@@ -20126,7 +20213,8 @@
       "fr": "À qui est cette empreinte ? Relie.",
       "nl": "Wie liep hier? Trek een lijn. Maak een spoor van je eigen schoen.",
       "no": "Hvem har laget sporet? Trekk strek. Tegn et spor.",
-      "fi": "Kenen jäljet ne ovat? Yhdistä viivalla. Piirrä jälki."
+      "fi": "Kenen jäljet ne ovat? Yhdistä viivalla. Piirrä jälki.",
+      "da": "Hvem har lavet sporet? Træk streger. Tegn et spor."
     },
     "2": {
       "en": "Who walked here? Draw a line from the track to the animal.",
@@ -20135,7 +20223,8 @@
       "fr": "Relie chaque empreinte à l’animal. Puis coche le bon indice.",
       "nl": "Wie liep hier? Trek een lijn. Lees en kruis aan.",
       "no": "Hvem har laget sporet? Trekk strek. Les om sporet og kryss av.",
-      "fi": "Kenen jäljet ne ovat? Yhdistä viivalla. Lue jäljestä ja rastita."
+      "fi": "Kenen jäljet ne ovat? Yhdistä viivalla. Lue jäljestä ja rastita.",
+      "da": "Hvem har lavet sporet? Træk streger. Læs om sporet, og sæt kryds."
     },
     "3": {
       "en": "Who walked here? Draw a line from the track to the animal. Choose a track and write where you think the animal was going.",
@@ -20144,7 +20233,8 @@
       "fr": "Lis les indices et trouve l’animal. Puis dessine une trace.",
       "nl": "Lees over het spoor. Wie was het? Kruis aan. Zoek buiten sporen en schrijf.",
       "no": "Hvem har laget sporet? Skriv. Les og kryss av. Tegn og skriv.",
-      "fi": "Kenen jäljet ne ovat? Kirjoita. Lue ja rastita. Piirrä ja kirjoita."
+      "fi": "Kenen jäljet ne ovat? Kirjoita. Lue ja rastita. Piirrä ja kirjoita.",
+      "da": "Hvem har lavet sporet? Skriv. Læs, og sæt kryds. Tegn, og skriv."
     }
   },
   "G1-773": {
@@ -20154,7 +20244,8 @@
       "de": "Male den Vorschlag. Mach für jede Stimme einen Strich. Kreise ein, was die meisten Stimmen bekommen hat.",
       "nl": "Is dat goed vergaderen? Kruis aan. Teken jouw idee voor de klas.",
       "no": "Tell stemmene. Skriv tallet. Hva vant? Kryss av. Tegn ditt forslag.",
-      "fi": "Laske äänet ja kirjoita luku. Mikä voitti? Rastita. Piirrä ehdotuksesi."
+      "fi": "Laske äänet ja kirjoita luku. Mikä voitti? Rastita. Piirrä ehdotuksesi.",
+      "da": "Tæl stemmerne, og skriv tallet. Hvad vandt? Sæt kryds. Tegn dit forslag."
     },
     "2": {
       "en": "Write or draw the proposal. Draw a tally mark for each vote and count the votes. Circle what got the most votes.",
@@ -20162,7 +20253,8 @@
       "de": "Schreibe oder male den Vorschlag. Mach für jede Stimme einen Strich und zähle die Stimmen. Kreise ein, was die meisten Stimmen bekommen hat.",
       "nl": "Schrijf 1, 2, 3, 4: hoe gaat een vergadering? Wat zeg je? Kruis aan.",
       "no": "Tell stemmene og skriv tallet. Hva vant? Kryss av. Sant eller usant?",
-      "fi": "Laske äänet ja kirjoita luku. Rastita. Kirjoita O (oikein) tai V (väärin)."
+      "fi": "Laske äänet ja kirjoita luku. Rastita. Kirjoita O (oikein) tai V (väärin).",
+      "da": "Tæl stemmerne, og skriv tallet. Sæt kryds. Rigtigt eller forkert? Sæt ring om."
     },
     "3": {
       "en": "Write who is the chair and who is the secretary. Write the proposal, count the votes and write the decision.",
@@ -20170,7 +20262,8 @@
       "de": "Schreibe, wer die Gesprächsleitung und wer das Protokoll hat. Schreibe den Vorschlag, zähle die Stimmen und schreibe den Beschluss auf.",
       "nl": "Wat zeg je in de vergadering? Kruis aan. Schrijf je idee en waarom.",
       "no": "Tell stemmene. Hva vant? Kryss av. Skriv ditt eget forslag og hvorfor.",
-      "fi": "Laske äänet. Rastita. Kirjoita oma ehdotuksesi ja syy."
+      "fi": "Laske äänet. Rastita. Kirjoita oma ehdotuksesi ja syy.",
+      "da": "Tæl stemmerne, og skriv tallet. Sæt kryds. Skriv dit forslag."
     }
   },
   "G1-774": {
@@ -20198,19 +20291,22 @@
       "en": "Does it belong to Advent, Lucia or Christmas? Check.",
       "sv": "Hör det till advent, lucia eller jul? Kryssa.",
       "no": "Hvilket ord hører til bildet? Trekk strek. Tegn noe fra desember.",
-      "fi": "Mikä sana sopii kuvaan? Yhdistä viivalla. Piirrä jotakin joulukuusta."
+      "fi": "Mikä sana sopii kuvaan? Yhdistä viivalla. Piirrä jotakin joulukuusta.",
+      "da": "Hvilket ord passer til billedet? Træk streger. Tegn noget fra december."
     },
     "2": {
       "en": "Does it belong to Advent, Lucia or Christmas? Check.",
       "sv": "Hör det till advent, lucia eller jul? Kryssa.",
       "no": "Hvilket ord hører til bildet? Trekk strek. Hvor hører det til? Kryss av.",
-      "fi": "Mikä sana sopii? Yhdistä viivalla. Kristittyjen kertomus vai tapa? Rastita."
+      "fi": "Mikä sana sopii? Yhdistä viivalla. Kristittyjen kertomus vai tapa? Rastita.",
+      "da": "Hvilket ord passer? Træk streger. Fortælling eller skik? Sæt kryds."
     },
     "3": {
       "en": "Does it belong to Advent, Lucia or Christmas? Check. Then color the candles and write what we do on Lucia.",
       "sv": "Hör det till advent, lucia eller jul? Kryssa. Måla sedan ljusen och skriv vad man gör på lucia.",
       "no": "Skriv ordet. Fortelling om Jesus eller gammel skikk? Kryss av. Skriv.",
-      "fi": "Kirjoita sana. Kristittyjen kertomus vai tapa? Rastita. Rastita vastaus."
+      "fi": "Kirjoita sana. Kristittyjen kertomus vai tapa? Rastita. Rastita vastaus.",
+      "da": "Skriv ordet. Fortælling eller skik? Sæt ring om. Sæt kryds ved svaret."
     }
   },
   "G1-776": {
@@ -20219,21 +20315,24 @@
       "sv": "Lyssna på julberättelsen. Skriv 1, 2, 3 … i den ordning det hände.",
       "nl": "Luister naar het verhaal. Schrijf 1, 2, 3, 4 bij de plaatjes.",
       "no": "Hva kommer først i fortellingen? Skriv 1, 2 og 3. Tegn det du husker best.",
-      "fi": "Mitä kertomuksessa tapahtuu ensin? Kirjoita 1, 2 ja 3. Piirrä."
+      "fi": "Mitä kertomuksessa tapahtuu ensin? Kirjoita 1, 2 ja 3. Piirrä.",
+      "da": "Hør fortællingen. Hvad sker først? Skriv 1, 2 og 3. Tegn."
     },
     "2": {
       "en": "Listen to the Christmas story. Write 1, 2, 3 … in the order it happened.",
       "sv": "Lyssna på julberättelsen. Skriv 1, 2, 3 … i den ordning det hände.",
       "nl": "Wat gebeurt er eerst? Schrijf 1 tot en met 5. Lees en kruis aan.",
       "no": "Hva kommer først i fortellingen? Skriv 1 til 5. Kryss av svaret.",
-      "fi": "Mitä kertomuksessa tapahtuu ensin? Kirjoita 1–5. Rastita vastaus."
+      "fi": "Mitä kertomuksessa tapahtuu ensin? Kirjoita 1–5. Rastita vastaus.",
+      "da": "Hør fortællingen. Skriv 1 til 5. Sæt kryds ved svaret."
     },
     "3": {
       "en": "Write 1, 2, 3 … in the order it happened. Then write a sentence about one picture.",
       "sv": "Skriv 1, 2, 3 … i den ordning det hände. Skriv sedan en mening om en bild.",
       "nl": "Lees de zinnen. Schrijf 1 tot en met 5. Lees en kruis aan. Vertel zelf.",
       "no": "Hva kommer først? Skriv 1 til 5. Sant eller usant? Kryss av. Skriv.",
-      "fi": "Kirjoita 1–6. Kirjoita O (oikein) tai V (väärin). Kirjoita kertomuksesta."
+      "fi": "Kirjoita 1–6. Kirjoita O (oikein) tai V (väärin). Kirjoita kertomuksesta.",
+      "da": "Hør fortællingen. Skriv 1 til 6. Rigtigt eller forkert? Sæt ring om. Skriv."
     }
   },
   "G1-777": {
@@ -20244,7 +20343,8 @@
       "fr": "Suis le chemin du point vert au point rouge. Devant quoi passes-tu ? Coche.",
       "nl": "Hoe ga jij naar school? Kruis aan. Kijk naar de route van Mats. Teken wat jij ziet.",
       "no": "Se på kartet. Hvilket tall har stedet? Skriv. Tegn noe på skoleveien din.",
-      "fi": "Katso karttaa. Kirjoita paikan numero. Piirrä jotakin koulumatkaltasi."
+      "fi": "Katso karttaa. Kirjoita paikan numero. Piirrä jotakin koulumatkaltasi.",
+      "da": "Se på kortet. Skriv stedets tal. Tegn noget fra din egen skolevej."
     },
     "2": {
       "en": "Draw your way to school. Color a red dot at a dangerous place and a green dot at a safe place.",
@@ -20253,7 +20353,8 @@
       "fr": "Suis le chemin. Devant quoi passes-tu ? Quelle rue prends-tu ? Coche.",
       "nl": "Kijk naar de kaart. Volg de weg en kruis aan. Teken jouw route.",
       "no": "Følg den gule linja. Kryss av. Hvordan kommer du til skolen? Kryss av.",
-      "fi": "Seuraa keltaista reittiä. Rastita. Miten tulet kouluun? Rastita."
+      "fi": "Seuraa keltaista reittiä. Rastita. Miten tulet kouluun? Rastita.",
+      "da": "Følg den gule vej. Sæt kryds. Hvordan kommer du i skole? Sæt kryds."
     },
     "3": {
       "en": "Draw your way to school. Color a red dot at a dangerous place and a green dot at a safe place. Write why the place is dangerous.",
@@ -20262,7 +20363,8 @@
       "fr": "Dessine ton trajet et ses repères. Coche les bons repères. Écris ton trajet.",
       "nl": "Lees de weg op de kaart. Schrijf 1 tot en met 4. Schrijf over jouw route.",
       "no": "Se på kartet. Kryss av. Tegn ditt eget kart og skriv hva du passer på.",
-      "fi": "Katso karttaa ja rastita. Piirrä oma karttasi. Kirjoita koulumatkasta."
+      "fi": "Katso karttaa ja rastita. Piirrä oma karttasi. Kirjoita koulumatkasta.",
+      "da": "Følg vejen hjem. Sæt kryds. Tegn dit eget kort. Skriv om skolevejen."
     }
   },
   "G1-778": {
@@ -20273,7 +20375,8 @@
       "fr": "Observe la rue. Vois-tu cette chose ? Coche.",
       "nl": "Neem het blad mee naar buiten. Wat zie je? Kruis aan. Teken één ding.",
       "no": "Gå på tur. Kryss av det dere ser. Tegn det du likte best.",
-      "fi": "Lähde retkelle. Rastita, mitä näet. Piirrä jotakin retkeltä."
+      "fi": "Lähde retkelle. Rastita, mitä näet. Piirrä jotakin retkeltä.",
+      "da": "Gå på opdagelse. Sæt kryds ved det, I ser. Tegn noget fra turen."
     },
     "2": {
       "en": "Check what you see and write where you saw it. Draw the most exciting thing you saw.",
@@ -20282,7 +20385,8 @@
       "fr": "Observe la rue. Compte et écris les nombres. Lis et coche.",
       "nl": "Welk teken hoort erbij? Trek een lijn. Tel buiten wat je ziet.",
       "no": "Hva ser dere? Kryss av. Natur eller laget av mennesker? Kryss av. Tegn.",
-      "fi": "Rastita, mitä näet. Onko ihminen tehnyt sen? Rastita. Piirrä."
+      "fi": "Rastita, mitä näet. Onko ihminen tehnyt sen? Rastita. Piirrä.",
+      "da": "Sæt kryds ved det, I ser. Natur eller lavet af mennesker? Sæt ring om. Tegn."
     },
     "3": {
       "en": "Check what you see and write what the place is used for. Draw the most exciting thing you saw.",
@@ -20291,7 +20395,8 @@
       "fr": "Fais le relevé de ta rue : compte, dessine et écris.",
       "nl": "Lees de kaart van de buurt. Kruis aan. Schrijf op wat je buiten zag.",
       "no": "Hva ser dere? Kryss av. Natur eller laget av mennesker? Kryss av. Tegn og skriv.",
-      "fi": "Rastita, mitä näet. Kuuluuko se luontoon? Rastita. Piirrä ja kirjoita."
+      "fi": "Rastita, mitä näet. Kuuluuko se luontoon? Rastita. Piirrä ja kirjoita.",
+      "da": "Hvad ser I? Sæt kryds. Natur eller mennesker? Sæt ring om. Tegn, og skriv."
     }
   },
   "G2-742": {
@@ -22572,21 +22677,24 @@
       "de": "Lies den Kasten. Kreise das Lebensmittel ein, das oft eine Allergie auslöst.",
       "fr": "Quel aliment peut donner une allergie ? Coche. Que fais-tu ? Coche.",
       "no": "Hva må barnet ikke spise eller drikke? Kryss av. Er det lurt? Kryss av.",
-      "fi": "Mitä lapsi ei saa syödä tai juoda? Rastita. Onko se viisasta? Ympyröi."
+      "fi": "Mitä lapsi ei saa syödä tai juoda? Rastita. Onko se viisasta? Ympyröi.",
+      "da": "Hvad må barnet ikke få? Sæt to krydser. Er det klogt? Sæt ring om."
     },
     "2": {
       "en": "Circle the foods that often cause allergies. Then sort the cards: safe and kind, or not.",
       "de": "Kreise die Lebensmittel ein, die oft Allergien auslösen. Sortiere dann die Karten: hilft dem Kind oder schadet dem Kind.",
       "fr": "Lis l’histoire et coche. Que fais-tu ? Coche.",
       "no": "Hva må barnet ikke spise eller drikke? Kryss av. Hva gjør du? Kryss av.",
-      "fi": "Mitä lapsi ei saa syödä tai juoda? Rastita. Mitä sinä teet? Rastita."
+      "fi": "Mitä lapsi ei saa syödä tai juoda? Rastita. Mitä sinä teet? Rastita.",
+      "da": "Hvad må barnet ikke få? Sæt tre krydser. Hvad gør du? Sæt kryds."
     },
     "3": {
       "en": "Find the snack that is not safe, sort the cards, and write.",
       "de": "Kreuze die Antworten an, sortiere die Karten und schreibe.",
       "fr": "Lis et coche. Vrai ou faux ? Coche. Écris ce que tu dis à un ami allergique.",
       "no": "Hva må barnet ikke spise eller drikke? Kryss av. Skriv et råd.",
-      "fi": "Lue, mitä ruoassa on. Ympyröi. Mieti ja rastita. Kirjoita hyvä neuvo."
+      "fi": "Lue, mitä ruoassa on. Ympyröi. Mieti ja rastita. Kirjoita hyvä neuvo.",
+      "da": "Må barnet få det? Sæt ring om. Hvad gør du? Sæt kryds. Skriv et råd."
     }
   },
   "G1-835": {
@@ -22597,7 +22705,8 @@
       "fr": "Est-ce que cela aide à se calmer ? Coche. Respire trois fois.",
       "nl": "Hoe voelt het kind zich? Trek een lijn. Wat helpt jou? Kruis aan.",
       "no": "Kan det hjelpe når du gruer deg? Kryss av. Pust med hånda.",
-      "fi": "Voiko se auttaa, kun jännittää? Ympyröi. Hengitä käden avulla."
+      "fi": "Voiko se auttaa, kun jännittää? Ympyröi. Hengitä käden avulla.",
+      "da": "Kan det hjælpe, når man er nervøs? Sæt ring om. Følg hånden, og træk vejret."
     },
     "2": {
       "en": "Sort the cards. Then check the best answer for each problem.",
@@ -22606,7 +22715,8 @@
       "fr": "Est-ce que cela aide ? Coche. Range les étapes : écris 1, 2, 3.",
       "nl": "Hoe voel je je dan? Kruis aan. Wat helpt jou? Waar voel je het?",
       "no": "Kan det hjelpe? Kryss av. Pust med hånda. Tegn det som hjelper deg.",
-      "fi": "Voiko se auttaa? Ympyröi. Hengitä käden avulla. Vastaa ja piirrä."
+      "fi": "Voiko se auttaa? Ympyröi. Hengitä käden avulla. Vastaa ja piirrä.",
+      "da": "Hvilken følelse passer? Træk streger. Følg hånden, og træk vejret. Tegn."
     },
     "3": {
       "en": "Sort the cards, check the best answers, and write.",
@@ -22615,7 +22725,8 @@
       "fr": "Que peut faire l’enfant ? Coche. Écris ce qui t’aide, toi.",
       "nl": "Lees. Hoe voel je je dan? Kruis aan. Maak je eigen plan.",
       "no": "Hva kan du gjøre? Kryss av. Pust med hånda. Skriv hva som hjelper deg.",
-      "fi": "Mikä voi auttaa? Rastita. Hengitä käden avulla. Kirjoita vastaus."
+      "fi": "Mikä voi auttaa? Rastita. Hengitä käden avulla. Kirjoita vastaus.",
+      "da": "Hvad kan hjælpe? Sæt kryds. Følg hånden, og træk vejret. Skriv."
     }
   },
   "G1-836": {
@@ -22625,7 +22736,8 @@
       "fr": "Range l’histoire : écris 1, 2, 3, 4. Est-ce que cela aide ? Coche.",
       "nl": "Is dat vriendelijk? Kruis aan. Los de ruzie op: schrijf 1, 2, 3.",
       "no": "Er det vennlig? Kryss av. Tegn deg og en venn.",
-      "fi": "Onko se ystävällistä? Ympyröi. Piirrä itsesi ja kaveri välitunnilla."
+      "fi": "Onko se ystävällistä? Ympyröi. Piirrä itsesi ja kaveri välitunnilla.",
+      "da": "Er det venligt? Sæt ring om. Tegn dig og en ven i frikvarteret."
     },
     "2": {
       "en": "Sort the cards. Then check a fair way to solve each problem.",
@@ -22633,7 +22745,8 @@
       "fr": "Range l’histoire. Que peut faire l’enfant ? Coche.",
       "nl": "Hoe los je een ruzie op? Schrijf 1, 2, 3, 4. Wat zeg je? Kruis aan.",
       "no": "Hva kan du si? Kryss av. Hva skjer først? Skriv 1 til 4.",
-      "fi": "Mitä voit sanoa tai tehdä? Rastita. Kirjoita 1, 2, 3 ja 4."
+      "fi": "Mitä voit sanoa tai tehdä? Rastita. Kirjoita 1, 2, 3 ja 4.",
+      "da": "Hvad kan du sige eller gøre? Sæt kryds. Skriv 1, 2, 3 og 4."
     },
     "3": {
       "en": "Sort the cards, check fair ways to solve problems, and write.",
@@ -22641,7 +22754,8 @@
       "fr": "Que peut faire l’enfant ? Coche. Écris comment vous vous êtes réconciliés.",
       "nl": "Wat zeg je? Kruis aan. Lees over de ruzie. Schrijf hoe het goedkomt.",
       "no": "Hva skjer først? Skriv 1 til 4. Hva kan du si? Kryss av. Skriv noe hyggelig.",
-      "fi": "Auttaako se sopimaan? Ympyröi. Mitä voit sanoa? Rastita. Kirjoita."
+      "fi": "Auttaako se sopimaan? Ympyröi. Mitä voit sanoa? Rastita. Kirjoita.",
+      "da": "Hjælper det efter et skænderi? Sæt ring om. Sæt kryds. Skriv."
     }
   },
   "G1-837": {
@@ -22651,7 +22765,8 @@
       "sv": "Hjälper det eller gör det någon ledsen? Kryssa. Vad hjälper dig? Kryssa.",
       "nl": "Wat helpt als het niet lukt? Kruis aan. Teken iets wat je nog leert.",
       "no": "Hva hjelper barnet? Trekk strek. Hva hjelper deg? Kryss av.",
-      "fi": "Mikä auttaa? Yhdistä viivalla. Mikä auttaa sinua? Rastita."
+      "fi": "Mikä auttaa? Yhdistä viivalla. Mikä auttaa sinua? Rastita.",
+      "da": "Hvad hjælper? Træk streger. Hvad hjælper dig? Sæt kryds."
     },
     "2": {
       "en": "Sort the cards. Then check the helpful thing to do.",
@@ -22659,7 +22774,8 @@
       "sv": "Hjälper det eller gör det någon ledsen? Kryssa. Vad är bäst? Kryssa.",
       "nl": "Wat zeg je tegen jezelf? Kruis aan. Wat doe je? Kruis aan.",
       "no": "Hva hjelper barnet? Trekk strek. Hva hjelper deg? Kryss av. Tegn.",
-      "fi": "Mikä auttaa? Yhdistä viivalla. Mikä auttaa sinua? Rastita. Piirrä."
+      "fi": "Mikä auttaa? Yhdistä viivalla. Mikä auttaa sinua? Rastita. Piirrä.",
+      "da": "Hvad hjælper? Træk streger. Hvad hjælper dig? Sæt kryds. Tegn."
     },
     "3": {
       "en": "Sort the cards, check the helpful thing to do, and write.",
@@ -22667,7 +22783,8 @@
       "sv": "Kryssa i båda delarna. Skriv hur du kan hjälpa en kompis.",
       "nl": "Maak van “ik kan het niet” een zin die helpt. Lees en kruis aan. Schrijf.",
       "no": "Hva kan hjelpe? Kryss av. Hva hjelper deg? Kryss av og skriv.",
-      "fi": "Mikä voi auttaa? Rastita. Mikä auttaa sinua? Rastita ja kirjoita."
+      "fi": "Mikä voi auttaa? Rastita. Mikä auttaa sinua? Rastita ja kirjoita.",
+      "da": "Hvad kan hjælpe? Sæt kryds. Hvad hjælper dig? Sæt kryds, og skriv."
     }
   },
   "G1-838": {
@@ -22677,7 +22794,8 @@
       "sv": "Lyssna på texten. Är det lek, retas eller mobbning? Kryssa.",
       "nl": "Vindt iedereen het leuk? Kruis aan. Wat doe je? Kruis aan. Teken twee vrienden.",
       "no": "Er alle med på leken? Kryss av. Hvem kan du si fra til? Kryss av.",
-      "fi": "Onko kaikilla hauskaa? Ympyröi. Kenelle voit kertoa? Rastita."
+      "fi": "Onko kaikilla hauskaa? Ympyröi. Kenelle voit kertoa? Rastita.",
+      "da": "Er legen sjov for alle? Sæt ring om. Hvem kan du sige det til? Sæt kryds."
     },
     "2": {
       "en": "Sort the cards. Then check the best answer.",
@@ -22685,7 +22803,8 @@
       "sv": "Läs rutan och kryssa. Vad är bäst att göra? Kryssa.",
       "nl": "Lees. Is het plagen of pesten? Kruis aan. Wat doe je? Kruis aan.",
       "no": "Er det lek, eller må det stoppe? Kryss av. Tegn en voksen du stoler på.",
-      "fi": "Onko se leikkiä vai pitääkö sen loppua? Rastita. Vastaa ja piirrä."
+      "fi": "Onko se leikkiä vai pitääkö sen loppua? Rastita. Vastaa ja piirrä.",
+      "da": "Er det leg, eller skal det stoppe? Sæt ring om. Sæt kryds. Tegn."
     },
     "3": {
       "en": "Sort the cards, check the best answers, and write.",
@@ -22693,7 +22812,8 @@
       "sv": "Kryssa i båda delarna. Skriv hur man kan hjälpa ett barn som blir retat.",
       "nl": "Lees. Plagen of pesten? Hoe weet je dat? Wat doe je? Kruis aan en schrijf.",
       "no": "Er det lek, eller må det stoppe? Kryss av. Hva gjør du? Skriv.",
-      "fi": "Onko se leikkiä vai pitääkö sen loppua? Rastita. Vastaa. Kirjoita."
+      "fi": "Onko se leikkiä vai pitääkö sen loppua? Rastita. Vastaa. Kirjoita.",
+      "da": "Er det leg, eller skal det stoppe? Sæt ring om. Sæt kryds. Skriv."
     }
   },
   "G1-839": {
@@ -23536,17 +23656,20 @@
     "1": {
       "en": "Read the box. Check what each worker does.",
       "nl": "Wie werkt er aan het brood? Schrijf 1, 2, 3, 4. Teken jouw boterham.",
-      "fi": "Mitä tapahtuu ensin? Kirjoita 1, 2, 3 ja 4. Piirrä oma leipäsi."
+      "fi": "Mitä tapahtuu ensin? Kirjoita 1, 2, 3 ja 4. Piirrä oma leipäsi.",
+      "da": "Hvad sker først? Skriv 1, 2, 3 og 4. Tegn din egen rugbrødsmad."
     },
     "2": {
       "en": "Read the box. Number the steps from the farm to your table.",
       "nl": "Schrijf 1 tot en met 5. Wat gebeurt er met het graan? Kruis aan.",
-      "fi": "Kirjoita 1–5. Kuka tekee työn? Yhdistä viivalla."
+      "fi": "Kirjoita 1–5. Kuka tekee työn? Yhdistä viivalla.",
+      "da": "Hvad sker først? Skriv 1 til 5. Hvem gør det? Træk streger."
     },
     "3": {
       "en": "Number the steps. Then circle a good or a service.",
       "nl": "Schrijf 1 tot en met 5. Lees en kruis aan. Bedenk wie er nog meer helpt.",
-      "fi": "Kirjoita 1–5. Lue ja rastita. Kirjoita vastaus."
+      "fi": "Kirjoita 1–5. Lue ja rastita. Kirjoita vastaus.",
+      "da": "Skriv 1 til 5. Læs, og sæt kryds. Skriv et svar."
     }
   },
   "G2-820": {
@@ -25951,7 +26074,8 @@
       "sv": "Vad gör du först? Skriv 1, 2 och 3. Vad är bäst? Kryssa.",
       "nl": "Wat doe je? Schrijf 1, 2, 3. Is dat slim? Kruis aan.",
       "no": "Hva gjør du først? Skriv 1, 2 og 3. Er det lurt? Kryss av.",
-      "fi": "Mitä teet ensin? Kirjoita 1, 2 ja 3. Onko se viisasta? Ympyröi."
+      "fi": "Mitä teet ensin? Kirjoita 1, 2 ja 3. Onko se viisasta? Ympyröi.",
+      "da": "Hvad gør du først? Skriv 1, 2 og 3. Er det klogt? Sæt ring om."
     },
     "2": {
       "en": "Check the best answers. Then act it out with a partner.",
@@ -25959,7 +26083,8 @@
       "sv": "Någon är elak i ett spel. Skriv 1 till 4. Vad är bäst? Kryssa.",
       "nl": "Schrijf 1, 2, 3. Wat doe je? Kruis aan. Teken wie je erbij haalt.",
       "no": "Skriv 1 til 4. Er det lurt? Kryss av. Hva gjør du? Kryss av.",
-      "fi": "Kirjoita 1, 2, 3 ja 4. Onko se viisasta? Ympyröi. Mitä teet? Rastita."
+      "fi": "Kirjoita 1, 2, 3 ja 4. Onko se viisasta? Ympyröi. Mitä teet? Rastita.",
+      "da": "Skriv 1 til 4. Er det klogt? Sæt ring om. Hvad gør du? Sæt kryds."
     },
     "3": {
       "en": "Number the steps and check the answers. Then write what you would say.",
@@ -25967,7 +26092,8 @@
       "sv": "Skriv 1 till 4 och kryssa. Skriv vad du kan säga till en vuxen.",
       "nl": "Wat doe je? Kruis aan. Is het waar? Kruis aan. Schrijf een tip.",
       "no": "Er det lurt? Kryss av. Hva gjør du? Kryss av. Skriv en regel.",
-      "fi": "Onko se viisasta? Ympyröi. Mitä teet? Rastita. Kirjoita sääntö."
+      "fi": "Onko se viisasta? Ympyröi. Mitä teet? Rastita. Kirjoita sääntö.",
+      "da": "Er det klogt? Sæt ring om. Hvad gør du? Sæt kryds. Skriv en regel."
     }
   },
   "G1-897": {
@@ -26933,7 +27059,8 @@
       "sv": "Vad är lika på alla tre? Kryssa. Sortera saker i klassrummet och rita.",
       "nl": "Ruw of glad? Zwaar of licht? Kruis aan. Zoek zelf iets en teken.",
       "no": "Er det mykt eller hardt? Kryss av. Finn ting i klasserommet og tegn.",
-      "fi": "Onko se pehmeä vai kova? Rastita. Etsi luokasta esineitä ja piirrä."
+      "fi": "Onko se pehmeä vai kova? Rastita. Etsi luokasta esineitä ja piirrä.",
+      "da": "Er tingen blød eller hård? Sæt ring om. Find ting i klassen, og tegn."
     },
     "2": {
       "en": "Sort by texture. Then sort by size.",
@@ -26941,7 +27068,8 @@
       "sv": "Vad är lika på alla tre? Kryssa. Sortera saker i klassrummet. Skriv färdigt.",
       "nl": "Ruw of glad? Kruis aan. Zwaar of licht? Denk na en kruis aan.",
       "no": "Er det mykt eller hardt? Er det glatt eller ru? Kryss av.",
-      "fi": "Onko se pehmeä vai kova? Rastita. Onko se sileä vai karhea? Rastita."
+      "fi": "Onko se pehmeä vai kova? Rastita. Onko se sileä vai karhea? Rastita.",
+      "da": "Blød eller hård? Glat eller ru? Sæt ring om."
     },
     "3": {
       "en": "Read the balances. Then find the rule of each sort.",
@@ -26949,7 +27077,8 @@
       "sv": "Vad är lika? Vilken passar inte? Kryssa. Sortera saker på två sätt och skriv.",
       "nl": "Sorteer vijf dingen uit de klas op twee manieren. Schrijf op en vergelijk.",
       "no": "Glatt eller ru? Kryss av. Hva passer ikke? Kryss av. Skriv.",
-      "fi": "Sileä vai karhea? Rastita. Mieti ja rastita. Kirjoita yhdestä esineestä."
+      "fi": "Sileä vai karhea? Rastita. Mieti ja rastita. Kirjoita yhdestä esineestä.",
+      "da": "Glat eller ru? Sæt ring om. Hvad passer ikke? Sæt kryds. Skriv."
     }
   },
   "G1-899": {
@@ -30530,7 +30659,8 @@
       "sv": "När ringer du 112? Vilket är telefonnumret? Kryssa. Fyll i kortet hemma.",
       "nl": "Bel je 112? Kruis aan. Schrijf je naam en het nummer van thuis op.",
       "no": "Hvem hjelper? Trekk strek. Ringe med en gang? Kryss av.",
-      "fi": "Kuka tulee auttamaan? Yhdistä viivalla. Soitanko 112? Ympyröi."
+      "fi": "Kuka tulee auttamaan? Yhdistä viivalla. Soitanko 112? Ympyröi.",
+      "da": "Hvem kommer og hjælper? Træk streger. Ringer jeg 1-1-2? Sæt ring om."
     },
     "2": {
       "en": "Circle whom it is okay to give the number to. Fill in your card with a grown-up.",
@@ -30538,7 +30668,8 @@
       "sv": "När ringer du 112? Vem får veta numret? Kryssa. Fyll i kortet hemma.",
       "nl": "Bel je 112? Kruis aan. Wat zeg je aan de telefoon? Vul je kaart in.",
       "no": "Hvem ringer vi? Kryss av. Ringe eller spørre en voksen? Kryss av.",
-      "fi": "Soitanko 112? Ympyröi. Mitä sanot puhelimessa? Rastita. Täytä kortti."
+      "fi": "Soitanko 112? Ympyröi. Mitä sanot puhelimessa? Rastita. Täytä kortti.",
+      "da": "Ringer jeg 1-1-2? Sæt ring om. Hvad siger du? Sæt kryds. Udfyld kortet."
     },
     "3": {
       "en": "Sort the cards, check the right answer, and fill in your card with a grown-up.",
@@ -30546,7 +30677,8 @@
       "sv": "När ringer du 112? Vad är rätt? Kryssa. Fyll i kortet hemma.",
       "nl": "Wat zeg je aan de telefoon? Schrijf 1 tot en met 4. Vul je kaart in.",
       "no": "Skriv nummeret. Ringe eller spørre en voksen? Kryss av. Hva sier du? Skriv.",
-      "fi": "Kirjoita 1, 2, 3 ja 4. Täytä hätäkortti aikuisen kanssa."
+      "fi": "Kirjoita 1, 2, 3 ja 4. Täytä hätäkortti aikuisen kanssa.",
+      "da": "Skriv 1, 2, 3 og 4. Udfyld nødkortet sammen med en voksen. Skriv."
     }
   },
   "G1-951": {
@@ -30583,7 +30715,8 @@
       "fr": "Lis la phrase à côté de chaque oiseau. Part-il ou reste-t-il ?",
       "nl": "Blijft de vogel hier of gaat hij weg? Kruis aan. Teken de vogels op reis.",
       "no": "Flyr fuglen sørover, eller blir den her? Kryss av. Tegn en fugl.",
-      "fi": "Lentääkö lintu etelään vai jääkö se tänne? Rastita. Piirrä lintu."
+      "fi": "Lentääkö lintu etelään vai jääkö se tänne? Rastita. Piirrä lintu.",
+      "da": "Flyver fuglen væk, eller bliver den her? Sæt kryds. Tegn en fugl."
     },
     "2": {
       "en": "Does the bird fly away in autumn or stay here? Check.",
@@ -30592,7 +30725,8 @@
       "fr": "Trie les oiseaux. Puis complète le texte sur la migration.",
       "nl": "Trekvogel of standvogel? Kruis aan. Is het waar? Kruis aan.",
       "no": "Flyr fuglen sørover, eller blir den her? Kryss av. Hvorfor? Kryss av.",
-      "fi": "Lentääkö lintu etelään vai jääkö se tänne? Rastita. Miksi? Rastita."
+      "fi": "Lentääkö lintu etelään vai jääkö se tänne? Rastita. Miksi? Rastita.",
+      "da": "Flyver fuglen væk, eller bliver den her? Sæt kryds. Hvorfor? Sæt kryds."
     },
     "3": {
       "en": "Does the bird fly away in autumn or stay here? Check. Then write why the swallow cannot stay.",
@@ -30601,7 +30735,8 @@
       "fr": "Lis le voyage de l’hirondelle, réponds et explique.",
       "nl": "Trekvogel of standvogel? Kruis aan. Zet de reis op volgorde en schrijf.",
       "no": "Skriv navnet på fuglen. Hvorfor? Kryss av. Skriv om en fugl.",
-      "fi": "Kirjoita linnun nimi. Mikä on oikein? Rastita. Kirjoita linnusta."
+      "fi": "Kirjoita linnun nimi. Mikä on oikein? Rastita. Kirjoita linnusta.",
+      "da": "Skriv fuglens navn. Hvad er rigtigt? Sæt kryds. Skriv om en fugl."
     }
   },
   "G1-953": {
@@ -30612,7 +30747,8 @@
       "fr": "Écris la lettre de chaque partie du corps. Écoute et coche.",
       "nl": "Schrijf de letter bij elk deel van het lijf. Is dat fijn of niet? Kruis aan.",
       "no": "Er det under badetøyet? Kryss av. Er det greit? Kryss av.",
-      "fi": "Onko se uimapuvun tai uimahousujen alla? Ympyröi. Onko se oikein? Ympyröi."
+      "fi": "Onko se uimapuvun tai uimahousujen alla? Ympyröi. Onko se oikein? Ympyröi.",
+      "da": "Er det dækket af badetøjet? Sæt ring om. Er det okay? Sæt ring om."
     },
     "2": {
       "en": "Write the right number by each body part. Check whether the sentences are true.",
@@ -30621,7 +30757,8 @@
       "fr": "Écris la lettre. Partie intime ou non ? Coche.",
       "nl": "Schrijf de letter. Welke delen zijn privé? Kruis aan. Wat is goed?",
       "no": "Er det under badetøyet? Kryss av. Hva kan du si? Kryss av.",
-      "fi": "Onko se uimapuvun tai uimahousujen alla? Ympyröi. Mitä voit sanoa? Rastita."
+      "fi": "Onko se uimapuvun tai uimahousujen alla? Ympyröi. Mitä voit sanoa? Rastita.",
+      "da": "Hvilke to ord hører sammen? Træk streger. Hvad gør du? Sæt kryds."
     },
     "3": {
       "en": "Write the right number by each word. Check true or false. Then write who may help you wash.",
@@ -30630,7 +30767,8 @@
       "fr": "Partie intime ou non ? Coche. Lis et coche. Écris.",
       "nl": "Welke delen zijn privé? Kruis aan. Is het waar? Kruis aan. Schrijf.",
       "no": "Er det greit? Kryss av. Hva kan du si? Kryss av. Skriv navnet på en voksen.",
-      "fi": "Onko se oikein? Ympyröi. Mitä voit tehdä? Rastita. Kirjoita aikuisen nimi."
+      "fi": "Onko se oikein? Ympyröi. Mitä voit tehdä? Rastita. Kirjoita aikuisen nimi.",
+      "da": "Er det okay? Sæt ring om. Hvad gør du? Sæt kryds. Skriv navne på to voksne."
     }
   },
   "G1-954": {
@@ -30639,21 +30777,24 @@
       "de": "Was packst du in deine Brotdose? Kreuze an.",
       "fr": "Dans quelle famille est l’aliment ? Coche. Dessine ton goûter.",
       "no": "Er det grovt, pålegg eller frukt og grønt? Kryss av. Tegn matpakka di.",
-      "fi": "Mihin ryhmään ruoka kuuluu? Rastita. Piirrä oma välipalasi."
+      "fi": "Mihin ryhmään ruoka kuuluu? Rastita. Piirrä oma välipalasi.",
+      "da": "Groft, pålæg eller grønt? Sæt kryds. Tegn din madpakke."
     },
     "2": {
       "en": "Check which part of the food circle each food belongs to. Then check the sweet.",
       "de": "Kreuze an, in welches Feld vom Ernährungskreis es gehört. Kreuze dann die Süßigkeit an.",
       "fr": "Dans quelle famille est l’aliment ? Coche. Que manque-t-il ? Coche.",
       "no": "Er det grovt, pålegg eller frukt og grønt? Kryss av. Hva mangler? Kryss av.",
-      "fi": "Mihin ryhmään ruoka kuuluu? Rastita. Mitä puuttuu? Rastita."
+      "fi": "Mihin ryhmään ruoka kuuluu? Rastita. Mitä puuttuu? Rastita.",
+      "da": "Groft, pålæg eller grønt? Sæt kryds. Hvad mangler der? Sæt kryds."
     },
     "3": {
       "en": "Pack your snack box: check where each food belongs. Then write why it is good.",
       "de": "Pack deine Brotdose: Kreuze an, in welches Feld es gehört oder ob es nicht in die Brotdose kommt. Schreibe dann, warum sie gut ist.",
       "fr": "Complète les goûters. Lis et coche. Écris ton goûter.",
       "no": "Hva mangler i matpakka? Kryss av. Tegn og skriv din egen matpakke.",
-      "fi": "Mitä puuttuu välipalasta? Rastita. Piirrä ja kirjoita oma välipalasi."
+      "fi": "Mitä puuttuu välipalasta? Rastita. Piirrä ja kirjoita oma välipalasi.",
+      "da": "Hvad mangler der? Sæt kryds. Tegn en madpakke. Skriv, hvad der er i."
     }
   },
   "G1-955": {
@@ -30664,7 +30805,8 @@
       "fr": "Comment sème-t-on ? Écris 1, 2, 3, 4. De quoi as-tu besoin ? Coche.",
       "nl": "Hoe zaai je? Schrijf 1, 2, 3, 4. Wat heb je nodig? Kruis drie dingen aan.",
       "no": "Hva gjør vi først? Skriv 1, 2 og 3. Tegn det du sådde.",
-      "fi": "Mitä tapahtuu ensin? Kirjoita 1, 2 ja 3. Piirrä."
+      "fi": "Mitä tapahtuu ensin? Kirjoita 1, 2 ja 3. Piirrä.",
+      "da": "Hvad gør vi først? Skriv 1, 2 og 3. Tegn det, du såede."
     },
     "2": {
       "en": "Match each garden tool to its name. Number the steps from sowing to harvest.",
@@ -30673,7 +30815,8 @@
       "fr": "Écris 1 à 5. Relie chaque outil à son travail.",
       "nl": "Hoe zaai je? Schrijf 1 tot en met 5. Waarvoor is het? Trek een lijn.",
       "no": "Hva gjør vi først? Skriv 1 til 4. Hva bruker vi tingen til? Trekk strek.",
-      "fi": "Kirjoita 1, 2, 3 ja 4. Mihin välinettä käytetään? Yhdistä viivalla."
+      "fi": "Kirjoita 1, 2, 3 ja 4. Mihin välinettä käytetään? Yhdistä viivalla.",
+      "da": "Skriv 1, 2, 3 og 4. Hvad bruger vi redskabet til? Træk streger."
     },
     "3": {
       "en": "Match each garden tool to its name. Number the steps of sowing. Write a rule for the rake.",
@@ -30682,7 +30825,8 @@
       "fr": "Écris 1 à 5. Complète le nom des outils. Écris ce que tu fais chaque jour.",
       "nl": "Schrijf 1 tot en met 5. Schrijf de naam van het gereedschap. Schrijf zelf.",
       "no": "Skriv 1 til 4. Skriv hva tingen heter. Fortell hvordan du sår.",
-      "fi": "Kirjoita 1–5. Kirjoita välineen nimi. Kerro omin sanoin."
+      "fi": "Kirjoita 1–5. Kirjoita välineen nimi. Kerro omin sanoin.",
+      "da": "Skriv 1 til 5. Hvad hedder redskabet? Skriv. Fortæl, hvordan man sår."
     }
   },
   "G1-956": {
@@ -30707,7 +30851,8 @@
       "fr": "Relie chaque oiseau à sa description.",
       "nl": "Hoeveel zie je er? Schrijf op. Luister en trek een lijn naar de vogel.",
       "no": "Tell fuglene på bildet. Skriv tallet. Er det mat for fugler? Kryss av.",
-      "fi": "Laske linnut kuvasta ja kirjoita luku. Mitä linnut syövät? Rastita."
+      "fi": "Laske linnut kuvasta ja kirjoita luku. Mitä linnut syövät? Rastita.",
+      "da": "Tæl fuglene, og skriv tallet. Hvad giver vi dem? Sæt kryds."
     },
     "2": {
       "en": "Use the bird key. Check which bird it is. Count the birds at the feeder.",
@@ -30716,7 +30861,8 @@
       "fr": "Reconnais les oiseaux. Puis lis le comptage de la classe.",
       "nl": "Lees en trek een lijn. Tel de vogels. Tel ook buiten, tien minuten lang.",
       "no": "Tell fuglene. Skriv tallet. Hvem er det? Les og kryss av.",
-      "fi": "Laske linnut ja kirjoita luku. Mikä lintu se on? Lue ja rastita."
+      "fi": "Laske linnut ja kirjoita luku. Mikä lintu se on? Lue ja rastita.",
+      "da": "Tæl fuglene, og skriv tallet. Hvilken fugl er det? Sæt kryds."
     },
     "3": {
       "en": "Check which bird it is. Count the birds at the feeder. Write which bird came most often.",
@@ -30725,7 +30871,8 @@
       "fr": "Fais le graphique du comptage et prépare le vôtre.",
       "nl": "Hoe heet de vogel? Schrijf op. Lees de telling en kruis aan. Tel zelf buiten.",
       "no": "Skriv navnet på fuglen. Er det sant? Kryss av. Skriv det du ser.",
-      "fi": "Kirjoita linnun nimi. Kirjoita O (oikein) tai V (väärin). Kirjoita havaintosi."
+      "fi": "Kirjoita linnun nimi. Kirjoita O (oikein) tai V (väärin). Kirjoita havaintosi.",
+      "da": "Skriv fuglens navn. Rigtigt eller forkert? Sæt ring om. Skriv, hvad I så."
     }
   },
   "G1-958": {
@@ -30764,7 +30911,8 @@
       "sv": "Vad gör man där? Dra streck. Rita en plats som finns på din ort.",
       "fr": "Que fait-on dans ce lieu ? Relie. Vrai ou faux ? Coche.",
       "nl": "Waar ga je naartoe? Trek een lijn. Teken een plek in jouw buurt.",
-      "no": "Hva gjør vi der? Trekk strek. Tegn et sted du kjenner."
+      "no": "Hva gjør vi der? Trekk strek. Tegn et sted du kjenner.",
+      "da": "Hvad gør man der? Træk streger. Tegn et sted, du kender."
     },
     "2": {
       "en": "Match all ten places to what people do there.",
@@ -30772,7 +30920,8 @@
       "sv": "Läs skyltarna. Vad gör man där? Dra streck.",
       "fr": "Que fait-on dans ce lieu ? Relie. Où vas-tu ? Coche.",
       "nl": "Waar ga je naartoe? Trek een lijn. Lees en kruis aan.",
-      "no": "Hva gjør vi der? Trekk strek. Hvor skal de? Kryss av."
+      "no": "Hva gjør vi der? Trekk strek. Hvor skal de? Kryss av.",
+      "da": "Hvad gør man der? Træk streger. Hvor skal de hen? Sæt kryds."
     },
     "3": {
       "en": "Match each place to what people do there. Check what your town has and draw your favorite place.",
@@ -30780,7 +30929,8 @@
       "sv": "Vad gör man där? Dra streck. Skriv om den plats du tycker bäst om.",
       "fr": "Où vas-tu ? Coche. Écris le nom du lieu. Dessine un lieu de ta commune.",
       "nl": "Lees de kaart en kruis aan. Waar moet je zijn? Schrijf over jouw buurt.",
-      "no": "Hvor skal de? Kryss av. Skriv navnet på stedet. Skriv om et sted."
+      "no": "Hvor skal de? Kryss av. Skriv navnet på stedet. Skriv om et sted.",
+      "da": "Hvor skal de hen? Sæt kryds. Hvad hedder stedet? Skriv. Skriv en sætning."
     }
   },
   "G2-910": {
@@ -30790,7 +30940,8 @@
       "sv": "Lyssna på texten om familjerna. Vem gör det? Kryssa.",
       "nl": "Luister. Wat doen ze met oud en nieuw? Kruis aan. Teken jouw oud en nieuw.",
       "no": "Yusuf feirer id, og Emma feirer jul. Hvem hører det til? Kryss av. Tegn.",
-      "fi": "Kuka tekee niin kertomuksessa? Rastita. Piirrä omasta juhlastasi."
+      "fi": "Kuka tekee niin kertomuksessa? Rastita. Piirrä omasta juhlastasi.",
+      "da": "Hvem gør det i fortællingen? Sæt ring om. Tegn mad til en fest."
     },
     "2": {
       "en": "Circle who does each thing. Then check the best answers.",
@@ -30798,7 +30949,8 @@
       "sv": "Lyssna på texten. Vem gör det? Kryssa och svara på frågan.",
       "nl": "Lees over Sem en Meryem. Wie doet wat? Kruis aan. Is het veilig?",
       "no": "Yusuf, Emma eller begge? Kryss av. Hva er likt? Tegn.",
-      "fi": "Kuka tekee niin kertomuksessa, toinen vai molemmat? Rastita. Piirrä."
+      "fi": "Kuka tekee niin kertomuksessa, toinen vai molemmat? Rastita. Piirrä.",
+      "da": "Hvem gør det, en af dem eller begge? Sæt kryds. Tegn det, der er ens."
     },
     "3": {
       "en": "Read about two families. Check the best answer. Then compare your family in the circles.",
@@ -30806,7 +30958,8 @@
       "sv": "Lyssna på texten och kryssa. Skriv vad som är lika och vad som är olika.",
       "nl": "Lees over Sem en Meryem. Kruis aan. Wat is hetzelfde? Schrijf over thuis.",
       "no": "Yusuf, Emma eller begge? Kryss av. Hva er likt? Skriv.",
-      "fi": "Lue. Kirjoita O (oikein) tai V (väärin). Kirjoita juhlista."
+      "fi": "Lue. Kirjoita O (oikein) tai V (väärin). Kirjoita juhlista.",
+      "da": "Læs. Rigtigt eller forkert? Sæt ring om. Skriv om festerne."
     }
   },
   "G2-911": {
@@ -32847,21 +33000,24 @@
       "de": "Hör zu. Kreuze den Ort an, von dem erzählt wird.",
       "nl": "Luister. Welk gebouw is het? Omcirkel het.",
       "no": "Lytt. Hvilken bygning er det? Sett ring rundt den.",
-      "fi": "Kuuntele. Mikä rakennus se on? Ympyröi se."
+      "fi": "Kuuntele. Mikä rakennus se on? Ympyröi se.",
+      "da": "Hvilken bygning er det? Træk streger. Tegn et sted, hvor man mødes."
     },
     "2": {
       "en": "Listen. Tick the place the sign belongs to.",
       "de": "Hör zu. Kreuze an, zu welchem Ort das Zeichen gehört.",
       "nl": "Welk teken zie je op het gebouw? Trek een lijn.",
       "no": "Hvilket tegn ser du på bygningen? Tegn en strek.",
-      "fi": "Kuuntele. Mikä kuuluu mihinkin rakennukseen? Vedä viiva oikeaan kuvaan."
+      "fi": "Kuuntele. Mikä kuuluu mihinkin rakennukseen? Vedä viiva oikeaan kuvaan.",
+      "da": "Hvem mødes her? Træk streger. Hvilken bygning er det? Sæt kryds."
     },
     "3": {
       "en": "Listen. Tick the place for three signs and draw what people do there.",
       "de": "Hör zu. Kreuze bei drei Zeichen den Ort an und male, was Menschen dort machen.",
       "nl": "Hoe doe je op zo’n plek? Kleur een duim. Teken een mooi gebouw.",
       "no": "Hvordan er vi på besøk? Sett ring rundt tommelen. Tegn en fin bygning.",
-      "fi": "Miten olemme vieraina? Ympyröi peukalo. Piirrä kaunis rakennus."
+      "fi": "Miten olemme vieraina? Ympyröi peukalo. Piirrä kaunis rakennus.",
+      "da": "Rigtigt eller forkert? Sæt ring om. Skriv navnet på bygningen. Skriv."
     }
   },
   "K-781": {
@@ -35331,7 +35487,8 @@
       "fr": "Compte les jours de chaque temps. Écris les nombres. Lis et coche.",
       "nl": "Bij welk seizoen hoort het weer? Trek een lijn. Lees de thermometer. Kruis aan.",
       "no": "Hvilket vær passer til årstida? Trekk strek. Tegn været i dag.",
-      "fi": "Mikä sopii vuodenaikaan? Yhdistä viivalla. Piirrä tämän päivän sää."
+      "fi": "Mikä sopii vuodenaikaan? Yhdistä viivalla. Piirrä tämän päivän sää.",
+      "da": "Hvad passer til årstiden? Træk streger. Tegn vejret i dag."
     },
     "2": {
       "en": "Count in the weather calendar and tick. Which thermometer fits?",
@@ -35339,7 +35496,8 @@
       "fr": "Compte les jours du mois. Écris les nombres. Compare et coche.",
       "nl": "Lees de tabel van het weer en kruis aan. Welk seizoen is het? Kruis aan.",
       "no": "Hvilket vær passer? Trekk strek. Les av gradene og kryss av.",
-      "fi": "Mikä sopii vuodenaikaan? Yhdistä viivalla. Lue lämpötilat ja rastita."
+      "fi": "Mikä sopii vuodenaikaan? Yhdistä viivalla. Lue lämpötilat ja rastita.",
+      "da": "Hvad passer til årstiden? Træk streger. Læs graderne, og sæt kryds."
     },
     "3": {
       "en": "Read the weather calendar, tick and compare two seasons. Draw the weather of your favourite season.",
@@ -35347,7 +35505,8 @@
       "fr": "Compte les jours de deux mois. Compare, coche et explique.",
       "nl": "Lees de tabel. Reken uit en kruis aan. Schrijf over het weer van vandaag.",
       "no": "Les av gradene og kryss av. Skriv om været der du bor.",
-      "fi": "Lue lämpötilat ja rastita. Kirjoita säästä."
+      "fi": "Lue lämpötilat ja rastita. Kirjoita säästä.",
+      "da": "Læs graderne, og sæt kryds. Skriv om vejret."
     }
   },
   "G2-412": {
@@ -37154,70 +37313,82 @@
       "en": "Draw your spot exactly as it looks. Tick what you find. Come back in the next season.",
       "sv": "Rita marken precis som den ser ut. Kryssa vad ni hittar.",
       "fr": "Lis le carnet de la classe. Fais une croix pour chaque espèce vue.",
-      "fi": "Piirrä ruutu juuri sellaisena kuin se on. Rastita, mitä löydät."
+      "fi": "Piirrä ruutu juuri sellaisena kuin se on. Rastita, mitä löydät.",
+      "da": "Tegn pletten, præcis som den er. Sæt kryds ved det, du finder."
     },
     "2": {
       "en": "Fill in the record, draw your spot and tick what you find. Finish the sentence.",
       "sv": "Fyll i och rita marken. Kryssa vad ni hittar. Skriv färdigt.",
       "fr": "Fais une croix pour chaque espèce vue. Puis réponds aux questions.",
-      "fi": "Täytä päivä, piirrä ruutu ja rastita. Kirjoita virke loppuun."
+      "fi": "Täytä päivä, piirrä ruutu ja rastita. Kirjoita virke loppuun.",
+      "da": "Skriv datoen. Tegn pletten. Sæt kryds. Skriv sætningen færdig."
     },
     "3": {
       "en": "Fill in the record and draw. Tick what you find. Write about what changes in your spot.",
       "sv": "Fyll i, rita och kryssa. Skriv om det som ändras i rutan.",
       "fr": "Explique ce qui change dans le relevé et prépare le suivant.",
-      "fi": "Täytä päivä ja lämpötila, piirrä ja rastita. Kirjoita muutoksesta."
+      "fi": "Täytä päivä ja lämpötila, piirrä ja rastita. Kirjoita muutoksesta.",
+      "da": "Skriv dato og grader. Tegn, og sæt kryds. Skriv om det, der er nyt."
     }
   },
   "G1-012": {
     "1": {
       "en": "How does it become a new can? Write 1, 2 and 3. What has a deposit? Tick three things.",
       "sv": "Hur blir burken en ny burk? Skriv 1, 2 och 3. Vad har pant? Kryssa tre saker.",
-      "fi": "Mitä tapahtuu ensin? Kirjoita 1, 2 ja 3. Mistä saa pantin? Rastita kolme."
+      "fi": "Mitä tapahtuu ensin? Kirjoita 1, 2 ja 3. Mistä saa pantin? Rastita kolme.",
+      "da": "Hvad sker først? Skriv 1, 2 og 3. Hvad er der pant på? Sæt kryds."
     },
     "2": {
       "en": "Write 1 to 5. What has a deposit? Tick. Work out the deposit.",
       "sv": "Skriv 1 till 5. Vad har pant? Kryssa. Räkna hur mycket pant du får.",
-      "fi": "Kirjoita 1–5. Mistä saa pantin? Rastita kolme. Laske pantit."
+      "fi": "Kirjoita 1–5. Mistä saa pantin? Rastita kolme. Laske pantit.",
+      "da": "Skriv 1 til 5. Hvad er der pant på? Sæt kryds. Regn ud."
     },
     "3": {
       "en": "Write 1 to 5. Work out the deposit. Write why it is good to return bottles.",
       "sv": "Skriv 1 till 5. Räkna panten. Skriv varför det är bra att panta.",
-      "fi": "Laske pantit. Kirjoita O (oikein) tai V (väärin). Kirjoita vastaukset."
+      "fi": "Laske pantit. Kirjoita O (oikein) tai V (väärin). Kirjoita vastaukset.",
+      "da": "Regn panten ud. Rigtigt eller forkert? Sæt ring om. Skriv."
     }
   },
   "G1-013": {
     "1": {
       "en": "Which part makes it open? Draw lines. Tick the right answers.",
       "sv": "Vilken del gör att den går att öppna? Dra streck. Kryssa sedan.",
-      "fi": "Mikä osa siihen kuuluu? Yhdistä viivalla. Miten avaat sen? Rastita."
+      "fi": "Mikä osa siihen kuuluu? Yhdistä viivalla. Miten avaat sen? Rastita.",
+      "da": "Hvilken del hører til? Træk streger. Hvordan åbner du? Sæt kryds."
     },
     "2": {
       "en": "Which part makes it open? Draw lines. Read and tick.",
       "sv": "Vilken del gör att den går att öppna? Dra streck. Läs och kryssa.",
-      "fi": "Mikä osa siihen kuuluu? Yhdistä viivalla. Mitä tapahtuu? Rastita."
+      "fi": "Mikä osa siihen kuuluu? Yhdistä viivalla. Mitä tapahtuu? Rastita.",
+      "da": "Hvilken del hører til? Træk streger. Hvad kan der ske? Sæt kryds."
     },
     "3": {
       "en": "Draw lines. Draw a lunch box that is easy to open with cold hands.",
       "sv": "Dra streck. Rita en matlåda som är lätt att öppna med kalla händer.",
-      "fi": "Mikä osa se on? Kirjoita. Miten se toimii? Rastita. Piirrä."
+      "fi": "Mikä osa se on? Kirjoita. Miten se toimii? Rastita. Piirrä.",
+      "da": "Hvad hedder delen? Skriv. Hvordan virker den? Sæt kryds. Tegn."
     }
   },
   "G1-014": {
     "1": {
       "en": "Which is the young one? Draw lines. Listen to the riddle and tick.",
       "sv": "Vilken unge hör till mamman? Dra streck. Lyssna på gåtan och kryssa.",
-      "fi": "Kuka on kenenkin poikanen? Yhdistä viivalla. Kuka minä olen? Rastita."
+      "fi": "Kuka on kenenkin poikanen? Yhdistä viivalla. Kuka minä olen? Rastita.",
+      "da": "Hvilken unge hører til dyret? Træk streger. Hør gåden, og sæt kryds."
     },
     "2": {
       "en": "What is the young one called? Write the word. Read the riddle and tick.",
       "sv": "Vad heter ungen? Skriv ordet. Läs gåtan och kryssa.",
-      "fi": "Kuka eläinperheestä puuttuu? Kirjoita. Kuka minä olen? Rastita."
+      "fi": "Kuka eläinperheestä puuttuu? Kirjoita. Kuka minä olen? Rastita.",
+      "da": "Skriv det navn, der mangler. Læs gåden, og sæt kryds."
     },
     "3": {
       "en": "Write the missing word. Read the riddle and tick. Write a riddle of your own.",
       "sv": "Skriv ordet som fattas. Läs gåtan och kryssa. Skriv en egen gåta.",
-      "fi": "Kirjoita puuttuva sana. Kuka minä olen? Rastita. Kirjoita oma arvoitus."
+      "fi": "Kirjoita puuttuva sana. Kuka minä olen? Rastita. Kirjoita oma arvoitus.",
+      "da": "Skriv det navn, der mangler. Læs gåden, og sæt kryds. Skriv en gåde."
     }
   },
   "G1-015": {
@@ -37315,36 +37486,42 @@
       "en": "Who can do it? Tick. What does a good friend say? Tick.",
       "sv": "Vem får göra det? Kryssa. Vad säger en bra kompis? Kryssa.",
       "fr": "À qui sont ces jouets ? Lis, coche et choisis.",
-      "fi": "Mitä kuvassa tapahtuu? Yhdistä viivalla. Piirrä, mitä haluat oppia."
+      "fi": "Mitä kuvassa tapahtuu? Yhdistä viivalla. Piirrä, mitä haluat oppia.",
+      "da": "Hvad sker der på billedet? Træk streger. Tegn det, du gerne vil lære."
     },
     "2": {
       "en": "Who can do it? Tick. What does a good friend say? Read and tick.",
       "sv": "Vem får göra det? Kryssa. Läs vad en bra kompis säger och kryssa.",
       "fr": "Stéréotype ou non ? Trie et donne un exemple contraire.",
-      "fi": "Mitä kuvassa tapahtuu? Yhdistä viivalla. Kirjoita O (oikein) tai V (väärin)."
+      "fi": "Mitä kuvassa tapahtuu? Yhdistä viivalla. Kirjoita O (oikein) tai V (väärin).",
+      "da": "Hvad sker der? Træk streger. Rigtigt eller forkert? Sæt ring om."
     },
     "3": {
       "en": "Who can do it? Tick. Write an unfair sentence again so that it becomes fair.",
       "sv": "Vem får göra det? Kryssa. Skriv om meningen så att den blir rättvis.",
       "fr": "Regarde la page du catalogue et corrige-la.",
-      "fi": "Kirjoita O (oikein) tai V (väärin). Rastita. Kirjoita, mitä haluat oppia."
+      "fi": "Kirjoita O (oikein) tai V (väärin). Rastita. Kirjoita, mitä haluat oppia.",
+      "da": "Rigtigt eller forkert? Sæt ring om. Sæt kryds. Skriv, hvad du vil lære."
     }
   },
   "G1-022": {
     "1": {
       "en": "Look at the kitchen and write the letter. What do we use today? Draw lines.",
       "sv": "Leta i köket. Skriv rätt bokstav. Vad använder vi i dag? Dra streck.",
-      "fi": "Etsi esine tuvasta ja kirjoita kirjain. Mitä käytämme nyt? Yhdistä."
+      "fi": "Etsi esine tuvasta ja kirjoita kirjain. Mitä käytämme nyt? Yhdistä.",
+      "da": "Find tingen på billedet. Skriv bogstavet. Hvad bruger vi nu? Træk streger."
     },
     "2": {
       "en": "What do we use today? Draw lines from the old things.",
       "sv": "Titta på köket. Vad använder vi i dag? Dra streck.",
-      "fi": "Etsi kuusi esinettä. Kirjoita kirjain. Mitä käytämme nyt? Yhdistä viivalla."
+      "fi": "Etsi kuusi esinettä. Kirjoita kirjain. Mitä käytämme nyt? Yhdistä viivalla.",
+      "da": "Find seks ting. Skriv bogstavet. Hvad bruger vi nu? Træk streger."
     },
     "3": {
       "en": "Write the letter. What could children help with? Tick. What would have been hardest?",
       "sv": "Leta i köket och skriv bokstaven. Vad kunde barnen hjälpa till med? Kryssa.",
-      "fi": "Kirjoita kirjain. Mihin sitä käytettiin? Kirjoita. Vastaa."
+      "fi": "Kirjoita kirjain. Mihin sitä käytettiin? Kirjoita. Vastaa.",
+      "da": "Skriv bogstavet. Hvad brugte man det til? Skriv. Hvad ville du prøve?"
     }
   },
   "G1-023": {
@@ -37369,19 +37546,22 @@
       "en": "Listen. Write 1, 2 and 3. The story or a custom? Tick.",
       "sv": "Lyssna på texten. Skriv 1, 2 och 3. Berättelsen eller en sed? Kryssa.",
       "no": "Hør fortellingen. Skriv 1 til 4. Høytid eller ferie? Kryss av.",
-      "fi": "Mikä sana sopii kuvaan? Yhdistä viivalla. Väritä pääsiäismuna."
+      "fi": "Mikä sana sopii kuvaan? Yhdistä viivalla. Väritä pääsiäismuna.",
+      "da": "Hvilket ord passer til billedet? Træk streger. Farv påskeægget."
     },
     "2": {
       "en": "Listen. Write 1 to 4. The story or a custom in Sweden? Tick.",
       "sv": "Lyssna på texten. Skriv 1 till 4. Berättelsen eller en sed? Kryssa.",
       "no": "Hvilken dag er det? Trekk strek. Høytid eller ferie? Kryss av.",
-      "fi": "Mitä kertomuksessa tapahtuu ensin? Kirjoita 1–4. Kertomus vai tapa? Rastita."
+      "fi": "Mitä kertomuksessa tapahtuu ensin? Kirjoita 1–4. Kertomus vai tapa? Rastita.",
+      "da": "Hvad sker først? Skriv 1 til 4. Fortælling eller skik? Sæt ring om."
     },
     "3": {
       "en": "Listen. Write 1 to 4 and tick. How did the friends feel? Write.",
       "sv": "Lyssna på texten. Skriv 1 till 4 och kryssa. Skriv hur vännerna kände sig.",
       "no": "Les om påsken. Kryss av. Skriv hvorfor kristne feirer.",
-      "fi": "Kertomus vai tapa? Rastita. Lue kysymykset ja rastita vastaukset."
+      "fi": "Kertomus vai tapa? Rastita. Lue kysymykset ja rastita vastaukset.",
+      "da": "Fortælling eller skik? Sæt ring om. Læs spørgsmålene, og sæt kryds."
     }
   },
   "G1-025": {
@@ -41610,17 +41790,20 @@
     "1": {
       "en": "Find the joints on your body. Write the right letter. Is it true? Tick.",
       "fr": "Cherche les articulations sur ton corps. Écris la bonne lettre. Vrai ou faux ? Coche.",
-      "fi": "Etsi nivelet. Kirjoita kirjain. Kirjoita O (oikein) tai V (väärin)."
+      "fi": "Etsi nivelet. Kirjoita kirjain. Kirjoita O (oikein) tai V (väärin).",
+      "da": "Find leddene. Skriv bogstavet. Rigtigt eller forkert? Sæt ring om."
     },
     "2": {
       "en": "Write the letter of each joint. Then draw a line from each bone to what it does.",
       "fr": "Écris la lettre de chaque articulation. Puis relie chaque os à son rôle.",
-      "fi": "Kirjoita nivelen kirjain. Mitä luu tekee? Yhdistä viivalla."
+      "fi": "Kirjoita nivelen kirjain. Mitä luu tekee? Yhdistä viivalla.",
+      "da": "Skriv bogstavet for hvert led. Hvad gør knoglen? Træk streger."
     },
     "3": {
       "en": "Write the names of the joints. Does the bone protect or hold up? Tick.",
       "fr": "Écris le nom des articulations. Protéger ou soutenir ? Coche.",
-      "fi": "Kirjoita nivelen nimi. Suojaako luu vai tukeeko se? Rastita."
+      "fi": "Kirjoita nivelen nimi. Suojaako luu vai tukeeko se? Rastita.",
+      "da": "Skriv leddets navn. Beskytter eller bærer knoglen? Sæt ring om."
     }
   },
   "G1-066": {
@@ -41641,31 +41824,37 @@
     "1": {
       "en": "What does the body do? Tick. Colour the eight parts of your day.",
       "fr": "Que fait le corps ? Coche. Colorie les huit moments de ta journée.",
-      "fi": "Mitä keho tekee? Rastita. Väritä päivän kahdeksan hetkeä."
+      "fi": "Mitä keho tekee? Rastita. Väritä päivän kahdeksan hetkeä.",
+      "da": "Hvad gør kroppen? Sæt kryds. Farv dagens otte dele."
     },
     "2": {
       "en": "Colour your day hour by hour. Tick the right answers.",
       "fr": "Colorie ta journée, heure par heure. Vrai ou faux ? Coche.",
-      "fi": "Väritä koulupäiväsi tunti kerrallaan. Kirjoita O (oikein) tai V (väärin)."
+      "fi": "Väritä koulupäiväsi tunti kerrallaan. Kirjoita O (oikein) tai V (väärin).",
+      "da": "Se på et barns dag. Sæt kryds. Farv din egen skoledag."
     },
     "3": {
       "en": "Colour a school day and a Sunday. Count the hours of sleep. Compare.",
       "fr": "Colorie un jour d’école et un dimanche. Compte tes heures de sommeil. Coche.",
-      "fi": "Kirjoita tunnit. Väritä lauantai. Kirjoita O (oikein) tai V (väärin)."
+      "fi": "Kirjoita tunnit. Väritä lauantai. Kirjoita O (oikein) tai V (väärin).",
+      "da": "Farv to dage. Tæl søvnens timer. Rigtigt eller forkert? Sæt ring om. Skriv."
     }
   },
   "G1-068": {
     "1": {
       "en": "Which drawing shows what we really see? Tick. Finish the drawing.",
-      "fr": "Quel dessin montre ce qu’on voit ? Coche. Vrai ou faux ? Coche. Termine le dessin."
+      "fr": "Quel dessin montre ce qu’on voit ? Coche. Vrai ou faux ? Coche. Termine le dessin.",
+      "da": "Hvilken tegning ligner dyret? Sæt kryds. Sæt ring om. Tegn færdig."
     },
     "2": {
       "en": "Tick the most faithful drawing. Draw lines to the words. Draw the animal.",
-      "fr": "Coche le dessin le plus fidèle. Écris la bonne lettre. Dessine l’animal."
+      "fr": "Coche le dessin le plus fidèle. Écris la bonne lettre. Dessine l’animal.",
+      "da": "Hvilken tegning ligner dyret? Sæt kryds. Skriv bogstaver. Tegn dyret."
     },
     "3": {
       "en": "Draw what you see and write the words. Look again and correct your drawing.",
-      "fr": "Dessine ce que tu vois et écris les mots. Observe encore, coche et corrige."
+      "fr": "Dessine ce que tu vois et écris les mots. Observe encore, coche et corrige.",
+      "da": "Se dyret i lup. Tegn det med tre ord. Sæt ring om. Skriv det nye."
     }
   },
   "G1-069": {
@@ -41727,15 +41916,18 @@
   "G1-073": {
     "1": {
       "en": "Colour the column up to the number. Where is it warmer? Tick.",
-      "fr": "Colorie la colonne jusqu’au nombre. Où fait-il le plus chaud ? Coche."
+      "fr": "Colorie la colonne jusqu’au nombre. Où fait-il le plus chaud ? Coche.",
+      "da": "Farv op til tallet. Hvor er der varmest? Sæt kryds. Sæt ring om."
     },
     "2": {
       "en": "Read the table of one week. Which day was the warmest? Tick. Keep your own log.",
-      "fr": "Lis le tableau de la semaine et coche. Puis fais ton relevé."
+      "fr": "Lis le tableau de la semaine et coche. Puis fais ton relevé.",
+      "da": "Læs tabellen, og sæt kryds. Mål selv, og skriv graderne."
     },
     "3": {
       "en": "Measure in three places. Write the temperatures and explain the difference.",
-      "fr": "Mesure à trois endroits. Écris les températures. Coche et explique."
+      "fr": "Mesure à trois endroits. Écris les températures. Coche et explique.",
+      "da": "Mål tre steder, og skriv graderne. Sæt kryds. Forklar forskellen."
     }
   },
   "G1-074": {
@@ -42053,29 +42245,35 @@
   "G1-096": {
     "1": {
       "en": "Does everybody have it? Tick. Is it for everybody? Tick.",
-      "fr": "Cherche ce qui est pareil. Montre sur ton corps et coche. Vrai ou faux ? Coche."
+      "fr": "Cherche ce qui est pareil. Montre sur ton corps et coche. Vrai ou faux ? Coche.",
+      "da": "Hvad har alle? Vis det, og sæt kryds. Er det rigtigt? Sæt ring om."
     },
     "2": {
       "en": "All children, girls or boys? Tick. Is it true? Tick.",
-      "fr": "Tous les enfants, les filles ou les garçons ? Coche. Vrai ou faux ? Coche."
+      "fr": "Tous les enfants, les filles ou les garçons ? Coche. Vrai ou faux ? Coche.",
+      "da": "Hvem har det? Sæt kryds. Er det rigtigt? Sæt ring om."
     },
     "3": {
       "en": "True or false? Tick. Correct the false sentence.",
-      "fr": "Qui a cette partie du corps ? Coche. Vrai ou faux ? Coche. Corrige la phrase fausse."
+      "fr": "Qui a cette partie du corps ? Coche. Vrai ou faux ? Coche. Corrige la phrase fausse.",
+      "da": "Hvem har det? Sæt kryds. Er det rigtigt? Sæt ring om. Ret en sætning."
     }
   },
   "G1-097": {
     "1": {
       "en": "When do I want to be left alone? Tick. What do you do at the door? Tick.",
-      "fr": "Ai-je besoin d’être seul, sans qu’on me regarde ? Coche. Que fait-on à la porte ? Coche."
+      "fr": "Ai-je besoin d’être seul, sans qu’on me regarde ? Coche. Que fait-on à la porte ? Coche.",
+      "da": "Vil man gerne være i fred her? Sæt ring om. Hvad gør man? Sæt kryds."
     },
     "2": {
       "en": "Can I share it with everybody or keep it to myself? Tick. What do you do? Tick.",
-      "fr": "Pour tout le monde ou pour moi ? Coche. Que fais-tu ? Coche."
+      "fr": "Pour tout le monde ou pour moi ? Coche. Que fais-tu ? Coche.",
+      "da": "Er det for alle, eller er det privat? Sæt ring om. Hvad gør du? Sæt kryds."
     },
     "3": {
       "en": "What do you say, what do you do? Tick. Write a sentence for the door.",
-      "fr": "Que fais-tu ? Coche. Vrai ou faux ? Coche. Écris une phrase pour la porte."
+      "fr": "Que fais-tu ? Coche. Vrai ou faux ? Coche. Écris une phrase pour la porte.",
+      "da": "Hvad gør du? Sæt kryds. Rigtigt eller forkert? Sæt ring om. Skriv et skilt."
     }
   },
   "G1-098": {
@@ -44272,49 +44470,58 @@
   "G1-971": {
     "1": {
       "en": "Choose a thing and a question. Draw what you did.",
-      "no": "Velg en ting og et spørsmål. Kryss av. Tegn det du gjorde."
+      "no": "Velg en ting og et spørsmål. Kryss av. Tegn det du gjorde.",
+      "da": "Vælg en ting og et spørgsmål. Sæt kryds. Tegn det, du gjorde."
     },
     "2": {
       "en": "Try it or ask? Check the box. Find a thing. Choose a question about it. Draw.",
-      "no": "Prøve eller spørre? Kryss av. Finn en ting. Velg et spørsmål om den. Tegn."
+      "no": "Prøve eller spørre? Kryss av. Finn en ting. Velg et spørsmål om den. Tegn.",
+      "da": "Prøve eller spørge? Sæt ring om. Vælg et spørgsmål, og tegn."
     },
     "3": {
       "en": "Write a question. Draw. Tick how you found out. Finish the sentence.",
-      "no": "Prøve eller spørre? Kryss av. Skriv et spørsmål. Tegn og fortell."
+      "no": "Prøve eller spørre? Kryss av. Skriv et spørsmål. Tegn og fortell.",
+      "da": "Prøve eller spørge? Sæt ring om. Skriv et spørgsmål. Tegn og fortæl."
     }
   },
   "G1-972": {
     "1": {
       "en": "Taste. Check the taste. Draw what you liked best.",
       "no": "Smak på bitene. Hva smaker det? Kryss av. Tegn det du likte best.",
-      "fi": "Maista paloja. Miltä ne maistuvat? Rastita. Piirrä se, mikä oli parasta."
+      "fi": "Maista paloja. Miltä ne maistuvat? Rastita. Piirrä se, mikä oli parasta.",
+      "da": "Smag. Hvordan smager det? Sæt kryds. Tegn det, du bedst kunne lide."
     },
     "2": {
       "en": "Taste. Check the taste and a face.",
       "no": "Smak på bitene. Hva smaker det? Likte du det? Kryss av.",
-      "fi": "Miltä palat maistuvat? Rastita. Kirjoita O (oikein) tai V (väärin)."
+      "fi": "Miltä palat maistuvat? Rastita. Kirjoita O (oikein) tai V (väärin).",
+      "da": "Hvordan smager det? Sæt kryds. Rigtigt eller forkert? Sæt ring om."
     },
     "3": {
       "en": "Taste. Check the taste and a face. Compare with a partner.",
       "no": "Smak på bitene. Hva smaker det? Kryss av. Spør en venn og skriv.",
-      "fi": "Maista ja rastita. Kirjoita O (oikein) tai V (väärin). Kysy ja kirjoita."
+      "fi": "Maista ja rastita. Kirjoita O (oikein) tai V (väärin). Kysy ja kirjoita.",
+      "da": "Smag, og sæt kryds. Rigtigt eller forkert? Sæt ring om. Spørg, og skriv."
     }
   },
   "G1-973": {
     "1": {
       "en": "Is it a good meal together? Check the box. Draw your lunch.",
       "no": "Blir måltidet godt for alle? Kryss av. Tegn deg selv når du spiser.",
-      "fi": "Tuleeko ruokahetkestä mukava kaikille? Ympyröi. Piirrä itsesi ruokalaan."
+      "fi": "Tuleeko ruokahetkestä mukava kaikille? Ympyröi. Piirrä itsesi ruokalaan.",
+      "da": "Bliver spisepausen rar for alle? Sæt ring om. Tegn en rar spisepause."
     },
     "2": {
       "en": "Is it a good meal together? Why? Check the box.",
       "no": "Blir måltidet godt for alle? Kryss av. Hvorfor? Kryss av.",
-      "fi": "Tuleeko ruokahetkestä mukava kaikille? Ympyröi. Lue ja rastita."
+      "fi": "Tuleeko ruokahetkestä mukava kaikille? Ympyröi. Lue ja rastita.",
+      "da": "Bliver spisepausen rar for alle? Sæt ring om. Hvorfor? Sæt kryds."
     },
     "3": {
       "en": "Check the box. Write a meal rule for the class.",
       "no": "Blir måltidet godt for alle? Kryss av. Skriv en matregel for klassen.",
-      "fi": "Kirjoita järjestys 1, 2, 3 ja 4. Rastita. Kirjoita luokalle ruokasääntö."
+      "fi": "Kirjoita järjestys 1, 2, 3 ja 4. Rastita. Kirjoita luokalle ruokasääntö.",
+      "da": "Hvad gør vi først? Skriv 1, 2, 3 og 4. Sæt kryds. Skriv en regel."
     }
   },
   "G1-974": {
@@ -44335,17 +44542,20 @@
     "1": {
       "en": "Which thing helps? Draw a line. Choose a problem and draw an invention.",
       "no": "Hva hjelper? Trekk strek. Velg et problem og tegn en oppfinnelse.",
-      "fi": "Mikä auttaa? Yhdistä viivalla. Valitse ongelma ja piirrä keksintö."
+      "fi": "Mikä auttaa? Yhdistä viivalla. Valitse ongelma ja piirrä keksintö.",
+      "da": "Hvad hjælper? Træk streger. Vælg et problem. Tegn en opfindelse."
     },
     "2": {
       "en": "Which thing helps? Draw a line. Draw, name it and add two arrows.",
       "no": "Hva hjelper? Trekk strek. Tegn en oppfinnelse. Skriv hva den heter.",
-      "fi": "Mikä auttaa? Yhdistä viivalla. Piirrä keksintö. Kirjoita siitä."
+      "fi": "Mikä auttaa? Yhdistä viivalla. Piirrä keksintö. Kirjoita siitä.",
+      "da": "Hvad hjælper? Træk streger. Tegn en opfindelse med to pile. Giv den navn."
     },
     "3": {
       "en": "Choose a problem. Draw, name, add arrows and write how to make it better.",
       "no": "Velg et problem. Tegn oppfinnelsen din. Skriv hva den heter og gjør.",
-      "fi": "Valitse ongelma. Piirrä keksintösi. Kirjoita sen nimi ja mitä se tekee."
+      "fi": "Valitse ongelma. Piirrä keksintösi. Kirjoita sen nimi ja mitä se tekee.",
+      "da": "Vælg et problem. Tegn, og sæt to pile. Skriv, hvad opfindelsen kan."
     }
   },
   "G1-976": {
@@ -44380,79 +44590,94 @@
     "1": {
       "en": "Do you agree? Color a face. Talk. Draw a friend.",
       "no": "Er du enig? Sett ring rundt et ansikt. Snakk sammen. Tegn en venn.",
-      "fi": "Oletko samaa mieltä? Ympyröi yksi naama. Keskustelkaa. Piirrä."
+      "fi": "Oletko samaa mieltä? Ympyröi yksi naama. Keskustelkaa. Piirrä.",
+      "da": "Er du enig? Sæt ring om ét ansigt. Tal om det. Tegn en god ven."
     },
     "2": {
       "en": "Do you agree? Mark a face before and after the talk.",
       "no": "Er du enig? Sett ring før og etter samtalen. Kryss av. Tegn en god venn.",
-      "fi": "Ympyröi mielipiteesi ennen keskustelua ja sen jälkeen. Rastita. Piirrä."
+      "fi": "Ympyröi mielipiteesi ennen keskustelua ja sen jälkeen. Rastita. Piirrä.",
+      "da": "Sæt ring om din mening før og efter samtalen. Sæt kryds. Tegn."
     },
     "3": {
       "en": "Mark a face before and after the talk. Write one reason.",
       "no": "Er du enig? Sett ring før og etter samtalen. Skriv hvorfor. Tegn.",
-      "fi": "Ympyröi ennen keskustelua ja sen jälkeen. Kirjoita syy. Piirrä."
+      "fi": "Ympyröi ennen keskustelua ja sen jälkeen. Kirjoita syy. Piirrä.",
+      "da": "Sæt ring om din mening før og efter samtalen. Skriv hvorfor. Tegn."
     }
   },
   "G1-979": {
     "1": {
       "en": "Listen to the story. What could you do? Check the box. Draw the ending.",
       "no": "Hør historien. Hva kan du gjøre? Kryss av. Tegn slutten.",
-      "fi": "Kuuntele kertomus. Mitä voit tehdä? Rastita. Piirrä loppu."
+      "fi": "Kuuntele kertomus. Mitä voit tehdä? Rastita. Piirrä loppu.",
+      "da": "Hør historierne. Hvad kan du gøre? Sæt kryds. Tegn en slutning."
     },
     "2": {
       "en": "Listen. Check what you could do. Draw one ending.",
       "no": "Hør historiene. Hva kan du gjøre? Kryss av. Tegn en slutt.",
-      "fi": "Kuuntele kertomukset. Mitä voit tehdä? Rastita. Valitse kertomus ja piirrä."
+      "fi": "Kuuntele kertomukset. Mitä voit tehdä? Rastita. Valitse kertomus ja piirrä.",
+      "da": "Hør historierne. Hvad kan du gøre? Sæt kryds. Vælg én, og tegn slutningen."
     },
     "3": {
       "en": "Read. Check what you could do. Write why with “because”.",
       "no": "Les historiene. Hva kan du gjøre? Kryss av. Skriv hvorfor med «fordi».",
-      "fi": "Lue kertomukset. Mitä voit tehdä? Rastita. Kirjoita vastaus."
+      "fi": "Lue kertomukset. Mitä voit tehdä? Rastita. Kirjoita vastaus.",
+      "da": "Læs historierne. Hvad kan du gøre? Sæt kryds. Skriv, hvorfor det er rigtigt."
     }
   },
   "G1-980": {
     "1": {
       "en": "Listen to three children. Draw a line to the picture. Draw what you wonder about.",
       "no": "Hør hva barna forteller. Hvilket bilde passer? Trekk strek. Tegn.",
-      "fi": "Kuuntele kolme kertomusta. Mikä kuva sopii? Yhdistä viivalla. Piirrä."
+      "fi": "Kuuntele kolme kertomusta. Mikä kuva sopii? Yhdistä viivalla. Piirrä.",
+      "da": "Hør børnenes svar. Hvilket billede passer? Træk streger. Tegn."
     },
     "2": {
       "en": "Listen to four children. Draw a line to the picture. Draw.",
       "no": "Hør fire svar. Hvilket bilde passer? Trekk strek. Tegn det du tenker.",
-      "fi": "Kuuntele neljä kertomusta. Mikä kuva sopii? Yhdistä viivalla. Piirrä."
+      "fi": "Kuuntele neljä kertomusta. Mikä kuva sopii? Yhdistä viivalla. Piirrä.",
+      "da": "Hør børnenes svar. Hvilket billede passer? Træk streger. Sæt kryds."
     },
     "3": {
       "en": "Read four answers. Draw a line to the picture. Write a question.",
       "no": "Les fire svar. Hvilket bilde passer? Trekk strek. Tegn og skriv.",
-      "fi": "Kuuntele kertomukset. Kuka kertoo näin? Yhdistä. Piirrä ja kirjoita."
+      "fi": "Kuuntele kertomukset. Kuka kertoo näin? Yhdistä. Piirrä ja kirjoita.",
+      "da": "Fortælling eller forskning? Sæt ring om. Tegn. Skriv et spørgsmål."
     }
   },
   "G1-981": {
     "1": {
       "en": "Listen to the story. Number three pictures. Draw the animals.",
-      "no": "Hør fortellingen. Hva kommer først? Skriv 1, 2 og 3. Tegn to dyr."
+      "no": "Hør fortellingen. Hva kommer først? Skriv 1, 2 og 3. Tegn to dyr.",
+      "da": "Hør fortællingen. Hvad sker først? Skriv 1, 2 og 3. Tegn to dyr."
     },
     "2": {
       "en": "Listen. Number four pictures. Check the right answer.",
-      "no": "Hør fortellingen. Hva kommer først i fortellingen? Skriv 1 til 4. Kryss av."
+      "no": "Hør fortellingen. Hva kommer først i fortellingen? Skriv 1 til 4. Kryss av.",
+      "da": "Hør fortællingen. Skriv 1 til 4. Sæt kryds ved svaret."
     },
     "3": {
       "en": "Listen. Number four pictures. Check the answer. Write a promise.",
-      "no": "Hør fortellingen. Skriv 1 til 4. Kryss av. Skriv et løfte."
+      "no": "Hør fortellingen. Skriv 1 til 4. Kryss av. Skriv et løfte.",
+      "da": "Hør fortællingen. Skriv 1 til 6. Sæt kryds. Skriv et løfte."
     }
   },
   "G1-982": {
     "1": {
       "en": "Listen to the story. Number three pictures. Draw the sheep.",
-      "no": "Hør fortellingen. Hva kommer først? Skriv 1, 2 og 3. Tegn sauen."
+      "no": "Hør fortellingen. Hva kommer først? Skriv 1, 2 og 3. Tegn sauen.",
+      "da": "Hør fortællingen. Hvad sker først? Skriv 1, 2 og 3. Tegn fåret."
     },
     "2": {
       "en": "Listen. Number four pictures. Check the right answer.",
-      "no": "Hør fortellingen. Hva kommer først i fortellingen? Skriv 1 til 4. Kryss av."
+      "no": "Hør fortellingen. Hva kommer først i fortellingen? Skriv 1 til 4. Kryss av.",
+      "da": "Hør fortællingen. Skriv 1 til 4. Sæt kryds ved svaret."
     },
     "3": {
       "en": "Listen. Number four pictures. Check the answer. Draw and write.",
-      "no": "Hør fortellingen. Skriv 1 til 4. Kryss av. Tegn og skriv om å bli funnet."
+      "no": "Hør fortellingen. Skriv 1 til 4. Kryss av. Tegn og skriv om å bli funnet.",
+      "da": "Hør fortællingen. Skriv 1 til 6. Sæt kryds. Tegn og skriv."
     }
   },
   "G1-983": {
@@ -45455,17 +45680,20 @@
     "1": {
       "en": "Read two short texts. Tick the answers.",
       "no": "Les de to tekstene. Svar på spørsmålene, og kryss av.",
-      "fi": "Mitä kuuluu mihinkin nimijuhlaan? Yhdistä. O tai V?"
+      "fi": "Mitä kuuluu mihinkin nimijuhlaan? Yhdistä. O tai V?",
+      "da": "Hør om to familier. Er det dåb eller navnefest? Sæt ring om. Tegn."
     },
     "2": {
       "en": "Read four short texts. Fill in the table.",
       "no": "Les de fire tekstene. Fyll ut tabellen.",
-      "fi": "Lue eri tavoista antaa nimi. Rastita. Kirjoita O tai V."
+      "fi": "Lue eri tavoista antaa nimi. Rastita. Kirjoita O tai V.",
+      "da": "Hør om to familier. Dåb, navnefest eller begge? Sæt kryds. Tegn."
     },
     "3": {
       "en": "Compare the texts and write the story of your own name.",
       "no": "Les tekstene. Sammenlign, og skriv om navnet ditt.",
-      "fi": "Vertaa kahta tapaa ja perustele. Kirjoita sitten O tai V."
+      "fi": "Vertaa kahta tapaa ja perustele. Kirjoita sitten O tai V.",
+      "da": "Læs om to familier. Rigtigt eller forkert? Sæt ring om. Skriv om dit navn."
     }
   },
   "G3-096": {
@@ -46919,15 +47147,18 @@
   "G1-042": {
     "1": {
       "en": "Read the thermometer. What does the child wear? Check four. What goes on first? Write 1, 2 and 3.",
-      "fi": "Lue mittari. Mitä lapsi pukee? Rastita neljä. Kirjoita 1, 2 ja 3."
+      "fi": "Lue mittari. Mitä lapsi pukee? Rastita neljä. Kirjoita 1, 2 ja 3.",
+      "da": "3 grader og regn. Hvad tager barnet på? Sæt kryds. Skriv 1, 2 og 3."
     },
     "2": {
       "en": "Who wears it? Check. Which layer is it? Check.",
-      "fi": "Lue mittarit. Kumpi tarvitsee tätä enemmän? Rastita. Mikä kerros se on?"
+      "fi": "Lue mittarit. Kumpi tarvitsee tätä enemmän? Rastita. Mikä kerros se on?",
+      "da": "Passer det til en våd vinterdag? Sæt ring om. Hvilket lag? Sæt kryds."
     },
     "3": {
       "en": "Which layer is it? Check. What do you do? Check. Finish the sentence.",
-      "fi": "Lue mittarit. Rastita. Kirjoita vastaus."
+      "fi": "Lue mittarit. Rastita. Kirjoita vastaus.",
+      "da": "Hvilket lag er det? Sæt kryds. Hvad gør du? Sæt kryds. Skriv."
     }
   },
   "G1-043": {
@@ -46975,15 +47206,18 @@
   "G1-046": {
     "1": {
       "en": "Find the thing in the picture. Write the letter. Draw a line.",
-      "fi": "Etsi paikka kuvasta. Kirjoita kirjain. Yhdistä kuva ja sana."
+      "fi": "Etsi paikka kuvasta. Kirjoita kirjain. Yhdistä kuva ja sana.",
+      "da": "Find stedet på tegningen. Skriv bogstavet. Træk streger."
     },
     "2": {
       "en": "Find six things. Write the letter. What is it for? Draw a line.",
-      "fi": "Etsi kuusi asiaa. Kirjoita kirjain. Mitä siitä tiedetään? Yhdistä viivalla."
+      "fi": "Etsi kuusi asiaa. Kirjoita kirjain. Mitä siitä tiedetään? Yhdistä viivalla.",
+      "da": "Find seks ting. Skriv bogstavet. Hvad passer sammen? Træk streger."
     },
     "3": {
       "en": "Find the things. Write the letter. What is it for? Write a question.",
-      "fi": "Etsi asiat. Kirjoita kirjain, sitten O (oikein) tai V (väärin). Kirjoita."
+      "fi": "Etsi asiat. Kirjoita kirjain, sitten O (oikein) tai V (väärin). Kirjoita.",
+      "da": "Find tingene. Skriv bogstavet. Rigtigt eller forkert? Sæt ring om. Skriv."
     }
   },
   "G1-047": {
@@ -47292,6 +47526,76 @@
     "3": {
       "en": "Color all the rings you want. Draw yourself at work and write the name of your job.",
       "da": "Farv alle de ringe, du vil. Tegn dig selv på arbejde, og skriv navnet på dit job."
+    }
+  },
+  "G1-180": {
+    "1": {
+      "en": "Hear the legend. What happens first? Write 1, 2 and 3. Draw.",
+      "da": "Hør legenden. Hvad sker først? Skriv 1, 2 og 3. Tegn."
+    },
+    "2": {
+      "en": "Hear the legend. Write 1 to 5. What is right? Check one box.",
+      "da": "Hør legenden. Skriv 1 til 5. Hvad er rigtigt? Sæt kryds."
+    },
+    "3": {
+      "en": "Hear the legend. Write 1 to 5. Legend or custom today? Circle it. Write.",
+      "da": "Hør legenden. Skriv 1 til 5. Legende eller skik i dag? Sæt ring om. Skriv."
+    }
+  },
+  "G1-179": {
+    "1": {
+      "en": "Hear the story. What belongs to the day? Draw lines. Draw one day.",
+      "da": "Hør fortællingen. Hvad hører til dagen? Træk streger. Tegn en dag."
+    },
+    "2": {
+      "en": "Hear the story. Which day is it? Write the numbers. Check the answer.",
+      "da": "Hør fortællingen. Hvilken dag er det? Skriv tallet. Sæt kryds."
+    },
+    "3": {
+      "en": "Hear the story. Write the days in order, 1 to 7. Write about one day.",
+      "da": "Hør fortællingen. Skriv dagene fra 1 til 7. Sæt kryds. Skriv om én dag."
+    }
+  },
+  "G1-178": {
+    "1": {
+      "en": "Hear the story. What happens first? Write 1, 2 and 3. Draw a time you were brave.",
+      "da": "Hør fortællingen. Skriv 1, 2 og 3. Tegn en gang, hvor du var modig."
+    },
+    "2": {
+      "en": "Hear the story. Write 1 to 5. Which words fit David? Check two or more.",
+      "da": "Hør fortællingen. Skriv 1 til 5. Hvilke ord passer til David? Sæt kryds."
+    },
+    "3": {
+      "en": "Hear the story. Write 1 to 5. True or false? Circle it. Finish the sentence.",
+      "da": "Hør fortællingen. Skriv 1 til 5. Rigtigt eller forkert? Sæt ring om. Skriv."
+    }
+  },
+  "G1-177": {
+    "1": {
+      "en": "Color Denmark green and the sea blue. What is the place called? Write its name.",
+      "da": "Farv Danmark grønt og vandet blåt. Hvad hedder stedet? Skriv navnet."
+    },
+    "2": {
+      "en": "Find the letters on the map. What are the places called? Write. Check the answer.",
+      "da": "Find bogstaverne på kortet. Hvad hedder stederne? Skriv. Sæt kryds."
+    },
+    "3": {
+      "en": "Read the map. Where do you live? Draw a dot. Draw the bridge. Write a sentence.",
+      "da": "Læs kortet. Hvor bor du? Tegn en prik. Tegn broen. Sæt kryds. Skriv."
+    }
+  },
+  "G1-176": {
+    "1": {
+      "en": "Which flag is Danish? Check it. Color the flag. Check the answer.",
+      "da": "Hvilket flag er dansk? Sæt kryds. Farv flaget. Hvad er rigtigt? Sæt kryds."
+    },
+    "2": {
+      "en": "Finish the flag and color it. Which word fits? Draw lines.",
+      "da": "Tegn flaget færdigt, og farv det. Hvilket ord passer? Træk streger."
+    },
+    "3": {
+      "en": "Draw and color the flag. What is it? Draw lines. When do we fly the flag? Write.",
+      "da": "Tegn og farv flaget. Hvad er det? Træk streger. Hvornår flager vi? Skriv."
     }
   }
 }

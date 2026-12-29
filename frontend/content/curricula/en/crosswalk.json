@@ -14544,12 +14544,20 @@
    ],
    "by": "review"
   },
+  "1:symbols-of-denmark": {
+   "none": "the point names no standard of these documents (\"READINESS:symbols-of-denmark\")",
+   "by": "code"
+  },
   "1:christmas-story": {
    "none": "the point names no standard of these documents (\"READINESS:christmas-story\")",
    "by": "code"
   },
   "1:my-way-to-school-map": {
    "none": "the point names no standard of these documents (\"READINESS:my-way-to-school-map\")",
+   "by": "code"
+  },
+  "1:denmark-first-map": {
+   "none": "the point names no standard of these documents (\"READINESS:denmark-first-map\")",
    "by": "code"
   },
   "1:explore-the-neighbourhood": {
@@ -14758,6 +14766,10 @@
     }
    ],
    "by": "review"
+  },
+  "1:saint-martin-and-the-geese": {
+   "none": "the point names no standard of these documents (\"READINESS:saint-martin-and-the-geese\")",
+   "by": "code"
   },
   "1:easter-story-and-customs": {
    "none": "no goal of the documents registered here names religions or festivals",
@@ -15020,6 +15032,10 @@
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the answers of religions and of science to how the world began",
    "by": "review"
   },
+  "1:creation-in-seven-days": {
+   "none": "the point names no standard of these documents (\"READINESS:creation-in-seven-days\")",
+   "by": "code"
+  },
   "1:noah-story": {
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the story of Noah",
    "by": "review"
@@ -15027,6 +15043,10 @@
   "1:lost-sheep": {
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the parable of the lost sheep",
    "by": "review"
+  },
+  "1:david-and-goliath": {
+   "none": "the point names no standard of these documents (\"READINESS:david-and-goliath\")",
+   "by": "code"
   },
   "1:the-crying-camel": {
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the story of Muhammad and the crying camel",

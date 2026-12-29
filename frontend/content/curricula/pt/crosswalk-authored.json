@@ -17949,6 +17949,26 @@
   "K:when-i-grow-up": {
    "none": "made for the Danish topic Uddannelse og job (own dreams and expectations), which counts from class 0 to 3; no goal here asks a child of this age about its own future, and goals about work are carried by the points on people who work in the town",
    "review": "lead, 2026-12-29"
+  },
+  "1:saint-martin-and-the-geese": {
+   "none": "the Danish evening before Saint Martin's day (goose, now duck); goals here about feasts and legends are carried by the points on the feasts of the year and of this country",
+   "review": "lead, 2026-12-29"
+  },
+  "1:creation-in-seven-days": {
+   "none": "made for the Danish subject kristendomskundskab, where the Bible stories are told one by one; goals here about stories of the religions are carried by the points on how the world began and on Noah",
+   "review": "lead, 2026-12-29"
+  },
+  "1:david-and-goliath": {
+   "none": "made for the Danish subject kristendomskundskab, where the Bible stories are told one by one; goals here about stories of the religions are carried by the points on Noah and the lost sheep",
+   "review": "lead, 2026-12-29"
+  },
+  "1:denmark-first-map": {
+   "none": "the map of Denmark; goals here about the map of one's own country are carried by the points on this country's map and on the way to school",
+   "review": "lead, 2026-12-29"
+  },
+  "1:symbols-of-denmark": {
+   "none": "the flag, the king and the queen of Denmark; goals here about national symbols are carried by the points on the symbols of this country",
+   "review": "lead, 2026-12-29"
   }
  }
 }

@@ -13262,6 +13262,41 @@
    "strand": "Social Studies",
    "code": "READINESS:when-i-grow-up",
    "skill": "Choose jobs one finds interesting, draw oneself at work and tell what one would like to be and why"
+  },
+  {
+   "tp": "1:saint-martin-and-the-geese",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:saint-martin-and-the-geese",
+   "skill": "Tell the legend of Saint Martin and the geese in order and tell the legend apart from what families do today"
+  },
+  {
+   "tp": "1:creation-in-seven-days",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:creation-in-seven-days",
+   "skill": "Retell the seven days of the creation story of the Bible in order"
+  },
+  {
+   "tp": "1:david-and-goliath",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:david-and-goliath",
+   "skill": "Retell the story of David and Goliath in order and talk about being small and brave"
+  },
+  {
+   "tp": "1:denmark-first-map",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:denmark-first-map",
+   "skill": "Find Jylland, Fyn, Sjælland and Bornholm on a map of Denmark and tell land from sea"
+  },
+  {
+   "tp": "1:symbols-of-denmark",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:symbols-of-denmark",
+   "skill": "Recognize and color the Danish flag and name the crown, the swan and Amalienborg as signs of Denmark"
   }
  ]
 }

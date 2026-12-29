@@ -870,6 +870,41 @@
     }
    ],
    "why": "Working together on a common job is weighed: a form of work with its good and hard sides."
+  },
+  "1:saint-martin-and-the-geese": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The legend of Morten and the geese is heard and retold; it explains a Danish custom that goes back to a saint of the church."
+  },
+  "1:creation-in-seven-days": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The biblical story of the seven days is put in order and retold as a story the Bible tells."
+  },
+  "1:david-and-goliath": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The story of David and Goliath is put in order and retold; children say what courage is."
   }
  }
 }

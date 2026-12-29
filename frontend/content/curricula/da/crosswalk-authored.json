@@ -20861,6 +20861,32 @@
    ],
    "why": "In »Når jeg bliver stor« (0. klasse) the pupil sets a small goal (guiding area Mine mål).",
    "review": "da-world-k"
+  },
+  "1:saint-martin-and-the-geese": {
+   "none": "the goal stands in the subject kristendomskundskab: see crosswalk-kristendom-authored.json",
+   "review": "da-world-1, 2026-12-29"
+  },
+  "1:creation-in-seven-days": {
+   "none": "the goal stands in the subject kristendomskundskab: see crosswalk-kristendom-authored.json",
+   "review": "da-world-1, 2026-12-29"
+  },
+  "1:david-and-goliath": {
+   "none": "the goal stands in the subject kristendomskundskab: see crosswalk-kristendom-authored.json",
+   "review": "da-world-1, 2026-12-29"
+  },
+  "1:denmark-first-map": {
+   "rows": [
+    {
+     "id": "NT.2.K2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds Jylland and the islands on a simple map of Denmark; the map is a first model of a real place.",
+   "review": "da-world-1, 2026-12-29"
+  },
+  "1:symbols-of-denmark": {
+   "none": "no Danish Common Goal registered here asks for the flag, the king and the queen in class 1; the page belongs to the unit about our own place",
+   "review": "da-world-1, 2026-12-29"
   }
  }
 }

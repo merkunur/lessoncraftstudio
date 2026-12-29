@@ -7438,5 +7438,338 @@
   "K-177": {
     "title": "Når jeg bliver stor",
     "instruction": "Hvilke job kan du lide? Farv alle de ringe, du vil. Tegn dig selv på arbejde, og fortæl."
+  },
+  "G1-971": {
+    "title": "Jeg undrer mig, jeg prøver, jeg fortæller",
+    "instruction": "Vælg en ting og et spørgsmål. Sæt kryds. Tegn det, du gjorde."
+  },
+  "G1-011": {
+    "title": "Vores plet i naturen: samme sted fire gange",
+    "instruction": "Tegn pletten, præcis som den er. Sæt kryds ved det, du finder."
+  },
+  "G1-754": {
+    "title": "Løvtræ og nåletræ: rod, stamme og krone",
+    "instruction": "Skriv bogstavet for hver del. Løvtræ eller nåletræ? Sæt ring om."
+  },
+  "G1-764": {
+    "title": "Hvilket træ er det? Blade, frø og kogler",
+    "instruction": "Hvad hører sammen? Træk streger. Lim eller tegn et blad."
+  },
+  "G1-769": {
+    "title": "Svampe: Vi kigger, men smager ikke",
+    "instruction": "Skriv bogstavet for hver del. Er det klogt? Sæt ring om."
+  },
+  "G1-952": {
+    "title": "Trækfugle og standfugle",
+    "instruction": "Flyver fuglen væk, eller bliver den her? Sæt kryds. Tegn en fugl."
+  },
+  "G1-065": {
+    "title": "Hals, albue og knæ: Her kan jeg bøje mig",
+    "instruction": "Find leddene. Skriv bogstavet. Rigtigt eller forkert? Sæt ring om."
+  },
+  "G1-972": {
+    "title": "Sødt, salt, surt eller bittert? Smagsprøver",
+    "instruction": "Smag. Hvordan smager det? Sæt kryds. Tegn det, du bedst kunne lide."
+  },
+  "G1-162": {
+    "title": "Vejret gennem året i Danmark",
+    "instruction": "Hvad passer til årstiden? Træk streger. Tegn vejret i dag."
+  },
+  "G1-073": {
+    "title": "Vi måler: i klassen og i skolegården",
+    "instruction": "Farv op til tallet. Hvor er der varmest? Sæt kryds. Sæt ring om."
+  },
+  "G1-637": {
+    "title": "Hvor lang er dagen?",
+    "instruction": "Gul: Solen er oppe. Blå: Solen er nede. Sæt kryds. Tegn."
+  },
+  "G1-636": {
+    "title": "Himlen om dagen og om natten",
+    "instruction": "Hvornår kan du bedst se det? Sæt kryds. Tegn himlen dag og nat."
+  },
+  "G1-753": {
+    "title": "Dyrene om vinteren: Hvem sover, og hvem er vågen?",
+    "instruction": "Sover dyret, eller er det vågent om vinteren? Sæt kryds. Tegn."
+  },
+  "G1-957": {
+    "title": "Fuglene på foderbrættet",
+    "instruction": "Tæl fuglene, og skriv tallet. Hvad giver vi dem? Sæt kryds."
+  },
+  "G1-772": {
+    "title": "Spor i mudder og sne: Hvem har gået her?",
+    "instruction": "Hvem har lavet sporet? Træk streger. Tegn et spor."
+  },
+  "G1-042": {
+    "title": "En våd vinterdag: tøj i flere lag",
+    "instruction": "3 grader og regn. Hvad tager barnet på? Sæt kryds. Skriv 1, 2 og 3."
+  },
+  "G1-629": {
+    "title": "Kighullet: Kan man se i mørke?",
+    "instruction": "Kan du se, hvad der er i kassen? Sæt ring om. Kig, og tegn."
+  },
+  "G1-630": {
+    "title": "Går lyset igennem?",
+    "instruction": "Går lyset igennem? Sæt ring om. Prøv med en lygte, og sæt kryds."
+  },
+  "G2-689": {
+    "title": "Sådan bliver en skygge til",
+    "instruction": "Er skyggen på det rigtige sted? Sæt ring om. Tegn din skygge ude."
+  },
+  "G1-626": {
+    "title": "Lydstationer: Mærk, at det dirrer",
+    "instruction": "Prøv. Sæt kryds ved det, du opdagede. Tegn en station."
+  },
+  "G1-628": {
+    "title": "Bægertelefonen",
+    "instruction": "Hvad gør du først? Skriv 1, 2 og 3. Læs, og sæt kryds. Tegn."
+  },
+  "G1-898": {
+    "title": "Sortér efter egenskab: blød, hård, glat eller ru",
+    "instruction": "Er tingen blød eller hård? Sæt ring om. Find ting i klassen, og tegn."
+  },
+  "G1-012": {
+    "title": "Pant: Dåsens og flaskens rejse",
+    "instruction": "Hvad sker først? Skriv 1, 2 og 3. Hvad er der pant på? Sæt kryds."
+  },
+  "G1-013": {
+    "title": "Hvordan åbner den? Hængsel, lås og lynlås",
+    "instruction": "Hvilken del hører til? Træk streger. Hvordan åbner du? Sæt kryds."
+  },
+  "G1-642": {
+    "title": "Vi bygger en tømmerflåde",
+    "instruction": "Hvad flyder? Sæt to krydser. Byg og tegn flåden. Skriv tallet."
+  },
+  "G1-975": {
+    "title": "Min opfindelse",
+    "instruction": "Hvad hjælper? Træk streger. Vælg et problem. Tegn en opfindelse."
+  },
+  "G1-765": {
+    "title": "Forårstegn: vintergæk, erantis og anemone",
+    "instruction": "Hvad hedder forårstegnet? Træk streger. Tegn et, du har set."
+  },
+  "G1-955": {
+    "title": "Så og plante: Hvad gør vi først?",
+    "instruction": "Hvad gør vi først? Skriv 1, 2 og 3. Tegn det, du såede."
+  },
+  "G1-068": {
+    "title": "Min første iagttagelsestegning: et smådyr",
+    "instruction": "Hvilken tegning ligner dyret? Sæt kryds. Sæt ring om. Tegn færdig."
+  },
+  "G1-640": {
+    "title": "Ungen ligner den voksne, men ikke helt",
+    "instruction": "Hvilken unge hører til dyret? Træk streger. Tegn et dyr og dets unge."
+  },
+  "G1-014": {
+    "title": "Hane, høne og kylling: gårdens familier",
+    "instruction": "Hvilken unge hører til dyret? Træk streger. Hør gåden, og sæt kryds."
+  },
+  "G1-751": {
+    "title": "Hvad får vi fra dyrene?",
+    "instruction": "Hvad får vi fra dyret? Træk streger. Hvad kommer fra et dyr? Sæt kryds."
+  },
+  "G1-761": {
+    "title": "Vi passer et kæledyr",
+    "instruction": "Hvad skal dyret bruge? Sæt to krydser. Tegn dyret, når det har det godt."
+  },
+  "G1-768": {
+    "title": "Hvad viser hunden og katten?",
+    "instruction": "Vil dyret være med, eller vil det have ro? Sæt kryds. Hvad gør du?"
+  },
+  "G1-067": {
+    "title": "Dagens rytme: røre sig, tænke, spise og hvile",
+    "instruction": "Hvad gør kroppen? Sæt kryds. Farv dagens otte dele."
+  },
+  "G1-954": {
+    "title": "Min madpakke: groft, pålæg og noget grønt",
+    "instruction": "Groft, pålæg eller grønt? Sæt kryds. Tegn din madpakke."
+  },
+  "G1-771": {
+    "title": "Tallerkenen: mest af det grønne og det grove",
+    "instruction": "Hvor hører maden til? Skriv A, B eller C. Tegn din tallerken."
+  },
+  "G1-973": {
+    "title": "Spisepausen i vores klasse",
+    "instruction": "Bliver spisepausen rar for alle? Sæt ring om. Tegn en rar spisepause."
+  },
+  "G1-834": {
+    "title": "Allergi: Vi tager hensyn til hinanden",
+    "instruction": "Hvad må barnet ikke få? Sæt to krydser. Er det klogt? Sæt ring om."
+  },
+  "G1-653": {
+    "title": "Regler på forskellige steder",
+    "instruction": "Hvilken regel passer til stedet? Træk streger. Tegn et sted og en regel."
+  },
+  "G1-836": {
+    "title": "At få venner og blive gode venner igen",
+    "instruction": "Er det venligt? Sæt ring om. Tegn dig og en ven i frikvarteret."
+  },
+  "G1-838": {
+    "title": "Leg, drilleri eller mobning?",
+    "instruction": "Er legen sjov for alle? Sæt ring om. Hvem kan du sige det til? Sæt kryds."
+  },
+  "G1-837": {
+    "title": "Vi lærer på hver vores måde",
+    "instruction": "Hvad hjælper? Træk streger. Hvad hjælper dig? Sæt kryds."
+  },
+  "G1-773": {
+    "title": "Klassemøde: forslag og afstemning",
+    "instruction": "Tæl stemmerne, og skriv tallet. Hvad vandt? Sæt kryds. Tegn dit forslag."
+  },
+  "G1-021": {
+    "title": "Hvem må? Alle må! Piger og drenge",
+    "instruction": "Hvad sker der på billedet? Træk streger. Tegn det, du gerne vil lære."
+  },
+  "G1-777": {
+    "title": "Min skolevej: et kort",
+    "instruction": "Se på kortet. Skriv stedets tal. Tegn noget fra din egen skolevej."
+  },
+  "G1-758": {
+    "title": "Refleks: Bliver du set i mørket?",
+    "instruction": "Bliver man set i mørket? Sæt kryds. Tegn reflekserne, hvor de skal være."
+  },
+  "G2-681": {
+    "title": "Banen på løbehjul eller cykel: bremse og sving",
+    "instruction": "Se på banen. Skriv bogstaverne. Hvad gør du, før du kører? Sæt kryds."
+  },
+  "G1-950": {
+    "title": "1-1-2: mit nødkort med et nummer til en voksen",
+    "instruction": "Hvem kommer og hjælper? Træk streger. Ringer jeg 1-1-2? Sæt ring om.",
+    "printTitle": "1-1-2: mit nødkort med et nummer til en voksen"
+  },
+  "G1-756": {
+    "title": "Min tidslinje: fra baby til i dag",
+    "instruction": "Hvad skete først? Skriv 1, 2 og 3. Tegn dig selv som mindre og nu."
+  },
+  "G1-657": {
+    "title": "Vi interviewer en voksen om barndommen",
+    "instruction": "Hvem kan huske gamle dage? Sæt kryds. Vælg et spørgsmål. Tegn svaret."
+  },
+  "G1-658": {
+    "title": "Skole og leg før og nu",
+    "instruction": "Før eller nu? Sæt ring om. Tegn jeres egen klasse."
+  },
+  "G1-022": {
+    "title": "Hjemme for hundrede år siden",
+    "instruction": "Find tingen på billedet. Skriv bogstavet. Hvad bruger vi nu? Træk streger."
+  },
+  "G1-656": {
+    "title": "Hvad fortæller et gammelt postkort?",
+    "instruction": "Se på gaden fra 1905. Hvad ser du? Sæt kryds. Tegn en gade nu."
+  },
+  "G1-766": {
+    "title": "Årets højtider på årshjulet",
+    "instruction": "Hvilken fest er det? Træk streger. Tegn en dag, der er vigtig for dig."
+  },
+  "G1-180": {
+    "title": "Mortensaften: Morten og gæssene",
+    "instruction": "Hør legenden. Hvad sker først? Skriv 1, 2 og 3. Tegn."
+  },
+  "G1-775": {
+    "title": "Advent, Lucia og jul",
+    "instruction": "Hvilket ord passer til billedet? Træk streger. Tegn noget fra december."
+  },
+  "G1-776": {
+    "title": "Juleevangeliet: Bibelen fortæller",
+    "instruction": "Hør fortællingen. Hvad sker først? Skriv 1, 2 og 3. Tegn."
+  },
+  "G1-978": {
+    "title": "Samtalekredsen: Hvad er en ven?",
+    "instruction": "Er du enig? Sæt ring om ét ansigt. Tal om det. Tegn en god ven."
+  },
+  "G1-979": {
+    "title": "Hvad er rigtigt at gøre?",
+    "instruction": "Hør historierne. Hvad kan du gøre? Sæt kryds. Tegn en slutning."
+  },
+  "G1-654": {
+    "title": "Ærlig, hjælpsom og retfærdig",
+    "instruction": "Er det godt gjort? Sæt ring om. Tegn en gang, hvor du hjalp nogen."
+  },
+  "G1-980": {
+    "title": "Hvordan begyndte verden? Mange svar",
+    "instruction": "Hør børnenes svar. Hvilket billede passer? Træk streger. Tegn."
+  },
+  "G1-179": {
+    "title": "Skabelsen: Bibelen fortæller om syv dage",
+    "instruction": "Hør fortællingen. Hvad hører til dagen? Træk streger. Tegn en dag."
+  },
+  "G1-981": {
+    "title": "Noas ark",
+    "instruction": "Hør fortællingen. Hvad sker først? Skriv 1, 2 og 3. Tegn to dyr."
+  },
+  "G1-178": {
+    "title": "David og Goliat",
+    "instruction": "Hør fortællingen. Skriv 1, 2 og 3. Tegn en gang, hvor du var modig."
+  },
+  "G1-982": {
+    "title": "Det mistede får",
+    "instruction": "Hør fortællingen. Hvad sker først? Skriv 1, 2 og 3. Tegn fåret."
+  },
+  "G1-835": {
+    "title": "Store følelser i maven",
+    "instruction": "Kan det hjælpe, når man er nervøs? Sæt ring om. Følg hånden, og træk vejret."
+  },
+  "G1-953": {
+    "title": "Min krop er min: ord for hele kroppen",
+    "instruction": "Er det dækket af badetøjet? Sæt ring om. Er det okay? Sæt ring om."
+  },
+  "G1-096": {
+    "title": "Piger og drenge: Det meste er ens",
+    "instruction": "Hvad har alle? Vis det, og sæt kryds. Er det rigtigt? Sæt ring om."
+  },
+  "G1-651": {
+    "title": "Sig nej, gå væk, sig det til en voksen",
+    "instruction": "Hvad gør du først? Skriv 1, 2 og 3. Tegn."
+  },
+  "G1-097": {
+    "title": "Privat: min krop, mine tanker og mine ting",
+    "instruction": "Vil man gerne være i fred her? Sæt ring om. Hvad gør man? Sæt kryds."
+  },
+  "G1-896": {
+    "title": "Noget på nettet føles forkert",
+    "instruction": "Hvad gør du først? Skriv 1, 2 og 3. Er det klogt? Sæt ring om."
+  },
+  "G1-024": {
+    "title": "Påske: Bibelen fortæller, og sådan gør vi",
+    "instruction": "Hvilket ord passer til billedet? Træk streger. Farv påskeægget."
+  },
+  "K-780": {
+    "title": "Kirke, moské og synagoge: hvor mødes man?",
+    "instruction": "Hvilken bygning er det? Træk streger. Tegn et sted, hvor man mødes."
+  },
+  "G1-046": {
+    "title": "Vi besøger kirken og kirkegården",
+    "instruction": "Find stedet på tegningen. Skriv bogstavet. Træk streger."
+  },
+  "G3-095": {
+    "title": "Når et barn får et navn: dåb og navnefest",
+    "instruction": "Hør om to familier. Er det dåb eller navnefest? Sæt ring om. Tegn."
+  },
+  "G2-910": {
+    "title": "To familier fejrer: eid og jul",
+    "instruction": "Hvem gør det i fortællingen? Sæt ring om. Tegn mad til en fest."
+  },
+  "G1-778": {
+    "title": "På opdagelse i lokalområdet",
+    "instruction": "Gå på opdagelse. Sæt kryds ved det, I ser. Tegn noget fra turen."
+  },
+  "G1-959": {
+    "title": "Steder i vores by",
+    "instruction": "Hvad gør man der? Træk streger. Tegn et sted, du kender."
+  },
+  "G1-855": {
+    "title": "Mange jobs, ét rugbrød",
+    "instruction": "Hvad sker først? Skriv 1, 2, 3 og 4. Tegn din egen rugbrødsmad."
+  },
+  "G1-661": {
+    "title": "Vi passer på vores sted",
+    "instruction": "Find fem stykker affald, og sæt ring om dem. Passer vi på? Sæt ring om."
+  },
+  "G1-177": {
+    "title": "Danmark på kortet: Jylland og de mange øer",
+    "instruction": "Farv Danmark grønt og vandet blåt. Hvad hedder stedet? Skriv navnet."
+  },
+  "G1-176": {
+    "title": "Flaget, kongen og dronningen",
+    "instruction": "Hvilket flag er dansk? Sæt kryds. Farv flaget. Hvad er rigtigt? Sæt kryds."
   }
 }

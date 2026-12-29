@@ -2987,6 +2987,14 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-29 (8): Danish pages for the world around us in 1. klasse live (be82d9ef5)
+
+- LIVE: 83 types, 1,245 sheets (prefix yth, paper only, not for search): natur/teknologi, kristendomskundskab, samfund, trafik, sundhed. Five new Danish types (map of Denmark, flag and royal house, Morten and the geese, the creation, David and Goliath) with their teaching points and curriculum rows.
+- One native and pedagogical review (4 must, 60 should, no key wrong), one fix round, all in. Body and private life: the teacher page says that nobody may touch a child under the swimwear, also when the child says yes, and that the child always tells an adult; the gate holds these sentences.
+- Checked live: 8 sheets at their addresses, homepage, hubs. "IDENTITY FAIL 2" of this release = the Italian homepage title and heading changed on purpose.
+- **Trap:** a new Danish point needs its row in `curricula/da/crosswalk-authored.json` (and the Christian ones also in `crosswalk-kristendom-authored.json`) before the release: `none-points.js da` writes only the other languages.
+- Started: units of the same subjects (da-u-world-1, 18 units).
+
 ## 2026-12-29 (7): Danish maths of 2. and 3. klasse live; the first two Italian units live (13:33)
 - Live and checked: 32 Danish maths and thinking units, the page Fælles Mål i matematik, substitute lessons (48 addresses answer, text fit 0 findings at four widths).
 - Live: the first Italian unit pages (4 types, 60 sheets, measuring in classe prima).

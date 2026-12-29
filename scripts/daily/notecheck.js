@@ -5,6 +5,7 @@
 //   node scripts/daily/notecheck.js <loc> <list.json> <notes file or folder> … [--view[=<unit key or number>]]
 //   without --view: per lesson the words, sums and times of routine, words and mistake that are an ANSWER (level 1-3, copies 1-5)
 //   --view: also what the main and the exit sheet print, then the sentences of the note that speak of a sheet: read them against each other
+//   --pages=<folder>: the saved text of live pages, for the types with a picture theme (they are not built here)
 //   --prove: the program finds planted answers and leaves other words alone
 // A hit is read, not obeyed: an everyday word may stand. An example that is an item of a copy goes out of the note.
 'use strict';
@@ -57,7 +58,12 @@ const A = process.argv.slice(2).filter((a) => !a.startsWith('--')), [loc, list, 
 if (!src.length) { console.log('node scripts/daily/notecheck.js <loc> <list.json> <notes> … [--view[=unit]] | --prove'); process.exit(1); }
 const N = {}; for (const f of src.flatMap((s) => fs.statSync(s).isDirectory() ? fs.readdirSync(s).filter((x) => x.endsWith('.js')).map((x) => path.join(s, x)) : [s])) Object.assign(N, require(path.resolve(f)).points || {});
 const L = JSON.parse(fs.readFileSync(list, 'utf8')).units, T = new Map(require(path.join(WG, 'lib', 'load-types.js')).loadAllTypes().map((t) => [t.id, t])), C = {};
-const get = (id) => C[id] || (C[id] = T.has(id) ? Object.assign(pages(T.get(id), loc), { id }) : { id, err: 'no such type', ans: {}, sums: {}, all: new Set(), n: 0 });
+// a page with a picture theme is not built here: its text comes from the writer's saved live pages (--pages=<folder>, files <slug>.txt): words and sums that stand on it, no keys
+const dir = (process.argv.find((x) => x.startsWith('--pages=')) || '').slice(8), files = dir ? fs.readdirSync(dir).filter((f) => f.endsWith('.txt')) : [];
+const saved = (id) => { const c = id.toLowerCase().replace('-', ''), f = files.filter((x) => new RegExp('(?<![a-z0-9])' + c + '(?![0-9])').test(x)).sort((a, b) => a.length - b.length || (a < b ? -1 : 1)); if (!f.length) return null; const R = { id, main: '', exit: '', ans: {}, sums: {}, all: new Set(), n: f.length };
+  f.forEach((x, i) => { const t = clean(fs.readFileSync(path.join(dir, x), 'utf8').split('\f')[0]); if (!i) R.main = '(' + x + ') ' + t; if (i === 1) R.exit = '(' + x + ') ' + t; calc(t).forEach((q) => (R.sums[q] = R.sums[q] || []).push('L2 copy ' + (i + 1))); words(t).forEach((w) => R.all.add(w)); }); return R; };
+const get0 = (id) => C[id] || (C[id] = T.has(id) ? Object.assign(pages(T.get(id), loc), { id }) : { id, err: 'no such type', ans: {}, sums: {}, all: new Set(), n: 0 });
+const get = (id) => { const x = get0(id); if (x.err && !x.n) { const y = saved(id); if (y) C[id] = y; } return C[id]; };
 const ids = [...new Set(L.flatMap((u) => u.points.flatMap((p) => p.types || [])))]; ids.forEach(get);
 const df = {}; for (const id of ids) for (const x of C[id].all) df[x] = (df[x] || 0) + 1; const lim = Math.max(3, ids.length / 8), nd = {}, noteWords = (m) => words([m.title, m.routine, ...Object.values(m.note || {})].join(' '));
 for (const m of Object.values(N)) for (const x of new Set(noteWords(m))) nd[x] = (nd[x] || 0) + 1; const nlim = Math.max(3, Object.keys(N).length / 14), common = (x) => (df[x] || 0) > lim || nd[x] > nlim;

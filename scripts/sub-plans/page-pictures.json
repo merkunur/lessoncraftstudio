@@ -846,16 +846,15 @@
   },
   "alfabetisk-raekkefoelge-objekter-sh-g1263-2": {
    "pictures": [
-    "comb",
-    "hoodie",
-    "kettle",
-    "telescope"
+    "jacket",
+    "key",
+    "shorts",
+    "whistle"
    ],
    "words": [
-    "elkedel",
-    "hættetrøje",
-    "kam",
-    "teleskop"
+    "fløjte",
+    "jakke",
+    "shorts"
    ]
   },
   "alfabetisk-rekkefolge-blomster-g1263-5": {
@@ -12693,7 +12692,6 @@
   "diagrammer-koretojer-g1142": {
    "pictures": [
     "subway",
-    "taxi",
     "yacht"
    ],
    "words": []
@@ -22416,7 +22414,6 @@
    "pictures": [
     "bee",
     "cheese",
-    "comb",
     "goat",
     "igloo",
     "jacket",
@@ -22430,7 +22427,6 @@
     "book",
     "bus",
     "cloud",
-    "comb",
     "cow",
     "cup",
     "leg",
@@ -22510,7 +22506,6 @@
   },
   "forstavelser-endelser-og-rodord-g1397-4": {
    "pictures": [
-    "comb",
     "fish",
     "pig",
     "saxophone",
@@ -22939,7 +22934,6 @@
     "backpack",
     "beanie",
     "book",
-    "comb",
     "flower",
     "jacket",
     "mittens",
@@ -23003,7 +22997,6 @@
    "pictures": [
     "beanie",
     "cake",
-    "comb",
     "hammer",
     "mittens",
     "rake",
@@ -23039,7 +23032,9 @@
     "columbine",
     "sunflower"
    ],
-   "words": []
+   "words": [
+    "kasse"
+   ]
   },
   "gange-tabel-farver-g2216-3": {
    "pictures": [
@@ -23048,7 +23043,9 @@
     "scarlet",
     "white"
    ],
-   "words": []
+   "words": [
+    "kasse"
+   ]
   },
   "gange-tabel-folelser-g3309-3": {
    "pictures": [
@@ -23057,7 +23054,9 @@
     "happy",
     "merry"
    ],
-   "words": []
+   "words": [
+    "kasse"
+   ]
   },
   "gange-tabel-frugter-g2216-5": {
    "pictures": [
@@ -23066,7 +23065,9 @@
     "orange",
     "strawberry"
    ],
-   "words": []
+   "words": [
+    "kasse"
+   ]
   },
   "gange-tabel-hjem-sh-g2210-4": {
    "pictures": [
@@ -23099,7 +23100,9 @@
     "plate",
     "refrigerator"
    ],
-   "words": []
+   "words": [
+    "kasse"
+   ]
   },
   "gange-tabel-morgenmad-g2210-5": {
    "pictures": [
@@ -23139,9 +23142,8 @@
   "gange-tabel-ting-der-flyver-g2211-55": {
    "pictures": [
     "bee",
-    "beetle",
     "eagle",
-    "flamingo"
+    "swan"
    ],
    "words": []
   },
@@ -23161,11 +23163,12 @@
     "wheelbarrow",
     "wrench"
    ],
-   "words": []
+   "words": [
+    "kasse"
+   ]
   },
   "gange-tabel-zoodyr-g3301-3": {
    "pictures": [
-    "camel",
     "koala",
     "wolf"
    ],
@@ -23951,8 +23954,7 @@
   "geometri-frugter-g2247": {
    "pictures": [
     "orange",
-    "pineapple",
-    "watermelon"
+    "pineapple"
    ],
    "words": []
   },
@@ -30257,28 +30259,24 @@
   },
   "hv-ord-g1373-2": {
    "pictures": [
-    "beach",
-    "koala",
-    "orangutan"
+    "bed",
+    "bucket"
    ],
    "words": [
-    "koalaer"
+    "mangoer"
    ]
   },
   "hv-ord-g1373-3": {
    "pictures": [
-    "avocado",
-    "hippopotamus",
-    "pool"
+    "helicopter"
    ],
-   "words": [
-    "avocadoer"
-   ]
+   "words": []
   },
   "hv-ord-g1373-4": {
    "pictures": [
-    "rhinoceros",
-    "slide"
+    "apricot",
+    "beach",
+    "doll"
    ],
    "words": []
   },
@@ -30304,7 +30302,7 @@
   "hv-ord-g2356-3": {
    "pictures": [],
    "words": [
-    "føl"
+    "biler"
    ]
   },
   "hv-ord-g2356-4": {
@@ -49304,25 +49302,25 @@
   },
   "laes-og-farvelaeg-hjem-sh-g1409-4": {
    "pictures": [
-    "armchair",
+    "blender",
     "calendar",
+    "clock",
     "cup",
     "dresser",
     "fan",
-    "fishbowl",
+    "lamp",
     "microwave",
-    "mixer",
-    "oven",
-    "pot",
+    "refrigerator",
     "speaker",
-    "teapot"
+    "teapot",
+    "toaster"
    ],
    "words": [
-    "akvarier",
-    "håndmixere",
+    "højttalere",
     "kalendere",
     "kopper",
-    "lænestole",
+    "køleskabe",
+    "lamper",
     "mikrobølgeovne",
     "tekander",
     "ventilatorer"
@@ -49370,14 +49368,14 @@
     "blender",
     "bottle",
     "bowl",
-    "jar",
-    "spoon"
+    "fork",
+    "teacup"
    ],
    "words": [
     "blendere",
-    "krukker",
-    "skeer",
-    "skåle"
+    "flasker",
+    "gafler",
+    "tekopper"
    ]
   },
   "laes-og-farvelaeg-legetoj-sh-g1252": {
@@ -49431,14 +49429,14 @@
    "pictures": [
     "armchair",
     "bowl",
-    "couch",
-    "stool",
-    "wardrobe"
+    "dresser",
+    "sofa",
+    "stool"
    ],
    "words": [
-    "garderober",
+    "kommoder",
     "lænestole",
-    "sofaer",
+    "skåle",
     "taburetter"
    ]
   },
@@ -49491,21 +49489,20 @@
   },
   "laes-og-farvelaeg-strand-sh-2-g1242-57": {
    "pictures": [
-    "bag",
     "boat",
     "camera",
     "crab",
-    "seashell",
+    "sandcastle",
     "signpost",
     "snorkel",
-    "surfboard",
-    "umbrella"
+    "suitcase",
+    "watermelon"
    ],
    "words": [
-    "kameraer",
     "krabber",
-    "paraplyer",
-    "surfbrædder",
+    "sandslotte",
+    "snorkler",
+    "vandmeloner",
     "vejvisere"
    ]
   },
@@ -60468,10 +60465,10 @@
   },
   "logikopgaver-frugter-g1349-5": {
    "pictures": [
+    "banana",
     "kiwi",
     "lemon",
     "pear",
-    "pineapple",
     "strawberry",
     "watermelon"
    ],
@@ -60479,30 +60476,30 @@
   },
   "logikopgaver-frugter-g2344": {
    "pictures": [
+    "apple",
     "banana",
-    "cherry",
     "kiwi",
     "pear",
     "pineapple",
-    "strawberry"
+    "watermelon"
    ],
    "words": []
   },
   "logikopgaver-frugter-g2345-4": {
    "pictures": [
     "apple",
-    "cherry",
+    "banana",
     "kiwi",
     "lemon",
-    "strawberry",
-    "watermelon"
+    "pineapple",
+    "strawberry"
    ],
    "words": []
   },
   "logikopgaver-frugter-g3378-4": {
    "pictures": [
     "apple",
-    "cherry",
+    "banana",
     "kiwi",
     "lemon",
     "pear",
@@ -60516,7 +60513,6 @@
    "pictures": [
     "fish",
     "frog",
-    "hamster",
     "mouse",
     "parrot",
     "rabbit"
@@ -60528,7 +60524,6 @@
     "cat",
     "dog",
     "frog",
-    "hamster",
     "mouse",
     "rabbit"
    ],
@@ -60602,7 +60597,6 @@
   },
   "logikopgaver-zoodyr-g1349-4": {
    "pictures": [
-    "camel",
     "elephant",
     "giraffe",
     "kangaroo",
@@ -67641,8 +67635,7 @@
   "maaling-grontsager-g2235-3": {
    "pictures": [
     "cucumber",
-    "spinach",
-    "tomato"
+    "spinach"
    ],
    "words": []
   },
@@ -72288,7 +72281,6 @@
   "monstre-koretojer-k047": {
    "pictures": [
     "airplane",
-    "ambulance",
     "bicycle",
     "car",
     "forklift",
@@ -72297,7 +72289,6 @@
     "sailboat",
     "skateboard",
     "subway",
-    "taxi",
     "tractor",
     "yacht"
    ],
@@ -72307,7 +72298,6 @@
    "pictures": [
     "airplane",
     "car",
-    "cards",
     "crayons",
     "dice",
     "dinosaur",
@@ -77926,22 +77916,22 @@
   },
   "ordenstal-dinosaurer-k320-68": {
    "pictures": [
+    "allosaurus",
     "apatosaurus",
     "argentinosaurus",
     "brachiosaurus",
     "brontosaurus",
-    "deinonychus",
     "dimetrodon",
     "diplodocus",
     "giganotosaurus",
+    "ichthyosaurus",
     "iguanodon",
     "maiasaura",
-    "mosasaurus",
     "oviraptor",
     "pachycephalosaurus",
-    "parasaurolophus",
-    "plesiosaurus",
-    "therizinosaurus"
+    "stegosaurus",
+    "styracosaurus",
+    "triceratops"
    ],
    "words": []
   },
@@ -78056,24 +78046,22 @@
   "ordenstal-i-supermarkedet-k320-52": {
    "pictures": [
     "bacon",
-    "cart",
-    "cereal",
-    "cherry",
+    "basket",
+    "carrot",
+    "cookie",
     "corn",
+    "cucumber",
     "donut",
-    "garlic",
+    "grapes",
     "jam",
-    "kiwi",
     "lemon",
-    "lettuce",
     "milk",
-    "orange",
-    "pear",
-    "rice",
-    "salt",
+    "pepper",
+    "sauce",
+    "sausage",
+    "shampoo",
     "strawberry",
-    "tomato",
-    "water"
+    "toothbrush"
    ],
    "words": []
   },
@@ -82825,7 +82813,6 @@
     "drum",
     "farmer",
     "female-singer",
-    "hamster",
     "jacket",
     "librarian",
     "nurse",
@@ -82884,7 +82871,6 @@
     "drum",
     "farmer",
     "female-singer",
-    "hamster",
     "librarian",
     "musician",
     "photographer",
@@ -84186,7 +84172,6 @@
   },
   "placering-koretojer-k066": {
    "pictures": [
-    "ambulance",
     "ferry",
     "tractor"
    ],
@@ -84194,7 +84179,6 @@
   },
   "placering-legetoj-k067": {
    "pictures": [
-    "cards",
     "chess",
     "crayons",
     "rocket",
@@ -89520,11 +89504,11 @@
   "regnehistorier-klassevaerelse-g3485-5": {
    "pictures": [],
    "words": [
+    "blyanter",
     "lastbil",
     "pakker",
     "penne",
-    "tuscher",
-    "viskelædere"
+    "tuscher"
    ]
   },
   "regnehistorier-klassevaerelse-s-h-g3371-6": {
@@ -89536,19 +89520,21 @@
     "notesbøger",
     "pose",
     "poser",
-    "tallerkener",
     "tuscher"
    ]
   },
   "regnehistorier-kokken-sh-g3375-2": {
    "pictures": [
     "fork",
-    "glass"
+    "teapot"
    ],
    "words": [
     "gafler",
-    "glas",
-    "tallerkener"
+    "kurv",
+    "kurve",
+    "pose",
+    "poser",
+    "tekander"
    ]
   },
   "regnehistorier-kokkenredskaber-g1570-4": {
@@ -92594,12 +92580,12 @@
     "mouse"
    ],
    "words": [
+    "elefant",
     "krus",
     "negl",
     "sand",
     "snegl",
-    "snemand",
-    "vaffel"
+    "snemand"
    ]
   },
   "rimord-g1346": {
@@ -92883,21 +92869,20 @@
   },
   "rimord-k352-2-us": {
    "pictures": [
-    "bag",
-    "book",
-    "bottle",
-    "bucket",
+    "banana",
+    "cap",
+    "eagle",
+    "elephant",
+    "folder",
     "hat",
     "heart",
+    "horse",
     "house",
-    "lemon",
-    "mirror",
     "mouse",
-    "penguin",
     "pie",
-    "rose",
-    "shoe",
-    "swan"
+    "rabbit",
+    "vest",
+    "xylophone"
    ],
    "words": []
   },
@@ -97281,7 +97266,6 @@
     "nose",
     "rainbow",
     "star",
-    "tongue",
     "whistle"
    ],
    "words": []
@@ -97297,7 +97281,6 @@
     "nose",
     "sand",
     "telephone",
-    "tongue",
     "violin"
    ],
    "words": []
@@ -97312,8 +97295,7 @@
     "guitar",
     "hand",
     "nose",
-    "rainbow",
-    "tongue"
+    "rainbow"
    ],
    "words": []
   },
@@ -97328,7 +97310,6 @@
     "nose",
     "rainbow",
     "rose",
-    "tongue",
     "whistle"
    ],
    "words": []
@@ -97342,8 +97323,7 @@
     "moon",
     "nose",
     "piano",
-    "rose",
-    "tongue"
+    "rose"
    ],
    "words": []
   },
@@ -97357,7 +97337,6 @@
     "hand",
     "nose",
     "onion",
-    "tongue",
     "xylophone"
    ],
    "words": []
@@ -100478,12 +100457,12 @@
     "whale"
    ],
    "words": [
-    "fisk",
-    "hval",
+    "måge",
     "pingvin",
-    "rensdyr",
+    "ræv",
     "svane",
-    "ugle"
+    "tiger",
+    "ulv"
    ]
   },
   "skriv-ordet-dyrehagedyr-sh-g1301-2": {
@@ -101116,20 +101095,20 @@
   },
   "skriv-til-billedet-i-supermarkedet-g2278-101": {
    "pictures": [
-    "bag",
-    "blueberry",
-    "cheese",
-    "lettuce",
-    "oil",
-    "onion"
+    "cake",
+    "cookie",
+    "lemon",
+    "peas",
+    "pineapple",
+    "toothbrush"
    ],
    "words": [
-    "blåbær",
-    "løg",
-    "olie",
-    "ost",
-    "pose",
-    "salat"
+    "ananas",
+    "citron",
+    "kage",
+    "småkage",
+    "tandbørste",
+    "ærter"
    ]
   },
   "skriv-til-billedet-klassevaerelse-g2300-3": {
@@ -101148,20 +101127,18 @@
   },
   "skriv-til-billedet-koretojer-g2278": {
    "pictures": [
-    "ambulance",
-    "canoe",
-    "car",
-    "submarine",
-    "taxi",
-    "truck"
+    "bus",
+    "construction-crane",
+    "helicopter",
+    "rocket"
    ],
    "words": [
     "ambulance",
-    "bil",
-    "kano",
-    "lastbil",
-    "taxa",
-    "ubåd"
+    "bus",
+    "helikopter",
+    "kran",
+    "raket",
+    "taxa"
    ]
   },
   "skriv-til-billedet-krybdyr-og-padder-g2299-5": {
@@ -101198,20 +101175,20 @@
   },
   "skriv-til-billedet-objekter-sh-g2300-2": {
    "pictures": [
-    "globe",
-    "guitar",
-    "kettle",
+    "hanger",
+    "iron",
     "ladder",
     "padlock",
-    "shorts"
+    "shorts",
+    "smartphone"
    ],
    "words": [
-    "elkedel",
-    "globus",
-    "guitar",
+    "bøjle",
     "hængelås",
     "shorts",
-    "stige"
+    "smartphone",
+    "stige",
+    "strygejern"
    ]
   },
   "skriv-till-bilden-djur-g2299": {
@@ -108292,7 +108269,6 @@
     "book",
     "bus",
     "car",
-    "comb",
     "house",
     "lamp",
     "lion",
@@ -108346,7 +108322,6 @@
     "banana",
     "campfire",
     "car",
-    "comb",
     "house",
     "leaf",
     "moon",
@@ -109527,7 +109502,6 @@
   },
   "stoerst-mindst-k079": {
    "pictures": [
-    "cube",
     "hexagon",
     "triangle"
    ],
@@ -110028,14 +110002,14 @@
   },
   "stort-bogstav-og-punktum-kokken-sh-g2311-2": {
    "pictures": [
-    "jar",
-    "ladle",
-    "saucepan"
+    "fork",
+    "microwave",
+    "spoon"
    ],
    "words": [
-    "kasseroller",
-    "krukker",
-    "øser"
+    "gafler",
+    "mikrobølgeovne",
+    "skeer"
    ]
   },
   "stort-bogstav-og-punktum-mad-sh-3-g2307-2": {
@@ -111608,7 +111582,6 @@
   },
   "tael-billeder-dyr-k059": {
    "pictures": [
-    "camel",
     "fox"
    ],
    "words": []
@@ -111633,9 +111606,9 @@
   },
   "tael-billeder-former-k059": {
    "pictures": [
-    "cube",
+    "circle",
     "hexagon",
-    "trapezoid"
+    "star"
    ],
    "words": []
   },
@@ -118613,7 +118586,6 @@
   "ugens-bogstav-g1711-3": {
    "pictures": [
     "chair",
-    "comb",
     "elephant",
     "fox",
     "glass",
@@ -118729,7 +118701,6 @@
   "ugens-bogstav-g1719-3": {
    "pictures": [
     "cat",
-    "comb",
     "cow",
     "crown",
     "doll",
@@ -122685,10 +122656,9 @@
   },
   "visuel-logik-camping-g3351-2": {
    "pictures": [
-    "campfire",
-    "compass",
-    "frog",
-    "map"
+    "cooler",
+    "rabbit",
+    "water"
    ],
    "words": []
   },
@@ -122852,14 +122822,12 @@
   "visuel-logik-koretojer-g1157": {
    "pictures": [
     "airplane",
-    "ambulance",
     "bicycle",
     "bus",
     "canoe",
     "car",
     "excavator",
-    "rocket",
-    "taxi"
+    "rocket"
    ],
    "words": []
   },
@@ -122874,10 +122842,9 @@
   },
   "visuel-logik-legetoj-g1158": {
    "pictures": [
-    "bicycle",
-    "car",
+    "boat",
     "chess",
-    "shovel"
+    "scooter"
    ],
    "words": [
     "kasse"
@@ -122950,8 +122917,8 @@
   "visuel-logik-rummet-sh-k068-3": {
    "pictures": [
     "earth",
+    "moon",
     "rocket",
-    "sky",
     "ufo"
    ],
    "words": []

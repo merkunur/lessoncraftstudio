@@ -87,11 +87,11 @@ module.exports = {
     },
     '1:hundreds-chart': {
       title: 'Hundredtavlen',
-      objective: 'Eleven finder tal i hundredtavlen og bruger rækker og søjler til at regne ud, hvad der mangler.',
+      objective: 'Eleven finder tal i hundredtavlen og bruger rækker og kolonner til at regne ud, hvad der mangler.',
       routine: 'Tag et par store brikker, og læg dem over tal på hundredtavlen, mens klassen kigger væk. »Hvem bor her?« Der skal gives et bevis: »Jeg ved det, fordi der står 24 lige over.« Klip bagefter en gammel tavle i stykker som et puslespil med ti brikker, og lad holdene samle den igen. Se op og ned ad en søjle. Hvad er ens hele vejen?',
       note: {
         mistake: 'Eleven tæller alle felter fra 1 for at være sikker. Det virker, men timen er gået.',
-        words: '»Hvad er der til venstre for hullet?« »Og lige over?« »Hvad ender alle tallene i søjlen på?«',
+        words: '»Hvad er der til venstre for hullet?« »Og lige over?« »Hvad ender alle tallene i kolonnen på?«',
         watch: 'Vi læser fra venstre mod højre og skifter linje, når vi rammer en hel tier. Det er ikke indlysende for alle. Et stykke papir med et hul i, der passer til et felt, giver ro for øjnene. Det andet ark går kun til 50 og er godt at begynde med for nogen.',
       },
     },

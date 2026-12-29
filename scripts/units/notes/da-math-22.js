@@ -31,7 +31,7 @@ module.exports = {
       note: {
         mistake: 'Hjørnet bliver talt i rækken og springes over i kolonnen. Så mangler der én i det andet tal.',
         words: '»Kør hånden vandret: en række. Kør den lodret: en kolonne. Hjørnet er med begge steder.«',
-        watch: 'På arket står der »søjler« om det, vi kalder kolonner. Sig begge ord en dag eller to, så falder det på plads.',
+        watch: 'Rækker ligger ned, og kolonner står op. Lad eleven vise det med hånden en dag eller to, så falder det på plads.',
       },
     },
     '2:arrays#hvor-mange-kvadrater-regn-med-gange': {

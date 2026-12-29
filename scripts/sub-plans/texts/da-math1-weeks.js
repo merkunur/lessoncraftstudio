@@ -194,9 +194,9 @@ add('1:mazes', 'G1-423',
   'Tegn to snore, der krydser hinanden, på tavlen. »Hvor ender den her?« En elev følger den med fingeren. På arket gør man det samme. Vis, at man går lige videre, når to snore krydser hinanden.',
   'Tegn snoren over med en farve. Så forsvinder den ikke, når de krydser hinanden.');
 add('1:picture-sudoku', 'G1-158',
-  '»I hver række, i hver søjle og i hver kasse skal hvert billede være med én gang. Hvem mangler?«',
+  '»I hver række, i hver kolonne og i hver kasse skal hvert billede være med én gang. Hvem mangler?«',
   'Skriv de fire billeder på tavlen med hver sin lille tegning. Find den række på arket, hvor der er flest i forvejen. »Hvem er der ikke?« Skriv eller tegn det sammen.',
-  'Peg på de fire billeder ét ad gangen: »Er du i rækken? Er du i søjlen?« Den, der ikke er der, skal ind.');
+  'Peg på de fire billeder ét ad gangen: »Er du i rækken? Er du i kolonnen?« Den, der ikke er der, skal ind.');
 add('1:picture-analogies', 'G1-157',
   '»Se på de to første. Hvad er der sket fra det ene til det andet? Det samme skal ske med det næste.«',
   'Tegn en stor bold og en lille bold på tavlen. Tegn så en stor stjerne. »Hvad skal der stå ved siden af?« Lad eleverne sige reglen: »Den bliver lille.« Sæt så ord på det første par på arket.',

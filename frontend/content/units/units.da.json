@@ -5742,7 +5742,7 @@
      "paper": [
       {
        "type": "K-002",
-       "title": "Tæl og indkreds",
+       "title": "Tæl, og sæt ring om tallet",
        "core": "tael-billeder-dyr-k002"
       },
       {
@@ -5760,7 +5760,7 @@
      },
      "exit": {
       "slug": "tael-billeder-frugter-k002",
-      "title": "Tæl og indkreds"
+      "title": "Tæl, og sæt ring om tallet"
      },
      "maker": {
       "id": "counting",
@@ -6520,7 +6520,7 @@
       },
       {
        "type": "K-353",
-       "title": "Tangram: klip de 7 brikker ud og læg to figurer",
+       "title": "Tangram: klip de 7 brikker ud, og læg to figurer",
        "core": "tangram-k353",
        "landing": "tangram-klip-ud-og-laeg-to-figurer"
       }
@@ -6838,7 +6838,7 @@
       },
       {
        "type": "K-052",
-       "title": "Op-og-ned-mønstre",
+       "title": "Op og ned: hvad kommer nu?",
        "core": "monstre-dyr-k052"
       }
      ],
@@ -11444,7 +11444,7 @@
      "paper": [
       {
        "type": "G1-301",
-       "title": "Skriv ordet: ordbank og bogstavfelter",
+       "title": "Skriv ordet: ordkasse og bogstavfelter",
        "core": "skriv-ordet-koretojer-g1301",
        "easy": "skriv-ordet-let-morgenmad-g1301",
        "hard": "skriv-ordet-svaer-erhverv-g1301",
@@ -11462,7 +11462,7 @@
      "routine": "Tegn seks felter på tavlen, og skriv fire ord ved siden af: »kompas«, »tærte«, »paraply«, »bi«. Hvilke kan slet ikke passe? Først tæller man, så læser man. Klassen er detektiver, og hvert spor skal siges højt: Ordet har seks felter, og det begynder med k. På egen hånd arbejder eleverne først med hele ordbanken og den anden dag på siden, hvor kun første bogstav er givet. Et ord, der er brugt, får en lille streg i banken.",
      "exit": {
       "slug": "skriv-ordet-diverse-g1301-3",
-      "title": "Skriv ordet: ordbank og bogstavfelter"
+      "title": "Skriv ordet: ordkasse og bogstavfelter"
      },
      "maker": {
       "id": "word-writing",
@@ -11494,7 +11494,7 @@
      "paper": [
       {
        "type": "G1-258",
-       "title": "Skriv ordet med ordbank og første bogstav",
+       "title": "Skriv ordet med ordkasse og første bogstav",
        "core": "skriv-ordet-dyr-g1258",
        "easy": "skriv-ordet-let-rundt-i-huset-g1258",
        "hard": "skriv-ordet-svaer-musik-g1258",
@@ -11502,7 +11502,7 @@
       },
       {
        "type": "G1-260",
-       "title": "Skriv ordet uden ordbank",
+       "title": "Skriv ordet uden ordkasse",
        "core": "skriv-ordet-tilbehor-g1260-3",
        "easy": "skriv-ordet-let-zoodyr-g1260-5",
        "hard": "skriv-ordet-svaer-skovdyr-g1260-3",
@@ -11518,7 +11518,7 @@
      },
      "exit": {
       "slug": "skriv-ordet-insekter-og-kryb-g1258-3",
-      "title": "Skriv ordet med ordbank og første bogstav"
+      "title": "Skriv ordet med ordkasse og første bogstav"
      },
      "maker": {
       "id": "word-writing",
@@ -17514,7 +17514,7 @@
      "n": 2,
      "point": "1:hundreds-chart",
      "title": "Hundredtavlen",
-     "objective": "Eleven finder tal i hundredtavlen og bruger rækker og søjler til at regne ud, hvad der mangler.",
+     "objective": "Eleven finder tal i hundredtavlen og bruger rækker og kolonner til at regne ud, hvad der mangler.",
      "standards": [
       {
        "rel": "teaches",
@@ -17532,7 +17532,7 @@
      "paper": [
       {
        "type": "G1-129",
-       "title": "Hundredetavlen",
+       "title": "Hundredtavlen",
        "core": "hundredfelt-dyr-g1129",
        "easy": "hundredfelt-let-musik-g1129",
        "hard": "hundredfelt-svaer-strand-g1129"
@@ -17554,11 +17554,11 @@
      "screen": {
       "kind": "page",
       "slug": "hundredfelt-uddannelse-sh-g1129-2",
-      "title": "Hundredetavlen"
+      "title": "Hundredtavlen"
      },
      "exit": {
       "slug": "hundredfelt-frugter-g1129",
-      "title": "Hundredetavlen"
+      "title": "Hundredtavlen"
      },
      "maker": {
       "id": "number-sequences",
@@ -17568,7 +17568,7 @@
      },
      "note": {
       "mistake": "Eleven tæller alle felter fra 1 for at være sikker. Det virker, men timen er gået.",
-      "words": "»Hvad er der til venstre for hullet?« »Og lige over?« »Hvad ender alle tallene i søjlen på?«",
+      "words": "»Hvad er der til venstre for hullet?« »Og lige over?« »Hvad ender alle tallene i kolonnen på?«",
       "watch": "Vi læser fra venstre mod højre og skifter linje, når vi rammer en hel tier. Det er ikke indlysende for alle. Et stykke papir med et hul i, der passer til et felt, giver ro for øjnene. Det andet ark går kun til 50 og er godt at begynde med for nogen."
      },
      "planDays": 2,
@@ -18923,7 +18923,7 @@
      "paper": [
       {
        "type": "G1-349",
-       "title": "Logikopgaver med billedspor: streg ud, og find",
+       "title": "Logikopgaver med billeder: streg ud, og find",
        "core": "logikopgaver-koretojer-g1349",
        "easy": "logikopgaver-let-kaeledyr-g1349",
        "hard": "logikopgaver-svaer-bondegardsdyr-g1349",
@@ -18934,11 +18934,11 @@
      "screen": {
       "kind": "page",
       "slug": "logikopgaver-bondegardsdyr-g1349-3",
-      "title": "Logikopgaver med billedspor: streg ud, og find"
+      "title": "Logikopgaver med billeder: streg ud, og find"
      },
      "exit": {
       "slug": "logikopgaver-kaeledyr-g1349-2",
-      "title": "Logikopgaver med billedspor: streg ud, og find"
+      "title": "Logikopgaver med billeder: streg ud, og find"
      },
      "maker": {
       "id": "logic-puzzles",
@@ -20733,7 +20733,7 @@
       },
       {
        "type": "G1-365",
-       "title": "Affaldssortering: tre ting jeg sorterer derhjemme",
+       "title": "Affaldssortering: tre ting, jeg sorterer derhjemme",
        "core": "affaldssortering-g1365",
        "landing": "tre-ting-jeg-sorterer-derhjemme"
       }
@@ -21797,7 +21797,7 @@
      "paper": [
       {
        "type": "G1-387",
-       "title": "Stamtræ-skabelon til børn",
+       "title": "Mit stamtræ",
        "core": "familie-og-stamtrae-g1387",
        "easy": "familie-og-stamtrae-let-g1387-2",
        "landing": "stamtrae-skabelon-til-boern"
@@ -27256,7 +27256,7 @@
       },
       {
        "type": "G2-340",
-       "title": "Faktakort med ordbank",
+       "title": "Faktakort med ordkasse",
        "core": "faktakort-om-dyr-skovdyr-g2340",
        "landing": "faktakort-om-dyr-med-ordbank"
       }
@@ -29739,7 +29739,7 @@
      "paper": [
       {
        "type": "G2-211",
-       "title": "Rækker og søjler",
+       "title": "Rækker og kolonner",
        "core": "gange-tabel-frugter-g2211",
        "easy": "gange-tabel-let-i-supermarkedet-g2211-2",
        "hard": "gange-tabel-svaer-i-supermarkedet-g2211-104"
@@ -29766,7 +29766,7 @@
      },
      "exit": {
       "slug": "gange-tabel-koretojer-g2211",
-      "title": "Rækker og søjler"
+      "title": "Rækker og kolonner"
      },
      "maker": {
       "id": "multiplication-division",
@@ -29777,7 +29777,7 @@
      "note": {
       "mistake": "Hjørnet bliver talt i rækken og springes over i kolonnen. Så mangler der én i det andet tal.",
       "words": "»Kør hånden vandret: en række. Kør den lodret: en kolonne. Hjørnet er med begge steder.«",
-      "watch": "På arket står der »søjler« om det, vi kalder kolonner. Sig begge ord en dag eller to, så falder det på plads."
+      "watch": "Rækker ligger ned, og kolonner står op. Lad eleven vise det med hånden en dag eller to, så falder det på plads."
      },
      "planDays": 2,
      "days": 2
@@ -30839,7 +30839,7 @@
      "paper": [
       {
        "type": "G2-312",
-       "title": "Læs kalenderen: find datoen og tæl dagene",
+       "title": "Læs kalenderen: find datoen, og tæl dagene",
        "core": "kalenderen-g2312",
        "easy": "kalenderen-let-g2312-7",
        "hard": "kalenderen-svaer-g2312-12",
@@ -30859,11 +30859,11 @@
      "screen": {
       "kind": "page",
       "slug": "kalenderen-g2312-3",
-      "title": "Læs kalenderen: find datoen og tæl dagene"
+      "title": "Læs kalenderen: find datoen, og tæl dagene"
      },
      "exit": {
       "slug": "kalenderen-g2312-2",
-      "title": "Læs kalenderen: find datoen og tæl dagene"
+      "title": "Læs kalenderen: find datoen, og tæl dagene"
      },
      "maker": {
       "id": "calendar",
@@ -31090,7 +31090,7 @@
       },
       {
        "type": "G2-401",
-       "title": "Del tal op og sæt dem sammen",
+       "title": "Del tal op, og sæt dem sammen",
        "core": "tiere-og-enere-g2401",
        "easy": "tiere-og-enere-let-g2401-6",
        "hard": "tiere-og-enere-svaer-g2401-11"
@@ -32024,7 +32024,7 @@
       },
       {
        "type": "G2-302",
-       "title": "Koordinater i et 6x6-kvadratnet",
+       "title": "Koordinater i et kvadratnet på 6 x 6",
        "core": "koordinater-i-kvadratnet-g2302",
        "easy": "koordinater-i-kvadratnet-let-g2302-7",
        "hard": "koordinater-i-kvadratnet-svaer-g2302-12",
@@ -37622,7 +37622,7 @@
       },
       {
        "type": "G3-323",
-       "title": "Rund af til hundrede",
+       "title": "Rund af til hele hundreder",
        "core": "tallinje-g3323",
        "easy": "tallinje-let-g3323-7",
        "hard": "tallinje-svaer-g3323-12"
@@ -38034,7 +38034,7 @@
      "paper": [
       {
        "type": "G2-502",
-       "title": "Minus med veksling op til 1000",
+       "title": "Minus med veksling op til 1.000",
        "core": "regne-med-opstilling-g2502",
        "easy": "regne-med-opstilling-let-g2502-6",
        "hard": "regne-med-opstilling-svaer-g2502-11"
@@ -38055,7 +38055,7 @@
      },
      "exit": {
       "slug": "regne-med-opstilling-g2502-2",
-      "title": "Minus med veksling op til 1000"
+      "title": "Minus med veksling op til 1.000"
      },
      "note": {
       "mistake": "Det mindste ciffer bliver trukket fra det største, ligegyldigt hvilket der står øverst. 2 og 8 giver altid 6.",
@@ -38248,7 +38248,7 @@
      "paper": [
       {
        "type": "G3-485",
-       "title": "Regnehistorier i to trin til 1000",
+       "title": "Regnehistorier i to trin op til 1.000",
        "core": "regnehistorier-legetoj-g3485",
        "easy": "regnehistorier-let-frugter-g3485",
        "hard": "regnehistorier-svaer-tilbehor-g3485"
@@ -38257,7 +38257,7 @@
      "routine": "Klassen spiller biograf. 350 billetter ligger klar i kassen (en seddel med tallet). Første forestilling: 125 bliver solgt. Skriv et nyt tal på sedlen. Så ringer telefonen, og en skole afbestiller 40 billetter, som lægges tilbage. Endnu et tal. Hvad betød det midterste tal egentlig? Lad to elever finde på den næste dag i biografen med plus først og minus bagefter.",
      "exit": {
       "slug": "regnehistorier-tilbehor-g3485-3",
-      "title": "Regnehistorier i to trin til 1000"
+      "title": "Regnehistorier i to trin op til 1.000"
      },
      "note": {
       "mistake": "Eleven regner det første trin og er færdig. Resten af historien er aldrig blevet læst.",
@@ -40106,7 +40106,7 @@
      "paper": [
       {
        "type": "G3-315",
-       "title": "Navngiv brøken",
+       "title": "Hvilken brøk er farvet?",
        "core": "broeker-g3315",
        "easy": "broeker-let-g3315",
        "hard": "broeker-svaer-g3315",
@@ -40129,11 +40129,11 @@
      "screen": {
       "kind": "page",
       "slug": "broeker-g3315-3",
-      "title": "Navngiv brøken"
+      "title": "Hvilken brøk er farvet?"
      },
      "exit": {
       "slug": "broeker-g3315-2",
-      "title": "Navngiv brøken"
+      "title": "Hvilken brøk er farvet?"
      },
      "maker": {
       "id": "fractions",
@@ -41293,7 +41293,7 @@
      "paper": [
       {
        "type": "G2-303",
-       "title": "Koordinater i et 10x10-kvadratnet",
+       "title": "Koordinater i et kvadratnet på 10 x 10",
        "core": "koordinater-i-kvadratnet-g2303",
        "easy": "koordinater-i-kvadratnet-let-g2303-7",
        "hard": "koordinater-i-kvadratnet-svaer-g2303-12",
@@ -41312,7 +41312,7 @@
      "routine": "To makkere sidder ryg mod ryg med hvert sit tomme net. Den ene farver fem felter i hemmelighed og læser dem op: C4, D4 og så videre. Den anden farver det, der bliver sagt. Vend jer om, og sammenlign. Er der et felt, der er røget forkert, går I tilbage og finder ud af, om det var læseren eller lytteren, der byttede om.",
      "exit": {
       "slug": "koordinater-i-kvadratnet-g2303-2",
-      "title": "Koordinater i et 10x10-kvadratnet"
+      "title": "Koordinater i et kvadratnet på 10 x 10"
      },
      "maker": {
       "id": "maps-grids",

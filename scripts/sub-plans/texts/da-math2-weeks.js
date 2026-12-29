@@ -97,7 +97,7 @@ add('2:equal-groups-times', 'G2-210',
   'Spørg først: »Hvor mange grupper?« og så: »Hvor mange i hver?« Læg så sammen, en gruppe ad gangen.');
 add('2:arrays', 'G2-211',
   '»Tingene står på lige linjer. Tæl rækkerne, og tæl, hvor mange der er i hver række.«',
-  'Tegn fire rækker med fem prikker på tavlen. »Fire rækker med fem. Hvordan skriver vi det?« Skriv 4 · 5. Tæl så nedad i stedet: Der er fem kolonner med fire. På arket hedder de søjler. Det giver lige mange. Lad en elev finde en række i det første billede med fingeren.',
+  'Tegn fire rækker med fem prikker på tavlen. »Fire rækker med fem. Hvordan skriver vi det?« Skriv 4 · 5. Tæl så nedad i stedet: Der er fem kolonner med fire. Det giver lige mange. Lad en elev finde en række i det første billede med fingeren.',
   'Læg en lineal under den første række, og tæl den. Flyt linealen ned, og læg den næste række til.');
 add('2:share-and-group', 'G2-216',
   '»Alle kasser skal have lige mange. Del ud, en til hver, til der ikke er flere.«',

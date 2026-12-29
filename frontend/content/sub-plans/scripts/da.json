@@ -3897,9 +3897,9 @@
   "1:picture-sudoku": {
    "byType": {
     "G1-158": {
-     "say": "»I hver række, i hver søjle og i hver kasse skal hvert billede være med én gang. Hvem mangler?«",
+     "say": "»I hver række, i hver kolonne og i hver kasse skal hvert billede være med én gang. Hvem mangler?«",
      "first": "Skriv de fire billeder på tavlen med hver sin lille tegning. Find den række på arket, hvor der er flest i forvejen. »Hvem er der ikke?« Skriv eller tegn det sammen.",
-     "stuck": "Peg på de fire billeder ét ad gangen: »Er du i rækken? Er du i søjlen?« Den, der ikke er der, skal ind."
+     "stuck": "Peg på de fire billeder ét ad gangen: »Er du i rækken? Er du i kolonnen?« Den, der ikke er der, skal ind."
     }
    }
   },
@@ -4625,7 +4625,7 @@
    "byType": {
     "G2-211": {
      "say": "»Tingene står på lige linjer. Tæl rækkerne, og tæl, hvor mange der er i hver række.«",
-     "first": "Tegn fire rækker med fem prikker på tavlen. »Fire rækker med fem. Hvordan skriver vi det?« Skriv 4 · 5. Tæl så nedad i stedet: Der er fem kolonner med fire. På arket hedder de søjler. Det giver lige mange. Lad en elev finde en række i det første billede med fingeren.",
+     "first": "Tegn fire rækker med fem prikker på tavlen. »Fire rækker med fem. Hvordan skriver vi det?« Skriv 4 · 5. Tæl så nedad i stedet: Der er fem kolonner med fire. Det giver lige mange. Lad en elev finde en række i det første billede med fingeren.",
      "stuck": "Læg en lineal under den første række, og tæl den. Flyt linealen ned, og læg den næste række til."
     }
    }
@@ -4972,7 +4972,7 @@
     },
     "G3-407": {
      "say": "»Et tal i siden og et tal foroven mødes i et felt. Dér skriver man, hvad de giver, når de bliver ganget.«",
-     "first": "Tegn et lille skema på tavlen med 2 og 3 i siden og 20 og 30 foroven. Følg rækken og kolonnen med to fingre, til de mødes. Skriv de fire svar. Se så på arket efter rækker, der er næsten fulde, for dér kan man tælle sig frem til de tomme felter. På arket hedder kolonnerne søjler.",
+     "first": "Tegn et lille skema på tavlen med 2 og 3 i siden og 20 og 30 foroven. Følg rækken og kolonnen med to fingre, til de mødes. Skriv de fire svar. Se så på arket efter rækker, der er næsten fulde, for dér kan man tælle sig frem til de tomme felter.",
      "stuck": "Brug to lapper papir som linealer, en langs rækken og en langs kolonnen. Læg tallet i siden til det felt, der står til venstre."
     }
    }
@@ -5179,7 +5179,7 @@
    "byType": {
     "G3-351": {
      "say": "»Et felt er tomt. Se både hen ad rækken og ned ad kolonnen: Hvad er det samme, og hvad skifter?«",
-     "first": "Tegn et lille skema på tavlen: en stor og en lille stjerne, og under dem en stor cirkel og et tomt felt. »Hvad skal der stå?« En lille cirkel. Lad en elev sige begge regler højt. Den ene handler om billedet, den anden om størrelsen. Læs dem så ud af arket. På arket hedder kolonnerne søjler.",
+     "first": "Tegn et lille skema på tavlen: en stor og en lille stjerne, og under dem en stor cirkel og et tomt felt. »Hvad skal der stå?« En lille cirkel. Lad en elev sige begge regler højt. Den ene handler om billedet, den anden om størrelsen. Læs dem så ud af arket.",
      "stuck": "Beskriv det, der mangler, med to ord, før du ser på mulighederne. Stryg dem, der kun passer med det ene."
     }
    }
@@ -5188,7 +5188,7 @@
    "byType": {
     "G3-348": {
      "say": "»I hver række, hver kolonne og hver kasse skal alle seks billeder være der én gang.«",
-     "first": "Tegn de seks billeder nederst på arket op på tavlen med et bogstav hver, så man kan skrive i stedet for at tegne. Find den række, hvor der mangler færrest. Hvem er det? Tjek kolonnen og kassen, før bogstavet bliver skrevet. Brug blyant, for man må gerne ombestemme sig. På arket hedder kolonnerne søjler.",
+     "first": "Tegn de seks billeder nederst på arket op på tavlen med et bogstav hver, så man kan skrive i stedet for at tegne. Find den række, hvor der mangler færrest. Hvem er det? Tjek kolonnen og kassen, før bogstavet bliver skrevet. Brug blyant, for man må gerne ombestemme sig.",
      "stuck": "Gå de seks bogstaver igennem for et enkelt tomt felt, og stryg dem, der allerede står i rækken, kolonnen eller kassen."
     }
    }

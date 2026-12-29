@@ -83,7 +83,7 @@ add('3:times-tables', 'G3-358',
   'Vend stykket om, hvis det hjælper: 3 · 8 er det samme som 8 · 3. Eller begynd ved et, du kan, og læg til.');
 add('3:times-tables', 'G3-407',
   '»Et tal i siden og et tal foroven mødes i et felt. Dér skriver man, hvad de giver, når de bliver ganget.«',
-  'Tegn et lille skema på tavlen med 2 og 3 i siden og 20 og 30 foroven. Følg rækken og kolonnen med to fingre, til de mødes. Skriv de fire svar. Se så på arket efter rækker, der er næsten fulde, for dér kan man tælle sig frem til de tomme felter. På arket hedder kolonnerne søjler.',
+  'Tegn et lille skema på tavlen med 2 og 3 i siden og 20 og 30 foroven. Følg rækken og kolonnen med to fingre, til de mødes. Skriv de fire svar. Se så på arket efter rækker, der er næsten fulde, for dér kan man tælle sig frem til de tomme felter.',
   'Brug to lapper papir som linealer, en langs rækken og en langs kolonnen. Læg tallet i siden til det felt, der står til venstre.');
 add('3:division-sharing', 'G3-309',
   '»Bunken skal deles, så der er lige mange i hver kasse. Hvor mange bliver det?«',
@@ -183,11 +183,11 @@ add('3:parity-of-sums', 'G3-386',
   'Skriv et L eller et U over hvert tal. Se så på de to bogstaver, og tænk på makkerne.');
 add('3:two-attribute-sort~logic-cabinet', 'G3-351',
   '»Et felt er tomt. Se både hen ad rækken og ned ad kolonnen: Hvad er det samme, og hvad skifter?«',
-  'Tegn et lille skema på tavlen: en stor og en lille stjerne, og under dem en stor cirkel og et tomt felt. »Hvad skal der stå?« En lille cirkel. Lad en elev sige begge regler højt. Den ene handler om billedet, den anden om størrelsen. Læs dem så ud af arket. På arket hedder kolonnerne søjler.',
+  'Tegn et lille skema på tavlen: en stor og en lille stjerne, og under dem en stor cirkel og et tomt felt. »Hvad skal der stå?« En lille cirkel. Lad en elev sige begge regler højt. Den ene handler om billedet, den anden om størrelsen. Læs dem så ud af arket.',
   'Beskriv det, der mangler, med to ord, før du ser på mulighederne. Stryg dem, der kun passer med det ene.');
 add('3:latin-square-sudoku', 'G3-348',
   '»I hver række, hver kolonne og hver kasse skal alle seks billeder være der én gang.«',
-  'Tegn de seks billeder nederst på arket op på tavlen med et bogstav hver, så man kan skrive i stedet for at tegne. Find den række, hvor der mangler færrest. Hvem er det? Tjek kolonnen og kassen, før bogstavet bliver skrevet. Brug blyant, for man må gerne ombestemme sig. På arket hedder kolonnerne søjler.',
+  'Tegn de seks billeder nederst på arket op på tavlen med et bogstav hver, så man kan skrive i stedet for at tegne. Find den række, hvor der mangler færrest. Hvem er det? Tjek kolonnen og kassen, før bogstavet bliver skrevet. Brug blyant, for man må gerne ombestemme sig.',
   'Gå de seks bogstaver igennem for et enkelt tomt felt, og stryg dem, der allerede står i rækken, kolonnen eller kassen.');
 add('3:two-attribute-sort', 'G3-353',
   '»To cirkler går ind over hinanden. I midten står det, der passer i dem begge, og udenfor det, der ikke passer nogen steder.«',

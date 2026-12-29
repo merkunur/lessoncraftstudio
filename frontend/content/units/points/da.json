@@ -5304,10 +5304,10 @@
   },
   "1:hundreds-chart": {
    "title": "Hundredtavlen",
-   "objective": "Eleven finder tal i hundredtavlen og bruger rækker og søjler til at regne ud, hvad der mangler.",
+   "objective": "Eleven finder tal i hundredtavlen og bruger rækker og kolonner til at regne ud, hvad der mangler.",
    "note": {
     "mistake": "Eleven tæller alle felter fra 1 for at være sikker. Det virker, men timen er gået.",
-    "words": "»Hvad er der til venstre for hullet?« »Og lige over?« »Hvad ender alle tallene i søjlen på?«",
+    "words": "»Hvad er der til venstre for hullet?« »Og lige over?« »Hvad ender alle tallene i kolonnen på?«",
     "watch": "Vi læser fra venstre mod højre og skifter linje, når vi rammer en hel tier. Det er ikke indlysende for alle. Et stykke papir med et hul i, der passer til et felt, giver ro for øjnene. Det andet ark går kun til 50 og er godt at begynde med for nogen."
    },
    "routine": "Tag et par store brikker, og læg dem over tal på hundredtavlen, mens klassen kigger væk. »Hvem bor her?« Der skal gives et bevis: »Jeg ved det, fordi der står 24 lige over.« Klip bagefter en gammel tavle i stykker som et puslespil med ti brikker, og lad holdene samle den igen. Se op og ned ad en søjle. Hvad er ens hele vejen?"
@@ -6648,7 +6648,7 @@
    "note": {
     "mistake": "Hjørnet bliver talt i rækken og springes over i kolonnen. Så mangler der én i det andet tal.",
     "words": "»Kør hånden vandret: en række. Kør den lodret: en kolonne. Hjørnet er med begge steder.«",
-    "watch": "På arket står der »søjler« om det, vi kalder kolonner. Sig begge ord en dag eller to, så falder det på plads."
+    "watch": "Rækker ligger ned, og kolonner står op. Lad eleven vise det med hånden en dag eller to, så falder det på plads."
    },
    "routine": "14 stole skal stå pænt til en forestilling, og der må ikke være huller. Lad eleverne prøve med rigtige stole eller med centicubes på bordet. Nogle laver to rækker med syv, andre syv rækker med to. En enkelt lang række går også. »Kan man lave tre rækker?« Prøv, og se, hvem der må stå op."
   },

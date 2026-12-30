@@ -387,7 +387,8 @@ function buildHubs({ books, scope, live, locale = 'en', levelData = levelsOf(loc
         if (T.pictureWords) words.push(...T.pictureWords(b));
         else for (const [i, p] of (b.pics || []).entries()) {
           const ws = p.words || [];
-          const text = ` ${String((b.pages || [])[i] || '').replace(/ \| /g, ' ').toLowerCase().replace(T.notLetter, ' ')} `.replace(/\s+/g, ' ');
+          // (2026-12-30) across a comma or a full stop two words are no phrase ("il mare, onda dopo onda")
+          const text = String((b.pages || [])[i] || '').replace(/ \| /g, ' ').toLowerCase().split(/[.,;:!?…«»"“”„()–—]+/).map((x) => ` ${x.replace(T.notLetter, ' ')} `.replace(/\s+/g, ' ')).join('\n');
           const phrase = ws.join(' ');
           for (const w of ws.length > 1 && text.includes(` ${phrase.toLowerCase()} `) ? [phrase] : ws) if (w && !words.includes(w)) words.push(w);
         }

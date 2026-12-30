@@ -2987,6 +2987,16 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-30 (5): all Danish worksheets live, Italian Reading Room complete (300), Danish units of 2. klasse
+
+- LIVE: the last Danish sheets, nature and society 3. klasse (1,845; a0a3ccba3). LIVE (ae6f2c4d5): 19 units nature, history, religion, society 2. klasse, 113 lessons, checks, 6 evaluations, 86 substitute lessons (228 Danish units); text measured on 24 pages x 4 widths: 0 findings.
+- LIVE: Italian books 241 to 300 (review 11 must, 36 should), overview and level pages; level pages are titled "Letture brevi da stampare" (what teachers type).
+- 22 older Danish sheets renewed. 16,167 old Danish PDFs carry "Lavet med" instead of "Made with" (`stage-p/platform/footline`, only that line changes; it, es, pt later with LC=).
+- Danish læreplan: 57 of 57 goals taught.
+- Units 3. klasse (22 units, 130 lessons) written and reviewed (13 must, 48 should), in the fix round. Italian page package PI2 (class 1, letters and sounds, 66 types) in work.
+- **Trap:** in rel-units.sh the EXCL pattern `native/_?da` also leaves out the check files of a unit lane (`da.units-*-checks.js`): the gate stopped with "has no checkWrite". Leave out only batches still being written.
+- **Wording:** "i orden" means all right; "in order" is "i rækkefølge". Corrected in five lesson texts (out with 3. klasse).
+
 ## 2026-12-30 (2): Danish units for nature, body, community and everyday life in 0. klasse live (e275760e2)
 
 - LIVE: 17 units, 118 lessons, 17 observations and 6 of the year (A/B, oral and by pointing), 86 substitute lessons; 22 live packs got one better sentence (K-237). Danish: 164 units, 516 packs. Review 35 must, 44 should, one fix round, all in; samples read by the lead; 25 pages and 500 links 200; text fit 25 pages, 0 findings.

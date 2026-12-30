@@ -152,13 +152,13 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 71, math 54, thinking 4, science 18, social 17, theme 45 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 209 of 203 units, 1308 of 1327 lessons; short (lessons, band subject): 1-3 world 105/375 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 98 of 106 objectives taught or ruled out in 10 frameworks | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 164 of 164 | ✅ |
-| Checks of the year | math 12, literacy 12, science 6, social 6 | ✅ |
+| Units (live, by subject) | literacy 71, math 54, thinking 4, science 28, social 26, theme 45 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 228 of 203 units, 1421 of 1327 lessons; short (lessons, band subject): 1-3 world 218/375 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 99 of 106 objectives taught or ruled out in 10 frameworks | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 183 of 183 | ✅ |
+| Checks of the year | math 12, literacy 12, science 9, social 9 | ✅ |
 | Placement checks | 9 | ✅ |
-| Sub plans (Vertretung etc.) | literacy 172, math 172, science 86, social 86 | ✅ |
+| Sub plans (Vertretung etc.) | literacy 172, math 172, science 129, social 129 | ✅ |
 | Checklist / curriculum pages | 3 live; owed by the taught subjects: none (too few taught for a page: da/faelles-maal-natur-teknologi, da/faelles-maal-historie, da/faelles-maal-kristendomskundskab, da/faelles-maal-uddannelse-og-job) | ✅ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
@@ -167,11 +167,11 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Italian (it)
 
-**Not complete. Open: Readers (240 of 300 books online) · Breadth like English · Curriculum lines · Checks of the year · Placement checks · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines · Checks of the year · Placement checks · Checklist / curriculum pages · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
-| Readers (Part 8): 300 books | 240 of 300 books online, hubs live | ❌ |
+| Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
 | Units (live, by subject) | math 2 | ✅ |
 | Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 2 of 203 units, 10 of 1327 lessons; short (lessons, band subject): 1-3 math 10/186, K literacy 0/96, K math 0/64, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
 | Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 14 of 343 objectives taught or ruled out in 21 frameworks; no units: indicazioni-2012-italiano, indicazioni-2012-storia, indicazioni-2012-geografia, indicazioni-2012-scienze, indicazioni-2012-tecnologia, indicazioni-2025-italiano, indicazioni-2025-storia, indicazioni-2025-geografia, indicazioni-2025-scienze, indicazioni-2025-tecnologia, indicazioni-2025-infanzia, linee-guida-2024-educazione-civica, linee-guida-2024-educazione-civica-infanzia, indicazioni-2012-italiano-traguardi, indicazioni-2012-storia-traguardi, indicazioni-2012-geografia-traguardi, indicazioni-2012-scienze-traguardi, indicazioni-2012-tecnologia-traguardi | ❌ |

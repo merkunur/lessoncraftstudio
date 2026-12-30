@@ -750,6 +750,10 @@
    ],
    "by": "code"
   },
+  "P:kitchen-scale": {
+   "none": "the point names no standard of these documents (\"READINESS:kitchen-scale\")",
+   "by": "code"
+  },
   "K:weigh-with-a-balance": {
    "rows": [
     {
@@ -11872,6 +11876,10 @@
    ],
    "by": "code"
   },
+  "2:denmark-cities-and-bridges": {
+   "none": "the point names no standard of these documents (\"READINESS:denmark-cities-and-bridges\")",
+   "by": "code"
+  },
   "2:landform-model": {
    "rows": [
     {
@@ -13762,6 +13770,10 @@
    "by": "review",
    "noneSchool": "Telling how one is like a friend and different is a goal of the Head Start ELOF (P-SE 9); C3 names no Kindergarten standard for it."
   },
+  "P:look-first-then-join": {
+   "none": "the point names no standard of these documents (\"READINESS:look-first-then-join\")",
+   "by": "code"
+  },
   "K:everyone-in-our-group": {
    "rows": [
     {
@@ -15317,9 +15329,17 @@
    "none": "no goal of the documents registered here names religions or festivals",
    "by": "review"
   },
+  "2:joseph-and-his-brothers": {
+   "none": "the point names no standard of these documents (\"READINESS:joseph-and-his-brothers\")",
+   "by": "code"
+  },
   "2:moses-and-pesach": {
    "none": "no goal of the documents registered here names religions or festivals",
    "by": "review"
+  },
+  "2:jonah-and-the-whale": {
+   "none": "the point names no standard of these documents (\"READINESS:jonah-and-the-whale\")",
+   "by": "code"
   },
   "2:diwali-rama-sita": {
    "rows": [
@@ -15507,6 +15527,14 @@
     }
    ],
    "by": "review"
+  },
+  "2:nativity-play": {
+   "none": "the point names no standard of these documents (\"READINESS:nativity-play\")",
+   "by": "code"
+  },
+  "2:three-wise-men-hymn": {
+   "none": "the point names no standard of these documents (\"READINESS:three-wise-men-hymn\")",
+   "by": "code"
   },
   "2:dutch-holidays": {
    "rows": [
@@ -15863,6 +15891,14 @@
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the temples of Hindus and Buddhists",
    "by": "review"
   },
+  "2:zacchaeus-in-the-tree": {
+   "none": "the point names no standard of these documents (\"READINESS:zacchaeus-in-the-tree\")",
+   "by": "code"
+  },
+  "2:the-good-samaritan": {
+   "none": "the point names no standard of these documents (\"READINESS:the-good-samaritan\")",
+   "by": "code"
+  },
   "2:golden-rule": {
    "rows": [
     {
@@ -15891,6 +15927,10 @@
    "none": "the point names no standard of these documents (\"READINESS:local-church-long-ago\")",
    "by": "code"
   },
+  "2:pentecost": {
+   "none": "the point names no standard of these documents (\"READINESS:pentecost\")",
+   "by": "code"
+  },
   "2:patterns-in-holy-buildings": {
    "rows": [
     {
@@ -15910,6 +15950,10 @@
     }
    ],
    "by": "review"
+  },
+  "2:interview-a-worker": {
+   "none": "the point names no standard of these documents (\"READINESS:interview-a-worker\")",
+   "by": "code"
   },
   "2:service-to-community": {
    "rows": [
@@ -18358,6 +18402,10 @@
    "none": "the point names no standard of these documents (\"READINESS:emergency-call\")",
    "by": "code"
   },
+  "2:first-aid-in-four-steps": {
+   "none": "the point names no standard of these documents (\"READINESS:first-aid-in-four-steps\")",
+   "by": "code"
+  },
   "2:tool-safety": {
    "none": "the point names no standard of these documents (\"READINESS:tool-safety\")",
    "by": "code"
@@ -19620,6 +19668,10 @@
    ],
    "by": "review",
    "noneSchool": "Creativity in thinking is a goal of the Head Start ELOF (P-ATL 12); the national arts standards name no Kindergarten counterpart for an open drawing starter."
+  },
+  "P:gaekkebrev": {
+   "none": "the point names no standard of these documents (\"READINESS:gaekkebrev\")",
+   "by": "code"
   },
   "1:how-to-draw": {
    "none": "the point names no standard of these documents (\"ART\")",

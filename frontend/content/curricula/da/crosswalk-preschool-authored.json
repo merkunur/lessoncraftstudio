@@ -6030,6 +6030,61 @@
     }
    ],
    "why": "Each row holds one kind: order in two directions."
+  },
+  "P:look-first-then-join": {
+   "rows": [
+    {
+     "id": "DPL.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.1.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sees three good ways into a game (watch, do something beside it, ask) and marks the one it would like to try: reading a game from outside, and moving between looking on and taking the first step."
+  },
+  "P:kitchen-scale": {
+   "rows": [
+    {
+     "id": "DPL.5.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child lifts, guesses which thing is heaviest and finds out on a digital kitchen scale: a real tool, a feeling for size, and the pair of words light and heavy."
+  },
+  "P:gaekkebrev": {
+   "rows": [
+    {
+     "id": "DPL.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tears or cuts its own gækkebrev, puts a dot for every letter of its name and gives it away: making something, a Danish custom, form by folding and cutting, one dot for each letter, and a first letter to somebody."
   }
  }
 }

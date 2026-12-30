@@ -905,6 +905,106 @@
     }
    ],
    "why": "The story of David and Goliath is put in order and retold; children say what courage is."
+  },
+  "2:joseph-and-his-brothers": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The story of Joseph is put in order and retold, and the child thinks about forgiving."
+  },
+  "2:jonah-and-the-whale": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The story of Jonah is put in order and retold."
+  },
+  "2:nativity-play": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Christmas gospel as the class plays it: who says what and in which order."
+  },
+  "2:three-wise-men-hymn": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A Danish Christmas hymn and the story behind it."
+  },
+  "2:zacchaeus-in-the-tree": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The story of Zacchaeus is retold, and what it means to put something right."
+  },
+  "2:the-good-samaritan": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The parable is retold and moved to the school yard: a Bible story and its ethics."
+  },
+  "2:pentecost": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What Pentecost is in the church and the story it stands on."
+  },
+  "2:interview-a-worker": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "UJ.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child asks an adult about the working day and writes down the answers."
   }
  }
 }

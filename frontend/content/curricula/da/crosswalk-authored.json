@@ -20887,6 +20887,74 @@
   "1:symbols-of-denmark": {
    "none": "no Danish Common Goal registered here asks for the flag, the king and the queen in class 1; the page belongs to the unit about our own place",
    "review": "da-world-1, 2026-12-29"
+  },
+  "P:look-first-then-join": {
+   "none": "a point of the years before school: no goal of the børnehaveklasse or the school subjects asks for it; the objectives of the pædagogiske læreplan stand in crosswalk-preschool-authored.json",
+   "review": "da-p-pages"
+  },
+  "P:kitchen-scale": {
+   "none": "a point of the years before school: no goal of the børnehaveklasse or the school subjects asks for a kitchen scale; the objectives of the pædagogiske læreplan stand in crosswalk-preschool-authored.json",
+   "review": "da-p-pages"
+  },
+  "P:gaekkebrev": {
+   "none": "a point of the years before school: no goal of the børnehaveklasse or the school subjects names the gækkebrev; the objectives of the pædagogiske læreplan stand in crosswalk-preschool-authored.json",
+   "review": "da-p-pages"
+  },
+  "2:denmark-cities-and-bridges": {
+   "rows": [
+    {
+     "id": "NT.2.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NT.2.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names the parts of Denmark, five towns and two bridges on a map of the country: a model of the real land, used to find places it knows.",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "2:first-aid-in-four-steps": {
+   "rows": [
+    {
+     "id": "FAE.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The four steps of first aid are put in order and used on small cases in the school yard.",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "2:joseph-and-his-brothers": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "2:jonah-and-the-whale": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "2:nativity-play": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "2:three-wise-men-hymn": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "2:zacchaeus-in-the-tree": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "2:the-good-samaritan": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "2:pentecost": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "2:interview-a-worker": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
   }
  }
 }

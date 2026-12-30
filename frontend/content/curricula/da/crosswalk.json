@@ -1342,6 +1342,27 @@
    ],
    "by": "authored"
   },
+  "P:kitchen-scale": {
+   "rows": [
+    {
+     "id": "DPL.5.10",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "DPL.5.9",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "DPL.5.11",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "a point of the years before school: no goal of the børnehaveklasse or the school subjects asks for a kitchen scale; the objectives of the pædagogiske læreplan stand in crosswalk-preschool-authored.json"
+  },
   "K:weigh-with-a-balance": {
    "rows": [
     {
@@ -16414,6 +16435,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:denmark-cities-and-bridges": {
+   "rows": [
+    {
+     "id": "NT.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "NT.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:landform-model": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -18722,6 +18758,27 @@
    ],
    "by": "authored"
   },
+  "P:look-first-then-join": {
+   "rows": [
+    {
+     "id": "DPL.2.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "DPL.1.9",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "DPL.2.3",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "a point of the years before school: no goal of the børnehaveklasse or the school subjects asks for it; the objectives of the pædagogiske læreplan stand in crosswalk-preschool-authored.json"
+  },
   "K:everyone-in-our-group": {
    "rows": [
     {
@@ -20869,6 +20926,22 @@
    "by": "authored",
    "noneSchool": "religion is a subject of its own and is not among the documents registered here"
   },
+  "2:joseph-and-his-brothers": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json"
+  },
   "2:moses-and-pesach": {
    "rows": [
     {
@@ -20879,6 +20952,17 @@
    ],
    "by": "authored",
    "noneSchool": "religion is a subject of its own and is not among the documents registered here"
+  },
+  "2:jonah-and-the-whale": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json"
   },
   "2:diwali-rama-sita": {
    "rows": [
@@ -21044,6 +21128,38 @@
     }
    ],
    "by": "authored"
+  },
+  "2:nativity-play": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json"
+  },
+  "2:three-wise-men-hymn": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json"
   },
   "2:dutch-holidays": {
    "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the feast days and days of remembrance of the Netherlands",
@@ -21393,6 +21509,38 @@
    "by": "authored",
    "noneSchool": "religion is a subject of its own and is not among the documents registered here"
   },
+  "2:zacchaeus-in-the-tree": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json"
+  },
+  "2:the-good-samaritan": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "KRI.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json"
+  },
   "2:golden-rule": {
    "rows": [
     {
@@ -21450,6 +21598,22 @@
    ],
    "by": "authored"
   },
+  "2:pentecost": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "KRI.3.K2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json"
+  },
   "2:patterns-in-holy-buildings": {
    "rows": [
     {
@@ -21485,6 +21649,22 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "2:interview-a-worker": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "teaches",
+     "grade": "0-3"
+    },
+    {
+     "id": "UJ.3.K2",
+     "rel": "teaches",
+     "grade": "0-3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json"
   },
   "2:service-to-community": {
    "none": "not yet read against this curriculum",
@@ -24362,6 +24542,16 @@
    ],
    "by": "authored"
   },
+  "2:first-aid-in-four-steps": {
+   "rows": [
+    {
+     "id": "FAE.3.K2",
+     "rel": "teaches",
+     "grade": "0-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:tool-safety": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -25372,6 +25562,32 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "P:gaekkebrev": {
+   "rows": [
+    {
+     "id": "DPL.6.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "DPL.6.11",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "DPL.3.6",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "a point of the years before school: no goal of the børnehaveklasse or the school subjects names the gækkebrev; the objectives of the pædagogiske læreplan stand in crosswalk-preschool-authored.json"
   },
   "1:how-to-draw": {
    "rows": [

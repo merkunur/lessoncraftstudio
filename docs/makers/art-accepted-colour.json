@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 1244,
+ "count": 1871,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -1484,6 +1484,20 @@
    "row": "#75 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "sachunterricht/abaco": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/abaco-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/abborre": {
    "kind": "new",
    "vocabKey": null,
@@ -1645,6 +1659,20 @@
    "row": "art-3 part 2: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/arlecchino": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/arlecchino-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/askmoln": {
    "kind": "new",
    "vocabKey": null,
@@ -1672,6 +1700,34 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/balani": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/balani-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/balanzone": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/balanzone-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/balise-orientation": {
    "kind": "new",
@@ -1756,6 +1812,20 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/befana": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/befana-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/bench-linje": {
    "kind": "new",
@@ -1883,6 +1953,20 @@
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/bilancia-piatti": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/bilancia-piatti-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/bjork": {
    "kind": "new",
    "vocabKey": null,
@@ -1988,12 +2072,110 @@
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/bolla-di-sapone": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/bolla-di-sapone-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/bonematta": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/br-14bis": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-14bis-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-acai-cacho": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-acai-cacho-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-acai-tigela": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-acai-tigela-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-algodao": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-algodao-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-amarelinha": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-amarelinha-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-ambulancia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-ambulancia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/br-arara": {
    "kind": "new",
@@ -2009,6 +2191,62 @@
    "row": "pt-rdr-1: Brazilian livrinhos (pão de queijo, arara)",
    "accepted": "2026-12-28"
   },
+  "sachunterricht/br-araucaria": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-araucaria-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-arroz-feijao": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-arroz-feijao-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-bacia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-bacia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-bandeira": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-bandeira-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/br-bandeirinhas": {
    "kind": "new",
    "vocabKey": null,
@@ -2022,6 +2260,188 @@
    "page": true,
    "row": "pt-rdr-1: Brazilian livrinhos (Festa Junina, capivara, pão de queijo)",
    "accepted": "2026-12-28"
+  },
+  "sachunterricht/br-barraca-feira": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-barraca-feira-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-bem-te-vi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-bem-te-vi-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-berimbau": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-berimbau-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-blusa-vermelha": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-blusa-vermelha-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-bolas-de-gude": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-bolas-de-gude-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-buzina": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-buzina-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-caatinga": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-caatinga-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-cafe-galho": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-cafe-galho-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-caixa-dagua": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-caixa-dagua-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-caju": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-caju-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-calcada": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-calcada-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-campainha": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-campainha-bicicleta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-campainha-bicicleta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-campainha-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/br-capivara": {
    "kind": "new",
@@ -2037,6 +2457,538 @@
    "row": "pt-rdr-1: Brazilian livrinhos (Festa Junina, capivara, pão de queijo)",
    "accepted": "2026-12-28"
   },
+  "sachunterricht/br-carroca": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-carroca-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-castanha-do-para": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-castanha-do-para-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-celular": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-celular-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-cisterna": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-cisterna-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-cuia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-cuia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-cutia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-cutia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-enxada": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-enxada-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-escola": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-escola-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-favo-de-mel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-favo-de-mel-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-filtro-de-barro": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-filtro-de-barro-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-floresta-amazonica": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-floresta-amazonica-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-fogao-a-lenha": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-fogao-a-lenha-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-fogueira-junina": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-fogueira-junina-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-goiaba": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-goiaba-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-horta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-horta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-ioio": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-ioio-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-ipe-amarelo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-ipe-amarelo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-ipe-sem-folhas": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-ipe-sem-folhas-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-ipe-verde": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-ipe-verde-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-jabuticaba": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-jabuticaba-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-jaca": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-jaca-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-joao-de-barro": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-joao-de-barro-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-leque": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-leque-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-linha-tecido": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-linha-tecido-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-lua-crescente": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-lua-crescente-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-lua-minguante": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-lua-minguante-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-mandacaru": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-mandacaru-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-mandioca": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-mandioca-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-marimba": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-marimba-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-micanga": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-micanga-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-mico-leao-dourado": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-mico-leao-dourado-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-ninho-ovos": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-ninho-ovos-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-onibus-escolar": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-onibus-escolar-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-orelhao": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-orelhao-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-palafita": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-palafita-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-palhaco": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-palhaco-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-pamonha": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-pamonha-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-pandeiro": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-pandeiro-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/br-pao-de-queijo": {
    "kind": "new",
    "vocabKey": null,
@@ -2050,6 +3002,398 @@
    "page": true,
    "row": "pt-rdr-1: Brazilian livrinhos (pão de queijo, arara)",
    "accepted": "2026-12-28"
+  },
+  "sachunterricht/br-patinete": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-patinete-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-patio": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-patio-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-peneira": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-peneira-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-peteca": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-peteca-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-piao": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-piao-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-pinhao": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-pinhao-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-pneu-com-agua": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-pneu-com-agua-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-poco": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-poco-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-posto-de-saude": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-posto-de-saude-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-pote-de-barro": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-pote-de-barro-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-praca": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-praca-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-prefeitura": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-prefeitura-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-quadra": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-quadra-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-reco-reco": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-reco-reco-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-retrato-antigo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-retrato-antigo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-sabia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-sabia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-sapo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-sapo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-serpentina-confete": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-serpentina-confete-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-sombrinha-frevo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-sombrinha-frevo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-tamandua-bandeira": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-tamandua-bandeira-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-tampinha": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-tampinha-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-tapioca": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-tapioca-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-tatu-bola": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-tatu-bola-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-tomada": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-tomada-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: school, town, landscapes, household",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-tranca-fita": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-tranca-fita-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-urubu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-urubu-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-varal": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-varal-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-vitoria-regia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/br-vitoria-regia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pt-art-1: Brazil: fruits, plants, birds and animals, toys, instruments, house and town",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/brandman-norden": {
    "kind": "new",
@@ -2099,6 +3443,20 @@
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/brocca-catino": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/brocca-catino-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/brotdose": {
    "kind": "new",
@@ -2226,6 +3584,34 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/calamaio": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/calamaio-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/calamita": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/calamita-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/calender-linje": {
    "kind": "new",
    "vocabKey": null,
@@ -2239,6 +3625,20 @@
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/capriolo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/capriolo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/caracteres-coree": {
    "kind": "new",
@@ -2268,6 +3668,48 @@
    "row": "it-rdr-1: Che cosa punge, page 4",
    "accepted": "2026-12-28"
   },
+  "sachunterricht/castagno-foglia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/castagno-foglia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/castel-del-monte": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/castel-del-monte-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/cavallo-troia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/cavallo-troia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/celdeur": {
    "kind": "new",
    "vocabKey": null,
@@ -2282,12 +3724,40 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/chiacchiere": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/chiacchiere-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/chouette-tete-ronde": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/cicala": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/cicala-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/cinnamon-roll-linje": {
    "kind": "new",
@@ -2296,6 +3766,34 @@
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/cipresso": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/cipresso-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/civetta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/civetta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/cle-laiton-anneau": {
    "kind": "new",
    "vocabKey": null,
@@ -2303,12 +3801,82 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/clessidra": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/clessidra-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/cocoa-linje": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/collina-toscana": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/collina-toscana-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/colomba-pace": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/colomba-pace-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/colombina": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/colombina-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/colosseo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/colosseo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/comic-heldin": {
    "kind": "new",
@@ -2330,6 +3898,34 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/corda-saltare": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/corda-saltare-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/coriandoli": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/coriandoli-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/couronne-carton": {
    "kind": "new",
@@ -2499,6 +4095,20 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/duomo-milano": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/duomo-milano-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/dusche": {
    "kind": "new",
    "vocabKey": null,
@@ -2533,6 +4143,20 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/edera": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/edera-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/egtvedpigen": {
    "kind": "new",
@@ -2667,6 +4291,20 @@
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/falcetto-selce": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/falcetto-selce-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/familj": {
    "kind": "new",
    "vocabKey": null,
@@ -2750,6 +4388,34 @@
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/felce": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/felce-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ferro-braci": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ferro-braci-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/feu-tricolore": {
    "kind": "new",
@@ -2856,6 +4522,20 @@
    "row": "da-rdr-2a: moving box for Vi flytter, page 3",
    "accepted": "2026-12-28"
   },
+  "sachunterricht/focaccia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/focaccia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/foot-linje": {
    "kind": "new",
    "vocabKey": null,
@@ -2869,6 +4549,20 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/fossile-ammonite": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/fossile-ammonite-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/foto-verschicken": {
    "kind": "new",
@@ -2946,6 +4640,20 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/funivia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/funivia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/futtersack": {
    "kind": "new",
@@ -3073,6 +4781,118 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/ghiacciaio-corto": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghiacciaio-corto-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghiacciaio-lungo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghiacciaio-lungo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghiacciaio-medio-corto": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghiacciaio-medio-corto-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghiacciaio-medio-lungo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghiacciaio-medio-lungo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghianda-buco": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghianda-buco-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghiandaia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghiandaia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghiro": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ghiro-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/gianduja": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/gianduja-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/gingerbread-linje": {
    "kind": "new",
    "vocabKey": null,
@@ -3080,12 +4900,54 @@
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/giornale": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/giornale-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/gips-arm": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-3 part 4: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/giradischi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/giradischi-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/girotondo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/girotondo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/glaette": {
    "kind": "new",
@@ -3107,6 +4969,34 @@
    "page": true,
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/gomitolo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/gomitolo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/gondola": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/gondola-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/graines-neige": {
    "kind": "new",
@@ -3549,6 +5439,48 @@
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/imbuto": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/imbuto-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ingranaggi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ingranaggi-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/insetto-stecco": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/insetto-stecco-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/isbit-hand": {
    "kind": "new",
    "vocabKey": null,
@@ -3590,6 +5522,482 @@
    "page": true,
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/it-alpi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-alpi-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-ambulanza": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-ambulanza-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-bandiera": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-bandiera-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-carro-carnevale": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-carro-carnevale-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-cassetta-posta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-cassetta-posta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-collaboratrice": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-collaboratrice-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-costa-rocciosa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-costa-rocciosa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-dirigente": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-dirigente-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-edicola": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-edicola-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-farmacia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-farmacia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-grembiule": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-grembiule-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-lavatoio": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-lavatoio-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-malgaro": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-malgaro-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-mercato-vento": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-mercato-vento-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-municipio": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-municipio-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-panificio": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-panificio-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-pianura": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-pianura-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-piazza": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-piazza-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-pieve": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-pieve-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-presa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-presa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-presepe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-presepe-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-raccolta-differenziata": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-raccolta-differenziata-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-risaia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-risaia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-scuola": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-scuola-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-scuolabus": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-scuolabus-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-semaforo-giallo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-semaforo-giallo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-semaforo-rosso": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-semaforo-rosso-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-semaforo-verde": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-semaforo-verde-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-sindaca": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-sindaca-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-uscita-emergenza": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-uscita-emergenza-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-vendemmia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-vendemmia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-vesuvio": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-vesuvio-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-vigile-urbana": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-vigile-urbana-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-vigna": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/it-vigna-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/itsenaisyyspaivan-koti": {
    "kind": "new",
@@ -4333,6 +6741,20 @@
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/lampadina": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/lampadina-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/lampion": {
    "kind": "new",
    "vocabKey": null,
@@ -4508,6 +6930,20 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/lavagna-gesso": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/lavagna-gesso-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/lavvo": {
    "kind": "new",
    "vocabKey": null,
@@ -4535,6 +6971,20 @@
    "page": true,
    "row": "fi-art-1 round 2: pictures the Finnish readers need",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/lente-ingrandimento": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/lente-ingrandimento-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/lerigelkott": {
    "kind": "new",
@@ -4697,6 +7147,20 @@
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/lume-petrolio": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/lume-petrolio-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/lussekatt": {
    "kind": "new",
    "vocabKey": null,
@@ -4724,6 +7188,20 @@
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/macina-pietra": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/macina-pietra-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/madpakke-rugbrod": {
    "kind": "new",
@@ -4753,6 +7231,34 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/mandorlo-fiorito": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mandorlo-fiorito-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mangiatoia-uccelli": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mangiatoia-uccelli-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/mann-lang": {
    "kind": "new",
    "vocabKey": null,
@@ -4766,6 +7272,20 @@
    "page": true,
    "row": "fi readers, review 2c (round 3)",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/marmotta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/marmotta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/marsvin": {
    "kind": "new",
@@ -4935,12 +7455,54 @@
    "row": "art-3 part 4: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/mole-antonelliana": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mole-antonelliana-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mollette": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mollette-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/mont-saint-michel": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/mosaico-romano": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mosaico-romano-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/moske": {
    "kind": "new",
@@ -4991,6 +7553,377 @@
    "row": "fi page batches (round 5)",
    "accepted": "2026-12-25"
   },
+  "sachunterricht/mulino-acqua": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mulino-acqua-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/muretto-secco": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/muretto-secco-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-adobe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-adobe-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-aguas-frescas": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-aguas-frescas-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-aguila-real": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-aguila-real-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-ajolote": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-ajolote-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-ajolote-silvestre": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-alacran": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-alacran-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-alebrije": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-alebrije-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-ambulancia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-ambulancia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-arrecife": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-arrecife-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-balero": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-balero-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-bolillo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-bolillo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-botiquin": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-botiquin-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-calavera-azucar": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-calavera-azucar-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-camotes": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-camotes-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-ceiba": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-ceiba-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-cempasuchil": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-cempasuchil-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-cenote": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-cenote-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-chinampa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-chinampa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-cobija": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-cobija-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-comal": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-comal-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-concha": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-concha-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-corcholatas": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-corcholatas-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-correcaminos": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-correcaminos-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-coyote": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-coyote-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-cuervo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-cuervo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/mx-dulces": {
    "kind": "new",
    "vocabKey": null,
@@ -5004,6 +7937,454 @@
    "page": true,
    "row": "es-rdr-1: Mexican minilibros (¡Dale, dale!)",
    "accepted": "2026-12-28"
+  },
+  "sachunterricht/mx-escuela": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-escuela-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-flor-jamaica": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-flor-jamaica-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-frijoles": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-frijoles-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-garrafon": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-garrafon-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-garza": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-garza-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-gelatina": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-gelatina-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-granos-maiz": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-granos-maiz-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-huevo-oro": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-huevo-oro-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-jacaranda": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-jacaranda-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-jarana": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-jarana-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-jarrito": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-jarrito-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-jicama": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-jicama-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-kiosco": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-kiosco-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-lavadero": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-lavadero-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-luciernaga": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-luciernaga-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-maguey": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-maguey-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-manglar": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-manglar-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-maracas": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-maracas-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-masa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-masa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-mata-frijol": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-mata-frijol-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-matatena": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-matatena-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-metate": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-metate-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-metrobus": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-metrobus-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-milpa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-milpa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-molcajete": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-molcajete-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-nopal": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-nopal-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-ofrenda": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-ofrenda-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-olla-barro": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-olla-barro-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-pan-de-muerto": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-pan-de-muerto-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-papel-picado": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-papel-picado-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-papel-picado-uno": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-papel-picado-uno-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-petate": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-petate-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/mx-pinata": {
    "kind": "new",
@@ -5019,6 +8400,146 @@
    "row": "es-rdr-1: Mexican minilibros (El desayuno, ¡Dale, dale!)",
    "accepted": "2026-12-28"
   },
+  "sachunterricht/mx-piramide": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-piramide-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-puesto": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-puesto-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-quesadilla": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-quesadilla-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-rebozo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-rebozo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-rosca": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-rosca-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-saguaro": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-saguaro-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-sarape": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-sarape-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-sombrero-palma": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-sombrero-palma-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-sopa-letras": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-sopa-letras-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tacos": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tacos-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/mx-tamal": {
    "kind": "new",
    "vocabKey": null,
@@ -5032,6 +8553,160 @@
    "page": true,
    "row": "es-rdr-1: Mexican minilibros (El desayuno, ¡Dale, dale!)",
    "accepted": "2026-12-28"
+  },
+  "sachunterricht/mx-tinaco": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tinaco-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tlacuache": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tlacuache-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tomate-verde": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tomate-verde-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-torta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-torta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tortillas": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tortillas-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tortilleria": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tortilleria-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-trajinera": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-trajinera-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tuna": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-tuna-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-vibora-cascabel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-vibora-cascabel-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico, second list",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-volcan": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-volcan-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-volcan-maqueta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/mx-volcan-maqueta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "es-art-1: pictures of Mexico (tools, food, feasts, plants, animals, places)",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/myra-ovan": {
    "kind": "new",
@@ -5180,6 +8855,20 @@
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/nuraghe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/nuraghe-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/nyckelpiga-ovan": {
    "kind": "new",
    "vocabKey": null,
@@ -5221,6 +8910,34 @@
    "page": true,
    "row": "fi readers, review 2c (round 3)",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/olive-ramo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/olive-ramo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/olivo-albero": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/olivo-albero-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/olympiasoihtu": {
    "kind": "new",
@@ -5298,6 +9015,20 @@
    "page": true,
    "row": "art-3 part 3: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/ortica": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/ortica-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/ours-pansement": {
    "kind": "new",
@@ -5397,6 +9128,34 @@
    "row": "art-4 part 3: corrected after the source check; frog for zestig-kikkers",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/pandoro": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pandoro-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/panettone": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/panettone-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/pannkaka-hoppar": {
    "kind": "new",
    "vocabKey": null,
@@ -5418,6 +9177,20 @@
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/pantalone": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pantalone-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/pantautomat": {
    "kind": "new",
    "vocabKey": null,
@@ -5438,6 +9211,20 @@
    "page": true,
    "row": "fi page batches (round 5)",
    "accepted": "2026-12-25"
+  },
+  "sachunterricht/papavero": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/papavero-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/paper-linje": {
    "kind": "new",
@@ -5473,6 +9260,20 @@
    "page": true,
    "row": "fi-art-1 round 2: pictures the Finnish readers need",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/patella": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/patella-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/pelikortit": {
    "kind": "new",
@@ -5529,6 +9330,20 @@
    "page": true,
    "row": "fi-art-1 round 2: pictures the Finnish readers need",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/pescatori-barca": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pescatori-barca-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/pessach": {
    "kind": "new",
@@ -5635,12 +9450,110 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/piantaggine-maggiore": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/piantaggine-maggiore-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pigna-scoiattolo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pigna-scoiattolo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pigna-topo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pigna-topo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pila-4v5": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pila-4v5-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pila-piatta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pila-piatta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/pink-shirt": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/pinocchio": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pinocchio-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pinza-attrezzo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pinza-attrezzo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/pistekirjoitus": {
    "kind": "new",
@@ -5684,6 +9597,20 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/platano-foglia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/platano-foglia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/platform-scale": {
    "kind": "new",
    "vocabKey": null,
@@ -5726,12 +9653,40 @@
    "row": "art-3 part 4: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/pomodoro-di-mare": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pomodoro-di-mare-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/pont-du-gard": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/porcellino-di-terra": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/porcellino-di-terra-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/porkkanan-siemenet": {
    "kind": "new",
@@ -5753,6 +9708,20 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/posidonia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/posidonia-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/postfiliale": {
    "kind": "new",
@@ -5803,12 +9772,40 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/primula": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/primula-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/puddle-linje": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/pulcinella": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pulcinella-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/pulka-hjalm": {
    "kind": "new",
@@ -5823,6 +9820,20 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/pungitopo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/pungitopo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/punktert-sykkel": {
    "kind": "new",
@@ -5914,6 +9925,20 @@
    "page": true,
    "row": "ART-5 Danish pictures",
    "accepted": "2026-12-28"
+  },
+  "sachunterricht/raganella": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/raganella-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/rainy-linje": {
    "kind": "new",
@@ -6097,6 +10122,20 @@
    "row": "fi maths review and readers (round 4)",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/riccio-di-mare": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/riccio-di-mare-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/risengrod": {
    "kind": "new",
    "vocabKey": null,
@@ -6118,12 +10157,68 @@
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/roccia-granito": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/roccia-granito-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/roccia-marmo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/roccia-marmo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/roccia-tufo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/roccia-tufo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/roggen": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/rondone": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/rondone-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/ronn": {
    "kind": "new",
@@ -6145,6 +10240,20 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/rosa-canina": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/rosa-canina-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/rosier-pucerons": {
    "kind": "new",
@@ -6258,12 +10367,68 @@
    "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/saliera": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/saliera-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 5 (it-art-1): owl, salt, shore, glacier steps",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/salina": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/salina-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/salvadanaio": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/salvadanaio-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/salz": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/sambuco": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/sambuco-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/samisk-flagg": {
    "kind": "new",
@@ -6299,6 +10464,20 @@
    "page": true,
    "row": "ART-5 Danish pictures",
    "accepted": "2026-12-28"
+  },
+  "sachunterricht/sasso-dipinto": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/sasso-dipinto-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/sauebjelle": {
    "kind": "new",
@@ -6348,6 +10527,20 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/schiaccianoci-attrezzo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/schiaccianoci-attrezzo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/schip-in-ijs": {
    "kind": "new",
@@ -6888,12 +11081,40 @@
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/stambecco": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/stambecco-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/stavkirke": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/stella-filante": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/stella-filante-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/step-broers": {
    "kind": "new",
@@ -6999,6 +11220,34 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/struffoli": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/struffoli-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/stufa-legna": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/stufa-legna-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/subway-linje": {
    "kind": "new",
@@ -7280,6 +11529,20 @@
    "row": "fi readers, review 2c (round 3)",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/tavoletta-cuneiforme": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/tavoletta-cuneiforme-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/taxi-europa": {
    "kind": "new",
    "vocabKey": null,
@@ -7364,12 +11627,40 @@
    "row": "ART-5 Danish pictures",
    "accepted": "2026-12-28"
   },
+  "sachunterricht/tombola-cartella": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/tombola-cartella-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/tooth-linje": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/topo-selvatico": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/topo-selvatico-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 4 (it-art-1): street, forest signs, school staff, old things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/torarulle": {
    "kind": "new",
@@ -7378,12 +11669,40 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/torre-pisa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/torre-pisa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/torsk-hjell": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/tortellini-brodo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/tortellini-brodo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 3 (it-art-1): food, rocks, tools, market scene, workers",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/tour-eiffel": {
    "kind": "new",
@@ -7441,6 +11760,34 @@
    "row": "art-3 part 4: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/tre-fagioli": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/tre-fagioli-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/treno-alta-velocita": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/treno-alta-velocita-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
   "sachunterricht/trinkflasche": {
    "kind": "new",
    "vocabKey": null,
@@ -7461,6 +11808,20 @@
    "page": true,
    "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/trombetta-festa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/trombetta-festa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "it-drawings (Italy): own drawings 2026-12-30, flat colour and line-art twin",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/tunn-pannkaka": {
    "kind": "new",
@@ -7650,6 +12011,34 @@
    "page": true,
    "row": "art-3 part 3: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/vite-metallo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/vite-metallo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/vite-pianta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/vite-pianta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "Italian unit pictures 2 (it-art-1): landscapes, places, animals, plants, things",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/vitsippa": {
    "kind": "new",

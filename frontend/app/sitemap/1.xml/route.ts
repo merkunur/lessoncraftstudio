@@ -10,7 +10,7 @@ import { getTranslations } from 'next-intl/server';
 import { prisma } from '@/lib/prisma';
 import { buildDeckRichAlt } from '@/lib/deck-seo';
 import { buildDeckHreflangLinks, type SitemapSibling } from '@/lib/seo/deck-sitemap-hreflang';
-import { landingSlugForDeck } from '@/lib/seo/landing-content';
+import { isDeckForSearch, landingSlugForDeck } from '@/lib/seo/landing-content';
 import { deckLastModified } from '@/lib/seo/deck-file-mtime';
 
 export const revalidate = 1800;
@@ -181,8 +181,9 @@ export async function GET() {
       },
     });
     // Emit only landing-less (self-canonical) decks — see sitemap/0.xml/route.ts.
+    // Of those only the ones in frontend/content/seo-decks-for-search.json (31 Dec 2026): the others are noindex.
     const emitDecks = LANDING_LESS_ONLY
-      ? decks.filter((d) => !landingSlugForDeck(d.language, d.slug))
+      ? decks.filter((d) => !landingSlugForDeck(d.language, d.slug) && isDeckForSearch(d.language, d.slug))
       : decks;
     const xml = await buildShard(emitDecks, 1);
     return new NextResponse(xml, {

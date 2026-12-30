@@ -971,6 +971,10 @@
         "languageBadge": "Idioma: {label}"
       }
     },
+    "puzzleSentences": {
+      "heading": "Para el docente: las frases escondidas",
+      "intro": "Cada ficha esconde una frase. Los números son los de las fichas de arriba. Conviene elegir una frase que vaya con la clase y dejar la lista cerrada mientras los niños la descifran."
+    },
     "breadcrumb": {
       "home": "Inicio"
     },

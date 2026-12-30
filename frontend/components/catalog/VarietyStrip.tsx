@@ -1,10 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { Axis } from '@/lib/taxonomy';
 import {
-  fetchDecksSameAxisKeyOtherLocales,
-  fetchDecksRelatedTopics,
   fetchDecksOtherAges,
-  fetchDecksCatalogHighlights,
 } from '@/lib/topic-variety';
 import { TopicDeckSummary } from '@/lib/topic-decks';
 import { landingSlugForDeck, deckAssets } from '@/lib/seo/landing-content';
@@ -24,14 +21,11 @@ import VarietyStripCard from './VarietyStripCard';
 //
 // Print-CSS hides variety strips: they're discovery surfaces, not content.
 //
-// All 4 strips share the same render shape (heading + tile row); kind drives
-// the data fetcher + heading translation key.
+// Since 31 Dec 2026 only the strip "for other ages" is left. The strips with worksheets of other languages, of related topics
+// and of the whole catalogue led to pages closed to Google and showed raw addresses as names; components/topic/TopicMoreLinks.tsx
+// and SiblingAxisStrip do their work with links to strong pages.
 
-export type VarietyStripKind =
-  | 'same-axis-key-other-locales'
-  | 'related-topics'
-  | 'other-ages'
-  | 'catalog-highlights';
+export type VarietyStripKind = 'other-ages';
 
 interface VarietyStripProps {
   kind: VarietyStripKind;
@@ -44,7 +38,7 @@ interface VarietyStripProps {
 function deckTitleFor(deck: TopicDeckSummary, locale: string): string {
   const t = deck.title;
   if (t && typeof t === 'object') {
-    return (t as Record<string, string>)[locale] ?? (t as Record<string, string>).en ?? deck.slug;
+    return (t as Record<string, string>)[deck.language] ?? (t as Record<string, string>)[locale] ?? (t as Record<string, string>).en ?? deck.slug;
   }
   return deck.slug;
 }
@@ -55,45 +49,15 @@ function deckLinkFor(deck: TopicDeckSummary): string {
   return lp ? `/${deck.language}/worksheets/${lp}` : `/${deck.language}/decks/${deck.slug}/`;
 }
 
-function intentKey(axis: Axis): 'exerciseType' | 'theme' | 'educationalLevel' {
-  if (axis === 'exercise-type') return 'exerciseType';
-  if (axis === 'theme') return 'theme';
-  return 'educationalLevel';
-}
-
-async function loadDecks(props: VarietyStripProps): Promise<TopicDeckSummary[]> {
-  const { kind, axis, axisKey, currentLocale } = props;
-  if (kind === 'same-axis-key-other-locales') {
-    return fetchDecksSameAxisKeyOtherLocales(axis, axisKey, currentLocale);
-  }
-  if (kind === 'related-topics') {
-    return fetchDecksRelatedTopics(axis, axisKey, currentLocale);
-  }
-  if (kind === 'other-ages') {
-    // Caller should not render this on educational-level pages; defensive guard.
-    if (axis === 'educational-level') return [];
-    return fetchDecksOtherAges(axis, axisKey, currentLocale);
-  }
-  if (kind === 'catalog-highlights') {
-    return fetchDecksCatalogHighlights();
-  }
-  return [];
-}
-
-function headingKey(kind: VarietyStripKind, axis: Axis): string {
-  if (kind === 'same-axis-key-other-locales') return 'sameAxisKeyOtherLocales';
-  if (kind === 'related-topics') return `relatedTopics.${intentKey(axis)}`;
-  if (kind === 'other-ages') return 'otherAges';
-  return 'catalogHighlights';
-}
-
 function languageLabelFor(language: string): string {
   // Uppercase 2-letter code matching existing breadth-grid convention.
   return language.toUpperCase();
 }
 
 export default async function VarietyStrip(props: VarietyStripProps) {
-  const decks = await loadDecks(props);
+  // Caller should not render this on educational-level pages; defensive guard.
+  if (props.axis === 'educational-level') return null;
+  const decks = await fetchDecksOtherAges(props.axis, props.axisKey, props.currentLocale);
 
   // Self-skip per §16.6 honesty: cardinality < 2 reads broken; render nothing.
   if (decks.length < 2) return null;
@@ -109,7 +73,7 @@ export default async function VarietyStrip(props: VarietyStripProps) {
   // we compose richAlt in the deck's own language (== currentLocale here).
   const tAlt = await getTranslations({ locale: props.currentLocale, namespace: 'seo.deckCardAlt' });
 
-  const heading = t(headingKey(props.kind, props.axis), { topic: props.topicName });
+  const heading = t('otherAges', { topic: props.topicName });
 
   return (
     <section className="mt-12 print:hidden" aria-labelledby={`variety-${props.kind}-heading`}>

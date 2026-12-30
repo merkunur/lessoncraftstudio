@@ -1241,6 +1241,10 @@
         "languageBadge": "Langue : {label}"
       }
     },
+    "puzzleSentences": {
+      "heading": "Pour l’enseignant : les phrases cachées",
+      "intro": "Chaque fiche cache une phrase. Les numéros sont ceux des fiches ci-dessus. Choisissez une phrase qui convient à votre leçon et gardez la liste fermée pendant que les enfants cherchent."
+    },
     "breadcrumb": {
       "home": "Accueil"
     },

@@ -1008,6 +1008,10 @@
         "languageBadge": "Language: {label}"
       }
     },
+    "puzzleSentences": {
+      "heading": "For the teacher: the hidden sentences",
+      "intro": "Each worksheet hides one sentence. The numbers are those of the worksheets above. Choose a sentence that fits your lesson, and keep this list closed while the children solve."
+    },
     "breadcrumb": {
       "home": "Home"
     },

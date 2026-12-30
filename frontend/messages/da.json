@@ -1218,6 +1218,10 @@
         "languageBadge": "Sprog: {label}"
       }
     },
+    "puzzleSentences": {
+      "heading": "Til læreren: de skjulte sætninger",
+      "intro": "Hvert ark gemmer på en sætning. Numrene hører til arkene ovenfor. Vælg en sætning, der passer til timen, og hold listen lukket, mens børnene løser opgaven."
+    },
     "breadcrumb": {
       "home": "Hjem"
     },

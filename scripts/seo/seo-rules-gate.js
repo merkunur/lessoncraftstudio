@@ -10,6 +10,9 @@
  *  2. NO DOUBLED THEME PAGE. A new black-and-white or numbered theme needs its line in seo-merged-topics.json.
  *  3. NO LINK THROUGH A REDIRECT. A topic link in the code ends without a slash (1,199 of 1,261 redirects Googlebot got).
  *  4. EVERY WORKSHEET PAGE CAN BE FOUND: title, description and heading present, title and heading unique in its language.
+ *  5. SINGLE WORKSHEETS (decks without a worksheet page) ARE NOT PAGES FOR SEARCH unless they stand in seo-decks-for-search.json.
+ *     9,792 were offered and brought 173 visits in 15 days (31 Dec 2026). The list may only shrink; the sitemap and the noindex
+ *     map must read it.
  *
  *   node scripts/seo/seo-rules-gate.js [--self-test]
  *   node scripts/seo/seo-rules-gate.js --lower-limits     after a merge round: the lower numbers become the new limits (never higher)
@@ -45,6 +48,14 @@ function pageFaults(loc, landings, skip) {
   }
   return bad;
 }
+const DECKS_MAX = 352; // 31 Dec 2026; a new deck gets a worksheet page or is a copy, never a line here
+function deckFaults(list, readers) {
+  const bad = []; let n = 0;
+  for (const l of LOCALES) { const a = list[l]; if (!Array.isArray(a)) { bad.push(`${l}: no list of single worksheets for search`); continue; } n += a.length; if (new Set(a).size !== a.length) bad.push(`${l}: a single worksheet stands twice in the list`); }
+  if (n > DECKS_MAX) bad.push(`${n} single worksheets are offered to Google, the limit is ${DECKS_MAX}: give the worksheet its own page or leave it a copy`);
+  for (const [f, text] of Object.entries(readers)) if (!/isDeckForSearch\(d\.language|seo-decks-for-search\.json/.test(text)) bad.push(`${f} no longer reads the list of single worksheets for search`);
+  return bad;
+}
 function sources() {
   const out = []; const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { if (e.name === 'node_modules' || e.name.startsWith('.')) continue; const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else if (/\.tsx?$/.test(e.name)) out.push(p); } };
   for (const d of ['app', 'lib', 'components']) walk(path.join(FE, d)); return out;
@@ -62,6 +73,9 @@ function selfTest() {
   t('any page link with a slash is refused, a deck address keeps its slash', linkFaults('f', '`/${l}/learn/${s}/`').length === 1 && linkFaults('f', '`/${l}/decks/${s}/`').length === 0);
   t('a slash before a page number or a jump mark is refused', linkFaults('f', 'href={`${basePath}/?page=2`}').length === 1 && linkFaults('f', '`/${l}/tools/#x`').length === 1 && linkFaults('f', '`/${l}/tools?x`').length === 0);
   t('a double title and an empty description are refused', pageFaults('sv', [L('a', null, 'T'), { ...L('b', null, 'T'), metaDescription: '' }], none).length === 2);
+  const full = Object.fromEntries(LOCALES.map((l) => [l, ['a']]));
+  t('single worksheets: the list passes', deckFaults(full, { x: "'seo-decks-for-search.json'" }).length === 0);
+  t('single worksheets: too many, a missing language, a double and a reader without the list are refused', deckFaults({ ...full, en: Array.from({ length: 400 }, (_, i) => 'a' + i) }, {}).length === 1 && deckFaults({ ...full, sv: undefined }, {}).length === 1 && deckFaults({ ...full, sv: ['a', 'a'] }, {}).length === 1 && deckFaults(full, { x: 'nothing' }).length === 1);
   if (!process.exitCode) console.log('self-test ok');
 }
 function main() {
@@ -77,6 +91,8 @@ function main() {
   for (const l of LOCALES) { faults.push(...variantFaults(l, now[l], limits[l] || {}), ...pageFaults(l, land[l], isMergedLanding)); }
   faults.push(...themeFaults(Object.keys(J(path.join(FE, 'config', 'topics-taxonomy.json')).axes.theme), J(path.join(C, 'seo-merged-topics.json')).main));
   const src = sources(); for (const f of src) faults.push(...linkFaults(path.relative(FE, f), fs.readFileSync(f, 'utf8')));
+  const T = (...p) => fs.readFileSync(path.join(...p), 'utf8');
+  faults.push(...deckFaults(J(path.join(C, 'seo-decks-for-search.json')), { 'sitemap/0.xml': T(FE, 'app', 'sitemap', '0.xml', 'route.ts'), 'sitemap/1.xml': T(FE, 'app', 'sitemap', '1.xml', 'route.ts'), 'gen-deck-noindex-exempt-map.js': T(__dirname, '..', 'publish-cli', 'gen-deck-noindex-exempt-map.js'), 'build-pdf-canonical.js': T(__dirname, 'build-pdf-canonical.js') }));
   if (src.length < 300) faults.push(`cannot measure: only ${src.length} source files read`);
   console.log(`${faults.length ? 'FAIL' : 'PASS'} SEO rules: ${sum(now)} picture variants for search (limit ${sum(limits)}), ${src.length} source files, ${faults.length} faults`);
   faults.slice(0, 25).forEach((f) => console.log('  ' + f)); if (faults.length) process.exit(1);

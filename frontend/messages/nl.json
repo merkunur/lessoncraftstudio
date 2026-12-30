@@ -958,6 +958,10 @@
         "languageBadge": "Taal: {label}"
       }
     },
+    "puzzleSentences": {
+      "heading": "Voor de leerkracht: de verborgen zinnen",
+      "intro": "In elk werkblad zit een zin verstopt. De nummers horen bij de werkbladen hierboven. Kies een zin die bij je les past en houd de lijst dicht terwijl de kinderen puzzelen."
+    },
     "breadcrumb": {
       "home": "Home"
     },

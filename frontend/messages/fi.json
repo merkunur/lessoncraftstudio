@@ -1210,6 +1210,10 @@
         "languageBadge": "Kieli: {label}"
       }
     },
+    "puzzleSentences": {
+      "heading": "Opettajalle: piilotetut lauseet",
+      "intro": "Jokaisessa tehtävässä on piilossa yksi lause. Numerot viittaavat yllä oleviin tehtäviin. Valitse tunnille sopiva lause ja pidä luettelo suljettuna sillä aikaa, kun lapset ratkaisevat tehtävää."
+    },
     "breadcrumb": {
       "home": "Etusivu"
     },

@@ -1234,6 +1234,10 @@
         "languageBadge": "Lingua: {label}"
       }
     },
+    "puzzleSentences": {
+      "heading": "Per l’insegnante: le frasi nascoste",
+      "intro": "Ogni scheda nasconde una frase. I numeri sono quelli delle schede qui sopra. Conviene scegliere una frase adatta alla lezione e tenere chiuso l’elenco mentre i bambini la decifrano."
+    },
     "breadcrumb": {
       "home": "Home"
     },

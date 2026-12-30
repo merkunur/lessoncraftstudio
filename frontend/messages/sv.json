@@ -1221,6 +1221,10 @@
         "languageBadge": "Språk: {label}"
       }
     },
+    "puzzleSentences": {
+      "heading": "För läraren: de gömda meningarna",
+      "intro": "I varje arbetsblad finns en gömd mening. Numren hör till arbetsbladen ovanför. Välj en mening som passar lektionen och håll listan stängd medan barnen löser uppgiften."
+    },
     "breadcrumb": {
       "home": "Hem"
     },

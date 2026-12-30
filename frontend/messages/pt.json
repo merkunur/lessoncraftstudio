@@ -1234,6 +1234,10 @@
         "languageBadge": "Idioma: {label}"
       }
     },
+    "puzzleSentences": {
+      "heading": "Para o professor: as frases escondidas",
+      "intro": "Cada atividade esconde uma frase. Os números são os das atividades acima. Vale escolher uma frase que combine com a aula e deixar a lista fechada enquanto as crianças decifram."
+    },
     "breadcrumb": {
       "home": "Início"
     },

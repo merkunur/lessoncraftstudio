@@ -1101,6 +1101,10 @@
         "languageBadge": "Sprache: {label}"
       }
     },
+    "puzzleSentences": {
+      "heading": "Für die Lehrkraft: die versteckten Sätze",
+      "intro": "In jedem Arbeitsblatt steckt ein Satz. Die Nummern gehören zu den Arbeitsblättern oben. Wählen Sie einen Satz, der zu Ihrem Unterricht passt, und lassen Sie die Liste zugeklappt, solange die Kinder rätseln."
+    },
     "breadcrumb": {
       "home": "Startseite"
     },

@@ -115,6 +115,32 @@ export function isMergedLanding(locale: string, l: Landing): boolean {
   if (!(visibilityList<string[]>('seo-merged-series.json', locale) || []).includes(`${c.type}|${c.mode}`)) return false;
   return !keptSlugs(locale).has(l.slug); // a variant that had a search visitor stays a page for search
 }
+/**
+ * Single worksheets (decks) without a worksheet page of their own that ARE a page for search (31 Dec 2026). 9,792 of them were
+ * offered to Google and brought 173 visits in 15 days, about 100 with the same title per language and type. Only those that had
+ * visitors from search stay (frontend/content/seo-decks-for-search.json); the others are open for visitors, noindex, and stand on
+ * their topic page, which is the page for that search. A worksheet that is not in the list is NOT for search.
+ */
+const _searchDecks: Record<string, Set<string>> = {};
+export function isDeckForSearch(locale: string, slug: string): boolean {
+  return (_searchDecks[locale] ||= new Set(visibilityList<string[]>('seo-decks-for-search.json', locale) || [])).has(slug);
+}
+export function searchDeckSlugs(locale: string): string[] { return visibilityList<string[]>('seo-decks-for-search.json', locale) || []; }
+
+/** Pages of this language at Google positions 4-10 (seo-priority.json), other ones on every topic page: `seed` turns the list. */
+export function strongPages(locale: string, seed: string, exclude: string, each = 5): { href: string; name: string }[] {
+  const p = visibilityList<{ worksheets: string[]; topics: { p: string; h: string }[] }>('seo-priority.json', locale);
+  if (!p) return [];
+  const turn = <T,>(list: T[]): T[] => {
+    if (!list.length) return [];
+    let n = 0; for (const c of seed) n = (n * 31 + c.charCodeAt(0)) % 100003;
+    return [...list.slice(n % list.length), ...list.slice(0, n % list.length)];
+  };
+  const bySlug = new Map(getAllLandings(locale).map((l) => [l.slug, l]));
+  const topics = turn(p.topics.filter((t) => t.p !== exclude)).slice(0, each).map((t) => ({ href: t.p, name: t.h }));
+  const sheets = turn(p.worksheets.filter((s) => bySlug.has(s))).slice(0, each).map((s) => ({ href: `/${locale}/worksheets/${s}`, name: bySlug.get(s)!.h1 }));
+  return [...topics, ...sheets];
+}
 function prioritySlugs(locale: string): Set<string> {
   return new Set((visibilityList<{ worksheets: string[] }>('seo-priority.json', locale) || { worksheets: [] }).worksheets);
 }

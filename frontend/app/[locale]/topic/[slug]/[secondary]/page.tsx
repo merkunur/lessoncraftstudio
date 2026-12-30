@@ -73,6 +73,7 @@ import ActiveFilterChips from '@/components/catalog/ActiveFilterChips';
 import EmptyDecksState from '@/components/catalog/EmptyDecksState';
 import Pagination from '@/components/catalog/Pagination';
 import { buildFilterUrl } from '@/components/catalog/filterUrl';
+import { deckCardNames } from '@/lib/deck-names';
 import DeckGridClient, { TopicDeckCardData } from '../DeckGridClient';
 import { buildDeckThumbAlt } from '@/lib/seo/deck-vocab';
 
@@ -671,7 +672,8 @@ function buildCollectionSchema(
   topicName: string,
   canonical: string,
   decks: TopicDeckSummary[],
-  proseDescription?: string | null
+  proseDescription?: string | null,
+  names: Map<string, { title: string }> = new Map()
 ) {
   let description: string | undefined;
   if (proseDescription) {
@@ -706,7 +708,7 @@ function buildCollectionSchema(
           '@type': 'LearningResource',
           '@id': `${BASE_URL}${deckLinkFor(deck)}`,
           url: `${BASE_URL}${deckLinkFor(deck)}`,
-          name: deckTitleFor(deck, locale),
+          name: names.get(deck.id)?.title ?? deckTitleFor(deck, locale),
           inLanguage: deck.language,
           learningResourceType: 'Worksheet',
           isAccessibleForFree: true,
@@ -815,7 +817,8 @@ async function renderSubjectGradeHub(
     otherSubjects.push({ label: getSubjectName(s, locale) ?? s, href: `/${locale}/topic/${sSlug}/${gradeLevelSlug}` });
   }
 
-  const schema = buildCollectionSchema(locale, h1, canonical, decks, intro);
+  const cardNames = await deckCardNames(decks, locale);
+  const schema = buildCollectionSchema(locale, h1, canonical, decks, intro, cardNames);
   const breadcrumbTrail: BreadcrumbCrumb[] = [
     { name: tBreadcrumb('home'), path: localePath(locale) },
     ...(gradeLevelSlug ? [{ name: gradeName, path: localePath(locale, 'topic', gradeLevelSlug) }] : []),
@@ -908,8 +911,10 @@ async function renderSubjectGradeHub(
         {decks.length > 0 && (
           <DeckGridClient
             decks={decks.map<TopicDeckCardData>(deck => {
-              const title = deckTitleFor(deck, locale);
+              const named = cardNames.get(deck.id);
+              const title = named?.title ?? deckTitleFor(deck, locale);
               return {
+                detail: named?.detail,
                 id: deck.id,
                 slug: deck.slug,
                 language: deck.language,
@@ -1158,7 +1163,8 @@ export default async function IntersectionPage({
 
   const canonical = canonicalUrl(basePath);
   const intersectionProseForSchema = await getIntersectionProse(locale, axisKey1, axisKey2);
-  const schema = buildCollectionSchema(locale, compositeName, canonical, decks, intersectionProseForSchema);
+  const cardNames = await deckCardNames(decks, locale);
+  const schema = buildCollectionSchema(locale, compositeName, canonical, decks, intersectionProseForSchema, cardNames);
 
   // BreadcrumbList JSON-LD — 3-level shape mirrors visible <Breadcrumbs>:
   //   Home › <axis1-name> › <axis1-name · axis2-name>
@@ -1241,8 +1247,10 @@ export default async function IntersectionPage({
             ) : (
               <DeckGridClient
                 decks={decks.map<TopicDeckCardData>(deck => {
-                  const title = deckTitleFor(deck, locale);
+                  const named = cardNames.get(deck.id);
+                  const title = named?.title ?? deckTitleFor(deck, locale);
                   return {
+                    detail: named?.detail,
                     id: deck.id,
                     slug: deck.slug,
                     language: deck.language,

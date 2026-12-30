@@ -74,6 +74,9 @@ const noindexMarker = require('./noindex-marker');
 
 const ROOT = '/var/www/lcs-media/decks';
 const LANDING_DIR = path.join(__dirname, '..', '..', 'frontend', 'content', 'seo-landing');
+// 31 Dec 2026: a deck without a worksheet page is a page for search ONLY when it stands in this list (it had visitors from
+// search). A missing or unreadable list stops the script: nothing is written and the earlier map stays.
+const FOR_SEARCH = JSON.parse(fs.readFileSync(path.join(LANDING_DIR, '..', 'seo-decks-for-search.json'), 'utf8'));
 const DEFAULT_MAP_OUT = '/etc/nginx/deck-noindex-exempt.map';
 const LIST_OUT = '/opt/lessoncraftstudio/deck-noindex-exempt.txt';
 
@@ -155,6 +158,7 @@ try {
   process.exit(1);
 }
 let doNotIndex = 0;
+let notForSearch = 0;
 
 const locales = fs.readdirSync(ROOT)
   .filter((l) => l[0] !== '.' && isDir(path.join(ROOT, l)))
@@ -194,6 +198,7 @@ for (const loc of locales) {
     if (!fs.existsSync(path.join(dir, target.replace(/\/+$/, '')))) { dangling++; continue; }
     served++;
     if (landingDecks && landingDecks.has(slug)) { withLanding++; continue; }
+    if (!(FOR_SEARCH[loc] || []).includes(slug)) { notForSearch++; continue; }
     if (noindexSet.has(loc + '|' + slug) || deckHtmlIsNoindex(path.join(dir, target.replace(/\/+$/, '')))) {
       doNotIndex++; continue;                          // do-not-index marker → keep noindex
     }
@@ -215,7 +220,8 @@ console.log('locales scanned:        ' + locales.length);
 console.log('served decks (self-link): ' + served);
 console.log('  with landing (stay noindex): ' + withLanding);
 console.log('  do-not-index marker (stay noindex): ' + doNotIndex + '  (DB flag set: ' + noindexSet.size + ')');
-console.log('  landing-less (EXEMPT):       ' + exemptCount);
+console.log('  not in seo-decks-for-search.json (stay noindex): ' + notForSearch);
+console.log('  for search (EXEMPT):         ' + exemptCount);
 console.log('alias symlinks skipped (301 first): ' + aliases);
 console.log('dangling symlinks skipped:          ' + dangling);
 console.log('per-locale exempt count: ' + JSON.stringify(perLocale));

@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import type { ReactNode } from 'react';
+import { cache, type ReactNode } from 'react';
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { notFound, permanentRedirect, redirect } from 'next/navigation';
@@ -52,6 +52,9 @@ import { getSingleAxisOverride } from '@/lib/seo/topic-overrides';
 import { subjectHubGradeLabel, HUB_GRADE_KEYS } from '@/lib/subject-hub';
 import { intersectionIsAuthored } from '@/lib/seo/intersection-authored';
 import VarietyStrip from '@/components/catalog/VarietyStrip';
+import TopicMoreLinks from '@/components/topic/TopicMoreLinks';
+import CryptogramSentences from '@/components/catalog/CryptogramSentences';
+import { deckCardNames, searchDecksOfTopic, type DeckCardName } from '@/lib/deck-names';
 import MakerRibbon from '@/components/maker-ribbon/MakerRibbon';
 import TeachingBand from '@/components/topic/TeachingBand';
 import TeachingLook from '@/components/topic/TeachingLook';
@@ -114,10 +117,10 @@ function intentKey(axis: Axis): 'exerciseType' | 'theme' | 'educationalLevel' {
  * (i.e. has ≥1 published deck and a localized slug). Drives hreflang
  * alternates honestly — only siblings that exist are declared.
  */
-async function getTopicSiblings(
+const getTopicSiblings = cache(async (
   axis: Axis,
   axisKey: string
-): Promise<Array<{ locale: TopicLocale; slug: string }>> {
+): Promise<Array<{ locale: TopicLocale; slug: string }>> => {
   const out: Array<{ locale: TopicLocale; slug: string }> = [];
   for (const locale of TOPIC_LOCALES) {
     const slug = getAxisSlug(axis, axisKey, locale);
@@ -126,7 +129,7 @@ async function getTopicSiblings(
     if (decks.length > 0) out.push({ locale, slug });
   }
   return out;
-}
+});
 
 export async function generateStaticParams(): Promise<TopicParams[]> {
   // Build-time DB unreachability is tolerated: ISR fills the static map on
@@ -351,7 +354,8 @@ function buildCollectionSchema(
   topicName: string,
   canonical: string,
   decks: TopicDeckSummary[],
-  proseDescription?: string | null
+  proseDescription?: string | null,
+  names: Map<string, DeckCardName> = new Map()
 ) {
   // Truncate prose to 500 chars for schema description (Google rich-snippet
   // recommendation; full-page prose stays in body content + OG description).
@@ -388,7 +392,7 @@ function buildCollectionSchema(
           '@type': 'LearningResource',
           '@id': `${BASE_URL}${deckLinkFor(deck)}`,
           url: `${BASE_URL}${deckLinkFor(deck)}`,
-          name: deckTitleFor(deck, locale),
+          name: names.get(deck.id)?.title ?? deckTitleFor(deck, locale),
           inLanguage: deck.language,
           learningResourceType: 'Worksheet',
           isAccessibleForFree: true,
@@ -711,7 +715,10 @@ export default async function TopicPage({
   const topicProseForSchema = await getTopicProse(locale, axisKey);
   // never lets the band take the page down: without it the page is what it was
   const teaching = await teachingForTopic(locale, axis, axisKey).catch(() => null);
-  const schema = buildCollectionSchema(locale, topicName, canonical, decks, topicProseForSchema);
+  const cardNames = await deckCardNames(decks, locale);
+  const schema = buildCollectionSchema(locale, topicName, canonical, decks, topicProseForSchema, cardNames);
+  const otherLanguages = (await getTopicSiblings(axis, axisKey)).filter((s) => s.locale !== locale && !isMergedTopic(axis, axisKey, s.locale))
+    .map((s) => ({ locale: s.locale, slug: s.slug, name: getAxisName(axis, axisKey, s.locale) ?? topicName }));
 
   // BreadcrumbList JSON-LD — mirrors the visible <Breadcrumbs> component
   // below (same order + labels + URLs). Per Phase 4 of the SEO arc.
@@ -730,12 +737,15 @@ export default async function TopicPage({
   // landing tier. Feed it in by listing THIS axis's worksheets landings as plain anchors — the 2-seg
   // topic pages already do this (TopicLandingLinks). type/theme keys are canonical across locales;
   // educational-level is locale-derived so byLevel may be empty on non-en → the block self-hides.
-  const axisLandings: { slug: string; h1: string }[] = (
+  const axisLandings: { slug: string; h1: string; href?: string }[] = [
+    // the single worksheets that ARE a page for search (31 Dec 2026): linked here from the first page of their topic
+    ...(await searchDecksOfTopic(axis, axisKey, locale)),
+    ...(
     // the variants of a merged series are listed here: this page is their page for search (2026-12-24)
     axis === 'exercise-type' ? [...getLandingsByType(locale, axisKey), ...getMergedLandingsByType(locale, axisKey)]
       : axis === 'theme' ? getLandingsByTheme(locale, axisKey)
         : getLandingsByLevel(locale, axisKey)
-  ).slice(0, 80).map((l) => ({ slug: l.slug, h1: l.h1 }));
+  ).slice(0, 80).map((l) => ({ slug: l.slug, h1: l.h1 }))];
 
   /* Level Sets v2 (2026-10-15, operator decision 1): an ADDITIVE "Level Sets"
      section on the indexed topic hubs — the ladders (easy / core / hard pages
@@ -868,8 +878,10 @@ export default async function TopicPage({
             ) : (
               <DeckGridClient
                 decks={decks.map<TopicDeckCardData>(deck => {
-                  const title = deckTitleFor(deck, locale);
+                  const named = cardNames.get(deck.id);
+                  const title = named?.title ?? deckTitleFor(deck, locale);
                   return {
+                    detail: named?.detail,
                     id: deck.id,
                     slug: deck.slug,
                     language: deck.language,
@@ -912,6 +924,8 @@ export default async function TopicPage({
           </div>
         </div>
 
+        {axis === 'exercise-type' && axisKey === 'cryptogram' ? <CryptogramSentences locale={locale} /> : null}
+
         {/* Arc 6a — cross-axis pivot rail. Surfaces 2-axis intersection
             pages related to the current axis. Capped at 6 per Q1; renders
             fewer when substrate sparse (no fallback copy). */}
@@ -950,20 +964,6 @@ export default async function TopicPage({
             self-skips at cardinality < 2 (component-internal); empty
             strips render nothing. Strip 3 (other-ages) only renders on
             theme + exercise-type pages — caller-side guard. */}
-        <VarietyStrip
-          kind="same-axis-key-other-locales"
-          axis={axis}
-          axisKey={axisKey}
-          currentLocale={locale}
-          topicName={topicName}
-        />
-        <VarietyStrip
-          kind="related-topics"
-          axis={axis}
-          axisKey={axisKey}
-          currentLocale={locale}
-          topicName={topicName}
-        />
         {axis !== 'educational-level' && (
           <VarietyStrip
             kind="other-ages"
@@ -973,14 +973,8 @@ export default async function TopicPage({
             topicName={topicName}
           />
         )}
-        <VarietyStrip
-          kind="catalog-highlights"
-          axis={axis}
-          axisKey={axisKey}
-          currentLocale={locale}
-          topicName={topicName}
-        />
         <TopicLandingLinks locale={locale} landings={axisLandings} />
+        <TopicMoreLinks locale={locale} topicName={topicName} seed={axisKey} current={basePath} languages={otherLanguages} />
         <RelatedActivitiesStrip locale={locale} activities={relatedActivities} />
       </main>
     </>

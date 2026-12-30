@@ -29,7 +29,7 @@ export default function TopicLandingLinks({
   landings,
 }: {
   locale: string;
-  landings: { slug: string; h1: string }[];
+  landings: { slug: string; h1: string; href?: string }[];
 }) {
   if (!landings.length) return null;
   const heading = HEADING[locale] || HEADING.en;
@@ -40,7 +40,7 @@ export default function TopicLandingLinks({
         {landings.map((l) => (
           <li key={l.slug}>
             <Link
-              href={`/${locale}/worksheets/${l.slug}`}
+              href={l.href ?? `/${locale}/worksheets/${l.slug}`}
               prefetch={false}
               className="text-ink-600 hover:text-[#146B5E] hover:underline"
             >

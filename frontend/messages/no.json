@@ -1225,6 +1225,10 @@
         "languageBadge": "Språk: {label}"
       }
     },
+    "puzzleSentences": {
+      "heading": "For læreren: de skjulte setningene",
+      "intro": "Hvert ark skjuler en setning. Numrene hører til arkene ovenfor. Velg en setning som passer til timen, og hold listen lukket mens barna løser oppgaven."
+    },
     "breadcrumb": {
       "home": "Hjem"
     },

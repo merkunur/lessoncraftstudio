@@ -31,7 +31,7 @@ import { getTranslations } from 'next-intl/server';
 import { prisma } from '@/lib/prisma';
 import { buildDeckRichAlt } from '@/lib/deck-seo';
 import { buildDeckHreflangLinks, type SitemapSibling } from '@/lib/seo/deck-sitemap-hreflang';
-import { landingSlugForDeck } from '@/lib/seo/landing-content';
+import { isDeckForSearch, landingSlugForDeck } from '@/lib/seo/landing-content';
 import { deckLastModified } from '@/lib/seo/deck-file-mtime';
 
 export const revalidate = 1800;
@@ -223,8 +223,9 @@ export async function GET() {
     });
     // Emit only landing-less (self-canonical) decks — decks WITH a landing are
     // non-canonical (canonical → /worksheets/ landing, already in shard 4).
+    // Of those only the ones in frontend/content/seo-decks-for-search.json (31 Dec 2026): the others are noindex.
     const emitDecks = LANDING_LESS_ONLY
-      ? decks.filter((d) => !landingSlugForDeck(d.language, d.slug))
+      ? decks.filter((d) => !landingSlugForDeck(d.language, d.slug) && isDeckForSearch(d.language, d.slug))
       : decks;
     const xml = await buildShard(emitDecks, 0);
     return new NextResponse(xml, {

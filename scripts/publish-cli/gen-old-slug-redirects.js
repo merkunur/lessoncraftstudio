@@ -83,9 +83,29 @@ locales.forEach(function (loc) {
   perLocale[loc] = n;
 });
 
+// Withdrawn worksheets (31 Dec 2026, operator: "only a few cryptogram pages in each language is enough"): the address of a
+// withdrawn cryptogram leads to the topic page of the cryptograms in its language. An address that is still served, and one
+// that already has a line above, gets none, so the order of withdrawing and refreshing does not matter.
+let retiredCount = 0;
+const CONTENT = path.join(__dirname, '..', '..', 'frontend');
+const retired = JSON.parse(fs.readFileSync(path.join(CONTENT, 'content', 'deck-details', 'retired-cryptograms.json'), 'utf8'));
+const topicSlugs = JSON.parse(fs.readFileSync(path.join(CONTENT, 'config', 'topics-taxonomy.json'), 'utf8')).axes['exercise-type'].cryptogram.slug;
+Object.keys(retired).forEach(function (loc) {
+  const to = HOST + '/' + loc + '/topic/' + topicSlugs[loc];
+  if (!topicSlugs[loc]) throw new Error('no cryptogram topic page in ' + loc);
+  const taken = new Set(pairs.filter(function (p) { return p.indexOf(loc + '|') === 0; }).map(function (p) { return p.split('|')[1]; }));
+  retired[loc].forEach(function (slug) {
+    if (taken.has(slug) || fs.existsSync(path.join(ROOT, loc, slug))) return;
+    ['/', '', '/' + slug + '-printable.pdf', '/' + slug + '-answer-key.pdf'].forEach(function (end) {
+      mapLines.push('"/' + loc + '/decks/' + slug + end + '" "' + to + '";');
+    });
+    retiredCount++;
+  });
+});
+
 fs.writeFileSync(MAP_OUT, mapLines.join('\n') + '\n');
 fs.writeFileSync(PAIRS_OUT, pairs.join('\n') + '\n');
 console.log('per-locale old-slug count: ' + JSON.stringify(perLocale));
 console.log('total old slugs: ' + pairs.length + ' | map lines: ' + mapLines.length +
-  ' (page: ' + pageLineCount + ', asset: ' + assetLineCount + ') | skipped dangling: ' + dangling);
+  ' (withdrawn: ' + retiredCount + ', page: ' + pageLineCount + ', asset: ' + assetLineCount + ') | skipped dangling: ' + dangling);
 console.log('wrote: ' + MAP_OUT + ' , ' + PAIRS_OUT);

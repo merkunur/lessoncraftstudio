@@ -26,6 +26,8 @@ export interface TopicDeckCardData {
   slug: string;
   language: string;
   title: string;
+  /** What stands on the sheet, for worksheets that share one title (lib/deck-names.ts). */
+  detail?: string;
   /**
    * Richer image-search-friendly alt text composed server-side by
    * `buildDeckRichAlt` (frontend/lib/deck-seo.ts) from the deck's
@@ -326,6 +328,7 @@ export default function DeckGridClient({
                     </a>
                   )}
                 </h2>
+                {deck.detail && <p className="-mt-1 mb-2 text-sm text-ink-600 line-clamp-2">{deck.detail}</p>}
                 {!bulkMode && (
                   <div className="flex items-center gap-3 text-sm flex-wrap">
                     <a

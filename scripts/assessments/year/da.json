@@ -661,6 +661,483 @@
    "firstWeeks": 14
   },
   {
+   "id": "year-k-science-end",
+   "grade": "K",
+   "subject": "science",
+   "time": "end",
+   "slug": "evaluering-natur-boernehaveklassen",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "dak-nat-forsker",
+     "lesson": "K:push-pull",
+     "n": 2,
+     "title": "Skub eller træk",
+     "type": "K-694",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-forsker",
+     "lesson": "K:magnets-push-and-pull",
+     "n": 5,
+     "title": "Hvad kan magneten lide?",
+     "type": "K-897",
+     "rank": null,
+     "ruled": "A second goal of a unit of the spring.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-affald",
+     "lesson": "K:repair-not-throw-away",
+     "n": 3,
+     "title": "Bamsehospital og værksted",
+     "type": "K-976",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-affald",
+     "lesson": "K:electricity-detectives",
+     "n": 4,
+     "title": "På jagt efter strøm",
+     "type": "K-975",
+     "rank": null,
+     "ruled": "A second goal of a unit of the spring.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-foraar",
+     "lesson": "P:birds-that-leave",
+     "n": 4,
+     "title": "Hvilke fugle er kommet hjem?",
+     "type": "K-158",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-foraar",
+     "lesson": "K:garden-minibeasts",
+     "n": 6,
+     "title": "Smådyr under stenen",
+     "type": "K-973",
+     "rank": null,
+     "ruled": "A second goal of a unit of the spring.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-sommer",
+     "lesson": "P:safe-at-the-water",
+     "n": 1,
+     "title": "Ved vandet er der altid en voksen",
+     "type": "K-159",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "dak-nat-mad",
+     "lesson": "K:harvest-festival",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-nat-efteraar",
+     "lesson": "K:autumn-finds-sort",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-nat-krop",
+     "lesson": "K:human-body",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-nat-lys",
+     "lesson": "K:sky-objects",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-nat-vejr",
+     "lesson": "K:weather-temperature",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    }
+   ]
+  },
+  {
+   "id": "year-k-science-middle",
+   "grade": "K",
+   "subject": "science",
+   "time": "middle",
+   "slug": "evaluering-natur-boernehaveklassen",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "dak-nat-mad",
+     "lesson": "K:harvest-festival",
+     "n": 1,
+     "title": "Høst: hvor voksede maden?",
+     "type": "K-964",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-mad",
+     "lesson": "K:food-allergies-keep-friends-safe",
+     "n": 8,
+     "title": "Allergi: Vi passer på hinanden",
+     "type": "K-802",
+     "rank": null,
+     "ruled": "A second goal of a unit that is finished before January.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-efteraar",
+     "lesson": "K:animals-prepare-for-winter",
+     "n": 6,
+     "title": "Hvor bliver dyrene af, når det er koldt?",
+     "type": "K-963",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-krop",
+     "lesson": "K:germs-spread-vaccines-help",
+     "n": 4,
+     "title": "Hvordan smitter en forkølelse?",
+     "type": "K-901",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-lys",
+     "lesson": "K:sky-objects",
+     "n": 2,
+     "title": "Hvad er der på himlen?",
+     "type": "K-097",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-lys",
+     "lesson": "K:light-helps-us-see",
+     "n": 3,
+     "title": "Lyset hjælper os med at se",
+     "type": "K-898",
+     "rank": null,
+     "ruled": "A second goal of a unit that is finished before January.",
+     "level": 1
+    }
+   ],
+   "taughtBy": {
+    "half": 49,
+    "of": 98,
+    "units": [
+     {
+      "unit": "dak-nat-mad",
+      "lastDay": 11
+     },
+     {
+      "unit": "dak-nat-efteraar",
+      "lastDay": 24
+     },
+     {
+      "unit": "dak-nat-krop",
+      "lastDay": 36
+     },
+     {
+      "unit": "dak-nat-lys",
+      "lastDay": 44
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "dak-nat-mad",
+     "lesson": "K:from-the-farm-not-the-factory",
+     "reason": "An observation in 0. klasse is short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "dak-nat-efteraar",
+     "lesson": "K:right-of-public-access",
+     "reason": "An observation in 0. klasse is short: this is looked at in the observation of its own unit."
+    }
+   ]
+  },
+  {
+   "id": "year-k-science-beginning",
+   "grade": "K",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "evaluering-natur-boernehaveklassen",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "dak-nat-vejr",
+     "lesson": "K:weather-ready",
+     "n": 3,
+     "title": "Klædt på til det vejr, vi har",
+     "type": "K-690",
+     "rank": null,
+     "ruled": "What a child brings from home and from the years before.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-krop",
+     "lesson": "K:five-senses",
+     "n": 2,
+     "title": "De fem sanser",
+     "type": "K-355",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-sommer",
+     "lesson": "K:animal-babies",
+     "n": 5,
+     "title": "Dyrenes unger",
+     "type": "K-205",
+     "rank": null,
+     "ruled": "What a child brings from home and from the years before.",
+     "level": 1
+    },
+    {
+     "unit": "dak-nat-efteraar",
+     "lesson": "K:autumn-finds-sort",
+     "n": 1,
+     "title": "Skovtur: Vi samler, sorterer og fortæller",
+     "type": "K-745",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 14
+  },
+  {
+   "id": "year-k-social-end",
+   "grade": "K",
+   "subject": "social",
+   "time": "end",
+   "slug": "evaluering-faellesskab-og-hverdag-boernehaveklassen",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "dak-sam-fester",
+     "lesson": "K:festivals-of-the-world",
+     "n": 1,
+     "title": "Fester i mange hjem",
+     "type": "K-965",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-sam-foelelser",
+     "lesson": "K:by-accident-or-on-purpose",
+     "n": 5,
+     "title": "Et uheld eller med vilje",
+     "type": "K-301",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-sam-familie",
+     "lesson": "K:human-life-cycle",
+     "n": 5,
+     "title": "Fra lille til gammel",
+     "type": "K-471",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-sam-familie",
+     "lesson": "K:long-ago-today",
+     "n": 6,
+     "title": "Før i tiden og nu",
+     "type": "K-716",
+     "rank": null,
+     "ruled": "A second goal of a unit of the spring.",
+     "level": 1
+    },
+    {
+     "unit": "dak-sam-byen",
+     "lesson": "K:community-helpers",
+     "n": 1,
+     "title": "Hvem bruger hvad på arbejdet?",
+     "type": "K-213",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-sam-byen",
+     "lesson": "K:town-and-country",
+     "n": 5,
+     "title": "By og land",
+     "type": "K-777",
+     "rank": null,
+     "ruled": "A second goal of a unit of the spring.",
+     "level": 1
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "dak-sam-klassen",
+     "lesson": "K:school-helpers",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-sam-trafik",
+     "lesson": "K:safety-gear",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-sam-rettigheder",
+     "lesson": "K:fair-for-everyone",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-sam-snart",
+     "lesson": "K:keep-trying",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    }
+   ]
+  },
+  {
+   "id": "year-k-social-middle",
+   "grade": "K",
+   "subject": "social",
+   "time": "middle",
+   "slug": "evaluering-faellesskab-og-hverdag-boernehaveklassen",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "dak-sam-klassen",
+     "lesson": "K:school-helpers",
+     "n": 4,
+     "title": "De voksne på vores skole",
+     "type": "K-725",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-sam-trafik",
+     "lesson": "K:emergency-112",
+     "n": 7,
+     "title": "Vi ringer 112",
+     "type": "K-970",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-sam-rettigheder",
+     "lesson": "K:fair-for-everyone",
+     "n": 1,
+     "title": "Er det fair?",
+     "type": "K-721",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "dak-sam-rettigheder",
+     "lesson": "K:helping-others",
+     "n": 7,
+     "title": "Skal jeg hjælpe dig?",
+     "type": "K-786",
+     "rank": null,
+     "ruled": "A second goal of a unit that is finished before January.",
+     "level": 1
+    }
+   ],
+   "taughtBy": {
+    "half": 48,
+    "of": 96,
+    "units": [
+     {
+      "unit": "dak-sam-klassen",
+      "lastDay": 14
+     },
+     {
+      "unit": "dak-sam-trafik",
+      "lastDay": 28
+     },
+     {
+      "unit": "dak-sam-rettigheder",
+      "lastDay": 42
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "dak-sam-klassen",
+     "lesson": "K:kind-words",
+     "reason": "An observation in 0. klasse is short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "dak-sam-trafik",
+     "lesson": "K:safe-places-to-play",
+     "reason": "An observation in 0. klasse is short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "dak-sam-rettigheder",
+     "lesson": "K:wants-needs",
+     "reason": "An observation in 0. klasse is short: this is looked at in the observation of its own unit."
+    }
+   ]
+  },
+  {
+   "id": "year-k-social-beginning",
+   "grade": "K",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "evaluering-faellesskab-og-hverdag-boernehaveklassen",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "dak-sam-klassen",
+     "lesson": "K:put-materials-back",
+     "n": 8,
+     "title": "Alting har et sted at bo",
+     "type": "K-871",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "dak-sam-klassen",
+     "lesson": "K:kind-words",
+     "n": 6,
+     "title": "Ord, der er rare at få",
+     "type": "K-709",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "dak-sam-trafik",
+     "lesson": "K:safety-gear",
+     "n": 4,
+     "title": "Hjelm, sele og refleks",
+     "type": "K-803",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 14
+  },
+  {
    "id": "year-1-math-end",
    "grade": "1",
    "subject": "math",
@@ -5240,6 +5717,312 @@
      "unit": "da1-sam-stedet",
      "lesson": "1:map-key#kort-og-signaturforklaring",
      "reason": "A second part of a long unit: another lesson of the year that 2. klasse builds on."
+    }
+   ]
+  },
+  "year-k-science-beginning": {
+   "add": [
+    {
+     "unit": "dak-nat-vejr",
+     "lesson": "K:weather-ready",
+     "level": 1,
+     "reason": "What a child brings from home and from the years before."
+    },
+    {
+     "unit": "dak-nat-sommer",
+     "lesson": "K:animal-babies",
+     "level": 1,
+     "reason": "What a child brings from home and from the years before."
+    }
+   ],
+   "order": {
+    "reason": "From what a child knows best to what is newer.",
+    "lessons": [
+     "K:weather-ready",
+     "K:five-senses",
+     "K:animal-babies",
+     "K:autumn-finds-sort"
+    ]
+   }
+  },
+  "year-k-science-middle": {
+   "drop": [
+    {
+     "unit": "dak-nat-mad",
+     "lesson": "K:from-the-farm-not-the-factory",
+     "reason": "An observation in 0. klasse is short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "dak-nat-efteraar",
+     "lesson": "K:right-of-public-access",
+     "reason": "An observation in 0. klasse is short: this is looked at in the observation of its own unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "dak-nat-efteraar",
+     "lessons": [
+      "K:animals-prepare-for-winter"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "dak-nat-krop",
+     "lessons": [
+      "K:germs-spread-vaccines-help"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "dak-nat-mad",
+     "lessons": [
+      "K:harvest-festival"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "dak-nat-lys",
+     "lessons": [
+      "K:sky-objects"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    }
+   ],
+   "add": [
+    {
+     "unit": "dak-nat-mad",
+     "lesson": "K:food-allergies-keep-friends-safe",
+     "level": 1,
+     "reason": "A second goal of a unit that is finished before January."
+    },
+    {
+     "unit": "dak-nat-lys",
+     "lesson": "K:light-helps-us-see",
+     "level": 1,
+     "reason": "A second goal of a unit that is finished before January."
+    }
+   ]
+  },
+  "year-k-science-end": {
+   "drop": [
+    {
+     "unit": "dak-nat-mad",
+     "lesson": "K:harvest-festival",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-nat-efteraar",
+     "lesson": "K:autumn-finds-sort",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-nat-krop",
+     "lesson": "K:human-body",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-nat-lys",
+     "lesson": "K:sky-objects",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-nat-vejr",
+     "lesson": "K:weather-temperature",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "dak-nat-forsker",
+     "lessons": [
+      "K:push-pull"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "dak-nat-affald",
+     "lessons": [
+      "K:repair-not-throw-away"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "dak-nat-foraar",
+     "lessons": [
+      "P:birds-that-leave"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "dak-nat-sommer",
+     "lessons": [
+      "P:safe-at-the-water"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    }
+   ],
+   "add": [
+    {
+     "unit": "dak-nat-forsker",
+     "lesson": "K:magnets-push-and-pull",
+     "level": 1,
+     "reason": "A second goal of a unit of the spring."
+    },
+    {
+     "unit": "dak-nat-affald",
+     "lesson": "K:electricity-detectives",
+     "level": 1,
+     "reason": "A second goal of a unit of the spring."
+    },
+    {
+     "unit": "dak-nat-foraar",
+     "lesson": "K:garden-minibeasts",
+     "level": 1,
+     "reason": "A second goal of a unit of the spring."
+    }
+   ]
+  },
+  "year-k-social-beginning": {
+   "order": {
+    "reason": "From what a child knows best to what is newer.",
+    "lessons": [
+     "K:put-materials-back",
+     "K:kind-words",
+     "K:safety-gear"
+    ]
+   }
+  },
+  "year-k-social-middle": {
+   "drop": [
+    {
+     "unit": "dak-sam-klassen",
+     "lesson": "K:kind-words",
+     "reason": "An observation in 0. klasse is short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "dak-sam-trafik",
+     "lesson": "K:safe-places-to-play",
+     "reason": "An observation in 0. klasse is short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "dak-sam-rettigheder",
+     "lesson": "K:wants-needs",
+     "reason": "An observation in 0. klasse is short: this is looked at in the observation of its own unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "dak-sam-trafik",
+     "lessons": [
+      "K:emergency-112"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "dak-sam-klassen",
+     "lessons": [
+      "K:school-helpers"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "dak-sam-rettigheder",
+     "lessons": [
+      "K:fair-for-everyone"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    }
+   ],
+   "add": [
+    {
+     "unit": "dak-sam-rettigheder",
+     "lesson": "K:helping-others",
+     "level": 1,
+     "reason": "A second goal of a unit that is finished before January."
+    }
+   ],
+   "impossible": "Three units are finished by the middle of the year, and an observation in 0. klasse is short: these parts are what a small group can do in two sittings."
+  },
+  "year-k-social-end": {
+   "drop": [
+    {
+     "unit": "dak-sam-klassen",
+     "lesson": "K:school-helpers",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-sam-trafik",
+     "lesson": "K:safety-gear",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-sam-rettigheder",
+     "lesson": "K:fair-for-everyone",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "dak-sam-snart",
+     "lesson": "K:keep-trying",
+     "reason": "An observation in 0. klasse is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "dak-sam-fester",
+     "lessons": [
+      "K:festivals-of-the-world"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "dak-sam-foelelser",
+     "lessons": [
+      "K:by-accident-or-on-purpose"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "dak-sam-familie",
+     "lessons": [
+      "K:human-life-cycle"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "dak-sam-byen",
+     "lessons": [
+      "K:community-helpers"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    }
+   ],
+   "add": [
+    {
+     "unit": "dak-sam-familie",
+     "lesson": "K:long-ago-today",
+     "level": 1,
+     "reason": "A second goal of a unit of the spring."
+    },
+    {
+     "unit": "dak-sam-byen",
+     "lesson": "K:town-and-country",
+     "level": 1,
+     "reason": "A second goal of a unit of the spring."
     }
    ]
   }

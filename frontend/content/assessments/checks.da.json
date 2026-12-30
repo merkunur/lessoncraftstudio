@@ -5394,6 +5394,2824 @@
    }
   },
   {
+   "unit": "dak-nat-mad",
+   "slug": "mad-fra-mark-og-hav-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Høst: hvor voksede maden?",
+     "type": "K-964",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Fra koen til glasset",
+     "type": "K-094",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 8,
+     "title": "Allergi: Vi passer på hinanden",
+     "type": "K-802",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "216d5e4bf5b850a7",
+       "902ad82db9607721"
+      ],
+      [
+       "3bac3ca6254ad091",
+       "ff20fc4b1d3e21ea"
+      ],
+      [
+       "c66bc0962987c8ab",
+       "23264118b6c1d432"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e7b654f1946d226c",
+       "bbf9ed7d0051fec8"
+      ],
+      [
+       "be6ea5fa21a3654f",
+       "d2af50dda857d7a9"
+      ],
+      [
+       "00e6a1c9cbc67351",
+       "c33c4f287ab55632"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-969",
+    "level": 2,
+    "taskA": "tre",
+    "taskB": "fire",
+    "points": [
+     {
+      "id": "hver",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fortæller",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: dække bord. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-nat-efteraar",
+   "slug": "efteraar-i-skoven-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Skovtur: Vi samler, sorterer og fortæller",
+     "type": "K-745",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Gæst i skoven: hvad må jeg?",
+     "type": "K-746",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Hvor bliver dyrene af, når det er koldt?",
+     "type": "K-963",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "354b8d67b65c2710",
+       "d37ec0e1db0def08"
+      ],
+      [
+       "3f44ea3426a58880",
+       "5a9de12157ae7220"
+      ],
+      [
+       "c48f43ee991a8ac6",
+       "4c6530aab4da6348"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c4cf470ff1c8ba34",
+       "69e87130e23afdf1"
+      ],
+      [
+       "e61d1b307c062f64",
+       "87d07e4aa0eaccab"
+      ],
+      [
+       "6040c760fa608897",
+       "8a0654e1014bb95d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-962",
+    "level": 2,
+    "taskA": "rod",
+    "taskB": "bark",
+    "points": [
+     {
+      "id": "sanser",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ord",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: undersøge vores træ. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-nat-krop",
+   "slug": "kroppen-og-sundhed-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Min krop fra top til tå",
+     "type": "K-354",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "De fem sanser",
+     "type": "K-355",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Hvordan smitter en forkølelse?",
+     "type": "K-901",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "611802b641b161b8",
+       "6889ae99cf2680bd"
+      ],
+      [
+       "ceb655493fe40498",
+       "14148ec5a7f9b1e9"
+      ],
+      [
+       "9ab3353b4b7073d1",
+       "18369f643e25a9a9"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f008bc56f76d049c",
+       "ec788d05446fdc97"
+      ],
+      [
+       "d619e318ed5c5a58",
+       "8915a38c5ba51a44"
+      ],
+      [
+       "fccb3c4b4611e01d",
+       "5b3a3ffe0ec61637"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-382",
+    "level": 2,
+    "taskA": "mad",
+    "taskB": "ude",
+    "points": [
+     {
+      "id": "trin",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "overalt",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: vaske hænder. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-nat-lys",
+   "slug": "lys-og-moerke-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Hvad er der på himlen?",
+     "type": "K-097",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Lyset hjælper os med at se",
+     "type": "K-898",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Refleks på: Så bliver jeg set",
+     "type": "K-997",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1cc5c80daddae277",
+       "ea6b671371c2aa52"
+      ],
+      [
+       "08090b11db3a217c",
+       "ea0eae54a5220422"
+      ],
+      [
+       "2c56a1cc9f403a6f",
+       "1742a74280511a8f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "39a1141be65c8326",
+       "b304b00750b4ed0b"
+      ],
+      [
+       "8b2408713dc292a7",
+       "6a44d9c86cdf7af0"
+      ],
+      [
+       "40469912763d895b",
+       "5b2bedfe6f9b80d3"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-967",
+    "level": 2,
+    "taskA": "dyr",
+    "taskB": "ting",
+    "points": [
+     {
+      "id": "prøver",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "forklarer",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: skyggeleg. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-nat-vejr",
+   "slug": "vejret-og-vinter-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hvad er det for et vejr?",
+     "type": "K-356",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Klædt på til det vejr, vi har",
+     "type": "K-690",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Vindvagten",
+     "type": "K-688",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4eb9e64d2b577152",
+       "840fd949be724d11"
+      ],
+      [
+       "db9472487600842f",
+       "533dd512d82d7ad2"
+      ],
+      [
+       "2b38f9eb509056f2",
+       "7be9d45a18653bb9"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d48b1157d4bf7dfa",
+       "cbc7d3fe7243bb97"
+      ],
+      [
+       "04fd7a32216c07bd",
+       "ed4f23682acf9a4b"
+      ],
+      [
+       "dcab46203b59a332",
+       "d728701db527f972"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-747",
+    "level": 2,
+    "taskA": "sol",
+    "taskB": "hand",
+    "points": [
+     {
+      "id": "gætter",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sammenligner",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: is, der smelter. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-nat-forsker",
+   "slug": "smaa-forskere-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Forskerens værktøjskasse",
+     "type": "K-896",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Skub eller træk",
+     "type": "K-694",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Hvad kan magneten lide?",
+     "type": "K-897",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "6d87927dbbefc648",
+       "1d21899e30ea3c6d"
+      ],
+      [
+       "8ae90c10e78493e3",
+       "0156ec5556f178bc"
+      ],
+      [
+       "7a1a0194bc80eb82",
+       "44d3906be1df5985"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "fad85cf8b05cd0f2",
+       "648b8eaa1632e22e"
+      ],
+      [
+       "c4f4edd3240962d1",
+       "ccfc6ebfa5b31559"
+      ],
+      [
+       "21ec9ce7fa29314d",
+       "ae7712942daf7d55"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-697",
+    "level": 2,
+    "taskA": "kop",
+    "taskB": "langt",
+    "points": [
+     {
+      "id": "ændrer",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fortæller",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: forsøg med rampen. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-nat-affald",
+   "slug": "affald-og-genbrug-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Pant: flasken skal tilbage",
+     "type": "K-141",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Bamsehospital og værksted",
+     "type": "K-976",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "På jagt efter strøm",
+     "type": "K-975",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3e13d79417d9faa7",
+       "5136a054d1b91fed"
+      ],
+      [
+       "dae68053bd7e9fa7",
+       "b86d1e56aaeff605"
+      ],
+      [
+       "b47cb0ee01daa253",
+       "33664aef15743581"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3184efb0ee1243e9",
+       "0c69aa48186bcc8f"
+      ],
+      [
+       "dcf8ec7bd3a87497",
+       "7a1d941d3dad0b6b"
+      ],
+      [
+       "7da9113e23417af3",
+       "8c0802d4f94db2a2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-357",
+    "level": 2,
+    "taskA": "bord",
+    "taskB": "kasse",
+    "points": [
+     {
+      "id": "mærke",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hvorfor",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: sortere rigtigt affald. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-nat-foraar",
+   "slug": "foraar-spirer-og-smaadyr-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Hvilke fugle er kommet hjem?",
+     "type": "K-158",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Smådyr under stenen",
+     "type": "K-973",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 8,
+     "title": "Gode mod dyrene",
+     "type": "K-971",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7183cd0f04b65ef6",
+       "aab7e6b4a39fc353"
+      ],
+      [
+       "be1414c72905bcab",
+       "5edf10e4109bf544"
+      ],
+      [
+       "e94d0b96cd37a9f7",
+       "99dcbf033913e919"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "31c0275cd17ec014",
+       "0f8c8e6bb3fe4ea1"
+      ],
+      [
+       "a0b4df149e1fe410",
+       "2efd39e2794b6574"
+      ],
+      [
+       "33fe70b7d57a12b3",
+       "1a151b6c769e3725"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-702",
+    "level": 2,
+    "taskA": "spire",
+    "taskB": "tegn",
+    "points": [
+     {
+      "id": "ser",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "brug",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: fortælle om min spire. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-nat-sommer",
+   "slug": "strand-og-sommer-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ved vandet er der altid en voksen",
+     "type": "K-159",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Solen varmer",
+     "type": "K-703",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Dyrenes unger",
+     "type": "K-205",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "8f549265c08c056c",
+       "37ecb9f9733eb4e6"
+      ],
+      [
+       "246fa752742d087b",
+       "5f7f21aadcc38ebd"
+      ],
+      [
+       "849a2efd2b88c1a0",
+       "88a391dfe91c4f23"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "17de4e531f8f2a40",
+       "f6655049231623ed"
+      ],
+      [
+       "3717e626b5f1da11",
+       "4e7b0fbbf9e2c1ac"
+      ],
+      [
+       "4f5bc382c2a09de1",
+       "a564ef4193a8f2df"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-829",
+    "level": 2,
+    "taskA": "to",
+    "taskB": "bunker",
+    "points": [
+     {
+      "id": "finder",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ord",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: undersøge sten. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-sam-klassen",
+   "slug": "vi-er-en-klasse-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "De voksne på vores skole",
+     "type": "K-725",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Ord, der er rare at få",
+     "type": "K-709",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 8,
+     "title": "Alting har et sted at bo",
+     "type": "K-871",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "beace1801215a6d3",
+       "b43eba330a9a5977"
+      ],
+      [
+       "89ee91e8c3a7e4a3",
+       "181cd4d43e4647f3"
+      ],
+      [
+       "e666eb1a721a3133",
+       "3ad357ae292fd7e3"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "fcde4ffda5be6d4a",
+       "a68d93d3e32ec80a"
+      ],
+      [
+       "30fa947c59d2d02a",
+       "cf1ede46bbda1b20"
+      ],
+      [
+       "eafe8dc19b3c6382",
+       "e8b196bfc8d65e19"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-807",
+    "level": 2,
+    "taskA": "ny",
+    "taskB": "med",
+    "points": [
+     {
+      "id": "begynder",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "plads",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: tage imod en ny. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-sam-trafik",
+   "slug": "trafik-og-hjaelp-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Hjelm, sele og refleks",
+     "type": "K-803",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Et godt sted at lege",
+     "type": "K-804",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Vi ringer 112",
+     "type": "K-970",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    6,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d767a49a04d4c9f4",
+       "145b1cdfd357e9c9"
+      ],
+      [
+       "520aba2cbee46bb8",
+       "51e7a7d2fe850b86"
+      ],
+      [
+       "d066e92e2b1c9a55",
+       "036b439ac8baf33b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0f93345f8fb37cc9",
+       "77b8361c53a991cb"
+      ],
+      [
+       "5dbeb64dcd003bb9",
+       "4a9aec1eb13a6044"
+      ],
+      [
+       "2727505af2195989",
+       "63a9467b142baeff"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-374",
+    "level": 2,
+    "taskA": "streg",
+    "taskB": "biler",
+    "points": [
+     {
+      "id": "stop",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ser",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: gå over vejen. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-sam-rettigheder",
+   "slug": "boerns-rettigheder-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Er det fair?",
+     "type": "K-721",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Må have eller vil have",
+     "type": "K-212",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Skal jeg hjælpe dig?",
+     "type": "K-786",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3472135a9d80afe2",
+       "2836e19c6996c6a9"
+      ],
+      [
+       "5d293ca71ba74d2f",
+       "d07804b87d9e18c2"
+      ],
+      [
+       "3c4f32cfda590c19",
+       "03884974351c5d1d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2cc6d6d4009bf5b0",
+       "96d56d4220c71c55"
+      ],
+      [
+       "0c99ff265e26f183",
+       "153545289c095c0b"
+      ],
+      [
+       "c93dbaffcbf0a02e",
+       "e322a88cdfc4b3ea"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-966",
+    "level": 2,
+    "taskA": "leg",
+    "taskB": "bog",
+    "points": [
+     {
+      "id": "siger",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "lytter",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: børnemøde. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-sam-fester",
+   "slug": "fester-og-store-spoergsmaal-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Fester i mange hjem",
+     "type": "K-965",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Fastelavn i klassen",
+     "type": "K-178",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "0fe3fdf885ccf29d",
+       "c74906e76bca333a"
+      ],
+      [
+       "209e4216014ed97b",
+       "d8c9c5bd4f6eb76a"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "42e40757f71bf9ba",
+       "c6f90d64e9c173c9"
+      ],
+      [
+       "fbb1175f83248945",
+       "651d745e033eb32b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-791",
+    "level": 2,
+    "taskA": "kendt",
+    "taskB": "ny",
+    "points": [
+     {
+      "id": "med",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fortæller",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: en sang fra klassen. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-sam-foelelser",
+   "slug": "foelelser-og-venskab-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 5,
+     "title": "Et uheld eller med vilje",
+     "type": "K-301",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 7,
+     "title": "Stop, hjælp, og sig det",
+     "type": "K-808",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "8d415367e1ff95e9",
+       "efb84dd104d64ebf"
+      ],
+      [
+       "ce943b89eccf995a",
+       "ffb46b497d8e0346"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "499bd15aa0881a41",
+       "0c2e4d96bc610b7e"
+      ],
+      [
+       "eee43a9a04f813e1",
+       "5e41473b87021666"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-873",
+    "level": 2,
+    "taskA": "bil",
+    "taskB": "gynge",
+    "points": [
+     {
+      "id": "begge",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "løsning",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: to bamser og én ting. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-sam-familie",
+   "slug": "min-familie-foer-og-nu-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 5,
+     "title": "Fra lille til gammel",
+     "type": "K-471",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Før i tiden og nu",
+     "type": "K-716",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ac2e359c63037028",
+       "b29e7b33febf6471"
+      ],
+      [
+       "cda2b25218b35def",
+       "86dda9c7f318e234"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "7c96181e414114fb",
+       "ef1d33df3487ff26"
+      ],
+      [
+       "300796cc65c4b466",
+       "234a251a9e01a27b"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-105",
+    "level": 2,
+    "taskA": "ting",
+    "taskB": "foto",
+    "points": [
+     {
+      "id": "undersøger",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sammenligner",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: noget gammelt. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-sam-byen",
+   "slug": "byen-og-jobs-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hvem bruger hvad på arbejdet?",
+     "type": "K-213",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "By og land",
+     "type": "K-777",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "c013c5547e301f55",
+       "e70d0465b47133d9"
+      ],
+      [
+       "33ad0dead5ada148",
+       "921951dbeb346fe4"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "e2c5832246b65814",
+       "d15f25e2859f596d"
+      ],
+      [
+       "823069ec41d9d3a9",
+       "8949757a21cdf7bc"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-723",
+    "level": 2,
+    "taskA": "find",
+    "taskB": "byg",
+    "points": [
+     {
+      "id": "finder",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vej",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: vise vej på et kort. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
+   "unit": "dak-sam-snart",
+   "slug": "snart-i-1-klasse-boernehaveklassen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "En gang til på en ny måde",
+     "type": "K-870",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Snart går jeg i 1. klasse",
+     "type": "K-589",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2d4186fab5b1a0e6",
+       "c1c2b4c58553da95"
+      ],
+      [
+       "c2bd6393e5093d99",
+       "2e78e45de5aef4e1"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b76b6bb4116382ff",
+       "dcb942a86d51fabc"
+      ],
+      [
+       "5d191c2279d69e3c",
+       "c9b761e8b07f6929"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-705",
+    "level": 2,
+    "taskA": "vis",
+    "taskB": "laer",
+    "points": [
+     {
+      "id": "vælger",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "lært",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: det har jeg lært. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
+    }
+   }
+  },
+  {
    "unit": "da1-dan-bogstaver-1",
    "slug": "bogstaver-og-lyde-1-klasse-s-o-l-i-m-r-e-a",
    "status": "live",

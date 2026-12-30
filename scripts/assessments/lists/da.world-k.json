@@ -1,3 +1,1415 @@
 {
- "$comment": "Rulings of the lane world-k, Danish (kinds: lists/en.json, lists/fi.world-k.json). Only this lane's team writes here."
+ "$comment": "What the observations of 0. klasse, nature and society, take (batch da-units-world-k, 2026-12-27). Laid over lists/da.json by build-checks.js. Written by mk-data.js of the batch.",
+ "listenMark": "^(dak-(nat|sam)-|year-k-(science|social)-)",
+ "otherOrder": "^(dak-(nat|sam)-|year-k-(science|social)-)",
+ "otherKinds": "^(dak-(nat|sam)-|year-k-(science|social)-)",
+ "pickCards": {
+  "dak-nat-mad|K-964": {
+   "A": [
+    "^(\\d+ )?Hvor\\svokser\\skartoflen:\\si\\sjorden,\\slavt\\sover\\sjorden\\seller\\spå\\set\\stræ\\?.*→ i\\sjorden$",
+    "^(\\d+ )?Hvor\\svokser\\skirsebærrene:\\si\\sjorden,\\slavt\\sover\\sjorden\\seller\\spå\\set\\stræ\\?.*→ på\\set\\stræ$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvor\\svokser\\sblommen:\\si\\sjorden,\\slavt\\sover\\sjorden\\seller\\spå\\set\\stræ\\?.*→ på\\set\\stræ$",
+    "^(\\d+ )?Hvor\\svokser\\ssalaten:\\si\\sjorden,\\slavt\\sover\\sjorden\\seller\\spå\\set\\stræ\\?.*→ lavt\\sover\\sjorden$"
+   ]
+  },
+  "dak-nat-mad|K-802": {
+   "A": [
+    "^(\\d+ )?Storm\\sbliver\\ssyg\\saf\\smælk\\.\\sHvad\\små\\sStorm\\sikke\\sfå\\?.*→ is$",
+    "^(\\d+ )?Alma\\sbliver\\ssyg\\saf\\sæg\\.\\sHvad\\små\\sAlma\\sikke\\sfå\\?.*→ pandekager$"
+   ],
+   "B": [
+    "^(\\d+ )?Karl\\sbliver\\ssyg\\saf\\sfisk\\.\\sHvad\\små\\sKarl\\sikke\\sfå\\?.*→ brød\\smed\\smakrel$",
+    "^(\\d+ )?Storm\\sbliver\\ssyg\\saf\\smælk\\.\\sHvad\\små\\sStorm\\sikke\\sfå\\?.*→ ost$"
+   ]
+  },
+  "dak-nat-mad|K-094": {
+   "A": [
+    "^(\\d+ )?Mælken\\sskal\\shele\\svejen\\sfra\\smarken\\stil\\sbordet\\.\\sHvad\\ssker\\sførst\\?.*→ koen\\sspiser\\sgræs$",
+    "^(\\d+ )?Koen\\ser\\smalket\\.\\sHvilken\\sbil\\skører\\smælken\\svæk\\?.*→ tankbilen$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvor\\sbliver\\smælken\\shældt\\spå\\skartoner\\?.*→ mejeriet$",
+    "^(\\d+ )?Mælken\\sskal\\shele\\svejen\\sfra\\smarken\\stil\\sbordet\\.\\sHvad\\ssker\\stil\\ssidst\\?.*→ barnet\\sdrikker$"
+   ]
+  },
+  "dak-nat-efteraar|K-745": {
+   "A": [
+    "^(\\d+ )?Et\\segern\\shar\\sgnavet\\si\\sdet\\sher\\.\\sEr\\sdet\\set\\sblad,\\sen\\skogle\\seller\\set\\sfrø\\?.*→ kogle$",
+    "^(\\d+ )?Det\\sher\\ssad\\spå\\set\\srønnetræ\\sog\\sdalede\\sned\\si\\sgræsset\\.\\sEr\\sdet\\set\\sblad,\\sen\\skogle\\seller\\set\\sfrø\\?.*→ blad$"
+   ],
+   "B": [
+    "^(\\d+ )?Det\\sher\\ser\\sblødt\\sog\\slodnet\\spå\\sundersiden\\.\\sEr\\sdet\\set\\sblad,\\sen\\skogle\\seller\\set\\sfrø\\?.*→ blad$",
+    "^(\\d+ )?Det\\sher\\slå\\sinde\\si\\sen\\sgrøn\\sskal\\smed\\spigge\\.\\sEr\\sdet\\set\\sblad,\\sen\\skogle\\seller\\set\\sfrø\\?.*→ frø$"
+   ]
+  },
+  "dak-nat-efteraar|K-963": {
+   "A": [
+    "^(\\d+ )?Jeg\\sruller\\smig\\ssammen\\sunder\\sen\\sbunke\\sblade\\sog\\ssover\\shele\\svinteren\\.\\sHvem\\ser\\sjeg\\?.*→ pindsvin$",
+    "^(\\d+ )?Jeg\\sfanger\\sfluer\\si\\sluften\\.\\sNår\\sdet\\sbliver\\skoldt,\\sflyver\\sjeg\\shelt\\stil\\sAfrika\\.\\sHvem\\ser\\sjeg\\?.*→ svale$"
+   ],
+   "B": [
+    "^(\\d+ )?Jeg\\sgemmer\\snødder\\si\\sjorden\\sog\\sleder\\sefter\\sdem,\\snår\\sjeg\\ser\\ssulten\\.\\sHvem\\ser\\sjeg\\?.*→ egern$",
+    "^(\\d+ )?Jeg\\shænger\\smed\\shovedet\\snedad\\sog\\ssover\\shele\\svinteren\\.\\sHvem\\ser\\sjeg\\?.*→ flagermus$"
+   ]
+  },
+  "dak-nat-efteraar|K-746": {
+   "A": [
+    "^(\\d+ )?Alma\\sgemmer\\sden\\stomme\\sflaske\\si\\sen\\sbusk\\.\\sMå\\sman\\sgøre\\ssådan\\?.*→ tommel\\sned$",
+    "^(\\d+ )?Storm\\sstår\\shelt\\sstille\\sog\\slytter\\stil\\sen\\sfugl\\.\\sMå\\sman\\sgøre\\ssådan\\?.*→ tommel\\sop$"
+   ],
+   "B": [
+    "^(\\d+ )?Karla\\skigger\\spå\\smyrerne\\suden\\sat\\srøre\\sdem\\.\\sMå\\sman\\sgøre\\ssådan\\?.*→ tommel\\sop$",
+    "^(\\d+ )?Emil\\sskærer\\ssit\\snavn\\sind\\si\\set\\stræ,\\sder\\svokser\\.\\sMå\\sman\\sgøre\\ssådan\\?.*→ tommel\\sned$"
+   ]
+  },
+  "dak-nat-krop|K-355": {
+   "A": [
+    "^(\\d+ )?En\\sbi\\ssummer\\sbag\\sved\\sdig\\.\\sHvad\\sopdager\\sdu\\sdet\\smed\\?.*→ øret$",
+    "^(\\d+ )?Citronen\\ser\\ssur\\.\\sHvad\\sopdager\\sdu\\sdet\\smed\\?.*→ tungen$"
+   ],
+   "B": [
+    "^(\\d+ )?Du\\shar\\slukkede\\søjne,\\sog\\spuden\\ser\\sblød\\.\\sHvad\\sopdager\\sdu\\sdet\\smed\\?.*→ hånden$",
+    "^(\\d+ )?Der\\ser\\snybagt\\sbrød\\si\\skøkkenet\\sved\\ssiden\\saf\\.\\sHvad\\sopdager\\sdu\\sdet\\smed\\?.*→ næsen$"
+   ]
+  },
+  "dak-nat-krop|K-354": {
+   "A": [
+    "^(\\d+ )?Hvad\\sbøjer\\sdu,\\snår\\sdu\\ssætter\\sdig\\spå\\shug\\?.*→ knæet$",
+    "^(\\d+ )?Hvad\\sgriber\\sdu\\sen\\sbold\\smed\\?.*→ hånden$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvad\\sbøjer\\sdu,\\snår\\sdu\\sfører\\sgaflen\\sop\\stil\\smunden\\?.*→ albuen$",
+    "^(\\d+ )?Hvad\\ssparker\\sdu\\stil\\sen\\sbold\\smed\\?.*→ foden$"
+   ]
+  },
+  "dak-nat-krop|K-901": {
+   "A": [
+    "^(\\d+ )?Emil\\sdrikker\\saf\\ssin\\svens\\sdunk\\.\\sEr\\sdet\\sen\\sgod\\sidé\\?.*→ tommel\\sned$",
+    "^(\\d+ )?Karla\\shar\\spudset\\snæse\\.\\sNu\\svasker\\shun\\shænder\\.\\sEr\\sdet\\sen\\sgod\\sidé\\?.*→ tommel\\sop$"
+   ],
+   "B": [
+    "^(\\d+ )?Zara\\shoster\\sned\\si\\salbuen\\.\\sEr\\sdet\\sen\\sgod\\sidé\\?.*→ tommel\\sop$",
+    "^(\\d+ )?Karl\\shar\\sfeber,\\smen\\stager\\si\\sskole\\salligevel\\.\\sEr\\sdet\\sen\\sgod\\sidé\\?.*→ tommel\\sned$"
+   ]
+  },
+  "dak-nat-lys|K-097": {
+   "A": [
+    "^(\\d+ )?Når\\sjeg\\sstår\\sop,\\sbliver\\sdet\\slyst\\.\\sHvem\\ser\\sjeg\\?.*→ solen$",
+    "^(\\d+ )?Nogle\\saftener\\ser\\sjeg\\shelt\\srund\\.\\sAndre\\saftener\\ser\\sjeg\\ssmal\\ssom\\sen\\sbanan\\.\\sHvem\\ser\\sjeg\\?.*→ månen$"
+   ],
+   "B": [
+    "^(\\d+ )?Jeg\\shar\\sbåde\\shav\\sog\\sland,\\sog\\sdu\\sbor\\sher\\.\\sHvem\\ser\\sjeg\\?.*→ jorden$",
+    "^(\\d+ )?Vi\\ser\\smange\\sog\\sligner\\ssmå\\sprikker,\\sfor\\svi\\ser\\smeget\\slangt\\svæk\\.\\sHvem\\ser\\svi\\?.*→ stjernerne$"
+   ]
+  },
+  "dak-nat-lys|K-898": {
+   "A": [
+    "^(\\d+ )?Vi\\sleder\\sefter\\sen\\ssok\\sunder\\ssengen,\\sog\\sder\\ser\\shelt\\smørkt\\.\\sHvad\\shjælper\\?.*→ lommelygte$",
+    "^(\\d+ )?Vi\\sspiller\\skort\\si\\sstuen\\som\\saftenen\\.\\sHvad\\stænder\\svi\\?.*→ lampe$"
+   ],
+   "B": [
+    "^(\\d+ )?Strømmen\\ser\\sgået,\\sog\\sdet\\ser\\saften\\.\\sHvad\\skan\\sen\\svoksen\\stænde\\?.*→ stearinlys$",
+    "^(\\d+ )?Vi\\sleger\\spå\\sstranden\\smidt\\spå\\sdagen\\.\\sHvor\\skommer\\slyset\\sfra\\?.*→ solen$"
+   ]
+  },
+  "dak-nat-lys|K-997": {
+   "A": [
+    "^(\\d+ )?Det\\ser\\smørkt,\\sog\\sbussen\\skommer\\.\\sHvem\\sfår\\schaufføren\\søje\\spå\\sførst\\?.*→ barnet\\smed\\svest$",
+    "^(\\d+ )?Hvor\\skan\\slyset\\sfra\\sen\\sbil\\sramme\\srefleksen\\?.*→ refleksen\\shænger\\sudenpå$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi\\slyser\\smed\\sen\\slommelygte\\si\\set\\smørkt\\srum\\.\\sHvad\\sskinner\\sop\\?.*→ refleksbåndet$",
+    "^(\\d+ )?Klassen\\sgår\\shjem\\sfra\\steatret,\\sog\\sdet\\ser\\saften\\.\\sHvem\\skan\\sman\\sse\\sbedst\\?.*→ barnet\\smed\\srefleks$"
+   ]
+  },
+  "dak-nat-vejr|K-356": {
+   "A": [
+    "^(\\d+ )?Alle\\shar\\sslået\\sparaplyen\\sop\\.\\sHvordan\\ser\\svejret\\?.*→ regn$",
+    "^(\\d+ )?Børnene\\skører\\spå\\skælk\\sned\\sad\\sbakken\\.\\sHvordan\\ser\\svejret\\?.*→ sne$"
+   ],
+   "B": [
+    "^(\\d+ )?Børnene\\skniber\\søjnene\\ssammen\\sog\\sfinder\\sen\\splads\\si\\sskyggen\\.\\sHvordan\\ser\\svejret\\?.*→ sol$",
+    "^(\\d+ )?Dragen\\sstiger\\shøjt\\sop\\sog\\strækker\\shårdt\\si\\ssnoren\\.\\sHvordan\\ser\\svejret\\?.*→ blæst$"
+   ]
+  },
+  "dak-nat-vejr|K-690": {
+   "A": [
+    "^(\\d+ )?Det\\sfryser,\\sog\\sfingrene\\sbliver\\skolde\\.\\sHvad\\stager\\sdu\\spå\\?.*→ vanter$",
+    "^(\\d+ )?Solen\\sskinner\\sstærkt\\smidt\\spå\\sdagen\\.\\sHvad\\sskygger\\sfor\\sansigtet\\?.*→ solhat$"
+   ],
+   "B": [
+    "^(\\d+ )?Der\\ser\\sstore\\svandpytter\\si\\sskolegården\\.\\sHvad\\stager\\sdu\\spå\\sfødderne\\?.*→ gummistøvler$",
+    "^(\\d+ )?Det\\ser\\skoldt,\\sog\\sdet\\sblæser\\som\\sørerne\\.\\sHvad\\stager\\sdu\\spå\\?.*→ hue$"
+   ]
+  },
+  "dak-nat-vejr|K-688": {
+   "A": [
+    "^(\\d+ )?Det\\sblæser\\sså\\smeget,\\sat\\sdu\\små\\sholde\\spå\\shuen\\.\\sHvordan\\sser\\sflaget\\sud\\?.*→ flaget\\sstår\\slige\\sud$",
+    "^(\\d+ )?Luften\\sstår\\shelt\\sstille\\.\\sHvordan\\shænger\\støjet\\?.*→ tøjet\\shænger\\slige\\sned$"
+   ],
+   "B": [
+    "^(\\d+ )?Der\\ser\\sikke\\set\\seneste\\svindpust\\.\\sHvordan\\sser\\svindposen\\sud\\?.*→ vindposen\\shænger\\sslapt$",
+    "^(\\d+ )?Vinden\\ssmækker\\smed\\sdøren\\.\\sHvordan\\sser\\stræet\\sud\\?.*→ træet\\sbøjer\\ssig$"
+   ]
+  },
+  "dak-nat-forsker|K-694": {
+   "A": [
+    "^(\\d+ )?Storm\\slæner\\ssig\\smod\\sden\\stunge\\sdør,\\stil\\sden\\sgår\\sop\\.\\sSkubber\\seller\\strækker\\sStorm\\?.*→ skubber$",
+    "^(\\d+ )?Alma\\sfår\\sden\\svåde\\sstøvle\\saf\\sfoden\\.\\sSkubber\\seller\\strækker\\sAlma\\?.*→ trækker$"
+   ],
+   "B": [
+    "^(\\d+ )?Karl\\sfår\\sen\\slang\\ssnor\\sop\\saf\\slommen\\.\\sSkubber\\seller\\strækker\\sKarl\\?.*→ trækker$",
+    "^(\\d+ )?En\\sfar\\sgår\\sbag\\sbarnevognen\\sop\\sad\\sbakken\\.\\sSkubber\\seller\\strækker\\shan\\?.*→ skubber$"
+   ]
+  },
+  "dak-nat-forsker|K-897": {
+   "A": [
+    "^(\\d+ )?Tangen\\ser\\saf\\sjern\\.\\sSidder\\sden\\sfast\\spå\\smagneten\\?.*→ sidder\\sfast$",
+    "^(\\d+ )?Bamsen\\ser\\saf\\sstof\\.\\sSidder\\sden\\sfast\\spå\\smagneten\\?.*→ sidder\\sikke\\sfast$"
+   ],
+   "B": [
+    "^(\\d+ )?Bogen\\ser\\saf\\spapir\\.\\sSidder\\sden\\sfast\\spå\\smagneten\\?.*→ sidder\\sikke\\sfast$",
+    "^(\\d+ )?Hammerens\\shoved\\ser\\saf\\sjern\\.\\sSidder\\sden\\sfast\\spå\\smagneten\\?.*→ sidder\\sfast$"
+   ]
+  },
+  "dak-nat-forsker|K-896": {
+   "A": [
+    "^(\\d+ )?Der\\ssidder\\snogle\\sbitte\\ssmå\\sæg\\spå\\sbladet\\.\\sHvordan\\sser\\sde\\sud\\?.*→ lup$",
+    "^(\\d+ )?Hvilket\\saf\\sde\\sto\\sgræskar\\ser\\stungest\\?.*→ vægt$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvor\\shøjt\\ser\\stårnet\\saf\\sklodser\\?.*→ lineal$",
+    "^(\\d+ )?Hvor\\smange\\sdeciliter\\ssaft\\ser\\sder\\si\\skanden\\?.*→ målebæger$"
+   ]
+  },
+  "dak-nat-affald|K-141": {
+   "A": [
+    "^(\\d+ )?Dåsen\\ser\\stom\\.\\sEr\\sder\\spant\\spå\\sden\\?.*→ pant$",
+    "^(\\d+ )?Mælkekartonen\\ser\\stom\\.\\sEr\\sder\\spant\\spå\\sden\\?.*→ ikke\\spant$"
+   ],
+   "B": [
+    "^(\\d+ )?Syltetøjsglasset\\ser\\stomt\\.\\sEr\\sder\\spant\\spå\\sdet\\?.*→ ikke\\spant$",
+    "^(\\d+ )?Flasken\\ser\\stom\\.\\sEr\\sder\\spant\\spå\\sden\\?.*→ pant$"
+   ]
+  },
+  "dak-nat-affald|K-976": {
+   "A": [
+    "^(\\d+ )?Syningen\\spå\\sbamsen\\ser\\sgået\\sop\\.\\sHvad\\sskal\\svi\\sbruge\\?.*→ nål\\sog\\stråd$",
+    "^(\\d+ )?Vækkeuret\\ser\\sgået\\si\\sstå\\.\\sHvad\\sskal\\svi\\sbruge\\?.*→ nye\\sbatterier$"
+   ],
+   "B": [
+    "^(\\d+ )?Cyklen\\ser\\sflad,\\smen\\sder\\ser\\sikke\\shul\\si\\sdækket\\.\\sHvad\\sskal\\svi\\sbruge\\?.*→ pumpe$",
+    "^(\\d+ )?Papkassen\\ser\\sgået\\sop\\si\\ssiden\\.\\sHvad\\sskal\\svi\\sbruge\\?.*→ tape$"
+   ]
+  },
+  "dak-nat-affald|K-975": {
+   "A": [
+    "^(\\d+ )?Hvad\\sskal\\sder\\stil,\\sfor\\sat\\smikrobølgeovnen\\svirker:\\sen\\sstikkontakt,\\set\\sbatteri\\seller\\singen\\sstrøm\\?.*→ stikkontakt$",
+    "^(\\d+ )?Hvad\\sskal\\sder\\stil,\\sfor\\sat\\sparaplyen\\svirker:\\sen\\sstikkontakt,\\set\\sbatteri\\seller\\singen\\sstrøm\\?.*→ ingen\\sstrøm$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvad\\sskal\\sder\\stil,\\sfor\\sat\\scykellygten\\svirker:\\sen\\sstikkontakt,\\set\\sbatteri\\seller\\singen\\sstrøm\\?.*→ batteri$",
+    "^(\\d+ )?Hvad\\sskal\\sder\\stil,\\sfor\\sat\\ssaksen\\svirker:\\sen\\sstikkontakt,\\set\\sbatteri\\seller\\singen\\sstrøm\\?.*→ ingen\\sstrøm$"
+   ]
+  },
+  "dak-nat-foraar|K-158": {
+   "A": [
+    "^(\\d+ )?Hvem\\shar\\sværet\\si\\sAfrika,\\smens\\svi\\shavde\\svinter\\?.*→ svale$",
+    "^(\\d+ )?Hvem\\sspiste\\sfrø\\spå\\sfoderbrættet\\si\\sjanuar\\?.*→ gråspurv$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem\\skommer\\slangvejsfra\\si\\sapril\\sog\\sbygger\\srede\\shøjt\\soppe\\spå\\sen\\sstang\\?.*→ stork$",
+    "^(\\d+ )?Hvem\\sblev\\sher,\\sda\\ssneen\\sfaldt\\?.*→ musvit$"
+   ]
+  },
+  "dak-nat-foraar|K-973": {
+   "A": [
+    "^(\\d+ )?Hvem\\ser\\slang\\sog\\sblød\\sog\\skommer\\sop\\spå\\sjorden,\\snår\\sdet\\shar\\sregnet\\?.*→ regnorm$",
+    "^(\\d+ )?Hvem\\shar\\sseks\\sben\\sog\\sbærer\\sgrannåle\\shjem\\stil\\stuen\\?.*→ myre$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem\\slaver\\set\\sblankt\\sspor\\saf\\sslim\\?.*→ snegl$",
+    "^(\\d+ )?Hvem\\shar\\sprikker\\spå\\sryggen\\sog\\sspiser\\sbladlus\\?.*→ mariehøne$"
+   ]
+  },
+  "dak-nat-foraar|K-971": {
+   "A": [
+    "^(\\d+ )?Kaninen\\sgemmer\\ssig\\.\\sAlma\\sventer,\\stil\\sden\\sselv\\skommer\\sfrem\\.\\sEr\\sdet\\sgodt\\sfor\\sdyret\\?.*→ tommel\\sop$",
+    "^(\\d+ )?Marsvinet\\ssover\\.\\sEmil\\sløfter\\sdet\\sop\\sfor\\sat\\slege\\.\\sEr\\sdet\\sgodt\\sfor\\sdyret\\?.*→ tommel\\sned$"
+   ],
+   "B": [
+    "^(\\d+ )?Fuglen\\sligger\\spå\\ssine\\sæg\\.\\sStorm\\sgår\\shelt\\shen\\stil\\sreden\\.\\sEr\\sdet\\sgodt\\sfor\\sdyret\\?.*→ tommel\\sned$",
+    "^(\\d+ )?Karla\\slægger\\sstenen\\stilbage\\sover\\sbænkebiderne\\.\\sEr\\sdet\\sgodt\\sfor\\sdyret\\?.*→ tommel\\sop$"
+   ]
+  },
+  "dak-nat-sommer|K-205": {
+   "A": [
+    "^(\\d+ )?Hvem\\shar\\sen\\smor,\\sder\\ssiger\\srap,\\srap\\?.*→ ællingen$",
+    "^(\\d+ )?Hvem\\sfår\\styk,\\skrøllet\\suld,\\snår\\sden\\sbliver\\sstor\\?.*→ lammet$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem\\shar\\sen\\smor,\\sder\\ssiger\\smuh\\?.*→ kalven$",
+    "^(\\d+ )?Hvem\\sbliver\\stil\\sen\\sstor\\shest\\?.*→ føllet$"
+   ]
+  },
+  "dak-nat-sommer|K-703": {
+   "A": [
+    "^(\\d+ )?Vi\\shar\\sen\\sispind,\\sder\\sikke\\små\\ssmelte\\.\\sHvor\\sspiser\\svi\\sden\\?.*→ bænken\\si\\sskyggen$",
+    "^(\\d+ )?Vi\\svil\\shave\\slunkent\\svand\\stil\\sdukkens\\sbad\\.\\sHvor\\sstiller\\svi\\sskålen\\?.*→ skålen\\si\\ssolen$"
+   ],
+   "B": [
+    "^(\\d+ )?Firbenet\\ser\\skoldt\\sog\\svil\\svarme\\ssig\\.\\sHvor\\slægger\\sdet\\ssig\\?.*→ stenen\\si\\ssolen$",
+    "^(\\d+ )?Det\\ser\\smidt\\spå\\sdagen,\\sog\\svi\\shar\\sdet\\sfor\\svarmt\\.\\sHvor\\sleger\\svi\\?.*→ sandkassen\\si\\sskyggen$"
+   ]
+  },
+  "dak-nat-sommer|K-159": {
+   "A": [
+    "^(\\d+ )?Vandet\\ser\\slavt,\\sog\\ssolen\\sskinner\\.\\sHvem\\sgør\\sdet\\srigtigt\\?.*→ en\\svoksen\\sbærer\\sbarnet$",
+    "^(\\d+ )?Vi\\sskal\\sud\\sat\\ssejle\\.\\sHvad\\sskal\\salle\\shave\\spå\\?.*→ redningsvest$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem\\ser\\sklar\\stil\\sat\\sstige\\som\\sbord\\si\\sbåden\\?.*→ begge\\shar\\svest$",
+    "^(\\d+ )?Hvor\\sbliver\\sder\\spasset\\sgodt\\spå\\sbarnet\\si\\svandet\\?.*→ en\\svoksen\\ssvømmer\\sved\\ssiden\\saf$"
+   ]
+  },
+  "dak-sam-klassen|K-709": {
+   "A": [
+    "^(\\d+ )?»Du\\skan\\sbare\\ssidde\\salene!«\\sEr\\sdet\\svenligt\\ssagt\\?.*→ tommel\\sned$",
+    "^(\\d+ )?»Skal\\svi\\sgå\\sud\\ssammen\\?«\\sEr\\sdet\\svenligt\\ssagt\\?.*→ tommel\\sop$"
+   ],
+   "B": [
+    "^(\\d+ )?»Jeg\\sventer\\spå\\sdig\\.«\\sEr\\sdet\\svenligt\\ssagt\\?.*→ tommel\\sop$",
+    "^(\\d+ )?»Flyt\\sdig,\\sdin\\sklovn!«\\sEr\\sdet\\svenligt\\ssagt\\?.*→ tommel\\sned$"
+   ]
+  },
+  "dak-sam-klassen|K-871": {
+   "A": [
+    "^(\\d+ )?Vi\\ser\\sfærdige\\smed\\sat\\sklippe\\.\\sHvor\\ser\\ssaksen\\spå\\ssin\\splads\\?.*→ i\\sbægeret$",
+    "^(\\d+ )?En\\sven\\svil\\smale\\som\\slidt\\.\\sHvilken\\spensel\\ser\\sklar\\?.*→ den\\srene\\spensel$"
+   ],
+   "B": [
+    "^(\\d+ )?Tuschen\\små\\sikke\\større\\sud\\.\\sHvordan\\slægger\\svi\\sden\\sfra\\sos\\?.*→ med\\shætte\\spå$",
+    "^(\\d+ )?Ingen\\sskal\\stræde\\spå\\sjakken\\.\\sHvor\\ser\\sden\\spå\\ssin\\splads\\?.*→ på\\sknagen$"
+   ]
+  },
+  "dak-sam-klassen|K-725": {
+   "A": [
+    "^(\\d+ )?Lågen\\shænger\\sskævt\\.\\sHvem\\skommer\\smed\\sværktøj\\?.*→ pedellen$",
+    "^(\\d+ )?Hvem\\sundersøger,\\som\\sdu\\shører\\sgodt\\?.*→ sundhedsplejersken$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem\\størrer\\smudderet\\sop\\spå\\strappen,\\snår\\sI\\ser\\sgået\\shjem\\?.*→ rengøringsassistenten$",
+    "^(\\d+ )?Hvem\\sspiller\\sspil\\smed\\sdig,\\snår\\sskoledagen\\ser\\sslut\\?.*→ pædagogen$"
+   ]
+  },
+  "dak-sam-trafik|K-803": {
+   "A": [
+    "^(\\d+ )?Du\\sskal\\skøre\\spå\\sløbehjul\\.\\sHvad\\sskal\\sdu\\shave\\spå\\?.*→ hjelm$",
+    "^(\\d+ )?Du\\sskal\\smed\\si\\sen\\sbil\\.\\sHvor\\ssidder\\sdu\\?.*→ autostol$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi\\sskal\\sgå\\shjem,\\sog\\sdet\\ser\\sblevet\\smørkt\\.\\sHvad\\sgør,\\sat\\sbilisterne\\sfår\\søje\\spå\\sdig\\?.*→ refleks$",
+    "^(\\d+ )?Vi\\sskal\\sud\\sat\\sfiske\\si\\sen\\slille\\sbåd\\.\\sHvad\\sskal\\sdu\\shave\\spå\\?.*→ redningsvest$"
+   ]
+  },
+  "dak-sam-trafik|K-804": {
+   "A": [
+    "^(\\d+ )?Børnene\\sbygger\\sen\\shule\\sbag\\sbuskene\\si\\sskolegården,\\sog\\sde\\svoksne\\sved\\sdet\\.\\sEr\\sdet\\set\\sgodt\\ssted\\sat\\slege\\?.*→ tommel\\sop$",
+    "^(\\d+ )?Børnene\\sleger\\sskjul\\smellem\\sde\\sparkerede\\sbiler\\.\\sEr\\sdet\\set\\sgodt\\ssted\\sat\\slege\\?.*→ tommel\\sned$"
+   ],
+   "B": [
+    "^(\\d+ )?Børnene\\shopper\\sfra\\ssten\\stil\\ssten\\sved\\såen,\\sog\\singen\\svoksne\\ser\\smed\\.\\sEr\\sdet\\set\\sgodt\\ssted\\sat\\slege\\?.*→ tommel\\sned$",
+    "^(\\d+ )?Børnene\\sspiller\\sbold\\spå\\sboldbanen\\.\\sEr\\sdet\\set\\sgodt\\ssted\\sat\\slege\\?.*→ tommel\\sop$"
+   ]
+  },
+  "dak-sam-trafik|K-970": {
+   "A": [
+    "^(\\d+ )?En\\smand\\ser\\sfaldet\\som\\spå\\sfortovet\\.\\sHan\\ssvarer\\sikke\\.\\sRinger\\svi\\s112,\\seller\\sklarer\\svi\\sdet\\ssammen\\?.*→ ring\\s112$",
+    "^(\\d+ )?Karl\\shar\\stabt\\ssin\\smadpakke\\spå\\sjorden\\.\\sRinger\\svi\\s112,\\seller\\sklarer\\svi\\sdet\\ssammen\\?.*→ det\\sklarer\\svi$"
+   ],
+   "B": [
+    "^(\\d+ )?Din\\sven\\shar\\sfået\\ssand\\si\\sskoen\\.\\sRinger\\svi\\s112,\\seller\\sklarer\\svi\\sdet\\ssammen\\?.*→ det\\sklarer\\svi$",
+    "^(\\d+ )?Der\\skommer\\sflammer\\sud\\saf\\sen\\sgarage\\.\\sRinger\\svi\\s112,\\seller\\sklarer\\svi\\sdet\\ssammen\\?.*→ ring\\s112$"
+   ]
+  },
+  "dak-sam-rettigheder|K-721": {
+   "A": [
+    "^(\\d+ )?Der\\ser\\sto\\sæbler\\sog\\sto\\sbørn\\.\\sDet\\sene\\sbarn\\stager\\sbegge\\sto\\.\\sEr\\sdet\\sretfærdigt\\?.*→ tommel\\sned$",
+    "^(\\d+ )?Alle\\sfår\\slov\\sat\\sprøve\\strommen,\\sén\\sefter\\sén\\.\\sEr\\sdet\\sretfærdigt\\?.*→ tommel\\sop$"
+   ],
+   "B": [
+    "^(\\d+ )?Noah\\shar\\sbrækket\\sarmen\\.\\sHan\\sfår\\shjælp\\stil\\sat\\sskære\\ssit\\sæble\\sud\\.\\sEr\\sdet\\sretfærdigt\\?.*→ tommel\\sop$",
+    "^(\\d+ )?Kun\\sde\\sbørn,\\sder\\shar\\snye\\ssko,\\små\\svære\\smed\\si\\slegen\\.\\sEr\\sdet\\sretfærdigt\\?.*→ tommel\\sned$"
+   ]
+  },
+  "dak-sam-rettigheder|K-212": {
+   "A": [
+    "^(\\d+ )?Vi\\sskal\\sgå\\shele\\sdagen\\si\\sskoven\\.\\sHvad\\sfår\\skroppen\\sbrug\\sfor\\sundervejs\\?.*→ vand$",
+    "^(\\d+ )?Det\\ser\\ssent,\\sog\\søjnene\\sfalder\\si\\.\\sHvad\\shar\\skroppen\\sbrug\\sfor\\?.*→ seng$"
+   ],
+   "B": [
+    "^(\\d+ )?Maven\\sknurrer\\.\\sHvad\\shar\\skroppen\\sbrug\\sfor\\?.*→ rugbrød$",
+    "^(\\d+ )?Det\\ser\\shård\\sfrost,\\sog\\svi\\sskal\\sud\\.\\sHvad\\shar\\skroppen\\sbrug\\sfor\\?.*→ vinterjakke$"
+   ]
+  },
+  "dak-sam-rettigheder|K-786": {
+   "A": [
+    "^(\\d+ )?Storm\\skan\\sikke\\snå\\sop\\stil\\ssin\\sknage\\.\\sHvad\\shjælper\\?.*→ skammel$",
+    "^(\\d+ )?Der\\ser\\sløbet\\ssaft\\sud\\sover\\sbordet\\.\\sHvad\\shjælper\\?.*→ klud$"
+   ],
+   "B": [
+    "^(\\d+ )?Alma\\shar\\sskåret\\ssig\\slidt\\si\\sfingeren\\spå\\set\\sstykke\\spapir\\.\\sHvad\\shjælper\\?.*→ plaster$",
+    "^(\\d+ )?Zara\\sstår\\si\\sfrost\\sog\\sryster\\saf\\skulde\\.\\sHvad\\shjælper\\?.*→ vinterjakke$"
+   ]
+  },
+  "dak-sam-fester|K-965": {
+   "A": [
+    "^(\\d+ )?Vi\\sfletter\\shjerter\\sog\\sdanser\\srundt\\.\\sHvad\\shører\\stil\\sden\\sfest\\?.*→ juletræet$",
+    "^(\\d+ )?Vi\\sklipper\\sgækkebreve\\sog\\sgætter,\\shvem\\sde\\ser\\sfra\\.\\sHvad\\shører\\stil\\sden\\sfest\\?.*→ de\\smalede\\sæg$"
+   ],
+   "B": [
+    "^(\\d+ )?Den\\sene\\ser\\sklædt\\sud\\ssom\\spirat\\sog\\sden\\sanden\\ssom\\sløve\\.\\sHvad\\shører\\stil\\sden\\sfest\\?.*→ tønden$",
+    "^(\\d+ )?Det\\ser\\sen\\slys\\saften\\si\\sjuni,\\sog\\smange\\smødes\\sved\\svandet\\sog\\ssynger\\.\\sHvad\\shører\\stil\\sden\\sfest\\?.*→ bålet$"
+   ]
+  },
+  "dak-sam-fester|K-178": {
+   "A": [
+    "^(\\d+ )?Hvad\\sslår\\svi\\spå\\smed\\sen\\skølle\\?.*→ tønden$",
+    "^(\\d+ )?Hvad\\sfår\\sden\\spå\\shovedet,\\sder\\ser\\sblevet\\skattekonge\\?.*→ kronen$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvad\\skan\\sman\\sbinde\\saf\\sgrene\\sog\\spynte\\smed\\sfjer\\sog\\spapir\\?.*→ riset$",
+    "^(\\d+ )?Hvad\\sspiser\\smange\\sden\\sdag\\?.*→ bollen\\smed\\screme$"
+   ]
+  },
+  "dak-sam-foelelser|K-301": {
+   "A": [
+    "^(\\d+ )?Freja\\svendte\\ssig\\som,\\sog\\shendes\\staske\\sramte\\set\\sglas\\.\\sVar\\sdet\\set\\suheld\\seller\\smed\\svilje\\?.*→ et\\suheld$",
+    "^(\\d+ )?Storm\\sgemte\\ssin\\svens\\ssko\\sfor\\sat\\sdrille\\.\\sVar\\sdet\\set\\suheld\\seller\\smed\\svilje\\?.*→ med\\svilje$"
+   ],
+   "B": [
+    "^(\\d+ )?Noah\\sville\\sførst\\spå\\sgyngen\\sog\\shev\\sden\\sanden\\sned\\.\\sVar\\sdet\\set\\suheld\\seller\\smed\\svilje\\?.*→ med\\svilje$",
+    "^(\\d+ )?Ida\\sgled\\spå\\sisen\\sog\\svæltede\\sind\\si\\ssin\\sven\\.\\sVar\\sdet\\set\\suheld\\seller\\smed\\svilje\\?.*→ et\\suheld$"
+   ]
+  },
+  "dak-sam-foelelser|K-808": {
+   "A": [
+    "^(\\d+ )?Et\\sbarn\\sbliver\\sdrillet\\shver\\sdag\\.\\sDu\\shenter\\sen\\svoksen\\.\\sHjælper\\sdet\\sbarnet\\?.*→ tommel\\sop$",
+    "^(\\d+ )?De\\sandre\\sgriner\\sad\\set\\sbarn\\.\\sDu\\sgriner\\smed\\.\\sHjælper\\sdet\\sbarnet\\?.*→ tommel\\sned$"
+   ],
+   "B": [
+    "^(\\d+ )?Et\\sbarn\\små\\saldrig\\svære\\smed\\.\\sDu\\sser\\sdet,\\smen\\ssiger\\sdet\\sikke\\stil\\snogen\\.\\sHjælper\\sdet\\sbarnet\\?.*→ tommel\\sned$",
+    "^(\\d+ )?Et\\sbarn\\ssidder\\salene\\si\\shvert\\sfrikvarter\\.\\sDu\\sspørger,\\som\\sI\\sskal\\slege\\.\\sHjælper\\sdet\\sbarnet\\?.*→ tommel\\sop$"
+   ]
+  },
+  "dak-sam-familie|K-716": {
+   "A": [
+    "^(\\d+ )?For\\shundrede\\sår\\ssiden\\svar\\støjet\\sbeskidt\\sefter\\sarbejdet\\.\\sHvad\\sfik\\sman\\sdet\\srent\\smed\\?.*→ vaskebrættet$",
+    "^(\\d+ )?Hvad\\slavede\\sman\\sbreve\\spå,\\sfør\\sman\\sfik\\scomputere\\?.*→ skrivemaskinen$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvad\\sgav\\slys\\si\\sstuen,\\sfør\\sder\\svar\\sstrøm\\si\\shusene\\?.*→ petroleumslampen$",
+    "^(\\d+ )?For\\shundrede\\sår\\ssiden\\sblev\\skøerne\\sogså\\smalket\\.\\sHvad\\shældte\\sbonden\\smælken\\si\\?.*→ mælkejungen$"
+   ]
+  },
+  "dak-sam-familie|K-471": {
+   "A": [
+    "^(\\d+ )?Hvem\\skan\\sikke\\sholde\\ssit\\seget\\shoved\\soppe\\sendnu\\?.*→ babyen$",
+    "^(\\d+ )?Hvem\\shar\\slevet\\slængst\\?.*→ den\\sgamle$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem\\ser\\sved\\sat\\slære\\sat\\slæse\\?.*→ skolebarnet$",
+    "^(\\d+ )?Hvem\\ser\\ssnart\\svoksen\\sog\\sgår\\si\\s9\\.\\sklasse\\?.*→ teenageren$"
+   ]
+  },
+  "dak-sam-byen|K-213": {
+   "A": [
+    "^(\\d+ )?Frisøren\\shar\\sen\\skunde\\si\\sstolen\\.\\sHvad\\sskal\\sbruges\\?.*→ saks$",
+    "^(\\d+ )?Nogen\\svil\\shave\\sen\\svæg\\si\\sen\\sny\\sfarve\\.\\sHvad\\sbruger\\smaleren\\?.*→ pensel$"
+   ],
+   "B": [
+    "^(\\d+ )?Gaden\\ser\\sfuld\\saf\\svisne\\sblade\\.\\sHvad\\sskal\\sbruges\\?.*→ kost$",
+    "^(\\d+ )?Postbuddet\\sstår\\sved\\sdøren\\.\\sHvad\\sbliver\\safleveret\\?.*→ brev$"
+   ]
+  },
+  "dak-sam-byen|K-777": {
+   "A": [
+    "^(\\d+ )?Metroen\\skører\\sunder\\sjorden,\\sog\\sder\\ser\\sbutikker\\shele\\svejen\\.\\sEr\\svi\\si\\sbyen\\seller\\spå\\slandet\\?.*→ i\\sbyen$",
+    "^(\\d+ )?Der\\ser\\smarker\\stil\\salle\\ssider\\sog\\slangt\\stil\\snaboen\\.\\sEr\\svi\\si\\sbyen\\seller\\spå\\slandet\\?.*→ på\\slandet$"
+   ],
+   "B": [
+    "^(\\d+ )?En\\smejetærsker\\shøster\\skorn\\slige\\suden\\sfor\\svinduet\\.\\sEr\\svi\\si\\sbyen\\seller\\spå\\slandet\\?.*→ på\\slandet$",
+    "^(\\d+ )?Husene\\ser\\shøje,\\sog\\smange\\sfamilier\\sbor\\soven\\spå\\shinanden\\.\\sEr\\svi\\si\\sbyen\\seller\\spå\\slandet\\?.*→ i\\sbyen$"
+   ]
+  },
+  "dak-sam-snart|K-870": {
+   "A": [
+    "^(\\d+ )?Sløjfen\\sgår\\sop\\shver\\sgang\\.\\sStorm\\sbeder\\som\\sat\\sse\\sdet\\sen\\sgang\\stil\\.\\sHjælper\\sdet\\?.*→ tommel\\sop$",
+    "^(\\d+ )?Tårnet\\svæltede\\.\\sAlma\\ssparker\\stil\\sklodserne\\.\\sHjælper\\sdet\\?.*→ tommel\\sned$"
+   ],
+   "B": [
+    "^(\\d+ )?Karl\\sramte\\sikke\\sbolden\\.\\sHan\\ssiger,\\sat\\shan\\saldrig\\svil\\sspille\\smere\\.\\sHjælper\\sdet\\?.*→ tommel\\sned$",
+    "^(\\d+ )?Zara\\skan\\sikke\\sklippe\\sen\\scirkel\\sendnu\\.\\sHun\\søver\\ssig\\spå\\sen\\sstor\\.\\sHjælper\\sdet\\?.*→ tommel\\sop$"
+   ]
+  },
+  "dak-sam-snart|K-589": {
+   "A": [
+    "^(\\d+ )?Bøgerne\\sskal\\smed\\sfrem\\sog\\stilbage\\.\\sHvad\\sbærer\\sdu\\sdem\\si\\?.*→ skoletasken$",
+    "^(\\d+ )?Klokken\\sringer,\\sog\\salle\\svil\\sud\\sat\\slege\\.\\sHvor\\sgår\\sI\\shen\\?.*→ skolegården$"
+   ],
+   "B": [
+    "^(\\d+ )?Du\\svil\\slåne\\sen\\shistorie\\som\\sdinosaurer\\.\\sHvor\\sgår\\sdu\\shen\\?.*→ biblioteket$",
+    "^(\\d+ )?I\\sskal\\sløbe\\sog\\shoppe\\sindenfor\\.\\sHvor\\sgår\\sI\\shen\\?.*→ idrætssalen$"
+   ]
+  },
+  "year-k-science-beginning|K-690": {
+   "A": [
+    "^(\\d+ )?Det\\sdrypper\\sfra\\shimlen\\shele\\sdagen\\.\\sHvad\\stager\\sdu\\syderst\\?.*→ regnjakke$",
+    "^(\\d+ )?Det\\ser\\sden\\svarmeste\\sdag\\si\\sår\\.\\sHvad\\stager\\sdu\\spå\\sbenene\\?.*→ shorts$"
+   ],
+   "B": [
+    "^(\\d+ )?Sneen\\ser\\sdyb,\\sog\\svi\\sskal\\srulle\\sos\\si\\sden\\.\\sHvad\\ser\\sbedst\\sat\\shave\\spå\\?.*→ flyverdragt$",
+    "^(\\d+ )?Sandet\\spå\\sstranden\\ser\\svarmt\\.\\sHvad\\stager\\sdu\\spå\\sfødderne\\?.*→ sandaler$"
+   ]
+  },
+  "year-k-science-beginning|K-355": {
+   "A": [
+    "^(\\d+ )?Din\\sven\\shar\\sfået\\sen\\sgrøn\\strøje\\spå\\.\\sHvad\\sopdager\\sdu\\sdet\\smed\\?.*→ øjet$",
+    "^(\\d+ )?Nogen\\sbanker\\spå\\sdøren\\.\\sHvad\\sopdager\\sdu\\sdet\\smed\\?.*→ øret$"
+   ],
+   "B": [
+    "^(\\d+ )?Der\\smangler\\ssalt\\si\\ssuppen\\.\\sHvad\\sopdager\\sdu\\sdet\\smed\\?.*→ tungen$",
+    "^(\\d+ )?Nogen\\sgriller\\sbag\\shækken,\\shvor\\sdu\\sikke\\skan\\sse\\sdem\\.\\sHvad\\sopdager\\sdu\\sdet\\smed\\?.*→ næsen$"
+   ]
+  },
+  "year-k-science-beginning|K-205": {
+   "A": [
+    "^(\\d+ )?Hvem\\shar\\sen\\sfar,\\sder\\ssiger\\skykeliky\\?.*→ kyllingen$",
+    "^(\\d+ )?Hvem\\ssvømmer\\sefter\\ssin\\smor\\spå\\ssøen\\?.*→ ællingen$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem\\shar\\sen\\smor,\\sder\\ssiger\\smæh\\?.*→ lammet$",
+    "^(\\d+ )?Hvem\\shar\\sen\\smor,\\sman\\skan\\sride\\spå\\?.*→ føllet$"
+   ]
+  },
+  "year-k-science-beginning|K-745": {
+   "A": [
+    "^(\\d+ )?Det\\sher\\ssnurrede\\srundt\\sog\\srundt\\spå\\svej\\sned\\.\\sEr\\sdet\\set\\sblad,\\sen\\skogle\\seller\\set\\sfrø\\?.*→ frø$",
+    "^(\\d+ )?Det\\sher\\shang\\søverst\\si\\set\\sgrantræ\\.\\sEr\\sdet\\set\\sblad,\\sen\\skogle\\seller\\set\\sfrø\\?.*→ kogle$"
+   ],
+   "B": [
+    "^(\\d+ )?Det\\sher\\ser\\stungt,\\srundt\\sog\\sglat\\.\\sEr\\sdet\\set\\sblad,\\sen\\skogle\\seller\\set\\sfrø\\?.*→ frø$",
+    "^(\\d+ )?Det\\sher\\svar\\sgrønt\\si\\ssommer\\.\\sEr\\sdet\\set\\sblad,\\sen\\skogle\\seller\\set\\sfrø\\?.*→ blad$"
+   ]
+  },
+  "year-k-science-middle|K-963": {
+   "A": [
+    "^(\\d+ )?Jeg\\slytter\\sefter\\smus\\sunder\\ssneen\\.\\sHvem\\ser\\sjeg\\?.*→ ræv$",
+    "^(\\d+ )?Jeg\\shar\\slange,\\srøde\\sben\\.\\sNår\\sdet\\sbliver\\skoldt,\\sflyver\\sjeg\\slangt\\smod\\ssyd\\.\\sHvem\\ser\\sjeg\\?.*→ stork$"
+   ],
+   "B": [
+    "^(\\d+ )?Jeg\\sgemmer\\smig\\si\\smudder\\seller\\sunder\\sblade,\\stil\\sdet\\sbliver\\sforår\\.\\sSå\\shopper\\sjeg\\sud\\sigen\\.\\sHvem\\ser\\sjeg\\?.*→ frø$",
+    "^(\\d+ )?Jeg\\shar\\sen\\sgul\\smave\\.\\sJeg\\sbliver\\sher\\sog\\sspiser\\sfrø\\spå\\sfoderbrættet\\.\\sHvem\\ser\\sjeg\\?.*→ musvit$"
+   ]
+  },
+  "year-k-science-middle|K-964": {
+   "A": [
+    "^(\\d+ )?Hvor\\svokser\\sjordbærret:\\si\\sjorden,\\slavt\\sover\\sjorden\\seller\\spå\\set\\stræ\\?.*→ lavt\\sover\\sjorden$",
+    "^(\\d+ )?Hvor\\svokser\\sradisen:\\si\\sjorden,\\slavt\\sover\\sjorden\\seller\\spå\\set\\stræ\\?.*→ i\\sjorden$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvor\\svokser\\sløget:\\si\\sjorden,\\slavt\\sover\\sjorden\\seller\\spå\\set\\stræ\\?.*→ i\\sjorden$",
+    "^(\\d+ )?Hvor\\svokser\\spæren:\\si\\sjorden,\\slavt\\sover\\sjorden\\seller\\spå\\set\\stræ\\?.*→ på\\set\\stræ$"
+   ]
+  },
+  "year-k-science-middle|K-802": {
+   "A": [
+    "^(\\d+ )?Ella\\sbliver\\ssyg\\saf\\sjordnødder\\.\\sHvad\\små\\sElla\\sikke\\sfå\\?.*→ peanutbutter$",
+    "^(\\d+ )?Alma\\sbliver\\ssyg\\saf\\sæg\\.\\sHvad\\små\\sAlma\\sikke\\sfå\\?.*→ omelet$"
+   ],
+   "B": [
+    "^(\\d+ )?Storm\\sbliver\\ssyg\\saf\\smælk\\.\\sHvad\\små\\sStorm\\sikke\\sfå\\?.*→ yoghurt$",
+    "^(\\d+ )?Karl\\sbliver\\ssyg\\saf\\sfisk\\.\\sHvad\\små\\sKarl\\sikke\\sfå\\?.*→ laks$"
+   ]
+  },
+  "year-k-science-middle|K-901": {
+   "A": [
+    "^(\\d+ )?Alma\\svasker\\shænder,\\sfør\\shun\\sskærer\\sfrugt\\sud\\.\\sEr\\sdet\\sen\\sgod\\sidé\\?.*→ tommel\\sop$",
+    "^(\\d+ )?Storm\\slægger\\ssit\\sbrugte\\slommetørklæde\\spå\\smadbordet\\.\\sEr\\sdet\\sen\\sgod\\sidé\\?.*→ tommel\\sned$"
+   ],
+   "B": [
+    "^(\\d+ )?Noah\\sslikker\\spå\\sen\\sklods\\sog\\sgiver\\sden\\svidere\\.\\sEr\\sdet\\sen\\sgod\\sidé\\?.*→ tommel\\sned$",
+    "^(\\d+ )?Ella\\ser\\sforkølet\\.\\sHun\\snyser\\sned\\si\\ssit\\særme\\.\\sEr\\sdet\\sen\\sgod\\sidé\\?.*→ tommel\\sop$"
+   ]
+  },
+  "year-k-science-middle|K-097": {
+   "A": [
+    "^(\\d+ )?Astronauter\\shar\\sgået\\spå\\smig\\.\\sHvem\\ser\\sjeg\\?.*→ månen$",
+    "^(\\d+ )?Jeg\\svarmer\\sdig,\\snår\\sdu\\sleger\\sude\\.\\sHvem\\ser\\sjeg\\?.*→ solen$"
+   ],
+   "B": [
+    "^(\\d+ )?Folk\\skan\\stegne\\sstreger\\smellem\\sos\\sog\\sse\\sen\\sbjørn\\seller\\sen\\svogn\\.\\sHvem\\ser\\svi\\?.*→ stjernerne$",
+    "^(\\d+ )?Jeg\\sdrejer\\srundt\\sog\\srundt\\.\\sDerfor\\sbliver\\sdet\\sbåde\\sdag\\sog\\snat\\.\\sHvem\\ser\\sjeg\\?.*→ jorden$"
+   ]
+  },
+  "year-k-science-middle|K-898": {
+   "A": [
+    "^(\\d+ )?Solen\\sskinner\\slige\\sind\\sad\\svinduet\\.\\sHvilket\\sværelse\\ser\\sdet\\?.*→ et\\slyst\\sværelse$",
+    "^(\\d+ )?Vi\\sgår\\shen\\sad\\svejen\\som\\saftenen\\.\\sHvad\\slyser\\spå\\sfortovet\\?.*→ gadelygte$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi\\svil\\sfinde\\svej\\stil\\steltet\\smidt\\som\\snatten\\.\\sHvad\\stager\\svi\\si\\shånden\\?.*→ lommelygte$",
+    "^(\\d+ )?Det\\ser\\smidt\\som\\snatten,\\sog\\salt\\slys\\ser\\sslukket\\.\\sHvilket\\sværelse\\ser\\sdet\\?.*→ et\\smørkt\\sværelse$"
+   ]
+  },
+  "year-k-science-end|K-694": {
+   "A": [
+    "^(\\d+ )?Emil\\ssætter\\sfart\\spå\\slegetøjsbilen\\sbagfra\\smed\\shånden\\.\\sSkubber\\seller\\strækker\\sEmil\\?.*→ skubber$",
+    "^(\\d+ )?Ella\\sfår\\skælken\\smed\\sop\\sad\\sbakken\\si\\sen\\ssnor\\.\\sSkubber\\seller\\strækker\\sElla\\?.*→ trækker$"
+   ],
+   "B": [
+    "^(\\d+ )?Noah\\sfår\\sdynen\\shelt\\sop\\stil\\shagen\\.\\sSkubber\\seller\\strækker\\sNoah\\?.*→ trækker$",
+    "^(\\d+ )?Karla\\sfår\\sgyngen\\smed\\ssin\\sven\\si\\stil\\sat\\ssvinge\\sud\\.\\sSkubber\\seller\\strækker\\sKarla\\?.*→ skubber$"
+   ]
+  },
+  "year-k-science-end|K-897": {
+   "A": [
+    "^(\\d+ )?Støvlen\\ser\\saf\\sgummi\\.\\sSidder\\sden\\sfast\\spå\\smagneten\\?.*→ sidder\\sikke\\sfast$",
+    "^(\\d+ )?Nøglen\\ser\\saf\\sjern\\.\\sSidder\\sden\\sfast\\spå\\smagneten\\?.*→ sidder\\sfast$"
+   ],
+   "B": [
+    "^(\\d+ )?Skruen\\ser\\saf\\sjern\\.\\sSidder\\sden\\sfast\\spå\\smagneten\\?.*→ sidder\\sfast$",
+    "^(\\d+ )?Skovlen\\ser\\saf\\splast\\.\\sSidder\\sden\\sfast\\spå\\smagneten\\?.*→ sidder\\sikke\\sfast$"
+   ]
+  },
+  "year-k-science-end|K-976": {
+   "A": [
+    "^(\\d+ )?En\\sskrue\\si\\sskabet\\ser\\sløs\\.\\sHvad\\sskal\\svi\\sbruge\\?.*→ skruetrækker$",
+    "^(\\d+ )?Der\\ser\\shul\\si\\svanten\\.\\sHvad\\sskal\\svi\\sbruge\\?.*→ nål\\sog\\stråd$"
+   ],
+   "B": [
+    "^(\\d+ )?Et\\ssøm\\sstikker\\sop\\saf\\sbrættet\\.\\sHvad\\sskal\\svi\\sbruge\\?.*→ hammer$",
+    "^(\\d+ )?Hanken\\ser\\sknækket\\saf\\sen\\skop\\.\\sHvad\\sskal\\svi\\sbruge\\?.*→ lim$"
+   ]
+  },
+  "year-k-science-end|K-975": {
+   "A": [
+    "^(\\d+ )?Hvad\\sskal\\sder\\stil,\\sfor\\sat\\sopvaskemaskinen\\svirker:\\sen\\sstikkontakt,\\set\\sbatteri\\seller\\singen\\sstrøm\\?.*→ stikkontakt$",
+    "^(\\d+ )?Hvad\\sskal\\sder\\stil,\\sfor\\sat\\sfjernbetjeningen\\svirker:\\sen\\sstikkontakt,\\set\\sbatteri\\seller\\singen\\sstrøm\\?.*→ batteri$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvad\\sskal\\sder\\stil,\\sfor\\sat\\slommelygten\\svirker:\\sen\\sstikkontakt,\\set\\sbatteri\\seller\\singen\\sstrøm\\?.*→ batteri$",
+    "^(\\d+ )?Hvad\\sskal\\sder\\stil,\\sfor\\sat\\sstrygejernet\\svirker:\\sen\\sstikkontakt,\\set\\sbatteri\\seller\\singen\\sstrøm\\?.*→ stikkontakt$"
+   ]
+  },
+  "year-k-science-end|K-158": {
+   "A": [
+    "^(\\d+ )?Hvem\\ssiger\\ssit\\seget\\snavn\\si\\sskoven\\si\\smaj\\sog\\ser\\svæk\\shele\\svinteren\\?.*→ gøg$",
+    "^(\\d+ )?Hvem\\skan\\sdu\\smøde\\si\\shaven\\sbåde\\ssommer\\sog\\svinter\\?.*→ solsort$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem\\srejser\\svæk\\som\\sefteråret,\\snår\\sder\\sikke\\ser\\sflere\\sfluer\\?.*→ svale$",
+    "^(\\d+ )?Hvem\\sleder\\sefter\\smad\\sher,\\snår\\sdet\\ser\\sfrost\\?.*→ skade$"
+   ]
+  },
+  "year-k-science-end|K-973": {
+   "A": [
+    "^(\\d+ )?Hvem\\ssidder\\si\\ssit\\snet\\sog\\sventer\\spå\\sen\\sflue\\?.*→ edderkop$",
+    "^(\\d+ )?Hvem\\slaver\\shonning\\?.*→ bi$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem\\svar\\sen\\slarve,\\sfør\\sden\\sfik\\sstore\\svinger\\?.*→ sommerfugl$",
+    "^(\\d+ )?Hvem\\shar\\sflest\\sben\\?.*→ tusindben$"
+   ]
+  },
+  "year-k-science-end|K-159": {
+   "A": [
+    "^(\\d+ )?Vandet\\ser\\svarmt,\\sog\\salle\\svil\\si\\.\\sHvor\\ser\\sbarnet\\si\\ssikkerhed\\?.*→ en\\svoksen\\sholder\\sbarnet$",
+    "^(\\d+ )?Jollen\\sligger\\sklar\\.\\sHvad\\shjælper\\sdig,\\shvis\\sdu\\sfalder\\si\\svandet\\?.*→ redningsvest$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem\\skan\\ssejle\\saf\\ssted\\snu\\?.*→ begge\\shar\\svest$",
+    "^(\\d+ )?Hvor\\ser\\sden\\svoksne\\stæt\\snok\\spå\\?.*→ en\\svoksen\\sholder\\sbarnet\\si\\shånden$"
+   ]
+  },
+  "year-k-social-beginning|K-871": {
+   "A": [
+    "^(\\d+ )?Ingen\\sskal\\ssnuble\\.\\sHvor\\ser\\sklodserne\\spå\\sderes\\splads\\?.*→ i\\skassen$",
+    "^(\\d+ )?Limen\\små\\sikke\\sblive\\shård\\.\\sHvordan\\sstiller\\svi\\sden\\sfra\\sos\\?.*→ med\\slåg\\spå$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi\\svil\\slet\\skunne\\sfinde\\sen\\sgod\\shistorie\\.\\sHvordan\\shar\\sbøgerne\\sdet\\sbedst\\?.*→ på\\srække$",
+    "^(\\d+ )?Boldene\\sruller\\srundt\\som\\sfødderne\\spå\\sos\\.\\sHvor\\ser\\sde\\spå\\sderes\\splads\\?.*→ i\\skurven$"
+   ]
+  },
+  "year-k-social-beginning|K-709": {
+   "A": [
+    "^(\\d+ )?»Må\\sjeg\\slåne\\sden\\sblå,\\snår\\sdu\\ser\\sfærdig\\?«\\sEr\\sdet\\svenligt\\ssagt\\?.*→ tommel\\sop$",
+    "^(\\d+ )?»Sikke\\set\\sdumt\\shus,\\sdu\\shar\\sbygget!«\\sEr\\sdet\\svenligt\\ssagt\\?.*→ tommel\\sned$"
+   ],
+   "B": [
+    "^(\\d+ )?»Vi\\sgider\\sikke\\slege\\smed\\sdig\\.«\\sEr\\sdet\\svenligt\\ssagt\\?.*→ tommel\\sned$",
+    "^(\\d+ )?»Godt\\sklaret!«\\sEr\\sdet\\svenligt\\ssagt\\?.*→ tommel\\sop$"
+   ]
+  },
+  "year-k-social-beginning|K-803": {
+   "A": [
+    "^(\\d+ )?Vi\\sstiger\\sop\\spå\\scyklen\\.\\sHvad\\smangler\\svi\\spå\\shovedet\\?.*→ hjelm$",
+    "^(\\d+ )?Du\\sskal\\sstå\\spå\\srulleskøjter\\.\\sHvad\\spasser\\spå\\sbåde\\shoved\\sog\\sknæ\\?.*→ hjelm\\sog\\sknæbeskyttere$"
+   ],
+   "B": [
+    "^(\\d+ )?Bedstemor\\shenter\\sdig\\si\\ssin\\sbil\\.\\sHvad\\sskal\\svære\\sspændt\\sfast\\spå\\ssædet\\?.*→ autostol$",
+    "^(\\d+ )?Det\\ser\\sen\\smørk\\svintermorgen\\.\\sHvad\\shænger\\svi\\spå\\stasken\\?.*→ refleks$"
+   ]
+  },
+  "year-k-social-middle|K-725": {
+   "A": [
+    "^(\\d+ )?Hvem\\sviser\\spå\\stavlen,\\shvordan\\sman\\sskriver\\set\\sb\\?.*→ læreren$",
+    "^(\\d+ )?Pæren\\ser\\sgået\\si\\slampen\\spå\\sgangen\\.\\sHvem\\sskifter\\sden\\?.*→ pedellen$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem\\sbestemmer,\\shvilke\\svoksne\\sder\\sskal\\sarbejde\\spå\\sskolen\\?.*→ skolelederen$",
+    "^(\\d+ )?Hvem\\småler\\sdig\\sog\\staler\\smed\\sdig\\som\\sat\\shave\\sdet\\sgodt\\?.*→ sundhedsplejersken$"
+   ]
+  },
+  "year-k-social-middle|K-970": {
+   "A": [
+    "^(\\d+ )?To\\sbiler\\ser\\skørt\\sind\\si\\shinanden,\\sog\\snogen\\ser\\skommet\\stil\\sskade\\.\\sRinger\\svi\\s112,\\seller\\sklarer\\svi\\sdet\\ssammen\\?.*→ ring\\s112$",
+    "^(\\d+ )?Der\\ser\\sikke\\smere\\spapir\\spå\\stoilettet\\.\\sRinger\\svi\\s112,\\seller\\sklarer\\svi\\sdet\\ssammen\\?.*→ det\\sklarer\\svi$"
+   ],
+   "B": [
+    "^(\\d+ )?Din\\stegning\\ser\\sblevet\\svæk\\.\\sRinger\\svi\\s112,\\seller\\sklarer\\svi\\sdet\\ssammen\\?.*→ det\\sklarer\\svi$",
+    "^(\\d+ )?En\\sdreng\\ser\\sfaldet\\si\\shavnen\\sog\\skan\\sikke\\skomme\\sop\\.\\sRinger\\svi\\s112,\\seller\\sklarer\\svi\\sdet\\ssammen\\?.*→ ring\\s112$"
+   ]
+  },
+  "year-k-social-middle|K-721": {
+   "A": [
+    "^(\\d+ )?Børnene\\strækker\\sen\\sseddel\\sfor\\sat\\sse,\\shvem\\sder\\sbegynder\\.\\sEr\\sdet\\sretfærdigt\\?.*→ tommel\\sop$",
+    "^(\\d+ )?Emil\\shar\\saltid\\sden\\sstore\\stusch,\\sog\\sde\\sandre\\små\\saldrig\\slåne\\sden\\.\\sEr\\sdet\\sretfærdigt\\?.*→ tommel\\sned$"
+   ],
+   "B": [
+    "^(\\d+ )?De\\sstore\\sfår\\sto\\sture\\spå\\scyklen,\\sog\\sde\\ssmå\\sfår\\singen\\.\\sEr\\sdet\\sretfærdigt\\?.*→ tommel\\sned$",
+    "^(\\d+ )?Kagen\\sbliver\\sskåret\\si\\slige\\sstore\\sstykker,\\sog\\salle\\sfår\\set\\.\\sEr\\sdet\\sretfærdigt\\?.*→ tommel\\sop$"
+   ]
+  },
+  "year-k-social-middle|K-786": {
+   "A": [
+    "^(\\d+ )?Karl\\shar\\sløbet\\slænge,\\sog\\sdet\\ser\\svarmt\\.\\sHvad\\shjælper\\?.*→ glas\\svand$",
+    "^(\\d+ )?Lillebror\\skan\\sikke\\ssove,\\snår\\sder\\ser\\shelt\\ssort\\si\\sværelset\\.\\sHvad\\shjælper\\?.*→ natlampe$"
+   ],
+   "B": [
+    "^(\\d+ )?Ellas\\sknæ\\sbløder\\sen\\slille\\ssmule\\.\\sHvad\\shjælper\\?.*→ plaster$",
+    "^(\\d+ )?Det\\slille\\sbarn\\skan\\sikke\\sse\\ssig\\sselv\\si\\sspejlet,\\sfor\\sdet\\shænger\\sfor\\shøjt\\.\\sHvad\\shjælper\\?.*→ skammel$"
+   ]
+  },
+  "year-k-social-end|K-965": {
+   "A": [
+    "^(\\d+ )?Det\\ser\\smørkt\\som\\smorgenen\\si\\sdecember,\\sog\\snogen\\skommer\\ssyngende\\.\\sHvad\\shører\\stil\\sden\\sfest\\?.*→ de\\stre\\sbørn\\si\\shvidt$",
+    "^(\\d+ )?Klokken\\sbliver\\stolv\\som\\snatten,\\sog\\set\\snyt\\sår\\sbegynder\\.\\sHvad\\shører\\stil\\sden\\sfest\\?.*→ fyrværkeriet$"
+   ],
+   "B": [
+    "^(\\d+ )?Fastemåneden\\ser\\sslut,\\sog\\sdet\\ser\\seid\\sal-\\u2060?fitr\\.\\sHvad\\shører\\stil\\sden\\sfest\\?.*→ fadet\\smed\\ssøde\\ssager$",
+    "^(\\d+ )?Nogen\\si\\sklassen\\sbliver\\set\\sår\\sældre\\si\\sdag\\.\\sHvad\\shører\\stil\\sden\\sfest\\?.*→ kagen\\smed\\slys$"
+   ]
+  },
+  "year-k-social-end|K-301": {
+   "A": [
+    "^(\\d+ )?Karl\\snøs,\\sog\\sder\\skom\\smaling\\spå\\sdugen\\.\\sVar\\sdet\\set\\suheld\\seller\\smed\\svilje\\?.*→ et\\suheld$",
+    "^(\\d+ )?Ella\\svar\\ssur\\sog\\stegnede\\sstreger\\shen\\sover\\sen\\sandens\\sbillede\\.\\sVar\\sdet\\set\\suheld\\seller\\smed\\svilje\\?.*→ med\\svilje$"
+   ],
+   "B": [
+    "^(\\d+ )?Emil\\ssagde\\snoget\\sgrimt,\\sfor\\sat\\shans\\sven\\sskulle\\sblive\\sked\\saf\\sdet\\.\\sVar\\sdet\\set\\suheld\\seller\\smed\\svilje\\?.*→ med\\svilje$",
+    "^(\\d+ )?Alma\\slukkede\\sdøren\\sog\\sså\\sikke,\\sat\\sder\\sstod\\sen\\sbag\\sden\\.\\sVar\\sdet\\set\\suheld\\seller\\smed\\svilje\\?.*→ et\\suheld$"
+   ]
+  },
+  "year-k-social-end|K-716": {
+   "A": [
+    "^(\\d+ )?Hvad\\sbruger\\svi\\si\\sdag,\\snår\\svi\\staler\\smed\\sen\\slangt\\svæk\\sog\\sgår\\spå\\sgaden\\?.*→ mobiltelefonen$",
+    "^(\\d+ )?Hvad\\skogte\\sman\\skartofler\\spå,\\sfør\\skomfuret\\sfik\\sstrøm\\?.*→ brændekomfuret$"
+   ],
+   "B": [
+    "^(\\d+ )?Oldemor\\sville\\shøre\\smusik,\\sda\\shun\\svar\\sung\\.\\sHvad\\sbrugte\\shun\\?.*→ pladespilleren$",
+    "^(\\d+ )?Hvad\\sser\\smange\\sbørnefilm\\spå\\si\\sdag\\?.*→ det\\sflade\\sfjernsyn$"
+   ]
+  },
+  "year-k-social-end|K-471": {
+   "A": [
+    "^(\\d+ )?Hvem\\stager\\ssine\\sførste\\sskridt\\?.*→ det\\slille\\sbarn$",
+    "^(\\d+ )?Hvem\\skan\\shuske\\snoget,\\sder\\sskete\\sfor\\stres\\sår\\ssiden\\?.*→ den\\sgamle$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem\\sfår\\skun\\smælk\\sog\\singen\\sanden\\smad\\?.*→ babyen$",
+    "^(\\d+ )?Hvem\\shar\\set\\sarbejde\\sog\\skører\\sselv\\sbil\\?.*→ den\\svoksne$"
+   ]
+  },
+  "year-k-social-end|K-213": {
+   "A": [
+    "^(\\d+ )?Tømreren\\shar\\set\\sbræt\\sog\\set\\ssøm\\.\\sHvad\\sskal\\sbruges\\?.*→ hammer$",
+    "^(\\d+ )?Chaufføren\\shenter\\smange\\smennesker\\sved\\sstoppestedet\\.\\sHvad\\skører\\schaufføren\\?.*→ bus$"
+   ],
+   "B": [
+    "^(\\d+ )?Marken\\sskal\\spløjes\\.\\sHvad\\skører\\slandmanden\\si\\?.*→ traktor$",
+    "^(\\d+ )?Bageren\\sskal\\shave\\sdejen\\shelt\\sflad\\.\\sHvad\\sskal\\sbruges\\?.*→ kagerulle$"
+   ]
+  },
+  "year-k-social-end|K-777": {
+   "A": [
+    "^(\\d+ )?Køerne\\sgår\\sude,\\sog\\sder\\slugter\\saf\\sgylle\\.\\sEr\\svi\\si\\sbyen\\seller\\spå\\slandet\\?.*→ på\\slandet$",
+    "^(\\d+ )?Der\\ser\\slyskurve\\si\\salle\\skryds,\\sog\\sman\\sleder\\slænge\\sefter\\sen\\sparkeringsplads\\.\\sEr\\svi\\si\\sbyen\\seller\\spå\\slandet\\?.*→ i\\sbyen$"
+   ],
+   "B": [
+    "^(\\d+ )?Letbanen\\sstopper\\sved\\set\\sstort\\shus\\smed\\shundrede\\svinduer\\.\\sEr\\svi\\si\\sbyen\\seller\\spå\\slandet\\?.*→ i\\sbyen$",
+    "^(\\d+ )?Der\\sligger\\shalmballer,\\sog\\sen\\straktor\\skører\\sforbi\\.\\sEr\\svi\\si\\sbyen\\seller\\spå\\slandet\\?.*→ på\\slandet$"
+   ]
+  }
+ },
+ "keyNote": {
+  "K-802": "Sig ikke navnene på maden højt, for navnet kan røbe svaret. Er et billede fremmed for barnet, så spørg: »Hvad ser du? Hvad er det lavet af?«"
+ },
+ "units": {
+  "dak-nat-mad": {
+   "instruction": {
+    "K-964": "Se på maden. Sæt ring om det sted, hvor den vokser.",
+    "K-802": "Lyt til, hvad barnet bliver syg af. Sæt ring om den mad, barnet ikke må få.",
+    "K-094": "Lyt til spørgsmålet om mælken. Sæt ring om billedet."
+   },
+   "take": {
+    "K-964": 2,
+    "K-802": 2,
+    "K-094": 2
+   },
+   "shapesOk": [
+    "K-964",
+    "K-802",
+    "K-094"
+   ],
+   "keyAttr": {
+    "K-964": "item",
+    "K-802": "item",
+    "K-094": "item"
+   }
+  },
+  "dak-nat-efteraar": {
+   "instruction": {
+    "K-745": "Se på fundet fra skoven. Sæt ring om billedet.",
+    "K-963": "Lyt til gåden. Sæt ring om dyret.",
+    "K-746": "Lyt til, hvad børnene gør i skoven. Sæt ring om en tommel."
+   },
+   "take": {
+    "K-745": 2,
+    "K-963": 2,
+    "K-746": 2
+   },
+   "shapesOk": [
+    "K-745",
+    "K-963",
+    "K-746"
+   ],
+   "keyAttr": {
+    "K-745": "item",
+    "K-963": "item",
+    "K-746": "item"
+   }
+  },
+  "dak-nat-krop": {
+   "instruction": {
+    "K-355": "Lyt, og tænk efter. Sæt ring om det, du opdager det med.",
+    "K-354": "Lyt, og prøv med din egen krop. Sæt ring om den del af kroppen, du bruger.",
+    "K-901": "Lyt til, hvad barnet gør. Sæt ring om en tommel."
+   },
+   "take": {
+    "K-355": 2,
+    "K-354": 2,
+    "K-901": 2
+   },
+   "shapesOk": [
+    "K-355",
+    "K-354",
+    "K-901"
+   ],
+   "keyAttr": {
+    "K-355": "item",
+    "K-354": "item",
+    "K-901": "item"
+   }
+  },
+  "dak-nat-lys": {
+   "instruction": {
+    "K-097": "Lyt til gåden. Sæt ring om billedet.",
+    "K-898": "Lyt, og tænk på lyset. Sæt ring om billedet.",
+    "K-997": "Lyt, og se godt efter. Sæt ring om billedet."
+   },
+   "take": {
+    "K-097": 2,
+    "K-898": 2,
+    "K-997": 2
+   },
+   "shapesOk": [
+    "K-097",
+    "K-898",
+    "K-997"
+   ],
+   "keyAttr": {
+    "K-097": "item",
+    "K-898": "item",
+    "K-997": "item"
+   }
+  },
+  "dak-nat-vejr": {
+   "instruction": {
+    "K-356": "Lyt til, hvad børnene gør. Sæt ring om vejret.",
+    "K-690": "Lyt til vejret. Sæt ring om det tøj, der passer.",
+    "K-688": "Lyt til vinden. Sæt ring om billedet."
+   },
+   "take": {
+    "K-356": 2,
+    "K-690": 2,
+    "K-688": 2
+   },
+   "shapesOk": [
+    "K-356",
+    "K-690",
+    "K-688"
+   ],
+   "keyAttr": {
+    "K-356": "item",
+    "K-690": "item",
+    "K-688": "item"
+   }
+  },
+  "dak-nat-forsker": {
+   "instruction": {
+    "K-694": "Lyt, og gør det i luften. Sæt ring om pilen.",
+    "K-897": "Hør, hvad tingen er lavet af. Sæt ring om billedet.",
+    "K-896": "Lyt til, hvad forskeren vil vide. Sæt ring om redskabet."
+   },
+   "take": {
+    "K-694": 2,
+    "K-897": 2,
+    "K-896": 2
+   },
+   "shapesOk": [
+    "K-694",
+    "K-897",
+    "K-896"
+   ],
+   "keyAttr": {
+    "K-694": "item",
+    "K-897": "item",
+    "K-896": "item"
+   }
+  },
+  "dak-nat-affald": {
+   "instruction": {
+    "K-141": "Se efter pantmærket. Sæt ring om billedet.",
+    "K-976": "Lyt til, hvad der er gået i stykker. Sæt ring om det, der hjælper.",
+    "K-975": "Se på tingen. Sæt ring om det, den skal bruge."
+   },
+   "take": {
+    "K-141": 2,
+    "K-976": 2,
+    "K-975": 2
+   },
+   "shapesOk": [
+    "K-141",
+    "K-976",
+    "K-975"
+   ],
+   "keyAttr": {
+    "K-141": "item",
+    "K-976": "item",
+    "K-975": "item"
+   }
+  },
+  "dak-nat-foraar": {
+   "instruction": {
+    "K-158": "Lyt til spørgsmålet. Sæt ring om fuglen.",
+    "K-973": "Lyt til spørgsmålet. Sæt ring om smådyret.",
+    "K-971": "Lyt til, hvad børnene gør. Sæt ring om en tommel."
+   },
+   "take": {
+    "K-158": 2,
+    "K-973": 2,
+    "K-971": 2
+   },
+   "shapesOk": [
+    "K-158",
+    "K-973",
+    "K-971"
+   ],
+   "keyAttr": {
+    "K-158": "item",
+    "K-973": "item",
+    "K-971": "item"
+   }
+  },
+  "dak-nat-sommer": {
+   "instruction": {
+    "K-205": "Lyt til spørgsmålet. Sæt ring om dyreungen.",
+    "K-703": "Lyt, og tænk på solen. Sæt ring om billedet.",
+    "K-159": "Lyt, og se godt efter. Sæt ring om billedet."
+   },
+   "take": {
+    "K-205": 2,
+    "K-703": 2,
+    "K-159": 2
+   },
+   "shapesOk": [
+    "K-205",
+    "K-703",
+    "K-159"
+   ],
+   "keyAttr": {
+    "K-205": "item",
+    "K-703": "item",
+    "K-159": "item"
+   }
+  },
+  "dak-sam-klassen": {
+   "instruction": {
+    "K-709": "Lyt til, hvad barnet siger. Sæt ring om en tommel.",
+    "K-871": "Lyt, og se på de to billeder. Sæt ring om det rigtige.",
+    "K-725": "Lyt til spørgsmålet. Sæt ring om den voksne."
+   },
+   "take": {
+    "K-709": 2,
+    "K-871": 2,
+    "K-725": 2
+   },
+   "shapesOk": [
+    "K-709",
+    "K-871",
+    "K-725"
+   ],
+   "keyAttr": {
+    "K-709": "item",
+    "K-871": "item",
+    "K-725": "item"
+   }
+  },
+  "dak-sam-trafik": {
+   "instruction": {
+    "K-803": "Lyt til, hvad vi skal. Sæt ring om billedet.",
+    "K-804": "Lyt til, hvor børnene leger. Sæt ring om en tommel.",
+    "K-970": "Lyt til, hvad der er sket. Sæt ring om billedet."
+   },
+   "take": {
+    "K-803": 2,
+    "K-804": 2,
+    "K-970": 2
+   },
+   "shapesOk": [
+    "K-803",
+    "K-804",
+    "K-970"
+   ],
+   "keyAttr": {
+    "K-803": "item",
+    "K-804": "item",
+    "K-970": "item"
+   }
+  },
+  "dak-sam-rettigheder": {
+   "instruction": {
+    "K-721": "Lyt til, hvad der sker. Sæt ring om en tommel.",
+    "K-212": "Lyt til kroppen. Sæt ring om det, den har brug for.",
+    "K-786": "Lyt til, hvad barnet har brug for. Sæt ring om billedet."
+   },
+   "take": {
+    "K-721": 2,
+    "K-212": 2,
+    "K-786": 2
+   },
+   "shapesOk": [
+    "K-721",
+    "K-212",
+    "K-786"
+   ],
+   "keyAttr": {
+    "K-721": "item",
+    "K-212": "item",
+    "K-786": "item"
+   }
+  },
+  "dak-sam-fester": {
+   "instruction": {
+    "K-965": "Lyt til festen. Sæt ring om billedet.",
+    "K-178": "Lyt til spørgsmålet om fastelavn. Sæt ring om billedet."
+   },
+   "take": {
+    "K-965": 2,
+    "K-178": 2
+   },
+   "shapesOk": [
+    "K-965",
+    "K-178"
+   ],
+   "keyAttr": {
+    "K-965": "item",
+    "K-178": "item"
+   }
+  },
+  "dak-sam-foelelser": {
+   "instruction": {
+    "K-301": "Lyt til, hvad der skete. Sæt ring om ansigtet.",
+    "K-808": "Lyt til, hvad du gør. Sæt ring om en tommel."
+   },
+   "take": {
+    "K-301": 2,
+    "K-808": 2
+   },
+   "shapesOk": [
+    "K-301",
+    "K-808"
+   ],
+   "keyAttr": {
+    "K-301": "item",
+    "K-808": "item"
+   }
+  },
+  "dak-sam-familie": {
+   "instruction": {
+    "K-716": "Lyt: Er det før eller nu? Sæt ring om billedet.",
+    "K-471": "Lyt til spørgsmålet. Sæt ring om den, det passer på."
+   },
+   "take": {
+    "K-716": 2,
+    "K-471": 2
+   },
+   "shapesOk": [
+    "K-716",
+    "K-471"
+   ],
+   "keyAttr": {
+    "K-716": "item",
+    "K-471": "item"
+   }
+  },
+  "dak-sam-byen": {
+   "instruction": {
+    "K-213": "Lyt til, hvem der er på arbejde. Sæt ring om det, der skal bruges.",
+    "K-777": "Lyt til, hvad vi ser. Sæt ring om billedet."
+   },
+   "take": {
+    "K-213": 2,
+    "K-777": 2
+   },
+   "shapesOk": [
+    "K-213",
+    "K-777"
+   ],
+   "keyAttr": {
+    "K-213": "item",
+    "K-777": "item"
+   }
+  },
+  "dak-sam-snart": {
+   "instruction": {
+    "K-870": "Noget er svært. Lyt til, hvad barnet gør. Sæt ring om en tommel.",
+    "K-589": "Lyt, og tænk på 1. klasse. Sæt ring om billedet."
+   },
+   "take": {
+    "K-870": 2,
+    "K-589": 2
+   },
+   "shapesOk": [
+    "K-870",
+    "K-589"
+   ],
+   "keyAttr": {
+    "K-870": "item",
+    "K-589": "item"
+   }
+  },
+  "year-k-science-beginning": {
+   "instruction": {
+    "K-690": "Lyt til vejret. Sæt ring om det tøj, der passer.",
+    "K-355": "Lyt, og tænk efter. Sæt ring om det, du opdager det med.",
+    "K-205": "Lyt til spørgsmålet. Sæt ring om dyreungen.",
+    "K-745": "Se på fundet fra skoven. Sæt ring om billedet."
+   },
+   "take": {
+    "K-690": 2,
+    "K-355": 2,
+    "K-205": 2,
+    "K-745": 2
+   },
+   "shapesOk": [
+    "K-690",
+    "K-355",
+    "K-205",
+    "K-745"
+   ],
+   "keyAttr": {
+    "K-690": "item",
+    "K-355": "item",
+    "K-205": "item",
+    "K-745": "item"
+   }
+  },
+  "year-k-science-middle": {
+   "instruction": {
+    "K-963": "Lyt til gåden. Sæt ring om dyret.",
+    "K-964": "Se på maden. Sæt ring om det sted, hvor den vokser.",
+    "K-802": "Lyt til, hvad barnet bliver syg af. Sæt ring om den mad, barnet ikke må få.",
+    "K-901": "Lyt til, hvad barnet gør. Sæt ring om en tommel.",
+    "K-097": "Lyt til gåden. Sæt ring om billedet.",
+    "K-898": "Lyt, og tænk på lyset. Sæt ring om billedet."
+   },
+   "take": {
+    "K-963": 2,
+    "K-964": 2,
+    "K-802": 2,
+    "K-901": 2,
+    "K-097": 2,
+    "K-898": 2
+   },
+   "shapesOk": [
+    "K-963",
+    "K-964",
+    "K-802",
+    "K-901",
+    "K-097",
+    "K-898"
+   ],
+   "keyAttr": {
+    "K-963": "item",
+    "K-964": "item",
+    "K-802": "item",
+    "K-901": "item",
+    "K-097": "item",
+    "K-898": "item"
+   }
+  },
+  "year-k-science-end": {
+   "instruction": {
+    "K-694": "Lyt, og gør det i luften. Sæt ring om pilen.",
+    "K-897": "Hør, hvad tingen er lavet af. Sæt ring om billedet.",
+    "K-976": "Lyt til, hvad der er gået i stykker. Sæt ring om det, der hjælper.",
+    "K-975": "Se på tingen. Sæt ring om det, den skal bruge.",
+    "K-158": "Lyt til spørgsmålet. Sæt ring om fuglen.",
+    "K-973": "Lyt til spørgsmålet. Sæt ring om smådyret.",
+    "K-159": "Lyt, og se godt efter. Sæt ring om billedet."
+   },
+   "take": {
+    "K-694": 2,
+    "K-897": 2,
+    "K-976": 2,
+    "K-975": 2,
+    "K-158": 2,
+    "K-973": 2,
+    "K-159": 2
+   },
+   "shapesOk": [
+    "K-694",
+    "K-897",
+    "K-976",
+    "K-975",
+    "K-158",
+    "K-973",
+    "K-159"
+   ],
+   "keyAttr": {
+    "K-694": "item",
+    "K-897": "item",
+    "K-976": "item",
+    "K-975": "item",
+    "K-158": "item",
+    "K-973": "item",
+    "K-159": "item"
+   }
+  },
+  "year-k-social-beginning": {
+   "instruction": {
+    "K-871": "Lyt, og se på de to billeder. Sæt ring om det rigtige.",
+    "K-709": "Lyt til, hvad barnet siger. Sæt ring om en tommel.",
+    "K-803": "Lyt til, hvad vi skal. Sæt ring om billedet."
+   },
+   "take": {
+    "K-871": 2,
+    "K-709": 2,
+    "K-803": 2
+   },
+   "shapesOk": [
+    "K-871",
+    "K-709",
+    "K-803"
+   ],
+   "keyAttr": {
+    "K-871": "item",
+    "K-709": "item",
+    "K-803": "item"
+   }
+  },
+  "year-k-social-middle": {
+   "instruction": {
+    "K-725": "Lyt til spørgsmålet. Sæt ring om den voksne.",
+    "K-970": "Lyt til, hvad der er sket. Sæt ring om billedet.",
+    "K-721": "Lyt til, hvad der sker. Sæt ring om en tommel.",
+    "K-786": "Lyt til, hvad barnet har brug for. Sæt ring om billedet."
+   },
+   "take": {
+    "K-725": 2,
+    "K-970": 2,
+    "K-721": 2,
+    "K-786": 2
+   },
+   "shapesOk": [
+    "K-725",
+    "K-970",
+    "K-721",
+    "K-786"
+   ],
+   "keyAttr": {
+    "K-725": "item",
+    "K-970": "item",
+    "K-721": "item",
+    "K-786": "item"
+   }
+  },
+  "year-k-social-end": {
+   "instruction": {
+    "K-965": "Lyt til festen. Sæt ring om billedet.",
+    "K-301": "Lyt til, hvad der skete. Sæt ring om ansigtet.",
+    "K-716": "Lyt: Er det før eller nu? Sæt ring om billedet.",
+    "K-471": "Lyt til spørgsmålet. Sæt ring om den, det passer på.",
+    "K-213": "Lyt til, hvem der er på arbejde. Sæt ring om det, der skal bruges.",
+    "K-777": "Lyt til, hvad vi ser. Sæt ring om billedet."
+   },
+   "take": {
+    "K-965": 2,
+    "K-301": 2,
+    "K-716": 2,
+    "K-471": 2,
+    "K-213": 2,
+    "K-777": 2
+   },
+   "shapesOk": [
+    "K-965",
+    "K-301",
+    "K-716",
+    "K-471",
+    "K-213",
+    "K-777"
+   ],
+   "keyAttr": {
+    "K-965": "item",
+    "K-301": "item",
+    "K-716": "item",
+    "K-471": "item",
+    "K-213": "item",
+    "K-777": "item"
+   }
+  }
+ },
+ "drop": {
+  "dak-nat-mad": {
+   "K:fruit-vegetable": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; where food grows is asked in the first part.",
+   "K:animal-groups-homes": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; the animals of the wood are asked in the observation of autumn.",
+   "K:fish-to-table": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; the way from the farm to the table is asked with the milk.",
+   "K:healthy-food": "[da-units-world-k] What a family eats is not a matter for a check.",
+   "K:shared-meal": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it."
+  },
+  "dak-nat-efteraar": {
+   "K:our-tree-through-the-year": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:seasons": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; autumn and winter are asked with the animals and the finds.",
+   "P:mushroom-show-an-adult": "[da-units-world-k] The rule is said and practised on every trip; an adult never tests it on a single child."
+  },
+  "dak-nat-krop": {
+   "K:hygiene-habits": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:tooth-brushing": "[da-units-world-k] Teeth are brushed at home; the lesson and a word with the families do more than a card.",
+   "K:sleep-play": "[da-units-world-k] What happens at home is the business of the family: talked about, never checked.",
+   "K:sleep-and-move-week": "[da-units-world-k] A week of one's own: never checked.",
+   "K:choose-how-i-move": "[da-units-world-k] Every answer of the child is right here: there is no key."
+  },
+  "dak-nat-lys": {
+   "K:day-night": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; light, dark and the sky are asked in three other parts.",
+   "K:flashlight-shadows": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it."
+  },
+  "dak-nat-vejr": {
+   "K:weather-temperature#koldt-varmt-eller-meget-varmt": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; clothes for the weather show it best.",
+   "K:seasons#sommertoej-og-vintertoej": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; clothes are asked with the weather of the day.",
+   "K:rain-gauge": "[da-units-world-k] Seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:snow-ice-melt": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it."
+  },
+  "dak-nat-forsker": {
+   "K:slippery-or-rough": "[da-units-world-k] Seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:ramp-to-target": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:boat-compare": "[da-units-world-k] Seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:keeps-water-out": "[da-units-world-k] Seen while the child does it, in the lesson and in the weeks after; a picture question could not show it."
+  },
+  "dak-nat-affald": {
+   "K:recycling": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "P:peel-to-soil": "[da-units-world-k] It takes weeks: looked at in the jar, together.",
+   "K:good-for-tomorrow": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; repairing and sorting stand for this unit."
+  },
+  "dak-nat-foraar": {
+   "K:plant-needs": "[da-units-world-k] Seen when the child looks after its own sprout; the part the adult watches is about it.",
+   "K:seed-journal": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:kita-garden": "[da-units-world-k] Seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "P:forest-bingo": "[da-units-world-k] Seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "P:caterpillar-to-butterfly": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; the small animals are asked in another part."
+  },
+  "dak-nat-sommer": {
+   "K:observe-rocks": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:living-nonliving": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; the stones are looked at in the part the adult watches.",
+   "P:bonfire-distance": "[da-units-world-k] The rope is walked together with an adult; the rule is never left to a single child."
+  },
+  "dak-sam-klassen": {
+   "K:me-and-a-friend": "[da-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:class-rules": "[da-units-world-k] Seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:places-on-the-school-map": "[da-units-world-k] Seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:school-day-and-sfo": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; the grown-ups of the school are asked.",
+   "K:making-a-new-friend": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it."
+  },
+  "dak-sam-trafik": {
+   "K:road-safety": "[da-units-world-k] Seen at the kerb, with an adult: the part the adult watches.",
+   "K:road-safety#stop-ved-kantstenen-hvor-gaar-vi": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:school-way-practice": "[da-units-world-k] Seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:my-home-address": "[da-units-world-k] An address is private: the child says it to a grown-up it knows, never on a sheet that is kept.",
+   "K:when-someone-gets-hurt": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; when to call 112 is asked in another part."
+  },
+  "dak-sam-rettigheder": {
+   "K:rights-of-every-child": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; what is fair and what a body needs are asked in two other parts.",
+   "K:different-and-equally-good": "[da-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:children-conference": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:things-for-everyone": "[da-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:screen-feels-bad-get-help": "[da-units-world-k] A child must dare to tell: never a card, always a talk."
+  },
+  "dak-sam-fester": {
+   "K:big-questions": "[da-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:many-answers-to-big-questions": "[da-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:songs-from-around-the-world": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "P:our-flag": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; the festivals are asked in two other parts."
+  },
+  "dak-sam-foelelser": {
+   "K:feelings": "[da-units-world-k] A feeling and its reason are never judged: every answer is right.",
+   "K:feelings#hvilket-ansigt-viser-foelelsen": "[da-units-world-k] A feeling and its reason are never judged: every answer is right.",
+   "K:calm-down": "[da-units-world-k] What helps differs from child to child: every answer is right.",
+   "K:solve-a-toy-problem": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:space-bubble": "[da-units-world-k] A child must dare to tell: never a card, always a talk.",
+   "K:trusted-adults": "[da-units-world-k] A child must dare to tell: never a card, always a talk."
+  },
+  "dak-sam-familie": {
+   "K:family": "[da-units-world-k] What happens at home is the business of the family: talked about, never checked.",
+   "K:many-kinds-of-families": "[da-units-world-k] What happens at home is the business of the family: talked about, never checked.",
+   "K:family-traditions": "[da-units-world-k] What happens at home is the business of the family: talked about, never checked.",
+   "K:baby-in-the-belly": "[da-units-world-k] Talked about in the group; some children have a story of their own here.",
+   "K:our-place-long-ago": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it."
+  },
+  "dak-sam-byen": {
+   "K:community-helpers#arbejde-hvor-vi-bor": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; the tools of a job are asked in the first part.",
+   "K:birds-eye-view": "[da-units-world-k] Seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:neighborhood-map": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:transport-flying": "[da-units-world-k] Length: an observation in 0. klasse has two or three small parts with pictures and one part in which the child does something; town and country are asked in another part.",
+   "K:pretend-bakery": "[da-units-world-k] Seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:when-i-grow-up": "[da-units-world-k] Every answer of the child is right here: there is no key."
+  },
+  "dak-sam-snart": {
+   "K:i-can": "[da-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:goodbye-kindergarten": "[da-units-world-k] Every answer of the child is right here: there is no key."
+  }
+ }
 }

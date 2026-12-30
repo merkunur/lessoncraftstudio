@@ -82,14 +82,14 @@ function language(words) {
   const LESSONS = {};
   for (const lane of LANES) for (const [s, L] of Object.entries(files[lane].lessons.LESSONS || {})) (LESSONS[gradeOf(lane)] = LESSONS[gradeOf(lane)] || {})[s] = L;
   const order = ['math', 'literacy', 'science', 'social'].flatMap((s) => ['K', '1', '2', '3'].flatMap((g) => [['fixed', g, s], ['weeks', g, s]]));
-  const late = ([, g, s]) => !!at(g, s).lessons.late;
+  const late = ([, g, s]) => Number(at(g, s).lessons.late || 0);
   return {
     locale: loc, SUBJECTS: words.SUBJECTS, GRADES: words.GRADES, POSITIONS: words.POSITIONS, weekSlug: words.weekSlug, slug: words.slug,
     schoolWeeks: LANGUAGES[loc].year.weeks,
     week: (S, G, w, n) => said(texts(S, G, words.when(G, w), n, w), S, G),
     fixed: (S, G, P, n) => said(texts(S, G, P.word, n), S, G),
     SLOTS: require('./_lesson-slots.js'), EXCLUDED: { ...require('./_lesson-excluded.js') },
-    ORDER: [...order.filter((x) => !late(x)), ...order.filter(late)],
+    ORDER: [...order].sort((a, b) => late(a) - late(b)),   // (da-units-world-k 2026-12-29) late: 2 = after the lanes with late: true
     LESSONS,
     typeCap: hook('typeCap'), capClosing: hook('capClosing'), capLowerG3: hook('capLowerG3'), preferFresh: hook('preferFresh'),
     beforePlan: (g, s) => !!at(g, s).lessons.beforePlan,

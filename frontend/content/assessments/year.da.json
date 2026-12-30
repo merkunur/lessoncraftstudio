@@ -3126,6 +3126,2478 @@
    }
   },
   {
+   "id": "year-k-science-end",
+   "grade": "K",
+   "subject": "science",
+   "time": "end",
+   "slug": "evaluering-natur-boernehaveklassen",
+   "plan": "plan-k-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "dak-nat-forsker",
+     "unitSlug": "smaa-forskere-boernehaveklassen",
+     "lesson": 2,
+     "key": "K:push-pull",
+     "title": "Skub eller træk",
+     "type": "K-694",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "dak-nat-forsker",
+     "unitSlug": "smaa-forskere-boernehaveklassen",
+     "lesson": 5,
+     "key": "K:magnets-push-and-pull",
+     "title": "Hvad kan magneten lide?",
+     "type": "K-897",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "dak-nat-affald",
+     "unitSlug": "affald-og-genbrug-boernehaveklassen",
+     "lesson": 3,
+     "key": "K:repair-not-throw-away",
+     "title": "Bamsehospital og værksted",
+     "type": "K-976",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "dak-nat-affald",
+     "unitSlug": "affald-og-genbrug-boernehaveklassen",
+     "lesson": 4,
+     "key": "K:electricity-detectives",
+     "title": "På jagt efter strøm",
+     "type": "K-975",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "dak-nat-foraar",
+     "unitSlug": "foraar-spirer-og-smaadyr-boernehaveklassen",
+     "lesson": 4,
+     "key": "P:birds-that-leave",
+     "title": "Hvilke fugle er kommet hjem?",
+     "type": "K-158",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "dak-nat-foraar",
+     "unitSlug": "foraar-spirer-og-smaadyr-boernehaveklassen",
+     "lesson": 6,
+     "key": "K:garden-minibeasts",
+     "title": "Smådyr under stenen",
+     "type": "K-973",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "dak-nat-sommer",
+     "unitSlug": "strand-og-sommer-boernehaveklassen",
+     "lesson": 1,
+     "key": "P:safe-at-the-water",
+     "title": "Ved vandet er der altid en voksen",
+     "type": "K-159",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "e5642503699c355a",
+       "6ba0aeb924913914"
+      ],
+      [
+       "e2d036adc6dc7de5",
+       "5cc0043355d5727d"
+      ],
+      [
+       "73c5c51437d7374f",
+       "141a39729aedae1f"
+      ],
+      [
+       "89d9d5cf1080ac0f",
+       "87d84a9c6a8550c7"
+      ],
+      [
+       "43de9097eb558998",
+       "dd9ee17e3a7ef9a5"
+      ],
+      [
+       "993bd194ec722497",
+       "f18cdfed5911a102"
+      ],
+      [
+       "0c87aa95e7e00b4e",
+       "db6d7dd1c41395d6"
+      ]
+     ],
+     "tasks": [
+      [
+       "d5a259a4bcaf8c9a",
+       "30939a84bac5fb32"
+      ],
+      [
+       "6a0b54441ed06e51",
+       "491319e4f42347b9"
+      ],
+      [
+       "a16c9ddd559bdc34",
+       "4360e267517fb1f4"
+      ],
+      [
+       "b9a69f94ce4e9469",
+       "0e7b643edb36e199"
+      ],
+      [
+       "0b1a1e6f41d11eeb",
+       "1a4e310d715f4772"
+      ],
+      [
+       "174eb1f8e9488d5a",
+       "4207ec5a291a54c6"
+      ],
+      [
+       "d8235f441335898d",
+       "a1bac6bb70a8973e"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:1f1c809884ec9526",
+        "tk:a3b888421d22e594"
+       ],
+       [
+        "wa:a8cb7b891406548e",
+        "tk:c7301082fdf41598",
+        "pa:3ddb3ca1c065e5ff"
+       ]
+      ],
+      [
+       [
+        "wa:0d0a8da1473f5904",
+        "tk:ad706d1b451a7088",
+        "pa:5f88cafc2bcd0846"
+       ],
+       [
+        "wa:5e6d097155c3e50a",
+        "tk:06cc0e775bb3a0da"
+       ]
+      ],
+      [
+       [
+        "wa:b43d4727aec33c7d",
+        "tk:6d7183f768971297",
+        "pa:f65fc7bbc7ec01fc",
+        "pf:42191da0c447a4db"
+       ],
+       [
+        "wa:df7ce2157116b0e3",
+        "tk:c7e653b6a786e4ae",
+        "pa:625f09e365cf725b"
+       ]
+      ],
+      [
+       [
+        "wa:24d467c14ae00054",
+        "tk:435953a987170def",
+        "pa:0c1dab150c74ab78"
+       ],
+       [
+        "wa:681636ae11e5f14d",
+        "tk:89119f850aa658c7",
+        "pa:8b074a3c82cbf5fc"
+       ]
+      ],
+      [
+       [
+        "wa:23b26ef226002226",
+        "tk:c49d068526e64f10",
+        "pa:4661c0f1525e3327",
+        "pf:c83ab04964fa2d9c"
+       ],
+       [
+        "wa:382d0389a3d8f6de",
+        "tk:481bbacb409209e3",
+        "pa:423470855d5fc91f",
+        "pf:77e9f061116c2b61"
+       ]
+      ],
+      [
+       [
+        "wa:a29e409a5f34b521",
+        "tk:e8b3ec551b18b272",
+        "pa:f0512c9130e49241",
+        "pf:82d07cc4acf536c8"
+       ],
+       [
+        "tk:7fa0b3eccce9d373",
+        "pa:2f4b830ee5cf3269"
+       ]
+      ],
+      [
+       [
+        "wa:7887f84103724ae9",
+        "tk:67874aa73f86fd36",
+        "sa:5bb8651e0e72b2c0"
+       ],
+       [
+        "wa:b199cfe73f614909",
+        "tk:a3151e9d22a935fa",
+        "pa:1c03d1ea6463903e"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "f8a7bba00be98480",
+       "1d2402a8361fc650"
+      ],
+      [
+       "15367759cb9d001a",
+       "61196bc6de9f04f1"
+      ],
+      [
+       "a2e06a2c7dcd7afc",
+       "3294ea5ec2e4ec05"
+      ],
+      [
+       "f1fe0940e19ddc7d",
+       "f1fc3ea7518df5e1"
+      ],
+      [
+       "cbbc33263a7e3f68",
+       "e05eb822ebbbe427"
+      ],
+      [
+       "49b42d73b59298c0",
+       "02dac242fc9775b0"
+      ],
+      [
+       "c97dd7a334b55652",
+       "a6546aa115c0acda"
+      ]
+     ],
+     "tasks": [
+      [
+       "0c37fa936befb5b9",
+       "6a0e4a2c54809988"
+      ],
+      [
+       "adcb4e14ba36996f",
+       "8978074aeda40de0"
+      ],
+      [
+       "bae4a551c7a5ddda",
+       "af8cc284039cd253"
+      ],
+      [
+       "db6aecb636184c36",
+       "c1d450bea1195ee4"
+      ],
+      [
+       "5fef775559850f23",
+       "33274164cd4882e9"
+      ],
+      [
+       "17dd38b4d9446470",
+       "9500ef0c1387f62f"
+      ],
+      [
+       "be152b55d2da0ee1",
+       "8e3eab4e1ac3d2a7"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:760a24b32f665256",
+        "tk:7f119cb02a9c88cb",
+        "pa:bbda3d5d614462f8"
+       ],
+       [
+        "wa:bb6432c8dc8a8b8c",
+        "tk:bef21cc9fbf51adc"
+       ]
+      ],
+      [
+       [
+        "wa:c623515334442ff9",
+        "tk:9f2c82347b840b88"
+       ],
+       [
+        "wa:82c635e022ac328a",
+        "tk:0c10a6a0bffede16",
+        "pa:1af78493463ea8fd"
+       ]
+      ],
+      [
+       [
+        "wa:7a379b501e5ef799",
+        "tk:7ef49761562f5cd8",
+        "pa:eb82b6d57f2aa61e",
+        "pf:246871376f124d65"
+       ],
+       [
+        "wa:94b8f922167de924",
+        "tk:94f5e7c44365d38d",
+        "pa:19010e71e5bc9548"
+       ]
+      ],
+      [
+       [
+        "wa:1fb668c94125afeb",
+        "tk:6614eb41a7d5e1b7"
+       ],
+       [
+        "wa:07d6820e463f59e7",
+        "tk:d25f56431abd7e5f"
+       ]
+      ],
+      [
+       [
+        "wa:223806522e56ff41",
+        "tk:660c557bbaf9673d",
+        "pa:a499cd3ff2918dc3"
+       ],
+       [
+        "wa:80e22652604e0988",
+        "tk:1aed439bbdc2a27d",
+        "pa:170978f3372622b8",
+        "pf:b4235b274cf2a985"
+       ]
+      ],
+      [
+       [
+        "wa:668d150feee954c3",
+        "tk:67b00f7c1ad0f918",
+        "pa:ea3ac8d73352f135",
+        "pf:c4c98f1da07279bf"
+       ],
+       [
+        "wa:94e4ebb0144980de",
+        "tk:07538ec621e7bd1a",
+        "pa:cc23b75d2f36eb1c"
+       ]
+      ],
+      [
+       [
+        "wa:a4e6f7628c1b9dda",
+        "tk:5c2013c700539e74"
+       ],
+       [
+        "wa:478bcc94fc3e0f9a",
+        "tk:ecdf7cb1de3b0613",
+        "sa:77134b5ec7b9d399"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-science-middle",
+   "grade": "K",
+   "subject": "science",
+   "time": "middle",
+   "slug": "evaluering-natur-boernehaveklassen",
+   "plan": "plan-k-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "dak-nat-mad",
+     "unitSlug": "mad-fra-mark-og-hav-boernehaveklassen",
+     "lesson": 1,
+     "key": "K:harvest-festival",
+     "title": "Høst: hvor voksede maden?",
+     "type": "K-964",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "dak-nat-mad",
+     "unitSlug": "mad-fra-mark-og-hav-boernehaveklassen",
+     "lesson": 8,
+     "key": "K:food-allergies-keep-friends-safe",
+     "title": "Allergi: Vi passer på hinanden",
+     "type": "K-802",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "dak-nat-efteraar",
+     "unitSlug": "efteraar-i-skoven-boernehaveklassen",
+     "lesson": 6,
+     "key": "K:animals-prepare-for-winter",
+     "title": "Hvor bliver dyrene af, når det er koldt?",
+     "type": "K-963",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "dak-nat-krop",
+     "unitSlug": "kroppen-og-sundhed-boernehaveklassen",
+     "lesson": 4,
+     "key": "K:germs-spread-vaccines-help",
+     "title": "Hvordan smitter en forkølelse?",
+     "type": "K-901",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "dak-nat-lys",
+     "unitSlug": "lys-og-moerke-boernehaveklassen",
+     "lesson": 2,
+     "key": "K:sky-objects",
+     "title": "Hvad er der på himlen?",
+     "type": "K-097",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "dak-nat-lys",
+     "unitSlug": "lys-og-moerke-boernehaveklassen",
+     "lesson": 3,
+     "key": "K:light-helps-us-see",
+     "title": "Lyset hjælper os med at se",
+     "type": "K-898",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "cd6b9cea14ae0008",
+       "defbc3e4bd8760ee"
+      ],
+      [
+       "487952df4af1360c",
+       "66864bf9b4b40589"
+      ],
+      [
+       "9b94c50126afb9b9",
+       "ff574ba25347b278"
+      ],
+      [
+       "f21a12bdaead2ccf",
+       "dabf7f5fea7a8310"
+      ],
+      [
+       "bc1b8c6f5b991541",
+       "794ad9e2611d7a87"
+      ],
+      [
+       "13ba4a2fbef04302",
+       "330f4e5ea2027f08"
+      ]
+     ],
+     "tasks": [
+      [
+       "f3b032fa92f49224",
+       "e6ff1841067a3138"
+      ],
+      [
+       "c59e27799dd9e89a",
+       "f78cb16465ffde05"
+      ],
+      [
+       "1985e6679864237b",
+       "19d1fe1003bbc8c6"
+      ],
+      [
+       "08247adaf3ecd068",
+       "412a764b2d039a12"
+      ],
+      [
+       "407c8bd3788ce5da",
+       "1ab7ccda785841e9"
+      ],
+      [
+       "d0b453291aaed38e",
+       "739d6ef65d3aac27"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:8e6c639134a8c6c5",
+        "tk:b5e820d9c1a61c47",
+        "pa:af7690232b504e1f"
+       ],
+       [
+        "wa:a0d689427d5b8823",
+        "tk:3b049231a583be98",
+        "pa:225569d76510f3ce"
+       ]
+      ],
+      [
+       [
+        "wa:8f5ccde90e08988a",
+        "tk:06a8329e44fda407",
+        "pa:ac7e4331a270acdc",
+        "pf:95e30835005a2e52"
+       ],
+       [
+        "wa:b1a8cbbc1ff2d2ba",
+        "tk:1e5e23ae14f6ba6d",
+        "pa:c14cc2bbe3c01d80"
+       ]
+      ],
+      [
+       [
+        "wa:7ac416b92d07803b",
+        "tk:e48006d09924a31d",
+        "pa:1c73371cbac1b9db",
+        "pf:40ba4d90a75cbb9d"
+       ],
+       [
+        "wa:4b96db8756f82942",
+        "tk:6bc76c44d5304589",
+        "pa:05edb5176e233e27"
+       ]
+      ],
+      [
+       [
+        "wa:d5ed699311b1feaf",
+        "tk:b68762deb4354ceb"
+       ],
+       [
+        "wa:59e442b891af9dcf",
+        "tk:5a2646684b27eb3c"
+       ]
+      ],
+      [
+       [
+        "wa:2e7f2234534abdb5",
+        "tk:6ab5f6cf99fc12dd"
+       ],
+       [
+        "wa:997ab8b812de0463",
+        "tk:69416f3c115cc0fe"
+       ]
+      ],
+      [
+       [
+        "wa:5e9e330dd1849575",
+        "tk:017f1a4f67ca0095"
+       ],
+       [
+        "wa:0b17d582304eb59c",
+        "tk:a4dc0eb958aa52c7",
+        "pa:372764155abf3d2f"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "7375708404d2604c",
+       "774f32ba48d47def"
+      ],
+      [
+       "733b9f15392af2eb",
+       "68a5b0d4dd446916"
+      ],
+      [
+       "0ac691ad92bf6516",
+       "b1a0b4aa846174d6"
+      ],
+      [
+       "79fc92f823335c6c",
+       "3b15cb6ed5caf381"
+      ],
+      [
+       "dd4f1077796dd32f",
+       "823c46b81a726732"
+      ],
+      [
+       "025eb4843eda08ae",
+       "bd15ef86e63a742a"
+      ]
+     ],
+     "tasks": [
+      [
+       "a06c5b7ab5731c8f",
+       "fae3662172fb7b63"
+      ],
+      [
+       "5f36249dcefb005d",
+       "a30d1de0d42f1efc"
+      ],
+      [
+       "4378dc4af1a40aa9",
+       "24901025c9608e5d"
+      ],
+      [
+       "7df811ef3186e159",
+       "396dd7a176ec8158"
+      ],
+      [
+       "b88b8eed08b01ab0",
+       "a3573d0e4399399d"
+      ],
+      [
+       "84981f61f3101c4f",
+       "d96900dd6c816788"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:8da0719b204d5302",
+        "tk:1640bff96717d8b0",
+        "pa:0acafc554632d9fb"
+       ],
+       [
+        "wa:3e01d8f8114e916c",
+        "tk:3529ddd5e520c65c",
+        "pa:81b6d5c06ab5e2e1"
+       ]
+      ],
+      [
+       [
+        "wa:a46b599fd59183d3",
+        "tk:fd9761cf7d978b6c",
+        "pa:07846e4faafb772b",
+        "pf:7221dd24752ef804"
+       ],
+       [
+        "wa:79d9e44ff6f51f5c",
+        "tk:c80e049e22858b04",
+        "pa:f77e1297e72e0807"
+       ]
+      ],
+      [
+       [
+        "wa:af1374c536f199de",
+        "tk:410fc644ef608149",
+        "pa:df86ebf390fb0e1b",
+        "pf:b36c8ebd4524d236"
+       ],
+       [
+        "wa:56802bfba8669b5f",
+        "tk:53abe60181fcf568",
+        "pa:d60666ef7c0911f6"
+       ]
+      ],
+      [
+       [
+        "wa:ef50c4d5578f514f",
+        "tk:9b46db90622152f3"
+       ],
+       [
+        "wa:c1b5c646e95e8913",
+        "tk:bfe54b046b83d627"
+       ]
+      ],
+      [
+       [
+        "wa:fac478a5b01c6d3b",
+        "tk:b06277d1f628446e"
+       ],
+       [
+        "wa:873bd525fe1e1fb1",
+        "tk:a150f346bb5b4bd8"
+       ]
+      ],
+      [
+       [
+        "wa:0796fbef8234f27b",
+        "tk:164d33350e3a32fc",
+        "pa:ebf0410710fe31a2",
+        "pf:50f9c843778202e1"
+       ],
+       [
+        "wa:981665f27bf3d61d",
+        "tk:d4d7197d58218f4d"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-science-beginning",
+   "grade": "K",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "evaluering-natur-boernehaveklassen",
+   "plan": "plan-k-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "dak-nat-vejr",
+     "unitSlug": "vejret-og-vinter-boernehaveklassen",
+     "lesson": 3,
+     "key": "K:weather-ready",
+     "title": "Klædt på til det vejr, vi har",
+     "type": "K-690",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "dak-nat-krop",
+     "unitSlug": "kroppen-og-sundhed-boernehaveklassen",
+     "lesson": 2,
+     "key": "K:five-senses",
+     "title": "De fem sanser",
+     "type": "K-355",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "dak-nat-sommer",
+     "unitSlug": "strand-og-sommer-boernehaveklassen",
+     "lesson": 5,
+     "key": "K:animal-babies",
+     "title": "Dyrenes unger",
+     "type": "K-205",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "dak-nat-efteraar",
+     "unitSlug": "efteraar-i-skoven-boernehaveklassen",
+     "lesson": 1,
+     "key": "K:autumn-finds-sort",
+     "title": "Skovtur: Vi samler, sorterer og fortæller",
+     "type": "K-745",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5c27b719eab6b3d9",
+       "71b12f666d062262"
+      ],
+      [
+       "21518d7381dbbd2b",
+       "1d47218dfa76c880"
+      ],
+      [
+       "6d28949f332735e0",
+       "52e57d8f62ca7832"
+      ],
+      [
+       "6d1600cc983564c9",
+       "d35dcc7abb7f479e"
+      ]
+     ],
+     "tasks": [
+      [
+       "ffbc900c42478c6a",
+       "d70f57f209250231"
+      ],
+      [
+       "3772c41b2080aab6",
+       "7196bf78d24ba3a8"
+      ],
+      [
+       "10deb7fced7b8033",
+       "c53e1fd17fc1b6a0"
+      ],
+      [
+       "f4298fe14bf6933a",
+       "98acba1d390b2a2c"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:6878629245d3b37b",
+        "tk:c807a16206a25b6a",
+        "pa:bdd518b68db621e2",
+        "pf:4785f22985d93128"
+       ],
+       [
+        "wa:63f63ce74d10e2a4",
+        "tk:1d560c43925f0970",
+        "pa:2e88e1d7e74bdc7d"
+       ]
+      ],
+      [
+       [
+        "wa:9f6875669f164304",
+        "tk:24216c100a2b40f3"
+       ],
+       [
+        "wa:da79294c6915442d",
+        "tk:f7f3ec133c01e204"
+       ]
+      ],
+      [
+       [
+        "wa:282688e96dee2e44",
+        "tk:f2b9bace1392dc15",
+        "pa:d1e7a84608136dec",
+        "pf:eeb85054fe432a28"
+       ],
+       [
+        "wa:a672ca95895b1408",
+        "tk:8ff98e4813e42a4c",
+        "pa:579b13330e94aa96",
+        "pf:1ebd41ad87a62d5c"
+       ]
+      ],
+      [
+       [
+        "wa:54510a6412186c2d",
+        "tk:b07c521ae7a9b849",
+        "pa:e9aed4848f18463d"
+       ],
+       [
+        "wa:7589342abd13d8da",
+        "tk:1f950177f36a1585",
+        "pa:4805ed8e2b4c37e4"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "607a37dc4a17f689",
+       "437d9241ccd612e0"
+      ],
+      [
+       "cb9a9577a609c4ca",
+       "63ee2eae41306aef"
+      ],
+      [
+       "5f61102f72d8dd59",
+       "f1b03f8f6a3eda6e"
+      ],
+      [
+       "a39fd49f5b11e0c4",
+       "ef0338f37e72f6c4"
+      ]
+     ],
+     "tasks": [
+      [
+       "efec8d1dd92e909a",
+       "bfb7d3d51945d751"
+      ],
+      [
+       "44585d8200751ace",
+       "27cb5269bf0bbd46"
+      ],
+      [
+       "7c3bd49a2a83f95b",
+       "6c1ee700c4f6f24b"
+      ],
+      [
+       "c58cae411ca697ec",
+       "d4831e2921612781"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:88ed2de54bae9ef5",
+        "tk:55ce877575bc2126",
+        "pa:2230eeff3addbe83"
+       ],
+       [
+        "wa:0fa880a476a3135e",
+        "tk:4855f46bc14b83df",
+        "pa:eeebaae6dbda96ce"
+       ]
+      ],
+      [
+       [
+        "wa:31c57565da98bff1",
+        "tk:9a7c55f75c5673d8"
+       ],
+       [
+        "wa:77dbc7732beaab47",
+        "tk:aaa3b4b9574286ae"
+       ]
+      ],
+      [
+       [
+        "wa:d480ad20ae09be1a",
+        "tk:4fe1b8dbb70a51ad",
+        "pa:f6ea7b507c04d27c",
+        "pf:5b4bfbb8244b3651"
+       ],
+       [
+        "wa:9b9b76b2d9f51784",
+        "tk:9bff6441b08a93db",
+        "pa:bcfd22fb47e634e9",
+        "pf:3976570b6d04f3d6"
+       ]
+      ],
+      [
+       [
+        "wa:ee2c4665b05a9dbb",
+        "tk:2a30cccd2a942309",
+        "pa:bf5137757b1f6d70"
+       ],
+       [
+        "wa:77daae6cc053e7a6",
+        "tk:a810c59448b287e1"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-social-end",
+   "grade": "K",
+   "subject": "social",
+   "time": "end",
+   "slug": "evaluering-faellesskab-og-hverdag-boernehaveklassen",
+   "plan": "plan-k-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "dak-sam-fester",
+     "unitSlug": "fester-og-store-spoergsmaal-boernehaveklassen",
+     "lesson": 1,
+     "key": "K:festivals-of-the-world",
+     "title": "Fester i mange hjem",
+     "type": "K-965",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "dak-sam-foelelser",
+     "unitSlug": "foelelser-og-venskab-boernehaveklassen",
+     "lesson": 5,
+     "key": "K:by-accident-or-on-purpose",
+     "title": "Et uheld eller med vilje",
+     "type": "K-301",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "dak-sam-familie",
+     "unitSlug": "min-familie-foer-og-nu-boernehaveklassen",
+     "lesson": 5,
+     "key": "K:human-life-cycle",
+     "title": "Fra lille til gammel",
+     "type": "K-471",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "dak-sam-familie",
+     "unitSlug": "min-familie-foer-og-nu-boernehaveklassen",
+     "lesson": 6,
+     "key": "K:long-ago-today",
+     "title": "Før i tiden og nu",
+     "type": "K-716",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "dak-sam-byen",
+     "unitSlug": "byen-og-jobs-boernehaveklassen",
+     "lesson": 1,
+     "key": "K:community-helpers",
+     "title": "Hvem bruger hvad på arbejdet?",
+     "type": "K-213",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "dak-sam-byen",
+     "unitSlug": "byen-og-jobs-boernehaveklassen",
+     "lesson": 5,
+     "key": "K:town-and-country",
+     "title": "By og land",
+     "type": "K-777",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "964f31f93b2031d1",
+       "cb936b954bfc8f91"
+      ],
+      [
+       "48d687fbd788ca14",
+       "edd45abb55668638"
+      ],
+      [
+       "4c72eae3a02a8c2c",
+       "8fac90b9a9ef61c8"
+      ],
+      [
+       "97e929bfadf3ca69",
+       "d81c548ecc301013"
+      ],
+      [
+       "297db90188073540",
+       "6d1ad7dcbb6c2549"
+      ],
+      [
+       "4a5d2e2c1b7fbd50",
+       "9769967f3f673a40"
+      ]
+     ],
+     "tasks": [
+      [
+       "14cf4e77cc1c91a4",
+       "bd13b47310da4ecd"
+      ],
+      [
+       "e8e129ddd9584a7a",
+       "ea9a88814ea28e40"
+      ],
+      [
+       "569258b3838c5048",
+       "8a8b6984ad89764b"
+      ],
+      [
+       "b38e6332c4a7ccde",
+       "1a0aeb7fa9195e1f"
+      ],
+      [
+       "e4bb5c1975e1e8a7",
+       "963c1e9a8f81c78c"
+      ],
+      [
+       "9071d8a17810b349",
+       "6aa5f48fe35d5d57"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:59cdb04fedae50c0",
+        "tk:f286ffc06fc9099e",
+        "sa:8944ca0d6cc88657",
+        "pa:253ac198dcf30a26",
+        "pf:6198615ca57b8b91"
+       ],
+       [
+        "wa:3796a8ce5e8dda5f",
+        "tk:dd4b780818df5f0d",
+        "pa:5f5a47abadf18fa9"
+       ]
+      ],
+      [
+       [
+        "wa:96f77ac6d7ccfa4f",
+        "tk:f19129e2070b6650"
+       ],
+       [
+        "wa:d0d3e35390056413",
+        "tk:108b1342390c6973"
+       ]
+      ],
+      [
+       [
+        "wa:65de45aa12f86ba9",
+        "tk:00c6de76f29e3f45"
+       ],
+       [
+        "wa:c89d115485b0011e",
+        "tk:0bf83f7910342774"
+       ]
+      ],
+      [
+       [
+        "wa:ae02b4c809c5fcd2",
+        "tk:bd779e3aec07fb5e"
+       ],
+       [
+        "wa:b1ff1e3b22cba2ae",
+        "tk:ca8e34ed7ac668c7"
+       ]
+      ],
+      [
+       [
+        "wa:8665ff6dc3b7bcf5",
+        "tk:7d686bfc0e26715c",
+        "pa:d02a49dfc5237a3d"
+       ],
+       [
+        "wa:43c4275bc3b7eca2",
+        "tk:f407b6d5c6842a9b",
+        "pa:2fa53874b335951c"
+       ]
+      ],
+      [
+       [
+        "wa:848cdc0695f543ed",
+        "tk:0af3af952c82ec57"
+       ],
+       [
+        "wa:0697c2221a35e12a",
+        "tk:034b8dce78945fd6"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "6a3084eaec1ec936",
+       "097ebcfe5472a1bc"
+      ],
+      [
+       "11288661989f9ba8",
+       "8130367728aa14ac"
+      ],
+      [
+       "298d96f615d3a927",
+       "50bb78bedc272f7f"
+      ],
+      [
+       "dcdc3975938ddad0",
+       "3f1d4bc5b82a5717"
+      ],
+      [
+       "d46d837cb0e761f1",
+       "35a97cff94152554"
+      ],
+      [
+       "3e04be1873749c8f",
+       "b729a5e6accf89dc"
+      ]
+     ],
+     "tasks": [
+      [
+       "75434e4f41f98b32",
+       "842dcffcbe2d0b57"
+      ],
+      [
+       "db86b661e9fb766f",
+       "72404a00cc70d1ec"
+      ],
+      [
+       "b896d00fba129c19",
+       "74e253e29904acca"
+      ],
+      [
+       "bde34281f564f76f",
+       "1f7c4e958142992f"
+      ],
+      [
+       "08e00885edab0bc5",
+       "e713e474d641e50a"
+      ],
+      [
+       "4b41a0bc3b265661",
+       "16d4835890aadb90"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:c960a3688b8d8355",
+        "tk:7ea0ec7ed05a37d8",
+        "sa:eb753ef4114aa665",
+        "pa:e0287410e2c0e83a",
+        "pf:b3ccc2cae43bf724"
+       ],
+       [
+        "wa:6d5a5342421d5be8",
+        "tk:8e6bd1e361fa2603",
+        "pa:04ecd659c15cc01a"
+       ]
+      ],
+      [
+       [
+        "wa:0e3529eaef89db90",
+        "tk:040cb813571c2c38"
+       ],
+       [
+        "wa:0c07a25b2858f76e",
+        "tk:8fa12ff609933dbb"
+       ]
+      ],
+      [
+       [
+        "wa:cc0e950398671f5c",
+        "tk:972d549cd655860b"
+       ],
+       [
+        "wa:4690ba586403fad3",
+        "tk:18423a63f135c694"
+       ]
+      ],
+      [
+       [
+        "wa:83c96d544157250d",
+        "tk:3109772dba49c186"
+       ],
+       [
+        "wa:022ab084b2dc715b",
+        "tk:2042732b3551f95f"
+       ]
+      ],
+      [
+       [
+        "wa:8cbd58f6d4c48e55",
+        "tk:a0c5b4a8a4ad5f5d",
+        "pa:ca6ef9c8c2046c22",
+        "pf:0a09e0f830e4d706"
+       ],
+       [
+        "wa:0b716ff08aeb6bcc",
+        "tk:82aa2ef422289b71",
+        "pa:baf1387314d5f6d1",
+        "pf:a1b163bd040a69a2"
+       ]
+      ],
+      [
+       [
+        "wa:76872c9b6b564a16",
+        "tk:b1c505e7f117c590"
+       ],
+       [
+        "wa:351049371cb6dd31",
+        "tk:b2dbaa524028f5b9"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-social-middle",
+   "grade": "K",
+   "subject": "social",
+   "time": "middle",
+   "slug": "evaluering-faellesskab-og-hverdag-boernehaveklassen",
+   "plan": "plan-k-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "dak-sam-klassen",
+     "unitSlug": "vi-er-en-klasse-boernehaveklassen",
+     "lesson": 4,
+     "key": "K:school-helpers",
+     "title": "De voksne på vores skole",
+     "type": "K-725",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "dak-sam-trafik",
+     "unitSlug": "trafik-og-hjaelp-boernehaveklassen",
+     "lesson": 7,
+     "key": "K:emergency-112",
+     "title": "Vi ringer 112",
+     "type": "K-970",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "dak-sam-rettigheder",
+     "unitSlug": "boerns-rettigheder-boernehaveklassen",
+     "lesson": 1,
+     "key": "K:fair-for-everyone",
+     "title": "Er det fair?",
+     "type": "K-721",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "dak-sam-rettigheder",
+     "unitSlug": "boerns-rettigheder-boernehaveklassen",
+     "lesson": 7,
+     "key": "K:helping-others",
+     "title": "Skal jeg hjælpe dig?",
+     "type": "K-786",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "9a7292fc4ae43c6a",
+       "20ee93315a39b5c1"
+      ],
+      [
+       "ba308d5b782c4b89",
+       "504e49218ae801f0"
+      ],
+      [
+       "1c86dddba3bc14ff",
+       "f40e4f7f61c4fed7"
+      ],
+      [
+       "7a5a07b46cbf19ca",
+       "f13c83532d796c06"
+      ]
+     ],
+     "tasks": [
+      [
+       "556882f0b2fa4bad",
+       "0fffa9104f8be704"
+      ],
+      [
+       "bc4579fa5cffa92d",
+       "4c074611a0f4509e"
+      ],
+      [
+       "de82a5d5cee17cc5",
+       "487e53d669feb343"
+      ],
+      [
+       "7dbc663af8875be2",
+       "19821a6ebb8ba0ca"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:b422afc47ee5852b",
+        "tk:4ebb75ef9e24c86a"
+       ],
+       [
+        "wa:43f9fa0e6088614d",
+        "tk:5d8fceca2ab23804",
+        "pa:578300fde42a38f5"
+       ]
+      ],
+      [
+       [
+        "wa:b447248cf44fe805",
+        "tk:73f4b88070462012"
+       ],
+       [
+        "wa:09d181fa8d1f8394",
+        "tk:d4d10ec79409965d"
+       ]
+      ],
+      [
+       [
+        "wa:b1ad4e59f4111e8d",
+        "tk:ffb474aa9bade7e2"
+       ],
+       [
+        "wa:9ae01324359f7e92",
+        "tk:23295b5f14d055ad"
+       ]
+      ],
+      [
+       [
+        "wa:f5f0f6ad57778185",
+        "tk:360836022167b3e6"
+       ],
+       [
+        "wa:8c370007238d359b",
+        "tk:90c34cb3c3650a09",
+        "pa:85c1c2bedae41132"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "7a7e93e91600753c",
+       "d81d409c2ed1292d"
+      ],
+      [
+       "aef4ebd7f48148e8",
+       "20d6701fab4a47d1"
+      ],
+      [
+       "2677fba172c0c9cf",
+       "bcba270553f24641"
+      ],
+      [
+       "f637ec69a22e8a71",
+       "d33edc3286232579"
+      ]
+     ],
+     "tasks": [
+      [
+       "512c65ce2be639d2",
+       "edf776635e307b96"
+      ],
+      [
+       "d0c3959839f1ed35",
+       "8d54471b1e140dfc"
+      ],
+      [
+       "01fb1a4c8a1fe0c2",
+       "f977f84e044facbc"
+      ],
+      [
+       "72752aa74b861b55",
+       "ceddbd2857c52e3e"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:f27b1d27b66a0218",
+        "tk:61c2e99dd14c378b"
+       ],
+       [
+        "wa:4e2138217f1f4d1c",
+        "tk:8b4561870f6405b7",
+        "pa:df9d2db316a32f7f"
+       ]
+      ],
+      [
+       [
+        "wa:63ea3c577b76dbaf",
+        "tk:ca476f1434fc3f67"
+       ],
+       [
+        "wa:65e3e2385e93feea",
+        "tk:1bf71fdba207a17b"
+       ]
+      ],
+      [
+       [
+        "wa:264b07f97f52e99e",
+        "tk:b7b67fb614f74a84"
+       ],
+       [
+        "wa:8655e36f559ec510",
+        "tk:d003ca6886bbfe17"
+       ]
+      ],
+      [
+       [
+        "wa:588ae6521bf986e3",
+        "tk:aa88d7c89aab7275",
+        "pa:a7e7702dd9a3856f"
+       ],
+       [
+        "wa:3d4e073ab1d18805",
+        "tk:ce0a832604ad29cb",
+        "pa:1d5bc74dec11f50b"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-social-beginning",
+   "grade": "K",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "evaluering-faellesskab-og-hverdag-boernehaveklassen",
+   "plan": "plan-k-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "dak-sam-klassen",
+     "unitSlug": "vi-er-en-klasse-boernehaveklassen",
+     "lesson": 8,
+     "key": "K:put-materials-back",
+     "title": "Alting har et sted at bo",
+     "type": "K-871",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "dak-sam-klassen",
+     "unitSlug": "vi-er-en-klasse-boernehaveklassen",
+     "lesson": 6,
+     "key": "K:kind-words",
+     "title": "Ord, der er rare at få",
+     "type": "K-709",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "dak-sam-trafik",
+     "unitSlug": "trafik-og-hjaelp-boernehaveklassen",
+     "lesson": 4,
+     "key": "K:safety-gear",
+     "title": "Hjelm, sele og refleks",
+     "type": "K-803",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "d105833e7b6babc2",
+       "aa4bbdf23d4f81db"
+      ],
+      [
+       "e7fb2fe0090c7d9e",
+       "0da39fb4e8045c8d"
+      ],
+      [
+       "c58badc6c4aa9012",
+       "4fc907f1065747d1"
+      ]
+     ],
+     "tasks": [
+      [
+       "33494497805dacc2",
+       "af09c0aa8178c148"
+      ],
+      [
+       "90d7f97f8a8ed688",
+       "0764e825f82a7d8e"
+      ],
+      [
+       "61bfde194362f245",
+       "dd43584d2ea17635"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:fa752c353e2431eb",
+        "tk:eb60fc6daf316213"
+       ],
+       [
+        "wa:1df9e349d4a19e14",
+        "tk:36d61335a8ed19fb"
+       ]
+      ],
+      [
+       [
+        "wa:ae09dff35bdf1198",
+        "tk:5e02925fbc1d223b"
+       ],
+       [
+        "wa:71b86fccc00c7304",
+        "tk:1cdb94015f0c120f"
+       ]
+      ],
+      [
+       [
+        "wa:d2911875c2bd19b2",
+        "tk:a887324ed890e80a"
+       ],
+       [
+        "wa:3bd1fad670584aad",
+        "tk:c06b8fa013c0d976",
+        "pa:fddba00387a054dc"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "dfaa6afba1627296",
+       "b6aa4ca729bf7618"
+      ],
+      [
+       "dc31fe9116868d9e",
+       "583046677d2470f4"
+      ],
+      [
+       "d92f173843608aea",
+       "ac78c467f746e25e"
+      ]
+     ],
+     "tasks": [
+      [
+       "8f38e0672e08411e",
+       "d69054dcd74d4acc"
+      ],
+      [
+       "5da0a85ae8227473",
+       "3c7dfe138800b8c0"
+      ],
+      [
+       "8d2a3f0cea85ad33",
+       "7d91796259609e4f"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:d50bce11ac9ff01d",
+        "tk:c9a01346f3881365"
+       ],
+       [
+        "wa:5f90fe33113bccb9",
+        "tk:2d0bba3a1fca2d34"
+       ]
+      ],
+      [
+       [
+        "wa:f499f98acabde53b",
+        "tk:ed87f88e90fb1fa4"
+       ],
+       [
+        "wa:e3722e0cf92a8a13",
+        "tk:d24d1428bdc8d088"
+       ]
+      ],
+      [
+       [
+        "wa:95189369fdf285c5",
+        "tk:4ab7fc800efc5a49",
+        "pa:a4297eee464a11cd"
+       ],
+       [
+        "wa:e23e52ff93091bf3",
+        "tk:2b0c909264e70b5e",
+        "pa:2a29319db797c20d"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "year-1-math-end",
    "grade": "1",
    "subject": "math",

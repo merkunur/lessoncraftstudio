@@ -577,6 +577,56 @@
      "say": "»Nu skal blyanten på tur. Begynd ved den orange prik, og følg linjen, til den er slut.«",
      "first": "Ryst hænderne, og tegn så store buer i luften, langsomt og hurtigt. Læg fingeren på den første prik på arket, og følg linjen, før nogen tager blyanten.",
      "stuck": "Tag et kort stykke ad gangen, og stop, når linjen drejer. Vend så blyanten den nye vej."
+    },
+    "K-244": {
+     "say": "»Nogle streger går lige ud, og andre går i zigzag. Begynd ved den orange prik, og følg pilen.«",
+     "first": "Gå en lige streg over gulvet og så en, der knækker. Tegn dem bagefter i luften med hele armen. Find den første prik på arket, og kør med fingeren, før blyanten kommer frem.",
+     "stuck": "Stop ved hvert knæk, og sig »nu drejer jeg«. Man må gerne løfte blyanten dér."
+    },
+    "K-248": {
+     "say": "»Her er mange slags streger. Se først, hvordan den er: lige, buet eller med knæk? Følg den så fra den orange prik.«",
+     "first": "Lav en streg i luften, og lad børnene gøre den efter. Et barn finder på den næste. Find så den første prik på arket sammen, og se, hvilken vej pilen vil.",
+     "stuck": "Kør stregen med fingeren, og sig undervejs, hvad den gør. Tegn så i samme fart."
+    },
+    "K-386": {
+     "say": "»Der er runde og kantede figurer. Begynd ved den orange prik, og følg figuren hele vejen rundt.«",
+     "first": "Tegn en trekant i luften med næsen, en cirkel med albuen og et kvadrat med foden. »Hvilke af dem har hjørner?« Tag så den første figur på arket med fingeren.",
+     "stuck": "Ved et hjørne stopper blyanten, og så går den en ny vej. Tag én side ad gangen."
+    },
+    "K-419": {
+     "say": "»Her er ét stort billede. Blyanten skal hele vejen rundt om det. Tag det roligt fra prikken.«",
+     "first": "Gå én gang rundt om jeres stole, så langsomt I kan. Tegn så en stor, blød form i luften med hele armen. Sæt fingeren på prikken på arket, og kør hele vejen rundt, før I tegner.",
+     "stuck": "Del turen op i små stykker, og hold pause ved hvert sving. Papiret må gerne drejes."
+    },
+    "K-420": {
+     "say": "»Først ser vi rigtig længe på billedet i rammen. Så tegner vi det efter ved siden af.«",
+     "first": "Se på det første billede i ti sekunder. Dæk det så til med hånden. »Hvad kan I huske? Hvad var rundt? Hvad var langt?« Se igen, og tag blyanten.",
+     "stuck": "Peg på én del i rammen og på den samme del ved siden af. Tegn kun den, og tag så den næste."
+    },
+    "K-425": {
+     "say": "»Der er picnic på papiret. Tegn stregerne op, og farv det, som du har lyst til.«",
+     "first": "Sæt jer på gulvet rundt om et tæppe, der ikke er der, og pak en usynlig kurv ud. Hvert barn viser én ting. Se så på billedet: »Hvad er der på vores tæppe her?«",
+     "stuck": "Begynd med det største på billedet. Resten kan komme en anden dag."
+    },
+    "K-426": {
+     "say": "»Billederne går ned ad en trappe. Hver gang er der en prik og en pil: Begynd dér, og gå den vej.«",
+     "first": "Gå ned ad en trappe på stedet, trin for trin, og tæl. Find så prikken ved det øverste billede på arket. »Hvilken vej peger pilen?« Alle viser den i luften.",
+     "stuck": "Dæk de andre trin til. Prik, pil, streg: Sig det højt hver gang."
+    },
+    "K-427": {
+     "say": "»Der er mange af de samme på billedet. Tegn dem efter, og tæl dem så. Hvor mange er der?«",
+     "first": "Lad seks børn stille sig hulter til bulter på gulvet. »Hvordan tæller vi dem uden at tælle en af dem to gange?« Prøv børnenes måder. Se så på arket: Hvem er det, vi skal tegne?",
+     "stuck": "Sæt en lille prik på hver, når den er talt. Skriv tallet i boksen til sidst."
+    },
+    "K-428": {
+     "say": "»Der mangler noget på tingene. Se godt efter: Hvad er ikke tegnet færdigt? Gør det helt.«",
+     "first": "Tegn en stol med tre ben og et ansigt uden næse på tavlen. »Hvad er der galt?« Et barn tegner det, der mangler. Se så på billedet på arket, og find den første ting sammen.",
+     "stuck": "Spørg: »Hvad ville der ske, hvis du brugte den sådan?« Så ser man, hvad der mangler."
+    },
+    "K-430": {
+     "say": "»Billedet er bygget af figurer. Tegn dem efter, og find bagefter alle cirklerne.«",
+     "first": "Find figurer i klassen: »Hvor er der en cirkel? En trekant? En firkant?« Lav så en cirkel i luften med hele armen. Kør den første figur på arket med fingeren.",
+     "stuck": "Sig figurens navn, og kør rundt om den med fingeren. Har den hjørner, så stop ved hvert."
     }
    },
    "byPack": {
@@ -709,6 +759,111 @@
      "say": "»Nu slår stregen sløjfer. Begynd ved den orange prik, og lad blyanten glide uden hast.«",
      "first": "Kør en stor sløjfe på gulvet med foden og så i luften med armen. Kør den første streg på arket med fingeren sammen.",
      "stuck": "Stop, hvor stregen krydser sig selv, og spørg: »Hvilken vej peger pilen?« Eleven kører et lille stykke ad gangen."
+    },
+    "danat0-skoleuge-7": {
+     "say": "»Billedet er kun halvt tegnet. Følg de stiplede streger, så det bliver færdigt.«",
+     "first": "Hold arket op. »Hvad tror I, det bliver til?« Tegn den længste streg i luften sammen med hele armen. Vælg så, hvor I begynder på arket, og følg den første streg med fingeren.",
+     "stuck": "Vælg én ting i billedet, og gør den færdig. Så kan man holde pause og se på den."
+    },
+    "danat0-skoleuge-11": {
+     "say": "»Billedet er kun halvt tegnet. Følg de stiplede streger, så det bliver færdigt.«",
+     "first": "Hold arket op. »Hvad tror I, det bliver til?« Tegn den længste streg i luften sammen med hele armen. Vælg så, hvor I begynder på arket, og følg den første streg med fingeren.",
+     "stuck": "Vælg én ting i billedet, og gør den færdig. Så kan man holde pause og se på den."
+    },
+    "dasam0-skoleuge-11": {
+     "say": "»Følg hver linje med blyanten. Begynd ved den orange prik, og gå den vej, pilen viser.«",
+     "first": "Alle strækker en arm og tegner en lang, rolig streg i luften. Find den første orange prik på arket sammen, og kør med fingeren hele vejen til enden.",
+     "stuck": "Hold en pause midtvejs, og find stregen igen med fingeren. Skriv gerne den første linje sammen med barnet."
+    },
+    "danat0-skoleuge-34": {
+     "say": "»Stregen gynger som en bølge. Begynd ved den orange prik, og lad blyanten gynge hele vejen.«",
+     "first": "Lav bølger med hele armen, først store og så små. Kør den første streg på arket med fingeren sammen.",
+     "stuck": "Barnet kører med fingeren og siger »op og ned«. Bliver hånden træt, så ryst den, og tegn videre."
+    },
+    "dasam0-skoleuge-9": {
+     "say": "»Blyanten skal på tur fra den orange prik. Følg pilen, og tag det roligt.«",
+     "first": "Tegn stregerne i luften med store bevægelser. Vis så én streg på arket: blyanten på prikken, hen ad pilen, løft. Alle må holde på blyanten på deres egen måde.",
+     "stuck": "Barnet kører stregen med fingeren to gange, før det tager blyanten. Hold på papiret, hvis det glider."
+    },
+    "dasam0-middle": {
+     "say": "»Blyanten skal på tur fra den orange prik. Følg pilen, og tag det roligt.«",
+     "first": "Tegn stregerne i luften med store bevægelser. Vis så én streg på arket: blyanten på prikken, hen ad pilen, løft. Alle må holde på blyanten på deres egen måde.",
+     "stuck": "Barnet kører stregen med fingeren to gange, før det tager blyanten. Hold på papiret, hvis det glider."
+    },
+    "dasam0-skoleuge-25": {
+     "say": "»Vejen går fra det ene billede til det andet. Begynd ved den orange prik, og følg vejen hele vejen hen.«",
+     "first": "Snak om billederne: Hvem kunne være på vej hvorhen? Alle kører den første vej med fingeren og først derefter med blyanten.",
+     "stuck": "Barnet må holde pause, hvor vejen drejer, og så køre videre. Hold på papiret, hvis det glider."
+    },
+    "dasam0-skoleuge-33": {
+     "say": "»Vejen går fra det ene billede til det andet. Begynd ved den orange prik, og følg vejen hele vejen hen.«",
+     "first": "Snak om billederne: Hvem kunne være på vej hvorhen? Alle kører den første vej med fingeren og først derefter med blyanten.",
+     "stuck": "Barnet må holde pause, hvor vejen drejer, og så køre videre. Hold på papiret, hvis det glider."
+    },
+    "dasam0-late": {
+     "say": "»Vejen går fra det ene billede til det andet. Begynd ved den orange prik, og følg vejen hele vejen hen.«",
+     "first": "Snak om billederne: Hvem kunne være på vej hvorhen? Alle kører den første vej med fingeren og først derefter med blyanten.",
+     "stuck": "Barnet må holde pause, hvor vejen drejer, og så køre videre. Hold på papiret, hvis det glider."
+    },
+    "dasam0-skoleuge-29": {
+     "say": "»Blyanten kører i ring. Begynd ved prikken, og kør rundt, til du er tilbage igen.«",
+     "first": "Tegn store ringe i luften med hele armen, og bliv ved i samme retning. Find så prikken ved den første ring på arket.",
+     "stuck": "Barnet kører ringen med fingeren tre gange. Skæve ringe er også ringe. Tag en pause, og ryst hånden."
+    },
+    "danat0-middle": {
+     "say": "»Se på pilen: Hvilken vej skal blyanten? Tegn én kolonne færdig, før du tager den næste.«",
+     "first": "Vis retningerne med hele armen: ned, hen og på skrå. Sig en retning, og lad børnene vise den. Tag så den første streg på arket sammen.",
+     "stuck": "Læg et papir over resten, så kun én kolonne kan ses. Barnet siger retningen højt ved hver streg."
+    },
+    "dasam0-skoleuge-27": {
+     "say": "»Se på pilen: Hvilken vej skal blyanten? Tegn én kolonne færdig, før du tager den næste.«",
+     "first": "Vis retningerne med hele armen: ned, hen og på skrå. Sig en retning, og lad børnene vise den. Tag så den første streg på arket sammen.",
+     "stuck": "Læg et papir over resten, så kun én kolonne kan ses. Barnet siger retningen højt ved hver streg."
+    },
+    "dasam0-skoleuge-19": {
+     "say": "»Stregen går skarpt op og skarpt ned. Stop et øjeblik ved hver spids, og tegn så videre.«",
+     "first": "Lav zigzag i luften, og sig: »op, stop, ned, stop«. Fortæl, hvad I ser på billedet. Vis så én streg langsomt på arket.",
+     "stuck": "Barnet sætter en finger på den næste spids og tegner hen til den. Så flytter fingeren sig."
+    },
+    "dasam0-skoleuge-37": {
+     "say": "»Stregen går skarpt op og skarpt ned. Stop et øjeblik ved hver spids, og tegn så videre.«",
+     "first": "Lav zigzag i luften, og sig: »op, stop, ned, stop«. Fortæl, hvad I ser på billedet. Vis så én streg langsomt på arket.",
+     "stuck": "Barnet sætter en finger på den næste spids og tegner hen til den. Så flytter fingeren sig."
+    },
+    "danat0-skoleuge-9": {
+     "say": "»Her går stregen rundt og rundt. Følg den stille og roligt hele vejen.«",
+     "first": "Tegn en spiral i luften, først lille, så større og større. Hvad på billedet drejer rundt? Kør en af stregerne med fingeren sammen, før I tager blyanten.",
+     "stuck": "Barnet må løfte blyanten og begynde igen, hvor det slap. Tag kun én ting på billedet ad gangen."
+    },
+    "danat0-skoleuge-15": {
+     "say": "»Her går stregen rundt og rundt. Følg den stille og roligt hele vejen.«",
+     "first": "Tegn en spiral i luften, først lille, så større og større. Hvad på billedet drejer rundt? Kør en af stregerne med fingeren sammen, før I tager blyanten.",
+     "stuck": "Barnet må løfte blyanten og begynde igen, hvor det slap. Tag kun én ting på billedet ad gangen."
+    },
+    "dasam0-skoleuge-21": {
+     "say": "»Her går stregen rundt og rundt. Følg den stille og roligt hele vejen.«",
+     "first": "Tegn en spiral i luften, først lille, så større og større. Hvad på billedet drejer rundt? Kør en af stregerne med fingeren sammen, før I tager blyanten.",
+     "stuck": "Barnet må løfte blyanten og begynde igen, hvor det slap. Tag kun én ting på billedet ad gangen."
+    },
+    "dasam0-early": {
+     "say": "»Her går stregen rundt og rundt. Følg den stille og roligt hele vejen.«",
+     "first": "Tegn en spiral i luften, først lille, så større og større. Hvad på billedet drejer rundt? Kør en af stregerne med fingeren sammen, før I tager blyanten.",
+     "stuck": "Barnet må løfte blyanten og begynde igen, hvor det slap. Tag kun én ting på billedet ad gangen."
+    },
+    "dasam0-skoleuge-39": {
+     "say": "»Det bliver til et postkort. Tegn først de lange streger fra venstre mod højre og så resten af billedet.«",
+     "first": "Se på billedet: Hvad er der på det? Hvem kunne få sådan et kort? Lav én lang streg i luften fra venstre mod højre. Er stregerne færdige, må billedet farves.",
+     "stuck": "Kør den lange streg med fingeren først. Barnet må stoppe halvvejs og tegne videre bagefter."
+    },
+    "danat0-skoleuge-21": {
+     "say": "»I hver række bliver figurerne mindre og mindre. Tegn først den store, så den mellemstore og til sidst den lille.«",
+     "first": "Tegn en stor figur i luften med hele armen, en mellemstor med hånden og en lille med én finger. Se så på den første række på arket: Hvilken er størst? Følg den med fingeren, før blyanten kommer frem.",
+     "stuck": "Begynd med den store igen, og sig vejen højt: »ned, hen, op«. Når armen kender vejen, bliver den lille nemmere."
+    },
+    "danat0-skoleuge-24": {
+     "say": "»I hver række bliver figurerne mindre og mindre. Tegn først den store, så den mellemstore og til sidst den lille.«",
+     "first": "Tegn en stor figur i luften med hele armen, en mellemstor med hånden og en lille med én finger. Se så på den første række på arket: Hvilken er størst? Følg den med fingeren, før blyanten kommer frem.",
+     "stuck": "Begynd med den store igen, og sig vejen højt: »ned, hen, op«. Når armen kender vejen, bliver den lille nemmere."
     }
    }
   },
@@ -910,6 +1065,21 @@
      "say": "»Den ene tegning er færdig, men på den anden mangler der noget. Hvad er det? Tegn det.«",
      "first": "Se på den færdige tegning, og sæt ord på delene. Find sammen den første ting, der mangler på den anden. Hvor skal den sidde?",
      "stuck": "Barnet peger på én del ad gangen på den færdige tegning og leder efter den på den anden. Mangler den, tegner barnet den."
+    },
+    "danat0-skoleuge-2": {
+     "say": "»Vi tegner ét trin ad gangen: først den store form og så det, der er nyt. Til sidst er tegningen færdig.«",
+     "first": "Se på alle trin, og spørg: »Hvad er der kommet til?« Tegn det første trin i luften sammen. Så tager alle blyanten.",
+     "stuck": "Barnet tegner kun den store form til at begynde med. Alt andet er ekstra, og en skæv tegning er en god tegning."
+    },
+    "dasam0-skoleuge-1": {
+     "say": "»Vi tegner ét trin ad gangen: først den store form og så det, der er nyt. Til sidst er tegningen færdig.«",
+     "first": "Se på alle trin, og spørg: »Hvad er der kommet til?« Tegn det første trin i luften sammen. Så tager alle blyanten.",
+     "stuck": "Barnet tegner kun den store form til at begynde med. Alt andet er ekstra, og en skæv tegning er en god tegning."
+    },
+    "dasam0-skoleuge-4": {
+     "say": "»Vi tegner ét trin ad gangen: først den store form og så det, der er nyt. Til sidst er tegningen færdig.«",
+     "first": "Se på alle trin, og spørg: »Hvad er der kommet til?« Tegn det første trin i luften sammen. Så tager alle blyanten.",
+     "stuck": "Barnet tegner kun den store form til at begynde med. Alt andet er ekstra, og en skæv tegning er en god tegning."
     }
    }
   },
@@ -1096,6 +1266,21 @@
      "say": "»I hver række er der to billeder af det samme, men ét sted er de forskellige. Hvor er det?«",
      "first": "Stil to klodser op ved siden af hinanden og to mage til, men drej den ene. »Hvad har jeg gjort?« Se så på den første række på arket sammen, og sæt ring om det sted, I finder.",
      "stuck": "Eleven lægger en finger på hvert billede og flytter dem på samme tid fra top til bund. Dæk de andre rækker til."
+    },
+    "danat0-skoleuge-1": {
+     "say": "»To billeder ligner hinanden, men ikke helt. Find det, der er lavet om, og sæt ring om det i det nederste billede.«",
+     "first": "Kig på det øverste billede i et halvt minut, og fortæl hinanden, hvad I ser. Find så den første forskel sammen, og vis, hvor man sætter et kryds i en boks, hver gang man har fundet en.",
+     "stuck": "Del billedet op: først himlen, så midten, så jorden. Se på det samme sted i begge billeder."
+    },
+    "dasam0-skoleuge-3": {
+     "say": "»De to billeder ligner hinanden, men i det nederste er der tre fejl. Kan du finde dem?«",
+     "first": "Snak først om det øverste billede: Hvad er der på det? Find så den første fejl sammen, sæt ring om den, og sæt kryds i en boks.",
+     "stuck": "Barnet peger på én ting i det øverste billede og finder den samme i det nederste. Er den magen til?"
+    },
+    "dasam0-skoleuge-1": {
+     "say": "»Der mangler noget i det nederste billede. Sæt ring om det tomme sted, og sæt kryds i en boks.«",
+     "first": "Læg fire ting på bordet. Børnene lukker øjnene, og du fjerner én. »Hvad mangler?« Se så på det øverste billede, og fortæl, hvad der er på det.",
+     "stuck": "Barnet peger på én ting ad gangen i det øverste billede og leder efter den i det nederste. Er den der ikke, er stedet fundet."
     }
    }
   },
@@ -1125,6 +1310,11 @@
      "say": "»Se godt på billederne. Nogle af dem er helt ens. Find dem, og sæt ring om dem begge.«",
      "first": "Vis to ens blyanter og én, der er anderledes. »Hvilke to er tvillinger? Hvordan kan I se det?« Lad et par børn forklare. Se så på den første række på arket, og find tvillingerne sammen.",
      "stuck": "Sammenlign kun to billeder ad gangen. Spørg: »Er farven ens? Er alle delene der?«"
+    },
+    "K-080": {
+     "say": "»I hver række er der én figur, der er anderledes end de andre. Find den, og sæt ring om den.«",
+     "first": "Læg fire ens klodser og en bog på række. »Hvad er der galt her?« Lad et barn lave en ny række, mens de andre ser væk. Sæt så ord på figurerne i den første række på arket.",
+     "stuck": "Peg på den første figur, og gå hen ad rækken: »Er den magen til? Er den også?« Den, der får et nej, skal have ringen."
     }
    },
    "byPack": {
@@ -1255,6 +1445,16 @@
      "stuck": "Spørg: »Hvilken farve har den? Er kanten rund eller lige?« Barnet sammenligner med ét billede ad gangen."
     },
     "damat0-skoleuge-13": {
+     "say": "»Her ses kun en lille del. Hvilket helt billede kommer den fra?«",
+     "first": "Dæk en ting i klassen til, så kun en flig af den stikker frem. Børnene gætter og fortæller, hvad de kunne se det på. Tag så den første del på arket sammen.",
+     "stuck": "Spørg: »Hvilken farve har den? Er kanten rund eller lige?« Barnet sammenligner med ét billede ad gangen."
+    },
+    "dasam0-skoleuge-16": {
+     "say": "»En skygge har ingen farver, kun en kant. Hvilket billede hører til hvilken skygge?«",
+     "first": "Hold hånden over bordet, og se på skyggen af den. Hvordan kan man se, at det er en hånd? Find så skyggen til det første billede sammen, og tegn stregen.",
+     "stuck": "Barnet kører fingeren langs kanten af billedet og leder efter det samme sted i skyggerne. Én streg ad gangen er nok."
+    },
+    "danat0-skoleuge-1": {
      "say": "»Her ses kun en lille del. Hvilket helt billede kommer den fra?«",
      "first": "Dæk en ting i klassen til, så kun en flig af den stikker frem. Børnene gætter og fortæller, hvad de kunne se det på. Tag så den første del på arket sammen.",
      "stuck": "Spørg: »Hvilken farve har den? Er kanten rund eller lige?« Barnet sammenligner med ét billede ad gangen."
@@ -1414,6 +1614,11 @@
      "say": "»Vejen deler sig, og tallene viser, hvor vi skal gå hen. Tæl fra en, og gå altid videre til det næste tal.«",
      "first": "Tæl højt sammen til tyve. Find begyndelsen på arket, og sæt alle en finger dér. »Vi står ved en. Hvor er to?« Tag de tre første tal i fællesskab.",
      "stuck": "Dæk den del, I ikke er kommet til endnu. Sig det næste tal højt, og led kun lige rundt om fingeren."
+    },
+    "K-408": {
+     "say": "»Ungen kan ikke finde sin mor. Tegn vejen hen til hende, men pas på: Vejen kan snyde.«",
+     "first": "Lad et barn gå med lukkede øjne, mens et andet siger »frem«, »stop« og »drej«. Byt én gang. Sæt så fingeren på den første unge på arket, og find vejen, før nogen tegner.",
+     "stuck": "Begynd ved moren, og gå baglæns med fingeren. Det er tit lettere den vej."
     }
    },
    "byPack": {
@@ -1556,6 +1761,31 @@
      "say": "»Her er vejen lavet af vand. Find ud af, hvor man kan sejle, og tegn turen.«",
      "first": "Sejl først turen med fingeren. Hvor deler vandet sig? Vend om, når det bliver en blindgyde. Tag så blyanten.",
      "stuck": "Dæk den ene side til, så eleven kun ser det næste stykke. En forkert tur er også en tur: Sejl tilbage, og prøv igen."
+    },
+    "danat0-skoleuge-1": {
+     "say": "»En skal frem gennem labyrinten. Kør først med fingeren, og tegn vejen, når du har fundet den.«",
+     "first": "Find begyndelsen og målet sammen, og fortæl, hvem der er på vej hvorhen. Kør et stykke med fingeren, og stop, hvor vejen deler sig.",
+     "stuck": "Barnet begynder ved målet og går baglæns med fingeren. Det er tilladt og smart."
+    },
+    "danat0-skoleuge-5": {
+     "say": "»En skal frem gennem labyrinten. Kør først med fingeren, og tegn vejen, når du har fundet den.«",
+     "first": "Find begyndelsen og målet sammen, og fortæl, hvem der er på vej hvorhen. Kør et stykke med fingeren, og stop, hvor vejen deler sig.",
+     "stuck": "Barnet begynder ved målet og går baglæns med fingeren. Det er tilladt og smart."
+    },
+    "danat0-skoleuge-8": {
+     "say": "»En skal frem gennem labyrinten. Kør først med fingeren, og tegn vejen, når du har fundet den.«",
+     "first": "Find begyndelsen og målet sammen, og fortæl, hvem der er på vej hvorhen. Kør et stykke med fingeren, og stop, hvor vejen deler sig.",
+     "stuck": "Barnet begynder ved målet og går baglæns med fingeren. Det er tilladt og smart."
+    },
+    "dasam0-skoleuge-7": {
+     "say": "»En skal frem gennem labyrinten. Kør først med fingeren, og tegn vejen, når du har fundet den.«",
+     "first": "Find begyndelsen og målet sammen, og fortæl, hvem der er på vej hvorhen. Kør et stykke med fingeren, og stop, hvor vejen deler sig.",
+     "stuck": "Barnet begynder ved målet og går baglæns med fingeren. Det er tilladt og smart."
+    },
+    "dasam0-skoleuge-10": {
+     "say": "»En skal frem gennem labyrinten. Kør først med fingeren, og tegn vejen, når du har fundet den.«",
+     "first": "Find begyndelsen og målet sammen, og fortæl, hvem der er på vej hvorhen. Kør et stykke med fingeren, og stop, hvor vejen deler sig.",
+     "stuck": "Barnet begynder ved målet og går baglæns med fingeren. Det er tilladt og smart."
     }
    }
   },
@@ -2270,6 +2500,56 @@
      "stuck": "Peg på talrækken på arket: Hvor er du nu, og hvad står lige ved siden af? Det er det tal, du skal finde."
     },
     "damat0-skoleuge-38": {
+     "say": "»Begynd ved den orange prik, og tegn fra tal til tal i den rigtige rækkefølge. Så kommer billedet frem.«",
+     "first": "Tæl højt sammen så langt, som rækken på arket går. Find den orange prik, og tegn de tre første streger i fællesskab. Er et tal svært at finde, så led efter det sammen.",
+     "stuck": "Peg på talrækken på arket: Hvor er du nu, og hvad står lige ved siden af? Det er det tal, du skal finde."
+    },
+    "danat0-skoleuge-27": {
+     "say": "»Prikkerne gemmer på en tegning. Begynd ved elleve, tæl videre, og tegn streger, til du er ved tredive.«",
+     "first": "Tæl sammen fra elleve til tredive, først højt og så hviskende. Find den første prik på arket. Alle tegner den første streg på én gang, og I siger det næste tal i kor.",
+     "stuck": "Sig tallet højt, og led så med fingeren, før blyanten flytter sig. Talrækken på arket hjælper."
+    },
+    "dasam0-skoleuge-24": {
+     "say": "»Prikkerne gemmer på en tegning. Begynd ved elleve, tæl videre, og tegn streger, til du er ved tredive.«",
+     "first": "Tæl sammen fra elleve til tredive, først højt og så hviskende. Find den første prik på arket. Alle tegner den første streg på én gang, og I siger det næste tal i kor.",
+     "stuck": "Sig tallet højt, og led så med fingeren, før blyanten flytter sig. Talrækken på arket hjælper."
+    },
+    "dasam0-skoleuge-26": {
+     "say": "»Prikkerne gemmer på en tegning. Begynd ved elleve, tæl videre, og tegn streger, til du er ved tredive.«",
+     "first": "Tæl sammen fra elleve til tredive, først højt og så hviskende. Find den første prik på arket. Alle tegner den første streg på én gang, og I siger det næste tal i kor.",
+     "stuck": "Sig tallet højt, og led så med fingeren, før blyanten flytter sig. Talrækken på arket hjælper."
+    },
+    "dasam0-skoleuge-30": {
+     "say": "»Prikkerne gemmer på en tegning. Begynd ved elleve, tæl videre, og tegn streger, til du er ved tredive.«",
+     "first": "Tæl sammen fra elleve til tredive, først højt og så hviskende. Find den første prik på arket. Alle tegner den første streg på én gang, og I siger det næste tal i kor.",
+     "stuck": "Sig tallet højt, og led så med fingeren, før blyanten flytter sig. Talrækken på arket hjælper."
+    },
+    "dasam0-skoleuge-34": {
+     "say": "»Prikkerne gemmer på en tegning. Begynd ved elleve, tæl videre, og tegn streger, til du er ved tredive.«",
+     "first": "Tæl sammen fra elleve til tredive, først højt og så hviskende. Find den første prik på arket. Alle tegner den første streg på én gang, og I siger det næste tal i kor.",
+     "stuck": "Sig tallet højt, og led så med fingeren, før blyanten flytter sig. Talrækken på arket hjælper."
+    },
+    "danat0-skoleuge-22": {
+     "say": "»Begynd ved den orange prik, og tegn fra tal til tal i den rigtige rækkefølge. Så kommer billedet frem.«",
+     "first": "Tæl højt sammen så langt, som rækken på arket går. Find den orange prik, og tegn de tre første streger i fællesskab. Er et tal svært at finde, så led efter det sammen.",
+     "stuck": "Peg på talrækken på arket: Hvor er du nu, og hvad står lige ved siden af? Det er det tal, du skal finde."
+    },
+    "danat0-skoleuge-25": {
+     "say": "»Begynd ved den orange prik, og tegn fra tal til tal i den rigtige rækkefølge. Så kommer billedet frem.«",
+     "first": "Tæl højt sammen så langt, som rækken på arket går. Find den orange prik, og tegn de tre første streger i fællesskab. Er et tal svært at finde, så led efter det sammen.",
+     "stuck": "Peg på talrækken på arket: Hvor er du nu, og hvad står lige ved siden af? Det er det tal, du skal finde."
+    },
+    "danat0-skoleuge-29": {
+     "say": "»Begynd ved den orange prik, og tegn fra tal til tal i den rigtige rækkefølge. Så kommer billedet frem.«",
+     "first": "Tæl højt sammen så langt, som rækken på arket går. Find den orange prik, og tegn de tre første streger i fællesskab. Er et tal svært at finde, så led efter det sammen.",
+     "stuck": "Peg på talrækken på arket: Hvor er du nu, og hvad står lige ved siden af? Det er det tal, du skal finde."
+    },
+    "dasam0-skoleuge-21": {
+     "say": "»Begynd ved den orange prik, og tegn fra tal til tal i den rigtige rækkefølge. Så kommer billedet frem.«",
+     "first": "Tæl højt sammen så langt, som rækken på arket går. Find den orange prik, og tegn de tre første streger i fællesskab. Er et tal svært at finde, så led efter det sammen.",
+     "stuck": "Peg på talrækken på arket: Hvor er du nu, og hvad står lige ved siden af? Det er det tal, du skal finde."
+    },
+    "dasam0-skoleuge-28": {
      "say": "»Begynd ved den orange prik, og tegn fra tal til tal i den rigtige rækkefølge. Så kommer billedet frem.«",
      "first": "Tæl højt sammen så langt, som rækken på arket går. Find den orange prik, og tegn de tre første streger i fællesskab. Er et tal svært at finde, så led efter det sammen.",
      "stuck": "Peg på talrækken på arket: Hvor er du nu, og hvad står lige ved siden af? Det er det tal, du skal finde."
@@ -3516,6 +3796,83 @@
      "first": "Lad fem børn stille sig i kø ved døren. »Hvem er den første? Hvem er den tredje?« De, der bliver sagt, hopper én gang. Find så flaget på arket, og tag den første brik sammen.",
      "stuck": "Begynd hver gang ved flaget, og sig »den første, den anden, den tredje«, mens fingeren går fra den ene til den næste."
     }
+   },
+   "byPack": {
+    "danat0-skoleuge-22": {
+     "say": "»Flaget viser, hvor køen begynder. Pas på: Det kan stå i begge ender! Tæl derfra.«",
+     "first": "Stil fem børn på en række, og læg en rød ting ved den ene ende. »Hvem er nummer to?« Flyt så tingen til den anden ende. »Hvem er nummer to nu?« Find flaget på arket, før I tæller.",
+     "stuck": "Sæt altid fingeren på flaget først. Gå så hen ad rækken: »den første, den anden, den tredje«."
+    },
+    "danat0-skoleuge-30": {
+     "say": "»Flaget viser, hvor køen begynder. Pas på: Det kan stå i begge ender! Tæl derfra.«",
+     "first": "Stil fem børn på en række, og læg en rød ting ved den ene ende. »Hvem er nummer to?« Flyt så tingen til den anden ende. »Hvem er nummer to nu?« Find flaget på arket, før I tæller.",
+     "stuck": "Sæt altid fingeren på flaget først. Gå så hen ad rækken: »den første, den anden, den tredje«."
+    },
+    "danat0-skoleuge-32": {
+     "say": "»Flaget viser, hvor køen begynder. Pas på: Det kan stå i begge ender! Tæl derfra.«",
+     "first": "Stil fem børn på en række, og læg en rød ting ved den ene ende. »Hvem er nummer to?« Flyt så tingen til den anden ende. »Hvem er nummer to nu?« Find flaget på arket, før I tæller.",
+     "stuck": "Sæt altid fingeren på flaget først. Gå så hen ad rækken: »den første, den anden, den tredje«."
+    },
+    "danat0-middle": {
+     "say": "»Flaget viser, hvor køen begynder. Pas på: Det kan stå i begge ender! Tæl derfra.«",
+     "first": "Stil fem børn på en række, og læg en rød ting ved den ene ende. »Hvem er nummer to?« Flyt så tingen til den anden ende. »Hvem er nummer to nu?« Find flaget på arket, før I tæller.",
+     "stuck": "Sæt altid fingeren på flaget først. Gå så hen ad rækken: »den første, den anden, den tredje«."
+    },
+    "dasam0-skoleuge-28": {
+     "say": "»Flaget viser, hvor køen begynder. Pas på: Det kan stå i begge ender! Tæl derfra.«",
+     "first": "Stil fem børn på en række, og læg en rød ting ved den ene ende. »Hvem er nummer to?« Flyt så tingen til den anden ende. »Hvem er nummer to nu?« Find flaget på arket, før I tæller.",
+     "stuck": "Sæt altid fingeren på flaget først. Gå så hen ad rækken: »den første, den anden, den tredje«."
+    },
+    "dasam0-middle": {
+     "say": "»Flaget viser, hvor køen begynder. Pas på: Det kan stå i begge ender! Tæl derfra.«",
+     "first": "Stil fem børn på en række, og læg en rød ting ved den ene ende. »Hvem er nummer to?« Flyt så tingen til den anden ende. »Hvem er nummer to nu?« Find flaget på arket, før I tæller.",
+     "stuck": "Sæt altid fingeren på flaget først. Gå så hen ad rækken: »den første, den anden, den tredje«."
+    },
+    "danat0-skoleuge-26": {
+     "say": "»De står i kø. Den første står nærmest flaget. Tæl hen til den plads, brikken viser, og lav det samme mærke.«",
+     "first": "Lad fem børn stille sig i kø ved døren. »Hvem er den første? Hvem er den tredje?« De, der bliver sagt, hopper én gang. Find så flaget på arket, og tag den første brik sammen.",
+     "stuck": "Begynd hver gang ved flaget, og sig »den første, den anden, den tredje«, mens fingeren går fra den ene til den næste."
+    },
+    "danat0-skoleuge-34": {
+     "say": "»De står i kø. Den første står nærmest flaget. Tæl hen til den plads, brikken viser, og lav det samme mærke.«",
+     "first": "Lad fem børn stille sig i kø ved døren. »Hvem er den første? Hvem er den tredje?« De, der bliver sagt, hopper én gang. Find så flaget på arket, og tag den første brik sammen.",
+     "stuck": "Begynd hver gang ved flaget, og sig »den første, den anden, den tredje«, mens fingeren går fra den ene til den næste."
+    },
+    "danat0-skoleuge-37": {
+     "say": "»De står i kø. Den første står nærmest flaget. Tæl hen til den plads, brikken viser, og lav det samme mærke.«",
+     "first": "Lad fem børn stille sig i kø ved døren. »Hvem er den første? Hvem er den tredje?« De, der bliver sagt, hopper én gang. Find så flaget på arket, og tag den første brik sammen.",
+     "stuck": "Begynd hver gang ved flaget, og sig »den første, den anden, den tredje«, mens fingeren går fra den ene til den næste."
+    },
+    "danat0-skoleuge-39": {
+     "say": "»De står i kø. Den første står nærmest flaget. Tæl hen til den plads, brikken viser, og lav det samme mærke.«",
+     "first": "Lad fem børn stille sig i kø ved døren. »Hvem er den første? Hvem er den tredje?« De, der bliver sagt, hopper én gang. Find så flaget på arket, og tag den første brik sammen.",
+     "stuck": "Begynd hver gang ved flaget, og sig »den første, den anden, den tredje«, mens fingeren går fra den ene til den næste."
+    },
+    "dasam0-skoleuge-22": {
+     "say": "»De står i kø. Den første står nærmest flaget. Tæl hen til den plads, brikken viser, og lav det samme mærke.«",
+     "first": "Lad fem børn stille sig i kø ved døren. »Hvem er den første? Hvem er den tredje?« De, der bliver sagt, hopper én gang. Find så flaget på arket, og tag den første brik sammen.",
+     "stuck": "Begynd hver gang ved flaget, og sig »den første, den anden, den tredje«, mens fingeren går fra den ene til den næste."
+    },
+    "dasam0-skoleuge-25": {
+     "say": "»De står i kø. Den første står nærmest flaget. Tæl hen til den plads, brikken viser, og lav det samme mærke.«",
+     "first": "Lad fem børn stille sig i kø ved døren. »Hvem er den første? Hvem er den tredje?« De, der bliver sagt, hopper én gang. Find så flaget på arket, og tag den første brik sammen.",
+     "stuck": "Begynd hver gang ved flaget, og sig »den første, den anden, den tredje«, mens fingeren går fra den ene til den næste."
+    },
+    "dasam0-skoleuge-30": {
+     "say": "»De står i kø. Den første står nærmest flaget. Tæl hen til den plads, brikken viser, og lav det samme mærke.«",
+     "first": "Lad fem børn stille sig i kø ved døren. »Hvem er den første? Hvem er den tredje?« De, der bliver sagt, hopper én gang. Find så flaget på arket, og tag den første brik sammen.",
+     "stuck": "Begynd hver gang ved flaget, og sig »den første, den anden, den tredje«, mens fingeren går fra den ene til den næste."
+    },
+    "dasam0-skoleuge-35": {
+     "say": "»De står i kø. Den første står nærmest flaget. Tæl hen til den plads, brikken viser, og lav det samme mærke.«",
+     "first": "Lad fem børn stille sig i kø ved døren. »Hvem er den første? Hvem er den tredje?« De, der bliver sagt, hopper én gang. Find så flaget på arket, og tag den første brik sammen.",
+     "stuck": "Begynd hver gang ved flaget, og sig »den første, den anden, den tredje«, mens fingeren går fra den ene til den næste."
+    },
+    "dasam0-skoleuge-38": {
+     "say": "»De står i kø. Den første står nærmest flaget. Tæl hen til den plads, brikken viser, og lav det samme mærke.«",
+     "first": "Lad fem børn stille sig i kø ved døren. »Hvem er den første? Hvem er den tredje?« De, der bliver sagt, hopper én gang. Find så flaget på arket, og tag den første brik sammen.",
+     "stuck": "Begynd hver gang ved flaget, og sig »den første, den anden, den tredje«, mens fingeren går fra den ene til den næste."
+    }
    }
   },
   "1:number-words": {
@@ -3998,6 +4355,41 @@
      "say": "»Tæl siderne på hver figur. Kør en finger rundt, tæl højt, og skriv tallet.«",
      "first": "Tegn en stor, skæv figur med mange sider på tavlen, og sæt en prik ved det første hjørne. Alle tæller med, mens du kører rundt om den. »Hvornår skal vi stoppe?« Når fingeren er tilbage ved prikken. Tag så den første figur sammen.",
      "stuck": "Farv hver side med sin egen farve, og tæl farverne."
+    },
+    "danat0-skoleuge-16": {
+     "say": "»Tæl siderne på hver figur. Kør en finger rundt, tæl højt, og skriv tallet.«",
+     "first": "Tegn en stor, skæv figur med mange sider på tavlen, og sæt en prik ved det første hjørne. Alle tæller med, mens du kører rundt om den. »Hvornår skal vi stoppe?« Når fingeren er tilbage ved prikken. Tag så den første figur sammen.",
+     "stuck": "Farv hver side med sin egen farve, og tæl farverne."
+    },
+    "dasam0-skoleuge-12": {
+     "say": "»Tæl siderne på hver figur. Kør en finger rundt, tæl højt, og skriv tallet.«",
+     "first": "Tegn en stor, skæv figur med mange sider på tavlen, og sæt en prik ved det første hjørne. Alle tæller med, mens du kører rundt om den. »Hvornår skal vi stoppe?« Når fingeren er tilbage ved prikken. Tag så den første figur sammen.",
+     "stuck": "Farv hver side med sin egen farve, og tæl farverne."
+    },
+    "dasam0-skoleuge-14": {
+     "say": "»Tæl siderne på hver figur. Kør en finger rundt, tæl højt, og skriv tallet.«",
+     "first": "Tegn en stor, skæv figur med mange sider på tavlen, og sæt en prik ved det første hjørne. Alle tæller med, mens du kører rundt om den. »Hvornår skal vi stoppe?« Når fingeren er tilbage ved prikken. Tag så den første figur sammen.",
+     "stuck": "Farv hver side med sin egen farve, og tæl farverne."
+    },
+    "danat0-skoleuge-12": {
+     "say": "»Hvor mange sider har figuren? Kør en finger rundt om den, og tæl. Tegn så en streg hen til tallet.«",
+     "first": "Tegn en stor, skæv figur med seks sider på gulvet eller tavlen. Et barn går langs kanten, og de andre tæller siderne: »en, to, tre …« Sæt en prik, hvor I begynder, så I ved, hvornår I er færdige. Tag så den første figur på arket.",
+     "stuck": "Sæt et lille mærke på hver side, når den er talt. Så bliver den samme side ikke talt to gange."
+    },
+    "danat0-skoleuge-14": {
+     "say": "»Hvor mange sider har figuren? Kør en finger rundt om den, og tæl. Tegn så en streg hen til tallet.«",
+     "first": "Tegn en stor, skæv figur med seks sider på gulvet eller tavlen. Et barn går langs kanten, og de andre tæller siderne: »en, to, tre …« Sæt en prik, hvor I begynder, så I ved, hvornår I er færdige. Tag så den første figur på arket.",
+     "stuck": "Sæt et lille mærke på hver side, når den er talt. Så bliver den samme side ikke talt to gange."
+    },
+    "danat0-skoleuge-26": {
+     "say": "»Hvor mange sider har figuren? Kør en finger rundt om den, og tæl. Tegn så en streg hen til tallet.«",
+     "first": "Tegn en stor, skæv figur med seks sider på gulvet eller tavlen. Et barn går langs kanten, og de andre tæller siderne: »en, to, tre …« Sæt en prik, hvor I begynder, så I ved, hvornår I er færdige. Tag så den første figur på arket.",
+     "stuck": "Sæt et lille mærke på hver side, når den er talt. Så bliver den samme side ikke talt to gange."
+    },
+    "dasam0-skoleuge-16": {
+     "say": "»Hvor mange sider har figuren? Kør en finger rundt om den, og tæl. Tegn så en streg hen til tallet.«",
+     "first": "Tegn en stor, skæv figur med seks sider på gulvet eller tavlen. Et barn går langs kanten, og de andre tæller siderne: »en, to, tre …« Sæt en prik, hvor I begynder, så I ved, hvornår I er færdige. Tag så den første figur på arket.",
+     "stuck": "Sæt et lille mærke på hver side, når den er talt. Så bliver den samme side ikke talt to gange."
     }
    }
   },
@@ -4011,6 +4403,11 @@
    },
    "byPack": {
     "damat0-skoleuge-23": {
+     "say": "»Tæl billederne. Nu kommer der en mere! Tegn den i det tomme felt, og skriv, hvor mange der er nu.«",
+     "first": "Lad syv børn stille sig op, og tæl dem. Et barn mere kommer til: »En mere! Hvor mange er der nu?« Prøv igen med et andet antal. Vis så det tomme felt på arket, og tag den første opgave sammen.",
+     "stuck": "Læg en klods for hvert billede. Læg en til, og tæl igen."
+    },
+    "danat0-skoleuge-9": {
      "say": "»Tæl billederne. Nu kommer der en mere! Tegn den i det tomme felt, og skriv, hvor mange der er nu.«",
      "first": "Lad syv børn stille sig op, og tæl dem. Et barn mere kommer til: »En mere! Hvor mange er der nu?« Prøv igen med et andet antal. Vis så det tomme felt på arket, og tag den første opgave sammen.",
      "stuck": "Læg en klods for hvert billede. Læg en til, og tæl igen."
@@ -4187,6 +4584,11 @@
      "say": "»I dag går vi baglæns. Begynd ved den orange prik, og tegn hen til det tal, der kommer lige før.«",
      "first": "Tæl ned sammen, og bøj en finger for hvert tal. Find så prikken med det største tal på arket, og tegn den første streg i fællesskab. Se på talrækken på arket, hvis I bliver i tvivl.",
      "stuck": "Sæt en streg over hvert tal i talrækken, når det er brugt. Så kan man altid se, hvor man er nået til."
+    },
+    "K-021": {
+     "say": "»Tallet i midten har mistet sine naboer. Hvem kommer lige før, og hvem kommer lige efter?«",
+     "first": "Stil fem børn på række, og giv dem tallene fra et til fem. Peg på et af dem: »Hvem står lige før? Hvem står lige efter?« Bliv ved med et par stykker. Tag så det første tal på arket sammen.",
+     "stuck": "Tæl højt fra én, og stop ved tallet. Hvad sagde du lige før? Tæl så én mere."
     }
    },
    "byPack": {
@@ -4256,6 +4658,11 @@
      "say": "»Billederne står hulter til bulter. Den mindste får tallet 1. Hvem kommer så? Skriv tallene, til I når den største.«",
      "first": "Stil fire ting efter størrelse sammen: en klods, et krus, en bog og en taske. Børnene siger »nummer et, nummer to« og så videre. Lad dem så pege på den mindste på arket, før de skriver noget.",
      "stuck": "Find den mindste, skriv 1, og hold en finger over den. Hvem er nu mindst af dem, der er tilbage?"
+    },
+    "K-036": {
+     "say": "»Billederne er ikke lige høje. Den laveste får nummer 1. Hvem er den næste?«",
+     "first": "Byg fire tårne af klodser, og lad børnene stille dem fra lavest til højest. Byt om på to, mens de lukker øjnene. »Hvad er forkert nu?« Se så på den første opgave på arket.",
+     "stuck": "Hold en blyant vandret hen over toppen af billederne. Hvem når den ikke op til?"
     }
    }
   },
@@ -4299,6 +4706,11 @@
      "say": "»Nogle dyr bor hos mennesker, og nogle passer sig selv. Tegn en streg fra hvert dyr til den gruppe, det hører til.«",
      "first": "Peg på dyrene på arket, og lad børnene sige, hvad de hedder. Læs så navnet på de to grupper højt. Gå som det første dyr rundt på gulvet, og bliv enige om, hvor det hører hjemme.",
      "stuck": "Spørg: »Hvem giver det dyr mad?« Er svaret et menneske, eller finder dyret selv sin mad?"
+    },
+    "K-209": {
+     "say": "»Bor dyret sammen med mennesker, eller klarer det sig selv ude i naturen? Tegn en streg til den rigtige gruppe.«",
+     "first": "Hvisk et dyr til et barn, for eksempel »gris« eller »grævling«. Barnet spiller dyret, og de andre gætter. Spørg hver gang: »Hvem giver det mad?« Sæt så navn på dyrene på arket, før I tegner stregerne.",
+     "stuck": "Spørg: »Er der en, der kommer med en skål eller en spand mad til det?« Er svaret ja, bor det hos mennesker."
     }
    }
   },
@@ -4328,6 +4740,13 @@
   "P:nature-pattern-mat": {
    "byType": {
     "K-154": {
+     "say": "»Her ligger der noget fra naturen i et mønster. Find det sted, hvor det begynder forfra. Hvordan går det videre?«",
+     "first": "Lav et mønster med ting fra lokalet: klods, blyant, klods, blyant. Børnene siger det højt. Lad et barn lægge det næste. Se så på det første mønster på arket, og sig, hvad billederne viser.",
+     "stuck": "Sig rækken højt, og stop, når det lyder, som om det begynder igen. Sæt en streg dér."
+    }
+   },
+   "byPack": {
+    "dasam0-skoleuge-18": {
      "say": "»Her ligger der noget fra naturen i et mønster. Find det sted, hvor det begynder forfra. Hvordan går det videre?«",
      "first": "Lav et mønster med ting fra lokalet: klods, blyant, klods, blyant. Børnene siger det højt. Lad et barn lægge det næste. Se så på det første mønster på arket, og sig, hvad billederne viser.",
      "stuck": "Sig rækken højt, og stop, når det lyder, som om det begynder igen. Sæt en streg dér."
@@ -4363,6 +4782,11 @@
      "say": "»Tæl billederne i hver rude, og skriv, hvor mange der er.«",
      "first": "Læg nogle klodser frem, og tæl dem højt. Bland dem så, og spørg: »Hvor mange er der nu?« Lad børnene opdage, at det stadig er lige mange. Tag så den første rude sammen.",
      "stuck": "Begynd øverst til venstre, og streg hvert billede let over, når det er talt."
+    },
+    "K-027": {
+     "say": "»Billederne står i pæne rækker. Hvor mange er der i alt? Tæl dem alle, og skriv tallet.«",
+     "first": "Stil seks børn i to rækker. »Hvor mange er der i den ene række? Hvor mange er der i alt?« Prøv igen med tre rækker. Sæt så fingeren på det første billede på arket, og tæl højt sammen.",
+     "stuck": "Læg et stykke papir under den række, barnet er ved. Flyt det ned, når rækken er talt."
     }
    }
   },
@@ -4370,90 +4794,155 @@
    "byType": {
     "K-237": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager børnene blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
      "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     }
    },
    "byPack": {
     "danat1-skoleuge-5": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "danat1-skoleuge-10": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "danat1-skoleuge-16": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "danat1-skoleuge-22": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "danat1-skoleuge-28": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "danat1-skoleuge-34": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "danat1-skoleuge-40": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "dasam1-skoleuge-4": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "dasam1-skoleuge-8": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "dasam1-skoleuge-13": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "dasam1-skoleuge-17": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "dasam1-skoleuge-21": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "dasam1-skoleuge-25": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "dasam1-skoleuge-30": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "dasam1-skoleuge-35": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     },
     "dasam1-skoleuge-38": {
      "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
-     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager eleverne blyanten.",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager eleverne blyanten.",
      "stuck": "Lad eleven køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "danat0-skoleuge-23": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "danat0-skoleuge-25": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "danat0-skoleuge-28": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "danat0-skoleuge-31": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "danat0-skoleuge-33": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "danat0-skoleuge-35": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "danat0-skoleuge-38": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "dasam0-skoleuge-24": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "dasam0-skoleuge-27": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "dasam0-skoleuge-29": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "dasam0-skoleuge-32": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "dasam0-skoleuge-37": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
+    },
+    "dasam0-skoleuge-40": {
+     "say": "»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«",
+     "first": "Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.",
+     "stuck": "Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder."
     }
    }
   },
@@ -5218,6 +5707,18 @@
      "first": "Peg på et vindue, en plante i vindueskarmen eller et træ udenfor og på en stol. »Hvad af det her kan vokse?« Skriv tre spørgsmål på tavlen med små tegninger: Vokser det? Skal det bruge vand? Kan det få unger eller frø? Prøv dem på stolen sammen.",
      "stuck": "Stil de tre spørgsmål fra tavlen om billedet, ét ad gangen. En bil kan køre, men den vokser ikke."
     }
+   },
+   "byPack": {
+    "danat0-skoleuge-39": {
+     "say": "»Lever det, eller lever det ikke? Tegn en streg til den rigtige gruppe.«",
+     "first": "Peg på en stol: »Bliver den større, hvis jeg giver den vand?« Peg på et træ udenfor eller på en plante: »Og den?« Lad børnene stille det samme spørgsmål om to ting, de selv finder. Tag så arket.",
+     "stuck": "Spørg: »Bliver det større af sig selv? Skal det have mad eller vand?« En bil kan køre, men den bliver ikke større."
+    },
+    "dasam0-skoleuge-38": {
+     "say": "»Lever det, eller lever det ikke? Tegn en streg til den rigtige gruppe.«",
+     "first": "Peg på en stol: »Bliver den større, hvis jeg giver den vand?« Peg på et træ udenfor eller på en plante: »Og den?« Lad børnene stille det samme spørgsmål om to ting, de selv finder. Tag så arket.",
+     "stuck": "Spørg: »Bliver det større af sig selv? Skal det have mad eller vand?« En bil kan køre, men den bliver ikke større."
+    }
    }
   },
   "K:natural-made": {
@@ -5226,6 +5727,33 @@
      "say": "»Kommer tingen fra naturen, eller er den lavet af mennesker? Tegn en streg til den rigtige gruppe.«",
      "first": "Læg en blyant frem, og peg på et træ udenfor: »Træet er vokset op af jorden. Hvad er der sket, før det blev til en blyant?« Sig så fem ting: vinden, en trappe, en myre, en vante, regnen. Er tingen fra naturen, bølger armene; er den lavet af mennesker, hamrer eleverne i luften.",
      "stuck": "Spørg: »Kunne man finde den i en skov, hvor der aldrig har været et menneske?«"
+    }
+   },
+   "byPack": {
+    "danat0-skoleuge-1": {
+     "say": "»Er det vokset eller blevet til i naturen, eller har mennesker lavet det? Tegn en streg til den rigtige gruppe.«",
+     "first": "Hold en blyant op: »Hvem har lavet den?« Peg på himlen: »Har mennesker lavet skyerne?« Er tingen lavet af mennesker, banker børnene på bordet. Er den fra naturen, vifter de med fingrene som blade. Prøv »regn«, »en sok« og »en sten«.",
+     "stuck": "Spørg: »Kunne man finde den i skoven, hvis der aldrig havde været mennesker?«"
+    },
+    "danat0-skoleuge-6": {
+     "say": "»Er det vokset eller blevet til i naturen, eller har mennesker lavet det? Tegn en streg til den rigtige gruppe.«",
+     "first": "Hold en blyant op: »Hvem har lavet den?« Peg på himlen: »Har mennesker lavet skyerne?« Er tingen lavet af mennesker, banker børnene på bordet. Er den fra naturen, vifter de med fingrene som blade. Prøv »regn«, »en sok« og »en sten«.",
+     "stuck": "Spørg: »Kunne man finde den i skoven, hvis der aldrig havde været mennesker?«"
+    },
+    "danat0-skoleuge-28": {
+     "say": "»Er det vokset eller blevet til i naturen, eller har mennesker lavet det? Tegn en streg til den rigtige gruppe.«",
+     "first": "Hold en blyant op: »Hvem har lavet den?« Peg på himlen: »Har mennesker lavet skyerne?« Er tingen lavet af mennesker, banker børnene på bordet. Er den fra naturen, vifter de med fingrene som blade. Prøv »regn«, »en sok« og »en sten«.",
+     "stuck": "Spørg: »Kunne man finde den i skoven, hvis der aldrig havde været mennesker?«"
+    },
+    "dasam0-skoleuge-3": {
+     "say": "»Er det vokset eller blevet til i naturen, eller har mennesker lavet det? Tegn en streg til den rigtige gruppe.«",
+     "first": "Hold en blyant op: »Hvem har lavet den?« Peg på himlen: »Har mennesker lavet skyerne?« Er tingen lavet af mennesker, banker børnene på bordet. Er den fra naturen, vifter de med fingrene som blade. Prøv »regn«, »en sok« og »en sten«.",
+     "stuck": "Spørg: »Kunne man finde den i skoven, hvis der aldrig havde været mennesker?«"
+    },
+    "dasam0-skoleuge-5": {
+     "say": "»Er det vokset eller blevet til i naturen, eller har mennesker lavet det? Tegn en streg til den rigtige gruppe.«",
+     "first": "Hold en blyant op: »Hvem har lavet den?« Peg på himlen: »Har mennesker lavet skyerne?« Er tingen lavet af mennesker, banker børnene på bordet. Er den fra naturen, vifter de med fingrene som blade. Prøv »regn«, »en sok« og »en sten«.",
+     "stuck": "Spørg: »Kunne man finde den i skoven, hvis der aldrig havde været mennesker?«"
     }
    }
   },
@@ -5240,6 +5768,53 @@
      "say": "»Hvornår har man det her på: om sommeren eller om vinteren? Tegn en streg til den rigtige gruppe.«",
      "first": "Sig et stykke tøj, for eksempel vanter. Er det til vinter, ryster alle af kulde. Er det til sommer, vifter de sig. Hvad med en trøje? Den kan bruges næsten hele året, så dér må man give en grund.",
      "stuck": "Spørg: »Hvilken del af kroppen er til at varme, når man har det på?« Er svaret »ingen«, er det nok til sommeren."
+    },
+    "K-338": {
+     "say": "»De tre billeder på kortet hører til den samme årstid. Hvilken er det? Se på dem alle tre, før du sætter ring.«",
+     "first": "Vis tre ting uden ord: Ryst af kulde, tag vanter på, og form en kugle af sne. »Hvilken årstid er jeg i?« Et barn viser tre andre ting. Så ser I på det første kort på arket og sætter ord på alle tre billeder.",
+     "stuck": "Tag det billede, barnet er mest sikker på. Passer de to andre til det samme?"
+    },
+    "K-340": {
+     "say": "»I hver række er der ét billede, der er kommet det forkerte sted hen. Det hører til en anden årstid. Sæt kryds over det.«",
+     "first": "Sig tre ting og en gæst: »Kælk, snemand, vanter, badebold.« Børnene klapper, når gæsten kommer. Prøv en gang til med et barn, der finder på. Tag så den første række på arket, og sæt navn på alle billederne.",
+     "stuck": "Peg på billederne ét ad gangen: »Hvornår på året ser man det her?« Det, der får et andet svar end resten, er gæsten."
+    }
+   },
+   "byPack": {
+    "danat0-early": {
+     "say": "»Året har fire årstider: vinter, forår, sommer og efterår. Se på billedet. Hvad fortæller dig, hvilken årstid det er?«",
+     "first": "Giv hver årstid et hjørne af klassen. Sig en ting, for eksempel »vanter« eller »en snegl i det våde græs«, og børnene peger på et hjørne. Nogle ting passer til to, og så må man pege på begge. På arket vælger I det, der passer bedst.",
+     "stuck": "Lad barnet lade, som om det er inde i billedet. »Fryser du? Sveder du? Hvad er der på træet?«"
+    },
+    "dasam0-skoleuge-9": {
+     "say": "»Året har fire årstider: vinter, forår, sommer og efterår. Se på billedet. Hvad fortæller dig, hvilken årstid det er?«",
+     "first": "Giv hver årstid et hjørne af klassen. Sig en ting, for eksempel »vanter« eller »en snegl i det våde græs«, og børnene peger på et hjørne. Nogle ting passer til to, og så må man pege på begge. På arket vælger I det, der passer bedst.",
+     "stuck": "Lad barnet lade, som om det er inde i billedet. »Fryser du? Sveder du? Hvad er der på træet?«"
+    },
+    "dasam0-skoleuge-14": {
+     "say": "»Året har fire årstider: vinter, forår, sommer og efterår. Se på billedet. Hvad fortæller dig, hvilken årstid det er?«",
+     "first": "Giv hver årstid et hjørne af klassen. Sig en ting, for eksempel »vanter« eller »en snegl i det våde græs«, og børnene peger på et hjørne. Nogle ting passer til to, og så må man pege på begge. På arket vælger I det, der passer bedst.",
+     "stuck": "Lad barnet lade, som om det er inde i billedet. »Fryser du? Sveder du? Hvad er der på træet?«"
+    },
+    "dasam0-skoleuge-18": {
+     "say": "»Året har fire årstider: vinter, forår, sommer og efterår. Se på billedet. Hvad fortæller dig, hvilken årstid det er?«",
+     "first": "Giv hver årstid et hjørne af klassen. Sig en ting, for eksempel »vanter« eller »en snegl i det våde græs«, og børnene peger på et hjørne. Nogle ting passer til to, og så må man pege på begge. På arket vælger I det, der passer bedst.",
+     "stuck": "Lad barnet lade, som om det er inde i billedet. »Fryser du? Sveder du? Hvad er der på træet?«"
+    },
+    "danat0-skoleuge-10": {
+     "say": "»Er det tøj til sommer eller til vinter? Tegn en streg til den rigtige gruppe.«",
+     "first": "Klæd jer på i luften: tykke strømper, jakke, hue. Pust. Tag det af igen, og tag noget på til stranden. Børnene siger, hvad du er ved at tage på, og om det er varmt eller koldt udenfor.",
+     "stuck": "Spørg: »Holder det dig varm i sneen, eller har man det på ved stranden?«"
+    },
+    "danat0-skoleuge-14": {
+     "say": "»Er det tøj til sommer eller til vinter? Tegn en streg til den rigtige gruppe.«",
+     "first": "Klæd jer på i luften: tykke strømper, jakke, hue. Pust. Tag det af igen, og tag noget på til stranden. Børnene siger, hvad du er ved at tage på, og om det er varmt eller koldt udenfor.",
+     "stuck": "Spørg: »Holder det dig varm i sneen, eller har man det på ved stranden?«"
+    },
+    "dasam0-skoleuge-11": {
+     "say": "»Er det tøj til sommer eller til vinter? Tegn en streg til den rigtige gruppe.«",
+     "first": "Klæd jer på i luften: tykke strømper, jakke, hue. Pust. Tag det af igen, og tag noget på til stranden. Børnene siger, hvad du er ved at tage på, og om det er varmt eller koldt udenfor.",
+     "stuck": "Spørg: »Holder det dig varm i sneen, eller har man det på ved stranden?«"
     }
    }
   },
@@ -5259,6 +5834,28 @@
      "first": "Lav en lyd bag ryggen, for eksempel med et nøglebundt. »Hvad brugte I nu?« Hold så noget op uden at sige et ord. »Og nu?« Mange ting kan man bruge flere sanser til. På arket vælger vi den, der passer bedst til billedet.",
      "stuck": "Lad eleven lade, som om han eller hun gør det, der er på billedet. Hvor på kroppen mærkes det først?"
     }
+   },
+   "byPack": {
+    "danat0-skoleuge-13": {
+     "say": "»Øjne, ører, næse, tunge og hænder fortæller os noget. Hvad bruger du mest her? Tegn en streg derhen.«",
+     "first": "Alle lukker øjnene. Bank let på bordet: »Hvad fortalte jer det?« Hold bagefter noget op uden en lyd. »Og nu?« Man kan tit bruge flere sanser på én gang. På arket finder vi den, der passer bedst.",
+     "stuck": "Lad barnet spille det, der er på billedet. Hvilken del af kroppen fik først besked?"
+    },
+    "danat0-skoleuge-15": {
+     "say": "»Øjne, ører, næse, tunge og hænder fortæller os noget. Hvad bruger du mest her? Tegn en streg derhen.«",
+     "first": "Alle lukker øjnene. Bank let på bordet: »Hvad fortalte jer det?« Hold bagefter noget op uden en lyd. »Og nu?« Man kan tit bruge flere sanser på én gang. På arket finder vi den, der passer bedst.",
+     "stuck": "Lad barnet spille det, der er på billedet. Hvilken del af kroppen fik først besked?"
+    },
+    "danat0-skoleuge-24": {
+     "say": "»Øjne, ører, næse, tunge og hænder fortæller os noget. Hvad bruger du mest her? Tegn en streg derhen.«",
+     "first": "Alle lukker øjnene. Bank let på bordet: »Hvad fortalte jer det?« Hold bagefter noget op uden en lyd. »Og nu?« Man kan tit bruge flere sanser på én gang. På arket finder vi den, der passer bedst.",
+     "stuck": "Lad barnet spille det, der er på billedet. Hvilken del af kroppen fik først besked?"
+    },
+    "dasam0-skoleuge-12": {
+     "say": "»Øjne, ører, næse, tunge og hænder fortæller os noget. Hvad bruger du mest her? Tegn en streg derhen.«",
+     "first": "Alle lukker øjnene. Bank let på bordet: »Hvad fortalte jer det?« Hold bagefter noget op uden en lyd. »Og nu?« Man kan tit bruge flere sanser på én gang. På arket finder vi den, der passer bedst.",
+     "stuck": "Lad barnet spille det, der er på billedet. Hvilken del af kroppen fik først besked?"
+    }
    }
   },
   "K:animal-babies": {
@@ -5267,6 +5864,13 @@
      "say": "»Hvert voksent dyr har mistet sin unge. Hvem hører sammen? Tegn stregerne.«",
      "first": "Leg dyr: Du siger »hund«, og klassen siger, hvad ungen hedder. Tag kat, ræv og and bagefter. Nogle unger ligner den voksne, andre ser helt anderledes ud, til de er store. Se på det første dyr på arket, og find ungen sammen.",
      "stuck": "Se på ét kendetegn ad gangen: ørerne, næbbet, benene. Tag de lette par først. Den unge, der er tilbage, hører til den voksne, der er tilbage."
+    }
+   },
+   "byPack": {
+    "danat0-skoleuge-39": {
+     "say": "»Ungen er blevet væk fra sin mor. Hvem hører sammen? Tegn stregerne.«",
+     "first": "Halvdelen af børnene er voksne dyr, der kalder, og resten er unger, der svarer. Begynd med geden, og find på flere. Nogle unger ligner den voksne, andre slet ikke. Sæt navn på dyrene på arket bagefter.",
+     "stuck": "Se på ører, næb eller snude. Hvem har noget, der ligner? Tag de nemmeste først."
     }
    }
   },
@@ -5285,6 +5889,23 @@
      "say": "»Mælken skal helt fra koen til køleskabet. Hvad sker først? Skriv tal under billederne. Bagefter finder du den mad, der er lavet af mælk.«",
      "first": "Fortæl med hænderne, og lad klassen gøre det efter: Koen æder græs, den bliver malket, mælken kører til mejeriet i en tankbil, den kommer i kartoner, den står i butikken, og den bliver drukket. Fortæl det så forkert. Klassen siger stop, når noget er galt.",
      "stuck": "Find det billede, der må være først, og det, der må være sidst. De to andre skal ind imellem."
+    }
+   },
+   "byPack": {
+    "danat0-skoleuge-3": {
+     "say": "»Mælken har været på en lang tur, før den kom på bordet. Hvad skete der først? Skriv tal under billederne.«",
+     "first": "Fortæl turen med hænderne, og lad børnene gøre det efter: græsset bliver ædt, der bliver malket, en stor bil henter mælken. Stop midt i det hele. »Hvad mangler der?« Se så på billederne, og sæt ord på dem, før I skriver tal.",
+     "stuck": "Klip turen op i to: »Hvad skete der på gården? Hvad skete der bagefter?« Find først det billede, der må være nummer 1."
+    },
+    "danat0-skoleuge-5": {
+     "say": "»Mælken har været på en lang tur, før den kom på bordet. Hvad skete der først? Skriv tal under billederne.«",
+     "first": "Fortæl turen med hænderne, og lad børnene gøre det efter: græsset bliver ædt, der bliver malket, en stor bil henter mælken. Stop midt i det hele. »Hvad mangler der?« Se så på billederne, og sæt ord på dem, før I skriver tal.",
+     "stuck": "Klip turen op i to: »Hvad skete der på gården? Hvad skete der bagefter?« Find først det billede, der må være nummer 1."
+    },
+    "danat0-skoleuge-8": {
+     "say": "»Mælken har været på en lang tur, før den kom på bordet. Hvad skete der først? Skriv tal under billederne.«",
+     "first": "Fortæl turen med hænderne, og lad børnene gøre det efter: græsset bliver ædt, der bliver malket, en stor bil henter mælken. Stop midt i det hele. »Hvad mangler der?« Se så på billederne, og sæt ord på dem, før I skriver tal.",
+     "stuck": "Klip turen op i to: »Hvad skete der på gården? Hvad skete der bagefter?« Find først det billede, der må være nummer 1."
     }
    }
   },
@@ -5528,6 +6149,11 @@
      "say": "»Hvor kører, sejler eller flyver den? Tegn en streg til land, vand eller luft.«",
      "first": "Alle rejser sig og er et transportmiddel: tramp for land, ro med armene for vand, bred armene ud for luft. Sig metro, færge og svævefly. Kan eleverne finde på et, som kan være to steder?",
      "stuck": "Se efter hjul, sejl eller vinger. De fortæller, hvor den hører til."
+    },
+    "K-206": {
+     "say": "»Kan den flyve, eller kan den ikke? Tegn en streg til den rigtige gruppe.«",
+     "first": "Leg »Alle mine duer flyver«: Kan det, du siger, flyve, så er armene oppe. Kan det ikke, ligger hænderne på lårene. Prøv »en drage i blæst«, »en sofa« og »en mursten«. Sæt så ord på det første billede.",
+     "stuck": "Spørg: »Har den vinger? Kan den holde sig oppe i luften?«"
     }
    }
   },
@@ -5538,6 +6164,28 @@
      "first": "Hold en papirkurv eller en limstift frem i øjenhøjde. Vip den så, så klassen ser lige ned i den. »Hvad blev den til?« Tegn begge dele på tavlen: først fra siden, så oppefra. Lad eleverne gætte en ting, du kun tegner oppefra.",
      "stuck": "Rejs jer, og se lige ned på et penalhus eller en stol. Hvilken form kan man se? Find den form på arket."
     }
+   },
+   "byPack": {
+    "danat0-skoleuge-36": {
+     "say": "»Hvis du var en fugl, ville du se tingene oppefra. Hvordan ser de så ud? Tegn en streg til den, der passer.«",
+     "first": "Læg en kop på gulvet, og lad børnene stille sig rundt om den og se lige ned. »Hvor blev siden af?« Sæt jer så ned, og se den fra siden. Prøv med en sko. Tag derefter den første ting på arket.",
+     "stuck": "Rejs dig sammen med barnet, og se ned på noget, der ligner. Er formen rund, lang eller firkantet?"
+    },
+    "danat0-skoleuge-39": {
+     "say": "»Hvis du var en fugl, ville du se tingene oppefra. Hvordan ser de så ud? Tegn en streg til den, der passer.«",
+     "first": "Læg en kop på gulvet, og lad børnene stille sig rundt om den og se lige ned. »Hvor blev siden af?« Sæt jer så ned, og se den fra siden. Prøv med en sko. Tag derefter den første ting på arket.",
+     "stuck": "Rejs dig sammen med barnet, og se ned på noget, der ligner. Er formen rund, lang eller firkantet?"
+    },
+    "dasam0-skoleuge-38": {
+     "say": "»Hvis du var en fugl, ville du se tingene oppefra. Hvordan ser de så ud? Tegn en streg til den, der passer.«",
+     "first": "Læg en kop på gulvet, og lad børnene stille sig rundt om den og se lige ned. »Hvor blev siden af?« Sæt jer så ned, og se den fra siden. Prøv med en sko. Tag derefter den første ting på arket.",
+     "stuck": "Rejs dig sammen med barnet, og se ned på noget, der ligner. Er formen rund, lang eller firkantet?"
+    },
+    "dasam0-late": {
+     "say": "»Hvis du var en fugl, ville du se tingene oppefra. Hvordan ser de så ud? Tegn en streg til den, der passer.«",
+     "first": "Læg en kop på gulvet, og lad børnene stille sig rundt om den og se lige ned. »Hvor blev siden af?« Sæt jer så ned, og se den fra siden. Prøv med en sko. Tag derefter den første ting på arket.",
+     "stuck": "Rejs dig sammen med barnet, og se ned på noget, der ligner. Er formen rund, lang eller firkantet?"
+    }
    }
   },
   "K:road-safety": {
@@ -5546,6 +6194,33 @@
      "say": "»Se på lyset. Hvad skal man gøre? Sæt ring om det rigtige.«",
      "first": "Leg lyskurv: Hold noget rødt op, og alle står stille. Hold noget grønt op, og alle går på stedet. »Hvad gør I, før I går, selv om der er grønt?« Man ser til begge sider. Læs ordene på arket sammen.",
      "stuck": "Peg på den lampe, der lyser: Er den øverst eller nederst? Rødt er altid øverst."
+    },
+    "K-373": {
+     "say": "»En af lamperne i lyskurven har stråler. Den er tændt. Hvilken farve skal den have?«",
+     "first": "Sig »øverst«, »midten« og »nederst«, og lad børnene række op, holde hånden på maven og røre ved tæerne. Hvilken farve hører til hvert sted? Læg de tre farver frem, og tag den første lyskurv sammen.",
+     "stuck": "Peg på strålerne. Tæl nedefra: Er det den første, den anden eller den tredje lampe?"
+    }
+   },
+   "byPack": {
+    "danat0-skoleuge-10": {
+     "say": "»Se på lyset i lampen. Hvad skal man gøre? Sæt ring om det.«",
+     "first": "Du er lyskurven. Ræk armen højt op for rødt, og alle står stille. Hold hånden lavt for grønt, og alle går på stedet. »Hvad gør vi altid, også når der er grønt?« Vi ser os for til begge sider. Se så på arket.",
+     "stuck": "Find den lampe, der lyser. Er den øverst eller nederst? Rødt er altid øverst."
+    },
+    "danat0-skoleuge-14": {
+     "say": "»Se på lyset i lampen. Hvad skal man gøre? Sæt ring om det.«",
+     "first": "Du er lyskurven. Ræk armen højt op for rødt, og alle står stille. Hold hånden lavt for grønt, og alle går på stedet. »Hvad gør vi altid, også når der er grønt?« Vi ser os for til begge sider. Se så på arket.",
+     "stuck": "Find den lampe, der lyser. Er den øverst eller nederst? Rødt er altid øverst."
+    },
+    "dasam0-skoleuge-12": {
+     "say": "»Se på lyset i lampen. Hvad skal man gøre? Sæt ring om det.«",
+     "first": "Du er lyskurven. Ræk armen højt op for rødt, og alle står stille. Hold hånden lavt for grønt, og alle går på stedet. »Hvad gør vi altid, også når der er grønt?« Vi ser os for til begge sider. Se så på arket.",
+     "stuck": "Find den lampe, der lyser. Er den øverst eller nederst? Rødt er altid øverst."
+    },
+    "dasam0-early": {
+     "say": "»Se på lyset i lampen. Hvad skal man gøre? Sæt ring om det.«",
+     "first": "Du er lyskurven. Ræk armen højt op for rødt, og alle står stille. Hold hånden lavt for grønt, og alle går på stedet. »Hvad gør vi altid, også når der er grønt?« Vi ser os for til begge sider. Se så på arket.",
+     "stuck": "Find den lampe, der lyser. Er den øverst eller nederst? Rødt er altid øverst."
     }
    }
   },
@@ -5556,6 +6231,23 @@
      "first": "Vis et arbejde uden ord: Klip hår, mal en væg, kør en taxa. Klassen gætter arbejdet og siger, hvad man skal have i hånden. Så prøver to elever. Et job kan være for alle, både mænd og kvinder.",
      "stuck": "Tag én person ad gangen: »Hvad laver han eller hun hele dagen? Hvad mangler der i hånden?«"
     }
+   },
+   "byPack": {
+    "danat0-skoleuge-33": {
+     "say": "»Folk har noget, de bruger på arbejdet. Hvem skal have hvad? Tegn stregerne.«",
+     "first": "Et barn trækker et job hos dig ved, at du hvisker det: bager, chauffør, læge. Barnet spiller det, og resten gætter. Alle kan have alle job. Tag så den første person på arket.",
+     "stuck": "Spørg: »Hvad laver personen hele dagen? Hvad mangler der i hænderne?«"
+    },
+    "dasam0-skoleuge-34": {
+     "say": "»Folk har noget, de bruger på arbejdet. Hvem skal have hvad? Tegn stregerne.«",
+     "first": "Et barn trækker et job hos dig ved, at du hvisker det: bager, chauffør, læge. Barnet spiller det, og resten gætter. Alle kan have alle job. Tag så den første person på arket.",
+     "stuck": "Spørg: »Hvad laver personen hele dagen? Hvad mangler der i hænderne?«"
+    },
+    "dasam0-skoleuge-37": {
+     "say": "»Folk har noget, de bruger på arbejdet. Hvem skal have hvad? Tegn stregerne.«",
+     "first": "Et barn trækker et job hos dig ved, at du hvisker det: bager, chauffør, læge. Barnet spiller det, og resten gætter. Alle kan have alle job. Tag så den første person på arket.",
+     "stuck": "Spørg: »Hvad laver personen hele dagen? Hvad mangler der i hænderne?«"
+    }
    }
   },
   "K:our-place-long-ago": {
@@ -5564,6 +6256,23 @@
      "say": "»Til venstre er tingene, som de så ud, da bedsteforældre var børn. Find det, der bruges til det samme i dag, og tegn en streg.«",
      "first": "Peg på noget i klassen, der er nyt, for eksempel en skærm, og noget, der har været her længe, for eksempel vinduet. Tegn en skrivemaskine på tavlen. »Hvad bruger vi i dag i stedet?« Sig så det samme om det første billede på arket: Hvad er det til?",
      "stuck": "Spørg: »Hvad gør man med den?« Find så den ting til højre, man gør det samme med."
+    }
+   },
+   "byPack": {
+    "dasam0-skoleuge-32": {
+     "say": "»Billederne er fra to tider: dengang de gamle var små, og nu. Hvad har ændret sig?«",
+     "first": "Se på jeres klasse: »Hvad tror I ikke var her for længe siden?« Peg på en skærm, en lampe og et bord. Lad børnene gætte, uden at nogen skal fortælle om deres familie. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Hvad bruger man tingen til?« Led så efter den nye ting, man bruger til det samme."
+    },
+    "dasam0-skoleuge-34": {
+     "say": "»Billederne er fra to tider: dengang de gamle var små, og nu. Hvad har ændret sig?«",
+     "first": "Se på jeres klasse: »Hvad tror I ikke var her for længe siden?« Peg på en skærm, en lampe og et bord. Lad børnene gætte, uden at nogen skal fortælle om deres familie. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Hvad bruger man tingen til?« Led så efter den nye ting, man bruger til det samme."
+    },
+    "dasam0-late": {
+     "say": "»Billederne er fra to tider: dengang de gamle var små, og nu. Hvad har ændret sig?«",
+     "first": "Se på jeres klasse: »Hvad tror I ikke var her for længe siden?« Peg på en skærm, en lampe og et bord. Lad børnene gætte, uden at nogen skal fortælle om deres familie. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Hvad bruger man tingen til?« Led så efter den nye ting, man bruger til det samme."
     }
    }
   },
@@ -5574,6 +6283,23 @@
      "first": "Den ene side af klassen er byen, den anden er landet. Sig en ting, og lad eleverne pege: en metro, en svinestald, en grøft. Så siger du »en bænk«. Dem er der begge steder, og så peger man til begge sider. Det ene er ikke bedre end det andet.",
      "stuck": "Spørg: »Er der mange huse tæt på hinanden, eller er der meget plads?« Har eleven en god grund, må svaret gerne være anderledes end naboens."
     }
+   },
+   "byPack": {
+    "dasam0-skoleuge-35": {
+     "say": "»Noget hører mest til i byen, noget mest på landet, og noget findes begge steder. Se på billederne, og tænk dig om.«",
+     "first": "Lav lyde: en traktor, et tog, en hane, mange cykelklokker. Børnene peger til den ene side for byen og til den anden for landet. Er de uenige, må de sige hvorfor. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Skal den have meget plads omkring sig, eller er det godt, at der er mange mennesker?«"
+    },
+    "dasam0-skoleuge-38": {
+     "say": "»Noget hører mest til i byen, noget mest på landet, og noget findes begge steder. Se på billederne, og tænk dig om.«",
+     "first": "Lav lyde: en traktor, et tog, en hane, mange cykelklokker. Børnene peger til den ene side for byen og til den anden for landet. Er de uenige, må de sige hvorfor. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Skal den have meget plads omkring sig, eller er det godt, at der er mange mennesker?«"
+    },
+    "dasam0-skoleuge-40": {
+     "say": "»Noget hører mest til i byen, noget mest på landet, og noget findes begge steder. Se på billederne, og tænk dig om.«",
+     "first": "Lav lyde: en traktor, et tog, en hane, mange cykelklokker. Børnene peger til den ene side for byen og til den anden for landet. Er de uenige, må de sige hvorfor. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Skal den have meget plads omkring sig, eller er det godt, at der er mange mennesker?«"
+    }
    }
   },
   "K:long-ago-today": {
@@ -5582,6 +6308,23 @@
      "say": "»Hvad brugte man før i tiden, og hvad bruger man nu? Farv ringen under det rigtige billede.«",
      "first": "Vis tre bevægelser: Drej en kaffekværn, pump vand op af en brønd, skriv med en fjerpen. »Hvad er det, jeg gør? Hvad gør man i dag?« Et stearinlys er gammelt og bruges alligevel endnu. Tag det første billede på arket i fællesskab.",
      "stuck": "Spørg: »Skal den bruge strøm?« Det er en god ledetråd, men den passer ikke hver gang."
+    }
+   },
+   "byPack": {
+    "danat0-skoleuge-35": {
+     "say": "»Nogle ting brugte man før i tiden, og nogle bruger vi nu. Hvad er det her? Hør, hvad man brugte det til.«",
+     "first": "Vis, at du drejer på en gammel telefon og så trykker på en ny. »Hvad gør jeg?« Lad to børn vise, hvordan man vasker tøj med hænderne og med en maskine. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Har den ledning, knapper eller skærm?« Det er et spor, men ikke et sikkert et."
+    },
+    "dasam0-skoleuge-31": {
+     "say": "»Nogle ting brugte man før i tiden, og nogle bruger vi nu. Hvad er det her? Hør, hvad man brugte det til.«",
+     "first": "Vis, at du drejer på en gammel telefon og så trykker på en ny. »Hvad gør jeg?« Lad to børn vise, hvordan man vasker tøj med hænderne og med en maskine. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Har den ledning, knapper eller skærm?« Det er et spor, men ikke et sikkert et."
+    },
+    "dasam0-skoleuge-33": {
+     "say": "»Nogle ting brugte man før i tiden, og nogle bruger vi nu. Hvad er det her? Hør, hvad man brugte det til.«",
+     "first": "Vis, at du drejer på en gammel telefon og så trykker på en ny. »Hvad gør jeg?« Lad to børn vise, hvordan man vasker tøj med hænderne og med en maskine. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Har den ledning, knapper eller skærm?« Det er et spor, men ikke et sikkert et."
     }
    }
   },
@@ -5592,6 +6335,23 @@
      "first": "Læg seks blyanter på bordet, og bed to elever dele dem. »Én til dig, én til dig …« Har de lige mange? Gem så én, og spørg igen. Det er ting på et bord, vi deler, og ikke noget, eleverne har med hjemmefra.",
      "stuck": "Tegn én kiks på hver tallerken, og streg den ud på pladen. Bliv ved, til pladen er tom, og tæl så. Klodser må gerne være kiks."
     }
+   },
+   "byPack": {
+    "danat0-skoleuge-18": {
+     "say": "»Når vi deler, skal det være retfærdigt. Hvordan gør man det? Er der kiks på arket, så tæl dem, før du tager blyanten.«",
+     "first": "Læg otte klodser på gulvet, og lad to børn dele dem: én til dig, én til mig. »Hvordan ved vi, at der er lige mange?« Prøv igen med syv. Hvad gør vi med den sidste? Tag så den første opgave på arket.",
+     "stuck": "Læg en klods for hver kiks, og del dem ud én ad gangen: én til dig og én til dig. Har alle fået lige mange?"
+    },
+    "dasam0-skoleuge-13": {
+     "say": "»Når vi deler, skal det være retfærdigt. Hvordan gør man det? Er der kiks på arket, så tæl dem, før du tager blyanten.«",
+     "first": "Læg otte klodser på gulvet, og lad to børn dele dem: én til dig, én til mig. »Hvordan ved vi, at der er lige mange?« Prøv igen med syv. Hvad gør vi med den sidste? Tag så den første opgave på arket.",
+     "stuck": "Læg en klods for hver kiks, og del dem ud én ad gangen: én til dig og én til dig. Har alle fået lige mange?"
+    },
+    "dasam0-skoleuge-16": {
+     "say": "»Når vi deler, skal det være retfærdigt. Hvordan gør man det? Er der kiks på arket, så tæl dem, før du tager blyanten.«",
+     "first": "Læg otte klodser på gulvet, og lad to børn dele dem: én til dig, én til mig. »Hvordan ved vi, at der er lige mange?« Prøv igen med syv. Hvad gør vi med den sidste? Tag så den første opgave på arket.",
+     "stuck": "Læg en klods for hver kiks, og del dem ud én ad gangen: én til dig og én til dig. Har alle fået lige mange?"
+    }
    }
   },
   "K:helping-others": {
@@ -5600,6 +6360,23 @@
      "say": "»Alle på billederne har brug for hjælp. Hvad vil hjælpe? Tegn en streg til det, der passer.«",
      "first": "Spil, at du har så meget i armene, at du ikke kan åbne døren. Vent. Hvad siger en, der gerne vil hjælpe? Øv sætningen sammen: »Skal jeg hjælpe dig?« Man må også svare nej tak. Læs så den første opgave på arket.",
      "stuck": "Fortæl, hvad der sker på billedet, med to sætninger. »Hvad mangler barnet lige nu?«"
+    }
+   },
+   "byPack": {
+    "danat0-skoleuge-17": {
+     "say": "»Nogen har brug for hjælp. Hvad hjælper bedst? Se godt på billederne, før du svarer.«",
+     "first": "Lad, som om din hånd sidder fast i ærmet. Vent, og se, hvad børnene gør. Øv så sætningen: »Vil du have hjælp?« Man må også sige nej tak. Læs den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Hvad er det, der er svært for barnet lige nu? Hvad mangler der?«"
+    },
+    "danat0-skoleuge-19": {
+     "say": "»Nogen har brug for hjælp. Hvad hjælper bedst? Se godt på billederne, før du svarer.«",
+     "first": "Lad, som om din hånd sidder fast i ærmet. Vent, og se, hvad børnene gør. Øv så sætningen: »Vil du have hjælp?« Man må også sige nej tak. Læs den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Hvad er det, der er svært for barnet lige nu? Hvad mangler der?«"
+    },
+    "dasam0-skoleuge-18": {
+     "say": "»Nogen har brug for hjælp. Hvad hjælper bedst? Se godt på billederne, før du svarer.«",
+     "first": "Lad, som om din hånd sidder fast i ærmet. Vent, og se, hvad børnene gør. Øv så sætningen: »Vil du have hjælp?« Man må også sige nej tak. Læs den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Hvad er det, der er svært for barnet lige nu? Hvad mangler der?«"
     }
    }
   },
@@ -5717,6 +6494,516 @@
      "say": "»Danmark er en halvø og mange øer. Se på kortet, og find delene.«",
      "first": "Knyt højre hånd, og hold den ved siden af venstre arm: Armen er Jylland, og hånden er Fyn og Sjælland med vand omkring. Sig navnene i kor. Find så Jylland på arket med en finger, og sejl over til øerne. Hvor klassens by ligger, kan du slå op på forhånd.",
      "stuck": "Læs navnene i ordkassen højt, og peg på kortet for hvert. Er stedet stort eller lille? Er der vand hele vejen rundt?"
+    }
+   }
+  },
+  "K:harvest-festival": {
+   "byType": {
+    "K-964": {
+     "say": "»Maden er høstet. Hvor voksede den? Tænk på, hvad bonden så, lige før den blev plukket eller gravet op.«",
+     "first": "Lad børnene vise det med kroppen: Er maden nede i jorden, sidder de på hug. Er den oppe på et træ, strækker de sig. Prøv med en radise og en blomme. Læs så den første række fra siden til den voksne, og sæt ord på billedet.",
+     "stuck": "Spørg: »Skulle man bruge en skovl eller en stige?« Barnet viser det med armene, før det tager blyanten."
+    }
+   }
+  },
+  "K:fish-to-table": {
+   "byType": {
+    "K-312": {
+     "say": "»Fisken begynder i havet og ender på en tallerken. Hvad sker der først, og hvad sker der så? Skriv tal under billederne.«",
+     "first": "Lad, som om I sejler ud: Ro, kast nettet, træk det op i fællesskab. Det er tungt. »Hvor skal fisken hen nu?« Sæt så ord på hvert billede, inden nogen skriver.",
+     "stuck": "Dæk alle billeder til undtagen to. »Hvilket af de to kom først?« Læg så ét til."
+    }
+   }
+  },
+  "K:shared-meal": {
+   "byType": {
+    "K-969": {
+     "say": "»Vi skal spise sammen. Hvad skal der på bordet? Se på billederne, og sæt ring om det, vi får brug for.«",
+     "first": "Dæk et bord, der ikke er der: Et barn stiller en usynlig ting på gulvet og viser med hænderne, hvad man gør med den. De andre gætter. Læs derefter op fra siden til den voksne, og sæt ord på tingene på arket.",
+     "stuck": "Lad barnet vise det i luften: skære, hælde, øse op. Hvilken ting på billederne kan gøre det?"
+    }
+   }
+  },
+  "K:autumn-finds-sort": {
+   "byType": {
+    "K-745": {
+     "say": "»Vi er på skovtur på papiret. Hvad er det, der ligger på jorden? Se godt på kanten og formen, og farv så den rigtige ring.«",
+     "first": "Tegn et takket blad og et rundt blad i luften, og lad børnene tegne efter. »Hvad er forskellen?« Se på det første fund på arket. Læs rækken fra siden til den voksne, og lad børnene sige navnet højt.",
+     "stuck": "Kør en finger rundt i kanten af billedet. Er det fladt og tyndt, tykt og med skæl, eller er det lille og rundt?"
+    }
+   }
+  },
+  "K:our-tree-through-the-year": {
+   "byType": {
+    "K-962": {
+     "say": "»Det er det samme træ hele året, men det skifter tøj. Se på bladene. Hvilken årstid er det?«",
+     "first": "Alle er træer. Sig: »Nu er det vinter.« Børnene viser det med armene. Tag så forår, sommer og efterår, og byt rundt på rækkefølgen. Se bagefter på arket: »Er der blade på? Er der blomster?«",
+     "stuck": "Vis med dine arme, hvordan træet på billedet ser ud, og lad barnet gøre det efter. Hvornår stod I sådan i legen?"
+    }
+   }
+  },
+  "K:right-of-public-access": {
+   "byType": {
+    "K-746": {
+     "say": "»Der er meget, man må i skoven, og noget, man lader være med. Hvad sker der på billedet? Er det i orden?«",
+     "first": "Leg skov i klassen: Alle går stille på mos, bøjer sig under en gren og finder en kogle. Spørg: »Hvem bor her, som vi skal passe på?« Læs så den første række fra siden til den voksne, og snak om billedet, før I sætter ring.",
+     "stuck": "Spørg: »Hvis alle gjorde sådan, hvordan ville skoven så se ud i morgen?«"
+    }
+   }
+  },
+  "K:animals-prepare-for-winter": {
+   "byType": {
+    "K-963": {
+     "say": "»Om vinteren er det koldt. Nogle dyr sover, nogle rejser, og nogle er ude hele vinteren. Hvad gør dyret her?«",
+     "first": "Leg de tre måder: rul jer sammen, flyv langt væk, og stamp i sneen efter mad. Du siger »sove«, »rejse« eller »ude«, og børnene viser det. Læs så fra siden til den voksne, og sæt navn på dyrene i rækken.",
+     "stuck": "Snak om, hvad dyret spiser. Kan det finde sin mad, når jorden er frossen?"
+    }
+   }
+  },
+  "K:germs-spread-vaccines-help": {
+   "byType": {
+    "K-901": {
+     "say": "»En forkølelse kan flytte fra den ene til den anden. Hvordan passer vi på hinanden? Lyt, og se på billederne.«",
+     "first": "Øv et nys sammen: ind i albuen, alle på én gang. Vask så hænder i luften, også mellem fingrene og på tommelen. Se derefter på det første billede på arket. Ingen skal fortælle, om de selv er syge.",
+     "stuck": "Vask hænder i luften sammen, og sig højt, hvad I gør. Hvad gør man, før der er sæbe på?"
+    }
+   }
+  },
+  "K:tooth-brushing": {
+   "byType": {
+    "K-968": {
+     "say": "»Tandbørsten er på arbejde. Se på billederne, og hør, hvad vi skal.«",
+     "first": "Børst tænder i luften: ude, inde og dér, hvor man tygger. Tæl til ti hvert sted. Kom så med noget pjat: »Nu børster jeg næsen!« Børnene retter dig. Sæt så ord på alle billederne på arket.",
+     "stuck": "Barnet børster i luften og siger, hvad det gør, og hvad det har brug for. Hvilket billede viser det?"
+    }
+   }
+  },
+  "K:hygiene-habits": {
+   "byType": {
+    "K-380": {
+     "say": "»Hvert barn mangler én ting for at blive ren eller klar. Hvad er det? Tegn en streg derhen.«",
+     "first": "Leg det uden ord: Red håret, tør hænderne, puds næsen. Børnene siger, hvad du skulle have haft i hånden. Så er der to børn, der viser noget. Tag derefter det første barn på arket sammen.",
+     "stuck": "Spørg: »Hvad er barnet i gang med? Hvad mangler det i hånden?«"
+    }
+   }
+  },
+  "K:day-night": {
+   "byType": {
+    "K-208": {
+     "say": "»Ser man det mest om dagen eller mest om natten? Tegn en streg til den rigtige gruppe.«",
+     "first": "Klassen er et helt døgn: Siger du »dag«, rejser alle sig og strækker sig; siger du »nat«, lægger de kinden på hænderne. Sig så ting: »stjerner«, »en skolegård fuld af børn«. Tag bagefter arket, og sæt ord på billederne.",
+     "stuck": "Spørg: »Er det lyst eller mørkt udenfor på billedet? Hvem er vågen?«"
+    }
+   }
+  },
+  "K:light-helps-us-see": {
+   "byType": {
+    "K-898": {
+     "say": "»Nogle ting lyser af sig selv, og andre kan vi kun se, når der er lys på dem. Se på billederne, og tænk dig om: Hvor kommer lyset fra?«",
+     "first": "Sluk lyset i klassen, hvis alle er med på det, men lad det være så lyst, at I kan se hinanden. »Hvad kan I stadig se? Hvad blev svært at se?« Tænd igen. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Hvis der var helt mørkt i rummet, hvad kunne man så stadig se?« En refleks skinner kun, når der falder lys på den."
+    }
+   }
+  },
+  "K:sky-objects": {
+   "byType": {
+    "K-097": {
+     "say": "»Vi kigger op på himlen. Jeg læser en gåde. Vent med at sige noget, til gåden er slut, og find så billedet.«",
+     "first": "Sæt navn på billederne sammen. Børnene er himlen: Nogle blinker med fingrene, én går langsomt rundt som en stor lampe. »Er det dag eller nat?« Læs så gåderne fra siden til den voksne.",
+     "stuck": "Læs gåden i to bidder. Efter hver bid lægger barnet en hånd over det billede, det ikke kan være."
+    }
+   }
+  },
+  "K:flashlight-shadows": {
+   "byType": {
+    "K-967": {
+     "say": "»En skygge kommer, når noget står i vejen for lyset. Se på lampen, og se så på skyggen.«",
+     "first": "Hold hånden ind foran en lommelygte eller over bordet under lampen. »Hvor er skyggen? Hvad gør den, når hånden kommer tættere på lyset?« Er der ingen lampe, så tegn lampe, ting og skygge på tavlen. Læs så fra siden til den voksne.",
+     "stuck": "Sæt en finger på lampen, og kør lige ud forbi tingen. Dér, hvor fingeren lander, er lyset spærret."
+    }
+   }
+  },
+  "P:be-seen": {
+   "byType": {
+    "K-997": {
+     "say": "»Det er mørkt. Hvem eller hvad er let at få øje på? Se godt efter på billederne.«",
+     "first": "Leg bil og refleks: Du er bilen og peger med armen som en lygte. Det barn, lyset rammer, spreder armene og »lyser«. Peg den anden vej, og så er det slukket. Læs derefter den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Hvor kommer lyset fra? Rammer det noget, der kan sende det tilbage?«"
+    }
+   }
+  },
+  "K:weather-temperature": {
+   "byType": {
+    "K-211": {
+     "say": "»Er det varmt eller koldt? Mærk efter i tankerne, og tegn en streg til den rigtige gruppe.«",
+     "first": "Sig en ting, og børnene viser det: Er den varm, vifter de med hånden. Er den kold, gnider de armene. Prøv »kakao«, »en istap« og »en brødrister«. Sæt så ord på det første billede på arket.",
+     "stuck": "Spørg: »Ville du tage vanter på eller puste, før du rørte ved det?«"
+    }
+   }
+  },
+  "K:weather-ready": {
+   "byType": {
+    "K-690": {
+     "say": "»Se først ud på vejret i det lille billede. Hvad er godt at have på, og hvad skal blive på knagen?«",
+     "first": "Kig ud ad vinduet sammen. »Hvis vi gik ud nu, hvad ville så være rart at have på?« Klæd jer på i luften i den rigtige rækkefølge, og læs så første række fra siden til den voksne.",
+     "stuck": "Barnet lader, som om det står i vejret på billedet. Hvor bliver det først vådt, koldt eller varmt?"
+    }
+   }
+  },
+  "K:wind-watch": {
+   "byType": {
+    "K-688": {
+     "say": "»Vi kan ikke se vinden, men vi kan se, hvad den gør. Hvor meget blæser det på billedet?«",
+     "first": "Børnene er flag på en stang. Hvisk »vindstille«, og armen hænger. Sig »let vind«, og den vifter. Sig »det blæser«, og den står ud til siden. Skift hurtigt. Se så på det første billede, og læs fra siden til den voksne.",
+     "stuck": "Lad barnet stille armen, så den ligner billedet. Hvad hed det vejr i legen?"
+    }
+   }
+  },
+  "K:scientist-tools": {
+   "byType": {
+    "K-896": {
+     "say": "»En forsker spørger først og vælger så sit redskab. Hør spørgsmålet. Hvad skal hun bruge?«",
+     "first": "Vis redskaberne med hænderne: kig gennem et rør af fingre, læg noget på en vægt, mål et bord med to hænder, hæld vand i et bæger. Børnene gætter. Læs så forskerens første spørgsmål fra siden til den voksne.",
+     "stuck": "Spørg: »Vil forskeren vide, hvor langt, hvor tungt, hvor meget eller hvordan det ser ud?«"
+    }
+   }
+  },
+  "K:push-pull": {
+   "byType": {
+    "K-694": {
+     "say": "»Skubber de, eller trækker de? Se på kroppen og på hænderne på billedet.«",
+     "first": "Gå sammen to og to, og sæt håndfladerne mod hinanden: Skub helt let. Hold så fast i hinandens hænder, og træk lige så let. Den, der hellere vil, skubber og trækker i en stol. Se på det første billede bagefter: »Hvad gør de?«",
+     "stuck": "Barnet stiller sig, som personen på billedet står. Kommer tingen tættere på, eller flytter den sig væk?"
+    }
+   }
+  },
+  "K:magnets-push-and-pull": {
+   "byType": {
+    "K-897": {
+     "say": "»En magnet er kræsen. Noget sidder fast, og noget gør ikke. Hvad tror du om det her?«",
+     "first": "Er der en magnet på tavlen, så prøv den på tre ting i klassen, og lad børnene gætte først. Ellers er et barn magneten: Du siger »træ« eller »jern«, og børnene holder afstand eller klæber sig til med en finger. Se så på arket.",
+     "stuck": "Spørg: »Hvad er tingen lavet af? Er det træ, plast, papir, stof eller jern?«"
+    }
+   }
+  },
+  "K:recycling": {
+   "byType": {
+    "K-357": {
+     "say": "»Alt det her skal smides ud. Hvilken spand skal det i? Tegn en streg derhen.«",
+     "first": "Læg en hånd på papirkurven, og spørg: »Hvad må komme herned?« Sæt navn på spandene på arket, og vis en bevægelse for hver: papir krøller, plast knitrer, mad gumler. Tag den første ting sammen.",
+     "stuck": "Spørg: »Hvad er den lavet af?« Bank let på bordet, og sig materialet højt. Find så spanden."
+    },
+    "K-366": {
+     "say": "»Tingen er tom eller gået i stykker, og nu skal den ud. Hvilken spand vælger du?«",
+     "first": "Tag en ting op af papirkurven, for eksempel et krøllet stykke papir. »Er den i den rigtige spand?« Se på spandene på arket, og sig sammen, hvad der må komme i hver. Så tager I den første ting.",
+     "stuck": "Giv barnet to spande at vælge imellem i stedet for dem alle. Passer det, tingen er lavet af?"
+    },
+    "K-141": {
+     "say": "»Nogle flasker og dåser kan afleveres, og så får man penge tilbage. Man skal lede efter mærket. Se godt efter.«",
+     "first": "Tegn et pantmærke på tavlen: ordet PANT og et bogstav. Leg automat: Et barn er automaten og siger »bip«, når der er et mærke, og »nej tak«, når der ikke er. Læs så den første række fra siden til den voksne.",
+     "stuck": "Kør fingeren hen over tingen på billedet, til den finder mærket. Er der intet mærke, er der heller ingen pant."
+    }
+   }
+  },
+  "K:repair-not-throw-away": {
+   "byType": {
+    "K-976": {
+     "say": "»Noget er gået i stykker, men det kan blive helt igen. Se godt på billederne: Hvor er det gået i stykker?«",
+     "first": "Fortæl om en bamse, der har tabt et øje. »Hvad gør vi?« Børnene finder på, og de skøre forslag er også gode. Vis så med hænderne, at du syr, limer og skruer, og lad dem gætte. Tag den første række på arket.",
+     "stuck": "Sæt en finger på det sted, der er gået i stykker. Spørg: »Hvordan ser den ud, når det er lavet? Hvad skal der til?«"
+    }
+   }
+  },
+  "K:electricity-detectives": {
+   "byType": {
+    "K-975": {
+     "say": "»Vi er detektiver og leder efter strøm. Skal tingen her bruge strøm, eller klarer den sig uden?«",
+     "first": "Bliv på pladserne, og se rundt i klassen: »Hvor kan I få øje på noget med ledning? Hvad kører på batteri?« Man peger kun og rører ikke. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Kan den virke midt på en mark, hvor der ingen stik er?«"
+    }
+   }
+  },
+  "K:good-for-tomorrow": {
+   "byType": {
+    "K-778": {
+     "say": "»Små ting i hverdagen hjælper naturen. Hvad er godt for naturen? Se på billederne, og lyt.«",
+     "first": "Leg det: Luk en vandhane, sluk lyset, gem et stykke papir, der kan tegnes på. Børnene siger, hvad du gør, og viser tommel op eller ned. Lav også én ting forkert. Læs så fra siden til den voksne.",
+     "stuck": "Spørg: »Blev der brugt mere, end vi havde brug for? Kan tingen bruges en gang til?«"
+    }
+   }
+  },
+  "P:peel-to-soil": {
+   "byType": {
+    "K-151": {
+     "say": "»En skræl kan blive til jord, når den får lov at ligge. Hvad sker der først, og hvordan ser det ud efter fire uger?«",
+     "first": "Børnene er en skræl: Først er de store og stive, så bliver de bløde, så mindre og mindre, og til sidst ligger de helt fladt. »Hvem hjalp til nede i jorden?« Sæt ord på det første billede, og læs fra siden til den voksne.",
+     "stuck": "Er der et glas på arket, så se, hvor meget der er tilbage i det. Der, hvor der er mest, er det første. Er der enkelte ting, så spørg: »Er den vokset i jorden eller på et træ?«"
+    }
+   }
+  },
+  "P:birds-that-leave": {
+   "byType": {
+    "K-158": {
+     "say": "»Nogle fugle bliver her, når det er vinter. Andre flyver langt væk og kommer igen om foråret. Hvad gør fuglen her?«",
+     "first": "Vip med vingerne. Siger du »rejser«, flyver alle ud over havet på stedet. Siger du »bliver«, hopper de hen til et foderbræt og pikker. Sæt navn på fuglene på arket, og læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Hvad spiser den? Kan den finde det, når der er is og sne?«"
+    }
+   }
+  },
+  "K:kita-garden": {
+   "byType": {
+    "K-972": {
+     "say": "»Vi laver et højbed på papiret. Hvad skal vi gøre først, og hvad kommer bagefter?«",
+     "first": "Plant et frø i luften: prik hul, læg frøet i, dæk til, vand. Børnene gør det efter. Gør det så i en skør rækkefølge, og lad dem stoppe dig. Sæt ord på billederne på arket, før nogen skriver.",
+     "stuck": "Barnet laver bevægelserne igen og siger dem højt. Hvor er det første billede?"
+    }
+   }
+  },
+  "K:garden-minibeasts": {
+   "byType": {
+    "K-973": {
+     "say": "»Smådyr er små, så vi må kigge nøje. Har dyret ben? Hvor mange?«",
+     "first": "Kryb som en snegl, og løb på stedet som en myre. »Hvem af dem har ben?« Tæl langsomt til seks på fingrene: Så mange ben har alle insekter. Se på det første dyr på arket, og tæl sammen med blyanten som pegepind.",
+     "stuck": "Sæt en lille prik ved hvert ben, når det er talt. Tæl den ene side først og så den anden."
+    }
+   }
+  },
+  "P:caterpillar-to-butterfly": {
+   "byType": {
+    "K-996": {
+     "say": "»En sommerfugl har ikke altid været en sommerfugl. Hvad var den før? Se, hvad der kommer først.«",
+     "first": "Leg det hele: lig rullet sammen som et æg, kryb og spis som en larve, hæng stille, og fold så vingerne ud. Leg det baglæns til sidst. Sæt ord på billederne på arket, før I skriver eller tegner.",
+     "stuck": "Leg det trin, der er på billedet. »Hvad var du lige før?« Så finder barnet billedet foran."
+    }
+   }
+  },
+  "K:caring-for-animals": {
+   "byType": {
+    "K-971": {
+     "say": "»Har dyret det godt? Hvad har det brug for? Se på billedet, og hør, hvad jeg læser.«",
+     "first": "Lad en blød ting være en kanin. Send den stille rundt, og vis, hvordan man holder den, så den er tryg. »Hvad gør vi, hvis den gerne vil ned?« Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Hvis du var så lille som dyret, ville du så synes, det var rart?«"
+    }
+   }
+  },
+  "K:observe-rocks": {
+   "byType": {
+    "K-829": {
+     "say": "»Alle sten er forskellige. Hør mine spor, og find den sten, der passer. Vent, til jeg har sagt det hele.«",
+     "first": "Beskriv en ting i klassen uden at sige navnet: »Den er flad. Den er grå. Den har kanter.« Børnene gætter. Se så på stenene på arket: »Hvordan er de forskellige?« Læs det første spor fra siden til den voksne.",
+     "stuck": "Tag ét ord ad gangen fra sporet, og læg en finger på de sten, det passer på."
+    }
+   }
+  },
+  "P:bonfire-distance": {
+   "byType": {
+    "K-146": {
+     "say": "»Et bål er flot, og det er meget varmt. Vi bliver uden for rebet sammen med en voksen. Se, hvor rebet er.«",
+     "first": "Læg et sjippetov eller en streg af puder i en ring på gulvet. Alle finder en god plads udenfor og varmer hænderne ved et bål, der ikke er der. Syng en sommersang. Se så på rebet på arket.",
+     "stuck": "Kør med fingeren langs rebet. »Er det her inden for eller uden for?«"
+    }
+   }
+  },
+  "K:class-rules": {
+   "byType": {
+    "K-712": {
+     "say": "»Reglerne hjælper os alle sammen. Hvad gør børnene på billedet? Passer det til vores regler?«",
+     "first": "Bed børnene om at lære dig en af klassens regler. Vis den så forkert, for eksempel ved at tale i munden på nogen, og lad dem rette dig. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Hvem på billedet har det godt lige nu? Hvem kunne blive ked af det?«"
+    }
+   }
+  },
+  "K:places-on-the-school-map": {
+   "byType": {
+    "K-812": {
+     "say": "»Skolen har mange rum. Hvad laver man dér? Hør efter, og find det rigtige sted.«",
+     "first": "Vis uden ord, hvad man gør i et rum: læser, hopper, hænger jakken op. Børnene gætter rummet og peger i den retning, det ligger. Sæt navn på rummene på arket, og læs så fra siden til den voksne.",
+     "stuck": "Spørg: »Hvad ville du tage med derhen?« Så er det lettere at finde rummet."
+    }
+   }
+  },
+  "K:school-helpers": {
+   "byType": {
+    "K-725": {
+     "say": "»På skolen er der mange voksne, der hjælper. Hvem gør hvad? Lyt, og se på billederne.«",
+     "first": "Lad børnene fortælle dig, hvem man går til, når en stol er gået i stykker, og hvem der ved, hvor bøgerne står. Du er ny og ved det ikke. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spil den voksne på arket sammen. Hvad laver man hele dagen, og hvad må man have i hånden til det?"
+    }
+   }
+  },
+  "K:making-a-new-friend": {
+   "byType": {
+    "K-807": {
+     "say": "»Et barn vil gerne være med i legen. Hvordan kommer børnene til at lege sammen? Se på alle billederne, før du tager blyanten.«",
+     "first": "Spil det med to bamser og en tredje, der kommer til. »Hvad kan den sige?« Prøv børnenes forslag ét for ét. Slut med, at alle tre leger. Sæt så ord på billederne på arket sammen.",
+     "stuck": "Find det billede, hvor det går godt, og alle er med. Hvad skete der lige før? Hvad blev der sagt?"
+    }
+   }
+  },
+  "K:kind-words": {
+   "byType": {
+    "K-709": {
+     "say": "»Ord kan være bløde som dun og skarpe som torne. Se på billedet, eller hør, hvad der bliver sagt. Er det venligt?«",
+     "first": "Sig det samme på to måder: »Flyt dig!« og »Må jeg komme forbi?« Børnene viser forskellen med hænderne: knyttet eller åben. Lad dem finde et venligt ord mere. Læs så den første række fra siden til den voksne.",
+     "stuck": "Sig sætningen til en bamse sammen. Kunne man sige det, så bamsen fik lyst til at blive?"
+    }
+   }
+  },
+  "K:put-materials-back": {
+   "byType": {
+    "K-871": {
+     "say": "»Når tingene er på plads, kan den næste finde dem. Hvor hører tingen hjemme?«",
+     "first": "Tag fem ting frem, og stil dem forkert: en bog på gulvet, en tusch uden hætte. Børnene siger, hvor de skal hen, og viser det. Tag tid til at sige tak. Se så på det første billede på arket.",
+     "stuck": "Spørg: »Hvad bruger man tingen til? Hvor ville du lede efter den i vores klasse?«"
+    }
+   }
+  },
+  "K:school-day-and-sfo": {
+   "byType": {
+    "K-559": {
+     "say": "»Noget gør man i skoletiden, og noget gør man i SFO, når skoledagen er slut. Hør efter: Hvor er vi nu?«",
+     "first": "Bed børnene om at fortælle dig, hvad der sker om formiddagen her i klassen. Leg klokke: Siger den ding én gang, er det skole; to gange, så er det SFO. Nogle børn går i SFO og andre ikke, og det er lige godt. Læs så første række fra siden til den voksne.",
+     "stuck": "Spørg: »Er der en, der underviser, eller vælger man selv, hvad man vil?«"
+    }
+   }
+  },
+  "K:me-and-a-friend": {
+   "byType": {
+    "K-750": {
+     "say": "»Hvad kan du bedst lide af det, der er på arket? Alle vælger selv, og alle svar er rigtige.«",
+     "first": "Sig to ting, og lad børnene gå hen til den ene eller den anden side: sol eller regn, tromme eller fløjte. Der er aldrig én side, der vinder. Du vælger også. Sæt så ord på billederne i den første række.",
+     "stuck": "Dæk rækken til, så der kun er to billeder. »Den her eller den her?« Barnet må gerne vente med at vælge."
+    },
+    "K-887": {
+     "say": "»Vi er ens på nogle måder og forskellige på andre. Begge dele er godt. Når vi er færdige, ser vi efter: Hvad er ens, og hvad er forskelligt?«",
+     "first": "Hold to blyanter op. »Hvad er ens? Hvad er forskelligt?« Lad så børnene finde to stole, to bøger eller to sko, der er næsten ens. Hold jer til ting og ikke til kroppen. Tag den første række på arket bagefter.",
+     "stuck": "Tag én række ad gangen, og dæk resten til. Skal man selv vælge, er alle svar rigtige, også et andet end vennens."
+    }
+   }
+  },
+  "K:greet-ask-and-tell": {
+   "byType": {
+    "K-922": {
+     "say": "»Hvad kan man sige, når man møder nogen? Hør alle svarene, før du vælger et.«",
+     "first": "Gå rundt mellem hinanden. Når du klapper, stopper alle, hilser på den nærmeste og siger deres navn. Man må give hånd, vinke eller nikke. Læs så den første række fra siden til den voksne.",
+     "stuck": "Læs svarene igen, og spil dem med en bamse. Hvilket får bamsen til at svare venligt?"
+    }
+   }
+  },
+  "K:safety-gear": {
+   "byType": {
+    "K-803": {
+     "say": "»Hjelm, sele og vest passer på os. Hvad skal bruges her? Se efter, om det er sikkert.«",
+     "first": "Tag usynligt udstyr på: Klik en hjelm, spænd en sele, tag en vest på. Børnene siger, hvad det er, og hvor I er på vej hen. Læs så den første række fra siden til den voksne, og snak om billedet.",
+     "stuck": "Spørg: »Hvor er barnet: på cykel, i bil eller på vandet? Hvad skal sidde fast på kroppen?«"
+    }
+   }
+  },
+  "K:safe-places-to-play": {
+   "byType": {
+    "K-804": {
+     "say": "»Er det et godt sted at lege? Se efter, hvor bilerne, vandet og de voksne er.«",
+     "first": "Tegn en legeplads og en vej på tavlen. Sæt en prik, og spørg: »Er det godt at lege her?« Børnene viser tommel op eller ned og siger hvorfor. Flyt prikken fire gange. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Kan en voksen se barnet? Er der langt til biler og vand?«"
+    }
+   }
+  },
+  "K:rights-of-every-child": {
+   "byType": {
+    "K-751": {
+     "say": "»Der er noget, alle børn har ret til, uanset hvor de bor. Og så er der ønsker. Hvad er det her?«",
+     "first": "Sig: »Jeg vil have en flyvende hest.« Er det en ret eller et ønske? Børnene ler, og så siger du: »Alle børn må lege.« Lad dem mærke forskellen på tre ting mere. Læs så den første række fra siden til den voksne.",
+     "stuck": "Spørg: »Har alle børn i verden brug for det, eller er det bare rart at have?«"
+    }
+   }
+  },
+  "K:wants-needs": {
+   "byType": {
+    "K-212": {
+     "say": "»Er det noget, kroppen har brug for, eller er det noget, man kan ønske sig? Tegn en streg.«",
+     "first": "Vi rejser til en øde ø. Sig en ting ad gangen: vand, en guitar, et telt, et puslespil. Børnene kravler sammen, hvis man skal have den for at klare sig, og hopper, hvis den bare er sjov. Tag så arket.",
+     "stuck": "Spørg: »Hvad ville der ske, hvis man ikke havde den en hel uge?«"
+    }
+   }
+  },
+  "K:children-conference": {
+   "byType": {
+    "K-966": {
+     "say": "»Der er stemt. Hver prik er én stemme. Hvad fik flest? Tæl alle prikkerne, før du svarer.«",
+     "first": "Stem om noget lille: Skal vi hoppe eller dreje rundt? Hvert barn lægger en klods i den ene eller den anden bunke. Tæl sammen, og gør det, der vandt. Så gør I også det andet, for det var en god idé. Tag arket bagefter.",
+     "stuck": "Sæt en streg over hver prik, når den er talt. Skriv tallet ud for rækken."
+    }
+   }
+  },
+  "P:our-flag": {
+   "byType": {
+    "K-156": {
+     "say": "»Alle lande har et flag. Vores er rødt med et hvidt kors. Se på farverne og mønstret på alle flagene, før du tager blyanten.«",
+     "first": "Tegn et flag i luften: først en firkant og så et kors. »Hvilke farver har Dannebrog? Hvor kan man se det hænge?« Sæt så ord på billederne på arket, og læs fra siden til den voksne.",
+     "stuck": "Hold fingeren på to flag ad gangen. »Er farverne ens? Er der et kors på dem begge?«"
+    }
+   }
+  },
+  "K:fastelavn": {
+   "byType": {
+    "K-178": {
+     "say": "»Vi er til fastelavn på papiret. Hvad sker der først, og hvad kommer bagefter? Se på alle billederne.«",
+     "first": "Stå i kø, og slå én gang hver på en tønde, der ikke er der. Alle siger »bum«. Til sidst regner det ned med usynlige mandariner. »Hvad gjorde vi først?« Sæt ord på billederne, før I skriver tal.",
+     "stuck": "Leg det igen langsomt, og stop efter hvert trin. Hvilket billede ligner det, vi gør nu?"
+    }
+   }
+  },
+  "K:human-life-cycle": {
+   "byType": {
+    "K-471": {
+     "say": "»Først er man helt lille, og til sidst er man gammel. Se på alle billederne: Hvem er yngst, og hvem er ældst?«",
+     "first": "Leg et langt liv på to minutter: ligge, kravle, gå, løbe, gå på arbejde, gå med stok. Du siger, hvad der kommer nu. Sæt så ord på personerne på arket, før nogen tager blyanten.",
+     "stuck": "Find først den yngste og den ældste. Så skal de andre bare ind imellem."
+    }
+   }
+  },
+  "K:neighborhood-map": {
+   "byType": {
+    "K-723": {
+     "say": "»Vi går en tur med fingeren. Følg vejen på arket, og hør, hvor vi skal hen.«",
+     "first": "Stil tre stole på række: et bibliotek, en bager og en skole. Et barn går fra den første og stopper, når du siger det. »Hvor er du nu? Hvad ligger imellem?« Sæt fingeren på vejen på arket, og læs fra siden til den voksne.",
+     "stuck": "Flyt fingeren ét sted ad gangen, og sig stederne højt. Det sted, man begynder på, tæller ikke med."
+    }
+   }
+  },
+  "K:pretend-bakery": {
+   "byType": {
+    "K-888": {
+     "say": "»Goddag, og velkommen hos bageren! Se og lyt godt: Hvad vil kunden have, og hvad koster det?«",
+     "first": "Et barn er bager bag et bord, og du er kunde: »Goddag. Jeg vil gerne have tre boller.« Klodser er boller. Barnet tæller højt, og I siger tak og farvel. Byt to gange. Tag så den første opgave på arket.",
+     "stuck": "Skal der findes mønter, så læg ti klodser for en tier, fem for en femmer, to for en toer og én for en enkrone. Tæl klodserne, og se på prisen."
+    }
+   }
+  },
+  "K:when-i-grow-up": {
+   "byType": {
+    "K-177": {
+     "say": "»Der er mange slags arbejde. Hvad kunne være sjovt at prøve? Vælg selv, og tegn dig selv på arbejde.«",
+     "first": "Alle går rundt. Du siger et job, for eksempel »buschauffør« eller »gartner«, og alle er på arbejde, til du klapper. Sæt så ord på billederne på arket. Ingen skal bestemme sig for altid.",
+     "stuck": "Spørg: »Vil du helst være ude eller inde? Lave noget med hænderne eller hjælpe nogen?«"
+    }
+   }
+  },
+  "K:keep-trying": {
+   "byType": {
+    "K-870": {
+     "say": "»Noget er svært, og barnet prøver en gang til. Hvad sker der først, og hvad sker der så? Skriv tallene.«",
+     "first": "Prøv at stille en blyant på højkant, og lad den vælte. »Hvad skal jeg gøre nu?« Tag imod alle råd, og prøv to af dem. Det er i orden, hvis det ikke lykkes i dag. Sæt så ord på billederne i den første række.",
+     "stuck": "Find først det sidste billede, hvor det lykkes. Hvad skete der lige før?"
+    }
+   }
+  },
+  "K:tally-marks": {
+   "byType": {
+    "K-025": {
+     "say": "»Man kan skrive et tal med streger. Tæl stregerne, og find det tal, der hører til.«",
+     "first": "Tegn streger på tavlen, mens børnene klapper: én for hvert klap. Den femte går på tværs, så er bundtet fuldt. Hvor mange er der nu? Tag så den første opgave på arket.",
+     "stuck": "Begynd ved et helt bundt, og sig »fem«. Tæl så videre på de løse streger."
     }
    }
   }

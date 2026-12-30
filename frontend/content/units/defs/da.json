@@ -2530,6 +2530,1342 @@
    "weeks": 4
   },
   {
+   "id": "dak-nat-mad",
+   "slug": "mad-fra-mark-og-hav-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Mad fra mark, have og hav",
+   "metaTitle": "Mad i 0. klasse: fra jord til bord | Undervisningsforløb",
+   "metaDescription": "Mad i børnehaveklassen: {L} lektioner over {W} uger om, hvor maden kommer fra, hvordan vi dækker bord, og hvordan vi passer på en ven med allergi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "K-202": 1
+     },
+     "noHard": [
+      "K-202"
+     ],
+     "prefer": [
+      "sorter-i-naturen-let-k202-6"
+     ],
+     "avoid": [
+      "sorter-i-naturen-let-k202-2",
+      "sorter-i-naturen-let-k202-3",
+      "sorter-i-naturen-let-k202-4"
+     ]
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-209"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:from-the-farm-not-the-factory",
+     "types": [
+      "K-094"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:fish-to-table",
+     "types": [
+      "K-312"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:food-allergies-keep-friends-safe",
+     "types": [
+      "K-802"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "dak-nat-efteraar",
+   "slug": "efteraar-i-skoven-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Efterår i skoven: blade, dyr og svampe",
+   "metaTitle": "Efterår i 0. klasse: skoven | Undervisningsforløb",
+   "metaDescription": "Skovtur med børnehaveklassen: {L} lektioner over {W} uger, hvor børnene samler og sorterer fund, følger et træ og ser, hvordan dyrene gør sig klar til vinter.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-322",
+      "K-341"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:right-of-public-access",
+     "types": [
+      "K-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:mushroom-show-an-adult",
+     "types": [
+      "K-145"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "dak-nat-krop",
+   "slug": "kroppen-og-sundhed-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Kroppen, sanserne og det sunde valg",
+   "metaTitle": "Kroppen i 0. klasse: sanser og sundhed | Forløb",
+   "metaDescription": "Krop og sundhed i børnehaveklassen: {L} lektioner over {W} uger om kroppens dele, sanser, rene hænder, tænder, søvn og bevægelse, som børnene selv vælger.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-354",
+      "K-363",
+      "K-344"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-382",
+      "K-380"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sleep-and-move-week",
+     "types": [
+      "K-172"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:choose-how-i-move",
+     "types": [
+      "K-605"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "dak-nat-lys",
+   "slug": "lys-og-moerke-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Lys, skygge og mørke",
+   "metaTitle": "Lys og mørke i 0. klasse | Undervisningsforløb med forsøg",
+   "metaDescription": "Lys og mørke i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene leger med skygger, prøver reflekser og ser på dagen, natten, månen og stjernerne.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sky-objects",
+     "types": [
+      "K-097"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:be-seen",
+     "types": [
+      "K-997"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "dak-nat-vejr",
+   "slug": "vejret-og-vinter-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Vejret og den danske vinter",
+   "metaTitle": "Vejret i 0. klasse: vind og regn | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om vejret i børnehaveklassen: {L} lektioner over {W} uger med vejrdagbog, tøj til vejret, vindmåling, regnmåler og is, der smelter.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-356",
+      "K-364"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:weather-temperature",
+     "id": "K:weather-temperature#koldt-varmt-eller-meget-varmt",
+     "types": [
+      "K-211",
+      "K-365"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:weather-ready",
+     "types": [
+      "K-690"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#sommertoej-og-vintertoej",
+     "types": [
+      "K-207"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:wind-watch",
+     "types": [
+      "K-688"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:rain-gauge",
+     "types": [
+      "K-689"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "dak-nat-forsker",
+   "slug": "smaa-forskere-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Små forskere: skubbe, trække og bygge",
+   "metaTitle": "Små forskere i 0. klasse: forsøg | Undervisningsforløb",
+   "metaDescription": "Forsøg i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene gætter først og prøver bagefter: skubbe og trække, ramper, magneter, både og vandtæt tøj.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:scientist-tools",
+     "types": [
+      "K-896"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:slippery-or-rough",
+     "types": [
+      "K-099"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:ramp-to-target",
+     "types": [
+      "K-697"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:keeps-water-out",
+     "types": [
+      "K-055"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "dak-nat-affald",
+   "slug": "affald-og-genbrug-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Affald, genbrug og strøm",
+   "metaTitle": "Affaldssortering i 0. klasse: genbrug | Undervisningsforløb",
+   "metaDescription": "Affald og genbrug i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene sorterer affald, afleverer pant, reparerer ting og ser en skræl blive til jord.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357",
+      "K-366"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:recycling",
+     "id": "K:recycling#pant-eller-ej",
+     "types": [
+      "K-141"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:peel-to-soil",
+     "types": [
+      "K-151"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "dak-nat-foraar",
+   "slug": "foraar-spirer-og-smaadyr-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Forår: spirer, smådyr og fugle",
+   "metaTitle": "Forår i 0. klasse: spirer og smådyr | Undervisningsforløb",
+   "metaDescription": "Forår i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene sår og passer planter, holder øje med fuglene og leder efter bænkebidere, regnorme og snegle.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "P:birds-that-leave",
+     "types": [
+      "K-158"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:forest-bingo",
+     "types": [
+      "K-998"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "P:caterpillar-to-butterfly",
+     "types": [
+      "K-996"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "dak-nat-sommer",
+   "slug": "strand-og-sommer-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Sommer: strand, gård og bål",
+   "metaTitle": "Sommer i 0. klasse: strand og bål | Undervisningsforløb",
+   "metaDescription": "Sommer i børnehaveklassen: {L} lektioner over {W} uger om sikkerhed ved vandet, sten fra stranden, solens varme, dyreunger på gården og Sankt Hans-bålet.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "P:safe-at-the-water",
+     "types": [
+      "K-159"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:observe-rocks",
+     "types": [
+      "K-829"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sun-warms",
+     "types": [
+      "K-703"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:bonfire-distance",
+     "types": [
+      "K-146"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "dak-sam-klassen",
+   "slug": "vi-er-en-klasse-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Vi er en klasse",
+   "metaTitle": "Skolestart i 0. klasse: Vi er en klasse | Forløb",
+   "metaDescription": "Skolestart i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene lærer hinanden og skolen at kende, laver klassens regler og øver venlige ord.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-750",
+      "K-887"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:class-rules",
+     "types": [
+      "K-712"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-812"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:school-helpers",
+     "types": [
+      "K-725"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:school-day-and-sfo",
+     "types": [
+      "K-559"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:put-materials-back",
+     "types": [
+      "K-871"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "dak-sam-trafik",
+   "slug": "trafik-og-hjaelp-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Sikkert på vej, og hjælp når det gælder",
+   "metaTitle": "Trafik i 0. klasse: skolevejen og 112 | Undervisningsforløb",
+   "metaDescription": "Færdselslære i børnehaveklassen: {L} lektioner over {W} uger om lyskryds, skolevej, hjelm og sikre legesteder, og om hvad man gør, når nogen slår sig.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-369",
+      "K-373"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:road-safety",
+     "id": "K:road-safety#stop-ved-kantstenen-hvor-gaar-vi",
+     "types": [
+      "K-374",
+      "G1-767"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:when-someone-gets-hurt",
+     "types": [
+      "K-200"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "dak-sam-rettigheder",
+   "slug": "boerns-rettigheder-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Børns rettigheder og et godt fællesskab",
+   "metaTitle": "Børns rettigheder i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Børns rettigheder i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene lærer deres rettigheder at kende, stemmer sammen og ser, at alle er lige meget værd.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:wants-needs",
+     "types": [
+      "K-212"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751",
+      "K-142"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:different-and-equally-good",
+     "types": [
+      "K-179"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:things-for-everyone",
+     "types": [
+      "K-103"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "dak-sam-fester",
+   "slug": "fester-og-store-spoergsmaal-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Fester og store spørgsmål",
+   "metaTitle": "Fester i 0. klasse: jul og fastelavn | Undervisningsforløb",
+   "metaDescription": "Fester og undren i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene fortæller om fester hjemme, tænker over store spørgsmål og slår katten af tønden.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:many-answers-to-big-questions",
+     "types": [
+      "K-790"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "types": [
+      "K-791"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "P:our-flag",
+     "types": [
+      "K-156"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:fastelavn",
+     "types": [
+      "K-178"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "dak-sam-foelelser",
+   "slug": "foelelser-og-venskab-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Følelser og venskab",
+   "metaTitle": "Følelser i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om følelser i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene sætter ord på følelser, løser konflikter, siger stop og henter hjælp.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-319",
+      "K-331",
+      "K-333"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:feelings",
+     "id": "K:feelings#hvilket-ansigt-viser-foelelsen",
+     "types": [
+      "K-334",
+      "K-332"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:solve-a-toy-problem",
+     "types": [
+      "K-873"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:by-accident-or-on-purpose",
+     "types": [
+      "K-301"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "dak-sam-familie",
+   "slug": "min-familie-foer-og-nu-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Min familie, før og nu",
+   "metaTitle": "Min familie i 0. klasse: før og nu | Undervisningsforløb",
+   "metaDescription": "Familien i børnehaveklassen: {L} lektioner over {W} uger om, hvem der hører til, hvordan vi gør hjemme hos os, og hvordan her var, da bedsteforældrene var små.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:family",
+     "types": [
+      "K-370",
+      "K-375"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:baby-in-the-belly",
+     "types": [
+      "K-216"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:human-life-cycle",
+     "types": [
+      "K-471"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:our-place-long-ago",
+     "types": [
+      "K-105"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "dak-sam-byen",
+   "slug": "byen-og-jobs-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Byen, jobs og butikken",
+   "metaTitle": "Jobs i 0. klasse: byen omkring os | Undervisningsforløb",
+   "metaDescription": "Uddannelse og job i børnehaveklassen: {L} lektioner over {W} uger om, hvem der arbejder i byen, kort over kvarteret, transport, en bagerleg og drømmejobbet.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:community-helpers",
+     "id": "K:community-helpers#arbejde-hvor-vi-bor",
+     "types": [
+      "G2-687"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "K-377"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:town-and-country",
+     "types": [
+      "K-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:transport-flying",
+     "types": [
+      "K-210",
+      "K-206"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:pretend-bakery",
+     "types": [
+      "K-888"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:when-i-grow-up",
+     "types": [
+      "K-177"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "dak-sam-snart",
+   "slug": "snart-i-1-klasse-boernehaveklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Snart i 1. klasse",
+   "metaTitle": "Snart i 1. klasse: afslutning i 0. klasse | Forløb",
+   "metaDescription": "Afslutning i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene viser, hvad de kan, prøver en gang til, glæder sig til 1. klasse og siger tak for året.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:keep-trying",
+     "types": [
+      "K-870"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:looking-forward-to-school",
+     "types": [
+      "K-589"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:goodbye-kindergarten",
+     "types": [
+      "K-590"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
    "id": "da1-dan-bogstaver-1",
    "slug": "bogstaver-og-lyde-1-klasse-s-o-l-i-m-r-e-a",
    "status": "live",
@@ -11328,6 +12664,45 @@
     "dak-mat-maal",
     "dak-mat-dag-uge-data",
     "dak-mat-spil-butik"
+   ]
+  },
+  {
+   "id": "plan-k-science",
+   "slug": "aarsplan-natur-krop-boernehaveklassen",
+   "grade": "K",
+   "subject": "science",
+   "title": "Natur, krop og sundhed i børnehaveklassen: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for natur og krop i 0. klasse, uge for uge",
+   "metaDescription": "Årsplan for natur i børnehaveklassen: {units} forløb fra efterårets skov til Sankt Hans, om krop, mad, vejr, lys og små forsøg, for {weeks} skoleuger.",
+   "units": [
+    "dak-nat-mad",
+    "dak-nat-efteraar",
+    "dak-nat-krop",
+    "dak-nat-lys",
+    "dak-nat-vejr",
+    "dak-nat-forsker",
+    "dak-nat-affald",
+    "dak-nat-foraar",
+    "dak-nat-sommer"
+   ]
+  },
+  {
+   "id": "plan-k-social",
+   "slug": "aarsplan-faellesskab-hverdag-boernehaveklassen",
+   "grade": "K",
+   "subject": "social",
+   "title": "Fællesskab og hverdag i børnehaveklassen: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for fællesskab i 0. klasse, uge for uge",
+   "metaDescription": "Årsplan for fællesskab i børnehaveklassen: {units} forløb om klassen, trafik, rettigheder, fester, følelser, familie og job i byen, for {weeks} skoleuger.",
+   "units": [
+    "dak-sam-klassen",
+    "dak-sam-trafik",
+    "dak-sam-rettigheder",
+    "dak-sam-fester",
+    "dak-sam-foelelser",
+    "dak-sam-familie",
+    "dak-sam-byen",
+    "dak-sam-snart"
    ]
   },
   {

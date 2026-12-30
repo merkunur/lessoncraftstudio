@@ -930,6 +930,493 @@
     ]
    ]
   },
+  "dak-nat-mad": {
+   "of": "b2ea87d5608d1d0d",
+   "A": [
+    [
+     "e94916e9347ad90c",
+     "2183d76d5ca8e2b2"
+    ],
+    [
+     "1268c7eefdfc1a4a",
+     "bc1cfa31be8a1b23"
+    ],
+    [
+     "480cda5ab3aa39af",
+     "523bbbfcd80d16ee"
+    ]
+   ],
+   "B": [
+    [
+     "ec36f63285283307",
+     "5a56b26bb7738add"
+    ],
+    [
+     "7f003e7efa9abfff",
+     "e55d6c9a2899155b"
+    ],
+    [
+     "08b526ccf70bad00",
+     "883c052c618a54d5"
+    ]
+   ]
+  },
+  "dak-nat-efteraar": {
+   "of": "1ea5e5d147aeb80b",
+   "A": [
+    [
+     "a485a4d9a488e901",
+     "abc7e0663a89c80d"
+    ],
+    [
+     "d5220d154b8675a7",
+     "29cada23f6b401b2"
+    ],
+    [
+     "ae0544d4a9e5d581",
+     "5d4e298af74382e0"
+    ]
+   ],
+   "B": [
+    [
+     "65cece5ce18adbda",
+     "ca775f179f9ba45a"
+    ],
+    [
+     "8356167ead412328",
+     "097e359a485245ae"
+    ],
+    [
+     "25e05bd2bc647d0d",
+     "51e82e343ea2f2c1"
+    ]
+   ]
+  },
+  "dak-nat-krop": {
+   "of": "a0293f5b716e9692",
+   "A": [
+    [
+     "019ea94d92b12d27",
+     "096256efa0c595c9"
+    ],
+    [
+     "08b79d4bbc57721c",
+     "27a2166c127c8de4"
+    ],
+    [
+     "d9f05691c1731daa",
+     "f8cb06d1f272d57b"
+    ]
+   ],
+   "B": [
+    [
+     "a72b8be82af41b57",
+     "57ad1bd4822fd3dd"
+    ],
+    [
+     "f3d287b46b0e23d6",
+     "cee491b1a48318ee"
+    ],
+    [
+     "2dca09992a6b2ee9",
+     "3640bc118d0bb86c"
+    ]
+   ]
+  },
+  "dak-nat-lys": {
+   "of": "f0a99e1cadea17e9",
+   "A": [
+    [
+     "8b08f306d7e6303f",
+     "2c4a6d816ca1b284"
+    ],
+    [
+     "de60c7fc48f1a82b",
+     "9f6c9074984ff03c"
+    ],
+    [
+     "72895340f7317efb",
+     "20e3002a20b0cb77"
+    ]
+   ],
+   "B": [
+    [
+     "cbf75002bfc45b0a",
+     "13699de09b38f29f"
+    ],
+    [
+     "ea29861af35f670c",
+     "ac1c0839e32de48b"
+    ],
+    [
+     "8fec1be1cdc1fe1e",
+     "03b5e4de3d684762"
+    ]
+   ]
+  },
+  "dak-nat-vejr": {
+   "of": "7164a1481825bc95",
+   "A": [
+    [
+     "4b12974658227ac3",
+     "151d274fb66493d6"
+    ],
+    [
+     "7235a62849a1cfba",
+     "80bae0a9aa503d0f"
+    ],
+    [
+     "058781cd79691479",
+     "8767cc2cb983f71d"
+    ]
+   ],
+   "B": [
+    [
+     "c4a1bf5bfb4bb22e",
+     "a1ec2b962e03a93d"
+    ],
+    [
+     "5bc3a98bbc806c09",
+     "9cdef3ac46f63fd3"
+    ],
+    [
+     "71021d7f1e49f445",
+     "4e483bb93143b91e"
+    ]
+   ]
+  },
+  "dak-nat-forsker": {
+   "of": "88f6575adebf5bba",
+   "A": [
+    [
+     "02dd6ba54480511b",
+     "06c319a8315588e7"
+    ],
+    [
+     "6a1532ae9ebd9880",
+     "8b9e4bb6628d6c7a"
+    ],
+    [
+     "0fd8bf74b831c76f",
+     "0af6135815042347"
+    ]
+   ],
+   "B": [
+    [
+     "5759ddf76bbdb217",
+     "4ec5bec5e8c2802b"
+    ],
+    [
+     "97e96f559a2cfe3f",
+     "5ea18d2ec518ae54"
+    ],
+    [
+     "f38f8fabeb9e8e2c",
+     "0ecd489996e35d8e"
+    ]
+   ]
+  },
+  "dak-nat-affald": {
+   "of": "7f96a5ea3126b3bb",
+   "A": [
+    [
+     "76fb810782986fcd",
+     "d14970471b7b7622"
+    ],
+    [
+     "75640de440567059",
+     "78e777867a2cef65"
+    ],
+    [
+     "a03a7f5510e80ce5",
+     "d9d8698a0f37bc97"
+    ]
+   ],
+   "B": [
+    [
+     "1c095da641a6dd3e",
+     "11087bb79c44d329"
+    ],
+    [
+     "6e10879e6f86f2f2",
+     "718c4e46a1d598c5"
+    ],
+    [
+     "e00b3ebe68bfd6d7",
+     "c08cb85c75bcbccd"
+    ]
+   ]
+  },
+  "dak-nat-foraar": {
+   "of": "6c971db3d3136c86",
+   "A": [
+    [
+     "d49415445f1280eb",
+     "d8f84dc461c2d18d"
+    ],
+    [
+     "da20392926bf8413",
+     "bb0ccc3d9a8c5b7e"
+    ],
+    [
+     "7b58c7037bacf290",
+     "f5fd2ee814d6b324"
+    ]
+   ],
+   "B": [
+    [
+     "ee13352dbd698634",
+     "13a8f89a855bac21"
+    ],
+    [
+     "e50e50d2a22d1107",
+     "dfacede6daf3133b"
+    ],
+    [
+     "c116af9bb2dad4e0",
+     "106fc26f9b633a51"
+    ]
+   ]
+  },
+  "dak-nat-sommer": {
+   "of": "9fe44f227c727144",
+   "A": [
+    [
+     "b0511872912ba62e",
+     "fcac4a0746c12a95"
+    ],
+    [
+     "9284fdfa5b81cf82",
+     "7fbaef30e1e6e221"
+    ],
+    [
+     "56f9186f4c4180fd",
+     "cde2f5b652ed9be8"
+    ]
+   ],
+   "B": [
+    [
+     "a04dfac5f43663ec",
+     "9896641c82c81324"
+    ],
+    [
+     "cfe85a4bda5f8c94",
+     "caad547be6875b9f"
+    ],
+    [
+     "f9f0bdcca9eb6e51",
+     "0d682f98e3e91fde"
+    ]
+   ]
+  },
+  "dak-sam-klassen": {
+   "of": "e71cb84e04f70e85",
+   "A": [
+    [
+     "847e28eeb1c51ead",
+     "b8775c5b96780a63"
+    ],
+    [
+     "9e0fa3370e41f084",
+     "61b24bc177a94ec4"
+    ],
+    [
+     "0270dd6273a797dc",
+     "c5a16b313fbe8fba"
+    ]
+   ],
+   "B": [
+    [
+     "537505a05d6dab18",
+     "f079a050aa5994a8"
+    ],
+    [
+     "b0191d6c1cfc6aca",
+     "da6c89c0d4529f3d"
+    ],
+    [
+     "c117abfea0f3f100",
+     "c45715531f5acf4e"
+    ]
+   ]
+  },
+  "dak-sam-trafik": {
+   "of": "fbf6fd4e75fae8d0",
+   "A": [
+    [
+     "05715952d14baf6f",
+     "adde399a74e59bfa"
+    ],
+    [
+     "a2e870ee577def15",
+     "2fa218a51b5bface"
+    ],
+    [
+     "0c3eccaf35b4f04a",
+     "f32f6e7d3e9d5e08"
+    ]
+   ],
+   "B": [
+    [
+     "f568afec9a09f5b1",
+     "b9e31f89b0a16b57"
+    ],
+    [
+     "28dd32f0333f49b0",
+     "a4cb5736bb1c8e9f"
+    ],
+    [
+     "46e9dfd7ed094adb",
+     "faad6a5ebdec314d"
+    ]
+   ]
+  },
+  "dak-sam-rettigheder": {
+   "of": "01eb9b71f1bf73db",
+   "A": [
+    [
+     "986eb32b73db8ca6",
+     "41f98c5ac35d27bf"
+    ],
+    [
+     "75059f5145b89706",
+     "b7dc3fa376246773"
+    ],
+    [
+     "f86d81d14f606df4",
+     "acb1e1dd38e29bf9"
+    ]
+   ],
+   "B": [
+    [
+     "04dfe8196e3a1efa",
+     "9a55b9670dc6b1dd"
+    ],
+    [
+     "ecb09d8973e7353b",
+     "8c6782ebcd104b53"
+    ],
+    [
+     "1a0499f1865e8d19",
+     "67592d345e128122"
+    ]
+   ]
+  },
+  "dak-sam-fester": {
+   "of": "8b1c625bb9ab251f",
+   "A": [
+    [
+     "ac909e409f18f1c0",
+     "8d0f3b977e433576"
+    ],
+    [
+     "5bf8029460df2b9f",
+     "391f59c17dd422df"
+    ]
+   ],
+   "B": [
+    [
+     "06e83657bae71a0d",
+     "76c1d4f9ddd630f1"
+    ],
+    [
+     "a2aef78fc0cf7179",
+     "dacb0900fe0f1616"
+    ]
+   ]
+  },
+  "dak-sam-foelelser": {
+   "of": "a4047604b6e44b91",
+   "A": [
+    [
+     "b47231785dfb01ef",
+     "f3b67b275bf8b338"
+    ],
+    [
+     "0595bb727818507b",
+     "c1887bf298e700c8"
+    ]
+   ],
+   "B": [
+    [
+     "830516f42193dce1",
+     "364cb78b4e18592d"
+    ],
+    [
+     "3087878c80f1c50e",
+     "c32c09a9d5cc2907"
+    ]
+   ]
+  },
+  "dak-sam-familie": {
+   "of": "b2d1796fc39800ca",
+   "A": [
+    [
+     "758b4ca6053274a6",
+     "31beeb59e0685b31"
+    ],
+    [
+     "315e78e25b6a0ac3",
+     "b915e5b41c1fa1ec"
+    ]
+   ],
+   "B": [
+    [
+     "6a9093c4ac9493a6",
+     "2dc85b462df84e90"
+    ],
+    [
+     "b93adb100ddbcd91",
+     "301f22ab30b24e18"
+    ]
+   ]
+  },
+  "dak-sam-byen": {
+   "of": "5a03026d58073a60",
+   "A": [
+    [
+     "b966354da9d19002",
+     "0f28e286c7fe1e73"
+    ],
+    [
+     "556cb2467e5401c7",
+     "34b8451ca613c4e2"
+    ]
+   ],
+   "B": [
+    [
+     "358b483d49dbddf3",
+     "bc8fe21ec4746082"
+    ],
+    [
+     "a0a11ca63c9fb0f8",
+     "da3b77a535cadfd1"
+    ]
+   ]
+  },
+  "dak-sam-snart": {
+   "of": "2461371267bc3ab1",
+   "A": [
+    [
+     "dde47fd5d2cc141a",
+     "89f86631f4101871"
+    ],
+    [
+     "c2b8f31eae1d56ec",
+     "ad4a18ffed19e90e"
+    ]
+   ],
+   "B": [
+    [
+     "8acddb7f7f6cfb51",
+     "1394d635feb6a159"
+    ],
+    [
+     "dad3d00fa671aaa8",
+     "9865a109ec7d23f8"
+    ]
+   ]
+  },
   "da1-dan-bogstaver-1": {
    "of": "7f7ab40e4106ba6b",
    "A": [

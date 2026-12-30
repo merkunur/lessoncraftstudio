@@ -5153,6 +5153,9 @@
   "K-150": {
    "family": "comparing-groups"
   },
+  "K-151": {
+   "family": "story-sequencing"
+  },
   "K-153": {
    "family": "geometry"
   },
@@ -5185,6 +5188,12 @@
   },
   "K-167": {
    "family": "number-bonds"
+  },
+  "K-177": {
+   "family": "all-about-me"
+  },
+  "K-178": {
+   "family": "story-sequencing"
   },
   "K-181": {
    "family": "tally-counting"

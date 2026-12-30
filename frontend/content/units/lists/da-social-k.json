@@ -9,7 +9,7 @@
    "subject": "social",
    "metaTitle": "Skolestart i 0. klasse: Vi er en klasse | Forløb",
    "metaDescription": "Skolestart i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene lærer hinanden og skolen at kende, laver klassens regler og øver venlige ord.",
-   "weeks": 3,
+   "weeks": 6,
    "points": [
     {
      "point": "K:me-and-a-friend",
@@ -86,7 +86,7 @@
    "subject": "social",
    "metaTitle": "Trafik i 0. klasse: skolevejen og 112 | Undervisningsforløb",
    "metaDescription": "Færdselslære i børnehaveklassen: {L} lektioner over {W} uger om lyskryds, skolevej, hjelm og sikre legesteder, og om hvad man gør, når nogen slår sig.",
-   "weeks": 4,
+   "weeks": 6,
    "points": [
     {
      "point": "K:road-safety",
@@ -149,9 +149,148 @@
     },
     {
      "point": "K:when-someone-gets-hurt",
-     "needs": "da-social-1",
+     "types": [
+      "K-200"
+     ],
      "title": "Når nogen slår sig på skolen",
      "line": "FAE.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "dak-sam-rettigheder",
+   "slug": "boerns-rettigheder-boernehaveklassen",
+   "title": "Børns rettigheder og et godt fællesskab",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Børns rettigheder i 0. klasse | Undervisningsforløb",
+   "metaDescription": "Børns rettigheder i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene lærer deres rettigheder at kende, stemmer sammen og ser, at alle er lige meget værd.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "title": "Hvad er retfærdigt?",
+     "line": "BH.0.K6"
+    },
+    {
+     "point": "K:wants-needs",
+     "types": [
+      "K-212"
+     ],
+     "title": "Hvad har alle børn brug for?",
+     "line": "SSF.3.K1 BH.0.K6"
+    },
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751",
+      "K-142"
+     ],
+     "title": "Alle børn har rettigheder",
+     "line": "SSF.3.K1 BH.0.K6"
+    },
+    {
+     "point": "K:different-and-equally-good",
+     "types": [
+      "K-179"
+     ],
+     "title": "Vi er forskellige og lige gode",
+     "line": "SSF.3.K2 BH.0.K6"
+    },
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "title": "Børnemøde: Vi stemmer",
+     "line": "BH.0.K6 BH.0.K1"
+    },
+    {
+     "point": "K:things-for-everyone",
+     "types": [
+      "K-103"
+     ],
+     "title": "Alle må være Lucia",
+     "line": "BH.0.K6 SSF.3.K2"
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "title": "At hjælpe: Hvem har brug for hvad?",
+     "line": "BH.0.K6 KRI.3.K1"
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "title": "Noget ubehageligt på skærmen? Vis det til en voksen",
+     "line": "SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "dak-sam-fester",
+   "slug": "fester-og-store-spoergsmaal-boernehaveklassen",
+   "title": "Fester og store spørgsmål",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Fester i 0. klasse: jul og fastelavn | Undervisningsforløb",
+   "metaDescription": "Fester og undren i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene fortæller om fester hjemme, tænker over store spørgsmål og slår katten af tønden.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "title": "Fester i vores familier",
+     "line": "BH.0.K1 KRI.3.K3"
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "title": "Store spørgsmål: Hvad tænker du?",
+     "line": "KRI.3.K1 BH.0.K1"
+    },
+    {
+     "point": "K:many-answers-to-big-questions",
+     "types": [
+      "K-790"
+     ],
+     "title": "Ét spørgsmål, mange svar",
+     "line": "KRI.3.K1"
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "types": [
+      "K-791"
+     ],
+     "title": "Sange fra hele verden: vores sangkort",
+     "line": "BH.0.K4 BH.0.K1"
+    },
+    {
+     "point": "P:our-flag",
+     "types": [
+      "K-156"
+     ],
+     "title": "Dannebrog: det rød-hvide flag",
+     "line": "BH.0.K1 HIS.4.K1"
+    },
+    {
+     "point": "K:fastelavn",
+     "types": [
+      "K-178"
+     ],
+     "title": "Fastelavn: Vi slår katten af tønden",
+     "line": "BH.0.K1 BH.0.K4"
     }
    ]
   },
@@ -163,7 +302,7 @@
    "subject": "social",
    "metaTitle": "Følelser i 0. klasse | Undervisningsforløb",
    "metaDescription": "Undervisningsforløb om følelser i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene sætter ord på følelser, løser konflikter, siger stop og henter hjælp.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "K:feelings",
@@ -243,7 +382,7 @@
    "subject": "social",
    "metaTitle": "Min familie i 0. klasse: før og nu | Undervisningsforløb",
    "metaDescription": "Familien i børnehaveklassen: {L} lektioner over {W} uger om, hvem der hører til, hvordan vi gør hjemme hos os, og hvordan her var, da bedsteforældrene var små.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "K:family",
@@ -305,139 +444,6 @@
    ]
   },
   {
-   "id": "dak-sam-rettigheder",
-   "slug": "boerns-rettigheder-boernehaveklassen",
-   "title": "Børns rettigheder og et godt fællesskab",
-   "grade": "K",
-   "subject": "social",
-   "metaTitle": "Børns rettigheder i 0. klasse | Undervisningsforløb",
-   "metaDescription": "Børns rettigheder i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene lærer deres rettigheder at kende, stemmer sammen og ser, at alle er lige meget værd.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "K:rights-of-every-child",
-     "types": [
-      "K-751",
-      "K-142"
-     ],
-     "title": "Alle børn har rettigheder",
-     "line": "SSF.3.K1 BH.0.K6"
-    },
-    {
-     "point": "K:fair-for-everyone",
-     "types": [
-      "K-721"
-     ],
-     "title": "Hvad er retfærdigt?",
-     "line": "BH.0.K6"
-    },
-    {
-     "point": "K:wants-needs",
-     "types": [
-      "K-212"
-     ],
-     "title": "Hvad har alle børn brug for?",
-     "line": "SSF.3.K1 BH.0.K6"
-    },
-    {
-     "point": "K:children-conference",
-     "types": [
-      "K-966"
-     ],
-     "title": "Børnemøde: Vi stemmer",
-     "line": "BH.0.K6 BH.0.K1"
-    },
-    {
-     "point": "K:things-for-everyone",
-     "types": [
-      "K-103"
-     ],
-     "title": "Alle må være Lucia",
-     "line": "BH.0.K6 SSF.3.K2"
-    },
-    {
-     "point": "K:different-and-equally-good",
-     "needs": "da-social-2",
-     "title": "Vi er forskellige og lige gode",
-     "line": "SSF.3.K2 BH.0.K6"
-    },
-    {
-     "point": "K:helping-others",
-     "types": [
-      "K-786"
-     ],
-     "title": "At hjælpe: Hvem har brug for hvad?",
-     "line": "BH.0.K6 KRI.3.K1"
-    },
-    {
-     "point": "K:screen-feels-bad-get-help",
-     "types": [
-      "K-854"
-     ],
-     "title": "Noget ubehageligt på skærmen? Vis det til en voksen",
-     "line": "SSF.3.K1"
-    }
-   ]
-  },
-  {
-   "id": "dak-sam-fester",
-   "slug": "fester-og-store-spoergsmaal-boernehaveklassen",
-   "title": "Fester og store spørgsmål",
-   "grade": "K",
-   "subject": "social",
-   "metaTitle": "Fester i 0. klasse: jul og fastelavn | Undervisningsforløb",
-   "metaDescription": "Fester og undren i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene fortæller om fester hjemme, tænker over store spørgsmål og slår katten af tønden.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "K:festivals-of-the-world",
-     "types": [
-      "K-965"
-     ],
-     "title": "Fester i vores familier",
-     "line": "BH.0.K1 KRI.3.K3"
-    },
-    {
-     "point": "K:big-questions",
-     "types": [
-      "K-785"
-     ],
-     "title": "Store spørgsmål: Hvad tænker du?",
-     "line": "KRI.3.K1 BH.0.K1"
-    },
-    {
-     "point": "K:many-answers-to-big-questions",
-     "types": [
-      "K-790"
-     ],
-     "title": "Ét spørgsmål, mange svar",
-     "line": "KRI.3.K1"
-    },
-    {
-     "point": "K:songs-from-around-the-world",
-     "types": [
-      "K-791"
-     ],
-     "title": "Sange fra hele verden: vores sangkort",
-     "line": "BH.0.K4 BH.0.K1"
-    },
-    {
-     "point": "P:our-flag",
-     "types": [
-      "K-156"
-     ],
-     "title": "Dannebrog: det rød-hvide flag",
-     "line": "BH.0.K1 HIS.4.K1"
-    },
-    {
-     "point": "K:fastelavn",
-     "needs": "da-social-3",
-     "title": "Fastelavn: Vi slår katten af tønden",
-     "line": "BH.0.K1 BH.0.K4"
-    }
-   ]
-  },
-  {
    "id": "dak-sam-byen",
    "slug": "byen-og-jobs-boernehaveklassen",
    "title": "Byen, jobs og butikken",
@@ -445,7 +451,7 @@
    "subject": "social",
    "metaTitle": "Jobs i 0. klasse: byen omkring os | Undervisningsforløb",
    "metaDescription": "Uddannelse og job i børnehaveklassen: {L} lektioner over {W} uger om, hvem der arbejder i byen, kort over kvarteret, transport, en bagerleg og drømmejobbet.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "K:community-helpers",
@@ -507,7 +513,9 @@
     },
     {
      "point": "K:when-i-grow-up",
-     "needs": "da-social-4",
+     "types": [
+      "K-177"
+     ],
      "title": "Når jeg bliver stor",
      "line": "UJ.3.K1"
     }
@@ -520,8 +528,8 @@
    "grade": "K",
    "subject": "social",
    "metaTitle": "Snart i 1. klasse: afslutning i 0. klasse | Forløb",
-   "metaDescription": "Afslutning i børnehaveklassen: {L} lektioner på {W} uge, hvor børnene viser, hvad de kan, prøver en gang til, glæder sig til 1. klasse og siger tak for året.",
-   "weeks": 1,
+   "metaDescription": "Afslutning i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene viser, hvad de kan, prøver en gang til, glæder sig til 1. klasse og siger tak for året.",
+   "weeks": 3,
    "points": [
     {
      "point": "K:i-can",
@@ -562,10 +570,10 @@
   "K": [
    "dak-sam-klassen",
    "dak-sam-trafik",
-   "dak-sam-foelelser",
-   "dak-sam-familie",
    "dak-sam-rettigheder",
    "dak-sam-fester",
+   "dak-sam-foelelser",
+   "dak-sam-familie",
    "dak-sam-byen",
    "dak-sam-snart"
   ]

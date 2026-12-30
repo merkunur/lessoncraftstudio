@@ -173,7 +173,7 @@ add('K:count-how-many', 'K-006',
   'Begynd øverst til venstre, og streg hvert billede let over, når det er talt.');
 add('K:numeral-formation', 'K-237',
   '»Vi skriver tal. Begynd ved den orange prik, og følg pilene. Det går godt, når man tager sig tid.«',
-  'Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej I går: »ned, rundt, op«. Først da tager børnene blyanten.',
+  'Tegn det første tal stort i luften med hele armen. Så i håndfladen med én finger. Sig undervejs, hvilken vej pilene går. Først da tager børnene blyanten.',
   'Lad barnet køre over det store tal med fingeren tre gange. Et spejlvendt tal er helt almindeligt i den alder.');
 add('K:ordinal-position', 'K-320',
   '»De står i kø. Den første står nærmest flaget. Tæl hen til den plads, brikken viser, og lav det samme mærke.«',

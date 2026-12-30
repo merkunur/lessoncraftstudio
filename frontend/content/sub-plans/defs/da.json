@@ -19226,6 +19226,3827 @@
      "together": "Sommer på en prik: Hver elev tegner noget fra sommeren på et stykke papir, der ikke er større end en tommelfinger. Læg dem alle i en ring på gulvet, og gå rundt om. Saml dem i en kuvert til klassens lærer."
     }
    ]
+  },
+  {
+   "id": "danat0-early",
+   "slug": "vikartime-natur-boernehaveklassen-efterar",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: efterår",
+   "metaTitle": "Vikartime i natur til 0. klasse, efterår",
+   "metaDescription": "Vikartime i natur til 0. klasse, efterår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-248",
+     "spare": true,
+     "together": "Træ eller ej: Læg ti ting fra klassen i kredsen: fem, der er lavet af træ, og fem, der ikke er. Børnene ser og rører. »Hvad har de fem til fælles?« Læg så en ting til, og lad dem afgøre, hvor den hører til."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:seasons",
+     "type": "K-322",
+     "pause": "Stræk halsen som en gås, og ryst fjerene på plads."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:germs-spread-vaccines-help",
+     "type": "K-901"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "spare": true,
+     "together": "Tre fund: Vælg tre ting i klassen, der kommer fra naturen: et bord, en plante, en sten. Klap for hver, og sig, hvor den voksede eller lå, før den kom herhen. Det, I ikke ved, lader I stå åbent."
+    }
+   ]
+  },
+  {
+   "id": "danat0-middle",
+   "slug": "vikartime-natur-boernehaveklassen-vinter",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: vinter",
+   "metaTitle": "Vikartime i natur til 0. klasse, vinter",
+   "metaDescription": "Vikartime i natur til 0. klasse, vinter: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-422",
+     "spare": true,
+     "together": "Gæt vinterens dyr: Tegn et dyr på tavlen, én streg ad gangen, og hold pause efter hver. »Hvad tror I?« Børnene må skifte mening, hver gang der kommer en streg. Bagefter hvisker du et dyr til et barn, der tegner det for de andre."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:recycling",
+     "type": "K-357",
+     "pause": "Lad regnen dryppe på hovedet, skuldrene og knæene. Tør den af igen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:wind-watch",
+     "type": "K-688"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336",
+     "spare": true,
+     "together": "Kold og lun: Gnid hænderne mod hinanden, til de er varme. Læg dem på kinderne. Ryst dem kolde igen. »Hvad gør man ellers for at få varmen?« Vis seks måder, og slut med den, der er mest stille."
+    }
+   ]
+  },
+  {
+   "id": "danat0-late",
+   "slug": "vikartime-natur-boernehaveklassen-forar",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: forår",
+   "metaTitle": "Vikartime i natur til 0. klasse, forår",
+   "metaDescription": "Vikartime i natur til 0. klasse, forår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-430",
+     "spare": true,
+     "together": "Naturens orkester: Del børnene i fire hold: regn, vind, frøer og bier. Du peger, og holdet spiller med mund og hænder. Løfter du armen, spiller de højere. Et barn dirigerer til sidst."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "P:bonfire-distance",
+     "type": "K-146",
+     "pause": "Hop som en hare tre gange, og sid så helt stille med lange ører."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:caring-for-animals",
+     "type": "K-971"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:when-i-grow-up",
+     "type": "K-177",
+     "spare": true,
+     "together": "Græsset gror: Læg jer på ryggen, og lad armene være græs. Det gror, vinden stryger hen over det, og nogen går forsigtigt igennem. Du siger, hvad der sker. Til sidst er det aften, og duggen falder."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-1",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-1",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 1",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 1",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 1: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp musen hen til græskarret",
+     "spare": true,
+     "together": "Æbletræet: Alle er træer med tunge grene. Du går rundt og plukker: Når du rører ved en hånd, åbner den sig, og æblet er i din kurv. Tæl æblerne højt sammen. Bagefter er det et barn, der plukker."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:natural-made",
+     "type": "K-214",
+     "pause": "Hop som en hare tre gange, og sid så helt stille med lange ører."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "pin": "k395",
+     "title": "Find fem fejl: Pelikan på stranden",
+     "spare": true,
+     "together": "Æblet, der blev væk: Læg en rød klods i den ene hånd, og gem begge på ryggen. »Hvor er æblet?« Børnene peger, og du viser det. Tredje gang er det et barn, der gemmer. Så falder alle æbler stille til jorden, og I sidder."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-2",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-2",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 2",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 2",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 2: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "k396",
+     "title": "Tegn en pelikan trin for trin",
+     "spare": true,
+     "together": "Kartoflerne op: Alle sidder på hug og er kartofler i jorden. »Nu graver jeg her!« Den, du peger på, triller op og siger, hvor stor kartoflen er. Når alle er gravet op, ryster I jorden af jer."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:harvest-festival",
+     "type": "K-964",
+     "pause": "Flyv som en krage rundt om stolen, og land uden en lyd."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:me-and-a-friend",
+     "type": "K-750"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:order-by-size",
+     "type": "K-036",
+     "spare": true,
+     "together": "Suppe i kredsen: Midt på gulvet står en gryde, der ikke er der. Hvert barn lægger én grøntsag i og rører rundt. Pust på den, og lyt til, hvordan den koger. Sig sammen de grøntsager, I kan huske."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-3",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-3",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 3",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 3",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 3: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-408",
+     "spare": true,
+     "together": "Hvem spiste af min mad? Du er bondemand og kommer med en spand. »Hvem vil have hø?« Børnene svarer med en dyrelyd. »Og hvem vil have korn?« Bliv ved med et kødben og en gulerodstop. Et barn overtager spanden."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:from-the-farm-not-the-factory",
+     "type": "K-094",
+     "pause": "Stå som et træ, og lad vinden tage fat i grenene. Så er det stille vejr."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:places-on-the-school-map",
+     "type": "K-812",
+     "spare": true,
+     "together": "Stalden sover: Ét efter ét lægger dyrene sig. Du går rundt med lygten: »Godnat, ko. Godnat, får.« Børnene svarer med en lille, træt lyd. Når alle ligger stille, er det morgen, og I rejser jer."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-4",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-4",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 4",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 4",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 4: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:order-by-size",
+     "type": "K-036",
+     "spare": true,
+     "together": "Traktoren kommer: Alle sidder i en lang række og er vogne. Du er traktor og kører langsomt af sted. »Vi læsser halm!« Alle løfter. »Vi bumler over marken!« Alle hopper på bagdelen. Til sidst læsser I af."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:harvest-festival",
+     "type": "K-964",
+     "pause": "Kryb på stedet som en snegl, og løb på stedet som en myre. Snegl igen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:fish-to-table",
+     "type": "K-312"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:greet-ask-and-tell",
+     "type": "K-922",
+     "spare": true,
+     "together": "Hvor blev kornet af? Fortæl det kort, mens hænderne spiller med: Kornet svajer, bliver høstet, malet, æltet og bagt. Gør det igen helt uden ord. Hvem kan vise begyndelsen? Hvem viser slutningen?"
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-5",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-5",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 5",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 5",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 5: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp kamelen hen til palmen",
+     "spare": true,
+     "together": "Fiskene i nettet: To børn holder hænderne sammen og er et net. Resten er fisk og svømmer roligt under dem. Når du siger »fang«, sænker nettet sig, og den fisk, der er i, bliver en del af nettet, til det rækker hele vejen rundt."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:from-the-farm-not-the-factory",
+     "type": "K-094",
+     "pause": "Tril hænderne om hinanden som en bæk, hurtigt og så langsomt."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shared-meal",
+     "type": "K-969"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "spare": true,
+     "together": "Båden vugger: Sæt jer to og to over for hinanden, og ro stille frem og tilbage. Nynn en sang, I kender. Vandet bliver roligere, og båden ligger stille. »Hvad kunne ligge på bunden?« Tre børn svarer."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-6",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-6",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 6",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 6",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 6: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:places-on-the-school-map",
+     "type": "K-812",
+     "spare": true,
+     "together": "En kurv i skoven: Vis med hænderne, hvad du finder på jorden: noget lille og rundt, noget med pigge, noget let, der daler. Børnene gætter. Så er der tre børn, som hver finder én ting og lægger den i kurven."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:fish-to-table",
+     "type": "K-312",
+     "pause": "Kast bladene op i luften, saml dem, og børst dem af jakken."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:me-and-a-friend",
+     "type": "K-887",
+     "spare": true,
+     "together": "Kastanjen vandrer: Send en lille rund ting fra hånd til hånd. Den, der har den, siger, hvordan den føles: glat, kold, hård. Er den hele vejen rundt, prøver I igen med lukkede øjne og uden at sige noget."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-7",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-7",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 7",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 7",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 7: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "title": "Morgen på bondegården",
+     "spare": true,
+     "together": "Blade i vinden: Alle er blade på et stort træ. Du puster, og bladene ryster. Du puster mere, og de slipper og flyver roligt rundt i rummet. Når vinden lægger sig, lander de. Leg det igen med et barn som vind."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:shared-meal",
+     "type": "K-969",
+     "pause": "Lad armene være solen: ned bag bjerget og op på den anden side."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:autumn-finds-sort",
+     "type": "K-745"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373",
+     "spare": true,
+     "together": "Træet om efteråret: Tegn et træ på tavlen. Hvert barn kommer op og tegner ét blad, på grenen eller på jorden. Er der flest oppe eller nede? Næste gang I ser et træ, kan I se efter."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-8",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-8",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 8",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 8",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 8: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp mågen hen til fisken",
+     "spare": true,
+     "together": "Egernet gemmer: Børnene lukker øjnene. Du gemmer tre små klodser steder, hvor man kan se dem. »Egernet er sultent!« Alle leder med øjnene og peger uden at røbe det med ord. Så gemmer et barn vinterens mad."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:seasons",
+     "type": "K-340",
+     "pause": "Stamp mudderet af støvlerne, og tag dem af, den ene efter den anden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:from-the-farm-not-the-factory",
+     "type": "K-094"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:making-a-new-friend",
+     "type": "K-807",
+     "spare": true,
+     "together": "Skoven lukker øjnene: Alle ligger ned. Fortæl, hvad der sker i skoven, når det bliver aften: Fuglene tier, ræven strækker sig, et blad falder. Ti stille imellem. Spørg til sidst, hvad de så indeni."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-9",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-9",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 9",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 9",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 9: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "title": "Regnskoven",
+     "spare": true,
+     "together": "Pindsvinet: Gå sammen to og to. Det ene barn er et pindsvin, der ruller sig sammen på gulvet. Det andet går stille forbi og siger godnat. Så vågner pindsvinet, og de bytter. Hvem kan ligge mest stille? Alle kan."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:right-of-public-access",
+     "type": "K-746",
+     "pause": "Stræk halsen som en gås, og ryst fjerene på plads."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:our-tree-through-the-year",
+     "type": "K-962"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:one-more-one-less",
+     "type": "K-443",
+     "spare": true,
+     "together": "Hvem sover vinteren over? Sig et dyr. Sover det hele vinteren, lægger børnene kinden på hånden. Er det ude, går de på stedet. Begynd med pindsvin og ræv, og lad børnene sige resten."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-10",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-10",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 10",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 10",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 10: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-369",
+     "spare": true,
+     "together": "Spor i mudderet: Læg fem ark papir på gulvet som trædesten. Et dyr går hen over dem: tungt, let eller hoppende. Børnene gætter dyret efter gangen. Alle, der vil, får en tur over mudderet."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:seasons",
+     "type": "K-207",
+     "pause": "Vær en kat, der vågner: ryg op, ryg ned, og et stort gab."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animals-prepare-for-winter",
+     "type": "K-963"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:put-materials-back",
+     "type": "K-871",
+     "spare": true,
+     "together": "Mus i mørke: Et barn sidder i midten med lukkede øjne og er en ugle. En mus lister hen og henter en klods foran uglen. Hører uglen noget, peger den. Musen lister hjem, uanset om den blev hørt."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-11",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-11",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 11",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 11",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 11: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "title": "Både i havnen",
+     "spare": true,
+     "together": "Mine led kan dreje: Begynd med fingrene, og gå op gennem kroppen: håndled, albue, skulder, hofte, knæ. »Hvilken vej kan den dreje? Kan den også det her?« Slut med at bevæge det hele på én gang. Hver gør det på sin egen måde."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:autumn-finds-sort",
+     "type": "K-745",
+     "pause": "Lad regnen dryppe på hovedet, skuldrene og knæene. Tør den af igen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:our-tree-through-the-year",
+     "type": "K-962"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:school-helpers",
+     "type": "K-725",
+     "spare": true,
+     "together": "Fra tæer til hår: Sig en del af kroppen, og børnene strammer den og slipper igen: tæer, ben, mave, hænder, næse. Tal roligt. Til sidst er det hele blødt som en karklud. Sid sådan i tre vejrtrækninger."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-12",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-12",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 12",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 12",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 12: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-076",
+     "spare": true,
+     "together": "Hvad var det for en lyd? Et barn står med ryggen til. De andre laver en lyd med noget i nærheden: skraber, banker, bladrer. »Hvilken ting var det?« Bagefter bytter I. Kan man høre, hvor i rummet lyden kom fra?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:seasons",
+     "type": "K-338",
+     "pause": "Rejs jer som et frø, der vokser: først en finger, så en arm, så hele kroppen. Sæt jer igen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:hygiene-habits",
+     "type": "K-380"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373",
+     "spare": true,
+     "together": "Fem gaver til sanserne: »Nævn noget, der er rart at se. Noget, der lyder godt. Noget, der dufter.« Børnene siger én ting hver, og alle nikker. Begynd selv med lyden af en sutsko mod gulvet."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-13",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-13",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 13",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 13",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 13: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-430",
+     "title": "Figurbussen",
+     "spare": true,
+     "together": "Sæbeboblerne: Du er en hånd fuld af snavs, og børnene er sæbebobler. De danser rundt om dig, til du er ren. »Skyl!« siger du, og alle bobler løber hen til væggen. Lad et barn være den snavsede hånd næste gang."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:five-senses",
+     "type": "K-355",
+     "pause": "Hop som en hare tre gange, og sid så helt stille med lange ører."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:tooth-brushing",
+     "type": "K-968"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:wants-needs",
+     "type": "K-212",
+     "spare": true,
+     "together": "Håndklædet: Gå to og to, og lad fingrene regne ned på hinandens hænder, hvis begge siger ja. Ryst så hænderne tørre i luften. De, der hellere vil, gør det på deres egne hænder. »Hvordan føles de nu?«"
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-14",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-14",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 14",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 14",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 14: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-369",
+     "spare": true,
+     "together": "Den vågne og den trætte: Gå rundt, som om det er tidlig morgen, så midt på dagen og så sent om aftenen. »Hvornår var benene tungest?« Børnene finder på en tid på dagen, og I går på den måde."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:germs-spread-vaccines-help",
+     "type": "K-901",
+     "pause": "Flyv som en krage rundt om stolen, og land uden en lyd."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-076",
+     "spare": true,
+     "together": "Tænder på rad: Syng en melodi, I kender, med lyden »sj-sj« som en børste. Først foran, så bagi, så dér, hvor man tygger. Hvor mange gange kan I nå verset? Skyl, og stil børsten i kruset."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-15",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-15",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 15",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 15",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 15: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "title": "Revet",
+     "spare": true,
+     "together": "Hoppekroppen: Hop ti gange, og læg en hånd på brystet. »Kan I mærke noget banke?« Stå så helt stille, og mærk igen. Prøv med ti knæbøjninger. Den, der ikke hopper, kan svinge med armene."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:tooth-brushing",
+     "type": "K-968",
+     "pause": "Stå som et træ, og lad vinden tage fat i grenene. Så er det stille vejr."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:wants-needs",
+     "type": "K-212",
+     "spare": true,
+     "together": "Morgen til aften: Læg fire klodser på gulvet: morgen, middag, eftermiddag, aften. Sig noget, man gør, og lad et barn stille sig ved den klods, det passer til. Flyt, når I er uenige, og hør hvorfor."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-16",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-16",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 16",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 16",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 16: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075",
+     "spare": true,
+     "together": "Tænd en lampe: Alle er lamper, der er slukket. Når du går forbi og siger »klik«, rejser barnet sig og lyser med spredte fingre. Er hele rummet tændt, går et barn rundt og slukker, én ad gangen, til det er helt mørkt."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:sky-objects",
+     "type": "K-097",
+     "pause": "Kryb på stedet som en snegl, og løb på stedet som en myre. Snegl igen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:hygiene-habits",
+     "type": "K-380",
+     "spare": true,
+     "together": "Det sidste lys: Alle holder en hånd op som et lys. Du puster fra den anden ende af rummet, og de slukkes ét for ét. Når det sidste er slukket, sidder I lidt. »Hvad kan man høre i mørket?«"
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-17",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-17",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 17",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 17",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 17: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-426",
+     "spare": true,
+     "together": "Hvem er min skygge? To og to: Det ene barn bevæger sig langsomt, og det andet står lige bagved og gør det samme. Efter lidt siger du »byt«. Hvad er sværest at være: den, der går først, eller skyggen?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:light-helps-us-see",
+     "type": "K-898",
+     "pause": "Tril hænderne om hinanden som en bæk, hurtigt og så langsomt."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:be-seen",
+     "type": "K-997"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:helping-others",
+     "type": "K-786",
+     "spare": true,
+     "together": "Hvem stod dér? Et barn stiller sig, og alle ser på, hvor det står. Så går det væk. »Hvor var fødderne? Hvilken vej kiggede det?« De andre bygger det op igen med et andet barn. Prøv med to."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-18",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-18",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 18",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 18",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 18: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:safety-gear",
+     "type": "K-803",
+     "spare": true,
+     "together": "Stjernerne vågner: Sluk lyset. Børnene sidder med lukkede hænder. Peg ud i rummet, og dér, hvor du peger, åbner en stjerne sig og blinker. Til sidst blinker hele himlen. Sig godmorgen, og tænd igen."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:right-of-public-access",
+     "type": "K-746",
+     "pause": "Kast sneen op i luften, saml den, og børst den af jakken."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:flashlight-shadows",
+     "type": "K-967"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fair-for-everyone",
+     "type": "K-721",
+     "spare": true,
+     "together": "December i øjnene: Luk øjnene, og tænk på noget, der lyser. Et barn siger, hvad det så, og alle former det med hænderne. Efter seks lys er hele rummet fuldt. Sluk dem med et lille pust."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-19",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-19",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 19",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 19",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 19: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-430",
+     "title": "Figurslottet",
+     "spare": true,
+     "together": "Sneen falder: Børnene er snefnug, der daler, så sagte de kan, og lægger sig i en stor drive på gulvet. Du skovler en sti gennem driven: Dér, hvor du går, ruller de til side. Så begynder det at sne igen."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:day-night",
+     "type": "K-208",
+     "pause": "Lad armene være solen: ned bag bjerget og op på den anden side."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:be-seen",
+     "type": "K-997"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:helping-others",
+     "type": "K-786",
+     "spare": true,
+     "together": "Snebolden vokser: Form en lille snebold i luften, og giv den til den næste, der gør den større. Når den er kommet rundt, må alle hjælpe med at bære. Hvor stiller vi den? Se den smelte."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-20",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-20",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 20",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 20",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 20: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:right-of-public-access",
+     "type": "K-746",
+     "spare": true,
+     "together": "Isen kan bære en mus: Læg et tæppe eller papir på gulvet som is. Kun den, der går helt let, kommer over. Først er alle mus, så katte, så en bjørn. Hvad siger isen nu? I virkeligheden går man kun ud på isen, hvor kommunen har sagt god for den, og altid sammen med en voksen."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:animals-prepare-for-winter",
+     "type": "K-963",
+     "pause": "Stamp mudderet af støvlerne, og tag dem af, den ene efter den anden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:light-helps-us-see",
+     "type": "K-898"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shared-meal",
+     "type": "K-969",
+     "spare": true,
+     "together": "Handskerne leder: Læg alle hænder på gulvet. Du siger »venstre« eller »højre«, eller bare »den, du tegner med«, og den hånd tager en vante på. Så klapper vanterne. Kan man høre det?"
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-21",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-21",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 21",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 21",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 21: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-432",
+     "spare": true,
+     "together": "Vintervejret i hænderne: Lav regn med fingrene mod gulvet, så hagl med knoerne og så sne, som slet ikke kan høres. Børnene lukker øjnene, og du skifter. »Hvad er det for et vejr nu?« Et barn laver det næste."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "pause": "Stræk halsen som en gås, og ryst fjerene på plads."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:weather-ready",
+     "type": "K-690"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021",
+     "spare": true,
+     "together": "Vinden stilner af: Lav storm med munden og armene. Du sænker hånden lidt efter lidt, og vinden følger med, til kun ét barn suser. Hvad gør flaget nu? Lad armene hænge, og sid i læ."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-22",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-22",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 22",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 22",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 22: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Fugle ved foderbrættet: Læg småklodser midt i kredsen. Tre fugle ad gangen flyver ind, tager hver ét frø og flyver hjem igen. Når alle har været der, er brættet tomt. Så fylder fuglene det op igen."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:wind-watch",
+     "type": "K-688",
+     "pause": "Vær en kat, der vågner: ryg op, ryg ned, og et stort gab."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:sky-objects",
+     "type": "K-097"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336",
+     "spare": true,
+     "together": "En fugl på hånden: Hold hånden fladt frem, og vent. Fortæl, at en lille fugl lander. Den er let og varm og har travlt. Pust den forsigtigt af sted. Hvor fløj den hen? Lad tre børn vise det med øjnene."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-23",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-23",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 23",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 23",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 23: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 6",
+     "spare": true,
+     "together": "Forskerens spørgsmål: Hold en ting fra klassen bag ryggen. Børnene spørger, og du svarer kun ja eller nej: »Er den hård? Kan den rulle?« Efter seks spørgsmål må de gætte. Så gemmer et barn noget."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:scientist-tools",
+     "type": "K-896",
+     "pause": "Lad regnen dryppe på hovedet, skuldrene og knæene. Tør den af igen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:push-pull",
+     "type": "K-694"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021",
+     "spare": true,
+     "together": "Hvad undersøgte vi? Hvert barn holder et redskab, der ikke er der, og viser ét af de spørgsmål, I arbejdede med. »Du måler!« Resten gætter. Det sidste redskab er to øjne: Se på noget, og sig, hvad du opdager."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-24",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-24",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 24",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 24",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 24: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-432",
+     "spare": true,
+     "together": "Skub med luft: Læg en fjer, et stykke papir eller en vatkugle på bordet. Pust den fra det ene barn til det andet uden at røre den. »Skal man puste meget eller lidt?« Prøv så med en blyant. Hvad er forskellen?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:flashlight-shadows",
+     "type": "K-967",
+     "pause": "Rejs jer som et frø, der vokser: først en finger, så en arm, så hele kroppen. Sæt jer igen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fastelavn",
+     "type": "K-178",
+     "spare": true,
+     "together": "Vægten: Stræk armene ud til siderne. »Nu ligger der en sten i den ene hånd og en fjer i den anden.« Kroppen synker til den ene side. Byt om. Læg så noget i, der vejer lige meget, og stå helt i ro."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-25",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-25",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 25",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 25",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 25: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Magneten i midten: Du er en magnet og siger, hvad du trækker i: »alle med ærmer, der er smøget op« eller »alle, der har striber på«. De går roligt ind til dig og klæber sig til med en finger. Sig »slip«, og et barn er magneten."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:magnets-push-and-pull",
+     "type": "K-897",
+     "pause": "Hop som en hare tre gange, og sid så helt stille med lange ører."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:scientist-tools",
+     "type": "K-896"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 7",
+     "spare": true,
+     "together": "Lange og korte ting: Et barn holder hænderne frem med en afstand imellem. »Hvad i rummet er så langt?« De andre leder med øjnene. Gå hen til tingen med afstanden mellem hænderne, og se. Var det tæt på? Prøv tre gange."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-26",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-26",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 26",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 26",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 26: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244",
+     "spare": true,
+     "together": "Rul, glid eller stå: Saml fem ting fra klassen på et bord: en bog, en tusch, en klods, en saks i hylster, en rulle tape. Gæt om hver: Ruller den, glider den, eller bliver den stående, når bordpladen vipper? Prøv det."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:push-pull",
+     "type": "K-694",
+     "pause": "Flyv som en krage rundt om stolen, og land uden en lyd."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-076"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "Trille hjem: Sæt jer i kreds med benene spredt. Trill en rund ting på kryds og tværs uden at sige noget. Man ser på den, man vil trille til. Til sidst triller den hjem i kassen."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-27",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-27",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 27",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 27",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 27: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021",
+     "spare": true,
+     "together": "Hvad kan den blive til? Hold en tom paprulle eller en kasse op. »Den skulle have været i skraldespanden. Hvad kan den være i stedet for?« Hvert barn viser det med tingen i hånden: en kikkert, en bro, et tårn."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:recycling",
+     "type": "K-366",
+     "pause": "Stå som et træ, og lad vinden tage fat i grenene. Så er det stille vejr."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:magnets-push-and-pull",
+     "type": "K-897"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296",
+     "spare": true,
+     "together": "Alt får sin plads: Vælg fem ting, der har ligget fremme. Hvert barn siger noget om én af dem: hvad den er lavet af, og hvor den hører til. Så bærer I dem hjem. Den sidste ting er jer selv: Find jeres stol."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-28",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-28",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 28",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 28",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 28: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-427",
+     "spare": true,
+     "together": "Strømmen kommer: Hold hinanden i hånden i en kreds, eller hold i et sjippetov. Du klemmer let, og klemmet går videre hele vejen rundt, til det er hos dig igen. »Nu lyser pæren!« Send det den anden vej."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:weather-ready",
+     "type": "K-690",
+     "pause": "Kryb på stedet som en snegl, og løb på stedet som en myre. Snegl igen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 8",
+     "spare": true,
+     "together": "Sluk maskinen: Alle er en ting, der bruger strøm, og siger tingens lyd. Du går rundt og trækker stikket ud, én for én. Hvor stille blev der? »Hvad kan man bruge, når alt er slukket?« Fem børn svarer."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-29",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 29",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 29",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 29: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Ormene i jorden: Alle ligger på maven og er regnorme. De borer sig langsomt frem over gulvet. Når du tramper let, er det en fugl, og ormene ligger bomstille. Hvad er regnormens arbejde? Lad børnene svare."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:repair-not-throw-away",
+     "type": "K-976",
+     "pause": "Tril hænderne om hinanden som en bæk, hurtigt og så langsomt."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:peel-to-soil",
+     "type": "K-151"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021",
+     "spare": true,
+     "together": "Tak, regnorm: Sig tak til noget i naturen, der gør et arbejde: en bi, regnen, et træ. »Tak, bi, fordi du …« Et barn gør sætningen færdig. Fem tak er nok. Klap til sidst for regnormen."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-30",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 30",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 30",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 30: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-430",
+     "title": "Figurrobotten",
+     "spare": true,
+     "together": "Skraldebilen: Krøl fem stykker papir fra papirkassen, og læg dem rundt omkring. En række børn er skraldebilen, der kører, stopper, bipper og samler op. Papiret skal i den rigtige kasse til sidst. Tak, skraldebil."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:recycling",
+     "type": "K-141",
+     "pause": "Lad forårsregnen trille ned ad armene, ryst den af, og vend ansigtet mod solen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:electricity-detectives",
+     "type": "K-975"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336",
+     "spare": true,
+     "together": "Et løfte til naturen: Vælg sammen én lille ting, klassen kan gøre resten af dagen, for eksempel at lukke vandhanen helt. Lav et tegn til den, som alle kan. Du skriver det til klassens egne voksne."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-31",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-31",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 31",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 31",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 31: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 9",
+     "spare": true,
+     "together": "Foråret kigger frem: Børnene er knopper med hænderne lukket. Fortæl, hvad der sker: »Solen varmer lidt. Så kommer der en kold vind. Nu regner det.« Knoppen åbner sig og lukker sig. Til sidst står hele træet grønt."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:good-for-tomorrow",
+     "type": "K-778",
+     "pause": "Lad armene være solen: ned bag bjerget og op på den anden side."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:peel-to-soil",
+     "type": "K-151"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:repair-not-throw-away",
+     "type": "K-976",
+     "spare": true,
+     "together": "Knoppernes ur: Hold hånden lukket. For hver gang du siger en dag, folder én finger sig ud: mandag, tirsdag … Fredag står blomsten åben. Duft til den. Luk den så igen, og tæl baglæns."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-32",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-32",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 32",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 32",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 32: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-386",
+     "spare": true,
+     "together": "Storken på taget: Stå på ét ben med hænderne som næb, og klapr. Frøerne nede i mosen kvækker. Når storken klaprer, er frøerne stille. Efter tre gange bytter I, så alle har stået på taget."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:recycling",
+     "type": "K-366",
+     "pause": "Stamp mudderet af støvlerne, og tag dem af, den ene efter den anden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:human-life-cycle",
+     "type": "K-471"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336",
+     "spare": true,
+     "together": "Fuglestemmen: Et barn fløjter eller piber en lille melodi på tre toner. De andre svarer med den samme. En anden fugl begynder. Til sidst synger de alle på én gang, og så bliver det nat."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-33",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-33",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 33",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 33",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 33: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 10",
+     "spare": true,
+     "together": "Snegle på besøg: Kryb hen over gulvet med en pude på ryggen, så langsomt I kan. Mødes to snegle, siger de goddag med følehornene og kryber uden om hinanden. Når det regner, kommer alle ud. Når solen brænder, er de i huset."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:kita-garden",
+     "type": "K-972",
+     "pause": "Stræk halsen som en gås, og ryst fjerene på plads."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:birds-that-leave",
+     "type": "K-158"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "spare": true,
+     "together": "Regndråben: Følg en dråbe med pegefingeren: den falder, lander på et blad, triller ned, siver ned i jorden og bliver drukket af en rod. Gør det igen med lukkede øjne, mens du kun hvisker ordene."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-34",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-34",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 34",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 34",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 34: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245",
+     "spare": true,
+     "together": "Bien og blomsten: Halvdelen er blomster og åbner hænderne. Resten er bier, der summer fra blomst til blomst. Hvert sted får de lidt støv på fødderne og tager det med videre. Byt, så alle har summet."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:recycling",
+     "type": "K-357",
+     "pause": "Vær en kat, der vågner: ryg op, ryg ned, og et stort gab."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:neighborhood-map",
+     "type": "K-723"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "pin": "ordenstal-forar-k320-89$",
+     "spare": true,
+     "together": "Sig farvel til dyret: Hold noget lille i hænderne, som I har fundet. Kig på det gennem en ring af fingre. Sæt det så tilbage dér, hvor det bor, og læg stenen forsigtigt på. Hvor mange ben havde jeres?"
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-35",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-35",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 35",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 35",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 35: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 11",
+     "spare": true,
+     "together": "Fra lille til stor: Sæt jer på hug som et frø. Du vander, og de vokser et stykke. Du glemmer at vande, og de falder lidt sammen. Lad børnene bestemme, hvad planten får næste gang. Hvor høj kan den blive?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "P:caterpillar-to-butterfly",
+     "type": "K-996",
+     "pause": "Lad regnen dryppe på hovedet, skuldrene og knæene. Tør den af igen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-206"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:long-ago-today",
+     "type": "K-716",
+     "spare": true,
+     "together": "Haven ved midnat: Alle er blomster, der sover. Du går mellem bedene som en kat. Rører du let ved en skulder, åbner blomsten øjnene og siger sin farve. Så er det morgen for hele haven."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-36",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-36",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 36",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 36",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 36: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244",
+     "spare": true,
+     "together": "Det kribler: Du siger et smådyr, og alle bevæger sig, som det gør: en edderkop, en sommerfugl, en græshoppe. Siger du »sten«, løber de ind under og er stille. Et barn løfter stenen og siger det næste dyr."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:garden-minibeasts",
+     "type": "K-973",
+     "pause": "Rejs jer som et frø, der vokser: først en finger, så en arm, så hele kroppen. Sæt jer igen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:kita-garden",
+     "type": "K-972"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "K-377",
+     "spare": true,
+     "together": "Puppen: Fold armene om jer selv, og sid helt stille, mens du tæller langsomt til femten. Så folder vingerne sig ud, og de skal tørre lidt. Flyv én gang rundt om stolen, og land."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-37",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-37",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 37",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 37",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 37: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:caterpillar-to-butterfly",
+     "type": "K-996",
+     "spare": true,
+     "together": "Unger på bondegården: Hvert barn får hvisket et dyr i øret. Der er to af hver. Gå rundt, og sig lyden, til I har fundet den anden. Så siger hvert par, hvad ungen hedder. Går det galt, hjælper de andre."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:caring-for-animals",
+     "type": "K-971",
+     "pause": "Hop som en hare tre gange, og sid så helt stille med lange ører."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:when-i-grow-up",
+     "type": "K-177"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "Hvem kalder? Et barn sidder med lukkede øjne. Et andet siger som en unge: »Piip« eller »mæh«. »Hvilken unge er det, og hvor er den?« Barnet peger. Byt, så seks børn når at kalde."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-38",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-38",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 38",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 38",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 38: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 12",
+     "spare": true,
+     "together": "Bølgerne: Stå i to rækker over for hinanden. Den ene række er havet og ruller ind, den anden er stranden og trækker sig. Så ruller havet ud igen. Læg en vindstille dag og en dag med store bølger ind."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:observe-rocks",
+     "type": "K-829",
+     "pause": "Flyv som en krage rundt om stolen, og land uden en lyd."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-366"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:keep-trying",
+     "type": "K-870",
+     "spare": true,
+     "together": "En sten i lommen: Lad alle holde en usynlig sten. »Er den varm af solen? Er den ru?« Gå rundt, og vis den til to andre. De fortæller, hvad de ser. Læg den i lommen til en dag, hvor det regner."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-39",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-39",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 39",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 39",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 39: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "På stranden: Du graver i sandet og finder noget. Vis det kun med hænderne: en krabbe, en flad sten, en muslingeskal. Børnene gætter. Den, der har lyst, graver det næste op."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:living-nonliving",
+     "type": "K-201",
+     "pause": "Stå som et træ, og lad vinden tage fat i grenene. Så er det stille vejr."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "K-377",
+     "spare": true,
+     "together": "Havet i øret: Hold hænderne som skåle over ørerne. »Hvad hører I?« Åbn og luk dem langsomt. Det lyder som bølger. Lad bølgerne komme sjældnere, og sid til sidst med hænderne i skødet."
+    }
+   ]
+  },
+  {
+   "id": "danat0-skoleuge-40",
+   "slug": "vikartime-natur-boernehaveklassen-skoleuge-40",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur, børnehaveklassen: skoleuge 40",
+   "metaTitle": "Vikartime i natur til 0. klasse, skoleuge 40",
+   "metaDescription": "Vikartime i natur til 0. klasse, skoleuge 40: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-386",
+     "spare": true,
+     "together": "Sommer i kroppen: Fortæl om en sommerdag, mens alle spiller med: tage sandaler af, gå på varme sten, vade ud i koldt vand, tørre i solen, finde skygge. Et barn fortæller, hvad der sker bagefter."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "P:bonfire-distance",
+     "type": "K-146",
+     "pause": "Kryb på stedet som en snegl, og løb på stedet som en myre. Snegl igen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:garden-minibeasts",
+     "type": "K-973"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:keep-trying",
+     "type": "K-870",
+     "spare": true,
+     "together": "Solen går sent ned: Hold armene op som en stor sol. Du tæller fra tyve og nedad, og solen synker lidt for hvert tal. Ved nul er alle helt nede ved gulvet. Sommernatten er lys. Sig godnat til skolen."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-early",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-efterar",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: efterår",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, efterår",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, efterår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "spare": true,
+     "together": "Hænderne mødes: Gå rundt mellem hinanden til en melodi, du nynner. Når du stopper, mødes to og to med en hånd, en albue eller et vink. Sig navnene. Nynn videre, og find en ny."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:school-day-and-sfo",
+     "type": "K-559",
+     "pause": "Vend jer om, og se på væggen bagved. Vend jer tilbage. Hvad så I?"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-369"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-080",
+     "spare": true,
+     "together": "Kendt og nyt: »Hvad vidste I i forvejen? Hvad er nyt?« Hold hånden på hovedet for noget, I vidste, og op i luften for noget nyt. Sig fire ting fra timen, og se, hvor hænderne er."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-middle",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-vinter",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: vinter",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, vinter",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, vinter: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-385",
+     "spare": true,
+     "together": "Klassens opfindelse: »Vi mangler en maskine, der gør det nemt at rydde op.« Hvert barn finder på en del og viser den med kroppen. Sæt delene sammen, og prøv den. Hvad skal den hedde?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:class-rules",
+     "type": "K-712",
+     "pause": "Bank på døren, tør fødderne, og sæt jer, som om I er på besøg."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-357"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336",
+     "spare": true,
+     "together": "Varm stol: Et barn sidder i midten og er en, I har talt om i dag, for eksempel en buschauffør. De andre stiller tre spørgsmål, og barnet svarer, som den person ville. Så er det en ny i midten."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-late",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-forar",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: forår",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, forår",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, forår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:our-place-long-ago",
+     "type": "K-105",
+     "spare": true,
+     "together": "Fire hjørner, fire steder: Hjørnerne er biblioteket, stranden, skoven og svømmehallen. Sig noget, man gør, for eksempel »læse« eller »bade«. Børnene går derhen, hvor det passer. Nogle ting passer to steder."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:pretend-bakery",
+     "type": "K-888",
+     "pause": "Gå på stedet, og stop, når jeg siger »rødt«. Grønt! Rødt! Grønt! Sæt jer."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "K-377"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-387",
+     "spare": true,
+     "together": "Hvem gør hvad nu? Fem ting skal gøres, før I går: samle blyanter, skubbe stole ind, slukke lys. Børnene vælger selv en opgave og går i gang. Mød hinanden i kredsen igen, og se på det pæne rum."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-1",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-1",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 1",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 1",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 1: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Navnet får en bevægelse: Et barn siger sit navn og gør noget til, for eksempel et hop eller et vink. Alle siger navnet og gør det samme. Gå hele kredsen rundt. Den, der hellere vil hviske, gør det, og så hvisker alle."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:me-and-a-friend",
+     "type": "K-750",
+     "pause": "Gå på stedet, og stop, når jeg siger »rødt«. Grønt! Rødt! Grønt! Sæt jer."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:harvest-festival",
+     "type": "K-964"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "k396",
+     "title": "Tegn en plante trin for trin",
+     "spare": true,
+     "together": "Farvel med navn: Én efter én rundt i kredsen: »Farvel, Aya.« Den, der hører sit navn, vinker og siger det næste. Går et navn i glemmebogen, siger barnet det selv. Til sidst siger alle farvel til dig."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-2",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-2",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 2",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 2",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 2: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-408",
+     "level": "easy",
+     "pin": "labyrintopgaver-let-k408-2$",
+     "spare": true,
+     "together": "Hvor er det henne? Du er ny på skolen. »Hvor hænger jakkerne? Hvor er bøgerne?« Børnene peger, alle på én gang. Peg forkert med vilje, så de kan rette dig. Til sidst siger de, hvad du absolut skal vide."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:greet-ask-and-tell",
+     "type": "K-922",
+     "pause": "Cykl i luften med benene, ring med klokken, og hold ind til siden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:class-rules",
+     "type": "K-712"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209",
+     "spare": true,
+     "together": "Det så jeg: »I dag så jeg en, der holdt døren.« Sig tre venlige ting, du har lagt mærke til, uden at sige hvem. Lad så børnene sige noget, de har set. Slut, mens der stadig er flere."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-3",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-3",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 3",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 3",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 3: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "k397",
+     "title": "Find tre fejl: Tiger i junglen",
+     "spare": true,
+     "together": "Reglen, jeg glemte: Gør noget, man ikke gør i klassen: læg benene på bordet, tal i munden på nogen. Børnene klapper, når de opdager det, og siger reglen. Lav fem fejl. Den femte er meget lille."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:me-and-a-friend",
+     "type": "K-750",
+     "pause": "Bær en meget tung kasse hen til bordet, sæt den ned, og tør panden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fish-to-table",
+     "type": "K-312",
+     "spare": true,
+     "together": "Klods for klods: Hvert barn lægger en klods i kassen og siger ét ord om dagen: »sjov«, »lang«, »maling«. Man må sige det samme som en anden. Når kassen er fuld, sætter to børn den på plads sammen."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-4",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-4",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 4",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 4",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 4: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "k396",
+     "title": "Tegn en slange trin for trin",
+     "spare": true,
+     "together": "Bolden siger goddag: Trill en bold hen til et barn, og sig: »Goddag, Noah.« Barnet svarer og triller den videre med et nyt navn. Når alle har fået den, prøver I at trille den samme vej tilbage."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:places-on-the-school-map",
+     "type": "K-812",
+     "pause": "Mal en stor væg med hele armen: op og ned, og så med den anden arm."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:school-helpers",
+     "type": "K-725"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209",
+     "spare": true,
+     "together": "Hvem sidder her? Alle ser på kredsen. Så lukker de øjnene, og to børn bytter plads. »Hvem har byttet?« Gør det fire gange. Den sidste gang er det kun ét barn, der har flyttet sin fod."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-5",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-5",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 5",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 5",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 5: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214",
+     "spare": true,
+     "together": "Pladsen ved siden af: En stol i kredsen er tom. Barnet ved siden af siger: »Her er en plads til Karla.« Karla kommer, og alle siger »velkommen«. Nu er der en ny tom stol. Sørg for, at alle bliver kaldt på."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:me-and-a-friend",
+     "type": "K-887",
+     "pause": "Tag tøj på til en fest, og dans i ti sekunder. Så stopper musikken."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:kind-words",
+     "type": "K-709"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:making-a-new-friend",
+     "type": "K-807",
+     "spare": true,
+     "together": "En hånd oven på en hånd: Stå tæt. Læg én hånd ind i midten, den næste ovenpå, så langt I kan nå. Tæl til tre, og løft dem alle med et »hej«. Den, der ikke vil røre, holder sin hånd over."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-6",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-6",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 6",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 6",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 6: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "spare": true,
+     "together": "Hvad skal jeg bruge? Du vil male, men har glemt alt. »Hvad mangler jeg?« Børnene henter penslen, der ikke er der, og viser, hvordan den bliver båret. Gør det samme med at klippe og at spille bold."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:greet-ask-and-tell",
+     "type": "K-922",
+     "pause": "Ro over søen sammen. Alle læner sig frem og tilbage på samme tid."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:put-materials-back",
+     "type": "K-871"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:autumn-finds-sort",
+     "type": "K-745",
+     "spare": true,
+     "together": "Det rolige tog: Et barn kører langsomt rundt om kredsen og standser ved et andet, der stiger på. Toget bliver længere og mere og mere stille. Når alle er med, holder det ved stolene. Endestation."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-7",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-7",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 7",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 7",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 7: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp kalkunen hen til majskolben",
+     "spare": true,
+     "together": "Trafikken i klassen: Læg to sjippetove som en vej. Halvdelen er fodgængere, resten biler. »Hvem holder tilbage?« De stopper, ser hinanden og går. Byt roller. Bilerne kører i gangfart hele tiden."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:me-and-a-friend",
+     "type": "K-887",
+     "pause": "Ræk op efter noget på den øverste hylde, og læg det i kurven på gulvet."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:school-helpers",
+     "type": "K-725"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-420",
+     "spare": true,
+     "together": "Grønt til at gå: Rækken er en gade. Du siger, hvem der har grønt: »alle, der har snørebånd« eller »alle, der har hætte«. De går over til den anden side, efter at de har set sig for. Til sidst er alle ovre."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-8",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-8",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 8",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 8",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 8: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "spare": true,
+     "together": "Hjelmen på: Fortæl, hvor I er på vej hen, og lad børnene tage det på, der skal til: »Vi cykler til skoven. Vi sejler. Vi går hjem i mørke.« Tag det langsomt på i luften, og hør, om alle spænder siger klik."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:road-safety",
+     "type": "K-373",
+     "pause": "Hils til højre, hils til venstre, og buk for hele klassen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:put-materials-back",
+     "type": "K-871"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:our-tree-through-the-year",
+     "type": "K-962",
+     "spare": true,
+     "together": "Lyde på vejen: Sid med lukkede øjne. Du laver en lyd: en cykelklokke, en bil, der bremser, skridt. Børnene viser med hånden: stop eller gå. Slut med en vej, hvor der er helt stille, og kig så op."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-9",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-9",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 9",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 9",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 9: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-385",
+     "spare": true,
+     "together": "Den lange bus: Stolene står to og to. Du er chauffør, og børnene stiger på, siger goddag og finder en plads. I svingene læner alle sig. Hvem rejser sig for den gamle dame? Lad et barn køre hjem igen."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:school-day-and-sfo",
+     "type": "K-559",
+     "pause": "Vend jer om, og se på væggen bagved. Vend jer tilbage. Hvad så I?"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:class-rules",
+     "type": "K-712"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322",
+     "spare": true,
+     "together": "Jakken går rundt: Send en jakke rundt, og lad hvert barn røre ved den og sige ét sted, det er rart at blive set. Den sidste hænger den på plads. Hvor på jakken ville I sætte noget, der skinner?"
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-10",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-10",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 10",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 10",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 10: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp papegøjen hen til bananen",
+     "spare": true,
+     "together": "Mørk vej: Sluk lyset i den ene side af rummet. Et barn går dér, og de andre siger, hvad de kan se. Så tager barnet noget hvidt eller blankt i hånden. »Hvad er nemmest at få øje på nu?« Lad flere prøve."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:safe-places-to-play",
+     "type": "K-804",
+     "pause": "Vask vinduer: store cirkler med den ene hånd, små med den anden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "spare": true,
+     "together": "Næste station: Sæt jer to og to som i et tog. Du siger, hvor det holder: »Skoven! Stranden!« Børnene kigger ud ad vinduet og fortæller hinanden, hvad de ser. Efter fem stationer er I tilbage ved skolen."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-11",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-11",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 11",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 11",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 11: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-236",
+     "spare": true,
+     "together": "Skilte af arme: Lav et skilt med kroppen: stop, gå, pas på. Børnene gør det, skiltet siger. Lad dem opfinde et nyt til klassen, for eksempel »her listes«. Stil et barn ved døren som skilt."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:safety-gear",
+     "type": "K-803",
+     "pause": "Bank på døren, tør fødderne, og sæt jer, som om I er på besøg."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:kind-words",
+     "type": "K-709"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207",
+     "spare": true,
+     "together": "Vis vej til en stol: Et barn går hen til en stol, som de andre har valgt i smug. De nynner højere, når det er tæt på, og lavere, når det går væk. Alle stole kan være den rigtige. Tag fire ture."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-12",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-12",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 12",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 12",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 12: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075",
+     "spare": true,
+     "together": "Hvem har brug for hvad? Fortæl små historier: »En mand har armene fulde. En pige kan ikke nå hylden.« To børn spiller hjælpen. De spørger først. Klap for alle måder, der virker."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:road-safety",
+     "type": "K-369",
+     "pause": "Giv dig selv et klap på skulderen, og vink så til en på den anden side."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:safe-places-to-play",
+     "type": "K-804"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355",
+     "spare": true,
+     "together": "Noget at give: Form en lille gave i luften, og ræk den til den ved siden af. Barnet pakker den op, siger, hvad det blev til, og siger tak. Giv ikke de samme gaver: De er alle forskellige."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-13",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-13",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 13",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 13",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 13: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-426",
+     "spare": true,
+     "together": "Alle får en tur: Sæt en tromme eller en kasse midt i kredsen. Hvordan sørger vi for, at alle når at prøve? Lad børnene finde en måde, og brug den. Den, der venter, klapper takten til den, der spiller."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:me-and-a-friend",
+     "type": "K-887",
+     "pause": "Gå på stedet, og stop, når jeg siger »rødt«. Grønt! Rødt! Grønt! Sæt jer."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:fair-for-everyone",
+     "type": "K-721"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:hygiene-habits",
+     "type": "K-380",
+     "spare": true,
+     "together": "Lige lang tid: Du har en ting, som alle vil holde. Tæl til tre i kor for hvert barn, og så går den videre. Fik alle lige lang tid? Hvordan ved I det? Læg tingen tilbage, hvor den kom fra."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-14",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-14",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 14",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 14",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 14: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075",
+     "spare": true,
+     "together": "Noget, alle børn må: Sig: »Alle børn må lege.« Alle rejser sig og leger i ti sekunder. »Alle børn må sige, hvad de synes.« De siger noget i munden på hinanden. »Alle børn må hvile sig.« Find to mere sammen."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:wants-needs",
+     "type": "K-212",
+     "pause": "Cykl i luften med benene, ring med klokken, og hold ind til siden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:rights-of-every-child",
+     "type": "K-751"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322",
+     "spare": true,
+     "together": "Den vigtige stemme: Giv en blyant rundt som mikrofon. Den, der har den, siger noget, børn skal have lov til. De andre lytter helt til ende. Man må sende den videre uden ord. Slut med en klapsalve."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-15",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-15",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 15",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 15",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 15: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-426",
+     "spare": true,
+     "together": "Det fælles hus: Hvert barn lægger én klods. Huset er klassens, og man siger, hvad ens klods er: en dør, et værelse, en skorsten. Ingen flytter en andens klods uden at spørge. Hvad kom der ud af det?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:safety-gear",
+     "type": "K-803",
+     "pause": "Bær en meget tung kasse hen til bordet, sæt den ned, og tør panden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:kind-words",
+     "type": "K-709"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animals-prepare-for-winter",
+     "type": "K-963",
+     "spare": true,
+     "together": "Hjælp til en skildpadde: Læg en bamse på ryggen midt i kredsen. »Den kan ikke komme rundt selv.« Et barn spørger den først og hjælper så. Læg den et nyt sted, hvor den ikke kan nå noget. Tre får lov."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-16",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-16",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 16",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 16",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 16: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Jeg stemmer med fødderne: »Skal vi synge en hurtig sang eller en langsom?« Børnene går til hver sin side. Tæl, og syng det, der fik flest. De andre synger med, og næste gang vælger I på ny."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:children-conference",
+     "type": "K-966",
+     "pause": "Mal en stor væg med hele armen: op og ned, og så med den anden arm."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:fair-for-everyone",
+     "type": "K-721"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-076",
+     "spare": true,
+     "together": "Flest og alligevel alle: Stem om, hvordan I skal gå til jeres pladser: baglæns, på tæer eller som robotter. Tæl hænderne. Gå på den måde, der fik flest, og brug de to andre på vejen ud ad døren."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-17",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-17",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 17",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 17",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 17: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-428",
+     "title": "Tøjbutikken",
+     "spare": true,
+     "together": "Vennen bag tæppet: Hold et tæppe op mellem to børn. De siger skiftevis noget til hinanden, for eksempel navnet på en leg. »Hvad vil de begge to gerne lege?« Så falder tæppet. Tre par når det."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:rights-of-every-child",
+     "type": "K-751",
+     "pause": "Tag tøj på til en fest, og dans i ti sekunder. Så stopper musikken."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:safe-places-to-play",
+     "type": "K-804"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "spare": true,
+     "together": "Et ord i øret: Hvisk et venligt ord til den ved siden af. Det går videre, ét øre ad gangen, til det er hos dig. Sig det højt. Kom det hele vejen rundt uden at blive til noget andet? Et barn vælger det næste ord."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-18",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-18",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 18",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 18",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 18: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322",
+     "spare": true,
+     "together": "Nissen i klassen: Læg en rød hue eller et rødt stykke papir på et barns stol, mens alle ser væk. »Hvem har nissen drillet?« Barnet finder på noget venligt, nissen skal gøre i stedet for. Så er den næste stol valgt."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:children-conference",
+     "type": "K-966",
+     "pause": "Ro over søen sammen. Alle læner sig frem og tilbage på samme tid."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:helping-others",
+     "type": "K-786"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:nature-pattern-mat",
+     "type": "K-154",
+     "spare": true,
+     "together": "Lys i en ring: Sid tæt, og hold hænderne, som om der stod et lys i dem. Syng en vintersang, I kender, først højt og så så lavt, at man kan høre åndedraget. Sæt lysene midt på gulvet, og pust."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-19",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-19",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 19",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 19",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 19: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-423",
+     "title": "Festhatte",
+     "spare": true,
+     "together": "Festen uden navn: »I dag holder vi en fest, der ikke findes.« Hvad hedder den? Hvad har man på? Hvordan hilser man? Børnene bestemmer én ting ad gangen, og I gør det alle sammen med det samme."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:rights-of-every-child",
+     "type": "K-751",
+     "pause": "Ræk op efter noget på den øverste hylde, og læg det i kurven på gulvet."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:school-day-and-sfo",
+     "type": "K-559"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:tooth-brushing",
+     "type": "K-968",
+     "spare": true,
+     "together": "Festen er slut: Pak festen sammen: Tag hatten af, fold dugen, sluk musikken, luk døren. Hvert barn rydder én ting væk, som det finder på. »Hvad var det sjoveste, vi legede?« Tre børn svarer."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-20",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-20",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 20",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 20",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 20: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "spare": true,
+     "together": "Sangen på besøg: Lær hinanden en sang, som klassen kan, og du ikke kender. Børnene er lærere: De siger ordene, og du gør dig umage. Syng den bagefter sammen, og hop på det sidste ord."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:children-conference",
+     "type": "K-966",
+     "pause": "Hils til højre, hils til venstre, og buk for hele klassen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:sky-objects",
+     "type": "K-097"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:weather-ready",
+     "type": "K-690",
+     "spare": true,
+     "together": "En sang på tæer: Syng den sang, klassen er mest glad for, med fødderne: Tramp takten uden stemme. Hvem kan høre, hvor I er i verset? Syng det sidste ord højt alle sammen på én gang."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-21",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-21",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 21",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 21",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 21: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "title": "Slikbutikken",
+     "spare": true,
+     "together": "Verdens største spørgsmål: »Hvor ender himlen? Hvorfor er der dage?« Vælg ét. Alle, der vil, siger, hvad de tror, og ingen har forkert. Du siger også: »Det ved jeg ikke.« Lad spørgsmålet blive hængende."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:germs-spread-vaccines-help",
+     "type": "K-901",
+     "pause": "Vend jer om, og se på væggen bagved. Vend jer tilbage. Hvad så I?"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:be-seen",
+     "type": "K-997"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Spørgsmålet på snoren: Stil et spørgsmål, som ingen kan svare helt på: »Hvor bliver tiden af?« Alle tænker, mens du tæller til ti. To børn siger noget. Spørgsmålet må gå med ud i frikvarteret."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-22",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-22",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 22",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 22",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 22: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "Danmark er her: Sæt et stykke papir på gulvet som Danmark. »Hvor er der vand? Hvor kan man bygge et hus?« Børnene stiller klodser og bamser på det. Peg på, at der er vand næsten hele vejen rundt."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "P:our-flag",
+     "type": "K-156",
+     "pause": "Vask vinduer: store cirkler med den ene hånd, små med den anden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:flashlight-shadows",
+     "type": "K-967"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021",
+     "spare": true,
+     "together": "Hvad er rødt og hvidt? Led med øjnene i rummet efter noget rødt og noget hvidt. Peg, når du siger til. Find så noget med et kors eller en firkant. Til sidst hejser I et flag i luften, langsomt og helt op."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-23",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-23",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 23",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 23",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 23: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-386",
+     "spare": true,
+     "together": "Udklædt i luften: Du tager et kostume på, uden at nogen kan se det: en stor hat, en kappe, et sværd. »Hvem er jeg?« Børnene gætter. Så går hele klassen i optog, hver som den, man helst vil være i dag."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:fastelavn",
+     "type": "K-178",
+     "pause": "Bank på døren, tør fødderne, og sæt jer, som om I er på besøg."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:wind-watch",
+     "type": "K-688"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "spare": true,
+     "together": "Masken af: Hold hænderne for ansigtet som en maske, og vær en anden: en konge, en løve, en gammel troldmand. Når du siger »nu«, tager alle masken af og er sig selv. »Goddag, det var rart at se jer.«"
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-24",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-24",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 24",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 24",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 24: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 13",
+     "spare": true,
+     "together": "Sikke et uheld: Lad en bunke papir falde. »Åh nej, det var et uheld!« Børnene viser, hvad man kan gøre: samle op og sige »det gør ikke noget«. Fortæl om to uheld til, og lad børnene spille hjælpen."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "P:our-flag",
+     "type": "K-156",
+     "pause": "Giv dig selv et klap på skulderen, og vink så til en på den anden side."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:push-pull",
+     "type": "K-694"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296",
+     "spare": true,
+     "together": "Undskyld, sagde bjørnen: Fortæl om en bjørn, der kom til at træde på en myretue. Hvad gjorde den så? Børnene finder på, hvordan bjørnen kan gøre det godt igen, og viser det. Myrerne bestemmer, om det er nok."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-25",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-25",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 25",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 25",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 25: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-387",
+     "spare": true,
+     "together": "Ansigtsmaleren: Lav et ansigt uden at sige noget: overrasket, søvnigt, stolt. Børnene laver det samme og siger, hvad der kunne være sket for den person. Det er en leg, og alle gæt er gode."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:fastelavn",
+     "type": "K-178",
+     "pause": "Gå på stedet, og stop, når jeg siger »rødt«. Grønt! Rødt! Grønt! Sæt jer."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:light-helps-us-see",
+     "type": "K-898"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "Trøst til en bamse: Bamsen har ligget alene i hjørnet. Send den rundt. Hvert barn gør én lille ting for den: retter dens ører, siger et ord, vugger den. Den, der ikke vil, giver den bare videre."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-26",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-26",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 26",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 26",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 26: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296",
+     "spare": true,
+     "together": "To vil have den samme: To dukker eller bamser vil sidde på samme pude. De skændes med små stemmer. Børnene siger »stop« og kommer med et forslag. Prøv det med bamserne. Virker det? Ellers finder I et nyt."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:magnets-push-and-pull",
+     "type": "K-897",
+     "pause": "Cykl i luften med benene, ring med klokken, og hold ind til siden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:scientist-tools",
+     "type": "K-896"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-021",
+     "spare": true,
+     "together": "Hænder, der bygger: Sæt jeres næver oven på hinanden to og to, til I har et tårn. Tag det forsigtigt ned igen, nedefra. Gør det uden at tale. Hvordan fandt I ud af, hvem der skulle flytte først?"
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-27",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-27",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 27",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 27",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 27: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-422",
+     "spare": true,
+     "together": "Broen for alle: Børnene står på række med let spredte ben. Den bagerste kravler igennem, stiller sig forrest, og så er det den næste. Hvem hellere vil, går langs siden og siger »værsgo«. Broen flytter sig gennem rummet."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:making-a-new-friend",
+     "type": "K-807",
+     "pause": "Bær en meget tung kasse hen til bordet, sæt den ned, og tør panden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-141"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 14",
+     "spare": true,
+     "together": "Kender du den her plads? Alle bytter til en stol, de ikke plejer at sidde på. Se jer om. »Hvad kan man se herfra, som man ikke kan se fra sin egen?« Fire børn fortæller. Gå hjem igen."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-28",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-28",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 28",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 28",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 28: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Gæt den gode gerning: Gør noget venligt uden ord: hold en dør, rejs en stol op, giv plads. Børnene siger, hvad det var. Så hvisker du en god gerning til to børn, og de viser den for de andre."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "P:our-flag",
+     "type": "K-156",
+     "pause": "Mal en stor væg med hele armen: op og ned, og så med den anden arm."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:repair-not-throw-away",
+     "type": "K-976"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336",
+     "spare": true,
+     "together": "Tak, fordi du: Du begynder: »Tak, fordi du samlede bøgerne op, Sofie.« Hold jer til ting, man har gjort i dag. Børnene siger det til en i kredsen. Hold øje med, at alle får mindst ét tak."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-29",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 29",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 29",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 29: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-421",
+     "spare": true,
+     "together": "Bedstemors legetøj: Tegn en kugle, en top og en gynge af reb på tavlen. »Hvordan legede man med det?« Leg det i luften: tril, snur, gyng. Hvad leger I med, som også kunne have været der dengang?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:electricity-detectives",
+     "type": "K-975",
+     "pause": "Tag tøj på til en fest, og dans i ti sekunder. Så stopper musikken."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-141"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 15",
+     "spare": true,
+     "together": "Lyset i den gamle stue: Sluk lampen. »Nu er der kun et stearinlys på bordet.« Ryk tættere sammen, og fortæl med lav stemme, hvad man lavede sådan en aften: strikkede, sang, lavede skyggedyr. Vis et skyggedyr."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-30",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 30",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 30",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 30: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "Dengang jeg var baby: Kravl, rok, gå usikkert, løb. Du siger et tal, og børnene bevæger sig, som man gør, når man er så gammel. Ved hundrede går alle langsomt med stok og er meget kloge."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:good-for-tomorrow",
+     "type": "K-778",
+     "pause": "Ro over søen sammen. Alle læner sig frem og tilbage på samme tid."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:peel-to-soil",
+     "type": "K-151"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296",
+     "spare": true,
+     "together": "Den gamle klokke: Du er et stort ur og svinger med armen: tik, tak. Børnene tager takten op. Slå så klokken seks, og tæl slagene sammen. Uret går langsommere og langsommere og er til sidst gået i stå."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-31",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-31",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 31",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 31",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 31: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-425",
+     "spare": true,
+     "together": "Klassens tidsmaskine: Sæt jer tæt i kredsen. »Fem, fire, tre, to, én!« Døren går op, og I er i en by uden biler og lamper. »Hvad hører vi? Hvad mangler?« Skru så tiden frem til nu, og sig, hvad der er tændt."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:human-life-cycle",
+     "type": "K-471",
+     "pause": "Ræk op efter noget på den øverste hylde, og læg det i kurven på gulvet."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:long-ago-today",
+     "type": "K-716"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-357",
+     "spare": true,
+     "together": "Billedet på væggen: Stil jer op, som om nogen skal tage et meget gammelt billede. Dengang stod man stille længe. Tæl til tyve, uden at nogen griner. Bagefter tager I et nyt, hvor alle gør, hvad de vil."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-32",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-32",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 32",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 32",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 32: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 16",
+     "spare": true,
+     "together": "Noget gammelt, noget nyt: Find en ting i klassen, der ser gammel ud, og en, der ser ny ud. »Hvordan kan man se det?« Kig efter ridser, farver og slid. Læg tingene i en række, fra den ældste til den nyeste, som I tror."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:our-place-long-ago",
+     "type": "K-105",
+     "pause": "Hils til højre, hils til venstre, og buk for hele klassen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:electricity-detectives",
+     "type": "K-975"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:good-for-tomorrow",
+     "type": "K-778",
+     "spare": true,
+     "together": "Hvad gemmer vi? »Om hundrede år åbner nogen en kasse fra vores klasse. Hvad skal ligge i den?« Hvert barn siger én ting og lægger den i. Luk låget sammen, og gem kassen under gulvet."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-33",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-33",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 33",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 33",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 33: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-387",
+     "spare": true,
+     "together": "Byen vågner: Hvert barn vælger en, der arbejder tidligt: en bager, et avisbud, en buschauffør. Alle sover. Du siger, hvad klokken er, og så begynder den første. Til sidst er hele byen i gang på én gang."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:human-life-cycle",
+     "type": "K-471",
+     "pause": "Vend jer om, og se på væggen bagved. Vend jer tilbage. Hvad så I?"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:long-ago-today",
+     "type": "K-716"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-366",
+     "spare": true,
+     "together": "Byen går i seng: I er alle noget i byen: en butik, en bus, et springvand. Du går en aftentur og siger, hvad der lukker. Det, du nævner, bliver stille. Kun én gadelygte er tændt til sidst. Hvem er den?"
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-34",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-34",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 34",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 34",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 34: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:our-place-long-ago",
+     "type": "K-105",
+     "spare": true,
+     "together": "Hvad er til salg? Læg tre ting på et bord, der er en butik. Et barn er kunde og siger ikke, hvad det vil have, men hvad det skal bruge det til. Den, der sælger, finder det rigtige og siger pris og tak."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "pause": "Vask vinduer: store cirkler med den ene hånd, små med den anden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:birds-that-leave",
+     "type": "K-158"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296",
+     "spare": true,
+     "together": "Penge tilbage: Du køber noget, der ikke findes: en sky, et kilo sang. Barnet i butikken siger prisen. Klap den: tre klap er tre kroner. Tak og farvel. Lad fire børn sælge noget mærkeligt."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-35",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-35",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 35",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 35",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 35: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-419",
+     "spare": true,
+     "together": "Den hemmelige arbejder: Et barn viser et arbejde, og de andre spørger: »Er du ude? Har du bil? Hjælper du nogen?« Barnet nikker eller ryster på hovedet. Efter fem spørgsmål gætter alle på én gang."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:town-and-country",
+     "type": "K-777",
+     "pause": "Bank på døren, tør fødderne, og sæt jer, som om I er på besøg."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:neighborhood-map",
+     "type": "K-723"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "Når jeg går på arbejde: Rejs jer, og gør jer klar til et arbejde: støvler, kittel, hjelm eller slips. Gå ét skridt ind i kredsen, og sig, hvad I er. Når arbejdsdagen er slut, hænger I det hele op."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-36",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-36",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 36",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 36",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 36: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:tally-marks",
+     "type": "K-025",
+     "spare": true,
+     "together": "Kør efter pilen: Læg pile af papir på gulvet, eller tegn dem med fingeren i luften. Et barn går, hvor pilen peger. Så lægger de andre en ny vej, der ender ved vinduet. Går den rundt i ring?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:transport-flying",
+     "type": "K-206",
+     "pause": "Giv dig selv et klap på skulderen, og vink så til en på den anden side."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:pretend-bakery",
+     "type": "K-888"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-366",
+     "spare": true,
+     "together": "Et kort i hånden: Kør med fingeren i håndfladen: ud ad døren, rundt om hjørnet, hen til et sted, I kender på skolen. Lad en ven gætte, hvor I endte. Bytter I hånd, er der en ny vej."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-37",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-37",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 37",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 37",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 37: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-423",
+     "title": "Krokodillefloden",
+     "spare": true,
+     "together": "Min maskine på arbejde: Fem børn er en maskine i byen: en vaskehal, en kran, en brødovn. Hver har sin bevægelse og lyd. De andre gætter. Når nogen trykker på knappen, stopper den."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "pause": "Gå på stedet, og stop, når jeg siger »rødt«. Grønt! Rødt! Grønt! Sæt jer."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:neighborhood-map",
+     "type": "K-723"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 17",
+     "spare": true,
+     "together": "Her bor alle: Tegn et langt hus på tavlen med mange vinduer. Hvert barn tegner noget i et vindue: et dyr, en plante, en lampe. Hvem mon bor dér? Sig godnat til huset, og gør vinduerne mørke, ét ad gangen."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-38",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-38",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 38",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 38",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 38: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "spare": true,
+     "together": "Det kan jeg nu: Hvert barn viser noget, det har øvet sig på i år: at hinke, at tælle, at fløjte, at vente. Alle gør det efter. Det behøver ikke at være svært, og man må også vise det sammen med en ven."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:birds-eye-view",
+     "type": "K-377",
+     "pause": "Cykl i luften med benene, ring med klokken, og hold ind til siden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:town-and-country",
+     "type": "K-777"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:living-nonliving",
+     "type": "K-201",
+     "spare": true,
+     "together": "Endnu: »Jeg kan ikke stå på hænder.« Børnene råber: »Endnu!« Du siger tre ting mere, og de svarer. Så siger de, der har lyst, en sætning, og hele kredsen svarer dem. Slut med noget, I kan: at sidde stille."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-39",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-39",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 39",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 39",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 39: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-431",
+     "title": "Fiskerihavnen",
+     "spare": true,
+     "together": "Et råd til de nye: »Til august kommer der nye børn i denne klasse. Hvad er rart at vide?« Saml rådene, og skriv dem på tavlen med en lille tegning til hvert. Sig dem højt sammen til sidst."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:transport-flying",
+     "type": "K-206",
+     "pause": "Bær en meget tung kasse hen til bordet, sæt den ned, og tør panden."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:kita-garden",
+     "type": "K-972"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:caterpillar-to-butterfly",
+     "type": "K-996",
+     "spare": true,
+     "together": "Stolene siger tak: Læg en hånd på bordet, stolen, bogen, og sig tak for i år. »Tak, stol, fordi du holdt til det.« Hvert barn vælger én ting i rummet. Gå på tæer hen til den og hjem igen."
+    }
+   ]
+  },
+  {
+   "id": "dasam0-skoleuge-40",
+   "slug": "vikartime-faellesskab-og-hverdag-boernehaveklassen-skoleuge-40",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i fællesskab og hverdag, børnehaveklassen: skoleuge 40",
+   "metaTitle": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 40",
+   "metaDescription": "Vikartime i fællesskab og hverdag til 0. klasse, skoleuge 40: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Skriv tallet 18",
+     "spare": true,
+     "together": "Hele året på fem minutter: Leg det, I husker: første skoledag, blade, mørke, sne, forår, sol. Du siger måneden, og børnene viser noget, klassen lavede. Slut med en sommer, hvor alle ligger i græsset."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:town-and-country",
+     "type": "K-777",
+     "pause": "Mal en stor væg med hele armen: op og ned, og så med den anden arm."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:pretend-bakery",
+     "type": "K-888"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:birds-that-leave",
+     "type": "K-158",
+     "spare": true,
+     "together": "God sommer i kæde: Et barn giver et tegn på god sommer: et vink, en sol af arme. Den næste gør det og lægger sit eget til. De sidste har en lang række. Til sidst gør alle hele kæden sammen."
+    }
+   ]
   }
  ]
 }

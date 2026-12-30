@@ -2,6 +2,83 @@
  "$comment": "Børnehaveklassen (0. klasse), natur, krop og sundhed: the Danish year authored 2026-12-28 on Fælles Mål (BEK 1715 of 2024) and the guiding skill areas of Fælles Mål 2019. See docs/daily-teaching-system/year/YEAR-ADAPT.da.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Danish page yet waits for the sibling (sibling list there).",
  "units": [
   {
+   "id": "dak-nat-mad",
+   "slug": "mad-fra-mark-og-hav-boernehaveklassen",
+   "title": "Mad fra mark, have og hav",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Mad i 0. klasse: fra jord til bord | Undervisningsforløb",
+   "metaDescription": "Mad i børnehaveklassen: {L} lektioner over {W} uger om, hvor maden kommer fra, hvordan vi dækker bord, og hvordan vi passer på en ven med allergi.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "title": "Vi høster: Hvor voksede maden?",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "title": "Frugt og grøntsager",
+     "line": "BH.0.K3 BH.0.K5"
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209"
+     ],
+     "title": "Kæledyr, husdyr og vilde dyr",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:from-the-farm-not-the-factory",
+     "types": [
+      "K-094"
+     ],
+     "title": "Fra koen til køleskabet: Mælken kommer ikke fra fabrikken",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:fish-to-table",
+     "types": [
+      "K-312"
+     ],
+     "title": "Fra havnen til middagsbordet",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "title": "Hverdagsmad og festmad",
+     "line": "BH.0.K5 SSF.3.K1"
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "title": "Vi dækker bord og smører rugbrød",
+     "line": "BH.0.K6 BH.0.K5"
+    },
+    {
+     "point": "K:food-allergies-keep-friends-safe",
+     "types": [
+      "K-802"
+     ],
+     "title": "Allergi: Vi passer på hinanden",
+     "line": "BH.0.K6 FAE.3.K2"
+    }
+   ]
+  },
+  {
    "id": "dak-nat-efteraar",
    "slug": "efteraar-i-skoven-boernehaveklassen",
    "title": "Efterår i skoven: blade, dyr og svampe",
@@ -9,7 +86,7 @@
    "subject": "science",
    "metaTitle": "Efterår i 0. klasse: skoven | Undervisningsforløb",
    "metaDescription": "Skovtur med børnehaveklassen: {L} lektioner over {W} uger, hvor børnene samler og sorterer fund, følger et træ og ser, hvordan dyrene gør sig klar til vinter.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "K:autumn-finds-sort",
@@ -59,83 +136,6 @@
      ],
      "title": "Dyrene gør sig klar til vinter",
      "line": "BH.0.K3"
-    },
-    {
-     "point": "K:animal-groups-homes",
-     "types": [
-      "K-204",
-      "K-209"
-     ],
-     "title": "Kæledyr, husdyr og vilde dyr",
-     "line": "BH.0.K3"
-    }
-   ]
-  },
-  {
-   "id": "dak-nat-mad",
-   "slug": "mad-fra-mark-og-hav-boernehaveklassen",
-   "title": "Mad fra mark, have og hav",
-   "grade": "K",
-   "subject": "science",
-   "metaTitle": "Mad i 0. klasse: fra jord til bord | Undervisningsforløb",
-   "metaDescription": "Mad i børnehaveklassen: {L} lektioner over {W} uger om, hvor maden kommer fra, hvordan vi dækker bord, og hvordan vi passer på en ven med allergi.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "K:harvest-festival",
-     "types": [
-      "K-964"
-     ],
-     "title": "Vi høster: Hvor voksede maden?",
-     "line": "BH.0.K3"
-    },
-    {
-     "point": "K:fruit-vegetable",
-     "types": [
-      "K-202"
-     ],
-     "title": "Frugt og grøntsager",
-     "line": "BH.0.K3 BH.0.K5"
-    },
-    {
-     "point": "K:from-the-farm-not-the-factory",
-     "types": [
-      "K-094"
-     ],
-     "title": "Fra koen til køleskabet: Mælken kommer ikke fra fabrikken",
-     "line": "BH.0.K3"
-    },
-    {
-     "point": "K:fish-to-table",
-     "types": [
-      "K-312"
-     ],
-     "title": "Fra havnen til middagsbordet",
-     "line": "BH.0.K3"
-    },
-    {
-     "point": "K:healthy-food",
-     "types": [
-      "K-203"
-     ],
-     "title": "Hverdagsmad og festmad",
-     "line": "BH.0.K5 SSF.3.K1"
-    },
-    {
-     "point": "K:shared-meal",
-     "types": [
-      "K-969"
-     ],
-     "title": "Vi dækker bord og smører rugbrød",
-     "line": "BH.0.K6 BH.0.K5"
-    },
-    {
-     "point": "K:food-allergies-keep-friends-safe",
-     "types": [
-      "K-802"
-     ],
-     "title": "Allergi: Vi passer på hinanden",
-     "line": "BH.0.K6 FAE.3.K2"
     }
    ]
   },
@@ -147,7 +147,7 @@
    "subject": "science",
    "metaTitle": "Kroppen i 0. klasse: sanser og sundhed | Forløb",
    "metaDescription": "Krop og sundhed i børnehaveklassen: {L} lektioner over {W} uger om kroppens dele, sanser, rene hænder, tænder, søvn og bevægelse, som børnene selv vælger.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "K:human-body",
@@ -210,7 +210,9 @@
     },
     {
      "point": "K:choose-how-i-move",
-     "needs": "da-science-1",
+     "types": [
+      "K-605"
+     ],
      "title": "Bevægelsesbånd: Jeg vælger, hvordan jeg bevæger mig",
      "line": "BH.0.K5"
     }
@@ -223,8 +225,8 @@
    "grade": "K",
    "subject": "science",
    "metaTitle": "Lys og mørke i 0. klasse | Undervisningsforløb med forsøg",
-   "metaDescription": "Lys og mørke i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene leger med skygger, tester reflekser og ser på dagen, natten, månen og stjernerne.",
-   "weeks": 2,
+   "metaDescription": "Lys og mørke i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene leger med skygger, prøver reflekser og ser på dagen, natten, månen og stjernerne.",
+   "weeks": 3,
    "points": [
     {
      "point": "K:day-night",
@@ -232,6 +234,14 @@
       "K-208"
      ],
      "title": "Dag og nat",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "K:sky-objects",
+     "types": [
+      "K-097"
+     ],
+     "title": "Himlen: solen, jorden, månen og stjernerne",
      "line": "BH.0.K3"
     },
     {
@@ -243,14 +253,6 @@
      "line": "BH.0.K3"
     },
     {
-     "point": "K:flashlight-shadows",
-     "types": [
-      "K-967"
-     ],
-     "title": "Skyggeleg med lommelygte",
-     "line": "BH.0.K3 BH.0.K4"
-    },
-    {
      "point": "P:be-seen",
      "types": [
       "K-997"
@@ -259,12 +261,12 @@
      "line": "BH.0.K5 FAE.3.K1"
     },
     {
-     "point": "K:sky-objects",
+     "point": "K:flashlight-shadows",
      "types": [
-      "K-097"
+      "K-967"
      ],
-     "title": "Himlen: solen, jorden, månen og stjernerne",
-     "line": "BH.0.K3"
+     "title": "Skyggeleg med lommelygte",
+     "line": "BH.0.K3 BH.0.K4"
     }
    ]
   },
@@ -276,7 +278,7 @@
    "subject": "science",
    "metaTitle": "Vejret i 0. klasse: vind og regn | Undervisningsforløb",
    "metaDescription": "Undervisningsforløb om vejret i børnehaveklassen: {L} lektioner over {W} uger med vejrdagbog, tøj til vejret, vindmåling, regnmåler og is, der smelter.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "K:weather-temperature",
@@ -416,7 +418,7 @@
    "subject": "science",
    "metaTitle": "Affaldssortering i 0. klasse: genbrug | Undervisningsforløb",
    "metaDescription": "Affald og genbrug i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene sorterer affald, afleverer pant, reparerer ting og ser en skræl blive til jord.",
-   "weeks": 2,
+   "weeks": 4,
    "points": [
     {
      "point": "K:recycling",
@@ -478,7 +480,7 @@
    "subject": "science",
    "metaTitle": "Forår i 0. klasse: spirer og smådyr | Undervisningsforløb",
    "metaDescription": "Forår i børnehaveklassen: {L} lektioner over {W} uger, hvor børnene sår og passer planter, holder øje med fuglene og leder efter bænkebidere, regnorme og snegle.",
-   "weeks": 4,
+   "weeks": 6,
    "points": [
     {
      "point": "K:plant-needs",
@@ -505,6 +507,22 @@
      "line": "BH.0.K3"
     },
     {
+     "point": "P:birds-that-leave",
+     "types": [
+      "K-158"
+     ],
+     "title": "Trækfuglene kommer tilbage",
+     "line": "BH.0.K3"
+    },
+    {
+     "point": "P:forest-bingo",
+     "types": [
+      "K-998"
+     ],
+     "title": "Forårsbingo i skoven",
+     "line": "BH.0.K3"
+    },
+    {
      "point": "K:garden-minibeasts",
      "types": [
       "K-973"
@@ -527,22 +545,6 @@
      ],
      "title": "Vi er forsigtige med dyrene",
      "line": "BH.0.K3"
-    },
-    {
-     "point": "P:birds-that-leave",
-     "types": [
-      "K-158"
-     ],
-     "title": "Trækfuglene kommer tilbage",
-     "line": "BH.0.K3"
-    },
-    {
-     "point": "P:forest-bingo",
-     "types": [
-      "K-998"
-     ],
-     "title": "Forårsbingo i skoven",
-     "line": "BH.0.K3"
     }
    ]
   },
@@ -554,7 +556,7 @@
    "subject": "science",
    "metaTitle": "Sommer i 0. klasse: strand og bål | Undervisningsforløb",
    "metaDescription": "Sommer i børnehaveklassen: {L} lektioner over {W} uger om sikkerhed ved vandet, sten fra stranden, solens varme, dyreunger på gården og Sankt Hans-bålet.",
-   "weeks": 2,
+   "weeks": 4,
    "points": [
     {
      "point": "P:safe-at-the-water",
@@ -609,8 +611,8 @@
  ],
  "plans": {
   "K": [
-   "dak-nat-efteraar",
    "dak-nat-mad",
+   "dak-nat-efteraar",
    "dak-nat-krop",
    "dak-nat-lys",
    "dak-nat-vejr",

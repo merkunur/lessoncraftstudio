@@ -6610,5 +6610,642 @@
     }
    }
   ]
+ },
+ "da3-nat-forsker": {
+  "type": "G3-400",
+  "level": 2,
+  "taskA": "papir",
+  "taskB": "sukker",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Læg en plan for forsøget. Vis den med tingene, og fortæl.",
+  "childNote": "Du skal ikke lave forsøget færdigt. Det er planen, du viser.",
+  "teacherNote": "Læg tingene frem i en tilfældig orden: køkkenrulle, tegnepapir, saks, lineal, to glas og et målebæger med vand til tjek A og sukkerknalder, to glas, koldt og lunkent vand, en ske og et ur til tjek B. Vandet er lunkent og aldrig varmt, og ingen smager på noget. Én elev ad gangen, omkring fem minutter. Lad være med at rette planen; spørg kun: »Hvad gør du så?« Resultatet tæller ikke med.",
+  "ui": {
+   "observeLine": "Del {part}: Planlægge et forsøg. Læreren ser og lytter og bruger skemaet på lærersiderne ({n} punkter, 0 til 2 point til hvert).",
+   "obsScoreTitle": "Sådan vurderer du delen »Planlægge et forsøg«",
+   "tpObsPart": "Planlægge et forsøg",
+   "tpObsGridKey": "Det ser og hører du efter, 0 til 2 point til hvert: {list}.",
+   "tpObsLead": "I denne del er der ikke noget at sætte ring om: Eleven lægger en plan for et forsøg og viser den med tingene på bordet. Giv 0, 1 eller 2 point til hvert punkt: Vælg det trin, der ligner det, du ser og hører, mest. Eksemplerne er fra 3. klasse. Vurder tjek A og tjek B på samme måde.",
+   "tpHow3Observe": "Den sidste del vurderer du, mens eleven er i gang, med skemaet på disse sider: 0, 1 eller 2 point til hvert punkt."
+  },
+  "points": [
+   {
+    "id": "forventning",
+    "name": "Siger sin forventning med en grund",
+    "kind": "content",
+    "label": "Forventning",
+    "notYet": {
+     "shows": "Eleven siger ingen forventning eller noget, der ikke handler om forsøget.",
+     "example": "»Jeg tager det gule.«"
+    },
+    "nearly": {
+     "shows": "Eleven siger, hvad der vil ske, men ikke hvorfor.",
+     "example": "»Køkkenrullen. Det er bare sådan.«"
+    },
+    "secure": {
+     "shows": "Eleven siger en forventning og en grund, der passer til.",
+     "example": "»Køkkenrullen, for den er blød og fuld af små huller.«"
+    },
+    "next": {
+     "notYet": "Lektion 1, »Flyder eller synker? Min forsøgsrapport«: Skriv alle forventninger på tavlen, før det næste forsøg begynder.",
+     "nearly": "Lektion 1, »Flyder eller synker? Min forsøgsrapport«: Giv begyndelsen: »Jeg forventer, at …, fordi …«.",
+     "secure": "Eleven finder på et nyt spørgsmål om de samme ting og skriver sin forventning."
+    }
+   },
+   {
+    "id": "ens",
+    "name": "Ændrer én ting og holder resten ens",
+    "kind": "content",
+    "label": "Fair forsøg",
+    "notYet": {
+     "shows": "Eleven ændrer flere ting uden at tænke over det.",
+     "example": "Det ene stykke papir er dobbelt så stort og ligger længere i vandet."
+    },
+    "nearly": {
+     "shows": "Eleven holder noget ens, når du spørger, om forsøget er fair.",
+     "example": "»Nå ja, der skal være lige meget vand.«"
+    },
+    "secure": {
+     "shows": "Eleven siger selv, hvad der bliver ændret, og hvad der skal være ens.",
+     "example": "»Kun papiret er forskelligt. Stykkerne er lige store og er i vandet lige længe.«"
+    },
+    "next": {
+     "notYet": "Lektion 2, »Et retfærdigt forsøg: Hvor langt ruller bilen?«: Vis et uretfærdigt væddeløb på rampen, og lad eleven finde fejlen.",
+     "nearly": "Lektion 2, »Et retfærdigt forsøg: Hvor langt ruller bilen?«: Lav to spalter sammen: »ens« og »forskelligt«.",
+     "secure": "Eleven ser en anden gruppes plan igennem og finder det, der ikke er ens."
+    }
+   },
+   {
+    "id": "måler",
+    "name": "Siger, hvordan man måler",
+    "kind": "conventions",
+    "label": "Måle",
+    "notYet": {
+     "shows": "Eleven siger ikke, hvordan man får et svar.",
+     "example": "»Så kan man se det.«"
+    },
+    "nearly": {
+     "shows": "Eleven vil se efter til sidst, men måler ikke.",
+     "example": "»Vi kigger på, hvilken der er mest våd.«"
+    },
+    "secure": {
+     "shows": "Eleven vil måle eller tage tid, gøre det flere gange og skrive det ned.",
+     "example": "»Vi ser på målebægeret, hvor meget der er tilbage, og prøver tre gange.«"
+    },
+    "next": {
+     "notYet": "Lektion 1, »Flyder eller synker? Min forsøgsrapport«: Læs rapportens overskrifter højt, og peg på det sted, hvor målingen skal stå.",
+     "nearly": "Lektion 2, »Et retfærdigt forsøg: Hvor langt ruller bilen?«: Lad eleven tegne et skema med plads til tre målinger.",
+     "secure": "Eleven laver et skema, som en anden gruppe kan bruge uden hjælp."
+    }
+   }
+  ]
+ },
+ "da3-nat-krop": {
+  "type": "G3-123",
+  "level": 2,
+  "taskA": "boeje",
+  "taskB": "straekke",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Vis bevægelsen med modellen, og fortæl, hvad musklerne gør.",
+  "childNote": "Du må godt prøve på din egen arm først.",
+  "teacherNote": "Læg en af klassens arme af pap frem, og se efter, at begge snore virker. I tjek A skal armen bøjes, i tjek B skal den strækkes. Én elev ad gangen, omkring tre minutter. En elev, der har svært ved at trække i snorene, kan sige, hvilken snor du skal trække i, og få fuldt point for det. Navnene biceps og triceps tæller ikke; »den foran« og »den bagpå« er lige så rigtigt.",
+  "ui": {
+   "observeLine": "Del {part}: Forklare med en model. Læreren ser og lytter og bruger skemaet på lærersiderne ({n} punkter, 0 til 2 point til hvert).",
+   "obsScoreTitle": "Sådan vurderer du delen »Forklare med en model«",
+   "tpObsPart": "Forklare med en model",
+   "tpObsGridKey": "Det ser og hører du efter, 0 til 2 point til hvert: {list}.",
+   "tpObsLead": "I denne del er der ikke noget at sætte ring om: Eleven bruger armen af pap til at forklare, hvordan en arm bevæger sig. Giv 0, 1 eller 2 point til hvert punkt: Vælg det trin, der ligner det, du ser og hører, mest. Eksemplerne er fra 3. klasse. Vurder tjek A og tjek B på samme måde.",
+   "tpHow3Observe": "Den sidste del vurderer du, mens eleven er i gang, med skemaet på disse sider: 0, 1 eller 2 point til hvert punkt."
+  },
+  "points": [
+   {
+    "id": "snoren",
+    "name": "Trækker i den rigtige snor",
+    "kind": "content",
+    "label": "Snoren",
+    "notYet": {
+     "shows": "Eleven flytter armen med hånden og bruger ikke snorene.",
+     "example": "Hun løfter underarmen med to fingre."
+    },
+    "nearly": {
+     "shows": "Eleven prøver begge snore og finder den rigtige.",
+     "example": "»Nej, det var den anden.«"
+    },
+    "secure": {
+     "shows": "Eleven vælger den rigtige snor med det samme og kan sige hvorfor.",
+     "example": "»Den her sidder foran, så den trækker underarmen op.«"
+    },
+    "next": {
+     "notYet": "Lektion 2, »En arm af pap: Sådan trækker musklerne«: Læg den ene hånd på overarmen, og mærk, hvad der bliver hårdt, når armen bliver bøjet.",
+     "nearly": "Lektion 2, »En arm af pap: Sådan trækker musklerne«: Giv snorene navn med en seddel: »bøjer« og »strækker«.",
+     "secure": "Eleven finder ud af, hvilke to muskler der bøjer og strækker et knæ."
+    }
+   },
+   {
+    "id": "parret",
+    "name": "Fortæller, at en muskel kun trækker",
+    "kind": "content",
+    "label": "Trække",
+    "notYet": {
+     "shows": "Eleven siger ikke noget om muskler eller siger, at de skubber.",
+     "example": "»Den skubber armen op.«"
+    },
+    "nearly": {
+     "shows": "Eleven siger, at en muskel trækker, men glemmer den anden.",
+     "example": "»Musklen trækker, og så er armen bøjet.«"
+    },
+    "secure": {
+     "shows": "Eleven siger, at den ene trækker, mens den anden er slap.",
+     "example": "»Den foran trækker, og den bagpå giver slip. Bagefter er det omvendt.«"
+    },
+    "next": {
+     "notYet": "Lektion 2, »En arm af pap: Sådan trækker musklerne«: Prøv at skubbe med en snor, og tal om, hvad der sker.",
+     "nearly": "Lektion 2, »En arm af pap: Sådan trækker musklerne«: Spørg: »Hvad laver den anden snor imens?«",
+     "secure": "Eleven forklarer, hvorfor der skal to muskler til ét led."
+    }
+   },
+   {
+    "id": "modellen",
+    "name": "Bruger modellen til at forklare",
+    "kind": "conventions",
+    "label": "Modellen",
+    "notYet": {
+     "shows": "Eleven viser noget uden at sige, hvad det skal være.",
+     "example": "»Se, den vinker.«"
+    },
+    "nearly": {
+     "shows": "Eleven siger, hvad nogle af delene er.",
+     "example": "»Pappet er knoglen.«"
+    },
+    "secure": {
+     "shows": "Eleven siger, hvad pap, snor og splitte er på en rigtig arm.",
+     "example": "»Pappet er knogler, snorene er muskler, og splitten er leddet i albuen.«"
+    },
+    "next": {
+     "notYet": "Lektion 2, »En arm af pap: Sådan trækker musklerne«: Peg på en del ad gangen, og find den på jeres egne arme.",
+     "nearly": "Lektion 2, »En arm af pap: Sådan trækker musklerne«: Skriv tre små flag til modellen: knogle, muskel og led.",
+     "secure": "Eleven siger to ting, som en rigtig arm kan, og modellen ikke kan."
+    }
+   }
+  ]
+ },
+ "da3-nat-design": {
+  "type": "G3-027",
+  "level": 2,
+  "taskA": "bro",
+  "taskB": "taarn",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Byg det. Prøv det, lav én ting om, og fortæl.",
+  "childNote": "Det behøver ikke at holde første gang. Du må gerne lave om.",
+  "teacherNote": "Giv hver gruppe fem ark papir, tape og en saks. I tjek A er der to bøger med tyve centimeters mellemrum og ti mønter, i tjek B en lille bog, der skal stå mindst femten centimeter oppe. To eller tre elever ad gangen, omkring femten minutter. Hold fødderne væk, når bogen kan falde. Du vurderer hver elev for sig: Spørg den, der er stille, hvad han eller hun har tænkt. En elev, der har svært ved at folde, kan sige, hvad du skal gøre, og få fuldt point for det.",
+  "ui": {
+   "observeLine": "Del {part}: Bygge, prøve og forbedre. Læreren ser og lytter og bruger skemaet på lærersiderne ({n} punkter, 0 til 2 point til hvert).",
+   "obsScoreTitle": "Sådan vurderer du delen »Bygge, prøve og forbedre«",
+   "tpObsPart": "Bygge, prøve og forbedre",
+   "tpObsGridKey": "Det ser og hører du efter, 0 til 2 point til hvert: {list}.",
+   "tpObsLead": "I denne del er der ikke noget at sætte ring om: Eleven bygger noget, der skal kunne bære, prøver det og laver én ting om. Giv 0, 1 eller 2 point til hvert punkt: Vælg det trin, der ligner det, du ser og hører, mest. Eksemplerne er fra 3. klasse. Vurder tjek A og tjek B på samme måde.",
+   "tpHow3Observe": "Den sidste del vurderer du, mens eleven er i gang, med skemaet på disse sider: 0, 1 eller 2 point til hvert punkt."
+  },
+  "points": [
+   {
+    "id": "planen",
+    "name": "Bygger ud fra kravet",
+    "kind": "content",
+    "label": "Kravet",
+    "notYet": {
+     "shows": "Eleven bygger noget pænt, men tænker ikke på, hvad det skal kunne.",
+     "example": "Der er tegnet et flag, men broen er ét fladt ark."
+    },
+    "nearly": {
+     "shows": "Eleven bygger noget, der næsten kan det, der står i opgaven.",
+     "example": "Tårnet er højt nok, men vælter, før bogen er på."
+    },
+    "secure": {
+     "shows": "Eleven vælger en form, fordi den er stærk, og den passer til kravet.",
+     "example": "»Vi ruller papiret, for et rør er svært at bukke.«"
+    },
+    "next": {
+     "notYet": "Lektion 1, »Papir bliver stærkt: Fold det, og rul det«: Fold et ark på tre måder, og prøv, hvad hver af dem kan bære.",
+     "nearly": "Lektion 2, »Vi laver et foderhus efter krav«: Læs kravet højt igen, og sæt en streg under det tal, der står i det.",
+     "secure": "Eleven finder på et ekstra krav og bygger efter det."
+    }
+   },
+   {
+    "id": "forbedrer",
+    "name": "Laver én ting om og prøver igen",
+    "kind": "content",
+    "label": "Forbedre",
+    "notYet": {
+     "shows": "Eleven prøver ikke eller holder op, når det falder sammen.",
+     "example": "»Det kan ikke lade sig gøre.«"
+    },
+    "nearly": {
+     "shows": "Eleven laver om, men mange ting på én gang.",
+     "example": "Nyt papir, nye ben og mere tape."
+    },
+    "secure": {
+     "shows": "Eleven laver én ting om, prøver igen og ser, om det hjalp.",
+     "example": "»Nu har jeg kun foldet kanterne op, og så bar den fire mønter mere.«"
+    },
+    "next": {
+     "notYet": "Lektion 2, »Vi laver et foderhus efter krav«: Spørg: »Hvor gik det i stykker først?«",
+     "nearly": "Lektion 2, »Vi laver et foderhus efter krav«: Skriv ned efter hver prøve: Hvad lavede du om, og hvad skete der?",
+     "secure": "Eleven hjælper en anden gruppe med at finde det svage sted."
+    }
+   },
+   {
+    "id": "fortæller",
+    "name": "Fortæller om sit arbejde",
+    "kind": "conventions",
+    "label": "Fortælle",
+    "notYet": {
+     "shows": "Eleven viser det frem, men siger ikke noget om det.",
+     "example": "»Den er færdig.«"
+    },
+    "nearly": {
+     "shows": "Eleven siger, om det gik godt eller skidt.",
+     "example": "»Den holdt til sidst.«"
+    },
+    "secure": {
+     "shows": "Eleven siger, hvad der blev lavet om, og hvorfor det hjalp.",
+     "example": "»Først bøjede midten ned. Så lavede vi bølger i papiret, og nu er det stift.«"
+    },
+    "next": {
+     "notYet": "Lektion 2, »Vi laver et foderhus efter krav«: Giv ordene krav, prøve og forbedring på små kort.",
+     "nearly": "Lektion 2, »Vi laver et foderhus efter krav«: Giv begyndelsen: »Først …, så lavede vi … om, og nu …«.",
+     "secure": "Eleven tegner det færdige produkt med pile og ord, så andre kan bygge det."
+    }
+   }
+  ]
+ },
+ "da3-nat-kort": {
+  "type": "G3-432",
+  "level": 2,
+  "taskA": "nord",
+  "taskB": "syd",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Find retningen med kompasset, gå skridtene, og fortæl.",
+  "childNote": "Du må gerne stå stille og tænke, før du går.",
+  "teacherNote": "Vælg et åbent sted i skolegården, langt fra cykelstativer og hegn af jern, og sæt et kryds med kridt. Det er tjek A mod nord og øst og tjek B mod syd og vest. Én elev ad gangen, omkring tre minutter, og de andre kan ikke se på. Kridtbogstaver fra lektionen skal være vasket væk. En elev i kørestol tæller skub i stedet for skridt, og en elev, der ikke kan se nålen, siger, hvad du skal gøre.",
+  "ui": {
+   "observeLine": "Del {part}: Finde vej med kompas. Læreren ser og lytter og bruger skemaet på lærersiderne ({n} punkter, 0 til 2 point til hvert).",
+   "obsScoreTitle": "Sådan vurderer du delen »Finde vej med kompas«",
+   "tpObsPart": "Finde vej med kompas",
+   "tpObsGridKey": "Det ser og hører du efter, 0 til 2 point til hvert: {list}.",
+   "tpObsLead": "I denne del er der ikke noget at sætte ring om: Eleven bruger et kompas til at gå i to retninger og fortæller, hvordan han eller hun gør. Giv 0, 1 eller 2 point til hvert punkt: Vælg det trin, der ligner det, du ser og hører, mest. Eksemplerne er fra 3. klasse. Vurder tjek A og tjek B på samme måde.",
+   "tpHow3Observe": "Den sidste del vurderer du, mens eleven er i gang, med skemaet på disse sider: 0, 1 eller 2 point til hvert punkt."
+  },
+  "points": [
+   {
+    "id": "nålen",
+    "name": "Holder kompasset rigtigt",
+    "kind": "content",
+    "label": "Nålen",
+    "notYet": {
+     "shows": "Eleven ser ikke på nålen eller ryster kompasset.",
+     "example": "Han går bare."
+    },
+    "nearly": {
+     "shows": "Eleven ser på nålen, men venter ikke, til den er rolig.",
+     "example": "»Den drejer hele tiden.«"
+    },
+    "secure": {
+     "shows": "Eleven holder kompasset fladt og venter, til nålen er stille.",
+     "example": "Hun står helt stille og tæller til tre."
+    },
+    "next": {
+     "notYet": "Lektion 2, »Kompas og sol«: Øv jer i at være et bord: Hånden er flad, og nålen må sove.",
+     "nearly": "Lektion 2, »Kompas og sol«: Sig »vent, vent, nu«, og lad eleven sige det selv næste gang.",
+     "secure": "Eleven undersøger, hvor tæt på en saks et kompas kan være, før nålen bliver forvirret."
+    }
+   },
+   {
+    "id": "retningen",
+    "name": "Finder de to retninger",
+    "kind": "content",
+    "label": "Retningen",
+    "notYet": {
+     "shows": "Eleven går en tilfældig vej.",
+     "example": "Hun går hen mod bænken."
+    },
+    "nearly": {
+     "shows": "Eleven finder den første retning, men tager fejl af øst og vest.",
+     "example": "»Øst er den vej. Eller den anden.«"
+    },
+    "secure": {
+     "shows": "Eleven finder begge retninger og ender på det rigtige sted.",
+     "example": "»Nord er dér, og så er øst til højre.«"
+    },
+    "next": {
+     "notYet": "Lektion 2, »Kompas og sol«: Gå fra bogstav til bogstav i gården, og sig dem højt.",
+     "nearly": "Lektion 2, »Kompas og sol«: Stil eleven med næsen mod nord, og peg med begge arme: øst og vest.",
+     "secure": "Eleven laver en skattejagt med fire retninger til en kammerat."
+    }
+   },
+   {
+    "id": "forklarer",
+    "name": "Fortæller, hvordan det virker",
+    "kind": "conventions",
+    "label": "Fortælle",
+    "notYet": {
+     "shows": "Eleven siger ikke noget om, hvordan retningen blev fundet.",
+     "example": "»Det er bare derhen.«"
+    },
+    "nearly": {
+     "shows": "Eleven siger, at nålen viser vej.",
+     "example": "»Den røde peger.«"
+    },
+    "secure": {
+     "shows": "Eleven siger, at nålen peger mod nord, og at de andre retninger findes ud fra den.",
+     "example": "»Den røde ende peger mod nord. Syd er lige modsat.«"
+    },
+    "next": {
+     "notYet": "Lektion 2, »Kompas og sol«: Se på nålen sammen fra tre steder i gården: Hvad er ens?",
+     "nearly": "Lektion 2, »Kompas og sol«: Giv begyndelsen: »Nålen peger mod …, så derfor …«.",
+     "secure": "Eleven forklarer, hvordan man kan finde syd uden kompas midt på dagen."
+    }
+   }
+  ]
+ },
+ "da3-sam-trafik": {
+  "type": "G2-048",
+  "level": 2,
+  "taskA": "gang",
+  "taskB": "hal",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Vis på din makker, hvad du gør, og sig det højt.",
+  "childNote": "Din makker har sagt ja til at være med og siger stop, hvis noget gør ondt.",
+  "teacherNote": "Denne del kræver den samme voksne med førstehjælpsbevis som i lektionen; uden en sådan voksen springer I den over, og tjekket gælder uden den. Læg en måtte på gulvet. Tre elever ad gangen: en ligger, en viser, og en venter, omkring fem minutter. Den, der ligger, skal have sagt ja, og en elev må også vise det på en voksen eller en stor dukke. Den voksne ser på lejet, og du ser på resten. Har en elev oplevet en ulykke, så spørg i forvejen, og lad det være i orden at sige nej.",
+  "ui": {
+   "observeLine": "Del {part}: Vise stabilt sideleje. Læreren ser og lytter og bruger skemaet på lærersiderne ({n} punkter, 0 til 2 point til hvert).",
+   "obsScoreTitle": "Sådan vurderer du delen »Vise stabilt sideleje«",
+   "tpObsPart": "Vise stabilt sideleje",
+   "tpObsGridKey": "Det ser og hører du efter, 0 til 2 point til hvert: {list}.",
+   "tpObsLead": "I denne del er der ikke noget at sætte ring om: Eleven viser, hvad man gør, når nogen ikke svarer, men trækker vejret. Giv 0, 1 eller 2 point til hvert punkt: Vælg det trin, der ligner det, du ser og hører, mest. Eksemplerne er fra 3. klasse. Vurder tjek A og tjek B på samme måde.",
+   "tpHow3Observe": "Den sidste del vurderer du, mens eleven er i gang, med skemaet på disse sider: 0, 1 eller 2 point til hvert punkt."
+  },
+  "points": [
+   {
+    "id": "ser efter",
+    "name": "Undersøger, om personen svarer og trækker vejret",
+    "kind": "content",
+    "label": "Se efter",
+    "notYet": {
+     "shows": "Eleven begynder at rulle med det samme.",
+     "example": "Hun tager fat i armen uden at sige noget."
+    },
+    "nearly": {
+     "shows": "Eleven gør én af de to ting.",
+     "example": "»Hallo, kan du høre mig?« Og så ruller han."
+    },
+    "secure": {
+     "shows": "Eleven taler til personen og ser, hører og mærker efter, om han trækker vejret.",
+     "example": "»Hører du mig? Han svarer ikke, men maven går op og ned.«"
+    },
+    "next": {
+     "notYet": "Lektion 5, »Stabilt sideleje: Vi øver med en voksen«: Øv kun de to spørgsmål uden at rulle nogen: »Svarer han?« og »Trækker han vejret?«",
+     "nearly": "Lektion 5, »Stabilt sideleje: Vi øver med en voksen«: Lad eleven sige det næste trin højt, før han gør det.",
+     "secure": "Eleven forklarer, hvorfor en, der svarer, ikke skal lægges om på siden."
+    }
+   },
+   {
+    "id": "lejet",
+    "name": "Lægger personen på siden",
+    "kind": "content",
+    "label": "Lejet",
+    "notYet": {
+     "shows": "Personen ligger stadig på ryggen eller på maven.",
+     "example": "Eleven skubber fra ryggen og giver op."
+    },
+    "nearly": {
+     "shows": "Personen kommer om på siden, når den voksne hjælper med ét trin.",
+     "example": "»Hvor skal armen være?«"
+    },
+    "secure": {
+     "shows": "Eleven ruller personen mod sig selv, og personen ligger stabilt med hovedet lidt bagover.",
+     "example": "»Nu ligger han fast, og munden vender ned mod gulvet.«"
+    },
+    "next": {
+     "notYet": "Lektion 5, »Stabilt sideleje: Vi øver med en voksen«: Tag ét trin ad gangen sammen med den voksne.",
+     "nearly": "Lektion 5, »Stabilt sideleje: Vi øver med en voksen«: Byt roller, og lad den, der ligger, sige trinene.",
+     "secure": "Eleven viser trinene langsomt for en, der har været syg."
+    }
+   },
+   {
+    "id": "hjælp",
+    "name": "Henter hjælp og ringer",
+    "kind": "conventions",
+    "label": "Hjælp",
+    "notYet": {
+     "shows": "Eleven siger ikke noget om hjælp.",
+     "example": "»Så er jeg færdig.«"
+    },
+    "nearly": {
+     "shows": "Eleven siger, at man skal hente en voksen, når du spørger.",
+     "example": "»Nå ja, og så henter man læreren.«"
+    },
+    "secure": {
+     "shows": "Eleven kalder selv på hjælp, siger 1-1-2 og bliver hos personen.",
+     "example": "»Ring 1-1-2! Vi er i hallen på skolen. Jeg bliver her.«"
+    },
+    "next": {
+     "notYet": "Lektion 5, »Stabilt sideleje: Vi øver med en voksen«: Sæt et kort med en telefon på måtten, så det trin ikke bliver glemt.",
+     "nearly": "Lektion 5, »Stabilt sideleje: Vi øver med en voksen«: Øv, hvad man siger til 1-1-2: Hvad er sket, og hvor?",
+     "secure": "Eleven fordeler opgaverne mellem tre, der kommer til."
+    }
+   }
+  ]
+ },
+ "da3-kri-filosofi": {
+  "type": "G3-789",
+  "level": 2,
+  "taskA": "pladser",
+  "taskB": "musik",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Sig den andens bedste grund, før du siger din egen. Find så en aftale sammen.",
+  "childNote": "Der er ikke én rigtig mening. Det tæller, hvor godt du lytter.",
+  "teacherNote": "Sæt to elever sammen, som mener hver sit om sagen; spørg klassen i forvejen, og byt side, hvis alle er enige. Hvert par har omkring seks minutter. Tjek A handler om pladser i klassen og tjek B om musik i frikvarteret. Du vurderer aldrig selve meningen. En elev, der hellere vil tale med dig alene, tegne eller bruge tolk, må det, og det trækker ikke ned.",
+  "ui": {
+   "observeLine": "Del {part}: Sige den andens bedste grund. Læreren ser og lytter og bruger skemaet på lærersiderne ({n} punkter, 0 til 2 point til hvert).",
+   "obsScoreTitle": "Sådan vurderer du delen »Sige den andens bedste grund«",
+   "tpObsPart": "Sige den andens bedste grund",
+   "tpObsGridKey": "Det ser og hører du efter, 0 til 2 point til hvert: {list}.",
+   "tpObsLead": "I denne del er der ikke noget at sætte ring om: Eleven lytter til en, der mener noget andet, gengiver grunden og leder efter en aftale. Giv 0, 1 eller 2 point til hvert punkt: Vælg det trin, der ligner det, du ser og hører, mest. Eksemplerne er fra 3. klasse. Vurder tjek A og tjek B på samme måde.",
+   "tpHow3Observe": "Den sidste del vurderer du, mens eleven er i gang, med skemaet på disse sider: 0, 1 eller 2 point til hvert punkt."
+  },
+  "points": [
+   {
+    "id": "gengiver",
+    "name": "Siger den andens bedste grund",
+    "kind": "content",
+    "label": "Den anden",
+    "notYet": {
+     "shows": "Eleven siger kun sit eget.",
+     "example": "»Nej, det er dumt.«"
+    },
+    "nearly": {
+     "shows": "Eleven siger, hvad den anden mener, men ikke hvorfor.",
+     "example": "»Han vil have faste pladser.«"
+    },
+    "secure": {
+     "shows": "Eleven siger den andens grund, så den anden nikker.",
+     "example": "»Du vil have faste pladser, for så er der ingen, der bliver tilovers.«"
+    },
+    "next": {
+     "notYet": "Lektion 3, »To meninger om den samme sag«: Leg, at to elever skal gentage hinandens sætning, før de selv må tale.",
+     "nearly": "Lektion 3, »To meninger om den samme sag«: Spørg den anden: »Var det sådan, du mente det?«",
+     "secure": "Eleven finder en grund mere til den side, han eller hun ikke er enig med."
+    }
+   },
+   {
+    "id": "egen",
+    "name": "Giver sin egen grund",
+    "kind": "content",
+    "label": "Egen grund",
+    "notYet": {
+     "shows": "Eleven siger en mening uden grund.",
+     "example": "»Fordi jeg vil.«"
+    },
+    "nearly": {
+     "shows": "Eleven giver en grund, der ikke helt passer til sagen.",
+     "example": "»Jeg vil vælge selv, for min stol er blå.«"
+    },
+    "secure": {
+     "shows": "Eleven giver en grund, som handler om sagen.",
+     "example": "»Jeg vil vælge selv, for jeg ved, hvem jeg kan arbejde roligt med.«"
+    },
+    "next": {
+     "notYet": "Lektion 2, »Påstand og begrundelse: Hvad overbeviser?«: Sorter grunde fra arket i to bunker: Hjælper den, eller hjælper den ikke?",
+     "nearly": "Lektion 2, »Påstand og begrundelse: Hvad overbeviser?«: Spørg: »Ville den grund overbevise en, der er uenig?«",
+     "secure": "Eleven siger, hvilken af sine egne grunde der er svagest."
+    }
+   },
+   {
+    "id": "aftale",
+    "name": "Leder efter en aftale",
+    "kind": "conventions",
+    "label": "Aftale",
+    "notYet": {
+     "shows": "Eleven holder fast og vil ikke lede.",
+     "example": "»Så gør vi det, jeg sagde.«"
+    },
+    "nearly": {
+     "shows": "Eleven siger ja til noget, den anden foreslår.",
+     "example": "»Okay, det er fint.«"
+    },
+    "secure": {
+     "shows": "Eleven foreslår noget, begge kan leve med.",
+     "example": "»Vi vælger selv om fredagen og har faste pladser resten af ugen.«"
+    },
+    "next": {
+     "notYet": "Lektion 3, »To meninger om den samme sag«: Tegn sekstallet på gulvet igen, og gå rundt om det sammen.",
+     "nearly": "Lektion 3, »To meninger om den samme sag«: Giv begyndelsen: »Hvad nu, hvis vi …?«",
+     "secure": "Eleven skriver aftalen ned, og klassen prøver den i en uge."
+    }
+   }
+  ]
+ },
+ "da3-his-besaettelse": {
+  "type": "G3-010",
+  "level": 2,
+  "taskA": "gade",
+  "taskB": "skole",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Se på billedet. Fortæl, hvad du ser, og hvad du gætter. Stil så ét spørgsmål.",
+  "childNote": "Kig godt efter, også i kanten af billedet.",
+  "teacherNote": "Find to gamle billeder i det lokale arkiv eller på museets side: en gade til tjek A og en skole til tjek B. De må ikke have været brugt i undervisningen, og der må ikke være krig eller nød på dem. Én elev ad gangen, omkring fire minutter. Hvilke ting eleven finder, er lige meget; det tæller, om eleven kan skelne. En elev, der har svært ved at se billedet, får det beskrevet af dig i korte sætninger og siger, hvad man ved, og hvad man gætter.",
+  "ui": {
+   "observeLine": "Del {part}: Læse et gammelt billede. Læreren ser og lytter og bruger skemaet på lærersiderne ({n} punkter, 0 til 2 point til hvert).",
+   "obsScoreTitle": "Sådan vurderer du delen »Læse et gammelt billede«",
+   "tpObsPart": "Læse et gammelt billede",
+   "tpObsGridKey": "Det ser og hører du efter, 0 til 2 point til hvert: {list}.",
+   "tpObsLead": "I denne del er der ikke noget at sætte ring om: Eleven fortæller, hvad et gammelt billede viser, og hvad man kun gætter. Giv 0, 1 eller 2 point til hvert punkt: Vælg det trin, der ligner det, du ser og hører, mest. Eksemplerne er fra 3. klasse. Vurder tjek A og tjek B på samme måde.",
+   "tpHow3Observe": "Den sidste del vurderer du, mens eleven er i gang, med skemaet på disse sider: 0, 1 eller 2 point til hvert punkt."
+  },
+  "points": [
+   {
+    "id": "ser",
+    "name": "Fortæller, hvad der er på billedet",
+    "kind": "content",
+    "label": "Se",
+    "notYet": {
+     "shows": "Eleven nævner én ting eller fortæller en historie, der ikke er på billedet.",
+     "example": "»De skal til fest.«"
+    },
+    "nearly": {
+     "shows": "Eleven nævner to eller tre ting, men kun det største.",
+     "example": "»Der er en hest og et hus.«"
+    },
+    "secure": {
+     "shows": "Eleven nævner flere ting og også noget småt.",
+     "example": "»Der er brosten, en hestevogn og et skilt, og drengen dér har træsko på.«"
+    },
+    "next": {
+     "notYet": "Lektion 1, »Billeder fortæller: før og nu fra samme sted«: Læg et stykke papir med et hul over billedet, og find én ting ad gangen.",
+     "nearly": "Lektion 1, »Billeder fortæller: før og nu fra samme sted«: Del billedet i fire felter, og find noget i hvert.",
+     "secure": "Eleven ser efter, hvad der mangler på billedet, som ville være der i dag."
+    }
+   },
+   {
+    "id": "gætter",
+    "name": "Skelner mellem at se og at gætte",
+    "kind": "content",
+    "label": "Gætte",
+    "notYet": {
+     "shows": "Eleven blander det sammen.",
+     "example": "»De er sure, fordi de er fattige. Det kan man se.«"
+    },
+    "nearly": {
+     "shows": "Eleven skelner, når du spørger: »Kan du se det, eller gætter du?«",
+     "example": "»Nå, det gætter jeg.«"
+    },
+    "secure": {
+     "shows": "Eleven siger selv, hvad der er et gæt, og hvad det bygger på.",
+     "example": "»Jeg gætter på, at det er vinter, for de har alle sammen huer på.«"
+    },
+    "next": {
+     "notYet": "Lektion 1, »Billeder fortæller: før og nu fra samme sted«: Lav to spalter sammen: »det ser vi« og »det gætter vi«.",
+     "nearly": "Lektion 1, »Billeder fortæller: før og nu fra samme sted«: Giv begyndelserne: »Jeg ser …« og »Jeg tror …, fordi …«.",
+     "secure": "Eleven siger, hvilket andet spor der kunne vise, om gættet holder."
+    }
+   },
+   {
+    "id": "spørger",
+    "name": "Stiller et spørgsmål til billedet",
+    "kind": "conventions",
+    "label": "Spørge",
+    "notYet": {
+     "shows": "Eleven stiller ikke noget spørgsmål.",
+     "example": "»Jeg ved ikke noget.«"
+    },
+    "nearly": {
+     "shows": "Eleven stiller et spørgsmål, man kan svare på ved bare at se.",
+     "example": "»Er der en hest?«"
+    },
+    "secure": {
+     "shows": "Eleven stiller et spørgsmål, som man må undersøge.",
+     "example": "»Hvorfor er der kun drenge på billedet?«"
+    },
+    "next": {
+     "notYet": "Lektion 1, »Billeder fortæller: før og nu fra samme sted«: Skriv hvem, hvor, hvornår og hvorfor på kort, og træk ét.",
+     "nearly": "Lektion 1, »Billeder fortæller: før og nu fra samme sted«: Spørg: »Hvad ville du spørge fotografen om?«",
+     "secure": "Eleven finder ud af, hvem der kan svare på spørgsmålet, og skriver til dem."
+    }
+   }
+  ]
  }
 }

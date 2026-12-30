@@ -170,7 +170,7 @@ module.exports = {
     },
     '2:find-all-combinations': {
       title: 'Huer og vanter: find alle måder',
-      objective: 'Eleven finder alle kombinationer ved at skrive dem op i orden.',
+      objective: 'Eleven finder alle kombinationer ved at skrive dem op i en fast rækkefølge.',
       routine: 'To trøjer og tre par bukser fra kassen med glemt tøj. Hvor mange forskellige sæt kan man tage på? Lad eleverne foreslå dem i den rækkefølge, de falder dem ind, og skriv alt op. Snart er der gengangere, og ingen ved, om I er færdige. Begynd så forfra, men hold fast i den ene trøje, til alle bukser har været prøvet.',
       note: {
         mistake: 'Mulighederne bliver skrevet på må og få, så den sidste mangler, og en gentagelse bliver ikke opdaget.',

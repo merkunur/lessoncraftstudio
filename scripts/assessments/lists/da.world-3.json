@@ -1,3 +1,3167 @@
 {
- "$comment": "Rulings of the lane world-3, Danish (kinds: lists/en.json, lists/fi.world-3.json). Only this lane's team writes here."
+ "$comment": "What the readers of the checks ruled for 3. klasse: natur/teknologi, sundhed, fællesskab, færdsel and kristendomskundskab (batch da-units-world-3, 2026-12-30). Laid over lists/da.json by build-checks.js. Written by drafts/checks.build.js of the batch.",
+ "pickCards": {
+  "da3-nat-forsker|G3-219": {
+   "A": [
+    "^To\\shold\\sruller\\sen\\sbold\\sned\\sad\\sen\\srampe\\.\\sHvad\\sskal\\svære\\sens\\sfor\\sbegge\\shold\\?.* → hvor\\shøj\\sden\\ser$",
+    "^Et\\sujævnt\\stæppe\\sbremser\\sen\\slille\\sbil\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Du\\svil\\svide,\\som\\sen\\sbil\\sruller\\slængst\\spå\\stæppe\\seller\\spå\\sgulv\\.\\sHvad\\slaver\\sdu\\som\\?.* → kun\\sunderlaget$",
+    "^Man\\små\\sgerne\\srette\\stallene,\\sså\\sde\\spasser\\stil\\sdet,\\sman\\stroede\\..* → forkert$"
+   ]
+  },
+  "da3-nat-forsker|G3-719": {
+   "A": [
+    "^Vasketøjet\\spå\\ssnoren\\sbliver\\størt\\.\\sHvad\\sgør\\svandet\\?.* → fordamper$",
+    "^Vanddamp\\ser\\snoget,\\sman\\saltid\\skan\\sse\\..* → forkert$"
+   ],
+   "B": [
+    "^Smørret\\ser\\ssmeltet\\spå\\spanden\\.\\sHvad\\ssker\\sder\\smed\\sdet,\\snår\\sdet\\sbliver\\skoldt\\sigen\\?.* → Det\\sbliver\\sfast\\.$",
+    "^En\\sisterning\\ser\\svand,\\sder\\ser\\sblevet\\shårdt\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-forsker|G3-024": {
+   "A": [
+    "^Du\\srører\\ssalt\\sud\\si\\set\\sglas\\svand,\\sog\\ssaltet\\skan\\sikke\\sses\\smere\\.\\sHvor\\ser\\sdet\\?.* → stadig\\si\\svandet$",
+    "^Olie\\sog\\svand\\sbliver\\sblandet,\\snår\\sbare\\sman\\sventer\\slænge\\snok\\..* → forkert$"
+   ],
+   "B": [
+    "^Du\\shælder\\smadolie\\si\\set\\sglas\\svand\\sog\\sventer\\.\\sHvor\\slægger\\solien\\ssig\\?.* → øverst$",
+    "^Sukker,\\sder\\ser\\srørt\\sud\\si\\ste,\\skan\\sikke\\ssmages\\..* → forkert$"
+   ]
+  },
+  "da3-nat-forsker|G3-025": {
+   "A": [
+    "^Søm\\sog\\ssavsmuld\\ser\\sblandet\\.\\sHvad\\ser\\shurtigst\\?.* → en\\smagnet$",
+    "^Kork\\sog\\ssmåsten\\skan\\sskilles\\sad\\smed\\svand,\\sfordi\\skork\\sflyder\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Du\\svil\\shave\\ssaltet\\stilbage\\sfra\\ssaltvand\\.\\sHvad\\sgør\\sdu\\?.* → lader\\svandet\\sfordampe$",
+    "^Salt,\\sder\\ser\\sopløst,\\sbliver\\shængende\\si\\sfilteret\\..* → forkert$"
+   ]
+  },
+  "da3-nat-soe-og-skov|G3-224": {
+   "A": [
+    "^Hvor\\si\\ssøen\\svokser\\ssiv\\?.* → ved\\sbredden$",
+    "^En\\sguldsmed\\slever\\si\\svandet,\\smens\\sden\\ser\\slarve\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvilket\\sdyr\\shører\\stil\\si\\sen\\ssø\\?.* → gedden$",
+    "^Der\\ser\\skun\\sdyr\\spå\\soverfladen\\saf\\sen\\ssø\\..* → forkert$"
+   ]
+  },
+  "da3-nat-soe-og-skov|G3-119": {
+   "A": [
+    "^Hvor\\spå\\set\\sidentitetskort\\sskriver\\sman,\\sat\\sdyret\\sbor\\si\\sen\\shule\\si\\sjorden\\?.* → ved\\slevested$",
+    "^Man\\skan\\ssammenligne\\sto\\sdyr,\\snår\\skortene\\shar\\sde\\ssamme\\spunkter\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\skan\\sder\\sstå\\sved\\s»føde«\\spå\\set\\sidentitetskort\\?.* → orme\\sog\\ssnegle$",
+    "^Et\\sfredet\\sdyr\\små\\sman\\sgerne\\sse\\spå\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-soe-og-skov|G3-121": {
+   "A": [
+    "^Et\\slille\\sdyr\\shar\\sotte\\sben\\.\\sHvad\\ser\\sdet\\?.* → en\\sedderkop$",
+    "^Jorden\\sunder\\sbladene\\ser\\stom\\som\\sefteråret\\..* → forkert$"
+   ],
+   "B": [
+    "^Et\\slille\\sdyr\\shar\\sseks\\sben\\.\\sHvad\\ser\\sdet\\?.* → en\\sbille$",
+    "^Svampe\\shjælper\\smed\\sat\\snedbryde\\sgammelt\\stræ\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-soe-og-skov|G3-713": {
+   "A": [
+    "^»Mus\\s→\\sugle\\.«\\sHvad\\sfortæller\\spilen\\?.* → at\\suglen\\sspiser\\smusen$",
+    "^Når\\set\\sdyr\\sforsvinder\\sfra\\sskoven,\\smærker\\sde\\sandre\\sdet\\saldrig\\..* → forkert$"
+   ],
+   "B": [
+    "^»Græs\\s→\\share\\.«\\sHvad\\sfortæller\\spilen\\?.* → at\\sharen\\sspiser\\sgræsset$",
+    "^I\\set\\sfødenet\\ser\\sræven\\smad\\sfor\\sgræsset\\..* → forkert$"
+   ]
+  },
+  "da3-nat-soe-og-skov|G3-598": {
+   "A": [
+    "^Hvor\\ser\\sen\\shvid\\share\\sbedst\\sskjult\\?.* → i\\ssne$",
+    "^Camouflage\\sbetyder,\\sat\\sdyret\\skan\\sløbe\\shurtigt\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvor\\ser\\sen\\sgrøn\\sfrø\\sbedst\\sskjult\\?.* → mellem\\ssiv\\sog\\sblade$",
+    "^En\\sfarve,\\sder\\sskjuler\\set\\sdyr\\sét\\ssted,\\sskjuler\\sdet\\soveralt\\..* → forkert$"
+   ]
+  },
+  "da3-nat-soe-og-skov|G3-924": {
+   "A": [
+    "^Hvad\\ser\\sen\\strækfugl\\?.* → en\\sfugl,\\sder\\sflyver\\stil\\set\\svarmere\\sland$",
+    "^Et\\sdyr\\si\\sdvale\\slever\\saf\\sdet\\sfedt,\\sdet\\shar\\sspist\\ssig\\stil\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\ser\\sen\\sstandfugl\\?.* → en\\sfugl,\\sder\\sbliver\\sher\\shele\\såret$",
+    "^Hjertet\\sslår\\shurtigere,\\snår\\set\\sdyr\\sgår\\si\\sdvale\\..* → forkert$"
+   ]
+  },
+  "da3-nat-krop|G3-215": {
+   "A": [
+    "^Hvad\\smødes\\si\\set\\sled\\?.* → to\\sknogler$",
+    "^Skelettet\\ser\\sdødt\\sligesom\\sen\\ssten\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\sbeskytter\\shjernen\\?.* → kraniet$",
+    "^Der\\ser\\singen\\sled\\si\\sen\\shånd\\..* → forkert$"
+   ]
+  },
+  "da3-nat-krop|G3-216": {
+   "A": [
+    "^Hvad\\ser\\spulsen\\?.* → hjertets\\sslag$",
+    "^Alle\\si\\sen\\sklasse\\shar\\spræcis\\sden\\ssamme\\spuls\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\sgør\\shjertet\\?.* → pumper\\sblodet\\srundt$",
+    "^Pulsen\\sfalder\\sigen,\\snår\\sman\\shviler\\ssig\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-krop|G3-023": {
+   "A": [
+    "^Hvad\\sgår\\sfra\\slungerne\\sover\\si\\sblodet\\?.* → ilt$",
+    "^Luften\\sgår\\sgennem\\sluftrøret\\sned\\stil\\slungerne\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\shedder\\sden\\sstore\\smuskel\\sunder\\slungerne\\?.* → mellemgulvet$",
+    "^Man\\strækker\\skun\\svejret,\\snår\\sman\\ser\\svågen\\..* → forkert$"
+   ]
+  },
+  "da3-nat-krop|G3-217": {
+   "A": [
+    "^Hvor\\skommer\\smaden\\shen\\slige\\sefter\\smavesækken\\?.* → i\\styndtarmen$",
+    "^Muskler\\si\\sspiserøret\\sfører\\smaden\\sned,\\sogså\\snår\\sman\\sligger\\sned\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvor\\skommer\\smaden\\shen\\slige\\sefter\\smunden\\?.* → i\\sspiserøret$",
+    "^Næringen\\sfra\\smaden\\sbliver\\si\\smaven\\shele\\slivet\\..* → forkert$"
+   ]
+  },
+  "da3-nat-krop|G3-086": {
+   "A": [
+    "^Du\\sfår\\sstøv\\si\\søjet\\.\\sHvad\\sskyller\\sdet\\sud\\?.* → tårer$",
+    "^Et\\ssår\\ser\\sen\\såben\\sdør\\sfor\\sbakterier\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\si\\snæsen\\sfanger\\sstøv\\sog\\sbakterier\\?.* → snot$",
+    "^Mange\\sbakterier\\ser\\snyttige\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-krop|G3-604": {
+   "A": [
+    "^Hvad\\stæller\\smed\\ssom\\sbevægelse\\?.* → at\\slege\\stagfat$",
+    "^Kun\\ssport\\si\\sen\\sklub\\ser\\sgodt\\sfor\\skroppen\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\sgør\\sdet\\stit\\slettere\\sat\\sfalde\\si\\ssøvn\\?.* → en\\srolig\\sstund\\suden\\sskærm$",
+    "^Børn\\spå\\sni\\sår\\shar\\sbrug\\sfor\\smere\\send\\sotte\\stimers\\ssøvn\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-rum|G3-394": {
+   "A": [
+    "^Hvilken\\splanet\\ser\\stættest\\spå\\sSolen\\?.* → Merkur$",
+    "^Mars\\skommer\\slige\\sefter\\sJorden,\\snår\\sman\\stæller\\sfra\\sSolen\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvilken\\splanet\\ser\\slængst\\svæk\\sfra\\sSolen\\?.* → Neptun$",
+    "^Månen\\ser\\sden\\sfjerde\\splanet\\sfra\\sSolen\\..* → forkert$"
+   ]
+  },
+  "da3-nat-rum|G3-395": {
+   "A": [
+    "^Hvad\\ser\\sJupiter\\?.* → en\\skæmpeplanet$",
+    "^Alle\\splaneter\\ser\\slige\\sstore\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvilken\\splanet\\ser\\smindst\\?.* → Merkur$",
+    "^Solen\\ser\\sen\\sstjerne\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-rum|G3-916": {
+   "A": [
+    "^Hvor\\slænge\\ser\\sJorden\\som\\sat\\sdreje\\sén\\sgang\\srundt\\som\\ssig\\sselv\\?.* → et\\sdøgn$",
+    "^Månen\\ser\\sstørre\\send\\sJorden\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\ssker\\sder,\\smens\\sJorden\\snår\\sén\\sgang\\srundt\\som\\sSolen\\?.* → Der\\sgår\\set\\sår\\.$",
+    "^Der\\sgår\\somkring\\sfire\\suger\\sfra\\sfuldmåne\\stil\\sfuldmåne\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-rum|G3-082": {
+   "A": [
+    "^Hvornår\\ser\\sdagen\\skortest\\si\\sDanmark\\?.* → i\\sdecember$",
+    "^I\\sjuni\\ser\\sdagene\\slange\\si\\sDanmark\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvornår\\ser\\sdag\\sog\\snat\\snæsten\\slige\\slange\\si\\sDanmark\\?.* → i\\smarts$",
+    "^Det\\ser\\svinter\\si\\sDanmark,\\sfordi\\sSolen\\ser\\slængere\\svæk\\send\\som\\ssommeren\\..* → forkert$"
+   ]
+  },
+  "da3-nat-rum|G3-220": {
+   "A": [
+    "^Hvem\\svar\\sden\\sførste\\sdansker\\si\\srummet\\?.* → Andreas\\sMogensen$",
+    "^Den\\sInternationale\\sRumstation\\sblev\\sbygget,\\sfør\\snogen\\shavde\\sværet\\si\\srummet\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\sgjorde\\sJurij\\sGagarin\\ssom\\sdet\\sførste\\smenneske\\?.* → fløj\\sud\\si\\srummet$",
+    "^Mennesker\\shar\\sboet\\spå\\sMars\\..* → forkert$"
+   ]
+  },
+  "da3-nat-vand|G3-385": {
+   "A": [
+    "^Hvad\\shedder\\sdet,\\snår\\svand\\sfalder\\sned\\sfra\\sskyerne\\?.* → nedbør$",
+    "^Vandets\\skredsløb\\sstopper\\som\\snatten\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\sgør\\ssolen\\sved\\svandet\\si\\shavet\\?.* → får\\sdet\\stil\\sat\\sfordampe$",
+    "^Når\\sen\\spyt\\ser\\svæk,\\sfindes\\svandet\\sikke\\smere\\..* → forkert$"
+   ]
+  },
+  "da3-nat-vand|G3-067": {
+   "A": [
+    "^Hvor\\skommer\\sdet\\smeste\\sdrikkevand\\si\\sDanmark\\sfra\\?.* → fra\\svandet\\snede\\si\\sjorden$",
+    "^Gift\\spå\\sen\\smark\\skan\\sende\\si\\sgrundvandet\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\slaver\\set\\srenseanlæg\\?.* → renser\\sdet\\sbrugte\\svand$",
+    "^Vandet\\sfra\\shanen\\si\\sDanmark\\ser\\shavvand\\..* → forkert$"
+   ]
+  },
+  "da3-nat-vand|G3-886": {
+   "A": [
+    "^Hvad\\små\\sman\\sskylle\\sud\\?.* → toiletpapir$",
+    "^Det,\\sman\\sskyller\\sud,\\sforsvinder\\shelt\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvor\\sskal\\sen\\sflad\\spakke\\smed\\sgamle\\spiller\\shen\\?.* → til\\sapoteket$",
+    "^Fedt\\sfra\\spanden\\sbliver\\shårdt\\si\\srørene\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-vand|G3-864": {
+   "A": [
+    "^Hvor\\sskal\\stermometeret\\shænge\\?.* → i\\sskyggen$",
+    "^Man\\skan\\sse\\spå\\set\\stermometer,\\shvor\\smeget\\sdet\\shar\\sregnet\\..* → forkert$"
+   ],
+   "B": [
+    "^Mandag\\ser\\sder\\s6\\sgrader,\\sog\\stirsdag\\ser\\sder\\s11\\sgrader\\.\\sHvor\\smeget\\svarmere\\ser\\stirsdag\\?.* → 5\\sgrader$",
+    "^Regn\\skan\\småles\\si\\smillimeter\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-vand|G3-904": {
+   "A": [
+    "^Hvem\\shar\\smest\\sbrug\\sfor\\sat\\svide,\\shvor\\smeget\\sdet\\sblæser\\si\\smorgen\\?.* → en\\sfisker$",
+    "^DMI\\ssender\\set\\svarsel,\\snår\\svejret\\skan\\sblive\\sfarligt\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Vejrudsigten\\ssiger\\s15\\smeter\\spr\\.\\ssekund\\.\\sHvad\\shandler\\stallet\\som\\?.* → vinden$",
+    "^En\\svejrudsigt\\skan\\stage\\sfejl\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-vand|G3-166": {
+   "A": [
+    "^Hvilken\\ssætning\\shandler\\som\\sklima\\?.* → I\\sDanmark\\ser\\svintrene\\smilde\\.$",
+    "^Man\\sskal\\sse\\spå\\smange\\sår,\\snår\\sman\\svil\\skende\\sklimaet\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvilken\\ssætning\\shandler\\som\\svejr\\?.* → Det\\sblæser\\si\\seftermiddag\\.$",
+    "^En\\senkelt\\skold\\sdag\\sviser,\\sat\\sklimaet\\sikke\\sbliver\\svarmere\\..* → forkert$"
+   ]
+  },
+  "da3-nat-energi|G3-723": {
+   "A": [
+    "^Hvad\\sgør\\sen\\skontakt\\?.* → åbner\\sog\\slukker\\skredsløbet$",
+    "^Et\\sbatteri\\shar\\sto\\spoler\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sskal\\sledningen\\svære\\saf\\sindeni\\?.* → kobber$",
+    "^Pæren\\slyser,\\sselv\\som\\sder\\ser\\set\\shul\\si\\skredsløbet\\..* → forkert$"
+   ]
+  },
+  "da3-nat-energi|G3-724": {
+   "A": [
+    "^Din\\sbold\\ser\\strillet\\sind\\sbag\\set\\shegn\\smed\\set\\sgult\\sskilt\\smed\\set\\slyn\\.\\sHvad\\sgør\\sdu\\?.* → henter\\sen\\svoksen$",
+    "^Strømmen\\si\\sen\\sstikkontakt\\skan\\sslå\\set\\smenneske\\sihjel\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Du\\shar\\svåde\\shænder,\\sog\\sstikket\\stil\\slampen\\ser\\sgået\\sud\\.\\sHvad\\sgør\\sdu\\?.* → tørrer\\shænderne\\sførst$",
+    "^Et\\slille\\sbatteri\\stil\\sen\\slegetøjslygte\\ser\\slige\\sså\\sfarligt\\ssom\\sstikkontakten\\..* → forkert$"
+   ]
+  },
+  "da3-nat-energi|G3-725": {
+   "A": [
+    "^Hvilken\\senergi\\sslipper\\sikke\\sop\\?.* → vind$",
+    "^Der\\skommer\\sCO₂\\si\\sluften,\\snår\\sman\\sbrænder\\skul\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvilken\\senergi\\skan\\skun\\sbruges\\sén\\sgang\\?.* → kul$",
+    "^Solceller\\slaver\\sstrøm\\saf\\slys\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-energi|G3-089": {
+   "A": [
+    "^Hvilken\\sdel\\saf\\svindmøllen\\slaver\\sstrømmen\\?.* → generatoren$",
+    "^Vinden\\sbegynder\\sinde\\si\\svindmøllen\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvor\\sfår\\sen\\sko\\ssin\\senergi\\sfra\\?.* → fra\\sgræsset$",
+    "^Energi\\skan\\sskifte\\sform\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-energi|G3-722": {
+   "A": [
+    "^To\\smagneter\\sskubber\\shinanden\\svæk\\.\\sHvilke\\spoler\\svender\\smod\\shinanden\\?.* → nordpol\\sog\\snordpol$",
+    "^En\\smagnet\\smister\\sden\\sene\\spol,\\snår\\sden\\sbliver\\sdelt\\..* → forkert$"
+   ],
+   "B": [
+    "^To\\smagneter\\shopper\\ssammen\\.\\sHvilke\\spoler\\svender\\smod\\shinanden\\?.* → nordpol\\sog\\ssydpol$",
+    "^En\\smagnet\\strækker\\si\\salt,\\sder\\ser\\slavet\\saf\\splast\\..* → forkert$"
+   ]
+  },
+  "da3-nat-energi|G3-222": {
+   "A": [
+    "^Lyset\\spå\\sgangen\\stænder,\\snår\\snogen\\sgår\\sforbi\\.\\sHvad\\smærker\\ssensoren\\?.* → bevægelse$",
+    "^En\\smaskine\\sfølger\\strinene\\si\\sprogrammet\\si\\sden\\srækkefølge,\\sde\\sstår\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Gadelampen\\stænder\\som\\saftenen\\.\\sHvad\\smærker\\ssensoren\\?.* → at\\sdet\\sbliver\\smørkt$",
+    "^En\\svaskemaskine\\sbestemmer\\sselv,\\som\\sden\\shar\\slyst\\stil\\sat\\svaske\\..* → forkert$"
+   ]
+  },
+  "da3-nat-design|G3-421": {
+   "A": [
+    "^Et\\sark\\spapir\\sskal\\sbære\\sen\\sbog\\.\\sHvad\\sgør\\sdu\\?.* → ruller\\sdet\\stil\\set\\srør$",
+    "^Papir\\sbliver\\ssvagere\\saf\\sat\\sblive\\sfoldet\\ssom\\sen\\sharmonika\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvorfor\\ser\\sder\\sbølger\\sinde\\si\\spap\\?.* → De\\sgør\\sdet\\sstivt\\.$",
+    "^En\\sfoldet\\sbro\\saf\\spapir\\skan\\sbære\\smere\\send\\sen\\sflad\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-design|G3-209": {
+   "A": [
+    "^Tænk\\spå\\sen\\skaffemaskine\\.\\sHvad\\ser\\s»ind«\\?.* → vand\\sog\\sbønner$",
+    "^Man\\sfår\\ssin\\spant\\stilbage,\\snår\\sflasken\\ser\\staget\\simod\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Tænk\\spå\\sen\\sprinter\\.\\sHvad\\ser\\s»ud«\\?.* → papir\\smed\\sskrift\\spå$",
+    "^Behandling\\ser\\sdet,\\sder\\ssker\\sinde\\si\\smaskinen\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-design|G3-202": {
+   "A": [
+    "^Hvad\\skommer\\slige\\sefter,\\sat\\sbomulden\\ser\\splukket\\?.* → Den\\sbliver\\sspundet\\stil\\sgarn\\.$",
+    "^Slidt\\støj\\sskal\\ssorteres\\ssom\\stekstil\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Din\\strøje\\ser\\shel,\\smen\\sfor\\slille\\.\\sHvad\\ser\\sbedst\\sfor\\snaturen\\?.* → at\\sgive\\sden\\svidere$",
+    "^En\\sny\\strøje\\svokser\\sfærdig\\spå\\sen\\sbusk\\..* → forkert$"
+   ]
+  },
+  "da3-nat-design|G3-227": {
+   "A": [
+    "^Hvad\\ser\\smadspild\\?.* → en\\sgod\\sbolle\\si\\sskraldespanden$",
+    "^Man\\skan\\skun\\sundgå\\smadspild\\sved\\sat\\sspise,\\stil\\sman\\sfår\\sondt\\si\\smaven\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\ser\\sikke\\smadspild\\?.* → et\\sbrugt\\skaffefilter\\smed\\sgrums$",
+    "^Man\\skan\\sveje\\smadspild\\spå\\sen\\skøkkenvægt\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-kort|G3-729": {
+   "A": [
+    "^På\\set\\skort\\ser\\s1\\scentimeter\\sdet\\ssamme\\ssom\\s1\\skilometer\\.\\sDer\\ser\\s4\\scentimeter\\stil\\sskolen\\.\\sHvor\\slangt\\ser\\sdet\\?.* → 4\\skilometer$",
+    "^Et\\skort\\sviser\\sstedet\\sset\\soppefra\\..* → rigtigt$"
+   ],
+   "B": [
+    "^På\\set\\skort\\ser\\s1\\scentimeter\\sdet\\ssamme\\ssom\\s2\\skilometer\\.\\sDer\\ser\\s3\\scentimeter\\stil\\ssøen\\.\\sHvor\\slangt\\ser\\sdet\\?.* → 6\\skilometer$",
+    "^Et\\sgammelt\\skort\\sviser\\saltid\\salle\\snye\\sveje\\..* → forkert$"
+   ]
+  },
+  "da3-nat-kort|G3-042": {
+   "A": [
+    "^Hvad\\shar\\svinden\\slavet\\?.* → en\\sklit$",
+    "^Danmarks\\shøjeste\\spunkt\\ser\\sover\\stusind\\smeter\\shøjt\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\svokser\\sder\\smest\\saf\\spå\\sen\\shede\\?.* → lyng$",
+    "^Marsken\\ser\\sflad\\sog\\sligger\\slavt\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-kort|G3-240": {
+   "A": [
+    "^Hvor\\sbor\\sde\\sfleste\\smennesker\\si\\sDanmark\\?.* → i\\sbyer$",
+    "^Der\\sbor\\slige\\smange\\smennesker\\soveralt\\si\\sDanmark\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvorfor\\sligger\\smange\\sgamle\\sbyer\\sved\\svand\\?.* → Man\\skunne\\ssejle\\smed\\svarer\\.$",
+    "^Aarhus\\ser\\sen\\sstørre\\sby\\send\\sEsbjerg\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-kort|G3-071": {
+   "A": [
+    "^Hvem\\sstår\\sfor\\ssygehusene\\?.* → regionen$",
+    "^En\\sregion\\ser\\sstørre\\send\\sen\\skommune\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sstår\\skommunen\\sfor\\?.* → biblioteket\\si\\sbyen$",
+    "^Danmark\\ser\\sdelt\\si\\skommuner\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-kort|G3-396": {
+   "A": [
+    "^Hvilket\\shav\\sligger\\smellem\\sEuropa\\sog\\sNordamerika\\?.* → Atlanterhavet$",
+    "^Stillehavet\\ser\\set\\sverdenshav\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvilken\\sverdensdel\\sligger\\slige\\ssyd\\sfor\\sEuropa\\?.* → Afrika$",
+    "^Sydamerika\\ser\\set\\shav\\..* → forkert$"
+   ]
+  },
+  "da3-nat-foraar|G3-127": {
+   "A": [
+    "^Hvad\\skommer\\sførst\\sud\\saf\\set\\sbønnefrø\\?.* → roden$",
+    "^Et\\sfrø\\sskal\\shave\\svand\\sfor\\sat\\sspire\\..* → rigtigt$"
+   ],
+   "B": [
+    "^En\\sbønne\\shar\\sstået\\si\\set\\smørkt\\sskab\\si\\sto\\suger\\.\\sHvordan\\sser\\sden\\sud\\?.* → lang\\sog\\sbleg$",
+    "^Planter\\sbehøver\\sikke\\slys,\\snår\\sde\\shar\\sblade\\..* → forkert$"
+   ]
+  },
+  "da3-nat-foraar|G3-869": {
+   "A": [
+    "^Hvor\\spå\\splanten\\ssidder\\sde\\snye\\skartofler\\?.* → nede\\si\\sjorden$",
+    "^En\\skartoffel\\skan\\sfå\\sspirer\\si\\sen\\smørk\\spose\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\slægger\\slandmanden\\si\\sjorden\\som\\sforåret\\sfor\\sat\\sfå\\skartofler\\?.* → en\\skartoffel$",
+    "^Børn\\shjalp\\sfør\\si\\stiden\\smed\\sat\\stage\\skartofler\\sop\\som\\sefteråret\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-foraar|G3-392": {
+   "A": [
+    "^Hvilken\\sdel\\saf\\sblomsten\\sstrejfer\\sbien,\\sså\\spelsen\\sbliver\\sgul\\?.* → støvdrageren$",
+    "^Bægerbladene\\ssad\\suden\\som\\sblomsten,\\sda\\sden\\svar\\sen\\sknop\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvilken\\sdel\\saf\\sblomsten\\slokker\\smed\\sfarver\\?.* → kronbladene$",
+    "^En\\sbi\\sflytter\\sstøv\\sfra\\sblomst\\stil\\sblomst\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-foraar|G3-213": {
+   "A": [
+    "^Hvad\\sgør\\sen\\sbestemmelsesnøgle\\?.* → stiller\\sét\\sspørgsmål\\sad\\sgangen$",
+    "^Man\\små\\sgerne\\splukke\\salt,\\shvad\\sman\\sfinder,\\sfor\\sat\\svære\\ssikker\\..* → forkert$"
+   ],
+   "B": [
+    "^Du\\svil\\sbestemme\\sen\\splante\\.\\sHvad\\sser\\sdu\\spå\\?.* → bladenes\\sform$",
+    "^To\\sgule\\sblomster\\skan\\svære\\sto\\sforskellige\\sarter\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-foraar|G3-393": {
+   "A": [
+    "^Hvad\\ser\\sen\\spuppe\\?.* → tiden\\smellem\\slarve\\sog\\ssommerfugl$",
+    "^En\\ssommerfugl\\svokser\\ssig\\sstørre\\shver\\suge\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvordan\\sånder\\sen\\slille\\shaletudse\\?.* → med\\sgæller$",
+    "^En\\snyklækket\\slarve\\shar\\sstore\\svinger\\..* → forkert$"
+   ]
+  },
+  "da3-nat-foraar|G3-716": {
+   "A": [
+    "^Hvor\\sbliver\\skornet\\stil\\smel\\?.* → på\\smøllen$",
+    "^Kornet\\sskal\\svære\\smodent,\\sfør\\sdet\\sbliver\\shøstet\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sfår\\sdejen\\stil\\sat\\shæve\\?.* → surdej\\seller\\sgær$",
+    "^Fuldkorn\\sbetyder,\\sat\\skun\\sdet\\shvide\\ser\\smed\\..* → forkert$"
+   ]
+  },
+  "da3-nat-vadehav|G3-066": {
+   "A": [
+    "^Hvad\\shedder\\sdet,\\snår\\shavet\\strækker\\ssig\\stilbage\\sfra\\sstranden\\sved\\sVadehavet\\?.* → ebbe$",
+    "^Fugle\\sfinder\\smad\\spå\\sden\\svåde\\sbund,\\snår\\svandet\\ser\\svæk\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\ssker\\sder,\\snår\\sdet\\ser\\sflod\\sved\\sVadehavet\\?.* → Vandet\\sstiger\\.$",
+    "^Man\\sgår\\skun\\sud\\spå\\sbunden\\saf\\sVadehavet\\smed\\sen\\svoksen,\\sder\\skender\\stiderne\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-vadehav|G3-225": {
+   "A": [
+    "^Hvor\\sgemmer\\ssmå\\sfisk\\ssig\\snær\\skysten\\?.* → i\\sålegræsset$",
+    "^Vandet\\si\\sØstersøen\\ser\\smindre\\ssalt\\send\\si\\sVesterhavet\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\ser\\set\\smarsvin\\si\\shavet\\?.* → en\\slille\\shval$",
+    "^En\\ssæl\\sånder\\smed\\sgæller\\..* → forkert$"
+   ]
+  },
+  "da3-nat-vadehav|G3-600": {
+   "A": [
+    "^Hvad\\ser\\sen\\sforstening\\?.* → spor\\saf\\sliv\\sfra\\slænge\\ssiden$",
+    "^En\\sforstening\\skan\\sblive\\slevende,\\snår\\sden\\sbliver\\svåd\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvor\\ser\\sder\\smange\\sforsteninger\\si\\sDanmark\\?.* → i\\skridtet\\spå\\sMøn$",
+    "^Der\\slevede\\smennesker\\ssammen\\smed\\sdyrene\\si\\skridthavet\\..* → forkert$"
+   ]
+  },
+  "da3-nat-vadehav|G3-022": {
+   "A": [
+    "^Hvem\\shar\\shjulpet\\sbæveren\\stilbage\\stil\\sDanmark\\?.* → mennesker,\\sder\\ssatte\\sden\\sud$",
+    "^Man\\shjælper\\shavørnen\\sved\\sat\\sbesøge\\sreden,\\smens\\sden\\shar\\sunger\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvordan\\skom\\shavørnen\\stilbage\\stil\\sDanmark\\?.* → Den\\sfløj\\sselv\\shertil\\.$",
+    "^Bæveren\\skan\\slave\\ssmå\\ssøer\\smed\\ssine\\sdæmninger\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-vadehav|G3-928": {
+   "A": [
+    "^Hvad\\shar\\shunden\\sfra\\sulven\\?.* → en\\sgod\\snæse$",
+    "^Ulve\\sjager\\saltid\\smennesker,\\snår\\sde\\smøder\\sdem\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvilket\\sdyr\\ser\\si\\sfamilie\\smed\\shunden\\?.* → ulven$",
+    "^Folk\\ser\\suenige\\som,\\shvor\\smange\\svilde\\srovdyr\\sder\\sskal\\svære\\si\\sDanmark\\..* → rigtigt$"
+   ]
+  },
+  "da3-nat-vadehav|G3-085": {
+   "A": [
+    "^Hvad\\shar\\shøns\\sbrug\\sfor\\sat\\sgøre\\?.* → skrabe\\si\\sjorden$",
+    "^Et\\sdyr,\\sder\\shar\\sondt,\\sskal\\shave\\shjælp\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\shar\\sgrise\\sbrug\\sfor\\sat\\sgøre\\?.* → rode\\smed\\strynen$",
+    "^En\\shund\\shar\\sdet\\sgodt,\\snår\\sden\\ser\\salene\\shele\\sdøgnet\\..* → forkert$"
+   ]
+  },
+  "da3-his-spor|G3-735": {
+   "A": [
+    "^Hvad\\ser\\set\\slevn\\?.* → en\\søkse\\sfra\\sstenalderen$",
+    "^Kun\\sting\\saf\\sguld\\skan\\sbruges\\ssom\\sspor\\sfra\\sfortiden\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\ser\\sen\\sberetning\\?.* → Olsens\\sfortælling\\som\\skrigen$",
+    "^En\\sgammel\\sgryde\\skan\\sfortælle\\som,\\shvordan\\sfolk\\slavede\\smad\\..* → rigtigt$"
+   ]
+  },
+  "da3-his-spor|G3-417": {
+   "A": [
+    "^Hvor\\sskal\\sdu\\shen\\sfor\\sat\\slæse\\sgamle\\sbreve\\sog\\slister\\?.* → til\\sarkivet$",
+    "^På\\set\\sarkiv\\skan\\sman\\skøbe\\sgamle\\smøbler\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvor\\sskal\\sdu\\shen\\sfor\\sat\\sse\\set\\ssværd\\sfra\\svikingetiden\\?.* → til\\smuseet$",
+    "^På\\set\\smuseum\\små\\sman\\sprøve\\salle\\sting\\si\\smontrerne\\..* → forkert$"
+   ]
+  },
+  "da3-his-spor|G3-733": {
+   "A": [
+    "^Hvor\\smange\\sår\\ser\\sder\\si\\set\\sårhundrede\\?.* → 100\\sår$",
+    "^År\\s1799\\ser\\si\\s1800-\\u2060?tallet\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\skalder\\sman\\sti\\sår\\?.* → et\\sårti$",
+    "^Et\\sårti\\ser\\slængere\\send\\set\\sårhundrede\\..* → forkert$"
+   ]
+  },
+  "da3-his-spor|G3-232": {
+   "A": [
+    "^Hvad\\skom\\slige\\sfør\\sjernalderen\\?.* → bronzealderen$",
+    "^Stenalderen\\svarede\\smeget\\slængere\\send\\svikingetiden\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\skom\\slige\\sfør\\sbronzealderen\\?.* → stenalderen$",
+    "^År\\s3000\\sf\\.Kr\\.\\ser\\slængere\\stilbage\\send\\sår\\s1000\\sf\\.Kr\\..* → rigtigt$"
+   ]
+  },
+  "da3-sam-trafik|G3-731": {
+   "A": [
+    "^Hvor\\smange\\sbremser\\sskal\\sder\\smindst\\svære\\spå\\sen\\scykel\\?.* → to\\sbremser$",
+    "^Der\\sskal\\ssidde\\sen\\sringeklokke\\spå\\sen\\scykel\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvilken\\sfarve\\shar\\slygten\\sbagpå\\?.* → rød$",
+    "^Man\\skan\\snøjes\\smed\\sat\\stjekke\\ssin\\scykel,\\snår\\sden\\ser\\si\\sstykker\\..* → forkert$"
+   ]
+  },
+  "da3-sam-trafik|G3-214": {
+   "A": [
+    "^Hvilken\\stavle\\ssiger,\\sat\\sdu\\shar\\svigepligt\\?.* → trekant\\smed\\sspidsen\\snedad$",
+    "^En\\srund\\stavle\\smed\\srød\\skant\\sbetyder:\\sVelkommen,\\skør\\sind\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvilken\\stavle\\ssiger,\\sat\\sstien\\skun\\ser\\stil\\scykler\\?.* → cykelsti$",
+    "^Ved\\sen\\sstoptavle\\små\\sman\\strille\\sover,\\snår\\sder\\sikke\\skommer\\snogen\\..* → forkert$"
+   ]
+  },
+  "da3-sam-trafik|G3-732": {
+   "A": [
+    "^En\\slastbil\\sholder\\sved\\slyskrydset\\sog\\sblinker\\stil\\shøjre\\.\\sHvor\\ser\\sdet\\sfarligst\\sat\\sholde\\?.* → lige\\sved\\ssiden\\saf\\sførerhuset$",
+    "^Når\\sman\\shar\\sret\\stil\\sat\\skøre\\sførst,\\sbehøver\\sman\\sikke\\sse\\ssig\\sfor\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\ser\\sden\\sblinde\\svinkel\\?.* → det,\\schaufføren\\sikke\\skan\\sse$",
+    "^En\\sbold\\spå\\svejen\\skan\\sbetyde,\\sat\\sder\\skommer\\set\\sbarn\\sløbende\\..* → rigtigt$"
+   ]
+  },
+  "da3-sam-trafik|G3-887": {
+   "A": [
+    "^Du\\shar\\sbrændt\\sfingeren\\spå\\sen\\sgryde\\.\\sHvad\\sgør\\sdu\\?.* → køler\\sden\\slænge\\smed\\stempereret\\svand$",
+    "^Man\\sklarer\\sdet\\sselv,\\snår\\sdet\\sbløder\\smeget\\..* → forkert$"
+   ],
+   "B": [
+    "^En\\sven\\shar\\snæseblod\\.\\sHvordan\\sskal\\shan\\ssidde\\?.* → med\\shovedet\\slidt\\sfremad$",
+    "^Man\\sspørger,\\som\\sman\\små\\shjælpe,\\sfør\\sman\\sgår\\si\\sgang\\..* → rigtigt$"
+   ]
+  },
+  "da3-sam-trafik|G3-031": {
+   "A": [
+    "^En\\sdreng\\ser\\sfaldet\\si\\shavnen\\.\\sHvad\\skaster\\sdu\\sud\\stil\\sham\\?.* → en\\sredningskrans$",
+    "^En\\sredningskrans\\sskal\\shænge\\spå\\ssin\\splads,\\snår\\singen\\ser\\si\\snød\\..* → rigtigt$"
+   ],
+   "B": [
+    "^En\\spige\\ser\\si\\snød\\sude\\si\\svandet\\.\\sHvor\\sskal\\sdu\\svære\\?.* → på\\sland$",
+    "^Man\\sventer\\smed\\sat\\sringe\\s1-\\u2060?1-\\u2060?2,\\stil\\sman\\ser\\shelt\\ssikker\\spå,\\sat\\sdet\\ser\\salvorligt\\..* → forkert$"
+   ]
+  },
+  "da3-sam-trafik|G3-607": {
+   "A": [
+    "^Det\\sbrænder\\si\\sklassen\\sved\\ssiden\\saf\\.\\sHvad\\sgør\\sdu\\?.* → går\\sud\\smed\\sdet\\ssamme$",
+    "^Man\\saftaler\\set\\ssted\\sat\\smødes,\\sfør\\sdet\\sbrænder\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Du\\ser\\skommet\\sud,\\smen\\sdin\\sbamse\\sligger\\sderinde\\.\\sHvad\\sgør\\sdu\\?.* → bliver\\sude$",
+    "^Når\\sder\\ser\\srøg,\\ser\\sluften\\sbedst\\soppe\\sunder\\sloftet\\..* → forkert$"
+   ]
+  },
+  "da3-his-oldtid|G3-231": {
+   "A": [
+    "^Hvad\\skom\\sførst\\stilbage,\\sda\\sisen\\svar\\ssmeltet\\?.* → små\\splanter$",
+    "^De\\sførste\\smennesker\\si\\sDanmark\\skørte\\si\\shestevogn\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvilket\\sdyr\\sjagtede\\sde\\sførste\\smennesker\\si\\sDanmark\\?.* → rensdyret$",
+    "^Der\\svoksede\\stæt\\sbøgeskov,\\smens\\sisen\\slå\\sher\\..* → forkert$"
+   ]
+  },
+  "da3-his-oldtid|G3-734": {
+   "A": [
+    "^Hvad\\slavede\\sjægerne\\si\\sstenalderen\\sskarpe\\sknive\\saf\\?.* → flint$",
+    "^Jægerne\\si\\sstenalderen\\sbrugte\\sbåde\\sskind,\\sben\\sog\\skød\\sfra\\set\\sdyr\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\svar\\sen\\sstammebåd\\slavet\\saf\\?.* → et\\sudhulet\\stræ$",
+    "^Jægerne\\si\\sstenalderen\\shavde\\sgryder\\saf\\sjern\\..* → forkert$"
+   ]
+  },
+  "da3-his-oldtid|G3-229": {
+   "A": [
+    "^Hvad\\ser\\sen\\skøkkenmødding\\?.* → en\\sbunke\\saffald\\sfra\\sstenalderen$",
+    "^Folk\\sved\\sErtebølle\\sspiste\\skartofler\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\ser\\sder\\smest\\saf\\si\\skøkkenmøddingen\\sved\\sErtebølle\\?.* → skaller$",
+    "^Affald\\skan\\sfortælle,\\shvad\\sfolk\\sspiste\\sfor\\slænge\\ssiden\\..* → rigtigt$"
+   ]
+  },
+  "da3-his-oldtid|G3-131": {
+   "A": [
+    "^Hvad\\sfulgte\\smed\\sde\\sførste\\sbønder\\?.* → køer\\sog\\sfår$",
+    "^De\\sførste\\sbønder\\skørte\\si\\straktor\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\sbrugte\\sde\\sførste\\sbønder\\sen\\skværnsten\\stil\\?.* → at\\smale\\skorn$",
+    "^En\\sdårlig\\shøst\\skunne\\sbetyde\\ssult\\sfor\\sbønderne\\..* → rigtigt$"
+   ]
+  },
+  "da3-his-oldtid|G3-032": {
+   "A": [
+    "^Hvad\\sblev\\sen\\sdysse\\sbrugt\\stil\\?.* → at\\slægge\\sdøde\\si$",
+    "^Mange\\småtte\\shjælpe\\shinanden\\smed\\sat\\sbygge\\sen\\sjættestue\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvordan\\skunne\\sfolk\\si\\sstenalderen\\sflytte\\sen\\skæmpe\\ssten\\?.* → på\\srunde\\stræstammer$",
+    "^Man\\små\\stage\\sen\\ssten\\smed\\shjem\\sfra\\sen\\sdysse\\..* → forkert$"
+   ]
+  },
+  "da3-his-oldtid|G3-199": {
+   "A": [
+    "^Hvad\\strækker\\ssolen\\spå\\sSolvognen\\?.* → en\\shest$",
+    "^Bronze\\sbliver\\slavet\\saf\\sto\\smetaller\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\slå\\sEgtvedpigen\\si,\\sda\\shun\\sblev\\sfundet\\?.* → en\\skiste\\saf\\segetræ$",
+    "^Solvognen\\ser\\sså\\sstor,\\sat\\sman\\skan\\skøre\\si\\sden\\..* → forkert$"
+   ]
+  },
+  "da3-his-vikinger|G3-198": {
+   "A": [
+    "^Hvad\\slavede\\sen\\skammager\\si\\sRibe\\skamme\\saf\\?.* → gevir$",
+    "^Ribe\\ser\\sDanmarks\\sældste\\sby\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvordan\\skunne\\sman\\sbetale\\spå\\smarkedet\\si\\sRibe\\?.* → med\\ssølv,\\sder\\sblev\\svejet$",
+    "^I\\svikingetiden\\sboede\\sde\\sfleste\\sdanskere\\si\\sstore\\sbyer\\..* → forkert$"
+   ]
+  },
+  "da3-his-vikinger|G3-234": {
+   "A": [
+    "^Hvor\\smange\\stegn\\svar\\sder\\si\\svikingernes\\srunerække\\?.* → 16\\stegn$",
+    "^Der\\svar\\sen\\srune\\sfor\\shvert\\seneste\\sbogstav,\\svi\\shar\\si\\sdag\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvorfor\\ser\\sruner\\slavet\\saf\\slige\\sstreger\\?.* → De\\ser\\slette\\sat\\sskære\\si\\stræ\\.$",
+    "^Runer\\sblev\\shugget\\si\\ssten\\..* → rigtigt$"
+   ]
+  },
+  "da3-his-vikinger|G3-235": {
+   "A": [
+    "^Hvor\\skan\\sman\\sse\\sde\\sskibe,\\sder\\sblev\\sfundet\\sved\\sSkuldelev\\?.* → på\\smuseet\\si\\sRoskilde$",
+    "^Kun\\smænd\\sarbejdede\\si\\svikingetiden\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\slavede\\sde\\sfleste\\smennesker\\si\\svikingetiden\\?.* → passede\\sen\\sgård$",
+    "^Man\\shar\\sfundet\\smange\\svikingehjelme\\smed\\shorn\\..* → forkert$"
+   ]
+  },
+  "da3-his-vikinger|G3-236": {
+   "A": [
+    "^Hvem\\slaver\\storden\\si\\sde\\sgamle\\sfortællinger\\?.* → Thor$",
+    "^I\\sfortællingen\\ser\\sThor\\sklædt\\sud\\ssom\\sbrud\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvilke\\sfugle\\shar\\sOdin\\si\\sde\\sgamle\\sfortællinger\\?.* → to\\sravne$",
+    "^Fortællingerne\\som\\sThor\\ser\\sskrevet\\si\\sBibelen\\..* → forkert$"
+   ]
+  },
+  "da3-his-vikinger|G3-242": {
+   "A": [
+    "^Hvem\\slod\\sden\\sstore\\ssten\\si\\sJelling\\srejse\\?.* → Harald\\sBlåtand$",
+    "^Teksten\\spå\\sstenene\\si\\sJelling\\ser\\sskrevet\\smed\\svores\\sbogstaver\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvem\\slod\\sGorm\\sden\\slille\\ssten\\si\\sJelling\\srejse\\sfor\\?.* → Thyra$",
+    "^En\\skonge\\skan\\svælge,\\shvad\\sder\\sskal\\sstå\\spå\\shans\\ssten\\..* → rigtigt$"
+   ]
+  },
+  "da3-kri-historie|G3-046": {
+   "A": [
+    "^Hvem\\svar\\sAnsgar\\?.* → en\\smunk,\\sder\\sfortalte\\som\\sJesus$",
+    "^Ansgar\\skom\\stil\\sDanmark,\\sfør\\sHarald\\sblev\\skonge\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sskete\\sder\\smed\\sHarald\\sBlåtand\\somkring\\sår\\s965\\?.* → Han\\sblev\\sdøbt\\.$",
+    "^Alle\\si\\sDanmark\\sskiftede\\stro\\spå\\sden\\ssamme\\sdag\\..* → forkert$"
+   ]
+  },
+  "da3-kri-historie|G3-167": {
+   "A": [
+    "^Hvilket\\ssprog\\stalte\\spræsten\\sved\\sgudstjenesten\\sfør\\s1536\\?.* → latin$",
+    "^Efter\\s1536\\småtte\\spræster\\si\\sDanmark\\sgifte\\ssig\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvem\\sskrev\\s95\\ssætninger\\som\\sdet,\\shan\\svar\\suenig\\si\\?.* → Martin\\sLuther$",
+    "^Luther\\svar\\sdansk\\skonge\\..* → forkert$"
+   ]
+  },
+  "da3-kri-historie|G2-040": {
+   "A": [
+    "^Hvilket\\sbillede\\sviser\\sJonas\\?.* → manden\\si\\sfisken$",
+    "^I\\smiddelalderen\\skunne\\snæsten\\salle\\slæse\\sBibelen\\sselv\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvilket\\sbillede\\sviser\\sAdam\\sog\\sEva\\?.* → træet\\smed\\sslangen$",
+    "^Kalkmalerier\\ser\\sfotografier\\..* → forkert$"
+   ]
+  },
+  "da3-kri-historie|G2-041": {
+   "A": [
+    "^Hvad\\sskrev\\sGrundtvig\\smange\\saf\\?.* → salmer$",
+    "^Vi\\ssynger\\sstadig\\ssange,\\ssom\\sGrundtvig\\sskrev\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sville\\sGrundtvig\\shave\\smere\\saf\\si\\sskolen\\?.* → sang\\sog\\ssamtale$",
+    "^Nogle\\sord\\si\\sgamle\\ssalmer\\sbruger\\svi\\sikke\\smere\\..* → rigtigt$"
+   ]
+  },
+  "da3-his-boern|G3-626": {
+   "A": [
+    "^Hvor\\sfik\\smange\\sfamilier\\svand\\sfra\\si\\s1925\\?.* → fra\\sen\\spumpe$",
+    "^I\\s1925\\sså\\sbørn\\sfjernsyn\\som\\saftenen\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvordan\\sfik\\smange\\sfamilier\\svarme\\si\\sstuen\\si\\s1925\\?.* → De\\sfyrede\\si\\sen\\sovn\\.$",
+    "^I\\s1925\\shavde\\salle\\sfamilier\\si\\sDanmark\\sbil\\..* → forkert$"
+   ]
+  },
+  "da3-his-boern|G3-194": {
+   "A": [
+    "^Hvad\\sskulle\\salle\\sbørn\\slære\\sefter\\sloven\\sfra\\s1814\\?.* → at\\slæse\\sog\\sskrive$",
+    "^Loven\\sfra\\s1814\\sgjaldt\\skun\\sfor\\sdrenge\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvem\\sfik\\sen\\sbøde,\\snår\\set\\sbarn\\spå\\slandet\\sblev\\sholdt\\svæk\\sfra\\sundervisningen\\si\\s1814\\?.* → forældrene$",
+    "^Børn\\spå\\slandet\\sgik\\si\\sskole\\shver\\sanden\\sdag\\sefter\\s1814\\..* → rigtigt$"
+   ]
+  },
+  "da3-his-boern|G3-079": {
+   "A": [
+    "^Hvor\\sgammel\\sskulle\\set\\sbarn\\smindst\\svære\\sfor\\sat\\sarbejde\\si\\sen\\sfabrik\\sefter\\s1873\\?.* → 10\\sår$",
+    "^Fra\\s1913\\småtte\\sskolebørn\\sikke\\sarbejde\\si\\sfabrikker\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvor\\slænge\\småtte\\set\\sbarn\\spå\\s12\\sår\\shøjst\\sarbejde\\si\\sen\\sfabrik\\som\\sdagen\\sefter\\s1873\\?.* → 6½\\stime$",
+    "^Børn\\si\\sfabrikker\\si\\s1870\\shavde\\sfri\\shver\\seftermiddag\\..* → forkert$"
+   ]
+  },
+  "da3-his-boern|G3-426": {
+   "A": [
+    "^Hvad\\sbrugte\\sman\\set\\svaskebræt\\stil\\?.* → at\\sgnubbe\\spletter\\svæk$",
+    "^En\\svaskedag\\sfør\\svaskemaskinen\\svar\\shårdt\\sarbejde\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sgjorde\\sman\\smed\\støjet\\snatten\\sfør\\sen\\svaskedag\\?.* → lagde\\sdet\\si\\sblød$",
+    "^Alle\\sdanske\\sfamilier\\shavde\\sen\\svaskemaskine\\si\\s1920\\..* → forkert$"
+   ]
+  },
+  "da3-his-boern|G3-736": {
+   "A": [
+    "^Hvad\\sbrugte\\sfolk\\stil\\sat\\slyse\\smed\\sfør\\sden\\selektriske\\slampe\\?.* → en\\spetroleumslampe$",
+    "^Computeren\\skom\\sfør\\scyklen\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvordan\\sholdt\\sfolk\\smaden\\skølig\\sfør\\skøleskabet\\?.* → De\\ssatte\\sden\\si\\sen\\skold\\skælder\\.$",
+    "^En\\sopfindelse\\sbliver\\softe\\slavet\\sbedre\\saf\\sandre\\..* → rigtigt$"
+   ]
+  },
+  "da3-his-boern|G3-041": {
+   "A": [
+    "^Hvorfor\\srejste\\smange\\sdanskere\\stil\\sAmerika\\si\\s1800-\\u2060?tallet\\?.* → for\\sat\\sfå\\sjord\\sog\\sarbejde$",
+    "^Alle,\\sder\\skom\\stil\\sAmerika,\\sblev\\srige\\smed\\sdet\\ssamme\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvordan\\skom\\sdanskerne\\stil\\sAmerika\\si\\s1800-\\u2060?tallet\\?.* → med\\sskib$",
+    "^Et\\sbrev\\shjem\\sfra\\sAmerika\\svar\\slænge\\sundervejs\\si\\s1880\\..* → rigtigt$"
+   ]
+  },
+  "da3-sam-krop|G3-087": {
+   "A": [
+    "^Hvor\\svokser\\set\\sfoster\\?.* → i\\slivmoderen$",
+    "^Alle\\sbørn\\ser\\sfødt\\si\\sden\\sfamilie,\\sde\\svokser\\sop\\si\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvordan\\sfår\\set\\sfoster\\snæring\\?.* → gennem\\snavlestrengen$",
+    "^Et\\snyt\\sliv\\sbegynder\\smed\\sen\\sægcelle\\sog\\sen\\ssædcelle\\..* → rigtigt$"
+   ]
+  },
+  "da3-sam-krop|G3-815": {
+   "A": [
+    "^Du\\sspørger,\\som\\sdu\\små\\skramme\\sdin\\sven\\.\\sHan\\ssiger:\\s»Øh\\s…\\småske\\.«\\sHvad\\sgør\\sdu\\?.* → lader\\svære$",
+    "^To\\sgode\\svenner\\skan\\shave\\sforskellige\\sgrænser\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Du\\skilder\\sdin\\sven,\\sog\\shun\\svender\\ssig\\svæk\\.\\sHvad\\sgør\\sdu\\?.* → holder\\sop$",
+    "^Man\\små\\sgerne\\ssige\\snej\\stil\\snoget,\\sman\\ssagde\\sja\\stil\\si\\sgår\\..* → rigtigt$"
+   ]
+  },
+  "da3-sam-krop|G3-728": {
+   "A": [
+    "^Hvilken\\shemmelighed\\små\\sgodt\\svære\\shemmelig\\slidt\\sendnu\\?.* → at\\svi\\shar\\skøbt\\sen\\sgave\\stil\\sIda$",
+    "^Det\\ser\\sbarnets\\segen\\sskyld,\\snår\\sen\\shemmelighed\\sgør\\sondt\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvilken\\shemmelighed\\sskal\\ssiges\\stil\\sen\\svoksen\\?.* → at\\sen\\sstor\\sdreng\\struer\\sEmil$",
+    "^Når\\sen\\svoksen\\ssiger\\s»det\\ser\\svores\\shemmelighed«,\\små\\sman\\saldrig\\sfortælle\\sdet\\..* → forkert$"
+   ]
+  },
+  "da3-sam-krop|G3-608": {
+   "A": [
+    "^Et\\sbarn\\sbliver\\sslået\\.\\sHvis\\sansvar\\ser\\sdet\\?.* → den\\svoksnes$",
+    "^Det\\ser\\si\\sorden\\sat\\sslå\\set\\sbarn,\\sder\\shar\\sværet\\suartigt\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvem\\skan\\set\\sbarn\\sringe\\stil\\spå\\s116\\s111\\?.* → BørneTelefonen$",
+    "^Det\\ser\\skun\\svold,\\snår\\sman\\skan\\sse\\set\\smærke\\..* → forkert$"
+   ]
+  },
+  "da3-sam-krop|G3-969": {
+   "A": [
+    "^Hvad\\ser\\smobning\\?.* → De\\ssamme\\sfire\\sdriller\\sNor\\shver\\sdag\\.$",
+    "^Mobning\\skan\\sogså\\sske\\si\\sbeskeder\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\ser\\set\\sskænderi\\sog\\sikke\\smobning\\?.* → To\\svenner\\ser\\suenige\\som\\sen\\sbold\\.$",
+    "^Den,\\sder\\sbliver\\smobbet,\\ser\\sselv\\sude\\som\\sdet\\..* → forkert$"
+   ]
+  },
+  "da3-sam-krop|G3-882": {
+   "A": [
+    "^En\\si\\set\\sspil\\sspørger,\\shvor\\sdu\\sbor\\.\\sHvad\\sskriver\\sdu\\?.* → »Det\\ssiger\\sjeg\\sikke\\.«$",
+    "^Nogle\\spå\\snettet\\ser\\sikke\\sdem,\\sde\\ssiger,\\sde\\ser\\..* → rigtigt$"
+   ],
+   "B": [
+    "^En,\\sdu\\sikke\\skender,\\svil\\shave\\set\\sbillede\\saf\\sdig\\.\\sHvad\\sgør\\sdu\\?.* → siger\\sdet\\stil\\sen\\svoksen$",
+    "^Man\\skan\\sblokere\\sen,\\sder\\sskriver\\sgrimme\\sting\\..* → rigtigt$"
+   ]
+  },
+  "da3-kri-bibel|G2-042": {
+   "A": [
+    "^Hvem\\slokker\\si\\sfortællingen\\som\\sAdam\\sog\\sEva\\?.* → slangen$",
+    "^I\\sfortællingen\\små\\sAdam\\sog\\sEva\\sblive\\sboende\\si\\shaven\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\sgør\\sAdam\\sog\\sEva\\si\\sfortællingen,\\sda\\sde\\shører\\sGuds\\sstemme\\si\\shaven\\?.* → gemmer\\ssig$",
+    "^I\\sfortællingen\\ser\\sdet\\skun\\sEva,\\sder\\sspiser\\saf\\sfrugten\\..* → forkert$"
+   ]
+  },
+  "da3-kri-bibel|G3-043": {
+   "A": [
+    "^Hvad\\sgør\\sden\\syngste\\ssøn\\si\\sfortællingen\\smed\\ssine\\spenge\\?.* → bruger\\sdem\\salle$",
+    "^I\\sfortællingen\\sbliver\\sden\\sældste\\ssøn\\svred\\sover\\sfesten\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sgør\\sfaderen\\si\\sfortællingen,\\sda\\sden\\syngste\\ssøn\\skommer\\shjem\\?.* → løber\\sham\\si\\smøde$",
+    "^I\\sfortællingen\\skommer\\sden\\syngste\\ssøn\\shjem\\smed\\smange\\spenge\\..* → forkert$"
+   ]
+  },
+  "da3-kri-bibel|G2-043": {
+   "A": [
+    "^Hvad\\sbetyder\\s»vort\\sdaglige\\sbrød«\\?.* → det,\\svi\\sskal\\sbruge\\sfor\\sat\\sleve$",
+    "^Mange\\skristne\\sbeder\\sFadervor,\\snår\\sde\\ser\\si\\skirke\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sbetyder\\s»forlad\\sos\\svor\\sskyld«\\?.* → tilgiv\\sos$",
+    "^Alle\\si\\sDanmark\\sskal\\skunne\\sFadervor\\sudenad\\..* → forkert$"
+   ]
+  },
+  "da3-kri-bibel|G2-044": {
+   "A": [
+    "^Hvilken\\sdag\\sfortæller\\som,\\sat\\sJesus\\sdøde\\?.* → langfredag$",
+    "^Påsken\\shandler\\som,\\sat\\sJesus\\sblev\\sfødt\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\sfortæller\\spåskedag\\som\\?.* → at\\sgraven\\svar\\stom$",
+    "^Palmesøndag\\sligger\\sfør\\slangfredag\\..* → rigtigt$"
+   ]
+  },
+  "da3-kri-filosofi|G3-192": {
+   "A": [
+    "^»Vi\\sskal\\slufte\\sud,\\sfordi\\s…«\\sHvad\\ser\\sen\\sgod\\sgrund\\?.* → fordi\\sluften\\ser\\stung$",
+    "^Man\\små\\sgerne\\sskifte\\smening,\\snår\\sman\\shører\\sen\\sgod\\sgrund\\..* → rigtigt$"
+   ],
+   "B": [
+    "^»Vi\\sskal\\shave\\shjelm\\spå,\\sfordi\\s…«\\sHvad\\ser\\sen\\sgod\\sgrund\\?.* → fordi\\sden\\spasser\\spå\\shovedet$",
+    "^»Det\\ser\\sbare\\ssådan«\\ser\\sen\\sgod\\sgrund\\..* → forkert$"
+   ]
+  },
+  "da3-kri-filosofi|G3-100": {
+   "A": [
+    "^Hvad\\sbetyder\\sdet,\\sat\\salle\\ser\\slige\\smeget\\sværd\\?.* → Ingen\\ser\\svigtigere\\send\\sandre\\.$",
+    "^Kun\\svoksne\\shar\\smenneskerettigheder\\..* → forkert$"
+   ],
+   "B": [
+    "^En\\spige\\smed\\skrykker\\skan\\sikke\\skomme\\sop\\sad\\strappen\\stil\\sfesten\\.\\sHvad\\sviser,\\sat\\shun\\ser\\slige\\sså\\svigtig\\?.* → Festen\\sbliver\\sflyttet\\sned\\.$",
+    "^Man\\sbliver\\smere\\sværd\\saf\\sat\\sfå\\sgode\\skarakterer\\..* → forkert$"
+   ]
+  },
+  "da3-kri-filosofi|G3-708": {
+   "A": [
+    "^Hvad\\ser\\sen\\sret\\sfor\\salle\\sbørn\\?.* → at\\sgå\\si\\sskole$",
+    "^Børn,\\sder\\ser\\suartige,\\smister\\sderes\\srettigheder\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\ser\\set\\sønske\\sog\\sikke\\sen\\sret\\?.* → en\\sny\\stelefon$",
+    "^Børn\\shar\\sret\\stil\\sat\\sblive\\shørt\\..* → rigtigt$"
+   ]
+  },
+  "da3-kri-filosofi|G3-191": {
+   "A": [
+    "^Hvad\\shedder\\sden\\shellige\\sbog\\si\\sislam\\?.* → Koranen$",
+    "^Kristne\\ssamles\\si\\sen\\ssynagoge\\som\\ssøndagen\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\shedder\\sdet\\shus,\\shvor\\sjøder\\ssamles\\?.* → en\\ssynagoge$",
+    "^Jøder,\\skristne\\sog\\smuslimer\\stror\\spå\\sén\\sGud\\..* → rigtigt$"
+   ]
+  },
+  "da3-kri-filosofi|G3-710": {
+   "A": [
+    "^Hvilken\\shøjtid\\shar\\set\\slys\\smere\\sfor\\shver\\saften\\si\\sotte\\sdage\\?.* → hanukka$",
+    "^Eid\\sal-\\u2060?fitr\\sligger\\spå\\sen\\sny\\sdato\\shvert\\sår\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\ser\\slige\\sslut,\\snår\\smuslimer\\sfejrer\\seid\\sal-\\u2060?fitr\\?.* → ramadanen$",
+    "^Divali\\ser\\sen\\sfest,\\shvor\\salt\\sskal\\svære\\smørkt\\..* → forkert$"
+   ]
+  },
+  "da3-his-besaettelse|G3-009": {
+   "A": [
+    "^Du\\svil\\svise\\sbogstaverne\\spå\\sen\\sgammel\\ssten\\.\\sHvor\\stager\\sdu\\sbilledet\\?.* → tæt\\spå$",
+    "^Et\\sbillede\\skan\\svise\\sen\\sform\\stydeligt,\\snår\\sdet\\ser\\staget\\soppefra\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Du\\svil\\svise\\shele\\skirken\\sog\\sbakken,\\sden\\sstår\\spå\\.\\sHvad\\sgør\\sdu\\?.* → går\\slangt\\stilbage$",
+    "^Man\\sspørger,\\sfør\\sman\\stager\\set\\sbillede\\saf\\set\\smenneske\\..* → rigtigt$"
+   ]
+  },
+  "da3-his-besaettelse|G3-078": {
+   "A": [
+    "^Hvilket\\sland\\sbesatte\\sDanmark\\si\\s1940\\?.* → Tyskland$",
+    "^Under\\sbesættelsen\\småtte\\salle\\sskrive\\sog\\ssige,\\shvad\\sde\\sville\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvor\\sflygtede\\smange\\sjøder\\sfra\\sDanmark\\shen\\si\\s1943\\?.* → til\\sSverige$",
+    "^Det\\svar\\sfarligt\\sat\\shjælpe\\sfolk\\spå\\sflugt\\si\\s1943\\..* → rigtigt$"
+   ]
+  },
+  "da3-his-besaettelse|G3-201": {
+   "A": [
+    "^En\\sgade\\shedder\\sMøllevej\\.\\sHvad\\skan\\snavnet\\sfortælle\\?.* → at\\sder\\shar\\sværet\\sen\\smølle$",
+    "^Der\\små\\skun\\sstå\\smindesten\\spå\\sen\\skirkegård\\..* → forkert$"
+   ],
+   "B": [
+    "^En\\sgade\\shedder\\sSmedegade\\.\\sHvad\\skan\\snavnet\\sfortælle\\?.* → at\\sder\\sboede\\ssmede$",
+    "^En\\sgade\\skan\\sfå\\set\\snyt\\snavn\\..* → rigtigt$"
+   ]
+  },
+  "da3-his-besaettelse|G2-015": {
+   "A": [
+    "^Hvorfor\\ssætter\\smange\\slys\\si\\svinduet\\sden\\s4\\.\\smaj\\?.* → for\\sat\\shuske,\\sat\\sDanmark\\sblev\\sfrit$",
+    "^Man\\skan\\shuske\\snoget\\ssammen\\si\\sen\\sklasse\\..* → rigtigt$"
+   ],
+   "B": [
+    "^En\\sskole\\shedder\\sNiels\\sBohrs\\sSkole\\.\\sHvordan\\sbruger\\sman\\shistorien\\sher\\?.* → Man\\sgiver\\set\\snavn\\.$",
+    "^En\\shistorie\\spasser\\saltid\\shelt,\\snår\\smange\\sfortæller\\sden\\..* → forkert$"
+   ]
+  },
+  "da3-sam-job|G3-429": {
+   "A": [
+    "^Hvem\\shjælper\\sden\\ssyge\\spå\\ssygehuset\\som\\snatten\\?.* → sygeplejersken$",
+    "^Kun\\skvinder\\skan\\spasse\\ssmå\\sbørn\\si\\sen\\sbørnehave\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvem\\sbygger\\set\\stag\\spå\\set\\shus\\?.* → tømreren$",
+    "^Mange\\svoksne\\shar\\shaft\\sflere\\sforskellige\\sjob\\..* → rigtigt$"
+   ]
+  },
+  "da3-sam-job|G3-427": {
+   "A": [
+    "^Hvad\\sgør\\sen\\sskrædder\\?.* → syr\\støj$",
+    "^Garn\\skan\\slaves\\saf\\suld\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvorfor\\skunne\\sen\\sfabrik\\slave\\smange\\strøjer\\spå\\sen\\sdag\\?.* → Den\\shavde\\smaskiner\\.$",
+    "^For\\s200\\sår\\ssiden\\sblev\\smeget\\støj\\ssyet\\sderhjemme\\..* → rigtigt$"
+   ]
+  },
+  "da3-sam-job|G3-894": {
+   "A": [
+    "^Hvad\\ser\\sen\\sindtægt\\?.* → penge,\\sman\\sfår\\sfor\\sat\\sslå\\sgræs$",
+    "^Pant\\ser\\sen\\sudgift,\\snår\\sman\\safleverer\\sflasker\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\ser\\sen\\sudgift\\?.* → en\\sbillet,\\sman\\skøber$",
+    "^Man\\skan\\sbruge\\sflere\\spenge,\\send\\sman\\shar,\\suden\\sat\\sdet\\sbetyder\\snoget\\..* → forkert$"
+   ]
+  },
+  "da3-sam-job|G3-901": {
+   "A": [
+    "^Din\\sven\\sskal\\sbruge\\set\\stelt\\si\\sto\\sdage\\.\\sHvad\\ser\\sbedst\\?.* → at\\slåne\\set$",
+    "^Den\\sdyreste\\sting\\ser\\saltid\\sden\\sbedste\\..* → forkert$"
+   ],
+   "B": [
+    "^Et\\spar\\sgode\\sbukser\\shar\\sfået\\set\\shul\\.\\sHvad\\ser\\sbedst\\?.* → at\\slappe\\sdem$",
+    "^Ø-\\u2060?mærket\\sbetyder,\\sat\\smaden\\ser\\sbillig\\..* → forkert$"
+   ]
+  },
+  "da3-sam-job|G2-049": {
+   "A": [
+    "^Hvorfor\\shar\\sen\\stømrer\\shjelm\\spå\\?.* → for\\sat\\spasse\\spå\\shovedet$",
+    "^Pauser\\sog\\sgode\\skolleger\\ser\\sogså\\sen\\sdel\\saf\\set\\sgodt\\sarbejde\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvorfor\\smøder\\sen\\sbager\\spå\\sarbejde\\som\\snatten\\?.* → så\\sder\\ser\\sbrød\\som\\smorgenen$",
+    "^Nogle\\smennesker\\sarbejder\\som\\ssøndagen\\..* → rigtigt$"
+   ]
+  },
+  "da3-sam-folkestyre|G3-243": {
+   "A": [
+    "^Hvem\\sbestemte\\si\\sDanmark\\sfør\\sgrundloven\\si\\s1849\\?.* → kongen\\salene$",
+    "^Man\\sskal\\svære\\sfyldt\\s18\\sår\\sfor\\sat\\sstemme\\stil\\sFolketinget\\si\\sdag\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvornår\\sfik\\skvinder\\slov\\stil\\sat\\sstemme\\stil\\sFolketinget\\?.* → i\\s1915$",
+    "^Danmark\\shar\\sikke\\sbrug\\sfor\\sen\\sgrundlov\\smere\\..* → forkert$"
+   ]
+  },
+  "da3-sam-folkestyre|G3-037": {
+   "A": [
+    "^Hvem\\svedtager\\slovene\\si\\sDanmark\\?.* → Folketinget$",
+    "^Statsministeren\\sarver\\ssin\\splads\\sefter\\ssin\\sfar\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvem\\sleder\\sregeringen\\si\\sDanmark\\?.* → statsministeren$",
+    "^Der\\ser\\svalg\\stil\\sFolketinget\\smindst\\shvert\\sfjerde\\sår\\..* → rigtigt$"
+   ]
+  },
+  "da3-sam-folkestyre|G3-415": {
+   "A": [
+    "^Hvem\\sbestemmer,\\som\\sskolen\\sskal\\shave\\set\\snyt\\stag\\?.* → byrådet$",
+    "^Børn\\små\\sgerne\\sskrive\\set\\sbrev\\stil\\sbyrådet\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvem\\sleder\\smøderne\\si\\sbyrådet\\?.* → borgmesteren$",
+    "^Byrådet\\sbliver\\svalgt\\saf\\sdem,\\sder\\sbor\\si\\skommunen\\..* → rigtigt$"
+   ]
+  },
+  "da3-sam-folkestyre|G3-709": {
+   "A": [
+    "^To\\sforslag\\sfår\\s11\\sog\\s13\\sstemmer\\.\\sHvor\\smange\\shar\\sstemt\\?.* → 24\\sbørn$",
+    "^Ved\\sen\\shemmelig\\safstemning\\skan\\singen\\sse,\\shvad\\sman\\shar\\sstemt\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Skoven\\sfår\\s9\\sstemmer,\\sog\\sstranden\\sfår\\s15\\.\\sHvor\\smange\\sflere\\sfik\\sstranden\\?.* → 6\\sstemmer$",
+    "^En\\sstemmeseddel\\smed\\sto\\skryds\\stæller\\sikke\\smed\\..* → rigtigt$"
+   ]
+  },
+  "da3-sam-folkestyre|G3-038": {
+   "A": [
+    "^Hvad\\sbetaler\\svi\\ssammen\\sgennem\\sskatten\\?.* → veje$",
+    "^Man\\sskal\\sbetale\\sbrandvæsenet,\\sfør\\sdet\\sslukker\\silden\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\sbetaler\\sman\\sselv\\?.* → et\\sspil\\stil\\scomputeren$",
+    "^Skat\\ser\\sen\\sgave\\stil\\skongen\\..* → forkert$"
+   ]
+  },
+  "da3-sam-folkestyre|G3-898": {
+   "A": [
+    "^Hvad\\sfår\\sen\\sfrivillig\\sfor\\ssit\\sarbejde\\?.* → glæden\\sved\\sat\\shjælpe$",
+    "^Alle\\si\\sDanmark\\sskal\\svære\\smed\\si\\sen\\sforening\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\ser\\sen\\sforening\\?.* → folk,\\sder\\ser\\sgået\\ssammen\\som\\snoget$",
+    "^En\\sforening\\shar\\sen\\sbestyrelse,\\ssom\\smedlemmerne\\svælger\\..* → rigtigt$"
+   ]
+  },
+  "year-3-science-beginning|G2-600": {
+   "A": [
+    "^En\\ssolsort\\sspiser\\set\\sbær\\smed\\set\\sfrø\\si\\.\\sHvor\\skan\\sfrøet\\sende\\?.* → et\\shelt\\snyt\\ssted$",
+    "^Et\\sfrø\\skan\\srejse\\smed\\spelsen\\spå\\set\\sdyr\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvorfor\\shar\\sahornets\\sfrø\\ssmå\\svinger\\?.* → Så\\skan\\svinden\\sflytte\\sdem\\.$",
+    "^Alle\\sfrø\\ser\\srunde\\sog\\sbrune\\..* → forkert$"
+   ]
+  },
+  "year-3-science-beginning|G2-744": {
+   "A": [
+    "^Du\\shar\\sskrevet\\spå\\stavlen\\smed\\sen\\svåd\\ssvamp\\.\\sEfter\\slidt\\ser\\sdet\\svæk\\.\\sHvad\\ser\\sder\\ssket\\?.* → Vandet\\ser\\sblevet\\stil\\sdamp\\.$",
+    "^Vand\\si\\sen\\såben\\sskål\\sbliver\\stil\\smere\\svand\\som\\snatten\\..* → forkert$"
+   ],
+   "B": [
+    "^To\\sskåle\\smed\\svand\\sstår\\si\\svindueskarmen\\.\\sDen\\sene\\shar\\slåg\\spå\\.\\sHvor\\ser\\sder\\smindst\\svand\\sefter\\sen\\suge\\?.* → i\\sskålen\\suden\\slåg$",
+    "^En\\svandpyt\\sbliver\\shurtigere\\svæk\\si\\ssolskin\\..* → rigtigt$"
+   ]
+  },
+  "year-3-science-beginning|G2-746": {
+   "A": [
+    "^Hvad\\sgør\\sdet\\slettere\\sat\\sfå\\sen\\skørestol\\sind\\si\\shuset\\?.* → en\\srampe$",
+    "^En\\sskrue\\skan\\sman\\saltid\\strække\\slige\\sud\\smed\\sfingrene\\..* → forkert$"
+   ],
+   "B": [
+    "^Du\\sskal\\såbne\\sen\\smalerbøtte\\.\\sHvad\\ser\\sbedst\\?.* → en\\slang\\sskruetrækker$",
+    "^Hjul\\sgør\\sdet\\slettere\\sat\\sflytte\\snoget\\stungt\\..* → rigtigt$"
+   ]
+  },
+  "year-3-science-beginning|G2-369": {
+   "A": [
+    "^Du\\sstår\\smed\\snæsen\\smod\\snord\\.\\sHvad\\ser\\sder\\sbag\\sdig\\?.* → syd$",
+    "^Der\\ser\\sfire\\sverdenshjørner\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Du\\sstår\\smed\\snæsen\\smod\\snord\\.\\sHvad\\ser\\sder\\sved\\sdin\\shøjre\\shånd\\?.* → øst$",
+    "^Syd\\ser\\sdet\\ssted,\\shvor\\sdet\\saltid\\ser\\smørkt\\..* → forkert$"
+   ]
+  },
+  "year-3-science-beginning|G2-743": {
+   "A": [
+    "^Hvilken\\sdel\\saf\\skroppen\\ssidder\\sbenene\\spå\\shos\\sen\\smyre\\?.* → den\\smidterste\\sdel$",
+    "^En\\sbi\\ser\\set\\sinsekt\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Du\\shar\\sfundet\\sen\\sbille\\sunder\\sen\\ssten\\.\\sHvor\\sskal\\sden\\shen,\\snår\\sI\\shar\\sset\\spå\\sden\\?.* → tilbage\\sunder\\sstenen$",
+    "^Mange\\sinsekter\\shar\\svinger\\..* → rigtigt$"
+   ]
+  },
+  "year-3-science-middle|G3-219": {
+   "A": [
+    "^Hvorfor\\småler\\sman\\stre\\sgange\\?.* → fordi\\sét\\smål\\skan\\ssnyde$",
+    "^En\\sforventning\\ser\\snoget,\\sman\\sskriver,\\sfør\\sman\\sgår\\si\\sgang\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Klassen\\stroede,\\sat\\sden\\stunge\\sbil\\srullede\\slængst\\.\\sDet\\sgjorde\\sden\\slette\\.\\sHvad\\sgør\\sklassen\\?.* → skriver\\sdet\\sned\\ssom\\sresultatet$",
+    "^Et\\sforsøg\\ser\\skun\\sgodt,\\snår\\sman\\shavde\\sgættet\\srigtigt\\..* → forkert$"
+   ]
+  },
+  "year-3-science-middle|G3-713": {
+   "A": [
+    "^Et\\sår\\ser\\sder\\snæsten\\singen\\slarver\\.\\sHvem\\sfår\\sdet\\ssværest\\?.* → musvitten$",
+    "^Et\\sfødenet\\sbegynder\\smed\\splanter\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\ser\\sforskellen\\spå\\sen\\sfødekæde\\sog\\set\\sfødenet\\?.* → Nettet\\ser\\smange\\skæder\\ssammen\\.$",
+    "^Et\\sdyr\\si\\sskoven\\skan\\shave\\sflere\\sslags\\sføde\\..* → rigtigt$"
+   ]
+  },
+  "year-3-science-middle|G3-924": {
+   "A": [
+    "^Hvad\\ssker\\sder\\smed\\spindsvinet\\si\\sdvale\\?.* → Kroppen\\sbliver\\skold\\.$",
+    "^Frøer\\sflyver\\ssydpå,\\snår\\sdet\\sbliver\\skoldt\\..* → forkert$"
+   ],
+   "B": [
+    "^Du\\sfinder\\set\\spindsvin\\si\\sen\\sbunke\\sblade\\si\\sjanuar\\.\\sHvad\\sgør\\sdu\\?.* → lader\\sdet\\svære\\si\\sfred$",
+    "^Egernet\\ser\\svågent\\smange\\sdage\\som\\svinteren\\..* → rigtigt$"
+   ]
+  },
+  "year-3-science-middle|G3-217": {
+   "A": [
+    "^Hvad\\sgør\\styktarmen\\?.* → suger\\svand\\sfra\\sresten$",
+    "^Maden\\ser\\sude\\sigen\\sti\\sminutter\\sefter\\sfrokost\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvorfor\\sskal\\sman\\stygge\\sgodt\\?.* → Så\\ser\\smaden\\slettere\\sat\\sopløse\\.$",
+    "^Der\\ser\\ssyre\\si\\smavesækken\\..* → rigtigt$"
+   ]
+  },
+  "year-3-science-middle|G3-916": {
+   "A": [
+    "^Hvad\\sbevæger\\sMånen\\ssig\\srundt\\som\\?.* → Jorden$",
+    "^Når\\sdet\\ser\\sdag\\si\\sDanmark,\\ser\\sdet\\snat\\set\\sandet\\ssted\\spå\\sJorden\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvorfor\\skan\\sen\\smodel\\spå\\set\\sbord\\ssnyde\\?.* → Afstandene\\spasser\\sikke\\.$",
+    "^Solen\\sbevæger\\ssig\\srundt\\som\\sJorden\\spå\\sen\\sdag\\..* → forkert$"
+   ]
+  },
+  "year-3-science-middle|G3-385": {
+   "A": [
+    "^Hvad\\sskal\\sder\\sske\\smed\\sdampen,\\sfør\\sder\\skommer\\sen\\ssky\\?.* → Den\\sskal\\sblive\\stil\\sdråber\\.$",
+    "^Sne\\sog\\shagl\\ser\\sogså\\snedbør\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvor\\ssamler\\sregnvandet\\ssig,\\snår\\sdet\\ser\\sfaldet\\?.* → i\\ssøer\\sog\\såer$",
+    "^Det\\ssamme\\svand\\shar\\sværet\\sbrugt\\smange\\sgange\\spå\\sJorden\\..* → rigtigt$"
+   ]
+  },
+  "year-3-science-end|G3-719": {
+   "A": [
+    "^Ved\\shvor\\smange\\sgrader\\sfryser\\svand\\?.* → 0\\sgrader$",
+    "^Vand\\skan\\sfordampe,\\suden\\sat\\sdet\\skoger\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Brillerne\\sdugger,\\snår\\sdu\\sgår\\sind\\si\\svarmen\\.\\sHvor\\skommer\\svandet\\sfra\\?.* → fra\\sluften$",
+    "^Når\\sis\\ssmelter,\\sbliver\\sden\\stil\\sluft\\smed\\sdet\\ssamme\\..* → forkert$"
+   ]
+  },
+  "year-3-science-end|G3-215": {
+   "A": [
+    "^Hvad\\sbeskytter\\shjertet\\sog\\slungerne\\?.* → ribbenene$",
+    "^Hjertet\\ser\\sen\\smuskel\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\skan\\sen\\smuskel\\?.* → kun\\strække$",
+    "^En\\sbrækket\\sknogle\\skan\\sgro\\ssammen\\sigen\\..* → rigtigt$"
+   ]
+  },
+  "year-3-science-end|G3-082": {
+   "A": [
+    "^Hvorfor\\shar\\svi\\sårstider\\?.* → fordi\\sJordens\\sakse\\shælder$",
+    "^Mens\\sJorden\\ser\\sén\\sgang\\srundt\\som\\sSolen,\\snår\\svi\\salle\\sfire\\sårstider\\..* → rigtigt$"
+   ],
+   "B": [
+    "^I\\shvilken\\småned\\shælder\\svores\\shalvdel\\saf\\sJorden\\svæk\\sfra\\sSolen\\?.* → december$",
+    "^Dagen\\ser\\slige\\slang\\shele\\såret\\si\\sDanmark\\..* → forkert$"
+   ]
+  },
+  "year-3-science-end|G3-067": {
+   "A": [
+    "^Hvad\\sløber\\svandet\\sgennem\\spå\\svandværket\\?.* → sand$",
+    "^Vandværket\\sligger\\si\\sskyerne\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvem\\sundersøger,\\som\\svandet\\si\\shanen\\ser\\srent\\?.* → vandværket$",
+    "^Det\\stager\\smange\\sår\\sfor\\sregn\\sat\\sblive\\stil\\sgrundvand\\..* → rigtigt$"
+   ]
+  },
+  "year-3-science-end|G3-723": {
+   "A": [
+    "^Du\\ssætter\\sen\\sting\\sind\\si\\skredsløbet,\\sog\\spæren\\slyser\\.\\sHvilken\\sting\\skan\\sdet\\svære\\?.* → en\\sskruenøgle$",
+    "^Glas\\sleder\\sstrøm\\sbedre\\send\\sjern\\..* → forkert$"
+   ],
+   "B": [
+    "^En\\sledning\\ser\\sgået\\sløs\\sfra\\sbatteriet\\.\\sHvad\\ssker\\sder\\?.* → Pæren\\sgår\\sud\\.$",
+    "^Plast\\som\\sen\\sledning\\sholder\\sstrømmen\\sinde\\..* → rigtigt$"
+   ]
+  },
+  "year-3-science-end|G3-725": {
+   "A": [
+    "^Hvad\\skan\\sman\\slave\\sbiogas\\saf\\?.* → gylle\\sog\\smadaffald$",
+    "^Når\\sdet\\ser\\svindstille,\\slaver\\svindmøllerne\\smest\\sstrøm\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\ser\\sdannet\\sfor\\smange\\smillioner\\sår\\ssiden\\?.* → olie$",
+    "^Al\\sstrøm\\si\\sDanmark\\skommer\\sfra\\skul\\..* → forkert$"
+   ]
+  },
+  "year-3-science-end|G3-227": {
+   "A": [
+    "^Mandag\\sblev\\sder\\ssmidt\\s400\\sgram\\sud\\sog\\stirsdag\\s150\\sgram\\.\\sHvor\\smeget\\smindre\\svar\\sdet\\stirsdag\\?.* → 250\\sgram$",
+    "^Mad\\smed\\s»bedst\\sfør«\\si\\sgår\\skan\\sgodt\\svære\\sfin\\sat\\sspise\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\shjælper\\smod\\smadspild\\?.* → at\\sgemme\\srester$",
+    "^»Sidste\\sanvendelsesdato«\\ser\\sbare\\sfor\\spynt\\..* → forkert$"
+   ]
+  },
+  "year-3-science-end|G3-042": {
+   "A": [
+    "^Hvad\\ser\\sen\\sfjord\\?.* → en\\sarm\\saf\\shavet\\sind\\si\\slandet$",
+    "^En\\sklit\\sligger\\sstille\\si\\shundrede\\sår,\\snår\\sdet\\sblæser\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\ser\\sMøns\\sKlint\\slavet\\saf\\?.* → kridt$",
+    "^På\\sBornholm\\skan\\sman\\sse\\sklipper\\..* → rigtigt$"
+   ]
+  },
+  "year-3-science-end|G3-869": {
+   "A": [
+    "^En\\skartoffel\\shar\\sligget\\si\\ssolen\\sog\\ser\\sblevet\\sgrøn\\.\\sHvad\\sgør\\sdu\\?.* → lader\\svære\\smed\\sat\\sspise\\sden$",
+    "^De\\sgrønne\\sblade\\spå\\sen\\skartoffelplante\\ser\\sgod\\ssalat\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvor\\skom\\skartoffelplanten\\sfra\\?.* → Sydamerika$",
+    "^Danskerne\\sspiste\\skartofler\\si\\sstenalderen\\..* → forkert$"
+   ]
+  },
+  "year-3-science-end|G3-066": {
+   "A": [
+    "^Hvad\\strækker\\smest\\si\\shavet,\\sså\\sder\\sbliver\\stidevand\\?.* → Månen$",
+    "^Vandet\\sstår\\slige\\shøjt\\shele\\sdagen\\sved\\sVadehavet\\..* → forkert$"
+   ],
+   "B": [
+    "^I\\ser\\spå\\stur\\spå\\sbunden\\saf\\sVadehavet\\.\\sHvornår\\sskal\\sI\\sgå\\sind\\sigen\\?.* → i\\sgod\\stid,\\sfør\\svandet\\skommer$",
+    "^Vandet\\si\\sVadehavet\\sforsvinder\\sén\\sgang\\som\\såret\\..* → forkert$"
+   ]
+  },
+  "year-3-social-beginning|G2-748": {
+   "A": [
+    "^Lina\\skan\\sikke\\shøre,\\shvad\\sder\\sbliver\\ssagt\\si\\shøjttaleren\\.\\sHvad\\ser\\sbedst\\?.* → at\\sskrive\\sdet\\sned\\stil\\shende$",
+    "^Man\\skan\\sgive\\sto\\sbørn\\snoget\\sforskelligt\\sog\\sstadig\\svære\\sretfærdig\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Tre\\sbørn\\svil\\smed\\sop\\sad\\sen\\sstige,\\sog\\sden\\slille\\skan\\sikke\\snå\\.\\sHvad\\ser\\sretfærdigt\\?.* → at\\sden\\slille\\sfår\\sen\\skasse\\sat\\sstå\\spå$",
+    "^De\\sældste\\si\\sen\\sklasse\\ser\\smere\\sværd\\send\\sde\\syngste\\..* → forkert$"
+   ]
+  },
+  "year-3-social-beginning|G2-360": {
+   "A": [
+    "^Hvilken\\stavle\\ssiger,\\sat\\sher\\sgår\\sfolk\\sover\\svejen\\?.* → fodgængerfelt$",
+    "^En\\stavle\\smed\\srød\\skant\\ser\\sen,\\sman\\sskal\\slægge\\sgodt\\smærke\\stil\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sgør\\sdu\\sved\\sdenne\\stavle\\?.* → holder\\shelt\\sstille$",
+    "^Man\\sser\\ssig\\sfor,\\sogså\\snår\\sder\\ser\\set\\sfodgængerfelt\\..* → rigtigt$"
+   ]
+  },
+  "year-3-social-beginning|G2-912": {
+   "A": [
+    "^Du\\svil\\ssætte\\sdin\\sskolestart\\spå\\sen\\stidslinje\\.\\sHvad\\sskal\\sdu\\svide\\?.* → hvilket\\sår\\sdet\\svar$",
+    "^På\\sen\\stidslinje\\sstår\\sdet\\svigtigste\\saltid\\sførst\\..* → forkert$"
+   ],
+   "B": [
+    "^En\\sbro\\ser\\sbygget\\si\\s1935\\sog\\set\\shus\\si\\s1970\\.\\sHvad\\ser\\sældst\\?.* → broen$",
+    "^Der\\skan\\sstå\\sflere\\sting\\sved\\sdet\\ssamme\\sår\\spå\\sen\\stidslinje\\..* → rigtigt$"
+   ]
+  },
+  "year-3-social-beginning|G2-677": {
+   "A": [
+    "^»Byens\\sbedste\\sis!«\\sHvad\\ser\\sdet\\?.* → noget,\\sbutikken\\smener$",
+    "^Det\\ser\\sforbudt\\sat\\slave\\sreklamer\\som\\slegetøj\\si\\sDanmark\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\svil\\sen\\sreklame\\shelst\\shave\\sdig\\stil\\?.* → at\\skøbe$",
+    "^En\\sreklame\\sfortæller\\saltid,\\shvad\\sder\\ser\\sdårligt\\sved\\svaren\\..* → forkert$"
+   ]
+  },
+  "year-3-social-beginning|G2-752": {
+   "A": [
+    "^Hvad\\sstår\\spræsten\\spå,\\snår\\shan\\seller\\shun\\staler\\stil\\salle\\si\\skirken\\?.* → prædikestolen$",
+    "^Man\\skan\\sgå\\sind\\sog\\sse\\spå\\sen\\skirke,\\sselv\\som\\sman\\sikke\\ser\\skristen\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sgiver\\smusik\\si\\sde\\sfleste\\sdanske\\skirker\\?.* → et\\sorgel$",
+    "^Alle\\skirker\\si\\sDanmark\\sser\\shelt\\sens\\sud\\..* → forkert$"
+   ]
+  },
+  "year-3-social-middle|G3-733": {
+   "A": [
+    "^Hvilket\\sår\\shører\\stil\\s1800-\\u2060?tallet\\?.* → år\\s1843$",
+    "^Der\\ser\\sti\\sårtier\\si\\set\\sårhundrede\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvilket\\sår\\shører\\stil\\s1960['’]erne\\?.* → år\\s1964$",
+    "^År\\s1905\\ser\\si\\s1900-\\u2060?tallet\\..* → rigtigt$"
+   ]
+  },
+  "year-3-social-middle|G3-731": {
+   "A": [
+    "^Kæden\\spå\\sdin\\scykel\\shænger\\sløst\\.\\sHvad\\sgør\\sdu\\?.* → får\\sden\\sordnet\\sførst$",
+    "^En\\srefleks\\sskinner,\\snår\\slys\\srammer\\sden\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sskal\\sdu\\shave\\stændt,\\snår\\sdu\\scykler\\si\\smørke\\?.* → en\\slygte\\sforan\\sog\\sen\\sbagpå$",
+    "^En\\shjelm\\svirker\\slige\\sså\\sgodt,\\snår\\sremmen\\ser\\såben\\..* → forkert$"
+   ]
+  },
+  "year-3-social-middle|G3-214": {
+   "A": [
+    "^Du\\svil\\ssvinge\\stil\\shøjre\\.\\sHvornår\\srækker\\sdu\\sarmen\\sud\\?.* → lidt\\sfør\\sdu\\ssvinger$",
+    "^En\\srund,\\sblå\\stavle\\sviser\\snoget,\\sman\\sskal\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Du\\srækker\\sen\\sarm\\slige\\sop\\si\\sluften\\.\\sHvad\\sfortæller\\sdu\\?.* → at\\sdu\\sstopper$",
+    "^Hvide\\strekanter\\spå\\svejen\\sbetyder,\\sat\\sandre\\sskal\\shave\\slov\\stil\\sat\\skøre\\sførst\\..* → rigtigt$"
+   ]
+  },
+  "year-3-social-middle|G3-734": {
+   "A": [
+    "^Hvad\\sbrugte\\sjægerne\\si\\sstenalderen\\sen\\sfiskefælde\\stil\\?.* → at\\sfange\\sfisk$",
+    "^Jægerne\\si\\sstenalderen\\skøbte\\sderes\\smad\\spå\\smarkedet\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvad\\skunne\\sen\\ssyl\\saf\\sben\\sbruges\\stil\\si\\sstenalderen\\?.* → at\\slave\\shuller\\si\\sskind$",
+    "^Mange\\sjægere\\si\\sstenalderen\\sboede\\sved\\skysten\\..* → rigtigt$"
+   ]
+  },
+  "year-3-social-middle|G3-242": {
+   "A": [
+    "^Hvem\\snævner\\sHarald\\spå\\sden\\sstore\\ssten\\si\\sJelling\\?.* → sin\\sfar\\sog\\smor$",
+    "^Stenene\\si\\sJelling\\ser\\sfra\\sstenalderen\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvordan\\spasser\\sman\\si\\sdag\\spå\\sstenene\\si\\sJelling\\?.* → De\\sstår\\sbag\\sglas\\.$",
+    "^Navnet\\sDanmark\\sstår\\spå\\sen\\ssten\\si\\sJelling\\..* → rigtigt$"
+   ]
+  },
+  "year-3-social-middle|G3-046": {
+   "A": [
+    "^Hvad\\stroede\\sfolk\\si\\sDanmark\\spå,\\sfør\\sde\\sblev\\skristne\\?.* → på\\sThor\\sog\\sOdin$",
+    "^Det\\stog\\slang\\stid,\\sfør\\salle\\si\\sDanmark\\svar\\skristne\\..* → rigtigt$"
+   ],
+   "B": [
+    "^»Poppo\\sbar\\sgloende\\sjern\\sog\\sblev\\sikke\\sbrændt\\.«\\sHvad\\ser\\sdet\\?.* → noget,\\sman\\sfortalte$",
+    "^Ansgar\\sbyggede\\sjættestuerne\\..* → forkert$"
+   ]
+  },
+  "year-3-social-end|G3-735": {
+   "A": [
+    "^Du\\svil\\svide,\\shvordan\\sen\\sskoletaske\\sså\\sud\\si\\s1950\\.\\sHvad\\ser\\sbedst\\?.* → en\\staske\\sfra\\s1950$",
+    "^En\\sfortælling\\som\\sfortiden\\skan\\shave\\sfejl\\..* → rigtigt$"
+   ],
+   "B": [
+    "^To\\sgamle\\smænd\\sfortæller\\sforskelligt\\som\\sden\\ssamme\\sbrand\\.\\sHvad\\sgør\\shistorikeren\\?.* → leder\\sefter\\sflere\\sspor$",
+    "^Når\\snoget\\sstår\\si\\sen\\sgammel\\sbog,\\ser\\sdet\\saltid\\ssandt\\..* → forkert$"
+   ]
+  },
+  "year-3-social-end|G3-031": {
+   "A": [
+    "^Du\\sringer\\s1-\\u2060?1-\\u2060?2\\sfra\\sen\\sstrand\\.\\sHvad\\skan\\sdu\\slæse\\sop,\\sså\\sde\\sfinder\\sjer\\?.* → nummeret\\spå\\sdet\\sgrønne\\sskilt$",
+    "^Man\\sskal\\sspringe\\si,\\snår\\sman\\ser\\sgod\\stil\\sat\\ssvømme\\..* → forkert$"
+   ],
+   "B": [
+    "^Du\\sser\\sen,\\sder\\sråber\\som\\shjælp\\si\\ssøen\\.\\sHvad\\sgør\\sdu\\sførst\\?.* → råber\\spå\\shjælp\\sog\\sringer\\s1-\\u2060?1-\\u2060?2$",
+    "^Mens\\sén\\sringer\\s1-\\u2060?1-\\u2060?2,\\skan\\sen\\sanden\\skaste\\sredningskransen\\..* → rigtigt$"
+   ]
+  },
+  "year-3-social-end|G3-131": {
+   "A": [
+    "^Hvorfor\\sblev\\sde\\sførste\\sbønder\\sboende\\sdet\\ssamme\\ssted\\?.* → De\\sskulle\\spasse\\smarken\\.$",
+    "^De\\sførste\\sbønder\\sgik\\sogså\\spå\\sjagt\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sskulle\\sde\\sførste\\sbønder\\sgøre,\\sfør\\sde\\skunne\\sså\\skorn\\si\\sskoven\\?.* → fælde\\stræer$",
+    "^Alle\\sblev\\sbønder\\spå\\sen\\senkelt\\sdag\\..* → forkert$"
+   ]
+  },
+  "year-3-social-end|G3-167": {
+   "A": [
+    "^Hvad\\skunne\\sfolk\\shøre\\si\\skirken\\sefter\\s1536\\?.* → dansk$",
+    "^Der\\sbor\\sogså\\skatolikker\\si\\sDanmark\\si\\sdag\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvad\\sskete\\sder\\smed\\sklostrene\\sefter\\s1536\\?.* → De\\sblev\\slukket\\.$",
+    "^Reformationen\\sskete\\si\\svikingetiden\\..* → forkert$"
+   ]
+  },
+  "year-3-social-end|G3-079": {
+   "A": [
+    "^Hvilket\\sarbejde\\ssagde\\sloven\\sfra\\s1873\\sikke\\snoget\\som\\?.* → arbejde\\spå\\sen\\sgård$",
+    "^I\\sdag\\ser\\sder\\singen\\sbørn\\si\\shele\\sverden,\\sder\\sarbejder\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvorfor\\sville\\sejeren\\saf\\sen\\sfabrik\\si\\s1870\\sgerne\\sansætte\\sbørn\\?.* → De\\sfik\\smindre\\si\\sløn\\.$",
+    "^Mange\\sbørn\\si\\stobaksfabrikker\\strak\\svejret\\si\\sluft\\smed\\sstøv\\..* → rigtigt$"
+   ]
+  },
+  "year-3-social-end|G3-882": {
+   "A": [
+    "^Hvem\\små\\skende\\sdin\\sadgangskode\\?.* → du\\sselv\\sog\\sen\\svoksen\\shjemme$",
+    "^Man\\sskal\\ssvare\\spå\\salle\\sbeskeder,\\sman\\sfår\\..* → forkert$"
+   ],
+   "B": [
+    "^Du\\shar\\staget\\set\\ssjovt\\sbillede\\saf\\sAli\\.\\sHvad\\sgør\\sdu,\\sfør\\sdu\\sdeler\\sdet\\?.* → spørger\\sAli$",
+    "^Et\\sbillede\\ser\\svæk\\sfor\\saltid,\\snår\\sman\\shar\\sslettet\\sdet\\..* → forkert$"
+   ]
+  },
+  "year-3-social-end|G3-191": {
+   "A": [
+    "^Hvem\\sfortæller\\sbåde\\sjøder,\\skristne\\sog\\smuslimer\\som\\?.* → Abraham$",
+    "^Man\\skan\\sbo\\si\\sDanmark\\sog\\shave\\sen\\sanden\\stro\\send\\snaboen\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvilken\\sdag\\sgår\\smange\\smuslimer\\si\\smoské\\?.* → fredag$",
+    "^Alle\\smennesker\\si\\sverden\\shar\\sden\\ssamme\\sreligion\\..* → forkert$"
+   ]
+  },
+  "year-3-social-end|G3-078": {
+   "A": [
+    "^Hvorfor\\shængte\\sfolk\\smørke\\sgardiner\\sop\\sunder\\sbesættelsen\\?.* → så\\sflyene\\sikke\\sså\\slyset$",
+    "^Besættelsen\\saf\\sDanmark\\sbegyndte\\si\\svikingetiden\\..* → forkert$"
+   ],
+   "B": [
+    "^Hvordan\\shørte\\smange\\sden\\s4\\.\\smaj\\s1945,\\sat\\sDanmark\\svar\\sfrit\\?.* → i\\sradioen$",
+    "^Under\\sbesættelsen\\svar\\sder\\sfor\\slidt\\ssukker\\sog\\skaffe\\..* → rigtigt$"
+   ]
+  },
+  "year-3-social-end|G3-894": {
+   "A": [
+    "^Du\\shar\\s60\\skr\\.\\sog\\sbruger\\s25\\skr\\.\\sHvor\\smeget\\ser\\sder\\stilbage\\?.* → 35\\skr\\.$",
+    "^Når\\sman\\ssparer\\sop,\\sventer\\sman\\smed\\sat\\sbruge\\spengene\\..* → rigtigt$"
+   ],
+   "B": [
+    "^En\\sbold\\skoster\\s80\\skr\\.\\sDu\\ssparer\\s20\\skr\\.\\sop\\som\\sugen\\.\\sHvor\\slænge\\sgår\\sder\\?.* → 4\\suger$",
+    "^Et\\sbudget\\ser\\sen\\splan,\\sman\\slaver,\\sfør\\spengene\\ser\\sbrugt\\..* → rigtigt$"
+   ]
+  },
+  "year-3-social-end|G3-037": {
+   "A": [
+    "^Hvem\\sskriver\\sunder\\spå\\sen\\sny\\slov\\si\\sDanmark\\?.* → kongen$",
+    "^Folketinget\\staler\\som\\sen\\sny\\slov,\\sfør\\sdet\\sstemmer\\..* → rigtigt$"
+   ],
+   "B": [
+    "^Hvordan\\sbliver\\sman\\smedlem\\saf\\sFolketinget\\?.* → Man\\sbliver\\svalgt\\.$",
+    "^Kongen\\skan\\sselv\\sfinde\\spå\\sen\\slov\\sog\\sbestemme,\\sat\\sden\\sgælder\\..* → forkert$"
+   ]
+  }
+ },
+ "units": {
+  "da3-nat-forsker": {
+   "instruction": {
+    "G3-219": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-719": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-024": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-025": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-219": 2,
+    "G3-719": 2,
+    "G3-024": 2,
+    "G3-025": 2
+   },
+   "seeds": {
+    "G3-219": 3,
+    "G3-719": 3,
+    "G3-024": 3,
+    "G3-025": 3
+   },
+   "kindOnly": {
+    "G3-219": "fk",
+    "G3-719": "fk",
+    "G3-024": "fk",
+    "G3-025": "fk"
+   },
+   "mixKinds": [
+    "G3-219",
+    "G3-719",
+    "G3-024",
+    "G3-025"
+   ],
+   "turnPos": [
+    "G3-219",
+    "G3-719",
+    "G3-024",
+    "G3-025"
+   ],
+   "shapesOk": [
+    "G3-219",
+    "G3-719",
+    "G3-024",
+    "G3-025"
+   ]
+  },
+  "da3-nat-soe-og-skov": {
+   "instruction": {
+    "G3-224": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-119": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-121": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-713": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-598": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-924": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-224": 2,
+    "G3-119": 2,
+    "G3-121": 2,
+    "G3-713": 2,
+    "G3-598": 2,
+    "G3-924": 2
+   },
+   "seeds": {
+    "G3-224": 3,
+    "G3-119": 3,
+    "G3-121": 3,
+    "G3-713": 3,
+    "G3-598": 3,
+    "G3-924": 3
+   },
+   "kindOnly": {
+    "G3-224": "fk",
+    "G3-119": "fk",
+    "G3-121": "fk",
+    "G3-713": "fk",
+    "G3-598": "fk",
+    "G3-924": "fk"
+   },
+   "mixKinds": [
+    "G3-224",
+    "G3-119",
+    "G3-121",
+    "G3-713",
+    "G3-598",
+    "G3-924"
+   ],
+   "turnPos": [
+    "G3-224",
+    "G3-119",
+    "G3-121",
+    "G3-713",
+    "G3-598",
+    "G3-924"
+   ],
+   "shapesOk": [
+    "G3-224",
+    "G3-119",
+    "G3-121",
+    "G3-713",
+    "G3-598",
+    "G3-924"
+   ]
+  },
+  "da3-nat-krop": {
+   "instruction": {
+    "G3-215": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-216": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-023": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-217": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-086": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-604": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-215": 2,
+    "G3-216": 2,
+    "G3-023": 2,
+    "G3-217": 2,
+    "G3-086": 2,
+    "G3-604": 2
+   },
+   "seeds": {
+    "G3-215": 3,
+    "G3-216": 3,
+    "G3-023": 3,
+    "G3-217": 3,
+    "G3-086": 3,
+    "G3-604": 3
+   },
+   "kindOnly": {
+    "G3-215": "fk",
+    "G3-216": "fk",
+    "G3-023": "fk",
+    "G3-217": "fk",
+    "G3-086": "fk",
+    "G3-604": "fk"
+   },
+   "mixKinds": [
+    "G3-215",
+    "G3-216",
+    "G3-023",
+    "G3-217",
+    "G3-086",
+    "G3-604"
+   ],
+   "turnPos": [
+    "G3-215",
+    "G3-216",
+    "G3-023",
+    "G3-217",
+    "G3-086",
+    "G3-604"
+   ],
+   "shapesOk": [
+    "G3-215",
+    "G3-216",
+    "G3-023",
+    "G3-217",
+    "G3-086",
+    "G3-604"
+   ]
+  },
+  "da3-nat-rum": {
+   "instruction": {
+    "G3-394": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-395": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-916": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-082": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-220": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-394": 2,
+    "G3-395": 2,
+    "G3-916": 2,
+    "G3-082": 2,
+    "G3-220": 2
+   },
+   "seeds": {
+    "G3-394": 3,
+    "G3-395": 3,
+    "G3-916": 3,
+    "G3-082": 3,
+    "G3-220": 3
+   },
+   "kindOnly": {
+    "G3-394": "fk",
+    "G3-395": "fk",
+    "G3-916": "fk",
+    "G3-082": "fk",
+    "G3-220": "fk"
+   },
+   "mixKinds": [
+    "G3-394",
+    "G3-395",
+    "G3-916",
+    "G3-082",
+    "G3-220"
+   ],
+   "turnPos": [
+    "G3-394",
+    "G3-395",
+    "G3-916",
+    "G3-082",
+    "G3-220"
+   ],
+   "shapesOk": [
+    "G3-394",
+    "G3-395",
+    "G3-916",
+    "G3-082",
+    "G3-220"
+   ]
+  },
+  "da3-nat-vand": {
+   "instruction": {
+    "G3-385": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-067": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-886": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-864": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-904": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-166": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-385": 2,
+    "G3-067": 2,
+    "G3-886": 2,
+    "G3-864": 2,
+    "G3-904": 2,
+    "G3-166": 2
+   },
+   "seeds": {
+    "G3-385": 3,
+    "G3-067": 3,
+    "G3-886": 3,
+    "G3-864": 3,
+    "G3-904": 3,
+    "G3-166": 3
+   },
+   "kindOnly": {
+    "G3-385": "fk",
+    "G3-067": "fk",
+    "G3-886": "fk",
+    "G3-864": "fk",
+    "G3-904": "fk",
+    "G3-166": "fk"
+   },
+   "mixKinds": [
+    "G3-385",
+    "G3-067",
+    "G3-886",
+    "G3-864",
+    "G3-904",
+    "G3-166"
+   ],
+   "turnPos": [
+    "G3-385",
+    "G3-067",
+    "G3-886",
+    "G3-864",
+    "G3-904",
+    "G3-166"
+   ],
+   "shapesOk": [
+    "G3-385",
+    "G3-067",
+    "G3-886",
+    "G3-864",
+    "G3-904",
+    "G3-166"
+   ]
+  },
+  "da3-nat-energi": {
+   "instruction": {
+    "G3-723": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-724": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-725": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-089": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-722": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-222": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-723": 2,
+    "G3-724": 2,
+    "G3-725": 2,
+    "G3-089": 2,
+    "G3-722": 2,
+    "G3-222": 2
+   },
+   "seeds": {
+    "G3-723": 3,
+    "G3-724": 3,
+    "G3-725": 3,
+    "G3-089": 3,
+    "G3-722": 3,
+    "G3-222": 3
+   },
+   "kindOnly": {
+    "G3-723": "fk",
+    "G3-724": "fk",
+    "G3-725": "fk",
+    "G3-089": "fk",
+    "G3-722": "fk",
+    "G3-222": "fk"
+   },
+   "mixKinds": [
+    "G3-723",
+    "G3-724",
+    "G3-725",
+    "G3-089",
+    "G3-722",
+    "G3-222"
+   ],
+   "turnPos": [
+    "G3-723",
+    "G3-724",
+    "G3-725",
+    "G3-089",
+    "G3-722",
+    "G3-222"
+   ],
+   "shapesOk": [
+    "G3-723",
+    "G3-724",
+    "G3-725",
+    "G3-089",
+    "G3-722",
+    "G3-222"
+   ]
+  },
+  "da3-nat-design": {
+   "instruction": {
+    "G3-421": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-209": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-202": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-227": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-421": 2,
+    "G3-209": 2,
+    "G3-202": 2,
+    "G3-227": 2
+   },
+   "seeds": {
+    "G3-421": 3,
+    "G3-209": 3,
+    "G3-202": 3,
+    "G3-227": 3
+   },
+   "kindOnly": {
+    "G3-421": "fk",
+    "G3-209": "fk",
+    "G3-202": "fk",
+    "G3-227": "fk"
+   },
+   "mixKinds": [
+    "G3-421",
+    "G3-209",
+    "G3-202",
+    "G3-227"
+   ],
+   "turnPos": [
+    "G3-421",
+    "G3-209",
+    "G3-202",
+    "G3-227"
+   ],
+   "shapesOk": [
+    "G3-421",
+    "G3-209",
+    "G3-202",
+    "G3-227"
+   ]
+  },
+  "da3-nat-kort": {
+   "instruction": {
+    "G3-729": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-042": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-240": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-071": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-396": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-729": 2,
+    "G3-042": 2,
+    "G3-240": 2,
+    "G3-071": 2,
+    "G3-396": 2
+   },
+   "seeds": {
+    "G3-729": 3,
+    "G3-042": 3,
+    "G3-240": 3,
+    "G3-071": 3,
+    "G3-396": 3
+   },
+   "kindOnly": {
+    "G3-729": "fk",
+    "G3-042": "fk",
+    "G3-240": "fk",
+    "G3-071": "fk",
+    "G3-396": "fk"
+   },
+   "mixKinds": [
+    "G3-729",
+    "G3-042",
+    "G3-240",
+    "G3-071",
+    "G3-396"
+   ],
+   "turnPos": [
+    "G3-729",
+    "G3-042",
+    "G3-240",
+    "G3-071",
+    "G3-396"
+   ],
+   "shapesOk": [
+    "G3-729",
+    "G3-042",
+    "G3-240",
+    "G3-071",
+    "G3-396"
+   ]
+  },
+  "da3-nat-foraar": {
+   "instruction": {
+    "G3-127": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-869": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-392": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-213": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-393": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-716": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-127": 2,
+    "G3-869": 2,
+    "G3-392": 2,
+    "G3-213": 2,
+    "G3-393": 2,
+    "G3-716": 2
+   },
+   "seeds": {
+    "G3-127": 3,
+    "G3-869": 3,
+    "G3-392": 3,
+    "G3-213": 3,
+    "G3-393": 3,
+    "G3-716": 3
+   },
+   "kindOnly": {
+    "G3-127": "fk",
+    "G3-869": "fk",
+    "G3-392": "fk",
+    "G3-213": "fk",
+    "G3-393": "fk",
+    "G3-716": "fk"
+   },
+   "mixKinds": [
+    "G3-127",
+    "G3-869",
+    "G3-392",
+    "G3-213",
+    "G3-393",
+    "G3-716"
+   ],
+   "turnPos": [
+    "G3-127",
+    "G3-869",
+    "G3-392",
+    "G3-213",
+    "G3-393",
+    "G3-716"
+   ],
+   "shapesOk": [
+    "G3-127",
+    "G3-869",
+    "G3-392",
+    "G3-213",
+    "G3-393",
+    "G3-716"
+   ]
+  },
+  "da3-nat-vadehav": {
+   "instruction": {
+    "G3-066": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-225": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-600": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-022": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-928": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-085": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-066": 2,
+    "G3-225": 2,
+    "G3-600": 2,
+    "G3-022": 2,
+    "G3-928": 2,
+    "G3-085": 2
+   },
+   "seeds": {
+    "G3-066": 3,
+    "G3-225": 3,
+    "G3-600": 3,
+    "G3-022": 3,
+    "G3-928": 3,
+    "G3-085": 3
+   },
+   "kindOnly": {
+    "G3-066": "fk",
+    "G3-225": "fk",
+    "G3-600": "fk",
+    "G3-022": "fk",
+    "G3-928": "fk",
+    "G3-085": "fk"
+   },
+   "mixKinds": [
+    "G3-066",
+    "G3-225",
+    "G3-600",
+    "G3-022",
+    "G3-928",
+    "G3-085"
+   ],
+   "turnPos": [
+    "G3-066",
+    "G3-225",
+    "G3-600",
+    "G3-022",
+    "G3-928",
+    "G3-085"
+   ],
+   "shapesOk": [
+    "G3-066",
+    "G3-225",
+    "G3-600",
+    "G3-022",
+    "G3-928",
+    "G3-085"
+   ]
+  },
+  "da3-his-spor": {
+   "instruction": {
+    "G3-735": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-417": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-733": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-232": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-735": 2,
+    "G3-417": 2,
+    "G3-733": 2,
+    "G3-232": 2
+   },
+   "seeds": {
+    "G3-735": 3,
+    "G3-417": 3,
+    "G3-733": 3,
+    "G3-232": 3
+   },
+   "kindOnly": {
+    "G3-735": "fk",
+    "G3-417": "fk",
+    "G3-733": "fk",
+    "G3-232": "fk"
+   },
+   "mixKinds": [
+    "G3-735",
+    "G3-417",
+    "G3-733",
+    "G3-232"
+   ],
+   "turnPos": [
+    "G3-735",
+    "G3-417",
+    "G3-733",
+    "G3-232"
+   ],
+   "shapesOk": [
+    "G3-735",
+    "G3-417",
+    "G3-733",
+    "G3-232"
+   ]
+  },
+  "da3-sam-trafik": {
+   "instruction": {
+    "G3-731": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-214": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-732": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-887": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-031": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-607": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-731": 2,
+    "G3-214": 2,
+    "G3-732": 2,
+    "G3-887": 2,
+    "G3-031": 2,
+    "G3-607": 2
+   },
+   "seeds": {
+    "G3-731": 3,
+    "G3-214": 3,
+    "G3-732": 3,
+    "G3-887": 3,
+    "G3-031": 3,
+    "G3-607": 3
+   },
+   "kindOnly": {
+    "G3-731": "fk",
+    "G3-214": "fk",
+    "G3-732": "fk",
+    "G3-887": "fk",
+    "G3-031": "fk",
+    "G3-607": "fk"
+   },
+   "mixKinds": [
+    "G3-731",
+    "G3-214",
+    "G3-732",
+    "G3-887",
+    "G3-031",
+    "G3-607"
+   ],
+   "turnPos": [
+    "G3-731",
+    "G3-214",
+    "G3-732",
+    "G3-887",
+    "G3-031",
+    "G3-607"
+   ],
+   "shapesOk": [
+    "G3-731",
+    "G3-214",
+    "G3-732",
+    "G3-887",
+    "G3-031",
+    "G3-607"
+   ]
+  },
+  "da3-his-oldtid": {
+   "instruction": {
+    "G3-231": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-734": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-229": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-131": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-032": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-199": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-231": 2,
+    "G3-734": 2,
+    "G3-229": 2,
+    "G3-131": 2,
+    "G3-032": 2,
+    "G3-199": 2
+   },
+   "seeds": {
+    "G3-231": 3,
+    "G3-734": 3,
+    "G3-229": 3,
+    "G3-131": 3,
+    "G3-032": 3,
+    "G3-199": 3
+   },
+   "kindOnly": {
+    "G3-231": "fk",
+    "G3-734": "fk",
+    "G3-229": "fk",
+    "G3-131": "fk",
+    "G3-032": "fk",
+    "G3-199": "fk"
+   },
+   "mixKinds": [
+    "G3-231",
+    "G3-734",
+    "G3-229",
+    "G3-131",
+    "G3-032",
+    "G3-199"
+   ],
+   "turnPos": [
+    "G3-231",
+    "G3-734",
+    "G3-229",
+    "G3-131",
+    "G3-032",
+    "G3-199"
+   ],
+   "shapesOk": [
+    "G3-231",
+    "G3-734",
+    "G3-229",
+    "G3-131",
+    "G3-032",
+    "G3-199"
+   ]
+  },
+  "da3-his-vikinger": {
+   "instruction": {
+    "G3-198": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-234": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-235": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-236": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-242": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-198": 2,
+    "G3-234": 2,
+    "G3-235": 2,
+    "G3-236": 2,
+    "G3-242": 2
+   },
+   "seeds": {
+    "G3-198": 3,
+    "G3-234": 3,
+    "G3-235": 3,
+    "G3-236": 3,
+    "G3-242": 3
+   },
+   "kindOnly": {
+    "G3-198": "fk",
+    "G3-234": "fk",
+    "G3-235": "fk",
+    "G3-236": "fk",
+    "G3-242": "fk"
+   },
+   "mixKinds": [
+    "G3-198",
+    "G3-234",
+    "G3-235",
+    "G3-236",
+    "G3-242"
+   ],
+   "turnPos": [
+    "G3-198",
+    "G3-234",
+    "G3-235",
+    "G3-236",
+    "G3-242"
+   ],
+   "shapesOk": [
+    "G3-198",
+    "G3-234",
+    "G3-235",
+    "G3-236",
+    "G3-242"
+   ]
+  },
+  "da3-kri-historie": {
+   "instruction": {
+    "G3-046": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-167": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-040": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-041": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-046": 2,
+    "G3-167": 2,
+    "G2-040": 2,
+    "G2-041": 2
+   },
+   "seeds": {
+    "G3-046": 3,
+    "G3-167": 3,
+    "G2-040": 3,
+    "G2-041": 3
+   },
+   "kindOnly": {
+    "G3-046": "fk",
+    "G3-167": "fk",
+    "G2-040": "fk",
+    "G2-041": "fk"
+   },
+   "mixKinds": [
+    "G3-046",
+    "G3-167",
+    "G2-040",
+    "G2-041"
+   ],
+   "turnPos": [
+    "G3-046",
+    "G3-167",
+    "G2-040",
+    "G2-041"
+   ],
+   "shapesOk": [
+    "G3-046",
+    "G3-167",
+    "G2-040",
+    "G2-041"
+   ]
+  },
+  "da3-his-boern": {
+   "instruction": {
+    "G3-626": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-194": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-079": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-426": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-736": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-041": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-626": 2,
+    "G3-194": 2,
+    "G3-079": 2,
+    "G3-426": 2,
+    "G3-736": 2,
+    "G3-041": 2
+   },
+   "seeds": {
+    "G3-626": 3,
+    "G3-194": 3,
+    "G3-079": 3,
+    "G3-426": 3,
+    "G3-736": 3,
+    "G3-041": 3
+   },
+   "kindOnly": {
+    "G3-626": "fk",
+    "G3-194": "fk",
+    "G3-079": "fk",
+    "G3-426": "fk",
+    "G3-736": "fk",
+    "G3-041": "fk"
+   },
+   "mixKinds": [
+    "G3-626",
+    "G3-194",
+    "G3-079",
+    "G3-426",
+    "G3-736",
+    "G3-041"
+   ],
+   "turnPos": [
+    "G3-626",
+    "G3-194",
+    "G3-079",
+    "G3-426",
+    "G3-736",
+    "G3-041"
+   ],
+   "shapesOk": [
+    "G3-626",
+    "G3-194",
+    "G3-079",
+    "G3-426",
+    "G3-736",
+    "G3-041"
+   ]
+  },
+  "da3-sam-krop": {
+   "instruction": {
+    "G3-087": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-815": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-728": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-608": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-969": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-882": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-087": 2,
+    "G3-815": 2,
+    "G3-728": 2,
+    "G3-608": 2,
+    "G3-969": 2,
+    "G3-882": 2
+   },
+   "seeds": {
+    "G3-087": 3,
+    "G3-815": 3,
+    "G3-728": 3,
+    "G3-608": 3,
+    "G3-969": 3,
+    "G3-882": 3
+   },
+   "kindOnly": {
+    "G3-087": "fk",
+    "G3-815": "fk",
+    "G3-728": "fk",
+    "G3-608": "fk",
+    "G3-969": "fk",
+    "G3-882": "fk"
+   },
+   "mixKinds": [
+    "G3-087",
+    "G3-815",
+    "G3-728",
+    "G3-608",
+    "G3-969",
+    "G3-882"
+   ],
+   "turnPos": [
+    "G3-087",
+    "G3-815",
+    "G3-728",
+    "G3-608",
+    "G3-969",
+    "G3-882"
+   ],
+   "shapesOk": [
+    "G3-087",
+    "G3-815",
+    "G3-728",
+    "G3-608",
+    "G3-969",
+    "G3-882"
+   ]
+  },
+  "da3-kri-bibel": {
+   "instruction": {
+    "G2-042": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-043": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-043": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-044": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G2-042": 2,
+    "G3-043": 2,
+    "G2-043": 2,
+    "G2-044": 2
+   },
+   "seeds": {
+    "G2-042": 3,
+    "G3-043": 3,
+    "G2-043": 3,
+    "G2-044": 3
+   },
+   "kindOnly": {
+    "G2-042": "fk",
+    "G3-043": "fk",
+    "G2-043": "fk",
+    "G2-044": "fk"
+   },
+   "mixKinds": [
+    "G2-042",
+    "G3-043",
+    "G2-043",
+    "G2-044"
+   ],
+   "turnPos": [
+    "G2-042",
+    "G3-043",
+    "G2-043",
+    "G2-044"
+   ],
+   "shapesOk": [
+    "G2-042",
+    "G3-043",
+    "G2-043",
+    "G2-044"
+   ]
+  },
+  "da3-kri-filosofi": {
+   "instruction": {
+    "G3-192": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-100": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-708": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-191": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-710": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-192": 2,
+    "G3-100": 2,
+    "G3-708": 2,
+    "G3-191": 2,
+    "G3-710": 2
+   },
+   "seeds": {
+    "G3-192": 3,
+    "G3-100": 3,
+    "G3-708": 3,
+    "G3-191": 3,
+    "G3-710": 3
+   },
+   "kindOnly": {
+    "G3-192": "fk",
+    "G3-100": "fk",
+    "G3-708": "fk",
+    "G3-191": "fk",
+    "G3-710": "fk"
+   },
+   "mixKinds": [
+    "G3-192",
+    "G3-100",
+    "G3-708",
+    "G3-191",
+    "G3-710"
+   ],
+   "turnPos": [
+    "G3-192",
+    "G3-100",
+    "G3-708",
+    "G3-191",
+    "G3-710"
+   ],
+   "shapesOk": [
+    "G3-192",
+    "G3-100",
+    "G3-708",
+    "G3-191",
+    "G3-710"
+   ]
+  },
+  "da3-his-besaettelse": {
+   "instruction": {
+    "G3-009": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-078": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-201": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-015": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-009": 2,
+    "G3-078": 2,
+    "G3-201": 2,
+    "G2-015": 2
+   },
+   "seeds": {
+    "G3-009": 3,
+    "G3-078": 3,
+    "G3-201": 3,
+    "G2-015": 3
+   },
+   "kindOnly": {
+    "G3-009": "fk",
+    "G3-078": "fk",
+    "G3-201": "fk",
+    "G2-015": "fk"
+   },
+   "mixKinds": [
+    "G3-009",
+    "G3-078",
+    "G3-201",
+    "G2-015"
+   ],
+   "turnPos": [
+    "G3-009",
+    "G3-078",
+    "G3-201",
+    "G2-015"
+   ],
+   "shapesOk": [
+    "G3-009",
+    "G3-078",
+    "G3-201",
+    "G2-015"
+   ]
+  },
+  "da3-sam-job": {
+   "instruction": {
+    "G3-429": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-427": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-894": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-901": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-049": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-429": 2,
+    "G3-427": 2,
+    "G3-894": 2,
+    "G3-901": 2,
+    "G2-049": 2
+   },
+   "seeds": {
+    "G3-429": 3,
+    "G3-427": 3,
+    "G3-894": 3,
+    "G3-901": 3,
+    "G2-049": 3
+   },
+   "kindOnly": {
+    "G3-429": "fk",
+    "G3-427": "fk",
+    "G3-894": "fk",
+    "G3-901": "fk",
+    "G2-049": "fk"
+   },
+   "mixKinds": [
+    "G3-429",
+    "G3-427",
+    "G3-894",
+    "G3-901",
+    "G2-049"
+   ],
+   "turnPos": [
+    "G3-429",
+    "G3-427",
+    "G3-894",
+    "G3-901",
+    "G2-049"
+   ],
+   "shapesOk": [
+    "G3-429",
+    "G3-427",
+    "G3-894",
+    "G3-901",
+    "G2-049"
+   ]
+  },
+  "da3-sam-folkestyre": {
+   "instruction": {
+    "G3-243": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-037": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-415": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-709": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-038": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-898": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-243": 2,
+    "G3-037": 2,
+    "G3-415": 2,
+    "G3-709": 2,
+    "G3-038": 2,
+    "G3-898": 2
+   },
+   "seeds": {
+    "G3-243": 3,
+    "G3-037": 3,
+    "G3-415": 3,
+    "G3-709": 3,
+    "G3-038": 3,
+    "G3-898": 3
+   },
+   "kindOnly": {
+    "G3-243": "fk",
+    "G3-037": "fk",
+    "G3-415": "fk",
+    "G3-709": "fk",
+    "G3-038": "fk",
+    "G3-898": "fk"
+   },
+   "mixKinds": [
+    "G3-243",
+    "G3-037",
+    "G3-415",
+    "G3-709",
+    "G3-038",
+    "G3-898"
+   ],
+   "turnPos": [
+    "G3-243",
+    "G3-037",
+    "G3-415",
+    "G3-709",
+    "G3-038",
+    "G3-898"
+   ],
+   "shapesOk": [
+    "G3-243",
+    "G3-037",
+    "G3-415",
+    "G3-709",
+    "G3-038",
+    "G3-898"
+   ]
+  },
+  "year-3-science-beginning": {
+   "instruction": {
+    "G2-600": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-744": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-746": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-369": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-743": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G2-600": 2,
+    "G2-744": 2,
+    "G2-746": 2,
+    "G2-369": 2,
+    "G2-743": 2
+   },
+   "seeds": {
+    "G2-600": 3,
+    "G2-744": 3,
+    "G2-746": 3,
+    "G2-369": 3,
+    "G2-743": 3
+   },
+   "kindOnly": {
+    "G2-600": "fk",
+    "G2-744": "fk",
+    "G2-746": "fk",
+    "G2-369": "fk",
+    "G2-743": "fk"
+   },
+   "mixKinds": [
+    "G2-600",
+    "G2-744",
+    "G2-746",
+    "G2-369",
+    "G2-743"
+   ],
+   "turnPos": [
+    "G2-600",
+    "G2-744",
+    "G2-746",
+    "G2-369",
+    "G2-743"
+   ],
+   "shapesOk": [
+    "G2-600",
+    "G2-744",
+    "G2-746",
+    "G2-369",
+    "G2-743"
+   ]
+  },
+  "year-3-science-middle": {
+   "instruction": {
+    "G3-219": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-713": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-924": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-217": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-916": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-385": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-219": 2,
+    "G3-713": 2,
+    "G3-924": 2,
+    "G3-217": 2,
+    "G3-916": 2,
+    "G3-385": 2
+   },
+   "seeds": {
+    "G3-219": 3,
+    "G3-713": 3,
+    "G3-924": 3,
+    "G3-217": 3,
+    "G3-916": 3,
+    "G3-385": 3
+   },
+   "kindOnly": {
+    "G3-219": "fk",
+    "G3-713": "fk",
+    "G3-924": "fk",
+    "G3-217": "fk",
+    "G3-916": "fk",
+    "G3-385": "fk"
+   },
+   "mixKinds": [
+    "G3-219",
+    "G3-713",
+    "G3-924",
+    "G3-217",
+    "G3-916",
+    "G3-385"
+   ],
+   "turnPos": [
+    "G3-219",
+    "G3-713",
+    "G3-924",
+    "G3-217",
+    "G3-916",
+    "G3-385"
+   ],
+   "shapesOk": [
+    "G3-219",
+    "G3-713",
+    "G3-924",
+    "G3-217",
+    "G3-916",
+    "G3-385"
+   ]
+  },
+  "year-3-science-end": {
+   "instruction": {
+    "G3-719": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-215": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-082": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-067": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-723": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-725": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-227": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-042": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-869": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-066": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-719": 2,
+    "G3-215": 2,
+    "G3-082": 2,
+    "G3-067": 2,
+    "G3-723": 2,
+    "G3-725": 2,
+    "G3-227": 2,
+    "G3-042": 2,
+    "G3-869": 2,
+    "G3-066": 2
+   },
+   "seeds": {
+    "G3-719": 3,
+    "G3-215": 3,
+    "G3-082": 3,
+    "G3-067": 3,
+    "G3-723": 3,
+    "G3-725": 3,
+    "G3-227": 3,
+    "G3-042": 3,
+    "G3-869": 3,
+    "G3-066": 3
+   },
+   "kindOnly": {
+    "G3-719": "fk",
+    "G3-215": "fk",
+    "G3-082": "fk",
+    "G3-067": "fk",
+    "G3-723": "fk",
+    "G3-725": "fk",
+    "G3-227": "fk",
+    "G3-042": "fk",
+    "G3-869": "fk",
+    "G3-066": "fk"
+   },
+   "mixKinds": [
+    "G3-719",
+    "G3-215",
+    "G3-082",
+    "G3-067",
+    "G3-723",
+    "G3-725",
+    "G3-227",
+    "G3-042",
+    "G3-869",
+    "G3-066"
+   ],
+   "turnPos": [
+    "G3-719",
+    "G3-215",
+    "G3-082",
+    "G3-067",
+    "G3-723",
+    "G3-725",
+    "G3-227",
+    "G3-042",
+    "G3-869",
+    "G3-066"
+   ],
+   "shapesOk": [
+    "G3-719",
+    "G3-215",
+    "G3-082",
+    "G3-067",
+    "G3-723",
+    "G3-725",
+    "G3-227",
+    "G3-042",
+    "G3-869",
+    "G3-066"
+   ]
+  },
+  "year-3-social-beginning": {
+   "instruction": {
+    "G2-748": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-360": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-912": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-677": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G2-752": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G2-748": 2,
+    "G2-360": 2,
+    "G2-912": 2,
+    "G2-677": 2,
+    "G2-752": 2
+   },
+   "seeds": {
+    "G2-748": 3,
+    "G2-360": 3,
+    "G2-912": 3,
+    "G2-677": 3,
+    "G2-752": 3
+   },
+   "kindOnly": {
+    "G2-748": "fk",
+    "G2-360": "fk",
+    "G2-912": "fk",
+    "G2-677": "fk",
+    "G2-752": "fk"
+   },
+   "mixKinds": [
+    "G2-748",
+    "G2-360",
+    "G2-912",
+    "G2-677",
+    "G2-752"
+   ],
+   "turnPos": [
+    "G2-748",
+    "G2-360",
+    "G2-912",
+    "G2-677",
+    "G2-752"
+   ],
+   "shapesOk": [
+    "G2-748",
+    "G2-360",
+    "G2-912",
+    "G2-677",
+    "G2-752"
+   ]
+  },
+  "year-3-social-middle": {
+   "instruction": {
+    "G3-733": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-731": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-214": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-734": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-242": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-046": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-733": 2,
+    "G3-731": 2,
+    "G3-214": 2,
+    "G3-734": 2,
+    "G3-242": 2,
+    "G3-046": 2
+   },
+   "seeds": {
+    "G3-733": 3,
+    "G3-731": 3,
+    "G3-214": 3,
+    "G3-734": 3,
+    "G3-242": 3,
+    "G3-046": 3
+   },
+   "kindOnly": {
+    "G3-733": "fk",
+    "G3-731": "fk",
+    "G3-214": "fk",
+    "G3-734": "fk",
+    "G3-242": "fk",
+    "G3-046": "fk"
+   },
+   "mixKinds": [
+    "G3-733",
+    "G3-731",
+    "G3-214",
+    "G3-734",
+    "G3-242",
+    "G3-046"
+   ],
+   "turnPos": [
+    "G3-733",
+    "G3-731",
+    "G3-214",
+    "G3-734",
+    "G3-242",
+    "G3-046"
+   ],
+   "shapesOk": [
+    "G3-733",
+    "G3-731",
+    "G3-214",
+    "G3-734",
+    "G3-242",
+    "G3-046"
+   ]
+  },
+  "year-3-social-end": {
+   "instruction": {
+    "G3-735": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-031": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-131": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-167": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-079": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-882": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-191": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-078": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-894": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert.",
+    "G3-037": "Læs eller lyt, og sæt ring om det rigtige svar. Flueben betyder: rigtigt. Kryds betyder: forkert."
+   },
+   "take": {
+    "G3-735": 2,
+    "G3-031": 2,
+    "G3-131": 2,
+    "G3-167": 2,
+    "G3-079": 2,
+    "G3-882": 2,
+    "G3-191": 2,
+    "G3-078": 2,
+    "G3-894": 2,
+    "G3-037": 2
+   },
+   "seeds": {
+    "G3-735": 3,
+    "G3-031": 3,
+    "G3-131": 3,
+    "G3-167": 3,
+    "G3-079": 3,
+    "G3-882": 3,
+    "G3-191": 3,
+    "G3-078": 3,
+    "G3-894": 3,
+    "G3-037": 3
+   },
+   "kindOnly": {
+    "G3-735": "fk",
+    "G3-031": "fk",
+    "G3-131": "fk",
+    "G3-167": "fk",
+    "G3-079": "fk",
+    "G3-882": "fk",
+    "G3-191": "fk",
+    "G3-078": "fk",
+    "G3-894": "fk",
+    "G3-037": "fk"
+   },
+   "mixKinds": [
+    "G3-735",
+    "G3-031",
+    "G3-131",
+    "G3-167",
+    "G3-079",
+    "G3-882",
+    "G3-191",
+    "G3-078",
+    "G3-894",
+    "G3-037"
+   ],
+   "turnPos": [
+    "G3-735",
+    "G3-031",
+    "G3-131",
+    "G3-167",
+    "G3-079",
+    "G3-882",
+    "G3-191",
+    "G3-078",
+    "G3-894",
+    "G3-037"
+   ],
+   "shapesOk": [
+    "G3-735",
+    "G3-031",
+    "G3-131",
+    "G3-167",
+    "G3-079",
+    "G3-882",
+    "G3-191",
+    "G3-078",
+    "G3-894",
+    "G3-037"
+   ]
+  }
+ },
+ "drop": {
+  "da3-nat-forsker": {
+   "3:investigation": "[da-units-world-3] Planning a fair trial is heard while the child explains: the part the teacher watches at the end of this check."
+  },
+  "da3-nat-soe-og-skov": {
+   "3:pond-dipping-field-sheet": "[da-units-world-3] What a class finds in its own pond differs from place to place: there is no key."
+  },
+  "da3-nat-krop": {
+   "3:model-of-an-arm": "[da-units-world-3] Explaining with a model is seen and heard: the part the teacher watches at the end of this check."
+  },
+  "da3-nat-energi": {
+   "3:how-a-device-works": "[da-units-world-3] Length: a check has six short parts at most; how a bell and a lamp work is shown with the things in the hand."
+  },
+  "da3-nat-design": {
+   "3:improve-the-school-bag": "[da-units-world-3] Building, trying and improving is seen while the hands work: the part the teacher watches at the end of this check."
+  },
+  "da3-nat-kort": {
+   "3:compass-and-sun": "[da-units-world-3] Finding a direction is seen in the yard: the part the teacher watches at the end of this check."
+  },
+  "da3-his-spor": {
+   "3:local-history-timeline": "[da-units-world-3] The years of a place differ from town to town: there is no key."
+  },
+  "da3-sam-trafik": {
+   "3:recovery-position": "[da-units-world-3] The steps are shown on a partner: the part the teacher watches at the end of this check."
+  },
+  "da3-his-oldtid": {
+   "3:bronze-age-rock-carvings": "[da-units-world-3] What a carving means nobody knows for certain: seeing and guessing is talked about, not scored."
+  },
+  "da3-sam-krop": {
+   "3:alike-and-different": "[da-units-world-3] What a child likes and how it sees itself is never tested.",
+   "3:beauty-ideals": "[da-units-world-3] Length: a check has six short parts at most; the changed picture is studied together, and bodies are never scored."
+  },
+  "da3-kri-filosofi": {
+   "3:dilemma-cards": "[da-units-world-3] A dilemma has no right answer: nobody is scored for a choice.",
+   "3:see-a-question-differently": "[da-units-world-3] Listening and saying the other one's best reason is heard: the part the teacher watches at the end of this check. No opinion is scored."
+  },
+  "da3-his-besaettelse": {
+   "3:pictures-then-and-now": "[da-units-world-3] Telling what one sees and what one only guesses is heard: the part the teacher watches at the end of this check."
+  },
+  "da3-sam-job": {
+   "3:my-future-goal": "[da-units-world-3] A child's own dream and goal is never scored."
+  }
+ }
 }

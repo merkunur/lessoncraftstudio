@@ -542,7 +542,7 @@ module.exports = { loc: 'da', points: {
   note: {
     mistake: "En kop kan være halvt fuld, helt fuld og et bjerg. Det er ikke lige meget for bollerne, så kig sammen: Hvordan ser koppen ud på billedet? De yngste er der mest for at røre, og melet støver.",
     words: "»Vi har taget to skeer.« »Hvad viser det næste billede?« »Klumpet! Hvordan får vi det glat?«",
-    watch: "Rå dej bliver ikke smagt på, heller ikke på fingrene, for mel og æg skal være varmet igennem. Rene hænder, håret væk og allergilisten læst. En voksen passer ovn og komfur, og bollerne er kølet af, inden de kommer på fadet. Bag med fire børn ad gangen, så alle rører selv. Tre år: Sæt ring om det, vi skal bruge. Fire år: Læg tre kort i orden.",
+    watch: "Rå dej bliver ikke smagt på, heller ikke på fingrene, for mel og æg skal være varmet igennem. Rene hænder, håret væk og allergilisten læst. En voksen passer ovn og komfur, og bollerne er kølet af, inden de kommer på fadet. Bag med fire børn ad gangen, så alle rører selv. Tre år: Sæt ring om det, vi skal bruge. Fire år: Læg tre kort i rækkefølge.",
   },
 },
 "K:invent-a-game#tema-butik-spil": {

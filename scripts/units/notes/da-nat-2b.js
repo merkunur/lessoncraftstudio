@@ -194,7 +194,7 @@ module.exports = {
     '2:best-material': {
       title: 'Hvilket stof holder dig tør?',
       objective: 'Eleven afprøver flere slags stof med lige mange dråber vand og vælger det bedste til regntøj ud fra det, der skete.',
-      routine: 'En lille papirmand skal ud i regnen. Hvad skal hans jakke laves af? Hvert hold får fire stoflapper, et glas, en elastik og en pipette. Lappen bliver spændt over glasset, manden ligger nedenunder, og så regner det ti dråber. Er han våd? Holdet lægger lapperne i orden fra dårligst til bedst og syr med tape en jakke af vinderen. Til allersidst går hele klassen til knagerækken og undersøger mærkerne i rigtigt regntøj.',
+      routine: 'En lille papirmand skal ud i regnen. Hvad skal hans jakke laves af? Hvert hold får fire stoflapper, et glas, en elastik og en pipette. Lappen bliver spændt over glasset, manden ligger nedenunder, og så regner det ti dråber. Er han våd? Holdet lægger lapperne i rækkefølge fra dårligst til bedst og syr med tape en jakke af vinderen. Til allersidst går hele klassen til knagerækken og undersøger mærkerne i rigtigt regntøj.',
       note: {
         mistake: 'Det tykkeste stof vinder, tror eleven, for det er jo varmt og godt at have på.',
         words: '»Var det stoffet, der var bedst, eller fik det færre dråber?« »Så giv dem lige mange.« »Hvor blev vandet af?« Nogle gange sidder det inde i lappen.',

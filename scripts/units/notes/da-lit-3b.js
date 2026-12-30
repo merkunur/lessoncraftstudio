@@ -123,7 +123,7 @@ module.exports = {
       note: {
         mistake: 'Filmene har fortalt det først: Loke er Thors lillebror, og Thor har langt lyst hår. I myterne er Loke Odins blodsbror.',
         words: '»Hvem er stærk, hvem er snu, og hvem betaler prisen?« En myte er en fortælling om guder og om, hvordan verden blev til.',
-        watch: 'Myten på hovedarket ender med, at ulven bider Tyrs hånd af. Læs den selv højt, og se på klassen imens. Fortæl det som noget, folk i vikingetiden troede på og fortalte hinanden. Navnene kan være stavet anderledes i jeres bøger: Tor, Thor, Loki. I »To horn af guld« på niveau I er der mere om en tid før vikingerne.',
+        watch: 'Myten på hovedarket ender med, at ulven bider Tyrs hånd af. Læs den selv højt, og se på klassen imens. Fortæl det som noget, folk i vikingetiden troede på og fortalte hinanden. Navnene kan være stavet anderledes i jeres bøger: Tor, Thor, Loki. I minibogen »To horn af guld« på niveau I er der mere om en tid før vikingerne.',
       },
     },
     '3:know-an-author': {

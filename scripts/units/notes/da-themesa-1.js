@@ -350,7 +350,7 @@ module.exports = { loc: 'da', points: {
 "P:harvest-table-count#tema-host": {
   title: "Høstbordet: hvor mange er der?",
   objective: "Vi lægger samme slags sammen med børnene og spørger, hvordan de fandt ud af, hvor mange der er.",
-  routine: "Dæk et langt bord med alt det, høsten har givet: kartofler, gulerødder, løg og æbler hulter til bulter. Børnene lægger dem i orden, og så går en butiksmand rundt og spørger, hvor mange der er af hver. Lad dem finde ud af det på deres måde: pege, flytte, lægge dem to og to. Skriv ikke tallet op, før de har set det selv.",
+  routine: "Dæk et langt bord med alt det, høsten har givet: kartofler, gulerødder, løg og æbler hulter til bulter. Børnene lægger dem på plads, og så går en butiksmand rundt og spørger, hvor mange der er af hver. Lad dem finde ud af det på deres måde: pege, flytte, lægge dem to og to. Skriv ikke tallet op, før de har set det selv.",
   week: [
     "Læg kartoffel, gulerod, løg og æble i hver sin bunke.",
     "Ude: Saml ti blade eller kogler, og læg dem på en række.",
@@ -380,7 +380,7 @@ module.exports = { loc: 'da', points: {
   note: {
     mistake: "»De er smeltet« siger mange, og det er tæt på. Lad en rå bid ligge ved siden af den kogte, så hænderne kan sammenligne. Og en vil hellere vaske æbler hele formiddagen end smage, og køkkenet kan godt bruge en til det.",
     words: "»I går var det hårdt og sagde knæk. Hvad siger det nu?«",
-    watch: "Alle vasker hænder, og du ser på allergilisten, også for kanel. Kun den voksne er ved kniv og komfur, og børnene kommer æblerne i, mens gryden er kold. Mosen er lunken, før den kommer på bordet. Tre år: Sæt ring om det, vi skal bruge. Fire år: Klip tre billeder ud, og læg dem i orden. Hvis æblerne er samlet op, skæres alt, hvad der er stødt, væk.",
+    watch: "Alle vasker hænder, og du ser på allergilisten, også for kanel. Kun den voksne er ved kniv og komfur, og børnene kommer æblerne i, mens gryden er kold. Mosen er lunken, før den kommer på bordet. Tre år: Sæt ring om det, vi skal bruge. Fire år: Klip tre billeder ud, og læg dem i rækkefølge. Hvis æblerne er samlet op, skæres alt, hvad der er stødt, væk.",
   },
 },
 "K:fruit-vegetable#tema-host": {

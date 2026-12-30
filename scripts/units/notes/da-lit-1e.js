@@ -160,7 +160,7 @@ module.exports = {
     '1:shades-of-meaning': {
       title: 'Fra lidt til meget',
       objective: 'Eleven ordner ord efter styrke, fra det svageste til det stærkeste.',
-      routine: 'Lad tre elever gå hen over gulvet: en lister, en går, en tramper. Hvem gjorde mest? Stil dem op i orden, og lav nu det samme med stemmen, først en mumlen og til sidst et brøl. Ordene får plads på en trappe af tre stole. Prøv dem i sætninger, for der mærker man forskellen: »Det er en god idé« og »Det er en fantastisk idé«. Når det bliver svært at blive enige, afgør I det med hop: Så højt hopper vi for det ord.',
+      routine: 'Lad tre elever gå hen over gulvet: en lister, en går, en tramper. Hvem gjorde mest? Stil dem op i rækkefølge, og lav nu det samme med stemmen, først en mumlen og til sidst et brøl. Ordene får plads på en trappe af tre stole. Prøv dem i sætninger, for der mærker man forskellen: »Det er en god idé« og »Det er en fantastisk idé«. Når det bliver svært at blive enige, afgør I det med hop: Så højt hopper vi for det ord.',
       note: {
         mistake: 'Rækken begynder i den forkerte ende. Så er tanken i orden, og det er kun tallene, der skal vendes.',
         words: '»Hvilket er mindst? Det får et ettal.« »Og hvilket kan man næsten ikke komme højere op end?« »Hvad er der så tilbage?«',

@@ -200,7 +200,7 @@ module.exports = {
     '1:read-picture-instructions': {
       title: 'Læs en opskrift med billeder',
       objective: 'Eleven læser en kort opskrift med billeder og gør trinene i den rækkefølge, de står.',
-      routine: 'Lad klassen være kok for dig: De siger, hvordan man smører en rundtenom, og du gør nøjagtig, hvad de siger. »Kom smør på.« Så lægger du hele pakken på brødet. Nu ved alle, hvorfor en opskrift skal være præcis og stå i orden. Læs så opskriften på mad til fuglene, find tingene frem, og lav den i hold: en læser, en klipper, en holder. Tjek hvert trin, før I går til det næste. Hæng den, så den kan ses fra vinduet, og hold øje med, hvem der kommer på besøg.',
+      routine: 'Lad klassen være kok for dig: De siger, hvordan man smører en rundtenom, og du gør nøjagtig, hvad de siger. »Kom smør på.« Så lægger du hele pakken på brødet. Nu ved alle, hvorfor en opskrift skal være præcis og stå i den rigtige rækkefølge. Læs så opskriften på mad til fuglene, find tingene frem, og lav den i hold: en læser, en klipper, en holder. Tjek hvert trin, før I går til det næste. Hæng den, så den kan ses fra vinduet, og hold øje med, hvem der kommer på besøg.',
       note: {
         mistake: 'Holdet begynder at klippe, før nogen har læst. Eller trin tre bliver lavet før trin to, og frøene drysser ud på gulvet.',
         words: '»Hvad står der, at vi skal nu? Peg på billedet og på ordene.«',

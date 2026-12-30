@@ -42,7 +42,7 @@ module.exports = {
       note: {
         mistake: '»Dyret har fået svømmehud, fordi det gerne vil svømme.« Eleven tror, at dyret selv har bestemt det.',
         words: '»Det er godt til …, fordi …« Skriv begyndelsen på tavlen, og lad alle bruge den om deres opfundne dyr.',
-        watch: 'De fleste dyr på arket lever langt fra Danmark, så hav et kort eller en globus ved hånden. Til søen er der et ark for sig, hvor eleverne tegner; brug det om et vandhul, I kender. En, der bliver hurtigt færdig, kan læse »Natten er odderens« på niveau H.',
+        watch: 'De fleste dyr på arket lever langt fra Danmark, så hav et kort eller en globus ved hånden. Til søen er der et ark for sig, hvor eleverne tegner; brug det om et vandhul, I kender. En, der bliver hurtigt færdig, kan læse minibogen »Natten er odderens« på niveau H.',
       },
     },
     '2:seeds-on-the-move': {
@@ -166,7 +166,7 @@ module.exports = {
       note: {
         mistake: 'Eleven vælger syn hver gang, fordi dyret på billedet har øjne. Sætningen bliver kun skimmet. At der står »bælgmørkt«, betyder jo alt.',
         words: '»Sæt fingeren på det ord, der røber det.« Vent, til den ligger der, og spørg så efter sansen.',
-        watch: 'Lad ingen få bind for øjnene mod sin vilje; at lukke dem er nok. Duftdåserne har låg med huller i, og ingen smager. De fem sanser kender klassen fra sidste år, så brug tiden på dyrene. »Kattens øjne og dine« på niveau I er en god højtlæsning, og »Muldvarpen« på niveau G kan de fleste selv klare.',
+        watch: 'Lad ingen få bind for øjnene mod sin vilje; at lukke dem er nok. Duftdåserne har låg med huller i, og ingen smager. De fem sanser kender klassen fra sidste år, så brug tiden på dyrene. Minibogen »Kattens øjne og dine« på niveau I er en god højtlæsning, og »Muldvarpen« på niveau G kan de fleste selv klare.',
       },
     },
     '2:protect-five-senses': {

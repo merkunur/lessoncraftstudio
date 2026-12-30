@@ -72,7 +72,7 @@ module.exports = {
       note: {
         mistake: 'At være med er at gøre noget vildt, så de andre ser en. Barnet vælter tårnet og forstår ikke, hvorfor de bliver sure.',
         words: 'Øv en sætning, der er let at sige ja til: »Skal jeg hente klodser til jer?« Og en, når det er dig, der leger: »Du kan være den, der kører.«',
-        watch: 'Får et barn nej, er det dig, der hjælper; det skal det ikke klare alene. Se i de næste dage efter, hvem der går rundt for sig selv. »Den nye i klassen« på niveau E kan læses højt. ' + UNDER,
+        watch: 'Får et barn nej, er det dig, der hjælper; det skal det ikke klare alene. Se i de næste dage efter, hvem der går rundt for sig selv. Minibogen »Den nye i klassen« på niveau E kan læses højt. ' + UNDER,
       },
     },
     'K:put-materials-back': {

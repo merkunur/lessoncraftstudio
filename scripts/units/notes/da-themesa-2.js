@@ -212,7 +212,7 @@ module.exports = { loc: 'da', points: {
     "Ude: Leg madpakker med blade, bark og en sten som pålæg.",
     "Smør din egen skive: først, så og til sidst.",
     "Ude: Tag maden med ud, og spis den på et tæppe.",
-    "Ark: Læg billederne i orden, og tegn, hvad det blev til.",
+    "Ark: Læg billederne i rækkefølge, og tegn, hvad det blev til.",
   ],
   check: "Hvilke trin nævner barnet, når det fortæller, hvordan maden bliver lavet?",
   note: {

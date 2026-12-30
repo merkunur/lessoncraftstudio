@@ -3108,6 +3108,9 @@
   "G3-004": {
    "family": "sentence-building"
   },
+  "G3-010": {
+   "family": "visual-discrimination"
+  },
   "G3-013": {
    "family": "word-classes"
   },
@@ -3146,6 +3149,10 @@
   "G3-026": {
    "family": "graphing-data"
   },
+  "G3-032": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G3-033": {
    "family": "reading-comprehension",
    "kind": "lesson"
@@ -3164,6 +3171,10 @@
    "family": "sorting-categories"
   },
   "G3-040": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-041": {
    "family": "reading-comprehension",
    "kind": "lesson"
   },
@@ -3513,8 +3524,20 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G3-194": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G3-195": {
    "family": "fractions"
+  },
+  "G3-198": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-199": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G3-201": {
    "family": "matching"
@@ -3585,6 +3608,9 @@
   "G3-227": {
    "family": "graphing-data"
   },
+  "G3-229": {
+   "family": "matching"
+  },
   "G3-230": {
    "family": "science-match"
   },
@@ -3619,6 +3645,14 @@
    "family": "maps"
   },
   "G3-241": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-242": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-243": {
    "family": "reading-comprehension",
    "kind": "lesson"
   },

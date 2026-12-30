@@ -9,7 +9,7 @@
 'use strict';
 const morning = {
   1: 'Tal i navnet: Eleverne tæller bogstaverne i deres eget fornavn og viser tallet på fingrene. Dem med det samme tal finder sammen. Hvilket tal er der flest af i dag?',
-  2: 'Talkort på gulvet: Skriv tallene 0 til 10 på sedler, og del dem ud. Eleverne med en seddel stiller sig i orden uden at tale. Klassen læser rækken højt. Del ud igen til andre.',
+  2: 'Talkort på gulvet: Skriv tallene 0 til 10 på sedler, og del dem ud. Eleverne med en seddel stiller sig i rækkefølge uden at tale. Klassen læser rækken højt. Del ud igen til andre.',
   3: 'Er det sandt? Sig: »Syv er større end fem.« Er det sandt, rejser alle sig. Er det forkert, bliver de siddende. Tag otte sætninger. De to sidste finder eleverne på.',
   4: 'Fingermøde: To og to. Begge viser et antal fingre på én hånd samtidig og siger, hvor mange der er i alt. Skift makker efter fem gange. Hvilken måde var hurtigst: at tælle alle eller at tælle videre?',
   5: 'Plus eller minus? Fortæl små historier: »Fire fugle på taget. To flyver.« Eleverne krydser armene for plus og holder én arm vandret for minus. Sig så tallene, og find svaret.',

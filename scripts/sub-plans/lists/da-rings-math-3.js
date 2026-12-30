@@ -89,7 +89,7 @@ const closing = {
   32: 'Hele vejen rundt: Gå rundt langs væggene i lokalet på en lang række, og tæl skridtene. Hvilken væg var længst? Sig vejens længde i skridt og cirka i meter.',
   33: 'Tern på tavlen: En elev tegner en figur af otte tern. En anden tegner en ny med det samme antal. Er de lige store? Ser de sådan ud? Hør, hvad der snyder øjet.',
   34: 'Kilo eller gram? Sig en ting: en kat, et brev, en stol, en rosin. Klassen svarer i kor med kilo eller gram. Find en ting, hvor man godt kunne bruge begge dele.',
-  35: 'Liter i tankerne: Hvad er der i et badekar, en flaske og en dråbe? Stil dem i orden fra mindst til mest. Drik en slurk vand, og gæt, hvor meget den var.',
+  35: 'Liter i tankerne: Hvad er der i et badekar, en flaske og en dråbe? Stil dem i rækkefølge fra mindst til mest. Drik en slurk vand, og gæt, hvor meget den var.',
   36: 'Vinkler med armene: Lav en ret vinkel med armen, så en mindre og så en større. En elev siger, hvilken det skal være næste gang. Slut med armene ned langs siden.',
   37: 'Spejlet i døren: To elever står over for hinanden med en streg imellem. Den ene stiller sig på en bestemt måde, og den anden finder spejlbilledet. Hvad blev byttet om?',
   38: 'Skift reglen: Sig 3, 6, 9. Fortsæt, til du klapper. Så skifter reglen: læg 5 til hver gang. Klap igen, og lad en elev vælge en ny regel, der gør tallene mindre.',

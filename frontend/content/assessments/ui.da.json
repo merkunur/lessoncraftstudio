@@ -62,7 +62,7 @@
  "tpReadB": "Tjek B",
  "hubCrumb": "Evaluering og tjek",
  "hubMetaTitle": "Evaluering i 0.–3. klasse: tjek før og efter et forløb",
- "hubMetaDescription": "Korte tjek til print i dansk og matematik for 1., 2. og 3. klasse, et før og et efter forløbet, og observationer til børnehaveklassen. Opgaverne er fra arkene.",
+ "hubMetaDescription": "Korte tjek til print i dansk, matematik, natur/teknologi og historie for 1.–3. klasse: et før og et efter forløbet, og observationer til børnehaveklassen.",
  "hubEyebrow": "Børnehaveklassen til 3. klasse",
  "hubTitle": "Evaluering: tjek før og efter hvert forløb",
  "hubLead": "Til hvert forløb hører to korte tjek på papir, A og B, med opgaver fra forløbets egne ark. Giv tjek A, før I går i gang, og tjek B, når I er færdige. De har samme slags opgaver med andre tal, ord og billeder, så du kan se, hvad eleverne har lært. Til børnehaveklassen er det observationer uden point: Du ser og lytter, mens børnene leger, peger og fortæller.",
@@ -405,5 +405,9 @@
  "markLead_2_science": "Hvert af disse kort har et mærke. Sig mærket først, vent, til alle har fundet det, og læs så, gerne to gange. Eleverne svarer på deres eget ark, som opgaven siger.",
  "markLead_2_social": "Hvert af disse kort har et mærke. Sig mærket først, vent, til alle har fundet det, og læs så, gerne to gange. Eleverne svarer på deres eget ark, som opgaven siger.",
  "tpYearHow_end_2_science": "Tjekket har {n} dele. Giv det i de sidste uger af skoleåret, og fordel det over tre eller fire dage med højst tre dele ad gangen. De elever, der læser sikkert, læser selv. Læs højt for de andre, også svarene.",
- "tpYearHow_end_2_social": "Tjekket har {n} dele. Giv det i de sidste uger af skoleåret, og fordel det over tre eller fire dage med højst tre dele ad gangen. De elever, der læser sikkert, læser selv. Læs højt for de andre, også svarene. Kortene om nettet og om førstehjælp tager I ikke sidst på dagen, så der er tid til at tale med dig bagefter."
+ "tpYearHow_end_2_social": "Tjekket har {n} dele. Giv det i de sidste uger af skoleåret, og fordel det over tre eller fire dage med højst tre dele ad gangen. De elever, der læser sikkert, læser selv. Læs højt for de andre, også svarene. Kortene om nettet og om førstehjælp tager I ikke sidst på dagen, så der er tid til at tale med dig bagefter.",
+ "markLead_3_science": "Hvert af disse kort har et mærke. Sig mærket først, vent, til alle har fundet det, og læs så, gerne to gange. Eleverne svarer på deres eget ark, som opgaven siger.",
+ "markLead_3_social": "Hvert af disse kort har et mærke. Sig mærket først, vent, til alle har fundet det, og læs så, gerne to gange. Eleverne svarer på deres eget ark, som opgaven siger.",
+ "tpYearHow_end_3_science": "Tjekket har {n} dele. Giv det i de sidste uger af skoleåret, og fordel det over tre eller fire dage med højst tre dele ad gangen. Eleverne læser selv. Læs højt for dem, der har brug for det, også svarene.",
+ "tpYearHow_end_3_social": "Tjekket har {n} dele. Giv det i de sidste uger af skoleåret, og fordel det over tre eller fire dage med højst tre dele ad gangen. Eleverne læser selv. Læs højt for dem, der har brug for det, også svarene. Kortene om nettet, om hjælp ved vandet og om besættelsen tager I ikke sidst på dagen, så der er tid til at tale med dig bagefter."
 }

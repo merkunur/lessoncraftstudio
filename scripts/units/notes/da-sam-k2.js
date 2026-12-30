@@ -63,7 +63,7 @@ module.exports = {
       note: {
         mistake: 'Den, der slår tønden ned, får det, der er i den. Når det går stærkt, er det svært at huske, at der var en aftale. Nogle tror også, at der er en rigtig kat derinde, og de skal have det at vide, før I går i gang.',
         words: '»Hvor står du, når det er en andens tur?« »Bag stregen!«',
-        watch: 'Køllen er dit ansvar: ét slag ad gangen og god afstand. Skriv hjem, at en udklædning ikke skal koste noget, og hav en kasse med hatte og tørklæder stående. En maske, man ikke kan se ud af, sidder oppe i panden, når man går. Læs »Fastelavn« på niveau B dagen før.',
+        watch: 'Køllen er dit ansvar: ét slag ad gangen og god afstand. Skriv hjem, at en udklædning ikke skal koste noget, og hav en kasse med hatte og tørklæder stående. En maske, man ikke kan se ud af, sidder oppe i panden, når man går. Læs minibogen »Fastelavn« på niveau B dagen før.',
       },
     },
     // ---------- 5. Følelser og grænser (skoleuge 24-28) ----------

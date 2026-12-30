@@ -7,7 +7,7 @@
    "title": "Vi undersøger: forventning, forsøg og svar",
    "grade": "3",
    "subject": "science",
-   "metaTitle": "Forsøg i 3. klasse: Forvent og test | Undervisningsforløb",
+   "metaTitle": "Forsøg i 3. klasse: Natur/teknologi | Undervisningsforløb",
    "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger, hvor eleverne skriver en forventning, tester retfærdigt og skiller stoffer i en blanding ad.",
    "weeks": 3,
    "points": [
@@ -40,7 +40,7 @@
      "types": [
       "G3-024"
      ],
-     "title": "Natron og eddike, olie og vand: Hvad sker der?",
+     "title": "Natron og eddike: Hvad sker der i glasset?",
      "line": "NT.4.K1"
     },
     {
@@ -68,7 +68,7 @@
      "types": [
       "G3-226"
      ],
-     "title": "Feltark: Vi fanger smådyr i vandhullet",
+     "title": "Feltark: Smådyr i vandhullet",
      "line": "NT.4.K1 NT.4.K4"
     },
     {
@@ -80,20 +80,20 @@
      "line": "NT.4.K1 NT.4.K3"
     },
     {
-     "point": "3:life-in-the-soil",
-     "types": [
-      "G3-121"
-     ],
-     "title": "Jorden lever: Hvem bor under bladene?",
-     "line": "NT.4.K1 NT.4.K3"
-    },
-    {
      "point": "3:living-thing-id-card",
      "types": [
       "G3-119"
      ],
      "title": "Et dyrs identitetskort",
      "line": "NT.4.K4 NT.4.K1"
+    },
+    {
+     "point": "3:life-in-the-soil",
+     "types": [
+      "G3-121"
+     ],
+     "title": "Jorden lever: Hvem bor under bladene?",
+     "line": "NT.4.K1 NT.4.K3"
     },
     {
      "point": "3:forest-food-web",
@@ -144,7 +144,7 @@
      "types": [
       "G3-123"
      ],
-     "title": "En arm af pap: sådan trækker musklerne",
+     "title": "En arm af pap: Sådan trækker musklerne",
      "line": "NT.4.K2"
     },
     {
@@ -160,7 +160,7 @@
      "types": [
       "G3-023"
      ],
-     "title": "Lungerne: Hvad sker der, når vi trækker vejret?",
+     "title": "Lungerne: Sådan trækker vi vejret",
      "line": "NT.4.K1 NT.4.K2"
     },
     {
@@ -297,7 +297,7 @@
      "types": [
       "G3-166"
      ],
-     "title": "Vejr eller klima? Hvad har ændret sig i Danmark?",
+     "title": "Vejr eller klima? Hvad har ændret sig?",
      "line": "NT.4.K4 NT.4.K3"
     }
    ]
@@ -349,7 +349,7 @@
      "types": [
       "G3-428"
      ],
-     "title": "Cykelklokken og cykellygten: Hvordan virker de?",
+     "title": "Cykelklokke og lygte: Sådan virker de",
      "line": "NT.4.K1 NT.4.K2"
     },
     {
@@ -357,7 +357,7 @@
      "types": [
       "G3-722"
      ],
-     "title": "Nordpol og sydpol: magneter",
+     "title": "Magneter: nordpol og sydpol",
      "line": "NT.4.K1"
     },
     {
@@ -376,16 +376,16 @@
    "title": "Fra idé til produkt",
    "grade": "3",
    "subject": "science",
-   "metaTitle": "Teknologi i 3. klasse: Idé til ting | Undervisningsforløb",
+   "metaTitle": "Teknologi i 3. klasse: Fra idé til ting | Undervisningsforløb",
    "metaDescription": "Teknologi i 3. klasse: {L} lektioner over {W} uger om stærkt papir, et foderhus efter krav, flaskeautomaten, en T-shirts rejse og mindre madspild.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "3:paper-profiles",
      "types": [
       "G3-421"
      ],
-     "title": "Papir bliver stærkt: folde, rulle og bukke",
+     "title": "Papir bliver stærkt: Fold det, og rul det",
      "line": "NT.4.K1 NT.4.K2"
     },
     {
@@ -409,7 +409,7 @@
      "types": [
       "G3-202"
      ],
-     "title": "En T-shirt: Hvad koster den jorden?",
+     "title": "En T-shirt: Hvad koster den naturen?",
      "line": "NT.4.K3 UJ.3.K3"
     },
     {
@@ -423,134 +423,14 @@
    ]
   },
   {
-   "id": "da3-nat-foraar",
-   "slug": "blomster-og-korn-3-klasse",
-   "title": "Blomster, kartofler og korn",
-   "grade": "3",
-   "subject": "science",
-   "metaTitle": "Planter i 3. klasse: Blomster og korn | Undervisningsforløb",
-   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger om blomstens dele, en nøgle til planter, en bønne, der vokser, og vejen fra korn til rugbrød.",
-   "weeks": 4,
-   "points": [
-    {
-     "point": "3:flower-parts",
-     "types": [
-      "G3-392"
-     ],
-     "title": "Blomstens dele",
-     "line": "NT.4.K2 NT.4.K4"
-    },
-    {
-     "point": "3:life-cycles-compare",
-     "types": [
-      "G3-393"
-     ],
-     "title": "Sommerfuglens og frøens livscyklus",
-     "line": "NT.4.K2 NT.4.K3"
-    },
-    {
-     "point": "3:identify-meadow-plants",
-     "types": [
-      "G3-213"
-     ],
-     "title": "Vi bestemmer planter med en nøgle",
-     "line": "NT.4.K1 NT.4.K4"
-    },
-    {
-     "point": "3:graph-a-growing-plant",
-     "types": [
-      "G3-127"
-     ],
-     "title": "Bønnen vokser: måling uge for uge",
-     "line": "NT.4.K1 NT.4.K4"
-    },
-    {
-     "point": "3:potato",
-     "types": [
-      "G3-869"
-     ],
-     "title": "Kartoflen: fra læggekartoffel til kartofler",
-     "line": "NT.4.K3 NT.4.K1"
-    },
-    {
-     "point": "3:grain-to-bread",
-     "types": [
-      "G3-716"
-     ],
-     "title": "Fra korn til rugbrød",
-     "line": "NT.4.K3 HIS.4.K1"
-    }
-   ]
-  },
-  {
-   "id": "da3-nat-vadehav",
-   "slug": "havet-og-vadehavet-3-klasse",
-   "title": "Havet, Vadehavet og de vilde dyr",
-   "grade": "3",
-   "subject": "science",
-   "metaTitle": "Vadehavet i 3. klasse: Dyr og tidevand | Undervisningsforløb",
-   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger om ebbe og flod i Vadehavet, livet i havet, forsteninger, bæver og havørn og dyrevelfærd.",
-   "weeks": 4,
-   "points": [
-    {
-     "point": "3:wadden-sea-tides",
-     "types": [
-      "G3-066"
-     ],
-     "title": "Vadehavet: ebbe og flod",
-     "line": "NT.4.K2 NT.4.K1"
-    },
-    {
-     "point": "3:life-by-the-sea",
-     "types": [
-      "G3-225"
-     ],
-     "title": "Livet i havet omkring Danmark",
-     "line": "NT.4.K1 NT.4.K3"
-    },
-    {
-     "point": "3:fossils",
-     "types": [
-      "G3-600"
-     ],
-     "title": "Forsteninger: spor fra længe siden",
-     "line": "NT.4.K1 HIS.4.K2"
-    },
-    {
-     "point": "3:species-that-came-back",
-     "types": [
-      "G3-022"
-     ],
-     "title": "Arter, der kom tilbage: bæver og havørn",
-     "line": "NT.4.K4 NT.4.K3"
-    },
-    {
-     "point": "3:wolf-and-dog",
-     "types": [
-      "G3-928"
-     ],
-     "title": "Ulven og hunden",
-     "line": "NT.4.K3 NT.4.K4"
-    },
-    {
-     "point": "3:animal-welfare",
-     "types": [
-      "G3-085"
-     ],
-     "title": "God dyrevelfærd: høne, ko, gris og hund",
-     "line": "KRI.3.K1 NT.4.K3"
-    }
-   ]
-  },
-  {
    "id": "da3-nat-kort",
    "slug": "danmark-paa-kortet-3-klasse",
    "title": "Danmark på kortet: landskaber og byer",
    "grade": "3",
    "subject": "science",
-   "metaTitle": "Danmarks geografi i 3. klasse: Kort | Undervisningsforløb",
+   "metaTitle": "Danmarkskortet i 3. klasse: Geografi | Undervisningsforløb",
    "metaDescription": "Geografi i 3. klasse: {L} lektioner over {W} uger om målestok, kompas, klit, hede og fjord, hvor folk bor i Danmark, og verdens have og verdensdele.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "3:map-scale",
@@ -601,6 +481,126 @@
      "line": "NT.4.K2 NT.4.K4"
     }
    ]
+  },
+  {
+   "id": "da3-nat-foraar",
+   "slug": "blomster-og-korn-3-klasse",
+   "title": "Blomster, kartofler og korn",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Planter i 3. klasse: Blomster og korn | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger om blomstens dele, en nøgle til planter, en bønne, der vokser, og vejen fra korn til rugbrød.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:graph-a-growing-plant",
+     "types": [
+      "G3-127"
+     ],
+     "title": "Bønnen vokser: måling uge for uge",
+     "line": "NT.4.K1 NT.4.K4"
+    },
+    {
+     "point": "3:potato",
+     "types": [
+      "G3-869"
+     ],
+     "title": "Kartoffelplanten: Fra knold til knold",
+     "line": "NT.4.K3 NT.4.K1"
+    },
+    {
+     "point": "3:flower-parts",
+     "types": [
+      "G3-392"
+     ],
+     "title": "Blomstens dele",
+     "line": "NT.4.K2 NT.4.K4"
+    },
+    {
+     "point": "3:identify-meadow-plants",
+     "types": [
+      "G3-213"
+     ],
+     "title": "Vi bestemmer planter med en nøgle",
+     "line": "NT.4.K1 NT.4.K4"
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "types": [
+      "G3-393"
+     ],
+     "title": "Sommerfuglens og frøens livscyklus",
+     "line": "NT.4.K2 NT.4.K3"
+    },
+    {
+     "point": "3:grain-to-bread",
+     "types": [
+      "G3-716"
+     ],
+     "title": "Fra korn til rugbrød",
+     "line": "NT.4.K3 HIS.4.K1"
+    }
+   ]
+  },
+  {
+   "id": "da3-nat-vadehav",
+   "slug": "havet-og-vadehavet-3-klasse",
+   "title": "Havet, Vadehavet og de vilde dyr",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Vadehavet i 3. klasse: Dyr og tidevand | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger om ebbe og flod i Vadehavet, livet i havet, forsteninger, bæver og havørn og dyrevelfærd.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:wadden-sea-tides",
+     "types": [
+      "G3-066"
+     ],
+     "title": "Vadehavet: ebbe og flod",
+     "line": "NT.4.K2 NT.4.K1"
+    },
+    {
+     "point": "3:life-by-the-sea",
+     "types": [
+      "G3-225"
+     ],
+     "title": "Livet i havet omkring Danmark",
+     "line": "NT.4.K1 NT.4.K3"
+    },
+    {
+     "point": "3:fossils",
+     "types": [
+      "G3-600"
+     ],
+     "title": "Forsteninger: spor fra længe siden",
+     "line": "NT.4.K1 HIS.4.K2"
+    },
+    {
+     "point": "3:species-that-came-back",
+     "types": [
+      "G3-022"
+     ],
+     "title": "Arter, der kom tilbage: bæver og havørn",
+     "line": "NT.4.K4 NT.4.K3"
+    },
+    {
+     "point": "3:wolf-and-dog",
+     "types": [
+      "G3-928"
+     ],
+     "title": "Ulven og hunden",
+     "line": "NT.4.K3 NT.4.K4"
+    },
+    {
+     "point": "3:animal-welfare",
+     "types": [
+      "G3-085"
+     ],
+     "title": "God dyrevelfærd: høne, ko, gris og hund",
+     "line": "KRI.3.K1 NT.4.K3"
+    }
+   ]
   }
  ],
  "plans": {
@@ -612,9 +612,9 @@
    "da3-nat-vand",
    "da3-nat-energi",
    "da3-nat-design",
+   "da3-nat-kort",
    "da3-nat-foraar",
-   "da3-nat-vadehav",
-   "da3-nat-kort"
+   "da3-nat-vadehav"
   ]
  }
 }

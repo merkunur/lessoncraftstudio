@@ -193,7 +193,7 @@ add('K:category-sort', 'K-235',
   'Læs navnene på grupperne op, og lad eleverne nævne en ting til hver. Sæt ord på billederne på arket, og træk den første streg sammen.',
   'Lad eleven sige: »Det er en slags …« Det sidste ord er gruppen.');
 add('K:story-sequencing', 'K-379',
-  '»Billederne er blandet. Hvad skete først? Læg historien i orden med tal.«',
+  '»Billederne er blandet. Hvad skete først? Sæt historien i rækkefølge med tal.«',
   'Se på den første historie sammen. Lad to elever fortælle, hvad der har ændret sig fra billede til billede. Find begyndelsen, og skriv 1. Så kommer resten.',
   'Peg på to billeder: »Hvilket af dem kom først? Hvordan kan du se det?« Fortæl hele historien højt til sidst.');
 add('1:story-sequencing', 'G1-401',
@@ -326,7 +326,7 @@ add('K:pre-writing-strokes', 'K-424',
 // --- til samlingen og til at slutte
 add('1:find-the-differences', 'G1-412',
   '»To billeder ligner hinanden, men ikke helt. Hvor mange fejl skal I finde? Læs det i opgaven.«',
-  'Læs opgaven sammen, og find den første fejl i fællesskab. Vis, hvordan man leder: øverst til venstre og så hen ad.',
+  'Læs opgaven sammen, og find den første fejl i fællesskab. Vis, hvordan man leder: øverst til venstre og så hen mod højre.',
   'Dæk halvdelen af begge billeder til. Så er der mindre at se på ad gangen.');
 add('1:find-the-differences', 'G1-413',
   '»Denne gang siger arket ikke, hvor mange fejl der er. I må selv lede, til I er sikre.«',

@@ -37,7 +37,7 @@ PAGES['G2-943'] = {
     2: 'I tabellen har hvert felt sit eget sæt: først huens bogstav, så vanternes bogstav. Når man vælger to slags is, er rækkefølgen lige meget, så det samme par tæller kun en gang.',
     3: 'Nu vælger man tre stykker tøj. Barnet beholder to af dem og skifter det tredje. Til sidst finder barnet det gangestykke, der giver det samme antal uden en liste.',
   },
-  know: { 1: 'Hvis der er 5 huer og 2 par vanter, passer der to par vanter til hver hue: 2 + 2 + 2 + 2 + 2 = 10.', 2: 'Når man skriver alle måder op i orden, kan man straks se, om der mangler en.', 3: 'Man kan gange: Alle tørklæder og alle vanter passer til hver hue.' },
+  know: { 1: 'Hvis der er 5 huer og 2 par vanter, passer der to par vanter til hver hue: 2 + 2 + 2 + 2 + 2 = 10.', 2: 'Når man skriver alle måder op i en fast rækkefølge, kan man straks se, om der mangler en.', 3: 'Man kan gange: Alle tørklæder og alle vanter passer til hver hue.' },
   fn(level) {
     const C0 = deal(CL, 7, 'farver'), r0 = (page().v - 1) * 3 % 7, Cc = C0.slice(r0).concat(C0.slice(0, r0)), a0 = nimi(0), b0 = nimi(1);
     if (level === 1) {

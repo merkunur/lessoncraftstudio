@@ -3,6 +3,1625 @@
  "locale": "da",
  "pages": [
   {
+   "id": "faelles-maal-boernehaveklassen",
+   "slug": "faelles-maal-boernehaveklassen",
+   "status": "live",
+   "mode": "parts",
+   "fewGoals": true,
+   "registry": "da",
+   "framework": "faelles-maal-boernehaveklassen",
+   "frameworkShort": "Fælles Mål",
+   "frameworkTitle": "Bekendtgørelse om formål, kompetencemål og opmærksomhedspunkter i børnehaveklassen (Fælles Mål), Bilag 1: Børnehaveklassen",
+   "publisher": "Børne- og Undervisningsministeriet (Styrelsen for Undervisning og Kvalitet)",
+   "year": "2024",
+   "officialDocument": "https://www.retsinformation.dk/eli/lta/2024/1716",
+   "grade": "0",
+   "gradeLabel": "børnehaveklassen",
+   "subject": "boernehaveklassen",
+   "title": "Fælles Mål for børnehaveklassen med vores lektioner og ark",
+   "metaTitle": "Fælles Mål for børnehaveklassen: mål og lektioner",
+   "metaDescription": "Fælles Mål for børnehaveklassen, område for område: sprog, matematisk opmærksomhed, natur, krop, kreativitet og fællesskab med lektioner og arbejdsark til.",
+   "counts": {
+    "objectives": 8,
+    "taught": 8,
+    "near": 0,
+    "open": 0,
+    "lessons": 307,
+    "parts": 1,
+    "partsTaught": 1
+   },
+   "groups": [
+    {
+     "title": "Kompetenceområder",
+     "items": [
+      {
+       "code": "",
+       "title": "Børnehaveklassen",
+       "key": "part-bh-0",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "lyttelege-i-samling-boernehaveklassen",
+         "unitTitle": "Lyttelege i samling",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvad er det, der larmer?"
+          },
+          {
+           "n": 2,
+           "title": "Hej, jeg hedder …: hils, spørg og fortæl"
+          },
+          {
+           "n": 3,
+           "title": "Øjne, ører og krop: sådan lytter vi"
+          },
+          {
+           "n": 4,
+           "title": "Vores regler for samtale: én taler ad gangen"
+          },
+          {
+           "n": 5,
+           "title": "Indestemme og udestemme"
+          },
+          {
+           "n": 6,
+           "title": "Lyt, og farvelæg: tøj til efteråret"
+          }
+         ]
+        },
+        {
+         "unit": "mit-navn-boernehaveklassen",
+         "unitTitle": "Mit navn",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mit navn: bogstaver og prikker"
+          },
+          {
+           "n": 2,
+           "title": "Jeg farvelægger mit navn og laver min navneplakat"
+          },
+          {
+           "n": 3,
+           "title": "Jeg skriver mit navn"
+          },
+          {
+           "n": 4,
+           "title": "Mit navn på tastaturet"
+          },
+          {
+           "n": 5,
+           "title": "Det her er mig"
+          }
+         ]
+        },
+        {
+         "unit": "rim-remser-og-sange-boernehaveklassen",
+         "unitTitle": "Rim, remser og sange",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Remser: klap rytmen, og find rimet"
+          },
+          {
+           "n": 2,
+           "title": "Find to billeder, der rimer"
+          },
+          {
+           "n": 3,
+           "title": "Fingerremser: ti små fingre"
+          },
+          {
+           "n": 4,
+           "title": "Ens eller forskellige? Lyt helt til ende"
+          },
+          {
+           "n": 5,
+           "title": "Gør rimet færdigt"
+          },
+          {
+           "n": 6,
+           "title": "Rimevendespil og rimedomino"
+          },
+          {
+           "n": 7,
+           "title": "Hvilket ord rimer ikke?"
+          }
+         ]
+        },
+        {
+         "unit": "skriveforberedende-oevelser-blyanten-i-gang",
+         "unitTitle": "Blyanten i gang: streger, buer og sløjfer",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvor begynder stregen? Fra prik til prik"
+          },
+          {
+           "n": 2,
+           "title": "Lige streger: ned, hen og på skrå"
+          },
+          {
+           "n": 3,
+           "title": "Zigzag over bjergene"
+          },
+          {
+           "n": 4,
+           "title": "Bølger på vandet"
+          },
+          {
+           "n": 5,
+           "title": "Rundt og rundt: cirkler og andre former"
+          },
+          {
+           "n": 6,
+           "title": "Sløjfer og spiraler"
+          },
+          {
+           "n": 7,
+           "title": "Gør billederne færdige"
+          },
+          {
+           "n": 8,
+           "title": "Klip langs stregerne"
+          }
+         ]
+        },
+        {
+         "unit": "bogstaverne-i-0-klasse-ugens-bogstav",
+         "unitTitle": "Bogstaverne kommer: form, navn og lyd",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Alfabettoget: syng, og peg på bogstaverne"
+          },
+          {
+           "n": 2,
+           "title": "Ugens bogstav: form, navn og lyd"
+          },
+          {
+           "n": 3,
+           "title": "Bogstavjagt i klassen"
+          },
+          {
+           "n": 4,
+           "title": "Skriv A, B, C og D, stort og småt"
+          },
+          {
+           "n": 5,
+           "title": "Skriv E, F og ugens bogstav"
+          },
+          {
+           "n": 6,
+           "title": "Hvor gemmer bogstavet sig?"
+          },
+          {
+           "n": 7,
+           "title": "Skriv G til L, store og små"
+          }
+         ]
+        },
+        {
+         "unit": "stavelser-og-ord-boernehaveklassen",
+         "unitTitle": "Klap, hop og del: ord og stavelser",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Klap og tæl stavelserne"
+          },
+          {
+           "n": 2,
+           "title": "Hvor mange stavelser? Én, to eller tre"
+          },
+          {
+           "n": 3,
+           "title": "Lange ord og korte ord"
+          },
+          {
+           "n": 4,
+           "title": "To ord bliver til ét nyt"
+          },
+          {
+           "n": 5,
+           "title": "Stavelsesleg: hvad er der tilbage?"
+          },
+          {
+           "n": 6,
+           "title": "Hvor mange ord hører du?"
+          }
+         ]
+        },
+        {
+         "unit": "eventyr-i-0-klasse-bukke-bruse",
+         "unitTitle": "Eventyr i børnehaveklassen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Guldlok: mindst, mellemst og størst"
+          },
+          {
+           "n": 2,
+           "title": "Hvad sker der nu? Gæt, og find spor"
+          },
+          {
+           "n": 3,
+           "title": "Fortæl eventyret igen: Pandekagen"
+          },
+          {
+           "n": 4,
+           "title": "Dukketeater: hvem siger hvad?"
+          },
+          {
+           "n": 5,
+           "title": "To eventyr: hvad er ens, og hvad er forskelligt?"
+          },
+          {
+           "n": 6,
+           "title": "Eventyr, fabel eller remse?"
+          },
+          {
+           "n": 7,
+           "title": "Hvordan har figuren det?"
+          },
+          {
+           "n": 8,
+           "title": "Først, så og til sidst: billeder i rækkefølge"
+          }
+         ]
+        },
+        {
+         "unit": "hoejtlaesning-i-0-klasse",
+         "unitTitle": "Højtlæsning og gode bøger",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Forsiden: titel, forfatter og illustrator"
+          },
+          {
+           "n": 2,
+           "title": "Hvem er med, hvor er de, og hvad sker der?"
+          },
+          {
+           "n": 3,
+           "title": "Et nyt ord fra bogen"
+          },
+          {
+           "n": 4,
+           "title": "Hvad er problemet, og hvordan løser de det?"
+          },
+          {
+           "n": 5,
+           "title": "Det minder mig om …"
+          },
+          {
+           "n": 6,
+           "title": "Min yndlingsbog, fordi …"
+          },
+          {
+           "n": 7,
+           "title": "Jeg vælger en bog på biblioteket"
+          }
+         ]
+        },
+        {
+         "unit": "ord-og-begreber-boernehaveklassen",
+         "unitTitle": "Ord og begreber",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sortér i grupper: dyr, frugt og transportmidler"
+          },
+          {
+           "n": 2,
+           "title": "Hvilken passer ikke?"
+          },
+          {
+           "n": 3,
+           "title": "Modsætninger: det modsatte billede"
+          },
+          {
+           "n": 4,
+           "title": "Foran, bagved, mellem og ved siden af"
+          },
+          {
+           "n": 5,
+           "title": "Ét ord, to billeder: krone, blad og mus"
+          },
+          {
+           "n": 6,
+           "title": "Stille eller larmende? Sortér, og sammenlign"
+          },
+          {
+           "n": 7,
+           "title": "Liste, hoppe, vralte: vis ordet med kroppen"
+          },
+          {
+           "n": 8,
+           "title": "Én bil, mange biler: sådan siger vi"
+          }
+         ]
+        },
+        {
+         "unit": "mange-sprog-og-dialekter-0-klasse",
+         "unitTitle": "Mange sprog og mange måder at tale på",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Én ting, mange sprog: hør, hvad der ligner"
+          },
+          {
+           "n": 2,
+           "title": "Tosprogede billedkort: dansk og engelsk"
+          },
+          {
+           "n": 3,
+           "title": "Jeg, a eller æ? Vi taler forskelligt"
+          },
+          {
+           "n": 4,
+           "title": "Ord, der gør glad, og ord, der gør ondt"
+          },
+          {
+           "n": 5,
+           "title": "Spørg videre: hvilket spørgsmål passer?"
+          }
+         ]
+        },
+        {
+         "unit": "hele-alfabetet-i-0-klasse",
+         "unitTitle": "Hele alfabetet fra A til Å",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skriv M til R, store og små"
+          },
+          {
+           "n": 2,
+           "title": "Skriv S til Z, store og små"
+          },
+          {
+           "n": 3,
+           "title": "Skriv Æ, Ø og Å"
+          },
+          {
+           "n": 4,
+           "title": "Store og små bogstaver hører sammen"
+          },
+          {
+           "n": 5,
+           "title": "De ni vokaler: farvelæg, og syng"
+          },
+          {
+           "n": 6,
+           "title": "Prik til prik i alfabetets rækkefølge"
+          },
+          {
+           "n": 7,
+           "title": "Find billedet i billedordbogen"
+          }
+         ]
+        },
+        {
+         "unit": "lydene-i-ordet-boernehaveklassen",
+         "unitTitle": "Lydene i ordet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Er den første lyd ens? Kun den er skiftet ud"
+          },
+          {
+           "n": 2,
+           "title": "Sortér billederne efter forlyd"
+          },
+          {
+           "n": 3,
+           "title": "Hvad gør munden, når du siger en lyd?"
+          },
+          {
+           "n": 4,
+           "title": "Robotsprog: hvilket ord er det?"
+          },
+          {
+           "n": 5,
+           "title": "En brik for hver lyd: stræk ordet"
+          },
+          {
+           "n": 6,
+           "title": "Hvor mange lyde hører du i ordet?"
+          },
+          {
+           "n": 7,
+           "title": "Forrest, i midten eller bagest?"
+          }
+         ]
+        },
+        {
+         "unit": "fortaelle-og-forklare-boernehaveklassen",
+         "unitTitle": "Fortælle, forklare og spørge",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Fortællehånden: fem fingre, fem spørgsmål"
+          },
+          {
+           "n": 2,
+           "title": "Vis og fortæl: gæt, hvad det er"
+          },
+          {
+           "n": 3,
+           "title": "Fortæl mere: sætningen vokser"
+          },
+          {
+           "n": 4,
+           "title": "Lyt og gør: tre ting efter hinanden"
+          },
+          {
+           "n": 5,
+           "title": "Jeg er glad, fordi …: følelser og grunde"
+          },
+          {
+           "n": 6,
+           "title": "Hvem kan hjælpe? Jeg siger, hvad jeg har brug for"
+          },
+          {
+           "n": 7,
+           "title": "Jeg tegner og fortæller, hvad jeg har lavet"
+          }
+         ]
+        },
+        {
+         "unit": "skrift-omkring-os-0-klasse",
+         "unitTitle": "Skrift omkring os",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skilte og symboler omkring os"
+          },
+          {
+           "n": 2,
+           "title": "Hvor begynder vi at læse? Bogen og linjerne"
+          },
+          {
+           "n": 3,
+           "title": "Ét ord, én rude: også de små ord tæller"
+          },
+          {
+           "n": 4,
+           "title": "Ordkort med billeder: find parrene"
+          },
+          {
+           "n": 5,
+           "title": "Hvordan sender vi en besked?"
+          }
+         ]
+        },
+        {
+         "unit": "boernestavning-og-opdagende-skrivning-0-klasse",
+         "unitTitle": "Vi skriver på vores egen måde",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Jeg skriver på min egen måde: en seddel og en liste"
+          },
+          {
+           "n": 2,
+           "title": "Navnesedler: skriv den første lyd"
+          },
+          {
+           "n": 3,
+           "title": "Hemmelig kode med billeder"
+          },
+          {
+           "n": 4,
+           "title": "Mine første ord: skriv efter, og skriv selv"
+          },
+          {
+           "n": 5,
+           "title": "Min egen besked til en, jeg kender"
+          },
+          {
+           "n": 6,
+           "title": "Takkekort til en, der har hjulpet os"
+          }
+         ]
+        },
+        {
+         "unit": "de-foerste-ord-laesning-i-0-klasse",
+         "unitTitle": "Vi læser de første ord",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Byg ord med bogstavbrikker"
+          },
+          {
+           "n": 2,
+           "title": "Find ordet til billedet"
+          },
+          {
+           "n": 3,
+           "title": "De små ord: jeg, er og en"
+          },
+          {
+           "n": 4,
+           "title": "Billedbanko: hør ordet, og find det"
+          },
+          {
+           "n": 5,
+           "title": "Vi læser en lille bog sammen"
+          }
+         ]
+        },
+        {
+         "unit": "fagboeger-og-medier-i-0-klasse",
+         "unitTitle": "Fagbøger, plakater og medier",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Historie eller fagbog? Hvad er fundet på?"
+          },
+          {
+           "n": 2,
+           "title": "Hvad lærer vi af fagbogen?"
+          },
+          {
+           "n": 3,
+           "title": "Billeder, der forklarer: følg linjen"
+          },
+          {
+           "n": 4,
+           "title": "Trin for trin: en opskrift i billeder"
+          },
+          {
+           "n": 5,
+           "title": "Hvad vil plakaten have os til?"
+          },
+          {
+           "n": 6,
+           "title": "Bog, film eller lydbog?"
+          },
+          {
+           "n": 7,
+           "title": "Passer det? Billede, video og reklame"
+          },
+          {
+           "n": 8,
+           "title": "Hvad må vi vise frem? Spørg først!"
+          }
+         ]
+        },
+        {
+         "unit": "fortaelle-med-billeder-lyd-og-leg-0-klasse",
+         "unitTitle": "Fortæl med billeder, lyd og leg",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Billedsamtale: hvad fortæller billedet?"
+          },
+          {
+           "n": 2,
+           "title": "Vi spiller en lydfortælling"
+          },
+          {
+           "n": 3,
+           "title": "Billedbogsbiograf: billede, tekst og lyd"
+          },
+          {
+           "n": 4,
+           "title": "Vores egen film, billede for billede"
+          },
+          {
+           "n": 5,
+           "title": "Lær os en leg"
+          }
+         ]
+        },
+        {
+         "unit": "bogen-om-mig-afslutning-boernehaveklassen",
+         "unitTitle": "Bogen om mig",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Det kan jeg: mit eget ark til bogen"
+          },
+          {
+           "n": 2,
+           "title": "Min ven og mig: ens og forskellige"
+          },
+          {
+           "n": 3,
+           "title": "Jeg fortæller, du skriver"
+          },
+          {
+           "n": 4,
+           "title": "Vi viser vores bog frem"
+          }
+         ]
+        },
+        {
+         "unit": "hvor-er-den-boernehaveklassen",
+         "unitTitle": "Hvor er den? Sted og størrelse",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvor er bamsen? På, under, øverst og nederst"
+          },
+          {
+           "n": 2,
+           "title": "Venstre og højre, inden i og uden for"
+          },
+          {
+           "n": 3,
+           "title": "Stor og lille, høj og lav"
+          },
+          {
+           "n": 4,
+           "title": "Lang og kort, og find alle de store"
+          },
+          {
+           "n": 5,
+           "title": "Fra mindst til størst"
+          },
+          {
+           "n": 6,
+           "title": "Sortér, og tæl hver slags"
+          }
+         ]
+        },
+        {
+         "unit": "antal-fra-0-til-10-boernehaveklassen",
+         "unitTitle": "Hvor mange? Antal fra 0 til 10",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvor mange er vi i dag?"
+          },
+          {
+           "n": 2,
+           "title": "En til hver: er der nok?"
+          },
+          {
+           "n": 3,
+           "title": "Tæl, og find tallet"
+          },
+          {
+           "n": 4,
+           "title": "Hop, klap og tæl"
+          },
+          {
+           "n": 5,
+           "title": "Se det med det samme: hvor mange?"
+          },
+          {
+           "n": 6,
+           "title": "Tag fem! Tæl den rigtige mængde op"
+          },
+          {
+           "n": 7,
+           "title": "Er der stadig lige mange?"
+          },
+          {
+           "n": 8,
+           "title": "Nul: ingen tilbage"
+          }
+         ]
+        },
+        {
+         "unit": "flere-faerre-lige-mange-boernehaveklassen",
+         "unitTitle": "Flere, færre eller lige mange",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lav par: er der nok til alle?"
+          },
+          {
+           "n": 2,
+           "title": "Hvor er der flest? Hvor er der færrest?"
+          },
+          {
+           "n": 3,
+           "title": "Lige mange: grupper og navne"
+          },
+          {
+           "n": 4,
+           "title": "En mere, en færre"
+          },
+          {
+           "n": 5,
+           "title": "Hvad er der sket? Før og efter"
+          },
+          {
+           "n": 6,
+           "title": "Gæt først, tæl bagefter"
+          }
+         ]
+        },
+        {
+         "unit": "former-og-byggeri-boernehaveklassen",
+         "unitTitle": "Former og byggeri",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Cirkel, trekant, firkant og kvadrat"
+          },
+          {
+           "n": 2,
+           "title": "På jagt efter former i skolen"
+          },
+          {
+           "n": 3,
+           "title": "Hvor mange sider har formen?"
+          },
+          {
+           "n": 4,
+           "title": "Tangram: byg figurer af figurer"
+          },
+          {
+           "n": 5,
+           "title": "Kasse, kugle og dåse: hvad kan rulle?"
+          },
+          {
+           "n": 6,
+           "title": "Stempl med klodser: hvilken form kommer der?"
+          },
+          {
+           "n": 7,
+           "title": "Byg efter billedet"
+          },
+          {
+           "n": 8,
+           "title": "Spejl, spejl: hvilket billede er spejlet?"
+          }
+         ]
+        },
+        {
+         "unit": "moenstre-og-pileveje-boernehaveklassen",
+         "unitTitle": "Mønstre og pileveje",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvad kommer nu?"
+          },
+          {
+           "n": 2,
+           "title": "Gør mønstret færdigt"
+          },
+          {
+           "n": 3,
+           "title": "Mønstre med stor og lille, op og ned"
+          },
+          {
+           "n": 4,
+           "title": "Mønstre, der vokser"
+          },
+          {
+           "n": 5,
+           "title": "Kogle, blad, kogle, blad: læg dit eget mønster"
+          },
+          {
+           "n": 6,
+           "title": "Pileveje: vis bien vej"
+          }
+         ]
+        },
+        {
+         "unit": "tallene-0-til-10-laes-og-skriv-boernehaveklassen",
+         "unitTitle": "Tallene 0–10: læs, skriv og stil i rækkefølge",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvor er der tal omkring os?"
+          },
+          {
+           "n": 2,
+           "title": "Skriv tallene fra 0 til 4"
+          },
+          {
+           "n": 3,
+           "title": "Skriv tallene fra 5 til 9"
+          },
+          {
+           "n": 4,
+           "title": "Hvilket tal mangler? Talrækken til 10"
+          },
+          {
+           "n": 5,
+           "title": "Fra prik til prik i talrækken"
+          },
+          {
+           "n": 6,
+           "title": "Tallet før, tallet efter og tallet imellem"
+          },
+          {
+           "n": 7,
+           "title": "Tæl ned fra 10"
+          },
+          {
+           "n": 8,
+           "title": "Første, anden, tredje i køen"
+          }
+         ]
+        },
+        {
+         "unit": "talvenner-gemmeleg-med-tal-boernehaveklassen",
+         "unitTitle": "Gemmeleg med tal: talvenner",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Del et antal på mange måder"
+          },
+          {
+           "n": 2,
+           "title": "Hvor mange gemmer sig i hånden?"
+          },
+          {
+           "n": 3,
+           "title": "Talhuse: hvem bor sammen?"
+          },
+          {
+           "n": 4,
+           "title": "Ti ting på bordet: hvor mange er skjult?"
+          }
+         ]
+        },
+        {
+         "unit": "laeg-til-tag-vaek-del-lige-boernehaveklassen",
+         "unitTitle": "Læg til, tag væk og del lige",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "To grupper bliver til én"
+          },
+          {
+           "n": 2,
+           "title": "Tag væk: hvor mange er der tilbage?"
+          },
+          {
+           "n": 3,
+           "title": "Små regnehistorier: leg, tegn og fortæl"
+          },
+          {
+           "n": 4,
+           "title": "En til dig, en til mig: del lige"
+          },
+          {
+           "n": 5,
+           "title": "En hel og en halv"
+          },
+          {
+           "n": 6,
+           "title": "Vis og fortæl, hvordan du fandt ud af det"
+          }
+         ]
+        },
+        {
+         "unit": "tallene-11-til-20-boernehaveklassen",
+         "unitTitle": "Tallene fra 11 til 20",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Elleve, tolv, tretten: tæl til 20"
+          },
+          {
+           "n": 2,
+           "title": "Ti og nogle til"
+          },
+          {
+           "n": 3,
+           "title": "Tal til 20 i to tierrammer"
+          },
+          {
+           "n": 4,
+           "title": "Skriv tallene fra 11 til 20"
+          },
+          {
+           "n": 5,
+           "title": "Hvilket tal mangler? Talrækken til 20"
+          },
+          {
+           "n": 6,
+           "title": "Prik til prik op til 20"
+          },
+          {
+           "n": 7,
+           "title": "Tæl videre fra syv"
+          }
+         ]
+        },
+        {
+         "unit": "maal-med-krop-og-klodser-boernehaveklassen",
+         "unitTitle": "Mål med krop og klodser",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvor mange fødder langt er tæppet?"
+          },
+          {
+           "n": 2,
+           "title": "Mål rigtigt: klodserne skal ligge tæt"
+          },
+          {
+           "n": 3,
+           "title": "Hvad vejer mest?"
+          },
+          {
+           "n": 4,
+           "title": "Vægten med to skåle"
+          },
+          {
+           "n": 5,
+           "title": "Hvor er der plads til mest vand?"
+          }
+         ]
+        },
+        {
+         "unit": "dag-uge-og-optaelling-boernehaveklassen",
+         "unitTitle": "Dag, uge og det, vi har talt",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Morgen, middag, aften og nat"
+          },
+          {
+           "n": 2,
+           "title": "Ugens syv dage"
+          },
+          {
+           "n": 3,
+           "title": "Hvor mange gange skal vi sove?"
+          },
+          {
+           "n": 4,
+           "title": "Hvad tager længst tid?"
+          },
+          {
+           "n": 5,
+           "title": "Tællestreger: fem i et bundt"
+          },
+          {
+           "n": 6,
+           "title": "Hvad fandt vi flest af? Lav et billeddiagram"
+          }
+         ]
+        },
+        {
+         "unit": "spil-og-butiksleg-boernehaveklassen",
+         "unitTitle": "Spil og butiksleg",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Brætspil: frem og tilbage"
+          },
+          {
+           "n": 2,
+           "title": "Har alle en makker? Lige og ulige"
+          },
+          {
+           "n": 3,
+           "title": "Terning og streger: hvilket tal kom flest gange?"
+          },
+          {
+           "n": 4,
+           "title": "Butiksleg: betal med kroner"
+          }
+         ]
+        },
+        {
+         "unit": "kig-sammenlign-og-find-ud-af-det-boernehaveklassen",
+         "unitTitle": "Kig, sammenlign og find ud af det",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ens eller forskellig?"
+          },
+          {
+           "n": 2,
+           "title": "Find fejlene i billedet"
+          },
+          {
+           "n": 3,
+           "title": "Hvis skygge er det?"
+          },
+          {
+           "n": 4,
+           "title": "Hvad er væk? Huskeleg"
+          },
+          {
+           "n": 5,
+           "title": "Find vej i labyrinten"
+          },
+          {
+           "n": 6,
+           "title": "Tegn efter i kvadratnettet"
+          },
+          {
+           "n": 7,
+           "title": "Hvad passer i hullet?"
+          }
+         ]
+        },
+        {
+         "unit": "mad-fra-mark-og-hav-boernehaveklassen",
+         "unitTitle": "Mad fra mark, have og hav",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Høst: hvor voksede maden?"
+          },
+          {
+           "n": 2,
+           "title": "Frugt eller grøntsag?"
+          },
+          {
+           "n": 3,
+           "title": "Hvem giver dyret mad?"
+          },
+          {
+           "n": 4,
+           "title": "Fra koen til glasset"
+          },
+          {
+           "n": 5,
+           "title": "Fra havnen til middagsbordet"
+          },
+          {
+           "n": 6,
+           "title": "Mad til hver dag og mad til fest"
+          },
+          {
+           "n": 7,
+           "title": "Vi dækker bord og smører rugbrød"
+          },
+          {
+           "n": 8,
+           "title": "Allergi: Vi passer på hinanden"
+          }
+         ]
+        },
+        {
+         "unit": "efteraar-i-skoven-boernehaveklassen",
+         "unitTitle": "Efterår i skoven: blade, dyr og svampe",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skovtur: Vi samler, sorterer og fortæller"
+          },
+          {
+           "n": 2,
+           "title": "Vores træ: fire besøg på et år"
+          },
+          {
+           "n": 3,
+           "title": "De fire årstider"
+          },
+          {
+           "n": 4,
+           "title": "Gæst i skoven: hvad må jeg?"
+          },
+          {
+           "n": 5,
+           "title": "Svampe: Kig, og hent en voksen"
+          },
+          {
+           "n": 6,
+           "title": "Hvor bliver dyrene af, når det er koldt?"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-og-sundhed-boernehaveklassen",
+         "unitTitle": "Kroppen, sanserne og det sunde valg",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Min krop fra top til tå"
+          },
+          {
+           "n": 2,
+           "title": "De fem sanser"
+          },
+          {
+           "n": 3,
+           "title": "Rene hænder og gode vaner"
+          },
+          {
+           "n": 4,
+           "title": "Hvordan smitter en forkølelse?"
+          },
+          {
+           "n": 5,
+           "title": "Tandbørstning morgen og aften"
+          },
+          {
+           "n": 6,
+           "title": "Hvile og fart: kroppen skal have begge dele"
+          },
+          {
+           "n": 7,
+           "title": "Min egen dagbog: søvn og leg i en uge"
+          },
+          {
+           "n": 8,
+           "title": "Bevægelsesbånd: Jeg vælger selv"
+          }
+         ]
+        },
+        {
+         "unit": "lys-og-moerke-boernehaveklassen",
+         "unitTitle": "Lys, skygge og mørke",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dag og nat"
+          },
+          {
+           "n": 2,
+           "title": "Hvad er der på himlen?"
+          },
+          {
+           "n": 3,
+           "title": "Lyset hjælper os med at se"
+          },
+          {
+           "n": 4,
+           "title": "Refleks på: Så bliver jeg set"
+          },
+          {
+           "n": 5,
+           "title": "Skyggeteater med lommelygte"
+          }
+         ]
+        },
+        {
+         "unit": "vejret-og-vinter-boernehaveklassen",
+         "unitTitle": "Vejret og den danske vinter",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvad er det for et vejr?"
+          },
+          {
+           "n": 2,
+           "title": "Koldt, varmt eller meget varmt"
+          },
+          {
+           "n": 3,
+           "title": "Klædt på til det vejr, vi har"
+          },
+          {
+           "n": 4,
+           "title": "Sommertøj og vintertøj"
+          },
+          {
+           "n": 5,
+           "title": "Vindvagten"
+          },
+          {
+           "n": 6,
+           "title": "Hvor meget har det regnet?"
+          },
+          {
+           "n": 7,
+           "title": "Hvor smelter isen først?"
+          }
+         ]
+        },
+        {
+         "unit": "smaa-forskere-boernehaveklassen",
+         "unitTitle": "Små forskere: skubbe, trække og bygge",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Forskerens værktøjskasse"
+          },
+          {
+           "n": 2,
+           "title": "Skub eller træk"
+          },
+          {
+           "n": 3,
+           "title": "Glat eller ru?"
+          },
+          {
+           "n": 4,
+           "title": "Rampen"
+          },
+          {
+           "n": 5,
+           "title": "Hvad kan magneten lide?"
+          },
+          {
+           "n": 6,
+           "title": "Hvilken båd bærer mest?"
+          },
+          {
+           "n": 7,
+           "title": "En regnfrakke til bamsen"
+          }
+         ]
+        },
+        {
+         "unit": "affald-og-genbrug-boernehaveklassen",
+         "unitTitle": "Affald, genbrug og strøm",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvilken spand skal det i?"
+          },
+          {
+           "n": 2,
+           "title": "Pant: flasken skal tilbage"
+          },
+          {
+           "n": 3,
+           "title": "Bamsehospital og værksted"
+          },
+          {
+           "n": 4,
+           "title": "På jagt efter strøm"
+          },
+          {
+           "n": 5,
+           "title": "Skrællen bliver til jord"
+          },
+          {
+           "n": 6,
+           "title": "Noget godt for naturen"
+          }
+         ]
+        },
+        {
+         "unit": "foraar-spirer-og-smaadyr-boernehaveklassen",
+         "unitTitle": "Forår: spirer, smådyr og fugle",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvad skal en plante have?"
+          },
+          {
+           "n": 2,
+           "title": "Min spiredagbog"
+          },
+          {
+           "n": 3,
+           "title": "Højbedet: så, vand og høst"
+          },
+          {
+           "n": 4,
+           "title": "Hvilke fugle er kommet hjem?"
+          },
+          {
+           "n": 5,
+           "title": "Forårsbingo: se, lyt og føl"
+          },
+          {
+           "n": 6,
+           "title": "Smådyr under stenen"
+          },
+          {
+           "n": 7,
+           "title": "Fra larve til sommerfugl"
+          },
+          {
+           "n": 8,
+           "title": "Gode mod dyrene"
+          }
+         ]
+        },
+        {
+         "unit": "strand-og-sommer-boernehaveklassen",
+         "unitTitle": "Sommer: strand, gård og bål",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ved vandet er der altid en voksen"
+          },
+          {
+           "n": 2,
+           "title": "En sten kan fortælle noget"
+          },
+          {
+           "n": 3,
+           "title": "Er det levende?"
+          },
+          {
+           "n": 4,
+           "title": "Solen varmer"
+          },
+          {
+           "n": 5,
+           "title": "Dyrenes unger"
+          },
+          {
+           "n": 6,
+           "title": "Sankt Hans: bag rebet"
+          }
+         ]
+        },
+        {
+         "unit": "vi-er-en-klasse-boernehaveklassen",
+         "unitTitle": "Vi er en klasse",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Her er jeg, og her er du"
+          },
+          {
+           "n": 2,
+           "title": "Vi laver vores egne regler"
+          },
+          {
+           "n": 3,
+           "title": "På opdagelse i skolen"
+          },
+          {
+           "n": 4,
+           "title": "De voksne på vores skole"
+          },
+          {
+           "n": 5,
+           "title": "Skole og SFO"
+          },
+          {
+           "n": 6,
+           "title": "Ord, der er rare at få"
+          },
+          {
+           "n": 7,
+           "title": "Må jeg være med?"
+          },
+          {
+           "n": 8,
+           "title": "Alting har et sted at bo"
+          }
+         ]
+        },
+        {
+         "unit": "trafik-og-hjaelp-boernehaveklassen",
+         "unitTitle": "Sikkert på vej, og hjælp når det gælder",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rød, gul og grøn"
+          },
+          {
+           "n": 2,
+           "title": "Stop ved kantstenen"
+          },
+          {
+           "n": 3,
+           "title": "Min vej til skole"
+          },
+          {
+           "n": 4,
+           "title": "Hjelm, sele og refleks"
+          },
+          {
+           "n": 5,
+           "title": "Et godt sted at lege"
+          },
+          {
+           "n": 6,
+           "title": "Hvor bor jeg?"
+          }
+         ]
+        },
+        {
+         "unit": "boerns-rettigheder-boernehaveklassen",
+         "unitTitle": "Børns rettigheder og et godt fællesskab",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Er det fair?"
+          },
+          {
+           "n": 2,
+           "title": "Må have eller vil have"
+          },
+          {
+           "n": 3,
+           "title": "Alle børn har rettigheder"
+          },
+          {
+           "n": 4,
+           "title": "Forskellige og lige gode"
+          },
+          {
+           "n": 5,
+           "title": "Børnemøde: Vi bestemmer noget sammen"
+          },
+          {
+           "n": 6,
+           "title": "Alle kan være Lucia"
+          },
+          {
+           "n": 7,
+           "title": "Skal jeg hjælpe dig?"
+          }
+         ]
+        },
+        {
+         "unit": "fester-og-store-spoergsmaal-boernehaveklassen",
+         "unitTitle": "Fester og store spørgsmål",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Fester i mange hjem"
+          },
+          {
+           "n": 2,
+           "title": "Et stort spørgsmål"
+          },
+          {
+           "n": 4,
+           "title": "Sange fra hele verden"
+          },
+          {
+           "n": 5,
+           "title": "Dannebrog"
+          },
+          {
+           "n": 6,
+           "title": "Fastelavn i klassen"
+          }
+         ]
+        },
+        {
+         "unit": "foelelser-og-venskab-boernehaveklassen",
+         "unitTitle": "Følelser og venskab",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvordan ser en følelse ud?"
+          },
+          {
+           "n": 2,
+           "title": "Læs et ansigt"
+          },
+          {
+           "n": 3,
+           "title": "Når det koger indeni"
+          },
+          {
+           "n": 4,
+           "title": "To vil have det samme"
+          },
+          {
+           "n": 5,
+           "title": "Et uheld eller med vilje"
+          },
+          {
+           "n": 6,
+           "title": "Jeg bestemmer over min krop"
+          },
+          {
+           "n": 7,
+           "title": "Stop, hjælp, og sig det"
+          }
+         ]
+        },
+        {
+         "unit": "min-familie-foer-og-nu-boernehaveklassen",
+         "unitTitle": "Min familie, før og nu",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvem er hvem i familien?"
+          },
+          {
+           "n": 3,
+           "title": "Sådan plejer vi at gøre"
+          }
+         ]
+        },
+        {
+         "unit": "byen-og-jobs-boernehaveklassen",
+         "unitTitle": "Byen, jobs og butikken",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Set oppefra"
+          },
+          {
+           "n": 4,
+           "title": "Et kort over kvarteret"
+          },
+          {
+           "n": 5,
+           "title": "By og land"
+          },
+          {
+           "n": 6,
+           "title": "På land, på vand og i luften"
+          },
+          {
+           "n": 7,
+           "title": "Vi åbner en bagerbutik"
+          }
+         ]
+        },
+        {
+         "unit": "snart-i-1-klasse-boernehaveklassen",
+         "unitTitle": "Snart i 1. klasse",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Det kan jeg nu"
+          },
+          {
+           "n": 2,
+           "title": "En gang til på en ny måde"
+          },
+          {
+           "n": 3,
+           "title": "Snart går jeg i 1. klasse"
+          },
+          {
+           "n": 4,
+           "title": "Tak for i år"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "faelles-maal-dansk",
    "slug": "faelles-maal-dansk-1-3-klasse",
    "status": "live",
@@ -26,7 +1645,7 @@
     "taught": 13,
     "near": 0,
     "open": 0,
-    "lessons": 348,
+    "lessons": 350,
     "parts": 2,
     "partsTaught": 2
    },
@@ -1885,6 +3504,28 @@
            "title": "Tale og skrift: hvad er forskellen?"
           }
          ]
+        },
+        {
+         "unit": "bibelen-i-3-klasse",
+         "unitTitle": "Bibelen: tilgivelse, bøn og håb",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Den fortabte søn"
+          }
+         ]
+        },
+        {
+         "unit": "filosofi-og-etik-3-klasse",
+         "unitTitle": "Store spørgsmål, dilemmaer og tro",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dilemma: Hvad ville du have gjort?"
+          }
+         ]
         }
        ]
       }
@@ -3388,6 +5029,2901 @@
           {
            "n": 6,
            "title": "Jeg måler mig selv: højde, fod og hånd"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faelles-maal-natur-teknologi",
+   "slug": "faelles-maal-natur-teknologi-1-3-klasse",
+   "status": "live",
+   "mode": "parts",
+   "fewGoals": true,
+   "registry": "da",
+   "framework": "faelles-maal-natur-teknologi",
+   "frameworkShort": "Fælles Mål",
+   "frameworkTitle": "Bekendtgørelse om formål, kompetencemål og opmærksomhedspunkter for folkeskolens fag og emner (Fælles Mål), Bilag 12: Natur/teknologi",
+   "publisher": "Børne- og Undervisningsministeriet (Styrelsen for Undervisning og Kvalitet)",
+   "year": "2024",
+   "officialDocument": "https://www.retsinformation.dk/eli/lta/2024/1715",
+   "grade": "1-2,3-4",
+   "gradeLabel": "1.–3. klasse",
+   "subject": "science",
+   "title": "Fælles Mål i natur/teknologi for 1.–3. klasse med vores lektioner",
+   "metaTitle": "Fælles Mål i natur/teknologi, 1.–3. klasse: lektioner",
+   "metaDescription": "Fælles Mål i natur/teknologi efter 2. og 4. klasse: undersøgelse, modellering, perspektivering og kommunikation med lektioner og arbejdsark til hvert mål.",
+   "counts": {
+    "objectives": 8,
+    "taught": 8,
+    "near": 0,
+    "open": 0,
+    "lessons": 188,
+    "parts": 2,
+    "partsTaught": 2
+   },
+   "groups": [
+    {
+     "title": "Natur/teknologi",
+     "items": [
+      {
+       "code": "",
+       "title": "Natur/teknologi, efter 2. klassetrin",
+       "key": "part-nt-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "klokken-og-kalenderen-1-klasse",
+         "unitTitle": "Klokken og kalenderen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "I går, i dag og i morgen"
+          },
+          {
+           "n": 2,
+           "title": "Årets tolv måneder"
+          },
+          {
+           "n": 3,
+           "title": "Måneder og årstider"
+          }
+         ]
+        },
+        {
+         "unit": "veje-moenstre-og-chance-1-klasse",
+         "unitTitle": "Veje, mønstre og chance",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skattekortet: følg og beskriv vejen"
+          }
+         ]
+        },
+        {
+         "unit": "efteraar-i-naturen-1-klasse",
+         "unitTitle": "Efterår: træer, blade og svampe",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Jeg undrer mig, jeg prøver, jeg fortæller"
+          },
+          {
+           "n": 2,
+           "title": "Vores plet i naturen: samme sted fire gange"
+          },
+          {
+           "n": 3,
+           "title": "Trækfugle og standfugle"
+          },
+          {
+           "n": 4,
+           "title": "Svampe: Vi kigger, men smager ikke"
+          },
+          {
+           "n": 5,
+           "title": "Løvtræ og nåletræ: rod, stamme og krone"
+          },
+          {
+           "n": 6,
+           "title": "Hvilket træ er det? Blade, frø og kogler"
+          },
+          {
+           "n": 7,
+           "title": "Årstidshjulet: forår, sommer, efterår og vinter"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-og-sanserne-1-klasse",
+         "unitTitle": "Kroppen og sanserne",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kroppens dele: Skriv ordene"
+          },
+          {
+           "n": 2,
+           "title": "Hals, albue og knæ: Her kan jeg bøje mig"
+          },
+          {
+           "n": 3,
+           "title": "De fem sanser"
+          },
+          {
+           "n": 4,
+           "title": "Hvilken sans bruger du?"
+          },
+          {
+           "n": 5,
+           "title": "Sødt, salt, surt eller bittert? Smagsprøver"
+          }
+         ]
+        },
+        {
+         "unit": "vejret-og-himlen-1-klasse",
+         "unitTitle": "Vejret, dagen og himlen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vejrord og ugens vejrudsigt"
+          },
+          {
+           "n": 2,
+           "title": "Vejret gennem året i Danmark"
+          },
+          {
+           "n": 3,
+           "title": "Vi måler: i klassen og i skolegården"
+          },
+          {
+           "n": 4,
+           "title": "Hvor lang er dagen?"
+          },
+          {
+           "n": 5,
+           "title": "Solen, Jorden og Månen"
+          },
+          {
+           "n": 6,
+           "title": "Himlen om dagen og om natten"
+          }
+         ]
+        },
+        {
+         "unit": "dyr-om-vinteren-1-klasse",
+         "unitTitle": "Dyr om vinteren",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dyrene om vinteren: Hvem sover, og hvem er vågen?"
+          },
+          {
+           "n": 2,
+           "title": "Fuglene på foderbrættet"
+          },
+          {
+           "n": 3,
+           "title": "Spor i mudder og sne: Hvem har gået her?"
+          },
+          {
+           "n": 4,
+           "title": "En våd vinterdag: tøj i flere lag"
+          }
+         ]
+        },
+        {
+         "unit": "sundhed-og-madpakken-1-klasse",
+         "unitTitle": "Sunde vaner og madpakken",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rene tænder og rene hænder"
+          },
+          {
+           "n": 2,
+           "title": "Min uge med gode vaner"
+          },
+          {
+           "n": 3,
+           "title": "Dagens rytme: røre sig, tænke, spise og hvile"
+          },
+          {
+           "n": 4,
+           "title": "Madgrupper: Hvad hører sammen?"
+          },
+          {
+           "n": 6,
+           "title": "Tallerkenen: mest af det grønne og det grove"
+          }
+         ]
+        },
+        {
+         "unit": "lys-og-lyd-1-klasse",
+         "unitTitle": "Lys, skygge og lyd",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kighullet: Kan man se i mørke?"
+          },
+          {
+           "n": 2,
+           "title": "Går lyset igennem?"
+          },
+          {
+           "n": 3,
+           "title": "Sådan bliver en skygge til"
+          },
+          {
+           "n": 4,
+           "title": "Lydstationer: Mærk, at det dirrer"
+          },
+          {
+           "n": 5,
+           "title": "Bægertelefonen"
+          }
+         ]
+        },
+        {
+         "unit": "foraar-og-livscyklus-1-klasse",
+         "unitTitle": "Forår: blomster og livscyklus",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Forårstegn: vintergæk, erantis og anemone"
+          },
+          {
+           "n": 2,
+           "title": "Plantens dele: rod, stængel, blad og blomst"
+          },
+          {
+           "n": 3,
+           "title": "Så og plante: Hvad gør vi først?"
+          },
+          {
+           "n": 4,
+           "title": "Min første iagttagelsestegning: et smådyr"
+          },
+          {
+           "n": 5,
+           "title": "Fra frø til plante"
+          },
+          {
+           "n": 6,
+           "title": "Fra æg til kylling og sommerfugl"
+          },
+          {
+           "n": 7,
+           "title": "Ungen ligner den voksne, men ikke helt"
+          }
+         ]
+        },
+        {
+         "unit": "materialer-og-opfindelser-1-klasse",
+         "unitTitle": "Ting, materialer og opfindelser",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sortér efter egenskab: blød, hård, glat eller ru"
+          },
+          {
+           "n": 2,
+           "title": "Affaldssortering: Hvad er det lavet af?"
+          },
+          {
+           "n": 3,
+           "title": "Pant: Dåsens og flaskens rejse"
+          },
+          {
+           "n": 4,
+           "title": "Hvordan åbner den? Hængsel, lås og lynlås"
+          },
+          {
+           "n": 5,
+           "title": "Flyder eller synker? Gæt, og afprøv"
+          },
+          {
+           "n": 6,
+           "title": "Tung eller let: Synker alt det tunge?"
+          },
+          {
+           "n": 7,
+           "title": "Vi bygger en tømmerflåde"
+          },
+          {
+           "n": 8,
+           "title": "Min opfindelse"
+          }
+         ]
+        },
+        {
+         "unit": "dyr-i-danmark-1-klasse",
+         "unitTitle": "Dyr på gården og i naturen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pattedyr, fugle og krybdyr"
+          },
+          {
+           "n": 2,
+           "title": "Hvor bor dyrene, og hvad spiser de?"
+          },
+          {
+           "n": 3,
+           "title": "Skov, eng, sø og hav"
+          },
+          {
+           "n": 4,
+           "title": "Hane, høne og kylling: gårdens familier"
+          },
+          {
+           "n": 5,
+           "title": "Hvad får vi fra dyrene?"
+          },
+          {
+           "n": 6,
+           "title": "Vi passer et kæledyr"
+          },
+          {
+           "n": 7,
+           "title": "Hvad viser hunden og katten?"
+          }
+         ]
+        },
+        {
+         "unit": "trafik-og-sikkerhed-1-klasse",
+         "unitTitle": "Sikkert til skole",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Min skolevej: et kort"
+          }
+         ]
+        },
+        {
+         "unit": "stedet-hvor-vi-bor-1-klasse",
+         "unitTitle": "Stedet, hvor vi bor, og Danmark",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "På opdagelse i lokalområdet"
+          },
+          {
+           "n": 2,
+           "title": "Kort og signaturforklaring"
+          },
+          {
+           "n": 3,
+           "title": "Steder i vores by"
+          },
+          {
+           "n": 5,
+           "title": "Vi passer på vores sted"
+          }
+         ]
+        },
+        {
+         "unit": "fagtekster-og-opskrifter-2-klasse",
+         "unitTitle": "Fagtekster og opskrifter",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Faktakort om et dyr"
+          },
+          {
+           "n": 3,
+           "title": "Fra faktakort til egne sætninger"
+          }
+         ]
+        },
+        {
+         "unit": "kort-veje-og-koordinater-2-klasse",
+         "unitTitle": "Kort, veje og koordinater",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Find fejlen i ruten"
+          }
+         ]
+        },
+        {
+         "unit": "skovens-dyr-og-planter-2-klasse",
+         "unitTitle": "Skoven: dyr, spor og fødekæder",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Artsjagt i skoven: Hvem finder vi?"
+          },
+          {
+           "n": 2,
+           "title": "Hvem har været her? Gnavede kogler og andre spor"
+          },
+          {
+           "n": 3,
+           "title": "Hvem spiser hvem? Fødekæder i skoven"
+          },
+          {
+           "n": 4,
+           "title": "Tilpasset til sit levested"
+          },
+          {
+           "n": 5,
+           "title": "Frø på rejse"
+          },
+          {
+           "n": 6,
+           "title": "Hvad rådner? Vi graver ned og graver op"
+          }
+         ]
+        },
+        {
+         "unit": "fra-mark-til-bord-2-klasse",
+         "unitTitle": "Fra mark til bord",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvilken del af planten spiser vi?"
+          },
+          {
+           "n": 2,
+           "title": "Hvad er i sæson? Danske råvarer året rundt"
+          },
+          {
+           "n": 3,
+           "title": "Fra ko til mælk, smør og ost"
+          },
+          {
+           "n": 4,
+           "title": "Vi laver grøntsagssuppe"
+          },
+          {
+           "n": 5,
+           "title": "Hvad giver maden os?"
+          },
+          {
+           "n": 6,
+           "title": "Mindre affald i spisepausen"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-indeni-2-klasse",
+         "unitTitle": "Kroppen: hjerte, tænder og sanser",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hjerne, hjerte, lunger og mave: Hvor sidder de?"
+          },
+          {
+           "n": 2,
+           "title": "Mælketænder og blivende tænder"
+          },
+          {
+           "n": 3,
+           "title": "Inde i en tand: emalje og nerve"
+          },
+          {
+           "n": 4,
+           "title": "Øje, øre, knurhår og følehorn: dyrenes sanser"
+          },
+          {
+           "n": 5,
+           "title": "Pas på dine sanser"
+          },
+          {
+           "n": 6,
+           "title": "Jeg måler mig selv: højde, fod og hånd"
+          }
+         ]
+        },
+        {
+         "unit": "dag-nat-og-maane-2-klasse",
+         "unitTitle": "Dag, nat, måne og vejrvarsler",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvorfor er der dag og nat?"
+          },
+          {
+           "n": 2,
+           "title": "Min månedagbog: Hvordan ser den ud i aften?"
+          },
+          {
+           "n": 3,
+           "title": "Månens faser: nymåne, halvmåne og fuldmåne"
+          },
+          {
+           "n": 4,
+           "title": "Vejrvarsler: Passer det?"
+          }
+         ]
+        },
+        {
+         "unit": "syg-og-rask-2-klasse",
+         "unitTitle": "Syg og rask: det, der hjælper",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Forkølet, ondt i maven eller skoldkopper?"
+          },
+          {
+           "n": 2,
+           "title": "Smitte og vacciner"
+          },
+          {
+           "n": 4,
+           "title": "Derfor sover vi: min søvn i en uge"
+          }
+         ]
+        },
+        {
+         "unit": "vand-is-og-luft-2-klasse",
+         "unitTitle": "Vand, is og luft",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vi læser termometeret"
+          },
+          {
+           "n": 2,
+           "title": "Hvor smelter isterningen hurtigst?"
+          },
+          {
+           "n": 3,
+           "title": "Smelte og fryse igen"
+          },
+          {
+           "n": 4,
+           "title": "Hvad opløses i vand?"
+          },
+          {
+           "n": 5,
+           "title": "Hvor bliver vandet af?"
+          },
+          {
+           "n": 6,
+           "title": "Vi renser snavset vand"
+          },
+          {
+           "n": 7,
+           "title": "Luft er ikke ingenting"
+          },
+          {
+           "n": 8,
+           "title": "Vindfløj: Hvor kommer vinden fra?"
+          }
+         ]
+        },
+        {
+         "unit": "vi-bygger-og-opfinder-2-klasse",
+         "unitTitle": "Vi bygger, tester og sparer på strømmen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvilket stof holder dig tør?"
+          },
+          {
+           "n": 2,
+           "title": "Tårnet, der bliver stående"
+          },
+          {
+           "n": 3,
+           "title": "Enkle maskiner: vægtstang, hjul og skråplan"
+          },
+          {
+           "n": 4,
+           "title": "Vi bygger en bil, der kan rulle"
+          },
+          {
+           "n": 5,
+           "title": "Skil ad, og byg noget nyt"
+          },
+          {
+           "n": 6,
+           "title": "Vindmøllen: Vinden arbejder"
+          },
+          {
+           "n": 7,
+           "title": "Batteri eller stikkontakt?"
+          },
+          {
+           "n": 8,
+           "title": "Spar på strøm og vand"
+          }
+         ]
+        },
+        {
+         "unit": "danmark-og-verden-paa-kort-2-klasse",
+         "unitTitle": "Danmark, Norden og verden på kort",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nord, syd, øst og vest"
+          },
+          {
+           "n": 2,
+           "title": "En rute på kortet"
+          },
+          {
+           "n": 3,
+           "title": "Danmarks landsdele, byer og broer"
+          },
+          {
+           "n": 4,
+           "title": "Danmark og Norden"
+          },
+          {
+           "n": 5,
+           "title": "Verdensdelene: skriv navnene på kortet"
+          },
+          {
+           "n": 6,
+           "title": "Natur eller menneskers værk? Vi læser et landskab"
+          }
+         ]
+        },
+        {
+         "unit": "foraar-i-eng-og-have-2-klasse",
+         "unitTitle": "Forår i eng og have",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Karseforsøget: Har planter brug for lys og vand?"
+          },
+          {
+           "n": 2,
+           "title": "Humlebien og blomsten: bestøvning"
+          },
+          {
+           "n": 3,
+           "title": "Planter på engen og i vejkanten"
+          },
+          {
+           "n": 4,
+           "title": "Smådyr i græsset: net og lup"
+          },
+          {
+           "n": 5,
+           "title": "Vådt eller tørt? Bænkebideren vælger"
+          },
+          {
+           "n": 6,
+           "title": "Forvandling: fra larve til sommerfugl, fra haletudse til frø"
+          },
+          {
+           "n": 7,
+           "title": "Hvor mange arter finder vi ved skolen?"
+          }
+         ]
+        },
+        {
+         "unit": "ved-stranden-2-klasse",
+         "unitTitle": "Ved stranden og i marsken",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Livet på stranden"
+          },
+          {
+           "n": 2,
+           "title": "Vi bygger et dige: Hold havet ude"
+          },
+          {
+           "n": 4,
+           "title": "Brug mindre, brug igen, sortér"
+          },
+          {
+           "n": 5,
+           "title": "Hvilken ting passer ikke i bunken?"
+          }
+         ]
+        },
+        {
+         "unit": "trafik-brand-og-foerstehjaelp-2-klasse",
+         "unitTitle": "Trafik, brand og førstehjælp",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tavler: Pas på, du må ikke, du skal"
+          }
+         ]
+        },
+        {
+         "unit": "penge-reklame-og-job-2-klasse",
+         "unitTitle": "Penge, reklamer og job",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Byttedag og loppemarked i klassen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Natur/teknologi, efter 4. klassetrin",
+       "key": "part-nt-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "vi-undersoeger-3-klasse",
+         "unitTitle": "Vi undersøger: forventning, forsøg og svar",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Flyder eller synker? Min forsøgsrapport"
+          },
+          {
+           "n": 2,
+           "title": "Et retfærdigt forsøg: Hvor langt ruller bilen?"
+          },
+          {
+           "n": 3,
+           "title": "Is, vand og vanddamp"
+          },
+          {
+           "n": 4,
+           "title": "Natron og eddike: Hvad sker der i glasset?"
+          },
+          {
+           "n": 5,
+           "title": "Skil blandingen ad: clips, sand og salt"
+          }
+         ]
+        },
+        {
+         "unit": "soeen-og-skoven-3-klasse",
+         "unitTitle": "Feltarbejde ved søen og i skoven",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Feltark: Smådyr i vandhullet"
+          },
+          {
+           "n": 2,
+           "title": "Livet i søen og vandhullet"
+          },
+          {
+           "n": 3,
+           "title": "Et dyrs identitetskort"
+          },
+          {
+           "n": 4,
+           "title": "Jorden lever: Hvem bor under bladene?"
+          },
+          {
+           "n": 5,
+           "title": "Fødenettet i skoven"
+          },
+          {
+           "n": 6,
+           "title": "Camouflage: Gem dig, og overlev"
+          },
+          {
+           "n": 7,
+           "title": "Træk, hi og vinterdvale"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-i-arbejde-3-klasse",
+         "unitTitle": "Kroppen i arbejde: knogler, puls og lunger",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skelettet og musklerne"
+          },
+          {
+           "n": 2,
+           "title": "En arm af pap: Sådan trækker musklerne"
+          },
+          {
+           "n": 3,
+           "title": "Hjertet og pulsen"
+          },
+          {
+           "n": 4,
+           "title": "Lungerne: Sådan trækker vi vejret"
+          },
+          {
+           "n": 5,
+           "title": "Madens vej: fra mund til mave og videre"
+          },
+          {
+           "n": 6,
+           "title": "Kroppens eget forsvar"
+          },
+          {
+           "n": 7,
+           "title": "Søvn, skærm og bevægelse"
+          }
+         ]
+        },
+        {
+         "unit": "jorden-og-solsystemet-3-klasse",
+         "unitTitle": "Jorden og solsystemet",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Planeternes rækkefølge fra Solen"
+          },
+          {
+           "n": 2,
+           "title": "Kæmpeplaneter og stenplaneter"
+          },
+          {
+           "n": 3,
+           "title": "En model af Solen, Jorden og Månen"
+          },
+          {
+           "n": 4,
+           "title": "Hvorfor skifter årstiderne?"
+          },
+          {
+           "n": 5,
+           "title": "Mennesker i rummet: en tidslinje"
+          }
+         ]
+        },
+        {
+         "unit": "vandets-kredsloeb-og-vejret-3-klasse",
+         "unitTitle": "Vandets kredsløb og vejret",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vandets kredsløb: sæt navnene på tegningen"
+          },
+          {
+           "n": 2,
+           "title": "Fra grundvand til vandhane"
+          },
+          {
+           "n": 3,
+           "title": "Hvad må ikke skylles ud?"
+          },
+          {
+           "n": 4,
+           "title": "Vejrdata i tabel og diagram"
+          },
+          {
+           "n": 5,
+           "title": "Vejrudsigten: Hvem har brug for den?"
+          },
+          {
+           "n": 6,
+           "title": "Vejr eller klima? Hvad har ændret sig?"
+          }
+         ]
+        },
+        {
+         "unit": "stroem-vind-og-energi-3-klasse",
+         "unitTitle": "Strøm, magneter og energi",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Det elektriske kredsløb"
+          },
+          {
+           "n": 3,
+           "title": "Vind, sol, biogas, olie og gas"
+          },
+          {
+           "n": 4,
+           "title": "Energikæder: fra vinden til lampen"
+          },
+          {
+           "n": 5,
+           "title": "Cykelklokke og lygte: Sådan virker de"
+          },
+          {
+           "n": 6,
+           "title": "Magneter: nordpol og sydpol"
+          },
+          {
+           "n": 7,
+           "title": "Styret af et program"
+          }
+         ]
+        },
+        {
+         "unit": "fra-ide-til-produkt-3-klasse",
+         "unitTitle": "Fra idé til produkt",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Papir bliver stærkt: Fold det, og rul det"
+          },
+          {
+           "n": 2,
+           "title": "Vi laver et foderhus efter krav"
+          },
+          {
+           "n": 3,
+           "title": "Ind, behandling, ud: flaskeautomaten"
+          },
+          {
+           "n": 4,
+           "title": "En T-shirt: Hvad koster den naturen?"
+          },
+          {
+           "n": 5,
+           "title": "Vi vejer madspildet"
+          }
+         ]
+        },
+        {
+         "unit": "danmark-paa-kortet-3-klasse",
+         "unitTitle": "Danmark på kortet: landskaber og byer",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Målestok: fra model til kort"
+          },
+          {
+           "n": 2,
+           "title": "Kompas og sol"
+          },
+          {
+           "n": 3,
+           "title": "Klit, hede, fjord og klippe: Danmarks landskaber"
+          },
+          {
+           "n": 4,
+           "title": "Hvor bor folk i Danmark, og hvorfor?"
+          },
+          {
+           "n": 5,
+           "title": "Regioner, kommuner og vores egen kommune"
+          },
+          {
+           "n": 6,
+           "title": "Verdensdele og verdenshave"
+          }
+         ]
+        },
+        {
+         "unit": "blomster-og-korn-3-klasse",
+         "unitTitle": "Blomster, kartofler og korn",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Bønnen vokser: måling uge for uge"
+          },
+          {
+           "n": 2,
+           "title": "Kartoffelplanten: Fra knold til knold"
+          },
+          {
+           "n": 3,
+           "title": "Blomstens dele"
+          },
+          {
+           "n": 4,
+           "title": "Vi bestemmer planter med en nøgle"
+          },
+          {
+           "n": 5,
+           "title": "Sommerfuglens og frøens livscyklus"
+          },
+          {
+           "n": 6,
+           "title": "Fra korn til rugbrød"
+          }
+         ]
+        },
+        {
+         "unit": "havet-og-vadehavet-3-klasse",
+         "unitTitle": "Havet, Vadehavet og de vilde dyr",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vadehavet: ebbe og flod"
+          },
+          {
+           "n": 2,
+           "title": "Livet i havet omkring Danmark"
+          },
+          {
+           "n": 3,
+           "title": "Forsteninger: spor fra længe siden"
+          },
+          {
+           "n": 4,
+           "title": "Arter, der kom tilbage: bæver og havørn"
+          },
+          {
+           "n": 5,
+           "title": "Ulven og hunden"
+          },
+          {
+           "n": 6,
+           "title": "God dyrevelfærd: høne, ko, gris og hund"
+          }
+         ]
+        },
+        {
+         "unit": "boerns-liv-foer-3-klasse",
+         "unitTitle": "Børns liv for hundrede år siden",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Opfindelser, der ændrede hverdagen"
+          }
+         ]
+        },
+        {
+         "unit": "job-penge-og-fremtid-3-klasse",
+         "unitTitle": "Job, penge og drømme om fremtiden",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Køb med omtanke"
+          }
+         ]
+        },
+        {
+         "unit": "grundloven-og-folkestyret-3-klasse",
+         "unitTitle": "Grundloven og folkestyret",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Folketinget, regeringen og kongen"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faelles-maal-kristendom-historie",
+   "slug": "faelles-maal-kristendomskundskab-historie-1-3-klasse",
+   "status": "live",
+   "mode": "parts",
+   "fewGoals": true,
+   "registry": "da",
+   "framework": "faelles-maal-kristendomskundskab",
+   "frameworkShort": "Fælles Mål",
+   "frameworkTitle": "Bekendtgørelse om formål, kompetencemål og opmærksomhedspunkter for folkeskolens fag og emner (Fælles Mål), Bilag 3: Kristendomskundskab",
+   "publisher": "Børne- og Undervisningsministeriet (Styrelsen for Undervisning og Kvalitet)",
+   "year": "2024",
+   "officialDocument": "https://www.retsinformation.dk/eli/lta/2024/1715",
+   "grade": "1-3,3-4",
+   "gradeLabel": "1.–3. klasse",
+   "subject": "social",
+   "title": "Fælles Mål i kristendomskundskab og historie med vores lektioner",
+   "metaTitle": "Fælles Mål: kristendomskundskab og historie, 1.–3. klasse",
+   "metaDescription": "Fælles Mål i kristendomskundskab efter 3. klasse og historie efter 4. klasse på én side: se, hvilke lektioner og arbejdsark der hører til hvert af målene.",
+   "counts": {
+    "objectives": 6,
+    "taught": 6,
+    "near": 0,
+    "open": 0,
+    "lessons": 94,
+    "parts": 2,
+    "partsTaught": 2
+   },
+   "groups": [
+    {
+     "title": "Kristendomskundskab og historie",
+     "items": [
+      {
+       "code": "",
+       "title": "Historie, efter 4. klassetrin",
+       "key": "part-his-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "jorden-og-solsystemet-3-klasse",
+         "unitTitle": "Jorden og solsystemet",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Mennesker i rummet: en tidslinje"
+          }
+         ]
+        },
+        {
+         "unit": "danmark-paa-kortet-3-klasse",
+         "unitTitle": "Danmark på kortet: landskaber og byer",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Regioner, kommuner og vores egen kommune"
+          }
+         ]
+        },
+        {
+         "unit": "blomster-og-korn-3-klasse",
+         "unitTitle": "Blomster, kartofler og korn",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Fra korn til rugbrød"
+          }
+         ]
+        },
+        {
+         "unit": "havet-og-vadehavet-3-klasse",
+         "unitTitle": "Havet, Vadehavet og de vilde dyr",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Forsteninger: spor fra længe siden"
+          }
+         ]
+        },
+        {
+         "unit": "spor-fra-fortiden-3-klasse",
+         "unitTitle": "Spor fra fortiden: Hvordan ved vi det?",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Levn eller beretning? Spor fra fortiden"
+          },
+          {
+           "n": 2,
+           "title": "Museum og arkiv"
+          },
+          {
+           "n": 3,
+           "title": "År, årti og århundrede"
+          },
+          {
+           "n": 4,
+           "title": "Tidslinjen: før og efter Kristi fødsel"
+          },
+          {
+           "n": 5,
+           "title": "Vores bys historie på tidslinjen"
+          }
+         ]
+        },
+        {
+         "unit": "stenalder-og-bronzealder-3-klasse",
+         "unitTitle": "Stenalder og bronzealder",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Efter istiden: de første mennesker"
+          },
+          {
+           "n": 2,
+           "title": "En dag i jægerstenalderen"
+          },
+          {
+           "n": 3,
+           "title": "Ertebølle: Hvad fortæller en køkkenmødding?"
+          },
+          {
+           "n": 4,
+           "title": "De første bønder"
+          },
+          {
+           "n": 5,
+           "title": "Dysser og jættestuer: store sten, der husker"
+          },
+          {
+           "n": 6,
+           "title": "Solvognen og Egtvedpigen: fund fra bronzealderen"
+          },
+          {
+           "n": 7,
+           "title": "Helleristninger: Vi læser billeder i sten"
+          }
+         ]
+        },
+        {
+         "unit": "vikingetiden-3-klasse",
+         "unitTitle": "Vikingetiden og Jellingstenene",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ribe: En dag på markedet i vikingetiden"
+          },
+          {
+           "n": 2,
+           "title": "Runer: Skriv dit navn med 16 tegn"
+          },
+          {
+           "n": 3,
+           "title": "Vikingerne: rejser, fund og fortællinger"
+          },
+          {
+           "n": 4,
+           "title": "De nordiske guder: Odin, Thor og Freja"
+          },
+          {
+           "n": 5,
+           "title": "Jellingstenene: Danmarks navn på en sten"
+          }
+         ]
+        },
+        {
+         "unit": "kristendommens-historie-i-danmark-3-klasse",
+         "unitTitle": "Da Danmark blev kristent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ansgar og Harald Blåtand: ny tro i Danmark"
+          },
+          {
+           "n": 2,
+           "title": "Reformationen: Luther, kirken og det danske sprog"
+          }
+         ]
+        },
+        {
+         "unit": "boerns-liv-foer-3-klasse",
+         "unitTitle": "Børns liv for hundrede år siden",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Livet for hundrede år siden"
+          },
+          {
+           "n": 2,
+           "title": "Skoleloven 1814: Alle børn skal undervises"
+          },
+          {
+           "n": 3,
+           "title": "Børn i fabrikken: loven af 1873"
+          },
+          {
+           "n": 4,
+           "title": "Vaskedag: fra vaskebræt til vaskemaskine"
+          },
+          {
+           "n": 5,
+           "title": "Opfindelser, der ændrede hverdagen"
+          },
+          {
+           "n": 6,
+           "title": "Da danskerne rejste til Amerika"
+          }
+         ]
+        },
+        {
+         "unit": "filosofi-og-etik-3-klasse",
+         "unitTitle": "Store spørgsmål, dilemmaer og tro",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Børn har rettigheder: Hvad betyder det i praksis?"
+          }
+         ]
+        },
+        {
+         "unit": "besaettelsen-og-minder-3-klasse",
+         "unitTitle": "Besættelsen, og hvordan vi husker",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Billeder fortæller: før og nu fra samme sted"
+          },
+          {
+           "n": 3,
+           "title": "Besat og befriet: Danmark 1940-1945"
+          },
+          {
+           "n": 4,
+           "title": "Hvad husker stedet? Mindesten og gadenavne"
+          },
+          {
+           "n": 5,
+           "title": "Lys i vinduerne: Hvordan bruger vi historien?"
+          }
+         ]
+        },
+        {
+         "unit": "job-penge-og-fremtid-3-klasse",
+         "unitTitle": "Job, penge og drømme om fremtiden",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Håndværk og fabrik: Sådan bliver tøj til"
+          }
+         ]
+        },
+        {
+         "unit": "grundloven-og-folkestyret-3-klasse",
+         "unitTitle": "Grundloven og folkestyret",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Grundloven 1849: Hvem måtte være med?"
+          },
+          {
+           "n": 2,
+           "title": "Folketinget, regeringen og kongen"
+          },
+          {
+           "n": 3,
+           "title": "Byrådet og borgmesteren"
+          },
+          {
+           "n": 4,
+           "title": "Vi stemmer og tæller op"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Kristendomskundskab, efter 3. klassetrin",
+       "key": "part-kri-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "dyr-i-danmark-1-klasse",
+         "unitTitle": "Dyr på gården og i naturen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Vi passer et kæledyr"
+          }
+         ]
+        },
+        {
+         "unit": "klassen-og-klassemoedet-1-klasse",
+         "unitTitle": "Vores klasse: regler, venner og klassemøde",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Regler på forskellige steder"
+          },
+          {
+           "n": 2,
+           "title": "At få venner og blive gode venner igen"
+          },
+          {
+           "n": 5,
+           "title": "Klassemøde: forslag og afstemning"
+          }
+         ]
+        },
+        {
+         "unit": "morten-advent-og-jul-1-klasse",
+         "unitTitle": "Mortensaften, advent og jul",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Årets højtider på årshjulet"
+          },
+          {
+           "n": 3,
+           "title": "Advent, Lucia og jul"
+          },
+          {
+           "n": 4,
+           "title": "Juleevangeliet: Bibelen fortæller"
+          }
+         ]
+        },
+        {
+         "unit": "filosofi-og-ret-og-forkert-1-klasse",
+         "unitTitle": "Vi undrer os: venner, ret og forkert",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Samtalekredsen: Hvad er en ven?"
+          },
+          {
+           "n": 2,
+           "title": "Hvad er rigtigt at gøre?"
+          },
+          {
+           "n": 3,
+           "title": "Ærlig, hjælpsom og retfærdig"
+          },
+          {
+           "n": 4,
+           "title": "Hvordan begyndte verden? Mange svar"
+          }
+         ]
+        },
+        {
+         "unit": "paaske-og-kirken-1-klasse",
+         "unitTitle": "Påske og kirken i vores by",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Påske: Bibelen fortæller, og sådan gør vi"
+          },
+          {
+           "n": 2,
+           "title": "Kirke, moské og synagoge: Hvor mødes man?"
+          },
+          {
+           "n": 3,
+           "title": "Vi besøger kirken og kirkegården"
+          },
+          {
+           "n": 4,
+           "title": "Når et barn får et navn: dåb og navnefest"
+          },
+          {
+           "n": 5,
+           "title": "To familier fejrer: eid og jul"
+          }
+         ]
+        },
+        {
+         "unit": "bibelfortaellinger-1-klasse",
+         "unitTitle": "Bibelen fortæller: fire historier",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skabelsen: Bibelen fortæller om syv dage"
+          },
+          {
+           "n": 2,
+           "title": "Noas ark"
+          },
+          {
+           "n": 3,
+           "title": "David og Goliat"
+          },
+          {
+           "n": 4,
+           "title": "Det mistede får"
+          }
+         ]
+        },
+        {
+         "unit": "stedet-hvor-vi-bor-1-klasse",
+         "unitTitle": "Stedet, hvor vi bor, og Danmark",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Vi passer på vores sted"
+          }
+         ]
+        },
+        {
+         "unit": "ved-stranden-2-klasse",
+         "unitTitle": "Ved stranden og i marsken",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Brug mindre, brug igen, sortér"
+          }
+         ]
+        },
+        {
+         "unit": "vi-bestemmer-sammen-2-klasse",
+         "unitTitle": "Vi bestemmer sammen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Min mening, din mening: klassens aftale"
+          },
+          {
+           "n": 2,
+           "title": "Flertallet bestemmer. Og de andre?"
+          },
+          {
+           "n": 6,
+           "title": "Sladre eller sige det til en voksen?"
+          }
+         ]
+        },
+        {
+         "unit": "lys-i-moerket-2-klasse",
+         "unitTitle": "Lys i mørket: allehelgen og jul",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Når nogen er død: sorg og minder"
+          },
+          {
+           "n": 2,
+           "title": "Lys i mørket: fester om vinteren"
+          },
+          {
+           "n": 3,
+           "title": "»Dejlig er den himmel blå«: de vise mænd og stjernen"
+          },
+          {
+           "n": 4,
+           "title": "Krybbespillet: Vi spiller juleevangeliet"
+          }
+         ]
+        },
+        {
+         "unit": "det-gamle-testamente-2-klasse",
+         "unitTitle": "Fortællinger fra Det Gamle Testamente",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Abraham: én fortælling, tre religioner"
+          },
+          {
+           "n": 2,
+           "title": "Josef og hans brødre"
+          },
+          {
+           "n": 3,
+           "title": "Moses: fra sivkurven til friheden"
+          },
+          {
+           "n": 4,
+           "title": "Jonas og hvalen"
+          },
+          {
+           "n": 5,
+           "title": "Hvem hører til hvilken fortælling?"
+          }
+         ]
+        },
+        {
+         "unit": "venner-krop-og-net-2-klasse",
+         "unitTitle": "Venner, krop og nettet",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "En god ven, og hvordan vi bliver venner igen"
+          }
+         ]
+        },
+        {
+         "unit": "jesus-fortaeller-2-klasse",
+         "unitTitle": "Jesus fortæller om at hjælpe",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Den barmhjertige samaritaner"
+          },
+          {
+           "n": 2,
+           "title": "Zakæus i træet"
+          },
+          {
+           "n": 3,
+           "title": "Den gyldne regel"
+          },
+          {
+           "n": 4,
+           "title": "Et løfte og tillid"
+          }
+         ]
+        },
+        {
+         "unit": "livets-fester-og-kirken-2-klasse",
+         "unitTitle": "Livets fester og kirkens rum",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dåb, konfirmation, bryllup og begravelse"
+          },
+          {
+           "n": 2,
+           "title": "Pinse: ild, vind og mange sprog"
+          },
+          {
+           "n": 3,
+           "title": "Den gamle kirke fortæller"
+          },
+          {
+           "n": 4,
+           "title": "Ramadan og eid al-fitr"
+          },
+          {
+           "n": 5,
+           "title": "Kristendom, jødedom og islam: bygning, bog og tegn"
+          }
+         ]
+        },
+        {
+         "unit": "havet-og-vadehavet-3-klasse",
+         "unitTitle": "Havet, Vadehavet og de vilde dyr",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "God dyrevelfærd: høne, ko, gris og hund"
+          }
+         ]
+        },
+        {
+         "unit": "vikingetiden-3-klasse",
+         "unitTitle": "Vikingetiden og Jellingstenene",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "De nordiske guder: Odin, Thor og Freja"
+          }
+         ]
+        },
+        {
+         "unit": "kristendommens-historie-i-danmark-3-klasse",
+         "unitTitle": "Da Danmark blev kristent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Kalkmalerier: billedbogen på væggen"
+          },
+          {
+           "n": 4,
+           "title": "Grundtvig: sange, vi stadig synger"
+          }
+         ]
+        },
+        {
+         "unit": "bibelen-i-3-klasse",
+         "unitTitle": "Bibelen: tilgivelse, bøn og håb",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Adam og Eva i haven"
+          },
+          {
+           "n": 2,
+           "title": "Den fortabte søn"
+          },
+          {
+           "n": 3,
+           "title": "Fadervor: sætning for sætning"
+          },
+          {
+           "n": 4,
+           "title": "Påskens dage: fra sorg til håb"
+          }
+         ]
+        },
+        {
+         "unit": "filosofi-og-etik-3-klasse",
+         "unitTitle": "Store spørgsmål, dilemmaer og tro",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dilemma: Hvad ville du have gjort?"
+          },
+          {
+           "n": 4,
+           "title": "Alle mennesker er lige meget værd"
+          },
+          {
+           "n": 6,
+           "title": "Jødedom, kristendom og islam: Hvad har de fælles?"
+          },
+          {
+           "n": 7,
+           "title": "Højtider hos vores klassekammerater"
+          }
+         ]
+        },
+        {
+         "unit": "grundloven-og-folkestyret-3-klasse",
+         "unitTitle": "Grundloven og folkestyret",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Vi stemmer og tæller op"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faelles-maal-emner",
+   "slug": "faelles-maal-billedkunst-faerdsel-sundhed",
+   "status": "live",
+   "mode": "parts",
+   "fewGoals": true,
+   "registry": "da",
+   "framework": "faelles-maal-billedkunst",
+   "frameworkShort": "Fælles Mål",
+   "frameworkTitle": "Bekendtgørelse om formål, kompetencemål og opmærksomhedspunkter for folkeskolens fag og emner (Fælles Mål), Bilag 8: Billedkunst",
+   "publisher": "Børne- og Undervisningsministeriet (Styrelsen for Undervisning og Kvalitet)",
+   "year": "2024",
+   "officialDocument": "https://www.retsinformation.dk/eli/lta/2024/1715",
+   "grade": "2-3,0-3",
+   "gradeLabel": "0.–3. klasse",
+   "subject": "emner",
+   "title": "Fælles Mål i billedkunst, færdsel, sundhed og job i indskolingen",
+   "metaTitle": "Fælles Mål: billedkunst, færdsel og sundhed, 0.–3. klasse",
+   "metaDescription": "Fælles Mål i billedkunst, færdselslære, sundhed samt uddannelse og job for indskolingen på én side, med de lektioner og arbejdsark, der hører til målene.",
+   "counts": {
+    "objectives": 10,
+    "taught": 10,
+    "near": 0,
+    "open": 0,
+    "lessons": 157,
+    "parts": 4,
+    "partsTaught": 4
+   },
+   "groups": [
+    {
+     "title": "Billedkunst og de obligatoriske emner",
+     "items": [
+      {
+       "code": "",
+       "title": "Billedkunst, efter 3. klassetrin",
+       "key": "part-bil-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "film-spil-og-digitale-historier-2-klasse",
+         "unitTitle": "Film, spil og digitale historier",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "En historie med billeder og lyd"
+          }
+         ]
+        },
+        {
+         "unit": "stenalder-og-bronzealder-3-klasse",
+         "unitTitle": "Stenalder og bronzealder",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Helleristninger: Vi læser billeder i sten"
+          }
+         ]
+        },
+        {
+         "unit": "krop-graenser-og-net-3-klasse",
+         "unitTitle": "Krop, grænser og livet på nettet",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Er billedet retoucheret? Kroppe i reklamer"
+          }
+         ]
+        },
+        {
+         "unit": "besaettelsen-og-minder-3-klasse",
+         "unitTitle": "Besættelsen, og hvordan vi husker",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Billeder fortæller: før og nu fra samme sted"
+          },
+          {
+           "n": 2,
+           "title": "Fotoopgave: tæt på, langt fra og oppefra"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Færdselslære, efter 3. klassetrin",
+       "key": "part-fae-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "mad-fra-mark-og-hav-boernehaveklassen",
+         "unitTitle": "Mad fra mark, have og hav",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Allergi: Vi passer på hinanden"
+          }
+         ]
+        },
+        {
+         "unit": "efteraar-i-skoven-boernehaveklassen",
+         "unitTitle": "Efterår i skoven: blade, dyr og svampe",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Svampe: Kig, og hent en voksen"
+          }
+         ]
+        },
+        {
+         "unit": "lys-og-moerke-boernehaveklassen",
+         "unitTitle": "Lys, skygge og mørke",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Refleks på: Så bliver jeg set"
+          }
+         ]
+        },
+        {
+         "unit": "strand-og-sommer-boernehaveklassen",
+         "unitTitle": "Sommer: strand, gård og bål",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ved vandet er der altid en voksen"
+          },
+          {
+           "n": 6,
+           "title": "Sankt Hans: bag rebet"
+          }
+         ]
+        },
+        {
+         "unit": "trafik-og-hjaelp-boernehaveklassen",
+         "unitTitle": "Sikkert på vej, og hjælp når det gælder",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rød, gul og grøn"
+          },
+          {
+           "n": 2,
+           "title": "Stop ved kantstenen"
+          },
+          {
+           "n": 3,
+           "title": "Min vej til skole"
+          },
+          {
+           "n": 4,
+           "title": "Hjelm, sele og refleks"
+          },
+          {
+           "n": 5,
+           "title": "Et godt sted at lege"
+          },
+          {
+           "n": 6,
+           "title": "Hvor bor jeg?"
+          },
+          {
+           "n": 7,
+           "title": "Vi ringer 112"
+          },
+          {
+           "n": 8,
+           "title": "Av! Så hjælper vi"
+          }
+         ]
+        },
+        {
+         "unit": "byen-og-jobs-boernehaveklassen",
+         "unitTitle": "Byen, jobs og butikken",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Et kort over kvarteret"
+          }
+         ]
+        },
+        {
+         "unit": "dyr-i-danmark-1-klasse",
+         "unitTitle": "Dyr på gården og i naturen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Hvad viser hunden og katten?"
+          }
+         ]
+        },
+        {
+         "unit": "trafik-og-sikkerhed-1-klasse",
+         "unitTitle": "Sikkert til skole",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Færdselstavler, som børn skal kende"
+          },
+          {
+           "n": 2,
+           "title": "Min skolevej: et kort"
+          },
+          {
+           "n": 3,
+           "title": "Refleks: Bliver du set i mørket?"
+          },
+          {
+           "n": 4,
+           "title": "Banen på løbehjul eller cykel: bremse og sving"
+          },
+          {
+           "n": 5,
+           "title": "112: mit nødkort med et nummer til en voksen"
+          }
+         ]
+        },
+        {
+         "unit": "syg-og-rask-2-klasse",
+         "unitTitle": "Syg og rask: det, der hjælper",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Læge, lægevagt, tandlæge eller sundhedsplejerske?"
+          }
+         ]
+        },
+        {
+         "unit": "vi-bygger-og-opfinder-2-klasse",
+         "unitTitle": "Vi bygger, tester og sparer på strømmen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Batteri eller stikkontakt?"
+          }
+         ]
+        },
+        {
+         "unit": "danmark-og-verden-paa-kort-2-klasse",
+         "unitTitle": "Danmark, Norden og verden på kort",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "En rute på kortet"
+          }
+         ]
+        },
+        {
+         "unit": "ved-stranden-2-klasse",
+         "unitTitle": "Ved stranden og i marsken",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Sikker ved vandet: baderåd"
+          }
+         ]
+        },
+        {
+         "unit": "trafik-brand-og-foerstehjaelp-2-klasse",
+         "unitTitle": "Trafik, brand og førstehjælp",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tavler: Pas på, du må ikke, du skal"
+          },
+          {
+           "n": 2,
+           "title": "På cykel: cykelsti, klokke og tegn med armen"
+          },
+          {
+           "n": 3,
+           "title": "Sikker med bussen"
+          },
+          {
+           "n": 4,
+           "title": "Ild: nyttig og farlig"
+          },
+          {
+           "n": 5,
+           "title": "Brandøvelse på skolen"
+          },
+          {
+           "n": 6,
+           "title": "Når du ringer 1-1-2"
+          },
+          {
+           "n": 7,
+           "title": "Når ulykken sker: fire trin"
+          }
+         ]
+        },
+        {
+         "unit": "stroem-vind-og-energi-3-klasse",
+         "unitTitle": "Strøm, magneter og energi",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Sikker med strøm"
+          }
+         ]
+        },
+        {
+         "unit": "cykel-og-foerstehjaelp-3-klasse",
+         "unitTitle": "På cykel i trafikken og førstehjælp",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Er cyklen i orden? Tjek den selv"
+          },
+          {
+           "n": 2,
+           "title": "Cykeltavler og regler"
+          },
+          {
+           "n": 3,
+           "title": "Farer i trafikken: den blinde vinkel"
+          },
+          {
+           "n": 4,
+           "title": "Små skader: Hvad hjælper?"
+          },
+          {
+           "n": 5,
+           "title": "Stabilt sideleje: Vi øver med en voksen"
+          },
+          {
+           "n": 6,
+           "title": "Hjælp ved vandet: bliv selv på land"
+          },
+          {
+           "n": 7,
+           "title": "Hvis det brænder: ud, og ring 1-1-2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Sundheds- og seksualundervisning og familiekundskab, efter 3. klassetrin",
+       "key": "part-ssf-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "mad-fra-mark-og-hav-boernehaveklassen",
+         "unitTitle": "Mad fra mark, have og hav",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Mad til hver dag og mad til fest"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-og-sundhed-boernehaveklassen",
+         "unitTitle": "Kroppen, sanserne og det sunde valg",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Min krop fra top til tå"
+          },
+          {
+           "n": 3,
+           "title": "Rene hænder og gode vaner"
+          },
+          {
+           "n": 4,
+           "title": "Hvordan smitter en forkølelse?"
+          },
+          {
+           "n": 5,
+           "title": "Tandbørstning morgen og aften"
+          },
+          {
+           "n": 6,
+           "title": "Hvile og fart: kroppen skal have begge dele"
+          },
+          {
+           "n": 7,
+           "title": "Min egen dagbog: søvn og leg i en uge"
+          }
+         ]
+        },
+        {
+         "unit": "boerns-rettigheder-boernehaveklassen",
+         "unitTitle": "Børns rettigheder og et godt fællesskab",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Må have eller vil have"
+          },
+          {
+           "n": 3,
+           "title": "Alle børn har rettigheder"
+          },
+          {
+           "n": 4,
+           "title": "Forskellige og lige gode"
+          },
+          {
+           "n": 6,
+           "title": "Alle kan være Lucia"
+          },
+          {
+           "n": 8,
+           "title": "Når noget på skærmen er ubehageligt"
+          }
+         ]
+        },
+        {
+         "unit": "foelelser-og-venskab-boernehaveklassen",
+         "unitTitle": "Følelser og venskab",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvordan ser en følelse ud?"
+          },
+          {
+           "n": 2,
+           "title": "Læs et ansigt"
+          },
+          {
+           "n": 3,
+           "title": "Når det koger indeni"
+          },
+          {
+           "n": 6,
+           "title": "Jeg bestemmer over min krop"
+          },
+          {
+           "n": 7,
+           "title": "Stop, hjælp, og sig det"
+          },
+          {
+           "n": 8,
+           "title": "Voksne, jeg kan gå til"
+          }
+         ]
+        },
+        {
+         "unit": "min-familie-foer-og-nu-boernehaveklassen",
+         "unitTitle": "Min familie, før og nu",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvem er hvem i familien?"
+          },
+          {
+           "n": 2,
+           "title": "Familier er forskellige"
+          },
+          {
+           "n": 3,
+           "title": "Sådan plejer vi at gøre"
+          },
+          {
+           "n": 4,
+           "title": "En baby i maven"
+          },
+          {
+           "n": 5,
+           "title": "Fra lille til gammel"
+          }
+         ]
+        },
+        {
+         "unit": "dyr-om-vinteren-1-klasse",
+         "unitTitle": "Dyr om vinteren",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "En våd vinterdag: tøj i flere lag"
+          }
+         ]
+        },
+        {
+         "unit": "sundhed-og-madpakken-1-klasse",
+         "unitTitle": "Sunde vaner og madpakken",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rene tænder og rene hænder"
+          },
+          {
+           "n": 2,
+           "title": "Min uge med gode vaner"
+          },
+          {
+           "n": 3,
+           "title": "Dagens rytme: røre sig, tænke, spise og hvile"
+          },
+          {
+           "n": 4,
+           "title": "Madgrupper: Hvad hører sammen?"
+          },
+          {
+           "n": 5,
+           "title": "Min madpakke: groft, pålæg og noget grønt"
+          },
+          {
+           "n": 6,
+           "title": "Tallerkenen: mest af det grønne og det grove"
+          },
+          {
+           "n": 7,
+           "title": "Spisepausen i vores klasse"
+          },
+          {
+           "n": 8,
+           "title": "Allergi: Vi tager hensyn til hinanden"
+          }
+         ]
+        },
+        {
+         "unit": "klassen-og-klassemoedet-1-klasse",
+         "unitTitle": "Vores klasse: regler, venner og klassemøde",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Regler på forskellige steder"
+          },
+          {
+           "n": 2,
+           "title": "At få venner og blive gode venner igen"
+          },
+          {
+           "n": 3,
+           "title": "Leg, drilleri eller mobning?"
+          },
+          {
+           "n": 4,
+           "title": "Vi lærer på hver vores måde"
+          },
+          {
+           "n": 5,
+           "title": "Klassemøde: forslag og afstemning"
+          },
+          {
+           "n": 6,
+           "title": "Hvem må? Alle må! Piger og drenge"
+          }
+         ]
+        },
+        {
+         "unit": "trafik-og-sikkerhed-1-klasse",
+         "unitTitle": "Sikkert til skole",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "112: mit nødkort med et nummer til en voksen"
+          }
+         ]
+        },
+        {
+         "unit": "min-familie-i-gamle-dage-1-klasse",
+         "unitTitle": "Min familie før og nu",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Generationer og stamtræ"
+          },
+          {
+           "n": 2,
+           "title": "Min familie, som den er"
+          },
+          {
+           "n": 3,
+           "title": "Min tidslinje: fra lille til i dag"
+          }
+         ]
+        },
+        {
+         "unit": "foelelser-krop-og-graenser-1-klasse",
+         "unitTitle": "Følelser, krop og grænser",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Store følelser i maven"
+          },
+          {
+           "n": 2,
+           "title": "Min krop er min: ord for hele kroppen"
+          },
+          {
+           "n": 3,
+           "title": "Piger og drenge: Det meste er ens"
+          },
+          {
+           "n": 4,
+           "title": "Sig nej, gå væk, sig det til en voksen"
+          },
+          {
+           "n": 5,
+           "title": "Privat: min krop, mine tanker og mine ting"
+          },
+          {
+           "n": 6,
+           "title": "Noget på nettet føles forkert"
+          }
+         ]
+        },
+        {
+         "unit": "fra-mark-til-bord-2-klasse",
+         "unitTitle": "Fra mark til bord",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Vi laver grøntsagssuppe"
+          },
+          {
+           "n": 5,
+           "title": "Hvad giver maden os?"
+          },
+          {
+           "n": 6,
+           "title": "Mindre affald i spisepausen"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-indeni-2-klasse",
+         "unitTitle": "Kroppen: hjerte, tænder og sanser",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Mælketænder og blivende tænder"
+          },
+          {
+           "n": 5,
+           "title": "Pas på dine sanser"
+          },
+          {
+           "n": 6,
+           "title": "Jeg måler mig selv: højde, fod og hånd"
+          }
+         ]
+        },
+        {
+         "unit": "syg-og-rask-2-klasse",
+         "unitTitle": "Syg og rask: det, der hjælper",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Forkølet, ondt i maven eller skoldkopper?"
+          },
+          {
+           "n": 2,
+           "title": "Smitte og vacciner"
+          },
+          {
+           "n": 3,
+           "title": "Gode vaner: Hvorfor gør vi det?"
+          },
+          {
+           "n": 4,
+           "title": "Derfor sover vi: min søvn i en uge"
+          },
+          {
+           "n": 5,
+           "title": "Rask på tre måder: krop, tanker og venner"
+          },
+          {
+           "n": 6,
+           "title": "Læge, lægevagt, tandlæge eller sundhedsplejerske?"
+          }
+         ]
+        },
+        {
+         "unit": "vi-bygger-og-opfinder-2-klasse",
+         "unitTitle": "Vi bygger, tester og sparer på strømmen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Spar på strøm og vand"
+          }
+         ]
+        },
+        {
+         "unit": "vi-bestemmer-sammen-2-klasse",
+         "unitTitle": "Vi bestemmer sammen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Min mening, din mening: klassens aftale"
+          },
+          {
+           "n": 2,
+           "title": "Flertallet bestemmer. Og de andre?"
+          },
+          {
+           "n": 3,
+           "title": "Love, vi alle følger"
+          },
+          {
+           "n": 4,
+           "title": "Alle er lige meget værd"
+          },
+          {
+           "n": 5,
+           "title": "Når en rettighed bliver brudt: Hvem siger jeg det til?"
+          },
+          {
+           "n": 6,
+           "title": "Sladre eller sige det til en voksen?"
+          }
+         ]
+        },
+        {
+         "unit": "da-bedsteforaeldrene-var-boern-2-klasse",
+         "unitTitle": "Da bedsteforældrene var børn",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mormor eller farmor? Gåder om familien"
+          }
+         ]
+        },
+        {
+         "unit": "venner-krop-og-net-2-klasse",
+         "unitTitle": "Venner, krop og nettet",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "En god ven, og hvordan vi bliver venner igen"
+          },
+          {
+           "n": 2,
+           "title": "Jeg-sætninger: Sig, hvad du har brug for"
+          },
+          {
+           "n": 3,
+           "title": "Hvordan har den anden det?"
+          },
+          {
+           "n": 4,
+           "title": "Alle kroppe er forskellige og vokser på hver sin måde"
+          },
+          {
+           "n": 5,
+           "title": "To voksne, jeg kan tale med"
+          },
+          {
+           "n": 6,
+           "title": "På nettet: Hvad svarer jeg?"
+          }
+         ]
+        },
+        {
+         "unit": "penge-reklame-og-job-2-klasse",
+         "unitTitle": "Penge, reklamer og job",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Reklamedetektiven"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-i-arbejde-3-klasse",
+         "unitTitle": "Kroppen i arbejde: knogler, puls og lunger",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hjertet og pulsen"
+          },
+          {
+           "n": 6,
+           "title": "Kroppens eget forsvar"
+          },
+          {
+           "n": 7,
+           "title": "Søvn, skærm og bevægelse"
+          }
+         ]
+        },
+        {
+         "unit": "boerns-liv-foer-3-klasse",
+         "unitTitle": "Børns liv for hundrede år siden",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Børn i fabrikken: loven af 1873"
+          }
+         ]
+        },
+        {
+         "unit": "krop-graenser-og-net-3-klasse",
+         "unitTitle": "Krop, grænser og livet på nettet",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Et nyt liv: fra befrugtet æg til baby"
+          },
+          {
+           "n": 2,
+           "title": "Pige, dreng eller bare mig? Det meste er ens"
+          },
+          {
+           "n": 3,
+           "title": "Mine grænser og dine"
+          },
+          {
+           "n": 4,
+           "title": "Gode og dårlige hemmeligheder"
+          },
+          {
+           "n": 5,
+           "title": "Vold er aldrig barnets skyld"
+          },
+          {
+           "n": 6,
+           "title": "Mobning i skolen og på nettet: Hvad gør vi?"
+          },
+          {
+           "n": 7,
+           "title": "Er billedet retoucheret? Kroppe i reklamer"
+          },
+          {
+           "n": 8,
+           "title": "Privatliv: Hvad deler jeg på nettet?"
+          }
+         ]
+        },
+        {
+         "unit": "filosofi-og-etik-3-klasse",
+         "unitTitle": "Store spørgsmål, dilemmaer og tro",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Børn har rettigheder: Hvad betyder det i praksis?"
+          }
+         ]
+        },
+        {
+         "unit": "grundloven-og-folkestyret-3-klasse",
+         "unitTitle": "Grundloven og folkestyret",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Byrådet og borgmesteren"
+          },
+          {
+           "n": 5,
+           "title": "Skat: Vi betaler sammen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Uddannelse og job, efter 3. klassetrin",
+       "key": "part-uj-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "vi-er-en-klasse-boernehaveklassen",
+         "unitTitle": "Vi er en klasse",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "De voksne på vores skole"
+          }
+         ]
+        },
+        {
+         "unit": "byen-og-jobs-boernehaveklassen",
+         "unitTitle": "Byen, jobs og butikken",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvem bruger hvad på arbejdet?"
+          },
+          {
+           "n": 2,
+           "title": "De arbejder, hvor vi bor"
+          },
+          {
+           "n": 8,
+           "title": "Når jeg bliver stor"
+          }
+         ]
+        },
+        {
+         "unit": "snart-i-1-klasse-boernehaveklassen",
+         "unitTitle": "Snart i 1. klasse",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Snart går jeg i 1. klasse"
+          }
+         ]
+        },
+        {
+         "unit": "materialer-og-opfindelser-1-klasse",
+         "unitTitle": "Ting, materialer og opfindelser",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Pant: Dåsens og flaskens rejse"
+          }
+         ]
+        },
+        {
+         "unit": "klassen-og-klassemoedet-1-klasse",
+         "unitTitle": "Vores klasse: regler, venner og klassemøde",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Vi lærer på hver vores måde"
+          }
+         ]
+        },
+        {
+         "unit": "stedet-hvor-vi-bor-1-klasse",
+         "unitTitle": "Stedet, hvor vi bor, og Danmark",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Steder i vores by"
+          },
+          {
+           "n": 4,
+           "title": "Mange jobs, ét rugbrød"
+          }
+         ]
+        },
+        {
+         "unit": "fra-mark-til-bord-2-klasse",
+         "unitTitle": "Fra mark til bord",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Fra ko til mælk, smør og ost"
+          }
+         ]
+        },
+        {
+         "unit": "da-bedsteforaeldrene-var-boern-2-klasse",
+         "unitTitle": "Da bedsteforældrene var børn",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Teknik før og nu"
+          },
+          {
+           "n": 6,
+           "title": "Penge før og nu: fra bytte til mobil"
+          }
+         ]
+        },
+        {
+         "unit": "penge-reklame-og-job-2-klasse",
+         "unitTitle": "Penge, reklamer og job",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lommepenge: Har jeg nok?"
+          },
+          {
+           "n": 2,
+           "title": "Reklamedetektiven"
+          },
+          {
+           "n": 3,
+           "title": "Byttedag og loppemarked i klassen"
+          },
+          {
+           "n": 4,
+           "title": "Arbejde og løn"
+          },
+          {
+           "n": 5,
+           "title": "Redskaber og evner i arbejdet"
+          },
+          {
+           "n": 6,
+           "title": "Sommerfest i klubben: Hvem gør hvad?"
+          },
+          {
+           "n": 7,
+           "title": "Interview: Hvad laver du på arbejde?"
+          }
+         ]
+        },
+        {
+         "unit": "fra-ide-til-produkt-3-klasse",
+         "unitTitle": "Fra idé til produkt",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "En T-shirt: Hvad koster den naturen?"
+          }
+         ]
+        },
+        {
+         "unit": "danmark-paa-kortet-3-klasse",
+         "unitTitle": "Danmark på kortet: landskaber og byer",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Hvor bor folk i Danmark, og hvorfor?"
+          }
+         ]
+        },
+        {
+         "unit": "job-penge-og-fremtid-3-klasse",
+         "unitTitle": "Job, penge og drømme om fremtiden",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Job for alle: Hvem kan blive hvad?"
+          },
+          {
+           "n": 2,
+           "title": "Håndværk og fabrik: Sådan bliver tøj til"
+          },
+          {
+           "n": 3,
+           "title": "Lommepenge, opsparing og et lille budget"
+          },
+          {
+           "n": 4,
+           "title": "Køb med omtanke"
+          },
+          {
+           "n": 5,
+           "title": "En god arbejdsdag: tid, løn og sikkerhed"
+          },
+          {
+           "n": 6,
+           "title": "Det vil jeg gerne: mål, vej og fordi"
+          }
+         ]
+        },
+        {
+         "unit": "grundloven-og-folkestyret-3-klasse",
+         "unitTitle": "Grundloven og folkestyret",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Skat: Vi betaler sammen"
+          },
+          {
+           "n": 6,
+           "title": "Foreninger og frivilligt arbejde"
           }
          ]
         }

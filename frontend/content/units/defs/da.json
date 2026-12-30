@@ -18353,6 +18353,1485 @@
     }
    ],
    "weeks": 6
+  },
+  {
+   "id": "da3-nat-forsker",
+   "slug": "vi-undersoeger-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Vi undersøger: forventning, forsøg og svar",
+   "metaTitle": "Forsøg i 3. klasse: Natur/teknologi | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger, hvor eleverne skriver en forventning, tester retfærdigt og skiller stoffer i en blanding ad.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:investigation",
+     "types": [
+      "G3-400"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:fair-test-ramp",
+     "types": [
+      "G3-219"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:changes-of-state",
+     "types": [
+      "G3-719"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:mixing-substances",
+     "types": [
+      "G3-024"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:separate-a-mixture",
+     "types": [
+      "G3-025"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-nat-soe-og-skov",
+   "slug": "soeen-og-skoven-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Feltarbejde ved søen og i skoven",
+   "metaTitle": "Feltarbejde i 3. klasse: Sø og skov | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger med net og spand ved vandhullet, dyr i jorden, et fødenet i skoven, camouflage og dyrenes vinter.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:pond-dipping-field-sheet",
+     "types": [
+      "G3-226"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:life-in-a-lake",
+     "types": [
+      "G3-224"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:living-thing-id-card",
+     "types": [
+      "G3-119"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:life-in-the-soil",
+     "types": [
+      "G3-121"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:forest-food-web",
+     "types": [
+      "G3-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:camouflage",
+     "types": [
+      "G3-598"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:migration-hibernation-dormancy",
+     "types": [
+      "G3-924"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da3-nat-krop",
+   "slug": "kroppen-i-arbejde-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Kroppen i arbejde: knogler, puls og lunger",
+   "metaTitle": "Kroppen i 3. klasse: Knogler og puls | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om kroppen i 3. klasse: {L} lektioner over {W} uger om skelet og muskler, puls, lunger, madens vej, kroppens forsvar og søvn og bevægelse.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:skeleton-muscles",
+     "types": [
+      "G3-215"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:model-of-an-arm",
+     "types": [
+      "G3-123"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:measure-pulse",
+     "types": [
+      "G3-216"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:lungs-and-breathing",
+     "types": [
+      "G3-023"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:way-of-the-food",
+     "types": [
+      "G3-217"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:outer-defence",
+     "types": [
+      "G3-086"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "types": [
+      "G3-604"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da3-nat-rum",
+   "slug": "jorden-og-solsystemet-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Jorden og solsystemet",
+   "metaTitle": "Solsystemet i 3. klasse: Planeter | Undervisningsforløb",
+   "metaDescription": "Solsystemet i 3. klasse: {L} lektioner over {W} uger om planeternes rækkefølge, en model af Solen, Jorden og Månen, årstiderne og mennesker i rummet.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:planets",
+     "types": [
+      "G3-394"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:planets",
+     "id": "3:planets#kaempeplaneter-og-stenplaneter",
+     "types": [
+      "G3-395"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:models-sun-earth-moon",
+     "types": [
+      "G3-916"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:why-the-seasons-change",
+     "types": [
+      "G3-082"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:people-in-space-timeline",
+     "types": [
+      "G3-220"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-nat-vand",
+   "slug": "vandets-kredsloeb-og-vejret-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Vandets kredsløb og vejret",
+   "metaTitle": "Vandets kredsløb i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om vand i 3. klasse: {L} lektioner over {W} uger om vandets kredsløb, grundvand og vandværk, det, der ikke må i kloakken, vejrdata og klima.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:water-cycle",
+     "types": [
+      "G3-385"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:drinking-water",
+     "types": [
+      "G3-067"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:water-pollution",
+     "types": [
+      "G3-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:weather-data",
+     "types": [
+      "G3-864"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:weather-forecast-online",
+     "types": [
+      "G3-904"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:climate-is-changing",
+     "types": [
+      "G3-166"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da3-nat-energi",
+   "slug": "stroem-vind-og-energi-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Strøm, magneter og energi",
+   "metaTitle": "Strøm og energi i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger om det elektriske kredsløb, sikker brug af strøm, energi fra vind til lampe og magneter.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:electric-circuit",
+     "types": [
+      "G3-723"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:electricity-safety",
+     "types": [
+      "G3-724"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:energy-sources",
+     "types": [
+      "G3-725"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:energy-chains",
+     "types": [
+      "G3-089"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:how-a-device-works",
+     "types": [
+      "G3-428"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:magnet-poles",
+     "types": [
+      "G3-722"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:controlled-by-a-program",
+     "types": [
+      "G3-222"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da3-nat-design",
+   "slug": "fra-ide-til-produkt-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Fra idé til produkt",
+   "metaTitle": "Teknologi i 3. klasse: Fra idé til ting | Undervisningsforløb",
+   "metaDescription": "Teknologi i 3. klasse: {L} lektioner over {W} uger om stærkt papir, et foderhus efter krav, flaskeautomaten, en T-shirts rejse og mindre madspild.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:paper-profiles",
+     "types": [
+      "G3-421"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:improve-the-school-bag",
+     "types": [
+      "G3-027"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:input-processing-output",
+     "types": [
+      "G3-209"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:mass-production-and-resources",
+     "types": [
+      "G3-202"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:weigh-food-waste",
+     "types": [
+      "G3-227"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da3-nat-kort",
+   "slug": "danmark-paa-kortet-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Danmark på kortet: landskaber og byer",
+   "metaTitle": "Danmarkskortet i 3. klasse: Geografi | Undervisningsforløb",
+   "metaDescription": "Geografi i 3. klasse: {L} lektioner over {W} uger om målestok, kompas, klit, hede og fjord, hvor folk bor i Danmark, og verdens have og verdensdele.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:map-scale",
+     "types": [
+      "G3-729"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:compass-and-sun",
+     "types": [
+      "G3-432"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:landscape-types-of-sweden",
+     "types": [
+      "G3-042"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:where-people-live-sweden",
+     "types": [
+      "G3-240"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:dutch-provinces",
+     "types": [
+      "G3-071"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:continents-oceans",
+     "types": [
+      "G3-396"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da3-nat-foraar",
+   "slug": "blomster-og-korn-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Blomster, kartofler og korn",
+   "metaTitle": "Planter i 3. klasse: Blomster og korn | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger om blomstens dele, en nøgle til planter, en bønne, der vokser, og vejen fra korn til rugbrød.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:graph-a-growing-plant",
+     "types": [
+      "G3-127"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:potato",
+     "types": [
+      "G3-869"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:flower-parts",
+     "types": [
+      "G3-392"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:identify-meadow-plants",
+     "types": [
+      "G3-213"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "types": [
+      "G3-393"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:grain-to-bread",
+     "types": [
+      "G3-716"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "da3-nat-vadehav",
+   "slug": "havet-og-vadehavet-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Havet, Vadehavet og de vilde dyr",
+   "metaTitle": "Vadehavet i 3. klasse: Dyr og tidevand | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 3. klasse: {L} lektioner over {W} uger om ebbe og flod i Vadehavet, livet i havet, forsteninger, bæver og havørn og dyrevelfærd.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:wadden-sea-tides",
+     "types": [
+      "G3-066"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:life-by-the-sea",
+     "types": [
+      "G3-225"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:fossils",
+     "types": [
+      "G3-600"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:species-that-came-back",
+     "types": [
+      "G3-022"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:wolf-and-dog",
+     "types": [
+      "G3-928"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:animal-welfare",
+     "types": [
+      "G3-085"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "da3-his-spor",
+   "slug": "spor-fra-fortiden-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Spor fra fortiden: Hvordan ved vi det?",
+   "metaTitle": "Historie i 3. klasse: Spor og kilder | Undervisningsforløb",
+   "metaDescription": "Historie i 3. klasse: {L} lektioner over {W} uger om levn og beretninger, museum og arkiv, årti og århundrede og en tidslinje over stedets historie.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:primary-secondary",
+     "types": [
+      "G3-735"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:museum-and-archive",
+     "types": [
+      "G3-417"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:timeline-decades",
+     "types": [
+      "G3-733"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:timeline-thousands-of-years",
+     "types": [
+      "G3-232"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:local-history-timeline",
+     "types": [
+      "G3-416"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-sam-trafik",
+   "slug": "cykel-og-foerstehjaelp-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "På cykel i trafikken og førstehjælp",
+   "metaTitle": "Cykel og førstehjælp i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Færdselslære og førstehjælp i 3. klasse: {L} lektioner over {W} uger om en sikker cykel, tavler, blinde vinkler, små skader, stabilt sideleje og hjælp ved vandet.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:safe-bicycle",
+     "types": [
+      "G3-731"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:cycling-signs-and-rules",
+     "types": [
+      "G3-214"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "types": [
+      "G3-732"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:first-aid-small-injuries",
+     "types": [
+      "G3-887"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:recovery-position",
+     "types": [
+      "G2-048"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:emergency-at-the-water",
+     "types": [
+      "G3-031"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:fire-escape-plan",
+     "types": [
+      "G3-607"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da3-his-oldtid",
+   "slug": "stenalder-og-bronzealder-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Stenalder og bronzealder",
+   "metaTitle": "Stenalder i 3. klasse: Jæger og bonde | Undervisningsforløb",
+   "metaDescription": "Historie i 3. klasse: {L} lektioner over {W} uger om jægere ved kysten, de første bønder, dysser og jættestuer, Solvognen og Egtvedpigen.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:ice-melts-first-people-north",
+     "types": [
+      "G3-231"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:stone-age",
+     "types": [
+      "G3-734"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:kitchen-midden-ertebolle",
+     "types": [
+      "G3-229"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:first-farmers",
+     "types": [
+      "G3-131"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:megalith-graves",
+     "types": [
+      "G3-032"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:sun-chariot-and-egtved-girl",
+     "types": [
+      "G3-199"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:bronze-age-rock-carvings",
+     "types": [
+      "G3-233"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da3-his-vikinger",
+   "slug": "vikingetiden-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Vikingetiden og Jellingstenene",
+   "metaTitle": "Vikingetiden i 3. klasse | Undervisningsforløb i historie",
+   "metaDescription": "Vikingetiden i 3. klasse: {L} lektioner over {W} uger om markedet i Ribe, runer, rejser og myter, de nordiske guder og de to Jellingsten.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:ribe-market-viking-age",
+     "types": [
+      "G3-198"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:runes-younger-futhark",
+     "types": [
+      "G3-234"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:vikings-journeys-and-myths",
+     "types": [
+      "G3-235"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:norse-and-greek-gods",
+     "types": [
+      "G3-236"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:jelling-stones",
+     "types": [
+      "G3-242"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-kri-historie",
+   "slug": "kristendommens-historie-i-danmark-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Da Danmark blev kristent",
+   "metaTitle": "Kristendom i 3. klasse: Danmark bliver kristent | Forløb",
+   "metaDescription": "Kristendommens historie i 3. klasse: {L} lektioner over {W} uger om Ansgar og Harald Blåtand, reformationen, kalkmalerier i kirken og Grundtvigs salmer.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:ansgar-and-harald",
+     "types": [
+      "G3-046"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:reformation-1536",
+     "types": [
+      "G3-167"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:church-wall-paintings",
+     "types": [
+      "G2-040"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:grundtvig-hymns",
+     "types": [
+      "G2-041"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-his-boern",
+   "slug": "boerns-liv-foer-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Børns liv for hundrede år siden",
+   "metaTitle": "Børns liv i gamle dage, 3. klasse | Undervisningsforløb i historie",
+   "metaDescription": "Historie i 3. klasse: {L} lektioner over {W} uger om livet for hundrede år siden, skoleloven af 1814, børn i fabrikken, vaskedag og opfindelser.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:then-and-now",
+     "types": [
+      "G3-626"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:school-act-1814",
+     "types": [
+      "G3-194"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:child-labour-law",
+     "types": [
+      "G3-079"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:washboard-to-machine",
+     "types": [
+      "G3-426"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:inventions",
+     "types": [
+      "G3-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:emigration-to-america",
+     "types": [
+      "G3-041"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-sam-krop",
+   "slug": "krop-graenser-og-net-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Krop, grænser og livet på nettet",
+   "metaTitle": "Seksualundervisning i 3. klasse: Krop | Forløb til uge 6",
+   "metaDescription": "Sundheds- og seksualundervisning i 3. klasse: {L} lektioner over {W} uger om nyt liv, grænser, hemmeligheder, mobning, retoucherede billeder og privatliv på nettet.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:new-life",
+     "types": [
+      "G3-087"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:alike-and-different",
+     "types": [
+      "G3-088"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:boundaries",
+     "types": [
+      "G3-815"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:good-and-bad-secrets",
+     "types": [
+      "G3-728"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:who-can-help",
+     "types": [
+      "G3-608"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:beauty-ideals",
+     "types": [
+      "G3-902"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-882"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da3-kri-bibel",
+   "slug": "bibelen-i-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Bibelen: tilgivelse, bøn og håb",
+   "metaTitle": "Bibelfortællinger i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Kristendom i 3. klasse: {L} lektioner over {W} uger om Adam og Eva, den fortabte søn, Fadervor sætning for sætning og påskens dage fra sorg til håb.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:adam-and-eve",
+     "types": [
+      "G2-042"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:good-samaritan",
+     "types": [
+      "G3-043"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:lords-prayer",
+     "types": [
+      "G2-043"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:easter-days",
+     "types": [
+      "G2-044"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-kri-filosofi",
+   "slug": "filosofi-og-etik-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Store spørgsmål, dilemmaer og tro",
+   "metaTitle": "Filosofi i 3. klasse: Dilemmaer | Undervisningsforløb",
+   "metaDescription": "Livsfilosofi og etik i 3. klasse: {L} lektioner over {W} uger med dilemmaer, gode begrundelser, menneskers værd og tre religioner side om side.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:dilemma-cards",
+     "types": [
+      "G3-044"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:claim-and-reason",
+     "types": [
+      "G3-192"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "types": [
+      "G3-789"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:human-dignity",
+     "types": [
+      "G3-100"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:childrens-rights",
+     "types": [
+      "G3-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:three-religions-together",
+     "types": [
+      "G3-191"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:festivals-religions",
+     "types": [
+      "G3-710"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da3-his-besaettelse",
+   "slug": "besaettelsen-og-minder-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Besættelsen, og hvordan vi husker",
+   "metaTitle": "Besættelsen i 3. klasse: 4. maj | Undervisningsforløb",
+   "metaDescription": "Historie i 3. klasse: {L} lektioner over {W} uger om Danmark 1940–1945, lys i vinduerne den 4. maj, mindesten, gadenavne og gamle billeder.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:pictures-then-and-now",
+     "types": [
+      "G3-010"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:photo-assignment",
+     "types": [
+      "G3-009"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:war-and-liberation",
+     "types": [
+      "G3-078"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:what-our-place-remembers",
+     "types": [
+      "G3-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:candles-in-the-window",
+     "types": [
+      "G2-015"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-sam-job",
+   "slug": "job-penge-og-fremtid-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Job, penge og drømme om fremtiden",
+   "metaTitle": "Uddannelse og job i 3. klasse | Undervisningsforløb",
+   "metaDescription": "Uddannelse og job i 3. klasse: {L} lektioner over {W} uger om job for alle, håndværk og fabrik, budget, bæredygtige køb, et godt arbejde og elevens egne drømme.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:jobs-for-everyone",
+     "types": [
+      "G3-429"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:craft-to-factory",
+     "types": [
+      "G3-427"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:budget",
+     "types": [
+      "G3-894"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:sustainable-shopping",
+     "types": [
+      "G3-901"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:good-working-day",
+     "types": [
+      "G2-049"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:my-future-goal",
+     "types": [
+      "G2-050"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da3-sam-folkestyre",
+   "slug": "grundloven-og-folkestyret-3-klasse",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Grundloven og folkestyret",
+   "metaTitle": "Folkestyret i 3. klasse: Grundloven | Undervisningsforløb",
+   "metaDescription": "Demokrati i 3. klasse: {L} lektioner over {W} uger om grundloven af 1849, Folketinget, regeringen og kongen, byrådet, skat, foreninger og hvordan man stemmer.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:constitution-1849",
+     "types": [
+      "G3-243"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:riksdag-government-king",
+     "types": [
+      "G3-037"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:mayor-and-council",
+     "types": [
+      "G3-415"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:ways-to-decide",
+     "types": [
+      "G3-709"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:taxes-pay-together",
+     "types": [
+      "G3-038"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:nonprofits-civic-groups",
+     "types": [
+      "G3-898"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
   }
  ],
  "plans": [
@@ -18743,6 +20222,50 @@
     "da2-kri-nt",
     "da2-sam-penge",
     "da2-kri-livet"
+   ]
+  },
+  {
+   "id": "plan-3-science",
+   "slug": "aarsplan-natur-teknologi-3-klasse",
+   "grade": "3",
+   "subject": "science",
+   "title": "Natur/teknologi i 3. klasse: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for natur/teknologi i 3. klasse, uge for uge",
+   "metaDescription": "Årsplan for natur/teknologi i 3. klasse: {units} forløb fra det første forsøg over krop, rum og strøm til Vadehavet, med lektioner og ark for {weeks} skoleuger.",
+   "units": [
+    "da3-nat-forsker",
+    "da3-nat-soe-og-skov",
+    "da3-nat-krop",
+    "da3-nat-rum",
+    "da3-nat-vand",
+    "da3-nat-energi",
+    "da3-nat-design",
+    "da3-nat-kort",
+    "da3-nat-foraar",
+    "da3-nat-vadehav"
+   ]
+  },
+  {
+   "id": "plan-3-social",
+   "slug": "aarsplan-historie-kristendom-samfund-3-klasse",
+   "grade": "3",
+   "subject": "social",
+   "title": "Historie, kristendom og samfund i 3. klasse: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for historie og kristendom i 3. klasse",
+   "metaDescription": "Årsplan for 3. klasse: {units} forløb om oldtid og vikinger, Bibelen, folkestyret, besættelsen, krop og grænser, trafik og job, for {weeks} skoleuger.",
+   "units": [
+    "da3-his-spor",
+    "da3-sam-trafik",
+    "da3-his-oldtid",
+    "da3-his-vikinger",
+    "da3-kri-historie",
+    "da3-his-boern",
+    "da3-sam-krop",
+    "da3-kri-bibel",
+    "da3-kri-filosofi",
+    "da3-his-besaettelse",
+    "da3-sam-job",
+    "da3-sam-folkestyre"
    ]
   }
  ],

@@ -83,7 +83,7 @@ module.exports = {
       note: {
         mistake: 'Tøjet er arbejdet: En brandmand er en, der har hjelm på. Hvad han laver de dage, hvor det ikke brænder, er et rigtig godt spørgsmål.',
         words: '»Hvad ville der ske, hvis der ingen var til det i en uge?«',
-        watch: 'Bland mænd og kvinder i alle jobs, når du fortæller. Spørg ikke, hvad mor og far laver. Bor der en i nærheden, som har lyst til at vise sin værktøjskasse, så er en halv time nok. Læs »Brandbilen« på niveau D i ugen.',
+        watch: 'Bland mænd og kvinder i alle jobs, når du fortæller. Spørg ikke, hvad mor og far laver. Bor der en i nærheden, som har lyst til at vise sin værktøjskasse, så er en halv time nok. Læs minibogen »Brandbilen« på niveau D i ugen.',
       },
     },
     'K:community-helpers#arbejde-hvor-vi-bor': {

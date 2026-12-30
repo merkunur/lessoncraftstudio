@@ -186,7 +186,7 @@ module.exports = {
       note: {
         mistake: 'Nyt er altid bedre end gammelt, og folk var dumme, siden de ikke bare brugte en mobil.',
         words: '»Hvad er hurtigst?« »Hvad er bedst?« Spørg i den rækkefølge, og læg mærke til, at svarene ikke er ens.',
-        watch: 'Det koster vand på gulvet, så læg håndklæder frem. Ingen ting i lektionen kræver, at man har en bestemt telefon eller maskine hjemme. »Kassen under gulvet« på niveau I er en perle at læse højt: Børn for halvtreds år siden gætter på fremtiden, og klassen kan lægge sin egen kasse væk bagefter.',
+        watch: 'Det koster vand på gulvet, så læg håndklæder frem. Ingen ting i lektionen kræver, at man har en bestemt telefon eller maskine hjemme. Minibogen »Kassen under gulvet« på niveau I er en perle at læse højt: Børn for halvtreds år siden gætter på fremtiden, og klassen kan lægge sin egen kasse væk bagefter.',
       },
     },
     '2:money-then-now': {

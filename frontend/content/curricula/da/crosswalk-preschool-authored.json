@@ -642,9 +642,13 @@
     {
      "id": "DPL.1.2",
      "rel": "prepares"
+    },
+    {
+     "id": "DPL.6.1",
+     "rel": "teaches"
     }
    ],
-   "why": "Children see a puppet play and tell who says what: a meeting with the stage."
+   "why": "Children see a puppet play and tell who says what: a meeting with the stage. Playing somebody else lets the child meet new sides of itself and express them with voice, body and puppets."
   },
   "K:class-thank-you-note": {
    "rows": [
@@ -3697,10 +3701,10 @@
     },
     {
      "id": "DPL.6.9",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Children plan their own small film picture by picture."
+   "why": "Children plan their own small film picture by picture. In the lesson three groups film with the tablet of the school: one moves, one presses, one counts."
   },
   "1:habit-to-grow": {
    "rows": [

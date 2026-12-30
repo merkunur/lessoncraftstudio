@@ -6207,6 +6207,11 @@
      "id": "DPL.1.2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "DPL.6.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -25678,7 +25683,7 @@
     },
     {
      "id": "DPL.6.9",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     }
    ],

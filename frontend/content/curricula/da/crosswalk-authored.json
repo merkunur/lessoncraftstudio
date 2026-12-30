@@ -21119,6 +21119,18 @@
   "1:abacus-tens-ones": {
    "none": "The page follows the Italian class 1 (linee aperte e chiuse; abaco with da and u); this country's goals are served by its own pages on lines and on tens and ones.",
    "review": "lead, 2026-12-30"
+  },
+  "2:elision-apostrophe": {
+   "none": "The page teaches an Italian rule of writing (apostrophe after a dropped vowel, preposizioni articolate, colon and semicolon as Italian class 3 teaches them); this country's goals are served by its own pages.",
+   "review": "lead, 2026-12-30"
+  },
+  "3:joined-prepositions": {
+   "none": "The page teaches an Italian rule of writing (apostrophe after a dropped vowel, preposizioni articolate, colon and semicolon as Italian class 3 teaches them); this country's goals are served by its own pages.",
+   "review": "lead, 2026-12-30"
+  },
+  "3:colon-and-semicolon": {
+   "none": "The page teaches an Italian rule of writing (apostrophe after a dropped vowel, preposizioni articolate, colon and semicolon as Italian class 3 teaches them); this country's goals are served by its own pages.",
+   "review": "lead, 2026-12-30"
   }
  }
 }

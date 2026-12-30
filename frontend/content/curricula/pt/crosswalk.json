@@ -11724,6 +11724,10 @@
    ],
    "by": "authored"
   },
+  "2:elision-apostrophe": {
+   "none": "The page teaches an Italian rule of writing (apostrophe after a dropped vowel, preposizioni articolate, colon and semicolon as Italian class 3 teaches them); this country's goals are served by its own pages.",
+   "by": "authored"
+  },
   "2:ei-sound-eg-egn": {
    "none": "a point of Norwegian spelling: the ei sound written ei, eg or egn",
    "by": "authored"
@@ -16039,6 +16043,10 @@
    ],
    "by": "authored"
   },
+  "3:joined-prepositions": {
+   "none": "The page teaches an Italian rule of writing (apostrophe after a dropped vowel, preposizioni articolate, colon and semicolon as Italian class 3 teaches them); this country's goals are served by its own pages.",
+   "by": "authored"
+  },
   "3:take-notes-and-sort": {
    "rows": [
     {
@@ -16417,6 +16425,10 @@
      "grade": "4"
     }
    ],
+   "by": "authored"
+  },
+  "3:colon-and-semicolon": {
+   "none": "The page teaches an Italian rule of writing (apostrophe after a dropped vowel, preposizioni articolate, colon and semicolon as Italian class 3 teaches them); this country's goals are served by its own pages.",
    "by": "authored"
   },
   "3:da-or-naar": {

@@ -774,6 +774,15 @@
   ],
   "1:abacus-tens-ones": [
    "1:tens-and-ones"
+  ],
+  "2:elision-apostrophe": [
+   "1:accents"
+  ],
+  "3:joined-prepositions": [
+   "2:articles-definite-indefinite"
+  ],
+  "3:colon-and-semicolon": [
+   "3:commas-in-lists"
   ]
  }
 }

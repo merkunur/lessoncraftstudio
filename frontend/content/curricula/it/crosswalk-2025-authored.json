@@ -19212,6 +19212,24 @@
     }
    ],
    "why": "Numbers to 30 are read from the two rods of the abacus, drawn on them and written with their tens and ones."
+  },
+  "2:elision-apostrophe": {
+   "rows": [
+    {
+     "id": "ITA25.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The apostrophe as the sign of a fallen vowel: l’albero, un’amica, but un amico."
+  },
+  "3:colon-and-semicolon": {
+   "rows": [
+    {
+     "id": "ITA25.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Punto e virgola and due punti in their work in the sentence, also before direct speech."
   }
  }
 }

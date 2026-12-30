@@ -8134,6 +8134,41 @@
     }
    ],
    "why": "A program with a repeat read and made shorter."
+  },
+  "2:elision-apostrophe": {
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child writes the apostrophe where a vowel has fallen and corrects words without it: spelling knowledge used in its own writing."
+  },
+  "3:joined-prepositions": {
+   "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Preposition and article become one word; the child chooses the form that agrees with the noun and uses it in a text."
+  },
+  "3:colon-and-semicolon": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two marks and their work: the colon announces a list, speech or an explanation, the semicolon parts two linked sentences."
   }
  },
  "none": {

@@ -7371,6 +7371,16 @@
    ],
    "by": "review"
   },
+  "2:elision-apostrophe": {
+   "rows": [
+    {
+     "id": "L.2.2.c",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "code"
+  },
   "2:ei-sound-eg-egn": {
    "none": "a point of Norwegian spelling: the ei sound written ei, eg or egn",
    "by": "review"
@@ -9511,6 +9521,16 @@
    "none": "the point names no standard of these documents (\"DE D3/4.4.4.c.3 / DE.3.5.5.3\")",
    "by": "code"
   },
+  "3:joined-prepositions": {
+   "rows": [
+    {
+     "id": "L.3.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "code"
+  },
   "3:take-notes-and-sort": {
    "rows": [
     {
@@ -9746,6 +9766,16 @@
   },
   "3:commas-in-lists": {
    "none": "the point names no standard of these documents (\"READINESS:commas-in-lists\")",
+   "by": "code"
+  },
+  "3:colon-and-semicolon": {
+   "rows": [
+    {
+     "id": "L.3.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "code"
   },
   "3:da-or-naar": {

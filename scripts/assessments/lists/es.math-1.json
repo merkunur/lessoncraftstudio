@@ -1,3 +1,213 @@
 {
- "$comment": "Rulings of the lane math-1, Mexican Spanish (kinds: lists/en.json, lists/fi.math-1.json). Only this lane's team writes here."
+ "$comment": "What the unit checks of the pairs of numbers and of measuring in primer grado take (es-units-trial, 2026-12-30). Laid over lists/es.json by build-checks.js. Written by stage-p/tools-units/checks-list.js; UM2 writes this file again with all units of the class.",
+ "listenMark": "^(es1-mat-|year-1-math)",
+ "pickCards": {
+  "es1-mat-parejas-10|K-414": {
+   "A": [
+    "^(?=.*Son\\s*6\\s*en\\s*total\\.\\s*¿Qué\\s*número\\s*falta\\?).*→\\s*4$",
+    "^(?=.*¿Cuál\\s*ficha\\s*de\\s*dominó\\s*tiene\\s*5\\s*puntos\\s*en\\s*total\\?).*→\\s*la\\s*ficha\\s*con\\s*4\\s*y\\s*1$"
+   ],
+   "B": [
+    "^(?=.*Son\\s*6\\s*en\\s*total\\.\\s*¿Qué\\s*número\\s*falta\\?).*→\\s*5$",
+    "^(?=.*¿Cuál\\s*ficha\\s*de\\s*dominó\\s*tiene\\s*6\\s*puntos\\s*en\\s*total\\?).*→\\s*la\\s*ficha\\s*con\\s*5\\s*y\\s*1$"
+   ]
+  },
+  "es1-mat-parejas-10|K-416": {
+   "A": [
+    "^(?=.*Son\\s*8\\s*en\\s*total\\.\\s*¿Qué\\s*número\\s*falta\\?).*→\\s*5$",
+    "^(?=.*Son\\s*7\\s*en\\s*total\\.\\s*¿Qué\\s*número\\s*falta\\?).*→\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Son\\s*8\\s*en\\s*total\\.\\s*¿Qué\\s*número\\s*falta\\?).*→\\s*6$",
+    "^(?=.*Son\\s*7\\s*en\\s*total\\.\\s*¿Qué\\s*número\\s*falta\\?).*→\\s*3$"
+   ]
+  },
+  "es1-mat-parejas-10|K-457": {
+   "A": [
+    "^(?=.*Son\\s*10\\s*fichas\\.\\s*¿Cuántas\\s*no\\s*ves\\?).*→\\s*4$",
+    "^(?=.*Son\\s*8\\s*fichas\\.\\s*¿Cuántas\\s*no\\s*ves\\?).*→\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Son\\s*10\\s*fichas\\.\\s*¿Cuántas\\s*no\\s*ves\\?).*→\\s*2$",
+    "^(?=.*Son\\s*8\\s*fichas\\.\\s*¿Cuántas\\s*no\\s*ves\\?).*→\\s*3$"
+   ]
+  },
+  "es1-mat-parejas-10|G1-106": {
+   "A": [
+    "^(?=.*Aquí\\s*hay\\s*3\\.\\s*¿Cuántos\\s*faltan\\s*para\\s*llegar\\s*a\\s*10\\?).*→\\s*7$",
+    "^(?=.*¿Qué\\s*pareja\\s*forma\\s*10\\?).*→\\s*8\\s*y\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Aquí\\s*hay\\s*4\\.\\s*¿Cuántos\\s*faltan\\s*para\\s*llegar\\s*a\\s*10\\?).*→\\s*6$",
+    "^(?=.*¿Qué\\s*pareja\\s*forma\\s*10\\?).*→\\s*7\\s*y\\s*3$"
+   ]
+  },
+  "es1-mat-parejas-10|G1-266": {
+   "A": [
+    "^(?=.*¿Qué\\s*número\\s*falta\\?).*→\\s*8$",
+    "^(?=.*¿Qué\\s*número\\s*va\\s*hasta\\s*arriba\\?).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*¿Qué\\s*número\\s*falta\\?).*→\\s*7$",
+    "^(?=.*¿Qué\\s*número\\s*va\\s*hasta\\s*arriba\\?).*→\\s*10$"
+   ]
+  },
+  "es1-mat-medir|G1-140": {
+   "A": [
+    "^(?=.*¿Cuál\\s*tira\\s*es\\s*la\\s*más\\s*larga\\?).*→\\s*B$",
+    "^(?=.*¿Cuál\\s*tira\\s*es\\s*la\\s*más\\s*corta\\?).*→\\s*A$"
+   ],
+   "B": [
+    "^(?=.*¿Cuál\\s*tira\\s*es\\s*la\\s*más\\s*larga\\?).*→\\s*A$",
+    "^(?=.*¿Cuál\\s*tira\\s*es\\s*la\\s*más\\s*corta\\?).*→\\s*C$"
+   ]
+  },
+  "es1-mat-medir|K-164": {
+   "A": [
+    "^(?=.*¿Cabe\\s*la\\s*mesa\\s*en\\s*el\\s*hueco\\?).*→\\s*No\\s*cabe\\.$",
+    "^(?=.*¿Cabe\\s*el\\s*sillón\\s*en\\s*el\\s*hueco\\?).*→\\s*Sí,\\s*y\\s*sobra\\s*lugar\\.$"
+   ],
+   "B": [
+    "^(?=.*¿Cabe\\s*la\\s*cama\\s*en\\s*el\\s*hueco\\?).*→\\s*Sí,\\s*y\\s*sobra\\s*lugar\\.$",
+    "^(?=.*¿Cabe\\s*el\\s*librero\\s*en\\s*el\\s*hueco\\?).*→\\s*No\\s*cabe\\.$"
+   ]
+  },
+  "es1-mat-medir|G1-574": {
+   "A": [
+    "^(?=.*¿Dónde\\s*se\\s*midió\\s*bien\\s*el\\s*palito\\?).*→\\s*cuadros\\s*de\\s*orilla\\s*a\\s*orilla,\\s*sin\\s*huecos$",
+    "^(?=.*¿Cuántos\\s*cuadros\\s*mide\\s*el\\s*listón\\?).*→\\s*7$"
+   ],
+   "B": [
+    "^(?=.*¿Dónde\\s*se\\s*midió\\s*bien\\s*la\\s*bufanda\\?).*→\\s*cuadros\\s*de\\s*orilla\\s*a\\s*orilla,\\s*sin\\s*huecos$",
+    "^(?=.*¿Cuántos\\s*cuadros\\s*mide\\s*el\\s*lápiz\\?).*→\\s*8$"
+   ]
+  },
+  "es1-mat-medir|G1-676": {
+   "A": [
+    "^(?=.*Mides\\s*una\\s*tira\\s*con\\s*clips\\.\\s*Luego\\s*mides\\s*la\\s*misma\\s*tira\\s*con\\s*frijoles\\.\\s*¿De\\s*qué\\s*necesitas\\s*más\\?).*→\\s*frijoles$",
+    "^(?=.*El\\s*lápiz\\s*de\\s*Ana\\s*mide\\s*6\\s*clips\\.\\s*El\\s*de\\s*Luis\\s*mide\\s*6\\s*frijoles\\.\\s*¿Qué\\s*lápiz\\s*es\\s*más\\s*largo\\?).*→\\s*el\\s*de\\s*Ana$"
+   ],
+   "B": [
+    "^(?=.*Mides\\s*una\\s*tira\\s*con\\s*clips\\.\\s*Luego\\s*mides\\s*la\\s*misma\\s*tira\\s*con\\s*cubos\\.\\s*¿De\\s*qué\\s*necesitas\\s*más\\?).*→\\s*cubos$",
+    "^(?=.*El\\s*popote\\s*de\\s*Hugo\\s*mide\\s*5\\s*cubos\\.\\s*El\\s*de\\s*Sara\\s*mide\\s*5\\s*clips\\.\\s*¿Qué\\s*popote\\s*es\\s*más\\s*largo\\?).*→\\s*el\\s*de\\s*Sara$"
+   ]
+  },
+  "es1-mat-medir|G1-911": {
+   "A": [
+    "^(?=.*¿Qué\\s*pesa\\s*menos,\\s*el\\s*sombrero\\s*o\\s*el\\s*libro\\?).*→\\s*el\\s*sombrero$",
+    "^(?=.*¿Qué\\s*dice\\s*la\\s*balanza\\?).*→\\s*El\\s*zapato\\s*pesa\\s*más\\.$"
+   ],
+   "B": [
+    "^(?=.*¿Qué\\s*pesa\\s*menos,\\s*el\\s*martillo\\s*o\\s*el\\s*guante\\?).*→\\s*el\\s*guante$",
+    "^(?=.*¿Qué\\s*dice\\s*la\\s*balanza\\?).*→\\s*La\\s*papa\\s*pesa\\s*más\\.$"
+   ]
+  }
+ },
+ "units": {
+  "es1-mat-parejas-10": {
+   "instruction": {
+    "K-414": "Mira el dibujo. Escribe el número o encierra la ficha correcta.",
+    "K-416": "Mira el dibujo y escribe el número que falta.",
+    "K-457": "Hay fichas escondidas debajo del vaso. Escribe cuántas son.",
+    "G1-106": "Escribe el número o encierra la pareja correcta.",
+    "G1-266": "Mira los ladrillos y escribe el número que falta."
+   },
+   "take": {
+    "K-414": 2,
+    "K-416": 2,
+    "K-457": 2,
+    "G1-106": 2,
+    "G1-266": 2
+   },
+   "seeds": {
+    "K-414": 3,
+    "K-416": 3,
+    "K-457": 3,
+    "G1-106": 3,
+    "G1-266": 3
+   },
+   "kindOnly": {
+    "K-414": "fk",
+    "K-416": "fk",
+    "K-457": "fk",
+    "G1-106": "fk",
+    "G1-266": "fk"
+   },
+   "keyAttr": {
+    "K-414": "mk",
+    "K-416": "mk",
+    "K-457": "mk",
+    "G1-106": "mk",
+    "G1-266": "mk"
+   },
+   "shapesOk": [
+    "K-414",
+    "K-416",
+    "K-457",
+    "G1-106",
+    "G1-266"
+   ],
+   "dropType": {
+    "K-273": "The part of this lesson takes its cards from its other sheet.",
+    "K-415": "The part of this lesson takes its cards from its other sheet.",
+    "G1-427": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "es1-mat-medir": {
+   "instruction": {
+    "G1-140": "Mira dónde empieza y dónde termina cada tira. Encierra la letra.",
+    "K-164": "El listón mide lo mismo que el mueble. Mira el hueco y encierra la respuesta.",
+    "G1-574": "Mira bien los cuadros. Encierra la medida bien hecha o escribe el número.",
+    "G1-676": "Piensa en el largo de cada pieza. Encierra la respuesta correcta.",
+    "G1-911": "Mira la balanza y encierra la respuesta correcta."
+   },
+   "take": {
+    "G1-140": 2,
+    "K-164": 2,
+    "G1-574": 2,
+    "G1-676": 2,
+    "G1-911": 2
+   },
+   "seeds": {
+    "G1-140": 3,
+    "K-164": 3,
+    "G1-574": 3,
+    "G1-676": 3,
+    "G1-911": 3
+   },
+   "kindOnly": {
+    "G1-140": "fk",
+    "K-164": "fk",
+    "G1-574": "fk",
+    "G1-676": "fk",
+    "G1-911": "fk"
+   },
+   "keyAttr": {
+    "G1-140": "mk",
+    "K-164": "mk",
+    "G1-574": "mk",
+    "G1-676": "mk",
+    "G1-911": "mk"
+   },
+   "shapesOk": [
+    "G1-140",
+    "K-164",
+    "G1-574",
+    "G1-676",
+    "G1-911"
+   ],
+   "dropType": {
+    "G1-139": "The part of this lesson takes its cards from its other sheet."
+   }
+  }
+ },
+ "drop": {
+  "es1-mat-parejas-10": {
+   "K:number-bonds-k#el-9-encuentro-todas-las-maneras": "[units-trial] Seen in the part the teacher watches at the end of this check."
+  },
+  "es1-mat-medir": {
+   "1:measure-length-units#cuartas-pies-y-pasos-primero-estimo": "[units-trial] Seen in the part the teacher watches at the end of this check.",
+   "K:heavy-light": "[units-trial] The comparison of two weights is asked with the balance (G1-911); carrying things with the arms is seen in the lesson itself."
+  }
+ }
 }

@@ -1,3 +1,137 @@
 {
- "$comment": "Mexican Spanish writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part."
+ "$comment": "Mexican Spanish writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part.",
+ "es1-mat-parejas-10": {
+  "type": "K-638",
+  "level": 2,
+  "taskA": "parejas-a",
+  "taskB": "parejas-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Mueve las cosas y di cada vez los dos números.",
+  "childNote": "Puedes volver a empezar cuando quieras.",
+  "teacherNote": "Llama al escritorio a un alumno a la vez mientras los demás trabajan. Con cinco o seis al día basta: para la evaluación B empieza desde la sesión 4. Pon las cosas sobre el escritorio y escribe tú las maneras que te dicta, una debajo de otra, para que las pueda revisar. Después de la segunda manera ya no ayudes; solo pregunta: “¿Hay más?” Una vez, justo después de que mueva algo, pregunta también: “Y ahora, ¿cuántos son en total?” Fíjate si contesta de inmediato o si vuelve a contar. “4 y 2” y “2 y 4” cuentan como dos maneras. Con al menos uno de cada lado, son cinco para los 6 crayones (1 y 5, 2 y 4, 3 y 3, 4 y 2, 5 y 1) y seis para las 7 taparroscas (1 y 6, 2 y 5, 3 y 4, 4 y 3, 5 y 2, 6 y 1). También las encontró todas quien dice tres y te explica que las otras son las mismas al revés. El grupo vacío se vale, pero no se exige.",
+  "ui": {
+   "observeLine": "Parte {part}: separar un número en dos grupos. El docente mira, escucha y valora con la rúbrica de sus páginas ({n} criterios, de 0 a 2 puntos cada uno)",
+   "obsScoreTitle": "Qué observar mientras el alumno separa",
+   "tpObsPart": "Separar un número en dos grupos",
+   "tpHow3Observe": "La última parte se valora mientras el alumno mueve las cosas, con la rúbrica de estas páginas: 0, 1 o 2 puntos por criterio.",
+   "tpObsLead": "Esta parte no se escribe: el alumno mueve y cuenta lo que hizo; tú miras y escuchas. Da 0, 1 o 2 puntos a cada criterio: elige el nivel cuya descripción corresponde a lo que ves y oyes. Valora igual la evaluación A y la B."
+  },
+  "points": [
+   {
+    "id": "maneras",
+    "name": "Encuentra las maneras de separar el número",
+    "kind": "content",
+    "label": "Maneras",
+    "notYet": {
+     "shows": "Separa las cosas una o dos veces y se detiene.",
+     "example": "“Así. Ya acabé.”"
+    },
+    "nearly": {
+     "shows": "Encuentra por lo menos tres maneras, pero se salta alguna o cuenta dos veces la misma.",
+     "example": "“Cuatro y dos, dos y cuatro, tres y tres… y otra vez cuatro y dos.”"
+    },
+    "secure": {
+     "shows": "Encuentra todas, casi siempre con un orden propio. Si repite una, se da cuenta.",
+     "example": "“Voy pasando uno por uno para que no se me olvide ninguna.”"
+    },
+    "next": {
+     "notYet": "Jueguen otra vez a brincar a los aros y escribe tú cada pareja que salga: sesión 1, “Separo el 5 y el 6”.",
+     "nearly": "Escribe sus maneras en papelitos, pónganlos en fila y busquen dónde falta uno: sesión 3, “El 9: encuentro todas las maneras”.",
+     "secure": "Pregúntale cuántas maneras habría con una cosa más, antes de probarlo."
+    }
+   },
+   {
+    "id": "partes",
+    "name": "Dice las dos partes y sabe el total",
+    "kind": "conventions",
+    "label": "Partes y total",
+    "notYet": {
+     "shows": "Dice el número de un solo grupo, o no sabe decir cuántos son en total.",
+     "example": "“Aquí dos.” “¿Y en total?” “No sé.”"
+    },
+    "nearly": {
+     "shows": "Dice los dos números, pero para decir el total vuelve a contar todo.",
+     "example": "“Dos y cuatro.” “¿Y en total?” “Espera, los cuento.”"
+    },
+    "secure": {
+     "shows": "Dice los dos números y, sin volver a contar, sabe que el total no cambia.",
+     "example": "“Son los mismos, nada más los moví.”"
+    },
+    "next": {
+     "notYet": "Tapa un grupo con la mano y pregúntale cuántos hay debajo: sesión 5, “¿Cuántos están escondidos?”.",
+     "nearly": "Cada vez que mueva algo, pregunta: “¿Puse más? ¿Quité alguno? Entonces, ¿cuántos son?”",
+     "secure": "Pídele que escriba las maneras en una casa con su techo y que se la explique a un compañero."
+    }
+   }
+  ]
+ },
+ "es1-mat-medir": {
+  "type": "G1-675",
+  "level": 2,
+  "taskA": "medir-a",
+  "taskB": "medir-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Primero di un número. Luego mide y di cuánto salió.",
+  "childNote": "Puedes contar en voz alta.",
+  "teacherNote": "Antes de empezar, pega en el piso, cerca de tu escritorio, una raya de cinta adhesiva de unos 2 metros. Para la evaluación B pega otra, un poco más corta o más larga. Trabaja con dos o tres alumnos a la vez mientras los demás trabajan. Con seis u ocho al día basta: para la evaluación B empieza desde la sesión 5. Antes de cada medida pregunta: “¿Cuánto crees que mide?” Apunta el número, pero no lo valores. Los pies van uno delante del otro, talón con punta, sobre la raya. Quien no mida con los pies puede usar cuartas o vueltas de la rueda.",
+  "ui": {
+   "observeLine": "Parte {part}: medir con cuartas y con pies. El docente mira, escucha y valora con la rúbrica de sus páginas ({n} criterios, de 0 a 2 puntos cada uno)",
+   "obsScoreTitle": "Qué observar mientras el alumno mide",
+   "tpObsPart": "Medir con cuartas y con pies",
+   "tpHow3Observe": "La última parte se valora mientras el alumno mide, con la rúbrica de estas páginas: 0, 1 o 2 puntos por criterio.",
+   "tpObsLead": "Esta parte no se escribe: el alumno mide y dice cuánto salió; tú miras y escuchas. Da 0, 1 o 2 puntos a cada criterio: elige el nivel cuya descripción corresponde a lo que ves y oyes. Valora igual la evaluación A y la B."
+  },
+  "points": [
+   {
+    "id": "fila",
+    "name": "Pone una unidad tras otra",
+    "kind": "content",
+    "label": "Medición",
+    "notYet": {
+     "shows": "Empieza en cualquier parte o deja espacios entre una cuarta y la siguiente.",
+     "example": "La mano salta hasta la mitad de la mesa."
+    },
+    "nearly": {
+     "shows": "Empieza en la orilla, pero hacia el final las cuartas se achican o se enciman.",
+     "example": "Las últimas dos manos casi se tapan."
+    },
+    "secure": {
+     "shows": "Empieza en la orilla, cada unidad toca a la anterior y termina de contar en la otra orilla.",
+     "example": "“El pulgar va aquí, donde llegó el meñique.”"
+    },
+    "next": {
+     "notYet": "Arreglen juntos una fila de cuadernos que tenga huecos: sesión 4, “Mido sin dejar huecos”.",
+     "nearly": "Marca con lápiz hasta dónde llega cada cuarta y pídele que la siguiente empiece en la marca.",
+     "secure": "Pídele que mida lo mismo con una unidad más corta y que diga antes si el número va a subir o a bajar."
+    }
+   },
+   {
+    "id": "resultado",
+    "name": "Dice el número con su unidad",
+    "kind": "conventions",
+    "label": "Resultado",
+    "notYet": {
+     "shows": "Dice un número que no corresponde a lo que contó, o no dice ninguno.",
+     "example": "“¡Mucho!”"
+    },
+    "nearly": {
+     "shows": "Dice el número correcto, pero sin unidad; la agrega cuando le preguntas.",
+     "example": "“Siete.” “¿Siete qué?” “Manos.”"
+    },
+    "secure": {
+     "shows": "Dice solo, sin que le preguntes, el número y la unidad.",
+     "example": "“La mesa mide siete cuartas.”"
+    },
+    "next": {
+     "notYet": "Cuenten juntos en voz alta mientras mide un compañero: sesión 3, “Cuartas, pies y pasos: primero estimo”.",
+     "nearly": "Pídele que complete “La mesa mide … cuartas” y luego “La raya mide … pies”.",
+     "secure": "Pídele que compare su resultado con el de un compañero y que explique por qué son diferentes."
+    }
+   }
+  ]
+ }
 }

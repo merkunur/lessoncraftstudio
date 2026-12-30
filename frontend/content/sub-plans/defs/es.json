@@ -1,4 +1,134 @@
 {
- "$comment": "The sub packs of this language: written by scripts/sub-plans/lists/build-es-defs.js and build-es-weeks.js (names: lists/es-lessons.js; pages and lessons: the lane files, lists/_lanes.js). Never edited by hand.",
- "packs": []
+ "$comment": "The sub packs of this language: ONE 45-minute lesson of REVIEW for one subject and one school year, for one time of year (written by scripts/sub-plans/lists/build-es-defs.js) or for one week of a plan (position 'week', written by scripts/sub-plans/lists/build-es-weeks.js, which also sets the order of this file). Everything else is filled by scripts/sub-plans/assemble.js. status 'pilot' = noindex and linked from nowhere.",
+ "packs": [
+  {
+   "id": "esmat1-early",
+   "slug": "suplencia-matematicas-primer-grado-primer-trimestre",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Suplencia de matemáticas, primer grado: primer trimestre",
+   "metaTitle": "Suplencia de matemáticas, primer grado, primer trimestre",
+   "metaDescription": "Suplencia de matemáticas, primer grado, primer trimestre: 45 minutos, 2 hojas y 2 hojas extra, solo repaso de lo visto. Con guía paso a paso para el suplente.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "El eco: aplaude varias veces, no más de diez, sin decir cuántas. Los alumnos escuchan con los ojos cerrados y enseñan el número con los dedos. Aplaude otra vez más rápido. Después de tres rondas aplaude un alumno."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-forward-missing",
+     "type": "K-019",
+     "pause": "¡De pie! Di un número hasta el 5: todos dan esa cantidad de saltos en su lugar, sin hacer ruido al caer. Terminen contando del 5 al 0 mientras se sientan."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-641"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "spare": true,
+     "together": "La fila cambia: pasan cinco alumnos al frente. El grupo los mira y cierra los ojos mientras dos cambian de lugar. ¿Quiénes se movieron? ¿En qué lugar estaban y en cuál quedaron?"
+    }
+   ]
+  },
+  {
+   "id": "esmat1-middle",
+   "slug": "suplencia-matematicas-primer-grado-segundo-trimestre",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Suplencia de matemáticas, primer grado: segundo trimestre",
+   "metaTitle": "Suplencia de matemáticas, primer grado, segundo trimestre",
+   "metaDescription": "Suplencia de matemáticas, primer grado, segundo trimestre: 45 minutos, 2 hojas y 2 hojas extra, solo repaso de lo visto. Con guía paso a paso para el suplente.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "El número secreto: escribe un número del 1 al 20 en un papel y guárdalo. El grupo hace preguntas que se contestan con sí o no: “¿Es menor que 10?” Ve tachando en una tira del pizarrón los que ya no pueden ser."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fluency-within-20",
+     "type": "G1-214",
+     "pause": "Marchen en su lugar: veinte pasos contados en voz alta. En el 20 todos se quedan como estatuas y respiran hondo."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-020"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Lluvia de palmadas: el grupo cuenta del 1 al 20, y en los números que dices al empezar no se habla, se aplaude. Empieza con uno solo, por ejemplo el 10. Luego agrega otros dos."
+    }
+   ]
+  },
+  {
+   "id": "esmat1-late",
+   "slug": "suplencia-matematicas-primer-grado-tercer-trimestre",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Suplencia de matemáticas, primer grado: tercer trimestre",
+   "metaTitle": "Suplencia de matemáticas, primer grado, tercer trimestre",
+   "metaDescription": "Suplencia de matemáticas, primer grado, tercer trimestre: 45 minutos, 2 hojas y 2 hojas extra, solo repaso de lo visto. Con guía paso a paso para el suplente.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "¿De cuántas formas se dice 15? Escribe el 15 en el pizarrón. En parejas buscan sumas y restas que den ese número. Junten seis u ocho y léanlas en voz alta. Al final escojan la que más los sorprendió."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:true-false-equations",
+     "type": "G1-443",
+     "pause": "Estírense: primero muy altos, luego muy anchos y al final hechos bolita. Tres respiraciones lentas y a sentarse."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:bar-graphs",
+     "type": "G1-144"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "spare": true,
+     "together": "Dibujo a ciegas: di cuatro instrucciones cortas, una por una, y que cada quien las dibuje sin ver lo de los demás: un cuadrado grande, un círculo adentro, dos líneas arriba, un punto a un lado. Comparen: ¿en qué se parecen y en qué no?"
+    }
+   ]
+  }
+ ]
 }

@@ -1,5 +1,167 @@
 {
- "units": [],
+ "units": [
+  {
+   "id": "es1-mat-parejas-10",
+   "slug": "juntar-separar-numeros-amigos-del-10-primer-grado",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Junto y separo: los amigos del 10",
+   "metaTitle": "Amigos del 10 primer grado: hojas para imprimir",
+   "metaDescription": "Los amigos del 10 en primer grado: {L} sesiones en {W} semanas para separar los números del 5 al 9, hallar lo que falta para 10 y armar pirámides.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#separo-el-5-y-el-6",
+     "types": [
+      "K-273",
+      "K-414"
+     ],
+     "tool": "part-whole-frame",
+     "activity": "chuffer.rail-decompose.k-oa-a-3",
+     "planDays": 2,
+     "exitType": "K-414"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#separo-el-7-y-el-8",
+     "types": [
+      "K-415",
+      "K-416"
+     ],
+     "tool": "rekenrek",
+     "activity": null,
+     "planDays": 2,
+     "exitType": "K-416"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#el-9-encuentro-todas-las-maneras",
+     "types": [
+      "K-417",
+      "K-638"
+     ],
+     "tool": null,
+     "activity": "clunks-lost-lunch.make-total.k-oa-a-3",
+     "planDays": 2,
+     "exitType": "K-417"
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "G1-106",
+      "G1-427"
+     ],
+     "tool": "ten-frame",
+     "activity": "numberbond.make-ten.k-oa-a-4",
+     "planDays": 2,
+     "exitType": "G1-427"
+    },
+    {
+     "point": "1:make-10",
+     "id": "1:make-10#cuantos-estan-escondidos",
+     "types": [
+      "K-457"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:number-walls",
+     "types": [
+      "G1-266"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "es1-mat-medir",
+   "slug": "medir-longitud-y-peso-primer-grado",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "¿Cuál es más largo? ¿Cuál pesa más?",
+   "metaTitle": "Medir longitud y masa primer grado: actividades",
+   "metaDescription": "Medir en primer grado: {L} sesiones en {W} semanas para comparar largos con un listón, con cuartas y con clips, y pesos con los brazos y la balanza.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-140"
+     ],
+     "tool": null,
+     "activity": "seriation.compare-length.1-md-a-1",
+     "planDays": 1
+    },
+    {
+     "point": "K:compare-with-a-strip",
+     "types": [
+      "K-164"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#cuartas-pies-y-pasos-primero-estimo",
+     "types": [
+      "G1-675"
+     ],
+     "tool": "unit-handle",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#mido-sin-dejar-huecos",
+     "types": [
+      "G1-139",
+      "G1-574"
+     ],
+     "tool": "measurement-bench",
+     "activity": "lay-units.measure.1-md-a-2",
+     "planDays": 2,
+     "exitType": "G1-574"
+    },
+    {
+     "point": "1:units-give-different-numbers",
+     "types": [
+      "G1-676"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-165"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:compare-weights",
+     "types": [
+      "G1-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  }
+ ],
  "plans": [],
  "$comment": "Secuencias didácticas para México (tercero de preescolar, primaria 1.º a 3.º, temas 3-4 años). Written from lists/es-*.json by scripts/units/year/place-ready-units.js --loc=es."
 }

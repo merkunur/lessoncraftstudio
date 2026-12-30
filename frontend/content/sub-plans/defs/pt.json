@@ -1,4 +1,134 @@
 {
- "$comment": "The sub packs of this language: written by scripts/sub-plans/lists/build-pt-defs.js and build-pt-weeks.js (names: lists/pt-lessons.js; pages and lessons: the lane files, lists/_lanes.js). Never edited by hand.",
- "packs": []
+ "$comment": "The sub packs of this language: ONE 45-minute lesson of REVIEW for one subject and one school year, for one time of year (written by scripts/sub-plans/lists/build-pt-defs.js) or for one week of a plan (position 'week', written by scripts/sub-plans/lists/build-pt-weeks.js, which also sets the order of this file). Everything else is filled by scripts/sub-plans/assemble.js. status 'pilot' = noindex and linked from nowhere.",
+ "packs": [
+  {
+   "id": "ptmat1-early",
+   "slug": "aula-substituicao-matematica-1-ano-inicio-do-ano",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Aula de substituição de matemática, 1º ano: início do ano",
+   "metaTitle": "Aula de substituição de matemática, 1º ano, início do ano",
+   "metaDescription": "Substituição, matemática, 1º ano, início do ano: 45 minutos, 2 fichas e 2 fichas extras, só revisão, com roteiro passo a passo para o professor substituto.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Quantas palmas? De costas para a turma, bata palmas devagar, de uma a dez vezes. Os alunos contam em silêncio e mostram o número com os dedos. Na quarta vez, quem bate as palmas é um aluno."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-groups",
+     "type": "K-641",
+     "pause": "Todos de pé! Diga um número até cinco: a turma dá esse número de pulinhos leves no lugar. Depois todos se sentam bem devagar, contando do cinco ao zero."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "spare": true,
+     "together": "Quem trocou de lugar? Cinco alunos fazem uma fila. A turma olha bem, fecha os olhos, e dois deles trocam de lugar. Quem trocou? Quem está agora no meio?"
+    }
+   ]
+  },
+  {
+   "id": "ptmat1-middle",
+   "slug": "aula-substituicao-matematica-1-ano-meio-do-ano",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Aula de substituição de matemática, 1º ano: meio do ano",
+   "metaTitle": "Aula de substituição de matemática, 1º ano, meio do ano",
+   "metaDescription": "Substituição, matemática, 1º ano, meio do ano: 45 minutos, 2 fichas e 2 fichas extras, só revisão, com roteiro passo a passo para o professor substituto.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Adivinhe o número: escreva um número até 20 em um papel e dobre. A turma faz perguntas que só se respondem com sim ou não: “É maior que 10?” Anote na lousa o que já se sabe."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-on",
+     "type": "K-444",
+     "pause": "Marcha no lugar: vinte passos, contados juntos em voz alta. No vinte, todos viram estátua e respiram fundo."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:take-away",
+     "type": "K-451"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Quanto falta para dez? Em duplas, um aluno mostra alguns dedos e o outro mostra quantos faltam para 10. Depois de cinco rodadas, trocam de papel."
+    }
+   ]
+  },
+  {
+   "id": "ptmat1-late",
+   "slug": "aula-substituicao-matematica-1-ano-fim-do-ano",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Aula de substituição de matemática, 1º ano: fim do ano",
+   "metaTitle": "Aula de substituição de matemática, 1º ano, fim do ano",
+   "metaDescription": "Substituição, matemática, 1º ano, fim do ano: 45 minutos, 2 fichas e 2 fichas extras, só revisão, com roteiro passo a passo para o professor substituto.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "spare": true,
+     "together": "O número do dia: escreva 18 na lousa. Em duplas, os alunos procuram contas que dão 18, quantas conseguirem. Escreva oito delas e leiam juntos. Qual foi a mais surpreendente?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:true-false-equations",
+     "type": "G1-443",
+     "pause": "Vamos esticar o corpo: primeiro bem alto, depois bem largo. Agora, bem pequenininhos! Três respirações lentas, e todos se sentam."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-walls",
+     "type": "G1-246"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "spare": true,
+     "together": "Mais comprido ou mais curto que a carteira? Diga o nome de uma coisa da sala que dá para carregar. Quem acha que é mais comprida abre os braços; quem acha que é mais curta junta as mãos. No fim, levem as duas mais difíceis até a carteira e confiram, começando na mesma borda."
+    }
+   ]
+  }
+ ]
 }

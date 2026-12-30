@@ -1,5 +1,175 @@
 {
- "units": [],
+ "units": [
+  {
+   "id": "pt1-mat-amigos-do-10",
+   "slug": "juntar-separar-numeros-amigos-do-10-1-ano",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Junto e separo: os amigos do 10",
+   "metaTitle": "Amigos do 10 no 1º ano: atividades para imprimir",
+   "metaDescription": "Amigos do 10 no 1º ano: {L} aulas com atividades em {W} semanas para separar os números de 5 a 9, descobrir o que falta para 10 e montar pirâmides.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#separo-o-5-e-o-6",
+     "types": [
+      "K-273",
+      "K-414"
+     ],
+     "tool": "part-whole-frame",
+     "activity": "chuffer.rail-decompose.k-oa-a-3",
+     "planDays": 2,
+     "exitType": "K-414"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#separo-o-7-e-o-8",
+     "types": [
+      "K-415",
+      "K-416"
+     ],
+     "tool": "rekenrek",
+     "activity": null,
+     "planDays": 2,
+     "exitType": "K-416"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#o-9-acho-todos-os-jeitos",
+     "types": [
+      "K-417",
+      "K-638"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "exitType": "K-417"
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "G1-106",
+      "G1-427"
+     ],
+     "tool": "ten-frame",
+     "activity": null,
+     "planDays": 1,
+     "exitType": "G1-427"
+    },
+    {
+     "point": "1:make-10",
+     "id": "1:make-10#quantas-estao-escondidas",
+     "types": [
+      "K-457"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "K-457"
+     ],
+     "avoid": [
+      "decomposicao-de-numeros-facil-4-de-julho-k457-5"
+     ]
+    },
+    {
+     "point": "1:number-walls",
+     "types": [
+      "G1-266"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "pt1-mat-medidas",
+   "slug": "comprido-pesado-cabe-mais-medidas-1-ano",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Mais comprido, mais pesado, cabe mais",
+   "metaTitle": "Medidas no 1º ano: comprimento, massa e capacidade",
+   "metaDescription": "Medidas no 1º ano: {L} aulas com atividades em {W} semanas para comparar comprimentos, massas e capacidades com o corpo, uma tira de papel, a balança e copos.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-140"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:compare-with-a-strip",
+     "types": [
+      "K-164"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#palmos-pes-e-passos-primeiro-estimo",
+     "types": [
+      "G1-675"
+     ],
+     "tool": "unit-handle",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#meco-sem-deixar-espaco",
+     "types": [
+      "G1-139",
+      "G1-574"
+     ],
+     "tool": "measurement-bench",
+     "activity": "lay-units.measure.1-md-a-2",
+     "planDays": 2,
+     "exitType": "G1-574",
+     "avoid": [
+      "medidas-inverno-g1139-3",
+      "medidas-pascoa-pb-g1139-6",
+      "medidas-facil-4-de-julho-g1139-5"
+     ]
+    },
+    {
+     "point": "1:compare-weights",
+     "types": [
+      "G1-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:which-holds-more",
+     "types": [
+      "K-885"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EF01MA15"
+     ],
+     "standardsRel": {
+      "EF01MA15": "teaches"
+     }
+    }
+   ],
+   "weeks": 2
+  }
+ ],
  "plans": [],
  "$comment": "Sequências didáticas para o Brasil (educação infantil 5 anos, 1º a 3º ano, temas 3-4 anos). Written from lists/pt-*.json by scripts/units/year/place-ready-units.js --loc=pt."
 }

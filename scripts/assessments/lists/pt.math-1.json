@@ -1,3 +1,184 @@
 {
- "$comment": "Rulings of the lane math-1, Brazilian Portuguese (kinds: lists/en.json, lists/fi.math-1.json). Only this lane's team writes here."
+ "$comment": "What the unit checks of the pairs of numbers and of the measures in 1º ano take (pt-units-trial, 2026-12-30). Laid over lists/pt.json by build-checks.js. Written by stage-p/tools-units/checks-list.js; UM2 writes this file again with all units of the class.",
+ "listenMark": "^(pt1-mat-|year-1-math)",
+ "capitals": {
+  "pt1-mat-amigos-do-10": "on: March, the class reads capitals only (letra bastão)"
+ },
+ "pickCards": {
+  "pt1-mat-amigos-do-10|K-416": {
+   "A": [
+    "^(?=.*São\\s*7\\s*ao\\s*todo\\.\\s*Que\\s*número\\s*falta\\?).*→\\s*2$",
+    "^(?=.*Qual\\s*peça\\s*de\\s*dominó\\s*tem\\s*8\\s*pontos\\s*ao\\s*todo\\?).*→\\s*a\\s*peça\\s*com\\s*5\\s*e\\s*3$"
+   ],
+   "B": [
+    "^(?=.*São\\s*8\\s*ao\\s*todo\\.\\s*Que\\s*número\\s*falta\\?).*→\\s*5$",
+    "^(?=.*Qual\\s*peça\\s*de\\s*dominó\\s*tem\\s*7\\s*pontos\\s*ao\\s*todo\\?).*→\\s*a\\s*peça\\s*com\\s*2\\s*e\\s*5$"
+   ]
+  },
+  "pt1-mat-amigos-do-10|K-457": {
+   "A": [
+    "^(?=.*São\\s*9\\s*tampinhas\\s*ao\\s*todo\\.\\s*Quantas\\s*estão\\s*embaixo\\s*do\\s*copo\\?).*→\\s*4$",
+    "^(?=.*São\\s*7\\s*tampinhas\\s*ao\\s*todo\\.\\s*Quantas\\s*estão\\s*embaixo\\s*do\\s*copo\\?).*→\\s*3$"
+   ],
+   "B": [
+    "^(?=.*São\\s*8\\s*tampinhas\\s*ao\\s*todo\\.\\s*Quantas\\s*estão\\s*embaixo\\s*do\\s*copo\\?).*→\\s*4$",
+    "^(?=.*São\\s*9\\s*tampinhas\\s*ao\\s*todo\\.\\s*Quantas\\s*estão\\s*embaixo\\s*do\\s*copo\\?).*→\\s*3$"
+   ]
+  },
+  "pt1-mat-amigos-do-10|G1-106": {
+   "A": [
+    "^(?=.*Aqui\\s*há\\s*4\\s*bolinhas\\.\\s*Quantas\\s*faltam\\s*para\\s*chegar\\s*a\\s*10\\?).*→\\s*6$",
+    "^(?=.*Qual\\s*par\\s*forma\\s*10\\?).*→\\s*1\\s*e\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Aqui\\s*há\\s*3\\s*bolinhas\\.\\s*Quantas\\s*faltam\\s*para\\s*chegar\\s*a\\s*10\\?).*→\\s*7$",
+    "^(?=.*Qual\\s*par\\s*forma\\s*10\\?).*→\\s*4\\s*e\\s*6$"
+   ]
+  },
+  "pt1-mat-amigos-do-10|G1-266": {
+   "A": [
+    "^(?=.*Que\\s*número\\s*entra\\s*no\\s*lugar\\s*do\\s*ponto\\s*de\\s*interrogação\\?).*→\\s*7$",
+    "^(?=.*Que\\s*número\\s*fica\\s*no\\s*topo\\s*da\\s*pirâmide\\?).*→\\s*10$"
+   ],
+   "B": [
+    "^(?=.*Que\\s*número\\s*entra\\s*no\\s*lugar\\s*do\\s*ponto\\s*de\\s*interrogação\\?).*→\\s*8$",
+    "^(?=.*Que\\s*número\\s*fica\\s*no\\s*topo\\s*da\\s*pirâmide\\?).*→\\s*9$"
+   ]
+  },
+  "pt1-mat-medidas|K-164": {
+   "A": [
+    "^(?=.*A\\s*marca\\s*mostra\\s*a\\s*largura\\s*do\\s*sofá\\.\\s*Cabe\\s*entre\\s*as\\s*paredes\\?).*→\\s*Não\\s*cabe\\.$",
+    "^(?=.*Embaixo\\s*de\\s*cada\\s*fita\\s*há\\s*uma\\s*tira\\s*com\\s*o\\s*comprimento\\s*dela\\.\\s*Qual\\s*fita\\s*é\\s*mais\\s*comprida\\?).*→\\s*a\\s*fita\\s*com\\s*muitas\\s*ondas$"
+   ],
+   "B": [
+    "^(?=.*A\\s*marca\\s*mostra\\s*a\\s*largura\\s*da\\s*cômoda\\.\\s*Cabe\\s*entre\\s*as\\s*paredes\\?).*→\\s*Sobra\\s*espaço\\.$",
+    "^(?=.*Embaixo\\s*de\\s*cada\\s*fita\\s*há\\s*uma\\s*tira\\s*com\\s*o\\s*comprimento\\s*dela\\.\\s*Qual\\s*fita\\s*é\\s*mais\\s*comprida\\?).*→\\s*a\\s*fita\\s*ondulada$"
+   ]
+  },
+  "pt1-mat-medidas|G1-574": {
+   "A": [
+    "^(?=.*Qual\\s*cachecol\\s*foi\\s*bem\\s*medido\\?).*→\\s*quadradinhos\\s*de\\s*uma\\s*ponta\\s*à\\s*outra,\\s*sem\\s*espaço$",
+    "^(?=.*Quantos\\s*quadradinhos\\s*mede\\s*o\\s*lápis\\?).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Qual\\s*lápis\\s*foi\\s*bem\\s*medido\\?).*→\\s*quadradinhos\\s*de\\s*uma\\s*ponta\\s*à\\s*outra,\\s*sem\\s*espaço$",
+    "^(?=.*Quantos\\s*quadradinhos\\s*mede\\s*o\\s*cachecol\\?).*→\\s*8$"
+   ]
+  },
+  "pt1-mat-medidas|G1-911": {
+   "A": [
+    "^(?=.*O\\s*que\\s*é\\s*mais\\s*leve,\\s*o\\s*balão\\s*ou\\s*a\\s*maçã\\?).*→\\s*o\\s*balão$",
+    "^(?=.*A\\s*laranja\\s*e\\s*a\\s*banana\\s*estão\\s*na\\s*balança\\.\\s*O\\s*que\\s*ela\\s*mostra\\?).*→\\s*As\\s*duas\\s*pesam\\s*o\\s*mesmo\\.$"
+   ],
+   "B": [
+    "^(?=.*O\\s*que\\s*é\\s*mais\\s*leve,\\s*o\\s*martelo\\s*ou\\s*o\\s*chapéu\\?).*→\\s*o\\s*chapéu$",
+    "^(?=.*A\\s*luva\\s*e\\s*a\\s*meia\\s*estão\\s*na\\s*balança\\.\\s*O\\s*que\\s*ela\\s*mostra\\?).*→\\s*As\\s*duas\\s*pesam\\s*o\\s*mesmo\\.$"
+   ]
+  },
+  "pt1-mat-medidas|K-885": {
+   "A": [
+    "^(?=.*Onde\\s*cabe\\s*mais\\s*água\\?).*→\\s*a\\s*banheira$",
+    "^(?=.*Em\\s*qual\\s*vasilha\\s*cabe\\s*mais\\s*água\\?).*→\\s*a\\s*vasilha\\s*baixa:\\s*8\\s*copos$"
+   ],
+   "B": [
+    "^(?=.*Onde\\s*cabe\\s*mais\\s*água\\?).*→\\s*a\\s*pia$",
+    "^(?=.*Em\\s*qual\\s*vasilha\\s*cabe\\s*mais\\s*água\\?).*→\\s*a\\s*vasilha\\s*baixa:\\s*9\\s*copos$"
+   ]
+  }
+ },
+ "units": {
+  "pt1-mat-amigos-do-10": {
+   "instruction": {
+    "K-416": "Olhe o desenho. Escreva o número ou circule a peça certa.",
+    "K-457": "Conte o que você vê e escreva quantas estão escondidas.",
+    "G1-106": "Escreva o número ou circule o par certo.",
+    "G1-266": "Olhe os tijolos e escreva o número que falta."
+   },
+   "take": {
+    "K-416": 2,
+    "K-457": 2,
+    "G1-106": 2,
+    "G1-266": 2
+   },
+   "seeds": {
+    "K-416": 3,
+    "K-457": 3,
+    "G1-106": 3,
+    "G1-266": 3
+   },
+   "kindOnly": {
+    "K-416": "fk",
+    "K-457": "fk",
+    "G1-106": "fk",
+    "G1-266": "fk"
+   },
+   "keyAttr": {
+    "K-416": "mk",
+    "K-457": "mk",
+    "G1-106": "mk",
+    "G1-266": "mk"
+   },
+   "shapesOk": [
+    "K-416",
+    "K-457",
+    "G1-106",
+    "G1-266"
+   ],
+   "dropType": {
+    "K-415": "The part of this lesson takes its cards from its other sheet.",
+    "G1-427": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "pt1-mat-medidas": {
+   "instruction": {
+    "K-164": "Olhe as tiras de papel. Elas ajudam a comparar. Circule a resposta certa.",
+    "G1-574": "Olhe bem os quadradinhos. Circule a medida bem feita ou escreva o número.",
+    "G1-911": "Olhe a balança e circule a resposta certa.",
+    "K-885": "Imagine tudo cheio de água. Circule onde cabe mais."
+   },
+   "take": {
+    "K-164": 2,
+    "G1-574": 2,
+    "G1-911": 2,
+    "K-885": 2
+   },
+   "seeds": {
+    "K-164": 3,
+    "G1-574": 3,
+    "G1-911": 3,
+    "K-885": 3
+   },
+   "kindOnly": {
+    "K-164": "fk",
+    "G1-574": "fk",
+    "G1-911": "fk",
+    "K-885": "fk"
+   },
+   "keyAttr": {
+    "K-164": "mk",
+    "G1-574": "mk",
+    "G1-911": "mk",
+    "K-885": "mk"
+   },
+   "shapesOk": [
+    "K-164",
+    "G1-574",
+    "G1-911",
+    "K-885"
+   ],
+   "dropType": {
+    "G1-139": "The part of this lesson takes its cards from its other sheet."
+   }
+  }
+ },
+ "drop": {
+  "pt1-mat-amigos-do-10": {
+   "K:number-bonds-k#separo-o-5-e-o-6": "[units-trial] The watched part at the end separates 6 or 7 things into two groups: the same step.",
+   "K:number-bonds-k#o-9-acho-todos-os-jeitos": "[units-trial] Seen in the part the teacher watches at the end of this check."
+  },
+  "pt1-mat-medidas": {
+   "1:measure-length-units": "[units-trial] Counting the squares under a drawing is asked in the part of the lesson “Meço sem deixar espaço”.",
+   "1:measure-length-units#palmos-pes-e-passos-primeiro-estimo": "[units-trial] Seen in the part the teacher watches at the end of this check."
+  }
+ }
 }

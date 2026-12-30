@@ -1,3 +1,137 @@
 {
- "$comment": "Brazilian Portuguese writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part."
+ "$comment": "Brazilian Portuguese writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part.",
+ "pt1-mat-amigos-do-10": {
+  "type": "K-638",
+  "level": 2,
+  "taskA": "amigos-a",
+  "taskB": "amigos-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Separe os objetos e diga cada vez os dois números.",
+  "childNote": "Você pode mudar de ideia e começar de novo.",
+  "teacherNote": "Chame um aluno de cada vez à sua mesa, enquanto os outros trabalham. Quatro ou cinco alunos por dia bastam: na avaliação B, comece já durante as aulas 4 a 6. Ponha os objetos na mesa e escreva você mesmo os jeitos que o aluno diz, um embaixo do outro, para ele poder rever. Depois do segundo jeito não ajude: pergunte só “Tem mais algum?”. Uma vez, logo depois de o aluno mudar os grupos, pergunte também: “E agora, quantos são ao todo?”. Veja se ele responde na hora ou conta tudo de novo. Para contar os jeitos: “4 e 2” e “2 e 4” são dois jeitos diferentes. Com pelo menos um objeto de cada lado, são cinco para as 6 tampinhas (1 e 5, 2 e 4, 3 e 3, 4 e 2, 5 e 1) e seis para os 7 lápis (1 e 6, 2 e 5, 3 e 4, 4 e 3, 5 e 2, 6 e 1). Também achou todos quem diz três e explica que os outros são os mesmos, virados. O grupo vazio pode entrar, mas não é obrigatório.",
+  "ui": {
+   "observeLine": "Parte {part}: separar um número em dois grupos. O professor olha, escuta e anota nas páginas do professor ({n} pontos para observar).",
+   "obsScoreTitle": "O que você observa enquanto o aluno separa",
+   "tpObsPart": "Separar um número em dois grupos",
+   "tpHow3Observe": "A última parte se avalia enquanto o aluno separa os objetos, com a grade destas páginas: 0, 1 ou 2 pontos para cada critério.",
+   "tpObsLead": "Esta parte não se escreve: o aluno faz e conta, você olha e escuta. Dê 0, 1 ou 2 pontos a cada critério: escolha o nível que descreve o que você vê e ouve. Avalie do mesmo jeito a avaliação A e a B."
+  },
+  "points": [
+   {
+    "id": "jeitos",
+    "name": "Acha os jeitos de separar o número",
+    "kind": "content",
+    "label": "Jeitos",
+    "notYet": {
+     "shows": "Separa os objetos uma ou duas vezes e para.",
+     "example": "“Assim. Acabei.”"
+    },
+    "nearly": {
+     "shows": "Acha pelo menos três jeitos, mas falta algum, ou conta o mesmo jeito duas vezes.",
+     "example": "“Quatro e dois, dois e quatro, três e três… e quatro e dois.”"
+    },
+    "secure": {
+     "shows": "Acha todos os jeitos, quase sempre em uma ordem dele. Se repete algum, percebe.",
+     "example": "“Eu passo um de cada vez, assim não esqueço nenhum.”"
+    },
+    "next": {
+     "notYet": "Voltem à brincadeira dos lápis escondidos e escreva você cada par que aparece: aula 1, “Separo o 5 e o 6”.",
+     "nearly": "Escreva os jeitos dele em tiras de papel, ponham em ordem e procurem o buraco: aula 3, “O 9: acho todos os jeitos”.",
+     "secure": "Pergunte quantos jeitos haverá com um objeto a mais, antes de experimentar."
+    }
+   },
+   {
+    "id": "partes",
+    "name": "Diz as duas partes e sabe o todo",
+    "kind": "conventions",
+    "label": "Partes e todo",
+    "notYet": {
+     "shows": "Diz o número de um grupo só ou não sabe dizer quantos são ao todo.",
+     "example": "“Aqui dois.” “E ao todo?” “Não sei.”"
+    },
+    "nearly": {
+     "shows": "Diz os dois números, mas conta tudo de novo para dizer quantos são ao todo.",
+     "example": "“Dois e quatro.” “E ao todo?” “Espera, vou contar.”"
+    },
+    "secure": {
+     "shows": "Diz os dois números e sabe, sem contar de novo, que o todo não mudou.",
+     "example": "“É sempre igual, eu só mudei de lugar.”"
+    },
+    "next": {
+     "notYet": "Usem o cabide com os prendedores e digam o todo a cada mudança: aula 2, “Separo o 7 e o 8”.",
+     "nearly": "Depois de cada mudança, pergunte: “Entrou algum? Saiu algum? Então quantos são?”",
+     "secure": "Peça que escreva os jeitos em uma casinha com telhado e explique a casinha a um colega."
+    }
+   }
+  ]
+ },
+ "pt1-mat-medidas": {
+  "type": "G1-675",
+  "level": 2,
+  "taskA": "medidas-a",
+  "taskB": "medidas-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Diga primeiro um número, depois meça e conte quanto deu.",
+  "childNote": "Você pode contar em voz alta.",
+  "teacherNote": "Trabalhe com dois ou três alunos de cada vez, enquanto os outros fazem as partes com os desenhos. Antes de cada medida, pergunte: “Quanto você acha que vai dar?”. Anote o palpite, mas não avalie. O aluno coloca um pé logo na frente do outro, no chão, junto da porta ou do armário. Se a sua sala não tem uma dessas coisas, escolha outra de tamanho parecido. Quem não mede com os pés pode usar outra parte do corpo ou uma volta da roda da cadeira.",
+  "ui": {
+   "observeLine": "Parte {part}: medir com palmos e com pés. O professor olha, escuta e anota nas páginas do professor ({n} pontos para observar).",
+   "obsScoreTitle": "O que você observa enquanto o aluno mede",
+   "tpObsPart": "Medir com palmos e com pés",
+   "tpHow3Observe": "A última parte se avalia enquanto o aluno mede, com a grade destas páginas: 0, 1 ou 2 pontos para cada critério.",
+   "tpObsLead": "Esta parte não se escreve: o aluno faz e conta, você olha e escuta. Dê 0, 1 ou 2 pontos a cada critério: escolha o nível que descreve o que você vê e ouve. Avalie do mesmo jeito a avaliação A e a B."
+  },
+  "points": [
+   {
+    "id": "medida",
+    "name": "Põe as unidades uma depois da outra",
+    "kind": "content",
+    "label": "Medida",
+    "notYet": {
+     "shows": "Começa em um lugar qualquer ou deixa espaço entre um palmo e outro.",
+     "example": "A mão pula meia carteira para a frente."
+    },
+    "nearly": {
+     "shows": "Começa na borda, mas no fim os palmos encolhem ou ficam um em cima do outro.",
+     "example": "As duas últimas mãos se cobrem pela metade."
+    },
+    "secure": {
+     "shows": "Começa na borda, cada unidade encosta na anterior e a conta acaba na outra borda.",
+     "example": "“O polegar entra aqui, onde o mindinho parou.”"
+    },
+    "next": {
+     "notYet": "Consertem juntos uma fila de clipes com espaços: aula 4, “Meço sem deixar espaço”.",
+     "nearly": "Marque com lápis onde cada palmo termina e faça a mão recomeçar na marca.",
+     "secure": "Peça que meça a mesma coisa com uma unidade menor e pergunte antes se o número vai aumentar ou diminuir."
+    }
+   },
+   {
+    "id": "resultado",
+    "name": "Diz o número junto com a unidade",
+    "kind": "conventions",
+    "label": "Resultado",
+    "notYet": {
+     "shows": "Diz um número que não combina com o que contou, ou não diz nenhum.",
+     "example": "“Deu muito!”"
+    },
+    "nearly": {
+     "shows": "Diz o número certo, mas a unidade só vem quando você pergunta.",
+     "example": "“Sete.” “Sete o quê?” “Palmos.”"
+    },
+    "secure": {
+     "shows": "Diz sem ajuda o número e a unidade; se sobra um pedacinho, conta também isso.",
+     "example": "“São sete palmos e mais um pedacinho.”"
+    },
+    "next": {
+     "notYet": "Contem juntos em voz alta enquanto um colega mede: aula 3, “Palmos, pés e passos: primeiro estimo”.",
+     "nearly": "Peça que complete a frase “A carteira mede … palmos” e depois “A porta mede … pés”.",
+     "secure": "Peça que compare o resultado com o de um colega e explique por que é diferente."
+    }
+   }
+  ]
+ }
 }

@@ -1,5 +1,136 @@
 {
  "$comment": "Teacher notes of the units, language es: the merge of scripts/units/notes/es-*.js (node scripts/units/notes/apply.js). Do not edit by hand.",
  "locale": "es",
- "points": {}
+ "points": {
+  "1:measure-length-units": {
+   "title": "Del más corto al más largo",
+   "objective": "El alumno compara tres longitudes desde la misma línea de salida y las ordena de la más corta a la más larga.",
+   "note": {
+    "mistake": "El niño se fija en la punta que llega más lejos y no revisa dónde empieza la cosa. En la hoja también pasa que escoge el dibujo más alto o el que se ve más grande.",
+    "words": "“Todos salen de la misma raya.” “¿De aquí hasta dónde llega?” “¿Largo o alto?”",
+    "watch": "En la hoja cada dibujo está sobre una fila de cuadros: se cuentan los que quedan debajo del dibujo, no la fila completa. El recuadro pide el lugar, no la medida. Si alguien escribe 5 en vez de 1, 2 o 3, midió bien; pídele que apunte esa medida junto al dibujo y después decida el orden."
+   },
+   "routine": "Esconde en el puño tres popotes recortados a distinta medida, de modo que asomen todos lo mismo. ¿Cuál es el más largo? Voten. Abre la mano, y casi nadie le atinó. Ahora un alumno los acomoda en el pizarrón con una punta de cada uno en la misma raya, como corredores en la salida. Así se ve sin medir nada. Los demás traen lápices de su lapicera y, en equipos de cuatro, los ordenan igual sobre la mesa."
+  },
+  "K:compare-with-a-strip": {
+   "title": "El listón mensajero: comparo sin mover las cosas",
+   "objective": "El alumno compara dos longitudes que no se pueden juntar llevando la medida con un listón.",
+   "note": {
+    "mistake": "El listón va flojo o se resbala entre los dedos, y al llegar mide otra cosa. El niño confía en él de todos modos: “eso dijo el listón”.",
+    "words": "“Bien estirado, desde la orilla.” “No sueltes la marca.” “¿Sobra listón o sobra hueco?”",
+    "watch": "La segunda parte de la hoja se hace con una tira de papel de verdad; ten recortadas unas de más. La tira empieza justo en la orilla de la línea A y se marca con lápiz dónde acaba. Con listones y cordones se mide sobre la mesa o en el piso, nunca alrededor del cuello."
+   },
+   "routine": "“¿Cabe mi escritorio junto a la puerta?”, preguntas. Está pesado y nadie lo va a cargar. “Necesitamos un mensajero que lleve la medida”, dices, y sacas un listón. Dos alumnos lo estiran sobre la orilla del escritorio, otro aprieta con los dedos el punto donde termina, y los tres caminan hasta el hueco sin soltarlo. ¿Qué contestó el mensajero? Deja que otra tercia mande el recado para una mesa y para el bote de basura."
+  },
+  "1:measure-length-units#cuartas-pies-y-pasos-primero-estimo": {
+   "title": "Cuartas, pies y pasos: primero estimo",
+   "objective": "El alumno piensa cuánto mide algo, lo comprueba con cuartas, pies o pasos y dice el número junto con la unidad.",
+   "note": {
+    "mistake": "Entre una cuarta y la siguiente queda un hueco, o la mano se va cerrando con el cansancio. El niño cree que medir es solo contar hasta llegar.",
+    "words": "“Primero piensa un número.” “El pulgar empieza donde llegó el meñique.” “¿Siete qué?”",
+    "watch": "El número pensado no se borra, aunque haya quedado lejos: así se ve si la tercera vez se acercó más. Hay una pregunta sobre la mano más grande que muchos contestan al revés; pide que comparen su propia cuarta con la de un compañero. Quien use silla de ruedas puede contar vueltas completas de la rueda."
+   },
+   "routine": "Pregunta cuántos pies hay desde el pizarrón hasta la pared del fondo. Cada quien apunta su número en un papelito y lo guarda. Luego un alumno camina la distancia, talón con punta, y todos cuentan. Después la caminas tú. ¡Salió otro número! ¿Alguien contó mal? Deja que lo discutan. El segundo día trabajan en parejas con las manos: escogen tres cosas del salón, dicen primero “yo creo que…” y luego miden. ¿En cuál le atinaron más? Para cerrar, comparen dos de esas cosas: ¿cuál es más larga y qué número se lo dice?"
+  },
+  "1:measure-length-units#mido-sin-dejar-huecos": {
+   "title": "Mido sin dejar huecos",
+   "objective": "El alumno mide con unidades iguales, una tras otra de orilla a orilla, y descubre los errores de una medición mal hecha.",
+   "note": {
+    "mistake": "La fila de clips llega hasta el final del listón y el niño la da por buena. Un hueco en medio no le molesta, porque para él lo que importa es dónde termina.",
+    "words": "“De orilla a orilla.” “Se tocan, pero no se enciman.” “Si cierro el hueco, ¿cuántos caben?”",
+    "watch": "En la hoja de los dibujos se cuentan solo los cuadros que están debajo de la figura. En la de los listones se revisa la medida; solo en la más difícil se escribe además cuántos clips mide cada listón bien medido. Hay tres errores posibles, y el que más se escapa es la fila que no empieza en la orilla. Encerrar toda la fila no basta; pide que señale el lugar exacto. Recoge los clips contados."
+   },
+   "routine": "Hoy tú mides mal a propósito y el grupo es el equipo de inspectores. Pon cuadernos iguales a lo largo de una mesa, pero deja espacios. “¡Listo, ya medí!” Al primer “¡alto!”, el inspector pasa, señala el error y lo arregla. En la segunda vuelta encima unos cuadernos; en la tercera empieza a media mesa. Apunten los números que van saliendo: la mesa es la misma y ninguno coincide. El segundo día, por parejas, miden un libro con clips del mismo tamaño y otra pareja hace la inspección."
+  },
+  "1:units-give-different-numbers": {
+   "title": "El mismo lápiz, dos números diferentes",
+   "objective": "El alumno mide un mismo objeto con dos unidades y explica por qué con la unidad más corta sale un número mayor.",
+   "note": {
+    "mistake": "“Once es más que cuatro, entonces ese lápiz es más largo.” El niño compara los números y no pregunta con qué se midió cada cosa.",
+    "words": "“¿Once qué?” “¿Cuál de los dos es más corto, el clip o el frijol?” “¿Es otro lápiz o es otra unidad?”",
+    "watch": "Los frijoles se cuentan antes y después, y no van a la boca, la nariz ni las orejas. En la hoja no hace falta tener el material: las filas ya están dibujadas y se cuentan con la punta del lápiz. En la más difícil solo hay una fila: el otro número se encuentra sabiendo que un clip mide lo mismo que tres frijoles. La respuesta de la razón está en el largo de la unidad, no en lo que pesa ni en para qué sirve."
+   },
+   "routine": "Escribe en el pizarrón “9” y “4”, nada más. Cuenta que dos equipos midieron la misma mesa y que los dos lo hicieron bien. ¿Cómo puede ser? Escucha las teorías sin decir cuál es la buena. Luego dos equipos lo intentan de verdad: uno con cuadernos acostados, otro con gomas o sacapuntas iguales. Ya con los números nuevos a la vista, el grupo completa la frase: “Salió un número mayor porque…”"
+  },
+  "K:heavy-light": {
+   "title": "Lo cargo y digo cuál pesa más",
+   "objective": "El alumno compara dos pesos con las manos y sabe que una cosa grande no siempre pesa más que una chica.",
+   "note": {
+    "mistake": "“El globo, porque es más grande.” Para el niño, grande y pesado son la misma palabra.",
+    "words": "“¿Qué brazo se cansa más?” “Piensa en la cosa de verdad, no en el dibujo.” “¿Es grande o es pesada?”",
+    "watch": "Cuando la diferencia es poca, los brazos dudan; cambien las cosas de mano y prueben de nuevo. En la hoja vale que los dos brazos estén parejos: entonces pesan igual. Nadie carga más de lo que pesa un libro grande, y las cosas se dejan sobre la mesa, no se avientan. En el programa esto se llama masa; con el grupo basta decir peso."
+   },
+   "routine": "Dos cajas de zapatos cerradas, iguales por fuera. En una metiste un libro; en la otra, papel arrugado. ¿Cuál pesa más? Con solo verlas nadie puede saberlo, y eso hay que decirlo en voz alta. Pasa un voluntario, cierra los ojos y estira los brazos hacia los lados mientras le pones una caja en cada mano. El grupo mira qué brazo baja. Repite con una bolsa grande de papel arrugado y una engrapadora cerrada: esta vez gana la chica."
+  },
+  "1:compare-weights": {
+   "title": "La balanza lo comprueba",
+   "objective": "El alumno lee una balanza de dos platos, dice qué pesa más, menos o igual, y ordena tres cosas de la más ligera a la más pesada.",
+   "note": {
+    "mistake": "El niño mira cuál plato quedó arriba y dice que ese ganó, así que pesa más. En los juegos ganar es estar arriba; aquí es al revés.",
+    "words": "“¿Qué plato bajó?” “¿Qué cosa aparece en las dos balanzas?” “Entonces, ¿quién va en medio?”",
+    "watch": "Ojo con el orden: el 1 es para la cosa más ligera, y más de uno empieza por la pesada. Ayuda escribir los tres nombres en papelitos y moverlos sobre la mesa. Antes de leer la balanza, esperen a que deje de moverse."
+   },
+   "routine": "Con un gancho de ropa y dos bolsas iguales tienes una balanza para todo el grupo; cuélgala donde pueda moverse libremente. Primero se predice con el pulgar, luego se cuelga: tijeras de punta redonda contra pegamento en barra. Falta el borrador. ¿Hay que compararlo con los dos? Haz una segunda pesada y pregunta si ya se puede formar la fila o si hace falta otra. A veces alcanza con dos."
+  },
+  "K:number-bonds-k#separo-el-5-y-el-6": {
+   "title": "Separo el 5 y el 6",
+   "objective": "El alumno separa 5 o 6 objetos en dos grupos y dice qué parte falta cuando conoce el total y la otra parte.",
+   "note": {
+    "mistake": "Arriba dice 5, abajo dice 4, y el niño escribe 9 en el círculo vacío. Ve dos números y los junta; no se pregunta cuál es el total.",
+    "words": "“¿Cuántos son todos?” “¿Cuántos están en este aro?” “Entonces, ¿cuántos hay en el otro?”",
+    "watch": "Pide que señale primero el círculo de arriba, el del total. Si se atora, que ponga taparroscas sobre el escritorio y las separe con la mano. En la hoja más difícil aparece el 0: un aro donde nadie brincó."
+   },
+   "routine": "Pon dos aros en el piso, o dibuja dos círculos grandes con gis. Pasan cinco alumnos y, cuando das una palmada, cada quien brinca al aro que quiera. ¿Cuántos quedaron en cada uno? Dibuja en el pizarrón tres círculos unidos por dos rayas: arriba el 5 y abajo los dos números que salieron. Otra palmada, otro dibujo. Al día siguiente pasan seis y, antes de brincar, el grupo intenta adivinar una pareja que todavía no haya salido."
+  },
+  "K:number-bonds-k#separo-el-7-y-el-8": {
+   "title": "Separo el 7 y el 8",
+   "objective": "El alumno encuentra la parte que falta para formar 7 u 8, sin importar de qué lado esté la parte que conoce.",
+   "note": {
+    "mistake": "El niño ya resolvió 5 y 2. Cuando la hoja le da el 2 del otro lado, empieza a contar desde uno, como si fuera un problema nuevo.",
+    "words": "“Es la misma pareja, solo cambió de lugar.” “¿Qué parte ya conoces?” “Si aquí quito uno, ¿qué pasa allá?”",
+    "watch": "Fíjate en quién contesta de inmediato y quién cuenta con los dedos. No corrijas los dedos: ayudan. Anota las parejas que todavía cuestan trabajo y pregúntalas al salir al recreo. Más adelante, cuando las sumas pasen de 10, saberlas de memoria ahorra mucho tiempo."
+   },
+   "routine": "Enseña un dado y tapa con la mano la cara de abajo. Arriba hay 6 puntos: “Apuesto a que abajo hay 1.” Voltéalo despacio. Hazlo otra vez con el 5 arriba y deja que el grupo busque el secreto: las dos caras opuestas de un dado siempre suman 7. El segundo día se tiran dos dados por equipo y se apuntan solo las tiradas que suman 8. Al final compara las listas. ¿Por qué a nadie le salió 7 y 1? Porque ninguna cara del dado tiene siete puntos, aunque 7 y 1 también son 8."
+  },
+  "K:number-bonds-k#el-9-encuentro-todas-las-maneras": {
+   "title": "El 9: encuentro todas las maneras",
+   "objective": "El alumno encuentra todas las maneras de separar un número en dos partes y explica cómo sabe que no le falta ninguna.",
+   "note": {
+    "mistake": "Encuentra cuatro maneras, deja el lápiz y dice “ya acabé”. Para él se termina cuando ya no se le ocurre otra.",
+    "words": "“¿Cómo sabes que ya no hay más?” “De este lado sube uno. ¿Y del otro?” “Revisa con el número del techo.”",
+    "watch": "En las casas impresas los pisos alcanzan para las maneras que tienen por lo menos uno de cada lado. Avísalo antes de empezar: “En esta casa no vive el 0.” Quien escribe 0 en el primer piso se queda sin lugar para la última. Si alguien completa la mitad de los pisos y voltea las parejas para llenar los demás, encontró un atajo muy bueno: pídele que lo cuente."
+   },
+   "routine": "Reparte tiras de papel con nueve cuadros iguales; en una hoja de cuadrícula grande se recortan rápido. Cada pareja dobla su tira por una raya y dice cuántos cuadros quedan de cada lado. ¿Todas hicieron lo mismo? No. Pega en el pizarrón una tira por cada doblez diferente, sin orden. Luego pregunta: “¿Cómo sabemos que ya están todas?” Espera la respuesta. Alguien va a querer acomodarlas, primero la que tiene un cuadro de este lado, después dos, después tres, y entonces se nota cuál falta. Al día siguiente esa escalera se escribe en el cuaderno con números."
+  },
+  "1:make-10": {
+   "title": "Los amigos del 10",
+   "objective": "El alumno dice de inmediato cuánto le falta a un número para llegar a 10 y reconoce las parejas que forman 10.",
+   "note": {
+    "mistake": "En el laberinto el niño busca el camino más corto y hace la suma después. Así, 7 + 2 le parece bien porque está cerquita de la meta.",
+    "words": "“¿Cuántos lugares están vacíos?” “Primero la suma, luego el paso.” “¿Da 10 exacto o se pasa?”",
+    "watch": "En el primer marco ya están los diez puntos: faltan 0. Pregunta cuántos lugares quedan vacíos y léanlo juntos. Los signos + e = ya vienen en las hojas, pero se estudian en la secuencia siguiente; por ahora basta con saber leerlos en voz alta. Si en el laberinto alguien se queda sin salida, no tiene que borrar todo: regresa a la última piedra correcta y revisa las vecinas."
+   },
+   "routine": "Marca en el piso, con cinta adhesiva, dos filas de cinco cuadros. Nueve alumnos se paran cada uno en un cuadro. ¿Cuántos lugares quedan vacíos? Escribe 9 + 1 = 10 y léelo con el grupo: “9 más 1 es 10.” Salen algunos, entran otros, y la pregunta es siempre la misma. Al otro día, en el patio o en círculo, lanza una pelota suave y di un número; quien la cacha contesta con su amigo del 10 y la regresa."
+  },
+  "1:make-10#cuantos-estan-escondidos": {
+   "title": "¿Cuántos están escondidos?",
+   "objective": "El alumno averigua cuántos objetos están tapados si sabe cuántos hay en total y cuántos se ven.",
+   "note": {
+    "mistake": "Escribe cuántos ve, porque son los únicos que puede contar. O escribe el número del círculo: ese ya está impreso y le da confianza.",
+    "words": "“Eran nueve y siguen siendo nueve.” “Yo veo cinco. ¿Y el vaso cuántos tiene?”",
+    "watch": "En la hoja base el total es siempre 10, así que sirven las parejas de la sesión anterior; con el 5 de la hoja más fácil se puede usar una mano. La más difícil pasa de 10: dásela solo a quien ya cuenta sin problema hasta 16, y con fichas a la mano."
+   },
+   "routine": "Cuenta con el grupo nueve taparroscas sobre el escritorio. Todos cierran los ojos y tú escondes algunas bajo un vaso de plástico que no sea transparente. ¡Abran! Se ven cinco. En parejas platican cuántas hay abajo y cómo lo saben; después un alumno levanta el vaso. La segunda vez esconde él."
+  },
+  "1:number-walls": {
+   "title": "Pirámides de números hasta 10",
+   "objective": "El alumno completa una pirámide sumando cada vez los dos ladrillos que están justo debajo.",
+   "note": {
+    "mistake": "El niño suma los tres números de abajo y pone el resultado en la punta. Los ladrillos de en medio se le quedan vacíos, o los llena al tanteo.",
+    "words": "“¿En cuáles dos se apoya este ladrillo?” “Un dedo aquí y otro acá: esos dos se suman.”",
+    "watch": "Cuando la punta sale mal, casi siempre el error está un piso más abajo, y basta con corregir ese ladrillo. Quien termine pronto puede inventar una pirámide que tenga 10 en la punta; hay varias."
+   },
+   "routine": "Tres vasos de plástico boca abajo, dos encima y uno en la punta. Pega un número en cada vaso de abajo: 3, 2 y 2. En el primero de en medio pega tú un 5 y pregunta de dónde salió. Cuando el grupo descubra la regla, completa la torre: arriba queda 9. Después cambia de lugar los dos vasos de las orillas. ¿Cambia la punta? Voten y calculen: sigue siendo 9. Ahora pon el 3 en medio, y esta vez sí cambia."
+  }
+ }
 }

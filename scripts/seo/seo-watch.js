@@ -14,7 +14,7 @@
  *  links    our own pages link to a moved or missing page
  *  errors   Google got server errors (> 1 %) or missing pages (> 5 %)
  *  hidden   a new kind of address takes > 15 % of Google's visits and is not for search
- *  silent   Googlebot nearly stopped coming (< 25 % of its two-week average)
+ *  silent   Googlebot nearly stopped coming (pages for search: < 40 % of their two-week average)
  *
  *   node scripts/seo/seo-watch.js --self-test
  *   node scripts/seo/seo-watch.js [--day=YYYY-MM-DD] [--no-mail] [--report]
@@ -70,8 +70,9 @@ function judge(t, history, known) {
     if (pct(t.log.status['404'] || 0, n) > 5) add('errors404', 'Google runs into missing pages', `${t.log.status['404']} of ${n} visits by Google ended on a page that does not exist.`, ...Object.keys(t.log.missing).slice(0, 5));
     for (const [k, v] of Object.entries(t.log.off)) if (pct(v, n) > 15 && !known.includes(k)) add('hidden', `Google spends ${pct(v, n)} % of its visits on ${k} that are not for search`, 'These visits are missing for the good pages. The kind of address needs a rule in scripts/seo/build-robots.js.');
   }
-  const last = history.slice(-14).map((h) => h.log && h.log.bot).filter((x) => x > 0); const mean = last.reduce((a, b) => a + b, 0) / (last.length || 1);
-  if (last.length >= 7 && n < mean * 0.25) add('silent', 'Google has nearly stopped visiting', `${n} visits yesterday, normally about ${Math.round(mean)} a day.`);
+  // only visits to pages FOR search count: the copies closed on 24 Dec 2026 made up most of the older totals (14,209 a day) and set the alarm off by themselves
+  const last = history.slice(-14).map((h) => h.log && h.log.onSitemap).filter((x) => x > 0); const mean = last.reduce((a, b) => a + b, 0) / (last.length || 1); const seen = t.log.onSitemap;
+  if (last.length >= 7 && seen < mean * 0.4) add('silent', 'Google visits our pages for search far less than usual', `${seen} visits to them yesterday, normally about ${Math.round(mean)} a day.`);
   return F;
 }
 function report(h) {
@@ -134,7 +135,7 @@ function selfTest() {
   t('counts Google on and off the sitemap, not fakes', r.bot === 4 && r.onSitemap === 2 && r.off['PDF files'] === 1 && r.status['404'] === 1); t('counts people from search only', r.visits.sv === 1); t('another day is not counted', tally([L('/sv/worksheets/a', 200, G)], '2026-12-22', sm).bot === 0);
   const ok = { sitemap: 1000, log: { bot: 1000, onSitemap: 700, status: { ok: 1000 }, off: { 'decks pages': 300 }, missing: {} }, badLinks: [] }; const H = Array.from({ length: 14 }, () => ({ sitemap: 1000, log: { bot: 1000, onSitemap: 600, off: {}, visits: { sv: 10 } } })); const keys = (x, h = H) => judge(x, h, KNOWN).map((f) => f.key).join();
   t('a good day has no fault', keys(ok) === ''); t('rules', keys({ ...ok, rules: 'x' }) === 'rules'); t('sitemap', keys({ ...ok, sitemap: 900 }) === 'sitemap' && keys({ ...ok, sitemap: 1100 }) === 'sitemap' && keys({ ...ok, sitemap: 900, expected: 900 }) === ''); t('pages', keys({ ...ok, badPages: 'x' }) === 'pages'); t('links', keys({ ...ok, badLinks: ['/a (308)'] }) === 'links');
-  t('errors', keys({ ...ok, log: { ...ok.log, status: { '5xx': 30 } } }) === 'errors' && keys({ ...ok, log: { ...ok.log, status: { 404: 90 } } }) === 'errors404'); t('a new kind of address', keys({ ...ok, log: { ...ok.log, off: { 'copies pages': 200 } } }) === 'hidden'); t('silence', keys({ ...ok, log: { ...ok.log, bot: 100 } }) === 'silent'); t('the report reads', report(H.map((d) => d)).length >= 4);
+  t('errors', keys({ ...ok, log: { ...ok.log, status: { '5xx': 30 } } }) === 'errors' && keys({ ...ok, log: { ...ok.log, status: { 404: 90 } } }) === 'errors404'); t('a new kind of address', keys({ ...ok, log: { ...ok.log, off: { 'copies pages': 200 } } }) === 'hidden'); t('silence on the pages for search', keys({ ...ok, log: { ...ok.log, onSitemap: 230 } }) === 'silent' && keys({ ...ok, log: { ...ok.log, onSitemap: 250 } }) === ''); t('closed copies that stay away are no fault', keys({ ...ok, log: { ...ok.log, bot: 700, off: {} } }) === ''); t('the report reads', report(H.map((d) => d)).length >= 4);
   if (!process.exitCode) console.log('self-test ok');
 }
 async function backfill() {

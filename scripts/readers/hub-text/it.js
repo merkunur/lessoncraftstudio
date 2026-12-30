@@ -59,7 +59,7 @@ module.exports = {
     return fit(hearts.flatMap((h) => TAILS.map((t) => [head, h, t].filter(Boolean).join(' '))), 160, 110);
   },
   noteLine: /^Novità della tappa \d+: .*?\.(?=\s|$)/,
-  levelTitle: (level) => fit([`Libretti con le figure, livello ${level} | Letture ${short(LEVELS[level].grades)}`, `Libretti con le figure, livello ${level} | ${short(LEVELS[level].grades)}`], 60),
+  levelTitle: (level) => fit([`Letture brevi da stampare, livello ${level} | ${short(LEVELS[level].grades)}`, `Letture brevi, livello ${level} | ${short(LEVELS[level].grades)}`], 60),
   levelDescription: (level) => fit([`Libretti con le figure da stampare, livello ${level}: ${ABOUT[level]}. Letture facili ${perLa(LEVELS[level].grades)}.`, `Libretti con le figure, livello ${level}: ${ABOUT[level]}. Letture facili ${perLa(LEVELS[level].grades)}.`], 160, 110),
   notLetter: /[^a-zàèéìòù' -]+/g,
   index: {

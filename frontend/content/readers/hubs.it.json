@@ -3496,7 +3496,7 @@
     1,
     1
    ],
-   "metaTitle": "Libretti con le figure, livello A | Letture classe prima",
+   "metaTitle": "Letture brevi da stampare, livello A | classe prima",
    "metaDescription": "Libretti con le figure da stampare, livello A: una frase breve per pagina, una struttura che si ripete e una figura chiara. Letture facili per la classe prima.",
    "books": [
     {
@@ -3758,7 +3758,7 @@
     1,
     1
    ],
-   "metaTitle": "Libretti con le figure, livello B | Letture classe prima",
+   "metaTitle": "Letture brevi da stampare, livello B | classe prima",
    "metaDescription": "Libretti con le figure da stampare, livello B: frasi brevi e una struttura che cambia, spesso nell’ultima pagina. Letture facili per la classe prima.",
    "books": [
     {
@@ -4031,7 +4031,7 @@
     1,
     1
    ],
-   "metaTitle": "Libretti con le figure, livello C | Letture classe prima",
+   "metaTitle": "Letture brevi da stampare, livello C | classe prima",
    "metaDescription": "Libretti con le figure da stampare, livello C: piccole storie e testi informativi, spesso con due frasi per pagina. Letture facili per la classe prima.",
    "books": [
     {
@@ -4283,7 +4283,7 @@
     1,
     1
    ],
-   "metaTitle": "Libretti con le figure, livello D | Letture classe prima",
+   "metaTitle": "Letture brevi da stampare, livello D | classe prima",
    "metaDescription": "Libretti con le figure, livello D: storie e testi informativi con due frasi per pagina e meno aiuto dalla figura. Letture facili per la classe prima.",
    "books": [
     {
@@ -4816,7 +4816,7 @@
     1,
     1
    ],
-   "metaTitle": "Libretti con le figure, livello E | Letture classe prima",
+   "metaTitle": "Letture brevi da stampare, livello E | classe prima",
    "metaDescription": "Libretti con le figure da stampare, livello E: storie e testi informativi con due frasi e fino a dodici parole per pagina. Letture facili per la classe prima.",
    "books": [
     {
@@ -5313,7 +5313,7 @@
     1,
     2
    ],
-   "metaTitle": "Libretti con le figure, livello F | classi prima e seconda",
+   "metaTitle": "Letture brevi, livello F | classi prima e seconda",
    "metaDescription": "Libretti con le figure da stampare, livello F: storie e testi informativi più lunghi, fino a tre frasi per pagina. Letture facili per le classi prima e seconda.",
    "books": [
     {
@@ -5787,7 +5787,7 @@
     2,
     2
    ],
-   "metaTitle": "Libretti con le figure, livello G | Letture classe seconda",
+   "metaTitle": "Letture brevi da stampare, livello G | classe seconda",
    "metaDescription": "Libretti con le figure da stampare, livello G: libretti di sette pagine con dialoghi, fino a tre frasi per pagina. Letture facili per la classe seconda.",
    "books": [
     {
@@ -6478,7 +6478,7 @@
     2,
     2
    ],
-   "metaTitle": "Libretti con le figure, livello H | Letture classe seconda",
+   "metaTitle": "Letture brevi da stampare, livello H | classe seconda",
    "metaDescription": "Libretti con le figure da stampare, livello H: libretti di sette pagine, storie e testi informativi più lunghi. Letture facili per la classe seconda.",
    "books": [
     {
@@ -6549,6 +6549,1333 @@
       "theme": "beach",
       "noun": "seashell"
      }
+    },
+    {
+     "id": "i-pianeti",
+     "title": "I pianeti",
+     "pictureWords": [
+      "Sole",
+      "Venere",
+      "Terra",
+      "Marte",
+      "Giove",
+      "Saturno",
+      "telescopio"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ipianeti",
+      "color": null,
+      "talk": "libretti-k631-ipianeti"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "saturn"
+     }
+    },
+    {
+     "id": "i-dinosauri",
+     "title": "I dinosauri",
+     "pictureWords": [
+      "tirannosauro",
+      "triceratopo",
+      "stegosauro",
+      "brachiosauro",
+      "diplodoco",
+      "ossa",
+      "osso",
+      "passero"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-idinosauri",
+      "color": null,
+      "talk": "libretti-k631-idinosauri"
+     },
+     "cover": {
+      "theme": "dinosaurs",
+      "noun": "tyrannosaurus_rex"
+     }
+    },
+    {
+     "id": "la-barriera-corallina",
+     "title": "La barriera corallina",
+     "pictureWords": [
+      "onde",
+      "mare",
+      "coralli",
+      "corallo",
+      "pesce",
+      "polpo",
+      "tartaruga",
+      "stella"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-labarrieracorallina",
+      "color": null,
+      "talk": "libretti-k631-labarrieracorallina"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "coral"
+     }
+    },
+    {
+     "id": "il-grano",
+     "title": "Il grano",
+     "pictureWords": [
+      "grano",
+      "spiga",
+      "mietitrebbia",
+      "mulino",
+      "impasto",
+      "pane"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ilgrano",
+      "color": null,
+      "talk": "libretti-k631-ilgrano"
+     },
+     "cover": null
+    },
+    {
+     "id": "il-lupo-e-tornato",
+     "title": "Il lupo è tornato",
+     "pictureWords": [
+      "montagna",
+      "lupo",
+      "bosco",
+      "orme",
+      "pecore",
+      "pecora",
+      "cane",
+      "cani",
+      "neve"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-illupoetornato",
+      "color": null,
+      "talk": "libretti-k631-illupoetornato"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "wolf"
+     }
+    },
+    {
+     "id": "l-orsa-e-i-suoi-piccoli",
+     "title": "L’orsa e i suoi piccoli",
+     "pictureWords": [
+      "orsa",
+      "cucciolo",
+      "cuccioli",
+      "montagna",
+      "bosco",
+      "more",
+      "orso"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-lorsaeisuoipiccoli",
+      "color": null,
+      "talk": "libretti-k631-lorsaeisuoipiccoli"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "bear"
+     }
+    },
+    {
+     "id": "dal-bruco-alla-farfalla",
+     "title": "Dal bruco alla farfalla",
+     "pictureWords": [
+      "foglia",
+      "bruco",
+      "crisalide",
+      "farfalla",
+      "lavanda"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-dalbrucoallafarfalla",
+      "color": null,
+      "talk": "libretti-k631-dalbrucoallafarfalla"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "caterpillar"
+     }
+    },
+    {
+     "id": "i-cinque-sensi",
+     "title": "I cinque sensi",
+     "pictureWords": [
+      "pentola",
+      "orecchio",
+      "mano",
+      "naso",
+      "lingua",
+      "occhi",
+      "minestra"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-icinquesensi",
+      "color": null,
+      "talk": "libretti-k631-icinquesensi"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "nose"
+     }
+    },
+    {
+     "id": "le-olimpiadi",
+     "title": "Le Olimpiadi",
+     "pictureWords": [
+      "fiaccola",
+      "fischio",
+      "salta",
+      "nuota",
+      "ginnasta",
+      "corsa"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-leolimpiadi",
+      "color": null,
+      "talk": "libretti-k631-leolimpiadi"
+     },
+     "cover": null
+    },
+    {
+     "id": "il-grande-fiume",
+     "title": "Il grande fiume",
+     "pictureWords": [
+      "montagna",
+      "fiume",
+      "ponte",
+      "città",
+      "barca",
+      "pesce",
+      "mare"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ilgrandefiume",
+      "color": null,
+      "talk": "libretti-k631-ilgrandefiume"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "river"
+     }
+    },
+    {
+     "id": "la-lepre-e-la-tartaruga",
+     "title": "La lepre e la tartaruga",
+     "pictureWords": [
+      "lepre",
+      "tartaruga",
+      "fischio",
+      "quercia",
+      "coccarda"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-lalepreelatartaruga",
+      "color": null,
+      "talk": "libretti-k631-lalepreelatartaruga"
+     },
+     "cover": {
+      "theme": "reptiles and Amphibians",
+      "noun": "tortoise"
+     }
+    },
+    {
+     "id": "il-corvo-e-il-vaso",
+     "title": "Il corvo e il vaso",
+     "pictureWords": [
+      "sole",
+      "corvo",
+      "vaso",
+      "sasso",
+      "sassi",
+      "passero"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ilcorvoeilvaso",
+      "color": null,
+      "talk": "libretti-k631-ilcorvoeilvaso"
+     },
+     "cover": null
+    },
+    {
+     "id": "il-topo-di-campagna",
+     "title": "Il topo di campagna",
+     "pictureWords": [
+      "topo",
+      "mais",
+      "città",
+      "formaggio",
+      "gatto"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-iltopodicampagna",
+      "color": null,
+      "talk": "libretti-k631-iltopodicampagna"
+     },
+     "cover": null
+    },
+    {
+     "id": "al-lupo-al-lupo",
+     "title": "Al lupo! Al lupo!",
+     "pictureWords": [
+      "pecore",
+      "bocca",
+      "paese",
+      "montagna",
+      "lupo",
+      "cane",
+      "agnello"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-allupoallupo",
+      "color": null,
+      "talk": "libretti-k631-allupoallupo"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "sheep"
+     }
+    },
+    {
+     "id": "il-mistero-della-chiave",
+     "title": "Il mistero della chiave",
+     "pictureWords": [
+      "chiave",
+      "palazzo",
+      "porta",
+      "detective",
+      "ascensore",
+      "pianoforte",
+      "scale"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ilmisterodellachiave",
+      "color": null,
+      "talk": "libretti-k631-ilmisterodellachiave"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "key"
+     }
+    },
+    {
+     "id": "il-gioco-dell-oca",
+     "title": "Il gioco dell’oca",
+     "pictureWords": [
+      "oca",
+      "dado",
+      "ponte",
+      "scale",
+      "grotta",
+      "casa"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ilgiocodelloca",
+      "color": null,
+      "talk": "libretti-k631-ilgiocodelloca"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "goose"
+     }
+    },
+    {
+     "id": "come-nasce-un-libro",
+     "title": "Come nasce un libro",
+     "pictureWords": [
+      "matita",
+      "quaderno",
+      "dipinge",
+      "lettere",
+      "libro",
+      "biblioteca",
+      "legge"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-comenasceunlibro",
+      "color": null,
+      "talk": "libretti-k631-comenasceunlibro"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "book"
+     }
+    },
+    {
+     "id": "chi-lavora-di-notte",
+     "title": "Chi lavora di notte",
+     "pictureWords": [
+      "luna",
+      "fornaio",
+      "dottore",
+      "pompieri",
+      "treno",
+      "sole",
+      "tram"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-chilavoradinotte",
+      "color": null,
+      "talk": "libretti-k631-chilavoradinotte"
+     },
+     "cover": null
+    },
+    {
+     "id": "il-tesoro-dell-isola",
+     "title": "Il tesoro dell’isola",
+     "pictureWords": [
+      "mappa",
+      "bussola",
+      "barca",
+      "isola",
+      "palma",
+      "conchiglia",
+      "granchio"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-iltesorodellisola",
+      "color": null,
+      "talk": "libretti-k631-iltesorodellisola"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "island"
+     }
+    },
+    {
+     "id": "la-regata",
+     "title": "La regata",
+     "pictureWords": [
+      "barca",
+      "barche",
+      "giubbotto",
+      "onde",
+      "onda",
+      "nuvola",
+      "remo",
+      "remi",
+      "remano",
+      "coccarda",
+      "coccarde"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-laregata",
+      "color": null,
+      "talk": "libretti-k631-laregata"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "sailboat"
+     }
+    },
+    {
+     "id": "il-castello",
+     "title": "Il castello",
+     "pictureWords": [
+      "castello",
+      "mura",
+      "scudo",
+      "cuoco",
+      "camino",
+      "corona",
+      "topi",
+      "topo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ilcastello",
+      "color": null,
+      "talk": "libretti-k631-ilcastello"
+     },
+     "cover": null
+    },
+    {
+     "id": "puliamo-la-spiaggia",
+     "title": "Puliamo la spiaggia",
+     "pictureWords": [
+      "spiaggia",
+      "guanti",
+      "retino",
+      "barattolo",
+      "secchio",
+      "macchinina",
+      "conchiglia"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-puliamolaspiaggia",
+      "color": null,
+      "talk": "libretti-k631-puliamolaspiaggia"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "bucket"
+     }
+    },
+    {
+     "id": "lo-scheletro",
+     "title": "Lo scheletro",
+     "pictureWords": [
+      "scheletro",
+      "mano",
+      "dito",
+      "piede",
+      "radiografia",
+      "gesso",
+      "cappello"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-loscheletro",
+      "color": null,
+      "talk": "libretti-k631-loscheletro"
+     },
+     "cover": null
+    },
+    {
+     "id": "le-stagioni-del-melo",
+     "title": "Le stagioni del melo",
+     "pictureWords": [
+      "finestra",
+      "fiore",
+      "fiori",
+      "ape",
+      "foglia",
+      "foglie",
+      "melo",
+      "neve",
+      "mela"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-lestagionidelmelo",
+      "color": null,
+      "talk": "libretti-k631-lestagionidelmelo"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "apple"
+     }
+    },
+    {
+     "id": "il-nido-della-cicogna",
+     "title": "Il nido della cicogna",
+     "pictureWords": [
+      "sole",
+      "cicogna",
+      "albero",
+      "rami",
+      "rana",
+      "nido",
+      "nuvole",
+      "nuvola"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ilnidodellacicogna",
+      "color": null,
+      "talk": "libretti-k631-ilnidodellacicogna"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "stork"
+     }
+    },
+    {
+     "id": "senza-schermi",
+     "title": "Senza schermi",
+     "pictureWords": [
+      "televisione",
+      "puzzle",
+      "carte",
+      "libro",
+      "dipinge",
+      "pallone",
+      "giocano"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-senzaschermi",
+      "color": null,
+      "talk": "libretti-k631-senzaschermi"
+     },
+     "cover": null
+    },
+    {
+     "id": "gli-squali",
+     "title": "Gli squali",
+     "pictureWords": [
+      "squalo",
+      "mare",
+      "denti",
+      "tonno",
+      "razza",
+      "fotografo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-glisquali",
+      "color": null,
+      "talk": "libretti-k631-glisquali"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "shark"
+     }
+    },
+    {
+     "id": "l-orchestra",
+     "title": "L’orchestra",
+     "pictureWords": [
+      "nota",
+      "violino",
+      "flauto",
+      "tromba",
+      "pianoforte",
+      "arpa",
+      "tamburo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-lorchestra",
+      "color": null,
+      "talk": "libretti-k631-lorchestra"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "harp"
+     }
+    }
+   ]
+  },
+  {
+   "level": "I",
+   "slug": "livello-i",
+   "hasPage": true,
+   "grades": [
+    2,
+    3
+   ],
+   "metaTitle": "Letture brevi, livello I | classi seconda e terza",
+   "metaDescription": "Libretti con le figure da stampare, livello I: libretti di sette pagine con testi più lunghi e più parole nuove. Letture facili per le classi seconda e terza.",
+   "books": [
+    {
+     "id": "leonardo-e-il-volo",
+     "title": "Leonardo e il volo",
+     "pictureWords": [
+      "falco",
+      "quaderno",
+      "penna",
+      "elicottero",
+      "aereo",
+      "aerei",
+      "classe"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-leonardoeilvolo",
+      "color": null,
+      "talk": "libretti-k631-leonardoeilvolo"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "hawk"
+     }
+    },
+    {
+     "id": "galileo-e-la-luna",
+     "title": "Galileo e la Luna",
+     "pictureWords": [
+      "Luna",
+      "Giove",
+      "quaderno",
+      "Sole",
+      "telescopio"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-galileoelaluna",
+      "color": null,
+      "talk": "libretti-k631-galileoelaluna"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "telescope"
+     }
+    },
+    {
+     "id": "marconi-e-la-radio",
+     "title": "Marconi e la radio",
+     "pictureWords": [
+      "telefono",
+      "nave",
+      "aquilone",
+      "oceano",
+      "orecchio",
+      "radio",
+      "musica"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-marconielaradio",
+      "color": null,
+      "talk": "libretti-k631-marconielaradio"
+     },
+     "cover": null
+    },
+    {
+     "id": "marco-polo",
+     "title": "Marco Polo",
+     "pictureWords": [
+      "mappa",
+      "cavallo",
+      "montagne",
+      "carbone",
+      "porta",
+      "libro"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-marcopolo",
+      "color": null,
+      "talk": "libretti-k631-marcopolo"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "map"
+     }
+    },
+    {
+     "id": "maria-montessori",
+     "title": "Maria Montessori",
+     "pictureWords": [
+      "scuola",
+      "sedia",
+      "sedie",
+      "tavolo",
+      "tavoli",
+      "brocca",
+      "annaffiatoio",
+      "cubi",
+      "maestra"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-mariamontessori",
+      "color": null,
+      "talk": "libretti-k631-mariamontessori"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "blocks"
+     }
+    },
+    {
+     "id": "nel-medioevo",
+     "title": "Nel Medioevo",
+     "pictureWords": [
+      "mura",
+      "ruota",
+      "pane",
+      "gallina",
+      "campana",
+      "camino",
+      "luna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-nelmedioevo",
+      "color": null,
+      "talk": "libretti-k631-nelmedioevo"
+     },
+     "cover": null
+    },
+    {
+     "id": "nella-preistoria",
+     "title": "Nella preistoria",
+     "pictureWords": [
+      "grotta",
+      "pietra",
+      "osso",
+      "fuoco",
+      "mano"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-nellapreistoria",
+      "color": null,
+      "talk": "libretti-k631-nellapreistoria"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-ruota",
+     "title": "La ruota",
+     "pictureWords": [
+      "vaso",
+      "vasaio",
+      "ruota",
+      "mulino",
+      "ruote",
+      "trattore",
+      "bicicletta",
+      "fa"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-laruota",
+      "color": null,
+      "talk": "libretti-k631-laruota"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-bicicletta",
+     "title": "La bicicletta",
+     "pictureWords": [
+      "legno",
+      "biciclo",
+      "ruote",
+      "bicicletta",
+      "casco",
+      "sole"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-labicicletta",
+      "color": null,
+      "talk": "libretti-k631-labicicletta"
+     },
+     "cover": null
+    },
+    {
+     "id": "l-energia",
+     "title": "L’energia",
+     "pictureWords": [
+      "lampada",
+      "carbone",
+      "acqua",
+      "diga",
+      "pale",
+      "pannelli",
+      "interruttore",
+      "luna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-lenergia",
+      "color": null,
+      "talk": "libretti-k631-lenergia"
+     },
+     "cover": {
+      "theme": "furniture",
+      "noun": "lamp"
+     }
+    },
+    {
+     "id": "la-stazione-spaziale",
+     "title": "La stazione spaziale",
+     "pictureWords": [
+      "razzo",
+      "astronauta",
+      "cucchiaio",
+      "sole",
+      "sacco",
+      "Terra",
+      "stelle"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-lastazionespaziale",
+      "color": null,
+      "talk": "libretti-k631-lastazionespaziale"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "astronaut"
+     }
+    },
+    {
+     "id": "le-balene",
+     "title": "Le balene",
+     "pictureWords": [
+      "mare",
+      "balena",
+      "gamberetti",
+      "canto",
+      "canta",
+      "pesci",
+      "pesce"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-lebalene",
+      "color": null,
+      "talk": "libretti-k631-lebalene"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "whale"
+     }
+    },
+    {
+     "id": "la-foresta-pluviale",
+     "title": "La foresta pluviale",
+     "pictureWords": [
+      "pappagallo",
+      "tucano",
+      "scimmia",
+      "rana",
+      "giaguaro",
+      "bradipo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-laforestapluviale",
+      "color": null,
+      "talk": "libretti-k631-laforestapluviale"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "toucan"
+     }
+    },
+    {
+     "id": "il-deserto",
+     "title": "Il deserto",
+     "pictureWords": [
+      "sole",
+      "dromedario",
+      "lucertola",
+      "tartaruga",
+      "luna",
+      "serpente",
+      "orme",
+      "orma"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ildeserto",
+      "color": null,
+      "talk": "libretti-k631-ildeserto"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "camel"
+     }
+    },
+    {
+     "id": "la-savana",
+     "title": "La savana",
+     "pictureWords": [
+      "albero",
+      "elefantessa",
+      "zebre",
+      "zebra",
+      "giraffa",
+      "ippopotamo",
+      "leone"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-lasavana",
+      "color": null,
+      "talk": "libretti-k631-lasavana"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "elephant"
+     }
+    },
+    {
+     "id": "ai-due-poli",
+     "title": "Ai due poli",
+     "pictureWords": [
+      "mappamondo",
+      "orso",
+      "foca",
+      "ghiaccio",
+      "pinguino",
+      "nevica",
+      "neve"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-aiduepoli",
+      "color": null,
+      "talk": "libretti-k631-aiduepoli"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "polar_bear"
+     }
+    },
+    {
+     "id": "rifiuti-no-tesori",
+     "title": "Rifiuti? No, tesori!",
+     "pictureWords": [
+      "camion",
+      "barattolo",
+      "vasetto",
+      "giornale",
+      "scatolone",
+      "bicicletta"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-rifiutinotesori",
+      "color": null,
+      "talk": "libretti-k631-rifiutinotesori"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "garbage_truck"
+     }
+    },
+    {
+     "id": "parlare-con-le-mani",
+     "title": "Parlare con le mani",
+     "pictureWords": [
+      "mano",
+      "mani",
+      "dito",
+      "dita",
+      "occhi",
+      "biblioteca",
+      "amici",
+      "finestra"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-parlareconlemani",
+      "color": null,
+      "talk": "libretti-k631-parlareconlemani"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "hand"
+     }
+    },
+    {
+     "id": "leggere-con-le-dita",
+     "title": "Leggere con le dita",
+     "pictureWords": [
+      "puntini",
+      "dito",
+      "libri",
+      "ascensore",
+      "lampada",
+      "luna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-leggereconledita",
+      "color": null,
+      "talk": "libretti-k631-leggereconledita"
+     },
+     "cover": null
+    },
+    {
+     "id": "le-costellazioni",
+     "title": "Le costellazioni",
+     "pictureWords": [
+      "stelle",
+      "orsa",
+      "leone",
+      "pesci",
+      "pesce",
+      "cielo",
+      "matita",
+      "stella"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-lecostellazioni",
+      "color": null,
+      "talk": "libretti-k631-lecostellazioni"
+     },
+     "cover": null
+    },
+    {
+     "id": "la-prova-di-evacuazione",
+     "title": "La prova di evacuazione",
+     "pictureWords": [
+      "campanella",
+      "banco",
+      "porta",
+      "criceto",
+      "maestra",
+      "classe"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-laprovadievacuazione",
+      "color": null,
+      "talk": "libretti-k631-laprovadievacuazione"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "bell"
+     }
+    },
+    {
+     "id": "giufa-e-la-porta",
+     "title": "Giufà e la porta",
+     "pictureWords": [
+      "casa",
+      "porta",
+      "bosco",
+      "albero",
+      "luna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-giufaelaporta",
+      "color": null,
+      "talk": "libretti-k631-giufaelaporta"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "door"
+     }
+    },
+    {
+     "id": "i-diritti-dei-bambini",
+     "title": "I diritti dei bambini",
+     "pictureWords": [
+      "nome",
+      "giocare",
+      "gioca",
+      "scuola",
+      "medico",
+      "lucchetto",
+      "basta",
+      "mano"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-idirittideibambini",
+      "color": null,
+      "talk": "libretti-k631-idirittideibambini"
+     },
+     "cover": null
+    },
+    {
+     "id": "il-consiglio-dei-ragazzi",
+     "title": "Il consiglio dei ragazzi",
+     "pictureWords": [
+      "mano",
+      "panchina",
+      "sindaca",
+      "pastello",
+      "pastelli",
+      "pennello"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ilconsigliodeiragazzi",
+      "color": null,
+      "talk": "libretti-k631-ilconsigliodeiragazzi"
+     },
+     "cover": null
+    },
+    {
+     "id": "il-cane-da-soccorso",
+     "title": "Il cane da soccorso",
+     "pictureWords": [
+      "cane",
+      "montagna",
+      "fischio",
+      "naso",
+      "bosco",
+      "coda",
+      "palla"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ilcanedasoccorso",
+      "color": null,
+      "talk": "libretti-k631-ilcanedasoccorso"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "dog"
+     }
+    },
+    {
+     "id": "l-ora-che-non-c-era",
+     "title": "L’ora che non c’era",
+     "pictureWords": [
+      "orologio",
+      "letto",
+      "sbadiglia",
+      "sveglia",
+      "sole",
+      "palla"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-lorachenoncera",
+      "color": null,
+      "talk": "libretti-k631-lorachenoncera"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "clock"
+     }
+    },
+    {
+     "id": "il-nonno-a-scuola",
+     "title": "Il nonno a scuola",
+     "pictureWords": [
+      "nonno",
+      "campana",
+      "stufa",
+      "inchiostro",
+      "banco",
+      "pallone",
+      "porta"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ilnonnoascuola",
+      "color": null,
+      "talk": "libretti-k631-ilnonnoascuola"
+     },
+     "cover": null
+    },
+    {
+     "id": "nel-bosco-dei-funghi",
+     "title": "Nel bosco dei funghi",
+     "pictureWords": [
+      "bosco",
+      "porcino",
+      "gialli",
+      "gallinacci",
+      "quaderno",
+      "lumaca",
+      "fungo"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-nelboscodeifunghi",
+      "color": null,
+      "talk": "libretti-k631-nelboscodeifunghi"
+     },
+     "cover": null
+    },
+    {
+     "id": "il-pipistrello",
+     "title": "Il pipistrello",
+     "pictureWords": [
+      "luna",
+      "pipistrello",
+      "mano",
+      "orecchio",
+      "orecchie",
+      "zanzare",
+      "sole"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-ilpipistrello",
+      "color": null,
+      "talk": "libretti-k631-ilpipistrello"
+     },
+     "cover": {
+      "theme": "animals",
+      "noun": "bat"
+     }
+    },
+    {
+     "id": "l-invenzione-sbagliata",
+     "title": "L’invenzione sbagliata",
+     "pictureWords": [
+      "quaderno",
+      "cacciavite",
+      "bullone",
+      "robot",
+      "Dario",
+      "matita"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-linvenzionesbagliata",
+      "color": null,
+      "talk": "libretti-k631-linvenzionesbagliata"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "robot"
+     }
+    },
+    {
+     "id": "la-principessa-e-la-polvere",
+     "title": "La principessa e la polvere",
+     "pictureWords": [
+      "castello",
+      "corona",
+      "scopa",
+      "scale",
+      "porta",
+      "libri",
+      "finestra"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-laprincipessaelapolvere",
+      "color": null,
+      "talk": "libretti-k631-laprincipessaelapolvere"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "crown"
+     }
+    },
+    {
+     "id": "il-treno-di-ieri-e-di-oggi",
+     "title": "Il treno di ieri e di oggi",
+     "pictureWords": [
+      "cavallo",
+      "carbone",
+      "locomotiva",
+      "finestrino",
+      "treno",
+      "metropolitana",
+      "cappello"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "libretti-k629-iltrenodiieriedioggi",
+      "color": null,
+      "talk": "libretti-k631-iltrenodiieriedioggi"
+     },
+     "cover": null
     }
    ]
   }

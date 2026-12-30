@@ -7,8 +7,8 @@
    "title": "Repaso los números hasta 100",
    "grade": "2",
    "subject": "math",
-   "metaTitle": "Números hasta 100 segundo grado: repaso y fichas",
-   "metaDescription": "Repaso de números hasta 100 en segundo grado: {L} lecciones en {W} semanas con decenas, tabla del 100, pares e impares, recta y los signos <, > e =.",
+   "metaTitle": "Números hasta 100 segundo grado: repaso y hojas de trabajo",
+   "metaDescription": "Repaso de números hasta 100 en segundo grado: {L} sesiones en {W} semanas con decenas, tabla del 100, pares e impares, recta y los signos <, > e =.",
    "weeks": 2,
    "points": [
     {
@@ -83,7 +83,7 @@
    "grade": "2",
    "subject": "math",
    "metaTitle": "Meses del año y calendario segundo grado: actividades",
-   "metaDescription": "Los meses del año en segundo grado: {L} lecciones en {W} semanas para ordenar los doce meses, leer el calendario y registrar fechas del grupo todo el año.",
+   "metaDescription": "Los meses del año en segundo grado: {L} sesiones en {W} semanas para ordenar los doce meses, leer el calendario y registrar fechas del grupo todo el año.",
    "weeks": 2,
    "points": [
     {
@@ -149,7 +149,7 @@
    "grade": "2",
    "subject": "math",
    "metaTitle": "Cálculo mental segundo grado: estrategias y ejercicios",
-   "metaDescription": "Cálculo mental en segundo grado: {L} lecciones en {W} semanas para sumar y restar de cabeza hasta 100, explicar la estrategia y comprobar el resultado.",
+   "metaDescription": "Cálculo mental en segundo grado: {L} sesiones en {W} semanas para sumar y restar de cabeza hasta 100, explicar la estrategia y comprobar el resultado.",
    "weeks": 3,
    "points": [
     {
@@ -220,8 +220,8 @@
    "title": "Problemas hasta 100: pregunta, operación, respuesta",
    "grade": "2",
    "subject": "math",
-   "metaTitle": "Problemas de suma y resta segundo grado: fichas",
-   "metaDescription": "Problemas hasta 100 en segundo grado: {L} lecciones en {W} semanas para hallar el dato que falta, comparar, hacer dos pasos e inventar preguntas.",
+   "metaTitle": "Problemas de suma y resta segundo grado: hojas de trabajo",
+   "metaDescription": "Problemas hasta 100 en segundo grado: {L} sesiones en {W} semanas para hallar el dato que falta, comparar, hacer dos pasos e inventar preguntas.",
    "weeks": 2,
    "points": [
     {
@@ -293,8 +293,8 @@
    "title": "Centenas, decenas y unidades",
    "grade": "2",
    "subject": "math",
-   "metaTitle": "Centenas, decenas y unidades segundo grado: fichas",
-   "metaDescription": "Centenas, decenas y unidades en segundo grado: {L} lecciones en {W} semanas para formar, leer, escribir y descomponer números de tres cifras.",
+   "metaTitle": "Centenas, decenas y unidades segundo grado: hojas de trabajo",
+   "metaDescription": "Centenas, decenas y unidades en segundo grado: {L} sesiones en {W} semanas para formar, leer, escribir y descomponer números de tres cifras.",
    "weeks": 3,
    "points": [
     {
@@ -369,7 +369,7 @@
    "grade": "2",
    "subject": "math",
    "metaTitle": "Números hasta 1000 segundo grado: contar y comparar",
-   "metaDescription": "Los números hasta 1,000 en segundo grado: {L} lecciones en {W} semanas para decir la serie de ida y vuelta, comparar con <, > e = y ordenar cantidades.",
+   "metaDescription": "Los números hasta 1,000 en segundo grado: {L} sesiones en {W} semanas para decir la serie de ida y vuelta, comparar con <, > e = y ordenar cantidades.",
    "weeks": 3,
    "points": [
     {
@@ -450,7 +450,7 @@
    "grade": "2",
    "subject": "math",
    "metaTitle": "Sumas llevando segundo grado: ejercicios para imprimir",
-   "metaDescription": "Sumas llevando en segundo grado: {L} lecciones en {W} semanas para agrupar con material, escribir la suma en columnas, llevar 1 y resolver problemas.",
+   "metaDescription": "Sumas llevando en segundo grado: {L} sesiones en {W} semanas para agrupar con material, escribir la suma en columnas, llevar 1 y resolver problemas.",
    "weeks": 3,
    "points": [
     {
@@ -512,7 +512,7 @@
    "grade": "2",
    "subject": "math",
    "metaTitle": "Recta numérica segundo grado: sumar y restar hasta 1000",
-   "metaDescription": "Sumar y restar hasta 1,000 en segundo grado: {L} lecciones en {W} semanas con bloques, saltos en la recta numérica y muchas expresiones para un número.",
+   "metaDescription": "Sumar y restar hasta 1,000 en segundo grado: {L} sesiones en {W} semanas con bloques, saltos en la recta numérica y muchas expresiones para un número.",
    "weeks": 2,
    "points": [
     {
@@ -560,8 +560,8 @@
    "title": "La multiplicación: grupos iguales y arreglos",
    "grade": "2",
    "subject": "math",
-   "metaTitle": "La multiplicación segundo grado: planeación y fichas",
-   "metaDescription": "La multiplicación en segundo grado: {L} lecciones en {W} semanas con grupos iguales, sumas repetidas, filas y columnas y el signo × que se lee «por».",
+   "metaTitle": "La multiplicación segundo grado: planeación y hojas de trabajo",
+   "metaDescription": "La multiplicación en segundo grado: {L} sesiones en {W} semanas con grupos iguales, sumas repetidas, filas y columnas y el signo × que se lee «por».",
    "weeks": 3,
    "points": [
     {
@@ -632,7 +632,7 @@
    "grade": "2",
    "subject": "math",
    "metaTitle": "Tablas de multiplicar segundo grado: tablas del 2, 5 y 10",
-   "metaDescription": "Las tablas del 2, 5 y 10 en segundo grado: {L} lecciones en {W} semanas para descubrir patrones y hallar otras multiplicaciones a partir de las que ya sé.",
+   "metaDescription": "Las tablas del 2, 5 y 10 en segundo grado: {L} sesiones en {W} semanas para descubrir patrones y hallar otras multiplicaciones a partir de las que ya sé.",
    "weeks": 2,
    "points": [
     {
@@ -694,8 +694,8 @@
    "title": "Reparto por igual y hago grupos",
    "grade": "2",
    "subject": "math",
-   "metaTitle": "Repartos segundo grado: problemas y fichas de división",
-   "metaDescription": "Repartos en segundo grado: {L} lecciones en una semana para repartir por igual, hacer grupos y resolver problemas con dibujos, sumas y multiplicaciones.",
+   "metaTitle": "Repartos segundo grado: problemas y hojas de división",
+   "metaDescription": "Repartos en segundo grado: {L} sesiones en una semana para repartir por igual, hacer grupos y resolver problemas con dibujos, sumas y multiplicaciones.",
    "weeks": 1,
    "points": [
     {
@@ -741,8 +741,8 @@
    "title": "La tiendita: precios, pago y cambio",
    "grade": "2",
    "subject": "math",
-   "metaTitle": "Problemas con dinero segundo grado: la tiendita, fichas",
-   "metaDescription": "Problemas con dinero en segundo grado: {L} lecciones en {W} semanas para sumar precios, pagar exacto, calcular el cambio y llevar la cuenta de un ahorro.",
+   "metaTitle": "Problemas con dinero segundo grado: la tiendita, hojas",
+   "metaDescription": "Problemas con dinero en segundo grado: {L} sesiones en {W} semanas para sumar precios, pagar exacto, calcular el cambio y llevar la cuenta de un ahorro.",
    "weeks": 2,
    "points": [
     {
@@ -808,7 +808,7 @@
    "grade": "2",
    "subject": "math",
    "metaTitle": "Cuerpos geométricos segundo grado: actividades",
-   "metaDescription": "Cuerpos geométricos en segundo grado: {L} lecciones en {W} semanas para reconocerlos en objetos, contar y comparar sus caras, clasificarlos y construirlos.",
+   "metaDescription": "Cuerpos geométricos en segundo grado: {L} sesiones en {W} semanas para reconocerlos en objetos, contar y comparar sus caras, clasificarlos y construirlos.",
    "weeks": 2,
    "points": [
     {
@@ -870,7 +870,7 @@
    "grade": "2",
    "subject": "math",
    "metaTitle": "Polígonos segundo grado: lados, vértices y tangram",
-   "metaDescription": "Polígonos en segundo grado: {L} lecciones en {W} semanas para clasificar figuras por sus lados, trazarlas en retículas y armar composiciones con tangram.",
+   "metaDescription": "Polígonos en segundo grado: {L} sesiones en {W} semanas para clasificar figuras por sus lados, trazarlas en retículas y armar composiciones con tangram.",
    "weeks": 2,
    "points": [
     {
@@ -940,7 +940,7 @@
    "grade": "2",
    "subject": "math",
    "metaTitle": "Longitud, capacidad y masa segundo grado: actividades",
-   "metaDescription": "Medir en segundo grado: {L} lecciones en {W} semanas para estimar, medir y comparar longitud, capacidad y masa con cuartas, clips, tazas y corcholatas.",
+   "metaDescription": "Medir en segundo grado: {L} sesiones en {W} semanas para estimar, medir y comparar longitud, capacidad y masa con cuartas, clips, tazas y corcholatas.",
    "weeks": 2,
    "points": [
     {
@@ -989,8 +989,8 @@
    "title": "Preguntas con datos: tablas y pictogramas",
    "grade": "2",
    "subject": "math",
-   "metaTitle": "Tablas y pictogramas segundo grado: fichas de datos",
-   "metaDescription": "Tablas y pictogramas en segundo grado: {L} lecciones en una semana para preguntar, contar con rayitas, organizar los datos en una tabla y contar qué dicen.",
+   "metaTitle": "Tablas y pictogramas segundo grado: hojas de datos",
+   "metaDescription": "Tablas y pictogramas en segundo grado: {L} sesiones en una semana para preguntar, contar con rayitas, organizar los datos en una tabla y contar qué dicen.",
    "weeks": 1,
    "points": [
     {

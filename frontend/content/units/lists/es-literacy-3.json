@@ -8,7 +8,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Diálogo y acuerdos en tercer grado: asamblea escolar",
-   "metaDescription": "Diálogo y acuerdos en tercer grado: {L} lecciones en {W} semanas para tomar turnos, dar razones, resumir lo que otros dicen y llegar a acuerdos en asamblea.",
+   "metaDescription": "Diálogo y acuerdos en tercer grado: {L} sesiones en {W} semanas para tomar turnos, dar razones, resumir lo que otros dicen y llegar a acuerdos en asamblea.",
    "weeks": 2,
    "books": "Nivel H: La escuela de ocho; Dos pueblos y un río.",
    "points": [
@@ -61,7 +61,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "La narración en tercer grado: estructura y secuencia",
-   "metaDescription": "La narración en tercer grado: {L} lecciones en {W} semanas sobre inicio, nudo y desenlace, orden de los sucesos, causa y efecto, conectores y punto y seguido.",
+   "metaDescription": "La narración en tercer grado: {L} sesiones en {W} semanas sobre inicio, nudo y desenlace, orden de los sucesos, causa y efecto, conectores y punto y seguido.",
    "weeks": 2,
    "books": "Nivel H: El mensaje secreto; Las hojas de don Chava; La masa despierta.",
    "points": [
@@ -122,7 +122,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "La descripción en tercer grado: personas y lugares",
-   "metaDescription": "La descripción en tercer grado: {L} lecciones en {W} semanas para retratar personas, lugares y objetos con adjetivos, adverbios, comas y mayúsculas.",
+   "metaDescription": "La descripción en tercer grado: {L} sesiones en {W} semanas para retratar personas, lugares y objetos con adjetivos, adverbios, comas y mayúsculas.",
    "weeks": 2,
    "points": [
     {
@@ -190,7 +190,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Poemas, refranes y calaveritas en tercer grado",
-   "metaDescription": "Poemas, refranes y calaveritas literarias en tercer grado: {L} lecciones en {W} semanas para jugar con rimas, aliteraciones, canciones y sentidos.",
+   "metaDescription": "Poemas, refranes y calaveritas literarias en tercer grado: {L} sesiones en {W} semanas para jugar con rimas, aliteraciones, canciones y sentidos.",
    "weeks": 2,
    "books": "Nivel F, para calentar: Una calaverita; Nivel I: La noche de los rábanos.",
    "points": [
@@ -251,7 +251,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Agudas, graves y esdrújulas en tercer grado",
-   "metaDescription": "Agudas, graves y esdrújulas en tercer grado: {L} lecciones en {W} semanas para hallar la sílaba tónica, poner la tilde y no confundir hay, ahí y ay.",
+   "metaDescription": "Agudas, graves y esdrújulas en tercer grado: {L} sesiones en {W} semanas para hallar la sílaba tónica, poner la tilde y no confundir hay, ahí y ay.",
    "weeks": 2,
    "points": [
     {
@@ -312,7 +312,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Buscar información en tercer grado: fuentes",
-   "metaDescription": "Buscar información en tercer grado: {L} lecciones en {W} semanas para hacer preguntas, usar el orden alfabético, el diccionario, varias fuentes y esquemas.",
+   "metaDescription": "Buscar información en tercer grado: {L} sesiones en {W} semanas para hacer preguntas, usar el orden alfabético, el diccionario, varias fuentes y esquemas.",
    "weeks": 2,
    "books": "Nivel I: El diccionario de Omar; ¿De qué color es el cielo?; ¿Cómo duermen?",
    "points": [
@@ -381,7 +381,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "El texto expositivo en tercer grado: secuencia",
-   "metaDescription": "El texto expositivo en tercer grado: {L} lecciones en {W} semanas sobre problema y solución, comparación, causa y efecto, enumeración y un texto propio.",
+   "metaDescription": "El texto expositivo en tercer grado: {L} sesiones en {W} semanas sobre problema y solución, comparación, causa y efecto, enumeración y un texto propio.",
    "weeks": 3,
    "books": "Nivel H: Las hormigas agricultoras; El murciélago jardinero; Ballenas en la laguna; Nivel I: Antes del refrigerador.",
    "points": [
@@ -450,7 +450,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Pretérito, copretérito y futuro en tercer grado",
-   "metaDescription": "Pretérito, copretérito y futuro en tercer grado: {L} lecciones en {W} semanas para narrar lo que pasó, describir cómo era y anunciar lo que vendrá.",
+   "metaDescription": "Pretérito, copretérito y futuro en tercer grado: {L} sesiones en {W} semanas para narrar lo que pasó, describir cómo era y anunciar lo que vendrá.",
    "weeks": 2,
    "points": [
     {
@@ -522,7 +522,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "La exposición oral y la entrevista en tercer grado",
-   "metaDescription": "La exposición oral y la entrevista en tercer grado: {L} lecciones en {W} semanas para planear, usar voz y gestos, ser buen público y preguntar bien.",
+   "metaDescription": "La exposición oral y la entrevista en tercer grado: {L} sesiones en {W} semanas para planear, usar voz y gestos, ser buen público y preguntar bien.",
    "weeks": 3,
    "points": [
     {
@@ -591,7 +591,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Lenguas indígenas y español de México en tercer grado",
-   "metaDescription": "Lenguas indígenas y variantes del español en tercer grado: {L} lecciones en {W} semanas, cerca del 21 de febrero, sobre nombres, palabras y regiones.",
+   "metaDescription": "Lenguas indígenas y variantes del español en tercer grado: {L} sesiones en {W} semanas, cerca del 21 de febrero, sobre nombres, palabras y regiones.",
    "weeks": 2,
    "points": [
     {
@@ -643,7 +643,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "La noticia y la publicidad en tercer grado",
-   "metaDescription": "La noticia y la publicidad en tercer grado: {L} lecciones en {W} semanas para separar hecho y opinión, hacer el periódico mural y leer anuncios y etiquetas.",
+   "metaDescription": "La noticia y la publicidad en tercer grado: {L} sesiones en {W} semanas para separar hecho y opinión, hacer el periódico mural y leer anuncios y etiquetas.",
    "weeks": 3,
    "books": "Nivel I: El salón vota; La pared que habla.",
    "points": [
@@ -721,7 +721,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "El resumen en tercer grado: ideas principales",
-   "metaDescription": "El resumen en tercer grado: {L} lecciones en {W} semanas para marcar palabras clave, titular párrafos, hacer un mapa, decirlo con otras palabras y resumir.",
+   "metaDescription": "El resumen en tercer grado: {L} sesiones en {W} semanas para marcar palabras clave, titular párrafos, hacer un mapa, decirlo con otras palabras y resumir.",
    "weeks": 2,
    "points": [
     {
@@ -788,7 +788,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Instructivos y croquis en tercer grado: secuencia",
-   "metaDescription": "Instructivos y croquis en tercer grado: {L} lecciones en {W} semanas para escribir pasos, leer diagramas, dar indicaciones y trazar el camino a la escuela.",
+   "metaDescription": "Instructivos y croquis en tercer grado: {L} sesiones en {W} semanas para escribir pasos, leer diagramas, dar indicaciones y trazar el camino a la escuela.",
    "weeks": 3,
    "points": [
     {
@@ -865,7 +865,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Cartas y documentos en tercer grado: actividades",
-   "metaDescription": "Cartas y documentos personales en tercer grado: {L} lecciones en {W} semanas para leer y contestar cartas, cuidar tus datos y saber para qué sirve un acta.",
+   "metaDescription": "Cartas y documentos personales en tercer grado: {L} sesiones en {W} semanas para leer y contestar cartas, cuidar tus datos y saber para qué sirve un acta.",
    "weeks": 2,
    "books": "Nivel G, para releer: Carta a la Luna; Nivel I: Una llamada importante.",
    "points": [
@@ -912,7 +912,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Comprensión lectora en tercer grado: cuentos",
-   "metaDescription": "Comprensión lectora en tercer grado: {L} lecciones en {W} semanas para buscar evidencias, seguir a los personajes, hallar el mensaje y recomendar un libro.",
+   "metaDescription": "Comprensión lectora en tercer grado: {L} sesiones en {W} semanas para buscar evidencias, seguir a los personajes, hallar el mensaje y recomendar un libro.",
    "weeks": 2,
    "books": "Nivel I: Domingo con papá; El último en llegar; La mancha en la receta; El dragón lector; La máquina de calcetines.",
    "points": [
@@ -974,7 +974,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Escribir cuentos en tercer grado: planeación",
-   "metaDescription": "Escribir cuentos en tercer grado: {L} lecciones en {W} semanas para planear un conflicto, abrir con fuerza, usar diálogos con raya, cerrar, revisar y publicar.",
+   "metaDescription": "Escribir cuentos en tercer grado: {L} sesiones en {W} semanas para planear un conflicto, abrir con fuerza, usar diálogos con raya, cerrar, revisar y publicar.",
    "weeks": 3,
    "points": [
     {
@@ -1051,7 +1051,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Obra de teatro e historieta en tercer grado",
-   "metaDescription": "Obra de teatro e historieta en tercer grado: {L} lecciones en {W} semanas para leer un guion, darle voz, dibujar viñetas, usar metáforas y cerrar el año.",
+   "metaDescription": "Obra de teatro e historieta en tercer grado: {L} sesiones en {W} semanas para leer un guion, darle voz, dibujar viñetas, usar metáforas y cerrar el año.",
    "weeks": 2,
    "books": "Nivel H: El rey del disfraz.",
    "points": [

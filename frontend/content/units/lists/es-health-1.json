@@ -8,7 +8,7 @@
    "grade": "1",
    "subject": "health",
    "metaTitle": "Familia, tareas y lenguas en primer grado",
-   "metaDescription": "Identidad y familia en 1.º de primaria: {L} lecciones en {W} semanas sobre mis gustos, tareas repartidas en casa, lenguas del salón, pandemia y aparatos.",
+   "metaDescription": "Identidad y familia en 1.º de primaria: {L} sesiones en {W} semanas sobre mis gustos, tareas repartidas en casa, lenguas del salón, pandemia y aparatos.",
    "weeks": 6,
    "points": [
     {
@@ -54,7 +54,7 @@
    "grade": "1",
    "subject": "health",
    "metaTitle": "Emociones y autocuidado en primer grado",
-   "metaDescription": "Emociones y autocuidado en 1.º de primaria: {L} lecciones en {W} semanas para reconocer lo que siento, nombrar mi cuerpo, poner límites y pedir ayuda.",
+   "metaDescription": "Emociones y autocuidado en 1.º de primaria: {L} sesiones en {W} semanas para reconocer lo que siento, nombrar mi cuerpo, poner límites y pedir ayuda.",
    "weeks": 5,
    "points": [
     {
@@ -113,8 +113,8 @@
    "title": "Higiene, animales y mosquitos",
    "grade": "1",
    "subject": "health",
-   "metaTitle": "Higiene y salud en primer grado: fichas",
-   "metaDescription": "Higiene y salud en 1.º de primaria: {L} lecciones en {W} semanas sobre dientes, gérmenes, mascotas sanas, mosquitos, señales de perros y gatos y medicinas.",
+   "metaTitle": "Higiene y salud en primer grado: hojas de trabajo",
+   "metaDescription": "Higiene y salud en 1.º de primaria: {L} sesiones en {W} semanas sobre dientes, gérmenes, mascotas sanas, mosquitos, señales de perros y gatos y medicinas.",
    "weeks": 5,
    "points": [
     {
@@ -168,7 +168,7 @@
    "grade": "1",
    "subject": "health",
    "metaTitle": "Seguridad y prevención en primer grado: 911",
-   "metaDescription": "Seguridad en 1.º de primaria: {L} lecciones en {W} semanas sobre señales de la calle, camino a la escuela, 911, lugares seguros, sismos, lluvias y huracanes.",
+   "metaDescription": "Seguridad en 1.º de primaria: {L} sesiones en {W} semanas sobre señales de la calle, camino a la escuela, 911, lugares seguros, sismos, lluvias y huracanes.",
    "weeks": 6,
    "points": [
     {
@@ -225,8 +225,8 @@
    "title": "Me muevo y juego con reglas",
    "grade": "1",
    "subject": "health",
-   "metaTitle": "Movimiento y juego en primer grado: fichas",
-   "metaDescription": "Movimiento y juego en 1.º de primaria: {L} lecciones en {W} semanas con circuito, ritmo, equilibrio, seguridad en el patio y horario de juego y descanso.",
+   "metaTitle": "Movimiento y juego en primer grado: hojas de trabajo",
+   "metaDescription": "Movimiento y juego en 1.º de primaria: {L} sesiones en {W} semanas con circuito, ritmo, equilibrio, seguridad en el patio y horario de juego y descanso.",
    "weeks": 4,
    "points": [
     {

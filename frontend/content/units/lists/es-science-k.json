@@ -7,8 +7,8 @@
    "title": "Exploramos la naturaleza",
    "grade": "K",
    "subject": "science",
-   "metaTitle": "La naturaleza en preescolar: fichas para 3.º",
-   "metaDescription": "Fichas para explorar la naturaleza en 3.º de preescolar: {L} lecciones en {W} semanas con lupa, hojas, semillas, piedras, seres vivos y paisajes.",
+   "metaTitle": "La naturaleza en preescolar: hojas para 3.º",
+   "metaDescription": "Hojas para explorar la naturaleza en 3.º de preescolar: {L} sesiones en {W} semanas con lupa, hojas, semillas, piedras, seres vivos y paisajes.",
    "weeks": 5,
    "points": [
     {
@@ -67,8 +67,8 @@
    "title": "Mi cuerpo y mis sentidos",
    "grade": "K",
    "subject": "science",
-   "metaTitle": "El cuerpo y los sentidos: fichas de preescolar",
-   "metaDescription": "El cuerpo humano y los cinco sentidos en 3.º de preescolar: {L} lecciones en {W} semanas sobre partes del cuerpo, articulaciones, respiración y descanso.",
+   "metaTitle": "El cuerpo y los sentidos: hojas de preescolar",
+   "metaDescription": "El cuerpo humano y los cinco sentidos en 3.º de preescolar: {L} sesiones en {W} semanas sobre partes del cuerpo, articulaciones, respiración y descanso.",
    "weeks": 4,
    "points": [
     {
@@ -115,7 +115,7 @@
    "grade": "K",
    "subject": "science",
    "metaTitle": "Animales para preescolar: crías, casas y cuidados",
-   "metaDescription": "Fichas de animales para 3.º de preescolar: {L} lecciones en {W} semanas sobre crías, casas, comida, patas y cómo cuidar a un animal con respeto.",
+   "metaDescription": "Hojas de animales para 3.º de preescolar: {L} sesiones en {W} semanas sobre crías, casas, comida, patas y cómo cuidar a un animal con respeto.",
    "weeks": 5,
    "points": [
     {
@@ -169,7 +169,7 @@
    "grade": "K",
    "subject": "science",
    "metaTitle": "Experimentos para preescolar: agua, imán y hielo",
-   "metaDescription": "Experimentos con materiales en 3.º de preescolar: {L} lecciones en {W} semanas con hielo, agua, imanes, telas, instrumentos y artesanías hechas a mano.",
+   "metaDescription": "Experimentos con materiales en 3.º de preescolar: {L} sesiones en {W} semanas con hielo, agua, imanes, telas, instrumentos y artesanías hechas a mano.",
    "weeks": 5,
    "points": [
     {
@@ -227,7 +227,7 @@
    "grade": "K",
    "subject": "science",
    "metaTitle": "El tiempo, el cielo y los volcanes en preescolar",
-   "metaDescription": "El tiempo, el cielo y la Tierra en 3.º de preescolar: {L} lecciones en {W} semanas sobre calor, lluvia, aire, Sol, Luna, volcanes, granizo y eclipses.",
+   "metaDescription": "El tiempo, el cielo y la Tierra en 3.º de preescolar: {L} sesiones en {W} semanas sobre calor, lluvia, aire, Sol, Luna, volcanes, granizo y eclipses.",
    "weeks": 5,
    "points": [
     {
@@ -279,8 +279,8 @@
    "title": "Plantas, huerto y comida",
    "grade": "K",
    "subject": "science",
-   "metaTitle": "Plantas y huerto en preescolar: fichas y registro",
-   "metaDescription": "Plantas y huerto en 3.º de preescolar: {L} lecciones en {W} semanas para sembrar un frijol, cuidarlo, saber dónde crece la comida y no desperdiciar.",
+   "metaTitle": "Plantas y huerto en preescolar: hojas y registro",
+   "metaDescription": "Plantas y huerto en 3.º de preescolar: {L} sesiones en {W} semanas para sembrar un frijol, cuidarlo, saber dónde crece la comida y no desperdiciar.",
    "weeks": 6,
    "points": [
     {
@@ -340,7 +340,7 @@
    "grade": "K",
    "subject": "science",
    "metaTitle": "Inventos y saberes de la familia en preescolar",
-   "metaDescription": "Objetos, inventos y saberes en 3.º de preescolar: {L} lecciones en {W} semanas: electricidad, herramientas, reparar cosas y lo que saben las personas mayores.",
+   "metaDescription": "Objetos, inventos y saberes en 3.º de preescolar: {L} sesiones en {W} semanas: electricidad, herramientas, reparar cosas y lo que saben las personas mayores.",
    "weeks": 4,
    "points": [
     {

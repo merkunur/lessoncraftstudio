@@ -8,7 +8,7 @@
    "grade": "3",
    "subject": "social",
    "metaTitle": "Mi entidad en el mapa de México: tercer grado",
-   "metaDescription": "Mi entidad en 3.º de primaria: {L} lecciones en {W} semanas con las 32 entidades, plano y escala, relieve, vivir con la tierra y una ficha de mi estado.",
+   "metaDescription": "Mi entidad en 3.º de primaria: {L} sesiones en {W} semanas con las 32 entidades, plano y escala, relieve, vivir con la tierra y una hoja de mi estado.",
    "weeks": 7,
    "points": [
     {
@@ -74,7 +74,7 @@
    "grade": "3",
    "subject": "social",
    "metaTitle": "Ecosistemas, milpa y chinampa en tercer grado",
-   "metaDescription": "Ecosistemas en 3.º de primaria: {L} lecciones en {W} semanas para comparar lugares, conocer milpa y chinampa y defender un ambiente sano.",
+   "metaDescription": "Ecosistemas en 3.º de primaria: {L} sesiones en {W} semanas para comparar lugares, conocer milpa y chinampa y defender un ambiente sano.",
    "weeks": 5,
    "points": [
     {
@@ -132,7 +132,7 @@
    "grade": "3",
    "subject": "social",
    "metaTitle": "Prevención de desastres en tercer grado: mapas",
-   "metaDescription": "Prevención en 3.º de primaria: {L} lecciones en {W} semanas sobre fuentes de un desastre, zonas seguras, albergues, rutas en el croquis y plan familiar.",
+   "metaDescription": "Prevención en 3.º de primaria: {L} sesiones en {W} semanas sobre fuentes de un desastre, zonas seguras, albergues, rutas en el croquis y plan familiar.",
    "weeks": 4,
    "points": [
     {
@@ -174,7 +174,7 @@
    "grade": "3",
    "subject": "social",
    "metaTitle": "Pueblos antiguos de México en tercer grado",
-   "metaDescription": "Pueblos antiguos en 3.º de primaria: {L} lecciones en {W} semanas para distinguir fuentes, ubicar a olmecas, mayas y mexicas, leer fechas y un códice.",
+   "metaDescription": "Pueblos antiguos en 3.º de primaria: {L} sesiones en {W} semanas para distinguir fuentes, ubicar a olmecas, mayas y mexicas, leer fechas y un códice.",
    "weeks": 4,
    "points": [
     {
@@ -224,7 +224,7 @@
    "grade": "3",
    "subject": "social",
    "metaTitle": "Vida diaria en el México antiguo, tercer grado",
-   "metaDescription": "México antiguo en 3.º de primaria: {L} lecciones en {W} semanas sobre el origen del maíz, un día en Tenochtitlan, relatos y quién gobernaba.",
+   "metaDescription": "México antiguo en 3.º de primaria: {L} sesiones en {W} semanas sobre el origen del maíz, un día en Tenochtitlan, relatos y quién gobernaba.",
    "weeks": 4,
    "points": [
     {
@@ -272,7 +272,7 @@
    "grade": "3",
    "subject": "social",
    "metaTitle": "Diversidad cultural de México en tercer grado",
-   "metaDescription": "Diversidad cultural en 3.º de primaria: {L} lecciones en {W} semanas sobre aportaciones, celebraciones, investigar una costumbre y símbolos del lugar.",
+   "metaDescription": "Diversidad cultural en 3.º de primaria: {L} sesiones en {W} semanas sobre aportaciones, celebraciones, investigar una costumbre y símbolos del lugar.",
    "weeks": 5,
    "points": [
     {
@@ -323,8 +323,8 @@
    "title": "Derechos, igualdad y justicia",
    "grade": "3",
    "subject": "social",
-   "metaTitle": "Derechos e igualdad en tercer grado: fichas",
-   "metaDescription": "Derechos e igualdad en 3.º de primaria: {L} lecciones en {W} semanas sobre necesidades, instituciones, discriminación, trato igualitario, trabajos y tareas.",
+   "metaTitle": "Derechos e igualdad en tercer grado: hojas de trabajo",
+   "metaDescription": "Derechos e igualdad en 3.º de primaria: {L} sesiones en {W} semanas sobre necesidades, instituciones, discriminación, trato igualitario, trabajos y tareas.",
    "weeks": 5,
    "points": [
     {
@@ -399,8 +399,8 @@
    "title": "Decidimos y trabajamos juntos",
    "grade": "3",
    "subject": "social",
-   "metaTitle": "Democracia y gobierno en tercer grado: fichas",
-   "metaDescription": "Democracia en 3.º de primaria: {L} lecciones en {W} semanas sobre el ayuntamiento, voto secreto, acuerdos justos, tequio y puntos de vista distintos.",
+   "metaTitle": "Democracia y gobierno en tercer grado: hojas de trabajo",
+   "metaDescription": "Democracia en 3.º de primaria: {L} sesiones en {W} semanas sobre el ayuntamiento, voto secreto, acuerdos justos, tequio y puntos de vista distintos.",
    "weeks": 3,
    "points": [
     {

@@ -8,7 +8,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Nombre propio en primer grado: planeación de lenguajes",
-   "metaDescription": "Primeros días en primer grado: {L} lecciones en {W} semanas para escribir el nombre, compararlo con otros, tomar turnos y sostener bien el lápiz.",
+   "metaDescription": "Primeros días en primer grado: {L} sesiones en {W} semanas para escribir el nombre, compararlo con otros, tomar turnos y sostener bien el lápiz.",
    "weeks": 2,
    "points": [
     {
@@ -66,7 +66,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Las vocales en primer grado: secuencia didáctica",
-   "metaDescription": "Las vocales en primer grado: {L} lecciones en {W} semanas para oír el primer sonido, trazar mayúsculas y minúsculas y leer las primeras palabras.",
+   "metaDescription": "Las vocales en primer grado: {L} sesiones en {W} semanas para oír el primer sonido, trazar mayúsculas y minúsculas y leer las primeras palabras.",
    "weeks": 2,
    "points": [
     {
@@ -136,7 +136,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Letras M, L, P y S en primer grado: lectoescritura",
-   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con m, l, p, s, sílabas directas, palabras para reconocer y los primeros minilibros.",
+   "metaDescription": "Lectoescritura en primer grado: {L} sesiones en {W} semanas con m, l, p, s, sílabas directas, palabras para reconocer y los primeros minilibros.",
    "weeks": 3,
    "books": "Etapa 2: ¡Leo!; El mole; La ola; La mula mala; Mi lima; La loma. Etapa 3: El puma; La pala; Paso a paso; Un peso; La masa; La paloma.",
    "points": [
@@ -216,7 +216,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Rimas y rondas en primer grado: proyecto de lenguajes",
-   "metaDescription": "Rimas, rondas y adivinanzas en primer grado: {L} lecciones en una semana para cantar siguiendo la letra, hallar palabras que riman e inventar rimas.",
+   "metaDescription": "Rimas, rondas y adivinanzas en primer grado: {L} sesiones en una semana para cantar siguiendo la letra, hallar palabras que riman e inventar rimas.",
    "weeks": 1,
    "points": [
     {
@@ -288,7 +288,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Letras T, N y sílabas inversas en primer grado",
-   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con t, n, sílabas como el, un, sol, primer dictado y espacios entre palabras.",
+   "metaDescription": "Lectoescritura en primer grado: {L} sesiones en {W} semanas con t, n, sílabas como el, un, sol, primer dictado y espacios entre palabras.",
    "weeks": 2,
    "books": "Etapa 4: El mono; La tina; Una nota; La luna en la tina; El tomate; El pato y la moto. Etapa 5: El león pelón; Los lentes; El pulpo y sus tenis; Un punto en el papel; Pan con sal; El pastel alto.",
    "points": [
@@ -382,7 +382,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Avisos y noticias en primer grado: proyecto escolar",
-   "metaDescription": "Letreros, avisos y notas informativas en primer grado: {L} lecciones en {W} semanas para el periódico mural: qué pasó, a quién, cuándo y dónde.",
+   "metaDescription": "Letreros, avisos y notas informativas en primer grado: {L} sesiones en {W} semanas para el periódico mural: qué pasó, a quién, cuándo y dónde.",
    "weeks": 2,
    "points": [
     {
@@ -432,7 +432,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "R, RR y D en primer grado: secuencia de lectoescritura",
-   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con r suave y fuerte, rr, d, diptongos ie y ue, dictado y minilibros nuevos.",
+   "metaDescription": "Lectoescritura en primer grado: {L} sesiones en {W} semanas con r suave y fuerte, rr, d, diptongos ie y ue, dictado y minilibros nuevos.",
    "weeks": 2,
    "books": "Etapa 6: ¿Qué miran?; El ratón y la isla; La torre; El loro de Rita; El pirata; El ramo de Rosa. Etapa 7: El ruido; El dado; El duende y la miel; La rueda; El diente; Mi pie dormido.",
    "points": [
@@ -497,7 +497,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Cuentos en primer grado: comprensión y secuencia",
-   "metaDescription": "Cuentos en primer grado: {L} lecciones en {W} semanas para escuchar, preguntar, reconocer personajes, ordenar los hechos e imaginar otro final.",
+   "metaDescription": "Cuentos en primer grado: {L} sesiones en {W} semanas para escuchar, preguntar, reconocer personajes, ordenar los hechos e imaginar otro final.",
    "weeks": 2,
    "points": [
     {
@@ -559,7 +559,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "B, V, C y Q en primer grado: lectoescritura y dictado",
-   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con b, v, ca, co, cu, que, qui, palabras de cuatro sílabas, dictado y minilibros.",
+   "metaDescription": "Lectoescritura en primer grado: {L} sesiones en {W} semanas con b, v, ca, co, cu, que, qui, palabras de cuatro sílabas, dictado y minilibros.",
    "weeks": 2,
    "books": "Etapa 8: La nube; La bota; El lobo y la avena; La abuela vuela; Beto y el burro; Un beso, dos besos. Etapa 9: El caracol no corre; El barco de papel; La vaca y el cuento; El coco toca; El queso en la mesa; Mi cama es un barco.",
    "points": [
@@ -658,7 +658,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "G, F, CH y Ñ en primer grado: lectoescritura",
-   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con ga, go, gu, gue, gui, f, ch, ñ, palabras largas, oraciones y minilibros.",
+   "metaDescription": "Lectoescritura en primer grado: {L} sesiones en {W} semanas con ga, go, gu, gue, gui, f, ch, ñ, palabras largas, oraciones y minilibros.",
    "weeks": 2,
    "books": "Etapa 10: La guitarra del gato; Un regalo para la gata; El amigo del lago; El mago Gus; Pego y pego; La amiga nueva. Etapa 11: Un susto en el baño; El moño del chivo; Mañana voy al mar; ¿Quién canta?; La foto; Mi chamarra.",
    "points": [
@@ -736,7 +736,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Lengua materna y otras lenguas en primer grado",
-   "metaDescription": "Lengua materna y lenguas del mundo en primer grado: {L} lecciones en {W} semanas, cerca del 21 de febrero: cómo hablamos, quién lo decía y cómo se escribe.",
+   "metaDescription": "Lengua materna y lenguas del mundo en primer grado: {L} sesiones en {W} semanas, cerca del 21 de febrero: cómo hablamos, quién lo decía y cómo se escribe.",
    "weeks": 2,
    "points": [
     {
@@ -786,7 +786,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "J, GE, GI, LL e Y en primer grado: lectoescritura",
-   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con j, ge, gi, ll, y, oraciones para leer y completar, dictado y minilibros nuevos.",
+   "metaDescription": "Lectoescritura en primer grado: {L} sesiones en {W} semanas con j, ge, gi, ll, y, oraciones para leer y completar, dictado y minilibros nuevos.",
    "weeks": 2,
    "books": "Etapa 12: La jirafa se esconde; Los gemelos; El jabón se escapa; El dibujo de Julia; La caja roja; La gelatina. Etapa 13: La gallina y la lluvia; El gallo dormilón; El caballo amarillo; La llave; El yoyo de papá; El vaso lleno.",
    "points": [
@@ -878,8 +878,8 @@
    "title": "Investigo un animal y le pregunto a un experto",
    "grade": "1",
    "subject": "literacy",
-   "metaTitle": "Investigar en primer grado: texto informativo y ficha",
-   "metaDescription": "Investigar en primer grado: {L} lecciones en {W} semanas para leer un texto informativo, preguntar a una persona invitada, llenar una ficha y exponer.",
+   "metaTitle": "Investigar en primer grado: texto informativo y hoja",
+   "metaDescription": "Investigar en primer grado: {L} sesiones en {W} semanas para leer un texto informativo, preguntar a una persona invitada, llenar una hoja y exponer.",
    "weeks": 2,
    "points": [
     {
@@ -932,7 +932,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "H, Z, CE y CI en primer grado: secuencia didáctica",
-   "metaDescription": "Lectoescritura en primer grado: {L} lecciones en {W} semanas con la h muda, za, zo, zu, ce, ci, palabras para recordar, oraciones y minilibros.",
+   "metaDescription": "Lectoescritura en primer grado: {L} sesiones en {W} semanas con la h muda, za, zo, zu, ce, ci, palabras para recordar, oraciones y minilibros.",
    "weeks": 2,
    "books": "Etapa 14: La hoja de la hormiga; El huevo azul; La cena de papá; El hielo; Zapatos nuevos; El coyote y el queso.",
    "points": [
@@ -1015,7 +1015,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Instructivos en primer grado: recetas y juegos",
-   "metaDescription": "Instructivos en primer grado: {L} lecciones en una semana para seguir una receta, construir un juguete, jugar en orden y explicar los pasos a otros.",
+   "metaDescription": "Instructivos en primer grado: {L} sesiones en una semana para seguir una receta, construir un juguete, jugar en orden y explicar los pasos a otros.",
    "weeks": 1,
    "points": [
     {
@@ -1064,7 +1064,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Oraciones y descripciones en primer grado: planeación",
-   "metaDescription": "Oraciones en primer grado: {L} lecciones en {W} semanas con mayúscula y punto, nombres y acciones, sinónimos, contrarios y una descripción propia.",
+   "metaDescription": "Oraciones en primer grado: {L} sesiones en {W} semanas con mayúscula y punto, nombres y acciones, sinónimos, contrarios y una descripción propia.",
    "weeks": 2,
    "points": [
     {
@@ -1139,7 +1139,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Sílabas trabadas en primer grado: lectura y dictado",
-   "metaDescription": "Sílabas trabadas en primer grado: {L} lecciones en {W} semanas con bl, cl, fl, gl, pl y br, cr, dr, fr, gr, pr, tr: leer, escribir y dictado.",
+   "metaDescription": "Sílabas trabadas en primer grado: {L} sesiones en {W} semanas con bl, cl, fl, gl, pl y br, cr, dr, fr, gr, pr, tr: leer, escribir y dictado.",
    "weeks": 2,
    "books": "Etapa 15: El tren de las tres; ¡Abre, abre!; La letra perdida; Tres tristes tigres; Cuatro cobijas; El globo se escapa.",
    "points": [
@@ -1234,7 +1234,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Cartas y mensajes en primer grado: proyecto",
-   "metaDescription": "Mensajes y cartas en primer grado: {L} lecciones en {W} semanas para escribir a quien está lejos, pedir ayuda para la escuela y elegir el medio.",
+   "metaDescription": "Mensajes y cartas en primer grado: {L} sesiones en {W} semanas para escribir a quien está lejos, pedir ayuda para la escuela y elegir el medio.",
    "weeks": 2,
    "points": [
     {
@@ -1285,7 +1285,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Escribir historias en primer grado: plan y borrador",
-   "metaDescription": "Escribir historias en primer grado: {L} lecciones en {W} semanas para planear, dibujar viñetas, escribir lo que pasó, inventar otro final y compartir.",
+   "metaDescription": "Escribir historias en primer grado: {L} sesiones en {W} semanas para planear, dibujar viñetas, escribir lo que pasó, inventar otro final y compartir.",
    "weeks": 2,
    "points": [
     {
@@ -1348,7 +1348,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Comprensión lectora en primer grado: fin de curso",
-   "metaDescription": "Comprensión lectora en primer grado: {L} lecciones en {W} semanas para leer en voz alta, releer, buscar respuestas y despedir el curso con libros.",
+   "metaDescription": "Comprensión lectora en primer grado: {L} sesiones en {W} semanas para leer en voz alta, releer, buscar respuestas y despedir el curso con libros.",
    "weeks": 2,
    "books": "Etapa 16: El pingüino con calor; Un kilo de besos; El saxofón de Félix; ¡Qué vergüenza!; El examen; Walter explora. Nivel C–E: libros para leer solo.",
    "points": [

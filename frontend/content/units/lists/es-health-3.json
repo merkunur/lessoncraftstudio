@@ -8,7 +8,7 @@
    "grade": "3",
    "subject": "health",
    "metaTitle": "Identidad, familia y metas en tercer grado",
-   "metaDescription": "Identidad y metas en 3.º de primaria: {L} lecciones en {W} semanas sobre lo que me hace única o único, valores de familia, metas, apoyos y cambios en casa.",
+   "metaDescription": "Identidad y metas en 3.º de primaria: {L} sesiones en {W} semanas sobre lo que me hace única o único, valores de familia, metas, apoyos y cambios en casa.",
    "weeks": 6,
    "points": [
     {
@@ -74,7 +74,7 @@
    "grade": "3",
    "subject": "health",
    "metaTitle": "Convivencia y emociones en tercer grado",
-   "metaDescription": "Convivencia en 3.º de primaria: {L} lecciones en {W} semanas para hacer acuerdos, escuchar, resolver conflictos, pedir ayuda y calmar emociones fuertes.",
+   "metaDescription": "Convivencia en 3.º de primaria: {L} sesiones en {W} semanas para hacer acuerdos, escuchar, resolver conflictos, pedir ayuda y calmar emociones fuertes.",
    "weeks": 5,
    "points": [
     {
@@ -141,8 +141,8 @@
    "title": "Me protejo: límites, secretos y ayuda",
    "grade": "3",
    "subject": "health",
-   "metaTitle": "Protección y límites en tercer grado: fichas",
-   "metaDescription": "Protección en 3.º de primaria: {L} lecciones en {W} semanas sobre límites, secretos buenos y malos, privacidad en línea, acoso, decir no y a quién acudir.",
+   "metaTitle": "Protección y límites en tercer grado: hojas de trabajo",
+   "metaDescription": "Protección en 3.º de primaria: {L} sesiones en {W} semanas sobre límites, secretos buenos y malos, privacidad en línea, acoso, decir no y a quién acudir.",
    "weeks": 5,
    "points": [
     {
@@ -217,8 +217,8 @@
    "title": "Decido, me muevo, me cuido",
    "grade": "3",
    "subject": "health",
-   "metaTitle": "Salud y decisiones en tercer grado: fichas",
-   "metaDescription": "Salud y decisiones en 3.º de primaria: {L} lecciones en {W} semanas sobre decisiones, higiene, agua simple, sueño, movimiento y alimentos.",
+   "metaTitle": "Salud y decisiones en tercer grado: hojas de trabajo",
+   "metaDescription": "Salud y decisiones en 3.º de primaria: {L} sesiones en {W} semanas sobre decisiones, higiene, agua simple, sueño, movimiento y alimentos.",
    "weeks": 5,
    "points": [
     {

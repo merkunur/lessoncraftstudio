@@ -7,8 +7,8 @@
    "title": "Observo, comparo y pienso",
    "grade": "K",
    "subject": "thinking",
-   "metaTitle": "Juegos de lógica y atención preescolar: fichas",
-   "metaDescription": "Lógica en preescolar: {L} lecciones en {W} semanas con iguales y diferentes, sombras, laberintos, dibujos en la cuadrícula y el juego de ¿Qué falta?",
+   "metaTitle": "Juegos de lógica y atención preescolar: hojas de trabajo",
+   "metaDescription": "Lógica en preescolar: {L} sesiones en {W} semanas con iguales y diferentes, sombras, laberintos, dibujos en la cuadrícula y el juego de ¿Qué falta?",
    "weeks": 2,
    "points": [
     {
@@ -72,8 +72,8 @@
    "title": "Pistas, laberintos y códigos secretos",
    "grade": "1",
    "subject": "thinking",
-   "metaTitle": "Acertijos y juegos de lógica primer grado: fichas",
-   "metaDescription": "Juegos de lógica en primer grado: {L} lecciones en una semana con diferencias que se cuentan, laberintos, sudokus de dibujos, pistas y un código secreto.",
+   "metaTitle": "Acertijos y juegos de lógica primer grado: hojas de trabajo",
+   "metaDescription": "Juegos de lógica en primer grado: {L} sesiones en una semana con diferencias que se cuentan, laberintos, sudokus de dibujos, pistas y un código secreto.",
    "weeks": 1,
    "points": [
     {
@@ -129,7 +129,7 @@
    "grade": "2",
    "subject": "thinking",
    "metaTitle": "Retos matemáticos segundo grado: acertijos y lógica",
-   "metaDescription": "Retos matemáticos en segundo grado: {L} lecciones en una semana para hallar diferencias, usar pistas, buscar todas las maneras y probar hasta que salga.",
+   "metaDescription": "Retos matemáticos en segundo grado: {L} sesiones en una semana para hallar diferencias, usar pistas, buscar todas las maneras y probar hasta que salga.",
    "weeks": 1,
    "points": [
     {
@@ -184,7 +184,7 @@
    "grade": "3",
    "subject": "thinking",
    "metaTitle": "Retos matemáticos tercer grado: lógica y estrategias",
-   "metaDescription": "Retos matemáticos en tercer grado: {L} lecciones en una semana con círculos para clasificar, muchas pistas, sudokus, cuadrados mágicos y cuatro estrategias.",
+   "metaDescription": "Retos matemáticos en tercer grado: {L} sesiones en una semana con círculos para clasificar, muchas pistas, sudokus, cuadrados mágicos y cuatro estrategias.",
    "weeks": 1,
    "points": [
     {

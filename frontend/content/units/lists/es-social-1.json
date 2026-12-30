@@ -7,8 +7,8 @@
    "title": "Acuerdos, derechos y decisiones",
    "grade": "1",
    "subject": "social",
-   "metaTitle": "Acuerdos y reglas en primer grado: fichas",
-   "metaDescription": "Acuerdos y decisiones en 1.º de primaria: {L} lecciones en {W} semanas con asamblea del grupo, reglas, quién dirige la escuela y pensar antes de decidir.",
+   "metaTitle": "Acuerdos y reglas en primer grado: hojas de trabajo",
+   "metaDescription": "Acuerdos y decisiones en 1.º de primaria: {L} sesiones en {W} semanas con asamblea del grupo, reglas, quién dirige la escuela y pensar antes de decidir.",
    "weeks": 5,
    "points": [
     {
@@ -60,7 +60,7 @@
    "grade": "1",
    "subject": "social",
    "metaTitle": "Derechos, igualdad y paz en primer grado",
-   "metaDescription": "Derechos e igualdad en 1.º de primaria: {L} lecciones en {W} semanas sobre derechos, opinar, jugar sin estereotipos, burlas y resolver conflictos en paz.",
+   "metaDescription": "Derechos e igualdad en 1.º de primaria: {L} sesiones en {W} semanas sobre derechos, opinar, jugar sin estereotipos, burlas y resolver conflictos en paz.",
    "weeks": 7,
    "points": [
     {
@@ -128,7 +128,7 @@
    "grade": "1",
    "subject": "social",
    "metaTitle": "Independencia, bandera y Juárez en primer grado",
-   "metaDescription": "Fechas de México en 1.º de primaria: {L} lecciones en {W} semanas sobre el 16 de septiembre, la bandera, Benito Juárez, Leona Vicario y el calendario cívico.",
+   "metaDescription": "Fechas de México en 1.º de primaria: {L} sesiones en {W} semanas sobre el 16 de septiembre, la bandera, Benito Juárez, Leona Vicario y el calendario cívico.",
    "weeks": 4,
    "points": [
     {
@@ -172,7 +172,7 @@
    "grade": "1",
    "subject": "social",
    "metaTitle": "Mi comunidad en primer grado: plano y lugares",
-   "metaDescription": "La comunidad en 1.º de primaria: {L} lecciones en {W} semanas sobre barrio, colonia y pueblo, recorrido por la calle, servicios, seres vivos y paisajes.",
+   "metaDescription": "La comunidad en 1.º de primaria: {L} sesiones en {W} semanas sobre barrio, colonia y pueblo, recorrido por la calle, servicios, seres vivos y paisajes.",
    "weeks": 5,
    "points": [
     {
@@ -224,7 +224,7 @@
    "grade": "1",
    "subject": "social",
    "metaTitle": "Antes y ahora en primer grado: historia familiar",
-   "metaDescription": "Antes y ahora en 1.º de primaria: {L} lecciones en {W} semanas con generaciones, una foto antigua, juegos y escuela de antes, casas y la línea del tiempo.",
+   "metaDescription": "Antes y ahora en 1.º de primaria: {L} sesiones en {W} semanas con generaciones, una foto antigua, juegos y escuela de antes, casas y la línea del tiempo.",
    "weeks": 5,
    "points": [
     {
@@ -276,8 +276,8 @@
    "title": "Fiestas, costumbres y caminos",
    "grade": "1",
    "subject": "social",
-   "metaTitle": "Fiestas y costumbres en primer grado: fichas",
-   "metaDescription": "Fiestas y costumbres en 1.º de primaria: {L} lecciones en {W} semanas sobre celebraciones contadas por quien las vive, lo que nos identifica y cambiar de lugar.",
+   "metaTitle": "Fiestas y costumbres en primer grado: hojas de trabajo",
+   "metaDescription": "Fiestas y costumbres en 1.º de primaria: {L} sesiones en {W} semanas sobre celebraciones contadas por quien las vive, lo que nos identifica y cambiar de lugar.",
    "weeks": 4,
    "points": [
     {

@@ -8,7 +8,7 @@
    "grade": "2",
    "subject": "social",
    "metaTitle": "Mi lugar en el mapa, segundo grado: croquis",
-   "metaDescription": "Mi lugar en 2.º de primaria: {L} lecciones en {W} semanas con croquis, un plano con simbología, cambios del lugar, la vida en común y problemas que resolvemos.",
+   "metaDescription": "Mi lugar en 2.º de primaria: {L} sesiones en {W} semanas con croquis, un plano con simbología, cambios del lugar, la vida en común y problemas que resolvemos.",
    "weeks": 5,
    "points": [
     {
@@ -60,7 +60,7 @@
    "grade": "2",
    "subject": "social",
    "metaTitle": "Somos parte de la naturaleza, segundo grado",
-   "metaDescription": "La naturaleza y nosotros en 2.º de primaria: {L} lecciones en {W} semanas para leer un paisaje, registrar lo que veo y siento y saber quién necesita a quién.",
+   "metaDescription": "La naturaleza y nosotros en 2.º de primaria: {L} sesiones en {W} semanas para leer un paisaje, registrar lo que veo y siento y saber quién necesita a quién.",
    "weeks": 3,
    "points": [
     {
@@ -112,8 +112,8 @@
    "title": "Derechos, igualdad y quién me cuida",
    "grade": "2",
    "subject": "social",
-   "metaTitle": "Derechos e igualdad en segundo grado: fichas",
-   "metaDescription": "Derechos e igualdad en 2.º de primaria: {L} lecciones en {W} semanas sobre quién protege mis derechos, familias distintas, estereotipos, trato justo y ayuda.",
+   "metaTitle": "Derechos e igualdad en segundo grado: hojas de trabajo",
+   "metaDescription": "Derechos e igualdad en 2.º de primaria: {L} sesiones en {W} semanas sobre quién protege mis derechos, familias distintas, estereotipos, trato justo y ayuda.",
    "weeks": 6,
    "points": [
     {
@@ -190,7 +190,7 @@
    "grade": "2",
    "subject": "social",
    "metaTitle": "Acuerdos, votos y autoridades en segundo grado",
-   "metaDescription": "Acuerdos y convivencia en 2.º de primaria: {L} lecciones en {W} semanas con reglas del grupo, votación, minoría, leyes de la comunidad y presidencia municipal.",
+   "metaDescription": "Acuerdos y convivencia en 2.º de primaria: {L} sesiones en {W} semanas con reglas del grupo, votación, minoría, leyes de la comunidad y presidencia municipal.",
    "weeks": 5,
    "points": [
     {
@@ -250,7 +250,7 @@
    "grade": "2",
    "subject": "social",
    "metaTitle": "Cambios en la vida cotidiana: segundo grado",
-   "metaDescription": "Historia de la comunidad en 2.º de primaria: {L} lecciones en {W} semanas con línea del tiempo, tres generaciones, fotos, escuela, transportes y dinero.",
+   "metaDescription": "Historia de la comunidad en 2.º de primaria: {L} sesiones en {W} semanas con línea del tiempo, tres generaciones, fotos, escuela, transportes y dinero.",
    "weeks": 6,
    "points": [
     {
@@ -326,7 +326,7 @@
    "grade": "2",
    "subject": "social",
    "metaTitle": "Símbolos patrios y migración en segundo grado",
-   "metaDescription": "Símbolos y costumbres en 2.º de primaria: {L} lecciones en {W} semanas sobre himno, escudo y bandera, por qué migra la gente y las costumbres que comparte.",
+   "metaDescription": "Símbolos y costumbres en 2.º de primaria: {L} sesiones en {W} semanas sobre himno, escudo y bandera, por qué migra la gente y las costumbres que comparte.",
    "weeks": 5,
    "points": [
     {

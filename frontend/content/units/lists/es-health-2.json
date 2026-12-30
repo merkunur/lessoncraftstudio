@@ -8,7 +8,7 @@
    "grade": "2",
    "subject": "health",
    "metaTitle": "Quiénes somos en segundo grado: identidad",
-   "metaDescription": "Identidad y metas en 2.º de primaria: {L} lecciones en {W} semanas sobre lo que tenemos en común, trabajo en casa, mi historia, metas, empatía y la pandemia.",
+   "metaDescription": "Identidad y metas en 2.º de primaria: {L} sesiones en {W} semanas sobre lo que tenemos en común, trabajo en casa, mi historia, metas, empatía y la pandemia.",
    "weeks": 6,
    "points": [
     {
@@ -79,8 +79,8 @@
    "title": "Lo que siento y cómo arreglamos problemas",
    "grade": "2",
    "subject": "health",
-   "metaTitle": "Emociones y amistad en segundo grado: fichas",
-   "metaDescription": "Emociones y amistad en 2.º de primaria: {L} lecciones en {W} semanas para leer señales, decir lo que necesito, arreglar una amistad, avisar a tiempo y apoyar.",
+   "metaTitle": "Emociones y amistad en segundo grado: hojas de trabajo",
+   "metaDescription": "Emociones y amistad en 2.º de primaria: {L} sesiones en {W} semanas para leer señales, decir lo que necesito, arreglar una amistad, avisar a tiempo y apoyar.",
    "weeks": 4,
    "points": [
     {
@@ -139,8 +139,8 @@
    "title": "Higiene, vacunas y a quién acudir",
    "grade": "2",
    "subject": "health",
-   "metaTitle": "Higiene y salud en segundo grado: fichas",
-   "metaDescription": "Higiene y salud en 2.º de primaria: {L} lecciones en {W} semanas sobre hábitos y sus razones, vacunas, calor y frío, medicinas y a quién acudir si algo duele.",
+   "metaTitle": "Higiene y salud en segundo grado: hojas de trabajo",
+   "metaDescription": "Higiene y salud en 2.º de primaria: {L} sesiones en {W} semanas sobre hábitos y sus razones, vacunas, calor y frío, medicinas y a quién acudir si algo duele.",
    "weeks": 3,
    "points": [
     {
@@ -192,7 +192,7 @@
    "grade": "2",
    "subject": "health",
    "metaTitle": "Seguridad y prevención en segundo grado: 911",
-   "metaDescription": "Seguridad en 2.º de primaria: {L} lecciones en {W} semanas sobre señales de tránsito, agua segura, peligros en casa, llamada al 911, inundación y simulacro.",
+   "metaDescription": "Seguridad en 2.º de primaria: {L} sesiones en {W} semanas sobre señales de tránsito, agua segura, peligros en casa, llamada al 911, inundación y simulacro.",
    "weeks": 5,
    "points": [
     {
@@ -260,8 +260,8 @@
    "title": "Jugar, moverme y convivir",
    "grade": "2",
    "subject": "health",
-   "metaTitle": "Juegos y vida activa en segundo grado: fichas",
-   "metaDescription": "Juegos y vida activa en 2.º de primaria: {L} lecciones en {W} semanas con tarde activa, banco de juegos, reglas justas y cómo se sintió cada actividad.",
+   "metaTitle": "Juegos y vida activa en segundo grado: hojas de trabajo",
+   "metaDescription": "Juegos y vida activa en 2.º de primaria: {L} sesiones en {W} semanas con tarde activa, banco de juegos, reglas justas y cómo se sintió cada actividad.",
    "weeks": 3,
    "points": [
     {

@@ -7,8 +7,8 @@
    "title": "Repaso los números hasta 1,000",
    "grade": "3",
    "subject": "math",
-   "metaTitle": "Números hasta 1000 tercer grado: repaso y fichas",
-   "metaDescription": "Repaso de números hasta 1,000 en tercer grado: {L} lecciones en {W} semanas con decenas y centenas, orden, números ordinales y cálculo mental.",
+   "metaTitle": "Números hasta 1000 tercer grado: repaso y hojas de trabajo",
+   "metaDescription": "Repaso de números hasta 1,000 en tercer grado: {L} sesiones en {W} semanas con decenas y centenas, orden, números ordinales y cálculo mental.",
    "weeks": 2,
    "points": [
     {
@@ -70,8 +70,8 @@
    "title": "La suma de tres cifras",
    "grade": "3",
    "subject": "math",
-   "metaTitle": "Sumas de tres cifras tercer grado: llevando, fichas",
-   "metaDescription": "Sumas de tres cifras en tercer grado: {L} lecciones en {W} semanas para estimar, sumar en columnas llevando, explicar cada paso y hallar el error.",
+   "metaTitle": "Sumas de tres cifras tercer grado: llevando, hojas de trabajo",
+   "metaDescription": "Sumas de tres cifras en tercer grado: {L} sesiones en {W} semanas para estimar, sumar en columnas llevando, explicar cada paso y hallar el error.",
    "weeks": 2,
    "points": [
     {
@@ -132,8 +132,8 @@
    "title": "La resta: desagrupo y compruebo",
    "grade": "3",
    "subject": "math",
-   "metaTitle": "Restas de tres cifras tercer grado: ejercicios y fichas",
-   "metaDescription": "Restas de tres cifras en tercer grado: {L} lecciones en {W} semanas para desagrupar con material, restar en columnas, vencer los ceros y comprobar.",
+   "metaTitle": "Restas de tres cifras tercer grado: ejercicios y hojas",
+   "metaDescription": "Restas de tres cifras en tercer grado: {L} sesiones en {W} semanas para desagrupar con material, restar en columnas, vencer los ceros y comprobar.",
    "weeks": 3,
    "points": [
     {
@@ -216,8 +216,8 @@
    "title": "Problemas con sumas y restas hasta 1,000",
    "grade": "3",
    "subject": "math",
-   "metaTitle": "Problemas de suma y resta tercer grado: fichas",
-   "metaDescription": "Problemas de suma y resta en tercer grado: {L} lecciones en {W} semanas para hallar los datos que sirven, hacer un esquema, dar dos pasos e inventar.",
+   "metaTitle": "Problemas de suma y resta tercer grado: hojas de trabajo",
+   "metaDescription": "Problemas de suma y resta en tercer grado: {L} sesiones en {W} semanas para hallar los datos que sirven, hacer un esquema, dar dos pasos e inventar.",
    "weeks": 2,
    "points": [
     {
@@ -270,7 +270,7 @@
    "grade": "3",
    "subject": "math",
    "metaTitle": "Tablas de multiplicar tercer grado: tablas del 3 al 9",
-   "metaDescription": "Las tablas de multiplicar en tercer grado: {L} lecciones en {W} semanas para construir las tablas del 3 al 9 con dobles, partes y trucos y saberlas usar.",
+   "metaDescription": "Las tablas de multiplicar en tercer grado: {L} sesiones en {W} semanas para construir las tablas del 3 al 9 con dobles, partes y trucos y saberlas usar.",
    "weeks": 3,
    "points": [
     {
@@ -355,8 +355,8 @@
    "title": "La división y la multiplicación",
    "grade": "3",
    "subject": "math",
-   "metaTitle": "Divisiones tercer grado: reparto y agrupamiento, fichas",
-   "metaDescription": "La división en tercer grado: {L} lecciones en {W} semanas para repartir y agrupar, escribir a ÷ b = c y resolver divisiones pensando en las tablas.",
+   "metaTitle": "Divisiones tercer grado: reparto y agrupamiento, hojas",
+   "metaDescription": "La división en tercer grado: {L} sesiones en {W} semanas para repartir y agrupar, escribir a ÷ b = c y resolver divisiones pensando en las tablas.",
    "weeks": 3,
    "points": [
     {
@@ -436,8 +436,8 @@
    "title": "Millares: los números hasta 9,999",
    "grade": "3",
    "subject": "math",
-   "metaTitle": "Números de cuatro cifras tercer grado: millares, fichas",
-   "metaDescription": "Números hasta 9,999 en tercer grado: {L} lecciones en {W} semanas para formar millares, decir la serie de ida y vuelta, escribir, comparar y ordenar.",
+   "metaTitle": "Números de cuatro cifras tercer grado: millares, hojas",
+   "metaDescription": "Números hasta 9,999 en tercer grado: {L} sesiones en {W} semanas para formar millares, decir la serie de ida y vuelta, escribir, comparar y ordenar.",
    "weeks": 2,
    "points": [
     {
@@ -489,7 +489,7 @@
    "grade": "3",
    "subject": "math",
    "metaTitle": "Multiplicaciones tercer grado: por 10, 20, 30 y por partes",
-   "metaDescription": "Multiplicar en tercer grado: {L} lecciones en {W} semanas para multiplicar por 10, 20 y 30, partir números en decenas y unidades y resolver problemas.",
+   "metaDescription": "Multiplicar en tercer grado: {L} sesiones en {W} semanas para multiplicar por 10, 20 y 30, partir números en decenas y unidades y resolver problemas.",
    "weeks": 3,
    "points": [
     {
@@ -562,7 +562,7 @@
    "grade": "3",
    "subject": "math",
    "metaTitle": "Problemas con dinero tercer grado: precios en el mercado",
-   "metaDescription": "Problemas con precios en tercer grado: {L} lecciones en una semana para calcular el costo de uno y de muchos, llenar tablas y estimar si alcanza el dinero.",
+   "metaDescription": "Problemas con precios en tercer grado: {L} sesiones en una semana para calcular el costo de uno y de muchos, llenar tablas y estimar si alcanza el dinero.",
    "weeks": 1,
    "points": [
     {
@@ -608,7 +608,7 @@
    "grade": "3",
    "subject": "math",
    "metaTitle": "Fracciones tercer grado: medios, cuartos y octavos",
-   "metaDescription": "Fracciones en tercer grado: {L} lecciones en {W} semanas para doblar, repartir y nombrar medios, cuartos, octavos y dieciseisavos y hallar el entero.",
+   "metaDescription": "Fracciones en tercer grado: {L} sesiones en {W} semanas para doblar, repartir y nombrar medios, cuartos, octavos y dieciseisavos y hallar el entero.",
    "weeks": 3,
    "points": [
     {
@@ -669,7 +669,7 @@
    "grade": "3",
    "subject": "math",
    "metaTitle": "Fracciones equivalentes tercer grado: comparar y sumar",
-   "metaDescription": "Fracciones equivalentes en tercer grado: {L} lecciones en {W} semanas para comparar con <, > e =, escribir sumas de fracciones y resolver problemas con tiras.",
+   "metaDescription": "Fracciones equivalentes en tercer grado: {L} sesiones en {W} semanas para comparar con <, > e =, escribir sumas de fracciones y resolver problemas con tiras.",
    "weeks": 2,
    "points": [
     {
@@ -713,8 +713,8 @@
    "title": "El metro, el decímetro y el centímetro",
    "grade": "3",
    "subject": "math",
-   "metaTitle": "Metro, decímetro y centímetro tercer grado: fichas",
-   "metaDescription": "Medir longitudes en tercer grado: {L} lecciones en {W} semanas para estimar y medir con metro y regla, usar 1/2 y 1/4 de metro, décimos y centésimos.",
+   "metaTitle": "Metro, decímetro y centímetro tercer grado: hojas de trabajo",
+   "metaDescription": "Medir longitudes en tercer grado: {L} sesiones en {W} semanas para estimar y medir con metro y regla, usar 1/2 y 1/4 de metro, décimos y centésimos.",
    "weeks": 2,
    "points": [
     {
@@ -771,8 +771,8 @@
    "title": "Kilo y litro: medios y cuartos",
    "grade": "3",
    "subject": "math",
-   "metaTitle": "Kilogramo y litro tercer grado: medio y cuarto, fichas",
-   "metaDescription": "El kilo y el litro en tercer grado: {L} lecciones en {W} semanas para estimar, pesar y llenar con 1/2 y 1/4, comparar y resolver problemas del mercado.",
+   "metaTitle": "Kilogramo y litro tercer grado: medio y cuarto, hojas",
+   "metaDescription": "El kilo y el litro en tercer grado: {L} sesiones en {W} semanas para estimar, pesar y llenar con 1/2 y 1/4, comparar y resolver problemas del mercado.",
    "weeks": 2,
    "points": [
     {
@@ -825,7 +825,7 @@
    "grade": "3",
    "subject": "math",
    "metaTitle": "Prismas y figuras geométricas tercer grado: actividades",
-   "metaDescription": "Figuras y prismas en tercer grado: {L} lecciones en una semana para ver qué figuras forman casas y cajas y armar prismas con cuadrados y rectángulos.",
+   "metaDescription": "Figuras y prismas en tercer grado: {L} sesiones en una semana para ver qué figuras forman casas y cajas y armar prismas con cuadrados y rectángulos.",
    "weeks": 1,
    "points": [
     {
@@ -868,8 +868,8 @@
    "title": "Triángulos y simetría en la retícula",
    "grade": "3",
    "subject": "math",
-   "metaTitle": "Tipos de triángulos y simetría tercer grado: fichas",
-   "metaDescription": "Tipos de triángulos y simetría en tercer grado: {L} lecciones en {W} semanas para trazar en retículas, clasificar por sus lados y explicar el criterio.",
+   "metaTitle": "Tipos de triángulos y simetría tercer grado: hojas de trabajo",
+   "metaDescription": "Tipos de triángulos y simetría en tercer grado: {L} sesiones en {W} semanas para trazar en retículas, clasificar por sus lados y explicar el criterio.",
    "weeks": 2,
    "points": [
     {
@@ -921,7 +921,7 @@
    "grade": "3",
    "subject": "math",
    "metaTitle": "El reloj tercer grado: hora, media, cuarto y minutos",
-   "metaDescription": "El reloj en tercer grado: {L} lecciones en {W} semanas para leer manecillas y pantalla, decir y cuarto y cuarto para las, y ordenar duraciones del día.",
+   "metaDescription": "El reloj en tercer grado: {L} sesiones en {W} semanas para leer manecillas y pantalla, decir y cuarto y cuarto para las, y ordenar duraciones del día.",
    "weeks": 2,
    "points": [
     {
@@ -993,8 +993,8 @@
    "title": "Tablas de frecuencia y pictogramas",
    "grade": "3",
    "subject": "math",
-   "metaTitle": "Tablas de frecuencia y pictogramas tercer grado: fichas",
-   "metaDescription": "Tablas de frecuencia en tercer grado: {L} lecciones en una semana para hacer una encuesta, contar, llenar tablas, leer pictogramas y responder preguntas.",
+   "metaTitle": "Tablas de frecuencia y pictogramas tercer grado: hojas",
+   "metaDescription": "Tablas de frecuencia en tercer grado: {L} sesiones en una semana para hacer una encuesta, contar, llenar tablas, leer pictogramas y responder preguntas.",
    "weeks": 1,
    "points": [
     {

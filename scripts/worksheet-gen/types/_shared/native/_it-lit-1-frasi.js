@@ -135,14 +135,14 @@ const figura = ({ level, v }, rng) => {
 };
 
 /* ------------------------------------------------------------------ G1-057 article, noun, quality */
-const AG = [['palla', 'la palla rossa', 'le palle rosse', 'le palla rosse', 'la palle rosse'], ['limone', 'il limone giallo', 'i limoni gialli', 'il limoni gialli', 'i limoni giallo'], ['mela', 'la mela rossa', 'le mele rosse', 'la mele rosse', 'le mele rossa'], ['fiore', 'il fiore rosso', 'i fiori rossi', 'i fiore rossi', 'il fiori rossi'], ['banana', 'la banana gialla', 'le banane gialle', 'le banane gialla', 'la banana gialle'], ['rosa', 'la rosa rossa', 'le rose rosse', 'la rose rosse', 'le rosa rosse'], ['cuscino', 'il cuscino rosso', 'i cuscini rossi', 'il cuscini rossi', 'i cuscino rossi'], ['fragola', 'la fragola rossa', 'le fragole rosse', 'le fragola rosse', 'la fragole rosse']];
+const AG = [['pomodoro', 'il pomodoro rosso', 'i pomodori rossi', 'i pomodoro rossi', 'il pomodori rossi'], ['limone', 'il limone giallo', 'i limoni gialli', 'il limoni gialli', 'i limoni giallo'], ['mela', 'la mela rossa', 'le mele rosse', 'la mele rosse', 'le mele rossa'], ['fiore', 'il fiore rosso', 'i fiori rossi', 'i fiore rossi', 'il fiori rossi'], ['banana', 'la banana gialla', 'le banane gialle', 'le banane gialla', 'la banana gialle'], ['rosa', 'la rosa rossa', 'le rose rosse', 'la rose rosse', 'le rosa rosse'], ['cuscino', 'il cuscino rosso', 'i cuscini rossi', 'il cuscini rossi', 'i cuscino rossi'], ['fragola', 'la fragola rossa', 'le fragole rosse', 'le fragola rosse', 'la fragole rosse']];
 const AG1 = AG, TEXT1 = [['il gatto nero', 'i gatti neri'], ['il topo piccolo', 'i topi piccoli'], ['la casa alta', 'le case alte'], ['il fiore giallo', 'i fiori gialli'], ['la volpe rossa', 'le volpi rosse'], ['la luce accesa', 'le luci accese'], ['il cane bravo', 'i cani bravi'], ['la porta chiusa', 'le porte chiuse']];
 const many = (q, n, sz) => `<div style="display:flex;gap:2px;width:128px;justify-content:center">${Array.from({ length: n }, () => pc(q, sz)).join('')}</div>`;
 const catena = ({ level, v }, rng) => {
   let h = '';
   if (level === 1) {
     h += P.regola(`Uno: ${P.b('la palla rossa')}. Più di uno: ${P.b('le palle rosse')}.`, 44);
-    const l = V(AG1.filter((q) => q[0] !== 'palla'), 5, v, 'a'), n = X.rot([2, 2, 3, 2, 3], v), pos = X.positions(rng, 5, 3);
+    const l = V(AG1.filter((q) => q[0] !== 'pomodoro'), 5, v, 'a'), n = X.rot([2, 2, 3, 2, 3], v), pos = X.positions(rng, 5, 3);
     h += sec('Quali parole vanno bene per la figura? Cerchia.', () => { P.say(l.map((q) => q[0])); return X.col(l.map((q, i) => P.rowOf(i, () => many(q[0], n[i], 40) + P.wpick(rng, q[2], q.slice(3), pos[i], { fs: 18, h: 38, minW: 130, pad: 8, calc: 'accordo:' + q[0] }), 62)).join(''), 7); });
     const m = P.libere(TEXT1, 4, v, 'b', l.flatMap((q) => [q[1], q[2]]), (q) => q.join(' ').replace(/ross\w|giall\w|\bl[ae]\b|\bil?\b/g, '')); const p2 = X.unpat(rng, m.map((q, i) => [q, i % 2]), (q) => q[1]);
     h += sec('Uno o più di uno? Cerchia.', () => X.grid(p2.map(([q, k], i) => P.rowOf(i, () => `<div style="flex:1 1 auto">${X.t(q[k], 20)}</div>` + X.pick(['uno', 'più'], k, { h: 34, minW: 50, fs: 17, pad: 8, gap: 6, calc: 'quanti:' + q[k] }), 58, H2)), 2, 7));

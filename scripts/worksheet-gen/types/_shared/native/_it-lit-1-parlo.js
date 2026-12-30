@@ -147,7 +147,7 @@ const indovina = ({ level, v }, rng) => {
 /* ------------------------------------------------------------------ G1-736 rhymes by heart */
 const FIL = [
   { t: 'Piove, piove', p: 'ombrello', l: ['Piove, piove, piove,', 'il gatto non si muove.', 'Piove sopra il tetto,', 'piove sopra il letto?', 'No, sul mio cappello', 'e sopra l’ombrello!'], r: [['piove', 'muove'], ['tetto', 'letto'], ['cappello', 'ombrello']] },
-  { t: 'Nel prato', p: 'farfalla', l: ['Nel prato c’è un fiore,', 'è di un bel colore.', 'Arriva una farfalla,', 'è tutta tutta gialla.', 'Si posa sul mio dito:', '«Il volo è già finito!»'], r: [['fiore', 'colore'], ['farfalla', 'gialla'], ['dito', 'finito']] },
+  { t: 'Nel prato', p: 'fiore', l: ['Nel prato c’è un fiore,', 'è di un bel colore.', 'Arriva una farfalla,', 'è tutta tutta gialla.', 'Si posa sul mio dito:', '«Il volo è già finito!»'], r: [['fiore', 'colore'], ['farfalla', 'gialla'], ['dito', 'finito']] },
   { t: 'La luna', p: 'luna', l: ['La luna è nel cielo,', 'si copre con un velo.', 'La stella le sta accanto', 'e ascolta il suo canto.', 'Dorme la città:', 'silenzio, eccola qua!'], r: [['cielo', 'velo'], ['accanto', 'canto'], ['città', 'qua']] },
   { t: 'Il treno', p: 'treno', l: ['Parte adesso il treno,', 'di gente è tutto pieno.', 'Passa sopra il ponte', 'e gira intorno al monte.', 'Ecco la stazione:', 'scende un bel leone!'], r: [['treno', 'pieno'], ['ponte', 'monte'], ['stazione', 'leone']] },
   { t: 'Nell’orto', p: 'coniglio', l: ['Nell’orto di Marina', 'c’è una zucchina.', 'Vicino al cancello', 'c’è un ravanello.', 'Arriva un coniglio', 'e mangia con suo figlio.'], r: [['Marina', 'zucchina'], ['cancello', 'ravanello'], ['coniglio', 'figlio']] }];

@@ -2987,6 +2987,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-30 (8): Italian reading and writing for classes 1 and 2 live (77 types, 1,155 sheets)
+
+- it-lit-12 (PI3): one review (19 musts, 91 shoulds), one fix round, plus 25 pictures that contradicted their story (green bottle beside a red one, "guanto rosso" beside an orange glove): found by the lead in the last look, then every picture of the batch opened beside its text. Rule 20 of `stage-p/briefs/IT-COMMON.md`: the picture beside a text agrees with every detail and makes no second option true.
+- The same look at the class 1 stories of the afternoon: 11 live sheets renewed (poem of the yellow butterfly, ladybird with "seven" spots, red balls).
+- it-mat-1 (PM1, maths 3 to 5 anni and class 1, 62 types) reviewed (6 musts, 62 shoulds), in its fix round; five of its types replace live pages in place. it-lit-23 (PI4) is being written.
+
 ## 2026-12-30 (7): the first two Italian page batches are live (105 types, 1,860 sheets; 6e291c0ae)
 
 - it-lit-1 (class 1: letters, sounds, corsivo, dictation; 47 types, 990 sheets) and it-lit-k (5 anni: listening, telling, first sounds; 58 types, 870 sheets). One reviewer each (23 + 29 musts), one fix round, samples read by the lead; all 105 main pages answer live. Four Danish wording fixes went along.

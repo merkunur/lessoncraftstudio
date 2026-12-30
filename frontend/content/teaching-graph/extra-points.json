@@ -13360,6 +13360,27 @@
    "strand": "Social Studies",
    "code": "READINESS:interview-a-worker",
    "skill": "Write good questions, interview an adult about their work and tell the class what was learned"
+  },
+  {
+   "tp": "P:look-first-then-join",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:look-first-then-join",
+   "skill": "Know several good ways to come into other children's play (watch, do something beside it, ask) and choose the one that fits"
+  },
+  {
+   "tp": "P:kitchen-scale",
+   "grade": "K",
+   "strand": "Measurement & Data",
+   "code": "READINESS:kitchen-scale",
+   "skill": "Lift two or three things, guess which one is heaviest and find out on a real kitchen scale"
+  },
+  {
+   "tp": "P:gaekkebrev",
+   "grade": "K",
+   "strand": "Art",
+   "code": "READINESS:gaekkebrev",
+   "skill": "Fold and cut a Danish Easter letter without a sender (gækkebrev), with a dot for every letter of the name and a small rhyme"
   }
  ]
 }

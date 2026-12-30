@@ -7996,5 +7996,223 @@
   "G2-912": {
     "title": "Vi laver en tidslinje",
     "instruction": "Se på tidslinjen. Hvad kom først? Sæt kryds. Skriv på din egen tidslinje."
+  },
+  "G1-156": {
+    "title": "Køkkenvægten: hvad er tungest?",
+    "instruction": "Vej tingene. Klip billederne ud, og læg dem fra let til tung.",
+    "printTitle": "Køkkenvægten: hvad er tungest?"
+  },
+  "G1-159": {
+    "title": "Gækkebrevet: gæt, hvem jeg er",
+    "instruction": "Fold på de stiplede streger, og klip ad de orange. Sæt prikker for dit navn.",
+    "printTitle": "Gækkebrevet: gæt, hvem jeg er"
+  },
+  "K-003": {
+    "title": "Hvem går sådan?",
+    "instruction": "Hvem går sådan? Lyt, prøv, og sæt ring."
+  },
+  "K-051": {
+    "title": "Er der noget i den tomme pose?",
+    "instruction": "Hvad er fyldt med luft? Sæt ring om det hele."
+  },
+  "K-071": {
+    "title": "Et hus til de små dyr",
+    "instruction": "Hvor bor dyret? Tegn en streg fra dyret til dets hus."
+  },
+  "K-091": {
+    "title": "Hvornår har du fødselsdag?",
+    "instruction": "Hvornår har du fødselsdag? Farv ringen under årstiden. Tegn dig selv på dagen."
+  },
+  "K-096": {
+    "title": "Hvad laver kroppen, når jeg løber?",
+    "instruction": "Hvornår banker hjertet hurtigt? Sæt ring om det hele."
+  },
+  "K-100": {
+    "title": "Vi finder på en leg",
+    "instruction": "Vælg to ting, og find på en leg. Tegn den."
+  },
+  "K-101": {
+    "title": "Ud i al slags vejr",
+    "instruction": "Hvad skal med ud i det vejr? Tegn en streg."
+  },
+  "K-112": {
+    "title": "Hvem siger det i eventyret?",
+    "instruction": "Hvem eller hvad er det? Lyt, og sæt ring om en af de tre."
+  },
+  "K-121": {
+    "title": "Hvem er med i eventyret?",
+    "instruction": "Hvem og hvad er med i eventyret? Sæt ring om alle tre."
+  },
+  "K-131": {
+    "title": "Spiren vokser hver dag",
+    "instruction": "Hvordan vokser planten? Klip ud, og læg billederne i rækkefølge."
+  },
+  "K-134": {
+    "title": "Hæld fra det høje glas til det brede",
+    "instruction": "Er der lige meget vand i de to glas? Sæt ring om tommel op eller tommel ned."
+  },
+  "K-143": {
+    "title": "Luciaoptoget: hvor mange går med?",
+    "instruction": "Hvor mange er der? Farv en ring for hver.",
+    "printTitle": "Luciaoptoget: hvor mange går med?"
+  },
+  "K-147": {
+    "title": "Blomsterkransen: hvad kommer nu?",
+    "instruction": "Farv blomster på de tomme pladser, så mønstret fortsætter.",
+    "printTitle": "Blomsterkransen: hvad kommer nu?"
+  },
+  "K-149": {
+    "title": "Min krog og mit billede",
+    "instruction": "Hvor skal tingene hænge? Tegn en streg til krogen med det samme billede."
+  },
+  "K-150": {
+    "title": "Hvor mange fugle er der på foderbrættet?",
+    "instruction": "Tæl hver slags fugl. Farv en ring for hver."
+  },
+  "K-152": {
+    "title": "Motorikbanen: over, under og igennem",
+    "instruction": "Hvordan skal banen være? Klip ud, og læg billederne, som I vil have dem.",
+    "printTitle": "Motorikbanen: over, under og igennem"
+  },
+  "K-155": {
+    "title": "Sangen i billeder",
+    "instruction": "Syng sangen. Klip billederne ud, og læg dem i sangens rækkefølge."
+  },
+  "K-164": {
+    "title": "Et plaster, der er langt nok",
+    "instruction": "Er plastret langt nok? Sæt ring om tommel op eller tommel ned."
+  },
+  "K-176": {
+    "title": "Kig først, vær med bagefter",
+    "instruction": "Hvordan vil du gerne begynde? Farv en ring."
+  },
+  "K-182": {
+    "title": "Striber og prikker: mønstre omkring os",
+    "instruction": "Se på mønstret, og sig det højt. Hvad passer til det? Sæt ring.",
+    "printTitle": "Striber og prikker: mønstre omkring os"
+  },
+  "K-183": {
+    "title": "Et skattekort til en ven",
+    "instruction": "Lyt til vejen. Klip ud, og læg stederne i rækkefølge."
+  },
+  "K-215": {
+    "title": "Jeg har en næse, og grisen har en tryne",
+    "instruction": "Hvem har hvilken næse? Tegn en streg."
+  },
+  "K-691": {
+    "title": "Hvem spiser hvad?",
+    "instruction": "Hvad spiser dyret? Lyt, og sæt ring om maden."
+  },
+  "K-700": {
+    "title": "Hvad flyder på vandet?",
+    "instruction": "Hvad flyder på vandet? Sæt ring om alt det, der flyder."
+  },
+  "K-704": {
+    "title": "Red isterningen fra solen",
+    "instruction": "Hvor smelter isen hurtigst? Sæt ring."
+  },
+  "K-713": {
+    "title": "Din tur, min tur",
+    "instruction": "Hvem har tur nu, bagefter og til sidst? Lyt, og sæt ring."
+  },
+  "K-717": {
+    "title": "Jeg vælger det til, og jeg vælger det fra",
+    "instruction": "Hvad vælger du til, og hvad vælger du fra? Farv en tommel ved hvert billede."
+  },
+  "K-726": {
+    "title": "Vi stemmer om dagens sang",
+    "instruction": "Hvilken sang vil du synge? Farv én ring over billedet."
+  },
+  "K-727": {
+    "title": "Hvad kan rumme mest?",
+    "instruction": "Hvor kan der være mindst, og hvor kan der være mest? Klip ud, og læg i rækkefølge."
+  },
+  "K-749": {
+    "title": "Et tårn og en bro",
+    "instruction": "Hvor mange klodser skal der bruges? Farv en ring for hver."
+  },
+  "K-769": {
+    "title": "Min plan, og hvordan det gik",
+    "instruction": "Hvad vil du bruge først, så og til sidst? Klip ud, og læg billederne."
+  },
+  "K-772": {
+    "title": "En, to, tre på mange sprog",
+    "instruction": "Lyt til tallet på et andet sprog. Hvor mange er det? Sæt ring."
+  },
+  "K-779": {
+    "title": "Mad, jeg har smagt",
+    "instruction": "Hvad kan du godt lide? Farv ringe. Tegn noget andet, du godt kan lide."
+  },
+  "K-781": {
+    "title": "Vi dækker op til fest: er der nok?",
+    "instruction": "Er der nok til alle? Sæt ring om tommel op eller tommel ned.",
+    "printTitle": "Vi dækker op til fest: er der nok?"
+  },
+  "K-784": {
+    "title": "Vi bygger vores egne instrumenter",
+    "instruction": "Hvad er instrumentet lavet af? Tegn en streg."
+  },
+  "K-796": {
+    "title": "Opskriften i billeder",
+    "instruction": "Hvad gør vi først? Klip ud, og læg billederne i rækkefølge."
+  },
+  "K-855": {
+    "title": "Samme rim på to sprog",
+    "instruction": "Hvilket af de tre ord rimer? Sig dem alle, og sæt ring."
+  },
+  "K-890": {
+    "title": "Det fandt vi ud af",
+    "instruction": "Tegn, hvad du troede. Tegn så, hvad der skete."
+  },
+  "K-927": {
+    "title": "Min hånd kan fortælle",
+    "instruction": "Fortæl med hele hånden. Tegn lidt i hver cirkel."
+  },
+  "K-984": {
+    "title": "Høstbordet: hvor mange er der?",
+    "instruction": "Tæl hver slags. Farv en ring for hver.",
+    "printTitle": "Høstbordet: hvor mange er der?"
+  },
+  "K-986": {
+    "title": "Lanterner på række",
+    "instruction": "Farv de hvide lanterner, så rækken går videre."
+  },
+  "K-987": {
+    "title": "Vi bager småkager til jul",
+    "instruction": "Hvad gør vi først? Klip billederne ud, og læg dem i rækkefølge."
+  },
+  "K-988": {
+    "title": "Adventskransen: hvor mange lys er tændt?",
+    "instruction": "Hvor mange lys er tændt? Tegn en streg til kortet med lige så mange prikker.",
+    "printTitle": "Adventskransen: hvor mange lys er tændt?"
+  },
+  "K-989": {
+    "title": "Hvilke støvler hører sammen?",
+    "instruction": "Hvilke støvler hører sammen? Tegn en streg mellem dem."
+  },
+  "K-990": {
+    "title": "Spor i sne og mudder",
+    "instruction": "Hvem har lavet sporet? Tegn en streg til den, der gik der."
+  },
+  "K-991": {
+    "title": "Flyverdragten: hvad skal på først?",
+    "instruction": "Hvad skal på først? Klip billederne ud, og læg dem i rækkefølge.",
+    "printTitle": "Flyverdragten: hvad skal på først?"
+  },
+  "K-992": {
+    "title": "Masken mangler sin anden halvdel",
+    "instruction": "Farv den anden halvdel, så begge sider er ens."
+  },
+  "K-993": {
+    "title": "Fastelavnens ord",
+    "instruction": "Lyt til hele gåden. Hvilket af de tre billeder passer? Sæt ring."
+  },
+  "K-994": {
+    "title": "Hvad bruger brandfolkene?",
+    "instruction": "Hvad er det? Lyt, og sæt ring."
+  },
+  "K-995": {
+    "title": "Æg med mønster",
+    "instruction": "Mønstret går ned ad ægget. Tegn videre i de tomme bånd."
   }
 }

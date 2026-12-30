@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 1892,
+ "count": 1894,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -60833,6 +60833,86 @@
    },
    "review": {},
    "since": "2026-12-28"
+  },
+  "sachunterricht/risskaal": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "risskaal@3x.webp",
+   "page": true,
+   "svgSha1": "cd6d9f850f39400ae539c82e430b8f858a583a94",
+   "render": {
+    "512": "b5d48572269015e4b4f9c20fa9d49353d2e49726",
+    "3x": "d3946428bc10a343654712dafa62b570a34dadb8"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.88671875,
+     0.059895833333333336
+    ],
+    "masks": {
+     "a": "000000003c0001ff8003ffc007ffe00ffff01ffff81ffff83ffffc3ffffc3ffffcffffffffffff7ffffe7ffffe7ffffe3ffffc3ffffc1ffff80ffff007ffe001ff8001ff80000000",
+     "i": "007e0001ff8003ffc007ffe00ffff01ffff81ffff83ffffc3ffffc7ffffe7ffffeffffffffffffffffffffffff7ffffe7ffffe7ffffe3ffffc1ffff80ffff007ffe001ff8001ff80"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.061,
+     "w": 0.952,
+     "h": 0.886,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-30"
+  },
+  "sachunterricht/risskaal-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "risskaal-linje@3x.webp",
+   "page": true,
+   "svgSha1": "47d7013be55f4c65baef668a1509be5959c9427d",
+   "render": {
+    "512": "ac66e361939f5f824ab3c22a487b88c897b46bfb",
+    "3x": "bb15d37301cf9f8749b56f3186ba69161a511d68"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.88671875,
+     0.059895833333333336
+    ],
+    "masks": {
+     "a": "000000003c0001ff8003ffc007ffe00ffff01ffff81ffff83ffffc3ffffc3ffffcffffffffffff7ffffe7ffffe7ffffe3ffffc3ffffc1ffff80ffff007ffe001ff8001ff80000000",
+     "i": "007e0001ff8003ffc007ffe00ffff01ffff81ffff83ffffc3ffffc7ffffe7ffffeffffffffffffffffffffffff7ffffe7ffffe7ffffe3ffffc1ffff80ffff007ffe001ff8001ff80"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.061,
+     "w": 0.952,
+     "h": 0.886,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-30"
   },
   "sachunterricht/river-linje": {
    "kind": "new",

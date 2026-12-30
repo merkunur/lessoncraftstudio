@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 1871,
+ "count": 1873,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -1485,6 +1485,8 @@
   "sachunterricht/riccio-di-mare-linje": "d3b5d3d4e856b1c47405d8a0524f80ce03a4b017",
   "sachunterricht/risengrod": "7243151e9ac36ee89fa2f640914826abb0b08dae",
   "sachunterricht/risengrod-linje": "35de421ec79104bd1b3a00df2644b31b17790276",
+  "sachunterricht/risskaal": "cd6d9f850f39400ae539c82e430b8f858a583a94",
+  "sachunterricht/risskaal-linje": "47d7013be55f4c65baef668a1509be5959c9427d",
   "sachunterricht/river-linje": "b73f356b4c441519eba832b8bb8340d6ceeb1cbd",
   "sachunterricht/roccia-granito": "b2da783d4306f52e015f4f3e909b15963d630d24",
   "sachunterricht/roccia-granito-linje": "64f81d1c7c389aa0cf3131d252a17fc0f6ef6b98",
@@ -12022,6 +12024,20 @@
    "page": true,
    "row": "ART-5 Danish pictures",
    "accepted": "2026-12-28"
+  },
+  "sachunterricht/risskaal": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "da-world-2n: a bowl of rice (G3-718, G2-803)",
+   "accepted": "2026-12-30"
+  },
+  "sachunterricht/risskaal-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "da-world-2n: a bowl of rice (G3-718, G2-803)",
+   "accepted": "2026-12-30"
   },
   "sachunterricht/river-linje": {
    "kind": "new",

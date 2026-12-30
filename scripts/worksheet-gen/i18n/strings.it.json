@@ -5481,5 +5481,373 @@
   "K-951": {
     "title": "Il mio libro preferito e perché",
     "instruction": "Ascolta. Quale libro va bene per lui o per lei? Cerchialo."
+  },
+  "G1-004": {
+    "title": "Bingo della lettura per l’estate",
+    "instruction": "Leggi in nove modi e colora le caselle.",
+    "printTitle": "Bingo della lettura per l’estate"
+  },
+  "G1-006": {
+    "title": "Biglietto d’auguri in stampato maiuscolo",
+    "instruction": "Scegli gli auguri giusti e ripassa le lettere."
+  },
+  "G1-007": {
+    "title": "Il programma della festa di fine anno",
+    "instruction": "Leggi il programma: a che ora? Che cosa? Chi?",
+    "printTitle": "Il programma della festa di fine anno"
+  },
+  "G1-055": {
+    "title": "Leggere con espressione: punto, ? e !",
+    "instruction": "Tre segni, tre voci: leggi e riconosci.",
+    "printTitle": "Leggere con espressione: punto, ? e !"
+  },
+  "G1-581": {
+    "title": "La cicala e la formica: favole con la morale",
+    "instruction": "Ascolta la favola e trova che cosa insegna.",
+    "printTitle": "La cicala e la formica: favole con la morale"
+  },
+  "G1-594": {
+    "title": "E, ma, perché: unire due frasi",
+    "instruction": "Scegli «e» o «perché», poi finisci la frase."
+  },
+  "G1-680": {
+    "title": "Le mie lingue: il ritratto delle lingue",
+    "instruction": "Conta le lingue, poi colora il tuo ritratto.",
+    "printTitle": "Le mie lingue: il ritratto delle lingue"
+  },
+  "G1-687": {
+    "title": "Ascolto e comprensione: storie d’inverno",
+    "instruction": "Ascolta la storia e cerchia la figura giusta.",
+    "printTitle": "Ascolto e comprensione: storie d’inverno"
+  },
+  "G1-692": {
+    "title": "Poesie a memoria: Stella stellina e altre",
+    "instruction": "Ascolta la poesia, seguila e trova le figure.",
+    "printTitle": "Poesie a memoria: Stella stellina e altre"
+  },
+  "G1-732": {
+    "title": "Conversazione: ascolto e aggiungo la mia idea",
+    "instruction": "Chi continua il discorso e chi parla d’altro?",
+    "printTitle": "Conversazione: ascolto e aggiungo la mia idea"
+  },
+  "G1-733": {
+    "title": "Parliamo del libro: prima, durante, dopo",
+    "instruction": "Guarda la copertina, ascolta il libro e disegna.",
+    "printTitle": "Parliamo del libro: prima, durante, dopo"
+  },
+  "G1-734": {
+    "title": "Chi, dove, che cosa succede: capisco la storia",
+    "instruction": "Leggi la storia: chi c’è? Dove siamo?",
+    "printTitle": "Chi, dove, che cosa succede: capisco la storia"
+  },
+  "G1-737": {
+    "title": "Mostro e racconto: il mio oggetto",
+    "instruction": "Ascolta un racconto, poi disegna il tuo oggetto e parlane."
+  },
+  "G1-738": {
+    "title": "Fai quello che dico: consegne a voce",
+    "instruction": "Ascolta una cosa alla volta e fai il segno giusto.",
+    "printTitle": "Fai quello che dico: consegne a voce"
+  },
+  "G1-739": {
+    "title": "Leggo e capisco: dieci righe con domande",
+    "instruction": "Leggi la storia e cerchia la figura giusta.",
+    "printTitle": "Leggo e capisco: dieci righe con domande"
+  },
+  "G1-740": {
+    "title": "Scrivo di me: mi chiamo, mi piace, so",
+    "instruction": "Leggi il modello e completa le tue frasi.",
+    "printTitle": "Scrivo di me: mi chiamo, mi piace, so"
+  },
+  "G1-741": {
+    "title": "Scrivere una lista e un messaggio",
+    "instruction": "Che cosa va nella lista? Chi scrive il messaggio?",
+    "printTitle": "Scrivere una lista e un messaggio"
+  },
+  "G1-742": {
+    "title": "Rileggo e correggo il mio testo",
+    "instruction": "Quale frase è scritta bene? Trovala e copia."
+  },
+  "G1-744": {
+    "title": "Storia o informazione? Testi sugli animali",
+    "instruction": "Leggi due testi: quale racconta? Quale dice cose vere?",
+    "printTitle": "Storia o informazione? Testi sugli animali"
+  },
+  "G1-745": {
+    "title": "Testo informativo: la rondine e altri animali",
+    "instruction": "Leggi il testo e trova le informazioni.",
+    "printTitle": "Testo informativo: la rondine e altri animali"
+  },
+  "G1-746": {
+    "title": "Titolo, figura e didascalia",
+    "instruction": "Scegli il titolo e trova le parti dell’animale."
+  },
+  "G1-747": {
+    "title": "Non capisco una parola: che cosa faccio?",
+    "instruction": "Usa la figura e le sillabe per capire la parola.",
+    "printTitle": "Non capisco una parola: che cosa faccio?"
+  },
+  "G1-748": {
+    "title": "Scrivo tre fatti su un animale",
+    "instruction": "Completa le frasi e copiane una."
+  },
+  "G1-750": {
+    "title": "La mia storia in tre vignette",
+    "instruction": "Metti in ordine le vignette e scegli le parole."
+  },
+  "G1-786": {
+    "title": "Leggo tre volte: brevi testi da rileggere",
+    "instruction": "Leggi una volta per capire, poi leggi ancora.",
+    "printTitle": "Leggo tre volte: brevi testi da rileggere"
+  },
+  "G1-795": {
+    "title": "Non ho capito: come lo chiedo?",
+    "instruction": "Non ho sentito o non so che cosa fare? Ascolta e scegli."
+  },
+  "G1-803": {
+    "title": "Prendo un libro in prestito in biblioteca",
+    "instruction": "Che cosa faccio prima e dopo? Come curo il libro?",
+    "printTitle": "Prendo un libro in prestito in biblioteca"
+  },
+  "G1-804": {
+    "title": "Racconto la storia a modo mio",
+    "instruction": "Scegli come raccontare e disegna un pezzo della storia.",
+    "printTitle": "Racconto la storia a modo mio"
+  },
+  "G1-884": {
+    "title": "Prima di leggere: che cosa succederà?",
+    "instruction": "Leggi il titolo, scegli e poi leggi la storia.",
+    "printTitle": "Prima di leggere: che cosa succederà?"
+  },
+  "G1-886": {
+    "title": "Questa storia mi ricorda…",
+    "instruction": "Quale ricordo somiglia alla storia? Scegli e disegna."
+  },
+  "G1-888": {
+    "title": "La rapa gigante: copioni brevi di teatro",
+    "instruction": "Leggi il copione: chi parla? Dove siamo?",
+    "printTitle": "La rapa gigante: copioni brevi di teatro"
+  },
+  "G1-966": {
+    "title": "Come ho imparato a leggere: il mio cammino",
+    "instruction": "Leggi e disegna le tappe del tuo cammino.",
+    "printTitle": "Come ho imparato a leggere: il mio cammino"
+  },
+  "G2-007": {
+    "title": "Scrivo una fiaba con le carte",
+    "instruction": "Scegli le carte e completa la fiaba.",
+    "printTitle": "Scrivo una fiaba con le carte"
+  },
+  "G2-008": {
+    "title": "Scioglilingua per bambini",
+    "instruction": "Quale suono ritorna? Leggi piano, poi in fretta."
+  },
+  "G2-009": {
+    "title": "Scrivere un messaggio: chi, dove, quando",
+    "instruction": "Che cosa manca nel messaggio? Scegli e completa.",
+    "printTitle": "Scrivere un messaggio: chi, dove, quando"
+  },
+  "G2-011": {
+    "title": "Le lingue del mondo: salutare e ringraziare",
+    "instruction": "Che lingua è? Leggi e scegli.",
+    "printTitle": "Le lingue del mondo: salutare e ringraziare"
+  },
+  "G2-013": {
+    "title": "Scheda film: prima e dopo la visione",
+    "instruction": "Guarda la locandina: che cosa può succedere?",
+    "printTitle": "Scheda film: prima e dopo la visione"
+  },
+  "G2-182": {
+    "title": "I dialetti d’Italia: una parola, tre modi",
+    "instruction": "Guarda la cartina: dove si dice?",
+    "printTitle": "I dialetti d’Italia: una parola, tre modi"
+  },
+  "G2-653": {
+    "title": "Lettura fluente: leggo a gruppi di parole",
+    "instruction": "Leggi insieme le parole sopra ogni arco.",
+    "printTitle": "Lettura fluente: leggo a gruppi di parole"
+  },
+  "G2-654": {
+    "title": "Leggere in coppia: uno legge, uno ascolta",
+    "instruction": "Leggete una parte a testa e rispondete.",
+    "printTitle": "Leggere in coppia: uno legge, uno ascolta"
+  },
+  "G2-656": {
+    "title": "Ascolto e comprensione: testi sugli animali",
+    "instruction": "Ascolta il testo e cerchia la figura giusta.",
+    "printTitle": "Ascolto e comprensione: testi sugli animali"
+  },
+  "G2-657": {
+    "title": "I ruoli nel lavoro di gruppo",
+    "instruction": "Chi lo dice? Riconosci i quattro ruoli."
+  },
+  "G2-659": {
+    "title": "Dare del tu o del Lei: chiedere con gentilezza",
+    "instruction": "Quale frase è gentile? Scegli e scrivi.",
+    "printTitle": "Dare del tu o del Lei: chiedere con gentilezza"
+  },
+  "G2-660": {
+    "title": "Testo informativo: un titolo per ogni parte",
+    "instruction": "Dai un titolo a ogni parte del testo.",
+    "printTitle": "Testo informativo: un titolo per ogni parte"
+  },
+  "G2-661": {
+    "title": "Cartellone sugli animali: come si prepara",
+    "instruction": "Quale cartellone si legge meglio? Scegli e spiega.",
+    "printTitle": "Cartellone sugli animali: come si prepara"
+  },
+  "G2-665": {
+    "title": "Diario di lettura: la scheda del libro",
+    "instruction": "Leggi la pagina di un diario e rispondi.",
+    "printTitle": "Diario di lettura: la scheda del libro"
+  },
+  "G2-666": {
+    "title": "Com’è fatta una fiaba: eroe e oggetto magico",
+    "instruction": "Leggi la fiaba: chi è l’eroe? Chi aiuta?",
+    "printTitle": "Com’è fatta una fiaba: eroe e oggetto magico"
+  },
+  "G2-672": {
+    "title": "Scrivere un invito: festa e mostra a scuola",
+    "instruction": "Trova nell’invito che cosa, quando, dove, chi.",
+    "printTitle": "Scrivere un invito: festa e mostra a scuola"
+  },
+  "G2-673": {
+    "title": "Scrivere una lettera: le cinque parti",
+    "instruction": "Leggi la lettera e riconosci le parti.",
+    "printTitle": "Scrivere una lettera: le cinque parti"
+  },
+  "G2-674": {
+    "title": "Versi, strofe e rime: com’è una poesia",
+    "instruction": "Conta i versi e le strofe, poi trova le rime.",
+    "printTitle": "Versi, strofe e rime: com’è una poesia"
+  },
+  "G2-675": {
+    "title": "Imparare una poesia: la mappa e la rima",
+    "instruction": "Segui la mappa di figure e ripeti i versi.",
+    "printTitle": "Imparare una poesia: la mappa e la rima"
+  },
+  "G2-711": {
+    "title": "Previsioni: indovino, leggo, controllo",
+    "instruction": "Leggi una parte alla volta: che cosa può succedere?",
+    "printTitle": "Previsioni: indovino, leggo, controllo"
+  },
+  "G2-712": {
+    "title": "Parole difficili: il detective del testo",
+    "instruction": "Che cosa vuol dire? La frase ti aiuta.",
+    "printTitle": "Parole difficili: il detective del testo"
+  },
+  "G2-713": {
+    "title": "Leggo e immagino: la scena nella mente",
+    "instruction": "Leggi e disegna la scena.",
+    "printTitle": "Leggo e immagino: la scena nella mente"
+  },
+  "G2-714": {
+    "title": "Comprensione: nel testo o tra le righe?",
+    "instruction": "Rispondi: prima cerca nel testo, poi ragiona.",
+    "printTitle": "Comprensione: nel testo o tra le righe?"
+  },
+  "G2-716": {
+    "title": "La copertina del libro: autore e illustratore",
+    "instruction": "Osserva la copertina e trova le informazioni.",
+    "printTitle": "La copertina del libro: autore e illustratore"
+  },
+  "G2-727": {
+    "title": "Discussione in classe: d’accordo o no?",
+    "instruction": "Chi continua il discorso e chi cambia tema?",
+    "printTitle": "Discussione in classe: d’accordo o no?"
+  },
+  "G2-729": {
+    "title": "Lingua parlata e lingua scritta",
+    "instruction": "Parlato o scritto? Leggi e scegli.",
+    "printTitle": "Lingua parlata e lingua scritta"
+  },
+  "G2-730": {
+    "title": "Presentare un animale: le parole chiave",
+    "instruction": "Su quale carta va la frase? Scegli.",
+    "printTitle": "Presentare un animale: le parole chiave"
+  },
+  "G2-731": {
+    "title": "Ascolto un compagno e commento",
+    "instruction": "Quale commento aiuta chi ha parlato?"
+  },
+  "G2-732": {
+    "title": "Dettato di figure: disegna quello che dico",
+    "instruction": "Leggi la descrizione e trova il disegno giusto.",
+    "printTitle": "Dettato di figure: disegna quello che dico"
+  },
+  "G2-733": {
+    "title": "Inizio, svolgimento e fine di un racconto",
+    "instruction": "Leggi e riconosci inizio, svolgimento e fine.",
+    "printTitle": "Inizio, svolgimento e fine di un racconto"
+  },
+  "G2-735": {
+    "title": "La mappa di un racconto da inventare",
+    "instruction": "Leggi il racconto e completa la mappa.",
+    "printTitle": "La mappa di un racconto da inventare"
+  },
+  "G2-736": {
+    "title": "Scrivere un racconto dalla mappa",
+    "instruction": "Quale parola del tempo manca? Scegli.",
+    "printTitle": "Scrivere un racconto dalla mappa"
+  },
+  "G2-737": {
+    "title": "Correggere un testo: poi, poi, poi…",
+    "instruction": "Quale parola si ripete? Cambiala.",
+    "printTitle": "Correggere un testo: poi, poi, poi…"
+  },
+  "G2-738": {
+    "title": "L’indice del libro: trovo la pagina",
+    "instruction": "Leggi l’indice e scrivi il numero di pagina.",
+    "printTitle": "L’indice del libro: trovo la pagina"
+  },
+  "G2-739": {
+    "title": "Scrivere un testo informativo: un animale",
+    "instruction": "A quale domanda risponde la frase? Scegli.",
+    "printTitle": "Scrivere un testo informativo: un animale"
+  },
+  "G2-740": {
+    "title": "Leggere le istruzioni: un lavoretto",
+    "instruction": "Leggi le istruzioni e metti in ordine i disegni.",
+    "printTitle": "Leggere le istruzioni: un lavoretto"
+  },
+  "G2-741": {
+    "title": "Scrivere una ricetta: testo regolativo",
+    "instruction": "Ingredienti o preparazione? Scegli.",
+    "printTitle": "Scrivere una ricetta: testo regolativo"
+  },
+  "G2-763": {
+    "title": "Tre letture dello stesso testo, classe seconda",
+    "instruction": "Prima lettura: che cosa succede?",
+    "printTitle": "Tre letture dello stesso testo, classe seconda"
+  },
+  "G2-768": {
+    "title": "La pioggerellina di marzo: rime e ritmo",
+    "instruction": "Leggi la poesia, capisci le parole e trova le rime.",
+    "printTitle": "La pioggerellina di marzo: rime e ritmo"
+  },
+  "G2-879": {
+    "title": "Creare un libretto: copertina, pagine, retro",
+    "instruction": "Che cosa c’è in un libretto? Unisci e disegna.",
+    "printTitle": "Creare un libretto: copertina, pagine, retro"
+  },
+  "G2-889": {
+    "title": "Fiabe a confronto: due versioni",
+    "instruction": "Leggi due versioni: che cosa cambia?",
+    "printTitle": "Fiabe a confronto: due versioni"
+  },
+  "G2-917": {
+    "title": "Che cosa ho imparato in seconda",
+    "instruction": "Che cosa sai fare? Che cosa stai imparando?",
+    "printTitle": "Che cosa ho imparato in seconda"
+  },
+  "G2-930": {
+    "title": "Lettura espressiva: i segni per le pause",
+    "instruction": "Leggi seguendo i segni nel testo.",
+    "printTitle": "Lettura espressiva: i segni per le pause"
+  },
+  "G2-982": {
+    "title": "Recitare un personaggio: voce e gesti",
+    "instruction": "Una frase, quattro voci: scegli e prova.",
+    "printTitle": "Recitare un personaggio: voce e gesti"
   }
 }

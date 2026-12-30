@@ -51,10 +51,10 @@ then one fix round. Reviewing also runs without a browser; the pictures are look
 - [x] names, seasons, customs, money, school day, the words teachers use: one decided page (`stage-p/briefs/{IT,ES,PT}-COMMON.md`, `stage-p/platform/TERMS.*.md`; points marked (check) are confirmed by the writer who needs them)
 - [x] lists of pages and units per subject and band, from the closest finished sibling; numbers and prefixes reserved (it, es, pt: all plans, 28 December)
 - [x] product texts, types and programs know the language (8413a8626; hub texts of the readers done in all three); credit line under the pages in that language
-- [ ] drawings that the lists need: made and in the library
+- [x] drawings that the lists need: made and in the library (30 December: 313 new, lists `stage-p/{it,es,pt}/art-1/NAMES.md`; a handful of single wishes is drawn by the writer who needs it)
 - [x] every text check runs for the language and catches a fault planted on purpose (28 December: `scripts/daily/textcheck.js <loc> <files>`, 57 rules proved with `--prove`; readers: `gate.<loc>.poison.js`; language rules: `languages.js`)
 - [x] briefs with the fault lists of Finnish and of Danish (`stage-p/briefs/PAGES.md` §3 and 3b, `UNITS.md` §3 and 3b; new lanes of Danish add theirs)
-- [ ] **one small subject written, reviewed, built and LIVE**, as the trial of the whole way (it: DONE 29 December 13:33, two units; es, pt: in the rehearsal)
+- [ ] **one small subject written, reviewed, built and LIVE**, as the trial of the whole way (it: DONE 29 December 13:33, two units; es, pt: written and reviewed in the rehearsal, fix round and publishing follow)
 - [x] packages cut: `stage-p/{it,es,pt}/PACKAGES-SUNDAY.md`, 35 + 36 + 33 packages, about 225 hours of writing
 
 **Go or no-go on Sunday at 12:00, per language:** trial subject live with no open fault, checks catch planted faults, packages cut. A language that is not ready gets fewer agents
@@ -71,7 +71,20 @@ or none; its share goes to the others.
 ## The rehearsal
 
 Real Danish work, cut into packages exactly as for Sunday. Write down in LOG.md: units per hour, share of waiting, faults per package at the review, what the lead could not keep up with.
-Set Sunday's number of agents by it. If 20 agents bring more faults per package than 3 did, the packages are repaired and Sunday starts with fewer.
+**Held on Wednesday 30 December, 03:02 to 05:06, 15 agents (12 writers, 3 for pictures; 5 reviewers followed). Result:**
+
+| | Measured |
+|---|---|
+| Written | 180 Italian books; 45 Danish preschool themes and weeks (256 activities); about 205 Danish page types (3,000 sheets); one trial subject each for Mexico and Brazil (9 page types, 4 units, checks, substitutes); 313 pictures |
+| Clock of one package | 60 books: writing 25 min, screens and fix round 45. A units lane of 120 to 140 activities: writing 70 min, review 10, fix round 25. 50 page types: writing 60 to 75 min, then 50 to 60 min of rendering and looking |
+| Usage | 100 units, 7 to 8 % of a week, about 7 units a package with its review |
+| Faults at the review (must) | books 8 per 100; units 16 per 100 activities; trials 4 and 8. Not more than with 3 agents |
+| Waiting | 5 to 15 % while writing; then the PC (79 % busy with five page builders). Almost every other wait: ONE half-written file stopped everybody |
+| The lead | kept up with 15: hand-overs came every 5 to 10 minutes; reviewers must be started at once |
+
+**Repaired the same night:** `WSG_MINE=<own batch>` leaves out others' half-written files; new teaching points stay in the package (`POINTS.json`, briefs/PAGES.md); the seven common faults stand in `stage-p/packages/START.md`, ten more each in ES-COMMON and PT-COMMON.
+
+**Sunday: 22 agents** (18 writers, 4 reviewers who take the next package that is ready), started in two groups 15:00 and 15:20. Pages are written and pass their text gate on Sunday; no page builder renders all its copies: one copy of each type and level is looked at, the rest is built from Monday on. Order: books, then pages, then units whose pages are live.
 
 ## Brakes
 

@@ -2994,6 +2994,14 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - `late` in `scripts/sub-plans/lists/_lanes.js` may be a number (2 = after the lanes with late: true): a class added later chooses its sheets last, and no live pack moves.
 - Clock: writing 3 h 40 min, review 11 min, fix round with rehearsal 60 min, placing 50 min, release 22 min.
 
+## 2026-12-30 (3): the rehearsal, and Italian books 61 to 240 live
+- 15 agents, 03:02 to 05:06, about 100 units (7 to 8 % of the week). Table and Sunday's number (22) in HOLIDAY-RUN.md "The rehearsal".
+- LIVE c6c99070d: Italian Reading Room with 240 books, 24 overview pages, text fit 26 pages x 4 widths 0 findings. One line of the overview joined two words across a comma (build-hubs.js cured, no other language had it).
+- READY TO PLACE: both halves of the Danish preschool year (45 units, 256 activities; reviews 40 must, 113 should put in); they wait for the 52 new preschool page types. da-world-2s (49 types) with its reviewer; da-world-2n, 3n, 3s and da-p-pages before the hand-over.
+- Trials of Mexico and Brazil: written, reviewed (4 and 8 must), in the fix round.
+- 313 pictures for it, es, pt drawn, looked at, uploaded (one battery with plus and minus exchanged replaced).
+- The Mexican unit lists say sesiones and hojas de trabajo (258 search texts).
+
 ## 2026-12-30 (1): the Danish correction batch is live: 3,014 older worksheet pages, 70 guides, 201 substitute packs (6cf1da0cc)
 
 - LIVE: 396 pages open to Google and 2,618 copies renewed in place (wording, commas, false rhymes, ship on letter pages, ja/nej, rækker og kolonner, a false sentence about a bull); 0 failed. Units and packs follow the new wording; no lesson got another sheet. Danish defects of the older pages are closed; what stays is in DEFECT-QUEUE and `P/da/defects/LEAD.md` §4.

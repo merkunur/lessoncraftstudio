@@ -13297,6 +13297,69 @@
    "strand": "Social Studies",
    "code": "READINESS:symbols-of-denmark",
    "skill": "Recognize and color the Danish flag and name the crown, the swan and Amalienborg as signs of Denmark"
+  },
+  {
+   "tp": "2:first-aid-in-four-steps",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:first-aid-in-four-steps",
+   "skill": "Put the four steps of first aid in order (make the place safe, check the person, call for help, give help) and choose what a child can do"
+  },
+  {
+   "tp": "2:joseph-and-his-brothers",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:joseph-and-his-brothers",
+   "skill": "Retell the story of Joseph and his brothers in order and talk about envy and forgiveness"
+  },
+  {
+   "tp": "2:jonah-and-the-whale",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:jonah-and-the-whale",
+   "skill": "Retell the story of Jonah and the big fish in order and talk about running away from a task and getting a new chance"
+  },
+  {
+   "tp": "2:three-wise-men-hymn",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:three-wise-men-hymn",
+   "skill": "Retell how the wise men followed the star and explain old words in a verse of a Christmas hymn"
+  },
+  {
+   "tp": "2:nativity-play",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:nativity-play",
+   "skill": "Match the roles, lines and props of a nativity play and put its scenes in order"
+  },
+  {
+   "tp": "2:the-good-samaritan",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:the-good-samaritan",
+   "skill": "Retell the parable of the good Samaritan in order and find ways to help someone today"
+  },
+  {
+   "tp": "2:zacchaeus-in-the-tree",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:zacchaeus-in-the-tree",
+   "skill": "Retell the story of Zacchaeus in order and talk about putting things right again"
+  },
+  {
+   "tp": "2:pentecost",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:pentecost",
+   "skill": "Retell the story of Pentecost and explain why it is called the birthday of the church"
+  },
+  {
+   "tp": "2:interview-a-worker",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:interview-a-worker",
+   "skill": "Write good questions, interview an adult about their work and tell the class what was learned"
   }
  ]
 }

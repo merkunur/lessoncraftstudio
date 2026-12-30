@@ -7800,5 +7800,201 @@
   "G1-176": {
     "title": "Flaget, kongen og dronningen",
     "instruction": "Hvilket flag er dansk? Sæt kryds. Farv flaget. Hvad er rigtigt? Sæt kryds."
+  },
+  "G1-023": {
+    "title": "Ramadan og eid al-fitr",
+    "instruction": "Hør om Aya og Yusuf. Skriv 1, 2, 3 og 4. Rigtigt eller forkert? Sæt ring om."
+  },
+  "G1-025": {
+    "title": "Moses: fra sivkurven til friheden",
+    "instruction": "Hør fortællingen. Skriv 1, 2, 3 og 4. Rigtigt eller forkert? Sæt ring om."
+  },
+  "G1-667": {
+    "title": "Arbejde og løn",
+    "instruction": "Får man løn for det? Sæt ring om. Tegn, hvordan du hjælper."
+  },
+  "G2-027": {
+    "title": "Når nogen er død: sorg og minder",
+    "instruction": "Er det en god måde at trøste på? Sæt ring om. Tegn et godt minde."
+  },
+  "G2-030": {
+    "title": "Abraham: én fortælling, tre religioner",
+    "instruction": "Hør fortællingen. Skriv 1, 2, 3 og 4. Rigtigt eller forkert? Sæt ring om."
+  },
+  "G2-032": {
+    "title": "Den gyldne regel",
+    "instruction": "Følger du den gyldne regel? Sæt ring om. Tegn."
+  },
+  "G2-033": {
+    "title": "Skolen for hundrede år siden",
+    "instruction": "Hvilket bogstav har tingen? Skriv. Hvad er rigtigt? Sæt ring om."
+  },
+  "G2-097": {
+    "title": "Alle kroppe er forskellige og vokser på hver sin måde",
+    "instruction": "Se på børnene. Hvad er rigtigt? Sæt ring om. Tegn, hvad din krop kan."
+  },
+  "G2-117": {
+    "title": "På cykel: cykelsti, klokke og tegn med armen",
+    "instruction": "Hvad viser barnet med armen? Træk streger. Er det sikkert? Sæt ring om."
+  },
+  "G2-125": {
+    "title": "Et løfte og tillid",
+    "instruction": "Er det et løfte? Sæt ring om. Skriv et løfte, du kan holde."
+  },
+  "G2-126": {
+    "title": "Dåb, konfirmation, bryllup og begravelse",
+    "instruction": "Hvad sker først i livet? Skriv 1, 2, 3 og 4. Hvad er det? Sæt kryds."
+  },
+  "G2-138": {
+    "title": "Når en rettighed bliver brudt: Hvem siger jeg det til?",
+    "instruction": "Hvilken rettighed er det? Træk streger. Hvem kan hjælpe? Sæt kryds."
+  },
+  "G2-139": {
+    "title": "Hjemme i 1960’erne",
+    "instruction": "Hvilket bogstav har tingen? Skriv. Fandtes det dengang? Sæt ring om."
+  },
+  "G2-190": {
+    "title": "Interview: Hvad laver du på arbejde?",
+    "instruction": "Træk streger. Interview en voksen. Skriv svarene. Sæt kryds. Tegn."
+  },
+  "G2-191": {
+    "title": "Pinse: ild, vind og mange sprog",
+    "instruction": "Hør fortællingen. Farv. Hvilken fest kommer først? Skriv 1 til 4. Sæt kryds."
+  },
+  "G2-192": {
+    "title": "Zakæus i træet",
+    "instruction": "Hør fortællingen. Skriv 1, 2 og 3. Rigtigt eller forkert? Sæt ring om."
+  },
+  "G2-193": {
+    "title": "Den barmhjertige samaritaner",
+    "instruction": "Hør fortællingen. Skriv 1, 2, 3 og 4. Er det en hjælp? Sæt ring om."
+  },
+  "G2-194": {
+    "title": "Krybbespillet: Vi spiller juleevangeliet",
+    "instruction": "Hvem siger det? Træk streger. Tegn et kostume."
+  },
+  "G2-195": {
+    "title": "»Dejlig er den himmel blå«: de vise mænd og stjernen",
+    "instruction": "Hør fortællingen. Skriv 1, 2 og 3. Tegn en stjerne med et godt ønske."
+  },
+  "G2-196": {
+    "title": "Jonas og hvalen",
+    "instruction": "Hør fortællingen. Skriv 1, 2 og 3. Tegn, hvad Jonas ser i maven."
+  },
+  "G2-197": {
+    "title": "Josef og hans brødre",
+    "instruction": "Hør fortællingen. Skriv 1, 2, 3 og 4. Rigtigt eller forkert? Sæt ring om."
+  },
+  "G2-198": {
+    "title": "Når ulykken sker: fire trin",
+    "instruction": "Hvad gør man først? Skriv 1, 2, 3 og 4. Er det klogt? Sæt ring om."
+  },
+  "G2-614": {
+    "title": "Min mening, din mening: klassens aftale",
+    "instruction": "Hjælper det, når klassen laver en aftale? Sæt ring om. Skriv din mening."
+  },
+  "G2-615": {
+    "title": "Love, vi alle følger",
+    "instruction": "En lov eller en regel derhjemme? Sæt ring om. Hvad er rigtigt? Sæt kryds."
+  },
+  "G2-620": {
+    "title": "Lys i mørket: fester om vinteren",
+    "instruction": "Hvilken fest er det? Sæt kryds. Tegn noget, der lyser."
+  },
+  "G2-625": {
+    "title": "Spørgsmål til et gammelt billede",
+    "instruction": "Se på billedet. Hvad er rigtigt? Sæt ring om. Skriv et spørgsmål til billedet."
+  },
+  "G2-627": {
+    "title": "Redskaber og evner i arbejdet",
+    "instruction": "Hvem bruger det? Træk streger. Redskab eller evne? Sæt kryds."
+  },
+  "G2-676": {
+    "title": "Lommepenge: Har jeg nok?",
+    "instruction": "Har du penge nok? Sæt ring om. Hvad er rigtigt? Sæt kryds."
+  },
+  "G2-677": {
+    "title": "Reklamedetektiven",
+    "instruction": "Er det en reklame? Sæt ring om. Hvad er rigtigt? Sæt kryds. Tegn."
+  },
+  "G2-680": {
+    "title": "Sikker med bussen",
+    "instruction": "Er det sikkert? Sæt ring om. Hvad er rigtigt? Sæt kryds."
+  },
+  "G2-684": {
+    "title": "Ild: nyttig og farlig",
+    "instruction": "Er ilden nyttig eller farlig? Sæt ring om. Hvad gør du? Sæt kryds."
+  },
+  "G2-685": {
+    "title": "Brandøvelse på skolen",
+    "instruction": "Hvad gør vi først? Skriv 1, 2, 3 og 4. Er det klogt? Sæt ring om."
+  },
+  "G2-686": {
+    "title": "Når du ringer 1-1-2",
+    "instruction": "Skal man ringe 1-1-2? Sæt ring om. Hvilket svar passer? Træk streger."
+  },
+  "G2-747": {
+    "title": "Flertallet bestemmer. Og de andre?",
+    "instruction": "Se på stemmerne. Sæt kryds. Er vi gode mod mindretallet? Sæt ring om."
+  },
+  "G2-748": {
+    "title": "Alle er lige meget værd",
+    "instruction": "Viser vi, at alle er lige meget værd? Sæt ring om. Skriv en sætning."
+  },
+  "G2-750": {
+    "title": "Hvem hører til hvilken fortælling?",
+    "instruction": "Hvem hører til billedet? Træk streger. Hvem er det? Sæt kryds."
+  },
+  "G2-751": {
+    "title": "Kristendom, jødedom og islam: bygning, bog og tegn",
+    "instruction": "Hvilken religion hører det til? Sæt kryds. Hvor mødes de? Træk streger."
+  },
+  "G2-752": {
+    "title": "Den gamle kirke fortæller",
+    "instruction": "Se på kirken. Hvilket bogstav har tingen? Skriv. Hvad er rigtigt? Sæt ring om."
+  },
+  "G2-754": {
+    "title": "Penge før og nu: fra bytte til mobil",
+    "instruction": "Hvad kom først? Skriv 1, 2, 3 og 4. Er det penge i dag? Sæt ring om."
+  },
+  "G2-757": {
+    "title": "Sommerfest i klubben: Hvem gør hvad?",
+    "instruction": "Hvad bruger man tingen til? Træk streger. Hvad er rigtigt? Sæt ring om."
+  },
+  "G2-808": {
+    "title": "Jeg-sætninger: Sig, hvad du har brug for",
+    "instruction": "Jeg-sætning eller du-sætning? Sæt kryds. Hvem siger det? Træk streger."
+  },
+  "G2-809": {
+    "title": "Hvordan har den anden det?",
+    "instruction": "Hvordan har barnet det? Træk streger. Sæt kryds."
+  },
+  "G2-810": {
+    "title": "En god ven, og hvordan vi bliver venner igen",
+    "instruction": "Er det en god ven? Sæt ring om. Hvad sker først? Skriv 1 til 4."
+  },
+  "G2-815": {
+    "title": "To voksne, jeg kan tale med",
+    "instruction": "Er det vigtigt at sige? Sæt ring om. Tegn to voksne, du kan tale med."
+  },
+  "G2-816": {
+    "title": "På nettet: Hvad svarer jeg?",
+    "instruction": "Må du dele det med en fremmed på nettet? Sæt ring om. Hvad gør du? Sæt kryds."
+  },
+  "G2-817": {
+    "title": "Sladre eller sige det til en voksen?",
+    "instruction": "Sladrer man, eller henter man hjælp? Sæt ring om. Hvad er rigtigt? Sæt kryds."
+  },
+  "G2-830": {
+    "title": "Teknik før og nu",
+    "instruction": "Hvad brugte man før, og hvad nu? Træk streger. Hvad er rigtigt? Sæt kryds."
+  },
+  "G2-906": {
+    "title": "Byttedag og loppemarked i klassen",
+    "instruction": "Kan du tage det med? Sæt ring om. Hvad gør vi først? Skriv 1 til 4."
+  },
+  "G2-912": {
+    "title": "Vi laver en tidslinje",
+    "instruction": "Se på tidslinjen. Hvad kom først? Sæt kryds. Skriv på din egen tidslinje."
   }
 }

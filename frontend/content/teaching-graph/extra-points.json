@@ -13388,6 +13388,125 @@
    "strand": "Science",
    "code": "READINESS:denmark-cities-and-bridges",
    "skill": "Name the parts of Denmark, find five towns on a map and tell which bridge joins which land"
+  },
+  {
+   "tp": "3:candles-in-the-window",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:candles-in-the-window",
+   "skill": "Name ways in which people use history: remember, name, tell and show"
+  },
+  {
+   "tp": "3:church-wall-paintings",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:church-wall-paintings",
+   "skill": "Recognize Bible stories in medieval wall paintings, name the signs and draw a wall picture"
+  },
+  {
+   "tp": "3:grundtvig-hymns",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:grundtvig-hymns",
+   "skill": "Know who Grundtvig was, read a verse by him and explain old words in it"
+  },
+  {
+   "tp": "3:adam-and-eve",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:adam-and-eve",
+   "skill": "Tell the story of Adam and Eve in order and talk about a bad conscience"
+  },
+  {
+   "tp": "3:lords-prayer",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:lords-prayer",
+   "skill": "Read the Lord's Prayer sentence by sentence and say what the old words mean"
+  },
+  {
+   "tp": "3:easter-days",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:easter-days",
+   "skill": "Put the days of Easter on a curve of feelings and tell what Christians believe about them"
+  },
+  {
+   "tp": "3:recovery-position",
+   "grade": "3",
+   "strand": "Health",
+   "code": "READINESS:recovery-position",
+   "skill": "Put the steps of the recovery position in order and decide when it is needed"
+  },
+  {
+   "tp": "3:good-working-day",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:good-working-day",
+   "skill": "Read about three working days, fill in a table and say what makes a good working day"
+  },
+  {
+   "tp": "3:my-future-goal",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:my-future-goal",
+   "skill": "Write what I am good at and would like to try, and take a first small step toward a goal"
+  },
+  {
+   "tp": "3:ansgar-and-harald",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:ansgar-and-harald",
+   "skill": "Put the coming of Christianity to Denmark in order and tell apart what we know and what people tell"
+  },
+  {
+   "tp": "3:reformation-1536",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:reformation-1536",
+   "skill": "Compare a village church before and after 1536 and explain why Danish in church was new"
+  },
+  {
+   "tp": "3:school-act-1814",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:school-act-1814",
+   "skill": "Tell what the school act of 1814 asked for and compare it with school today"
+  },
+  {
+   "tp": "3:ribe-market-viking-age",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:ribe-market-viking-age",
+   "skill": "Find goods and trades at a Viking Age market in Ribe and explain who was free and who was not"
+  },
+  {
+   "tp": "3:sun-chariot-and-egtved-girl",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:sun-chariot-and-egtved-girl",
+   "skill": "Tell how the Sun Chariot and the Egtved Girl were found and what they tell about the Bronze Age"
+  },
+  {
+   "tp": "3:kitchen-midden-ertebolle",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:kitchen-midden-ertebolle",
+   "skill": "Read a cut through a kitchen midden and tell what the finds show and what they cannot show"
+  },
+  {
+   "tp": "3:jelling-stones",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:jelling-stones",
+   "skill": "Read what the two Jelling stones say, find who had them raised and ask why a king writes about himself"
+  },
+  {
+   "tp": "3:constitution-1849",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:constitution-1849",
+   "skill": "Tell what changed with the constitution of 1849 and who could vote then and now"
   }
  ]
 }

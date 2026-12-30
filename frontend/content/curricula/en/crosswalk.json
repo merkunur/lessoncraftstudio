@@ -6545,6 +6545,16 @@
    ],
    "by": "review"
   },
+  "1:there-is-there-are": {
+   "rows": [
+    {
+     "id": "L.1.1.c",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "code"
+  },
   "1:time-words": {
    "rows": [
     {

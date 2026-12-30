@@ -19177,6 +19177,19 @@
     }
    ],
    "why": "Seeing with another's eyes and choosing how to help."
+  },
+  "1:there-is-there-are": {
+   "rows": [
+    {
+     "id": "ITA25.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA25.C9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "C’è and ci sono are written with the apostrophe and the accent in the right place; false sentences are found and written again."
   }
  }
 }

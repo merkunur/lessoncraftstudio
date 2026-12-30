@@ -13523,6 +13523,22 @@
    ],
    "by": "authored"
   },
+  "1:there-is-there-are": {
+   "rows": [
+    {
+     "id": "ITA25.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA25.C9",
+     "rel": "prepares",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
+  },
   "1:time-words": {
    "rows": [
     {

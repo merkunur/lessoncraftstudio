@@ -2987,6 +2987,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-30 (9): Italian mathematics for 3 to 5 anni and class 1 live (62 types, 930 sheets)
+
+- it-mat-1 (PM1): 6 musts, 62 shoulds, one fix round; two new points (open and closed lines, abacus). The five types of the workshop (G1-453, 482, 471, 540, 542) had no live Italian page: measured on the server, published as new.
+- it-lit-23 (PI4) reviewed: 66 musts, 55 shoulds, held in its fix round. Main fault: the page prints its own answer (rule box, title, star line, later exercise) in about 25 types. Rules 25 to 30 of `stage-p/briefs/IT-COMMON.md`; PI4 builds a machine check for it. **When it stands: run it once over the live batches it-lit-k, it-lit-1, it-lit-12, it-mat-1 (3,945 sheets), one round of renewals** (`stage-p/it/defects-seen.md`).
+- A reviewer deleted *.js and *.py in the shared temporary folder; nothing needed was lost.
+
 ## 2026-12-30 (8): Italian reading and writing for classes 1 and 2 live (77 types, 1,155 sheets)
 
 - it-lit-12 (PI3): one review (19 musts, 91 shoulds), one fix round, plus 25 pictures that contradicted their story (green bottle beside a red one, "guanto rosso" beside an orange glove): found by the lead in the last look, then every picture of the batch opened beside its text. Rule 20 of `stage-p/briefs/IT-COMMON.md`: the picture beside a text agrees with every detail and makes no second option true.

@@ -14561,5 +14561,13 @@
   "G3-243": {
     "title": "The Constitution of 1849: Who Could Take Part?",
     "instruction": "Number what happened. Who could vote in 1849? Ring."
+  },
+  "G1-187": {
+    "title": "Open and closed lines, inside and outside (Italian)",
+    "instruction": "Is the line open or closed? Circle A or C. Then colour the inside."
+  },
+  "G1-188": {
+    "title": "The abacus: tens and ones (Italian)",
+    "instruction": "Count the beads on the abacus and write the number."
   }
 }

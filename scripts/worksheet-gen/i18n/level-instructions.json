@@ -10559,14 +10559,16 @@
       "nl": "Delen ze of wachten ze op hun beurt? Kleur een duim.",
       "no": "Kan begge ha det gøy nå? Sett ring rundt tommel opp eller tommel ned.",
       "fi": "Onko kaikilla mukavaa? Ympyröi peukalo.",
-      "da": "Hvis tur er det nu? Sæt ring om barnet."
+      "da": "Hvis tur er det nu? Sæt ring om barnet.",
+      "it": "Guarda la fila. A chi tocca adesso? Cerchia il bambino."
     },
     "2": {
       "fr": "Regarde la file. Qui passera à son tour ? Entoure.",
       "nl": "Hoe kan het ook? Trek een lijn van de ruzie naar de oplossing.",
       "no": "Hvordan kan de løse det? Tegn en strek fra krangelen til løsningen.",
       "fi": "Miten riita ratkeaa? Vedä viiva riidasta ratkaisuun.",
-      "da": "Hvem har tur nu, bagefter og til sidst? Lyt, og sæt ring."
+      "da": "Hvem har tur nu, bagefter og til sidst? Lyt, og sæt ring.",
+      "it": "Guarda la fila. A chi tocca? Ascolta la domanda e cerchia il bambino."
     },
     "3": {
       "en": "Circle the friends who take turns, share or help, and cross out the pictures that are not kind. Then draw yourself helping a friend.",
@@ -10576,7 +10578,8 @@
       "nl": "Wie is er nu aan de beurt? Kijk goed naar de rij en omcirkel.",
       "no": "Hvem sin tur er det nå? Se godt på rekka, og sett ring rundt barnet.",
       "fi": "Katso jonoa tarkasti. Kenen vuoro on nyt? Ympyröi se lapsi.",
-      "da": "Hvor mange venter i køen? Farv en ring for hver. Tegn, hvad man kan lave, mens man venter."
+      "da": "Hvor mange venter i køen? Farv en ring for hver. Tegn, hvad man kan lave, mens man venter.",
+      "it": "Quanti bambini aspettano? Colora i tondi. Poi disegna."
     }
   },
   "K-714": {
@@ -11574,19 +11577,22 @@
       "en": "Write the two prices and add them. Circle the money in the purse you can pay with exactly. On the last two cards you pay with 10 euros: write how much change you get.",
       "de": "Schreibe die zwei Preise auf und rechne sie zusammen. Kreise in der Geldbörse das Geld ein, mit dem du passend bezahlen kannst. Bei den letzten zwei Aufgaben bezahlst du mit 10 €. Schreibe auf, wie viel Rückgeld du bekommst.",
       "fi": "Osta yksi tavara. Laske, paljonko saat takaisin.",
-      "da": "Betal med en mønt. Hvor mange penge får du tilbage?"
+      "da": "Betal med en mønt. Hvor mange penge får du tilbage?",
+      "it": "Guarda il prezzo e la banconota. Quanto è il resto?"
     },
     "2": {
       "en": "Write the two prices and add them. Circle the money in the purse you can pay with exactly. On the last three cards you pay with 20 euros: write how much change you get.",
       "de": "Schreibe die zwei Preise auf und rechne sie zusammen. Kreise in der Geldbörse das Geld ein, mit dem du passend bezahlen kannst. Bei den letzten drei Aufgaben bezahlst du mit 20 €. Schreibe auf, wie viel Rückgeld du bekommst.",
       "fi": "Osta kaksi tavaraa. Laske hinta ja vaihtoraha.",
-      "da": "Køb to ting. Hvor mange penge får du tilbage af 20 kr.?"
+      "da": "Køb to ting. Hvor mange penge får du tilbage af 20 kr.?",
+      "it": "Compra due cose. Calcola il totale e il resto di 20 €."
     },
     "3": {
       "en": "Write the two prices and add them. Circle the money in the purse you can pay with exactly. On the last three cards you pay with 20 euros: write how much change you get.",
       "de": "Schreibe die zwei Preise auf und rechne sie zusammen. Kreise in der Geldbörse das Geld ein, mit dem du passend bezahlen kannst. Bei den letzten drei Aufgaben bezahlst du mit 20 €. Schreibe auf, wie viel Rückgeld du bekommst.",
       "fi": "Onko vaihtoraha oikein? Mitä saat 20 eurolla?",
-      "da": "Er det de rigtige penge tilbage? Køb så selv ind."
+      "da": "Er det de rigtige penge tilbage? Køb så selv ind.",
+      "it": "Controlla il resto. Poi scegli due cose da comprare con 20 €."
     }
   },
   "G1-672": {
@@ -11687,19 +11693,22 @@
       "en": "Look at each picture story. Write the number sentence with its answer. Then solve the tasks below.",
       "de": "Schau dir die Bildgeschichten an. Schreibe zu jeder Geschichte die Aufgabe mit dem Ergebnis. Rechne dann die Aufgaben unten.",
       "fi": "Katso kuvat ja laske. Milloin vastaus on nolla?",
-      "da": "Regn med nul, og brug billederne."
+      "da": "Regn med nul, og brug billederne.",
+      "it": "Guarda le figure e completa. Poi calcola."
     },
     "2": {
       "en": "Look at each picture story. Write the number sentence with its answer. Then solve the tasks below and fill in the missing numbers.",
       "de": "Schau dir die Bildgeschichten an. Schreibe zu jeder Geschichte die Aufgabe mit dem Ergebnis. Rechne dann die Aufgaben unten und setze die fehlenden Zahlen ein.",
       "fi": "Kirjoita puuttuva luku ja valitse tarinaan sopiva lasku.",
-      "da": "Skriv det tal, der mangler, og find det regnestykke, der passer."
+      "da": "Skriv det tal, der mangler, og find det regnestykke, der passer.",
+      "it": "Trova il numero che manca e l’operazione della storia."
     },
     "3": {
       "en": "Look at each picture story. Write the number sentence with its answer. Then solve the tasks below. The missing number can be at the start, in the middle or at the end.",
       "de": "Schau dir die Bildgeschichten an. Schreibe zu jeder Geschichte die Aufgabe mit dem Ergebnis. Rechne dann die Aufgaben unten. Die fehlende Zahl kann vorne, in der Mitte oder hinten stehen.",
       "fi": "Onko väite totta? Kokeile, laske ja keksi omia laskuja.",
-      "da": "Er det rigtigt eller forkert om nul? Regn selv efter."
+      "da": "Er det rigtigt eller forkert om nul? Regn selv efter.",
+      "it": "Vero o falso? Poi calcola e scrivi due operazioni che fanno 0."
     }
   },
   "G1-674": {
@@ -11707,19 +11716,22 @@
       "en": "Three children work out 7 + 8 in different ways. Check each way. Then match each calculation to the child who works that way. Last, work out two tasks your own way.",
       "de": "Drei Kinder rechnen 7 + 8 auf verschiedenen Wegen. Rechne jeden Weg nach. Verbinde dann jede Rechnung mit dem Kind, das so rechnet. Rechne zum Schluss zwei Aufgaben auf deinem Weg.",
       "fi": "Laske ensin kymmeneen, tuplan avulla tai lukusuoralla.",
-      "da": "Prøv tre måder at lægge sammen på."
+      "da": "Prøv tre måder at lægge sammen på.",
+      "it": "Calcola in tre modi: fino al 10, con il doppio, contando in avanti."
     },
     "2": {
       "en": "Three children work out 7 + 8 in different ways. Check each way. Then match each calculation to the child who works that way. One child gets two lines. Last, work out two tasks your own way and circle whose way you use.",
       "de": "Drei Kinder rechnen 7 + 8 auf verschiedenen Wegen. Rechne jeden Weg nach. Verbinde dann jede Rechnung mit dem Kind, das so rechnet. Ein Kind bekommt zwei Linien. Rechne zum Schluss zwei Aufgaben auf deinem Weg und kreise ein, wessen Weg du nimmst.",
       "fi": "Laske sama lasku kahdella tavalla ja valitse kätevin.",
-      "da": "Regn på to måder, og find ud af, hvad børnene gjorde."
+      "da": "Regn på to måder, og find ud af, hvad børnene gjorde.",
+      "it": "Calcola in due modi. Poi scegli la strategia che preferisci."
     },
     "3": {
       "en": "Three children work out 7 + 8 in different ways. Check each way. Then for each new task choose a way that fits well, write the name and work it out that way. Often more than one way fits. Last, work out two tasks your own way.",
       "de": "Drei Kinder rechnen 7 + 8 auf verschiedenen Wegen. Rechne jeden Weg nach. Wähle dann bei jeder neuen Aufgabe einen Weg, der gut passt, schreibe den Namen auf und rechne so. Oft passen mehrere Wege. Rechne zum Schluss zwei Aufgaben auf deinem eigenen Weg.",
       "fi": "Kuka laski väärin? Etsi virhe ja näytä oma tapasi.",
-      "da": "Hvem har regnet forkert? Vis så din egen måde."
+      "da": "Hvem har regnet forkert? Vis så din egen måde.",
+      "it": "Chi ha sbagliato? Cerchia il nome. Poi mostra il tuo modo."
     }
   },
   "G1-675": {
@@ -12088,19 +12100,22 @@
       "en": "Two numbers are marked on the number line. Count up from the smaller number to the larger one. Write how long the jump is. Then write the answer to the subtraction and to the addition that goes with it.",
       "sv": "Två tal är markerade på tallinjen. Räkna uppåt från det mindre talet till det större. Skriv hur långt hoppet är. Skriv sedan svaret på subtraktionen och på additionen som hör till.",
       "fi": "Laske hypyt pienemmästä luvusta suurempaan.",
-      "da": "Hop på talrækken, og find forskellen."
+      "da": "Hop på talrækken, og find forskellen.",
+      "it": "Conta i salti in avanti e scrivi la differenza."
     },
     "2": {
       "en": "Two numbers are marked on the number line. Count up from the smaller number to the larger one. Write how long the jump is. Then write the answer to the subtraction and to the addition that goes with it.",
       "sv": "Två tal är markerade på tallinjen. Räkna uppåt från det mindre talet till det större. Skriv hur långt hoppet är. Skriv sedan svaret på subtraktionen och på additionen som hör till.",
       "fi": "Hyppää ensin kymmeneen ja siitä perille.",
-      "da": "Hop først til 10 og så resten af vejen."
+      "da": "Hop først til 10 og så resten af vejen.",
+      "it": "Salta prima fino al 10, poi avanti. Scrivi la differenza."
     },
     "3": {
       "en": "Mark both numbers of the task on the number line and draw the jump from the smaller number to the larger one. Count up and write how long the jump is. Then write the answer to the subtraction and to the addition that goes with it.",
       "sv": "Markera båda talen i uppgiften på tallinjen och rita hoppet från det mindre talet till det större. Räkna uppåt och skriv hur långt hoppet är. Skriv sedan svaret på subtraktionen och på additionen som hör till.",
       "fi": "Kumpi on kätevämpi: laskea eteenpäin vai ottaa pois?",
-      "da": "Find forskellen på din egen måde, også i historier."
+      "da": "Find forskellen på din egen måde, også i historier.",
+      "it": "Tolgo o conto in avanti? Scegli il modo più veloce e calcola."
     }
   },
   "G2-637": {
@@ -20477,7 +20492,8 @@
       "nl": "Blijft dit bouwwerk staan? Omcirkel een duim.",
       "no": "Blir det stående? Sett ring rundt tommel opp eller ned.",
       "fi": "Pysyykö se pystyssä? Ympyröi peukalo.",
-      "da": "Hvilken er bygget på samme måde? Sæt ring."
+      "da": "Hvilken er bygget på samme måde? Sæt ring.",
+      "it": "Guarda le costruzioni. Ascolta la domanda e cerchia quella giusta."
     },
     "2": {
       "en": "Draw the tower and the bridge. Check one box for each level of the tower.",
@@ -20487,7 +20503,8 @@
       "nl": "Welke doos past bij dit bouwwerk? Tel de blokken en omcirkel.",
       "no": "Tell klossene. Hvilken eske passer? Sett ring rundt den.",
       "fi": "Laske palikat. Missä laatikossa on juuri tarpeeksi? Ympyröi laatikko.",
-      "da": "Hvor mange klodser skal der bruges? Farv en ring for hver."
+      "da": "Hvor mange klodser skal der bruges? Farv en ring for hver.",
+      "it": "Conta i blocchi. Colora un tondo per ogni blocco."
     },
     "3": {
       "en": "Draw the tower and the bridge. Check one box for each level. Draw what made your build steady.",
@@ -20497,7 +20514,8 @@
       "nl": "Teken je plan en bouw het. Teken wat er staat. Bleef het staan? Omcirkel een duim.",
       "no": "Tegn planen. Bygg. Tegn det dere bygde. Står det? Sett ring rundt tommelen.",
       "fi": "Piirrä ensin suunnitelma. Rakenna sitten. Piirrä lopuksi, mitä rakensit.",
-      "da": "Byg efter billedet. Tegn så noget, du selv har bygget."
+      "da": "Byg efter billedet. Tegn så noget, du selv har bygget.",
+      "it": "Costruisci quello che vedi. Poi disegna una costruzione tua."
     }
   },
   "K-750": {
@@ -22669,7 +22687,8 @@
       "nl": "Er is één ding weg. Omcirkel het.",
       "no": "Én er borte. Sett ring rundt.",
       "fi": "Katso ja muista. Mikä katosi? Ympyröi se.",
-      "da": "Husk tingene. Én er væk. Hvilken?"
+      "da": "Husk tingene. Én er væk. Hvilken?",
+      "it": "Guarda bene la prima mensola. Che cosa manca nella seconda? Cerchialo."
     },
     "2": {
       "en": "Look at the four pictures and remember them. Fold the top under. Which picture is gone? Circle it.",
@@ -22678,7 +22697,8 @@
       "nl": "Kijk goed naar het speelgoed. Wat is er weg? Omcirkel het.",
       "no": "Se godt etter. Hva er borte? Sett ring rundt.",
       "fi": "Tavarat vaihtoivat paikkaa. Mikä katosi? Ympyröi se.",
-      "da": "Tingene har byttet plads, og én er væk. Hvilken?"
+      "da": "Tingene har byttet plads, og én er væk. Hvilken?",
+      "it": "Ricorda le cose. Hanno cambiato posto: che cosa manca? Cerchialo."
     },
     "3": {
       "en": "Remember the four pictures. Fold the top under. Circle the picture that is gone. Then circle the two that changed places.",
@@ -22687,7 +22707,8 @@
       "nl": "Er zijn twee dingen weg. Omcirkel ze allebei.",
       "no": "To er borte. Sett ring rundt begge.",
       "fi": "Nyt katosi kaksi tavaraa. Ympyröi molemmat.",
-      "da": "Husk tingene. To er væk. Hvilke?"
+      "da": "Husk tingene. To er væk. Hvilke?",
+      "it": "Ricorda le sei cose. Quali due mancano? Cerchiale."
     }
   },
   "K-769": {
@@ -25460,19 +25481,22 @@
       "en": "Listen to each adding story. Show it, solve it and tell how.",
       "sv": "Lyssna och räkna bilderna. Skriv svaret. Ringa in hur du gjorde.",
       "fi": "Kuuntele tarina. Laske kuvista ja ympyröi luku.",
-      "da": "Hør historien, tæl på billederne, og vis din måde."
+      "da": "Hør historien, tæl på billederne, og vis din måde.",
+      "it": "Ascolta la storia, conta e cerchia il numero. Come hai fatto?"
     },
     "2": {
       "en": "Listen to each story. Choose + or −, solve it and tell how.",
       "sv": "Lyssna och lägg klossar i tiorutan. Skriv svaret. Ringa in hur du gjorde.",
       "fi": "Kuuntele tarina. Käytä nappeja tai piirrä palloja. Kirjoita luku.",
-      "da": "Læg eller tegn det, du hører, og skriv tallet."
+      "da": "Læg eller tegn det, du hører, og skriv tallet.",
+      "it": "Ascolta la storia. Metti i bottoni o disegna. Scrivi il numero."
     },
     "3": {
       "en": "Listen to each story. Write the whole number sentence and tell how.",
       "sv": "Lyssna, rita hur du tänker och skriv talen. Ringa in hur du gjorde.",
       "fi": "Kuuntele tarina. Piirrä, miten ajattelet, ja kirjoita luku.",
-      "da": "Tegn historien, skriv tallet, og fortæl den til en ven."
+      "da": "Tegn historien, skriv tallet, og fortæl den til en ven.",
+      "it": "Ascolta la storia. Disegna quello che succede e scrivi il numero."
     }
   },
   "K-822": {
@@ -25481,21 +25505,24 @@
       "fr": "Entoure les objets qui roulent, puis ceux qui ont une pointe.",
       "nl": "Welke vorm maakt de onderkant van het blok? Omcirkel.",
       "fi": "Minkä muodon esineen pohja jättää? Ympyröi se.",
-      "da": "Hvilken form laver bunden? Sæt ring om den."
+      "da": "Hvilken form laver bunden? Sæt ring om den.",
+      "it": "Guarda la base. Che forma lascia sul foglio? Cerchiala."
     },
     "2": {
       "en": "Circle the flat shape each thing or solid stamps.",
       "fr": "Trouve l’empreinte de chaque solide.",
       "nl": "Welk blok kan deze afdruk maken? Omcirkel.",
       "fi": "Minkä esineen pohja jätti jäljen? Ympyröi esine.",
-      "da": "Hvilken ting har lavet aftrykket? Sæt ring om den."
+      "da": "Hvilken ting har lavet aftrykket? Sæt ring om den.",
+      "it": "Guarda il timbro. Quale cosa lo ha lasciato? Cerchiala."
     },
     "3": {
       "en": "Circle the flat shapes, then find the thing with the face named.",
       "fr": "Écoute la devinette et trouve le solide.",
       "nl": "Dit zijn alle afdrukken van één blok. Welk blok is het? Omcirkel.",
       "fi": "Kuuntele arvoitus. Ympyröi oikea kappale.",
-      "da": "Hør gåden, og sæt ring om den klods, der passer."
+      "da": "Hør gåden, og sæt ring om den klods, der passer.",
+      "it": "Ascolta l’indovinello. Quale solido è? Cerchialo."
     }
   },
   "K-823": {
@@ -25505,7 +25532,8 @@
       "sv": "Räkna i högen. Färglägg en ruta för varje sak.",
       "nl": "Kijk naar het diagram. Waar zijn er veel, waar weinig? Omcirkel.",
       "fi": "Katso pinoja. Kuuntele kysymys ja ympyröi.",
-      "da": "Se på søjlerne, og hør efter: Hvad er der flest eller færrest af?"
+      "da": "Se på søjlerne, og hør efter: Hvad er der flest eller færrest af?",
+      "it": "Guarda le colonne. Di che cosa ce n’è di più? Cerchia."
     },
     "2": {
       "en": "Count three kinds of pictures, make a graph and find the most and fewest.",
@@ -25513,7 +25541,8 @@
       "sv": "Räkna varje sort. Färglägg en ruta för varje sak.",
       "nl": "Tel de plaatjes en kleur evenveel vakjes. Omcirkel daarna.",
       "fi": "Väritä yhtä monta ruutua kuin löytöjä. Kuuntele ja ympyröi.",
-      "da": "Tæl tingene, og farv et felt for hver. Hør så spørgsmålene."
+      "da": "Tæl tingene, og farv et felt for hver. Hør så spørgsmålene.",
+      "it": "Conta e colora le caselle. Poi rispondi guardando il grafico."
     },
     "3": {
       "en": "Make a picture graph of three kinds and tell how many more.",
@@ -25521,7 +25550,8 @@
       "sv": "Rita det ni hittade. Färglägg en ruta för varje sak.",
       "nl": "Lees het staafdiagram. Maak er daarna zelf een.",
       "fi": "Kuunnelkaa ja ympyröikää. Kysykää sitten ja värittäkää oma diagrammi.",
-      "da": "Læs diagrammet, hør spørgsmålene, og lav jeres egen undersøgelse."
+      "da": "Læs diagrammet, hør spørgsmålene, og lav jeres egen undersøgelse.",
+      "it": "Leggi il grafico. Poi chiedi ai tuoi amici e colora il vostro."
     }
   },
   "K-824": {
@@ -27173,7 +27203,8 @@
       "no": "Hvor er det plass til mest vann? Sett ring rundt.",
       "fi": "Kumpaan mahtuu enemmän? Ympyröi. Kokeile sitten.",
       "da": "Sammenlign to ting. Hvor er der plads til mest vand?",
-      "pt": "Descubra onde cabe mais água e onde cabe menos."
+      "pt": "Descubra onde cabe mais água e onde cabe menos.",
+      "it": "Dove ci sta più acqua? Cerchia."
     },
     "2": {
       "en": "Circle the one that holds more in each of four pairs.",
@@ -27184,7 +27215,8 @@
       "no": "Hva tror du? Sett ring rundt. Prøv etterpå med vann.",
       "fi": "Mihin kolmesta mahtuu eniten? Ympyröi. Kokeile sitten.",
       "da": "Sammenlign tre ting, og hør efter: Hvor er der plads til mest eller mindst?",
-      "pt": "Conte as xícaras e numere de “cabe menos” a “cabe mais”."
+      "pt": "Conte as xícaras e numere de “cabe menos” a “cabe mais”.",
+      "it": "Dove ci sta più acqua? E dove meno? Ascolta e cerchia."
     },
     "3": {
       "en": "Circle the one that holds more. Then put three in order, 1 to 3.",
@@ -27195,7 +27227,8 @@
       "no": "Hvor mange kopper er det plass til? Hell, og fargelegg ringene.",
       "fi": "Montako mukillista mahtuu? Täytä ja väritä renkaat.",
       "da": "Tæl kopperne, og find ud af, hvor der var plads til mest.",
-      "pt": "Conte os copos: nem sempre cabe mais no mais alto."
+      "pt": "Conte os copos: nem sempre cabe mais no mais alto.",
+      "it": "Metti in ordine: 1 dove ci sta meno acqua, 3 dove ce ne sta di più."
     }
   },
   "K-886": {
@@ -27206,7 +27239,8 @@
       "nl": "Ochtend, middag, avond of nacht? Omcirkel.",
       "fr": "Remets la journée dans l’ordre : écris 1, 2, 3, 4.",
       "fi": "Kuuntele. Mikä vuorokaudenaika on? Ympyröi.",
-      "da": "Hvornår på dagen er det? Sæt ring om svaret."
+      "da": "Hvornår på dagen er det? Sæt ring om svaret.",
+      "it": "Ascolta. Quale momento della giornata è? Cerchia il cielo giusto."
     },
     "2": {
       "en": "Circle the time of day for five things Leo does.",
@@ -27215,7 +27249,8 @@
       "nl": "Zet de dag op volgorde. Zoek gisteren en morgen.",
       "fr": "Remets la journée dans l’ordre : écris de 1 à 6.",
       "fi": "Aloita aamusta. Mitä tapahtuu ensin? Kirjoita 1, 2 ja 3.",
-      "da": "Hvad sker der først? Skriv 1, 2 og 3."
+      "da": "Hvad sker der først? Skriv 1, 2 og 3.",
+      "it": "Che cosa succede prima? E poi? Scrivi 1, 2 e 3."
     },
     "3": {
       "en": "Circle the time of day, then what comes before or after lunch. Color your birthday month.",
@@ -27224,7 +27259,8 @@
       "nl": "Welke dag hoort hier? Zet de seizoenen op volgorde.",
       "fr": "Le matin, l’après-midi ou la nuit ? Colorie le rond. Dessine ton moment préféré.",
       "fi": "Katso eskaripäivää. Kuuntele kysymys ja ympyröi. Piirrä lopuksi.",
-      "da": "Se på skoledagen. Hvad sker der lige før og lige efter?"
+      "da": "Se på skoledagen. Hvad sker der lige før og lige efter?",
+      "it": "Metti in ordine la giornata da 1 a 5. Poi disegna."
     }
   },
   "K-887": {
@@ -30451,7 +30487,8 @@
       "nl": "Welke kleur komt daarna? Kleur.",
       "no": "Hvilken farge kommer så? Fargelegg.",
       "fi": "Minkä värinen lyhty tulee seuraavaksi? Väritä.",
-      "da": "Hvilken lanterne kommer nu? Sæt ring om den."
+      "da": "Hvilken lanterne kommer nu? Sæt ring om den.",
+      "it": "Di’ i colori. Che colore viene adesso? Cerchia la lanterna."
     },
     "2": {
       "en": "Which lantern comes next? These patterns use three lanterns. Check it and draw it in the question mark.",
@@ -30461,7 +30498,8 @@
       "nl": "Zeg de kleuren hardop. Maak elke slinger af.",
       "no": "Si fargene høyt. Gjør hver rekke ferdig.",
       "fi": "Sano värit ääneen. Väritä valkoiset lyhdyt.",
-      "da": "Farv de hvide lanterner, så rækken går videre."
+      "da": "Farv de hvide lanterner, så rækken går videre.",
+      "it": "Di’ i colori. Colora le lanterne bianche e continua il festone."
     },
     "3": {
       "en": "Which lantern comes next? Check it. Then make up your own lantern pattern.",
@@ -30471,7 +30509,8 @@
       "nl": "Drie lampionnen komen steeds terug. Maak elke slinger af.",
       "no": "Tre lykter kommer igjen og igjen. Gjør hver rekke ferdig.",
       "fi": "Katso, miten värit toistuvat. Väritä rivit loppuun.",
-      "da": "Farv de hvide lanterner. Lav din egen række nederst."
+      "da": "Farv de hvide lanterner. Lav din egen række nederst.",
+      "it": "Continua i festoni. Poi inventa il tuo."
     }
   },
   "K-987": {
@@ -32069,21 +32108,24 @@
       "de": "Kreuze jedes Bild an, auf dem du Zahlen siehst. Kreise unten die Zahl ein, die du siehst.",
       "nl": "Luister. Welk getal vertelt dat? Omcirkel het plaatje.",
       "fi": "Etsi numero kuvasta. Ympyröi sama numero.",
-      "da": "Find tallet på billedet, og sæt ring om det samme tal."
+      "da": "Find tallet på billedet, og sæt ring om det samme tal.",
+      "it": "Che numero vedi nella figura? Cerchialo nella fila."
     },
     "2": {
       "en": "Tick every picture where you see numbers. Look closely and circle the number you see below.",
       "de": "Kreuze jedes Bild an, auf dem du Zahlen siehst. Sieh genau hin und kreise unten die Zahl ein, die du siehst.",
       "nl": "Wat betekent het getal? Klopt wat je hoort? Omcirkel de duim.",
       "fi": "Mitä numero kertoo? Kuuntele ja ympyröi oikea kuva.",
-      "da": "Hvad fortæller tallet? Sæt ring om det rigtige billede."
+      "da": "Hvad fortæller tallet? Sæt ring om det rigtige billede.",
+      "it": "Che cosa ci dice il numero? Ascolta e cerchia la figura."
     },
     "3": {
       "en": "Tick every picture where you see numbers. Circle the number you see. Draw something at home with a number on it.",
       "de": "Kreuze jedes Bild an, auf dem du Zahlen siehst. Kreise die Zahl ein, die du siehst. Male etwas von zu Hause, auf dem eine Zahl steht.",
       "nl": "Schrijf je eigen getallen. Klopt wat je hoort? Omcirkel de duim.",
       "fi": "Kuuntele ja vastaa. Piirrä sitten numeroita, joita löydät.",
-      "da": "Find alarmnummeret, den rigtige bus og de datoer, der mangler."
+      "da": "Find alarmnummeret, den rigtige bus og de datoer, der mangler.",
+      "it": "Quale numero serve? Cerchia e scrivi. Poi disegna i numeri di casa tua."
     }
   },
   "K-956": {
@@ -32092,21 +32134,24 @@
       "de": "Kreuze an, wo richtig gemessen wurde: vom Anfang an, ohne Lücken, nichts übereinander. Kreise ein, wie viele Klötze lang der Stab ist.",
       "nl": "Is het eerlijk gemeten? Omcirkel de duim.",
       "fi": "Missä kuvassa mitataan oikein? Ympyröi se.",
-      "da": "Hvilket billede er målt rigtigt? Sæt ring om det."
+      "da": "Hvilket billede er målt rigtigt? Sæt ring om det.",
+      "it": "Quale figura è misurata bene? Cerchiala."
     },
     "2": {
       "en": "Tick where it was measured fairly: from the start, no gaps, nothing on top. Then count the blocks and circle how long the stick is.",
       "de": "Kreuze an, wo richtig gemessen wurde: vom Anfang an, ohne Lücken, nichts übereinander. Zähle dann die Klötze und kreise ein, wie lang der Stab ist.",
       "nl": "Tel de blokjes. Hoe lang is het? Omcirkel.",
       "fi": "Montako palikkaa pitkä se on? Ympyröi luku.",
-      "da": "Tæl klodserne. Hvor lang er tingen?"
+      "da": "Tæl klodserne. Hvor lang er tingen?",
+      "it": "Quanti mattoncini è lungo? Conta e cerchia il numero."
     },
     "3": {
       "en": "Tick where it was measured fairly. Circle how many blocks long the stick is. Estimate first, then measure with hands or feet.",
       "de": "Kreuze an, wo richtig gemessen wurde. Kreise ein, wie viele Klötze lang der Stab ist. Schätze zuerst und miss dann mit Händen oder Füßen.",
       "nl": "Hoeveel stukken hek? Meet daarna met een touwtje.",
       "fi": "Laske palikat ja kirjoita luvut. Ympyröi pidempi.",
-      "da": "Mål to ting med klodser, og find den længste."
+      "da": "Mål to ting med klodser, og find den længste.",
+      "it": "Conta i mattoncini e scrivi i numeri. Cerchia la cosa più lunga."
     }
   },
   "K-957": {
@@ -32130,7 +32175,8 @@
       "nl": "Volg de pijlen. Waar komt de bij aan? Omcirkel.",
       "fr": "Quelles flèches mènent l’abeille à la fleur ? Entoure.",
       "fi": "Kulje nuolten mukaan. Minkä luo tulet? Ympyröi se.",
-      "da": "Følg pilene. Hvor kommer bien hen?"
+      "da": "Følg pilene. Hvor kommer bien hen?",
+      "it": "Segui le frecce con il dito. Che cosa trova l’ape? Cerchialo."
     },
     "2": {
       "en": "Tick the arrow path that takes the bee to the flower. Draw your own arrow path in the boxes.",
@@ -32138,7 +32184,8 @@
       "nl": "Welke pijlen brengen de bij naar haar plek? Omcirkel.",
       "fr": "Dessine les flèches pour aller de l’abeille à la fleur.",
       "fi": "Yksi nuoli puuttuu. Ympyröi oikea nuoli.",
-      "da": "Én pil mangler. Hvilken pil skal bien bruge?"
+      "da": "Én pil mangler. Hvilken pil skal bien bruge?",
+      "it": "Segui la strada. Quale freccia manca? Cerchiala."
     },
     "3": {
       "en": "Tick the arrow path that takes the bee to the flower. Tick the cards that say how often the bee goes each way.",
@@ -32146,7 +32193,8 @@
       "nl": "Bedenk een route. Teken de pijlen in de vakjes.",
       "fr": "Suis les flèches. Sur quelle fleur l’abeille se pose-t-elle ? Entoure.",
       "fi": "Piirrä ohje nuolilla. Kaveri testaa sen. Ruutuja voi jäädä tyhjäksi.",
-      "da": "Tegn pile, der viser bien vej uden om stenene. Felter må gerne være tomme."
+      "da": "Tegn pile, der viser bien vej uden om stenene. Felter må gerne være tomme.",
+      "it": "Gira intorno ai sassi. Disegna le frecce per l’ape."
     }
   },
   "K-959": {
@@ -32166,15 +32214,18 @@
   "G1-960": {
     "1": {
       "en": "Tick the number sentence that fits the picture. Work it out.",
-      "de": "Kreuze die Aufgabe an, die zum Bild passt. Rechne."
+      "de": "Kreuze die Aufgabe an, die zum Bild passt. Rechne.",
+      "it": "Leggi la storia. Cerchia la domanda che puoi risolvere e completa."
     },
     "2": {
       "en": "Tick the question you can work out. Write the number sentence and the answer.",
-      "de": "Kreuze die Frage an, die man ausrechnen kann. Schreibe die Rechnung und die Antwort."
+      "de": "Kreuze die Frage an, die man ausrechnen kann. Schreibe die Rechnung und die Antwort.",
+      "it": "Cerchia la domanda che puoi risolvere. Scrivi operazione e risposta."
     },
     "3": {
       "en": "Tick the story that fits the number sentence. Make up your own number story.",
-      "de": "Kreuze die Geschichte an, die zur Aufgabe passt. Erfinde eine eigene Rechengeschichte."
+      "de": "Kreuze die Geschichte an, die zur Aufgabe passt. Erfinde eine eigene Rechengeschichte.",
+      "it": "Inventa una domanda per la figura. Poi scrivi l’operazione."
     }
   },
   "G1-961": {
@@ -33818,17 +33869,20 @@
     "1": {
       "en": "Are there enough cups for all the children? Tick a face. Which chain is longest?",
       "de": "Reichen die Becher für alle Kinder? Kreuze ein Gesicht an. Welche Kette ist am längsten?",
-      "da": "Har alle gæsterne fået? Tegn det, der mangler."
+      "da": "Har alle gæsterne fået? Tegn det, der mangler.",
+      "it": "Ogni orsetto ha la sua parte? Disegna quello che manca."
     },
     "2": {
       "en": "Are there enough cups? Tick the dot card with as many dots as apples. Which chain is longest?",
       "de": "Reichen die Becher? Kreuze die Punktekarte mit so vielen Punkten wie Äpfeln an. Welche Kette ist am längsten?",
-      "da": "Er der nok til alle? Sæt ring om tommel op eller tommel ned."
+      "da": "Er der nok til alle? Sæt ring om tommel op eller tommel ned.",
+      "it": "Ce n’è per tutti gli orsetti? Cerchia il pollice in su o in giù."
     },
     "3": {
       "en": "Tick the dot cards with as many dots as apples. How many rings are missing to reach the door?",
       "de": "Kreuze die Punktekarten mit so vielen Punkten wie Äpfeln an. Wie viele Ringe fehlen bis zur Tür?",
-      "da": "Hvor mange mangler der? Farv en ring for hver."
+      "da": "Hvor mange mangler der? Farv en ring for hver.",
+      "it": "Quanti orsetti sono senza? Colora un tondo per ognuno."
     }
   },
   "K-782": {
@@ -34839,7 +34893,8 @@
       "nl": "Kleur een rondje bij alles wat erin gaat.",
       "no": "Fargelegg én ring for hver ting som skal oppi.",
       "fi": "Renkaat näyttävät, montako tarvitaan. Väritä ne.",
-      "da": "Hvad skal vi bruge? Sæt ring."
+      "da": "Hvad skal vi bruge? Sæt ring.",
+      "it": "Che cosa ci serve in cucina? Che cosa facciamo prima? Cerchia."
     },
     "2": {
       "en": "Count the ingredients, tick the dot card and tick what is heavier.",
@@ -34849,7 +34904,8 @@
       "nl": "Volg het recept. Kleur een rondje bij alles wat erin gaat.",
       "no": "Følg oppskriften. Fargelegg én ring for hver ting som skal oppi.",
       "fi": "Etsi ohjeen kolme ainesta. Ympyröi ne.",
-      "da": "Hvad gør vi først? Klip ud, og læg billederne i rækkefølge."
+      "da": "Hvad gør vi først? Klip ud, og læg billederne i rækkefølge.",
+      "it": "Metti le tre carte della ricetta in ordine."
     },
     "3": {
       "en": "Count, tick what is heavier and how much we need for twice as much dough, and draw the dough.",
@@ -34859,7 +34915,8 @@
       "nl": "Knip de plaatjes uit. Plak het recept op volgorde.",
       "no": "Klipp ut bildene. Lim oppskriften i rekkefølge.",
       "fi": "Mitä tehdään ensin? Liimaa kuvat järjestykseen.",
-      "da": "Læg hele opskriften i rækkefølge. Lav så maden efter den."
+      "da": "Læg hele opskriften i rækkefølge. Lav så maden efter den.",
+      "it": "Metti le quattro carte in ordine. Poi conta e colora i tondi."
     }
   },
   "G1-966": {
@@ -35672,21 +35729,24 @@
       "de": "Zähle, wie viele Hände lang die Dinge sind. Dann schätze und miss selbst mit deiner Hand.",
       "nl": "Tel de handen of voeten. Meet daarna zelf.",
       "fi": "Laske kädet tai jalat. Ympyröi luku.",
-      "da": "Tæl hænderne eller fødderne. Sæt ring om tallet."
+      "da": "Tæl hænderne eller fødderne. Sæt ring om tallet.",
+      "it": "Conta le mani o i piedi. Cerchia il numero."
     },
     "2": {
       "en": "Count the hands, compare which is longer and measure with your own hand.",
       "de": "Zähle die Hände, vergleiche, was länger ist, und miss selbst mit deiner Hand.",
       "nl": "Grote of kleine handen en voeten: wie heeft er meer nodig? Zet een kring. Meet daarna zelf en schrijf het op.",
       "fi": "Arvioi, montako mahtuu. Mittaa sitten itse.",
-      "da": "Gæt, hvor mange der er plads til. Mål så to ting selv."
+      "da": "Gæt, hvor mange der er plads til. Mål så to ting selv.",
+      "it": "Quanti ce ne stanno fino in fondo? Indovina e cerchia. Poi misura tu."
     },
     "3": {
       "en": "Count hands and feet, compare which is longer and measure with your hand and foot.",
       "de": "Zähle Hände und Füße, vergleiche, was länger ist, und miss selbst mit Hand und Fuß.",
       "nl": "Meet je eigen lijf en schrijf het op. Klopt het wat Beer zegt? Kleur de goede duim.",
       "fi": "Arvioi ensin, mittaa sitten omilla käsillä tai jaloilla.",
-      "da": "Mål selv, og sammenlign små og store fødder."
+      "da": "Mål selv, og sammenlign små og store fødder.",
+      "it": "Prima pensa, poi misura. Chi ha i piedi più piccoli?"
     }
   },
   "K-181": {
@@ -35694,36 +35754,42 @@
       "en": "Look at Mia's tally marks. Which number came up most often? Then roll yourself and make tally marks.",
       "de": "Sieh dir Mias Striche an. Welche Zahl kam am häufigsten? Dann würfle selbst und mach Striche.",
       "fi": "Laske viivat. Kuuntele kysymys ja ympyröi.",
-      "da": "Tæl stregerne, og hør efter: Hvilket tal kom flest eller færrest gange?"
+      "da": "Tæl stregerne, og hør efter: Hvilket tal kom flest eller færrest gange?",
+      "it": "Guarda le stanghette. Ascolta la domanda e cerchia il dado."
     },
     "2": {
       "en": "Compare Mia's and Ben's tally marks. Then roll 20 times yourself and make tally marks.",
       "de": "Vergleiche die Striche von Mia und Ben. Dann würfle selbst 20-mal und mach Striche.",
       "fi": "Vedä joka heitosta yksi viiva. Kuuntele sitten ja ympyröi.",
-      "da": "Sæt en streg for hvert slag. Hør så, hvilket tal du skal finde."
+      "da": "Sæt en streg for hvert slag. Hør så, hvilket tal du skal finde.",
+      "it": "Fai una stanghetta per ogni tiro. Poi rispondi."
     },
     "3": {
       "en": "Compare Mia's and Ben's tally marks. Then roll two rounds and compare them.",
       "de": "Vergleiche die Striche von Mia und Ben. Dann würfle zwei Runden und vergleiche sie.",
       "fi": "Kuuntele ja vastaa. Heitä sitten noppaa 20 kertaa ja vedä viivat.",
-      "da": "Slå 20 gange, og sæt selv stregerne."
+      "da": "Slå 20 gange, og sæt selv stregerne.",
+      "it": "Tira il dado venti volte e segna ogni tiro con una stanghetta."
     }
   },
   "K-182": {
     "1": {
       "en": "Find the patterns in the pictures. Copy three patterns and continue them.",
       "de": "Finde die Muster in den Bildern. Male drei Muster ab und male sie weiter.",
-      "da": "Hvad passer til mønstret? Lyt, og sæt ring."
+      "da": "Hvad passer til mønstret? Lyt, og sæt ring.",
+      "it": "Quali figure hanno un ritmo? Cerchiale."
     },
     "2": {
       "en": "Find all the patterns. Copy three longer patterns and continue them.",
       "de": "Finde alle Muster. Male drei längere Muster ab und male sie weiter.",
-      "da": "Se på mønstret, og sig det højt. Hvad passer til det? Sæt ring."
+      "da": "Se på mønstret, og sig det højt. Hvad passer til det? Sæt ring.",
+      "it": "Di’ i colori e continua il bordo."
     },
     "3": {
       "en": "Find all the patterns, continue one and draw a pattern you found yourself.",
       "de": "Finde alle Muster, male eines weiter und male ein Muster, das du selbst gefunden hast.",
-      "da": "Lav dit eget mønster. Hvad skal komme igen og igen?"
+      "da": "Lav dit eget mønster. Hvad skal komme igen og igen?",
+      "it": "Quale perla è al posto sbagliato? Cerchiala. Poi colora la tua collana."
     }
   },
   "G1-986": {
@@ -35743,15 +35809,18 @@
   "G1-987": {
     "1": {
       "en": "Look at the counters briefly. Tick the card that shows how you saw them.",
-      "de": "Sieh die Plättchen kurz an. Kreuze die Karte an, die zeigt, wie du sie gesehen hast."
+      "de": "Sieh die Plättchen kurz an. Kreuze die Karte an, die zeigt, wie du sie gesehen hast.",
+      "it": "Quanti gettoni hai visto? Scrivi il numero e cerchia come lo hai visto."
     },
     "2": {
       "en": "Look briefly, tick how you saw them and write it down yourself.",
-      "de": "Sieh kurz hin, kreuze an, wie du gesehen hast, und schreibe es selbst auf."
+      "de": "Sieh kurz hin, kreuze an, wie du gesehen hast, und schreibe es selbst auf.",
+      "it": "Scrivi il numero e cerchia il tuo modo di vedere."
     },
     "3": {
       "en": "Look briefly, explain how you saw them and draw counters that can be seen at a glance.",
-      "de": "Sieh kurz hin, erkläre deinen Blick und male Plättchen, die man auf einen Blick sieht."
+      "de": "Sieh kurz hin, erkläre deinen Blick und male Plättchen, die man auf einen Blick sieht.",
+      "it": "Scrivi come hai visto il numero. Poi disegna i gettoni."
     }
   },
   "G1-988": {
@@ -35759,19 +35828,22 @@
       "en": "Find the correctly written digit and write digits as big as the box.",
       "de": "Finde die richtig geschriebene Ziffer und schreibe Ziffern so groß wie das Kästchen.",
       "fi": "Mikä numero on oikein? Ympyröi. Kirjoita sitten numerot ruutuihin.",
-      "da": "Hvilket tal er skrevet rigtigt? Skriv så ét tal i hvert felt."
+      "da": "Hvilket tal er skrevet rigtigt? Skriv så ét tal i hvert felt.",
+      "it": "Cerchia la cifra scritta bene. Poi scrivi le cifre nei quadretti."
     },
     "2": {
       "en": "Find the correctly written digit, copy sums into boxes and count tally marks.",
       "de": "Finde die richtig geschriebene Ziffer, schreibe Rechnungen in Kästchen ab und zähle Striche.",
       "fi": "Täydennä numerot, kopioi laskut ja laske kuvat.",
-      "da": "Fyld talrækkerne ud, og skriv regnestykkerne af."
+      "da": "Fyld talrækkerne ud, og skriv regnestykkerne af.",
+      "it": "Completa le file, copia le operazioni e conta. Una cifra in ogni quadretto."
     },
     "3": {
       "en": "Find correctly written digits, copy sums to 20 into boxes and enter numbers in the table.",
       "de": "Finde richtig geschriebene Ziffern, schreibe Rechnungen bis 20 in Kästchen ab und trage Zahlen in die Tabelle ein.",
       "fi": "Etsi vihkosta, mikä meni pieleen, ja kirjoita oikein.",
-      "da": "Find fejlen, og skriv regnestykket rigtigt."
+      "da": "Find fejlen, og skriv regnestykket rigtigt.",
+      "it": "Trova il quadretto con l’errore. Poi scrivi bene le cifre."
     }
   },
   "G1-989": {
@@ -35779,19 +35851,22 @@
       "en": "Look at the shelf and the pictures. Tick, circle the position word and draw as told.",
       "de": "Sieh dir das Regal und die Bilder an. Kreuze an, kreise das Lagewort ein und male nach Anweisung.",
       "fi": "Katso kuvaa. Ympyröi sana, joka kertoo oikean paikan.",
-      "da": "Hvor er tingen? Sæt ring om det rigtige."
+      "da": "Hvor er tingen? Sæt ring om det rigtige.",
+      "it": "Dove si trova la cosa? Cerchia le parole giuste."
     },
     "2": {
       "en": "Find things on the shelf, circle where something is (also in front of and behind) and draw as told.",
       "de": "Finde Dinge im Regal, kreise ein, wo etwas ist (auch vor und hinter), und male nach Anweisung.",
       "fi": "Katso hyllyä. Ympyröi oikeat sanat ja kirjoita tavaran nimi.",
-      "da": "Se på hylderne, og find det, der passer."
+      "da": "Se på hylderne, og find det, der passer.",
+      "it": "Guarda lo scaffale. Cerchia le parole giuste."
     },
     "3": {
       "en": "Find things with position words, also in front of and behind, and colour by left and right.",
       "de": "Finde Dinge mit Lagewörtern, auch vor und hinter, und male nach links und rechts an.",
       "fi": "Lue vihjeet ja päättele, missä tavarat ovat.",
-      "da": "Læs ledetrådene, og find tingenes pladser."
+      "da": "Læs ledetrådene, og find tingenes pladser.",
+      "it": "Leggi gli indizi e metti ogni cosa al suo posto. Poi disegna."
     }
   },
   "G2-938": {
@@ -37575,19 +37650,22 @@
       "en": "Which picture shows two equal parts? Circle it.",
       "sv": "Vilken bild är delad i två lika stora delar? Ringa in den.",
       "fi": "Missä palat ovat yhtä suuret? Ympyröi se kuva.",
-      "da": "Hvor er de to stykker lige store? Sæt ring om billedet."
+      "da": "Hvor er de to stykker lige store? Sæt ring om billedet.",
+      "it": "Quale figura è divisa in due parti uguali? Cerchiala."
     },
     "2": {
       "en": "Which shapes are cut in two equal parts? Circle them and colour one half.",
       "sv": "Vilka figurer är delade på mitten? Ringa in dem och färglägg ena halvan.",
       "fi": "Ympyröi puoliksi jaetut muodot. Väritä niistä toinen puolikas.",
-      "da": "Hvilke former er delt i to halve? Farv den ene halvdel."
+      "da": "Hvilke former er delt i to halve? Farv den ene halvdel.",
+      "it": "Cerchia le forme divise in due parti uguali. Colora una metà."
     },
     "3": {
       "en": "Share fairly between two. How many does each get? Write the number.",
       "sv": "Dela lika mellan två. Hur många får var och en? Skriv talet.",
       "fi": "Jaa kahdelle yhtä monta. Piirrä viivat ja kirjoita luku.",
-      "da": "To børn deler lige. Hvor mange får hvert barn?"
+      "da": "To børn deler lige. Hvor mange får hvert barn?",
+      "it": "Due bambini dividono in parti uguali. Quanti a ciascuno? Scrivi il numero."
     }
   },
   "K-088": {
@@ -37598,7 +37676,8 @@
       "nl": "Tel en beweeg mee. Kleur de rondjes.",
       "no": "Tell, og gjør som på bildet. Fargelegg én ring for hver gang.",
       "fi": "Katso noppaa. Tee liike ja väritä yhtä monta ruutua.",
-      "da": "Gør det lige så mange gange, som terningen viser."
+      "da": "Gør det lige så mange gange, som terningen viser.",
+      "it": "Conta i puntini del dado. Fai la mossa. Colora altrettante caselle."
     },
     "2": {
       "en": "Roll the die and go outside. Do the move that many times. Colour and write the number.",
@@ -37607,7 +37686,8 @@
       "nl": "Tel hardop, beweeg en kleur de rondjes.",
       "no": "Tell prikkene og beveg deg. Fargelegg én ring for hver gang.",
       "fi": "Heitä noppaa. Tee liike ja kirjoita, montako kertaa.",
-      "da": "Slå med terningen. Gør det lige så mange gange, og skriv tallet."
+      "da": "Slå med terningen. Gør det lige så mange gange, og skriv tallet.",
+      "it": "Tira il dado. Fai la mossa. Colora le caselle e scrivi il numero."
     },
     "3": {
       "en": "Roll two dice. Write the number and do the move. Circle the one you did most often.",
@@ -37616,7 +37696,8 @@
       "nl": "Bedenk het nu zelf: teken en beweeg.",
       "no": "Kast terningen. Tegn prikkene, beveg deg, og fargelegg like mange ringer.",
       "fi": "Laske kaksi noppaa yhteen. Tee liike ja kirjoita luku.",
-      "da": "Tæl prikkerne på begge terninger. Gør det så mange gange i alt."
+      "da": "Tæl prikkerne på begge terninger. Gør det så mange gange i alt.",
+      "it": "Conta i puntini dei due dadi. Fai la mossa e scrivi quante volte."
     }
   },
   "G2-001": {
@@ -38122,19 +38203,22 @@
       "en": "Choose one picture in every row. Draw your game and play it.",
       "sv": "Välj en bild i varje rad. Rita er lek och lek den ute.",
       "fi": "Valitkaa joka riviltä yksi kuva ja värittäkää ympyrä. Piirrä leikki.",
-      "da": "Hvad vil du lege med? Farv ringe."
+      "da": "Hvad vil du lege med? Farv ringe.",
+      "it": "Con che cosa vuoi giocare? Colora il tondo."
     },
     "2": {
       "en": "Choose one picture in every row. Draw your game and agree on a rule.",
       "sv": "Välj en bild i varje rad. Rita er lek och hitta på en regel.",
       "fi": "Valitkaa joka riviltä yksi kuva ja värittäkää ympyrä. Piirrä leikki ja sen sääntö.",
-      "da": "Vælg to ting, og find på en leg. Tegn den."
+      "da": "Vælg to ting, og find på en leg. Tegn den.",
+      "it": "Scegli due cose. Che gioco si può fare? Disegnalo."
     },
     "3": {
       "en": "Choose one picture in every row. Draw how the game starts and how it ends.",
       "sv": "Välj en bild i varje rad. Rita hur leken börjar och hur den slutar.",
       "fi": "Valitkaa ja värittäkää ympyrät. Piirrä, miten leikki alkaa ja miten se loppuu.",
-      "da": "Hvad gør vi først, så og til sidst? Læg billederne, og tegn legens slutning."
+      "da": "Hvad gør vi først, så og til sidst? Læg billederne, og tegn legens slutning.",
+      "it": "Metti le carte in fila e spiega il tuo gioco. Poi disegna la fine."
     }
   },
   "K-101": {
@@ -40492,7 +40576,8 @@
       "nl": "Kies drie kaartjes. Plak jouw parcours.",
       "no": "Velg tre kort. Lim løypa di.",
       "fi": "Valitse radalle kolme tehtävää. Väritä niiden renkaat.",
-      "da": "Hvor skal vi hen på banen nu? Lyt, og sæt ring."
+      "da": "Hvor skal vi hen på banen nu? Lyt, og sæt ring.",
+      "it": "Ascolta. Quale figura è giusta? Cerchiala."
     },
     "2": {
       "en": "Choose four cards. Cut and glue your course.",
@@ -40501,7 +40586,8 @@
       "nl": "Kies vier kaartjes. Plak jouw parcours en doe het daarna echt.",
       "no": "Velg fire kort. Lim løypa di, og prøv den etterpå.",
       "fi": "Valitse kolme kuvaa. Liimaa oma ratasi.",
-      "da": "Hvordan skal banen være? Klip ud, og læg billederne, som I vil have dem."
+      "da": "Hvordan skal banen være? Klip ud, og læg billederne, som I vil have dem.",
+      "it": "Metti le carte in fila: com’è il tuo percorso?"
     },
     "3": {
       "en": "Choose five cards. Cut and glue your course.",
@@ -40510,7 +40596,8 @@
       "nl": "Kies vijf kaartjes. Je mag er zelf een bedenken.",
       "no": "Velg fem kort. Du kan finne på et hinder selv.",
       "fi": "Valitse neljä kuvaa ja keksi viimeinen tehtävä itse.",
-      "da": "Følg banen med en farve. Tegn så din egen bane."
+      "da": "Følg banen med en farve. Tegn så din egen bane.",
+      "it": "Segui la strada con un colore. Poi disegna un percorso tuo."
     }
   },
   "K-153": {
@@ -40521,7 +40608,8 @@
       "nl": "Bouw het na. Kleur na elke stap het rondje.",
       "no": "Bygg likt med tre klosser.",
       "fi": "Rakenna samanlainen. Ympyröi sitten kuva, joka on sama.",
-      "da": "Byg det, du ser. Hvilket lille billede er magen til?"
+      "da": "Byg det, du ser. Hvilket lille billede er magen til?",
+      "it": "Costruisci come nella figura grande. Poi cerchia la figura uguale."
     },
     "2": {
       "en": "Look at the picture. Build the same.",
@@ -40530,7 +40618,8 @@
       "nl": "Bouw het na, stap voor stap. Omcirkel het plaatje met de fout.",
       "no": "Se på bildet. Bygg likt med klossene dine.",
       "fi": "Rakenna samanlainen. Montako palikkaa tarvitset? Ympyröi luku.",
-      "da": "Hvor mange klodser skal du bruge? Tæl, og byg."
+      "da": "Hvor mange klodser skal du bruge? Tæl, og byg.",
+      "it": "Conta i blocchi. Quanti ti servono? Cerchia il numero e costruisci."
     },
     "3": {
       "en": "Look closely at the bridge. Build the same.",
@@ -40539,7 +40628,8 @@
       "nl": "Welke stap komt hierna? Omcirkel hem. Bouw het daarna na.",
       "no": "Se nøye på bildet. Bygg likt, og fortell hvordan du gjør det.",
       "fi": "Mikä palikka puuttuu? Ympyröi se ja rakenna.",
-      "da": "Hvilken klods mangler? Sæt ring om den, og byg det hele."
+      "da": "Hvilken klods mangler? Sæt ring om den, og byg det hele.",
+      "it": "Quale blocco manca? Cerchialo e costruisci tutto."
     }
   },
   "K-154": {
@@ -40550,7 +40640,8 @@
       "nl": "Leg de spullen op de plaatjes. Ga verder.",
       "no": "Legg tingene på bildene. Fortsett.",
       "fi": "Aseta tavarat kuvien päälle ja jatka jonoa.",
-      "da": "Læg mønsteret videre i de tomme felter."
+      "da": "Læg mønsteret videre i de tomme felter.",
+      "it": "Di’ i nomi in fila. Che cosa viene dopo? Continua la fila."
     },
     "2": {
       "en": "Continue the pattern in the empty boxes.",
@@ -40559,7 +40650,8 @@
       "nl": "Leg de spullen op de plaatjes. Wat komt daarna? Ga verder.",
       "no": "Legg tingene på bildene. Hva kommer så? Fortsett.",
       "fi": "Etsi, mistä jono alkaa alusta. Jatka jonoa.",
-      "da": "Find det sted, hvor mønsteret begynder forfra. Læg det videre."
+      "da": "Find det sted, hvor mønsteret begynder forfra. Læg det videre.",
+      "it": "Trova il punto in cui la fila ricomincia. Poi continua."
     },
     "3": {
       "en": "Three kinds make the pattern. Continue in the empty boxes.",
@@ -40568,7 +40660,8 @@
       "nl": "Drie dingen komen steeds terug. Ga verder met de rij.",
       "no": "Tre ting kommer igjen og igjen. Fortsett rekka.",
       "fi": "Kolme tavaraa toistuu. Jatka jonoa ja tee oma.",
-      "da": "Læg lange mønstre videre, og lav et, som en ven kan lægge videre."
+      "da": "Læg lange mønstre videre, og lav et, som en ven kan lægge videre.",
+      "it": "Trova il pezzo che ritorna. Continua e inventa un ritmo tuo."
     }
   },
   "K-155": {
@@ -40634,7 +40727,8 @@
       "nl": "Vraag twee kinderen: hoe heet jij? Wat doe je graag? Teken en kleur.",
       "no": "Vi teller hverandre. Fargelegg én figur for hver av oss.",
       "fi": "Laske lapset ja ympyröi luku. Väritä sitten oma ryhmä.",
-      "da": "Hvor mange børn er der? Sæt ring om tallet."
+      "da": "Hvor mange børn er der? Sæt ring om tallet.",
+      "it": "Quanti bambini ci sono? Conta e cerchia. Poi colora i tuoi amici."
     },
     "2": {
       "en": "Count the children. Colour one figure for each child.",
@@ -40643,7 +40737,8 @@
       "nl": "Vraag vier kinderen: hoe heet jij? Wat doe je graag? Teken en kleur.",
       "no": "Hvor mange barn er her? Fargelegg like mange figurer.",
       "fi": "Montako on poissa? Ympyröi luku. Väritä sitten oma ryhmä.",
-      "da": "En tom pude betyder, at et barn mangler. Hvor mange mangler?"
+      "da": "En tom pude betyder, at et barn mangler. Hvor mange mangler?",
+      "it": "Quanti bambini mancano? Cerchia. Quanti siamo noi oggi? Colora."
     },
     "3": {
       "en": "Count everyone who is here. Colour as many figures.",
@@ -40652,7 +40747,8 @@
       "nl": "Vraag vier kinderen. Teken hun gezicht. Kleur het hart als zij hetzelfde kiezen.",
       "no": "Tell barna i ringen. Fargelegg én figur for hvert barn.",
       "fi": "Montako on paikalla ja montako poissa? Kirjoita luvut.",
-      "da": "Hvor mange er her, og hvor mange mangler? Skriv begge tal."
+      "da": "Hvor mange er her, og hvor mange mangler? Skriv begge tal.",
+      "it": "Quanti presenti? Quanti assenti? Scrivi i numeri. Poi fate il vostro appello."
     }
   },
   "K-158": {
@@ -41087,19 +41183,22 @@
       "en": "Move forward. Where does the goose land?",
       "fr": "Compte les points du dé, avance et colorie la case d’arrivée.",
       "fi": "Siirry eteenpäin nopan mukaan. Ympyröi oikea ruutu.",
-      "da": "Ryk frem. Hvilket felt kommer brikken til?"
+      "da": "Ryk frem. Hvilket felt kommer brikken til?",
+      "it": "Guarda il dado e vai avanti. Dove arrivi? Cerchia la casella."
     },
     "2": {
       "en": "The goose moves forward or back. Where does it land?",
       "fr": "Compte les points du dé. Avance ou recule, puis colorie la case d’arrivée.",
       "fi": "Siirry eteenpäin tai taaksepäin. Ympyröi oikea ruutu.",
-      "da": "Ryk frem eller tilbage. Hvor ender brikken?"
+      "da": "Ryk frem eller tilbage. Hvor ender brikken?",
+      "it": "Avanti o indietro? Muovi la pedina e cerchia la casella."
     },
     "3": {
       "en": "Find where the goose started, then how many squares it moved.",
       "fr": "Trouve le départ de l’oie, puis le nombre de cases.",
       "fi": "Mikä nopan luku heitettiin? Ympyröi. Pelatkaa sitten.",
-      "da": "Hvad viste terningen? Spil så spillet til 20."
+      "da": "Hvad viste terningen? Spil så spillet til 20.",
+      "it": "Che numero è uscito con il dado? Cerchialo. Poi gioca."
     }
   },
   "K-161": {
@@ -41107,19 +41206,22 @@
       "en": "Compare before and after. How many more?",
       "fr": "Compare avant et après. Entoure le nombre d’objets ajoutés.",
       "fi": "Katso ennen ja jälkeen. Montako tuli lisää? Ympyröi luku.",
-      "da": "Se på før og efter. Hvor mange kom der til?"
+      "da": "Se på før og efter. Hvor mange kom der til?",
+      "it": "Guarda prima e dopo. Quanti ne sono arrivati? Cerchia il numero."
     },
     "2": {
       "en": "How many objects were added or taken away?",
       "fr": "Compare avant et après. Entoure le nombre d’objets ajoutés ou enlevés.",
       "fi": "Tuliko lisää vai otettiinko pois? Ympyröi, montako.",
-      "da": "Hvor mange kom der til, eller hvor mange er væk?"
+      "da": "Hvor mange kom der til, eller hvor mange er væk?",
+      "it": "Guarda prima e dopo. Ne sono arrivati o ne hanno tolti? Quanti? Cerchia il numero."
     },
     "3": {
       "en": "Count before, count after: write the difference.",
       "fr": "Compte avant, compte après : écris la différence.",
       "fi": "Minkä tavaran määrä muuttui? Ympyröi se ja kirjoita, montako.",
-      "da": "Hvad er der blevet flere eller færre af? Skriv også, hvor mange."
+      "da": "Hvad er der blevet flere eller færre af? Skriv også, hvor mange.",
+      "it": "Che cosa è cambiato? Cerchialo e scrivi quanti."
     }
   },
   "K-162": {
@@ -41221,71 +41323,86 @@
   "G1-904": {
     "1": {
       "en": "Circle the right pile, then colour the right number.",
-      "fr": "Entoure le bon tas, puis colorie le bon nombre."
+      "fr": "Entoure le bon tas, puis colorie le bon nombre.",
+      "it": "Conta le decine e le altre matite. Quale mucchio è giusto?"
     },
     "2": {
       "en": "Say how many packs and how many counters.",
-      "fr": "Dis combien de paquets et combien de jetons."
+      "fr": "Dis combien de paquets et combien de jetons.",
+      "it": "Conta le decine (pacchetti da 10) e le unità. Scrivi il numero."
     },
     "3": {
       "en": "There are not enough packs: find another way.",
-      "fr": "Complète la collection, puis trouve une autre façon."
+      "fr": "Complète la collection, puis trouve une autre façon.",
+      "it": "Quanti ne mancano? Poi trova un altro modo per fare il numero."
     }
   },
   "G1-905": {
     "1": {
       "en": "Write the rank and how many come before.",
-      "fr": "Écris le rang et combien sont devant."
+      "fr": "Écris le rang et combien sont devant.",
+      "it": "Guarda la fila. Scrivi il posto e quanti sono davanti."
     },
     "2": {
       "en": "Find the rank or the number of pupils in front.",
-      "fr": "Trouve le rang ou le nombre d’élèves devant."
+      "fr": "Trouve le rang ou le nombre d’élèves devant.",
+      "it": "Leggi e scrivi il numero. Puoi disegnare la fila."
     },
     "3": {
       "en": "Find a sign further on in the pattern.",
-      "fr": "Trouve un signe plus loin dans la suite."
+      "fr": "Trouve un signe plus loin dans la suite.",
+      "it": "Trova il colore della perla. Poi colora una collana tua."
     }
   },
   "G1-906": {
     "1": {
       "en": "Follow the two jumps, then calculate.",
-      "fr": "Suis les deux sauts, puis calcule."
+      "fr": "Suis les deux sauts, puis calcule.",
+      "it": "Aggiungi 9: salta avanti di 10 e torna indietro di 1."
     },
     "2": {
       "en": "Add 9 in your head.",
-      "fr": "Ajoute 9 de tête."
+      "fr": "Ajoute 9 de tête.",
+      "it": "Aggiungi 9 a mente: più 10, meno 1."
     },
     "3": {
       "en": "Find the hidden number and the right path.",
-      "fr": "Trouve le nombre caché et le bon chemin."
+      "fr": "Trouve le nombre caché et le bon chemin.",
+      "it": "Trova il numero che manca. Poi scopri come si aggiunge 11."
     }
   },
   "G1-907": {
     "1": {
       "en": "Break up a ten, then calculate.",
-      "fr": "Casse une dizaine, puis calcule."
+      "fr": "Casse une dizaine, puis calcule.",
+      "it": "Usa gli amici del 10 e togli da una decina intera."
     },
     "2": {
       "en": "Calculate in your head: 60 − 4, 80 − 7.",
-      "fr": "Calcule de tête : 60 − 4, 80 − 7."
+      "fr": "Calcule de tête : 60 − 4, 80 − 7.",
+      "it": "Apri una decina e togli: calcola a mente."
     },
     "3": {
       "en": "Find the missing number.",
-      "fr": "Trouve le nombre qui manque."
+      "fr": "Trouve le nombre qui manque.",
+      "it": "Trova il numero che manca. Poi risolvi il problema."
     }
   },
   "G1-908": {
     "1": {
       "en": "Make the first calculation, then the second.",
-      "fr": "Fais le premier calcul, puis le deuxième."
+      "fr": "Fais le premier calcul, puis le deuxième.",
+      "it": "Leggi il problema e completa le due operazioni."
     },
     "2": {
       "en": "Make two calculations, then answer.",
-      "fr": "Fais deux calculs, puis réponds."
+      "fr": "Fais deux calculs, puis réponds.",
+      "it": "Leggi il problema. Scrivi dati, operazioni e risposta."
     },
     "3": {
       "en": "Find the first calculation, then solve the problem.",
-      "fr": "Trouve le premier calcul, puis résous le problème."
+      "fr": "Trouve le premier calcul, puis résous le problème.",
+      "it": "Con quale operazione puoi cominciare? Cerchia, poi risolvi."
     }
   },
   "G1-909": {
@@ -41368,33 +41485,39 @@
       "en": "Count the coins and notes.",
       "fr": "Compte les pièces et les billets.",
       "fi": "Numeroi rahat niiden arvon mukaan. Laske sitten kukkarot.",
-      "da": "Find de penge, der giver det samme beløb."
+      "da": "Find de penge, der giver det samme beløb.",
+      "it": "Moneta o banconota? Poi conta gli euro."
     },
     "2": {
       "en": "Draw what you need to pay.",
       "fr": "Dessine ce qu’il faut pour payer.",
       "fi": "Näytä sama summa kahdella tavalla ja vertaa kukkaroita.",
-      "da": "Vis det samme beløb på to måder."
+      "da": "Vis det samme beløb på to måder.",
+      "it": "Disegna i soldi per pagare con meno pezzi possibile."
     },
     "3": {
       "en": "Give the change.",
       "fr": "Rends la monnaie.",
       "fi": "Vaihda setelit. Käytä mahdollisimman vähän kolikoita ja seteleitä.",
-      "da": "Byt penge, og betal med så få mønter som muligt."
+      "da": "Byt penge, og betal med så få mønter som muligt.",
+      "it": "Conta in avanti dal prezzo e scrivi il resto."
     }
   },
   "G1-913": {
     "1": {
       "en": "Read the time and find the time of day.",
-      "fr": "Lis l’heure et trouve le moment de la journée."
+      "fr": "Lis l’heure et trouve le moment de la journée.",
+      "it": "Unisci ogni momento della giornata al suo orologio."
     },
     "2": {
       "en": "Choose the time that fits each activity.",
-      "fr": "Choisis l’heure qui va avec chaque action."
+      "fr": "Choisis l’heure qui va avec chaque action.",
+      "it": "Leggi che cosa succede. Cerchia l’orologio giusto."
     },
     "3": {
       "en": "Order the moments of the day and write the time.",
-      "fr": "Range les moments de la journée et écris l’heure."
+      "fr": "Range les moments de la journée et écris l’heure.",
+      "it": "Metti in ordine la giornata e scrivi l’ora."
     }
   },
   "G1-914": {
@@ -41402,19 +41525,22 @@
       "en": "Circle the name of each solid.",
       "fr": "Entoure le nom de chaque solide.",
       "fi": "Mikä kappale esine on? Ympyröi nimi. Laske sitten kappaleet.",
-      "da": "Hvilken figur ligner tingen? Sæt ring om navnet."
+      "da": "Hvilken figur ligner tingen? Sæt ring om navnet.",
+      "it": "Cerchia il nome del solido. Poi trova il solido."
     },
     "2": {
       "en": "Count the faces and name their shape.",
       "fr": "Compte les faces et dis leur forme.",
       "fi": "Vieriikö kappale? Voiko sen päälle rakentaa? Kokeile.",
-      "da": "Kan den trille, og kan man bygge på den? Prøv det."
+      "da": "Kan den trille, og kan man bygge på den? Prøv det.",
+      "it": "Trova il solido, conta le facce e prova che cosa rotola."
     },
     "3": {
       "en": "Guess the solid, then sort.",
       "fr": "Devine le solide, puis trie.",
       "fi": "Laske tahkot ja kärjet. Ratkaise sitten arvoitukset.",
-      "da": "Tæl på figurerne, og løs gåderne."
+      "da": "Tæl på figurerne, og løs gåderne.",
+      "it": "Risolvi gli indovinelli. Poi cerchia SÌ o NO."
     }
   },
   "G1-915": {
@@ -41436,19 +41562,22 @@
       "en": "Find the building that matches the model.",
       "fr": "Trouve la construction pareille au modèle.",
       "fi": "Rakenna sama kuutioista. Kirjoita, montako tarvitset.",
-      "da": "Byg magen til. Hvor mange terninger skal du bruge?"
+      "da": "Byg magen til. Hvor mange terninger skal du bruge?",
+      "it": "Costruisci il modello. Cerchia la figura uguale."
     },
     "2": {
       "en": "Build, then count the cubes.",
       "fr": "Construis, puis compte les cubes.",
       "fi": "Rakenna pohjapiirroksen mukaan. Kirjoita kuutioiden määrä.",
-      "da": "Byg efter en plan, der er set ovenfra."
+      "da": "Byg efter en plan, der er set ovenfra.",
+      "it": "Conta i cubetti, anche quelli coperti. Scrivi il numero."
     },
     "3": {
       "en": "Look at the tower and name the solids.",
       "fr": "Regarde la tour et nomme les solides.",
       "fi": "Tee pohjapiirros mallista. Suunnittele sitten oma.",
-      "da": "Skriv selv planen, og byg videre, til det ligner kassen."
+      "da": "Skriv selv planen, og byg videre, til det ligner kassen.",
+      "it": "Scrivi i pezzi delle torri. Poi costruisci e disegna la tua."
     }
   },
   "G1-917": {
@@ -41468,29 +41597,35 @@
   "G1-918": {
     "1": {
       "en": "Copy the shapes on the grid.",
-      "fr": "Reproduis les figures sur le quadrillage."
+      "fr": "Reproduis les figures sur le quadrillage.",
+      "it": "Copia le figure con il righello. Conta i quadretti."
     },
     "2": {
       "en": "Complete a square, a rectangle, a triangle.",
-      "fr": "Complète un carré, un rectangle, un triangle."
+      "fr": "Complète un carré, un rectangle, un triangle.",
+      "it": "Completa le figure con il righello. Poi conta i quadretti."
     },
     "3": {
       "en": "Copy a picture made of shapes.",
-      "fr": "Reproduis un assemblage de figures."
+      "fr": "Reproduis un assemblage de figures.",
+      "it": "Copia la casetta. Poi disegna un rettangolo lungo il doppio."
     }
   },
   "G1-919": {
     "1": {
       "en": "Read the plan: who sits where?",
-      "fr": "Lis le plan : qui est assis où ?"
+      "fr": "Lis le plan : qui est assis où ?",
+      "it": "Guarda la pianta dell’aula. Cerchia il nome giusto."
     },
     "2": {
       "en": "Place a pupil, then answer the questions.",
-      "fr": "Place un élève, puis réponds aux questions."
+      "fr": "Place un élève, puis réponds aux questions.",
+      "it": "Trova il posto dei bambini che mancano. Poi conta."
     },
     "3": {
       "en": "Read the plan, then draw a path.",
-      "fr": "Lis le plan, puis trace un chemin."
+      "fr": "Lis le plan, puis trace un chemin.",
+      "it": "Vero o falso? Controlla sulla pianta. Poi disegna la strada."
     }
   },
   "G1-920": {
@@ -41498,19 +41633,22 @@
       "en": "Follow the robot’s program.",
       "fr": "Suis le programme du robot.",
       "fi": "Seuraa ohjelmaa. Ympyröi ruutu, johon robotti päätyy.",
-      "da": "Følg beskederne. Hvor ender robotten?"
+      "da": "Følg beskederne. Hvor ender robotten?",
+      "it": "Segui il programma. Dove arriva il robot? Cerchia."
     },
     "2": {
       "en": "Find the right program and the landing square.",
       "fr": "Trouve le bon programme et la case d’arrivée.",
       "fi": "Yksi komento puuttuu. Ympyröi oikea komento.",
-      "da": "Der mangler én besked. Hvilken?"
+      "da": "Der mangler én besked. Hvilken?",
+      "it": "Cerchia il programma che segue la strada rossa."
     },
     "3": {
       "en": "Write the robot’s program.",
       "fr": "Écris le programme du robot.",
       "fi": "Kirjoita oma ohjelma ja korjaa väärä komento.",
-      "da": "Skriv selv beskeder, og find fejlen i en anden række."
+      "da": "Skriv selv beskeder, og find fejlen i en anden række.",
+      "it": "Scrivi il programma del robot. Poi inventane uno tu."
     }
   },
   "G2-151": {
@@ -42404,29 +42542,35 @@
   "G1-921": {
     "1": {
       "en": "Ten 1-euro coins: which note is that? Swap and count.",
-      "fr": "Dix pièces de 1 €, c’est quel billet ? Échange et compte."
+      "fr": "Dix pièces de 1 €, c’est quel billet ? Échange et compte.",
+      "it": "Quale banconota ha lo stesso valore? Cerchiala."
     },
     "2": {
       "en": "Compare the two purses.",
-      "fr": "Compare les deux porte-monnaie."
+      "fr": "Compare les deux porte-monnaie.",
+      "it": "Conta gli euro dei due portafogli. Quale vale di più?"
     },
     "3": {
       "en": "Make an amount in two ways, then pay.",
-      "fr": "Compose une somme de deux façons, puis paie."
+      "fr": "Compose une somme de deux façons, puis paie.",
+      "it": "Fai lo stesso prezzo in due modi. Disegna i soldi."
     }
   },
   "G1-922": {
     "1": {
       "en": "Count the groups, then write how many in all.",
-      "fr": "Compte les groupes, puis écris combien en tout."
+      "fr": "Compte les groupes, puis écris combien en tout.",
+      "it": "Quanti in ogni gruppo? Completa l’addizione."
     },
     "2": {
       "en": "Draw or add, then answer.",
-      "fr": "Dessine ou additionne, puis réponds."
+      "fr": "Dessine ou additionne, puis réponds.",
+      "it": "Disegna i gruppi uguali. Scrivi l’addizione e il risultato."
     },
     "3": {
       "en": "Find the right addition, then the number of groups.",
-      "fr": "Trouve la bonne addition, puis le nombre de groupes."
+      "fr": "Trouve la bonne addition, puis le nombre de groupes.",
+      "it": "Scegli l’addizione della storia. Poi trova quanti gruppi sono."
     }
   },
   "G1-923": {
@@ -42504,19 +42648,22 @@
       "en": "Where do you see zero? Circle. Trace the zeros.",
       "nl": "Waar zie je er nul? Omcirkel. Trek de nullen na.",
       "fi": "Etsi tyhjä lautanen ja ympyröi se. Kirjoita sitten nollat.",
-      "da": "Hvor er der ingen tilbage? Sæt ring om den tomme tallerken."
+      "da": "Hvor er der ingen tilbage? Sæt ring om den tomme tallerken.",
+      "it": "Quale piatto è vuoto? Cerchialo. Poi ripassa gli zeri."
     },
     "2": {
       "en": "How many are there? Circle the number.",
       "nl": "Hoeveel zijn het er? Omcirkel het getal.",
       "fi": "Montako lautasella on? Ympyröi luku.",
-      "da": "Hvor mange er der tilbage? Sæt ring om tallet."
+      "da": "Hvor mange er der tilbage? Sæt ring om tallet.",
+      "it": "Quanti ce ne sono nel piatto? Cerchia il numero."
     },
     "3": {
       "en": "How many are left? Circle. Then count down with the rocket.",
       "nl": "Hoeveel zijn er nog? Omcirkel. Tel dan af met de raket.",
       "fi": "Montako jää? Ympyröi luku. Laske sitten taaksepäin nollaan.",
-      "da": "Der er kryds over dem, der er spist. Hvor mange er der tilbage?"
+      "da": "Der er kryds over dem, der er spist. Hvor mange er der tilbage?",
+      "it": "Ascolta la storia. Quanti ne restano? Poi conta all’indietro fino a zero."
     }
   },
   "K-130": {
@@ -42600,19 +42747,22 @@
       "en": "Look at the balance. What is heavier, what is lighter? Circle.",
       "nl": "Kijk naar de balans. Wat is zwaarder, wat is lichter? Omcirkel.",
       "fi": "Katso vaakaa. Kuuntele kysymys ja ympyröi.",
-      "da": "Se på vægten, og hør efter: Hvad er tungest, eller hvad er lettest?"
+      "da": "Se på vægten, og hør efter: Hvad er tungest, eller hvad er lettest?",
+      "it": "Guarda la bilancia. Ascolta la domanda e cerchia la cosa giusta."
     },
     "2": {
       "en": "Think first. Which balance is right? Circle.",
       "nl": "Denk eerst na. Welke balans klopt? Omcirkel.",
       "fi": "Miten vaaka asettuu? Mieti ja ympyröi oikea vaaka.",
-      "da": "Hvordan står vægten? Sæt ring om den rigtige."
+      "da": "Hvordan står vægten? Sæt ring om den rigtige.",
+      "it": "Come sta la bilancia? Pensa e cerchia la bilancia giusta."
     },
     "3": {
       "en": "How many blocks is it? What is the heaviest or the lightest? Weigh things.",
       "nl": "Hoeveel blokjes is het? Wat is het zwaarst of het lichtst? Weeg zelf.",
       "fi": "Montako palikkaa esine painaa? Kirjoita. Kuuntele lopuksi ja ympyröi.",
-      "da": "Tæl klodserne, og skriv tallet. Hør så det sidste spørgsmål."
+      "da": "Tæl klodserne, og skriv tallet. Hør så det sidste spørgsmål.",
+      "it": "Conta i cubetti e scrivi il numero. Poi confronta le tre cose."
     }
   },
   "K-136": {
@@ -42634,19 +42784,22 @@
       "en": "Start at the red frame. How many more sleeps? Circle.",
       "nl": "Begin bij de rode rand. Hoeveel nachtjes nog? Omcirkel.",
       "fi": "Oranssi päivä on tänään. Kuuntele kysymys ja ympyröi.",
-      "da": "Hør efter: Hvilken dag er det i morgen, eller hvilken dag var det i går?"
+      "da": "Hør efter: Hvilken dag er det i morgen, eller hvilken dag var det i går?",
+      "it": "Guarda il giorno di oggi. Quale giorno viene dopo o prima? Cerchialo."
     },
     "2": {
       "en": "Find the picture on the calendar. Which date? How many sleeps?",
       "nl": "Zoek het plaatje op de kalender. Welke datum? Hoeveel nachtjes? Zet een kring om het goede getal.",
       "fi": "Montako yötä vielä? Laske hypyt ja ympyröi luku.",
-      "da": "Hop fra dag til dag. Hvor mange gange skal vi sove?"
+      "da": "Hop fra dag til dag. Hvor mange gange skal vi sove?",
+      "it": "Conta i salti da oggi al giorno della festa. Cerchia il numero."
     },
     "3": {
       "en": "Count on in the next row. How many sleeps, which day?",
       "nl": "Tel door op de volgende rij. Hoeveel nachtjes, welke dag? Zet een kring om het goede antwoord.",
       "fi": "Etsi päivä kalenterista. Kirjoita tai ympyröi vastaus.",
-      "da": "Find dagene i en hel måned, og tæl."
+      "da": "Find dagene i en hel måned, og tæl.",
+      "it": "Cerca i giorni nel mese. Conta le notti e cerchia la risposta."
     }
   },
   "K-138": {
@@ -42655,21 +42808,24 @@
       "nl": "Wat duurt lang, wat duurt kort? Omcirkel.",
       "fr": "Fini avant le sablier, ou après ? Fais-le et colorie le rond.",
       "fi": "Katso kahta kuvaa. Kuuntele kysymys ja ympyröi.",
-      "da": "Sammenlign to ting, og hør efter: Hvad tager længst eller kortest tid?"
+      "da": "Sammenlign to ting, og hør efter: Hvad tager længst eller kortest tid?",
+      "it": "Che cosa dura di più? Ascolta bene la domanda e cerchia."
     },
     "2": {
       "en": "Count the claps. For whom does it take longer or shorter?",
       "nl": "Tel de klappen. Luister naar de vraag en zet een kring. Klap daarna zelf en kleur de rondjes.",
       "fr": "Pense d’abord, fais-le ensuite avec le sablier. Colorie les ronds.",
       "fi": "Katso kolmea kuvaa. Kuuntele kysymys ja ympyröi.",
-      "da": "Sammenlign tre ting, og hør efter: Hvad tager længst eller kortest tid?"
+      "da": "Sammenlign tre ting, og hør efter: Hvad tager længst eller kortest tid?",
+      "it": "Guarda le tre figure. Che cosa dura di più o di meno? Cerchia."
     },
     "3": {
       "en": "Look at the sand. Then try the one-minute test yourself.",
       "nl": "Kijk naar het zand. Doe daarna zelf de minuutproef.",
       "fr": "Qu’est-ce qui dure le plus longtemps ? Entoure. Puis range du plus court au plus long.",
       "fi": "Montako taputusta se kestää? Arvioi ja mittaa. Kuuntele lopuksi ja ympyröi.",
-      "da": "Gæt først. Klap så, og tæl. Hør til sidst spørgsmålet nederst."
+      "da": "Gæt først. Klap så, og tæl. Hør til sidst spørgsmålet nederst.",
+      "it": "Quanti battiti di mani ci vogliono? Prima pensa, poi prova."
     }
   },
   "K-139": {
@@ -42677,19 +42833,22 @@
       "en": "How many 1 euro coins do you need? Color them.",
       "nl": "Hoeveel munten van 1 euro heb je nodig? Kleur ze.",
       "fi": "Millä rahoilla maksat tasan? Ympyröi ne.",
-      "da": "Betal med enkroner og tokroner."
+      "da": "Betal med enkroner og tokroner.",
+      "it": "Quali monete fanno proprio il prezzo? Cerchiale."
     },
     "2": {
       "en": "Which coins pay the exact price? Circle.",
       "nl": "Met welke munten betaal je precies? Omcirkel.",
       "fi": "Laske kolikot ja setelit. Millä maksat tasan? Ympyröi.",
-      "da": "Betal med enkroner, tokroner og femkroner."
+      "da": "Betal med enkroner, tokroner og femkroner.",
+      "it": "Conta monete e banconote. Quali soldi fanno il prezzo? Cerchiali."
     },
     "3": {
       "en": "Pay the exact price. Then see if there is enough money.",
       "nl": "Betaal precies. Kijk daarna of er genoeg geld is.",
       "fi": "Osta kaksi tavaraa. Kirjoita, paljonko ne maksavat yhteensä. Ympyröi rahat.",
-      "da": "Køb to ting, og find de penge, der passer."
+      "da": "Køb to ting, og find de penge, der passer.",
+      "it": "Quanto costano insieme? Scrivi il numero e cerchia i soldi giusti."
     }
   },
   "K-140": {
@@ -43649,15 +43808,18 @@
   "K-090": {
     "1": {
       "en": "Listen to the course. Put the pictures in order: 1, 2, 3.",
-      "fr": "Écoute le parcours. Remets les images dans l’ordre : 1, 2, 3."
+      "fr": "Écoute le parcours. Remets les images dans l’ordre : 1, 2, 3.",
+      "it": "Ascolta il percorso. Quale figura risponde alla domanda? Cerchiala."
     },
     "2": {
       "en": "Listen to the course. Put the five pictures in order.",
-      "fr": "Écoute le parcours. Remets les cinq images dans l’ordre."
+      "fr": "Écoute le parcours. Remets les cinq images dans l’ordre.",
+      "it": "Ascolta il percorso. Metti le figure in ordine da 1 a 5."
     },
     "3": {
       "en": "What has changed in the course? Circle. Draw your own.",
-      "fr": "Qu’est-ce qui a changé dans le parcours ? Entoure. Dessine le tien."
+      "fr": "Qu’est-ce qui a changé dans le parcours ? Entoure. Dessine le tien.",
+      "it": "Racconta il percorso. Che cosa viene prima? E dopo? Cerchia."
     }
   },
   "K-091": {
@@ -47050,17 +47212,20 @@
     "1": {
       "en": "Count in the drawings and write the number.",
       "no": "Tell på tegningene, og skriv tallet.",
-      "fi": "Kuuntele kysymys. Etsi luku kuvasta ja ympyröi se."
+      "fi": "Kuuntele kysymys. Etsi luku kuvasta ja ympyröi se.",
+      "it": "Guarda, ascolta e conta. Cerchia il numero giusto."
     },
     "2": {
       "en": "Listen to the tale, clap the rhythm and write how many.",
       "no": "Hør på eventyret, klapp rytmen, og skriv hvor mange.",
-      "fi": "Kuuntele kysymys. Laske kuvasta ja kirjoita luku."
+      "fi": "Kuuntele kysymys. Laske kuvasta ja kirjoita luku.",
+      "it": "Di’ la parola e batti le mani, oppure conta. Scrivi il numero."
     },
     "3": {
       "en": "Match the drawings that show the same number and make your own rhythm.",
       "no": "Finn to og to tegninger med like mange, og lag din egen rytme.",
-      "fi": "Mieti ja laske. Etsi lopuksi luku omasta ympäristöstäsi."
+      "fi": "Mieti ja laske. Etsi lopuksi luku omasta ympäristöstäsi.",
+      "it": "Ascolta i suoni e scrivi quanti sono. Poi trova un numero tuo."
     }
   },
   "K-312": {
@@ -49310,6 +49475,239 @@
     },
     "3": {
       "it": "Guarda la classe e scrivi che cosa c’è."
+    }
+  },
+  "G1-187": {
+    "1": {
+      "en": "Is the line open or closed? Circle A or C. Then colour the inside.",
+      "it": "La linea è aperta o chiusa? Cerchia A o C. Poi colora dentro."
+    },
+    "2": {
+      "en": "Count inside and outside the fence. Then close the open fence.",
+      "it": "Conta dentro e fuori dal recinto. Poi chiudi il recinto aperto."
+    },
+    "3": {
+      "en": "Inside or outside? Count how often you cross the border. Then draw.",
+      "it": "Dentro o fuori? Conta quante volte passi il confine. Poi disegna."
+    }
+  },
+  "G1-188": {
+    "1": {
+      "en": "Count the beads on the abacus and write the number.",
+      "it": "Conta le palline sull’abaco e scrivi il numero."
+    },
+    "2": {
+      "en": "Draw the beads on the abacus. Then find the right number.",
+      "it": "Disegna le palline sull’abaco. Poi trova il numero giusto."
+    },
+    "3": {
+      "en": "Ten ones become one ten: change them on the abacus and write.",
+      "it": "Dieci unità diventano una decina: cambia sull’abaco e scrivi."
+    }
+  },
+  "G1-453": {
+    "1": {
+      "it": "Conta e calcola. Scrivi il segno: <, > oppure =.",
+      "en": "Work out both sides. Write <, > or = in the box.",
+      "de": "Rechne beide Seiten aus. Schreibe <, > oder = in das Kästchen.",
+      "fr": "Fais les deux calculs. Écris <, > ou = dans la case.",
+      "es": "Resuelve las dos operaciones. Escribe <, > o = en el recuadro.",
+      "pt": "Resolva as duas contas. Escreva <, > ou = no quadradinho.",
+      "nl": "Reken beide kanten uit. Schrijf <, > of = in het vakje.",
+      "sv": "Räkna ut båda sidorna. Skriv <, > eller = i rutan.",
+      "da": "Regn begge sider ud. Skriv <, > eller = i feltet.",
+      "no": "Regn ut begge sidene. Skriv <, > eller = i ruten.",
+      "fi": "Laske molemmat puolet. Kirjoita laatikkoon <, > tai =."
+    },
+    "2": {
+      "it": "Calcola le due parti e mettile a confronto con <, > oppure =.",
+      "en": "Work out both sides. Write <, > or = in the box.",
+      "de": "Rechne beide Seiten aus. Schreibe <, > oder = in das Kästchen.",
+      "fr": "Fais les deux calculs. Écris <, > ou = dans la case.",
+      "es": "Resuelve las dos operaciones. Escribe <, > o = en el recuadro.",
+      "pt": "Resolva as duas contas. Escreva <, > ou = no quadradinho.",
+      "nl": "Reken beide kanten uit. Schrijf <, > of = in het vakje.",
+      "sv": "Räkna ut båda sidorna. Skriv <, > eller = i rutan.",
+      "da": "Regn begge sider ud. Skriv <, > eller = i feltet.",
+      "no": "Regn ut begge sidene. Skriv <, > eller = i ruten.",
+      "fi": "Laske molemmat puolet. Kirjoita laatikkoon <, > tai =."
+    },
+    "3": {
+      "it": "Trova il numero che manca. Poi cerchia V o F.",
+      "en": "Work out both sides. Write <, > or = in the box.",
+      "de": "Rechne beide Seiten aus. Schreibe <, > oder = in das Kästchen.",
+      "fr": "Fais les deux calculs. Écris <, > ou = dans la case.",
+      "es": "Resuelve las dos operaciones. Escribe <, > o = en el recuadro.",
+      "pt": "Resolva as duas contas. Escreva <, > ou = no quadradinho.",
+      "nl": "Reken beide kanten uit. Schrijf <, > of = in het vakje.",
+      "sv": "Räkna ut båda sidorna. Skriv <, > eller = i rutan.",
+      "da": "Regn begge sider ud. Skriv <, > eller = i feltet.",
+      "no": "Regn ut begge sidene. Skriv <, > eller = i ruten.",
+      "fi": "Laske molemmat puolet. Kirjoita laatikkoon <, > tai =."
+    }
+  },
+  "G1-471": {
+    "1": {
+      "it": "Quale animale manca? Cerchia e scrivi il suo numero.",
+      "en": "Every row, column, and box needs each of the four pictures once. Draw the missing pictures or write their names.",
+      "de": "In jeder Reihe, jeder Spalte und jedem Kasten kommt jedes der vier Bilder genau einmal vor. Zeichne die fehlenden Bilder oder schreibe ihre Namen.",
+      "fr": "Chaque ligne, chaque colonne et chaque région doit contenir chacune des quatre images une seule fois. Dessine les images qui manquent ou écris leur nom.",
+      "es": "En cada fila, cada columna y cada cuadro debe estar cada uno de los cuatro dibujos una sola vez. Dibuja los que faltan o escribe sus nombres.",
+      "pt": "Em cada linha, cada coluna e cada quadrado, cada uma das quatro figuras aparece uma vez só. Desenhe as figuras que faltam ou escreva o nome delas.",
+      "nl": "In elke rij, elke kolom en elk blok staat elk van de vier plaatjes precies één keer. Teken de ontbrekende plaatjes of schrijf hun naam.",
+      "sv": "I varje rad, varje kolumn och varje ruta ska var och en av de fyra bilderna finnas en gång. Rita de bilder som saknas eller skriv vad de heter.",
+      "da": "I hver række, hver kolonne og hver kasse skal hvert af de fire billeder stå én gang. Tegn de billeder, der mangler, eller skriv, hvad de hedder.",
+      "no": "I hver rad, hver kolonne og hver boks skal hvert av de fire bildene stå én gang. Tegn bildene som mangler, eller skriv hva de heter.",
+      "fi": "Jokaisella rivillä, jokaisessa sarakkeessa ja jokaisessa laatikossa on jokainen neljästä kuvasta täsmälleen kerran. Piirrä puuttuvat kuvat tai kirjoita niiden nimet."
+    },
+    "2": {
+      "it": "Ogni animale una volta sola: scrivi i numeri che mancano.",
+      "en": "Every row, column, and box needs each of the four pictures once. Draw the missing pictures or write their names.",
+      "de": "In jeder Reihe, jeder Spalte und jedem Kasten kommt jedes der vier Bilder genau einmal vor. Zeichne die fehlenden Bilder oder schreibe ihre Namen.",
+      "fr": "Chaque ligne, chaque colonne et chaque région doit contenir chacune des quatre images une seule fois. Dessine les images qui manquent ou écris leur nom.",
+      "es": "En cada fila, cada columna y cada cuadro debe estar cada uno de los cuatro dibujos una sola vez. Dibuja los que faltan o escribe sus nombres.",
+      "pt": "Em cada linha, cada coluna e cada quadrado, cada uma das quatro figuras aparece uma vez só. Desenhe as figuras que faltam ou escreva o nome delas.",
+      "nl": "In elke rij, elke kolom en elk blok staat elk van de vier plaatjes precies één keer. Teken de ontbrekende plaatjes of schrijf hun naam.",
+      "sv": "I varje rad, varje kolumn och varje ruta ska var och en av de fyra bilderna finnas en gång. Rita de bilder som saknas eller skriv vad de heter.",
+      "da": "I hver række, hver kolonne og hver kasse skal hvert af de fire billeder stå én gang. Tegn de billeder, der mangler, eller skriv, hvad de hedder.",
+      "no": "I hver rad, hver kolonne og hver boks skal hvert av de fire bildene stå én gang. Tegn bildene som mangler, eller skriv hva de heter.",
+      "fi": "Jokaisella rivillä, jokaisessa sarakkeessa ja jokaisessa laatikossa on jokainen neljästä kuvasta täsmälleen kerran. Piirrä puuttuvat kuvat tai kirjoita niiden nimet."
+    },
+    "3": {
+      "it": "Completa le griglie. Poi trova l’animale al posto sbagliato.",
+      "en": "Every row, column, and box needs each of the four pictures once. Draw the missing pictures or write their names.",
+      "de": "In jeder Reihe, jeder Spalte und jedem Kasten kommt jedes der vier Bilder genau einmal vor. Zeichne die fehlenden Bilder oder schreibe ihre Namen.",
+      "fr": "Chaque ligne, chaque colonne et chaque région doit contenir chacune des quatre images une seule fois. Dessine les images qui manquent ou écris leur nom.",
+      "es": "En cada fila, cada columna y cada cuadro debe estar cada uno de los cuatro dibujos una sola vez. Dibuja los que faltan o escribe sus nombres.",
+      "pt": "Em cada linha, cada coluna e cada quadrado, cada uma das quatro figuras aparece uma vez só. Desenhe as figuras que faltam ou escreva o nome delas.",
+      "nl": "In elke rij, elke kolom en elk blok staat elk van de vier plaatjes precies één keer. Teken de ontbrekende plaatjes of schrijf hun naam.",
+      "sv": "I varje rad, varje kolumn och varje ruta ska var och en av de fyra bilderna finnas en gång. Rita de bilder som saknas eller skriv vad de heter.",
+      "da": "I hver række, hver kolonne og hver kasse skal hvert af de fire billeder stå én gang. Tegn de billeder, der mangler, eller skriv, hvad de hedder.",
+      "no": "I hver rad, hver kolonne og hver boks skal hvert av de fire bildene stå én gang. Tegn bildene som mangler, eller skriv hva de heter.",
+      "fi": "Jokaisella rivillä, jokaisessa sarakkeessa ja jokaisessa laatikossa on jokainen neljästä kuvasta täsmälleen kerran. Piirrä puuttuvat kuvat tai kirjoita niiden nimet."
+    }
+  },
+  "G1-482": {
+    "1": {
+      "it": "Conta e colora il grafico. Poi rispondi.",
+      "en": "Count each kind of picture. In the graph, color one box for each picture you count.",
+      "de": "Zähle die Bilder jeder Sorte. Male im Diagramm für jedes gezählte Bild ein Kästchen an.",
+      "fr": "Compte les images de chaque sorte. Colorie une case du graphique pour chaque image comptée.",
+      "es": "Cuenta cada tipo de dibujo. Colorea un cuadro de la gráfica por cada dibujo que cuentes.",
+      "pt": "Conte cada tipo de figura. Pinte um quadrinho do gráfico para cada figura que você contar.",
+      "nl": "Tel de plaatjes van elke soort. Kleur in de grafiek een vakje voor elk plaatje dat je telt.",
+      "sv": "Räkna bilderna av varje sort. Färglägg en ruta i diagrammet för varje bild du räknar.",
+      "da": "Tæl billederne af hver slags. Farv et felt i diagrammet for hvert billede, du tæller.",
+      "no": "Tell bildene av hver sort. Fargelegg en rute i diagrammet for hvert bilde du teller.",
+      "fi": "Laske, montako kuvaa kutakin lajia on. Väritä diagrammista yksi ruutu jokaista laskemaasi kuvaa kohti."
+    },
+    "2": {
+      "it": "Conta quattro cose, colora il grafico e confronta le colonne.",
+      "en": "Count each kind of picture. In the graph, color one box for each picture you count.",
+      "de": "Zähle die Bilder jeder Sorte. Male im Diagramm für jedes gezählte Bild ein Kästchen an.",
+      "fr": "Compte les images de chaque sorte. Colorie une case du graphique pour chaque image comptée.",
+      "es": "Cuenta cada tipo de dibujo. Colorea un cuadro de la gráfica por cada dibujo que cuentes.",
+      "pt": "Conte cada tipo de figura. Pinte um quadrinho do gráfico para cada figura que você contar.",
+      "nl": "Tel de plaatjes van elke soort. Kleur in de grafiek een vakje voor elk plaatje dat je telt.",
+      "sv": "Räkna bilderna av varje sort. Färglägg en ruta i diagrammet för varje bild du räknar.",
+      "da": "Tæl billederne af hver slags. Farv et felt i diagrammet for hvert billede, du tæller.",
+      "no": "Tell bildene av hver sort. Fargelegg en rute i diagrammet for hvert bilde du teller.",
+      "fi": "Laske, montako kuvaa kutakin lajia on. Väritä diagrammista yksi ruutu jokaista laskemaasi kuvaa kohti."
+    },
+    "3": {
+      "it": "Leggi i dati, colora il grafico e calcola. Poi fai una domanda.",
+      "en": "Count each kind of picture. In the graph, color one box for each picture you count.",
+      "de": "Zähle die Bilder jeder Sorte. Male im Diagramm für jedes gezählte Bild ein Kästchen an.",
+      "fr": "Compte les images de chaque sorte. Colorie une case du graphique pour chaque image comptée.",
+      "es": "Cuenta cada tipo de dibujo. Colorea un cuadro de la gráfica por cada dibujo que cuentes.",
+      "pt": "Conte cada tipo de figura. Pinte um quadrinho do gráfico para cada figura que você contar.",
+      "nl": "Tel de plaatjes van elke soort. Kleur in de grafiek een vakje voor elk plaatje dat je telt.",
+      "sv": "Räkna bilderna av varje sort. Färglägg en ruta i diagrammet för varje bild du räknar.",
+      "da": "Tæl billederne af hver slags. Farv et felt i diagrammet for hvert billede, du tæller.",
+      "no": "Tell bildene av hver sort. Fargelegg en rute i diagrammet for hvert bilde du teller.",
+      "fi": "Laske, montako kuvaa kutakin lajia on. Väritä diagrammista yksi ruutu jokaista laskemaasi kuvaa kohti."
+    }
+  },
+  "G1-540": {
+    "1": {
+      "it": "Usa la chiave: ogni numero è una lettera. Scrivi le parole.",
+      "en": "Each number stands for a letter: A is 1. Use the key to write the secret message.",
+      "de": "Jede Zahl steht für einen Buchstaben: A ist 1. Schreibe mit dem Schlüssel die geheime Nachricht auf.",
+      "fr": "Chaque nombre correspond à une lettre : A vaut 1. Utilise la clé pour écrire le message secret.",
+      "es": "Cada número representa una letra: la A es el 1. Usa la clave para escribir el mensaje secreto.",
+      "pt": "Cada número representa uma letra: A é 1. Use a chave para escrever a mensagem secreta.",
+      "nl": "Elk getal staat voor een letter: A is 1. Gebruik de sleutel om de geheime boodschap op te schrijven.",
+      "sv": "Varje tal står för en bokstav: A är 1. Använd nyckeln och skriv det hemliga meddelandet.",
+      "da": "Hvert tal står for et bogstav: A er 1. Brug nøglen, og skriv den hemmelige besked.",
+      "no": "Hvert tall står for en bokstav: A er 1. Bruk nøkkelen og skriv den hemmelige beskjeden.",
+      "fi": "Jokainen numero tarkoittaa yhtä kirjainta: A on 1. Kirjoita salainen viesti avaimen avulla."
+    },
+    "2": {
+      "it": "Leggi e scrivi parole in codice. Scopri il messaggio.",
+      "en": "Each number stands for a letter: A is 1. Use the key to write the secret message.",
+      "de": "Jede Zahl steht für einen Buchstaben: A ist 1. Schreibe mit dem Schlüssel die geheime Nachricht auf.",
+      "fr": "Chaque nombre correspond à une lettre : A vaut 1. Utilise la clé pour écrire le message secret.",
+      "es": "Cada número representa una letra: la A es el 1. Usa la clave para escribir el mensaje secreto.",
+      "pt": "Cada número representa uma letra: A é 1. Use a chave para escrever a mensagem secreta.",
+      "nl": "Elk getal staat voor een letter: A is 1. Gebruik de sleutel om de geheime boodschap op te schrijven.",
+      "sv": "Varje tal står för en bokstav: A är 1. Använd nyckeln och skriv det hemliga meddelandet.",
+      "da": "Hvert tal står for et bogstav: A er 1. Brug nøglen, og skriv den hemmelige besked.",
+      "no": "Hvert tall står for en bokstav: A er 1. Bruk nøkkelen og skriv den hemmelige beskjeden.",
+      "fi": "Jokainen numero tarkoittaa yhtä kirjainta: A on 1. Kirjoita salainen viesti avaimen avulla."
+    },
+    "3": {
+      "it": "Calcola, trova le lettere e leggi il messaggio segreto.",
+      "en": "Each number stands for a letter: A is 1. Use the key to write the secret message.",
+      "de": "Jede Zahl steht für einen Buchstaben: A ist 1. Schreibe mit dem Schlüssel die geheime Nachricht auf.",
+      "fr": "Chaque nombre correspond à une lettre : A vaut 1. Utilise la clé pour écrire le message secret.",
+      "es": "Cada número representa una letra: la A es el 1. Usa la clave para escribir el mensaje secreto.",
+      "pt": "Cada número representa uma letra: A é 1. Use a chave para escrever a mensagem secreta.",
+      "nl": "Elk getal staat voor een letter: A is 1. Gebruik de sleutel om de geheime boodschap op te schrijven.",
+      "sv": "Varje tal står för en bokstav: A är 1. Använd nyckeln och skriv det hemliga meddelandet.",
+      "da": "Hvert tal står for et bogstav: A er 1. Brug nøglen, og skriv den hemmelige besked.",
+      "no": "Hvert tall står for en bokstav: A er 1. Bruk nøkkelen og skriv den hemmelige beskjeden.",
+      "fi": "Jokainen numero tarkoittaa yhtä kirjainta: A on 1. Kirjoita salainen viesti avaimen avulla."
+    }
+  },
+  "G1-542": {
+    "1": {
+      "it": "Completa la chiave e scrivi le parole in codice.",
+      "en": "Draw a symbol for each letter. Write a message, then write it again in your code for a friend.",
+      "de": "Zeichne für jeden Buchstaben ein Zeichen. Schreibe eine Nachricht und schreibe sie dann für jemanden aus deiner Klasse in deiner Geheimschrift.",
+      "fr": "Dessine un symbole pour chaque lettre. Écris un message, puis récris-le dans ton code pour un ami ou une amie.",
+      "es": "Dibuja un símbolo para cada letra. Escribe un mensaje y luego escríbelo otra vez en tu código para un amigo o una amiga.",
+      "pt": "Desenhe um símbolo para cada letra. Escreva uma mensagem e depois escreva-a de novo no seu código para um amigo ou uma amiga.",
+      "nl": "Teken voor elke letter een symbool. Schrijf een boodschap en schrijf die daarna nog een keer in jouw geheimschrift voor een vriend of vriendin.",
+      "sv": "Rita ett tecken för varje bokstav. Skriv ett meddelande och skriv det sedan igen med din kod till en kompis.",
+      "da": "Tegn et symbol for hvert bogstav. Skriv en besked, og skriv den så igen med din kode til en ven.",
+      "no": "Tegn et symbol for hver bokstav. Skriv en beskjed, og skriv den så på nytt med koden din til en venn.",
+      "fi": "Piirrä merkki jokaiselle kirjaimelle. Kirjoita viesti ja kirjoita se sitten uudelleen omalla salakielelläsi kaverille."
+    },
+    "2": {
+      "it": "Trova la regola della chiave. Poi scrivi e leggi in codice.",
+      "en": "Draw a symbol for each letter. Write a message, then write it again in your code for a friend.",
+      "de": "Zeichne für jeden Buchstaben ein Zeichen. Schreibe eine Nachricht und schreibe sie dann für jemanden aus deiner Klasse in deiner Geheimschrift.",
+      "fr": "Dessine un symbole pour chaque lettre. Écris un message, puis récris-le dans ton code pour un ami ou une amie.",
+      "es": "Dibuja un símbolo para cada letra. Escribe un mensaje y luego escríbelo otra vez en tu código para un amigo o una amiga.",
+      "pt": "Desenhe um símbolo para cada letra. Escreva uma mensagem e depois escreva-a de novo no seu código para um amigo ou uma amiga.",
+      "nl": "Teken voor elke letter een symbool. Schrijf een boodschap en schrijf die daarna nog een keer in jouw geheimschrift voor een vriend of vriendin.",
+      "sv": "Rita ett tecken för varje bokstav. Skriv ett meddelande och skriv det sedan igen med din kod till en kompis.",
+      "da": "Tegn et symbol for hvert bogstav. Skriv en besked, og skriv den så igen med din kode til en ven.",
+      "no": "Tegn et symbol for hver bokstav. Skriv en beskjed, og skriv den så på nytt med koden din til en venn.",
+      "fi": "Piirrä merkki jokaiselle kirjaimelle. Kirjoita viesti ja kirjoita se sitten uudelleen omalla salakielelläsi kaverille."
+    },
+    "3": {
+      "it": "Inventa una chiave tua. Poi scopri perché un codice non funziona.",
+      "en": "Draw a symbol for each letter. Write a message, then write it again in your code for a friend.",
+      "de": "Zeichne für jeden Buchstaben ein Zeichen. Schreibe eine Nachricht und schreibe sie dann für jemanden aus deiner Klasse in deiner Geheimschrift.",
+      "fr": "Dessine un symbole pour chaque lettre. Écris un message, puis récris-le dans ton code pour un ami ou une amie.",
+      "es": "Dibuja un símbolo para cada letra. Escribe un mensaje y luego escríbelo otra vez en tu código para un amigo o una amiga.",
+      "pt": "Desenhe um símbolo para cada letra. Escreva uma mensagem e depois escreva-a de novo no seu código para um amigo ou uma amiga.",
+      "nl": "Teken voor elke letter een symbool. Schrijf een boodschap en schrijf die daarna nog een keer in jouw geheimschrift voor een vriend of vriendin.",
+      "sv": "Rita ett tecken för varje bokstav. Skriv ett meddelande och skriv det sedan igen med din kod till en kompis.",
+      "da": "Tegn et symbol for hvert bogstav. Skriv en besked, og skriv den så igen med din kode til en ven.",
+      "no": "Tegn et symbol for hver bokstav. Skriv en beskjed, og skriv den så på nytt med koden din til en venn.",
+      "fi": "Piirrä merkki jokaiselle kirjaimelle. Kirjoita viesti ja kirjoita se sitten uudelleen omalla salakielelläsi kaverille."
     }
   }
 }

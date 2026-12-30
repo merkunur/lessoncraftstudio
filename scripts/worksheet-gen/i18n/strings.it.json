@@ -5849,5 +5849,270 @@
     "title": "Recitare un personaggio: voce e gesti",
     "instruction": "Una frase, quattro voci: scegli e prova.",
     "printTitle": "Recitare un personaggio: voce e gesti"
+  },
+  "G1-187": {
+    "title": "Linee aperte, linee chiuse, dentro e fuori",
+    "instruction": "La linea è aperta o chiusa? Cerchia A o C. Poi colora dentro.",
+    "printTitle": "Linee aperte, linee chiuse, dentro e fuori"
+  },
+  "G1-188": {
+    "title": "L’abaco: unità e decine",
+    "instruction": "Conta le palline sull’abaco e scrivi il numero."
+  },
+  "G1-671": {
+    "title": "Al mercatino: compro e calcolo il resto",
+    "instruction": "Guarda il prezzo e la banconota. Quanto è il resto?",
+    "printTitle": "Al mercatino: compro e calcolo il resto"
+  },
+  "G1-673": {
+    "title": "Lo zero nelle operazioni",
+    "instruction": "Guarda le figure e completa. Poi calcola."
+  },
+  "G1-674": {
+    "title": "Come calcoli 7 + 8? Confronto le strategie",
+    "instruction": "Calcola in tre modi: fino al 10, con il doppio, contando in avanti.",
+    "printTitle": "Come calcoli 7 + 8? Confronto le strategie"
+  },
+  "G1-677": {
+    "title": "La differenza: conto in avanti da 8 a 12",
+    "instruction": "Conta i salti in avanti e scrivi la differenza.",
+    "printTitle": "La differenza: conto in avanti da 8 a 12"
+  },
+  "G1-904": {
+    "title": "Conto per decine: 10, 20, 30",
+    "instruction": "Conta le decine e le altre matite. Quale mucchio è giusto?",
+    "printTitle": "Conto per decine: 10, 20, 30"
+  },
+  "G1-905": {
+    "title": "In fila: quanti sono davanti a me?",
+    "instruction": "Guarda la fila. Scrivi il posto e quanti sono davanti.",
+    "printTitle": "In fila: quanti sono davanti a me?"
+  },
+  "G1-906": {
+    "title": "Aggiungo 9: più 10, meno 1",
+    "instruction": "Aggiungi 9: salta avanti di 10 e torna indietro di 1.",
+    "printTitle": "Aggiungo 9: più 10, meno 1"
+  },
+  "G1-907": {
+    "title": "Tolgo da una decina intera: 50 − 6",
+    "instruction": "Usa gli amici del 10 e togli da una decina intera.",
+    "printTitle": "Tolgo da una decina intera: 50 − 6"
+  },
+  "G1-908": {
+    "title": "Due domande, due operazioni",
+    "instruction": "Leggi il problema e completa le due operazioni."
+  },
+  "G1-912": {
+    "title": "Monete e banconote: pago in modi diversi",
+    "instruction": "Moneta o banconota? Poi conta gli euro.",
+    "printTitle": "Monete e banconote: pago in modi diversi"
+  },
+  "G1-913": {
+    "title": "Che ora è quando…?",
+    "instruction": "Unisci ogni momento della giornata al suo orologio."
+  },
+  "G1-914": {
+    "title": "Cubo, parallelepipedo, sfera, cilindro, cono",
+    "instruction": "Cerchia il nome del solido. Poi trova il solido."
+  },
+  "G1-916": {
+    "title": "Costruisco con i cubetti guardando il modello",
+    "instruction": "Costruisci il modello. Cerchia la figura uguale."
+  },
+  "G1-918": {
+    "title": "Disegno figure con il righello sui quadretti",
+    "instruction": "Copia le figure con il righello. Conta i quadretti.",
+    "printTitle": "Disegno figure con il righello sui quadretti"
+  },
+  "G1-919": {
+    "title": "La pianta della nostra aula",
+    "instruction": "Guarda la pianta dell’aula. Cerchia il nome giusto."
+  },
+  "G1-920": {
+    "title": "Il robot: avanti, gira a destra, gira a sinistra",
+    "instruction": "Segui il programma. Dove arriva il robot? Cerchia.",
+    "printTitle": "Il robot: avanti, gira a destra, gira a sinistra"
+  },
+  "G1-921": {
+    "title": "Quale portafoglio vale di più?",
+    "instruction": "Quale banconota ha lo stesso valore? Cerchiala."
+  },
+  "G1-922": {
+    "title": "Tanti gruppi uguali: quanti in tutto?",
+    "instruction": "Quanti in ogni gruppo? Completa l’addizione.",
+    "printTitle": "Tanti gruppi uguali: quanti in tutto?"
+  },
+  "G1-960": {
+    "title": "Quale domanda posso risolvere?",
+    "instruction": "Leggi la storia. Cerchia la domanda che puoi risolvere e completa."
+  },
+  "G1-987": {
+    "title": "A colpo d’occhio: quanti gettoni hai visto?",
+    "instruction": "Quanti gettoni hai visto? Scrivi il numero e cerchia come lo hai visto.",
+    "printTitle": "A colpo d’occhio: quanti gettoni hai visto?"
+  },
+  "G1-988": {
+    "title": "Scrivo le cifre da 0 a 9 nei quadretti",
+    "instruction": "Cerchia la cifra scritta bene. Poi scrivi le cifre nei quadretti.",
+    "printTitle": "Scrivo le cifre da 0 a 9 nei quadretti"
+  },
+  "G1-989": {
+    "title": "Davanti, dietro, a destra, a sinistra",
+    "instruction": "Dove si trova la cosa? Cerchia le parole giuste.",
+    "printTitle": "Davanti, dietro, a destra, a sinistra"
+  },
+  "K-087": {
+    "title": "L’intero e la metà",
+    "instruction": "Quale figura è divisa in due parti uguali? Cerchiala."
+  },
+  "K-088": {
+    "title": "Salto, batto le mani e conto",
+    "instruction": "Conta i puntini del dado. Fai la mossa. Colora altrettante caselle."
+  },
+  "K-090": {
+    "title": "Il nostro percorso: lo faccio e lo racconto",
+    "instruction": "Ascolta il percorso. Quale figura risponde alla domanda? Cerchiala.",
+    "printTitle": "Il nostro percorso: lo faccio e lo racconto"
+  },
+  "K-100": {
+    "title": "Inventiamo un gioco: io scelgo, noi giochiamo",
+    "instruction": "Con che cosa vuoi giocare? Colora il tondo.",
+    "printTitle": "Inventiamo un gioco: io scelgo, noi giochiamo"
+  },
+  "K-129": {
+    "title": "Lo zero: non c’è niente",
+    "instruction": "Quale piatto è vuoto? Cerchialo. Poi ripassa gli zeri."
+  },
+  "K-135": {
+    "title": "La bilancia a due piatti: più pesante, più leggero",
+    "instruction": "Guarda la bilancia. Ascolta la domanda e cerchia la cosa giusta.",
+    "printTitle": "La bilancia a due piatti: più pesante, più leggero"
+  },
+  "K-137": {
+    "title": "Quante volte dormo prima della festa?",
+    "instruction": "Guarda il giorno di oggi. Quale giorno viene dopo o prima? Cerchialo."
+  },
+  "K-138": {
+    "title": "Che cosa dura di più?",
+    "instruction": "Che cosa dura di più? Ascolta bene la domanda e cerchia."
+  },
+  "K-139": {
+    "title": "La bottega: pago con gli euro",
+    "instruction": "Quali monete fanno proprio il prezzo? Cerchiale.",
+    "printTitle": "La bottega: pago con gli euro"
+  },
+  "K-152": {
+    "title": "Il percorso motorio: sopra, sotto, attraverso",
+    "instruction": "Ascolta. Quale figura è giusta? Cerchiala.",
+    "printTitle": "Il percorso motorio: sopra, sotto, attraverso"
+  },
+  "K-153": {
+    "title": "Costruisco come nella figura",
+    "instruction": "Costruisci come nella figura grande. Poi cerchia la figura uguale."
+  },
+  "K-154": {
+    "title": "Pigna, foglia, pigna, foglia: il ritmo del bosco",
+    "instruction": "Di’ i nomi in fila. Che cosa viene dopo? Continua la fila.",
+    "printTitle": "Pigna, foglia, pigna, foglia: il ritmo del bosco"
+  },
+  "K-157": {
+    "title": "Quanti siamo oggi? Facciamo l’appello",
+    "instruction": "Quanti bambini ci sono? Conta e cerchia. Poi colora i tuoi amici.",
+    "printTitle": "Quanti siamo oggi? Facciamo l’appello"
+  },
+  "K-160": {
+    "title": "Il gioco dell’oca: avanti e indietro",
+    "instruction": "Guarda il dado e vai avanti. Dove arrivi? Cerchia la casella.",
+    "printTitle": "Il gioco dell’oca: avanti e indietro"
+  },
+  "K-161": {
+    "title": "Prima e dopo: che cosa è cambiato?",
+    "instruction": "Guarda prima e dopo. Quanti ne sono arrivati? Cerchia il numero.",
+    "printTitle": "Prima e dopo: che cosa è cambiato?"
+  },
+  "K-168": {
+    "title": "Numeri che si vedono e numeri che si sentono",
+    "instruction": "Guarda, ascolta e conta. Cerchia il numero giusto.",
+    "printTitle": "Numeri che si vedono e numeri che si sentono"
+  },
+  "K-180": {
+    "title": "Quanti piedi è lungo il tappeto?",
+    "instruction": "Conta le mani o i piedi. Cerchia il numero.",
+    "printTitle": "Quanti piedi è lungo il tappeto?"
+  },
+  "K-181": {
+    "title": "Il dado e le stanghette: quale numero esce di più?",
+    "instruction": "Guarda le stanghette. Ascolta la domanda e cerchia il dado.",
+    "printTitle": "Il dado e le stanghette: quale numero esce di più?"
+  },
+  "K-182": {
+    "title": "Righe, piastrelle, collane: i ritmi intorno a me",
+    "instruction": "Quali figure hanno un ritmo? Cerchiale.",
+    "printTitle": "Righe, piastrelle, collane: i ritmi intorno a me"
+  },
+  "K-713": {
+    "title": "Tocca a te, tocca a me: aspetto il mio turno",
+    "instruction": "Guarda la fila. A chi tocca adesso? Cerchia il bambino.",
+    "printTitle": "Tocca a te, tocca a me: aspetto il mio turno"
+  },
+  "K-749": {
+    "title": "Una torre e un ponte: costruiamo con i blocchi",
+    "instruction": "Guarda le costruzioni. Ascolta la domanda e cerchia quella giusta.",
+    "printTitle": "Una torre e un ponte: costruiamo con i blocchi"
+  },
+  "K-768": {
+    "title": "Che cosa manca? Il gioco di Kim",
+    "instruction": "Guarda bene la prima mensola. Che cosa manca nella seconda? Cerchialo.",
+    "printTitle": "Che cosa manca? Il gioco di Kim"
+  },
+  "K-781": {
+    "title": "Apparecchiamo per la festa: ce n’è per tutti?",
+    "instruction": "Ogni orsetto ha la sua parte? Disegna quello che manca.",
+    "printTitle": "Apparecchiamo per la festa: ce n’è per tutti?"
+  },
+  "K-796": {
+    "title": "La ricetta con i disegni: cuciniamo insieme",
+    "instruction": "Che cosa ci serve in cucina? Che cosa facciamo prima? Cerchia.",
+    "printTitle": "La ricetta con i disegni: cuciniamo insieme"
+  },
+  "K-821": {
+    "title": "Ti spiego come ho fatto",
+    "instruction": "Ascolta la storia, conta e cerchia il numero. Come hai fatto?"
+  },
+  "K-822": {
+    "title": "Il timbro delle cose: che forma lascia?",
+    "instruction": "Guarda la base. Che forma lascia sul foglio? Cerchiala.",
+    "printTitle": "Il timbro delle cose: che forma lascia?"
+  },
+  "K-823": {
+    "title": "Che cosa abbiamo raccolto di più? Il primo grafico",
+    "instruction": "Guarda le colonne. Di che cosa ce n’è di più? Cerchia."
+  },
+  "K-885": {
+    "title": "Dove ci sta più acqua?",
+    "instruction": "Dove ci sta più acqua? Cerchia."
+  },
+  "K-886": {
+    "title": "Mattina, pomeriggio, sera e notte: la mia giornata",
+    "instruction": "Ascolta. Quale momento della giornata è? Cerchia il cielo giusto."
+  },
+  "K-955": {
+    "title": "Dove sono i numeri? I numeri intorno a me",
+    "instruction": "Che numero vedi nella figura? Cerchialo nella fila.",
+    "printTitle": "Dove sono i numeri? I numeri intorno a me"
+  },
+  "K-956": {
+    "title": "Misuro bene: senza buchi, da un capo all’altro",
+    "instruction": "Quale figura è misurata bene? Cerchiala.",
+    "printTitle": "Misuro bene: senza buchi, da un capo all’altro"
+  },
+  "K-958": {
+    "title": "Le frecce guidano l’ape",
+    "instruction": "Segui le frecce con il dito. Che cosa trova l’ape? Cerchialo."
+  },
+  "K-986": {
+    "title": "Il festone di carnevale: che colore viene adesso?",
+    "instruction": "Di’ i colori. Che colore viene adesso? Cerchia la lanterna.",
+    "printTitle": "Il festone di carnevale: che colore viene adesso?"
   }
 }

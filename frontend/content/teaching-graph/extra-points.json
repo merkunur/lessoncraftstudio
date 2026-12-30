@@ -13514,6 +13514,20 @@
    "strand": "Language",
    "code": "L.1.1.c (there is, there are)",
    "skill": "Say and write what is in a room: there is for one thing, there are for more than one, and correct sentences that get it wrong"
+  },
+  {
+   "tp": "1:open-closed-lines",
+   "grade": "1",
+   "strand": "Geometry",
+   "code": "1.G.A (open and closed lines, inside and outside)",
+   "skill": "Tell an open line from a closed one, say what lies inside and outside its boundary, count crossings of the boundary and draw lines of both kinds"
+  },
+  {
+   "tp": "1:abacus-tens-ones",
+   "grade": "1",
+   "strand": "Number & Operations in Base Ten",
+   "code": "1.NBT.B.2 (the abacus with tens and ones)",
+   "skill": "Read and draw numbers to 30 on an abacus with a rod for tens and a rod for ones, change ten ones into one ten and fill in the table of tens and ones"
   }
  ]
 }

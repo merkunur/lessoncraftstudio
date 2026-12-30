@@ -4924,7 +4924,8 @@
           "nl": "geheimschrift",
           "no": "hemmelig-kode",
           "fi": "salakirjoitus",
-          "da": "hemmelig-kode"
+          "da": "hemmelig-kode",
+          "it": "codice-segreto"
         },
         "name": {
           "en": "Secret Code",
@@ -4933,7 +4934,8 @@
           "nl": "Geheimschrift",
           "no": "Hemmelig kode",
           "fi": "Salakirjoitus",
-          "da": "Hemmelig kode"
+          "da": "Hemmelig kode",
+          "it": "Codice segreto"
         }
       }
     },

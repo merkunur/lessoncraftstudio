@@ -11619,18 +11619,21 @@
     "1": {
       "fi": "Laske rahat ja päätä, riittääkö raha.",
       "sv": "Kunden betalar med en sedel. Räkna uppåt från priset till sedelns värde på tallinjen. Rita växeln och skriv hur många kronor kunden får tillbaka.",
-      "da": "Læg sedlerne sammen. Er der penge nok?"
+      "da": "Læg sedlerne sammen. Er der penge nok?",
+      "it": "Quale banconota basta? Cerchia la più piccola."
     },
     "2": {
       "fi": "Laske ostosten hinta ja vaihtoraha.",
       "sv": "Kunden betalar med en sedel. Räkna uppåt från priset till sedelns värde på tallinjen. Rita växeln och skriv hur många kronor kunden får tillbaka.",
-      "da": "Hvor mange penge får du tilbage?"
+      "da": "Hvor mange penge får du tilbage?",
+      "it": "Paghi con una banconota. Calcola il resto."
     },
     "3": {
       "en": "The customer pays with a bill. Count up from the price to the value of the bill on the number line. Draw the change with as few coins and bills as you can and write how many kronor the customer gets back.",
       "sv": "Kunden betalar med en sedel. Räkna uppåt från priset till sedelns värde på tallinjen. Rita växeln med så få mynt och sedlar som möjligt och skriv hur många kronor kunden får tillbaka.",
       "fi": "Maksa tasan mahdollisimman harvalla setelillä ja kolikolla.",
-      "da": "Betal det rigtige beløb med så få sedler som muligt."
+      "da": "Betal det rigtige beløb med så få sedler som muligt.",
+      "it": "Compra due cose. Quanto spendi e quanto resto ricevi?"
     }
   },
   "G2-632": {
@@ -11638,37 +11641,43 @@
       "en": "Count the kilogram weights and write how many kilograms the thing weighs. Then circle the right answer: does the thing weigh more or less than 1 kilogram?",
       "sv": "Räkna kilovikterna och skriv hur många kilogram saken väger. Ringa sedan in rätt svar: väger saken mer eller mindre än 1 kilogram?",
       "fi": "Katso, kumpi painaa enemmän, ja lue paino vaa’asta.",
-      "da": "Hvad er tungest, og hvor mange kilo viser vægten?"
+      "da": "Hvad er tungest, og hvor mange kilo viser vægten?",
+      "it": "Che cosa pesa di più? Guarda la bilancia e cerchia."
     },
     "2": {
       "fi": "Laske painoja punnusten ja tarinoiden avulla.",
       "sv": "Läs av vågarna och skriv hur många kilogram saken väger. Ringa sedan in rätt svar: väger saken mer eller mindre än 1 kilogram?",
-      "da": "Vægten er i balance. Regn med kilo."
+      "da": "Vægten er i balance. Regn med kilo.",
+      "it": "Leggi i pesi e calcola i chilogrammi."
     },
     "3": {
       "en": "Read the scales and write how many kilograms the thing weighs. Then look at the small balances with one kilogram weight and circle the right answer: more than, less than or about 1 kilogram.",
       "sv": "Läs av vågarna och skriv hur många kilogram saken väger. Titta sedan på de små vågarna med en kilovikt och ringa in rätt svar: mer än, mindre än eller ungefär 1 kilogram.",
       "fi": "Valitse sopivat punnukset ja päättele painot vihjeistä.",
-      "da": "Vælg de rigtige lodder, og tænk dig om."
+      "da": "Vælg de rigtige lodder, og tænk dig om.",
+      "it": "Scegli i pesi giusti. Poi risolvi i problemi."
     }
   },
   "G2-633": {
     "1": {
       "fr": "Trouve la durée sur la ligne du temps.",
       "fi": "Lue kaksi kelloa ja laske, montako minuuttia kului.",
-      "da": "Gæt, hvor lang tid det tager. Tag så tid."
+      "da": "Gæt, hvor lang tid det tager. Tag så tid.",
+      "it": "Leggi l’inizio e la fine. Quanti minuti dura?"
     },
     "2": {
       "fr": "Calcule la durée entre deux heures.",
       "fi": "Laske kesto alkamisajasta ja päättymisajasta.",
-      "da": "Vælg mellem sekunder, minutter og timer, og tag tid."
+      "da": "Vælg mellem sekunder, minutter og timer, og tag tid.",
+      "it": "Calcola la durata, anche quando comincia un’altra ora."
     },
     "3": {
       "en": "Write the time in words under each clock. Write how many hours and minutes it takes from the start to the end. Then circle the unit that fits best: seconds, minutes or hours.",
       "sv": "Skriv klockslaget med ord under varje klocka. Skriv hur många timmar och minuter det tar från start till slut. Ringa sedan in den enhet som passar bäst: sekunder, minuter eller timmar.",
       "fr": "Compare des durées, puis calcule une durée.",
       "fi": "Laske alkamisaika taaksepäin ja etsi virhe.",
-      "da": "Sæt efter tid, regn med sekunder, og find selv på ting at måle."
+      "da": "Sæt efter tid, regn med sekunder, og find selv på ting at måle.",
+      "it": "Trova quando comincia. Poi risolvi il problema."
     }
   },
   "G3-632": {
@@ -11778,17 +11787,20 @@
     "1": {
       "en": "Check the ways of the three children. A fourth child works out the same task, but there is a mistake in the way: tick the step where the mistake is and write it correctly. Then calculate with the helper task and in your own way.",
       "de": "Rechne die Wege der drei Kinder nach. Ein viertes Kind rechnet dieselbe Aufgabe, aber in seinem Rechenweg steckt ein Fehler: Kreuze den Schritt mit dem Fehler an und schreibe ihn richtig auf. Rechne dann mit der Hilfsaufgabe und auf deinem eigenen Weg.",
-      "da": "Regn det samme stykke på to måder."
+      "da": "Regn det samme stykke på to måder.",
+      "it": "Tre bambini calcolano in tre modi. Completa i passaggi."
     },
     "2": {
       "en": "Check the ways of the three children. There is a mistake in the fourth child's way: tick the step where the mistake is and write it correctly. Then calculate with the helper task: think whether you add or subtract at the end. Last, calculate in your own way.",
       "de": "Rechne die Wege der drei Kinder nach. Im Rechenweg des vierten Kindes steckt ein Fehler: Kreuze den Schritt mit dem Fehler an und schreibe ihn richtig auf. Rechne dann mit der Hilfsaufgabe: Überlege, ob du am Ende plus oder minus rechnest. Rechne zum Schluss auf deinem eigenen Weg.",
-      "da": "Regn på to måder, og find trinnet med fejlen."
+      "da": "Regn på to måder, og find trinnet med fejlen.",
+      "it": "Calcola con la strategia di due bambini."
     },
     "3": {
       "en": "Check the ways of the three children. There is a mistake in the fourth child's way: tick the step where the mistake is and write it correctly. Then calculate with the helper task: think whether you add or subtract at the end, and how much. Last, calculate in your own way.",
       "de": "Rechne die Wege der drei Kinder nach. Im Rechenweg des vierten Kindes steckt ein Fehler: Kreuze den Schritt mit dem Fehler an und schreibe ihn richtig auf. Rechne dann mit der Hilfsaufgabe: Überlege, ob du am Ende plus oder minus rechnest und wie viel. Rechne zum Schluss auf deinem eigenen Weg.",
-      "da": "Sammenlign tre måder, vælg en, og forklar hvorfor."
+      "da": "Sammenlign tre måder, vælg en, og forklar hvorfor.",
+      "it": "Trova il passaggio sbagliato. Poi calcola a modo tuo."
     }
   },
   "G2-636": {
@@ -12126,19 +12138,22 @@
       "en": "First estimate how long each thing is. Then measure and write the length in whole centimetres or whole metres. 1 cm and 10 cm at the top help you. Below, circle the unit that fits best for each thing in the pictures.",
       "sv": "Uppskatta först hur lång varje sak är. Mät sedan och skriv längden i hela centimeter eller hela meter. 1 cm och 10 cm överst hjälper dig. Ringa sist in den enhet som passar bäst för varje sak på bilderna.",
       "fi": "Onko esine alle vai yli metrin? Lue myös pituus viivaimesta.",
-      "da": "Hvor lang er tingen? Tænk på en meter, og aflæs linealen."
+      "da": "Hvor lang er tingen? Tænk på en meter, og aflæs linealen.",
+      "it": "Più di 1 metro o meno di 1 metro? Cerchia. Poi leggi il righello."
     },
     "2": {
       "en": "First estimate how long each thing is: write the number and the unit, cm or m. Then measure and write the length in whole centimetres or whole metres. Below, circle the unit that fits best for each thing in the pictures.",
       "sv": "Uppskatta först hur lång varje sak är: skriv talet och enheten, cm eller m. Mät sedan och skriv längden i hela centimeter eller hela meter. Ringa sist in den enhet som passar bäst för varje sak på bilderna.",
       "fi": "Valitse yksikkö, muunna ja mittaa oikeita esineitä.",
-      "da": "Skriv meter eller centimeter, gæt, og mål."
+      "da": "Skriv meter eller centimeter, gæt, og mål.",
+      "it": "Metri o centimetri? Cerchia. Poi cambia le misure."
     },
     "3": {
       "en": "First estimate how long each thing is: write the number and the unit, cm or m. Then measure and write the length in whole centimetres or whole metres, and how far apart your estimate and your measurement are. Below, circle the unit that fits best for each thing, and fill in the boxes.",
       "sv": "Uppskatta först hur lång varje sak är: skriv talet och enheten, cm eller m. Mät sedan och skriv längden i hela centimeter eller hela meter, och hur mycket din uppskattning och din mätning skiljer. Ringa sist in den enhet som passar bäst för varje sak, och fyll i rutorna.",
       "fi": "Arvioi ja mittaa, vertaa pituuksia ja etsi virhe.",
-      "da": "Gæt, og mål. Sammenlign længder, og find fejlen."
+      "da": "Gæt, og mål. Sammenlign længder, og find fejlen.",
+      "it": "Confronta le misure. Poi trova l’errore e misura tu."
     }
   },
   "G3-647": {
@@ -32516,21 +32531,24 @@
       "de": "Lies die Geschichte. Kreise ein, welche Fragen du mit Rechnen beantworten kannst. Rechne.",
       "sv": "Läs texten. Vilka frågor går att räkna ut? Kryssa i och räkna.",
       "fi": "Lue tilanne. Mihin kysymyksiin voit vastata sen avulla?",
-      "da": "Kan man finde svaret? Sæt ring om ja eller nej."
+      "da": "Kan man finde svaret? Sæt ring om ja eller nej.",
+      "it": "Puoi rispondere alla domanda? Cerchia sì o no."
     },
     "2": {
       "en": "Circle which questions you can answer by calculating. Work it out. Write your own maths question.",
       "de": "Kreise ein, welche Fragen du mit Rechnen beantworten kannst. Rechne. Schreibe eine eigene Rechenfrage.",
       "sv": "Läs texten. Vilka frågor går att räkna ut? Räkna och skriv en egen fråga.",
       "fi": "Lue tilanne. Keksi kysymys, laske ja vastaa.",
-      "da": "Find på et spørgsmål til hver historie, og regn."
+      "da": "Find på et spørgsmål til hver historie, og regn.",
+      "it": "Scrivi una domanda, l’operazione e la risposta."
     },
     "3": {
       "en": "Tick the story that fits the number sentence. Work it out. Make up your own word problem.",
       "de": "Kreuze die Geschichte an, die zur Aufgabe passt. Rechne. Erfinde eine eigene Sachaufgabe.",
       "sv": "Läs texten. Skriv egna frågor som går att räkna ut och svara på dem.",
       "fi": "Mikä tieto puuttuu? Keksi sitten tarina valmiiseen laskuun.",
-      "da": "Hvad mangler man at vide? Skriv også dine egne historier."
+      "da": "Hvad mangler man at vide? Skriv også dine egne historier.",
+      "it": "Quale dato manca? Poi inventa due problemi."
     }
   },
   "G2-962": {
@@ -32539,21 +32557,24 @@
       "de": "Starte bei S und geh die Pfeile. Kreise ein, wo du ankommst. Schreibe einen Weg mit Pfeilen.",
       "fr": "Lis le plan et complète les phrases.",
       "fi": "Kulje kartalla ohjeen mukaan. Mihin tulet?",
-      "da": "Følg vejen på kortet. Hvor kommer du hen?"
+      "da": "Følg vejen på kortet. Hvor kommer du hen?",
+      "it": "Segui le istruzioni sulla mappa. Dove arrivi?"
     },
     "2": {
       "en": "Read the way and circle where you arrive. Tick the sentence that describes the red way.",
       "de": "Lies den Weg und kreise ein, wo du ankommst. Kreuze an, welcher Satz den roten Weg beschreibt.",
       "fr": "Lis le plan du quartier et place un lieu.",
       "fi": "Täydennä ohje, joka kertoo piirretyn reitin.",
-      "da": "Se på vejen, og skriv, hvordan man går."
+      "da": "Se på vejen, og skriv, hvordan man går.",
+      "it": "Completa le istruzioni della strada disegnata."
     },
     "3": {
       "en": "Read the way and circle the goal. Tick the matching sentence. Draw a sketch of your way to school.",
       "de": "Lies den Weg und kreise das Ziel ein. Kreuze den passenden Satz an. Zeichne eine Skizze von deinem Schulweg.",
       "fr": "Suis un chemin sur le plan et trouve l’arrivée.",
       "fi": "Kirjoita itse ohje kartalle ja etsi lyhin reitti.",
-      "da": "Find vej i byen, og forklar den til en anden."
+      "da": "Find vej i byen, og forklar den til en anden.",
+      "it": "Scrivi tutta la strada, all’andata e al ritorno."
     }
   },
   "G2-963": {
@@ -32561,19 +32582,22 @@
       "en": "Circle: line segment, line or ray? Draw a line segment and a ray with a ruler.",
       "de": "Kreise ein: Strecke, Gerade oder Strahl? Zeichne mit dem Lineal eine Strecke und einen Strahl.",
       "fi": "Tunnista piste, jana ja suora ja piirrä janoja.",
-      "da": "Er det et punkt, et linjestykke eller en linje?"
+      "da": "Er det et punkt, et linjestykke eller en linje?",
+      "it": "Punto, retta o segmento? Cerchia il nome. Poi usa il righello."
     },
     "2": {
       "en": "Circle how the lines lie to each other. Tick the right angle using a folded paper angle.",
       "de": "Kreise ein, wie die Linien zueinander liegen. Kreuze mit dem Faltwinkel den rechten Winkel an.",
       "fi": "Nimeä, mittaa ja piirrä janoja ja suoria.",
-      "da": "Mål linjestykker, og tegn med lineal."
+      "da": "Mål linjestykker, og tegn med lineal.",
+      "it": "Misura i segmenti. Poi cerchia come sono messe le linee."
     },
     "3": {
       "en": "Circle the matching word. Draw a parallel line and a perpendicular line along the grid lines.",
       "de": "Kreise das passende Wort ein. Zeichne entlang der Kästchenlinien eine Parallele und eine Senkrechte.",
       "fi": "Tutustu puolisuoraan ja etsi kuvasta kaikki janat.",
-      "da": "Find parallelle og vinkelrette linjer."
+      "da": "Find parallelle og vinkelrette linjer.",
+      "it": "Conosci la semiretta e trova tutti i segmenti di una retta."
     }
   },
   "G2-964": {
@@ -32581,19 +32605,22 @@
       "en": "Tick the shape that comes next. Continue the pattern on the squared paper.",
       "de": "Kreuze an, welche Figur als Nächstes kommt. Zeichne das Muster auf dem Karopapier weiter.",
       "fi": "Piirrä samanlainen kuvio ja valitse sille tarkin nimi.",
-      "da": "Tegn den samme form ved siden af."
+      "da": "Tegn den samme form ved siden af.",
+      "it": "Copia le figure con il righello. Poi cerchia il nome giusto."
     },
     "2": {
       "en": "Count how long and how wide each shape is. Draw a square and a rectangle to size.",
       "de": "Zähle, wie lang und wie breit jede Figur ist. Zeichne ein Quadrat und ein Rechteck nach Maß.",
       "fi": "Piirrä kuvio mittojen mukaan ja täydennä puuttuva sivu.",
-      "da": "Tegn formerne med lineal, og skriv deres navne."
+      "da": "Tegn formerne med lineal, og skriv deres navne.",
+      "it": "Disegna le figure con le misure date. Conta i quadretti."
     },
     "3": {
       "en": "Tick the exactly copied shape. Copy a shape and make up your own pattern.",
       "de": "Kreuze die genau abgezeichnete Figur an. Zeichne eine Figur ab und erfinde ein eigenes Muster.",
       "fi": "Piirrä kuvio, kun tiedät vain ruutujen määrän tai kolme kärkeä.",
-      "da": "Tegn rektangler med et bestemt antal tern, og forklar."
+      "da": "Tegn rektangler med et bestemt antal tern, og forklar.",
+      "it": "Trova due rettangoli diversi e il vertice che manca."
     }
   },
   "G2-965": {
@@ -32630,21 +32657,24 @@
       "de": "Lies den Bauplan. Schreibe, wie viele Würfel es sind, und kreuze das passende Gebäude an.",
       "fr": "Écris combien de cubes sont sur chaque case.",
       "fi": "Laske kuutiot suunnitelmasta ja etsi rakennukseen sopiva suunnitelma.",
-      "da": "Se på byggetegningen, og tæl klodserne."
+      "da": "Se på byggetegningen, og tæl klodserne.",
+      "it": "Leggi la pianta. Quanti cubetti ci sono?"
     },
     "2": {
       "en": "Write the building plan for each building and how many cubes there are altogether.",
       "de": "Schreibe zu jedem Gebäude den Bauplan und wie viele Würfel es zusammen sind.",
       "fr": "Compte les cubes d’un pavé, étage par étage.",
       "fi": "Tee suunnitelma rakennuksesta ja lue valmista suunnitelmaa.",
-      "da": "Skriv, hvor mange klodser der står i hvert felt."
+      "da": "Skriv, hvor mange klodser der står i hvert felt.",
+      "it": "Guarda la costruzione e scrivi la sua pianta."
     },
     "3": {
       "en": "Write how many cubes are missing to make a cuboid. Draw cubes on the dot paper.",
       "de": "Schreibe, wie viele Würfel bis zum Quader fehlen. Zeichne Würfel im Punkteraster.",
       "fr": "Construis d’après le plan et compte.",
       "fi": "Katso rakennusta edestä ja tee omia suunnitelmia.",
-      "da": "Find ud af, hvordan bygningen ser ud forfra, og lav dine egne tegninger."
+      "da": "Find ud af, hvordan bygningen ser ud forfra, og lav dine egne tegninger.",
+      "it": "Che cosa vedi da davanti? Poi inventa due piante."
     }
   },
   "G2-968": {
@@ -32679,17 +32709,20 @@
     "1": {
       "en": "Convert euros to cents and cents to euros. Write how much money it is.",
       "de": "Wandle Euro in Cent um und Cent in Euro. Schreibe, wie viel Geld es ist.",
-      "fi": "Laske sentit ja täydennä yhteen euroon ja yhteen tuntiin."
+      "fi": "Laske sentit ja täydennä yhteen euroon ja yhteen tuntiin.",
+      "it": "Quanti centesimi? Quanti minuti? Conta e scrivi."
     },
     "2": {
       "en": "Convert hours to minutes and days to hours. Circle the unit that fits.",
       "de": "Wandle Stunden in Minuten um und Tage in Stunden. Kreise die passende Einheit ein.",
-      "fi": "Muunna eurot senteiksi ja tunnit minuuteiksi."
+      "fi": "Muunna eurot senteiksi ja tunnit minuuteiksi.",
+      "it": "Cambia euro e centesimi, ore e minuti."
     },
     "3": {
       "en": "Convert first, then write <, > or =. Circle who has more money.",
       "de": "Wandle zuerst um und setze dann <, > oder = ein. Kreise ein, wer mehr Geld hat.",
-      "fi": "Järjestä rahasummia ja aikoja ja etsi virhe."
+      "fi": "Järjestä rahasummia ja aikoja ja etsi virhe.",
+      "it": "Metti in ordine. Poi risolvi i problemi."
     }
   },
   "G2-971": {
@@ -32697,19 +32730,22 @@
       "en": "Circle the words. Read the bar chart and write the numbers.",
       "de": "Kreise die Fachwörter ein. Lies das Diagramm und schreibe die Zahlen.",
       "fi": "Laske kyselyn vastaukset ja väritä niistä pylväät.",
-      "da": "Tæl stregerne, og farv søjlerne."
+      "da": "Tæl stregerne, og farv søjlerne.",
+      "it": "Conta le stanghette, scrivi i numeri e colora il grafico."
     },
     "2": {
       "en": "Count the tally marks. Tick the matching bar chart and answer the questions.",
       "de": "Zähle die Striche. Kreuze das passende Diagramm an und beantworte die Fragen.",
       "fi": "Lue diagrammi. Mitä se kertoo, ja mitä se ei kerro?",
-      "da": "Se på diagrammet. Er sætningerne rigtige?"
+      "da": "Se på diagrammet. Er sætningerne rigtige?",
+      "it": "Il grafico lo dice? Cerchia sì o no."
     },
     "3": {
       "en": "Read the bar chart. Write your own questions and plan a survey with a tally chart.",
       "de": "Lies das Diagramm. Schreibe eigene Fragen und plane eine Umfrage mit Strichliste.",
       "fi": "Tee oma kysely, piirrä diagrammi ja kerro, mitä sait selville.",
-      "da": "Lav din egen undersøgelse, og tegn et søjlediagram."
+      "da": "Lav din egen undersøgelse, og tegn et søjlediagram.",
+      "it": "Fai la tua indagine, colora il grafico e scrivi due frasi."
     }
   },
   "G2-972": {
@@ -32730,17 +32766,20 @@
     "1": {
       "en": "Circle the word for the sign. Circle which operation fits the story.",
       "de": "Kreise das Wort zum Rechenzeichen ein. Kreise ein, welche Rechnung zur Geschichte passt.",
-      "fi": "Etsi vastauksen nimi ja sanaan sopiva lasku."
+      "fi": "Etsi vastauksen nimi ja sanaan sopiva lasku.",
+      "it": "Come si chiama il risultato? Cerchia il nome giusto."
     },
     "2": {
       "en": "Circle what fits. Write the turnaround fact and the inverse fact.",
       "de": "Kreise ein, was passt. Schreibe die Tauschaufgabe und die Umkehraufgabe.",
-      "fi": "Kirjoita laskun luvut oikean sanan alle."
+      "fi": "Kirjoita laskun luvut oikean sanan alle.",
+      "it": "Scrivi ogni numero sotto il suo nome."
     },
     "3": {
       "en": "Work out sums, differences, products and quotients. Write the terms under the numbers.",
       "de": "Rechne mit Summe, Differenz, Produkt und Quotient. Schreibe die Fachwörter unter die Zahlen.",
-      "fi": "Kirjoita lasku sanojen perusteella ja keksi luvut vihjeistä."
+      "fi": "Kirjoita lasku sanojen perusteella ja keksi luvut vihjeistä.",
+      "it": "Leggi gli indizi e trova i numeri."
     }
   },
   "G2-974": {
@@ -36191,21 +36230,24 @@
       "de": "Benenne die Teile von Tabelle und Diagramm und beantworte Fragen zu den Daten.",
       "fr": "Lis le graphique des pointures et réponds aux questions.",
       "fi": "Etsi luku riviltä ja sarakkeesta ja laske taulukon luvuilla.",
-      "da": "Find tallene i tabellen, og læg dem sammen."
+      "da": "Find tallene i tabellen, og læg dem sammen.",
+      "it": "Colora la riga e la colonna. Poi leggi la tabella."
     },
     "2": {
       "en": "Name the parts of the table, tell column charts from bar charts and ask your own question.",
       "de": "Benenne die Teile der Tabelle, unterscheide Säulen- und Balkendiagramm und stelle eine eigene Frage.",
       "fr": "Range les douze pointures dans le graphique. Puis lis-le.",
       "fi": "Lue pylväsdiagrammi ja kirjoita siitä oma kysymys.",
-      "da": "Se på søjlediagrammet, og stil dit eget spørgsmål."
+      "da": "Se på søjlediagrammet, og stil dit eget spørgsmål.",
+      "it": "Leggi il grafico e rispondi. Poi scrivi una domanda tu."
     },
     "3": {
       "en": "Name the parts of the chart, answer questions and ask two questions of your own.",
       "de": "Benenne die Teile des Diagramms, beantworte Fragen und stelle zwei eigene Fragen.",
       "fr": "Compare les pointures d’un CP et d’un CE1. Écris ce qui change.",
       "fi": "Vertaa taulukon lukuja ja keksi kysymyksiä, joihin taulukko vastaa.",
-      "da": "Her er svarene. Find de spørgsmål, der passer til tabellen."
+      "da": "Her er svarene. Find de spørgsmål, der passer til tabellen.",
+      "it": "Ecco la risposta: qual è la domanda?"
     }
   },
   "G2-941": {
@@ -36242,21 +36284,24 @@
       "de": "Finde alle Kombinationen aus Hosen und T-Shirts und finde den fehlenden Eisbecher.",
       "sv": "Hitta alla sätt att klä sig och alla glassar. Skriv de första bokstäverna.",
       "fi": "Väritä kaikki erilaiset asut. Laske, montako niitä on.",
-      "da": "Farv alle de sæt, man kan lave."
+      "da": "Farv alle de sæt, man kan lave.",
+      "it": "Colora tutte le combinazioni diverse."
     },
     "2": {
       "en": "Find all combinations in the table and all ice-cream cups with two scoops.",
       "de": "Finde alle Kombinationen in der Tabelle und alle Eisbecher mit zwei Kugeln.",
       "sv": "Hitta alla sätt att klä sig och alla glassar. Hur många blir det?",
       "fi": "Täydennä taulukko. Etsi kaikki parit ja se, joka puuttuu.",
-      "da": "Skriv alle par i en tabel, og find det, der mangler."
+      "da": "Skriv alle par i en tabel, og find det, der mangler.",
+      "it": "Scrivi tutte le combinazioni con le lettere."
     },
     "3": {
       "en": "Find all combinations and ice-cream cups from more flavours and count them.",
       "de": "Finde alle Kombinationen und Eisbecher aus mehr Sorten und zähle sie.",
       "sv": "Räkna ut hur många sätt det finns. Skriv alla glassar och förklara.",
       "fi": "Yhdistä kolme vaatetta. Laske tavat kertolaskulla.",
-      "da": "Vælg tre ting, find alle måder, og skriv et gangestykke."
+      "da": "Vælg tre ting, find alle måder, og skriv et gangestykke.",
+      "it": "Quante sono in tutto? Calcola e spiega."
     }
   },
   "G2-944": {
@@ -38137,19 +38182,22 @@
       "sv": "Läs problemet. Fortsätt i tabellen: gissa, räkna efter och ändra.",
       "en": "Read the problem. Go on in the table: guess, check and change.",
       "fi": "Korjaa valmista arvausta, kunnes se sopii. Rivejä voi jäädä tyhjäksi.",
-      "da": "Se på det første gæt. Ret det, til det passer."
+      "da": "Se på det første gæt. Ret det, til det passer.",
+      "it": "Prova un numero, controlla la somma e correggi."
     },
     "2": {
       "sv": "Läs problemet. Gissa, räkna efter och ändra tills det stämmer.",
       "en": "Read the problem. Guess, check and change until it works.",
       "fi": "Arvaa, kokeile ja korjaa, kunnes se sopii. Rivejä voi jäädä tyhjäksi.",
-      "da": "Find selv på et gæt, prøv det, og ret det."
+      "da": "Find selv på et gæt, prøv det, og ret det.",
+      "it": "Prova, controlla e correggi: due condizioni insieme."
     },
     "3": {
       "sv": "Lös problemen genom att gissa och pröva. Hitta sedan på ett eget.",
       "en": "Solve the problems by guessing and checking. Then make up your own.",
       "fi": "Etsi luvut, jotka sopivat molempiin tietoihin.",
-      "da": "Prøv dig frem, til begge oplysninger passer."
+      "da": "Prøv dig frem, til begge oplysninger passer.",
+      "it": "Trova i due numeri nascosti. Prova con ordine."
     }
   },
   "G3-006": {
@@ -42128,15 +42176,18 @@
   "G2-160": {
     "1": {
       "en": "Choose the unit and complete.",
-      "fr": "Choisis l’unité et complète."
+      "fr": "Choisis l’unité et complète.",
+      "it": "Centimetri, metri o chilometri? Cerchia la misura giusta."
     },
     "2": {
       "en": "Write a length with one or two units.",
-      "fr": "Écris une longueur avec une ou deux unités."
+      "fr": "Écris une longueur avec une ou deux unités.",
+      "it": "Cambia i metri in centimetri e i centimetri in metri."
     },
     "3": {
       "en": "Compare lengths and solve.",
-      "fr": "Compare des longueurs et résous."
+      "fr": "Compare des longueurs et résous.",
+      "it": "Confronta le misure e risolvi i problemi."
     }
   },
   "G2-161": {
@@ -42156,29 +42207,35 @@
   "G2-162": {
     "1": {
       "en": "Count the euros and the cents.",
-      "fr": "Compte les euros et les centimes."
+      "fr": "Compte les euros et les centimes.",
+      "it": "Conta gli euro, poi i centesimi."
     },
     "2": {
       "en": "Compare the two purses.",
-      "fr": "Compare les deux porte-monnaie."
+      "fr": "Compare les deux porte-monnaie.",
+      "it": "In quale borsellino ci sono più soldi? Conta e cerchia."
     },
     "3": {
       "en": "Prepare the exact amount.",
-      "fr": "Prépare la somme exacte."
+      "fr": "Prépare la somme exacte.",
+      "it": "Prepara i soldi giusti: disegna monete e banconote."
     }
   },
   "G2-163": {
     "1": {
       "en": "Read the price: euros and cents.",
-      "fr": "Lis le prix : euros et centimes."
+      "fr": "Lis le prix : euros et centimes.",
+      "it": "Leggi il prezzo: quanti euro e quanti centesimi?"
     },
     "2": {
       "en": "Write the price with a comma.",
-      "fr": "Écris le prix avec une virgule."
+      "fr": "Écris le prix avec une virgule.",
+      "it": "Scrivi il prezzo con la virgola."
     },
     "3": {
       "en": "Compare and order prices.",
-      "fr": "Compare et range des prix."
+      "fr": "Compare et range des prix.",
+      "it": "Metti in ordine i prezzi. Poi trova l’errore."
     }
   },
   "G2-164": {
@@ -42229,21 +42286,24 @@
       "fr": "Suis le programme et trouve l’arrivée.",
       "nl": "Wijs mee met je vinger en draai je blad als de robot draait.",
       "fi": "Aja ohjelma ja etsi puuttuva komento. Nokka näyttää, mihin robotti katsoo.",
-      "da": "Kør programmet. Hvor stopper robotten?"
+      "da": "Kør programmet. Hvor stopper robotten?",
+      "it": "Segui il programma. Dove arriva il robot?"
     },
     "2": {
       "en": "Choose the program that fits.",
       "fr": "Choisis le programme qui convient.",
       "nl": "Vul het stappenplan aan en verbeter de stap die niet klopt.",
       "fi": "Kirjoita ohjelma, joka vie robotin tavaran ruutuun. Nokka näyttää suunnan.",
-      "da": "Skriv et program, så robotten kommer frem."
+      "da": "Skriv et program, så robotten kommer frem.",
+      "it": "Scrivi il programma: il robot prende l’oggetto."
     },
     "3": {
       "en": "Write the program of the red path.",
       "fr": "Écris le programme du chemin rouge.",
       "nl": "Schrijf zelf een stappenplan en laat het uitproberen.",
       "fi": "Etsi ohjelmasta virhe ja kierrä harmaat ruudut. Nokka näyttää suunnan.",
-      "da": "Find fejlen i programmet, og skriv dit eget."
+      "da": "Find fejlen i programmet, og skriv dit eget.",
+      "it": "Trova il comando sbagliato. Poi gira intorno all’ostacolo."
     }
   },
   "G3-170": {
@@ -42930,29 +42990,35 @@
   "G1-923": {
     "1": {
       "en": "Make a ten and write the carry.",
-      "fr": "Fais une dizaine et écris la retenue."
+      "fr": "Fais une dizaine et écris la retenue.",
+      "it": "Segui i passi: calcola le unità, riporta la decina, calcola le decine."
     },
     "2": {
       "en": "See whether there is a carry, then calculate.",
-      "fr": "Regarde s’il y a une retenue, puis calcule."
+      "fr": "Regarde s’il y a une retenue, puis calcule.",
+      "it": "Calcola in colonna. Quando serve il riporto?"
     },
     "3": {
       "en": "Add three numbers and check additions.",
-      "fr": "Ajoute trois nombres et vérifie des additions."
+      "fr": "Ajoute trois nombres et vérifie des additions.",
+      "it": "Somma tre numeri in colonna. Poi controlla tre addizioni."
     }
   },
   "G2-168": {
     "1": {
       "en": "Find the hidden part, then calculate in your head.",
-      "fr": "Trouve la partie cachée, puis calcule de tête."
+      "fr": "Trouve la partie cachée, puis calcule de tête.",
+      "it": "Usa la somma per trovare le due sottrazioni. Poi cerca nella tabella."
     },
     "2": {
       "en": "Write the missing number.",
-      "fr": "Écris le nombre qui manque."
+      "fr": "Écris le nombre qui manque.",
+      "it": "Trova il numero che manca. Poi scrivi le quattro operazioni."
     },
     "3": {
       "en": "Complete the addition table with gaps.",
-      "fr": "Complète la table d’addition à trous."
+      "fr": "Complète la table d’addition à trous.",
+      "it": "Completa la tabella e trova il numero nascosto sul bordo."
     }
   },
   "K-126": {
@@ -47808,29 +47874,35 @@
   "G2-145": {
     "1": {
       "en": "Use the number sequences and the pictures.",
-      "fi": "Laske lukujonojen ja kuvien avulla."
+      "fi": "Laske lukujonojen ja kuvien avulla.",
+      "it": "Guarda le tabelline in alto e calcola."
     },
     "2": {
       "en": "Recall the products and solve the short stories.",
-      "fi": "Laske kertolaskuja ulkoa ja ratkaise pienet tarinat."
+      "fi": "Laske kertolaskuja ulkoa ja ratkaise pienet tarinat.",
+      "it": "Calcola a memoria. Poi risolvi i problemi."
     },
     "3": {
       "en": "Find the missing number, compare products and show the mistake.",
-      "fi": "Etsi puuttuva luku, vertaa tuloja ja näytä virhe."
+      "fi": "Etsi puuttuva luku, vertaa tuloja ja näytä virhe.",
+      "it": "Trova il fattore che manca e confronta."
     }
   },
   "G2-146": {
     "1": {
       "en": "Read the story, choose the right sign for the calculation and work it out.",
-      "fi": "Lue tarina, valitse oikea merkki valmiiseen laskuun ja laske."
+      "fi": "Lue tarina, valitse oikea merkki valmiiseen laskuun ja laske.",
+      "it": "Leggi il problema. Cerchia il segno e calcola."
     },
     "2": {
       "en": "Choose the sign and write the whole calculation yourself.",
-      "fi": "Valitse merkki ja kirjoita koko lasku itse."
+      "fi": "Valitse merkki ja kirjoita koko lasku itse.",
+      "it": "Scegli tra quattro segni. Scrivi l’operazione e la risposta."
     },
     "3": {
       "en": "Decide yourself which calculation solves the story. Sometimes you need two.",
-      "fi": "Päätä itse, millä laskulla tarina ratkeaa. Joskus tarvitset kaksi."
+      "fi": "Päätä itse, millä laskulla tarina ratkeaa. Joskus tarvitset kaksi.",
+      "it": "Disegna o pensa, poi scrivi l’operazione. A volte sono due."
     }
   },
   "G2-147": {
@@ -50141,6 +50213,48 @@
     "3": {
       "en": "Write the diary of an animal from a fable.",
       "it": "Scrivi il diario di un animale delle favole."
+    }
+  },
+  "G2-214": {
+    "1": {
+      "en": "Look at the two groups. Circle the right rule.",
+      "it": "Guarda i due gruppi. Cerchia la regola giusta."
+    },
+    "2": {
+      "en": "Find the rule and write the label.",
+      "it": "Scopri la regola e scrivi l’etichetta."
+    },
+    "3": {
+      "en": "The same numbers sorted in two ways: write the rules.",
+      "it": "Gli stessi numeri, divisi in due modi: scrivi le regole."
+    }
+  },
+  "G2-215": {
+    "1": {
+      "en": "Near or far? Put the things in order. Then estimate and count your steps.",
+      "it": "Vicino o lontano? Metti in ordine. Poi stima e conta i passi."
+    },
+    "2": {
+      "en": "Which body measure suits? Estimate and measure.",
+      "it": "Quale misura del corpo va bene? Stima e misura."
+    },
+    "3": {
+      "en": "How long is my step? Measure and work it out.",
+      "it": "Quanto è lungo il mio passo? Misura e calcola."
+    }
+  },
+  "G2-280": {
+    "1": {
+      "en": "Count the beads on each rod and write the number.",
+      "it": "Conta le palline di ogni asta e scrivi il numero."
+    },
+    "2": {
+      "en": "Draw the beads. Then write the number in digits.",
+      "it": "Disegna le palline. Poi scrivi il numero in cifre."
+    },
+    "3": {
+      "en": "Add and change: ten beads become one.",
+      "it": "Aggiungi e cambia: 10 palline diventano una."
     }
   }
 }

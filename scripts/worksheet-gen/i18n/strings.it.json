@@ -6743,5 +6743,139 @@
     "title": "Lingue sorelle: la stessa parola in molte lingue",
     "instruction": "Trova la stessa parola in francese.",
     "printTitle": "Lingue sorelle: la stessa parola in molte lingue"
+  },
+  "G1-923": {
+    "title": "Addizioni in colonna con il riporto, classe seconda",
+    "instruction": "Segui i passi: calcola le unità, riporta la decina, calcola le decine.",
+    "printTitle": "Addizioni in colonna con il riporto, classe seconda"
+  },
+  "G2-002": {
+    "title": "Problemi per tentativi: provo, controllo e correggo",
+    "instruction": "Prova un numero, controlla la somma e correggi.",
+    "printTitle": "Problemi per tentativi: provo, controllo e correggo"
+  },
+  "G2-145": {
+    "title": "Tabelline mescolate: 2, 3, 4, 5 e 10, classe seconda",
+    "instruction": "Guarda le tabelline in alto e calcola.",
+    "printTitle": "Tabelline mescolate: 2, 3, 4, 5 e 10, classe seconda"
+  },
+  "G2-146": {
+    "title": "Quale operazione? Problemi con + − × :",
+    "instruction": "Leggi il problema. Cerchia il segno e calcola.",
+    "printTitle": "Quale operazione? Problemi con + − × :"
+  },
+  "G2-160": {
+    "title": "Centimetri, metri o chilometri? Scelgo la misura",
+    "instruction": "Centimetri, metri o chilometri? Cerchia la misura giusta.",
+    "printTitle": "Centimetri, metri o chilometri? Scelgo la misura"
+  },
+  "G2-162": {
+    "title": "Euro e centesimi: conto i soldi nel borsellino",
+    "instruction": "Conta gli euro, poi i centesimi.",
+    "printTitle": "Euro e centesimi: conto i soldi nel borsellino"
+  },
+  "G2-163": {
+    "title": "I prezzi con la virgola: leggo e scrivo 2,05 €",
+    "instruction": "Leggi il prezzo: quanti euro e quanti centesimi?",
+    "printTitle": "I prezzi con la virgola: leggo e scrivo 2,05 €"
+  },
+  "G2-167": {
+    "title": "Coding sui quadretti: scrivo un programma per il robot",
+    "instruction": "Segui il programma. Dove arriva il robot?",
+    "printTitle": "Coding sui quadretti: scrivo un programma per il robot"
+  },
+  "G2-168": {
+    "title": "La tabella dell’addizione avanti e indietro",
+    "instruction": "Usa la somma per trovare le due sottrazioni. Poi cerca nella tabella."
+  },
+  "G2-214": {
+    "title": "Con quale regola? Scopro il criterio, classe seconda",
+    "instruction": "Guarda i due gruppi. Cerchia la regola giusta.",
+    "printTitle": "Con quale regola? Scopro il criterio, classe seconda"
+  },
+  "G2-215": {
+    "title": "Passi, braccia, spanne: stimo e misuro con il corpo",
+    "instruction": "Vicino o lontano? Metti in ordine. Poi stima e conta i passi.",
+    "printTitle": "Passi, braccia, spanne: stimo e misuro con il corpo"
+  },
+  "G2-280": {
+    "title": "L’abaco con tre aste: centinaia, decine, unità",
+    "instruction": "Conta le palline di ogni asta e scrivi il numero.",
+    "printTitle": "L’abaco con tre aste: centinaia, decine, unità"
+  },
+  "G2-631": {
+    "title": "Pago con le banconote e controllo il resto",
+    "instruction": "Quale banconota basta? Cerchia la più piccola.",
+    "printTitle": "Pago con le banconote e controllo il resto"
+  },
+  "G2-632": {
+    "title": "Il chilogrammo: peso e confronto, classe seconda",
+    "instruction": "Che cosa pesa di più? Guarda la bilancia e cerchia.",
+    "printTitle": "Il chilogrammo: peso e confronto, classe seconda"
+  },
+  "G2-633": {
+    "title": "Quanto dura? Problemi con l’orologio, classe seconda",
+    "instruction": "Leggi l’inizio e la fine. Quanti minuti dura?",
+    "printTitle": "Quanto dura? Problemi con l’orologio, classe seconda"
+  },
+  "G2-635": {
+    "title": "La mia strategia e la tua: calcolo a mente, classe seconda",
+    "instruction": "Tre bambini calcolano in tre modi. Completa i passaggi.",
+    "printTitle": "La mia strategia e la tua: calcolo a mente, classe seconda"
+  },
+  "G2-637": {
+    "title": "Metro e centimetro: stimo, poi misuro, classe seconda",
+    "instruction": "Più di 1 metro o meno di 1 metro? Cerchia. Poi leggi il righello.",
+    "printTitle": "Metro e centimetro: stimo, poi misuro, classe seconda"
+  },
+  "G2-940": {
+    "title": "Leggo una tabella: riga, colonna e la mia domanda",
+    "instruction": "Colora la riga e la colonna. Poi leggi la tabella.",
+    "printTitle": "Leggo una tabella: riga, colonna e la mia domanda"
+  },
+  "G2-943": {
+    "title": "Berretti e guanti: trovo tutte le combinazioni",
+    "instruction": "Colora tutte le combinazioni diverse.",
+    "printTitle": "Berretti e guanti: trovo tutte le combinazioni"
+  },
+  "G2-961": {
+    "title": "Problemi per la classe seconda: invento la domanda",
+    "instruction": "Puoi rispondere alla domanda? Cerchia sì o no.",
+    "printTitle": "Problemi per la classe seconda: invento la domanda"
+  },
+  "G2-962": {
+    "title": "Percorsi sulla mappa: seguo la strada e la racconto",
+    "instruction": "Segui le istruzioni sulla mappa. Dove arrivi?",
+    "printTitle": "Percorsi sulla mappa: seguo la strada e la racconto"
+  },
+  "G2-963": {
+    "title": "Punto, retta, semiretta e segmento, classe seconda",
+    "instruction": "Punto, retta o segmento? Cerchia il nome. Poi usa il righello.",
+    "printTitle": "Punto, retta, semiretta e segmento, classe seconda"
+  },
+  "G2-964": {
+    "title": "Disegno figure geometriche sul quaderno a quadretti",
+    "instruction": "Copia le figure con il righello. Poi cerchia il nome giusto.",
+    "printTitle": "Disegno figure geometriche sul quaderno a quadretti"
+  },
+  "G2-967": {
+    "title": "Costruzioni con i cubetti: la pianta vista dall’alto",
+    "instruction": "Leggi la pianta. Quanti cubetti ci sono?",
+    "printTitle": "Costruzioni con i cubetti: la pianta vista dall’alto"
+  },
+  "G2-970": {
+    "title": "100 centesimi e 60 minuti: due cambi diversi",
+    "instruction": "Quanti centesimi? Quanti minuti? Conta e scrivi.",
+    "printTitle": "100 centesimi e 60 minuti: due cambi diversi"
+  },
+  "G2-971": {
+    "title": "Un’indagine in classe: che cosa dice il grafico?",
+    "instruction": "Conta le stanghette, scrivi i numeri e colora il grafico.",
+    "printTitle": "Un’indagine in classe: che cosa dice il grafico?"
+  },
+  "G2-973": {
+    "title": "I termini delle operazioni: addendi, somma, fattori, prodotto",
+    "instruction": "Come si chiama il risultato? Cerchia il nome giusto.",
+    "printTitle": "I termini delle operazioni: addendi, somma, fattori, prodotto"
   }
 }

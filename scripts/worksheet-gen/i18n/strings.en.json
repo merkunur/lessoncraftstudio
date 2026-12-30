@@ -14589,5 +14589,17 @@
   "G3-253": {
     "title": "A diary page",
     "instruction": "Read the diary page and write one of your own."
+  },
+  "G2-214": {
+    "title": "Which rule? I find how things were sorted (Italian)",
+    "instruction": "Look at the two groups. Circle the right rule."
+  },
+  "G2-215": {
+    "title": "Steps, arms, hand spans: I estimate with my body (Italian)",
+    "instruction": "Near or far? Put the things in order. Then estimate and count your steps."
+  },
+  "G2-280": {
+    "title": "The abacus with three rods: hundreds, tens, ones (Italian)",
+    "instruction": "Count the beads on each rod and write the number."
   }
 }

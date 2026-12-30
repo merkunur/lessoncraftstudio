@@ -13563,6 +13563,27 @@
    "strand": "Writing",
    "code": "READINESS:diary-page",
    "skill": "Write a diary page with date and greeting, a fact of the day in the first person, and what one felt and thought about it"
+  },
+  {
+   "tp": "2:find-the-sorting-rule",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "2.MD.D (the rule behind a sorting or an order)",
+   "skill": "Find the rule by which numbers, figures or things are already sorted or put in order, write it on the label, give the reason and find the piece that breaks the rule"
+  },
+  {
+   "tp": "2:estimate-with-my-body",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "2.MD.A.3 (distances and rooms estimated from one's own body)",
+   "skill": "Estimate from the own place how many steps, open arms, spans or fingers a distance or a thing is, measure it, and turn steps into metres"
+  },
+  {
+   "tp": "2:abacus-hundreds",
+   "grade": "2",
+   "strand": "Number & Operations in Base Ten",
+   "code": "2.NBT.A.1 (the abacus with hundreds, tens and ones)",
+   "skill": "Read and draw numbers to 300 on an abacus with rods for hundreds, tens and ones, change ten beads into one on the next rod and explain the zero in 102"
   }
  ]
 }

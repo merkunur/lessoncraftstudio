@@ -2994,6 +2994,15 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - `late` in `scripts/sub-plans/lists/_lanes.js` may be a number (2 = after the lanes with late: true): a class added later chooses its sheets last, and no live pack moves.
 - Clock: writing 3 h 40 min, review 11 min, fix round with rehearsal 60 min, placing 50 min, release 22 min.
 
+## 2026-12-30 (4): Danish preschool complete, nature and society of 2. klasse; first units for Mexico and Brazil
+
+- LIVE: Danish sheets for society 2. klasse (735), preschool (780), nature 2. klasse (795); the preschool theme year: 45 weeks, 256 activities, guides, observation forms, plan of the year, page of the læreplan (209 Danish units). Text measured on the new pages: 0 findings.
+- LIVE: the first two units each for Mexico and Brazil with checks and substitute lessons, 135 measuring sheets, new homepage titles. With that every line of the ready list for Sunday is done.
+- Nature sheets 3. klasse (795) read and corrected, going out; society 3. klasse (1,050) corrected; units of 2. and 3. klasse in work.
+- Reviews of the morning: 28, 29, 24, 7 and 20 must; the author's own sweep with the list of the class below cut nature 3. klasse to 7.
+- Google: the alarm "nearly stopped visiting" was open. Checked: 0 of 39,608 sitemap pages blocked, no server errors, Cloudflare rules as in git, robots.txt 360 KB (limit 500). Most of the fall is the copies we closed on 24 December. Visits to pages FOR search also fell (about 2,900 on 25 and 26 December, 1,093 on the 29th): cause not found on our side, watch it. The alarm now counts only pages for search and fires below 40 % of the two-week average (ecb763241).
+- m/rel-units.sh leaves teaching points out that are not live yet (xw-filter), so a unit release no longer waits for running page batches.
+
 ## 2026-12-30 (3): the rehearsal, and Italian books 61 to 240 live
 - 15 agents, 03:02 to 05:06, about 100 units (7 to 8 % of the week). Table and Sunday's number (22) in HOLIDAY-RUN.md "The rehearsal".
 - LIVE c6c99070d: Italian Reading Room with 240 books, 24 overview pages, text fit 26 pages x 4 widths 0 findings. One line of the overview joined two words across a comma (build-hubs.js cured, no other language had it).

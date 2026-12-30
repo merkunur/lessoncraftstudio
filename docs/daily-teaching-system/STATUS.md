@@ -147,20 +147,20 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Danish (da)
 
-**Not complete. Open: Breadth like English · Curriculum lines · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines**
 
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 71, math 54, thinking 4, science 18, social 17 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 164 of 203 units, 1052 of 1327 lessons; short (lessons, band subject): 1-3 world 105/375, P theme 0/204 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 94 of 106 objectives taught or ruled out in 10 frameworks | ❌ |
+| Units (live, by subject) | literacy 71, math 54, thinking 4, science 18, social 17, theme 45 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 209 of 203 units, 1308 of 1327 lessons; short (lessons, band subject): 1-3 world 105/375 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 98 of 106 objectives taught or ruled out in 10 frameworks | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 164 of 164 | ✅ |
 | Checks of the year | math 12, literacy 12, science 6, social 6 | ✅ |
 | Placement checks | 9 | ✅ |
 | Sub plans (Vertretung etc.) | literacy 172, math 172, science 86, social 86 | ✅ |
-| Checklist / curriculum pages | 2 live; owed by the taught subjects: none (too few taught for a page: da/faelles-maal-natur-teknologi, da/faelles-maal-historie, da/faelles-maal-kristendomskundskab, da/faelles-maal-uddannelse-og-job) | ✅ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.da.md) | ❌ |
+| Checklist / curriculum pages | 3 live; owed by the taught subjects: none (too few taught for a page: da/faelles-maal-natur-teknologi, da/faelles-maal-historie, da/faelles-maal-kristendomskundskab, da/faelles-maal-uddannelse-og-job) | ✅ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -257,7 +257,7 @@ Prepared work in lcs-stage-d/stage-f: none
 
 **Part 9 legal (read only for Part 9):** `DECISION-2026-11-14.md`, `FACTS.md`, `parent-note.en.md`, `privacy-policy-section.en.md`, `school-data-processing-agreement.en.md`
 
-**Unit coverage and gaps per language:** `COVERAGE.de.md`, `COVERAGE.en.md`, `COVERAGE.fi.md`, `COVERAGE.fr.md`, `COVERAGE.nl.md`, `COVERAGE.no.md`, `COVERAGE.sv.md`, `GAPS.en.md`, `GAPS.sv.md`, `TEACHER-FINDINGS.sv.md`
+**Unit coverage and gaps per language:** `COVERAGE.da.md`, `COVERAGE.de.md`, `COVERAGE.en.md`, `COVERAGE.fi.md`, `COVERAGE.fr.md`, `COVERAGE.nl.md`, `COVERAGE.no.md`, `COVERAGE.sv.md`, `GAPS.en.md`, `GAPS.sv.md`, `TEACHER-FINDINGS.sv.md`
 
 **Copyable briefs for a new language (adapt → notes → review → fix):** `ADAPT-BRIEF.de.kita-themen.md`, `ADAPT-BRIEF.de.literacy-vorschule.md`, `ADAPT-BRIEF.de.sachunterricht.md`, `ADAPT-BRIEF.de.vorschule-math.md`, `ADAPT-BRIEF.fr.math.md`, `ADAPT-BRIEF.nl.math.md`, `ADAPT-BRIEF.no.math.md`, `FIX-BRIEF.fr.math.md`, `NOTES-BRIEF.fr.math.md`, `NOTES-BRIEF.nl.math.md`, `NOTES-BRIEF.no.math.md`, `REVIEW-BRIEF.fr.math.md`, `REVIEW-FIX-BRIEF.nl.math.md`, `REVIEW-FIX-BRIEF.no.math.md`
 

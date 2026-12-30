@@ -13381,6 +13381,13 @@
    "strand": "Art",
    "code": "READINESS:gaekkebrev",
    "skill": "Fold and cut a Danish Easter letter without a sender (gækkebrev), with a dot for every letter of the name and a small rhyme"
+  },
+  {
+   "tp": "2:denmark-cities-and-bridges",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:denmark-cities-and-bridges",
+   "skill": "Name the parts of Denmark, find five towns on a map and tell which bridge joins which land"
   }
  ]
 }

@@ -8214,5 +8214,245 @@
   "K-995": {
     "title": "Æg med mønster",
     "instruction": "Mønstret går ned ad ægget. Tegn videre i de tomme bånd."
+  },
+  "G1-635": {
+    "title": "Min månedagbog: Hvordan ser den ud i aften?",
+    "instruction": "Hvad hedder den? Forbind. Tegn Månen. Sæt ring om.",
+    "printTitle": "Min månedagbog: Hvordan ser den ud i aften?"
+  },
+  "G2-017": {
+    "title": "Hvem har været her? Gnavede kogler og andre spor",
+    "instruction": "Hvem har lavet sporet? Forbind. Tegn et spor.",
+    "printTitle": "Hvem har været her? Gnavede kogler og andre spor"
+  },
+  "G2-018": {
+    "title": "Hjerne, hjerte, lunger og mave: Hvor sidder de?",
+    "instruction": "Find organet på billedet. Skriv bogstavet. Hvad laver det? Sæt kryds.",
+    "printTitle": "Hjerne, hjerte, lunger og mave: Hvor sidder de?"
+  },
+  "G2-019": {
+    "title": "Derfor sover vi: min søvn i en uge",
+    "instruction": "Læs skemaet, og sæt kryds. Skriv, hvordan du sov. Tegn.",
+    "printTitle": "Derfor sover vi: min søvn i en uge"
+  },
+  "G2-023": {
+    "title": "Hvad rådner? Vi graver ned og graver op",
+    "instruction": "Hvad gætter du? Sæt kryds. Tegn, når I har gravet op. Sæt ring om.",
+    "printTitle": "Hvad rådner? Vi graver ned og graver op"
+  },
+  "G2-028": {
+    "title": "Danmark og Norden",
+    "instruction": "Hvilket bogstav har landet? Skriv. Hvis flag er det? Sæt kryds."
+  },
+  "G2-063": {
+    "title": "Jeg måler mig selv: højde, fod og hånd",
+    "instruction": "Mål din hånd og din fod. Hvilket mål kan passe? Sæt kryds.",
+    "printTitle": "Jeg måler mig selv: højde, fod og hånd"
+  },
+  "G2-064": {
+    "title": "Mælketænder og blivende tænder",
+    "instruction": "Tæl mælketænderne. Skriv 1, 2, 3 og 4 ved billederne. Skriv.",
+    "printTitle": "Mælketænder og blivende tænder"
+  },
+  "G2-065": {
+    "title": "Inde i en tand: emalje og nerve",
+    "instruction": "Find kronen, roden og emaljen. Skriv bogstavet. Sæt ring om.",
+    "printTitle": "Inde i en tand: emalje og nerve"
+  },
+  "G2-066": {
+    "title": "Vådt eller tørt? Bænkebideren vælger",
+    "instruction": "Tæl bænkebiderne, og skriv tallet. Sæt kryds. Sæt ring om.",
+    "printTitle": "Vådt eller tørt? Bænkebideren vælger"
+  },
+  "G2-067": {
+    "title": "Øje, øre, knurhår og følehorn: dyrenes sanser",
+    "instruction": "Hvilken sans hører til? Forbind.",
+    "printTitle": "Øje, øre, knurhår og følehorn: dyrenes sanser"
+  },
+  "G2-071": {
+    "title": "Vindfløj: Hvor kommer vinden fra?",
+    "instruction": "Læs pilen. Hvor kommer vinden fra? Sæt kryds. Skriv 1 til 5.",
+    "printTitle": "Vindfløj: Hvor kommer vinden fra?"
+  },
+  "G2-073": {
+    "title": "Batteri eller stikkontakt?",
+    "instruction": "Batteri eller stikkontakt? Sæt kryds. Er det rigtigt? Sæt ring om."
+  },
+  "G2-115": {
+    "title": "Vindmøllen: Vinden arbejder",
+    "instruction": "Skriv bogstavet ved hver del. Hvad gør møllen? Sæt kryds."
+  },
+  "G2-116": {
+    "title": "Vi bygger et dige: Hold havet ude",
+    "instruction": "Skriv bogstavet ved hver del af diget. Er det rigtigt? Sæt ring om.",
+    "printTitle": "Vi bygger et dige: Hold havet ude"
+  },
+  "G2-118": {
+    "title": "Sikker ved vandet: baderåd",
+    "instruction": "Er det sikkert? Sæt ring om. Hvad tager du med? Sæt kryds."
+  },
+  "G2-123": {
+    "title": "Fra ko til mælk, smør og ost",
+    "instruction": "Skriv 1, 2, 3 og 4. Er det lavet af mælk? Sæt ring om."
+  },
+  "G2-133": {
+    "title": "Forkølet, ondt i maven eller skoldkopper?",
+    "instruction": "Hvad fejler barnet? Forbind. Hjælper det? Sæt ring om.",
+    "printTitle": "Forkølet, ondt i maven eller skoldkopper?"
+  },
+  "G2-134": {
+    "title": "Vi laver grøntsagssuppe",
+    "instruction": "Skriv 1, 2, 3 og 4. Skal vi bruge det til suppen? Sæt ring om."
+  },
+  "G2-136": {
+    "title": "Vejrvarsler: Passer det?",
+    "instruction": "Læs, hvad man sagde før. Sæt kryds. Se selv på vejret, og skriv."
+  },
+  "G2-137": {
+    "title": "Livet på stranden",
+    "instruction": "Hvad hedder det? Forbind. Er det rigtigt? Sæt ring om."
+  },
+  "G2-199": {
+    "title": "Danmarks landsdele, byer og broer",
+    "instruction": "Hvad hedder stedet? Skriv. Tegn en stjerne, hvor skolen ligger. Sæt kryds.",
+    "printTitle": "Danmarks landsdele, byer og broer"
+  },
+  "G2-585": {
+    "title": "Hvilket stof holder dig tør?",
+    "instruction": "Holder det regnen ude? Sæt ring om. Tænk, og sæt kryds."
+  },
+  "G2-586": {
+    "title": "Skil ad, og byg noget nyt",
+    "instruction": "Hvilken del hører til tingen? Forbind. Kan det skilles ad? Sæt ring om."
+  },
+  "G2-595": {
+    "title": "Hvor smelter isterningen hurtigst?",
+    "instruction": "Gæt først. Læg isterningerne ud, og mål. Sæt ring om, og sæt kryds.",
+    "printTitle": "Hvor smelter isterningen hurtigst?"
+  },
+  "G2-596": {
+    "title": "Smelte og fryse igen",
+    "instruction": "Smelter det i solen? Sæt ring om. Tænk, og sæt kryds."
+  },
+  "G2-600": {
+    "title": "Frø på rejse",
+    "instruction": "Hvem eller hvad hjælper frøet? Sæt kryds. Er det rigtigt? Sæt ring om."
+  },
+  "G2-601": {
+    "title": "Humlebien og blomsten: bestøvning",
+    "instruction": "Hvem kan bære blomsterstøv? Sæt ring om. Skriv 1, 2, 3 og 4.",
+    "printTitle": "Humlebien og blomsten: bestøvning"
+  },
+  "G2-602": {
+    "title": "Hvor mange arter finder vi ved skolen?",
+    "instruction": "Læs skemaet fra 2. a, og skriv tallene. Tæl selv ude.",
+    "printTitle": "Hvor mange arter finder vi ved skolen?"
+  },
+  "G2-605": {
+    "title": "Rask på tre måder: krop, tanker og venner",
+    "instruction": "Hvad er det især godt for? Sæt kryds. Tegn.",
+    "printTitle": "Rask på tre måder: krop, tanker og venner"
+  },
+  "G2-682": {
+    "title": "Luft er ikke ingenting",
+    "instruction": "Er der luft i? Sæt ring om. Se på glasset i vandet. Sæt kryds."
+  },
+  "G2-691": {
+    "title": "Hvad opløses i vand?",
+    "instruction": "Opløses det i vand? Sæt ring om. Er det rigtigt? Sæt ring om."
+  },
+  "G2-693": {
+    "title": "Mindre affald i spisepausen",
+    "instruction": "Kan det bruges mange gange? Sæt ring om. Hvad gør du? Sæt kryds."
+  },
+  "G2-694": {
+    "title": "Spar på strøm og vand",
+    "instruction": "Sparer det strøm eller vand? Sæt ring om. Skal den bruge strøm?"
+  },
+  "G2-696": {
+    "title": "Planter på engen og i vejkanten",
+    "instruction": "Skriv bogstavet ved hver del. Er blomsten gul? Sæt ring om. Sæt kryds.",
+    "printTitle": "Planter på engen og i vejkanten"
+  },
+  "G2-698": {
+    "title": "Hvem spiser hvem? Fødekæder i skoven",
+    "instruction": "Hvem spiser hvem? Skriv 1, 2 og 3. Planter eller dyr? Sæt ring om.",
+    "printTitle": "Hvem spiser hvem? Fødekæder i skoven"
+  },
+  "G2-700": {
+    "title": "Tårnet, der bliver stående",
+    "instruction": "Se på tårnet, og sæt kryds. Godt eller usikkert? Sæt ring om. Tegn."
+  },
+  "G2-701": {
+    "title": "Vi bygger en bil, der kan rulle",
+    "instruction": "Kan det bruges som hjul? Sæt ring om. Skriv 1, 2, 3, 4 og 5.",
+    "printTitle": "Vi bygger en bil, der kan rulle"
+  },
+  "G2-742": {
+    "title": "Artsjagt i skoven: Hvem finder vi?",
+    "instruction": "Led i skoven. Sæt kryds ved det, I finder. Tegn et fund.",
+    "printTitle": "Artsjagt i skoven: Hvem finder vi?"
+  },
+  "G2-743": {
+    "title": "Smådyr i græsset: net og lup",
+    "instruction": "Tæl benene. Er det et insekt? Sæt ring om. Tænk, og sæt kryds."
+  },
+  "G2-744": {
+    "title": "Hvor bliver vandet af?",
+    "instruction": "Se på glassene. Skriv, hvor højt vandet står. Sæt kryds."
+  },
+  "G2-745": {
+    "title": "Vi renser snavset vand",
+    "instruction": "Se på filteret. Skriv bogstavet. Skriv 1, 2, 3, 4 og 5."
+  },
+  "G2-746": {
+    "title": "Enkle maskiner: vægtstang, hjul og skråplan",
+    "instruction": "Hjul eller skråplan? Sæt ring om. Hvad er lettest? Sæt kryds.",
+    "printTitle": "Enkle maskiner: vægtstang, hjul og skråplan"
+  },
+  "G2-753": {
+    "title": "Natur eller menneskers værk? Vi læser et landskab",
+    "instruction": "Natur eller mennesker? Sæt ring om. Tegn det samme sted to gange.",
+    "printTitle": "Natur eller menneskers værk? Vi læser et landskab"
+  },
+  "G2-800": {
+    "title": "Smitte og vacciner",
+    "instruction": "Stopper eller spreder det smitten? Sæt ring om. Skriv 1 til 5."
+  },
+  "G2-803": {
+    "title": "Hvad giver maden os?",
+    "instruction": "Læs boksen. Hvad giver maden? Sæt ring om. Tegn et måltid."
+  },
+  "G2-833": {
+    "title": "En rute på kortet",
+    "instruction": "Hvad betyder tegnet på kortet? Forbind. Følg ruten. Sæt kryds."
+  },
+  "G2-884": {
+    "title": "Pas på dine sanser",
+    "instruction": "Hvad passer det på? Forbind. Er det godt for sanserne? Sæt ring om."
+  },
+  "G2-885": {
+    "title": "Brug mindre, brug igen, sortér",
+    "instruction": "Hvor skal det hen? Sæt kryds. Hvad kan det blive til? Forbind.",
+    "printTitle": "Brug mindre, brug igen, sortér"
+  },
+  "G2-902": {
+    "title": "Vi læser termometeret",
+    "instruction": "Hvor mange grader? Sæt kryds. Hvad tager du på? Forbind."
+  },
+  "G2-903": {
+    "title": "Karseforsøget: Har planter brug for lys og vand?",
+    "instruction": "Hvad har karsen fået? Sæt kryds. Skriv 1, 2, 3, 4 og 5. Sæt ring om.",
+    "printTitle": "Karseforsøget: Har planter brug for lys og vand?"
+  },
+  "G2-904": {
+    "title": "Læge, lægevagt, tandlæge eller sundhedsplejerske?",
+    "instruction": "Hvem hjælper? Forbind. Arbejder en læge med det? Sæt ring om.",
+    "printTitle": "Læge, lægevagt, tandlæge eller sundhedsplejerske?"
+  },
+  "G3-718": {
+    "title": "Hvad er i sæson? Danske råvarer året rundt",
+    "instruction": "Gror det i Danmark? Sæt ring om. Hvor kommer det fra? Forbind.",
+    "printTitle": "Hvad er i sæson? Danske råvarer året rundt"
   }
 }

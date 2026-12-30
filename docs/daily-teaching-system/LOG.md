@@ -2987,6 +2987,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-30 (7): the first two Italian page batches are live (105 types, 1,860 sheets; 6e291c0ae)
+
+- it-lit-1 (class 1: letters, sounds, corsivo, dictation; 47 types, 990 sheets) and it-lit-k (5 anni: listening, telling, first sounds; 58 types, 870 sheets). One reviewer each (23 + 29 musts), one fix round, samples read by the lead; all 105 main pages answer live. Four Danish wording fixes went along.
+- New: `stage-p/publish/m/points-in.js <loc> <package>/POINTS.json` enters the new teaching points of a package (points, order, needs, crosswalk, "none" in the other countries); run it through `shared-put.js --exec`, then build-points and build-<loc>.
+- Trap: `da-batch.sh` WITHOUT `COMMITONLY=1` publishes the pages itself; `after-pages.sh` then finds them there and stops (TRIAL NOT CLEAN 0 0). Always `COMMITONLY=1 da-batch.sh`, then `after-pages.sh`. Two batches can share one release.
+- Safety lines are read in the official paper, not in a report about it (grapes: Ministero della Salute and ATS). No outside native teacher has read the pages.
+
 ## 2026-12-30 (6): DANISH IS COMPLETE (ca57c5e92)
 
 - LIVE: 22 units nature, history, religion, society 3. klasse (130 lessons, checks, 86 substitute lessons, 6 evaluations). Danish: 250 units, 1,551 lessons, 688 substitute lessons, 300 books, 7 curriculum pages. status.js: every row done. 34 pages x 4 widths measured: 0 findings.

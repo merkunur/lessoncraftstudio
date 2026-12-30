@@ -153,22 +153,20 @@
    "points": [
     {
      "strand": "literacy",
-     "point": "K:listen-and-follow-directions",
+     "point": "K:position-words",
      "id": "tema-former-byggeri",
-     "title": "Lyt, og farv: huset og bilen",
-     "goal": "Vi siger én ting ad gangen og giver barnet god tid til at lytte og vælge farve.",
-     "activity": "Leg »kongen befaler« med over, under og ved siden af.",
+     "title": "På, under og ved siden af",
+     "goal": "Vi siger ordene på, under og ved siden af, mens barnet selv står, ligger og kravler dér.",
+     "activity": "Leg »Kongen befaler« med på, under og ved siden af.",
      "types": [
-      "K-933"
-     ],
-     "copies": [
-      [
-       7
-      ]
+      "K-064"
      ],
      "lines": [
-      "DPL.3.4",
-      "DPL.5.11"
+      "DPL.5.12",
+      "DPL.3.4"
+     ],
+     "pages": [
+      "placering-former-k064"
      ]
     },
     {
@@ -185,7 +183,7 @@
       "geometriske-figurer-let-k371-4"
      ],
      "lines": [
-      "DPL.1.1"
+      "DPL.5.12"
      ]
     },
     {
@@ -418,7 +416,10 @@
      "lines": [
       "DPL.3.6",
       "DPL.4.M1"
-     ]
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k423-2": "Efterårsblade"
+     }
     }
    ]
   },
@@ -474,7 +475,7 @@
      "strand": "math",
      "point": "K:weigh-with-a-balance",
      "id": "tema-stor-lille-tung-let",
-     "title": "Vippen og vægten: hvem er tungest?",
+     "title": "Vippen og vægten: hvad vejer mest?",
      "goal": "Vi vejer med en bøjle, en vippe og en digital køkkenvægt og undrer os over tallet sammen med børnene.",
      "activity": "Hæng en pose i hver ende af bøjlen. Hvad sker der?",
      "types": [
@@ -487,8 +488,8 @@
      ],
      "lines": [
       "DPL.5.11",
-      "DPL.5.M2",
-      "DPL.5.9"
+      "DPL.5.10",
+      "DPL.5.M2"
      ]
     },
     {
@@ -670,18 +671,18 @@
      "point": "P:kitchen-lab",
      "id": "tema-butik-spil",
      "title": "Opskriften i billeder",
-     "goal": "Vi lader børnene måle op, røre og smage og følger billederne i deres tempo.",
+     "goal": "Vi lader børnene måle op og røre og følger billederne i deres tempo. Vi smager, når det er bagt.",
      "activity": "To skeer, en kop, rør rundt: hvad skete der med dejen?",
      "types": [
       "K-796"
      ],
      "copies": [
       [
-       6,
+       9,
        "3 år"
       ],
       [
-       1,
+       4,
        "4 år"
       ]
      ],
@@ -703,7 +704,7 @@
      ],
      "copies": [
       [
-       7
+       6
       ]
      ],
      "lines": [

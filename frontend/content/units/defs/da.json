@@ -12610,6 +12610,4461 @@
     }
    ],
    "weeks": 4
+  },
+  {
+   "id": "dap-velkommen",
+   "slug": "velkommen-i-boernehaven",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "August",
+   "title": "Velkommen i børnehaven",
+   "metaTitle": "Velkommen i børnehaven: tema om opstart, 3–5 år",
+   "metaDescription": "Opstart i børnehaven: 6 aktiviteter om navne, min egen krog, hvem der er her i dag, håndvask og vejen til gyngen, så nye børn hurtigt finder sig til rette.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-velkommen",
+     "pages": [
+      "miniboeger-k629-palegepladsen",
+      "miniboeger-k631-palegepladsen"
+     ],
+     "titles": {
+      "miniboeger-k629-palegepladsen": "Minibog: På legepladsen",
+      "miniboeger-k631-palegepladsen": "Læs og snak: På legepladsen"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:greet-ask-and-tell",
+     "id": "K:greet-ask-and-tell#tema-velkommen",
+     "pages": [
+      "alt-om-mig-let-k922-7"
+     ],
+     "standards": [
+      "DPL.2.3",
+      "DPL.3.2",
+      "DPL.2.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "P:how-many-are-we#tema-velkommen",
+     "pages": [
+      "tael-billeder-let-k157-7",
+      "tael-billeder-k157-2"
+     ],
+     "titles": {
+      "tael-billeder-let-k157-7": "Hvor mange er vi i dag? (3 år)",
+      "tael-billeder-k157-2": "Hvor mange er vi i dag? (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.2.1"
+     ],
+     "standardsRel": {
+      "DPL.2.1": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "P:my-coat-hook",
+     "id": "P:my-coat-hook#tema-velkommen",
+     "pages": [
+      "find-par-let-k149-6",
+      "find-par-k149"
+     ],
+     "titles": {
+      "find-par-let-k149-6": "Min krog og mit billede (3 år)",
+      "find-par-k149": "Min krog og mit billede (4 år)"
+     },
+     "standards": [
+      "DPL.3.5",
+      "DPL.2.1"
+     ],
+     "standardsRel": {
+      "DPL.2.1": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:hygiene-habits",
+     "id": "K:hygiene-habits#tema-velkommen",
+     "pages": [
+      "hygiejne-og-gode-vaner-k382"
+     ],
+     "standards": [
+      "DPL.4.1",
+      "DPL.4.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-velkommen",
+     "pages": [
+      "labyrintopgaver-let-k406-4"
+     ],
+     "titles": {
+      "labyrintopgaver-let-k406-4": "Hjælp pigen hen til gyngen"
+     },
+     "standards": [
+      "DPL.1.1"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-mig",
+   "slug": "det-er-mig-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "August",
+   "title": "Det er mig",
+   "metaTitle": "Det er mig: tema om barnet selv i børnehaven, 3–5 år",
+   "metaDescription": "Tema om mig selv i børnehaven: 5 aktiviteter med spejl, yndlingsting, mit værelse og min egen krop, hvor hvert barn viser, hvem det er, på sin egen måde.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-mig",
+     "pages": [
+      "miniboeger-k629-mitvaerelse",
+      "miniboeger-k631-mitvaerelse"
+     ],
+     "titles": {
+      "miniboeger-k629-mitvaerelse": "Minibog: Mit værelse",
+      "miniboeger-k631-mitvaerelse": "Læs og snak: Mit værelse"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#tema-mig",
+     "pages": [
+      "alt-om-mig-k323-2"
+     ],
+     "standards": [
+      "DPL.1.M1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:human-body",
+     "id": "K:human-body#tema-mig",
+     "pages": [
+      "kroppens-dele-k360"
+     ],
+     "standards": [
+      "DPL.4.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:me-and-a-friend",
+     "id": "K:me-and-a-friend#tema-mig",
+     "pages": [
+      "alt-om-mig-let-k750-7"
+     ],
+     "standards": [
+      "DPL.1.M1",
+      "DPL.2.M2",
+      "DPL.1.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:human-body",
+     "id": "K:human-body#tema-mig-ansigt",
+     "pages": [
+      "alt-om-mig-let-k344"
+     ],
+     "standards": [
+      "DPL.4.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-venner",
+   "slug": "venner-og-leg-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Venner og leg",
+   "metaTitle": "Venner og leg: tema om venskab i børnehaven, 3–5 år",
+   "metaDescription": "Tema om venskab i børnehaven: 6 aktiviteter om at se på først og være med bagefter, spørge om lov til at lege med, sige gode ord og vise en leg til de andre.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-venner",
+     "pages": [
+      "miniboeger-k629-enlegeaftale",
+      "miniboeger-k631-enlegeaftale"
+     ],
+     "titles": {
+      "miniboeger-k629-enlegeaftale": "Minibog: En legeaftale",
+      "miniboeger-k631-enlegeaftale": "Læs og snak: En legeaftale"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:kind-words",
+     "id": "K:kind-words#tema-venner",
+     "pages": [
+      "foelelser-let-k709-7"
+     ],
+     "standards": [
+      "DPL.2.2",
+      "DPL.2.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:what-is-missing",
+     "id": "K:what-is-missing#tema-venner",
+     "pages": [
+      "find-forskellen-let-k768-6",
+      "find-forskellen-k768"
+     ],
+     "titles": {
+      "find-forskellen-let-k768-6": "Hvad er væk? Huskeleg (3 år)",
+      "find-forskellen-k768": "Hvad er væk? Huskeleg (4 år)"
+     },
+     "standards": [
+      "DPL.1.1"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "P:look-first-then-join",
+     "id": "P:look-first-then-join#tema-venner",
+     "pages": [
+      "foelelser-let-k176-6",
+      "foelelser-k176"
+     ],
+     "titles": {
+      "foelelser-let-k176-6": "Kig først, vær med bagefter (3 år)",
+      "foelelser-k176": "Kig først, vær med bagefter (4 år)"
+     },
+     "standards": [
+      "DPL.1.9",
+      "DPL.2.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:making-a-new-friend",
+     "id": "K:making-a-new-friend#tema-venner",
+     "pages": [
+      "hygiejne-og-gode-vaner-let-k807-7"
+     ],
+     "standards": [
+      "DPL.2.3",
+      "DPL.2.5",
+      "DPL.2.M1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "K:teach-a-game#tema-venner",
+     "pages": [
+      "laes-og-goer-let-k086-8"
+     ],
+     "standards": [
+      "DPL.2.5",
+      "DPL.3.M2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-host",
+   "slug": "aebler-og-hoest-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Æbler og høst",
+   "metaTitle": "Æbler og høst i børnehaven: tema for september, 3–5 år",
+   "metaDescription": "Høsttema i børnehaven: 6 aktiviteter, hvor vi smager på æbler, tæller på høstbordet, koger æblemos, sorterer grøntsager og tegner et stort og et lille æble.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-host",
+     "pages": [
+      "miniboeger-k629-frugtiskalen",
+      "miniboeger-k631-frugtiskalen"
+     ],
+     "titles": {
+      "miniboeger-k629-frugtiskalen": "Minibog: Frugt i skålen",
+      "miniboeger-k631-frugtiskalen": "Læs og snak: Frugt i skålen"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#tema-host",
+     "pages": [
+      "ordkort-med-billeder-let-grontsager-k324-89"
+     ],
+     "standards": [
+      "DPL.3.6",
+      "DPL.3.5"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches",
+      "DPL.3.5": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "P:harvest-table-count",
+     "id": "P:harvest-table-count#tema-host",
+     "pages": [
+      "tael-billeder-let-k984-6",
+      "tael-billeder-k984"
+     ],
+     "titles": {
+      "tael-billeder-let-k984-6": "Høstbordet: hvor mange er der? (3 år)",
+      "tael-billeder-k984": "Høstbordet: hvor mange er der? (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "P:kitchen-lab#tema-host",
+     "pages": [
+      "tael-billeder-let-k796-7",
+      "tael-billeder-k796-2"
+     ],
+     "titles": {
+      "tael-billeder-let-k796-7": "Opskriften i billeder (3 år)",
+      "tael-billeder-k796-2": "Opskriften i billeder (4 år)"
+     },
+     "standards": [
+      "DPL.5.M2",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:fruit-vegetable",
+     "id": "K:fruit-vegetable#tema-host",
+     "pages": [
+      "sorter-i-naturen-let-k202-2"
+     ],
+     "standards": [
+      "DPL.5.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-host",
+     "pages": [
+      "tegn-efter-stregerne-let-k432-3"
+     ],
+     "standards": [
+      "DPL.3.6",
+      "DPL.4.M1"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches",
+      "DPL.4.M1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-skov",
+   "slug": "efteraar-i-skoven-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Tur i skoven",
+   "metaTitle": "Efterår i skoven: tema for børnehaven, 3–5 år",
+   "metaDescription": "Efterårstema i børnehaven: 5 aktiviteter til skovturen med skovbingo, gåder om det, vi finder, svampe, vi kun kigger på, og egernets vej hen til koglen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:describe-and-say-more",
+     "id": "K:describe-and-say-more#tema-skov",
+     "pages": [
+      "gaet-ordet-let-k928-7"
+     ],
+     "standards": [
+      "DPL.3.4",
+      "DPL.3.M2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:autumn-finds-sort",
+     "id": "K:autumn-finds-sort#tema-skov",
+     "pages": [
+      "sorter-i-naturen-let-k745-7"
+     ],
+     "standards": [
+      "DPL.5.M1",
+      "DPL.5.2",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:mushroom-show-an-adult",
+     "id": "P:mushroom-show-an-adult#tema-skov",
+     "pages": [
+      "hygiejne-og-gode-vaner-let-k145-6",
+      "hygiejne-og-gode-vaner-k145"
+     ],
+     "titles": {
+      "hygiejne-og-gode-vaner-let-k145-6": "Svampe: Kig, og vis en voksen (3 år)",
+      "hygiejne-og-gode-vaner-k145": "Svampe: Kig, og vis en voksen (4 år)"
+     },
+     "standards": [
+      "DPL.5.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:our-tree-through-the-year",
+     "id": "K:our-tree-through-the-year#tema-skov",
+     "pages": [
+      "de-fire-aarstider-let-k962-6",
+      "de-fire-aarstider-k962"
+     ],
+     "titles": {
+      "de-fire-aarstider-let-k962-6": "Vores træ året rundt (3 år)",
+      "de-fire-aarstider-k962": "Vores træ året rundt (4 år)"
+     },
+     "standards": [
+      "DPL.5.3",
+      "DPL.5.2",
+      "DPL.5.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-skov",
+     "pages": [
+      "labyrintopgaver-let-k405-4"
+     ],
+     "titles": {
+      "labyrintopgaver-let-k405-4": "Hjælp egernet hen til koglen"
+     },
+     "standards": [
+      "DPL.1.1"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-skovdyr",
+   "slug": "skovens-dyr-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Skovens dyr",
+   "metaTitle": "Skovens dyr: tema for børnehaven, 3–5 år",
+   "metaDescription": "Tema om skovens dyr i børnehaven: 5 aktiviteter om pindsvinet i haven, dyrenes hjem og skygger, hvordan dyrene gør klar til vinter, og hvordan ræven lister.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-skovdyr",
+     "pages": [
+      "miniboeger-k629-pindsvinetihaven",
+      "miniboeger-k631-pindsvinetihaven"
+     ],
+     "titles": {
+      "miniboeger-k629-pindsvinetihaven": "Minibog: Pindsvinet i haven",
+      "miniboeger-k631-pindsvinetihaven": "Læs og snak: Pindsvinet i haven"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#tema-skovdyr",
+     "pages": [
+      "find-par-skovdyr-k057-5"
+     ],
+     "standards": [
+      "DPL.5.12"
+     ],
+     "standardsRel": {
+      "DPL.5.12": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "K:animal-groups-homes#tema-skovdyr",
+     "pages": [
+      "dyrs-levesteder-k383"
+     ],
+     "standards": [
+      "DPL.5.2",
+      "DPL.5.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animals-prepare-for-winter",
+     "id": "K:animals-prepare-for-winter#tema-skovdyr",
+     "pages": [
+      "find-par-i-naturen-let-k963-7"
+     ],
+     "standards": [
+      "DPL.5.3",
+      "DPL.5.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "K:act-out-verbs#tema-skovdyr",
+     "pages": [
+      "synonymer-let-k935-8"
+     ],
+     "standards": [
+      "DPL.3.4",
+      "DPL.4.9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-regn",
+   "slug": "regn-og-blaest-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Regn og blæst",
+   "metaTitle": "Regn og blæst: efterårstema i børnehaven, 3–5 år",
+   "metaDescription": "Tema om efterårsvejr i børnehaven: 5 aktiviteter med vandpytter, spande i regnen, drager og papirstykker i vinden, vejrkort og historien om en paraply.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-regn",
+     "pages": [
+      "miniboeger-k629-detblaeser",
+      "miniboeger-k631-detblaeser"
+     ],
+     "titles": {
+      "miniboeger-k629-detblaeser": "Minibog: Det blæser",
+      "miniboeger-k631-detblaeser": "Læs og snak: Det blæser"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "K:which-holds-more#tema-regn",
+     "pages": [
+      "maaling-let-k885-7",
+      "maaling-k885-2"
+     ],
+     "titles": {
+      "maaling-let-k885-7": "Hvor er der plads til mest vand? (3 år)",
+      "maaling-k885-2": "Hvor er der plads til mest vand? (4 år)"
+     },
+     "standards": [
+      "DPL.5.9",
+      "DPL.5.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-temperature",
+     "id": "K:weather-temperature#tema-regn",
+     "pages": [
+      "vejrsymboler-let-k356-2"
+     ],
+     "standards": [
+      "DPL.5.3",
+      "DPL.5.M2",
+      "DPL.5.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:wind-watch",
+     "id": "K:wind-watch#tema-regn",
+     "pages": [
+      "vejrsymboler-let-k688-7"
+     ],
+     "standards": [
+      "DPL.5.8",
+      "DPL.5.M2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-regn",
+     "pages": [
+      "tegn-efter-stregerne-let-k424-6"
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k424-6": "En blæsende dag"
+     },
+     "standards": [
+      "DPL.3.6",
+      "DPL.4.M1"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches",
+      "DPL.4.M1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-mad",
+   "slug": "mad-fra-jord-til-bord-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Mad fra jord til bord",
+   "metaTitle": "Mad fra jord til bord: tema for børnehaven, 3–5 år",
+   "metaDescription": "Madtema i børnehaven: 6 aktiviteter, hvor vi koger suppe, smører rugbrød, vejer grøntsager på køkkenvægten, dækker bord og ser, hvor maden kommer fra.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-mad",
+     "pages": [
+      "miniboeger-k629-vikogersuppe",
+      "miniboeger-k631-vikogersuppe"
+     ],
+     "titles": {
+      "miniboeger-k629-vikogersuppe": "Minibog: Vi koger suppe",
+      "miniboeger-k631-vikogersuppe": "Læs og snak: Vi koger suppe"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:numbered-steps-how-to",
+     "id": "K:numbered-steps-how-to#tema-mad",
+     "pages": [
+      "laes-og-goer-let-k947-8"
+     ],
+     "standards": [
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:kitchen-scale",
+     "id": "P:kitchen-scale#tema-mad",
+     "pages": [
+      "maaling-let-g1156-6",
+      "maaling-g1156"
+     ],
+     "titles": {
+      "maaling-let-g1156-6": "Køkkenvægten: hvad er tungest? (3 år)",
+      "maaling-g1156": "Køkkenvægten: hvad er tungest? (4 år)"
+     },
+     "standards": [
+      "DPL.5.10",
+      "DPL.5.11",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:shared-meal",
+     "id": "K:shared-meal#tema-mad",
+     "pages": [
+      "placering-let-k969-7"
+     ],
+     "standards": [
+      "DPL.2.6",
+      "DPL.2.1"
+     ],
+     "standardsRel": {
+      "DPL.2.1": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:from-the-farm-not-the-factory",
+     "id": "K:from-the-farm-not-the-factory#tema-mad",
+     "pages": [
+      "raekkefoelge-og-livscyklusser-let-k094-7"
+     ],
+     "standards": [
+      "DPL.5.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-mad",
+     "pages": [
+      "tegn-efter-stregerne-let-k420-2"
+     ],
+     "standards": [
+      "DPL.3.6"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-hjaelp",
+   "slug": "hvem-hjaelper-os-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Hvem hjælper os?",
+   "metaTitle": "Hvem hjælper os? Tema om brandbil og 1-1-2, 3–5 år",
+   "metaDescription": "Tema om dem, der hjælper: 6 aktiviteter om brandbilen, brandfolkenes udstyr, at ringe 1-1-2 sammen med en voksen og alle de jobs, som børnene ser omkring sig.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-hjaelp",
+     "pages": [
+      "miniboeger-k629-bilerpavejen",
+      "miniboeger-k631-bilerpavejen"
+     ],
+     "titles": {
+      "miniboeger-k629-bilerpavejen": "Minibog: Biler på vejen",
+      "miniboeger-k631-bilerpavejen": "Læs og snak: Biler på vejen"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:category-sort",
+     "id": "K:category-sort#tema-hjaelp",
+     "pages": [
+      "sorter-i-grupper-koretojer-k042"
+     ],
+     "standards": [
+      "DPL.5.11",
+      "DPL.3.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:fire-brigade-kit",
+     "id": "P:fire-brigade-kit#tema-hjaelp",
+     "pages": [
+      "sorter-i-naturen-let-k994-6",
+      "sorter-i-naturen-k994"
+     ],
+     "titles": {
+      "sorter-i-naturen-let-k994-6": "Hvad bruger brandfolkene? (3 år)",
+      "sorter-i-naturen-k994": "Hvad bruger brandfolkene? (4 år)"
+     },
+     "standards": [
+      "DPL.3.4",
+      "DPL.1.2"
+     ],
+     "standardsRel": {
+      "DPL.3.4": "teaches",
+      "DPL.1.2": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:emergency-112",
+     "id": "K:emergency-112#tema-hjaelp",
+     "pages": [
+      "sorter-i-naturen-let-k970-7"
+     ],
+     "standards": [
+      "DPL.3.2",
+      "DPL.2.6"
+     ],
+     "standardsRel": {
+      "DPL.3.2": "teaches",
+      "DPL.2.6": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:community-helpers",
+     "id": "K:community-helpers#tema-hjaelp",
+     "pages": [
+      "find-par-i-naturen-let-k213-6"
+     ],
+     "standards": [
+      "DPL.3.4"
+     ],
+     "standardsRel": {
+      "DPL.3.4": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-hjaelp",
+     "pages": [
+      "labyrintopgaver-let-k405-8"
+     ],
+     "titles": {
+      "labyrintopgaver-let-k405-8": "Hjælp brandmanden hen til brandbilen"
+     },
+     "standards": [
+      "DPL.1.1"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-moerke",
+   "slug": "lys-i-moerket-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Lys i mørket",
+   "metaTitle": "Lys i mørket: tema om lys, skygge og refleks, 3–5 år",
+   "metaDescription": "Novembertema i børnehaven: 5 aktiviteter med lommelygte, skygger på væggen, reflekser, dag og nat og uglen, der flyver hjem, når det er blevet mørkt.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-moerke",
+     "pages": [
+      "miniboeger-k629-mincykel",
+      "miniboeger-k631-mincykel"
+     ],
+     "titles": {
+      "miniboeger-k629-mincykel": "Minibog: Min cykel",
+      "miniboeger-k631-mincykel": "Læs og snak: Min cykel"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:day-night",
+     "id": "K:day-night#tema-moerke",
+     "pages": [
+      "sorter-i-naturen-let-k208-2"
+     ],
+     "standards": [
+      "DPL.5.3",
+      "DPL.5.11"
+     ],
+     "standardsRel": {
+      "DPL.5.11": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "P:be-seen",
+     "id": "P:be-seen#tema-moerke",
+     "pages": [
+      "faerdselslaere-let-k997-6",
+      "faerdselslaere-k997"
+     ],
+     "titles": {
+      "faerdselslaere-let-k997-6": "Refleksen lyser, når lyset rammer den (3 år)",
+      "faerdselslaere-k997": "Refleksen lyser, når lyset rammer den (4 år)"
+     },
+     "standards": [
+      "DPL.4.1",
+      "DPL.5.8"
+     ],
+     "standardsRel": {
+      "DPL.5.8": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:flashlight-shadows",
+     "id": "K:flashlight-shadows#tema-moerke",
+     "pages": [
+      "find-par-i-naturen-let-k967-7"
+     ],
+     "standards": [
+      "DPL.5.8",
+      "DPL.5.M2",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-moerke",
+     "pages": [
+      "labyrintopgaver-let-k405-7"
+     ],
+     "titles": {
+      "labyrintopgaver-let-k405-7": "Hjælp uglen hen til egetræet"
+     },
+     "standards": [
+      "DPL.1.1"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-familie",
+   "slug": "hjemme-hos-os-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Hjemme hos os",
+   "metaTitle": "Familie og hjem: tema for børnehaven, 3–5 år",
+   "metaDescription": "Tema om familie i børnehaven: 5 aktiviteter om, hvem der bor hjemme hos mig, forskellige familier, det, vi plejer at gøre derhjemme, og et hus af former.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-familie",
+     "pages": [
+      "miniboeger-k629-minfamilie",
+      "miniboeger-k631-minfamilie"
+     ],
+     "titles": {
+      "miniboeger-k629-minfamilie": "Minibog: Min familie",
+      "miniboeger-k631-minfamilie": "Læs og snak: Min familie"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#tema-familie",
+     "pages": [
+      "alt-om-mig-k343"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:many-kinds-of-families",
+     "id": "K:many-kinds-of-families#tema-familie",
+     "pages": [
+      "familie-og-stamtrae-let-k714-7"
+     ],
+     "standards": [
+      "DPL.6.M1",
+      "DPL.6.11",
+      "DPL.2.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:family-traditions",
+     "id": "K:family-traditions#tema-familie",
+     "pages": [
+      "familie-og-stamtrae-let-k978-7"
+     ],
+     "standards": [
+      "DPL.6.M1",
+      "DPL.6.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-familie",
+     "pages": [
+      "tegn-efter-stregerne-let-k430-3"
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k430-3": "Figurhuset"
+     },
+     "standards": [
+      "DPL.3.6"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-ret",
+   "slug": "boern-har-rettigheder-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Børn har rettigheder",
+   "metaTitle": "Børns rettigheder: tema og børnemøde, 3–5 år",
+   "metaDescription": "Tema om børns rettigheder i børnehaven: 5 aktiviteter med børnemøde, snakkepind og afstemning om dagens sang. FN's Børnekonvention har fødselsdag 20. november.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:talk-rules",
+     "id": "K:talk-rules#tema-ret",
+     "pages": [
+      "foelelser-let-k735-7"
+     ],
+     "standards": [
+      "DPL.3.3",
+      "DPL.2.6",
+      "DPL.1.5"
+     ],
+     "standardsRel": {
+      "DPL.1.5": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:class-vote",
+     "id": "K:class-vote#tema-ret",
+     "pages": [
+      "diagrammer-let-k726-7"
+     ],
+     "standards": [
+      "DPL.1.5",
+      "DPL.6.8",
+      "DPL.1.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:rights-of-every-child",
+     "id": "K:rights-of-every-child#tema-ret",
+     "pages": [
+      "foelelser-let-k142-6",
+      "foelelser-k142"
+     ],
+     "titles": {
+      "foelelser-let-k142-6": "Børnerettighedsdagen den 20. november (3 år)",
+      "foelelser-k142": "Børnerettighedsdagen den 20. november (4 år)"
+     },
+     "standards": [
+      "DPL.6.3",
+      "DPL.1.5"
+     ],
+     "standardsRel": {
+      "DPL.1.5": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:children-conference",
+     "id": "K:children-conference#tema-ret",
+     "pages": [
+      "flest-faerrest-let-k966-7"
+     ],
+     "standards": [
+      "DPL.1.3",
+      "DPL.1.5",
+      "DPL.6.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:space-bubble",
+     "id": "K:space-bubble#tema-ret",
+     "pages": [
+      "foelelser-let-k710-7"
+     ],
+     "standards": [
+      "DPL.1.4",
+      "DPL.6.3",
+      "DPL.1.8"
+     ],
+     "standardsRel": {
+      "DPL.1.8": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-nisser",
+   "slug": "nisser-og-advent-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Nisser og advent",
+   "metaTitle": "Nisser og advent i børnehaven: juletema, 3–5 år",
+   "metaDescription": "Decembertema i børnehaven: 5 aktiviteter med adventskrans, pebernødder, drillenisser, der hjælper i smug, og en nisse at farve, mens den voksne fortæller.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-nisser",
+     "pages": [
+      "miniboeger-k629-pebernodder",
+      "miniboeger-k631-pebernodder"
+     ],
+     "titles": {
+      "miniboeger-k629-pebernodder": "Minibog: Pebernødder",
+      "miniboeger-k631-pebernodder": "Læs og snak: Pebernødder"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:advent-wreath-count",
+     "id": "P:advent-wreath-count#tema-nisser",
+     "pages": [
+      "tael-billeder-let-k988-6",
+      "tael-billeder-k988"
+     ],
+     "titles": {
+      "tael-billeder-let-k988-6": "Adventskransen: hvor mange lys er tændt? (3 år)",
+      "tael-billeder-k988": "Adventskransen: hvor mange lys er tændt? (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.6.11"
+     ],
+     "standardsRel": {
+      "DPL.6.11": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "P:baking-steps#tema-nisser",
+     "pages": [
+      "raekkefoelge-og-livscyklusser-let-k987-6",
+      "raekkefoelge-og-livscyklusser-k987"
+     ],
+     "titles": {
+      "raekkefoelge-og-livscyklusser-let-k987-6": "Vi bager småkager til jul (3 år)",
+      "raekkefoelge-og-livscyklusser-k987": "Vi bager småkager til jul (4 år)"
+     },
+     "standards": [
+      "DPL.5.11",
+      "DPL.6.11"
+     ],
+     "standardsRel": {
+      "DPL.5.11": "teaches",
+      "DPL.6.11": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:helping-others",
+     "id": "K:helping-others#tema-nisser",
+     "pages": [
+      "foelelser-let-k786-7"
+     ],
+     "standards": [
+      "DPL.2.2",
+      "DPL.2.M1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-nisser",
+     "pages": [
+      "tegn-efter-stregerne-let-k429-4"
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k429-4": "Bjælkehytten"
+     },
+     "standards": [
+      "DPL.3.6"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-lucia",
+   "slug": "lucia-i-boernehaven",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Lucia",
+   "metaTitle": "Lucia i børnehaven: tema for 13. december, 3–5 år",
+   "metaDescription": "Luciatema i børnehaven: 6 aktiviteter til 13. december med luciaoptog, sangen i billeder, lyst og mørkt og roller til alle, der har lyst til at gå med.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-lucia",
+     "pages": [
+      "miniboeger-k629-lucia",
+      "miniboeger-k631-lucia"
+     ],
+     "titles": {
+      "miniboeger-k629-lucia": "Minibog: Lucia",
+      "miniboeger-k631-lucia": "Læs og snak: Lucia"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "P:song-in-pictures#tema-lucia",
+     "pages": [
+      "billedserier-let-k155-6",
+      "billedserier-k155"
+     ],
+     "titles": {
+      "billedserier-let-k155-6": "Sangen i billeder (3 år)",
+      "billedserier-k155": "Sangen i billeder (4 år)"
+     },
+     "standards": [
+      "DPL.6.4",
+      "DPL.6.2",
+      "DPL.4.M1"
+     ],
+     "standardsRel": {
+      "DPL.4.M1": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "P:lucia-procession-count",
+     "id": "P:lucia-procession-count#tema-lucia",
+     "pages": [
+      "tael-billeder-let-k143-6",
+      "tael-billeder-k143"
+     ],
+     "titles": {
+      "tael-billeder-let-k143-6": "Luciaoptoget: hvor mange går med? (3 år)",
+      "tael-billeder-k143": "Luciaoptoget: hvor mange går med? (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.6.11"
+     ],
+     "standardsRel": {
+      "DPL.6.11": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:light-helps-us-see",
+     "id": "K:light-helps-us-see#tema-lucia",
+     "pages": [
+      "sanserne-let-k898-7"
+     ],
+     "standards": [
+      "DPL.5.8",
+      "DPL.5.M2",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:things-for-everyone",
+     "id": "K:things-for-everyone#tema-lucia",
+     "pages": [
+      "foelelser-let-k103-7"
+     ],
+     "standards": [
+      "DPL.2.M2",
+      "DPL.6.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-lucia",
+     "pages": [
+      "skriveforberedende-oevelser-let-jul-k236-29"
+     ],
+     "standards": [
+      "DPL.3.6"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-jul",
+   "slug": "jul-og-familiernes-fester-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Jul og familiernes fester",
+   "metaTitle": "Jul i børnehaven: tema om jul og fester, 3–5 år",
+   "metaDescription": "Juletema i børnehaven: 5 aktiviteter om juleaften, julens ord, klokker og sløjfer og de fester, som familierne på stuen selv holder i løbet af året.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-jul",
+     "pages": [
+      "miniboeger-k629-juleaften",
+      "miniboeger-k631-juleaften"
+     ],
+     "titles": {
+      "miniboeger-k629-juleaften": "Minibog: Juleaften",
+      "miniboeger-k631-juleaften": "Læs og snak: Juleaften"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#tema-jul",
+     "pages": [
+      "ordkort-med-billeder-let-jul-k324-29"
+     ],
+     "standards": [
+      "DPL.3.6",
+      "DPL.3.5"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches",
+      "DPL.3.5": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "K:same-different-visual#tema-jul",
+     "pages": [
+      "find-forskellen-let-jul-k044-3"
+     ],
+     "standards": [
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:festivals-of-the-world",
+     "id": "K:festivals-of-the-world#tema-jul",
+     "pages": [
+      "find-par-i-naturen-let-k965-7"
+     ],
+     "standards": [
+      "DPL.6.11",
+      "DPL.6.M1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-jul",
+     "pages": [
+      "tegn-efter-stregerne-let-k429-2"
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k429-2": "Bagedag"
+     },
+     "standards": [
+      "DPL.3.6"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-vinter",
+   "slug": "vinter-sne-og-is-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Sne, is og frost",
+   "metaTitle": "Vinter i børnehaven: tema om sne, is og frost, 3–5 år",
+   "metaDescription": "Vintertema i børnehaven: 5 aktiviteter om is, der smelter, spor i sne og mudder, snemanden i tre billeder og kælken på vej hjem til hytten.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-vinter",
+     "pages": [
+      "miniboeger-k629-detsner",
+      "miniboeger-k631-detsner"
+     ],
+     "titles": {
+      "miniboeger-k629-detsner": "Minibog: Det sner",
+      "miniboeger-k631-detsner": "Læs og snak: Det sner"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#tema-vinter",
+     "pages": [
+      "billedserier-let-k381-9"
+     ],
+     "standards": [
+      "DPL.3.6",
+      "DPL.5.11"
+     ],
+     "standardsRel": {
+      "DPL.5.11": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:snow-ice-melt",
+     "id": "K:snow-ice-melt#tema-vinter",
+     "pages": [
+      "raekkefoelge-og-livscyklusser-let-k747-7"
+     ],
+     "standards": [
+      "DPL.5.M2",
+      "DPL.5.1",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:snow-tracks",
+     "id": "P:snow-tracks#tema-vinter",
+     "pages": [
+      "find-par-i-naturen-let-k990-6",
+      "find-par-i-naturen-k990"
+     ],
+     "titles": {
+      "find-par-i-naturen-let-k990-6": "Spor i sne og mudder (3 år)",
+      "find-par-i-naturen-k990": "Spor i sne og mudder (4 år)"
+     },
+     "standards": [
+      "DPL.5.M2",
+      "DPL.5.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-vinter",
+     "pages": [
+      "labyrintopgaver-let-k405-6"
+     ],
+     "titles": {
+      "labyrintopgaver-let-k405-6": "Hjælp pigen på kælken hen til hytten"
+     },
+     "standards": [
+      "DPL.1.1"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-kanselv",
+   "slug": "det-kan-jeg-selv-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Det kan jeg selv",
+   "metaTitle": "Det kan jeg selv: tema om at øve sig, 3–5 år",
+   "metaDescription": "Tema om selvhjulpenhed i børnehaven: 6 aktiviteter om flyverdragt og støvler, om det, jeg kan, og det, jeg øver mig på, og om at prøve igen i morgen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-kanselv",
+     "pages": [
+      "miniboeger-k629-mitregntoj",
+      "miniboeger-k631-mitregntoj"
+     ],
+     "titles": {
+      "miniboeger-k629-mitregntoj": "Minibog: Mit regntøj",
+      "miniboeger-k631-mitregntoj": "Læs og snak: Mit regntøj"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:i-can",
+     "id": "K:i-can#tema-kanselv",
+     "pages": [
+      "alt-om-mig-let-k705-7"
+     ],
+     "standards": [
+      "DPL.1.M1",
+      "DPL.1.1",
+      "DPL.1.M2"
+     ],
+     "standardsRel": {
+      "DPL.1.M2": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "P:boot-pairs",
+     "id": "P:boot-pairs#tema-kanselv",
+     "pages": [
+      "find-par-let-k989-6",
+      "find-par-k989"
+     ],
+     "titles": {
+      "find-par-let-k989-6": "Hvilke støvler hører sammen? (3 år)",
+      "find-par-k989": "Hvilke støvler hører sammen? (4 år)"
+     },
+     "standards": [
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:dressing-order",
+     "id": "P:dressing-order#tema-kanselv",
+     "pages": [
+      "raekkefoelge-og-livscyklusser-let-k991-6",
+      "raekkefoelge-og-livscyklusser-k991"
+     ],
+     "titles": {
+      "raekkefoelge-og-livscyklusser-let-k991-6": "Flyverdragten: hvad skal på først? (3 år)",
+      "raekkefoelge-og-livscyklusser-k991": "Flyverdragten: hvad skal på først? (4 år)"
+     },
+     "standards": [
+      "DPL.5.11",
+      "DPL.4.1"
+     ],
+     "standardsRel": {
+      "DPL.5.11": "teaches",
+      "DPL.4.1": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:keep-trying",
+     "id": "K:keep-trying#tema-kanselv",
+     "pages": [
+      "foelelser-let-k870-7"
+     ],
+     "standards": [
+      "DPL.1.M2",
+      "DPL.1.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-kanselv",
+     "pages": [
+      "skriveforberedende-oevelser-let-toj-k236-33"
+     ],
+     "standards": [
+      "DPL.3.6",
+      "DPL.4.M1"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches",
+      "DPL.4.M1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-fugle",
+   "slug": "fuglene-i-haven-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Fuglene ved foderbrættet",
+   "metaTitle": "Fuglene ved foderbrættet: vintertema, 3–5 år",
+   "metaDescription": "Fugletema i børnehaven: 5 aktiviteter om solsort, musvit og skade, hvor mange der kommer til foderbrættet, hvad dyrene spiser, og hvordan vi passer på dem.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-fugle",
+     "pages": [
+      "miniboeger-k629-fugleihaven",
+      "miniboeger-k631-fugleihaven"
+     ],
+     "titles": {
+      "miniboeger-k629-fugleihaven": "Minibog: Fugle i haven",
+      "miniboeger-k631-fugleihaven": "Læs og snak: Fugle i haven"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:bird-table-count",
+     "id": "P:bird-table-count#tema-fugle",
+     "pages": [
+      "flest-faerrest-let-k150-6",
+      "flest-faerrest-k150"
+     ],
+     "titles": {
+      "flest-faerrest-let-k150-6": "Hvor mange fugle er der på foderbrættet? (3 år)",
+      "flest-faerrest-k150": "Hvor mange fugle er der på foderbrættet? (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:caring-for-animals",
+     "id": "K:caring-for-animals#tema-fugle",
+     "pages": [
+      "sorter-i-naturen-let-k971-7"
+     ],
+     "standards": [
+      "DPL.5.5",
+      "DPL.5.M1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-food",
+     "id": "K:animal-food#tema-fugle",
+     "pages": [
+      "dyrs-levesteder-let-k691-7"
+     ],
+     "standards": [
+      "DPL.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "K:how-to-draw#tema-fugle",
+     "pages": [
+      "tegn-trin-for-trin-let-k403-3"
+     ],
+     "titles": {
+      "tegn-trin-for-trin-let-k403-3": "Tegn tegningen af en and færdig"
+     },
+     "standards": [
+      "DPL.6.6",
+      "DPL.6.2"
+     ],
+     "standardsRel": {
+      "DPL.6.6": "teaches",
+      "DPL.6.2": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-rummet",
+   "slug": "dag-nat-og-himlen-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Dag, nat og stjerner",
+   "metaTitle": "Dag, nat og stjerner: tema om himlen, 3–5 år",
+   "metaDescription": "Tema om himlen i børnehaven: 5 aktiviteter om sol, måne og stjerner, dagen fra morgen til aften, rummets ord, en godnathistorie og raketten, der skal af sted.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-rummet",
+     "pages": [
+      "miniboeger-k629-sovgodt",
+      "miniboeger-k631-sovgodt"
+     ],
+     "titles": {
+      "miniboeger-k629-sovgodt": "Minibog: Sov godt!",
+      "miniboeger-k631-sovgodt": "Læs og snak: Sov godt!"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#tema-rummet",
+     "pages": [
+      "ordkort-med-billeder-let-rummet-sh-k324-75"
+     ],
+     "standards": [
+      "DPL.3.6",
+      "DPL.3.5"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches",
+      "DPL.3.5": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:my-day",
+     "id": "K:my-day#tema-rummet",
+     "pages": [
+      "kalenderen-let-k886-10"
+     ],
+     "standards": [
+      "DPL.5.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sky-objects",
+     "id": "K:sky-objects#tema-rummet",
+     "pages": [
+      "solsystemet-let-k097-7"
+     ],
+     "standards": [
+      "DPL.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-rummet",
+     "pages": [
+      "tegn-efter-stregerne-let-k419-3"
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k419-3": "Mit første billede at tegne efter"
+     },
+     "standards": [
+      "DPL.3.6"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-foelelser",
+   "slug": "foelelser-i-boernehaven",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Følelser, og hvad der hjælper",
+   "metaTitle": "Følelser i børnehaven: tema for 3–5 år",
+   "metaDescription": "Tema om følelser i børnehaven: 6 aktiviteter om glad, bange og vred, hvad der hjælper, når det er svært, to børn og én gravko og fem rolige pust.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-foelelser",
+     "pages": [
+      "miniboeger-k629-hvadsigerhunden",
+      "miniboeger-k631-hvadsigerhunden"
+     ],
+     "titles": {
+      "miniboeger-k629-hvadsigerhunden": "Minibog: Hvad siger hunden?",
+      "miniboeger-k631-hvadsigerhunden": "Læs og snak: Hvad siger hunden?"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:speak-clearly",
+     "id": "K:speak-clearly#tema-foelelser",
+     "pages": [
+      "foelelser-let-k931-7"
+     ],
+     "standards": [
+      "DPL.3.M2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:calm-down",
+     "id": "K:calm-down#tema-foelelser",
+     "pages": [
+      "foelelser-let-k708-7"
+     ],
+     "standards": [
+      "DPL.1.6",
+      "DPL.1.7",
+      "DPL.4.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings",
+     "id": "K:feelings#tema-foelelser",
+     "pages": [
+      "foelelser-let-k331-7"
+     ],
+     "standards": [
+      "DPL.1.6",
+      "DPL.2.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:solve-a-toy-problem",
+     "id": "K:solve-a-toy-problem#tema-foelelser",
+     "pages": [
+      "foelelser-let-k873-7"
+     ],
+     "standards": [
+      "DPL.1.7",
+      "DPL.2.3",
+      "DPL.2.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "K:act-out-verbs#tema-foelelser",
+     "pages": [
+      "synonymer-let-k935-9"
+     ],
+     "standards": [
+      "DPL.4.9",
+      "DPL.3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-fastelavn",
+   "slug": "fastelavn-i-boernehaven",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Fastelavn",
+   "metaTitle": "Fastelavn i børnehaven: tema for 3–5 år",
+   "metaDescription": "Fastelavnstema i børnehaven: 6 aktiviteter med udklædning, tønde, fastelavnsris og bageri, hvor alle prøver at være bager og når at slå på tønden.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-fastelavn",
+     "pages": [
+      "miniboeger-k629-fastelavn",
+      "miniboeger-k631-fastelavn"
+     ],
+     "titles": {
+      "miniboeger-k629-fastelavn": "Minibog: Fastelavn",
+      "miniboeger-k631-fastelavn": "Læs og snak: Fastelavn"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:carnival-word-cards",
+     "id": "P:carnival-word-cards#tema-fastelavn",
+     "pages": [
+      "ordkort-med-billeder-let-k993-6",
+      "ordkort-med-billeder-k993"
+     ],
+     "titles": {
+      "ordkort-med-billeder-let-k993-6": "Fastelavnens ord (3 år)",
+      "ordkort-med-billeder-k993": "Fastelavnens ord (4 år)"
+     },
+     "standards": [
+      "DPL.3.4",
+      "DPL.6.11"
+     ],
+     "standardsRel": {
+      "DPL.6.11": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "P:carnival-mask-mirror",
+     "id": "P:carnival-mask-mirror#tema-fastelavn",
+     "pages": [
+      "spejling-let-k992-6",
+      "spejling-k992"
+     ],
+     "titles": {
+      "spejling-let-k992-6": "Masken mangler sin anden halvdel (3 år)",
+      "spejling-k992": "Masken mangler sin anden halvdel (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.6.6"
+     ],
+     "standardsRel": {
+      "DPL.6.6": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:pretend-bakery",
+     "id": "K:pretend-bakery#tema-fastelavn",
+     "pages": [
+      "regne-med-penge-let-k888-7"
+     ],
+     "standards": [
+      "DPL.1.2",
+      "DPL.2.1",
+      "DPL.3.2"
+     ],
+     "standardsRel": {
+      "DPL.3.2": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "K:take-turns-share#tema-fastelavn",
+     "pages": [
+      "foelelser-let-k713-8"
+     ],
+     "standards": [
+      "DPL.2.4",
+      "DPL.2.6",
+      "DPL.2.M1"
+     ],
+     "standardsRel": {
+      "DPL.2.M1": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:body-in-motion",
+     "id": "K:body-in-motion#tema-fastelavn",
+     "pages": [
+      "kroppens-dele-let-k003-7"
+     ],
+     "standards": [
+      "DPL.4.3",
+      "DPL.4.10",
+      "DPL.6.6"
+     ],
+     "standardsRel": {
+      "DPL.6.6": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-krop",
+   "slug": "krop-og-sanser-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Krop og sanser",
+   "metaTitle": "Krop og sanser i børnehaven: tema for 3–5 år",
+   "metaDescription": "Tema om krop og sanser i børnehaven: 6 aktiviteter med barfodsbane, stille og larmende ting, de fem sanser og en rolig stund med bamsen på maven.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:real-life-word-connections",
+     "id": "K:real-life-word-connections#tema-krop",
+     "pages": [
+      "modsaetninger-let-k936-7"
+     ],
+     "standards": [
+      "DPL.3.4",
+      "DPL.3.M1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "K:move-and-count#tema-krop",
+     "pages": [
+      "tael-billeder-let-k088-8"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.4.M1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "K:five-senses#tema-krop",
+     "pages": [
+      "sanserne-let-k355-7"
+     ],
+     "standards": [
+      "DPL.4.7",
+      "DPL.4.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:what-my-body-does",
+     "id": "K:what-my-body-does#tema-krop",
+     "pages": [
+      "kroppens-dele-let-k096-7"
+     ],
+     "standards": [
+      "DPL.4.3",
+      "DPL.4.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:calm-down",
+     "id": "K:calm-down#tema-krop",
+     "pages": [
+      "foelelser-let-k708-8"
+     ],
+     "standards": [
+      "DPL.4.8",
+      "DPL.1.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "P:movement-course#tema-krop",
+     "pages": [
+      "kort-og-verdenshjoerner-let-k152-7",
+      "kort-og-verdenshjoerner-k152-2"
+     ],
+     "titles": {
+      "kort-og-verdenshjoerner-let-k152-7": "Motorikbanen: over, under og igennem (3 år)",
+      "kort-og-verdenshjoerner-k152-2": "Motorikbanen: over, under og igennem (4 år)"
+     },
+     "standards": [
+      "DPL.4.M1",
+      "DPL.4.10",
+      "DPL.1.3"
+     ],
+     "standardsRel": {
+      "DPL.1.3": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-sprog",
+   "slug": "mange-sprog-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Mange sprog",
+   "metaTitle": "Mange sprog i børnehaven: tema for 3–5 år",
+   "metaDescription": "Tema om sprog i børnehaven: 6 aktiviteter, hvor vi siger hej på børnenes egne sprog, tæller til tre, bytter fingerrim, synger sange og hører om familiernes mad.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:bilingual-cards",
+     "id": "K:bilingual-cards#tema-sprog",
+     "pages": [
+      "ordkort-med-billeder-let-k906-7"
+     ],
+     "standards": [
+      "DPL.3.5",
+      "DPL.6.11",
+      "DPL.6.M1"
+     ],
+     "standardsRel": {
+      "DPL.6.M1": "teaches"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:one-rhyme-two-ways",
+     "id": "K:one-rhyme-two-ways#tema-sprog",
+     "pages": [
+      "rimord-let-k855-7"
+     ],
+     "standards": [
+      "DPL.3.1",
+      "DPL.6.11"
+     ],
+     "standardsRel": {
+      "DPL.6.11": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:count-and-mark",
+     "id": "K:count-and-mark#tema-sprog",
+     "pages": [
+      "tael-billeder-let-k772-7"
+     ],
+     "standards": [
+      "DPL.5.12"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:songs-from-around-the-world",
+     "id": "K:songs-from-around-the-world#tema-sprog",
+     "pages": [
+      "billedserier-let-k791-7"
+     ],
+     "standards": [
+      "DPL.6.4",
+      "DPL.6.11",
+      "DPL.6.2"
+     ],
+     "standardsRel": {
+      "DPL.6.2": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:food-from-around-the-world",
+     "id": "K:food-from-around-the-world#tema-sprog",
+     "pages": [
+      "matchning-let-k779-7"
+     ],
+     "standards": [
+      "DPL.6.12",
+      "DPL.6.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:finger-rhymes",
+     "id": "K:finger-rhymes#tema-sprog",
+     "pages": [
+      "rimord-let-k170-7"
+     ],
+     "standards": [
+      "DPL.3.1",
+      "DPL.4.M1",
+      "DPL.4.3"
+     ],
+     "standardsRel": {
+      "DPL.4.3": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-sund",
+   "slug": "bamsehospital-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Bamsehospitalet",
+   "metaTitle": "Bamsehospital i børnehaven: tema om sundhed, 3–5 år",
+   "metaDescription": "Sundhedstema i børnehaven: 6 aktiviteter med bamsehospital, plaster i den rigtige længde, tandbørstning, søvn og leg og en tur ud at røre sig i al slags vejr.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-sund",
+     "pages": [
+      "miniboeger-k629-hostandlaegen",
+      "miniboeger-k631-hostandlaegen"
+     ],
+     "titles": {
+      "miniboeger-k629-hostandlaegen": "Minibog: Hos tandlægen",
+      "miniboeger-k631-hostandlaegen": "Læs og snak: Hos tandlægen"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:ask-for-help",
+     "id": "K:ask-for-help#tema-sund",
+     "pages": [
+      "matchning-let-k932-9"
+     ],
+     "standards": [
+      "DPL.3.2",
+      "DPL.3.M2",
+      "DPL.1.M2"
+     ],
+     "standardsRel": {
+      "DPL.1.M2": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-with-a-strip",
+     "id": "K:compare-with-a-strip#tema-sund",
+     "pages": [
+      "maaling-let-k164-7"
+     ],
+     "standards": [
+      "DPL.5.9",
+      "DPL.5.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:tooth-brushing",
+     "id": "K:tooth-brushing#tema-sund",
+     "pages": [
+      "hygiejne-og-gode-vaner-let-k968-7"
+     ],
+     "standards": [
+      "DPL.4.1",
+      "DPL.4.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sleep-play",
+     "id": "K:sleep-play#tema-sund",
+     "pages": [
+      "hygiejne-og-gode-vaner-let-k706-7"
+     ],
+     "standards": [
+      "DPL.4.1",
+      "DPL.4.M2",
+      "DPL.4.6"
+     ],
+     "standardsRel": {
+      "DPL.4.M2": "teaches",
+      "DPL.4.6": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:move-in-all-weathers",
+     "id": "K:move-in-all-weathers#tema-sund",
+     "pages": [
+      "vejrsymboler-let-k101-7"
+     ],
+     "standards": [
+      "DPL.4.M1",
+      "DPL.4.10",
+      "DPL.5.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-musik",
+   "slug": "musik-og-lyd-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Musik og lyd",
+   "metaTitle": "Musik og lyd i børnehaven: tema for 3–5 år",
+   "metaDescription": "Musiktema i børnehaven: 6 aktiviteter med hjemmelavede instrumenter, klap og rytme, lyde at gætte, bånd, der danser, og en lille bog om at spille musik sammen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-musik",
+     "pages": [
+      "miniboeger-k629-vispillermusik",
+      "miniboeger-k631-vispillermusik"
+     ],
+     "titles": {
+      "miniboeger-k629-vispillermusik": "Minibog: Vi spiller musik",
+      "miniboeger-k631-vispillermusik": "Læs og snak: Vi spiller musik"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "K:rhyme-and-beat-in-poems#tema-musik",
+     "pages": [
+      "rimord-let-k910-8"
+     ],
+     "standards": [
+      "DPL.3.1",
+      "DPL.6.4",
+      "DPL.4.M1"
+     ],
+     "standardsRel": {
+      "DPL.4.M1": "teaches"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:listening-to-noises",
+     "id": "K:listening-to-noises#tema-musik",
+     "pages": [
+      "sanserne-let-k903-7"
+     ],
+     "standards": [
+      "DPL.4.7",
+      "DPL.3.1"
+     ],
+     "standardsRel": {
+      "DPL.3.1": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:patterns-around-us",
+     "id": "K:patterns-around-us#tema-musik",
+     "pages": [
+      "monstre-let-k182-8"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.9",
+      "DPL.6.6"
+     ],
+     "standardsRel": {
+      "DPL.6.6": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:build-instruments",
+     "id": "K:build-instruments#tema-musik",
+     "pages": [
+      "matchning-let-k784-7"
+     ],
+     "standards": [
+      "DPL.5.6",
+      "DPL.6.M2",
+      "DPL.6.2"
+     ],
+     "standardsRel": {
+      "DPL.6.2": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-musik",
+     "pages": [
+      "tegn-efter-stregerne-let-k424-5"
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k424-5": "Båndedans"
+     },
+     "standards": [
+      "DPL.3.6",
+      "DPL.4.M1"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches",
+      "DPL.4.M1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-foraar",
+   "slug": "foraarstegn-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "De første forårstegn",
+   "metaTitle": "Forår i børnehaven: tema om de første forårstegn, 3–5 år",
+   "metaDescription": "Forårstema i børnehaven: 5 aktiviteter om vibe og lærke, der kommer hjem, stuens eget træ, anemonerne i skoven og svanen på vej til sin rede.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-foraar",
+     "pages": [
+      "miniboeger-k629-skovenomforaret",
+      "miniboeger-k631-skovenomforaret"
+     ],
+     "titles": {
+      "miniboeger-k629-skovenomforaret": "Minibog: Skoven om foråret",
+      "miniboeger-k631-skovenomforaret": "Læs og snak: Skoven om foråret"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "K:same-different-visual#tema-foraar",
+     "pages": [
+      "find-forskellen-forar-k039-3"
+     ],
+     "standards": [
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:our-tree-through-the-year",
+     "id": "K:our-tree-through-the-year#tema-foraar",
+     "pages": [
+      "de-fire-aarstider-let-k962-7"
+     ],
+     "standards": [
+      "DPL.5.3",
+      "DPL.5.2",
+      "DPL.5.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:birds-that-leave",
+     "id": "P:birds-that-leave#tema-foraar",
+     "pages": [
+      "sorter-i-naturen-let-k158-6",
+      "sorter-i-naturen-k158"
+     ],
+     "titles": {
+      "sorter-i-naturen-let-k158-6": "Trækfuglene kommer tilbage (3 år)",
+      "sorter-i-naturen-k158": "Trækfuglene kommer tilbage (4 år)"
+     },
+     "standards": [
+      "DPL.5.2",
+      "DPL.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-foraar",
+     "pages": [
+      "labyrintopgaver-let-k405-12"
+     ],
+     "titles": {
+      "labyrintopgaver-let-k405-12": "Hjælp svanen hen til reden"
+     },
+     "standards": [
+      "DPL.1.1"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-paaske",
+   "slug": "paaske-og-gaekkebreve-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Påske og gækkebreve",
+   "metaTitle": "Påske i børnehaven: tema med gækkebreve, 3–5 år",
+   "metaDescription": "Påsketema i børnehaven: 5 aktiviteter med gækkebreve med prikker, æg i mønster, dyreunger, påskens ord og en kylling, der er kommet ud af sit æg.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "P:gaekkebrev",
+     "id": "P:gaekkebrev#tema-paaske",
+     "pages": [
+      "klip-og-klistre-let-g1159-6",
+      "klip-og-klistre-g1159"
+     ],
+     "titles": {
+      "klip-og-klistre-let-g1159-6": "Gækkebrevet: gæt, hvem jeg er (3 år)",
+      "klip-og-klistre-g1159": "Gækkebrevet: gæt, hvem jeg er (4 år)"
+     },
+     "standards": [
+      "DPL.6.11",
+      "DPL.5.12"
+     ],
+     "standardsRel": {
+      "DPL.5.12": "teaches"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#tema-paaske",
+     "pages": [
+      "ordkort-med-billeder-let-paske-k324-38"
+     ],
+     "standards": [
+      "DPL.3.6",
+      "DPL.3.5"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches",
+      "DPL.3.5": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "P:easter-egg-patterns",
+     "id": "P:easter-egg-patterns#tema-paaske",
+     "pages": [
+      "monstre-let-k995-6",
+      "monstre-k995"
+     ],
+     "titles": {
+      "monstre-let-k995-6": "Æg med mønster (3 år)",
+      "monstre-k995": "Æg med mønster (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.9",
+      "DPL.6.6"
+     ],
+     "standardsRel": {
+      "DPL.6.6": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-babies",
+     "id": "K:animal-babies#tema-paaske",
+     "pages": [
+      "find-par-i-naturen-let-k205-2"
+     ],
+     "standards": [
+      "DPL.5.2",
+      "DPL.3.4"
+     ],
+     "standardsRel": {
+      "DPL.3.4": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-paaske",
+     "pages": [
+      "tegn-efter-stregerne-let-k421-2"
+     ],
+     "standards": [
+      "DPL.3.6"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-eventyr",
+   "slug": "eventyr-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Eventyr",
+   "metaTitle": "Eventyr i børnehaven: tema om H.C. Andersen, 3–5 år",
+   "metaDescription": "Eventyrtema i børnehaven: 6 aktiviteter med dukketeater, den grimme ælling, trolden under broen, kongens krone og store spørgsmål med mange svar.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:tale-characters",
+     "id": "K:tale-characters#tema-eventyr",
+     "pages": [
+      "ordforraad-let-k121-10"
+     ],
+     "standards": [
+      "DPL.6.4",
+      "DPL.3.6"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:story-that-repeats",
+     "id": "K:story-that-repeats#tema-eventyr",
+     "pages": [
+      "billedserier-let-k112-7"
+     ],
+     "standards": [
+      "DPL.3.6",
+      "DPL.6.4",
+      "DPL.3.1"
+     ],
+     "standardsRel": {
+      "DPL.3.1": "teaches"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:characters-in-a-play",
+     "id": "K:characters-in-a-play#tema-eventyr",
+     "pages": [
+      "matchning-let-k944-7"
+     ],
+     "standards": [
+      "DPL.6.4",
+      "DPL.6.2",
+      "DPL.1.2"
+     ],
+     "standardsRel": {
+      "DPL.6.2": "teaches",
+      "DPL.1.2": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#tema-eventyr",
+     "pages": [
+      "stoerst-mindst-frugter-k035"
+     ],
+     "standards": [
+      "DPL.5.11",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:many-answers-to-big-questions",
+     "id": "K:many-answers-to-big-questions#tema-eventyr",
+     "pages": [
+      "alt-om-mig-let-k790-9"
+     ],
+     "standards": [
+      "DPL.6.12",
+      "DPL.1.4",
+      "DPL.6.11"
+     ],
+     "standardsRel": {
+      "DPL.6.11": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-eventyr",
+     "pages": [
+      "tegn-efter-stregerne-let-k423-3"
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k423-3": "Kongens krone"
+     },
+     "standards": [
+      "DPL.3.6"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-affald",
+   "slug": "affald-og-genbrug-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Affald og genbrug",
+   "metaTitle": "Affald og genbrug i børnehaven: tema for 3–5 år",
+   "metaDescription": "Tema om affald i børnehaven: 6 aktiviteter, hvor vi samler ind med handsker, sorterer i de rigtige spande, reparerer noget i stykker og laver nyt af gammelt.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "K:print-around-us#tema-affald",
+     "pages": [
+      "bogstavkendskab-let-k905-8"
+     ],
+     "standards": [
+      "DPL.3.5",
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:make-a-picture-graph",
+     "id": "K:make-a-picture-graph#tema-affald",
+     "pages": [
+      "diagrammer-let-k823-7"
+     ],
+     "standards": [
+      "DPL.5.11",
+      "DPL.5.12"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:recycling",
+     "id": "K:recycling#tema-affald",
+     "pages": [
+      "affaldssortering-let-k357-7"
+     ],
+     "standards": [
+      "DPL.5.5",
+      "DPL.5.6"
+     ],
+     "standardsRel": {
+      "DPL.5.6": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:repair-not-throw-away",
+     "id": "K:repair-not-throw-away#tema-affald",
+     "pages": [
+      "find-par-i-naturen-let-k976-7"
+     ],
+     "standards": [
+      "DPL.5.6",
+      "DPL.5.5",
+      "DPL.5.M1"
+     ],
+     "standardsRel": {
+      "DPL.5.M1": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:good-for-tomorrow",
+     "id": "K:good-for-tomorrow#tema-affald",
+     "pages": [
+      "affaldssortering-let-k778-7"
+     ],
+     "standards": [
+      "DPL.5.M1",
+      "DPL.5.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:spot-the-difference",
+     "id": "K:spot-the-difference#tema-affald",
+     "pages": [
+      "find-fem-fejl-let-k399-6"
+     ],
+     "standards": [
+      "DPL.1.1",
+      "DPL.3.4"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches",
+      "DPL.3.4": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-gaard",
+   "slug": "paa-gaarden-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "På gården",
+   "metaTitle": "På gården i børnehaven: tema om bondegården, 3–5 år",
+   "metaDescription": "Bondegårdstema i børnehaven: 5 aktiviteter om dyrenes lyde og skygger, hvem der bor på gården, vores krop og dyrenes og unger, der finder deres mor.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-gaard",
+     "pages": [
+      "miniboeger-k629-pabondegarden",
+      "miniboeger-k631-pabondegarden"
+     ],
+     "titles": {
+      "miniboeger-k629-pabondegarden": "Minibog: På bondegården",
+      "miniboeger-k631-pabondegarden": "Læs og snak: På bondegården"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#tema-gaard",
+     "pages": [
+      "find-par-let-bondegardsdyr-k057-2"
+     ],
+     "standards": [
+      "DPL.5.12"
+     ],
+     "standardsRel": {
+      "DPL.5.12": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "K:animal-groups-homes#tema-gaard",
+     "pages": [
+      "sorter-i-naturen-let-k209-2"
+     ],
+     "standards": [
+      "DPL.5.2",
+      "DPL.5.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:people-and-animal-bodies",
+     "id": "K:people-and-animal-bodies#tema-gaard",
+     "pages": [
+      "kroppens-dele-let-k215-7"
+     ],
+     "standards": [
+      "DPL.4.3",
+      "DPL.5.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-gaard",
+     "pages": [
+      "labyrintopgaver-let-k408-2"
+     ],
+     "standards": [
+      "DPL.1.1"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-farvel",
+   "slug": "farvel-til-de-store-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Farvel til de store",
+   "metaTitle": "Farvel til de store børn i børnehaven: tema, 3–5 år",
+   "metaDescription": "Afskedstema i børnehaven: 6 aktiviteter om at sige tak, tælle dage, blive stor, være venner og vise det, man har øvet sig på. Læg ugen ved jeres afskedsdag.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:class-thank-you-note",
+     "id": "K:class-thank-you-note#tema-farvel",
+     "pages": [
+      "skriv-til-billedet-let-k880-6"
+     ],
+     "standards": [
+      "DPL.3.6",
+      "DPL.2.1",
+      "DPL.3.5"
+     ],
+     "standardsRel": {
+      "DPL.3.5": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:simple-calendar",
+     "id": "K:simple-calendar#tema-farvel",
+     "pages": [
+      "kalenderen-let-k137-7"
+     ],
+     "standards": [
+      "DPL.5.3",
+      "DPL.3.5"
+     ],
+     "standardsRel": {
+      "DPL.5.3": "teaches",
+      "DPL.3.5": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:human-life-cycle",
+     "id": "K:human-life-cycle#tema-farvel",
+     "pages": [
+      "raekkefoelge-og-livscyklusser-let-k471-6"
+     ],
+     "standards": [
+      "DPL.4.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:me-and-a-friend",
+     "id": "K:me-and-a-friend#tema-farvel",
+     "pages": [
+      "alt-om-mig-let-k887-8"
+     ],
+     "standards": [
+      "DPL.2.M2",
+      "DPL.1.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:i-can",
+     "id": "K:i-can#tema-farvel",
+     "pages": [
+      "alt-om-mig-let-k705-8"
+     ],
+     "standards": [
+      "DPL.1.M1",
+      "DPL.1.1",
+      "DPL.1.M2"
+     ],
+     "standardsRel": {
+      "DPL.1.M2": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "K:teach-a-game#tema-farvel",
+     "pages": [
+      "laes-og-goer-let-k086-9"
+     ],
+     "standards": [
+      "DPL.2.5",
+      "DPL.3.M2",
+      "DPL.4.10"
+     ],
+     "standardsRel": {
+      "DPL.4.10": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-froe",
+   "slug": "froe-og-have-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Frø og have",
+   "metaTitle": "Frø og have i børnehaven: forårstema, 3–5 år",
+   "metaDescription": "Havetema i børnehaven: 5 aktiviteter, hvor vi sår karse og bønner, vander et bed, måler spirer med en strimmel, ser på en blomst og læser om bien.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-froe",
+     "pages": [
+      "miniboeger-k629-bienogblomsten",
+      "miniboeger-k631-bienogblomsten"
+     ],
+     "titles": {
+      "miniboeger-k629-bienogblomsten": "Minibog: Bien og blomsten",
+      "miniboeger-k631-bienogblomsten": "Læs og snak: Bien og blomsten"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:grows-along",
+     "id": "K:grows-along#tema-froe",
+     "pages": [
+      "stoerst-mindst-let-k131-7"
+     ],
+     "standards": [
+      "DPL.5.9",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seed-journal",
+     "id": "K:seed-journal#tema-froe",
+     "pages": [
+      "plantens-dele-let-k702-7"
+     ],
+     "standards": [
+      "DPL.5.M2",
+      "DPL.5.4",
+      "DPL.5.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:kita-garden",
+     "id": "K:kita-garden#tema-froe",
+     "pages": [
+      "raekkefoelge-og-livscyklusser-let-k972-7"
+     ],
+     "standards": [
+      "DPL.5.M1",
+      "DPL.5.2",
+      "DPL.5.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-froe",
+     "pages": [
+      "tegn-efter-stregerne-let-k425-4"
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k425-4": "Urtepotten"
+     },
+     "standards": [
+      "DPL.3.6"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-forskere",
+   "slug": "smaa-forskere-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Små forskere",
+   "metaTitle": "Små forskere i børnehaven: tema om forsøg, 3–5 år",
+   "metaDescription": "Forsøgstema i børnehaven: 6 aktiviteter om magneter, luft, vand i glas og kugler, der ruller. Børnene gætter, prøver og fortæller, hvad de fandt ud af.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:fact-book-or-story-book",
+     "id": "K:fact-book-or-story-book#tema-forskere",
+     "pages": [
+      "sorter-i-grupper-let-k744-7"
+     ],
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:pour-and-compare",
+     "id": "K:pour-and-compare#tema-forskere",
+     "pages": [
+      "maaling-let-k134-7"
+     ],
+     "standards": [
+      "DPL.5.M2",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:magnets-push-and-pull",
+     "id": "K:magnets-push-and-pull#tema-forskere",
+     "pages": [
+      "sorter-i-naturen-let-k897-7"
+     ],
+     "standards": [
+      "DPL.5.8",
+      "DPL.5.M2",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:air-is-there",
+     "id": "K:air-is-there#tema-forskere",
+     "pages": [
+      "find-par-i-naturen-let-k051-7"
+     ],
+     "standards": [
+      "DPL.5.8",
+      "DPL.5.M2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:we-found-out",
+     "id": "K:we-found-out#tema-forskere",
+     "pages": [
+      "skriv-til-billedet-let-k890-7"
+     ],
+     "standards": [
+      "DPL.1.11",
+      "DPL.5.1",
+      "DPL.5.10"
+     ],
+     "standardsRel": {
+      "DPL.5.10": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:ramp-to-target",
+     "id": "K:ramp-to-target#tema-forskere",
+     "pages": [
+      "sorter-i-naturen-let-k697-7"
+     ],
+     "standards": [
+      "DPL.5.1",
+      "DPL.5.11",
+      "DPL.5.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-smaakryb",
+   "slug": "smaakryb-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Småkryb i græsset",
+   "metaTitle": "Småkryb i børnehaven: tema for 3–5 år",
+   "metaDescription": "Tema om småkryb i børnehaven: 6 aktiviteter om larven, der bliver til sommerfugl, bænkebidere under stenen, et insekthotel og sneglen på vej til jordbærret.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-smaakryb",
+     "pages": [
+      "miniboeger-k629-sommerfuglen",
+      "miniboeger-k631-sommerfuglen"
+     ],
+     "titles": {
+      "miniboeger-k629-sommerfuglen": "Minibog: Sommerfuglen",
+      "miniboeger-k631-sommerfuglen": "Læs og snak: Sommerfuglen"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "P:nature-pattern-mat#tema-smaakryb",
+     "pages": [
+      "monstre-let-k154-7",
+      "monstre-k154-2"
+     ],
+     "titles": {
+      "monstre-let-k154-7": "Kogle, blad, kogle, blad: læg dit eget mønster (3 år)",
+      "monstre-k154-2": "Kogle, blad, kogle, blad: læg dit eget mønster (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.7",
+      "DPL.6.6"
+     ],
+     "standardsRel": {
+      "DPL.6.6": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "P:caterpillar-to-butterfly",
+     "id": "P:caterpillar-to-butterfly#tema-smaakryb",
+     "pages": [
+      "dyrs-udvikling-let-k996-6",
+      "dyrs-udvikling-k996"
+     ],
+     "titles": {
+      "dyrs-udvikling-let-k996-6": "Fra larve til sommerfugl (3 år)",
+      "dyrs-udvikling-k996": "Fra larve til sommerfugl (4 år)"
+     },
+     "standards": [
+      "DPL.5.2",
+      "DPL.5.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:garden-minibeasts",
+     "id": "K:garden-minibeasts#tema-smaakryb",
+     "pages": [
+      "sorter-i-naturen-let-k973-7"
+     ],
+     "standards": [
+      "DPL.5.2",
+      "DPL.5.M2",
+      "DPL.5.9"
+     ],
+     "standardsRel": {
+      "DPL.5.9": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:home-for-minibeasts",
+     "id": "K:home-for-minibeasts#tema-smaakryb",
+     "pages": [
+      "dyrs-levesteder-let-k071-7"
+     ],
+     "standards": [
+      "DPL.5.M1",
+      "DPL.5.2",
+      "DPL.5.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-smaakryb",
+     "pages": [
+      "labyrintopgaver-let-k405-3"
+     ],
+     "titles": {
+      "labyrintopgaver-let-k405-3": "Hjælp sneglen hen til jordbærret"
+     },
+     "standards": [
+      "DPL.1.1"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-trafik",
+   "slug": "trafik-og-ture-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "På tur i trafikken",
+   "metaTitle": "Trafik i børnehaven: tema om ture, hjelm og sele, 3–5 år",
+   "metaDescription": "Trafiktema i børnehaven: 6 aktiviteter til turen i byen: rød og grøn mand, hjelm og sele, hvad der kører, sejler og flyver, og byen set fra oven.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#tema-trafik",
+     "pages": [
+      "ordkort-med-billeder-let-koretojer-k324-92"
+     ],
+     "standards": [
+      "DPL.3.6",
+      "DPL.3.5"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches",
+      "DPL.3.5": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:birds-eye-view",
+     "id": "K:birds-eye-view#tema-trafik",
+     "pages": [
+      "kort-og-verdenshjoerner-let-k377-7"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.3.5"
+     ],
+     "standardsRel": {
+      "DPL.3.5": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:road-safety",
+     "id": "K:road-safety#tema-trafik",
+     "pages": [
+      "faerdselslaere-let-k369-7"
+     ],
+     "standards": [
+      "DPL.4.1",
+      "DPL.3.5"
+     ],
+     "standardsRel": {
+      "DPL.4.1": "teaches",
+      "DPL.3.5": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:safety-gear",
+     "id": "K:safety-gear#tema-trafik",
+     "pages": [
+      "hygiejne-og-gode-vaner-let-k803-7"
+     ],
+     "standards": [
+      "DPL.4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:transport-flying",
+     "id": "K:transport-flying#tema-trafik",
+     "pages": [
+      "sorter-i-naturen-let-k210-2"
+     ],
+     "standards": [
+      "DPL.5.11",
+      "DPL.3.4"
+     ],
+     "standardsRel": {
+      "DPL.3.4": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-trafik",
+     "pages": [
+      "labyrintopgaver-k405-14"
+     ],
+     "titles": {
+      "labyrintopgaver-k405-14": "Hjælp drengen på cyklen hen til rutsjebanen"
+     },
+     "standards": [
+      "DPL.1.1"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-egenuge",
+   "slug": "boernenes-egen-uge-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Børnenes egen uge",
+   "metaTitle": "Børnenes egen uge i børnehaven: tema, 3–5 år",
+   "metaDescription": "Tema om børnenes egne interesser: 7 aktiviteter, hvor hvert barn vælger til og fra, laver en plan, går i dybden, tager billeder med lov og viser det frem.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:opinion-favorite-why",
+     "id": "K:opinion-favorite-why#tema-egenuge",
+     "pages": [
+      "skriv-til-billedet-let-k919-7"
+     ],
+     "standards": [
+      "DPL.3.M2",
+      "DPL.1.10"
+     ],
+     "standardsRel": {
+      "DPL.1.10": "teaches"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:share-and-celebrate",
+     "id": "K:share-and-celebrate#tema-egenuge",
+     "pages": [
+      "skriv-til-billedet-let-k881-7"
+     ],
+     "standards": [
+      "DPL.1.1",
+      "DPL.2.1",
+      "DPL.6.5"
+     ],
+     "standardsRel": {
+      "DPL.6.5": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:treasure-map-for-a-friend",
+     "id": "K:treasure-map-for-a-friend#tema-egenuge",
+     "pages": [
+      "kort-og-verdenshjoerner-let-k183-7"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.3.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:choosing-one-thing",
+     "id": "K:choosing-one-thing#tema-egenuge",
+     "pages": [
+      "regne-med-penge-let-k717-7"
+     ],
+     "standards": [
+      "DPL.1.10",
+      "DPL.1.8"
+     ],
+     "standardsRel": {
+      "DPL.1.8": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:plan-do-review",
+     "id": "K:plan-do-review#tema-egenuge",
+     "pages": [
+      "foelelser-let-k769-7"
+     ],
+     "standards": [
+      "DPL.1.10",
+      "DPL.1.3",
+      "DPL.1.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:what-to-share-online",
+     "id": "K:what-to-share-online#tema-egenuge",
+     "pages": [
+      "foelelser-let-k740-7"
+     ],
+     "standards": [
+      "DPL.6.10"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:invent-a-game",
+     "id": "K:invent-a-game#tema-egenuge",
+     "pages": [
+      "laes-og-goer-let-k100-8"
+     ],
+     "standards": [
+      "DPL.2.1",
+      "DPL.2.4",
+      "DPL.2.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-flag",
+   "slug": "flag-og-foedselsdag-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Flag og fødselsdag",
+   "metaTitle": "Flag og fødselsdag i børnehaven: tema, 3–5 år",
+   "metaDescription": "Fødselsdagstema i børnehaven: 6 aktiviteter om Dannebrog, årets fødselsdage, kage, der skal deles, bordet, der skal dækkes, og balloner at tegne.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-flag",
+     "pages": [
+      "miniboeger-k629-minfodselsdag",
+      "miniboeger-k631-minfodselsdag"
+     ],
+     "titles": {
+      "miniboeger-k629-minfodselsdag": "Minibog: Min fødselsdag",
+      "miniboeger-k631-minfodselsdag": "Læs og snak: Min fødselsdag"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:plan-count-measure",
+     "id": "K:plan-count-measure#tema-flag",
+     "pages": [
+      "flest-faerrest-let-k781-8"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:our-flag",
+     "id": "P:our-flag#tema-flag",
+     "pages": [
+      "alt-om-mig-let-k156-6",
+      "alt-om-mig-k156"
+     ],
+     "titles": {
+      "alt-om-mig-let-k156-6": "Dannebrog: det rød-hvide flag (3 år)",
+      "alt-om-mig-k156": "Dannebrog: det rød-hvide flag (4 år)"
+     },
+     "standards": [
+      "DPL.6.11"
+     ],
+     "standardsRel": {
+      "DPL.6.11": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:months-and-birthdays",
+     "id": "K:months-and-birthdays#tema-flag",
+     "pages": [
+      "ugedage-og-maaneder-let-k091-7",
+      "ugedage-og-maaneder-k091-2"
+     ],
+     "titles": {
+      "ugedage-og-maaneder-let-k091-7": "Hvornår har du fødselsdag? (3 år)",
+      "ugedage-og-maaneder-k091-2": "Hvornår har du fødselsdag? (4 år)"
+     },
+     "standards": [
+      "DPL.5.3",
+      "DPL.6.11"
+     ],
+     "standardsRel": {
+      "DPL.6.11": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:fair-for-everyone",
+     "id": "K:fair-for-everyone#tema-flag",
+     "pages": [
+      "foelelser-let-k721-7"
+     ],
+     "standards": [
+      "DPL.6.3",
+      "DPL.2.4"
+     ],
+     "standardsRel": {
+      "DPL.2.4": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-flag",
+     "pages": [
+      "tegn-efter-stregerne-let-k425-3"
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k425-3": "Fødselsdagskagen"
+     },
+     "standards": [
+      "DPL.3.6"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-vand",
+   "slug": "leg-med-vand-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Leg med vand",
+   "metaTitle": "Leg med vand i børnehaven: sommertema, 3–5 år",
+   "metaDescription": "Vandtema i børnehaven: 6 aktiviteter med både, der flyder, stof, der holder vand ude, kander at fylde og en god vane: Ved vandet er en voksen altid med.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-vand",
+     "pages": [
+      "miniboeger-k629-isvommehallen",
+      "miniboeger-k631-isvommehallen"
+     ],
+     "titles": {
+      "miniboeger-k629-isvommehallen": "Minibog: I svømmehallen",
+      "miniboeger-k631-isvommehallen": "Læs og snak: I svømmehallen"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-capacity",
+     "id": "K:compare-capacity#tema-vand",
+     "pages": [
+      "maaling-let-k727-7"
+     ],
+     "standards": [
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:boat-test",
+     "id": "K:boat-test#tema-vand",
+     "pages": [
+      "flyde-eller-synke-forsoeg-let-k700-7"
+     ],
+     "standards": [
+      "DPL.5.1",
+      "DPL.5.6",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:keeps-water-out",
+     "id": "K:keeps-water-out#tema-vand",
+     "pages": [
+      "sorter-i-naturen-let-k055-7"
+     ],
+     "standards": [
+      "DPL.5.1",
+      "DPL.5.M2",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:safe-at-the-water",
+     "id": "P:safe-at-the-water#tema-vand",
+     "pages": [
+      "hygiejne-og-gode-vaner-let-k159-6",
+      "hygiejne-og-gode-vaner-k159"
+     ],
+     "titles": {
+      "hygiejne-og-gode-vaner-let-k159-6": "Altid en voksen ved vandet (3 år)",
+      "hygiejne-og-gode-vaner-k159": "Altid en voksen ved vandet (4 år)"
+     },
+     "standards": [
+      "DPL.5.7",
+      "DPL.4.1"
+     ],
+     "standardsRel": {
+      "DPL.5.7": "teaches",
+      "DPL.4.1": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-vand",
+     "pages": [
+      "labyrintopgaver-let-k407-3"
+     ],
+     "titles": {
+      "labyrintopgaver-let-k407-3": "Sejl sejlbåden hen til øen"
+     },
+     "standards": [
+      "DPL.1.1"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-strand",
+   "slug": "strand-og-sankthans-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Stranden og Sankt Hans",
+   "metaTitle": "Strand og Sankt Hans i børnehaven: tema, 3–5 år",
+   "metaDescription": "Tema om strand og Sankt Hans i børnehaven: 6 aktiviteter med glatte sten, ting fra havet, dyr og skibe i to størrelser og stregen, vi står bag ved bålet.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#tema-strand",
+     "pages": [
+      "miniboeger-k629-pastranden",
+      "miniboeger-k631-pastranden"
+     ],
+     "titles": {
+      "miniboeger-k629-pastranden": "Minibog: På stranden",
+      "miniboeger-k631-pastranden": "Læs og snak: På stranden"
+     },
+     "standards": [
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "K:same-different-visual#tema-strand",
+     "pages": [
+      "find-forskellen-strand-sh-2-k044-6"
+     ],
+     "standards": [
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:observe-rocks",
+     "id": "K:observe-rocks#tema-strand",
+     "pages": [
+      "sorter-i-naturen-let-k829-7"
+     ],
+     "standards": [
+      "DPL.5.M2",
+      "DPL.5.11",
+      "DPL.5.7"
+     ],
+     "standardsRel": {
+      "DPL.5.7": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "K:natural-made#tema-strand",
+     "pages": [
+      "sorter-i-naturen-let-k214-3"
+     ],
+     "standards": [
+      "DPL.5.11",
+      "DPL.5.5"
+     ],
+     "standardsRel": {
+      "DPL.5.5": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "P:bonfire-distance",
+     "id": "P:bonfire-distance#tema-strand",
+     "pages": [
+      "hygiejne-og-gode-vaner-let-k146-6",
+      "hygiejne-og-gode-vaner-k146"
+     ],
+     "titles": {
+      "hygiejne-og-gode-vaner-let-k146-6": "Sankt Hans: Vi står langt fra bålet (3 år)",
+      "hygiejne-og-gode-vaner-k146": "Sankt Hans: Vi står langt fra bålet (4 år)"
+     },
+     "standards": [
+      "DPL.5.7",
+      "DPL.4.1"
+     ],
+     "standardsRel": {
+      "DPL.5.7": "teaches",
+      "DPL.4.1": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-strand",
+     "pages": [
+      "tegn-efter-stregerne-let-k427-5"
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k427-5": "Søstjerner mellem klipperne"
+     },
+     "standards": [
+      "DPL.3.6",
+      "DPL.4.M1"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches",
+      "DPL.4.M1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-sommer",
+   "slug": "sommer-i-boernehaven",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "July",
+   "title": "Sommer i børnehaven",
+   "metaTitle": "Sommer i børnehaven: tema for juli, 3–5 år",
+   "metaDescription": "Sommertema i børnehaven: 6 aktiviteter til små grupper i juli: blomsterkrans, sol og skygge, en isterning, der skal reddes, og historier på tre fingre.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:tell-an-experience",
+     "id": "K:tell-an-experience#tema-sommer",
+     "pages": [
+      "hv-ord-let-k927-7"
+     ],
+     "standards": [
+      "DPL.3.M2",
+      "DPL.3.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:flower-wreath-pattern",
+     "id": "P:flower-wreath-pattern#tema-sommer",
+     "pages": [
+      "monstre-let-k147-6",
+      "monstre-k147"
+     ],
+     "titles": {
+      "monstre-let-k147-6": "Blomsterkransen: hvad kommer nu? (3 år)",
+      "monstre-k147": "Blomsterkransen: hvad kommer nu? (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sun-warms",
+     "id": "K:sun-warms#tema-sommer",
+     "pages": [
+      "solsystemet-let-k703-7"
+     ],
+     "standards": [
+      "DPL.5.M2",
+      "DPL.5.11",
+      "DPL.4.7"
+     ],
+     "standardsRel": {
+      "DPL.4.7": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:make-shade",
+     "id": "K:make-shade#tema-sommer",
+     "pages": [
+      "solsystemet-let-k704-7"
+     ],
+     "standards": [
+      "DPL.5.1",
+      "DPL.5.6",
+      "DPL.5.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:big-questions",
+     "id": "K:big-questions#tema-sommer",
+     "pages": [
+      "alt-om-mig-let-k785-10"
+     ],
+     "standards": [
+      "DPL.1.11",
+      "DPL.1.4",
+      "DPL.3.M2"
+     ],
+     "standardsRel": {
+      "DPL.3.M2": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#tema-sommer",
+     "pages": [
+      "labyrintopgaver-let-k406-3"
+     ],
+     "titles": {
+      "labyrintopgaver-let-k406-3": "Hjælp mariehønen hen til solsikken"
+     },
+     "standards": [
+      "DPL.1.1"
+     ],
+     "standardsRel": {
+      "DPL.1.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-mat-tal-i-leg",
+   "slug": "tal-i-leg-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Tal i leg: hvor mange er vi?",
+   "metaTitle": "Tal i leg: tema for børnehaven, 3–5 år",
+   "metaDescription": "Tema om tal i børnehaven: 6 aktiviteter, hvor vi tæller hinanden, hopper og klapper til tal, dækker bord og siger remser, uden at nogen skal kunne noget.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:finish-the-rhyme",
+     "id": "K:finish-the-rhyme#tema-tal-i-leg",
+     "pages": [
+      "rimord-let-k187-7"
+     ],
+     "standards": [
+      "DPL.3.1",
+      "DPL.6.6"
+     ],
+     "standardsRel": {
+      "DPL.6.6": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "P:how-many-are-we#tema-tal-i-leg",
+     "pages": [
+      "tael-billeder-let-k157-6",
+      "tael-billeder-k157"
+     ],
+     "titles": {
+      "tael-billeder-let-k157-6": "Hvor mange er vi i dag? (3 år)",
+      "tael-billeder-k157": "Hvor mange er vi i dag? (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.2.1"
+     ],
+     "standardsRel": {
+      "DPL.2.1": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "K:move-and-count#tema-tal-i-leg",
+     "pages": [
+      "tael-billeder-let-k088-7"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.4.M1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:one-to-one",
+     "id": "K:one-to-one#tema-tal-i-leg",
+     "pages": [
+      "tael-billeder-dyr-k012"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "K:take-turns-share#tema-tal-i-leg",
+     "pages": [
+      "foelelser-let-k713-7"
+     ],
+     "standards": [
+      "DPL.2.4",
+      "DPL.2.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "K:teach-a-game#tema-tal-i-leg",
+     "pages": [
+      "laes-og-goer-let-k086-7"
+     ],
+     "standards": [
+      "DPL.2.5",
+      "DPL.3.M2",
+      "DPL.4.10"
+     ],
+     "standardsRel": {
+      "DPL.4.10": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-mat-former-byggeri",
+   "slug": "former-og-byggeri-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Former og byggeri",
+   "metaTitle": "Former og byggeri: tema for børnehaven, 3–5 år",
+   "metaDescription": "Tema om form og rum i børnehaven: 6 aktiviteter, hvor vi går på jagt efter runde og firkantede ting, bygger tårne og broer og laver tryk med klodser.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:position-words",
+     "id": "K:position-words#tema-former-byggeri",
+     "pages": [
+      "placering-former-k064"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.3.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:scene-search",
+     "id": "K:scene-search#tema-former-byggeri",
+     "pages": [
+      "geometriske-figurer-let-k371-4"
+     ],
+     "standards": [
+      "DPL.5.12"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "P:build-like-the-picture#tema-former-byggeri",
+     "pages": [
+      "geometri-let-k153-6",
+      "geometri-k153"
+     ],
+     "titles": {
+      "geometri-let-k153-6": "Byg efter billedet (3 år)",
+      "geometri-k153": "Byg efter billedet (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:faces-of-solids",
+     "id": "K:faces-of-solids#tema-former-byggeri",
+     "pages": [
+      "geometri-let-k822-7"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.M2"
+     ],
+     "standardsRel": {
+      "DPL.5.M2": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:build-towers-bridges",
+     "id": "K:build-towers-bridges#tema-former-byggeri",
+     "pages": [
+      "raekkefoelge-og-livscyklusser-let-k749-7"
+     ],
+     "standards": [
+      "DPL.5.6",
+      "DPL.5.1",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "P:movement-course#tema-former-byggeri",
+     "pages": [
+      "kort-og-verdenshjoerner-let-k152-6",
+      "kort-og-verdenshjoerner-k152"
+     ],
+     "titles": {
+      "kort-og-verdenshjoerner-let-k152-6": "Motorikbanen: over, under og igennem (3 år)",
+      "kort-og-verdenshjoerner-k152": "Motorikbanen: over, under og igennem (4 år)"
+     },
+     "standards": [
+      "DPL.4.M1",
+      "DPL.4.10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-mat-moenstre",
+   "slug": "moenstre-i-natur-og-hjem-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Mønstre: igen og igen",
+   "metaTitle": "Mønstre i børnehaven: tema for 3–5 år",
+   "metaDescription": "Tema om mønstre i børnehaven: 6 aktiviteter med kogler og blade, striber på sokker, lanterner på række, klappede rytmer og streger, der gentager sig.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "K:rhyme-and-beat-in-poems#tema-moenstre",
+     "pages": [
+      "rimord-let-k910-7"
+     ],
+     "standards": [
+      "DPL.3.1",
+      "DPL.6.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "P:nature-pattern-mat#tema-moenstre",
+     "pages": [
+      "monstre-let-k154-6",
+      "monstre-k154"
+     ],
+     "titles": {
+      "monstre-let-k154-6": "Kogle, blad, kogle, blad: læg dit eget mønster (3 år)",
+      "monstre-k154": "Kogle, blad, kogle, blad: læg dit eget mønster (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lantern-patterns",
+     "id": "P:lantern-patterns#tema-moenstre",
+     "pages": [
+      "monstre-let-k986-6",
+      "monstre-k986"
+     ],
+     "titles": {
+      "monstre-let-k986-6": "Lanterner på række (3 år)",
+      "monstre-k986": "Lanterner på række (4 år)"
+     },
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:patterns-around-us",
+     "id": "K:patterns-around-us#tema-moenstre",
+     "pages": [
+      "monstre-let-k182-7"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.9",
+      "DPL.6.6"
+     ],
+     "standardsRel": {
+      "DPL.6.6": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "K:natural-made#tema-moenstre",
+     "pages": [
+      "sorter-i-naturen-let-k214-2"
+     ],
+     "standards": [
+      "DPL.5.11",
+      "DPL.5.5"
+     ],
+     "standardsRel": {
+      "DPL.5.5": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#tema-moenstre",
+     "pages": [
+      "tegn-efter-stregerne-let-k423-2"
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k423-2": "Efterårsblade"
+     },
+     "standards": [
+      "DPL.3.6",
+      "DPL.4.M1"
+     ],
+     "standardsRel": {
+      "DPL.3.6": "teaches",
+      "DPL.4.M1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dap-mat-stor-lille-tung-let",
+   "slug": "stor-lille-tung-let-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Stor og lille, tung og let",
+   "metaTitle": "Stor og lille, tung og let: tema, 3–5 år",
+   "metaDescription": "Tema om størrelser i børnehaven: 7 aktiviteter, hvor vi løfter, vejer, hælder vand, ser, hvad der synker, og går som mus og elefanter.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:opposites",
+     "id": "K:opposites#tema-stor-lille-tung-let",
+     "pages": [
+      "modsaetninger-let-k351-2"
+     ],
+     "standards": [
+      "DPL.5.11",
+      "DPL.3.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "K:heavy-light#tema-stor-lille-tung-let",
+     "pages": [
+      "maaling-let-skovdyr-k038-2"
+     ],
+     "standards": [
+      "DPL.5.11",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:weigh-with-a-balance",
+     "id": "K:weigh-with-a-balance#tema-stor-lille-tung-let",
+     "pages": [
+      "maaling-let-k135-7"
+     ],
+     "standards": [
+      "DPL.5.11",
+      "DPL.5.10",
+      "DPL.5.M2"
+     ],
+     "standardsRel": {
+      "DPL.5.10": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "K:which-holds-more#tema-stor-lille-tung-let",
+     "pages": [
+      "maaling-let-k885-6",
+      "maaling-k885"
+     ],
+     "titles": {
+      "maaling-let-k885-6": "Hvor er der plads til mest vand? (3 år)",
+      "maaling-k885": "Hvor er der plads til mest vand? (4 år)"
+     },
+     "standards": [
+      "DPL.5.9",
+      "DPL.5.M2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#tema-stor-lille-tung-let",
+     "pages": [
+      "stoerst-mindst-legetoj-k032"
+     ],
+     "standards": [
+      "DPL.5.11",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sink-float",
+     "id": "K:sink-float#tema-stor-lille-tung-let",
+     "pages": [
+      "flyde-eller-synke-forsoeg-k384"
+     ],
+     "standards": [
+      "DPL.5.M2",
+      "DPL.5.1",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "K:act-out-verbs#tema-stor-lille-tung-let",
+     "pages": [
+      "synonymer-let-k935-7"
+     ],
+     "standards": [
+      "DPL.4.9",
+      "DPL.3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dap-mat-butik-spil",
+   "slug": "butiksleg-og-spil-boernehave",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Butiksleg og spil",
+   "metaTitle": "Butiksleg og spil: tema for børnehaven, 3–5 år",
+   "metaDescription": "Tema om tal i legen: 6 aktiviteter, hvor børnene åbner en butik, dækker op til fest, slår med terningen, flytter brikker og finder på deres egen leg.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "K:print-around-us#tema-butik-spil",
+     "pages": [
+      "bogstavkendskab-let-k905-7"
+     ],
+     "standards": [
+      "DPL.3.5",
+      "DPL.3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:plan-count-measure",
+     "id": "K:plan-count-measure#tema-butik-spil",
+     "pages": [
+      "flest-faerrest-let-k781-7"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.5.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#tema-butik-spil",
+     "pages": [
+      "flest-faerrest-let-legetoj-sh-2-k641-4"
+     ],
+     "standards": [
+      "DPL.5.9",
+      "DPL.5.11"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:moves-on-a-track",
+     "id": "K:moves-on-a-track#tema-butik-spil",
+     "pages": [
+      "tallinje-let-k160-7"
+     ],
+     "standards": [
+      "DPL.5.12",
+      "DPL.2.5"
+     ],
+     "standardsRel": {
+      "DPL.2.5": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "P:kitchen-lab#tema-butik-spil",
+     "pages": [
+      "tael-billeder-let-k796-9",
+      "tael-billeder-k796-4"
+     ],
+     "titles": {
+      "tael-billeder-let-k796-9": "Opskriften i billeder (3 år)",
+      "tael-billeder-k796-4": "Opskriften i billeder (4 år)"
+     },
+     "standards": [
+      "DPL.5.M2",
+      "DPL.5.11",
+      "DPL.5.12"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:invent-a-game",
+     "id": "K:invent-a-game#tema-butik-spil",
+     "pages": [
+      "laes-og-goer-let-k100-6"
+     ],
+     "standards": [
+      "DPL.2.1",
+      "DPL.2.4",
+      "DPL.2.5"
+     ]
+    }
+   ]
   }
  ],
  "plans": [
@@ -12903,6 +17358,62 @@
     "da3-mat-geometri",
     "da3-mat-moenstre",
     "da3-mat-store-gangestykker"
+   ]
+  },
+  {
+   "id": "plan-p-theme",
+   "slug": "aarsplan-temaer-boernehaven-3-5-aar",
+   "grade": "P",
+   "subject": "theme",
+   "title": "Temaåret i børnehaven",
+   "metaTitle": "Årsplan for børnehaven, 3–5 år: {units} temaer uge for uge",
+   "metaDescription": "{units} temaer til børnehaven for børn fra 3 til 5 år, fra august til juli: sprog, tal i leg, natur og bevægelse, med ark til hver uge.",
+   "units": [
+    "dap-velkommen",
+    "dap-mig",
+    "dap-venner",
+    "dap-mat-tal-i-leg",
+    "dap-host",
+    "dap-skov",
+    "dap-skovdyr",
+    "dap-regn",
+    "dap-mat-former-byggeri",
+    "dap-mad",
+    "dap-hjaelp",
+    "dap-moerke",
+    "dap-mat-moenstre",
+    "dap-familie",
+    "dap-ret",
+    "dap-nisser",
+    "dap-lucia",
+    "dap-jul",
+    "dap-vinter",
+    "dap-kanselv",
+    "dap-fugle",
+    "dap-rummet",
+    "dap-foelelser",
+    "dap-fastelavn",
+    "dap-mat-stor-lille-tung-let",
+    "dap-krop",
+    "dap-sprog",
+    "dap-sund",
+    "dap-musik",
+    "dap-foraar",
+    "dap-paaske",
+    "dap-eventyr",
+    "dap-affald",
+    "dap-gaard",
+    "dap-farvel",
+    "dap-froe",
+    "dap-forskere",
+    "dap-mat-butik-spil",
+    "dap-smaakryb",
+    "dap-trafik",
+    "dap-egenuge",
+    "dap-flag",
+    "dap-vand",
+    "dap-strand",
+    "dap-sommer"
    ]
   }
  ],

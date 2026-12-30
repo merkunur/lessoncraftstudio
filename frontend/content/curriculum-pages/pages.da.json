@@ -3385,6 +3385,2057 @@
      ]
     }
    ]
+  },
+  {
+   "id": "laereplan2018",
+   "slug": "den-styrkede-paedagogiske-laereplan-temaer",
+   "status": "live",
+   "mode": "parts",
+   "registry": "da",
+   "framework": "laereplan2018",
+   "frameworkShort": "Den pædagogiske læreplan",
+   "frameworkTitle": "Den styrkede pædagogiske læreplan: Bekendtgørelse om pædagogiske mål og indhold i seks læreplanstemaer",
+   "publisher": "Børne- og Undervisningsministeriet (issued by the Børne- og Socialministeriet)",
+   "year": "2018",
+   "officialDocument": "https://www.retsinformation.dk/eli/lta/2018/968",
+   "grade": "P",
+   "gradeLabel": "børnehaven, 3–5 år",
+   "subject": "laereplan2018",
+   "title": "Den styrkede pædagogiske læreplan og vores temaer for 3–5-årige",
+   "metaTitle": "Den pædagogiske læreplan: seks temaer og aktiviteter",
+   "metaDescription": "Den styrkede pædagogiske læreplan tema for tema: hvilke af vores temaer og aktiviteter for 3–5-årige der passer til de seks læreplanstemaer og målene i dem.",
+   "counts": {
+    "objectives": 69,
+    "taught": 61,
+    "near": 0,
+    "open": 0,
+    "lessons": 209,
+    "parts": 6,
+    "partsTaught": 6
+   },
+   "groups": [
+    {
+     "title": "Læreplanstemaer",
+     "items": [
+      {
+       "code": "",
+       "title": "Alsidig personlig udvikling",
+       "key": "part-dpl-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 13,
+        "taught": 13
+       },
+       "units": [
+        {
+         "unit": "det-er-mig-boernehave",
+         "unitTitle": "Det er mig",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Det kan jeg godt lide"
+          },
+          {
+           "n": 4,
+           "title": "Her er jeg, og her er du"
+          }
+         ]
+        },
+        {
+         "unit": "venner-og-leg-boernehave",
+         "unitTitle": "Venner og leg",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kig først, vær med bagefter"
+          }
+         ]
+        },
+        {
+         "unit": "boern-har-rettigheder-boernehave",
+         "unitTitle": "Børn har rettigheder",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vi stemmer om dagens sang"
+          },
+          {
+           "n": 4,
+           "title": "Børnemødet: hvem har ikke sagt noget endnu?"
+          },
+          {
+           "n": 5,
+           "title": "Boblen rundt om mig"
+          }
+         ]
+        },
+        {
+         "unit": "det-kan-jeg-selv-boernehave",
+         "unitTitle": "Det kan jeg selv",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Det kan jeg, og det øver jeg"
+          },
+          {
+           "n": 5,
+           "title": "Ikke endnu: vi prøver igen i morgen"
+          }
+         ]
+        },
+        {
+         "unit": "foelelser-i-boernehaven",
+         "unitTitle": "Følelser, og hvad der hjælper",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Fem rolige pust"
+          },
+          {
+           "n": 4,
+           "title": "Hvordan ville du have det?"
+          },
+          {
+           "n": 5,
+           "title": "To børn og én gravko"
+          }
+         ]
+        },
+        {
+         "unit": "fastelavn-i-boernehaven",
+         "unitTitle": "Fastelavn",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Bageren sælger fastelavnsboller"
+          }
+         ]
+        },
+        {
+         "unit": "krop-og-sanser-boernehave",
+         "unitTitle": "Krop og sanser",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Rolig stund: bamsen gynger på maven"
+          }
+         ]
+        },
+        {
+         "unit": "eventyr-boernehave",
+         "unitTitle": "Eventyr",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Et stort spørgsmål med mange svar"
+          }
+         ]
+        },
+        {
+         "unit": "farvel-til-de-store-boernehave",
+         "unitTitle": "Farvel til de store",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Min ven og jeg: ens og forskellige"
+          },
+          {
+           "n": 5,
+           "title": "Se, hvad jeg kan nu"
+          }
+         ]
+        },
+        {
+         "unit": "smaa-forskere-boernehave",
+         "unitTitle": "Små forskere",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Det fandt vi ud af"
+          }
+         ]
+        },
+        {
+         "unit": "boernenes-egen-uge-boernehave",
+         "unitTitle": "Børnenes egen uge",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Se, hvad jeg har lavet"
+          },
+          {
+           "n": 4,
+           "title": "Jeg vælger det til, og jeg vælger det fra"
+          },
+          {
+           "n": 5,
+           "title": "Min plan, og hvordan det gik"
+          }
+         ]
+        },
+        {
+         "unit": "sommer-i-boernehaven",
+         "unitTitle": "Sommer i børnehaven",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Hvor er man, når man drømmer?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Social udvikling",
+       "key": "part-dpl-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "velkommen-i-boernehaven",
+         "unitTitle": "Velkommen i børnehaven",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hej, hvad hedder du?"
+          }
+         ]
+        },
+        {
+         "unit": "det-er-mig-boernehave",
+         "unitTitle": "Det er mig",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Her er jeg, og her er du"
+          }
+         ]
+        },
+        {
+         "unit": "venner-og-leg-boernehave",
+         "unitTitle": "Venner og leg",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Gode ord og gode hænder"
+          },
+          {
+           "n": 4,
+           "title": "Kig først, vær med bagefter"
+          },
+          {
+           "n": 5,
+           "title": "Må jeg være med?"
+          },
+          {
+           "n": 6,
+           "title": "Vis os en leg"
+          }
+         ]
+        },
+        {
+         "unit": "mad-fra-jord-til-bord-boernehave",
+         "unitTitle": "Mad fra jord til bord",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Vi dækker bord sammen"
+          }
+         ]
+        },
+        {
+         "unit": "hjemme-hos-os-boernehave",
+         "unitTitle": "Hjemme hos os",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Familier er forskellige"
+          }
+         ]
+        },
+        {
+         "unit": "boern-har-rettigheder-boernehave",
+         "unitTitle": "Børn har rettigheder",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Én taler, de andre lytter"
+          }
+         ]
+        },
+        {
+         "unit": "nisser-og-advent-boernehave",
+         "unitTitle": "Nisser og advent",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Nissen hjælper i smug"
+          }
+         ]
+        },
+        {
+         "unit": "lucia-i-boernehaven",
+         "unitTitle": "Lucia",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Alle kan være Lucia"
+          }
+         ]
+        },
+        {
+         "unit": "foelelser-i-boernehaven",
+         "unitTitle": "Følelser, og hvad der hjælper",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Hvordan ville du have det?"
+          },
+          {
+           "n": 5,
+           "title": "To børn og én gravko"
+          }
+         ]
+        },
+        {
+         "unit": "fastelavn-i-boernehaven",
+         "unitTitle": "Fastelavn",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Bageren sælger fastelavnsboller"
+          },
+          {
+           "n": 5,
+           "title": "Alle når at slå på tønden"
+          }
+         ]
+        },
+        {
+         "unit": "farvel-til-de-store-boernehave",
+         "unitTitle": "Farvel til de store",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tak, fordi du var her"
+          },
+          {
+           "n": 4,
+           "title": "Min ven og jeg: ens og forskellige"
+          },
+          {
+           "n": 6,
+           "title": "De store viser de små en leg"
+          }
+         ]
+        },
+        {
+         "unit": "boernenes-egen-uge-boernehave",
+         "unitTitle": "Børnenes egen uge",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Se, hvad jeg har lavet"
+          },
+          {
+           "n": 7,
+           "title": "Vi finder på vores egen leg"
+          }
+         ]
+        },
+        {
+         "unit": "tal-i-leg-boernehave",
+         "unitTitle": "Tal i leg: hvor mange er vi?",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Din tur, min tur"
+          },
+          {
+           "n": 6,
+           "title": "Lær en ven din leg"
+          }
+         ]
+        },
+        {
+         "unit": "butiksleg-og-spil-boernehave",
+         "unitTitle": "Butiksleg og spil",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Vi finder på en leg"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Kommunikation og sprog",
+       "key": "part-dpl-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "velkommen-i-boernehaven",
+         "unitTitle": "Velkommen i børnehaven",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "På legepladsen: vi læser og finder"
+          },
+          {
+           "n": 2,
+           "title": "Hej, hvad hedder du?"
+          },
+          {
+           "n": 4,
+           "title": "Min krog og mit billede"
+          }
+         ]
+        },
+        {
+         "unit": "det-er-mig-boernehave",
+         "unitTitle": "Det er mig",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mit værelse: her sover jeg"
+          }
+         ]
+        },
+        {
+         "unit": "venner-og-leg-boernehave",
+         "unitTitle": "Venner og leg",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "En legeaftale"
+          },
+          {
+           "n": 6,
+           "title": "Vis os en leg"
+          }
+         ]
+        },
+        {
+         "unit": "aebler-og-hoest-boernehave",
+         "unitTitle": "Æbler og høst",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Frugt i skålen: hvor blev den af?"
+          }
+         ]
+        },
+        {
+         "unit": "efteraar-i-skoven-boernehave",
+         "unitTitle": "Tur i skoven",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Gæt, hvad jeg har i hånden"
+          }
+         ]
+        },
+        {
+         "unit": "skovens-dyr-boernehave",
+         "unitTitle": "Skovens dyr",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pindsvinet i haven"
+          },
+          {
+           "n": 5,
+           "title": "List som ræven, hop som haren"
+          }
+         ]
+        },
+        {
+         "unit": "regn-og-blaest-boernehave",
+         "unitTitle": "Regn og blæst",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Det blæser!"
+          }
+         ]
+        },
+        {
+         "unit": "mad-fra-jord-til-bord-boernehave",
+         "unitTitle": "Mad fra jord til bord",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vi koger suppe"
+          },
+          {
+           "n": 2,
+           "title": "Min rugbrødsmad, trin for trin"
+          }
+         ]
+        },
+        {
+         "unit": "hvem-hjaelper-os-boernehave",
+         "unitTitle": "Hvem hjælper os?",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Biler på vejen"
+          },
+          {
+           "n": 2,
+           "title": "Cykler for sig og kanoer for sig"
+          }
+         ]
+        },
+        {
+         "unit": "lys-i-moerket-boernehave",
+         "unitTitle": "Lys i mørket",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Min cykel: hjelm og refleks"
+          }
+         ]
+        },
+        {
+         "unit": "hjemme-hos-os-boernehave",
+         "unitTitle": "Hjemme hos os",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Min familie"
+          }
+         ]
+        },
+        {
+         "unit": "boern-har-rettigheder-boernehave",
+         "unitTitle": "Børn har rettigheder",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Én taler, de andre lytter"
+          }
+         ]
+        },
+        {
+         "unit": "nisser-og-advent-boernehave",
+         "unitTitle": "Nisser og advent",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pebernødder: vi læser og dufter"
+          }
+         ]
+        },
+        {
+         "unit": "lucia-i-boernehaven",
+         "unitTitle": "Lucia",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lucia med lys i håret"
+          }
+         ]
+        },
+        {
+         "unit": "jul-og-familiernes-fester-boernehave",
+         "unitTitle": "Jul og familiernes fester",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Juleaften"
+          }
+         ]
+        },
+        {
+         "unit": "vinter-sne-og-is-boernehave",
+         "unitTitle": "Sne, is og frost",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Det sner!"
+          },
+          {
+           "n": 2,
+           "title": "Snemanden: først, så, til sidst"
+          }
+         ]
+        },
+        {
+         "unit": "det-kan-jeg-selv-boernehave",
+         "unitTitle": "Det kan jeg selv",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mit regntøj"
+          }
+         ]
+        },
+        {
+         "unit": "fuglene-i-haven-boernehave",
+         "unitTitle": "Fuglene ved foderbrættet",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Fugle i haven"
+          }
+         ]
+        },
+        {
+         "unit": "dag-nat-og-himlen-boernehave",
+         "unitTitle": "Dag, nat og stjerner",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sov godt!"
+          }
+         ]
+        },
+        {
+         "unit": "foelelser-i-boernehaven",
+         "unitTitle": "Følelser, og hvad der hjælper",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvad siger hunden?"
+          },
+          {
+           "n": 2,
+           "title": "Jeg er glad, fordi …"
+          },
+          {
+           "n": 6,
+           "title": "Vis det med kroppen"
+          }
+         ]
+        },
+        {
+         "unit": "fastelavn-i-boernehaven",
+         "unitTitle": "Fastelavn",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Fastelavn"
+          },
+          {
+           "n": 2,
+           "title": "Fastelavnens ord"
+          }
+         ]
+        },
+        {
+         "unit": "krop-og-sanser-boernehave",
+         "unitTitle": "Krop og sanser",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Stille ting og ting, der larmer"
+          }
+         ]
+        },
+        {
+         "unit": "mange-sprog-boernehave",
+         "unitTitle": "Mange sprog",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Én ting, mange ord"
+          },
+          {
+           "n": 2,
+           "title": "Samme rim på to sprog"
+          },
+          {
+           "n": 6,
+           "title": "Et rim på fingrene"
+          }
+         ]
+        },
+        {
+         "unit": "bamsehospital-boernehave",
+         "unitTitle": "Bamsehospitalet",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hos tandlægen"
+          },
+          {
+           "n": 2,
+           "title": "Hvem kan jeg spørge om hjælp?"
+          }
+         ]
+        },
+        {
+         "unit": "musik-og-lyd-boernehave",
+         "unitTitle": "Musik og lyd",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vi spiller musik"
+          },
+          {
+           "n": 2,
+           "title": "Klap til remsen"
+          }
+         ]
+        },
+        {
+         "unit": "foraarstegn-boernehave",
+         "unitTitle": "De første forårstegn",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skoven om foråret"
+          }
+         ]
+        },
+        {
+         "unit": "eventyr-boernehave",
+         "unitTitle": "Eventyr",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "»Hvem er det, der tramper på min bro?«"
+          }
+         ]
+        },
+        {
+         "unit": "affald-og-genbrug-boernehave",
+         "unitTitle": "Affald og genbrug",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvad fortæller skiltet på spanden?"
+          }
+         ]
+        },
+        {
+         "unit": "paa-gaarden-boernehave",
+         "unitTitle": "På gården",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "På bondegården"
+          }
+         ]
+        },
+        {
+         "unit": "farvel-til-de-store-boernehave",
+         "unitTitle": "Farvel til de store",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tak, fordi du var her"
+          },
+          {
+           "n": 6,
+           "title": "De store viser de små en leg"
+          }
+         ]
+        },
+        {
+         "unit": "froe-og-have-boernehave",
+         "unitTitle": "Frø og have",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Bien og blomsten"
+          }
+         ]
+        },
+        {
+         "unit": "smaa-forskere-boernehave",
+         "unitTitle": "Små forskere",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "En bog, der ved noget"
+          }
+         ]
+        },
+        {
+         "unit": "smaakryb-boernehave",
+         "unitTitle": "Småkryb i græsset",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sommerfuglen"
+          }
+         ]
+        },
+        {
+         "unit": "boernenes-egen-uge-boernehave",
+         "unitTitle": "Børnenes egen uge",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Den bog kan jeg bedst lide"
+          },
+          {
+           "n": 3,
+           "title": "Et skattekort til en ven"
+          }
+         ]
+        },
+        {
+         "unit": "flag-og-foedselsdag-boernehave",
+         "unitTitle": "Flag og fødselsdag",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Min fødselsdag"
+          }
+         ]
+        },
+        {
+         "unit": "leg-med-vand-boernehave",
+         "unitTitle": "Leg med vand",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "I svømmehallen"
+          }
+         ]
+        },
+        {
+         "unit": "strand-og-sankthans-boernehave",
+         "unitTitle": "Stranden og Sankt Hans",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "På stranden"
+          }
+         ]
+        },
+        {
+         "unit": "sommer-i-boernehaven",
+         "unitTitle": "Sommer i børnehaven",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Min hånd kan fortælle"
+          }
+         ]
+        },
+        {
+         "unit": "tal-i-leg-boernehave",
+         "unitTitle": "Tal i leg: hvor mange er vi?",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvordan ender remsen?"
+          },
+          {
+           "n": 6,
+           "title": "Lær en ven din leg"
+          }
+         ]
+        },
+        {
+         "unit": "former-og-byggeri-boernehave",
+         "unitTitle": "Former og byggeri",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "På, under og ved siden af"
+          }
+         ]
+        },
+        {
+         "unit": "moenstre-i-natur-og-hjem-boernehave",
+         "unitTitle": "Mønstre: igen og igen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rytmen i remsen: klap med"
+          }
+         ]
+        },
+        {
+         "unit": "stor-lille-tung-let-boernehave",
+         "unitTitle": "Stor og lille, tung og let",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Stor og lille, varm og kold"
+          },
+          {
+           "n": 7,
+           "title": "Gå som en elefant, list som en mus"
+          }
+         ]
+        },
+        {
+         "unit": "butiksleg-og-spil-boernehave",
+         "unitTitle": "Butiksleg og spil",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvad siger skiltet?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Krop, sanser og bevægelse",
+       "key": "part-dpl-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 12,
+        "taught": 9
+       },
+       "units": [
+        {
+         "unit": "velkommen-i-boernehaven",
+         "unitTitle": "Velkommen i børnehaven",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Vi vasker hænder"
+          }
+         ]
+        },
+        {
+         "unit": "det-er-mig-boernehave",
+         "unitTitle": "Det er mig",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hvor mange næser har jeg?"
+          },
+          {
+           "n": 5,
+           "title": "Mit ansigt i spejlet"
+          }
+         ]
+        },
+        {
+         "unit": "skovens-dyr-boernehave",
+         "unitTitle": "Skovens dyr",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "List som ræven, hop som haren"
+          }
+         ]
+        },
+        {
+         "unit": "lys-i-moerket-boernehave",
+         "unitTitle": "Lys i mørket",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Bliv set: hvem lyser i mørket?"
+          }
+         ]
+        },
+        {
+         "unit": "foelelser-i-boernehaven",
+         "unitTitle": "Følelser, og hvad der hjælper",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Fem rolige pust"
+          },
+          {
+           "n": 6,
+           "title": "Vis det med kroppen"
+          }
+         ]
+        },
+        {
+         "unit": "fastelavn-i-boernehaven",
+         "unitTitle": "Fastelavn",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Klovnen, løven og robotten går"
+          }
+         ]
+        },
+        {
+         "unit": "krop-og-sanser-boernehave",
+         "unitTitle": "Krop og sanser",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hop to gange, og stå stille"
+          },
+          {
+           "n": 3,
+           "title": "Hvad bruger du til at lugte med?"
+          },
+          {
+           "n": 4,
+           "title": "Hvad laver kroppen, når jeg løber?"
+          },
+          {
+           "n": 5,
+           "title": "Rolig stund: bamsen gynger på maven"
+          },
+          {
+           "n": 6,
+           "title": "Barfodsbanen"
+          }
+         ]
+        },
+        {
+         "unit": "mange-sprog-boernehave",
+         "unitTitle": "Mange sprog",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Et rim på fingrene"
+          }
+         ]
+        },
+        {
+         "unit": "bamsehospital-boernehave",
+         "unitTitle": "Bamsehospitalet",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Vi børster tænder morgen og aften"
+          },
+          {
+           "n": 5,
+           "title": "Kroppen vil både sove og lege"
+          },
+          {
+           "n": 6,
+           "title": "Ud i al slags vejr"
+          }
+         ]
+        },
+        {
+         "unit": "musik-og-lyd-boernehave",
+         "unitTitle": "Musik og lyd",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hvad hører du?"
+          }
+         ]
+        },
+        {
+         "unit": "paa-gaarden-boernehave",
+         "unitTitle": "På gården",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Jeg har en næse, og grisen har en tryne"
+          }
+         ]
+        },
+        {
+         "unit": "farvel-til-de-store-boernehave",
+         "unitTitle": "Farvel til de store",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Fra helt lille til gammel"
+          }
+         ]
+        },
+        {
+         "unit": "trafik-og-ture-boernehave",
+         "unitTitle": "På tur i trafikken",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Hjelm på og sele på"
+          }
+         ]
+        },
+        {
+         "unit": "tal-i-leg-boernehave",
+         "unitTitle": "Tal i leg: hvor mange er vi?",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hop, klap og tæl"
+          }
+         ]
+        },
+        {
+         "unit": "former-og-byggeri-boernehave",
+         "unitTitle": "Former og byggeri",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Motorikbanen: over, under og igennem"
+          }
+         ]
+        },
+        {
+         "unit": "stor-lille-tung-let-boernehave",
+         "unitTitle": "Stor og lille, tung og let",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Gå som en elefant, list som en mus"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Natur, udeliv og science",
+       "key": "part-dpl-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 14,
+        "taught": 14
+       },
+       "units": [
+        {
+         "unit": "velkommen-i-boernehaven",
+         "unitTitle": "Velkommen i børnehaven",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hvem er her, og hvem mangler i dag?"
+          }
+         ]
+        },
+        {
+         "unit": "aebler-og-hoest-boernehave",
+         "unitTitle": "Æbler og høst",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Høstbordet: hvor mange er der?"
+          },
+          {
+           "n": 4,
+           "title": "Vi koger æblemos"
+          },
+          {
+           "n": 5,
+           "title": "Frugt eller grøntsag?"
+          }
+         ]
+        },
+        {
+         "unit": "efteraar-i-skoven-boernehave",
+         "unitTitle": "Tur i skoven",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hvad fandt vi i skoven?"
+          },
+          {
+           "n": 3,
+           "title": "Svampen: kig, og kald på en voksen"
+          },
+          {
+           "n": 4,
+           "title": "Vores træ året rundt"
+          }
+         ]
+        },
+        {
+         "unit": "skovens-dyr-boernehave",
+         "unitTitle": "Skovens dyr",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hvem bor hvor?"
+          },
+          {
+           "n": 4,
+           "title": "Dyrene gør klar til vinter"
+          }
+         ]
+        },
+        {
+         "unit": "regn-og-blaest-boernehave",
+         "unitTitle": "Regn og blæst",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hvor meget regn er der i spanden?"
+          },
+          {
+           "n": 3,
+           "title": "Hvordan er vejret i dag?"
+          },
+          {
+           "n": 4,
+           "title": "Hvad kan vinden flytte?"
+          }
+         ]
+        },
+        {
+         "unit": "mad-fra-jord-til-bord-boernehave",
+         "unitTitle": "Mad fra jord til bord",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Køkkenvægten: hvad er tungest?"
+          },
+          {
+           "n": 5,
+           "title": "Hvor kommer maden fra?"
+          }
+         ]
+        },
+        {
+         "unit": "hvem-hjaelper-os-boernehave",
+         "unitTitle": "Hvem hjælper os?",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Cykler for sig og kanoer for sig"
+          }
+         ]
+        },
+        {
+         "unit": "lys-i-moerket-boernehave",
+         "unitTitle": "Lys i mørket",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Dag eller nat?"
+          },
+          {
+           "n": 4,
+           "title": "Skygger på væggen"
+          }
+         ]
+        },
+        {
+         "unit": "hjemme-hos-os-boernehave",
+         "unitTitle": "Hjemme hos os",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hvem bor hjemme hos mig?"
+          }
+         ]
+        },
+        {
+         "unit": "nisser-og-advent-boernehave",
+         "unitTitle": "Nisser og advent",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Adventskransen: hvor mange lys er tændt?"
+          }
+         ]
+        },
+        {
+         "unit": "lucia-i-boernehaven",
+         "unitTitle": "Lucia",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Luciaoptoget: hvor mange går med?"
+          },
+          {
+           "n": 4,
+           "title": "Lyst, halvmørkt og mørkt"
+          }
+         ]
+        },
+        {
+         "unit": "jul-og-familiernes-fester-boernehave",
+         "unitTitle": "Jul og familiernes fester",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Klokken, der er størst"
+          }
+         ]
+        },
+        {
+         "unit": "vinter-sne-og-is-boernehave",
+         "unitTitle": "Sne, is og frost",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hvor smelter isen først?"
+          },
+          {
+           "n": 4,
+           "title": "Spor i sne og mudder"
+          }
+         ]
+        },
+        {
+         "unit": "det-kan-jeg-selv-boernehave",
+         "unitTitle": "Det kan jeg selv",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hvilke støvler hører sammen?"
+          }
+         ]
+        },
+        {
+         "unit": "fuglene-i-haven-boernehave",
+         "unitTitle": "Fuglene ved foderbrættet",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hvor mange fugle er der på foderbrættet?"
+          },
+          {
+           "n": 3,
+           "title": "Vi er gode ved dyrene"
+          },
+          {
+           "n": 4,
+           "title": "Hvem spiser hvad?"
+          }
+         ]
+        },
+        {
+         "unit": "dag-nat-og-himlen-boernehave",
+         "unitTitle": "Dag, nat og stjerner",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Min dag fra morgen til aften"
+          },
+          {
+           "n": 4,
+           "title": "Hvad er der på himlen?"
+          }
+         ]
+        },
+        {
+         "unit": "fastelavn-i-boernehaven",
+         "unitTitle": "Fastelavn",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Masken mangler sin anden halvdel"
+          }
+         ]
+        },
+        {
+         "unit": "krop-og-sanser-boernehave",
+         "unitTitle": "Krop og sanser",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hop to gange, og stå stille"
+          }
+         ]
+        },
+        {
+         "unit": "mange-sprog-boernehave",
+         "unitTitle": "Mange sprog",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "En, to, tre på mange sprog"
+          }
+         ]
+        },
+        {
+         "unit": "bamsehospital-boernehave",
+         "unitTitle": "Bamsehospitalet",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Et plaster, der er langt nok"
+          },
+          {
+           "n": 6,
+           "title": "Ud i al slags vejr"
+          }
+         ]
+        },
+        {
+         "unit": "musik-og-lyd-boernehave",
+         "unitTitle": "Musik og lyd",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Klap, tramp, klap, tramp"
+          },
+          {
+           "n": 5,
+           "title": "Vi bygger vores egne instrumenter"
+          }
+         ]
+        },
+        {
+         "unit": "foraarstegn-boernehave",
+         "unitTitle": "De første forårstegn",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Én passer ikke ind"
+          },
+          {
+           "n": 3,
+           "title": "Vores træ får knopper"
+          },
+          {
+           "n": 4,
+           "title": "Fuglene kommer hjem igen"
+          }
+         ]
+        },
+        {
+         "unit": "paaske-og-gaekkebreve-boernehave",
+         "unitTitle": "Påske og gækkebreve",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Æg med mønster"
+          },
+          {
+           "n": 4,
+           "title": "Hvilken unge hører til hvem?"
+          }
+         ]
+        },
+        {
+         "unit": "eventyr-boernehave",
+         "unitTitle": "Eventyr",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Frugt til kæmpen: hvilken er højest?"
+          }
+         ]
+        },
+        {
+         "unit": "affald-og-genbrug-boernehave",
+         "unitTitle": "Affald og genbrug",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hvad fandt vi flest af?"
+          },
+          {
+           "n": 3,
+           "title": "Hvilken spand skal det i?"
+          },
+          {
+           "n": 4,
+           "title": "Vi reparerer det"
+          },
+          {
+           "n": 5,
+           "title": "Det gør vi for naturen"
+          }
+         ]
+        },
+        {
+         "unit": "paa-gaarden-boernehave",
+         "unitTitle": "På gården",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Bor det på gården eller i naturen?"
+          },
+          {
+           "n": 4,
+           "title": "Jeg har en næse, og grisen har en tryne"
+          }
+         ]
+        },
+        {
+         "unit": "froe-og-have-boernehave",
+         "unitTitle": "Frø og have",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Spiren vokser hver dag"
+          },
+          {
+           "n": 3,
+           "title": "Karsen spirer på vådt vat"
+          },
+          {
+           "n": 4,
+           "title": "Vi sår, vander og venter"
+          }
+         ]
+        },
+        {
+         "unit": "smaa-forskere-boernehave",
+         "unitTitle": "Små forskere",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hæld fra det høje glas til det brede"
+          },
+          {
+           "n": 3,
+           "title": "Hvad kan magneten få fat i?"
+          },
+          {
+           "n": 4,
+           "title": "Er der noget i den tomme pose?"
+          },
+          {
+           "n": 5,
+           "title": "Det fandt vi ud af"
+          },
+          {
+           "n": 6,
+           "title": "Kan kuglen ramme koppen?"
+          }
+         ]
+        },
+        {
+         "unit": "smaakryb-boernehave",
+         "unitTitle": "Småkryb i græsset",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Et mønster af sten og blade"
+          },
+          {
+           "n": 3,
+           "title": "Fra æg til sommerfugl"
+          },
+          {
+           "n": 4,
+           "title": "Hvem bor under stenen?"
+          },
+          {
+           "n": 5,
+           "title": "Et hus til de små dyr"
+          }
+         ]
+        },
+        {
+         "unit": "trafik-og-ture-boernehave",
+         "unitTitle": "På tur i trafikken",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Set fra oven og set fra siden"
+          },
+          {
+           "n": 5,
+           "title": "På land, på vand og i luften"
+          }
+         ]
+        },
+        {
+         "unit": "boernenes-egen-uge-boernehave",
+         "unitTitle": "Børnenes egen uge",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Et skattekort til en ven"
+          }
+         ]
+        },
+        {
+         "unit": "flag-og-foedselsdag-boernehave",
+         "unitTitle": "Flag og fødselsdag",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vi dækker fødselsdagsbord"
+          },
+          {
+           "n": 4,
+           "title": "Hvornår har du fødselsdag?"
+          }
+         ]
+        },
+        {
+         "unit": "leg-med-vand-boernehave",
+         "unitTitle": "Leg med vand",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hvad kan rumme mest?"
+          },
+          {
+           "n": 3,
+           "title": "Vores både flyder"
+          },
+          {
+           "n": 4,
+           "title": "Bliver bamsen våd?"
+          }
+         ]
+        },
+        {
+         "unit": "strand-og-sankthans-boernehave",
+         "unitTitle": "Stranden og Sankt Hans",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Den, der har en anden størrelse"
+          },
+          {
+           "n": 3,
+           "title": "Min sten er glat og grå"
+          },
+          {
+           "n": 4,
+           "title": "Hvad er fra naturen?"
+          }
+         ]
+        },
+        {
+         "unit": "sommer-i-boernehaven",
+         "unitTitle": "Sommer i børnehaven",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Blomsterkransen: gul, hvid, gul, hvid"
+          },
+          {
+           "n": 3,
+           "title": "Sol eller skygge: hvor er det varmest?"
+          },
+          {
+           "n": 4,
+           "title": "Red isterningen fra solen"
+          }
+         ]
+        },
+        {
+         "unit": "tal-i-leg-boernehave",
+         "unitTitle": "Tal i leg: hvor mange er vi?",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hvor mange er vi i dag?"
+          },
+          {
+           "n": 3,
+           "title": "Hop, klap og tæl"
+          },
+          {
+           "n": 4,
+           "title": "En til hver: er der nok?"
+          }
+         ]
+        },
+        {
+         "unit": "former-og-byggeri-boernehave",
+         "unitTitle": "Former og byggeri",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "På, under og ved siden af"
+          },
+          {
+           "n": 2,
+           "title": "Rundt eller firkantet?"
+          },
+          {
+           "n": 3,
+           "title": "Byg efter billedet"
+          },
+          {
+           "n": 4,
+           "title": "Tryk med klodser: hvilken form kommer der?"
+          },
+          {
+           "n": 5,
+           "title": "Et tårn og en bro"
+          }
+         ]
+        },
+        {
+         "unit": "moenstre-i-natur-og-hjem-boernehave",
+         "unitTitle": "Mønstre: igen og igen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Kogle, blad, kogle, blad"
+          },
+          {
+           "n": 3,
+           "title": "Lanterner på række"
+          },
+          {
+           "n": 4,
+           "title": "Striber og prikker: mønstre omkring os"
+          },
+          {
+           "n": 5,
+           "title": "Fra naturen eller lavet af mennesker?"
+          }
+         ]
+        },
+        {
+         "unit": "stor-lille-tung-let-boernehave",
+         "unitTitle": "Stor og lille, tung og let",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Stor og lille, varm og kold"
+          },
+          {
+           "n": 2,
+           "title": "Hvad er tungest?"
+          },
+          {
+           "n": 3,
+           "title": "Vippen og vægten: hvad vejer mest?"
+          },
+          {
+           "n": 4,
+           "title": "Hvor er der plads til mest vand?"
+          },
+          {
+           "n": 5,
+           "title": "Den største og den mindste"
+          },
+          {
+           "n": 6,
+           "title": "Flyder det, eller synker det?"
+          }
+         ]
+        },
+        {
+         "unit": "butiksleg-og-spil-boernehave",
+         "unitTitle": "Butiksleg og spil",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vi dækker op til fest: er der nok?"
+          },
+          {
+           "n": 3,
+           "title": "Hvem har flest? Læg dem to og to"
+          },
+          {
+           "n": 4,
+           "title": "Slå og flyt: et spil med store felter"
+          },
+          {
+           "n": 5,
+           "title": "Opskriften i billeder"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Kultur, æstetik og fællesskab",
+       "key": "part-dpl-6",
+       "state": "taught",
+       "counts": {
+        "objectives": 14,
+        "taught": 9
+       },
+       "units": [
+        {
+         "unit": "hjemme-hos-os-boernehave",
+         "unitTitle": "Hjemme hos os",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Familier er forskellige"
+          },
+          {
+           "n": 4,
+           "title": "Sådan gør vi hjemme hos os"
+          }
+         ]
+        },
+        {
+         "unit": "boern-har-rettigheder-boernehave",
+         "unitTitle": "Børn har rettigheder",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vi stemmer om dagens sang"
+          },
+          {
+           "n": 3,
+           "title": "Det har alle børn ret til"
+          },
+          {
+           "n": 4,
+           "title": "Børnemødet: hvem har ikke sagt noget endnu?"
+          },
+          {
+           "n": 5,
+           "title": "Boblen rundt om mig"
+          }
+         ]
+        },
+        {
+         "unit": "lucia-i-boernehaven",
+         "unitTitle": "Lucia",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Sangen i billeder"
+          },
+          {
+           "n": 5,
+           "title": "Alle kan være Lucia"
+          }
+         ]
+        },
+        {
+         "unit": "jul-og-familiernes-fester-boernehave",
+         "unitTitle": "Jul og familiernes fester",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Fester i vores familier"
+          }
+         ]
+        },
+        {
+         "unit": "mange-sprog-boernehave",
+         "unitTitle": "Mange sprog",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Én ting, mange ord"
+          },
+          {
+           "n": 4,
+           "title": "Vores sange"
+          },
+          {
+           "n": 5,
+           "title": "Mad, jeg har smagt"
+          }
+         ]
+        },
+        {
+         "unit": "musik-og-lyd-boernehave",
+         "unitTitle": "Musik og lyd",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Klap til remsen"
+          },
+          {
+           "n": 5,
+           "title": "Vi bygger vores egne instrumenter"
+          }
+         ]
+        },
+        {
+         "unit": "paaske-og-gaekkebreve-boernehave",
+         "unitTitle": "Påske og gækkebreve",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Gækkebrevet: gæt, hvem jeg er"
+          }
+         ]
+        },
+        {
+         "unit": "eventyr-boernehave",
+         "unitTitle": "Eventyr",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvem er med i eventyret?"
+          },
+          {
+           "n": 2,
+           "title": "»Hvem er det, der tramper på min bro?«"
+          },
+          {
+           "n": 3,
+           "title": "Vi spiller dukketeater"
+          },
+          {
+           "n": 5,
+           "title": "Et stort spørgsmål med mange svar"
+          }
+         ]
+        },
+        {
+         "unit": "boernenes-egen-uge-boernehave",
+         "unitTitle": "Børnenes egen uge",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Må jeg tage et billede af dig?"
+          }
+         ]
+        },
+        {
+         "unit": "flag-og-foedselsdag-boernehave",
+         "unitTitle": "Flag og fødselsdag",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Er der kage til alle?"
+          }
+         ]
+        },
+        {
+         "unit": "moenstre-i-natur-og-hjem-boernehave",
+         "unitTitle": "Mønstre: igen og igen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rytmen i remsen: klap med"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

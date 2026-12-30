@@ -45,6 +45,27 @@
    "title": "Fælles Mål i matematik for 1.–3. klasse med vores lektioner og ark",
    "metaTitle": "Fælles Mål i matematik, 1.–3. klasse: mål og lektioner",
    "metaDescription": "Fælles Mål i matematik efter 3. klasse: matematiske kompetencer, tal og algebra, geometri og måling, statistik. Se lektioner og arbejdsark til hvert mål."
+  },
+  {
+   "id": "laereplan2018",
+   "status": "live",
+   "registry": "da",
+   "framework": "laereplan2018",
+   "frameworks": [
+    "laereplan2018-arts",
+    "laereplan2018-pe"
+   ],
+   "themes": true,
+   "partsTitle": "Læreplanstemaer",
+   "subject": "laereplan2018",
+   "grades": [
+    "P"
+   ],
+   "gradeLabel": "børnehaven, 3–5 år",
+   "slug": "den-styrkede-paedagogiske-laereplan-temaer",
+   "title": "Den styrkede pædagogiske læreplan og vores temaer for 3–5-årige",
+   "metaTitle": "Den pædagogiske læreplan: seks temaer og aktiviteter",
+   "metaDescription": "Den styrkede pædagogiske læreplan tema for tema: hvilke af vores temaer og aktiviteter for 3–5-årige der passer til de seks læreplanstemaer og målene i dem."
   }
  ]
 }

@@ -67,7 +67,7 @@
     "ude": "Vi går en runde på legepladsen og finder lågen, vandhanen og gyngerne. Hvor langt må man gå?",
     "leg": "Køkkenhjørnet står klar med kendte ting, så et nyt barn kan lege med uden at sige noget.",
     "haender": "Alle laver et håndtryk på det samme store papir. Det bliver stuens træ.",
-    "bog": "Den lille bog »På legepladsen« og bagefter en tur ud for at finde de samme ting.",
+    "bog": "»På legepladsen« (niveau A) og bagefter en tur ud for at finde de samme ting.",
     "kig": "Hvem søger en voksen, hvem ser til, og hvem leger allerede? Skriv ned, hvad der trøstede barnet.",
     "pas": "Lågen åbnes kun af en voksen. De voksne tæller børnene, hver gang vi skifter sted."
    },
@@ -199,7 +199,10 @@
      ],
      "lines": [
       "DPL.1.1"
-     ]
+     ],
+     "titles": {
+      "labyrintopgaver-let-k406-4": "Hjælp pigen hen til gyngen"
+     }
     }
    ]
   },
@@ -220,7 +223,7 @@
     "ude": "Læg jer på fliserne, og tegn rundt om hinanden med kridt. Giv figurerne øjne af sten.",
     "leg": "Fotografen: en stol, et kamera af pap, og man spørger altid først, om man må tage billedet.",
     "haender": "Selvportræt på tre måder i løbet af ugen: tegnet, formet i ler og som skygge på væggen.",
-    "bog": "»Mit værelse«: hvad ville du selv vise frem dér, hvor du sover?",
+    "bog": "»Mit værelse« (niveau A): Hvad ville du selv vise frem dér, hvor du sover?",
     "kig": "Hvad fortæller barnet om af sig selv? Skriv barnets egne ord ned, og hæng dem op ved tegningen.",
     "pas": "Vi sammenligner ikke børns krop, hud, hår eller måde at tale på, som om noget var bedre."
    },
@@ -306,7 +309,7 @@
     {
      "strand": "motor",
      "point": "K:human-body",
-     "id": "tema-mig",
+     "id": "tema-mig-ansigt",
      "title": "Mit ansigt i spejlet",
      "goal": "Vi sidder ved spejlet sammen med barnet og lader det tegne det, det selv ser.",
      "activity": "Lav et ansigt, og lad din ven lave det samme.",
@@ -339,7 +342,7 @@
     "ude": "Vi bygger én by i sandkassen, og vejene går hen til alles huse.",
     "leg": "Legekassen: Gruppen vælger dagens leg med billedkort.",
     "haender": "Et langt stykke papir, fire børn og fire pensler: Billedet er fælles, og ingen ejer et hjørne.",
-    "bog": "»En legeaftale«: Hvorfor vil Amina gerne blive?",
+    "bog": "»En legeaftale« (niveau D): Hvorfor vil Amina gerne blive? Bagefter »Min bedste ven« (niveau D).",
     "kig": "Hvem står tit ved kanten af legen? Er barnet i gang med at se på, eller mangler det en vej ind? Gå selv med ind i legen.",
     "pas": "En voksen er tæt på den frie leg og griber ind, hvis nogen bliver holdt udenfor."
    },
@@ -418,10 +421,22 @@
      "title": "Kig først, vær med bagefter",
      "goal": "Vi siger højt, at det er godt at se på først, og bliver hos barnet, til det selv vil videre.",
      "activity": "Se på legen, stil dig ved siden af, spørg: Hvad vil du i dag?",
-     "needs": "da-theme-1",
      "lines": [
       "DPL.1.9",
       "DPL.2.5"
+     ],
+     "types": [
+      "K-176"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
      ]
     },
     {
@@ -484,7 +499,7 @@
     "ude": "Vi går efter høst i nabolaget: æbler, brombær, korn. Vi plukker kun dér, hvor vi har fået lov.",
     "leg": "Torvebod: vej, pak og sælg grøntsager for legepenge.",
     "haender": "Skær et æble over på tværs. Dyp det i maling, og find stjernen i midten.",
-    "bog": "»Frugt i skålen«: Hvor blev frugten af? Bogen siger det ikke.",
+    "bog": "»Frugt i skålen« (niveau A): Hvor blev frugten af? Til højtlæsning: »Vi laver æblemost« (niveau E).",
     "kig": "Hvilke ord bruger barnet om smag, duft og form? Ingen er tvunget til at smage.",
     "pas": "Se på allergilisten før smagning. En voksen skærer. Rå gulerod og hårdt æble gives i tynde skiver eller revet til de mindste, og vi sidder ned og spiser."
    },
@@ -560,7 +575,7 @@
      "point": "P:kitchen-lab",
      "id": "tema-host",
      "title": "Vi koger æblemos",
-     "goal": "Vi står ved komfuret og lader børnene vaske, røre og fortælle, hvad der sker med æblerne.",
+     "goal": "Vi står selv ved komfuret og lader børnene vaske æbler, mase mosen og fortælle, hvad der er sket med æblerne.",
      "activity": "Mærk på et råt æble og på den afkølede mos. Hvad er der sket?",
      "types": [
       "K-796"
@@ -634,7 +649,7 @@
     "ude": "Mindst én rigtig tur i skoven. Gruppen får sit eget træ, som vi hilser på hele året.",
     "leg": "Hulen: grene, der ligger på jorden, bliver til vægge, og alle er med til at bære.",
     "haender": "Kastanjedyr. En voksen laver hullerne, og barnet sætter pindene i.",
-    "bog": "En billedbog om en skovtur. Når de kommer: »Bladene falder«, »Egernet gemmer nødder« og »Kastanjer i lommen«.",
+    "bog": "»Kastanjer i lommen« (niveau D). Til højtlæsning: »Bladene falder« og »Egernet gemmer nødder« (niveau E).",
     "kig": "Hvor stopper barnet selv op? Følg barnets fund og ikke jeres egen plan.",
     "pas": "Bær og svampe: Vis dem til en voksen, og smag ikke på dem. Se efter flåter efter turen. En voksen har telefon, plaster og navneliste med."
    },
@@ -706,13 +721,13 @@
     },
     {
      "strand": "science",
-     "point": "P:forest-bingo",
+     "point": "K:our-tree-through-the-year",
      "id": "tema-skov",
-     "title": "Skovbingo",
-     "goal": "Vi går i børnenes tempo og er glade for det, de finder, også når det ikke er på arket.",
-     "activity": "Find noget blødt, noget gult og noget, der knækker.",
+     "title": "Vores træ året rundt",
+     "goal": "Vi besøger gruppens eget træ, mærker på barken og lægger mærke til, hvad der har forandret sig siden sidst.",
+     "activity": "Giv træet et kram. Hvor mange arme skal der til?",
      "types": [
-      "K-998"
+      "K-962"
      ],
      "copies": [
       [
@@ -725,7 +740,7 @@
       ]
      ],
      "lines": [
-      "DPL.5.M1",
+      "DPL.5.3",
       "DPL.5.2",
       "DPL.5.7"
      ]
@@ -745,7 +760,10 @@
      ],
      "lines": [
       "DPL.1.1"
-     ]
+     ],
+     "titles": {
+      "labyrintopgaver-let-k405-4": "Hjælp egernet hen til koglen"
+     }
     }
    ]
   },
@@ -766,7 +784,7 @@
     "ude": "Vi river blade sammen i et hjørne og lader bunken ligge. Måske flytter nogen ind.",
     "leg": "Dyrehospital og dyrehuler under borde med tæpper over.",
     "haender": "Et pindsvin af ler med pigge af små pinde.",
-    "bog": "»Pindsvinet i haven« og bagefter ud for at se på vores egen bladbunke.",
+    "bog": "»Pindsvinet i haven« (niveau D) og bagefter ud for at se på vores egen bladbunke. Til højtlæsning: »Ræven i skoven« (lydret, trin 15).",
     "kig": "Hvordan flytter barnet sig, når det er et dyr? Hvilke dyr vil det helst være?",
     "pas": "Vi rører ikke ved vilde dyr. Et dyr, der er kommet til skade, viser vi til en voksen."
    },
@@ -888,7 +906,7 @@
     "ude": "Ud i regntøj. Hvilken pyt er dybest? Mål med en pind.",
     "leg": "Vejrudsigten: en ramme af pap er fjernsynet, og børnene fortæller om vejret.",
     "haender": "Tegn med vandfarve på vådt papir, og se farverne løbe sammen.",
-    "bog": "»Det blæser«: Hvem kan lide blæst i bogen? Når den kommer: »En drage i luften«.",
+    "bog": "»Det blæser« (niveau C): Hvem kan lide blæst i bogen? Bagefter »En drage i luften« (niveau D).",
     "kig": "Hvad gør barnet igen og igen i vandpytten? Giv tid til netop det.",
     "pas": "Vi går ind, når det tordner. En drage flyver på en åben plads langt fra ledninger. Lange snore pakkes væk."
    },
@@ -909,8 +927,8 @@
       "miniboeger-k631-detblaeser"
      ],
      "titles": {
-      "miniboeger-k629-detblaeser": "Minibog: Det blæser!",
-      "miniboeger-k631-detblaeser": "Læs og snak: Det blæser!"
+      "miniboeger-k629-detblaeser": "Minibog: Det blæser",
+      "miniboeger-k631-detblaeser": "Læs og snak: Det blæser"
      },
      "lines": [
       "DPL.3.6"
@@ -996,7 +1014,10 @@
      "lines": [
       "DPL.3.6",
       "DPL.4.M1"
-     ]
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k424-6": "En blæsende dag"
+     }
     }
    ]
   },
@@ -1017,7 +1038,7 @@
     "ude": "Vi graver kartofler op, eller vi går til grønthandleren og køber dem, vi skal bruge.",
     "leg": "Restaurant med menukort af billeder, tjener og kok. Alle prøver alle roller.",
     "haender": "Tryk med halve kartofler på en papirdug, som vi bruger til suppen.",
-    "bog": "»Vi koger suppe« og »Min madpakke«. Når den kommer: »Vi bager pizza«.",
+    "bog": "»Min madpakke« (niveau A), »Vi koger suppe« (niveau B) og »Vi bager pizza« (niveau D).",
     "kig": "Hvem tør smage, dufte eller bare røre? Alt tæller, og ingen skal.",
     "pas": "En voksen ved kniv, komfur og varm suppe. Se på allergilisten. Vask hænder, før vi laver mad."
    },
@@ -1057,7 +1078,7 @@
      ],
      "copies": [
       [
-       7
+       8
       ]
      ],
      "lines": [
@@ -1071,11 +1092,23 @@
      "title": "Køkkenvægten: hvad er tungest?",
      "goal": "Vi stiller en rigtig digital køkkenvægt frem og lader børnene løfte og gætte, før de vejer.",
      "activity": "Løft en kartoffel og et løg. Læg dem så på vægten. Hvad viser den?",
-     "needs": "da-theme-2",
      "lines": [
       "DPL.5.10",
       "DPL.5.11",
       "DPL.5.9"
+     ],
+     "types": [
+      "G1-156"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
      ]
     },
     {
@@ -1153,7 +1186,7 @@
     "ude": "Vi går en tur og hilser på skraldemanden, buschaufføren og hende, der fejer.",
     "leg": "Brandstation: slanger af reb, en telefon og en liste over udrykninger. Alle skiftes til at være den, der får hjælp.",
     "haender": "Byg en stor brandbil af kasser, som mange kan sidde i.",
-    "bog": "»Biler på vejen«. Når den kommer: »Brandbilen«.",
+    "bog": "»Biler på vejen« (niveau A). Til højtlæsning: »Brandbilen« og »Postbuddet kommer« (niveau D).",
     "kig": "Hvem vil helst redde, og hvem vil gerne reddes? Hjælp børnene med at bytte.",
     "pas": "Vi øver opkaldet på en legetelefon uden strøm. Tændstikker og lightere hører til hos de voksne."
    },
@@ -1276,7 +1309,10 @@
      ],
      "lines": [
       "DPL.1.1"
-     ]
+     ],
+     "titles": {
+      "labyrintopgaver-let-k405-8": "Hjælp brandmanden hen til brandbilen"
+     }
     }
    ]
   },
@@ -1297,7 +1333,7 @@
     "ude": "En tur i skumringen med lommelygter og reflekser. Hvem lyser, når vi lyser på dem?",
     "leg": "En hule under bordet, hvor man selv tænder og slukker sin lygte.",
     "haender": "Lav et vinduesbillede af silkepapir, og hæng det dér, hvor solen kommer ind.",
-    "bog": "»Min cykel« om hjelm og refleks. Når den kommer: »Kan du se mig?«.",
+    "bog": "»Min cykel« (niveau A) om hjelm og refleks og »Kan du se mig?« (niveau D).",
     "kig": "Er mørket sjovt eller for meget for barnet? Barnet bestemmer selv, om lyset skal være tændt.",
     "pas": "Ingen lyser andre i øjnene. Refleksen skal hænge, så den kan ses, og ikke gemmes under jakken."
    },
@@ -1404,7 +1440,10 @@
      ],
      "lines": [
       "DPL.1.1"
-     ]
+     ],
+     "titles": {
+      "labyrintopgaver-let-k405-7": "Hjælp uglen hen til egetræet"
+     }
     }
    ]
   },
@@ -1425,7 +1464,7 @@
     "ude": "Vi går forbi de huse, nogle af børnene bor i, og ser på døre, trapper og altaner.",
     "leg": "Familieleg med mange slags dukker. Børnene bestemmer, hvem der bor sammen.",
     "haender": "Byg jeres hjem af kasser og stof. Alle hjemmene står på samme gade.",
-    "bog": "»Min familie« og »Vi besøger farmor«: Hvem tæller med i din familie?",
+    "bog": "»Min familie« (niveau B) og »Vi besøger farmor« (niveau C): Hvem tæller med i din familie?",
     "kig": "Hvem taler barnet om? Spørg åbent, og sig aldrig »din mor og far« til hele gruppen.",
     "pas": "Et barn må gerne lade være med at fortælle. Børn med to hjem eller plejefamilie tegner dem, de selv vælger."
    },
@@ -1527,7 +1566,10 @@
      ],
      "lines": [
       "DPL.3.6"
-     ]
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k430-3": "Figurhuset"
+     }
     }
    ]
   },
@@ -1681,29 +1723,33 @@
     "ude": "Find grene og kogler til kransen. Læg lidt udenfor til fuglene.",
     "leg": "Nisseværksted med gavepapir, tape og kasser, der kan pakkes ind og ud igen.",
     "haender": "Musetrapper og kræmmerhuse af papir. De behøver ikke være lige.",
-    "bog": "En nissehistorie, fortalt med en hånddukke. Når den kommer: »Pebernødder«.",
+    "bog": "»Pebernødder« (niveau E) til højtlæsning ved bagebordet og »Grød til nissen« (lydret, trin 12): Hvem tømte skålen?",
     "kig": "Hvem bliver træt af alt det, der skal ske? Behold den almindelige dag, og lav kun lidt ekstra.",
     "pas": "Vi bruger lys med batteri på stuen. Pebernødder er hårde: Bag dem små og sprøde, og sid ned, mens I spiser. Ingen nødder."
    },
    "points": [
     {
      "strand": "literacy",
-     "point": "K:listen-and-follow-directions",
+     "point": "K:read-picture-book",
      "id": "tema-nisser",
-     "title": "Lyt, og farv nissen",
-     "goal": "Vi siger én ting ad gangen og gentager den gerne.",
-     "activity": "»Nissen siger«: Hop, sæt dig, tag dig til næsen.",
+     "title": "Pebernødder: vi læser og dufter",
+     "goal": "Vi læser bogen ved bagebordet, lader barnet dufte til krydderierne og taler om at vente.",
+     "activity": "Luk øjnene, og duft: Hvad er det?",
      "types": [
-      "K-933"
-     ],
-     "copies": [
-      [
-       8
-      ]
+      "K-629",
+      "K-631"
      ],
      "lines": [
-      "DPL.3.4"
-     ]
+      "DPL.3.6"
+     ],
+     "pages": [
+      "miniboeger-k629-pebernodder",
+      "miniboeger-k631-pebernodder"
+     ],
+     "titles": {
+      "miniboeger-k629-pebernodder": "Minibog: Pebernødder",
+      "miniboeger-k631-pebernodder": "Læs og snak: Pebernødder"
+     }
     },
     {
      "strand": "math",
@@ -1790,7 +1836,10 @@
      ],
      "lines": [
       "DPL.3.6"
-     ]
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k429-4": "Bjælkehytten"
+     }
     }
    ]
   },
@@ -1811,7 +1860,7 @@
     "ude": "Gå en tur tidligt om morgenen eller sent på eftermiddagen, og tæl vinduer med lys.",
     "leg": "Luciaoptog med bamser. Den lille kommer altid med.",
     "haender": "Lav en krans af pap og grønt papir til en bamse eller til sig selv.",
-    "bog": "»Lucia«: Hvem kan I se i optoget?",
+    "bog": "»Lucia« (niveau C): Hvem kan I se i optoget?",
     "kig": "Hvem vil gå forrest, hvem vil gå bagest, og hvem vil bare se på? Alle tre er med.",
     "pas": "Kun lys med batteri i hænder og kranse. Ingen levende lys i nærheden af hår og kjortler."
    },
@@ -1832,8 +1881,8 @@
       "miniboeger-k631-lucia"
      ],
      "titles": {
-      "miniboeger-k629-lucia": "Minibog: Lucia med lys i håret",
-      "miniboeger-k631-lucia": "Læs og snak: Lucia med lys i håret"
+      "miniboeger-k629-lucia": "Minibog: Lucia",
+      "miniboeger-k631-lucia": "Læs og snak: Lucia"
      },
      "lines": [
       "DPL.3.6"
@@ -1967,7 +2016,7 @@
     "ude": "Pynt et træ ude med skiver af æble og et neg havre til fuglene.",
     "leg": "Pak ind og pak ud: En rigtig ting i papir er sjov mange gange.",
     "haender": "Flet et stort julehjerte af stofstrimler, to børn sammen.",
-    "bog": "»Juleaften«: Hvem er gaven til? Når den kommer: »Julehjertet« til højtlæsning.",
+    "bog": "»Juleaften« (niveau C): Hvem er gaven til? Til højtlæsning: »Julehjertet« (niveau G).",
     "kig": "Hvordan har børnene det med at vente? Giv de urolige noget at bruge kroppen til.",
     "pas": "Spørg familierne, før du fortæller om deres fest. Intet barn skal forklare en religion eller et land."
    },
@@ -2065,7 +2114,10 @@
      ],
      "lines": [
       "DPL.3.6"
-     ]
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k429-2": "Bagedag"
+     }
     }
    ]
   },
@@ -2086,7 +2138,7 @@
     "ude": "Er der rim, is på pytten eller sne? Er der ingen af delene, så sæt vand ud og vent til i morgen.",
     "leg": "Varm-op-café med tæpper og kakao i dukkekrogen.",
     "haender": "Frys små fund ind i vand, og mal på isen med pensel.",
-    "bog": "»Det sner«: Hvad gør du først, når det sner?",
+    "bog": "»Det sner« (niveau C): Hvad gør du først, når det sner? Til højtlæsning: »Snemanden smelter« (lydret, trin 17).",
     "kig": "Hvem fryser uden at sige det? Mærk på hænder og nakke.",
     "pas": "Vi går aldrig ud på isen på en sø. Kælkebakken må ikke ende ved vej eller vand. Hjelm på, når vi kælker."
    },
@@ -2107,8 +2159,8 @@
       "miniboeger-k631-detsner"
      ],
      "titles": {
-      "miniboeger-k629-detsner": "Minibog: Det sner!",
-      "miniboeger-k631-detsner": "Læs og snak: Det sner!"
+      "miniboeger-k629-detsner": "Minibog: Det sner",
+      "miniboeger-k631-detsner": "Læs og snak: Det sner"
      },
      "lines": [
       "DPL.3.6"
@@ -2193,7 +2245,10 @@
      ],
      "lines": [
       "DPL.1.1"
-     ]
+     ],
+     "titles": {
+      "labyrintopgaver-let-k405-6": "Hjælp pigen på kælken hen til hytten"
+     }
     }
    ]
   },
@@ -2214,7 +2269,7 @@
     "ude": "Gå ud i små hold, så der er god tid i garderoben.",
     "leg": "Klæd dukken på til vejret: dragt, hue, vanter og støvler.",
     "haender": "Knapper, lynlåse, velcro og snore på et bræt, som man kan sidde med for sig selv.",
-    "bog": "»Mit regntøj«: Hvem kan selv få støvlerne på?",
+    "bog": "»Mit regntøj« (niveau A): Hvem kan selv få støvlerne på?",
     "kig": "Hvad kan barnet i dag, som det ikke kunne før jul? Sig det til barnet og til dem derhjemme.",
     "pas": "Vi sammenligner barnet med det selv og aldrig med de andre. Hjælp, før det bliver til et nederlag."
    },
@@ -2247,7 +2302,7 @@
      "point": "K:i-can",
      "id": "tema-kanselv",
      "title": "Det kan jeg, og det øver jeg",
-     "goal": "Vi siger præcis, hvad vi ser barnet kunne, og hænger tegningen op. Vi gør det igen i foråret.",
+     "goal": "Vi siger præcis, hvad vi har set barnet gøre, og gemmer tegningen i barnets mappe.",
      "activity": "Vis os noget, du kan. Vis os noget, du øver dig på.",
      "types": [
       "K-705"
@@ -2369,7 +2424,7 @@
     "ude": "Vi fylder solsikkefrø på og lægger æbler på jorden til solsortene. Bagefter står vi stille og kigger.",
     "leg": "Fuglerede af tæpper og puder. Hvem er æg, og hvem er mor eller far?",
     "haender": "Smør fedt og frø på en kogle, og hæng den op i en snor.",
-    "bog": "»Fugle i haven«. Når den kommer: »Fugle om vinteren«.",
+    "bog": "»Fugle i haven« (niveau A). Til højtlæsning: »Fugle om vinteren« (niveau E).",
     "kig": "Hvor længe kan barnet stå stille, når det selv har lyst? Fortæl det, hvad du så.",
     "pas": "Vask hænder efter fodring. Tag nettet af mejsekuglerne. Hele solsikkefrø er ikke mad til de mindste."
    },
@@ -2477,7 +2532,10 @@
      "lines": [
       "DPL.6.6",
       "DPL.6.2"
-     ]
+     ],
+     "titles": {
+      "tegn-trin-for-trin-let-k403-3": "Tegn tegningen af en and færdig"
+     }
     }
    ]
   },
@@ -2498,7 +2556,7 @@
     "ude": "Find månen. Nogle dage kan man se den midt på dagen.",
     "leg": "Rumraket af kasser med plads til flere. Tæl ned fra fem sammen.",
     "haender": "Prik huller i sort papir, og hold det op foran en lampe.",
-    "bog": "»Sov godt!« med dæmpet lys. Når den kommer: »Nattens dyr«.",
+    "bog": "»Sov godt!« (niveau B) med dæmpet lys. Til højtlæsning: »Nattens dyr« (niveau E).",
     "kig": "Hvilke spørgsmål stiller barnet om solen og mørket? Skriv dem op, og undersøg ét af dem.",
     "pas": "Vi ser aldrig direkte på solen."
    },
@@ -2556,7 +2614,7 @@
      ],
      "copies": [
       [
-       7
+       10
       ]
      ],
      "lines": [
@@ -2597,7 +2655,10 @@
      ],
      "lines": [
       "DPL.3.6"
-     ]
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k419-3": "Mit første billede at tegne efter"
+     }
     }
    ]
   },
@@ -2618,7 +2679,7 @@
     "ude": "Råb højt mod en åben mark eller en mur. Hvordan føles det bagefter?",
     "leg": "Dukkerne skændes og finder ud af det igen. Børnene giver råd.",
     "haender": "Mal til stille musik og til vild musik. Hvordan bliver billederne?",
-    "bog": "»Hvad siger hunden?«: Se på hale, ører og mund.",
+    "bog": "»Hvad siger hunden?« (niveau B): Se på hale, ører og mund.",
     "kig": "Hvad hjælper netop dette barn: et kram, et løb, ro eller en bamse? Skriv det op, så alle voksne ved det.",
     "pas": "Alle følelser er tilladt, men vi slår ikke. En, der er vred, får hjælp og ikke skældud."
    },
@@ -2729,9 +2790,9 @@
      "strand": "motor",
      "point": "K:act-out-verbs",
      "id": "tema-foelelser",
-     "title": "Gæt, hvordan jeg har det",
-     "goal": "Vi leger med og laver følelsen med hele kroppen, så barnet kan aflæse os.",
-     "activity": "Gå som en, der er glad. Gå som en, der er træt.",
+     "title": "Vis det med kroppen",
+     "goal": "Vi leger med på gulvet og viser, at følelser også kan ses på arme, skridt og ryg.",
+     "activity": "Pil som en mus, galopér som en hest. Hvordan føles det?",
      "types": [
       "K-935"
      ],
@@ -2847,7 +2908,7 @@
      "point": "K:pretend-bakery",
      "id": "tema-fastelavn",
      "title": "Bageren sælger fastelavnsboller",
-     "goal": "Vi bytter roller mange gange og er selv både bager, kunde og ham, der fejer gulvet.",
+     "goal": "Vi bytter roller mange gange og er selv både bager, kunde og den, der fejer gulvet.",
      "activity": "Bag boller af modellervoks. Hvem er bager nu?",
      "types": [
       "K-888"
@@ -2915,7 +2976,7 @@
    "subject": "theme",
    "month": "February",
    "metaTitle": "Krop og sanser i børnehaven: tema for 3–5 år",
-   "metaDescription": "Tema om krop og sanser i børnehaven: {L} aktiviteter med barfodsbane, stille og larmende ting, de fem sanser og en rolig stund med hånden på maven.",
+   "metaDescription": "Tema om krop og sanser i børnehaven: {L} aktiviteter med barfodsbane, stille og larmende ting, de fem sanser og en rolig stund med bamsen på maven.",
    "weeks": 1,
    "why": "Vinteren giver mange timer inde. Kroppen har brug for både fart og ro.",
    "uge": {
@@ -2924,8 +2985,8 @@
     "ude": "Rul ned ad en bakke, balancer på en stamme, og hæng i armene.",
     "leg": "Massagebageren: Bag en pizza på en vens ryg. Man spørger først og stopper, når vennen siger stop.",
     "haender": "Lav en føleplade med skind, sandpapir, bobleplast og bark.",
-    "bog": "En billedbog om kroppen. Når den kommer: »Mit hjerte banker«.",
-    "kig": "Hvem søger fart og tryk, og hvem går væk fra larm? Lav plads til begge dele i dagen.",
+    "bog": "»Hvad banker?«: Mærk efter hjertet, før og efter I løber.",
+    "kig": "Hvilke bevægelser finder børnene selv på og gentager?",
     "pas": "Barfodsbanen gås igennem af en voksen først. Intet barn skal røre eller røres, hvis det ikke vil."
    },
    "points": [
@@ -3083,7 +3144,7 @@
      "id": "tema-sprog",
      "title": "Én ting, mange ord",
      "goal": "Vi spørger familierne om ordene og øver os selv i at sige dem ordentligt.",
-     "activity": "Hvad hedder en kat hjemme hos dig?",
+     "activity": "Banan, banana, banan. Kan du høre, hvad der ligner?",
      "types": [
       "K-906"
      ],
@@ -3162,7 +3223,7 @@
      "strand": "science",
      "point": "K:food-from-around-the-world",
      "id": "tema-sprog",
-     "title": "Hvad spiser I hjemme hos jer?",
+     "title": "Mad, jeg har smagt",
      "goal": "Vi spørger, hvad der smager godt, og bruger aldrig ord som mærkeligt eller ulækkert om mad.",
      "activity": "Leg, at du laver din yndlingsmad. Kan vi gætte den?",
      "types": [
@@ -3258,7 +3319,7 @@
      ],
      "copies": [
       [
-       7
+       9
       ]
      ],
      "lines": [
@@ -3364,7 +3425,7 @@
    "why": "Marts er mellem vinter og forår. Musik samler stuen, også når det regner hele dagen.",
    "uge": {
     "samling": "En voksen spiller en lyd bag et tæppe. Hvad var det?",
-    "remse": "»Mester Jakob« sunget højt, hviskende og med næsen holdt til.",
+    "remse": "»Mester Jakob« sunget højt, hviskende og med to fingre om næsen.",
     "ude": "Bank på træ, sten og metal med en pind. Hvor er den bedste lyd?",
     "leg": "Orkester med dirigent. Dirigenten skiftes ud efter hver sang.",
     "haender": "Rasleæg, æsker med elastikker og trommer af bøtter.",
@@ -3495,7 +3556,10 @@
      "lines": [
       "DPL.3.6",
       "DPL.4.M1"
-     ]
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k424-5": "Båndedans"
+     }
     }
    ]
   },
@@ -3512,11 +3576,11 @@
    "why": "I marts bliver dagene lange, og der sker noget nyt i haven hver uge.",
    "uge": {
     "samling": "Forårskurven: Alt, hvad børnene har fundet, lægges i den, og vi ser på det sammen.",
-    "remse": "Op af jorden titter en spids, / foråret kommer, bid for bid.",
+    "remse": "Op af jorden titter en spire, / en, to, tre, og snart er der fire.",
     "ude": "Hils på stuens eget træ. Er der knopper? Hvordan føles de?",
-    "leg": "Vi er frø under et tæppe. Hvem vågner først?",
+    "leg": "Vi er små frø i jorden under et tæppe. Hvem spirer først?",
     "haender": "Sæt en gren i vand på stuen, og se, hvad der sker med den.",
-    "bog": "»Skoven om foråret«, »I skoven« og »Fuglekassen«. Når den kommer: »Svalen kommer hjem« til højtlæsning.",
+    "bog": "»Skoven om foråret«, »I skoven« og »Fuglekassen«. »Svalen kommer hjem« og »Et frø« til højtlæsning.",
     "kig": "Hvad undrer barnet sig over? Skriv spørgsmålet op, og gå tilbage til det i næste uge.",
     "pas": "Mange forårsplanter er giftige. Vi ser, dufter og tegner, men smager ikke. Vi går ikke hen til en rede."
    },
@@ -3622,7 +3686,10 @@
      ],
      "lines": [
       "DPL.1.1"
-     ]
+     ],
+     "titles": {
+      "labyrintopgaver-let-k405-12": "Hjælp svanen hen til reden"
+     }
     }
    ]
   },
@@ -3643,7 +3710,7 @@
     "ude": "Find vintergækker og erantis. En voksen plukker den ene blomst, der skal med i brevet.",
     "leg": "Hønen og kyllingerne: Alle gemmer sig, og hønen kalder dem hjem én for én.",
     "haender": "Fold og klip. Selv det skæveste brev er flot, når det holdes op mod vinduet.",
-    "bog": "Når den kommer: »Gækkebrevet«. De kristne fortæller i påsken om Jesus, der døde og blev levende igen.",
+    "bog": "»Gækkebrevet«. De kristne fortæller i påsken om Jesus, der døde og blev levende igen.",
     "kig": "Hvem kender sit navn, når man siger det langsomt? Det er en leg og ikke en prøve.",
     "pas": "Vintergækker og erantis er giftige: Vask hænder bagefter. Sakse med rund spids, og en voksen ved bordet."
    },
@@ -3655,10 +3722,22 @@
      "title": "Gækkebrevet: gæt, hvem jeg er",
      "goal": "Vi klipper selv et brev, sætter prikkerne sammen med barnet og sørger for, at alle breve bliver svaret på.",
      "activity": "Fold papiret, klip et hul, og fold ud. Hvad skete der?",
-     "needs": "da-theme-3",
      "lines": [
       "DPL.6.11",
       "DPL.5.12"
+     ],
+     "types": [
+      "G1-159"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
      ]
     },
     {
@@ -3729,7 +3808,7 @@
      "id": "tema-paaske",
      "title": "Kyllingen og påskeægget",
      "goal": "Vi går rundt om et stort æg af reb på gulvet, før vi går rundt om det på papiret.",
-     "activity": "Tril et æg med næsen hen til en ven.",
+     "activity": "Tril et æg af træ eller pap med næsen hen til en ven.",
      "types": [
       "K-421"
      ],
@@ -3750,7 +3829,7 @@
    "subject": "theme",
    "month": "April",
    "metaTitle": "Eventyr i børnehaven: tema om H.C. Andersen, 3–5 år",
-   "metaDescription": "Eventyrtema i børnehaven: {L} aktiviteter med dukketeater, Klods-Hans og andre figurer, tre bukke i tre størrelser, kongens krone og store spørgsmål.",
+   "metaDescription": "Eventyrtema i børnehaven: {L} aktiviteter med dukketeater, den grimme ælling, trolden under broen, kongens krone og store spørgsmål med mange svar.",
    "weeks": 1,
    "why": "H.C. Andersen har fødselsdag den 2. april. Eventyr kan høres igen og igen.",
    "uge": {
@@ -3759,7 +3838,7 @@
     "ude": "Trolden under broen: Hvem tripper, og hvem tramper?",
     "leg": "Slot, skov og heks. Fæle roller er sjovest, når man selv vælger dem og kan stoppe.",
     "haender": "Lav pindedukker af det, der er i kludekassen.",
-    "bog": "Læs det samme eventyr tre dage i træk. Når de kommer: »Klods-Hans«, »Prinsessen på ærten« og »Den grimme ælling« til højtlæsning.",
+    "bog": "Læs det samme eventyr tre dage i træk: »Klods-Hans«, »Prinsessen på ærten« eller »Den grimme ælling«.",
     "kig": "Hvilken del vil barnet høre igen? Hvem leger videre på historien, når bogen er lukket?",
     "pas": "Fortæl gerne eventyret helt, men se på ansigterne. Den, der bliver bange, må sidde på et skød eller gå."
    },
@@ -3776,7 +3855,7 @@
      ],
      "copies": [
       [
-       7
+       10
       ]
      ],
      "lines": [
@@ -3830,7 +3909,7 @@
      "strand": "math",
      "point": "K:compare-size-extremes",
      "id": "tema-eventyr",
-     "title": "Hvilket æble er højest?",
+     "title": "Frugt til kæmpen: hvilken er højest?",
      "goal": "Vi stiller store og små ting ved siden af hinanden på samme bord, så børnene kan se efter selv.",
      "activity": "Lille buk, mellemste buk og store buk. Hvem går først over broen?",
      "types": [
@@ -3856,7 +3935,7 @@
      ],
      "copies": [
       [
-       7
+       9
       ]
      ],
      "lines": [
@@ -3880,7 +3959,10 @@
      ],
      "lines": [
       "DPL.3.6"
-     ]
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k423-3": "Kongens krone"
+     }
     }
    ]
   },
@@ -3901,7 +3983,7 @@
     "ude": "Affaldstur med handsker, tænger og en vogn.",
     "leg": "Genbrugsstation med vogne, skilte og en, der viser vej.",
     "haender": "Byg en robot eller en by af kasser, rør og låg.",
-    "bog": "En billedbog om en ting, der bliver til noget nyt. Når den kommer: »Skraldebilen« til højtlæsning.",
+    "bog": "»Skraldebilen« til højtlæsning, over to dage. »En fisk af skrald« til de ældste.",
     "kig": "Hvilke forklaringer har børnene på, hvor affaldet bliver af? Undersøg det, næste gang skraldebilen kommer.",
     "pas": "Handsker på og hænder vasket bagefter. Glasskår, sprøjter og skarpe ting rører børn ikke: Kald på en voksen."
    },
@@ -3930,7 +4012,7 @@
      "strand": "math",
      "point": "K:make-a-picture-graph",
      "id": "tema-affald",
-     "title": "Hvad fandt vi mest af?",
+     "title": "Hvad fandt vi flest af?",
      "goal": "Vi lægger tingene i rækker på gulvet sammen med børnene og ser på dem, før nogen tæller.",
      "activity": "Byg et tårn af hver slags. Hvilket er højest?",
      "types": [
@@ -4010,7 +4092,7 @@
      "point": "K:spot-the-difference",
      "id": "tema-affald",
      "title": "Skraldebilen i byen: hvad er væk?",
-     "goal": "Vi kigger efter ude, når skraldebilen kommer, og vinker til dem, der kører den.",
+     "goal": "Vi holder udkig efter skraldebilen og vinker til dem, der kører den.",
      "activity": "Kør skraldebil rundt på stuen, og hent papiret.",
      "types": [
       "K-399"
@@ -4042,7 +4124,7 @@
     "ude": "Besøg en gård, eller gå hen til en fold med heste eller får. Hvordan lugter der?",
     "leg": "Bondegård med stald, traktor og marked. Dyrene skal fodres to gange om dagen.",
     "haender": "Ælt en dej, og bag boller. Smør med smør, vi selv har rystet af fløde.",
-    "bog": "»På bondegården« og »Brød i ovnen«. Når den kommer: »Køer på græs«.",
+    "bog": "»På bondegården«, »Brød i ovnen« og »Køer på græs«.",
     "kig": "Hvordan går barnet hen til et stort dyr? Følg med i samme tempo.",
     "pas": "Vi går aldrig ind til dyr uden landmanden. Hænderne vaskes efter hvert besøg og før mad."
    },
@@ -4152,7 +4234,7 @@
    "subject": "theme",
    "month": "April",
    "metaTitle": "Farvel til de store børn i børnehaven: tema, 3–5 år",
-   "metaDescription": "Afskedstema i børnehaven: {L} aktiviteter om at sige farvel, tælle dage, takke hinanden og vise det, man har øvet sig på. Flyt ugen til jeres egen afskedsdag.",
+   "metaDescription": "Afskedstema i børnehaven: {L} aktiviteter om at sige tak, tælle dage, blive stor, være venner og vise det, man har øvet sig på. Læg ugen ved jeres afskedsdag.",
    "weeks": 1,
    "why": "I mange kommuner begynder de ældste i SFO i april eller maj. Læg ugen, når det passer hos jer.",
    "uge": {
@@ -4161,8 +4243,8 @@
     "ude": "Gå en tur hen til skolen sammen, og leg på legepladsen dér.",
     "leg": "De store bestemmer dagens leg. I morgen bestemmer de små.",
     "haender": "Lav en lille gave, som kan være i en lomme.",
-    "bog": "Kig i stuens egen billedmappe fra året. Når den kommer: »En dag i SFO«.",
-    "kig": "Hvem bliver ked af det eller urolig? Det gælder tit også dem, der bliver tilbage.",
+    "bog": "Kig i stuens egen billedmappe fra året. »En dag i SFO« til dem, der snart begynder.",
+    "kig": "Hvordan viser børnene, at nogen skal rejse, og at nogen bliver tilbage?",
     "pas": "Vi lover ikke, hvordan der er i skolen. Vi siger det, vi ved."
    },
    "points": [
@@ -4178,7 +4260,7 @@
      ],
      "copies": [
       [
-       7
+       6
       ]
      ],
      "lines": [
@@ -4209,41 +4291,40 @@
     },
     {
      "strand": "science",
-     "point": "K:goodbye-kindergarten",
+     "point": "K:human-life-cycle",
      "id": "tema-farvel",
-     "title": "Farvel, og på gensyn",
-     "goal": "Vi siger både det sjove og det triste højt og lader børnene vælge, hvordan de siger farvel.",
-     "activity": "Kram, vink eller high five?",
+     "title": "Fra helt lille til gammel",
+     "goal": "Vi undres sammen over, hvad der sker med os, når vi bliver større.",
+     "activity": "Kravl som en baby, og gå som en, der er gammel.",
      "types": [
-      "K-590"
+      "K-471"
      ],
      "copies": [
       [
-       7
+       6
       ]
      ],
      "lines": [
-      "DPL.2.1",
-      "DPL.3.M2"
+      "DPL.4.3"
      ]
     },
     {
      "strand": "science",
-     "point": "K:looking-forward-to-school",
+     "point": "K:me-and-a-friend",
      "id": "tema-farvel",
-     "title": "Hvad glæder du dig til?",
-     "goal": "Vi spørger også, hvad der er svært at vente på, og hvad barnet helst vil slippe for.",
-     "activity": "Vis med kroppen, hvor meget du glæder dig.",
+     "title": "Min ven og jeg: ens og forskellige",
+     "goal": "Vi ser på det, venner er fælles om, og det, der gør hver af dem til sig selv.",
+     "activity": "Find noget, vi alle sammen kan lide.",
      "types": [
-      "K-589"
+      "K-887"
      ],
      "copies": [
       [
-       7
+       8
       ]
      ],
      "lines": [
-      "DPL.3.M2",
+      "DPL.2.M2",
       "DPL.1.4"
      ]
     },
@@ -4299,17 +4380,17 @@
    "subject": "theme",
    "month": "April",
    "metaTitle": "Frø og have i børnehaven: forårstema, 3–5 år",
-   "metaDescription": "Havetema i børnehaven: {L} aktiviteter, hvor vi sår bønner, vander et bed, måler spirer med en strimmel, ser på en blomst og læser om bien.",
+   "metaDescription": "Havetema i børnehaven: {L} aktiviteter, hvor vi sår karse og bønner, vander et bed, måler spirer med en strimmel, ser på en blomst og læser om bien.",
    "weeks": 1,
-   "why": "Når jorden er lun, kan vi så ude. Bønner i glas på vindueskarmen viser, hvad der sker nede i jorden.",
+   "why": "Når jorden er lun, kan vi så ude. Karse på vat og bønner i glas viser, hvad der ellers sker nede i jorden.",
    "uge": {
     "samling": "En håndfuld frø på et hvidt fad. Hvad bliver de til? Vi gætter og skriver det på posen.",
     "remse": "Lille frø i mørke muld, / sol og regn gør haven fuld.",
     "ude": "Grav, riv, så og vand. Børnene bruger rigtige redskaber i børnestørrelse.",
     "leg": "Planteskole med potter, prisskilte og en vandkande uden vand.",
     "haender": "Lav potter af avispapir, så frøet kan plantes ud med potte og det hele.",
-    "bog": "»Bien og blomsten«. Når de kommer: »Fra frø til gulerod« og »Solsikken vokser«.",
-    "kig": "Hvem går hen til bedet af sig selv om morgenen? Lad barnet fortælle de andre, hvad der er sket.",
+    "bog": "»Bien og blomsten«, »Fra frø til gulerod« og »Solsikken vokser«.",
+    "kig": "Hvad fortæller børnene hinanden om det, der er sket i bedet?",
     "pas": "Frø til såning er ikke mad, og nogle bønner er giftige rå. Vask hænder efter jord. Skovl og rive ligger ned."
    },
    "points": [
@@ -4360,7 +4441,7 @@
      "strand": "science",
      "point": "K:seed-journal",
      "id": "tema-froe",
-     "title": "Min bønne i glasset",
+     "title": "Karsen spirer på vådt vat",
      "goal": "Vi kigger sammen med børnene hver dag og lader dem tegne det, de ser, også når intet er sket.",
      "activity": "Hvad tror du, der sker i nat?",
      "types": [
@@ -4413,7 +4494,10 @@
      ],
      "lines": [
       "DPL.3.6"
-     ]
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k425-4": "Urtepotten"
+     }
     }
    ]
   },
@@ -4435,8 +4519,8 @@
     "leg": "Laboratorium med kitler, bakker, dråbetællere og farvet vand.",
     "haender": "Byg en kuglebane af rør og tape på væggen.",
     "bog": "Slå op i en fagbog med billeder, når børnene spørger om noget. Vis, at I heller ikke vidste det.",
-    "kig": "Hvor mange gange prøver barnet, når det selv har fundet på forsøget?",
-    "pas": "Små stærke magneter er farlige at sluge: Brug kun store. En voksen er ved bordet hele tiden."
+    "kig": "Hvad gør barnet anderledes, når det prøver igen?",
+    "pas": "Små stærke magneter er livsfarlige at sluge, for de kan klemme tarmen sammen: Brug kun store, og kontakt læge med det samme, hvis det sker. En voksen er ved bordet hele tiden."
    },
    "points": [
     {
@@ -4524,8 +4608,8 @@
      "point": "K:we-found-out",
      "id": "tema-forskere",
      "title": "Det fandt vi ud af",
-     "goal": "Vi skriver barnets egen forklaring ned og spørger, hvordan det fandt på at prøve.",
-     "activity": "Vis de andre dit forsøg én gang til.",
+     "goal": "Børnene fotograferer deres forsøg, og vi skriver deres egen forklaring ned.",
+     "activity": "Tag et foto af dit forsøg, og vis det til de andre.",
      "types": [
       "K-890"
      ],
@@ -4580,8 +4664,8 @@
     "ude": "Vend en sten, kig, og læg den forsigtigt tilbage. Der bor nogen.",
     "leg": "Kryb og kravl: Alle kravler, ruller sig sammen eller spinder med et garnnøgle.",
     "haender": "Lav småkryb af ler, piberensere og små kogler. Hvor mange ben skal den have?",
-    "bog": "»Sommerfuglen«. Når de kommer: »Snegle om kap« og »Orme i et glas«.",
-    "kig": "Hvem går tæt på, og hvem ser på fra afstand? Begge dele er en måde at undersøge på.",
+    "bog": "»Sommerfuglen«, »Om kap med en snegl« og »Orme i et glas«.",
+    "kig": "Hvordan undersøger børnene dyrene: tæt på eller på afstand?",
     "pas": "Vi sætter dyrene ud igen samme dag, dér hvor vi fandt dem. Vi rører ikke bier og hvepse. Se efter flåter."
    },
    "points": [
@@ -4716,7 +4800,10 @@
      ],
      "lines": [
       "DPL.1.1"
-     ]
+     ],
+     "titles": {
+      "labyrintopgaver-let-k405-3": "Hjælp sneglen hen til jordbærret"
+     }
     }
    ]
   },
@@ -4733,11 +4820,11 @@
    "why": "I maj går turene længere væk, og mange får cyklen frem.",
    "uge": {
     "samling": "En voksen har glemt, hvad den røde mand betyder. Kan børnene hjælpe?",
-    "remse": "Stop ved kanten, se dig om, / vent, til hele flokken kom.",
+    "remse": "Stop ved kanten, se dig om, / hold i hånd, og sig så: Kom!",
     "ude": "Gå den samme rute hver dag i ugen. Børnene viser vej og siger stop ved kanten.",
     "leg": "Løbehjulsbane med fodgængerfelt, lyskurv af pap og en tankstation.",
     "haender": "Byg en by på et lagen med veje af tape.",
-    "bog": "»Min cykel« igen, nu hvor vejret er til det. Når den kommer: »Tur med bussen«.",
+    "bog": "»Min cykel« igen, nu hvor vejret er til det, og »Tur med bussen«.",
     "kig": "Hvad ser barnet på i trafikken? Det er sjældent det samme, som vi selv ser.",
     "pas": "Børn på 3–5 år går altid sammen med en voksen i trafikken, også når de kender reglerne. Vi holder i hånd eller i vognen."
    },
@@ -4848,7 +4935,10 @@
      ],
      "lines": [
       "DPL.1.1"
-     ]
+     ],
+     "titles": {
+      "labyrintopgaver-k405-14": "Hjælp drengen på cyklen hen til rutsjebanen"
+     }
     }
    ]
   },
@@ -4860,7 +4950,7 @@
    "subject": "theme",
    "month": "May",
    "metaTitle": "Børnenes egen uge i børnehaven: tema, 3–5 år",
-   "metaDescription": "En uge efter børnenes egne interesser: {L} aktiviteter, hvor hvert barn vælger til og fra, laver en plan, går i dybden, tager billeder med lov og viser det frem.",
+   "metaDescription": "Tema om børnenes egne interesser: {L} aktiviteter, hvor hvert barn vælger til og fra, laver en plan, går i dybden, tager billeder med lov og viser det frem.",
    "weeks": 1,
    "why": "Sidst på året ved børnene, hvad de er optaget af. I denne uge er det dem, der planlægger.",
    "uge": {
@@ -4868,7 +4958,7 @@
     "remse": "Vælg det til, og vælg det fra, / sig nej tak, og sig så ja.",
     "ude": "Tag en af interesserne med udenfor: dinosaurspor, biler, danse, regnorme.",
     "leg": "Tre legesteder står fremme hele ugen, så legen kan fortsætte dagen efter.",
-    "haender": "Et skilt til hvert projekt: »Vi er ikke færdige. Lad det stå«.",
+    "haender": "Et skilt til hvert projekt: »Vi er ikke færdige. Lad det stå.«",
     "bog": "»På biblioteket«, og så finder hvert barn en bog, der passer til dets emne, også hvis det kun er til billederne.",
     "kig": "Hvad sker der, når I giver mere tid og blander jer mindre? Hvilke børn finder hinanden?",
     "pas": "Alle emner er gode nok. Vi roser ikke det ene barns projekt som finere end det andets."
@@ -4921,7 +5011,7 @@
      "id": "tema-egenuge",
      "title": "Et skattekort til en ven",
      "goal": "Vi går ruten med barnet og lader det selv finde på, hvordan en sten eller en trappe skal se ud på kortet.",
-     "activity": "Gem en knap, og vis vej med ord og arme.",
+     "activity": "Gem en vante, og vis vej med ord og arme.",
      "types": [
       "K-183"
      ],
@@ -5035,9 +5125,9 @@
     "ude": "Gå på flagjagt. Hvor mange flag kan vi se fra lågen?",
     "leg": "Fødselsdag for bamserne: invitation, gave, kage og en sang.",
     "haender": "Lav en guirlande af flag og selvfundne mønstre.",
-    "bog": "»Min fødselsdag«: Hvem kommer? Når den kommer: »Vi hejser flaget« til højtlæsning.",
-    "kig": "Hvem vil fejres med brask og bram, og hvem vil helst have det stille? Spørg barnet.",
-    "pas": "Ikke alle familier fejrer fødselsdag. Spørg først. Balloner er farlige for de mindste, når de går i stykker: Saml stumperne op med det samme."
+    "bog": "»Min fødselsdag«: Hvem kommer? »Vi hejser flaget« til højtlæsning.",
+    "kig": "Hvordan vil barnet selv fejres: med hele stuen eller i det stille?",
+    "pas": "Ikke alle familier fejrer fødselsdag. Spørg først. Stumper af en ballon kan kvæle et lille barn: Saml dem op med det samme."
    },
    "points": [
     {
@@ -5119,7 +5209,12 @@
      ],
      "copies": [
       [
-       7
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
       ]
      ],
      "lines": [
@@ -5162,7 +5257,10 @@
      ],
      "lines": [
       "DPL.3.6"
-     ]
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k425-3": "Fødselsdagskagen"
+     }
     }
    ]
   },
@@ -5184,7 +5282,7 @@
     "leg": "Bilvask, fiskehandel og båd med plads til alle.",
     "haender": "Tryk svampe af i maling, og se vand trække op gennem papir.",
     "bog": "»I svømmehallen«: Hvad skal med i tasken?",
-    "kig": "Hvem går i til knæene, og hvem dypper en finger? Begge dele er at være med.",
+    "kig": "Hvordan nærmer barnet sig vandet?",
     "pas": "En voksen ser på børnene hele tiden, når der er vand, også i et soppebassin. Kar og baljer tømmes efter brug. Redningsvest på i båd."
    },
    "points": [
@@ -5215,7 +5313,7 @@
      "strand": "math",
      "point": "K:compare-capacity",
      "id": "tema-vand",
-     "title": "Hvem kan rumme mest?",
+     "title": "Hvad kan rumme mest?",
      "goal": "Vi stiller kander, kopper og bøtter frem og lader børnene hælde, til de selv er tilfredse med svaret.",
      "activity": "Fyld den høje flaske fra den lave skål. Er der plads?",
      "types": [
@@ -5312,7 +5410,10 @@
      ],
      "lines": [
       "DPL.1.1"
-     ]
+     ],
+     "titles": {
+      "labyrintopgaver-let-k407-3": "Sejl sejlbåden hen til øen"
+     }
     }
    ]
   },
@@ -5324,7 +5425,7 @@
    "subject": "theme",
    "month": "June",
    "metaTitle": "Strand og Sankt Hans i børnehaven: tema, 3–5 år",
-   "metaDescription": "Tema om strand og Sankt Hans i børnehaven: {L} aktiviteter med glatte sten, det, havet skyller op, krabber i to størrelser og stregen ved bålet.",
+   "metaDescription": "Tema om strand og Sankt Hans i børnehaven: {L} aktiviteter med glatte sten, ting fra havet, dyr og skibe i to størrelser og stregen, vi står bag ved bålet.",
    "weeks": 1,
    "why": "Den 23. juni er det sankthansaften, og i Danmark er der aldrig langt til en strand.",
    "uge": {
@@ -5333,9 +5434,9 @@
     "ude": "Tur til strand, fjord eller sø. Kan I ikke komme af sted, så hent sand, sten og skaller hjem i en balje.",
     "leg": "Ishus på stranden, eller øde ø med telt og kikkert.",
     "haender": "Læg billeder i sandet af sten og tang, og tag et foto, før vandet tager dem.",
-    "bog": "»På stranden«. Når de kommer: »Vi fanger krabber« og »Sankt Hans«.",
+    "bog": "»På stranden«, »Vi fanger krabber« og »Sankt Hans«.",
     "kig": "Hvad tager barnet op, og hvad lægger det tilbage? Spørg, hvad der er særligt ved netop den sten.",
-    "pas": "Tæl børnene ved vandet hele tiden, og hav aftalt, hvem der ser på hvem. Ved bålet står børnene bag en streg sammen med en voksen. Noget, der ligner rav, samles kun op af en voksen: I sjældne tilfælde er det fosfor, som kan brænde."
+    "pas": "Tæl børnene ved vandet hele tiden, og hav aftalt, hvem der ser på hvem. Ved bålet står børnene bag et reb sammen med en voksen. Noget, der ligner rav, samles kun op af en voksen."
    },
    "points": [
     {
@@ -5365,8 +5466,8 @@
      "strand": "math",
      "point": "K:same-different-visual",
      "id": "tema-strand",
-     "title": "Krabben, der er størst",
-     "goal": "Vi lægger rigtige skaller i rækker og bytter en ud, mens børnene ser væk.",
+     "title": "Den, der har en anden størrelse",
+     "goal": "Vi lægger skaller i rækker og bytter en ud, mens børnene ser væk.",
      "activity": "Fire små fodspor og ét stort. Hvem har gået her?",
      "types": [
       "K-044"
@@ -5458,7 +5559,10 @@
      "lines": [
       "DPL.3.6",
       "DPL.4.M1"
-     ]
+     ],
+     "titles": {
+      "tegn-efter-stregerne-let-k427-5": "Søstjerner mellem klipperne"
+     }
     }
    ]
   },
@@ -5470,17 +5574,17 @@
    "subject": "theme",
    "month": "July",
    "metaTitle": "Sommer i børnehaven: tema for juli, 3–5 år",
-   "metaDescription": "Sommertema i børnehaven: {L} aktiviteter til små grupper i juli: blomsterkrans, sol og skygge, en isterning, der skal reddes, og ferieminder.",
+   "metaDescription": "Sommertema i børnehaven: {L} aktiviteter til små grupper i juli: blomsterkrans, sol og skygge, en isterning, der skal reddes, og historier på tre fingre.",
    "weeks": 1,
-   "why": "I juli er vi få, og grupperne er blandet. Der er tid til at ligge i græsset.",
+   "why": "I juli er vi få, og grupperne er blandede. Der er tid til at ligge i græsset.",
    "uge": {
-    "samling": "Vi sidder under et træ. Hvem er her i dag, og hvem er på ferie?",
+    "samling": "Vi sidder under et træ. Hvem er her i dag, og hvad har vi lyst til?",
     "remse": "Sol på næse, sand på tæer, / det er sommer, hvor vi er.",
     "ude": "Hele dagen ude, hvis vejret er til det. Tag kludekassen, bøgerne og maden med.",
     "leg": "Campingplads med telt, madkurv og nabo.",
-    "haender": "Bind en krans af mælkebøtter og græs, eller prik blomster fast i ler.",
-    "bog": "Læs i skyggen. Når den kommer: »Is på havnen«.",
-    "kig": "Hvem leger sammen nu, hvor de sædvanlige venner er væk? Husk det til august.",
+    "haender": "Bind en krans af kløver, græs og gule blomster, I kender, eller prik blomster fast i ler.",
+    "bog": "Læs i skyggen: »Is på havnen« og »Teltturen«.",
+    "kig": "Hvilke nye lege og venskaber opstår, når vi er få?",
     "pas": "Skygge, solhat og solcreme. Vand at drikke hele dagen. Tjek for flåter, når vi har siddet i højt græs."
    },
    "points": [
@@ -5575,7 +5679,7 @@
      "strand": "science",
      "point": "K:big-questions",
      "id": "tema-sommer",
-     "title": "Hvor går solen hen om aftenen?",
+     "title": "Hvor er man, når man drømmer?",
      "goal": "Vi svarer med: »Hvad tror du?«, og skriver børnenes forklaringer ned.",
      "activity": "Lig på ryggen, og kig op. Hvad undrer du dig over?",
      "types": [
@@ -5583,7 +5687,7 @@
      ],
      "copies": [
       [
-       7
+       10
       ]
      ],
      "lines": [
@@ -5607,7 +5711,10 @@
      ],
      "lines": [
       "DPL.1.1"
-     ]
+     ],
+     "titles": {
+      "labyrintopgaver-let-k406-3": "Hjælp mariehønen hen til solsikken"
+     }
     }
    ]
   }

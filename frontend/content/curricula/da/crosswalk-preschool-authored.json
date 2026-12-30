@@ -1843,9 +1843,13 @@
     {
      "id": "DPL.3.4",
      "rel": "prepares"
+    },
+    {
+     "id": "DPL.5.12",
+     "rel": "teaches"
     }
    ],
-   "why": "Searching a busy scene gives a moment of concentration and words for what one finds."
+   "why": "Searching a busy scene gives a moment of concentration and words for what one finds. The shape sheets let the child find round and square things around it."
   },
   "K:shape-naming": {
    "rows": [

@@ -181,7 +181,7 @@
  "guideChecklist_P": "Observationsark",
  "guideChecklistLead_P": "Skriv ned, hvad børnene gør, siger og undrer sig over, uden at sammenligne dem. En sætning er nok til samtalen med forældrene og til jeres egen evaluering af læringsmiljøet.",
  "guideChecklistCols": "Aktivitet og spørgsmål|Hvad vi så og hørte|Hvad vi gør videre",
- "themePlanLead_P": "{units} temaer til {weeks} uger i børnehaveåret, fra august til juni. I hvert tema er der en bog at læse sammen, leg med antal, rum og form, noget at undersøge og noget at gøre med krop og hænder.",
+ "themePlanLead_P": "{units} temaer til {weeks} uger i børnehaveåret, fra august til juli. I hvert tema er der en bog at læse sammen, leg med antal, rum og form, noget at undersøge og noget at gøre med krop og hænder.",
  "themePlanHonest_P": "Rækkefølgen følger årstiderne og årets fester i Danmark. Flyt temaerne, som det passer jer: Fastelavn og påske har ny dato hvert år, og en fest, der ikke passer til jeres gruppe, kan I springe over.",
  "insidePagesTheme_P": "{n} ark til print, valgt til dette tema",
  "themeTeacherLead_P": "Print alle ark i temaet på én gang med vejledningen forrest. Vejledningen viser ugen på én side og har en side til hver aktivitet og et observationsark.",
@@ -256,5 +256,6 @@
  "freeEnd_K": "Observation sidst på året",
  "unitEnd_1_K": "Sidst i forløbet er der en dag mere: Børnene vælger noget, de vil lege igen, og du laver observationen i små hold.",
  "unitEnd_2_K": "Sidst i forløbet er der to dage mere: en dag, hvor børnene vælger noget, de vil lege igen, og en dag, hvor du laver observationen i små hold.",
- "lessonExtra_K": "Ekstra lektion: gør ikke forløbet længere og er ikke med i observationen. Passer til en uge med luft eller til børn, der har lyst til mere."
+ "lessonExtra_K": "Ekstra lektion: gør ikke forløbet længere og er ikke med i observationen. Passer til en uge med luft eller til børn, der har lyst til mere.",
+ "planColWeeks_P": "Temauger"
 }

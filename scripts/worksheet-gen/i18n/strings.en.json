@@ -14581,5 +14581,13 @@
   "G3-251": {
     "title": "Colon and semicolon (Italian)",
     "instruction": "Choose or write the mark that fits."
+  },
+  "G3-252": {
+    "title": "Writing a summary: cut and join",
+    "instruction": "Read the story and keep only what matters."
+  },
+  "G3-253": {
+    "title": "A diary page",
+    "instruction": "Read the diary page and write one of your own."
   }
 }

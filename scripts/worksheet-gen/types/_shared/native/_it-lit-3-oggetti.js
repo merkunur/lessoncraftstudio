@@ -1,0 +1,38 @@
+/** _it-lit-3-oggetti.js: five lost things in variants (colour, mark) and the map of a small invented town with its routes (Batch it-lit-3). A route is computed from the map, so the words and the drawing always agree. */
+'use strict';
+const L = require('./_it-lit-3-parti.js');
+const { H, W, X, P, T, pc, esc } = L, svg = L.DIS.svg;
+const COL = { blu: ['#2F6DB5', '#245690'], rosso: ['#D64541', '#A93431'], verde: ['#3E9B5B', '#2F7846'], giallo: ['#F2B632', '#C99018'], viola: ['#7B5AA6', '#5E4384'] };
+const MARK = { stella: (x, y, r) => `<polygon points="${Array.from({ length: 10 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 5, q = k % 2 ? r * 0.45 : r; return `${(x + q * Math.cos(a)).toFixed(1)},${(y + q * Math.sin(a)).toFixed(1)}`; }).join(' ')}" fill="#FFFDF5" stroke="#3A3530" stroke-width="1.6"/>`, cuore: (x, y, r) => `<path d="M${x} ${y + r}C${x - r * 1.6} ${y - r * 0.2} ${x - r * 0.7} ${y - r * 1.2} ${x} ${y - r * 0.35}C${x + r * 0.7} ${y - r * 1.2} ${x + r * 1.6} ${y - r * 0.2} ${x} ${y + r}Z" fill="#FFFDF5" stroke="#3A3530" stroke-width="1.6"/>`, luna: (x, y, r) => `<path d="M${x + r * 0.45} ${y - r}A${r} ${r} 0 1 0 ${x + r * 0.45} ${y + r}A${r * 1.15} ${r * 1.15} 0 0 1 ${x + r * 0.45} ${y - r}Z" fill="#FFFDF5" stroke="#3A3530" stroke-width="1.6"/>`, fulmine: (x, y, r) => `<polygon points="${x + r * 0.2},${y - r} ${x - r * 0.7},${y + r * 0.15} ${x - r * 0.05},${y + r * 0.15} ${x - r * 0.2},${y + r} ${x + r * 0.7},${y - r * 0.2} ${x + r * 0.05},${y - r * 0.2}" fill="#FFFDF5" stroke="#3A3530" stroke-width="1.6"/>` };
+const FORME = {
+  zaino: (c, m) => `<path d="M38 18C38 6 62 6 62 18" fill="none" stroke="${COL[c][1]}" stroke-width="5"/><rect x="12" y="46" width="12" height="36" rx="6" fill="${COL[c][1]}"/><rect x="76" y="46" width="12" height="36" rx="6" fill="${COL[c][1]}"/><rect x="20" y="16" width="60" height="76" rx="16" fill="${COL[c][0]}"/><path d="M20 40C34 48 66 48 80 40" fill="none" stroke="${COL[c][1]}" stroke-width="3"/><rect x="29" y="54" width="42" height="32" rx="7" fill="${COL[c][1]}"/>${MARK[m](50, 70, 11)}`,
+  ombrello: (c, m) => `<path d="M50 50V84C50 95 34 95 34 85" fill="none" stroke="#7A5230" stroke-width="5" stroke-linecap="round"/><path d="M6 54C8 24 28 10 50 10C72 10 92 24 94 54C87 47 80 47 72 54C65 47 57 47 50 54C43 47 35 47 28 54C20 47 13 47 6 54Z" fill="${COL[c][0]}"/><path d="M50 10C38 20 30 36 28 54M50 10C62 20 70 36 72 54" fill="none" stroke="${COL[c][1]}" stroke-width="2.4"/><rect x="48" y="4" width="4" height="8" rx="2" fill="#7A5230"/>${MARK[m](50, 33, 10)}`,
+  borraccia: (c, m) => `<rect x="40" y="5" width="20" height="13" rx="4" fill="#5B5B5B"/><path d="M36 20H64V26H36Z" fill="${COL[c][1]}"/><rect x="29" y="25" width="42" height="68" rx="12" fill="${COL[c][0]}"/><rect x="29" y="78" width="42" height="6" fill="${COL[c][1]}"/>${MARK[m](50, 53, 13)}`,
+  berretto: (c, m) => `<path d="M16 66C16 30 34 18 50 18C66 18 84 30 84 66Z" fill="${COL[c][0]}"/><rect x="11" y="62" width="78" height="20" rx="9" fill="${COL[c][1]}"/><circle cx="50" cy="14" r="9" fill="${COL[c][1]}"/>${MARK[m](50, 43, 12)}`,
+  astuccio: (c, m) => `<rect x="8" y="30" width="84" height="44" rx="16" fill="${COL[c][0]}"/><path d="M18 41H82" stroke="${COL[c][1]}" stroke-width="4" stroke-dasharray="4 2"/><rect x="78" y="37" width="12" height="8" rx="3" fill="#F2E7C9" stroke="#3A3530" stroke-width="1.4"/>${MARK[m](46, 59, 10)}`,
+};
+const disegna = (k, q, sz) => `<div data-dk-box data-c3-icon="${esc(`${k} ${q.c}, ${q.m}`)}" style="line-height:0;flex-shrink:0;width:${sz}px;height:${sz}px">${svg(sz, FORME[k](q.c, q.m))}</div>`;
+/** three things with the letters A, B, C */
+const oggetti = (k, list, sz = 104) => H(sz + 20, `<div style="display:flex;gap:10px">${list.map((q, i) => { X.page().printed.push('ABC'[i]); return `<div class="l2-card" data-dk-box style="width:${Math.floor((W - 20) / 3)}px;height:${sz + 20}px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:16px"><span class="no-t" data-dk-box style="font-size:22px;line-height:28px;color:${T.teal}">${'ABC'[i]}</span>${disegna(k, q, sz)}</div>`; }).join('')}</div>`);
+
+/* ---------------------------------------------------------------- the town: 4 x 2 blocks, streets around and between them */
+/** posti = 8 [name with article, picture, side of the door N | S], row by row */
+const BW = 138, BH = 92, SW = (W - 4 * BW) / 5, HS = 25;
+function mappa(posti) {
+  const hh = 2 * BH + 3 * HS, x = (c) => SW + c * (BW + SW), y = (r) => HS + r * (BH + HS), b = posti.map(([n, f, d], k) => { const c = k % 4, r = Math.floor(k / 4), nome = n.replace(/^(il|lo|la|l’|i|le) ?/, ''); return `<div data-dk-box style="position:absolute;left:${x(c).toFixed(1)}px;top:${y(r)}px;width:${BW}px;height:${BH}px;background:#FFFFFF;border:2px solid ${T.grid};box-sizing:border-box;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">${pc(f, 50)}${X.t(P.C(nome), 16)}<div style="position:absolute;left:${BW / 2 - 14}px;${d === 'N' ? 'top' : 'bottom'}:-2px;width:24px;height:8px;background:${T.coral};border-radius:2px"></div></div>`; });
+  return H(hh, `<div data-dk-box data-mappa="1" style="position:relative;width:${W}px;height:${hh}px;background:${T.creamDeep};border-radius:10px;overflow:hidden">${b.join('')}</div>`);
+}
+const ORD = ['prima', 'seconda', 'terza', 'quarta'], gira = (a, b) => ({ ES: 'destra', EN: 'sinistra', WS: 'sinistra', WN: 'destra', NE: 'destra', NW: 'sinistra', SE: 'sinistra', SW: 'destra' })[a + b];
+/** the way from one place to another: steps with their words; the place stands beside the last stretch */
+function via(posti, a, b) {
+  const at = (n) => { const k = posti.findIndex((q) => q[0] === n); if (k < 0) throw new Error('mappa: no place ' + n); const c = k % 4, r = Math.floor(k / 4), d = posti[k][2]; return { c, x: c + 0.5, h: d === 'N' ? r : r + 1, d }; }, A = at(a), Z = at(b), st = [];
+  const go = (x0, x1) => (x1 > x0 ? 'E' : 'W'), lato = (dir) => ((dir === 'E') === (Z.d === 'N') ? 'destra' : 'sinistra'), passa = (h, x0, x1, dir) => posti.map((q, k) => ({ n: q[0], c: k % 4 + 0.5, h: q[2] === 'N' ? Math.floor(k / 4) : Math.floor(k / 4) + 1, d: q[2] })).filter((q) => q.h === h && q.c > Math.min(x0, x1) && q.c < Math.max(x0, x1) && q.n !== a && q.n !== b).map((q) => q.n);
+  if (A.h === Z.h) { const d = go(A.x, Z.x); st.push({ k: 'esci', v: gira(A.d, d) }); return { st, dritto: true, lato: lato(d), oltre: passa(A.h, A.x, Z.x) }; }
+  const v = Math.abs(Z.c - A.x) <= Math.abs(Z.c + 1 - A.x) ? Z.c : Z.c + 1, d1 = go(A.x, v), d2 = Z.h > A.h ? 'S' : 'N', d3 = go(v, Z.x);
+  st.push({ k: 'esci', v: gira(A.d, d1) }, { k: 'strada', n: Math.abs(v - A.x) + 0.5, v: gira(d1, d2) }, { k: 'strada', n: Math.abs(Z.h - A.h), v: gira(d2, d3) });
+  return { st, lato: lato(d3), oltre: passa(A.h, A.x, v) };
+}
+/** the steps in words; gap = the words destra | sinistra become boxes */
+const passi = (posti, a, o = {}) => { const w = via(posti, a, o.a); if (w.dritto) throw new Error('mappa: the same street: ' + a + ' ' + o.a); const q = (s) => (o.vuoti ? `{{${s}}}` : s); return w.st.map((s) => (s.k === 'esci' ? `Esci ${da(a)} e gira a ${q(s.v)}.` : `Prendi la ${ORD[s.n - 1]} strada a ${q(s.v)}.`)).concat(w.dritto ? [`Vai sempre dritto: il posto è alla tua ${q(w.lato)}.`] : [`Fai pochi passi: il posto è alla tua ${q(w.lato)}.`]); };
+const da = (n) => n.replace(/^il /, 'dal ').replace(/^la /, 'dalla ').replace(/^l’/, 'dall’').replace(/^lo /, 'dallo '), al = (n) => n.replace(/^il /, 'al ').replace(/^la /, 'alla ').replace(/^l’/, 'all’').replace(/^lo /, 'allo ');
+module.exports = { oggetti, disegna, mappa, via, passi, da, al, FORME };

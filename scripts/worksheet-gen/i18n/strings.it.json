@@ -6423,5 +6423,325 @@
     "title": "I connettivi: perché, quindi, ma, quando, se",
     "instruction": "Scegli tra due parole che uniscono.",
     "printTitle": "I connettivi: perché, quindi, ma, quando, se"
+  },
+  "G3-003": {
+    "title": "Mappa concettuale dal testo: classe terza",
+    "instruction": "Metti ogni notizia sul ramo giusto.",
+    "printTitle": "Mappa concettuale dal testo: classe terza"
+  },
+  "G3-004": {
+    "title": "Dividere un testo in paragrafi: classe terza",
+    "instruction": "Metti ogni frase nel suo paragrafo.",
+    "printTitle": "Dividere un testo in paragrafi: classe terza"
+  },
+  "G3-005": {
+    "title": "Discussione in gruppo: restare sul tema",
+    "instruction": "Che cosa fa chi parla? Leggi e cerchia.",
+    "printTitle": "Discussione in gruppo: restare sul tema"
+  },
+  "G3-035": {
+    "title": "Mito greco: comprensione, classe terza",
+    "instruction": "Leggi il mito e rispondi.",
+    "printTitle": "Mito greco: comprensione, classe terza"
+  },
+  "G3-113": {
+    "title": "Parole antiche e parole nuove: classe terza",
+    "instruction": "Parole di ieri e di oggi: che cosa vogliono dire?",
+    "printTitle": "Parole antiche e parole nuove: classe terza"
+  },
+  "G3-252": {
+    "title": "Il riassunto, classe terza: tagliare e unire",
+    "instruction": "Che cosa resta nel riassunto? Cerchia.",
+    "printTitle": "Il riassunto, classe terza: tagliare e unire"
+  },
+  "G3-253": {
+    "title": "Una pagina di diario: classe terza",
+    "instruction": "Fatto o stato d’animo? Leggi e cerchia.",
+    "printTitle": "Una pagina di diario: classe terza"
+  },
+  "G3-262": {
+    "title": "Dialetto e italiano: leggere Trilussa",
+    "instruction": "Come si dice in italiano? Leggi e abbina.",
+    "printTitle": "Dialetto e italiano: leggere Trilussa"
+  },
+  "G3-266": {
+    "title": "Dalla favola al fumetto: classe terza",
+    "instruction": "Chi lo dice? O è la didascalia?",
+    "printTitle": "Dalla favola al fumetto: classe terza"
+  },
+  "G3-269": {
+    "title": "In biblioteca: cercare un libro sullo scaffale",
+    "instruction": "Leggi l’etichetta: su quale scaffale sta il libro?",
+    "printTitle": "In biblioteca: cercare un libro sullo scaffale"
+  },
+  "G3-458": {
+    "title": "Grappolo di idee: prima di scrivere un testo",
+    "instruction": "Metti ogni parola nel suo gruppo.",
+    "printTitle": "Grappolo di idee: prima di scrivere un testo"
+  },
+  "G3-468": {
+    "title": "Fonte affidabile o no? Fatto, opinione, pubblicità",
+    "instruction": "Chi ha scritto la pagina, e perché?",
+    "printTitle": "Fonte affidabile o no? Fatto, opinione, pubblicità"
+  },
+  "G3-501": {
+    "title": "Causa ed effetto in un testo: classe terza",
+    "instruction": "Unisci ogni causa al suo effetto.",
+    "printTitle": "Causa ed effetto in un testo: classe terza"
+  },
+  "G3-670": {
+    "title": "Prima di leggere: so già, vorrei sapere",
+    "instruction": "Che cosa ti dice già la figura? Poi leggi.",
+    "printTitle": "Prima di leggere: so già, vorrei sapere"
+  },
+  "G3-671": {
+    "title": "Sottolineare le parole chiave: classe terza",
+    "instruction": "Quale foglio è evidenziato bene? Scegli.",
+    "printTitle": "Sottolineare le parole chiave: classe terza"
+  },
+  "G3-672": {
+    "title": "Idea principale di ogni paragrafo: classe terza",
+    "instruction": "Scegli il titolo giusto per ogni paragrafo.",
+    "printTitle": "Idea principale di ogni paragrafo: classe terza"
+  },
+  "G3-676": {
+    "title": "Scegliere un libro: titolo, copertina, quarta",
+    "instruction": "Quale libro va bene per chi? Leggi il retro e scegli.",
+    "printTitle": "Scegliere un libro: titolo, copertina, quarta"
+  },
+  "G3-678": {
+    "title": "Parlare di un libro: che cosa ne penso",
+    "instruction": "Unisci ogni opinione al suo motivo nel testo.",
+    "printTitle": "Parlare di un libro: che cosa ne penso"
+  },
+  "G3-683": {
+    "title": "Intervista impossibile: domande aperte e chiuse",
+    "instruction": "Domanda aperta o chiusa? Cerchia.",
+    "printTitle": "Intervista impossibile: domande aperte e chiuse"
+  },
+  "G3-684": {
+    "title": "Racconto, poesia o copione? Tipi di testo",
+    "instruction": "Guarda la forma: che cos’è ogni testo?",
+    "printTitle": "Racconto, poesia o copione? Tipi di testo"
+  },
+  "G3-687": {
+    "title": "Leggere ai più piccoli: il piano di lettura",
+    "instruction": "Quali domande aiutano ad ascoltare? Scegli.",
+    "printTitle": "Leggere ai più piccoli: il piano di lettura"
+  },
+  "G3-688": {
+    "title": "Drammatizzare una favola: i quadri viventi",
+    "instruction": "Quale corpo mostra quale momento?",
+    "printTitle": "Drammatizzare una favola: i quadri viventi"
+  },
+  "G3-689": {
+    "title": "Pinocchio a teatro: una scena da recitare",
+    "instruction": "Leggi la scena e rispondi.",
+    "printTitle": "Pinocchio a teatro: una scena da recitare"
+  },
+  "G3-690": {
+    "title": "Che cosa ho imparato in terza: la mia mappa",
+    "instruction": "Segna quello che sai fare.",
+    "printTitle": "Che cosa ho imparato in terza: la mia mappa"
+  },
+  "G3-698": {
+    "title": "Il piano del racconto: dal problema alla fine",
+    "instruction": "Metti in ordine le parti del piano.",
+    "printTitle": "Il piano del racconto: dal problema alla fine"
+  },
+  "G3-703": {
+    "title": "Scrivere una cronaca: le cinque domande",
+    "instruction": "Leggi e rispondi: chi, che cosa, dove, quando, perché?",
+    "printTitle": "Scrivere una cronaca: le cinque domande"
+  },
+  "G3-704": {
+    "title": "Registro formale e informale: a chi scrivo?",
+    "instruction": "A chi è diretto ogni messaggio?",
+    "printTitle": "Registro formale e informale: a chi scrivo?"
+  },
+  "G3-705": {
+    "title": "Oggetti smarriti: descrivere con precisione",
+    "instruction": "Leggi gli avvisi e trova l’oggetto giusto.",
+    "printTitle": "Oggetti smarriti: descrivere con precisione"
+  },
+  "G3-706": {
+    "title": "Testo regolativo: scrivere istruzioni, classe terza",
+    "instruction": "Metti in ordine i passaggi. Quale consiglio è sbagliato?",
+    "printTitle": "Testo regolativo: scrivere istruzioni, classe terza"
+  },
+  "G3-737": {
+    "title": "Lettura ad alta voce: espressione, classe terza",
+    "instruction": "Capisci il testo e segna le pause.",
+    "printTitle": "Lettura ad alta voce: espressione, classe terza"
+  },
+  "G3-738": {
+    "title": "Comprensione del testo narrativo, classe terza",
+    "instruction": "Rispondi: è scritto nel testo o lo capisci dagli indizi?",
+    "printTitle": "Comprensione del testo narrativo, classe terza"
+  },
+  "G3-739": {
+    "title": "Stati d’animo nel racconto: classe terza",
+    "instruction": "Unisci ogni gesto allo stato d’animo.",
+    "printTitle": "Stati d’animo nel racconto: classe terza"
+  },
+  "G3-740": {
+    "title": "Argomento e messaggio di un testo: classe terza",
+    "instruction": "Scegli l’argomento e il messaggio della storia.",
+    "printTitle": "Argomento e messaggio di un testo: classe terza"
+  },
+  "G3-741": {
+    "title": "Diario di bordo del lettore: classe terza",
+    "instruction": "Leggi il diario di bordo e rispondi.",
+    "printTitle": "Diario di bordo del lettore: classe terza"
+  },
+  "G3-744": {
+    "title": "L’inizio di un racconto: quattro modi",
+    "instruction": "Come comincia? Rumore, domanda, dialogo o luogo.",
+    "printTitle": "L’inizio di un racconto: quattro modi"
+  },
+  "G3-745": {
+    "title": "Testo descrittivo: un luogo con i cinque sensi",
+    "instruction": "Con quale senso? Cerchia.",
+    "printTitle": "Testo descrittivo: un luogo con i cinque sensi"
+  },
+  "G3-746": {
+    "title": "Connettivi temporali nel racconto: classe terza",
+    "instruction": "Scegli la parola del tempo giusta.",
+    "printTitle": "Connettivi temporali nel racconto: classe terza"
+  },
+  "G3-748": {
+    "title": "Scrivere un testo narrativo: classe terza",
+    "instruction": "Scrivi il racconto: i primi passi ci sono già.",
+    "printTitle": "Scrivere un testo narrativo: classe terza"
+  },
+  "G3-749": {
+    "title": "Revisione del testo: aggiungo, tolgo, cambio",
+    "instruction": "Che cosa manca? Che cosa è di troppo? Scegli.",
+    "printTitle": "Revisione del testo: aggiungo, tolgo, cambio"
+  },
+  "G3-750": {
+    "title": "Due stelle e un desiderio: commentare un testo",
+    "instruction": "È una stella o un desiderio? Cerchia.",
+    "printTitle": "Due stelle e un desiderio: commentare un testo"
+  },
+  "G3-752": {
+    "title": "Leggende d’Italia: comprensione, classe terza",
+    "instruction": "Leggi due leggende e rispondi.",
+    "printTitle": "Leggende d’Italia: comprensione, classe terza"
+  },
+  "G3-753": {
+    "title": "Fiabe al contrario: riscrivo una fiaba",
+    "instruction": "Trova il contrario di ogni fatto.",
+    "printTitle": "Fiabe al contrario: riscrivo una fiaba"
+  },
+  "G3-755": {
+    "title": "Rime e similitudini: testo poetico classe terza",
+    "instruction": "Trova le parole che fanno rima.",
+    "printTitle": "Rime e similitudini: testo poetico classe terza"
+  },
+  "G3-756": {
+    "title": "Scrivere una poesia: classe terza",
+    "instruction": "Finisci i versi con un verbo e un luogo.",
+    "printTitle": "Scrivere una poesia: classe terza"
+  },
+  "G3-757": {
+    "title": "Biografia di un autore: classe terza",
+    "instruction": "Leggi la biografia e completa la linea del tempo.",
+    "printTitle": "Biografia di un autore: classe terza"
+  },
+  "G3-758": {
+    "title": "Il linguaggio del fumetto: vignette e nuvolette",
+    "instruction": "Come si chiamano le parti del fumetto?",
+    "printTitle": "Il linguaggio del fumetto: vignette e nuvolette"
+  },
+  "G3-765": {
+    "title": "Leggere un grafico insieme al testo: classe terza",
+    "instruction": "Leggi i dati nel grafico e scrivi.",
+    "printTitle": "Leggere un grafico insieme al testo: classe terza"
+  },
+  "G3-766": {
+    "title": "Scrivere un testo informativo: classe terza",
+    "instruction": "La stessa notizia con altre parole: scegli.",
+    "printTitle": "Scrivere un testo informativo: classe terza"
+  },
+  "G3-773": {
+    "title": "La mia opinione: motivo ed esempio, classe terza",
+    "instruction": "Quale motivo va con quale opinione?",
+    "printTitle": "La mia opinione: motivo ed esempio, classe terza"
+  },
+  "G3-774": {
+    "title": "Ascolto attivo: ripetere con parole mie",
+    "instruction": "Quale frase ripete bene? Segna.",
+    "printTitle": "Ascolto attivo: ripetere con parole mie"
+  },
+  "G3-775": {
+    "title": "Dare indicazioni stradali: una mappa da leggere",
+    "instruction": "Segui le indicazioni. Dove arrivi?",
+    "printTitle": "Dare indicazioni stradali: una mappa da leggere"
+  },
+  "G3-776": {
+    "title": "Preparare un’esposizione orale: classe terza",
+    "instruction": "Dal testo alle parole chiave.",
+    "printTitle": "Preparare un’esposizione orale: classe terza"
+  },
+  "G3-777": {
+    "title": "Parlare in pubblico: voce, sguardo, postura",
+    "instruction": "Che cosa aiuta chi ascolta? Cerchia.",
+    "printTitle": "Parlare in pubblico: voce, sguardo, postura"
+  },
+  "G3-779": {
+    "title": "La lettera formale: classe terza",
+    "instruction": "Gentile o non gentile? Leggi e scegli.",
+    "printTitle": "La lettera formale: classe terza"
+  },
+  "G3-780": {
+    "title": "La recensione di un libro: classe terza",
+    "instruction": "Metti in ordine le quattro parti della recensione.",
+    "printTitle": "La recensione di un libro: classe terza"
+  },
+  "G3-781": {
+    "title": "Scrivere e correggere un testo al computer",
+    "instruction": "Che cosa fa ogni comando? Abbina e scegli.",
+    "printTitle": "Scrivere e correggere un testo al computer"
+  },
+  "G3-782": {
+    "title": "La bella copia in corsivo: classe terza",
+    "instruction": "Quale riga si legge meglio? Guarda e copia.",
+    "printTitle": "La bella copia in corsivo: classe terza"
+  },
+  "G3-784": {
+    "title": "Scrivere in rete: che cosa pubblico?",
+    "instruction": "Si può pubblicare? Scegli sì o no.",
+    "printTitle": "Scrivere in rete: che cosa pubblico?"
+  },
+  "G3-973": {
+    "title": "Parole sconosciute: capirle dal contesto",
+    "instruction": "Scegli il significato con l’aiuto del testo.",
+    "printTitle": "Parole sconosciute: capirle dal contesto"
+  },
+  "G3-974": {
+    "title": "Prendere appunti e ordinarli: classe terza",
+    "instruction": "Ascolta e cerchia le parole che senti.",
+    "printTitle": "Prendere appunti e ordinarli: classe terza"
+  },
+  "G3-978": {
+    "title": "Favole di Esopo con la morale: classe terza",
+    "instruction": "Leggi due favole e trova la morale.",
+    "printTitle": "Favole di Esopo con la morale: classe terza"
+  },
+  "G3-979": {
+    "title": "Fiaba, favola, leggenda e mito: le differenze",
+    "instruction": "Leggi i quattro racconti e scegli che cosa sono.",
+    "printTitle": "Fiaba, favola, leggenda e mito: le differenze"
+  },
+  "G3-981": {
+    "title": "Due testi a confronto: stesso autore, classe terza",
+    "instruction": "In quale racconto succede? Cerchia.",
+    "printTitle": "Due testi a confronto: stesso autore, classe terza"
+  },
+  "G3-986": {
+    "title": "Lingue sorelle: la stessa parola in molte lingue",
+    "instruction": "Trova la stessa parola in francese.",
+    "printTitle": "Lingue sorelle: la stessa parola in molte lingue"
   }
 }

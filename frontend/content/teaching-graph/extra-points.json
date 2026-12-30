@@ -13549,6 +13549,20 @@
    "strand": "Language",
    "code": "L.3.2 (colon and semicolon; Italian)",
    "skill": "Know what the colon announces (a list, speech, an explanation) and set the colon and the semicolon where they belong"
+  },
+  {
+   "tp": "3:write-a-summary",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:write-a-summary",
+   "skill": "Shorten a story to its necessary facts: cross out details, keep who, where, problem and ending, and join the facts into three to five sentences in the third person without speech or opinion"
+  },
+  {
+   "tp": "3:diary-page",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:diary-page",
+   "skill": "Write a diary page with date and greeting, a fact of the day in the first person, and what one felt and thought about it"
   }
  ]
 }

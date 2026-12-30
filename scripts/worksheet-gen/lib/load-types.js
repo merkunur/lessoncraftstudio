@@ -38,6 +38,10 @@ const _typeCache = new Map();
 // WSG_SKIP_TYPES=G3-510,K-654: type files another session is still writing (a half-written module can throw at load and
 // stop every generation). Only for a local run next to work in progress; a wave that names a skipped type fails as 'not found'.
 const SKIP = new Set(String(process.env.WSG_SKIP_TYPES || '').split(',').map((x) => x.trim()).filter(Boolean));
+// WSG_MINE=it.rdr-1b[,…] (2026-12-30, rehearsal with 15 agents): many people write at the same time. A type file that does not load is
+// left out with ONE line on stderr instead of stopping everybody; a wave that names it still fails as 'not found'. Batches of native
+// pages: lib/native-pages.js. Never set in a gate, a build for publishing or a release: there every file must load.
+const MINE = !!process.env.WSG_MINE;
 const idOfFile = (f) => (/^((?:K|G[123])-\d{3})/.exec(f) || [])[1];
 
 function loadType(typeId) {
@@ -64,7 +68,11 @@ function loadAllTypes() {
     if (!fs.existsSync(dir)) continue;
     for (const f of fs.readdirSync(dir).sort()) {
       if (SKIP.size && SKIP.has(idOfFile(f))) continue;
-      const spec = wrapInPlace(require(path.join(dir, f)));
+      let spec;
+      try { spec = wrapInPlace(require(path.join(dir, f))); } catch (e) {
+        if (!MINE) throw e;
+        console.error('WSG_MINE: left out ' + d + '/' + f + ' (' + String(e.message).split('\n')[0].slice(0, 140) + ')'); continue;
+      }
       out.push(spec);
       if (spec.id) _typeCache.set(spec.id, spec);
     }

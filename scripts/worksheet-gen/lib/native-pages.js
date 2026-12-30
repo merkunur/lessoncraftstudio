@@ -24,6 +24,8 @@
  *
  * Who calls it: lib/load-types.js for every type it loads; a program that requires a type file directly calls apply(spec).
  *   WSG_SKIP_NATIVE=fr.lit-a,nl.world-k   leaves out batch files somebody is still writing.
+ *   WSG_MINE=it.rdr-1b                    (2026-12-30) many write at once: a batch file that is NOT named here and has a fault is left out
+ *                                         with one line on stderr; your own batches stay strict. Never set for a gate or a release.
  *   node scripts/worksheet-gen/lib/native-pages.js            lists the batches and checks them against the types
  *   node scripts/worksheet-gen/lib/native-pages.js --test     the self test
  */
@@ -36,6 +38,10 @@ const LOCALES = ['en', 'de', 'fr', 'es', 'pt', 'it', 'nl', 'sv', 'da', 'no', 'fi
 const FIELDS = new Set(['build', 'verify', 'levelSetWords', 'replaces', 'props', 'chain']);
 const loc2 = (l) => String(l || 'en').slice(0, 2);
 
+const mine = () => new Set(String(process.env.WSG_MINE || '').split(',').map((x) => x.trim()).filter(Boolean));
+const leftOut = new Set();
+const leave = (name, e) => { if (!leftOut.has(name)) { leftOut.add(name); console.error('WSG_MINE: left out ' + name + ' (' + String(e.message).split('\n')[0].slice(0, 140) + ')'); } };
+
 /** Map type id → [{ loc, batch, entry }] of every batch file. */
 function readBatches(dir = DIR) {
   const byId = new Map();
@@ -47,7 +53,9 @@ function readBatches(dir = DIR) {
     const [, loc, batch] = m;
     if (skip.has(loc + '.' + batch)) continue;
     if (!LOCALES.includes(loc)) throw new Error('native-pages: ' + f + ': unknown language ' + loc);
-    for (const [id, entry] of Object.entries(require(path.join(dir, f)))) {
+    const M = mine(), others = M.size > 0 && !M.has(loc + '.' + batch);
+    let file; try { file = require(path.join(dir, f)); } catch (e) { if (!others) throw e; leave(loc + '.' + batch, e); continue; }
+    for (const [id, entry] of Object.entries(file)) { try {
       if (!/^(?:K|G[123])-\d{3}$/.test(id)) throw new Error('native-pages: ' + f + ': not a type id: ' + id);
       if (!entry || (typeof entry.build !== 'function' && typeof entry.chain !== 'function')) throw new Error('native-pages: ' + f + ' ' + id + ': neither build nor chain');
       for (const k of Object.keys(entry)) if (!FIELDS.has(k)) throw new Error('native-pages: ' + f + ' ' + id + ': unknown field ' + k);
@@ -55,6 +63,7 @@ function readBatches(dir = DIR) {
       const other = entry.build && list.find((x) => x.loc === loc && x.entry.build);
       if (other) throw new Error('native-pages: ' + id + ' has two ' + loc + ' pages: ' + other.batch + ' and ' + batch);
       list.push({ loc, batch, entry });
+      } catch (e) { if (!others) throw e; leave(loc + '.' + batch + ' ' + id, e); }
     }
   }
   return byId;
@@ -71,8 +80,16 @@ const mark = (html, loc) => {
 /** Puts the native pages on a type; returns the same object. A type without any is returned untouched. */
 function apply(spec, map = batches()) {
   if (!spec || !spec.id || spec[DONE]) return spec;
-  const list = map.get(spec.id);
+  let list = map.get(spec.id);
   if (!list || !list.length) return spec;
+  const M = mine();
+  if (M.size) list = list.filter(({ loc, batch, entry }) => {   // an entry of somebody else that would be refused below is left out
+    if (M.has(loc + '.' + batch)) return true;
+    const has = spec.onlyLocales ? spec.onlyLocales.includes(loc) : true;
+    const bad = entry.build && has && !entry.replaces ? 'already prints in ' + loc : Object.keys(entry.props || {}).find((k) => k in spec);
+    if (bad) leave(loc + '.' + batch + ' ' + spec.id, { message: String(bad) });
+    return !bad;
+  });
   const build = spec.build, verify = spec.verify, words = spec.levelSetWords;
   const pages = list.filter((x) => x.entry.build);
   const by = Object.fromEntries(pages.map((x) => [x.loc, x]));

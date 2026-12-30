@@ -8169,6 +8169,32 @@
     }
    ],
    "why": "Two marks and their work: the colon announces a list, speech or an explanation, the semicolon parts two linked sentences."
+  },
+  "3:write-a-summary": {
+   "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the necessary information in a story, leaves the details out and joins it into a short text of its own."
+  },
+  "3:diary-page": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A short text for a purpose of one's own, to remember: what happened today and how I felt."
   }
  },
  "none": {

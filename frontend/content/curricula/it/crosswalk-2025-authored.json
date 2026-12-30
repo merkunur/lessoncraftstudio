@@ -19230,6 +19230,28 @@
     }
    ],
    "why": "Punto e virgola and due punti in their work in the sentence, also before direct speech."
+  },
+  "3:write-a-summary": {
+   "rows": [
+    {
+     "id": "ITA25.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ITA25.8.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The essential elements of a text, told in a few sentences."
+  },
+  "3:diary-page": {
+   "rows": [
+    {
+     "id": "ITA25.8.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "An easy narrative text about one's own day."
   }
  }
 }

@@ -2987,6 +2987,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-30 (2): Danish units for nature, body, community and everyday life in 0. klasse live (e275760e2)
+
+- LIVE: 17 units, 118 lessons, 17 observations and 6 of the year (A/B, oral and by pointing), 86 substitute lessons; 22 live packs got one better sentence (K-237). Danish: 164 units, 516 packs. Review 35 must, 44 should, one fix round, all in; samples read by the lead; 25 pages and 500 links 200; text fit 25 pages, 0 findings.
+- **Pattern for every lane of substitute lessons:** the script (say/stuck) described the task of ANOTHER level of the sheet in ten types (and eleven more found by the writer). Read the printed text of all copies a pack hands out before writing the script; it must be true for the middle, the easier and the harder sheet. Second pattern: movement breaks and spare sheets of the wrong season.
+- `late` in `scripts/sub-plans/lists/_lanes.js` may be a number (2 = after the lanes with late: true): a class added later chooses its sheets last, and no live pack moves.
+- Clock: writing 3 h 40 min, review 11 min, fix round with rehearsal 60 min, placing 50 min, release 22 min.
+
 ## 2026-12-30 (1): the Danish correction batch is live: 3,014 older worksheet pages, 70 guides, 201 substitute packs (6cf1da0cc)
 
 - LIVE: 396 pages open to Google and 2,618 copies renewed in place (wording, commas, false rhymes, ship on letter pages, ja/nej, rækker og kolonner, a false sentence about a bull); 0 failed. Units and packs follow the new wording; no lesson got another sheet. Danish defects of the older pages are closed; what stays is in DEFECT-QUEUE and `P/da/defects/LEAD.md` §4.

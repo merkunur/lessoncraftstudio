@@ -90,7 +90,7 @@ function apply(spec, map = batches()) {
     if (bad) leave(loc + '.' + batch + ' ' + spec.id, { message: String(bad) });
     return !bad;
   });
-  const build = spec.build, verify = spec.verify, words = spec.levelSetWords;
+  const id = spec.id, build = spec.build, verify = spec.verify, words = spec.levelSetWords;
   const pages = list.filter((x) => x.entry.build);
   const by = Object.fromEntries(pages.map((x) => [x.loc, x]));
   for (const { loc, batch, entry } of list) {
@@ -101,7 +101,8 @@ function apply(spec, map = batches()) {
   if (pages.length && spec.onlyLocales) spec.onlyLocales = [...new Set([...spec.onlyLocales, ...Object.keys(by)])];
   if (pages.length) spec.build = function (args, ctx, ...rest) {
     const n = by[loc2(args && args.locale)];
-    if (!n) return build.call(this, args, ctx, ...rest);
+    // a type made of this one ({ ...base }) copies this function: it has another id and keeps the page as it was drawn
+    if (!n || (this && this.id && this.id !== id)) return build.call(this, args, ctx, ...rest);
     const out = n.entry.build.call(this, args, ctx, (a, c) => build.call(this, a, c || ctx, ...rest));
     return { ...out, bodyHtml: mark(out.bodyHtml, n.loc), meta: { ...out.meta, native: n.loc } };
   };
@@ -139,6 +140,7 @@ function selfTest() {
   const sv = s.build({ locale: 'sv' }, {});
   assert.strictEqual(sv.bodyHtml, '<style>a{}</style><div data-native="sv" class="x">de</div>');
   assert.deepStrictEqual(s.levelSetWords(sv.meta), ['sv']);
+  assert.ok(!/data-native/.test(({ ...s, id: 'K-911' }).build({ locale: 'sv' }, {}).bodyHtml), 'a type made of this one shows its native page');
   assert.deepStrictEqual(s.levelSetWords({ mode: 'm' }), ['own']);
   const once = s.build; assert.strictEqual(apply(s, map('sv', e)).build, once, 'applied twice');
   assert.throws(() => apply(mk(), map('de', e)), /already prints in de/);

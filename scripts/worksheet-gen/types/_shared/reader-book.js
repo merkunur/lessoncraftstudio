@@ -328,14 +328,16 @@ function makeReaderBook(cfg) {
     bookDescription: (unit, loc, grade) => {
       const own = cfg.i18n[loc], b = own && own.desc && booksOf(loc).find((x) => x.id === unit); if (!b) return null;
       const text = own.descFrom && b.series === 'first' && b.stage >= own.seoNameFrom.stage ? own.descFrom : own.descBooklet && b.pages.length === 7 ? own.descBooklet : own.desc;
+      // (2026-12-30, it-rdr-2b) a search description is at most 170 characters: a long title goes without the last words about the PDF
+      const withTail = (t, tail) => ((t + tail).length > 170 ? t : t + tail);
       // (da 2026-12-28) "til børnehaveklassen", "til 1. klasse"
-      if (loc === 'da') return sheetTitle(text, b.title).replace('{G}', String(grade).replace(/^Børnehaveklasse$/, 'børnehaveklassen')).replace('{N}', b.stage).replace('{Q}', { 2: 'to', 3: 'tre', 4: 'fire' }[b.talk.length]) + ' PDF til print.';
+      if (loc === 'da') return withTail(sheetTitle(text, b.title).replace('{G}', String(grade).replace(/^Børnehaveklasse$/, 'børnehaveklassen')).replace('{N}', b.stage).replace('{Q}', { 2: 'to', 3: 'tre', 4: 'fire' }[b.talk.length]), ' PDF til print.');
       // (it 2026-12-28) "per la classe prima"
-      if (loc === 'it') return sheetTitle(text, b.title).replace('{G}', 'la ' + ({ 'Prima elementare': 'classe prima', 'Seconda elementare': 'classe seconda', 'Terza elementare': 'classe terza' }[grade] || grade)).replace('{N}', b.stage).replace('{Q}', { 2: 'due', 3: 'tre', 4: 'quattro' }[b.talk.length]) + ' PDF da stampare.';
+      if (loc === 'it') return withTail(sheetTitle(text, b.title).replace('{G}', 'la ' + ({ 'Prima elementare': 'classe prima', 'Seconda elementare': 'classe seconda', 'Terza elementare': 'classe terza' }[grade] || grade)).replace('{N}', b.stage).replace('{Q}', { 2: 'due', 3: 'tre', 4: 'quattro' }[b.talk.length]), ' PDF da stampare.');
       // (es 2026-12-28) "para primer grado" (the title says "1.º de primaria")
-      if (loc === 'es') return sheetTitle(text, b.title).replace('{G}', { '1.º de primaria': 'primer grado', '2.º de primaria': 'segundo grado', '3.º de primaria': 'tercer grado' }[grade] || grade).replace('{N}', b.stage).replace('{Q}', { 2: 'dos', 3: 'tres', 4: 'cuatro' }[b.talk.length]) + ' PDF para imprimir.';
+      if (loc === 'es') return withTail(sheetTitle(text, b.title).replace('{G}', { '1.º de primaria': 'primer grado', '2.º de primaria': 'segundo grado', '3.º de primaria': 'tercer grado' }[grade] || grade).replace('{N}', b.stage).replace('{Q}', { 2: 'dos', 3: 'tres', 4: 'cuatro' }[b.talk.length]), ' PDF para imprimir.');
       // (pt 2026-12-28) "para o 1º ano"
-      if (loc === 'pt') return sheetTitle(text, b.title).replace('{G}', 'o ' + String(grade).toLowerCase().replace(/ do ensino fundamental$/, '')).replace('{N}', b.stage).replace('{Q}', { 2: 'duas', 3: 'três', 4: 'quatro' }[b.talk.length]) + ' PDF para imprimir.';
+      if (loc === 'pt') return withTail(sheetTitle(text, b.title).replace('{G}', 'o ' + String(grade).toLowerCase().replace(/ do ensino fundamental$/, '')).replace('{N}', b.stage).replace('{Q}', { 2: 'duas', 3: 'três', 4: 'quatro' }[b.talk.length]), ' PDF para imprimir.');
       const t = sheetTitle(text, b.title).replace('{G}', String(grade).replace(/luokka$/, 'luokalle')).replace('{N}', b.stage).replace('{Q}', { 2: 'kaksi', 3: 'kolme', 4: 'neljä' }[b.talk.length]);
       return t + ' Tulostettava PDF.';   // never "free": a download needs an account (2026-12-23)
     },

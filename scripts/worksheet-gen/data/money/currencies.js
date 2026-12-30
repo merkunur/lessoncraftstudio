@@ -36,7 +36,8 @@ const CURRENCIES = {
   en: { code: 'USD', unit: '¢', sub: [{ v: 1, tint: 'copper', mm: 19.05 }, { v: 5, tint: 'silver', mm: 21.21 }, { v: 10, tint: 'silver', mm: 17.91 }, { v: 25, tint: 'silver', mm: 24.26 }], subMax: 99 },
   de: { code: 'EUR', unit: 'ct', sub: EURO_FULL, subMax: 99 },
   fr: { code: 'EUR', unit: 'c', sub: EURO_FULL, subMax: 99 },
-  es: { code: 'MXN', unit: 'pesos', whole: true, sub: [{ v: 1, tint: 'silver', mm: 21 }, { v: 2, tint: 'silver', mm: 23 }, { v: 5, tint: 'silver', mm: 25.5 }, { v: 10, tint: 'gold', mm: 28 }], subMax: 50 }, // es-MX (operator 2026-10-17): whole pesos, like the activities
+  es: { code: 'MXN', unit: 'pesos', whole: true, sub: [{ v: 1, tint: 'silver', mm: 21 }, { v: 2, tint: 'silver', mm: 23 }, { v: 5, tint: 'silver', mm: 25.5 }, { v: 10, tint: 'gold', mm: 28 }], subMax: 50,
+    more: [{ v: 20, tint: 'gold', mm: 30 }], bills: [50, 100, 200, 500, 1000] }, // `more` = the $20 coin of today (Banxico, family C1: 30 mm, twelve sides), `bills` = the notes in use without the $20 note that is being withdrawn (2026-12-30): read only by new pages, `sub` and NOTES stay, so no page that is live changes. es-MX (operator 2026-10-17): whole pesos, like the activities
   it: { code: 'EUR', unit: 'cent', sub: EURO_FULL, subMax: 99 }, // 'cent' per it native panel (on the coins + textbooks; never bare 'c')
   pt: { code: 'BRL', unit: 'centavos', sub: [{ v: 5, tint: 'silver', mm: 22 }, { v: 10, tint: 'gold', mm: 20 }, { v: 25, tint: 'gold', mm: 25 }, { v: 50, tint: 'silver', mm: 23 }], subMax: 99 },
   nl: { code: 'EUR', unit: 'ct', sub: EURO_ROUNDED, subMax: 95 },

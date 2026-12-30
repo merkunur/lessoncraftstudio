@@ -5079,5 +5079,25 @@
   "K-631": {
     "title": "{U}: Ler e conversar",
     "instruction": "Leia o livrinho de novo. Depois converse sobre ele com um adulto."
+  },
+  "G1-675": {
+    "title": "Medir com palmos, pés e passos",
+    "instruction": "Conte os palmos e os pés. Depois pense em um número e meça.",
+    "printTitle": "Medir com palmos, pés e passos"
+  },
+  "G1-911": {
+    "title": "Mais pesado ou mais leve? A balança de dois pratos",
+    "instruction": "Olhe os pratos da balança e complete as frases.",
+    "printTitle": "Mais pesado ou mais leve? A balança de dois pratos"
+  },
+  "K-164": {
+    "title": "Comparar comprimentos com uma tira de papel",
+    "instruction": "Compare as fitas com a ajuda de uma tira de papel.",
+    "printTitle": "Comparar comprimentos com uma tira de papel"
+  },
+  "K-885": {
+    "title": "Onde cabe mais? Comparar a capacidade",
+    "instruction": "Descubra onde cabe mais água e onde cabe menos.",
+    "printTitle": "Onde cabe mais? Comparar a capacidade"
   }
 }

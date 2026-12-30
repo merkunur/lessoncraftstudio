@@ -5084,5 +5084,29 @@
   "K-631": {
     "title": "{U}: Lee y platica",
     "instruction": "Vuelve a leer el minilibro. Después platica de él con un adulto."
+  },
+  "G1-675": {
+    "title": "Medir con cuartas, pies y pasos",
+    "instruction": "Piensa un número. Luego mide con las manos, los pies y los pasos."
+  },
+  "G1-676": {
+    "title": "Medir con clips y frijoles: ¿qué número sale?",
+    "instruction": "Cuenta las dos filas. ¿De cuáles se usaron más?",
+    "printTitle": "Medir con clips y frijoles: ¿qué número sale?"
+  },
+  "G1-911": {
+    "title": "La balanza: pesa más, pesa menos, pesa igual",
+    "instruction": "Mira los platos de la balanza y completa las oraciones.",
+    "printTitle": "La balanza: pesa más, pesa menos, pesa igual"
+  },
+  "K-164": {
+    "title": "Comparar longitudes: el listón mensajero",
+    "instruction": "Mira los listones estirados y compara los caminos.",
+    "printTitle": "Comparar longitudes: el listón mensajero"
+  },
+  "K-165": {
+    "title": "¿Cuál pesa más? Comparar con las manos",
+    "instruction": "El brazo que baja lleva lo más pesado. Mira y encierra.",
+    "printTitle": "¿Cuál pesa más? Comparar con las manos"
   }
 }

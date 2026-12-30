@@ -83,7 +83,7 @@ const LANGUAGES = {
     week: { re: /\b(?:de|em|para) (\d+) semanas?(?!\p{L})/iu, say: (n, t) => ((/\b(de|em|para) \d+ semana/iu.exec(t || '') || [])[1] || 'de') + ' ' + n + (n === 1 ? ' semana' : ' semanas'), mention: /(?:\d|(?<!\p{L})(?:uma|duas|três|quatro|cinco|seis|sete|oito|nove|dez)) semanas?(?!\p{L})/iu },
     wholeYear: /(?<!não cobre )(?<!não para )(?<!\p{L})(?:(?:todo o|o) ano (?:letivo )?(?:todo|inteiro|completo)|todo o ano(?: letivo)?|ano (?:letivo )?(?:inteiro|completo))(?!\p{L})/iu,
     pageForAll: /folha (?:comum|para todos|de todos|da turma toda)/iu,
-    gradeTail: '(?:[1-9]\\.?[ºo°] ?(?:(?:e|ao|-|–) ?[1-9]\\.?[ºo°] ?)?anos?|(?:primeiro|segundo|terceiro|quarto) ano|educação infantil|pré-escola|pré-escolar|jardim(?: de infância)?|anos iniciais|ensino fundamental)', prepositions: 'do|no|para o|para a|para|de|da|na|em|o|a|ao|atividade',
+    gradeTail: '(?:[1-9]\\.?[ºo°] ?(?:(?:e|ao|-|–) ?[1-9]\\.?[ºo°] ?)?anos?|(?:primeiro|segundo|terceiro|quarto) ano|educação infantil|pré-escola|pré-escolar|jardim (?:de infância|I{1,2}|[1-3])|anos iniciais|ensino fundamental)', prepositions: 'do|no|para o|para a|para|de|da|na|em|o|a|ao|atividade',
     holiday: ['natal', 'arvore-de-natal', 'papai-noel', 'pascoa', 'ovos-de-pascoa', 'dia-dos-namorados', 'halloween', '4-de-julho', 'dia-de-acao-de-gracas', 'acao-de-gracas', 'festa-junina', 'sao-joao', 'carnaval', 'dia-das-maes', 'dia-dos-pais', 'dia-das-criancas', 'ano-novo', 'dia-das-bruxas'],
     seasonWords: { winter: ['inverno', 'neve'], spring: ['primavera'], summer: ['verao'], autumn: ['outono'] },
     // 200 days of class; February to December with a break of two weeks in July

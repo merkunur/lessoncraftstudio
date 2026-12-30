@@ -29,7 +29,7 @@ module.exports = require('./_lanes.js').language({
   title: (S, G, when) => what(S, G) + ', ' + G.word + ': ' + when,
   metaTitles: (S, G, when) => [what(S, G) + ', ' + G.word + ', ' + when, what(S, G) + ', ' + G.short + ', ' + when, what(S, G) + ', ' + G.short + ', ' + brief(when)],
   metaDescriptions: (S, G, when, n, w) => {
-    const a = what(S, G) + ', ' + G.short + ', ' + when + ': 45 minutos, 2 fichas y ' + (n - 2) + ' fichas extra, ' + known(G, w) + '. ';
+    const a = what(S, G) + ', ' + G.short + ', ' + when + ': 45 minutos, 2 hojas y ' + (n - 2) + ' hojas extra, ' + known(G, w) + '. ';
     return [a + 'Con guía paso a paso para el suplente. Imprime y reparte.', a + 'Con guía paso a paso para el suplente.', a + 'Con guía para el suplente.', a + 'Con guía.'];
   },
 });

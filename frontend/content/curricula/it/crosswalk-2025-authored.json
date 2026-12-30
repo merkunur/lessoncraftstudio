@@ -19190,6 +19190,28 @@
     }
    ],
    "why": "C’è and ci sono are written with the apostrophe and the accent in the right place; false sentences are found and written again."
+  },
+  "1:open-closed-lines": {
+   "rows": [
+    {
+     "id": "MAT25.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT25.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child describes a line by one property (open or closed), names the inner and the outer region and draws lines of both kinds."
+  },
+  "1:abacus-tens-ones": {
+   "rows": [
+    {
+     "id": "MAT25.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Numbers to 30 are read from the two rods of the abacus, drawn on them and written with their tens and ones."
   }
  }
 }

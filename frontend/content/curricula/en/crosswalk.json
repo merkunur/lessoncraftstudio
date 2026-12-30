@@ -1295,6 +1295,16 @@
    "none": "the point names no standard of these documents (\"DE BY M1/2.2.1.1 / SN MA.1-2.1.1.1 / MA.1-2.1.1.3\")",
    "by": "code"
   },
+  "1:open-closed-lines": {
+   "rows": [
+    {
+     "id": "1.G.A",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "code"
+  },
   "1:plan-of-the-classroom": {
    "rows": [
     {
@@ -1710,6 +1720,16 @@
     }
    ],
    "by": "review"
+  },
+  "1:abacus-tens-ones": {
+   "rows": [
+    {
+     "id": "1.NBT.B.2",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "code"
   },
   "1:number-words": {
    "rows": [

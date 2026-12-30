@@ -768,6 +768,12 @@
   ],
   "1:there-is-there-are": [
    "1:accents"
+  ],
+  "1:open-closed-lines": [
+   "1:position-words-in-pictures"
+  ],
+  "1:abacus-tens-ones": [
+   "1:tens-and-ones"
   ]
  }
 }

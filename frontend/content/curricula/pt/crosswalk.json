@@ -1954,6 +1954,10 @@
    ],
    "by": "authored"
   },
+  "1:open-closed-lines": {
+   "none": "The page follows the Italian class 1 (linee aperte e chiuse; abaco with da and u); this country's goals are served by its own pages on lines and on tens and ones.",
+   "by": "authored"
+  },
   "1:plan-of-the-classroom": {
    "rows": [
     {
@@ -2517,6 +2521,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "1:abacus-tens-ones": {
+   "none": "The page follows the Italian class 1 (linee aperte e chiuse; abaco with da and u); this country's goals are served by its own pages on lines and on tens and ones.",
    "by": "authored"
   },
   "1:number-words": {

@@ -2987,6 +2987,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-31 (1): Italian reading, writing and speaking for class 3 live (65 types, 975 sheets)
+
+- it-lit-3 (PI5): 36 musts, 63 shoulds, one fix round, 55 more faults of the same kinds found by the builder; two new points (summary, diary page). All italiano sheets (3 anni to class 3) are live: 389 types with maths for 3 anni to class 1, 6,120 sheets.
+- it-mat-2 (PM2a, 29 types) reviewed: 15 musts, 48 shoulds, no wrong key; in its fix round. it-mat-3 (PM2b, 52 types) is being written. Rules 35 to 38 of `stage-p/briefs/IT-COMMON.md` (a result to find stands nowhere else on the page).
+- Shared fault cured: a type made of another one (`{ ...base }`) showed the base type's native page when built after it (`lib/native-pages.js`, self test). Measured: 11,452 native pages unchanged; only G1-365 and G2-348 in Swedish could have been hit, their live pages are right.
+
 ## 2026-12-30 (10): Italian spelling, grammar and words for classes 2 and 3 live (80 types, 1,200 sheets)
 
 - it-lit-23 (PI4): 66 musts, 55 shoulds, one fix round; machine check "the page prints its own answer" over all copies in its gate. Three new points (apostrophe, joined prepositions, colon and semicolon).

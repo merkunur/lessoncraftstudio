@@ -1005,6 +1005,81 @@
     }
    ],
    "why": "The child asks an adult about the working day and writes down the answers."
+  },
+  "3:good-working-day": {
+   "rows": [
+    {
+     "id": "UJ.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Three working days are read and compared, and the child says what makes a working day good."
+  },
+  "3:my-future-goal": {
+   "rows": [
+    {
+     "id": "UJ.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child describes a dream and the first small steps towards it."
+  },
+  "3:adam-and-eve": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The story of Adam and Eve is retold and talked about."
+  },
+  "3:easter-days": {
+   "rows": [
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The days of Easter in order, with the story of each day."
+  },
+  "3:lords-prayer": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The words of the Lord's Prayer, where it is said and what its lines mean."
+  },
+  "3:grundtvig-hymns": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hymns of Grundtvig and what he meant for church and school in Denmark."
+  },
+  "3:church-wall-paintings": {
+   "rows": [
+    {
+     "id": "KRI.3.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "KRI.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The wall paintings of Danish churches are read: which Bible story do they tell."
   }
  }
 }

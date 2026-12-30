@@ -20481,6 +20481,10 @@
    ],
    "by": "authored"
   },
+  "3:candles-in-the-window": {
+   "none": "the Danish custom of 4 May, used to show how people use history; goals here about how history is used are carried by the points on what a place remembers and on primary sources",
+   "by": "authored"
+  },
   "3:who-made-a-source": {
    "rows": [
     {
@@ -20609,6 +20613,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:constitution-1849": {
+   "none": "the Danish constitution; goals here about how the country is governed are carried by the point on parliament, government and king or president",
+   "by": "authored"
+  },
   "3:eidsvoll-1814": {
    "rows": [
     {
@@ -20653,6 +20661,10 @@
   },
   "3:craft-to-factory": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:school-act-1814": {
+   "none": "the Danish school act; goals here about school long ago are carried by the points on then and now and on child labour",
    "by": "authored"
   },
   "3:child-labour-law": {
@@ -20707,6 +20719,14 @@
   },
   "3:jobs-for-everyone": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:good-working-day": {
+   "none": "the Danish compulsory topic uddannelse og job; goals here about work are carried by the points on jobs for everyone and on wants and needs",
+   "by": "authored"
+  },
+  "3:my-future-goal": {
+   "none": "the Danish compulsory topic uddannelse og job (ways after 9. klasse); goals here about setting a goal are carried by the points on goals and learning",
    "by": "authored"
   },
   "3:barter-or-money": {
@@ -20962,6 +20982,10 @@
    ],
    "by": "authored"
   },
+  "3:kitchen-midden-ertebolle": {
+   "none": "a Danish site; goals here about hunters and how archaeologists work are carried by the points on the Stone Age and on sources",
+   "by": "authored"
+  },
   "3:hunebedden": {
    "rows": [
     {
@@ -21102,6 +21126,10 @@
    "none": "no Norwegian competence goal registered here asks for Mikael Agricola and the first books in Finnish",
    "by": "authored"
   },
+  "3:reformation-1536": {
+   "none": "the Reformation in Denmark; goals here about the Reformation are carried by the country's own points on history and religion",
+   "by": "authored"
+  },
   "3:bronze-age-rock-carvings": {
    "rows": [
     {
@@ -21115,6 +21143,10 @@
      "grade": "3-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:sun-chariot-and-egtved-girl": {
+   "none": "two Danish finds; goals here about the Bronze Age are carried by the point on Bronze Age rock carvings and the country's own finds",
    "by": "authored"
   },
   "3:finnish-rock-paintings": {
@@ -21135,6 +21167,18 @@
      "grade": "3-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:ribe-market-viking-age": {
+   "none": "the oldest Danish town; goals here about the Viking Age are carried by the point on the Vikings' journeys and myths",
+   "by": "authored"
+  },
+  "3:ansgar-and-harald": {
+   "none": "how the Danish kingdom became Christian; goals here about the first Christians of this country are carried by its own points",
+   "by": "authored"
+  },
+  "3:jelling-stones": {
+   "none": "the Danish rune stones; goals here about rune stones are carried by the point on runes",
    "by": "authored"
   },
   "3:vikings-journeys-and-myths": {
@@ -21506,6 +21550,10 @@
    "by": "authored",
    "noneSchool": "its goals stand in the KRLE plan of this registry, mapped in a file of its own; no goal of the other subjects of the first classes asks for it"
   },
+  "3:adam-and-eve": {
+   "none": "made for the Danish subject kristendomskundskab, where the Bible stories are told one by one; goals here about stories of the religions are carried by the points on the three religions and on the parables",
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -21529,6 +21577,18 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:easter-days": {
+   "none": "made for the Danish subject kristendomskundskab; goals here about Easter are carried by the points on the feasts of the religions",
+   "by": "authored"
+  },
+  "3:lords-prayer": {
+   "none": "made for the Danish subject kristendomskundskab (the text used in the Danish church); goals here about prayer and holy texts are carried by the point on the three religions",
+   "by": "authored"
+  },
+  "3:grundtvig-hymns": {
+   "none": "a hymn of the Danish hymn book for the Danish subject kristendomskundskab; goals here about songs and the culture of the country are carried by its own points",
    "by": "authored"
   },
   "3:muhammad-and-the-quran": {
@@ -21624,6 +21684,10 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "3:church-wall-paintings": {
+   "none": "medieval wall paintings in Danish village churches; goals here about stories of the religions and old pictures are carried by the points on the feasts and on pictures then and now",
+   "by": "authored"
   },
   "3:citizens-take-part": {
    "none": "not yet read against this curriculum",
@@ -23501,6 +23565,10 @@
      "grade": "3-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:recovery-position": {
+   "none": "first aid with the Danish number and the steps of Red Cross Denmark; goals here about first aid are carried by the points on small injuries and on calling for help",
    "by": "authored"
   },
   "3:signs-of-poisoning": {

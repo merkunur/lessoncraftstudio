@@ -91,3 +91,4 @@ One line per defect: language · page or picture · what is wrong · the correct
   - es · correction batch of the Mexican session: `lcs-stage-d/stage-p/es/defects-seen.md`. Found 2026-12-30.
   - fi · G3 page about the year and the seasons (drawing `vuodet` in types/_shared/native/_fi-world-3s-art2.js): the two arrows on the path of the Earth point up and down; turn them along the path as `PIL` in _da-world-3n-art3.js does. Found 2026-12-30.
   - da, sv, no, nl, fi · drawing `3:mix-olja` (oil in water, grade 2) looks like a burning candle: clear yellow layer in a glass. Found 2026-12-30.
+  - da, it, es, pt · sheets built before 28 December 2026 carry the credit line "Made with LessonCraftStudio.com" in English at the foot (page/shell.js speaks every language since then): renewed when a sheet is rebuilt anyway, or all together in the long build after pt-BR. Found 2026-12-30.

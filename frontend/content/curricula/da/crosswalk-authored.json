@@ -15736,7 +15736,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "The child orders how to help somebody in the water without going in: call, lie down, reach out something long and hold on, and writes what to say to the emergency number.",
+   "why": "The child orders how to help somebody in the water without going in: ring the emergency number, stay on land, throw something that floats, and writes what to say in the call.",
    "review": "new-2, read against the goal texts and the pages 2026-12-22"
   },
   "2:dictation": {
@@ -20928,6 +20928,126 @@
    "why": "The four steps of first aid are put in order and used on small cases in the school yard.",
    "review": "da-world-2-3 pages, 2026-12-30"
   },
+  "3:recovery-position": {
+   "rows": [
+    {
+     "id": "FAE.3.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the steps of the recovery position and decides when it is needed.",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:candles-in-the-window": {
+   "rows": [
+    {
+     "id": "HIS.4.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HIS.4.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The candles of the evening of 4 May: why people still light them, and what they remember.",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:constitution-1849": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HIS.4.K2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What changed for people with the constitution of 1849, who could vote and who could not yet.",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:school-act-1814": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "School for children in 1814 is compared with the child's own school day.",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:kitchen-midden-ertebolle": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HIS.4.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What a heap of shells can tell: finds are read as sources of how people lived.",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:reformation-1536": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What the reformation of 1536 changed in church and in everyday life.",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:sun-chariot-and-egtved-girl": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Two finds of the Bronze Age are read as sources: what they tell and what they do not.",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:ribe-market-viking-age": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Goods and trades at the market of Ribe in the Viking Age, and who was free and who was not.",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:ansgar-and-harald": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HIS.4.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How Christianity came to Denmark in order, and what we know from sources and what people tell.",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:jelling-stones": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HIS.4.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The runes of the Jelling stones are read as a source, and why the stones still matter.",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
   "2:joseph-and-his-brothers": {
    "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
    "review": "da-world-2-3 pages, 2026-12-30"
@@ -20957,6 +21077,34 @@
    "review": "da-world-2-3 pages, 2026-12-30"
   },
   "2:interview-a-worker": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:good-working-day": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:my-future-goal": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:adam-and-eve": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:easter-days": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:lords-prayer": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:grundtvig-hymns": {
+   "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
+   "review": "da-world-2-3 pages, 2026-12-30"
+  },
+  "3:church-wall-paintings": {
    "none": "no goal of the documents registered in this file; the subject kristendomskundskab or uddannelse og job carries it, see crosswalk-kristendom-authored.json",
    "review": "da-world-2-3 pages, 2026-12-30"
   }

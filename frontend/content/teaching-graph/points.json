@@ -38529,6 +38529,26 @@
    "prerequisites": []
   },
   {
+   "id": "3:candles-in-the-window",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Name ways in which people use history: remember, name, tell and show",
+   "code": "READINESS:candles-in-the-window",
+   "types": [
+    "G2-015"
+   ],
+   "families": [
+    "sorting-categories"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 308,
+   "prerequisites": []
+  },
+  {
    "id": "3:who-made-a-source",
    "grade": "3",
    "subject": "social",
@@ -38546,7 +38566,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 308,
+   "order": 309,
    "prerequisites": []
   },
   {
@@ -38566,7 +38586,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 309,
+   "order": 310,
    "prerequisites": []
   },
   {
@@ -38586,7 +38606,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 310,
+   "order": 311,
    "prerequisites": []
   },
   {
@@ -38606,7 +38626,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 311,
+   "order": 312,
    "prerequisites": []
   },
   {
@@ -38626,7 +38646,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 312,
+   "order": 313,
    "prerequisites": []
   },
   {
@@ -38646,7 +38666,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 313,
+   "order": 314,
    "prerequisites": []
   },
   {
@@ -38667,7 +38687,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 314,
+   "order": 315,
    "prerequisites": []
   },
   {
@@ -38687,7 +38707,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 315,
+   "order": 316,
    "prerequisites": []
   },
   {
@@ -38707,7 +38727,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 316,
+   "order": 317,
    "prerequisites": []
   },
   {
@@ -38727,7 +38747,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 317,
+   "order": 318,
    "prerequisites": []
   },
   {
@@ -38747,7 +38767,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 318,
+   "order": 319,
    "prerequisites": []
   },
   {
@@ -38767,7 +38787,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 319,
+   "order": 320,
    "prerequisites": []
   },
   {
@@ -38787,7 +38807,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 320,
+   "order": 321,
    "prerequisites": []
   },
   {
@@ -38807,7 +38827,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 321,
+   "order": 322,
    "prerequisites": []
   },
   {
@@ -38827,7 +38847,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 322,
+   "order": 323,
    "prerequisites": []
   },
   {
@@ -38847,7 +38867,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 323,
+   "order": 324,
+   "prerequisites": []
+  },
+  {
+   "id": "3:constitution-1849",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell what changed with the constitution of 1849 and who could vote then and now",
+   "code": "READINESS:constitution-1849",
+   "types": [
+    "G3-243"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 325,
    "prerequisites": []
   },
   {
@@ -38867,7 +38907,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 324,
+   "order": 326,
    "prerequisites": []
   },
   {
@@ -38887,7 +38927,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 325,
+   "order": 327,
    "prerequisites": []
   },
   {
@@ -38907,7 +38947,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 326,
+   "order": 328,
    "prerequisites": []
   },
   {
@@ -38927,7 +38967,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 327,
+   "order": 329,
    "prerequisites": []
   },
   {
@@ -38947,7 +38987,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 328,
+   "order": 330,
    "prerequisites": []
   },
   {
@@ -38967,7 +39007,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 329,
+   "order": 331,
+   "prerequisites": []
+  },
+  {
+   "id": "3:school-act-1814",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell what the school act of 1814 asked for and compare it with school today",
+   "code": "READINESS:school-act-1814",
+   "types": [
+    "G3-194"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 332,
    "prerequisites": []
   },
   {
@@ -38987,7 +39047,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 330,
+   "order": 333,
    "prerequisites": []
   },
   {
@@ -39007,7 +39067,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 331,
+   "order": 334,
    "prerequisites": []
   },
   {
@@ -39027,7 +39087,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 332,
+   "order": 335,
    "prerequisites": []
   },
   {
@@ -39047,7 +39107,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 333,
+   "order": 336,
+   "prerequisites": []
+  },
+  {
+   "id": "3:good-working-day",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read about three working days, fill in a table and say what makes a good working day",
+   "code": "READINESS:good-working-day",
+   "types": [
+    "G2-049"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 337,
+   "prerequisites": []
+  },
+  {
+   "id": "3:my-future-goal",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Write what I am good at and would like to try, and take a first small step toward a goal",
+   "code": "READINESS:my-future-goal",
+   "types": [
+    "G2-050"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 338,
    "prerequisites": []
   },
   {
@@ -39067,7 +39167,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 334,
+   "order": 339,
    "prerequisites": []
   },
   {
@@ -39087,7 +39187,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 335,
+   "order": 340,
    "prerequisites": []
   },
   {
@@ -39107,7 +39207,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 336,
+   "order": 341,
    "prerequisites": []
   },
   {
@@ -39127,7 +39227,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 337,
+   "order": 342,
    "prerequisites": []
   },
   {
@@ -39147,7 +39247,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 338,
+   "order": 343,
    "prerequisites": []
   },
   {
@@ -39167,7 +39267,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 339,
+   "order": 344,
    "prerequisites": []
   },
   {
@@ -39187,7 +39287,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 340,
+   "order": 345,
    "prerequisites": []
   },
   {
@@ -39206,7 +39306,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 341,
+   "order": 346,
    "prerequisites": []
   },
   {
@@ -39226,7 +39326,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 342,
+   "order": 347,
    "prerequisites": []
   },
   {
@@ -39246,7 +39346,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 343,
+   "order": 348,
    "prerequisites": []
   },
   {
@@ -39266,7 +39366,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 344,
+   "order": 349,
    "prerequisites": []
   },
   {
@@ -39286,7 +39386,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 345,
+   "order": 350,
    "prerequisites": []
   },
   {
@@ -39306,7 +39406,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 346,
+   "order": 351,
    "prerequisites": []
   },
   {
@@ -39326,7 +39426,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 347,
+   "order": 352,
    "prerequisites": []
   },
   {
@@ -39346,7 +39446,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 348,
+   "order": 353,
    "prerequisites": []
   },
   {
@@ -39367,7 +39467,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 349,
+   "order": 354,
    "prerequisites": []
   },
   {
@@ -39387,7 +39487,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 350,
+   "order": 355,
    "prerequisites": []
   },
   {
@@ -39407,7 +39507,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 351,
+   "order": 356,
    "prerequisites": []
   },
   {
@@ -39427,7 +39527,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 352,
+   "order": 357,
    "prerequisites": []
   },
   {
@@ -39446,7 +39546,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 353,
+   "order": 358,
    "prerequisites": []
   },
   {
@@ -39465,7 +39565,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 354,
+   "order": 359,
    "prerequisites": []
   },
   {
@@ -39485,7 +39585,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 355,
+   "order": 360,
    "prerequisites": []
   },
   {
@@ -39505,7 +39605,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 356,
+   "order": 361,
    "prerequisites": []
   },
   {
@@ -39525,7 +39625,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 357,
+   "order": 362,
    "prerequisites": []
   },
   {
@@ -39545,7 +39645,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 358,
+   "order": 363,
+   "prerequisites": []
+  },
+  {
+   "id": "3:kitchen-midden-ertebolle",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read a cut through a kitchen midden and tell what the finds show and what they cannot show",
+   "code": "READINESS:kitchen-midden-ertebolle",
+   "types": [
+    "G3-229"
+   ],
+   "families": [
+    "matching"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 364,
    "prerequisites": []
   },
   {
@@ -39565,7 +39685,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 359,
+   "order": 365,
    "prerequisites": []
   },
   {
@@ -39585,7 +39705,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 360,
+   "order": 366,
    "prerequisites": []
   },
   {
@@ -39605,7 +39725,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 361,
+   "order": 367,
    "prerequisites": []
   },
   {
@@ -39625,7 +39745,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 362,
+   "order": 368,
    "prerequisites": []
   },
   {
@@ -39645,7 +39765,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 363,
+   "order": 369,
    "prerequisites": []
   },
   {
@@ -39665,7 +39785,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 364,
+   "order": 370,
    "prerequisites": []
   },
   {
@@ -39685,7 +39805,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 365,
+   "order": 371,
    "prerequisites": []
   },
   {
@@ -39705,7 +39825,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 366,
+   "order": 372,
    "prerequisites": []
   },
   {
@@ -39725,7 +39845,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 367,
+   "order": 373,
    "prerequisites": []
   },
   {
@@ -39745,7 +39865,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 368,
+   "order": 374,
    "prerequisites": []
   },
   {
@@ -39765,7 +39885,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 369,
+   "order": 375,
    "prerequisites": []
   },
   {
@@ -39785,7 +39905,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 370,
+   "order": 376,
    "prerequisites": []
   },
   {
@@ -39805,7 +39925,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 371,
+   "order": 377,
    "prerequisites": []
   },
   {
@@ -39825,7 +39945,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 372,
+   "order": 378,
    "prerequisites": []
   },
   {
@@ -39845,7 +39965,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 373,
+   "order": 379,
    "prerequisites": []
   },
   {
@@ -39865,7 +39985,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 374,
+   "order": 380,
    "prerequisites": []
   },
   {
@@ -39884,7 +40004,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 375,
+   "order": 381,
    "prerequisites": []
   },
   {
@@ -39903,7 +40023,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 376,
+   "order": 382,
    "prerequisites": []
   },
   {
@@ -39922,7 +40042,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 377,
+   "order": 383,
    "prerequisites": []
   },
   {
@@ -39942,7 +40062,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 378,
+   "order": 384,
+   "prerequisites": []
+  },
+  {
+   "id": "3:reformation-1536",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Compare a village church before and after 1536 and explain why Danish in church was new",
+   "code": "READINESS:reformation-1536",
+   "types": [
+    "G3-167"
+   ],
+   "families": [
+    "visual-discrimination"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 385,
    "prerequisites": []
   },
   {
@@ -39962,7 +40102,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 379,
+   "order": 386,
+   "prerequisites": []
+  },
+  {
+   "id": "3:sun-chariot-and-egtved-girl",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell how the Sun Chariot and the Egtved Girl were found and what they tell about the Bronze Age",
+   "code": "READINESS:sun-chariot-and-egtved-girl",
+   "types": [
+    "G3-199"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 387,
    "prerequisites": []
   },
   {
@@ -39982,7 +40142,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 380,
+   "order": 388,
    "prerequisites": []
   },
   {
@@ -40002,7 +40162,67 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 381,
+   "order": 389,
+   "prerequisites": []
+  },
+  {
+   "id": "3:ribe-market-viking-age",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Find goods and trades at a Viking Age market in Ribe and explain who was free and who was not",
+   "code": "READINESS:ribe-market-viking-age",
+   "types": [
+    "G3-198"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 390,
+   "prerequisites": []
+  },
+  {
+   "id": "3:ansgar-and-harald",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Put the coming of Christianity to Denmark in order and tell apart what we know and what people tell",
+   "code": "READINESS:ansgar-and-harald",
+   "types": [
+    "G3-046"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 391,
+   "prerequisites": []
+  },
+  {
+   "id": "3:jelling-stones",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read what the two Jelling stones say, find who had them raised and ask why a king writes about himself",
+   "code": "READINESS:jelling-stones",
+   "types": [
+    "G3-242"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 392,
    "prerequisites": []
   },
   {
@@ -40022,7 +40242,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 382,
+   "order": 393,
    "prerequisites": []
   },
   {
@@ -40042,7 +40262,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 383,
+   "order": 394,
    "prerequisites": []
   },
   {
@@ -40062,7 +40282,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 384,
+   "order": 395,
    "prerequisites": []
   },
   {
@@ -40082,7 +40302,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 385,
+   "order": 396,
    "prerequisites": []
   },
   {
@@ -40102,7 +40322,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 386,
+   "order": 397,
    "prerequisites": []
   },
   {
@@ -40122,7 +40342,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 387,
+   "order": 398,
    "prerequisites": []
   },
   {
@@ -40142,7 +40362,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 388,
+   "order": 399,
    "prerequisites": []
   },
   {
@@ -40162,7 +40382,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 389,
+   "order": 400,
    "prerequisites": []
   },
   {
@@ -40182,7 +40402,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 390,
+   "order": 401,
    "prerequisites": []
   },
   {
@@ -40202,7 +40422,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 391,
+   "order": 402,
    "prerequisites": []
   },
   {
@@ -40222,7 +40442,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 392,
+   "order": 403,
    "prerequisites": []
   },
   {
@@ -40242,7 +40462,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 393,
+   "order": 404,
    "prerequisites": []
   },
   {
@@ -40262,7 +40482,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 394,
+   "order": 405,
    "prerequisites": []
   },
   {
@@ -40282,7 +40502,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 395,
+   "order": 406,
    "prerequisites": []
   },
   {
@@ -40302,7 +40522,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 396,
+   "order": 407,
    "prerequisites": []
   },
   {
@@ -40322,7 +40542,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 397,
+   "order": 408,
    "prerequisites": []
   },
   {
@@ -40342,7 +40562,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 398,
+   "order": 409,
    "prerequisites": []
   },
   {
@@ -40362,7 +40582,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 399,
+   "order": 410,
    "prerequisites": []
   },
   {
@@ -40381,7 +40601,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 400,
+   "order": 411,
    "prerequisites": []
   },
   {
@@ -40401,7 +40621,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 401,
+   "order": 412,
    "prerequisites": []
   },
   {
@@ -40421,7 +40641,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 402,
+   "order": 413,
    "prerequisites": []
   },
   {
@@ -40441,7 +40661,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 403,
+   "order": 414,
    "prerequisites": []
   },
   {
@@ -40461,7 +40681,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 404,
+   "order": 415,
    "prerequisites": []
   },
   {
@@ -40481,7 +40701,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 405,
+   "order": 416,
    "prerequisites": []
   },
   {
@@ -40501,7 +40721,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 406,
+   "order": 417,
    "prerequisites": []
   },
   {
@@ -40521,7 +40741,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 407,
+   "order": 418,
+   "prerequisites": []
+  },
+  {
+   "id": "3:adam-and-eve",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell the story of Adam and Eve in order and talk about a bad conscience",
+   "code": "READINESS:adam-and-eve",
+   "types": [
+    "G2-042"
+   ],
+   "families": [
+    "story-sequencing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 419,
    "prerequisites": []
   },
   {
@@ -40541,7 +40781,67 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 408,
+   "order": 420,
+   "prerequisites": []
+  },
+  {
+   "id": "3:easter-days",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Put the days of Easter on a curve of feelings and tell what Christians believe about them",
+   "code": "READINESS:easter-days",
+   "types": [
+    "G2-044"
+   ],
+   "families": [
+    "story-sequencing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 421,
+   "prerequisites": []
+  },
+  {
+   "id": "3:lords-prayer",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read the Lord's Prayer sentence by sentence and say what the old words mean",
+   "code": "READINESS:lords-prayer",
+   "types": [
+    "G2-043"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 422,
+   "prerequisites": []
+  },
+  {
+   "id": "3:grundtvig-hymns",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Know who Grundtvig was, read a verse by him and explain old words in it",
+   "code": "READINESS:grundtvig-hymns",
+   "types": [
+    "G2-041"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 423,
    "prerequisites": []
   },
   {
@@ -40561,7 +40861,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 409,
+   "order": 424,
    "prerequisites": []
   },
   {
@@ -40581,7 +40881,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 410,
+   "order": 425,
    "prerequisites": []
   },
   {
@@ -40601,7 +40901,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 411,
+   "order": 426,
    "prerequisites": []
   },
   {
@@ -40621,7 +40921,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 412,
+   "order": 427,
    "prerequisites": []
   },
   {
@@ -40641,7 +40941,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 413,
+   "order": 428,
    "prerequisites": []
   },
   {
@@ -40661,7 +40961,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 414,
+   "order": 429,
    "prerequisites": []
   },
   {
@@ -40681,7 +40981,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 415,
+   "order": 430,
+   "prerequisites": []
+  },
+  {
+   "id": "3:church-wall-paintings",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Recognize Bible stories in medieval wall paintings, name the signs and draw a wall picture",
+   "code": "READINESS:church-wall-paintings",
+   "types": [
+    "G2-040"
+   ],
+   "families": [
+    "matching"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 431,
    "prerequisites": []
   },
   {
@@ -40701,7 +41021,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 416,
+   "order": 432,
    "prerequisites": []
   },
   {
@@ -40721,7 +41041,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 417,
+   "order": 433,
    "prerequisites": []
   },
   {
@@ -40741,7 +41061,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 418,
+   "order": 434,
    "prerequisites": []
   },
   {
@@ -40761,7 +41081,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 419,
+   "order": 435,
    "prerequisites": []
   },
   {
@@ -40781,7 +41101,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 420,
+   "order": 436,
    "prerequisites": []
   },
   {
@@ -40803,7 +41123,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 421,
+   "order": 437,
    "prerequisites": []
   },
   {
@@ -40823,7 +41143,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 422,
+   "order": 438,
    "prerequisites": []
   },
   {
@@ -40843,7 +41163,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 423,
+   "order": 439,
    "prerequisites": []
   },
   {
@@ -40863,7 +41183,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 424,
+   "order": 440,
    "prerequisites": []
   },
   {
@@ -44436,6 +44756,26 @@
    "prerequisites": []
   },
   {
+   "id": "3:recovery-position",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Put the steps of the recovery position in order and decide when it is needed",
+   "code": "READINESS:recovery-position",
+   "types": [
+    "G2-048"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 176,
+   "prerequisites": []
+  },
+  {
    "id": "3:signs-of-poisoning",
    "grade": "3",
    "subject": "health",
@@ -44452,7 +44792,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 176,
+   "order": 177,
    "prerequisites": []
   },
   {
@@ -44472,7 +44812,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 177,
+   "order": 178,
    "prerequisites": []
   },
   {
@@ -44492,7 +44832,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 178,
+   "order": 179,
    "prerequisites": []
   },
   {
@@ -44512,7 +44852,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 179,
+   "order": 180,
    "prerequisites": []
   },
   {
@@ -44532,7 +44872,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 180,
+   "order": 181,
    "prerequisites": []
   },
   {
@@ -44552,7 +44892,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 181,
+   "order": 182,
    "prerequisites": []
   },
   {
@@ -44572,7 +44912,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 182,
+   "order": 183,
    "prerequisites": []
   },
   {
@@ -44592,7 +44932,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 183,
+   "order": 184,
    "prerequisites": []
   },
   {
@@ -44612,7 +44952,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 184,
+   "order": 185,
    "prerequisites": []
   },
   {
@@ -44632,7 +44972,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 185,
+   "order": 186,
    "prerequisites": []
   },
   {
@@ -44652,7 +44992,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 186,
+   "order": 187,
    "prerequisites": []
   },
   {
@@ -44672,7 +45012,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 187,
+   "order": 188,
    "prerequisites": []
   },
   {
@@ -44692,7 +45032,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 188,
+   "order": 189,
    "prerequisites": []
   },
   {
@@ -44712,7 +45052,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 189,
+   "order": 190,
    "prerequisites": []
   },
   {
@@ -44732,7 +45072,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 190,
+   "order": 191,
    "prerequisites": []
   },
   {
@@ -44752,7 +45092,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 191,
+   "order": 192,
    "prerequisites": []
   },
   {
@@ -44772,7 +45112,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 192,
+   "order": 193,
    "prerequisites": []
   },
   {
@@ -44792,7 +45132,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 193,
+   "order": 194,
    "prerequisites": []
   },
   {
@@ -44812,7 +45152,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 194,
+   "order": 195,
    "prerequisites": []
   },
   {
@@ -44832,7 +45172,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 195,
+   "order": 196,
    "prerequisites": []
   },
   {
@@ -44852,7 +45192,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 196,
+   "order": 197,
    "prerequisites": []
   },
   {
@@ -44872,7 +45212,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 197,
+   "order": 198,
    "prerequisites": []
   },
   {
@@ -44892,7 +45232,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 198,
+   "order": 199,
    "prerequisites": []
   },
   {
@@ -44912,7 +45252,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 199,
+   "order": 200,
    "prerequisites": []
   },
   {
@@ -44932,7 +45272,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 200,
+   "order": 201,
    "prerequisites": []
   },
   {
@@ -44952,7 +45292,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 201,
+   "order": 202,
    "prerequisites": []
   },
   {
@@ -44972,7 +45312,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 202,
+   "order": 203,
    "prerequisites": []
   },
   {
@@ -44992,7 +45332,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 203,
+   "order": 204,
    "prerequisites": []
   },
   {
@@ -45012,7 +45352,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 204,
+   "order": 205,
    "prerequisites": []
   },
   {
@@ -45032,7 +45372,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 205,
+   "order": 206,
    "prerequisites": []
   },
   {
@@ -45052,7 +45392,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 206,
+   "order": 207,
    "prerequisites": []
   },
   {
@@ -45072,7 +45412,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 207,
+   "order": 208,
    "prerequisites": []
   },
   {
@@ -45092,7 +45432,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 208,
+   "order": 209,
    "prerequisites": []
   },
   {
@@ -45112,7 +45452,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 209,
+   "order": 210,
    "prerequisites": []
   },
   {
@@ -45132,7 +45472,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 210,
+   "order": 211,
    "prerequisites": []
   },
   {
@@ -45152,7 +45492,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 211,
+   "order": 212,
    "prerequisites": []
   },
   {
@@ -45172,7 +45512,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 212,
+   "order": 213,
    "prerequisites": []
   },
   {
@@ -45192,7 +45532,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 213,
+   "order": 214,
    "prerequisites": []
   },
   {
@@ -45212,7 +45552,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 214,
+   "order": 215,
    "prerequisites": []
   },
   {

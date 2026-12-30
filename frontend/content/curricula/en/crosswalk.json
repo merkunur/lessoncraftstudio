@@ -16409,6 +16409,10 @@
    ],
    "by": "review"
   },
+  "3:candles-in-the-window": {
+   "none": "the point names no standard of these documents (\"READINESS:candles-in-the-window\")",
+   "by": "code"
+  },
   "3:who-made-a-source": {
    "rows": [
     {
@@ -16559,6 +16563,10 @@
    ],
    "by": "review"
   },
+  "3:constitution-1849": {
+   "none": "the point names no standard of these documents (\"READINESS:constitution-1849\")",
+   "by": "code"
+  },
   "3:eidsvoll-1814": {
    "rows": [
     {
@@ -16613,6 +16621,10 @@
    "none": "the point names no standard of these documents (\"DE:craft-to-factory\")",
    "by": "code"
   },
+  "3:school-act-1814": {
+   "none": "the point names no standard of these documents (\"READINESS:school-act-1814\")",
+   "by": "code"
+  },
   "3:child-labour-law": {
    "rows": [
     {
@@ -16649,6 +16661,14 @@
   },
   "3:jobs-for-everyone": {
    "none": "the point names no standard of these documents (\"DE:jobs-for-everyone\")",
+   "by": "code"
+  },
+  "3:good-working-day": {
+   "none": "the point names no standard of these documents (\"READINESS:good-working-day\")",
+   "by": "code"
+  },
+  "3:my-future-goal": {
+   "none": "the point names no standard of these documents (\"READINESS:my-future-goal\")",
    "by": "code"
   },
   "3:barter-or-money": {
@@ -16894,6 +16914,10 @@
    "none": "the point names no standard of these documents (\"READINESS:stone-age\")",
    "by": "code"
   },
+  "3:kitchen-midden-ertebolle": {
+   "none": "the point names no standard of these documents (\"READINESS:kitchen-midden-ertebolle\")",
+   "by": "code"
+  },
   "3:hunebedden": {
    "rows": [
     {
@@ -17102,8 +17126,16 @@
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for Mikael Agricola and the first books in Finnish",
    "by": "review"
   },
+  "3:reformation-1536": {
+   "none": "the point names no standard of these documents (\"READINESS:reformation-1536\")",
+   "by": "code"
+  },
   "3:bronze-age-rock-carvings": {
    "none": "the point names no standard of these documents (\"READINESS:bronze-age-rock-carvings\")",
+   "by": "code"
+  },
+  "3:sun-chariot-and-egtved-girl": {
+   "none": "the point names no standard of these documents (\"READINESS:sun-chariot-and-egtved-girl\")",
    "by": "code"
   },
   "3:finnish-rock-paintings": {
@@ -17123,6 +17155,18 @@
   },
   "3:runes-younger-futhark": {
    "none": "the point names no standard of these documents (\"READINESS:runes-younger-futhark\")",
+   "by": "code"
+  },
+  "3:ribe-market-viking-age": {
+   "none": "the point names no standard of these documents (\"READINESS:ribe-market-viking-age\")",
+   "by": "code"
+  },
+  "3:ansgar-and-harald": {
+   "none": "the point names no standard of these documents (\"READINESS:ansgar-and-harald\")",
+   "by": "code"
+  },
+  "3:jelling-stones": {
+   "none": "the point names no standard of these documents (\"READINESS:jelling-stones\")",
    "by": "code"
   },
   "3:vikings-journeys-and-myths": {
@@ -17316,6 +17360,10 @@
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for Judaism, Christianity and Islam",
    "by": "review"
   },
+  "3:adam-and-eve": {
+   "none": "the point names no standard of these documents (\"READINESS:adam-and-eve\")",
+   "by": "code"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -17325,6 +17373,18 @@
     }
    ],
    "by": "review"
+  },
+  "3:easter-days": {
+   "none": "the point names no standard of these documents (\"READINESS:easter-days\")",
+   "by": "code"
+  },
+  "3:lords-prayer": {
+   "none": "the point names no standard of these documents (\"READINESS:lords-prayer\")",
+   "by": "code"
+  },
+  "3:grundtvig-hymns": {
+   "none": "the point names no standard of these documents (\"READINESS:grundtvig-hymns\")",
+   "by": "code"
   },
   "3:muhammad-and-the-quran": {
    "none": "no goal of the documents registered here names religions or festivals",
@@ -17353,6 +17413,10 @@
   "3:art-in-religions": {
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for art and patterns of the religions",
    "by": "review"
+  },
+  "3:church-wall-paintings": {
+   "none": "the point names no standard of these documents (\"READINESS:church-wall-paintings\")",
+   "by": "code"
   },
   "3:citizens-take-part": {
    "rows": [
@@ -19187,6 +19251,10 @@
   },
   "3:first-aid-small-injuries": {
    "none": "the point names no standard of these documents (\"DE:first-aid-small-injuries\")",
+   "by": "code"
+  },
+  "3:recovery-position": {
+   "none": "the point names no standard of these documents (\"READINESS:recovery-position\")",
    "by": "code"
   },
   "3:signs-of-poisoning": {

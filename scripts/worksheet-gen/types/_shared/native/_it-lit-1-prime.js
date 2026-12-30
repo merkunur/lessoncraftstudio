@@ -259,7 +259,7 @@ const doppie = ({ level, v }, rng) => {
   if (level === 2) {
     const l = V(DD, 6, v, 'g');
     h += sec('Quale doppia manca? Cerchiala.', () => P.gap(rng, l.map((q, i) => [...q, ...wrongD(q[2], v + i)]), { n: 3, h: 88 }));
-    h += sec('Dividi le parole in sillabe: scrivi una sillaba in ogni casella.', () => P.scrivi(P.libere(w('pizza palla mucca penna gatto zucca gallo letto gonna bottone cavallo cappello'), 4, v, 's', l.map((q) => q[0]))));
+    h += sec('Dividi le parole in sillabe: scrivi una sillaba in ogni casella.', () => P.scrivi(P.libere(w('mucca penna zucca gallo letto gonna bottone cavallo cappello tetto'), 4, v, 's', l.map((q) => q[0]))));
     return h;
   }
   const l = V(LA, 6, v, 'l'); 

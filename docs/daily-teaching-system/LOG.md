@@ -2987,6 +2987,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-30 (10): Italian spelling, grammar and words for classes 2 and 3 live (80 types, 1,200 sheets)
+
+- it-lit-23 (PI4): 66 musts, 55 shoulds, one fix round; machine check "the page prints its own answer" over all copies in its gate. Three new points (apostrophe, joined prepositions, colon and semicolon).
+- The same search over the live batches it-lit-1 and it-lit-12 (`stage-p/publish/m/answer-in-text.js`): ten real cases, 34 sheets renewed in place. it-lit-k is read aloud, it-mat-1 has numbers: no run needed.
+- it-lit-3 (PI5, class 3, 65 types) reviewed: 36 musts, 63 shoulds, in its fix round. Rules 31 to 34 of `stage-p/briefs/IT-COMMON.md`. it-mat-2 (PM2a, class 2, 29 types) is being written.
+- Pictures to redraw (library, all languages): the octopus has six arms, the firefly looks like a wasp.
+
 ## 2026-12-30 (9): Italian mathematics for 3 to 5 anni and class 1 live (62 types, 930 sheets)
 
 - it-mat-1 (PM1): 6 musts, 62 shoulds, one fix round; two new points (open and closed lines, abacus). The five types of the workshop (G1-453, 482, 471, 540, 542) had no live Italian page: measured on the server, published as new.

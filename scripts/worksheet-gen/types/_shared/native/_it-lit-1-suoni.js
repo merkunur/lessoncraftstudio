@@ -63,7 +63,7 @@ const U = {
     leggi: w('ragno cigno pigna montagna lavagna gnomo'), trace: ['gna gno gne', 'gnomo'], copy: w('ragno cigno bagno legno sogno pigna'),
     rule: `${b('GN')} è un suono solo e resta unito nella sillaba: ba-gno, le-gno.`,
     due: { title: 'GN oppure N? Cerchia quello giusto.', gap: G('ragno:ra|gn|o|n;luna:lu|n|a|gn;cigno:ci|gn|o|n;cane:ca|n|e|gn;pigna:pi|gn|a|n;mano:ma|n|o|gn;lavagna:lava|gn|a|n;limone:limo|n|e|gn;castagna:casta|gn|a|n;rana:ra|n|a|gn') },
-    write: [['ragno', []], ['cigno', []], ['pigna', []], ['montagna', [0]], ['lavagna', []]],
+    write: [['pigna', []], ['montagna', [0]], ['lavagna', []], ['cicogna', []]],
     sents: [['Il ragno sogna una montagna.', 'ragno', 'montagna'], ['Il cigno fa il bagno.', 'cigno'], ['La lavagna è pulita.', 'lavagna'], ['La pigna cade dal pino.', 'pigna'], ['La montagna è alta.', 'montagna'], ['Il mio gnomo ha la barba.', 'gnomo'], ['Un segno rosso'.replace('Un segno rosso', 'La rana fa il bagno.'), 'rana'], ['Il lupo sogna la luna.', null], ['La casa è di legno.', 'casa'], ['Il mio cane sogna un osso.'.replace(' un osso', ''), 'cane'], ['Ogni sera canta un gufo.', 'gufo']], pool: w('ragno cigno lavagna pigna montagna gnomo') },
   gli: { st: 11, short: 'gli', sound: 'il suono GLI, come in FOGLIA', key: 'foglia', heads: ['FOGLIA'],
     yes: w('coniglio aglio bottiglia conchiglia maglione maglietta'), no: w('gallo palla luna gufo lampada lupo gatto mela sole libro'),
@@ -90,7 +90,7 @@ const U = {
     leggi: ['questo cane|cane', 'questa mela|mela', 'questa casa|casa', 'questo topo|topo', 'questa luna|luna', 'questo pesce|pesce', 'questa torta|torta', 'questo lupo|lupo'], trace: ['qua que qui', 'quo'], copy: w('quando questo cinque quale qui quaderno'),
     rule: `La ${b('Q')} non sta mai da sola: accanto ha sempre la ${b('U')} e poi un’altra vocale.`,
     parole: { title: 'Quale parola manca? Cerchia quella giusta.', items: [['___ anni hai?', 'Quanti', 'Quando', 'Questo'], ['Vieni ___!', 'qui', 'quale', 'quanti'], ['___ piove, resto a casa.', 'Quando', 'Quanti', 'Quale'], ['___ è il mio zaino.', 'Questo', 'Quando', 'Quanti'], ['___ gusto vuoi: limone o fragola?', 'Quale', 'Quando', 'Questi'], ['___ è il tuo compleanno?', 'Quando', 'Quanti', 'Questa'], ['Sono le dieci, è ___ ora di merenda.', 'quasi', 'quale', 'questi'], ['Metti ___ il tuo libro.', 'qui', 'quale', 'quando']] },
-    write: [['quaderno', [2]], ['cinque', []], ['aquilone', [3]], ['quindici', [1, 2]]],
+    write: [['quaderno', [2]], ['squalo', []], ['quattro', []], ['quindici', [1, 2]]],
     sents: [['Questa è la mia casa.', 'casa'], ['Qui dorme il cane.', 'cane'], ['Quale mela vuoi?', 'mela'], ['Quando esce la luna?', 'luna'], ['Questo topo è goloso.', 'topo'], ['Qui nuota un pesce.', 'pesce'], ['Questa torta è buona.', 'torta'], ['Quante uova!'.replace('Quante uova!', 'Quasi quasi leggo il giornale.'), null]], pool: w('casa cane mela luna topo pesce torta') },
   'cu-cqu': { st: 12, short: 'cu e cqu', lisa: w('scuola acquerello acquazzone subacqueo quadro questa questo'), family: true,
     chips: [['cuore', 'cu', 'qu', 'cqu'], ['cuoco', 'cu', 'qu', 'cqu'], ['scuola', 'cu', 'qu', 'cqu'], ['acqua', 'cqu', 'cu', 'qu'], ['acquario', 'cqu', 'cu', 'qu'], ['quaderno', 'qu', 'cu', 'cqu'], ['cinque', 'qu', 'cu', 'cqu'], ['aquilone', 'qu', 'cu', 'cqu'], ['quadro', 'qu', 'cu', 'cqu']],
@@ -99,7 +99,7 @@ const U = {
     leggi: w('cuore cuoco acqua acquario quaderno'), trace: ['cuo', 'acqua'], copy: w('cuore cuoco acqua cuoio acquario'),
     rule: `Con ${b('CU')}: cuoio, scuola, cuocere. Con ${b('CQU')}: acqua, subacqueo, acquazzone.`,
     parole: { title: 'Quale parola manca? Cerchia quella giusta.', items: [['Il ___ taglia le patate.', 'cuoco', 'cuore', 'cuoio'], ['Le scarpe sono di ___.', 'cuoio', 'cuoco', 'cuore'], ['Quando corro, il ___ batte forte.', 'cuore', 'cuoio', 'cuoco'], ['I pesci nuotano nell’___.', 'acquario', 'acquerello', 'acquazzone'], ['Con il vento vola l’___.', 'aquilone', 'acquario', 'acquerello'], ['Dipingo il cielo con l’___.', 'acquerello', 'acquazzone', 'acquario'], ['Bevo un bicchiere d’___.', 'acqua', 'acquerello', 'acquazzone'], ['Che ___! Siamo tutti bagnati.', 'acquazzone', 'acquerello', 'scuola'], ['Mi piace andare a ___.', 'scuola', 'acqua', 'cuoio'], ['La mia cintura è di ___.', 'cuoio', 'acqua', 'scuola']] },
-    write: [['cuoco', []], ['acquario', [2]], ['cuore', []], ['aquilone', [3]], ['quaderno', [2]], ['cinque', []]],
+    write: [['cuoco', []], ['acquario', [2]], ['aquilone', [3]], ['quadro', []], ['cinque', []]],
     sents: [['La torta cuoce nel forno.', null], ['La rana salta in acqua.', 'rana', 'acqua'], ['Nina beve tanta acqua.', 'acqua', 'cane'], ['Questa mela è cotta.'.replace('cotta', 'mia'), 'mela'], ['Il topo va a scuola.', 'topo', 'scuola'], ['Il cuoco beve acqua.', 'cuoco', 'acqua'], ['Nel mio acquario c’è un pesce.', 'acquario', 'pesce'], ['Il quaderno è a quadretti.', null], ['Luca disegna un cuore.', 'cuore'], ['La mia acqua è finita.', 'acqua'], ['La scuola è vicina.', 'scuola'], ['Questa luna è piena.', 'luna'], ['Il mio quaderno è nuovo.', 'quaderno']], pool: w('cuoco acquario cuore acqua quaderno') },
 };
 const okS = (D) => D.sents.filter((q) => q[1]);

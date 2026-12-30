@@ -194,10 +194,10 @@ add('2:logic-grid', 'G2-345',
 add('2:logic-grid', 'G2-344',
   '»Læs sporene, og sæt dem ind i skemaet. Et flueben for ja, et kryds for nej.«',
   'Leg det først: Tre elever og tre ting. »Den ene har enten bogen eller bolden.« Hvad ved vi så? At personen ikke har den tredje ting. Tegn skemaet på tavlen, og sæt krydset. Når der er et flueben, kan der sættes kryds i resten af rækken og resten af kolonnen.',
-  'Begynd med det spor, der siger mest. Sæt mærket med det samme, og se efter rækker, hvor kun et felt er tomt.');
+  'Begynd med det spor, der siger mest. Sæt mærket med det samme, og se efter rækker, hvor kun ét felt er tomt.');
 add('2:logic-grid', 'G2-319',
   '»Tre spor er nok til at finde ud af, hvem der har hvad. Streg det ud, der ikke kan passe.«',
-  'Kald tre elever frem, og giv dem hver en ting, som klassen ikke må se. Giv spor: »Den første har ikke nøglen.« Hvad kan man slutte? Skriv krydser på tavlen, til der kun er en mulighed. Find så skemaet på arket, og sæt det første kryds sammen.',
+  'Kald tre elever frem, og giv dem hver en ting, som klassen ikke må se. Giv spor: »Den første har ikke nøglen.« Hvad kan man slutte? Skriv krydser på tavlen, til der kun er én mulighed. Find så skemaet på arket, og sæt det første kryds sammen.',
   'Læs sporet, og peg på både navnet og billedet. Hvor de to mødes i skemaet, skal krydset stå.');
 add('2:skip-count-5-10-100', 'G2-304',
   '»Prikkerne er femmere. Tegn fra 5 til 10 til 15, og se, hvad det bliver.«',

@@ -26,13 +26,13 @@ add('K:count-syllables', 'K-234',
   'Klap tre ord med én, to og tre stavelser: »is«, »kage«, »fødselsdag«. Tag så det første billede på arket sammen, og træk stregen til tallet.',
   'Lad eleven gå ordet hen over gulvet, et skridt for hver stavelse, og tælle skridtene.');
 add('1:rhyming', 'G1-343',
-  '»De store billeder leder efter rim. Sig ordene i banken, og find ud af, hvor de hører til.«',
+  '»De store billeder leder efter rim. Sig ordene i ordkassen, og find ud af, hvor de hører til.«',
   'Sæt ord på alle billederne højt, de store først. Find ét rim sammen, og skriv ordet på linjen under det store billede. På nogle ark er der billeder, som ikke rimer på noget; så står det i opgaven.',
-  'Lad eleven sige det store ord og så ét ord fra banken ad gangen. Skriver eleven ordet, som det lyder, er det fint.');
+  'Lad eleven sige det store ord og så ét ord fra ordkassen ad gangen. Skriver eleven ordet, som det lyder, er det fint.');
 add('1:rhyming', 'G1-345',
-  '»Hvert billede skal have to rimord. De står i banken. Læs dem højt, og lyt.«',
-  'Læs ordene i banken i kor. Tag det første billede sammen: Sig ordet, og find de to, der rimer. Streg et ord ud, når det er brugt. På nogle ark er der ord, som ikke skal bruges.',
-  'Læs to af ordene i banken op sammen med billedets ord. Hvilket af dem lyder ens til sidst? Eleven behøver ikke at læse alle ordene alene.');
+  '»Hvert billede skal have to rimord. De står i ordkassen. Læs dem højt, og lyt.«',
+  'Læs ordene i ordkassen i kor. Tag det første billede sammen: Sig ordet, og find de to, der rimer. Streg et ord ud, når det er brugt. På nogle ark er der ord, som ikke skal bruges.',
+  'Læs to af ordene i ordkassen op sammen med billedets ord. Hvilket af dem lyder ens til sidst? Eleven behøver ikke at læse alle ordene alene.');
 add('1:syllables-split', 'G1-326',
   '»Der er blevet en stavelse væk. Sig ordet, klap det, og hør, hvilken del der mangler.«',
   'Skriv »ka__« på tavlen, og tegn en kanin ved siden af. Klap: ka-nin. Hvad skal der stå? Tag så det første ord på arket på samme måde: Sig hele ordet, læs den del, der står, og skriv resten.',
@@ -247,16 +247,16 @@ add('K:word-sentence-tracing', 'K-290',
   'Lad eleven følge bogstaverne med fingeren først. Skrivningen skal stå på linjen, men den behøver ikke at være perfekt.');
 add('1:spell-picture-words', 'G1-301',
   '»Hvert bogstav har sin egen kasse. Tæl kasserne, så ved I, hvor langt ordet er.«',
-  'Læs ordene i ordbanken i kor. Se på det første billede: Hvilket ord er det, og passer det med antallet af kasser? Skriv ét bogstav i hver kasse, og streg ordet ud i banken.',
-  'Tæl bogstaverne i to af ordene i banken. Så er det let at se, hvilket der ikke passer.');
+  'Læs ordene i ordkassen i kor. Se på det første billede: Hvilket ord er det, og passer det med antallet af kasser? Skriv ét bogstav i hver kasse, og streg ordet ud i ordkassen.',
+  'Tæl bogstaverne i to af ordene i ordkassen. Så er det let at se, hvilket der ikke passer.');
 add('1:spell-picture-words', 'G1-258',
-  '»Det første bogstav står der allerede. Resten finder I i ordbanken.«',
-  'Læs ordene i ordbanken sammen. Sig så ordet til det første billede: Begynder det med det bogstav, der står på linjen? Find det i banken, og skriv resten.',
-  'Lad eleven lægge en finger på ordet i banken og flytte den bogstav for bogstav, mens der bliver skrevet.');
+  '»Det første bogstav står der allerede. Resten finder I i ordkassen.«',
+  'Læs ordene i ordkassen sammen. Sig så ordet til det første billede: Begynder det med det bogstav, der står på linjen? Find det i ordkassen, og skriv resten.',
+  'Lad eleven lægge en finger på ordet i ordkassen og flytte den bogstav for bogstav, mens der bliver skrevet.');
 add('1:spell-picture-words', 'G1-304',
-  '»Her er der hjælp hele vejen: et billede, en ordbank, kasser og det første bogstav. Brug det, I har brug for.«',
-  'Læs ordbanken i kor. Tag det første billede sammen, og skriv ét bogstav i hver kasse. Den, der gerne vil prøve uden hjælp, folder banken væk og tjekker bagefter.',
-  'Sig ordet lyd for lyd sammen. Er en lyd svær at høre, så slå op i banken.');
+  '»Her er der hjælp hele vejen: et billede, en ordkasse, kasser og det første bogstav. Brug det, I har brug for.«',
+  'Læs ordkassen i kor. Tag det første billede sammen, og skriv ét bogstav i hver kasse. Den, der gerne vil prøve uden hjælp, folder ordkassen væk og tjekker bagefter.',
+  'Sig ordet lyd for lyd sammen. Er en lyd svær at høre, så slå op i ordkassen.');
 add('K:capital-letter', 'G1-718',
   '»En sætning begynder stort og slutter med en prik. Kan I finde begge dele?«',
   'Skriv »bo har en hue« på tavlen uden stort bogstav og punktum. Hvad mangler der? Ret det sammen, og tag så den første opgave på arket.',
@@ -292,7 +292,7 @@ add('1:write-a-sentence', 'G1-708',
 // --- ordene
 add('1:opposites', 'G1-307',
   '»Stor og lille, tør og våd. Hvilket ord betyder det modsatte?«',
-  'Sig fem ord, og lad eleverne sige det modsatte i kor. Læs så ordene i ordbanken, hvis der er en på arket, og find makkeren til det første ord.',
+  'Sig fem ord, og lad eleverne sige det modsatte i kor. Læs så ordene i ordkassen, hvis der er en på arket, og find makkeren til det første ord.',
   'Sæt ordet ind i en sætning: »Gulvet er ikke …, det er …« Så dukker det modsatte tit op af sig selv.');
 add('K:singular-plural', 'K-302',
   '»En kat, to katte. Ordet får en hale på, når der er flere. Lyt, og se efter.«',
@@ -335,7 +335,7 @@ add('1:find-the-differences', 'G1-413',
 add('1:find-the-differences', 'G1-414',
   '»Find det, der er ændret, og find så ordene til det.«',
   'Se på billedet, og find den første forskel sammen. Hvad hedder tingen? Læs ordene, og sæt kryds ved det rigtige.',
-  'Læs ordlisten op for eleven, og lad den pege på hver ting på billedet.');
+  'Læs ordlisten op, og lad eleven pege på hver ting på billedet.');
 add('1:find-the-differences', 'G1-415',
   '»Det ene billede er vendt om som i et spejl. Noget er alligevel forkert. Hvad?«',
   'Vis med en bog, hvordan noget ser ud i et spejl: Det, der var til højre, er nu til venstre. Find den første fejl sammen.',

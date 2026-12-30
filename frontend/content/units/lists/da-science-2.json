@@ -131,7 +131,7 @@
    "subject": "science",
    "metaTitle": "Kroppen i 2. klasse: organer og tænder | Undervisningsforløb",
    "metaDescription": "Undervisningsforløb om kroppen i 2. klasse: {L} lektioner over {W} uger om hjerte, lunger og mave, mælketænder og blivende tænder, vækst og dyrenes sanser.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "2:organs-in-my-body",
@@ -158,14 +158,6 @@
      "line": "NT.2.K2 NT.2.K4"
     },
     {
-     "point": "2:measure-my-growth",
-     "types": [
-      "G2-063"
-     ],
-     "title": "Jeg måler mig selv: højde, fod og hånd",
-     "line": "NT.2.K1 SSF.3.K2"
-    },
-    {
      "point": "2:animal-senses",
      "types": [
       "G2-067"
@@ -180,6 +172,14 @@
      ],
      "title": "Pas på dine sanser",
      "line": "SSF.3.K1 NT.2.K3"
+    },
+    {
+     "point": "2:measure-my-growth",
+     "types": [
+      "G2-063"
+     ],
+     "title": "Jeg måler mig selv: højde, fod og hånd",
+     "line": "NT.2.K1 SSF.3.K2"
     }
    ]
   },
@@ -230,12 +230,12 @@
   {
    "id": "da2-nat-sund",
    "slug": "syg-og-rask-2-klasse",
-   "title": "Syg og rask: Hvad hjælper?",
+   "title": "Syg og rask: det, der hjælper",
    "grade": "2",
    "subject": "science",
    "metaTitle": "Sundhed i 2. klasse: Syg og rask | Undervisningsforløb",
    "metaDescription": "Sundhed i 2. klasse: {L} lektioner over {W} uger om forkølelse og skoldkopper, smitte og vacciner, gode vaner, søvn, og hvem der hjælper, når man er syg.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "2:common-illnesses",
@@ -295,8 +295,16 @@
    "subject": "science",
    "metaTitle": "Vand i 2. klasse: is, damp og luft | Undervisningsforløb",
    "metaDescription": "Undervisningsforløb om vand i 2. klasse: {L} lektioner over {W} uger med forsøg om is, der smelter, vand, der forsvinder, snavset vand og luft, der fylder.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
+    {
+     "point": "2:thermometer-celsius",
+     "types": [
+      "G2-902"
+     ],
+     "title": "Vi læser termometeret",
+     "line": "NT.2.K1"
+    },
     {
      "point": "2:ice-melt-fastest",
      "types": [
@@ -351,14 +359,6 @@
       "G2-071"
      ],
      "title": "Vindfløj: Hvor kommer vinden fra?",
-     "line": "NT.2.K1"
-    },
-    {
-     "point": "2:thermometer-celsius",
-     "types": [
-      "G2-902"
-     ],
-     "title": "Vi læser termometeret",
      "line": "NT.2.K1"
     }
    ]
@@ -436,6 +436,67 @@
      ],
      "title": "Spar på strøm og vand",
      "line": "NT.2.K3 SSF.3.K1"
+    }
+   ]
+  },
+  {
+   "id": "da2-nat-danmark",
+   "slug": "danmark-og-verden-paa-kort-2-klasse",
+   "title": "Danmark, Norden og verden på kort",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Danmark i 2. klasse: Kort og byer | Undervisningsforløb",
+   "metaDescription": "Kort i 2. klasse: {L} lektioner over {W} uger, hvor eleverne bruger verdenshjørner, finder byer og broer i Danmark, de nordiske lande og verdensdelene.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-369",
+      "G2-371"
+     ],
+     "title": "Nord, syd, øst og vest",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ],
+     "title": "En rute på kortet",
+     "line": "NT.2.K2 FAE.3.K1"
+    },
+    {
+     "point": "2:denmark-cities-and-bridges",
+     "types": [
+      "G2-199"
+     ],
+     "title": "Danmarks landsdele, byer og broer",
+     "line": "NT.2.K2 NT.2.K3"
+    },
+    {
+     "point": "2:nordic-neighbours",
+     "types": [
+      "G2-028"
+     ],
+     "title": "Danmark og Norden",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "2:continents",
+     "types": [
+      "G2-370"
+     ],
+     "title": "Verdensdelene: skriv navnene på kortet",
+     "line": "NT.2.K2 NT.2.K4"
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "types": [
+      "G2-753"
+     ],
+     "title": "Natur eller menneskers værk? Vi læser et landskab",
+     "line": "NT.2.K3 NT.2.K2"
     }
    ]
   },
@@ -559,65 +620,6 @@
      "line": "NT.2.K3 NT.2.K4"
     }
    ]
-  },
-  {
-   "id": "da2-nat-danmark",
-   "slug": "danmark-og-verden-paa-kort-2-klasse",
-   "title": "Danmark, Norden og verden på kort",
-   "grade": "2",
-   "subject": "science",
-   "metaTitle": "Danmark i 2. klasse: Kort og byer | Undervisningsforløb",
-   "metaDescription": "Kort i 2. klasse: {L} lektioner over {W} uger, hvor eleverne bruger verdenshjørner, finder byer og broer i Danmark, de nordiske lande og verdensdelene.",
-   "weeks": 4,
-   "points": [
-    {
-     "point": "2:cardinal-directions",
-     "types": [
-      "G2-369",
-      "G2-371"
-     ],
-     "title": "Nord, syd, øst og vest",
-     "line": "NT.2.K2 NT.2.K4"
-    },
-    {
-     "point": "2:map-key-route",
-     "types": [
-      "G2-833"
-     ],
-     "title": "En rute på kortet",
-     "line": "NT.2.K2 FAE.3.K1"
-    },
-    {
-     "point": "2:denmark-cities-and-bridges",
-     "needs": "da-social-19",
-     "title": "Danmarks landsdele, byer og broer",
-     "line": "NT.2.K2 NT.2.K3"
-    },
-    {
-     "point": "2:nordic-neighbours",
-     "types": [
-      "G2-028"
-     ],
-     "title": "Danmark og Norden",
-     "line": "NT.2.K2 NT.2.K4"
-    },
-    {
-     "point": "2:continents",
-     "types": [
-      "G2-370"
-     ],
-     "title": "Verdensdelene: skriv navnene på kortet",
-     "line": "NT.2.K2 NT.2.K4"
-    },
-    {
-     "point": "2:natural-cultural-landscape",
-     "types": [
-      "G2-753"
-     ],
-     "title": "Natur eller menneskers værk? Vi læser et landskab",
-     "line": "NT.2.K3 NT.2.K2"
-    }
-   ]
   }
  ],
  "plans": {
@@ -629,9 +631,9 @@
    "da2-nat-sund",
    "da2-nat-vand",
    "da2-nat-teknik",
+   "da2-nat-danmark",
    "da2-nat-foraar",
-   "da2-nat-kyst",
-   "da2-nat-danmark"
+   "da2-nat-kyst"
   ]
  }
 }

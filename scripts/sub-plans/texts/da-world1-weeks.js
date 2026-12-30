@@ -135,7 +135,7 @@ add('1:hinge-lock-zipper', 'G1-013',
   'Lad eleven lade, som om han eller hun åbner tingen. Hvad gør hånden? Så er det lettere at vælge.');
 add('1:sink-float', 'G1-204',
   '»Hvad sker der, hvis man lægger tingen i vand? Tegn en streg til det, du tror.«',
-  'Alle er i vandet: Ved ordet »korkprop« lægger de sig med armene oppe, ved ordet »søm« synker de ned på hug. Prøv med en nøgle og et stykke træ. Det er et gæt, og et gæt må gerne være forkert. Der skal ikke bruges rigtigt vand i dag.',
+  'Alle er i vandet: Ved ordet »korkprop« lægger de sig med armene oppe, ved ordet »søm« synker de ned på hug. Prøv også med ordene »nøgle« og »træklods«. Det er et gæt, og et gæt må gerne være forkert. Der skal ikke bruges rigtigt vand i dag.',
   'Spørg: »Har du set sådan en i badekarret eller i svømmehallen? Hvad gjorde den?« En stor ting kan godt flyde.');
 add('1:animal-classes-coverings', 'G1-201',
   '»Dyrene hører til i tre grupper: pattedyr, fugle og krybdyr. Hvad har dyret på kroppen?«',

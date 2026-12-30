@@ -218,7 +218,7 @@ add('1:alphabetical-order', 'G1-264', '»Alfabetet har en fast rækkefølge. Kan
 add('1:alphabetical-order', 'G1-263', '»Hvilket ord kommer først i en ordbog? Bogstaverne bestemmer.«',
   'Skriv »myre« og »bi« på tavlen. Hvilket kommer først? Se på det første bogstav. Tag så den første opgave på arket sammen.', 'Sig alfabetet stille sammen, og løft en finger ved det første af de to bogstaver.');
 add('2:describe-a-picture', 'G2-278', '»Et billede kan fortælle en hel historie. I bestemmer hvilken.«',
-  'Lad eleverne se stille på billedet i et halvt minut. Hvad er der på det, og hvad er der lige sket? Læs ordene i ordbanken i kor, og sig den første sætning sammen, før de skriver.',
+  'Lad eleverne se stille på billedet i et halvt minut. Hvad er der på det, og hvad er der lige sket? Læs ordene i ordkassen i kor, og sig den første sætning sammen, før de skriver.',
   'Peg på én ting på billedet, og spørg: »Hvad laver den?« Skriv det første ord, og lad eleven gøre sætningen færdig.');
 add('2:pronouns', 'G2-353', '»Jeg, du, han, hun, vi, I, de: Små ord, der står i stedet for navne.«',
   'Peg på dig selv, på en elev og på hele klassen, og sig »jeg«, »du« og »vi«. Eleverne gør det efter. Læs så opgaven på arket, og tag den første sammen.', 'Læs sætningen med et navn i stedet. Hvilket lille ord kunne man sige i stedet for navnet?');

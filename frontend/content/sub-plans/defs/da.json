@@ -23047,6 +23047,3896 @@
      "together": "God sommer i kæde: Et barn giver et tegn på god sommer: et vink, en sol af arme. Den næste gør det og lægger sit eget til. De sidste har en lang række. Til sidst gør alle hele kæden sammen."
     }
    ]
+  },
+  {
+   "id": "danat2-early",
+   "slug": "vikartime-natur-teknologi-2-klasse-efterar",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: efterår",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, efterår",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, efterår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "spare": true,
+     "together": "Lup på hverdagen: Vælg en helt almindelig ting på bordet, og se på den i et helt minut uden at tale. Hver elev siger én detalje, som ikke er sagt før. Hvor langt når I, før der ikke er mere at opdage?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:habitats-needs",
+     "type": "G1-202",
+     "pause": "Lad fingrene løbe fra knæene og helt op over hovedet som et egern op ad en stamme."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:tree-parts",
+     "type": "G1-754"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Jeg opdagede: Lad fem elever slutte sætningen »I dag opdagede jeg …«. Klassen svarer hver gang med et lille »aha«. Er der noget, I har lyst til at se nærmere på med jeres egen lærer?"
+    }
+   ]
+  },
+  {
+   "id": "danat2-middle",
+   "slug": "vikartime-natur-teknologi-2-klasse-vinter",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: vinter",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, vinter",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, vinter: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-319",
+     "spare": true,
+     "together": "Kold eller varm: Rør ved bordpladen, stolens ben og en bog med en flad hånd. Hvilken af dem føles koldest? De har stået i det samme lokale hele natten. Hvorfor føles de så ikke ens? Hør nogle gode bud."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:food-chains",
+     "type": "G2-698",
+     "pause": "Skub mod en stor, usynlig sten med begge hænder. Giv slip, og mærk, hvor lette armene er."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:nutrients-and-healthier-choices",
+     "type": "G2-803"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "spare": true,
+     "together": "Naturens ur: Sig en måned, og lad klassen nævne ét tegn på den i naturen. Spring rundt i året. Kommer der to måneder, som er næsten ens? Slut med den måned, I er i nu."
+    }
+   ]
+  },
+  {
+   "id": "danat2-late",
+   "slug": "vikartime-natur-teknologi-2-klasse-forar",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: forår",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, forår",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, forår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410",
+     "spare": true,
+     "together": "Skyens navn: Se ud på himlen, og beskriv den med tre ord. Er der skyer, tegner to elever dem på tavlen, mens de andre siger, hvordan de skal se ud. Tror I, der falder regn i dag? Sæt streger for ja og for nej."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:thermometer-celsius",
+     "type": "G2-902",
+     "pause": "Vær en popkornkerne: sid på hug, og spring op med strakte arme. Fem gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:animal-senses",
+     "type": "G2-067"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "spare": true,
+     "together": "Den sidste myre: Lad to fingre være en myre, der går hen over bordet med noget tungt. Den stopper, hviler sig og går videre. Når alle myrer er nået hjem til kanten, er der helt stille."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-1",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 1",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 1",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 1: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Sommerens fund: Tegn en tom hylde med otte pladser på tavlen. Hver plads får en ting, man kan finde i naturen om sommeren: en muslingeskal, en fjer, et snegleskal. Hvilke to ting ligner hinanden mest, og hvorfor?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:tree-parts",
+     "type": "G1-754",
+     "pause": "Vær en popkornkerne: sid på hug, og spring op med strakte arme. Fem gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:grid-copy",
+     "type": "G1-416",
+     "pin": ".",
+     "title": "Tegn en løve med gitter",
+     "spare": true,
+     "together": "Lyden af august: Alle sidder stille i et minut med åbne vinduer eller åbne ører. Hvor mange lyde kan I høre udefra? Sæt en streg for hver, og bliv enige om den, der varede længst."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-2",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 2",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 2",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 2: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Kæden i hænderne: Fire elever stiller sig op som en plante, en larve, en fugl og en rovfugl. Hver siger, hvem den lever af. Hvad sker der med de andre, hvis planten forsvinder? Prøv det med fire nye dyr."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:habitats-needs",
+     "type": "G1-202",
+     "pause": "Gå på stedet som en bænkebider med små, hurtige skridt, og rul så skuldrene bagud."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:like-parents",
+     "type": "G1-640"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-417",
+     "pin": ".",
+     "title": "Tegn en gyngehest i billedet",
+     "spare": true,
+     "together": "Kæden baglæns: Sig »ræv«, og lad klassen gå tilbage til planten: Hvad spiste ræven, og hvad spiste den, den spiste? Tag så musvåge og aborre. Slut med at hviske navnet på planten."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-3",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 3",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 3",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 3: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-304",
+     "spare": true,
+     "together": "Tyve spørgsmål til skoven: Tænk på noget, der findes i en skov, og skriv det på en lap papir. Klassen må kun spørge, så du kan svare ja eller nej. Tæl spørgsmålene på tavlen. Var der et spørgsmål, som hjalp særlig godt?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:food-chains",
+     "type": "G2-698",
+     "pause": "Stræk den ene arm op og den anden ned som viserne på et ur. Byt seks gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:joints-and-bones",
+     "type": "G1-065"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": ".",
+     "title": "Tegn en kat trin for trin",
+     "spare": true,
+     "together": "Bladet under arket: Læg et blad eller en anden flad ting med mønster under papiret, og gnid let med blyanten på siden. Har klassen ingen blade, bruger I en lineal eller et stykke groft stof. Hvad kan man se, som man ikke så før?"
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-4",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 4",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 4",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 4: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-433",
+     "pin": "g1433",
+     "title": "Hvem gemmer sig på savannen?",
+     "spare": true,
+     "together": "Nedbryderne: Læg fem ting på bordet: et stykke papir, en blyant, en saks, en papirclips og et viskelæder. »Hvad ville skovbunden kunne spise?« Klassen stemmer med tommelfingeren om hver ting, og en elev siger hvorfor."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:seeds-on-the-move",
+     "type": "G2-600",
+     "pause": "Træk vejret dybt, og lad armene stige som en ballon. Pust ud, og synk ned igen. Fire gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:sort-by-property",
+     "type": "G1-898"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp drengen på cyklen hen til rutsjebanen",
+     "spare": true,
+     "together": "Skovfredning: Klassen bliver til en skov, hvor ingen må forstyrre: Alle er helt stille, og du går rundt med lydløse skridt. Kan en elev høre dig, peger han eller hun. Byt, så to elever er dem, der går."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-5",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 5",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 5",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 5: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-306",
+     "spare": true,
+     "together": "Den ukendte frugt: Beskriv en frugt uden at sige navnet: farven, formen, kernerne og dér, hvor den vokser. Stop efter hver oplysning, og lad klassen gætte i hviskestemme. Så laver to elever en beskrivelse mere."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:habitats-adaptations",
+     "type": "G2-380",
+     "pause": "Grav med en usynlig spade: tryk med foden, løft, og smid jorden væk. Otte gange, og byt fod."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:deposit-return",
+     "type": "G1-012"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Fra jord til bord på tid: Fortæl gulerodens vej på ti sætninger, og lad klassen gøre bevægelsen til hver. Fortæl den igen på fem sætninger og til sidst på én. Hvad er det vigtigste?"
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-6",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 6",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 6",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 6: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-319",
+     "spare": true,
+     "together": "Fra korn til bolle: Klassen viser hele vejen med hænderne: så, høste, male mel, røre, ælte og bage. Du siger ordene i den rigtige orden. Anden gang bytter du to af dem om. Hvem hører det først?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:plant-parts",
+     "type": "G2-363",
+     "pause": "Svaj som tang under vandet, først i armene, så i hele kroppen. Så bliver havet roligt."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:hinge-lock-zipper",
+     "type": "G1-013"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502",
+     "spare": true,
+     "together": "Det smukkeste ord: Hvilket ord om mad lyder smukkest: krydderurt, honning, hindbær? Hør fem forslag, og sig dem højt sammen. Stem med en finger i luften, og skriv det valgte med store bogstaver."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-7",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 7",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 7",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 7: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296",
+     "spare": true,
+     "together": "Køletasken: Tegn en stor kasse på tavlen. »Vi skal på tur hele dagen. Hvad skal ligge koldt?« Klassen siger madvarer, og I bliver enige om ja eller nej for hver. Hvad kan godt tåle at ligge i en taske?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:from-milk-to-cheese",
+     "type": "G2-123",
+     "pause": "Hop let på stedet som regndråber på et tag. Regnen tager til, og så stopper den."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:sink-float",
+     "type": "G1-204"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:grid-copy",
+     "type": "G1-416",
+     "pin": ".",
+     "title": "Tegn en bus med gitter",
+     "spare": true,
+     "together": "Tre slags stilhed: Vær stille som en frossen ært, som et æg i en bakke og som en kat, der venter på fløde. Hvad var forskellen i kroppen? Afslut med et dybt suk alle sammen."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-8",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 8",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 8",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 8: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Kartoflens historie: Fortæl kort, at kartoflen kom til Danmark langt borte fra, og at folk først ikke vidste, hvad de skulle gøre med den. »Hvad ville I spørge om, hvis I så en for første gang?« Skriv fem spørgsmål på tavlen."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:nutrients-and-healthier-choices",
+     "type": "G2-803",
+     "pause": "Løft hælene, og stå på tæer som en giraf, der når et blad. Hold den i fem sekunder. Tre gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:farm-animal-families",
+     "type": "G1-014"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-417",
+     "pin": ".",
+     "title": "Tegn en kat i billedet",
+     "spare": true,
+     "together": "Kartoffelrækken: Alle sidder på række som kartofler i jorden, helt runde og stille. Når du siger navnet på en række, vokser den op og stiller stolene på plads. Den næste række er allerede klar."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-9",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 9",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 9",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 9: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Knoglerne tæller: Hold hånden op, og find de steder, hvor en finger kan bøje. Hvor mange er der på en hel hånd? Gæt først, tæl så, og sammenlign. Hvad kunne hånden ikke, hvis fingrene var stive som blyanter?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:from-milk-to-cheese",
+     "type": "G2-123",
+     "pause": "Lad fingrene løbe fra knæene og helt op over hovedet som et egern op ad en stamme."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:healthy-habits",
+     "type": "G1-404"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": ".",
+     "title": "Tegn en skildpadde trin for trin",
+     "spare": true,
+     "together": "Skelettet slapper af: Sæt jer ret op med alle knogler på plads. Lad så hovedet blive tungt, skuldrene falde og armene hænge. Du siger delene langsomt. Hvilken del var sværest at slippe?"
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-10",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 10",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 10",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 10: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-304",
+     "spare": true,
+     "together": "Lungerne på arbejde: Alle lægger hænderne på siden af brystkassen og trækker vejret roligt fire gange. Så går I hurtigt på stedet, mens du tæller til tredive. Hvad er anderledes nu? Vent et minut, og mærk efter igen."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:organs-in-my-body",
+     "type": "G2-018",
+     "pause": "Drej overkroppen langsomt fra side til side som en ugle, der ser sig om. Seks gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:plate-model-lunch",
+     "type": "G1-771"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp kamelen hen til palmen",
+     "spare": true,
+     "together": "Åndedrættets bølge: Løft hånden, når I trækker vejret ind, og sænk den, når I puster ud. Gør det syv gange i fælles takt, langsommere hver gang. Når det er slut, siger ingen noget i fem sekunder."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-11",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 11",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 11",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 11: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-433",
+     "pin": "g1433",
+     "title": "Hvem gemmer sig under havet?",
+     "spare": true,
+     "together": "Tandlægens spejl: I sit lille spejl ser en tandlæge alt spejlvendt. Hold hånden op foran dig, og skriv langsomt et bogstav i luften. Klassen siger, hvordan det ser ud fra deres side. Hvilke bogstaver er ens fra begge sider?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:milk-teeth-and-adult-teeth",
+     "type": "G2-064",
+     "pause": "Skub mod en stor, usynlig sten med begge hænder. Giv slip, og mærk, hvor lette armene er."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-358"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Et æble om dagen: Hver elev siger én ting, der er godt for tænderne, og klassen nikker, hvis de er enige. Når der er sagt otte, børster alle tænderne i luften, helt op bagved og hele vejen rundt."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-12",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 12",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 12",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 12: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-306",
+     "spare": true,
+     "together": "Hvem ser bedst om natten? Lav et stort øje med begge hænder og så et lille. Når du slukker lyset, bliver pupillen stor, og når du tænder det, bliver den lille. Klassen viser det med hænderne. Hvorfor har en ugle så store øjne?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:animal-senses",
+     "type": "G2-067",
+     "pause": "Klatr op ad et usynligt reb, hånd over hånd, ti tag. Slip så rebet, og ryst armene."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:weather",
+     "type": "G1-363"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502",
+     "spare": true,
+     "together": "Hvad gjorde mine sanser? Hvilken sans brugte vi mest i denne time? Eleverne peger på øjnene, ørerne eller fingerspidserne. Tre elever siger, hvornår det var. Find så en måde at bruge næsen på."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-13",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 13",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 13",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 13: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-319",
+     "spare": true,
+     "together": "Stjernerne tændes: Sæt ti prikker på tavlen helt tilfældigt. En elev tegner streger mellem nogle af dem, så det bliver til en figur. Hvad ligner den? Find på et navn. En ny elev finder en anden figur i de samme prikker."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:inside-a-tooth",
+     "type": "G2-065",
+     "pause": "Vær en popkornkerne: sid på hug, og spring op med strakte arme. Fem gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:grid-copy",
+     "type": "G1-416",
+     "pin": ".",
+     "title": "Tegn en hane med gitter",
+     "spare": true,
+     "together": "Planeten i rummet: Knyt hånden, og lad den svæve meget langsomt rundt om en lampe eller en anden fast ting. Alle planeter bevæger sig samme vej. Når musikken i dit hoved stopper, siger du stop, og alle bliver hængende."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-14",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 14",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 14",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 14: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296",
+     "spare": true,
+     "together": "Jorden drejer: Alle rejser sig og drejer meget langsomt venstre om på stedet med vinduet som Sol. »Hvornår er det morgen hos dig? Hvornår er det nat?« Stop tre gange, og lad eleverne sige, hvilken tid på dagen de har fået."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:day-and-night",
+     "type": "G2-368",
+     "pause": "Gå på stedet som en bænkebider med små, hurtige skridt, og rul så skuldrene bagud."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:animal-tracks",
+     "type": "G1-772"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-417",
+     "pin": ".",
+     "title": "Tegn en slange i billedet",
+     "spare": true,
+     "together": "Godnat, Danmark: Et land går i seng, og et andet står op. Den ene halvdel af klassen gaber og strækker sig, og den anden lægger hovedet på armene. Skift langsomt over, som når Jorden drejer."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-15",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 15",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 15",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 15: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Det mørkeste sted: Se rundt i klassen fra din plads. Hvor er der lysest, og hvor er der mørkest? Eleverne peger. Sluk loftslyset, og peg igen. Hvad kunne man ikke se på vejen hjem uden lygter og reflekser?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:day-night-sky",
+     "type": "G1-636",
+     "pause": "Stræk den ene arm op og den anden ned som viserne på et ur. Byt seks gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:weather-through-the-seasons",
+     "type": "G1-162"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": ".",
+     "title": "Tegn en pingvin trin for trin",
+     "spare": true,
+     "together": "Refleksen i mørket: Sluk lyset. Du peger på en række, og de blinker med en hvid papirlap eller en flad hånd. Kan de andre se dem? Send blinket fra række til række, og slut ved døren."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-16",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 16",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 16",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 16: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Et nys i luften: Læg et lille stykke papir på din hånd, og pust. Hvor langt fløj det? Gør det igen med ærmet foran munden. Klassen siger, hvad forskellen var, og hvad det har med en forkølelse at gøre."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:day-and-night",
+     "type": "G2-368",
+     "pause": "Træk vejret dybt, og lad armene stige som en ballon. Pust ud, og synk ned igen. Fire gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:dress-in-layers",
+     "type": "G1-042"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Løs labyrinten, og farvelæg ørkenen",
+     "spare": true,
+     "together": "Hænderne bliver rene: Vask hænder i luften trin for trin: håndflade, håndryg, mellem fingrene, tommelfingre, spidser. Klassen siger trinene med. Vis så én ting forkert, og lad dem opdage den."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-17",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 17",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 17",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 17: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-304",
+     "spare": true,
+     "together": "Kroppens forsvar: Tegn en borg på tavlen. Muren er huden. Hvem står vagt indenfor, og hvad kan komme ind ad porten? Klassen finder tre ting, der hjælper borgen: søvn, rene hænder, frisk luft. Tegn dem på muren."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:germs-and-vaccines",
+     "type": "G2-800",
+     "pause": "Grav med en usynlig spade: tryk med foden, løft, og smid jorden væk. Otte gange, og byt fod."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:daylight-hours",
+     "type": "G1-637"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Soveordet: Hvad får en krop til at falde til ro? Eleverne siger et ord, der lyder roligt: dyne, regn, hvile. Du skriver ti ord på tavlen og læser dem højt som et digt, langsommere og langsommere."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-18",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 18",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 18",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 18: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-433",
+     "pin": "g1433",
+     "title": "Hvem gemmer sig i køkkenhaven?",
+     "spare": true,
+     "together": "Juletræets nåle: Tegn en gren med nåle og en gren med blade. Hvad falder af om efteråret, og hvad bliver siddende hele vinteren? Lad eleverne vise med hænderne: spidse fingre for nåle, flade hænder for blade. Sig gran, bøg, fyr og eg."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:sun-earth-moon",
+     "type": "G1-378",
+     "pause": "Svaj som tang under vandet, først i armene, så i hele kroppen. Så bliver havet roligt."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:food-chains",
+     "type": "G2-698"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502",
+     "spare": true,
+     "together": "Vintersolhverv: Tegn en bue på tavlen for en sommerdag og en meget lille for en vinterdag. Klassen følger dem med armen. Fortæl, at dagene snart bliver længere, og lad buen vokse en lille smule hver gang."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-19",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 19",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 19",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 19: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-306",
+     "spare": true,
+     "together": "Vejret i går: Klassen skal huske, hvordan vejret var i går og i forgårs, uden at se i en kalender. Er alle enige? Tegn de tre dage på tavlen med små tegn. Hvordan kunne man have husket det helt sikkert?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:germs-and-vaccines",
+     "type": "G2-800",
+     "pause": "Hop let på stedet som regndråber på et tag. Regnen tager til, og så stopper den."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:sort-by-property",
+     "type": "G1-898"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:grid-copy",
+     "type": "G1-416",
+     "pin": ".",
+     "title": "Tegn en dinosaur med gitter",
+     "spare": true,
+     "together": "Tre ord til vinteren: Hver række får en sans og siger tre ord: Hvad ser man om vinteren? Hvad hører man? Hvad mærker man på kinderne? Læg ordene sammen til en lille tekst, og læs den op."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-20",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 20",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 20",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 20: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Usynlig luft: Hold et ark papir fladt ind mod brystet, og gå hurtigt hen over gulvet. Hvad gør papiret, når du slipper det? Lad to elever prøve. »Hvad er det, der holder på det?« Klassen finder et ord for det."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:habitats-adaptations",
+     "type": "G2-380",
+     "pause": "Løft hælene, og stå på tæer som en giraf, der når et blad. Hold den i fem sekunder. Tre gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:deposit-return",
+     "type": "G1-012"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-417",
+     "pin": ".",
+     "title": "Tegn en luftballon i billedet",
+     "spare": true,
+     "together": "Snefnug i kø: Alle er snefnug. Du kalder på en farve, og de, der har den på ærmet, daler ned på stolen og bliver liggende. Hen mod slutningen er hele klassen dækket af stille sne."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-21",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 21",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 21",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 21: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-248",
+     "spare": true,
+     "together": "Is, vand og damp: Er alle is, står de stille og tæt sammen. Er de vand, svajer de på stedet. Er de damp, løfter de armene og vifter let. Du siger »køkken«, »fryser« og »suppegryde«. Hvad er vandet nu?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:thermometer-celsius",
+     "type": "G2-902",
+     "pause": "Lad fingrene løbe fra knæene og helt op over hovedet som et egern op ad en stamme."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:hinge-lock-zipper",
+     "type": "G1-013"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296",
+     "spare": true,
+     "together": "Graderne falder: Klassen er et termometer med strakte arme over hovedet. Du læser temperaturen op, og armene synker, når den gør. Ved nul er hænderne på bordet. Hvad sker der med vandet nu?"
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-22",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 22",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 22",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 22: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-344",
+     "spare": true,
+     "together": "Dyrenes vinterplan: Der er tre måder at klare vinteren på: rejse væk, sove eller blive. Klassen viser en vinge, en pude eller en hue med hænderne, når du siger stær, pindsvin og musvit. Lad to elever fortsætte med andre dyr."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:nutrients-and-healthier-choices",
+     "type": "G2-803",
+     "pause": "Drej overkroppen langsomt fra side til side som en ugle, der ser sig om. Seks gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:sink-float",
+     "type": "G1-204"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": ".",
+     "title": "Tegn en and trin for trin",
+     "spare": true,
+     "together": "Den lille forskel: Du forlader din plads og flytter én ting på katederet, mens alle lukker øjnene. Hvad er flyttet? Gør det tre gange, og gør det sværere. En god forsker ser efter to gange."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-23",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 23",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 23",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 23: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Den hvide verden: Et landskab har sne overalt. Hvilke spor er der, og hvad kan de fortælle? Tegn en række korte og en række lange streger, og lad klassen finde på, hvad dyret havde travlt med. Der er flere gode svar."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:thermometer-celsius",
+     "type": "G2-902",
+     "pause": "Skub mod en stor, usynlig sten med begge hænder. Giv slip, og mærk, hvor lette armene er."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:farm-animal-families",
+     "type": "G1-014"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "spare": true,
+     "together": "Istappen: Stå rank og stiv som en istap. Solen begynder at skinne på hovedet, så på skuldrene, så på knæene. Dråbe for dråbe bliver I til en lille pyt på stolen. Hør det dryppe til sidst."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-24",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 24",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 24",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 24: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Hvad flyder? Sig en ting: en prop, en mønt, en isterning, en kastanje. Klassen lægger hånden fladt i luften for flyder og sænker den for synker. Skriv det op, hvor I er uenige. Hvordan kunne I finde ud af det?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:from-milk-to-cheese",
+     "type": "G2-123",
+     "pause": "Klatr op ad et usynligt reb, hånd over hånd, ti tag. Slip så rebet, og ryst armene."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:organs-in-my-body",
+     "type": "G2-018"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Hvad overraskede? Hver elev tænker på noget fra timen, der ikke var, som man troede. Hør fire af dem. Begynd sætningen med »Jeg troede, at …«, og slut den med »men nu ved jeg …«."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-25",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 25",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 25",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 25: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-304",
+     "spare": true,
+     "together": "Materialejagten: Find ting i klassen af træ, metal, plast, stof og papir uden at rejse jer. Skriv de fem ord på tavlen, og sæt en streg for hver ting. Hvilket materiale er der mest af, og hvad ville ske, hvis det var væk?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:wind-is-moving-air",
+     "type": "G2-071",
+     "pause": "Vær en popkornkerne: sid på hug, og spring op med strakte arme. Fem gange."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:milk-teeth-and-adult-teeth",
+     "type": "G2-064"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-433",
+     "pin": "g1433",
+     "title": "Hvem gemmer sig i junglen?",
+     "spare": true,
+     "together": "Mærk materialet: Luk øjnene, og find med fingrene én ting på bordet af træ og én af plast eller metal. Hvordan kan hånden kende forskel? Prøv også med håndryggen. Læg det hele på plads bagefter."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-26",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 26",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 26",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 26: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-306",
+     "spare": true,
+     "together": "Hjul overalt: »Hvad i klassen kan dreje rundt?« Find dørhåndtag, stolehjul, skruer, viserne på et ur. Hver gang en elev finder noget, viser alle bevægelsen med en finger i luften. Er der mere, I plejer at overse?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:animal-senses",
+     "type": "G2-067",
+     "pause": "Gå på stedet som en bænkebider med små, hurtige skridt, og rul så skuldrene bagud."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:inside-a-tooth",
+     "type": "G2-065"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:grid-copy",
+     "type": "G1-416",
+     "pin": ".",
+     "title": "Tegn en påfugl med gitter",
+     "spare": true,
+     "together": "Hjulet står stille: Klassen er tandhjul i en stor maskine, og alle drejer hænderne i samme takt. Du skruer ned for farten, til den går i stå. Så hører man, hvor stille et værksted kan være."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-27",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 27",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 27",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 27: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Broen af papir: Læg et ark papir hen over to bøger, og læg et viskelæder midt på. Hvad sker der? Fold arket som en harmonika, og prøv igen. »Hvorfor holder den nu?« Lad eleverne gætte, før du gør det."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:simple-machines",
+     "type": "G2-746",
+     "pause": "Stræk den ene arm op og den anden ned som viserne på et ur. Byt seks gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:animal-tracks",
+     "type": "G1-772"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-417",
+     "pin": ".",
+     "title": "Tegn en frø ved dammen",
+     "spare": true,
+     "together": "Opfinderens tak: Vælg en ting i klassen, som er god at have: et hængsel, en stol, en blyantspidser. Hvem fik mon ideen? Sig højt, hvad det var, den løste. Tag tre ting, og sæt dem på plads."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-28",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 28",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 28",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 28: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-248",
+     "spare": true,
+     "together": "Skibsværftet: Skriv tre krav på tavlen: Det skal kunne flyde, bære noget og komme frem. Klassen bygger et skib med ord. Hver elev lægger én del til og siger, hvad den er god for. Du tegner med, så godt du kan."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:day-night-sky",
+     "type": "G1-636",
+     "pause": "Træk vejret dybt, og lad armene stige som en ballon. Pust ud, og synk ned igen. Fire gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:weather-through-the-seasons",
+     "type": "G1-162"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296",
+     "spare": true,
+     "together": "Skibet i havn: Du er havnefoged og kalder skibene ind et ad gangen. Hvert bord er et skib, der pakker sammen, lægger til og kaster anker uden støj. Hvilket skib kom roligst ind?"
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-29",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 29",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 29",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 29: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "spare": true,
+     "together": "Forårets rækkefølge: Skriv vintergæk, anemone, mælkebøtte og bøgeblad i en tilfældig orden. Hvem kommer først? Klassen diskuterer, og du flytter ordene. Hvad mon planterne venter på: lys, varme eller begge dele?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:windmill-at-work",
+     "type": "G2-115",
+     "pause": "Grav med en usynlig spade: tryk med foden, løft, og smid jorden væk. Otte gange, og byt fod."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:daylight-hours",
+     "type": "G1-637"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": ".",
+     "title": "Tegn en hest trin for trin",
+     "spare": true,
+     "together": "Dagen bliver længere: Klap for hver måned fra januar til juni, og gør klappet en smule kraftigere. Fra juli til december bliver det svagere igen. Hvornår var dagen længst? Prøv det to gange."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-30",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 30",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 30",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 30: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Dråben, der blev væk: Tæl i stilhed til tres, og forestil jer, at en vandhane drypper én gang i sekundet. Hvor mange dråber blev det til? Tegn dem som streger i bundter. Hvad kunne de have vandet?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:save-water-energy",
+     "type": "G2-694",
+     "pause": "Svaj som tang under vandet, først i armene, så i hele kroppen. Så bliver havet roligt."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:sun-earth-moon",
+     "type": "G1-378"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hjælp killingen hen til mælken",
+     "spare": true,
+     "together": "Luk for vandet: Alle laver lyden af en vandhane, der løber. Når du drejer på et håndtag i luften, bliver lyden svagere. Til sidst drypper den, og så er den lukket helt. Gem den gode ro lidt endnu."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-31",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 31",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 31",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 31: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Den bedste læplads: Det blæser hårdt, og et lille dyr skal finde et roligt sted. Tegn en bakke, et hegn og et træ på tavlen. Klassen viser med armen, hvor vinden kommer fra. Hvor er der læ? Drej vinden, og find et nyt sted."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:windmill-at-work",
+     "type": "G2-115",
+     "pause": "Hop let på stedet som regndråber på et tag. Regnen tager til, og så stopper den."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:cardinal-directions",
+     "type": "G2-369"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Møllen og vinden: Du er vinden og bestemmer farten. Klassen drejer armene roligt, hurtigere og meget langsomt. Når det er vindstille, siger tre elever noget, de har lært i dag."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-32",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 32",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 32",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 32: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-304",
+     "spare": true,
+     "together": "Fra oven: Tegn klasseværelset, som en fugl ville se det, hvis der ikke var tag på. Begynd med døren og vinduerne. Klassen siger, hvor bordene skal stå. En elev peger på sin plads på tegningen. Passer det?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:denmark-cities-and-bridges",
+     "type": "G2-199",
+     "pause": "Løft hælene, og stå på tæer som en giraf, der når et blad. Hold den i fem sekunder. Tre gange."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:germs-and-vaccines",
+     "type": "G2-800"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "pin": "g1431",
+     "title": "Hvad sælger boden?",
+     "spare": true,
+     "together": "Kortet fra hukommelsen: Kig i et halvt minut på noget, der er tegnet på tavlen. Visk en del af det ud, mens klassen har lukkede øjne. Hvad mangler? En elev tegner det på igen."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-33",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 33",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 33",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 33: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-306",
+     "spare": true,
+     "together": "Landskabet i en skål: Lad to hænder være en dal, to knoer være bakker og en flad hånd være en mark. Fortæl om en tur: over bakken, ned i dalen, hen over marken. Klassen viser det. Hvem kan fortælle den næste tur?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:nordic-neighbours",
+     "type": "G2-028",
+     "pause": "Lad fingrene løbe fra knæene og helt op over hovedet som et egern op ad en stamme."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:farm-animal-families",
+     "type": "G1-014"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-418",
+     "pin": ".",
+     "title": "Sæt trinnene i rækkefølge: tegn et egern",
+     "spare": true,
+     "together": "Bakken op og ned: Gå på stedet, som om I går op ad en stejl bakke, langsomt og foroverbøjet. På toppen ser I ud over landet. Hvad er der dernede? Gå let ned igen, og sæt jer."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-34",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 34",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 34",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 34: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Insekt eller ej? Tre ting afgør det: seks ben, en krop i tre dele og to følehorn. Tegn det på tavlen. Sig edderkop, myre, bænkebider og sommerfugl. Klassen tæller efter og svarer med en brummelyd, når det passer."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:continents",
+     "type": "G2-370",
+     "pause": "Drej overkroppen langsomt fra side til side som en ugle, der ser sig om. Seks gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:natural-cultural-landscape",
+     "type": "G2-753"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": ".",
+     "title": "Tegn en hund ud fra enkle former",
+     "spare": true,
+     "together": "Larve, puppe, sommerfugl: Klassen kravler med fingrene, sidder helt stille og folder så hænderne ud som vinger. Du siger, hvor lang tid der går. Den sidste sommerfugl lander på en næse, der er din egen."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-35",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-35",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 35",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 35",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 35: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-248",
+     "spare": true,
+     "together": "Humlebiens regnestykke: En bi flyver til seks blomster på en tur. Lad en elev summe sig igennem seks punkter på tavlen. Hvor mange bliver det på fem ture? Hvad mon der sker på den dag, hvor det regner?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:be-a-pollinator",
+     "type": "G2-601",
+     "pause": "Skub mod en stor, usynlig sten med begge hænder. Giv slip, og mærk, hvor lette armene er."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:organs-in-my-body",
+     "type": "G2-018"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296",
+     "spare": true,
+     "together": "Bistadet lukker: Alle summer stille. Når du peger på et bord, flyver bierne hjem og er tavse. Det bliver mere og mere stille i haven. Hvor mange bier skal der til, før man kan høre dem?"
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-36",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-36",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 36",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 36",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 36: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "spare": true,
+     "together": "Kimplanten: Hold en knyttet hånd under bordet; det er frøet. Én finger er roden og går nedad. En finger på den anden hånd er stænglen og går opad. Til sidst folder bladene sig ud. Hvorfor kommer roden først?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:natural-cultural-landscape",
+     "type": "G2-753",
+     "pause": "Klatr op ad et usynligt reb, hånd over hånd, ti tag. Slip så rebet, og ryst armene."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:wind-is-moving-air",
+     "type": "G2-071"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Rod, stængel, blad: Du siger »rod«, og alle trykker fødderne mod gulvet. Ved »stængel« retter de ryggen, og ved »blad« åbner de hænderne. Sig dem hurtigere og i en ny orden. Slut med »blomst«."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-37",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-37",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 37",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 37",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 37: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp landmanden hen til traktoren",
+     "spare": true,
+     "together": "Græsplænens beboere: Tegn en firkant på tavlen, og kald den en meter græs. Hvem bor der? Hver elev må sætte ét dyr eller én plante ind. Når der er femten, tænker I efter: Hvem af dem så vi aldrig, hvis vi bare gik forbi?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:be-a-pollinator",
+     "type": "G2-601",
+     "pause": "Vær en popkornkerne: sid på hug, og spring op med strakte arme. Fem gange."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:milk-teeth-and-adult-teeth",
+     "type": "G2-064"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410",
+     "spare": true,
+     "together": "Det mindste dyr: Hvem kan nævne et dyr, der er mindre end det sidste? Begynd med en hund, og gå nedad. Når ingen kan finde et mindre, går I opad igen til det største, der lever i Danmark."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-38",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-38",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 38",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 38",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 38: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Strandens lyde: Gnid håndfladerne mod hinanden; det er sand. Pust langt; det er bølger. Smæk let med tungen; det er småsten. Lad tre grupper lave hver sin lyd, og skift, hvem der er stærkest. Hvor er vi på stranden nu?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:seeds-on-the-move",
+     "type": "G2-600",
+     "pause": "Gå på stedet som en bænkebider med små, hurtige skridt, og rul så skuldrene bagud."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:inside-a-tooth",
+     "type": "G2-065"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "pin": "g1431",
+     "title": "Hvad ligger i vinduet?",
+     "spare": true,
+     "together": "Bølgen gennem klassen: Den forreste række læner sig frem og tilbage, så den næste, så den bageste. Bølgen løber tilbage igen. Gør den mindre hver gang, til havet er blankt og alle sidder ret."
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-39",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-39",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 39",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 39",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 39: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-304",
+     "spare": true,
+     "together": "Hundrede år i havet: Skriv æbleskrog, papirpose, plastikflaske og glasflaske på tavlen. Hvilken ting er længst om at blive væk i naturen? Klassen sætter dem i orden. Fortæl, at plastik og glas bliver der i rigtig mange år."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:habitats-adaptations",
+     "type": "G2-380",
+     "pause": "Stræk den ene arm op og den anden ned som viserne på et ur. Byt seks gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:simple-machines",
+     "type": "G2-746"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-418",
+     "pin": ".",
+     "title": "Sæt trinnene i rækkefølge: tegn en leopard",
+     "spare": true,
+     "together": "Den rene strand: Saml det papir op, der ligger omkring jeres egen plads, og sortér det i papir og andet. Hvor mange stykker blev det i alt? Hvad skulle der til, for at tallet var nul i morgen?"
+    }
+   ]
+  },
+  {
+   "id": "danat2-skoleuge-40",
+   "slug": "vikartime-natur-teknologi-2-klasse-skoleuge-40",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Vikartime i natur/teknologi, 2. klasse: skoleuge 40",
+   "metaTitle": "Vikartime i natur/teknologi til 2. klasse, skoleuge 40",
+   "metaDescription": "Vikartime i natur/teknologi til 2. klasse, skoleuge 40: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-306",
+     "spare": true,
+     "together": "Årets bedste spørgsmål: Hvert bord finder ét spørgsmål om naturen, som ingen i klassen har svaret på endnu. Læs dem op. Er der et, man kunne undersøge på en almindelig dag med en lup og en lineal?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:reduce-reuse-recycle-replant",
+     "type": "G2-885",
+     "pause": "Træk vejret dybt, og lad armene stige som en ballon. Pust ud, og synk ned igen. Fire gange."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:save-water-energy",
+     "type": "G2-694"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": ".",
+     "title": "Tegn en vaskebjørn ud fra enkle former",
+     "spare": true,
+     "together": "Naturens gæstebog: Hver elev siger, hvad han eller hun ville takke naturen for: skygge, bær, en regnbue. Du skriver navn på tingene og ikke på eleverne. Læs hele siden op som et digt."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-early",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-efterar",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: efterår",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, efterår",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, efterår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-251",
+     "spare": true,
+     "together": "Skoledagens regler: Forestil jer en skole helt uden aftaler. Hvad ville gå galt den første time? Hør fem ting. Find så den ene aftale, I ville begynde med. Kan alle leve med den?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:our-town-places",
+     "type": "G1-959",
+     "pause": "Sav et bræt over med lange, rolige tag. Når det er delt, skifter I arm og tager et til."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "spare": true,
+     "together": "Aftalen til næste gang: »Hvad gik godt i dag, og hvad ville vi gøre lidt bedre?« Tag én ting af hver. Skriv dem på din vikarseddel, mens klassen ser det, så deres egen lærer også får det at vide."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-middle",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-vinter",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: vinter",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, vinter",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, vinter: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "spare": true,
+     "together": "Gæsten fra middelalderen: Du er en ridder, der er vågnet op i klassen, og du undrer dig over alt. Peg på en ting, og spørg: »Hvad er dette for noget?« Eleverne må ikke bruge ordet strøm, når de forklarer det."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:majority-decides-vote",
+     "type": "G2-747",
+     "pause": "Hejs et sejl op med begge arme, tag om roret, og drej det roligt til begge sider."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:technology-then-now",
+     "type": "G2-830"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Et stille håndtryk: Alle hilser på en i klassen med øjnene og et lille smil i stedet for med hånden. Prøv at nå fem, uden at nogen siger noget. Hvem har du slet ikke talt med endnu i dag?"
+    }
+   ]
+  },
+  {
+   "id": "dasam2-late",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-forar",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: forår",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, forår",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, forår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-411",
+     "spare": true,
+     "together": "Byen om hundrede år: Tegn en vej på tavlen. Hvad er der i byen, når der er gået hundrede år? Hver elev må sætte én ting ind. Er der noget, som I tror ser ud præcis som i dag?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:home-in-the-1960s",
+     "type": "G2-139",
+     "pause": "Buk jer ned, og bind et usynligt snørebånd på hver sko. Ræk så op efter en hat på knagen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:road-signs",
+     "type": "G2-361"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "spare": true,
+     "together": "Hvad bliver tilbage? Visk tavlen ren fra den ene side til den anden, mens klassen siger, hvad der stod. Det, de husker, er det, der bliver tilbage. Var det mere, end I troede?"
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-1",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 1",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 1",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 1: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Hvad var her før? Peg på gulvet: »Her stod der ikke altid en skole.« Hvad kunne der have været: en mark, en skov, en gård? Klassen finder tre mulige ting. Hvordan kunne man finde ud af, hvad der er rigtigt?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:rules-in-places",
+     "type": "G1-653",
+     "pause": "Buk jer ned, og bind et usynligt snørebånd på hver sko. Ræk så op efter en hat på knagen."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:picture-graphs-sort-count",
+     "type": "G1-141"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-418",
+     "pin": ".",
+     "title": "Sæt trinnene i rækkefølge: tegn en pony",
+     "spare": true,
+     "together": "Et godt år: »Hvad skal vi i klassen være kendt for i år?« Hør otte ord, og skriv dem i et skjold på tavlen. Læs dem op i kor. Hvilket ord kunne I begynde på allerede i dag?"
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-2",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 2",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 2",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 2: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Klassens borgmester: En elev er borgmester i to minutter og må foreslå noget, der ville gøre klassen bedre for alle. De andre stiller spørgsmål, for eksempel hvem der skal gøre det. Skift borgmester to gange."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:good-citizen",
+     "type": "G1-654",
+     "pause": "Gå på stedet i en meget lang trappe, tolv trin op og tolv trin ned."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:bar-graphs",
+     "type": "G1-143"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": ".",
+     "title": "Tegn en koala ud fra enkle former",
+     "spare": true,
+     "together": "Afstemning uden ord: Hvordan skal timen slutte: med en sang, et klap eller fem sekunders stilhed? Klassen stemmer med én, to eller tre fingre. Tæl højt, og gør det, de fleste har valgt."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-3",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 3",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 3",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 3: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "spare": true,
+     "together": "For og imod: Skriv »Der skal være musik, når vi rydder op« på tavlen. Den ene side finder grunde for, og den anden finder grunde imod. Efter et par minutter bytter siderne. Hvilken grund var den stærkeste?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:majority-decides-vote",
+     "type": "G2-747",
+     "pause": "Pump et cykeldæk: begge hænder ned og op, ti gange. Mærk til sidst, om det er hårdt."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:everyone-can",
+     "type": "G1-021"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "spare": true,
+     "together": "Det, vi blev enige om: Hvad var klassen enig om i dag, og hvad var den uenig om? Tag én ting af hver. Man kan sagtens være uenige og stadig gå til frikvarter sammen. Giv hinanden et nik."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-4",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 4",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 4",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 4: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "pin": "g1431",
+     "title": "Hvad vil du male?",
+     "spare": true,
+     "together": "Den tavse aftale: Klassen skal rejse sig én ad gangen, uden at nogen siger noget eller peger. Rejser to sig samtidig, begynder I bare forfra. Hvor langt når I på fem forsøg? Hvad hjalp jer?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:equal-worth",
+     "type": "G2-748",
+     "pause": "Rul en stor gulerod af dej ud på bordet foran jer med flade hænder, og stræk så fingrene."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "spare": true,
+     "together": "Tak for ordet: Du giver ordet til en elev, som siger én god ting om timen og giver det videre ved at nævne et navn. Fem når det i dag. Den sidste giver ordet tilbage til dig."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-5",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 5",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 5",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 5: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Skolevejen i lyde: Fortæl en gåtur til skole: grus, en bil, en cykelklokke, en port, en fugl. Klassen laver lyden til hvert ord. Hvilke af lydene skulle man lægge særlig mærke til for at komme sikkert frem?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:majority-decides-vote",
+     "type": "G2-747",
+     "pause": "Kast et usynligt fiskenet langt ud, og hal det ind igen med lange tag. Fem gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:school-play-long-ago",
+     "type": "G1-658"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-418",
+     "pin": ".",
+     "title": "Sæt trinnene i rækkefølge: tegn et hus",
+     "spare": true,
+     "together": "Lyset skifter: Du er lyskrydset. Ved rødt sidder alle stille, ved rødt og gult rejser de sig, og ved grønt går de på stedet. Gult alene betyder, at man skal stoppe. Slut på rødt med alt pakket sammen."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-6",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 6",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 6",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 6: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Cykelværkstedet: Tegn en cykel på tavlen uden bremser, klokke og lygter. Klassen opdager, hvad der mangler. Du tegner én ting til ad gangen, når nogen har forklaret, hvad den skal bruges til."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:road-signs",
+     "type": "G2-361",
+     "pause": "Vask en høj rude i store cirkler, først med højre hånd og så med venstre."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:old-postcard-clues",
+     "type": "G1-656"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": ".",
+     "title": "Tegn en fisk ud fra enkle former",
+     "spare": true,
+     "together": "Cyklen i stativ: Bremse, stå af, støttefod ned, lås på, hjelm af. Klassen gør det i luften i den rigtige orden. Gør det igen, og spring noget over. Hvem hørte, hvad der manglede?"
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-7",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 7",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 7",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 7: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp robotten hen til isen",
+     "spare": true,
+     "together": "Bliv set: Kig rundt på tøjet i klassen. Hvilke farver ville man kunne se langt væk i mørke? Slå lyset fra i et halvt minut, og se efter igen. Husk at tale om farverne og ikke om, hvem der har hvad på."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:cycling-first-rules",
+     "type": "G2-117",
+     "pause": "Stå i en bus, der svinger: læn jer til højre, til venstre, frem og tilbage. Bussen stopper."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:family-generations",
+     "type": "G1-385"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "spare": true,
+     "together": "Tre gode grunde: »Hvorfor går man ikke over vejen lige foran en bus, der holder?« Lad eleverne give grunde til tre ting, man gør i trafikken. En regel er lettere at huske, når man ved, hvad den er til for."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-8",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 8",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 8",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 8: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Fodgængerfeltet: Sæt striber af papir på gulvet. To elever er biler med rat i hænderne, og to vil over. Alle fire siger højt, hvad de ser og tænker, før de gør noget. Byt roller. Hvad gjorde det let at være enige?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:safe-by-bus",
+     "type": "G2-680",
+     "pause": "Vend otte sider i en kæmpestor avis med strakte arme. Fold den så sammen til ingenting."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:denmark-first-map",
+     "type": "G1-177"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-418",
+     "pin": ".",
+     "title": "Sæt trinnene i rækkefølge: tegn en ugle",
+     "spare": true,
+     "together": "Chaufførens spejl: Du sidder forrest og ser kun fremad. Klassen rækker en hånd op, og du siger, hvem du kan se. Hvem sidder i den blinde vinkel? De flytter hånden, til du kan se dem."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-9",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 9",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 9",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 9: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "pin": "g1429",
+     "title": "Brandstationen",
+     "spare": true,
+     "together": "Efterårsferien i gamle dage: Fortæl, at ferien engang hed kartoffelferien, fordi børnene hjalp med at tage kartofler op. Klassen viser arbejdet: bøje sig, samle, bære kurven. Hvordan ville ryggen have det om aftenen?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:cycling-first-rules",
+     "type": "G2-117",
+     "pause": "Sav et bræt over med lange, rolige tag. Når det er delt, skifter I arm og tager et til."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-307"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Pak ferien: Der er snart en uge uden skole. Klassen gør lokalet klar, som om det også skal på ferie. Hver række lægger noget fælles tilbage på sin plads. Hvad skal ligge øverst, når I kommer tilbage?"
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-10",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 10",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 10",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 10: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Tidslinjen på væggen: Fem elever får hver et ord på en lap: ridder, bil, computer, stenøkse, dampskib. Klassen siger, hvem der skal stå først, og hvem der skal stå sidst. Er der to, man kan være i tvivl om?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:our-town-places",
+     "type": "G1-959",
+     "pause": "Løft begge hænder, og dirigér et orkester: langsomt, hurtigt, stort og helt småt. Buk til sidst."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:be-seen-in-the-dark",
+     "type": "G1-758"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": ".",
+     "title": "Tegn en svamp ud fra enkle former",
+     "spare": true,
+     "together": "Som en gammel klasse: Sid med hænderne foldet på bordet og ret ryg, som børn gjorde engang. Du siger farvel med hele klassens navn, og alle svarer i kor. Hvordan føltes det at sidde sådan?"
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-11",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 11",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 11",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 11: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp papegøjen hen til bananen",
+     "spare": true,
+     "together": "Et ord, der er blevet gammelt: Skriv »blækhus«, »petroleumslampe« og »tavle« på tavlen. Hvilket af ordene bruger vi stadig hver dag? Find sammen på et ord fra i dag, som ingen ville have forstået for hundrede år siden."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:family-relationships",
+     "type": "G2-362",
+     "pause": "Hejs et sejl op med begge arme, tag om roret, og drej det roligt til begge sider."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-373"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "spare": true,
+     "together": "Et ur uden strøm: Hvor længe er et minut? Klassen lukker øjnene og løfter hånden, når de tror, det er gået. Du holder øje med uret. Hvordan kunne man måle det, før man havde et?"
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-12",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 12",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 12",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 12: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Telefonen med snor: Lad, som om du ringer op på en gammel telefon: Løft røret, drej skiven for hvert tal, og vent. Klassen drejer med. Hvor lang tid tog det at ringe otte tal op? Hvad gør man i dag?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:home-in-the-1960s",
+     "type": "G2-139",
+     "pause": "Lad, som om I kører på løbehjul: tyve små skub med det ene ben og så med det andet."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-367"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-419",
+     "pin": ".",
+     "title": "Trin for trin: tegn en dinosaur",
+     "spare": true,
+     "together": "Stuen i sort-hvid: Du slukker, klassen fryser, og så er det et gammelt fotografi. Fortæl, hvad man ser på det. Når du tænder igen, får billedet farver, og alle rører på sig. Tag to billeder."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-13",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 13",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 13",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 13: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Ting med en historie: Hold noget gammelt eller slidt fra klassen op, måske en bog med æselører. Hvem har mon brugt den? Lad fem elever lægge hver sin sætning til. Hvad ved vi, og hvad fandt vi bare på?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:technology-then-now",
+     "type": "G2-830",
+     "pause": "Buk jer ned, og bind et usynligt snørebånd på hver sko. Ræk så op efter en hat på knagen."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:shades-of-meaning",
+     "type": "G1-396"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": ".",
+     "title": "Tegn oven på kaninen, og tegn den selv",
+     "spare": true,
+     "together": "Fortidens skab: Hver elev lægger en usynlig ting fra gamle dage ind i et skab og siger, hvad den er. Når skabet er fuldt, lukker I døren med begge hænder. Hvem husker det første, der blev lagt ind?"
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-14",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 14",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 14",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 14: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "pin": "g1429",
+     "title": "Morgen på torvet",
+     "spare": true,
+     "together": "Lygtens lys: Tegn en gammel gade på tavlen med lygter, der ikke er tændt. En lygtetænder gik fra den ene til den næste. En elev går langs tavlen og tænder dem med et gult kridt eller en tusch. Hvad er der, vi kan se nu?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:school-hundred-years-ago",
+     "type": "G2-033",
+     "pause": "Gå på stedet i en meget lang trappe, tolv trin op og tolv trin ned."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-305"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-411",
+     "spare": true,
+     "together": "Ordet, jeg tager med: Skriv fem ord fra timen på tavlen. Alle vælger ét og siger det inde i sig selv tre gange. Du visker ordene ud et ad gangen. Lad til sidst klassen sige dem alle fra hukommelsen."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-15",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 15",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 15",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 15: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "spare": true,
+     "together": "Mørke og lys: Lad klassen finde ord, der hører til lys: stjerne, lampe, sol, stearinlys. Skriv dem i en ring på tavlen. Hvilke ord hører til december? Læs hele ringen op, først stille og så lidt højere for hvert ord."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:money-then-now",
+     "type": "G2-754",
+     "pause": "Pump et cykeldæk: begge hænder ned og op, ti gange. Mærk til sidst, om det er hårdt."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:picture-graphs-sort-count",
+     "type": "G1-146"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hjælp pingvinen hen til snemanden",
+     "spare": true,
+     "together": "Lys på bordet: Hold en finger op som et stearinlys, og lad den blafre, når du puster fra tavlen. Bliv så helt rolige, til alle flammer står lige. Pust dem ud på én gang."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-16",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 16",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 16",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 16: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "spare": true,
+     "together": "Et kort uden navn: Tegn et stort kort på tavlen, og skriv en venlig hilsen, som alle ville blive glade for at få. Klassen finder på ordene. Prøv den så med en anden begyndelse. Hvilken lyder bedst, når den bliver læst højt?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:many-jobs-one-good",
+     "type": "G1-855",
+     "pause": "Rul en stor gulerod af dej ud på bordet foran jer med flade hænder, og stræk så fingrene."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:bar-graphs",
+     "type": "G1-143"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-419",
+     "pin": ".",
+     "title": "Trin for trin: tegn en hjort",
+     "spare": true,
+     "together": "En hilsen til huset: Hvem i skolens hus har klassen brug for hver dag? Vælg én, måske pedellen eller den, der gør rent. Skriv to linjer på tavlen til ham eller hende. Din vikarseddel kan fortælle læreren om den."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-17",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 17",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 17",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 17: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Hemmelig hjælper: »Hvad kan man gøre for nogen uden at sige det til dem?« Skriv seks små ting, man kan gøre i en klasse. Vælg én, som alle gør, inden timen er slut. Sig ikke, hvad den enkelte har gjort."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:caring-for-places",
+     "type": "G1-661",
+     "pause": "Kast et usynligt fiskenet langt ud, og hal det ind igen med lange tag. Fem gange."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:everyone-can",
+     "type": "G1-021"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": ".",
+     "title": "Tegn oven på, og tegn selv: en tromme",
+     "spare": true,
+     "together": "Det stille kor: Find en sang, som alle kender, og syng første vers højt, andet vers svagt og tredje vers kun med læberne. Ingen behøver at synge med; man kan også slå takten med en finger."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-18",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 18",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 18",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 18: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Årets sidste optælling: Hvad har klassen lært siden sommerferien? Hver række finder tre ting. Tegn et højt tårn på tavlen med én sten for hver ting. Hvor højt blev det, og hvad ligger nederst?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:home-hundred-years-ago",
+     "type": "G1-022",
+     "pause": "Vask en høj rude i store cirkler, først med højre hånd og så med venstre."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hjælp legetøjsdinosauren hen til kagen",
+     "spare": true,
+     "together": "Kalenderen lukker: Hvad skete der i september, i oktober og i november? Klassen nævner én ting for hver måned. Du tegner en lille låge for hver og lukker den. Sig tak for det, der er gået."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-19",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 19",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 19",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 19: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "spare": true,
+     "together": "Det store bibliotek: Tegn et stort bibliotek med tomme hylder på tavlen. Klassen finder på bøger, der skal stå der: om dyr, om eventyr, om maskiner. Hvor skulle en meget gammel bog stå, som ikke tåler at blive rørt?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:festivals-of-the-year",
+     "type": "G1-766",
+     "pause": "Stå i en bus, der svinger: læn jer til højre, til venstre, frem og tilbage. Bussen stopper."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:school-play-long-ago",
+     "type": "G1-658"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-419",
+     "pin": ".",
+     "title": "Trin for trin: tegn et æsel",
+     "spare": true,
+     "together": "Vagtskifte: Klassens ting har haft det godt i dag. Hvem har passet på dem? Hver række siger, hvad den har holdt øje med: vinduet, bøgerne, kridtet. Giv vagten videre til den næste time."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-20",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 20",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 20",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 20: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Ord fra langt væk: Skriv »pyjamas«, »sofa«, »robot« og »ski« på tavlen. De er alle kommet til dansk fra andre sprog. Læs dem højt, og lad klassen gætte, hvilket der kommer fra Norge. Kender I et ord mere, der er rejst langt?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:equal-worth",
+     "type": "G2-748",
+     "pause": "Vend otte sider i en kæmpestor avis med strakte arme. Fold den så sammen til ingenting."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:road-signs",
+     "type": "G2-361"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "spare": true,
+     "together": "Den vigtige besked: Læg tre ting fra i dag sammen til én besked på højst ti ord. Klassen forkorter den, til den passer. Skriv den på tavlen, så den, der kommer ind efter jer, kan læse den."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-21",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 21",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 21",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 21: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Fortælleren og lydene: Fortæl kort om en gammel by: heste på brosten, en smed, en klokke, en vægter, der råber. Halvdelen af klassen lukker øjnene, og resten laver lydene. Så bytter I. Hvad kunne man se for sig?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:good-citizen",
+     "type": "G1-654",
+     "pause": "Sav et bræt over med lange, rolige tag. Når det er delt, skifter I arm og tager et til."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:old-postcard-clues",
+     "type": "G1-656"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": ".",
+     "title": "Tegn oven på, og tegn selv: en pelikan",
+     "spare": true,
+     "together": "Ridderens farvel: Læg højre hånd på brystet, og buk langsomt som en ridder. En række ad gangen hilser på den modsatte side af klassen. Hvor dybt kan man bukke uden at sige en lyd?"
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-22",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 22",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 22",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 22: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Historiens detektiv: Tegn tre ting på tavlen: en ridderhjelm, en fjerpen og en trillebør. Fortæl om en, der har brugt dem, uden at sige hvem. Klassen peger på tingen. Så er det en elev, der fortæller om den næste."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:safe-by-bus",
+     "type": "G2-680",
+     "pause": "Løft begge hænder, og dirigér et orkester: langsomt, hurtigt, stort og helt småt. Buk til sidst."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:denmark-first-map",
+     "type": "G1-177"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Hjælp skildpadden med at svømme hen til frøen",
+     "spare": true,
+     "together": "Historien om timen: Fortæl timen, som om den skete for tusind år siden: »Der var engang en klasse, som …«. Fem elever fortæller hver en del. Slut med »og de lever endnu«, og ryd op."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-23",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 23",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 23",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 23: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Fastelavnsris: Tegn en bar gren på tavlen. Hver elev finder på noget at pynte den med og siger det højt. Du tegner med. Hvor mange ting skal der til, før grenen er helt fuld?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:cycling-first-rules",
+     "type": "G2-117",
+     "pause": "Hejs et sejl op med begge arme, tag om roret, og drej det roligt til begge sider."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-307"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-419",
+     "pin": ".",
+     "title": "Trin for trin: tegn en gorilla",
+     "spare": true,
+     "together": "Tønden er tom: Klassen trommer med fingrene på bordet som mange små slag på en tønde. Det går hurtigere og hurtigere. På dit tegn går den i stykker, og alle er stille. Tromlerne bliver pakket væk."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-24",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 24",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 24",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 24: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Den røde tråd: Begynd en historie om et barn, der kommer til en ny by. Peg på en elev, som lægger én sætning til, og peg så på den næste. Du må sige »men så« hver gang, noget skal ske. Slut den godt efter ti sætninger."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:our-town-places",
+     "type": "G1-959",
+     "pause": "Lad, som om I kører på løbehjul: tyve små skub med det ene ben og så med det andet."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:be-seen-in-the-dark",
+     "type": "G1-758"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "spare": true,
+     "together": "Ven til venstre: Hver elev siger noget venligt om arbejdet på bordet til venstre for sig selv: »Du har skrevet tydeligt.« Den bageste siger det til dig. Det skal handle om arbejdet og være sandt."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-25",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 25",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 25",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 25: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Det gode ordbytte: Skriv »Du må ikke være med« på tavlen. Hvordan kan man sige det, man mener, uden at gøre nogen ked af det? Find tre bedre sætninger sammen, og prøv at sige dem med en venlig stemme."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:family-relationships",
+     "type": "G2-362",
+     "pause": "Buk jer ned, og bind et usynligt snørebånd på hver sko. Ræk så op efter en hat på knagen."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-373"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": ".",
+     "title": "Tegn oven på, og tegn selv: en tyrannosaurus rex",
+     "spare": true,
+     "together": "Det omvendte skænderi: To elever »skændes« om, hvem der skal have lov til at være først ud: »Nej, du!« – »Nej, det er dig!« Klassen griner med. Gå så i den orden, der er roligst."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-26",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 26",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 26",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 26: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Hvad ville du gøre? Fortæl en lille sag om et opdigtet barn: Aksel finder en handske på gangen. Han har travlt. Hør tre forskellige forslag, og spørg efter hvert: »Hvad sker der så bagefter?«"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:home-in-the-1960s",
+     "type": "G2-139",
+     "pause": "Gå på stedet i en meget lang trappe, tolv trin op og tolv trin ned."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-367"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Sejl båden hen til huset",
+     "spare": true,
+     "together": "En sætning at øve: »Vil du være med?« Sig den gladt, genert, travlt og kedeligt. Hvilken måde gør det lettest at sige ja? Slut med, at alle siger den på den bedste måde i kor."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-27",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 27",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 27",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 27: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Gåden om stedet: Tænk på et sted i en by: et posthus, en havn, en svømmehal. Giv tre ledetråde, og begynd med den sværeste. Klassen gætter først, når alle tre er sagt. Lad tre elever lave deres egen gåde."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:technology-then-now",
+     "type": "G2-830",
+     "pause": "Pump et cykeldæk: begge hænder ned og op, ti gange. Mærk til sidst, om det er hårdt."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:bar-graphs",
+     "type": "G2-237"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-419",
+     "pin": ".",
+     "title": "Trin for trin: tegn en fugl",
+     "spare": true,
+     "together": "Hånden på hjørnet: Hvert bord er en lille by. Når du siger byens nummer, lægger alle i byen en hånd på deres eget bordhjørne og bliver stille. Så ved man, at byen er klar til at lukke."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-28",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 28",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 28",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 28: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Påskeæggets mønster: Tegn et stort æg på tavlen med tre bånd. En elev tegner begyndelsen af et mønster i det øverste, og en anden gør båndet færdigt. Klassen siger, hvad der kommer næste gang. Fyld alle tre bånd."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:school-hundred-years-ago",
+     "type": "G2-033",
+     "pause": "Rul en stor gulerod af dej ud på bordet foran jer med flade hænder, og stræk så fingrene."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": ".",
+     "title": "Tegn oven på, og tegn selv: en svamp",
+     "spare": true,
+     "together": "Gækkens bogstaver: Tegn et prikket navn på tavlen med én prik for hvert bogstav. Det er et ord fra timen. Klassen gætter bogstaverne. Kommer der tre forkerte, giver du en ledetråd."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-29",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 29",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 29",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 29: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "spare": true,
+     "together": "Klassens museum: Vælg fem ting i klassen, som skulle stå på et museum om hundrede år. Hvad skal der stå på skiltet? Lav skiltene sammen på tavlen. Hvilken ting ville det være sværest at forklare?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:money-then-now",
+     "type": "G2-754",
+     "pause": "Kast et usynligt fiskenet langt ud, og hal det ind igen med lange tag. Fem gange."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:shades-of-meaning",
+     "type": "G1-396"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-411",
+     "spare": true,
+     "together": "Museet lukker: Alle er figurer på et museum og står helt stille. Du går rundt som vagten og slukker lyset. Den figur, du nikker til, bliver levende og pakker sin taske, uden at de andre rører sig."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-30",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 30",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 30",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 30: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "To slags ønsker: »Hvad skal man bruge, og hvad er bare rart at have?« Sig vand, slik, sko, computerspil, mad og en rød kasket. Klassen viser en knyttet hånd for nødvendigt og en åben hånd for rart at have. Er alle enige?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:many-jobs-one-good",
+     "type": "G1-855",
+     "pause": "Vask en høj rude i store cirkler, først med højre hånd og så med venstre."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-305"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Dagens værdi: Hvad i denne time kunne man ikke købe for penge? Hør fem svar: et grin, en god idé, hjælp fra en anden. Lad klassen vælge det, de ville betale mest for, hvis man kunne."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-31",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 31",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 31",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 31: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "spare": true,
+     "together": "Pengenes rejse: Fortæl, hvor en krone har været: hos en bager, i en lomme, i en automat, hos en frisør. Hver gang siger en elev, hvor den kommer hen nu. Efter ti stop: Hvem har haft glæde af den?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:cardinal-directions",
+     "type": "G2-369",
+     "pause": "Stå i en bus, der svinger: læn jer til højre, til venstre, frem og tilbage. Bussen stopper."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:road-signs",
+     "type": "G2-361"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": ".",
+     "title": "Tegn hesten færdig",
+     "spare": true,
+     "together": "Kassen gøres op: Butikken har lukket. Hvert bord tæller blyanter, viskelædere og sakse på bordet og siger tallet. Du lægger det sammen på tavlen. Hvor meget har klassen fælles?"
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-32",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 32",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 32",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 32: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Reklame for en blyant: Hvert bord har to minutter til at finde på én sætning, der får alle til at ville have en blyant. Læs sætningerne op. Hvilke af dem er sande, og hvilke er bare smarte?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:denmark-cities-and-bridges",
+     "type": "G2-199",
+     "pause": "Vend otte sider i en kæmpestor avis med strakte arme. Fold den så sammen til ingenting."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:pocket-money",
+     "type": "G2-676"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Sandt mærke: Sig tre ting om timen, og lad én af dem være pyntet lidt, som i en reklame. Klassen finder den. Lad en elev lave tre nye. Hvad er det ved ordene, der afslører det?"
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-33",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 33",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 33",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 33: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: Ved åen",
+     "spare": true,
+     "together": "Vejviseren: En fremmed kommer ind og vil hen til biblioteket. Du spiller den fremmede og misforstår alt, der ikke er helt klart. Klassen må sige det bedre: højre, venstre, forbi, over for. Hvornår forstod du det?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:nordic-neighbours",
+     "type": "G2-028",
+     "pause": "Sav et bræt over med lange, rolige tag. Når det er delt, skifter I arm og tager et til."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:ad-detective",
+     "type": "G2-677"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": ".",
+     "title": "Tegn tegningen af en dinosaur færdig",
+     "spare": true,
+     "together": "Hjem ad ruten: Sig vejen fra døren til vinduet med verdenshjørner eller med højre og venstre. En elev følger den med en finger i luften. Rydder alle op imens, slutter ruten ved den bageste stol."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-34",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 34",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 34",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 34: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "spare": true,
+     "together": "Færgen lægger fra: Tegn en havn og en ø på tavlen. Klassen er passagererne og siger på skift, hvorfor de skal over til øen. Hvad skal færgen have med, som man ikke kan få på øen? Lad den sejle med en streg."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:continents",
+     "type": "G2-370",
+     "pause": "Løft begge hænder, og dirigér et orkester: langsomt, hurtigt, stort og helt småt. Buk til sidst."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:tools-and-skills",
+     "type": "G2-627"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Broen bliver hævet: To rækker rækker armene frem mod hinanden uden at røre; det er broen. Når skibet kommer, løfter de dem. Du sejler igennem med en bog. Så kører bilerne igen, og I bytter rækker."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-35",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-35",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 35",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 35",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 35: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Den kloge konge: Fortæl, at en konge i en gammel fortælling måtte ønske sig én ting og valgte at blive klog i stedet for rig. Hvad kan man bruge klogskab til? Hør fem svar, og skriv det, I synes bedst om."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:natural-cultural-landscape",
+     "type": "G2-753",
+     "pause": "Hejs et sejl op med begge arme, tag om roret, og drej det roligt til begge sider."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-307"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": ".",
+     "title": "Tegn tegningen af et næsehorn færdig",
+     "spare": true,
+     "together": "Det, der varer ved: Hvad kan man ikke få øje på, men alligevel have med sig hele livet? Hør svar som en sang, et sprog, noget, man har lært. Skriv tre på tavlen, og lad dem stå."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-36",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-36",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 36",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 36",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 36: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: Ved søen",
+     "spare": true,
+     "together": "Det rigtige redskab: Du viser et arbejde uden ord: male, bage, klippe hår, reparere. Klassen siger både faget og ét redskab. Prøv at vise et, hvor der er flere rigtige svar. Hvilke fag bruger det samme?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:who-does-what-in-town",
+     "type": "G2-757",
+     "pause": "Lad, som om I kører på løbehjul: tyve små skub med det ene ben og så med det andet."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-373"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Sidste mand slukker: Mange har arbejde, som ingen ser, for eksempel om natten. Klassen gør lokalet klar til dem: stole ind, vinduer lukket, gulvet frit. Se på det fra døren. Ville du have lyst til at komme ind her?"
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-37",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-37",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 37",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 37",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 37: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "spare": true,
+     "together": "Billedet bag billedet: Tegn en ramme på tavlen med to børn og en bold. Hvad skete der lige før, og hvad er der uden for rammen? Hør mange forslag. Hvilke ting kan man slet ikke vide, når man kun har billedet?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:old-photo-questions",
+     "type": "G2-625",
+     "pause": "Buk jer ned, og bind et usynligt snørebånd på hver sko. Ræk så op efter en hat på knagen."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-367"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": ".",
+     "title": "Tegn tegningen af en søhest færdig",
+     "spare": true,
+     "together": "Et billede uden kamera: Klassen stiller sig, så det kan ses, hvad I har lavet i dag. Du tegner en ramme i luften og siger »klik«. Hvad ville nogen om hundrede år se? Sæt jer uden at vælte billedet."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-38",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-38",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 38",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 38",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 38: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Flagalleen: Tegn fem tomme flag med et kors på tavlen; det er de nordiske lande. Klassen siger farverne, og du skriver dem i felterne. Er der et, I er i tvivl om, sætter I et spørgsmålstegn og ser det efter senere."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:jobs-earning-money",
+     "type": "G1-667",
+     "pause": "Gå på stedet i en meget lang trappe, tolv trin op og tolv trin ned."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:bar-graphs",
+     "type": "G2-237"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Farvel i Norden: Man siger »farvel« på dansk, »hej då« på svensk, »ha det« på norsk, »hei hei« på finsk og »bless« på islandsk. Øv dem i kor, og lad hver række vælge sin egen, når timen slutter."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-39",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-39",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 39",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 39",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 39: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: I zoologisk have",
+     "spare": true,
+     "together": "Brevet til fremtiden: »I år 2100 finder en klasse et brev fra os.« Hvad skal der stå om en helt almindelig skoledag? Skriv seks sætninger sammen på tavlen. Hvad ville de mon grine ad?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:school-hundred-years-ago",
+     "type": "G2-033",
+     "pause": "Pump et cykeldæk: begge hænder ned og op, ti gange. Mærk til sidst, om det er hårdt."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": ".",
+     "title": "Tegn tegningen af en krabbe færdig",
+     "spare": true,
+     "together": "Kassen med minder: Hver række lægger en god ting fra året ned i en usynlig kasse. Du skriver ordene på låget. Hvad skal de børn vide, der får klassen næste år? Bind en sløjfe om med begge hænder."
+    }
+   ]
+  },
+  {
+   "id": "dasam2-skoleuge-40",
+   "slug": "vikartime-historie-kristendom-samfund-2-klasse-skoleuge-40",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Vikartime i historie, kristendom og samfund, 2. klasse: skoleuge 40",
+   "metaTitle": "Vikartime i historie og samfund til 2. klasse, skoleuge 40",
+   "metaDescription": "Vikartime i historie, kristendom og samfund til 2. klasse, skoleuge 40: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Med vejledning.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "spare": true,
+     "together": "Hvem gjorde det muligt? Vælg noget, klassen har været glad for i år, måske en udflugt eller en fest. Hvem hjalp til? Tegn en streg ud til hver hjælper: chaufføren, pedellen, læreren og jer selv."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:money-then-now",
+     "type": "G2-754",
+     "pause": "Rul en stor gulerod af dej ud på bordet foran jer med flade hænder, og stræk så fingrene."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-305"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Klassens tidslinje: Tegn en lang streg fra august til juni. Eleverne siger, hvad der skete hvornår, og du sætter prikker. Hvor er der flest? Slut med en lille sol yderst til højre."
+    }
+   ]
   }
  ]
 }

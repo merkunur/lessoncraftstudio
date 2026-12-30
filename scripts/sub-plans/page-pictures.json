@@ -361,6 +361,20 @@
     "syltetøj"
    ]
   },
+  "affaldssortering-g1012-5": {
+   "pictures": [],
+   "words": [
+    "dåse",
+    "dåser",
+    "flaske",
+    "flasker",
+    "glas",
+    "lastbil",
+    "mælk",
+    "sodavand",
+    "syltetøj"
+   ]
+  },
   "affaldssortering-g1661-3": {
    "pictures": [],
    "words": [
@@ -370,6 +384,31 @@
     "handsker",
     "hænder",
     "sække"
+   ]
+  },
+  "affaldssortering-g1661-4": {
+   "pictures": [],
+   "words": [
+    "dåse",
+    "dåser",
+    "flasker",
+    "handsker",
+    "hænder",
+    "sæk",
+    "sække"
+   ]
+  },
+  "affaldssortering-g2885-3": {
+   "pictures": [],
+   "words": [
+    "bog",
+    "cykel",
+    "dåser",
+    "flaske",
+    "flasker",
+    "jakke",
+    "papir",
+    "tænder"
    ]
   },
   "affaldssortering-k357-4": {
@@ -932,6 +971,41 @@
     "kalkun"
    ]
   },
+  "alfabetisk-raekkefoelge-dessert-s-h-g1245-4": {
+   "pictures": [
+    "cake",
+    "donut",
+    "lollipop",
+    "pudding",
+    "sundae",
+    "waffle"
+   ],
+   "words": [
+    "budding",
+    "doughnut",
+    "isbæger",
+    "kage",
+    "slikkepind",
+    "vaffel"
+   ]
+  },
+  "alfabetisk-raekkefoelge-dyr-g1245": {
+   "pictures": [
+    "camel",
+    "horse",
+    "seagull",
+    "woodpecker",
+    "zebra"
+   ],
+   "words": [
+    "gris",
+    "hest",
+    "kamel",
+    "måge",
+    "spætte",
+    "zebra"
+   ]
+  },
   "alfabetisk-raekkefoelge-erhverv-g1262-5": {
    "pictures": [
     "astronaut",
@@ -944,6 +1018,55 @@
     "læge",
     "pedel",
     "tømrer"
+   ]
+  },
+  "alfabetisk-raekkefoelge-former-g1245-3": {
+   "pictures": [
+    "circle",
+    "cube",
+    "heart",
+    "oval",
+    "rectangle",
+    "star"
+   ],
+   "words": [
+    "oval"
+   ]
+  },
+  "alfabetisk-raekkefoelge-frugter-sh-g1245-6": {
+   "pictures": [
+    "banana",
+    "cherry",
+    "lemon",
+    "orange",
+    "strawberry",
+    "watermelon"
+   ],
+   "words": [
+    "appelsin",
+    "banan",
+    "citron",
+    "jordbær",
+    "kirsebær",
+    "vandmelon"
+   ]
+  },
+  "alfabetisk-raekkefoelge-grontsager-g1245-5": {
+   "pictures": [
+    "asparagus",
+    "leek",
+    "onion",
+    "potato",
+    "pumpkin",
+    "tomato"
+   ],
+   "words": [
+    "asparges",
+    "græskar",
+    "kartoffel",
+    "løg",
+    "porre",
+    "tomat"
    ]
   },
   "alfabetisk-raekkefoelge-hjem-sh-g1264-4": {
@@ -975,6 +1098,23 @@
     "fløjte",
     "jakke",
     "shorts"
+   ]
+  },
+  "alfabetisk-raekkefoelge-strand-sh-g1245-2": {
+   "pictures": [
+    "anchor",
+    "bucket",
+    "compass",
+    "lemonade",
+    "lighthouse",
+    "watermelon"
+   ],
+   "words": [
+    "anker",
+    "fyrtårn",
+    "limonade",
+    "spand",
+    "vandmelon"
    ]
   },
   "alfabetisk-rekkefolge-blomster-g1263-5": {
@@ -6451,6 +6591,36 @@
   "billedserier-g1402-2": {
    "pictures": [],
    "words": []
+  },
+  "billedserier-g2123-3": {
+   "pictures": [],
+   "words": [
+    "glas",
+    "mælk",
+    "ost",
+    "smør",
+    "yoghurt"
+   ]
+  },
+  "billedserier-g2123-4": {
+   "pictures": [],
+   "words": [
+    "glas",
+    "mælk",
+    "ost",
+    "smør",
+    "yoghurt"
+   ]
+  },
+  "billedserier-g2123-5": {
+   "pictures": [],
+   "words": [
+    "glas",
+    "mælk",
+    "ost",
+    "smør",
+    "yoghurt"
+   ]
   },
   "billedserier-g2378-3": {
    "pictures": [],
@@ -13074,6 +13244,15 @@
    ],
    "words": []
   },
+  "diagrammer-former-g2238-5": {
+   "pictures": [
+    "circle",
+    "cube",
+    "cylinder",
+    "heart"
+   ],
+   "words": []
+  },
   "diagrammer-frugter-g1143-5": {
    "pictures": [
     "clementine",
@@ -13082,6 +13261,16 @@
     "raspberry"
    ],
    "words": []
+  },
+  "diagrammer-g2747-4": {
+   "pictures": [],
+   "words": []
+  },
+  "diagrammer-g2747-5": {
+   "pictures": [],
+   "words": [
+    "bål"
+   ]
   },
   "diagrammer-g3183-3": {
    "pictures": [],
@@ -13118,6 +13307,15 @@
    ],
    "words": []
   },
+  "diagrammer-grontsager-g2237-5": {
+   "pictures": [
+    "carrot",
+    "cucumber",
+    "eggplant",
+    "leek"
+   ],
+   "words": []
+  },
   "diagrammer-grontsager-g2238-3": {
    "pictures": [
     "leek",
@@ -13131,6 +13329,13 @@
    "pictures": [
     "cauliflower",
     "spinach"
+   ],
+   "words": []
+  },
+  "diagrammer-havliv-g1146-6": {
+   "pictures": [
+    "fish",
+    "manatee"
    ],
    "words": []
   },
@@ -13154,6 +13359,13 @@
   "diagrammer-klassevaerelse-g1146-3": {
    "pictures": [
     "chair",
+    "tape"
+   ],
+   "words": []
+  },
+  "diagrammer-klassevaerelse-g2238-4": {
+   "pictures": [
+    "table",
     "tape"
    ],
    "words": []
@@ -13204,6 +13416,32 @@
     "drum",
     "female-singer",
     "violin"
+   ],
+   "words": []
+  },
+  "diagrammer-musik-g2237-4": {
+   "pictures": [
+    "drum",
+    "female-singer",
+    "piano"
+   ],
+   "words": []
+  },
+  "diagrammer-rummet-g1141-5": {
+   "pictures": [
+    "comet",
+    "galaxy",
+    "mars",
+    "satellite"
+   ],
+   "words": []
+  },
+  "diagrammer-strand-g1143-2": {
+   "pictures": [
+    "chair",
+    "driftwood",
+    "seashell",
+    "sunscreen"
    ],
    "words": []
   },
@@ -16304,6 +16542,55 @@
     "sokk"
    ]
   },
+  "dyrs-levesteder-g2380-3": {
+   "pictures": [
+    "badger",
+    "beaver",
+    "elephant",
+    "penguin",
+    "squirrel",
+    "woodpecker"
+   ],
+   "words": [
+    "gren",
+    "hakker",
+    "træstammer"
+   ]
+  },
+  "dyrs-levesteder-g2380-4": {
+   "pictures": [
+    "gorilla",
+    "squirrel",
+    "toucan",
+    "walrus",
+    "woodpecker"
+   ],
+   "words": [
+    "gren",
+    "grene",
+    "hakker",
+    "træstammer",
+    "tunge",
+    "årer"
+   ]
+  },
+  "dyrs-levesteder-g2380-5": {
+   "pictures": [
+    "beaver",
+    "bee",
+    "elephant",
+    "penguin",
+    "squirrel",
+    "toucan",
+    "woodpecker"
+   ],
+   "words": [
+    "gren",
+    "grene",
+    "hakker",
+    "træstammer"
+   ]
+  },
   "dyrs-udvikling-g1377-2": {
    "pictures": [],
    "words": []
@@ -16321,6 +16608,21 @@
     "and",
     "fjer",
     "høne",
+    "måge",
+    "måger"
+   ]
+  },
+  "dyrs-udvikling-g1640-4": {
+   "pictures": [
+    "cow",
+    "deer",
+    "seagull"
+   ],
+   "words": [
+    "and",
+    "fjer",
+    "høne",
+    "lam",
     "måge",
     "måger"
    ]
@@ -18168,6 +18470,85 @@
     "lommelygte"
    ]
   },
+  "faerdselslaere-g1758-5": {
+   "pictures": [],
+   "words": [
+    "cykel",
+    "jakke",
+    "lommelygte"
+   ]
+  },
+  "faerdselslaere-g2117-3": {
+   "pictures": [],
+   "words": [
+    "arm",
+    "cykel",
+    "hjelm",
+    "hånd",
+    "klokke",
+    "lommelygte"
+   ]
+  },
+  "faerdselslaere-g2117-4": {
+   "pictures": [],
+   "words": [
+    "arm",
+    "cykel",
+    "hjelm",
+    "hånd",
+    "klokke"
+   ]
+  },
+  "faerdselslaere-g2117-5": {
+   "pictures": [],
+   "words": [
+    "arm",
+    "cykel",
+    "hjelm",
+    "hånd",
+    "klokke"
+   ]
+  },
+  "faerdselslaere-g2361-3": {
+   "pictures": [],
+   "words": [
+    "cykler",
+    "sti"
+   ]
+  },
+  "faerdselslaere-g2361-4": {
+   "pictures": [],
+   "words": [
+    "biler",
+    "cykler",
+    "legeplads",
+    "sti"
+   ]
+  },
+  "faerdselslaere-g2361-5": {
+   "pictures": [],
+   "words": [
+    "cykler",
+    "sti"
+   ]
+  },
+  "faerdselslaere-g2680-3": {
+   "pictures": [],
+   "words": [
+    "biler",
+    "bus",
+    "stole"
+   ]
+  },
+  "faerdselslaere-g2680-4": {
+   "pictures": [],
+   "words": [
+    "biler",
+    "bus",
+    "stiger",
+    "stole"
+   ]
+  },
   "faerdselslaere-k369": {
    "pictures": [],
    "words": [
@@ -18895,6 +19276,10 @@
     "slede"
    ]
   },
+  "familie-og-stamtrae-g1385-3": {
+   "pictures": [],
+   "words": []
+  },
   "familie-og-stamtrae-g1385-4": {
    "pictures": [],
    "words": []
@@ -18929,6 +19314,16 @@
     "sæl"
    ]
   },
+  "familie-og-stamtrae-g1658-3": {
+   "pictures": [
+    "heater",
+    "notebook"
+   ],
+   "words": [
+    "computer",
+    "pen"
+   ]
+  },
   "familie-og-stamtrae-g1658-4": {
    "pictures": [
     "heater",
@@ -18951,6 +19346,52 @@
     "pen",
     "tablet",
     "whiteboard"
+   ]
+  },
+  "familie-og-stamtrae-g2362-4": {
+   "pictures": [],
+   "words": []
+  },
+  "familie-og-stamtrae-g2362-5": {
+   "pictures": [],
+   "words": []
+  },
+  "familie-og-stamtrae-g2625-3": {
+   "pictures": [],
+   "words": [
+    "bog",
+    "vinduer"
+   ]
+  },
+  "familie-og-stamtrae-g2830-4": {
+   "pictures": [
+    "bus"
+   ],
+   "words": [
+    "brev",
+    "bus",
+    "computer",
+    "hest",
+    "papir",
+    "pære",
+    "vask",
+    "vaskemaskine"
+   ]
+  },
+  "familie-og-stamtrae-g2830-5": {
+   "pictures": [
+    "bus"
+   ],
+   "words": [
+    "brev",
+    "bus",
+    "computer",
+    "glas",
+    "hest",
+    "papir",
+    "pære",
+    "vask",
+    "vaskemaskine"
    ]
   },
   "familie-og-stamtrae-k716": {
@@ -20467,6 +20908,41 @@
     "sko"
    ]
   },
+  "find-par-i-naturen-g1013-4": {
+   "pictures": [
+    "bicycle",
+    "lock"
+   ],
+   "words": [
+    "cykel",
+    "dør",
+    "døre",
+    "flaske",
+    "jakke",
+    "lader",
+    "lås",
+    "låse",
+    "rygsæk",
+    "sko"
+   ]
+  },
+  "find-par-i-naturen-g1013-5": {
+   "pictures": [
+    "bicycle",
+    "lock"
+   ],
+   "words": [
+    "cykel",
+    "dør",
+    "døre",
+    "flaske",
+    "jakke",
+    "lader",
+    "lås",
+    "rygsæk",
+    "sko"
+   ]
+  },
   "find-par-i-naturen-g1014-3": {
    "pictures": [],
    "words": [
@@ -20477,6 +20953,42 @@
     "kylling",
     "lam",
     "tyr"
+   ]
+  },
+  "find-par-i-naturen-g1014-4": {
+   "pictures": [],
+   "words": [
+    "føl",
+    "hane",
+    "høne",
+    "kalv",
+    "kylling",
+    "lam",
+    "tyr"
+   ]
+  },
+  "find-par-i-naturen-g1014-5": {
+   "pictures": [],
+   "words": [
+    "føl",
+    "hane",
+    "høne",
+    "kalv",
+    "kylling",
+    "lam",
+    "tyr"
+   ]
+  },
+  "find-par-i-naturen-g1667-3": {
+   "pictures": [
+    "cake",
+    "doctor"
+   ],
+   "words": [
+    "kasse",
+    "læger",
+    "løn",
+    "sofa"
    ]
   },
   "find-par-i-naturen-g1751-3": {
@@ -20503,6 +21015,76 @@
     "sti",
     "tæer",
     "vandpyt"
+   ]
+  },
+  "find-par-i-naturen-g1772-4": {
+   "pictures": [],
+   "words": [
+    "hund",
+    "jorden",
+    "krage",
+    "ræv",
+    "sti",
+    "tæer",
+    "vandpyt"
+   ]
+  },
+  "find-par-i-naturen-g1772-5": {
+   "pictures": [],
+   "words": [
+    "hund",
+    "jorden",
+    "krage",
+    "ræv",
+    "sti",
+    "tæer",
+    "vandpyt"
+   ]
+  },
+  "find-par-i-naturen-g2067-4": {
+   "pictures": [
+    "butterfly",
+    "dragonfly",
+    "owl"
+   ],
+   "words": [
+    "blomst",
+    "guldsmed",
+    "kat",
+    "mus",
+    "myg",
+    "øje",
+    "øjne",
+    "øre"
+   ]
+  },
+  "find-par-i-naturen-g2067-5": {
+   "pictures": [
+    "bat",
+    "cat",
+    "dragonfly",
+    "owl"
+   ],
+   "words": [
+    "blomst",
+    "guldsmed",
+    "kat",
+    "mus",
+    "myg",
+    "øje",
+    "øjne",
+    "øre"
+   ]
+  },
+  "find-par-i-naturen-g2757-3": {
+   "pictures": [],
+   "words": [
+    "borde",
+    "fodbold",
+    "griller",
+    "løn",
+    "pølser",
+    "telt"
    ]
   },
   "find-par-i-naturen-k205-2": {
@@ -22283,6 +22865,16 @@
     "pude"
    ]
   },
+  "foelelser-g1653-3": {
+   "pictures": [
+    "bus"
+   ],
+   "words": [
+    "bus",
+    "skov",
+    "vask"
+   ]
+  },
   "foelelser-g1653-4": {
    "pictures": [
     "bus"
@@ -22325,6 +22917,19 @@
     "bog",
     "salt"
    ]
+  },
+  "foelelser-g2748-3": {
+   "pictures": [],
+   "words": [
+    "dommer",
+    "kørestol",
+    "lader",
+    "æbler"
+   ]
+  },
+  "foelelser-g2748-4": {
+   "pictures": [],
+   "words": []
   },
   "foelelser-g3739-3": {
    "pictures": [
@@ -24899,6 +25504,13 @@
    ],
    "words": []
   },
+  "geometri-frugter-g2248": {
+   "pictures": [
+    "clementine",
+    "pineapple"
+   ],
+   "words": []
+  },
   "geometri-g2241-3": {
    "pictures": [
     "trapezoid",
@@ -25249,6 +25861,20 @@
    ],
    "words": []
   },
+  "geometri-kokkenredskaber-g2248-6": {
+   "pictures": [
+    "bowl",
+    "knife",
+    "ladle",
+    "plate",
+    "pot",
+    "saucepan",
+    "spatula",
+    "tongs",
+    "whisk"
+   ],
+   "words": []
+  },
   "geometri-musik-g2247-4": {
    "pictures": [
     "drum",
@@ -25263,6 +25889,18 @@
     "chair",
     "couch",
     "desk"
+   ],
+   "words": []
+  },
+  "geometri-toj-g2248-4": {
+   "pictures": [
+    "beanie",
+    "boots",
+    "mitten",
+    "scarf",
+    "shoe",
+    "underpants",
+    "vest"
    ],
    "words": []
   },
@@ -31427,6 +32065,84 @@
     "tomater"
    ]
   },
+  "hygiejne-og-gode-vaner-g2800-3": {
+   "pictures": [],
+   "words": [
+    "dråber",
+    "glas",
+    "hånd",
+    "hænder",
+    "læge",
+    "mund",
+    "olie",
+    "skade",
+    "vask"
+   ]
+  },
+  "hygiejne-og-gode-vaner-g2800-4": {
+   "pictures": [],
+   "words": [
+    "dråber",
+    "glas",
+    "hånd",
+    "hænder",
+    "læge",
+    "mund",
+    "olie",
+    "skade",
+    "vask"
+   ]
+  },
+  "hygiejne-og-gode-vaner-g2800-5": {
+   "pictures": [],
+   "words": [
+    "dråber",
+    "glas",
+    "hånd",
+    "hænder",
+    "læge",
+    "mund",
+    "olie",
+    "skade",
+    "vask"
+   ]
+  },
+  "hygiejne-og-gode-vaner-g2803-4": {
+   "pictures": [
+    "egg",
+    "pasta"
+   ],
+   "words": [
+    "blomme",
+    "fisk",
+    "grøntsager",
+    "gulerod",
+    "knogler",
+    "mælk",
+    "ost",
+    "pasta",
+    "sodavand",
+    "tænder",
+    "æble"
+   ]
+  },
+  "hygiejne-og-gode-vaner-g2803-5": {
+   "pictures": [
+    "orange"
+   ],
+   "words": [
+    "appelsin",
+    "fisk",
+    "grøntsager",
+    "gulerod",
+    "havregrød",
+    "knogler",
+    "mælk",
+    "ost",
+    "tænder",
+    "æble"
+   ]
+  },
   "hygiejne-og-gode-vaner-k146-4": {
    "pictures": [
     "backpack",
@@ -35127,6 +35843,77 @@
     "lastbil",
     "panda",
     "traktor"
+   ]
+  },
+  "indsaet-det-rigtige-ord-g1367-4": {
+   "pictures": [
+    "bear",
+    "rooster",
+    "sailboat"
+   ],
+   "words": [
+    "bjørn",
+    "føl",
+    "gås",
+    "hane",
+    "hest",
+    "kalv",
+    "kamel",
+    "kano",
+    "lam",
+    "lama",
+    "sejlbåd",
+    "tyr",
+    "ulv"
+   ]
+  },
+  "indsaet-det-rigtige-ord-g1367-5": {
+   "pictures": [
+    "foal",
+    "lion",
+    "rabbit",
+    "submarine",
+    "woodpecker"
+   ],
+   "words": [
+    "dukke",
+    "færge",
+    "føl",
+    "gulerod",
+    "hakker",
+    "kanin",
+    "lam",
+    "løve",
+    "spætte",
+    "tiger",
+    "ubåd",
+    "ugle",
+    "ulv"
+   ]
+  },
+  "indsaet-det-rigtige-ord-g1367-6": {
+   "pictures": [
+    "bucket",
+    "bus",
+    "canoe",
+    "dog",
+    "goat",
+    "rhinoceros"
+   ],
+   "words": [
+    "bil",
+    "bus",
+    "færge",
+    "føl",
+    "ged",
+    "gris",
+    "hund",
+    "kano",
+    "kat",
+    "næsehorn",
+    "skovl",
+    "spand",
+    "stiger"
    ]
   },
   "indsaet-det-rigtige-ord-g2349-3": {
@@ -44172,11 +44959,35 @@
     "øer"
    ]
   },
+  "kort-og-verdenshjoerner-g1177-4": {
+   "pictures": [],
+   "words": [
+    "øer"
+   ]
+  },
+  "kort-og-verdenshjoerner-g1177-5": {
+   "pictures": [],
+   "words": [
+    "øer"
+   ]
+  },
   "kort-og-verdenshjoerner-g1379-3": {
    "pictures": [],
    "words": [
     "bænk",
     "telt"
+   ]
+  },
+  "kort-og-verdenshjoerner-g1379-4": {
+   "pictures": [],
+   "words": [
+    "bænk"
+   ]
+  },
+  "kort-og-verdenshjoerner-g1379-5": {
+   "pictures": [],
+   "words": [
+    "bro"
    ]
   },
   "kort-og-verdenshjoerner-g1959-3": {
@@ -44185,6 +44996,55 @@
     "bøger",
     "læge"
    ]
+  },
+  "kort-og-verdenshjoerner-g1959-5": {
+   "pictures": [],
+   "words": [
+    "bøger",
+    "træner"
+   ]
+  },
+  "kort-og-verdenshjoerner-g2028-3": {
+   "pictures": [],
+   "words": []
+  },
+  "kort-og-verdenshjoerner-g2028-4": {
+   "pictures": [],
+   "words": []
+  },
+  "kort-og-verdenshjoerner-g2199-3": {
+   "pictures": [],
+   "words": [
+    "biler",
+    "bro",
+    "broer",
+    "øer"
+   ]
+  },
+  "kort-og-verdenshjoerner-g2199-4": {
+   "pictures": [],
+   "words": [
+    "biler",
+    "bro",
+    "broer",
+    "øer"
+   ]
+  },
+  "kort-og-verdenshjoerner-g2369-3": {
+   "pictures": [],
+   "words": []
+  },
+  "kort-og-verdenshjoerner-g2369-4": {
+   "pictures": [],
+   "words": []
+  },
+  "kort-og-verdenshjoerner-g2370-3": {
+   "pictures": [],
+   "words": []
+  },
+  "kort-og-verdenshjoerner-g2370-4": {
+   "pictures": [],
+   "words": []
   },
   "kort-og-verdenshjoerner-g3775-3": {
    "pictures": [],
@@ -44480,6 +45340,77 @@
   "kroppens-dele-g1356-6": {
    "pictures": [],
    "words": []
+  },
+  "kroppens-dele-g2018-3": {
+   "pictures": [],
+   "words": [
+    "hjerne"
+   ]
+  },
+  "kroppens-dele-g2018-4": {
+   "pictures": [],
+   "words": [
+    "hjerne"
+   ]
+  },
+  "kroppens-dele-g2018-5": {
+   "pictures": [],
+   "words": [
+    "cykler",
+    "hjerne",
+    "hoved"
+   ]
+  },
+  "kroppens-dele-g2064-3": {
+   "pictures": [],
+   "words": [
+    "gulerod",
+    "river",
+    "tænder"
+   ]
+  },
+  "kroppens-dele-g2064-4": {
+   "pictures": [],
+   "words": [
+    "gulerod",
+    "river",
+    "tænder"
+   ]
+  },
+  "kroppens-dele-g2064-5": {
+   "pictures": [],
+   "words": [
+    "gulerod",
+    "river",
+    "tænder"
+   ]
+  },
+  "kroppens-dele-g2065-3": {
+   "pictures": [],
+   "words": [
+    "mund",
+    "syren",
+    "tand",
+    "tandpasta"
+   ]
+  },
+  "kroppens-dele-g2065-4": {
+   "pictures": [],
+   "words": [
+    "mund",
+    "syren",
+    "tand",
+    "tandpasta"
+   ]
+  },
+  "kroppens-dele-g2065-5": {
+   "pictures": [],
+   "words": [
+    "mund",
+    "syren",
+    "tand",
+    "tandpasta"
+   ]
   },
   "kroppens-dele-k354": {
    "pictures": [],
@@ -50279,6 +51210,87 @@
     "kamelin"
    ]
   },
+  "laes-og-farvelaeg-ansigter-sh-g1242-64": {
+   "pictures": [
+    "alligator",
+    "bear",
+    "cat",
+    "dog",
+    "koala",
+    "lion",
+    "monkey",
+    "zebra"
+   ],
+   "words": [
+    "aber",
+    "bjørne",
+    "hunde",
+    "koalaer",
+    "løver",
+    "zebraer"
+   ]
+  },
+  "laes-og-farvelaeg-bondegard-sh-g1242-66": {
+   "pictures": [
+    "barn",
+    "cow",
+    "duck",
+    "farmer",
+    "goat",
+    "horse",
+    "rabbit",
+    "scarecrow",
+    "tractor",
+    "turkey",
+    "windmill"
+   ],
+   "words": [
+    "geder",
+    "kalkuner",
+    "lader",
+    "traktorer",
+    "vindmøller",
+    "ænder"
+   ]
+  },
+  "laes-og-farvelaeg-bondegardsdyr-sh-g1242-65": {
+   "pictures": [
+    "bee",
+    "camel",
+    "cow",
+    "dog",
+    "donkey",
+    "pig",
+    "rabbit",
+    "turkey"
+   ],
+   "words": [
+    "bier",
+    "hunde",
+    "kalkuner",
+    "kaniner",
+    "køer",
+    "æsler"
+   ]
+  },
+  "laes-og-farvelaeg-dessert-s-h-g1242-62": {
+   "pictures": [
+    "cupcake",
+    "donut",
+    "lollipop",
+    "muffin",
+    "pie",
+    "pudding",
+    "sundae"
+   ],
+   "words": [
+    "buddinger",
+    "cupcakes",
+    "isbægere",
+    "slikkepinde",
+    "tærter"
+   ]
+  },
   "laes-og-farvelaeg-dyr-sh-2-g1242-52": {
    "pictures": [
     "bull",
@@ -50425,6 +51437,48 @@
     "vandmeloner"
    ]
   },
+  "laes-og-farvelaeg-fugle-s-h-2-g1242-59": {
+   "pictures": [
+    "bird",
+    "duck",
+    "goose",
+    "hummingbird",
+    "owl",
+    "parrot",
+    "peacock",
+    "rooster",
+    "swan",
+    "toucan"
+   ],
+   "words": [
+    "fugle",
+    "gæs",
+    "papegøjer",
+    "påfugle",
+    "svaner",
+    "tukaner"
+   ]
+  },
+  "laes-og-farvelaeg-fugle-s-h-g1242-58": {
+   "pictures": [
+    "flamingo",
+    "owl",
+    "parrot",
+    "peacock",
+    "pelican",
+    "penguin",
+    "pigeon",
+    "toucan"
+   ],
+   "words": [
+    "duer",
+    "flamingoer",
+    "papegøjer",
+    "pelikaner",
+    "pingviner",
+    "påfugle"
+   ]
+  },
   "laes-og-farvelaeg-fugle-s-h-g1252-3": {
    "pictures": [
     "duck",
@@ -50487,6 +51541,23 @@
     "vandmænd"
    ]
   },
+  "laes-og-farvelaeg-hjem-og-natur-sh-g1242-70": {
+   "pictures": [
+    "bowl",
+    "door",
+    "leaf",
+    "moon",
+    "plant",
+    "sofa",
+    "table"
+   ],
+   "words": [
+    "borde",
+    "måner",
+    "skåle",
+    "sofaer"
+   ]
+  },
   "laes-og-farvelaeg-hjem-og-natur-sh-g1411-3": {
    "pictures": [
     "chair",
@@ -50502,6 +51573,49 @@
     "skyer",
     "sofaer",
     "stole"
+   ]
+  },
+  "laes-og-farvelaeg-hjem-sh-2-g1242-72": {
+   "pictures": [
+    "blender",
+    "bucket",
+    "chair",
+    "fan",
+    "flower",
+    "padlock",
+    "paintbrush",
+    "table",
+    "toaster"
+   ],
+   "words": [
+    "brødristere",
+    "hængelåse",
+    "pensler",
+    "spande",
+    "stole",
+    "ventilatorer"
+   ]
+  },
+  "laes-og-farvelaeg-hjem-sh-g1242-71": {
+   "pictures": [
+    "armchair",
+    "blender",
+    "clock",
+    "dresser",
+    "fan",
+    "fishbowl",
+    "lamp",
+    "microwave",
+    "teapot",
+    "toaster"
+   ],
+   "words": [
+    "akvarier",
+    "blendere",
+    "lænestole",
+    "mikrobølgeovne",
+    "tekander",
+    "ventilatorer"
    ]
   },
   "laes-og-farvelaeg-hjem-sh-g1409-4": {
@@ -50540,6 +51654,50 @@
    "pictures": [],
    "words": [
     "blyant"
+   ]
+  },
+  "laes-og-farvelaeg-klassevaerelse-2-s-h-g1242-61": {
+   "pictures": [
+    "chair",
+    "dresser",
+    "microscope",
+    "notebook",
+    "palette",
+    "pen",
+    "pencil",
+    "scissors",
+    "table",
+    "whiteboard"
+   ],
+   "words": [
+    "blyanter",
+    "kommoder",
+    "mikroskoper",
+    "notesbøger",
+    "paletter",
+    "stole"
+   ]
+  },
+  "laes-og-farvelaeg-klassevaerelse-s-h-g1242-60": {
+   "pictures": [
+    "book",
+    "briefcase",
+    "chair",
+    "marker",
+    "microphone",
+    "notebook",
+    "pen",
+    "ruler",
+    "table",
+    "whiteboard"
+   ],
+   "words": [
+    "borde",
+    "bøger",
+    "linealer",
+    "mikrofoner",
+    "notesbøger",
+    "penne"
    ]
   },
   "laes-og-farvelaeg-klassevaerelse-s-h-g1409-3": {
@@ -50605,6 +51763,47 @@
     "trompeter"
    ]
   },
+  "laes-og-farvelaeg-mad-sh-2-g1242-68": {
+   "pictures": [
+    "cake",
+    "croissant",
+    "donut",
+    "hamburger",
+    "lollipop",
+    "muffin",
+    "pizza",
+    "pretzel",
+    "soup"
+   ],
+   "words": [
+    "croissanter",
+    "kager",
+    "kringler",
+    "pizzaer",
+    "slikkepinde",
+    "supper"
+   ]
+  },
+  "laes-og-farvelaeg-mad-sh-g1242-67": {
+   "pictures": [
+    "cheese",
+    "cheeseburger",
+    "croissant",
+    "cupcake",
+    "donut",
+    "lollipop",
+    "pizza",
+    "pretzel",
+    "sandwich"
+   ],
+   "words": [
+    "cheeseburgere",
+    "croissanter",
+    "cupcakes",
+    "pizzaer",
+    "sandwicher"
+   ]
+  },
   "laes-og-farvelaeg-mad-sh-g1409-2": {
    "pictures": [
     "cheese",
@@ -50627,6 +51826,26 @@
     "slikkepinde",
     "småkager",
     "tacoer"
+   ]
+  },
+  "laes-og-farvelaeg-mobler-sh-g1242-69": {
+   "pictures": [
+    "bed",
+    "bowl",
+    "chair",
+    "couch",
+    "dresser",
+    "sofa",
+    "stool",
+    "table"
+   ],
+   "words": [
+    "borde",
+    "kommoder",
+    "senge",
+    "skåle",
+    "sofaer",
+    "stole"
    ]
   },
   "laes-og-farvelaeg-mobler-sh-g1410-4": {
@@ -50761,6 +51980,26 @@
     "hatte",
     "sokker",
     "t shirts"
+   ]
+  },
+  "laes-og-farvelaeg-uddannelse-sh-g1242-63": {
+   "pictures": [
+    "calculator",
+    "clock",
+    "letter",
+    "notebook",
+    "paintbrush",
+    "palette",
+    "pen",
+    "umbrella"
+   ],
+   "words": [
+    "lommeregnere",
+    "notesbøger",
+    "paletter",
+    "paraplyer",
+    "pensler",
+    "ure"
    ]
   },
   "laes-og-farvelaeg-uddannelse-sh-g1409-5": {
@@ -61645,6 +62884,15 @@
    ],
    "words": []
   },
+  "logikopgaver-bondegardsdyr-g2344-6": {
+   "pictures": [
+    "bee",
+    "goat",
+    "rooster",
+    "turkey"
+   ],
+   "words": []
+  },
   "logikopgaver-bondegardsdyr-g2345-2": {
    "pictures": [
     "bee",
@@ -61789,6 +63037,16 @@
    ],
    "words": []
   },
+  "logikopgaver-koretojer-g2319-10": {
+   "pictures": [
+    "airplane",
+    "bicycle",
+    "motorcycle",
+    "submarine",
+    "tractor"
+   ],
+   "words": []
+  },
   "logikopgaver-legetoj-g2345-3": {
    "pictures": [
     "blocks",
@@ -61806,6 +63064,17 @@
     "kangaroo",
     "koala",
     "monkey"
+   ],
+   "words": []
+  },
+  "logikopgaver-zoodyr-g2319-11": {
+   "pictures": [
+    "bear",
+    "camel",
+    "elephant",
+    "lion",
+    "monkey",
+    "panda"
    ],
    "words": []
   },
@@ -68474,6 +69743,23 @@
     "vase"
    ]
   },
+  "lydrette-ord-g1306": {
+   "pictures": [
+    "cup",
+    "sock",
+    "sun"
+   ],
+   "words": [
+    "bil",
+    "kam",
+    "kop",
+    "lam",
+    "mus",
+    "pen",
+    "sok",
+    "sol"
+   ]
+  },
   "lydrette-ord-g1306-2": {
    "pictures": [
     "comb",
@@ -68481,6 +69767,81 @@
     "leg",
     "mouse",
     "sun"
+   ],
+   "words": [
+    "bil",
+    "kam",
+    "kop",
+    "lam",
+    "mus",
+    "pen",
+    "sok",
+    "sol"
+   ]
+  },
+  "lydrette-ord-g1306-3": {
+   "pictures": [
+    "car",
+    "leg",
+    "mouse",
+    "pen"
+   ],
+   "words": [
+    "bil",
+    "kam",
+    "kop",
+    "lam",
+    "mus",
+    "pen",
+    "sok",
+    "sol"
+   ]
+  },
+  "lydrette-ord-g1306-4": {
+   "pictures": [
+    "cow",
+    "cup",
+    "house",
+    "mouse",
+    "sock",
+    "sun"
+   ],
+   "words": [
+    "bil",
+    "kam",
+    "kop",
+    "lam",
+    "mus",
+    "pen",
+    "sok",
+    "sol"
+   ]
+  },
+  "lydrette-ord-g1306-5": {
+   "pictures": [
+    "cow",
+    "house",
+    "leg",
+    "pen"
+   ],
+   "words": [
+    "bil",
+    "kam",
+    "kop",
+    "lam",
+    "mus",
+    "pen",
+    "sok",
+    "sol"
+   ]
+  },
+  "lydrette-ord-g1306-6": {
+   "pictures": [
+    "car",
+    "cup",
+    "house",
+    "pen",
+    "sock"
    ],
    "words": [
     "bil",
@@ -68827,6 +70188,19 @@
     "leaf"
    ],
    "words": []
+  },
+  "maaling-g2902-4": {
+   "pictures": [],
+   "words": [
+    "glas"
+   ]
+  },
+  "maaling-g2902-5": {
+   "pictures": [],
+   "words": [
+    "dråber",
+    "glas"
+   ]
   },
   "maaling-g3345-4": {
    "pictures": [],
@@ -72992,6 +74366,14 @@
     "vos",
     "zak"
    ]
+  },
+  "modsaetninger-g1307": {
+   "pictures": [],
+   "words": []
+  },
+  "modsaetninger-g1307-2": {
+   "pictures": [],
+   "words": []
   },
   "modsaetninger-g1307-4": {
    "pictures": [],
@@ -85761,6 +87143,72 @@
     "jorden"
    ]
   },
+  "plantens-dele-g2363-3": {
+   "pictures": [
+    "carrot",
+    "cauliflower",
+    "corn",
+    "cucumber",
+    "parsnip",
+    "spinach",
+    "tomato"
+   ],
+   "words": [
+    "blomst",
+    "frø"
+   ]
+  },
+  "plantens-dele-g2600-3": {
+   "pictures": [
+    "blackberry",
+    "coconut"
+   ],
+   "words": [
+    "agern",
+    "brombær",
+    "frø",
+    "fugl",
+    "fugle",
+    "græs",
+    "jorden",
+    "kasse",
+    "kokosnød"
+   ]
+  },
+  "plantens-dele-g2600-4": {
+   "pictures": [
+    "blackberry"
+   ],
+   "words": [
+    "agern",
+    "brombær",
+    "frø",
+    "fugl",
+    "fugle",
+    "græs",
+    "jorden",
+    "kasse"
+   ]
+  },
+  "plantens-dele-g2601-3": {
+   "pictures": [],
+   "words": [
+    "blomst",
+    "frø",
+    "æble",
+    "æbler"
+   ]
+  },
+  "plantens-dele-g2601-4": {
+   "pictures": [],
+   "words": [
+    "blomst",
+    "frø",
+    "mælkebøtte",
+    "æble",
+    "æbler"
+   ]
+  },
   "plantens-dele-k376": {
    "pictures": [
     "car",
@@ -87972,6 +89420,67 @@
     "librarian"
    ],
    "words": []
+  },
+  "raekkefoelge-og-livscyklusser-g2115-3": {
+   "pictures": [],
+   "words": [
+    "blyant",
+    "jorden",
+    "vindmølle"
+   ]
+  },
+  "raekkefoelge-og-livscyklusser-g2115-4": {
+   "pictures": [],
+   "words": [
+    "blyant",
+    "jorden",
+    "vindmølle",
+    "vindmøller"
+   ]
+  },
+  "raekkefoelge-og-livscyklusser-g2698-4": {
+   "pictures": [],
+   "words": [
+    "fugle",
+    "græs",
+    "larver",
+    "mus",
+    "ræv",
+    "ræve",
+    "ugler"
+   ]
+  },
+  "raekkefoelge-og-livscyklusser-g2698-5": {
+   "pictures": [],
+   "words": [
+    "agern",
+    "fugle",
+    "græs",
+    "knopper",
+    "larve",
+    "larver",
+    "mus",
+    "ræv",
+    "svamp"
+   ]
+  },
+  "raekkefoelge-og-livscyklusser-g2754-3": {
+   "pictures": [],
+   "words": [
+    "fisk"
+   ]
+  },
+  "raekkefoelge-og-livscyklusser-g2754-4": {
+   "pictures": [],
+   "words": [
+    "fisk"
+   ]
+  },
+  "raekkefoelge-og-livscyklusser-g2754-5": {
+   "pictures": [],
+   "words": [
+    "fisk"
+   ]
   },
   "raekkefoelge-og-livscyklusser-k094": {
    "pictures": [
@@ -90667,6 +92176,45 @@
     "brød",
     "høster",
     "ovn"
+   ]
+  },
+  "regne-med-penge-g1855-4": {
+   "pictures": [
+    "baker",
+    "farmer"
+   ],
+   "words": [
+    "bager",
+    "bord",
+    "brød",
+    "høster",
+    "ovn"
+   ]
+  },
+  "regne-med-penge-g1855-5": {
+   "pictures": [
+    "baker",
+    "cashier"
+   ],
+   "words": [
+    "bager",
+    "bord",
+    "brød",
+    "høster",
+    "ovn"
+   ]
+  },
+  "regne-med-penge-g2676-3": {
+   "pictures": [
+    "car",
+    "pencil"
+   ],
+   "words": [
+    "blyant",
+    "bolle",
+    "juice",
+    "æble",
+    "øre"
    ]
   },
   "regne-med-penge-g3181-3": {
@@ -98966,6 +100514,22 @@
    ],
    "words": []
   },
+  "sanserne-g1358-6": {
+   "pictures": [
+    "binoculars",
+    "cupcake",
+    "drum",
+    "ear",
+    "eye",
+    "feather",
+    "flower",
+    "hand",
+    "nose",
+    "piano",
+    "star"
+   ],
+   "words": []
+  },
   "sanserne-k355": {
    "pictures": [
     "ear",
@@ -102115,6 +103679,23 @@
    ],
    "words": []
   },
+  "skriv-ordet-aktiviteter-g1304-3": {
+   "pictures": [
+    "baseball",
+    "guitar",
+    "piano",
+    "playground",
+    "puzzle",
+    "violin"
+   ],
+   "words": [
+    "baseball",
+    "guitar",
+    "klaver",
+    "legeplads",
+    "violin"
+   ]
+  },
   "skriv-ordet-bakeri-g1244-42": {
    "pictures": [
     "cake",
@@ -102376,6 +103957,24 @@
     "svamp"
    ]
   },
+  "skriv-ordet-havliv-sh-g1304-2": {
+   "pictures": [
+    "crab",
+    "jellyfish",
+    "narwhal",
+    "pufferfish",
+    "shark",
+    "starfish"
+   ],
+   "words": [
+    "haj",
+    "krabbe",
+    "kuglefisk",
+    "narhval",
+    "søstjerne",
+    "vandmand"
+   ]
+  },
   "skriv-ordet-hushall-sv-g1259-2": {
    "pictures": [
     "cabinet",
@@ -102423,6 +104022,24 @@
    ],
    "words": []
   },
+  "skriv-ordet-koretojer-sh-3-g1304-6": {
+   "pictures": [
+    "ambulance",
+    "boat",
+    "car",
+    "carriage",
+    "minibus",
+    "van"
+   ],
+   "words": [
+    "ambulance",
+    "bil",
+    "båd",
+    "hestevogn",
+    "minibus",
+    "varevogn"
+   ]
+  },
   "skriv-ordet-kroppsdeler-g1244-46": {
    "pictures": [
     "brain",
@@ -102436,6 +104053,23 @@
    ],
    "words": []
   },
+  "skriv-ordet-musik-g1304-5": {
+   "pictures": [
+    "accordion",
+    "female-singer",
+    "trumpet",
+    "violin",
+    "xylophone"
+   ],
+   "words": [
+    "harmonika",
+    "keyboard",
+    "sanger",
+    "trompet",
+    "violin",
+    "xylofon"
+   ]
+  },
   "skriv-ordet-natur-sh-g1303-2": {
    "pictures": [
     "bird",
@@ -102446,6 +104080,23 @@
     "umbrella"
    ],
    "words": []
+  },
+  "skriv-ordet-rejser-og-ferie-sh-g1304-4": {
+   "pictures": [
+    "binoculars",
+    "bus",
+    "lighthouse",
+    "map",
+    "mountain",
+    "stage"
+   ],
+   "words": [
+    "bjerg",
+    "bus",
+    "fyrtårn",
+    "kikkert",
+    "scene"
+   ]
   },
   "skriv-ordet-rummet-g1301-5": {
    "pictures": [
@@ -103872,7 +105523,9 @@
   },
   "solsystemet-g1378-6": {
    "pictures": [],
-   "words": []
+   "words": [
+    "jorden"
+   ]
   },
   "solsystemet-g1391": {
    "pictures": [],
@@ -104309,6 +105962,28 @@
    ],
    "words": []
   },
+  "sorter-i-grupper-g2139-4": {
+   "pictures": [],
+   "words": [
+    "fjernsyn",
+    "køleskab",
+    "mælk",
+    "smartphone",
+    "telefon",
+    "vaskemaskine"
+   ]
+  },
+  "sorter-i-grupper-g2139-5": {
+   "pictures": [],
+   "words": [
+    "fjernsyn",
+    "køleskab",
+    "mælk",
+    "smartphone",
+    "telefon",
+    "vaskemaskine"
+   ]
+  },
   "sorter-i-grupper-k141-3": {
    "pictures": [],
    "words": [
@@ -104468,6 +106143,23 @@
     "vanter"
    ]
   },
+  "sorter-i-naturen-g1042-4": {
+   "pictures": [
+    "hoodie",
+    "swimsuit"
+   ],
+   "words": [
+    "badedragt",
+    "halstørklæde",
+    "hue",
+    "hættetrøje",
+    "kasket",
+    "shorts",
+    "sokker",
+    "vanter",
+    "vinterjakke"
+   ]
+  },
   "sorter-i-naturen-g1201-3": {
    "pictures": [
     "duck",
@@ -104478,6 +106170,35 @@
     "sheep",
     "tiger",
     "tortoise",
+    "woodpecker"
+   ],
+   "words": [
+    "fugle"
+   ]
+  },
+  "sorter-i-naturen-g1201-4": {
+   "pictures": [
+    "chameleon",
+    "duck",
+    "fox",
+    "gecko",
+    "iguana",
+    "owl",
+    "seagull",
+    "zebra"
+   ],
+   "words": [
+    "fugle"
+   ]
+  },
+  "sorter-i-naturen-g1201-5": {
+   "pictures": [
+    "horse",
+    "koala",
+    "owl",
+    "swan",
+    "tortoise",
+    "turtle",
     "woodpecker"
    ],
    "words": [
@@ -104496,9 +106217,37 @@
    ],
    "words": []
   },
+  "sorter-i-naturen-g1202-5": {
+   "pictures": [
+    "cat",
+    "elephant",
+    "fish",
+    "lion",
+    "octopus",
+    "rabbit",
+    "whale"
+   ],
+   "words": []
+  },
   "sorter-i-naturen-g1204-3": {
    "pictures": [
     "apple",
+    "duck",
+    "fork",
+    "leaf"
+   ],
+   "words": []
+  },
+  "sorter-i-naturen-g1204-4": {
+   "pictures": [
+    "apple",
+    "fork"
+   ],
+   "words": []
+  },
+  "sorter-i-naturen-g1204-5": {
+   "pictures": [
+    "bolt",
     "duck",
     "fork",
     "leaf"
@@ -104559,6 +106308,22 @@
     "tallerken"
    ]
   },
+  "sorter-i-naturen-g1898-5": {
+   "pictures": [
+    "hammer",
+    "mirror",
+    "plate",
+    "ruler",
+    "spoon"
+   ],
+   "words": [
+    "glas",
+    "hammer",
+    "lineal",
+    "pose",
+    "tallerken"
+   ]
+  },
   "sorter-i-naturen-g1952-3": {
    "pictures": [],
    "words": [
@@ -104582,6 +106347,121 @@
     "stork",
     "svale",
     "varmere"
+   ]
+  },
+  "sorter-i-naturen-g2033-3": {
+   "pictures": [
+    "tablet"
+   ],
+   "words": [
+    "tablet"
+   ]
+  },
+  "sorter-i-naturen-g2033-4": {
+   "pictures": [],
+   "words": [
+    "cykler",
+    "hjelm"
+   ]
+  },
+  "sorter-i-naturen-g2033-5": {
+   "pictures": [
+    "book"
+   ],
+   "words": [
+    "bøger",
+    "cykler",
+    "hjelm"
+   ]
+  },
+  "sorter-i-naturen-g2627-3": {
+   "pictures": [
+    "farmer"
+   ],
+   "words": [
+    "computer",
+    "hammer",
+    "klippe",
+    "pande",
+    "saks",
+    "traktor",
+    "tømrer"
+   ]
+  },
+  "sorter-i-naturen-g2677-3": {
+   "pictures": [],
+   "words": []
+  },
+  "sorter-i-naturen-g2694-3": {
+   "pictures": [],
+   "words": [
+    "fjernsyn",
+    "køleskab",
+    "lamper",
+    "stikkontakt",
+    "vindmøller"
+   ]
+  },
+  "sorter-i-naturen-g2694-4": {
+   "pictures": [],
+   "words": [
+    "hane",
+    "lamper",
+    "stikkontakt",
+    "vindmøller"
+   ]
+  },
+  "sorter-i-naturen-g2746-3": {
+   "pictures": [
+    "skateboard"
+   ],
+   "words": [
+    "blyant",
+    "bog",
+    "jorden",
+    "lineal",
+    "nøddeknækker",
+    "rulleskøjter",
+    "skateboard",
+    "trillebør"
+   ]
+  },
+  "sorter-i-naturen-g2746-4": {
+   "pictures": [
+    "skateboard"
+   ],
+   "words": [
+    "blyant",
+    "bog",
+    "lastbil",
+    "lineal",
+    "skateboard",
+    "trillebør"
+   ]
+  },
+  "sorter-i-naturen-g2753-3": {
+   "pictures": [],
+   "words": [
+    "skov",
+    "skove",
+    "vindmøller"
+   ]
+  },
+  "sorter-i-naturen-g2753-4": {
+   "pictures": [],
+   "words": [
+    "skove",
+    "strand",
+    "vindmøller"
+   ]
+  },
+  "sorter-i-naturen-g2753-5": {
+   "pictures": [],
+   "words": [
+    "bro",
+    "skov",
+    "skove",
+    "vindmøller"
    ]
   },
   "sorter-i-naturen-k158-3": {
@@ -110891,6 +112771,17 @@
     "vest"
    ]
   },
+  "stavelser-camping-g1305-6": {
+   "pictures": [
+    "compass",
+    "grill",
+    "log",
+    "pinecone"
+   ],
+   "words": [
+    "aske"
+   ]
+  },
   "stavelser-camping-g1325-4": {
    "pictures": [
     "backpack",
@@ -110918,6 +112809,19 @@
     "banan"
    ]
   },
+  "stavelser-dyr-g1305": {
+   "pictures": [
+    "penguin",
+    "rabbit",
+    "swan",
+    "woodpecker",
+    "zebra"
+   ],
+   "words": [
+    "svane",
+    "zebra"
+   ]
+  },
   "stavelser-dyr-g1326-6": {
    "pictures": [
     "camel",
@@ -110929,6 +112833,19 @@
     "zebra"
    ],
    "words": []
+  },
+  "stavelser-fugle-2-g1305-2": {
+   "pictures": [
+    "hummingbird",
+    "peacock",
+    "robin",
+    "stork"
+   ],
+   "words": [
+    "falk",
+    "gås",
+    "stork"
+   ]
   },
   "stavelser-k904-4": {
    "pictures": [
@@ -113306,9 +115223,15 @@
    ],
    "words": []
   },
-  "synonymer-g1396-2": {
+  "synonymer-g1396": {
    "pictures": [],
    "words": []
+  },
+  "synonymer-g1396-2": {
+   "pictures": [],
+   "words": [
+    "hamre"
+   ]
   },
   "synonymer-g1396-3": {
    "pictures": [],
@@ -115376,6 +117299,10 @@
    "pictures": [],
    "words": []
   },
+  "tegn-efter-stregerne-g1429-10": {
+   "pictures": [],
+   "words": []
+  },
   "tegn-efter-stregerne-g1429-7": {
    "pictures": [],
    "words": []
@@ -115384,7 +117311,19 @@
    "pictures": [],
    "words": []
   },
+  "tegn-efter-stregerne-g1429-9": {
+   "pictures": [],
+   "words": []
+  },
   "tegn-efter-stregerne-g1431": {
+   "pictures": [],
+   "words": []
+  },
+  "tegn-efter-stregerne-g1431-10": {
+   "pictures": [],
+   "words": []
+  },
+  "tegn-efter-stregerne-g1431-11": {
    "pictures": [],
    "words": []
   },
@@ -115395,6 +117334,12 @@
   "tegn-efter-stregerne-g1431-8": {
    "pictures": [],
    "words": []
+  },
+  "tegn-efter-stregerne-g1431-9": {
+   "pictures": [],
+   "words": [
+    "maleri"
+   ]
   },
   "tegn-efter-stregerne-g1432": {
    "pictures": [],
@@ -115424,7 +117369,23 @@
    "pictures": [],
    "words": []
   },
+  "tegn-efter-stregerne-g1433-10": {
+   "pictures": [],
+   "words": []
+  },
+  "tegn-efter-stregerne-g1433-11": {
+   "pictures": [],
+   "words": []
+  },
   "tegn-efter-stregerne-g1433-7": {
+   "pictures": [],
+   "words": []
+  },
+  "tegn-efter-stregerne-g1433-8": {
+   "pictures": [],
+   "words": []
+  },
+  "tegn-efter-stregerne-g1433-9": {
    "pictures": [],
    "words": []
   },
@@ -116284,6 +118245,24 @@
     "dinosaur"
    ]
   },
+  "tegn-trin-for-trin-g1416-10": {
+   "pictures": [],
+   "words": [
+    "løve"
+   ]
+  },
+  "tegn-trin-for-trin-g1416-11": {
+   "pictures": [],
+   "words": [
+    "bus"
+   ]
+  },
+  "tegn-trin-for-trin-g1416-12": {
+   "pictures": [],
+   "words": [
+    "hane"
+   ]
+  },
   "tegn-trin-for-trin-g1416-8": {
    "pictures": [],
    "words": [
@@ -116296,10 +118275,34 @@
     "frø"
    ]
   },
+  "tegn-trin-for-trin-g1417-10": {
+   "pictures": [],
+   "words": [
+    "kat"
+   ]
+  },
+  "tegn-trin-for-trin-g1417-11": {
+   "pictures": [],
+   "words": [
+    "slange"
+   ]
+  },
+  "tegn-trin-for-trin-g1417-12": {
+   "pictures": [],
+   "words": [
+    "luftballon"
+   ]
+  },
   "tegn-trin-for-trin-g1417-8": {
    "pictures": [],
    "words": [
     "surikat"
+   ]
+  },
+  "tegn-trin-for-trin-g1417-9": {
+   "pictures": [],
+   "words": [
+    "gyngehest"
    ]
   },
   "tegn-trin-for-trin-g1418": {
@@ -116308,10 +118311,32 @@
     "ugle"
    ]
   },
+  "tegn-trin-for-trin-g1418-10": {
+   "pictures": [],
+   "words": [
+    "leopard"
+   ]
+  },
+  "tegn-trin-for-trin-g1418-11": {
+   "pictures": [],
+   "words": [
+    "pony"
+   ]
+  },
+  "tegn-trin-for-trin-g1418-12": {
+   "pictures": [],
+   "words": []
+  },
   "tegn-trin-for-trin-g1418-8": {
    "pictures": [],
    "words": [
     "gris"
+   ]
+  },
+  "tegn-trin-for-trin-g1418-9": {
+   "pictures": [],
+   "words": [
+    "egern"
    ]
   },
   "tegn-trin-for-trin-g1419": {
@@ -116320,10 +118345,34 @@
     "fugl"
    ]
   },
+  "tegn-trin-for-trin-g1419-10": {
+   "pictures": [],
+   "words": [
+    "hjort"
+   ]
+  },
+  "tegn-trin-for-trin-g1419-11": {
+   "pictures": [],
+   "words": [
+    "æsel"
+   ]
+  },
+  "tegn-trin-for-trin-g1419-12": {
+   "pictures": [],
+   "words": [
+    "gorilla"
+   ]
+  },
   "tegn-trin-for-trin-g1419-8": {
    "pictures": [],
    "words": [
     "flodhest"
+   ]
+  },
+  "tegn-trin-for-trin-g1419-9": {
+   "pictures": [],
+   "words": [
+    "dinosaur"
    ]
   },
   "tegn-trin-for-trin-g2390": {
@@ -122874,6 +124923,32 @@
     "sunny"
    ],
    "words": []
+  },
+  "vejrsymboler-g1363-6": {
+   "pictures": [
+    "cloudy",
+    "rainy",
+    "snowflake",
+    "sunny"
+   ],
+   "words": []
+  },
+  "vejrsymboler-g2071-3": {
+   "pictures": [],
+   "words": [
+    "sugerør",
+    "vest",
+    "viskelæder"
+   ]
+  },
+  "vejrsymboler-g2071-4": {
+   "pictures": [],
+   "words": [
+    "grene",
+    "sugerør",
+    "vest",
+    "viskelæder"
+   ]
   },
   "vejrsymboler-k688-4": {
    "pictures": [],

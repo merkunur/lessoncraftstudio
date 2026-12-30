@@ -1916,7 +1916,7 @@
     "taught": 7,
     "near": 0,
     "open": 0,
-    "lessons": 281,
+    "lessons": 282,
     "parts": 1,
     "partsTaught": 1
    },
@@ -3377,6 +3377,17 @@
           {
            "n": 8,
            "title": "Find på en regnehistorie til 24 : 4"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-indeni-2-klasse",
+         "unitTitle": "Kroppen: hjerte, tænder og sanser",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Jeg måler mig selv: højde, fod og hånd"
           }
          ]
         }

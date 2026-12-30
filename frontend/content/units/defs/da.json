@@ -17065,6 +17065,1294 @@
      ]
     }
    ]
+  },
+  {
+   "id": "da2-nat-skov",
+   "slug": "skovens-dyr-og-planter-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Skoven: dyr, spor og fødekæder",
+   "metaTitle": "Skoven i 2. klasse: dyr og fødekæder | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 2. klasse: {L} lektioner over {W} uger, hvor eleverne går på artsjagt i skoven, finder spor, bygger fødekæder og ser, hvordan dyr er tilpasset.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:forest-species-hunt",
+     "types": [
+      "G2-742"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:animal-signs-in-the-forest",
+     "types": [
+      "G2-017"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:food-chains",
+     "types": [
+      "G2-698"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G2-380",
+      "G2-381"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:what-rots",
+     "types": [
+      "G2-023"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-nat-mad",
+   "slug": "fra-mark-til-bord-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Fra mark til bord",
+   "metaTitle": "Mad i 2. klasse: Fra mark til bord | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi og sundhed i 2. klasse: {L} lektioner over {W} uger om planter, vi spiser, årstidens råvarer, mælk og ost, grøntsagssuppe og mindre madspild.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:plant-parts",
+     "types": [
+      "G2-363",
+      "G2-364"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:where-it-comes-from",
+     "types": [
+      "G3-718"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:from-milk-to-cheese",
+     "types": [
+      "G2-123"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:vegetable-soup",
+     "types": [
+      "G2-134"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "types": [
+      "G2-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:avoid-waste",
+     "types": [
+      "G2-693"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-nat-krop",
+   "slug": "kroppen-indeni-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Kroppen: hjerte, tænder og sanser",
+   "metaTitle": "Kroppen i 2. klasse: organer og tænder | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om kroppen i 2. klasse: {L} lektioner over {W} uger om hjerte, lunger og mave, mælketænder og blivende tænder, vækst og dyrenes sanser.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:organs-in-my-body",
+     "types": [
+      "G2-018"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:milk-teeth-and-adult-teeth",
+     "types": [
+      "G2-064"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:inside-a-tooth",
+     "types": [
+      "G2-065"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:animal-senses",
+     "types": [
+      "G2-067"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:measure-my-growth",
+     "types": [
+      "G2-063"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-nat-himmel",
+   "slug": "dag-nat-og-maane-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Dag, nat, måne og vejrvarsler",
+   "metaTitle": "Himlen i 2. klasse: Dag, nat og måne | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 2. klasse: {L} lektioner over {W} uger, hvor eleverne viser dag og nat med en globus, følger månen i en dagbog og tester gamle vejrvarsler.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:day-and-night",
+     "types": [
+      "G2-368"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:moon-journal",
+     "types": [
+      "G1-635"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:moon-phases",
+     "types": [
+      "G2-367"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:weather-signs",
+     "types": [
+      "G2-136"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-nat-sund",
+   "slug": "syg-og-rask-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Syg og rask: det, der hjælper",
+   "metaTitle": "Sundhed i 2. klasse: Syg og rask | Undervisningsforløb",
+   "metaDescription": "Sundhed i 2. klasse: {L} lektioner over {W} uger om forkølelse og skoldkopper, smitte og vacciner, gode vaner, søvn, og hvem der hjælper, når man er syg.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:common-illnesses",
+     "types": [
+      "G2-133"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:healthy-habits-why",
+     "types": [
+      "G2-379"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:why-we-sleep",
+     "types": [
+      "G2-019"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:three-ways-healthy",
+     "types": [
+      "G2-605"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:doctor-or-dentist",
+     "types": [
+      "G2-904"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-nat-vand",
+   "slug": "vand-is-og-luft-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Vand, is og luft",
+   "metaTitle": "Vand i 2. klasse: is, damp og luft | Undervisningsforløb",
+   "metaDescription": "Undervisningsforløb om vand i 2. klasse: {L} lektioner over {W} uger med forsøg om is, der smelter, vand, der forsvinder, snavset vand og luft, der fylder.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:thermometer-celsius",
+     "types": [
+      "G2-902"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:ice-melt-fastest",
+     "types": [
+      "G2-595"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:melt-freeze-back",
+     "types": [
+      "G2-596"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:dissolving",
+     "types": [
+      "G2-691"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:evaporation-diary",
+     "types": [
+      "G2-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:filter-water",
+     "types": [
+      "G2-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:air-takes-space",
+     "types": [
+      "G2-682"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:wind-is-moving-air",
+     "types": [
+      "G2-071"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "da2-nat-teknik",
+   "slug": "vi-bygger-og-opfinder-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Vi bygger, tester og sparer på strømmen",
+   "metaTitle": "Teknologi i 2. klasse: Byg og test | Undervisningsforløb",
+   "metaDescription": "Teknologi i natur/teknologi i 2. klasse: {L} lektioner over {W} uger, hvor eleverne tester materialer, bygger tårne og biler og forstår vindmøllen.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:stable-tower",
+     "types": [
+      "G2-700"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:simple-machines",
+     "types": [
+      "G2-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:rolling-vehicles",
+     "types": [
+      "G2-701"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:take-apart-build",
+     "types": [
+      "G2-586"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:windmill-at-work",
+     "types": [
+      "G2-115"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:battery-or-socket",
+     "types": [
+      "G2-073"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:save-water-energy",
+     "types": [
+      "G2-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "da2-nat-danmark",
+   "slug": "danmark-og-verden-paa-kort-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Danmark, Norden og verden på kort",
+   "metaTitle": "Danmark i 2. klasse: Kort og byer | Undervisningsforløb",
+   "metaDescription": "Kort i 2. klasse: {L} lektioner over {W} uger, hvor eleverne bruger verdenshjørner, finder byer og broer i Danmark, de nordiske lande og verdensdelene.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-369",
+      "G2-371"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:denmark-cities-and-bridges",
+     "types": [
+      "G2-199"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:nordic-neighbours",
+     "types": [
+      "G2-028"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:continents",
+     "types": [
+      "G2-370"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "types": [
+      "G2-753"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-nat-foraar",
+   "slug": "foraar-i-eng-og-have-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Forår i eng og have",
+   "metaTitle": "Forår i 2. klasse: Insekter og planter | Undervisningsforløb",
+   "metaDescription": "Natur/teknologi i 2. klasse: {L} lektioner over {W} uger, hvor eleverne dyrker karse, ser humlebien arbejde, fanger smådyr og tæller arter ved skolen.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:plants-light-water",
+     "types": [
+      "G2-903"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:meadow-plants",
+     "types": [
+      "G2-696"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "types": [
+      "G2-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:woodlouse-choice",
+     "types": [
+      "G2-066"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:life-cycles",
+     "types": [
+      "G2-365",
+      "G2-366"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:schoolyard-survey",
+     "types": [
+      "G2-602"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-nat-kyst",
+   "slug": "ved-stranden-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Ved stranden og i marsken",
+   "metaTitle": "Stranden i 2. klasse: dyr, diger og sikkerhed | Forløb",
+   "metaDescription": "Natur/teknologi i 2. klasse: {L} lektioner over {W} uger om dyr og tang ved stranden, et dige, der holder havet ude, baderåd, affald og ting, der kan bruges igen.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:rocky-shore",
+     "types": [
+      "G2-137"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:build-a-dike",
+     "types": [
+      "G2-116"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:safe-near-water",
+     "types": [
+      "G2-118"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:reduce-reuse-recycle-replant",
+     "types": [
+      "G2-885"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:materials",
+     "types": [
+      "G2-348"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-sam-demokrati",
+   "slug": "vi-bestemmer-sammen-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Vi bestemmer sammen",
+   "metaTitle": "Demokrati i 2. klasse: Vi stemmer | Undervisningsforløb",
+   "metaDescription": "Demokrati og fællesskab i 2. klasse: {L} lektioner over {W} uger om klasseaftale, afstemning og mindretal, love, børns rettigheder og hvem man siger det til.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:class-agreement",
+     "types": [
+      "G2-614"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:majority-decides-vote",
+     "types": [
+      "G2-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:community-laws",
+     "types": [
+      "G2-615"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:when-a-right-is-broken",
+     "types": [
+      "G2-138"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-sam-trafik",
+   "slug": "trafik-brand-og-foerstehjaelp-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Trafik, brand og førstehjælp",
+   "metaTitle": "Førstehjælp og trafik i 2. klasse | Undervisningsforløb",
+   "metaDescription": "Færdselslære og førstehjælp i 2. klasse: {L} lektioner over {W} uger om tavler, cykelregler, skolebus, brandøvelse, opkald til 1-1-2 og fire trin ved en ulykke.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:road-signs",
+     "types": [
+      "G2-360",
+      "G2-361"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:cycling-first-rules",
+     "types": [
+      "G2-117"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:safe-by-bus",
+     "types": [
+      "G2-680"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:fire-useful-dangerous",
+     "types": [
+      "G2-684"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:fire-protection-school",
+     "types": [
+      "G2-685"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:emergency-call",
+     "types": [
+      "G2-686"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:first-aid-in-four-steps",
+     "types": [
+      "G2-198"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "da2-sam-foer",
+   "slug": "da-bedsteforaeldrene-var-boern-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Da bedsteforældrene var børn",
+   "metaTitle": "Før og nu i 2. klasse: Da mormor var barn | Forløb",
+   "metaDescription": "Før og nu i 2. klasse: {L} lektioner over {W} uger, hvor eleverne bruger gamle billeder og ting som spor og sammenligner hjem, skole, penge og teknik før og nu.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:family-relationships",
+     "types": [
+      "G2-362"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:home-in-the-1960s",
+     "types": [
+      "G2-139"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:school-hundred-years-ago",
+     "types": [
+      "G2-033"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:money-then-now",
+     "types": [
+      "G2-754"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "da2-kri-lys",
+   "slug": "lys-i-moerket-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Lys i mørket: allehelgen og jul",
+   "metaTitle": "Jul i 2. klasse: Krybbespil og salmer | Kristendomsforløb",
+   "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger om allehelgen og minder, lys i vintermørket, de vise mænd i en salme af Grundtvig og et lille krybbespil.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:when-someone-has-died",
+     "types": [
+      "G2-027"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:winter-traditions",
+     "types": [
+      "G2-620"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:three-wise-men-hymn",
+     "types": [
+      "G2-195"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:nativity-play",
+     "types": [
+      "G2-194"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-kri-gt",
+   "slug": "det-gamle-testamente-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Fortællinger fra Det Gamle Testamente",
+   "metaTitle": "Bibelfortællinger til 2. klasse: Moses og Josef | Forløb",
+   "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger med Abraham, Josef og hans brødre, Moses og Jonas i hvalen og samtaler om mod og tilgivelse.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:abraham-three-religions",
+     "types": [
+      "G2-030"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:joseph-and-his-brothers",
+     "types": [
+      "G2-197"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:moses-and-pesach",
+     "types": [
+      "G1-025"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:jonah-and-the-whale",
+     "types": [
+      "G2-196"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:bible-stories-order",
+     "types": [
+      "G2-750"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-sam-venner",
+   "slug": "venner-krop-og-net-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Venner, krop og nettet",
+   "metaTitle": "Trivsel i 2. klasse: Venner og krop | Undervisningsforløb",
+   "metaDescription": "Sundheds- og seksualundervisning i 2. klasse: {L} lektioner over {W} uger om venskab, jeg-sætninger, andres følelser, kroppe, der er forskellige, og svar på nettet.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:thoughts-feelings-i-message",
+     "types": [
+      "G2-808"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:reading-feelings-clues",
+     "types": [
+      "G2-809"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:every-body-is-unique",
+     "types": [
+      "G2-097"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:my-two-trusted-adults",
+     "types": [
+      "G2-815"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da2-kri-nt",
+   "slug": "jesus-fortaeller-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Jesus fortæller om at hjælpe",
+   "metaTitle": "Kristendom i 2. klasse: Lignelser | Undervisningsforløb",
+   "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger om den barmhjertige samaritaner, Zakæus i træet, den gyldne regel og løfter, man kan stole på.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:the-good-samaritan",
+     "types": [
+      "G2-193"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:zacchaeus-in-the-tree",
+     "types": [
+      "G2-192"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:golden-rule",
+     "types": [
+      "G2-032"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:promise-and-trust",
+     "types": [
+      "G2-125"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da2-sam-penge",
+   "slug": "penge-reklame-og-job-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Penge, reklamer og job",
+   "metaTitle": "Job og penge i 2. klasse | Undervisningsforløb",
+   "metaDescription": "Uddannelse og job i 2. klasse: {L} lektioner over {W} uger om lommepenge, reklamer, loppemarked, løn, redskaber og et interview med en, der arbejder.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:pocket-money",
+     "types": [
+      "G2-676"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:ad-detective",
+     "types": [
+      "G2-677"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:class-flea-market",
+     "types": [
+      "G2-906"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:jobs-earning-money",
+     "types": [
+      "G1-667"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:tools-and-skills",
+     "types": [
+      "G2-627"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "types": [
+      "G2-757"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:interview-a-worker",
+     "types": [
+      "G2-190"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "da2-kri-livet",
+   "slug": "livets-fester-og-kirken-2-klasse",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Livets fester og kirkens rum",
+   "metaTitle": "Kristendom i 2. klasse: Dåb og pinse | Undervisningsforløb",
+   "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger om dåb, konfirmation, bryllup og begravelse, den gamle kirke, pinse, ramadan og religionernes tegn.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:feasts-of-life",
+     "types": [
+      "G2-126"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:pentecost",
+     "types": [
+      "G2-191"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:local-church-long-ago",
+     "types": [
+      "G2-752"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:ramadan-and-eid",
+     "types": [
+      "G1-023"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:religions-symbols-places",
+     "types": [
+      "G2-751"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 6
   }
  ],
  "plans": [
@@ -17414,6 +18702,47 @@
     "dap-vand",
     "dap-strand",
     "dap-sommer"
+   ]
+  },
+  {
+   "id": "plan-2-science",
+   "slug": "aarsplan-natur-teknologi-2-klasse",
+   "grade": "2",
+   "subject": "science",
+   "title": "Natur/teknologi i 2. klasse: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for natur/teknologi i 2. klasse, uge for uge",
+   "metaDescription": "Årsplan for natur/teknologi i 2. klasse: {units} forløb fra artsjagt i skoven til dyrene på stranden, med lektioner, forsøg og arbejdsark for {weeks} skoleuger.",
+   "units": [
+    "da2-nat-skov",
+    "da2-nat-mad",
+    "da2-nat-krop",
+    "da2-nat-himmel",
+    "da2-nat-sund",
+    "da2-nat-vand",
+    "da2-nat-teknik",
+    "da2-nat-danmark",
+    "da2-nat-foraar",
+    "da2-nat-kyst"
+   ]
+  },
+  {
+   "id": "plan-2-social",
+   "slug": "aarsplan-kristendom-historie-samfund-2-klasse",
+   "grade": "2",
+   "subject": "social",
+   "title": "Historie, kristendom og samfund i 2. klasse: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for kristendom og samfund i 2. klasse",
+   "metaDescription": "Årsplan for 2. klasse: {units} forløb om aftaler og love, trafik og førstehjælp, før og nu, Bibelens fortællinger, venskab, penge og job, for {weeks} skoleuger.",
+   "units": [
+    "da2-sam-demokrati",
+    "da2-sam-trafik",
+    "da2-sam-foer",
+    "da2-kri-lys",
+    "da2-kri-gt",
+    "da2-sam-venner",
+    "da2-kri-nt",
+    "da2-sam-penge",
+    "da2-kri-livet"
    ]
   }
  ],

@@ -177,10 +177,10 @@ add('2:expansion-test', 'G2-892', '»En kort sætning kan vokse, når man spørg
   'Skriv »Fuglen sang.« Spørg: »Hvor?« og skriv sætningen igen med et svar. Spørg så: »Hvornår?« Tag den første opgave på arket sammen.',
   'Stil kun ét spørgsmål ad gangen. Lad eleven sige hele den nye sætning højt, før den bliver skrevet.');
 add('2:describe-a-picture', 'G2-299', '»Billedet er fuldt af ting. Vælg det, I synes er mest spændende, og skriv om det.«',
-  'Se på billedet sammen, og læs ordene i ordbanken. Lad to og to sige en sætning til hinanden med den første begyndelse. Så skriver alle.',
+  'Se på billedet sammen, og læs ordene i ordkassen. Lad to og to sige en sætning til hinanden med den første begyndelse. Så skriver alle.',
   'Lad eleven pege på én ting og sige: »Den er …« Det, eleven lige sagde, kan skrives ned. To gode sætninger er bedre end mange halve.');
 add('2:describe-a-picture', 'G2-300', '»Bag hvert billede er der en historie. I dag er det jer, der finder den.«',
-  'Se på billedet, og spørg: »Hvem kunne komme forbi her, og hvad sker der så?« Hør tre idéer. Læs ordbanken i kor, og lad eleverne skrive deres egen historie.',
+  'Se på billedet, og spørg: »Hvem kunne komme forbi her, og hvad sker der så?« Hør tre idéer. Læs ordkassen i kor, og lad eleverne skrive deres egen historie.',
   'Lad eleven fortælle dig den første sætning. Skriv det første ord, så er eleven i gang. Stavningen kan vente til bagefter.');
 add('2:retell-with-starters', 'G2-378', '»Fire billeder, én historie. Hvad sker der først, og hvad sker der til sidst?«',
   'Lad fire elever sige hver sin sætning, én til hvert billede. Peg på begyndelserne på linjerne, hvis de står der. Så skriver eleverne selv til det første billede.',

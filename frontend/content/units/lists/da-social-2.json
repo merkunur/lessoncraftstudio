@@ -9,7 +9,7 @@
    "subject": "social",
    "metaTitle": "Demokrati i 2. klasse: Vi stemmer | Undervisningsforløb",
    "metaDescription": "Demokrati og fællesskab i 2. klasse: {L} lektioner over {W} uger om klasseaftale, afstemning og mindretal, love, børns rettigheder og hvem man siger det til.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "2:class-agreement",
@@ -69,7 +69,7 @@
    "subject": "social",
    "metaTitle": "Førstehjælp og trafik i 2. klasse | Undervisningsforløb",
    "metaDescription": "Færdselslære og førstehjælp i 2. klasse: {L} lektioner over {W} uger om tavler, cykelregler, skolebus, brandøvelse, opkald til 1-1-2 og fire trin ved en ulykke.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "2:road-signs",
@@ -122,57 +122,11 @@
     },
     {
      "point": "2:first-aid-in-four-steps",
-     "needs": "da-social-10",
+     "types": [
+      "G2-198"
+     ],
      "title": "Når ulykken sker: fire trin",
      "line": "FAE.3.K2"
-    }
-   ]
-  },
-  {
-   "id": "da2-kri-gt",
-   "slug": "det-gamle-testamente-2-klasse",
-   "title": "Fortællinger fra Det Gamle Testamente",
-   "grade": "2",
-   "subject": "social",
-   "metaTitle": "Bibelfortællinger til 2. klasse: Moses og Josef | Forløb",
-   "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger med Abraham, Josef og hans brødre, Moses og Jonas i hvalen og samtaler om mod og tilgivelse.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "2:abraham-three-religions",
-     "types": [
-      "G2-030"
-     ],
-     "title": "Abraham: én fortælling, tre religioner",
-     "line": "KRI.3.K2"
-    },
-    {
-     "point": "2:joseph-and-his-brothers",
-     "needs": "da-social-11",
-     "title": "Josef og hans brødre",
-     "line": "KRI.3.K2 KRI.3.K1"
-    },
-    {
-     "point": "2:moses-and-pesach",
-     "types": [
-      "G1-025"
-     ],
-     "title": "Moses: fra sivkurven til friheden",
-     "line": "KRI.3.K2"
-    },
-    {
-     "point": "2:jonah-and-the-whale",
-     "needs": "da-social-12",
-     "title": "Jonas og hvalen",
-     "line": "KRI.3.K2"
-    },
-    {
-     "point": "2:bible-stories-order",
-     "types": [
-      "G2-750"
-     ],
-     "title": "Hvem hører til hvilken fortælling?",
-     "line": "KRI.3.K2 KRI.3.K1"
     }
    ]
   },
@@ -207,7 +161,7 @@
      "types": [
       "G2-139"
      ],
-     "title": "Hjemme i 1960'erne",
+     "title": "Hjemme i 1960’erne",
      "line": "HIS.4.K1 HIS.4.K2"
     },
     {
@@ -252,7 +206,7 @@
    "subject": "social",
    "metaTitle": "Jul i 2. klasse: Krybbespil og salmer | Kristendomsforløb",
    "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger om allehelgen og minder, lys i vintermørket, de vise mænd i en salme af Grundtvig og et lille krybbespil.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "2:when-someone-has-died",
@@ -272,15 +226,71 @@
     },
     {
      "point": "2:three-wise-men-hymn",
-     "needs": "da-social-13",
-     "title": "Dejlig er den himmel blå: de vise mænd og stjernen",
+     "types": [
+      "G2-195"
+     ],
+     "title": "»Dejlig er den himmel blå«: de vise mænd og stjernen",
      "line": "KRI.3.K3 KRI.3.K2"
     },
     {
      "point": "2:nativity-play",
-     "needs": "da-social-14",
+     "types": [
+      "G2-194"
+     ],
      "title": "Krybbespillet: Vi spiller juleevangeliet",
      "line": "KRI.3.K2"
+    }
+   ]
+  },
+  {
+   "id": "da2-kri-gt",
+   "slug": "det-gamle-testamente-2-klasse",
+   "title": "Fortællinger fra Det Gamle Testamente",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Bibelfortællinger til 2. klasse: Moses og Josef | Forløb",
+   "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger med Abraham, Josef og hans brødre, Moses og Jonas i hvalen og samtaler om mod og tilgivelse.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:abraham-three-religions",
+     "types": [
+      "G2-030"
+     ],
+     "title": "Abraham: én fortælling, tre religioner",
+     "line": "KRI.3.K2"
+    },
+    {
+     "point": "2:joseph-and-his-brothers",
+     "types": [
+      "G2-197"
+     ],
+     "title": "Josef og hans brødre",
+     "line": "KRI.3.K2 KRI.3.K1"
+    },
+    {
+     "point": "2:moses-and-pesach",
+     "types": [
+      "G1-025"
+     ],
+     "title": "Moses: fra sivkurven til friheden",
+     "line": "KRI.3.K2"
+    },
+    {
+     "point": "2:jonah-and-the-whale",
+     "types": [
+      "G2-196"
+     ],
+     "title": "Jonas og hvalen",
+     "line": "KRI.3.K2"
+    },
+    {
+     "point": "2:bible-stories-order",
+     "types": [
+      "G2-750"
+     ],
+     "title": "Hvem hører til hvilken fortælling?",
+     "line": "KRI.3.K2 KRI.3.K1"
     }
    ]
   },
@@ -292,7 +302,7 @@
    "subject": "social",
    "metaTitle": "Trivsel i 2. klasse: Venner og krop | Undervisningsforløb",
    "metaDescription": "Sundheds- og seksualundervisning i 2. klasse: {L} lektioner over {W} uger om venskab, jeg-sætninger, andres følelser, kroppe, der er forskellige, og svar på nettet.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "2:good-friends-fix-a-friendship",
@@ -352,17 +362,21 @@
    "subject": "social",
    "metaTitle": "Kristendom i 2. klasse: Lignelser | Undervisningsforløb",
    "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger om den barmhjertige samaritaner, Zakæus i træet, den gyldne regel og løfter, man kan stole på.",
-   "weeks": 2,
+   "weeks": 3,
    "points": [
     {
      "point": "2:the-good-samaritan",
-     "needs": "da-social-15",
+     "types": [
+      "G2-193"
+     ],
      "title": "Den barmhjertige samaritaner",
      "line": "KRI.3.K2 KRI.3.K1"
     },
     {
      "point": "2:zacchaeus-in-the-tree",
-     "needs": "da-social-16",
+     "types": [
+      "G2-192"
+     ],
      "title": "Zakæus i træet",
      "line": "KRI.3.K2 KRI.3.K1"
     },
@@ -392,7 +406,7 @@
    "subject": "social",
    "metaTitle": "Job og penge i 2. klasse | Undervisningsforløb",
    "metaDescription": "Uddannelse og job i 2. klasse: {L} lektioner over {W} uger om lommepenge, reklamer, loppemarked, løn, redskaber og et interview med en, der arbejder.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "2:pocket-money",
@@ -408,7 +422,7 @@
       "G2-677"
      ],
      "title": "Reklamedetektiven",
-     "line": "SSF.3.K2 UJ.3.K1"
+     "line": "SSF.3.K1"
     },
     {
      "point": "2:class-flea-market",
@@ -439,12 +453,14 @@
      "types": [
       "G2-757"
      ],
-     "title": "Fodboldklubbens sommerfest: Hvem gør hvad?",
+     "title": "Sommerfest i klubben: Hvem gør hvad?",
      "line": "UJ.3.K3"
     },
     {
      "point": "2:interview-a-worker",
-     "needs": "da-social-17",
+     "types": [
+      "G2-190"
+     ],
      "title": "Interview: Hvad laver du på arbejde?",
      "line": "UJ.3.K2"
     }
@@ -458,7 +474,7 @@
    "subject": "social",
    "metaTitle": "Kristendom i 2. klasse: Dåb og pinse | Undervisningsforløb",
    "metaDescription": "Kristendom i 2. klasse: {L} lektioner over {W} uger om dåb, konfirmation, bryllup og begravelse, den gamle kirke, pinse, ramadan og religionernes tegn.",
-   "weeks": 3,
+   "weeks": 6,
    "points": [
     {
      "point": "2:feasts-of-life",
@@ -469,18 +485,20 @@
      "line": "KRI.3.K3"
     },
     {
+     "point": "2:pentecost",
+     "types": [
+      "G2-191"
+     ],
+     "title": "Pinse: ild, vind og mange sprog",
+     "line": "KRI.3.K3 KRI.3.K2"
+    },
+    {
      "point": "2:local-church-long-ago",
      "types": [
       "G2-752"
      ],
      "title": "Den gamle kirke fortæller",
      "line": "KRI.3.K3 HIS.4.K2"
-    },
-    {
-     "point": "2:pentecost",
-     "needs": "da-social-18",
-     "title": "Pinse: ild, vind og mange sprog",
-     "line": "KRI.3.K3 KRI.3.K2"
     },
     {
      "point": "1:ramadan-and-eid",
@@ -505,9 +523,9 @@
   "2": [
    "da2-sam-demokrati",
    "da2-sam-trafik",
-   "da2-kri-gt",
    "da2-sam-foer",
    "da2-kri-lys",
+   "da2-kri-gt",
    "da2-sam-venner",
    "da2-kri-nt",
    "da2-sam-penge",

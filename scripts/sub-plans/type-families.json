@@ -1661,6 +1661,9 @@
   "G2-016": {
    "family": "plants"
   },
+  "G2-018": {
+   "family": "human-body"
+  },
   "G2-023": {
    "family": "science-sort"
   },
@@ -1814,6 +1817,9 @@
   "G2-116": {
    "family": "science-sequence"
   },
+  "G2-117": {
+   "family": "road-safety"
+  },
   "G2-119": {
    "family": "matching"
   },
@@ -1884,6 +1890,9 @@
   "G2-181": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G2-199": {
+   "family": "maps"
   },
   "G2-207": {
    "family": "number-charts"

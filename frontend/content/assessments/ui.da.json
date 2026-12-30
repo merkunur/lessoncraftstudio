@@ -401,5 +401,9 @@
  "tpYearHow_end_1_social": "Tjekket har {n} dele. Giv det i de sidste uger af skoleåret, og fordel det over tre eller fire dage med højst tre dele ad gangen. Læs alt højt, også svarene. Kortene om at sige nej og om en tryg voksen tager I ikke sidst på dagen, så der er tid til at tale med dig bagefter.",
  "tpHow2_K_science": "Læs hvert kort højt. Har kortet et mærke, så sig mærket først, så alle kigger på det samme kort; på siden »Det siger du« står alt det, du skal sige om de kort. Ved barnet ikke, hvad et billede viser, så sig ordet. Ordene står ved svarene, og dér står det også, hvis der er et ord, du ikke må sige.",
  "yearCheckTitle_K_science": "Observation i natur, {time}",
- "yearCheckTitle_K_social": "Observation i fællesskab og hverdag, {time}"
+ "yearCheckTitle_K_social": "Observation i fællesskab og hverdag, {time}",
+ "markLead_2_science": "Hvert af disse kort har et mærke. Sig mærket først, vent, til alle har fundet det, og læs så, gerne to gange. Eleverne svarer på deres eget ark, som opgaven siger.",
+ "markLead_2_social": "Hvert af disse kort har et mærke. Sig mærket først, vent, til alle har fundet det, og læs så, gerne to gange. Eleverne svarer på deres eget ark, som opgaven siger.",
+ "tpYearHow_end_2_science": "Tjekket har {n} dele. Giv det i de sidste uger af skoleåret, og fordel det over tre eller fire dage med højst tre dele ad gangen. De elever, der læser sikkert, læser selv. Læs højt for de andre, også svarene.",
+ "tpYearHow_end_2_social": "Tjekket har {n} dele. Giv det i de sidste uger af skoleåret, og fordel det over tre eller fire dage med højst tre dele ad gangen. De elever, der læser sikkert, læser selv. Læs højt for de andre, også svarene. Kortene om nettet og om førstehjælp tager I ikke sidst på dagen, så der er tid til at tale med dig bagefter."
 }

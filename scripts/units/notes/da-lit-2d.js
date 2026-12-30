@@ -164,7 +164,7 @@ module.exports = {
       note: {
         mistake: 'Eleven ved noget selv og læser derfor ikke mulighederne: Et dyr med pigge må da have skjold.',
         words: 'pattedyr · planter · begge dele · pigge. »Hvor kan vi se det?«',
-        watch: '»Begge dele« er det svar, der giver mest snak: Pindsvinet tager mest smådyr, men æder også lidt af det, der ligger på jorden. På det andet ark står oplysningerne i en ordbank, og der er flere, end der er brug for. Dem, der bliver til overs, er der med vilje.',
+        watch: '»Begge dele« er det svar, der giver mest snak: Pindsvinet tager mest smådyr, men æder også lidt af det, der ligger på jorden. På det andet ark står oplysningerne i en ordkasse, og der er flere, end der er brug for. Dem, der bliver til overs, er der med vilje.',
       },
     },
     '2:animal-fact-file#fra-faktakort-til-egne-saetninger': {

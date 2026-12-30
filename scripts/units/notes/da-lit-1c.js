@@ -128,17 +128,17 @@ module.exports = {
     },
     '1:spell-picture-words': {
       title: 'Skriv ordet med ordbank og bogstavfelter',
-      objective: 'Eleven finder det ord i en ordbank, der passer til billedet, og skriver det med ét bogstav i hvert felt.',
-      routine: 'Tegn seks felter på tavlen, og skriv fire ord ved siden af: »kompas«, »tærte«, »paraply«, »bi«. Hvilke kan slet ikke passe? Først tæller man, så læser man. Klassen er detektiver, og hvert spor skal siges højt: Ordet har seks felter, og det begynder med k. På egen hånd arbejder eleverne først med hele ordbanken og den anden dag på siden, hvor kun første bogstav er givet. Et ord, der er brugt, får en lille streg i banken.',
+      objective: 'Eleven finder det ord i en ordkasse, der passer til billedet, og skriver det med ét bogstav i hvert felt.',
+      routine: 'Tegn seks felter på tavlen, og skriv fire ord ved siden af: »kompas«, »tærte«, »paraply«, »bi«. Hvilke kan slet ikke passe? Først tæller man, så læser man. Klassen er detektiver, og hvert spor skal siges højt: Ordet har seks felter, og det begynder med k. På egen hånd arbejder eleverne først med hele ordkassen og den anden dag på siden, hvor kun første bogstav er givet. Et ord, der er brugt, får en lille streg i kassen.',
       note: {
         mistake: 'Der bliver kun kigget på det første bogstav, og så skrives »bus« ved billedet af en båd. Felterne passer endda.',
         words: '»Første lyd stemmer. Tjek den sidste også.«',
-        watch: 'At skrive af er også et arbejde: Se et stykke, gem det i hovedet, skriv det. Kopierer eleven bogstav for bogstav med blikket i banken hver gang, så dæk ordet, og bed om to bogstaver ad gangen.',
+        watch: 'At skrive af er også et arbejde: Se et stykke, gem det i hovedet, skriv det. Kopierer eleven bogstav for bogstav med blikket i kassen hver gang, så dæk ordet, og bed om to bogstaver ad gangen.',
       },
     },
     '1:spell-picture-words#skriv-ordet-til-billedet': {
       title: 'Skriv ordet til billedet',
-      objective: 'Eleven siger, hvad billedet viser, og skriver ordet selv, først med og så uden ordbank.',
+      objective: 'Eleven siger, hvad billedet viser, og skriver ordet selv, først med og så uden ordkasse.',
       routine: 'Saml ting fra lokalet på et bord: saks, lim, bog, kridt. Læg blanke sedler ved siden af. Alle går forbi og skriver en seddel til en ting, uden at nogen siger, hvordan det staves. Læs sedlerne op. »Saks« er måske skrevet »sags«, og det kan man sagtens læse! Vis derefter, hvordan ordet ser ud i en bog. I dag må man skrive efter lyden først og rette bagefter. Diktatbordet kan give et par ord mere til dem, der er færdige.',
       note: {
         mistake: 'Eleven skriver kun den første og den sidste lyd, eller går i stå, fordi ordet skal være rigtigt fra begyndelsen.',

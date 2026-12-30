@@ -219,12 +219,12 @@ module.exports = {
     },
     '1:number-words': {
       title: 'Talord fra nul til tyve',
-      objective: 'Eleven læser talordene fra nul til tyve og skriver nogle af dem efter en ordbank.',
+      objective: 'Eleven læser talordene fra nul til tyve og skriver nogle af dem efter en ordkasse.',
       routine: 'Vendespil på gulvet med store kort: tal på den ene halvdel, talord på den anden. Læs hvert ord højt, når det bliver vendt, og led efter noget at kende det på. »Fjorten« begynder som fire, eller gør det? Lav til sidst en liste over de ord, der snyder, og hæng den op ved døren. Hver gang nogen skal ud, læser de ét ord fra listen.',
       note: {
         mistake: 'Seks, seksten og syv, sytten ligner hinanden, og eleven nøjes med det første bogstav.',
         words: '»Læs ordet helt til enden. Står der -ten?«',
-        watch: 'De danske talord er ikke lydrette. Seksten siger vi med en anden vokal, end vi skriver, og i tolv hører nogle ikke v’et. Det er derfor, der er en ordbank på arket, og den må bruges hele tiden. Selve stavningen er arbejde for dansktimerne.',
+        watch: 'De danske talord er ikke lydrette. Seksten siger vi med en anden vokal, end vi skriver, og i tolv hører nogle ikke v’et. Det er derfor, der er en ordkasse på arket, og den må bruges hele tiden. Selve stavningen er arbejde for dansktimerne.',
       },
     },
     '1:number-line-placement': {

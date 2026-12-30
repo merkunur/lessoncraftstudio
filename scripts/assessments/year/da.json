@@ -3119,6 +3119,583 @@
    ]
   },
   {
+   "id": "year-2-science-end",
+   "grade": "2",
+   "subject": "science",
+   "time": "end",
+   "slug": "evaluering-natur-teknologi-2-klasse",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "da2-nat-skov",
+     "lesson": "2:habitats-adaptations",
+     "n": 4,
+     "title": "Tilpasset til sit levested",
+     "type": "G2-380",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-mad",
+     "lesson": "2:plant-parts",
+     "n": 1,
+     "title": "Hvilken del af planten spiser vi?",
+     "type": "G2-363",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-himmel",
+     "lesson": "2:day-and-night",
+     "n": 1,
+     "title": "Hvorfor er der dag og nat?",
+     "type": "G2-368",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-sund",
+     "lesson": "2:germs-and-vaccines",
+     "n": 2,
+     "title": "Smitte og vacciner",
+     "type": "G2-800",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-vand",
+     "lesson": "2:thermometer-celsius",
+     "n": 1,
+     "title": "Vi læser termometeret",
+     "type": "G2-902",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-vand",
+     "lesson": "2:melt-freeze-back",
+     "n": 3,
+     "title": "Smelte og fryse igen",
+     "type": "G2-596",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-teknik",
+     "lesson": "2:battery-or-socket",
+     "n": 7,
+     "title": "Batteri eller stikkontakt?",
+     "type": "G2-073",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-danmark",
+     "lesson": "2:denmark-cities-and-bridges",
+     "n": 3,
+     "title": "Danmarks landsdele, byer og broer",
+     "type": "G2-199",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-foraar",
+     "lesson": "2:be-a-pollinator",
+     "n": 2,
+     "title": "Humlebien og blomsten: bestøvning",
+     "type": "G2-601",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-kyst",
+     "lesson": "2:safe-near-water",
+     "n": 3,
+     "title": "Sikker ved vandet: baderåd",
+     "type": "G2-118",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da2-nat-krop",
+     "lesson": "2:organs-in-my-body",
+     "reason": "Asked in January with two parts; May asks other lessons."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-middle",
+   "grade": "2",
+   "subject": "science",
+   "time": "middle",
+   "slug": "evaluering-natur-teknologi-2-klasse",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "da2-nat-skov",
+     "lesson": "2:food-chains",
+     "n": 3,
+     "title": "Hvem spiser hvem? Fødekæder i skoven",
+     "type": "G2-698",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-nat-skov",
+     "lesson": "2:what-rots",
+     "n": 6,
+     "title": "Hvad rådner? Vi graver ned og graver op",
+     "type": "G2-023",
+     "rank": null,
+     "ruled": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-nat-mad",
+     "lesson": "2:nutrients-and-healthier-choices",
+     "n": 5,
+     "title": "Hvad giver maden os?",
+     "type": "G2-803",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-nat-krop",
+     "lesson": "2:organs-in-my-body",
+     "n": 1,
+     "title": "Hjerne, hjerte, lunger og mave: Hvor sidder de?",
+     "type": "G2-018",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-nat-krop",
+     "lesson": "2:milk-teeth-and-adult-teeth",
+     "n": 2,
+     "title": "Mælketænder og blivende tænder",
+     "type": "G2-064",
+     "rank": null,
+     "ruled": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-nat-himmel",
+     "lesson": "2:moon-phases",
+     "n": 3,
+     "title": "Månens faser: nymåne, halvmåne og fuldmåne",
+     "type": "G2-367",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "taughtBy": {
+    "half": 50,
+    "of": 100,
+    "units": [
+     {
+      "unit": "da2-nat-skov",
+      "lastDay": 10
+     },
+     {
+      "unit": "da2-nat-mad",
+      "lastDay": 20
+     },
+     {
+      "unit": "da2-nat-krop",
+      "lastDay": 30
+     },
+     {
+      "unit": "da2-nat-himmel",
+      "lastDay": 38
+     },
+     {
+      "unit": "da2-nat-sund",
+      "lastDay": 48
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "da2-nat-skov",
+     "lesson": "2:food-chains",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "da2-nat-sund",
+     "lesson": "2:common-illnesses",
+     "reason": "The unit ends in the weeks of this evaluation and has its own check then; May asks it again."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-beginning",
+   "grade": "2",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "evaluering-natur-teknologi-2-klasse",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "da1-nat-efteraar",
+     "lesson": "1:tree-leaves-fruits",
+     "n": 6,
+     "title": "Hvilket træ er det? Blade, frø og kogler",
+     "type": "G1-764",
+     "rank": null,
+     "placed": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-nat-lys-lyd",
+     "lesson": "1:vibrations-make-sound",
+     "n": 4,
+     "title": "Lydstationer: Mærk, at det dirrer",
+     "type": "G1-626",
+     "rank": null,
+     "placed": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-nat-foraar",
+     "lesson": "1:life-cycles#fra-aeg-til-kylling-og-sommerfugl",
+     "n": 6,
+     "title": "Fra æg til kylling og sommerfugl",
+     "type": "G1-203",
+     "rank": null,
+     "placed": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-nat-ting",
+     "lesson": "1:sink-float",
+     "n": 5,
+     "title": "Flyder eller synker? Gæt, og afprøv",
+     "type": "G1-399",
+     "rank": null,
+     "placed": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-nat-dyr",
+     "lesson": "1:habitats-needs",
+     "n": 2,
+     "title": "Hvor bor dyrene, og hvad spiser de?",
+     "type": "G1-202",
+     "rank": null,
+     "ruled": "Not asked in January or May of 1. klasse; new questions made for August."
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "da1-nat-dyr",
+     "lesson": "1:animal-classes-coverings",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da1-nat-krop",
+     "lesson": "1:body-parts",
+     "reason": "Asked in January and May of 1. klasse; the unit on the body follows in week 9."
+    },
+    {
+     "unit": "da1-nat-himmel",
+     "lesson": "1:weather",
+     "reason": "Asked in January and May of 1. klasse; the sky comes back in week 13."
+    },
+    {
+     "unit": "da1-nat-vinterdyr",
+     "lesson": "K:seasons#dyrene-om-vinteren-hvem-sover-og",
+     "reason": "August asks no winter."
+    },
+    {
+     "unit": "da1-nat-sund",
+     "lesson": "1:healthy-habits",
+     "reason": "The food groups were asked in May; the unit on food follows in week 5."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-end",
+   "grade": "2",
+   "subject": "social",
+   "time": "end",
+   "slug": "evaluering-historie-kristendom-samfund-2-klasse",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "da2-sam-demokrati",
+     "lesson": "2:community-laws",
+     "n": 3,
+     "title": "Love, vi alle følger",
+     "type": "G2-615",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-sam-trafik",
+     "lesson": "2:first-aid-in-four-steps",
+     "n": 7,
+     "title": "Når ulykken sker: fire trin",
+     "type": "G2-198",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-sam-foer",
+     "lesson": "2:school-hundred-years-ago",
+     "n": 4,
+     "title": "Skolen for hundrede år siden",
+     "type": "G2-033",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-kri-lys",
+     "lesson": "2:winter-traditions",
+     "n": 2,
+     "title": "Lys i mørket: fester om vinteren",
+     "type": "G2-620",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-kri-gt",
+     "lesson": "2:abraham-three-religions",
+     "n": 1,
+     "title": "Abraham: én fortælling, tre religioner",
+     "type": "G2-030",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-sam-venner",
+     "lesson": "2:online-safety-requests",
+     "n": 6,
+     "title": "På nettet: Hvad svarer jeg?",
+     "type": "G2-816",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-kri-nt",
+     "lesson": "2:the-good-samaritan",
+     "n": 1,
+     "title": "Den barmhjertige samaritaner",
+     "type": "G2-193",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-sam-penge",
+     "lesson": "2:pocket-money",
+     "n": 1,
+     "title": "Lommepenge: Har jeg nok?",
+     "type": "G2-676",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-kri-livet",
+     "lesson": "2:feasts-of-life",
+     "n": 1,
+     "title": "Dåb, konfirmation, bryllup og begravelse",
+     "type": "G2-126",
+     "rank": null,
+     "placed": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-kri-livet",
+     "lesson": "2:religions-symbols-places",
+     "n": 5,
+     "title": "Kristendom, jødedom og islam: bygning, bog og tegn",
+     "type": "G2-751",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 3. klasse builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-middle",
+   "grade": "2",
+   "subject": "social",
+   "time": "middle",
+   "slug": "evaluering-historie-kristendom-samfund-2-klasse",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "da2-sam-demokrati",
+     "lesson": "2:majority-decides-vote",
+     "n": 2,
+     "title": "Flertallet bestemmer. Og de andre?",
+     "type": "G2-747",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-sam-demokrati",
+     "lesson": "2:when-a-right-is-broken",
+     "n": 5,
+     "title": "Når en rettighed bliver brudt: Hvem siger jeg det til?",
+     "type": "G2-138",
+     "rank": null,
+     "ruled": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-sam-trafik",
+     "lesson": "2:cycling-first-rules",
+     "n": 2,
+     "title": "På cykel: cykelsti, klokke og tegn med armen",
+     "type": "G2-117",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-sam-trafik",
+     "lesson": "2:fire-useful-dangerous",
+     "n": 4,
+     "title": "Ild: nyttig og farlig",
+     "type": "G2-684",
+     "rank": null,
+     "ruled": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-sam-foer",
+     "lesson": "2:family-relationships",
+     "n": 1,
+     "title": "Mormor eller farmor? Gåder om familien",
+     "type": "G2-362",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-kri-lys",
+     "lesson": "2:three-wise-men-hymn",
+     "n": 3,
+     "title": "»Dejlig er den himmel blå«: de vise mænd og stjernen",
+     "type": "G2-195",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "taughtBy": {
+    "half": 48.5,
+    "of": 97,
+    "units": [
+     {
+      "unit": "da2-sam-demokrati",
+      "lastDay": 10
+     },
+     {
+      "unit": "da2-sam-trafik",
+      "lastDay": 22
+     },
+     {
+      "unit": "da2-sam-foer",
+      "lastDay": 34
+     },
+     {
+      "unit": "da2-kri-lys",
+      "lastDay": 44
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "da2-sam-demokrati",
+     "lesson": "2:community-laws",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "da2-sam-trafik",
+     "lesson": "2:cycling-first-rules",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-beginning",
+   "grade": "2",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "evaluering-historie-kristendom-samfund-2-klasse",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "da1-sam-klassen",
+     "lesson": "1:rules-in-places",
+     "n": 1,
+     "title": "Regler på forskellige steder",
+     "type": "G1-653",
+     "rank": null,
+     "placed": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-sam-trafik",
+     "lesson": "1:road-signs",
+     "n": 1,
+     "title": "Færdselstavler, som børn skal kende",
+     "type": "G1-384",
+     "rank": null,
+     "placed": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-sam-familie",
+     "lesson": "1:my-timeline",
+     "n": 3,
+     "title": "Min tidslinje: fra lille til i dag",
+     "type": "G1-756",
+     "rank": null,
+     "placed": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-kri-jul",
+     "lesson": "1:christmas-story",
+     "n": 4,
+     "title": "Juleevangeliet: Bibelen fortæller",
+     "type": "G1-776",
+     "rank": null,
+     "placed": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-sam-stedet",
+     "lesson": "1:our-town-places",
+     "n": 3,
+     "title": "Steder i vores by",
+     "type": "G1-959",
+     "rank": null,
+     "ruled": "Not asked in January or May of 1. klasse; new questions made for August."
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "da1-sam-stedet",
+     "lesson": "1:map-key#kort-og-signaturforklaring",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da1-kri-undren",
+     "lesson": "1:what-is-right",
+     "reason": "Talks without a right answer are no part of a check on paper."
+    },
+    {
+     "unit": "da1-sam-krop",
+     "lesson": "1:my-body-belongs-to-me",
+     "reason": "What a child tells or feels is no way to begin a school year; the lessons on friends follow in week 23."
+    },
+    {
+     "unit": "da1-kri-paaske",
+     "lesson": "1:easter-story-and-customs",
+     "reason": "Easter is asked in spring."
+    },
+    {
+     "unit": "da1-kri-bibel",
+     "lesson": "1:creation-in-seven-days",
+     "reason": "The stories are told again before they are asked."
+    }
+   ]
+  },
+  {
    "id": "year-3-math-end",
    "grade": "3",
    "subject": "math",
@@ -6023,6 +6600,395 @@
      "lesson": "K:town-and-country",
      "level": 1,
      "reason": "A second goal of a unit of the spring."
+    }
+   ]
+  },
+  "year-2-science-beginning": {
+   "drop": [
+    {
+     "unit": "da1-nat-krop",
+     "lesson": "1:body-parts",
+     "reason": "Asked in January and May of 1. klasse; the unit on the body follows in week 9."
+    },
+    {
+     "unit": "da1-nat-himmel",
+     "lesson": "1:weather",
+     "reason": "Asked in January and May of 1. klasse; the sky comes back in week 13."
+    },
+    {
+     "unit": "da1-nat-vinterdyr",
+     "lesson": "K:seasons#dyrene-om-vinteren-hvem-sover-og",
+     "reason": "August asks no winter."
+    },
+    {
+     "unit": "da1-nat-sund",
+     "lesson": "1:healthy-habits",
+     "reason": "The food groups were asked in May; the unit on food follows in week 5."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da1-nat-efteraar",
+     "lessons": [
+      "1:tree-leaves-fruits"
+     ],
+     "reason": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-nat-lys-lyd",
+     "lessons": [
+      "1:vibrations-make-sound"
+     ],
+     "reason": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-nat-foraar",
+     "lessons": [
+      "1:life-cycles#fra-aeg-til-kylling-og-sommerfugl"
+     ],
+     "reason": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-nat-ting",
+     "lessons": [
+      "1:sink-float"
+     ],
+     "reason": "Not asked in January or May of 1. klasse; new questions made for August."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da1-nat-dyr",
+     "lesson": "1:habitats-needs",
+     "reason": "Not asked in January or May of 1. klasse; new questions made for August."
+    }
+   ]
+  },
+  "year-2-science-middle": {
+   "drop": [
+    {
+     "unit": "da2-nat-skov",
+     "lesson": "2:food-chains",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "da2-nat-sund",
+     "lesson": "2:common-illnesses",
+     "reason": "The unit ends in the weeks of this evaluation and has its own check then; May asks it again."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da2-nat-skov",
+     "lessons": [
+      "2:food-chains"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-nat-mad",
+     "lessons": [
+      "2:nutrients-and-healthier-choices"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-nat-krop",
+     "lessons": [
+      "2:organs-in-my-body"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-nat-himmel",
+     "lessons": [
+      "2:moon-phases"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da2-nat-skov",
+     "lesson": "2:what-rots",
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-nat-krop",
+     "lesson": "2:milk-teeth-and-adult-teeth",
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ]
+  },
+  "year-2-science-end": {
+   "drop": [
+    {
+     "unit": "da2-nat-krop",
+     "lesson": "2:organs-in-my-body",
+     "reason": "Asked in January with two parts; May asks other lessons."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da2-nat-skov",
+     "lessons": [
+      "2:habitats-adaptations"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-mad",
+     "lessons": [
+      "2:plant-parts"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-himmel",
+     "lessons": [
+      "2:day-and-night"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-sund",
+     "lessons": [
+      "2:germs-and-vaccines"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-vand",
+     "lessons": [
+      "2:thermometer-celsius"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-teknik",
+     "lessons": [
+      "2:battery-or-socket"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-danmark",
+     "lessons": [
+      "2:denmark-cities-and-bridges"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-foraar",
+     "lessons": [
+      "2:be-a-pollinator"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-nat-kyst",
+     "lessons": [
+      "2:safe-near-water"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da2-nat-vand",
+     "lesson": "2:melt-freeze-back",
+     "reason": "A second part of a long unit: another lesson of the year that 3. klasse builds on."
+    }
+   ]
+  },
+  "year-2-social-beginning": {
+   "drop": [
+    {
+     "unit": "da1-kri-undren",
+     "lesson": "1:what-is-right",
+     "reason": "Talks without a right answer are no part of a check on paper."
+    },
+    {
+     "unit": "da1-sam-krop",
+     "lesson": "1:my-body-belongs-to-me",
+     "reason": "What a child tells or feels is no way to begin a school year; the lessons on friends follow in week 23."
+    },
+    {
+     "unit": "da1-kri-paaske",
+     "lesson": "1:easter-story-and-customs",
+     "reason": "Easter is asked in spring."
+    },
+    {
+     "unit": "da1-kri-bibel",
+     "lesson": "1:creation-in-seven-days",
+     "reason": "The stories are told again before they are asked."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da1-sam-klassen",
+     "lessons": [
+      "1:rules-in-places"
+     ],
+     "reason": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-sam-trafik",
+     "lessons": [
+      "1:road-signs"
+     ],
+     "reason": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-sam-familie",
+     "lessons": [
+      "1:my-timeline"
+     ],
+     "reason": "Not asked in January or May of 1. klasse; new questions made for August."
+    },
+    {
+     "unit": "da1-kri-jul",
+     "lessons": [
+      "1:christmas-story"
+     ],
+     "reason": "Not asked in January or May of 1. klasse; new questions made for August."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da1-sam-stedet",
+     "lesson": "1:our-town-places",
+     "reason": "Not asked in January or May of 1. klasse; new questions made for August."
+    }
+   ]
+  },
+  "year-2-social-middle": {
+   "drop": [
+    {
+     "unit": "da2-sam-demokrati",
+     "lesson": "2:community-laws",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "da2-sam-trafik",
+     "lesson": "2:cycling-first-rules",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da2-sam-demokrati",
+     "lessons": [
+      "2:majority-decides-vote"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-sam-trafik",
+     "lessons": [
+      "2:cycling-first-rules"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-sam-foer",
+     "lessons": [
+      "2:family-relationships"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-kri-lys",
+     "lessons": [
+      "2:three-wise-men-hymn"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da2-sam-demokrati",
+     "lesson": "2:when-a-right-is-broken",
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "da2-sam-trafik",
+     "lesson": "2:fire-useful-dangerous",
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ]
+  },
+  "year-2-social-end": {
+   "place": [
+    {
+     "unit": "da2-sam-demokrati",
+     "lessons": [
+      "2:community-laws"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-sam-trafik",
+     "lessons": [
+      "2:first-aid-in-four-steps"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-sam-foer",
+     "lessons": [
+      "2:school-hundred-years-ago"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-kri-lys",
+     "lessons": [
+      "2:winter-traditions"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-kri-gt",
+     "lessons": [
+      "2:abraham-three-religions"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-sam-venner",
+     "lessons": [
+      "2:online-safety-requests"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-kri-nt",
+     "lessons": [
+      "2:the-good-samaritan"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-sam-penge",
+     "lessons": [
+      "2:pocket-money"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    },
+    {
+     "unit": "da2-kri-livet",
+     "lessons": [
+      "2:feasts-of-life"
+     ],
+     "reason": "What a class of 3. klasse builds on."
+    }
+   ],
+   "add": [
+    {
+     "unit": "da2-kri-livet",
+     "lesson": "2:religions-symbols-places",
+     "reason": "A second part of a long unit: another lesson of the year that 3. klasse builds on."
     }
    ]
   }

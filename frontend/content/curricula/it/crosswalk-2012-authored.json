@@ -8195,6 +8195,41 @@
     }
    ],
    "why": "A short text for a purpose of one's own, to remember: what happened today and how I felt."
+  },
+  "2:find-the-sorting-rule": {
+   "rows": [
+    {
+     "id": "MAT.3.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the criterion of a sorting or an order that somebody else has made, writes the label and gives the reason; then sorts the same numbers by a rule of its own."
+  },
+  "2:estimate-with-my-body": {
+   "rows": [
+    {
+     "id": "MAT.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child estimates distances from its own place with steps, arms, spans and fingers, checks them, and compares its own unit with the metre."
+  },
+  "2:abacus-hundreds": {
+   "rows": [
+    {
+     "id": "MAT.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Numbers to 300 are read from the three rods of the abacus, drawn on them and written, with the change of ten for one and the zero that keeps the place."
   }
  },
  "none": {

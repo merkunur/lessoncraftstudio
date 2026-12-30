@@ -786,6 +786,16 @@
   ],
   "3:write-a-summary": [
    "3:main-idea-key-details"
+  ],
+  "2:find-the-sorting-rule": [
+   "2:2d-attributes",
+   "2:odd-even"
+  ],
+  "2:estimate-with-my-body": [
+   "2:body-measures-and-centimetres"
+  ],
+  "2:abacus-hundreds": [
+   "1:abacus-tens-ones"
   ]
  }
 }

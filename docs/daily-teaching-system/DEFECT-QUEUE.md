@@ -43,7 +43,6 @@ One line per defect: language · page or picture · what is wrong · the correct
   clear pictures: `closing/pages/NOT-BUILDABLE.tsv`. The way out is more pictures per letter. The pages are not wrong.
 
 - **Found by the Danish round, 2026-12-28 (safety in pictures):** no, fi · the child on the sled (`ake-ned`) has no helmet; sv, no, fi · two children on the jetty and no grown-up (`bigScene`). Danish versions to copy: `da-kaelk` and `soebillede` in `_da-lit-k-art.js`; pages of batches no.lit-k, fi.lit-k, sv.lit-k. 
-- da · "overalls" in the shared word list shows bib overalls: "smækbukser" (the catalogue pages K-569 and K-574 say it already).
 
 ## 7. Search only
 - all · G1-110 "Domino Math" has `arrays-multiplication` in its address. Content right; advice: leave it.
@@ -52,7 +51,6 @@ One line per defect: language · page or picture · what is wrong · the correct
   in Germany); no, it, pt say "5-7" for a stage that ends at 5 or 6. The sentences are right since 24 December, the headings still carry the old names.
 
 ## 8. For the sessions of fi, da, it, es, pt
-- da · G2-332: "vandpyt" has no picture any more, levels 1 and 2 do not build.
 - en de it pt da no · six live pages about articles and colours (one each: K-288-2, K-307-3, K-288-3, K-349-5, K-307-5, K-307-6) carry a picture of several things and no longer build from today's source: last rows of `lcs-stage-d/stage-p/fi/defects/COUNT-RENEW.tsv`.
 - es · palabras-que-riman-k352: description too short.
 - all five · browser titles that lost the capitals of names; the nest with hens, the moose, the peach, the cone, the cube, the jaguar and the farm animals
@@ -69,11 +67,11 @@ One line per defect: language · page or picture · what is wrong · the correct
   - no, nl · grade 1 language pages: copies 4 and 5 ask the items of copies 1 to 3 again (G1-731, 732, 733, 734, 743, 749, 795, 803, 886, 964, 969; nl G1-166, 741, 964); answer in the same place in all copies (no G1-702, 714, 719, 724, 806; nl G1-495, 749; de G1-970; en G1-882, 888).
   - sv, nl, en (and camping/beach themes everywhere) · the stone is a grey mountain with a flower: draw `sachunterricht/kivi` (G1-495, 702, 714, 716, 718, 719, 736, K-542, 544).
   - all · card and scissor types with a theme (K-481, 541, 542, 544, 569, 574): an owl among the farm animals (must), a rain umbrella at the beach and in summer, a croissant in syllable pages; K-537 says "if the pictures rhyme"; sv, no: white and red ambulance.
-  - sv, no, da · K-535: tick and cross for same / not the same; use the words.
+  - sv, no · K-535: tick and cross for same / not the same; use the words.
   - fr, no, sv, nl · scenes of the preschool language batches: faces of 4 mm where the child must read the feeling.
   - grade 2 language pages (languages in `fi/lit-2/OTHER-LANGUAGES.tsv`): order tasks with two right orders (G2-741), a table of contents in the order of the alphabet (G2-879), "be quiet" without a finger on the lips (G2-979), handwriting samples cut off (G2-929), vests put on after rowing out (G2-712), a second word that fits the gap (G2-005, G2-706).
   - G1-581 de, no, sv, nl: the cricket is drawn as a beetle. G3-294 de, fr: a child's body weight is school work. sv preschool: an American cinnamon roll for the kanelbulle. de: rhyme bank classes eis, at, ier, opf have one member.
-  - activity names in English capitals (2026-12-25; fi, 8 names, repaired at the source): fr about 16, es 14, it 12, da 12, nl 5, pt 43 names in `mini tools/*-activities.json` page_title, each in the session of its language (de = nouns, right).
+  - activity names in English capitals (2026-12-25; fi, 8 names, repaired at the source): fr about 16, es 14, it 12, nl 5, pt 43 (da done 30 December; a changed `mini tools/*-activities.json` must also be COPIED to /var/www/lcs-media/mini-tools: the Finnish names had never got there) names in `mini tools/*-activities.json` page_title, each in the session of its language (de = nouns, right).
   - all · G1-209, 219, 220, 221, 222 (fact family houses): a two-digit part touches the roof line; repair `roof()` in types/g1/G1-209-fact-families.js, pages in the end batch.
   - all except fi · G1-155 "Two Are Missing!": the instruction says "from each picture", but four pictures are offered and two are needed; say "from the right picture to each empty box; not all pictures are needed" (fi repaired 2026-12-25).
   - de, fr, nl, no, sv (fi done 2026-12-27) · G2-472 (money): the label "1 € 20 snt" is wider than its frame and touches the edge (rahalaskut-g2472, task 4); wider frame or smaller type for euro-and-cent labels.
@@ -82,7 +80,6 @@ One line per defect: language · page or picture · what is wrong · the correct
   - all languages · the library picture winter/walrus is painted bright red (a walrus is grey-brown or cinnamon); forest creatures/bear looks like a teddy where a page asks for the grown animal. Redraw at the source, then renew the pages.
   - all languages · K-638 number houses "find all the ways": the house of 7 has 6 floors, so the ways with 0 have no place, and the direction does not say so. Add "without 0" to the direction in all 11 languages (Italian wording: `lcs-stage-d/stage-p/it/defects-seen.md`); the lesson notes already say it in Italian. Found 2026-12-29.
   - all languages · scripts/sub-plans/page-instructions.js takes the text of an information box and of picture labels into the "printed direction" when no numbered task ends it: data only, on no page or PDF. Live packs with it: about 17 da, 6 fr, 3 nl. Cure in the program with the next change there. Found 2026-12-29.
-  - da · G1-377, G1-365: missing commas on the older spare sheets; G1-365 and other older spare sheets carry the English line "Made with LessonCraftStudio.com"; G1-414-11 shows »blæksprutte« twice. With the next Danish batch. Found 2026-12-29.
   - da · proposals for image-vocabulary.js: wardrobe klædeskab, heater radiator, overalls smækbukser, crane (bird) trane, goggles svømmebriller; until then these pictures stay out of the Danish pools. Found 2026-12-29.
   - de, nl, it, no, fi, es, fr · gates red before the Danish batch, no Danish cause: rhyming-words and K-232 (de), five-senses (nl, it), ask-lines and position-asks (no, fi), logic-puzzles (es boat; "orange" in seven languages), verify-livefix-r8 (41), r10 (fr K-327). Read each before the next long build. Found 2026-12-29.
   - es, it, pt · recycling sheets K-357, K-366: full things (cereal, jam, honey) although the page says that everything is empty: take the Danish rows (`excludeItems`, `extraItems` in data/b4/locales/recycling.da.json) in the correction batch of each language. More of the same kind for all languages: `lcs-stage-d/stage-p/da/defects/OTHER-LANGUAGES.tsv`. Found 2026-12-29.

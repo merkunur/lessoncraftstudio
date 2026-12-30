@@ -2987,6 +2987,14 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-30 (6): DANISH IS COMPLETE (ca57c5e92)
+
+- LIVE: 22 units nature, history, religion, society 3. klasse (130 lessons, checks, 86 substitute lessons, 6 evaluations). Danish: 250 units, 1,551 lessons, 688 substitute lessons, 300 books, 7 curriculum pages. status.js: every row done. 34 pages x 4 widths measured: 0 findings.
+- Curriculum pages børnehaveklassen, natur/teknologi, kristendomskundskab + historie, billedkunst + færdsel + sundhed + job live: every goal taught. New overview titles in the words teachers search.
+- "i orden" -> "i rækkefølge" everywhere (notes, substitute texts, four sheet types: 20 pages renewed). Notes of 3. klasse now say "minibogen" before a book title. 32 guides and 28 packs rebuilt.
+- **Trap:** the printed instruction of one level stands in `i18n/level-instructions.json`; `strings.<loc>.json` alone changes nothing on the page. Search both, then look at the rebuilt page.
+- Italian: PI2 (class 1 letters, 66 pages, 990 sheets) reviewed 23 must / 51 should, fix round; PI1 (5 anni, 58 types, 870 sheets) written, in review. One package = about 80 minutes of one writer.
+
 ## 2026-12-30 (5): all Danish worksheets live, Italian Reading Room complete (300), Danish units of 2. klasse
 
 - LIVE: the last Danish sheets, nature and society 3. klasse (1,845; a0a3ccba3). LIVE (ae6f2c4d5): 19 units nature, history, religion, society 2. klasse, 113 lessons, checks, 6 evaluations, 86 substitute lessons (228 Danish units); text measured on 24 pages x 4 widths: 0 findings.

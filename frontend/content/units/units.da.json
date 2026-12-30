@@ -7682,7 +7682,7 @@
       "kind": "activity",
       "id": "ten-frame.show-the-operation.k-oa-a-1",
       "slug": "addition-og-subtraktion-paa-tierrammen",
-      "title": "Addition Og Subtraktion På Tierrammen"
+      "title": "Plus og minus på tierrammen"
      },
      "exit": {
       "slug": "tael-billeder-former-k028",
@@ -19495,7 +19495,7 @@
       "kind": "activity",
       "id": "ten-frame.show-the-operation.k-oa-a-1",
       "slug": "addition-og-subtraktion-paa-tierrammen",
-      "title": "Addition Og Subtraktion På Tierrammen"
+      "title": "Plus og minus på tierrammen"
      },
      "exit": {
       "slug": "billedregning-legetoj-g1101",
@@ -21124,7 +21124,7 @@
       "kind": "activity",
       "id": "match-pairs.add-it-both-ways.1-oa-b-3",
       "slug": "laeg-sammen-begge-veje",
-      "title": "Læg Sammen Begge Veje"
+      "title": "Læg sammen begge veje"
      },
      "exit": {
       "slug": "billedregning-folelser-g1562-2",
@@ -21226,7 +21226,7 @@
       "kind": "activity",
       "id": "match-pairs.match-facts-to-20.2-oa-b-2",
       "slug": "match-regnestykker-op-til-20",
-      "title": "Match Regnestykker Op Til 20"
+      "title": "Match regnestykker op til 20"
      },
      "exit": {
       "slug": "hovedregning-g1216-2",
@@ -22618,7 +22618,7 @@
       "kind": "activity",
       "id": "choice-board.ten-more-less.1-nbt-c-5",
       "slug": "ti-mere-ti-mindre",
-      "title": "Ti Mere, Ti Mindre"
+      "title": "Ti mere, ti mindre"
      },
      "exit": {
       "slug": "hundredfelt-g1131-2",
@@ -22739,7 +22739,7 @@
       "kind": "activity",
       "id": "choice-board.compare-two-digit.1-nbt-b-3",
       "slug": "sammenlign-tocifrede-tal",
-      "title": "Sammenlign Tocifrede Tal Med Større End, Lig Med Og Mindre End"
+      "title": "Sammenlign tocifrede tal: større end, lig med, mindre end"
      },
      "maker": {
       "id": "compare-numbers",
@@ -33067,7 +33067,7 @@
       "kind": "activity",
       "id": "choice-board.ten-more-less.1-nbt-c-5",
       "slug": "ti-mere-ti-mindre",
-      "title": "Ti Mere, Ti Mindre"
+      "title": "Ti mere, ti mindre"
      },
      "exit": {
       "slug": "hundredtavle-puslespil-g2321-2",

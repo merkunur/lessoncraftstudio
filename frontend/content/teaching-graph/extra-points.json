@@ -13528,6 +13528,27 @@
    "strand": "Number & Operations in Base Ten",
    "code": "1.NBT.B.2 (the abacus with tens and ones)",
    "skill": "Read and draw numbers to 30 on an abacus with a rod for tens and a rod for ones, change ten ones into one ten and fill in the table of tens and ones"
+  },
+  {
+   "tp": "2:elision-apostrophe",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.2.c (apostrophe where a vowel has fallen; Italian)",
+   "skill": "Write the apostrophe where a vowel has fallen: l’albero, un’amica, dell’acqua, nell’armadio; un amico without it"
+  },
+  {
+   "tp": "3:joined-prepositions",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.1 (prepositions joined with the article; Italian)",
+   "skill": "Join di, a, da, in, su with the article (del, allo, dalla, nel, sui) and choose the form that fits the noun; per, tra and fra stay alone"
+  },
+  {
+   "tp": "3:colon-and-semicolon",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.2 (colon and semicolon; Italian)",
+   "skill": "Know what the colon announces (a list, speech, an explanation) and set the colon and the semicolon where they belong"
   }
  ]
 }

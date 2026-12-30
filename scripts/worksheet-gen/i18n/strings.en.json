@@ -14569,5 +14569,17 @@
   "G1-188": {
     "title": "The abacus: tens and ones (Italian)",
     "instruction": "Count the beads on the abacus and write the number."
+  },
+  "G2-204": {
+    "title": "Un amico, un’amica: when a vowel falls (Italian)",
+    "instruction": "Write l’, lo or la in front of the word."
+  },
+  "G3-250": {
+    "title": "Del, allo, nella: joined prepositions (Italian)",
+    "instruction": "Join the preposition and the article."
+  },
+  "G3-251": {
+    "title": "Colon and semicolon (Italian)",
+    "instruction": "Choose or write the mark that fits."
   }
 }

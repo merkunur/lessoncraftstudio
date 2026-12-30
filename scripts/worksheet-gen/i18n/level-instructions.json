@@ -13476,19 +13476,22 @@
       "en": "Look at each picture. The definite article is given. Write the noun with ein or eine in the last column.",
       "de": "Schau dir jedes Bild an. Der bestimmte Begleiter steht schon da. Schreibe das Nomen mit ein oder eine in die letzte Spalte.",
       "fr": "Choisis « un », « une », puis « le », « la », « l’ ».",
-      "nl": "Is het de of het? Omcirkel. Schrijf daarna het woord met “een”."
+      "nl": "Is het de of het? Omcirkel. Schrijf daarna het woord met “een”.",
+      "it": "Il, lo, la o l’? Cerchia l’articolo."
     },
     "2": {
       "en": "For each picture, write the noun twice: with der, die or das and with ein or eine.",
       "de": "Schreibe zu jedem Bild das Nomen zweimal: mit der, die oder das und mit ein oder eine.",
       "fr": "Choisis le déterminant qui va avec le nom.",
-      "nl": "Schrijf elk woord met de of het en ook met een."
+      "nl": "Schrijf elk woord met de of het en ook met een.",
+      "it": "Un, uno, una o un’? Scrivi."
     },
     "3": {
       "en": "For each picture, write the noun with both articles. In the small texts, fill in ein or eine first, then der, die or das. A sentence starts with a capital.",
       "de": "Schreibe zu jedem Bild das Nomen mit beiden Begleitern. Setze dann in die kleinen Texte erst ein oder eine ein, danach der, die oder das. Am Satzanfang schreibst du groß.",
       "fr": "Entoure tous les déterminants, puis change-les.",
-      "nl": "Schrijf een, de of het in de zinnen. Let op de hoofdletter."
+      "nl": "Schrijf een, de of het in de zinnen. Let op de hoofdletter.",
+      "it": "Da uno a tanti, poi scegli: un o il?"
     }
   },
   "G2-640": {
@@ -13530,7 +13533,8 @@
       "nl": "Lees, onthoud, dek af, schrijf en kijk na. Doe dat bij elk woord.",
       "no": "Les ordene, dekk til, skriv og sammenlign.",
       "fi": "Lue, muista, peitä ja kirjoita.",
-      "da": "Læs ordet, dæk det til, og skriv det."
+      "da": "Læs ordet, dæk det til, og skriv det.",
+      "it": "Trova la copia esatta, poi copia."
     },
     "2": {
       "en": "Copy each word group in five steps: read, remember, cover, write, compare. If you find a mistake, cross the word out and write it correctly next to it. Tick every group without a mistake. Count at the end.",
@@ -13539,7 +13543,8 @@
       "nl": "Lees, onthoud, dek af, schrijf en kijk na. Doe dat bij elk groepje woorden.",
       "no": "Husk hele linja, og skriv den på én gang.",
       "fi": "Mikä on jäljennetty oikein?",
-      "da": "Læs linjen, dæk den til, og skriv den."
+      "da": "Læs linjen, dæk den til, og skriv den.",
+      "it": "Copia a gruppi di parole."
     },
     "3": {
       "en": "Copy each sentence in joined handwriting in five steps: read, remember, cover, write, compare. If you find a mistake, cross the word out and write it correctly next to it. Tick every sentence without a mistake. Count at the end.",
@@ -13548,7 +13553,8 @@
       "nl": "Lees, onthoud, dek af, schrijf en kijk na. Doe dat bij elke zin.",
       "no": "Husk setningen, og skriv den av uten feil.",
       "fi": "Etsi jäljennöksestä kolme virhettä.",
-      "da": "Læs sætningen, dæk den til, og skriv den."
+      "da": "Læs sætningen, dæk den til, og skriv den.",
+      "it": "Copia tutto il testo e ricontrolla."
     }
   },
   "G2-643": {
@@ -15236,19 +15242,22 @@
       "en": "Read the speech bubbles. Which word is missing: habe or bin? Circle it and write it in the gap. Then underline the participle in red.",
       "de": "Lies die Sprechblasen. Welches Wort fehlt: habe oder bin? Kreise es ein und schreibe es in die Lücke. Unterstreiche dann das Partizip rot.",
       "fr": "Choisis l’auxiliaire avoir ou être.",
-      "da": "Vælg det ord, der passer foran udsagnsordet."
+      "da": "Vælg det ord, der passer foran udsagnsordet.",
+      "it": "Scegli l’aiutante e l’ultima lettera."
     },
     "2": {
       "en": "In the speech bubbles, underline the form of haben or sein in blue and the participle in red. In the table, circle \"habe\" or \"bin\" and write the participle.",
       "de": "Unterstreiche in den Sprechblasen die Form von haben oder sein blau und das Partizip rot. Kreise in der Tabelle „habe“ oder „bin“ ein und schreibe das Partizip auf.",
       "fr": "Écris l’auxiliaire, puis la phrase au passé composé.",
-      "da": "Skriv begge ord, så sætningen står i førnutid."
+      "da": "Skriv begge ord, så sætningen står i førnutid.",
+      "it": "Scrivi i participi che cambiano, poi racconta."
     },
     "3": {
       "en": "In the speech bubbles, underline the form of haben or sein in blue and the participle in red. In the table, circle \"habe\" or \"bin\" and write the participle. Finally, write the sentences in the present perfect.",
       "de": "Unterstreiche in den Sprechblasen die Form von haben oder sein blau und das Partizip rot. Kreise in der Tabelle „habe“ oder „bin“ ein und schreibe das Partizip auf. Schreibe zum Schluss die Sätze im Perfekt.",
       "fr": "Écris les verbes du texte au passé composé.",
-      "da": "Skriv sætninger om til førnutid."
+      "da": "Skriv sætninger om til førnutid.",
+      "it": "Mi, ti, si: riscrivi al passato prossimo."
     }
   },
   "G3-657": {
@@ -15258,7 +15267,8 @@
       "nl": "Vul de trap in: groot, groter, grootst. Kies ook dan of als.",
       "no": "Finn formen som mangler i trappa.",
       "fi": "Vertaa kuvia ja valitse sopiva muoto.",
-      "da": "Skriv og vælg de ord, vi sammenligner med."
+      "da": "Skriv og vælg de ord, vi sammenligner med.",
+      "it": "Tre montagne a confronto: scegli la parola."
     },
     "2": {
       "en": "Under each staircase, write the comparative and the superlative. Watch for the umlaut. Fill in the table and put in \"als\" or \"wie\".",
@@ -15266,7 +15276,8 @@
       "nl": "Schrijf de trap van het woord en vergelijk twee dieren.",
       "no": "Skriv formene, og sammenlign dyr.",
       "fi": "Täydennä taulukko ja kirjoita vertailumuotoja.",
-      "da": "Vælg formen, og sammenlign to ting."
+      "da": "Vælg formen, og sammenlign to ting.",
+      "it": "Dall’aggettivo al superlativo in -issimo."
     },
     "3": {
       "en": "Under each staircase, write the comparative and the superlative. Fill in the table and put in \"als\" or \"wie\". Finally, write a sentence of your own with \"als\".",
@@ -15274,24 +15285,28 @@
       "nl": "Maak vergelijkingen in zinnen en vergelijk drie dingen.",
       "no": "Rett sammenligningene, og skriv egne.",
       "fi": "Kirjoita vertailumuodot ja vertaa itse asioita.",
-      "da": "Læs tabellen, og sammenlign tallene."
+      "da": "Læs tabellen, og sammenlign tallene.",
+      "it": "Quattro parole speciali per confrontare."
     }
   },
   "G3-658": {
     "1": {
       "en": "Look at each face and read what happens. How does the child feel? Write the matching noun from the word bank with its article.",
       "de": "Schau dir jedes Gesicht an und lies, was passiert. Wie fühlt sich das Kind? Schreibe das passende Nomen aus dem Wortspeicher mit Begleiter auf.",
-      "nl": "Zoek het gevoel bij de zin en kies de of het."
+      "nl": "Zoek het gevoel bij de zin en kies de of het.",
+      "it": "Concreto o astratto? Cerchia."
     },
     "2": {
       "en": "For each face, write the matching noun from the word bank with its article. Then copy the sentences correctly: do the article test and capitalize the nouns.",
       "de": "Schreibe zu jedem Gesicht das passende Nomen aus dem Wortspeicher mit Begleiter auf. Schreibe dann die Sätze richtig ab: Mach die Begleiterprobe und schreibe die Nomen groß.",
-      "nl": "Kies het woord dat past en schrijf het naamwoord."
+      "nl": "Kies het woord dat past en schrijf het naamwoord.",
+      "it": "Dall’aggettivo al nome astratto."
     },
     "3": {
       "en": "For each face, write the matching noun with its article. Copy the sentences correctly and capitalize the nouns. Finally, write two sentences of your own with nouns for feelings.",
       "de": "Schreibe zu jedem Gesicht das passende Nomen mit Begleiter auf. Schreibe die Sätze richtig ab und schreibe die Nomen groß. Schreibe zum Schluss zwei eigene Sätze mit Nomen für Gefühle.",
-      "nl": "Schrijf het gevoel met de of het en gebruik het in een tekst."
+      "nl": "Schrijf het gevoel met de of het en gebruik het in een tekst.",
+      "it": "Quale nome va con la situazione?"
     }
   },
   "G3-659": {
@@ -15299,36 +15314,42 @@
       "en": "Cut out the sentence parts. Put each sentence in a different order. The verb stays in second place. Write the new sentence.",
       "de": "Schneide die Satzglieder aus. Lege jeden Satz in einer anderen Reihenfolge. Das Verb bleibt an der zweiten Stelle. Schreibe den neuen Satz auf.",
       "fr": "Trouve le groupe qui se déplace.",
-      "nl": "Welke woorden blijven bij elkaar? Zoek de zinsdelen."
+      "nl": "Welke woorden blijven bij elkaar? Zoek de zinsdelen.",
+      "it": "Ritaglia i pezzi e spostali."
     },
     "2": {
       "en": "Cut out the words and make sentences. Write two different sentences. Frame the sentence parts: words that stay together go in one frame.",
       "de": "Schneide die Wörter aus und lege daraus Sätze. Schreibe zwei verschiedene Sätze auf. Rahme die Satzglieder ein: Wörter, die zusammenbleiben, gehören in einen Rahmen.",
       "fr": "Sépare les groupes et change leur ordre.",
-      "nl": "Zet strepen tussen de zinsdelen en begin de zin anders."
+      "nl": "Zet strepen tussen de zinsdelen en begin de zin anders.",
+      "it": "A quale domanda risponde ogni pezzo?"
     },
     "3": {
       "en": "Make sentences from the words and write one. Read the question. Then write the sentence that begins with the answer to the question.",
       "de": "Lege die Wörter zu Sätzen und schreibe einen Satz auf. Lies die Frage. Schreibe dann den Satz, der mit der Antwort auf die Frage beginnt.",
       "fr": "Construis la phrase de deux façons.",
-      "nl": "Maak zinnen van losse zinsdelen, op twee manieren."
+      "nl": "Maak zinnen van losse zinsdelen, op twee manieren.",
+      "it": "Scrivi una frase seguendo il piano."
     }
   },
   "G3-660": {
     "1": {
       "en": "In each sentence, color the predicate red and write its base form. Then complete the rule.",
       "de": "Male in jedem Satz das Prädikat rot an und schreibe seine Grundform auf. Ergänze dann die Regel.",
-      "da": "Sæt bolle om det, nogen gør."
+      "da": "Sæt bolle om det, nogen gør.",
+      "it": "Sottolinea il verbo."
     },
     "2": {
       "en": "In each sentence, color the predicate red. If it has two parts, color both. Write the base form and complete the rule.",
       "de": "Male in jedem Satz das Prädikat rot an. Hat es zwei Teile, malst du beide an. Schreibe die Grundform auf und ergänze die Regel.",
-      "da": "Skriv udsagnsleddet, og byt det ud."
+      "da": "Skriv udsagnsleddet, og byt det ud.",
+      "it": "Taglia tra soggetto e predicato."
     },
     "3": {
       "en": "In each sentence and question, color the predicate red. Write the position of its first part. Finally, rearrange two sentences.",
       "de": "Male in jedem Satz und jeder Frage das Prädikat rot an. Schreibe auf, an welcher Stelle sein erster Teil steht. Stelle zum Schluss zwei Sätze um.",
-      "da": "Find udsagnsled på to ord."
+      "da": "Find udsagnsled på to ord.",
+      "it": "È già una frase? Che cosa manca?"
     }
   },
   "G3-661": {
@@ -15337,21 +15358,24 @@
       "de": "Frage bei jedem Satz: Wer oder was? Male das Subjekt blau und das Prädikat rot an. Schreibe das Subjekt auf.",
       "fr": "Pose la question et entoure le groupe sujet.",
       "nl": "Stel de vraag wie of wat en omcirkel het hele onderwerp.",
-      "da": "Spørg med hvem eller hvad, og find grundleddet."
+      "da": "Spørg med hvem eller hvad, og find grundleddet.",
+      "it": "Rispondi alla domanda: chi? che cosa?"
     },
     "2": {
       "en": "Ask for each sentence: who or what? The subject is not always first. Color the subject blue and the predicate red. Write the subject.",
       "de": "Frage bei jedem Satz: Wer oder was? Das Subjekt steht nicht immer vorn. Male das Subjekt blau und das Prädikat rot an. Schreibe das Subjekt auf.",
       "fr": "Trouve le groupe sujet, même loin du début.",
       "nl": "Omcirkel het onderwerp en zet er een ander onderwerp voor in de plaats.",
-      "da": "Skriv hele grundleddet, også når det er langt."
+      "da": "Skriv hele grundleddet, også når det er langt.",
+      "it": "Il soggetto non è all’inizio: trovalo."
     },
     "3": {
       "en": "Color the subject blue and the predicate red, and write the subject. Then put in the verb in the present tense so that it fits the subject.",
       "de": "Male das Subjekt blau und das Prädikat rot an und schreibe das Subjekt auf. Setze dann das Verb im Präsens so ein, dass es zum Subjekt passt.",
       "fr": "Remplace le groupe sujet par un pronom.",
       "nl": "Zoek het onderwerp, ook als het niet vooraan staat.",
-      "da": "Find begge led, og flyt om på ordene."
+      "da": "Find begge led, og flyt om på ordene.",
+      "it": "Il soggetto sottinteso: chi è?"
     }
   },
   "G3-662": {
@@ -15376,19 +15400,22 @@
       "en": "In each sentence, color what is said yellow. Trace the speech marks: the colon, the opening and closing quotation marks and the end mark.",
       "de": "Male in jedem Satz das Gesagte gelb an. Spure die Redezeichen nach: den Doppelpunkt, die Anführungszeichen unten und oben und das Satzzeichen.",
       "fr": "Trouve les paroles et la personne qui parle.",
-      "nl": "Zoek uit wie er praat en welke zin goed geschreven is."
+      "nl": "Zoek uit wie er praat en welke zin goed geschreven is.",
+      "it": "Colora solo le parole dette."
     },
     "2": {
       "en": "In each sentence, color what is said yellow. Put the speech marks into the boxes. You find the end mark in the speech bubble.",
       "de": "Male in jedem Satz das Gesagte gelb an. Setze die Redezeichen in die Kästchen. Das Satzzeichen findest du in der Sprechblase.",
       "fr": "Écris les deux-points et les guillemets.",
-      "nl": "Zet de dubbele punt, de hoofdletter en de aanhalingstekens."
+      "nl": "Zet de dubbele punt, de hoofdletter en de aanhalingstekens.",
+      "it": "Metti i due punti e le virgolette."
     },
     "3": {
       "en": "Put the speech marks into the boxes. For the last two children, write the whole sentence with the speaker tag and speech marks.",
       "de": "Setze die Redezeichen in die Kästchen. Schreibe bei den letzten beiden Kindern den ganzen Satz mit Begleitsatz und Redezeichen auf.",
       "fr": "Écris un dialogue avec des tirets.",
-      "nl": "Schrijf een gesprek met alle leestekens."
+      "nl": "Schrijf een gesprek met alle leestekens.",
+      "it": "Dal fumetto al racconto."
     }
   },
   "G3-664": {
@@ -15419,19 +15446,22 @@
       "en": "Read the dictionary page and answer the search tasks. Number the words in alphabetical order. Look them up in your dictionary and write the page.",
       "de": "Lies die Wörterbuchseite und beantworte die Suchaufträge. Nummeriere die Wörter nach dem Abc. Suche sie in deinem Wörterbuch und schreibe die Seite auf.",
       "fr": "Lis l’article et réponds aux questions.",
-      "nl": "Zet de woorden op alfabet en zoek ze op."
+      "nl": "Zet de woorden op alfabet en zoek ze op.",
+      "it": "La parola sta in questa pagina?"
     },
     "2": {
       "en": "Read the dictionary page and answer the search tasks. Number the words in alphabetical order: watch the second letter. Look them up in your dictionary and write the page.",
       "de": "Lies die Wörterbuchseite und beantworte die Suchaufträge. Nummeriere die Wörter nach dem Abc: Achte auf den zweiten Buchstaben. Suche sie in deinem Wörterbuch und schreibe die Seite auf.",
       "fr": "Trouve le bon sens du mot dans l’article.",
-      "nl": "Bij welk woord zoek je, en welke betekenis past?"
+      "nl": "Bij welk woord zoek je, en welke betekenis past?",
+      "it": "Trova la forma da cercare nel dizionario."
     },
     "3": {
       "en": "Answer the search tasks. Number the words in alphabetical order up to the third letter. Circle whether a word belongs on the page. Look the words up in your dictionary.",
       "de": "Beantworte die Suchaufträge. Nummeriere die Wörter nach dem Abc bis zum dritten Buchstaben. Kreise ein, ob ein Wort auf die Seite gehört. Suche die Wörter in deinem Wörterbuch.",
       "fr": "Lis un article, puis écris le tien.",
-      "nl": "Zoek woorden op in een echt woordenboek."
+      "nl": "Zoek woorden op in een echt woordenboek.",
+      "it": "Leggi e scrivi una voce del dizionario."
     }
   },
   "G3-666": {
@@ -18282,21 +18312,24 @@
       "sv": "Läs meningen till bilden. Berättar den något, skriver du en punkt i rutan. Frågar den något, skriver du ett frågetecken.",
       "no": "Les setningen, og velg riktig tegn.",
       "fi": "Mikä merkki kuuluu virkkeen loppuun?",
-      "da": "Vælg det tegn, der passer til sætningen."
+      "da": "Vælg det tegn, der passer til sætningen.",
+      "it": "Scegli il segno alla fine della frase."
     },
     "2": {
       "en": "Read the sentence for the picture. Write a full stop, a question mark or an exclamation mark in the box. Then read the sentence aloud with the right voice.",
       "sv": "Läs meningen till bilden. Skriv punkt, frågetecken eller utropstecken i rutan. Läs sedan meningen högt med rätt röst.",
       "no": "Skriv tegnet som mangler.",
       "fi": "Kirjoita puuttuva merkki ja tee kysymys.",
-      "da": "Skriv det tegn, der mangler."
+      "da": "Skriv det tegn, der mangler.",
+      "it": "Metti i segni in un dialogo."
     },
     "3": {
       "en": "Write the right mark in the box after each sentence. Last, write three sentences of your own about the picture: one that tells, one that asks and one that calls out.",
       "sv": "Skriv rätt tecken i rutan efter varje mening. Skriv till sist tre egna meningar om bilden: en som berättar, en som frågar och en som ropar.",
       "no": "Skriv setninger med hvert av de tre tegnene.",
       "fi": "Kirjoita tekstiin puuttuvat lopetusmerkit.",
-      "da": "Skriv egne sætninger med det rigtige tegn."
+      "da": "Skriv egne sætninger med det rigtige tegn.",
+      "it": "Cambia il segno: cambia anche la frase."
     }
   },
   "G2-726": {
@@ -18306,7 +18339,8 @@
       "fr": "Range les noms et mets les majuscules.",
       "no": "Finn navnene, og skriv dem med stor bokstav.",
       "fi": "Kumpi on oikein? Ympyröi se.",
-      "da": "Find navnene, og skriv dem med stort bogstav."
+      "da": "Find navnene, og skriv dem med stort bogstav.",
+      "it": "Collega il nome comune al nome proprio."
     },
     "2": {
       "en": "Ring the words that are names of people, animals or towns. Write the names with a capital letter. Then correct the names in the sentences.",
@@ -18314,7 +18348,8 @@
       "fr": "Majuscule ou minuscule ? Entoure la bonne écriture.",
       "no": "Hvilke ord skal ha stor bokstav? Finn og skriv.",
       "fi": "Kirjoita nimet isolla ja muut sanat pienellä.",
-      "da": "Hvilke ord skal have stort begyndelsesbogstav?"
+      "da": "Hvilke ord skal have stort begyndelsesbogstav?",
+      "it": "Trova i nomi propri: ci vuole la maiuscola."
     },
     "3": {
       "en": "Ring all the names and write them with a capital letter. Then correct the two names in each sentence and write the missing mark in the box.",
@@ -18322,7 +18357,8 @@
       "fr": "Trouve les noms propres oubliés et corrige.",
       "no": "Skriv setningene riktig, og skriv om deg selv.",
       "fi": "Etsi ja korjaa puuttuvat isot kirjaimet.",
-      "da": "Skriv sætningerne rigtigt med store bogstaver."
+      "da": "Skriv sætningerne rigtigt med store bogstaver.",
+      "it": "Inventa nomi propri per persone, animali, città."
     }
   },
   "G2-727": {
@@ -18358,7 +18394,8 @@
       "fr": "Hier ou demain ? Choisis, dessine et raconte.",
       "no": "Finn svar på de fem spørsmålene i nyheten.",
       "fi": "Lue. Kuka, missä, milloin ja miten kävi?",
-      "da": "Læs nyheden, og svar på fem spørgsmål."
+      "da": "Læs nyheden, og svar på fem spørgsmål.",
+      "it": "Ascolta il racconto e rispondi."
     },
     "2": {
       "en": "Think of something you have been part of. Write key words in the boxes: when, where, who and what happened first, then and at last. Tell a friend. The friend ticks what they hear and then retells it briefly.",
@@ -18366,7 +18403,8 @@
       "fr": "Lis le plan d’un récit, puis prépare le tien.",
       "no": "Skriv korte svar, og tenk ut din egen nyhet.",
       "fi": "Järjestä tapahtumat ja suunnittele oma kertomus.",
-      "da": "Skriv stikord, og fortæl med dem."
+      "da": "Skriv stikord, og fortæl med dem.",
+      "it": "Prepara il tuo racconto con tre inizi."
     },
     "3": {
       "en": "Write key words in the boxes and also tell how it felt. Tell a friend. The friend ticks what they hear and then retells it briefly.",
@@ -18374,7 +18412,8 @@
       "fr": "Prépare deux plans et raconte sans lire.",
       "no": "Lag din egen nyhet, og fortell den.",
       "fi": "Kirjoita oma kertomus aikasanoilla.",
-      "da": "Lav din egen nyhed, og fortæl den."
+      "da": "Lav din egen nyhed, og fortæl den.",
+      "it": "Racconta tu, poi un compagno riassume."
     }
   },
   "G2-729": {
@@ -18517,7 +18556,8 @@
       "fr": "Trouve le physique et le caractère.",
       "no": "Hvordan ser de ut, og hvordan er de?",
       "fi": "Mikä näkyy päältä, mikä on luonnetta?",
-      "da": "Hvordan ser personen ud, og hvordan er den?"
+      "da": "Hvordan ser personen ud, og hvordan er den?",
+      "it": "Aspetto o carattere? Cerchia."
     },
     "2": {
       "en": "Look at the picture and read the text. Write your own words about what the person looks like and what they are like. Last, write what the person does that shows what they are like.",
@@ -18525,7 +18565,8 @@
       "fr": "Trouve le caractère dans les actions.",
       "no": "Finn ordet som passer, og beskriv en person.",
       "fi": "Millainen hän on? Keksi oma henkilö.",
-      "da": "Find ordet, der passer til personen."
+      "da": "Find ordet, der passer til personen.",
+      "it": "Descrivi il personaggio della figura."
     },
     "3": {
       "en": "Look at the picture and read the text. Write key words about what the person looks like and what they are like. Then write a description of three sentences.",
@@ -18533,7 +18574,8 @@
       "fr": "Prépare et écris le portrait d’un personnage.",
       "no": "Lag en figur, og vis hvordan den er.",
       "fi": "Kirjoita arvoitus henkilöstä.",
-      "da": "Find på en person, og skriv om den."
+      "da": "Find på en person, og skriv om den.",
+      "it": "Da quello che fa capisci com’è."
     }
   },
   "G2-735": {
@@ -19101,19 +19143,22 @@
       "en": "Read the adjective under the first picture. Under the other pictures, write how the word changes when you compare: kort, kortare, kortast.",
       "sv": "Läs adjektivet under den första bilden. Skriv under de andra bilderna hur ordet blir när du jämför: kort, kortare, kortast.",
       "no": "Sammenlign tingene, og velg ordet som passer.",
-      "da": "Sammenlign tingene, og vælg det rigtige ord."
+      "da": "Sammenlign tingene, og vælg det rigtige ord.",
+      "it": "Guarda le altezze: più o meno?"
     },
     "2": {
       "en": "Read the adjective under the first picture. Write the two forms under the other pictures. Some words get -re and -st: stor, större, störst.",
       "sv": "Läs adjektivet under den första bilden. Skriv de två formerna under de andra bilderna. Några ord får -re och -st: stor, större, störst.",
       "no": "Skriv ordet som mangler, og velg riktig form.",
-      "da": "Skriv det ord, der mangler i rækken."
+      "da": "Skriv det ord, der mangler i rækken.",
+      "it": "Confronta i pesi: più, meno, come."
     },
     "3": {
       "en": "Read the adjective under the first picture and write the two forms. Watch out: some words change completely, like bra, bättre, bäst.",
       "sv": "Läs adjektivet under den första bilden och skriv de två formerna. Se upp: några ord ändrar sig helt, som bra, bättre, bäst.",
       "no": "Skriv ordene som blir helt annerledes, og sammenlign.",
-      "da": "Bøj ordene, også dem, der driller."
+      "da": "Bøj ordene, også dem, der driller.",
+      "it": "Chi vince tra tutti? Poi scrivi tre confronti."
     }
   },
   "G2-719": {
@@ -19214,7 +19259,8 @@
       "fr": "Lis la phrase et choisis le sens du mot.",
       "no": "Hva betyr ordet i akkurat denne setningen?",
       "fi": "Mitä sana tarkoittaa? Ympyröi vastaus.",
-      "da": "Hvad betyder ordet i sætningen?"
+      "da": "Hvad betyder ordet i sætningen?",
+      "it": "Quale figura va con la frase?"
     },
     "2": {
       "en": "Read the sentence. What does the word mean here? Tick the picture that fits.",
@@ -19222,7 +19268,8 @@
       "fr": "Écris le numéro du bon sens.",
       "no": "Finn ordet som passer i begge setningene.",
       "fi": "Mikä sana sopii molempiin?",
-      "da": "Find det ord, der passer begge steder."
+      "da": "Find det ord, der passer begge steder.",
+      "it": "Che cosa vuol dire qui la parola?"
     },
     "3": {
       "en": "Read the sentence and tick the picture that fits. Last, choose a word and write two sentences where it means two different things.",
@@ -19230,7 +19277,8 @@
       "fr": "Trouve le mot qui va dans les deux phrases.",
       "no": "Skriv to setninger til hvert ord, og lag en vits.",
       "fi": "Kuusta vai kuutta? Tutki sanoja.",
-      "da": "Brug det samme ord på to måder."
+      "da": "Brug det samme ord på to måder.",
+      "it": "Scrivi la frase con l’altro significato."
     }
   },
   "G3-737": {
@@ -19378,7 +19426,8 @@
       "fr": "Cherche les noms, les déterminants et les verbes.",
       "no": "Er ordet substantiv, verb eller adjektiv?",
       "fi": "Lajittele sanat viiteen sanaluokkaan.",
-      "da": "Læs teksten, og find ud af, hvad ordene er for nogle."
+      "da": "Læs teksten, og find ud af, hvad ordene er for nogle.",
+      "it": "Nomi blu e verbi rossi."
     },
     "2": {
       "en": "Read the text. Colour nouns blue, verbs red, adjectives green and pronouns yellow. Write three words of each kind in the table.",
@@ -19386,7 +19435,8 @@
       "fr": "Cherche cinq classes de mots dans le texte.",
       "no": "Finn tre ord av hver ordklasse i teksten.",
       "fi": "Alleviivaa sanaluokat tekstistä viidellä värillä.",
-      "da": "Streg ordene i tre farver, og sortér dem."
+      "da": "Streg ordene i tre farver, og sortér dem.",
+      "it": "Anche aggettivi verdi e articoli gialli."
     },
     "3": {
       "en": "Colour all four word classes and fill in the table. Last, swap three adjectives for words that say more.",
@@ -19394,7 +19444,8 @@
       "fr": "Cherche les sept classes de mots dans le texte.",
       "no": "Finn fire ordklasser, og bytt ut adjektiv.",
       "fi": "Alleviivaa sanaluokat. Mikä sana kuuluu kahteen luokkaan?",
-      "da": "Find alle ord i to ordklasser, og skift nogle ud."
+      "da": "Find alle ord i to ordklasser, og skift nogle ud.",
+      "it": "Cinque colori e una parola con due mestieri."
     }
   },
   "G3-744": {
@@ -19475,21 +19526,24 @@
       "sv": "Läs serien. Skriv pratbubblorna i bild 1 och 2 som repliker efter pratminuset. Välj ett ord ur rutan, till exempel ropade eller viskade.",
       "no": "Skriv to replikker med anførselstegn.",
       "fi": "Muuta puhekuplat vuorosanoiksi.",
-      "da": "Find den sætning, hvor anførselstegnene står rigtigt."
+      "da": "Find den sætning, hvor anførselstegnene står rigtigt.",
+      "it": "Collega i due modi di dire la stessa cosa."
     },
     "2": {
       "en": "Read the comic. Write all four speech bubbles as lines of dialogue. Begin each line on a new row with a dash.",
       "sv": "Läs serien. Skriv alla fyra pratbubblorna som repliker. Börja varje replik på en ny rad med ett pratminus.",
       "no": "Skriv hele samtalen som replikker.",
       "fi": "Merkitse vuorosanat ja vaihda riviä, kun puhuja vaihtuu.",
-      "da": "Skriv det, personen siger, som en replik."
+      "da": "Skriv det, personen siger, som en replik.",
+      "it": "Trasforma con dice che."
     },
     "3": {
       "en": "Write a dialogue of your own between two people. Begin each line on a new row with a dash and use the words in the box.",
       "sv": "Skriv en egen dialog mellan två personer. Börja varje replik på en ny rad med ett pratminus och använd orden i rutan.",
       "no": "Skriv en egen samtale med minst fire replikker.",
       "fi": "Kirjoita keskustelu, jossa on ainakin kaksi puhujaa.",
-      "da": "Skriv en scene med tre replikker."
+      "da": "Skriv en scene med tre replikker.",
+      "it": "Trasforma domande e ordini."
     }
   },
   "G3-748": {
@@ -19944,21 +19998,24 @@
       "sv": "Ringa in bokstaven som ska bli stor. Skriv punkt, frågetecken eller utropstecken i rutan. Skriv tre egna meningar.",
       "no": "Finn tegnet som mangler til slutt.",
       "fi": "Lue virkkeet ja valitse jokaisen loppuun merkki.",
-      "da": "Vælg det tegn, der mangler i sætningen."
+      "da": "Vælg det tegn, der mangler i sætningen.",
+      "it": "Metti sette segni nel racconto."
     },
     "2": {
       "en": "Mark capitals and the right marks in the text in colour. Write three sentences of your own.",
       "sv": "Sätt ut stor bokstav och rätt tecken i texten med färg. Skriv tre egna meningar.",
       "no": "Sett inn stor bokstav og tegn i teksten.",
       "fi": "Etsi virkkeiden rajat ja kirjoita teksti oikein.",
-      "da": "Sæt de seks tegn, der mangler i teksten."
+      "da": "Sæt de seks tegn, der mangler i teksten.",
+      "it": "Metti i segni e correggi le maiuscole."
     },
     "3": {
       "en": "Mark capitals, the end marks and commas in the text in colour. Write three sentences of your own.",
       "sv": "Sätt ut stor bokstav, tecknen och kommatecken i texten med färg. Skriv tre egna meningar.",
       "no": "Del teksten i setninger, og skriv en egen.",
       "fi": "Korjaa teksti ja kirjoita oma, jossa on kolme merkkiä.",
-      "da": "Sæt både tegn og store bogstaver i teksten."
+      "da": "Sæt både tegn og store bogstaver i teksten.",
+      "it": "Dividi una frase troppo lunga."
     }
   },
   "G3-768": {
@@ -19967,21 +20024,24 @@
       "sv": "Skriv kommatecken mellan sakerna. Före och står inget kommatecken. Packa ryggsäcken i en mening.",
       "no": "Sett inn komma, og tell hvor mange det ble.",
       "fi": "Lue virkkeet ja lisää luetteloihin pilkut.",
-      "da": "Find ud af, hvor der mangler komma."
+      "da": "Find ud af, hvor der mangler komma.",
+      "it": "Metti le virgole negli elenchi."
     },
     "2": {
       "en": "Write commas in the long lists. Pack the backpack in a sentence with four things.",
       "sv": "Skriv kommatecken i de långa uppräkningarna. Packa ryggsäcken i en mening med fyra saker.",
       "no": "Skriv setningene med komma på riktig plass.",
       "fi": "Kirjoita virkkeet uudelleen ja lisää pilkut.",
-      "da": "Skriv en sætning, hvor du remser op."
+      "da": "Skriv en sætning, hvor du remser op.",
+      "it": "Metti la virgola quando chiami qualcuno."
     },
     "3": {
       "en": "Correct the text: two commas are missing and one is wrong. Pack the backpack in a sentence.",
       "sv": "Rätta texten: två kommatecken fattas och ett står fel. Packa ryggsäcken i en mening.",
       "no": "Rett komma som mangler eller står feil.",
       "fi": "Etsi pilkkuvirheet ja kirjoita omia luetteloita.",
-      "da": "Ret kommaerne, og skriv selv en lang remse."
+      "da": "Ret kommaerne, og skriv selv en lang remse.",
+      "it": "Metti cinque virgole nel testo."
     }
   },
   "G3-769": {
@@ -20013,21 +20073,24 @@
       "sv": "Titta, säg, täck över, skriv och kontrollera tio ord. Vänd på första sidan och skriv ordet som fattas i meningarna som läraren läser.",
       "no": "Se på ordet, dekk det til, skriv det og sjekk.",
       "fi": "Valitse oikein kirjoitettu sana.",
-      "da": "Læs, dæk til, skriv, og tjek."
+      "da": "Læs, dæk til, skriv, og tjek.",
+      "it": "Quale parola è scritta bene? Cerchia."
     },
     "2": {
       "en": "Look, say, cover, write and check twenty words. Write the missing word in the sentences.",
       "sv": "Titta, säg, täck över, skriv och kontrollera tjugo ord. Skriv ordet som fattas i meningarna.",
       "no": "Finn riktig skrivemåte, og skriv ord i setninger.",
       "fi": "Etsi tekstistä kuusi väärin kirjoitettua sanaa.",
-      "da": "Skriv det ord, der mangler i sætningen."
+      "da": "Skriv det ord, der mangler i sætningen.",
+      "it": "Scegli la parola e completa la frase."
     },
     "3": {
       "en": "Practise ten words. Write the missing word in the sentences. Find and correct six misspelled words in the text.",
       "sv": "Öva tio ord. Skriv ordet som fattas i meningarna. Hitta och rätta sex felstavade ord i texten.",
       "no": "Rett en feil på hver linje, og skriv det læreren leser.",
       "fi": "Kirjoita sanat sanelusta ja käytä niitä viestissä.",
-      "da": "Find det ord, der er forkert, og lav din egen liste."
+      "da": "Find det ord, der er forkert, og lav din egen liste.",
+      "it": "Trova sei errori in un messaggio."
     }
   },
   "G3-771": {
@@ -20036,21 +20099,24 @@
       "sv": "Ringa in ordet som passar bilden. Ringa in rätt ord i meningarna. Skriv en egen mening.",
       "fr": "Lis la phrase et choisis le bon mot.",
       "no": "Les forklaringene, og finn ordet som passer.",
-      "da": "Find ud af, hvilket ord der passer i sætningen."
+      "da": "Find ud af, hvilket ord der passer i sætningen.",
+      "it": "Guarda la figura e scegli la scrittura."
     },
     "2": {
       "en": "Ring the right word in the ten sentences. Write a sentence of your own.",
       "sv": "Ringa in rätt ord i de tio meningarna. Skriv en egen mening.",
       "fr": "Écris le mot qui convient.",
       "no": "Skriv riktig ord, og finn ord i samme familie.",
-      "da": "Skriv det rigtige af to ord, der lyder ens."
+      "da": "Skriv det rigtige af to ord, der lyder ens.",
+      "it": "Quale scrittura va bene nella frase?"
     },
     "3": {
       "en": "One word in each sentence is wrong. Cross it out and write the right word. Write a sentence of your own.",
       "sv": "Ett ord i varje mening är fel. Stryk över det och skriv rätt ord. Skriv en egen mening.",
       "fr": "Corrige les phrases et invente une devinette.",
       "no": "Finn ordet som er feil, og rett det.",
-      "da": "Find de ord, der lyder rigtigt, men er stavet forkert."
+      "da": "Find de ord, der lyder rigtigt, men er stavet forkert.",
+      "it": "Una frase con tutte e due le parole."
     }
   },
   "G3-772": {
@@ -20060,7 +20126,8 @@
       "fr": "Range les mots dans l’ordre alphabétique.",
       "no": "Sett ordene i alfabetisk rekkefølge, og slå opp.",
       "fi": "Tutki sanakirjan sivua ja etsi vastaukset.",
-      "da": "Sæt ordene i alfabetisk orden, og slå ét af dem op."
+      "da": "Sæt ordene i alfabetisk orden, og slå ét af dem op.",
+      "it": "Quale numero va con la frase?"
     },
     "2": {
       "en": "Number the words in alphabetical order, also by the third letter. Would the word be on the page? Look up the spelling.",
@@ -20068,7 +20135,8 @@
       "fr": "Regarde la deuxième lettre et les mots repères.",
       "no": "Se på andre bokstav, og les om et ord i ordboka.",
       "fi": "Tutki, mitä sanakirja kertoo, ja etsi hakusana.",
-      "da": "Læs opslaget, og find svarene i det."
+      "da": "Læs opslaget, og find svarene i det.",
+      "it": "Sotto quale parola cerco?"
     },
     "3": {
       "en": "Number the words by the third letter. Look up the spelling. Correct five misspelled words in the text.",
@@ -20076,7 +20144,8 @@
       "fr": "Lis un article et trouve le bon sens.",
       "no": "Se på tredje bokstav, og forklar ord fra ordboka.",
       "fi": "Kirjoita sanoille selitykset sanakirjan tapaan.",
-      "da": "Lav dit eget opslag, og find et nyt ord."
+      "da": "Lav dit eget opslag, og find et nyt ord.",
+      "it": "Scrivi una voce di dizionario."
     }
   },
   "G3-773": {
@@ -21975,13 +22044,16 @@
   },
   "G1-783": {
     "1": {
-      "en": "Check the date or list with the commas in the right places."
+      "en": "Check the date or list with the commas in the right places.",
+      "it": "Metti la virgola tra le parole."
     },
     "2": {
-      "en": "Write a comma in each box that needs one. Leave the other boxes empty."
+      "en": "Write a comma in each box that needs one. Leave the other boxes empty.",
+      "it": "Conta le cose di ogni elenco."
     },
     "3": {
-      "en": "Write the commas. Then write the date and a list of your own."
+      "en": "Write the commas. Then write the date and a list of your own.",
+      "it": "Scrivi un elenco e una data."
     }
   },
   "G1-784": {
@@ -22232,13 +22304,16 @@
   },
   "G2-760": {
     "1": {
-      "en": "Look at each picture. Circle the group word that fits the sentence."
+      "en": "Look at each picture. Circle the group word that fits the sentence.",
+      "it": "Collega il gruppo al suo nome."
     },
     "2": {
-      "en": "Read each sentence. Circle the group word that fits. Then write your own sentence with a group word."
+      "en": "Read each sentence. Circle the group word that fits. Then write your own sentence with a group word.",
+      "it": "Completa la frase con il nome collettivo."
     },
     "3": {
-      "en": "Write the group word from the box that fits each sentence. One word is not used. Then write a sentence with a new group word."
+      "en": "Write the group word from the box that fits each sentence. One word is not used. Then write a sentence with a new group word.",
+      "it": "Il gruppo è uno: scegli il verbo."
     }
   },
   "G2-761": {
@@ -30998,7 +31073,8 @@
       "fr": "Trouve la question à laquelle le groupe répond.",
       "no": "Se hvordan setningen vokser. Skriv en lengre selv.",
       "fi": "Lue kortit ja kirjoita pitkä virke.",
-      "da": "Se, hvordan sætningen vokser, og byg selv videre."
+      "da": "Se, hvordan sætningen vokser, og byg selv videre.",
+      "it": "Aggiungi un pezzo e scegli la domanda."
     },
     "2": {
       "en": "Tick: does the word group answer where, when or how? Make the sentence more exact.",
@@ -31007,7 +31083,8 @@
       "fr": "Enrichis les phrases avec des compléments.",
       "no": "Svar på spørsmålene, og gjør setningen lengre.",
       "fi": "Tee virkkeestä tarkempi. Aloita ajalla.",
-      "da": "Gør sætningen længere, og byt om på ordene."
+      "da": "Gør sætningen længere, og byt om på ordene.",
+      "it": "Aggiungi due pezzi alla frase piccola."
     },
     "3": {
       "en": "Find your own word groups. In the long sentence circle what answers where, when, how.",
@@ -31016,7 +31093,8 @@
       "fr": "Retrouve tous les compléments de la phrase.",
       "no": "Flytt på ordene, og bygg egne setninger.",
       "fi": "Kirjoita sama virke kahdella tavalla.",
-      "da": "Flyt ordene, og byg din egen sætning."
+      "da": "Flyt ordene, og byg din egen sætning.",
+      "it": "Togli i pezzi fino alla frase minima."
     }
   },
   "G3-970": {
@@ -31028,7 +31106,8 @@
       "nl": "Wat betekent de uitdrukking echt? Kies en teken.",
       "no": "Hva betyr uttrykket? Sett ring.",
       "fi": "Lue sanonnat ja päättele, mitä ne tarkoittavat.",
-      "da": "Læs sætningen, og find ud af, hvad talemåden betyder."
+      "da": "Læs sætningen, og find ud af, hvad talemåden betyder.",
+      "it": "Che cosa vuol dire davvero?"
     },
     "2": {
       "en": "Read closely. Tick from three answers what the saying means.",
@@ -31038,7 +31117,8 @@
       "nl": "Welke uitdrukking past bij wat er gebeurt?",
       "no": "Finn betydningen, og velg uttrykket som passer.",
       "fi": "Yhdistä sananlasku tilanteeseen, johon se sopii.",
-      "da": "Vælg betydningen, og brug en talemåde i en historie."
+      "da": "Vælg betydningen, og brug en talemåde i en historie.",
+      "it": "Quale modo di dire va con la scena?"
     },
     "3": {
       "en": "Tick what it means. Draw one saying word for word. Write your own sentence.",
@@ -31048,7 +31128,8 @@
       "nl": "Leg uitdrukkingen uit en gebruik er een in een verhaaltje.",
       "no": "Finn uttrykket, og forklar det for andre.",
       "fi": "Selitä sananlasku ja kerro tarina, johon se sopii.",
-      "da": "Forklar talemåden for en, der er ved at lære dansk."
+      "da": "Forklar talemåden for en, der er ved at lære dansk.",
+      "it": "Usa due modi di dire in un dialogo."
     }
   },
   "G3-971": {
@@ -31059,7 +31140,8 @@
       "nl": "Welk woord verbindt de zinnen? Kies en maak daarna een zin af.",
       "no": "Finn ordet som binder, og sett komma foran men.",
       "fi": "Lue lauseet ja valitse niiden väliin sopiva sana.",
-      "da": "Vælg det bindeord, der passer til meningen."
+      "da": "Vælg det bindeord, der passer til meningen.",
+      "it": "Scegli tra due parole che uniscono."
     },
     "2": {
       "en": "Tick the joining word that fits from three. Watch the verb.",
@@ -31068,7 +31150,8 @@
       "nl": "Kies het woord dat past en maak van twee zinnen één zin.",
       "no": "Skriv bindeordet, og bind sammen setninger.",
       "fi": "Yhdistä kaksi virkettä yhdeksi sopivalla sanalla.",
-      "da": "Skriv sætningerne sammen, og flyt om på ordene."
+      "da": "Skriv sætningerne sammen, og flyt om på ordene.",
+      "it": "Scegli tra quattro parole."
     },
     "3": {
       "en": "Tick the joining word that fits. Join two sentences with weil.",
@@ -31077,7 +31160,8 @@
       "nl": "Kies zelf omdat, als, maar, toen of terwijl en maak er één zin van.",
       "no": "Bind setninger sammen på to måter.",
       "fi": "Yhdistä virkkeitä ja selitä, mitä yhdistävä sana kertoo.",
-      "da": "Sig det samme på to måder, og ret rækkefølgen."
+      "da": "Sig det samme på to måder, og ret rækkefølgen.",
+      "it": "Unisci con perché e poi con quindi."
     }
   },
   "G3-972": {
@@ -34250,19 +34334,22 @@
       "en": "Read three riddles carefully. Tick the matching shape.",
       "de": "Lies drei Rätsel genau. Kreuze die passende Form an.",
       "fr": "Entoure les adjectifs et choisis le bon accord.",
-      "fi": "Lue kuvaus. Mikä se on?"
+      "fi": "Lue kuvaus. Mikä se on?",
+      "it": "Leggi gli aggettivi e trova il gatto."
     },
     "2": {
       "en": "Read two riddles. Tick the shape. Circle the adjective with the right ending.",
       "de": "Lies zwei Rätsel. Kreuze die Form an. Kreise das Adjektiv mit der richtigen Endung ein.",
       "fr": "Remets les mots dans l’ordre, puis accorde.",
-      "fi": "Valitse oikea pääte. Tee arvoitus."
+      "fi": "Valitse oikea pääte. Tee arvoitus.",
+      "it": "Completa con l’aggettivo che vedi."
     },
     "3": {
       "en": "Read the riddles. Tick which sentence is more precise. Write your own riddle.",
       "de": "Lies die Rätsel. Kreuze an, welcher Satz genauer beschreibt. Schreib ein eigenes Rätsel.",
       "fr": "Rends la phrase plus précise.",
-      "fi": "Taivuta sana ja kuvaile esine."
+      "fi": "Taivuta sana ja kuvaile esine.",
+      "it": "Al posto di bello e brutto."
     }
   },
   "G2-984": {
@@ -34588,21 +34675,24 @@
       "de": "Schreib die Verbendung. Kreise das passende Artikelwort ein.",
       "fr": "Écris les marques du pluriel.",
       "no": "Finn den formen av adjektivet som passer.",
-      "da": "Vælg den form af tillægsordet, der passer."
+      "da": "Vælg den form af tillægsordet, der passer.",
+      "it": "Va tutto d’accordo? Sì o no."
     },
     "2": {
       "en": "Write six verb endings. Circle four article words.",
       "de": "Schreib sechs Verbendungen. Kreise vier Artikelwörter ein.",
       "fr": "Écris le groupe au pluriel, puis au singulier.",
       "no": "Skriv adjektivet i riktig form.",
-      "da": "Skriv tillægsordet, så det passer til navneordet."
+      "da": "Skriv tillægsordet, så det passer til navneordet.",
+      "it": "Porta al plurale tutto il gruppo."
     },
     "3": {
       "en": "Write all endings of a verb. Circle the article words. Correct a sentence.",
       "de": "Schreib alle Endungen eines Verbs. Kreise die Artikelwörter ein. Verbessere einen Satz.",
       "fr": "Accorde le groupe au féminin et au pluriel.",
       "no": "Rett feilene, og bøy de litt vanskelige ordene.",
-      "da": "Skriv sætningerne, så der er flere."
+      "da": "Skriv sætningerne, så der er flere.",
+      "it": "Due nomi, un aggettivo: scegli la forma."
     }
   },
   "G3-451": {
@@ -34628,21 +34718,24 @@
       "de": "Schreib den Wortstamm. Kreise das Wort ein, das es wirklich gibt.",
       "fr": "Trouve le radical de chaque mot.",
       "nl": "Zoek de stam van het woord en zet er on voor.",
-      "fi": "Lisää sanaan johdin ja selitä uusi sana."
+      "fi": "Lisää sanaan johdin ja selitä uusi sana.",
+      "it": "Colora la radice in ogni parola."
     },
     "2": {
       "en": "Find the stem in the whole word. Circle the real word.",
       "de": "Finde den Wortstamm im ganzen Wort. Kreise das echte Wort ein.",
       "fr": "Démonte les mots en trois morceaux.",
       "nl": "Haal het woord uit elkaar en maak er een nieuw woord mee.",
-      "fi": "Jaa sana vartaloon, johtimeen ja päätteeseen."
+      "fi": "Jaa sana vartaloon, johtimeen ja päätteeseen.",
+      "it": "Smonta la parola in due parti."
     },
     "3": {
       "en": "Build words from parts and think of capital letters.",
       "de": "Bilde Wörter aus Bausteinen und denk an die Großschreibung.",
       "fr": "Construis des mots avec des préfixes et des suffixes.",
       "nl": "Bouw zelf woorden uit losse stukken en leg ze uit.",
-      "fi": "Jaa pitkät sanat osiin ja keksi uusi sana."
+      "fi": "Jaa pitkät sanat osiin ja keksi uusi sana.",
+      "it": "Costruisci parole e trova l’intruso."
     }
   },
   "G3-449": {
@@ -34717,17 +34810,20 @@
     "1": {
       "en": "Clap the syllables and write the word split. Circle the right split.",
       "de": "Schwing die Silben und schreib das Wort getrennt. Kreise die richtige Trennung ein.",
-      "fi": "Mikä sana on jaettu oikein? Ympyröi se."
+      "fi": "Mikä sana on jaettu oikein? Ympyröi se.",
+      "it": "La parola è divisa bene? Rispondi sì o no."
     },
     "2": {
       "en": "Split words with ck and st. Circle the right split.",
       "de": "Trenne Wörter mit ck und st. Kreise die richtige Trennung ein.",
-      "fi": "Kirjoita sanan alku ja tavuviiva ruutuihin."
+      "fi": "Kirjoita sanan alku ja tavuviiva ruutuihin.",
+      "it": "Trova tutti i punti in cui puoi andare a capo."
     },
     "3": {
       "en": "Split long words. Circle the right split.",
       "de": "Trenne lange Wörter. Kreise die richtige Trennung ein.",
-      "fi": "Etsi väärin jaetut sanat ja jaa ne oikein."
+      "fi": "Etsi väärin jaetut sanat ja jaa ne oikein.",
+      "it": "Copia nei quadretti e vai a capo da te."
     }
   },
   "G3-444": {
@@ -34735,19 +34831,22 @@
       "en": "Order the steps of copying. Find the mistake in the copy.",
       "de": "Ordne die Schritte des Abschreibens. Finde den Fehler in der Abschrift.",
       "fr": "Lis une fiche et reconnais ses parties.",
-      "nl": "Zoek uit wat voor woord het is en hoe de kaartenbak werkt."
+      "nl": "Zoek uit wat voor woord het is en hoe de kaartenbak werkt.",
+      "it": "Leggi una scheda e prepara la tua."
     },
     "2": {
       "en": "Circle where the card goes. Tick the strategy.",
       "de": "Kreise ein, wohin die Karte kommt. Kreuze die Strategie an.",
       "fr": "Complète les fiches du carnet.",
-      "nl": "Maak vier woordkaarten met de moeilijke plek en een eigen zin."
+      "nl": "Maak vier woordkaarten met de moeilijke plek en een eigen zin.",
+      "it": "Prepara la scheda di due parole."
     },
     "3": {
       "en": "Find the mistake. Tick the strategy. Circle the box.",
       "de": "Finde den Fehler. Kreuze die Strategie an. Kreise das Fach ein.",
       "fr": "Fais ta fiche, puis emploie tes mots.",
-      "nl": "Maak je eigen kaarten en oefen er een week mee."
+      "nl": "Maak je eigen kaarten en oefen er een week mee.",
+      "it": "Conta: qual è la trappola più frequente?"
     }
   },
   "K-789": {
@@ -35097,21 +35196,24 @@
       "de": "Kreuze an, wie der verbesserte Satz sauber aussieht. Schreib einen Satz ab.",
       "fr": "Trouve la page bien présentée, puis recopie trois phrases.",
       "fi": "Mikä sivu on siisti? Kirjoita puhtaaksi.",
-      "da": "Læs den rettede kladde, og skriv den pænt."
+      "da": "Læs den rettede kladde, og skriv den pænt.",
+      "it": "Sei regole per un foglio ordinato."
     },
     "2": {
       "en": "Tick the right fair copy and copy two corrected sentences neatly.",
       "de": "Kreuze die richtige Reinschrift an und schreib zwei verbesserte Sätze sauber ab.",
       "fr": "Recopie cinq phrases avec la date et le titre.",
       "fi": "Kirjoita korjattu teksti puhtaaksi.",
-      "da": "Ret to ord, og skriv teksten pænt."
+      "da": "Ret to ord, og skriv teksten pænt.",
+      "it": "Trova quattro difetti nel foglio."
     },
     "3": {
       "en": "Tick and write the three corrected sentences as a fair copy with a heading and a picture.",
       "de": "Kreuze an und schreib die drei verbesserten Sätze als Reinschrift mit Überschrift und Bild.",
       "fr": "Recopie tout le texte, puis relis.",
       "fi": "Korjaa neljä sanaa ja kirjoita puhtaaksi.",
-      "da": "Find fire fejl, og skriv teksten pænt."
+      "da": "Find fire fejl, og skriv teksten pænt.",
+      "it": "Correggi e ricopia in bella copia."
     }
   },
   "G2-920": {
@@ -35121,7 +35223,8 @@
       "fr": "Cherche le piège de chaque mot et range les mots.",
       "nl": "Zet de stappen op volgorde. Welk woord is goed geschreven? Omcirkel het.",
       "fi": "Mikä sana on oikein? Kirjoita sanat.",
-      "da": "Se på ordet, dæk det til, og skriv det."
+      "da": "Se på ordet, dæk det til, og skriv det.",
+      "it": "Leggi, copri, scrivi quattro parole."
     },
     "2": {
       "en": "Sort learning words by strategy and tick how partner dictation works.",
@@ -35129,7 +35232,8 @@
       "fr": "Copie, cache, écris et vérifie.",
       "nl": "Zet elk woord in het goede vak. Doe daarna het maatjesdictee.",
       "fi": "Mikä sanassa on vaikeaa? Lajittele.",
-      "da": "Sortér ordene, og lav makkerdiktat."
+      "da": "Sortér ordene, og lav makkerdiktat.",
+      "it": "Allena otto parole in cinque modi."
     },
     "3": {
       "en": "Circle the right spelling of your mistake words, sort by strategy and write a word card.",
@@ -35137,7 +35241,8 @@
       "fr": "Écris les mots et la phrase sous la dictée.",
       "nl": "Welk woord is goed geschreven? Sorteer de woorden en maak een woordkaart.",
       "fi": "Valitse kahdeksan omaa harjoitussanaa.",
-      "da": "Skriv dine egne øveord, og øv med en makker."
+      "da": "Skriv dine egne øveord, og øv med en makker.",
+      "it": "Scegli le tue parole e inventa un trucco."
     }
   },
   "G2-921": {
@@ -35219,19 +35324,22 @@
       "en": "Circle where you find the answer to each question.",
       "de": "Kreise ein, wo du die Antwort auf jede Frage findest.",
       "nl": "Lees de vraag. Waar vind je het antwoord? Schrijf het cijfer op.",
-      "fi": "Tietokirja, tietosivu, juliste vai asiantuntija?"
+      "fi": "Tietokirja, tietosivu, juliste vai asiantuntija?",
+      "it": "Collega la domanda alla fonte."
     },
     "2": {
       "en": "Circle where you look and find the answer in the source.",
       "de": "Kreise ein, wo du nachschaust, und finde die Antwort in der Quelle.",
       "nl": "Kies waar je gaat zoeken. Zoek daarna het antwoord in de tekst.",
-      "fi": "Etsi vastaus oikeasta lähteestä."
+      "fi": "Etsi vastaus oikeasta lähteestä.",
+      "it": "Leggi, rispondi e segna la fonte."
     },
     "3": {
       "en": "Circle, find the answer in the source and write a question of your own with its source.",
       "de": "Kreise ein, finde die Antwort in der Quelle und schreib eine eigene Frage mit ihrer Quelle auf.",
       "nl": "Kies de goede plek om te zoeken, vind het antwoord en bedenk zelf een vraag.",
-      "fi": "Mihin lähteeseen luotat? Merkitse lähde."
+      "fi": "Mihin lähteeseen luotat? Merkitse lähde.",
+      "it": "Due fonti diverse: che cosa fai?"
     }
   },
   "G2-926": {
@@ -35493,7 +35601,8 @@
       "fr": "Trouve l’intrus et le mot général.",
       "nl": "Zoek het woord dat er niet bij hoort en kies het verzamelwoord.",
       "fi": "Etsi joukkoon kuulumaton sana ja ryhmän yläkäsite.",
-      "da": "Find det ord, der ikke hører til, og giv gruppen et navn."
+      "da": "Find det ord, der ikke hører til, og giv gruppen et navn.",
+      "it": "Trova la parola ombrello."
     },
     "2": {
       "en": "Circle the umbrella term and the word that does not belong.",
@@ -35501,7 +35610,8 @@
       "fr": "Range les mots du général au précis.",
       "nl": "Schrijf het verzamelwoord en ga van ruim naar precies.",
       "fi": "Järjestä sanat laajasta tarkkaan ja nimeä ryhmät.",
-      "da": "Sæt ordene fra det store til det lille."
+      "da": "Sæt ordene fra det store til det lille.",
+      "it": "Tre gradini: animale, uccello, merlo."
     },
     "3": {
       "en": "Circle and write four members for an umbrella term.",
@@ -35509,24 +35619,28 @@
       "fr": "Remplace un mot général par un mot précis.",
       "nl": "Kies preciezere woorden en vul de woordtrap.",
       "fi": "Kulje laajasta sanasta tarkkaan ja selitä sanoja.",
-      "da": "Forklar et ord ved at sige, hvilken gruppe det hører til."
+      "da": "Forklar et ord ved at sige, hvilken gruppe det hører til.",
+      "it": "Cambia la parola che si ripete."
     }
   },
   "G3-443": {
     "1": {
       "en": "Tick: statement, question, exclamation or command?",
       "de": "Kreuze an: Aussage, Frage, Ausruf oder Aufforderung?",
-      "nl": "Lees de zin hardop. Is het een mededeling, vraag, bevel of uitroep?"
+      "nl": "Lees de zin hardop. Is het een mededeling, vraag, bevel of uitroep?",
+      "it": "Che tipo di frase è? Cerchia."
     },
     "2": {
       "en": "Circle the missing punctuation mark and name the sentence type.",
       "de": "Kreise das fehlende Satzzeichen ein und bestimme die Satzart.",
-      "nl": "Zet het goede leesteken en maak van een zin een vraag."
+      "nl": "Zet het goede leesteken en maak van een zin een vraag.",
+      "it": "Trasforma la frase in un altro tipo."
     },
     "3": {
       "en": "Name the sentence type, tick its effect and write a command.",
       "de": "Bestimme die Satzart, kreuze an, wie der Satz wirkt, und schreib eine Aufforderung.",
-      "nl": "Verander de soort zin en luister hoe je stem verandert."
+      "nl": "Verander de soort zin en luister hoe je stem verandert.",
+      "it": "Che cosa vuole chi parla?"
     }
   },
   "G3-260": {
@@ -35547,17 +35661,20 @@
     "1": {
       "en": "Circle the verb form that fits the time word.",
       "de": "Kreise die Verbform ein, die zur Zeitangabe passt.",
-      "fr": "Cherche le mot du temps et entoure."
+      "fr": "Cherche le mot du temps et entoure.",
+      "it": "Le parole del tempo aiutano: cerchia."
     },
     "2": {
       "en": "Circle verb forms, tick the time words and sort them by time level.",
       "de": "Kreise Verbformen ein, kreuze die Zeitangaben an und ordne sie den Zeitstufen zu.",
-      "fr": "Regarde le verbe et entoure."
+      "fr": "Regarde le verbe et entoure.",
+      "it": "Guarda solo il verbo: quando succede?"
     },
     "3": {
       "en": "Circle verb forms, sort time words and write one sentence about yesterday and one about now.",
       "de": "Kreise Verbformen ein, ordne Zeitangaben zu und schreib einen Satz über gestern und einen über jetzt.",
-      "fr": "Numérote les phrases, puis écris trois moments."
+      "fr": "Numérote les phrases, puis écris trois moments.",
+      "it": "La parola del tempo è sbagliata: correggi."
     }
   },
   "G3-262": {
@@ -36415,17 +36532,20 @@
     "1": {
       "en": "Read the story. Tick: looks or trait?",
       "de": "Lies die Geschichte. Kreuze an: Aussehen oder Eigenschaft?",
-      "nl": "Lees het verhaal. Kies bij elke zin: uiterlijk of karakter."
+      "nl": "Lees het verhaal. Kies bij elke zin: uiterlijk of karakter.",
+      "it": "Collega ogni parola al suo senso."
     },
     "2": {
       "en": "Read the story. Tick looks or trait and the sentence that shows it.",
       "de": "Lies die Geschichte. Kreuze Aussehen oder Eigenschaft an und den Satz, der es zeigt.",
-      "nl": "Kies uiterlijk of karakter. In welke zin van het verhaal lees je dat?"
+      "nl": "Kies uiterlijk of karakter. In welke zin van het verhaal lees je dat?",
+      "it": "Descrivi: una frase per ogni senso."
     },
     "3": {
       "en": "Read, tick and write a profile of a character from your book or children’s series.",
       "de": "Lies, kreuze an und schreibe einen Steckbrief zu einer Figur aus deinem Buch oder deiner Kinderserie.",
-      "nl": "Kies, zoek het bewijs en beschrijf daarna iemand uit jouw eigen boek."
+      "nl": "Kies, zoek het bewijs en beschrijf daarna iemand uit jouw eigen boek.",
+      "it": "Inventa un indovinello."
     }
   },
   "G2-413": {
@@ -38079,46 +38199,55 @@
   "G1-061": {
     "1": {
       "en": "Read the sentence and circle the right answer.",
-      "fr": "Lis la phrase et entoure la bonne réponse."
+      "fr": "Lis la phrase et entoure la bonne réponse.",
+      "it": "Collega la persona al verbo."
     },
     "2": {
       "en": "Read and compare the sentences, then copy.",
-      "fr": "Lis et compare les phrases, puis copie."
+      "fr": "Lis et compare les phrases, puis copie.",
+      "it": "Scrivi la fine del verbo: -o, -i, -a, -iamo, -ano."
     },
     "3": {
       "en": "Look at the verb, then write.",
-      "fr": "Observe le verbe, puis écris."
+      "fr": "Observe le verbe, puis écris.",
+      "it": "Chi lo fa? Cerchia io, tu o noi."
     }
   },
   "G1-062": {
     "1": {
       "en": "With je, tu, il and elle: write the verb.",
-      "fr": "Avec je, tu, il et elle : écris le verbe."
+      "fr": "Avec je, tu, il et elle : écris le verbe.",
+      "it": "Collega la persona alla forma di avere."
     },
     "2": {
       "en": "With every person: write the verb.",
-      "fr": "Avec toutes les personnes : écris le verbe."
+      "fr": "Avec toutes les personnes : écris le verbe.",
+      "it": "Scrivi ho, hai, ha, abbiamo, avete, hanno."
     },
     "3": {
       "en": "Être or avoir? Choose, then write.",
-      "fr": "Être ou avoir ? Choisis, puis écris."
+      "fr": "Être ou avoir ? Choisis, puis écris.",
+      "it": "Cambia la persona e riscrivi la frase."
     }
   },
   "G1-063": {
     "1": {
       "en": "Read and circle the true sentence.",
       "fr": "Lis et entoure la phrase vraie.",
-      "fi": "Valitse kieltosana ja yhdistä lauseet."
+      "fi": "Valitse kieltosana ja yhdistä lauseet.",
+      "it": "Guarda la figura: con NON o senza?"
     },
     "2": {
       "en": "Put ne and pas around the verb.",
       "fr": "Encadre le verbe avec « ne » et « pas ».",
-      "fi": "Muuta lause kielteiseksi tai myönteiseksi."
+      "fi": "Muuta lause kielteiseksi tai myönteiseksi.",
+      "it": "Trasforma le frasi con NON."
     },
     "3": {
       "en": "Choose ne or n’, then exclaim.",
       "fr": "Choisis « ne » ou « n’ », puis exclame-toi.",
-      "fi": "Muuta lauseet ja tarkista myös tekemisen kohde."
+      "fi": "Muuta lauseet ja tarkista myös tekemisen kohde.",
+      "it": "Usa niente, nessuno e mai."
     }
   },
   "G1-064": {
@@ -39655,17 +39784,20 @@
     "1": {
       "en": "Sort the words, then choose the right spelling.",
       "fr": "Range les mots, puis choisis la bonne écriture.",
-      "da": "Vælg den rigtige stavemåde."
+      "da": "Vælg den rigtige stavemåde.",
+      "it": "Quante Z, quante G? Cerchia."
     },
     "2": {
       "en": "Write the missing letters, then choose the right spelling.",
       "fr": "Écris les lettres qui manquent, puis choisis la bonne écriture.",
-      "da": "Skriv den vokal, der mangler."
+      "da": "Skriv den vokal, der mangler.",
+      "it": "Ce o cie? Completa le parole."
     },
     "3": {
       "en": "Complete the text and explain your choice.",
       "fr": "Complète le texte et explique ton choix.",
-      "da": "Skriv ordene, og ret dem, der er forkerte."
+      "da": "Skriv ordene, og ret dem, der er forkerte.",
+      "it": "Dal verbo al nome in -zione, poi un dettato."
     }
   },
   "G2-052": {
@@ -39685,15 +39817,18 @@
   "G2-053": {
     "1": {
       "en": "Listen and complete, then check your work.",
-      "fr": "Écoute et complète, puis relis-toi."
+      "fr": "Écoute et complète, puis relis-toi.",
+      "it": "Studia quattro frasi brevi, poi scrivi."
     },
     "2": {
       "en": "Listen, write the words and the sentence, then check.",
-      "fr": "Écoute, écris les mots et la phrase, puis relis-toi."
+      "fr": "Écoute, écris les mots et la phrase, puis relis-toi.",
+      "it": "Studia il testo per tre giorni, poi scrivi."
     },
     "3": {
       "en": "Listen, write the three sentences, then check.",
-      "fr": "Écoute, écris les trois phrases, puis relis-toi."
+      "fr": "Écoute, écris les trois phrases, puis relis-toi.",
+      "it": "Studia il testo: una frase cambierà."
     }
   },
   "G2-054": {
@@ -39741,15 +39876,18 @@
   "G2-057": {
     "1": {
       "en": "Write the missing endings.",
-      "fr": "Écris les marques qui manquent."
+      "fr": "Écris les marques qui manquent.",
+      "it": "Quale gruppo va d’accordo? Cerchia."
     },
     "2": {
       "en": "Make the whole noun group agree.",
-      "fr": "Accorde tout le groupe nominal."
+      "fr": "Accorde tout le groupe nominal.",
+      "it": "Da uno a tanti: cambia tutto il gruppo."
     },
     "3": {
       "en": "Make the group agree and explain the endings.",
-      "fr": "Accorde le groupe et explique les marques."
+      "fr": "Accorde le groupe et explique les marques.",
+      "it": "Dal maschile al femminile: cambia tutto."
     }
   },
   "G2-058": {
@@ -39769,29 +39907,35 @@
   "G2-059": {
     "1": {
       "en": "Read the model and choose the right form.",
-      "fr": "Lis le modèle et choisis la bonne forme."
+      "fr": "Lis le modèle et choisis la bonne forme.",
+      "it": "Quale forma di avere? Cerchia."
     },
     "2": {
       "en": "Conjugate two verbs, then complete the sentences.",
-      "fr": "Conjugue deux verbes, puis complète les phrases."
+      "fr": "Conjugue deux verbes, puis complète les phrases.",
+      "it": "È andato, è andata: scrivi l’ultima lettera."
     },
     "3": {
       "en": "Conjugate without the model, then find the odd one out.",
-      "fr": "Conjugue sans modèle, puis trouve l’intrus."
+      "fr": "Conjugue sans modèle, puis trouve l’intrus.",
+      "it": "Essere o avere? Scegli e racconta ieri."
     }
   },
   "G2-060": {
     "1": {
       "en": "Choose the verb that fits the time word.",
-      "fr": "Choisis le verbe qui va avec le mot du temps."
+      "fr": "Choisis le verbe qui va avec le mot du temps.",
+      "it": "Prima, adesso o dopo? Guarda il verbo."
     },
     "2": {
       "en": "Rewrite each sentence with a new time word.",
-      "fr": "Réécris chaque phrase avec un nouveau mot du temps."
+      "fr": "Réécris chaque phrase avec un nouveau mot du temps.",
+      "it": "Scegli il verbo che va con il tempo."
     },
     "3": {
       "en": "Rewrite the whole text in another tense.",
-      "fr": "Réécris tout le texte à un autre temps."
+      "fr": "Réécris tout le texte à un autre temps.",
+      "it": "Riscrivi il racconto: è successo ieri."
     }
   },
   "G2-061": {
@@ -40134,29 +40278,35 @@
   "G3-054": {
     "1": {
       "en": "Match pronoun and verb, then choose the right form.",
-      "fr": "Relie le pronom et le verbe, puis choisis la bonne forme."
+      "fr": "Relie le pronom et le verbe, puis choisis la bonne forme.",
+      "it": "Quale forma va bene? Cerchia."
     },
     "2": {
       "en": "Complete the table, then write the verbs.",
-      "fr": "Complète le tableau, puis écris les verbes."
+      "fr": "Complète le tableau, puis écris les verbes.",
+      "it": "Completa la tabella e le frasi."
     },
     "3": {
       "en": "Write the mixed verbs and find the infinitive.",
-      "fr": "Écris les verbes mélangés et retrouve l’infinitif."
+      "fr": "Écris les verbes mélangés et retrouve l’infinitif.",
+      "it": "Trova l’infinito di dieci forme."
     }
   },
   "G3-055": {
     "1": {
       "en": "Prepare the words, then complete the dictation.",
-      "fr": "Prépare les mots, puis complète la dictée."
+      "fr": "Prépare les mots, puis complète la dictée.",
+      "it": "Studia due frasi, poi scrivi."
     },
     "2": {
       "en": "Prepare the words, then write four sentences.",
-      "fr": "Prépare les mots, puis écris quatre phrases."
+      "fr": "Prépare les mots, puis écris quatre phrases.",
+      "it": "Studia il testo intero, poi scrivi."
     },
     "3": {
       "en": "Prepare the words, then write the whole text.",
-      "fr": "Prépare les mots, puis écris tout le texte."
+      "fr": "Prépare les mots, puis écris tout le texte.",
+      "it": "Riscrivi il testo: adesso racconti tu."
     }
   },
   "G3-056": {
@@ -40176,15 +40326,18 @@
   "G3-057": {
     "1": {
       "en": "Read the rule and write the right ending.",
-      "fr": "Lis la règle et écris la bonne marque."
+      "fr": "Lis la règle et écris la bonne marque.",
+      "it": "Vocale o consonante? Cerchia."
     },
     "2": {
       "en": "Sort the words by their ending.",
-      "fr": "Range les mots selon leur marque."
+      "fr": "Range les mots selon leur marque.",
+      "it": "Scrivi il plurale di otto parole."
     },
     "3": {
       "en": "Change the whole word group.",
-      "fr": "Transforme tout le groupe de mots."
+      "fr": "Transforme tout le groupe de mots.",
+      "it": "Metti i plurali in tre colonne."
     }
   },
   "G3-058": {
@@ -40220,47 +40373,56 @@
       "en": "Rewrite each sentence in the imperfect.",
       "fr": "Récris chaque phrase à l’imparfait.",
       "fi": "Vaihda verbit imperfektiin.",
-      "da": "Find ordene i datid, og flyt to sætninger."
+      "da": "Find ordene i datid, og flyt to sætninger.",
+      "it": "Trova gli otto verbi del racconto."
     },
     "2": {
       "en": "Rewrite the text with « nous ».",
       "fr": "Récris le texte avec « nous ».",
       "fi": "Kirjoita koko tarina uudelleen imperfektissä.",
-      "da": "Skriv hele historien, som om den skete i går."
+      "da": "Skriv hele historien, som om den skete i går.",
+      "it": "Riscrivi i verbi all’imperfetto."
     },
     "3": {
       "en": "Rewrite the text in the future or the imperfect.",
       "fr": "Récris le texte au futur ou à l’imparfait.",
       "fi": "Siirrä tarina eiliseen ja vaihda samalla kertoja.",
-      "da": "Skriv historien om, så det er en anden, den handler om."
+      "da": "Skriv historien om, så det er en anden, den handler om.",
+      "it": "Da io a noi, dal presente al futuro."
     }
   },
   "G3-061": {
     "1": {
       "en": "Underline the subject, then choose the right verb.",
-      "fr": "Souligne le sujet, puis choisis le bon verbe."
+      "fr": "Souligne le sujet, puis choisis le bon verbe.",
+      "it": "Quale verbo va bene? Cerchia."
     },
     "2": {
       "en": "Find the subject, then write the verb.",
-      "fr": "Trouve le sujet, puis écris le verbe."
+      "fr": "Trouve le sujet, puis écris le verbe.",
+      "it": "Il soggetto è lontano dal verbo."
     },
     "3": {
       "en": "Check the agreement and correct the verb.",
-      "fr": "Accorde chaque verbe avec son sujet, puis vérifie."
+      "fr": "Accorde chaque verbe avec son sujet, puis vérifie.",
+      "it": "Il soggetto viene dopo il verbo."
     }
   },
   "G3-062": {
     "1": {
       "en": "Try the test word and choose.",
-      "fr": "Essaie le mot témoin et choisis."
+      "fr": "Essaie le mot témoin et choisis.",
+      "it": "Hai o ai? Cerchia, poi scrivi una domanda."
     },
     "2": {
       "en": "Find the test word and write the right word.",
-      "fr": "Trouve le mot témoin et écris le bon mot."
+      "fr": "Trouve le mot témoin et écris le bon mot.",
+      "it": "Hanno o anno? Scrivi e trova la frase giusta."
     },
     "3": {
       "en": "Complete the text with the right little words.",
-      "fr": "Complète le texte avec les bons petits mots."
+      "fr": "Complète le texte avec les bons petits mots.",
+      "it": "Completa il messaggio: con l’H o senza?"
     }
   },
   "G3-063": {
@@ -42174,19 +42336,22 @@
       "en": "Listen to the sentence, say it again and write the two words.",
       "nl": "Luister naar de zin, zeg hem na en schrijf de twee woorden op.",
       "fi": "Kuuntele ja kirjoita puuttuva sana.",
-      "da": "Lyt til fire sætninger, og skriv dem."
+      "da": "Lyt til fire sætninger, og skriv dem.",
+      "it": "Tre frasi brevi e quattro controlli."
     },
     "2": {
       "en": "Listen, say the whole sentence and write it. Then check it.",
       "nl": "Luister, zeg de hele zin na en schrijf hem op. Kijk hem daarna na.",
       "fi": "Kuuntele ja kirjoita kuusi virkettä.",
-      "da": "Lyt efter bogstaver, man ikke hører, og skriv."
+      "da": "Lyt efter bogstaver, man ikke hører, og skriv.",
+      "it": "Tre frasi con più trappole."
     },
     "3": {
       "en": "Choose a goal, write the sentences and make your own dictation.",
       "nl": "Kies een doel, schrijf de zinnen en maak zelf een dictee.",
       "fi": "Kuuntele, kirjoita ja tarkista pitkät virkkeet.",
-      "da": "Lyt, skriv, og lav en diktat til en makker."
+      "da": "Lyt, skriv, og lav en diktat til en makker.",
+      "it": "Tre frasi con il discorso diretto."
     }
   },
   "G3-104": {
@@ -42464,19 +42629,22 @@
       "en": "Listen to the sentence and write the missing word.",
       "no": "Hør på setningen, og skriv ordet som mangler.",
       "fi": "Kuuntele ja kirjoita puuttuva sana.",
-      "da": "Hør sætningen, og skriv det ord, der mangler."
+      "da": "Hør sætningen, og skriv det ord, der mangler.",
+      "it": "Ascolta e scrivi tre frasi brevi."
     },
     "2": {
       "en": "Listen and write the whole sentence.",
       "no": "Hør, og skriv hele setningen.",
       "fi": "Kuuntele ja kirjoita neljä virkettä.",
-      "da": "Hør, og skriv hele sætningen. Ret bagefter."
+      "da": "Hør, og skriv hele sætningen. Ret bagefter.",
+      "it": "Ascolta e scrivi tre frasi più lunghe."
     },
     "3": {
       "en": "Listen, write the sentences and correct them.",
       "no": "Hør, skriv setningene, og rett dem selv.",
       "fi": "Kirjoita virkkeet. Mikä virhe tuli?",
-      "da": "Hør, skriv, og find ud af, hvad du skal øve."
+      "da": "Hør, skriv, og find ud af, hvad du skal øve.",
+      "it": "Tre frasi con gn, gli, sc e suoni duri."
     }
   },
   "G2-181": {
@@ -47834,29 +48002,35 @@
   "G2-003": {
     "1": {
       "en": "Read the rule. Draw a line at every syllable border.",
-      "fi": "Lue sääntö ja piirrä viivat tavurajoihin."
+      "fi": "Lue sääntö ja piirrä viivat tavurajoihin.",
+      "it": "Dividi le parole semplici e quelle con le doppie."
     },
     "2": {
       "en": "Read the rule. Draw a line at every syllable border.",
-      "fi": "Käytä kahta sääntöä ja laske tavut."
+      "fi": "Käytä kahta sääntöä ja laske tavut.",
+      "it": "Dividi le parole con L, M, N, R e con GN, GLI, SC."
     },
     "3": {
       "en": "Read the rule. Draw a line at every syllable border.",
-      "fi": "Käytä kolmea sääntöä ja korjaa virheet."
+      "fi": "Käytä kolmea sääntöä ja korjaa virheet.",
+      "it": "Dividi le parole lunghe: quale regola serve?"
     }
   },
   "G2-004": {
     "1": {
       "en": "Find the parts of the long word and read it.",
-      "fi": "Etsi sanan kaksi osaa ja lue sana."
+      "fi": "Etsi sanan kaksi osaa ja lue sana.",
+      "it": "Leggi i pezzi e conta le sillabe."
     },
     "2": {
       "en": "Find the parts of the long word and read it.",
-      "fi": "Etsi pitkän sanan kolme osaa."
+      "fi": "Etsi pitkän sanan kolme osaa.",
+      "it": "Disegna gli archi, conta e completa."
     },
     "3": {
       "en": "Find the parts of the long word and read it.",
-      "fi": "Pura hirviösana ja rakenna oma."
+      "fi": "Pura hirviösana ja rakenna oma.",
+      "it": "Leggi la parola lunghissima e inventane una."
     }
   },
   "G2-005": {
@@ -47931,17 +48105,20 @@
     "1": {
       "en": "Find the keys and type the lines.",
       "fi": "Väritä näppäimet ja naputa rivit.",
-      "da": "Find bogstaverne på tastaturet."
+      "da": "Find bogstaverne på tastaturet.",
+      "it": "Colora i tasti di una parola."
     },
     "2": {
       "en": "Find the keys and type the lines.",
       "fi": "Mistä löydät merkit? Kirjoita viesti.",
-      "da": "Brug begge hænder på tastaturet."
+      "da": "Brug begge hænder på tastaturet.",
+      "it": "Maiuscole, accenti e segni: quale tasto?"
     },
     "3": {
       "en": "Find the keys and type the lines.",
       "fi": "Mitä kirjoittaja unohti painaa?",
-      "da": "Løs koden, og skriv sætninger på computer."
+      "da": "Løs koden, og skriv sætninger på computer.",
+      "it": "Quale tasto corregge lo sbaglio?"
     }
   },
   "G2-009": {
@@ -49708,6 +49885,48 @@
       "da": "Tegn et symbol for hvert bogstav. Skriv en besked, og skriv den så igen med din kode til en ven.",
       "no": "Tegn et symbol for hver bokstav. Skriv en beskjed, og skriv den så på nytt med koden din til en venn.",
       "fi": "Piirrä merkki jokaiselle kirjaimelle. Kirjoita viesti ja kirjoita se sitten uudelleen omalla salakielelläsi kaverille."
+    }
+  },
+  "G2-204": {
+    "1": {
+      "en": "Write l’, lo or la in front of the word.",
+      "it": "Scrivi l’, lo oppure la."
+    },
+    "2": {
+      "en": "Write un or un’ in front of the word.",
+      "it": "Scrivi un oppure un’."
+    },
+    "3": {
+      "en": "Join the two words and correct the apostrophes.",
+      "it": "Unisci le parole e correggi gli apostrofi."
+    }
+  },
+  "G3-250": {
+    "1": {
+      "en": "Join: di + il, a + lo, in + la.",
+      "it": "Unisci: di + il, a + lo, in + la."
+    },
+    "2": {
+      "en": "Choose the form that fits the noun.",
+      "it": "Quale parola va bene? Cerchia."
+    },
+    "3": {
+      "en": "Complete the text with eight forms.",
+      "it": "Completa il testo con otto preposizioni."
+    }
+  },
+  "G3-251": {
+    "1": {
+      "en": "What do the two dots announce?",
+      "it": "Che cosa annunciano i due punti?"
+    },
+    "2": {
+      "en": "Put the colon in its place.",
+      "it": "Metti i due punti al posto giusto."
+    },
+    "3": {
+      "en": "Comma, semicolon or colon?",
+      "it": "Virgola, punto e virgola o due punti?"
     }
   }
 }

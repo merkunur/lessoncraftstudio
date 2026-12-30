@@ -6114,5 +6114,314 @@
     "title": "Il festone di carnevale: che colore viene adesso?",
     "instruction": "Di’ i colori. Che colore viene adesso? Cerchia la lanterna.",
     "printTitle": "Il festone di carnevale: che colore viene adesso?"
+  },
+  "G1-061": {
+    "title": "I verbi al presente in classe prima: io, tu, noi",
+    "instruction": "Collega la persona al verbo.",
+    "printTitle": "I verbi al presente in classe prima: io, tu, noi"
+  },
+  "G1-062": {
+    "title": "Il verbo avere: schede per la classe prima",
+    "instruction": "Collega la persona alla forma di avere.",
+    "printTitle": "Il verbo avere: schede per la classe prima"
+  },
+  "G1-063": {
+    "title": "La frase negativa: usare NON, niente, nessuno",
+    "instruction": "Guarda la figura: con NON o senza?",
+    "printTitle": "La frase negativa: usare NON, niente, nessuno"
+  },
+  "G1-783": {
+    "title": "La virgola negli elenchi: classe seconda",
+    "instruction": "Metti la virgola tra le parole.",
+    "printTitle": "La virgola negli elenchi: classe seconda"
+  },
+  "G2-003": {
+    "title": "Divisione in sillabe: le regole, classe seconda",
+    "instruction": "Dividi le parole semplici e quelle con le doppie.",
+    "printTitle": "Divisione in sillabe: le regole, classe seconda"
+  },
+  "G2-004": {
+    "title": "Parole mostro: leggo le parole lunghe a pezzi",
+    "instruction": "Leggi i pezzi e conta le sillabe.",
+    "printTitle": "Parole mostro: leggo le parole lunghe a pezzi"
+  },
+  "G2-010": {
+    "title": "Scrivere al computer: la tastiera italiana",
+    "instruction": "Colora i tasti di una parola.",
+    "printTitle": "Scrivere al computer: la tastiera italiana"
+  },
+  "G2-051": {
+    "title": "Zione, gione, cie: ortografia in classe terza",
+    "instruction": "Quante Z, quante G? Cerchia.",
+    "printTitle": "Zione, gione, cie: ortografia in classe terza"
+  },
+  "G2-053": {
+    "title": "Dettato preparato: doppie, MP, MB, CQU",
+    "instruction": "Studia quattro frasi brevi, poi scrivi.",
+    "printTitle": "Dettato preparato: doppie, MP, MB, CQU"
+  },
+  "G2-057": {
+    "title": "Concordanza: articolo, nome e aggettivo",
+    "instruction": "Quale gruppo va d’accordo? Cerchia.",
+    "printTitle": "Concordanza: articolo, nome e aggettivo"
+  },
+  "G2-059": {
+    "title": "Il passato prossimo in classe seconda: schede",
+    "instruction": "Quale forma di avere? Cerchia.",
+    "printTitle": "Il passato prossimo in classe seconda: schede"
+  },
+  "G2-060": {
+    "title": "Ieri, oggi, domani: i verbi in classe seconda",
+    "instruction": "Prima, adesso o dopo? Guarda il verbo.",
+    "printTitle": "Ieri, oggi, domani: i verbi in classe seconda"
+  },
+  "G2-180": {
+    "title": "Dettato di frasi in classe seconda",
+    "instruction": "Ascolta e scrivi tre frasi brevi."
+  },
+  "G2-204": {
+    "title": "Un amico, un’amica: l’elisione, classe seconda",
+    "instruction": "Scrivi l’, lo oppure la.",
+    "printTitle": "Un amico, un’amica: l’elisione, classe seconda"
+  },
+  "G2-412": {
+    "title": "Testo descrittivo di un oggetto: classe seconda",
+    "instruction": "Collega ogni parola al suo senso.",
+    "printTitle": "Testo descrittivo di un oggetto: classe seconda"
+  },
+  "G2-639": {
+    "title": "Articoli determinativi e indeterminativi: schede",
+    "instruction": "Il, lo, la o l’? Cerchia l’articolo.",
+    "printTitle": "Articoli determinativi e indeterminativi: schede"
+  },
+  "G2-642": {
+    "title": "Copiare un testo: leggo, copro, scrivo",
+    "instruction": "Trova la copia esatta, poi copia.",
+    "printTitle": "Copiare un testo: leggo, copro, scrivo"
+  },
+  "G2-718": {
+    "title": "Più, meno, come: confronti in classe seconda",
+    "instruction": "Guarda le altezze: più o meno?",
+    "printTitle": "Più, meno, come: confronti in classe seconda"
+  },
+  "G2-724": {
+    "title": "Parole con due significati: schede classe seconda",
+    "instruction": "Quale figura va con la frase?",
+    "printTitle": "Parole con due significati: schede classe seconda"
+  },
+  "G2-725": {
+    "title": "Punto, punto interrogativo, punto esclamativo",
+    "instruction": "Scegli il segno alla fine della frase.",
+    "printTitle": "Punto, punto interrogativo, punto esclamativo"
+  },
+  "G2-726": {
+    "title": "Nomi comuni e nomi propri: classe seconda",
+    "instruction": "Collega il nome comune al nome proprio.",
+    "printTitle": "Nomi comuni e nomi propri: classe seconda"
+  },
+  "G2-728": {
+    "title": "Racconto un fatto: chi, dove, quando, come",
+    "instruction": "Ascolta il racconto e rispondi.",
+    "printTitle": "Racconto un fatto: chi, dove, quando, come"
+  },
+  "G2-734": {
+    "title": "Descrivere una persona: aspetto e carattere",
+    "instruction": "Aspetto o carattere? Cerchia.",
+    "printTitle": "Descrivere una persona: aspetto e carattere"
+  },
+  "G2-760": {
+    "title": "I nomi collettivi: schede classe seconda",
+    "instruction": "Collega il gruppo al suo nome.",
+    "printTitle": "I nomi collettivi: schede classe seconda"
+  },
+  "G2-892": {
+    "title": "Arricchire la frase: dove, quando, come",
+    "instruction": "Aggiungi un pezzo e scegli la domanda.",
+    "printTitle": "Arricchire la frase: dove, quando, come"
+  },
+  "G2-919": {
+    "title": "In bella copia: un foglio ordinato, classe seconda",
+    "instruction": "Sei regole per un foglio ordinato.",
+    "printTitle": "In bella copia: un foglio ordinato, classe seconda"
+  },
+  "G2-920": {
+    "title": "Parole della settimana: ortografia, classe seconda",
+    "instruction": "Leggi, copri, scrivi quattro parole.",
+    "printTitle": "Parole della settimana: ortografia, classe seconda"
+  },
+  "G2-925": {
+    "title": "Dove trovo le informazioni? Libri, siti, persone",
+    "instruction": "Collega la domanda alla fonte.",
+    "printTitle": "Dove trovo le informazioni? Libri, siti, persone"
+  },
+  "G2-983": {
+    "title": "Aggettivi qualificativi: com’è? Classe seconda",
+    "instruction": "Leggi gli aggettivi e trova il gatto.",
+    "printTitle": "Aggettivi qualificativi: com’è? Classe seconda"
+  },
+  "G3-054": {
+    "title": "Verbi irregolari al presente: classe terza",
+    "instruction": "Quale forma va bene? Cerchia.",
+    "printTitle": "Verbi irregolari al presente: classe terza"
+  },
+  "G3-055": {
+    "title": "Dettato ortografico preparato: classe terza",
+    "instruction": "Studia due frasi, poi scrivi.",
+    "printTitle": "Dettato ortografico preparato: classe terza"
+  },
+  "G3-057": {
+    "title": "Plurale dei nomi in CIA e GIA: schede",
+    "instruction": "Vocale o consonante? Cerchia.",
+    "printTitle": "Plurale dei nomi in CIA e GIA: schede"
+  },
+  "G3-060": {
+    "title": "Trasformare un testo: dal presente al passato",
+    "instruction": "Trova gli otto verbi del racconto.",
+    "printTitle": "Trasformare un testo: dal presente al passato"
+  },
+  "G3-061": {
+    "title": "Accordo tra soggetto e verbo: classe terza",
+    "instruction": "Quale verbo va bene? Cerchia.",
+    "printTitle": "Accordo tra soggetto e verbo: classe terza"
+  },
+  "G3-062": {
+    "title": "Hai o ai, hanno o anno: schede classe seconda",
+    "instruction": "Hai o ai? Cerchia, poi scrivi una domanda.",
+    "printTitle": "Hai o ai, hanno o anno: schede classe seconda"
+  },
+  "G3-103": {
+    "title": "Dettato di frasi in classe terza: mi controllo",
+    "instruction": "Tre frasi brevi e quattro controlli.",
+    "printTitle": "Dettato di frasi in classe terza: mi controllo"
+  },
+  "G3-250": {
+    "title": "Preposizioni articolate: schede classe terza",
+    "instruction": "Unisci: di + il, a + lo, in + la.",
+    "printTitle": "Preposizioni articolate: schede classe terza"
+  },
+  "G3-251": {
+    "title": "Due punti e punto e virgola: classe terza",
+    "instruction": "Che cosa annunciano i due punti?",
+    "printTitle": "Due punti e punto e virgola: classe terza"
+  },
+  "G3-261": {
+    "title": "Passato, presente, futuro: schede classe terza",
+    "instruction": "Le parole del tempo aiutano: cerchia.",
+    "printTitle": "Passato, presente, futuro: schede classe terza"
+  },
+  "G3-442": {
+    "title": "Iperonimi e iponimi: dal generale al particolare",
+    "instruction": "Trova la parola ombrello.",
+    "printTitle": "Iperonimi e iponimi: dal generale al particolare"
+  },
+  "G3-443": {
+    "title": "Tipi di frase: affermativa, imperativa…",
+    "instruction": "Che tipo di frase è? Cerchia.",
+    "printTitle": "Tipi di frase: affermativa, imperativa…"
+  },
+  "G3-444": {
+    "title": "Il quaderno delle parole difficili: classe terza",
+    "instruction": "Leggi una scheda e prepara la tua.",
+    "printTitle": "Il quaderno delle parole difficili: classe terza"
+  },
+  "G3-445": {
+    "title": "Andare a capo: dividere la parola a fine riga",
+    "instruction": "La parola è divisa bene? Rispondi sì o no.",
+    "printTitle": "Andare a capo: dividere la parola a fine riga"
+  },
+  "G3-450": {
+    "title": "Prefisso, radice e suffisso: classe terza",
+    "instruction": "Colora la radice in ogni parola.",
+    "printTitle": "Prefisso, radice e suffisso: classe terza"
+  },
+  "G3-452": {
+    "title": "La concordanza: articolo, nome e due aggettivi",
+    "instruction": "Va tutto d’accordo? Sì o no.",
+    "printTitle": "La concordanza: articolo, nome e due aggettivi"
+  },
+  "G3-656": {
+    "title": "Passato prossimo: essere o avere? Classe terza",
+    "instruction": "Scegli l’aiutante e l’ultima lettera.",
+    "printTitle": "Passato prossimo: essere o avere? Classe terza"
+  },
+  "G3-657": {
+    "title": "I gradi dell’aggettivo qualificativo: classe terza",
+    "instruction": "Tre montagne a confronto: scegli la parola.",
+    "printTitle": "I gradi dell’aggettivo qualificativo: classe terza"
+  },
+  "G3-658": {
+    "title": "Nomi concreti e astratti: schede classe terza",
+    "instruction": "Concreto o astratto? Cerchia.",
+    "printTitle": "Nomi concreti e astratti: schede classe terza"
+  },
+  "G3-659": {
+    "title": "Dividere la frase in sintagmi: classe terza",
+    "instruction": "Ritaglia i pezzi e spostali.",
+    "printTitle": "Dividere la frase in sintagmi: classe terza"
+  },
+  "G3-660": {
+    "title": "Il predicato: che cosa si dice del soggetto?",
+    "instruction": "Sottolinea il verbo.",
+    "printTitle": "Il predicato: che cosa si dice del soggetto?"
+  },
+  "G3-661": {
+    "title": "Il soggetto della frase: chi? che cosa?",
+    "instruction": "Rispondi alla domanda: chi? che cosa?",
+    "printTitle": "Il soggetto della frase: chi? che cosa?"
+  },
+  "G3-663": {
+    "title": "Il discorso diretto: due punti e virgolette",
+    "instruction": "Colora solo le parole dette.",
+    "printTitle": "Il discorso diretto: due punti e virgolette"
+  },
+  "G3-665": {
+    "title": "Usare il dizionario: parole guida, classe seconda",
+    "instruction": "La parola sta in questa pagina?",
+    "printTitle": "Usare il dizionario: parole guida, classe seconda"
+  },
+  "G3-743": {
+    "title": "Analisi grammaticale in classe terza: i 5 colori",
+    "instruction": "Nomi blu e verbi rossi.",
+    "printTitle": "Analisi grammaticale in classe terza: i 5 colori"
+  },
+  "G3-747": {
+    "title": "Dal discorso diretto al discorso indiretto",
+    "instruction": "Collega i due modi di dire la stessa cosa.",
+    "printTitle": "Dal discorso diretto al discorso indiretto"
+  },
+  "G3-767": {
+    "title": "La punteggiatura: segni di fine frase nel testo",
+    "instruction": "Metti sette segni nel racconto.",
+    "printTitle": "La punteggiatura: segni di fine frase nel testo"
+  },
+  "G3-768": {
+    "title": "La virgola: quando si usa, classe terza",
+    "instruction": "Metti le virgole negli elenchi.",
+    "printTitle": "La virgola: quando si usa, classe terza"
+  },
+  "G3-770": {
+    "title": "Parole che ingannano: ortografia, classe terza",
+    "instruction": "Quale parola è scritta bene? Cerchia.",
+    "printTitle": "Parole che ingannano: ortografia, classe terza"
+  },
+  "G3-771": {
+    "title": "Parole omofone con l’apostrofo: classe terza",
+    "instruction": "Guarda la figura e scegli la scrittura.",
+    "printTitle": "Parole omofone con l’apostrofo: classe terza"
+  },
+  "G3-772": {
+    "title": "Il dizionario: quale significato? Classe terza",
+    "instruction": "Quale numero va con la frase?",
+    "printTitle": "Il dizionario: quale significato? Classe terza"
+  },
+  "G3-970": {
+    "title": "Modi di dire italiani: schede classe terza",
+    "instruction": "Che cosa vuol dire davvero?",
+    "printTitle": "Modi di dire italiani: schede classe terza"
+  },
+  "G3-971": {
+    "title": "I connettivi: perché, quindi, ma, quando, se",
+    "instruction": "Scegli tra due parole che uniscono.",
+    "printTitle": "I connettivi: perché, quindi, ma, quando, se"
   }
 }

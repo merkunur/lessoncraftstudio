@@ -13507,6 +13507,13 @@
    "strand": "Social Studies",
    "code": "READINESS:constitution-1849",
    "skill": "Tell what changed with the constitution of 1849 and who could vote then and now"
+  },
+  {
+   "tp": "1:there-is-there-are",
+   "grade": "1",
+   "strand": "Language",
+   "code": "L.1.1.c (there is, there are)",
+   "skill": "Say and write what is in a room: there is for one thing, there are for more than one, and correct sentences that get it wrong"
   }
  ]
 }

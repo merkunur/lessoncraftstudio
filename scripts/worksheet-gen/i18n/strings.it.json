@@ -5069,5 +5069,205 @@
     "title": "La bilancia: più pesante, più leggero, uguale",
     "instruction": "Guarda i piatti della bilancia e completa le frasi.",
     "printTitle": "La bilancia: più pesante, più leggero, uguale"
+  },
+  "G1-002": {
+    "title": "Facciamo la conta: rime per giocare",
+    "instruction": "Ascolta la conta, ripetila e trova la rima.",
+    "printTitle": "Facciamo la conta: rime per giocare"
+  },
+  "G1-003": {
+    "title": "Indovina indovinello: indovinelli con figure",
+    "instruction": "Ascolta e cerchia la figura giusta.",
+    "printTitle": "Indovina indovinello: indovinelli con figure"
+  },
+  "G1-005": {
+    "title": "Pala o palla? Parole con e senza doppia",
+    "instruction": "Leggi e ascolta: quale parola è?",
+    "printTitle": "Pala o palla? Parole con e senza doppia"
+  },
+  "G1-051": {
+    "title": "Sillabe inverse e chiuse: al, on, or, vol",
+    "instruction": "Quale lettera chiude la sillaba? Ascolta, leggi e scrivi.",
+    "printTitle": "Sillabe inverse e chiuse: al, on, or, vol"
+  },
+  "G1-052": {
+    "title": "Leggere con GN, GLI e SC: brevi storie",
+    "instruction": "Leggi le parole e due frasi, poi rispondi.",
+    "printTitle": "Leggere con GN, GLI e SC: brevi storie"
+  },
+  "G1-053": {
+    "title": "Dettato di parole con C e G: suono duro e dolce",
+    "instruction": "Suono duro o dolce? Ascolta, scrivi e controlla.",
+    "printTitle": "Dettato di parole con C e G: suono duro e dolce"
+  },
+  "G1-054": {
+    "title": "Copiare in corsivo: brevi frasi senza errori",
+    "instruction": "Trova la copia senza errori, poi scrivi in corsivo.",
+    "printTitle": "Copiare in corsivo: brevi frasi senza errori"
+  },
+  "G1-056": {
+    "title": "Suoni duri e dolci: C e G con le vocali",
+    "instruction": "Trova la parola con lo stesso suono.",
+    "printTitle": "Suoni duri e dolci: C e G con le vocali"
+  },
+  "G1-057": {
+    "title": "Singolare e plurale: articolo, nome e qualità",
+    "instruction": "Scegli le tre parole giuste per la figura.",
+    "printTitle": "Singolare e plurale: articolo, nome e qualità"
+  },
+  "G1-059": {
+    "title": "E o è? Quando serve l’accento",
+    "instruction": "Leggi e scegli: unisce o dice com’è?"
+  },
+  "G1-163": {
+    "title": "Dettato di sillabe e prime parole, classe prima",
+    "instruction": "Ascolta e scrivi le sillabe nei quadretti."
+  },
+  "G1-186": {
+    "title": "C’è o ci sono? Guardo la stanza",
+    "instruction": "Guarda la cucina e scegli: c’è o ci sono."
+  },
+  "G1-582": {
+    "title": "Le emozioni: parole per dire come sto",
+    "instruction": "Come sta? Com’è? Scegli la parola giusta.",
+    "printTitle": "Le emozioni: parole per dire come sto"
+  },
+  "G1-679": {
+    "title": "Le regole per parlare e ascoltare in classe",
+    "instruction": "Ascolta le regole e colora quando ci riesci."
+  },
+  "G1-683": {
+    "title": "Dai suoni alla sillaba: MA, LA, SA, NA",
+    "instruction": "Unisci M e L con le vocali e leggi.",
+    "printTitle": "Dai suoni alla sillaba: MA, LA, SA, NA"
+  },
+  "G1-699": {
+    "title": "Suoni simili: V o F, P o B, T o D, M o N",
+    "instruction": "Quale figura comincia con questo suono?",
+    "printTitle": "Suoni simili: V o F, P o B, T o D, M o N"
+  },
+  "G1-708": {
+    "title": "Scrivo una frase per la figura",
+    "instruction": "Metti in ordine i cartellini e scrivi la frase."
+  },
+  "G1-710": {
+    "title": "Le vocali A, E, O in stampato maiuscolo",
+    "instruction": "Ascolta come comincia la parola, cerca le vocali e scrivile."
+  },
+  "G1-711": {
+    "title": "Le vocali I e U in stampato maiuscolo",
+    "instruction": "Ascolta come comincia la parola, cerca le vocali e scrivile."
+  },
+  "G1-712": {
+    "title": "Parole da riconoscere: È, IL, UN, NON",
+    "instruction": "Leggi le piccole parole e cercale nella riga.",
+    "printTitle": "Parole da riconoscere: È, IL, UN, NON"
+  },
+  "G1-713": {
+    "title": "Leggo le prime parole con le figure",
+    "instruction": "Leggi la parola e cerchia la figura."
+  },
+  "G1-714": {
+    "title": "Lettera M e lettera L: sillabe e prime parole",
+    "instruction": "Ascolta il suono, cerca le lettere e scrivile.",
+    "printTitle": "Lettera M e lettera L: sillabe e prime parole"
+  },
+  "G1-715": {
+    "title": "Gruppi di consonanti: TR, BR, ST, STR",
+    "instruction": "Con quali due consonanti comincia la parola?",
+    "printTitle": "Gruppi di consonanti: TR, BR, ST, STR"
+  },
+  "G1-716": {
+    "title": "Lettera S e lettera N: sillabe e parole",
+    "instruction": "Ascolta il suono, cerca le lettere e scrivile.",
+    "printTitle": "Lettera S e lettera N: sillabe e parole"
+  },
+  "G1-717": {
+    "title": "Parole da riconoscere: IN, SÌ, CON, PAPÀ",
+    "instruction": "Leggi le piccole parole e cercale nella riga.",
+    "printTitle": "Parole da riconoscere: IN, SÌ, CON, PAPÀ"
+  },
+  "G1-718": {
+    "title": "Maiuscola e punto: leggo la frase",
+    "instruction": "Trova la maiuscola e il punto di ogni frase."
+  },
+  "G1-719": {
+    "title": "Lettera R e lettera V: sillabe e parole",
+    "instruction": "Ascolta il suono, cerca le lettere e scrivile.",
+    "printTitle": "Lettera R e lettera V: sillabe e parole"
+  },
+  "G1-720": {
+    "title": "Lettera P e lettera T: sillabe e parole",
+    "instruction": "Ascolta il suono, cerca le lettere e scrivile.",
+    "printTitle": "Lettera P e lettera T: sillabe e parole"
+  },
+  "G1-723": {
+    "title": "Dettato di parole in stampato maiuscolo",
+    "instruction": "Ascolta e scrivi le parole brevi nei quadretti."
+  },
+  "G1-724": {
+    "title": "Lettera F e lettera D: sillabe e parole",
+    "instruction": "Ascolta il suono, cerca le lettere e scrivile.",
+    "printTitle": "Lettera F e lettera D: sillabe e parole"
+  },
+  "G1-725": {
+    "title": "Lettera B e lettera Z: sillabe e parole",
+    "instruction": "Ascolta il suono, cerca le lettere e scrivile.",
+    "printTitle": "Lettera B e lettera Z: sillabe e parole"
+  },
+  "G1-726": {
+    "title": "Lettere b, d, p: non le confondo più",
+    "instruction": "Guarda, trova e scrivi le lettere b, d, p.",
+    "printTitle": "Lettere b, d, p: non le confondo più"
+  },
+  "G1-727": {
+    "title": "Le lettere straniere J, K, W, X, Y",
+    "instruction": "Impara il nome delle lettere, cercale e scrivile."
+  },
+  "G1-730": {
+    "title": "Uno spazio tra le parole: separo le parole",
+    "instruction": "Separa le parole con una linea e contale.",
+    "printTitle": "Uno spazio tra le parole: separo le parole"
+  },
+  "G1-731": {
+    "title": "Scrivere sulla riga: cielo, erba e terra",
+    "instruction": "Dove va la lettera? Scegli e segui la riga.",
+    "printTitle": "Scrivere sulla riga: cielo, erba e terra"
+  },
+  "G1-736": {
+    "title": "Leggo e recito una filastrocca in rima",
+    "instruction": "Ascolta, ripeti e trova le rime."
+  },
+  "G1-806": {
+    "title": "Le doppie: gatto, palla, pizza",
+    "instruction": "Senti la doppia? Ascolta e scegli."
+  },
+  "G1-964": {
+    "title": "Seduti bene, con la matita in mano",
+    "instruction": "Trova la posizione giusta e scalda le dita."
+  },
+  "G1-967": {
+    "title": "Parole lampo: le leggo in un colpo d’occhio",
+    "instruction": "Trova la parola tra le parole simili.",
+    "printTitle": "Parole lampo: le leggo in un colpo d’occhio"
+  },
+  "G2-651": {
+    "title": "Categorie di parole: metto insieme e spiego",
+    "instruction": "Metti ogni figura nel suo gruppo.",
+    "printTitle": "Categorie di parole: metto insieme e spiego"
+  },
+  "K-115": {
+    "title": "Stampato e corsivo: la stessa parola",
+    "instruction": "Stampato maiuscolo e minuscolo: trova la stessa parola.",
+    "printTitle": "Stampato e corsivo: la stessa parola"
+  },
+  "K-116": {
+    "title": "Corsivo: le lettere i, u, t, r, s",
+    "instruction": "Parti dal punto, ripassa le lettere e continua."
+  },
+  "K-117": {
+    "title": "Unire le lettere in corsivo: o, b, v, r",
+    "instruction": "Parti dal punto, ripassa le lettere e continua.",
+    "printTitle": "Unire le lettere in corsivo: o, b, v, r"
   }
 }

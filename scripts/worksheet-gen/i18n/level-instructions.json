@@ -7365,20 +7365,23 @@
       "sv": "Läs berättelsen. Leta upp känsloorden i texten. Ringa in rätt ord.",
       "no": "Les fortellingen. Hvordan har de det?",
       "fi": "Miltä henkilöstä tuntuu? Etsi sopiva sana.",
-      "da": "Læs historien. Hvordan har personen det?"
+      "da": "Læs historien. Hvordan har personen det?",
+      "it": "Come sta? Com’è? Scegli la parola giusta."
     },
     "2": {
       "sv": "Läs berättelsen. Vad känner barnet? Ringa in rätt känsloord och skriv hur du vet det.",
       "no": "Les, og velg ordet for følelsen.",
       "fi": "Lue tarina ja kirjoita, miltä henkilöstä tuntuu.",
-      "da": "Læs, find følelsen, og brug to af ordene."
+      "da": "Læs, find følelsen, og brug to af ordene.",
+      "it": "Leggi il testo e scopri come si sente chi c’è nella storia."
     },
     "3": {
       "en": "Read the story. Underline and write the two feeling words. Answer the questions about sense words. Then tell how a character feels and why.",
       "sv": "Läs berättelsen. Skriv känsloord som passar och hur du vet det.",
       "no": "Hvilket følelsesord passer? Bruk to av dem selv.",
       "fi": "Kirjoita tunnesana ja kerro, mistä sen huomaa.",
-      "da": "Læs ordene, og skriv om dig selv eller en anden."
+      "da": "Læs ordene, og skriv om dig selv eller en anden.",
+      "it": "Dal corpo all’emozione: leggi, scegli e scrivi."
     }
   },
   "G1-583": {
@@ -12535,19 +12538,22 @@
       "en": "Look at the four talk rules. Below, circle every picture where the child on the right keeps a rule.",
       "de": "Schau dir die vier Gesprächsregeln an. Kreise unten jedes Bild ein, auf dem das Kind rechts eine Regel einhält.",
       "fr": "Écoute chaque règle, puis montre que tu l’as comprise.",
-      "nl": "Luister naar de afspraken en kijk goed naar de plaatjes."
+      "nl": "Luister naar de afspraken en kijk goed naar de plaatjes.",
+      "it": "Ascolta le regole e colora quando ci riesci."
     },
     "2": {
       "en": "Trace the word of each rule. After the talking circle, colour the traffic light: how well did you keep the rule? Green: well. Yellow: sometimes. Red: not yet. Below, circle every picture where the child on the right keeps a rule.",
       "de": "Spure bei jeder Regel das Wort nach. Male nach dem Erzählkreis die Ampel an: Wie gut hast du die Regel eingehalten? Grün: gut. Gelb: manchmal. Rot: noch nicht. Kreise unten jedes Bild ein, auf dem das Kind rechts eine Regel einhält.",
       "fr": "Dis si la règle est respectée, puis choisis ce qu’il faut dire.",
-      "nl": "Kijk goed naar het kind rechts en teken jezelf."
+      "nl": "Kijk goed naar het kind rechts en teken jezelf.",
+      "it": "Così si parla bene insieme? Scegli SÌ o NO."
     },
     "3": {
       "en": "Trace the words. After the talking circle, colour the traffic lights: how well did you keep the rule? Green: well. Yellow: sometimes. Red: not yet. Draw a rule of your own in the empty card. Below, circle every picture where the child on the right keeps a rule.",
       "de": "Spure die Wörter nach. Male nach dem Erzählkreis die Ampeln an: Wie gut hast du die Regel eingehalten? Grün: gut. Gelb: manchmal. Rot: noch nicht. Male in die leere Karte eine eigene Regel. Kreise unten jedes Bild ein, auf dem das Kind rechts eine Regel einhält.",
       "fr": "Choisis les bons mots, puis donne ton avis avec une raison.",
-      "nl": "Luister, kies wat beter is en kijk naar jezelf."
+      "nl": "Luister, kies wat beter is en kijk naar jezelf.",
+      "it": "Scegli le parole giuste e scrivi una regola."
     }
   },
   "G1-680": {
@@ -12580,17 +12586,20 @@
     "1": {
       "en": "Cut out the strip. Slide it behind the window next to the M and read: Mmmaaa – Ma. Trace the syllable arc under each syllable.",
       "de": "Schneide den Streifen aus. Schiebe ihn hinter das Fenster neben dem M und lies: Mmmaaa – Ma. Spure unter jeder Silbe den Silbenbogen nach.",
-      "fi": "Sano äänteet yhteen: niistä tulee tavu."
+      "fi": "Sano äänteet yhteen: niistä tulee tavu.",
+      "it": "Unisci M e L con le vocali e leggi."
     },
     "2": {
       "en": "Cut out the strip. Slide it behind the window at the M and at the L. Read each syllable slowly and together. Trace the syllable arcs.",
       "de": "Schneide den Streifen aus. Schiebe ihn hinter das Fenster am M und am L. Lies jede Silbe langsam und zusammen. Spure die Silbenbögen nach.",
-      "fi": "Yhdistä tavut sanaksi ja kuuntele sanan alkua."
+      "fi": "Yhdistä tavut sanaksi ja kuuntele sanan alkua.",
+      "it": "Unisci S e N con le vocali e leggi."
     },
     "3": {
       "en": "Read the syllables and trace the syllable arcs. Read the words and join each to its picture. Read the three names under the syllables too.",
       "de": "Lies die Silben und spure die Silbenbögen nach. Lies die Wörter und verbinde jedes mit seinem Bild. Lies auch die drei Namen unter den Silben.",
-      "fi": "Kirjoita sanoja tavu kerrallaan ja keksi omia sanoja."
+      "fi": "Kirjoita sanoja tavu kerrallaan ja keksi omia sanoja.",
+      "it": "Ascolta e scrivi le sillabe, poi forma le parole."
     }
   },
   "G1-685": {
@@ -12698,17 +12707,20 @@
     "1": {
       "en": "Hold your hand in front of your mouth and say each picture word clearly. If you feel a puff of air, it is p. Circle the first letter: b or p.",
       "de": "Halte die Hand vor den Mund und sprich jedes Bildwort deutlich. Spürst du einen Luftstoß, ist es p. Kreise den ersten Buchstaben ein: b oder p.",
-      "nl": "Zeg het woord. Welke klank hoor je?"
+      "nl": "Zeg het woord. Welke klank hoor je?",
+      "it": "Quale figura comincia con questo suono?"
     },
     "2": {
       "en": "Hold your hand in front of your mouth and say each picture word clearly. With p, t and k you feel a puff of air. Circle the first letter.",
       "de": "Halte die Hand vor den Mund und sprich jedes Bildwort deutlich. Bei p, t und k spürst du einen Luftstoß. Kreise den ersten Buchstaben ein.",
-      "nl": "Luister goed en kies het woord of de klank."
+      "nl": "Luister goed en kies het woord of de klank.",
+      "it": "Quale lettera manca all’inizio della parola?"
     },
     "3": {
       "en": "Say each picture word clearly and circle the first letter. Below, the sound is in the middle: circle the letter and write it in the gap.",
       "de": "Sprich jedes Bildwort deutlich und kreise den ersten Buchstaben ein. Unten steht der Laut in der Mitte: Kreise den Buchstaben ein und schreibe ihn in die Lücke.",
-      "nl": "Luister goed, kies en schrijf het woord."
+      "nl": "Luister goed, kies en schrijf het woord.",
+      "it": "Quale lettera manca in mezzo alla parola?"
     }
   },
   "G1-700": {
@@ -12736,7 +12748,8 @@
       "nl": "Kies de zin die past en schrijf een zin.",
       "no": "Finn setningen som passer til bildet.",
       "fi": "Mikä virke sopii kuvaan? Kirjoita virke loppuun.",
-      "da": "Find den sætning, der passer, og skriv den af."
+      "da": "Find den sætning, der passer, og skriv den af.",
+      "it": "Metti in ordine i cartellini e scrivi la frase."
     },
     "2": {
       "en": "Write a sentence for each picture. The words in the box help you. Begin with a capital and put a full stop.",
@@ -12745,7 +12758,8 @@
       "nl": "Schrijf bij de plaatjes een zin met de woorden.",
       "no": "Skriv en setning til hvert bilde.",
       "fi": "Valitse, mitä eläin tekee ja missä. Kirjoita virke.",
-      "da": "Skriv en sætning til hvert billede."
+      "da": "Skriv en sætning til hvert billede.",
+      "it": "Chi è? Che cosa fa? Scegli e scrivi."
     },
     "3": {
       "en": "Write a sentence for each picture. Then write a second sentence: what happens next? Begin with a capital and put a full stop.",
@@ -12754,7 +12768,8 @@
       "nl": "Schrijf zelf zinnen bij de plaatjes.",
       "no": "Skriv to setninger til hvert bilde.",
       "fi": "Kerro kuvasta tarkasti ja kirjoita myös kysymys.",
-      "da": "Skriv to sætninger til hvert billede."
+      "da": "Skriv to sætninger til hvert billede.",
+      "it": "Guarda la figura e scrivi una frase tua."
     }
   },
   "G1-709": {
@@ -12890,21 +12905,24 @@
       "sv": "Spåra och skriv stora och lilla bokstaven. Ringa in bilderna som börjar på s, l och a, och bilderna där du hör o.",
       "no": "Hør lyden, skriv bokstavene og les ordene.",
       "fi": "Kuuntele äänteitä, etsi kirjaimet A, I, U ja S ja kirjoita ne.",
-      "da": "Hør lyden, skriv bogstaverne, og læs ordene."
+      "da": "Hør lyden, skriv bogstaverne, og læs ordene.",
+      "it": "Ascolta come comincia la parola, cerca le vocali e scrivile."
     },
     "2": {
       "en": "Trace and write the capital and small letter. Circle the pictures that begin with s, l and a, and the pictures where you hear o. Then read the words and draw a picture for sol, Ola and sola. Fill in a circle each time you read sal.",
       "sv": "Spåra och skriv stora och lilla bokstaven. Ringa in bilderna som börjar på s, l och a, och bilderna där du hör o. Läs sedan orden och rita en bild till sol, Ola och sola. Fyll i en ring varje gång du läser sal.",
       "no": "Lytt etter lyden, skriv bokstavene og les ordene.",
       "fi": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja.",
-      "da": "Lyt efter lyden, og læs og skriv ordene."
+      "da": "Lyt efter lyden, og læs og skriv ordene.",
+      "it": "Con quale vocale comincia? Cerchia, leggi e scrivi."
     },
     "3": {
       "en": "Trace and write the capital and small letter. Circle the pictures that begin with s, l and a, and the pictures where you hear o. Then listen to the words your teacher says and write them, one sound in each box.",
       "sv": "Spåra och skriv stora och lilla bokstaven. Ringa in bilderna som börjar på s, l och a, och bilderna där du hör o. Lyssna sedan på orden din lärare säger och skriv dem, ett ljud i varje ruta.",
       "no": "Les ordene, og skriv dem selv.",
       "fi": "Kirjoita sanoja kirjain kirjaimelta. Lue ja kuuntele.",
-      "da": "Sig ordene lyd for lyd, og skriv dem."
+      "da": "Sig ordene lyd for lyd, og skriv dem.",
+      "it": "Ascolta come finisce la parola e scrivi la vocale."
     }
   },
   "G1-711": {
@@ -12913,21 +12931,24 @@
       "sv": "Spåra och skriv stora och lilla R, I och M. Ringa in bilderna som börjar på bokstaven. Skriv sedan orden i rutorna, ett ljud i varje ruta. Den första bokstaven står redan.",
       "no": "Hør lyden, skriv bokstavene og les ordene.",
       "fi": "Kuuntele äänteitä, etsi kirjaimet O, L ja E ja kirjoita ne.",
-      "da": "Hør lyden, skriv bogstaverne, og læs ordene."
+      "da": "Hør lyden, skriv bogstaverne, og læs ordene.",
+      "it": "Ascolta come comincia la parola, cerca le vocali e scrivile."
     },
     "2": {
       "en": "Trace and write capital and small R, I and M. Circle the pictures that begin with the letter. Then write the words in the boxes, one sound in each box.",
       "sv": "Spåra och skriv stora och lilla R, I och M. Ringa in bilderna som börjar på bokstaven. Skriv sedan orden i rutorna, ett ljud i varje ruta.",
       "no": "Lytt etter lyden, skriv bokstavene og les ordene.",
       "fi": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja.",
-      "da": "Lyt efter lyden, og læs og skriv ordene."
+      "da": "Lyt efter lyden, og læs og skriv ordene.",
+      "it": "I o U? Cerchia la vocale, leggi e scrivi."
     },
     "3": {
       "en": "Trace and write capital and small R, I and M. Circle the pictures that begin with the letter. Then read the word and change one letter so it becomes the word for the picture or the word your teacher says. Write the new word in the boxes.",
       "sv": "Spåra och skriv stora och lilla R, I och M. Ringa in bilderna som börjar på bokstaven. Läs sedan ordet och byt en bokstav så att det blir ordet till bilden eller ordet som din lärare säger. Skriv det nya ordet i rutorna.",
       "no": "Les ordene, og skriv dem selv.",
       "fi": "Kirjoita sanoja kirjain kirjaimelta. Lue ja kuuntele.",
-      "da": "Skriv bogstaver og ord, og læs små sætninger."
+      "da": "Skriv bogstaver og ord, og læs små sætninger.",
+      "it": "A, E, I, O, U: scrivi la vocale che manca."
     }
   },
   "G1-712": {
@@ -12935,19 +12956,22 @@
       "en": "Read the heart word. The heart shows the part you learn by heart. Trace the word and write it yourself. Colour the boxes where the word is.",
       "sv": "Läs hjärtordet. Hjärtat visar den del du lär dig utantill. Spåra ordet och skriv det själv. Färglägg rutorna där ordet står.",
       "no": "Les ordene, finn dem og skriv dem.",
-      "da": "Find ordene, skriv dem, og læs sætningerne."
+      "da": "Find ordene, skriv dem, og læs sætningerne.",
+      "it": "Leggi le piccole parole e cercale nella riga."
     },
     "2": {
       "en": "Read the heart words. The heart shows the part you learn by heart. Trace the words and write them yourself. Colour every box with a heart word.",
       "sv": "Läs hjärtorden. Hjärtat visar den del du lär dig utantill. Spåra orden och skriv dem själv. Färglägg alla rutor där det står ett hjärtord.",
       "no": "Les ordene, og velg det som passer i setningen.",
-      "da": "Lyt, vælg det ord, der mangler, og skriv."
+      "da": "Lyt, vælg det ord, der mangler, og skriv.",
+      "it": "Trova le piccole parole nel testo e completa."
     },
     "3": {
       "en": "Read the heart words and trace them. Then read the sentences and underline the heart words.",
       "sv": "Läs hjärtorden och spåra dem. Läs sedan meningarna och stryk under hjärtorden.",
       "no": "Les setningene, og skriv hjerteordene selv.",
-      "da": "Husk ordene, og brug dem i en sætning."
+      "da": "Husk ordene, og brug dem i en sætning.",
+      "it": "Metti in ordine le parole e scrivi la frase."
     }
   },
   "G1-713": {
@@ -12956,21 +12980,24 @@
       "sv": "Läs orden på läsmattan högt för en kompis. Kryssa en ruta varje gång du har läst alla orden. Dra sedan streck från orden till rätt bild.",
       "no": "Les ordet, og finn bildet.",
       "fi": "Lue sana tavu kerrallaan ja etsi oikea kuva.",
-      "da": "Læs ordet, og find billedet."
+      "da": "Læs ordet, og find billedet.",
+      "it": "Leggi la parola e cerchia la figura."
     },
     "2": {
       "en": "Read the words on the reading mat aloud to a friend. Some words have four sounds. Tick a box each time you have read all the words. Then draw lines from the words to the right pictures.",
       "sv": "Läs orden på läsmattan högt för en kompis. Några ord har fyra ljud. Kryssa en ruta varje gång du har läst alla orden. Dra sedan streck från orden till rätt bild.",
       "no": "Les ordet, og velg det som passer til bildet.",
       "fi": "Lue ja kuuntele sanoja. Kirjoita ja piirrä.",
-      "da": "Læs ordene, og vælg det, der passer til billedet."
+      "da": "Læs ordene, og vælg det, der passer til billedet.",
+      "it": "Le parole si somigliano: trova e scrivi quella giusta."
     },
     "3": {
       "en": "Read the words on the reading mat aloud to a friend and tick a box each time. Then read the sentences and draw a picture for each sentence.",
       "sv": "Läs orden på läsmattan högt för en kompis och kryssa en ruta varje gång. Läs sedan meningarna och rita en bild till varje mening.",
       "no": "Les ordene og setningene, og skriv et ord selv.",
       "fi": "Kirjoita sanoja ja lue kokonaisia virkkeitä.",
-      "da": "Læs ord og sætninger, og skriv selv."
+      "da": "Læs ord og sætninger, og skriv selv.",
+      "it": "Leggi due parole: uno o tanti?"
     }
   },
   "G1-714": {
@@ -12979,21 +13006,24 @@
       "sv": "Spåra och skriv stora och lilla N, E och T. Ringa in bilderna som börjar på n och t, och bilderna där du hör e.",
       "no": "Hør lyden, skriv bokstavene og les ordene.",
       "fi": "Kuuntele äänteitä, etsi kirjaimet N ja M ja kirjoita ne.",
-      "da": "Hør lyden, skriv bogstaverne, og læs ordene."
+      "da": "Hør lyden, skriv bogstaverne, og læs ordene.",
+      "it": "Ascolta il suono, cerca le lettere e scrivile."
     },
     "2": {
       "en": "Trace and write capital and small N, E and T. Circle the pictures that begin with n and t, and the pictures where you hear e. Then read the words and draw lines to the right pictures.",
       "sv": "Spåra och skriv stora och lilla N, E och T. Ringa in bilderna som börjar på n och t, och bilderna där du hör e. Läs sedan orden och dra streck till rätt bild.",
       "no": "Lytt etter lyden, skriv bokstavene og les ordene.",
       "fi": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja.",
-      "da": "Lyt efter lyden, og læs og skriv ordene."
+      "da": "Lyt efter lyden, og læs og skriv ordene.",
+      "it": "Trova la sillaba, leggi le parole e copiale."
     },
     "3": {
       "en": "Trace and write capital and small N, E and T. Circle the pictures that begin with n and t, and the pictures where you hear e. Then write the words for the pictures, one sound in each box.",
       "sv": "Spåra och skriv stora och lilla N, E och T. Ringa in bilderna som börjar på n och t, och bilderna där du hör e. Skriv sedan orden till bilderna, ett ljud i varje ruta.",
       "no": "Les ordene, og skriv dem selv.",
       "fi": "Kirjoita sanoja kirjain kirjaimelta. Lue ja kuuntele.",
-      "da": "Skriv bogstaver og ord, og læs små sætninger."
+      "da": "Skriv bogstaver og ord, og læs små sætninger.",
+      "it": "Scrivi le parole, leggi le frasi e scrivi le sillabe."
     }
   },
   "G1-715": {
@@ -13001,19 +13031,22 @@
       "en": "Say what the picture is called and listen to the first two sounds. Circle the two letters the word begins with.",
       "sv": "Säg vad bilden heter och lyssna på de två första ljuden. Ringa in de två bokstäverna som ordet börjar på.",
       "no": "Hør de to første lydene, og finn dem.",
-      "da": "Hvilke to bogstaver begynder ordet med?"
+      "da": "Hvilke to bogstaver begynder ordet med?",
+      "it": "Con quali due consonanti comincia la parola?"
     },
     "2": {
       "en": "Say what the picture is called and listen to the first two sounds. Write the two letters the word begins with. Then say the whole word.",
       "sv": "Säg vad bilden heter och lyssna på de två första ljuden. Skriv de två bokstäverna som ordet börjar på. Säg sedan hela ordet.",
       "no": "Hvilke to bokstaver begynner ordet med?",
-      "da": "Lyt efter de to første lyde, og skriv dem."
+      "da": "Lyt efter de to første lyde, og skriv dem.",
+      "it": "Quali consonanti mancano? Completa le parole."
     },
     "3": {
       "en": "Say what the picture is called, or listen to the word your teacher says. Write the whole word, one sound in each box.",
       "sv": "Säg vad bilden heter, eller lyssna på ordet din lärare säger. Skriv hela ordet, ett ljud i varje ruta.",
       "no": "Skriv ordene, og hør begge lydene.",
-      "da": "Skriv ordene lyd for lyd, og læs sætningerne."
+      "da": "Skriv ordene lyd for lyd, og læs sætningerne.",
+      "it": "Due consonanti o tre? Leggi e scrivi."
     }
   },
   "G1-716": {
@@ -13022,21 +13055,24 @@
       "sv": "Spåra och skriv stora och lilla U, F och Å. Ringa in bilderna som börjar på f, och bilderna där du hör u eller å.",
       "no": "Hør lyden, skriv bokstavene og les ordene.",
       "fi": "Kuuntele äänteitä, etsi kirjaimet T ja R ja kirjoita ne.",
-      "da": "Hør lyden, skriv bogstaverne, og læs ordene."
+      "da": "Hør lyden, skriv bogstaverne, og læs ordene.",
+      "it": "Ascolta il suono, cerca le lettere e scrivile."
     },
     "2": {
       "en": "Trace and write capital and small U, F and Å. Circle the pictures that begin with f, and the pictures where you hear u or å. Then say the words in the last row and circle the vowel you hear: u, o or å.",
       "sv": "Spåra och skriv stora och lilla U, F och Å. Ringa in bilderna som börjar på f, och bilderna där du hör u eller å. Säg sedan orden i sista raden och ringa in vokalen du hör: u, o eller å.",
       "no": "Lytt etter lyden, skriv bokstavene og les ordene.",
       "fi": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja.",
-      "da": "Lyt efter lyden, og læs og skriv ordene."
+      "da": "Lyt efter lyden, og læs og skriv ordene.",
+      "it": "Trova la sillaba, leggi le parole e copiale."
     },
     "3": {
       "en": "Trace and write capital and small U, F and Å. Circle the pictures that begin with f, and the pictures where you hear u or å. Then write the words for the pictures, one sound in each box.",
       "sv": "Spåra och skriv stora och lilla U, F och Å. Ringa in bilderna som börjar på f, och bilderna där du hör u eller å. Skriv sedan orden till bilderna, ett ljud i varje ruta.",
       "no": "Les ordene, og skriv dem selv.",
       "fi": "Kirjoita sanoja kirjain kirjaimelta. Lue ja kuuntele.",
-      "da": "Skriv bogstaver og ord, og læs små sætninger."
+      "da": "Skriv bogstaver og ord, og læs små sætninger.",
+      "it": "Scrivi le parole, leggi le frasi e scrivi le sillabe."
     }
   },
   "G1-717": {
@@ -13044,19 +13080,22 @@
       "en": "Read the heart word. The heart shows the part you learn by heart. Trace the word and write it yourself. Then read the sentence.",
       "sv": "Läs hjärtordet. Hjärtat visar den del du lär dig utantill. Spåra ordet och skriv det själv. Läs sedan meningen.",
       "no": "Les ordene, finn dem og skriv dem.",
-      "da": "Find ordene, skriv dem, og læs sætningerne."
+      "da": "Find ordene, skriv dem, og læs sætningerne.",
+      "it": "Leggi le piccole parole e cercale nella riga."
     },
     "2": {
       "en": "Read the heart words and trace them. Read the sentences and write the right heart word on the line: de, som, på or till.",
       "sv": "Läs hjärtorden och spåra dem. Läs meningarna och skriv rätt hjärtord på linjen: de, som, på eller till.",
       "no": "Les ordene, og velg det som passer i setningen.",
-      "da": "Lyt, vælg det ord, der mangler, og skriv."
+      "da": "Lyt, vælg det ord, der mangler, og skriv.",
+      "it": "Trova le piccole parole nel testo e completa."
     },
     "3": {
       "en": "Listen as your teacher says the heart words. Write them from memory, one word on each line. Then look at the heart words at the top and check.",
       "sv": "Lyssna när din lärare säger hjärtorden. Skriv dem ur minnet, ett ord på varje rad. Titta sedan på hjärtorden överst och rätta.",
       "no": "Les setningene, og skriv hjerteordene selv.",
-      "da": "Husk ordene, og brug dem i en sætning."
+      "da": "Husk ordene, og brug dem i en sætning.",
+      "it": "Metti in ordine le parole e scrivi la frase."
     }
   },
   "G1-718": {
@@ -13066,7 +13105,8 @@
       "nl": "Kies de goede zin en schrijf hem over.",
       "no": "Begynn med stor bokstav, og sett punktum.",
       "fi": "Etsi virkkeen alku ja loppu. Mikä virke on oikein?",
-      "da": "Læs sætningen, og farv stort bogstav og punktum."
+      "da": "Læs sætningen, og farv stort bogstav og punktum.",
+      "it": "Trova la maiuscola e il punto di ogni frase."
     },
     "2": {
       "en": "Read the sentence. Circle the capital letter and the full stop. Then copy one sentence on the line.",
@@ -13074,7 +13114,8 @@
       "nl": "Kies de goede zin en verbeter de andere zinnen.",
       "no": "Hvilken setning er riktig skrevet?",
       "fi": "Kirjoita virkkeet oikein: iso alkukirjain ja lopetusmerkki.",
-      "da": "Hvilken sætning er skrevet rigtigt?"
+      "da": "Hvilken sætning er skrevet rigtigt?",
+      "it": "Due frasi attaccate: dove va il punto?"
     },
     "3": {
       "en": "The capital letter and the full stop are missing. Read the sentence and write it correctly on the line.",
@@ -13082,7 +13123,8 @@
       "nl": "Zet de hoofdletters en de punten en schrijf zelf een zin.",
       "no": "Rett setningene, og skriv en selv.",
       "fi": "Erota virkkeet toisistaan ja kirjoita omia virkkeitä.",
-      "da": "Sæt stort bogstav og punktum, og skriv selv."
+      "da": "Sæt stort bogstav og punktum, og skriv selv.",
+      "it": "Riscrivi le frasi con la maiuscola e il punto."
     }
   },
   "G1-719": {
@@ -13091,21 +13133,24 @@
       "sv": "Spåra och skriv stora och lilla K, Ä och V. Ringa in bilderna som börjar på bokstaven.",
       "no": "Hør lyden, skriv bokstavene og les ordene.",
       "fi": "Kuuntele äänteitä, etsi kirjaimet Ä ja K ja kirjoita ne.",
-      "da": "Hør lyden, skriv bogstaverne, og læs ordene."
+      "da": "Hør lyden, skriv bogstaverne, og læs ordene.",
+      "it": "Ascolta il suono, cerca le lettere e scrivile."
     },
     "2": {
       "en": "Trace and write capital and small K, Ä and V. Circle the pictures that begin with the letter. Then read the words and draw lines to the right pictures.",
       "sv": "Spåra och skriv stora och lilla K, Ä och V. Ringa in bilderna som börjar på bokstaven. Läs sedan orden och dra streck till rätt bild.",
       "no": "Lytt etter lyden, skriv bokstavene og les ordene.",
       "fi": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja.",
-      "da": "Lyt efter lyden, og læs og skriv ordene."
+      "da": "Lyt efter lyden, og læs og skriv ordene.",
+      "it": "Trova la sillaba, leggi le parole e copiale."
     },
     "3": {
       "en": "Trace and write capital and small K, Ä and V. Circle the pictures that begin with the letter. Write the words for the pictures, one sound in each box. Last, say the words in the last row and circle e or ä.",
       "sv": "Spåra och skriv stora och lilla K, Ä och V. Ringa in bilderna som börjar på bokstaven. Skriv orden till bilderna, ett ljud i varje ruta. Säg sist orden i sista raden och ringa in e eller ä.",
       "no": "Les ordene, og skriv dem selv.",
       "fi": "Kirjoita sanoja kirjain kirjaimelta. Lue ja kuuntele.",
-      "da": "Skriv bogstaver og ord, og læs små sætninger."
+      "da": "Skriv bogstaver og ord, og læs små sætninger.",
+      "it": "Scrivi le parole, leggi le frasi e scrivi le sillabe."
     }
   },
   "G1-720": {
@@ -13114,21 +13159,24 @@
       "sv": "Spåra och skriv stora och lilla H, J och D. Ringa in bilderna som börjar på bokstaven. Skriv sedan orden i rutorna, ett ljud i varje ruta. Den första bokstaven står redan.",
       "no": "Hør lyden, skriv bokstavene og les ordene.",
       "fi": "Kuuntele äänteitä, etsi kirjaimet P ja V ja kirjoita ne.",
-      "da": "Hør lyden, skriv bogstaverne, og læs ordene."
+      "da": "Hør lyden, skriv bogstaverne, og læs ordene.",
+      "it": "Ascolta il suono, cerca le lettere e scrivile."
     },
     "2": {
       "en": "Trace and write capital and small H, J and D. Circle the pictures that begin with the letter. Then write the words in the boxes, one sound in each box.",
       "sv": "Spåra och skriv stora och lilla H, J och D. Ringa in bilderna som börjar på bokstaven. Skriv sedan orden i rutorna, ett ljud i varje ruta.",
       "no": "Lytt etter lyden, skriv bokstavene og les ordene.",
       "fi": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja.",
-      "da": "Lyt efter lyden, og læs og skriv ordene."
+      "da": "Lyt efter lyden, og læs og skriv ordene.",
+      "it": "Trova la sillaba, leggi le parole e copiale."
     },
     "3": {
       "en": "Trace and write capital and small H, J and D. Circle the pictures that begin with the letter. Then read the word and change the first letter so it becomes the word for the picture. Write the new word in the boxes.",
       "sv": "Spåra och skriv stora och lilla H, J och D. Ringa in bilderna som börjar på bokstaven. Läs sedan ordet och byt den första bokstaven så att det blir ordet till bilden. Skriv det nya ordet i rutorna.",
       "no": "Les ordene, og skriv dem selv.",
       "fi": "Kirjoita sanoja kirjain kirjaimelta. Lue ja kuuntele.",
-      "da": "Skriv bogstaver og ord, og læs små sætninger."
+      "da": "Skriv bogstaver og ord, og læs små sætninger.",
+      "it": "Scrivi le parole, leggi le frasi e scrivi le sillabe."
     }
   },
   "G1-721": {
@@ -13177,21 +13225,24 @@
       "sv": "Lyssna när din lärare säger ordet. Skriv ett ljud i varje ruta. Den första bokstaven står redan. Rätta sedan med grön penna.",
       "no": "Si ordet lyd for lyd, og skriv det.",
       "fi": "Kuuntele sana ja kirjoita kirjain joka ruutuun.",
-      "da": "Sig ordet lyd for lyd, og skriv det."
+      "da": "Sig ordet lyd for lyd, og skriv det.",
+      "it": "Ascolta e scrivi le parole brevi nei quadretti."
     },
     "2": {
       "en": "Listen as your teacher says the word. Write one sound in each box. Then check with a green pen.",
       "sv": "Lyssna när din lärare säger ordet. Skriv ett ljud i varje ruta. Rätta sedan med grön penna.",
       "no": "Lytt til ordet, og skriv det du hører.",
       "fi": "Kuuntele sana ja kirjoita se tavu kerrallaan.",
-      "da": "Lyt til ordet, og skriv det, du hører."
+      "da": "Lyt til ordet, og skriv det, du hører.",
+      "it": "Ascolta e scrivi le parole più lunghe."
     },
     "3": {
       "en": "Listen as your teacher says the word. Write one sound in each box. Last, write the sentence your teacher says, with a capital letter and a full stop. Check with a green pen.",
       "sv": "Lyssna när din lärare säger ordet. Skriv ett ljud i varje ruta. Skriv sist meningen din lärare säger, med stor bokstav och punkt. Rätta med grön penna.",
       "no": "Lytt til ord og setninger, og skriv dem.",
       "fi": "Kirjoita kuulemasi sanat ja virkkeet.",
-      "da": "Lyt til ord og sætninger, og skriv dem."
+      "da": "Lyt til ord og sætninger, og skriv dem.",
+      "it": "Ascolta e scrivi tre frasi con gli spazi giusti."
     }
   },
   "G1-724": {
@@ -13200,21 +13251,24 @@
       "sv": "Spåra och skriv stora och lilla G, Y och P. Ringa in bilderna som börjar på g och p, och bilderna där du hör y.",
       "no": "Hør lyden, skriv bokstavene og les ordene.",
       "fi": "Kuuntele äänteitä, etsi kirjaimet H ja J ja kirjoita ne.",
-      "da": "Hør lyden, skriv bogstaverne, og læs ordene."
+      "da": "Hør lyden, skriv bogstaverne, og læs ordene.",
+      "it": "Ascolta il suono, cerca le lettere e scrivile."
     },
     "2": {
       "en": "Trace and write capital and small G, Y and P. Circle the pictures that begin with g and p, and the pictures where you hear y. Then say the words in the last row and circle i or y.",
       "sv": "Spåra och skriv stora och lilla G, Y och P. Ringa in bilderna som börjar på g och p, och bilderna där du hör y. Säg sedan orden i sista raden och ringa in i eller y.",
       "no": "Lytt etter lyden, skriv bokstavene og les ordene.",
       "fi": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja.",
-      "da": "Lyt efter lyden, og læs og skriv ordene."
+      "da": "Lyt efter lyden, og læs og skriv ordene.",
+      "it": "Trova la sillaba, leggi le parole e copiale."
     },
     "3": {
       "en": "Trace and write capital and small G, Y and P. Circle the pictures that begin with g and p, and the pictures where you hear y. Then write the words for the pictures, one sound in each box.",
       "sv": "Spåra och skriv stora och lilla G, Y och P. Ringa in bilderna som börjar på g och p, och bilderna där du hör y. Skriv sedan orden till bilderna, ett ljud i varje ruta.",
       "no": "Les ordene, og skriv dem selv.",
       "fi": "Kirjoita sanoja kirjain kirjaimelta. Lue ja kuuntele.",
-      "da": "Skriv bogstaver og ord, og læs små sætninger."
+      "da": "Skriv bogstaver og ord, og læs små sætninger.",
+      "it": "Scrivi le parole, leggi le frasi e scrivi le sillabe."
     }
   },
   "G1-725": {
@@ -13223,21 +13277,24 @@
       "sv": "Spåra och skriv stora och lilla B och Ö. Ringa in bilderna som börjar på bokstaven. Skriv sedan orden i rutorna, ett ljud i varje ruta. Den första bokstaven står redan.",
       "no": "Hør lyden, skriv bokstavene og les ordene.",
       "fi": "Kuuntele äänteitä, etsi kirjaimet Y, Ö ja D ja kirjoita ne.",
-      "da": "Hør lyden, skriv bogstaverne, og læs ordene."
+      "da": "Hør lyden, skriv bogstaverne, og læs ordene.",
+      "it": "Ascolta il suono, cerca le lettere e scrivile."
     },
     "2": {
       "en": "Trace and write capital and small B and Ö. Circle the pictures that begin with the letter. Then write the words in the boxes, one sound in each box.",
       "sv": "Spåra och skriv stora och lilla B och Ö. Ringa in bilderna som börjar på bokstaven. Skriv sedan orden i rutorna, ett ljud i varje ruta.",
       "no": "Lytt etter lyden, skriv bokstavene og les ordene.",
       "fi": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja.",
-      "da": "Lyt efter lyden, og læs og skriv ordene."
+      "da": "Lyt efter lyden, og læs og skriv ordene.",
+      "it": "Ascolta le sillabe, leggi le parole e copiale."
     },
     "3": {
       "en": "Trace and write capital and small B and Ö. Circle the pictures that begin with the letter. Then say the words in the last row and circle o or ö.",
       "sv": "Spåra och skriv stora och lilla B och Ö. Ringa in bilderna som börjar på bokstaven. Säg sedan orden i sista raden och ringa in o eller ö.",
       "no": "Les ordene, og skriv dem selv.",
       "fi": "Kirjoita sanoja kirjain kirjaimelta. Lue ja kuuntele.",
-      "da": "Skriv bogstaver og ord, og læs små sætninger."
+      "da": "Skriv bogstaver og ord, og læs små sætninger.",
+      "it": "Scrivi le parole, leggi le frasi e scrivi le sillabe."
     }
   },
   "G1-726": {
@@ -13247,7 +13304,8 @@
       "fr": "Regarde la lettre bleue. Entoure la même lettre.",
       "no": "Finn b, d og p, og skriv dem.",
       "fi": "Kirjoita b, d ja p ja etsi ne riviltä.",
-      "da": "Find b, d og p, og skriv dem."
+      "da": "Find b, d og p, og skriv dem.",
+      "it": "Guarda, trova e scrivi le lettere b, d, p."
     },
     "2": {
       "en": "Look at the memory picture. Write b, d or p where the letter is missing. Read the words and write them in the box for their first letter. Last, read each pair three times and fill in a circle each time.",
@@ -13255,7 +13313,8 @@
       "fr": "Sur chaque ligne, entoure les trois lettres pareilles à la lettre bleue.",
       "no": "Hvilken bokstav er det: b, d eller p?",
       "fi": "Valitse sanaan oikea kirjain: b, d vai p.",
-      "da": "Hvilket bogstav er det: b, d eller p?"
+      "da": "Hvilket bogstav er det: b, d eller p?",
+      "it": "Quale lettera manca: b, d o p?"
     },
     "3": {
       "en": "Look at the memory picture. Listen as your teacher says the words and write them on the lines. Then look at the memory picture and check.",
@@ -13263,7 +13322,8 @@
       "fr": "Entoure les trois lettres pareilles, en script ou en cursive. Puis écris b, d, p.",
       "no": "Les, skriv og hold styr på b, d og p.",
       "fi": "Lue, laske ja kirjoita sanoja, joissa on b, d ja p.",
-      "da": "Læs, skriv, og hold styr på b, d og p."
+      "da": "Læs, skriv, og hold styr på b, d og p.",
+      "it": "Trova la parola giusta e scrivila."
     }
   },
   "G1-727": {
@@ -13272,21 +13332,24 @@
       "sv": "Spåra och skriv stora och lilla bokstaven. Dra streck från bokstaven till bilden eller skylten där den finns.",
       "no": "Finn og skriv bokstavene vi sjelden bruker.",
       "fi": "Kuuntele alkuäänne ja kirjoita B, F ja G.",
-      "da": "Find og skriv de bogstaver, vi sjældent bruger."
+      "da": "Find og skriv de bogstaver, vi sjældent bruger.",
+      "it": "Impara il nome delle lettere, cercale e scrivile."
     },
     "2": {
       "en": "Trace and write the capital and small letter. Read the words. How does the underlined letter sound? Circle s or ks.",
       "sv": "Spåra och skriv stora och lilla bokstaven. Läs orden. Hur låter bokstaven som är understruken? Ringa in s eller ks.",
       "no": "Finn bokstavene i ord, og skriv dem.",
       "fi": "Etsi nimistä vieraat kirjaimet ja kirjoita ne.",
-      "da": "Find de sjældne bogstaver i navne og ord."
+      "da": "Find de sjældne bogstaver i navne og ord.",
+      "it": "Quale lettera manca? Cerchia, leggi e copia."
     },
     "3": {
       "en": "Trace and write the capital and small letter. Look for the rare letters in the names of your class and on signs. Copy the words you find.",
       "sv": "Spåra och skriv stora och lilla bokstaven. Leta efter de ovanliga bokstäverna i klassens namn och på skyltar. Skriv av orden du hittar.",
       "no": "Hvilken bokstav mangler? Les og skriv ordene.",
       "fi": "Täydennä aakkoset ja kirjoita nimiä.",
-      "da": "Hvilket bogstav mangler? Læs og skriv."
+      "da": "Hvilket bogstav mangler? Læs og skriv.",
+      "it": "Leggi le frasi, scrivi le parole e metti in ordine le lettere."
     }
   },
   "G1-728": {
@@ -13336,7 +13399,8 @@
       "fr": "Sépare les mots par un trait, puis écris les phrases.",
       "no": "Sett strek mellom ordene, og tell dem.",
       "fi": "Etsi sanojen välit ja laske virkkeen sanat.",
-      "da": "Sæt streger mellem ordene, og tæl dem."
+      "da": "Sæt streger mellem ordene, og tæl dem.",
+      "it": "Separa le parole con una linea e contale."
     },
     "2": {
       "en": "Five words are stuck together. Read the sentence and draw a line between the words. Write the sentence on the line, with a space between the words. Last, write a sentence of your own and put a dot in each space.",
@@ -13344,7 +13408,8 @@
       "fr": "Sépare les mots, choisis la phrase bien écrite, puis copie.",
       "no": "Skriv setningen med mellomrom.",
       "fi": "Erota sanat toisistaan ja kirjoita virke oikein.",
-      "da": "Skriv sætningen med mellemrum."
+      "da": "Skriv sætningen med mellemrum.",
+      "it": "Separa le parole e trova gli spazi giusti."
     },
     "3": {
       "en": "Two sentences are stuck together. Draw a line between the words. Write the sentences correctly on the lines, with a capital letter, spaces and full stops. Last, write a sentence of your own and put a dot in each space.",
@@ -13352,7 +13417,8 @@
       "fr": "Sépare les mots et fais attention à l’apostrophe.",
       "no": "Ett ord eller to? Velg, og skriv med mellomrom.",
       "fi": "Erota sanat ja huomaa pitkä sana, jossa ei ole väliä.",
-      "da": "Ét ord eller to? Skriv med mellemrum."
+      "da": "Ét ord eller to? Skriv med mellemrum.",
+      "it": "Riscrivi le frasi con gli spazi giusti."
     }
   },
   "G2-638": {
@@ -13584,7 +13650,8 @@
       "no": "Finn bildet som ikke hører hjemme.",
       "nl": "Welk woord hoort er niet bij? Streep het door. Kies daarna het verzamelwoord.",
       "fi": "Etsi kuva, joka ei kuulu joukkoon.",
-      "da": "Find gøgeungen, og vælg fællesordet."
+      "da": "Find gøgeungen, og vælg fællesordet.",
+      "it": "Metti ogni figura nel suo gruppo."
     },
     "2": {
       "en": "Read the words of each group. Cross out the cuckoo egg and write the group word on the line. Below, collect four words for each group word.",
@@ -13593,7 +13660,8 @@
       "no": "Skriv ordene under riktig fellesord.",
       "nl": "Streep het woord door dat er niet bij hoort en schrijf het verzamelwoord op.",
       "fi": "Lue sanat ja kirjoita ne oikean nimen alle.",
-      "da": "Find gøgeungen, og skriv ordene i grupper."
+      "da": "Find gøgeungen, og skriv ordene i grupper.",
+      "it": "Ogni riga ha la sua regola: scegli."
     },
     "3": {
       "en": "Cross out the cuckoo egg in each group and write the group word. Collect four words for each group word. At the end, make your own group with a cuckoo egg for your partner.",
@@ -13602,7 +13670,8 @@
       "no": "Finn på ord til hvert fellesord.",
       "nl": "Zoek het verzamelwoord en maak zelf een rij voor je maatje.",
       "fi": "Keksi joukolle yhteinen nimi ja joukkoon lisää sanoja.",
-      "da": "Skriv ord til hvert fællesord."
+      "da": "Skriv ord til hvert fællesord.",
+      "it": "Una parola in due gruppi: scegli e spiega."
     }
   },
   "G2-652": {
@@ -14007,7 +14076,8 @@
       "nl": "Kijk waar de letter past en schrijf hem op de lijn.",
       "no": "Se hvor bokstaven begynner, og skriv på linja.",
       "fi": "Etsi kirjain, joka on perusviivalla. Kirjoita sitten itse.",
-      "da": "Se, hvor bogstavet begynder, og skriv på linjen."
+      "da": "Se, hvor bogstavet begynder, og skriv på linjen.",
+      "it": "Dove va la lettera? Scegli e segui la riga."
     },
     "2": {
       "en": "Start at the dot and follow the arrow. Trace the first letter and write three by yourself. Last, ring your finest letter on each row.",
@@ -14015,7 +14085,8 @@
       "nl": "Schrijf de letters en de woorden op de lijn.",
       "no": "Skriv bokstavene, og skriv av ordene.",
       "fi": "Kirjoita kirjaimet ja sanat perusviivalle.",
-      "da": "Skriv bogstaverne, og skriv ordene af."
+      "da": "Skriv bogstaverne, og skriv ordene af.",
+      "it": "Trova il punto di partenza e scrivi le lettere."
     },
     "3": {
       "en": "Copy the words with even spaces. Trace one letter and write three by yourself. Last, ring your finest letter on each row.",
@@ -14023,7 +14094,8 @@
       "nl": "Schrijf de woorden en de zin netjes op de lijn.",
       "no": "Skriv ordene på linja, med mellomrom.",
       "fi": "Kirjoita isot ja pienet kirjaimet viivoille ja tarkista ne.",
-      "da": "Skriv ordene på linjen med mellemrum."
+      "da": "Skriv ordene på linjen med mellemrum.",
+      "it": "Quali lettere salgono, quali scendono? Guarda e copia."
     }
   },
   "G1-732": {
@@ -14127,21 +14199,24 @@
       "sv": "Läs ramsan tillsammans. Orden som rimmar står i fetstil: färglägg ord som rimmar med samma färg. Sätt en prick över varje stavelse på första raden. Rita en bild till ramsan.",
       "no": "Lytt til regla, og finn ordene som rimer.",
       "fi": "Kuuntele loru ja etsi loppusoinnut.",
-      "da": "Sig remsen, og find det, der rimer."
+      "da": "Sig remsen, og find det, der rimer.",
+      "it": "Ascolta, ripeti e trova le rime."
     },
     "2": {
       "en": "Read the chant together. Find the words that rhyme and ring them in the same colour. Put a dot over each syllable on the first line. Draw a picture for the chant.",
       "sv": "Läs ramsan tillsammans. Hitta orden som rimmar och ringa in dem med samma färg. Sätt en prick över varje stavelse på första raden. Rita en bild till ramsan.",
       "no": "Lytt til regla, og finn bildene som rimer.",
       "fi": "Lue loru ja etsi sanat, jotka loppuvat samoin.",
-      "da": "Sig remsen, klap takten, og find rimene."
+      "da": "Sig remsen, klap takten, og find rimene.",
+      "it": "Quale parola manca alla fine del verso?"
     },
     "3": {
       "en": "Read the chant. Ring the words that rhyme. The last line is missing its rhyming word: write a word of your own that rhymes. Put a dot over each syllable on the first line. Draw a picture for the chant.",
       "sv": "Läs ramsan. Ringa in orden som rimmar. Den sista raden saknar sitt rimord: skriv ett eget ord som rimmar. Sätt en prick över varje stavelse på första raden. Rita en bild till ramsan.",
       "no": "Lær regla, og lag en ny linje som rimer.",
       "fi": "Lue runo, taputa rytmi ja jatka sitä.",
-      "da": "Sig remsen, og lav selv en ny slutning."
+      "da": "Sig remsen, og lav selv en ny slutning.",
+      "it": "Trova le rime e finisci la filastrocca."
     }
   },
   "G1-737": {
@@ -33639,7 +33714,8 @@
       "fr": "Écoute. Quelle image montre cela ? Entoure-la.",
       "no": "Se på bildene. Sitt godt, og hold blyanten lett.",
       "fi": "Etsi hyvä istuma-asento ja kynäote. Piirrä viivoja.",
-      "da": "Se på billederne. Sid godt, og hold let på blyanten."
+      "da": "Se på billederne. Sid godt, og hold let på blyanten.",
+      "it": "Trova la posizione giusta e scalda le dita."
     },
     "2": {
       "en": "Listen. Tick for four pictures: is this good? Draw swings on the lines.",
@@ -33648,7 +33724,8 @@
       "fr": "Peut-on bien écrire comme cela ? Colorie le rond.",
       "no": "Se hvem som sitter godt. Prøv blyanten på linjene.",
       "fi": "Valmistaudu kirjoittamaan ja piirrä viivoja.",
-      "da": "Find dem, der gør, som vi øver, og prøv selv."
+      "da": "Find dem, der gør, som vi øver, og prøv selv.",
+      "it": "Il foglio per la mano destra e per la sinistra."
     },
     "3": {
       "en": "Listen, tick for six pictures and draw waves and arches with a relaxed hand.",
@@ -33657,7 +33734,8 @@
       "fr": "Quelle image peut aider cet enfant ? Entoure-la. Puis trace des boucles.",
       "no": "Finn det som kan bli bedre, og skriv på linjene.",
       "fi": "Kuuntele, etsi oikea kuva ja piirrä pitkiä viivoja.",
-      "da": "Tegn, hvordan du sidder, og følg linjerne."
+      "da": "Tegn, hvordan du sidder, og følg linjerne.",
+      "it": "Controlla la posizione e segui le righe."
     }
   },
   "G1-965": {
@@ -34506,7 +34584,8 @@
       "fr": "Retrouve le même mot dans la ligne.",
       "no": "Les ordene, og finn dem i raden.",
       "fi": "Lue sana ja etsi sama sana riviltä.",
-      "da": "Læs ordene, find dem, og skriv dem."
+      "da": "Læs ordene, find dem, og skriv dem.",
+      "it": "Trova la parola tra le parole simili."
     },
     "2": {
       "en": "Circle the words on the flash cards. Count how often two words are in the text.",
@@ -34515,7 +34594,8 @@
       "fr": "Compte un mot dans le texte et complète les phrases.",
       "no": "Les ordene, og velg det som mangler.",
       "fi": "Lue sanat ja valitse virkkeeseen sopiva.",
-      "da": "Læs ordene tre gange, og vælg det, der mangler."
+      "da": "Læs ordene tre gange, og vælg det, der mangler.",
+      "it": "Leggi la tabella per tre giorni e completa le frasi."
     },
     "3": {
       "en": "Circle, count two words in the text and keep a tally while flash reading with a partner.",
@@ -34524,7 +34604,8 @@
       "fr": "Lis seize mots et bats ton record.",
       "no": "Les ordene, finn dem i setninger og skriv dem.",
       "fi": "Lue sanat ja löydä ne virkkeistä.",
-      "da": "Læs hurtigt, og skriv ordene efter hukommelsen."
+      "da": "Læs hurtigt, og skriv ordene efter hukommelsen.",
+      "it": "Completa e scrivi frasi con le parole lampo."
     }
   },
   "G1-968": {
@@ -37429,57 +37510,69 @@
   "G1-051": {
     "1": {
       "en": "Listen for the sound, find its letters, then write them.",
-      "fr": "Écoute le son, retrouve ses lettres, puis écris-les."
+      "fr": "Écoute le son, retrouve ses lettres, puis écris-les.",
+      "it": "Quale lettera chiude la sillaba? Ascolta, leggi e scrivi."
     },
     "2": {
       "en": "Listen to the syllables, look for the letters, then write.",
-      "fr": "Écoute les sons, cherche les lettres, puis écris."
+      "fr": "Écoute les sons, cherche les lettres, puis écris.",
+      "it": "Quale pezzo manca? Scegli, leggi e copia."
     },
     "3": {
       "en": "Compare the sounds, then write what you hear.",
-      "fr": "Compare les sons, puis écris ce que tu entends."
+      "fr": "Compare les sons, puis écris ce que tu entends.",
+      "it": "M o N? Scegli, scrivi le parole e leggi le frasi."
     }
   },
   "G1-052": {
     "1": {
       "en": "Read and listen, then draw.",
-      "fr": "Lis bien, puis dessine."
+      "fr": "Lis bien, puis dessine.",
+      "it": "Leggi le parole e due frasi, poi rispondi."
     },
     "2": {
       "en": "Read aloud, then write what you hear.",
-      "fr": "Lis à voix haute, puis écris ce que tu entends."
+      "fr": "Lis à voix haute, puis écris ce que tu entends.",
+      "it": "Leggi la storia e rispondi a tre domande."
     },
     "3": {
       "en": "Read with care, then write.",
-      "fr": "Lis avec attention, puis écris."
+      "fr": "Lis avec attention, puis écris.",
+      "it": "Leggi la storia: vero o falso? Poi scrivi tu."
     }
   },
   "G1-053": {
     "1": {
       "en": "Listen and finish, then check your work.",
-      "fr": "Écoute et complète, puis relis-toi."
+      "fr": "Écoute et complète, puis relis-toi.",
+      "it": "Suono duro o dolce? Ascolta, scrivi e controlla."
     },
     "2": {
       "en": "Listen and write the words, then check your work.",
-      "fr": "Écoute et écris les mots, puis relis-toi."
+      "fr": "Écoute et écris les mots, puis relis-toi.",
+      "it": "Ascolta e scrivi otto parole più lunghe, poi controlla."
     },
     "3": {
       "en": "Listen and write the sentences, then check your work.",
-      "fr": "Écoute et écris les phrases, puis relis-toi."
+      "fr": "Écoute et écris les phrases, puis relis-toi.",
+      "it": "Ascolta e scrivi tre frasi, poi rileggile."
     }
   },
   "G1-054": {
     "1": {
       "en": "Read, cover, write in cursive, then compare.",
-      "fr": "Lis, cache, écris en cursive, puis compare."
+      "fr": "Lis, cache, écris en cursive, puis compare.",
+      "it": "Trova la copia senza errori, poi scrivi in corsivo."
     },
     "2": {
       "en": "Read, split, cover, then write in cursive.",
-      "fr": "Lis, découpe, cache, puis écris en cursive."
+      "fr": "Lis, découpe, cache, puis écris en cursive.",
+      "it": "Leggi, copri, scrivi e controlla: due frasi."
     },
     "3": {
       "en": "Copy group by group, then check.",
-      "fr": "Copie par groupes de mots, puis vérifie."
+      "fr": "Copie par groupes de mots, puis vérifie.",
+      "it": "Leggi il corsivo, trova l’errore e scrivi tu."
     }
   },
   "G1-055": {
@@ -37499,29 +37592,35 @@
   "G1-056": {
     "1": {
       "en": "Look at the letter after c, then read the word.",
-      "fr": "Regarde la lettre après « c », puis lis le mot."
+      "fr": "Regarde la lettre après « c », puis lis le mot.",
+      "it": "Trova la parola con lo stesso suono."
     },
     "2": {
       "en": "Look at the letters around g and s, then read.",
-      "fr": "Regarde les lettres autour de « g » et « s », puis lis."
+      "fr": "Regarde les lettres autour de « g » et « s », puis lis.",
+      "it": "Con la H il suono resta duro: trova la parola."
     },
     "3": {
       "en": "Look at the letter that follows, then write.",
-      "fr": "Regarde la lettre qui suit, puis écris."
+      "fr": "Regarde la lettre qui suit, puis écris.",
+      "it": "Ordina le parole: suono duro o dolce?"
     }
   },
   "G1-057": {
     "1": {
       "en": "Make the words agree: un or une, petit or petite.",
-      "fr": "Accorde les mots : un ou une, petit ou petite."
+      "fr": "Accorde les mots : un ou une, petit ou petite.",
+      "it": "Scegli le tre parole giuste per la figura."
     },
     "2": {
       "en": "Make the words agree: one or several.",
-      "fr": "Accorde les mots : un seul ou plusieurs."
+      "fr": "Accorde les mots : un seul ou plusieurs.",
+      "it": "Scrivi la lettera che manca alla fine."
     },
     "3": {
       "en": "Write the whole group with every agreement.",
-      "fr": "Écris le groupe de mots avec tous ses accords."
+      "fr": "Écris le groupe de mots avec tous ses accords.",
+      "it": "Da uno a più di uno, da più di uno a uno: scrivi."
     }
   },
   "G1-058": {
@@ -37541,15 +37640,18 @@
   "G1-059": {
     "1": {
       "en": "Recognize the accents and name them.",
-      "fr": "Reconnais les accents et donne leur nom."
+      "fr": "Reconnais les accents et donne leur nom.",
+      "it": "Leggi e scegli: unisce o dice com’è?"
     },
     "2": {
       "en": "Listen to the word and write é or è.",
-      "fr": "Écoute le mot et écris « é » ou « è »."
+      "fr": "Écoute le mot et écris « é » ou « è ».",
+      "it": "Scrivi e oppure è nella frase."
     },
     "3": {
       "en": "Choose the right accent, then the right little word.",
-      "fr": "Choisis le bon accent, puis le bon petit mot."
+      "fr": "Choisis le bon accent, puis le bon petit mot.",
+      "it": "Metti l’accento alla fine della parola."
     }
   },
   "G1-060": {
@@ -39018,17 +39120,20 @@
     "1": {
       "en": "Listen, chop the word and write each sound in a box.",
       "nl": "Luister, hak het woord en schrijf elke klank in een hokje.",
-      "fi": "Kuuntele tavu, etsi se ja kirjoita se."
+      "fi": "Kuuntele tavu, etsi se ja kirjoita se.",
+      "it": "Ascolta e scrivi le sillabe nei quadretti."
     },
     "2": {
       "en": "Listen, make a dot for each sound and write the word on the line.",
       "nl": "Luister, zet stippen en schrijf het woord op de lijn.",
-      "fi": "Kuuntele sanoja ja kirjoita ne tavu kerrallaan."
+      "fi": "Kuuntele sanoja ja kirjoita ne tavu kerrallaan.",
+      "it": "Ascolta e scrivi le parole di due sillabe."
     },
     "3": {
       "en": "Listen and write the words and the sentences.",
       "nl": "Luister en schrijf de woorden en de zinnen.",
-      "fi": "Kirjoita kuulemasi sanat ja virkkeet."
+      "fi": "Kirjoita kuulemasi sanat ja virkkeet.",
+      "it": "Ascolta e scrivi parole più lunghe e due frasi."
     }
   },
   "G1-164": {
@@ -39377,43 +39482,52 @@
   "K-115": {
     "1": {
       "en": "Look at the word in capitals. Circle the same word in small print.",
-      "fr": "Regarde le mot en capitales. Entoure le même mot en script."
+      "fr": "Regarde le mot en capitales. Entoure le même mot en script.",
+      "it": "Stampato maiuscolo e minuscolo: trova la stessa parola."
     },
     "2": {
       "en": "Look at the word in print. Circle the same word in cursive.",
-      "fr": "Regarde le mot en script. Entoure le même mot en cursive."
+      "fr": "Regarde le mot en script. Entoure le même mot en cursive.",
+      "it": "Stampato minuscolo e corsivo: trova la stessa parola."
     },
     "3": {
       "en": "Look at the word in cursive. Circle it twice: in capitals and in print.",
-      "fr": "Regarde le mot en cursive. Entoure-le deux fois : en capitales et en script."
+      "fr": "Regarde le mot en cursive. Entoure-le deux fois : en capitales et en script.",
+      "it": "Le parole si somigliano: trova la stessa parola."
     }
   },
   "K-116": {
     "1": {
       "en": "Follow the letter with your finger. Circle it, trace it and go on.",
-      "fr": "Suis la lettre avec le doigt. Entoure-la, repasse-la, puis continue."
+      "fr": "Suis la lettre avec le doigt. Entoure-la, repasse-la, puis continue.",
+      "it": "Parti dal punto, ripassa le lettere e continua."
     },
     "2": {
       "en": "Circle the letter. Write it, starting at each dot.",
-      "fr": "Entoure la lettre demandée. Écris ensuite à partir de chaque point."
+      "fr": "Entoure la lettre demandée. Écris ensuite à partir de chaque point.",
+      "it": "Unisci le lettere, leggi e scrivi le parole."
     },
     "3": {
       "en": "How many times do you see the letter? Circle the number. Write the pattern.",
-      "fr": "Combien de fois vois-tu la lettre ? Entoure le chiffre. Écris la suite."
+      "fr": "Combien de fois vois-tu la lettre ? Entoure le chiffre. Écris la suite.",
+      "it": "Dallo stampato al corsivo: leggi e scrivi."
     }
   },
   "K-117": {
     "1": {
       "en": "Follow the model with your finger. Trace it, then write on.",
-      "fr": "Suis le modèle avec le doigt. Repasse, puis continue sans lever le crayon."
+      "fr": "Suis le modèle avec le doigt. Repasse, puis continue sans lever le crayon.",
+      "it": "Parti dal punto, ripassa le lettere e continua."
     },
     "2": {
       "en": "Circle the same letters in cursive. Then write the line.",
-      "fr": "Retrouve le modèle en cursive et entoure-le. Écris ensuite à partir des points."
+      "fr": "Retrouve le modèle en cursive et entoure-le. Écris ensuite à partir des points.",
+      "it": "Unisci le lettere e metti i punti e i tagli alla fine."
     },
     "3": {
       "en": "Circle the same letters in cursive. Then write without tracing.",
-      "fr": "Retrouve le modèle en cursive et entoure-le. Écris ensuite sans repasser."
+      "fr": "Retrouve le modèle en cursive et entoure-le. Écris ensuite sans repasser.",
+      "it": "Dallo stampato al corsivo: parole e una frase."
     }
   },
   "K-118": {
@@ -40336,19 +40450,22 @@
       "en": "Find the twin letters in the word.",
       "no": "Finn de to like bokstavene i ordet.",
       "fi": "Sano sana ja väritä kaksi samaa kirjainta.",
-      "da": "Find de to ens bogstaver, og læs ordene."
+      "da": "Find de to ens bogstaver, og læs ordene.",
+      "it": "Senti la doppia? Ascolta e scegli."
     },
     "2": {
       "en": "How is the word written? Choose and write.",
       "no": "Hvordan skriver vi ordet? Velg og skriv.",
       "fi": "Valitse oikein kirjoitettu sana ja kirjoita se.",
-      "da": "Læs ordene, og find dem med to ens bogstaver."
+      "da": "Læs ordene, og find dem med to ens bogstaver.",
+      "it": "Quale doppia manca? Completa e dividi in sillabe."
     },
     "3": {
       "en": "Write the words, one letter in each box.",
       "no": "Skriv ordene, én bokstav i hver rute.",
       "fi": "Kuuntele tarkasti ja kirjoita sana kirjain kerrallaan.",
-      "da": "Skriv ord med to ens bogstaver."
+      "da": "Skriv ord med to ens bogstaver.",
+      "it": "Una lettera o due? Guarda, leggi e scrivi."
     }
   },
   "G1-171": {
@@ -47076,48 +47193,57 @@
     "1": {
       "en": "Say the rhyme and clap the beat.",
       "fi": "Sano loru ja taputa sen tahdissa.",
-      "da": "Sig remsen, klap, og tæl klappene."
+      "da": "Sig remsen, klap, og tæl klappene.",
+      "it": "Ascolta la conta, ripetila e trova la rima."
     },
     "2": {
       "en": "Say the rhyme and point: who does it end on?",
       "fi": "Sano loru ja osoita: kehen se päättyy?",
-      "da": "Sig remsen, og tæl rundt i kredsen."
+      "da": "Sig remsen, og tæl rundt i kredsen.",
+      "it": "Una parola, un bambino: a chi tocca?"
     },
     "3": {
       "en": "Count the beats and collect an old rhyme at home or at school.",
       "fi": "Laske lorun taputukset ja etsi vanha loru kotoa tai koulusta.",
-      "da": "Tæl klappene, og find en gammel remse."
+      "da": "Tæl klappene, og find en gammel remse.",
+      "it": "Cambia le parole e inventa una conta."
     }
   },
   "G1-003": {
     "1": {
       "en": "Listen to the riddle and find the picture.",
       "fi": "Kuuntele arvoitus ja etsi vastaus kuvista.",
-      "da": "Lyt til gåden, og find svaret."
+      "da": "Lyt til gåden, og find svaret.",
+      "it": "Ascolta e cerchia la figura giusta."
     },
     "2": {
       "en": "Read the riddle and find its picture.",
       "fi": "Lue arvoitus ja etsi sen kuva.",
-      "da": "Læs gåden, og find det billede, der passer."
+      "da": "Læs gåden, og find det billede, der passer.",
+      "it": "Ascolta e scrivi la prima lettera."
     },
     "3": {
       "en": "Solve riddles and make up your own.",
       "fi": "Ratkaise arvoituksia ja tee omasi.",
-      "da": "Læs, gæt, og skriv din egen gåde."
+      "da": "Læs, gæt, og skriv din egen gåde.",
+      "it": "Scegli gli indizi e inventa un indovinello."
     }
   },
   "G1-005": {
     "1": {
       "en": "Listen: is the sound short or long?",
-      "fi": "Kuuntele, onko äänne lyhyt vai pitkä."
+      "fi": "Kuuntele, onko äänne lyhyt vai pitkä.",
+      "it": "Leggi e ascolta: quale parola è?"
     },
     "2": {
       "en": "Choose the word that fits the picture and write it.",
-      "fi": "Valitse kuvaan sopiva sana ja kirjoita se."
+      "fi": "Valitse kuvaan sopiva sana ja kirjoita se.",
+      "it": "Scrivi la parola: una lettera o due?"
     },
     "3": {
       "en": "Listen to the clue and write the right word.",
-      "fi": "Kuuntele vihje ja kirjoita oikea sana."
+      "fi": "Kuuntele vihje ja kirjoita oikea sana.",
+      "it": "Quale parola serve alla frase?"
     }
   },
   "G1-008": {
@@ -48786,6 +48912,17 @@
     "3": {
       "en": "What is fair? Compare then and now, and write a law.",
       "da": "Hvad er fair? Skriv en lov til klassen, og sæt ring om."
+    }
+  },
+  "G1-186": {
+    "1": {
+      "it": "Guarda la cucina e scegli: c’è o ci sono."
+    },
+    "2": {
+      "it": "Vero o falso? Guarda e correggi le frasi."
+    },
+    "3": {
+      "it": "Guarda la classe e scrivi che cosa c’è."
     }
   }
 }

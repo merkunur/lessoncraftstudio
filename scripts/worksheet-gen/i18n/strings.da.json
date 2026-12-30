@@ -6530,7 +6530,7 @@
   },
   "G3-266": {
     "title": "Lav en tegneserie af en fabel",
-    "instruction": "Læs fablen, sæt ruderne i orden, og tegn."
+    "instruction": "Læs fablen, sæt ruderne i rækkefølge, og tegn."
   },
   "G3-783": {
     "title": "Lav en plakat med ord og billede",
@@ -7801,121 +7801,33 @@
     "title": "Flaget, kongen og dronningen",
     "instruction": "Hvilket flag er dansk? Sæt kryds. Farv flaget. Hvad er rigtigt? Sæt kryds."
   },
-  "G1-023": {
-    "title": "Ramadan og eid al-fitr",
-    "instruction": "Hør om Aya og Yusuf. Skriv 1, 2, 3 og 4. Rigtigt eller forkert? Sæt ring om."
-  },
-  "G1-025": {
-    "title": "Moses: fra sivkurven til friheden",
-    "instruction": "Hør fortællingen. Skriv 1, 2, 3 og 4. Rigtigt eller forkert? Sæt ring om."
-  },
-  "G1-667": {
-    "title": "Arbejde og løn",
-    "instruction": "Får man løn for det? Sæt ring om. Tegn, hvordan du hjælper."
-  },
-  "G2-027": {
-    "title": "Når nogen er død: sorg og minder",
-    "instruction": "Er det en god måde at trøste på? Sæt ring om. Tegn et godt minde."
-  },
-  "G2-030": {
-    "title": "Abraham: én fortælling, tre religioner",
-    "instruction": "Hør fortællingen. Skriv 1, 2, 3 og 4. Rigtigt eller forkert? Sæt ring om."
-  },
-  "G2-032": {
-    "title": "Den gyldne regel",
-    "instruction": "Følger du den gyldne regel? Sæt ring om. Tegn."
-  },
-  "G2-033": {
-    "title": "Skolen for hundrede år siden",
-    "instruction": "Hvilket bogstav har tingen? Skriv. Hvad er rigtigt? Sæt ring om."
-  },
-  "G2-097": {
-    "title": "Alle kroppe er forskellige og vokser på hver sin måde",
-    "instruction": "Se på børnene. Hvad er rigtigt? Sæt ring om. Tegn, hvad din krop kan."
-  },
-  "G2-117": {
-    "title": "På cykel: cykelsti, klokke og tegn med armen",
-    "instruction": "Hvad viser barnet med armen? Træk streger. Er det sikkert? Sæt ring om."
-  },
-  "G2-125": {
-    "title": "Et løfte og tillid",
-    "instruction": "Er det et løfte? Sæt ring om. Skriv et løfte, du kan holde."
-  },
-  "G2-126": {
-    "title": "Dåb, konfirmation, bryllup og begravelse",
-    "instruction": "Hvad sker først i livet? Skriv 1, 2, 3 og 4. Hvad er det? Sæt kryds."
-  },
-  "G2-138": {
-    "title": "Når en rettighed bliver brudt: Hvem siger jeg det til?",
-    "instruction": "Hvilken rettighed er det? Træk streger. Hvem kan hjælpe? Sæt kryds."
-  },
-  "G2-139": {
-    "title": "Hjemme i 1960’erne",
-    "instruction": "Hvilket bogstav har tingen? Skriv. Fandtes det dengang? Sæt ring om."
-  },
-  "G2-190": {
-    "title": "Interview: Hvad laver du på arbejde?",
-    "instruction": "Træk streger. Interview en voksen. Skriv svarene. Sæt kryds. Tegn."
-  },
-  "G2-191": {
-    "title": "Pinse: ild, vind og mange sprog",
-    "instruction": "Hør fortællingen. Farv. Hvilken fest kommer først? Skriv 1 til 4. Sæt kryds."
-  },
-  "G2-192": {
-    "title": "Zakæus i træet",
-    "instruction": "Hør fortællingen. Skriv 1, 2 og 3. Rigtigt eller forkert? Sæt ring om."
-  },
-  "G2-193": {
-    "title": "Den barmhjertige samaritaner",
-    "instruction": "Hør fortællingen. Skriv 1, 2, 3 og 4. Er det en hjælp? Sæt ring om."
-  },
-  "G2-194": {
-    "title": "Krybbespillet: Vi spiller juleevangeliet",
-    "instruction": "Hvem siger det? Træk streger. Tegn et kostume."
-  },
-  "G2-195": {
-    "title": "»Dejlig er den himmel blå«: de vise mænd og stjernen",
-    "instruction": "Hør fortællingen. Skriv 1, 2 og 3. Tegn en stjerne med et godt ønske."
-  },
-  "G2-196": {
-    "title": "Jonas og hvalen",
-    "instruction": "Hør fortællingen. Skriv 1, 2 og 3. Tegn, hvad Jonas ser i maven."
-  },
-  "G2-197": {
-    "title": "Josef og hans brødre",
-    "instruction": "Hør fortællingen. Skriv 1, 2, 3 og 4. Rigtigt eller forkert? Sæt ring om."
-  },
-  "G2-198": {
-    "title": "Når ulykken sker: fire trin",
-    "instruction": "Hvad gør man først? Skriv 1, 2, 3 og 4. Er det klogt? Sæt ring om."
-  },
   "G2-614": {
     "title": "Min mening, din mening: klassens aftale",
     "instruction": "Hjælper det, når klassen laver en aftale? Sæt ring om. Skriv din mening."
+  },
+  "G2-747": {
+    "title": "Flertallet bestemmer. Og de andre?",
+    "instruction": "Se på stemmerne. Sæt kryds. Er vi gode mod mindretallet? Sæt ring om."
   },
   "G2-615": {
     "title": "Love, vi alle følger",
     "instruction": "En lov eller en regel derhjemme? Sæt ring om. Hvad er rigtigt? Sæt kryds."
   },
-  "G2-620": {
-    "title": "Lys i mørket: fester om vinteren",
-    "instruction": "Hvilken fest er det? Sæt kryds. Tegn noget, der lyser."
+  "G2-748": {
+    "title": "Alle er lige meget værd",
+    "instruction": "Viser vi, at alle er lige meget værd? Sæt ring om. Skriv en sætning."
   },
-  "G2-625": {
-    "title": "Spørgsmål til et gammelt billede",
-    "instruction": "Se på billedet. Hvad er rigtigt? Sæt ring om. Skriv et spørgsmål til billedet."
+  "G2-138": {
+    "title": "Når en rettighed bliver brudt: Hvem siger jeg det til?",
+    "instruction": "Hvilken rettighed er det? Træk streger. Hvem kan hjælpe? Sæt kryds."
   },
-  "G2-627": {
-    "title": "Redskaber og evner i arbejdet",
-    "instruction": "Hvem bruger det? Træk streger. Redskab eller evne? Sæt kryds."
+  "G2-817": {
+    "title": "Sladre eller sige det til en voksen?",
+    "instruction": "Sladrer man, eller henter man hjælp? Sæt ring om. Hvad er rigtigt? Sæt kryds."
   },
-  "G2-676": {
-    "title": "Lommepenge: Har jeg nok?",
-    "instruction": "Har du penge nok? Sæt ring om. Hvad er rigtigt? Sæt kryds."
-  },
-  "G2-677": {
-    "title": "Reklamedetektiven",
-    "instruction": "Er det en reklame? Sæt ring om. Hvad er rigtigt? Sæt kryds. Tegn."
+  "G2-117": {
+    "title": "På cykel: cykelsti, klokke og tegn med armen",
+    "instruction": "Hvad viser barnet med armen? Træk streger. Er det sikkert? Sæt ring om."
   },
   "G2-680": {
     "title": "Sikker med bussen",
@@ -7933,33 +7845,73 @@
     "title": "Når du ringer 1-1-2",
     "instruction": "Skal man ringe 1-1-2? Sæt ring om. Hvilket svar passer? Træk streger."
   },
-  "G2-747": {
-    "title": "Flertallet bestemmer. Og de andre?",
-    "instruction": "Se på stemmerne. Sæt kryds. Er vi gode mod mindretallet? Sæt ring om."
+  "G2-198": {
+    "title": "Når ulykken sker: fire trin",
+    "instruction": "Hvad gør man først? Skriv 1, 2, 3 og 4. Er det klogt? Sæt ring om."
   },
-  "G2-748": {
-    "title": "Alle er lige meget værd",
-    "instruction": "Viser vi, at alle er lige meget værd? Sæt ring om. Skriv en sætning."
+  "G2-030": {
+    "title": "Abraham: én fortælling, tre religioner",
+    "instruction": "Hør fortællingen. Skriv 1, 2, 3 og 4. Rigtigt eller forkert? Sæt ring om."
+  },
+  "G2-197": {
+    "title": "Josef og hans brødre",
+    "instruction": "Hør fortællingen. Skriv 1, 2, 3 og 4. Rigtigt eller forkert? Sæt ring om."
+  },
+  "G1-025": {
+    "title": "Moses: fra sivkurven til friheden",
+    "instruction": "Hør fortællingen. Skriv 1, 2, 3 og 4. Rigtigt eller forkert? Sæt ring om."
+  },
+  "G2-196": {
+    "title": "Jonas og hvalen",
+    "instruction": "Hør fortællingen. Skriv 1, 2 og 3. Tegn, hvad Jonas ser i maven."
   },
   "G2-750": {
     "title": "Hvem hører til hvilken fortælling?",
     "instruction": "Hvem hører til billedet? Træk streger. Hvem er det? Sæt kryds."
   },
-  "G2-751": {
-    "title": "Kristendom, jødedom og islam: bygning, bog og tegn",
-    "instruction": "Hvilken religion hører det til? Sæt kryds. Hvor mødes de? Træk streger."
+  "G2-625": {
+    "title": "Spørgsmål til et gammelt billede",
+    "instruction": "Se på billedet. Hvad er rigtigt? Sæt ring om. Skriv et spørgsmål til billedet."
   },
-  "G2-752": {
-    "title": "Den gamle kirke fortæller",
-    "instruction": "Se på kirken. Hvilket bogstav har tingen? Skriv. Hvad er rigtigt? Sæt ring om."
+  "G2-139": {
+    "title": "Hjemme i 1960’erne",
+    "instruction": "Hvilket bogstav har tingen? Skriv. Fandtes det dengang? Sæt ring om."
+  },
+  "G2-033": {
+    "title": "Skolen for hundrede år siden",
+    "instruction": "Hvilket bogstav har tingen? Skriv. Hvad er rigtigt? Sæt ring om."
+  },
+  "G2-830": {
+    "title": "Teknik før og nu",
+    "instruction": "Hvad brugte man før, og hvad nu? Træk streger. Hvad er rigtigt? Sæt kryds."
   },
   "G2-754": {
     "title": "Penge før og nu: fra bytte til mobil",
     "instruction": "Hvad kom først? Skriv 1, 2, 3 og 4. Er det penge i dag? Sæt ring om."
   },
-  "G2-757": {
-    "title": "Sommerfest i klubben: Hvem gør hvad?",
-    "instruction": "Hvad bruger man tingen til? Træk streger. Hvad er rigtigt? Sæt ring om."
+  "G2-912": {
+    "title": "Vi laver en tidslinje",
+    "instruction": "Se på tidslinjen. Hvad kom først? Sæt kryds. Skriv på din egen tidslinje."
+  },
+  "G2-027": {
+    "title": "Når nogen er død: sorg og minder",
+    "instruction": "Er det en god måde at trøste på? Sæt ring om. Tegn et godt minde."
+  },
+  "G2-620": {
+    "title": "Lys i mørket: fester om vinteren",
+    "instruction": "Hvilken fest er det? Sæt kryds. Tegn noget, der lyser."
+  },
+  "G2-195": {
+    "title": "»Dejlig er den himmel blå«: de vise mænd og stjernen",
+    "instruction": "Hør fortællingen. Skriv 1, 2 og 3. Tegn en stjerne med et godt ønske."
+  },
+  "G2-194": {
+    "title": "Krybbespillet: Vi spiller juleevangeliet",
+    "instruction": "Hvem siger det? Træk streger. Tegn et kostume."
+  },
+  "G2-810": {
+    "title": "En god ven, og hvordan vi bliver venner igen",
+    "instruction": "Er det en god ven? Sæt ring om. Hvad sker først? Skriv 1 til 4."
   },
   "G2-808": {
     "title": "Jeg-sætninger: Sig, hvad du har brug for",
@@ -7969,9 +7921,9 @@
     "title": "Hvordan har den anden det?",
     "instruction": "Hvordan har barnet det? Træk streger. Sæt kryds."
   },
-  "G2-810": {
-    "title": "En god ven, og hvordan vi bliver venner igen",
-    "instruction": "Er det en god ven? Sæt ring om. Hvad sker først? Skriv 1 til 4."
+  "G2-097": {
+    "title": "Alle kroppe er forskellige og vokser på hver sin måde",
+    "instruction": "Se på børnene. Hvad er rigtigt? Sæt ring om. Tegn, hvad din krop kan."
   },
   "G2-815": {
     "title": "To voksne, jeg kan tale med",
@@ -7981,201 +7933,78 @@
     "title": "På nettet: Hvad svarer jeg?",
     "instruction": "Må du dele det med en fremmed på nettet? Sæt ring om. Hvad gør du? Sæt kryds."
   },
-  "G2-817": {
-    "title": "Sladre eller sige det til en voksen?",
-    "instruction": "Sladrer man, eller henter man hjælp? Sæt ring om. Hvad er rigtigt? Sæt kryds."
+  "G2-193": {
+    "title": "Den barmhjertige samaritaner",
+    "instruction": "Hør fortællingen. Skriv 1, 2, 3 og 4. Er det en hjælp? Sæt ring om."
   },
-  "G2-830": {
-    "title": "Teknik før og nu",
-    "instruction": "Hvad brugte man før, og hvad nu? Træk streger. Hvad er rigtigt? Sæt kryds."
+  "G2-192": {
+    "title": "Zakæus i træet",
+    "instruction": "Hør fortællingen. Skriv 1, 2 og 3. Rigtigt eller forkert? Sæt ring om."
+  },
+  "G2-032": {
+    "title": "Den gyldne regel",
+    "instruction": "Følger du den gyldne regel? Sæt ring om. Tegn."
+  },
+  "G2-125": {
+    "title": "Et løfte og tillid",
+    "instruction": "Er det et løfte? Sæt ring om. Skriv et løfte, du kan holde."
+  },
+  "G2-676": {
+    "title": "Lommepenge: Har jeg nok?",
+    "instruction": "Har du penge nok? Sæt ring om. Hvad er rigtigt? Sæt kryds."
+  },
+  "G2-677": {
+    "title": "Reklamedetektiven",
+    "instruction": "Er det en reklame? Sæt ring om. Hvad er rigtigt? Sæt kryds. Tegn."
   },
   "G2-906": {
     "title": "Byttedag og loppemarked i klassen",
     "instruction": "Kan du tage det med? Sæt ring om. Hvad gør vi først? Skriv 1 til 4."
   },
-  "G2-912": {
-    "title": "Vi laver en tidslinje",
-    "instruction": "Se på tidslinjen. Hvad kom først? Sæt kryds. Skriv på din egen tidslinje."
+  "G1-667": {
+    "title": "Arbejde og løn",
+    "instruction": "Får man løn for det? Sæt ring om. Tegn, hvordan du hjælper."
   },
-  "G1-156": {
-    "title": "Køkkenvægten: hvad er tungest?",
-    "instruction": "Vej tingene. Klip billederne ud, og læg dem fra let til tung.",
-    "printTitle": "Køkkenvægten: hvad er tungest?"
+  "G2-627": {
+    "title": "Redskaber og evner i arbejdet",
+    "instruction": "Hvem bruger det? Træk streger. Redskab eller evne? Sæt kryds."
   },
-  "G1-159": {
-    "title": "Gækkebrevet: gæt, hvem jeg er",
-    "instruction": "Fold på de stiplede streger, og klip ad de orange. Sæt prikker for dit navn.",
-    "printTitle": "Gækkebrevet: gæt, hvem jeg er"
+  "G2-757": {
+    "title": "Sommerfest i klubben: Hvem gør hvad?",
+    "instruction": "Hvad bruger man tingen til? Træk streger. Hvad er rigtigt? Sæt ring om."
   },
-  "K-003": {
-    "title": "Hvem går sådan?",
-    "instruction": "Hvem går sådan? Lyt, prøv, og sæt ring."
+  "G2-190": {
+    "title": "Interview: Hvad laver du på arbejde?",
+    "instruction": "Træk streger. Interview en voksen. Skriv svarene. Sæt kryds. Tegn."
   },
-  "K-051": {
-    "title": "Er der noget i den tomme pose?",
-    "instruction": "Hvad er fyldt med luft? Sæt ring om det hele."
+  "G2-126": {
+    "title": "Dåb, konfirmation, bryllup og begravelse",
+    "instruction": "Hvad sker først i livet? Skriv 1, 2, 3 og 4. Hvad er det? Sæt kryds."
   },
-  "K-071": {
-    "title": "Et hus til de små dyr",
-    "instruction": "Hvor bor dyret? Tegn en streg fra dyret til dets hus."
+  "G2-752": {
+    "title": "Den gamle kirke fortæller",
+    "instruction": "Se på kirken. Hvilket bogstav har tingen? Skriv. Hvad er rigtigt? Sæt ring om."
   },
-  "K-091": {
-    "title": "Hvornår har du fødselsdag?",
-    "instruction": "Hvornår har du fødselsdag? Farv ringen under årstiden. Tegn dig selv på dagen."
+  "G2-191": {
+    "title": "Pinse: ild, vind og mange sprog",
+    "instruction": "Hør fortællingen. Farv. Hvilken fest kommer først? Skriv 1 til 4. Sæt kryds."
   },
-  "K-096": {
-    "title": "Hvad laver kroppen, når jeg løber?",
-    "instruction": "Hvornår banker hjertet hurtigt? Sæt ring om det hele."
+  "G1-023": {
+    "title": "Ramadan og eid al-fitr",
+    "instruction": "Hør om Aya og Yusuf. Skriv 1, 2, 3 og 4. Rigtigt eller forkert? Sæt ring om."
   },
-  "K-100": {
-    "title": "Vi finder på en leg",
-    "instruction": "Vælg to ting, og find på en leg. Tegn den."
-  },
-  "K-101": {
-    "title": "Ud i al slags vejr",
-    "instruction": "Hvad skal med ud i det vejr? Tegn en streg."
-  },
-  "K-112": {
-    "title": "Hvem siger det i eventyret?",
-    "instruction": "Hvem eller hvad er det? Lyt, og sæt ring om en af de tre."
-  },
-  "K-121": {
-    "title": "Hvem er med i eventyret?",
-    "instruction": "Hvem og hvad er med i eventyret? Sæt ring om alle tre."
-  },
-  "K-131": {
-    "title": "Spiren vokser hver dag",
-    "instruction": "Hvordan vokser planten? Klip ud, og læg billederne i rækkefølge."
-  },
-  "K-134": {
-    "title": "Hæld fra det høje glas til det brede",
-    "instruction": "Er der lige meget vand i de to glas? Sæt ring om tommel op eller tommel ned."
+  "G2-751": {
+    "title": "Kristendom, jødedom og islam: bygning, bog og tegn",
+    "instruction": "Hvilken religion hører det til? Sæt kryds. Hvor mødes de? Træk streger."
   },
   "K-143": {
     "title": "Luciaoptoget: hvor mange går med?",
     "instruction": "Hvor mange er der? Farv en ring for hver.",
     "printTitle": "Luciaoptoget: hvor mange går med?"
   },
-  "K-147": {
-    "title": "Blomsterkransen: hvad kommer nu?",
-    "instruction": "Farv blomster på de tomme pladser, så mønstret fortsætter.",
-    "printTitle": "Blomsterkransen: hvad kommer nu?"
-  },
-  "K-149": {
-    "title": "Min krog og mit billede",
-    "instruction": "Hvor skal tingene hænge? Tegn en streg til krogen med det samme billede."
-  },
-  "K-150": {
-    "title": "Hvor mange fugle er der på foderbrættet?",
-    "instruction": "Tæl hver slags fugl. Farv en ring for hver."
-  },
-  "K-152": {
-    "title": "Motorikbanen: over, under og igennem",
-    "instruction": "Hvordan skal banen være? Klip ud, og læg billederne, som I vil have dem.",
-    "printTitle": "Motorikbanen: over, under og igennem"
-  },
   "K-155": {
     "title": "Sangen i billeder",
     "instruction": "Syng sangen. Klip billederne ud, og læg dem i sangens rækkefølge."
-  },
-  "K-164": {
-    "title": "Et plaster, der er langt nok",
-    "instruction": "Er plastret langt nok? Sæt ring om tommel op eller tommel ned."
-  },
-  "K-176": {
-    "title": "Kig først, vær med bagefter",
-    "instruction": "Hvordan vil du gerne begynde? Farv en ring."
-  },
-  "K-182": {
-    "title": "Striber og prikker: mønstre omkring os",
-    "instruction": "Se på mønstret, og sig det højt. Hvad passer til det? Sæt ring.",
-    "printTitle": "Striber og prikker: mønstre omkring os"
-  },
-  "K-183": {
-    "title": "Et skattekort til en ven",
-    "instruction": "Lyt til vejen. Klip ud, og læg stederne i rækkefølge."
-  },
-  "K-215": {
-    "title": "Jeg har en næse, og grisen har en tryne",
-    "instruction": "Hvem har hvilken næse? Tegn en streg."
-  },
-  "K-691": {
-    "title": "Hvem spiser hvad?",
-    "instruction": "Hvad spiser dyret? Lyt, og sæt ring om maden."
-  },
-  "K-700": {
-    "title": "Hvad flyder på vandet?",
-    "instruction": "Hvad flyder på vandet? Sæt ring om alt det, der flyder."
-  },
-  "K-704": {
-    "title": "Red isterningen fra solen",
-    "instruction": "Hvor smelter isen hurtigst? Sæt ring."
-  },
-  "K-713": {
-    "title": "Din tur, min tur",
-    "instruction": "Hvem har tur nu, bagefter og til sidst? Lyt, og sæt ring."
-  },
-  "K-717": {
-    "title": "Jeg vælger det til, og jeg vælger det fra",
-    "instruction": "Hvad vælger du til, og hvad vælger du fra? Farv en tommel ved hvert billede."
-  },
-  "K-726": {
-    "title": "Vi stemmer om dagens sang",
-    "instruction": "Hvilken sang vil du synge? Farv én ring over billedet."
-  },
-  "K-727": {
-    "title": "Hvad kan rumme mest?",
-    "instruction": "Hvor kan der være mindst, og hvor kan der være mest? Klip ud, og læg i rækkefølge."
-  },
-  "K-749": {
-    "title": "Et tårn og en bro",
-    "instruction": "Hvor mange klodser skal der bruges? Farv en ring for hver."
-  },
-  "K-769": {
-    "title": "Min plan, og hvordan det gik",
-    "instruction": "Hvad vil du bruge først, så og til sidst? Klip ud, og læg billederne."
-  },
-  "K-772": {
-    "title": "En, to, tre på mange sprog",
-    "instruction": "Lyt til tallet på et andet sprog. Hvor mange er det? Sæt ring."
-  },
-  "K-779": {
-    "title": "Mad, jeg har smagt",
-    "instruction": "Hvad kan du godt lide? Farv ringe. Tegn noget andet, du godt kan lide."
-  },
-  "K-781": {
-    "title": "Vi dækker op til fest: er der nok?",
-    "instruction": "Er der nok til alle? Sæt ring om tommel op eller tommel ned.",
-    "printTitle": "Vi dækker op til fest: er der nok?"
-  },
-  "K-784": {
-    "title": "Vi bygger vores egne instrumenter",
-    "instruction": "Hvad er instrumentet lavet af? Tegn en streg."
-  },
-  "K-796": {
-    "title": "Opskriften i billeder",
-    "instruction": "Hvad gør vi først? Klip ud, og læg billederne i rækkefølge."
-  },
-  "K-855": {
-    "title": "Samme rim på to sprog",
-    "instruction": "Hvilket af de tre ord rimer? Sig dem alle, og sæt ring."
-  },
-  "K-890": {
-    "title": "Det fandt vi ud af",
-    "instruction": "Tegn, hvad du troede. Tegn så, hvad der skete."
-  },
-  "K-927": {
-    "title": "Min hånd kan fortælle",
-    "instruction": "Fortæl med hele hånden. Tegn lidt i hver cirkel."
-  },
-  "K-984": {
-    "title": "Høstbordet: hvor mange er der?",
-    "instruction": "Tæl hver slags. Farv en ring for hver.",
-    "printTitle": "Høstbordet: hvor mange er der?"
-  },
-  "K-986": {
-    "title": "Lanterner på række",
-    "instruction": "Farv de hvide lanterner, så rækken går videre."
   },
   "K-987": {
     "title": "Vi bager småkager til jul",
@@ -8185,6 +8014,10 @@
     "title": "Adventskransen: hvor mange lys er tændt?",
     "instruction": "Hvor mange lys er tændt? Tegn en streg til kortet med lige så mange prikker.",
     "printTitle": "Adventskransen: hvor mange lys er tændt?"
+  },
+  "K-986": {
+    "title": "Lanterner på række",
+    "instruction": "Farv de hvide lanterner, så rækken går videre."
   },
   "K-989": {
     "title": "Hvilke støvler hører sammen?",
@@ -8199,6 +8032,14 @@
     "instruction": "Hvad skal på først? Klip billederne ud, og læg dem i rækkefølge.",
     "printTitle": "Flyverdragten: hvad skal på først?"
   },
+  "K-150": {
+    "title": "Hvor mange fugle er der på foderbrættet?",
+    "instruction": "Tæl hver slags fugl. Farv en ring for hver."
+  },
+  "K-691": {
+    "title": "Hvem spiser hvad?",
+    "instruction": "Hvad spiser dyret? Lyt, og sæt ring om maden."
+  },
   "K-992": {
     "title": "Masken mangler sin anden halvdel",
     "instruction": "Farv den anden halvdel, så begge sider er ens."
@@ -8207,47 +8048,222 @@
     "title": "Fastelavnens ord",
     "instruction": "Lyt til hele gåden. Hvilket af de tre billeder passer? Sæt ring."
   },
-  "K-994": {
-    "title": "Hvad bruger brandfolkene?",
-    "instruction": "Hvad er det? Lyt, og sæt ring."
+  "K-003": {
+    "title": "Hvem går sådan?",
+    "instruction": "Hvem går sådan? Lyt, prøv, og sæt ring."
   },
   "K-995": {
     "title": "Æg med mønster",
     "instruction": "Mønstret går ned ad ægget. Tegn videre i de tomme bånd."
   },
-  "G1-635": {
-    "title": "Min månedagbog: Hvordan ser den ud i aften?",
-    "instruction": "Hvad hedder den? Forbind. Tegn Månen. Sæt ring om.",
-    "printTitle": "Min månedagbog: Hvordan ser den ud i aften?"
+  "K-091": {
+    "title": "Hvornår har du fødselsdag?",
+    "instruction": "Hvornår har du fødselsdag? Farv ringen under årstiden. Tegn dig selv på dagen."
+  },
+  "K-781": {
+    "title": "Vi dækker op til fest: er der nok?",
+    "instruction": "Er der nok til alle? Sæt ring om tommel op eller tommel ned.",
+    "printTitle": "Vi dækker op til fest: er der nok?"
+  },
+  "K-147": {
+    "title": "Blomsterkransen: hvad kommer nu?",
+    "instruction": "Farv blomster på de tomme pladser, så mønstret fortsætter.",
+    "printTitle": "Blomsterkransen: hvad kommer nu?"
+  },
+  "K-726": {
+    "title": "Vi stemmer om dagens sang",
+    "instruction": "Hvilken sang vil du synge? Farv én ring over billedet."
+  },
+  "K-112": {
+    "title": "Hvem siger det i eventyret?",
+    "instruction": "Hvem eller hvad er det? Lyt, og sæt ring om en af de tre."
+  },
+  "K-121": {
+    "title": "Hvem er med i eventyret?",
+    "instruction": "Hvem og hvad er med i eventyret? Sæt ring om alle tre."
+  },
+  "K-772": {
+    "title": "En, to, tre på mange sprog",
+    "instruction": "Lyt til tallet på et andet sprog. Hvor mange er det? Sæt ring."
+  },
+  "K-779": {
+    "title": "Mad, jeg har smagt",
+    "instruction": "Hvad kan du godt lide? Farv ringe. Tegn noget andet, du godt kan lide."
+  },
+  "K-855": {
+    "title": "Samme rim på to sprog",
+    "instruction": "Hvilket af de tre ord rimer? Sig dem alle, og sæt ring."
+  },
+  "K-149": {
+    "title": "Min krog og mit billede",
+    "instruction": "Hvor skal tingene hænge? Tegn en streg til krogen med det samme billede."
+  },
+  "K-071": {
+    "title": "Et hus til de små dyr",
+    "instruction": "Hvor bor dyret? Tegn en streg fra dyret til dets hus."
+  },
+  "K-131": {
+    "title": "Spiren vokser hver dag",
+    "instruction": "Hvordan vokser planten? Klip ud, og læg billederne i rækkefølge."
+  },
+  "K-890": {
+    "title": "Det fandt vi ud af",
+    "instruction": "Tegn, hvad du troede. Tegn så, hvad der skete."
+  },
+  "K-700": {
+    "title": "Hvad flyder på vandet?",
+    "instruction": "Hvad flyder på vandet? Sæt ring om alt det, der flyder."
+  },
+  "K-704": {
+    "title": "Red isterningen fra solen",
+    "instruction": "Hvor smelter isen hurtigst? Sæt ring."
+  },
+  "K-134": {
+    "title": "Hæld fra det høje glas til det brede",
+    "instruction": "Er der lige meget vand i de to glas? Sæt ring om tommel op eller tommel ned."
+  },
+  "K-051": {
+    "title": "Er der noget i den tomme pose?",
+    "instruction": "Hvad er fyldt med luft? Sæt ring om det hele."
+  },
+  "K-727": {
+    "title": "Hvad kan rumme mest?",
+    "instruction": "Hvor kan der være mindst, og hvor kan der være mest? Klip ud, og læg i rækkefølge."
+  },
+  "K-215": {
+    "title": "Jeg har en næse, og grisen har en tryne",
+    "instruction": "Hvem har hvilken næse? Tegn en streg."
+  },
+  "K-101": {
+    "title": "Ud i al slags vejr",
+    "instruction": "Hvad skal med ud i det vejr? Tegn en streg."
+  },
+  "K-994": {
+    "title": "Hvad bruger brandfolkene?",
+    "instruction": "Hvad er det? Lyt, og sæt ring."
+  },
+  "K-096": {
+    "title": "Hvad laver kroppen, når jeg løber?",
+    "instruction": "Hvornår banker hjertet hurtigt? Sæt ring om det hele."
+  },
+  "K-100": {
+    "title": "Vi finder på en leg",
+    "instruction": "Vælg to ting, og find på en leg. Tegn den."
+  },
+  "K-152": {
+    "title": "Motorikbanen: over, under og igennem",
+    "instruction": "Hvordan skal banen være? Klip ud, og læg billederne, som I vil have dem.",
+    "printTitle": "Motorikbanen: over, under og igennem"
+  },
+  "K-164": {
+    "title": "Et plaster, der er langt nok",
+    "instruction": "Er plastret langt nok? Sæt ring om tommel op eller tommel ned."
+  },
+  "K-182": {
+    "title": "Striber og prikker: mønstre omkring os",
+    "instruction": "Se på mønstret, og sig det højt. Hvad passer til det? Sæt ring.",
+    "printTitle": "Striber og prikker: mønstre omkring os"
+  },
+  "K-183": {
+    "title": "Et skattekort til en ven",
+    "instruction": "Lyt til vejen. Klip ud, og læg stederne i rækkefølge."
+  },
+  "K-713": {
+    "title": "Din tur, min tur",
+    "instruction": "Hvem har tur nu, bagefter og til sidst? Lyt, og sæt ring."
+  },
+  "K-717": {
+    "title": "Jeg vælger det til, og jeg vælger det fra",
+    "instruction": "Hvad vælger du til, og hvad vælger du fra? Farv en tommel ved hvert billede."
+  },
+  "K-749": {
+    "title": "Et tårn og en bro",
+    "instruction": "Hvor mange klodser skal der bruges? Farv en ring for hver."
+  },
+  "K-769": {
+    "title": "Min plan, og hvordan det gik",
+    "instruction": "Hvad vil du bruge først, så og til sidst? Klip ud, og læg billederne."
+  },
+  "K-784": {
+    "title": "Vi bygger vores egne instrumenter",
+    "instruction": "Hvad er instrumentet lavet af? Tegn en streg."
+  },
+  "K-796": {
+    "title": "Opskriften i billeder",
+    "instruction": "Hvad gør vi først? Klip ud, og læg billederne i rækkefølge."
+  },
+  "K-927": {
+    "title": "Min hånd kan fortælle",
+    "instruction": "Fortæl med hele hånden. Tegn lidt i hver cirkel."
+  },
+  "K-984": {
+    "title": "Høstbordet: hvor mange er der?",
+    "instruction": "Tæl hver slags. Farv en ring for hver.",
+    "printTitle": "Høstbordet: hvor mange er der?"
+  },
+  "G1-159": {
+    "title": "Gækkebrevet: gæt, hvem jeg er",
+    "instruction": "Fold på de stiplede streger, og klip ad de orange. Sæt prikker for dit navn.",
+    "printTitle": "Gækkebrevet: gæt, hvem jeg er"
+  },
+  "K-176": {
+    "title": "Kig først, vær med bagefter",
+    "instruction": "Hvordan vil du gerne begynde? Farv en ring."
+  },
+  "G1-156": {
+    "title": "Køkkenvægten: hvad er tungest?",
+    "instruction": "Vej tingene. Klip billederne ud, og læg dem fra let til tung.",
+    "printTitle": "Køkkenvægten: hvad er tungest?"
+  },
+  "G2-742": {
+    "title": "Artsjagt i skoven: Hvem finder vi?",
+    "instruction": "Led i skoven. Sæt kryds ved det, I finder. Tegn et fund.",
+    "printTitle": "Artsjagt i skoven: Hvem finder vi?"
   },
   "G2-017": {
     "title": "Hvem har været her? Gnavede kogler og andre spor",
     "instruction": "Hvem har lavet sporet? Forbind. Tegn et spor.",
     "printTitle": "Hvem har været her? Gnavede kogler og andre spor"
   },
-  "G2-018": {
-    "title": "Hjerne, hjerte, lunger og mave: Hvor sidder de?",
-    "instruction": "Find organet på billedet. Skriv bogstavet. Hvad laver det? Sæt kryds.",
-    "printTitle": "Hjerne, hjerte, lunger og mave: Hvor sidder de?"
+  "G2-698": {
+    "title": "Hvem spiser hvem? Fødekæder i skoven",
+    "instruction": "Hvem spiser hvem? Skriv 1, 2 og 3. Planter eller dyr? Sæt ring om.",
+    "printTitle": "Hvem spiser hvem? Fødekæder i skoven"
   },
-  "G2-019": {
-    "title": "Derfor sover vi: min søvn i en uge",
-    "instruction": "Læs skemaet, og sæt kryds. Skriv, hvordan du sov. Tegn.",
-    "printTitle": "Derfor sover vi: min søvn i en uge"
+  "G2-600": {
+    "title": "Frø på rejse",
+    "instruction": "Hvem eller hvad hjælper frøet? Sæt kryds. Er det rigtigt? Sæt ring om."
   },
   "G2-023": {
     "title": "Hvad rådner? Vi graver ned og graver op",
     "instruction": "Hvad gætter du? Sæt kryds. Tegn, når I har gravet op. Sæt ring om.",
     "printTitle": "Hvad rådner? Vi graver ned og graver op"
   },
-  "G2-028": {
-    "title": "Danmark og Norden",
-    "instruction": "Hvilket bogstav har landet? Skriv. Hvis flag er det? Sæt kryds."
+  "G3-718": {
+    "title": "Hvad er i sæson? Danske råvarer året rundt",
+    "instruction": "Gror det i Danmark? Sæt ring om. Hvor kommer det fra? Forbind.",
+    "printTitle": "Hvad er i sæson? Danske råvarer året rundt"
   },
-  "G2-063": {
-    "title": "Jeg måler mig selv: højde, fod og hånd",
-    "instruction": "Mål din hånd og din fod. Hvilket mål kan passe? Sæt kryds.",
-    "printTitle": "Jeg måler mig selv: højde, fod og hånd"
+  "G2-123": {
+    "title": "Fra ko til mælk, smør og ost",
+    "instruction": "Skriv 1, 2, 3 og 4. Er det lavet af mælk? Sæt ring om."
+  },
+  "G2-134": {
+    "title": "Vi laver grøntsagssuppe",
+    "instruction": "Skriv 1, 2, 3 og 4. Skal vi bruge det til suppen? Sæt ring om."
+  },
+  "G2-803": {
+    "title": "Hvad giver maden os?",
+    "instruction": "Læs boksen. Hvad giver maden? Sæt ring om. Tegn et måltid."
+  },
+  "G2-693": {
+    "title": "Mindre affald i spisepausen",
+    "instruction": "Kan det bruges mange gange? Sæt ring om. Hvad gør du? Sæt kryds."
+  },
+  "G2-018": {
+    "title": "Hjerne, hjerte, lunger og mave: Hvor sidder de?",
+    "instruction": "Find organet på billedet. Skriv bogstavet. Hvad laver det? Sæt kryds.",
+    "printTitle": "Hjerne, hjerte, lunger og mave: Hvor sidder de?"
   },
   "G2-064": {
     "title": "Mælketænder og blivende tænder",
@@ -8259,71 +8275,52 @@
     "instruction": "Find kronen, roden og emaljen. Skriv bogstavet. Sæt ring om.",
     "printTitle": "Inde i en tand: emalje og nerve"
   },
-  "G2-066": {
-    "title": "Vådt eller tørt? Bænkebideren vælger",
-    "instruction": "Tæl bænkebiderne, og skriv tallet. Sæt kryds. Sæt ring om.",
-    "printTitle": "Vådt eller tørt? Bænkebideren vælger"
+  "G2-063": {
+    "title": "Jeg måler mig selv: højde, fod og hånd",
+    "instruction": "Mål din hånd og din fod. Hvilket mål kan passe? Sæt kryds.",
+    "printTitle": "Jeg måler mig selv: højde, fod og hånd"
   },
   "G2-067": {
     "title": "Øje, øre, knurhår og følehorn: dyrenes sanser",
     "instruction": "Hvilken sans hører til? Forbind.",
     "printTitle": "Øje, øre, knurhår og følehorn: dyrenes sanser"
   },
-  "G2-071": {
-    "title": "Vindfløj: Hvor kommer vinden fra?",
-    "instruction": "Læs pilen. Hvor kommer vinden fra? Sæt kryds. Skriv 1 til 5.",
-    "printTitle": "Vindfløj: Hvor kommer vinden fra?"
+  "G2-884": {
+    "title": "Pas på dine sanser",
+    "instruction": "Hvad passer det på? Forbind. Er det godt for sanserne? Sæt ring om."
   },
-  "G2-073": {
-    "title": "Batteri eller stikkontakt?",
-    "instruction": "Batteri eller stikkontakt? Sæt kryds. Er det rigtigt? Sæt ring om."
+  "G1-635": {
+    "title": "Min månedagbog: Hvordan ser den ud i aften?",
+    "instruction": "Hvad hedder den? Forbind. Tegn Månen. Sæt ring om.",
+    "printTitle": "Min månedagbog: Hvordan ser den ud i aften?"
   },
-  "G2-115": {
-    "title": "Vindmøllen: Vinden arbejder",
-    "instruction": "Skriv bogstavet ved hver del. Hvad gør møllen? Sæt kryds."
-  },
-  "G2-116": {
-    "title": "Vi bygger et dige: Hold havet ude",
-    "instruction": "Skriv bogstavet ved hver del af diget. Er det rigtigt? Sæt ring om.",
-    "printTitle": "Vi bygger et dige: Hold havet ude"
-  },
-  "G2-118": {
-    "title": "Sikker ved vandet: baderåd",
-    "instruction": "Er det sikkert? Sæt ring om. Hvad tager du med? Sæt kryds."
-  },
-  "G2-123": {
-    "title": "Fra ko til mælk, smør og ost",
-    "instruction": "Skriv 1, 2, 3 og 4. Er det lavet af mælk? Sæt ring om."
+  "G2-136": {
+    "title": "Vejrvarsler: Passer det?",
+    "instruction": "Læs, hvad man sagde før. Sæt kryds. Se selv på vejret, og skriv."
   },
   "G2-133": {
     "title": "Forkølet, ondt i maven eller skoldkopper?",
     "instruction": "Hvad fejler barnet? Forbind. Hjælper det? Sæt ring om.",
     "printTitle": "Forkølet, ondt i maven eller skoldkopper?"
   },
-  "G2-134": {
-    "title": "Vi laver grøntsagssuppe",
-    "instruction": "Skriv 1, 2, 3 og 4. Skal vi bruge det til suppen? Sæt ring om."
+  "G2-800": {
+    "title": "Smitte og vacciner",
+    "instruction": "Stopper eller spreder det smitten? Sæt ring om. Skriv 1 til 5."
   },
-  "G2-136": {
-    "title": "Vejrvarsler: Passer det?",
-    "instruction": "Læs, hvad man sagde før. Sæt kryds. Se selv på vejret, og skriv."
+  "G2-019": {
+    "title": "Derfor sover vi: min søvn i en uge",
+    "instruction": "Læs skemaet, og sæt kryds. Skriv, hvordan du sov. Tegn.",
+    "printTitle": "Derfor sover vi: min søvn i en uge"
   },
-  "G2-137": {
-    "title": "Livet på stranden",
-    "instruction": "Hvad hedder det? Forbind. Er det rigtigt? Sæt ring om."
+  "G2-605": {
+    "title": "Rask på tre måder: krop, tanker og venner",
+    "instruction": "Hvad er det især godt for? Sæt kryds. Tegn.",
+    "printTitle": "Rask på tre måder: krop, tanker og venner"
   },
-  "G2-199": {
-    "title": "Danmarks landsdele, byer og broer",
-    "instruction": "Hvad hedder stedet? Skriv. Tegn en stjerne, hvor skolen ligger. Sæt kryds.",
-    "printTitle": "Danmarks landsdele, byer og broer"
-  },
-  "G2-585": {
-    "title": "Hvilket stof holder dig tør?",
-    "instruction": "Holder det regnen ude? Sæt ring om. Tænk, og sæt kryds."
-  },
-  "G2-586": {
-    "title": "Skil ad, og byg noget nyt",
-    "instruction": "Hvilken del hører til tingen? Forbind. Kan det skilles ad? Sæt ring om."
+  "G2-904": {
+    "title": "Læge, lægevagt, tandlæge eller sundhedsplejerske?",
+    "instruction": "Hvem hjælper? Forbind. Arbejder en læge med det? Sæt ring om.",
+    "printTitle": "Læge, lægevagt, tandlæge eller sundhedsplejerske?"
   },
   "G2-595": {
     "title": "Hvor smelter isterningen hurtigst?",
@@ -8334,68 +8331,9 @@
     "title": "Smelte og fryse igen",
     "instruction": "Smelter det i solen? Sæt ring om. Tænk, og sæt kryds."
   },
-  "G2-600": {
-    "title": "Frø på rejse",
-    "instruction": "Hvem eller hvad hjælper frøet? Sæt kryds. Er det rigtigt? Sæt ring om."
-  },
-  "G2-601": {
-    "title": "Humlebien og blomsten: bestøvning",
-    "instruction": "Hvem kan bære blomsterstøv? Sæt ring om. Skriv 1, 2, 3 og 4.",
-    "printTitle": "Humlebien og blomsten: bestøvning"
-  },
-  "G2-602": {
-    "title": "Hvor mange arter finder vi ved skolen?",
-    "instruction": "Læs skemaet fra 2. a, og skriv tallene. Tæl selv ude.",
-    "printTitle": "Hvor mange arter finder vi ved skolen?"
-  },
-  "G2-605": {
-    "title": "Rask på tre måder: krop, tanker og venner",
-    "instruction": "Hvad er det især godt for? Sæt kryds. Tegn.",
-    "printTitle": "Rask på tre måder: krop, tanker og venner"
-  },
-  "G2-682": {
-    "title": "Luft er ikke ingenting",
-    "instruction": "Er der luft i? Sæt ring om. Se på glasset i vandet. Sæt kryds."
-  },
   "G2-691": {
     "title": "Hvad opløses i vand?",
     "instruction": "Opløses det i vand? Sæt ring om. Er det rigtigt? Sæt ring om."
-  },
-  "G2-693": {
-    "title": "Mindre affald i spisepausen",
-    "instruction": "Kan det bruges mange gange? Sæt ring om. Hvad gør du? Sæt kryds."
-  },
-  "G2-694": {
-    "title": "Spar på strøm og vand",
-    "instruction": "Sparer det strøm eller vand? Sæt ring om. Skal den bruge strøm?"
-  },
-  "G2-696": {
-    "title": "Planter på engen og i vejkanten",
-    "instruction": "Skriv bogstavet ved hver del. Er blomsten gul? Sæt ring om. Sæt kryds.",
-    "printTitle": "Planter på engen og i vejkanten"
-  },
-  "G2-698": {
-    "title": "Hvem spiser hvem? Fødekæder i skoven",
-    "instruction": "Hvem spiser hvem? Skriv 1, 2 og 3. Planter eller dyr? Sæt ring om.",
-    "printTitle": "Hvem spiser hvem? Fødekæder i skoven"
-  },
-  "G2-700": {
-    "title": "Tårnet, der bliver stående",
-    "instruction": "Se på tårnet, og sæt kryds. Godt eller usikkert? Sæt ring om. Tegn."
-  },
-  "G2-701": {
-    "title": "Vi bygger en bil, der kan rulle",
-    "instruction": "Kan det bruges som hjul? Sæt ring om. Skriv 1, 2, 3, 4 og 5.",
-    "printTitle": "Vi bygger en bil, der kan rulle"
-  },
-  "G2-742": {
-    "title": "Artsjagt i skoven: Hvem finder vi?",
-    "instruction": "Led i skoven. Sæt kryds ved det, I finder. Tegn et fund.",
-    "printTitle": "Artsjagt i skoven: Hvem finder vi?"
-  },
-  "G2-743": {
-    "title": "Smådyr i græsset: net og lup",
-    "instruction": "Tæl benene. Er det et insekt? Sæt ring om. Tænk, og sæt kryds."
   },
   "G2-744": {
     "title": "Hvor bliver vandet af?",
@@ -8405,65 +8343,126 @@
     "title": "Vi renser snavset vand",
     "instruction": "Se på filteret. Skriv bogstavet. Skriv 1, 2, 3, 4 og 5."
   },
+  "G2-682": {
+    "title": "Luft er ikke ingenting",
+    "instruction": "Er der luft i? Sæt ring om. Se på glasset i vandet. Sæt kryds."
+  },
+  "G2-071": {
+    "title": "Vindfløj: Hvor kommer vinden fra?",
+    "instruction": "Læs pilen. Hvor kommer vinden fra? Sæt kryds. Skriv 1 til 5.",
+    "printTitle": "Vindfløj: Hvor kommer vinden fra?"
+  },
+  "G2-902": {
+    "title": "Vi læser termometeret",
+    "instruction": "Hvor mange grader? Sæt kryds. Hvad tager du på? Forbind."
+  },
+  "G2-585": {
+    "title": "Hvilket stof holder dig tør?",
+    "instruction": "Holder det regnen ude? Sæt ring om. Tænk, og sæt kryds."
+  },
+  "G2-700": {
+    "title": "Tårnet, der bliver stående",
+    "instruction": "Se på tårnet, og sæt kryds. Godt eller usikkert? Sæt ring om. Tegn."
+  },
   "G2-746": {
     "title": "Enkle maskiner: vægtstang, hjul og skråplan",
     "instruction": "Hjul eller skråplan? Sæt ring om. Hvad er lettest? Sæt kryds.",
     "printTitle": "Enkle maskiner: vægtstang, hjul og skråplan"
   },
-  "G2-753": {
-    "title": "Natur eller menneskers værk? Vi læser et landskab",
-    "instruction": "Natur eller mennesker? Sæt ring om. Tegn det samme sted to gange.",
-    "printTitle": "Natur eller menneskers værk? Vi læser et landskab"
+  "G2-701": {
+    "title": "Vi bygger en bil, der kan rulle",
+    "instruction": "Kan det bruges som hjul? Sæt ring om. Skriv 1, 2, 3, 4 og 5.",
+    "printTitle": "Vi bygger en bil, der kan rulle"
   },
-  "G2-800": {
-    "title": "Smitte og vacciner",
-    "instruction": "Stopper eller spreder det smitten? Sæt ring om. Skriv 1 til 5."
+  "G2-586": {
+    "title": "Skil ad, og byg noget nyt",
+    "instruction": "Hvilken del hører til tingen? Forbind. Kan det skilles ad? Sæt ring om."
   },
-  "G2-803": {
-    "title": "Hvad giver maden os?",
-    "instruction": "Læs boksen. Hvad giver maden? Sæt ring om. Tegn et måltid."
+  "G2-115": {
+    "title": "Vindmøllen: Vinden arbejder",
+    "instruction": "Skriv bogstavet ved hver del. Hvad gør møllen? Sæt kryds."
   },
-  "G2-833": {
-    "title": "En rute på kortet",
-    "instruction": "Hvad betyder tegnet på kortet? Forbind. Følg ruten. Sæt kryds."
+  "G2-073": {
+    "title": "Batteri eller stikkontakt?",
+    "instruction": "Batteri eller stikkontakt? Sæt kryds. Er det rigtigt? Sæt ring om."
   },
-  "G2-884": {
-    "title": "Pas på dine sanser",
-    "instruction": "Hvad passer det på? Forbind. Er det godt for sanserne? Sæt ring om."
-  },
-  "G2-885": {
-    "title": "Brug mindre, brug igen, sortér",
-    "instruction": "Hvor skal det hen? Sæt kryds. Hvad kan det blive til? Forbind.",
-    "printTitle": "Brug mindre, brug igen, sortér"
-  },
-  "G2-902": {
-    "title": "Vi læser termometeret",
-    "instruction": "Hvor mange grader? Sæt kryds. Hvad tager du på? Forbind."
+  "G2-694": {
+    "title": "Spar på strøm og vand",
+    "instruction": "Sparer det strøm eller vand? Sæt ring om. Skal den bruge strøm?"
   },
   "G2-903": {
     "title": "Karseforsøget: Har planter brug for lys og vand?",
     "instruction": "Hvad har karsen fået? Sæt kryds. Skriv 1, 2, 3, 4 og 5. Sæt ring om.",
     "printTitle": "Karseforsøget: Har planter brug for lys og vand?"
   },
-  "G2-904": {
-    "title": "Læge, lægevagt, tandlæge eller sundhedsplejerske?",
-    "instruction": "Hvem hjælper? Forbind. Arbejder en læge med det? Sæt ring om.",
-    "printTitle": "Læge, lægevagt, tandlæge eller sundhedsplejerske?"
+  "G2-601": {
+    "title": "Humlebien og blomsten: bestøvning",
+    "instruction": "Hvem kan bære blomsterstøv? Sæt ring om. Skriv 1, 2, 3 og 4.",
+    "printTitle": "Humlebien og blomsten: bestøvning"
   },
-  "G3-718": {
-    "title": "Hvad er i sæson? Danske råvarer året rundt",
-    "instruction": "Gror det i Danmark? Sæt ring om. Hvor kommer det fra? Forbind.",
-    "printTitle": "Hvad er i sæson? Danske råvarer året rundt"
+  "G2-696": {
+    "title": "Planter på engen og i vejkanten",
+    "instruction": "Skriv bogstavet ved hver del. Er blomsten gul? Sæt ring om. Sæt kryds.",
+    "printTitle": "Planter på engen og i vejkanten"
   },
-  "G3-022": {
-    "title": "Arter, der kom tilbage: bæver og havørn",
-    "instruction": "Læs om bæveren. Sæt kryds ved svaret. Sæt ring om rigtigt eller forkert.",
-    "printTitle": "Arter, der kom tilbage: bæver og havørn"
+  "G2-743": {
+    "title": "Smådyr i græsset: net og lup",
+    "instruction": "Tæl benene. Er det et insekt? Sæt ring om. Tænk, og sæt kryds."
   },
-  "G3-023": {
-    "title": "Lungerne: Sådan trækker vi vejret",
-    "instruction": "Hvilken vej går luften? Skriv tal. Sæt ring om rigtigt eller forkert.",
-    "printTitle": "Lungerne: Sådan trækker vi vejret"
+  "G2-066": {
+    "title": "Vådt eller tørt? Bænkebideren vælger",
+    "instruction": "Tæl bænkebiderne, og skriv tallet. Sæt kryds. Sæt ring om.",
+    "printTitle": "Vådt eller tørt? Bænkebideren vælger"
+  },
+  "G2-602": {
+    "title": "Hvor mange arter finder vi ved skolen?",
+    "instruction": "Læs skemaet fra 2. a, og skriv tallene. Tæl selv ude.",
+    "printTitle": "Hvor mange arter finder vi ved skolen?"
+  },
+  "G2-137": {
+    "title": "Livet på stranden",
+    "instruction": "Hvad hedder det? Forbind. Er det rigtigt? Sæt ring om."
+  },
+  "G2-116": {
+    "title": "Vi bygger et dige: Hold havet ude",
+    "instruction": "Skriv bogstavet ved hver del af diget. Er det rigtigt? Sæt ring om.",
+    "printTitle": "Vi bygger et dige: Hold havet ude"
+  },
+  "G2-118": {
+    "title": "Sikker ved vandet: baderåd",
+    "instruction": "Er det sikkert? Sæt ring om. Hvad tager du med? Sæt kryds."
+  },
+  "G2-885": {
+    "title": "Brug mindre, brug igen, sortér",
+    "instruction": "Hvor skal det hen? Sæt kryds. Hvad kan det blive til? Forbind.",
+    "printTitle": "Brug mindre, brug igen, sortér"
+  },
+  "G2-833": {
+    "title": "En rute på kortet",
+    "instruction": "Hvad betyder tegnet på kortet? Forbind. Følg ruten. Sæt kryds."
+  },
+  "G2-028": {
+    "title": "Danmark og Norden",
+    "instruction": "Hvilket bogstav har landet? Skriv. Hvis flag er det? Sæt kryds."
+  },
+  "G2-753": {
+    "title": "Natur eller menneskers værk? Vi læser et landskab",
+    "instruction": "Natur eller mennesker? Sæt ring om. Tegn det samme sted to gange.",
+    "printTitle": "Natur eller menneskers værk? Vi læser et landskab"
+  },
+  "G2-199": {
+    "title": "Danmarks landsdele, byer og broer",
+    "instruction": "Hvad hedder stedet? Skriv. Tegn en stjerne, hvor skolen ligger. Sæt kryds.",
+    "printTitle": "Danmarks landsdele, byer og broer"
+  },
+  "G3-219": {
+    "title": "Et retfærdigt forsøg: Hvor langt ruller bilen?",
+    "instruction": "Læs diagrammet, og skriv svaret. Er forsøget retfærdigt? Sæt ring om svaret.",
+    "printTitle": "Et retfærdigt forsøg: Hvor langt ruller bilen?"
+  },
+  "G3-719": {
+    "title": "Is, vand og vanddamp",
+    "instruction": "Hvad sker der med vandet? Træk en streg, og sæt ring om rigtigt eller forkert."
   },
   "G3-024": {
     "title": "Natron og eddike: Hvad sker der i glasset?",
@@ -8475,174 +8474,102 @@
     "instruction": "Hvad kan skille blandingen ad? Træk en streg, og sæt ring om svaret.",
     "printTitle": "Skil blandingen ad: clips, sand og salt"
   },
-  "G3-027": {
-    "title": "Vi laver et foderhus efter krav",
-    "instruction": "Læs kravene. Hvilke materialer passer? Sæt ring og kryds. Tegn planen."
+  "G3-226": {
+    "title": "Feltark: Smådyr i vandhullet",
+    "instruction": "Hvad har vi brug for? Sæt ring om svaret. Hvad gør vi? Sæt kryds.",
+    "printTitle": "Feltark: Smådyr i vandhullet"
   },
-  "G3-042": {
-    "title": "Klit, hede, fjord og klippe: Danmarks landskaber",
-    "instruction": "Hvilket landskab er det? Træk en streg. Sæt ring om svaret.",
-    "printTitle": "Klit, hede, fjord og klippe: Danmarks landskaber"
-  },
-  "G3-066": {
-    "title": "Vadehavet: ebbe og flod",
-    "instruction": "Er det lavvande eller højvande? Sæt kryds. Træk en streg."
-  },
-  "G3-067": {
-    "title": "Fra grundvand til vandhane",
-    "instruction": "I hvilken rækkefølge sker det? Skriv tal. Sæt ring om rigtigt eller forkert."
-  },
-  "G3-071": {
-    "title": "Regioner, kommuner og vores egen kommune",
-    "instruction": "Find de fire regioner på kortet. Skriv tallet. Sæt kryds ved det rigtige."
-  },
-  "G3-082": {
-    "title": "Hvorfor skifter årstiderne?",
-    "instruction": "Hvor er Jorden på det tidspunkt? Skriv bogstavet. Sæt ring om svaret."
-  },
-  "G3-085": {
-    "title": "God dyrevelfærd: høne, ko, gris og hund",
-    "instruction": "Hvilket dyr handler det om? Træk en streg. Sæt ring om rigtigt eller forkert.",
-    "printTitle": "God dyrevelfærd: høne, ko, gris og hund"
-  },
-  "G3-086": {
-    "title": "Kroppens eget forsvar",
-    "instruction": "Hvad gør denne del af kroppen? Træk en streg, og sæt ring om svaret."
-  },
-  "G3-089": {
-    "title": "Energikæder: fra vinden til lampen",
-    "instruction": "Skriv tal ved trinene i kæden. Sæt ring om rigtigt eller forkert.",
-    "printTitle": "Energikæder: fra vinden til lampen"
-  },
-  "G3-119": {
-    "title": "Et dyrs identitetskort",
-    "instruction": "Læs teksten, og udfyld kortet med ordene i ordkassen. Sæt kryds."
+  "G3-224": {
+    "title": "Livet i søen og vandhullet",
+    "instruction": "Hvor i søen lever det? Træk en streg, og sæt ring om rigtigt eller forkert."
   },
   "G3-121": {
     "title": "Jorden lever: Hvem bor under bladene?",
     "instruction": "Tæl benene, og skriv navnet. Sæt ring om rigtigt eller forkert.",
     "printTitle": "Jorden lever: Hvem bor under bladene?"
   },
-  "G3-123": {
-    "title": "En arm af pap: Sådan trækker musklerne",
-    "instruction": "I hvilken rækkefølge bygger man armen? Skriv tal. Sæt kryds.",
-    "printTitle": "En arm af pap: Sådan trækker musklerne"
+  "G3-119": {
+    "title": "Et dyrs identitetskort",
+    "instruction": "Læs teksten, og udfyld kortet med ordene i ordkassen. Sæt kryds."
   },
-  "G3-127": {
-    "title": "Bønnen vokser: måling uge for uge",
-    "instruction": "Læs tabellen. Farv søjlerne op til den rigtige højde. Sæt ring om svaret.",
-    "printTitle": "Bønnen vokser: måling uge for uge"
-  },
-  "G3-166": {
-    "title": "Vejr eller klima? Hvad har ændret sig?",
-    "instruction": "Er det vejr eller klima? Sæt kryds. Læs diagrammet, og svar.",
-    "printTitle": "Vejr eller klima? Hvad har ændret sig?"
-  },
-  "G3-202": {
-    "title": "En T-shirt: Hvad koster den naturen?",
-    "instruction": "Fra plante til trøje. Skriv tal. Sæt ring om rigtigt eller forkert.",
-    "printTitle": "En T-shirt: Hvad koster den naturen?"
-  },
-  "G3-209": {
-    "title": "Ind, behandling, ud: flaskeautomaten",
-    "instruction": "Ind, behandling eller ud? Sæt kryds. Sæt ring om rigtigt eller forkert.",
-    "printTitle": "Ind, behandling, ud: flaskeautomaten"
-  },
-  "G3-213": {
-    "title": "Vi bestemmer planter med en nøgle",
-    "instruction": "Se på planterne. Træk en streg til beskrivelsen. Sæt ring om svaret."
-  },
-  "G3-215": {
-    "title": "Skelettet og musklerne",
-    "instruction": "Hvad gør knoglen for kroppen? Træk en streg, og sæt ring om svaret."
-  },
-  "G3-216": {
-    "title": "Hjertet og pulsen",
-    "instruction": "Hvor kan du mærke pulsen? Mål, og skriv dine egne tal. Sæt ring om svaret."
-  },
-  "G3-217": {
-    "title": "Madens vej: fra mund til mave og videre",
-    "instruction": "Hvad hedder delene? Skriv bogstavet. Sæt ring om rigtigt eller forkert.",
-    "printTitle": "Madens vej: fra mund til mave og videre"
-  },
-  "G3-219": {
-    "title": "Et retfærdigt forsøg: Hvor langt ruller bilen?",
-    "instruction": "Læs diagrammet, og skriv svaret. Er forsøget retfærdigt? Sæt ring om svaret.",
-    "printTitle": "Et retfærdigt forsøg: Hvor langt ruller bilen?"
-  },
-  "G3-220": {
-    "title": "Mennesker i rummet: en tidslinje",
-    "instruction": "Hvad skete først? Skriv tal. Sæt ring om rigtigt eller forkert.",
-    "printTitle": "Mennesker i rummet: en tidslinje"
-  },
-  "G3-222": {
-    "title": "Styret af et program",
-    "instruction": "Er tingen styret af et program? Sæt ring om svaret."
-  },
-  "G3-224": {
-    "title": "Livet i søen og vandhullet",
-    "instruction": "Hvor i søen lever det? Træk en streg, og sæt ring om rigtigt eller forkert."
-  },
-  "G3-225": {
-    "title": "Livet i havet omkring Danmark",
-    "instruction": "Hvordan lever det i havet? Træk en streg. Sæt ring om rigtigt eller forkert."
-  },
-  "G3-226": {
-    "title": "Feltark: Smådyr i vandhullet",
-    "instruction": "Hvad har vi brug for? Sæt ring om svaret. Hvad gør vi? Sæt kryds.",
-    "printTitle": "Feltark: Smådyr i vandhullet"
-  },
-  "G3-227": {
-    "title": "Vi vejer madspildet",
-    "instruction": "Læs diagrammet over madspildet, og regn. Sæt ring om svaret."
-  },
-  "G3-240": {
-    "title": "Hvor bor folk i Danmark, og hvorfor?",
-    "instruction": "Find byerne på kortet. Skriv bogstavet. Sæt ring om rigtigt eller forkert."
-  },
-  "G3-421": {
-    "title": "Papir bliver stærkt: Fold det, og rul det",
-    "instruction": "Hvilken form er stærkest? Gæt, og prøv med mønter. Sæt ring om svaret.",
-    "printTitle": "Papir bliver stærkt: Fold det, og rul det"
-  },
-  "G3-428": {
-    "title": "Cykelklokke og lygte: Sådan virker de",
-    "instruction": "Hvad gør hver del? Træk en streg. Sæt ring om rigtigt eller forkert.",
-    "printTitle": "Cykelklokke og lygte: Sådan virker de"
-  },
-  "G3-432": {
-    "title": "Kompas og sol",
-    "instruction": "Hvor er verdenshjørnerne? Skriv bogstavet. Sæt ring om svaret."
+  "G3-713": {
+    "title": "Fødenettet i skoven",
+    "instruction": "Skriv ordet, der mangler i fødekæden. Træk en streg, og sæt ring om svaret."
   },
   "G3-598": {
     "title": "Camouflage: Gem dig, og overlev",
     "instruction": "Find dyrene. Hvilket dyr gemmer sig her? Træk en streg, og sæt ring om svaret.",
     "printTitle": "Camouflage: Gem dig, og overlev"
   },
-  "G3-600": {
-    "title": "Forsteninger: spor fra længe siden",
-    "instruction": "Hvilken forstening er det? Træk en streg. Skriv tal. Sæt ring om svaret.",
-    "printTitle": "Forsteninger: spor fra længe siden"
+  "G3-924": {
+    "title": "Træk, hi og vinterdvale",
+    "instruction": "Hvordan klarer dyret vinteren? Sæt kryds. Sæt ring om rigtigt eller forkert."
+  },
+  "G3-215": {
+    "title": "Skelettet og musklerne",
+    "instruction": "Hvad gør knoglen for kroppen? Træk en streg, og sæt ring om svaret."
+  },
+  "G3-123": {
+    "title": "En arm af pap: Sådan trækker musklerne",
+    "instruction": "I hvilken rækkefølge bygger man armen? Skriv tal. Sæt kryds.",
+    "printTitle": "En arm af pap: Sådan trækker musklerne"
+  },
+  "G3-216": {
+    "title": "Hjertet og pulsen",
+    "instruction": "Hvor kan du mærke pulsen? Mål, og skriv dine egne tal. Sæt ring om svaret."
+  },
+  "G3-023": {
+    "title": "Lungerne: Sådan trækker vi vejret",
+    "instruction": "Hvilken vej går luften? Skriv tal. Sæt ring om rigtigt eller forkert.",
+    "printTitle": "Lungerne: Sådan trækker vi vejret"
+  },
+  "G3-217": {
+    "title": "Madens vej: fra mund til mave og videre",
+    "instruction": "Hvad hedder delene? Skriv bogstavet. Sæt ring om rigtigt eller forkert.",
+    "printTitle": "Madens vej: fra mund til mave og videre"
+  },
+  "G3-086": {
+    "title": "Kroppens eget forsvar",
+    "instruction": "Hvad gør denne del af kroppen? Træk en streg, og sæt ring om svaret."
   },
   "G3-604": {
     "title": "Søvn, skærm og bevægelse",
     "instruction": "Læs barnets dag, og skriv timerne. Farv din egen dag. Sæt ring om svaret."
   },
-  "G3-713": {
-    "title": "Fødenettet i skoven",
-    "instruction": "Skriv ordet, der mangler i fødekæden. Træk en streg, og sæt ring om svaret."
+  "G3-916": {
+    "title": "En model af Solen, Jorden og Månen",
+    "instruction": "Hvad er hvad i modellen? Træk en streg, og sæt ring om rigtigt eller forkert."
   },
-  "G3-716": {
-    "title": "Fra korn til rugbrød",
-    "instruction": "Hvad sker der først? Skriv tal. Hvem gør hvad? Sæt kryds."
+  "G3-082": {
+    "title": "Hvorfor skifter årstiderne?",
+    "instruction": "Hvor er Jorden på det tidspunkt? Skriv bogstavet. Sæt ring om svaret."
   },
-  "G3-719": {
-    "title": "Is, vand og vanddamp",
-    "instruction": "Hvad sker der med vandet? Træk en streg, og sæt ring om rigtigt eller forkert."
+  "G3-220": {
+    "title": "Mennesker i rummet: en tidslinje",
+    "instruction": "Hvad skete først? Skriv tal. Sæt ring om rigtigt eller forkert.",
+    "printTitle": "Mennesker i rummet: en tidslinje"
   },
-  "G3-722": {
-    "title": "Magneter: nordpol og sydpol",
-    "instruction": "Trækker magneterne, eller skubber de? Skriv ordet. Sæt ring om svaret."
+  "G3-067": {
+    "title": "Fra grundvand til vandhane",
+    "instruction": "I hvilken rækkefølge sker det? Skriv tal. Sæt ring om rigtigt eller forkert."
+  },
+  "G3-886": {
+    "title": "Hvad må ikke skylles ud?",
+    "instruction": "Må det skylles ud? Sæt ring om svaret. Hvor skal det hen? Træk en streg."
+  },
+  "G3-864": {
+    "title": "Vejrdata i tabel og diagram",
+    "instruction": "Læs termometrene, og skriv tallene. Farv søjlerne. Sæt ring om svaret."
+  },
+  "G3-904": {
+    "title": "Vejrudsigten: Hvem har brug for den?",
+    "instruction": "Læs vejrudsigten. Hvad skal du have med ud? Sæt kryds. Træk en streg.",
+    "printTitle": "Vejrudsigten: Hvem har brug for den?"
+  },
+  "G3-166": {
+    "title": "Vejr eller klima? Hvad har ændret sig?",
+    "instruction": "Er det vejr eller klima? Sæt kryds. Læs diagrammet, og svar.",
+    "printTitle": "Vejr eller klima? Hvad har ændret sig?"
   },
   "G3-723": {
     "title": "Det elektriske kredsløb",
@@ -8656,215 +8583,171 @@
     "title": "Vind, sol, biogas, olie og gas",
     "instruction": "Hvilken energikilde er det? Træk en streg. Hvad sparer strøm? Sæt kryds."
   },
-  "G3-729": {
-    "title": "Målestok: fra model til kort",
-    "instruction": "Klassen er tegnet oppefra. Skriv bogstavet. Sæt ring om rigtigt eller forkert.",
-    "printTitle": "Målestok: fra model til kort"
+  "G3-089": {
+    "title": "Energikæder: fra vinden til lampen",
+    "instruction": "Skriv tal ved trinene i kæden. Sæt ring om rigtigt eller forkert.",
+    "printTitle": "Energikæder: fra vinden til lampen"
   },
-  "G3-864": {
-    "title": "Vejrdata i tabel og diagram",
-    "instruction": "Læs termometrene, og skriv tallene. Farv søjlerne. Sæt ring om svaret."
+  "G3-428": {
+    "title": "Cykelklokke og lygte: Sådan virker de",
+    "instruction": "Hvad gør hver del? Træk en streg. Sæt ring om rigtigt eller forkert.",
+    "printTitle": "Cykelklokke og lygte: Sådan virker de"
+  },
+  "G3-722": {
+    "title": "Magneter: nordpol og sydpol",
+    "instruction": "Trækker magneterne, eller skubber de? Skriv ordet. Sæt ring om svaret."
+  },
+  "G3-222": {
+    "title": "Styret af et program",
+    "instruction": "Er tingen styret af et program? Sæt ring om svaret."
+  },
+  "G3-421": {
+    "title": "Papir bliver stærkt: Fold det, og rul det",
+    "instruction": "Hvilken form er stærkest? Gæt, og prøv med mønter. Sæt ring om svaret.",
+    "printTitle": "Papir bliver stærkt: Fold det, og rul det"
+  },
+  "G3-027": {
+    "title": "Vi laver et foderhus efter krav",
+    "instruction": "Læs kravene. Hvilke materialer passer? Sæt ring og kryds. Tegn planen."
+  },
+  "G3-209": {
+    "title": "Ind, behandling, ud: flaskeautomaten",
+    "instruction": "Ind, behandling eller ud? Sæt kryds. Sæt ring om rigtigt eller forkert.",
+    "printTitle": "Ind, behandling, ud: flaskeautomaten"
+  },
+  "G3-202": {
+    "title": "En T-shirt: Hvad koster den naturen?",
+    "instruction": "Fra plante til trøje. Skriv tal. Sæt ring om rigtigt eller forkert.",
+    "printTitle": "En T-shirt: Hvad koster den naturen?"
+  },
+  "G3-227": {
+    "title": "Vi vejer madspildet",
+    "instruction": "Læs diagrammet over madspildet, og regn. Sæt ring om svaret."
+  },
+  "G3-213": {
+    "title": "Vi bestemmer planter med en nøgle",
+    "instruction": "Se på planterne. Træk en streg til beskrivelsen. Sæt ring om svaret."
+  },
+  "G3-127": {
+    "title": "Bønnen vokser: måling uge for uge",
+    "instruction": "Læs tabellen. Farv søjlerne op til den rigtige højde. Sæt ring om svaret.",
+    "printTitle": "Bønnen vokser: måling uge for uge"
   },
   "G3-869": {
     "title": "Kartoffelplanten: Fra knold til knold",
     "instruction": "Hvad ved du om kartoffelplanten? Træk en streg, og sæt ring om svaret.",
     "printTitle": "Kartoffelplanten: Fra knold til knold"
   },
-  "G3-886": {
-    "title": "Hvad må ikke skylles ud?",
-    "instruction": "Må det skylles ud? Sæt ring om svaret. Hvor skal det hen? Træk en streg."
+  "G3-716": {
+    "title": "Fra korn til rugbrød",
+    "instruction": "Hvad sker der først? Skriv tal. Hvem gør hvad? Sæt kryds."
   },
-  "G3-904": {
-    "title": "Vejrudsigten: Hvem har brug for den?",
-    "instruction": "Læs vejrudsigten. Hvad skal du have med ud? Sæt kryds. Træk en streg.",
-    "printTitle": "Vejrudsigten: Hvem har brug for den?"
+  "G3-066": {
+    "title": "Vadehavet: ebbe og flod",
+    "instruction": "Er det lavvande eller højvande? Sæt kryds. Træk en streg."
   },
-  "G3-916": {
-    "title": "En model af Solen, Jorden og Månen",
-    "instruction": "Hvad er hvad i modellen? Træk en streg, og sæt ring om rigtigt eller forkert."
+  "G3-225": {
+    "title": "Livet i havet omkring Danmark",
+    "instruction": "Hvordan lever det i havet? Træk en streg. Sæt ring om rigtigt eller forkert."
   },
-  "G3-924": {
-    "title": "Træk, hi og vinterdvale",
-    "instruction": "Hvordan klarer dyret vinteren? Sæt kryds. Sæt ring om rigtigt eller forkert."
+  "G3-600": {
+    "title": "Forsteninger: spor fra længe siden",
+    "instruction": "Hvilken forstening er det? Træk en streg. Skriv tal. Sæt ring om svaret.",
+    "printTitle": "Forsteninger: spor fra længe siden"
+  },
+  "G3-022": {
+    "title": "Arter, der kom tilbage: bæver og havørn",
+    "instruction": "Læs om bæveren. Sæt kryds ved svaret. Sæt ring om rigtigt eller forkert.",
+    "printTitle": "Arter, der kom tilbage: bæver og havørn"
   },
   "G3-928": {
     "title": "Ulven og hunden",
     "instruction": "Ulven, hunden eller begge? Sæt kryds. Hvad gør du ved en hund?"
   },
-  "G2-015": {
-    "title": "Lys i vinduerne: Hvordan bruger vi historien?",
-    "instruction": "Læs om lysene. Træk streger mellem billede og ord. Sæt kryds.",
-    "printTitle": "Lys i vinduerne: Hvordan bruger vi historien?"
+  "G3-085": {
+    "title": "God dyrevelfærd: høne, ko, gris og hund",
+    "instruction": "Hvilket dyr handler det om? Træk en streg. Sæt ring om rigtigt eller forkert.",
+    "printTitle": "God dyrevelfærd: høne, ko, gris og hund"
   },
-  "G2-040": {
-    "title": "Kalkmalerier: billedbogen på væggen",
-    "instruction": "Hvilken fortælling er det? Træk streger. Sæt ring om.",
-    "printTitle": "Kalkmalerier: billedbogen på væggen"
+  "G3-729": {
+    "title": "Målestok: fra model til kort",
+    "instruction": "Klassen er tegnet oppefra. Skriv bogstavet. Sæt ring om rigtigt eller forkert.",
+    "printTitle": "Målestok: fra model til kort"
   },
-  "G2-041": {
-    "title": "Grundtvig: sange, vi stadig synger",
-    "instruction": "Læs om Grundtvig. Er det rigtigt? Sæt ring om, og sæt kryds.",
-    "printTitle": "Grundtvig: sange, vi stadig synger"
+  "G3-432": {
+    "title": "Kompas og sol",
+    "instruction": "Hvor er verdenshjørnerne? Skriv bogstavet. Sæt ring om svaret."
   },
-  "G2-042": {
-    "title": "Adam og Eva i haven",
-    "instruction": "Læs fortællingen. Skriv 1 til 4 ved billederne, og sæt ring om."
+  "G3-042": {
+    "title": "Klit, hede, fjord og klippe: Danmarks landskaber",
+    "instruction": "Hvilket landskab er det? Træk en streg. Sæt ring om svaret.",
+    "printTitle": "Klit, hede, fjord og klippe: Danmarks landskaber"
   },
-  "G2-043": {
-    "title": "Fadervor: sætning for sætning",
-    "instruction": "Læs Fadervor. Hvad betyder ordene? Træk streger, og sæt ring om.",
-    "printTitle": "Fadervor: sætning for sætning"
+  "G3-240": {
+    "title": "Hvor bor folk i Danmark, og hvorfor?",
+    "instruction": "Find byerne på kortet. Skriv bogstavet. Sæt ring om rigtigt eller forkert."
   },
-  "G2-044": {
-    "title": "Påskens dage: fra sorg til håb",
-    "instruction": "Hvad skete på dagen? Træk streger. Skriv 1 til 4, og sæt ring om.",
-    "printTitle": "Påskens dage: fra sorg til håb"
+  "G3-071": {
+    "title": "Regioner, kommuner og vores egen kommune",
+    "instruction": "Find de fire regioner på kortet. Skriv tallet. Sæt kryds ved det rigtige."
   },
-  "G2-048": {
-    "title": "Stabilt sideleje: Vi øver med en voksen",
-    "instruction": "Hvad gør man først? Skriv 1 til 3. Er det rigtigt? Sæt ring om.",
-    "printTitle": "Stabilt sideleje: Vi øver med en voksen"
+  "G3-735": {
+    "title": "Levn eller beretning? Spor fra fortiden",
+    "instruction": "Er det et levn eller en beretning? Sæt ring om. Træk streger."
   },
-  "G2-049": {
-    "title": "En god arbejdsdag: tid, løn og sikkerhed",
-    "instruction": "Læs om en arbejdsdag. Skriv svarene, og sæt ring om.",
-    "printTitle": "En god arbejdsdag: tid, løn og sikkerhed"
+  "G3-417": {
+    "title": "Museum og arkiv",
+    "instruction": "Findes det på museet eller i arkivet? Sæt ring om. Træk streger."
   },
-  "G2-050": {
-    "title": "Det vil jeg gerne: mål, vej og fordi",
-    "instruction": "Hvilket job passer? Træk streger. Skriv sætningerne færdige.",
-    "printTitle": "Det vil jeg gerne: mål, vej og fordi"
-  },
-  "G3-009": {
-    "title": "Fotoopgave: tæt på, langt fra og oppefra",
-    "instruction": "Er billedet taget tæt på, langt fra eller oppefra? Sæt kryds. Sæt ring om.",
-    "printTitle": "Fotoopgave: tæt på, langt fra og oppefra"
-  },
-  "G3-010": {
-    "title": "Billeder fortæller: før og nu fra samme sted",
-    "instruction": "Ser du det på billede A eller B? Sæt ring om. Er det rigtigt eller forkert?",
-    "printTitle": "Billeder fortæller: før og nu fra samme sted"
-  },
-  "G3-031": {
-    "title": "Hjælp ved vandet: bliv selv på land",
-    "instruction": "Hvad ser du ved havnen? Skriv bogstavet, og sæt ring om.",
-    "printTitle": "Hjælp ved vandet: bliv selv på land"
-  },
-  "G3-032": {
-    "title": "Dysser og jættestuer: store sten, der husker",
-    "instruction": "Dysse eller jættestue? Sæt ring om. Er det rigtigt eller forkert?",
-    "printTitle": "Dysser og jættestuer: store sten, der husker"
-  },
-  "G3-037": {
-    "title": "Folketinget, regeringen og kongen",
-    "instruction": "Hvem gør hvad? Træk streger. Er det rigtigt eller forkert? Sæt ring om."
-  },
-  "G3-038": {
-    "title": "Skat: Vi betaler sammen",
-    "instruction": "Betaler vi det sammen eller hver for sig? Sæt ring om. Træk streger."
-  },
-  "G3-041": {
-    "title": "Da danskerne rejste til Amerika",
-    "instruction": "Hvorfor rejste de? Sæt kryds. Skriv 1 til 5, og sæt ring om."
-  },
-  "G3-043": {
-    "title": "Den fortabte søn",
-    "instruction": "Læs lignelsen. Skriv 1 til 4 ved billederne, og sæt ring om."
-  },
-  "G3-044": {
-    "title": "Dilemma: Hvad ville du have gjort?",
-    "instruction": "Hvad er et dilemma? Sæt ring om. Læs, og skriv dit valg.",
-    "printTitle": "Dilemma: Hvad ville du have gjort?"
-  },
-  "G3-046": {
-    "title": "Ansgar og Harald Blåtand: ny tro i Danmark",
-    "instruction": "Hvad skete først? Skriv 1 til 5. Er det rigtigt? Sæt ring om.",
-    "printTitle": "Ansgar og Harald Blåtand: ny tro i Danmark"
-  },
-  "G3-078": {
-    "title": "Besat og befriet: Danmark 1940–1945",
-    "instruction": "Hvad fortæller billedet? Træk streger. Skriv 1 til 4, og sæt ring om.",
-    "printTitle": "Besat og befriet: Danmark 1940–1945"
-  },
-  "G3-079": {
-    "title": "Børn i fabrikken: loven af 1873",
-    "instruction": "Læs om barnet i fabrikken. Sæt ring om, og sæt kryds.",
-    "printTitle": "Børn i fabrikken: loven af 1873"
-  },
-  "G3-087": {
-    "title": "Et nyt liv: fra befrugtet æg til baby",
-    "instruction": "Se på tegningerne. Skriv 1 til 5, og sæt ring om.",
-    "printTitle": "Et nyt liv: fra befrugtet æg til baby"
-  },
-  "G3-088": {
-    "title": "Pige, dreng eller bare mig? Det meste er ens",
-    "instruction": "Gælder det alle eller nogle? Sæt ring om. Er det rigtigt?",
-    "printTitle": "Pige, dreng eller bare mig? Det meste er ens"
-  },
-  "G3-100": {
-    "title": "Alle mennesker er lige meget værd",
-    "instruction": "Viser det, at alle er lige meget værd? Sæt ring om, og svar."
-  },
-  "G3-131": {
-    "title": "De første bønder",
-    "instruction": "Hvad brugte bonden tingen til? Træk streger. Sæt ring om."
-  },
-  "G3-167": {
-    "title": "Reformationen: Luther, kirken og det danske sprog",
-    "instruction": "Er det kirke A eller kirke B? Sæt ring om. Er det rigtigt eller forkert?",
-    "printTitle": "Reformationen: Luther, kirken og det danske sprog"
-  },
-  "G3-191": {
-    "title": "Jødedom, kristendom og islam: Hvad har de fælles?",
-    "instruction": "Hvilken religion hører det til? Træk streger, og sæt ring om.",
-    "printTitle": "Jødedom, kristendom og islam: Hvad har de fælles?"
-  },
-  "G3-192": {
-    "title": "Påstand og begrundelse: Hvad overbeviser?",
-    "instruction": "Er det en god grund? Sæt ring om. Er det rigtigt eller forkert?",
-    "printTitle": "Påstand og begrundelse: Hvad overbeviser?"
-  },
-  "G3-194": {
-    "title": "Skoleloven 1814: Alle børn skal undervises",
-    "instruction": "Læs om et barn i 1820. Hvad krævede loven? Sæt ring om, og sæt kryds.",
-    "printTitle": "Skoleloven 1814: Alle børn skal undervises"
-  },
-  "G3-198": {
-    "title": "Ribe: En dag på markedet i vikingetiden",
-    "instruction": "Find varerne på markedet. Skriv bogstavet, og sæt ring om.",
-    "printTitle": "Ribe: En dag på markedet i vikingetiden"
-  },
-  "G3-199": {
-    "title": "Solvognen og Egtvedpigen: fund fra bronzealderen",
-    "instruction": "Læs om fundet. Træk streger, og sæt kryds.",
-    "printTitle": "Solvognen og Egtvedpigen: fund fra bronzealderen"
-  },
-  "G3-201": {
-    "title": "Hvad husker stedet? Mindesten og gadenavne",
-    "instruction": "Hvad fortæller gadenavnet? Træk streger. Hvad husker stenen? Sæt kryds."
-  },
-  "G3-214": {
-    "title": "Cykeltavler og regler",
-    "instruction": "Hvad betyder tavlen, og hvad viser cyklisten? Træk streger."
-  },
-  "G3-229": {
-    "title": "Ertebølle: Hvad fortæller en køkkenmødding?",
-    "instruction": "Se på snittet. Skriv bogstavet, træk streger, og sæt ring om."
-  },
-  "G3-231": {
-    "title": "Efter istiden: de første mennesker",
-    "instruction": "Hvad skete først? Skriv 1 til 4. Er det rigtigt? Sæt ring om.",
-    "printTitle": "Efter istiden: de første mennesker"
+  "G3-733": {
+    "title": "År, årti og århundrede",
+    "instruction": "Hvor mange år er det? Træk streger. Hvilket århundrede er det? Sæt kryds."
   },
   "G3-232": {
     "title": "Tidslinjen: før og efter Kristi fødsel",
     "instruction": "Find perioderne på tidslinjen, og skriv bogstavet. Sæt ring om.",
     "printTitle": "Tidslinjen: før og efter Kristi fødsel"
   },
+  "G3-416": {
+    "title": "Vores bys historie på tidslinjen",
+    "instruction": "Læs om byen, og skriv rækkefølgen. Sæt kryds ved de rigtige svar."
+  },
+  "G3-231": {
+    "title": "Efter istiden: de første mennesker",
+    "instruction": "Hvad skete først? Skriv 1 til 4. Er det rigtigt? Sæt ring om.",
+    "printTitle": "Efter istiden: de første mennesker"
+  },
+  "G3-734": {
+    "title": "En dag i jægerstenalderen",
+    "instruction": "Hvad brugte man tingen til? Træk streger. Fandtes det? Sæt ring om."
+  },
+  "G3-229": {
+    "title": "Ertebølle: Hvad fortæller en køkkenmødding?",
+    "instruction": "Se på snittet. Skriv bogstavet, træk streger, og sæt ring om."
+  },
+  "G3-131": {
+    "title": "De første bønder",
+    "instruction": "Hvad brugte bonden tingen til? Træk streger. Sæt ring om."
+  },
+  "G3-032": {
+    "title": "Dysser og jættestuer: store sten, der husker",
+    "instruction": "Dysse eller jættestue? Sæt ring om. Er det rigtigt eller forkert?",
+    "printTitle": "Dysser og jættestuer: store sten, der husker"
+  },
+  "G3-199": {
+    "title": "Solvognen og Egtvedpigen: fund fra bronzealderen",
+    "instruction": "Læs om fundet. Træk streger, og sæt kryds.",
+    "printTitle": "Solvognen og Egtvedpigen: fund fra bronzealderen"
+  },
   "G3-233": {
     "title": "Helleristninger: Vi læser billeder i sten",
     "instruction": "Hvilket billede er det? Træk streger. Kan du se det? Sæt ring om.",
     "printTitle": "Helleristninger: Vi læser billeder i sten"
+  },
+  "G3-198": {
+    "title": "Ribe: En dag på markedet i vikingetiden",
+    "instruction": "Find varerne på markedet. Skriv bogstavet, og sæt ring om.",
+    "printTitle": "Ribe: En dag på markedet i vikingetiden"
   },
   "G3-234": {
     "title": "Runer: Skriv dit navn med 16 tegn",
@@ -8886,131 +8769,248 @@
     "instruction": "Læs den store sten. Skriv navnene, og sæt kryds.",
     "printTitle": "Jellingstenene: Danmarks navn på en sten"
   },
-  "G3-243": {
-    "title": "Grundloven 1849: Hvem måtte være med?",
-    "instruction": "Hvad skete først? Skriv 1 til 4. Er det rigtigt? Sæt ring om.",
-    "printTitle": "Grundloven 1849: Hvem måtte være med?"
-  },
-  "G3-415": {
-    "title": "Byrådet og borgmesteren",
-    "instruction": "Bestemmer byrådet det? Sæt ring om. Sæt kryds ved de rigtige svar."
-  },
-  "G3-416": {
-    "title": "Vores bys historie på tidslinjen",
-    "instruction": "Læs om byen, og skriv rækkefølgen. Sæt kryds ved de rigtige svar."
-  },
-  "G3-417": {
-    "title": "Museum og arkiv",
-    "instruction": "Findes det på museet eller i arkivet? Sæt ring om. Træk streger."
-  },
-  "G3-426": {
-    "title": "Vaskedag: fra vaskebræt til vaskemaskine",
-    "instruction": "Hvad skete først på en vaskedag? Skriv 1 til 5. Sæt ring om."
-  },
-  "G3-427": {
-    "title": "Håndværk og fabrik: Sådan bliver tøj til",
-    "instruction": "Hvordan bliver en T-shirt til? Skriv 1 til 5, og sæt ring om.",
-    "printTitle": "Håndværk og fabrik: Sådan bliver tøj til"
-  },
-  "G3-429": {
-    "title": "Job for alle: Hvem kan blive hvad?",
-    "instruction": "Hvilket job er det? Skriv bogstavet. Er det rigtigt? Sæt ring om.",
-    "printTitle": "Job for alle: Hvem kan blive hvad?"
-  },
-  "G3-607": {
-    "title": "Hvis det brænder: ud, og ring 1-1-2",
-    "instruction": "Hvad gør man? Træk streger. Er det rigtigt? Sæt ring om.",
-    "printTitle": "Hvis det brænder: ud, og ring 1-1-2"
-  },
-  "G3-608": {
-    "title": "Vold er aldrig barnets skyld",
-    "instruction": "Er det rigtigt? Sæt ring om. Hvem kan hjælpe? Træk streger."
-  },
   "G3-626": {
     "title": "Livet for hundrede år siden",
     "instruction": "Dengang, nu eller begge dele? Sæt kryds. Hvad gør man i dag? Træk streger."
   },
-  "G3-708": {
-    "title": "Børn har rettigheder: Hvad betyder det i praksis?",
-    "instruction": "Hvilken ret er det? Træk streger. Er det en ret eller et ønske? Sæt ring om.",
-    "printTitle": "Børn har rettigheder: Hvad betyder det i praksis?"
+  "G3-194": {
+    "title": "Skoleloven 1814: Alle børn skal undervises",
+    "instruction": "Læs om et barn i 1820. Hvad krævede loven? Sæt ring om, og sæt kryds.",
+    "printTitle": "Skoleloven 1814: Alle børn skal undervises"
   },
-  "G3-709": {
-    "title": "Vi stemmer og tæller op",
-    "instruction": "Tæl stregerne, og skriv tallet. Sæt kryds, og sæt ring om."
+  "G3-079": {
+    "title": "Børn i fabrikken: loven af 1873",
+    "instruction": "Læs om barnet i fabrikken. Sæt ring om, og sæt kryds.",
+    "printTitle": "Børn i fabrikken: loven af 1873"
   },
-  "G3-710": {
-    "title": "Højtider hos vores klassekammerater",
-    "instruction": "Hvad fejrer man? Træk streger. Er det rigtigt? Sæt ring om."
-  },
-  "G3-728": {
-    "title": "Gode og dårlige hemmeligheder",
-    "instruction": "Er det en god eller en dårlig hemmelighed? Sæt ring om, og svar."
-  },
-  "G3-731": {
-    "title": "Er cyklen i orden? Tjek den selv",
-    "instruction": "Find delene på cyklen. Skriv bogstavet, og sæt ring om."
-  },
-  "G3-732": {
-    "title": "Farer i trafikken: den blinde vinkel",
-    "instruction": "Hvor er bogstavet? Skriv det. Er det rigtigt? Sæt ring om.",
-    "printTitle": "Farer i trafikken: den blinde vinkel"
-  },
-  "G3-733": {
-    "title": "År, årti og århundrede",
-    "instruction": "Hvor mange år er det? Træk streger. Hvilket århundrede er det? Sæt kryds."
-  },
-  "G3-734": {
-    "title": "En dag i jægerstenalderen",
-    "instruction": "Hvad brugte man tingen til? Træk streger. Fandtes det? Sæt ring om."
-  },
-  "G3-735": {
-    "title": "Levn eller beretning? Spor fra fortiden",
-    "instruction": "Er det et levn eller en beretning? Sæt ring om. Træk streger."
+  "G3-426": {
+    "title": "Vaskedag: fra vaskebræt til vaskemaskine",
+    "instruction": "Hvad skete først på en vaskedag? Skriv 1 til 5. Sæt ring om."
   },
   "G3-736": {
     "title": "Opfindelser, der ændrede hverdagen",
     "instruction": "Hvad brugte man før? Træk streger. Hvad kom først? Sæt kryds.",
     "printTitle": "Opfindelser, der ændrede hverdagen"
   },
-  "G3-789": {
-    "title": "To meninger om den samme sag",
-    "instruction": "Læs, hvad de to børn mener. Hvem kunne sige det? Sæt ring om."
+  "G3-041": {
+    "title": "Da danskerne rejste til Amerika",
+    "instruction": "Hvorfor rejste de? Sæt kryds. Skriv 1 til 5, og sæt ring om."
   },
-  "G3-815": {
-    "title": "Mine grænser og dine",
-    "instruction": "Er det i orden? Sæt ring om. Er det rigtigt eller forkert?"
+  "G3-078": {
+    "title": "Besat og befriet: Danmark 1940–1945",
+    "instruction": "Hvad fortæller billedet? Træk streger. Skriv 1 til 4, og sæt ring om.",
+    "printTitle": "Besat og befriet: Danmark 1940–1945"
   },
-  "G3-882": {
-    "title": "Privatliv: Hvad deler jeg på nettet?",
-    "instruction": "Må alle se det, eller er det privat? Sæt ring om.",
-    "printTitle": "Privatliv: Hvad deler jeg på nettet?"
+  "G2-015": {
+    "title": "Lys i vinduerne: Hvordan bruger vi historien?",
+    "instruction": "Læs om lysene. Træk streger mellem billede og ord. Sæt kryds.",
+    "printTitle": "Lys i vinduerne: Hvordan bruger vi historien?"
   },
-  "G3-887": {
-    "title": "Små skader: Hvad hjælper?",
-    "instruction": "Hvad hjælper? Træk streger. Er det rigtigt? Sæt ring om."
+  "G3-201": {
+    "title": "Hvad husker stedet? Mindesten og gadenavne",
+    "instruction": "Hvad fortæller gadenavnet? Træk streger. Hvad husker stenen? Sæt kryds."
   },
-  "G3-894": {
-    "title": "Lommepenge, opsparing og et lille budget",
-    "instruction": "Er det en indtægt eller en udgift? Sæt ring om. Regn, og skriv.",
-    "printTitle": "Lommepenge, opsparing og et lille budget"
+  "G3-010": {
+    "title": "Billeder fortæller: før og nu fra samme sted",
+    "instruction": "Ser du det på billede A eller B? Sæt ring om. Er det rigtigt eller forkert?",
+    "printTitle": "Billeder fortæller: før og nu fra samme sted"
+  },
+  "G3-009": {
+    "title": "Fotoopgave: tæt på, langt fra og oppefra",
+    "instruction": "Er billedet taget tæt på, langt fra eller oppefra? Sæt kryds. Sæt ring om.",
+    "printTitle": "Fotoopgave: tæt på, langt fra og oppefra"
+  },
+  "G3-243": {
+    "title": "Grundloven 1849: Hvem måtte være med?",
+    "instruction": "Hvad skete først? Skriv 1 til 4. Er det rigtigt? Sæt ring om.",
+    "printTitle": "Grundloven 1849: Hvem måtte være med?"
+  },
+  "G3-037": {
+    "title": "Folketinget, regeringen og kongen",
+    "instruction": "Hvem gør hvad? Træk streger. Er det rigtigt eller forkert? Sæt ring om."
+  },
+  "G3-415": {
+    "title": "Byrådet og borgmesteren",
+    "instruction": "Bestemmer byrådet det? Sæt ring om. Sæt kryds ved de rigtige svar."
+  },
+  "G3-709": {
+    "title": "Vi stemmer og tæller op",
+    "instruction": "Tæl stregerne, og skriv tallet. Sæt kryds, og sæt ring om."
+  },
+  "G3-038": {
+    "title": "Skat: Vi betaler sammen",
+    "instruction": "Betaler vi det sammen eller hver for sig? Sæt ring om. Træk streger."
   },
   "G3-898": {
     "title": "Foreninger og frivilligt arbejde",
     "instruction": "Hvilken forening passer? Træk streger. Løn eller frivilligt? Sæt ring om."
   },
-  "G3-901": {
-    "title": "Køb med omtanke",
-    "instruction": "Er det med omtanke? Sæt ring om. Er det rigtigt eller forkert?"
+  "G3-046": {
+    "title": "Ansgar og Harald Blåtand: ny tro i Danmark",
+    "instruction": "Hvad skete først? Skriv 1 til 5. Er det rigtigt? Sæt ring om.",
+    "printTitle": "Ansgar og Harald Blåtand: ny tro i Danmark"
+  },
+  "G3-167": {
+    "title": "Reformationen: Luther, kirken og det danske sprog",
+    "instruction": "Er det kirke A eller kirke B? Sæt ring om. Er det rigtigt eller forkert?",
+    "printTitle": "Reformationen: Luther, kirken og det danske sprog"
+  },
+  "G2-040": {
+    "title": "Kalkmalerier: billedbogen på væggen",
+    "instruction": "Hvilken fortælling er det? Træk streger. Sæt ring om.",
+    "printTitle": "Kalkmalerier: billedbogen på væggen"
+  },
+  "G2-041": {
+    "title": "Grundtvig: sange, vi stadig synger",
+    "instruction": "Læs om Grundtvig. Er det rigtigt? Sæt ring om, og sæt kryds.",
+    "printTitle": "Grundtvig: sange, vi stadig synger"
+  },
+  "G2-042": {
+    "title": "Adam og Eva i haven",
+    "instruction": "Læs fortællingen. Skriv 1 til 4 ved billederne, og sæt ring om."
+  },
+  "G3-043": {
+    "title": "Den fortabte søn",
+    "instruction": "Læs lignelsen. Skriv 1 til 4 ved billederne, og sæt ring om."
+  },
+  "G2-043": {
+    "title": "Fadervor: sætning for sætning",
+    "instruction": "Læs Fadervor. Hvad betyder ordene? Træk streger, og sæt ring om.",
+    "printTitle": "Fadervor: sætning for sætning"
+  },
+  "G2-044": {
+    "title": "Påskens dage: fra sorg til håb",
+    "instruction": "Hvad skete på dagen? Træk streger. Skriv 1 til 4, og sæt ring om.",
+    "printTitle": "Påskens dage: fra sorg til håb"
+  },
+  "G3-044": {
+    "title": "Dilemma: Hvad ville du have gjort?",
+    "instruction": "Hvad er et dilemma? Sæt ring om. Læs, og skriv dit valg.",
+    "printTitle": "Dilemma: Hvad ville du have gjort?"
+  },
+  "G3-192": {
+    "title": "Påstand og begrundelse: Hvad overbeviser?",
+    "instruction": "Er det en god grund? Sæt ring om. Er det rigtigt eller forkert?",
+    "printTitle": "Påstand og begrundelse: Hvad overbeviser?"
+  },
+  "G3-789": {
+    "title": "To meninger om den samme sag",
+    "instruction": "Læs, hvad de to børn mener. Hvem kunne sige det? Sæt ring om."
+  },
+  "G3-100": {
+    "title": "Alle mennesker er lige meget værd",
+    "instruction": "Viser det, at alle er lige meget værd? Sæt ring om, og svar."
+  },
+  "G3-708": {
+    "title": "Børn har rettigheder: Hvad betyder det i praksis?",
+    "instruction": "Hvilken ret er det? Træk streger. Er det en ret eller et ønske? Sæt ring om.",
+    "printTitle": "Børn har rettigheder: Hvad betyder det i praksis?"
+  },
+  "G3-191": {
+    "title": "Jødedom, kristendom og islam: Hvad har de fælles?",
+    "instruction": "Hvilken religion hører det til? Træk streger, og sæt ring om.",
+    "printTitle": "Jødedom, kristendom og islam: Hvad har de fælles?"
+  },
+  "G3-710": {
+    "title": "Højtider hos vores klassekammerater",
+    "instruction": "Hvad fejrer man? Træk streger. Er det rigtigt? Sæt ring om."
+  },
+  "G3-087": {
+    "title": "Et nyt liv: fra befrugtet æg til baby",
+    "instruction": "Se på tegningerne. Skriv 1 til 5, og sæt ring om.",
+    "printTitle": "Et nyt liv: fra befrugtet æg til baby"
+  },
+  "G3-088": {
+    "title": "Pige, dreng eller bare mig? Det meste er ens",
+    "instruction": "Gælder det alle eller nogle? Sæt ring om. Er det rigtigt?",
+    "printTitle": "Pige, dreng eller bare mig? Det meste er ens"
+  },
+  "G3-815": {
+    "title": "Mine grænser og dine",
+    "instruction": "Er det i orden? Sæt ring om. Er det rigtigt eller forkert?"
+  },
+  "G3-728": {
+    "title": "Gode og dårlige hemmeligheder",
+    "instruction": "Er det en god eller en dårlig hemmelighed? Sæt ring om, og svar."
+  },
+  "G3-608": {
+    "title": "Vold er aldrig barnets skyld",
+    "instruction": "Er det rigtigt? Sæt ring om. Hvem kan hjælpe? Træk streger."
+  },
+  "G3-969": {
+    "title": "Mobning i skolen og på nettet: Hvad gør vi?",
+    "instruction": "Er det mobning? Sæt ring om. Hvad hjælper? Sæt ring om.",
+    "printTitle": "Mobning i skolen og på nettet: Hvad gør vi?"
   },
   "G3-902": {
     "title": "Er billedet retoucheret? Kroppe i reklamer",
     "instruction": "Hvad har de gjort ved billedet? Træk streger, og sæt ring om.",
     "printTitle": "Er billedet retoucheret? Kroppe i reklamer"
   },
-  "G3-969": {
-    "title": "Mobning i skolen og på nettet: Hvad gør vi?",
-    "instruction": "Er det mobning? Sæt ring om. Hvad hjælper? Sæt ring om.",
-    "printTitle": "Mobning i skolen og på nettet: Hvad gør vi?"
+  "G3-882": {
+    "title": "Privatliv: Hvad deler jeg på nettet?",
+    "instruction": "Må alle se det, eller er det privat? Sæt ring om.",
+    "printTitle": "Privatliv: Hvad deler jeg på nettet?"
+  },
+  "G3-731": {
+    "title": "Er cyklen i orden? Tjek den selv",
+    "instruction": "Find delene på cyklen. Skriv bogstavet, og sæt ring om."
+  },
+  "G3-214": {
+    "title": "Cykeltavler og regler",
+    "instruction": "Hvad betyder tavlen, og hvad viser cyklisten? Træk streger."
+  },
+  "G3-732": {
+    "title": "Farer i trafikken: den blinde vinkel",
+    "instruction": "Hvor er bogstavet? Skriv det. Er det rigtigt? Sæt ring om.",
+    "printTitle": "Farer i trafikken: den blinde vinkel"
+  },
+  "G3-887": {
+    "title": "Små skader: Hvad hjælper?",
+    "instruction": "Hvad hjælper? Træk streger. Er det rigtigt? Sæt ring om."
+  },
+  "G2-048": {
+    "title": "Stabilt sideleje: Vi øver med en voksen",
+    "instruction": "Hvad gør man først? Skriv 1 til 3. Er det rigtigt? Sæt ring om.",
+    "printTitle": "Stabilt sideleje: Vi øver med en voksen"
+  },
+  "G3-031": {
+    "title": "Hjælp ved vandet: bliv selv på land",
+    "instruction": "Hvad ser du ved havnen? Skriv bogstavet, og sæt ring om.",
+    "printTitle": "Hjælp ved vandet: bliv selv på land"
+  },
+  "G3-607": {
+    "title": "Hvis det brænder: ud, og ring 1-1-2",
+    "instruction": "Hvad gør man? Træk streger. Er det rigtigt? Sæt ring om.",
+    "printTitle": "Hvis det brænder: ud, og ring 1-1-2"
+  },
+  "G3-429": {
+    "title": "Job for alle: Hvem kan blive hvad?",
+    "instruction": "Hvilket job er det? Skriv bogstavet. Er det rigtigt? Sæt ring om.",
+    "printTitle": "Job for alle: Hvem kan blive hvad?"
+  },
+  "G3-427": {
+    "title": "Håndværk og fabrik: Sådan bliver tøj til",
+    "instruction": "Hvordan bliver en T-shirt til? Skriv 1 til 5, og sæt ring om.",
+    "printTitle": "Håndværk og fabrik: Sådan bliver tøj til"
+  },
+  "G3-894": {
+    "title": "Lommepenge, opsparing og et lille budget",
+    "instruction": "Er det en indtægt eller en udgift? Sæt ring om. Regn, og skriv.",
+    "printTitle": "Lommepenge, opsparing og et lille budget"
+  },
+  "G3-901": {
+    "title": "Køb med omtanke",
+    "instruction": "Er det med omtanke? Sæt ring om. Er det rigtigt eller forkert?"
+  },
+  "G2-049": {
+    "title": "En god arbejdsdag: tid, løn og sikkerhed",
+    "instruction": "Læs om en arbejdsdag. Skriv svarene, og sæt ring om.",
+    "printTitle": "En god arbejdsdag: tid, løn og sikkerhed"
+  },
+  "G2-050": {
+    "title": "Det vil jeg gerne: mål, vej og fordi",
+    "instruction": "Hvilket job passer? Træk streger. Skriv sætningerne færdige.",
+    "printTitle": "Det vil jeg gerne: mål, vej og fordi"
   }
 }

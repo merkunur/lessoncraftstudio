@@ -27,14 +27,14 @@
   },
   "statements": {
     "egg": "Det kommer ud af et æg.",
-    "change": "Ungen ser helt anderledes ud end det voksne dyr.",
+    "change": "Som ung ser dyret helt anderledes ud end som voksen.",
     "pupa": "En tid er det en puppe.",
     "wings": "Det voksne dyr har vinger.",
     "sixlegs": "Det voksne dyr har seks ben.",
     "nectar": "Det voksne dyr drikker nektar fra blomster.",
-    "tail": "Ungen svømmer med en hale.",
-    "water": "Ungen lever i vand.",
-    "nolegs": "Ungen har først slet ingen ben.",
+    "tail": "Som ung svømmer dyret med en hale.",
+    "water": "Som ung lever dyret i vand.",
+    "nolegs": "Som ung har dyret først slet ingen ben.",
     "fourlegs": "Det voksne dyr har fire ben.",
     "insects": "Det voksne dyr fanger insekter og spiser dem."
   },

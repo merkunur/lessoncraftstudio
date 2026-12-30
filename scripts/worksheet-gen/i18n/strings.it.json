@@ -5269,5 +5269,217 @@
     "title": "Unire le lettere in corsivo: o, b, v, r",
     "instruction": "Parti dal punto, ripassa le lettere e continua.",
     "printTitle": "Unire le lettere in corsivo: o, b, v, r"
+  },
+  "K-083": {
+    "title": "Che cosa racconta la figura?",
+    "instruction": "Guarda bene la figura. Trova le risposte e cerchiale."
+  },
+  "K-086": {
+    "title": "Ti spiego un gioco: un, due, tre, stella!",
+    "instruction": "Ascolta il gioco. Scrivi 1, 2 e 3 sotto le figure."
+  },
+  "K-111": {
+    "title": "La stessa sillaba: MA di mano, MA di matita",
+    "instruction": "Quale parola comincia allo stesso modo? Cerchia la figura."
+  },
+  "K-113": {
+    "title": "Come si sente? Che cosa vuole?",
+    "instruction": "Guarda e ascolta. Come si sente? Cerchia la faccia."
+  },
+  "K-118": {
+    "title": "Sto per fare, faccio, ho fatto",
+    "instruction": "Ascolta la frase. Quale figura va bene? Cerchiala."
+  },
+  "K-121": {
+    "title": "Chi sono? I personaggi delle fiabe",
+    "instruction": "Ascolta l’indovinello. Chi è? Cerchia il personaggio."
+  },
+  "K-122": {
+    "title": "Fra Martino in più lingue: la stessa canzone",
+    "instruction": "Ascolta. È italiano o francese? Colora il cerchio."
+  },
+  "K-169": {
+    "title": "Il mio nome sulla tastiera",
+    "instruction": "Trova i tasti e colorali. Poi trova la prima lettera del tuo nome."
+  },
+  "K-170": {
+    "title": "Filastrocca delle dita: pollice, indice, medio…",
+    "instruction": "Ascolta la filastrocca e muovi le dita. Poi colorale."
+  },
+  "K-186": {
+    "title": "Che cosa fa la bocca quando dico M, S, R?",
+    "instruction": "Fai come la bocca della figura. Quale parola comincia così? Cerchiala."
+  },
+  "K-187": {
+    "title": "Finisci la rima: quale parola va bene?",
+    "instruction": "Ascolta i versi. Quale figura fa rima? Cerchiala."
+  },
+  "K-736": {
+    "title": "Il mio nome: quante lettere, quante sillabe",
+    "instruction": "Scrivi il tuo nome nelle caselle. Colora un cerchio per ogni battito."
+  },
+  "K-742": {
+    "title": "Chi? Dove? Che cosa succede?",
+    "instruction": "Ascolta la storia. Chi? Dove? Che cosa? Cerchia le figure."
+  },
+  "K-744": {
+    "title": "Libro di storie o libro che spiega?",
+    "instruction": "Ascolta il titolo. Racconta una storia o spiega? Colora il cerchio."
+  },
+  "K-879": {
+    "title": "Scrivo a modo mio: la lista e il biglietto",
+    "instruction": "Ascolta. Che cosa va sulla lista? Cerchia tutte le cose giuste."
+  },
+  "K-880": {
+    "title": "Un grazie a chi ci ha aiutato",
+    "instruction": "Ascolta. Quale figura va sul biglietto di grazie? Cerchiala."
+  },
+  "K-881": {
+    "title": "Mostro il mio lavoro: la festa dei grandi",
+    "instruction": "Mostri il tuo lavoro. Questa frase fa piacere? Colora sotto sì o no."
+  },
+  "K-883": {
+    "title": "Cartellini: scrivo il suono che sento",
+    "instruction": "Quale figura va su questo cartellino? Cerchiala."
+  },
+  "K-903": {
+    "title": "Che rumore è? Ascolto con gli occhi chiusi",
+    "instruction": "Ascolta il verso. Quale animale fa così? Cerchialo."
+  },
+  "K-904": {
+    "title": "Parole lunghe e parole corte",
+    "instruction": "Batti le due parole. Quale è più lunga? Cerchia la figura."
+  },
+  "K-905": {
+    "title": "Le scritte intorno a me: insegne e cartelli",
+    "instruction": "Ascolta. Quale cartello ci serve? Cerchialo."
+  },
+  "K-906": {
+    "title": "Una cosa, tante lingue",
+    "instruction": "Ascolta la parola in più lingue. Quale figura è? Cerchiala."
+  },
+  "K-907": {
+    "title": "Io detto, tu scrivi: il mio primo testo",
+    "instruction": "Ascolta che cosa ha dettato il bambino. Di che cosa parla? Cerchia."
+  },
+  "K-908": {
+    "title": "La lingua del robot: che parola è?",
+    "instruction": "Ascolta il robot. Quale parola dice? Cerchia la figura."
+  },
+  "K-909": {
+    "title": "Una parola, due figure",
+    "instruction": "Trova l’altra figura che si chiama allo stesso modo. Cerchiala."
+  },
+  "K-910": {
+    "title": "Batti il ritmo: giro giro tondo e altre filastrocche",
+    "instruction": "Ascolta la parola. Quale figura fa rima? Cerchiala."
+  },
+  "K-911": {
+    "title": "Quante parole? Un gettone per ogni parola",
+    "instruction": "Ascolta la frase. Sono due parole o tre? Colora il cerchio."
+  },
+  "K-912": {
+    "title": "Unisco e cambio una sillaba",
+    "instruction": "Ascolta i pezzi e uniscili. Che parola è? Cerchia la figura."
+  },
+  "K-914": {
+    "title": "Uguali o diverse? Ascolto due parole",
+    "instruction": "Ascolta due parole. Sono uguali o diverse? Colora il cerchio."
+  },
+  "K-915": {
+    "title": "Due parole ne fanno una: portaombrelli",
+    "instruction": "Ascolta due parole e dille insieme. Che cosa diventa? Cerchia la figura."
+  },
+  "K-916": {
+    "title": "Un gettone per ogni suono",
+    "instruction": "Di’ la parola piano. Colora un quadretto per ogni suono."
+  },
+  "K-917": {
+    "title": "Da sinistra a destra: la strada della scrittura",
+    "instruction": "Parti dal punto verde. Segui la strada fino alla figura."
+  },
+  "K-918": {
+    "title": "Una parola detta, una parola scritta",
+    "instruction": "Ascolta e tocca ogni parola. Colora un cerchio per ogni parola."
+  },
+  "K-921": {
+    "title": "Le lettere che sono mie",
+    "instruction": "Scrivi il tuo nome. Poi colora le tue lettere."
+  },
+  "K-922": {
+    "title": "Ciao, mi chiamo…: saluto, chiedo, ringrazio",
+    "instruction": "Ascolta. In quale figura si dice così? Cerchia la figura."
+  },
+  "K-923": {
+    "title": "Alzo la mano, ascolto, aspetto il mio turno",
+    "instruction": "Ascolta la regola. Quale figura la mostra? Cerchiala."
+  },
+  "K-924": {
+    "title": "Occhi, orecchie, corpo: ecco come ascolto",
+    "instruction": "Ascolta la domanda. Quale parte del corpo è? Cerchiala."
+  },
+  "K-925": {
+    "title": "Il libro: copertina, titolo, autore",
+    "instruction": "Ascolta. Quale parte del libro è? Cerchiala."
+  },
+  "K-926": {
+    "title": "Che cosa vorrà dire? Parole mai sentite",
+    "instruction": "Ascolta la frase. C’è una parola nuova: quale figura la mostra?"
+  },
+  "K-927": {
+    "title": "La mano che racconta: chi, dove, quando",
+    "instruction": "Ascolta il racconto. Rispondi alle domande e cerchia le figure."
+  },
+  "K-928": {
+    "title": "Indovina che cos’è: io descrivo",
+    "instruction": "Ascolta i tre indizi. Che animale è? Cerchialo."
+  },
+  "K-930": {
+    "title": "Parlo piano o parlo forte? Quale voce serve qui?",
+    "instruction": "Guarda il posto. Voce normale o voce forte? Colora il cerchio."
+  },
+  "K-932": {
+    "title": "Chi mi può aiutare? Dico che cosa mi serve",
+    "instruction": "Ascolta chi chiede aiuto. Che cosa gli serve? Cerchia la figura."
+  },
+  "K-933": {
+    "title": "Ascolta e colora: i vestiti d’autunno",
+    "instruction": "Ascolta una consegna alla volta. Colora i vestiti."
+  },
+  "K-935": {
+    "title": "Striscio, saltello, trotto: mimo i verbi",
+    "instruction": "Ascolta e prova anche tu. Chi si muove così? Cerchia l’animale."
+  },
+  "K-937": {
+    "title": "Dico di più: perché, per, quando",
+    "instruction": "Ascolta. Quale figura finisce la frase? Cerchiala."
+  },
+  "K-940": {
+    "title": "Che cosa succederà? Cerco gli indizi",
+    "instruction": "Ascolta l’indizio. Che cosa vedremo tra poco? Cerchia la figura."
+  },
+  "K-941": {
+    "title": "I tre porcellini: racconto con le figure",
+    "instruction": "Ascolta la fiaba. Scrivi 1, 2, 3 e 4 sotto le figure."
+  },
+  "K-942": {
+    "title": "Qual è il problema? Come si risolve?",
+    "instruction": "Guarda il problema. Come si risolve? Cerchia la figura."
+  },
+  "K-943": {
+    "title": "Due storie con un lupo: uguale o diverso?",
+    "instruction": "In quale fiaba succede? Colora il cerchio sotto la fiaba."
+  },
+  "K-944": {
+    "title": "Chi parla? Recito Cappuccetto Rosso",
+    "instruction": "Chi lo dice: Cappuccetto Rosso o il lupo? Colora il cerchio."
+  },
+  "K-947": {
+    "title": "Passo dopo passo: ricette e istruzioni con le figure",
+    "instruction": "Ascolta che cosa si fa. Scrivi 1, 2 e 3 sotto le figure."
+  },
+  "K-951": {
+    "title": "Il mio libro preferito e perché",
+    "instruction": "Ascolta. Quale libro va bene per lui o per lei? Cerchialo."
   }
 }

@@ -13781,14 +13781,16 @@
       "sv": "Spåra ditt namn. Ringa in bokstäverna i ditt namn i alfabetet. Rita en prick för varje bokstav och räkna prickarna.",
       "no": "Klapp navnet ditt. Farg en prikk for hvert klapp. Pynt rundt navnet.",
       "fi": "Taputa nimesi. Väritä ympyrä jokaisesta taputuksesta. Koristele nimi.",
-      "da": "Klap dit navn. Farv en prik for hvert klap. Pynt rundt om navnet."
+      "da": "Klap dit navn. Farv en prik for hvert klap. Pynt rundt om navnet.",
+      "it": "Scrivi il tuo nome nelle caselle. Colora un cerchio per ogni battito."
     },
     "2": {
       "en": "Copy your name on the empty line. Ring the letters of your name in the alphabet. Draw a dot for each letter and count the dots.",
       "sv": "Skriv av ditt namn på den tomma raden. Ringa in bokstäverna i ditt namn i alfabetet. Rita en prick för varje bokstav och räkna prickarna.",
       "no": "Klapp navnet. Hvor mange klapp? Farg ringen.",
       "fi": "Taputa nimi. Montako taputusta? Väritä ympyrä.",
-      "da": "Klap navnet. Hvor mange klap? Farv ringen."
+      "da": "Klap navnet. Hvor mange klap? Farv ringen.",
+      "it": "Quante lettere ha il nome? Colora un quadretto per ogni lettera."
     },
     "3": {
       "en": "Write your name by yourself. Write a name that starts with the same letter. Ring the letters of your name in the alphabet. Draw a dot for each letter and count the dots.",
@@ -13804,7 +13806,8 @@
       "da": {
         "title": "Mit navn: det første bogstav",
         "instruction": "Find det første bogstav i dit navn. Find også en vens."
-      }
+      },
+      "it": "Scrivi il tuo nome e quello di un amico. Quale è più lungo?"
     }
   },
   "K-737": {
@@ -13977,7 +13980,8 @@
       "fr": "Écoute, puis entoure l’image qui répond. Dessine ton moment préféré.",
       "no": "Lytt til fortellingen. Hvem, hvor og hva? Sett ring.",
       "fi": "Kuuntele tarina. Kuka, missä ja mitä? Ympyröi.",
-      "da": "Lyt til historien. Hvem, hvor og hvad? Sæt ring om det."
+      "da": "Lyt til historien. Hvem, hvor og hvad? Sæt ring om det.",
+      "it": "Ascolta la storia. Chi? Dove? Che cosa? Cerchia le figure."
     },
     "2": {
       "en": "Listen to the story. Two pictures in each row fit the story. Ring them: who was in it, where they were and what happened.",
@@ -13985,7 +13989,8 @@
       "fr": "Écoute l’histoire. Sur chaque ligne, entoure l’image qui répond.",
       "no": "Lytt til fortellingen. Finn svarene blant tre bilder. Sett ring.",
       "fi": "Kuuntele tarina. Etsi vastaus kolmesta kuvasta. Ympyröi.",
-      "da": "Lyt til historien. Find svaret blandt tre billeder. Sæt ring om det."
+      "da": "Lyt til historien. Find svaret blandt tre billeder. Sæt ring om det.",
+      "it": "Ascolta la storia. Trova la risposta tra tre figure e cerchiala."
     },
     "3": {
       "en": "Listen to the story. Draw in the boxes who was in it, where they were and what happened.",
@@ -14002,7 +14007,8 @@
       "da": {
         "title": "Hvem, hvor og hvad: din egen historie",
         "instruction": "Find på en historie. Tegn hvem, hvor og hvad der sker."
-      }
+      },
+      "it": "Inventa una storia. Disegna chi c’è, dove siamo e che cosa succede."
     }
   },
   "K-743": {
@@ -14043,14 +14049,16 @@
       "sv": "Lyssna när din lärare säger vad björnen gör. Är det på riktigt eller påhittat? Dra ett streck från bilden till faktaboken eller sagoboken.",
       "no": "Er det fra en fortelling eller fra ei faktabok? Farg ringen.",
       "fi": "Onko tämä satukirjasta vai tietokirjasta? Väritä ympyrä.",
-      "da": "Er det fra en historie eller en fagbog? Farv ringen."
+      "da": "Er det fra en historie eller en fagbog? Farv ringen.",
+      "it": "Ascolta il titolo. Racconta una storia o spiega? Colora il cerchio."
     },
     "2": {
       "en": "Listen as your teacher says what the bear does. Is it real or made up? Draw a line from the picture to the fact book or the storybook.",
       "sv": "Lyssna när din lärare säger vad björnen gör. Är det på riktigt eller påhittat? Dra ett streck från bilden till faktaboken eller sagoboken.",
       "no": "Lytt godt. Er det funnet på, eller er det fakta? Farg ringen.",
       "fi": "Kuuntele tarkasti. Keksittyä vai tietoa? Väritä ympyrä.",
-      "da": "Lyt godt efter. Er det fundet på, eller er det fakta? Farv ringen."
+      "da": "Lyt godt efter. Er det fundet på, eller er det fakta? Farv ringen.",
+      "it": "Ascolta la frase. Da quale libro viene? Colora il cerchio."
     },
     "3": {
       "en": "Listen as your teacher reads the sentence. Does it belong to the fact book or the storybook? Ring the right book on the row.",
@@ -14066,7 +14074,8 @@
       "da": {
         "title": "Historie eller fagbog? Tegn begge dele",
         "instruction": "Tegn dyret to gange: som det er, og som du finder på det."
-      }
+      },
+      "it": "Disegna l’animale due volte: com’è davvero e in una storia."
     }
   },
   "G1-731": {
@@ -26817,7 +26826,8 @@
       "nl": "Teken de voorkant. Schrijf voor wie de kaart is en van wie.",
       "no": "Lytt. Hva hører til på lista? Sett ring rundt alt.",
       "fi": "Kuuntele. Mitkä kuuluvat listaan? Ympyröi kaikki.",
-      "da": "Lyt. Hvad skal på listen? Sæt ring om det hele."
+      "da": "Lyt. Hvad skal på listen? Sæt ring om det hele.",
+      "it": "Ascolta. Che cosa va sulla lista? Cerchia tutte le cose giuste."
     },
     "2": {
       "en": "Write for four reasons. Start at the green dot. Circle your end mark.",
@@ -26829,7 +26839,8 @@
       "nl": "Kies een wens en kleur het rondje. Teken en schrijf de kaart.",
       "no": "Lytt til hva vi trenger. Skriv det på lista på din måte.",
       "fi": "Kuuntele, mitä tarvitaan. Tee siitä lista omalla tavallasi.",
-      "da": "Lyt til, hvad vi skal bruge. Lav en liste på din egen måde."
+      "da": "Lyt til, hvad vi skal bruge. Lav en liste på din egen måde.",
+      "it": "Ascolta che cosa serve. Scrivi la lista a modo tuo."
     },
     "3": {
       "en": "Write for two reasons. Then listen and circle the end mark each sentence needs.",
@@ -26847,7 +26858,8 @@
       "da": {
         "title": "Jeg skriver på min egen måde: en seddel til dig",
         "instruction": "Lav en seddel til en anden. Tegn, og skriv på din egen måde."
-      }
+      },
+      "it": "Scrivi un biglietto a un amico. Disegna e scrivi a modo tuo."
     }
   },
   "K-880": {
@@ -26856,14 +26868,16 @@
       "de": "Wir schreiben zusammen einen Dankesbrief. Male deine Idee dafür.",
       "no": "Lytt. Hvilket bilde passer på takkekortet? Sett ring.",
       "fi": "Kuuntele. Mikä kuva sopii kiitoskorttiin? Ympyröi.",
-      "da": "Lyt. Hvilket billede passer til takkekortet? Sæt ring om det."
+      "da": "Lyt. Hvilket billede passer til takkekortet? Sæt ring om det.",
+      "it": "Ascolta. Quale figura va sul biglietto di grazie? Cerchiala."
     },
     "2": {
       "en": "Draw your idea for our note. Then circle how we made it better.",
       "de": "Male deine Idee für unseren Brief. Kreise dann ein, wie wir ihn besser gemacht haben.",
       "no": "Hva mangler på kortet? Sett ring rundt tallet.",
       "fi": "Mikä osa kortista puuttuu? Ympyröi numero.",
-      "da": "Hvad mangler der på kortet? Sæt ring om tallet."
+      "da": "Hvad mangler der på kortet? Sæt ring om tallet.",
+      "it": "Che cosa manca nel biglietto? Cerchia il numero."
     },
     "3": {
       "en": "Draw your idea. Circle how we made our note better and the one that starts with a capital letter.",
@@ -26879,7 +26893,8 @@
       "da": {
         "title": "Takkekort: mit eget kort",
         "instruction": "Lav et takkekort. Hvem skal have det?"
-      }
+      },
+      "it": "Fai un biglietto di grazie. Disegna e firma con il tuo nome."
     }
   },
   "K-881": {
@@ -26887,13 +26902,15 @@
       "en": "Share your page. Look at a friend’s work and circle what you like.",
       "no": "Er dette fint å si til den som viser fram? Farg ringen.",
       "fi": "Onko tämä mukava kuulla, kun esittelee kirjaansa? Väritä ympyrä.",
-      "da": "Er det rart at høre, når du viser din bog? Farv ringen ved ja eller nej."
+      "da": "Er det rart at høre, når du viser din bog? Farv ringen ved ja eller nej.",
+      "it": "Mostri il tuo lavoro. Questa frase fa piacere? Colora sotto sì o no."
     },
     "2": {
       "en": "Share your page. Draw a work you like and circle why.",
       "no": "Hva gjør vi når vi viser fram ei bok? Sett ring rundt tallet.",
       "fi": "Mitä teemme, kun esittelemme kirjan? Ympyröi numero.",
-      "da": "Hvad gør vi, når vi viser en bog frem? Sæt ring om tallet."
+      "da": "Hvad gør vi, når vi viser en bog frem? Sæt ring om tallet.",
+      "it": "Che cosa dico quando mostro il mio lavoro? Cerchia il numero."
     },
     "3": {
       "en": "Share your page. Draw two works and circle what you like in each.",
@@ -26908,7 +26925,8 @@
       "da": {
         "title": "Vi viser vores bog frem: min bog",
         "instruction": "Tegn forsiden på din bog. Hvad vil du fortælle om den?"
-      }
+      },
+      "it": "Fai la copertina della tua cartellina. Disegna e scrivi il nome."
     }
   },
   "K-882": {
@@ -26928,14 +26946,16 @@
       "nl": "Hoe begint het woord? Zet een kring om de letter.",
       "no": "Hva skal det være bilde av på merkelappen? Sett ring.",
       "fi": "Mikä kuva nimilappuun tulee? Ympyröi.",
-      "da": "Hvilket billede skal på navnesedlen? Sæt ring om det."
+      "da": "Hvilket billede skal på navnesedlen? Sæt ring om det.",
+      "it": "Quale figura va su questo cartellino? Cerchiala."
     },
     "2": {
       "en": "Say each word. Write its first and its last letter.",
       "nl": "Hoe begint het woord? Schrijf de letter in het vakje.",
       "no": "Si ordet. Hva hører du først? Skriv det på merkelappen.",
       "fi": "Sano sana. Minkä äänteen kuulet ensin? Kirjoita se lappuun.",
-      "da": "Sig ordet. Hvilken lyd hører du først? Skriv den på sedlen."
+      "da": "Sig ordet. Hvilken lyd hører du først? Skriv den på sedlen.",
+      "it": "Di’ la parola. Quale suono senti per primo? Scrivilo a modo tuo."
     },
     "3": {
       "en": "Write the first letter. Then draw your own space picture and label it.",
@@ -26951,7 +26971,8 @@
       "da": {
         "title": "Navnesedler: mine egne sedler",
         "instruction": "Lav fire navnesedler til klassen. Tegn, og skriv."
-      }
+      },
+      "it": "Prepara quattro cartellini per la sezione. Disegna e scrivi."
     }
   },
   "K-884": {
@@ -27679,7 +27700,8 @@
       "nl": "Doe je ogen dicht en luister. Wat hoor je? Zet een kring.",
       "no": "Lytt til lyden. Hvem sier det? Sett ring.",
       "fi": "Kuuntele ääntä. Kuka niin sanoo? Ympyröi.",
-      "da": "Lyt til lyden. Hvilket dyr siger sådan? Sæt ring om det."
+      "da": "Lyt til lyden. Hvilket dyr siger sådan? Sæt ring om det.",
+      "it": "Ascolta il verso. Quale animale fa così? Cerchialo."
     },
     "2": {
       "en": "Listen carefully. What makes this noise? Circle the right picture.",
@@ -27689,7 +27711,8 @@
       "nl": "Luister goed. Wat maakt dit geluid? Zet een kring.",
       "no": "Lytt til lyden. Hvilken ting lager den? Sett ring.",
       "fi": "Kuuntele ääntä. Mikä sen tekee? Ympyröi.",
-      "da": "Lyt til lyden. Hvad laver den? Sæt ring om billedet."
+      "da": "Lyt til lyden. Hvad laver den? Sæt ring om billedet.",
+      "it": "Ascolta il rumore. Che cosa lo fa? Cerchia la figura."
     },
     "3": {
       "en": "Listen: you hear two noises. Write 1 in the box under the picture of the first noise and 2 in the box under the picture of the second.",
@@ -27699,7 +27722,8 @@
       "nl": "Je hoort twee geluiden. Schrijf 1 bij het eerste en 2 bij het tweede.",
       "no": "Lytt til to lyder. Hva kom først? Skriv 1 og 2.",
       "fi": "Kuuntele kaksi ääntä. Kumpi tuli ensin? Kirjoita 1 ja 2.",
-      "da": "Lyt til to lyde. Hvad kom først? Skriv 1 og 2."
+      "da": "Lyt til to lyde. Hvad kom først? Skriv 1 og 2.",
+      "it": "Ascolta due rumori. Quale viene prima? Scrivi 1 e 2."
     }
   },
   "K-904": {
@@ -27711,7 +27735,8 @@
       "nl": "Klap de twee woorden. Welk woord duurt langer? Zet een kring.",
       "no": "Klapp de to ordene. Hvilket ord er lengst? Sett ring.",
       "fi": "Taputa molemmat sanat. Kumpi sana on pidempi? Ympyröi.",
-      "da": "Klap de to ord. Hvilket ord er længst? Sæt ring om billedet."
+      "da": "Klap de to ord. Hvilket ord er længst? Sæt ring om billedet.",
+      "it": "Batti le due parole. Quale è più lunga? Cerchia la figura."
     },
     "2": {
       "en": "Say and clap both words. Circle the longer word. Careful: a big thing can have a short word!",
@@ -27721,7 +27746,8 @@
       "nl": "Klap het woord. Hoeveel stukjes hoor je? Kleur het rondje.",
       "no": "Klapp ordet. Hvor mange klapp hører du? Farg ringen.",
       "fi": "Taputa sana. Montako taputusta kuulet? Väritä ympyrä.",
-      "da": "Klap ordet. Hvor mange klap hører du? Farv ringen."
+      "da": "Klap ordet. Hvor mange klap hører du? Farv ringen.",
+      "it": "Batti la parola. Quanti battiti senti? Colora il cerchio."
     },
     "3": {
       "en": "Say and clap the three words. Write 1 under the shortest, 2 under the middle one and 3 under the longest word.",
@@ -27731,7 +27757,8 @@
       "nl": "Klap de woorden. Schrijf 1 bij het kortste, dan 2, en 3 bij het langste.",
       "no": "Klapp ordene. Skriv 1 ved det korteste og 3 ved det lengste.",
       "fi": "Taputa sanat. Lyhin saa numeron 1, pisin numeron 3.",
-      "da": "Klap ordene. Skriv 1 ved det korteste ord og 3 ved det længste."
+      "da": "Klap ordene. Skriv 1 ved det korteste ord og 3 ved det længste.",
+      "it": "Batti le tre parole. Scrivi 1 sotto la più corta e 3 sotto la più lunga."
     }
   },
   "K-905": {
@@ -27743,7 +27770,8 @@
       "nl": "Zie je letters of alleen een plaatje? Kleur het rondje.",
       "no": "Lytt. Hvilket skilt trenger vi? Sett ring.",
       "fi": "Kuuntele. Minkä kyltin tarvitsemme? Ympyröi.",
-      "da": "Lyt. Hvilket skilt har vi brug for? Sæt ring om det."
+      "da": "Lyt. Hvilket skilt har vi brug for? Sæt ring om det.",
+      "it": "Ascolta. Quale cartello ci serve? Cerchialo."
     },
     "2": {
       "en": "What does it say? Listen and join the writing to its picture.",
@@ -27753,7 +27781,8 @@
       "nl": "Luister. Welk bord of pak helpt je? Zet een kring.",
       "no": "Lytt. Hvilket av de tre skiltene passer? Sett ring.",
       "fi": "Kuuntele. Mikä kolmesta kyltistä sopii? Ympyröi.",
-      "da": "Lyt. Hvilket af de tre skilte passer? Sæt ring om det."
+      "da": "Lyt. Hvilket af de tre skilte passer? Sæt ring om det.",
+      "it": "Che cosa trovi dove c’è questo cartello? Cerchia la figura."
     },
     "3": {
       "en": "Make your own shopping list: draw what you want to buy and write it next to it as you can.",
@@ -27772,7 +27801,8 @@
       "da": {
         "title": "Skilte og symboler: lav dit eget skilt",
         "instruction": "Lav et skilt til klassen. Tegn det, så alle forstår det."
-      }
+      },
+      "it": "Inventa un cartello per la sezione. Disegnalo chiaro e grande."
     }
   },
   "K-906": {
@@ -27783,7 +27813,8 @@
       "nl": "Hoe noem je dit bij jou thuis? Zeg het. Een volwassene schrijft het op.",
       "no": "Lytt til ordet på tre språk. Hvilket bilde er det? Sett ring.",
       "fi": "Kuuntele sana kolmella kielellä. Mikä kuva se on? Ympyröi.",
-      "da": "Lyt til ordet på flere sprog. Hvilket billede er det? Sæt ring om det."
+      "da": "Lyt til ordet på flere sprog. Hvilket billede er det? Sæt ring om det.",
+      "it": "Ascolta la parola in più lingue. Quale figura è? Cerchiala."
     },
     "2": {
       "en": "Say each word in German and then in your language. A grown-up writes your word down.",
@@ -27792,7 +27823,8 @@
       "nl": "Vertel hoe het bij jou thuis heet en vraag het een ander kind. Schrijf de woorden op, samen met de juf of meester.",
       "no": "Lytt til ordet på to språk. Hvilket bilde er det? Sett ring.",
       "fi": "Kuuntele vieraat sanat. Mikä kuva se on? Ympyröi.",
-      "da": "Lyt til ordene fra andre sprog. Hvilket billede er det? Sæt ring om det."
+      "da": "Lyt til ordene fra andre sprog. Hvilket billede er det? Sæt ring om det.",
+      "it": "Ascolta bene: le parole si somigliano meno. Quale figura è?"
     },
     "3": {
       "en": "Say each word in German and then in your language. A grown-up writes your word down. Draw your favourite word at the bottom.",
@@ -27810,7 +27842,8 @@
       "da": {
         "title": "Én ting, mange sprog: mit ord",
         "instruction": "Tegn noget, du godt kan lide. Hvad hedder det på et andet sprog?"
-      }
+      },
+      "it": "Disegna una cosa che ti piace. Come si dice in un’altra lingua?"
     }
   },
   "K-907": {
@@ -27822,7 +27855,8 @@
       "nl": "Teken en vertel één zin. Een volwassene schrijft hem op.",
       "no": "Lytt til det barnet forteller. Hva handler det om? Sett ring.",
       "fi": "Kuuntele, mitä lapsi kertoo. Mistä hän kertoo? Ympyröi.",
-      "da": "Lyt til, hvad barnet fortæller. Hvad handler det om? Sæt ring om det."
+      "da": "Lyt til, hvad barnet fortæller. Hvad handler det om? Sæt ring om det.",
+      "it": "Ascolta che cosa ha dettato il bambino. Di che cosa parla? Cerchia."
     },
     "2": {
       "en": "Draw two pictures: what came first, what came next? Tell it. A grown-up writes it down.",
@@ -27832,7 +27866,8 @@
       "nl": "Teken twee stukjes en vertel erbij: eerst en toen.",
       "no": "Hva sa barnet, ord for ord? Sett ring rundt tallet.",
       "fi": "Mitä lapsi sanoi, sana sanalta? Ympyröi numero.",
-      "da": "Hvad sagde barnet, ord for ord? Sæt ring om tallet."
+      "da": "Hvad sagde barnet, ord for ord? Sæt ring om tallet.",
+      "it": "Quale testo dice proprio le parole del bambino? Cerchia il numero."
     },
     "3": {
       "en": "Draw your story in three pictures: beginning, middle, end. Tell it. A grown-up writes it down.",
@@ -27851,7 +27886,8 @@
       "da": {
         "title": "Jeg fortæller, du skriver: min historie",
         "instruction": "Fortæl en historie. En voksen skriver. Tegn et billede til."
-      }
+      },
+      "it": "Racconta una storia con C’era una volta. Un adulto scrive."
     }
   },
   "K-908": {
@@ -27861,7 +27897,8 @@
       "nl": "De robot praat: p … op. Welk woord is het? Zet een kring.",
       "no": "Lytt til roboten. Hvilket ord sier den? Sett ring.",
       "fi": "Kuuntele robottia. Minkä sanan se sanoo? Ympyröi.",
-      "da": "Lyt til robotten. Hvilket ord siger den? Sæt ring om billedet."
+      "da": "Lyt til robotten. Hvilket ord siger den? Sæt ring om billedet.",
+      "it": "Ascolta il robot. Quale parola dice? Cerchia la figura."
     },
     "2": {
       "en": "The robot speaks very slowly. Put the word together and circle the picture.",
@@ -27869,7 +27906,8 @@
       "nl": "Plak het begin en de rest aan elkaar. Zet een kring om het plaatje.",
       "no": "Lytt til roboten. Nå sier den én lyd om gangen. Sett ring.",
       "fi": "Kuuntele robottia. Se sanoo ensin yhden äänteen. Ympyröi.",
-      "da": "Lyt til robotten. Nu siger den én lyd ad gangen. Sæt ring om billedet."
+      "da": "Lyt til robotten. Nu siger den én lyd ad gangen. Sæt ring om billedet.",
+      "it": "Ascolta bene tutta la parola del robot. Cerchia la figura."
     },
     "3": {
       "en": "The robot speaks very slowly. Put the word together and circle the picture.",
@@ -27877,7 +27915,8 @@
       "nl": "De woorden lijken op elkaar. Luister goed naar de robot en zet een kring.",
       "no": "Lytt til roboten. Nå er ordene lengre. Sett ring.",
       "fi": "Kuuntele robottia. Nyt se sanoo jokaisen äänteen. Ympyröi.",
-      "da": "Lyt til robotten. Nu er ordene længere. Sæt ring om billedet."
+      "da": "Lyt til robotten. Nu er ordene længere. Sæt ring om billedet.",
+      "it": "Adesso il robot dice un suono alla volta. Che parola è?"
     }
   },
   "K-909": {
@@ -27887,7 +27926,8 @@
       "nl": "Kijk naar het plaatje. Wat heet nog meer zo? Zet een kring.",
       "no": "Finn det andre bildet som har samme navn. Sett ring.",
       "fi": "Etsi toinen kuva, jolla on sama nimi. Ympyröi.",
-      "da": "Find det andet billede, der hedder det samme. Sæt ring om det."
+      "da": "Find det andet billede, der hedder det samme. Sæt ring om det.",
+      "it": "Trova l’altra figura che si chiama allo stesso modo. Cerchiala."
     },
     "2": {
       "en": "Listen to the word. Join the two pictures that have the same name. One picture has no partner.",
@@ -27895,7 +27935,8 @@
       "nl": "Welke twee plaatjes heten hetzelfde? Zet twee kringen.",
       "no": "Lytt til setningen. Hvilket av bildene passer? Sett ring.",
       "fi": "Kuuntele lause. Mikä kuva sopii siihen? Ympyröi.",
-      "da": "Lyt til sætningen. Hvilket billede passer? Sæt ring om det."
+      "da": "Lyt til sætningen. Hvilket billede passer? Sæt ring om det.",
+      "it": "Ascolta la frase. Di quale figura si parla? Cerchiala."
     },
     "3": {
       "en": "Listen to the word. Join the two pictures that have the same name. One picture has no partner. Draw the other meaning at the bottom.",
@@ -27912,7 +27953,8 @@
       "da": {
         "title": "Ét ord, to billeder: tegn det andet",
         "instruction": "Tegn noget andet, der hedder det samme."
-      }
+      },
+      "it": "Che cos’altro si chiama così? Disegnalo."
     }
   },
   "K-910": {
@@ -27924,7 +27966,8 @@
       "nl": "Zeg het versje mee en klap. Kleur bij elke klap een rondje.",
       "no": "Hør på ordet. Hvilket bilde rimer på det? Sett ring.",
       "fi": "Kuuntele sana. Mikä kuva rimmaa sen kanssa? Ympyröi.",
-      "da": "Lyt til ordet. Hvilket billede rimer på det? Sæt ring om det."
+      "da": "Lyt til ordet. Hvilket billede rimer på det? Sæt ring om det.",
+      "it": "Ascolta la parola. Quale figura fa rima? Cerchiala."
     },
     "2": {
       "en": "Say the rhyme and clap along. Join the rhyming pictures at the top. Circle the picture that rhymes at the bottom.",
@@ -27934,7 +27977,8 @@
       "nl": "Klap het versje en kleur de rondjes. Welk woord rijmt? Zet een kring.",
       "no": "Klapp takten. Farg en ring for hvert klapp.",
       "fi": "Taputa rytmi. Väritä ympyrä jokaisesta taputuksesta.",
-      "da": "Klap rytmen. Farv en ring for hvert klap."
+      "da": "Klap rytmen. Farv en ring for hvert klap.",
+      "it": "Batti le mani. Colora un cerchio per ogni battito."
     },
     "3": {
       "en": "Say the rhyme and clap along. Join the rhyming pictures at the top. Circle the picture that rhymes at the bottom.",
@@ -27956,7 +28000,8 @@
       "da": {
         "title": "Remser: vi laver vores egen",
         "instruction": "Find to ord, der rimer. Tegn dem, og lav en remse."
-      }
+      },
+      "it": "Trova due parole in rima. Disegnale e inventa una filastrocca."
     }
   },
   "K-911": {
@@ -27967,7 +28012,8 @@
       "nl": "Luister naar de zin. Hoeveel woorden tel je? Zet een kring om de stippen.",
       "no": "Lytt til setningen. Er det to ord eller tre? Farg ringen.",
       "fi": "Kuuntele lause. Onko siinä kaksi vai kolme sanaa? Väritä ympyrä.",
-      "da": "Lyt til sætningen. Er der to eller tre ord? Farv ringen."
+      "da": "Lyt til sætningen. Er der to eller tre ord? Farv ringen.",
+      "it": "Ascolta la frase. Sono due parole o tre? Colora il cerchio."
     },
     "2": {
       "en": "Listen to the sentence and clap for each word. Color one box for each word.",
@@ -27976,7 +28022,8 @@
       "nl": "Kleur voor elk woord een rondje. Vergeet de kleine woorden niet.",
       "no": "Lytt til setningen. Hvor mange ord er det? Farg ringen.",
       "fi": "Kuuntele lause. Montako sanaa siinä on? Väritä ympyrä.",
-      "da": "Lyt til sætningen. Hvor mange ord er der? Farv ringen."
+      "da": "Lyt til sætningen. Hvor mange ord er der? Farv ringen.",
+      "it": "Ascolta la frase. Quante parole senti? Colora il cerchio."
     },
     "3": {
       "en": "Listen to the sentence and clap for each word. Color one box for each word.",
@@ -27985,7 +28032,8 @@
       "nl": "Welke zin heeft meer woorden? Zet een kring om het plaatje.",
       "no": "Lytt til setningen, si den selv og tell. Farg ringen.",
       "fi": "Kuuntele lause, sano se itse ja laske. Väritä ympyrä.",
-      "da": "Lyt til sætningen, sig den selv, og tæl. Farv ringen."
+      "da": "Lyt til sætningen, sig den selv, og tæl. Farv ringen.",
+      "it": "Ascolta due frasi. Quale parola è nuova? Conta la seconda frase."
     }
   },
   "K-912": {
@@ -27997,7 +28045,8 @@
       "nl": "Plak de stukjes aan elkaar. Welk woord hoor je? Zet een kring.",
       "no": "Si hele ordet. Ta bort den første delen. Hva er igjen? Sett ring.",
       "fi": "Kuuntele kaksi tavua. Yhdistä ne. Mikä sana? Ympyröi.",
-      "da": "Sig hele ordet. Tag den første del væk. Hvad er der tilbage? Sæt ring om det."
+      "da": "Sig hele ordet. Tag den første del væk. Hvad er der tilbage? Sæt ring om det.",
+      "it": "Ascolta i pezzi e uniscili. Che parola è? Cerchia la figura."
     },
     "2": {
       "en": "Listen to the long word. Leave out the first part. Circle the picture of what is left.",
@@ -28007,7 +28056,8 @@
       "nl": "Laat een stuk van het woord weg. Wat hoor je nog? Zet een kring.",
       "no": "Lytt godt, og ta bort den ene delen av ordet. Sett ring rundt bildet av det som er igjen.",
       "fi": "Ota sanasta alku pois. Mitä jää jäljelle? Ympyröi.",
-      "da": "Lyt godt efter, og tag en del af ordet væk. Sæt ring om det, der er tilbage."
+      "da": "Lyt godt efter, og tag en del af ordet væk. Sæt ring om det, der er tilbage.",
+      "it": "Cambia la prima sillaba. Che parola diventa? Cerchia la figura."
     },
     "3": {
       "en": "Listen to the word. Swap the first syllable. Circle the picture of the new word.",
@@ -28023,7 +28073,8 @@
       "nl": "De stukjes staan verkeerd om. Welk woord is het? Zet een kring.",
       "no": "Nå tar vi bort bare en liten bit. Sett ring rundt bildet av ordet som er igjen.",
       "fi": "Vaihda sanan loppu. Mikä uusi sana syntyy? Ympyröi.",
-      "da": "Nu tager vi kun en lille bid af ordet væk. Sæt ring om det, der er tilbage."
+      "da": "Nu tager vi kun en lille bid af ordet væk. Sæt ring om det, der er tilbage.",
+      "it": "Le sillabe sono mescolate. Quale parola è? Cerchia la figura."
     }
   },
   "K-913": {
@@ -28054,7 +28105,8 @@
       "nl": "Hoor je twee keer hetzelfde woord of twee verschillende? Kleur het rondje.",
       "no": "Lytt til to ord. Er de like eller ulike? Farg ringen.",
       "fi": "Kuuntele kaksi sanaa. Ovatko ne samat vai eri? Väritä ympyrä.",
-      "da": "Lyt til to ord. Er de ens eller forskellige? Farv ringen."
+      "da": "Lyt til to ord. Er de ens eller forskellige? Farv ringen.",
+      "it": "Ascolta due parole. Sono uguali o diverse? Colora il cerchio."
     },
     "2": {
       "en": "Listen to the two words. If they sound the same, circle the same shapes. If they sound different, circle the different shapes.",
@@ -28063,7 +28115,8 @@
       "nl": "Luister heel precies. Hetzelfde of anders? Kleur het rondje.",
       "no": "Lytt etter den første lyden. Er ordene like eller ulike? Farg ringen.",
       "fi": "Kuuntele sanojen alkua. Ovatko sanat samat vai eri? Väritä ympyrä.",
-      "da": "Lyt til den første lyd. Er ordene ens eller forskellige? Farv ringen."
+      "da": "Lyt til den første lyd. Er ordene ens eller forskellige? Farv ringen.",
+      "it": "Ascolta bene l’inizio. Uguali o diverse? Colora il cerchio."
     },
     "3": {
       "en": "Listen to the two words. If they sound the same, circle the same shapes. If they sound different, circle the different shapes.",
@@ -28075,7 +28128,8 @@
       "nl": "De woorden lijken op elkaar. Welk woord hoor je? Zet een kring om het plaatje.",
       "no": "Lytt til tre ord. Hvilket er annerledes? Farg ringen.",
       "fi": "Kuuntele kolme sanaa. Mikä niistä on erilainen? Väritä ympyrä.",
-      "da": "Lyt til tre ord. Hvilket er anderledes? Farv ringen under tallet."
+      "da": "Lyt til tre ord. Hvilket er anderledes? Farv ringen under tallet.",
+      "it": "Ascolta tre parole. Quale è diversa? Colora sotto 1, 2 o 3."
     }
   },
   "K-915": {
@@ -28086,7 +28140,8 @@
       "nl": "Plak de twee woorden aan elkaar. Wat wordt het? Zet een kring.",
       "no": "Si de to ordene fort etter hverandre. Hva blir det? Sett ring.",
       "fi": "Sano sanat nopeasti peräkkäin. Mikä sana syntyy? Ympyröi.",
-      "da": "Sig de to ord hurtigt efter hinanden. Hvad bliver det? Sæt ring om det."
+      "da": "Sig de to ord hurtigt efter hinanden. Hvad bliver det? Sæt ring om det.",
+      "it": "Ascolta due parole e dille insieme. Che cosa diventa? Cerchia la figura."
     },
     "2": {
       "en": "Say the two words quickly one after the other. Circle the picture of the new word.",
@@ -28095,7 +28150,8 @@
       "nl": "Welke twee woorden zitten in dit woord? Zet twee kringen.",
       "no": "Lytt til to ord. Hvilket nytt ord blir det? Sett ring.",
       "fi": "Kuuntele kaksi sanaa. Mikä uusi sana niistä tulee? Ympyröi.",
-      "da": "Lyt til to ord. Hvilket nyt ord bliver det? Sæt ring om det."
+      "da": "Lyt til to ord. Hvilket nyt ord bliver det? Sæt ring om det.",
+      "it": "Ascolta la parola lunga. Quale parola senti in fondo? Cerchiala."
     },
     "3": {
       "en": "Listen to the long word. Which two words is it made of? Circle both pictures.",
@@ -28113,7 +28169,8 @@
       "da": {
         "title": "To ord bliver til ét nyt: find selv på",
         "instruction": "Lav et helt nyt ord af to ord. Tegn det."
-      }
+      },
+      "it": "Unisci due animali. Che animale nasce? Disegnalo."
     }
   },
   "K-916": {
@@ -28128,7 +28185,8 @@
       "nl": "Plak de drie klanken aan elkaar. Welk woord is het? Zet een kring.",
       "no": "Si ordet langsomt. Farg en rute for hver lyd.",
       "fi": "Sano sana hitaasti. Väritä ruutu jokaisesta äänteestä.",
-      "da": "Sig ordet langsomt. Farv et felt for hver lyd."
+      "da": "Sig ordet langsomt. Farv et felt for hver lyd.",
+      "it": "Di’ la parola piano. Colora un quadretto per ogni suono."
     },
     "2": {
       "en": "Listen to the sounds and circle the picture. Say the picture words at the bottom very slowly and color one box for each sound.",
@@ -28141,7 +28199,8 @@
       "nl": "Hoor je de klank vooraan of achteraan? Kleur het rondje.",
       "no": "Strekk ordet. Hvor mange lyder hører du? Farg rutene.",
       "fi": "Venytä sana. Montako äännettä kuulet? Väritä ruudut.",
-      "da": "Stræk ordet. Hvor mange lyde hører du? Farv felterne."
+      "da": "Stræk ordet. Hvor mange lyde hører du? Farv felterne.",
+      "it": "Allunga la parola da solo. Quanti suoni senti? Colora."
     },
     "3": {
       "en": "Listen to the sounds and circle the picture. Say the picture words at the bottom very slowly and color one box for each sound.",
@@ -28160,7 +28219,8 @@
       "da": {
         "title": "En brik for hver lyd: længere ord",
         "instruction": "Stræk selv ordet. Farv et felt for hver lyd."
-      }
+      },
+      "it": "Qual è l’ultimo suono della parola? Colora il cerchio."
     }
   },
   "K-917": {
@@ -28171,7 +28231,8 @@
       "nl": "Hoe loopt je vinger bij het lezen? Zet een kring om het goede plaatje.",
       "no": "Lytt. Hvilken del av boka er det? Sett ring.",
       "fi": "Kuuntele. Mikä kirjan osa se on? Ympyröi.",
-      "da": "Lyt. Hvilken del af bogen er det? Sæt ring om den."
+      "da": "Lyt. Hvilken del af bogen er det? Sæt ring om den.",
+      "it": "Parti dal punto verde. Segui la strada fino alla figura."
     },
     "2": {
       "en": "Point along. Color the start dot green and the end dot red. Trace the arrows.",
@@ -28180,7 +28241,8 @@
       "nl": "Waar begint het lezen en hoe gaat het verder? Zet een kring.",
       "no": "Hvilken vei leser vi? Farg ringen under rett side.",
       "fi": "Kummasta reunasta alamme lukea? Väritä sen kuvan ympyrä.",
-      "da": "Fra hvilken side begynder vi at læse? Farv ringen under billedet."
+      "da": "Fra hvilken side begynder vi at læse? Farv ringen under billedet.",
+      "it": "Dove comincia ogni riga? Colora il punto e segui le parole."
     },
     "3": {
       "en": "Point along. Fill in a dot under each word, from left to right.",
@@ -28198,7 +28260,8 @@
       "da": {
         "title": "Hvor begynder vi at læse? Følg linjerne",
         "instruction": "Begynd ved den grønne prik. Følg linjerne, som vi læser dansk."
-      }
+      },
+      "it": "In che ordine si guardano le figure? Scrivi 1, 2, 3 e 4."
     }
   },
   "K-918": {
@@ -28206,19 +28269,22 @@
       "en": "Circle the word in each row. Listen to the sentence and fill in a dot under each word.",
       "de": "Kreise in jeder Reihe das Wort ein. Hör den Satz und male unter jedes Wort einen Punkt aus.",
       "fr": "Suis la phrase avec le doigt. Où est le mot que l’on te dit ? Colorie son rond.",
-      "nl": "Is het één letter of een heel woord? Kleur het rondje."
+      "nl": "Is het één letter of een heel woord? Kleur het rondje.",
+      "it": "Ascolta e tocca ogni parola. Colora un cerchio per ogni parola."
     },
     "2": {
       "en": "Circle the word in each row. Listen to the sentence and fill in a dot under each word.",
       "de": "Kreise in jeder Reihe das Wort ein. Hör den Satz und male unter jedes Wort einen Punkt aus.",
       "fr": "Écoute la phrase et montre chaque mot. Colorie le rond du mot demandé.",
-      "nl": "Zoek de twee woorden in de rij. Zet er kringen om."
+      "nl": "Zoek de twee woorden in de rij. Zet er kringen om.",
+      "it": "Ascolta la frase. Quale parola scritta è la più lunga? Cerchiala."
     },
     "3": {
       "en": "Circle the word in each row. Listen to the sentence and fill in a dot under each word.",
       "de": "Kreise in jeder Reihe das Wort ein. Hör den Satz und male unter jedes Wort einen Punkt aus.",
       "fr": "Trouve le mot demandé dans une longue phrase. Dicte ensuite ta phrase.",
-      "nl": "Zeg wat je ziet. Is dat een lang of een kort woord? Zet een kring."
+      "nl": "Zeg wat je ziet. Is dat een lang of een kort woord? Zet een kring.",
+      "it": "Ascolta la frase e segui con il dito. Dov’è la parola? Cerchiala."
     }
   },
   "K-919": {
@@ -29013,19 +29079,22 @@
       "en": "Draw yourself. Find the first letter of your name and color it.",
       "de": "Male dich selbst. Such den ersten Buchstaben deines Namens und male ihn an.",
       "fr": "Regarde l’étiquette bleue. Entoure la même étiquette.",
-      "nl": "Zoek de naam die precies hetzelfde is. Zet er een kring om. Schrijf je eigen naam."
+      "nl": "Zoek de naam die precies hetzelfde is. Zet er een kring om. Schrijf je eigen naam.",
+      "it": "Scrivi il tuo nome. Poi colora le tue lettere."
     },
     "2": {
       "en": "Draw yourself. Find all the letters of your name and color them. Write your name in the boxes.",
       "de": "Male dich selbst. Such alle Buchstaben deines Namens und male sie an. Schreib deinen Namen in die Kästchen.",
       "fr": "Entoure l’étiquette pareille. Cherche les lettres de ton prénom dans l’alphabet.",
-      "nl": "Welke naam begint met dezelfde letter? Zet een kring. Kleur de letters van jouw naam."
+      "nl": "Welke naam begint met dezelfde letter? Zet een kring. Kleur de letters van jouw naam.",
+      "it": "Guarda il nome in alto. Trova le sue lettere e colorale."
     },
     "3": {
       "en": "Find the letters of your name and color them. Write your name. Draw something that starts like your name.",
       "de": "Such die Buchstaben deines Namens und male sie an. Schreib deinen Namen. Male etwas, das so anfängt wie dein Name.",
       "fr": "Remets les lettres dans l’ordre : écris 1, 2, 3… Puis écris ton prénom.",
-      "nl": "Zet de letters op volgorde: schrijf 1, 2, 3 en 4. Schrijf dan je eigen naam."
+      "nl": "Zet de letters op volgorde: schrijf 1, 2, 3 en 4. Schrijf dan je eigen naam.",
+      "it": "Quali lettere hanno in comune i due nomi? Colorale. Poi fallo con i vostri."
     }
   },
   "K-922": {
@@ -29036,7 +29105,8 @@
       "nl": "Luister. Wanneer zeg je dat? Zet een kring om het plaatje.",
       "no": "Lytt. Hvilket bilde passer til det barnet sier? Sett ring.",
       "fi": "Kuuntele. Mihin kuvaan lapsen sanat sopivat? Ympyröi.",
-      "da": "Lyt. Hvilket billede passer til det, barnet siger? Sæt ring om det."
+      "da": "Lyt. Hvilket billede passer til det, barnet siger? Sæt ring om det.",
+      "it": "Ascolta. In quale figura si dice così? Cerchia la figura."
     },
     "2": {
       "en": "Listen: does the sentence fit? Color the thumb up or the thumb down.",
@@ -29048,7 +29118,8 @@
       "nl": "Wat zeg jij dan? Zet een kring om het cijfer.",
       "no": "Hva passer det å si? Sett ring rundt tallet.",
       "fi": "Mitä silloin voi sanoa? Ympyröi oikea numero.",
-      "da": "Hvad kan man sige her? Sæt ring om det rigtige tal."
+      "da": "Hvad kan man sige her? Sæt ring om det rigtige tal.",
+      "it": "Che cosa puoi dire qui? Cerchia il numero giusto."
     },
     "3": {
       "en": "Listen: which sentence fits? Circle its number. Draw yourself and a child you asked.",
@@ -29072,7 +29143,8 @@
       "da": {
         "title": "Hej, jeg hedder …: det her er mig",
         "instruction": "Tegn dig selv og en, du vil hilse på. Fortæl om dig selv."
-      }
+      },
+      "it": "Guarda le due figure. Che cosa si dicono? Disegna tu due bambini che parlano."
     }
   },
   "K-923": {
@@ -29080,19 +29152,22 @@
       "en": "Look at the child on the right. Does it keep our rules? Color the thumb up or the thumb down.",
       "de": "Schau das Kind rechts an. Hält es sich an unsere Regeln? Male den Daumen hoch oder den Daumen runter an.",
       "fr": "Écoute la règle. Entoure l’image où les enfants la respectent.",
-      "nl": "Luister naar de afspraak. Op welk plaatje doen de kinderen dat? Zet een kring."
+      "nl": "Luister naar de afspraak. Op welk plaatje doen de kinderen dat? Zet een kring.",
+      "it": "Ascolta la regola. Quale figura la mostra? Cerchiala."
     },
     "2": {
       "en": "Look at the child on the right. Does it keep our rules? Color the thumb up or the thumb down.",
       "de": "Schau das Kind rechts an. Hält es sich an unsere Regeln? Male den Daumen hoch oder den Daumen runter an.",
       "fr": "Est-ce que les enfants respectent la règle ? Colorie le rond.",
-      "nl": "Gaat het goed in de kring? Kleur het rondje onder de duim."
+      "nl": "Gaat het goed in de kring? Kleur het rondje onder de duim.",
+      "it": "È una buona regola per parlare insieme? Colora sotto sì o no."
     },
     "3": {
       "en": "Does the child on the right keep our rules? Color a thumb. Draw yourself in circle time.",
       "de": "Hält sich das Kind rechts an unsere Regeln? Male den Daumen an. Male dich im Morgenkreis.",
       "fr": "Que peut-on faire à la place ? Entoure l’image. Dessine une règle de ta classe.",
-      "nl": "Wat helpt? Zet een kring om het plaatje. Teken een afspraak van jullie klas."
+      "nl": "Wat helpt? Zet een kring om het plaatje. Teken een afspraak van jullie klas.",
+      "it": "Che cosa succede qui? Che cosa si può fare? Disegnalo."
     }
   },
   "K-924": {
@@ -29102,7 +29177,8 @@
       "nl": "Waarmee doe je dat? Zoek het plaatje en zet een kring.",
       "no": "Lytt til spørsmålet. Hvilken del av kroppen er det? Sett ring.",
       "fi": "Kuuntele kysymys. Mikä kehon osa se on? Ympyröi.",
-      "da": "Lyt til spørgsmålet. Hvilken del af kroppen er det? Sæt ring om den."
+      "da": "Lyt til spørgsmålet. Hvilken del af kroppen er det? Sæt ring om den.",
+      "it": "Ascolta la domanda. Quale parte del corpo è? Cerchiala."
     },
     "2": {
       "en": "Listen to the sentence. What helps you listen? Color the dot under the picture.",
@@ -29110,7 +29186,8 @@
       "nl": "Helpt dit bij het luisteren? Kleur het rondje onder de duim.",
       "no": "Lytt og gjør det med kroppen. Finn så bildet og sett ring.",
       "fi": "Kuuntele ja tee keholla. Etsi sitten kuva ja ympyröi.",
-      "da": "Lyt, og gør det med kroppen. Find så billedet, og sæt ring om det."
+      "da": "Lyt, og gør det med kroppen. Find så billedet, og sæt ring om det.",
+      "it": "Ascolta e fallo con il corpo. Poi trova la figura e cerchiala."
     },
     "3": {
       "en": "Listen to the sentence. What helps you listen? Color the dot under the picture.",
@@ -29118,7 +29195,8 @@
       "nl": "Luister, wacht en doe het na. Schrijf 1 bij het eerste en 2 bij het tweede.",
       "no": "Lytt til fortellingen. Hørte du dette? Farg ringen.",
       "fi": "Kuuntele tarina. Kuulitko tämän? Väritä ympyrä.",
-      "da": "Lyt til historien. Hørte du det her? Farv ringen under ja eller nej."
+      "da": "Lyt til historien. Hørte du det her? Farv ringen under ja eller nej.",
+      "it": "Ascolta la storia. L’hai sentito davvero? Colora sotto sì o no."
     }
   },
   "K-925": {
@@ -29126,7 +29204,8 @@
       "en": "Listen to the question. Circle the part of the book.",
       "de": "Hör die Frage. Kreise den Teil vom Buch ein.",
       "fr": "Écoute. Quelle partie du livre est-ce ? Entoure-la.",
-      "nl": "Luister. Welk deel van het boek is dat? Zet een kring."
+      "nl": "Luister. Welk deel van het boek is dat? Zet een kring.",
+      "it": "Ascolta. Quale parte del libro è? Cerchiala."
     },
     "2": {
       "en": "Listen to the question. Circle the part of the book.",
@@ -29135,7 +29214,8 @@
         "title": "La couverture : titre, auteur, illustration",
         "instruction": "Que montre le trait orange ? Entoure l’image qui répond."
       },
-      "nl": "De oranje lijn wijst iets aan. Waar zie je wat ik zeg? Zet een kring."
+      "nl": "De oranje lijn wijst iets aan. Waar zie je wat ik zeg? Zet een kring.",
+      "it": "Chi lo fa: chi scrive o chi disegna? Colora il cerchio."
     },
     "3": {
       "en": "Circle the part of the book. Number: what do you look at first? Make your own cover.",
@@ -29144,7 +29224,8 @@
         "title": "Je fabrique la couverture de mon livre",
         "instruction": "Que voit-on d’abord ? Écris 1, 2 et 3. Dessine la couverture de ton livre."
       },
-      "nl": "Wat zie je het eerst? Schrijf 1, 2 en 3. Maak dan je eigen voorkant."
+      "nl": "Wat zie je het eerst? Schrijf 1, 2 en 3. Maak dan je eigen voorkant.",
+      "it": "Fai la copertina di un libro tuo: titolo, figura e il tuo nome."
     }
   },
   "K-926": {
@@ -29154,7 +29235,8 @@
       "nl": "Luister naar het nieuwe woord. Welk plaatje past erbij? Zet een kring.",
       "no": "Lytt til forklaringen. Hvilket bilde viser ordet? Sett ring.",
       "fi": "Kuuntele selitys. Mikä kuva näyttää sanan? Ympyröi.",
-      "da": "Lyt til forklaringen. Hvilket billede viser ordet? Sæt ring om det."
+      "da": "Lyt til forklaringen. Hvilket billede viser ordet? Sæt ring om det.",
+      "it": "Ascolta la frase. C’è una parola nuova: quale figura la mostra?"
     },
     "2": {
       "en": "Listen to the sentence. Circle the picture of the new word.",
@@ -29162,7 +29244,8 @@
       "nl": "Wat betekent het woord? Zoek het plaatje en zet een kring.",
       "no": "Kan vi si det slik? Farg ringen under ja eller nei.",
       "fi": "Onko tämä totta? Väritä kyllä tai ei.",
-      "da": "Er det rigtigt? Farv ringen under ja eller nej."
+      "da": "Er det rigtigt? Farv ringen under ja eller nej.",
+      "it": "Che cosa vuol dire la parola? Cerchia il numero giusto."
     },
     "3": {
       "en": "Listen to the sentence. Circle the picture of the new word. Draw a new word you have learned.",
@@ -29179,7 +29262,8 @@
       "da": {
         "title": "Et nyt ord fra bogen: mit eget ordkort",
         "instruction": "Lyt til et nyt ord. Tegn det, og fortæl, hvornår du kan bruge det."
-      }
+      },
+      "it": "Ascolta la parola inventata. Che cosa sarà? Disegnala."
     }
   },
   "K-927": {
@@ -29188,14 +29272,16 @@
       "de": "Male, was du erlebt hast. Erzähl mit der Erzählhand: Wer? Wo? Was ist passiert?",
       "fr": "Écoute l’enfant raconter. Réponds en entourant une image. Raconte, toi aussi.",
       "nl": "Luister. Wie, waar en wat gebeurde er? Zet een kring om het antwoord.",
-      "da": "Fortæl med tre fingre: hvem, hvor og hvad. Tegn i cirklerne."
+      "da": "Fortæl med tre fingre: hvem, hvor og hvad. Tegn i cirklerne.",
+      "it": "Ascolta il racconto. Rispondi alle domande e cerchia le figure."
     },
     "2": {
       "en": "Draw what you did. Tell it with the story hand: one finger for each question.",
       "de": "Male, was du erlebt hast. Erzähl mit der Erzählhand: Für jede Frage nimmst du einen Finger.",
       "fr": "Écoute les deux récits. Sur chaque ligne, entoure l’image qui répond.",
       "nl": "Vertel iets wat je hebt meegemaakt. Kleur een rondje bij elke vinger.",
-      "da": "Fortæl med hele hånden. Tegn lidt i hver cirkel."
+      "da": "Fortæl med hele hånden. Tegn lidt i hver cirkel.",
+      "it": "Ascolta il racconto. Cinque domande, come le dita! Cerchia."
     },
     "3": {
       "en": "Draw what you did. Tell it with the story hand. A grown-up writes it down.",
@@ -29205,7 +29291,8 @@
         "instruction": "Dessine un moment que tu as vécu. Raconte-le doigt après doigt."
       },
       "nl": "Teken je verhaal in vijf vakken. Vertel het daarna.",
-      "da": "Hvad skete der først, så og til sidst? Tegn, og fortæl."
+      "da": "Hvad skete der først, så og til sidst? Tegn, og fortæl.",
+      "it": "Disegna un tuo racconto. Ogni dito ha il suo spazio."
     }
   },
   "K-928": {
@@ -29217,7 +29304,8 @@
       "nl": "Luister naar het raadsel. Wat is het? Zet een kring.",
       "no": "Lytt til gåten. Hvem er jeg? Sett ring.",
       "fi": "Kuuntele kolme vihjettä. Kuka se on? Ympyröi.",
-      "da": "Lyt til de tre spor. Hvem er det? Sæt ring om dyret."
+      "da": "Lyt til de tre spor. Hvem er det? Sæt ring om dyret.",
+      "it": "Ascolta i tre indizi. Che animale è? Cerchialo."
     },
     "2": {
       "en": "Listen to all the clues. Circle the thing that fits every clue.",
@@ -29227,7 +29315,8 @@
       "nl": "Luister naar alle zinnen. Welk plaatje past precies? Zet een kring.",
       "no": "Lytt til gåten. Hvilken ting er jeg? Sett ring.",
       "fi": "Kuuntele kolme vihjettä. Mikä tavara se on? Ympyröi.",
-      "da": "Lyt til de tre spor. Hvilken ting er det? Sæt ring om den."
+      "da": "Lyt til de tre spor. Hvilken ting er det? Sæt ring om den.",
+      "it": "Ascolta i tre indizi. Che cos’è? Cerchia la figura."
     },
     "3": {
       "en": "Listen to all the clues. Circle the thing that fits every clue. Draw a thing you want to show and describe.",
@@ -29246,7 +29335,8 @@
       "da": {
         "title": "Gæt, hvad det er: min egen gåde",
         "instruction": "Find på din egen gåde. Tegn svaret. Hvilke tre spor giver du?"
-      }
+      },
+      "it": "Descrivi tu! Disegna la risposta e pensa a tre indizi."
     }
   },
   "K-929": {
@@ -29295,7 +29385,8 @@
       "nl": "Fluister je dan of roep je? Kleur het rondje.",
       "no": "Se på stedet. Bruker vi innestemme eller utestemme? Farg ringen.",
       "fi": "Katso paikkaa. Sopiiko tänne sisä-ääni vai ulkoääni? Väritä ympyrä.",
-      "da": "Se på stedet. Skal vi bruge indestemme eller udestemme? Farv ringen."
+      "da": "Se på stedet. Skal vi bruge indestemme eller udestemme? Farv ringen.",
+      "it": "Guarda il posto. Voce normale o voce forte? Colora il cerchio."
     },
     "2": {
       "en": "Which voice fits here? Color the dot under it.",
@@ -29304,7 +29395,8 @@
       "nl": "Fluisteren, gewoon praten of roepen? Kleur het rondje.",
       "no": "Hviske, snakke eller rope? Farg ringen under stemmen som passer.",
       "fi": "Kuiskaa, puhu vai huuda? Väritä sopivan äänen ympyrä.",
-      "da": "Hviske, tale eller råbe? Farv ringen under den stemme, der passer."
+      "da": "Hviske, tale eller råbe? Farv ringen under den stemme, der passer.",
+      "it": "Sussurro, voce normale o voce forte? Colora il cerchio."
     },
     "3": {
       "en": "Which voice fits here? Color the dot under it. Draw a place where you whisper.",
@@ -29325,7 +29417,8 @@
       "da": {
         "title": "Indestemme og udestemme: mine steder",
         "instruction": "Tegn et sted til den lille stemme og et sted til den store."
-      }
+      },
+      "it": "Disegna un posto dove parli piano e un posto dove puoi gridare."
     }
   },
   "K-931": {
@@ -29371,7 +29464,8 @@
       "nl": "Aan wie vraag je hulp? Zet een kring.",
       "no": "Lytt. Hvem kan hjelpe? Sett ring.",
       "fi": "Kuuntele. Kuka voi auttaa? Ympyröi.",
-      "da": "Lyt. Hvem kan hjælpe? Sæt ring om den, der kan."
+      "da": "Lyt. Hvem kan hjælpe? Sæt ring om den, der kan.",
+      "it": "Ascolta chi chiede aiuto. Che cosa gli serve? Cerchia la figura."
     },
     "2": {
       "en": "Who can help you? Color the dot under the person.",
@@ -29380,7 +29474,8 @@
       "nl": "Hoe vraag je om hulp? Zet een kring om het cijfer.",
       "no": "Hvordan ber du om hjelp? Sett ring rundt tallet.",
       "fi": "Miten pyydät apua? Ympyröi numero.",
-      "da": "Hvordan beder du om hjælp? Sæt ring om tallet."
+      "da": "Hvordan beder du om hjælp? Sæt ring om tallet.",
+      "it": "Come chiedi aiuto? Cerchia il numero della frase giusta."
     },
     "3": {
       "en": "Who can help you? Color the dot. How do you ask kindly? Color the thumb.",
@@ -29398,7 +29493,8 @@
       "da": {
         "title": "Hvem kan hjælpe? Mine egne hjælpere",
         "instruction": "Hvem hjælper dig? Tegn dem, der hjælper dig."
-      }
+      },
+      "it": "Che cosa non riesci ancora a fare? Disegnalo e disegna chi ti aiuta."
     }
   },
   "K-933": {
@@ -29408,7 +29504,8 @@
       "nl": "Luister. Kleur wat ik zeg. De rest blijft wit.",
       "no": "Lytt til én beskjed om gangen. Farg plagget.",
       "fi": "Kuuntele yksi ohje kerrallaan. Väritä vaate.",
-      "da": "Lyt til én besked ad gangen. Farv tøjet."
+      "da": "Lyt til én besked ad gangen. Farv tøjet.",
+      "it": "Ascolta una consegna alla volta. Colora i vestiti."
     },
     "2": {
       "en": "Listen carefully: every task has two parts. Color what you hear.",
@@ -29416,7 +29513,8 @@
       "nl": "Luister naar de hele zin. Kleur alles in de goede kleur.",
       "no": "Lytt til to ting på én gang. Farg begge plaggene.",
       "fi": "Kuuntele kaksi asiaa kerralla. Väritä molemmat vaatteet.",
-      "da": "Lyt til to ting på én gang. Farv begge dele."
+      "da": "Lyt til to ting på én gang. Farv begge dele.",
+      "it": "Ascolta due cose insieme. Colora tutte e due."
     },
     "3": {
       "en": "Listen carefully and draw into the picture what you hear.",
@@ -29424,7 +29522,8 @@
       "nl": "Luister goed en kleur de tekening. Eén ding blijft wit.",
       "no": "Lytt og tenk. Farg plaggene slik du hører. Ett plagg skal være hvitt.",
       "fi": "Kuuntele ja päättele. Väritä niin kuin kuulet. Yksi jää valkoiseksi.",
-      "da": "Lyt, og tænk dig om. Farv det, du hører. Én ting skal være hvid."
+      "da": "Lyt, og tænk dig om. Farv det, du hører. Én ting skal være hvid.",
+      "it": "Ascolta e pensa. Colora quello che senti. Una cosa resta bianca."
     }
   },
   "K-934": {
@@ -29471,7 +29570,8 @@
       "nl": "Welk dier doet dat? Zet een kring en doe het voor.",
       "no": "Lytt til ordet, og gjør det. Hvem beveger seg slik? Sett ring.",
       "fi": "Kuuntele ja kokeile. Kuka liikkuu näin? Ympyröi.",
-      "da": "Lyt, og prøv selv. Hvem bevæger sig sådan? Sæt ring om dyret."
+      "da": "Lyt, og prøv selv. Hvem bevæger sig sådan? Sæt ring om dyret.",
+      "it": "Ascolta e prova anche tu. Chi si muove così? Cerchia l’animale."
     },
     "2": {
       "en": "Act out the movement. Circle the animal that moves like that.",
@@ -29481,7 +29581,8 @@
       "nl": "Luister en doe mee. Wie ben je? Zet een kring om het dier.",
       "no": "Hvordan ville du gått? Sett ring rundt tallet.",
       "fi": "Miten sinä liikkuisit? Ympyröi numero.",
-      "da": "Hvordan ville du bevæge dig? Sæt ring om tallet."
+      "da": "Hvordan ville du bevæge dig? Sæt ring om tallet.",
+      "it": "Tu come ti muovi qui? Cerchia il numero."
     },
     "3": {
       "en": "Act out the movement. Circle the animal that moves like that.",
@@ -29500,7 +29601,8 @@
       "da": {
         "title": "Liste, hoppe, vralte: mit eget dyr",
         "instruction": "Find på et dyr. Hvordan bevæger det sig? Tegn det."
-      }
+      },
+      "it": "Chi è il più lento? Scrivi 1. Poi scrivi 2 e 3. Disegna il tuo animale."
     }
   },
   "K-936": {
@@ -29543,7 +29645,8 @@
       "nl": "Luister naar de zin. Waar gebeurt het? Zet een kring.",
       "no": "Hvilken setning forteller mest? Sett ring rundt tallet.",
       "fi": "Kumpi lause kertoo enemmän? Ympyröi numero.",
-      "da": "Hvilken sætning fortæller mest? Sæt ring om tallet."
+      "da": "Hvilken sætning fortæller mest? Sæt ring om tallet.",
+      "it": "Ascolta. Quale figura finisce la frase? Cerchiala."
     },
     "2": {
       "en": "Circle one picture in each column. Say a long sentence: who plays with what, and where?",
@@ -29552,7 +29655,8 @@
       "nl": "De zin wordt langer. Weet je nu waar, wanneer of waarom? Kleur het rondje.",
       "no": "Lytt til setningen. Hvilket bilde passer på slutten? Sett ring.",
       "fi": "Kuuntele lause. Mikä kuva sopii loppuun? Ympyröi.",
-      "da": "Lyt til sætningen. Hvilket billede passer til sidst? Sæt ring om det."
+      "da": "Lyt til sætningen. Hvilket billede passer til sidst? Sæt ring om det.",
+      "it": "Quale pezzo continua bene la frase? Cerchia il numero."
     },
     "3": {
       "en": "Circle one picture in each column. Make one very long sentence.",
@@ -29573,7 +29677,8 @@
       "da": {
         "title": "Fortæl mere: min lange sætning",
         "instruction": "Se på billedet. Sig en kort sætning. Gør den længere!"
-      }
+      },
+      "it": "Guarda la figura. Di’ una frase corta e poi falla crescere."
     }
   },
   "K-938": {
@@ -29646,7 +29751,8 @@
       "nl": "Luister naar de titel. Welke voorkant hoort erbij? Zet een kring.",
       "no": "Lytt til sporet. Hva tror du kommer nå? Sett ring.",
       "fi": "Kuuntele vihje. Mitä luulet, että tulee seuraavaksi? Ympyröi.",
-      "da": "Lyt til sporet. Hvad tror du, der kommer nu? Sæt ring om det."
+      "da": "Lyt til sporet. Hvad tror du, der kommer nu? Sæt ring om det.",
+      "it": "Ascolta l’indizio. Che cosa vedremo tra poco? Cerchia la figura."
     },
     "2": {
       "en": "Look at the clue and listen. What will happen? Circle it.",
@@ -29656,7 +29762,8 @@
       "nl": "Kijk naar de voorkant. Wat zou er gebeuren? Zet een kring om het cijfer.",
       "no": "Lytt til starten. Hvilken fortsettelse passer? Sett ring rundt tallet.",
       "fi": "Kuuntele alku. Mikä jatko sopii siihen? Ympyröi numero.",
-      "da": "Lyt til begyndelsen. Hvad passer bedst bagefter? Sæt ring om tallet."
+      "da": "Lyt til begyndelsen. Hvad passer bedst bagefter? Sæt ring om tallet.",
+      "it": "Ascolta l’inizio. Come va avanti? Cerchia il numero."
     },
     "3": {
       "en": "Look at the clue. What will happen? Circle it. Draw a beginning and what happens next.",
@@ -29675,7 +29782,8 @@
       "da": {
         "title": "Hvad sker der nu? Tegn dit gæt",
         "instruction": "Lyt til begyndelsen. Hvad tror du, der sker så? Tegn det."
-      }
+      },
+      "it": "Ascolta l’inizio. Secondo te, che cosa succede dopo? Disegnalo."
     }
   },
   "K-941": {
@@ -29687,7 +29795,8 @@
       "nl": "Wat gebeurt er eerst? Schrijf 1, 2 en 3. Vertel het verhaal.",
       "no": "Lytt til eventyret. Skriv 1, 2, 3 og 4 i riktig rekkefølge.",
       "fi": "Kuuntele satu. Kirjoita kuviin 1, 2, 3 ja 4 oikeassa järjestyksessä.",
-      "da": "Lyt til eventyret. Skriv 1, 2, 3 og 4 i den rigtige rækkefølge."
+      "da": "Lyt til eventyret. Skriv 1, 2, 3 og 4 i den rigtige rækkefølge.",
+      "it": "Ascolta la fiaba. Scrivi 1, 2, 3 e 4 sotto le figure."
     },
     "2": {
       "en": "What happens first? Write 1, 2, 3, 4 in the boxes. Retell the fairy tale.",
@@ -29697,7 +29806,8 @@
       "nl": "Zet de plaatjes op volgorde: schrijf 1 tot en met 4. Vertel het verhaal.",
       "no": "Lytt til eventyret. Skriv tall fra 1 til 6 i riktig rekkefølge.",
       "fi": "Kuuntele satu. Numeroi kuvat järjestykseen 1:stä 6:een.",
-      "da": "Lyt til eventyret. Hvad sker der først? Skriv tal ved billederne."
+      "da": "Lyt til eventyret. Hvad sker der først? Skriv tal ved billederne.",
+      "it": "Ascolta la fiaba. Che cosa succede prima? Scrivi da 1 a 6."
     },
     "3": {
       "en": "Put the pictures in order: write 1 to 6 in the boxes. Retell the fairy tale.",
@@ -29716,7 +29826,8 @@
       "da": {
         "title": "Fortæl eventyret igen: nu bestemmer du",
         "instruction": "Hvem møder pandekagen i dit eventyr? Tegn, og fortæl."
-      }
+      },
+      "it": "Quale casa resta in piedi? Perché? Disegna la tua casa forte."
     }
   },
   "K-942": {
@@ -29726,7 +29837,8 @@
       "nl": "Wat helpt? Zet een kring om het plaatje.",
       "no": "Lytt til problemet. Hva kan hjelpe? Sett ring.",
       "fi": "Kuuntele pulma. Mikä voi auttaa? Ympyröi.",
-      "da": "Lyt til problemet. Hvad kan hjælpe? Sæt ring om det."
+      "da": "Lyt til problemet. Hvad kan hjælpe? Sæt ring om det.",
+      "it": "Guarda il problema. Come si risolve? Cerchia la figura."
     },
     "2": {
       "en": "Listen to the story. What solves the problem? Circle it.",
@@ -29734,7 +29846,8 @@
       "nl": "Wat gaat er mis? Zet een kring om het cijfer.",
       "no": "Hvilken løsning er god? Sett ring rundt tallet.",
       "fi": "Mikä ratkaisu on hyvä? Ympyröi numero.",
-      "da": "Hvilken løsning er god? Sæt ring om tallet."
+      "da": "Hvilken løsning er god? Sæt ring om tallet.",
+      "it": "Ascolta il problema. Quale soluzione è buona? Cerchia il numero."
     },
     "3": {
       "en": "What solves the problem? Circle it. Draw a problem and how it is solved.",
@@ -29751,7 +29864,8 @@
       "da": {
         "title": "Hvad er problemet? Min egen løsning",
         "instruction": "Lyt til problemet. Tegn, hvordan du ville løse det."
-      }
+      },
+      "it": "Ascolta il problema. Tu che cosa faresti? Disegnalo."
     }
   },
   "K-943": {
@@ -29763,7 +29877,8 @@
       "nl": "Bij welk verhaal hoort dit? Kleur het rondje.",
       "no": "Hvilket eventyr hører det til? Farg ringen.",
       "fi": "Kumpaan satuun tämä kuuluu? Väritä ympyrä.",
-      "da": "Hvilket eventyr hører det til? Farv ringen."
+      "da": "Hvilket eventyr hører det til? Farv ringen.",
+      "it": "In quale fiaba succede? Colora il cerchio sotto la fiaba."
     },
     "2": {
       "en": "Little Red Riding Hood, the seven little goats or both? Color the dot under it.",
@@ -29773,7 +29888,8 @@
       "nl": "Bij het eerste verhaal, het tweede of allebei? Kleur het rondje.",
       "no": "Pannekaka, Bukkene Bruse eller begge to? Farg ringen.",
       "fi": "Kettu ja karhu, Kolme pukkia vai molemmat? Väritä ympyrä.",
-      "da": "Pandekagen, De tre bukke Bruse eller begge to? Farv ringen."
+      "da": "Pandekagen, De tre bukke Bruse eller begge to? Farv ringen.",
+      "it": "Succede in una fiaba o in tutte e due? Colora il cerchio."
     },
     "3": {
       "en": "Little Red Riding Hood, the seven little goats or both? Color the dot. Draw how the tales end.",
@@ -29792,7 +29908,8 @@
       "da": {
         "title": "To eventyr: min sammenligning",
         "instruction": "Tegn, hvad der er ens, og hvad der er forskelligt i to eventyr."
-      }
+      },
+      "it": "Disegna una cosa uguale e una cosa diversa in due storie."
     }
   },
   "K-944": {
@@ -29807,7 +29924,8 @@
       "nl": "Wie zegt dat? Kleur het rondje onder het dier.",
       "no": "Hvem sier dette, bukken eller trollet? Farg ringen.",
       "fi": "Kuka näin sanoo, pukki vai peikko? Väritä ympyrä.",
-      "da": "Hvem siger det her, en buk eller trolden? Farv ringen."
+      "da": "Hvem siger det her, en buk eller trolden? Farv ringen.",
+      "it": "Chi lo dice: Cappuccetto Rosso o il lupo? Colora il cerchio."
     },
     "2": {
       "en": "Who says that? Color the dot under the animal.",
@@ -29817,7 +29935,8 @@
       "nl": "Luister goed. Welk dier zegt dat? Kleur het rondje.",
       "no": "Hvem sier dette? Farg ringen under riktig figur.",
       "fi": "Kuka sanoo näin? Väritä oikean hahmon ympyrä.",
-      "da": "Hvem siger det her? Farv ringen under den rigtige."
+      "da": "Hvem siger det her? Farv ringen under den rigtige.",
+      "it": "Chi parla? Colora il cerchio sotto il personaggio."
     },
     "3": {
       "en": "Who says that? Color the dot under the animal. Draw your puppet for the play.",
@@ -29836,7 +29955,8 @@
       "da": {
         "title": "Dukketeater: lav dine egne figurer",
         "instruction": "Tegn figurerne, klip dem ud, og spil eventyret."
-      }
+      },
+      "it": "Disegna i burattini, ritagliali e recita la fiaba."
     }
   },
   "K-945": {
@@ -29924,7 +30044,8 @@
       "nl": "Wat doe je eerst? Schrijf 1, 2 en 3. Teken hoe het wordt.",
       "no": "Lytt til oppskriften. Skriv 1, 2 og 3. Tegn hvordan det ble.",
       "fi": "Kuuntele ohje. Kirjoita 1, 2 ja 3. Piirrä, mitä siitä tuli.",
-      "da": "Lyt til opskriften. Skriv 1, 2 og 3. Tegn, hvad det blev til."
+      "da": "Lyt til opskriften. Skriv 1, 2 og 3. Tegn, hvad det blev til.",
+      "it": "Ascolta che cosa si fa. Scrivi 1, 2 e 3 sotto le figure."
     },
     "2": {
       "en": "Listen to the steps. Write 1, 2, 3, 4 in the boxes under the pictures.",
@@ -29934,7 +30055,8 @@
       "nl": "Zet de stappen op volgorde: schrijf 1, 2, 3 en 4.",
       "no": "Lytt til oppskriften. Skriv 1, 2, 3 og 4 i riktig rekkefølge.",
       "fi": "Kuuntele ohje. Kirjoita 1, 2, 3 ja 4 oikeaan järjestykseen.",
-      "da": "Lyt til opskriften. Skriv 1, 2, 3 og 4 i den rigtige rækkefølge."
+      "da": "Lyt til opskriften. Skriv 1, 2, 3 og 4 i den rigtige rækkefølge.",
+      "it": "Ascolta i passi. Che cosa si fa prima? Scrivi da 1 a 4."
     },
     "3": {
       "en": "Listen to the steps and number the pictures. Draw your own how-to.",
@@ -29953,7 +30075,8 @@
       "da": {
         "title": "Trin for trin: min egen opskrift",
         "instruction": "Lav din egen opskrift i billeder med fire trin."
-      }
+      },
+      "it": "Un passo manca. Quale? Disegnalo nello spazio vuoto."
     }
   },
   "K-948": {
@@ -30058,7 +30181,8 @@
       "nl": "Welk boek zou jij kiezen? Kleur het rondje. Kies dan een echt boek en teken het.",
       "no": "Lytt til ønsket. Hvilken bok passer? Sett ring.",
       "fi": "Kuuntele toive. Mikä kirja sopii? Ympyröi.",
-      "da": "Lyt til ønsket. Hvilken bog passer? Sæt ring om den."
+      "da": "Lyt til ønsket. Hvilken bog passer? Sæt ring om den.",
+      "it": "Ascolta. Quale libro va bene per lui o per lei? Cerchialo."
     },
     "2": {
       "en": "Listen to the wish. Circle the book that fits.",
@@ -30068,7 +30192,8 @@
       "nl": "Kijk, blader en zoek een plek. Kleur bij elke stap een rondje.",
       "no": "Er dette lurt når vi velger bok? Farg ringen under ja eller nei.",
       "fi": "Onko tämä hyvä tapa kirjastossa? Väritä kyllä tai ei.",
-      "da": "Er det en god idé på biblioteket? Farv ringen under ja eller nej."
+      "da": "Er det en god idé på biblioteket? Farv ringen under ja eller nej.",
+      "it": "Ascolta. Il bambino dice il perché? Colora sotto sì o no."
     },
     "3": {
       "en": "Circle the book that fits. Draw your favorite book and color the thumb.",
@@ -30087,7 +30212,8 @@
       "da": {
         "title": "Jeg vælger en bog: det vil jeg høre om",
         "instruction": "Hvad vil du høre om? Sæt ring om det, og tegn den bog, du vælger."
-      }
+      },
+      "it": "Disegna il tuo libro preferito. Perché ti piace?"
     }
   },
   "K-984": {
@@ -37118,14 +37244,16 @@
       "sv": "Titta länge på bilden. Vem och vad ser du? Vilken årstid är det? Ringa in trädet.",
       "no": "Se godt på bildet. Finn svarene, og sett ring.",
       "fi": "Katso kuvaa tarkasti. Etsi vastaukset ja ympyröi.",
-      "da": "Se godt på billedet. Find svarene, og sæt ring om dem."
+      "da": "Se godt på billedet. Find svarene, og sæt ring om dem.",
+      "it": "Guarda bene la figura. Trova le risposte e cerchiale."
     },
     "2": {
       "en": "What season is it? How does the child in red feel? Circle.",
       "sv": "Vilken årstid är det? Hur känner sig barnet i röd tröja? Ringa in.",
       "no": "Se på bildet. Stemmer setningen? Farg ringen.",
       "fi": "Katso kuvaa. Pitääkö lause paikkansa? Väritä ympyrä.",
-      "da": "Se på billedet. Passer sætningen? Farv ringen ved ja eller nej."
+      "da": "Se på billedet. Passer sætningen? Farv ringen ved ja eller nej.",
+      "it": "È vero? Guarda la figura e colora sotto sì o no."
     },
     "3": {
       "en": "Look at the small picture in the row. Which big picture does it belong to? Colour the ring.",
@@ -37141,7 +37269,8 @@
       "da": {
         "title": "Billedsamtale: jeg tegner det næste billede",
         "instruction": "Hvad sker der bagefter? Tegn det næste billede."
-      }
+      },
+      "it": "Che cosa succede dopo? Racconta e disegna."
     }
   },
   "K-084": {
@@ -37216,7 +37345,8 @@
       "no": "Slik leker vi gjemsel. Skriv 1, 2, 3 og 4 i riktig rekkefølge.",
       "nl": "Speel mee. Kleur het rondje bij wat jij hebt gedaan.",
       "fi": "Miten leikki menee? Kirjoita kuvien alle 1, 2, 3 ja 4.",
-      "da": "Hvordan er legen? Skriv 1, 2, 3 og 4 under billederne."
+      "da": "Hvordan er legen? Skriv 1, 2, 3 og 4 under billederne.",
+      "it": "Ascolta il gioco. Scrivi 1, 2 e 3 sotto le figure."
     },
     "2": {
       "en": "How do you play hide and seek? Write 1 to 4. What do the other games need? Colour the ring.",
@@ -37225,7 +37355,8 @@
       "no": "Hvilken forklaring passer til leken? Sett ring rundt tallet.",
       "nl": "Wat heb je nodig voor elk spel? Trek een lijn.",
       "fi": "Mikä ohje sopii leikkiin? Ympyröi numero.",
-      "da": "Hvilken regel passer til legen? Sæt ring om tallet."
+      "da": "Hvilken regel passer til legen? Sæt ring om tallet.",
+      "it": "Ascolta il gioco. Che cosa succede prima? Scrivi da 1 a 4."
     },
     "3": {
       "en": "Draw your own game: how many you are, what you need and what you do.",
@@ -37243,7 +37374,8 @@
       "da": {
         "title": "Lær os en leg: mit eget legekort",
         "instruction": "Tegn en leg, du kan. Forklar den for en ven."
-      }
+      },
+      "it": "Guarda il gioco. Quale regola manca? Dilla e disegnala."
     }
   },
   "K-087": {
@@ -39417,18 +39549,21 @@
       "fr": {
         "title": "Ça commence pareil : la première syllabe",
         "instruction": "Dis le mot. Quel mot commence pareil ? Entoure son image."
-      }
+      },
+      "it": "Quale parola comincia allo stesso modo? Cerchia la figura."
     },
     "2": {
       "en": "Say the word. Which picture ends with the same syllable? Circle it.",
       "fr": {
         "title": "Ça finit pareil : la dernière syllabe",
         "instruction": "Dis le mot. Quel mot finit pareil ? Entoure son image."
-      }
+      },
+      "it": "Ascolta la fine. Quale parola finisce allo stesso modo? Cerchiala."
     },
     "3": {
       "en": "Where is the syllable the two words share? Colour the ring.",
-      "fr": "Dis les deux mots. Où est la syllabe pareille ? Colorie le rond."
+      "fr": "Dis les deux mots. Où est la syllabe pareille ? Colorie le rond.",
+      "it": "Dove senti la sillaba: all’inizio o alla fine? Colora il cerchio."
     }
   },
   "K-112": {
@@ -39452,17 +39587,20 @@
     "1": {
       "en": "Listen. How does the child feel? Circle the face.",
       "fr": "Écoute. Que ressent l’enfant de l’histoire ? Entoure le visage.",
-      "nl": "Hoe zou jij je voelen? Kleur het rondje onder het gezicht."
+      "nl": "Hoe zou jij je voelen? Kleur het rondje onder het gezicht.",
+      "it": "Guarda e ascolta. Come si sente? Cerchia la faccia."
     },
     "2": {
       "en": "Listen. How does the child feel? Colour the ring under the face.",
       "fr": "Écoute. Que ressent l’enfant de l’histoire ? Colorie le rond.",
-      "nl": "Hoe zou jij je voelen? Kies uit vier gezichten. Het mogen er twee zijn."
+      "nl": "Hoe zou jij je voelen? Kies uit vier gezichten. Het mogen er twee zijn.",
+      "it": "Guarda e ascolta. Che cosa vuole adesso? Cerchia il numero."
     },
     "3": {
       "en": "Listen to the story. How does it feel at the start and at the end? Circle.",
       "fr": "Écoute l’histoire. Que ressent-on au début ? Et à la fin ? Entoure.",
-      "nl": "Hoe zou jij je voelen? Teken daarna iets wat jij hebt meegemaakt."
+      "nl": "Hoe zou jij je voelen? Teken daarna iets wat jij hebt meegemaakt.",
+      "it": "Ascolta la parola nuova. Disegna quando succede."
     }
   },
   "K-114": {
@@ -39533,15 +39671,18 @@
   "K-118": {
     "1": {
       "en": "Listen. Is it before or after? Circle the picture.",
-      "fr": "Écoute l’enfant. Est-ce avant ou après ? Entoure l’image."
+      "fr": "Écoute l’enfant. Est-ce avant ou après ? Entoure l’image.",
+      "it": "Ascolta la frase. Quale figura va bene? Cerchiala."
     },
     "2": {
       "en": "Listen. Before, while or after? Circle the picture.",
-      "fr": "Écoute l’enfant. Est-ce avant, pendant ou après ? Entoure l’image."
+      "fr": "Écoute l’enfant. Est-ce avant, pendant ou après ? Entoure l’image.",
+      "it": "Che cosa succede prima, adesso e dopo? Scrivi 1, 2 e 3."
     },
     "3": {
       "en": "Look at the picture. Which sentence fits? Circle its number.",
-      "fr": "Regarde l’image. Quelle phrase va avec ? Entoure son numéro."
+      "fr": "Regarde l’image. Quelle phrase va avec ? Entoure son numéro.",
+      "it": "Guarda la figura. Quale frase è giusta? Cerchia il numero."
     }
   },
   "K-119": {
@@ -39582,7 +39723,8 @@
     "1": {
       "en": "Listen to the portrait. Who is it? Circle the character.",
       "fr": "Écoute le portrait. Quel personnage est-ce ? Entoure-le.",
-      "da": "Hvem eller hvad er med i eventyret? Lyt, og sæt ring."
+      "da": "Hvem eller hvad er med i eventyret? Lyt, og sæt ring.",
+      "it": "Ascolta l’indovinello. Chi è? Cerchia il personaggio."
     },
     "2": {
       "en": "Whose is it? Circle the character.",
@@ -39590,7 +39732,8 @@
         "title": "Les objets des contes : à qui sont-ils ?",
         "instruction": "Regarde l’objet et écoute la question. Entoure le personnage."
       },
-      "da": "Hvem og hvad er med i eventyret? Sæt ring om alle tre."
+      "da": "Hvem og hvad er med i eventyret? Sæt ring om alle tre.",
+      "it": "Di chi è questa cosa? Cerchia il personaggio."
     },
     "3": {
       "en": "As in the tales or a surprise? Colour the ring. Draw your own character.",
@@ -39598,21 +39741,25 @@
         "title": "Un ogre gentil ? Quelle surprise !",
         "instruction": "Est-ce comme dans les contes ou une surprise ? Colorie le rond."
       },
-      "da": "Sæt ring om alt det, der er med i eventyret. Tegn noget mere, du kan huske."
+      "da": "Sæt ring om alt det, der er med i eventyret. Tegn noget mere, du kan huske.",
+      "it": "Inventa un personaggio per una fiaba. Disegnalo con il suo oggetto."
     }
   },
   "K-122": {
     "1": {
       "en": "Listen to the title in another language. Which tale is it? Circle it.",
-      "fr": "Écoute le titre dans une autre langue. Quel conte est-ce ? Entoure-le."
+      "fr": "Écoute le titre dans une autre langue. Quel conte est-ce ? Entoure-le.",
+      "it": "Ascolta. È italiano o francese? Colora il cerchio."
     },
     "2": {
       "en": "Listen to the word in another language. Circle the picture.",
-      "fr": "Écoute le mot dans une autre langue. Entoure son image."
+      "fr": "Écoute le mot dans une autre langue. Entoure son image.",
+      "it": "Ascolta. Italiano, francese o inglese? Colora il cerchio."
     },
     "3": {
       "en": "Listen to the word in two languages. Do they sound alike? Colour the ring.",
-      "fr": "Écoute le mot en deux langues. Est-ce que cela se ressemble ? Colorie le rond."
+      "fr": "Écoute le mot en deux langues. Est-ce que cela se ressemble ? Colorie le rond.",
+      "it": "Disegna Fra Martino che si sveglia. Come canti tu?"
     }
   },
   "K-123": {
@@ -43417,7 +43564,8 @@
     "1": {
       "en": "Copy the mouth. Say the sound. In which word do you hear it? Circle.",
       "nl": "Doe de mond na. Zeg de klank. In welk woord hoor je hem? Zet een kring.",
-      "da": "Gør som munden på billedet, og sig lyden. Sæt ring om ordet med lyden."
+      "da": "Gør som munden på billedet, og sig lyden. Sæt ring om ordet med lyden.",
+      "it": "Fai come la bocca della figura. Quale parola comincia così? Cerchiala."
     },
     "2": {
       "en": "Copy the mouth. Which picture has this sound? Circle.",
@@ -43425,7 +43573,8 @@
       "da": {
         "title": "Hvad gør munden? Find lyden i tre ord",
         "instruction": "Se på munden, og sig lyden. Hvilket af de tre ord har lyden?"
-      }
+      },
+      "it": "Guarda la bocca e fai il suono. Quale di tre parole comincia così?"
     },
     "3": {
       "en": "Two sounds that are alike. Which one do you hear? Color the circle.",
@@ -43433,7 +43582,8 @@
       "da": {
         "title": "Hvad gør munden? Hør forskel på o og å",
         "instruction": "Hører du »ooo« som i ko eller »ååå« som i gås? Farv ringen."
-      }
+      },
+      "it": "Labbra chiuse, «mmm», o denti vicini, «sss»? Colora il cerchio."
     }
   },
   "K-188": {
@@ -43640,14 +43790,16 @@
       "nl": "Luister naar het versje. Welk plaatje rijmt? Zet er een kring om.",
       "no": "Lytt til verset. Hvilket bilde rimer? Sett ring.",
       "fi": "Kuuntele runo. Mikä kuva rimmaa? Ympyröi.",
-      "da": "Lyt til verset. Hvilket billede rimer? Sæt ring om det."
+      "da": "Lyt til verset. Hvilket billede rimer? Sæt ring om det.",
+      "it": "Ascolta i versi. Quale figura fa rima? Cerchiala."
     },
     "2": {
       "en": "Listen closely. One picture fits but does not rhyme. Circle the one that rhymes.",
       "nl": "Luister goed. Eén plaatje past wel, maar rijmt niet. Zet een kring om het plaatje dat rijmt.",
       "no": "Lytt godt. Hvilket ord rimer og passer? Sett ring.",
       "fi": "Kuuntele tarkasti. Mikä sana rimmaa ja sopii? Ympyröi.",
-      "da": "Lyt godt efter. Hvilket ord rimer og passer? Sæt ring om det."
+      "da": "Lyt godt efter. Hvilket ord rimer og passer? Sæt ring om det.",
+      "it": "Ascolta bene. Quale parola fa rima e va bene? Cerchiala."
     },
     "3": {
       "en": "Listen to the verse and draw the word that rhymes.",
@@ -43663,7 +43815,8 @@
       "da": {
         "title": "Gør rimet færdigt: find selv på et ord",
         "instruction": "Lyt til verset. Find på et ord, der rimer, og tegn det."
-      }
+      },
+      "it": "Ascolta i versi. Inventa una parola in rima e disegnala."
     }
   },
   "G2-063": {
@@ -47046,7 +47199,8 @@
       "da": {
         "title": "Mit navn på tastaturet: det første bogstav",
         "instruction": "Find tasterne, og farv dem. Find så det første bogstav i dit navn."
-      }
+      },
+      "it": "Trova i tasti e colorali. Poi trova la prima lettera del tuo nome."
     },
     "2": {
       "en": "Write your name on the keys. Colour the same letters on the keyboard.",
@@ -47057,7 +47211,8 @@
       "da": {
         "title": "Mit navn på tastaturet: hele navnet",
         "instruction": "Skriv dit navn på tasterne. Farv de samme bogstaver på tastaturet."
-      }
+      },
+      "it": "Scrivi il tuo nome sui tasti. Colora le stesse lettere sulla tastiera."
     },
     "3": {
       "en": "Write your name and a friend's name. Which letters do you both have?",
@@ -47068,19 +47223,22 @@
       "da": {
         "title": "Mit navn på tastaturet: min ven og mig",
         "instruction": "Skriv dit navn og en vens navn. Hvilke bogstaver har I begge to?"
-      }
+      },
+      "it": "Scrivi il tuo nome e quello di un amico. Quali tasti usate tutti e due?"
     }
   },
   "K-170": {
     "1": {
       "en": "Listen to the rhyme and move your fingers. Colour the fingers.",
       "fi": "Kuuntele loru ja liikuta sormia. Väritä sormet.",
-      "da": "Lyt til remsen, og bevæg fingrene. Farv fingrene."
+      "da": "Lyt til remsen, og bevæg fingrene. Farv fingrene.",
+      "it": "Ascolta la filastrocca e muovi le dita. Poi colorale."
     },
     "2": {
       "en": "Listen. Which finger comes first? Write 1, 2, 3, 4 and 5 in the boxes.",
       "fi": "Kuuntele. Mikä sormi tulee ensin? Kirjoita ruutuihin 1–5.",
-      "da": "Lyt. Hvilken finger kommer først? Skriv 1–5 i ruderne."
+      "da": "Lyt. Hvilken finger kommer først? Skriv 1–5 i ruderne.",
+      "it": "Ascolta. Quale dito parla per primo? Scrivi da 1 a 5."
     },
     "3": {
       "en": "Make your own finger rhyme. Draw a picture for each finger.",
@@ -47091,7 +47249,8 @@
       "da": {
         "title": "Fingerremse: vores egen",
         "instruction": "Lav jeres egen fingerremse. Tegn et billede til hver finger."
-      }
+      },
+      "it": "Che cosa dice ogni dito? Inventa e disegna una figura per dito."
     }
   },
   "K-171": {

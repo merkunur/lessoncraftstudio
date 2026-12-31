@@ -1,11 +1,11 @@
 {
- "captured": "2026-12-28T12:30:43.641Z",
+ "captured": "2026-12-31T00:36:30.952Z",
  "via": "origin 127.0.0.1",
  "shards": {
-  "/sitemap/0.xml": 4930,
-  "/sitemap/1.xml": 4862,
+  "/sitemap/0.xml": 182,
+  "/sitemap/1.xml": 170,
   "/sitemap/2.xml": 952,
-  "/sitemap/3.xml": 6848,
+  "/sitemap/3.xml": 7229,
   "/sitemap/4.xml": 4607,
   "/sitemap/5.xml": 4382,
   "/sitemap/6.xml": 4460,
@@ -22,11 +22,11 @@
    "description": "Gratis interaktivt Addition Billede-Billede Opgaveark (4. juli) til Børnehaveklasse. Læg tallene sammen og skriv dine svar. Print eller spil online (Sæt 4144).",
    "canonical": "https://www.lessoncraftstudio.com/da/decks/addition-billede-billede-4-juli-4144/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Sjov Addition",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/da/decks/sorter-i-naturen-k204-3/": {
    "status": 200,
@@ -35,7 +35,7 @@
    "description": "Gratis printbart Kæledyr og vilde dyr Arbejdsark til Børnehaveklasse. Tegn en streg fra hvert dyr til den gruppe, det hører til. Hent PDF gratis (Sæt 3).",
    "canonical": "https://www.lessoncraftstudio.com/da/decks/sorter-i-naturen-k204-3/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Kæledyr og vilde dyr",
    "hreflang": [
@@ -52,7 +52,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/sortera-i-naturen-k204-3/",
     "x-default https://www.lessoncraftstudio.com/en/decks/science-sort-k204-3/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/de/decks/bildpfad-klassisches-labyrinth-berufe-e068/": {
    "status": 200,
@@ -61,11 +61,11 @@
    "description": "Kostenloses interaktives Bildpfad Klassisches Labyrinth Arbeitsblatt (Berufe) für Kindergarten. Drucken oder online spielen (Satz e068).",
    "canonical": "https://www.lessoncraftstudio.com/de/decks/bildpfad-klassisches-labyrinth-berufe-e068/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Bilderpfad",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/de/decks/mehr-weniger-ankreuzen-und-durchstreichen-ostern-7a59/": {
    "status": 200,
@@ -74,11 +74,11 @@
    "description": "Kostenloses interaktives Mehr oder weniger Ankreuzen und durchstreichen Arbeitsblatt (Ostern) für Vorschule. Drucken oder online spielen (Satz 7a59).",
    "canonical": "https://www.lessoncraftstudio.com/de/decks/mehr-weniger-ankreuzen-und-durchstreichen-ostern-7a59/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Mehr Weniger",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/de/decks/suchen-und-zaehlen-buchstaben-suchen-formen-488d/": {
    "status": 200,
@@ -87,11 +87,11 @@
    "description": "Kostenloses interaktives Suchen und zählen Arbeitsblatt (Formen) für Vorschule. Finde die Objekte, tippe sie an und zähle. Drucken oder online spielen (Satz 488d).",
    "canonical": "https://www.lessoncraftstudio.com/de/decks/suchen-und-zaehlen-buchstaben-suchen-formen-488d/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Buchstaben-Suche",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/en/decks/chart-count/": {
    "status": 200,
@@ -100,7 +100,7 @@
    "description": "Free interactive Chart Count Worksheet for Kindergarten. Count the pictures and fill the bar-chart columns for first steps in data literacy. Print or play online.",
    "canonical": "https://www.lessoncraftstudio.com/en/decks/chart-count/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Picture Graph",
    "hreflang": [
@@ -110,7 +110,7 @@
     "it https://www.lessoncraftstudio.com/it/decks/conteggio-grafico/",
     "x-default https://www.lessoncraftstudio.com/en/decks/chart-count/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/en/decks/phonological-awareness-k234/": {
    "status": 200,
@@ -119,7 +119,7 @@
    "description": "Free printable Sort by Syllables Worksheet for Kindergarten. Draw a line from each picture to its number of syllables. Download the free PDF.",
    "canonical": "https://www.lessoncraftstudio.com/en/decks/phonological-awareness-k234/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Sort by Syllables",
    "hreflang": [
@@ -136,7 +136,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/fonologisk-medvetenhet-k234/",
     "x-default https://www.lessoncraftstudio.com/en/decks/phonological-awareness-k234/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/en/decks/science-sort-k210/": {
    "status": 200,
@@ -145,7 +145,7 @@
    "description": "Free printable Land, Water, and Air Transportation Worksheet for Kindergarten. Draw a line from each vehicle to where it travels. Download the free PDF.",
    "canonical": "https://www.lessoncraftstudio.com/en/decks/science-sort-k210/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Land, Water, and Air Transportation",
    "hreflang": [
@@ -162,7 +162,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/sortera-i-naturen-k210/",
     "x-default https://www.lessoncraftstudio.com/en/decks/science-sort-k210/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/es/decks/busqueda-del-tesoro-puntos-cardinales-accesorios-5a6e/": {
    "status": 200,
@@ -171,7 +171,7 @@
    "description": "Hoja interactiva gratuita Búsqueda Del Tesoro Puntos cardinales Actividad (Dinosaurios) para 1.º de primaria. Imprimir o jugar en línea.",
    "canonical": "https://www.lessoncraftstudio.com/es/decks/busqueda-del-tesoro-puntos-cardinales-accesorios-5a6e/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Búsqueda del tesoro",
    "hreflang": [
@@ -188,20 +188,20 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/skattjakt-vaderstreck-dinosaurier-8c56/",
     "x-default https://www.lessoncraftstudio.com/en/decks/treasure-hunt-compass-4th-of-july-019/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/es/decks/criptograma-8078/": {
-   "status": 200,
-   "location": null,
-   "title": "Criptograma ficha — Kínder (Set 48) — para imprimir (PDF gratis)",
-   "description": "Hoja interactiva gratuita Criptograma Ficha para Kínder. Descifra el código de símbolos para descubrir cada palabra oculta. Imprimir o jugar en línea (Conjunto 48).",
-   "canonical": "https://www.lessoncraftstudio.com/es/decks/criptograma-8078/",
-   "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "status": 301,
+   "location": "https://www.lessoncraftstudio.com/es/topic/criptograma",
+   "title": "301 Moved Permanently",
+   "description": null,
+   "canonical": null,
+   "robots": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
-   "h1": "Criptograma de Dibujos",
+   "h1": "301 Moved Permanently",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/es/decks/formar-palabras-k224/": {
    "status": 200,
@@ -210,7 +210,7 @@
    "description": "Ficha imprimible gratis: El sonido que falta Hoja de ejercicios para Kínder. Escribe la letra que falta para completar cada palabra. Descargar el PDF gratis.",
    "canonical": "https://www.lessoncraftstudio.com/es/decks/formar-palabras-k224/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "El sonido que falta",
    "hreflang": [
@@ -227,7 +227,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/bygga-ord-k224/",
     "x-default https://www.lessoncraftstudio.com/en/decks/word-building-k224/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/es/decks/sudoku-de-imagenes-dificil-utensilios-de-cocina-7e74/": {
    "status": 200,
@@ -236,24 +236,24 @@
    "description": "Hoja interactiva gratuita Sudoku De Imágenes Difícil Ficha (Utensilios de cocina) para Kínder. Imprimir o jugar en línea (Conjunto 7e74).",
    "canonical": "https://www.lessoncraftstudio.com/es/decks/sudoku-de-imagenes-dificil-utensilios-de-cocina-7e74/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Sudoku de Imágenes",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/fi/decks/kryptogrammi-3324/": {
-   "status": 200,
-   "location": null,
-   "title": "Kryptogrammi — Esiopetus (Sarja 18) — tulostettava PDF",
-   "description": "Ilmainen vuorovaikutteinen Kryptogrammi Tehtäväpaperi aiheelle Esiopetus. Murra koodi ja paljasta piilotetut sanat. Tulosta tai pelaa verkossa (Sarja 18).",
-   "canonical": "https://www.lessoncraftstudio.com/fi/decks/kryptogrammi-3324/",
-   "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "status": 301,
+   "location": "https://www.lessoncraftstudio.com/fi/topic/kryptogrammi",
+   "title": "301 Moved Permanently",
+   "description": null,
+   "canonical": null,
+   "robots": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
-   "h1": "Kuvakryptogrammi",
+   "h1": "301 Moved Permanently",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/fi/decks/yhteenlasku-kuva-kuva-aktiviteetit-ccd5/": {
    "status": 200,
@@ -262,11 +262,11 @@
    "description": "Ilmainen interaktiivinen Yhteenlasku Kuva-Kuva Tehtävämoniste (Aktiviteetit) tasolle Esiopetus. Mukana Telttailu ja piano. Tulosta tai pelaa verkossa (Sarja ccd5).",
    "canonical": "https://www.lessoncraftstudio.com/fi/decks/yhteenlasku-kuva-kuva-aktiviteetit-ccd5/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Hauska Yhteenlasku",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/fr/decks/logique-visuelle-g3350/": {
    "status": 200,
@@ -275,7 +275,7 @@
    "description": "Faire l’équilibre. Fiche d’exercices à imprimer pour le CE2. Les deux côtés doivent peser pareil. Écris le nombre manquant.",
    "canonical": "https://www.lessoncraftstudio.com/fr/decks/logique-visuelle-g3350/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "La balance en équilibre : trouve le nombre",
    "hreflang": [
@@ -292,7 +292,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/logiska-pussel-g3350/",
     "x-default https://www.lessoncraftstudio.com/en/decks/visual-logic-g3350/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/it/decks/addizione-codificata-emozioni-4af1/": {
    "status": 200,
@@ -301,24 +301,24 @@
    "description": "Scheda interattiva gratuita Addizione Codificata Scheda (Emozioni) per Prescolare. Decifra il codice! Trova il numero per ogni simbolo. Stampa o gioca online (Set 4af1).",
    "canonical": "https://www.lessoncraftstudio.com/it/decks/addizione-codificata-emozioni-4af1/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Codice Segreto Addizione",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/it/decks/crittogramma-fd0a/": {
-   "status": 200,
-   "location": null,
-   "title": "Crittogramma — Prescolare (Set 98) — da stampare (PDF gratis)",
-   "description": "Scheda interattiva gratuita Crittogramma Scheda per Prescolare. Decifra il codice e svela le parole. Stampa o gioca online (Set 98).",
-   "canonical": "https://www.lessoncraftstudio.com/it/decks/crittogramma-fd0a/",
-   "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "status": 301,
+   "location": "https://www.lessoncraftstudio.com/it/topic/crittogramma",
+   "title": "301 Moved Permanently",
+   "description": null,
+   "canonical": null,
+   "robots": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
-   "h1": "Crittogramma Illustrato",
+   "h1": "301 Moved Permanently",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/it/decks/trova-e-conta-trova-lettere-animali/": {
    "status": 200,
@@ -327,7 +327,7 @@
    "description": "Scheda interattiva gratuita Trova E Conta Scheda di esercizi (Animali) per Scuola dell'infanzia. Individua le figure e annota quante ce ne sono. Stampa o gioca online.",
    "canonical": "https://www.lessoncraftstudio.com/it/decks/trova-e-conta-trova-lettere-animali/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Trova e Conta",
    "hreflang": [
@@ -342,7 +342,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/hitta-och-rakna-hitta-bokstaver-djur/",
     "x-default https://www.lessoncraftstudio.com/de/decks/suchen-und-zaehlen-buchstaben-suchen-tiere/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/nl/decks/natuur-sorteren-k204-3/": {
    "status": 200,
@@ -351,7 +351,7 @@
    "description": "Huisdieren en wilde dieren (blad 3). Werkblad om te printen voor kleuters. Download de pdf, klaar voor de klas. Voor in de klas en om thuis te oefenen.",
    "canonical": "https://www.lessoncraftstudio.com/nl/decks/natuur-sorteren-k204-3/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Huisdieren en wilde dieren",
    "hreflang": [
@@ -368,7 +368,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/sortera-i-naturen-k204-3/",
     "x-default https://www.lessoncraftstudio.com/en/decks/science-sort-k204-3/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/no/decks/bildeordforraad-k225-5/": {
    "status": 200,
@@ -403,7 +403,7 @@
    "description": "Dag og natt (ark 5). Arbeidsark til utskrift for skolestart. Last ned som PDF, klar til kopiering. Til bruk på skolen og hjemme.",
    "canonical": "https://www.lessoncraftstudio.com/no/decks/sortere-i-naturfag-k208-5/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Dag og natt",
    "hreflang": [
@@ -420,7 +420,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/sortera-i-naturen-k208-5/",
     "x-default https://www.lessoncraftstudio.com/en/decks/science-sort-k208-5/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/pt/decks/conhecimento-das-letras-k230-2/": {
    "status": 200,
@@ -429,7 +429,7 @@
    "description": "Atividade grátis para imprimir: Vogais e consoantes Folha de exercícios para Pré-escola. Baixar o PDF grátis (Conjunto 2).",
    "canonical": "https://www.lessoncraftstudio.com/pt/decks/conhecimento-das-letras-k230-2/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Vogais e consoantes",
    "hreflang": [
@@ -446,7 +446,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/bokstavskunskap-k230-2/",
     "x-default https://www.lessoncraftstudio.com/en/decks/letter-knowledge-k230-2/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/pt/decks/subtracao-riscar-inverno-ecb3/": {
    "status": 200,
@@ -455,11 +455,11 @@
    "description": "Atividade interativa gratuita Subtração Riscar Atividade (Inverno) para Pré-escola. Risque as figuras e subtraia o resultado. Imprimir ou jogar online (Conjunto ecb3).",
    "canonical": "https://www.lessoncraftstudio.com/pt/decks/subtracao-riscar-inverno-ecb3/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Subtrações Divertidas",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/sv/decks/matteblad-3-symboler-add-sub-gronsaker-88d0/": {
    "status": 200,
@@ -468,11 +468,11 @@
    "description": "Gratis interaktivt Matteblad 3 symboler, add+sub Övningsblad (Grönsaker) för Förskoleklass. Skriv ut eller spela online (Set 2).",
    "canonical": "https://www.lessoncraftstudio.com/sv/decks/matteblad-3-symboler-add-sub-gronsaker-88d0/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Mattetal",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/da/decks/addition-billede-billede-farver-f325/": {
    "status": 200,
@@ -481,11 +481,11 @@
    "description": "Gratis interaktivt Addition Billede-Billede Opgaveark (Farver) til Børnehaveklasse. Læg tallene sammen og skriv dine svar. Print eller spil online (Sæt f325).",
    "canonical": "https://www.lessoncraftstudio.com/da/decks/addition-billede-billede-farver-f325/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Sjov Addition",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/da/decks/sorter-i-naturen-g1202-5/": {
    "status": 200,
@@ -494,7 +494,7 @@
    "description": "Gratis printbart Hvor bor dyrene? Arbejdsark til 1. klasse. Tegn en streg fra hvert dyr til det sted, hvor det bor. Hent PDF gratis (Sæt 5).",
    "canonical": "https://www.lessoncraftstudio.com/da/decks/sorter-i-naturen-g1202-5/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Hvor bor dyrene?",
    "hreflang": [
@@ -511,7 +511,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/sortera-i-naturen-g1202-5/",
     "x-default https://www.lessoncraftstudio.com/en/decks/science-sort-g1202-5/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/de/decks/bildersortierung-accessories-vs-post-office-b1e1/": {
    "status": 200,
@@ -520,11 +520,11 @@
    "description": "Kostenloses interaktives Bildersortierung Arbeitsblatt (Accessoires) für Kindergarten. Ziehe jedes Bild in den passenden Korb. Drucken oder online spielen (Satz b1e1).",
    "canonical": "https://www.lessoncraftstudio.com/de/decks/bildersortierung-accessories-vs-post-office-b1e1/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Bilder Sortieren",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/de/decks/mehr-weniger-ankreuzen-und-durchstreichen-baume-a665/": {
    "status": 200,
@@ -533,11 +533,11 @@
    "description": "Kostenloses interaktives Mehr oder weniger Ankreuzen und durchstreichen Arbeitsblatt (Bäume) für Vorschule. Drucken oder online spielen (Satz a665).",
    "canonical": "https://www.lessoncraftstudio.com/de/decks/mehr-weniger-ankreuzen-und-durchstreichen-baume-a665/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Mehr Weniger",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/de/decks/suchen-und-zaehlen-versteckte-objekte-berufe-59cd/": {
    "status": 200,
@@ -546,7 +546,7 @@
    "description": "Kostenloses interaktives Suchen und zählen Versteckte Objekte Arbeitsblatt (Berufe) für Vorschule. Drucken oder online spielen (Satz 59cd).",
    "canonical": "https://www.lessoncraftstudio.com/de/decks/suchen-und-zaehlen-versteckte-objekte-berufe-59cd/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Ich sehe was",
    "hreflang": [
@@ -562,7 +562,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/hitta-och-rakna-gomda-foremal-yrken-60f0/",
     "x-default https://www.lessoncraftstudio.com/es/decks/busca-y-cuenta-ocupaciones-7155/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/en/decks/counting-pictures-animals-k059/": {
    "status": 200,
@@ -571,7 +571,7 @@
    "description": "Free printable Find and Circle Worksheet (Animals) for Kindergarten. Find every picture like the one in the box. Circle them all. Download the free PDF.",
    "canonical": "https://www.lessoncraftstudio.com/en/decks/counting-pictures-animals-k059/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Find and Circle — Animals",
    "hreflang": [
@@ -588,7 +588,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/rakna-bilder-djur-k059/",
     "x-default https://www.lessoncraftstudio.com/en/decks/counting-pictures-animals-k059/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/en/decks/picture-sort-4th-of-july-vs-shapes/": {
    "status": 200,
@@ -597,11 +597,11 @@
    "description": "Free interactive Picture Sort Worksheet for Kindergarten. Drag each image into the bin where it belongs to sort items by category. Print or play online (Set 032).",
    "canonical": "https://www.lessoncraftstudio.com/en/decks/picture-sort-4th-of-july-vs-shapes/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Picture Sort",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/en/decks/treasure-hunt-compass-trees/": {
    "status": 200,
@@ -610,11 +610,11 @@
    "description": "Free interactive Treasure Hunt Compass Directions Worksheet (Trees) for Grade 1. Follow the clues to the hidden treasure. Print or play online.",
    "canonical": "https://www.lessoncraftstudio.com/en/decks/treasure-hunt-compass-trees/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Treasure Hunt",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/es/decks/clasificar-ciencias-k208-2/": {
    "status": 200,
@@ -623,7 +623,7 @@
    "description": "Ficha imprimible gratis: El día y la noche Hoja de ejercicios para Kínder. Desarrolla la observación y la clasificación. Descargar el PDF gratis (Conjunto 2).",
    "canonical": "https://www.lessoncraftstudio.com/es/decks/clasificar-ciencias-k208-2/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "El día y la noche",
    "hreflang": [
@@ -640,7 +640,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/sortera-i-naturen-k208-2/",
     "x-default https://www.lessoncraftstudio.com/en/decks/science-sort-k208-2/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/es/decks/empareja-sombras-emparejar-la-sombra-alrededor-de-la-casa-98be/": {
    "status": 200,
@@ -649,11 +649,11 @@
    "description": "Hoja interactiva gratuita Emparejar Sombras Ficha (Alrededor de la casa) para Kínder. Une cada imagen con su silueta correcta. Imprimir o jugar en línea (Conjunto 1).",
    "canonical": "https://www.lessoncraftstudio.com/es/decks/empareja-sombras-emparejar-la-sombra-alrededor-de-la-casa-98be/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Completa las Imágenes",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/es/decks/mas-o-menos-imagen-imagen-vida-marina-98a8/": {
    "status": 200,
@@ -662,11 +662,11 @@
    "description": "Hoja interactiva gratuita Más O Menos Imagen-Imagen Ficha (Vida marina) para Preescolar. Imprimir o jugar en línea (Conjunto 25).",
    "canonical": "https://www.lessoncraftstudio.com/es/decks/mas-o-menos-imagen-imagen-vida-marina-98a8/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Más Menos",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/es/decks/suma-codificada-palabra-secreta-verduras-5f73/": {
    "status": 200,
@@ -675,11 +675,11 @@
    "description": "Hoja interactiva gratuita Suma Codificada Palabra Secreta Ficha (Verduras) para Kínder. Con Col y zanahoria. Imprimir o jugar en línea (Conjunto 5f73).",
    "canonical": "https://www.lessoncraftstudio.com/es/decks/suma-codificada-palabra-secreta-verduras-5f73/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Palabra Secreta Suma",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/fi/decks/laske-kuvat-elaimet-k028/": {
    "status": 200,
@@ -688,7 +688,7 @@
    "description": "Montako yhteensä? (teema: eläimet). Tulostettava tehtäväarkki esiopetukseen. Lataa PDF, valmis kopioitavaksi. Kouluun ja kotiin.",
    "canonical": "https://www.lessoncraftstudio.com/fi/decks/laske-kuvat-elaimet-k028/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Montako yhteensä? — Eläimet",
    "hreflang": [
@@ -705,7 +705,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/rakna-bilder-djur-k028/",
     "x-default https://www.lessoncraftstudio.com/en/decks/counting-pictures-animals-k028/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/fr/decks/calcul-illustre-jouets-g1102/": {
    "status": 200,
@@ -714,7 +714,7 @@
    "description": "Addition d’images (thème : jouets). Fiche d’exercices à imprimer pour le CP. Compte les deux groupes. Écris combien il y en a en tout.",
    "canonical": "https://www.lessoncraftstudio.com/fr/decks/calcul-illustre-jouets-g1102/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Addition d'images — Jouets",
    "hreflang": [
@@ -731,7 +731,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/rakna-med-bilder-leksaker-g1102/",
     "x-default https://www.lessoncraftstudio.com/en/decks/picture-arithmetic-toys-g1102/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/fr/decks/soustraction-image-nombre-couleurs-9295/": {
    "status": 200,
@@ -740,11 +740,11 @@
    "description": "Fiche interactive gratuite Soustraction Image-Nombre Fiche (Couleurs) pour Grande section. Avec Corail et violet. Imprimer ou jouer en ligne (Série 9295).",
    "canonical": "https://www.lessoncraftstudio.com/fr/decks/soustraction-image-nombre-couleurs-9295/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Soustractions Amusantes",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/it/decks/addizione-codificata-utensili-da-cucina-748b/": {
    "status": 200,
@@ -753,11 +753,11 @@
    "description": "Scheda interattiva gratuita Addizione Codificata Scheda (Utensili da cucina) per Prescolare. Decodifica i simboli e somma i numeri. Stampa o gioca online (Set 748b).",
    "canonical": "https://www.lessoncraftstudio.com/it/decks/addizione-codificata-utensili-da-cucina-748b/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Codice Segreto Addizione",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/it/decks/decine-e-unita-g2206/": {
    "status": 200,
@@ -792,7 +792,7 @@
    "description": "Scheda interattiva gratuita Trova E Conta Oggetti nascosti Scheda didattica (Parti del corpo) per Scuola dell'infanzia. Stampa o gioca online (Set 732c).",
    "canonical": "https://www.lessoncraftstudio.com/it/decks/trova-e-conta-oggetti-nascosti-parti-del-corpo-732c/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Vedo vedo",
    "hreflang": [
@@ -808,7 +808,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/hitta-och-rakna-gomda-foremal-kroppsdelar-bc83/",
     "x-default https://www.lessoncraftstudio.com/es/decks/busca-y-cuenta-partes-del-cuerpo-6178/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/nl/decks/meer-minder-beeld-beeld-zomer-869a/": {
    "status": 200,
@@ -817,11 +817,11 @@
    "description": "Gratis interactief Meer Of Minder Beeld-Beeld Werkblad (Zomer) voor Peuters. Tel twee groepen om meer en minder te vinden. Print of speel online (Set 2).",
    "canonical": "https://www.lessoncraftstudio.com/nl/decks/meer-minder-beeld-beeld-zomer-869a/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Meer Minder",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/nl/decks/visuele-waarneming-speelgoed-k062/": {
    "status": 200,
@@ -830,7 +830,7 @@
    "description": "Zoek de tweelingen (thema: speelgoed). Werkblad om te printen voor kleuters. Download de pdf, klaar voor de klas. Voor in de klas en om thuis te oefenen.",
    "canonical": "https://www.lessoncraftstudio.com/nl/decks/visuele-waarneming-speelgoed-k062/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Zoek de tweelingen — Speelgoed",
    "hreflang": [
@@ -847,7 +847,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/visuell-perception-leksaker-k062/",
     "x-default https://www.lessoncraftstudio.com/en/decks/visual-discrimination-toys-k062/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/no/decks/preposisjoner-fyll-inn-4-juli-8046/": {
    "status": 200,
@@ -856,7 +856,7 @@
    "description": "Gratis interaktivt Preposisjoner Fyll inn Oppgaveark (4. juli) for Skolestart. Fullfør hver setning med riktig preposisjon. Skriv ut eller spill på nett (Sett 8046).",
    "canonical": "https://www.lessoncraftstudio.com/no/decks/preposisjoner-fyll-inn-4-juli-8046/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Preposisjoner",
    "hreflang": [
@@ -873,7 +873,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/prepositioner-fyll-i-4-juli-ebaf/",
     "x-default https://www.lessoncraftstudio.com/en/decks/prepositions-fillin-4th-of-july/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/pt/decks/classificar-ciencias-k211/": {
    "status": 200,
@@ -882,7 +882,7 @@
    "description": "Atividade grátis para imprimir: Quente e Frio Folha de exercícios para Pré-escola. Ligue cada figura ao grupo a que ela pertence. Baixar o PDF grátis.",
    "canonical": "https://www.lessoncraftstudio.com/pt/decks/classificar-ciencias-k211/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Quente e Frio",
    "hreflang": [
@@ -899,7 +899,7 @@
     "sv https://www.lessoncraftstudio.com/sv/decks/sortera-i-naturen-k211/",
     "x-default https://www.lessoncraftstudio.com/en/decks/science-sort-k211/"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/pt/decks/qual-e-diferente-mesmo-tema-4-de-julho-5199/": {
    "status": 200,
@@ -908,11 +908,11 @@
    "description": "Atividade interativa gratuita Qual É Diferente Mesmo tema Atividade (4 de Julho) para Pré-escola. Imprimir ou jogar online (Conjunto 5199).",
    "canonical": "https://www.lessoncraftstudio.com/pt/decks/qual-e-diferente-mesmo-tema-4-de-julho-5199/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Encontra o Diferente",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/sv/decks/matteblad-2-symboler-add-sub-frukter-eab8/": {
    "status": 200,
@@ -921,11 +921,11 @@
    "description": "Gratis interaktivt Matteblad 2 symboler, add+sub Övningsblad (Frukter) för Förskoleklass. Skriv ut eller spela online (Set 1).",
    "canonical": "https://www.lessoncraftstudio.com/sv/decks/matteblad-2-symboler-add-sub-frukter-eab8/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-   "xRobotsTag": null,
+   "xRobotsTag": "noindex, nofollow, indexifembedded",
    "h1Count": 1,
    "h1": "Mattetal",
    "hreflang": [],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/da/topic/1-klasse/billedregning": {
    "status": 200,

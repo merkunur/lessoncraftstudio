@@ -53,7 +53,7 @@ export function numberedTitle(title: string, n: number): string {
   return /\p{L}$/u.test(title) ? `${title} ${n}` : `${title} (${n})`;
 }
 
-export interface DeckCardName { title: string; detail?: string }
+export interface DeckCardName { title: string; detail?: string; n: number; series: string }
 
 export async function deckCardNames(
   decks: Array<{ id: string; slug: string; exerciseType: string; title: unknown }>,
@@ -66,10 +66,18 @@ export async function deckCardNames(
     for (const d of decks) {
       const n = byType.get(d.exerciseType)?.get(d.slug);
       const title = titleIn(d.title, locale);
-      if (n && title) out.set(d.id, { title: numberedTitle(title, n), detail: deckVocabNames(locale, d.slug)?.join(', ') });
+      if (n && title) out.set(d.id, { n, series: title, title: numberedTitle(title, n), detail: deckVocabNames(locale, d.slug)?.join(', ') });
     }
   } catch { /* without the names a card keeps its plain title */ }
   return out;
+}
+
+/** The worksheets of one page with every series in the order of its numbers (1, 2, 3 …); each series keeps its places. */
+export function inSeriesOrder<T extends { id: string }>(decks: T[], names: Map<string, DeckCardName>): T[] {
+  const series = new Map<string, T[]>();
+  for (const d of decks) { const s = names.get(d.id)?.series; if (s) series.set(s, [...(series.get(s) ?? []), d]); }
+  for (const list of Array.from(series.values())) list.sort((a, b) => (names.get(a.id)?.n ?? 0) - (names.get(b.id)?.n ?? 0));
+  return decks.map((d) => { const s = names.get(d.id)?.series; return s ? (series.get(s)!.shift() as T) : d; });
 }
 
 /** The single worksheets of a topic that are a page for search (seo-decks-for-search.json), with their names; for the link list. */

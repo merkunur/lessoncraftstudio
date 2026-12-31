@@ -2987,6 +2987,11 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-31 (2): Italian mathematics for class 2 live (29 types, 435 sheets); Google round 3
+
+- it-mat-2 (PM2a): 15 musts, 48 shoulds, one fix round, gate of 2,289,767 checks with 59 poisons, 18 sheets solved by the lead: no fault. Three new points. Italian now: 418 types, 6,555 sheets. it-mat-3 (PM2b, 52 types) is at its gate.
+- Operator's order of the night: single worksheets offered to Google cut from 9,792 to 352, six cryptograms per language (1,037 withdrawn, addresses redirected), topic pages with distinct names and links to strong pages. Rules and files: `docs/claude-md/seo-standard-and-landings.md` §21.9 "Round 3".
+
 ## 2026-12-31 (1): Italian reading, writing and speaking for class 3 live (65 types, 975 sheets)
 
 - it-lit-3 (PI5): 36 musts, 63 shoulds, one fix round, 55 more faults of the same kinds found by the builder; two new points (summary, diary page). All italiano sheets (3 anni to class 3) are live: 389 types with maths for 3 anni to class 1, 6,120 sheets.

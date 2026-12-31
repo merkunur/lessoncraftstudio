@@ -73,7 +73,7 @@ import ActiveFilterChips from '@/components/catalog/ActiveFilterChips';
 import EmptyDecksState from '@/components/catalog/EmptyDecksState';
 import Pagination from '@/components/catalog/Pagination';
 import { buildFilterUrl } from '@/components/catalog/filterUrl';
-import { deckCardNames } from '@/lib/deck-names';
+import { deckCardNames, inSeriesOrder } from '@/lib/deck-names';
 import DeckGridClient, { TopicDeckCardData } from '../DeckGridClient';
 import { buildDeckThumbAlt } from '@/lib/seo/deck-vocab';
 
@@ -730,7 +730,9 @@ async function renderSubjectGradeHub(
 ) {
   const count = await countDecksForSubjectLevel(subjectKey, levelKey, locale);
   if (count === 0) notFound();
-  const decks = await fetchDecksForSubjectLevel(subjectKey, levelKey, locale, { take: 24 });
+  const fetchedDecks = await fetchDecksForSubjectLevel(subjectKey, levelKey, locale, { take: 24 });
+  const cardNames = await deckCardNames(fetchedDecks, locale);
+  const decks = inSeriesOrder(fetchedDecks, cardNames);
   // the link to the online hub stands only where enough pages PLAY on screen (the online hub's own floor)
   const playableCount = await countDecksForSubjectLevel(subjectKey, levelKey, locale, { playable: true });
 
@@ -817,7 +819,6 @@ async function renderSubjectGradeHub(
     otherSubjects.push({ label: getSubjectName(s, locale) ?? s, href: `/${locale}/topic/${sSlug}/${gradeLevelSlug}` });
   }
 
-  const cardNames = await deckCardNames(decks, locale);
   const schema = buildCollectionSchema(locale, h1, canonical, decks, intro, cardNames);
   const breadcrumbTrail: BreadcrumbCrumb[] = [
     { name: tBreadcrumb('home'), path: localePath(locale) },
@@ -1040,7 +1041,7 @@ export default async function IntersectionPage({
     axis2 === 'exercise-type' ? axisKey2 : null;
   const modeFilter = (pathBoundExerciseTypeKey && filters.mode) ? filters.mode : undefined;
 
-  const { decks, totalCount, pageCount } = await fetchDecksForTopicWithFilters(
+  const { decks: fetchedDecks, totalCount, pageCount } = await fetchDecksForTopicWithFilters(
     primaryAxes,
     {
       secondaryAxes: secondaryAxes.length > 0 ? secondaryAxes : undefined,
@@ -1051,6 +1052,8 @@ export default async function IntersectionPage({
     },
     locale,
   );
+  const cardNames = await deckCardNames(fetchedDecks, locale);
+  const decks = inSeriesOrder(fetchedDecks, cardNames);
 
   if (filters.page > pageCount && pageCount > 0) notFound();
 
@@ -1163,7 +1166,6 @@ export default async function IntersectionPage({
 
   const canonical = canonicalUrl(basePath);
   const intersectionProseForSchema = await getIntersectionProse(locale, axisKey1, axisKey2);
-  const cardNames = await deckCardNames(decks, locale);
   const schema = buildCollectionSchema(locale, compositeName, canonical, decks, intersectionProseForSchema, cardNames);
 
   // BreadcrumbList JSON-LD — 3-level shape mirrors visible <Breadcrumbs>:

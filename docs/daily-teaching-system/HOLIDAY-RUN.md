@@ -9,7 +9,7 @@ What is not used of the new week is not lost (it lasts until 10 January 15:00, a
 **The goal is all four languages complete** (operator 2026-12-28: a goal that ends with Danish, or with the ten hours, leaves the rest without a goal). `status.js` decides. Danish
 complete, Monday 01:00, a used-up limit or a list of open work are stages, never the end. Whoever finishes a stage reports it and starts the next one.
 
-**State 31 December, 00:20: PI1 to PI5 and PM1 are live (389 page types); PM2a in its fix round, PM2b being written; PW1 to PW5, PT1, PT2 and all unit packages open. DANISH IS COMPLETE** (status.js: every row). Until Sunday 15:00 the Italian packages are written one after the other by 2 to 3 agents (PI1 and PI2 first), so Sunday has fewer Italian packages left: look at `it/lit-*`, `it/*` READY.md before giving out a package.
+**State 31 December, 01:30: PI1 to PI5, PM1 and PM2a are live (418 page types); PM2b being written; PW1 to PW5, PT1, PT2 and all unit packages open. DANISH IS COMPLETE** (status.js: every row). Until Sunday 15:00 the Italian packages are written one after the other by 2 to 3 agents (PI1 and PI2 first), so Sunday has fewer Italian packages left: look at `it/lit-*`, `it/*` READY.md before giving out a package.
 
 ## Timetable
 

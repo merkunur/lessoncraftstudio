@@ -54,7 +54,7 @@ import { intersectionIsAuthored } from '@/lib/seo/intersection-authored';
 import VarietyStrip from '@/components/catalog/VarietyStrip';
 import TopicMoreLinks from '@/components/topic/TopicMoreLinks';
 import CryptogramSentences from '@/components/catalog/CryptogramSentences';
-import { deckCardNames, searchDecksOfTopic, type DeckCardName } from '@/lib/deck-names';
+import { deckCardNames, inSeriesOrder, searchDecksOfTopic, type DeckCardName } from '@/lib/deck-names';
 import MakerRibbon from '@/components/maker-ribbon/MakerRibbon';
 import TeachingBand from '@/components/topic/TeachingBand';
 import TeachingLook from '@/components/topic/TeachingLook';
@@ -557,7 +557,7 @@ export default async function TopicPage({
   // contract). Silently drops the filter on non-exercise-type pages.
   const modeFilter = (axis === 'exercise-type' && filters.mode) ? filters.mode : undefined;
 
-  const { decks, totalCount, pageCount } = await fetchDecksForTopicWithFilters(
+  const { decks: fetchedDecks, totalCount, pageCount } = await fetchDecksForTopicWithFilters(
     primaryAxes,
     {
       secondaryAxes: secondaryAxes.length > 0 ? secondaryAxes : undefined,
@@ -568,6 +568,8 @@ export default async function TopicPage({
     },
     locale,
   );
+  const cardNames = await deckCardNames(fetchedDecks, locale);
+  const decks = inSeriesOrder(fetchedDecks, cardNames);
 
   // Out-of-range page (page > pageCount) → 404 per Q pagination spec
   if (filters.page > pageCount && pageCount > 0) notFound();
@@ -715,7 +717,6 @@ export default async function TopicPage({
   const topicProseForSchema = await getTopicProse(locale, axisKey);
   // never lets the band take the page down: without it the page is what it was
   const teaching = await teachingForTopic(locale, axis, axisKey).catch(() => null);
-  const cardNames = await deckCardNames(decks, locale);
   const schema = buildCollectionSchema(locale, topicName, canonical, decks, topicProseForSchema, cardNames);
   const otherLanguages = (await getTopicSiblings(axis, axisKey)).filter((s) => s.locale !== locale && !isMergedTopic(axis, axisKey, s.locale))
     .map((s) => ({ locale: s.locale, slug: s.slug, name: getAxisName(axis, axisKey, s.locale) ?? topicName }));

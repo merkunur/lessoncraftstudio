@@ -3574,8 +3574,9 @@
     "instruction": "Con i cartellini delle cifre forma il numero più grande e il più piccolo. Scrivili nei riquadri. Usa ogni cartellino una volta."
   },
   "G2-399": {
-    "title": "Quale posizione decide?",
-    "instruction": "Parti da sinistra. Confronta le cifre colonna per colonna. Cerchia la prima coppia di cifre diverse. Poi scrivi < o > nel riquadro."
+    "title": "Confrontare i numeri di tre cifre: quale posizione decide?",
+    "instruction": "Confronta da sinistra. Cerchia la posizione che decide.",
+    "printTitle": "Confrontare i numeri di tre cifre: quale posizione decide?"
   },
   "G1-455": {
     "title": "Numeri pari e dispari nella tabella",
@@ -6877,5 +6878,240 @@
     "title": "I termini delle operazioni: addendi, somma, fattori, prodotto",
     "instruction": "Come si chiama il risultato? Cerchia il nome giusto.",
     "printTitle": "I termini delle operazioni: addendi, somma, fattori, prodotto"
+  },
+  "G2-165": {
+    "title": "Segmento, punto medio, angolo: classe terza",
+    "instruction": "Misura i segmenti e confronta gli angoli.",
+    "printTitle": "Segmento, punto medio, angolo: classe terza"
+  },
+  "G2-166": {
+    "title": "Disegnare con riga, squadra e compasso",
+    "instruction": "Ecco due lati: finisci la figura con precisione.",
+    "printTitle": "Disegnare con riga, squadra e compasso"
+  },
+  "G3-006": {
+    "title": "Problem solving: quale strategia scelgo?",
+    "instruction": "Prova tre strategie: disegno, tabella, partire dalla fine.",
+    "printTitle": "Problem solving: quale strategia scelgo?"
+  },
+  "G3-007": {
+    "title": "Sempre, a volte o mai? Frasi di matematica",
+    "instruction": "La frase è vera sempre, a volte o mai?",
+    "printTitle": "Sempre, a volte o mai? Frasi di matematica"
+  },
+  "G3-008": {
+    "title": "La stessa moltiplicazione in quattro modi",
+    "instruction": "Guarda il disegno e completa la frase e l’operazione.",
+    "printTitle": "La stessa moltiplicazione in quattro modi"
+  },
+  "G3-170": {
+    "title": "Migliaia, centinaia, decine e unità: k h da u",
+    "instruction": "Conta i blocchi. Poi scrivi il numero in cifre.",
+    "printTitle": "Migliaia, centinaia, decine e unità: k h da u"
+  },
+  "G3-172": {
+    "title": "Precedente, successivo, compreso tra: i numeri fino a 9.999",
+    "instruction": "Confronta i numeri. Poi mettili in ordine.",
+    "printTitle": "Precedente, successivo, compreso tra: i numeri fino a 9.999"
+  },
+  "G3-173": {
+    "title": "Aggiungo 38, tolgo 29: calcolo a mente veloce",
+    "instruction": "Aggiungi la decina intera, poi togli quello che è di troppo.",
+    "printTitle": "Aggiungo 38, tolgo 29: calcolo a mente veloce"
+  },
+  "G3-175": {
+    "title": "Problemi con i numeri grandi e lo schema a barre",
+    "instruction": "Guarda lo schema a barre. Poi calcola e rispondi.",
+    "printTitle": "Problemi con i numeri grandi e lo schema a barre"
+  },
+  "G3-176": {
+    "title": "Equivalenze di lunghezza: m, dm, cm, mm",
+    "instruction": "Scegli l’unità giusta e trasforma le misure.",
+    "printTitle": "Equivalenze di lunghezza: m, dm, cm, mm"
+  },
+  "G3-179": {
+    "title": "Il perimetro: misuro i lati e calcolo, classe terza",
+    "instruction": "Somma i lati e scrivi il perimetro.",
+    "printTitle": "Il perimetro: misuro i lati e calcolo, classe terza"
+  },
+  "G3-180": {
+    "title": "Litro, decilitro, centilitro: misure di capacità",
+    "instruction": "Scegli l’unità giusta e arriva a 1 litro.",
+    "printTitle": "Litro, decilitro, centilitro: misure di capacità"
+  },
+  "G3-181": {
+    "title": "Addizioni e sottrazioni con la virgola: i prezzi",
+    "instruction": "Virgola sotto virgola: somma i prezzi.",
+    "printTitle": "Addizioni e sottrazioni con la virgola: i prezzi"
+  },
+  "G3-183": {
+    "title": "La tabella a doppia entrata, classe terza",
+    "instruction": "Calcola i totali e leggi la tabella.",
+    "printTitle": "La tabella a doppia entrata, classe terza"
+  },
+  "G3-195": {
+    "title": "I decimi: frazioni decimali e numeri con la virgola",
+    "instruction": "Quale parte è colorata? Scrivi la frazione e il numero.",
+    "printTitle": "I decimi: frazioni decimali e numeri con la virgola"
+  },
+  "G3-196": {
+    "title": "Le temperature sotto zero: leggo il termometro",
+    "instruction": "Leggi i gradi sopra e sotto lo zero.",
+    "printTitle": "Le temperature sotto zero: leggo il termometro"
+  },
+  "G3-197": {
+    "title": "Coding: il ciclo «ripeti» con il robot",
+    "instruction": "Segui il programma. Poi conta quante volte si ripete.",
+    "printTitle": "Coding: il ciclo «ripeti» con il robot"
+  },
+  "G3-210": {
+    "title": "Coding classe terza: programmo e correggo il robot",
+    "instruction": "Segui il programma e scrivi dove arriva il robot.",
+    "printTitle": "Coding classe terza: programmo e correggo il robot"
+  },
+  "G3-254": {
+    "title": "Divisioni in colonna, classe terza: i passi",
+    "instruction": "Completa i passi della divisione.",
+    "printTitle": "Divisioni in colonna, classe terza: i passi"
+  },
+  "G3-280": {
+    "title": "Costo unitario e costo totale, classe terza",
+    "instruction": "Completa le tabelle dei costi.",
+    "printTitle": "Costo unitario e costo totale, classe terza"
+  },
+  "G3-282": {
+    "title": "Il mille: centinaia, decine e unità, classe terza",
+    "instruction": "Conta le piastre da 100. Poi arriva a 1.000.",
+    "printTitle": "Il mille: centinaia, decine e unità, classe terza"
+  },
+  "G3-283": {
+    "title": "Leggere e scrivere i numeri fino a 1.000",
+    "instruction": "Conta i blocchi. Poi leggi il numero in lettere e cerchia.",
+    "printTitle": "Leggere e scrivere i numeri fino a 1.000"
+  },
+  "G3-288": {
+    "title": "Probabilità classe terza: certo, possibile, impossibile",
+    "instruction": "Quale colore è più probabile? Certo, possibile o impossibile?",
+    "printTitle": "Probabilità classe terza: certo, possibile, impossibile"
+  },
+  "G3-290": {
+    "title": "Invento un problema da un’operazione, classe terza",
+    "instruction": "Quale storia va bene? Cerchia, calcola e continua.",
+    "printTitle": "Invento un problema da un’operazione, classe terza"
+  },
+  "G3-291": {
+    "title": "Addizioni in colonna: spiego i passi e trovo l’errore",
+    "instruction": "Completa i passi, poi calcola in colonna.",
+    "printTitle": "Addizioni in colonna: spiego i passi e trovo l’errore"
+  },
+  "G3-292": {
+    "title": "La prova delle operazioni: controllo il risultato",
+    "instruction": "Calcola la sottrazione e fai la prova con l’addizione.",
+    "printTitle": "La prova delle operazioni: controllo il risultato"
+  },
+  "G3-294": {
+    "title": "Grammo, etto, chilogrammo: misure di peso",
+    "instruction": "Quanto pesa? Scegli il peso giusto e completa.",
+    "printTitle": "Grammo, etto, chilogrammo: misure di peso"
+  },
+  "G3-295": {
+    "title": "Problemi con il peso, classe terza",
+    "instruction": "Calcola con grammi e chilogrammi, poi risolvi.",
+    "printTitle": "Problemi con il peso, classe terza"
+  },
+  "G3-297": {
+    "title": "Dividendo, divisore, quoziente e resto, classe terza",
+    "instruction": "Come si chiama il risultato? Cerchia il nome giusto.",
+    "printTitle": "Dividendo, divisore, quoziente e resto, classe terza"
+  },
+  "G3-299": {
+    "title": "Rette parallele, incidenti e perpendicolari",
+    "instruction": "Guarda le rette: parallele, incidenti o perpendicolari?",
+    "printTitle": "Rette parallele, incidenti e perpendicolari"
+  },
+  "G3-632": {
+    "title": "La mia indagine: dalla domanda al grafico, classe terza",
+    "instruction": "Trova la domanda, completa il grafico e scrivi la moda.",
+    "printTitle": "La mia indagine: dalla domanda al grafico, classe terza"
+  },
+  "G3-633": {
+    "title": "Calcolo a mente con centinaia e decine, classe terza",
+    "instruction": "Usa l’operazione piccola per calcolare quella grande.",
+    "printTitle": "Calcolo a mente con centinaia e decine, classe terza"
+  },
+  "G3-635": {
+    "title": "Moltiplicare per 10, per 100 e per le decine",
+    "instruction": "Guarda come cambiano posto le cifre. Poi calcola.",
+    "printTitle": "Moltiplicare per 10, per 100 e per le decine"
+  },
+  "G3-636": {
+    "title": "La proprietà distributiva: scompongo la moltiplicazione",
+    "instruction": "Dividi le file in due parti. Calcola e somma.",
+    "printTitle": "La proprietà distributiva: scompongo la moltiplicazione"
+  },
+  "G3-637": {
+    "title": "Divisioni a mente: divido un pezzo alla volta",
+    "instruction": "Dividi prima le decine, poi le unità.",
+    "printTitle": "Divisioni a mente: divido un pezzo alla volta"
+  },
+  "G3-638": {
+    "title": "I millimetri: misuro e disegno con precisione",
+    "instruction": "Misura i segmenti in centimetri e millimetri.",
+    "printTitle": "I millimetri: misuro e disegno con precisione"
+  },
+  "G3-639": {
+    "title": "Chilometri e metri: equivalenze e percorsi",
+    "instruction": "Trasforma e confronta con 1 chilometro.",
+    "printTitle": "Chilometri e metri: equivalenze e percorsi"
+  },
+  "G3-640": {
+    "title": "Numeri con la virgola: prezzi e lunghezze",
+    "instruction": "Conta i soldi e leggi i prezzi.",
+    "printTitle": "Numeri con la virgola: prezzi e lunghezze"
+  },
+  "G3-641": {
+    "title": "Bastano i soldi? Arrotondo i prezzi agli euro",
+    "instruction": "Arrotonda all’euro e stima la spesa.",
+    "printTitle": "Bastano i soldi? Arrotondo i prezzi agli euro"
+  },
+  "G3-646": {
+    "title": "Combinazioni possibili: tabella e diagramma ad albero",
+    "instruction": "Scrivi le combinazioni nella tabella e contale.",
+    "printTitle": "Combinazioni possibili: tabella e diagramma ad albero"
+  },
+  "G3-850": {
+    "title": "L’orario dell’autobus: leggo la tabella",
+    "instruction": "Leggi l’orario e rispondi.",
+    "printTitle": "L’orario dell’autobus: leggo la tabella"
+  },
+  "G3-908": {
+    "title": "Spesa, ricavo, guadagno e risparmio, classe terza",
+    "instruction": "Che cosa è? Spesa, ricavo o risparmio?",
+    "printTitle": "Spesa, ricavo, guadagno e risparmio, classe terza"
+  },
+  "G3-910": {
+    "title": "Il doppio, il triplo, il quadruplo, classe terza",
+    "instruction": "Guarda le barre: quante volte tanto?",
+    "printTitle": "Il doppio, il triplo, il quadruplo, classe terza"
+  },
+  "G3-989": {
+    "title": "Moltiplicazioni in colonna, classe terza",
+    "instruction": "Completa i passi. Poi calcola senza e con il riporto.",
+    "printTitle": "Moltiplicazioni in colonna, classe terza"
+  },
+  "G3-990": {
+    "title": "A mente, in colonna o con una stima?",
+    "instruction": "Guarda i numeri e scegli come calcolare.",
+    "printTitle": "A mente, in colonna o con una stima?"
+  },
+  "G3-994": {
+    "title": "Lo sviluppo del cubo, classe terza",
+    "instruction": "Si può piegare e diventa un cubo?",
+    "printTitle": "Lo sviluppo del cubo, classe terza"
+  },
+  "G3-998": {
+    "title": "Da dove guardi? Punti di vista sulla piazza",
+    "instruction": "Che cosa vedono i bambini dietro la fontana?",
+    "printTitle": "Da dove guardi? Punti di vista sulla piazza"
   }
 }

@@ -13584,6 +13584,13 @@
    "strand": "Number & Operations in Base Ten",
    "code": "2.NBT.A.1 (the abacus with hundreds, tens and ones)",
    "skill": "Read and draw numbers to 300 on an abacus with rods for hundreds, tens and ones, change ten beads into one on the next rod and explain the zero in 102"
+  },
+  {
+   "tp": "3:written-division",
+   "grade": "3",
+   "strand": "Number & Operations in Base Ten",
+   "code": "4.NBT.B.6 (the written division, class 3 in Italy)",
+   "skill": "Divide a two- or three-digit number by a one-digit number in colonna: say how many times the divisor goes, write it in the quotient, multiply, subtract, bring down the next digit, write the 0 in the quotient when it is needed, and check with quotient × divisor + remainder"
   }
  ]
 }

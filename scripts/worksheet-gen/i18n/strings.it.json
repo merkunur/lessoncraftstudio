@@ -7793,5 +7793,184 @@
     "title": "Capodanno: come si festeggia?",
     "instruction": "Quale orologio segna la mezzanotte? Cerchia.",
     "printTitle": "Capodanno: come si festeggia?"
+  },
+  "G1-021": {
+    "title": "Giochi da maschi, giochi da femmine? Per tutti!",
+    "instruction": "Chi può giocare? Cerchia. Poi scegli i tuoi giochi.",
+    "printTitle": "Giochi da maschi, giochi da femmine? Per tutti!"
+  },
+  "G1-043": {
+    "title": "I diritti dei bambini: schede classe prima",
+    "instruction": "Quale diritto vedi? Unisci.",
+    "printTitle": "I diritti dei bambini: schede classe prima"
+  },
+  "G1-081": {
+    "title": "Diritti e doveri a scuola: classe prima",
+    "instruction": "È un diritto o un dovere? Cerchia.",
+    "printTitle": "Diritti e doveri a scuola: classe prima"
+  },
+  "G1-084": {
+    "title": "La pianta della scuola: classe prima",
+    "instruction": "Trova le stanze sulla pianta e colora.",
+    "printTitle": "La pianta della scuola: classe prima"
+  },
+  "G1-650": {
+    "title": "Incendio: che cosa fare? Classe prima",
+    "instruction": "Il numero dei soccorsi e la prima cosa da fare. Colora e cerchia.",
+    "printTitle": "Incendio: che cosa fare? Classe prima"
+  },
+  "G1-651": {
+    "title": "So dire di no e chiedere aiuto",
+    "instruction": "Qualcuno mi fa stare male. Che cosa faccio? Scrivi 1, 2, 3.",
+    "printTitle": "So dire di no e chiedere aiuto"
+  },
+  "G1-653": {
+    "title": "Le regole della scuola: aula, cortile, mensa",
+    "instruction": "Dove posso correre? Dove parlo piano? Cerchia.",
+    "printTitle": "Le regole della scuola: aula, cortile, mensa"
+  },
+  "G1-654": {
+    "title": "Gli incarichi in classe prima",
+    "instruction": "Che incarico è? Unisci."
+  },
+  "G1-758": {
+    "title": "Farsi vedere al buio: sicurezza stradale",
+    "instruction": "È buio. Chi si vede meglio? Cerchia.",
+    "printTitle": "Farsi vedere al buio: sicurezza stradale"
+  },
+  "G1-759": {
+    "title": "Pericoli della strada e segnali: classe prima",
+    "instruction": "Quale segnale lo dice? Cerchia.",
+    "printTitle": "Pericoli della strada e segnali: classe prima"
+  },
+  "G1-773": {
+    "title": "L’assemblea di classe in prima",
+    "instruction": "Chi parla adesso? Cerchia. Poi cerchia sì o no.",
+    "printTitle": "L’assemblea di classe in prima"
+  },
+  "G1-777": {
+    "title": "Percorso da casa a scuola: classe prima",
+    "instruction": "Trova la strada giusta sulla mappa e colora.",
+    "printTitle": "Percorso da casa a scuola: classe prima"
+  },
+  "G1-835": {
+    "title": "Rabbia, paura, tristezza: le emozioni forti",
+    "instruction": "Che emozione è? Unisci la faccia alla parola.",
+    "printTitle": "Rabbia, paura, tristezza: le emozioni forti"
+  },
+  "G1-836": {
+    "title": "Litigare e fare pace: classe prima",
+    "instruction": "Quale finale va bene per tutti e due? Cerchia.",
+    "printTitle": "Litigare e fare pace: classe prima"
+  },
+  "G1-838": {
+    "title": "Scherzo o presa in giro? Classe prima",
+    "instruction": "Chi ride? Guarda bene e segna con una X.",
+    "printTitle": "Scherzo o presa in giro? Classe prima"
+  },
+  "G1-852": {
+    "title": "Destra e sinistra in aula: dov’è?",
+    "instruction": "Dov’è? Guarda l’aula e segna con una X.",
+    "printTitle": "Destra e sinistra in aula: dov’è?"
+  },
+  "G1-953": {
+    "title": "Il mio corpo è mio: scheda classe prima",
+    "instruction": "Le parti private: cerchia i costumi, poi rispondi sì o no.",
+    "printTitle": "Il mio corpo è mio: scheda classe prima"
+  },
+  "G2-082": {
+    "title": "Empatia: nei panni degli altri, classe seconda",
+    "instruction": "Come si sente? Leggi e segna con una X.",
+    "printTitle": "Empatia: nei panni degli altri, classe seconda"
+  },
+  "G2-117": {
+    "title": "In bicicletta: educazione stradale classe seconda",
+    "instruction": "Dove sono le parti della bici? Scrivi la lettera.",
+    "printTitle": "In bicicletta: educazione stradale classe seconda"
+  },
+  "G2-614": {
+    "title": "Il patto di classe: schede classe seconda",
+    "instruction": "Unisci ogni diritto al suo impegno.",
+    "printTitle": "Il patto di classe: schede classe seconda"
+  },
+  "G2-619": {
+    "title": "Il terremoto: che cosa fare a scuola e a casa",
+    "instruction": "La terra trema. Dove mi riparo? Guarda e cerchia.",
+    "printTitle": "Il terremoto: che cosa fare a scuola e a casa"
+  },
+  "G2-680": {
+    "title": "Sicurezza in auto e sullo scuolabus",
+    "instruction": "È giusto o sbagliato? Guarda e cerchia.",
+    "printTitle": "Sicurezza in auto e sullo scuolabus"
+  },
+  "G2-684": {
+    "title": "Il fuoco, utile e pericoloso: classe seconda",
+    "instruction": "È un fuoco utile o pericoloso? Guarda e cerchia.",
+    "printTitle": "Il fuoco, utile e pericoloso: classe seconda"
+  },
+  "G2-685": {
+    "title": "La prova di evacuazione a scuola: schede",
+    "instruction": "Conosci questi segnali? Cerchia quello giusto.",
+    "printTitle": "La prova di evacuazione a scuola: schede"
+  },
+  "G2-686": {
+    "title": "Chiamata di emergenza al 112: classe seconda",
+    "instruction": "Chiamo il 112 oppure no? Leggi e cerchia.",
+    "printTitle": "Chiamata di emergenza al 112: classe seconda"
+  },
+  "G2-747": {
+    "title": "Votazione in classe: decide la maggioranza",
+    "instruction": "Conta i voti. Dove va la classe?",
+    "printTitle": "Votazione in classe: decide la maggioranza"
+  },
+  "G2-809": {
+    "title": "Riconoscere le emozioni degli altri, classe seconda",
+    "instruction": "Guarda il corpo. Che cosa prova? Segna con una X.",
+    "printTitle": "Riconoscere le emozioni degli altri, classe seconda"
+  },
+  "G2-810": {
+    "title": "L’amicizia: che cosa fa un buon amico?",
+    "instruction": "È un gesto da amici? Guarda e cerchia sì o no.",
+    "printTitle": "L’amicizia: che cosa fa un buon amico?"
+  },
+  "G2-817": {
+    "title": "Fare la spia o chiedere aiuto? Classe seconda",
+    "instruction": "Chiamo un adulto o ne parliamo tra noi? Leggi e cerchia.",
+    "printTitle": "Fare la spia o chiedere aiuto? Classe seconda"
+  },
+  "G3-079": {
+    "title": "Il lavoro minorile ieri e oggi: classe terza",
+    "instruction": "Leggi il testo. Poi segna: allora o oggi?",
+    "printTitle": "Il lavoro minorile ieri e oggi: classe terza"
+  },
+  "G3-610": {
+    "title": "Risolvere un conflitto: schede classe terza",
+    "instruction": "Come si risolve un litigio? Metti in ordine i passi.",
+    "printTitle": "Risolvere un conflitto: schede classe terza"
+  },
+  "G3-708": {
+    "title": "La Convenzione sui diritti dell’infanzia: classe terza",
+    "instruction": "Leggi che cos’è la Convenzione e rispondi. Poi unisci.",
+    "printTitle": "La Convenzione sui diritti dell’infanzia: classe terza"
+  },
+  "G3-816": {
+    "title": "Parole gentili in chat: classe terza",
+    "instruction": "Il messaggio è gentile? Leggi e cerchia.",
+    "printTitle": "Parole gentili in chat: classe terza"
+  },
+  "G3-878": {
+    "title": "Inclusione: un gioco per tutti, classe terza",
+    "instruction": "Quale cambiamento aiuta? Unisci.",
+    "printTitle": "Inclusione: un gioco per tutti, classe terza"
+  },
+  "G3-882": {
+    "title": "I dati personali in rete: classe terza",
+    "instruction": "Quali notizie dicono chi sono o dove trovarmi? Cerchia sì o no.",
+    "printTitle": "I dati personali in rete: classe terza"
+  },
+  "G3-969": {
+    "title": "Bullismo o litigio? Che cosa fare, classe terza",
+    "instruction": "Litigio o bullismo? Leggi e cerchia.",
+    "printTitle": "Bullismo o litigio? Che cosa fare, classe terza"
   }
 }

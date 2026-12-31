@@ -3500,3 +3500,9 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Trap: a new point must stand AFTER the points it needs in order.json, else `build-points.js` fails and with it all curricula builds (1:repair-school-things was moved behind 1:sort-by-property). The live check reads `publish/<prefix>.codes`, not `<batch>.ids`.
 - SEO watch 30 December: no faults; 39 % of Google's visits went to pages meant for search (week before 22 %), 28,856 pages offered.
 - PW3a (`it/world-2s`) and PW3b (`it/civica-13`) are being written side by side; 27 % of the weekly limit left at 10:40.
+
+## 2026-12-31 (7): Italian safety and rights (36 types, 540 sheets) and science class 2 (49 types, 735 sheets) live
+- it-civica-13 (PW3b): 19 musts, 41 shoulds, gate 1,273 checks at 400 seeds with 221 poisons. it-world-2s (PW3a): 19 musts, 61 shoulds, gate 1,882 checks with 266 poisons, one new type (G2-283 three soils) and point. One fix round each, 20 finished sheets of each read by the lead: no fault. All 36 and all 49 types answer live. Italian now: 713 types, 10,980 sheets.
+- Law checked today: law 104 of 9 June 2026 (in force 7 July) keeps topics of sexuality out of infanzia and primaria beyond the Indicazioni: G1-953 teaches safety and respect without names of organs. The live helpline text of world-k (114, 1.96.96) is right.
+- Rules 60 to 73 of `stage-p/briefs/IT-COMMON.md` (fixed text when a child confides something; every emergency address with the town; no one of one origin always in one part; numbers of an experiment can be reached in class; no dangerous act a child could try, not even as the wrong answer; the «per esempio» fits the task of its copy).
+- PW4 (`it/italia-13`) and PW5 (`it/world-3`) are being written; 25 % of the weekly limit left at 14:00. A page package costs about 22 units, so two writers at a time fit until Saturday evening.

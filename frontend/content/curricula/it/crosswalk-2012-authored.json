@@ -8252,6 +8252,125 @@
     }
    ],
    "why": "The child compares sand, clay and garden soil by touch and with a lens, measures how much water each lets through and chooses a soil for a purpose."
+  },
+  "2:landscapes-of-italy": {
+   "rows": [
+    {
+     "id": "GEO.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "GEO.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Mountain, hill, plain, coast, lake and volcano are told apart by their signs and compared."
+  },
+  "2:birth-of-italy-1861": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pictures and years from 1848 to 1871 are put in order and joined to people and places."
+  },
+  "2:anthem-of-italy": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The first strophe is read and its old words are joined to words of today."
+  },
+  "2:five-days-of-milan-1848": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The story of the Martinitt is read, put in order and told again."
+  },
+  "2:tina-anselmi-25-april": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A biography read in simple words; the child says what a free country allows."
+  },
+  "2:republic-day-2-june": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "King or president, the first national vote of women, the order of the events up to the Constitution."
+  },
+  "2:choose-the-medium": {
+   "rows": [
+    {
+     "id": "TEC.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses the medium for each situation and writes a message with an adult."
+  },
+  "3:italy-peninsula-and-islands": {
+   "rows": [
+    {
+     "id": "GEO.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Seas, islands and neighbours are written on the map; the way of a boat round Italy is put in order."
+  },
+  "3:twenty-regions-of-italy": {
+   "rows": [
+    {
+     "id": "GEO.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Regions are found on the map, numbered and joined to their capoluogo."
+  },
+  "3:european-union-and-un": {
+   "rows": [
+    {
+     "id": "GEO.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Both flags, numbers and aims are told apart; the six founders are coloured on the map."
+  },
+  "3:made-in-italy-research": {
+   "rows": [
+    {
+     "id": "STO.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Three cards are read; the child writes questions, two sources and an own card with its source."
   }
  },
  "none": {

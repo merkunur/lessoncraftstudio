@@ -14591,6 +14591,10 @@
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the place of France on the map; where this curriculum names such things, it names those of its own country",
    "by": "review"
   },
+  "1:italy-first-map": {
+   "none": "the point names no standard of these documents (\"READINESS:italy-first-map\")",
+   "by": "code"
+  },
   "1:seasons-where-i-live": {
    "rows": [
     {
@@ -15253,6 +15257,10 @@
    ],
    "by": "review"
   },
+  "2:landscapes-of-italy": {
+   "none": "the point names no standard of these documents (\"READINESS:landscapes-of-italy\")",
+   "by": "code"
+  },
   "2:capitals-and-neighbors": {
    "rows": [
     {
@@ -15609,6 +15617,22 @@
     }
    ],
    "by": "review"
+  },
+  "2:birth-of-italy-1861": {
+   "none": "the point names no standard of these documents (\"READINESS:birth-of-italy-1861\")",
+   "by": "code"
+  },
+  "2:anthem-of-italy": {
+   "none": "the point names no standard of these documents (\"READINESS:anthem-of-italy\")",
+   "by": "code"
+  },
+  "2:five-days-of-milan-1848": {
+   "none": "the point names no standard of these documents (\"READINESS:five-days-of-milan-1848\")",
+   "by": "code"
+  },
+  "2:tina-anselmi-25-april": {
+   "none": "the point names no standard of these documents (\"READINESS:tina-anselmi-25-april\")",
+   "by": "code"
   },
   "2:my-school-memory-book": {
    "none": "the point names no standard of these documents (\"DE SU.1-2.6.1.1 / SU.1-2.6.1.2 / SU.1-2.6.1.3\")",
@@ -16023,6 +16047,18 @@
    ],
    "by": "review"
   },
+  "2:constitution-for-children": {
+   "none": "the point names no standard of these documents (\"READINESS:constitution-for-children\")",
+   "by": "code"
+  },
+  "2:republic-day-2-june": {
+   "none": "the point names no standard of these documents (\"READINESS:republic-day-2-june\")",
+   "by": "code"
+  },
+  "2:choose-the-medium": {
+   "none": "the point names no standard of these documents (\"READINESS:choose-the-medium\")",
+   "by": "code"
+  },
   "2:religions-symbols-places": {
    "none": "the point names no standard of these documents (\"READINESS:religions-symbols-places\")",
    "by": "code"
@@ -16132,6 +16168,14 @@
     }
    ],
    "by": "review"
+  },
+  "3:italy-peninsula-and-islands": {
+   "none": "the point names no standard of these documents (\"READINESS:italy-peninsula-and-islands\")",
+   "by": "code"
+  },
+  "3:twenty-regions-of-italy": {
+   "none": "the point names no standard of these documents (\"READINESS:twenty-regions-of-italy\")",
+   "by": "code"
   },
   "3:compass-and-sun": {
    "none": "the point names no standard of these documents (\"DE:compass-and-sun\")",
@@ -16932,6 +16976,14 @@
    ],
    "by": "review"
   },
+  "3:symbols-homeland-community": {
+   "none": "the point names no standard of these documents (\"READINESS:symbols-homeland-community\")",
+   "by": "code"
+  },
+  "3:european-union-and-un": {
+   "none": "the point names no standard of these documents (\"READINESS:european-union-and-un\")",
+   "by": "code"
+  },
   "3:taxes-services": {
    "rows": [
     {
@@ -17610,6 +17662,10 @@
   },
   "3:grain-to-bread": {
    "none": "the point names no standard of these documents (\"READINESS:grain-to-bread\")",
+   "by": "code"
+  },
+  "3:made-in-italy-research": {
+   "none": "the point names no standard of these documents (\"READINESS:made-in-italy-research\")",
    "by": "code"
   },
   "3:timeline-decades": {

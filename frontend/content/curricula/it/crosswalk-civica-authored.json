@@ -4939,6 +4939,136 @@
     }
    ],
    "why": "Arlecchino, Pulcinella, Balanzone and Gianduja are known by their costume and joined to their towns; told as figures of the theatre."
+  },
+  "2:birth-of-italy-1861": {
+   "rows": [
+    {
+     "id": "CIV.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pictures and years from 1848 to 1871 are put in order and joined to people and places."
+  },
+  "2:anthem-of-italy": {
+   "rows": [
+    {
+     "id": "CIV.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The first strophe is read and its old words are joined to words of today."
+  },
+  "2:tina-anselmi-25-april": {
+   "rows": [
+    {
+     "id": "CIV.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A biography read in simple words; the child says what a free country allows."
+  },
+  "2:constitution-for-children": {
+   "rows": [
+    {
+     "id": "CIV.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Articles 3, 9, 11 and 34 are read in their own words and joined to scenes, rights and duties."
+  },
+  "2:republic-day-2-june": {
+   "rows": [
+    {
+     "id": "CIV.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "King or president, the first national vote of women, the order of the events up to the Constitution."
+  },
+  "2:choose-the-medium": {
+   "rows": [
+    {
+     "id": "CIV.11.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.11.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses the medium for each situation and writes a message with an adult."
+  },
+  "3:twenty-regions-of-italy": {
+   "rows": [
+    {
+     "id": "CIV.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Regions are found on the map, numbered and joined to their capoluogo."
+  },
+  "3:symbols-homeland-community": {
+   "rows": [
+    {
+     "id": "CIV.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Stemma, tricolore and European flag are put to their community; the child writes what Patria is for it."
+  },
+  "3:european-union-and-un": {
+   "rows": [
+    {
+     "id": "CIV.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Both flags, numbers and aims are told apart; the six founders are coloured on the map."
+  },
+  "3:made-in-italy-research": {
+   "rows": [
+    {
+     "id": "CIV.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.10.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Three cards are read; the child writes questions, two sources and an own card with its source."
   }
  }
 }

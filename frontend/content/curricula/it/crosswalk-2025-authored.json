@@ -19348,6 +19348,23 @@
     }
    ],
    "why": "The child compares sand, clay and garden soil by touch and with a lens, measures how much water each lets through and chooses a soil for a purpose."
+  },
+  "1:italy-first-map": {
+   "rows": [
+    {
+     "id": "STO25.A4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO25.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "GEO25.14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours land and sea, names Sicilia and Sardegna and finds places it has heard of on the map."
   }
  }
 }

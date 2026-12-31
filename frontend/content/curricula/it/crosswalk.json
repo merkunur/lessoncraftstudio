@@ -33613,6 +33613,27 @@
    ],
    "by": "authored"
   },
+  "1:italy-first-map": {
+   "rows": [
+    {
+     "id": "STO25.A4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "GEO25.6",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "GEO25.14",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
+  },
   "1:seasons-where-i-live": {
    "rows": [
     {
@@ -35021,6 +35042,27 @@
    ],
    "by": "authored"
   },
+  "2:landscapes-of-italy": {
+   "rows": [
+    {
+     "id": "GEO.T4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "GEO.3.5",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "GEO.T3",
+     "rel": "prepares",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
+  },
   "2:capitals-and-neighbors": {
    "none": "Texas, the United States and their neighbours on a map",
    "by": "authored"
@@ -35631,6 +35673,85 @@
     }
    ],
    "by": "authored"
+  },
+  "2:birth-of-italy-1861": {
+   "rows": [
+    {
+     "id": "CIV.2.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "STO.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
+  },
+  "2:anthem-of-italy": {
+   "rows": [
+    {
+     "id": "CIV.2.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.2.4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "STO.3.6",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
+  },
+  "2:five-days-of-milan-1848": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
+  },
+  "2:tina-anselmi-25-april": {
+   "rows": [
+    {
+     "id": "CIV.1.1",
+     "rel": "prepares",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.2.4",
+     "rel": "prepares",
+     "grade": "1-5"
+    },
+    {
+     "id": "STO.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
   },
   "2:my-school-memory-book": {
    "rows": [
@@ -36446,6 +36567,64 @@
    ],
    "by": "authored"
   },
+  "2:constitution-for-children": {
+   "rows": [
+    {
+     "id": "CIV.1.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.1.2",
+     "rel": "teaches",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
+  },
+  "2:republic-day-2-june": {
+   "rows": [
+    {
+     "id": "CIV.2.4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.2.2",
+     "rel": "prepares",
+     "grade": "1-5"
+    },
+    {
+     "id": "STO.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
+  },
+  "2:choose-the-medium": {
+   "rows": [
+    {
+     "id": "CIV.11.1",
+     "rel": "prepares",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.11.2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "TEC.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
+  },
   "2:religions-symbols-places": {
    "rows": [
     {
@@ -36699,6 +36878,38 @@
     }
    ],
    "by": "authored"
+  },
+  "3:italy-peninsula-and-islands": {
+   "rows": [
+    {
+     "id": "GEO.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "GEO.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
+  },
+  "3:twenty-regions-of-italy": {
+   "rows": [
+    {
+     "id": "CIV.1.4",
+     "rel": "prepares",
+     "grade": "1-5"
+    },
+    {
+     "id": "GEO.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
   },
   "3:compass-and-sun": {
    "rows": [
@@ -38335,6 +38546,53 @@
    ],
    "by": "authored"
   },
+  "3:symbols-homeland-community": {
+   "rows": [
+    {
+     "id": "CIV.2.5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.2.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.2.4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.1.4",
+     "rel": "teaches",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
+  },
+  "3:european-union-and-un": {
+   "rows": [
+    {
+     "id": "CIV.2.6",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.1.4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "GEO.T2",
+     "rel": "prepares",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
+  },
   "3:taxes-services": {
    "rows": [
     {
@@ -39763,6 +40021,27 @@
     }
    ],
    "by": "authored"
+  },
+  "3:made-in-italy-research": {
+   "rows": [
+    {
+     "id": "CIV.5.5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.10.3",
+     "rel": "prepares",
+     "grade": "1-5"
+    },
+    {
+     "id": "STO.3.10",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored",
+   "none2012": "its goals stand in another document of this country, mapped in a file of its own; no goal of this one asks for it"
   },
   "3:timeline-decades": {
    "rows": [

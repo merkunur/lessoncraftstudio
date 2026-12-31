@@ -824,6 +824,49 @@
   ],
   "2:three-soils-and-water": [
    "2:what-rots"
+  ],
+  "1:italy-first-map": [
+   "1:map-key"
+  ],
+  "2:landscapes-of-italy": [
+   "1:landforms-water-weather"
+  ],
+  "2:birth-of-italy-1861": [
+   "2:make-a-timeline"
+  ],
+  "2:anthem-of-italy": [
+   "1:flag-and-national-symbols",
+   "2:birth-of-italy-1861"
+  ],
+  "2:five-days-of-milan-1848": [
+   "2:birth-of-italy-1861"
+  ],
+  "2:tina-anselmi-25-april": [
+   "2:make-a-timeline"
+  ],
+  "2:constitution-for-children": [
+   "2:community-laws",
+   "2:equal-worth"
+  ],
+  "2:republic-day-2-june": [
+   "2:majority-decides-vote",
+   "2:constitution-for-children"
+  ],
+  "3:italy-peninsula-and-islands": [
+   "3:continents-oceans"
+  ],
+  "3:twenty-regions-of-italy": [
+   "3:italy-peninsula-and-islands"
+  ],
+  "3:symbols-homeland-community": [
+   "1:flag-and-national-symbols",
+   "3:mayor-and-council"
+  ],
+  "3:european-union-and-un": [
+   "3:neighbours-and-europe"
+  ],
+  "3:made-in-italy-research": [
+   "3:craft-to-factory"
   ]
  }
 }

@@ -3506,3 +3506,9 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Law checked today: law 104 of 9 June 2026 (in force 7 July) keeps topics of sexuality out of infanzia and primaria beyond the Indicazioni: G1-953 teaches safety and respect without names of organs. The live helpline text of world-k (114, 1.96.96) is right.
 - Rules 60 to 73 of `stage-p/briefs/IT-COMMON.md` (fixed text when a child confides something; every emergency address with the town; no one of one origin always in one part; numbers of an experiment can be reached in class; no dangerous act a child could try, not even as the wrong answer; the «per esempio» fits the task of its copy).
 - PW4 (`it/italia-13`) and PW5 (`it/world-3`) are being written; 25 % of the weekly limit left at 14:00. A page package costs about 22 units, so two writers at a time fit until Saturday evening.
+
+## 2026-12-31 (8): Italy, maps, history, State and work (73 types, 1,095 sheets) live
+- it-italia-13 (PW4): review 26 musts, 55 shoulds, 18 notes of the lead; one fix round; gate 2,524 checks at 400 seeds with 394 poisons; 20 finished sheets read by the lead, one fault found and repaired before the release (the mark of Matera stood on the border with Puglia, G3-205). 14 new types and points. All 73 types answer live. Italian now: 786 types, 12,075 sheets.
+- Rules 74 to 82 of `stage-p/briefs/IT-COMMON.md` (every question answerable from the page; no numbered exercise without a task; «per esempio» against all five copies; no later line gives the order away; no subtraction with years in class 2; one line for each sentence asked; history in clothes of its time; map rules; words).
+- `scripts/worksheet-gen/lib/locale-head.js`: a title ending in «in seconda», «: terza», «per la seconda» no longer gets the class a second time. Live copies: DEFECT-QUEUE.
+- PW5 (`it/world-3`) in review, PT1 (`it/temi-1`) being written; 23 % of the weekly limit left at 17:45.

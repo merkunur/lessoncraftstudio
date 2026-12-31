@@ -60,7 +60,7 @@ const L = {
   it: {
     bw: /\s*\(?B\s*[&/]?\s*N\)?(?=\s|$)/, inBw: ' in bianco e nero', theme: 'tema: ', keep: /^(Natale|Pasqua|Halloween|San |Ringraziamento)/,
     level: { facile: 'livello facile', difficile: 'livello difficile' }, sheet: 'scheda ',
-    short: (g) => itGrade(g), inTitle: (g) => ({ 'classe prima': /(classe )?prima (elementare|primaria)|classe prima/i, 'classe seconda': /classe seconda|seconda (elementare|primaria)/i, 'classe terza': /classe terza|terza (elementare|primaria)/i }[itGrade(g)] || /infanzia|prescolar/i),
+    short: (g) => itGrade(g), inTitle: (g) => ({ 'classe prima': /(classe )?prima (elementare|primaria)|classe prima|(?:\b(?:in|la)|[:,]) prima$/i, 'classe seconda': /classe seconda|seconda (elementare|primaria)|(?:\b(?:in|la)|[:,]) seconda$/i, 'classe terza': /classe terza|terza (elementare|primaria)|(?:\b(?:in|la)|[:,]) terza$/i }[itGrade(g)] || /infanzia|prescolar/i),
     who: (g) => 'per ' + ({ '5 anni': 'l’ultimo anno della scuola dell’infanzia', infanzia: 'la scuola dell’infanzia' }[itGrade(g)] || 'la ' + itGrade(g) + ' della primaria'),
     free: () => 'Scheda didattica da stampare', plain: 'Scheda didattica',
     aim: 'Obiettivo: ', aimable: /^\p{Lu}\p{Ll}*(?:are|ere|ire|rre|rsi)(?=[ ,.])[^:]+$/u, key: 'Con le soluzioni.', pdf: 'PDF da scaricare.', print: 'PDF da scaricare, pronto da fotocopiare.', open: 'Per la classe e per casa.',

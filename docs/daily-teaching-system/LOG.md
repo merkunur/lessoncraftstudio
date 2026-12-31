@@ -3487,3 +3487,9 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - it-mat-3 (PM2b): 10 musts, 50 shoulds, one fix round, gate of 4,655,826 checks, 16 more sheets read by the lead: no fault. One new point (written division). All 52 types answer live. Italian now: 470 types, 7,335 sheets; language and mathematics pages of all classes are done.
 - it-world-k (PW1, science, history, geography, civic life at 5 years, 83 types, 1,245 sheets) is written and under review.
 - Found while checking the standards pages: the hub cache stored only a 200, so a page that became a redirect or was removed went on answering with its old copy until nobody had asked for it for two hours. Now 301, 308, 404 and 410 are stored for 60 s (`patch-nginx-hub-microcache.py`, `--check` says so); proven on `/en/standards/1.RI.5`.
+
+## 2026-12-31 (5): Italian science, history, geography and civic life at 5 years live (83 types, 1,245 sheets)
+- it-world-k (PW1): 22 musts, 81 shoulds, one fix round, gate of 103,270 checks with 111 poisons, 20 finished sheets read by the lead: no fault. All 83 types answer live. Four new types (K-809 how I feel, K-815 Befana, K-816 the boot, K-817 barter). Italian now: 553 types, 8,580 sheets.
+- Rules 45 to 51 of `stage-p/briefs/IT-COMMON.md` (the read-aloud line never holds the answer; the 112 call begins with the place).
+- Trap: a new type needs a family with an Italian name (else no ZIP) and an English base entry in strings.en.json. After building the crosswalks on the PC, `de-by, de-nw, de-sn, en-tx/crosswalk.json` differ from HEAD: restore them.
+- it-world-1 (PW2, class 1, 75 types) is being written.

@@ -3493,3 +3493,10 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Rules 45 to 51 of `stage-p/briefs/IT-COMMON.md` (the read-aloud line never holds the answer; the 112 call begins with the place).
 - Trap: a new type needs a family with an Italian name (else no ZIP) and an English base entry in strings.en.json. After building the crosswalks on the PC, `de-by, de-nw, de-sn, en-tx/crosswalk.json` differ from HEAD: restore them.
 - it-world-1 (PW2, class 1, 75 types) is being written.
+
+## 2026-12-31 (6): Italian science, history, geography and civic life in class 1 live (75 types, 1,125 sheets)
+- it-world-1 (PW2): 34 musts, 52 shoulds, one fix round (106 rows with own finds), gate 2,311 checks at 400 seeds with 345 poisons, 20 finished sheets read by the lead: no fault. All 75 types answer live. Seven new types (G1-189 to G1-195: signals of my body, mending school things, cause and effect, carnival masks, Trojan horse, Polyphemus, Aeneas). Italian now: 628 types, 9,705 sheets.
+- Rules 52 to 59 of `stage-p/briefs/IT-COMMON.md` (no «Dalla X alla Y» on an ordering page; no task prints the answer of another; true or false judges the rule with «si»; a fact with an hour or a month is true from Alto Adige to Sicily).
+- Trap: a new point must stand AFTER the points it needs in order.json, else `build-points.js` fails and with it all curricula builds (1:repair-school-things was moved behind 1:sort-by-property). The live check reads `publish/<prefix>.codes`, not `<batch>.ids`.
+- SEO watch 30 December: no faults; 39 % of Google's visits went to pages meant for search (week before 22 %), 28,856 pages offered.
+- PW3a (`it/world-2s`) and PW3b (`it/civica-13`) are being written side by side; 27 % of the weekly limit left at 10:40.

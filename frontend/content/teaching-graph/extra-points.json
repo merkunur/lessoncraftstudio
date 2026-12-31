@@ -13640,6 +13640,13 @@
    "strand": "Social Studies",
    "code": "READINESS:aeneas-leaves-troy",
    "skill": "Retell the journey of Aeneas from Troy to Lazio in order and say whom he takes along"
+  },
+  {
+   "tp": "2:three-soils-and-water",
+   "grade": "2",
+   "strand": "Science — Materials",
+   "code": "READINESS:three-soils-and-water",
+   "skill": "Compare sand, clay and garden soil by touch, by lens and by how much water runs through, and choose the soil that suits a purpose"
   }
  ]
 }

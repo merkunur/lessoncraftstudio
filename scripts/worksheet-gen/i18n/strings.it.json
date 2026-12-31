@@ -7972,5 +7972,238 @@
     "title": "Bullismo o litigio? Che cosa fare, classe terza",
     "instruction": "Litigio o bullismo? Leggi e cerchia.",
     "printTitle": "Bullismo o litigio? Che cosa fare, classe terza"
+  },
+  "G1-074": {
+    "title": "L’acqua sulla Terra: pioggia, neve, ghiacciai, fiumi",
+    "instruction": "L’acqua è solida o liquida? Cerchia. Poi disegna."
+  },
+  "G2-017": {
+    "title": "Chi ha rosicchiato la pigna? Segni degli animali",
+    "instruction": "Chi ha lasciato il segno? Unisci con una linea. Poi disegna.",
+    "printTitle": "Chi ha rosicchiato la pigna? Segni degli animali"
+  },
+  "G2-018": {
+    "title": "Gli organi interni: dove sono e che cosa fanno?",
+    "instruction": "Quale lettera indica l’organo? Scrivila. Poi unisci ogni organo al suo lavoro.",
+    "printTitle": "Gli organi interni: dove sono e che cosa fanno?"
+  },
+  "G2-019": {
+    "title": "Perché dormiamo? Il sonno e la salute",
+    "instruction": "Che cosa aiuta a dormire? Cerchia. Poi disegna la tua sera.",
+    "printTitle": "Perché dormiamo? Il sonno e la salute"
+  },
+  "G2-023": {
+    "title": "Che cosa si decompone sotto terra?",
+    "instruction": "Che cosa resta uguale sotto terra? Cerchia. Poi disegna e scrivi."
+  },
+  "G2-063": {
+    "title": "Quanto cresco? Misuro il mio corpo",
+    "instruction": "Leggi il metro e scrivi i numeri. Poi rispondi con una X.",
+    "printTitle": "Quanto cresco? Misuro il mio corpo"
+  },
+  "G2-064": {
+    "title": "Denti da latte e denti permanenti",
+    "instruction": "Leggi e colora i denti. Poi unisci ogni dente al suo lavoro."
+  },
+  "G2-066": {
+    "title": "Il porcellino di terra: asciutto o umido?",
+    "instruction": "Dove vanno i porcellini di terra? Conta, rispondi e disegna.",
+    "printTitle": "Il porcellino di terra: asciutto o umido?"
+  },
+  "G2-067": {
+    "title": "I sensi degli animali: naso, baffi, orecchie",
+    "instruction": "Quale senso lo aiuta di più? Unisci. Poi rispondi e disegna.",
+    "printTitle": "I sensi degli animali: naso, baffi, orecchie"
+  },
+  "G2-071": {
+    "title": "La banderuola: da dove viene il vento?",
+    "instruction": "Il vento è debole o forte? Cerchia. Poi leggi le banderuole.",
+    "printTitle": "La banderuola: da dove viene il vento?"
+  },
+  "G2-072": {
+    "title": "Funziona con la corrente o senza?",
+    "instruction": "Con la corrente o senza? Cerchia. Poi rispondi e disegna."
+  },
+  "G2-073": {
+    "title": "Pila o presa? Da dove arriva l’energia",
+    "instruction": "A pila o alla presa? Cerchia. Poi rispondi e disegna.",
+    "printTitle": "Pila o presa? Da dove arriva l’energia"
+  },
+  "G2-081": {
+    "title": "Taccuino della natura: vedo, sento, tocco",
+    "instruction": "Fermati e osserva: disegna che cosa vedi, senti e tocchi.",
+    "printTitle": "Taccuino della natura: vedo, sento, tocco"
+  },
+  "G2-118": {
+    "title": "In acqua con prudenza: mare, lago e piscina",
+    "instruction": "La bandiera è rossa: che cosa fai? Rispondi, cerchia e disegna.",
+    "printTitle": "In acqua con prudenza: mare, lago e piscina"
+  },
+  "G2-123": {
+    "title": "Come nasce il formaggio: dal latte alla forma",
+    "instruction": "Che cosa si fa con il latte? Cerchia, metti in ordine e disegna.",
+    "printTitle": "Come nasce il formaggio: dal latte alla forma"
+  },
+  "G2-136": {
+    "title": "Nuvole e proverbi: indovinano il tempo?",
+    "instruction": "Quale nuvola è? Unisci. Poi rispondi e disegna il cielo.",
+    "printTitle": "Nuvole e proverbi: indovinano il tempo?"
+  },
+  "G2-283": {
+    "title": "Sabbia, argilla, terra: tre suoli a confronto",
+    "instruction": "Leggi che cosa senti con le dita. Unisci. Poi prova tu.",
+    "printTitle": "Sabbia, argilla, terra: tre suoli a confronto"
+  },
+  "G2-584": {
+    "title": "Liscio, ruvido, flessibile: le proprietà dei materiali",
+    "instruction": "Morbido o duro? Cerchia. Poi unisci le parole contrarie.",
+    "printTitle": "Liscio, ruvido, flessibile: le proprietà dei materiali"
+  },
+  "G2-585": {
+    "title": "Il materiale giusto per ogni oggetto",
+    "instruction": "Di che materiale è fatto? Unisci. Poi disegna."
+  },
+  "G2-595": {
+    "title": "Quattro cubetti di ghiaccio: quale dura di più?",
+    "instruction": "Leggi i minuti dell’esperimento. Poi rispondi e disegna la tua idea.",
+    "printTitle": "Quattro cubetti di ghiaccio: quale dura di più?"
+  },
+  "G2-596": {
+    "title": "Fusione e solidificazione: sciogliere e tornare solido",
+    "instruction": "Serve il caldo o serve il freddo? Cerchia. Poi unisci prima e dopo.",
+    "printTitle": "Fusione e solidificazione: sciogliere e tornare solido"
+  },
+  "G2-600": {
+    "title": "Il viaggio dei semi: come si spostano?",
+    "instruction": "Chi porta lontano i semi? Unisci con una linea. Poi disegna.",
+    "printTitle": "Il viaggio dei semi: come si spostano?"
+  },
+  "G2-601": {
+    "title": "L’ape e il fiore: che cos’è l’impollinazione",
+    "instruction": "Che cosa fa l’ape? Metti in ordine. Poi rispondi e disegna.",
+    "printTitle": "L’ape e il fiore: che cos’è l’impollinazione"
+  },
+  "G2-611": {
+    "title": "Mi fermo, penso, scelgo: prima di agire",
+    "instruction": "Mi fermo, penso, scelgo: unisci e rispondi. Poi disegna.",
+    "printTitle": "Mi fermo, penso, scelgo: prima di agire"
+  },
+  "G2-612": {
+    "title": "Caldo, sole e freddo: come mi proteggo",
+    "instruction": "Che cosa metti nello zaino? Cerchia, rispondi e disegna.",
+    "printTitle": "Caldo, sole e freddo: come mi proteggo"
+  },
+  "G2-682": {
+    "title": "L’aria occupa spazio: il bicchiere capovolto",
+    "instruction": "La carta è asciutta o bagnata? Segna con una X. Poi cerchia tre figure.",
+    "printTitle": "L’aria occupa spazio: il bicchiere capovolto"
+  },
+  "G2-690": {
+    "title": "Solido o liquido? Stati della materia",
+    "instruction": "Solido o liquido? Leggi le due domande e cerchia. Poi disegna.",
+    "printTitle": "Solido o liquido? Stati della materia"
+  },
+  "G2-691": {
+    "title": "Soluzioni in acqua: il sale è sparito davvero?",
+    "instruction": "Si scioglie o resta? Cerchia. Poi disegna i due bicchieri.",
+    "printTitle": "Soluzioni in acqua: il sale è sparito davvero?"
+  },
+  "G2-693": {
+    "title": "Una merenda senza rifiuti",
+    "instruction": "Si riusa o si butta? Cerchia. Poi rispondi e disegna."
+  },
+  "G2-694": {
+    "title": "Come risparmio acqua ed energia",
+    "instruction": "Risparmio o spreco? Cerchia. Poi rispondi e disegna."
+  },
+  "G2-696": {
+    "title": "Erbe e fiori del prato: quale pianta è?",
+    "instruction": "Come si chiama? Unisci. Poi disegna.",
+    "printTitle": "Erbe e fiori del prato: quale pianta è?"
+  },
+  "G2-698": {
+    "title": "La catena alimentare nel prato e nel bosco",
+    "instruction": "Da dove comincia la catena? Metti in ordine, rispondi e disegna."
+  },
+  "G2-699": {
+    "title": "Uso bene gli attrezzi: regole di sicurezza",
+    "instruction": "A che cosa serve ogni attrezzo? Unisci. Poi disegna.",
+    "printTitle": "Uso bene gli attrezzi: regole di sicurezza"
+  },
+  "G2-700": {
+    "title": "Costruisco una torre che resta in piedi",
+    "instruction": "Quale torre resta in piedi? Cerchia. Poi disegna la tua torre."
+  },
+  "G2-701": {
+    "title": "Costruisco un veicolo che rotola lontano",
+    "instruction": "Che cosa rotola bene? Cerchia. Poi unisci i pezzi del veicolo."
+  },
+  "G2-702": {
+    "title": "Istruzioni in sei passi: la mia girandola",
+    "instruction": "Che cosa vuol dire ogni simbolo? Unisci. Poi rispondi e disegna.",
+    "printTitle": "Istruzioni in sei passi: la mia girandola"
+  },
+  "G2-742": {
+    "title": "Caccia alle specie nel bosco o nel parco",
+    "instruction": "Che cosa trovi? Segna con una X le figure che hai visto. Poi disegna."
+  },
+  "G2-743": {
+    "title": "Ragno, insetto o chiocciola? Conto le zampe",
+    "instruction": "Conta le zampe di ogni animale. Segna con una X. Poi disegna.",
+    "printTitle": "Ragno, insetto o chiocciola? Conto le zampe"
+  },
+  "G2-744": {
+    "title": "Evaporazione: dove va l’acqua della pozzanghera?",
+    "instruction": "Che cosa succede alla pozzanghera? Metti in ordine. Poi rispondi e disegna."
+  },
+  "G2-745": {
+    "title": "Filtro l’acqua torbida: esperimento",
+    "instruction": "Com’è fatto il filtro? Scrivi le lettere. Poi rispondi e disegna.",
+    "printTitle": "Filtro l’acqua torbida: esperimento"
+  },
+  "G2-746": {
+    "title": "Macchine semplici: leva, ruota, piano inclinato",
+    "instruction": "Quale macchina semplice vedi? Unisci. Poi rispondi e disegna.",
+    "printTitle": "Macchine semplici: leva, ruota, piano inclinato"
+  },
+  "G2-800": {
+    "title": "Microbi, mani pulite e vaccini",
+    "instruction": "Quando ti lavi le mani? Segna con una X. Poi completa le frasi.",
+    "printTitle": "Microbi, mani pulite e vaccini"
+  },
+  "G2-802": {
+    "title": "Zecche e punture: che cosa fare dopo una gita?",
+    "instruction": "Dove controlli la pelle? Scrivi la lettera. Poi rispondi.",
+    "printTitle": "Zecche e punture: che cosa fare dopo una gita?"
+  },
+  "G2-803": {
+    "title": "Che cosa mi dà il cibo? I gruppi di alimenti",
+    "instruction": "Leggi che cosa dà il cibo al corpo. Segna con una X. Poi disegna.",
+    "printTitle": "Che cosa mi dà il cibo? I gruppi di alimenti"
+  },
+  "G2-857": {
+    "title": "Becchi, denti e proboscidi: come mangiano gli animali",
+    "instruction": "Che cosa mangia? Unisci. Poi rispondi e disegna.",
+    "printTitle": "Becchi, denti e proboscidi: come mangiano gli animali"
+  },
+  "G2-884": {
+    "title": "Proteggo i cinque sensi: che cosa fa bene?",
+    "instruction": "Che cosa protegge ogni parte del corpo? Unisci. Poi disegna.",
+    "printTitle": "Proteggo i cinque sensi: che cosa fa bene?"
+  },
+  "G2-900": {
+    "title": "L’aria che respiro: aria pulita e aria sporca",
+    "instruction": "Dove l’aria è più pulita? Cerchia. Poi disegna.",
+    "printTitle": "L’aria che respiro: aria pulita e aria sporca"
+  },
+  "G2-902": {
+    "title": "Gradi Celsius: leggo le temperature",
+    "instruction": "Fino a quale numero? Colora i termometri. Poi rispondi con una X.",
+    "printTitle": "Gradi Celsius: leggo le temperature"
+  },
+  "G2-903": {
+    "title": "Esperimento con le piante: luce e acqua",
+    "instruction": "Quattro vasi, quattro risultati: guarda, rispondi e disegna.",
+    "printTitle": "Esperimento con le piante: luce e acqua"
   }
 }

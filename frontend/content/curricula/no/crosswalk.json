@@ -14126,6 +14126,10 @@
    ],
    "by": "authored"
   },
+  "1:signals-of-my-body": {
+   "none": "the other 68 types already stand under their points",
+   "by": "authored"
+  },
   "1:taste-tests": {
    "rows": [
     {
@@ -14754,6 +14758,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "1:repair-school-things": {
+   "none": "the other 68 types already stand under their points",
    "by": "authored"
   },
   "1:soil-detectives": {
@@ -18725,6 +18733,10 @@
    "none": "no Norwegian competence goal registered here asks for the order and the simultaneity of two courses of events",
    "by": "authored"
   },
+  "1:cause-and-effect-in-time": {
+   "none": "the other 68 types already stand under their points",
+   "by": "authored"
+  },
   "1:tools-that-measure-time": {
    "rows": [
     {
@@ -18775,6 +18787,10 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in the plan for KRLE, whose rows are in a file of their own (crosswalk-krle-authored.json)"
+  },
+  "1:carnival-masks": {
+   "none": "the other 68 types already stand under their points",
+   "by": "authored"
   },
   "1:sint-maarten-sinterklaas-kerst": {
    "rows": [
@@ -19090,6 +19106,18 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "1:trojan-horse": {
+   "none": "the other 68 types already stand under their points",
+   "by": "authored"
+  },
+  "1:ulysses-and-polyphemus": {
+   "none": "the other 68 types already stand under their points",
+   "by": "authored"
+  },
+  "1:aeneas-leaves-troy": {
+   "none": "the other 68 types already stand under their points",
+   "by": "authored"
   },
   "1:lost-sheep": {
    "rows": [

@@ -11349,6 +11349,10 @@
    ],
    "by": "review"
   },
+  "1:signals-of-my-body": {
+   "none": "the point names no standard of these documents (\"READINESS:signals-of-my-body\")",
+   "by": "code"
+  },
   "1:taste-tests": {
    "rows": [
     {
@@ -11891,6 +11895,10 @@
     }
    ],
    "by": "review"
+  },
+  "1:repair-school-things": {
+   "none": "the point names no standard of these documents (\"READINESS:repair-school-things\")",
+   "by": "code"
   },
   "1:soil-detectives": {
    "none": "NGSS has no K-2 standard on soil; describing materials by observable properties is 2-PS1-1, a grade up.",
@@ -14839,6 +14847,10 @@
    ],
    "by": "review"
   },
+  "1:cause-and-effect-in-time": {
+   "none": "the point names no standard of these documents (\"READINESS:cause-and-effect-in-time\")",
+   "by": "code"
+  },
   "1:tools-that-measure-time": {
    "rows": [
     {
@@ -14875,6 +14887,10 @@
   },
   "1:festivals-of-the-year": {
    "none": "the point names no standard of these documents (\"READINESS:festivals-of-the-year\")",
+   "by": "code"
+  },
+  "1:carnival-masks": {
+   "none": "the point names no standard of these documents (\"READINESS:carnival-masks\")",
    "by": "code"
   },
   "1:sint-maarten-sinterklaas-kerst": {
@@ -15159,6 +15175,18 @@
   "1:noah-story": {
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the story of Noah",
    "by": "review"
+  },
+  "1:trojan-horse": {
+   "none": "the point names no standard of these documents (\"READINESS:trojan-horse\")",
+   "by": "code"
+  },
+  "1:ulysses-and-polyphemus": {
+   "none": "the point names no standard of these documents (\"READINESS:ulysses-and-polyphemus\")",
+   "by": "code"
+  },
+  "1:aeneas-leaves-troy": {
+   "none": "the point names no standard of these documents (\"READINESS:aeneas-leaves-troy\")",
+   "by": "code"
   },
   "1:lost-sheep": {
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the parable of the lost sheep",

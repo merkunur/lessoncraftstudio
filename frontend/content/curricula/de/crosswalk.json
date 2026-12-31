@@ -11681,6 +11681,10 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "1:signals-of-my-body": {
+   "none": "the other 68 types already stand under their points",
+   "by": "authored"
+  },
   "1:taste-tests": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for tasting and naming sweet, salt, sour and bitter",
    "by": "authored"
@@ -11971,6 +11975,10 @@
   },
   "1:sort-by-property": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:repair-school-things": {
+   "none": "the other 68 types already stand under their points",
    "by": "authored"
   },
   "1:soil-detectives": {
@@ -13842,6 +13850,10 @@
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the order and the simultaneity of two courses of events",
    "by": "authored"
   },
+  "1:cause-and-effect-in-time": {
+   "none": "the other 68 types already stand under their points",
+   "by": "authored"
+  },
   "1:tools-that-measure-time": {
    "rows": [
     {
@@ -13877,6 +13889,10 @@
   },
   "1:festivals-of-the-year": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "1:carnival-masks": {
+   "none": "the other 68 types already stand under their points",
    "by": "authored"
   },
   "1:sint-maarten-sinterklaas-kerst": {
@@ -14031,6 +14047,18 @@
   },
   "1:noah-story": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the story of Noah",
+   "by": "authored"
+  },
+  "1:trojan-horse": {
+   "none": "the other 68 types already stand under their points",
+   "by": "authored"
+  },
+  "1:ulysses-and-polyphemus": {
+   "none": "the other 68 types already stand under their points",
+   "by": "authored"
+  },
+  "1:aeneas-leaves-troy": {
+   "none": "the other 68 types already stand under their points",
    "by": "authored"
   },
   "1:lost-sheep": {

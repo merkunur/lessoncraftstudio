@@ -4908,6 +4908,37 @@
     }
    ],
    "why": "Seeing with another's eyes and choosing how to help."
+  },
+  "1:signals-of-my-body": {
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names six signals of the body and chooses what helps; pain that stays is always told to an adult."
+  },
+  "1:repair-school-things": {
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A torn page, a pencil without a point and an exercise book without a cover are mended instead of thrown away."
+  },
+  "1:carnival-masks": {
+   "rows": [
+    {
+     "id": "CIV.7.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Arlecchino, Pulcinella, Balanzone and Gianduja are known by their costume and joined to their towns; told as figures of the theatre."
   }
  }
 }

@@ -19252,6 +19252,89 @@
     }
    ],
    "why": "An easy narrative text about one's own day."
+  },
+  "1:signals-of-my-body": {
+   "rows": [
+    {
+     "id": "SCI25.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names six signals of the body and chooses what helps; pain that stays is always told to an adult."
+  },
+  "1:repair-school-things": {
+   "rows": [
+    {
+     "id": "TEC25.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A torn page, a pencil without a point and an exercise book without a cover are mended instead of thrown away."
+  },
+  "1:cause-and-effect-in-time": {
+   "rows": [
+    {
+     "id": "STO25.S5",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.S6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Short everyday events are joined to their cause and to their effect with perché and perciò."
+  },
+  "1:carnival-masks": {
+   "rows": [
+    {
+     "id": "STO25.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.A1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Arlecchino, Pulcinella, Balanzone and Gianduja are known by their costume and joined to their towns; told as figures of the theatre."
+  },
+  "1:trojan-horse": {
+   "rows": [
+    {
+     "id": "STO25.A3",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.S6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An old story told with «si racconta che»: four steps in order and the reason why the horse was let in."
+  },
+  "1:ulysses-and-polyphemus": {
+   "rows": [
+    {
+     "id": "STO25.A3",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.S5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "An old story in five steps; the name Nobody explains why no one comes to help."
+  },
+  "1:aeneas-leaves-troy": {
+   "rows": [
+    {
+     "id": "STO25.A3",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.A1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A legend followed on a simple map: Troy, Carthage, Sicily, Lazio; father, son and home."
   }
  }
 }

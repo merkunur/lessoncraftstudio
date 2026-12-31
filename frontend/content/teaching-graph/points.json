@@ -26043,9 +26043,11 @@
    "skill": "Tell the things a body needs to live (food, water, air) from the things that are only nice to have",
    "code": "NGSS:K-LS1-1",
    "types": [
-    "K-687"
+    "K-687",
+    "K-809"
    ],
    "families": [
+    "human-body",
     "science-sort"
    ],
    "activities": [],
@@ -32708,11 +32710,15 @@
    "strand": "Social Studies",
    "skill": "Recognise the own country on a map and know that there are many more countries",
    "code": "READINESS:our-country-on-the-map",
-   "types": [],
+   "types": [
+    "K-816"
+   ],
    "sharedTypes": [
     "K-156"
    ],
-   "families": [],
+   "families": [
+    "maps"
+   ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
@@ -33015,10 +33021,12 @@
    "skill": "Match the symbols of festivals families celebrate (Sankt Martin, Christmas, Easter, carnival, Hanukkah, Eid al-Fitr, birthdays, New Year) to their festival and tell about one's own festival",
    "code": "READINESS:festivals-of-the-world",
    "types": [
+    "K-815",
     "K-965"
    ],
    "families": [
-    "science-match"
+    "science-match",
+    "story-sequencing"
    ],
    "activities": [],
    "planned": [],
@@ -33639,6 +33647,7 @@
    "skill": "Play store in the class bakery: take a role (baker, shopper, cashier), choose, pay one play coin for each dot, and tell a need (milk) from a want (a cookie)",
    "code": "P-ATL 13",
    "types": [
+    "K-817",
     "K-888"
    ],
    "families": [

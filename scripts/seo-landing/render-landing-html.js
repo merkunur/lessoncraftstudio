@@ -291,6 +291,8 @@ const LANDING_LEVEL_TO_AXIS = {
 // an activity that would 404; fall back to every mini-tools/*-activities.json if
 // that list can't be parsed. Index by CCSS code + strand. Loaded once.
 const ACT_BY_CODE = {};
+// the page of a Common Core code is for search in English only (frontend/lib/standards.ts isStandardForSearch, the same rule)
+const standardForSearch = (loc, code) => loc === 'en' && !!ACT_BY_CODE[code] && !/^[K\d]\.(RL|RI|RF|W|SL|L)\./.test(code);
 const ACT_BY_STRAND = {};
 (function loadActivityIndex() {
   const dir = path.join(ROOT, 'mini tools');
@@ -1009,6 +1011,7 @@ h1{font-family:'Fraunces',serif;font-weight:700;font-size:1.875rem;line-height:1
 .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
 .chip{display:inline-flex;align-items:center;gap:.375rem;background:var(--teal-soft);color:var(--teal-deep);font-weight:600;font-size:.875rem;border-radius:9999px;padding:.375rem .75rem}
 .chip.std{background:#FBEDE6;color:#9A4521}
+a.chip.std{text-decoration:underline;text-underline-offset:2px}
 .chip.soon{background:transparent;border:1px dashed var(--cream-300);color:var(--ink-500);font-style:italic;font-weight:400}
 .ctas{display:flex;flex-wrap:wrap;gap:.75rem}
 .btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:15px;border-radius:9999px;padding:.75rem 1.5rem;font-family:inherit;cursor:pointer}
@@ -1257,7 +1260,7 @@ function renderLanding(locale, l) {
       ].filter(Boolean).join('\n');
 
   const chipStd = l.standard
-    ? `<span class="chip std">${esc(fw.chip)}</span>`
+    ? (standardForSearch(locale, l.standard) ? `<a class="chip std" href="/${locale}/standards/${esc(l.standard)}">${esc(fw.chip)} ${esc(l.standard)}</a>` : `<span class="chip std">${esc(fw.chip)}</span>`)
     : (ui.comingSoon && !xlang) ? `<span class="chip soon">${esc(ui.comingSoon)}</span>` : '';
 
   const carouselHtml = (l.carousel && l.carousel.length > 0) ? `

@@ -9,6 +9,7 @@
  * PILOT: Math × Kindergarten × EN only (16 coordinates). generateStaticParams emits
  * only the pilot slugs; any other slug/locale → notFound(). Does NOT touch live /topic/.
  */
+import { getCodeMetadata, isStandardForSearch } from '@/lib/standards';
 import { Metadata } from 'next';
 import { INDEXABLE_ROBOTS } from '@/lib/seo/robots';
 import Link from 'next/link';
@@ -445,6 +446,9 @@ export default async function WorksheetLandingPage(
     creator: { '@type': 'Organization', name: 'LessonCraftStudio', url: CANONICAL_HOST },
     audience: { '@type': 'EducationalAudience', educationalRole: 'student' },
   } as Record<string, unknown>;
+  // the page of this standard, where it is for search (English, lib/standards.ts) and exists
+  const standardHref = l.standard && isStandardForSearch(locale, l.standard) && (await getCodeMetadata(l.standard))
+    ? localePath(locale, 'standards', l.standard) : null;
   // Standard-bearing landings carry an explicit CCSS educationalAlignment; strand-only landings (no l.standard)
   // are unchanged (Phase-4 flag-5 deferral). Shape matches the established activity-page pattern
   // (alignmentType 'educationalSubject' + targetName + educationalFramework, NO targetUrl — corestandards.org
@@ -563,7 +567,9 @@ export default async function WorksheetLandingPage(
               <div className="flex flex-wrap gap-2 mb-6">
                 <span className="inline-flex items-center gap-1.5 bg-[#E3EEEB] text-[#0E544A] font-semibold text-sm rounded-full px-3 py-1.5">{lvl.chip}</span>
                 <span className="inline-flex items-center gap-1.5 bg-[#E3EEEB] text-[#0E544A] font-semibold text-sm rounded-full px-3 py-1.5">{l.strand}</span>
-                {l.standard ? (
+                {l.standard && standardHref ? (
+                  <Link href={standardHref} className="inline-flex items-center gap-1.5 bg-[#FBEDE6] text-[#9A4521] font-semibold text-sm rounded-full px-3 py-1.5 underline underline-offset-2 hover:bg-[#F6DCCF] transition-colors">{fw.chip} {l.standard}</Link>
+                ) : l.standard ? (
                   <span className="inline-flex items-center gap-1.5 bg-[#FBEDE6] text-[#9A4521] font-semibold text-sm rounded-full px-3 py-1.5">{fw.chip}</span>
                 ) : (ui.comingSoon && !xlang) ? (
                   <span className="inline-flex items-center gap-1.5 border border-dashed border-cream-300 text-ink-500 italic text-sm rounded-full px-3 py-1.5">{ui.comingSoon}</span>

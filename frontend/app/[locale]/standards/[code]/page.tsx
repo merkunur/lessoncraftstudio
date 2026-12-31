@@ -13,10 +13,11 @@ import {
   StandardMetadata,
   codeUrlSegment,
   getCodeMetadata,
-  hreflangAlternatesForCode,
+  isStandardForSearch,
   listActivitiesByCode,
   listAllCodes,
   relatedCodesInDomain,
+  teachingForStandard,
 } from '@/lib/standards';
 import { ActivityRow } from '@/lib/activities';
 import { getLandingsByStandard } from '@/lib/seo/landing-content';
@@ -43,7 +44,27 @@ import TopicFaq from '@/components/catalog/TopicFaq';
  */
 export const revalidate = 3600;
 
-const BASE_URL = CANONICAL_HOST;
+/**
+ * Only the pages of STANDARDS_SEARCH_LOCALES (English) are offered to Google (31 Dec 2026, lib/standards.ts). They show
+ * what children do for the code, the lessons that teach it and the worksheets of those lessons, all read from the
+ * teaching units and the standards checklist at render time. These words stand on English pages only.
+ */
+const EN_COPY = {
+  doHeading: 'What children do',
+  lessonsHeading: (code: string) => `Lessons that teach ${code}`,
+  unit: (title: string) => `in the unit ${title}`,
+  checklist: 'See this standard in its checklist',
+  note: 'These sentences are our own description of the lessons, not the wording of the standard.',
+};
+/** the description of a page for search says what children do for this code; never cut inside a word */
+function searchDescription(code: string, text: string | undefined, grade: string): string | null {
+  if (!text) return null;
+  const tail = ` Lessons, printable worksheets, and activities for ${grade}.`;
+  const room = 158 - code.length - 2 - tail.length;
+  if (text.length <= room) return `${code}: ${text}${tail}`;
+  const whole = `${code}: ${text}`;
+  return whole.length <= 158 ? whole : `${whole.slice(0, 157).replace(/[\s,;:]+\S*$/, '')}…`;
+}
 
 const GRADE_KEY_MAP: Record<string, string> = {
   K: 'kindergarten',
@@ -106,27 +127,29 @@ export async function generateMetadata({
   const canonical = canonicalUrl(
     localePath(params.locale, 'standards', codeUrlSegment(meta.code)),
   );
+  const forSearch = isStandardForSearch(params.locale, meta.code);
+  const tSeo = await getTranslations({ locale: params.locale, namespace: 'seo' });
+  const gradeKey = GRADE_KEY_MAP[meta.grade];
+  const own = forSearch
+    ? searchDescription(
+        meta.code,
+        (await teachingForStandard(params.locale, meta.code)).texts[0],
+        gradeKey ? tSeo(`educational_level.${gradeKey}`) : `Grade ${meta.grade}`,
+      )
+    : null;
+  const description = own || t('meta.description', {
+    code: meta.code,
+    strand: localizeStrand(meta.strand, params.locale),
+  });
 
   return {
     title: t('meta.title', { code: meta.code }),
-    description: t('meta.description', {
-      code: meta.code,
-      strand: localizeStrand(meta.strand, params.locale),
-    }),
-    alternates: {
-      canonical,
-      languages: hreflangAlternatesForCode(
-        meta.code,
-        TOPIC_ENABLED_LOCALES,
-        BASE_URL,
-      ),
-    },
+    description,
+    /* no hreflang: the other languages' pages are not for search */
+    alternates: { canonical },
     openGraph: {
       title: t('meta.title', { code: meta.code }),
-      description: t('meta.description', {
-        code: meta.code,
-        strand: localizeStrand(meta.strand, params.locale),
-      }),
+      description,
       url: canonical,
       siteName: 'LessonCraftStudio',
       locale: ogLocaleMap[params.locale] || params.locale,
@@ -147,13 +170,10 @@ export async function generateMetadata({
     twitter: {
       card: 'summary_large_image',
       title: t('meta.title', { code: meta.code }),
-      description: t('meta.description', {
-        code: meta.code,
-        strand: localizeStrand(meta.strand, params.locale),
-      }),
+      description,
       images: [{ url: `${CANONICAL_HOST}/og-homepage.png`, alt: 'LessonCraftStudio — K-3 worksheets in 11 languages' }],
     },
-    robots: INDEXABLE_ROBOTS,
+    robots: forSearch ? INDEXABLE_ROBOTS : { index: false, follow: true },
   };
 }
 
@@ -207,6 +227,10 @@ export default async function StandardsPage({
     getTranslations({ locale: params.locale, namespace: 'seo' }),
   ]);
 
+  const teaching = isStandardForSearch(params.locale, meta.code)
+    ? await teachingForStandard(params.locale, meta.code)
+    : null;
+
   const gradeKey = GRADE_KEY_MAP[meta.grade];
   const localizedGrade = gradeKey
     ? tSeo(`educational_level.${gradeKey}`)
@@ -257,6 +281,42 @@ export default async function StandardsPage({
             <span className="font-mono">{meta.code}</span>
           </div>
         </header>
+
+        {teaching && teaching.texts.length > 0 && (
+          <section aria-labelledby="standards-do-heading" className="mb-8 md:mb-10">
+            <h2 id="standards-do-heading" className="font-display font-semibold text-xl md:text-2xl text-teal-800 mb-3">
+              {EN_COPY.doHeading}
+            </h2>
+            {teaching.texts.map((text) => (
+              <p key={text} className="text-base text-stone-800 leading-relaxed mb-2 max-w-3xl">{text}</p>
+            ))}
+            <p className="text-sm text-stone-700 max-w-3xl">
+              {EN_COPY.note}
+              {teaching.checklist && (
+                <>
+                  {' '}
+                  <a href={teaching.checklist.href} className="text-teal-800 underline hover:text-teal-900">{EN_COPY.checklist}</a>
+                </>
+              )}
+            </p>
+          </section>
+        )}
+
+        {teaching && teaching.lessons.length > 0 && (
+          <section aria-labelledby="standards-lessons-heading" className="mb-8 md:mb-10">
+            <h2 id="standards-lessons-heading" className="font-display font-semibold text-xl md:text-2xl text-teal-800 mb-3">
+              {EN_COPY.lessonsHeading(meta.code)}
+            </h2>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2">
+              {teaching.lessons.map((l) => (
+                <li key={l.href} className="text-[15px] leading-snug text-stone-700">
+                  <a href={l.href} className="text-teal-800 hover:text-teal-900 hover:underline font-semibold">{l.title}</a>{' '}
+                  {EN_COPY.unit(l.unitTitle)}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <section aria-labelledby="standards-activities-heading">
           <h2
@@ -317,7 +377,15 @@ export default async function StandardsPage({
             (readiness landings carry no code, unled locales have none → section absent). Capped
             at 12 links; deterministic slug-sorted order (ISR-stable). */}
         {(() => {
-          const wsLandings = getLandingsByStandard(params.locale, meta.code).slice(0, 12);
+          const seen = new Set<string>();
+          /* the worksheets of the lessons first (English), then the worksheet pages that carry this code */
+          const wsLandings = [
+            ...(teaching?.papers ?? []).slice(0, 12),
+            ...getLandingsByStandard(params.locale, meta.code).slice(0, teaching ? 24 : 12).map((w) => ({
+              href: localePath(params.locale, 'worksheets', w.slug),
+              title: w.h1,
+            })),
+          ].filter((w) => !seen.has(w.href) && seen.add(w.href)).slice(0, teaching ? 24 : 12);
           if (wsLandings.length === 0) return null;
           return (
             <section aria-labelledby="standards-worksheets-heading" className="mt-8">
@@ -329,12 +397,12 @@ export default async function StandardsPage({
               </h2>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-1">
                 {wsLandings.map((w) => (
-                  <li key={w.slug}>
+                  <li key={w.href}>
                     <Link
-                      href={localePath(params.locale, 'worksheets', w.slug)}
+                      href={w.href}
                       className="block text-[15px] text-teal-800 hover:text-teal-900 hover:underline leading-snug py-1"
                     >
-                      {w.h1}
+                      {w.title}
                     </Link>
                   </li>
                 ))}

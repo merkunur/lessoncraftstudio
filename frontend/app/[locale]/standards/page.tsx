@@ -5,11 +5,11 @@ import { getTranslations } from 'next-intl/server';
 import { TOPIC_ENABLED_LOCALES } from '@/config/topic-locales';
 import { SUPPORTED_LOCALES } from '@/config/locales';
 import { CANONICAL_HOST, canonicalUrl, localePath } from '@/lib/seo/url';
-import { getHreflangCode, ogLocaleMap } from '@/lib/schema-generator';
+import { ogLocaleMap } from '@/lib/schema-generator';
 import { buildBreadcrumbSchema, BreadcrumbCrumb } from '@/lib/seo/breadcrumb-schema';
 import { strandLabel } from '@/lib/seo/strand-names';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
-import { codeUrlSegment, listAllCodes } from '@/lib/standards';
+import { codeUrlSegment, listAllCodes, STANDARDS_SEARCH_LOCALES } from '@/lib/standards';
 
 /**
  * Curriculum-standards INDEX — `/[locale]/standards/`.
@@ -69,18 +69,13 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'standardsPage' });
   const framework = FRAMEWORK_BY_LOCALE[locale] || FRAMEWORK_BY_LOCALE.en;
 
-  const languages: Record<string, string> = {};
-  for (const l of SUPPORTED_LOCALES) {
-    languages[getHreflangCode(l)] = canonicalUrl(localePath(l, 'standards'));
-  }
-  languages['x-default'] = canonicalUrl(localePath('en', 'standards'));
-
   const url = canonicalUrl(localePath(locale, 'standards'));
   const title = `${t('standardsBreadcrumb')} — ${framework}`;
 
   return {
     title,
-    alternates: { canonical: url, languages },
+    /* no hreflang: only the English list is for search (lib/standards.ts) */
+    alternates: { canonical: url },
     openGraph: {
       title,
       type: 'website',
@@ -91,7 +86,7 @@ export async function generateMetadata({
         (l) => ogLocaleMap[l] || l,
       ),
     },
-    robots: INDEXABLE_ROBOTS,
+    robots: STANDARDS_SEARCH_LOCALES.includes(locale) ? INDEXABLE_ROBOTS : { index: false, follow: true },
   };
 }
 

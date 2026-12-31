@@ -26,6 +26,70 @@
 import { listAllActivities, ActivityRow } from './activities';
 import { buildHreflangAlternates } from './seo/hreflang';
 import { isCcss } from './frameworks';
+import { codeAnchor, getCurriculumPages } from './curriculum-pages';
+import { getUnits, paperHref } from './units';
+
+/**
+ * The languages whose standards pages are offered to Google (scripts/seo/seo-rules-gate.js rule 6).
+ * Common Core codes are looked up by American teachers, in English. From 4 July to 31 December 2026 the 1,430 pages in
+ * the ten other languages brought 26 visitors from a search, the 143 English ones 68. The other languages keep their
+ * pages for visitors (links from activities), noindex; their own country's curriculum stands at /<locale>/curriculum.
+ */
+export const STANDARDS_SEARCH_LOCALES: readonly string[] = ['en'];
+
+/** a code in the order the standards print it: RI.1.5, never 1.RI.5 (two activities carry it the wrong way round) */
+const officialCode = (code: string) => code.replace(/^([K\d])\.(RL|RI|RF|W|SL|L)\./, '$2.$1.');
+export const isStandardForSearch = (locale: string, code: string) =>
+  STANDARDS_SEARCH_LOCALES.includes(locale) && officialCode(code) === code;
+
+export interface StandardTeaching {
+  /** what children do, our own words (curriculum checklist), else the goals of the lessons */
+  texts: string[];
+  lessons: { href: string; title: string; unitTitle: string; grade: string }[];
+  papers: { href: string; title: string }[];
+  /** the line of the checklist that holds this code */
+  checklist: { href: string; title: string } | null;
+}
+
+/** What the teaching units and the standards checklist of a language hold for a code (or for the parts of it: a, b, c). */
+export async function teachingForStandard(locale: string, rawCode: string): Promise<StandardTeaching> {
+  const code = officialCode(rawCode).toLowerCase();
+  const under = (c?: string | null) => { const x = (c || '').toLowerCase(); return x === code || x.startsWith(`${code}.`); };
+  const texts: string[] = [];
+  let checklist: StandardTeaching['checklist'] = null;
+  for (const p of await getCurriculumPages(locale)) {
+    if (p.status !== 'live' || !/^Common Core/.test(p.frameworkShort)) continue;
+    for (const g of p.groups) for (const it of g.items) {
+      if (!under(it.code) || !it.text) continue;
+      if (!texts.includes(it.text)) texts.push(it.text);
+      if (!checklist) checklist = { href: `/${locale}/curriculum/${p.slug}#${codeAnchor(it.code)}`, title: p.title };
+    }
+  }
+  const found: { rel: number; unit: Awaited<ReturnType<typeof getUnits>>[number]; lesson: Awaited<ReturnType<typeof getUnits>>[number]['lessons'][number] }[] = [];
+  for (const unit of await getUnits(locale)) {
+    if (unit.status !== 'live') continue;
+    for (const lesson of unit.lessons) {
+      const s = (lesson.standards || []).filter((x) => /^Common Core/.test(x.framework) && under(x.code));
+      if (s.length) found.push({ rel: s.some((x) => x.rel === 'teaches') ? 0 : 1, unit, lesson });
+    }
+  }
+  /* lessons that teach the standard come first; the ones that lead up to it or practise it again only fill a short list */
+  const own = found.filter((f) => f.rel === 0);
+  const list = (own.length >= 3 ? own : [...own, ...found.filter((f) => f.rel === 1)]).slice(0, 12);
+  if (!texts.length) for (const f of own.slice(0, 2)) if (f.lesson.objective) texts.push(f.lesson.objective);
+  const papers = new Map<string, string>();
+  for (const f of list) for (const p of f.lesson.paper) {
+    const href = paperHref(locale, p.core, p.landing);
+    /* only worksheets with a page of their own: a bare copy is not a page to send a teacher to */
+    if (href.startsWith(`/${locale}/worksheets/`) && !papers.has(href)) papers.set(href, p.title);
+  }
+  return {
+    texts: texts.slice(0, 4),
+    lessons: list.map((f) => ({ href: `/${locale}/units/${f.unit.slug}#lesson-${f.lesson.n}`, title: f.lesson.title, unitTitle: f.unit.title, grade: f.unit.grade })),
+    papers: Array.from(papers, ([href, title]) => ({ href, title })),
+    checklist,
+  };
+}
 
 export interface StandardMetadata {
   /** The full CC code, e.g. "K.CC.B.4" — case-sensitive identifier. */
@@ -157,8 +221,8 @@ export function hreflangAlternatesForCode(
 }
 
 /**
- * Sitemap entries — every (locale × code) pair. Consumed by sitemap.ts
- * shard 3.
+ * Sitemap entries — the codes of the languages whose standards pages are for
+ * search (STANDARDS_SEARCH_LOCALES). Consumed by sitemap.ts shard 3.
  */
 export async function listStandardsSitemapEntries(
   locales: readonly string[],
@@ -166,7 +230,7 @@ export async function listStandardsSitemapEntries(
   const all = await listAllCodes();
   const out: Array<{ locale: string; code: string }> = [];
   for (const m of all) {
-    for (const loc of locales) out.push({ locale: loc, code: m.code });
+    for (const loc of locales) if (isStandardForSearch(loc, m.code)) out.push({ locale: loc, code: m.code });
   }
   return out;
 }

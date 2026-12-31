@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { STANDARDS_SEARCH_LOCALES } from '@/lib/standards';
 import { getHreflangCode } from '@/lib/schema-generator';
 import { SUPPORTED_LOCALES, NSR_PENDING_LOCALES } from '@/config/locales';
 import { Axis, getAxisSlug, listSubjectKeys, getSubjectSlugStrict } from '@/lib/taxonomy';
@@ -340,7 +341,8 @@ export default async function sitemap({ id }: { id: number }): Promise<MetadataR
       // the per-code pages existed and were sitemapped, but there was NO index
       // (/en/standards 404'd) and measured inbound links were ~1 sitewide, so the
       // whole class was discoverable-but-unlinked.
-      { path: '/standards', priority: 0.6, changeFreq: 'weekly' as const },
+      // English only since 2026-12-31 (lib/standards.ts STANDARDS_SEARCH_LOCALES).
+      { path: '/standards', priority: 0.6, changeFreq: 'weekly' as const, only: STANDARDS_SEARCH_LOCALES },
       { path: '/terms', priority: 0.3, changeFreq: 'monthly' as const },
       { path: '/privacy', priority: 0.3, changeFreq: 'monthly' as const },
       { path: '/contact', priority: 0.3, changeFreq: 'monthly' as const },
@@ -356,12 +358,14 @@ export default async function sitemap({ id }: { id: number }): Promise<MetadataR
     const routes: MetadataRoute.Sitemap = [];
     for (const locale of locales) {
       for (const page of staticPages) {
+        const only = 'only' in page ? page.only : null;
+        if (only && !only.includes(locale)) continue;
         routes.push({
           url: `${baseUrl}/${locale}${page.path}`,
           lastModified: STATIC_CONTENT_DATE,
           changeFrequency: page.changeFreq,
           priority: page.priority,
-          alternates: { languages: allLocaleAlternates(page.path) },
+          ...(only ? {} : { alternates: { languages: allLocaleAlternates(page.path) } }),
         });
       }
     }
@@ -645,11 +649,10 @@ export default async function sitemap({ id }: { id: number }): Promise<MetadataR
     // Curriculum-standards landing pages — one URL per (CC code × locale).
     // Per external SEO audit (2026-05-27): teachers search for codes
     // directly. Each code has a dedicated /[locale]/standards/<code>/
-    // page (e.g. /en/standards/K.CC.B.4). Hreflang is symmetric since
-    // codes are universal identifiers (not localized).
+    // page (e.g. /en/standards/K.CC.B.4). English only since 2026-12-31
+    // (lib/standards.ts STANDARDS_SEARCH_LOCALES), so no hreflang.
     try {
-      const { listStandardsSitemapEntries, hreflangAlternatesForCode } =
-        await import('@/lib/standards');
+      const { listStandardsSitemapEntries } = await import('@/lib/standards');
       const standards = await listStandardsSitemapEntries(TOPIC_LOCALES);
       for (const s of standards) {
         routes.push({
@@ -657,13 +660,6 @@ export default async function sitemap({ id }: { id: number }): Promise<MetadataR
           lastModified: STATIC_CONTENT_DATE,
           changeFrequency: 'monthly',
           priority: 0.6,
-          alternates: {
-            languages: hreflangAlternatesForCode(
-              s.code,
-              TOPIC_LOCALES,
-              baseUrl,
-            ),
-          },
         });
       }
     } catch (err) {

@@ -14605,5 +14605,21 @@
   "G3-254": {
     "title": "Written division step by step (Italian layout)",
     "instruction": "Complete the steps of the division."
+  },
+  "K-809": {
+    "title": "I Feel Well or Unwell: I Tell a Grown-Up (Italian)",
+    "instruction": "How does the child feel? Circle the smile or the bandage."
+  },
+  "K-815": {
+    "title": "The Befana: A Story for Epiphany (Italian)",
+    "instruction": "Listen to the story. What is in the story? Circle three pictures."
+  },
+  "K-816": {
+    "title": "Italy Is Shaped Like a Boot (Italian)",
+    "instruction": "Which picture looks like a boot? Circle it. Then color it."
+  },
+  "K-817": {
+    "title": "I Give You, You Give Me: Barter (Italian)",
+    "instruction": "What does each child have after the swap? Draw a line."
   }
 }

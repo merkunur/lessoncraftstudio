@@ -8230,6 +8230,15 @@
     }
    ],
    "why": "Numbers to 300 are read from the three rods of the abacus, drawn on them and written, with the change of ten for one and the zero that keeps the place."
+  },
+  "3:written-division": {
+   "rows": [
+    {
+     "id": "MAT.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The division in colonna is one of the usual written algorithms of the four operations: every step has its own place, the 0 in the quotient is written, and the prova closes the calculation."
   }
  },
  "none": {

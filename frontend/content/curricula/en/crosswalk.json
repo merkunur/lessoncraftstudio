@@ -3331,6 +3331,16 @@
    ],
    "by": "code"
   },
+  "3:written-division": {
+   "rows": [
+    {
+     "id": "4.NBT.B.6",
+     "rel": "teaches",
+     "grade": "4"
+    }
+   ],
+   "by": "code"
+  },
   "3:divisibility-rules": {
    "none": "the point names no standard of these documents (\"DE MA.3.2.7.4\")",
    "by": "code"

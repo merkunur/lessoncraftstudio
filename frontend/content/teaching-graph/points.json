@@ -9973,7 +9973,8 @@
    "skill": "Follow a cumulative tale, join in with its refrain and tell who comes next",
    "code": "READINESS:story-that-repeats",
    "types": [
-    "K-112"
+    "K-112",
+    "K-799"
    ],
    "families": [
     "story-sequencing"
@@ -46534,10 +46535,12 @@
    "skill": "Choose the materials and tools that a picture, a figure or a building needs",
    "code": "READINESS:art-materials-and-tools",
    "types": [
-    "K-082"
+    "K-082",
+    "K-798"
    ],
    "families": [
-    "matching"
+    "matching",
+    "science-match"
    ],
    "activities": [],
    "planned": [],

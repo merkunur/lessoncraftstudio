@@ -25220,10 +25220,12 @@
    "skill": "Follow a food from the animal or plant to the plate and tell where it begins",
    "code": "READINESS:from-the-farm-not-the-factory",
    "types": [
-    "K-094"
+    "K-094",
+    "K-797"
    ],
    "families": [
-    "science-sequence"
+    "science-sequence",
+    "story-sequencing"
    ],
    "activities": [],
    "planned": [],

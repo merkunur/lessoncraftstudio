@@ -1,0 +1,115 @@
+/** unit 10 of it-world-3: bici in regola, segnali, pericoli del traffico, piano di fuga, piccole ferite */
+'use strict';
+module.exports = (K) => {
+  const P = [];
+  P.push({ id: 'G3-731', title: 'La bici in regola: che cosa serve?', but: 'Controllo la bici prima di partire: freni, luci, campanello, catarifrangenti.', breve: 'controllare la bici',
+    ins: ['Unisci ogni parte al suo nome e rispondi.', 'Come controlli la bici? Unisci e completa.', 'Quale bici può uscire di sera? Leggi la tabella e scrivi.'],
+    goal: 'Per legge la bici ha freni che funzionano, campanello, luci e catarifrangenti. Il casco protegge la testa.',
+    how: ['Una bici vera in palestra: si tocca ogni parte e si dice il nome.', 'Il controllo dura un minuto: provo, suono, accendo.', 'Una riga alla volta: basta una cosa che manca e la bici non esce di sera.'],
+    talk: 'Quando è utile il campanello della bici?', know: 'Codice della strada, articolo 68: freni sulle due ruote, campanello, luce bianca o gialla davanti, luce rossa e catarifrangente rosso dietro, catarifrangenti gialli sui pedali e sui lati. A dicembre 2026 il casco non è obbligatorio per la bici normale, ma è molto consigliato.', safe: 'La prova dei freni si fa in un posto senza traffico.',
+    lv: (lv, c) => {
+      if (lv === 1) return [
+        c.relie('Come si chiama? Unisci.', [['!L-f-bel', '', null, 'il campanello'], ['!L-f-rem', '', null, 'la leva del freno'], ['!L-f-voor', '', null, 'la luce davanti'], ['!L-f-achter', '', null, 'la luce dietro'], ['5:casque3', '', null, 'il casco']], 5, { min: 66, max: 80, lw: 150, rw: 230 }),
+        c.q('Rispondi. Segna con una X.', [['Di che colore è la luce dietro?', 'rossa', ['verde', 'blu']], ['Che cosa protegge la testa?', 'il casco', ['il campanello', 'la sella']], ['Con che cosa ti fermi?', 'con i freni', ['con la sella', 'con il campanello']]], 1),
+        c.vf('Vero o falso? Cerchia V o F.', ['Prima di partire si guardano le gomme.', 'La bici ha un freno per ogni ruota.', 'Di sera si accendono le luci.'], ['Il campanello serve per salutare gli amici.', 'Con le luci rotte si può uscire di sera.', 'La luce davanti è rossa.'], 2)];
+      if (lv === 2) return [
+        c.relie('Come la controlli? Unisci.', [['!L-f-rem', 'i freni', null, 'Li stringo: la ruota si ferma?'], ['!L-f-bel', 'il campanello', null, 'Lo suono: si sente bene?'], ['!L-f-voor', 'le luci', null, 'Le accendo: funzionano?'], [null, 'le gomme', null, 'Le schiaccio: sono dure?'], ['5:casque3', 'il casco', null, 'Lo allaccio: sta fermo?']], 5, { min: 54, max: 66, lw: 230, rw: 300 }),
+        c.buchi('Completa con le parole.', c.un([['Davanti c’è una luce {bianca} o gialla. Dietro c’è una luce {rossa}. Sui pedali i {catarifrangenti} brillano quando arriva la luce di un’auto.'], ['I {catarifrangenti} riflettono la luce delle auto. La luce dietro è {rossa}, quella davanti è {bianca} o gialla.']]), { plus: ['blu'] }),
+        c.scrivi([['Perché di sera le luci servono anche se tu vedi bene la strada?', '', 'per esempio: Le luci servono agli altri. Chi guida l’auto vede che ci sono io.'], ['Perché anche chi è bravo in bici mette il casco? Spiega.', '', 'per esempio: Anche chi è bravo può cadere. Il casco protegge la testa.']], 2)];
+      const N = ['Irene', 'Samir', 'Matteo'], T = c.un([[['sì', 'sì', 'no'], ['sì', 'sì', 'sì'], ['no', 'sì', 'sì']], [['sì', 'sì', 'sì'], ['no', 'sì', 'sì'], ['sì', 'no', 'sì']], [['no', 'sì', 'sì'], ['sì', 'no', 'sì'], ['sì', 'sì', 'sì']], [['sì', 'no', 'sì'], ['sì', 'sì', 'sì'], ['sì', 'sì', 'no']], [['sì', 'sì', 'sì'], ['sì', 'sì', 'no'], ['no', 'sì', 'sì']]]), H = ['freni', 'campanello', 'luci'], HA = ['i freni', 'il campanello', 'le luci'], bene = N[T.findIndex((r) => !r.includes('no'))], male = T.map((r, i) => [N[i], r.indexOf('no')]).filter((x) => x[1] >= 0);
+      return [
+        c.tab('Che cosa funziona? Leggi la tabella.', ['la bici di…', ...H], T.map((r, i) => [N[i], ...r]), { min: 42, max: 50, cw: 120 }),
+        c.q('Rispondi. Segna con una X.', [['Quale bici può uscire di sera?', 'quella di ' + bene, N.filter((n) => n !== bene).map((n) => 'quella di ' + n)]], 1, { fisso: N.map((n) => 'quella di ' + n) }),
+        c.ecris('Che cosa bisogna riparare? Scrivi una frase.', 1, '', `per esempio: Bisogna riparare ${HA[male[0][1]]} di ${male[0][0]} e ${HA[male[1][1]]} di ${male[1][0]}.`),
+        c.scrivi([['Un’amica dice: «Vado solo qui vicino, il casco non serve». Rispondi.', '', 'per esempio: Si può cadere anche vicino a casa. Il casco protegge la testa sempre.'], ['Scrivi un consiglio per chi compra il primo casco.', '', 'per esempio: Provalo in negozio: deve stare fermo e coprire la fronte. Poi impara ad allacciarlo.']], 2),
+        c.scrivi([['Quale controllo fai tu? Quale fa un adulto?', '', 'per esempio: Io provo il campanello e le luci. Un adulto controlla i freni e la catena.']], 2)];
+    } });
+  const PI = ['5:spiste', 'la pista ciclabile'], DB = ['!t-divietobici', 'vietato alle biciclette'], ST = ['5:sstop', 'lo stop'], PR = ['5:scedez', 'dare precedenza'], SV = ['5:ssens', 'senso vietato'], TR = ['!t-trenta', 'massimo 30 chilometri all’ora'];
+  P.push({ id: 'G3-214', title: 'I segnali stradali per chi va in bici', but: 'Conosco sei segnali per chi va in bici e so che cosa devo fare.', breve: 'capire i segnali per la bici',
+    ins: ['Che cosa dice il segnale? Unisci e rispondi.', 'Che cosa fai davanti a ogni segnale? Rispondi.', 'Un percorso con quattro segnali: leggi e scrivi.'],
+    goal: 'Il triangolo a punta in giù e lo stop dicono chi passa prima; il cerchio rosso vieta; il cerchio blu obbliga.',
+    how: ['Si guarda prima la forma, poi il colore, infine il disegno.', 'Si recita in cortile: cartello alto, bici immaginaria, azione giusta.', 'Si immagina la strada da casa a scuola e si nominano i segnali veri.'],
+    talk: 'Quali segnali ci sono sulla strada per la scuola?', know: 'Fuori dai centri abitati i ciclisti stanno in fila; di sera serve il giubbotto riflettente (codice della strada, articolo 182).', safe: 'Alla vostra età in strada si va con un adulto.',
+    lv: (lv, c) => {
+      if (lv === 1) return [
+        c.relie('Che cosa dice? Unisci.', [PI, DB, ST, PR, TR].map((x) => [x[0], '', null, x[1]]), 5, { min: 66, max: 80, lw: 150, rw: 300 }),
+        c.q('Rispondi. Segna con una X.', [['Che cosa vuol dire un cerchio con il bordo rosso?', 'un divieto', ['un parcheggio', 'un pericolo']], ['Che forma ha il segnale di stop?', 'ha otto lati', ['è un triangolo', 'è un cerchio']], ['Chi rispetta i segnali?', 'tutti', ['solo le auto', 'solo i camion']]], 1),
+        c.vf('Vero o falso? Cerchia V o F.', ['Allo stop ci si ferma sempre.', 'In bici si guarda sempre la strada.', 'Prima di girare si allunga il braccio.'], ['Allo stop ci si ferma solo se arriva un’auto.', 'Se hai fretta puoi passare con il rosso.', 'In bici si può ascoltare la musica con le cuffie.'], 2)];
+      if (lv === 2) return [
+        c.q('Che cosa fai? Segna con una X.', [[cap(ST[1]), 'mi fermo del tutto', ['rallento e poi passo', 'suono e passo'], ST[0]], [cap(PR[1]), 'lascio passare gli altri', ['passo per primo e saluto', 'torno indietro'], PR[0]], [cap(DB[1]), 'cerco un’altra strada', ['vado avanti più veloce', 'passo sul bordo'], DB[0]], [cap(PI[1]), 'uso quella corsia', ['cammino in mezzo alla strada', 'cambio strada'], PI[0]], [cap(SV[1]), 'non entro da qui', ['entro piano piano', 'entro solo di sera'], SV[0]]], 4, { figMax: 80 }),
+        c.relie('Che cosa mostra con il braccio? Unisci.', [['!S-arm-venstre', '', null, 'giro a sinistra'], ['!S-arm-hoejre', '', null, 'giro a destra'], ['!S-arm-op', '', null, 'mi fermo']], 3, { min: 60, max: 74, lw: 140, rw: 230 }),
+        c.forse(c.scrivi([['Perché allunghi il braccio prima di girare?', '', 'per esempio: Così chi è dietro di me capisce dove vado.'], ['Perché fuori città i ciclisti stanno in fila?', '', 'per esempio: La strada è stretta e le auto vanno veloci.']], 1))];
+      return [
+        { ...c.testo('Leggi il percorso.', ['Kofi va in bici con il papà dalla nonna. Prima segue la pista ciclabile. In fondo c’è uno stop. Poi la strada più corta ha il segnale di senso vietato. Vicino alla scuola un segnale dice 30. La nonna li aspetta dopo le strisce pedonali.'], '5:spiste', { size: 80 }) },
+        c.q('Rispondi. Segna con una X.', [['Che cosa fanno allo stop?', 'si fermano', ['suonano', 'accelerano']], ['Possono prendere la strada più corta?', 'no, da quella parte non si entra', ['sì, ma piano', 'sì, se non c’è nessuno']], ['Che cosa vuol dire il 30?', 'massimo 30 chilometri all’ora', ['mancano 30 metri', 'ci sono 30 case']]], 2),
+        c.scrivi([['Come attraversano le strisce con le bici? Perché?', '', 'per esempio: Scendono e portano la bici a mano. Così sono pedoni e tutti li vedono.'], ['Sulla pista ciclabile c’è un pedone. Che cosa fa Kofi?', '', 'per esempio: Rallenta e suona il campanello. Passa solo quando c’è spazio.']], 2),
+        c.scrivi([['Scrivi due regole per andare in bici in gruppo e il perché.', '', 'per esempio: Stiamo in fila, perché la strada è stretta. Lasciamo spazio, perché chi è davanti può frenare.'], ['Scrivi due regole per i più piccoli e il perché.', '', 'per esempio: Metti il casco, perché protegge la testa. Fermati allo stop, perché può arrivare un’auto.']], 2)];
+    } });
+  P.push({ id: 'G3-732', title: 'Prevedere i pericoli del traffico in bici', but: 'Vedo il pericolo prima che arrivi: portiere, camion, palloni, strada bagnata.', breve: 'prevedere i pericoli in bici',
+    ins: ['Dov’è il pericolo? Rispondi.', 'Che cosa fai? Unisci e guarda il camion dall’alto.', 'Se… allora forse… Scrivi che cosa può succedere.'],
+    goal: 'Chi va in bici guarda lontano e si chiede: che cosa può succedere tra poco?',
+    how: ['Si guarda l’immagine per dieci secondi, poi si copre: che cosa può succedere?', 'In cortile un bambino si siede nel camion disegnato a terra: chi vede?', 'Si allena la frase «Se vedo…, allora forse…».'],
+    talk: 'Quale pericolo hai già visto in strada? Che cosa si poteva fare?', know: 'L’angolo morto è la zona che chi guida non vede dagli specchietti. Nei camion è molto grande, soprattutto a destra.', safe: 'Accanto a un camion fermo non ci si ferma mai: si resta dietro, a distanza.',
+    lv: (lv, c) => {
+      if (lv === 1) return [
+        c.q('Guarda e segna con una X.', [['Che cosa può aprirsi?', 'la portiera dell’auto', ['il cestino', 'la finestra'], '5:portiere'], ['Dove gira il camion?', 'verso la bici', ['lontano dalla bici', 'non gira'], '5:feutourne'], ['Che cosa può fare chi è seduto nell’auto?', 'aprire la portiera', ['spegnere il semaforo', 'fermare la bici'], '5:portiere'], ['Dove si trova la bici?', 'accanto al camion', ['davanti al camion', 'lontano dal camion'], '5:feutourne']], 2, { figMax: 110 }),
+        c.tri('È un pericolo? Cerchia.', ['sì', 'no'], [['Una palla rotola sulla strada.', 'Un’auto esce in retromarcia.', 'Foglie bagnate coprono la strada.', 'Un cane corre senza guinzaglio.'], ['La pista ciclabile è libera.', 'Il semaforo delle bici è verde e la strada è vuota.', 'Il nonno aspetta sulla panchina.']], 4, { min: 48, max: 58 }),
+        c.q('Rispondi. Segna con una X.', [['Rotola una palla. Chi può arrivare?', 'un bambino', ['un treno', 'nessuno']], ['Le foglie bagnate sono', 'scivolose', ['ruvide', 'calde']], ['Quanto spazio lasci dalle auto ferme?', 'circa un metro', ['un dito', 'niente']]], 1),
+        c.vf('Vero o falso? Cerchia V o F.', ['La bici va dove guardi.', 'Chi guida può non vedermi.', 'In bici si tengono due mani sul manubrio.'], ['Chi guida vede sempre i bambini.', 'Con la pioggia freno all’ultimo momento.', 'Di sera una bici senza luci si vede bene.'], 2)];
+      if (lv === 2) { const L = c.un([['A', 'B', 'C', 'D'], ['B', 'D', 'A', 'C'], ['C', 'A', 'D', 'B'], ['D', 'C', 'B', 'A'], ['B', 'A', 'D', 'C']]); return [
+        c.relie('Che cosa fai? Unisci.', [[null, 'Un camion gira a destra.', null, 'Resto dietro, lontano.'], [null, 'Le auto sono ferme in fila.', null, 'Passo a un metro di distanza.'], [null, 'La strada è bagnata.', null, 'Rallento e freno prima.'], [null, 'Un’auto esce da un cancello.', null, 'Mi fermo e guardo chi guida.']], 4, { min: 46, max: 56, lw: 270, rw: 290 }),
+        c.grand('Il camion visto dall’alto: chi guida è nella cabina blu.', 'camion', [440, 200], L, { min: 196, max: 230 }),
+        c.q('Rispondi. Segna con una X.', [['In quale zona ti vede bene chi guida?', L[3], [L[0], L[1]]], ['Il camion gira a destra. Quale zona è la più pericolosa?', L[0], [L[3], L[2]]]], 1),
+        c.scrivi([['Che cos’è l’angolo morto di un camion?', '', 'per esempio: È la zona che chi guida non vede dagli specchietti.'], ['Come sai che chi guida ti ha visto?', '', 'per esempio: Lo guardo negli occhi e aspetto un segno.']], 1)]; }
+      return [
+        c.ecris('Vedo una palla sulla strada. Che cosa può succedere? Continua.', 1, 'Allora forse', 'per esempio: Allora forse un bambino corre a prenderla.'),
+        c.scrivi([['In un’auto ferma c’è una persona. Che cosa può succedere? Continua.', 'Allora forse', 'per esempio: Allora forse apre la portiera senza guardare.'], ['Davanti a me c’è un autobus fermo. Che cosa può succedere? Continua.', 'Allora forse', 'per esempio: Allora forse una persona scende e attraversa davanti all’autobus.']], 1),
+        c.grand('Il camion visto dall’alto: chi guida è nella cabina blu.', 'camion', [440, 200], ['A', 'B', 'C', 'D'], { min: 196, max: 230 }),
+        c.coche('Dove non ti vede chi guida? Fai tre X.', ['zona A', 'zona B', 'zona C'], ['zona D'], 3, 1, { cols: 2, min: 38, max: 44 }),
+        c.scrivi([['Scrivi una regola per i più piccoli sul camion e spiega perché.', '', 'per esempio: Non fermarti accanto al camion, perché chi guida non ti vede.'], ['Vuoi passare davanti a un’auto ferma con il motore acceso. Che cosa fai?', '', 'per esempio: Mi fermo e guardo negli occhi chi guida. Passo solo quando mi ha visto.']], 2)];
+    } });
+  P.push({ id: 'G3-607', title: 'Il piano di fuga in caso di incendio', stampa: ['Il piano di fuga', 'in caso di incendio'], but: 'So come uscire da casa se c’è un incendio e che cosa fare se il fumo chiude la via.', breve: 'preparare un piano di fuga',
+    ins: ['Guarda la pianta della casa, disegna la via e rispondi.', 'C’è fumo sulle scale: metti in ordine e rispondi.', 'Correggi gli errori e disegna un piano di fuga.'],
+    goal: 'Un piano di fuga dice da dove si esce, dove ci si incontra e chi chiama il 112.',
+    how: ['Si parla con calma: ci si prepara per non avere paura.', 'Le azioni si provano per finta, in classe, una dopo l’altra.', 'Il piano di casa si fa con la famiglia; a scuola si raccontano solo le idee.'],
+    talk: 'Dov’è il punto di raccolta della nostra scuola?', know: 'Il fumo è più pericoloso delle fiamme e sale verso l’alto: vicino al pavimento si respira meglio.', safe: 'Chi si ricorda un vero incendio può ascoltare o fare un’altra attività.',
+    lv: (lv, c) => {
+      if (lv === 1) return [
+        { ...c.grand(c.un(['Disegna la via più corta: dalla cameretta fino all’albero.', 'Alla 1ª uscita c’è fumo. Disegna la via dalla cucina all’albero.', 'Disegna la via più corta: dal bagno fino all’albero.', 'Alla 1ª uscita c’è fumo. Disegna la via dalla camera all’albero.', 'Disegna la via più corta: dal soggiorno fino all’albero.']), 'casa', [440, 236], null, { min: 250, max: 300 }), plain: false, key: c.un(['cameretta, corridoio, 1ª uscita, albero', 'cucina, soggiorno, 2ª uscita, albero', 'bagno, corridoio, 1ª uscita, albero', 'camera, corridoio, soggiorno, 2ª uscita, albero', 'soggiorno, corridoio, 1ª uscita, albero']) },
+        c.q('Rispondi. Segna con una X.', [['Quante uscite ha la casa?', '2', ['1', '4']], ['Dove si incontra la famiglia fuori?', 'all’albero', ['in garage', 'sul tetto']], ['Quale numero chiami?', '112', ['12', '212']]], 2),
+        c.vf('Vero o falso? Cerchia V o F.', ['Si esce subito, senza prendere i giochi.', 'Il fumo è pericoloso.', 'Un adulto aiuta i più piccoli.'], ['Ci si nasconde sotto il letto.', 'Si scende con l’ascensore.', 'Si torna dentro a prendere lo zaino.'], 2)];
+      if (lv === 2) return [
+        { ...c.testo('Leggi.', ['La famiglia di Lin abita al terzo piano. Lin e la mamma aprono la porta: sulle scale c’è molto fumo. Non possono uscire.'], '5:escalierfumee', { size: 110 }) },
+        c.etapes('Che cosa fanno? Scrivi i numeri da 1 a 4.', [[null, 'Chiudono la porta di casa.', 'chiudono la porta'], [null, 'Mettono un panno bagnato sotto la porta chiusa.', 'panno bagnato'], [null, 'Dopo il panno vanno alla finestra e chiamano il 112.', 'finestra e 112'], [null, 'Alla finestra aspettano i vigili del fuoco.', 'aspettano']], { min: 44, max: 54 }),
+        c.q('Rispondi. Segna con una X.', [['A che cosa serve il panno bagnato?', 'a fermare il fumo', ['a pulire la porta', 'a spegnere le scale']], ['Perché non usano l’ascensore?', 'può bloccarsi', ['è troppo lento', 'è troppo piccolo']], ['Le scale sono libere. Che cosa fai?', 'scendo a piedi', ['prendo l’ascensore', 'torno a letto']]], 2),
+        c.scrivi([['Che cosa dice la mamma al 112? Scrivi due frasi.', '', 'per esempio: Siamo in via Garibaldi 12 a Parma, al terzo piano, alla finestra. C’è fumo sulle scale.'], ['Perché stanno alla finestra?', '', 'per esempio: Alla finestra respirano aria pulita. I vigili del fuoco li vedono subito.']], 2)];
+      return [
+        c.scrivi([['«Prendo l’ascensore, faccio prima.» Correggi la frase.', '', 'per esempio: Scendo a piedi, perché l’ascensore può bloccarsi.'], ['«Mi nascondo nell’armadio.» Correggi la frase.', '', 'per esempio: Esco o vado alla finestra, così mi trovano.']], 1),
+        c.scrivi([['«Torno dentro a prendere il gatto.» Correggi la frase.', '', 'per esempio: Resto fuori e lo dico ai vigili del fuoco.'], ['«Chiamo il 112 da dentro, poi esco.» Correggi la frase.', '', 'per esempio: Prima esco, poi chiamo il 112 da fuori.']], 1),
+        { ...c.dessine('Disegna la pianta di una casa: due vie di uscita e il punto di incontro.'), key: 'due vie diverse segnate con le frecce e un punto di incontro fuori' },
+        c.scrivi([['Chi aiuta una sorellina di due anni? Scrivi la regola.', '', 'per esempio: Un adulto prende in braccio la sorellina. Se l’adulto non c’è, la tengo per mano ed esco con lei.'], ['Perché serve un punto di incontro?', '', 'per esempio: Lì ci contiamo e vediamo se siamo tutti fuori.']], 2)];
+    } });
+  P.push({ id: 'G3-887', title: 'Piccole ferite: il primo soccorso', but: 'So che cosa fare per un graffio, il sangue dal naso, una botta o una scottatura.', breve: 'aiutare chi si fa male',
+    ins: ['Che cosa è successo? Che cosa serve? Unisci e rispondi.', 'Esce sangue dal naso: ordina le azioni e rispondi.', 'È grave o no? Decidi, telefona e scrivi.'],
+    goal: 'Per le piccole ferite bastano calma, acqua e un adulto. Se è grave si chiama il 112.',
+    how: ['Si prepara una cassetta con acqua, sapone, garza e cerotti.', 'Si recita con un compagno: seduto, testa un po’ in avanti, dita sulla parte morbida del naso.', 'Le telefonate si provano senza telefono.'],
+    talk: 'Che cosa fai se un compagno si fa male?', know: 'Naso: si stringe la parte morbida per dieci minuti, con la testa un po’ in avanti (Ospedale Bambino Gesù). Scottatura: acqua corrente fresca per diversi minuti (Manuale MSD).', safe: 'Il sangue di un altro non si tocca senza guanti: si chiama un adulto.',
+    lv: (lv, c) => {
+      if (lv === 1) return [
+        c.relie('Che cosa serve? Unisci.', [['5:plaiedoigt', 'un taglietto sul dito', null, 'lavare e mettere un cerotto'], ['5:plaiemain', 'una scottatura', null, 'acqua corrente fresca'], ['5:plaiebosse', 'una botta in testa', null, 'un impacco freddo'], ['5:plaienez', 'sangue dal naso', null, 'stringere per dieci minuti, seduti']], 4, { min: 74, max: 92, lw: 270, rw: 280 }),
+        c.q('Rispondi. Segna con una X.', [['Chi chiami prima di tutto?', 'un adulto', ['un fotografo', 'nessuno']], ['Perché lavi un graffio?', 'per togliere lo sporco', ['per colorarlo', 'per scaldarlo']], ['Una vespa ti ha punto. Che cosa metti?', 'qualcosa di fresco', ['la sabbia', 'la colla']]], 2),
+        c.vf('Vero o falso? Cerchia V o F.', ['Una botta in testa può essere seria.', 'Un graffio si lava con acqua e sapone.', 'Chi si è fatto male ha bisogno di calma.'], ['Una ferita si può pulire con la terra.', 'Su una scottatura si può mettere il burro.'], 2)];
+      if (lv === 2) return [
+        c.etapes('A Sofia esce sangue dal naso. Scrivi i numeri da 1 a 4.', [[null, 'Sofia si siede.', 'si siede'], [null, 'Seduta, piega un po’ la testa in avanti.', 'testa in avanti'], [null, 'Con la testa così, stringe il naso per dieci minuti.', 'stringe il naso'], [null, 'Dopo dieci minuti controlla se il sangue si è fermato.', 'controlla']], { min: 46, max: 56 }),
+        c.vf('Vero o falso? Cerchia V o F.', ['Il naso si stringe nella parte morbida.', 'Il ghiaccio si mette in un panno, non sulla pelle nuda.', 'L’acqua fresca aiuta una scottatura.'], ['Con il sangue dal naso si gioca a palla.', 'Per il sangue dal naso serve il sapone.', 'Il sangue dal naso esce solo ai bambini.'], 3),
+        c.q('Rispondi. Segna con una X.', [['Perché la testa va in avanti?', 'così il sangue non va in gola', ['così si dorme meglio', 'così si vede il cielo']], ['Il sangue non si ferma. Chi decide che cosa fare?', 'un adulto', ['un compagno', 'il più veloce']]], 1),
+        c.scrivi([['Come aiuti Sofia mentre aspettate? Scrivi due cose.', '', 'per esempio: Le parlo con calma. Le porto dei fazzoletti e chiamo l’insegnante.'], ['Sofia ha paura del sangue. Che cosa le dici?', '', 'per esempio: Non ti preoccupare, tra poco si ferma. L’insegnante è qui con noi.']], 2)];
+      return [
+        c.tri('Basta un adulto o si chiama il 112? Cerchia.', ['un adulto', 'il 112'], [['Ho un graffio sul ginocchio.', 'Una zanzara mi ha punto.', 'Mi esce un po’ di sangue dal naso.', 'Ho una vescica sul piede.'], ['Una persona è a terra e non risponde.', 'Un signore respira molto male.', 'La ferita perde moltissimo sangue.']], 4, { min: 48, max: 58, colW: 110 }),
+        c.scrivi([['Chiami il 112 dal parco. Quali tre cose dici?', '', 'per esempio: Siamo al parco di via Verdi a Bari. Un signore è a terra e non risponde. Mi chiamo Noemi.'], ['Chiami il 112 dalla piscina. Quali tre cose dici?', '', 'per esempio: Siamo alla piscina di via Mazzini ad Ancona. Una persona respira molto male. Mi chiamo Ivan.']], 3),
+        c.scrivi([['Un compagno è caduto e piange. Come lo consoli?', '', 'per esempio: Mi siedo vicino a lui e gli parlo piano. Chiamo l’insegnante e resto con lui.'], ['Che cosa metti nella cassetta del pronto soccorso? Perché?', '', 'per esempio: Metto garze e cerotti per coprire le ferite. Metto anche il sapone per lavarle.']], 2),
+        c.scrivi([['Perché è l’operatore del 112 a chiudere la telefonata?', '', 'per esempio: Perché l’operatore può farmi altre domande o darmi un consiglio.']], 1)];
+    } });
+  return P;
+};
+function cap(s) { return s[0].toUpperCase() + s.slice(1); }

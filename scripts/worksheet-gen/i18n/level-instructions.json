@@ -10227,13 +10227,15 @@
       "sv": "Gissa och mät hur långt klossen glider på fyra underlag. Kryssa var du behöver mycket friktion.",
       "nl": "Is hier veel of weinig wrijving? Kruis aan. Is het waar?",
       "no": "Er friksjonen stor eller liten? Kryss av.",
-      "fi": "Onko kitka suuri vai pieni? Rastita."
+      "fi": "Onko kitka suuri vai pieni? Rastita.",
+      "it": "Leggi la tabella della prova e rispondi."
     },
     "2": {
       "sv": "Gissa och mät hur långt klossen glider. Skriv var den gled kortast och kryssa om friktionen.",
       "nl": "Maak je de wrijving groter of kleiner? Kruis aan en denk na.",
       "no": "Gjør dette friksjonen større eller mindre? Kryss av, og svar.",
-      "fi": "Kasvaako vai pieneneekö kitka? Rastita ja päättele."
+      "fi": "Kasvaako vai pieneneekö kitka? Rastita ja päättele.",
+      "it": "Disegna il grafico della prova. Poi calcola."
     },
     "3": {
       "en": "Test three surfaces, find the middle distances and color the bar graph. Explain your results with the word friction.",
@@ -10241,7 +10243,8 @@
       "sv": "Läs tabellen, gör testet själv och skriv varför man sandar när det är halt.",
       "nl": "Lees de proef met de schoenen. Reken en leg uit.",
       "no": "Les målingene. Hvor er friksjonen størst? Forklar. Skriv, og kryss av.",
-      "fi": "Lue kokeen tulokset. Laske, selitä ja rastita."
+      "fi": "Lue kokeen tulokset. Laske, selitä ja rastita.",
+      "it": "L’attrito aiuta o disturba? Cerchia e prepara una prova."
     }
   },
   "G3-584": {
@@ -10269,12 +10272,14 @@
       "sv": "Testa och kryssa om saken dras till magneten. Rita något som magneten drar till sig.",
       "nl": "Trekt een magneet dit aan? Kruis aan.",
       "no": "Trekker magneten til seg tingen? Kryss av.",
-      "fi": "Tarttuuko esine magneettiin? Ennusta, kokeile ja rastita."
+      "fi": "Tarttuuko esine magneettiin? Ennusta, kokeile ja rastita.",
+      "it": "La calamita lo attira? Segna con una X e rispondi."
     },
     "2": {
       "nl": "Voorspel eerst en test daarna. Kruis aan en maak de regel af.",
       "no": "Gjett først, og prøv etterpå. Hvilke metaller fester seg? Kryss av.",
-      "fi": "Lue kokeen tulos. Vastaa, rastita ja korjaa."
+      "fi": "Lue kokeen tulos. Vastaa, rastita ja korjaa.",
+      "it": "Prova tanti materiali: segna che cosa attira la calamita e completa."
     },
     "3": {
       "en": "Predict and test each object. Then answer the question with evidence.",
@@ -10282,7 +10287,8 @@
       "sv": "Testa och kryssa, kryssa om meningarna stämmer och skriv om magneten drar till sig alla metaller.",
       "nl": "Test vier dingen uit de klas. Schrijf op wat je ziet en maak een regel.",
       "no": "Les om sorteringen. Forklar hvordan magneten hjelper. Skriv, og kryss av.",
-      "fi": "Suunnittele koe. Selitä yllättävä tulos. Rastita."
+      "fi": "Suunnittele koe. Selitä yllättävä tulos. Rastita.",
+      "it": "Leggi come si separano le lattine, rispondi e scrivi la regola."
     }
   },
   "G3-586": {
@@ -10414,7 +10420,8 @@
       "nl": "Zoek de dieren. Op welke plek vallen ze niet op? Trek een lijn.",
       "no": "Finn dyra. Hvilket dyr gjemmer seg her? Trekk en strek, og kryss av.",
       "fi": "Missä eläin on parhaiten piilossa? Yhdistä ja rastita.",
-      "da": "Find dyrene. Hvilket dyr gemmer sig her? Træk en streg, og sæt ring om svaret."
+      "da": "Find dyrene. Hvilket dyr gemmer sig her? Træk en streg, og sæt ring om svaret.",
+      "it": "Trova gli animali nascosti e unisci."
     },
     "2": {
       "sv": "Kryssa. Gör försöket med röda och gröna fjärilar och skriv.",
@@ -10422,7 +10429,8 @@
       "nl": "Schutkleur of juist opvallen? Kruis aan. Is het waar?",
       "no": "Synes dyret godt, eller blir det borte? Kryss av.",
       "fi": "Lue luokan koe. Vastaa kaavion avulla ja rastita.",
-      "da": "Er dyret skjult? Sæt kryds. Sæt ring om svaret, og ret en forkert sætning."
+      "da": "Er dyret skjult? Sæt kryds. Sæt ring om svaret, og ret en forkert sætning.",
+      "it": "Dove si nasconde bene ogni animale? Unisci e rispondi."
     },
     "3": {
       "en": "Tally the moths, color the bar graph and explain why the colors matter.",
@@ -10432,7 +10440,8 @@
       "nl": "Lees de grafiek van een proef met snippers. Leg de uitkomst uit.",
       "no": "Les diagrammet fra et forsøk med papirbiter. Skriv og forklar resultatet.",
       "fi": "Miten väri auttaa eläintä? Rastita, kirjoita ja piirrä.",
-      "da": "Læs diagrammet fra forsøget med garn. Skriv svarene, og forklar."
+      "da": "Læs diagrammet fra forsøget med garn. Skriv svarene, og forklar.",
+      "it": "Leggi il gioco degli stecchini e spiega."
     }
   },
   "G3-599": {
@@ -10448,18 +10457,21 @@
       "en": "Look at each fossil. Circle what lived there and what the place was like long ago.",
       "fr": "Relie chaque fossile à ce qu’il était. Que raconte-t-il ?",
       "nl": "Welk fossiel is het? Trek een lijn. Zet de stappen op volgorde.",
-      "da": "Hvilken forstening er det? Træk en streg. Skriv tal. Sæt ring om svaret."
+      "da": "Hvilken forstening er det? Træk en streg. Skriv tal. Sæt ring om svaret.",
+      "it": "È un fossile? Segna con una X e rispondi."
     },
     "2": {
       "fr": "Range les étapes : comment devient-on un fossile ?",
       "nl": "Lees over de mosasaurus. Wat vertelt een fossiel? Kruis aan.",
-      "da": "Læs om fundet. Sæt kryds. Sæt ring om svaret, og ret en forkert sætning."
+      "da": "Læs om fundet. Sæt kryds. Sæt ring om svaret, og ret en forkert sætning.",
+      "it": "Come si forma un fossile? Metti in ordine e rispondi."
     },
     "3": {
       "en": "Fill in the fossil chart. Then tell how one place changed.",
       "fr": "Lis comme un paléontologue et explique.",
       "nl": "Lees de vondsten. Trek een conclusie over het landschap.",
-      "da": "Læs om fundene. Hvordan så der ud engang? Forklar, og sæt ring om svaret."
+      "da": "Læs om fundene. Hvordan så der ud engang? Forklar, og sæt ring om svaret.",
+      "it": "Leggi la storia di Ciro e scrivi che cosa raccontano i fossili."
     }
   },
   "G3-601": {
@@ -10497,7 +10509,8 @@
       "nl": "Lees de dag van een kind. Hoeveel uur is het? Vul in.",
       "no": "Les dagen til barnet. Skriv hvor mange timer det er, og kryss av.",
       "fi": "Laske vuorokauden tunnit. Väritä oma päiväsi. Ympyröi.",
-      "da": "Læs barnets dag, og skriv timerne. Farv din egen dag. Sæt ring om svaret."
+      "da": "Læs barnets dag, og skriv timerne. Farv din egen dag. Sæt ring om svaret.",
+      "it": "Leggi le due serate, calcola le ore di sonno e rispondi."
     },
     "2": {
       "sv": "Läs om dygnet och färglägg rutorna. Räkna timmarna.",
@@ -10505,7 +10518,8 @@
       "nl": "Lees de dagstrook en reken. Wat past bij goed slapen?",
       "no": "Les dagstripa, og regn. Hva gjør det lettere å sovne? Kryss av.",
       "fi": "Lue vuorokausi ja laske. Mikä auttaa nukahtamaan? Ympyröi.",
-      "da": "Læs striben, og regn. Bliver det lettere at falde i søvn? Sæt ring om svaret."
+      "da": "Læs striben, og regn. Bliver det lettere at falde i søvn? Sæt ring om svaret.",
+      "it": "Colora le ore di schermo e di sonno. Poi confronta."
     },
     "3": {
       "en": "Color your day and count your sleep and play. Then write one change you will try.",
@@ -10515,7 +10529,8 @@
       "nl": "Vergelijk twee dagen. Maak een plan voor een betere avond.",
       "no": "Sammenlign to dager. Lag en plan for en bedre kveld.",
       "fi": "Vertaa kahta päivää. Kirjoita neuvoja parempaan iltaan. Rastita.",
-      "da": "Sammenlign to dage, og regn. Skriv en plan for din egen eftermiddag."
+      "da": "Sammenlign to dage, og regn. Skriv en plan for din egen eftermiddag.",
+      "it": "Cambia la serata di Mattia e spiega perché."
     }
   },
   "G3-605": {
@@ -10539,13 +10554,15 @@
       "sv": "Räkna vägarna ut och rita en väg ut hemma.",
       "fr": "Bon réflexe ou danger ? Coche.",
       "fi": "Mitä tulipalossa tehdään? Ympyröi. Rastita tarkistuslista.",
-      "da": "Hvad gør man? Træk streger. Er det rigtigt? Sæt ring om."
+      "da": "Hvad gør man? Træk streger. Er det rigtigt? Sæt ring om.",
+      "it": "Guarda la pianta della casa, disegna la via e rispondi."
     },
     "2": {
       "sv": "Skriv rätt ordning och rita två vägar ut och brandvarnaren.",
       "fr": "Feu dans le logement ou fumée dans l’escalier ?",
       "fi": "Lue, missä palaa. Jäätkö sisälle vai menetkö ulos? Rastita ja korjaa.",
-      "da": "Se på planen. Hvor er det? Skriv bogstavet, og sæt kryds."
+      "da": "Se på planen. Hvor er det? Skriv bogstavet, og sæt kryds.",
+      "it": "C’è fumo sulle scale: metti in ordine e rispondi."
     },
     "3": {
       "en": "Draw your home escape plan. On the checklist, write your practice day and who tests the smoke alarms.",
@@ -10553,7 +10570,8 @@
       "sv": "Kryssa och skriv vad du gör om det är rök i trappan.",
       "fr": "Prépare un plan pour ce logement inventé.",
       "fi": "Piirrä koti ja kaksi reittiä ulos. Perustele. Rastita.",
-      "da": "Tegn en flugtplan, og skriv, hvad du siger til 1-1-2."
+      "da": "Tegn en flugtplan, og skriv, hvad du siger til 1-1-2.",
+      "it": "Correggi gli errori e disegna un piano di fuga."
     }
   },
   "G3-608": {
@@ -18066,7 +18084,8 @@
       "nl": "Wie eet wat? Maak de voedselketen af en kruis aan.",
       "no": "Skriv ordet som mangler i næringskjeden. Trekk en strek, og kryss av.",
       "fi": "Kirjoita ketjun puuttuva nimi. Yhdistä syöjä ja ruoka. Rastita.",
-      "da": "Skriv ordet, der mangler i fødekæden. Træk en streg, og sæt ring om svaret."
+      "da": "Skriv ordet, der mangler i fødekæden. Træk en streg, og sæt ring om svaret.",
+      "it": "Chi mangia chi? Forma la catena e rispondi."
     },
     "2": {
       "en": "Put the food chain in order. Check what happens. Then check whether each thing protects or harms the forest.",
@@ -18076,7 +18095,8 @@
       "nl": "Lees het voedselweb. Volg de pijlen en kruis aan.",
       "no": "Les næringsnettet. Følg pilene, og kryss av.",
       "fi": "Lue, kuka syö mitä. Täydennä ravintoketjut ja vastaa.",
-      "da": "Følg pilene i fødenettet. Sæt kryds, og skriv en fødekæde."
+      "da": "Følg pilene i fødenettet. Sæt kryds, og skriv en fødekæde.",
+      "it": "Mancano tre frecce: disegnale e rispondi."
     },
     "3": {
       "en": "Is each sentence true? Check. Then check the right answer and draw a food web with arrows.",
@@ -18086,7 +18106,8 @@
       "nl": "Lees het voedselweb. Een soort verdwijnt: wat verandert er?",
       "no": "Les næringsnettet. Hva endrer seg når en art blir borte? Skriv, og kryss av.",
       "fi": "Mitä tapahtuu, kun jokin laji vähenee? Rastita, kirjoita ja perustele.",
-      "da": "Følg pilene. Hvad ændrer sig, når noget bliver væk? Sæt kryds, og forklar."
+      "da": "Følg pilene. Hvad ændrer sig, når noget bliver væk? Sæt kryds, og forklar.",
+      "it": "Quest’anno ci sono pochi topi: che cosa succede? Scrivi."
     }
   },
   "G3-714": {
@@ -18198,7 +18219,8 @@
       "no": "Er det is eller flytende vann? Kryss av. Sant eller usant? Kryss av.",
       "nl": "Welk woord past bij het plaatje? Trek een lijn.",
       "fi": "Mitä vedelle tapahtuu? Yhdistä ja rastita.",
-      "da": "Hvad sker der med vandet? Træk en streg, og sæt ring om rigtigt eller forkert."
+      "da": "Hvad sker der med vandet? Træk en streg, og sæt ring om rigtigt eller forkert.",
+      "it": "Unisci ogni fatto al nome del passaggio di stato. Poi rispondi."
     },
     "2": {
       "en": "Which science word fits what happens? Check. Then check whether each sentence is true.",
@@ -18208,7 +18230,8 @@
       "no": "Is, vann eller vanndamp? Kryss av. Hva skjer? Trekk strek.",
       "nl": "Smelten, stollen, verdampen of condenseren? Vul in.",
       "fi": "Kirjoita oikea sana: sulaa, jäätyy, haihtuu, tiivistyy. Rastita ja korjaa.",
-      "da": "Skriv det rigtige ord. Sæt ring om svaret. Ret en forkert sætning."
+      "da": "Skriv det rigtige ord. Sæt ring om svaret. Ret en forkert sætning.",
+      "it": "Prende o perde calore? Segna, completa e rispondi."
     },
     "3": {
       "en": "Fill in the experiment record: write your guess, and check the observation and the science word. Then check whether each sentence is true.",
@@ -18218,7 +18241,8 @@
       "no": "Les om vannet. Skriv ordene. Kryss av og forklar.",
       "nl": "Lees wat er gebeurt. Leg uit met de goede woorden.",
       "fi": "Lue koe. Ennusta, mitä tapahtuu, ja selitä. Rastita.",
-      "da": "Læs om forsøget. Skriv, hvad du forventer. Sæt kryds, og sæt ring om svaret."
+      "da": "Læs om forsøget. Skriv, hvad du forventer. Sæt kryds, og sæt ring om svaret.",
+      "it": "Leggi la prova, rispondi e spiega con le tue parole."
     }
   },
   "G3-720": {
@@ -18244,21 +18268,24 @@
       "de": "Kreuze an: Wird hier Wasser gespart oder verschwendet? Rechne dann und male, wie du Wasser sparst.",
       "fr": "Quel geste économise l’eau ? Coche.",
       "nl": "Lees de grafiek. Is dit zuinig of niet? Kruis aan.",
-      "no": "Les diagrammet. Sparer det vann? Kryss av, og skriv."
+      "no": "Les diagrammet. Sparer det vann? Kryss av, og skriv.",
+      "it": "Leggi la tabella dei litri, metti in ordine e rispondi."
     },
     "2": {
       "en": "Check: does it save water, or waste water? Then work it out in liters.",
       "de": "Kreuze an: Wird hier Wasser gespart oder verschwendet? Rechne dann mit Litern.",
       "fr": "Lis le tableau et calcule en litres.",
       "nl": "Lees de tabel en reken. Wat bespaart het meeste water?",
-      "no": "Les tabellen, og regn. Hva sparer vann? Kryss av."
+      "no": "Les tabellen, og regn. Hva sparer vann? Kryss av.",
+      "it": "Calcola quanti litri si risparmiano. Poi risolvi i problemi."
     },
     "3": {
       "en": "Check: does it pollute the water, or protect it? Check whether each sentence is true, and write three ways to save water.",
       "de": "Kreuze an, ob das Wasser verschmutzt oder geschützt wird und ob der Satz stimmt. Schreibe dann zwei Sparideen auf.",
       "fr": "Prépare un plan pour économiser l’eau de l’école.",
       "nl": "Reken met liters. Schrijf een plan om water te besparen.",
-      "no": "Regn med liter. Skriv en plan for å spare vann. Kryss av."
+      "no": "Regn med liter. Skriv en plan for å spare vann. Kryss av.",
+      "it": "Scegli tre cambiamenti, somma i litri e scrivi la tua promessa."
     }
   },
   "G3-722": {
@@ -18269,7 +18296,8 @@
       "nl": "Wat doen de magneten? Kijk naar de polen en kruis aan.",
       "no": "Trekker magnetene mot hverandre, eller dytter de? Kryss av.",
       "fi": "Vetävätkö magneetit vai hylkivätkö ne? Rastita.",
-      "da": "Trækker magneterne, eller skubber de? Skriv ordet. Sæt ring om svaret."
+      "da": "Trækker magneterne, eller skubber de? Skriv ordet. Sæt ring om svaret.",
+      "it": "Si attirano o si respingono? Segna con una X e rispondi."
     },
     "2": {
       "en": "Check: do the magnets attract or repel? Then read the measurements and check the strongest magnet.",
@@ -18278,7 +18306,8 @@
       "nl": "Voorspel wat de magneten doen. Is het waar? Kruis aan.",
       "no": "Tenk på polene. Hva skjer? Kryss av.",
       "fi": "Täydennä teksti. Kirjoita puuttuvat kohtiot. Rastita ja korjaa.",
-      "da": "Magneterne hænger sammen. Skriv N eller S. Sæt kryds, og sæt ring om svaret."
+      "da": "Magneterne hænger sammen. Skriv N eller S. Sæt kryds, og sæt ring om svaret.",
+      "it": "Leggi quali poli sono vicini, completa e rispondi."
     },
     "3": {
       "en": "Check: do the magnets attract or repel? Check whether each sentence is true, and read the measurements.",
@@ -18287,7 +18316,8 @@
       "nl": "Onderzoek een magneet zonder kleuren. Welke pool is welke?",
       "no": "Les om den ukjente magneten. Finn polene, tegn, og skriv en forklaring.",
       "fi": "Lue koe. Mitkä kohtiot ovat vastakkain? Rastita, selitä ja piirrä.",
-      "da": "Læs om den ukendte magnet. Find polerne, tegn, og forklar."
+      "da": "Læs om den ukendte magnet. Find polerne, tegn, og forklar.",
+      "it": "Costruisci la bussola: ordina i passi, rispondi e scrivi."
     }
   },
   "G3-723": {
@@ -18299,7 +18329,8 @@
       "nl": "Brandt het lampje? Volg de draad en kruis aan.",
       "no": "Er kretsen hel? Lyser pæra? Kryss av.",
       "fi": "Syttyykö lamppu? Tutki kuvaa ja ympyröi.",
-      "da": "Er kredsløbet lukket? Lyser pæren? Sæt ring om svaret."
+      "da": "Er kredsløbet lukket? Lyser pæren? Sæt ring om svaret.",
+      "it": "Segui i fili: la lampadina si accende? Rispondi."
     },
     "2": {
       "en": "Check whether the bulb lights up. Then match each circuit symbol to its name.",
@@ -18309,7 +18340,8 @@
       "nl": "Geleider of isolator? Kruis aan en zoek de fout in de kring.",
       "no": "Hva leder strøm? Hva gjør delene i kretsen? Kryss av.",
       "fi": "Johtaako aine sähköä? Ennusta ja ympyröi. Rastita.",
-      "da": "Hvad leder strøm? Sæt ring om svaret. Hvordan virker kredsløbet? Sæt kryds."
+      "da": "Hvad leder strøm? Sæt ring om svaret. Hvordan virker kredsløbet? Sæt kryds.",
+      "it": "Trova il guasto in ogni circuito e completa."
     },
     "3": {
       "en": "Check: does it conduct electricity? Then check whether each sentence is true.",
@@ -18319,7 +18351,8 @@
       "nl": "Lees de proef. Welk voorwerp past in de opening? Leg uit.",
       "no": "Les om forsøket. Skriv en konklusjon, og tegn en krets.",
       "fi": "Lue koe. Täydennä päätelmä. Piirrä oma virtapiiri ja vastaa.",
-      "da": "Læs om forsøget. Skriv en konklusion, og tegn et kredsløb."
+      "da": "Læs om forsøget. Skriv en konklusion, og tegn et kredsløb.",
+      "it": "Quale materiale fa passare la corrente? Rispondi, spiega e disegna."
     }
   },
   "G3-724": {
@@ -18331,7 +18364,8 @@
       "nl": "Veilig of gevaarlijk? Kruis aan. Wat hoort bij elkaar?",
       "no": "Trygt eller farlig? Kryss av. Hva hører sammen? Trekk en strek.",
       "fi": "Onko se turvallista vai vaarallista? Rastita.",
-      "da": "Er det sikkert eller farligt? Sæt kryds. Hvad hører sammen? Træk en streg."
+      "da": "Er det sikkert eller farligt? Sæt kryds. Hvad hører sammen? Træk en streg.",
+      "it": "È sicuro o pericoloso? Cerchia e rispondi."
     },
     "2": {
       "en": "Find the four dangers in the picture and circle them. Match each danger to its rule, and check whether the sentence is true.",
@@ -18341,7 +18375,8 @@
       "nl": "Wat doe je? Lees elke situatie en kruis de beste keuze aan.",
       "no": "Hva gjør du? Kryss av for det tryggeste.",
       "fi": "Mikä on turvallinen tapa? Yhdistä, rastita ja korjaa.",
-      "da": "Hvad gør du? Sæt kryds ved det sikreste."
+      "da": "Hvad gør du? Sæt kryds ved det sikreste.",
+      "it": "Unisci ogni pericolo alla cosa giusta da fare."
     },
     "3": {
       "en": "Find the four dangers in the picture and circle them. Check whether each sentence is true, and write an answer.",
@@ -18351,7 +18386,8 @@
       "nl": "Lees wat er gebeurt. Leg het gevaar uit en schrijf een regel.",
       "no": "Les hva som skjer. Forklar faren, og skriv en regel. Kryss av.",
       "fi": "Lue tilanne. Kirjoita, mikä on vaarallista ja mitä teet. Rastita.",
-      "da": "Læs, hvad der sker. Forklar faren, og skriv en regel. Sæt kryds."
+      "da": "Læs, hvad der sker. Forklar faren, og skriv en regel. Sæt kryds.",
+      "it": "Un’emergenza: ordina le azioni e spiega."
     }
   },
   "G3-725": {
@@ -18362,7 +18398,8 @@
       "nl": "Waarmee maken we hier stroom? Trek een lijn en kruis aan.",
       "no": "Hvilken energikilde er det? Trekk en strek, og kryss av.",
       "fi": "Mistä voimala saa energiansa? Yhdistä ja rastita.",
-      "da": "Hvilken energikilde er det? Træk en streg. Hvad sparer strøm? Sæt kryds."
+      "da": "Hvilken energikilde er det? Træk en streg. Hvad sparer strøm? Sæt kryds.",
+      "it": "Da dove viene l’energia? Unisci e rispondi."
     },
     "2": {
       "en": "Check each one: is it renewable, or will it run out one day? Answer the question and check whether it saves energy or wastes it.",
@@ -18371,7 +18408,8 @@
       "nl": "Raakt de bron op of niet? Kruis aan. Wat bespaart energie?",
       "no": "Tar energikilden slutt? Kryss av. Sparer det energi?",
       "fi": "Lue kaaviota Suomen sähköstä. Vastaa, rastita ja korjaa.",
-      "da": "Slipper energikilden op? Sæt kryds. Læs diagrammet, og svar."
+      "da": "Slipper energikilden op? Sæt kryds. Læs diagrammet, og svar.",
+      "it": "Rinnovabile o non rinnovabile? Segna con una X e conta."
     },
     "3": {
       "en": "Is each sentence true? Check. Then check whether it saves energy, and write one energy-saving idea for school.",
@@ -18380,7 +18418,8 @@
       "nl": "Lees de grafiek van de zonnepanelen op school. Reken en leg uit.",
       "no": "Les diagrammet over strømmen fra solcellene. Regn, og forklar.",
       "fi": "Vertaa kahta tapaa tehdä sähköä. Kirjoita molemmista. Rastita.",
-      "da": "Læs diagrammet over strømmen fra solceller. Regn, og forklar."
+      "da": "Læs diagrammet over strømmen fra solceller. Regn, og forklar.",
+      "it": "Aiuta il paese a scegliere: leggi e rispondi."
     }
   },
   "G3-726": {
@@ -18507,7 +18546,8 @@
       "nl": "Bekijk de fiets. Schrijf de letter bij het onderdeel.",
       "no": "Se på sykkelen. Skriv bokstaven, og kryss av.",
       "fi": "Etsi pyörän osat kuvasta. Kirjoita kirjain. Rastita.",
-      "da": "Find delene på cyklen. Skriv bogstavet, og sæt ring om."
+      "da": "Find delene på cyklen. Skriv bogstavet, og sæt ring om.",
+      "it": "Unisci ogni parte al suo nome e rispondi."
     },
     "2": {
       "en": "Label the whole bicycle with the numbers. Answer the question, and check whether the sentence is true.",
@@ -18517,7 +18557,8 @@
       "nl": "Waarvoor dient het? Trek een lijn. Kruis daarna aan.",
       "no": "Hva er delen til? Trekk en strek, og svar. Kryss av.",
       "fi": "Mihin osaa tarvitaan? Yhdistä. Rastita ja korjaa.",
-      "da": "Hvad skal delen bruges til? Træk streger. Hvad er rigtigt? Sæt kryds."
+      "da": "Hvad skal delen bruges til? Træk streger. Hvad er rigtigt? Sæt kryds.",
+      "it": "Come controlli la bici? Unisci e completa."
     },
     "3": {
       "en": "Check the bicycle: check what is missing. Match the traffic signs, and check whether each sentence is true.",
@@ -18527,7 +18568,8 @@
       "nl": "Lees over een fiets met gebreken. Wat repareer je eerst?",
       "no": "Les om sykkelen. Hva må i orden først? Sjekk din egen. Skriv, og kryss av.",
       "fi": "Mikä pyörässä korjataan ensin? Perustele. Tarkista yksi pyörä. Rastita.",
-      "da": "Hvad skal ordnes først? Skriv hvorfor. Tjek en cykel, og sæt kryds."
+      "da": "Hvad skal ordnes først? Skriv hvorfor. Tjek en cykel, og sæt kryds.",
+      "it": "Quale bici può uscire di sera? Leggi la tabella e scrivi."
     }
   },
   "G3-732": {
@@ -18539,7 +18581,8 @@
       "nl": "Bekijk de vrachtwagen. Waar ziet de chauffeur jou niet?",
       "no": "Hvor er det? Skriv bokstaven, og kryss av.",
       "fi": "Missä kuollut kulma on? Kirjoita kirjain ja rastita.",
-      "da": "Hvor er bogstavet? Skriv det. Er det rigtigt? Sæt ring om."
+      "da": "Hvor er bogstavet? Skriv det. Er det rigtigt? Sæt ring om.",
+      "it": "Dov’è il pericolo? Rispondi."
     },
     "2": {
       "en": "Check the child in the blind spot and where you wait. Then match each situation to what might happen next.",
@@ -18549,7 +18592,8 @@
       "nl": "Wat kan er gebeuren? Trek een lijn en kruis aan.",
       "no": "Hva kan skje? Trekk en strek, og svar.",
       "fi": "Mitä voi tapahtua? Yhdistä ja rastita.",
-      "da": "Se på gaden. Hvad kan der ske? Skriv bogstavet, og sæt kryds."
+      "da": "Se på gaden. Hvad kan der ske? Skriv bogstavet, og sæt kryds.",
+      "it": "Che cosa fai? Unisci e guarda il camion dall’alto."
     },
     "3": {
       "en": "Check the child in the blind spot. Check whether each sentence is true, and write how you get to school safely.",
@@ -18559,7 +18603,8 @@
       "nl": "Lees wat er gebeurt. Schrijf wat jij doet en waarom.",
       "no": "Les hva som skjer. Skriv hva du gjør, og hvorfor. Kryss av.",
       "fi": "Lue tilanne. Kirjoita, mitä teet ja miksi. Rastita.",
-      "da": "Læs, hvad der sker. Hvad gør du, og hvorfor? Skriv, og sæt ring om."
+      "da": "Læs, hvad der sker. Hvad gør du, og hvorfor? Skriv, og sæt ring om.",
+      "it": "Se… allora forse… Scrivi che cosa può succedere."
     }
   },
   "G3-733": {
@@ -18568,21 +18613,24 @@
       "de": "Schreibe den Buchstaben des Jahrzehnts aus der Zeitleiste. Kreuze an, ob der Satz stimmt, und schreibe dein Geburtsjahr auf.",
       "sv": "Leta på tidslinjen. Skriv rätt bokstav och kryssa.",
       "nl": "Hoelang is dat? Vul in. Schrijf de letter bij de tijdlijn.",
-      "da": "Hvor mange år er det? Træk streger. Hvilket århundrede er det? Sæt kryds."
+      "da": "Hvor mange år er det? Træk streger. Hvilket århundrede er det? Sæt kryds.",
+      "it": "Quanti anni dura? Unisci e calcola."
     },
     "2": {
       "en": "Write the letter of the decade from the timeline. Then work it out with years and decades.",
       "de": "Schreibe den Buchstaben des Jahrzehnts aus der Zeitleiste. Rechne dann mit Jahren und Jahrzehnten.",
       "sv": "Leta på tidslinjen. Skriv rätt ord och räkna år.",
       "nl": "Reken met jaren en eeuwen. Zet de jaren op de tijdlijn.",
-      "da": "Læs tidslinjen, og regn. Skriv svarene, og sæt ring om."
+      "da": "Læs tidslinjen, og regn. Skriv svarene, og sæt ring om.",
+      "it": "Leggi l’esempio, poi metti gli anni sulla linea dei secoli."
     },
     "3": {
       "en": "Write the letter of the decade. Work it out with years and decades, and check whether the sentence is true.",
       "de": "Schreibe den Buchstaben des Jahrzehnts. Rechne mit Jahren und Jahrzehnten und kreuze an, ob der Satz stimmt.",
       "sv": "Räkna år. Rita en egen tidslinje med fyra händelser.",
       "nl": "In welke eeuw was het? Reken en maak een eigen tijdlijn.",
-      "da": "Hvor længe varede det? Regn, forklar, og skriv om årtier."
+      "da": "Hvor længe varede det? Regn, forklar, og skriv om årtier.",
+      "it": "Scrivi il secolo di ogni anno e spiega la regola."
     }
   },
   "G3-734": {
@@ -18594,7 +18642,8 @@
       "nl": "Hoort dit bij de jagers of bij de boeren? Kruis aan.",
       "no": "Hvem hører det mest til? Kryss av for jeger eller bonde.",
       "fi": "Yhdistä esine ja käyttö. Mitä oli kivikaudella? Rastita.",
-      "da": "Hvad brugte man tingen til? Træk streger. Fandtes det? Sæt ring om."
+      "da": "Hvad brugte man tingen til? Træk streger. Fandtes det? Sæt ring om.",
+      "it": "Paleolitico o Neolitico? Segna e rispondi."
     },
     "2": {
       "en": "Check: was it in the Stone Age, or is it like that today? Then number from 1 to 3: how did people settle down?",
@@ -18604,7 +18653,8 @@
       "nl": "Lees de tekst over de verandering. Vergelijk en kruis aan.",
       "no": "Les teksten. Finn hva som fulgte av å dyrke jorda. Trekk en strek, og kryss av.",
       "fi": "Mitä tehtiin mihinkin vuodenaikaan? Täydennä ja rastita.",
-      "da": "Læs om en dag i lejren. Skriv rækkefølgen, og sæt kryds."
+      "da": "Læs om en dag i lejren. Skriv rækkefølgen, og sæt kryds.",
+      "it": "Completa la tabella di confronto con le parole giuste."
     },
     "3": {
       "en": "Is each sentence true? Check. Then number from 1 to 3, and write a question for a Stone Age child.",
@@ -18614,7 +18664,8 @@
       "nl": "Lees twee dagen uit de prehistorie. Vergelijk en leg uit.",
       "no": "Les de to fortellingene. Skriv hvem som er jeger, og hvem som er bonde.",
       "fi": "Päättele löydöistä ja kirjoita. Kirjoita sitten O tai V.",
-      "da": "Hvad kan man slutte af et fund? Skriv, og sæt ring om."
+      "da": "Hvad kan man slutte af et fund? Skriv, og sæt ring om.",
+      "it": "Un reperto sotto terra: di quale età è? Spiega."
     }
   },
   "G3-735": {
@@ -18626,7 +18677,8 @@
       "nl": "Wat vertelt dit spoor? Trek een lijn. Is het waar?",
       "no": "Levning eller fortelling? Kryss av.",
       "fi": "Mitä lähde kertoo? Yhdistä. Kirjoita sitten O tai V.",
-      "da": "Er det et levn eller en beretning? Sæt ring om. Træk streger."
+      "da": "Er det et levn eller en beretning? Sæt ring om. Træk streger.",
+      "it": "Di quale tipo è ogni fonte? Unisci e rispondi."
     },
     "2": {
       "en": "Check what kind of source it is. Then check whether it is made up in a legend or a source shows it.",
@@ -18636,7 +18688,8 @@
       "nl": "Lees de straatnamen. Wat was hier vroeger? Vul in.",
       "no": "Hva kan sporet fortelle? Trekk en strek, og svar. Kryss av.",
       "fi": "Millainen lähde se on? Rastita. Päättele, mistä tieto löytyy.",
-      "da": "Læs om et fund. Er det et levn eller en beretning? Sæt ring om."
+      "da": "Læs om et fund. Er det et levn eller en beretning? Sæt ring om.",
+      "it": "Leggi le parole, scrivi il tipo di fonte e spiega."
     },
     "3": {
       "en": "Is each sentence true? Check. Then check what kind of source it is, and fill in the source card.",
@@ -18646,7 +18699,8 @@
       "nl": "Kies een spoor in je eigen buurt. Onderzoek en beschrijf het.",
       "no": "Les to kilder om samme hendelse. Sammenlign, og svar. Kryss av.",
       "fi": "Vertaa kahta lähdettä ja rastita. Kirjoita, miten ne eroavat.",
-      "da": "Hvad fortæller sporet? Sæt kryds, skriv, og sæt ring om."
+      "da": "Hvad fortæller sporet? Sæt kryds, skriv, og sæt ring om.",
+      "it": "Come giocavano i bambini nel 1930? Scegli le fonti e scrivi."
     }
   },
   "G3-736": {
@@ -18658,7 +18712,8 @@
       "no": "Hva hjelper det oss med? Trekk strek. Hva kunne folk gjøre før? Kryss av.",
       "nl": "Wat veranderde er door de uitvinding? Trek een lijn.",
       "fi": "Yhdistä esine ja käyttö. Rastita: ennen vai nyt?",
-      "da": "Hvad brugte man før? Træk streger. Hvad kom først? Sæt kryds."
+      "da": "Hvad brugte man før? Træk streger. Hvad kom først? Sæt kryds.",
+      "it": "Che cosa viene prima? Metti in ordine tre invenzioni."
     },
     "2": {
       "en": "Number from 1 to 4: from the first bicycle to today. Then match what makes work easier, and check the answer.",
@@ -18668,7 +18723,8 @@
       "no": "Se på årstallene. Skriv 1 til 4. Hva hjelper det oss med? Trekk strek.",
       "nl": "Lees de tijdlijn. Schrijf de letter op en reken met jaren.",
       "fi": "Mikä tekee saman työn nyt? Kirjoita sana ja vastaa.",
-      "da": "Læs tidslinjen, og skriv bogstavet. Regn, og sæt ring om."
+      "da": "Læs tidslinjen, og skriv bogstavet. Regn, og sæt ring om.",
+      "it": "Scrivi la lettera di ogni invenzione sulla linea del tempo."
     },
     "3": {
       "en": "Is each sentence true? Check. Then number from 1 to 4, and write what the e-bike has made easier.",
@@ -18678,7 +18734,8 @@
       "no": "Les om ostehøvelen. Regn ut og kryss av. Skriv om din oppfinnelse.",
       "nl": "Onderzoek een uitvinding. Leg uit wat beter werd en wat niet.",
       "fi": "Kirjoita, mistä esineestä puhutaan. Selitä ja perustele.",
-      "da": "Hvilken opfindelse er vigtigst? Læs, skriv din mening, og sæt ring om."
+      "da": "Hvilken opfindelse er vigtigst? Læs, skriv din mening, og sæt ring om.",
+      "it": "Quale invenzione ha cambiato di più la vita? Spiega."
     }
   },
   "G2-725": {
@@ -26003,7 +26060,8 @@
       "nl": "Wat stelt elk ding in het model voor? Is het waar?",
       "no": "Hva er hva i modellen? Trekk en strek, og kryss av.",
       "fi": "Katso mallia. Mikä kiertää mitä? Yhdistä ja rastita.",
-      "da": "Hvad er hvad i modellen? Træk en streg, og sæt ring om rigtigt eller forkert."
+      "da": "Hvad er hvad i modellen? Træk en streg, og sæt ring om rigtigt eller forkert.",
+      "it": "Chi fa il Sole, chi la Terra, chi la Luna? Scrivi e rispondi."
     },
     "2": {
       "en": "Choose the answers, then check a strength or a limit of each model.",
@@ -26012,7 +26070,8 @@
       "nl": "Dag, maand of jaar? Kruis aan en bekijk de tekening.",
       "no": "Et døgn, fire uker eller et år? Se på modellen, og kryss av.",
       "fi": "Kuinka kauan liike kestää? Rastita, täydennä ja korjaa.",
-      "da": "Et døgn, fire uger eller et år? Se på modellen, og sæt kryds."
+      "da": "Et døgn, fire uger eller et år? Se på modellen, og sæt kryds.",
+      "it": "Quale movimento? Quanto dura? Unisci e completa."
     },
     "3": {
       "en": "Choose the answers, then draw an orbit model and tell its limit.",
@@ -26021,7 +26080,8 @@
       "nl": "Vergelijk het model met de werkelijkheid. Wat is anders?",
       "no": "Sammenlign modellen med virkeligheten. Hva er annerledes? Kryss av.",
       "fi": "Miksi on yö ja miksi on vuosi? Selitä mallin avulla. Rastita.",
-      "da": "Er det også sådan i virkeligheden? Sæt ring om svaret. Sæt kryds. Forklar."
+      "da": "Er det også sådan i virkeligheden? Sæt ring om svaret. Sæt kryds. Forklar.",
+      "it": "Che cosa non è vero nel modello? Rispondi e spiega."
     }
   },
   "G3-917": {
@@ -26105,13 +26165,16 @@
   },
   "G3-922": {
     "1": {
-      "en": "Sort slow and fast changes."
+      "en": "Sort slow and fast changes.",
+      "it": "Cambia piano o all’improvviso? Cerchia e rispondi."
     },
     "2": {
-      "en": "Sort, then choose how soil forms."
+      "en": "Sort, then choose how soil forms.",
+      "it": "Segna i cambiamenti lenti e quelli improvvisi. Poi completa."
     },
     "3": {
-      "en": "Sort, choose, then put soil forming in order."
+      "en": "Sort, choose, then put soil forming in order.",
+      "it": "Unisci il pericolo a quello che si fa. Poi scrivi."
     }
   },
   "G3-923": {
@@ -26133,7 +26196,8 @@
       "nl": "Hoe komt dit dier de winter door? Kruis aan.",
       "no": "Hvordan klarer dyret vinteren? Kryss av.",
       "fi": "Miten eläin selviää talvesta? Rastita.",
-      "da": "Hvordan klarer dyret vinteren? Sæt kryds. Sæt ring om rigtigt eller forkert."
+      "da": "Hvordan klarer dyret vinteren? Sæt kryds. Sæt ring om rigtigt eller forkert.",
+      "it": "Chi parte, chi dorme, chi resta attivo? Segna con una X."
     },
     "2": {
       "en": "Sort the cards, then choose what the weather causes.",
@@ -26142,7 +26206,8 @@
       "nl": "Lees de tekst. Winterslaap, trek of blijven? Trek een lijn.",
       "no": "Les teksten. Hva gjør dyret om vinteren? Trekk en strek, og kryss av.",
       "fi": "Lue vihjeet. Miten eläin talvehtii? Kirjoita, rastita ja korjaa.",
-      "da": "Læs teksten. Træk en streg. Sæt ring om svaret, og ret en forkert sætning."
+      "da": "Læs teksten. Træk en streg. Sæt ring om svaret, og ret en forkert sætning.",
+      "it": "Unisci ogni essere vivente al suo modo di passare l’inverno."
     },
     "3": {
       "en": "Sort the cards, choose the answers, then write about an animal in winter.",
@@ -26151,7 +26216,8 @@
       "nl": "Lees de grafiek van de egel in de winter. Beantwoord de vragen.",
       "no": "Les diagrammet om hjertet til pinnsvinet. Regn, skriv, og kryss av.",
       "fi": "Vertaa kahta eläintä taulukosta. Kirjoita ero ja rastita.",
-      "da": "Læs diagrammet om pindsvinets hjerte. Regn, og forklar. Sæt kryds."
+      "da": "Læs diagrammet om pindsvinets hjerte. Regn, og forklar. Sæt kryds.",
+      "it": "Leggi del riccio di novembre, rispondi e scrivi."
     }
   },
   "G3-925": {
@@ -33752,19 +33818,22 @@
       "en": "Read each old source. Circle who it was made for and why it was made.",
       "de": "Lies jede alte Quelle. Kreise ein, für wen sie gemacht wurde und warum.",
       "nl": "Voor wie is de bron gemaakt? Trek een lijn en kruis aan.",
-      "no": "Hva kan kilden fortelle? Trekk en strek, og kryss av."
+      "no": "Hva kan kilden fortelle? Trekk en strek, og kryss av.",
+      "it": "Tre fonti sulla stessa festa: chi le ha fatte? Leggi e unisci."
     },
     "2": {
       "en": "Read each old source. Circle who it was made for and why it was made.",
       "de": "Lies jede alte Quelle. Kreise ein, für wen sie gemacht wurde und warum.",
       "nl": "Lees twee oude teksten. Wie schreef, voor wie en waarom?",
-      "no": "Hvilken kilde passer til spørsmålet? Kryss av."
+      "no": "Hvilken kilde passer til spørsmålet? Kryss av.",
+      "it": "Per chi e perché? Leggi le tre fonti e rispondi."
     },
     "3": {
       "en": "Circle who each source was made for and why. Copy the clue that tells you.",
       "de": "Kreise ein, für wen jede Quelle gemacht wurde und warum. Schreibe den Hinweis ab, der es dir zeigt.",
       "nl": "Lees een oude advertentie. Kun je alles geloven? Leg uit.",
-      "no": "Velg to kilder til spørsmålet. Forklar valget ditt. Kryss av."
+      "no": "Velg to kilder til spørsmålet. Forklar valget ditt. Kryss av.",
+      "it": "Le fonti non dicono la stessa cosa: confronta e racconta."
     }
   },
   "G3-863": {
@@ -33791,7 +33860,8 @@
       "nl": "Lees de thermometers af. Kleur de staven in de grafiek.",
       "no": "Les av termometrene. Fargelegg stolpene i diagrammet. Kryss av.",
       "fi": "Lue lämpömittarit. Väritä pylväät ja rastita.",
-      "da": "Læs termometrene, og skriv tallene. Farv søjlerne. Sæt ring om svaret."
+      "da": "Læs termometrene, og skriv tallene. Farv søjlerne. Sæt ring om svaret.",
+      "it": "Leggi il grafico, scrivi le temperature e rispondi."
     },
     "2": {
       "en": "Read the weather table, round to tens and draw the bar graph.",
@@ -33799,7 +33869,8 @@
       "nl": "Lees de tabel van een week. Teken de staafgrafiek en reken.",
       "no": "Les tabellen for en uke. Tegn stolpediagrammet, og regn. Kryss av.",
       "fi": "Lue taulukkoa. Piirrä pylväät ja vastaa.",
-      "da": "Læs tabellen. Tegn søjlerne, og regn. Sæt ring om svaret."
+      "da": "Læs tabellen. Tegn søjlerne, og regn. Sæt ring om svaret.",
+      "it": "Leggi la tabella e disegna le colonne che mancano nel grafico."
     },
     "3": {
       "en": "Measure the temperature for five days, draw the bar graph and write what you notice.",
@@ -33807,7 +33878,8 @@
       "nl": "Lees de tabel. Teken de grafiek en trek een conclusie.",
       "no": "Les tabellen. Tegn diagrammet, og skriv en konklusjon.",
       "fi": "Lue lämpötila ja sademäärä. Piirrä, laske ja selitä.",
-      "da": "Læs tabellen. Tegn søjlerne for regnen, og skriv en konklusion."
+      "da": "Læs tabellen. Tegn søjlerne for regnen, og skriv en konklusion.",
+      "it": "Confronta le due settimane e scrivi che cosa noti."
     }
   },
   "G3-865": {
@@ -33925,7 +33997,8 @@
       "nl": "Mag het door de wc? Kruis aan. Waar hoort het dan? Trek een lijn.",
       "no": "Kan det skylles ned i do? Kryss av. Hvor skal det ellers? Trekk en strek.",
       "fi": "Saako tämän laittaa viemäriin? Rastita.",
-      "da": "Må det skylles ud? Sæt ring om svaret. Hvor skal det hen? Træk en streg."
+      "da": "Må det skylles ud? Sæt ring om svaret. Hvor skal det hen? Træk en streg.",
+      "it": "Dove si porta? Unisci con una linea e rispondi."
     },
     "2": {
       "en": "Check drain, bin or hazardous waste collection.",
@@ -33935,7 +34008,8 @@
       "nl": "Lees de tekst. Waar breng je het afval heen? Trek een lijn.",
       "no": "Les teksten. Hvor skal avfallet? Trekk en strek, og kryss av.",
       "fi": "Mihin jäte viedään? Yhdistä, rastita ja korjaa.",
-      "da": "Læs teksten. Træk en streg. Sæt ring om svaret, og ret en forkert sætning."
+      "da": "Læs teksten. Træk en streg. Sæt ring om svaret, og ret en forkert sætning.",
+      "it": "Può andare nel lavandino? Segna con una X e completa."
     },
     "3": {
       "en": "Check where it belongs and write what the treatment plant does.",
@@ -33945,7 +34019,8 @@
       "nl": "Volg het water uit de wc. Leg uit wat er misgaat.",
       "no": "Følg vannet fra do. Nummerer. Skriv hva du sier, og kryss av.",
       "fi": "Lue tilanne. Kirjoita, mitä vahinkoa syntyy ja mitä teet. Rastita.",
-      "da": "Følg vandet gennem kloakken. Skriv tal. Sæt kryds. Skriv, hvad du ville sige."
+      "da": "Følg vandet gennem kloakken. Skriv tal. Sæt kryds. Skriv, hvad du ville sige.",
+      "it": "Leggi il viaggio della goccia di olio, metti in ordine e scrivi."
     }
   },
   "G3-887": {
@@ -33957,7 +34032,8 @@
       "nl": "Wat doe je bij deze wond? Trek een lijn en kruis aan.",
       "no": "Hva gjør du med denne skaden? Trekk en strek, og kryss av.",
       "fi": "Mikä apu sopii vammaan? Yhdistä ja rastita.",
-      "da": "Hvad hjælper? Træk streger. Er det rigtigt? Sæt ring om."
+      "da": "Hvad hjælper? Træk streger. Er det rigtigt? Sæt ring om.",
+      "it": "Che cosa è successo? Che cosa serve? Unisci e rispondi."
     },
     "2": {
       "en": "Match five injuries to the first step. Check the emergency number.",
@@ -33967,7 +34043,8 @@
       "nl": "Zet de stappen op volgorde. Wat doe je wel, wat niet?",
       "no": "Nummerer trinnene. Hva gjør du, og hva gjør du ikke? Kryss av.",
       "fi": "Numeroi, miten autat. Mikä apu on oikea? Rastita ja korjaa.",
-      "da": "Skriv trinene i rækkefølge, og sæt kryds."
+      "da": "Skriv trinene i rækkefølge, og sæt kryds.",
+      "it": "Esce sangue dal naso: ordina le azioni e rispondi."
     },
     "3": {
       "en": "Match five injuries and number the recovery position.",
@@ -33977,7 +34054,8 @@
       "nl": "Lees wat er gebeurt. Schrijf op wat je doet en wie je haalt.",
       "no": "Les hva som skjer. Skriv hva du gjør, og hvem du henter. Kryss av.",
       "fi": "Lue tilanne. Kirjoita vaihe vaiheelta, miten autat. Rastita.",
-      "da": "Læs, hvad der er sket. Skriv, hvad du gør, trin for trin. Sæt ring om."
+      "da": "Læs, hvad der er sket. Skriv, hvad du gør, trin for trin. Sæt ring om.",
+      "it": "È grave o no? Decidi, telefona e scrivi."
     }
   },
   "G3-888": {
@@ -34105,7 +34183,8 @@
       "nl": "Lees het weerbericht. Wat neem je mee? Kruis aan.",
       "no": "Les værmeldingen. Hva trenger du ute? Kryss av.",
       "fi": "Lue huomisen ennuste. Rastita, mitä tarvitset.",
-      "da": "Læs vejrudsigten. Hvad skal du have med ud? Sæt kryds. Træk en streg."
+      "da": "Læs vejrudsigten. Hvad skal du have med ud? Sæt kryds. Træk en streg.",
+      "it": "Unisci ogni simbolo alla parola, leggi le previsioni e rispondi."
     },
     "2": {
       "en": "Read the forecast for three days. Match who needs which information.",
@@ -34113,7 +34192,8 @@
       "nl": "Lees het weerbericht van drie dagen. Kies de beste dag.",
       "no": "Les værmeldingen for tre dager. Skriv dagen, og kryss av.",
       "fi": "Lue kolmen päivän ennuste. Vastaa ja rastita.",
-      "da": "Læs vejrudsigten for tre dage. Skriv dagen, og sæt kryds."
+      "da": "Læs vejrudsigten for tre dage. Skriv dagen, og sæt kryds.",
+      "it": "Leggi le previsioni di sabato e decidi che cosa fare."
     },
     "3": {
       "en": "Read the forecast, match and write the forecast for your town.",
@@ -34121,7 +34201,8 @@
       "nl": "Lees het weerbericht per dagdeel. Maak een plan en leg uit.",
       "no": "Les værmeldingen for skidagen. Skriv når, og svar på spørsmålet.",
       "fi": "Lue hiihtopäivän ennuste ja vastaa. Tee suunnitelma.",
-      "da": "Læs vejrudsigten for klassens tur. Skriv hvornår, og lav en plan."
+      "da": "Læs vejrudsigten for klassens tur. Skriv hvornår, og lav en plan.",
+      "it": "Confronta due notizie, ordina i colori dell’allerta e scrivi."
     }
   },
   "G3-927": {
@@ -34149,7 +34230,8 @@
       "nl": "Wolf, hond of allebei? Kruis aan.",
       "no": "Ulv, hund eller begge? Kryss av.",
       "fi": "Sopiiko se suteen, koiraan vai molempiin? Rastita.",
-      "da": "Ulven, hunden eller begge? Sæt kryds. Hvad gør du ved en hund?"
+      "da": "Ulven, hunden eller begge? Sæt kryds. Hvad gør du ved en hund?",
+      "it": "Lupo o cane? Segna con una X e rispondi."
     },
     "2": {
       "en": "Check: wolf, dog or both. Check the rules for dogs.",
@@ -34158,7 +34240,8 @@
       "nl": "Lees de tekst over de wolf. Beantwoord de vragen.",
       "no": "Les om ulven, og svar på spørsmålene. Kryss av.",
       "fi": "Vertaa sutta ja koiraa. Rastita ja kirjoita.",
-      "da": "Læs teksten. Sæt kryds. Sæt ring om svaret, og ret en forkert sætning."
+      "da": "Læs teksten. Sæt kryds. Sæt ring om svaret, og ret en forkert sætning.",
+      "it": "Che cosa hanno in comune? Segna, leggi i numeri e rispondi."
     },
     "3": {
       "en": "Check, choose the rule and write why a dog follows its people.",
@@ -34167,7 +34250,8 @@
       "nl": "Lees twee meningen over de wolf. Wat is een feit? Leg uit.",
       "no": "Les to meninger om ulven. Hva er fakta? Forklar. Kryss av.",
       "fi": "Lue tilanne. Rastita. Kirjoita, mitä koira yrittää kertoa.",
-      "da": "Læs to meninger om ulven. Hvad er fakta? Sæt kryds, og forklar."
+      "da": "Læs to meninger om ulven. Hvad er fakta? Sæt kryds, og forklar.",
+      "it": "Fatti o paure? Rispondi e spiega come comportarsi."
     }
   },
   "G3-929": {
@@ -34316,7 +34400,8 @@
       "nl": "Museum of archief? Kruis aan. Is het waar?",
       "no": "Museum eller arkiv? Kryss av.",
       "fi": "Museoon vai arkistoon? Rastita. Kirjoita O tai V.",
-      "da": "Findes det på museet eller i arkivet? Sæt ring om. Træk streger."
+      "da": "Findes det på museet eller i arkivet? Sæt ring om. Træk streger.",
+      "it": "Chi fa che cosa? Unisci e rispondi."
     },
     "2": {
       "en": "Check museum or archive. Check why objects lie behind glass.",
@@ -34325,7 +34410,8 @@
       "nl": "Hoe bewaar je oude spullen goed? Trek een lijn en kruis aan.",
       "no": "Hvorfor gjør de det slik? Trekk en strek, og kryss av.",
       "fi": "Kirjoita esineelle museokortti. Rastita oikea vastaus.",
-      "da": "Hvor leder du efter svaret? Sæt kryds. Skriv ordene, og sæt ring om."
+      "da": "Hvor leder du efter svaret? Sæt kryds. Skriv ordene, og sæt ring om.",
+      "it": "Leggi, completa la tabella e rispondi."
     },
     "3": {
       "en": "Check and write three questions for a visit to the local museum.",
@@ -34334,7 +34420,8 @@
       "nl": "Maak een kaartje voor een voorwerp. Leg uit wat je bewaart.",
       "no": "Lag et museumskort til en ting. Svar på spørsmålet. Kryss av.",
       "fi": "Valitse näyttelyyn kolme esinettä. Perustele ja rastita.",
-      "da": "Lav et kort til museet. Skriv til arkivet, og sæt kryds."
+      "da": "Lav et kort til museet. Skriv til arkivet, og sæt kryds.",
+      "it": "Un vaso rotto sotto terra: chi fa che cosa? Ordina e scrivi."
     }
   },
   "G3-418": {
@@ -34342,19 +34429,22 @@
       "en": "Check six sentences: real or made up. Check two more.",
       "de": "Kreuze bei sechs Sätzen an: wirklich oder erfunden. Prüfe zwei Sätze.",
       "fr": "Au Moyen Âge ou pas ? Coche.",
-      "nl": "Echt of verzonnen? Kruis aan en lees goed."
+      "nl": "Echt of verzonnen? Kruis aan en lees goed.",
+      "it": "Guarda la scena del film e segna i due errori."
     },
     "2": {
       "en": "Check eight sentences: real or made up.",
       "de": "Kreuze bei acht Sätzen an: wirklich oder erfunden.",
       "fr": "Lis le résumé du film et cherche les erreurs.",
-      "nl": "Vergelijk de film met de bronnen. Wat klopt er niet?"
+      "nl": "Vergelijk de film met de bronnen. Wat klopt er niet?",
+      "it": "Vero, inventato o non lo sappiamo? Decidi e scrivi."
     },
     "3": {
       "en": "Check and write how you can find out.",
       "de": "Kreuze an und schreibe, wie man es nachprüfen kann.",
       "fr": "Conseille une réalisatrice : vrai ou inventé ?",
-      "nl": "Lees een stukje script. Verbeter wat niet kan kloppen."
+      "nl": "Lees een stukje script. Verbeter wat niet kan kloppen.",
+      "it": "Come controlli una notizia? Spiega e scrivi una scena vera."
     }
   },
   "G3-419": {
@@ -34362,19 +34452,22 @@
       "en": "Read one pack. Find the sugar.",
       "de": "Lies eine Verpackung. Finde den Zucker.",
       "fr": "Lis l’étiquette et coche.",
-      "nl": "Lees het etiket. Wat zit er het meest in? Kruis aan."
+      "nl": "Lees het etiket. Wat zit er het meest in? Kruis aan.",
+      "it": "Leggi l’etichetta e rispondi alle domande."
     },
     "2": {
       "en": "Read two packs. Find the sugar and the allergens.",
       "de": "Lies zwei Verpackungen. Finde den Zucker und die Allergene.",
       "fr": "Compare quatre aliments et range.",
-      "nl": "Lees de ingrediënten. Voor wie is dit product niet geschikt?"
+      "nl": "Lees de ingrediënten. Voor wie is dit product niet geschikt?",
+      "it": "Metti in ordine gli ingredienti e decidi chi può mangiare i biscotti."
     },
     "3": {
       "en": "Compare two packs and write which cereal you choose and why.",
       "de": "Vergleiche zwei Verpackungen und schreibe, welches Müsli du wählst und warum.",
       "fr": "Choisis pour un camarade allergique et explique.",
-      "nl": "Vergelijk drie producten. Reken en geef een advies."
+      "nl": "Vergelijk drie producten. Reken en geef een advies.",
+      "it": "Confronta le due etichette e spiega che cosa scegli."
     }
   },
   "G3-420": {
@@ -34564,7 +34657,8 @@
       "nl": "Welk onderdeel is het? Schrijf de letter op.",
       "no": "Hva gjør hver del? Trekk en strek, og kryss av.",
       "fi": "Etsi laitteen osat. Kirjoita kirjain.",
-      "da": "Hvad gør hver del? Træk en streg. Sæt ring om rigtigt eller forkert."
+      "da": "Hvad gør hver del? Træk en streg. Sæt ring om rigtigt eller forkert.",
+      "it": "Guarda la torcia aperta: scrivi le lettere e rispondi."
     },
     "2": {
       "en": "Match the parts and number what happens when it rings.",
@@ -34574,7 +34668,8 @@
       "nl": "Zet op volgorde wat er in de fietsbel gebeurt. Is het waar?",
       "no": "Hvordan virker den? Nummerer fra 1 til 4, og kryss av.",
       "fi": "Numeroi, miten soittokello toimii. Rastita ja korjaa.",
-      "da": "Hvordan virker tingen? Skriv tal. Sæt kryds, og sæt ring om svaret."
+      "da": "Hvordan virker tingen? Skriv tal. Sæt kryds, og sæt ring om svaret.",
+      "it": "A che cosa serve ogni parte? Unisci e rispondi."
     },
     "3": {
       "en": "Match the parts of the flashlight, number and write what the spring is for.",
@@ -34584,7 +34679,8 @@
       "nl": "De zaklamp doet het niet. Zoek de oorzaak en leg uit.",
       "no": "Noe virker ikke. Finn feilen, og forklar. Tegn, og kryss av.",
       "fi": "Etsi vika taskulampusta. Selitä ja korjaa. Rastita.",
-      "da": "Noget virker ikke. Find fejlen, og sæt kryds. Tegn delene, og forklar."
+      "da": "Noget virker ikke. Find fejlen, og sæt kryds. Tegn delene, og forklar.",
+      "it": "La torcia non funziona: ordina i controlli e scrivi."
     }
   },
   "G3-429": {
@@ -37658,19 +37754,22 @@
       "en": "Tick which principle is in the device. Tick where the lever is easy.",
       "de": "Kreuze an, welches Prinzip im Gerät steckt. Kreuze an, wo der Hebel leicht geht.",
       "fr": "Levier ou engrenage ? Coche.",
-      "nl": "Waar zit een hefboom of een tandwiel? Kruis aan."
+      "nl": "Waar zit een hefboom of een tandwiel? Kruis aan.",
+      "it": "È una leva o un ingranaggio? Segna con una X e rispondi."
     },
     "2": {
       "en": "Tick which principle is in the device. Read the teeth of the gears and tick.",
       "de": "Kreuze an, welches Prinzip im Gerät steckt. Lies die Zähne der Zahnräder ab und kreuze an.",
       "fr": "Dans quel sens tournent les roues ? Coche.",
-      "nl": "Welke kant draait het tandwiel op? Bekijk en vul in."
+      "nl": "Welke kant draait het tandwiel op? Bekijk en vul in.",
+      "it": "In quale verso gira? Guarda la freccia e rispondi."
     },
     "3": {
       "en": "Read the teeth of the gears and tick. Tick why the device works this way. Write about a device.",
       "de": "Lies die Zähne der Zahnräder ab und kreuze an. Kreuze an, warum das Gerät so funktioniert. Schreibe über ein Gerät.",
       "fr": "Prévois les sens et explique.",
-      "nl": "Reken met tanden en rondjes. Leg uit hoe versnellen werkt."
+      "nl": "Reken met tanden en rondjes. Leg uit hoe versnellen werkt.",
+      "it": "Leggi quanti denti hanno le ruote, calcola i giri e spiega."
     }
   },
   "G3-204": {
@@ -37863,7 +37962,8 @@
       "fr": "Suis la clé et écris le nom de chaque plante.",
       "no": "Se på plantene. Trekk en strek til riktig beskrivelse og navn.",
       "fi": "Mikä kasvi sopii tuntomerkkeihin? Yhdistä ja rastita.",
-      "da": "Se på planterne. Træk en streg til beskrivelsen. Sæt ring om svaret."
+      "da": "Se på planterne. Træk en streg til beskrivelsen. Sæt ring om svaret.",
+      "it": "Segui la chiave, unisci ogni pianta al suo nome e rispondi."
     },
     "2": {
       "en": "Identify three plants step by step with the key and tick.",
@@ -37871,7 +37971,8 @@
       "fr": "Suis la grande clé et nomme les cinq plantes.",
       "no": "Les nøkkelen. Hvilken plante er det? Skriv navnet. Kryss av.",
       "fi": "Kulje määrityskaavaa pitkin. Kirjoita kasvin nimi.",
-      "da": "Læs nøglen. Hvilken plante er det? Skriv navnet. Sæt ring om svaret."
+      "da": "Læs nøglen. Hvilken plante er det? Skriv navnet. Sæt ring om svaret.",
+      "it": "Usa la chiave per tre piante e rispondi."
     },
     "3": {
       "en": "Identify the plants with the key. Write which plants you found in the meadow.",
@@ -37879,7 +37980,8 @@
       "fr": "Invente la question qui sépare deux plantes.",
       "no": "Les nøkkelen, og skriv navnet. Skriv et eget spørsmål, og tegn en plante.",
       "fi": "Lue tutkijan muistiinpanot. Mikä kasvi se on? Kirjoita ja rastita.",
-      "da": "Læs nøglen, og skriv navnet. Skriv dit eget spørgsmål, og tegn en plante."
+      "da": "Læs nøglen, og skriv navnet. Skriv dit eget spørgsmål, og tegn en plante.",
+      "it": "Prepara la tua chiave con due domande e spiega."
     }
   },
   "G3-214": {
@@ -37889,7 +37991,8 @@
       "sv": "Vad betyder skylten? Dra streck. Stämmer meningarna?",
       "fr": "Relie chaque panneau à son nom.",
       "fi": "Mitä merkki tarkoittaa? Yhdistä ja rastita.",
-      "da": "Hvad betyder tavlen, og hvad viser cyklisten? Træk streger."
+      "da": "Hvad betyder tavlen, og hvad viser cyklisten? Træk streger.",
+      "it": "Che cosa dice il segnale? Unisci e rispondi."
     },
     "2": {
       "en": "Tick what the sign means and who goes first at the crossing.",
@@ -37897,7 +38000,8 @@
       "sv": "Vad betyder skylten? Dra streck. Vad gör du? Kryssa.",
       "fr": "Obliger, interdire, prévenir : lis et complète.",
       "fi": "Lue tilanne. Rastita, miten pyöräilijä toimii. Korjaa väärä lause.",
-      "da": "Læs, hvad der sker. Hvilken tavle passer? Skriv, og sæt kryds."
+      "da": "Læs, hvad der sker. Hvilken tavle passer? Skriv, og sæt kryds.",
+      "it": "Che cosa fai davanti a ogni segnale? Rispondi."
     },
     "3": {
       "en": "Tick who goes first and which rule is right. Describe a dangerous spot on your way.",
@@ -37905,7 +38009,8 @@
       "sv": "Så svänger du höger: skriv 1 till 4. Kryssa och skriv.",
       "fr": "Écris la règle pour chaque situation.",
       "fi": "Lue tilanne. Selitä, kuka väistää ja miksi. Rastita.",
-      "da": "Hvilken tavle mangler her? Tegn den, og forklar hvorfor."
+      "da": "Hvilken tavle mangler her? Tegn den, og forklar hvorfor.",
+      "it": "Un percorso con quattro segnali: leggi e scrivi."
     }
   },
   "G3-215": {
@@ -37916,7 +38021,8 @@
       "nl": "Wat doet elk deel? Trek een lijn. Is het waar? Kruis aan.",
       "no": "Hva er jobben til hver del? Trekk en strek, og kryss av.",
       "fi": "Mitä luu tekee? Yhdistä ja rastita. Tunnustele kehoasi ja kirjoita.",
-      "da": "Hvad gør knoglen for kroppen? Træk en streg, og sæt ring om svaret."
+      "da": "Hvad gør knoglen for kroppen? Træk en streg, og sæt ring om svaret.",
+      "it": "Guarda lo scheletro, scrivi le lettere e rispondi."
     },
     "2": {
       "en": "Write the names of the bones. Match each bone to what it protects. Check which muscle pulls.",
@@ -37925,7 +38031,8 @@
       "nl": "Bot, gewricht of spier? Kruis aan en lees over je arm.",
       "no": "Bein, ledd eller muskel? Kryss av, og les om armen din.",
       "fi": "Nimeä käsivarren osat. Rastita ja korjaa väärä lause.",
-      "da": "Er det en knogle, et led eller en muskel? Sæt kryds, og læs om armen."
+      "da": "Er det en knogle, et led eller en muskel? Sæt kryds, og læs om armen.",
+      "it": "Unisci ogni osso al suo compito, completa e rispondi."
     },
     "3": {
       "en": "Write the names of the bones, check whether the sentences are true and write which organs the skull and the ribs protect.",
@@ -37934,7 +38041,8 @@
       "nl": "Bekijk de gebogen arm. Leg uit wat de spieren doen.",
       "no": "Se på den bøyde armen. Skriv bokstaven. Forklar, og kryss av.",
       "fi": "Miten luut, nivelet ja lihakset toimivat? Selitä, rastita ja piirrä.",
-      "da": "Se på den bøjede arm. Skriv bogstavet. Sæt kryds, og forklar."
+      "da": "Se på den bøjede arm. Skriv bogstavet. Sæt kryds, og forklar.",
+      "it": "Guarda il braccio, rispondi e spiega come lavorano i muscoli."
     }
   },
   "G3-216": {
@@ -37945,7 +38053,8 @@
       "nl": "Waar voel je je hartslag? Meet en vul je getallen in.",
       "no": "Hvor kjenner du pulsen? Mål, og skriv tallene dine. Kryss av.",
       "fi": "Mittaa sykkeesi levossa ja liikunnan jälkeen. Kirjoita ja rastita.",
-      "da": "Hvor kan du mærke pulsen? Mål, og skriv dine egne tal. Sæt ring om svaret."
+      "da": "Hvor kan du mærke pulsen? Mål, og skriv dine egne tal. Sæt ring om svaret.",
+      "it": "Calcola i battiti in un minuto. Poi rispondi."
     },
     "2": {
       "en": "Count your pulse three times, write and color. Number the steps that bring oxygen to the muscles.",
@@ -37954,7 +38063,8 @@
       "nl": "Meet je hartslag drie keer. Vergelijk met de tabel van Noor.",
       "no": "Mål pulsen din tre ganger. Les målingene i tabellen, og regn. Kryss av.",
       "fi": "Laske syke minuutissa. Piirrä pylväät. Rastita ja korjaa.",
-      "da": "Mål din egen puls. Læs tallene i tabellen, regn, og sæt kryds."
+      "da": "Mål din egen puls. Læs tallene i tabellen, regn, og sæt kryds.",
+      "it": "Calcola i battiti in un minuto e disegna il grafico."
     },
     "3": {
       "en": "Count your pulse three times, check whether the sentences are true and write why your pulse went up.",
@@ -37963,7 +38073,8 @@
       "nl": "Lees de grafiek van de hartslag. Beantwoord de vragen.",
       "no": "Les diagrammet over pulsen. Svar på spørsmålene.",
       "fi": "Vertaa kahden lapsen sykettä. Laske, selitä ja rastita.",
-      "da": "Læs diagrammet over pulsen. Regn, og forklar, hvad der sker."
+      "da": "Læs diagrammet over pulsen. Regn, og forklar, hvad der sker.",
+      "it": "Misura il tuo battito e spiega perché cambia."
     }
   },
   "G3-217": {
@@ -37972,21 +38083,24 @@
       "sv": "Följ matens väg på bilden. Skriv rätt nummer vid varje organ. Kryssa om meningarna stämmer.",
       "nl": "Welk deel is het? Schrijf de letter. Wat gebeurt er? Trek een lijn.",
       "fi": "Nimeä ruoansulatuksen osat. Kirjoita kirjain. Rastita.",
-      "da": "Hvad hedder delene? Skriv bogstavet. Sæt ring om rigtigt eller forkert."
+      "da": "Hvad hedder delene? Skriv bogstavet. Sæt ring om rigtigt eller forkert.",
+      "it": "Guarda il disegno, scrivi le lettere e rispondi."
     },
     "2": {
       "en": "Write the names of the organs in order. Match each organ to what happens there.",
       "sv": "Skriv organens namn i matens ordning. Dra streck till det som händer där.",
       "nl": "Lees de tekst. Nummer de stappen en kruis aan.",
       "fi": "Numeroi ruoan matka. Missä se tapahtuu? Kirjoita ja rastita.",
-      "da": "Skriv tal til madens vej. Hvor sker det? Skriv navnet. Sæt ring om svaret."
+      "da": "Skriv tal til madens vej. Hvor sker det? Skriv navnet. Sæt ring om svaret.",
+      "it": "Che cosa succede in ogni tappa? Unisci e completa."
     },
     "3": {
       "en": "Number the steps in order, check whether the sentences are true and write what the stomach does.",
       "sv": "Skriv i vilken ordning det händer, kryssa om meningarna stämmer och skriv vad magsäcken gör.",
       "nl": "Volg de boterham door je lijf. Schrijf op wat er gebeurt.",
       "fi": "Lue tilanne. Selitä, mitä kehossa tapahtuu. Rastita.",
-      "da": "Tænk over madens vej. Sæt kryds, skriv, og sæt ring om svaret."
+      "da": "Tænk over madens vej. Sæt kryds, skriv, og sæt ring om svaret.",
+      "it": "Racconta il viaggio di un pezzo di pane e spiega la prova."
     }
   },
   "G3-218": {
@@ -38044,21 +38158,24 @@
       "sv": "Läs korten och skriv 1 till 5 i den ordning det hände. Rita vad du vill se i rymden.",
       "nl": "Wat gebeurde eerst? Zet de gebeurtenissen op volgorde.",
       "fi": "Missä järjestyksessä se tapahtui? Numeroi ja rastita.",
-      "da": "Hvad skete først? Skriv tal. Sæt ring om rigtigt eller forkert."
+      "da": "Hvad skete først? Skriv tal. Sæt ring om rigtigt eller forkert.",
+      "it": "Metti in ordine i viaggi nello spazio e rispondi."
     },
     "2": {
       "en": "Match each event to its year. Check whether the sentences are true. Write a question to an astronaut.",
       "sv": "Dra streck från händelsen till rätt år. Kryssa om meningarna stämmer. Skriv en fråga till en astronaut.",
       "nl": "Lees de tekst en de tijdlijn. Wie hoort bij welk jaar? Trek een lijn.",
       "fi": "Yhdistä vuosi ja tapahtuma. Laske vuosien väli. Rastita ja korjaa.",
-      "da": "Læs teksten. Træk en streg fra årstallet til det, der skete. Regn årene ud."
+      "da": "Læs teksten. Træk en streg fra årstallet til det, der skete. Regn årene ud.",
+      "it": "Scrivi le lettere sulla linea del tempo e calcola."
     },
     "3": {
       "en": "Number the events in order, check whether the sentences are true and answer in a sentence.",
       "sv": "Skriv 1 till 5 i den ordning det hände, kryssa om meningarna stämmer och svara med en mening.",
       "nl": "Lees over het leven in een ruimtestation. Beantwoord de vragen.",
       "fi": "Laske aikajanan avulla. Kirjoita, mitä sinä tutkisit.",
-      "da": "Læs tidslinjen, og regn. Skriv, hvad du selv ville undersøge i rummet."
+      "da": "Læs tidslinjen, og regn. Skriv, hvad du selv ville undersøge i rummet.",
+      "it": "Leggi come si vive sulla stazione spaziale e rispondi."
     }
   },
   "G3-221": {
@@ -38086,7 +38203,8 @@
       "nl": "Werkt dit met een programma? Kruis aan. Is het waar?",
       "no": "Er tingen styrt av et program? Kryss av.",
       "fi": "Ohjaako ohjelma laitetta? Ympyröi. Oikein vai väärin? Rastita.",
-      "da": "Er tingen styret af et program? Sæt ring om svaret."
+      "da": "Er tingen styret af et program? Sæt ring om svaret.",
+      "it": "Che cosa fa la macchina? Unisci e rispondi."
     },
     "2": {
       "en": "Check whether a program runs the thing. Number the steps of the washing machine.",
@@ -38095,7 +38213,8 @@
       "nl": "Wat meet de sensor en wat doet het apparaat? Trek een lijn.",
       "no": "Hva reagerer tingen på? Trekk en strek, og nummerer. Kryss av.",
       "fi": "Mihin laite reagoi? Yhdistä ja numeroi. Rastita.",
-      "da": "Hvornår går den i gang? Træk en streg. Skriv tal. Sæt ring om svaret."
+      "da": "Hvornår går den i gang? Træk en streg. Skriv tal. Sæt ring om svaret.",
+      "it": "Completa le regole «se… allora…» e segui il programma."
     },
     "3": {
       "en": "Check whether the sentences are true. Write the steps of a dishwasher program.",
@@ -38104,7 +38223,8 @@
       "nl": "Bedenk zelf een slim apparaat. Schrijf de regels op.",
       "no": "Finn på en smart ting. Beskriv den med når og da. Kryss av.",
       "fi": "Keksi oma älykäs laite. Kirjoita jos–niin-ohje. Rastita.",
-      "da": "Find på en smart ting. Skriv med hvis og så. Sæt ring om svaret."
+      "da": "Find på en smart ting. Skriv med hvis og så. Sæt ring om svaret.",
+      "it": "Che cosa non sa la macchina? Scrivi la regola che manca."
     }
   },
   "G3-223": {
@@ -38157,7 +38277,8 @@
       "fr": "Animal ou algue ? Observe et coche.",
       "no": "Hvordan er dyret tilpasset? Trekk en strek, og kryss av.",
       "fi": "Miten eliö elää Itämeressä? Yhdistä ja rastita.",
-      "da": "Hvordan lever det i havet? Træk en streg. Sæt ring om rigtigt eller forkert."
+      "da": "Hvordan lever det i havet? Træk en streg. Sæt ring om rigtigt eller forkert.",
+      "it": "Chi vive sulla scogliera? Unisci e rispondi."
     },
     "2": {
       "en": "Write the names. Check whether it is an animal or an alga. Number the food chain in the right order.",
@@ -38165,7 +38286,8 @@
       "fr": "Relie chacun à sa façon d’attendre la mer.",
       "no": "Fjæra eller åpent hav? Hvorfor er det slik? Kryss av.",
       "fi": "Järvestä, merestä vai molemmista? Rastita. Lue taulukkoa ja laske.",
-      "da": "Hvor lever det? Sæt kryds. Sæt ring om svaret, og ret en forkert sætning."
+      "da": "Hvor lever det? Sæt kryds. Sæt ring om svaret, og ret en forkert sætning.",
+      "it": "Le tre zone della scogliera: scrivi le lettere e segna."
     },
     "3": {
       "en": "Number the food chain, check whether the sentences are true and write why bladder wrack matters.",
@@ -38173,7 +38295,8 @@
       "fr": "Lis l’horaire des marées et prépare la sortie.",
       "no": "Les næringskjeden. Hvem spiser hvem? Skriv, og kryss av.",
       "fi": "Lue ravintoketjua. Vastaa, selitä ja rastita.",
-      "da": "Læs fødekæden. Hvem spiser hvem? Skriv, sæt kryds, og forklar."
+      "da": "Læs fødekæden. Hvem spiser hvem? Skriv, sæt kryds, og forklar.",
+      "it": "Come si tengono agli scogli? Rispondi e spiega."
     }
   },
   "G3-226": {
@@ -38259,19 +38382,22 @@
       "en": "Follow the arrows on the map. Match each tool to its use.",
       "sv": "Följ pilarna på kartan. Dra streck från verktyget till det man gjorde med det.",
       "fr": "À quoi sert chaque outil ? Relie.",
-      "no": "Hvordan levde de første menneskene? Trekk en strek, og kryss av."
+      "no": "Hvordan levde de første menneskene? Trekk en strek, og kryss av.",
+      "it": "A che cosa serve il fuoco? Unisci e rispondi."
     },
     "2": {
       "en": "Write the letter of each continent. Match each tool to its use.",
       "sv": "Skriv bokstaven för varje världsdel. Dra streck från verktyget till det man gjorde med det.",
       "fr": "Outils et feu : relie, puis classe.",
-      "no": "Les om de første menneskene. Svar, og kryss av."
+      "no": "Les om de første menneskene. Svar, og kryss av.",
+      "it": "Leggi, poi metti in ordine i gruppi umani."
     },
     "3": {
       "en": "Read the map, tick, and explain why people moved on.",
       "sv": "Läs kartan, kryssa och skriv varför människorna vandrade vidare.",
       "fr": "Range les outils et fais parler un foyer.",
-      "no": "Les teksten. Forklar hva oppfinnelsene betydde. Kryss av."
+      "no": "Les teksten. Forklar hva oppfinnelsene betydde. Kryss av.",
+      "it": "Lo scavo di Isernia: che cosa sappiamo? Leggi e scrivi."
     }
   },
   "G3-231": {
@@ -38281,7 +38407,8 @@
       "fr": "Observe le campement et écris les lettres.",
       "no": "Nummerer bildene. Hva skjedde da isen smeltet? Kryss av.",
       "fi": "Mitä tapahtui ensin? Numeroi kuvat. Kirjoita O tai V.",
-      "da": "Hvad skete først? Skriv 1 til 4. Er det rigtigt? Sæt ring om."
+      "da": "Hvad skete først? Skriv 1 til 4. Er det rigtigt? Sæt ring om.",
+      "it": "Che cosa mangiavano nel Paleolitico? Segna e rispondi."
     },
     "2": {
       "en": "Number the pictures and write the missing words.",
@@ -38289,7 +38416,8 @@
       "fr": "Lis le texte et complète le tableau.",
       "no": "Les teksten. Svar, og sett hendelsene i rekkefølge.",
       "fi": "Lue teksti. Täydennä ja rastita oikea vastaus.",
-      "da": "Læs teksten, skriv ordene, og sæt kryds."
+      "da": "Læs teksten, skriv ordene, og sæt kryds.",
+      "it": "Leggi la mappa degli spostamenti e rispondi."
     },
     "3": {
       "en": "Read the map, tick, and explain why people followed the reindeer.",
@@ -38297,7 +38425,8 @@
       "fr": "Raconte une journée au campement.",
       "no": "Les teksten. Forklar hvorfor folk slo seg ned ved kysten. Kryss av.",
       "fi": "Yhdistä syy ja seuraus. Kirjoita O tai V. Selitä omin sanoin.",
-      "da": "Find årsag og virkning. Træk streger, sæt ring om, og forklar."
+      "da": "Find årsag og virkning. Træk streger, sæt ring om, og forklar.",
+      "it": "Che cosa porti con te se ti sposti a piedi? Scegli e spiega."
     }
   },
   "G3-232": {
@@ -38308,7 +38437,8 @@
       "nl": "Welke letter hoort bij de gebeurtenis? Lees de tijdlijn.",
       "no": "Se på tidslinja. Skriv bokstaven, og kryss av.",
       "fi": "Etsi ajat aikajanalta. Kirjoita kirjain. Kirjoita O tai V.",
-      "da": "Find perioderne på tidslinjen, og skriv bogstavet. Sæt ring om."
+      "da": "Find perioderne på tidslinjen, og skriv bogstavet. Sæt ring om.",
+      "it": "Prima o dopo la nascita di Cristo? Cerchia e rispondi."
     },
     "2": {
       "en": "Write the letter and tick what came first.",
@@ -38317,7 +38447,8 @@
       "nl": "Reken met jaren voor en na Christus. Zet op volgorde.",
       "no": "Hva kom først? Nummerer, og regn ut årene. Kryss av.",
       "fi": "Ennen ajanlaskun alkua vai sen jälkeen? Rastita oikea.",
-      "da": "Før eller efter Kristi fødsel? Sæt ring om. Skriv, og sæt kryds."
+      "da": "Før eller efter Kristi fødsel? Sæt ring om. Skriv, og sæt kryds.",
+      "it": "Metti le date sulla linea del tempo e in ordine."
     },
     "3": {
       "en": "Work out how many years ago it was and write about a time to visit.",
@@ -38326,7 +38457,8 @@
       "nl": "Lees de tijdvakken. Zoek bij elk jaar het goede tijdvak.",
       "no": "Se på periodene i tabellen. Skriv perioden, og forklar.",
       "fi": "Laske vuosia ja numeroi tapahtumat. Perustele vastauksesi.",
-      "da": "Regn på tidslinjen. Skriv svarene, sæt ring om, og forklar."
+      "da": "Regn på tidslinjen. Skriv svarene, sæt ring om, og forklar.",
+      "it": "Più lontano o più vicino a noi? Rispondi e spiega."
     }
   },
   "G3-233": {
@@ -38335,21 +38467,24 @@
       "sv": "Kryssa vad hällristningen visar. Rita en egen.",
       "fr": "Observe la paroi et écris les lettres.",
       "no": "Hva viser bildet i berget? Trekk en strek, og kryss av.",
-      "da": "Hvilket billede er det? Træk streger. Kan du se det? Sæt ring om."
+      "da": "Hvilket billede er det? Træk streger. Kan du se det? Sæt ring om.",
+      "it": "Che cosa hanno dipinto? Unisci e rispondi."
     },
     "2": {
       "en": "Write what the carving shows. Tick what bronze is made of.",
       "sv": "Skriv vad hällristningen visar. Kryssa vad brons är gjort av.",
       "fr": "Lis et remplis la fiche de l’œuvre.",
       "no": "Les om to steder med helleristninger. Svar, og kryss av.",
-      "da": "Ser du det, eller gætter du? Sæt ring om, og skriv to sætninger."
+      "da": "Ser du det, eller gætter du? Sæt ring om, og skriv to sætninger.",
+      "it": "Con quali colori e strumenti? Leggi, unisci e rispondi."
     },
     "3": {
       "en": "Write what the carvings tell about life in the Bronze Age.",
       "sv": "Skriv vad hällristningarna berättar om livet på bronsåldern.",
       "fr": "On le sait ou on l’imagine ? Coche, puis dessine.",
       "no": "Les om helleristningene. Tegn og forklar din egen. Kryss av.",
-      "da": "Læs om stenen, og sæt kryds. Skriv, hvad du ser, og hvad du tror."
+      "da": "Læs om stenen, og sæt kryds. Skriv, hvad du ser, og hvad du tror.",
+      "it": "Vedo e penso: osserva la pittura e scrivi."
     }
   },
   "G3-234": {
@@ -40047,21 +40182,24 @@
       "sv": "Vilken väg tar luften? Skriv 1 till 4. Räkna dina andetag. Kryssa.",
       "fr": "L’air entre ou l’air sort ? Observe et coche.",
       "fi": "Minkä matkan ilma kulkee? Numeroi. Rastita sitten.",
-      "da": "Hvilken vej går luften? Skriv tal. Sæt ring om rigtigt eller forkert."
+      "da": "Hvilken vej går luften? Skriv tal. Sæt ring om rigtigt eller forkert.",
+      "it": "Guarda il disegno, scrivi le lettere e rispondi."
     },
     "2": {
       "en": "Write the letter of each part. Count your breaths twice.",
       "sv": "Skriv rätt bokstav vid varje del. Räkna dina andetag två gånger.",
       "fr": "Écris les lettres, puis termine le graphique.",
       "fi": "Numeroi, täydennä teksti ja laske hengityksesi.",
-      "da": "Se på modellen. Hvad viser delene? Skriv, og sæt kryds."
+      "da": "Se på modellen. Hvad viser delene? Skriv, og sæt kryds.",
+      "it": "Inspiro o espiro? Cerchia, poi guarda il modello."
     },
     "3": {
       "en": "Write the missing words. Count your breaths. Explain how heart and lungs work together.",
       "sv": "Skriv rätt ord. Räkna dina andetag. Förklara hur hjärtat och lungorna samarbetar.",
       "fr": "Compare la respiration et le pouls, puis explique.",
       "fi": "Lue koe. Mitä se kertoo hengityksestä? Selitä ja rastita.",
-      "da": "Læs, hvad børnene opdagede. Forklar, sæt kryds, og sæt ring om svaret."
+      "da": "Læs, hvad børnene opdagede. Forklar, sæt kryds, og sæt ring om svaret.",
+      "it": "Leggi la tabella dei respiri, confronta e spiega."
     }
   },
   "G3-024": {
@@ -40070,21 +40208,24 @@
       "sv": "Gissa, blanda och skriv vad som händer. Dra streck.",
       "no": "Hva skjer når vi blander? Prøv, trekk en strek, og kryss av.",
       "fi": "Mitä vedessä tapahtuu? Yhdistä. Ennusta, kokeile ja rastita.",
-      "da": "Hvad sker der, når vi blander? Prøv, træk en streg, og sæt ring om svaret."
+      "da": "Hvad sker der, når vi blander? Prøv, træk en streg, og sæt ring om svaret.",
+      "it": "Unisci ogni miscuglio al suo risultato. Poi rispondi."
     },
     "2": {
       "en": "Guess, mix and write what happens to four mixtures. Tick.",
       "sv": "Gissa, blanda och skriv vad som händer med fyra blandningar. Kryssa.",
       "no": "Gjett først, og prøv etterpå. Skriv det du ser, og kryss av.",
       "fi": "Lue havainnot. Mikä aine se on? Kirjoita ja rastita.",
-      "da": "Skriv først, hvad du forventer. Prøv det, og skriv, hvad du ser. Sæt kryds."
+      "da": "Skriv først, hvad du forventer. Prøv det, og skriv, hvad du ser. Sæt kryds.",
+      "it": "Si scioglie o resta separato? Segna con una X e rispondi."
     },
     "3": {
       "en": "Write a guess with a reason. Mix, write and tick.",
       "sv": "Skriv en gissning med ett skäl. Blanda, skriv och kryssa.",
       "no": "Hva kan vi få tilbake? Forklar hvordan. Kryss av.",
       "fi": "Lue kokeen tulokset. Täydennä päätelmä ja rastita. Suunnittele koe.",
-      "da": "Er der kommet et nyt stof? Sæt ring om svaret. Forklar, hvordan du ved det."
+      "da": "Er der kommet et nyt stof? Sæt ring om svaret. Forklar, hvordan du ved det.",
+      "it": "Leggi la prova del palloncino, rispondi e scrivi la relazione."
     }
   },
   "G3-025": {
@@ -40092,19 +40233,22 @@
       "en": "What do you use? Draw lines. Write 1, 2 and 3. Tick.",
       "sv": "Vad använder ni? Dra streck. Skriv 1, 2 och 3. Kryssa.",
       "fi": "Millä keinolla seoksen voi erottaa? Yhdistä ja rastita.",
-      "da": "Hvad kan skille blandingen ad? Træk en streg, og sæt ring om svaret."
+      "da": "Hvad kan skille blandingen ad? Træk en streg, og sæt ring om svaret.",
+      "it": "Quale strumento separa? Unisci e segna con una X."
     },
     "2": {
       "en": "Write 1 to 4. Write why it works. Draw the filter and the bowl.",
       "sv": "Skriv 1 till 4. Skriv varför det fungerar. Rita filtret och skålen.",
       "fi": "Numeroi työvaiheet. Mikä keino sopii? Rastita.",
-      "da": "I hvilken rækkefølge? Skriv tal. Hvad virker? Sæt kryds."
+      "da": "I hvilken rækkefølge? Skriv tal. Hvad virker? Sæt kryds.",
+      "it": "Metti in ordine i passi della prova e completa il testo."
     },
     "3": {
       "en": "Write 1 to 4 and the missing words. Plan how to take apart your own mixture.",
       "sv": "Skriv 1 till 4 och rätt ord. Planera hur ni delar upp en egen blandning.",
       "fi": "Suunnittele, miten erotat seoksen. Kirjoita vaiheet. Rastita.",
-      "da": "Lav en plan: Hvordan skiller du det ad? Skriv trinene. Sæt ring om svaret."
+      "da": "Lav en plan: Hvordan skiller du det ad? Skriv trinene. Sæt ring om svaret.",
+      "it": "Leggi il piano, rispondi e scrivi il tuo piano."
     }
   },
   "G3-026": {
@@ -46191,17 +46335,20 @@
     "1": {
       "en": "Read the text. Fill in the card with the words.",
       "fr": "Lis le texte et complète la fiche avec les mots.",
-      "da": "Læs teksten, og udfyld kortet med ordene i ordkassen. Sæt kryds."
+      "da": "Læs teksten, og udfyld kortet med ordene i ordkassen. Sæt kryds.",
+      "it": "Leggi il testo della salamandra e segna le risposte."
     },
     "2": {
       "en": "Read the text and complete the whole card.",
       "fr": "Lis le texte et complète toute la fiche.",
-      "da": "Læs teksten. Find selv ordene, og udfyld hele kortet."
+      "da": "Læs teksten. Find selv ordene, og udfyld hele kortet.",
+      "it": "Leggi e completa la carta d’identità del riccio."
     },
     "3": {
       "en": "Make the card of a living thing you have seen.",
       "fr": "Fais la fiche d’un être vivant vu près de l’école.",
-      "da": "Sammenlign to dyr. Skriv så et kort om et dyr, du selv vælger."
+      "da": "Sammenlign to dyr. Skriv så et kort om et dyr, du selv vælger.",
+      "it": "Prepara la carta di un animale che vive vicino a te."
     }
   },
   "G3-120": {
@@ -46222,17 +46369,20 @@
     "1": {
       "en": "How many legs? Tick the right column.",
       "fr": "Combien de pattes ? Observe et coche.",
-      "da": "Tæl benene, og skriv navnet. Sæt ring om rigtigt eller forkert."
+      "da": "Tæl benene, og skriv navnet. Sæt ring om rigtigt eller forkert.",
+      "it": "Quante zampe ha? Scrivi il numero e rispondi."
     },
     "2": {
       "en": "Follow the key and name the group.",
       "fr": "Suis la clé pour trouver le groupe de chaque animal.",
-      "da": "Brug nøglen: Hvilken gruppe hører dyret til? Sæt kryds."
+      "da": "Brug nøglen: Hvilken gruppe hører dyret til? Sæt kryds.",
+      "it": "Usa la chiave: rispondi alle domande e trova l’animale."
     },
     "3": {
       "en": "Read the worm jar experiment and explain.",
       "fr": "Que font les vers de terre ? Lis l’expérience et explique.",
-      "da": "Læs om forsøget med regnorme. Se på glassene. Sæt kryds, og forklar."
+      "da": "Læs om forsøget med regnorme. Se på glassene. Sæt kryds, og forklar.",
+      "it": "Metti in ordine il viaggio della foglia e scrivi."
     }
   },
   "G3-122": {
@@ -46269,15 +46419,18 @@
   "G3-124": {
     "1": {
       "en": "Is there as much water, more or less?",
-      "fr": "Autant, plus ou moins d’eau ? Coche."
+      "fr": "Autant, plus ou moins d’eau ? Coche.",
+      "it": "Leggi le caraffe, scrivi i millilitri e rispondi."
     },
     "2": {
       "en": "Read the graduated jugs. What do you notice?",
-      "fr": "Lis les verres gradués, puis conclus."
+      "fr": "Lis les verres gradués, puis conclus.",
+      "it": "Che cosa cambia con il travaso? Scrivi, cerchia e rispondi."
     },
     "3": {
       "en": "Order the containers and work with litres.",
-      "fr": "Range les récipients et calcule avec des litres."
+      "fr": "Range les récipients et calcule avec des litres.",
+      "it": "Leggi, calcola e scrivi la tua prova."
     }
   },
   "G3-125": {
@@ -46297,15 +46450,18 @@
   "G3-126": {
     "1": {
       "en": "Put the pictures in order.",
-      "fr": "Remets les images dans l’ordre."
+      "fr": "Remets les images dans l’ordre.",
+      "it": "Metti in ordine la storia di una ciliegia. Poi rispondi."
     },
     "2": {
       "en": "Order the eight stages and give their names.",
-      "fr": "Range les huit étapes et retrouve leur nom."
+      "fr": "Range les huit étapes et retrouve leur nom.",
+      "it": "Guarda la ciliegia aperta, scrivi le lettere e completa."
     },
     "3": {
       "en": "What becomes of the flower? Label and explain.",
-      "fr": "Que devient la fleur ? Écris les lettres et explique."
+      "fr": "Que devient la fleur ? Écris les lettres et explique.",
+      "it": "È un frutto o no? Cerca i semi e spiega."
     }
   },
   "G3-127": {
@@ -46313,19 +46469,22 @@
       "en": "Read the paper strips and complete the table.",
       "fr": "Lis les bandes de papier et complète.",
       "fi": "Lue taulukkoa. Väritä pylväät oikean korkuisiksi. Rastita.",
-      "da": "Læs tabellen. Farv søjlerne op til den rigtige højde. Sæt ring om svaret."
+      "da": "Læs tabellen. Farv søjlerne op til den rigtige højde. Sæt ring om svaret.",
+      "it": "Leggi il grafico: quanto è alta la pianta? Scrivi."
     },
     "2": {
       "en": "Place the points and read the graph.",
       "fr": "Place les points et relie-les, puis réponds.",
       "fi": "Lue mittaukset. Piirrä pylväät ja laske kasvu. Rastita.",
-      "da": "Læs målingerne. Tegn søjlerne, og regn. Sæt ring om svaret."
+      "da": "Læs målingerne. Tegn søjlerne, og regn. Sæt ring om svaret.",
+      "it": "Completa il grafico con i punti che mancano e rispondi."
     },
     "3": {
       "en": "Compare two plants and explain.",
       "fr": "Compare deux plantes et explique la différence.",
       "fi": "Vertaa kahta papua. Laske, selitä syy ja rastita.",
-      "da": "Sammenlign to bønner. Regn, forklar, og sæt kryds."
+      "da": "Sammenlign to bønner. Regn, forklar, og sæt kryds.",
+      "it": "Confronta due piante: una al sole e una all’ombra."
     }
   },
   "G3-128": {
@@ -46345,15 +46504,18 @@
   "G3-129": {
     "1": {
       "en": "Match the keys and what they do.",
-      "fr": "Trouve les touches et leur effet."
+      "fr": "Trouve les touches et leur effet.",
+      "it": "Guarda la tastiera: scrivi le lettere e rispondi."
     },
     "2": {
       "en": "Copy the text and tick the check list.",
-      "fr": "Corrige le texte, puis saisis-le."
+      "fr": "Corrige le texte, puis saisis-le.",
+      "it": "Trova i quattro errori e riscrivi il testo."
     },
     "3": {
       "en": "Lay out a poster and explain your choices.",
-      "fr": "Mets ton affiche en page et explique tes choix."
+      "fr": "Mets ton affiche en page et explique tes choix.",
+      "it": "Scegli il nome del file e prepara il tuo testo."
     }
   },
   "G3-130": {
@@ -46374,31 +46536,37 @@
     "1": {
       "en": "Before or after? Compare the two pictures.",
       "fr": "Avant ou après ? Compare les deux dessins.",
-      "da": "Hvad brugte bonden tingen til? Træk streger. Sæt ring om."
+      "da": "Hvad brugte bonden tingen til? Træk streger. Sæt ring om.",
+      "it": "Che cosa c’è di nuovo nel Neolitico? Unisci e rispondi."
     },
     "2": {
       "en": "Complete the text and match each object to its use.",
       "fr": "Complète le texte et relie les objets.",
-      "da": "Jæger, bonde eller begge? Sæt kryds. Skriv ordene, og sæt ring om."
+      "da": "Jæger, bonde eller begge? Sæt kryds. Skriv ordene, og sæt ring om.",
+      "it": "Causa ed effetto: leggi, unisci e rispondi."
     },
     "3": {
       "en": "Explain why storing grain changed life.",
       "fr": "Explique pourquoi stocker le grain change la vie.",
-      "da": "Hvad blev lettere, og hvad blev sværere? Skriv, og sæt ring om."
+      "da": "Hvad blev lettere, og hvad blev sværere? Skriv, og sæt ring om.",
+      "it": "Una giornata nel villaggio: racconta e spiega."
     }
   },
   "G3-132": {
     "1": {
       "en": "What was each object for? Match.",
-      "fr": "À quoi sert chaque objet ? Relie."
+      "fr": "À quoi sert chaque objet ? Relie.",
+      "it": "Che cosa aveva con sé Ötzi? Unisci e rispondi."
     },
     "2": {
       "en": "Match each clue to what it tells us.",
-      "fr": "Relie chaque indice à ce qu’il nous apprend."
+      "fr": "Relie chaque indice à ce qu’il nous apprend.",
+      "it": "Ogni oggetto è un indizio: leggi e unisci."
     },
     "3": {
       "en": "Proof or imagination? Tick, then explain.",
-      "fr": "Preuve ou imagination ? Coche, puis explique."
+      "fr": "Preuve ou imagination ? Coche, puis explique.",
+      "it": "Che cosa è successo a Ötzi? Usa «sappiamo» e «forse»."
     }
   },
   "G3-133": {
@@ -47827,33 +47995,39 @@
       "en": "",
       "nl": "Zet de stappen op volgorde. Is het waar? Kruis aan.",
       "fi": "Tutki kuvaa ja kirjoita kirjain. Numeroi veden matka hanaan. Vastaa.",
-      "da": "I hvilken rækkefølge sker det? Skriv tal. Sæt ring om rigtigt eller forkert."
+      "da": "I hvilken rækkefølge sker det? Skriv tal. Sæt ring om rigtigt eller forkert.",
+      "it": "Leggi e metti in ordine il viaggio dell’acqua. Poi rispondi."
     },
     "2": {
       "en": "Put the steps in order. Is it true? Tick.",
       "nl": "Lees de tekst. Nummer de stappen en reken met liters.",
       "fi": "Kirjoita kirjain. Yhdistä. Kirjoita O (oikein) tai V (väärin).",
-      "da": "Læs teksten. Skriv ordene, der mangler, og regn med liter."
+      "da": "Læs teksten. Skriv ordene, der mangler, og regn med liter.",
+      "it": "Unisci ogni luogo al suo lavoro, completa e rispondi."
     },
     "3": {
       "en": "Read the text. Number the steps and calculate with litres.",
       "nl": "Vergelijk de bronnen. Leg uit hoe water schoon wordt.",
       "fi": "Lue teksti ja rastita. Mieti, miksi niin on. Kirjoita.",
-      "da": "Læs tabellen om jorden, og regn. Hvem renser hvad? Sæt kryds, og forklar."
+      "da": "Læs tabellen om jorden, og regn. Hvem renser hvad? Sæt kryds, og forklar.",
+      "it": "Leggi, confronta l’acquedotto romano con il nostro e scrivi."
     }
   },
   "G3-068": {
     "1": {
       "en": "",
-      "nl": "Bekijk het hunebed. Schrijf de letter op en kruis aan."
+      "nl": "Bekijk het hunebed. Schrijf de letter op en kruis aan.",
+      "it": "Guarda il nuraghe tagliato a metà, scrivi le lettere e rispondi."
     },
     "2": {
       "en": "Look at the hunebed. Is it true? Tick.",
-      "nl": "Lees de tekst. Zet het bouwen op volgorde en kruis aan."
+      "nl": "Lees de tekst. Zet het bouwen op volgorde en kruis aan.",
+      "it": "Leggi la carta della Sardegna e metti in ordine."
     },
     "3": {
       "en": "Read the text. Put the building steps in order.",
-      "nl": "Weten we het of denken we het? Lees, kruis aan en leg uit."
+      "nl": "Weten we het of denken we het? Lees, kruis aan en leg uit.",
+      "it": "A che cosa servivano i nuraghi? Confronta tre idee."
     }
   },
   "G3-069": {
@@ -48328,17 +48502,20 @@
     "1": {
       "en": "What does this part do? Draw a line and tick.",
       "no": "Hva gjør denne delen av kroppen? Trekk en strek, og kryss av.",
-      "da": "Hvad gør denne del af kroppen? Træk en streg, og sæt ring om svaret."
+      "da": "Hvad gør denne del af kroppen? Træk en streg, og sæt ring om svaret.",
+      "it": "Quale difesa entra in azione? Unisci e rispondi."
     },
     "2": {
       "en": "Where does the defence work? Write the letter and tick.",
       "no": "Hvor er forsvaret? Skriv bokstaven, og kryss av.",
-      "da": "Hvor er det? Skriv bogstavet. Sæt ring om svaret. Ret en forkert sætning."
+      "da": "Hvor er det? Skriv bogstavet. Sæt ring om svaret. Ret en forkert sætning.",
+      "it": "Difesa fuori o dentro il corpo? Segna e completa."
     },
     "3": {
       "en": "Read what happens. Explain how the body defends itself.",
       "no": "Les hva som skjer. Forklar hvordan kroppen forsvarer seg. Trekk en strek.",
-      "da": "Læs, hvad der sker. Forklar, hvordan kroppen forsvarer sig. Sæt kryds."
+      "da": "Læs, hvad der sker. Forklar, hvordan kroppen forsvarer sig. Sæt kryds.",
+      "it": "Leggi, metti in ordine che cosa si fa e spiega."
     }
   },
   "G3-087": {
@@ -49686,15 +49863,18 @@
   "G3-049": {
     "1": {
       "en": "What is made of the tree? Match and number.",
-      "fi": "Mitä puusta tehdään? Yhdistä. Numeroi puun matka. Rastita."
+      "fi": "Mitä puusta tehdään? Yhdistä. Numeroi puun matka. Rastita.",
+      "it": "Metti in ordine il viaggio del legno e rispondi."
     },
     "2": {
       "en": "What is made of it? Who uses the forest? Match and write.",
-      "fi": "Mitä puusta tehdään? Yhdistä ja numeroi. Kuka käyttää metsää? Kirjoita."
+      "fi": "Mitä puusta tehdään? Yhdistä ja numeroi. Kuka käyttää metsää? Kirjoita.",
+      "it": "Unisci l’albero al suo prodotto, completa e rispondi."
     },
     "3": {
       "en": "Number the way of the wood. What do two users want? Explain.",
-      "fi": "Numeroi puun matka. Rastita. Mitä metsän käyttäjät toivovat? Kirjoita."
+      "fi": "Numeroi puun matka. Rastita. Mitä metsän käyttäjät toivovat? Kirjoita.",
+      "it": "Che cosa dà il bosco? Scegli, spiega e scrivi una tua idea."
     }
   },
   "G3-050": {
@@ -49715,31 +49895,37 @@
     "1": {
       "en": "Which month is it? Write the letter. Check a box.",
       "fi": "Mikä kuukausi on missäkin kohdassa? Kirjoita kirjain. Rastita.",
-      "da": "Hvor er Jorden på det tidspunkt? Skriv bogstavet. Sæt ring om svaret."
+      "da": "Hvor er Jorden på det tidspunkt? Skriv bogstavet. Sæt ring om svaret.",
+      "it": "Estate o inverno? Guarda il Sole e l’ombra e rispondi."
     },
     "2": {
       "en": "Write the letters. Color the half of Earth that is lit.",
       "fi": "Kirjoita kirjaimet. Väritä Maan valoisa puoli.",
-      "da": "Hvilket sted passer sætningen til? Skriv bogstavet. Farv Jordens lyse side."
+      "da": "Hvilket sted passer sætningen til? Skriv bogstavet. Farv Jordens lyse side.",
+      "it": "Guarda le due Terre, scrivi le lettere e completa."
     },
     "3": {
       "en": "Compare the pictures and calculate. Correct the wrong idea.",
       "fi": "Vertaa kuvia ja laske. Korjaa väärä ajatus ja selitä.",
-      "da": "Sammenlign juni og december, og regn. Ret en forkert forklaring."
+      "da": "Sammenlign juni og december, og regn. Ret en forkert forklaring.",
+      "it": "Vero o falso? Rispondi e spiega con la torcia."
     }
   },
   "G3-164": {
     "1": {
       "en": "Color the three minerals of granite. What is the rock like?",
-      "fi": "Väritä graniitin kolme mineraalia. Millainen kivi on? Rastita."
+      "fi": "Väritä graniitin kolme mineraalia. Millainen kivi on? Rastita.",
+      "it": "Unisci ogni roccia alla sua descrizione. Poi rispondi."
     },
     "2": {
       "en": "Color the minerals and write their names. Sort the rocks.",
-      "fi": "Väritä mineraalit ja kirjoita nimet. Lajittele kivet."
+      "fi": "Väritä mineraalit ja kirjoita nimet. Lajittele kivet.",
+      "it": "Leggi la tabella delle prove e scopri quale roccia è."
     },
     "3": {
       "en": "Check the signs of each rock. Explain how a boulder traveled.",
-      "fi": "Rastita kivien merkit. Selitä siirtolohkareen matka."
+      "fi": "Rastita kivien merkit. Selitä siirtolohkareen matka.",
+      "it": "Unisci la roccia al suo uso, spiega e descrivi il tuo sasso."
     }
   },
   "G3-165": {
@@ -49760,17 +49946,20 @@
     "1": {
       "en": "Sort weather and climate. Read the graph.",
       "fi": "Onko se säätä vai ilmastoa? Rastita. Lue kaaviota ja vastaa.",
-      "da": "Er det vejr eller klima? Sæt kryds. Læs diagrammet, og svar."
+      "da": "Er det vejr eller klima? Sæt kryds. Læs diagrammet, og svar.",
+      "it": "È tempo o è clima? Cerchia e rispondi."
     },
     "2": {
       "en": "Sort, read the graph and match who does what.",
       "fi": "Lajittele. Lue kaaviota ja vastaa. Yhdistä, kuka tekee mitä.",
-      "da": "Er det vejr eller klima? Sæt kryds. Læs diagrammet, og svar. Træk en streg."
+      "da": "Er det vejr eller klima? Sæt kryds. Læs diagrammet, og svar. Træk en streg.",
+      "it": "Leggi la storia della Marmolada, metti in ordine e rispondi."
     },
     "3": {
       "en": "Compare two periods and write one act with a reason.",
       "fi": "Vertaa kahta ajanjaksoa. Rastita. Kirjoita oma teko ja syy.",
-      "da": "Sammenlign to perioder, og regn. Forklar vejr og klima. Skriv et råd."
+      "da": "Sammenlign to perioder, og regn. Forklar vejr og klima. Skriv et råd.",
+      "it": "Ordina le cause, scegli due azioni e spiega perché aiutano."
     }
   },
   "K-542": {
@@ -49937,15 +50126,18 @@
   "G3-188": {
     "1": {
       "en": "Write the letters and tell what you see. Do you see it or suppose it? Tick.",
-      "fi": "Kirjoita kirjain ja kerro. Näetkö vai arveletko? Rastita."
+      "fi": "Kirjoita kirjain ja kerro. Näetkö vai arveletko? Rastita.",
+      "it": "Che cosa hanno inciso? Unisci e rispondi."
     },
     "2": {
       "en": "Find six pictures. Do you see it or suppose it? Tick.",
-      "fi": "Etsi kuusi kuvaa. Näetkö vai arveletko? Rastita."
+      "fi": "Etsi kuusi kuvaa. Näetkö vai arveletko? Rastita.",
+      "it": "Ogni figura racconta qualcosa: leggi e unisci."
     },
     "3": {
       "en": "What does a researcher see? Tick. Write the letters and two questions.",
-      "fi": "Mitä tutkija näkee? Rastita. Kirjoita kirjaimet ja kysymyksiä."
+      "fi": "Mitä tutkija näkee? Rastita. Kirjoita kirjaimet ja kysymyksiä.",
+      "it": "Scrivi un messaggio con cinque segni e spiega."
     }
   },
   "G3-189": {
@@ -51638,6 +51830,90 @@
     "3": {
       "en": "What does homeland mean to me? Mark, write and draw.",
       "it": "Che cos’è la Patria per me? Leggi, segna e scrivi."
+    }
+  },
+  "G3-255": {
+    "1": {
+      "en": "Read the jug before and after and answer.",
+      "it": "Leggi la caraffa prima e dopo. Scrivi i millilitri e rispondi."
+    },
+    "2": {
+      "en": "Complete the table, calculate the difference and compare.",
+      "it": "Completa la tabella, calcola la differenza e rispondi."
+    },
+    "3": {
+      "en": "Read the experiment, answer and explain why the water rises.",
+      "it": "Leggi la prova, rispondi e spiega perché l’acqua sale."
+    }
+  },
+  "G3-256": {
+    "1": {
+      "en": "Read the scale of the dynamometer and answer.",
+      "it": "Leggi la scala del dinamometro e rispondi."
+    },
+    "2": {
+      "en": "Read the table, draw the bars and answer.",
+      "it": "Leggi la tabella, disegna il grafico e rispondi."
+    },
+    "3": {
+      "en": "Read the trial, answer and explain where less force is needed.",
+      "it": "Leggi la prova, rispondi e spiega dove serve meno forza."
+    }
+  },
+  "G3-257": {
+    "1": {
+      "en": "Read the clay tablet and count.",
+      "it": "Leggi la tavoletta di argilla e conta."
+    },
+    "2": {
+      "en": "Put the steps of writing in order and match.",
+      "it": "Come nasce la scrittura? Metti in ordine e unisci."
+    },
+    "3": {
+      "en": "Write a message without letters and explain.",
+      "it": "Scrivi un messaggio senza lettere e spiega che cosa si perde."
+    }
+  },
+  "G3-258": {
+    "1": {
+      "en": "Match each writing with its material.",
+      "it": "Quale scrittura è? Unisci e rispondi."
+    },
+    "2": {
+      "en": "Read and complete the table.",
+      "it": "Leggi e completa la tabella delle tre scritture."
+    },
+    "3": {
+      "en": "Write without vowels and explain.",
+      "it": "Prova a scrivere senza vocali e spiega."
+    }
+  },
+  "G3-259": {
+    "1": {
+      "en": "Read the map of the great rivers.",
+      "it": "Leggi la carta dei grandi fiumi e scrivi le lettere."
+    },
+    "2": {
+      "en": "Read, complete the table and put the year in order.",
+      "it": "Leggi, completa la tabella e ordina l’anno del contadino."
+    },
+    "3": {
+      "en": "Compare the two peoples in full sentences.",
+      "it": "Confronta Sumeri ed Egizi: usa «invece»."
+    }
+  },
+  "G3-270": {
+    "1": {
+      "en": "Who are they? Read and match.",
+      "it": "Chi sono? Leggi e unisci."
+    },
+    "2": {
+      "en": "Draw the route, circle and answer.",
+      "it": "Disegna la rotta, cerchia e rispondi."
+    },
+    "3": {
+      "en": "Fact or legend? Decide and write.",
+      "it": "Fatto o leggenda? Decidi e scrivi."
     }
   }
 }

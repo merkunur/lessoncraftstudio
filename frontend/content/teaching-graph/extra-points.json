@@ -13745,6 +13745,48 @@
    "strand": "Social Studies",
    "code": "READINESS:made-in-italy-research",
    "skill": "Read product cards and carry out a small research on a thing made in Italy, with the source"
+  },
+  {
+   "tp": "3:water-rises-when-immersed",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "READINESS:water-rises-when-immersed",
+   "skill": "Read a measuring jug before and after a solid goes in, find the volume of the solid as the difference, and explain that the solid takes the place of the water whatever its shape"
+  },
+  {
+   "tp": "3:dynamometer",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "READINESS:dynamometer",
+   "skill": "Read a home-made dynamometer, compare the force needed to lift a box and to pull it over different floors, and explain what must stay the same in the trials"
+  },
+  {
+   "tp": "3:why-people-write",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:why-people-write",
+   "skill": "Tell why people began to write: from tokens and drawings on clay to signs for quantities, laws and stories, and why history begins with writing"
+  },
+  {
+   "tp": "3:kinds-of-writing",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:kinds-of-writing",
+   "skill": "Compare cuneiform, hieroglyphs and the Phoenician alphabet: who wrote, on what, with how many signs, and where our letters come from"
+  },
+  {
+   "tp": "3:river-civilisations",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:river-civilisations",
+   "skill": "Compare the Sumerians between the Tigris and the Euphrates with the Egyptians on the Nile: river, king, buildings, writing, and why cities grew by rivers"
+  },
+  {
+   "tp": "3:peoples-of-the-sea",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:peoples-of-the-sea",
+   "skill": "Tell Cretans, Phoenicians and Hebrews apart by place, works and what they left, and follow the trade route of a Phoenician ship"
   }
  ]
 }

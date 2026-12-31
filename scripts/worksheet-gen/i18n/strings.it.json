@@ -8570,5 +8570,335 @@
     "title": "Tipi di carte geografiche: scheda classe terza",
     "instruction": "Guarda le carte. Quale mi serve? Unisci e segna.",
     "printTitle": "Tipi di carte geografiche: scheda classe terza"
+  },
+  "G3-023": {
+    "title": "La respirazione: il viaggio dell’aria",
+    "instruction": "Guarda il disegno, scrivi le lettere e rispondi.",
+    "printTitle": "La respirazione: il viaggio dell’aria"
+  },
+  "G3-024": {
+    "title": "Miscugli e soluzioni: che cosa si scioglie?",
+    "instruction": "Unisci ogni miscuglio al suo risultato. Poi rispondi.",
+    "printTitle": "Miscugli e soluzioni: che cosa si scioglie?"
+  },
+  "G3-025": {
+    "title": "Separare un miscuglio: quale strumento serve?",
+    "instruction": "Quale strumento separa? Unisci e segna con una X.",
+    "printTitle": "Separare un miscuglio: quale strumento serve?"
+  },
+  "G3-049": {
+    "title": "Legno, carta e sughero: che cosa ci dà il bosco?",
+    "instruction": "Metti in ordine il viaggio del legno e rispondi.",
+    "printTitle": "Legno, carta e sughero: che cosa ci dà il bosco?"
+  },
+  "G3-067": {
+    "title": "L’acquedotto: come arriva l’acqua in casa",
+    "instruction": "Leggi e metti in ordine il viaggio dell’acqua. Poi rispondi.",
+    "printTitle": "L’acquedotto: come arriva l’acqua in casa"
+  },
+  "G3-068": {
+    "title": "I nuraghi: torri di pietra della Sardegna",
+    "instruction": "Guarda il nuraghe tagliato a metà, scrivi le lettere e rispondi.",
+    "printTitle": "I nuraghi: torri di pietra della Sardegna"
+  },
+  "G3-082": {
+    "title": "Perché cambiano le stagioni?",
+    "instruction": "Estate o inverno? Guarda il Sole e l’ombra e rispondi."
+  },
+  "G3-086": {
+    "title": "Le difese del corpo contro i microbi",
+    "instruction": "Quale difesa entra in azione? Unisci e rispondi."
+  },
+  "G3-119": {
+    "title": "Ricerca sugli animali: la carta d’identità",
+    "instruction": "Leggi il testo della salamandra e segna le risposte.",
+    "printTitle": "Ricerca sugli animali: la carta d’identità"
+  },
+  "G3-121": {
+    "title": "Gli animali del suolo: chi vive sotto le foglie?",
+    "instruction": "Quante zampe ha? Scrivi il numero e rispondi.",
+    "printTitle": "Gli animali del suolo: chi vive sotto le foglie?"
+  },
+  "G3-124": {
+    "title": "Il volume dei liquidi: ml, litri e travasi",
+    "instruction": "Leggi le caraffe, scrivi i millilitri e rispondi.",
+    "printTitle": "Il volume dei liquidi: ml, litri e travasi"
+  },
+  "G3-126": {
+    "title": "Come nasce una ciliegia? Il frutto e le sue parti",
+    "instruction": "Metti in ordine la storia di una ciliegia. Poi rispondi.",
+    "printTitle": "Come nasce una ciliegia? Il frutto e le sue parti"
+  },
+  "G3-127": {
+    "title": "La crescita di una pianta di fagiolo: il grafico",
+    "instruction": "Leggi il grafico: quanto è alta la pianta? Scrivi."
+  },
+  "G3-129": {
+    "title": "I tasti del computer e come salvare un file",
+    "instruction": "Guarda la tastiera: scrivi le lettere e rispondi.",
+    "printTitle": "I tasti del computer e come salvare un file"
+  },
+  "G3-131": {
+    "title": "Il Neolitico: i primi agricoltori",
+    "instruction": "Che cosa c’è di nuovo nel Neolitico? Unisci e rispondi.",
+    "printTitle": "Il Neolitico: i primi agricoltori"
+  },
+  "G3-132": {
+    "title": "Ötzi, l’uomo venuto dal ghiaccio",
+    "instruction": "Che cosa aveva con sé Ötzi? Unisci e rispondi."
+  },
+  "G3-164": {
+    "title": "Le rocce: granito, marmo, tufo e ossidiana",
+    "instruction": "Unisci ogni roccia alla sua descrizione. Poi rispondi.",
+    "printTitle": "Le rocce: granito, marmo, tufo e ossidiana"
+  },
+  "G3-166": {
+    "title": "Il clima cambia: la storia di un ghiacciaio",
+    "instruction": "È tempo o è clima? Cerchia e rispondi.",
+    "printTitle": "Il clima cambia: la storia di un ghiacciaio"
+  },
+  "G3-188": {
+    "title": "Le incisioni rupestri della Valcamonica",
+    "instruction": "Che cosa hanno inciso? Unisci e rispondi."
+  },
+  "G3-203": {
+    "title": "Leve e ingranaggi: come funzionano",
+    "instruction": "È una leva o un ingranaggio? Segna con una X e rispondi.",
+    "printTitle": "Leve e ingranaggi: come funzionano"
+  },
+  "G3-213": {
+    "title": "Riconoscere le piante del prato con una chiave",
+    "instruction": "Segui la chiave, unisci ogni pianta al suo nome e rispondi."
+  },
+  "G3-214": {
+    "title": "I segnali stradali per chi va in bici",
+    "instruction": "Che cosa dice il segnale? Unisci e rispondi."
+  },
+  "G3-215": {
+    "title": "Lo scheletro e i muscoli: come ci muoviamo",
+    "instruction": "Guarda lo scheletro, scrivi le lettere e rispondi.",
+    "printTitle": "Lo scheletro e i muscoli: come ci muoviamo"
+  },
+  "G3-216": {
+    "title": "Il battito del cuore: a riposo e dopo la corsa",
+    "instruction": "Calcola i battiti in un minuto. Poi rispondi.",
+    "printTitle": "Il battito del cuore: a riposo e dopo la corsa"
+  },
+  "G3-217": {
+    "title": "La digestione: il viaggio di un boccone",
+    "instruction": "Guarda il disegno, scrivi le lettere e rispondi.",
+    "printTitle": "La digestione: il viaggio di un boccone"
+  },
+  "G3-220": {
+    "title": "Gli italiani nello spazio: linea del tempo",
+    "instruction": "Metti in ordine i viaggi nello spazio e rispondi.",
+    "printTitle": "Gli italiani nello spazio: linea del tempo"
+  },
+  "G3-222": {
+    "title": "Se… allora…: le macchine e i programmi",
+    "instruction": "Che cosa fa la macchina? Unisci e rispondi.",
+    "printTitle": "Se… allora…: le macchine e i programmi"
+  },
+  "G3-225": {
+    "title": "La costa rocciosa: chi vive tra le onde?",
+    "instruction": "Chi vive sulla scogliera? Unisci e rispondi.",
+    "printTitle": "La costa rocciosa: chi vive tra le onde?"
+  },
+  "G3-230": {
+    "title": "L’evoluzione dell’uomo: i primi uomini",
+    "instruction": "A che cosa serve il fuoco? Unisci e rispondi.",
+    "printTitle": "L’evoluzione dell’uomo: i primi uomini"
+  },
+  "G3-231": {
+    "title": "Il Paleolitico: cacciatori, raccoglitori, nomadi",
+    "instruction": "Che cosa mangiavano nel Paleolitico? Segna e rispondi.",
+    "printTitle": "Il Paleolitico: cacciatori, raccoglitori, nomadi"
+  },
+  "G3-232": {
+    "title": "Avanti Cristo e dopo Cristo: le date",
+    "instruction": "Prima o dopo la nascita di Cristo? Cerchia e rispondi.",
+    "printTitle": "Avanti Cristo e dopo Cristo: le date"
+  },
+  "G3-233": {
+    "title": "L’arte rupestre: le grotte dipinte",
+    "instruction": "Che cosa hanno dipinto? Unisci e rispondi.",
+    "printTitle": "L’arte rupestre: le grotte dipinte"
+  },
+  "G3-255": {
+    "title": "L’acqua sale: il volume di un sasso",
+    "instruction": "Leggi la caraffa prima e dopo. Scrivi i millilitri e rispondi.",
+    "printTitle": "L’acqua sale: il volume di un sasso"
+  },
+  "G3-256": {
+    "title": "Il dinamometro: quanta forza serve?",
+    "instruction": "Leggi la scala del dinamometro e rispondi.",
+    "printTitle": "Il dinamometro: quanta forza serve?"
+  },
+  "G3-257": {
+    "title": "La nascita della scrittura: perché si scrive?",
+    "instruction": "Leggi la tavoletta di argilla e conta.",
+    "printTitle": "La nascita della scrittura: perché si scrive?"
+  },
+  "G3-258": {
+    "title": "Cuneiforme, geroglifici, alfabeto fenicio",
+    "instruction": "Quale scrittura è? Unisci e rispondi.",
+    "printTitle": "Cuneiforme, geroglifici, alfabeto fenicio"
+  },
+  "G3-259": {
+    "title": "Sumeri ed Egizi: le civiltà dei fiumi",
+    "instruction": "Leggi la carta dei grandi fiumi e scrivi le lettere.",
+    "printTitle": "Sumeri ed Egizi: le civiltà dei fiumi"
+  },
+  "G3-270": {
+    "title": "Civiltà del Mediterraneo: Cretesi, Fenici, Ebrei",
+    "instruction": "Chi sono? Leggi e unisci.",
+    "printTitle": "Civiltà del Mediterraneo: Cretesi, Fenici, Ebrei"
+  },
+  "G3-417": {
+    "title": "Il lavoro dello storico e dell’archeologo",
+    "instruction": "Chi fa che cosa? Unisci e rispondi."
+  },
+  "G3-418": {
+    "title": "La preistoria nei film: vero o inventato?",
+    "instruction": "Guarda la scena del film e segna i due errori.",
+    "printTitle": "La preistoria nei film: vero o inventato?"
+  },
+  "G3-419": {
+    "title": "Leggere l’etichetta degli alimenti",
+    "instruction": "Leggi l’etichetta e rispondi alle domande."
+  },
+  "G3-428": {
+    "title": "Come funziona una torcia elettrica?",
+    "instruction": "Guarda la torcia aperta: scrivi le lettere e rispondi."
+  },
+  "G3-583": {
+    "title": "L’attrito: quale superficie frena di più?",
+    "instruction": "Leggi la tabella della prova e rispondi."
+  },
+  "G3-585": {
+    "title": "Quali metalli attira la calamita? Esperimento",
+    "instruction": "La calamita lo attira? Segna con una X e rispondi."
+  },
+  "G3-598": {
+    "title": "Il mimetismo: gli animali che si nascondono",
+    "instruction": "Trova gli animali nascosti e unisci."
+  },
+  "G3-600": {
+    "title": "I fossili: che cosa sono e come si formano",
+    "instruction": "È un fossile? Segna con una X e rispondi."
+  },
+  "G3-604": {
+    "title": "Sonno e schermi: confronto due serate",
+    "instruction": "Leggi le due serate, calcola le ore di sonno e rispondi.",
+    "printTitle": "Sonno e schermi: confronto due serate"
+  },
+  "G3-607": {
+    "title": "Il piano di fuga in caso di incendio",
+    "instruction": "Guarda la pianta della casa, disegna la via e rispondi.",
+    "printTitle": "Il piano di fuga in caso di incendio"
+  },
+  "G3-713": {
+    "title": "La rete alimentare del bosco",
+    "instruction": "Chi mangia chi? Forma la catena e rispondi."
+  },
+  "G3-719": {
+    "title": "Gli stati della materia e i passaggi di stato",
+    "instruction": "Unisci ogni fatto al nome del passaggio di stato. Poi rispondi.",
+    "printTitle": "Gli stati della materia e i passaggi di stato"
+  },
+  "G3-721": {
+    "title": "Risparmiare acqua: conto i litri",
+    "instruction": "Leggi la tabella dei litri, metti in ordine e rispondi.",
+    "printTitle": "Risparmiare acqua: conto i litri"
+  },
+  "G3-722": {
+    "title": "I poli della calamita e la bussola",
+    "instruction": "Si attirano o si respingono? Segna con una X e rispondi."
+  },
+  "G3-723": {
+    "title": "Il circuito elettrico: si accende o no?",
+    "instruction": "Segui i fili: la lampadina si accende? Rispondi.",
+    "printTitle": "Il circuito elettrico: si accende o no?"
+  },
+  "G3-724": {
+    "title": "I pericoli della corrente elettrica",
+    "instruction": "È sicuro o pericoloso? Cerchia e rispondi."
+  },
+  "G3-725": {
+    "title": "Fonti di energia rinnovabili e non rinnovabili",
+    "instruction": "Da dove viene l’energia? Unisci e rispondi.",
+    "printTitle": "Fonti di energia rinnovabili e non rinnovabili"
+  },
+  "G3-731": {
+    "title": "La bici in regola: che cosa serve?",
+    "instruction": "Unisci ogni parte al suo nome e rispondi.",
+    "printTitle": "La bici in regola: che cosa serve?"
+  },
+  "G3-732": {
+    "title": "Prevedere i pericoli del traffico in bici",
+    "instruction": "Dov’è il pericolo? Rispondi."
+  },
+  "G3-733": {
+    "title": "Anno, decennio, secolo, millennio",
+    "instruction": "Quanti anni dura? Unisci e calcola.",
+    "printTitle": "Anno, decennio, secolo, millennio"
+  },
+  "G3-734": {
+    "title": "Paleolitico e Neolitico a confronto",
+    "instruction": "Paleolitico o Neolitico? Segna e rispondi.",
+    "printTitle": "Paleolitico e Neolitico a confronto"
+  },
+  "G3-735": {
+    "title": "Fonti storiche: scritte, orali, visive, materiali",
+    "instruction": "Di quale tipo è ogni fonte? Unisci e rispondi.",
+    "printTitle": "Fonti storiche: scritte, orali, visive, materiali"
+  },
+  "G3-736": {
+    "title": "Le grandi invenzioni sulla linea del tempo",
+    "instruction": "Che cosa viene prima? Metti in ordine tre invenzioni."
+  },
+  "G3-861": {
+    "title": "Confrontare le fonti: chi le ha fatte?",
+    "instruction": "Tre fonti sulla stessa festa: chi le ha fatte? Leggi e unisci.",
+    "printTitle": "Confrontare le fonti: chi le ha fatte?"
+  },
+  "G3-864": {
+    "title": "I dati del tempo: tabella e grafico",
+    "instruction": "Leggi il grafico, scrivi le temperature e rispondi.",
+    "printTitle": "I dati del tempo: tabella e grafico"
+  },
+  "G3-886": {
+    "title": "L’inquinamento dell’acqua: dove si butta?",
+    "instruction": "Dove si porta? Unisci con una linea e rispondi.",
+    "printTitle": "L’inquinamento dell’acqua: dove si butta?"
+  },
+  "G3-887": {
+    "title": "Piccole ferite: il primo soccorso",
+    "instruction": "Che cosa è successo? Che cosa serve? Unisci e rispondi.",
+    "printTitle": "Piccole ferite: il primo soccorso"
+  },
+  "G3-904": {
+    "title": "Le previsioni del tempo e l’allerta meteo",
+    "instruction": "Unisci ogni simbolo alla parola, leggi le previsioni e rispondi.",
+    "printTitle": "Le previsioni del tempo e l’allerta meteo"
+  },
+  "G3-916": {
+    "title": "Il Sole, la Terra e la Luna: un modello",
+    "instruction": "Chi fa il Sole, chi la Terra, chi la Luna? Scrivi e rispondi.",
+    "printTitle": "Il Sole, la Terra e la Luna: un modello"
+  },
+  "G3-922": {
+    "title": "La Terra cambia: vulcani, frane e fiumi",
+    "instruction": "Cambia piano o all’improvviso? Cerchia e rispondi.",
+    "printTitle": "La Terra cambia: vulcani, frane e fiumi"
+  },
+  "G3-924": {
+    "title": "Come passano l’inverno gli animali?",
+    "instruction": "Chi parte, chi dorme, chi resta attivo? Segna con una X."
+  },
+  "G3-928": {
+    "title": "Il lupo e il cane: somiglianze e differenze",
+    "instruction": "Lupo o cane? Segna con una X e rispondi.",
+    "printTitle": "Il lupo e il cane: somiglianze e differenze"
   }
 }

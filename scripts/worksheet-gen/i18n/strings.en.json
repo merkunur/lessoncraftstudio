@@ -14709,5 +14709,29 @@
   "G3-273": {
     "title": "Coat of Arms, Flag and Homeland (Italian)",
     "instruction": "Three circles: where does each symbol belong?"
+  },
+  "G3-255": {
+    "title": "The water rises: the volume of a stone (Italian)",
+    "instruction": "Read the jug before and after and answer."
+  },
+  "G3-256": {
+    "title": "The home-made dynamometer: how much force? (Italian)",
+    "instruction": "Read the scale of the dynamometer and answer."
+  },
+  "G3-257": {
+    "title": "The Birth of Writing: Why Do People Write? (Italian)",
+    "instruction": "Read the clay tablet and count."
+  },
+  "G3-258": {
+    "title": "Cuneiform, Hieroglyphs and the Phoenician Alphabet (Italian)",
+    "instruction": "Match each writing with its material."
+  },
+  "G3-259": {
+    "title": "Sumerians and Egyptians: The River Civilizations (Italian)",
+    "instruction": "Read the map of the great rivers."
+  },
+  "G3-270": {
+    "title": "Mediterranean Civilizations: Cretans, Phoenicians, Hebrews (Italian)",
+    "instruction": "Who are they? Read and match."
   }
 }

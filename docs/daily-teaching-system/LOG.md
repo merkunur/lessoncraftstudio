@@ -2987,6 +2987,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-31 (3): standards pages for Google in English only
+- 1,573 Common Core pages in 11 languages brought 94 visitors from a search in half a year, 26 of them outside English. The ten other languages are noindex and out of the sitemap (30,286 to 28,854 pages for Google); visitors still open them.
+- The English ones show what children do, the lessons that teach the code and more worksheets, read from the live units; about 1,200 English worksheet pages link to them. Rule 6 of `seo-rules-gate.js` keeps it so. Record: `docs/claude-md/seo-standard-and-landings.md` round 4.
+- With the next release: own title and text for the English list, the path link to it, two activity codes the right way round.
+- Trap: the live worksheet landings are the static files of `render-landing-html.js`; a change in the Next page alone is not seen.
+
 ## 2026-12-31 (2): Italian mathematics for class 2 live (29 types, 435 sheets); Google round 3
 
 - it-mat-2 (PM2a): 15 musts, 48 shoulds, one fix round, gate of 2,289,767 checks with 59 poisons, 18 sheets solved by the lead: no fault. Three new points. Italian now: 418 types, 6,555 sheets. it-mat-3 (PM2b, 52 types) is at its gate.

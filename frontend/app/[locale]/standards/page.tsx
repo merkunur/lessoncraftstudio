@@ -56,6 +56,15 @@ interface PageParams {
   locale: string;
 }
 
+/** the English list is for search: its own words (31 Dec 2026) */
+const EN_LIST = {
+  title: 'Common Core Standards K-3: Lessons, Worksheets & Activities by Code',
+  description: 'Common Core math and ELA standards for kindergarten through 3rd grade, listed by code. Open a code to see what children do, the lessons that teach it, and its worksheets.',
+  h1: 'Common Core Standards by Code, Kindergarten to Grade 3',
+  lead: 'Open a code to see what children do, the lessons that teach it, and the worksheets and activities that go with it. The number beside a code is the number of interactive activities.',
+  checklists: 'For one grade and subject at a time, see the standards checklists.',
+};
+
 export function generateStaticParams(): PageParams[] {
   return TOPIC_ENABLED_LOCALES.map((locale) => ({ locale }));
 }
@@ -70,14 +79,17 @@ export async function generateMetadata({
   const framework = FRAMEWORK_BY_LOCALE[locale] || FRAMEWORK_BY_LOCALE.en;
 
   const url = canonicalUrl(localePath(locale, 'standards'));
-  const title = `${t('standardsBreadcrumb')} — ${framework}`;
+  const own = locale === 'en' ? EN_LIST : null;
+  const title = own ? own.title : `${t('standardsBreadcrumb')} — ${framework}`;
 
   return {
     title,
+    ...(own ? { description: own.description } : {}),
     /* no hreflang: only the English list is for search (lib/standards.ts) */
     alternates: { canonical: url },
     openGraph: {
       title,
+      ...(own ? { description: own.description } : {}),
       type: 'website',
       url,
       siteName: 'LessonCraftStudio',
@@ -156,12 +168,17 @@ export default async function StandardsIndexPage({
         />
         <header className="mb-8 md:mb-12 text-center">
           <h1 className="font-display font-bold text-3xl md:text-4xl text-teal-800 leading-tight mb-3">
-            {t('standardsBreadcrumb')}
+            {locale === 'en' ? EN_LIST.h1 : t('standardsBreadcrumb')}
           </h1>
           <p className="text-sm md:text-base text-stone-700 max-w-2xl mx-auto leading-relaxed">
             {/* the codes listed below are Common Core codes: say so beside the national framework (2026-12-23) */}
-            {locale === 'en' ? framework : `${framework} · Common Core`}
+            {locale === 'en' ? EN_LIST.lead : `${framework} · Common Core`}
           </p>
+          {locale === 'en' && (
+            <p className="mt-2 text-sm md:text-base">
+              <Link href="/en/curriculum" className="text-teal-800 underline hover:text-teal-900">{EN_LIST.checklists}</Link>
+            </p>
+          )}
         </header>
 
         {grades.map((grade) => {

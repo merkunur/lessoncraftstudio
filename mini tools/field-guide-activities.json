@@ -5,7 +5,7 @@
     "task_template": "field-guide",
     "alignment": {
       "framework": "CCSS",
-      "code": "1.RI.5",
+      "code": "RI.1.5",
       "grade": "1",
       "strand": "Reading: Informational Text"
     },
@@ -55,7 +55,7 @@
       "fi": "Etsivä Deweyn luontokirja – etsi tietoa kirjan apuvälineillä (1. luokka)"
     },
     "page_intro": {
-      "en": "Help Detective Dewey find lost facts! Read the book's own tools — the table of contents, headings, glossary, and labeled pictures — to locate the answer, never by guessing. A Grade 1 reading activity aligned to Common Core 1.RI.5: know and use text features to locate key facts.",
+      "en": "Help Detective Dewey find lost facts! Read the book's own tools — the table of contents, headings, glossary, and labeled pictures — to locate the answer, never by guessing. A Grade 1 reading activity aligned to Common Core RI.1.5: know and use text features to locate key facts.",
       "de": "Textmerkmale nutzen: Hilf Detektiv Dewey, im Sachbuch Informationen zu finden – mit Inhaltsverzeichnis, Glossar und Überschrift. Interaktiv, Klasse 2.",
       "fr": "Avec le détective Dewey, votre enfant apprend à se repérer dans un texte documentaire et à y trouver une information. À chaque énigme, il utilise les vrais outils du livre — le sommaire, le glossaire, les titres, l'index, un schéma légendé — pour répondre à la question posée. Les créatures de ce carnet sont imaginaires, alors on ne peut pas deviner : il faut ouvrir le bon outil et le lire. Une activité interactive, qui se joue directement dans le navigateur, sans minuteur et sans score. Alignée sur les programmes officiels de l'école.",
       "es": "Actividad en línea de 2.º de primaria: usa el índice, el glosario y los títulos de un libro informativo para localizar información.",

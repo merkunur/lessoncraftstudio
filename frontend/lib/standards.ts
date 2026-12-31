@@ -37,8 +37,8 @@ import { getUnits, paperHref } from './units';
  */
 export const STANDARDS_SEARCH_LOCALES: readonly string[] = ['en'];
 
-/** a code in the order the standards print it: RI.1.5, never 1.RI.5 (two activities carry it the wrong way round) */
-const officialCode = (code: string) => code.replace(/^([K\d])\.(RL|RI|RF|W|SL|L)\./, '$2.$1.');
+/** a code in the order the standards print it: RI.1.5, never 1.RI.5 (two activities carried it the wrong way round until 31 Dec 2026) */
+export const officialCode = (code: string) => code.replace(/^([K\d])\.(RL|RI|RF|W|SL|L)\./, '$2.$1.');
 export const isStandardForSearch = (locale: string, code: string) =>
   STANDARDS_SEARCH_LOCALES.includes(locale) && officialCode(code) === code;
 

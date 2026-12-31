@@ -1,11 +1,11 @@
 {
- "captured": "2026-12-31T00:36:30.952Z",
+ "captured": "2026-12-31T01:21:40.896Z",
  "via": "origin 127.0.0.1",
  "shards": {
   "/sitemap/0.xml": 182,
   "/sitemap/1.xml": 170,
   "/sitemap/2.xml": 952,
-  "/sitemap/3.xml": 7229,
+  "/sitemap/3.xml": 5797,
   "/sitemap/4.xml": 4607,
   "/sitemap/5.xml": 4382,
   "/sitemap/6.xml": 4460,
@@ -1670,26 +1670,13 @@
    "status": 200,
    "location": null,
    "title": "Free L.K.1.F Activities &amp; Worksheets in 11 Languages · LessonCraftStudio",
-   "description": "Free K-3 interactive activities and printable worksheets aligned to Common Core State Standard L.K.1.F (Language). Available in 11 languages.",
+   "description": "L.K.1.F: Children say a complete sentence about a picture, make it longer with words that tell where or when (The dog plays in the rain.), and write the…",
    "canonical": "https://www.lessoncraftstudio.com/en/standards/L.K.1.F",
    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "L.K.1.F — Free Activities &amp; Worksheets",
-   "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/standards/L.K.1.F",
-    "de https://www.lessoncraftstudio.com/de/standards/L.K.1.F",
-    "en https://www.lessoncraftstudio.com/en/standards/L.K.1.F",
-    "es https://www.lessoncraftstudio.com/es/standards/L.K.1.F",
-    "fi https://www.lessoncraftstudio.com/fi/standards/L.K.1.F",
-    "fr https://www.lessoncraftstudio.com/fr/standards/L.K.1.F",
-    "it https://www.lessoncraftstudio.com/it/standards/L.K.1.F",
-    "nl https://www.lessoncraftstudio.com/nl/standards/L.K.1.F",
-    "no https://www.lessoncraftstudio.com/no/standards/L.K.1.F",
-    "pt-BR https://www.lessoncraftstudio.com/pt/standards/L.K.1.F",
-    "sv https://www.lessoncraftstudio.com/sv/standards/L.K.1.F",
-    "x-default https://www.lessoncraftstudio.com/en/standards/L.K.1.F"
-   ],
+   "hreflang": [],
    "inShard": true
   },
   "https://www.lessoncraftstudio.com/en/topic/number-charts": {
@@ -1724,25 +1711,12 @@
    "title": "Actividades y hojas K.CC.B.4 gratis en 11 idiomas · LessonCraftStudio",
    "description": "Actividades interactivas y hojas de trabajo acordes con los programas de la SEP, de preescolar a tercero: Sentido numérico. El código K.CC.B.4 viene del estándar Common Core de EE. UU.",
    "canonical": "https://www.lessoncraftstudio.com/es/standards/K.CC.B.4",
-   "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "K.CC.B.4 — Actividades y hojas gratis",
-   "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/standards/K.CC.B.4",
-    "de https://www.lessoncraftstudio.com/de/standards/K.CC.B.4",
-    "en https://www.lessoncraftstudio.com/en/standards/K.CC.B.4",
-    "es https://www.lessoncraftstudio.com/es/standards/K.CC.B.4",
-    "fi https://www.lessoncraftstudio.com/fi/standards/K.CC.B.4",
-    "fr https://www.lessoncraftstudio.com/fr/standards/K.CC.B.4",
-    "it https://www.lessoncraftstudio.com/it/standards/K.CC.B.4",
-    "nl https://www.lessoncraftstudio.com/nl/standards/K.CC.B.4",
-    "no https://www.lessoncraftstudio.com/no/standards/K.CC.B.4",
-    "pt-BR https://www.lessoncraftstudio.com/pt/standards/K.CC.B.4",
-    "sv https://www.lessoncraftstudio.com/sv/standards/K.CC.B.4",
-    "x-default https://www.lessoncraftstudio.com/en/standards/K.CC.B.4"
-   ],
-   "inShard": true
+   "hreflang": [],
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/es/topic/familias-de-operaciones": {
    "status": 200,
@@ -1776,25 +1750,12 @@
    "title": "Ilmaisia 2.MD.A.1-tehtäviä ja työarkkeja 11 kielellä · LessonCraftStudio",
    "description": "Interaktiivisia harjoituksia ja tulostettavia tehtäviä OPS 2014:n mukaan esiopetuksesta 3. luokalle: Mittaaminen ja tietojen käsittely. Koodi 2.MD.A.1 on Yhdysvaltojen Common Core -standardista.",
    "canonical": "https://www.lessoncraftstudio.com/fi/standards/2.MD.A.1",
-   "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "2.MD.A.1 — Ilmaisia tehtäviä ja työarkkeja",
-   "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/standards/2.MD.A.1",
-    "de https://www.lessoncraftstudio.com/de/standards/2.MD.A.1",
-    "en https://www.lessoncraftstudio.com/en/standards/2.MD.A.1",
-    "es https://www.lessoncraftstudio.com/es/standards/2.MD.A.1",
-    "fi https://www.lessoncraftstudio.com/fi/standards/2.MD.A.1",
-    "fr https://www.lessoncraftstudio.com/fr/standards/2.MD.A.1",
-    "it https://www.lessoncraftstudio.com/it/standards/2.MD.A.1",
-    "nl https://www.lessoncraftstudio.com/nl/standards/2.MD.A.1",
-    "no https://www.lessoncraftstudio.com/no/standards/2.MD.A.1",
-    "pt-BR https://www.lessoncraftstudio.com/pt/standards/2.MD.A.1",
-    "sv https://www.lessoncraftstudio.com/sv/standards/2.MD.A.1",
-    "x-default https://www.lessoncraftstudio.com/en/standards/2.MD.A.1"
-   ],
-   "inShard": true
+   "hreflang": [],
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/fi/topic/keittiovalineet": {
    "status": 200,
@@ -1958,25 +1919,12 @@
    "title": "Gratis RF.K.3.d activiteiten &amp; werkbladen in 11 talen · LessonCraftStudio",
    "description": "Interactieve oefeningen en werkbladen bij de kerndoelen voor groep 1 tot en met 5: Lezen: technisch lezen (fundamentele leesvaardigheden). De code RF.K.3.d komt uit de Amerikaanse standaard Common Core.",
    "canonical": "https://www.lessoncraftstudio.com/nl/standards/RF.K.3.d",
-   "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "RF.K.3.d — Gratis activiteiten &amp; werkbladen",
-   "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/standards/RF.K.3.d",
-    "de https://www.lessoncraftstudio.com/de/standards/RF.K.3.d",
-    "en https://www.lessoncraftstudio.com/en/standards/RF.K.3.d",
-    "es https://www.lessoncraftstudio.com/es/standards/RF.K.3.d",
-    "fi https://www.lessoncraftstudio.com/fi/standards/RF.K.3.d",
-    "fr https://www.lessoncraftstudio.com/fr/standards/RF.K.3.d",
-    "it https://www.lessoncraftstudio.com/it/standards/RF.K.3.d",
-    "nl https://www.lessoncraftstudio.com/nl/standards/RF.K.3.d",
-    "no https://www.lessoncraftstudio.com/no/standards/RF.K.3.d",
-    "pt-BR https://www.lessoncraftstudio.com/pt/standards/RF.K.3.d",
-    "sv https://www.lessoncraftstudio.com/sv/standards/RF.K.3.d",
-    "x-default https://www.lessoncraftstudio.com/en/standards/RF.K.3.d"
-   ],
-   "inShard": true
+   "hreflang": [],
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/nl/topic/rekenwerkblad": {
    "status": 200,
@@ -2010,25 +1958,12 @@
    "title": "Gratis L.2.2.a-aktiviteter &amp; arbeidsark på 11 språk · LessonCraftStudio",
    "description": "Interaktive oppgaver og arbeidsark til LK20 for barnehagen og 1.–3. trinn: Språket som system og mulighet. Koden L.2.2.a kommer fra den amerikanske standarden Common Core.",
    "canonical": "https://www.lessoncraftstudio.com/no/standards/L.2.2.a",
-   "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "L.2.2.a — Gratis aktiviteter &amp; arbeidsark",
-   "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/standards/L.2.2.a",
-    "de https://www.lessoncraftstudio.com/de/standards/L.2.2.a",
-    "en https://www.lessoncraftstudio.com/en/standards/L.2.2.a",
-    "es https://www.lessoncraftstudio.com/es/standards/L.2.2.a",
-    "fi https://www.lessoncraftstudio.com/fi/standards/L.2.2.a",
-    "fr https://www.lessoncraftstudio.com/fr/standards/L.2.2.a",
-    "it https://www.lessoncraftstudio.com/it/standards/L.2.2.a",
-    "nl https://www.lessoncraftstudio.com/nl/standards/L.2.2.a",
-    "no https://www.lessoncraftstudio.com/no/standards/L.2.2.a",
-    "pt-BR https://www.lessoncraftstudio.com/pt/standards/L.2.2.a",
-    "sv https://www.lessoncraftstudio.com/sv/standards/L.2.2.a",
-    "x-default https://www.lessoncraftstudio.com/en/standards/L.2.2.a"
-   ],
-   "inShard": true
+   "hreflang": [],
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/no/topic/matematikk/3-trinn/online": {
    "status": 200,
@@ -2062,25 +1997,12 @@
    "title": "Atividades e fichas K.CC.C.6 grátis em 11 idiomas · LessonCraftStudio",
    "description": "Atividades interativas e folhas para imprimir de acordo com a BNCC, da educação infantil ao 3º ano: Números. O código K.CC.C.6 vem do padrão Common Core, dos EUA.",
    "canonical": "https://www.lessoncraftstudio.com/pt/standards/K.CC.C.6",
-   "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "K.CC.C.6 — Atividades e fichas grátis",
-   "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/standards/K.CC.C.6",
-    "de https://www.lessoncraftstudio.com/de/standards/K.CC.C.6",
-    "en https://www.lessoncraftstudio.com/en/standards/K.CC.C.6",
-    "es https://www.lessoncraftstudio.com/es/standards/K.CC.C.6",
-    "fi https://www.lessoncraftstudio.com/fi/standards/K.CC.C.6",
-    "fr https://www.lessoncraftstudio.com/fr/standards/K.CC.C.6",
-    "it https://www.lessoncraftstudio.com/it/standards/K.CC.C.6",
-    "nl https://www.lessoncraftstudio.com/nl/standards/K.CC.C.6",
-    "no https://www.lessoncraftstudio.com/no/standards/K.CC.C.6",
-    "pt-BR https://www.lessoncraftstudio.com/pt/standards/K.CC.C.6",
-    "sv https://www.lessoncraftstudio.com/sv/standards/K.CC.C.6",
-    "x-default https://www.lessoncraftstudio.com/en/standards/K.CC.C.6"
-   ],
-   "inShard": true
+   "hreflang": [],
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/pt/topic/fazenda-pb": {
    "status": 200,
@@ -2101,25 +2023,12 @@
    "title": "Gratis 2.MD.A.1-aktiviteter &amp; arbetsblad på 11 språk · LessonCraftStudio",
    "description": "Interaktiva övningar och arbetsblad till Lgr22 för förskoleklass till årskurs 3: Mätning och data. Koden 2.MD.A.1 kommer från den amerikanska standarden Common Core.",
    "canonical": "https://www.lessoncraftstudio.com/sv/standards/2.MD.A.1",
-   "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "2.MD.A.1 — Gratis aktiviteter &amp; arbetsblad",
-   "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/standards/2.MD.A.1",
-    "de https://www.lessoncraftstudio.com/de/standards/2.MD.A.1",
-    "en https://www.lessoncraftstudio.com/en/standards/2.MD.A.1",
-    "es https://www.lessoncraftstudio.com/es/standards/2.MD.A.1",
-    "fi https://www.lessoncraftstudio.com/fi/standards/2.MD.A.1",
-    "fr https://www.lessoncraftstudio.com/fr/standards/2.MD.A.1",
-    "it https://www.lessoncraftstudio.com/it/standards/2.MD.A.1",
-    "nl https://www.lessoncraftstudio.com/nl/standards/2.MD.A.1",
-    "no https://www.lessoncraftstudio.com/no/standards/2.MD.A.1",
-    "pt-BR https://www.lessoncraftstudio.com/pt/standards/2.MD.A.1",
-    "sv https://www.lessoncraftstudio.com/sv/standards/2.MD.A.1",
-    "x-default https://www.lessoncraftstudio.com/en/standards/2.MD.A.1"
-   ],
-   "inShard": true
+   "hreflang": [],
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/sv/topic/havsliv": {
    "status": 200,
@@ -6097,26 +6006,13 @@
    "status": 200,
    "location": null,
    "title": "Free K.CC.B.4 Activities &amp; Worksheets in 11 Languages · LessonCraftStudio",
-   "description": "Free K-3 interactive activities and printable worksheets aligned to Common Core State Standard K.CC.B.4 (Counting &amp; Cardinality). Available in 11 languages.",
+   "description": "K.CC.B.4: Children count a group by touching each picture and writing its counting number in its box, one number for each, so that none is skipped or…",
    "canonical": "https://www.lessoncraftstudio.com/en/standards/K.CC.B.4",
    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "K.CC.B.4 — Free Activities &amp; Worksheets",
-   "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/standards/K.CC.B.4",
-    "de https://www.lessoncraftstudio.com/de/standards/K.CC.B.4",
-    "en https://www.lessoncraftstudio.com/en/standards/K.CC.B.4",
-    "es https://www.lessoncraftstudio.com/es/standards/K.CC.B.4",
-    "fi https://www.lessoncraftstudio.com/fi/standards/K.CC.B.4",
-    "fr https://www.lessoncraftstudio.com/fr/standards/K.CC.B.4",
-    "it https://www.lessoncraftstudio.com/it/standards/K.CC.B.4",
-    "nl https://www.lessoncraftstudio.com/nl/standards/K.CC.B.4",
-    "no https://www.lessoncraftstudio.com/no/standards/K.CC.B.4",
-    "pt-BR https://www.lessoncraftstudio.com/pt/standards/K.CC.B.4",
-    "sv https://www.lessoncraftstudio.com/sv/standards/K.CC.B.4",
-    "x-default https://www.lessoncraftstudio.com/en/standards/K.CC.B.4"
-   ],
+   "hreflang": [],
    "inShard": null
   },
   "https://www.lessoncraftstudio.com/en": {

@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import { INDEXABLE_ROBOTS } from '@/lib/seo/robots';
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import { getTranslations } from 'next-intl/server';
 import { TOPIC_ENABLED_LOCALES, TopicEnabledLocale } from '@/config/topic-locales';
 import { CANONICAL_HOST, canonicalUrl, localePath } from '@/lib/seo/url';
@@ -14,6 +14,7 @@ import {
   codeUrlSegment,
   getCodeMetadata,
   isStandardForSearch,
+  officialCode,
   listActivitiesByCode,
   listAllCodes,
   relatedCodesInDomain,
@@ -218,7 +219,12 @@ export default async function StandardsPage({
 }) {
   if (!isTopicLocale(params.locale)) notFound();
   const meta = await getCodeMetadata(params.code);
-  if (!meta) notFound();
+  if (!meta) {
+    /* a code written the wrong way round (1.RI.5) leads to the page of the code (RI.1.5) */
+    const right = officialCode(params.code);
+    if (right !== params.code && (await getCodeMetadata(right))) permanentRedirect(localePath(params.locale, 'standards', codeUrlSegment(right)));
+    notFound();
+  }
 
   const [activities, siblings, t, tSeo] = await Promise.all([
     listActivitiesByCode(meta.code),
@@ -244,12 +250,12 @@ export default async function StandardsPage({
   });
 
   // BreadcrumbList JSON-LD (R12) — mirrors the visible BreadcrumbTrail below
-  // (Home › Standards[→/activities/] › code). buildBreadcrumbSchema does not
+  // (Home › Standards[→/standards] › code). buildBreadcrumbSchema does not
   // auto-prepend Home, so it's listed explicitly to match the visible trail.
   const tBreadcrumb = await getTranslations({ locale: params.locale, namespace: 'topicPage.breadcrumb' });
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: tBreadcrumb('home'), path: localePath(params.locale) },
-    { name: t('standardsBreadcrumb'), path: localePath(params.locale, 'activities') },
+    { name: t('standardsBreadcrumb'), path: localePath(params.locale, 'standards') },
     { name: meta.code, path: localePath(params.locale, 'standards', codeUrlSegment(meta.code)) },
   ] as BreadcrumbCrumb[]);
 
@@ -260,7 +266,7 @@ export default async function StandardsPage({
           locale={params.locale}
           trail={[
             {
-              href: `/${params.locale}/activities`,
+              href: `/${params.locale}/standards`,
               label: t('standardsBreadcrumb'),
             },
             { label: meta.code },

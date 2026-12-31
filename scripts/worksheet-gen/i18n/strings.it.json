@@ -9085,5 +9085,210 @@
     "title": "La tombola del bosco: che cosa trovo in autunno?",
     "instruction": "Che cosa vedi fuori? Colora il cerchio di quello che trovi.",
     "printTitle": "La tombola del bosco: che cosa trovo in autunno?"
+  },
+  "K-041": {
+    "title": "Scorre o resta intero? Acqua, sasso, latte, legno",
+    "instruction": "Incliniamo il vassoio. Ascolta la domanda e cerchia.",
+    "printTitle": "Scorre o resta intero? Acqua, sasso, latte, legno"
+  },
+  "K-054": {
+    "title": "Si vede o non si vede? Guardiamo attraverso",
+    "instruction": "Ascolta la domanda. Guarda dietro e cerchia la figura.",
+    "printTitle": "Si vede o non si vede? Guardiamo attraverso"
+  },
+  "K-071": {
+    "title": "Una casetta per insetti: che cosa ci mettiamo?",
+    "instruction": "Che cosa viene dalla natura e va nella casetta? Cerchia due cose.",
+    "printTitle": "Una casetta per insetti: che cosa ci mettiamo?"
+  },
+  "K-092": {
+    "title": "Il nostro anno a scuola in quattro figure",
+    "instruction": "Che cosa è venuto prima nel nostro anno? Cerchia.",
+    "printTitle": "Il nostro anno a scuola in quattro figure"
+  },
+  "K-098": {
+    "title": "La luna di stasera: tonda, mezza o a falce?",
+    "instruction": "Ascolta e guarda bene la luna. Cerchia.",
+    "printTitle": "La luna di stasera: tonda, mezza o a falce?"
+  },
+  "K-105": {
+    "title": "La piazza una volta e oggi: che cosa è cambiato?",
+    "instruction": "Che cosa c’era una volta? Cerchia.",
+    "printTitle": "La piazza una volta e oggi: che cosa è cambiato?"
+  },
+  "K-108": {
+    "title": "Le ali della farfalla: due parti uguali?",
+    "instruction": "Guarda le ali di qua e di là. Quale farfalla è uguale da tutte e due le parti? Cerchia.",
+    "printTitle": "Le ali della farfalla: due parti uguali?"
+  },
+  "K-134": {
+    "title": "Travasi con l’acqua: di più, di meno o uguale?",
+    "instruction": "Guarda le due figure. La quantità di acqua è uguale o no? Colora il cerchio.",
+    "printTitle": "Travasi con l’acqua: di più, di meno o uguale?"
+  },
+  "K-147": {
+    "title": "La corona di fiori: che cosa manca?",
+    "instruction": "Gira con il dito e di’ i nomi. Che cosa manca? Disegna nei posti vuoti.",
+    "printTitle": "La corona di fiori: che cosa manca?"
+  },
+  "K-159": {
+    "title": "Al mare e in piscina: chi è pronto per l’acqua?",
+    "instruction": "Chi è pronto per l’acqua? Guarda bene e cerchia.",
+    "printTitle": "Al mare e in piscina: chi è pronto per l’acqua?"
+  },
+  "K-183": {
+    "title": "La mappa del tesoro: caccia in giardino",
+    "instruction": "Il tesoro è un fazzoletto rosso. Ascolta e cerchia la figura giusta.",
+    "printTitle": "La mappa del tesoro: caccia in giardino"
+  },
+  "K-185": {
+    "title": "Che cosa ci serve? Ascolto e preparo",
+    "instruction": "Ascolta che cosa facciamo oggi. Che cosa ci serve? Cerchia.",
+    "printTitle": "Che cosa ci serve? Ascolto e preparo"
+  },
+  "K-188": {
+    "title": "Gemma, petalo, germoglio: le parole della primavera",
+    "instruction": "Ascolta e guarda bene. Quale figura è? Cerchia.",
+    "printTitle": "Gemma, petalo, germoglio: le parole della primavera"
+  },
+  "K-192": {
+    "title": "Per finta o davvero? Un gioco di fantasia",
+    "instruction": "Ascolta la domanda. Guarda bene le due figure e cerchia.",
+    "printTitle": "Per finta o davvero? Un gioco di fantasia"
+  },
+  "K-193": {
+    "title": "Un anatroccolo si è perso: come si sente?",
+    "instruction": "Ascolta la storia e guarda la figura. Come sta? Cerchia la faccia.",
+    "printTitle": "Un anatroccolo si è perso: come si sente?"
+  },
+  "K-219": {
+    "title": "Fermi come una statua! Un gioco per la rabbia",
+    "instruction": "Ascolta la domanda. Guarda come si muovono i bambini e cerchia.",
+    "printTitle": "Fermi come una statua! Un gioco per la rabbia"
+  },
+  "K-700": {
+    "title": "La barchetta per l’orsetto: quale resta a galla?",
+    "instruction": "Abbiamo fatto la prova. Ascolta la domanda e cerchia.",
+    "printTitle": "La barchetta per l’orsetto: quale resta a galla?"
+  },
+  "K-704": {
+    "title": "Fa caldo! Sole e ombra, un riparo per l’orsetto",
+    "instruction": "Fa caldo! Dove si scioglie più piano, al sole o all’ombra? Cerchia.",
+    "printTitle": "Fa caldo! Sole e ombra, un riparo per l’orsetto"
+  },
+  "K-727": {
+    "title": "Quanta acqua c’è? Pieno, vuoto, mezzo pieno",
+    "instruction": "Ascolta la domanda. Guarda dove arriva l’acqua e cerchia.",
+    "printTitle": "Quanta acqua c’è? Pieno, vuoto, mezzo pieno"
+  },
+  "K-743": {
+    "title": "La storia dei tre orsi: di chi è ogni cosa?",
+    "instruction": "Di chi è? Unisci ogni orso alla cosa giusta per lui.",
+    "printTitle": "La storia dei tre orsi: di chi è ogni cosa?"
+  },
+  "K-771": {
+    "title": "Penso, provo, vedo: un esperimento con l’acqua",
+    "instruction": "Prima pensa: come sarà dopo? Cerchia. Poi prova e disegna che cosa vedi.",
+    "printTitle": "Penso, provo, vedo: un esperimento con l’acqua"
+  },
+  "K-772": {
+    "title": "Gli animali della fattoria: li conto uno per uno",
+    "instruction": "Conta gli animali. Colora un cerchio per ogni animale.",
+    "printTitle": "Gli animali della fattoria: li conto uno per uno"
+  },
+  "K-779": {
+    "title": "Con che cosa si mangia? Posate, bacchette e mani",
+    "instruction": "Che cosa ci aiuta a mangiare? Cerchia.",
+    "printTitle": "Con che cosa si mangia? Posate, bacchette e mani"
+  },
+  "K-790": {
+    "title": "Una domanda grande: e tu che cosa pensi?",
+    "instruction": "Ascolta la domanda. Che cosa pensi tu? Colora uno o più cerchi.",
+    "printTitle": "Una domanda grande: e tu che cosa pensi?"
+  },
+  "K-795": {
+    "title": "Le mie cose importanti: un disegno nel cuore",
+    "instruction": "Che cosa è molto importante per te? Disegnalo nel cuore.",
+    "printTitle": "Le mie cose importanti: un disegno nel cuore"
+  },
+  "K-798": {
+    "title": "Mescoliamo i colori: che colore nasce?",
+    "instruction": "Secondo te, che colore nasce? Cerchia. Poi mescola nella macchia bianca.",
+    "printTitle": "Mescoliamo i colori: che colore nasce?"
+  },
+  "K-799": {
+    "title": "Il vestito di Arlecchino: la storia delle quattro stoffe",
+    "instruction": "Ascolta la storia. Colora una toppa alla volta: guarda il puntino.",
+    "printTitle": "Il vestito di Arlecchino: la storia delle quattro stoffe"
+  },
+  "K-801": {
+    "title": "Quando ho sete: ascolto il mio corpo",
+    "instruction": "Ascolta la domanda. Che cosa scegli? Cerchia.",
+    "printTitle": "Quando ho sete: ascolto il mio corpo"
+  },
+  "K-802": {
+    "title": "Non posso mangiarlo: parliamo di allergie",
+    "instruction": "Un cibo può far male a chi è allergico. Quale? Cerchia.",
+    "printTitle": "Non posso mangiarlo: parliamo di allergie"
+  },
+  "K-804": {
+    "title": "Dove si può giocare? Giardino, cortile e strada",
+    "instruction": "In quale figura si gioca tranquilli? Guarda bene e cerchia.",
+    "printTitle": "Dove si può giocare? Giardino, cortile e strada"
+  },
+  "K-852": {
+    "title": "Ognuno a modo suo: tanti modi di fare",
+    "instruction": "Chi beve? Cerchia due bambini: bevono in due modi diversi.",
+    "printTitle": "Ognuno a modo suo: tanti modi di fare"
+  },
+  "K-855": {
+    "title": "La stessa conta in due modi: ambarabà ciccì coccò",
+    "instruction": "Ascolta la conta tre volte. Che voce senti? Cerchia l’animale.",
+    "printTitle": "La stessa conta in due modi: ambarabà ciccì coccò"
+  },
+  "K-872": {
+    "title": "Una cosa, due emozioni: che cosa aiuta?",
+    "instruction": "Due bambini, la stessa cosa: come stanno? Unisci alla faccia giusta.",
+    "printTitle": "Una cosa, due emozioni: che cosa aiuta?"
+  },
+  "K-913": {
+    "title": "Piccoli animali del prato: il mio libretto",
+    "instruction": "Ritaglia e incolla ogni figura sulla sua ombra. Poi di’ il nome.",
+    "printTitle": "Piccoli animali del prato: il mio libretto"
+  },
+  "K-931": {
+    "title": "Come mi sento e perché: contento, triste, arrabbiato",
+    "instruction": "Ascolta che cosa dice il bambino. Cerchia la sua faccia.",
+    "printTitle": "Come mi sento e perché: contento, triste, arrabbiato"
+  },
+  "K-936": {
+    "title": "Suoni forti e deboli, cose morbide e dure",
+    "instruction": "Ascolta la domanda. Senti il suono nella tua testa e cerchia.",
+    "printTitle": "Suoni forti e deboli, cose morbide e dure"
+  },
+  "K-949": {
+    "title": "Un cartello per il giardino: chiedo per favore",
+    "instruction": "Ascolta che cosa chiede il cartello. Quale cartello è? Cerchia.",
+    "printTitle": "Un cartello per il giardino: chiedo per favore"
+  },
+  "K-992": {
+    "title": "Una maschera uguale da tutte e due le parti",
+    "instruction": "Guarda le forme colorate. Colora uguale dall’altra parte.",
+    "printTitle": "Una maschera uguale da tutte e due le parti"
+  },
+  "K-993": {
+    "title": "Le parole di Carnevale: maschere e coriandoli",
+    "instruction": "Di chi è l’ombra? Unisci ogni figura alla sua ombra.",
+    "printTitle": "Le parole di Carnevale: maschere e coriandoli"
+  },
+  "K-994": {
+    "title": "I pompieri al lavoro: che cosa serve?",
+    "instruction": "Che cosa serve ai pompieri? Cerchia due cose.",
+    "printTitle": "I pompieri al lavoro: che cosa serve?"
+  },
+  "K-995": {
+    "title": "L’uovo di Pasqua a righe: che colore viene dopo?",
+    "instruction": "Che colore viene adesso? Di’ i colori dall’alto in basso e colora le righe bianche.",
+    "printTitle": "L’uovo di Pasqua a righe: che colore viene dopo?"
   }
 }

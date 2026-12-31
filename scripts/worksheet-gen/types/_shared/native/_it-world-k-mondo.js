@@ -1,0 +1,98 @@
+/** _it-world-k-mondo.js: Italian pages of the unit «Suoni, lingue e schermi» (itk-soc-mondo), 5 anni. The form of an entry stands in _it-world-k-autunno.js. */
+'use strict';
+const K = require('./_it-world-k-kit.js'), Z = require('./_it-world-k-parti.js');
+const { V, T, pic, cell, num, again, kies, tabel, oordeel, klopt, hoor, orde, alle, lijn, eigen, teken, vrij } = K, { gi } = Z, { LIST, p } = Z.libro();
+
+/* ---------------------------------------------------------------- K-784 */
+const MAR = ['la maraca di bottiglia', 'i:maraca'], TAM = ['il tamburo di barattolo', 'o:tam3'], CHI = ['la chitarra di scatola', 'i:chitarra'], FLA = ['il flauto di cannucce', 'i:flauto'], ge = (w, k) => [w, 'i:gesto#' + k], SCU = ge('scuoto', 'scuoto'), BAT = ge('batto', 'batto'), PIZ = ge('pizzico', 'pizzico'), SOF = ['soffio', 'o:g-souffle'];
+const BOT = ['la bottiglia', 'o:mar1'], RIS = ['il riso', 'i:riso'], SCO = ['il nastro adesivo', 'classroom/tape'], BAR = ['il barattolo', 'o:tam1'], PAL = ['il palloncino', 'toys/balloon'], ELA = ['gli elastici', 'i:elastici'], SCA = ['la scatola', 'i:scatola'], CAN = ['le cannucce', 'i:cannucce'], CUS = ['il cuscino', 'i:cuscino'], LIB = ['il libro', 'classroom/book'], CUC = ['la mela', 'fruits/apple'], CAL = ['il calzino', 'accessories/sock'];
+const RIC = [['la maraca', MAR, [BOT, RIS, SCO], [CUS, LIB, CUC]], ['il tamburo', TAM, [BAR, PAL, ELA], [CAL, LIB, CUC]], ['la chitarra', CHI, [SCA, ELA, SCO], [CUS, CAL, CUC]], ['il flauto', FLA, [CAN, SCO, ['le forbici', 'classroom/scissors']], [CUS, CUC, CAL]], ['la maraca', MAR, [BOT, SCO, ['i sassolini', 'i:sassolini']], [CAL, CUS, LIB]]];
+p('K-784', 'strumenti', 'Costruisco uno strumento musicale',
+  ['Come si suona? Ascolta e cerchia lo strumento.', 'Che cosa serve per costruirlo? Cerchia tre figure.', 'Quale gesto va con lo strumento? Tira una linea. Poi disegna il tuo strumento.'],
+  'Il bambino costruisce strumenti con cose di recupero, trova i materiali che servono e prova i gesti: scuotere, battere, pizzicare, soffiare.', 'Costruisco uno strumento e so come si suona.',
+  {
+    weten: 'Un suono nasce quando qualcosa vibra: l’elastico pizzicato, la pelle del tamburo, l’aria nella cannuccia. Più riso nella bottiglia cambia il suono: provate.', letop: 'La bottiglia va chiusa bene e incollata: riso e sassolini non vanno in bocca. Per non sprecare cibo usate sassolini. Le forbici e il palloncino solo con l’adulto vicino.',
+    lv: [
+      { zo: 'Mostrate gli strumenti veri, se li avete. Leggete la domanda e fate il gesto insieme. Il bambino cerchia lo strumento.',
+        b: [kies({ n: 4, k: 3, h: 690, picMax: 156, free: true, bank: [{ g: 1, say: 'Quale strumento scuoto?', r: MAR, x: [TAM, CHI, FLA] }, { g: 2, say: 'Su quale strumento batto con la mano?', r: TAM, x: [CHI, FLA, MAR] }, { g: 3, say: 'Quale strumento pizzico con le dita?', r: CHI, x: [TAM, FLA, MAR] }, { g: 4, say: 'In quale strumento soffio?', r: FLA, x: [MAR, TAM, CHI] }] })], praat: 'Quale strumento fa il suono più forte?' },
+      { zo: (env) => `Mostrate lo strumento in alto: è ${RIC[gi(env)][1][0]}. Dite i nomi delle figure. Il bambino cerchia le tre cose che servono per costruirlo. Poi costruitelo insieme.`,
+        b: [(env) => { const q = RIC[gi(env)][1]; return vrij(() => ({ html: `<div style="display:flex;justify-content:center;width:${V}px;flex-shrink:0">${cell(pic(q[1], 168, 158, again), `width:240px;height:172px;padding:4px;background:${T.tealSoft};border-color:${T.tealSoft}`)}</div>`, words: ['str' + q[0]] }))(env); }, (env) => { const [w, , j, n] = RIC[gi(env)]; return alle({ need: 3, n: 6, cols: 3, h: 490, picMax: 180, vol: true, say: `Che cosa serve per costruire ${w}?`, ja: j, nee: n })(env); }], praat: 'Che cosa succede se nella bottiglia non mettiamo niente?' },
+      { zo: 'Fate i quattro gesti insieme: scuoto, batto, pizzico, soffio. Il bambino unisce ogni strumento con il suo gesto. Nel riquadro disegna lo strumento che vorrebbe costruire.',
+        b: [lijn({ n: 4, h: 470, picMax: 104, vast: true, noem: true, paren: [{ l: MAR, r: SCU }, { l: TAM, r: BAT }, { l: CHI, r: PIZ }, { l: FLA, r: SOF }] }), teken({ h: 210 })], praat: 'Pizzicate un elastico lungo e uno corto: quale suono dura di più?' },
+    ],
+  });
+
+/* ---------------------------------------------------------------- K-084 */
+const ME = { gocce: ['le gocce leggere', 'i:meteo#gocce'], pioggia: ['la pioggia forte', 'i:meteo#pioggia'], tuono: ['il tuono', 'i:meteo#tuono'], sole: ['il sole', 'i:meteo#sole'], vento: ['il vento', 'i:meteo#vento'] };
+const STOR = [['gocce', 'pioggia', 'tuono', 'sole'], ['vento', 'gocce', 'tuono', 'pioggia'], ['sole', 'vento', 'gocce', 'pioggia'], ['tuono', 'pioggia', 'gocce', 'sole'], ['vento', 'tuono', 'pioggia', 'sole']];
+const NAR = { gocce: 'cadono le prime gocce leggere: plin, plin', pioggia: 'la pioggia diventa forte', tuono: 'si sente il tuono: bum', sole: 'il sole brilla e tutto tace', vento: 'soffia il vento: fffff' };
+const NAR2 = { gocce: 'cadono solo gocce leggere: plin, plin', pioggia: 'cade la pioggia forte', tuono: 'si sente il tuono: bum', sole: 'il sole brilla e tutto tace', vento: 'soffia il vento: fffff' };
+const FP = [['il tuono', 'i:meteo#tuono', 'la goccia', 'i:meteo#gocce'], ['il camion', 'vehicles/truck', 'la bicicletta', 'vehicles/bicycle'], ['il leone che ruggisce', 'zoo animals/lion', 'il topolino', 'farm animals/mouse'], ['l’elicottero', 'toys/helicopter', 'il palloncino che vola', 'toys/balloon'], ['il tamburo', 'o:tam4', 'la foglia che cade', 'i:foglia1'], ['l’ambulanza con la sirena', 'su/it-ambulanza', 'la chiocciola', 'spring/snail'], ['il treno', 'vehicles/train', 'il libro da sfogliare', 'classroom/book']];
+const puntini = (h) => (env) => { const S = STOR[gi(env)], w = Math.floor((V - 36) / 4); return vrij(() => ({ html: `<div style="display:grid;grid-template-columns:repeat(4,${w}px);gap:12px;width:${V}px;flex-shrink:0">${S.map((k) => cell(pic(ME[k][1], w - 12, 110, again), `height:122px;padding:4px`)).join('')}${S.map(() => `<div class="vk-draw" data-dk-box data-vk-draw="1" style="width:${w}px;height:${h - 134}px"></div>`).join('')}</div>`, key: [S.map((k) => `${ME[k][0]}: ${k === 'gocce' ? 'punti piccoli' : k === 'sole' ? 'nessun punto, silenzio' : k === 'vento' ? 'punti piccoli o una linea' : 'punti grandi'}`).join(' · ')], words: ['part' + S], namen: 'In alto, da sinistra a destra: ' + K.liste(S.map((k) => ME[k][0])) + '.' }))(env); };
+p('K-084', 'storiasuoni', 'Suoniamo una storia: il temporale',
+  ['Quale suono è più forte? Cerchia la figura.', 'Ascolta la storia del tempo. Scrivi 1, 2, 3 e 4.', 'Scrivi la musica della storia: punti piccoli per i suoni deboli, punti grandi per i suoni forti.'],
+  'Il bambino distingue suoni forti e suoni deboli, mette in ordine i suoni di una storia e disegna una partitura con punti piccoli e grandi.', 'Riconosco i suoni forti e deboli e suono una storia.',
+  {
+    weten: 'Gocce: un dito sul tavolo. Pioggia forte: le mani sulle gambe. Tuono: il tamburo. Sole: un tocco di triangolo o il silenzio.', letop: 'Il tuono lo suonano i bambini: così non fa paura. Chi non ama i suoni forti sceglie le gocce o sta un po’ più lontano.',
+    lv: [
+      { zo: 'Fate i due suoni con la voce o con le mani. Uno è forte, l’altro è debole o quasi non si sente. Il bambino cerchia quello forte.',
+        b: [kies({ n: 4, k: 2, h: 690, picMax: 150, bank: FP.map(([a, b, c, d]) => ({ g: a, say: 'Quale suono è più forte?', r: [a, b], x: [[c, d]] })) })], praat: 'Quale suono qui in sezione è il più debole?' },
+      { zo: (env) => { const S = STOR[gi(env)], w = S[0] === 'tuono' ? NAR2 : NAR; return `Raccontate e suonate: «All’inizio ${w[S[0]]}. Poi ${w[S[1]]}. Dopo ${w[S[2]]}. Alla fine ${w[S[3]]}.» Raccontate una seconda volta e il bambino scrive i numeri.`; },
+        b: [orde({ cols: 2, h: 690, rijen: STOR.map((S) => S.map((k) => ({ w: ME[k][0], p: ME[k][1] }))) })], praat: 'Con quale parte del corpo suoni la pioggia?' },
+      { zo: 'La storia va da sinistra a destra. Sotto ogni figura il bambino disegna i suoni: pochi punti piccoli per i suoni deboli, punti grandi per i suoni forti, niente per il silenzio. Poi un bambino indica e gli altri suonano.',
+        b: [puntini(690)], key: 'Ogni partitura è diversa: conta che i punti dei suoni forti siano più grandi di quelli dei suoni deboli.', praat: 'Possiamo suonarla anche al contrario?' },
+    ],
+  });
+
+/* ---------------------------------------------------------------- K-791 */
+const GRT = [[[1, 'Hola', 'spagnolo'], [4, 'Bonjour', 'francese'], [0, 'Ciao', 'italiano'], [7, 'Hello', 'inglese']], [[2, 'Salam', 'arabo'], [5, 'Ciao', 'italiano'], [6, 'Nǐ hǎo', 'cinese'], [3, 'Hola', 'spagnolo']], [[0, 'Bună', 'romeno'], [3, 'Bonjour', 'francese'], [7, 'Hola', 'spagnolo'], [1, 'Ciao', 'italiano']], [[4, 'Hello', 'inglese'], [6, 'Ciao', 'italiano'], [2, 'Bonjour', 'francese'], [5, 'Bună', 'romeno']], [[7, 'Nǐ hǎo', 'cinese'], [1, 'Hello', 'inglese'], [5, 'Salam', 'arabo'], [4, 'Ciao', 'italiano']]];
+const CL = ['con i capelli biondi', 'con la maglia gialla', 'con la maglia viola', 'con i codini', 'con i capelli rossi', 'con la maglia blu', 'con la maglia rosa', 'con la maglia celeste'], NK = ['Tommaso', 'Sofia', 'Aisha', 'Blessing', 'Giulia', 'Omar', 'Ginevra', 'Leonardo'];
+const palloni = (h) => vrij((env) => { const i = gi(env), n = [6, 8, 6, 8, 6][i], c = n / 2, w = Math.floor((V - (c - 1) * 10) / c), rh = Math.floor((h - 10) / 2); return { html: `<div style="display:grid;grid-template-columns:repeat(${c},${w}px);gap:10px;width:${V}px;flex-shrink:0">${Array.from({ length: n }, () => `<div class="vk-draw" data-dk-box data-vk-draw="1" style="width:${w}px;height:${rh}px;display:flex;align-items:center;justify-content:center;border-style:solid;border-color:${T.tealSoft}">${pic('i:pallone0', Math.min(w, rh) - 22, Math.min(w, rh) - 22, again)}</div>`).join('')}</div>`, words: ['pal' + n] }; });
+p('K-791', 'saluti', 'Ciao! Saluti in tante lingue del mondo',
+  ['Chi sta salutando? Cerchia la figura.', 'Quanti saluti conosciamo? Colora un palloncino per ogni lingua.', 'Chi saluta così? Ascolta e cerchia il viso.'],
+  'Il bambino ascolta e ripete saluti in lingue diverse, conta le lingue che la sezione conosce e riconosce chi ha salutato in un certo modo.', 'So salutare con la mano e in più lingue.',
+  {
+    weten: 'Ciao (italiano), Hello, si dice «helóu» (inglese), Hola, si dice «óla» (spagnolo), Bonjour, si dice «bonjùr», con la j come in «garage» (francese), Salam (arabo), Nǐ hǎo, si dice «ni hao» (cinese), Bună, si dice «bùna», con la a finale breve e chiusa (romeno).', letop: 'Chiedete alle famiglie una canzone o un girotondo nella loro lingua. Nessun bambino deve per forza parlare davanti agli altri. Una bandiera non è una lingua: qui non ci sono bandiere.',
+    lv: [
+      { zo: 'Cantate un saluto con la mano. Poi guardate le figure: solo un bambino per riga alza la mano e saluta. Il bambino lo cerchia e ricambia il saluto.',
+        b: [(env) => { const i = gi(env), v = (j) => (i * 3 + j) % 8; return kies({ n: 4, k: 3, h: 690, picMax: 200, free: true, namen: false, bank: [0, 1, 2, 3].map((j) => ({ g: j, say: 'Chi sta salutando?', r: [NK[v(j)] + ' saluta', 'i:saluta#' + v(j)], x: [['non saluta', 'i:fermo#' + v(j + 2)], ['non saluta', 'i:fermo#' + v(j + 5)]] })) })(env); }], praat: 'Come salutiamo la mattina e come salutiamo quando andiamo via?' },
+      { zo: 'Fate un cerchio. Chi conosce un saluto in un’altra lingua lo dice e tutti lo ripetono. Per ogni lingua il bambino colora un palloncino. Alla fine contate insieme.',
+        b: [palloni(690)], key: 'Il numero dei palloncini colorati è quello delle lingue della vostra sezione.', praat: ['Chi ti ha insegnato questo saluto?', 'Quale saluto ti fa sorridere?', 'In quale lingua sai contare fino a tre?', 'Come si saluta senza parole?', 'Quale canzone conosci in un’altra lingua?'] },
+      { zo: (env) => `Presentate i bambini della prima riga e indicateli: ${GRT[gi(env)].map(([v, g]) => `${NK[v]}, ${CL[v]}, dice «${g}»`).join('; ')}. Dite i saluti due volte. Poi ripetete un saluto alla volta e il bambino cerchia chi lo ha detto.`,
+        b: [(env) => { const G4 = GRT[gi(env)]; return kies({ n: 4, k: 4, h: 690, picMax: 120, free: true, namen: false, bank: G4.map(([v, g], j) => ({ g: j, say: `«${g}!» Chi saluta così?`, r: [NK[v], 'i:viso#' + v], x: G4.filter((z) => z[0] !== v).map((z) => [NK[z[0]], 'i:viso#' + z[0]]) })) })(env); }], praat: 'Quale saluto ti piace di più? Dillo a un amico.' },
+    ],
+  });
+
+/* ---------------------------------------------------------------- K-889 */
+const RG = [[['chiedo prima a un adulto', 'i:regola#chiedi'], ['{il bambino|la bambina} dice «Posso?»', 'k:ruutu-kysyy#']], [['sto seduto bene', 'classroom/chair'], ['{il bambino|la bambina} usa il tablet al tavolo', 'k:ruutu-poyta#']], [['mi fermo quando suona il timer', 'around the house/alarm_clock'], ['è ora di smettere: {il bambino|la bambina} mette giù il tablet', 'i:tablet#timer']], [['a letto si dorme', 'i:letto'], ['il tablet resta in un’altra stanza', 'i:tablet#dorme']]];
+p('K-889', 'tablet', 'Il tablet: quando, quanto e con chi',
+  ['Quale figura mostra una buona abitudine? Cerchiala.', 'Quale figura mostra la regola? Tira una linea.', 'Che cosa posso fare senza schermo? Cerchia cinque figure. Poi disegna la tua preferita.'],
+  'Il bambino conosce quattro regole per usare il tablet, chiedere prima, sedersi bene, fermarsi al timer, niente schermo a letto, e trova altri giochi.', 'So quando, come e con chi si usa il tablet.',
+  {
+    weten: 'Il timer lo mette l’adulto prima di cominciare: così fermarsi è più facile.', letop: 'Non chiedete quanto tempo i bambini passano davanti allo schermo a casa. Non tutti hanno un tablet: va bene così.',
+    lv: [
+      { zo: 'Leggete la frase e guardate le due figure: dove il tablet non disturba? Il bambino cerchia.',
+        b: [(env) => { const i = gi(env), v = (j) => (i * 3 + j) % 8; return kies({ n: 3, k: 2, h: 690, picMax: 250, free: true, dubbel: 1, bank: [{ g: 1, say: 'Con papà guardiamo una storia. Quando va bene?', r: ['dopo pranzo, insieme', 'i:tablet#papa' + v(0)], x: [['a tavola, mentre si mangia', 'k:ruutu-syo#' + v(0)]] }, { g: 2, say: 'È sera ed è ora di dormire. Dove sta il tablet?', r: ['in un’altra stanza, e {il bambino|la bambina} dorme', 'i:tablet#dorme' + v(2)], x: [['a letto, acceso', 'k:ruutu-sanky#' + v(2)]] }, { g: 3, say: 'Dove si guarda meglio, senza stancare gli occhi?', r: ['{seduto|seduta} al tavolo, un po’ lontano', 'k:ruutu-poyta#' + v(4)], x: [['con lo schermo attaccato al viso', 'k:ruutu-lattia#' + v(4)]] }, { g: 4, say: 'Vuoi usare il tablet. Che cosa fai prima?', r: ['chiedo a un adulto', 'k:ruutu-kysyy#' + v(5)], x: [['lo porto a letto di nascosto', 'k:ruutu-sanky#' + v(5)]] }] })(env); }], praat: 'Che cosa si può fare a tavola al posto del tablet?' },
+      { zo: 'Dite le quattro regole con i segni a sinistra: chiedo prima a un adulto, sto seduto bene, mi fermo quando suona il timer, a letto si dorme. Il bambino unisce ogni regola con la sua figura.',
+        b: [(env) => { const i = gi(env); return lijn({ n: 4, h: 690, picMax: 146, vast: true, noem: true, paren: RG.map(([l, [w, q]], j) => ({ l, r: [w, q + (i * 2 + j * 3) % 8] })) })(env); }], praat: 'Quale regola è più difficile per te?' },
+      { zo: 'Il tablet è spento. Che cosa possiamo fare? Il bambino cerchia cinque cose che si fanno senza schermo. Poi disegna quella che gli piace di più.',
+        b: [(env) => { const i = gi(env), v = (j) => (i * 3 + j) % 8; return alle({ need: 5, n: 6, cols: 3, h: 440, say: 'Quali cinque cose si fanno senza schermo?', ja: [['disegnare', 'i:dasolo#disegno'], ['correre', 'i:corre#' + v(0)], ['costruire', 'a:bygga'], ['leggere un libro', 'i:dasolo#libro'], ['aiutare in cucina', 'i:fare#pasta'], ['saltare la corda', 'i:gioco#corda'], ['fare un puzzle', 'i:dasolo#puzzle'], ['andare sullo scivolo', 'i:gioco#scivolo']], nee: [['guardare un altro video', 'k:ruutu-poyta#' + v(3)], ['guardare lo schermo da vicino', 'k:ruutu-lattia#' + v(4)]] })(env); }, teken({ h: 240 })], praat: 'Che cosa facciamo quando fuori piove?' },
+    ],
+  });
+
+/* ---------------------------------------------------------------- K-854 */
+p('K-854', 'schermopaura', 'Uno schermo mi fa paura? Spengo e lo dico',
+  ['Chi ha bisogno di aiuto? Cerchia la figura.', 'Che cosa succede? Scrivi 1, 2 e 3. Poi disegna chi aiuta.', 'Che cosa faccio? Ascolta e cerchia la figura giusta.'],
+  'Il bambino sa che, se sullo schermo appare qualcosa che lo spaventa, si ferma, gira il tablet e chiama un adulto: non ha fatto niente di male.', 'Se lo schermo mi fa paura, chiamo un adulto.',
+  {
+    weten: 'Le figure non mostrano mai la cosa che fa paura: sullo schermo c’è solo una nuvola grigia.', letop: 'Dite sempre: «Hai fatto bene a dirmelo». Non togliete il tablet per punizione, altrimenti la prossima volta il bambino non lo racconta. Non chiedete di descrivere davanti agli altri che cosa ha visto.',
+    lv: [
+      { zo: 'Guardate i due bambini: come stanno? Uno è tranquillo, l’altro è spaventato. Il bambino cerchia chi ha bisogno di aiuto.',
+        b: [(env) => { const i = gi(env), v = (j) => (i * 3 + j) % 8, W = ['Chi ha bisogno di aiuto?', 'Chi deve chiamare un adulto?', 'Chi ha visto qualcosa che lo spaventa?'], X = [['guarda {tranquillo|tranquilla}', 'i:schermo#calmo'], ['guarda con papà', 'i:tablet#papa'], ['è {seduto tranquillo|seduta tranquilla}', 'k:ruutu-poyta#']]; return kies({ n: 3, k: 2, h: 690, picMax: 250, free: true, bank: [0, 1, 2].map((j) => ({ g: j, say: W[j], r: ['è {spaventato|spaventata}', 'i:schermo#paura' + v(j)], x: [[X[(i + j) % 3][0], X[(i + j) % 3][1] + v(j + 4)]] })) })(env); }], praat: 'Che cosa ti fa stare tranquillo quando hai paura?' },
+      { zo: 'Raccontate: «Sullo schermo appare una cosa che non piace al bambino. Si ferma e non guarda più. Gira il tablet. Poi chiama un adulto.» Il bambino scrive i numeri. Nel riquadro vuoto disegna il bambino insieme a chi lo aiuta.',
+        b: [(env) => { const v = [0, 4, 7, 1, 6][gi(env)], R3 = ['si ferma e non guarda più', 'gira il tablet', 'chiama un adulto'].map((w, j) => ({ w, p: `i:spegni#${j + 1}${v}` })); return orde({ cols: 2, h: 690, last: 'x', rijen: [R3, R3] })(env); }], praat: ['Con quali parole puoi chiamare un adulto?', 'E se l’adulto è in un’altra stanza?', 'Che cosa ti fa stare meglio dopo?', 'Hai fatto qualcosa di male? No.', 'Perché giriamo il tablet e non lo guardiamo più?'] },
+      { zo: 'Leggete che cosa appare sullo schermo. Le cose sono diverse, ma la risposta è sempre la stessa. Il bambino la scopre da solo: chiamo un adulto.',
+        b: [(env) => { const i = gi(env), v = (j) => (i * 3 + j * 2) % 8, C = (j) => ['chiamo un adulto', 'i:spegni#3' + v(j)], X = (j) => [['continuo a guardare', 'i:schermo#guarda' + v(j)], ['mi nascondo e non dico niente', 'i:schermo#nasconde' + v(j)], ['tocco lo schermo per vedere altro', 'i:schermo#tocca' + v(j)]], S = ['Appare un mostro.', 'Uno sconosciuto vuole sapere il mio nome.', 'C’è una pubblicità che mi dice di comprare.', 'Si sente un urlo che fa paura.', 'Qualcuno chiede dove abito.', 'Compare una scritta che non capisco.']; return kies({ n: 4, k: 3, h: 690, picMax: 180, free: true, bank: [0, 1, 2, 3].map((j) => ({ g: j, say: S[[(i + j) % 6, (i + j) % 6, (i + j + 1) % 6, (i + j) % 6][0]] + ' Che cosa faccio?', r: C(j), x: X(j) })) })(env); }], key: 'La risposta è la stessa in tutte le righe: un adulto può aiutare sempre.', praat: 'Chi è il tuo adulto di fiducia qui a scuola?' },
+    ],
+  });
+module.exports = LIST;

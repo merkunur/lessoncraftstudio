@@ -7113,5 +7113,337 @@
     "title": "Da dove guardi? Punti di vista sulla piazza",
     "instruction": "Che cosa vedono i bambini dietro la fontana?",
     "printTitle": "Da dove guardi? Punti di vista sulla piazza"
+  },
+  "K-001": {
+    "title": "Gomito, ginocchio, polso: dove si piega il mio corpo?",
+    "instruction": "Guarda la prima figura. Dove si piega il corpo? Cerchia la figura giusta."
+  },
+  "K-026": {
+    "title": "Costruisco una girandola seguendo le figure",
+    "instruction": "Che cosa serve per la girandola? Cerchia quattro figure. Poi costruisci: segui i numeri."
+  },
+  "K-045": {
+    "title": "Zucchero, sale, sabbia, riso: che cosa si scioglie?",
+    "instruction": "Mescola nell’acqua. Si vede ancora? Colora il cerchio. Disegna i due bicchieri."
+  },
+  "K-051": {
+    "title": "L’aria c’è: sacchetto, cannuccia e palloncino",
+    "instruction": "Dove c’è tanta aria? Cerchia la figura."
+  },
+  "K-055": {
+    "title": "Impermeabile o no? Un cappotto per l’orso",
+    "instruction": "Metti una goccia d’acqua. Resta sopra o passa? Colora il cerchio."
+  },
+  "K-072": {
+    "title": "Ieri, oggi e domani: che cosa viene prima?",
+    "instruction": "Ascolta la storia. Rispondi: cerchia la figura."
+  },
+  "K-073": {
+    "title": "Che giorno è oggi? I giorni e la data",
+    "instruction": "Quale giorno viene subito dopo? Cerchialo."
+  },
+  "K-084": {
+    "title": "Suoniamo una storia: il temporale",
+    "instruction": "Quale suono è più forte? Cerchia la figura."
+  },
+  "K-091": {
+    "title": "I mesi dell’anno e i nostri compleanni",
+    "instruction": "Chi compie gli anni in questo mese? Cerchia il viso."
+  },
+  "K-095": {
+    "title": "Tanto tempo fa: dinosauri e castelli",
+    "instruction": "Ascolta la domanda. Cerchia la figura."
+  },
+  "K-096": {
+    "title": "Il cuore batte forte: corro, salto e mi riposo",
+    "instruction": "A chi batte più forte il cuore? Cerchia il bambino."
+  },
+  "K-097": {
+    "title": "Che cosa c’è in cielo? Sole, luna, stelle e aerei",
+    "instruction": "Quando lo vedi in cielo: di giorno o di notte? Colora il cerchio."
+  },
+  "K-142": {
+    "title": "I diritti valgono per tutti i bambini",
+    "instruction": "Chi ha questo diritto? Colora la stella. Poi ascolta: vale per tutti? Cerchia il pollice."
+  },
+  "K-151": {
+    "title": "Dove vanno le bucce? Facciamo il compost",
+    "instruction": "Va nella cassetta del compost? Colora il cerchio."
+  },
+  "K-158": {
+    "title": "Le rondini tornano: il viaggio e il nido",
+    "instruction": "Trova la rondine: ha la coda a due punte. Cerchiala. Poi ascolta e cerchia l’uccello giusto."
+  },
+  "K-173": {
+    "title": "Andiamo in biblioteca, al mercato, in piazza",
+    "instruction": "Dove andiamo? Ascolta e cerchia il posto."
+  },
+  "K-301": {
+    "title": "Apposta o per sbaglio? Poi si rimedia",
+    "instruction": "Chi l’ha fatto per sbaglio? Cerchia la figura."
+  },
+  "K-471": {
+    "title": "Da neonato a nonno: come si cresce",
+    "instruction": "Guarda bene. Ascolta la domanda e cerchia la persona giusta."
+  },
+  "K-589": {
+    "title": "Vado alla primaria: che cosa mi aspetto?",
+    "instruction": "Che cosa metto nello zaino? Cerchia tre figure."
+  },
+  "K-590": {
+    "title": "Ciao, scuola dell’infanzia: il mio ricordo",
+    "instruction": "Che cosa ti è piaciuto fare qui? Colora il cerchio."
+  },
+  "K-687": {
+    "title": "Di che cosa ha bisogno il mio corpo?",
+    "instruction": "Che cosa serve a questo bambino? Cerchialo."
+  },
+  "K-690": {
+    "title": "Pronto per ogni tempo: come mi vesto oggi?",
+    "instruction": "Guarda il tempo. Che cosa serve? Cerchialo."
+  },
+  "K-691": {
+    "title": "Animali e cibo: chi mangia che cosa?",
+    "instruction": "Che cosa mangia? Cerchia la figura."
+  },
+  "K-694": {
+    "title": "Spingo o tiro?",
+    "instruction": "Chi spinge? Cerchia una figura in ogni riga."
+  },
+  "K-697": {
+    "title": "La palla e lo scivolo: colpisci il bersaglio",
+    "instruction": "Lascia andare la palla. Dove rotola da sola? Cerchia lo scivolo."
+  },
+  "K-702": {
+    "title": "Il diario del mio fagiolo: dal seme alla pianta",
+    "instruction": "Che cosa viene prima? Scrivi 1, 2 e 3. Poi disegna il tuo fagiolo."
+  },
+  "K-703": {
+    "title": "Sole o ombra: dove fa più caldo?",
+    "instruction": "Dove fa più caldo? Cerchia la figura."
+  },
+  "K-705": {
+    "title": "So fare tante cose, e prima non le sapevo",
+    "instruction": "Chi è? Ascolta la domanda e cerchia la figura."
+  },
+  "K-706": {
+    "title": "La mia sera: cena, pigiama, storia e nanna",
+    "instruction": "È sera. Che cosa aiuta a dormire? Cerchialo."
+  },
+  "K-707": {
+    "title": "Un segreto che pesa lo racconto",
+    "instruction": "Come fa sentire la pancia questo segreto? Cerchia la figura."
+  },
+  "K-708": {
+    "title": "Ritrovo la calma e chiedo aiuto",
+    "instruction": "Guarda i due bambini. Chi è calmo? Cerchialo."
+  },
+  "K-709": {
+    "title": "Parole che fanno bene, parole che fanno male",
+    "instruction": "Ascolta le parole. Che faccia fa chi le sente? Cerchiala."
+  },
+  "K-710": {
+    "title": "Prima chiedo: la mia bolla, la tua bolla",
+    "instruction": "Chi è d’accordo? Guarda bene l’altro bambino e cerchia la figura."
+  },
+  "K-711": {
+    "title": "Starnutisco nel gomito: fermiamo i microbi",
+    "instruction": "Quale bambino si copre bene? Cerchialo."
+  },
+  "K-714": {
+    "title": "Tante famiglie, tutte famiglie",
+    "instruction": "Ascolta. Quale famiglia è? Cerchiala."
+  },
+  "K-716": {
+    "title": "Una volta e oggi: come vivevano i bisnonni",
+    "instruction": "Quale si usava una volta? Cerchialo."
+  },
+  "K-721": {
+    "title": "Che cosa è giusto per tutti?",
+    "instruction": "È giusto per tutti? Guarda i piatti e cerchia il pollice."
+  },
+  "K-723": {
+    "title": "La mappa del quartiere: trovo la strada",
+    "instruction": "Trova due posti sulla mappa. Cerchiali. Poi rispondi alle domande."
+  },
+  "K-745": {
+    "title": "Raccolta d’autunno: foglie, semi e frutti",
+    "instruction": "Guarda che cosa abbiamo trovato. Cerchia le foglie."
+  },
+  "K-747": {
+    "title": "Dove si scioglie prima il ghiaccio?",
+    "instruction": "È ghiaccio o è acqua? Colora il cerchio."
+  },
+  "K-748": {
+    "title": "A che cosa serve? Oggetti e lavori di ogni giorno",
+    "instruction": "Che cosa serve per questo lavoro? Cerchialo."
+  },
+  "K-750": {
+    "title": "Gioco in due: che cosa facciamo insieme?",
+    "instruction": "Che cosa si fa solo in due? Cerchialo."
+  },
+  "K-751": {
+    "title": "I diritti dei bambini: li ho anch’io",
+    "instruction": "Quale figura mostra questo diritto? Cerchiala."
+  },
+  "K-778": {
+    "title": "Acqua, luce, carta: non spreco",
+    "instruction": "Chi non spreca? Cerchia la figura."
+  },
+  "K-784": {
+    "title": "Costruisco uno strumento musicale",
+    "instruction": "Come si suona? Ascolta e cerchia lo strumento."
+  },
+  "K-785": {
+    "title": "Che cosa vuol dire diventare grandi?",
+    "instruction": "Cresco: che cosa mi serve più grande? Cerchia tre figure."
+  },
+  "K-786": {
+    "title": "Chi ha bisogno di una mano? Aiuto gli altri",
+    "instruction": "Chi aiuta? Cerchia la figura."
+  },
+  "K-791": {
+    "title": "Ciao! Saluti in tante lingue del mondo",
+    "instruction": "Chi sta salutando? Cerchia la figura."
+  },
+  "K-803": {
+    "title": "Casco, cintura e seggiolino: viaggio sicuro",
+    "instruction": "Che cosa serve? Cerchia la figura giusta."
+  },
+  "K-806": {
+    "title": "Pericoli in casa: questo non lo tocco",
+    "instruction": "Che cosa non tocco? Cerchialo."
+  },
+  "K-807": {
+    "title": "Vuoi giocare con me? Un amico nuovo",
+    "instruction": "È un modo gentile? Cerchia il pollice."
+  },
+  "K-809": {
+    "title": "Sto bene o sto male? Lo dico a un grande",
+    "instruction": "Come sta? Cerchia il sorriso o il cerotto."
+  },
+  "K-815": {
+    "title": "La Befana: un racconto dell’Epifania",
+    "instruction": "Ascolta la storia. Che cosa c’è nella storia? Cerchia tre figure."
+  },
+  "K-816": {
+    "title": "L’Italia ha la forma di uno stivale",
+    "instruction": "Quale figura somiglia a uno stivale? Cerchiala. Poi colora di blu il mare e colora la bandiera."
+  },
+  "K-817": {
+    "title": "Ti do, mi dai: il baratto",
+    "instruction": "Che cosa ha ogni bambino dopo lo scambio? Tira una linea."
+  },
+  "K-853": {
+    "title": "Assaggio di tutto un po’: cibi per crescere bene",
+    "instruction": "Trova la frutta. Cerchia quattro figure."
+  },
+  "K-854": {
+    "title": "Uno schermo mi fa paura? Spengo e lo dico",
+    "instruction": "Chi ha bisogno di aiuto? Cerchia la figura."
+  },
+  "K-870": {
+    "title": "Sbaglio, ci riprovo: non ci riesco ancora",
+    "instruction": "Quale figura viene dopo, quando ha imparato? Cerchiala."
+  },
+  "K-871": {
+    "title": "Ogni cosa al suo posto: riordino i giochi",
+    "instruction": "Dove va questa cosa? Cerchia la scatola."
+  },
+  "K-873": {
+    "title": "Un gioco per due: troviamo l’accordo",
+    "instruction": "Va bene fare così? Cerchia il pollice."
+  },
+  "K-887": {
+    "title": "Io e te: uguali e diversi",
+    "instruction": "Uguali o diversi? Cerchia il segno."
+  },
+  "K-888": {
+    "title": "Giochiamo al mercato: compro e vendo",
+    "instruction": "Quanti gettoni servono? Leggi il numero e colorali."
+  },
+  "K-889": {
+    "title": "Il tablet: quando, quanto e con chi",
+    "instruction": "Quale figura mostra una buona abitudine? Cerchiala."
+  },
+  "K-897": {
+    "title": "La calamita: che cosa attira?",
+    "instruction": "Prova con la calamita. La attira? Colora il cerchio."
+  },
+  "K-960": {
+    "title": "Le regole della nostra sezione",
+    "instruction": "Ascolta la regola. Chi la rispetta? Cerchia la figura."
+  },
+  "K-961": {
+    "title": "Chi lavora nella nostra scuola?",
+    "instruction": "Chi è? Ascolta e cerchia la persona."
+  },
+  "K-962": {
+    "title": "L’albero nelle stagioni: come cambia il nostro albero",
+    "instruction": "Guarda i vestiti. Che mese è? Cerchia l’albero di quel mese."
+  },
+  "K-963": {
+    "title": "Animali in inverno: chi dorme e chi parte?",
+    "instruction": "Ascolta. Quale animale fa così in inverno? Cerchialo."
+  },
+  "K-964": {
+    "title": "Dove cresce? Frutta e verdura dalla terra all’albero",
+    "instruction": "Guarda la frutta e la verdura. Dove cresce? Tira una linea."
+  },
+  "K-965": {
+    "title": "Feste da noi e in altre famiglie",
+    "instruction": "Ascolta. Quale cosa fa parte della festa? Cerchiala."
+  },
+  "K-966": {
+    "title": "Decidiamo insieme: si vota",
+    "instruction": "Quale gioco ha più voti? Cerchialo."
+  },
+  "K-967": {
+    "title": "Giochi d’ombra con la torcia",
+    "instruction": "Di chi è l’ombra? Cerchiala."
+  },
+  "K-968": {
+    "title": "Mi lavo i denti, mattina e sera: l’igiene dentale",
+    "instruction": "Quando ti lavi i denti? Cerchia due figure."
+  },
+  "K-970": {
+    "title": "Il 112: chiamo aiuto",
+    "instruction": "Colora i tasti del numero 112. Poi cerchia chi arriva."
+  },
+  "K-971": {
+    "title": "Mi prendo cura di un animale: gatto e chiocciola",
+    "instruction": "Che cosa serve al gatto? Ascolta e cerchia."
+  },
+  "K-972": {
+    "title": "Semino, annaffio, raccolgo: l’orto della scuola",
+    "instruction": "Che cosa serve per questo lavoro? Cerchialo."
+  },
+  "K-973": {
+    "title": "Quante zampe hai? Animali del giardino",
+    "instruction": "Ha le zampe o no? Colora il cerchio."
+  },
+  "K-977": {
+    "title": "La strada per andare a scuola",
+    "instruction": "Dove attraversiamo? Cerchia la figura giusta."
+  },
+  "K-978": {
+    "title": "In casa nostra facciamo così: le tradizioni di famiglia",
+    "instruction": "Un bambino racconta. Cerchia la figura giusta."
+  },
+  "K-981": {
+    "title": "I luoghi della scuola: che cosa ci faccio?",
+    "instruction": "Dove vado? Ascolta e cerchia la figura."
+  },
+  "K-982": {
+    "title": "Mare, montagna, pianura e città: i paesaggi",
+    "instruction": "Ascolta la domanda. Cerchia il paesaggio."
+  },
+  "K-983": {
+    "title": "So il mio indirizzo",
+    "instruction": "Quale porta ha questo numero? Cerchiala."
+  },
+  "K-996": {
+    "title": "Dal bruco alla farfalla: il giro della vita",
+    "instruction": "Ascolta l’indovinello. Chi è? Cerchialo."
   }
 }

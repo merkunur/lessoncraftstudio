@@ -13,6 +13,11 @@ responses at the origin for the same 300 s:
   - a response with Set-Cookie is never stored (nginx default);
   - stale-while-revalidate: a visitor gets the cached copy while one request re-renders in the background.
 
+2026-12-31: answers 301, 308, 404 and 410 are kept for 60 s. Before that only a 200 was stored, so a page that became
+a redirect (a merger) or was removed kept answering with its OLD copy: the background request got a 308, nginx could
+not store it, and the stale copy lived on until nobody had asked for it for two hours. A redirect of the site carries
+the locale cookie twice, which the cookie map now knows.
+
   python3 patch-nginx-hub-microcache.py            apply (backup, nginx -t, reload); idempotent
   python3 patch-nginx-hub-microcache.py --check    exit 1 when not installed
 """
@@ -26,6 +31,12 @@ ANCHOR = 'location ~ "^/[a-z]{2}(?:/(?:topic|activities|tools|standards|workshee
 CONF_BODY = """%s
 proxy_cache_path /var/cache/nginx/lcs-hubs levels=1:2 keys_zone=lcshubs:50m max_size=2g inactive=2h use_temp_path=off;
 """ % MARK
+
+VALID_OK = '        proxy_cache_valid 200 300s;\n'
+VALID_GONE = '        proxy_cache_valid 301 308 404 410 60s;\n'
+COOKIE_ONCE = '    "~^NEXT_LOCALE=[a-z]{2}; Path=/; Expires=[^;]+; Max-Age=86400; SameSite=lax$" 0;\n'
+COOKIE_TWICE = ('    "~^NEXT_LOCALE=[a-z]{2}; Path=/; Expires=[^;]+; Max-Age=86400; SameSite=lax, '
+                'NEXT_LOCALE=[a-z]{2}; Path=/; Expires=[^;]+; SameSite=lax$" 0;\n')
 
 # The map goes into the SITE file after its first line (map_hash_max_size): a map read before that line makes
 # nginx -t fail with "map_hash_max_size directive is duplicate" (conf.d is included first; CLAUDE.md section 32).
@@ -42,14 +53,14 @@ map $upstream_http_set_cookie $lcs_hub_cookie_nocache {
     default 1;
     "" 0;
     "~^NEXT_LOCALE=[a-z]{2}; Path=/; Expires=[^;]+; Max-Age=86400; SameSite=lax$" 0;
-}
-""" % MARK
+%s}
+""" % (MARK, COOKIE_TWICE)
 
 BLOCK = """        %s
         proxy_cache lcshubs;
         proxy_cache_key "$scheme$host$request_uri|$http_rsc|$http_next_router_prefetch|$http_next_router_state_tree|$http_next_url";
         proxy_cache_valid 200 300s;
-        proxy_cache_bypass $lcs_hub_nocache;
+%s        proxy_cache_bypass $lcs_hub_nocache;
         proxy_no_cache $lcs_hub_nocache;
         proxy_cache_use_stale updating error timeout http_500 http_502 http_503 http_504;
         proxy_cache_background_update on;
@@ -58,19 +69,44 @@ BLOCK = """        %s
         proxy_no_cache $lcs_hub_cookie_nocache;
         proxy_ignore_headers Cache-Control Expires Set-Cookie;
         add_header X-LCS-Hub-Cache $upstream_cache_status always;
-""" % MARK
+""" % (MARK, VALID_GONE)
 
 
 def installed(site):
     return MARK in site and os.path.exists(CONF) and MARK in open(CONF).read()
 
 
+def complete(site):
+    return VALID_GONE in site and COOKIE_TWICE in site
+
+
+def upgrade(site):
+    """An installed cache of before 2026-12-31 gets the two new lines (see the head of this file)."""
+    for old, new in ((VALID_OK, VALID_GONE), (COOKIE_ONCE, COOKIE_TWICE)):
+        if new in site:
+            continue
+        if site.count(old) != 1:
+            sys.exit('line found %d times (want 1): %s' % (site.count(old), old.strip()))
+        site = site.replace(old, old + new)
+    backup = '/root/nginx-backup-hubcache-%s' % time.strftime('%Y%m%dT%H%M%S')
+    shutil.copy2(SITE, backup)
+    open(SITE, 'w').write(site)
+    t = subprocess.run(['nginx', '-t'], capture_output=True, text=True)
+    if t.returncode != 0:
+        shutil.copy2(backup, SITE)
+        sys.exit('nginx -t FAILED, restored:\n' + t.stderr)
+    subprocess.check_call(['systemctl', 'reload', 'nginx'])
+    print('hub micro-cache: redirects and removed pages are kept for 60 s now (backup %s)' % backup)
+
+
 def main():
     site = open(SITE).read()
     if '--check' in sys.argv:
-        ok = installed(site)
+        ok = installed(site) and complete(site)
         print('hub micro-cache: ' + ('installed' if ok else 'NOT installed'))
         sys.exit(0 if ok else 1)
+    if installed(site) and not complete(site):
+        return upgrade(site)
     if installed(site):
         print('hub micro-cache: already installed (0 changes)')
         return

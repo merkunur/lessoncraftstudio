@@ -3482,3 +3482,8 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Lessons for page builders are now 39 (`stage-p/briefs/FI-PAGES.md`). 100 curriculum rows of maths entered, each read against the goal's own wording.
 - Found: the toy pictures "crayons" (three on one picture) and "cards" (a fan) make keys of counting pages false in ALL 11 languages; list and shared fix in work, renewal of the live pages follows at once.
 - Trap: a type with a picture theme stops a Finnish wave; `levelSetThemeless` in the batch's fi file.
+
+## 2026-12-31 (4): Italian mathematics for class 3 live (52 types, 780 sheets); a cache fault behind our mergers
+- it-mat-3 (PM2b): 10 musts, 50 shoulds, one fix round, gate of 4,655,826 checks, 16 more sheets read by the lead: no fault. One new point (written division). All 52 types answer live. Italian now: 470 types, 7,335 sheets; language and mathematics pages of all classes are done.
+- it-world-k (PW1, science, history, geography, civic life at 5 years, 83 types, 1,245 sheets) is written and under review.
+- Found while checking the standards pages: the hub cache stored only a 200, so a page that became a redirect or was removed went on answering with its old copy until nobody had asked for it for two hours. Now 301, 308, 404 and 410 are stored for 60 s (`patch-nginx-hub-microcache.py`, `--check` says so); proven on `/en/standards/1.RI.5`.

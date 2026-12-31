@@ -8900,5 +8900,190 @@
     "title": "Il lupo e il cane: somiglianze e differenze",
     "instruction": "Lupo o cane? Segna con una X e rispondi.",
     "printTitle": "Il lupo e il cane: somiglianze e differenze"
+  },
+  "K-003": {
+    "title": "Il burattino e il mio corpo: testa, braccia e gambe",
+    "instruction": "Ascolta la domanda. Fai anche tu così! Poi cerchia il burattino.",
+    "printTitle": "Il burattino e il mio corpo: testa, braccia e gambe"
+  },
+  "K-082": {
+    "title": "Dipingere insieme: pennello, spugna e rullo",
+    "instruction": "Con che cosa dipingi oggi? Colora il cerchio.",
+    "printTitle": "Dipingere insieme: pennello, spugna e rullo"
+  },
+  "K-085": {
+    "title": "Il teatro delle ombre: una storia in ordine",
+    "instruction": "Ascolta la storia. Rispondi: cerchia la figura giusta.",
+    "printTitle": "Il teatro delle ombre: una storia in ordine"
+  },
+  "K-089": {
+    "title": "Vicino, lontano, in mezzo: dove sono i bambini?",
+    "instruction": "Ascolta la domanda. Guarda dove sono i bambini e cerchia.",
+    "printTitle": "Vicino, lontano, in mezzo: dove sono i bambini?"
+  },
+  "K-099": {
+    "title": "Liscio o ruvido? Un gioco con il tatto",
+    "instruction": "Tocca le cose vere. Poi ascolta la domanda e cerchia la figura.",
+    "printTitle": "Liscio o ruvido? Un gioco con il tatto"
+  },
+  "K-101": {
+    "title": "Fuori con ogni tempo: mi muovo e mi scaldo",
+    "instruction": "Che tempo fa? Che cosa fanno i bambini? Unisci.",
+    "printTitle": "Fuori con ogni tempo: mi muovo e mi scaldo"
+  },
+  "K-103": {
+    "title": "I giochi sono di tutti: bambole, camion e pentole",
+    "instruction": "Con che cosa ti piace giocare? Colora il cerchio. Puoi sceglierne anche più di uno.",
+    "printTitle": "I giochi sono di tutti: bambole, camion e pentole"
+  },
+  "K-106": {
+    "title": "Costruzioni con i cubi: una casa passo dopo passo",
+    "instruction": "Che cosa viene prima? Cerchia la figura.",
+    "printTitle": "Costruzioni con i cubi: una casa passo dopo passo"
+  },
+  "K-128": {
+    "title": "Di più, di meno, uguale: cappelli, sciarpe e slitte",
+    "instruction": "Unisci le cose a due a due. Ascolta la domanda e cerchia la fila.",
+    "printTitle": "Di più, di meno, uguale: cappelli, sciarpe e slitte"
+  },
+  "K-130": {
+    "title": "Dividiamo con un amico: quanti a te, quanti a me?",
+    "instruction": "Uno a te, uno a me: unisci ogni biscotto a un piatto.",
+    "printTitle": "Dividiamo con un amico: quanti a te, quanti a me?"
+  },
+  "K-131": {
+    "title": "Piccolo, medio, grande: di chi è?",
+    "instruction": "Di chi è? Unisci.",
+    "printTitle": "Piccolo, medio, grande: di chi è?"
+  },
+  "K-140": {
+    "title": "L’armadio dei giochi: che cosa è fuori posto?",
+    "instruction": "Guarda ogni ripiano. Che cosa è fuori posto? Cerchialo.",
+    "printTitle": "L’armadio dei giochi: che cosa è fuori posto?"
+  },
+  "K-144": {
+    "title": "Dopo Natale, via l’albero: quanti addobbi restano?",
+    "instruction": "Guarda nella scatola. Sull’albero metti una croce sulle stesse cose. Colora quello che resta.",
+    "printTitle": "Dopo Natale, via l’albero: quanti addobbi restano?"
+  },
+  "K-145": {
+    "title": "Un fungo nel bosco: che cosa faccio?",
+    "instruction": "Un fungo! Chi fa la cosa giusta? Cerchia la figura.",
+    "printTitle": "Un fungo nel bosco: che cosa faccio?"
+  },
+  "K-149": {
+    "title": "Il mio attaccapanni: accoglienza in sezione",
+    "instruction": "Trova le due figure uguali. Unisci il cartellino al suo gancio.",
+    "printTitle": "Il mio attaccapanni: accoglienza in sezione"
+  },
+  "K-150": {
+    "title": "Uccellini alla mangiatoia: dove ce ne sono di più?",
+    "instruction": "Guarda le due mangiatoie. Ascolta la domanda e cerchia.",
+    "printTitle": "Uccellini alla mangiatoia: dove ce ne sono di più?"
+  },
+  "K-155": {
+    "title": "Giro giro tondo: la filastrocca in figure",
+    "instruction": "Canta la filastrocca. Ascolta la domanda e cerchia la figura.",
+    "printTitle": "Giro giro tondo: la filastrocca in figure"
+  },
+  "K-164": {
+    "title": "Quale coda è più lunga? Confronto lungo e corto",
+    "instruction": "Guarda le due code. Qual è più lunga? Cerchiala.",
+    "printTitle": "Quale coda è più lunga? Confronto lungo e corto"
+  },
+  "K-189": {
+    "title": "La lista della spesa: la leggo e faccio la mia",
+    "instruction": "Guarda la lista. Cerchia le cose che sono sulla lista.",
+    "printTitle": "La lista della spesa: la leggo e faccio la mia"
+  },
+  "K-190": {
+    "title": "Un messaggio per te: disegno, segno e spedisco",
+    "instruction": "Colora la figura che vuoi mandare. Sotto fai un segno tutto tuo.",
+    "printTitle": "Un messaggio per te: disegno, segno e spedisco"
+  },
+  "K-215": {
+    "title": "Uccellini e bambini: il corpo a confronto",
+    "instruction": "Ascolta la domanda. Cerchia la figura giusta.",
+    "printTitle": "Uccellini e bambini: il corpo a confronto"
+  },
+  "K-305": {
+    "title": "La casa nuova: che cosa porto con me?",
+    "instruction": "Che cosa può andare nello scatolone? Cerchia la figura.",
+    "printTitle": "La casa nuova: che cosa porto con me?"
+  },
+  "K-688": {
+    "title": "C’è vento oggi? Me lo dice la girandola",
+    "instruction": "Guarda bene. In quale figura c’è vento? Cerchiala.",
+    "printTitle": "C’è vento oggi? Me lo dice la girandola"
+  },
+  "K-770": {
+    "title": "Il cerchio che diventa… un disegno tutto mio",
+    "instruction": "Gira il foglio. Che cosa può diventare il cerchio? Disegna.",
+    "printTitle": "Il cerchio che diventa… un disegno tutto mio"
+  },
+  "K-797": {
+    "title": "La vendemmia: che cosa succede all’uva?",
+    "instruction": "Che cosa viene prima? Cerchia la figura.",
+    "printTitle": "La vendemmia: che cosa succede all’uva?"
+  },
+  "K-934": {
+    "title": "Ascolto e faccio: prima questo, poi quello",
+    "instruction": "Che cosa si è messo l’orso? Ascolta e cerchia l’orso giusto.",
+    "printTitle": "Ascolto e faccio: prima questo, poi quello"
+  },
+  "K-945": {
+    "title": "Il pettirosso: ascolto e scopro",
+    "instruction": "Ascolta. Poi rispondi: cerchia la figura giusta.",
+    "printTitle": "Il pettirosso: ascolto e scopro"
+  },
+  "K-969": {
+    "title": "Apparecchiamo la tavola: uno per ogni bambino",
+    "instruction": "Guarda i bambini a tavola. Cerchia il vassoio che basta per tutti.",
+    "printTitle": "Apparecchiamo la tavola: uno per ogni bambino"
+  },
+  "K-976": {
+    "title": "Si aggiusta! Che cosa serve per riparare?",
+    "instruction": "Che cosa serve per aggiustare? Unisci.",
+    "printTitle": "Si aggiusta! Che cosa serve per riparare?"
+  },
+  "K-984": {
+    "title": "Frutta e verdura d’autunno: conto fino a cinque",
+    "instruction": "Quanti sono? Conta toccando. Colora un cerchio per ognuno.",
+    "printTitle": "Frutta e verdura d’autunno: conto fino a cinque"
+  },
+  "K-985": {
+    "title": "San Martino: il mantello diviso in due",
+    "instruction": "Ascolta la storia. Rispondi: cerchia la figura giusta.",
+    "printTitle": "San Martino: il mantello diviso in due"
+  },
+  "K-987": {
+    "title": "Biscotti e pane fatti da noi: prima, poi, alla fine",
+    "instruction": "Che cosa viene prima? Cerchia la figura.",
+    "printTitle": "Biscotti e pane fatti da noi: prima, poi, alla fine"
+  },
+  "K-989": {
+    "title": "Stivali e muffole: trova le coppie uguali",
+    "instruction": "Quali stanno insieme? Unisci le due cose uguali.",
+    "printTitle": "Stivali e muffole: trova le coppie uguali"
+  },
+  "K-990": {
+    "title": "Impronte di animali: di chi sono?",
+    "instruction": "Di chi è l’impronta? Unisci.",
+    "printTitle": "Impronte di animali: di chi sono?"
+  },
+  "K-991": {
+    "title": "Vestirsi in autonomia: che cosa metto prima?",
+    "instruction": "Che cosa si mette prima? Cerchia la figura.",
+    "printTitle": "Vestirsi in autonomia: che cosa metto prima?"
+  },
+  "K-997": {
+    "title": "Mi vedono al buio: che cosa brilla?",
+    "instruction": "Chi si vede al buio? Ascolta la domanda e cerchia la figura.",
+    "printTitle": "Mi vedono al buio: che cosa brilla?"
+  },
+  "K-998": {
+    "title": "La tombola del bosco: che cosa trovo in autunno?",
+    "instruction": "Che cosa vedi fuori? Colora il cerchio di quello che trovi.",
+    "printTitle": "La tombola del bosco: che cosa trovo in autunno?"
   }
 }

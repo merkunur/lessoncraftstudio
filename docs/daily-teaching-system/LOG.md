@@ -3512,3 +3512,9 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Rules 74 to 82 of `stage-p/briefs/IT-COMMON.md` (every question answerable from the page; no numbered exercise without a task; «per esempio» against all five copies; no later line gives the order away; no subtraction with years in class 2; one line for each sentence asked; history in clothes of its time; map rules; words).
 - `scripts/worksheet-gen/lib/locale-head.js`: a title ending in «in seconda», «: terza», «per la seconda» no longer gets the class a second time. Live copies: DEFECT-QUEUE.
 - PW5 (`it/world-3`) in review, PT1 (`it/temi-1`) being written; 23 % of the weekly limit left at 17:45.
+
+**2026-12-31 (9), 17:58 to 20:40: Italian science, prehistory and first civilisations of class 3 (PW5) and the themes September to January for ages 3 and 4 (PT1) LIVE.**
+- `it-world-3` (yup, 70 types, 1,050 sheets, six new types and points G3-255 to 259, 270): review 16 musts, 43 shoulds; gate 2,764 checks, 440 poisons; 20 finished sheets read, no fault; 70 of 70 answer live. Commits `42de9bdc3`, `f5236b85e`.
+- `it-temi-1` (yuf, 38 types, 570 sheets, new K-797): review 22 musts, 65 shoulds, most of them pictures (rays only beside the right answers, two possible orders, a real stove, the poor man always dark-skinned); lead asked for two drawings again (cat without a head, fennel like an onion); 38 of 38 live. Commits `f094d44fd`, `0e8931567`.
+- Rules 83 to 96 added to `stage-p/briefs/IT-COMMON.md`. **For ages 3 to 5 the picture is the page: the lead looks at finished ZIPs large, not only at the contact sheet.**
+- In work: PT2 (`it/temi-2`, yuk, 41 types, February to June) and the first unit lane of the plan, UM2 (`it/units-math-1`, 14 units). Italian: 894 page types, 13,695 sheets, 300 books, 2 units. Usage 20 % left at 20:37.

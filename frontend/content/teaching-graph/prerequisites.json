@@ -867,6 +867,25 @@
   ],
   "3:made-in-italy-research": [
    "3:craft-to-factory"
+  ],
+  "3:water-rises-when-immersed": [
+   "3:same-volume-new-shape"
+  ],
+  "3:dynamometer": [
+   "3:friction"
+  ],
+  "3:why-people-write": [
+   "3:timeline-thousands-of-years",
+   "3:first-farmers"
+  ],
+  "3:kinds-of-writing": [
+   "3:why-people-write"
+  ],
+  "3:river-civilisations": [
+   "3:kinds-of-writing"
+  ],
+  "3:peoples-of-the-sea": [
+   "3:river-civilisations"
   ]
  }
 }

@@ -19365,6 +19365,88 @@
     }
    ],
    "why": "The child colours land and sea, names Sicilia and Sardegna and finds places it has heard of on the map."
+  },
+  "3:water-rises-when-immersed": {
+   "rows": [
+    {
+     "id": "SCI25.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI25.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI25.C1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the jug before and after, calculates the difference, compares the volumes of solids and shows that the volume stays when the shape changes."
+  },
+  "3:dynamometer": {
+   "rows": [
+    {
+     "id": "SCI25.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI25.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the scale of the dynamometer, orders lifting, pulling and rolling by force, draws the bars and gives the reason."
+  },
+  "3:why-people-write": {
+   "rows": [
+    {
+     "id": "STO25.B3",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a drawn tablet as a source, orders the steps towards writing and explains what writing made possible."
+  },
+  "3:kinds-of-writing": {
+   "rows": [
+    {
+     "id": "STO25.B4",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares three kinds of writing in a table and explains why few signs are easier to learn."
+  },
+  "3:river-civilisations": {
+   "rows": [
+    {
+     "id": "STO25.B5",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the rivers on a map, orders the farming year on the Nile and compares the two civilisations."
+  },
+  "3:peoples-of-the-sea": {
+   "rows": [
+    {
+     "id": "STO25.B5",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches each people with its works, reads what a ship carries out and brings back, and draws its route on the map."
   }
  }
 }

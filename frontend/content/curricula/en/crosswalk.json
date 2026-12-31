@@ -13330,6 +13330,10 @@
    ],
    "by": "code"
   },
+  "3:dynamometer": {
+   "none": "the point names no standard of these documents (\"READINESS:dynamometer\")",
+   "by": "code"
+  },
   "3:fair-test-ramp": {
    "none": "the point names no standard of these documents (\"READINESS:fair-test-ramp\")",
    "by": "code"
@@ -13527,6 +13531,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:water-rises-when-immersed": {
+   "none": "the point names no standard of these documents (\"READINESS:water-rises-when-immersed\")",
+   "by": "code"
   },
   "3:combine-materials": {
    "rows": [
@@ -17142,6 +17150,22 @@
   },
   "3:timeline-thousands-of-years": {
    "none": "the point names no standard of these documents (\"READINESS:timeline-thousands-of-years\")",
+   "by": "code"
+  },
+  "3:why-people-write": {
+   "none": "the point names no standard of these documents (\"READINESS:why-people-write\")",
+   "by": "code"
+  },
+  "3:kinds-of-writing": {
+   "none": "the point names no standard of these documents (\"READINESS:kinds-of-writing\")",
+   "by": "code"
+  },
+  "3:river-civilisations": {
+   "none": "the point names no standard of these documents (\"READINESS:river-civilisations\")",
+   "by": "code"
+  },
+  "3:peoples-of-the-sea": {
+   "none": "the point names no standard of these documents (\"READINESS:peoples-of-the-sea\")",
    "by": "code"
   },
   "3:romans-along-the-rhine": {

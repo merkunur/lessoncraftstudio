@@ -8371,6 +8371,96 @@
     }
    ],
    "why": "Three cards are read; the child writes questions, two sources and an own card with its source."
+  },
+  "3:water-rises-when-immersed": {
+   "rows": [
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the jug before and after, calculates the difference, compares the volumes of solids and shows that the volume stays when the shape changes."
+  },
+  "3:dynamometer": {
+   "rows": [
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "TEC.T3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the scale of the dynamometer, orders lifting, pulling and rolling by force, draws the bars and gives the reason."
+  },
+  "3:why-people-write": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a drawn tablet as a source, orders the steps towards writing and explains what writing made possible."
+  },
+  "3:kinds-of-writing": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares three kinds of writing in a table and explains why few signs are easier to learn."
+  },
+  "3:river-civilisations": {
+   "rows": [
+    {
+     "id": "STO.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the rivers on a map, orders the farming year on the Nile and compares the two civilisations."
+  },
+  "3:peoples-of-the-sea": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches each people with its works, reads what a ship carries out and brings back, and draws its route on the map."
   }
  },
  "none": {

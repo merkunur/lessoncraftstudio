@@ -4,8 +4,473 @@
  "rules": {
   "end": "one part per unit: the part with the most tasks in its unit check (tie: the earlier part)",
   "middle": "one part per unit whose last class day (lessons days||2, +3 per unit) is within the first half of the plan; topped up to 6 with second-best parts",
-  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Grade undefined: an entry check of  at level 1"
+  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Grade 1: an entry check of  at level 1"
  },
- "checks": [],
- "rulings": {}
+ "checks": [
+  {
+   "id": "year-1-math-end",
+   "grade": "1",
+   "subject": "math",
+   "time": "end",
+   "slug": "prove-di-ingresso-intermedie-finali-matematica-classe-prima",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "it1-mat-addizioni-20",
+     "lesson": "1:fluency-within-20#mi-alleno-addizioni-entro-il-20",
+     "n": 7,
+     "title": "Mi alleno: addizioni entro il 20",
+     "type": "G1-216",
+     "rank": null,
+     "placed": "Adding to 20 in the way the child likes best."
+    },
+    {
+     "unit": "it1-mat-sottrazioni-20",
+     "lesson": "1:fluency-within-20#mi-alleno-sottrazioni-entro-il-20",
+     "n": 8,
+     "title": "Mi alleno: sottrazioni entro il 20",
+     "type": "G1-217",
+     "rank": null,
+     "placed": "Taking away to 20."
+    },
+    {
+     "unit": "it1-mat-problemi-20",
+     "lesson": "1:word-problems#quale-parte-manca",
+     "n": 1,
+     "title": "Quale parte manca?",
+     "type": "G1-567",
+     "rank": null,
+     "placed": "The story with a missing part."
+    },
+    {
+     "unit": "it1-mat-misure",
+     "lesson": "1:measure-length-units#il-righello-centimetri",
+     "n": 3,
+     "title": "Il righello: centimetri",
+     "type": "G1-910",
+     "rank": null,
+     "placed": "Reading a ruler."
+    },
+    {
+     "unit": "it1-mat-tempo",
+     "lesson": "1:time-read#e-mezza-la-lancetta-corta-sta",
+     "n": 5,
+     "title": "E mezza: la lancetta corta sta a metà strada",
+     "type": "G1-149",
+     "rank": null,
+     "placed": "Half past is what the class has learned last about the clock."
+    },
+    {
+     "unit": "it1-mat-numeri-100",
+     "lesson": "1:tens-and-ones#decine-e-unita",
+     "n": 3,
+     "title": "Decine e unità",
+     "type": "G1-120",
+     "rank": null,
+     "placed": "Tens and ones carry the numbers to 100."
+    },
+    {
+     "unit": "it1-mat-calcolo-100",
+     "lesson": "1:mental-math-to-100",
+     "n": 1,
+     "title": "Aggiungo e tolgo decine",
+     "type": "G1-558",
+     "rank": null,
+     "placed": "Whole tens are the first step of calculating to 100."
+    },
+    {
+     "unit": "it1-mat-euro",
+     "lesson": "1:coins",
+     "n": 1,
+     "title": "Riconosco le monete e le conto",
+     "type": "G1-228",
+     "rank": null,
+     "placed": "Adding coins."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it1-mat-numeri-0-10",
+     "lesson": "1:compare-order-two-digit",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it1-mat-amici-del-10",
+     "lesson": "K:number-bonds-k#scompongo-il-5-e-il-6",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it1-mat-problemi-10",
+     "lesson": "1:stories-for-number-sentences",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it1-mat-figure",
+     "lesson": "1:shape-attributes",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it1-mat-dati-caso",
+     "lesson": "2:chance-certain-possible#certo-possibile-impossibile",
+     "reason": "The unit runs in the last week of the year, at the same time as the prova finale."
+    },
+    {
+     "unit": "it1-mat-piu-meno-10",
+     "lesson": "1:fluency-within-20",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it1-mat-spazio-linee",
+     "lesson": "1:position-words-in-pictures",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it1-mat-decina-20",
+     "lesson": "1:abacus-tens-ones",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    }
+   ]
+  },
+  {
+   "id": "year-1-math-middle",
+   "grade": "1",
+   "subject": "math",
+   "time": "middle",
+   "slug": "prove-di-ingresso-intermedie-finali-matematica-classe-prima",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "it1-mat-numeri-0-10",
+     "lesson": "1:compare-order-two-digit",
+     "n": 5,
+     "title": "Maggiore, minore, uguale: i segni > < =",
+     "type": "G1-114",
+     "rank": null,
+     "placed": "Comparing shows both the number and its sign."
+    },
+    {
+     "unit": "it1-mat-amici-del-10",
+     "lesson": "1:make-10",
+     "n": 4,
+     "title": "Gli amici del 10",
+     "type": "G1-106",
+     "rank": null,
+     "placed": "The pairs of ten carry the additions of the second half of the year."
+    },
+    {
+     "unit": "it1-mat-piu-meno-10",
+     "lesson": "1:fluency-within-20",
+     "n": 8,
+     "title": "Calcolo a mente entro il 10",
+     "type": "G1-214",
+     "rank": null,
+     "placed": "Adding and taking away to 10 in the head is the core of the unit."
+    },
+    {
+     "unit": "it1-mat-problemi-10",
+     "lesson": "1:word-problems#aggiungo-o-tolgo-decido-io",
+     "n": 3,
+     "title": "Aggiungo o tolgo? Decido io",
+     "type": "G1-238",
+     "rank": null,
+     "placed": "The child decides between plus and minus."
+    },
+    {
+     "unit": "it1-mat-spazio-linee",
+     "lesson": "1:position-words-in-pictures",
+     "n": 1,
+     "title": "Davanti, dietro, a destra, a sinistra",
+     "type": "G1-989",
+     "rank": null,
+     "placed": "Right and left are the part of the unit that the whole year needs."
+    },
+    {
+     "unit": "it1-mat-figure",
+     "lesson": "1:solids-and-their-faces",
+     "n": 5,
+     "title": "Cubo, parallelepipedo, sfera, cilindro, cono",
+     "type": "G1-914",
+     "rank": null,
+     "placed": "Solids: the entry check asks the plane shapes."
+    },
+    {
+     "unit": "it1-mat-decina-20",
+     "lesson": "1:abacus-tens-ones",
+     "n": 2,
+     "title": "L’abaco: unità e decine",
+     "type": "G1-188",
+     "rank": null,
+     "placed": "Ten and ones carry the numbers to 100."
+    }
+   ],
+   "taughtBy": {
+    "half": 99.5,
+    "of": 199,
+    "units": [
+     {
+      "unit": "it1-mat-numeri-0-10",
+      "lastDay": 17
+     },
+     {
+      "unit": "it1-mat-amici-del-10",
+      "lastDay": 29
+     },
+     {
+      "unit": "it1-mat-piu-meno-10",
+      "lastDay": 45
+     },
+     {
+      "unit": "it1-mat-problemi-10",
+      "lastDay": 57
+     },
+     {
+      "unit": "it1-mat-spazio-linee",
+      "lastDay": 69
+     },
+     {
+      "unit": "it1-mat-figure",
+      "lastDay": 81
+     },
+     {
+      "unit": "it1-mat-decina-20",
+      "lastDay": 97
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-math-beginning",
+   "grade": "1",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "prove-di-ingresso-intermedie-finali-matematica-classe-prima",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "it1-mat-numeri-0-10",
+     "lesson": "1:quick-look-say-how",
+     "n": 3,
+     "title": "A colpo d’occhio: come hai visto 8?",
+     "type": "G1-987",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "it1-mat-numeri-0-10",
+     "lesson": "1:compare-order-two-digit",
+     "n": 5,
+     "title": "Maggiore, minore, uguale: i segni > < =",
+     "type": "G1-114",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "it1-mat-numeri-0-10",
+     "lesson": "1:ordinal-numbers",
+     "n": 7,
+     "title": "Primo, secondo, terzo: i numeri ordinali",
+     "type": "G1-315",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "it1-mat-problemi-10",
+     "lesson": "1:picture-graphs-sort-count",
+     "n": 5,
+     "title": "Classifico, conto e leggo l’ideogramma",
+     "type": "G1-146",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "it1-mat-spazio-linee",
+     "lesson": "1:position-words-in-pictures",
+     "n": 1,
+     "title": "Davanti, dietro, a destra, a sinistra",
+     "type": "G1-989",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "it1-mat-figure",
+     "lesson": "1:shape-attributes",
+     "n": 1,
+     "title": "Riconosco le figure da lati e vertici",
+     "type": "G1-381",
+     "rank": null,
+     "ruled": "A child brings circle, square and triangle from the scuola dell’infanzia; the unit itself comes in December.",
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  }
+ ],
+ "rulings": {
+  "year-1-math-beginning": {
+   "add": [
+    {
+     "unit": "it1-mat-figure",
+     "lesson": "1:shape-attributes",
+     "level": 1,
+     "reason": "A child brings circle, square and triangle from the scuola dell’infanzia; the unit itself comes in December."
+    }
+   ]
+  },
+  "year-1-math-middle": {
+   "place": [
+    {
+     "unit": "it1-mat-numeri-0-10",
+     "lessons": [
+      "1:compare-order-two-digit"
+     ],
+     "reason": "Comparing shows both the number and its sign."
+    },
+    {
+     "unit": "it1-mat-amici-del-10",
+     "lessons": [
+      "1:make-10"
+     ],
+     "reason": "The pairs of ten carry the additions of the second half of the year."
+    },
+    {
+     "unit": "it1-mat-piu-meno-10",
+     "lessons": [
+      "1:fluency-within-20"
+     ],
+     "reason": "Adding and taking away to 10 in the head is the core of the unit."
+    },
+    {
+     "unit": "it1-mat-problemi-10",
+     "lessons": [
+      "1:word-problems#aggiungo-o-tolgo-decido-io"
+     ],
+     "reason": "The child decides between plus and minus."
+    },
+    {
+     "unit": "it1-mat-spazio-linee",
+     "lessons": [
+      "1:position-words-in-pictures"
+     ],
+     "reason": "Right and left are the part of the unit that the whole year needs."
+    },
+    {
+     "unit": "it1-mat-figure",
+     "lessons": [
+      "1:solids-and-their-faces"
+     ],
+     "reason": "Solids: the entry check asks the plane shapes."
+    },
+    {
+     "unit": "it1-mat-decina-20",
+     "lessons": [
+      "1:abacus-tens-ones"
+     ],
+     "reason": "Ten and ones carry the numbers to 100."
+    }
+   ]
+  },
+  "year-1-math-end": {
+   "drop": [
+    {
+     "unit": "it1-mat-numeri-0-10",
+     "lesson": "1:compare-order-two-digit",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it1-mat-amici-del-10",
+     "lesson": "K:number-bonds-k#scompongo-il-5-e-il-6",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it1-mat-problemi-10",
+     "lesson": "1:stories-for-number-sentences",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it1-mat-figure",
+     "lesson": "1:shape-attributes",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it1-mat-dati-caso",
+     "lesson": "2:chance-certain-possible#certo-possibile-impossibile",
+     "reason": "The unit runs in the last week of the year, at the same time as the prova finale."
+    },
+    {
+     "unit": "it1-mat-piu-meno-10",
+     "lesson": "1:fluency-within-20",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it1-mat-spazio-linee",
+     "lesson": "1:position-words-in-pictures",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it1-mat-decina-20",
+     "lesson": "1:abacus-tens-ones",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    }
+   ],
+   "place": [
+    {
+     "unit": "it1-mat-addizioni-20",
+     "lessons": [
+      "1:fluency-within-20#mi-alleno-addizioni-entro-il-20"
+     ],
+     "reason": "Adding to 20 in the way the child likes best."
+    },
+    {
+     "unit": "it1-mat-sottrazioni-20",
+     "lessons": [
+      "1:fluency-within-20#mi-alleno-sottrazioni-entro-il-20"
+     ],
+     "reason": "Taking away to 20."
+    },
+    {
+     "unit": "it1-mat-problemi-20",
+     "lessons": [
+      "1:word-problems#quale-parte-manca"
+     ],
+     "reason": "The story with a missing part."
+    },
+    {
+     "unit": "it1-mat-misure",
+     "lessons": [
+      "1:measure-length-units#il-righello-centimetri"
+     ],
+     "reason": "Reading a ruler."
+    },
+    {
+     "unit": "it1-mat-tempo",
+     "lessons": [
+      "1:time-read#e-mezza-la-lancetta-corta-sta"
+     ],
+     "reason": "Half past is what the class has learned last about the clock."
+    },
+    {
+     "unit": "it1-mat-numeri-100",
+     "lessons": [
+      "1:tens-and-ones#decine-e-unita"
+     ],
+     "reason": "Tens and ones carry the numbers to 100."
+    },
+    {
+     "unit": "it1-mat-calcolo-100",
+     "lessons": [
+      "1:mental-math-to-100"
+     ],
+     "reason": "Whole tens are the first step of calculating to 100."
+    },
+    {
+     "unit": "it1-mat-euro",
+     "lessons": [
+      "1:coins"
+     ],
+     "reason": "Adding coins."
+    }
+   ]
+  }
+ }
 }

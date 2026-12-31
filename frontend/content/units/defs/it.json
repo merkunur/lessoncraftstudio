@@ -132,8 +132,1321 @@
     }
    ],
    "weeks": 2
+  },
+  {
+   "id": "it1-mat-numeri-0-10",
+   "slug": "numeri-da-0-a-10-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "I numeri da 0 a 10",
+   "metaTitle": "I numeri da 0 a 10 in classe prima: UDA e schede",
+   "metaDescription": "I numeri da 0 a 10 in classe prima: {L} lezioni in {W} settimane per scrivere bene le cifre, contare a colpo d’occhio, confrontare con < e > e usare la linea.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:write-digits-clearly",
+     "types": [
+      "G1-988"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:numbers-in-play-nature-music",
+     "types": [
+      "K-168"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:quick-look-say-how",
+     "types": [
+      "G1-987"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:number-line-placement",
+     "types": [
+      "G1-274",
+      "G1-138"
+     ],
+     "tool": "number-line",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-138": 1
+     },
+     "noHard": [
+      "G1-138"
+     ]
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "types": [
+      "G1-114"
+     ],
+     "tool": null,
+     "activity": "friendship-bridge.compare-balance.k-cc-c-6",
+     "planDays": 2
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-116",
+      "G1-117"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-116": 1,
+      "G1-117": 1
+     },
+     "noHard": [
+      "G1-116",
+      "G1-117"
+     ]
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "types": [
+      "G1-315",
+      "G1-318"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it1-mat-piu-meno-10",
+   "slug": "addizioni-e-sottrazioni-entro-il-10-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Addizioni e sottrazioni entro il 10",
+   "metaTitle": "Addizioni e sottrazioni entro il 10: classe prima",
+   "metaDescription": "Addizioni e sottrazioni entro il 10 in classe prima: {L} lezioni in {W} settimane con disegni, dita, domino e linea dei numeri, fino al calcolo a mente.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-101",
+      "G1-110"
+     ],
+     "tool": null,
+     "activity": "numberbond.find-the-total.1-oa-a-1",
+     "planDays": 2,
+     "noHard": [
+      "G1-110"
+     ],
+     "prefer": [
+      "schieramenti-moltiplicazione-g1110-2",
+      "schieramenti-moltiplicazione-g1110-3",
+      "schieramenti-moltiplicazione-g1110-4"
+     ]
+    },
+    {
+     "point": "1:write-the-equation",
+     "types": [
+      "G1-444"
+     ],
+     "tool": "missing-question",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:subtract-cross-out",
+     "types": [
+      "G1-103",
+      "G1-104"
+     ],
+     "tool": null,
+     "activity": "ten-frame.show-the-operation.k-oa-a-1",
+     "planDays": 2
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "id": "1:count-on-back-hops#salti-avanti-e-salti-indietro-sulla",
+     "types": [
+      "G1-118",
+      "G1-119"
+     ],
+     "tool": "number-line",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-118": 1,
+      "G1-119": 1
+     },
+     "noHard": [
+      "G1-118",
+      "G1-119"
+     ]
+    },
+    {
+     "point": "1:add-within-10-models",
+     "id": "1:add-within-10-models#lo-zero-nelle-operazioni",
+     "types": [
+      "G1-673"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-219",
+      "G1-113"
+     ],
+     "tool": "number-balance",
+     "activity": "match-pairs.addition-and-subtraction-pairs.1-oa-d-7",
+     "planDays": 2
+    },
+    {
+     "point": "1:missing-number-equations",
+     "types": [
+      "G1-218",
+      "G1-115"
+     ],
+     "tool": "the-gap",
+     "activity": "match-pairs.find-the-missing-number.1-oa-d-8",
+     "planDays": 1
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-214"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it1-mat-problemi-10",
+   "slug": "primi-problemi-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "I primi problemi e i primi grafici",
+   "metaTitle": "Problemi classe prima: addizione e sottrazione, schede",
+   "metaDescription": "I primi problemi in classe prima: {L} lezioni in {W} settimane per ascoltare, disegnare e risolvere piccole storie, raccogliere dati e leggere un grafico.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:stories-for-number-sentences",
+     "types": [
+      "G1-960"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-213",
+      "G1-240"
+     ],
+     "tool": "part-whole-frame",
+     "activity": "ten-frame.solve-the-story.k-oa-a-2",
+     "planDays": 2,
+     "core": {
+      "G1-213": 1
+     },
+     "noHard": [
+      "G1-213"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#aggiungo-o-tolgo-decido-io",
+     "types": [
+      "G1-238",
+      "G1-239"
+     ],
+     "tool": "missing-question",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-238": 1,
+      "G1-239": 1
+     },
+     "noHard": [
+      "G1-238"
+     ]
+    },
+    {
+     "point": "1:sort-three-groups",
+     "types": [
+      "G1-160"
+     ],
+     "tool": null,
+     "activity": "mims-baskets.category-sort.l-k-5-a",
+     "planDays": 1
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "types": [
+      "G1-146",
+      "G1-141"
+     ],
+     "tool": null,
+     "activity": "choice-board.sort-count.k-md-b-3",
+     "planDays": 1
+    },
+    {
+     "point": "1:bar-graphs",
+     "types": [
+      "G1-143",
+      "G1-147"
+     ],
+     "tool": "class-graph",
+     "activity": "graph-it.bar-graph.2-md-d-10",
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-mat-spazio-linee",
+   "slug": "spazio-linee-e-percorsi-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Spazio, linee e percorsi",
+   "metaTitle": "Spazio, linee e percorsi in classe prima: UDA",
+   "metaDescription": "Lo spazio in classe prima: {L} lezioni in {W} settimane con destra e sinistra, linee aperte e chiuse, confini, pianta dell’aula, percorsi e primi programmi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:position-words-in-pictures",
+     "types": [
+      "G1-989"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:open-closed-lines",
+     "types": [
+      "G1-187"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:plan-of-the-classroom",
+     "types": [
+      "G1-919"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:map-key",
+     "types": [
+      "G1-528",
+      "G1-529"
+     ],
+     "tool": "arrow-strip",
+     "activity": null,
+     "planDays": 2,
+     "noHard": [
+      "G1-528",
+      "G1-529"
+     ],
+     "prefer": [
+      "mappe-e-punti-cardinali-creature-della-foresta-g1528-4",
+      "mappe-e-punti-cardinali-professioni-g1528-2"
+     ]
+    },
+    {
+     "point": "1:code-a-path",
+     "types": [
+      "G1-920"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-mat-figure",
+   "slug": "figure-piane-e-solide-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Figure piane e figure solide",
+   "metaTitle": "Figure geometriche in classe prima: UDA e schede",
+   "metaDescription": "Figure geometriche in classe prima: {L} lezioni in {W} settimane con lati e vertici, tangram, figure sul quaderno, cubo, sfera e cilindro e metà allo specchio.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:shape-attributes",
+     "types": [
+      "G1-381",
+      "G1-383"
+     ],
+     "tool": "shape-stretcher",
+     "activity": "sort-bins.defining-attributes.1-g-a-1",
+     "planDays": 2
+    },
+    {
+     "point": "1:shape-attributes",
+     "id": "1:shape-attributes#scrivo-i-nomi-triangolo-quadrato-rettangolo",
+     "types": [
+      "G1-382"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:shapes-on-dot-paper",
+     "types": [
+      "G1-918"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:tangram-compose",
+     "types": [
+      "G1-354",
+      "G1-355"
+     ],
+     "tool": null,
+     "activity": "shapeforge.compose.1-g-a-2",
+     "planDays": 2
+    },
+    {
+     "point": "1:solids-and-their-faces",
+     "types": [
+      "G1-914"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:build-from-a-model",
+     "types": [
+      "G1-916"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:symmetry-complete",
+     "id": "2:symmetry-complete#l-altra-meta-disegno-la-figura",
+     "types": [
+      "G1-432"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-mat-decina-20",
+   "slug": "la-decina-e-i-numeri-fino-a-20-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "La decina e i numeri fino a 20",
+   "metaTitle": "La decina in classe prima: abaco, schede e UDA",
+   "metaDescription": "La decina in classe prima: {L} lezioni in {W} settimane per raggruppare, usare l’abaco, leggere e scrivere i numeri fino a 20 e scoprire pari e dispari.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:bundle-ten-ones",
+     "id": "2:bundle-ten-ones#dieci-unita-fanno-una-decina",
+     "types": [
+      "G2-206"
+     ],
+     "tool": "counting-cups",
+     "activity": "bundle-bot.bundle-machine.1-nbt-b-2-a",
+     "planDays": 2
+    },
+    {
+     "point": "1:abacus-tens-ones",
+     "types": [
+      "G1-188"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-564"
+     ],
+     "tool": "place-value-lab",
+     "activity": "place-value.tens-and-ones.1-nbt-b-2",
+     "planDays": 1
+    },
+    {
+     "point": "1:number-words",
+     "types": [
+      "G1-223",
+      "G1-227"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:number-line-placement",
+     "id": "1:number-line-placement#la-linea-dei-numeri-fino-a",
+     "types": [
+      "G1-275"
+     ],
+     "tool": "landing-strip",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:number-of-the-day",
+     "types": [
+      "G1-255"
+     ],
+     "tool": null,
+     "activity": "ten-frame.teen-numbers.make-n",
+     "planDays": 2,
+     "noHard": [
+      "G1-255"
+     ]
+    },
+    {
+     "point": "1:odd-even-pairs",
+     "types": [
+      "G1-370",
+      "G1-369"
+     ],
+     "tool": "pair-gate",
+     "activity": "choice-board.even-odd.2-oa-c-3",
+     "planDays": 2
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "id": "1:ordinal-numbers#in-fila-quanti-sono-davanti-a",
+     "types": [
+      "G1-905"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it1-mat-addizioni-20",
+   "slug": "addizioni-entro-il-20-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Addizioni entro il 20",
+   "metaTitle": "Addizioni entro il 20 in classe prima: schede e UDA",
+   "metaDescription": "Addizioni entro il 20 in classe prima: {L} lezioni in {W} settimane con il doppio, il quasi doppio, il passaggio dalla decina e strategie da confrontare.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-287",
+      "G1-296"
+     ],
+     "tool": "doubling-mirror",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:near-doubles",
+     "types": [
+      "G1-449"
+     ],
+     "tool": "doubling-mirror",
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-449": 1
+     }
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#prima-arrivo-a-10-poi-vado",
+     "types": [
+      "G1-439"
+     ],
+     "tool": "rekenrek",
+     "activity": "numberbond.make-ten-to-add.1-oa-c-6",
+     "planDays": 3,
+     "core": {
+      "G1-439": 1
+     },
+     "noHard": [
+      "G1-439"
+     ]
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#come-calcoli-7-8-confronto-le",
+     "types": [
+      "G1-674"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#scambio-gli-addendi-3-9-e",
+     "types": [
+      "G1-562"
+     ],
+     "tool": "number-balance",
+     "activity": "match-pairs.add-it-both-ways.1-oa-b-3",
+     "planDays": 1,
+     "core": {
+      "G1-562": 3
+     }
+    },
+    {
+     "point": "1:add-three-addends",
+     "types": [
+      "G1-445",
+      "G1-112"
+     ],
+     "tool": null,
+     "activity": "numberbond.add-three.1-oa-a-2",
+     "planDays": 2
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#mi-alleno-addizioni-entro-il-20",
+     "types": [
+      "G1-216",
+      "G1-561"
+     ],
+     "tool": null,
+     "activity": "match-pairs.match-facts-to-20.2-oa-b-2",
+     "planDays": 2,
+     "core": {
+      "G1-561": 1
+     },
+     "noHard": [
+      "G1-561"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it1-mat-sottrazioni-20",
+   "slug": "sottrazioni-entro-il-20-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Sottrazioni entro il 20",
+   "metaTitle": "Sottrazioni entro il 20 in classe prima: schede e UDA",
+   "metaDescription": "Sottrazioni entro il 20 in classe prima: {L} lezioni in {W} settimane per togliere passando dal 10, contare la differenza e capire il segno di uguale.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#tolgo-passando-dal-10",
+     "types": [
+      "G1-556"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "planDays": 3,
+     "core": {
+      "G1-556": 1
+     }
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#penso-all-addizione-per-sottrarre",
+     "types": [
+      "G1-566"
+     ],
+     "tool": null,
+     "activity": "numberbond.subtraction-unknown-addend.1-oa-b-4",
+     "planDays": 1
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "id": "1:count-on-back-hops#la-differenza-conto-in-avanti-da",
+     "types": [
+      "G1-677"
+     ],
+     "tool": "number-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:doubles-halves",
+     "id": "1:doubles-halves#la-meta-12-diviso-in-due",
+     "types": [
+      "G1-288",
+      "G1-297"
+     ],
+     "tool": "doubling-mirror",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#famiglie-di-operazioni-fino-a-20",
+     "types": [
+      "G1-220",
+      "G1-222"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:true-false-equations",
+     "types": [
+      "G1-453"
+     ],
+     "tool": "number-balance",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:missing-number-equations",
+     "id": "1:missing-number-equations#trovo-il-numero-che-manca-fino",
+     "types": [
+      "G1-215"
+     ],
+     "tool": "lids",
+     "activity": "fix-it-corner.missing-part.1-oa-d-8",
+     "planDays": 1
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#mi-alleno-sottrazioni-entro-il-20",
+     "types": [
+      "G1-217",
+      "G1-428"
+     ],
+     "tool": null,
+     "activity": "ten-stones.add-sub-within-20.1-oa-c-6",
+     "planDays": 1,
+     "prefer": [
+      "percorsi-e-labirinti-g1428-6",
+      "percorsi-e-labirinti-facile-g1428-3",
+      "percorsi-e-labirinti-difficile-g1428-9"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it1-mat-problemi-20",
+   "slug": "problemi-entro-il-20-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Problemi: dati, operazione, risposta",
+   "metaTitle": "Problemi entro il 20: classe prima, UDA e schede",
+   "metaDescription": "Problemi entro il 20 in classe prima: {L} lezioni in {W} settimane per trovare i dati, disegnare, scegliere l’operazione, scrivere la risposta e inventare domande.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#quale-parte-manca",
+     "types": [
+      "G1-567"
+     ],
+     "tool": "part-whole-frame",
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G1-567"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#che-cosa-e-successo-quanti-erano",
+     "types": [
+      "G1-568",
+      "G1-569"
+     ],
+     "tool": "the-gap",
+     "activity": "vet-diagnosis.word-problems.1-oa-a-1",
+     "planDays": 2,
+     "noHard": [
+      "G1-568",
+      "G1-569"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#quanti-in-piu-problemi-di-confronto",
+     "types": [
+      "G1-511"
+     ],
+     "tool": "comparison-planks",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:bar-model",
+     "types": [
+      "G1-448"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-448": 1
+     },
+     "noHard": [
+      "G1-448"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#scrivo-la-domanda-disegno-e-rispondo",
+     "types": [
+      "G1-571",
+      "G1-572"
+     ],
+     "tool": "missing-question",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:add-three-addends",
+     "id": "1:add-three-addends#problemi-con-tre-numeri",
+     "types": [
+      "G1-570"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:two-step-word-problems",
+     "types": [
+      "G1-908"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:equal-group-stories",
+     "types": [
+      "G1-922"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-mat-tempo",
+   "slug": "orologio-giorni-e-mesi-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Giorni, mesi e orologio",
+   "metaTitle": "UDA giorni, mesi e orologio, classe prima: lezioni e schede",
+   "metaDescription": "Giorni, mesi e orologio in classe prima: {L} lezioni in {W} settimane con ieri e domani, i dodici mesi, le ore in punto, le mezze ore e i momenti del giorno.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-319",
+      "G1-322"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 1,
+     "exitType": "G1-322",
+     "noHard": [
+      "G1-322"
+     ]
+    },
+    {
+     "point": "1:days-months-seasons",
+     "id": "1:days-months-seasons#i-dodici-mesi-dell-anno",
+     "types": [
+      "G1-320",
+      "G1-321"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:days-months-seasons~season-wheel",
+     "types": [
+      "G1-323"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-148"
+     ],
+     "tool": "learning-clock",
+     "activity": "clock-digital.read-hour.1-md-b-3",
+     "planDays": 2
+    },
+    {
+     "point": "1:time-read",
+     "id": "1:time-read#e-mezza-la-lancetta-corta-sta",
+     "types": [
+      "G1-149",
+      "G1-150"
+     ],
+     "tool": "learning-clock",
+     "activity": "clock-digital.read-half-hour.1-md-b-3",
+     "planDays": 1,
+     "noEasy": [
+      "G1-150"
+     ]
+    },
+    {
+     "point": "1:time-set-hands",
+     "types": [
+      "G1-233",
+      "G1-234"
+     ],
+     "tool": null,
+     "activity": "clock.set-clock.1-md-b-3",
+     "planDays": 1
+    },
+    {
+     "point": "1:time-read",
+     "id": "1:time-read#l-ora-in-parole",
+     "types": [
+      "G1-477"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-477": 1
+     },
+     "noHard": [
+      "G1-477"
+     ]
+    },
+    {
+     "point": "1:time-read",
+     "id": "1:time-read#che-ora-e-quando",
+     "types": [
+      "G1-913"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-mat-numeri-100",
+   "slug": "numeri-fino-a-100-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "I numeri fino a 100",
+   "metaTitle": "I numeri fino a 100 in classe prima: schede e UDA",
+   "metaDescription": "I numeri fino a 100 in classe prima: {L} lezioni in {W} settimane con decine e unità, tavola del cento, conteggi a salti, confronti e numeri in parole.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:hundreds-chart",
+     "types": [
+      "K-633",
+      "G1-129"
+     ],
+     "tool": "number-hotel",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:tens-and-ones",
+     "id": "1:tens-and-ones#conto-per-decine-10-20-30",
+     "types": [
+      "G1-563",
+      "G1-904"
+     ],
+     "tool": "counting-cups",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:tens-and-ones",
+     "id": "1:tens-and-ones#decine-e-unita",
+     "types": [
+      "G1-120",
+      "G1-121"
+     ],
+     "tool": "place-value-lab",
+     "activity": "bos-berry-pantry.slingshot-tens.1-nbt-b-2",
+     "planDays": 2
+    },
+    {
+     "point": "1:number-words",
+     "id": "1:number-words#venti-trenta-quaranta-i-numeri-in",
+     "types": [
+      "G1-224",
+      "G1-226"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:one-ten-more-less",
+     "types": [
+      "G1-131",
+      "G1-132"
+     ],
+     "tool": "number-hotel",
+     "activity": "choice-board.ten-more-less.1-nbt-c-5",
+     "planDays": 1,
+     "noHard": [
+      "G1-131",
+      "G1-132"
+     ]
+    },
+    {
+     "point": "1:skip-counting",
+     "types": [
+      "G1-125",
+      "G1-124"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "id": "1:compare-order-two-digit#qual-e-il-numero-maggiore",
+     "types": [
+      "G1-137",
+      "G1-135"
+     ],
+     "tool": null,
+     "activity": "choice-board.compare-two-digit.1-nbt-b-3",
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-mat-calcolo-100",
+   "slug": "primi-calcoli-entro-il-100-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Primi calcoli con le decine",
+   "metaTitle": "Calcoli con le decine in classe prima: schede e UDA",
+   "metaDescription": "Calcoli con le decine in classe prima: {L} lezioni per aggiungere e togliere decine e unità, saltare sulla linea vuota e calcolare + 9 in fretta.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-558",
+      "G1-565"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-558": 3
+     }
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#aggiungo-e-tolgo-unita",
+     "types": [
+      "G1-559"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-559": 3
+     }
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G1-438"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "withLesson": 2,
+     "core": {
+      "G1-438": 1
+     }
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#aggiungo-9-piu-10-meno-1",
+     "types": [
+      "G1-906"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#tolgo-da-una-decina-intera-50",
+     "types": [
+      "G1-907"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "it1-mat-euro",
+   "slug": "euro-monete-e-banconote-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Gli euro: conto, pago e ricevo il resto",
+   "metaTitle": "Gli euro in classe prima: monete, schede e UDA",
+   "metaDescription": "Gli euro in classe prima: {L} lezioni per riconoscere monete e banconote, comporre lo stesso prezzo in più modi, pagare e calcolare il resto.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:coins",
+     "types": [
+      "G1-228",
+      "G1-232"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:change-money",
+     "types": [
+      "G1-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:coins",
+     "id": "1:coins#quale-portafoglio-vale-di-piu",
+     "types": [
+      "G1-921"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#al-mercatino-compro-e-calcolo-il",
+     "types": [
+      "G1-671"
+     ],
+     "tool": "money-mat",
+     "activity": "money.make-change.2-md-c-8",
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "it1-mat-dati-caso",
+   "slug": "dati-e-probabilita-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Raccolgo dati, gioco con il caso",
+   "metaTitle": "Dati e probabilità in classe prima: schede e UDA",
+   "metaDescription": "Dati e probabilità in classe prima: {L} lezioni per intervistare i compagni, disegnare un grafico e decidere se è certo, possibile o impossibile.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:bar-graphs",
+     "id": "2:bar-graphs#il-grafico-della-nostra-classe",
+     "types": [
+      "G1-481"
+     ],
+     "tool": "class-graph",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "id": "1:picture-graphs-sort-count#conto-disegno-il-grafico-confronto",
+     "types": [
+      "G1-142",
+      "G1-482"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:patterns-missing",
+     "types": [
+      "G1-155"
+     ],
+     "tool": "pattern-bench",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:chance-certain-possible",
+     "id": "2:chance-certain-possible#certo-possibile-impossibile",
+     "types": [
+      "G2-507"
+     ],
+     "tool": "draw-bag",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "it1-rag-indizi",
+   "slug": "giochi-di-logica-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "thinking",
+   "title": "Indizi, labirinti e codici",
+   "metaTitle": "Giochi di logica in classe prima: schede e UDA",
+   "metaDescription": "Giochi di logica in classe prima: {L} lezioni in {W} settimane con differenze da contare, labirinti, sudoku di figure, indizi e un codice.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413",
+      "G1-415"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-422",
+      "G1-423"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:picture-sudoku",
+     "types": [
+      "G1-158",
+      "G1-471"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:secret-code",
+     "types": [
+      "G1-540",
+      "G1-542"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
   }
  ],
- "plans": [],
+ "plans": [
+  {
+   "id": "plan-1-math",
+   "slug": "programmazione-annuale-matematica-classe-prima",
+   "grade": "1",
+   "subject": "math",
+   "title": "Matematica in classe prima: programmazione annuale di {weeks} settimane",
+   "metaTitle": "Programmazione annuale di matematica, classe prima",
+   "metaDescription": "Programmazione annuale di matematica per la classe prima: {units} unità di apprendimento settimana per settimana, dai numeri fino a 10 agli euro, con verifiche.",
+   "units": [
+    "it1-mat-numeri-0-10",
+    "it1-mat-amici-del-10",
+    "it1-mat-piu-meno-10",
+    "it1-mat-problemi-10",
+    "it1-mat-spazio-linee",
+    "it1-mat-figure",
+    "it1-mat-decina-20",
+    "it1-mat-addizioni-20",
+    "it1-mat-sottrazioni-20",
+    "it1-mat-problemi-20",
+    "it1-mat-misure",
+    "it1-mat-tempo",
+    "it1-mat-numeri-100",
+    "it1-mat-calcolo-100",
+    "it1-mat-euro",
+    "it1-mat-dati-caso"
+   ]
+  }
+ ],
  "$comment": "Unità di apprendimento per l’Italia (infanzia 5 anni, classi prima, seconda e terza, temi 3-4 anni). Written from lists/it-*.json by scripts/units/year/place-ready-units.js --loc=it."
 }

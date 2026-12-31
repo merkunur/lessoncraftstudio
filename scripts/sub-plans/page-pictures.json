@@ -333,6 +333,43 @@
    ],
    "words": []
   },
+  "abbinamenti-visivi-accessori-k057-3": {
+   "pictures": [
+    "beanie",
+    "sock",
+    "wallet",
+    "watch"
+   ],
+   "words": []
+  },
+  "abbinamenti-visivi-fiori-k057-2": {
+   "pictures": [
+    "forget-me-not",
+    "jasmine",
+    "lavender",
+    "lily",
+    "rose"
+   ],
+   "words": []
+  },
+  "abbinamenti-visivi-giocattoli-k057": {
+   "pictures": [
+    "dinosaur",
+    "helicopter",
+    "robot",
+    "sandbox",
+    "swing"
+   ],
+   "words": []
+  },
+  "abbinamenti-visivi-veicoli-k057": {
+   "pictures": [
+    "canoe",
+    "excavator",
+    "sailboat"
+   ],
+   "words": []
+  },
   "affaldssortering-g1012-3": {
    "pictures": [],
    "words": [
@@ -2408,6 +2445,32 @@
     "bolle",
     "dør",
     "ost"
+   ]
+  },
+  "amici-del-10-dolci-e-dolciumi-k457-2": {
+   "pictures": [
+    "macaron",
+    "muffin",
+    "popsicle",
+    "pudding"
+   ],
+   "words": [
+    "bicchiere"
+   ]
+  },
+  "amici-del-10-k634": {
+   "pictures": [],
+   "words": []
+  },
+  "amici-del-10-viaggi-e-vacanze-bn-k635": {
+   "pictures": [
+    "map",
+    "mountain",
+    "stage",
+    "yacht"
+   ],
+   "words": [
+    "bicchiere"
    ]
   },
   "animal-life-cycles-g2365": {
@@ -8100,6 +8163,93 @@
     "pompier"
    ]
   },
+  "calcolo-con-immagini-aula-b-n-g1444-3": {
+   "pictures": [
+    "book",
+    "marker",
+    "microphone",
+    "table"
+   ],
+   "words": []
+  },
+  "calcolo-con-immagini-aula-b-n-g1562-3": {
+   "pictures": [
+    "bell",
+    "book",
+    "pencil"
+   ],
+   "words": []
+  },
+  "calcolo-con-immagini-fiori-g1444-4": {
+   "pictures": [
+    "buttercup",
+    "forget-me-not",
+    "jasmine",
+    "lavender"
+   ],
+   "words": []
+  },
+  "calcolo-mentale-g1214-4": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1215-3": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1215-4": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1216-3": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1216-4": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1218-3": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1443-2": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1443-3": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1443-4": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1445-3": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1445-4": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1558-2": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1673-3": {
+   "pictures": [
+    "flower",
+    "pear"
+   ],
+   "words": [
+    "fiori",
+    "matita",
+    "pere",
+    "piatto",
+    "vaso"
+   ]
+  },
   "calcul-illustre-fruits-g1104": {
    "pictures": [
     "blackberry",
@@ -9344,6 +9494,35 @@
    ],
    "words": []
   },
+  "confronto-quantita-uccelli-b-n-2-k641-3": {
+   "pictures": [
+    "chicken",
+    "duck",
+    "flamingo",
+    "ostrich",
+    "peacock",
+    "rooster",
+    "swan",
+    "toucan",
+    "turkey",
+    "vulture"
+   ],
+   "words": []
+  },
+  "confronto-quantita-verdure-k641-2": {
+   "pictures": [
+    "asparagus",
+    "broccoli",
+    "cauliflower",
+    "corn",
+    "eggplant",
+    "lettuce",
+    "potato",
+    "radish",
+    "squash"
+   ],
+   "words": []
+  },
   "conjugaison-au-present-g1061-3-sujet": {
    "pictures": [
     "bee",
@@ -10011,6 +10190,31 @@
     "bench",
     "eyelashes",
     "rice"
+   ],
+   "words": []
+  },
+  "contare-immagini-abbigliamento-bn-k443": {
+   "pictures": [
+    "cap",
+    "dress",
+    "sock",
+    "sweatshirt"
+   ],
+   "words": []
+  },
+  "contare-immagini-cucina-bn-k445": {
+   "pictures": [
+    "bottle",
+    "glass",
+    "teacup"
+   ],
+   "words": []
+  },
+  "contare-immagini-ospedale-k445-2": {
+   "pictures": [
+    "scrubs",
+    "stethoscope",
+    "x-ray"
    ],
    "words": []
   },
@@ -14892,6 +15096,39 @@
    ],
    "words": []
   },
+  "discriminazione-visiva-animali-k039": {
+   "pictures": [
+    "orangutan",
+    "panda",
+    "rabbit",
+    "reindeer",
+    "tiger",
+    "whale",
+    "woodpecker"
+   ],
+   "words": []
+  },
+  "discriminazione-visiva-frutta-k039": {
+   "pictures": [
+    "avocado",
+    "coconut",
+    "kiwi",
+    "orange",
+    "raspberry"
+   ],
+   "words": []
+  },
+  "discriminazione-visiva-veicoli-bn-k039-2": {
+   "pictures": [
+    "airplane",
+    "bus",
+    "camper",
+    "car",
+    "forklift",
+    "sailboat"
+   ],
+   "words": []
+  },
   "dit-ben-ik-k156-3": {
    "pictures": [],
    "words": [
@@ -16080,6 +16317,40 @@
     "canoe",
     "crane"
    ],
+   "words": []
+  },
+  "doppio-e-meta-aula-2-b-n-g1287-4": {
+   "pictures": [
+    "globe"
+   ],
+   "words": []
+  },
+  "doppio-e-meta-casa-bn-2-g1286-4": {
+   "pictures": [
+    "bed"
+   ],
+   "words": []
+  },
+  "doppio-e-meta-dolci-e-dolciumi-g1286-3": {
+   "pictures": [
+    "cupcake"
+   ],
+   "words": []
+  },
+  "doppio-e-meta-fattoria-bn-g1286-2": {
+   "pictures": [
+    "goat"
+   ],
+   "words": []
+  },
+  "doppio-e-meta-giocattoli-g1286": {
+   "pictures": [
+    "scooter"
+   ],
+   "words": []
+  },
+  "doppio-e-meta-veicoli-g1271": {
+   "pictures": [],
    "words": []
   },
   "dot-to-dot-g2304": {
@@ -19148,6 +19419,14 @@
     "ører"
    ]
   },
+  "famiglie-di-operazioni-g1219-3": {
+   "pictures": [],
+   "words": []
+  },
+  "famiglie-di-operazioni-g1219-4": {
+   "pictures": [],
+   "words": []
+  },
   "familie-en-stamboom-g1656-3": {
    "pictures": [],
    "words": [
@@ -20435,6 +20714,18 @@
    "words": [
     "wald"
    ]
+  },
+  "figure-geometriche-piane-g1381-3": {
+   "pictures": [],
+   "words": []
+  },
+  "figure-geometriche-piane-g1381-4": {
+   "pictures": [],
+   "words": []
+  },
+  "figure-geometriche-piane-k372": {
+   "pictures": [],
+   "words": []
   },
   "figures-planes-g1381-3": {
    "pictures": [],
@@ -24482,6 +24773,58 @@
    ],
    "words": []
   },
+  "forme-geometriche-g1187-3": {
+   "pictures": [
+    "horse"
+   ],
+   "words": [
+    "cavalli",
+    "matita",
+    "recinto"
+   ]
+  },
+  "forme-geometriche-g1187-4": {
+   "pictures": [
+    "goat"
+   ],
+   "words": [
+    "capre",
+    "matita",
+    "recinto"
+   ]
+  },
+  "forme-geometriche-g1187-5": {
+   "pictures": [
+    "pig"
+   ],
+   "words": [
+    "maiali",
+    "matita",
+    "recinto"
+   ]
+  },
+  "forme-geometriche-k075-2": {
+   "pictures": [
+    "hexagon",
+    "pentagon",
+    "triangle"
+   ],
+   "words": []
+  },
+  "forme-geometriche-k075-3": {
+   "pictures": [
+    "pentagon",
+    "triangle"
+   ],
+   "words": []
+  },
+  "forme-geometriche-k075-4": {
+   "pictures": [
+    "pentagon",
+    "triangle"
+   ],
+   "words": []
+  },
   "forsta-ljudet-k221-2": {
    "pictures": [
     "corn",
@@ -28179,6 +28522,85 @@
     "auto"
    ]
   },
+  "giochi-di-logica-animali-della-fattoria-g1349-6": {
+   "pictures": [
+    "bee",
+    "chicken",
+    "cow",
+    "goat"
+   ],
+   "words": []
+  },
+  "giochi-di-logica-animali-domestici-g1349-4": {
+   "pictures": [
+    "dog",
+    "frog",
+    "mouse",
+    "parrot",
+    "rabbit",
+    "turtle"
+   ],
+   "words": []
+  },
+  "giochi-di-logica-frutta-g1349-5": {
+   "pictures": [
+    "kiwi",
+    "lemon",
+    "pear",
+    "pineapple",
+    "strawberry",
+    "watermelon"
+   ],
+   "words": []
+  },
+  "gioco-delle-differenze-g1413-12": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-g1413-13": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-g1413-14": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-g1413-15": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-g1415-11": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-g1415-12": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-g1415-13": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k399": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k399-10": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k399-11": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k399-9": {
+   "pictures": [],
+   "words": []
+  },
+  "giorni-e-mesi-g1321-3": {
+   "pictures": [],
+   "words": []
+  },
   "gitterbilder-k286": {
    "pictures": [],
    "words": []
@@ -28231,6 +28653,45 @@
     "tannbørste",
     "tenner"
    ]
+  },
+  "grafici-e-dati-dolci-e-dolciumi-g1144-2": {
+   "pictures": [
+    "cookie",
+    "popsicle",
+    "pudding"
+   ],
+   "words": []
+  },
+  "grafici-e-dati-forme-g1144": {
+   "pictures": [
+    "heart",
+    "hexagon",
+    "moon",
+    "square"
+   ],
+   "words": []
+  },
+  "grafici-e-dati-forme-g1146-3": {
+   "pictures": [
+    "circle"
+   ],
+   "words": []
+  },
+  "grafici-e-dati-giocattoli-g1144-3": {
+   "pictures": [
+    "boat",
+    "crayons",
+    "robot",
+    "truck"
+   ],
+   "words": []
+  },
+  "grafici-e-dati-spiaggia-g1146-4": {
+   "pictures": [
+    "lighthouse",
+    "pelican"
+   ],
+   "words": []
   },
   "grafieken-lezen-boerderijdieren-g1142-3": {
    "pictures": [
@@ -36351,6 +36812,38 @@
     "juge",
     "pouce",
     "règle"
+   ]
+  },
+  "indicatori-spaziali-g1989-3": {
+   "pictures": [
+    "beanie",
+    "boat",
+    "cat",
+    "robot",
+    "train"
+   ],
+   "words": [
+    "barca",
+    "berretto",
+    "gatto",
+    "mano",
+    "matita",
+    "robot"
+   ]
+  },
+  "indicatori-spaziali-g1989-4": {
+   "pictures": [
+    "apple",
+    "car",
+    "doll",
+    "train"
+   ],
+   "words": [
+    "bambola",
+    "mano",
+    "matita",
+    "mela",
+    "tazza"
    ]
   },
   "indsaet-det-rigtige-ord-g1350-4": {
@@ -58126,6 +58619,12 @@
     "zwanen"
    ]
   },
+  "leggere-l-orologio-g1148-3": {
+   "pictures": [],
+   "words": [
+    "orologio"
+   ]
+  },
   "leren-tekenen-g1416": {
    "pictures": [],
    "words": [
@@ -61611,6 +62110,22 @@
     "villapaita"
    ]
   },
+  "linea-dei-numeri-g1118": {
+   "pictures": [],
+   "words": []
+  },
+  "linea-dei-numeri-g1274-4": {
+   "pictures": [],
+   "words": []
+  },
+  "linea-dei-numeri-g1274-5": {
+   "pictures": [],
+   "words": []
+  },
+  "linea-dei-numeri-g1275-4": {
+   "pictures": [],
+   "words": []
+  },
   "lire-l-heure-g1091-3": {
    "pictures": [],
    "words": [
@@ -63227,6 +63742,98 @@
     "spade",
     "tröja"
    ]
+  },
+  "logica-visiva-animali-dello-zoo-k068-2": {
+   "pictures": [
+    "camel",
+    "meerkat",
+    "wolf"
+   ],
+   "words": []
+  },
+  "logica-visiva-attivita-g1158-3": {
+   "pictures": [
+    "gymnastics",
+    "hiking",
+    "piano",
+    "theater"
+   ],
+   "words": []
+  },
+  "logica-visiva-cibo-bn-3-k068-3": {
+   "pictures": [
+    "bread",
+    "croissant",
+    "glass",
+    "popcorn"
+   ],
+   "words": []
+  },
+  "logica-visiva-dolce-b-n-g1157-3": {
+   "pictures": [
+    "biscuit",
+    "cupcake",
+    "donut",
+    "pie",
+    "waffle"
+   ],
+   "words": []
+  },
+  "logica-visiva-emozioni-g1158-5": {
+   "pictures": [
+    "content",
+    "merry",
+    "sad",
+    "tired"
+   ],
+   "words": []
+  },
+  "logica-visiva-forme-g1157-2": {
+   "pictures": [
+    "circle",
+    "cylinder",
+    "heart",
+    "heptagon",
+    "hexagon",
+    "rectangle",
+    "square",
+    "star",
+    "trapezoid",
+    "triangle"
+   ],
+   "words": []
+  },
+  "logica-visiva-giocattoli-k068": {
+   "pictures": [
+    "bucket",
+    "doll",
+    "skateboard",
+    "swing"
+   ],
+   "words": []
+  },
+  "logica-visiva-oggetti-bn-g1158-4": {
+   "pictures": [
+    "hoodie",
+    "key",
+    "ladder",
+    "vase"
+   ],
+   "words": []
+  },
+  "logica-visiva-veicoli-g1157": {
+   "pictures": [
+    "airplane",
+    "ambulance",
+    "bicycle",
+    "bus",
+    "canoe",
+    "car",
+    "excavator",
+    "rocket",
+    "taxi"
+   ],
+   "words": []
   },
   "logigrammen-boerderijdieren-g1349-3": {
    "pictures": [
@@ -74998,6 +75605,38 @@
     "vadelma"
    ]
   },
+  "misurazione-forme-g1139": {
+   "pictures": [
+    "circle",
+    "oval",
+    "trapezoid"
+   ],
+   "words": []
+  },
+  "misurazione-g1911-3": {
+   "pictures": [
+    "book",
+    "carrot",
+    "clementine",
+    "crayon",
+    "hammer",
+    "leaf",
+    "pencil",
+    "pumpkin",
+    "sock"
+   ],
+   "words": [
+    "calzino",
+    "carota",
+    "gruccia",
+    "libro",
+    "martello",
+    "matita",
+    "piatti",
+    "sacchetti",
+    "zucca"
+   ]
+  },
   "mittaaminen-ajoneuvot-g1140": {
    "pictures": [
     "motorcycle",
@@ -80873,6 +81512,109 @@
    "pictures": [],
    "words": []
   },
+  "numeri-in-lettere-g1223-4": {
+   "pictures": [],
+   "words": []
+  },
+  "numeri-in-lettere-g1223-5": {
+   "pictures": [],
+   "words": []
+  },
+  "numeri-ordinali-attivita-g1315-6": {
+   "pictures": [
+    "baking",
+    "biking",
+    "fishing",
+    "knitting",
+    "painting",
+    "photography",
+    "piano",
+    "playground",
+    "reading",
+    "skiing",
+    "theater",
+    "violin"
+   ],
+   "words": []
+  },
+  "numeri-ordinali-attrezzi-g1315-4": {
+   "pictures": [
+    "bolt",
+    "flashlight",
+    "hammer",
+    "handsaw",
+    "ladder",
+    "metal-nail",
+    "nut",
+    "pliers",
+    "plunger",
+    "screwdriver"
+   ],
+   "words": []
+  },
+  "numeri-ordinali-fiori-g1315-5": {
+   "pictures": [
+    "aster",
+    "azalea",
+    "begonia",
+    "bluebell",
+    "buttercup",
+    "cornflower",
+    "crocus",
+    "daffodil",
+    "dandelion",
+    "hibiscus",
+    "petunia",
+    "phlox",
+    "trillium",
+    "wisteria",
+    "zinnia"
+   ],
+   "words": []
+  },
+  "numeri-ordinali-veicoli-k336": {
+   "pictures": [
+    "airplane",
+    "bicycle",
+    "bus",
+    "canoe",
+    "construction-crane",
+    "excavator",
+    "ferry",
+    "forklift",
+    "jeep",
+    "motorcycle",
+    "rocket",
+    "sailboat",
+    "submarine",
+    "taxi",
+    "tractor",
+    "truck"
+   ],
+   "words": []
+  },
+  "numeri-pari-e-dispari-animali-dello-zoo-g1370-4": {
+   "pictures": [
+    "elephant",
+    "fox",
+    "hippopotamus",
+    "lion",
+    "wolf",
+    "zebra"
+   ],
+   "words": []
+  },
+  "numeri-pari-e-dispari-animali-domestici-g1370-3": {
+   "pictures": [
+    "dog",
+    "frog",
+    "goldfish",
+    "lizard",
+    "rabbit",
+    "turtle"
+   ],
+   "words": []
+  },
   "numeroiden-kirjoittaminen-k237-11-9": {
    "pictures": [],
    "words": []
@@ -86191,6 +86933,173 @@
    ],
    "words": []
   },
+  "percorsi-e-labirinti-g1420": {
+   "pictures": [
+    "banana",
+    "frog",
+    "hibiscus",
+    "orangutan",
+    "sloth",
+    "toucan"
+   ],
+   "words": [
+    "banano",
+    "orango"
+   ]
+  },
+  "percorsi-e-labirinti-g1421-5": {
+   "pictures": [
+    "ant",
+    "beetle",
+    "carrot",
+    "earthworm",
+    "grass",
+    "leaf",
+    "millipede",
+    "slug"
+   ],
+   "words": [
+    "lombrico"
+   ]
+  },
+  "percorsi-e-labirinti-g1421-6": {
+   "pictures": [
+    "ant",
+    "bee",
+    "beetle",
+    "bluebell",
+    "gerbil",
+    "millipede",
+    "slug"
+   ],
+   "words": [
+    "gerbillo",
+    "mirtillo"
+   ]
+  },
+  "percorsi-e-labirinti-g1421-7": {
+   "pictures": [
+    "acorn",
+    "beetle",
+    "chipmunk",
+    "leaf",
+    "millipede",
+    "mushroom",
+    "pumpkin",
+    "spider"
+   ],
+   "words": [
+    "ghianda"
+   ]
+  },
+  "percorsi-e-labirinti-g1423-6": {
+   "pictures": [
+    "balloon",
+    "butterfly",
+    "cat",
+    "cloud",
+    "dog",
+    "hamster",
+    "kite",
+    "rabbit"
+   ],
+   "words": [
+    "aquilone",
+    "palloncino"
+   ]
+  },
+  "percorsi-e-labirinti-g1423-7": {
+   "pictures": [
+    "balloon",
+    "doll",
+    "kite",
+    "sunny",
+    "tulip"
+   ],
+   "words": [
+    "aquilone",
+    "palloncino"
+   ]
+  },
+  "percorsi-e-labirinti-g1427-7": {
+   "pictures": [
+    "brachiosaurus",
+    "dragonfly",
+    "snail"
+   ],
+   "words": [
+    "dinosauro"
+   ]
+  },
+  "percorsi-e-labirinti-k405": {
+   "pictures": [
+    "apple",
+    "buttercup",
+    "butterfly",
+    "dandelion",
+    "hedgehog",
+    "ladybug",
+    "mouse"
+   ],
+   "words": [
+    "melo",
+    "riccio"
+   ]
+  },
+  "percorsi-e-labirinti-k405-13": {
+   "pictures": [
+    "cat",
+    "goat",
+    "pig",
+    "rooster",
+    "turkey"
+   ],
+   "words": [
+    "maialino"
+   ]
+  },
+  "percorsi-e-labirinti-k405-14": {
+   "pictures": [
+    "biking",
+    "dog",
+    "pigeon",
+    "sandbox",
+    "slide"
+   ],
+   "words": []
+  },
+  "percorsi-e-labirinti-k405-15": {
+   "pictures": [
+    "corn",
+    "crow",
+    "mouse",
+    "pumpkin",
+    "scarecrow"
+   ],
+   "words": [
+    "zucca"
+   ]
+  },
+  "percorsi-e-labirinti-k406": {
+   "pictures": [
+    "butterfly",
+    "cat",
+    "cherry",
+    "dog",
+    "tulip"
+   ],
+   "words": []
+  },
+  "percorsi-e-labirinti-k406-6": {
+   "pictures": [
+    "dog",
+    "haystack",
+    "milk"
+   ],
+   "words": [
+    "latte"
+   ]
+  },
   "perhe-ja-sukulaiset-g1385-5": {
    "pictures": [],
    "words": []
@@ -87782,6 +88691,14 @@
    "words": [
     "lehmä"
    ]
+  },
+  "piramidi-di-numeri-g1266-4": {
+   "pictures": [],
+   "words": []
+  },
+  "piramidi-di-numeri-g1266-5": {
+   "pictures": [],
+   "words": []
   },
   "pisteesta-pisteeseen-g1285": {
    "pictures": [],
@@ -89916,6 +90833,40 @@
   "prikk-til-prikk-k309-4": {
    "pictures": [],
    "words": []
+  },
+  "problemi-con-addizioni-e-sottrazioni-cucina-bn-g1567-3": {
+   "pictures": [
+    "fork",
+    "ladle",
+    "teacup"
+   ],
+   "words": [
+    "forchette",
+    "mestoli",
+    "scatola",
+    "scatole",
+    "tavolo",
+    "tazze da tè"
+   ]
+  },
+  "problemi-con-addizioni-e-sottrazioni-giocattoli-bn-g1240-4": {
+   "pictures": [
+    "airplane",
+    "rocket"
+   ],
+   "words": [
+    "razzi",
+    "scatola"
+   ]
+  },
+  "problemi-con-addizioni-e-sottrazioni-utensili-da-cucina-g1240-3": {
+   "pictures": [
+    "bowl"
+   ],
+   "words": [
+    "barattoli",
+    "ciotole"
+   ]
   },
   "production-d-ecrit-accessoires-g2278-107": {
    "pictures": [
@@ -97580,6 +98531,30 @@
     "katt",
     "svan"
    ]
+  },
+  "riproduzione-sui-quadretti-k286": {
+   "pictures": [],
+   "words": []
+  },
+  "riproduzione-sui-quadretti-k286-2": {
+   "pictures": [],
+   "words": []
+  },
+  "riproduzione-sui-quadretti-k286-3": {
+   "pictures": [],
+   "words": []
+  },
+  "riproduzione-sui-quadretti-k502": {
+   "pictures": [],
+   "words": []
+  },
+  "riproduzione-sui-quadretti-k502-2": {
+   "pictures": [],
+   "words": []
+  },
+  "riproduzione-sui-quadretti-k502-3": {
+   "pictures": [],
+   "words": []
   },
   "ristikko-g1535-4": {
    "pictures": [
@@ -117284,6 +118259,25 @@
     "uimapuku"
    ]
   },
+  "tabella-dei-numeri-frutta-g1129": {
+   "pictures": [
+    "banana",
+    "coconut"
+   ],
+   "words": []
+  },
+  "tabella-dei-numeri-frutta-k019": {
+   "pictures": [],
+   "words": []
+  },
+  "tabella-dei-numeri-veicoli-k019": {
+   "pictures": [],
+   "words": []
+  },
+  "tabella-del-dieci-k451": {
+   "pictures": [],
+   "words": []
+  },
   "tableau-des-nombres-accessoires-g3326-3": {
    "pictures": [],
    "words": [
@@ -125324,6 +126318,62 @@
     "sofa",
     "tunge"
    ]
+  },
+  "unisci-i-puntini-g1285": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-g1294": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-g1294-2": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-g1294-3": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k294-2": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k294-3": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k294-4": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k295": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k295-2": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k295-3": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k308": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k308-2": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k308-3": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-k308-4": {
+   "pictures": [],
+   "words": []
   },
   "uppstallning-g3359-4": {
    "pictures": [],

@@ -19,7 +19,7 @@ add('K:count-sides', 'K-075',
   'Disegna alla lavagna il contorno di una grossa L. Fai un segno sul lato da cui parti e conta con la classe, un lato per ogni pezzo dritto. Sono sei.',
   'Fagli mettere un puntino sul lato da cui comincia: quando ci torna, ha finito. Può anche fare un trattino su ogni lato già contato.');
 add('1:mazes', 'G1-423',
-  '«Ogni filo parte da un animale e sale fino in alto. Seguitelo con il dito, senza staccarlo. Poi scrivete il numero dell’animale nella casella in cima.»',
+  '«Ogni filo parte da una figura in basso e sale fino in alto. Seguitelo con il dito, senza staccarlo. Poi scrivete il numero di quella figura nella casella in cima.»',
   'Disegna alla lavagna due linee che si incrociano, con 1 e 2 in basso. Un bambino segue la prima con il dito. All’incrocio si va dritti: non si cambia filo.',
   'Fagli ripassare un solo filo con una matita colorata, sempre partendo dal basso. Poi l’altro con un colore diverso.');
 // --- inverno

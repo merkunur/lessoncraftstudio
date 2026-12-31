@@ -1,0 +1,109 @@
+{
+ "$comment": "What the unit check of ragionamento in classe prima takes (it-units-math-1, 2026-12-31). Written by stage-p/tools-units/checks-list.js.",
+ "listenMark": "^it1-rag-",
+ "pickCards": {
+  "it1-rag-indizi|G1-413": {
+   "A": [
+    "^(?=.*Quante\\s*figure\\s*sono\\s*diverse\\s*nella\\s*fila\\s*di\\s*sotto\\?).*→\\s*2$",
+    "^(?=.*Quante\\s*figure\\s*sono\\s*diverse\\s*nella\\s*fila\\s*di\\s*sotto\\?).*→\\s*4$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*figure\\s*sono\\s*diverse\\s*nella\\s*fila\\s*di\\s*sotto\\?).*→\\s*3$",
+    "^(?=.*Quante\\s*figure\\s*sono\\s*diverse\\s*nella\\s*fila\\s*di\\s*sotto\\?).*→\\s*5$"
+   ]
+  },
+  "it1-rag-indizi|G1-422": {
+   "A": [
+    "^(?=.*Quale\\s*strada\\s*è\\s*la\\s*più\\s*breve\\?).*→\\s*la\\s*strada\\s*di\\s*7\\s*pezzi$",
+    "^(?=.*Quale\\s*strada\\s*ha\\s*più\\s*pezzi\\?).*→\\s*la\\s*strada\\s*di\\s*11\\s*pezzi$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*strada\\s*è\\s*la\\s*più\\s*breve\\?).*→\\s*la\\s*strada\\s*di\\s*5\\s*pezzi$",
+    "^(?=.*Quale\\s*strada\\s*ha\\s*più\\s*pezzi\\?).*→\\s*la\\s*strada\\s*di\\s*9\\s*pezzi$"
+   ]
+  },
+  "it1-rag-indizi|G1-158": {
+   "A": [
+    "^(?=.*Quale\\s*figura\\s*manca\\?).*→\\s*la\\s*mela$",
+    "^(?=.*Quale\\s*figura\\s*manca\\?).*→\\s*il\\s*robot$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*figura\\s*manca\\?).*→\\s*il\\s*treno$",
+    "^(?=.*Quale\\s*figura\\s*manca\\?).*→\\s*il\\s*limone$"
+   ]
+  },
+  "it1-rag-indizi|G1-349": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*ha\\s*Omar\\?)(?=.*Omar\\s*non\\s*ha\\s*la\\s*palla\\.\\s*Non\\s*ha\\s*il\\s*treno\\.).*→\\s*la\\s*bambola$",
+    "^(?=.*Che\\s*cosa\\s*ha\\s*Leo\\?)(?=.*Nadia\\s*ha\\s*la\\s*mela\\.\\s*Leo\\s*non\\s*ha\\s*la\\s*pera\\.).*→\\s*la\\s*banana$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*ha\\s*Greta\\?)(?=.*Greta\\s*non\\s*ha\\s*il\\s*robot\\.\\s*Non\\s*ha\\s*l’aquilone\\.).*→\\s*la\\s*macchinina$",
+    "^(?=.*Che\\s*cosa\\s*ha\\s*Viola\\?)(?=.*Elia\\s*ha\\s*il\\s*gatto\\.\\s*Viola\\s*non\\s*ha\\s*il\\s*cane\\.).*→\\s*il\\s*coniglio$"
+   ]
+  },
+  "it1-rag-indizi|G1-540": {
+   "A": [
+    "^(?=.*Quale\\s*parola\\s*è\\s*4\\s*2\\s*3\\s*1\\?)(?=.*A\\s*1\\s*\\s*E\\s*2\\s*\\s*L\\s*3\\s*\\s*M\\s*4\\s*\\s*S\\s*5).*→\\s*MELA$",
+    "^(?=.*Quale\\s*parola\\s*è\\s*5\\s*1\\s*3\\s*2\\?)(?=.*A\\s*1\\s*\\s*E\\s*2\\s*\\s*L\\s*3\\s*\\s*M\\s*4\\s*\\s*S\\s*5).*→\\s*SALE$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*parola\\s*è\\s*4\\s*1\\s*3\\s*2\\?)(?=.*A\\s*1\\s*\\s*E\\s*2\\s*\\s*N\\s*3\\s*\\s*P\\s*4\\s*\\s*R\\s*5).*→\\s*PANE$",
+    "^(?=.*Quale\\s*parola\\s*è\\s*5\\s*1\\s*3\\s*1\\?)(?=.*A\\s*1\\s*\\s*E\\s*2\\s*\\s*N\\s*3\\s*\\s*P\\s*4\\s*\\s*R\\s*5).*→\\s*RANA$"
+   ]
+  }
+ },
+ "units": {
+  "it1-rag-indizi": {
+   "instruction": {
+    "G1-413": "Confronta le due file, una figura alla volta. Scrivi quante sono diverse.",
+    "G1-422": "Conta i pezzi di ogni strada, da un punto all’altro. Cerchia la strada giusta.",
+    "G1-158": "In ogni fila, colonna e riquadro ci sono tutte e quattro le figure. Cerchia quella che manca.",
+    "G1-349": "Ascolta gli indizi. Barra con la matita quello che non può essere, poi cerchia.",
+    "G1-540": "Usa la chiave: ogni numero è una lettera. Cerchia la parola giusta."
+   },
+   "take": {
+    "G1-413": 2,
+    "G1-422": 2,
+    "G1-158": 2,
+    "G1-349": 2,
+    "G1-540": 2
+   },
+   "seeds": {
+    "G1-413": 3,
+    "G1-422": 3,
+    "G1-158": 3,
+    "G1-349": 3,
+    "G1-540": 3
+   },
+   "kindOnly": {
+    "G1-413": "fk",
+    "G1-422": "fk",
+    "G1-158": "fk",
+    "G1-349": "fk",
+    "G1-540": "fk"
+   },
+   "keyAttr": {
+    "G1-413": "mk",
+    "G1-422": "mk",
+    "G1-158": "mk",
+    "G1-349": "mk",
+    "G1-540": "mk"
+   },
+   "shapesOk": [
+    "G1-413",
+    "G1-422",
+    "G1-158",
+    "G1-349",
+    "G1-540"
+   ],
+   "dropType": {
+    "G1-415": "The part of this lesson takes its cards from its other sheet.",
+    "G1-423": "The part of this lesson takes its cards from its other sheet.",
+    "G1-471": "The part of this lesson takes its cards from its other sheet.",
+    "G1-542": "The part of this lesson takes its cards from its other sheet."
+   }
+  }
+ },
+ "drop": {}
+}

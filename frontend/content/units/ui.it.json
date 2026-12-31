@@ -192,7 +192,7 @@
  "factExtra": "{n} in più",
  "lessonExtra": "Lezione in più: non allunga l’unità e non entra nella verifica. Va bene per una settimana di recupero o per gli alunni pronti ad andare oltre.",
  "lessonWith": "Va insieme alla lezione {n}: una spiegazione comune e due schede.",
- "lessonHasWith": "{n} lezioni insieme alla lezione {with}",
+ "lessonHasWith": "Insieme alla lezione {with} (giorni: {n})",
  "dayPair": "La scheda della lezione {n}",
  "planExtra": "(lezione in più)",
  "planPair": "(con la lezione {n})",

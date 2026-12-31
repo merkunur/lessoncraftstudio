@@ -2224,7 +2224,26 @@
   "visuel-logik-k958-4": "Én pil mangler. Hvilken pil skal bien bruge?"
  },
  "it": {
-  "unisci-i-puntini-k285": "Parti dal punto arancione. Unisci i puntini seguendo l'ordine dei numeri e scopri il disegno nascosto."
+  "calcolo-mentale-g1558-2": "Togli le decine a mente. Cambiano solo le decine. Scrivi il risultato nella casella.",
+  "calcolo-mentale-g1673-3": "Trova il numero che manca e l’operazione della storia.",
+  "contare-immagini-abbigliamento-bn-k443": "Conta le immagini. Disegnane una in più nel riquadro vuoto. Scrivi quante sono adesso.",
+  "forme-geometriche-g1187-3": "Conta dentro e fuori dal recinto. Poi chiudi il recinto aperto.",
+  "forme-geometriche-g1187-4": "Conta dentro e fuori dal recinto. Poi chiudi il recinto aperto.",
+  "forme-geometriche-g1187-5": "Conta dentro e fuori dal recinto. Poi chiudi il recinto aperto.",
+  "indicatori-spaziali-g1989-3": "Guarda lo scaffale. Cerchia le parole giuste.",
+  "indicatori-spaziali-g1989-4": "Guarda lo scaffale. Cerchia le parole giuste.",
+  "misurazione-g1911-3": "Due pesate, tre oggetti: metti in ordine dal più leggero.",
+  "percorsi-e-labirinti-g1421-5": "Aiuta il lombrico a scendere e salire nelle gallerie fino alla foglia. Traccia una linea lungo la strada.",
+  "percorsi-e-labirinti-g1421-6": "Aiuta il gerbillo a scendere e salire nelle gallerie fino al mirtillo. Traccia una linea lungo la strada.",
+  "percorsi-e-labirinti-g1421-7": "Aiuta lo scoiattolino a scendere e salire nelle gallerie fino alla ghianda. Traccia una linea lungo la strada.",
+  "percorsi-e-labirinti-g1423-7": "Segui ogni filo da un bambino o da un giocattolo fino al suo aquilone o palloncino. Scrivi il suo numero nella casella sopra.",
+  "percorsi-e-labirinti-g1427-7": "Aiuta il dinosauro ad arrivare all'albero alto. Cammina solo sulle pietre la cui somma fa 10.",
+  "percorsi-e-labirinti-k405-13": "Aiuta il maialino ad arrivare alla pozza di fango. Traccia una linea lungo la strada.",
+  "percorsi-e-labirinti-k405-14": "Aiuta il bambino in bici ad arrivare allo scivolo. Traccia una linea lungo la strada.",
+  "percorsi-e-labirinti-k405-15": "Aiuta il topolino ad arrivare alla zucca. Traccia una linea lungo la strada.",
+  "percorsi-e-labirinti-k406-6": "Aiuta il gattino ad arrivare al latte. Traccia una linea sulla strada larga senza uscire dai bordi.",
+  "unisci-i-puntini-g1285": "Da 2 a 20; il resto è già disegnato.",
+  "unisci-i-puntini-k308": "Dal 10 all'1; il resto del disegno è già stampato."
  },
  "es": {},
  "pt": {}

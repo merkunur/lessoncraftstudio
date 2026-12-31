@@ -427,6 +427,3523 @@
      "observeLine": "Parte {part}: misurare con le spanne e con i piedi. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
     }
    }
+  },
+  {
+   "unit": "it1-mat-numeri-0-10",
+   "slug": "numeri-da-0-a-10-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "A colpo d’occhio: come hai visto 8?",
+     "type": "G1-987",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "La linea dei numeri da 0 a 10",
+     "type": "G1-274",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Maggiore, minore, uguale: i segni > < =",
+     "type": "G1-114",
+     "tasks": 4
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Conto in avanti e conto all’indietro",
+     "type": "G1-116",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Primo, secondo, terzo: i numeri ordinali",
+     "type": "G1-315",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "a8d5b45fb430d087",
+       "dcae9db80a1453dd"
+      ],
+      [
+       "0459f6a6356a0ae8",
+       "078eb9155fa07c7b"
+      ],
+      [
+       "0e25ec5d4a5988e9",
+       "be9b7a4e7d4a2f46",
+       "fc4742337baf623e",
+       "06abd58b8701d47d"
+      ],
+      [
+       "4aafebd30132ae06",
+       "5c7f8a56101fc57f"
+      ],
+      [
+       "d5cb3407cb8e6091",
+       "6af2f42242992d4f"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0,
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       6
+      ],
+      [
+       6,
+       3
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       8,
+       6
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "93021ac78699cd63",
+       "90f741ba3b92c7ae"
+      ],
+      [
+       "7eb1e7bb68d93802",
+       "cbe3363b4916940f"
+      ],
+      [
+       "9be3b19715d000f7",
+       "74d8476045df9b38",
+       "4c045c5c2697dd92",
+       "23da6bc29f97bd02"
+      ],
+      [
+       "e3b919dba516abe8",
+       "d7d732d264a019de"
+      ],
+      [
+       "5a980a0c56d150fa",
+       "2cc8f32c4a3508ec"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1,
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       9,
+       7
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       9,
+       7
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-piu-meno-10",
+   "slug": "addizioni-e-sottrazioni-entro-il-10-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Dal disegno all’operazione",
+     "type": "G1-444",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Lo zero nelle operazioni",
+     "type": "G1-673",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Quattro operazioni, una famiglia",
+     "type": "G1-219",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Quale numero manca?",
+     "type": "G1-218",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Calcolo a mente entro il 10",
+     "type": "G1-214",
+     "tasks": 4
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "810e06329ff95d64",
+       "624c64abd2817c92"
+      ],
+      [
+       "b11382200c30f4d7",
+       "28426c61a8a27d45"
+      ],
+      [
+       "ca80ed670c0e0074",
+       "422c50d72cb60efa"
+      ],
+      [
+       "9bb1233e8e4720c1",
+       "f7acc35d94daea6d"
+      ],
+      [
+       "0a4645c4f4d88e7e",
+       "55ee5990665599b6",
+       "d2297d66cfb955ad",
+       "9097a33a72371b86"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       9,
+       8
+      ],
+      [
+       7,
+       9,
+       8,
+       6
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2f9bd0247448026f",
+       "ed5272db77fd90ce"
+      ],
+      [
+       "6b2845ccf42e3242",
+       "3bd768c5ee724333"
+      ],
+      [
+       "a83bae3a9f13b86a",
+       "0744a1db459979c0"
+      ],
+      [
+       "aa6efa60cd86cfce",
+       "1272f55936ab295f"
+      ],
+      [
+       "9a302075129e8771",
+       "1ccf7bb254071cc6",
+       "eb95696636073f5a",
+       "9d7f55b701a5292d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       9,
+       8,
+       10,
+       6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-problemi-10",
+   "slug": "primi-problemi-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Quale domanda posso risolvere?",
+     "type": "G1-960",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Aggiungo o tolgo? Decido io",
+     "type": "G1-238",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Classifico, conto e leggo l’ideogramma",
+     "type": "G1-146",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Il grafico a colonne",
+     "type": "G1-143",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "55662fc3ccdcbc25",
+       "2ba1dfcb29d95ae5"
+      ],
+      [
+       "de4887fcad73a93a",
+       "b52def746403f266"
+      ],
+      [
+       "97cacdb71a80c26c",
+       "c8a51f63b84a0ec4"
+      ],
+      [
+       "a10454284f57861c",
+       "265a799654949336"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       null,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       8,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "756202e397a778ec",
+       "4580ae4a1a082a77"
+      ],
+      [
+       "c5e3440af6af69d3",
+       "21cebde4e1494222"
+      ],
+      [
+       "97751b40cc7ea85c",
+       "f7312d37715788be"
+      ],
+      [
+       "cd0ed094682bd834",
+       "9dc0e2ae9d415eb6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       8,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-spazio-linee",
+   "slug": "spazio-linee-e-percorsi-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Davanti, dietro, a destra, a sinistra",
+     "type": "G1-989",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Linee aperte, linee chiuse, dentro e fuori",
+     "type": "G1-187",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "La pianta della nostra aula",
+     "type": "G1-919",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Caccia al tesoro: seguo e racconto il percorso",
+     "type": "G1-528",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Il robot: avanti, gira a destra, gira a sinistra",
+     "type": "G1-920",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "749d097e47f2d0dd",
+       "8f6f6adb7e4c3d4e"
+      ],
+      [
+       "56f232e84b32bf41",
+       "c7c4d93b4924d77b"
+      ],
+      [
+       "5870d99d4c4b824e",
+       "c9cf0f587511d6c2"
+      ],
+      [
+       "c0127f456c856e74",
+       "138003429150eaa1"
+      ],
+      [
+       "bf411db7d8903147",
+       "b7fa3f9b64df3503"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "2c55e69d9571258e",
+       "8d82edc9de8a4ba4"
+      ],
+      [
+       "b5fd1239ad462418",
+       "a05e64c84f50b65d"
+      ],
+      [
+       "c6fe9fb212fd558e",
+       "d178a740117482f9"
+      ],
+      [
+       "56f22b1976effbc3",
+       "e6173c859fea9f76"
+      ],
+      [
+       "0fe6daed54752346",
+       "d4361fa376c392b9"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       null
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-figure",
+   "slug": "figure-piane-e-solide-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Riconosco le figure da lati e vertici",
+     "type": "G1-381",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Disegno figure con il righello sui quadretti",
+     "type": "G1-918",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Cubo, parallelepipedo, sfera, cilindro, cono",
+     "type": "G1-914",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "L’altra metà: disegno la figura simmetrica",
+     "type": "G1-432",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "0169176def0d0eb7",
+       "176fa4480b617a79"
+      ],
+      [
+       "5e9830d69dce230f",
+       "90e167925aac0a3b"
+      ],
+      [
+       "7627498b2b6fb64c",
+       "c0cb3e3d65a7ab99"
+      ],
+      [
+       "b1d79976835855dd",
+       "9eff5f4775565b21"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "09f0d534279df8cb",
+       "57d0c5b08c8fe91c"
+      ],
+      [
+       "2a1894c6e0a24035",
+       "31e500197f9a5691"
+      ],
+      [
+       "e19d48b643399546",
+       "6c77f66ed15f1027"
+      ],
+      [
+       "1e027b944567aba6",
+       "a248b5f30523dd95"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G1-916",
+    "level": 2,
+    "taskA": "cubetti-a",
+    "taskB": "cubetti-b",
+    "points": [
+     {
+      "id": "costruzione",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "conto",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: costruire con i cubetti. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-decina-20",
+   "slug": "la-decina-e-i-numeri-fino-a-20-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "L’abaco: unità e decine",
+     "type": "G1-188",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Da 11 a 19: una decina e unità",
+     "type": "G1-564",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "I numeri in parole fino a 20",
+     "type": "G1-223",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Pari o dispari? Formo le coppie",
+     "type": "G1-370",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "In fila: quanti sono davanti a me?",
+     "type": "G1-905",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7c8d65b7bb36fe16",
+       "fb89fb2392a66396"
+      ],
+      [
+       "d0f7b77e315fda3b",
+       "2695eada52093a38"
+      ],
+      [
+       "82e09bc48da92df8",
+       "27053b590550bcb5"
+      ],
+      [
+       "ad428e3305f7b60a",
+       "2838b95d2c198b94"
+      ],
+      [
+       "4e8d94ba4a27e980",
+       "c9c61973692b60d9"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       14,
+       17
+      ],
+      [
+       16,
+       12
+      ],
+      [
+       16,
+       19
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       9,
+       6
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b2c62d1ed6b9b749",
+       "b17a51750adf25a9"
+      ],
+      [
+       "20f311ab54a9ff1e",
+       "e2b44454948b355a"
+      ],
+      [
+       "518f2bb5f88f6f19",
+       "5c30633ec3ae702a"
+      ],
+      [
+       "81025276d1b8e4ab",
+       "4227723e5c41c6cd"
+      ],
+      [
+       "dab164e5cbba2bd2",
+       "9eaa441185eebba1"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       15,
+       18
+      ],
+      [
+       19,
+       13
+      ],
+      [
+       16,
+       19
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       5
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-addizioni-20",
+   "slug": "addizioni-entro-il-20-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Il doppio: 6 + 6, 7 + 7, 8 + 8",
+     "type": "G1-287",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Quasi doppi: 6 + 7 parte da 6 + 6",
+     "type": "G1-449",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Prima arrivo a 10, poi vado avanti",
+     "type": "G1-439",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Scambio gli addendi: 3 + 9 e 9 + 3",
+     "type": "G1-562",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Tre numeri: cerco prima gli amici del 10",
+     "type": "G1-445",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Mi alleno: addizioni entro il 20",
+     "type": "G1-216",
+     "tasks": 4
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "239a4bbaa4a3c087",
+       "de072a2dee46cc47"
+      ],
+      [
+       "f11965f419cbbd5e",
+       "7bb81980b3361fd2"
+      ],
+      [
+       "3daaa35fe57bfd7e",
+       "9e78db56e706a4a4"
+      ],
+      [
+       "8ae286d180c12e13",
+       "3eca0b62f44594b2"
+      ],
+      [
+       "654a08309971f90b",
+       "6ad93a9c6f4a4201"
+      ],
+      [
+       "353af136d0f957b2",
+       "4d50193495d67581",
+       "7905a25c3ee1b1ad",
+       "7914fdfec22ed136"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       14,
+       18
+      ],
+      [
+       13,
+       17
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       14,
+       18
+      ],
+      [
+       12,
+       15,
+       17,
+       11
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "342666a2c419e2a8",
+       "6cc9f2fa836c89c3"
+      ],
+      [
+       "3b059f541937ac8a",
+       "9762de4682f771e3"
+      ],
+      [
+       "b4a941d706cb5708",
+       "9fc477bdb183f2bf"
+      ],
+      [
+       "bfc7610413f94b31",
+       "4a95e2c366ee7f90"
+      ],
+      [
+       "6992731de71e52f6",
+       "c2ac9df5ba92bb6b"
+      ],
+      [
+       "28d0f887cc345a14",
+       "f302ee867a892e57",
+       "6406b89c9c3b8ee9",
+       "1964dffd858c3100"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       16
+      ],
+      [
+       11,
+       15
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       16,
+       19
+      ],
+      [
+       12,
+       14,
+       18,
+       13
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-sottrazioni-20",
+   "slug": "sottrazioni-entro-il-20-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tolgo passando dal 10",
+     "type": "G1-556",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "La differenza: conto in avanti da 8 a 12",
+     "type": "G1-677",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "La metà: 12 diviso in due",
+     "type": "G1-288",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Il segno = vuol dire «tanto quanto»",
+     "type": "G1-453",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Trovo il numero che manca fino a 20",
+     "type": "G1-215",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Mi alleno: sottrazioni entro il 20",
+     "type": "G1-217",
+     "tasks": 4
+    }
+   ],
+   "notCovered": [
+    2,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d5b9945c7129cf29",
+       "a95d5c62c6d9a1db"
+      ],
+      [
+       "1d9d5017c494413c",
+       "5832165cc7edf2e1"
+      ],
+      [
+       "3ae10e1b76977810",
+       "7405bd410e06fbdb"
+      ],
+      [
+       "1003fb3442f03953",
+       "7d4864f1a96ae41f"
+      ],
+      [
+       "e29dd56d3bc38527",
+       "83f4b62d11db4c28"
+      ],
+      [
+       "f6f9122c263e3597",
+       "3e065eaeb3fcd851",
+       "5799d6855997548b",
+       "d1a5cfa459986662"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       13,
+       15
+      ],
+      [
+       11,
+       19
+      ],
+      [
+       16,
+       10
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       15,
+       12
+      ],
+      [
+       13,
+       16,
+       18,
+       12
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "514a27bb4a2c3a85",
+       "7e4114145e91a1d1"
+      ],
+      [
+       "217d19f3f36ceeb6",
+       "158a30a6273bf1ef"
+      ],
+      [
+       "a928bdbd24ee2c13",
+       "19d4c7644b729038"
+      ],
+      [
+       "720203e3c13a2df3",
+       "8e79a866bc8503a4"
+      ],
+      [
+       "3ab1f1abf6d75e48",
+       "6ee77d1735ed99dc"
+      ],
+      [
+       "1b081e1f60542ec3",
+       "a29c79ac9976488e",
+       "9ebd642b3d5ffbe9",
+       "0dfa160f8251f467"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       14
+      ],
+      [
+       12,
+       18
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       16,
+       14
+      ],
+      [
+       14,
+       15,
+       19,
+       11
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-problemi-20",
+   "slug": "problemi-entro-il-20-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Quale parte manca?",
+     "type": "G1-567",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Che cosa è successo? Quanti erano prima?",
+     "type": "G1-568",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Quanti in più? Problemi di confronto",
+     "type": "G1-511",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Due domande, due operazioni",
+     "type": "G1-908",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Tanti gruppi uguali: quanti in tutto?",
+     "type": "G1-922",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ed6b6ddd4c37127c",
+       "0dac18a0acd1cb72"
+      ],
+      [
+       "4d2bc08915b8aecc",
+       "20780cf82f6e319f"
+      ],
+      [
+       "630c3379ea8b3277",
+       "a16473aae97aefc1"
+      ],
+      [
+       "593fb70a3cf9e242",
+       "5d012c9c643fa80d"
+      ],
+      [
+       "a22eab008814522a",
+       "59b06134dad43391"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       15
+      ],
+      [
+       13,
+       12
+      ],
+      [
+       12,
+       14
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       8
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e3aef6139d661c50",
+       "edbc5f39a318eba8"
+      ],
+      [
+       "f54f6c161003f438",
+       "7697ac64349820b7"
+      ],
+      [
+       "c67d3990f0c22f96",
+       "ac876e1b81228e19"
+      ],
+      [
+       "f8b0419e1649f191",
+       "ea006954ee2bda16"
+      ],
+      [
+       "0c2191cf476d1a7e",
+       "59d6890a8c7dddde"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       13,
+       14
+      ],
+      [
+       11,
+       12
+      ],
+      [
+       11,
+       13
+      ],
+      [
+       10,
+       13
+      ],
+      [
+       14,
+       10
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-tempo",
+   "slug": "orologio-giorni-e-mesi-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ieri, oggi e domani",
+     "type": "G1-319",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "I dodici mesi dell’anno",
+     "type": "G1-320",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "I mesi e le stagioni",
+     "type": "G1-323",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Le ore in punto",
+     "type": "G1-148",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "E mezza: la lancetta corta sta a metà strada",
+     "type": "G1-149",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "14c310ccad9cfb18",
+       "8b479a28c6b00de5"
+      ],
+      [
+       "c2c077d67e8c8ce4",
+       "657c062ce36d8fc7"
+      ],
+      [
+       "bfab12727ee1d4a6",
+       "6076618c75d8b545"
+      ],
+      [
+       "6d7f7f4564ac71f1",
+       "830cf530fa69c778"
+      ],
+      [
+       "9b13f0829d89dbf6",
+       "c6c9f795c0466158"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "5805590054ae3010",
+       "016ce10085d7ca18"
+      ],
+      [
+       "182fa2f06e56b6fb",
+       "18fe5720d8ad98ba"
+      ],
+      [
+       "9c76c69ef7279902",
+       "96a8e0bbc12cb91e"
+      ],
+      [
+       "12b8bf68cbcfe8b7",
+       "4405ba8b522d0080"
+      ],
+      [
+       "77024e046caa1189",
+       "a92212013b2f49de"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G1-233",
+    "level": 2,
+    "taskA": "lancette-a",
+    "taskB": "lancette-b",
+    "points": [
+     {
+      "id": "in-punto",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "mezza",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: mettere le lancette dell’orologio. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-numeri-100",
+   "slug": "numeri-fino-a-100-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "La tavola del cento",
+     "type": "G1-129",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Decine e unità",
+     "type": "G1-120",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Venti, trenta, quaranta: i numeri in parole",
+     "type": "G1-224",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "1 in più, 10 in più",
+     "type": "G1-131",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Conto a salti di 2 e di 5",
+     "type": "G1-125",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Qual è il numero maggiore?",
+     "type": "G1-137",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "efa9111b15c2859d",
+       "041ba350b519ae5c"
+      ],
+      [
+       "d9dd4d5c9f93fc23",
+       "bfd91510bc333eec"
+      ],
+      [
+       "68c3d54f968c3650",
+       "c2e0170a99913a16"
+      ],
+      [
+       "e8ddba25347a8026",
+       "33febd5fac355c10"
+      ],
+      [
+       "b935e134a50d2dd2",
+       "74dc5e1c7cd9099a"
+      ],
+      [
+       "a9902f2c4b2d9edd",
+       "5690fd8cd72d429e"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       57,
+       73
+      ],
+      [
+       43,
+       26
+      ],
+      [
+       70,
+       50
+      ],
+      [
+       50,
+       44
+      ],
+      [
+       20,
+       35
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e4c871e0eb554dee",
+       "835488825edf00ac"
+      ],
+      [
+       "ebafb8d8ff0dbb4d",
+       "6ebcb6c8f8d2b8d5"
+      ],
+      [
+       "3ea0a7cd30fbbd62",
+       "a8421a2bd44602cf"
+      ],
+      [
+       "c2f115229be48d4f",
+       "7faeb772d74823d1"
+      ],
+      [
+       "85736d319d8fa240",
+       "5dc5cf254b418c4e"
+      ],
+      [
+       "210bb1023c09f987",
+       "86c1e779e7616141"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       66,
+       84
+      ],
+      [
+       35,
+       24
+      ],
+      [
+       70,
+       50
+      ],
+      [
+       60,
+       47
+      ],
+      [
+       22,
+       40
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-calcolo-100",
+   "slug": "primi-calcoli-entro-il-100-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Aggiungo e tolgo decine",
+     "type": "G1-558",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Aggiungo e tolgo unità",
+     "type": "G1-559",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Salti sulla linea dei numeri vuota",
+     "type": "G1-438",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Aggiungo 9: più 10, meno 1",
+     "type": "G1-906",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Tolgo da una decina intera: 50 − 6",
+     "type": "G1-907",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "737aa13baa9a169c",
+       "3d85c808cd96d73e"
+      ],
+      [
+       "b77e4e4929dc5fa4",
+       "b00c6624e9bf4c4d"
+      ],
+      [
+       "f1d8aaab82eab100",
+       "e55e60d390506d71"
+      ],
+      [
+       "d520a03824b39e82",
+       "78b37d48e0e3e959"
+      ],
+      [
+       "1e6bd26fb0afae38",
+       "63fca3c8f8200d9d"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       56,
+       69
+      ],
+      [
+       48,
+       58
+      ],
+      [
+       15,
+       14
+      ],
+      [
+       43,
+       66
+      ],
+      [
+       60,
+       80
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e4a65205f910fab7",
+       "a5659cc6e6d5d817"
+      ],
+      [
+       "e35c69fcf5f5af98",
+       "f26cf8fab13645b4"
+      ],
+      [
+       "ffc5b81102bc7c6e",
+       "a12d4072b8ee1cb1"
+      ],
+      [
+       "6ce722813a4d9266",
+       "89766bdf1e7155cb"
+      ],
+      [
+       "553be2edac73f5f4",
+       "b6ac619d651a7b7f"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       64,
+       77
+      ],
+      [
+       57,
+       67
+      ],
+      [
+       16,
+       13
+      ],
+      [
+       44,
+       77
+      ],
+      [
+       70,
+       90
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-euro",
+   "slug": "euro-monete-e-banconote-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Riconosco le monete e le conto",
+     "type": "G1-228",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Monete e banconote: pago in modi diversi",
+     "type": "G1-912",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Quale portafoglio vale di più?",
+     "type": "G1-921",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Al mercatino: compro e calcolo il resto",
+     "type": "G1-671",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3d7139d9080de4ce",
+       "9af4d3612b42229e"
+      ],
+      [
+       "54082f34f9aa5861",
+       "845c650884b83a6a"
+      ],
+      [
+       "cd32de5d4f9d4de0",
+       "2a559adcb3e1af47"
+      ],
+      [
+       "4a97f77cbfe9f241",
+       "99bc4d34b1931c46"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       7,
+       14
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       20
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "71b3fc99f84e7e26",
+       "b8d1bf22b996c30a"
+      ],
+      [
+       "3bdbdebfe1559c37",
+       "222d8a13591fda9d"
+      ],
+      [
+       "72e1977c97ad59c5",
+       "ab61cee6e45b8e74"
+      ],
+      [
+       "290d4186eab42164",
+       "f34f59cb4bbc40ff"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       16
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       20
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-mat-dati-caso",
+   "slug": "dati-e-probabilita-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Il grafico della nostra classe",
+     "type": "G1-481",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Conto, disegno il grafico, confronto",
+     "type": "G1-482",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Ne mancano due: trovo la regola",
+     "type": "G1-155",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Certo, possibile, impossibile",
+     "type": "G2-507",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "fe002ee08c1421c1",
+       "cb2e1b9e3e67e4ad"
+      ],
+      [
+       "718239f16adc4063",
+       "e611e796fef15ec9"
+      ],
+      [
+       "5d496bd5e5168bc7",
+       "e3aa83936e96184d"
+      ],
+      [
+       "e337b7936dcffd6e",
+       "f3ffa767b203c213",
+       "fb2149bef49de35c"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       7,
+       0
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "abceca40681bec03",
+       "9d56b7764b7b959f"
+      ],
+      [
+       "e3aa4dfb52df5e3c",
+       "b57a4ed9fe4d2c5e"
+      ],
+      [
+       "4bae8a6c470f39c8",
+       "2298534d160558d0"
+      ],
+      [
+       "d3657be88b1bc6bd",
+       "9284c4553f05e24e",
+       "740ab58ec59e76ea"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       0
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-rag-indizi",
+   "slug": "giochi-di-logica-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Quante differenze ci sono?",
+     "type": "G1-413",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "La strada più breve",
+     "type": "G1-422",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Sudoku di figure",
+     "type": "G1-158",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Leggo gli indizi: chi è?",
+     "type": "G1-349",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Codice segreto: i numeri diventano lettere",
+     "type": "G1-540",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "644bd7ec6f4f2d9b",
+       "73455baf8a201da1"
+      ],
+      [
+       "7b8d5070537fce7a",
+       "a1afc606c3ae8d8c"
+      ],
+      [
+       "e1e408fc2858425f",
+       "093a333b2d5e49b1"
+      ],
+      [
+       "0a4065e3ec046177",
+       "7479a165b52bb929"
+      ],
+      [
+       "30878010a7986330",
+       "241072c1f13dea75"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       2,
+       4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "12a3a6ec8c4e9ada",
+       "de43bbd6ded31ddf"
+      ],
+      [
+       "09d7b9e38f5986a0",
+       "78674df07c865f52"
+      ],
+      [
+       "b0b9ef3f1403e054",
+       "c1996cf9584d6262"
+      ],
+      [
+       "3c0b4486cd657297",
+       "fdf2159f7e43f1a0"
+      ],
+      [
+       "1870cdf028c5fe8e",
+       "87ba7eb7c4be3980"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       3,
+       5
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
   }
  ]
 }

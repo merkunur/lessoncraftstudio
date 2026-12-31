@@ -26,7 +26,7 @@
      "minutes": 15,
      "point": "K:compare-groups",
      "type": "K-641",
-     "pause": "In piedi! Di’ un numero fino a cinque: tutti fanno tanti saltelli sul posto, leggeri. Poi ci si siede piano, contando da cinque a zero."
+     "pause": "In piedi! Di’ un numero fino a cinque: tutti fanno altrettanti saltelli sul posto, leggeri. Poi ci si siede piano, contando da cinque a zero."
     },
     {
      "key": "numbers",
@@ -62,7 +62,7 @@
      "point": "1:picture-sudoku",
      "type": "G1-158",
      "spare": true,
-     "together": "Indovina il numero: scrivi un numero fino a 20 su un foglietto e tienilo nascosto. I bambini fanno domande a cui si risponde solo sì o no: «È più grande di 10?» Segna alla lavagna quello che si è capito."
+     "together": "Indovina il numero: scrivi un numero fino a 10 su un foglietto e tienilo nascosto. I bambini fanno domande a cui si risponde solo sì o no: «È più grande di 5?» Segna alla lavagna quello che si è capito."
     },
     {
      "key": "math",
@@ -81,7 +81,7 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:dot-to-dot-sequence",
-     "type": "K-285",
+     "type": "K-294",
      "spare": true,
      "together": "Quante ne mancano a dieci? A coppie, uno mostra alcune dita e l’altro mostra quelle che mancano per arrivare a 10. Dopo cinque volte si cambia compagno."
     }
@@ -117,8 +117,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "1:measure-length-units",
-     "type": "G1-140"
+     "point": "1:bar-graphs",
+     "type": "G1-143"
     },
     {
      "key": "closing",
@@ -127,6 +127,1511 @@
      "type": "G1-421",
      "spare": true,
      "together": "Più lungo o più corto del banco? Di’ il nome di una cosa che si vede in classe. Chi pensa che sia più lunga del banco alza le braccia, chi pensa che sia più corta incrocia le braccia. Alla fine controllate le due più difficili con le spanne."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-1",
+   "slug": "supplenza-matematica-classe-prima-settimana-1",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 1",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 1",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Quanti siamo oggi? Ogni bambino, quando lo guardi, dice il numero che viene dopo e si alza. Alla fine contate anche te. Poi fate il conto al contrario: chi si siede toglie uno."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-groups",
+     "type": "K-641",
+     "pause": "Camminate sul posto: dieci passi veloci, dieci lenti, e poi fermi."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Di chi è ogni filo?",
+     "spare": true,
+     "together": "Il saluto dei numeri: di’ un numero fino a 5. I bambini salutano il vicino con altrettanti battiti di mano, leggeri. Per finire, un solo battito tutti insieme."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-2",
+   "slug": "supplenza-matematica-classe-prima-settimana-2",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 2",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 2",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Dita veloci: di’ un numero fino a 5. Tutti lo mostrano con una mano. Poi lo mostrano con due mani: chi ha trovato un modo diverso dal vicino? Raccoglietene tre."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:conservation",
+     "type": "K-445",
+     "pause": "Spingete le mani contro il banco come per farlo scendere nel pavimento. Lasciate andare e scuotete le dita."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Dov’è la gomma? Nascondi una gomma in un pugno. Chi pensa a un pugno si alza, chi pensa all’altro resta seduto. Contate i voti prima di aprire. Poi la nasconde un bambino."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-3",
+   "slug": "supplenza-matematica-classe-prima-settimana-3",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 3",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 3",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Il numero nell’aria: volta le spalle alla classe e disegna una cifra grande nell’aria. I bambini la ripetono con il dito e dicono qual è. Poi la disegna uno di loro."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:one-more-one-less",
+     "type": "K-443",
+     "pause": "Disegnate un otto gigante nell’aria, prima con un braccio e poi con l’altro."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "spare": true,
+     "together": "Il treno dei numeri: ogni bambino dice un numero in ordine, da 0 a 10, e poi si ricomincia. Chi dice 10 fa il fischio del treno. Quanti fischi si sentono in un giro?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-4",
+   "slug": "supplenza-matematica-classe-prima-settimana-4",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 4",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 4",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Più o meno di questi? Metti alcuni gessetti sotto un foglio e fai vedere solo cinque dita. Chi pensa che siano più di cinque si alza, chi pensa meno resta seduto, chi pensa cinque alza la mano. Poi si conta."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:compare-groups",
+     "type": "K-641",
+     "pause": "Toccate i piedi, le ginocchia, le spalle, e poi su verso il soffitto. Tre volte."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:ordinal-numbers",
+     "type": "G1-315"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "spare": true,
+     "together": "Righe e maniche: chi ha addosso qualcosa a righe si alza. Contateli. Chi ha le maniche lunghe? Dove sono di più? Prima di contare, ognuno dice la sua previsione al vicino."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-5",
+   "slug": "supplenza-matematica-classe-prima-settimana-5",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 5",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 5",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "La fila che cresce: un bambino viene davanti e fa un gesto. Il secondo ripete il gesto e ne aggiunge uno. Arrivate a cinque gesti. Chi è il terzo? E qual era il suo gesto?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:conservation",
+     "type": "K-445",
+     "pause": "Mano destra sul ginocchio sinistro, mano sinistra sul ginocchio destro. Dieci volte, senza fretta."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-274"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308",
+     "spare": true,
+     "together": "Passa parola: di’ all’orecchio del primo bambino «il terzo giorno ho trovato quattro castagne». La frase viaggia per la classe. All’ultimo arriva ancora con gli stessi numeri?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-6",
+   "slug": "supplenza-matematica-classe-prima-settimana-6",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 6",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 6",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Palla al dieci: di’ un numero e lancia una palla morbida, o un calzino arrotolato. Chi la prende dice quanto manca per fare 10 e la rilancia. Chi non lo sa chiede al vicino."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:make-10",
+     "type": "K-457",
+     "pause": "Girate le spalle in avanti e poi indietro. Un respiro profondo, e soffiate piano."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:ordinal-position",
+     "type": "K-336"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Di chi è ogni filo?",
+     "spare": true,
+     "together": "Dieci dita, due bambini: a coppie devono avere alzate dieci dita in tutto, senza parlare. Uno comincia, l’altro completa. Poi comincia l’altro. Chi trova il modo con lo zero?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-7",
+   "slug": "supplenza-matematica-classe-prima-settimana-7",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 7",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 7",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Orecchie attente: lascia cadere dei gessetti in una scatola, uno alla volta. La classe ha gli occhi chiusi e conta in silenzio. Quanti erano? Un bambino apre la scatola e controlla."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:number-bonds-k",
+     "type": "K-635",
+     "pause": "Alzatevi, fate un giro su voi stessi e sedetevi senza far sentire la sedia."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Il mio disegno ha: un bambino descrive un disegno appeso in classe usando solo numeri: «Ci sono due alberi e tre nuvole». Gli altri lo cercano con gli occhi."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-8",
+   "slug": "supplenza-matematica-classe-prima-settimana-8",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 8",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 8",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Foglie sul ramo: disegna un ramo con otto foglie. Il vento soffia: tutti soffiano e tu ne cancelli alcune. Quante sono cadute? Come lo sapete, se non si vedono più?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-walls",
+     "type": "G1-266",
+     "pause": "Battete le mani con me: piano, più forte, di nuovo piano. Un ultimo battito tutti insieme."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:draw-shapes",
+     "type": "K-372"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il maialino ad arrivare alla pozza di fango",
+     "spare": true,
+     "together": "Nella mia tasca: di’ «ho in tasca due numeri che insieme fanno sette». La classe prova a indovinare quali. Scrivi tutte le coppie: quante sono? Poi tocca a una coppia di bambini."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-9",
+   "slug": "supplenza-matematica-classe-prima-settimana-9",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 9",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 9",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Braccia che calcolano: racconta storie corte con i numeri. Se qualcuno arriva i bambini incrociano le braccia come un più, se qualcuno va via tengono un braccio dritto come un meno. Poi si calcola insieme."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:write-the-equation",
+     "type": "G1-444",
+     "pause": "Guardate una cosa lontana fuori dalla finestra e contate fino a dieci: gli occhi si riposano."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "spare": true,
+     "together": "Conto alla rovescia: da 10 a 0, ogni numero più piano del precedente. Allo zero si sente solo il silenzio. Provatelo due volte: la seconda comincia un bambino."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-10",
+   "slug": "supplenza-matematica-classe-prima-settimana-10",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 10",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 10",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "La risposta è 6: scrivi 6 = alla lavagna. Quali operazioni danno 6? Ogni coppia ne scrive una sul foglio e la mostra. Mettetele in ordine: vi accorgete se ne manca qualcuna?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fact-families",
+     "type": "G1-219",
+     "pause": "Fate le statue per otto secondi, contando nella testa. Poi sciogliete le braccia e le gambe."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:ordinal-numbers",
+     "type": "G1-315"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308",
+     "spare": true,
+     "together": "Mimo dei numeri: un bambino mima una storia, per esempio cinque passi e poi due indietro. La classe dice quale operazione ha visto. Cambiate attore quattro volte."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-11",
+   "slug": "supplenza-matematica-classe-prima-settimana-11",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 11",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 11",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Grafico in piedi: «Meglio disegnare con le matite, con i pennarelli o con le tempere?» Si fanno tre file davanti alla lavagna. Si vede subito qual è la più lunga? Contatele e segnate tre colonne."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fluency-within-20",
+     "type": "G1-214",
+     "pause": "Aprite e chiudete le mani dieci volte, poi fate finta di suonare il pianoforte sul banco."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:bar-graphs",
+     "type": "G1-144"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Aiuta il lombrico ad arrivare alla foglia",
+     "spare": true,
+     "together": "Che cosa abbiamo contato oggi? Ognuno dice una cosa che ha contato durante la lezione. Scrivi le parole alla lavagna con un segnetto ogni volta che tornano. Quale ha più segnetti?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-12",
+   "slug": "supplenza-matematica-classe-prima-settimana-12",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 12",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 12",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Il numero dimenticato: scrivi in fila i numeri da 0 a 10 e saltane uno. Chi scopre quale manca si tocca il naso. Rifatelo tre volte, l’ultima con due numeri dimenticati."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:word-problems",
+     "type": "G1-240",
+     "pause": "In piedi, sulle punte: allungatevi mentre contate fino a cinque, poi tornate giù lentamente."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:picture-graphs-sort-count",
+     "type": "G1-146"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "La candela di carta: disegna alla lavagna dieci candeline accese. I bambini soffiano e tu ne spegni qualcuna. Quante sono ancora accese? Continuate finché è tutto buio."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-13",
+   "slug": "supplenza-matematica-classe-prima-settimana-13",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 13",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 13",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Il direttore: di’ dove mettere una gomma sul banco. «Sopra il quaderno. A sinistra dell’astuccio. Sotto la sedia.» Tutti eseguono insieme. Poi le istruzioni le dà un bambino."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:add-within-10-models",
+     "type": "G1-673",
+     "pause": "Camminate sul posto: dieci passi veloci, dieci lenti, e poi fermi."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:open-closed-lines",
+     "type": "G1-187"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il bambino in bici ad arrivare allo scivolo",
+     "spare": true,
+     "together": "Il semaforo delle linee: disegna una linea alla volta. È chiusa? Tutti fanno un cerchio con le braccia. È aperta? Braccia larghe. L’ultima la disegna un bambino."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-14",
+   "slug": "supplenza-matematica-classe-prima-settimana-14",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 14",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 14",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502",
+     "spare": true,
+     "together": "Neve di puntini: disegna alla lavagna dieci puntini sparsi e coprili subito. Quanti erano? Poi disegnane altri dieci in due file da cinque. Perché adesso è più facile?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:take-away",
+     "type": "K-451",
+     "pause": "Spingete le mani contro il banco come per farlo scendere nel pavimento. Lasciate andare e scuotete le dita."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:position-words-in-pictures",
+     "type": "G1-989"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "spare": true,
+     "together": "Regalo di numeri: pensa a un numero e dai tre indizi, per esempio «è più grande di quattro, più piccolo di otto, non è sei». Quali numeri possono essere? Poi gli indizi li prepara una coppia."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-15",
+   "slug": "supplenza-matematica-classe-prima-settimana-15",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 15",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 15",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Caccia alle figure: da seduti, cercate con gli occhi quadrati, rettangoli, triangoli e cerchi nell’aula. Chi ne trova uno lo descrive senza nominarlo: «Ha quattro lati, è vicino alla porta»."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:missing-number-equations",
+     "type": "G1-218",
+     "pause": "Disegnate un otto gigante nell’aria, prima con un braccio e poi con l’altro."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:shape-attributes",
+     "type": "G1-381"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427",
+     "spare": true,
+     "together": "La figura sulla schiena: a coppie, un bambino disegna con il dito un quadrato, un triangolo o un cerchio sulla schiena del compagno, se il compagno è d’accordo. L’altro indovina. In alternativa si disegna sul palmo."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-16",
+   "slug": "supplenza-matematica-classe-prima-settimana-16",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 16",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 16",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "La storia al contrario: scrivi 7 − 3 alla lavagna. La classe inventa una storia che va bene per questa operazione. Poi un’altra storia, con gli stessi numeri ma con animali."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-walls",
+     "type": "G1-266",
+     "pause": "Toccate i piedi, le ginocchia, le spalle, e poi su verso il soffitto. Tre volte."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-274"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308",
+     "spare": true,
+     "together": "Zero, uno, molti: di’ delle frasi. «Elefanti in questa classe.» «Lavagne in questa classe.» «Matite negli astucci.» I bambini fanno un pugno per zero, un dito per uno, tutte le dita per molti."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-17",
+   "slug": "supplenza-matematica-classe-prima-settimana-17",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 17",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 17",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Fai come dico io: «Disegna un quadrato. Dentro il quadrato un cerchio. Sotto il cerchio una linea.» Ognuno disegna senza guardare il vicino. Confrontate: che cosa è venuto diverso, e perché?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:write-the-equation",
+     "type": "G1-444",
+     "pause": "Mano destra sul ginocchio sinistro, mano sinistra sul ginocchio destro. Dieci volte, senza fretta."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:ordinal-numbers",
+     "type": "G1-315"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Aiuta il gerbillo ad arrivare al mirtillo",
+     "spare": true,
+     "together": "Il percorso segreto: un bambino guarda fuori dalla finestra e gli altri scelgono un oggetto dell’aula. Poi lo guidano con le parole: più a destra, più in alto, ancora un po’ a sinistra. Lui cerca solo con gli occhi."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-18",
+   "slug": "supplenza-matematica-classe-prima-settimana-18",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 18",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 18",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Dieci e poi: chiama dieci bambini in fila, poi altri quattro davanti a loro. Quanti sono? «Dieci e quattro, quattordici.» Provate con sedici e con undici. Chi è seduto scrive il numero nell’aria."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:count-on-back-hops",
+     "type": "G1-118",
+     "pause": "Girate le spalle in avanti e poi indietro. Un respiro profondo, e soffiate piano."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Decina, salta! Di’ dei numeri fino a 20. Se nel numero c’è una decina i bambini si alzano, se ci sono solo unità restano seduti. E con il 10? E con il 20?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-19",
+   "slug": "supplenza-matematica-classe-prima-settimana-19",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 19",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 19",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502",
+     "spare": true,
+     "together": "Pari o dispari con le mani: a coppie, i bambini mostrano insieme un po’ di dita di una mano. Contano tutte le dita: è un numero pari o dispari? Ripetono otto volte e segnano i risultati."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:teen-numbers",
+     "type": "K-634",
+     "pause": "Alzatevi, fate un giro su voi stessi e sedetevi senza far sentire la sedia."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:odd-even-pairs",
+     "type": "G1-370"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il topolino ad arrivare alla zucca",
+     "spare": true,
+     "together": "Passo da gigante: contate da 0 a 20, ma sui numeri pari battete le mani e sui dispari fate silenzio. Poi al contrario. Quale volta è venuta meglio?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-20",
+   "slug": "supplenza-matematica-classe-prima-settimana-20",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 20",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 20",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Il numero segreto: attacca sulla lavagna un foglio girato, con un numero tra 10 e 20. La classe prova a indovinare e tu rispondi solo «di più» o «di meno». Segnate i tentativi sulla linea dei numeri."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fact-families",
+     "type": "G1-219",
+     "pause": "Battete le mani con me: piano, più forte, di nuovo piano. Un ultimo battito tutti insieme."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:bar-graphs",
+     "type": "G1-144"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308",
+     "spare": true,
+     "together": "Maschera di numeri: disegna un viso usando solo cifre: un 8 per occhiale, un 1 per naso, un 3 per orecchio. La classe suggerisce che cosa aggiungere. Quanto fanno tutti i numeri insieme?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-21",
+   "slug": "supplenza-matematica-classe-prima-settimana-21",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 21",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 21",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "spare": true,
+     "together": "Lo specchio del doppio: mostra delle dita con una mano. Ogni coppia mostra lo stesso numero due volte, un bambino per volta. Qual è il doppio di quattro? E di zero?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:doubles-halves",
+     "type": "G1-287",
+     "pause": "Guardate una cosa lontana fuori dalla finestra e contate fino a dieci: gli occhi si riposano."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:picture-graphs-sort-count",
+     "type": "G1-146"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Aiuta lo scoiattolino ad arrivare alla ghianda",
+     "spare": true,
+     "together": "Uno per me, uno per te: due bambini si dividono dieci matite, una alla volta. Quante a testa? Provate con sette. Che cosa si fa con quella che resta?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-22",
+   "slug": "supplenza-matematica-classe-prima-settimana-22",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 22",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 22",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Tre dadi di carta: scrivi i numeri da 1 a 6 su foglietti piegati. Un bambino ne pesca tre e la classe li somma. Da quali due conviene cominciare? Pescate quattro volte."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:add-three-addends",
+     "type": "G1-445",
+     "pause": "Fate le statue per otto secondi, contando nella testa. Poi sciogliete le braccia e le gambe."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:open-closed-lines",
+     "type": "G1-187"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "spare": true,
+     "together": "Ti dico il risultato: di’ «dodici». Ogni coppia prepara un’addizione che fa dodici. Ascoltatene sei. Ce n’è una con tre numeri?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-23",
+   "slug": "supplenza-matematica-classe-prima-settimana-23",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 23",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 23",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "La lavagna racconta: scrivi 8, 5 e 13. «Questi tre numeri sono parenti. Che cosa possiamo raccontare di loro?» Raccogli operazioni, disegni e storie. Va bene tutto quello che è vero."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:word-problems",
+     "type": "G1-240",
+     "pause": "Aprite e chiudete le mani dieci volte, poi fate finta di suonare il pianoforte sul banco."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:position-words-in-pictures",
+     "type": "G1-989"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "La memoria dei numeri: scrivi quattro numeri alla lavagna, lasciali vedere e poi cancellali. La classe li ridice in ordine. Poi li ridice dal più piccolo. Aggiungi un numero alla volta."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-24",
+   "slug": "supplenza-matematica-classe-prima-settimana-24",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 24",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 24",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502",
+     "spare": true,
+     "together": "Ponte sul dieci: disegna una linea da 0 a 20 e un fiume al 10. Un bambino parte da 14 e deve tornare indietro di 6. Dove si ferma per riposare? Quanti passi gli restano?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:true-false-equations",
+     "type": "G1-443",
+     "pause": "In piedi, sulle punte: allungatevi mentre contate fino a cinque, poi tornate giù lentamente."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:shape-attributes",
+     "type": "G1-381"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Se tolgo, che cosa resta? Metti quindici tappi o gessetti in una scatola e toglili a gruppi di due o tre, dicendolo ad alta voce. La classe tiene il conto. Alla fine si apre: avevamo ragione?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-25",
+   "slug": "supplenza-matematica-classe-prima-settimana-25",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 25",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 25",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "spare": true,
+     "together": "Vero, falso, dipende: di’ delle frasi. «Dodici è più grande di nove.» «Otto è dispari.» «Un numero più un altro fa sempre dieci.» I bambini mostrano il pollice in su, in giù o di traverso."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fluency-within-20",
+     "type": "G1-216",
+     "pause": "Camminate sul posto: dieci passi veloci, dieci lenti, e poi fermi."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "spare": true,
+     "together": "Uguale a: di’ «cinque più cinque». Un bambino risponde con un’altra operazione che dà lo stesso numero, e così via intorno alla classe. Quanto dura la catena?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-26",
+   "slug": "supplenza-matematica-classe-prima-settimana-26",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 26",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 26",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-286",
+     "spare": true,
+     "together": "Chi ha di più? Metti nove matite in un astuccio e cinque in un altro. Quante in più ce ne sono nel primo? I bambini lo mostrano mettendole a coppie. Cambia i numeri due volte."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:true-false-equations",
+     "type": "G1-443",
+     "pause": "Spingete le mani contro il banco come per farlo scendere nel pavimento. Lasciate andare e scuotete le dita."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:odd-even-pairs",
+     "type": "G1-370"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "spare": true,
+     "together": "Domanda al contrario: di’ una risposta, per esempio «nove biciclette». Qual era il problema? Ascoltate tre storie diverse. Hanno usato tutte gli stessi numeri?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-27",
+   "slug": "supplenza-matematica-classe-prima-settimana-27",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 27",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 27",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "spare": true,
+     "together": "La metà giusta: spezza una striscia di carta in due parti, prima diverse e poi uguali. Quale volta è una metà? Poi i bambini dividono in due 8, 14 e 20, con le mani o a mente."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:missing-number-equations",
+     "type": "G1-215",
+     "pause": "Disegnate un otto gigante nell’aria, prima con un braccio e poi con l’altro."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-275"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Statue in fila: sei bambini si mettono dal braccio più in alto a quello più in basso, senza parlare. Gli altri dicono se la fila è in ordine. Poi si cambia: chi è il quarto?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-28",
+   "slug": "supplenza-matematica-classe-prima-settimana-28",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 28",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 28",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-286",
+     "spare": true,
+     "together": "Misura a occhio: quanti passi ci sono dalla cattedra alla porta? Ognuno pensa un numero. Un bambino li fa e tutti contano. Se li fai tu, il numero cambia? Perché?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fact-families",
+     "type": "G1-562",
+     "pause": "Toccate i piedi, le ginocchia, le spalle, e poi su verso il soffitto. Tre volte."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:measure-length-units",
+     "type": "G1-139"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Quante spanne? Ognuno stima la lunghezza del suo banco e lo dice al vicino. Poi misurano insieme, una spanna attaccata all’altra. Chi ha la mano grande trova lo stesso numero?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-29",
+   "slug": "supplenza-matematica-classe-prima-settimana-29",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 29",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 29",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "La bilancia umana: di’ due cose dell’aula, per esempio la sedia e la penna. I bambini aprono le braccia e abbassano la mano dalla parte più pesante. Nei casi difficili si prova davvero."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:add-three-addends",
+     "type": "G1-445",
+     "pause": "Mano destra sul ginocchio sinistro, mano sinistra sul ginocchio destro. Dieci volte, senza fretta."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:compare-weights",
+     "type": "G1-911"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "spare": true,
+     "together": "Pesante come: di’ «una piuma» e tutti si muovono leggeri, di’ «un sasso» e tutti fanno passi lenti sul posto. Poi le parole le trovano i bambini. Per finire, seduti senza rumore."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-30",
+   "slug": "supplenza-matematica-classe-prima-settimana-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 30",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 30",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-286",
+     "spare": true,
+     "together": "Settimana in cerchio: si batte il ritmo sulle gambe e a turno si dice un giorno, poi il seguente. Dopo domenica si ricomincia. Fermati all’improvviso: e ieri, che giorno era?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:word-problems",
+     "type": "G1-567",
+     "pause": "Girate le spalle in avanti e poi indietro. Un respiro profondo, e soffiate piano."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:days-months-seasons",
+     "type": "G1-321"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "spare": true,
+     "together": "Che mese è? Descrivi un mese senza dirne il nome: «Viene dopo aprile, la scuola è quasi finita». Chi lo indovina prepara la descrizione del prossimo."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-31",
+   "slug": "supplenza-matematica-classe-prima-settimana-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 31",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 31",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "L’orologio con le braccia: un braccio è la lancetta lunga, sempre in alto. L’altro, piegato, è quella corta. Di’ le tre, le nove, le sei. Chi ha un’idea per fare le dodici?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fluency-within-20",
+     "type": "G1-216",
+     "pause": "Alzatevi, fate un giro su voi stessi e sedetevi senza far sentire la sedia."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:time-read",
+     "type": "G1-148"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Aiuta il gattino ad arrivare al latte",
+     "spare": true,
+     "together": "Un minuto: tutti chiudono gli occhi e alzano la mano quando pensano che sia passato un minuto. Tu guardi l’orologio. È stato lungo o corto? Riprovate: la seconda volta si arriva più vicino."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-32",
+   "slug": "supplenza-matematica-classe-prima-settimana-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 32",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 32",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-286",
+     "spare": true,
+     "together": "Le mani di dieci: chiama davanti dieci bambini, ognuno alza dieci dita. Contate per decine: dieci, venti, trenta… fino a cento. E se due bambini abbassano le mani?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:true-false-equations",
+     "type": "G1-443",
+     "pause": "Battete le mani con me: piano, più forte, di nuovo piano. Un ultimo battito tutti insieme."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:bar-graphs",
+     "type": "G1-144"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-285",
+     "spare": true,
+     "together": "Saltiamo a cento: contate insieme per dieci, alzandovi un poco a ogni numero. A cinquanta siete a metà, a cento siete in piedi con le braccia in alto. Poi si torna giù allo stesso modo."
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-33",
+   "slug": "supplenza-matematica-classe-prima-settimana-33",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 33",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 33",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Viaggio nella tavola del cento: di’ un numero, per esempio 45. «Un passo in giù. Uno a destra. Due in su.» I bambini seguono con la mente e dicono dove sono arrivati."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G1-558",
+     "pause": "Guardate una cosa lontana fuori dalla finestra e contate fino a dieci: gli occhi si riposano."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-129"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Tombola senza cartella: ognuno pensa a un numero fino a 50 e lo scrive piccolo sul quaderno. Tu ne dici dieci. Chi sente il suo lo sottolinea. Quale numero è più vicino al tuo?"
+    }
+   ]
+  },
+  {
+   "id": "itmat1-settimana-34",
+   "slug": "supplenza-matematica-classe-prima-settimana-34",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe prima: settimana 34",
+   "metaTitle": "Supplenza di matematica, classe prima, settimana 34",
+   "metaDescription": "Supplenza di matematica, classe prima, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-271",
+     "spare": true,
+     "together": "Il numero dell’anno: ogni bambino sceglie un numero che quest’anno ha imparato a usare e dice a che cosa serve. Scrivili alla lavagna, uno accanto all’altro, dal più piccolo al più grande."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:missing-number-equations",
+     "type": "G1-215",
+     "pause": "Fate le statue per otto secondi, contando nella testa. Poi sciogliete le braccia e le gambe."
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:open-closed-lines",
+     "type": "G1-187"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Applauso di fine anno: scegliete insieme un numero tra 10 e 20. La classe fa esattamente quel numero di battiti, prima pianissimo e poi sempre più forte. L’ultimo è per tutti."
     }
    ]
   }

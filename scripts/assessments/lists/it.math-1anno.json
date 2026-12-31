@@ -1,0 +1,1833 @@
+{
+ "$comment": "What the unit checks and the checks of the year in matematica, classe prima, take (it-units-math-1, 2026-12-31). The measures unit stays in lists/it.math-1.json (it-trial), the pairs in it.math-1amici.json; build-checks.js lays all of them over lists/it.json. Written by stage-p/tools-units/checks-list.js.",
+ "listenMark": "^it1-mat-|^year-1-math",
+ "capitals": {
+  "it1-mat-numeri-0-10": "on: before February the class reads capitals only (stampato maiuscolo until the end of January)",
+  "it1-mat-piu-meno-10": "on: before February the class reads capitals only (stampato maiuscolo until the end of January)",
+  "it1-mat-problemi-10": "on: before February the class reads capitals only (stampato maiuscolo until the end of January)",
+  "it1-mat-spazio-linee": "on: before February the class reads capitals only (stampato maiuscolo until the end of January)",
+  "it1-mat-figure": "on: before February the class reads capitals only (stampato maiuscolo until the end of January)",
+  "it1-mat-decina-20": "on: before February the class reads capitals only (stampato maiuscolo until the end of January)",
+  "year-1-math-middle": "on: before February the class reads capitals only (stampato maiuscolo until the end of January)",
+  "year-1-math-beginning": "on: before February the class reads capitals only (stampato maiuscolo until the end of January)"
+ },
+ "pickCards": {
+  "it1-mat-numeri-0-10|G1-987": {
+   "A": [
+    "^(?=.*Quanti\\s*gettoni\\s*ci\\s*sono\\?).*→\\s*8$",
+    "^(?=.*Quanti\\s*gettoni\\s*ci\\s*sono\\?).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*gettoni\\s*ci\\s*sono\\?).*→\\s*9$",
+    "^(?=.*Quanti\\s*gettoni\\s*ci\\s*sono\\?).*→\\s*7$"
+   ]
+  },
+  "it1-mat-numeri-0-10|G1-274": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*indica\\s*la\\s*freccia\\?).*→\\s*6$",
+    "^(?=.*Quale\\s*numero\\s*indica\\s*la\\s*freccia\\?).*→\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*indica\\s*la\\s*freccia\\?).*→\\s*7$",
+    "^(?=.*Quale\\s*numero\\s*indica\\s*la\\s*freccia\\?).*→\\s*2$"
+   ]
+  },
+  "it1-mat-numeri-0-10|G1-114": {
+   "A": [
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*8\\s*\\s*__\\s*\\s*5).*→\\s*>$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*2\\s*\\s*__\\s*\\s*6).*→\\s*<$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*4\\s*\\s*__\\s*\\s*4).*→\\s*=$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*7\\s*\\s*__\\s*\\s*9).*→\\s*<$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*3\\s*\\s*__\\s*\\s*7).*→\\s*<$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*9\\s*\\s*__\\s*\\s*6).*→\\s*>$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*5\\s*\\s*__\\s*\\s*8).*→\\s*<$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*6\\s*\\s*__\\s*\\s*6).*→\\s*=$"
+   ]
+  },
+  "it1-mat-numeri-0-10|G1-116": {
+   "A": [
+    "^(?=.*Parti\\s*dal\\s*5\\s*e\\s*fai\\s*3\\s*salti\\s*in\\s*avanti\\.\\s*Dove\\s*arrivi\\?).*→\\s*8$",
+    "^(?=.*Parti\\s*dal\\s*6\\s*e\\s*fai\\s*2\\s*salti\\s*indietro\\.\\s*Dove\\s*arrivi\\?).*→\\s*4$"
+   ],
+   "B": [
+    "^(?=.*Parti\\s*dal\\s*5\\s*e\\s*fai\\s*4\\s*salti\\s*in\\s*avanti\\.\\s*Dove\\s*arrivi\\?).*→\\s*9$",
+    "^(?=.*Parti\\s*dal\\s*7\\s*e\\s*fai\\s*3\\s*salti\\s*indietro\\.\\s*Dove\\s*arrivi\\?).*→\\s*4$"
+   ]
+  },
+  "it1-mat-numeri-0-10|G1-315": {
+   "A": [
+    "^(?=.*Chi\\s*è\\s*il\\s*terzo\\s*della\\s*fila\\?).*→\\s*il\\s*gatto$",
+    "^(?=.*Chi\\s*è\\s*il\\s*quinto\\s*della\\s*fila\\?).*→\\s*l’anatra$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*è\\s*il\\s*quarto\\s*della\\s*fila\\?).*→\\s*il\\s*cane$",
+    "^(?=.*Chi\\s*è\\s*il\\s*secondo\\s*della\\s*fila\\?).*→\\s*il\\s*maiale$"
+   ]
+  },
+  "it1-mat-piu-meno-10|G1-444": {
+   "A": [
+    "^(?=.*Quale\\s*operazione\\s*va\\s*bene\\s*per\\s*il\\s*disegno\\?).*→\\s*6\\s*\\+\\s*3\\s*=\\s*9$",
+    "^(?=.*Quale\\s*operazione\\s*va\\s*bene\\s*per\\s*il\\s*disegno\\?).*→\\s*8\\s*−\\s*3\\s*=\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*operazione\\s*va\\s*bene\\s*per\\s*il\\s*disegno\\?).*→\\s*5\\s*\\+\\s*3\\s*=\\s*8$",
+    "^(?=.*Quale\\s*operazione\\s*va\\s*bene\\s*per\\s*il\\s*disegno\\?).*→\\s*9\\s*−\\s*2\\s*=\\s*7$"
+   ]
+  },
+  "it1-mat-piu-meno-10|G1-673": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*6\\s*\\+\\s*0\\s*=).*→\\s*6$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*8\\s*−\\s*8\\s*=).*→\\s*0$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\?)(?=.*0\\s*\\+\\s*7\\s*=).*→\\s*7$",
+    "^(?=.*Quanto\\s*fa\\?)(?=.*9\\s*−\\s*9\\s*=).*→\\s*0$"
+   ]
+  },
+  "it1-mat-piu-meno-10|G1-219": {
+   "A": [
+    "^(?=.*Quale\\s*operazione\\s*è\\s*della\\s*famiglia\\s*di\\s*2,\\s*7\\s*e\\s*9\\?).*→\\s*9\\s*−\\s*2\\s*=\\s*7$",
+    "^(?=.*Quale\\s*operazione\\s*è\\s*della\\s*famiglia\\s*di\\s*3,\\s*5\\s*e\\s*8\\?).*→\\s*5\\s*\\+\\s*3\\s*=\\s*8$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*operazione\\s*è\\s*della\\s*famiglia\\s*di\\s*3,\\s*4\\s*e\\s*7\\?).*→\\s*7\\s*−\\s*3\\s*=\\s*4$",
+    "^(?=.*Quale\\s*operazione\\s*è\\s*della\\s*famiglia\\s*di\\s*2,\\s*6\\s*e\\s*8\\?).*→\\s*6\\s*\\+\\s*2\\s*=\\s*8$"
+   ]
+  },
+  "it1-mat-piu-meno-10|G1-218": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*4\\s*\\+).*→\\s*5$",
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*8\\s*−).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*3\\s*\\+).*→\\s*4$",
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*9\\s*−).*→\\s*7$"
+   ]
+  },
+  "it1-mat-piu-meno-10|G1-214": {
+   "A": [
+    "^(?=.*Calcola\\.)(?=.*5\\s*\\+\\s*2\\s*=).*→\\s*7$",
+    "^(?=.*Calcola\\.)(?=.*9\\s*−\\s*5\\s*=).*→\\s*4$",
+    "^(?=.*Calcola\\.)(?=.*4\\s*\\+\\s*4\\s*=).*→\\s*8$",
+    "^(?=.*Calcola\\.)(?=.*6\\s*−\\s*1\\s*=).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Calcola\\.)(?=.*3\\s*\\+\\s*6\\s*=).*→\\s*9$",
+    "^(?=.*Calcola\\.)(?=.*8\\s*−\\s*3\\s*=).*→\\s*5$",
+    "^(?=.*Calcola\\.)(?=.*5\\s*\\+\\s*5\\s*=).*→\\s*10$",
+    "^(?=.*Calcola\\.)(?=.*6\\s*−\\s*4\\s*=).*→\\s*2$"
+   ]
+  },
+  "it1-mat-problemi-10|G1-960": {
+   "A": [
+    "^(?=.*Quale\\s*domanda\\s*puoi\\s*risolvere\\s*con\\s*questi\\s*numeri\\?)(?=.*Sul\\s*prato\\s*ci\\s*sono\\s*6\\s*pecore\\.\\s*3\\s*tornano\\s*nella\\s*stalla\\.).*→\\s*Quante\\s*pecore\\s*restano\\s*sul\\s*prato\\?$",
+    "^(?=.*Quale\\s*domanda\\s*puoi\\s*risolvere\\s*con\\s*questi\\s*numeri\\?)(?=.*Nel\\s*vaso\\s*ci\\s*sono\\s*4\\s*fiori\\.\\s*Samira\\s*ne\\s*aggiunge\\s*4\\.).*→\\s*Quanti\\s*fiori\\s*ci\\s*sono\\s*adesso\\?$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*domanda\\s*puoi\\s*risolvere\\s*con\\s*questi\\s*numeri\\?)(?=.*Nella\\s*scatola\\s*ci\\s*sono\\s*8\\s*gessetti\\.\\s*2\\s*si\\s*rompono\\.).*→\\s*Quanti\\s*gessetti\\s*sono\\s*interi\\?$",
+    "^(?=.*Quale\\s*domanda\\s*puoi\\s*risolvere\\s*con\\s*questi\\s*numeri\\?)(?=.*Sul\\s*ramo\\s*ci\\s*sono\\s*5\\s*passeri\\.\\s*Ne\\s*arrivano\\s*3\\.).*→\\s*Quanti\\s*passeri\\s*ci\\s*sono\\s*adesso\\?$"
+   ]
+  },
+  "it1-mat-problemi-10|G1-238": {
+   "A": [
+    "^(?=.*Quanti\\s*tappi\\s*ha\\s*adesso\\?)(?=.*Leo\\s*ha\\s*3\\s*tappi\\.\\s*Ne\\s*trova\\s*altri\\s*5\\.).*→\\s*8$",
+    "^(?=.*Quanti\\s*bicchieri\\s*restano\\?)(?=.*Sul\\s*tavolo\\s*ci\\s*sono\\s*9\\s*bicchieri\\.\\s*Ne\\s*porto\\s*via\\s*3\\.).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*biciclette\\s*ci\\s*sono\\s*adesso\\?)(?=.*Nel\\s*cortile\\s*ci\\s*sono\\s*4\\s*biciclette\\.\\s*Ne\\s*arrivano\\s*altre\\s*3\\.).*→\\s*7$",
+    "^(?=.*Quanti\\s*nastri\\s*le\\s*restano\\?)(?=.*Viola\\s*ha\\s*8\\s*nastri\\.\\s*Ne\\s*regala\\s*3\\.).*→\\s*5$"
+   ]
+  },
+  "it1-mat-problemi-10|G1-146": {
+   "A": [
+    "^(?=.*Quanti\\s*cani\\s*ci\\s*sono\\?).*→\\s*5$",
+    "^(?=.*Di\\s*che\\s*cosa\\s*ce\\s*n’è\\s*di\\s*più\\?).*→\\s*la\\s*pera$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*anatre\\s*ci\\s*sono\\?).*→\\s*4$",
+    "^(?=.*Di\\s*che\\s*cosa\\s*ce\\s*n’è\\s*di\\s*più\\?).*→\\s*la\\s*palla$"
+   ]
+  },
+  "it1-mat-problemi-10|G1-143": {
+   "A": [
+    "^(?=.*Quanti\\s*voti\\s*ha\\s*la\\s*mela\\?).*→\\s*6$",
+    "^(?=.*Che\\s*cosa\\s*ha\\s*meno\\s*voti\\?).*→\\s*il\\s*robot$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*voti\\s*ha\\s*il\\s*gatto\\?).*→\\s*5$",
+    "^(?=.*Che\\s*cosa\\s*ha\\s*meno\\s*voti\\?).*→\\s*la\\s*bambola$"
+   ]
+  },
+  "it1-mat-spazio-linee|G1-989": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*subito\\s*sopra\\s*la\\s*palla\\?).*→\\s*la\\s*mela$",
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*a\\s*destra\\s*della\\s*macchinina\\?).*→\\s*la\\s*pera$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*subito\\s*sotto\\s*la\\s*bambola\\?).*→\\s*la\\s*palla$",
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*a\\s*sinistra\\s*del\\s*libro\\?).*→\\s*l’anatra$"
+   ]
+  },
+  "it1-mat-spazio-linee|G1-187": {
+   "A": [
+    "^(?=.*Quale\\s*linea\\s*è\\s*chiusa\\?).*→\\s*la\\s*linea\\s*a\\s*nuvola$",
+    "^(?=.*Quanti\\s*gatti\\s*ci\\s*sono\\s*nella\\s*regione\\s*interna\\?).*→\\s*4$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*linea\\s*è\\s*chiusa\\?).*→\\s*la\\s*linea\\s*con\\s*le\\s*punte$",
+    "^(?=.*Quanti\\s*cani\\s*ci\\s*sono\\s*nella\\s*regione\\s*interna\\?).*→\\s*5$"
+   ]
+  },
+  "it1-mat-spazio-linee|G1-919": {
+   "A": [
+    "^(?=.*Chi\\s*siede\\s*subito\\s*dietro\\s*il\\s*gatto\\?).*→\\s*l’anatra$",
+    "^(?=.*Chi\\s*siede\\s*a\\s*destra\\s*della\\s*mucca\\?).*→\\s*il\\s*maiale$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*siede\\s*subito\\s*dietro\\s*il\\s*cane\\?).*→\\s*la\\s*mucca$",
+    "^(?=.*Chi\\s*siede\\s*a\\s*destra\\s*del\\s*coniglio\\?).*→\\s*il\\s*gatto$"
+   ]
+  },
+  "it1-mat-spazio-linee|G1-528": {
+   "A": [
+    "^(?=.*Due\\s*caselle\\s*a\\s*destra\\s*e\\s*una\\s*in\\s*alto\\.\\s*Dove\\s*arrivi\\?).*→\\s*la\\s*palla$",
+    "^(?=.*Una\\s*casella\\s*a\\s*sinistra\\s*e\\s*due\\s*in\\s*basso\\.\\s*Dove\\s*arrivi\\?).*→\\s*la\\s*macchinina$"
+   ],
+   "B": [
+    "^(?=.*Una\\s*casella\\s*a\\s*destra\\s*e\\s*due\\s*in\\s*alto\\.\\s*Dove\\s*arrivi\\?).*→\\s*l’aquilone$",
+    "^(?=.*Due\\s*caselle\\s*a\\s*sinistra\\s*e\\s*una\\s*in\\s*basso\\.\\s*Dove\\s*arrivi\\?).*→\\s*il\\s*treno$"
+   ]
+  },
+  "it1-mat-spazio-linee|G1-920": {
+   "A": [
+    "^(?=.*Il\\s*robot\\s*guarda\\s*in\\s*alto\\s*e\\s*gira\\s*a\\s*destra\\.).*→\\s*la\\s*freccia\\s*guarda\\s*a\\s*destra$",
+    "^(?=.*Il\\s*robot\\s*guarda\\s*a\\s*destra\\s*e\\s*gira\\s*a\\s*sinistra\\.).*→\\s*la\\s*freccia\\s*guarda\\s*in\\s*alto$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*robot\\s*guarda\\s*in\\s*alto\\s*e\\s*gira\\s*a\\s*sinistra\\.).*→\\s*la\\s*freccia\\s*guarda\\s*a\\s*sinistra$",
+    "^(?=.*Il\\s*robot\\s*guarda\\s*a\\s*sinistra\\s*e\\s*gira\\s*a\\s*destra\\.).*→\\s*la\\s*freccia\\s*guarda\\s*in\\s*alto$"
+   ]
+  },
+  "it1-mat-figure|G1-381": {
+   "A": [
+    "^(?=.*Ho\\s*3\\s*lati\\s*e\\s*3\\s*vertici\\.\\s*Chi\\s*sono\\?).*→\\s*il\\s*triangolo$",
+    "^(?=.*Quale\\s*figura\\s*è\\s*un\\s*quadrato\\?).*→\\s*il\\s*quadrato\\s*girato$"
+   ],
+   "B": [
+    "^(?=.*Non\\s*ho\\s*lati\\s*e\\s*non\\s*ho\\s*vertici\\.\\s*Chi\\s*sono\\?).*→\\s*il\\s*cerchio$",
+    "^(?=.*Quale\\s*figura\\s*è\\s*un\\s*rettangolo\\?).*→\\s*il\\s*rettangolo\\s*girato$"
+   ]
+  },
+  "it1-mat-figure|G1-914": {
+   "A": [
+    "^(?=.*Come\\s*si\\s*chiama\\s*questo\\s*solido\\?).*→\\s*sfera$",
+    "^(?=.*Come\\s*si\\s*chiama\\s*questo\\s*solido\\?).*→\\s*cilindro$"
+   ],
+   "B": [
+    "^(?=.*Come\\s*si\\s*chiama\\s*questo\\s*solido\\?).*→\\s*cubo$",
+    "^(?=.*Come\\s*si\\s*chiama\\s*questo\\s*solido\\?).*→\\s*cono$"
+   ]
+  },
+  "it1-mat-figure|G1-918": {
+   "A": [
+    "^(?=.*Quanti\\s*quadretti\\s*è\\s*lungo\\s*il\\s*lato\\s*in\\s*alto\\?).*→\\s*5$",
+    "^(?=.*Quale\\s*figura\\s*è\\s*un\\s*quadrato\\?).*→\\s*il\\s*quadrato\\s*di\\s*3\\s*quadretti\\s*per\\s*lato$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*quadretti\\s*è\\s*lungo\\s*il\\s*lato\\s*in\\s*alto\\?).*→\\s*4$",
+    "^(?=.*Quale\\s*figura\\s*è\\s*un\\s*quadrato\\?).*→\\s*il\\s*quadrato\\s*di\\s*4\\s*quadretti\\s*per\\s*lato$"
+   ]
+  },
+  "it1-mat-figure|G1-432": {
+   "A": [
+    "^(?=.*Quale\\s*metà\\s*completa\\s*la\\s*casa\\?).*→\\s*la\\s*metà\\s*girata\\s*come\\s*allo\\s*specchio$",
+    "^(?=.*Quale\\s*metà\\s*completa\\s*il\\s*fungo\\?).*→\\s*la\\s*metà\\s*girata\\s*come\\s*allo\\s*specchio$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*metà\\s*completa\\s*l’abete\\?).*→\\s*la\\s*metà\\s*girata\\s*come\\s*allo\\s*specchio$",
+    "^(?=.*Quale\\s*metà\\s*completa\\s*il\\s*cuore\\?).*→\\s*la\\s*metà\\s*girata\\s*come\\s*allo\\s*specchio$"
+   ]
+  },
+  "it1-mat-decina-20|G1-188": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*c’è\\s*sull’abaco\\?).*→\\s*14$",
+    "^(?=.*Quale\\s*numero\\s*c’è\\s*sull’abaco\\?).*→\\s*17$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*c’è\\s*sull’abaco\\?).*→\\s*15$",
+    "^(?=.*Quale\\s*numero\\s*c’è\\s*sull’abaco\\?).*→\\s*18$"
+   ]
+  },
+  "it1-mat-decina-20|G1-564": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*vedi\\?).*→\\s*16$",
+    "^(?=.*Quante\\s*unità\\s*mancano\\?)(?=.*12\\s*è\\s*10\\s*e).*→\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*vedi\\?).*→\\s*19$",
+    "^(?=.*Quante\\s*unità\\s*mancano\\?)(?=.*13\\s*è\\s*10\\s*e).*→\\s*3$"
+   ]
+  },
+  "it1-mat-decina-20|G1-223": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*sedici).*→\\s*16$",
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*diciannove).*→\\s*19$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*tredici).*→\\s*13$",
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*diciassette).*→\\s*17$"
+   ]
+  },
+  "it1-mat-decina-20|G1-370": {
+   "A": [
+    "^(?=.*14\\s*è\\s*pari\\s*o\\s*dispari\\?)(?=.*14).*→\\s*pari$",
+    "^(?=.*17\\s*è\\s*pari\\s*o\\s*dispari\\?)(?=.*17).*→\\s*dispari$"
+   ],
+   "B": [
+    "^(?=.*13\\s*è\\s*pari\\s*o\\s*dispari\\?)(?=.*13).*→\\s*dispari$",
+    "^(?=.*16\\s*è\\s*pari\\s*o\\s*dispari\\?)(?=.*16).*→\\s*pari$"
+   ]
+  },
+  "it1-mat-decina-20|G1-905": {
+   "A": [
+    "^(?=.*Quanti\\s*bambini\\s*ha\\s*davanti\\?)(?=.*Noah\\s*è\\s*il\\s*9º\\s*della\\s*fila\\.).*→\\s*8$",
+    "^(?=.*Che\\s*posto\\s*ha\\s*nella\\s*fila\\?)(?=.*Greta\\s*ha\\s*davanti\\s*5\\s*bambini\\.).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*bambini\\s*ha\\s*davanti\\?)(?=.*Elia\\s*è\\s*l’8º\\s*della\\s*fila\\.).*→\\s*7$",
+    "^(?=.*Che\\s*posto\\s*ha\\s*nella\\s*fila\\?)(?=.*Nadia\\s*ha\\s*davanti\\s*4\\s*bambini\\.).*→\\s*5$"
+   ]
+  },
+  "it1-mat-addizioni-20|G1-287": {
+   "A": [
+    "^(?=.*Lo\\s*stesso\\s*numero,\\s*due\\s*volte\\.)(?=.*Il\\s*doppio\\s*di\\s*7\\s*è).*→\\s*14$",
+    "^(?=.*Lo\\s*stesso\\s*numero,\\s*due\\s*volte\\.)(?=.*Il\\s*doppio\\s*di\\s*9\\s*è).*→\\s*18$"
+   ],
+   "B": [
+    "^(?=.*Lo\\s*stesso\\s*numero,\\s*due\\s*volte\\.)(?=.*Il\\s*doppio\\s*di\\s*6\\s*è).*→\\s*12$",
+    "^(?=.*Lo\\s*stesso\\s*numero,\\s*due\\s*volte\\.)(?=.*Il\\s*doppio\\s*di\\s*8\\s*è).*→\\s*16$"
+   ]
+  },
+  "it1-mat-addizioni-20|G1-449": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\s*adesso\\?)(?=.*6\\s*\\+\\s*6\\s*=\\s*12)(?=.*6\\s*\\+\\s*7\\s*=).*→\\s*13$",
+    "^(?=.*Quanto\\s*fa\\s*adesso\\?)(?=.*8\\s*\\+\\s*8\\s*=\\s*16)(?=.*8\\s*\\+\\s*9\\s*=).*→\\s*17$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\s*adesso\\?)(?=.*5\\s*\\+\\s*5\\s*=\\s*10)(?=.*5\\s*\\+\\s*6\\s*=).*→\\s*11$",
+    "^(?=.*Quanto\\s*fa\\s*adesso\\?)(?=.*7\\s*\\+\\s*7\\s*=\\s*14)(?=.*7\\s*\\+\\s*8\\s*=).*→\\s*15$"
+   ]
+  },
+  "it1-mat-addizioni-20|G1-439": {
+   "A": [
+    "^(?=.*Spezza\\s*il\\s*secondo\\s*numero\\.)(?=.*8\\s*\\+\\s*5\\s*=\\s*8\\s*\\+\\s*2\\s*\\+).*→\\s*3$",
+    "^(?=.*Spezza\\s*il\\s*secondo\\s*numero\\.)(?=.*9\\s*\\+\\s*6\\s*=\\s*9\\s*\\+\\s*1\\s*\\+).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Spezza\\s*il\\s*secondo\\s*numero\\.)(?=.*8\\s*\\+\\s*6\\s*=\\s*8\\s*\\+\\s*2\\s*\\+).*→\\s*4$",
+    "^(?=.*Spezza\\s*il\\s*secondo\\s*numero\\.)(?=.*9\\s*\\+\\s*8\\s*=\\s*9\\s*\\+\\s*1\\s*\\+).*→\\s*7$"
+   ]
+  },
+  "it1-mat-addizioni-20|G1-562": {
+   "A": [
+    "^(?=.*Quale\\s*fa\\s*quanto\\s*4\\s*\\+\\s*9\\?).*→\\s*9\\s*\\+\\s*4$",
+    "^(?=.*Quale\\s*fa\\s*quanto\\s*3\\s*\\+\\s*8\\?).*→\\s*8\\s*\\+\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*fa\\s*quanto\\s*5\\s*\\+\\s*9\\?).*→\\s*9\\s*\\+\\s*5$",
+    "^(?=.*Quale\\s*fa\\s*quanto\\s*4\\s*\\+\\s*7\\?).*→\\s*7\\s*\\+\\s*4$"
+   ]
+  },
+  "it1-mat-addizioni-20|G1-445": {
+   "A": [
+    "^(?=.*Quanto\\s*fa\\s*in\\s*tutto\\?)(?=.*7\\s*\\+\\s*3\\s*\\+\\s*4\\s*=).*→\\s*14$",
+    "^(?=.*Quanto\\s*fa\\s*in\\s*tutto\\?)(?=.*5\\s*\\+\\s*8\\s*\\+\\s*5\\s*=).*→\\s*18$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*fa\\s*in\\s*tutto\\?)(?=.*9\\s*\\+\\s*1\\s*\\+\\s*6\\s*=).*→\\s*16$",
+    "^(?=.*Quanto\\s*fa\\s*in\\s*tutto\\?)(?=.*3\\s*\\+\\s*9\\s*\\+\\s*7\\s*=).*→\\s*19$"
+   ]
+  },
+  "it1-mat-addizioni-20|G1-216": {
+   "A": [
+    "^(?=.*Calcola\\.)(?=.*7\\s*\\+\\s*5\\s*=).*→\\s*12$",
+    "^(?=.*Calcola\\.)(?=.*8\\s*\\+\\s*7\\s*=).*→\\s*15$",
+    "^(?=.*Calcola\\.)(?=.*12\\s*\\+\\s*5\\s*=).*→\\s*17$",
+    "^(?=.*Calcola\\.)(?=.*6\\s*\\+\\s*5\\s*=).*→\\s*11$"
+   ],
+   "B": [
+    "^(?=.*Calcola\\.)(?=.*9\\s*\\+\\s*3\\s*=).*→\\s*12$",
+    "^(?=.*Calcola\\.)(?=.*6\\s*\\+\\s*8\\s*=).*→\\s*14$",
+    "^(?=.*Calcola\\.)(?=.*14\\s*\\+\\s*4\\s*=).*→\\s*18$",
+    "^(?=.*Calcola\\.)(?=.*5\\s*\\+\\s*8\\s*=).*→\\s*13$"
+   ]
+  },
+  "it1-mat-sottrazioni-20|G1-556": {
+   "A": [
+    "^(?=.*Spezza\\s*il\\s*secondo\\s*numero\\.)(?=.*13\\s*−\\s*5\\s*=\\s*13\\s*−\\s*3\\s*−).*→\\s*2$",
+    "^(?=.*Spezza\\s*il\\s*secondo\\s*numero\\.)(?=.*15\\s*−\\s*8\\s*=\\s*15\\s*−\\s*5\\s*−).*→\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Spezza\\s*il\\s*secondo\\s*numero\\.)(?=.*12\\s*−\\s*6\\s*=\\s*12\\s*−\\s*2\\s*−).*→\\s*4$",
+    "^(?=.*Spezza\\s*il\\s*secondo\\s*numero\\.)(?=.*14\\s*−\\s*5\\s*=\\s*14\\s*−\\s*4\\s*−).*→\\s*1$"
+   ]
+  },
+  "it1-mat-sottrazioni-20|G1-677": {
+   "A": [
+    "^(?=.*Qual\\s*è\\s*la\\s*differenza\\s*tra\\s*8\\s*e\\s*11\\?).*→\\s*3$",
+    "^(?=.*Qual\\s*è\\s*la\\s*differenza\\s*tra\\s*15\\s*e\\s*19\\?).*→\\s*4$"
+   ],
+   "B": [
+    "^(?=.*Qual\\s*è\\s*la\\s*differenza\\s*tra\\s*9\\s*e\\s*12\\?).*→\\s*3$",
+    "^(?=.*Qual\\s*è\\s*la\\s*differenza\\s*tra\\s*13\\s*e\\s*18\\?).*→\\s*5$"
+   ]
+  },
+  "it1-mat-sottrazioni-20|G1-288": {
+   "A": [
+    "^(?=.*Quanto\\s*è\\s*la\\s*metà\\?)(?=.*La\\s*metà\\s*di\\s*16\\s*è).*→\\s*8$",
+    "^(?=.*Quanto\\s*è\\s*la\\s*metà\\?)(?=.*La\\s*metà\\s*di\\s*10\\s*è).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*è\\s*la\\s*metà\\?)(?=.*La\\s*metà\\s*di\\s*14\\s*è).*→\\s*7$",
+    "^(?=.*Quanto\\s*è\\s*la\\s*metà\\?)(?=.*La\\s*metà\\s*di\\s*12\\s*è).*→\\s*6$"
+   ]
+  },
+  "it1-mat-sottrazioni-20|G1-453": {
+   "A": [
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*7\\s*\\+\\s*5\\s*\\s*__\\s*\\s*6\\s*\\+\\s*6).*→\\s*=$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*9\\s*\\+\\s*4\\s*\\s*__\\s*\\s*15).*→\\s*<$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*5\\s*\\+\\s*8\\s*\\s*__\\s*\\s*12).*→\\s*>$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*8\\s*\\+\\s*6\\s*\\s*__\\s*\\s*7\\s*\\+\\s*7).*→\\s*=$"
+   ]
+  },
+  "it1-mat-sottrazioni-20|G1-215": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*7\\s*\\+).*→\\s*8$",
+    "^(?=.*Quale\\s*numero\\s*manca\\?).*→\\s*12$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*manca\\?)(?=.*9\\s*\\+).*→\\s*7$",
+    "^(?=.*Quale\\s*numero\\s*manca\\?).*→\\s*14$"
+   ]
+  },
+  "it1-mat-sottrazioni-20|G1-217": {
+   "A": [
+    "^(?=.*Calcola\\.)(?=.*13\\s*−\\s*4\\s*=).*→\\s*9$",
+    "^(?=.*Calcola\\.)(?=.*16\\s*−\\s*7\\s*=).*→\\s*9$",
+    "^(?=.*Calcola\\.)(?=.*18\\s*−\\s*3\\s*=).*→\\s*15$",
+    "^(?=.*Calcola\\.)(?=.*12\\s*−\\s*9\\s*=).*→\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Calcola\\.)(?=.*14\\s*−\\s*6\\s*=).*→\\s*8$",
+    "^(?=.*Calcola\\.)(?=.*15\\s*−\\s*7\\s*=).*→\\s*8$",
+    "^(?=.*Calcola\\.)(?=.*19\\s*−\\s*5\\s*=).*→\\s*14$",
+    "^(?=.*Calcola\\.)(?=.*11\\s*−\\s*8\\s*=).*→\\s*3$"
+   ]
+  },
+  "it1-mat-problemi-20|G1-567": {
+   "A": [
+    "^(?=.*Quante\\s*sono\\s*le\\s*pere\\?)(?=.*Nel\\s*cesto\\s*ci\\s*sono\\s*12\\s*frutti\\.\\s*7\\s*sono\\s*mele,\\s*gli\\s*altri\\s*sono\\s*pere\\.).*→\\s*5$",
+    "^(?=.*Quante\\s*sono\\s*le\\s*palle\\s*piccole\\?)(?=.*In\\s*palestra\\s*ci\\s*sono\\s*15\\s*palle\\.\\s*9\\s*sono\\s*grandi,\\s*le\\s*altre\\s*sono\\s*piccole\\.).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*disegni\\s*sono\\s*di\\s*case\\?)(?=.*Alla\\s*parete\\s*ci\\s*sono\\s*13\\s*disegni\\.\\s*9\\s*sono\\s*di\\s*animali,\\s*gli\\s*altri\\s*di\\s*case\\.).*→\\s*4$",
+    "^(?=.*Quanti\\s*sono\\s*i\\s*gessetti\\s*colorati\\?)(?=.*Nella\\s*scatola\\s*ci\\s*sono\\s*14\\s*gessetti\\.\\s*6\\s*sono\\s*bianchi,\\s*gli\\s*altri\\s*colorati\\.).*→\\s*8$"
+   ]
+  },
+  "it1-mat-problemi-20|G1-568": {
+   "A": [
+    "^(?=.*Quanti\\s*gabbiani\\s*sono\\s*arrivati\\?)(?=.*Sul\\s*molo\\s*ci\\s*sono\\s*8\\s*gabbiani\\.\\s*Ne\\s*arrivano\\s*altri\\.\\s*Adesso\\s*sono\\s*13\\.).*→\\s*5$",
+    "^(?=.*Quante\\s*figurine\\s*aveva\\s*prima\\?)(?=.*Omar\\s*regala\\s*3\\s*figurine\\.\\s*Adesso\\s*ne\\s*ha\\s*9\\.).*→\\s*12$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*rane\\s*sono\\s*arrivate\\?)(?=.*Nello\\s*stagno\\s*ci\\s*sono\\s*7\\s*rane\\.\\s*Ne\\s*arrivano\\s*altre\\.\\s*Adesso\\s*sono\\s*11\\.).*→\\s*4$",
+    "^(?=.*Quante\\s*conchiglie\\s*aveva\\s*prima\\?)(?=.*Alice\\s*regala\\s*5\\s*conchiglie\\.\\s*Adesso\\s*ne\\s*ha\\s*7\\.).*→\\s*12$"
+   ]
+  },
+  "it1-mat-problemi-20|G1-511": {
+   "A": [
+    "^(?=.*Quante\\s*biglie\\s*ha\\s*Chen\\s*in\\s*più\\?)(?=.*Chen\\s*ha\\s*12\\s*biglie\\.\\s*Samira\\s*ne\\s*ha\\s*9\\.).*→\\s*3$",
+    "^(?=.*Quanti\\s*bambini\\s*ci\\s*sono\\s*in\\s*meno\\s*al\\s*salto\\?)(?=.*Alla\\s*corsa\\s*ci\\s*sono\\s*14\\s*bambini,\\s*al\\s*salto\\s*8\\.).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*perline\\s*ha\\s*Greta\\s*in\\s*più\\?)(?=.*Greta\\s*ha\\s*11\\s*perline\\.\\s*Elia\\s*ne\\s*ha\\s*7\\.).*→\\s*4$",
+    "^(?=.*Quanti\\s*fiori\\s*ci\\s*sono\\s*in\\s*meno\\s*nel\\s*secondo\\?)(?=.*Nel\\s*primo\\s*vaso\\s*ci\\s*sono\\s*13\\s*fiori,\\s*nel\\s*secondo\\s*8\\.).*→\\s*5$"
+   ]
+  },
+  "it1-mat-problemi-20|G1-908": {
+   "A": [
+    "^(?=.*Quante\\s*persone\\s*ci\\s*sono\\s*adesso\\?)(?=.*Sul\\s*tram\\s*ci\\s*sono\\s*6\\s*persone\\.\\s*Ne\\s*salgono\\s*5,\\s*poi\\s*ne\\s*scendono\\s*2\\.).*→\\s*9$",
+    "^(?=.*Quanti\\s*pastelli\\s*ha\\s*adesso\\?)(?=.*Davide\\s*ha\\s*10\\s*pastelli\\.\\s*Ne\\s*perde\\s*3,\\s*poi\\s*ne\\s*trova\\s*4\\.).*→\\s*11$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*persone\\s*ci\\s*sono\\s*adesso\\?)(?=.*Sul\\s*tram\\s*ci\\s*sono\\s*7\\s*persone\\.\\s*Ne\\s*salgono\\s*6,\\s*poi\\s*ne\\s*scendono\\s*3\\.).*→\\s*10$",
+    "^(?=.*Quanti\\s*nastri\\s*ha\\s*adesso\\?)(?=.*Nadia\\s*ha\\s*10\\s*nastri\\.\\s*Ne\\s*regala\\s*2,\\s*poi\\s*ne\\s*compra\\s*5\\.).*→\\s*13$"
+   ]
+  },
+  "it1-mat-problemi-20|G1-922": {
+   "A": [
+    "^(?=.*Quanti\\s*fiori\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Ci\\s*sono\\s*3\\s*vasi\\.\\s*In\\s*ogni\\s*vaso\\s*ci\\s*sono\\s*4\\s*fiori\\.).*→\\s*12$",
+    "^(?=.*Quanti\\s*guanti\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Ci\\s*sono\\s*4\\s*scatole\\.\\s*In\\s*ogni\\s*scatola\\s*ci\\s*sono\\s*2\\s*guanti\\.).*→\\s*8$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*piatti\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Ci\\s*sono\\s*2\\s*tavoli\\.\\s*Su\\s*ogni\\s*tavolo\\s*ci\\s*sono\\s*7\\s*piatti\\.).*→\\s*14$",
+    "^(?=.*Quante\\s*pere\\s*ci\\s*sono\\s*in\\s*tutto\\?)(?=.*Ci\\s*sono\\s*5\\s*cesti\\.\\s*In\\s*ogni\\s*cesto\\s*ci\\s*sono\\s*2\\s*pere\\.).*→\\s*10$"
+   ]
+  },
+  "it1-mat-tempo|G1-319": {
+   "A": [
+    "^(?=.*Oggi\\s*è\\s*mercoledì\\.\\s*Che\\s*giorno\\s*è\\s*domani\\?).*→\\s*giovedì$",
+    "^(?=.*Oggi\\s*è\\s*lunedì\\.\\s*Che\\s*giorno\\s*era\\s*ieri\\?).*→\\s*domenica$"
+   ],
+   "B": [
+    "^(?=.*Oggi\\s*è\\s*venerdì\\.\\s*Che\\s*giorno\\s*è\\s*domani\\?).*→\\s*sabato$",
+    "^(?=.*Oggi\\s*è\\s*giovedì\\.\\s*Che\\s*giorno\\s*era\\s*ieri\\?).*→\\s*mercoledì$"
+   ]
+  },
+  "it1-mat-tempo|G1-320": {
+   "A": [
+    "^(?=.*Quale\\s*mese\\s*viene\\s*subito\\s*dopo\\s*marzo\\?).*→\\s*aprile$",
+    "^(?=.*Quale\\s*mese\\s*viene\\s*subito\\s*prima\\s*di\\s*settembre\\?).*→\\s*agosto$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*mese\\s*viene\\s*subito\\s*dopo\\s*giugno\\?).*→\\s*luglio$",
+    "^(?=.*Quale\\s*mese\\s*viene\\s*subito\\s*prima\\s*di\\s*dicembre\\?).*→\\s*novembre$"
+   ]
+  },
+  "it1-mat-tempo|G1-323": {
+   "A": [
+    "^(?=.*In\\s*quale\\s*di\\s*questi\\s*mesi\\s*è\\s*estate\\?).*→\\s*luglio$",
+    "^(?=.*In\\s*quale\\s*di\\s*questi\\s*mesi\\s*è\\s*primavera\\?).*→\\s*aprile$"
+   ],
+   "B": [
+    "^(?=.*In\\s*quale\\s*di\\s*questi\\s*mesi\\s*è\\s*inverno\\?).*→\\s*gennaio$",
+    "^(?=.*In\\s*quale\\s*di\\s*questi\\s*mesi\\s*è\\s*autunno\\?).*→\\s*ottobre$"
+   ]
+  },
+  "it1-mat-tempo|G1-148": {
+   "A": [
+    "^(?=.*Che\\s*ore\\s*sono\\?).*→\\s*le\\s*quattro$",
+    "^(?=.*Che\\s*ore\\s*sono\\?).*→\\s*le\\s*dieci$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*ore\\s*sono\\?).*→\\s*le\\s*sette$",
+    "^(?=.*Che\\s*ore\\s*sono\\?).*→\\s*le\\s*due$"
+   ]
+  },
+  "it1-mat-tempo|G1-149": {
+   "A": [
+    "^(?=.*Che\\s*ore\\s*sono\\?).*→\\s*le\\s*tre\\s*e\\s*mezza$",
+    "^(?=.*Che\\s*ore\\s*sono\\?).*→\\s*le\\s*otto\\s*e\\s*mezza$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*ore\\s*sono\\?).*→\\s*le\\s*quattro\\s*e\\s*mezza$",
+    "^(?=.*Che\\s*ore\\s*sono\\?).*→\\s*le\\s*dieci\\s*e\\s*mezza$"
+   ]
+  },
+  "it1-mat-numeri-100|G1-129": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*va\\s*nella\\s*casella\\s*bianca\\s*al\\s*centro\\?).*→\\s*47$",
+    "^(?=.*Quale\\s*numero\\s*va\\s*nella\\s*casella\\s*bianca\\s*al\\s*centro\\?).*→\\s*63$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*va\\s*nella\\s*casella\\s*bianca\\s*al\\s*centro\\?).*→\\s*56$",
+    "^(?=.*Quale\\s*numero\\s*va\\s*nella\\s*casella\\s*bianca\\s*al\\s*centro\\?).*→\\s*74$"
+   ]
+  },
+  "it1-mat-numeri-100|G1-120": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*vedi\\?).*→\\s*43$",
+    "^(?=.*Quale\\s*numero\\s*vedi\\?).*→\\s*26$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*vedi\\?).*→\\s*35$",
+    "^(?=.*Quale\\s*numero\\s*vedi\\?).*→\\s*24$"
+   ]
+  },
+  "it1-mat-numeri-100|G1-224": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*sessanta).*→\\s*60$",
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*quaranta).*→\\s*40$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*settanta).*→\\s*70$",
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*cinquanta).*→\\s*50$"
+   ]
+  },
+  "it1-mat-numeri-100|G1-131": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*1\\s*in\\s*più\\s*di\\s*49\\s*è).*→\\s*50$",
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*10\\s*in\\s*più\\s*di\\s*34\\s*è).*→\\s*44$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*1\\s*in\\s*più\\s*di\\s*59\\s*è).*→\\s*60$",
+    "^(?=.*Quale\\s*numero\\s*è\\?)(?=.*10\\s*in\\s*più\\s*di\\s*37\\s*è).*→\\s*47$"
+   ]
+  },
+  "it1-mat-numeri-100|G1-125": {
+   "A": [
+    "^(?=.*Quale\\s*numero\\s*viene\\s*dopo\\?).*→\\s*20$",
+    "^(?=.*Quale\\s*numero\\s*viene\\s*dopo\\?).*→\\s*35$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*numero\\s*viene\\s*dopo\\?).*→\\s*22$",
+    "^(?=.*Quale\\s*numero\\s*viene\\s*dopo\\?).*→\\s*40$"
+   ]
+  },
+  "it1-mat-numeri-100|G1-137": {
+   "A": [
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*28\\s*\\s*__\\s*\\s*63).*→\\s*<$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*54\\s*\\s*__\\s*\\s*51).*→\\s*>$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*86\\s*\\s*__\\s*\\s*84).*→\\s*>$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*39\\s*\\s*__\\s*\\s*72).*→\\s*<$"
+   ]
+  },
+  "it1-mat-calcolo-100|G1-558": {
+   "A": [
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*36\\s*\\+\\s*20\\s*=).*→\\s*56$",
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*69\\s*−\\s*30\\s*=).*→\\s*39$"
+   ],
+   "B": [
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*34\\s*\\+\\s*30\\s*=).*→\\s*64$",
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*77\\s*−\\s*20\\s*=).*→\\s*57$"
+   ]
+  },
+  "it1-mat-calcolo-100|G1-559": {
+   "A": [
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*43\\s*\\+\\s*5\\s*=).*→\\s*48$",
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*58\\s*−\\s*4\\s*=).*→\\s*54$"
+   ],
+   "B": [
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*51\\s*\\+\\s*6\\s*=).*→\\s*57$",
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*67\\s*−\\s*3\\s*=).*→\\s*64$"
+   ]
+  },
+  "it1-mat-calcolo-100|G1-438": {
+   "A": [
+    "^(?=.*Dove\\s*arrivo\\?).*→\\s*15$",
+    "^(?=.*Dove\\s*arrivo\\?).*→\\s*14$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*arrivo\\?).*→\\s*16$",
+    "^(?=.*Dove\\s*arrivo\\?).*→\\s*13$"
+   ]
+  },
+  "it1-mat-calcolo-100|G1-906": {
+   "A": [
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*34\\s*\\+\\s*9\\s*=).*→\\s*43$",
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*57\\s*\\+\\s*9\\s*=).*→\\s*66$"
+   ],
+   "B": [
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*35\\s*\\+\\s*9\\s*=).*→\\s*44$",
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*68\\s*\\+\\s*9\\s*=).*→\\s*77$"
+   ]
+  },
+  "it1-mat-calcolo-100|G1-907": {
+   "A": [
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*60\\s*−\\s*3\\s*=).*→\\s*57$",
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*80\\s*−\\s*6\\s*=).*→\\s*74$"
+   ],
+   "B": [
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*70\\s*−\\s*4\\s*=).*→\\s*66$",
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*90\\s*−\\s*8\\s*=).*→\\s*82$"
+   ]
+  },
+  "it1-mat-euro|G1-228": {
+   "A": [
+    "^(?=.*Quanti\\s*centesimi\\s*sono\\?).*→\\s*7$",
+    "^(?=.*Quanti\\s*centesimi\\s*sono\\?).*→\\s*14$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*centesimi\\s*sono\\?).*→\\s*6$",
+    "^(?=.*Quanti\\s*centesimi\\s*sono\\?).*→\\s*16$"
+   ]
+  },
+  "it1-mat-euro|G1-912": {
+   "A": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*9\\s*euro\\?).*→\\s*5\\s*€\\s*e\\s*2\\s*€\\s*e\\s*2\\s*€$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*12\\s*euro\\?).*→\\s*10\\s*€\\s*e\\s*2\\s*€$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*8\\s*euro\\?).*→\\s*5\\s*€\\s*e\\s*2\\s*€\\s*e\\s*1\\s*€$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*15\\s*euro\\?).*→\\s*10\\s*€\\s*e\\s*5\\s*€$"
+   ]
+  },
+  "it1-mat-euro|G1-921": {
+   "A": [
+    "^(?=.*Quale\\s*portafoglio\\s*vale\\s*di\\s*più\\?).*→\\s*10\\s*€$",
+    "^(?=.*Quale\\s*portafoglio\\s*vale\\s*di\\s*più\\?).*→\\s*5\\s*€\\s*e\\s*5\\s*€\\s*e\\s*2\\s*€$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*portafoglio\\s*vale\\s*di\\s*più\\?).*→\\s*20\\s*€$",
+    "^(?=.*Quale\\s*portafoglio\\s*vale\\s*di\\s*più\\?).*→\\s*10\\s*€\\s*e\\s*2\\s*€\\s*e\\s*2\\s*€$"
+   ]
+  },
+  "it1-mat-euro|G1-671": {
+   "A": [
+    "^(?=.*Quanto\\s*ricevi\\s*di\\s*resto\\?)(?=.*L’ombrello\\s*costa\\s*8\\s*€\\.\\s*Paghi\\s*con\\s*10\\s*€\\.).*→\\s*2$",
+    "^(?=.*Quanto\\s*ricevi\\s*di\\s*resto\\?)(?=.*La\\s*lampada\\s*costa\\s*14\\s*€\\.\\s*Paghi\\s*con\\s*20\\s*€\\.).*→\\s*6$"
+   ],
+   "B": [
+    "^(?=.*Quanto\\s*ricevi\\s*di\\s*resto\\?)(?=.*La\\s*borraccia\\s*costa\\s*7\\s*€\\.\\s*Paghi\\s*con\\s*10\\s*€\\.).*→\\s*3$",
+    "^(?=.*Quanto\\s*ricevi\\s*di\\s*resto\\?)(?=.*Lo\\s*zaino\\s*costa\\s*15\\s*€\\.\\s*Paghi\\s*con\\s*20\\s*€\\.).*→\\s*5$"
+   ]
+  },
+  "it1-mat-dati-caso|G1-481": {
+   "A": [
+    "^(?=.*Quanti\\s*voti\\s*ha\\s*il\\s*gatto\\?).*→\\s*7$",
+    "^(?=.*Che\\s*cosa\\s*ha\\s*più\\s*voti\\?).*→\\s*la\\s*banana$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*voti\\s*ha\\s*la\\s*palla\\?).*→\\s*8$",
+    "^(?=.*Che\\s*cosa\\s*ha\\s*più\\s*voti\\?).*→\\s*l’anatra$"
+   ]
+  },
+  "it1-mat-dati-caso|G1-482": {
+   "A": [
+    "^(?=.*Quante\\s*mele\\s*ci\\s*sono\\s*in\\s*più\\s*delle\\s*pere\\?).*→\\s*3$",
+    "^(?=.*Quanti\\s*sono\\s*in\\s*tutto\\s*i\\s*gatti\\s*e\\s*i\\s*cani\\?).*→\\s*10$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*treni\\s*ci\\s*sono\\s*in\\s*più\\s*delle\\s*palle\\?).*→\\s*4$",
+    "^(?=.*Quanti\\s*sono\\s*in\\s*tutto\\s*i\\s*maiali\\s*e\\s*le\\s*mucche\\?).*→\\s*9$"
+   ]
+  },
+  "it1-mat-dati-caso|G1-155": {
+   "A": [
+    "^(?=.*Quale\\s*figura\\s*va\\s*nel\\s*primo\\s*spazio\\s*vuoto\\?).*→\\s*il\\s*treno$",
+    "^(?=.*Quale\\s*figura\\s*va\\s*nel\\s*primo\\s*spazio\\s*vuoto\\?).*→\\s*la\\s*mela$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*figura\\s*va\\s*nel\\s*primo\\s*spazio\\s*vuoto\\?).*→\\s*il\\s*gatto$",
+    "^(?=.*Quale\\s*figura\\s*va\\s*nel\\s*primo\\s*spazio\\s*vuoto\\?).*→\\s*il\\s*robot$"
+   ]
+  },
+  "it1-mat-dati-caso|G2-507": {
+   "A": [
+    "^(?=.*Peschi\\s*un\\s*gettone\\s*senza\\s*guardare\\.\\s*Che\\s*sia\\s*bianco\\s*è\\s*certo,\\s*possibile\\s*o\\s*impossibile\\?).*→\\s*certo$",
+    "^(?=.*Peschi\\s*un\\s*gettone\\s*senza\\s*guardare\\.\\s*Che\\s*sia\\s*nero\\s*è\\s*certo,\\s*possibile\\s*o\\s*impossibile\\?).*→\\s*possibile$",
+    "^(?=.*Peschi\\s*un\\s*gettone\\s*senza\\s*guardare\\.\\s*Che\\s*sia\\s*bianco\\s*è\\s*certo,\\s*possibile\\s*o\\s*impossibile\\?).*→\\s*impossibile$"
+   ],
+   "B": [
+    "^(?=.*Peschi\\s*un\\s*gettone\\s*senza\\s*guardare\\.\\s*Che\\s*sia\\s*nero\\s*è\\s*certo,\\s*possibile\\s*o\\s*impossibile\\?).*→\\s*impossibile$",
+    "^(?=.*Peschi\\s*un\\s*gettone\\s*senza\\s*guardare\\.\\s*Che\\s*sia\\s*nero\\s*è\\s*certo,\\s*possibile\\s*o\\s*impossibile\\?).*→\\s*certo$",
+    "^(?=.*Peschi\\s*un\\s*gettone\\s*senza\\s*guardare\\.\\s*Che\\s*sia\\s*bianco\\s*è\\s*certo,\\s*possibile\\s*o\\s*impossibile\\?).*→\\s*possibile$"
+   ]
+  },
+  "year-1-math-beginning|G1-987": {
+   "A": [
+    "^(?=.*Quanti\\s*sono\\?).*→\\s*4$",
+    "^(?=.*Quanti\\s*sono\\?).*→\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*sono\\?).*→\\s*5$",
+    "^(?=.*Quanti\\s*sono\\?).*→\\s*3$"
+   ]
+  },
+  "year-1-math-beginning|G1-114": {
+   "A": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*più\\s*palle\\?).*→\\s*il\\s*gruppo\\s*con\\s*6$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*meno\\s*palle\\?).*→\\s*il\\s*gruppo\\s*con\\s*2$"
+   ],
+   "B": [
+    "^(?=.*Dove\\s*ci\\s*sono\\s*più\\s*palle\\?).*→\\s*il\\s*gruppo\\s*con\\s*5$",
+    "^(?=.*Dove\\s*ci\\s*sono\\s*meno\\s*palle\\?).*→\\s*il\\s*gruppo\\s*con\\s*3$"
+   ]
+  },
+  "year-1-math-beginning|G1-315": {
+   "A": [
+    "^(?=.*Chi\\s*è\\s*il\\s*primo\\s*della\\s*fila\\?).*→\\s*il\\s*cavallo$",
+    "^(?=.*Chi\\s*è\\s*l’ultimo\\s*della\\s*fila\\?).*→\\s*la\\s*mucca$"
+   ],
+   "B": [
+    "^(?=.*Chi\\s*è\\s*il\\s*primo\\s*della\\s*fila\\?).*→\\s*il\\s*maiale$",
+    "^(?=.*Chi\\s*è\\s*l’ultimo\\s*della\\s*fila\\?).*→\\s*il\\s*coniglio$"
+   ]
+  },
+  "year-1-math-beginning|G1-146": {
+   "A": [
+    "^(?=.*Quale\\s*va\\s*con\\s*gli\\s*animali\\?).*→\\s*il\\s*gatto$",
+    "^(?=.*Quale\\s*va\\s*con\\s*la\\s*frutta\\?).*→\\s*la\\s*pera$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*va\\s*con\\s*gli\\s*animali\\?).*→\\s*il\\s*coniglio$",
+    "^(?=.*Quale\\s*va\\s*con\\s*la\\s*frutta\\?).*→\\s*il\\s*limone$"
+   ]
+  },
+  "year-1-math-beginning|G1-989": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*sopra\\s*il\\s*gatto\\?).*→\\s*la\\s*pera$",
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*sotto\\s*la\\s*mela\\?).*→\\s*il\\s*cane$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*sopra\\s*il\\s*treno\\?).*→\\s*la\\s*palla$",
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*sotto\\s*il\\s*robot\\?).*→\\s*la\\s*pera$"
+   ]
+  },
+  "year-1-math-beginning|G1-381": {
+   "A": [
+    "^(?=.*Quale\\s*figura\\s*è\\s*un\\s*cerchio\\?).*→\\s*il\\s*cerchio$",
+    "^(?=.*Quale\\s*figura\\s*è\\s*un\\s*triangolo\\?).*→\\s*il\\s*triangolo\\s*girato$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*figura\\s*è\\s*un\\s*quadrato\\?).*→\\s*il\\s*quadrato$",
+    "^(?=.*Quale\\s*figura\\s*è\\s*un\\s*triangolo\\?).*→\\s*il\\s*triangolo$"
+   ]
+  },
+  "year-1-math-middle|G1-106": {
+   "A": [
+    "^(?=.*Insieme\\s*fanno\\s*10\\.)(?=.*8\\s*e).*→\\s*2$",
+    "^(?=.*Quale\\s*coppia\\s*fa\\s*10\\?).*→\\s*6\\s*e\\s*4$"
+   ],
+   "B": [
+    "^(?=.*Insieme\\s*fanno\\s*10\\.)(?=.*7\\s*e).*→\\s*3$",
+    "^(?=.*Quale\\s*coppia\\s*fa\\s*10\\?).*→\\s*9\\s*e\\s*1$"
+   ]
+  },
+  "year-1-math-middle|G1-114": {
+   "A": [
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*9\\s*\\s*__\\s*\\s*7).*→\\s*>$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*1\\s*\\s*__\\s*\\s*4).*→\\s*<$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*8\\s*\\s*__\\s*\\s*8).*→\\s*=$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*3\\s*\\s*__\\s*\\s*5).*→\\s*<$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*2\\s*\\s*__\\s*\\s*5).*→\\s*<$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*6\\s*\\s*__\\s*\\s*4).*→\\s*>$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*4\\s*\\s*__\\s*\\s*8).*→\\s*<$",
+    "^(?=.*Quale\\s*segno\\s*va\\s*bene\\?)(?=.*7\\s*\\s*__\\s*\\s*7).*→\\s*=$"
+   ]
+  },
+  "year-1-math-middle|G1-214": {
+   "A": [
+    "^(?=.*Calcola\\.)(?=.*7\\s*\\+\\s*2\\s*=).*→\\s*9$",
+    "^(?=.*Calcola\\.)(?=.*8\\s*−\\s*2\\s*=).*→\\s*6$",
+    "^(?=.*Calcola\\.)(?=.*1\\s*\\+\\s*6\\s*=).*→\\s*7$",
+    "^(?=.*Calcola\\.)(?=.*6\\s*−\\s*3\\s*=).*→\\s*3$"
+   ],
+   "B": [
+    "^(?=.*Calcola\\.)(?=.*4\\s*\\+\\s*5\\s*=).*→\\s*9$",
+    "^(?=.*Calcola\\.)(?=.*10\\s*−\\s*3\\s*=).*→\\s*7$",
+    "^(?=.*Calcola\\.)(?=.*1\\s*\\+\\s*7\\s*=).*→\\s*8$",
+    "^(?=.*Calcola\\.)(?=.*7\\s*−\\s*4\\s*=).*→\\s*3$"
+   ]
+  },
+  "year-1-math-middle|G1-238": {
+   "A": [
+    "^(?=.*Quante\\s*matite\\s*ci\\s*sono\\s*adesso\\?)(?=.*Sulla\\s*cattedra\\s*ci\\s*sono\\s*5\\s*matite\\.\\s*Ne\\s*metto\\s*altre\\s*2\\.).*→\\s*7$",
+    "^(?=.*Quante\\s*ciliegie\\s*restano\\?)(?=.*Nel\\s*piatto\\s*ci\\s*sono\\s*8\\s*ciliegie\\.\\s*Ne\\s*mangio\\s*3\\.).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*palle\\s*ci\\s*sono\\s*adesso\\?)(?=.*Nel\\s*cesto\\s*ci\\s*sono\\s*4\\s*palle\\.\\s*Ne\\s*metto\\s*altre\\s*5\\.).*→\\s*9$",
+    "^(?=.*Quante\\s*mollette\\s*restano\\?)(?=.*Sul\\s*filo\\s*ci\\s*sono\\s*10\\s*mollette\\.\\s*Ne\\s*tolgo\\s*4\\.).*→\\s*6$"
+   ]
+  },
+  "year-1-math-middle|G1-989": {
+   "A": [
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*a\\s*destra\\s*del\\s*gatto\\?).*→\\s*la\\s*palla$",
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*a\\s*sinistra\\s*della\\s*mela\\?).*→\\s*il\\s*libro$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*a\\s*destra\\s*del\\s*treno\\?).*→\\s*la\\s*mucca$",
+    "^(?=.*Che\\s*cosa\\s*c’è\\s*a\\s*sinistra\\s*della\\s*palla\\?).*→\\s*il\\s*maiale$"
+   ]
+  },
+  "year-1-math-middle|G1-914": {
+   "A": [
+    "^(?=.*A\\s*quale\\s*solido\\s*somiglia\\s*una\\s*palla\\?).*→\\s*sfera$",
+    "^(?=.*A\\s*quale\\s*solido\\s*somiglia\\s*un\\s*barattolo\\?).*→\\s*cilindro$"
+   ],
+   "B": [
+    "^(?=.*A\\s*quale\\s*solido\\s*somiglia\\s*un\\s*dado\\?).*→\\s*cubo$",
+    "^(?=.*A\\s*quale\\s*solido\\s*somiglia\\s*un\\s*cappellino\\s*da\\s*festa\\?).*→\\s*cono$"
+   ]
+  },
+  "year-1-math-middle|G1-188": {
+   "A": [
+    "^(?=.*Che\\s*numero\\s*mostra\\s*l’abaco\\?).*→\\s*13$",
+    "^(?=.*Che\\s*numero\\s*mostra\\s*l’abaco\\?).*→\\s*19$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*numero\\s*mostra\\s*l’abaco\\?).*→\\s*12$",
+    "^(?=.*Che\\s*numero\\s*mostra\\s*l’abaco\\?).*→\\s*16$"
+   ]
+  },
+  "year-1-math-end|G1-216": {
+   "A": [
+    "^(?=.*Calcola\\.)(?=.*7\\s*\\+\\s*6\\s*=).*→\\s*13$",
+    "^(?=.*Calcola\\.)(?=.*9\\s*\\+\\s*8\\s*=).*→\\s*17$",
+    "^(?=.*Calcola\\.)(?=.*13\\s*\\+\\s*5\\s*=).*→\\s*18$",
+    "^(?=.*Calcola\\.)(?=.*9\\s*\\+\\s*2\\s*=).*→\\s*11$"
+   ],
+   "B": [
+    "^(?=.*Calcola\\.)(?=.*9\\s*\\+\\s*4\\s*=).*→\\s*13$",
+    "^(?=.*Calcola\\.)(?=.*7\\s*\\+\\s*7\\s*=).*→\\s*14$",
+    "^(?=.*Calcola\\.)(?=.*15\\s*\\+\\s*4\\s*=).*→\\s*19$",
+    "^(?=.*Calcola\\.)(?=.*7\\s*\\+\\s*4\\s*=).*→\\s*11$"
+   ]
+  },
+  "year-1-math-end|G1-217": {
+   "A": [
+    "^(?=.*Calcola\\.)(?=.*14\\s*−\\s*5\\s*=).*→\\s*9$",
+    "^(?=.*Calcola\\.)(?=.*13\\s*−\\s*8\\s*=).*→\\s*5$",
+    "^(?=.*Calcola\\.)(?=.*17\\s*−\\s*4\\s*=).*→\\s*13$",
+    "^(?=.*Calcola\\.)(?=.*16\\s*−\\s*8\\s*=).*→\\s*8$"
+   ],
+   "B": [
+    "^(?=.*Calcola\\.)(?=.*13\\s*−\\s*6\\s*=).*→\\s*7$",
+    "^(?=.*Calcola\\.)(?=.*11\\s*−\\s*5\\s*=).*→\\s*6$",
+    "^(?=.*Calcola\\.)(?=.*19\\s*−\\s*7\\s*=).*→\\s*12$",
+    "^(?=.*Calcola\\.)(?=.*15\\s*−\\s*9\\s*=).*→\\s*6$"
+   ]
+  },
+  "year-1-math-end|G1-567": {
+   "A": [
+    "^(?=.*Quante\\s*sono\\s*le\\s*piante\\s*basse\\?)(?=.*A\\s*scuola\\s*ci\\s*sono\\s*16\\s*piante\\.\\s*9\\s*sono\\s*alte,\\s*le\\s*altre\\s*sono\\s*basse\\.).*→\\s*7$",
+    "^(?=.*Quanti\\s*sono\\s*i\\s*fiori\\s*gialli\\?)(?=.*Nel\\s*vaso\\s*ci\\s*sono\\s*11\\s*fiori\\.\\s*6\\s*sono\\s*rossi,\\s*gli\\s*altri\\s*sono\\s*gialli\\.).*→\\s*5$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*sono\\s*i\\s*libri\\s*sottili\\?)(?=.*Sullo\\s*scaffale\\s*ci\\s*sono\\s*13\\s*libri\\.\\s*4\\s*sono\\s*grossi,\\s*gli\\s*altri\\s*sono\\s*sottili\\.).*→\\s*9$",
+    "^(?=.*Quanti\\s*sono\\s*i\\s*pesci\\s*piccoli\\?)(?=.*Nella\\s*vasca\\s*ci\\s*sono\\s*12\\s*pesci\\.\\s*4\\s*sono\\s*grandi,\\s*gli\\s*altri\\s*sono\\s*piccoli\\.).*→\\s*8$"
+   ]
+  },
+  "year-1-math-end|G1-149": {
+   "A": [
+    "^(?=.*Che\\s*ore\\s*sono\\?).*→\\s*le\\s*sei\\s*e\\s*mezza$",
+    "^(?=.*Che\\s*ore\\s*sono\\?).*→\\s*l’una\\s*e\\s*mezza$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*ore\\s*sono\\?).*→\\s*le\\s*sette\\s*e\\s*mezza$",
+    "^(?=.*Che\\s*ore\\s*sono\\?).*→\\s*le\\s*nove\\s*e\\s*mezza$"
+   ]
+  },
+  "year-1-math-end|G1-120": {
+   "A": [
+    "^(?=.*Che\\s*numero\\s*è\\?).*→\\s*64$",
+    "^(?=.*Che\\s*numero\\s*è\\?).*→\\s*38$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*numero\\s*è\\?).*→\\s*57$",
+    "^(?=.*Che\\s*numero\\s*è\\?).*→\\s*46$"
+   ]
+  },
+  "year-1-math-end|G1-910": {
+   "A": [
+    "^(?=.*Quanti\\s*centimetri\\s*è\\s*lunga\\s*la\\s*matita\\?).*→\\s*7$",
+    "^(?=.*Quanti\\s*centimetri\\s*è\\s*lungo\\s*il\\s*bastoncino\\?).*→\\s*9$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*centimetri\\s*è\\s*lunga\\s*la\\s*sciarpa\\s*della\\s*bambola\\?).*→\\s*6$",
+    "^(?=.*Quanti\\s*centimetri\\s*è\\s*lungo\\s*il\\s*nastro\\?).*→\\s*8$"
+   ]
+  },
+  "year-1-math-end|G1-558": {
+   "A": [
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*27\\s*\\+\\s*30\\s*=).*→\\s*57$",
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*64\\s*−\\s*20\\s*=).*→\\s*44$"
+   ],
+   "B": [
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*22\\s*\\+\\s*40\\s*=).*→\\s*62$",
+    "^(?=.*Calcola\\s*a\\s*mente\\.)(?=.*75\\s*−\\s*50\\s*=).*→\\s*25$"
+   ]
+  },
+  "year-1-math-end|G1-228": {
+   "A": [
+    "^(?=.*Quanti\\s*centesimi\\s*sono\\?).*→\\s*11$",
+    "^(?=.*Quanti\\s*centesimi\\s*sono\\?).*→\\s*13$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*centesimi\\s*sono\\?).*→\\s*10$",
+    "^(?=.*Quanti\\s*centesimi\\s*sono\\?).*→\\s*15$"
+   ]
+  }
+ },
+ "units": {
+  "it1-mat-numeri-0-10": {
+   "instruction": {
+    "G1-987": "Guarda bene quanti sono. Rispondi con il numero.",
+    "G1-274": "Guarda la linea dei numeri. Scrivi il numero.",
+    "G1-114": "Confronta e cerchia la risposta giusta.",
+    "G1-116": "Salta con il dito sulla linea. Scrivi il numero dove arrivi.",
+    "G1-315": "La fila comincia a sinistra. Cerchia l’animale giusto."
+   },
+   "take": {
+    "G1-987": 2,
+    "G1-274": 2,
+    "G1-114": 4,
+    "G1-116": 2,
+    "G1-315": 2
+   },
+   "seeds": {
+    "G1-987": 3,
+    "G1-274": 3,
+    "G1-114": 3,
+    "G1-116": 3,
+    "G1-315": 3
+   },
+   "kindOnly": {
+    "G1-987": "fk",
+    "G1-274": "fk",
+    "G1-114": "fk",
+    "G1-116": "fk",
+    "G1-315": "fk"
+   },
+   "keyAttr": {
+    "G1-987": "mk",
+    "G1-274": "mk",
+    "G1-114": "mk",
+    "G1-116": "mk",
+    "G1-315": "mk"
+   },
+   "shapesOk": [
+    "G1-987",
+    "G1-274",
+    "G1-114",
+    "G1-116",
+    "G1-315"
+   ],
+   "dropType": {
+    "G1-138": "The part of this lesson takes its cards from its other sheet.",
+    "G1-117": "The part of this lesson takes its cards from its other sheet.",
+    "G1-318": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-piu-meno-10": {
+   "instruction": {
+    "G1-444": "Guarda il disegno. Cerchia l’operazione giusta.",
+    "G1-673": "Calcola e scrivi il risultato.",
+    "G1-219": "Pensa ai tre numeri. Cerchia l’operazione della stessa famiglia.",
+    "G1-218": "Trova il numero che manca e scrivilo.",
+    "G1-214": "Calcola a mente. Se vuoi, usa le dita."
+   },
+   "take": {
+    "G1-444": 2,
+    "G1-673": 2,
+    "G1-219": 2,
+    "G1-218": 2,
+    "G1-214": 4
+   },
+   "seeds": {
+    "G1-444": 3,
+    "G1-673": 3,
+    "G1-219": 3,
+    "G1-218": 3,
+    "G1-214": 3
+   },
+   "kindOnly": {
+    "G1-444": "fk",
+    "G1-673": "fk",
+    "G1-219": "fk",
+    "G1-218": "fk",
+    "G1-214": "fk"
+   },
+   "keyAttr": {
+    "G1-444": "mk",
+    "G1-673": "mk",
+    "G1-219": "mk",
+    "G1-218": "mk",
+    "G1-214": "mk"
+   },
+   "shapesOk": [
+    "G1-444",
+    "G1-673",
+    "G1-219",
+    "G1-218",
+    "G1-214"
+   ],
+   "dropType": {
+    "G1-113": "The part of this lesson takes its cards from its other sheet.",
+    "G1-115": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-problemi-10": {
+   "instruction": {
+    "G1-960": "Ascolta la storia e le due domande. Cerchia quella che i numeri possono risolvere.",
+    "G1-238": "Ascolta la storia. Scrivi il numero.",
+    "G1-146": "Guarda bene tutte le figure e rispondi.",
+    "G1-143": "Guarda il grafico a colonne. Scrivi il numero o cerchia la figura giusta."
+   },
+   "take": {
+    "G1-960": 2,
+    "G1-238": 2,
+    "G1-146": 2,
+    "G1-143": 2
+   },
+   "seeds": {
+    "G1-960": 3,
+    "G1-238": 3,
+    "G1-146": 3,
+    "G1-143": 3
+   },
+   "kindOnly": {
+    "G1-960": "fk",
+    "G1-238": "fk",
+    "G1-146": "fk",
+    "G1-143": "fk"
+   },
+   "keyAttr": {
+    "G1-960": "mk",
+    "G1-238": "mk",
+    "G1-146": "mk",
+    "G1-143": "mk"
+   },
+   "shapesOk": [
+    "G1-960",
+    "G1-238",
+    "G1-146",
+    "G1-143"
+   ],
+   "dropType": {
+    "G1-239": "The part of this lesson takes its cards from its other sheet.",
+    "G1-141": "The part of this lesson takes its cards from its other sheet.",
+    "G1-147": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-spazio-linee": {
+   "instruction": {
+    "G1-989": "Guarda lo scaffale dalla tua parte. Cerchia la figura giusta.",
+    "G1-187": "Segui la linea con il dito. Cerchia o scrivi il numero.",
+    "G1-919": "Questa è un’aula vista dall’alto. La lavagna è in alto. Cerchia chi siede al posto giusto.",
+    "G1-528": "Parti dal punto. Segui la strada e cerchia dove arrivi.",
+    "G1-920": "La freccia mostra dove guarda il robot. Il robot gira. Dove guarda adesso?"
+   },
+   "take": {
+    "G1-989": 2,
+    "G1-187": 2,
+    "G1-919": 2,
+    "G1-528": 2,
+    "G1-920": 2
+   },
+   "seeds": {
+    "G1-989": 3,
+    "G1-187": 3,
+    "G1-919": 3,
+    "G1-528": 3,
+    "G1-920": 3
+   },
+   "kindOnly": {
+    "G1-989": "fk",
+    "G1-187": "fk",
+    "G1-919": "fk",
+    "G1-528": "fk",
+    "G1-920": "fk"
+   },
+   "keyAttr": {
+    "G1-989": "mk",
+    "G1-187": "mk",
+    "G1-919": "mk",
+    "G1-528": "mk",
+    "G1-920": "mk"
+   },
+   "shapesOk": [
+    "G1-989",
+    "G1-187",
+    "G1-919",
+    "G1-528",
+    "G1-920"
+   ],
+   "dropType": {
+    "G1-529": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-figure": {
+   "instruction": {
+    "G1-381": "Ascolta e guarda bene le figure. Cerchia quella giusta.",
+    "G1-914": "Pensa alla forma e cerchia il nome del solido.",
+    "G1-918": "Conta i quadretti. Scrivi il numero o cerchia la figura giusta.",
+    "G1-432": "Il foglio è piegato a metà. Cerchia la metà che completa la figura."
+   },
+   "take": {
+    "G1-381": 2,
+    "G1-914": 2,
+    "G1-918": 2,
+    "G1-432": 2
+   },
+   "seeds": {
+    "G1-381": 3,
+    "G1-914": 3,
+    "G1-918": 3,
+    "G1-432": 3
+   },
+   "kindOnly": {
+    "G1-381": "fk",
+    "G1-914": "fk",
+    "G1-918": "fk",
+    "G1-432": "fk"
+   },
+   "keyAttr": {
+    "G1-381": "mk",
+    "G1-914": "mk",
+    "G1-918": "mk",
+    "G1-432": "mk"
+   },
+   "shapesOk": [
+    "G1-381",
+    "G1-914",
+    "G1-918",
+    "G1-432"
+   ],
+   "dropType": {
+    "G1-383": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-decina-20": {
+   "instruction": {
+    "G1-188": "Leggi l’abaco. Scrivi il numero.",
+    "G1-564": "Guarda la barra e i cubetti. Scrivi il numero.",
+    "G1-223": "Leggi la parola. Cerchia il numero.",
+    "G1-370": "Leggi il numero. Cerchia la parola giusta.",
+    "G1-905": "Pensa alla fila. Se vuoi, disegnala con dei puntini. Scrivi il numero."
+   },
+   "take": {
+    "G1-188": 2,
+    "G1-564": 2,
+    "G1-223": 2,
+    "G1-370": 2,
+    "G1-905": 2
+   },
+   "seeds": {
+    "G1-188": 3,
+    "G1-564": 3,
+    "G1-223": 3,
+    "G1-370": 3,
+    "G1-905": 3
+   },
+   "kindOnly": {
+    "G1-188": "fk",
+    "G1-564": "fk",
+    "G1-223": "fk",
+    "G1-370": "fk",
+    "G1-905": "fk"
+   },
+   "keyAttr": {
+    "G1-188": "mk",
+    "G1-564": "mk",
+    "G1-223": "mk",
+    "G1-370": "mk",
+    "G1-905": "mk"
+   },
+   "shapesOk": [
+    "G1-188",
+    "G1-564",
+    "G1-223",
+    "G1-370",
+    "G1-905"
+   ],
+   "dropType": {
+    "G1-227": "The part of this lesson takes its cards from its other sheet.",
+    "G1-369": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-addizioni-20": {
+   "instruction": {
+    "G1-287": "Trova il doppio e scrivilo.",
+    "G1-449": "Leggi l’operazione che conosci già. Poi calcola la nuova.",
+    "G1-439": "Prima arrivo a 10. Scrivi quanto resta da aggiungere.",
+    "G1-562": "Cerchia l’operazione che dà lo stesso risultato.",
+    "G1-445": "Guarda bene i tre numeri. Scrivi il totale.",
+    "G1-216": "Calcola nel modo che preferisci."
+   },
+   "take": {
+    "G1-287": 2,
+    "G1-449": 2,
+    "G1-439": 2,
+    "G1-562": 2,
+    "G1-445": 2,
+    "G1-216": 4
+   },
+   "seeds": {
+    "G1-287": 3,
+    "G1-449": 3,
+    "G1-439": 3,
+    "G1-562": 3,
+    "G1-445": 3,
+    "G1-216": 3
+   },
+   "kindOnly": {
+    "G1-287": "fk",
+    "G1-449": "fk",
+    "G1-439": "fk",
+    "G1-562": "fk",
+    "G1-445": "fk",
+    "G1-216": "fk"
+   },
+   "keyAttr": {
+    "G1-287": "mk",
+    "G1-449": "mk",
+    "G1-439": "mk",
+    "G1-562": "mk",
+    "G1-445": "mk",
+    "G1-216": "mk"
+   },
+   "shapesOk": [
+    "G1-287",
+    "G1-449",
+    "G1-439",
+    "G1-562",
+    "G1-445",
+    "G1-216"
+   ],
+   "dropType": {
+    "G1-296": "The part of this lesson takes its cards from its other sheet.",
+    "G1-112": "The part of this lesson takes its cards from its other sheet.",
+    "G1-561": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-sottrazioni-20": {
+   "instruction": {
+    "G1-556": "Prima torno a 10. Scrivi quanto resta da togliere.",
+    "G1-677": "Conta i salti da un numero all’altro. Scrivi la differenza.",
+    "G1-288": "Dividi in due parti uguali. Scrivi la metà.",
+    "G1-453": "Calcola le due parti e cerchia il segno giusto.",
+    "G1-215": "Trova il numero che manca. Poi rileggi l’operazione.",
+    "G1-217": "Calcola nel modo che preferisci."
+   },
+   "take": {
+    "G1-556": 2,
+    "G1-677": 2,
+    "G1-288": 2,
+    "G1-453": 2,
+    "G1-215": 2,
+    "G1-217": 4
+   },
+   "seeds": {
+    "G1-556": 3,
+    "G1-677": 3,
+    "G1-288": 3,
+    "G1-453": 3,
+    "G1-215": 3,
+    "G1-217": 3
+   },
+   "kindOnly": {
+    "G1-556": "fk",
+    "G1-677": "fk",
+    "G1-288": "fk",
+    "G1-453": "fk",
+    "G1-215": "fk",
+    "G1-217": "fk"
+   },
+   "keyAttr": {
+    "G1-556": "mk",
+    "G1-677": "mk",
+    "G1-288": "mk",
+    "G1-453": "mk",
+    "G1-215": "mk",
+    "G1-217": "mk"
+   },
+   "shapesOk": [
+    "G1-556",
+    "G1-677",
+    "G1-288",
+    "G1-453",
+    "G1-215",
+    "G1-217"
+   ],
+   "dropType": {
+    "G1-297": "The part of this lesson takes its cards from its other sheet.",
+    "G1-428": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-problemi-20": {
+   "instruction": {
+    "G1-567": "Ascolta la storia. Scrivi la parte che manca.",
+    "G1-568": "Ascolta che cosa succede. Scrivi il numero.",
+    "G1-511": "Ascolta bene la domanda. Scrivi il numero.",
+    "G1-908": "Ascolta tutta la storia. Scrivi il numero.",
+    "G1-922": "Ascolta la storia. Scrivi quanti sono in tutto."
+   },
+   "take": {
+    "G1-567": 2,
+    "G1-568": 2,
+    "G1-511": 2,
+    "G1-908": 2,
+    "G1-922": 2
+   },
+   "seeds": {
+    "G1-567": 3,
+    "G1-568": 3,
+    "G1-511": 3,
+    "G1-908": 3,
+    "G1-922": 3
+   },
+   "kindOnly": {
+    "G1-567": "fk",
+    "G1-568": "fk",
+    "G1-511": "fk",
+    "G1-908": "fk",
+    "G1-922": "fk"
+   },
+   "keyAttr": {
+    "G1-567": "mk",
+    "G1-568": "mk",
+    "G1-511": "mk",
+    "G1-908": "mk",
+    "G1-922": "mk"
+   },
+   "shapesOk": [
+    "G1-567",
+    "G1-568",
+    "G1-511",
+    "G1-908",
+    "G1-922"
+   ],
+   "dropType": {
+    "G1-569": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-tempo": {
+   "instruction": {
+    "G1-319": "Pensa alla settimana. Cerchia il giorno giusto.",
+    "G1-320": "Pensa ai mesi in ordine. Cerchia il mese giusto.",
+    "G1-323": "Pensa all’anno. Cerchia il mese giusto.",
+    "G1-148": "Guarda l’orologio. Cerchia l’ora giusta.",
+    "G1-149": "Guarda bene l’orologio. Cerchia l’ora giusta."
+   },
+   "take": {
+    "G1-319": 2,
+    "G1-320": 2,
+    "G1-323": 2,
+    "G1-148": 2,
+    "G1-149": 2
+   },
+   "seeds": {
+    "G1-319": 3,
+    "G1-320": 3,
+    "G1-323": 3,
+    "G1-148": 3,
+    "G1-149": 3
+   },
+   "kindOnly": {
+    "G1-319": "fk",
+    "G1-320": "fk",
+    "G1-323": "fk",
+    "G1-148": "fk",
+    "G1-149": "fk"
+   },
+   "keyAttr": {
+    "G1-319": "mk",
+    "G1-320": "mk",
+    "G1-323": "mk",
+    "G1-148": "mk",
+    "G1-149": "mk"
+   },
+   "shapesOk": [
+    "G1-319",
+    "G1-320",
+    "G1-323",
+    "G1-148",
+    "G1-149"
+   ],
+   "dropType": {
+    "G1-322": "The part of this lesson takes its cards from its other sheet.",
+    "G1-321": "The part of this lesson takes its cards from its other sheet.",
+    "G1-150": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-numeri-100": {
+   "instruction": {
+    "G1-129": "Questo è un pezzo della tavola del 100. Scrivi il numero che manca.",
+    "G1-120": "Guarda le barre e i cubetti. Scrivi il numero.",
+    "G1-224": "Leggi la parola. Cerchia il numero.",
+    "G1-131": "Pensa alla tavola del 100. Scrivi il numero.",
+    "G1-125": "Guarda bene la fila. Scrivi il numero che viene dopo.",
+    "G1-137": "Confronta i due numeri e cerchia il segno giusto."
+   },
+   "take": {
+    "G1-129": 2,
+    "G1-120": 2,
+    "G1-224": 2,
+    "G1-131": 2,
+    "G1-125": 2,
+    "G1-137": 2
+   },
+   "seeds": {
+    "G1-129": 3,
+    "G1-120": 3,
+    "G1-224": 3,
+    "G1-131": 3,
+    "G1-125": 3,
+    "G1-137": 3
+   },
+   "kindOnly": {
+    "G1-129": "fk",
+    "G1-120": "fk",
+    "G1-224": "fk",
+    "G1-131": "fk",
+    "G1-125": "fk",
+    "G1-137": "fk"
+   },
+   "keyAttr": {
+    "G1-129": "mk",
+    "G1-120": "mk",
+    "G1-224": "mk",
+    "G1-131": "mk",
+    "G1-125": "mk",
+    "G1-137": "mk"
+   },
+   "shapesOk": [
+    "G1-129",
+    "G1-120",
+    "G1-224",
+    "G1-131",
+    "G1-125",
+    "G1-137"
+   ],
+   "dropType": {
+    "K-633": "The part of this lesson takes its cards from its other sheet.",
+    "G1-121": "The part of this lesson takes its cards from its other sheet.",
+    "G1-226": "The part of this lesson takes its cards from its other sheet.",
+    "G1-132": "The part of this lesson takes its cards from its other sheet.",
+    "G1-124": "The part of this lesson takes its cards from its other sheet.",
+    "G1-135": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-calcolo-100": {
+   "instruction": {
+    "G1-558": "Guarda bene il segno. Calcola e scrivi il risultato.",
+    "G1-559": "Guarda bene il segno. Calcola e scrivi il risultato.",
+    "G1-438": "Segui i salti sulla linea. Scrivi il numero che sta al posto del punto di domanda.",
+    "G1-906": "Calcola e scrivi il risultato.",
+    "G1-907": "Calcola e scrivi il risultato."
+   },
+   "take": {
+    "G1-558": 2,
+    "G1-559": 2,
+    "G1-438": 2,
+    "G1-906": 2,
+    "G1-907": 2
+   },
+   "seeds": {
+    "G1-558": 3,
+    "G1-559": 3,
+    "G1-438": 3,
+    "G1-906": 3,
+    "G1-907": 3
+   },
+   "kindOnly": {
+    "G1-558": "fk",
+    "G1-559": "fk",
+    "G1-438": "fk",
+    "G1-906": "fk",
+    "G1-907": "fk"
+   },
+   "keyAttr": {
+    "G1-558": "mk",
+    "G1-559": "mk",
+    "G1-438": "mk",
+    "G1-906": "mk",
+    "G1-907": "mk"
+   },
+   "shapesOk": [
+    "G1-558",
+    "G1-559",
+    "G1-438",
+    "G1-906",
+    "G1-907"
+   ],
+   "dropType": {
+    "G1-565": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-euro": {
+   "instruction": {
+    "G1-228": "Conta il valore delle monete. Scrivi quanti centesimi sono.",
+    "G1-912": "Conta gli euro e cerchia i soldi giusti.",
+    "G1-921": "Guarda bene i portafogli. Cerchia quello che vale di più.",
+    "G1-671": "Ascolta quanto costa. Scrivi il resto."
+   },
+   "take": {
+    "G1-228": 2,
+    "G1-912": 2,
+    "G1-921": 2,
+    "G1-671": 2
+   },
+   "seeds": {
+    "G1-228": 3,
+    "G1-912": 3,
+    "G1-921": 3,
+    "G1-671": 3
+   },
+   "kindOnly": {
+    "G1-228": "fk",
+    "G1-912": "fk",
+    "G1-921": "fk",
+    "G1-671": "fk"
+   },
+   "keyAttr": {
+    "G1-228": "mk",
+    "G1-912": "mk",
+    "G1-921": "mk",
+    "G1-671": "mk"
+   },
+   "shapesOk": [
+    "G1-228",
+    "G1-912",
+    "G1-921",
+    "G1-671"
+   ],
+   "dropType": {
+    "G1-232": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "it1-mat-dati-caso": {
+   "instruction": {
+    "G1-481": "Conta le stanghette: ogni stanghetta è un voto.",
+    "G1-482": "Guarda il grafico e confronta le colonne. Scrivi il numero.",
+    "G1-155": "Trova la regola. Cerchia la figura che va nel primo spazio vuoto.",
+    "G2-507": "Guarda che cosa c’è nel sacchetto. Cerchia la parola giusta."
+   },
+   "take": {
+    "G1-481": 2,
+    "G1-482": 2,
+    "G1-155": 2,
+    "G2-507": 3
+   },
+   "seeds": {
+    "G1-481": 3,
+    "G1-482": 3,
+    "G1-155": 3,
+    "G2-507": 3
+   },
+   "kindOnly": {
+    "G1-481": "fk",
+    "G1-482": "fk",
+    "G1-155": "fk",
+    "G2-507": "fk"
+   },
+   "keyAttr": {
+    "G1-481": "mk",
+    "G1-482": "mk",
+    "G1-155": "mk",
+    "G2-507": "mk"
+   },
+   "shapesOk": [
+    "G1-481",
+    "G1-482",
+    "G1-155",
+    "G2-507"
+   ],
+   "dropType": {
+    "G1-142": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "year-1-math-beginning": {
+   "instruction": {
+    "G1-987": "Guarda bene quanti sono. Rispondi con il numero.",
+    "G1-114": "Confronta e cerchia la risposta giusta.",
+    "G1-315": "La fila comincia a sinistra. Cerchia l’animale giusto.",
+    "G1-146": "Guarda bene tutte le figure e rispondi.",
+    "G1-989": "Guarda lo scaffale dalla tua parte. Cerchia la figura giusta.",
+    "G1-381": "Ascolta e guarda bene le figure. Cerchia quella giusta."
+   },
+   "take": {
+    "G1-987": 2,
+    "G1-114": 2,
+    "G1-315": 2,
+    "G1-146": 2,
+    "G1-989": 2,
+    "G1-381": 2
+   },
+   "seeds": {
+    "G1-987": 3,
+    "G1-114": 3,
+    "G1-315": 3,
+    "G1-146": 3,
+    "G1-989": 3,
+    "G1-381": 3
+   },
+   "kindOnly": {
+    "G1-987": "fk",
+    "G1-114": "fk",
+    "G1-315": "fk",
+    "G1-146": "fk",
+    "G1-989": "fk",
+    "G1-381": "fk"
+   },
+   "keyAttr": {
+    "G1-987": "mk",
+    "G1-114": "mk",
+    "G1-315": "mk",
+    "G1-146": "mk",
+    "G1-989": "mk",
+    "G1-381": "mk"
+   },
+   "shapesOk": [
+    "G1-987",
+    "G1-114",
+    "G1-315",
+    "G1-146",
+    "G1-989",
+    "G1-381"
+   ]
+  },
+  "year-1-math-middle": {
+   "instruction": {
+    "G1-106": "Scrivi il numero o cerchia la coppia giusta.",
+    "G1-114": "Confronta e cerchia la risposta giusta.",
+    "G1-214": "Calcola a mente. Se vuoi, usa le dita.",
+    "G1-238": "Ascolta la storia. Scrivi il numero.",
+    "G1-989": "Guarda lo scaffale dalla tua parte. Cerchia la figura giusta.",
+    "G1-914": "Pensa alla forma e cerchia il nome del solido.",
+    "G1-188": "Leggi l’abaco. Scrivi il numero."
+   },
+   "take": {
+    "G1-106": 2,
+    "G1-114": 4,
+    "G1-214": 4,
+    "G1-238": 2,
+    "G1-989": 2,
+    "G1-914": 2,
+    "G1-188": 2
+   },
+   "seeds": {
+    "G1-106": 3,
+    "G1-114": 3,
+    "G1-214": 3,
+    "G1-238": 3,
+    "G1-989": 3,
+    "G1-914": 3,
+    "G1-188": 3
+   },
+   "kindOnly": {
+    "G1-106": "fk",
+    "G1-114": "fk",
+    "G1-214": "fk",
+    "G1-238": "fk",
+    "G1-989": "fk",
+    "G1-914": "fk",
+    "G1-188": "fk"
+   },
+   "keyAttr": {
+    "G1-106": "mk",
+    "G1-114": "mk",
+    "G1-214": "mk",
+    "G1-238": "mk",
+    "G1-989": "mk",
+    "G1-914": "mk",
+    "G1-188": "mk"
+   },
+   "shapesOk": [
+    "G1-106",
+    "G1-114",
+    "G1-214",
+    "G1-238",
+    "G1-989",
+    "G1-914",
+    "G1-188"
+   ]
+  },
+  "year-1-math-end": {
+   "instruction": {
+    "G1-216": "Calcola nel modo che preferisci.",
+    "G1-217": "Calcola nel modo che preferisci.",
+    "G1-567": "Ascolta la storia. Scrivi la parte che manca.",
+    "G1-149": "Guarda bene l’orologio. Cerchia l’ora giusta.",
+    "G1-120": "Guarda le barre e i cubetti. Scrivi il numero.",
+    "G1-910": "Guarda bene il righello. Scrivi quanti centimetri sono o cerchia la figura giusta.",
+    "G1-558": "Guarda bene il segno. Calcola e scrivi il risultato.",
+    "G1-228": "Conta il valore delle monete. Scrivi quanti centesimi sono."
+   },
+   "take": {
+    "G1-216": 4,
+    "G1-217": 4,
+    "G1-567": 2,
+    "G1-149": 2,
+    "G1-120": 2,
+    "G1-910": 2,
+    "G1-558": 2,
+    "G1-228": 2
+   },
+   "seeds": {
+    "G1-216": 3,
+    "G1-217": 3,
+    "G1-567": 3,
+    "G1-149": 3,
+    "G1-120": 3,
+    "G1-910": 3,
+    "G1-558": 3,
+    "G1-228": 3
+   },
+   "kindOnly": {
+    "G1-216": "fk",
+    "G1-217": "fk",
+    "G1-567": "fk",
+    "G1-149": "fk",
+    "G1-120": "fk",
+    "G1-910": "fk",
+    "G1-558": "fk",
+    "G1-228": "fk"
+   },
+   "keyAttr": {
+    "G1-216": "mk",
+    "G1-217": "mk",
+    "G1-567": "mk",
+    "G1-149": "mk",
+    "G1-120": "mk",
+    "G1-910": "mk",
+    "G1-558": "mk",
+    "G1-228": "mk"
+   },
+   "shapesOk": [
+    "G1-216",
+    "G1-217",
+    "G1-567",
+    "G1-149",
+    "G1-120",
+    "G1-910",
+    "G1-558",
+    "G1-228"
+   ]
+  }
+ },
+ "drop": {
+  "it1-mat-numeri-0-10": {
+   "1:write-digits-clearly": "[units-math-1] The hand is seen while it writes; every check in which numbers are written shows it.",
+   "1:numbers-in-play-nature-music": "[units-math-1] Sounds and syllables are heard in the classroom; a printed card cannot make them heard."
+  },
+  "it1-mat-piu-meno-10": {
+   "1:add-within-10-models": "[units-math-1] The picture of an addition is asked in the part on operations and drawings.",
+   "1:subtract-cross-out": "[units-math-1] The crossed-out picture is asked in the part on operations and drawings.",
+   "1:count-on-back-hops#salti-avanti-e-salti-indietro-sulla": "[units-math-1] The hops on the line stand in the check of the unit before; here the class calculates in the head."
+  },
+  "it1-mat-problemi-10": {
+   "1:word-problems": "[units-math-1] The same short stories are asked in the part of the lesson in which the child decides between plus and minus.",
+   "1:sort-three-groups": "[units-math-1] Sorting is seen with real things in three hoops."
+  },
+  "it1-mat-figure": {
+   "1:shape-attributes#scrivo-i-nomi-triangolo-quadrato-rettangolo": "[units-math-1] Writing the names is a task of the lesson; the check asks the figures by their properties.",
+   "1:tangram-compose": "[units-math-1] Putting shapes together needs the pieces in the hand.",
+   "1:build-from-a-model": "[units-math-1] Seen in the part the teacher watches at the end of this check."
+  },
+  "it1-mat-decina-20": {
+   "2:bundle-ten-ones#dieci-unita-fanno-una-decina": "[units-math-1] Length: a check of classe prima has four to six short parts; this lesson practises the same kind of task as another part or is not among those that show most.",
+   "1:number-line-placement#la-linea-dei-numeri-fino-a": "[units-math-1] The number line is asked in the check of the numbers to 10; the abacus and the blocks show the ten here.",
+   "1:number-of-the-day": "[units-math-1] The lesson shows one number in many ways; each of them is asked in another part."
+  },
+  "it1-mat-addizioni-20": {
+   "1:fluency-within-20#come-calcoli-7-8-confronto-le": "[units-math-1] Every way is right: it is talked over, not marked."
+  },
+  "it1-mat-sottrazioni-20": {
+   "1:fact-families#penso-all-addizione-per-sottrarre": "[units-math-1] The link with the addition is asked in the part with the missing number.",
+   "1:fact-families#famiglie-di-operazioni-fino-a-20": "[units-math-1] The families are asked in the check of the numbers to 10; here the missing number shows the same idea."
+  },
+  "it1-mat-problemi-20": {
+   "1:bar-model": "[units-math-1] The bar shows the story with a missing part, which the first part of this check asks.",
+   "1:word-problems#scrivo-la-domanda-disegno-e-rispondo": "[units-math-1] A question the child invents has no key.",
+   "1:add-three-addends#problemi-con-tre-numeri": "[units-math-1] Three numbers are asked in the stories in which two things happen."
+  },
+  "it1-mat-tempo": {
+   "1:time-set-hands": "[units-math-1] Seen in the part the teacher watches at the end of this check.",
+   "1:time-read#l-ora-in-parole": "[units-math-1] The hours are read in words in the two parts with the clock.",
+   "1:time-read#che-ora-e-quando": "[units-math-1] The hours of a day differ from home to home; the lesson talks them over."
+  },
+  "it1-mat-numeri-100": {
+   "1:tens-and-ones#conto-per-decine-10-20-30": "[units-math-1] Whole tens are asked in words and with the blocks."
+  }
+ }
+}

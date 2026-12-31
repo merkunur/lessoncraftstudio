@@ -134,5 +134,139 @@
     }
    }
   ]
+ },
+ "it1-mat-figure": {
+  "type": "G1-916",
+  "level": 2,
+  "taskA": "cubetti-a",
+  "taskB": "cubetti-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Guarda la costruzione, rifalla con i cubetti e racconta.",
+  "childNote": "Puoi girare intorno al banco per guardare meglio.",
+  "teacherNote": "Lavora con uno o due alunni alla volta alla cattedra, mentre gli altri completano le parti con i riquadri. Prima che arrivino prepara la costruzione. Verifica A, la scala di 6 cubetti: tre cubetti in fila, sopra il primo altri due uno sull’altro, sopra il secondo uno. Verifica B, la casa di 6 cubetti: quattro cubetti che formano un quadrato, sopra il lato in fondo altri due uno accanto all’altro. La costruzione resta sulla cattedra per tutto il tempo. Dai all’alunno dieci cubetti, più di quelli che servono. Quando dice di avere finito chiedi: «Quanti cubetti hai usato?» e poi «Quanti sono sopra un altro?» Se tra i cubetti ne cade uno, si rimette e non conta come errore.",
+  "ui": {
+   "observeLine": "Parte {part}: costruire con i cubetti. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno costruisce",
+   "tpObsPart": "Costruire con i cubetti",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno costruisce, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno costruisce e racconta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "costruzione",
+    "name": "Rifà la costruzione",
+    "kind": "content",
+    "label": "Costruzione",
+    "notYet": {
+     "shows": "Fa una costruzione diversa e non si accorge delle differenze, nemmeno se gli chiedi di confrontare.",
+     "example": "Mette tutti i cubetti in fila."
+    },
+    "nearly": {
+     "shows": "La prima volta un cubetto è fuori posto; confrontando con il modello lo corregge.",
+     "example": "«Ah, qui ne serve uno sopra.»"
+    },
+    "secure": {
+     "shows": "Mette ogni cubetto al suo posto e controlla da solo guardando il modello da più lati.",
+     "example": "Si alza, guarda da dietro e annuisce."
+    },
+    "next": {
+     "notYet": "Costruite insieme un cubetto alla volta, prima tu e poi lui: lezione 6, «Costruisco con i cubetti guardando il modello».",
+     "nearly": "Fagli dire ad alta voce dove va ogni cubetto prima di appoggiarlo: sopra, dietro, accanto.",
+     "secure": "Nascondi il modello dopo dieci secondi e fagli costruire a memoria."
+    }
+   },
+   {
+    "id": "conto",
+    "name": "Conta tutti i cubetti",
+    "kind": "conventions",
+    "label": "Conto",
+    "notYet": {
+     "shows": "Dice un numero che non corrisponde, anche quando tocca i cubetti uno per uno.",
+     "example": "«Quattro», e i cubetti sono sei."
+    },
+    "nearly": {
+     "shows": "Conta prima solo quelli che si vedono bene; trova gli altri quando gli chiedi che cosa c’è sotto.",
+     "example": "«Cinque… no, sotto ce n’è un altro.»"
+    },
+    "secure": {
+     "shows": "Dice il numero giusto e sa quanti cubetti stanno sopra un altro.",
+     "example": "Verifica A: «Sei: tre sotto e tre sopra.» Verifica B: «Sei: quattro sotto e due sopra.»"
+    },
+    "next": {
+     "notYet": "Smontate la costruzione contando ogni pezzo che si toglie.",
+     "nearly": "Fagli contare piano per piano: prima quelli in basso, poi quelli sopra.",
+     "secure": "Fagli disegnare sui quadretti una costruzione e scrivere quanti cubetti servono."
+    }
+   }
+  ]
+ },
+ "it1-mat-tempo": {
+  "type": "G1-233",
+  "level": 2,
+  "taskA": "lancette-a",
+  "taskB": "lancette-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Metti le lancette sull’orologio di carta e di’ che ora hai fatto.",
+  "childNote": "Puoi spostare le lancette quante volte vuoi.",
+  "teacherNote": "Serve l’orologio di carta con le due lancette che la classe ha costruito, uno a testa. Puoi osservare quattro alunni insieme, seduti davanti a te con l’orologio sul banco. Di’ la prima ora ad alta voce, due volte, e aspetta. Quando hanno finito chiedi a ciascuno: «Quale lancetta dice l’ora?» Poi di’ la seconda ora. Verifica A: le cinque, poi le due e mezza. Verifica B: le otto, poi le undici e mezza. Sulle mezze ore guarda soprattutto la lancetta corta: deve stare tra i due numeri, non per forza esattamente a metà.",
+  "ui": {
+   "observeLine": "Parte {part}: mettere le lancette dell’orologio. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno mette le lancette",
+   "tpObsPart": "Mettere le lancette",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno mette le lancette, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno mette le lancette e racconta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "in-punto",
+    "name": "Mette un’ora in punto",
+    "kind": "content",
+    "label": "Ora in punto",
+    "notYet": {
+     "shows": "Scambia le due lancette oppure ne sposta una sola.",
+     "example": "Per le cinque mette la lunga sul 5."
+    },
+    "nearly": {
+     "shows": "Mette bene la corta, ma la lunga finisce accanto al 12 o viene dimenticata finché non glielo chiedi.",
+     "example": "«E la lunga?» «Ah, in alto.»"
+    },
+    "secure": {
+     "shows": "Mette subito la corta sull’ora e la lunga sul 12 e dice quale delle due dice l’ora.",
+     "example": "«La corta sul 5, la lunga in alto.»"
+    },
+    "next": {
+     "notYet": "Coprite la lancetta lunga e leggete solo la corta: lezione 4, «Le ore in punto».",
+     "nearly": "Fagli mettere per prima la lunga, sempre sul 12, e poi cercare l’ora.",
+     "secure": "Chiedigli che ora sarà quando la lunga avrà fatto un giro intero."
+    }
+   },
+   {
+    "id": "mezza",
+    "name": "Mette una mezza ora",
+    "kind": "conventions",
+    "label": "Mezza ora",
+    "notYet": {
+     "shows": "Non sa dove mettere la lunga, oppure mette tutte e due le lancette sul 6.",
+     "example": "«Mezza… non lo so.»"
+    },
+    "nearly": {
+     "shows": "Mette la lunga sul 6, ma lascia la corta esattamente sul numero, oppure la mette tra i due numeri accanto a quelli giusti.",
+     "example": "Per le due e mezza la corta resta sul 2."
+    },
+    "secure": {
+     "shows": "Mette la lunga sul 6 e la corta tra i due numeri giusti.",
+     "example": "«Sta andando verso il 3, è a metà strada.»"
+    },
+    "next": {
+     "notYet": "Girate insieme la lunga da 12 a 6 e guardate che cosa fa la corta: lezione 5, «E mezza: la lancetta corta sta a metà strada».",
+     "nearly": "Fagli dire ogni volta: «Le due sono passate, le tre devono arrivare».",
+     "secure": "Fagli inventare un’ora per un compagno e controllare lui le lancette."
+    }
+   }
+  ]
  }
 }

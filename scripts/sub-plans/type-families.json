@@ -338,6 +338,12 @@
   "G1-184": {
    "family": "phonological-awareness"
   },
+  "G1-187": {
+   "family": "geometry"
+  },
+  "G1-188": {
+   "family": "base-ten"
+  },
   "G1-201": {
    "family": "science-sort"
   },
@@ -1639,6 +1645,9 @@
   },
   "G1-979": {
    "family": "feelings"
+  },
+  "G1-989": {
+   "family": "position-words"
   },
   "G2-001": {
    "family": "spelling-rules"

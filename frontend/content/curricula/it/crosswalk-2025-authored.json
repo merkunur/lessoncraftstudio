@@ -19335,6 +19335,19 @@
     }
    ],
    "why": "A legend followed on a simple map: Troy, Carthage, Sicily, Lazio; father, son and home."
+  },
+  "2:three-soils-and-water": {
+   "rows": [
+    {
+     "id": "SCI25.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI25.C1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares sand, clay and garden soil by touch and with a lens, measures how much water each lets through and chooses a soil for a purpose."
   }
  }
 }

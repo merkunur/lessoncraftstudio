@@ -8239,6 +8239,19 @@
     }
    ],
    "why": "The division in colonna is one of the usual written algorithms of the four operations: every step has its own place, the 0 in the quotient is written, and the prova closes the calculation."
+  },
+  "2:three-soils-and-water": {
+   "rows": [
+    {
+     "id": "SCI.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares sand, clay and garden soil by touch and with a lens, measures how much water each lets through and chooses a soil for a purpose."
   }
  },
  "none": {

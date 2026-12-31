@@ -1,0 +1,13 @@
+/** _it-italia-13-disegni9.js: disegni per patrimonio3: statua, campana, castagnaccio, cuscus, strada con quattro mezzi. */
+'use strict';
+module.exports = (D) => {
+  const { Q, OWN, T } = D, { OUT, G, r, e, p, l, range } = Q, S = '#C9CDD0';
+  OWN.statua = () => r(26, 66, 48, 28, '#DAD5C8', 2, 2.6) + r(20, 60, 60, 8, '#E8E3D6', 1, 2.4) + r(34, 76, 32, 8, '#C6A24A', 1, 1.4) + p('M40,60 L42,34 H58 L60,60 Z', S, 2.4) + p('M42,36 L32,50 L36,53 L44,44 Z', S, 2.2) + p('M58,36 L70,22 L73,26 L60,46 Z', S, 2.2) + e(50, 24, 9, 10, S, 2.4) + l('M41,20 Q50,8 59,20 M50,42 V58', OUT, 1.8);
+  OWN.campana = () => { const q = [[36, 74, 1], [36, 54, 2], [22, 34, 3], [50, 34, 4], [36, 14, 5]]; return r(4, 4, 92, 92, '#D8D4CB', 6, 2) + q.map(([x, y, n]) => r(x, y, 28, 20, '#FFFFFF', 0, 2.2) + T(x + 14, y + 15, String(n), 14)).join('') + e(78, 82, 7, 5, '#8FA3B3', 1.8); };
+  OWN.castagnaccio = () => e(50, 58, 44, 24, '#8FA3B3', 2.6) + e(50, 53, 38, 18, '#7A4A2B', 2.2) + [[30, 50], [44, 44], [60, 46], [70, 54], [54, 58], [38, 60], [50, 51]].map(([x, y]) => e(x, y, 3, 1.8, '#F4E3B5', 1)).join('') + l('M34,55 l6,-3 M58,52 l6,3 M48,64 l6,-2', '#4F8F4A', 2.2);
+  OWN.cuscus = () => e(50, 62, 45, 24, '#3F6FC4', 2.6) + e(50, 57, 38, 18, '#FFFFFF', 2) + p('M18,56 Q50,18 82,56 Q50,72 18,56 Z', '#F4DE8E', 2.2) + range(16, (i) => e(28 + (i * 13) % 46, 46 + (i * 7) % 15, 1.1, 1.1, '#C9A64A', 0.6)) + [[36, 48], [58, 42], [66, 54]].map(([x, y]) => r(x, y, 12, 5, '#E8842B', 2, 1.6)).join('') + [[48, 54], [30, 56]].map(([x, y]) => r(x, y, 11, 6, '#6DA34D', 2, 1.6)).join('') + [[52, 38], [44, 44], [70, 50]].map(([x, y]) => e(x, y, 3.4, 3.2, '#E3C06A', 1.4)).join('');
+  /** una giudice in toga, con la bilancia davanti */
+  OWN.giudice = () => D.lunghe(Q.big(1, 50, { s: 1.32, y: 142, coat: '#2F2F38', top: '#2F2F38', hair: 'long', hairColor: 'brown', skin: 's2', over: (o) => p(`M-4,${-o.B.shY - 1} h8 l2,14 h-12 Z`, '#FFFFFF', 1.2) + l(`M-3,${-o.B.shY + 4} h6 M-3.6,${-o.B.shY + 8} h7.2`, '#C9CED6', 0.9) }), '#2F2F38') + r(4, 72, 92, 27, '#A9713F', 2, 2.4) + r(10, 77, 80, 17, '#BC824D', 1, 1.4) + l('M50,71 V48 M36,52 H64', '#C6A24A', 2.8) + r(42, 68, 16, 4, '#C6A24A', 1, 1.4) + [36, 64].map((x) => l(`M${x},52 l-6,10 M${x},52 l6,10`, OUT, 1) + p(`M${x - 8},62 h16 q-2,6 -8,6 q-6,0 -8,-6 Z`, '#E8C860', 1.4)).join('');
+  /** la scheda di un voto in classe: un nome scritto a mano sulla riga */
+  OWN.schedanome = () => Q.rot(50, 50, -5, r(-32, -38, 64, 76, '#FFFFFF', 2, 2.6) + T(0, -18, 'VOTO', 14) + l('M-24,10 H24', '#8FA3B3', 1.8) + `<text data-it="1" x="0" y="6" text-anchor="middle" font-family="'Nunito',sans-serif" font-style="italic" font-weight="700" font-size="17" fill="#2F5AA8">Lucia</text>` + l('M-24,24 H24', '#D8D4CB', 1.6));
+};

@@ -13647,6 +13647,104 @@
    "strand": "Science — Materials",
    "code": "READINESS:three-soils-and-water",
    "skill": "Compare sand, clay and garden soil by touch, by lens and by how much water runs through, and choose the soil that suits a purpose"
+  },
+  {
+   "tp": "1:italy-first-map",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:italy-first-map",
+   "skill": "Find Italy, the sea, the two big islands and the own town on a first map of Italy"
+  },
+  {
+   "tp": "2:landscapes-of-italy",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:landscapes-of-italy",
+   "skill": "Recognize six Italian landscapes by what is in them and compare two of them"
+  },
+  {
+   "tp": "2:birth-of-italy-1861",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:birth-of-italy-1861",
+   "skill": "Put the steps by which Italy became one country in order and say who took part"
+  },
+  {
+   "tp": "2:anthem-of-italy",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:anthem-of-italy",
+   "skill": "Know who wrote the Italian anthem, when it is sung and what its old words mean"
+  },
+  {
+   "tp": "2:five-days-of-milan-1848",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:five-days-of-milan-1848",
+   "skill": "Read a true story of children in Milan in 1848 and tell what they did and why"
+  },
+  {
+   "tp": "2:tina-anselmi-25-april",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:tina-anselmi-25-april",
+   "skill": "Read the story of Tina Anselmi and say what is celebrated on 25 April"
+  },
+  {
+   "tp": "2:constitution-for-children",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:constitution-for-children",
+   "skill": "Join four articles of the Italian Constitution to situations of every day"
+  },
+  {
+   "tp": "2:republic-day-2-june",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:republic-day-2-june",
+   "skill": "Say what was chosen on 2 June 1946, who voted and why the day is a feast"
+  },
+  {
+   "tp": "2:choose-the-medium",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:choose-the-medium",
+   "skill": "Choose between a call, a message and talking in person and write a clear, kind message"
+  },
+  {
+   "tp": "3:italy-peninsula-and-islands",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:italy-peninsula-and-islands",
+   "skill": "Name the seas, the big islands and the neighbours of Italy on the map and explain peninsula and island"
+  },
+  {
+   "tp": "3:twenty-regions-of-italy",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:twenty-regions-of-italy",
+   "skill": "Find the regions of Italy on the map and join them to their chief towns"
+  },
+  {
+   "tp": "3:symbols-homeland-community",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:symbols-homeland-community",
+   "skill": "Recognize the symbols of town, Italy and Europe and say what the word Patria means"
+  },
+  {
+   "tp": "3:european-union-and-un",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:european-union-and-un",
+   "skill": "Know the European Union and the United Nations, their flags and why countries work together"
+  },
+  {
+   "tp": "3:made-in-italy-research",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:made-in-italy-research",
+   "skill": "Read product cards and carry out a small research on a thing made in Italy, with the source"
   }
  ]
 }

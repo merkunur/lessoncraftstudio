@@ -8205,5 +8205,370 @@
     "title": "Esperimento con le piante: luce e acqua",
     "instruction": "Quattro vasi, quattro risultati: guarda, rispondi e disegna.",
     "printTitle": "Esperimento con le piante: luce e acqua"
+  },
+  "G1-028": {
+    "title": "La bandiera italiana: scheda per la classe prima",
+    "instruction": "Colora la bandiera. Poi cerchia quella giusta.",
+    "printTitle": "La bandiera italiana: scheda per la classe prima"
+  },
+  "G1-089": {
+    "title": "L’inverno al Nord e al Sud: febbraio in Italia",
+    "instruction": "Chi vede la neve? Guarda, cerchia e disegna.",
+    "printTitle": "L’inverno al Nord e al Sud: febbraio in Italia"
+  },
+  "G1-098": {
+    "title": "Mappamondo e planisfero: scheda per la classe prima",
+    "instruction": "Mappamondo o planisfero? Cerchia e colora.",
+    "printTitle": "Mappamondo e planisfero: scheda per la classe prima"
+  },
+  "G1-196": {
+    "title": "La carta d’Italia: dove siamo noi? Classe prima",
+    "instruction": "Colora il mare e la terra. Poi scrivi il nome delle isole.",
+    "printTitle": "La carta d’Italia: dove siamo noi? Classe prima"
+  },
+  "G1-660": {
+    "title": "I lavori nei paesaggi: mare, montagna, pianura",
+    "instruction": "Dove lavorano? Unisci la persona al suo paesaggio.",
+    "printTitle": "I lavori nei paesaggi: mare, montagna, pianura"
+  },
+  "G1-854": {
+    "title": "Mare, montagna, pianura, collina: classe prima",
+    "instruction": "Mare o montagna? Guarda la figura e cerchia la parola.",
+    "printTitle": "Mare, montagna, pianura, collina: classe prima"
+  },
+  "G2-033": {
+    "title": "La scuola di una volta e di oggi: classe seconda",
+    "instruction": "La scuola di una volta o di oggi? Segna con una X.",
+    "printTitle": "La scuola di una volta e di oggi: classe seconda"
+  },
+  "G2-034": {
+    "title": "La mappa mentale, classe seconda: disegno a memoria",
+    "instruction": "Segui la strada di Lorenzo e scrivi 1, 2, 3, 4.",
+    "printTitle": "La mappa mentale, classe seconda: disegno a memoria"
+  },
+  "G2-083": {
+    "title": "L’emblema della Repubblica italiana spiegato",
+    "instruction": "Trova i segni dell’emblema. Poi colora.",
+    "printTitle": "L’emblema della Repubblica italiana spiegato"
+  },
+  "G2-089": {
+    "title": "Personaggi famosi: Colombo e Levi-Montalcini",
+    "instruction": "Chi è? Leggi e segna con una X.",
+    "printTitle": "Personaggi famosi: Colombo e Levi-Montalcini"
+  },
+  "G2-092": {
+    "title": "L’archeologo e lo scavo a strati: classe seconda",
+    "instruction": "Guarda lo scavo, scrivi le lettere e segna le risposte.",
+    "printTitle": "L’archeologo e lo scavo a strati: classe seconda"
+  },
+  "G2-096": {
+    "title": "Il fiume dalla sorgente alla foce: classe seconda",
+    "instruction": "Dove nasce e dove finisce il fiume? Scrivi la lettera e unisci.",
+    "printTitle": "Il fiume dalla sorgente alla foce: classe seconda"
+  },
+  "G2-139": {
+    "title": "La casa degli anni Sessanta: classe seconda",
+    "instruction": "Guarda bene la casa e scrivi le lettere.",
+    "printTitle": "La casa degli anni Sessanta: classe seconda"
+  },
+  "G2-284": {
+    "title": "Paesaggi d’Italia: coste, vulcani, monti e pianure",
+    "instruction": "Guarda il paesaggio e uniscilo al suo nome.",
+    "printTitle": "Paesaggi d’Italia: coste, vulcani, monti e pianure"
+  },
+  "G2-288": {
+    "title": "L’unità d’Italia spiegata ai bambini: 17 marzo",
+    "instruction": "Metti le quattro figure in ordine: scrivi 1, 2, 3, 4.",
+    "printTitle": "L’unità d’Italia spiegata ai bambini: 17 marzo"
+  },
+  "G2-301": {
+    "title": "L’inno di Mameli: parole spiegate ai bambini",
+    "instruction": "Quando si canta l’inno? Guarda e segna sì o no.",
+    "printTitle": "L’inno di Mameli: parole spiegate ai bambini"
+  },
+  "G2-417": {
+    "title": "I miei ricordi di scuola: classe seconda",
+    "instruction": "In quale mese succede? Unisci. Poi disegna un ricordo.",
+    "printTitle": "I miei ricordi di scuola: classe seconda"
+  },
+  "G2-418": {
+    "title": "Le Cinque Giornate di Milano per bambini",
+    "instruction": "Leggi la storia e segna le risposte giuste.",
+    "printTitle": "Le Cinque Giornate di Milano per bambini"
+  },
+  "G2-419": {
+    "title": "Il 25 aprile per bambini: Tina Anselmi",
+    "instruction": "Leggi la storia di Tina e segna le risposte.",
+    "printTitle": "Il 25 aprile per bambini: Tina Anselmi"
+  },
+  "G2-420": {
+    "title": "La Costituzione spiegata ai bambini di seconda",
+    "instruction": "Leggi i quattro articoli e uniscili alle figure.",
+    "printTitle": "La Costituzione spiegata ai bambini di seconda"
+  },
+  "G2-421": {
+    "title": "Il 2 giugno, Festa della Repubblica: seconda",
+    "instruction": "Un re o un presidente? Leggi, unisci e segna.",
+    "printTitle": "Il 2 giugno, Festa della Repubblica: seconda"
+  },
+  "G2-422": {
+    "title": "Scrivere un messaggio: classe seconda, digitale",
+    "instruction": "Telefono, scrivo o parlo di persona? Unisci e segna.",
+    "printTitle": "Scrivere un messaggio: classe seconda, digitale"
+  },
+  "G2-423": {
+    "title": "Unione europea e ONU spiegate ai bambini",
+    "instruction": "Due bandiere, due nomi: leggi, guarda e unisci.",
+    "printTitle": "Unione europea e ONU spiegate ai bambini"
+  },
+  "G2-424": {
+    "title": "Made in Italy: ricerca per la classe terza",
+    "instruction": "Tre prodotti, tre luoghi: leggi le schede e rispondi.",
+    "printTitle": "Made in Italy: ricerca per la classe terza"
+  },
+  "G2-615": {
+    "title": "Differenza tra regole e leggi: classe seconda",
+    "instruction": "Regola o legge? Leggi e segna con una X.",
+    "printTitle": "Differenza tra regole e leggi: classe seconda"
+  },
+  "G2-617": {
+    "title": "I servizi del Comune: classe seconda",
+    "instruction": "Quale servizio è? Guarda e unisci.",
+    "printTitle": "I servizi del Comune: classe seconda"
+  },
+  "G2-618": {
+    "title": "Come cambia un luogo nel tempo: classe seconda",
+    "instruction": "Metti le tre figure in ordine: scrivi 1, 2, 3.",
+    "printTitle": "Come cambia un luogo nel tempo: classe seconda"
+  },
+  "G2-624": {
+    "title": "Fatto o opinione? Due racconti in seconda",
+    "instruction": "Leggi i due racconti. Chi lo dice? Segna con una X.",
+    "printTitle": "Fatto o opinione? Due racconti in seconda"
+  },
+  "G2-625": {
+    "title": "Una foto antica come fonte: classe seconda",
+    "instruction": "Guarda la foto e segna quello che vedi davvero.",
+    "printTitle": "Una foto antica come fonte: classe seconda"
+  },
+  "G2-677": {
+    "title": "La pubblicità: scopri i trucchi, classe seconda",
+    "instruction": "Guarda la pubblicità: che cosa vuole da me? Segna con una X.",
+    "printTitle": "La pubblicità: scopri i trucchi, classe seconda"
+  },
+  "G2-748": {
+    "title": "Diversi ma uguali: classe seconda, articolo 3",
+    "instruction": "È giusto o ingiusto? Leggi e segna.",
+    "printTitle": "Diversi ma uguali: classe seconda, articolo 3"
+  },
+  "G2-752": {
+    "title": "Leggere un edificio antico: la pieve, classe seconda",
+    "instruction": "Trova le parti della pieve e scrivi le lettere.",
+    "printTitle": "Leggere un edificio antico: la pieve, classe seconda"
+  },
+  "G2-753": {
+    "title": "Elementi fisici e antropici del paesaggio in seconda",
+    "instruction": "Vicino, in mezzo o lontano? Guarda e segna con una X.",
+    "printTitle": "Elementi fisici e antropici del paesaggio in seconda"
+  },
+  "G2-754": {
+    "title": "La storia del denaro: classe seconda",
+    "instruction": "Che cosa viene prima? Metti in ordine: scrivi 1, 2, 3.",
+    "printTitle": "La storia del denaro: classe seconda"
+  },
+  "G2-757": {
+    "title": "In municipio: a quale ufficio vado?",
+    "instruction": "Dove deve andare? Unisci la persona all’ufficio.",
+    "printTitle": "In municipio: a quale ufficio vado?"
+  },
+  "G2-813": {
+    "title": "Gli sconosciuti: che cosa faccio? Classe seconda",
+    "instruction": "Vado o resto? Leggi e segna con una X.",
+    "printTitle": "Gli sconosciuti: che cosa faccio? Classe seconda"
+  },
+  "G2-815": {
+    "title": "Gli adulti di fiducia: scheda per la seconda",
+    "instruction": "Chi può essere un adulto di fiducia? Segna.",
+    "printTitle": "Gli adulti di fiducia: scheda per la seconda"
+  },
+  "G2-816": {
+    "title": "Dati personali e internet: classe seconda",
+    "instruction": "La dico in rete o la tengo per me? Segna.",
+    "printTitle": "Dati personali e internet: classe seconda"
+  },
+  "G2-822": {
+    "title": "Regione, Comune e Stato: chi decide che cosa?",
+    "instruction": "Dal più piccolo al più grande: scrivi 1, 2, 3.",
+    "printTitle": "Regione, Comune e Stato: chi decide che cosa?"
+  },
+  "G2-830": {
+    "title": "Oggetti di ieri e di oggi: classe seconda",
+    "instruction": "L’oggetto di ieri e quello di oggi: unisci le coppie.",
+    "printTitle": "Oggetti di ieri e di oggi: classe seconda"
+  },
+  "G2-833": {
+    "title": "La mappa con legenda e percorso: classe seconda",
+    "instruction": "Leggi la legenda, trova i luoghi e segna con una X.",
+    "printTitle": "La mappa con legenda e percorso: classe seconda"
+  },
+  "G2-835": {
+    "title": "Chi produce e chi consuma: classe seconda",
+    "instruction": "Produce o consuma? Leggi e segna con una X.",
+    "printTitle": "Chi produce e chi consuma: classe seconda"
+  },
+  "G2-886": {
+    "title": "L’uomo modifica l’ambiente: classe seconda",
+    "instruction": "Effetto buono o cattivo? Leggi e cerchia.",
+    "printTitle": "L’uomo modifica l’ambiente: classe seconda"
+  },
+  "G2-901": {
+    "title": "Castello, mura, mulino: a che cosa servivano?",
+    "instruction": "Come si chiama? A che cosa serviva? Segna e unisci.",
+    "printTitle": "Castello, mura, mulino: a che cosa servivano?"
+  },
+  "G2-911": {
+    "title": "Passato, presente e futuro: storia in seconda",
+    "instruction": "È già successo, succede ora o succederà? Segna con una X.",
+    "printTitle": "Passato, presente e futuro: storia in seconda"
+  },
+  "G2-912": {
+    "title": "La linea del tempo: storia, classe seconda",
+    "instruction": "Guarda la linea del tempo e rispondi.",
+    "printTitle": "La linea del tempo: storia, classe seconda"
+  },
+  "G3-029": {
+    "title": "Orienteering a scuola: la mappa del cortile",
+    "instruction": "Gira la mappa e trova i punti. Osserva e segna.",
+    "printTitle": "Orienteering a scuola: la mappa del cortile"
+  },
+  "G3-037": {
+    "title": "Chi governa l’Italia? Parlamento e Governo",
+    "instruction": "Chi fa che cosa nello Stato? Leggi e unisci.",
+    "printTitle": "Chi governa l’Italia? Parlamento e Governo"
+  },
+  "G3-042": {
+    "title": "Alpi, Appennini e pianure: Italia, classe terza",
+    "instruction": "Dove sono? Guarda la carta e scrivi le lettere.",
+    "printTitle": "Alpi, Appennini e pianure: Italia, classe terza"
+  },
+  "G3-073": {
+    "title": "I Paesi confinanti con l’Italia e le capitali",
+    "instruction": "Colora i vicini dell’Italia. Poi osserva e segna.",
+    "printTitle": "I Paesi confinanti con l’Italia e le capitali"
+  },
+  "G3-133": {
+    "title": "Le città più grandi d’Italia: classe terza",
+    "instruction": "Quale città è? Guarda la figura e unisci.",
+    "printTitle": "Le città più grandi d’Italia: classe terza"
+  },
+  "G3-150": {
+    "title": "Il turismo: vantaggi e problemi, classe terza",
+    "instruction": "Gennaio o agosto? Guarda le figure, unisci e segna.",
+    "printTitle": "Il turismo: vantaggi e problemi, classe terza"
+  },
+  "G3-201": {
+    "title": "Nomi delle vie e monumenti: classe terza",
+    "instruction": "Che cosa ricorda il nome della via? Leggi e segna.",
+    "printTitle": "Nomi delle vie e monumenti: classe terza"
+  },
+  "G3-205": {
+    "title": "I siti UNESCO in Italia: scheda classe terza",
+    "instruction": "Quale tesoro è? Unisci. Poi segna: natura o persone?",
+    "printTitle": "I siti UNESCO in Italia: scheda classe terza"
+  },
+  "G3-207": {
+    "title": "Feste, ricette e tradizioni: classe terza",
+    "instruction": "Monumento o tradizione? Guarda, leggi e segna.",
+    "printTitle": "Feste, ricette e tradizioni: classe terza"
+  },
+  "G3-228": {
+    "title": "Progetto ambiente: meno carta, classe terza",
+    "instruction": "Quale obiettivo si può misurare? Leggi e segna.",
+    "printTitle": "Progetto ambiente: meno carta, classe terza"
+  },
+  "G3-271": {
+    "title": "L’Italia fisica: penisola, mari e isole, terza",
+    "instruction": "Mari e isole: scrivi i nomi. Poi colora il mare.",
+    "printTitle": "L’Italia fisica: penisola, mari e isole, terza"
+  },
+  "G3-272": {
+    "title": "Le regioni d’Italia e i capoluoghi: scheda",
+    "instruction": "Trova le regioni: scrivi il numero. Poi colora la tua.",
+    "printTitle": "Le regioni d’Italia e i capoluoghi: scheda"
+  },
+  "G3-273": {
+    "title": "Stemma, bandiera e la parola Patria: terza",
+    "instruction": "Tre cerchi: a quale appartiene ogni simbolo? Scrivi la lettera.",
+    "printTitle": "Stemma, bandiera e la parola Patria: terza"
+  },
+  "G3-414": {
+    "title": "Fiumi e laghi d’Italia: scheda classe terza",
+    "instruction": "Da quale città passa il fiume? Segui la linea e unisci.",
+    "printTitle": "Fiumi e laghi d’Italia: scheda classe terza"
+  },
+  "G3-415": {
+    "title": "Sindaco, giunta e consiglio comunale: terza",
+    "instruction": "Chi fa che cosa nel Comune? Leggi e unisci.",
+    "printTitle": "Sindaco, giunta e consiglio comunale: terza"
+  },
+  "G3-427": {
+    "title": "Artigiano e fabbrica: scheda classe terza",
+    "instruction": "Bottega o fabbrica? Guarda le figure e segna.",
+    "printTitle": "Artigiano e fabbrica: scheda classe terza"
+  },
+  "G3-429": {
+    "title": "Mestieri al maschile e al femminile: terza",
+    "instruction": "Chi lo può fare? Guarda, leggi e segna.",
+    "printTitle": "Mestieri al maschile e al femminile: terza"
+  },
+  "G3-430": {
+    "title": "Mobilità sostenibile: scheda classe terza",
+    "instruction": "Due chilometri: leggi i minuti e rispondi.",
+    "printTitle": "Mobilità sostenibile: scheda classe terza"
+  },
+  "G3-432": {
+    "title": "La bussola e i punti cardinali: classe terza",
+    "instruction": "Dov’è il sole? Guarda il disegno, scrivi e segna.",
+    "printTitle": "La bussola e i punti cardinali: classe terza"
+  },
+  "G3-616": {
+    "title": "Il reticolo e le coordinate: classe terza",
+    "instruction": "Che cosa c’è nella casella? Cerca e segna con una X.",
+    "printTitle": "Il reticolo e le coordinate: classe terza"
+  },
+  "G3-621": {
+    "title": "Le tasse spiegate ai bambini: classe terza",
+    "instruction": "Con le tasse o di tasca propria? Segna con una X.",
+    "printTitle": "Le tasse spiegate ai bambini: classe terza"
+  },
+  "G3-623": {
+    "title": "Ambiente e Comune: inchiesta classe terza",
+    "instruction": "Leggi l’inchiesta e segna: che cosa va bene, che cosa no?",
+    "printTitle": "Ambiente e Comune: inchiesta classe terza"
+  },
+  "G3-709": {
+    "title": "Eleggere il rappresentante di classe: terza",
+    "instruction": "Come si vota? Metti in ordine i momenti del voto.",
+    "printTitle": "Eleggere il rappresentante di classe: terza"
+  },
+  "G3-716": {
+    "title": "Come si fa la pasta: scheda classe terza",
+    "instruction": "La strada della pasta: metti in ordine e scrivi.",
+    "printTitle": "Come si fa la pasta: scheda classe terza"
+  },
+  "G3-729": {
+    "title": "La scala delle carte geografiche: classe terza",
+    "instruction": "La pianta di un’aula: conta i quadretti e scrivi.",
+    "printTitle": "La scala delle carte geografiche: classe terza"
+  },
+  "G3-866": {
+    "title": "Dove vivono gli italiani e perché: classe terza",
+    "instruction": "Osserva la carta e la legenda, scrivi e segna.",
+    "printTitle": "Dove vivono gli italiani e perché: classe terza"
+  },
+  "G3-888": {
+    "title": "Tipi di carte geografiche: scheda classe terza",
+    "instruction": "Guarda le carte. Quale mi serve? Unisci e segna.",
+    "printTitle": "Tipi di carte geografiche: scheda classe terza"
   }
 }

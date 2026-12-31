@@ -14621,5 +14621,33 @@
   "K-817": {
     "title": "I Give You, You Give Me: Barter (Italian)",
     "instruction": "What does each child have after the swap? Draw a line."
+  },
+  "G1-189": {
+    "title": "Hungry, Thirsty, Tired: the Signals of My Body (Italian)",
+    "instruction": "What does the body say? Join each picture to the right words."
+  },
+  "G1-190": {
+    "title": "I Mend and Decorate My School Things (Italian)",
+    "instruction": "Which tool mends it? Join. Then draw."
+  },
+  "G1-191": {
+    "title": "Why Did It Happen? Cause and Effect (Italian)",
+    "instruction": "Join what happened to its cause."
+  },
+  "G1-192": {
+    "title": "Italian Carnival Masks (Italian)",
+    "instruction": "Color Arlecchino by letters."
+  },
+  "G1-193": {
+    "title": "The Trojan Horse (Italian)",
+    "instruction": "Who is inside the horse? Count and color."
+  },
+  "G1-194": {
+    "title": "Ulysses and Polyphemus (Italian)",
+    "instruction": "Listen, count and match the names."
+  },
+  "G1-195": {
+    "title": "Aeneas Leaves Troy (Italian)",
+    "instruction": "Who is it? Write A, B or C."
   }
 }

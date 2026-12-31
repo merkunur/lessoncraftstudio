@@ -7445,5 +7445,353 @@
   "K-996": {
     "title": "Dal bruco alla farfalla: il giro della vita",
     "instruction": "Ascolta l’indovinello. Chi è? Cerchialo."
+  },
+  "G1-011": {
+    "title": "Le quattro stagioni nel nostro angolo di natura",
+    "instruction": "Che cosa trovi nel tuo angolo? Segna con una X. Poi disegna."
+  },
+  "G1-013": {
+    "title": "Come si apre? Cerniera, chiave, tappo a vite",
+    "instruction": "Con quale gesto funziona: premo, giro o tiro? Segna con una X.",
+    "printTitle": "Come si apre? Cerniera, chiave, tappo a vite"
+  },
+  "G1-022": {
+    "title": "Una casa di cento anni fa",
+    "instruction": "Fanno lo stesso lavoro. Unisci ieri e oggi."
+  },
+  "G1-023": {
+    "title": "Ramadan ed Eid: Amir racconta",
+    "instruction": "Ascolta Amir. Cerchia la figura giusta.",
+    "printTitle": "Ramadan ed Eid: Amir racconta"
+  },
+  "G1-029": {
+    "title": "Un luogo che mi sta a cuore",
+    "instruction": "Leggi il posto di Ioana. Cerchia la figura giusta."
+  },
+  "G1-065": {
+    "title": "Le articolazioni: dove mi piego?",
+    "instruction": "Tocca il tuo gomito, il ginocchio, la spalla. Poi scrivi la lettera.",
+    "printTitle": "Le articolazioni: dove mi piego?"
+  },
+  "G1-067": {
+    "title": "Muoversi, pensare, riposare: la mia giornata",
+    "instruction": "Mi muovo o riposo? Cerchia.",
+    "printTitle": "Muoversi, pensare, riposare: la mia giornata"
+  },
+  "G1-072": {
+    "title": "Viventi e non viventi, classe prima",
+    "instruction": "È vivente? Cerchia sì o no.",
+    "printTitle": "Viventi e non viventi, classe prima"
+  },
+  "G1-073": {
+    "title": "Il termometro: misuro la temperatura",
+    "instruction": "Colora il termometro fino al numero. Dove fa più caldo?",
+    "printTitle": "Il termometro: misuro la temperatura"
+  },
+  "G1-077": {
+    "title": "Il maglione e il vaso: da quale materiale nascono?",
+    "instruction": "Che cosa viene dalla pecora? Cerchia. Poi metti in ordine.",
+    "printTitle": "Il maglione e il vaso: da quale materiale nascono?"
+  },
+  "G1-085": {
+    "title": "Calendari e ruota dei giorni",
+    "instruction": "Che cosa mostra ogni calendario? Cerchia."
+  },
+  "G1-090": {
+    "title": "La linea e la ruota del tempo",
+    "instruction": "Torna o non torna? Cerchia."
+  },
+  "G1-091": {
+    "title": "Dura tanto o dura poco? La durata",
+    "instruction": "Che cosa dura di più? Cerchia.",
+    "printTitle": "Dura tanto o dura poco? La durata"
+  },
+  "G1-092": {
+    "title": "Prima, dopo, nello stesso momento",
+    "instruction": "Che cosa succede prima? Cerchia.",
+    "printTitle": "Prima, dopo, nello stesso momento"
+  },
+  "G1-162": {
+    "title": "Il tempo che fa in un anno: sole, pioggia, nebbia",
+    "instruction": "Che tempo fa? Unisci. Poi disegna il tempo di oggi.",
+    "printTitle": "Il tempo che fa in un anno: sole, pioggia, nebbia"
+  },
+  "G1-189": {
+    "title": "Fame, sete, sonno: i segnali del mio corpo",
+    "instruction": "Che cosa dice il corpo? Unisci ogni figura alle parole giuste.",
+    "printTitle": "Fame, sete, sonno: i segnali del mio corpo"
+  },
+  "G1-190": {
+    "title": "Riparo e decoro le mie cose di scuola",
+    "instruction": "Con che cosa lo riparo? Unisci. Poi disegna."
+  },
+  "G1-191": {
+    "title": "Perché è successo? Causa ed effetto",
+    "instruction": "Che cosa è successo? E perché? Unisci.",
+    "printTitle": "Perché è successo? Causa ed effetto"
+  },
+  "G1-192": {
+    "title": "Arlecchino, Pulcinella e le maschere di Carnevale",
+    "instruction": "Colora Arlecchino: R rosso, G giallo, V verde, B blu."
+  },
+  "G1-193": {
+    "title": "Il cavallo di Troia",
+    "instruction": "Chi c’è nel cavallo? Conta i soldati e colora."
+  },
+  "G1-194": {
+    "title": "Ulisse e Polifemo",
+    "instruction": "Quanti occhi ha Polifemo? Scrivi. Poi unisci i nomi."
+  },
+  "G1-195": {
+    "title": "Enea lascia Troia: un lungo viaggio",
+    "instruction": "Chi è? Scrivi A, B o C.",
+    "printTitle": "Enea lascia Troia: un lungo viaggio"
+  },
+  "G1-626": {
+    "title": "I suoni: che cosa vibra?",
+    "instruction": "Quale fa un suono? Cerchia. Poi prova anche tu."
+  },
+  "G1-628": {
+    "title": "Il telefono con i bicchieri",
+    "instruction": "Quale telefono funziona? Cerchia. Poi disegna il tuo."
+  },
+  "G1-629": {
+    "title": "La scatola buia: quando vedo e quando no?",
+    "instruction": "Vedo l’orsetto? Cerchia sì o no.",
+    "printTitle": "La scatola buia: quando vedo e quando no?"
+  },
+  "G1-630": {
+    "title": "Trasparente o opaco? La luce passa oppure no",
+    "instruction": "La luce passa? Prova con la torcia e cerchia.",
+    "printTitle": "Trasparente o opaco? La luce passa oppure no"
+  },
+  "G1-634": {
+    "title": "L’ombra durante il giorno: lunga o corta?",
+    "instruction": "Quale ombra è più corta? Quali sono lunghe? Cerchia.",
+    "printTitle": "L’ombra durante il giorno: lunga o corta?"
+  },
+  "G1-637": {
+    "title": "Quanto è lungo il giorno? Luce e buio",
+    "instruction": "È buio o c’è luce? Cerchia la figura giusta.",
+    "printTitle": "Quanto è lungo il giorno? Luce e buio"
+  },
+  "G1-638": {
+    "title": "Animali: i genitori e i loro piccoli",
+    "instruction": "Di chi è il piccolo? Unisci.",
+    "printTitle": "Animali: i genitori e i loro piccoli"
+  },
+  "G1-642": {
+    "title": "Costruisco una zattera che galleggia",
+    "instruction": "Che cosa galleggia? Cerchia. Poi metti in ordine il lavoro."
+  },
+  "G1-655": {
+    "title": "Chi decide? Maestra, dirigente, sindaca",
+    "instruction": "Dove lavora? Unisci. Chi ha la fascia tricolore?",
+    "printTitle": "Chi decide? Maestra, dirigente, sindaca"
+  },
+  "G1-657": {
+    "title": "Com’eri da piccola? Intervista alla nonna",
+    "instruction": "Quale domanda faccio alla nonna? Segna con una X.",
+    "printTitle": "Com’eri da piccola? Intervista alla nonna"
+  },
+  "G1-658": {
+    "title": "Scuola e giochi di una volta",
+    "instruction": "Una volta o oggi? Cerchia."
+  },
+  "G1-661": {
+    "title": "Il nostro cortile: lo uso e lo curo",
+    "instruction": "Fa bene al cortile? Cerchia sì o no.",
+    "printTitle": "Il nostro cortile: lo uso e lo curo"
+  },
+  "G1-667": {
+    "title": "Lavorare e guadagnare",
+    "instruction": "È un lavoro pagato? Cerchia sì o no."
+  },
+  "G1-751": {
+    "title": "Latte, uova, lana, miele: di quale animale?",
+    "instruction": "Che cosa ci dà? Unisci l’animale al suo prodotto.",
+    "printTitle": "Latte, uova, lana, miele: di quale animale?"
+  },
+  "G1-752": {
+    "title": "Mi lavo bene i denti: davanti, dietro, sopra",
+    "instruction": "Quale lato dei denti pulisce? Unisci.",
+    "printTitle": "Mi lavo bene i denti: davanti, dietro, sopra"
+  },
+  "G1-754": {
+    "title": "L’albero: radici, tronco, rami, chioma e foglie",
+    "instruction": "Scrivi la lettera di ogni parte. Poi cerchia che cosa viene da un albero.",
+    "printTitle": "L’albero: radici, tronco, rami, chioma e foglie"
+  },
+  "G1-755": {
+    "title": "La mia giornata in ordine: prima, poi, infine",
+    "instruction": "Guarda le figure. Scrivi 1, 2, 3 nell’ordine giusto.",
+    "printTitle": "La mia giornata in ordine: prima, poi, infine"
+  },
+  "G1-756": {
+    "title": "La mia storia sulla linea del tempo",
+    "instruction": "La storia di Aisha: scrivi 1, 2, 3.",
+    "printTitle": "La mia storia sulla linea del tempo"
+  },
+  "G1-761": {
+    "title": "Mi prendo cura del cane, ogni giorno",
+    "instruction": "Che cosa serve a un cane ogni giorno? Cerchia.",
+    "printTitle": "Mi prendo cura del cane, ogni giorno"
+  },
+  "G1-764": {
+    "title": "Ogni albero ha la sua foglia e il suo frutto",
+    "instruction": "Unisci ogni foglia al frutto dello stesso albero. Poi disegna una foglia."
+  },
+  "G1-765": {
+    "title": "Fiori di primavera: primula, viola, papavero",
+    "instruction": "Leggi il colore e colora i fiori.",
+    "printTitle": "Fiori di primavera: primula, viola, papavero"
+  },
+  "G1-766": {
+    "title": "Le feste dell’anno sul calendario",
+    "instruction": "In quale giorno è la festa? Unisci."
+  },
+  "G1-768": {
+    "title": "Che cosa mi dicono il cane e il gatto?",
+    "instruction": "Come sta? Guarda tutto il corpo e cerchia."
+  },
+  "G1-769": {
+    "title": "Il fungo: parti e regole nel bosco",
+    "instruction": "Scrivi la lettera di ogni parte del fungo. Che cosa fai se lo trovi?",
+    "printTitle": "Il fungo: parti e regole nel bosco"
+  },
+  "G1-770": {
+    "title": "Esperimenti con i cinque sensi",
+    "instruction": "Senza guardare! Usi il naso, la pelle o le orecchie? Segna con una X."
+  },
+  "G1-772": {
+    "title": "Tracce di animali: chi è passato di qui?",
+    "instruction": "Chi ha lasciato questa traccia? Unisci. Poi disegna.",
+    "printTitle": "Tracce di animali: chi è passato di qui?"
+  },
+  "G1-774": {
+    "title": "Intervista a un ex postino: il lavoro di una volta",
+    "instruction": "Ascolta il signor Mario. Cerchia la figura giusta.",
+    "printTitle": "Intervista a un ex postino: il lavoro di una volta"
+  },
+  "G1-775": {
+    "title": "Dicembre: Santa Lucia, presepe e albero",
+    "instruction": "Va nel presepe o sull’albero? Cerchia.",
+    "printTitle": "Dicembre: Santa Lucia, presepe e albero"
+  },
+  "G1-776": {
+    "title": "Natale nella Bibbia: il racconto",
+    "instruction": "Chi c’è nel racconto? Cerchia.",
+    "printTitle": "Natale nella Bibbia: il racconto"
+  },
+  "G1-778": {
+    "title": "Passeggiata nel quartiere: che cosa vedo?",
+    "instruction": "Che cosa vedi a Borgo Pino? Cerchia.",
+    "printTitle": "Passeggiata nel quartiere: che cosa vedo?"
+  },
+  "G1-834": {
+    "title": "Il mio compagno ha un’allergia",
+    "instruction": "Chen non può mangiare le uova. Che cosa può mangiare? Cerchia."
+  },
+  "G1-841": {
+    "title": "Medicine: chi me le dà?",
+    "instruction": "Chi può darmi una medicina? Cerchia sì o no."
+  },
+  "G1-847": {
+    "title": "Invenzioni italiane: radio, pila, telefono",
+    "instruction": "A che cosa serve? Unisci.",
+    "printTitle": "Invenzioni italiane: radio, pila, telefono"
+  },
+  "G1-855": {
+    "title": "Quanti lavori per un pezzo di pane!",
+    "instruction": "Chi fa questo lavoro? Cerchia."
+  },
+  "G1-874": {
+    "title": "Detective del suolo: che cosa c’è nella terra?",
+    "instruction": "Che cosa c’è nella terra? Guarda con la lente e cerchia.",
+    "printTitle": "Detective del suolo: che cosa c’è nella terra?"
+  },
+  "G1-875": {
+    "title": "A che cosa servono sassi, terra e acqua?",
+    "instruction": "A che cosa serve? Unisci.",
+    "printTitle": "A che cosa servono sassi, terra e acqua?"
+  },
+  "G1-876": {
+    "title": "Il terrario delle chiocciole in classe",
+    "instruction": "Che cosa vive nel terrario? Cerchia. Poi osserva e disegna."
+  },
+  "G1-896": {
+    "title": "Le regole del tablet",
+    "instruction": "Chi rispetta la regola? Cerchia."
+  },
+  "G1-898": {
+    "title": "Liscio o ruvido? Metto in ordine gli oggetti",
+    "instruction": "Quali oggetti sono rotondi? Cerchia. Poi disegna.",
+    "printTitle": "Liscio o ruvido? Metto in ordine gli oggetti"
+  },
+  "G1-899": {
+    "title": "Fiume, mare, lago e ruscello: le acque intorno a noi",
+    "instruction": "Metti in ordine: comincia dall’acqua più piccola.",
+    "printTitle": "Fiume, mare, lago e ruscello: le acque intorno a noi"
+  },
+  "G1-952": {
+    "title": "Uccelli migratori: chi parte e chi resta?",
+    "instruction": "Parte o resta? Cerchia. Poi disegna.",
+    "printTitle": "Uccelli migratori: chi parte e chi resta?"
+  },
+  "G1-954": {
+    "title": "La mia merenda: una diversa ogni giorno",
+    "instruction": "Quali merende sono frutta o verdura? Cerchia.",
+    "printTitle": "La mia merenda: una diversa ogni giorno"
+  },
+  "G1-955": {
+    "title": "Come si semina? Attrezzi e scheda dei semi",
+    "instruction": "A che cosa serve? Unisci ogni attrezzo alla frase.",
+    "printTitle": "Come si semina? Attrezzi e scheda dei semi"
+  },
+  "G1-957": {
+    "title": "Uccelli alla mangiatoia: li riconosco e li conto",
+    "instruction": "Chi è? Ascolta e cerchia l’uccello giusto.",
+    "printTitle": "Uccelli alla mangiatoia: li riconosco e li conto"
+  },
+  "G1-958": {
+    "title": "Gli schermi nella mia giornata",
+    "instruction": "Leggo, ascolto o guardo? Segna con una X."
+  },
+  "G1-959": {
+    "title": "Comune, posta, biblioteca, piazza: a che cosa servono?",
+    "instruction": "Dove vado? Cerchia il luogo giusto.",
+    "printTitle": "Comune, posta, biblioteca, piazza: a che cosa servono?"
+  },
+  "G1-971": {
+    "title": "Il primo esperimento: l’acqua sale nella carta?",
+    "instruction": "L’acqua sale nella carta? Metti in ordine i tre passi e prova.",
+    "printTitle": "Il primo esperimento: l’acqua sale nella carta?"
+  },
+  "G1-981": {
+    "title": "L’arca di Noè",
+    "instruction": "Gli animali salgono a due a due. Disegna chi manca."
+  },
+  "G2-076": {
+    "title": "Disegno dal vero: la piantina di fagiolo",
+    "instruction": "Quale disegno mostra la piantina com’è davvero? Cerchia.",
+    "printTitle": "Disegno dal vero: la piantina di fagiolo"
+  },
+  "G2-679": {
+    "title": "Città o paese? Due luoghi a confronto",
+    "instruction": "Dove lo vedi più spesso: in città o in paese? Cerchia.",
+    "printTitle": "Città o paese? Due luoghi a confronto"
+  },
+  "G2-689": {
+    "title": "Come nasce un’ombra?",
+    "instruction": "Dove cade l’ombra? Cerchia la figura giusta."
+  },
+  "G2-695": {
+    "title": "Il cortile che vorremmo",
+    "instruction": "Che cosa manca nel cortile? Cerchia due cose."
+  },
+  "G2-910": {
+    "title": "Capodanno: come si festeggia?",
+    "instruction": "Quale orologio segna la mezzanotte? Cerchia.",
+    "printTitle": "Capodanno: come si festeggia?"
   }
 }

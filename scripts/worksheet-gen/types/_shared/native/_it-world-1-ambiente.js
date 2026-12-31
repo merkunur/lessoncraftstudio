@@ -1,0 +1,60 @@
+/** _it-world-1-ambiente.js: unit it1-sci-ambiente (maggio e giugno): il suolo, sassi terra e acqua, le acque, i prodotti degli animali. Minuscolo, frasi brevi. */
+'use strict';
+const D = require('./_it-world-1-disegni.js');
+module.exports = (K) => {
+  const P = [];
+  P.push({ id: 'G1-874', title: 'Detective del suolo: che cosa c’è nella terra?', but: 'Osservare con la lente un cucchiaio di terra e riconoscere che cosa contiene.', breve: 'Scoprire che cosa c’è nella terra.',
+    ins: ['Che cosa c’è nella terra? Guarda con la lente e cerchia.', 'È o era vivo? Cerchia sì o no.', 'Asciutta o umida? Cerchia. Poi guarda gli strati del suolo.'],
+    goal: 'Il bambino osserva, nomina e ordina quello che trova nella terra.',
+    how: 'Un cucchiaio di terra per coppia, su un foglio bianco, con una lente e uno stuzzicadenti. Fate tre mucchietti: vivo o era vivo, mai stato vivo, non so. Alla fine i lombrichi e gli altri animali tornano nella terra.',
+    talk: 'Dove finiscono le foglie che cadono ogni autunno?',
+    know: 'Il suolo è fatto di granelli di roccia, resti di piante e di animali, acqua e aria. Dentro vivono moltissimi esseri viventi. Il lombrico mangia i resti delle foglie e scava gallerie: così l’aria e l’acqua entrano nella terra. In alto la terra è più scura, più in basso ci sono i sassi.',
+    safe: 'Dopo il lavoro lavatevi le mani. Non si raccolgono vetri né siringhe: si chiama l’adulto.',
+    lv: (lv, c) => {
+      const X = { radice: ['!suolo#radice', 'la radice'], sasso: ['@sasso', 'il sassolino'], foglia: ['6:fhetre', 'la foglia secca'], lombrico: ['!suolo#lombrico', 'il lombrico'], chiocciola: ['1:coquille', 'il guscio vuoto'], ghianda: ['@ghianda', 'la ghianda'] };
+      if (lv === 1) { const s = c.vaih([['radice', 'sasso', 'lombrico'], ['foglia', 'lombrico', 'sasso'], ['radice', 'foglia', 'chiocciola'], ['lombrico', 'ghianda', 'radice'], ['foglia', 'ghianda', 'sasso']]), no = Object.keys(X).filter((k) => !s.includes(k)); return [{ ...c.grand('Un cucchiaio di terra sotto la lente', 'zolla', [440, 200], () => D.BIG.zolla(s), { min: 260, max: 296 }), plain: true }, c.tocca('Che cosa vedi nella terra? Cerchia tre figure.', s.map((k) => X[k]), no.map((k) => X[k]), 3, 3, { cols: 3, min: 112, max: 134 }), c.ecris('Scrivi la parola: terra.', 1)]; }
+      if (lv === 2) return [c.tri('È vivo o era vivo? Cerchia sì o no.', ['sì', 'no'], [[X.radice, X.foglia, X.lombrico, X.ghianda, ['6:brindille', 'il rametto secco']], [X.sasso, ['1:sable', 'i granelli di sabbia'], ['6:gouttes', 'le gocce d’acqua'], ['6:billesverre', 'le biglie di vetro']]], 6, { min: 60, max: 76 }), c.mots('Completa le frasi.', [[null, 'Con la lente le cose sembrano più …', 'grandi'], [null, 'Le foglie cadono in …', 'autunno']], 2, { fixe: true, min: 46, max: 58 })];
+      const L = c.vaih([['A', 'B', 'C'], ['C', 'A', 'B'], ['B', 'C', 'A'], ['A', 'C', 'B'], ['C', 'B', 'A']]), U = ['!vasoterra#umida', 'terra umida'], Asc = ['!vasoterra#asciutta', 'terra asciutta'];
+      return [c.scegli('Asciutta o umida? Cerchia.', [['Si attacca alle dita.', '', U, [Asc]], ['Piace al lombrico.', '', U, [Asc]], ['Soffio e vola via.', '', Asc, [U]]], 3, { w: 124, min: 98, max: 114 }), { ...c.grand('Gli strati del suolo', 'strati', [440, 130], () => D.BIG.strati(L), { min: 170, max: 196 }), plain: true }, c.lettres('Che cosa mostra la lettera? Scrivi A, B o C.', [['foglie secche', L[0]], ['terra scura', L[1]], ['sassi', L[2]]], { cols: 3, n: 3, min: 46, max: 60 })];
+    } });
+
+  P.push({ id: 'G1-875', title: 'A che cosa servono sassi, terra e acqua?', but: 'Scoprire come usiamo sassi, terra e acqua e perché l’acqua non si spreca.', breve: 'Scoprire a che cosa servono sassi, terra e acqua.',
+    ins: ['A che cosa serve? Unisci.', 'Che cosa usiamo qui: acqua, sassi o terra? Segna con una X.', 'Come si risparmia l’acqua? Cerchia. Poi scrivi.'],
+    goal: 'Il bambino riconosce tre doni della natura negli oggetti e nelle azioni di ogni giorno.',
+    how: 'Giro intorno alla scuola: dove vediamo sassi? Dove terra? Dove acqua? I bambini scattano o disegnano un esempio per ciascuno. In classe spiegate che un vaso di terracotta e un mattone sono fatti di argilla cotta.',
+    talk: 'Che cosa succede in paese se in estate non piove per tanto tempo?',
+    know: 'Mattoni e terracotta sono argilla, un tipo di terra, cotta nel forno. I muretti a secco sono fatti di pietre senza cemento: si vedono in molte parti d’Italia, dalla Liguria alla Puglia, e l’UNESCO ha riconosciuto l’arte di costruirli. L’acqua dolce non è infinita: in un’estate senza pioggia può mancare.',
+    lv: (lv, c) => {
+      if (lv === 1) return [c.relie('A che cosa serve? Unisci.', c.vaih([[0, 1, 2], [2, 0, 1], [1, 2, 0], [0, 2, 1], [2, 1, 0]]).map((i) => [['6:gouttes', 'l’acqua', 'k:vatten', 'per bere'], ['i:sassolini', 'i sassi', 'su/muretto-secco', 'per fare un muretto'], ['2:jordhog', 'la terra', '2:pallkrage', 'per far crescere le piante']][i]), 3, { min: 100, max: 126, lw: 270, rw: 330, figMax: 104 }), c.dessine(c.un(['Disegna come usi l’acqua oggi.', 'Disegna qualcosa fatto con i sassi.', 'Disegna una pianta nella terra.', 'Disegna un gioco con la terra e l’acqua.', 'Disegna un sasso bello.']), '', { min: 130, max: 240 }), c.ecris('Scrivi la parola: acqua.', 1)];
+      if (lv === 2) return [c.tri('Che cosa usiamo? Segna con una X.', ['acqua', 'sassi', 'terra'], [[['k:vatten', 'Bevo.'], ['6:rg-mains', 'Mi lavo le mani.'], ['1:arrosoir', 'Riempio l’annaffiatoio.']], [['su/muretto-secco', 'il muretto a secco'], ['!stradapietra', 'la strada di pietra'], ['!casapietra', 'la casa di pietra']], [['w:sa3', 'Copro i semi.'], ['6:pot', 'il vaso per i fiori'], ['su/ziegel', 'i mattoni']]], 6, { min: 62, max: 76 }), c.mots('Completa le frasi.', [[null, 'Senza acqua la pianta diventa …', 'secca'], [null, 'Il sasso è molto …', 'duro']], 2, { fixe: true, min: 46, max: 58 })];
+      return [c.q('Leggi e scegli. Segna con una X.', [['Non piove da tanto tempo. Che cosa succede al fiume?', 'Diventa più piccolo.', ['Diventa più grande.', 'Diventa salato.']]], 1, {}), c.tocca('Come si risparmia l’acqua? Cerchia tre figure.', [['c:dusch', 'Faccio una doccia breve.'], ['6:ferme-robinet', 'Chiudo il rubinetto.'], ['!sera', 'Annaffio la sera.']], [['k:kranrinner', 'Lascio aperto il rubinetto.'], ['6:arrosage', 'Gioco con il tubo dell’acqua.'], ['6:j-bain', 'Riempio la vasca ogni giorno.']], 3, 3, { cols: 3, min: 140, max: 170 }), c.ecris('Che cosa fai tu per l’acqua? Scrivi.', 2, '', 'per esempio: Chiudo il rubinetto.')];
+    } });
+
+  P.push({ id: 'G1-899', title: 'Fiume, mare, lago e ruscello: le acque intorno a noi', stampa: ['Fiume, mare, lago e ruscello:', 'le acque intorno a noi'], but: 'Conoscere le acque intorno a noi e seguirne la strada fino al mare.', breve: 'Conoscere pozzanghera, ruscello, fiume, lago e mare.',
+    ins: ['Metti in ordine: comincia dall’acqua più piccola.', 'Come si chiama? Unisci la figura al nome.', 'Segui la foglia sull’acqua. Poi leggi e scegli.'],
+    goal: 'Il bambino nomina le acque e racconta la strada di una foglia dal ruscello al mare.',
+    how: 'Cercate insieme sulla mappa l’acqua più vicina alla scuola e dite il suo nome. Dopo la pioggia segnate con il gesso il bordo di una pozzanghera e tornate a guardarla dopo due ore.',
+    talk: 'Da dove viene l’acqua del ruscello?',
+    know: 'Il ruscello è piccolo e scorre; più ruscelli formano un fiume. Molti fiumi arrivano al mare, alcuni entrano in un lago o in un altro fiume. L’acqua del mare è salata; quella di fiumi e laghi è dolce, cioè non salata: non vuol dire che si può bere.',
+    safe: 'Vicino all’acqua si va soltanto con un adulto.',
+    lv: (lv, c) => {
+      const A = { p: ['weather/puddle', 'la pozzanghera'], r: ['2:back', 'il ruscello'], f: ['2:alv', 'il fiume'], l: ['2:sjo', 'il lago'], m: ['2:hav', 'il mare'] };
+      if (lv === 1) return [c.ordre('Comincia dalla più piccola. Scrivi 1, 2, 3.', [A.p, A.l, A.m], { min: 190, max: 240 }), c.dessine(c.un(['Disegna il mare con una barca.', 'Disegna una pozzanghera dopo la pioggia.', 'Disegna un lago con le anatre.', 'Disegna un fiume con un ponte.', 'Disegna che cosa vive nel mare.']), '', { min: 150, max: 280 }), c.ecris('Scrivi la parola: mare.', 1)];
+      if (lv === 2) return [c.relie('Come si chiama? Unisci.', Object.values(A).map(([f, t]) => [f, '', '', t]), 5, { min: 76, max: 92, lw: 230, rw: 280, figMax: 84 }), c.mots('Completa le frasi.', [[null, 'L’acqua del mare è …', 'salata'], [null, 'Sul lago va la …', 'barca'], [null, 'Dopo la pioggia mi metto gli …', 'stivali']], 2, { min: 46, max: 60 })];
+      return [c.ordre('La foglia viaggia sull’acqua. Dove passa? Scrivi 1, 2, 3.', [[A.r[0], 'nel ruscello'], [A.f[0], 'nel fiume'], [A.m[0], 'nel mare']], { min: 170, max: 200 }), c.q('Leggi e scegli. Segna con una X.', [['Quale acqua è salata?', 'il mare', ['il lago', 'il ruscello']], ['Quale acqua scorre?', 'il fiume', ['il lago', 'la pozzanghera']]], 2, {}), c.dessine('Disegna il viaggio della foglia.', '', { min: 82, max: 150 })];
+    } });
+
+  P.push({ id: 'G1-751', title: 'Latte, uova, lana, miele: di quale animale?', but: 'Collegare alcuni prodotti all’animale che li dà.', breve: 'Collegare latte, uova, lana e miele agli animali.',
+    ins: ['Che cosa ci dà? Unisci l’animale al suo prodotto.', 'Da che cosa nasce? Latte, lana o uovo: segna con una X.', 'La pecora ci dà due cose. Cerchia. Poi: viene da un animale?'],
+    goal: 'Il bambino racconta da dove arrivano alcuni cibi e un maglione.',
+    how: 'Portate un gomitolo di lana, un vasetto di miele chiuso, un guscio d’uovo vuoto. I bambini raccontano la strada: dalla pecora al maglione. Se qualcuno chiede della carne, rispondete con parole semplici e vere.',
+    talk: 'Che cosa mangiano le api in inverno?',
+    know: 'Mucca, capra e pecora danno il latte; con il latte si fanno formaggio, yogurt e burro. La lana si taglia una volta all’anno, di solito in primavera. Le api fanno il miele come scorta per l’inverno: l’apicoltore ne lascia abbastanza. Alcune famiglie scelgono di non mangiare certi cibi.',
+    safe: 'Prima di assaggiare qualcosa, controllate le allergie della classe.',
+    lv: (lv, c) => {
+      if (lv === 1) return [c.relie('Che cosa ci dà? Unisci.', c.vaih([[0, 1, 2, 3], [3, 0, 2, 1], [2, 3, 1, 0], [1, 2, 0, 3], [0, 3, 1, 2]]).map((i) => [['birds 2/hen', 'la gallina', 'At the Supermarket/egg', 'le uova'], ['@ape', 'l’ape', 'breakfast/honey', 'il miele'], ['@mucca', 'la mucca', 'breakfast/milk', 'il latte'], ['@pecora', 'la pecora', 'v:ull', 'la lana']][i]), 4, { min: 84, max: 106, lw: 290, rw: 270 }), c.dessine(c.un(['Disegna la mucca nel prato.', 'Disegna la gallina nel cortile.', 'Disegna un’ape sul fiore.', 'Disegna una pecora nel prato.', 'Disegna una fattoria.']), '', { min: 120, max: 210 }), c.ecris('Scrivi la parola: latte.', 1)];
+      if (lv === 2) return [c.tri('Da che cosa nasce? Segna con una X.', ['latte', 'lana', 'uovo'], [[['@formaggio', 'il formaggio'], ['@yogurt', 'lo yogurt'], ['@burro', 'il burro']], [['w:rodtroja', 'il maglione caldo'], ['su/gomitolo', 'il gomitolo'], ['2:ullvante', 'la muffola']], [['6:omelette', 'la frittata'], ['breakfast/fried_egg', 'l’occhio di bue']]], 6, { min: 60, max: 74 }), c.mots('Completa le frasi.', [[null, 'Le api fanno il …', 'miele'], [null, 'La gallina fa l’…', 'uovo'], [null, 'La mucca fa il …', 'latte']], 2, { min: 46, max: 58 })];
+      return [c.tocca('Che cosa ci dà la pecora? Cerchia due figure.', [['v:ull', 'la lana'], ['breakfast/milk', 'il latte']], [['At the Supermarket/egg', 'le uova'], ['breakfast/honey', 'il miele']], 2, 2, { min: 120, max: 146 }), c.tri('Questo cibo viene da un animale? Cerchia sì o no.', ['sì', 'no'], [[['@miele', 'il miele'], ['@formaggio', 'il formaggio'], ['@yogurt', 'lo yogurt']], [['@mela', 'la mela'], ['3:matolja', 'l’olio di oliva'], ['@patata', 'la patata']]], 4, { min: 56, max: 68 }), c.ecris('Scrivi una frase: La pecora …', 1, 'La pecora', 'per esempio: La pecora ci dà la lana e il latte.')];
+    } });
+  return P;
+};

@@ -13591,6 +13591,55 @@
    "strand": "Number & Operations in Base Ten",
    "code": "4.NBT.B.6 (the written division, class 3 in Italy)",
    "skill": "Divide a two- or three-digit number by a one-digit number in colonna: say how many times the divisor goes, write it in the quotient, multiply, subtract, bring down the next digit, write the 0 in the quotient when it is needed, and check with quotient × divisor + remainder"
+  },
+  {
+   "tp": "1:signals-of-my-body",
+   "grade": "1",
+   "strand": "Science — Human Body",
+   "code": "READINESS:signals-of-my-body",
+   "skill": "Read the signals of your own body (hunger, thirst, tiredness, pain, warmth, cold), say what to do and when to tell an adult"
+  },
+  {
+   "tp": "1:repair-school-things",
+   "grade": "1",
+   "strand": "Science — Materials",
+   "code": "READINESS:repair-school-things",
+   "skill": "Mend, protect and mark your own school things with the right tool and put the steps of a repair in order"
+  },
+  {
+   "tp": "1:cause-and-effect-in-time",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:cause-and-effect-in-time",
+   "skill": "Say why something happened (perché) and what follows from it (perciò), and keep cause and effect in order"
+  },
+  {
+   "tp": "1:carnival-masks",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:carnival-masks",
+   "skill": "Tell four Italian carnival masks by their costume and name the town each comes from"
+  },
+  {
+   "tp": "1:trojan-horse",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:trojan-horse",
+   "skill": "Retell the story of the Trojan horse in order and explain the trick"
+  },
+  {
+   "tp": "1:ulysses-and-polyphemus",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:ulysses-and-polyphemus",
+   "skill": "Retell how Ulysses left the cave of Polyphemus and tell cleverness from strength"
+  },
+  {
+   "tp": "1:aeneas-leaves-troy",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:aeneas-leaves-troy",
+   "skill": "Retell the journey of Aeneas from Troy to Lazio in order and say whom he takes along"
   }
  ]
 }

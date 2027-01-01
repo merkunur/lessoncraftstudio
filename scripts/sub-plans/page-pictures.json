@@ -342,6 +342,16 @@
    ],
    "words": []
   },
+  "abbinamenti-visivi-colazione-k057-5": {
+   "pictures": [
+    "apple",
+    "bacon",
+    "bagel",
+    "melon",
+    "strawberry"
+   ],
+   "words": []
+  },
   "abbinamenti-visivi-fiori-k057-2": {
    "pictures": [
     "forget-me-not",
@@ -359,6 +369,16 @@
     "robot",
     "sandbox",
     "swing"
+   ],
+   "words": []
+  },
+  "abbinamenti-visivi-professioni-k057-4": {
+   "pictures": [
+    "astronaut",
+    "author",
+    "librarian",
+    "singer",
+    "teacher"
    ],
    "words": []
   },
@@ -8743,6 +8763,27 @@
     "œufs"
    ]
   },
+  "carte-illustrate-k923-4": {
+   "pictures": [],
+   "words": [
+    "luna",
+    "mano",
+    "nuvola",
+    "pollice",
+    "spalle"
+   ]
+  },
+  "carte-illustrate-k923-5": {
+   "pictures": [],
+   "words": [
+    "luna",
+    "mano",
+    "nuvola",
+    "orecchie",
+    "pollice",
+    "spalle"
+   ]
+  },
   "cijfers-schrijven-dinosaurussen-k467-5": {
    "pictures": [
     "dimetrodon",
@@ -8791,6 +8832,30 @@
     "sunglasses"
    ],
    "words": []
+  },
+  "classificare-categorie-k744-3": {
+   "pictures": [
+    "bat",
+    "butterfly",
+    "dragon",
+    "fox",
+    "frog",
+    "snail",
+    "whale"
+   ],
+   "words": [
+    "balena",
+    "corona",
+    "farfalla",
+    "gatto",
+    "libri",
+    "libro",
+    "lumaca",
+    "occhiali",
+    "pipistrello",
+    "rana",
+    "volpe"
+   ]
   },
   "cloze-g1350": {
    "pictures": [
@@ -9278,6 +9343,43 @@
     "toothbrush"
    ],
    "words": []
+  },
+  "comprensione-del-testo-k742-4": {
+   "pictures": [
+    "boat",
+    "hat",
+    "kite",
+    "mouse",
+    "rooster"
+   ],
+   "words": [
+    "aquilone",
+    "barca",
+    "cappello",
+    "gallo",
+    "pecora",
+    "sole",
+    "topo"
+   ]
+  },
+  "comprensione-del-testo-k742-5": {
+   "pictures": [
+    "bed",
+    "boat",
+    "fox",
+    "hedgehog",
+    "scarf",
+    "squirrel"
+   ],
+   "words": [
+    "barca",
+    "cuscino",
+    "letto",
+    "riccio",
+    "sciarpa",
+    "scoiattolo",
+    "volpe"
+   ]
   },
   "compter-la-monnaie-desserts-et-sucreries-g2293-4": {
    "pictures": [
@@ -9949,6 +10051,160 @@
     "renard",
     "singe",
     "souris"
+   ]
+  },
+  "conoscenza-delle-lettere-k905-3": {
+   "pictures": [
+    "airplane",
+    "broom",
+    "bus",
+    "cake",
+    "car",
+    "chair",
+    "cup",
+    "door",
+    "hammer",
+    "moon"
+   ],
+   "words": [
+    "aereo",
+    "autobus",
+    "cuscino",
+    "libro",
+    "lingua",
+    "luna",
+    "martello",
+    "nave",
+    "nido",
+    "ottagono",
+    "pane",
+    "porta",
+    "scopa",
+    "sedia",
+    "tazza"
+   ]
+  },
+  "consapevolezza-fonologica-k232-2": {
+   "pictures": [
+    "cake",
+    "cow",
+    "door",
+    "drum",
+    "hammer",
+    "hat",
+    "kangaroo",
+    "kite",
+    "lemon",
+    "pumpkin"
+   ],
+   "words": []
+  },
+  "consapevolezza-fonologica-k908-3": {
+   "pictures": [
+    "apple",
+    "banana",
+    "bottle",
+    "candle",
+    "flower",
+    "frog",
+    "hand",
+    "leaf",
+    "lion",
+    "mouse",
+    "rose"
+   ],
+   "words": [
+    "banana",
+    "bottiglia",
+    "candela",
+    "fiore",
+    "leone",
+    "lingua",
+    "lupo",
+    "mano",
+    "mela",
+    "nuvola",
+    "orecchie",
+    "rana",
+    "robot",
+    "topo"
+   ]
+  },
+  "consapevolezza-fonologica-k908-4": {
+   "pictures": [
+    "apple",
+    "bottle",
+    "flower",
+    "hand",
+    "house",
+    "leaf",
+    "rocket",
+    "rose",
+    "sofa",
+    "vase",
+    "violin"
+   ],
+   "words": [
+    "bottiglia",
+    "divano",
+    "fiore",
+    "lingua",
+    "luna",
+    "mano",
+    "mela",
+    "naso",
+    "nuvola",
+    "orecchie",
+    "razzo",
+    "robot",
+    "vaso",
+    "violino"
+   ]
+  },
+  "consapevolezza-fonologica-k911-3": {
+   "pictures": [],
+   "words": [
+    "cane",
+    "luna",
+    "nuvola"
+   ]
+  },
+  "consapevolezza-fonologica-k911-4": {
+   "pictures": [],
+   "words": [
+    "luna",
+    "nuvola",
+    "pane",
+    "pesce"
+   ]
+  },
+  "consapevolezza-fonologica-k914-3": {
+   "pictures": [],
+   "words": [
+    "bocca",
+    "cane",
+    "gatto",
+    "luna",
+    "nave",
+    "nuvola",
+    "orecchie",
+    "pane",
+    "rana",
+    "rane"
+   ]
+  },
+  "consapevolezza-fonologica-k914-4": {
+   "pictures": [],
+   "words": [
+    "bocca",
+    "cane",
+    "luna",
+    "mano",
+    "nave",
+    "nuvola",
+    "orecchie",
+    "pane",
+    "rane"
    ]
   },
   "conscience-phonologique-g3051-3": {
@@ -15096,6 +15352,18 @@
    ],
    "words": []
   },
+  "discriminazione-visiva-abbigliamento-bn-k039-4": {
+   "pictures": [
+    "boots",
+    "coat",
+    "hat",
+    "mittens",
+    "necktie",
+    "shirt",
+    "smartwatch"
+   ],
+   "words": []
+  },
   "discriminazione-visiva-animali-k039": {
    "pictures": [
     "orangutan",
@@ -15105,6 +15373,46 @@
     "tiger",
     "whale",
     "woodpecker"
+   ],
+   "words": []
+  },
+  "discriminazione-visiva-aula-k044-3": {
+   "pictures": [
+    "clock",
+    "computer",
+    "crayon",
+    "pen"
+   ],
+   "words": []
+  },
+  "discriminazione-visiva-creature-della-foresta-k044-5": {
+   "pictures": [
+    "butterfly",
+    "cardinal",
+    "porcupine",
+    "weasel"
+   ],
+   "words": []
+  },
+  "discriminazione-visiva-forme-k044": {
+   "pictures": [
+    "cylinder",
+    "moon",
+    "parallelogram",
+    "pentagon"
+   ],
+   "words": []
+  },
+  "discriminazione-visiva-forme-k069": {
+   "pictures": [
+    "cylinder",
+    "heart",
+    "moon",
+    "parallelogram",
+    "pyramid",
+    "star",
+    "trapezoid",
+    "triangle"
    ],
    "words": []
   },
@@ -15118,6 +15426,51 @@
    ],
    "words": []
   },
+  "discriminazione-visiva-parti-del-corpo-k069-2": {
+   "pictures": [
+    "cheeks",
+    "forehead",
+    "hair",
+    "hand",
+    "heel",
+    "muscles",
+    "shoulder"
+   ],
+   "words": []
+  },
+  "discriminazione-visiva-rettili-e-anfibi-k039-5": {
+   "pictures": [
+    "frog",
+    "gecko",
+    "salamander",
+    "tortoise",
+    "turtle"
+   ],
+   "words": []
+  },
+  "discriminazione-visiva-uccelli-b-n-2-k039-6": {
+   "pictures": [
+    "chicken",
+    "flamingo",
+    "hummingbird",
+    "ostrich",
+    "rooster",
+    "swan"
+   ],
+   "words": []
+  },
+  "discriminazione-visiva-utensili-da-cucina-k069-6": {
+   "pictures": [
+    "cup",
+    "fork",
+    "grater",
+    "ladle",
+    "lid",
+    "peeler",
+    "tongs"
+   ],
+   "words": []
+  },
   "discriminazione-visiva-veicoli-bn-k039-2": {
    "pictures": [
     "airplane",
@@ -15128,6 +15481,148 @@
     "sailboat"
    ],
    "words": []
+  },
+  "discriminazione-visiva-vita-marina-bn-k044-2": {
+   "pictures": [
+    "orca",
+    "penguin",
+    "starfish",
+    "walrus"
+   ],
+   "words": []
+  },
+  "disegni-tratteggiati-k424": {
+   "pictures": [],
+   "words": [
+    "fiocco",
+    "girandola",
+    "lecca lecca",
+    "lumaca"
+   ]
+  },
+  "disegni-tratteggiati-k425": {
+   "pictures": [],
+   "words": [
+    "picnic"
+   ]
+  },
+  "disegni-tratteggiati-k430": {
+   "pictures": [],
+   "words": [
+    "cielo",
+    "razzo"
+   ]
+  },
+  "disegni-tratteggiati-k431-7": {
+   "pictures": [],
+   "words": [
+    "spiaggia"
+   ]
+  },
+  "disegno-guidato-k396-14": {
+   "pictures": [],
+   "words": [
+    "tartaruga"
+   ]
+  },
+  "disegno-guidato-k396-15": {
+   "pictures": [],
+   "words": [
+    "pinguino"
+   ]
+  },
+  "disegno-guidato-k396-16": {
+   "pictures": [],
+   "words": [
+    "anatra"
+   ]
+  },
+  "disegno-guidato-k396-17": {
+   "pictures": [],
+   "words": [
+    "cavallo"
+   ]
+  },
+  "disegno-guidato-k396-18": {
+   "pictures": [],
+   "words": [
+    "tamburo"
+   ]
+  },
+  "disegno-guidato-k401-10": {
+   "pictures": [],
+   "words": [
+    "pesce"
+   ]
+  },
+  "disegno-guidato-k401-11": {
+   "pictures": [],
+   "words": [
+    "fungo"
+   ]
+  },
+  "disegno-guidato-k401-8": {
+   "pictures": [],
+   "words": [
+    "procione"
+   ]
+  },
+  "disegno-guidato-k401-9": {
+   "pictures": [],
+   "words": [
+    "koala"
+   ]
+  },
+  "disegno-guidato-k402-10": {
+   "pictures": [],
+   "words": [
+    "matita"
+   ]
+  },
+  "disegno-guidato-k402-11": {
+   "pictures": [],
+   "words": [
+    "fungo",
+    "matita"
+   ]
+  },
+  "disegno-guidato-k402-8": {
+   "pictures": [],
+   "words": [
+    "matita",
+    "tamburo"
+   ]
+  },
+  "disegno-guidato-k402-9": {
+   "pictures": [],
+   "words": [
+    "matita",
+    "pellicano"
+   ]
+  },
+  "disegno-guidato-k403-10": {
+   "pictures": [],
+   "words": [
+    "cavalluccio marino"
+   ]
+  },
+  "disegno-guidato-k403-11": {
+   "pictures": [],
+   "words": [
+    "granchio"
+   ]
+  },
+  "disegno-guidato-k403-8": {
+   "pictures": [],
+   "words": [
+    "dinosauro"
+   ]
+  },
+  "disegno-guidato-k403-9": {
+   "pictures": [],
+   "words": [
+    "rinoceronte"
+   ]
   },
   "dit-ben-ik-k156-3": {
    "pictures": [],
@@ -15200,6 +15695,212 @@
   "division-med-rest-g3381-2": {
    "pictures": [],
    "words": []
+  },
+  "divisione-in-sillabe-k111-3": {
+   "pictures": [
+    "ant",
+    "book",
+    "cake",
+    "carrot",
+    "cat",
+    "frog",
+    "grapes",
+    "horse",
+    "lemon",
+    "moon",
+    "mouse",
+    "pear",
+    "snail",
+    "sun"
+   ],
+   "words": [
+    "carota",
+    "cavallo",
+    "dito",
+    "formica",
+    "gatto",
+    "gelato",
+    "libro",
+    "limone",
+    "lumaca",
+    "luna",
+    "mano",
+    "matita",
+    "mela",
+    "naso",
+    "nave",
+    "pane",
+    "pera",
+    "rana",
+    "sole",
+    "topo",
+    "uva"
+   ]
+  },
+  "divisione-in-sillabe-k111-4": {
+   "pictures": [
+    "apple",
+    "banana",
+    "dog",
+    "fish",
+    "frog",
+    "grapes",
+    "house",
+    "lemon",
+    "moon",
+    "mouse",
+    "rose",
+    "sun"
+   ],
+   "words": [
+    "banana",
+    "cane",
+    "dito",
+    "limone",
+    "luna",
+    "lupo",
+    "mano",
+    "matita",
+    "mela",
+    "naso",
+    "pane",
+    "pesce",
+    "rana",
+    "sole",
+    "topo",
+    "uva"
+   ]
+  },
+  "divisione-in-sillabe-k541-4": {
+   "pictures": [
+    "ant",
+    "book",
+    "cow",
+    "elephant",
+    "tortoise"
+   ],
+   "words": [
+    "elefante",
+    "formica",
+    "libro",
+    "mani",
+    "mucca",
+    "tartaruga"
+   ]
+  },
+  "divisione-in-sillabe-k541-5": {
+   "pictures": [
+    "bed",
+    "butterfly",
+    "lemon",
+    "tomato"
+   ],
+   "words": [
+    "farfalla",
+    "letto",
+    "limone",
+    "mani",
+    "pomodoro"
+   ]
+  },
+  "divisione-in-sillabe-k904-3": {
+   "pictures": [
+    "banana",
+    "elephant",
+    "ladybug",
+    "sun"
+   ],
+   "words": [
+    "banana",
+    "coccinella",
+    "elefante",
+    "giardino",
+    "mani",
+    "nave",
+    "sole"
+   ]
+  },
+  "divisione-in-sillabe-k904-4": {
+   "pictures": [
+    "bicycle",
+    "cat",
+    "ladybug",
+    "mouse",
+    "pencil"
+   ],
+   "words": [
+    "bicicletta",
+    "coccinella",
+    "gatto",
+    "gelato",
+    "giardino",
+    "mani",
+    "matita",
+    "topo"
+   ]
+  },
+  "divisione-in-sillabe-k904-5": {
+   "pictures": [
+    "carrot",
+    "elephant",
+    "moon"
+   ],
+   "words": [
+    "carota",
+    "elefante",
+    "giardino",
+    "luna",
+    "mani",
+    "nave",
+    "telefono"
+   ]
+  },
+  "divisione-in-sillabe-k912-3": {
+   "pictures": [
+    "cake",
+    "cat",
+    "dog",
+    "door",
+    "hand",
+    "moon",
+    "mouse",
+    "sun",
+    "vase"
+   ],
+   "words": [
+    "cane",
+    "gatto",
+    "luna",
+    "mano",
+    "naso",
+    "pane",
+    "porta",
+    "sole",
+    "topo",
+    "vaso"
+   ]
+  },
+  "divisione-in-sillabe-k912-4": {
+   "pictures": [
+    "dog",
+    "frog",
+    "hand",
+    "snowflake",
+    "sun",
+    "vase"
+   ],
+   "words": [
+    "cane",
+    "dito",
+    "mano",
+    "naso",
+    "nave",
+    "pane",
+    "rana",
+    "sole",
+    "topo",
+    "vaso"
+   ]
   },
   "dizaines-et-unites-g1563-3": {
    "pictures": [],
@@ -28581,6 +29282,58 @@
    "pictures": [],
    "words": []
   },
+  "gioco-delle-differenze-k397-11": {
+   "pictures": [],
+   "words": [
+    "tacchino"
+   ]
+  },
+  "gioco-delle-differenze-k397-12": {
+   "pictures": [],
+   "words": [
+    "tennis"
+   ]
+  },
+  "gioco-delle-differenze-k397-13": {
+   "pictures": [],
+   "words": [
+    "fiume",
+    "orso"
+   ]
+  },
+  "gioco-delle-differenze-k397-14": {
+   "pictures": [],
+   "words": [
+    "camper",
+    "lago"
+   ]
+  },
+  "gioco-delle-differenze-k397-16": {
+   "pictures": [],
+   "words": [
+    "criceto"
+   ]
+  },
+  "gioco-delle-differenze-k397-17": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k398": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k398-5": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k398-6": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k398-7": {
+   "pictures": [],
+   "words": []
+  },
   "gioco-delle-differenze-k399": {
    "pictures": [],
    "words": []
@@ -28593,7 +29346,31 @@
    "pictures": [],
    "words": []
   },
+  "gioco-delle-differenze-k399-12": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k399-13": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k399-14": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k399-15": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k399-16": {
+   "pictures": [],
+   "words": []
+  },
   "gioco-delle-differenze-k399-9": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-k400": {
    "pictures": [],
    "words": []
   },
@@ -36633,6 +37410,87 @@
     "bog"
    ]
   },
+  "i-cinque-sensi-k903-3": {
+   "pictures": [
+    "clock",
+    "drum",
+    "feather",
+    "guitar",
+    "leaf",
+    "pencil",
+    "piano",
+    "rug",
+    "sock",
+    "trumpet"
+   ],
+   "words": [
+    "bocca",
+    "calzino",
+    "cane",
+    "chitarra",
+    "forbici",
+    "gallo",
+    "lingua",
+    "luna",
+    "mani",
+    "matita",
+    "nuvola",
+    "occhi",
+    "orologio",
+    "pianoforte",
+    "piuma",
+    "tamburo",
+    "tappeto",
+    "tromba"
+   ]
+  },
+  "i-cinque-sensi-k924-3": {
+   "pictures": [],
+   "words": [
+    "consegna",
+    "consegne",
+    "ginocchia",
+    "ginocchio",
+    "mani",
+    "mano",
+    "nuvola",
+    "occhi",
+    "orecchie",
+    "piedi"
+   ]
+  },
+  "i-contrari-k930-3": {
+   "pictures": [],
+   "words": [
+    "luna",
+    "nuvola"
+   ]
+  },
+  "i-contrari-k930-4": {
+   "pictures": [],
+   "words": [
+    "luna",
+    "nuvola"
+   ]
+  },
+  "i-sinonimi-k935-3": {
+   "pictures": [
+    "baby",
+    "backpack",
+    "bus",
+    "cat",
+    "snowflake"
+   ],
+   "words": [
+    "autobus",
+    "gatto",
+    "mani",
+    "orsacchiotto",
+    "piede",
+    "piedi",
+    "zaino"
+   ]
+  },
   "images-sequentielles-g1092-3": {
    "pictures": [],
    "words": [
@@ -36844,6 +37702,72 @@
     "matita",
     "mela",
     "tazza"
+   ]
+  },
+  "indovina-la-parola-k928-4": {
+   "pictures": [
+    "backpack",
+    "book",
+    "clock",
+    "comb",
+    "flower",
+    "glass",
+    "jacket",
+    "moon",
+    "toothbrush",
+    "vase"
+   ],
+   "words": [
+    "bicchiere",
+    "busta",
+    "cestino",
+    "cuscino",
+    "denti",
+    "fiore",
+    "fiori",
+    "forbici",
+    "giacca",
+    "libro",
+    "luna",
+    "nuvola",
+    "orologio",
+    "pettine",
+    "spazzolino",
+    "vaso",
+    "zaino"
+   ]
+  },
+  "indovina-la-parola-k928-5": {
+   "pictures": [
+    "banana",
+    "bicycle",
+    "car",
+    "carrot",
+    "door",
+    "hammer",
+    "hat",
+    "key",
+    "lemon",
+    "pajamas",
+    "rug",
+    "umbrella"
+   ],
+   "words": [
+    "banana",
+    "bicicletta",
+    "cappello",
+    "carota",
+    "cuscino",
+    "letto",
+    "limone",
+    "luna",
+    "martello",
+    "nuvola",
+    "ombrello",
+    "pigiama",
+    "porta",
+    "tappeto",
+    "testa"
    ]
   },
   "indsaet-det-rigtige-ord-g1350-4": {
@@ -48511,6 +49435,26 @@
     "siili"
    ]
   },
+  "labirinti-animali-k242": {
+   "pictures": [
+    "raccoon",
+    "tiger"
+   ],
+   "words": []
+  },
+  "labirinti-frutta-k242": {
+   "pictures": [
+    "cranberry"
+   ],
+   "words": []
+  },
+  "labirinti-giocattoli-k242": {
+   "pictures": [
+    "robot",
+    "sandbox"
+   ],
+   "words": []
+  },
   "labyrinter-djur-k242": {
    "pictures": [
     "raccoon",
@@ -56489,6 +57433,50 @@
     "épaule"
    ]
   },
+  "le-domande-della-frase-k083-3": {
+   "pictures": [],
+   "words": [
+    "fiori",
+    "guanti",
+    "luna"
+   ]
+  },
+  "le-domande-della-frase-k083-4": {
+   "pictures": [],
+   "words": [
+    "borse",
+    "cane",
+    "nuvola",
+    "porta"
+   ]
+  },
+  "le-domande-della-frase-k927-3": {
+   "pictures": [
+    "angry",
+    "book",
+    "happy",
+    "hat",
+    "moon",
+    "sad",
+    "snowflake",
+    "sun",
+    "teacher",
+    "tooth"
+   ],
+   "words": [
+    "cappello",
+    "dente",
+    "dita",
+    "finestra",
+    "libro",
+    "luna",
+    "mano",
+    "mela",
+    "pollice",
+    "sole",
+    "spiaggia"
+   ]
+  },
   "le-ou-la-fleurs-k306-5": {
    "pictures": [
     "lavender",
@@ -58623,6 +59611,35 @@
    "pictures": [],
    "words": [
     "orologio"
+   ]
+  },
+  "leggi-e-colora-k933-3": {
+   "pictures": [],
+   "words": [
+    "autunno",
+    "berretto",
+    "consegna",
+    "consegne",
+    "giacca",
+    "maglione",
+    "matita",
+    "muffole",
+    "sciarpa",
+    "stivali",
+    "vestiti"
+   ]
+  },
+  "leggi-ed-esegui-k947-3": {
+   "pictures": [],
+   "words": [
+    "bocca",
+    "coltello",
+    "gatto",
+    "mani",
+    "naso",
+    "occhi",
+    "orecchie",
+    "uva"
    ]
   },
   "leren-tekenen-g1416": {
@@ -63760,12 +64777,28 @@
    ],
    "words": []
   },
+  "logica-visiva-campeggio-k068-4": {
+   "pictures": [
+    "campfire",
+    "compass"
+   ],
+   "words": []
+  },
   "logica-visiva-cibo-bn-3-k068-3": {
    "pictures": [
     "bread",
     "croissant",
     "glass",
     "popcorn"
+   ],
+   "words": []
+  },
+  "logica-visiva-colori-k068-6": {
+   "pictures": [
+    "black",
+    "brown",
+    "orange",
+    "red"
    ],
    "words": []
   },
@@ -63803,12 +64836,30 @@
    ],
    "words": []
   },
+  "logica-visiva-forme-k068": {
+   "pictures": [
+    "cube",
+    "pentagon",
+    "sphere",
+    "square"
+   ],
+   "words": []
+  },
   "logica-visiva-giocattoli-k068": {
    "pictures": [
     "bucket",
     "doll",
     "skateboard",
     "swing"
+   ],
+   "words": []
+  },
+  "logica-visiva-natura-bn-k068-5": {
+   "pictures": [
+    "bird",
+    "droplet",
+    "ladybug",
+    "rain"
    ],
    "words": []
   },
@@ -81071,6 +82122,76 @@
    ],
    "words": []
   },
+  "nomi-alterati-k915-3": {
+   "pictures": [
+    "dog",
+    "door",
+    "flower",
+    "foot",
+    "fork",
+    "grapes",
+    "hammer",
+    "hand",
+    "house",
+    "key",
+    "moon",
+    "plate",
+    "sun"
+   ],
+   "words": [
+    "asciugamano",
+    "cane",
+    "fiore",
+    "forchetta",
+    "girasole",
+    "luna",
+    "mani",
+    "mano",
+    "martello",
+    "noci",
+    "nuvola",
+    "piatto",
+    "piede",
+    "porta",
+    "schiaccianoci",
+    "sole",
+    "uva"
+   ]
+  },
+  "nomi-alterati-k915-4": {
+   "pictures": [
+    "bed",
+    "bottle",
+    "cat",
+    "chair",
+    "fork",
+    "glass",
+    "hand",
+    "plate",
+    "scarf",
+    "sun"
+   ],
+   "words": [
+    "asciugamano",
+    "bicchiere",
+    "bottiglia",
+    "collo",
+    "cuscino",
+    "forchetta",
+    "gatto",
+    "letto",
+    "luna",
+    "mani",
+    "mano",
+    "nuvola",
+    "piatto",
+    "pioggia",
+    "porta",
+    "sciarpa",
+    "sedia",
+    "sole"
+   ]
+  },
   "number-bonds-k243": {
    "pictures": [],
    "words": []
@@ -86262,6 +87383,152 @@
    ],
    "words": []
   },
+  "parole-in-rima-k187-4": {
+   "pictures": [
+    "apple",
+    "banana",
+    "hand",
+    "house",
+    "lemon",
+    "orange",
+    "pencil"
+   ],
+   "words": [
+    "arancia",
+    "banana",
+    "cucire",
+    "drago",
+    "formica",
+    "fungo",
+    "lago",
+    "leone",
+    "limone",
+    "mano",
+    "matita",
+    "mela",
+    "nave",
+    "nuvola",
+    "rana",
+    "sedia",
+    "zucca"
+   ]
+  },
+  "parole-in-rima-k187-5": {
+   "pictures": [
+    "cat",
+    "cow",
+    "fork",
+    "leaf",
+    "pot",
+    "tent",
+    "whale"
+   ],
+   "words": [
+    "balena",
+    "cielo",
+    "cuoco",
+    "farfalla",
+    "forchetta",
+    "gallina",
+    "gatto",
+    "luna",
+    "mucca",
+    "nuvola",
+    "padella",
+    "pentola",
+    "pinguino",
+    "pulcino",
+    "scarpa",
+    "tenda",
+    "violino"
+   ]
+  },
+  "parole-in-rima-k538-3": {
+   "pictures": [
+    "cat",
+    "fish",
+    "frog",
+    "hat",
+    "lemon",
+    "lion",
+    "mouse",
+    "plate",
+    "ring",
+    "star",
+    "tooth"
+   ],
+   "words": [
+    "cappello",
+    "dente",
+    "gatto",
+    "leone",
+    "limone",
+    "luna",
+    "lupo",
+    "nave",
+    "nuvola",
+    "padella",
+    "pesce",
+    "piatto",
+    "rana",
+    "serpente",
+    "topo"
+   ]
+  },
+  "parole-in-rima-k538-4": {
+   "pictures": [
+    "banana",
+    "cat",
+    "flower",
+    "frog",
+    "hand",
+    "heart",
+    "key",
+    "mouse",
+    "pear",
+    "plate",
+    "sofa",
+    "sun"
+   ],
+   "words": [
+    "banana",
+    "divano",
+    "fiore",
+    "gatto",
+    "luna",
+    "lupo",
+    "mano",
+    "naso",
+    "nave",
+    "nuvola",
+    "pera",
+    "piatto",
+    "rana",
+    "sole",
+    "topo"
+   ]
+  },
+  "parole-in-rima-k910-3": {
+   "pictures": [],
+   "words": [
+    "lingua",
+    "luna",
+    "mani",
+    "nuvola",
+    "pane",
+    "rana",
+    "sole"
+   ]
+  },
+  "parole-in-rima-k910-4": {
+   "pictures": [],
+   "words": [
+    "lingua",
+    "luna",
+    "mani",
+    "nuvola"
+   ]
+  },
   "partall-og-oddetall-g2352-2": {
    "pictures": [],
    "words": []
@@ -87080,6 +88347,62 @@
     "zucca"
    ]
   },
+  "percorsi-e-labirinti-k405-17": {
+   "pictures": [
+    "ice",
+    "seal",
+    "walrus"
+   ],
+   "words": [
+    "foca"
+   ]
+  },
+  "percorsi-e-labirinti-k405-18": {
+   "pictures": [
+    "frog",
+    "mailbox",
+    "umbrella"
+   ],
+   "words": [
+    "postino"
+   ]
+  },
+  "percorsi-e-labirinti-k405-19": {
+   "pictures": [
+    "boat",
+    "fish",
+    "lighthouse",
+    "sailboat",
+    "seagull"
+   ],
+   "words": [
+    "gabbiano",
+    "pesce"
+   ]
+  },
+  "percorsi-e-labirinti-k405-20": {
+   "pictures": [
+    "farmer",
+    "rooster",
+    "scarecrow",
+    "tractor"
+   ],
+   "words": [
+    "trattore"
+   ]
+  },
+  "percorsi-e-labirinti-k405-21": {
+   "pictures": [
+    "cupcake",
+    "donut",
+    "lollipop",
+    "robot"
+   ],
+   "words": [
+    "gelato",
+    "robot"
+   ]
+  },
   "percorsi-e-labirinti-k406": {
    "pictures": [
     "butterfly",
@@ -87098,6 +88421,71 @@
    ],
    "words": [
     "latte"
+   ]
+  },
+  "percorsi-e-labirinti-k406-7": {
+   "pictures": [
+    "hat",
+    "penguin",
+    "sled",
+    "snowflake",
+    "snowman"
+   ],
+   "words": [
+    "pinguino",
+    "pupazzo di neve"
+   ]
+  },
+  "percorsi-e-labirinti-k407-7": {
+   "pictures": [
+    "duck",
+    "sandcastle",
+    "sunglasses"
+   ],
+   "words": [
+    "anatra",
+    "fiume",
+    "pallone da spiaggia"
+   ]
+  },
+  "percorsi-e-labirinti-k407-8": {
+   "pictures": [
+    "dragonfly",
+    "frog",
+    "kingfisher",
+    "snail",
+    "turtle"
+   ],
+   "words": [
+    "fiume",
+    "rana",
+    "tartaruga"
+   ]
+  },
+  "percorsi-e-labirinti-k407-9": {
+   "pictures": [
+    "fence",
+    "house"
+   ],
+   "words": [
+    "barca",
+    "porta"
+   ]
+  },
+  "percorsi-e-labirinti-k413": {
+   "pictures": [
+    "boat",
+    "bucket",
+    "crab",
+    "fish",
+    "parasol",
+    "sandcastle",
+    "starfish"
+   ],
+   "words": [
+    "castello di sabbia",
+    "granchio",
+    "spiaggia"
    ]
   },
   "perhe-ja-sukulaiset-g1385-5": {
@@ -90360,6 +91748,52 @@
     "chat",
     "cuisine",
     "infirmière"
+   ]
+  },
+  "pregrafismo-abbigliamento-bn-k246-2": {
+   "pictures": [
+    "cap",
+    "hat",
+    "necktie",
+    "sunglasses"
+   ],
+   "words": [
+    "matita"
+   ]
+  },
+  "pregrafismo-animali-dello-zoo-bn-k385-3": {
+   "pictures": [
+    "fox",
+    "monkey",
+    "porcupine",
+    "rhinoceros",
+    "snake"
+   ],
+   "words": [
+    "matita"
+   ]
+  },
+  "pregrafismo-fattoria-bn-k245-2": {
+   "pictures": [
+    "cow",
+    "horse",
+    "rabbit",
+    "sheep"
+   ],
+   "words": [
+    "matita",
+    "onde"
+   ]
+  },
+  "pregrafismo-spazio-bn-k386": {
+   "pictures": [
+    "earth",
+    "meteor",
+    "rocket",
+    "ufo"
+   ],
+   "words": [
+    "matita"
    ]
   },
   "prick-till-prick-g1294": {
@@ -98541,6 +99975,10 @@
    "words": []
   },
   "riproduzione-sui-quadretti-k286-3": {
+   "pictures": [],
+   "words": []
+  },
+  "riproduzione-sui-quadretti-k286-6": {
    "pictures": [],
    "words": []
   },
@@ -116883,6 +118321,79 @@
     "sugekopper"
    ]
   },
+  "storie-in-sequenza-k379-4": {
+   "pictures": [],
+   "words": []
+  },
+  "storie-in-sequenza-k940-3": {
+   "pictures": [
+    "dog",
+    "oven"
+   ],
+   "words": [
+    "biscotti",
+    "bocca",
+    "calcio",
+    "cane",
+    "canna da pesca",
+    "cucina",
+    "divano",
+    "dottore",
+    "forno",
+    "frigorifero",
+    "lago",
+    "mela",
+    "porta",
+    "profumo",
+    "rami",
+    "salvagenti",
+    "tavolo"
+   ]
+  },
+  "storie-in-sequenza-k940-4": {
+   "pictures": [
+    "boots"
+   ],
+   "words": [
+    "calcio",
+    "cucina",
+    "frigorifero",
+    "gelato",
+    "impermeabile",
+    "luna",
+    "mela",
+    "rami",
+    "razzo",
+    "sole",
+    "spiaggia",
+    "stivali",
+    "telefono"
+   ]
+  },
+  "storie-in-sequenza-k941-3": {
+   "pictures": [],
+   "words": [
+    "camino",
+    "forbici",
+    "lupo"
+   ]
+  },
+  "storie-in-sequenza-k942-3": {
+   "pictures": [],
+   "words": [
+    "muffola",
+    "slitta"
+   ]
+  },
+  "storie-in-sequenza-k942-4": {
+   "pictures": [
+    "blocks"
+   ],
+   "words": [
+    "calcio",
+    "porta"
+   ]
+  },
   "stort-bogstav-og-punktum-frugter-sh-g2274-6": {
    "pictures": [
     "apple",
@@ -117317,6 +118828,48 @@
    "words": [
     "feuille",
     "œuf"
+   ]
+  },
+  "suoni-iniziali-k535-3": {
+   "pictures": [
+    "book",
+    "butterfly",
+    "hand",
+    "sofa",
+    "tooth",
+    "vase",
+    "violin"
+   ],
+   "words": [
+    "dente",
+    "divano",
+    "farfalla",
+    "libro",
+    "lupo",
+    "mano",
+    "serpente",
+    "vaso",
+    "violino"
+   ]
+  },
+  "suoni-iniziali-k535-4": {
+   "pictures": [
+    "book",
+    "drum",
+    "mouse",
+    "potato",
+    "table",
+    "tooth"
+   ],
+   "words": [
+    "dente",
+    "libro",
+    "lupo",
+    "patata",
+    "serpente",
+    "tamburo",
+    "tavolo",
+    "topo"
    ]
   },
   "syllable-reading-g1332": {
@@ -131589,6 +133142,126 @@
   "vlakke-figuren-k372-6": {
    "pictures": [],
    "words": []
+  },
+  "vocabolario-illustrato-k121-3": {
+   "pictures": [
+    "apple",
+    "boots",
+    "crown",
+    "pig",
+    "pot",
+    "pumpkin"
+   ],
+   "words": [
+    "camino",
+    "carrozza",
+    "gatto",
+    "lupo",
+    "piedi",
+    "porta",
+    "scatola",
+    "stivali",
+    "testa",
+    "zucca"
+   ]
+  },
+  "vocabolario-illustrato-k235-3": {
+   "pictures": [
+    "airplane",
+    "apple",
+    "avocado",
+    "bicycle",
+    "blackberry",
+    "camel"
+   ],
+   "words": []
+  },
+  "vocabolario-illustrato-k909-3": {
+   "pictures": [
+    "book",
+    "construction-crane",
+    "dice",
+    "drum",
+    "key"
+   ],
+   "words": [
+    "bocca",
+    "cacciavite",
+    "gelato",
+    "gru",
+    "lampada",
+    "lingua",
+    "lingue",
+    "nuvola",
+    "piuma",
+    "presa",
+    "scarpa",
+    "uccello",
+    "vite"
+   ]
+  },
+  "vocabolario-illustrato-k909-4": {
+   "pictures": [
+    "apple",
+    "bottle",
+    "construction-crane",
+    "dice",
+    "drum",
+    "feather",
+    "giraffe",
+    "pen"
+   ],
+   "words": [
+    "autunno",
+    "bottiglia",
+    "collo",
+    "gru",
+    "lingue",
+    "luna",
+    "penna",
+    "piuma",
+    "scarpa",
+    "uccello",
+    "uva",
+    "vite"
+   ]
+  },
+  "vocabolario-illustrato-k926-3": {
+   "pictures": [
+    "bicycle",
+    "cat",
+    "pot",
+    "snail"
+   ],
+   "words": [
+    "bicicletta",
+    "cane",
+    "gatto",
+    "giardino",
+    "lumaca",
+    "pentola",
+    "pozzanghera",
+    "pulcino"
+   ]
+  },
+  "vocabolario-illustrato-k926-4": {
+   "pictures": [
+    "dog",
+    "fox",
+    "scarf",
+    "squirrel"
+   ],
+   "words": [
+    "cane",
+    "collo",
+    "giardino",
+    "letto",
+    "piuma",
+    "scarpe",
+    "sciarpa",
+    "scoiattolo",
+    "volpe"
+   ]
   },
   "vocabulaire-en-images-g2651": {
    "pictures": [],

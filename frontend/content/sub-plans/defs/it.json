@@ -1634,6 +1634,1693 @@
      "together": "Applauso di fine anno: scegliete insieme un numero tra 10 e 20. La classe fa esattamente quel numero di battiti, prima pianissimo e poi sempre più forte. L’ultimo è per tutti."
     }
    ]
+  },
+  {
+   "id": "ititak-early",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-autunno",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: autunno",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, autunno",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Il nome che rotola: seduti in cerchio sul tappeto, fate rotolare una palla morbida. Chi la riceve dice il suo nome e la fa rotolare a un altro. Al secondo giro si dice il nome di chi la riceverà. Chi preferisce non parlare la fa solo rotolare."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:talk-rules",
+     "type": "K-923",
+     "pause": "Tutti in piedi: camminate piano per la stanza senza toccare nessuno. Quando batti le mani, statue. Tre volte, poi si torna al tavolo."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "spare": true,
+     "together": "Il libro del cerchio: fai scegliere tra due libri con le figure e leggine uno. Fermati due volte: «Che cosa vedete?» Alla fine ognuno indica la pagina che gli è piaciuta."
+    }
+   ]
+  },
+  {
+   "id": "ititak-middle",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-inverno",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: inverno",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, inverno",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Che cosa manca? Metti cinque cose della sezione su un vassoio e dite insieme i nomi. Coprile con un fazzoletto, togline una di nascosto e scopri: che cosa manca? Alla terza volta la nasconde un bambino."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:finish-the-rhyme",
+     "type": "K-187",
+     "pause": "Fate finta di salire una scala alta: ginocchia su, braccia che tirano. In cima guardate il panorama e scendete piano."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-who-where",
+     "type": "K-742"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "spare": true,
+     "together": "La storia a voce bassa: racconta una storia corta sempre più piano, così tutti ascoltano sempre meglio. All’ultima frase muovi soltanto la bocca: che cosa hai detto?"
+    }
+   ]
+  },
+  {
+   "id": "ititak-late",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-primavera",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: primavera",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, primavera",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Il sacchetto degli indizi: nascondi in un sacchetto di stoffa una cosa comune, senza punte. Dai tre indizi: com’è, dove si usa, a che cosa serve. Chi ha capito aspetta il terzo indizio con la mano sulla testa. Poi il sacchetto passa a un bambino."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928",
+     "pause": "Fate i semi: accucciati, piccoli. Poi spunta un braccio, l’altro, e crescete fino in punta di piedi. Un respiro lungo e ci si siede."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-541"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "spare": true,
+     "together": "Il grazie del cerchio: ognuno guarda un compagno e gli dice una cosa bella fatta insieme oggi: «Mi hai passato la colla». Comincia tu. Chi non vuole dirlo fa un cenno."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-1",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-1",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 1",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 1",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-14",
+     "title": "Come disegnare una tartaruga passo dopo passo",
+     "spare": true,
+     "together": "Mi chiamo e mi muovo: comincia tu: «Mi chiamo… e faccio così», e muovi le spalle. Tutti salutano e ripetono il gesto. Poi tocca al bambino accanto. Chi vuole solo il gesto fa solo il gesto."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:talk-rules",
+     "type": "K-923",
+     "pause": "Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Aiuta il pinguino ad arrivare al pupazzo di neve"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "La stessa canzone, tre volte: «Quale canzone sapete tutti?» Cantatela seduti, poi in piedi, poi sussurrando mentre andate a prendere le scarpe o la giacca."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-2",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-2",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 2",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 2",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-11",
+     "title": "Trova le 3 grandi differenze: Tacchino in fattoria",
+     "spare": true,
+     "together": "Si alza chi…: «Si alza chi ha qualcosa di blu addosso. Si alza chi oggi ha bevuto l’acqua.» Dopo qualche frase tua, sono i bambini a dirne una. Di’ solo cose che si vedono o che sono successe a scuola."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:voice-that-fits",
+     "type": "K-930",
+     "pause": "Scuotete le mani, i gomiti, le spalle. Poi fermi: si sente il cuore?"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Il gomitolo: seduti in cerchio, chi tiene il gomitolo di lana dice una cosa che ha fatto stamattina a scuola e lo fa rotolare. Alla fine guardate la ragnatela e riavvolgetela insieme."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-3",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-3",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 3",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 3",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "-k401-8",
+     "title": "Disegna un procione partendo da forme semplici",
+     "spare": true,
+     "together": "Il bastone della parola: chi tiene in mano un pennello grande parla, gli altri ascoltano. La domanda è facile: quale gioco della sezione ti piace? Il pennello passa anche a chi risponde soltanto indicando."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:listening-to-noises",
+     "type": "K-903",
+     "pause": "Fate gli alberi: i piedi sono radici, le braccia sono rami nel vento. Il vento si calma e vi sedete."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Aiuta l'anatra a nuotare fino al pallone da spiaggia"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Leggere con i gesti: leggi una pagina di un libro che conoscono. A ogni animale che nomini, tutti ne fanno il movimento restando seduti."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-4",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-4",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 4",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 4",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Voce di topo, voce di orso: dite tutti «Buongiorno, sezione!» piano piano, poi normale, poi forte una volta sola. Mostra una mano bassa, a metà o in alto: la voce segue la mano. Poi la mano la muove un bambino."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:whole-body-listening",
+     "type": "K-924",
+     "pause": "Saltate cinque volte, leggeri come gatti. Nessuno deve sentirvi atterrare."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:listen-and-follow-directions",
+     "type": "K-933"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "La pioggia delle mani: strofinate le mani, poi battete due dita, poi tutta la mano sulle gambe. Il temporale arriva e se ne va: fatelo al contrario, fino al silenzio."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-5",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-5",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 5",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 5",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "-k402-8",
+     "title": "Disegno guidato: ripassa e poi disegna un tamburo",
+     "spare": true,
+     "together": "Orecchie al lavoro: mezzo minuto a occhi chiusi. Che cosa si sente? Una sedia, un passo, un uccello. Fate l’elenco sulle dita. Poi un bambino dietro di te fa un rumore con una cosa della sezione e gli altri indovinano."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-or-different-words",
+     "type": "K-914",
+     "pause": "Girate le spalle avanti e indietro, poi fate una smorfia con tutta la faccia."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:talk-rules",
+     "type": "K-923"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta la foca ad arrivare al buco nel ghiaccio",
+     "spare": true,
+     "together": "Il rumore più piccolo: chi sa fare il rumore più piccolo del mondo? Uno alla volta, gli altri a occhi chiusi. Alla fine un minuto di silenzio e una pagina di un libro."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-6",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-6",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 6",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 6",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "spare": true,
+     "together": "Il telefono senza fili, corto: in fila da cinque, il primo dice una parola all’orecchio del secondo e così via. L’ultimo la dice forte. È cambiata? Si ride e si riprova con un’altra parola."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-232",
+     "pause": "Remate seduti per terra, avanti e indietro, contando fino a dieci tutti insieme."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:voice-that-fits",
+     "type": "K-930"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Come stava questa parola? Ripensate alla mattina: quale parola avete detto tante volte? Ditela allegra, stanca, misteriosa. Poi mettete insieme a posto i fogli."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-7",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-7",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 7",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 7",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "-k403-8",
+     "title": "Completa il disegno di un dinosauro",
+     "spare": true,
+     "together": "Fai due cose: «Tocca il naso e poi il ginocchio.» «Gira su te stesso e poi siediti.» Di’ ogni consegna una volta sola, senza fretta. Dopo qualche giro le consegne le inventano i bambini e le esegui anche tu."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910",
+     "pause": "In piedi! Allungatevi verso il soffitto, poi fatevi piccoli come un sasso. Tre volte, e ci si siede piano."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Il massaggio del tempo: seduti in fila, con le dita sulla schiena di chi sta davanti fate sole, vento e pioggia leggera. Prima si chiede: «Va bene se ti tocco la schiena?» Chi preferisce lo fa sulle proprie gambe."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-8",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-8",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 8",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 8",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-12",
+     "title": "Trova le 3 grandi differenze: Tennis al parco",
+     "spare": true,
+     "together": "Braccia in rima: di’ due parole. Se fanno rima si alzano le braccia, se non fanno rima restano sulle ginocchia. «Vento – cento.» «Vento – foglia.» «Rametto – sacchetto.» Sei coppie bastano."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:finish-the-rhyme",
+     "type": "K-187",
+     "pause": "Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-who-where",
+     "type": "K-742"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-242",
+     "spare": true,
+     "together": "Le foglie cadono: ogni bambino è una foglia sul ramo. Quando soffi piano, uno alla volta scendono fino a sdraiarsi sul tappeto. Quando tutti sono a terra leggi una pagina."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-9",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-9",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 9",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 9",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-15",
+     "title": "Come disegnare un pinguino passo dopo passo",
+     "spare": true,
+     "together": "Una filastrocca che sapete già: «Quale filastrocca mi insegnate?» I bambini te la dicono, anche con i gesti. Poi ripetetela sottovoce, poi camminando, poi lentissima come tartarughe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:same-or-different-words",
+     "type": "K-914",
+     "pause": "Scuotete le mani, i gomiti, le spalle. Poi fermi: si sente il cuore?"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "La filastrocca bucata: di’ una filastrocca che conoscono e lascia fuori l’ultima parola di ogni verso. La dicono loro. Poi scambiatevi le parti."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-10",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-10",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 10",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 10",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Vedo, vedo: «Vedo una cosa rotonda che sta sul muro.» I bambini cercano con gli occhi e indovinano. Dai sempre due indizi. Poi il gioco lo guida chi ne ha voglia."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-538",
+     "title": "Quale non fa rima? Trova l’intruso",
+     "pause": "Fate gli alberi: i piedi sono radici, le braccia sono rami nel vento. Il vento si calma e vi sedete."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Prima della nanna dell’orso: racconta che l’orso va in letargo e saluta tutti. Ogni bambino gli dice buonanotte a modo suo, anche in un’altra lingua."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-11",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-11",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 11",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 11",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "-k401-9",
+     "title": "Disegna un koala partendo da forme semplici",
+     "spare": true,
+     "together": "Il libro coperto: prendi un libro con le figure e nascondi la copertina con la mano. Scoprine un pezzetto alla volta. Chi sarà? Dove siamo? Leggetelo poi alla fine della giornata."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910",
+     "pause": "Saltate cinque volte, leggeri come gatti. Nessuno deve sentirvi atterrare."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il postino ad arrivare alla cassetta delle lettere",
+     "spare": true,
+     "together": "La fine giusta: leggi una storia corta e fermati prima della fine. Tre bambini dicono come potrebbe finire. Poi leggi la fine del libro: anche quella è soltanto una delle fini possibili."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-12",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-12",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 12",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 12",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "spare": true,
+     "together": "Una storia con tre cose: prendi un cucchiaio, un cappello e una scatola. Comincia tu: «C’era una volta un cucchiaio che non voleva dormire…» Ogni bambino aggiunge una frase. Devono entrare tutte e tre le cose."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "pause": "Girate le spalle avanti e indietro, poi fate una smorfia con tutta la faccia."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:problem-and-solution",
+     "type": "K-942"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Lo spettacolo delle ombre: con la luce di una finestra o di una lampada fate le ombre con le mani sul muro. Un uccello, un cane. Che cosa si dicono?"
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-13",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-13",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 13",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 13",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "-k402-9",
+     "title": "Disegno guidato: ripassa e poi disegna un pellicano",
+     "spare": true,
+     "together": "La statua della storia: di’ una frase di una storia, «Il lupo cammina piano nel bosco», e tutti la mostrano con il corpo, poi si fermano come statue. Fatene cinque. Le ultime due le inventano i bambini."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:finish-the-rhyme",
+     "type": "K-187",
+     "pause": "Remate seduti per terra, avanti e indietro, contando fino a dieci tutti insieme."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "La parola della settimana: scegliete insieme una parola bella sentita in un libro. Ditela a tempo, poi usatela mentre vi preparate a uscire."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-14",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-14",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 14",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 14",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-13",
+     "title": "Trova le 3 grandi differenze: Orso sul fiume",
+     "spare": true,
+     "together": "I nomi a passi: di’ un nome della sezione e camminate un passo per ogni pezzetto: Tom-ma-so, tre passi. Quale nome vi porta più lontano? Va bene anche il tuo."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-541",
+     "title": "Batti le mani: quante volte?",
+     "pause": "In piedi! Allungatevi verso il soffitto, poi fatevi piccoli come un sasso. Tre volte, e ci si siede piano."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-242",
+     "spare": true,
+     "together": "La fila delle sillabe: per andare a lavarvi le mani, chiama i bambini con il nome a pezzetti: «So… fi… a!» Chi si riconosce si alza."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-15",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-15",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 15",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 15",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "-k403-9",
+     "title": "Completa il disegno di un rinoceronte",
+     "spare": true,
+     "together": "Il trenino delle parole: di’ «merenda». Il bambino accanto dice una parola che c’entra: «banana». Quello dopo ne dice una che c’entra con banana. Se il trenino si ferma, tutti fanno «ciuf» e si riparte."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:pre-writing-strokes",
+     "type": "K-425"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "pause": "Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Raccontare all’indietro: che cosa abbiamo fatto per ultimo? E prima? E prima ancora? Tornate indietro fino al buongiorno, con un dito per ogni cosa."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-16",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-16",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 16",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 16",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Il cesto dei pezzetti: metti in un cestino cinque cose della sezione. Un bambino ne prende una, tutti ne dicono il nome e lo battono sulle ginocchia. Poi le cose si mettono in fila, dalla parola più corta alla più lunga."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912",
+     "pause": "Scuotete le mani, i gomiti, le spalle. Poi fermi: si sente il cuore?"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-who-where",
+     "type": "K-742"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "La soluzione: racconta un piccolo problema: la scatola delle matite non si chiude più. Raccogliete tre soluzioni. Quale si può provare davvero, adesso?"
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-17",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-17",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 17",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 17",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-16",
+     "title": "Come disegnare un'anatra passo dopo passo",
+     "spare": true,
+     "together": "Disegni nell’aria: con il dito tutti disegnano nell’aria un cerchio, una riga in piedi, una scala. Poi uno disegna e gli altri dicono che cosa hanno visto. Il disegno più piccolo si fa con la punta del naso."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:pre-writing-strokes",
+     "type": "K-386"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:how-many-words",
+     "type": "K-911",
+     "pause": "Fate gli alberi: i piedi sono radici, le braccia sono rami nel vento. Il vento si calma e vi sedete."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il gabbiano ad arrivare al pesce",
+     "spare": true,
+     "together": "Scrivere sulla schiena: a coppie, uno disegna con il dito sulla schiena dell’altro un cerchio o una riga. L’altro dice che cosa ha sentito. Chi non vuole usa il palmo della mano."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-18",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-18",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 18",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 18",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "spare": true,
+     "together": "La frase che cresce: «Il gatto dorme.» Il bambino accanto ripete e aggiunge una parola: «Il gatto dorme piano.» Quando la frase è troppo lunga per tutti, si batte le mani e se ne comincia un’altra."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:problem-and-solution",
+     "type": "K-942"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-541",
+     "title": "Batti le mani: quante volte?",
+     "pause": "Saltate cinque volte, leggeri come gatti. Nessuno deve sentirvi atterrare."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Parole in fila: tre bambini in piedi, ognuno è una parola: «la – luna – dorme». Toccali uno alla volta e la frase si sente. Se si scambiano i posti, che cosa succede?"
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-19",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-19",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 19",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 19",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "-k401-10",
+     "title": "Disegna un pesce partendo da forme semplici",
+     "spare": true,
+     "together": "Il direttore d’orchestra: ognuno sceglie un suono con la bocca o con le mani. Quando alzi le braccia si suona forte, quando le abbassi piano, quando chiudi il pugno silenzio. Poi dirige un bambino."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-syllable",
+     "type": "K-111",
+     "pause": "Girate le spalle avanti e indietro, poi fate una smorfia con tutta la faccia."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Le onde del telo: tenete tutti insieme un lenzuolo o un telo leggero. Onde piccole, onde grandi, mare fermo. Sopra ci può viaggiare una palla morbida."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-20",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-20",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 20",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 20",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-14",
+     "title": "Trova le 3 grandi differenze: Camper al lago",
+     "spare": true,
+     "together": "Chi comincia come te? Di’ un pezzetto, «ma», e chiedi parole che cominciano così: mano, matita, maglione. Raccoglietene quattro. Poi provate con «pa» e con «ca»."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:two-words-make-one",
+     "type": "K-915",
+     "pause": "Remate seduti per terra, avanti e indietro, contando fino a dieci tutti insieme."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Aiuta la tartaruga a nuotare fino alla rana",
+     "spare": true,
+     "together": "La storia di oggi: chi c’era, dove eravamo, che cosa è successo. Tre bambini, tre frasi, e la giornata è diventata una storia. Se volete, scrivila su un foglio e leggila alla maestra o al maestro che torna."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-21",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-21",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 21",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 21",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "-k402-10",
+     "title": "Disegno guidato: ripassa e poi disegna un tirannosauro",
+     "spare": true,
+     "together": "Parole incollate: un bambino porta una cosa e dice il suo nome, un altro ne porta una diversa. Unite i due nomi: «libropalla». Che cosa sarà? A che cosa serve? La spiegazione più strana è la benvenuta."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:two-meanings",
+     "type": "K-909"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912",
+     "pause": "In piedi! Allungatevi verso il soffitto, poi fatevi piccoli come un sasso. Tre volte, e ci si siede piano."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Grazie, oggetto: ognuno saluta una cosa della sezione che ha usato: «Grazie, forbici». Poi la rimette al suo posto."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-22",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-22",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 22",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 22",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Tutto il contrario: «Io dico alto, voi dite…» Cominciate con i gesti: braccia larghe e braccia strette, passo lento e passo veloce. Poi soltanto con le parole."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928",
+     "pause": "Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-385"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Chi è andato via? I bambini chiudono gli occhi, tu ne tocchi uno che si nasconde dietro la porta aperta o dietro un mobile, dove lo vedi. Chi manca? Descrivetelo: ha una maglia a righe…"
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-23",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-23",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 23",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 23",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "-k403-10",
+     "title": "Completa il disegno di un cavalluccio marino",
+     "spare": true,
+     "together": "Tre che stanno insieme: metti sul tappeto tre cose che c’entrano tra loro e una no. I bambini dicono quale non c’entra e perché. Se qualcuno trova un’altra ragione buona, va bene anche quella."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:act-out-verbs",
+     "type": "K-935",
+     "pause": "Scuotete le mani, i gomiti, le spalle. Poi fermi: si sente il cuore?"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:how-many-words",
+     "type": "K-911"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il contadino ad arrivare al trattore",
+     "spare": true,
+     "together": "La torre silenziosa: uno alla volta ognuno mette un mattoncino sulla torre, senza parlare. Quando cade, si dice tutti insieme «oh!» e si ricomincia."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-24",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-24",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 24",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 24",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "spare": true,
+     "together": "L’animale muto: un bambino fa un animale senza voce e gli altri lo indovinano. Poi si raccontano come si muoveva: strisciava, saltellava, trottava?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:tale-characters",
+     "type": "K-121",
+     "pause": "Fate gli alberi: i piedi sono radici, le braccia sono rami nel vento. Il vento si calma e vi sedete."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-246"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Lo specchio: a coppie, uno si muove lentamente e l’altro lo copia come uno specchio. Dopo un minuto si cambia. Finite tutti con lo stesso inchino."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-25",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-25",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 25",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 25",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-17",
+     "title": "Come disegnare un cavallo passo dopo passo",
+     "spare": true,
+     "together": "Le voci delle fiabe: dite «Chi ha mangiato la mia merenda?» come un orso, come un topolino, come una regina. Un bambino sceglie una voce senza dirlo e gli altri indovinano di chi è."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Lo stesso suono all’inizio?",
+     "pause": "Saltate cinque volte, leggeri come gatti. Nessuno deve sentirvi atterrare."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:picture-talk",
+     "type": "K-083"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "La borsa del personaggio: che cosa avrà in tasca il lupo? E la fata? Ognuno dice una cosa e la tira fuori per finta."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-26",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-26",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 26",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 26",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-16",
+     "title": "Trova le 3 grandi differenze: Criceto in camera",
+     "spare": true,
+     "together": "La stessa parola due volte: «Con la gomma si cancella. E l’altra gomma, quella sotto la bicicletta?» Il tavolo ha le gambe, e noi pure. Cercate insieme nella sezione altri nomi che valgono per due cose."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:two-meanings",
+     "type": "K-909",
+     "pause": "Girate le spalle avanti e indietro, poi fate una smorfia con tutta la faccia."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-242",
+     "spare": true,
+     "together": "Leggimi una figura: scegli un libro senza leggere le parole. Ogni bambino racconta una pagina. Alla fine rileggi tu e sentite che cosa è diverso."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-27",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-27",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 27",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 27",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "-k401-11",
+     "title": "Disegna un fungo partendo da forme semplici",
+     "spare": true,
+     "together": "La valigia dei suoni: «Parto e metto in valigia una sciarpa, un sasso…» Che cosa hanno in comune? Cominciano tutte con sss. Ognuno mette in valigia una cosa e tutti dicono se può entrare."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:onset-rime-blend",
+     "type": "K-908",
+     "pause": "Remate seduti per terra, avanti e indietro, contando fino a dieci tutti insieme."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Il saluto del robot: chiama i bambini tirando il primo suono: «Mmmm…arta!» Chi viene chiamato si alza a scatti, come un robot, e va a prepararsi."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-28",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-28",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 28",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 28",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "La fotografia: scegli in un libro una figura grande. Tutti la guardano per qualche secondo, poi la giri. Che cosa c’era? Di che colore era il tetto? Giratela di nuovo e controllate."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:print-around-us",
+     "type": "K-905",
+     "pause": "In piedi! Allungatevi verso il soffitto, poi fatevi piccoli come un sasso. Tre volte, e ci si siede piano."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "E dopo? Mostra l’ultima figura di un libro e chiedi che cosa succederà il giorno dopo. Tre idee. Poi il libro torna sullo scaffale."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-29",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 29",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 29",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "-k402-11",
+     "title": "Disegno guidato: ripassa e poi disegna un fungo",
+     "spare": true,
+     "together": "Indovinelli della sezione: «Ha quattro gambe e non cammina, e adesso mi tiene seduto un bambino.» Fai tre indovinelli sulle cose intorno a voi. Poi li inventano i bambini a coppie."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fact-book-or-story-book",
+     "type": "K-744",
+     "pause": "Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:same-syllable",
+     "type": "K-111"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il robot ad arrivare al gelato",
+     "spare": true,
+     "together": "Il mare in sezione: sdraiati sul tappeto, respirate piano: l’onda arriva, l’onda va via. Una mano sulla pancia sente il mare che si muove."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-30",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 30",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 30",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "spare": true,
+     "together": "Parole nuove di zecca: inventa una parola, «plinfolo», e chiedi che cosa potrebbe essere. Ogni bambino dice la sua idea. Alla fine votate con il pollice quale animale o quale cosa è diventata."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:numbered-steps-how-to",
+     "type": "K-947",
+     "pause": "Scuotete le mani, i gomiti, le spalle. Poi fermi: si sente il cuore?"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-538",
+     "title": "Quale non fa rima? Trova l’intruso"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "L’eco: di’ una frase corta con una voce strana e la sezione la ripete uguale. Poi la frase la dice un bambino. L’ultima è un saluto."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-31",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-31",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 31",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 31",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "-k403-11",
+     "title": "Completa il disegno di un granchio",
+     "spare": true,
+     "together": "A caccia di scritte: camminate piano per la sezione e cercate dove c’è qualcosa di scritto: un’etichetta, un cartellone, un libro. Ogni volta fermatevi: secondo voi che cosa dice?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:onset-rime-blend",
+     "type": "K-908",
+     "pause": "Fate gli alberi: i piedi sono radici, le braccia sono rami nel vento. Il vento si calma e vi sedete."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "spare": true,
+     "together": "Un cartello per domani: decidete insieme che cosa deve ricordare la sezione di domani. Tu scrivi le parole che ti dettano, un bambino fa il disegno e lo appendete."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-32",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-32",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 32",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 32",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "-k397-17",
+     "title": "Trova le 3 grandi differenze: Ora del bagnetto",
+     "spare": true,
+     "together": "Vero o inventato? Di’ una frase: «Le rane saltano.» «Le rane guidano l’autobus.» Per il vero ci si siede, per l’inventato ci si alza. Poi le frasi le dicono i bambini."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:two-words-make-one",
+     "type": "K-915",
+     "pause": "Saltate cinque volte, leggeri come gatti. Nessuno deve sentirvi atterrare."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-430"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "spare": true,
+     "together": "Consigli di lettura: tre bambini mostrano un libro che piace a loro e dicono una sola frase. Leggete la prima pagina di quello più votato."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-33",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-33",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 33",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 33",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "-k396-18",
+     "title": "Come disegnare un tamburo passo dopo passo",
+     "spare": true,
+     "together": "Insegnami come si fa: un bambino ti spiega passo per passo come ci si lava le mani o come si mette in ordine l’angolo delle costruzioni. Tu fai soltanto quello che dice, neanche una cosa in più."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:tell-an-experience",
+     "type": "K-927"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Lo stesso suono all’inizio?",
+     "pause": "Girate le spalle avanti e indietro, poi fate una smorfia con tutta la faccia."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "La ricetta della mattina: che cosa ci abbiamo messo oggi? «Due risate, una corsa, un pizzico di silenzio.» Ognuno aggiunge un ingrediente e tu mescoli."
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-34",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-34",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 34",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 34",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Ti ricordi quando…? Comincia tu con qualcosa di questa mattina: «Ti ricordi quando la palla è finita sotto l’armadio?» Ogni bambino ricorda una cosa successa a scuola, grande o piccola."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:picture-talk",
+     "type": "K-083",
+     "pause": "Remate seduti per terra, avanti e indietro, contando fino a dieci tutti insieme."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-431",
+     "title": "Il bar della spiaggia"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Porta la barca fino alla casa",
+     "spare": true,
+     "together": "Che cosa porto con me? Ognuno pensa a un gioco o a una parola di quest’anno che vuole ricordare e la dice, la mostra o la fa. Poi un grande applauso per tutti."
+    }
+   ]
   }
  ]
 }

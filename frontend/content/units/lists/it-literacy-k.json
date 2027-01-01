@@ -60,7 +60,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Giochi di ascolto, scuola dell’infanzia: 5 anni",
-   "metaDescription": "Giochi di ascolto per l’ultimo anno dell’infanzia: {L} attività in {W} settimane con rumori, parole uguali e diverse, consegne da colorare e una storia di suoni.",
+   "metaDescription": "Giochi di ascolto per l’ultimo anno dell’infanzia: {L} attività in {W} settimane con rumori a occhi chiusi, parole uguali e diverse e consegne da colorare.",
    "weeks": 2,
    "points": [
     {
@@ -174,7 +174,7 @@
    "title": "Ascolto e racconto storie",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Storie per bambini di 5 anni: ascolto e racconto",
+   "metaTitle": "Ascoltare e raccontare storie: UDA infanzia 5 anni",
    "metaDescription": "Ascoltare e raccontare storie a 5 anni: {L} attività in {W} settimane su chi, dove e che cosa succede, storie in sequenza, tre porcellini e indizi per indovinare.",
    "weeks": 3,
    "points": [
@@ -305,7 +305,7 @@
    "title": "Pregrafismo: linee, onde e cerchi",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Pregrafismo 5 anni: schede da stampare e percorsi",
+   "metaTitle": "Pregrafismo 5 anni: UDA e attività per l’infanzia",
    "metaDescription": "Pregrafismo per l’ultimo anno dell’infanzia: {L} attività in {W} settimane con percorsi, linee, onde, spirali e disegni da completare, per una mano sicura.",
    "weeks": 3,
    "points": [
@@ -430,7 +430,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Lessico scuola dell’infanzia, 5 anni: schede",
-   "metaDescription": "Arricchire il lessico a 5 anni: {L} attività in {W} settimane con categorie, contrari, parole con due significati, verbi da mimare e parole dei libri.",
+   "metaDescription": "Arricchire il lessico a 5 anni: {L} attività in {W} settimane con categorie, contrari, parole con due significati, verbi da mimare e indovinelli da inventare.",
    "weeks": 3,
    "points": [
     {
@@ -487,7 +487,7 @@
   {
    "id": "itk-ita-teatro",
    "slug": "teatro-dei-burattini-infanzia",
-   "title": "Il teatro dei burattini: chi parla?",
+   "title": "Chi parla? Il teatro dei burattini",
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Teatro e fiabe nella scuola dell’infanzia, 5 anni",
@@ -542,7 +542,7 @@
    "title": "Il suono che comincia la parola",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Suoni iniziali: giochi fonologici, infanzia 5 anni",
+   "metaTitle": "Metafonologia, infanzia 5 anni: UDA sui primi suoni",
    "metaDescription": "Consapevolezza fonologica a 5 anni: {L} attività in {W} settimane per sentire il primo suono, trovare parole che cominciano uguale e giocare con il robot.",
    "weeks": 3,
    "points": [
@@ -606,7 +606,7 @@
    "title": "Libri e scritte intorno a me",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Libri e scritte: verso la lettura, infanzia 5 anni",
+   "metaTitle": "Prelettura: libri, insegne e scritte, infanzia 5 anni",
    "metaDescription": "Un primo incontro con libri e scritte a 5 anni: {L} attività in {W} settimane su insegne, copertine, parole nella frase, libri di storie e libri che spiegano.",
    "weeks": 3,
    "points": [
@@ -667,7 +667,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Racconto e scrittura spontanea, infanzia 5 anni",
-   "metaDescription": "Raccontare e scrivere a modo proprio a 5 anni: {L} attività in {W} settimane, dalla mano che racconta al testo dettato alla maestra, al biglietto e alla lista.",
+   "metaDescription": "Raccontare e scrivere a modo proprio a 5 anni: {L} attività in {W} settimane, dalla mano che racconta al testo dettato all’insegnante, al biglietto e alla lista.",
    "weeks": 3,
    "points": [
     {
@@ -718,8 +718,8 @@
    "title": "Tante lingue, un anno insieme",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Lingue del mondo e saluti: infanzia 5 anni, giugno",
-   "metaDescription": "Fine anno nella scuola dell’infanzia: {L} attività in {W} settimane con le parole delle lingue di casa, una canzone in figure e il libro da portare in classe prima.",
+   "metaTitle": "Lingue e saluti dal mondo: attività infanzia 5 anni",
+   "metaDescription": "Fine anno nella scuola dell’infanzia: {L} attività in {W} settimane con parole in tante lingue, Fra Martino in due lingue, la festa e un biglietto di grazie.",
    "weeks": 2,
    "points": [
     {

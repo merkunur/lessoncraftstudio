@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
  * The Italian curriculum pages (Daily Teaching System, Part 6). The Indicazioni nazionali of 2012 state the "Obiettivi di
- * apprendimento al termine della classe terza" of each subject. The campi di esperienza of the scuola dell'infanzia are not in
- * the registry yet (28 Dec 2026): when the curriculum team adds them, their page joins this list. DRAFT texts, native pass owed.
+ * apprendimento al termine della classe terza" of each subject. The five campi di esperienza of the
+ * scuola dell'infanzia (Indicazioni 2025) stand on one page (31 Dec 2026). DRAFT texts, native pass owed.
  *
  *   node scripts/curriculum-pages/lists/build-it-defs.js [--out=<file>] [--only=<page id>,...]
  *   then node scripts/curriculum-pages/assemble.js --loc=it
@@ -39,6 +39,14 @@ const PAGES = [
     title: 'Indicazioni nazionali di storia e geografia: obiettivi della classe terza',
     metaTitle: 'Indicazioni nazionali storia e geografia, classe terza',
     metaDescription: 'Gli obiettivi di storia e geografia delle Indicazioni nazionali al termine della classe terza: tempo, fonti, orientamento e paesaggio, con lezioni e schede.',
+  },
+  // (it-units-lit-k1, 2026-12-31) the Indicazioni of 2025 for the scuola dell'infanzia: the five campi di esperienza and the passage to the primaria on ONE page, with the lessons of all the ages from 3 to 5
+  {
+    id: 'indicazioni-2025-infanzia', registry: 'it', framework: 'indicazioni-2025-infanzia', frameworks: ['indicazioni-2025-infanzia-arts', 'indicazioni-2025-infanzia-pe'], partsTitle: 'Campi di esperienza', subject: 'indicazioni-2025-infanzia', grades: ['P', 'K'], unitGrades: ['P', 'K'], gradeLabel: 'scuola dell’infanzia, attività per i 5 anni',   // «3-5 anni» again when units for the 3- and the 4-year-olds stand on the page; the same line in metaDescription and in ui.it.json (lead)
+    slug: 'indicazioni-nazionali-2025-scuola-infanzia-campi-di-esperienza',
+    title: 'Indicazioni nazionali 2025 per la scuola dell’infanzia: campi di esperienza e attività',
+    metaTitle: 'Indicazioni nazionali 2025 infanzia: campi di esperienza',
+    metaDescription: 'Le Indicazioni nazionali 2025 per la scuola dell’infanzia, campo per campo: per quanti obiettivi trovi qui una proposta, con attività e schede per i 5 anni.',
   },
 ];
 module.exports = PAGES;

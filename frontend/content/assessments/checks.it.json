@@ -3,6 +3,2075 @@
  "locale": "it",
  "checks": [
   {
+   "unit": "itk-ita-accoglienza",
+   "slug": "accoglienza-ultimo-anno-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Parlo piano o parlo forte? Quale voce serve qui?",
+     "type": "K-930",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Chi mi può aiutare? Dico che cosa mi serve",
+     "type": "K-932",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "508faa9496751c7d",
+       "f2e7de7b961e9e17",
+       "42dafcf4ddde038c"
+      ],
+      [
+       "0a2ecbca0b765979",
+       "d616ecd4ad3b3aca",
+       "9904c603dc49acea"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1c09b97cb21b707b",
+       "7f99486d0014df68",
+       "3649380130229d02"
+      ],
+      [
+       "fbc12ccc9b5728bc",
+       "779a2763fb5fa4fc",
+       "b78be651955baca2"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-922",
+    "level": 2,
+    "taskA": "burattino",
+    "taskB": "ospite",
+    "points": [
+     {
+      "id": "saluta",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "racconta",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ascolta",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: salutare e raccontare. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-ita-orecchie",
+   "slug": "ascolto-e-suoni-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Che rumore è? Ascolto con gli occhi chiusi",
+     "type": "K-903",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Uguali o diverse? Ascolto due parole",
+     "type": "K-914",
+     "tasks": 4
+    }
+   ],
+   "notCovered": [
+    1,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c7d76adc24b9de05",
+       "643b6d28b26fb5a6",
+       "a6bb31675fed464b"
+      ],
+      [
+       "a9a7f05687ec7a1d",
+       "7769199778d35405",
+       "dd4032dcb9481668",
+       "aee06739f890778d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "04c3635d417084df",
+       "6f412043c67c1088",
+       "926bec97a23d928d"
+      ],
+      [
+       "e6f4ab4cfb100005",
+       "576df872d18700b4",
+       "5f3451662c7075ca",
+       "fe31940f20ae1159"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       2
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-933",
+    "level": 2,
+    "taskA": "tavolo",
+    "taskB": "tappeto",
+    "points": [
+     {
+      "id": "una",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "due",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "corpo",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: ascoltare e fare. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-ita-filastrocche",
+   "slug": "filastrocche-e-rime-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Fanno rima o no? Coppie in rima",
+     "type": "K-352",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Quale non fa rima? Trova l’intruso",
+     "type": "K-538",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "b387a36c4bbdb0b3",
+       "6c8c4d44027a18f5",
+       "aa1ba44e2dfe8e18"
+      ],
+      [
+       "9736b24584527ea6",
+       "d9ce5bc95669ea41",
+       "7387375e8b55f886"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "737529086ee6f92d",
+       "f00a5c641549b1b7",
+       "61825bb3e71db69b"
+      ],
+      [
+       "ace51e5f1abe2c48",
+       "9e7cff2371ba1a59",
+       "a637afe6f0293b9f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-910",
+    "level": 2,
+    "taskA": "conosciuta",
+    "taskB": "nuova",
+    "points": [
+     {
+      "id": "parole",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ritmo",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "rima",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: filastrocca e ritmo. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-ita-storie",
+   "slug": "ascoltare-e-raccontare-storie-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Che cosa succederà? Cerco gli indizi",
+     "type": "K-940",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Qual è il problema? Come si risolve?",
+     "type": "K-942",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a17c95b838ae5219",
+       "62b3cac442009540",
+       "a95a89bb11066dc4"
+      ],
+      [
+       "95e0bc41bfee0a25",
+       "dbb06d548c7b471b",
+       "72284ea6d1e0e631"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "587cd7285f2d3a82",
+       "fd906e5ed69272ab",
+       "bcbac7cee2a2c187"
+      ],
+      [
+       "a597adda48a723da",
+       "6c3c641c92d81b0f",
+       "bc45fe85e1444351"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-941",
+    "level": 2,
+    "taskA": "porcellini",
+    "taskB": "scelta",
+    "points": [
+     {
+      "id": "ordine",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "personaggi",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "indizi",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: raccontare una storia. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-ita-sillabe",
+   "slug": "sillabe-e-parole-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Parole lunghe e parole corte",
+     "type": "K-904",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Batti le mani: quante volte?",
+     "type": "K-541",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "0f928f48be73df86",
+       "8e8a394e2087fed5",
+       "75ca82e7f8f8514c"
+      ],
+      [
+       "06b6609a0812e094",
+       "343d1be19335b3e0",
+       "7114cad7cfe30909"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "bff707cd080c8312",
+       "368c087eb1e5b810",
+       "4ab1b6a256f93aca"
+      ],
+      [
+       "4c6ef7cb41e618b0",
+       "5da4275cb3d0ce8e",
+       "5ec4eb94d11ecad6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-912",
+    "level": 2,
+    "taskA": "merenda",
+    "taskB": "sezione",
+    "points": [
+     {
+      "id": "batte",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "unisce",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "toglie",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: i pezzetti delle parole. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-ita-pregrafismo",
+   "slug": "pregrafismo-scuola-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Percorsi e linee dritte",
+     "type": "K-244",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Croci, cerchi, quadrati e triangoli",
+     "type": "K-386",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1e79acb5042d231b",
+       "1108098f68d752c4",
+       "5b11a8742496feff"
+      ],
+      [
+       "eda735a8c3b30fb6",
+       "e4381f0ce1c1ab49",
+       "bebcfb3a3d1af83a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "95149d540a68c04e",
+       "789545be64194f7e",
+       "45040f91ea365f92"
+      ],
+      [
+       "f25585e12c75be62",
+       "611fecbec925e44c",
+       "45c81c524e2b8cd4"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       2
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-423",
+    "level": 2,
+    "taskA": "mare",
+    "taskB": "temporale",
+    "points": [
+     {
+      "id": "righe",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "guida",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "presa",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: disegnare sul foglio grande. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-ita-nome",
+   "slug": "scrivere-il-mio-nome-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Il mio nome: quante lettere, quante sillabe",
+     "type": "K-736",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Il mio nome sulla tastiera",
+     "type": "K-169",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "86af215fa77c2660",
+       "1936566c32b6747e",
+       "186929d5097f5d71"
+      ],
+      [
+       "b2d15c0a4b775a3f",
+       "51b298c83de78936",
+       "6715a4aad181cf0e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "763b24c5bbd80bbb",
+       "b329a7cc6b731f07",
+       "251851f84e0bcb6c"
+      ],
+      [
+       "b8e0cee7396fae3d",
+       "793e23da4f05f331",
+       "70f60c094cbfbe33"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       2,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-523",
+    "level": 2,
+    "taskA": "cartellino",
+    "taskB": "firma",
+    "points": [
+     {
+      "id": "riconosce",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "scrive",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "dice",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: il mio nome. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-ita-parole",
+   "slug": "parole-nuove-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Metti in ordine: animali, frutta, vestiti",
+     "type": "K-235",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Una parola, due figure",
+     "type": "K-909",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "49486b1902016c7c",
+       "b597b89ff5791b3a",
+       "c4bc84742df20d9b"
+      ],
+      [
+       "98f6309a3c409bbc",
+       "ab206274ae469777",
+       "fb27a0cdb8ea1e69"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "dd9057100c2c760d",
+       "30d7337eb07487c2",
+       "02b4df096bec6971"
+      ],
+      [
+       "2f0e0becf890f609",
+       "94642765f7a9439b",
+       "95066c734ef31690"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-928",
+    "level": 2,
+    "taskA": "scatola",
+    "taskB": "sacchetto",
+    "points": [
+     {
+      "id": "indizi",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "gruppo",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "parola",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: descrivere una cosa. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-ita-teatro",
+   "slug": "teatro-dei-burattini-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Chi sono? I personaggi delle fiabe",
+     "type": "K-121",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Chi parla? Recito Cappuccetto Rosso",
+     "type": "K-944",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5a408909c4784781",
+       "7bf22811c8939c41",
+       "f8870d742692d5e0"
+      ],
+      [
+       "e8875c880af89ae9",
+       "09922e8482793712",
+       "7e1c6674cb24b018"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "651d6ec0e75409e8",
+       "3fcaf8578ffe11a7",
+       "e21f1ac44a106a93"
+      ],
+      [
+       "095d7edd787f560b",
+       "95493487d77af3de",
+       "d6598b83352ac654"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       2
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-113",
+    "level": 2,
+    "taskA": "lupo",
+    "taskB": "nonna",
+    "points": [
+     {
+      "id": "voce",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "prova",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "turno",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: far parlare un burattino. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-ita-suoni",
+   "slug": "primi-suoni-infanzia-5-anni",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Con quale suono comincia?",
+     "type": "K-228",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "La lingua del robot: che parola è?",
+     "type": "K-908",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c2121e9522550639",
+       "b77a8195f5dd9838",
+       "4eb2673eb83e9d13"
+      ],
+      [
+       "b6d9380b2596e678",
+       "8691ceadf481af8e",
+       "46d47bf582ced519"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "cfec4ce08a268215",
+       "6e27481baa1015fd",
+       "f14bb183d2496ff2"
+      ],
+      [
+       "0f38bae846b5b5a5",
+       "a6a90f7b2c9e45f8",
+       "5295d8ee0cbb0567"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-916",
+    "level": 2,
+    "taskA": "gettoni",
+    "taskB": "passi",
+    "points": [
+     {
+      "id": "primo",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "unisce",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "separa",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: i suoni della parola. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-ita-libri",
+   "slug": "libri-e-scritte-intorno-a-me-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Le scritte intorno a me: insegne e cartelli",
+     "type": "K-905",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Libro di storie o libro che spiega?",
+     "type": "K-744",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "a728120b0b410ebd",
+       "0fd89c752aa88968",
+       "e8315f0d67193b7a"
+      ],
+      [
+       "e80c6288b6c501f2",
+       "a81de24e936cfd17",
+       "f3fd8f4962d96276"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "831c8f186a8316ca",
+       "404bfb9af57e4f5c",
+       "24ff2991894f116e"
+      ],
+      [
+       "59f5acb4cb541b69",
+       "be6586dea028b6f3",
+       "bebcb3ae26904842"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       2
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-951",
+    "level": 2,
+    "taskA": "preferito",
+    "taskB": "nuovo",
+    "points": [
+     {
+      "id": "usa",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "dice",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "perche",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: raccontare un libro. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-ita-racconto",
+   "slug": "racconto-e-scrivo-a-modo-mio-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "La mano che racconta: chi, dove, quando",
+     "type": "K-927",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Sto per fare, faccio, ho fatto",
+     "type": "K-118",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "71cf5e3653063952",
+       "278e66579bcf218e",
+       "502fcf450ccbef53"
+      ],
+      [
+       "4268a8fad95db90c",
+       "9970429c89857a6b",
+       "fd891bb9413f4ff4"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f4243c5b4b51e5e4",
+       "8c2c0e61b99fc483",
+       "4374a2ed4edc4e97"
+      ],
+      [
+       "e496a0572f75c118",
+       "d1f296807ce5e539",
+       "0361ddd86da3aa78"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-907",
+    "level": 2,
+    "taskA": "gioco",
+    "taskB": "uscita",
+    "points": [
+     {
+      "id": "fatto",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ordine",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "detta",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: raccontare e dettare. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "itk-ita-lingue",
+   "slug": "tante-lingue-e-verso-la-prima-infanzia",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Una cosa, tante lingue",
+     "type": "K-906",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Un grazie a chi ci ha aiutato",
+     "type": "K-880",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1c4ccecb6c5a34ae",
+       "8de86578c6e4d1f2",
+       "a4ae71bb40897816"
+      ],
+      [
+       "3e6e0340dbd9d5c2",
+       "4e76562e3517d57e",
+       "dfaa3c668d577709"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3598eb010842156b",
+       "5c21b45eed6f688d",
+       "a18c3f8e0adc655a"
+      ],
+      [
+       "911fc27e290410ec",
+       "592fe0046dac46ac",
+       "9ec382a8a728f6b2"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-881",
+    "level": 2,
+    "taskA": "quaderno",
+    "taskB": "parete",
+    "points": [
+     {
+      "id": "sceglie",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "spiega",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ascolta",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: mostrare un lavoro. L’insegnante guarda, ascolta e annota nelle sue pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
    "unit": "it1-mat-amici-del-10",
    "slug": "amici-del-10-classe-prima",
    "status": "live",
@@ -3942,6 +6011,757 @@
        0
       ]
      ]
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-vocali",
+   "slug": "vocali-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 5,
+     "title": "Tombola dei suoni iniziali",
+     "type": "K-571",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Ripasso le vocali A E I O U",
+     "type": "K-257",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "6f37a7199b24e669",
+       "353f9f3ab7d2d0b5",
+       "75b54a2acb69a1ce",
+       "459aafad99fd07b4"
+      ],
+      [
+       "8416dd52527b2573",
+       "a113171d4b112150",
+       "d601bb478b3b3185"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0,
+       2
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "86e5c43360e5cdef",
+       "a07dd70b5b699d25",
+       "d451a7ed1f9655d0",
+       "4395c67839c4967a"
+      ],
+      [
+       "f83e1cb0969b796e",
+       "a7902c187f56ed85",
+       "016e1b3c06cc808c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1,
+       0
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G1-964",
+    "level": 2,
+    "taskA": "vocali-a",
+    "taskB": "vocali-b",
+    "points": [
+     {
+      "id": "posto",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "matita",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "lettere",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: scrivere una riga di vocali. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-parlare",
+   "slug": "ascoltare-e-parlare-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Fai quello che dico: consegne a voce",
+     "type": "G1-738",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Parliamo del libro: prima, durante, dopo",
+     "type": "G1-733",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "72935993414e694f",
+       "d149e82dab2e2d14",
+       "875ccffea68b8031"
+      ],
+      [
+       "e9ff8baf5ec45ce2",
+       "fce10b8d1aac6c8e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "16ddf4970078936f",
+       "13b6ce94595614a1",
+       "d30a182074373e85"
+      ],
+      [
+       "3de96e92b209b669",
+       "612b28f057152c09"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G1-737",
+    "level": 2,
+    "taskA": "oggetto-astuccio",
+    "taskB": "oggetto-aula",
+    "points": [
+     {
+      "id": "racconta",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "voce",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "domande",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: mostrare e raccontare. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-m-l-s-n",
+   "slug": "sillabe-m-l-s-n-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Dai suoni alla sillaba: MMM…A, MA",
+     "type": "G1-683",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "S e N: sole, nave",
+     "type": "G1-716",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Parole da riconoscere: È, IL, UN, NON",
+     "type": "G1-712",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Leggo le mie prime parole",
+     "type": "G1-713",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "0405a556d38b06a9",
+       "bf440b61e9f99978",
+       "94c17f958c820cca"
+      ],
+      [
+       "62288d06fbfba7ec",
+       "b0ce79959646cd11"
+      ],
+      [
+       "1f02e2f3d45e775e",
+       "26832ed3123c245a"
+      ],
+      [
+       "c39eef03b9eb2845",
+       "88450bcea7374d04",
+       "e2953660fceb3813"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "1f6fdcf4e0d5e7fe",
+       "ccf187b5fa169026",
+       "00efc36e0b818f14"
+      ],
+      [
+       "ad8a7210fa3029e4",
+       "ce4251b55602c6ac"
+      ],
+      [
+       "9147f981aafb4f87",
+       "d083500d4ae1b5b9"
+      ],
+      [
+       "41dac5f4979efda3",
+       "a01545ec99656762",
+       "8c2e05d74332e936"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "K-628",
+    "level": 2,
+    "taskA": "libretto-letto",
+    "taskB": "libretto-nuovo",
+    "points": [
+     {
+      "id": "suoni",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "unisce",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "capisce",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: leggere due pagine. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-ita-rime",
+   "slug": "rime-e-filastrocche-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Parole in rima: trova la rima",
+     "type": "G1-309",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Indovina indovinello: che cos’è?",
+     "type": "G1-003",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Batti le mani: sillabe e suoni",
+     "type": "G1-313",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "086c1c928cc58a12",
+       "e5548f4a7c474e20",
+       "49039af959dd90db"
+      ],
+      [
+       "b6d538433d3ee07c",
+       "dd0e4c8fffc1bdb3"
+      ],
+      [
+       "02d9639cb4fff92c",
+       "2532d0ae8ef89c80",
+       "11d207a8448d6fb0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "8652c272d1c9b045",
+       "54ab0cf23d2a5845",
+       "2f8497c38b545749"
+      ],
+      [
+       "30b7a04e69960a70",
+       "a9bc13169e5d9837"
+      ],
+      [
+       "bf273d3d546bb7c8",
+       "dd25bc7d213581e2",
+       "19e0977fcc4d6ce1"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-736",
+    "level": 2,
+    "taskA": "filastrocca-classe",
+    "taskB": "conta",
+    "points": [
+     {
+      "id": "memoria",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ritmo",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "rima",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: recitare a ritmo. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
     }
    }
   }

@@ -2994,6 +2994,2996 @@
      }
     }
    ]
+  },
+  {
+   "id": "ititak-early",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-autunno",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: autunno",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, autunno",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Uguale e diverso",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine diversa.",
+     "core": "discriminazione-visiva-ospedale-k039-3",
+     "spare": true,
+     "together": "Il nome che rotola: seduti in cerchio sul tappeto, fate rotolare una palla morbida. Chi la riceve dice il suo nome e la fa rotolare a un altro. Al secondo giro si dice il nome di chi la riceverà. Chi preferisce non parlare la fa solo rotolare.",
+     "script": {
+      "say": "«In ogni fila c’è un intruso. Guardate tutte le figure, una dopo l’altra, e cerchiate quella che non è come le altre.»",
+      "first": "Quattro bambini in fila con le braccia in alto e uno con le braccia larghe: chi è l’intruso? Poi la prima fila del foglio, senza dirlo subito.",
+      "stuck": "Il dito passa piano: «uguale… uguale…» e si ferma quando la voce non può più dire uguale."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:talk-rules",
+     "type": "K-923",
+     "title": "Alzo la mano, ascolto, aspetto il mio turno",
+     "instruction": "È una buona regola per parlare insieme? Colora sotto sì o no.",
+     "core": "carte-illustrate-k923-3",
+     "pause": "Tutti in piedi: camminate piano per la stanza senza toccare nessuno. Quando batti le mani, statue. Tre volte, poi si torna al tavolo.",
+     "hard": "carte-illustrate-difficile-k923-12",
+     "easy": "carte-illustrate-facile-k923-7",
+     "script": {
+      "say": "«È una buona regola per parlare insieme? Prima risponde il pollice, in su o in giù, e poi la matita. Dite sempre anche perché.»",
+      "first": "Di’ una regola inventata: «Quando parla un altro, io canto». I pollici rispondono. Che cosa succederebbe nel cerchio, se facessimo tutti così? Poi leggi la prima riga.",
+      "stuck": "Fate la prova: tu racconti qualcosa e il bambino fa quello che dice la frase. Com’è stato raccontare così? Adesso sceglie il cerchio."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "title": "Copia il disegno sui quadretti",
+     "instruction": "Guarda il disegno a sinistra. Colora gli stessi quadretti nella griglia vuota per riprodurre il disegno.",
+     "core": "riproduzione-sui-quadretti-k286-4",
+     "hard": "riproduzione-sui-quadretti-difficile-k286-12",
+     "easy": "riproduzione-sui-quadretti-facile-k286-7",
+     "script": {
+      "say": "«Da una parte c’è un disegno fatto di quadretti, dall’altra la griglia è vuota. Colorate gli stessi quadretti, una fila per volta.»",
+      "first": "Fate insieme la prima fila: quanti quadretti restano bianchi all’inizio? E quanti sono colorati? Contateli con il dito.",
+      "stuck": "Una striscia di carta sotto la fila copre il resto. Quando è finita, la striscia scende di un gradino."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Porta la barchetta fino all'orsetto",
+     "instruction": "Aiuta la barchetta a scendere lungo il ruscello fino all'orsacchiotto sul pontile. Traccia una linea nell'acqua.",
+     "core": "percorsi-e-labirinti-k407",
+     "spare": true,
+     "together": "Il libro del cerchio: fai scegliere tra due libri con le figure e leggine uno. Fermati due volte: «Che cosa vedete?» Alla fine ognuno indica la pagina che gli è piaciuta.",
+     "script": {
+      "say": "«Questa volta si viaggia sull’acqua. Cercate la strada giusta con il dito e solo dopo tirate la linea.»",
+      "first": "Dove comincia il viaggio e dove finisce? Dite insieme «partenza» e «arrivo» toccandoli con il dito.",
+      "stuck": "Si può cominciare anche dall’arrivo e tornare indietro. È un trucco permesso."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-middle",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-inverno",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: inverno",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, inverno",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Cos'è?",
+     "instruction": "Si vede solo una parte. Cerchia l'immagine intera a cui appartiene.",
+     "core": "discriminazione-visiva-animali-k069",
+     "spare": true,
+     "together": "Che cosa manca? Metti cinque cose della sezione su un vassoio e dite insieme i nomi. Coprile con un fazzoletto, togline una di nascosto e scopri: che cosa manca? Alla terza volta la nasconde un bambino.",
+     "script": {
+      "say": "«Qualcuno ha coperto quasi tutto e se ne vede solo un pezzetto. Che cosa sarà? Cercatelo intero.»",
+      "first": "Nascondi un oggetto dietro un libro e fanne spuntare una parte. Che cosa lo fa riconoscere: la forma, il colore?",
+      "stuck": "Il dito resta sul pezzetto. Il bambino cerca lo stesso colore e la stessa linea nelle figure intere."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:finish-the-rhyme",
+     "type": "K-187",
+     "title": "Finisci la rima: quale parola va bene?",
+     "instruction": "Ascolta bene. Quale parola fa rima e va bene? Cerchiala.",
+     "core": "parole-in-rima-k187-3",
+     "pause": "Fate finta di salire una scala alta: ginocchia su, braccia che tirano. In cima guardate il panorama e scendete piano.",
+     "hard": "parole-in-rima-difficile-k187-12",
+     "easy": "parole-in-rima-facile-k187-7",
+     "script": {
+      "say": "«Leggo dei versi e mi fermo sul più bello. State attenti: una figura starebbe bene, ma non suona come le altre parole. Quale invece fa rima?»",
+      "first": "Di’ a tempo: «Batto le mani, oggi e…» La dicono tutti. Nella prima riga leggi, fermati e fai nominare ogni figura.",
+      "stuck": "Prova le figure una alla volta alla fine dei versi. Il bambino sente quale suona come la parola di prima."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-who-where",
+     "type": "K-742",
+     "title": "Chi? Dove? Che cosa succede?",
+     "instruction": "Ascolta la storia. Trova la risposta tra tre figure e cerchiala.",
+     "core": "comprensione-del-testo-k742-3",
+     "hard": "comprensione-del-testo-difficile-k742-12",
+     "easy": "comprensione-del-testo-facile-k742-7",
+     "script": {
+      "say": "«Vi leggo una storia corta. Ascoltatela con calma: dopo vi chiedo chi c’era, dove eravamo e che cosa è successo.»",
+      "first": "Leggi la storia due volte, la prima senza domande. Poi una domanda alla volta: chi risponde fa anche vedere la figura.",
+      "stuck": "Rileggi soltanto la frase in cui sta la risposta. Il bambino alza la mano quando la sente passare."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il cammello ad arrivare alla palma",
+     "instruction": "Aiuta il cammello ad arrivare alla palma. Traccia una linea lungo la strada.",
+     "core": "percorsi-e-labirinti-k405-16",
+     "spare": true,
+     "together": "La storia a voce bassa: racconta una storia corta sempre più piano, così tutti ascoltano sempre meglio. All’ultima frase muovi soltanto la bocca: che cosa hai detto?",
+     "script": {
+      "say": "«Certe strade sono chiuse. Se il dito trova un muro, torna indietro e ne prova un’altra: succede a tutti.»",
+      "first": "Andate avanti insieme con il dito fino al primo incrocio. Da che parte si potrebbe andare?",
+      "stuck": "Il bambino mette una crocetta piccola sulla strada chiusa. Così sa che di lì è già passato."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-late",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-primavera",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: primavera",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, primavera",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Trova la grandezza diversa",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine di grandezza diversa.",
+     "core": "discriminazione-visiva-animali-k044",
+     "spare": true,
+     "together": "Il sacchetto degli indizi: nascondi in un sacchetto di stoffa una cosa comune, senza punte. Dai tre indizi: com’è, dove si usa, a che cosa serve. Chi ha capito aspetta il terzo indizio con la mano sulla testa. Poi il sacchetto passa a un bambino.",
+     "script": {
+      "say": "«In ogni fila c’è la stessa figura tante volte, ma una è più grande o più piccola. Trovatela e cerchiatela.»",
+      "first": "Metti in fila tre matite lunghe uguali e una corta. Quale è diversa? Come avete fatto a vederlo?",
+      "stuck": "Il bambino misura con due dita la prima figura e poi porta le dita sulle altre."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928",
+     "title": "Indovina che cos’è: io descrivo",
+     "instruction": "Ascolta i tre indizi. Che cos’è? Cerchia la figura.",
+     "core": "indovina-la-parola-k928-3",
+     "pause": "Fate i semi: accucciati, piccoli. Poi spunta un braccio, l’altro, e crescete fino in punta di piedi. Un respiro lungo e ci si siede.",
+     "hard": "indovina-la-parola-difficile-k928-12",
+     "easy": "indovina-la-parola-facile-k928-7",
+     "script": {
+      "say": "«Un indizio solo non basta: servono tutti. Ascoltateli fino in fondo e poi cercate.»",
+      "first": "Pensa a una cosa della sezione e dai tre indizi, lentamente. Le mani stanno sotto le gambe fino al terzo.",
+      "stuck": "Ripeti gli indizi uno per uno e a ogni indizio il bambino copre con un dito la figura che non va bene."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-541",
+     "title": "Batti le mani: quante volte?",
+     "instruction": "Parole corte e lunghe: batti, colora i cerchi e scrivi il numero.",
+     "core": "divisione-in-sillabe-k541-3",
+     "hard": "divisione-in-sillabe-difficile-k541-12",
+     "easy": "divisione-in-sillabe-facile-k541-7",
+     "script": {
+      "say": "«Diciamo il nome della figura e lo spezziamo con le mani. Un battito, un cerchio colorato.»",
+      "first": "La prima la fate insieme: dite il nome, battete, contate sulle dita, colorate. Dove va scritto il numero vanno bene anche le stanghette.",
+      "stuck": "Al posto delle mani si usa il mento: il dorso della mano lo sfiora, la parola si dice lenta e il mento scende a ogni pezzetto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Porta il kayak fino alla baita",
+     "instruction": "Porta il kayak sull'acqua fino alla baita. Traccia una linea nell'acqua.",
+     "core": "percorsi-e-labirinti-k407-6",
+     "spare": true,
+     "together": "Il grazie del cerchio: ognuno guarda un compagno e gli dice una cosa bella fatta insieme oggi: «Mi hai passato la colla». Comincia tu. Chi non vuole dirlo fa un cenno.",
+     "script": {
+      "say": "«Questa volta si viaggia sull’acqua. Cercate la strada giusta con il dito e solo dopo tirate la linea.»",
+      "first": "Dove comincia il viaggio e dove finisce? Dite insieme «partenza» e «arrivo» toccandoli con il dito.",
+      "stuck": "Si può cominciare anche dall’arrivo e tornare indietro. È un trucco permesso."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-1",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-1",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 1",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 1",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare una tartaruga passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-14",
+     "spare": true,
+     "together": "Mi chiamo e mi muovo: comincia tu: «Mi chiamo… e faccio così», e muovi le spalle. Tutti salutano e ripetono il gesto. Poi tocca al bambino accanto. Chi vuole solo il gesto fa solo il gesto.",
+     "script": {
+      "say": "«Il disegno nasce un passo alla volta. Guardate il primo riquadro piccolo e fate soltanto quello.»",
+      "first": "Fate il primo passo tutti insieme nell’aria. Poi sul foglio, grande, in mezzo allo spazio.",
+      "stuck": "Il disegno non deve essere uguale al modello. Se una linea non piace, si lascia e se ne fa un’altra accanto."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:talk-rules",
+     "type": "K-923",
+     "title": "Alzo la mano, ascolto, aspetto il mio turno",
+     "instruction": "È una buona regola per parlare insieme? Colora sotto sì o no.",
+     "core": "carte-illustrate-k923-4",
+     "pause": "Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta.",
+     "hard": "carte-illustrate-difficile-k923-13",
+     "easy": "carte-illustrate-facile-k923-8",
+     "script": {
+      "say": "«È una buona regola per parlare insieme? Prima risponde il pollice, in su o in giù, e poi la matita. Dite sempre anche perché.»",
+      "first": "Di’ una regola inventata: «Quando parla un altro, io canto». I pollici rispondono. Che cosa succederebbe nel cerchio, se facessimo tutti così? Poi leggi la prima riga.",
+      "stuck": "Fate la prova: tu racconti qualcosa e il bambino fa quello che dice la frase. Com’è stato raccontare così? Adesso sceglie il cerchio."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Aiuta il pinguino ad arrivare al pupazzo di neve",
+     "instruction": "Aiuta il pinguino ad arrivare al pupazzo di neve. Traccia una linea sulla strada larga senza uscire dai bordi.",
+     "core": "percorsi-e-labirinti-k406-7",
+     "hard": "percorsi-e-labirinti-difficile-k406-10",
+     "easy": "percorsi-e-labirinti-facile-k406-2",
+     "script": {
+      "say": "«C’è una strada larga e qualcuno deve arrivare in fondo. Prima cammina il dito, poi la matita, piano piano.»",
+      "first": "Trovate insieme la partenza e l’arrivo. Tutti fanno il viaggio nell’aria con il dito e poi sul foglio.",
+      "stuck": "A ogni curva la matita si può fermare. Se va fuori strada, si riparte da lì senza cancellare."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Trova la grandezza diversa",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine di grandezza diversa.",
+     "core": "discriminazione-visiva-forme-k044",
+     "spare": true,
+     "together": "La stessa canzone, tre volte: «Quale canzone sapete tutti?» Cantatela seduti, poi in piedi, poi sussurrando mentre andate a prendere le scarpe o la giacca.",
+     "script": {
+      "say": "«In ogni fila c’è la stessa figura tante volte, ma una è più grande o più piccola. Trovatela e cerchiatela.»",
+      "first": "Metti in fila tre matite lunghe uguali e una corta. Quale è diversa? Come avete fatto a vederlo?",
+      "stuck": "Il bambino misura con due dita la prima figura e poi porta le dita sulle altre."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-2",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-2",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 2",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 2",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Tacchino in fattoria",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-11",
+     "spare": true,
+     "together": "Si alza chi…: «Si alza chi ha qualcosa di blu addosso. Si alza chi oggi ha bevuto l’acqua.» Dopo qualche frase tua, sono i bambini a dirne una. Di’ solo cose che si vedono o che sono successe a scuola.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:voice-that-fits",
+     "type": "K-930",
+     "title": "Parlo piano o parlo forte? Quale voce serve qui?",
+     "instruction": "Sussurro, voce normale o voce forte? Colora il cerchio.",
+     "core": "i-contrari-k930-3",
+     "pause": "Scuotete le mani, i gomiti, le spalle. Poi fermi: si sente il cuore?",
+     "hard": "i-contrari-difficile-k930-12",
+     "easy": "i-contrari-facile-k930-7",
+     "script": {
+      "say": "«Vi racconto dove siamo e chi deve sentirci. Provate la voce prima di colorare: sussurro, voce normale o voce forte?»",
+      "first": "Di’ «Vieni, è pronto» sussurrando, poi con la voce di sempre, poi forte. I bambini indicano nella sezione un posto per ogni voce.",
+      "stuck": "Fate finta di essere lì. Chiedi: «Chi ti deve sentire? È vicino o lontano?» Se spiega bene un’altra scelta, parlatene insieme."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "title": "Copia il disegno sui quadretti",
+     "instruction": "Guarda il disegno a sinistra. Colora gli stessi quadretti nella griglia vuota per riprodurre il disegno.",
+     "core": "riproduzione-sui-quadretti-k286-6",
+     "hard": "riproduzione-sui-quadretti-difficile-k286-13",
+     "easy": "riproduzione-sui-quadretti-facile-k286-8",
+     "script": {
+      "say": "«Da una parte c’è un disegno fatto di quadretti, dall’altra la griglia è vuota. Colorate gli stessi quadretti, una fila per volta.»",
+      "first": "Fate insieme la prima fila: quanti quadretti restano bianchi all’inizio? E quanti sono colorati? Contateli con il dito.",
+      "stuck": "Una striscia di carta sotto la fila copre il resto. Quando è finita, la striscia scende di un gradino."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Cos'è?",
+     "instruction": "Si vede solo una parte. Cerchia l'immagine intera a cui appartiene.",
+     "core": "discriminazione-visiva-forme-k069",
+     "spare": true,
+     "together": "Il gomitolo: seduti in cerchio, chi tiene il gomitolo di lana dice una cosa che ha fatto stamattina a scuola e lo fa rotolare. Alla fine guardate la ragnatela e riavvolgetela insieme.",
+     "script": {
+      "say": "«Qualcuno ha coperto quasi tutto e se ne vede solo un pezzetto. Che cosa sarà? Cercatelo intero.»",
+      "first": "Nascondi un oggetto dietro un libro e fanne spuntare una parte. Che cosa lo fa riconoscere: la forma, il colore?",
+      "stuck": "Il dito resta sul pezzetto. Il bambino cerca lo stesso colore e la stessa linea nelle figure intere."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-3",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-3",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 3",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 3",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "title": "Disegna un procione partendo da forme semplici",
+     "instruction": "Ripassa le forme tratteggiate nel riquadro, poi completa la figura con le linee nuove di ogni passaggio.",
+     "core": "disegno-guidato-k401-8",
+     "spare": true,
+     "together": "Il bastone della parola: chi tiene in mano un pennello grande parla, gli altri ascoltano. La domanda è facile: quale gioco della sezione ti piace? Il pennello passa anche a chi risponde soltanto indicando.",
+     "script": {
+      "say": "«Le forme per cominciare ci sono già. Le ripassate e poi aggiungete le linee nuove, un passo dopo l’altro.»",
+      "first": "Quali forme riconoscete? Ripassatene una con il dito e dite come si chiama.",
+      "stuck": "Il bambino copre con la mano i passi che vengono dopo e ne guarda uno solo."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:listening-to-noises",
+     "type": "K-903",
+     "title": "Che rumore è? Ascolto con gli occhi chiusi",
+     "instruction": "Ascolta il rumore. Che cosa lo fa? Cerchia la figura.",
+     "core": "i-cinque-sensi-k903-3",
+     "pause": "Fate gli alberi: i piedi sono radici, le braccia sono rami nel vento. Il vento si calma e vi sedete.",
+     "hard": "i-cinque-sensi-difficile-k903-12",
+     "easy": "i-cinque-sensi-facile-k903-7",
+     "script": {
+      "say": "«Chiudete gli occhi: adesso lavorano solo le orecchie. Io faccio il rumore, voi aspettate. Quando dico “via” aprite gli occhi e cercate nella riga.»",
+      "first": "Un giro senza foglio: apri e chiudi un cassetto dietro la schiena. Che cos’era? Da che cosa l’hanno capito?",
+      "stuck": "Rifai il rumore più piano e più lento. Il bambino lo ripete con la sua bocca e poi guarda le figure."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Aiuta l'anatra a nuotare fino al pallone da spiaggia",
+     "instruction": "Aiuta l'anatra a nuotare nel fiume fino al pallone da spiaggia. Traccia una linea nell'acqua.",
+     "core": "percorsi-e-labirinti-k407-7",
+     "hard": "percorsi-e-labirinti-difficile-k407-10",
+     "easy": "percorsi-e-labirinti-facile-k407-2",
+     "script": {
+      "say": "«Questa volta si viaggia sull’acqua. Cercate la strada giusta con il dito e solo dopo tirate la linea.»",
+      "first": "Dove comincia il viaggio e dove finisce? Dite insieme «partenza» e «arrivo» toccandoli con il dito.",
+      "stuck": "Si può cominciare anche dall’arrivo e tornare indietro. È un trucco permesso."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Uguale e diverso",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine diversa.",
+     "core": "discriminazione-visiva-abbigliamento-bn-k039-4",
+     "spare": true,
+     "together": "Leggere con i gesti: leggi una pagina di un libro che conoscono. A ogni animale che nomini, tutti ne fanno il movimento restando seduti.",
+     "script": {
+      "say": "«In ogni fila c’è un intruso. Guardate tutte le figure, una dopo l’altra, e cerchiate quella che non è come le altre.»",
+      "first": "Quattro bambini in fila con le braccia in alto e uno con le braccia larghe: chi è l’intruso? Poi la prima fila del foglio, senza dirlo subito.",
+      "stuck": "Il dito passa piano: «uguale… uguale…» e si ferma quando la voce non può più dire uguale."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-4",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-4",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 4",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 4",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399-12",
+     "spare": true,
+     "together": "Voce di topo, voce di orso: dite tutti «Buongiorno, sezione!» piano piano, poi normale, poi forte una volta sola. Mostra una mano bassa, a metà o in alto: la voce segue la mano. Poi la mano la muove un bambino.",
+     "script": {
+      "say": "«Sotto manca qualcosa. Cercate il posto rimasto vuoto e cerchiatelo.»",
+      "first": "Metti cinque cose in fila. Tutti chiudono gli occhi, tu ne togli una e lasci il buco. Che cosa c’era lì?",
+      "stuck": "Un dito sul disegno di sopra e uno su quello di sotto, sempre nello stesso posto. Le due mani viaggiano insieme."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:whole-body-listening",
+     "type": "K-924",
+     "title": "Occhi, orecchie, corpo: ecco come ascolto",
+     "instruction": "Ascolta e fallo con il corpo. Poi trova la figura e cerchiala.",
+     "core": "i-cinque-sensi-k924-3",
+     "pause": "Saltate cinque volte, leggeri come gatti. Nessuno deve sentirvi atterrare.",
+     "hard": "i-cinque-sensi-difficile-k924-12",
+     "easy": "i-cinque-sensi-facile-k924-7",
+     "script": {
+      "say": "«Io dico una cosa da fare, una volta sola. Prima la fate voi con il corpo, poi cercate sul foglio chi sta facendo la stessa cosa.»",
+      "first": "In piedi, senza foglio: «Mettete una mano sulla testa». Poi: «Girate su voi stessi, piano». Chi si muove in un altro modo lo mostra con le mani. Dopo ci si siede e si comincia.",
+      "stuck": "Il bambino rifà il movimento davanti alle figure e si guarda le braccia e le gambe. Quale figura le tiene così?"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:listen-and-follow-directions",
+     "type": "K-933",
+     "title": "Ascolta e colora: i vestiti d’autunno",
+     "instruction": "Ascolta due cose insieme. Colora tutte e due.",
+     "core": "leggi-e-colora-k933-3",
+     "hard": "leggi-e-colora-difficile-k933-12",
+     "easy": "leggi-e-colora-facile-k933-7",
+     "script": {
+      "say": "«Preparate i pastelli. Questa volta vi dico due cose da colorare tutte insieme: ascoltate fino in fondo e poi cominciate.»",
+      "first": "Fate una prova con il corpo: «Tocca il naso e poi tocca un piede». Quante cose erano? Leggi poi la prima consegna intera, piano, e aspetta che tutti abbiano finito.",
+      "stuck": "Rileggi la consegna. Il bambino tocca la prima cosa e la seconda, e mette vicino i due pastelli. Poi colora."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "title": "Abbina l'ombra",
+     "instruction": "Traccia una linea da ogni immagine alla sua ombra.",
+     "core": "abbinamenti-visivi-professioni-k057-4",
+     "spare": true,
+     "together": "La pioggia delle mani: strofinate le mani, poi battete due dita, poi tutta la mano sulle gambe. Il temporale arriva e se ne va: fatelo al contrario, fino al silenzio.",
+     "script": {
+      "say": "«Ogni cosa ha perso la sua ombra. Guardate bene i contorni: riportate ogni ombra al suo padrone.»",
+      "first": "Apri la mano davanti a una finestra o a una lampada. Quali dita si vedono? Che cosa invece sparisce nell’ombra? Poi la prima figura.",
+      "stuck": "Il bambino cerca una sola cosa speciale: le orecchie, un manico, una punta. Quella resta anche nell’ombra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-5",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-5",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 5",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 5",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "title": "Disegno guidato: ripassa e poi disegna un tamburo",
+     "instruction": "Ripassa con la matita la figura grigia, poi disegnala da solo nel riquadro vuoto accanto.",
+     "core": "disegno-guidato-k402-8",
+     "spare": true,
+     "together": "Orecchie al lavoro: mezzo minuto a occhi chiusi. Che cosa si sente? Una sedia, un passo, un uccello. Fate l’elenco sulle dita. Poi un bambino dietro di te fa un rumore con una cosa della sezione e gli altri indovinano.",
+     "script": {
+      "say": "«Prima la matita impara la strada sul disegno grigio. Poi ci prova da sola nello spazio vuoto.»",
+      "first": "Seguite il contorno grigio con il dito, senza fermarvi. Da dove conviene cominciare?",
+      "stuck": "Per la seconda volta basta la forma più grande. Gli occhi e gli altri particolari arrivano dopo."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-or-different-words",
+     "type": "K-914",
+     "title": "Uguali o diverse? Ascolto due parole",
+     "instruction": "Ascolta bene l’inizio. Uguali o diverse? Colora il cerchio.",
+     "core": "consapevolezza-fonologica-k914-3",
+     "pause": "Girate le spalle avanti e indietro, poi fate una smorfia con tutta la faccia.",
+     "hard": "consapevolezza-fonologica-difficile-k914-12",
+     "easy": "consapevolezza-fonologica-facile-k914-7",
+     "script": {
+      "say": "«Vi dico due parole. Qualche volta sono gemelle, qualche volta cambia solo il primo suono. Se serve, chiedetemi di ripeterle.»",
+      "first": "Provate con i pollici: «bocca – bocca», «bocca – rocca». Ripeti la seconda coppia lentamente. Dove è cambiata la parola?",
+      "stuck": "Mettiti davanti al bambino, così vede la tua bocca. Lui ripete le due parole, poi decide."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:talk-rules",
+     "type": "K-923",
+     "title": "Alzo la mano, ascolto, aspetto il mio turno",
+     "instruction": "È una buona regola per parlare insieme? Colora sotto sì o no.",
+     "core": "carte-illustrate-k923-5",
+     "hard": "carte-illustrate-difficile-k923-14",
+     "easy": "carte-illustrate-facile-k923-9",
+     "script": {
+      "say": "«È una buona regola per parlare insieme? Prima risponde il pollice, in su o in giù, e poi la matita. Dite sempre anche perché.»",
+      "first": "Di’ una regola inventata: «Quando parla un altro, io canto». I pollici rispondono. Che cosa succederebbe nel cerchio, se facessimo tutti così? Poi leggi la prima riga.",
+      "stuck": "Fate la prova: tu racconti qualcosa e il bambino fa quello che dice la frase. Com’è stato raccontare così? Adesso sceglie il cerchio."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta la foca ad arrivare al buco nel ghiaccio",
+     "instruction": "Aiuta la foca ad arrivare al buco nel ghiaccio. Traccia una linea lungo la strada.",
+     "core": "percorsi-e-labirinti-k405-17",
+     "spare": true,
+     "together": "Il rumore più piccolo: chi sa fare il rumore più piccolo del mondo? Uno alla volta, gli altri a occhi chiusi. Alla fine un minuto di silenzio e una pagina di un libro.",
+     "script": {
+      "say": "«Certe strade sono chiuse. Se il dito trova un muro, torna indietro e ne prova un’altra: succede a tutti.»",
+      "first": "Andate avanti insieme con il dito fino al primo incrocio. Da che parte si potrebbe andare?",
+      "stuck": "Il bambino mette una crocetta piccola sulla strada chiusa. Così sa che di lì è già passato."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-6",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-6",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 6",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 6",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "title": "Gioco delle differenze a colori",
+     "instruction": "Cerchia le 5 cose diverse nell'immagine colorata in basso e metti una crocetta per ognuna: almeno una ha cambiato colore.",
+     "core": "gioco-delle-differenze-k398",
+     "spare": true,
+     "together": "Il telefono senza fili, corto: in fila da cinque, il primo dice una parola all’orecchio del secondo e così via. L’ultimo la dice forte. È cambiata? Si ride e si riprova con un’altra parola.",
+     "script": {
+      "say": "«Sotto sono cambiate cinque cose. Qualcuna ha perso un pezzo, qualcuna ha un altro colore. Ogni volta che ne trovate una, fate una crocetta.»",
+      "first": "La prima la cercate insieme. Chi l’ha vista non la dice: racconta soltanto in quale parte del foglio guardare.",
+      "stuck": "In due si trova meglio: un bambino nomina quello che vede sopra, l’altro controlla se sotto c’è."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-232",
+     "title": "Coppie in rima",
+     "instruction": "Collega con una linea ogni immagine a quella con cui fa rima.",
+     "core": "consapevolezza-fonologica-k232-2",
+     "pause": "Remate seduti per terra, avanti e indietro, contando fino a dieci tutti insieme.",
+     "script": {
+      "say": "«Ogni figura cerca la sua compagna. Non si somigliano: è la fine del nome che suona uguale. Prima diciamo tutti i nomi, poi tiriamo le linee.»",
+      "first": "Fai scorrere il dito sulle figure e ditele insieme. Quale nome finisce come il primo? Seguite la strada con il dito, poi con la matita.",
+      "stuck": "Resta su una figura sola. Il bambino la dice, poi la prova accanto a ogni altra. Se una linea va storta si ripassa la strada giusta con un altro colore."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:voice-that-fits",
+     "type": "K-930",
+     "title": "Parlo piano o parlo forte? Quale voce serve qui?",
+     "instruction": "Sussurro, voce normale o voce forte? Colora il cerchio.",
+     "core": "i-contrari-k930-4",
+     "hard": "i-contrari-difficile-k930-13",
+     "easy": "i-contrari-facile-k930-8",
+     "script": {
+      "say": "«Vi racconto dove siamo e chi deve sentirci. Provate la voce prima di colorare: sussurro, voce normale o voce forte?»",
+      "first": "Di’ «Vieni, è pronto» sussurrando, poi con la voce di sempre, poi forte. I bambini indicano nella sezione un posto per ogni voce.",
+      "stuck": "Fate finta di essere lì. Chiedi: «Chi ti deve sentire? È vicino o lontano?» Se spiega bene un’altra scelta, parlatene insieme."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Trova la grandezza diversa",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine di grandezza diversa.",
+     "core": "discriminazione-visiva-vita-marina-bn-k044-2",
+     "spare": true,
+     "together": "Come stava questa parola? Ripensate alla mattina: quale parola avete detto tante volte? Ditela allegra, stanca, misteriosa. Poi mettete insieme a posto i fogli.",
+     "script": {
+      "say": "«In ogni fila c’è la stessa figura tante volte, ma una è più grande o più piccola. Trovatela e cerchiatela.»",
+      "first": "Metti in fila tre matite lunghe uguali e una corta. Quale è diversa? Come avete fatto a vederlo?",
+      "stuck": "Il bambino misura con due dita la prima figura e poi porta le dita sulle altre."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-7",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-7",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 7",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 7",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "title": "Completa il disegno di un dinosauro",
+     "instruction": "Guarda la figura completa, disegna le linee che mancano sulla seconda figura, poi fai un disegno tutto tuo qui sotto.",
+     "core": "disegno-guidato-k403-8",
+     "spare": true,
+     "together": "Fai due cose: «Tocca il naso e poi il ginocchio.» «Gira su te stesso e poi siediti.» Di’ ogni consegna una volta sola, senza fretta. Dopo qualche giro le consegne le inventano i bambini e le esegui anche tu.",
+     "script": {
+      "say": "«Uno dei due disegni è rimasto a metà. Guardate quello intero e mettete quello che manca.»",
+      "first": "Che cosa c’è nel primo e non nel secondo? Mostrate con il dito dove dovrebbe stare.",
+      "stuck": "Un pezzo per volta: il bambino ne sceglie uno, lo guarda bene e lo disegna. Poi passa al successivo."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910",
+     "title": "Batti il ritmo: giro giro tondo e altre filastrocche",
+     "instruction": "Batti le mani. Colora un cerchio per ogni battito.",
+     "core": "parole-in-rima-k910-3",
+     "pause": "In piedi! Allungatevi verso il soffitto, poi fatevi piccoli come un sasso. Tre volte, e ci si siede piano.",
+     "hard": "parole-in-rima-difficile-k910-12",
+     "easy": "parole-in-rima-facile-k910-7",
+     "script": {
+      "say": "«Una filastrocca si ascolta anche con le mani. Io dico un pezzetto piano, voi lo battete e poi colorate un cerchio per ogni battito.»",
+      "first": "Dite «Giro giro tondo» seduti e battetelo sulle ginocchia. Poi leggi il primo pezzo del foglio, lentamente, e rifatelo insieme.",
+      "stuck": "Il bambino mette un tappo o un mattoncino per ogni battito. Poi li conta e colora altrettanti cerchi."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "title": "Copia il disegno sui quadretti",
+     "instruction": "Guarda il disegno a sinistra. Colora gli stessi quadretti nella griglia vuota per riprodurre il disegno.",
+     "core": "riproduzione-sui-quadretti-k286",
+     "hard": "riproduzione-sui-quadretti-difficile-k286-14",
+     "easy": "riproduzione-sui-quadretti-facile-k286-9",
+     "script": {
+      "say": "«Da una parte c’è un disegno fatto di quadretti, dall’altra la griglia è vuota. Colorate gli stessi quadretti, una fila per volta.»",
+      "first": "Fate insieme la prima fila: quanti quadretti restano bianchi all’inizio? E quanti sono colorati? Contateli con il dito.",
+      "stuck": "Una striscia di carta sotto la fila copre il resto. Quando è finita, la striscia scende di un gradino."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Cos'è?",
+     "instruction": "Si vede solo una parte. Cerchia l'immagine intera a cui appartiene.",
+     "core": "discriminazione-visiva-parti-del-corpo-k069-2",
+     "spare": true,
+     "together": "Il massaggio del tempo: seduti in fila, con le dita sulla schiena di chi sta davanti fate sole, vento e pioggia leggera. Prima si chiede: «Va bene se ti tocco la schiena?» Chi preferisce lo fa sulle proprie gambe.",
+     "script": {
+      "say": "«Qualcuno ha coperto quasi tutto e se ne vede solo un pezzetto. Che cosa sarà? Cercatelo intero.»",
+      "first": "Nascondi un oggetto dietro un libro e fanne spuntare una parte. Che cosa lo fa riconoscere: la forma, il colore?",
+      "stuck": "Il dito resta sul pezzetto. Il bambino cerca lo stesso colore e la stessa linea nelle figure intere."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-8",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-8",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 8",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 8",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Tennis al parco",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-12",
+     "spare": true,
+     "together": "Braccia in rima: di’ due parole. Se fanno rima si alzano le braccia, se non fanno rima restano sulle ginocchia. «Vento – cento.» «Vento – foglia.» «Rametto – sacchetto.» Sei coppie bastano.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:finish-the-rhyme",
+     "type": "K-187",
+     "title": "Finisci la rima: quale parola va bene?",
+     "instruction": "Ascolta bene. Quale parola fa rima e va bene? Cerchiala.",
+     "core": "parole-in-rima-k187-4",
+     "pause": "Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta.",
+     "hard": "parole-in-rima-difficile-k187-13",
+     "easy": "parole-in-rima-facile-k187-8",
+     "script": {
+      "say": "«Leggo dei versi e mi fermo sul più bello. State attenti: una figura starebbe bene, ma non suona come le altre parole. Quale invece fa rima?»",
+      "first": "Di’ a tempo: «Batto le mani, oggi e…» La dicono tutti. Nella prima riga leggi, fermati e fai nominare ogni figura.",
+      "stuck": "Prova le figure una alla volta alla fine dei versi. Il bambino sente quale suona come la parola di prima."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-who-where",
+     "type": "K-742",
+     "title": "Chi? Dove? Che cosa succede?",
+     "instruction": "Ascolta la storia. Trova la risposta tra tre figure e cerchiala.",
+     "core": "comprensione-del-testo-k742-4",
+     "hard": "comprensione-del-testo-difficile-k742-13",
+     "easy": "comprensione-del-testo-facile-k742-8",
+     "script": {
+      "say": "«Vi leggo una storia corta. Ascoltatela con calma: dopo vi chiedo chi c’era, dove eravamo e che cosa è successo.»",
+      "first": "Leggi la storia due volte, la prima senza domande. Poi una domanda alla volta: chi risponde fa anche vedere la figura.",
+      "stuck": "Rileggi soltanto la frase in cui sta la risposta. Il bambino alza la mano quando la sente passare."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-242",
+     "title": "Labirinto degli animali",
+     "instruction": "Parti dall'alto e traccia la strada nel labirinto fino ad arrivare al traguardo.",
+     "core": "labirinti-animali-k242",
+     "spare": true,
+     "together": "Le foglie cadono: ogni bambino è una foglia sul ramo. Quando soffi piano, uno alla volta scendono fino a sdraiarsi sul tappeto. Quando tutti sono a terra leggi una pagina.",
+     "script": {
+      "say": "«Si parte dall’alto e si scende fino al traguardo. Il dito fa l’esploratore, la matita viene dopo.»",
+      "first": "Appoggiate il dito sulla partenza. Scendete fino al primo bivio e scegliete insieme dove provare.",
+      "stuck": "Il bambino copre con una mano la parte di labirinto che non gli serve ancora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-9",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-9",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 9",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 9",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare un pinguino passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-15",
+     "spare": true,
+     "together": "Una filastrocca che sapete già: «Quale filastrocca mi insegnate?» I bambini te la dicono, anche con i gesti. Poi ripetetela sottovoce, poi camminando, poi lentissima come tartarughe.",
+     "script": {
+      "say": "«Il disegno nasce un passo alla volta. Guardate il primo riquadro piccolo e fate soltanto quello.»",
+      "first": "Fate il primo passo tutti insieme nell’aria. Poi sul foglio, grande, in mezzo allo spazio.",
+      "stuck": "Il disegno non deve essere uguale al modello. Se una linea non piace, si lascia e se ne fa un’altra accanto."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941",
+     "title": "I tre porcellini: racconto con le figure",
+     "instruction": "Ascolta la fiaba. Che cosa succede prima? Scrivi da 1 a 6.",
+     "core": "storie-in-sequenza-k941-3",
+     "hard": "storie-in-sequenza-difficile-k941-12",
+     "easy": "storie-in-sequenza-facile-k941-7",
+     "script": {
+      "say": "«Vi racconto una fiaba con tre fratellini e un lupo che soffia forte. Poi le figure vanno messe in ordine come nella storia.»",
+      "first": "Racconta la fiaba guardando le figure, con le voci. Tutti soffiano con il lupo. Poi cercate insieme da quale figura si comincia.",
+      "stuck": "Il bambino racconta con il dito sulla figura: «Prima… e poi…». Al posto dei numeri vanno bene i puntini."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:same-or-different-words",
+     "type": "K-914",
+     "title": "Uguali o diverse? Ascolto due parole",
+     "instruction": "Ascolta bene l’inizio. Uguali o diverse? Colora il cerchio.",
+     "core": "consapevolezza-fonologica-k914-4",
+     "pause": "Scuotete le mani, i gomiti, le spalle. Poi fermi: si sente il cuore?",
+     "hard": "consapevolezza-fonologica-difficile-k914-13",
+     "easy": "consapevolezza-fonologica-facile-k914-8",
+     "script": {
+      "say": "«Vi dico due parole. Qualche volta sono gemelle, qualche volta cambia solo il primo suono. Se serve, chiedetemi di ripeterle.»",
+      "first": "Provate con i pollici: «bocca – bocca», «bocca – rocca». Ripeti la seconda coppia lentamente. Dove è cambiata la parola?",
+      "stuck": "Mettiti davanti al bambino, così vede la tua bocca. Lui ripete le due parole, poi decide."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Uguale e diverso",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine diversa.",
+     "core": "discriminazione-visiva-rettili-e-anfibi-k039-5",
+     "spare": true,
+     "together": "La filastrocca bucata: di’ una filastrocca che conoscono e lascia fuori l’ultima parola di ogni verso. La dicono loro. Poi scambiatevi le parti.",
+     "script": {
+      "say": "«In ogni fila c’è un intruso. Guardate tutte le figure, una dopo l’altra, e cerchiate quella che non è come le altre.»",
+      "first": "Quattro bambini in fila con le braccia in alto e uno con le braccia larghe: chi è l’intruso? Poi la prima fila del foglio, senza dirlo subito.",
+      "stuck": "Il dito passa piano: «uguale… uguale…» e si ferma quando la voce non può più dire uguale."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-10",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-10",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 10",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 10",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399-13",
+     "spare": true,
+     "together": "Vedo, vedo: «Vedo una cosa rotonda che sta sul muro.» I bambini cercano con gli occhi e indovinano. Dai sempre due indizi. Poi il gioco lo guida chi ne ha voglia.",
+     "script": {
+      "say": "«Sotto manca qualcosa. Cercate il posto rimasto vuoto e cerchiatelo.»",
+      "first": "Metti cinque cose in fila. Tutti chiudono gli occhi, tu ne togli una e lasci il buco. Che cosa c’era lì?",
+      "stuck": "Un dito sul disegno di sopra e uno su quello di sotto, sempre nello stesso posto. Le due mani viaggiano insieme."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940",
+     "title": "Che cosa succederà? Cerco gli indizi",
+     "instruction": "Ascolta l’inizio. Come va avanti? Cerchia il numero.",
+     "core": "storie-in-sequenza-k940-3",
+     "hard": "storie-in-sequenza-difficile-k940-12",
+     "easy": "storie-in-sequenza-facile-k940-7",
+     "script": {
+      "say": "«Facciamo i detective. Vi leggo come comincia e poi tre modi di andare avanti. Uno solo segue gli indizi.»",
+      "first": "Mettiti la giacca e prendi un ombrello: che cosa farò? «Come lo sapete?» Poi leggi il primo inizio e le tre continuazioni, tenendo su un dito, due dita, tre dita.",
+      "stuck": "Rileggi l’inizio e chiedi che cosa si sa già. Poi rileggi una continuazione alla volta: «Può succedere?» Il numero lo mostri con le dita."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-538",
+     "title": "Quale non fa rima? Trova l’intruso",
+     "instruction": "Tre figure: due fanno rima. Cerchia l’intruso.",
+     "core": "parole-in-rima-k538-3",
+     "pause": "Fate gli alberi: i piedi sono radici, le braccia sono rami nel vento. Il vento si calma e vi sedete.",
+     "hard": "parole-in-rima-difficile-k538-12",
+     "easy": "parole-in-rima-facile-k538-7",
+     "script": {
+      "say": "«In ogni riga c’è un nome che non canta come gli altri. Diteli piano, ascoltate la coda della parola e trovatelo.»",
+      "first": "Prova con tre parole dette da te: «fratello, cancello, matita». Chi ha sentito quella che non c’entra si tocca l’orecchio.",
+      "stuck": "Il bambino dice due nomi per volta: cantano insieme? Quando ha trovato la coppia, l’altro resta fuori da sé."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "title": "Abbina l'ombra",
+     "instruction": "Traccia una linea da ogni immagine alla sua ombra.",
+     "core": "abbinamenti-visivi-colazione-k057-5",
+     "spare": true,
+     "together": "Prima della nanna dell’orso: racconta che l’orso va in letargo e saluta tutti. Ogni bambino gli dice buonanotte a modo suo, anche in un’altra lingua.",
+     "script": {
+      "say": "«Ogni cosa ha perso la sua ombra. Guardate bene i contorni: riportate ogni ombra al suo padrone.»",
+      "first": "Apri la mano davanti a una finestra o a una lampada. Quali dita si vedono? Che cosa invece sparisce nell’ombra? Poi la prima figura.",
+      "stuck": "Il bambino cerca una sola cosa speciale: le orecchie, un manico, una punta. Quella resta anche nell’ombra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-11",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-11",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 11",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 11",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "title": "Disegna un koala partendo da forme semplici",
+     "instruction": "Ripassa le forme tratteggiate nel riquadro, poi completa la figura con le linee nuove di ogni passaggio.",
+     "core": "disegno-guidato-k401-9",
+     "spare": true,
+     "together": "Il libro coperto: prendi un libro con le figure e nascondi la copertina con la mano. Scoprine un pezzetto alla volta. Chi sarà? Dove siamo? Leggetelo poi alla fine della giornata.",
+     "script": {
+      "say": "«Le forme per cominciare ci sono già. Le ripassate e poi aggiungete le linee nuove, un passo dopo l’altro.»",
+      "first": "Quali forme riconoscete? Ripassatene una con il dito e dite come si chiama.",
+      "stuck": "Il bambino copre con la mano i passi che vengono dopo e ne guarda uno solo."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926",
+     "title": "Che cosa vorrà dire? Parole mai sentite",
+     "instruction": "Che cosa vuol dire la parola? Cerchia il numero giusto.",
+     "core": "vocabolario-illustrato-k926-3",
+     "hard": "vocabolario-illustrato-difficile-k926-12",
+     "easy": "vocabolario-illustrato-facile-k926-7",
+     "script": {
+      "say": "«In ogni frase c’è una parola che forse non avete mai sentito. Vi leggo tre spiegazioni: quale va bene?»",
+      "first": "Di’ «Entro quatto quatto, per non svegliare nessuno». Come cammina uno quatto quatto? Fatelo. Le altre parole della frase aiutano.",
+      "stuck": "Rileggi la frase e al posto della parola strana metti una spiegazione alla volta. Il bambino sente quale ci sta. Il numero lo mostri con le dita."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910",
+     "title": "Batti il ritmo: giro giro tondo e altre filastrocche",
+     "instruction": "Batti le mani. Colora un cerchio per ogni battito.",
+     "core": "parole-in-rima-k910-4",
+     "pause": "Saltate cinque volte, leggeri come gatti. Nessuno deve sentirvi atterrare.",
+     "hard": "parole-in-rima-difficile-k910-13",
+     "easy": "parole-in-rima-facile-k910-8",
+     "script": {
+      "say": "«Una filastrocca si ascolta anche con le mani. Io dico un pezzetto piano, voi lo battete e poi colorate un cerchio per ogni battito.»",
+      "first": "Dite «Giro giro tondo» seduti e battetelo sulle ginocchia. Poi leggi il primo pezzo del foglio, lentamente, e rifatelo insieme.",
+      "stuck": "Il bambino mette un tappo o un mattoncino per ogni battito. Poi li conta e colora altrettanti cerchi."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il postino ad arrivare alla cassetta delle lettere",
+     "instruction": "Aiuta il postino ad arrivare alla cassetta delle lettere. Traccia una linea lungo la strada.",
+     "core": "percorsi-e-labirinti-k405-18",
+     "spare": true,
+     "together": "La fine giusta: leggi una storia corta e fermati prima della fine. Tre bambini dicono come potrebbe finire. Poi leggi la fine del libro: anche quella è soltanto una delle fini possibili.",
+     "script": {
+      "say": "«Certe strade sono chiuse. Se il dito trova un muro, torna indietro e ne prova un’altra: succede a tutti.»",
+      "first": "Andate avanti insieme con il dito fino al primo incrocio. Da che parte si potrebbe andare?",
+      "stuck": "Il bambino mette una crocetta piccola sulla strada chiusa. Così sa che di lì è già passato."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-12",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-12",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 12",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 12",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "title": "Gioco delle differenze a colori",
+     "instruction": "Cerchia le 5 cose diverse nell'immagine colorata in basso e metti una crocetta per ognuna: almeno una ha cambiato colore.",
+     "core": "gioco-delle-differenze-k398-5",
+     "spare": true,
+     "together": "Una storia con tre cose: prendi un cucchiaio, un cappello e una scatola. Comincia tu: «C’era una volta un cucchiaio che non voleva dormire…» Ogni bambino aggiunge una frase. Devono entrare tutte e tre le cose.",
+     "script": {
+      "say": "«Sotto sono cambiate cinque cose. Qualcuna ha perso un pezzo, qualcuna ha un altro colore. Ogni volta che ne trovate una, fate una crocetta.»",
+      "first": "La prima la cercate insieme. Chi l’ha vista non la dice: racconta soltanto in quale parte del foglio guardare.",
+      "stuck": "In due si trova meglio: un bambino nomina quello che vede sopra, l’altro controlla se sotto c’è."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "title": "Parole lunghe e parole corte",
+     "instruction": "Batti la parola. Quanti battiti senti? Colora il cerchio.",
+     "core": "divisione-in-sillabe-k904-3",
+     "pause": "Girate le spalle avanti e indietro, poi fate una smorfia con tutta la faccia.",
+     "hard": "divisione-in-sillabe-difficile-k904-12",
+     "easy": "divisione-in-sillabe-facile-k904-7",
+     "script": {
+      "say": "«Quanti battiti ha questa parola? Dite che cosa vedete, battetelo con le mani e cercate i puntini che vanno bene.»",
+      "first": "Battete insieme «re» e «coccodrillo»: uno è corto corto, l’altro non finisce mai. Poi guardate i puntini in alto e fate la prima figura.",
+      "stuck": "Il bambino mette un mattoncino per ogni battito e fa un trenino. Poi conta i vagoni."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:problem-and-solution",
+     "type": "K-942",
+     "title": "Qual è il problema? Come si risolve?",
+     "instruction": "Ascolta il problema. Quale soluzione è buona? Cerchia il numero.",
+     "core": "storie-in-sequenza-k942-3",
+     "hard": "storie-in-sequenza-difficile-k942-12",
+     "easy": "storie-in-sequenza-facile-k942-7",
+     "script": {
+      "say": "«A qualcuno è successo un guaio. Prima diciamo qual è, poi vi leggo tre soluzioni: quale aiuta davvero?»",
+      "first": "Fai rotolare la penna sotto un armadio: «La mano non ci arriva. Che cosa posso fare?» Raccogli due idee. Poi leggi il primo problema e le tre soluzioni, mostrando il numero con le dita.",
+      "stuck": "Dopo ogni soluzione chiedi: «E adesso il guaio c’è ancora?» Se il bambino ne inventa una migliore, va benissimo: ditela a tutti."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Trova la grandezza diversa",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine di grandezza diversa.",
+     "core": "discriminazione-visiva-aula-k044-3",
+     "spare": true,
+     "together": "Lo spettacolo delle ombre: con la luce di una finestra o di una lampada fate le ombre con le mani sul muro. Un uccello, un cane. Che cosa si dicono?",
+     "script": {
+      "say": "«In ogni fila c’è la stessa figura tante volte, ma una è più grande o più piccola. Trovatela e cerchiatela.»",
+      "first": "Metti in fila tre matite lunghe uguali e una corta. Quale è diversa? Come avete fatto a vederlo?",
+      "stuck": "Il bambino misura con due dita la prima figura e poi porta le dita sulle altre."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-13",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-13",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 13",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 13",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "title": "Disegno guidato: ripassa e poi disegna un pellicano",
+     "instruction": "Ripassa con la matita la figura grigia, poi disegnala da solo nel riquadro vuoto accanto.",
+     "core": "disegno-guidato-k402-9",
+     "spare": true,
+     "together": "La statua della storia: di’ una frase di una storia, «Il lupo cammina piano nel bosco», e tutti la mostrano con il corpo, poi si fermano come statue. Fatene cinque. Le ultime due le inventano i bambini.",
+     "script": {
+      "say": "«Prima la matita impara la strada sul disegno grigio. Poi ci prova da sola nello spazio vuoto.»",
+      "first": "Seguite il contorno grigio con il dito, senza fermarvi. Da dove conviene cominciare?",
+      "stuck": "Per la seconda volta basta la forma più grande. Gli occhi e gli altri particolari arrivano dopo."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379",
+     "title": "Storie in sequenza: numera le vignette",
+     "instruction": "Guarda che cosa cambia in ogni storia e scrivi i numeri nei riquadri per mettere le vignette in ordine.",
+     "core": "storie-in-sequenza-k379-4",
+     "hard": "storie-in-sequenza-difficile-k379-13",
+     "easy": "storie-in-sequenza-facile-k379-8",
+     "script": {
+      "say": "«Queste vignette raccontano una storia senza parole, ma si sono mescolate. Guardate che cosa cambia da una all’altra.»",
+      "first": "Bevi un sorso d’acqua: bicchiere pieno, bicchiere a metà, bicchiere vuoto. Quale viene prima? Così si guarda anche la prima fila.",
+      "stuck": "Il bambino cerca la prima e l’ultima. Quelle di mezzo trovano posto dopo. Chi non scrive i numeri fa i puntini."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:finish-the-rhyme",
+     "type": "K-187",
+     "title": "Finisci la rima: quale parola va bene?",
+     "instruction": "Ascolta bene. Quale parola fa rima e va bene? Cerchiala.",
+     "core": "parole-in-rima-k187-5",
+     "pause": "Remate seduti per terra, avanti e indietro, contando fino a dieci tutti insieme.",
+     "hard": "parole-in-rima-difficile-k187-14",
+     "easy": "parole-in-rima-facile-k187-9",
+     "script": {
+      "say": "«Leggo dei versi e mi fermo sul più bello. State attenti: una figura starebbe bene, ma non suona come le altre parole. Quale invece fa rima?»",
+      "first": "Di’ a tempo: «Batto le mani, oggi e…» La dicono tutti. Nella prima riga leggi, fermati e fai nominare ogni figura.",
+      "stuck": "Prova le figure una alla volta alla fine dei versi. Il bambino sente quale suona come la parola di prima."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Cos'è?",
+     "instruction": "Si vede solo una parte. Cerchia l'immagine intera a cui appartiene.",
+     "core": "discriminazione-visiva-utensili-da-cucina-k069-6",
+     "spare": true,
+     "together": "La parola della settimana: scegliete insieme una parola bella sentita in un libro. Ditela a tempo, poi usatela mentre vi preparate a uscire.",
+     "script": {
+      "say": "«Qualcuno ha coperto quasi tutto e se ne vede solo un pezzetto. Che cosa sarà? Cercatelo intero.»",
+      "first": "Nascondi un oggetto dietro un libro e fanne spuntare una parte. Che cosa lo fa riconoscere: la forma, il colore?",
+      "stuck": "Il dito resta sul pezzetto. Il bambino cerca lo stesso colore e la stessa linea nelle figure intere."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-14",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-14",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 14",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 14",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Orso sul fiume",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-13",
+     "spare": true,
+     "together": "I nomi a passi: di’ un nome della sezione e camminate un passo per ogni pezzetto: Tom-ma-so, tre passi. Quale nome vi porta più lontano? Va bene anche il tuo.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-541",
+     "title": "Batti le mani: quante volte?",
+     "instruction": "Parole corte e lunghe: batti, colora i cerchi e scrivi il numero.",
+     "core": "divisione-in-sillabe-k541-4",
+     "pause": "In piedi! Allungatevi verso il soffitto, poi fatevi piccoli come un sasso. Tre volte, e ci si siede piano.",
+     "hard": "divisione-in-sillabe-difficile-k541-13",
+     "easy": "divisione-in-sillabe-facile-k541-8",
+     "script": {
+      "say": "«Diciamo il nome della figura e lo spezziamo con le mani. Un battito, un cerchio colorato.»",
+      "first": "La prima la fate insieme: dite il nome, battete, contate sulle dita, colorate. Dove va scritto il numero vanno bene anche le stanghette.",
+      "stuck": "Al posto delle mani si usa il mento: il dorso della mano lo sfiora, la parola si dice lenta e il mento scende a ogni pezzetto."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940",
+     "title": "Che cosa succederà? Cerco gli indizi",
+     "instruction": "Ascolta l’inizio. Come va avanti? Cerchia il numero.",
+     "core": "storie-in-sequenza-k940-4",
+     "hard": "storie-in-sequenza-difficile-k940-13",
+     "easy": "storie-in-sequenza-facile-k940-8",
+     "script": {
+      "say": "«Facciamo i detective. Vi leggo come comincia e poi tre modi di andare avanti. Uno solo segue gli indizi.»",
+      "first": "Mettiti la giacca e prendi un ombrello: che cosa farò? «Come lo sapete?» Poi leggi il primo inizio e le tre continuazioni, tenendo su un dito, due dita, tre dita.",
+      "stuck": "Rileggi l’inizio e chiedi che cosa si sa già. Poi rileggi una continuazione alla volta: «Può succedere?» Il numero lo mostri con le dita."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-242",
+     "title": "Labirinto degli animali",
+     "instruction": "Parti dall'alto e traccia la strada nel labirinto fino ad arrivare al traguardo.",
+     "core": "labirinti-frutta-k242",
+     "spare": true,
+     "together": "La fila delle sillabe: per andare a lavarvi le mani, chiama i bambini con il nome a pezzetti: «So… fi… a!» Chi si riconosce si alza.",
+     "script": {
+      "say": "«Si parte dall’alto e si scende fino al traguardo. Il dito fa l’esploratore, la matita viene dopo.»",
+      "first": "Appoggiate il dito sulla partenza. Scendete fino al primo bivio e scegliete insieme dove provare.",
+      "stuck": "Il bambino copre con una mano la parte di labirinto che non gli serve ancora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-15",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-15",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 15",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 15",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "title": "Completa il disegno di un rinoceronte",
+     "instruction": "Guarda la figura completa, disegna le linee che mancano sulla seconda figura, poi fai un disegno tutto tuo qui sotto.",
+     "core": "disegno-guidato-k403-9",
+     "spare": true,
+     "together": "Il trenino delle parole: di’ «merenda». Il bambino accanto dice una parola che c’entra: «banana». Quello dopo ne dice una che c’entra con banana. Se il trenino si ferma, tutti fanno «ciuf» e si riparte.",
+     "script": {
+      "say": "«Uno dei due disegni è rimasto a metà. Guardate quello intero e mettete quello che manca.»",
+      "first": "Che cosa c’è nel primo e non nel secondo? Mostrate con il dito dove dovrebbe stare.",
+      "stuck": "Un pezzo per volta: il bambino ne sceglie uno, lo guarda bene e lo disegna. Poi passa al successivo."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:pre-writing-strokes",
+     "type": "K-425",
+     "title": "Il picnic",
+     "instruction": "Ripassa tutto il disegno del picnic. Poi coloralo con i colori che vuoi.",
+     "core": "disegni-tratteggiati-k425",
+     "hard": "disegni-tratteggiati-difficile-k425-12",
+     "easy": "disegni-tratteggiati-facile-k425-2",
+     "script": {
+      "say": "«Il disegno c’è già, ma è fatto di trattini. La vostra matita ci passa sopra piano e lo fa comparire. È gennaio, ma sul foglio è già primavera.»",
+      "first": "Scegliete insieme da dove cominciare e seguite un pezzetto con il dito. Quando è tutto ripassato si colora come si vuole.",
+      "stuck": "Il bambino sceglie una cosa sola del disegno e la finisce. Il resto può aspettare un altro giorno."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "title": "Parole lunghe e parole corte",
+     "instruction": "Batti la parola. Quanti battiti senti? Colora il cerchio.",
+     "core": "divisione-in-sillabe-k904-4",
+     "pause": "Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta.",
+     "hard": "divisione-in-sillabe-difficile-k904-13",
+     "easy": "divisione-in-sillabe-facile-k904-8",
+     "script": {
+      "say": "«Quanti battiti ha questa parola? Dite che cosa vedete, battetelo con le mani e cercate i puntini che vanno bene.»",
+      "first": "Battete insieme «re» e «coccodrillo»: uno è corto corto, l’altro non finisce mai. Poi guardate i puntini in alto e fate la prima figura.",
+      "stuck": "Il bambino mette un mattoncino per ogni battito e fa un trenino. Poi conta i vagoni."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Uguale e diverso",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine diversa.",
+     "core": "discriminazione-visiva-uccelli-b-n-2-k039-6",
+     "spare": true,
+     "together": "Raccontare all’indietro: che cosa abbiamo fatto per ultimo? E prima? E prima ancora? Tornate indietro fino al buongiorno, con un dito per ogni cosa.",
+     "script": {
+      "say": "«In ogni fila c’è un intruso. Guardate tutte le figure, una dopo l’altra, e cerchiate quella che non è come le altre.»",
+      "first": "Quattro bambini in fila con le braccia in alto e uno con le braccia larghe: chi è l’intruso? Poi la prima fila del foglio, senza dirlo subito.",
+      "stuck": "Il dito passa piano: «uguale… uguale…» e si ferma quando la voce non può più dire uguale."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-16",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-16",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 16",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 16",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399-14",
+     "spare": true,
+     "together": "Il cesto dei pezzetti: metti in un cestino cinque cose della sezione. Un bambino ne prende una, tutti ne dicono il nome e lo battono sulle ginocchia. Poi le cose si mettono in fila, dalla parola più corta alla più lunga.",
+     "script": {
+      "say": "«Sotto manca qualcosa. Cercate il posto rimasto vuoto e cerchiatelo.»",
+      "first": "Metti cinque cose in fila. Tutti chiudono gli occhi, tu ne togli una e lasci il buco. Che cosa c’era lì?",
+      "stuck": "Un dito sul disegno di sopra e uno su quello di sotto, sempre nello stesso posto. Le due mani viaggiano insieme."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912",
+     "title": "Unisco e cambio una sillaba",
+     "instruction": "Cambia la prima sillaba. Che parola diventa? Cerchia la figura.",
+     "core": "divisione-in-sillabe-k912-3",
+     "pause": "Scuotete le mani, i gomiti, le spalle. Poi fermi: si sente il cuore?",
+     "hard": "divisione-in-sillabe-difficile-k912-12",
+     "easy": "divisione-in-sillabe-facile-k912-7",
+     "script": {
+      "say": "«Facciamo una magia: togliamo il primo pezzetto a una parola e ne mettiamo un altro. Che parola nasce?»",
+      "first": "Di’ «ca-ro», batti i due pezzetti, poi cambia: via «ca», arriva «mu». La dicono tutti insieme. Dopo passate alla prima figura.",
+      "stuck": "Il bambino tiene un mattoncino per ogni pezzetto. Quando cambia il primo pezzetto, cambia anche il mattoncino, poi li dice uno dopo l’altro."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-who-where",
+     "type": "K-742",
+     "title": "Chi? Dove? Che cosa succede?",
+     "instruction": "Ascolta la storia. Trova la risposta tra tre figure e cerchiala.",
+     "core": "comprensione-del-testo-k742-5",
+     "hard": "comprensione-del-testo-difficile-k742-14",
+     "easy": "comprensione-del-testo-facile-k742-9",
+     "script": {
+      "say": "«Vi leggo una storia corta. Ascoltatela con calma: dopo vi chiedo chi c’era, dove eravamo e che cosa è successo.»",
+      "first": "Leggi la storia due volte, la prima senza domande. Poi una domanda alla volta: chi risponde fa anche vedere la figura.",
+      "stuck": "Rileggi soltanto la frase in cui sta la risposta. Il bambino alza la mano quando la sente passare."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "title": "Cosa riempie il vuoto?",
+     "instruction": "Ogni fila mostra un tipo di immagine. Cerchia il pezzo che riempie il vuoto.",
+     "core": "logica-visiva-campeggio-k068-4",
+     "spare": true,
+     "together": "La soluzione: racconta un piccolo problema: la scatola delle matite non si chiude più. Raccogliete tre soluzioni. Quale si può provare davvero, adesso?",
+     "script": {
+      "say": "«In ogni fila le figure vanno d’accordo tra loro, ma c’è un buco. Quale pezzo lo riempie?»",
+      "first": "Un gessetto, un gessetto, un posto vuoto, un gessetto: che cosa metto qui? «Come fate a saperlo?»",
+      "stuck": "Il bambino dice che cosa hanno di uguale le figure della fila. Poi prova un pezzo alla volta con il dito nel buco."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-17",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-17",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 17",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 17",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare un'anatra passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-16",
+     "spare": true,
+     "together": "Disegni nell’aria: con il dito tutti disegnano nell’aria un cerchio, una riga in piedi, una scala. Poi uno disegna e gli altri dicono che cosa hanno visto. Il disegno più piccolo si fa con la punta del naso.",
+     "script": {
+      "say": "«Il disegno nasce un passo alla volta. Guardate il primo riquadro piccolo e fate soltanto quello.»",
+      "first": "Fate il primo passo tutti insieme nell’aria. Poi sul foglio, grande, in mezzo allo spazio.",
+      "stuck": "Il disegno non deve essere uguale al modello. Se una linea non piace, si lascia e se ne fa un’altra accanto."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:pre-writing-strokes",
+     "type": "K-386",
+     "title": "Pregrafismo: cerchi, quadrati e triangoli",
+     "instruction": "Ripassa ogni forma con la matita. Parti dal punto arancione e segui la freccia.",
+     "core": "pregrafismo-spazio-bn-k386",
+     "hard": "pregrafismo-difficile-meteo-k386",
+     "easy": "pregrafismo-facile-dinosauri-k386",
+     "script": {
+      "say": "«Un cerchio non ha punte, un quadrato ne ha quattro. Il punto arancione dice dove si parte e la freccia da che parte si va.»",
+      "first": "Cercate nella sezione una cosa rotonda e una con gli angoli e seguitene il bordo con il dito. Poi la prima forma del foglio.",
+      "stuck": "A ogni angolo la matita si ferma, conta uno e riparte. Così la punta viene bene."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:how-many-words",
+     "type": "K-911",
+     "title": "Quante parole? Un gettone per ogni parola",
+     "instruction": "Ascolta la frase. Quante parole senti? Colora il cerchio.",
+     "core": "consapevolezza-fonologica-k911-3",
+     "pause": "Fate gli alberi: i piedi sono radici, le braccia sono rami nel vento. Il vento si calma e vi sedete.",
+     "hard": "consapevolezza-fonologica-difficile-k911-12",
+     "easy": "consapevolezza-fonologica-facile-k911-7",
+     "script": {
+      "say": "«Una frase è una fila di parole. Io la dico piano e voi mettete avanti un dito per ogni parola, anche per quelle piccole piccole.»",
+      "first": "Di’ «La palla rotola» camminando: un passo per parola. Quanti passi? Rifatela con tre bambini in fila, ognuno è una parola.",
+      "stuck": "Dai al bambino dei tappi o dei mattoncini. Uno per ogni parola, poi si contano e si cerca il cerchio."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il gabbiano ad arrivare al pesce",
+     "instruction": "Aiuta il gabbiano ad arrivare al pesce. Traccia una linea lungo la strada.",
+     "core": "percorsi-e-labirinti-k405-19",
+     "spare": true,
+     "together": "Scrivere sulla schiena: a coppie, uno disegna con il dito sulla schiena dell’altro un cerchio o una riga. L’altro dice che cosa ha sentito. Chi non vuole usa il palmo della mano.",
+     "script": {
+      "say": "«Certe strade sono chiuse. Se il dito trova un muro, torna indietro e ne prova un’altra: succede a tutti.»",
+      "first": "Andate avanti insieme con il dito fino al primo incrocio. Da che parte si potrebbe andare?",
+      "stuck": "Il bambino mette una crocetta piccola sulla strada chiusa. Così sa che di lì è già passato."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-18",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-18",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 18",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 18",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400",
+     "title": "Coppie di immagini: trova la differenza",
+     "instruction": "Ogni riga mostra lo stesso particolare due volte: cerchia l'unica cosa diversa nell'immagine a destra e metti una crocetta nella casella.",
+     "core": "gioco-delle-differenze-k400",
+     "spare": true,
+     "together": "La frase che cresce: «Il gatto dorme.» Il bambino accanto ripete e aggiunge una parola: «Il gatto dorme piano.» Quando la frase è troppo lunga per tutti, si batte le mani e se ne comincia un’altra.",
+     "script": {
+      "say": "«In ogni riga ci sono due figure quasi gemelle. C’è una cosa sola che non torna: dov’è?»",
+      "first": "Due bambini si mettono nella stessa posa, uno però tiene un braccio piegato. Che cosa cambia? Poi la prima coppia del foglio.",
+      "stuck": "Coprite metà delle due figure. Se da quella parte sono uguali, la differenza sta nell’altra metà."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:problem-and-solution",
+     "type": "K-942",
+     "title": "Qual è il problema? Come si risolve?",
+     "instruction": "Ascolta il problema. Quale soluzione è buona? Cerchia il numero.",
+     "core": "storie-in-sequenza-k942-4",
+     "hard": "storie-in-sequenza-difficile-k942-13",
+     "easy": "storie-in-sequenza-facile-k942-8",
+     "script": {
+      "say": "«A qualcuno è successo un guaio. Prima diciamo qual è, poi vi leggo tre soluzioni: quale aiuta davvero?»",
+      "first": "Fai rotolare la penna sotto un armadio: «La mano non ci arriva. Che cosa posso fare?» Raccogli due idee. Poi leggi il primo problema e le tre soluzioni, mostrando il numero con le dita.",
+      "stuck": "Dopo ogni soluzione chiedi: «E adesso il guaio c’è ancora?» Se il bambino ne inventa una migliore, va benissimo: ditela a tutti."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-541",
+     "title": "Batti le mani: quante volte?",
+     "instruction": "Parole corte e lunghe: batti, colora i cerchi e scrivi il numero.",
+     "core": "divisione-in-sillabe-k541-5",
+     "pause": "Saltate cinque volte, leggeri come gatti. Nessuno deve sentirvi atterrare.",
+     "hard": "divisione-in-sillabe-difficile-k541-14",
+     "easy": "divisione-in-sillabe-facile-k541-9",
+     "script": {
+      "say": "«Diciamo il nome della figura e lo spezziamo con le mani. Un battito, un cerchio colorato.»",
+      "first": "La prima la fate insieme: dite il nome, battete, contate sulle dita, colorate. Dove va scritto il numero vanno bene anche le stanghette.",
+      "stuck": "Al posto delle mani si usa il mento: il dorso della mano lo sfiora, la parola si dice lenta e il mento scende a ogni pezzetto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Trova la grandezza diversa",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine di grandezza diversa.",
+     "core": "discriminazione-visiva-creature-della-foresta-k044-5",
+     "spare": true,
+     "together": "Parole in fila: tre bambini in piedi, ognuno è una parola: «la – luna – dorme». Toccali uno alla volta e la frase si sente. Se si scambiano i posti, che cosa succede?",
+     "script": {
+      "say": "«In ogni fila c’è la stessa figura tante volte, ma una è più grande o più piccola. Trovatela e cerchiatela.»",
+      "first": "Metti in fila tre matite lunghe uguali e una corta. Quale è diversa? Come avete fatto a vederlo?",
+      "stuck": "Il bambino misura con due dita la prima figura e poi porta le dita sulle altre."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-19",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-19",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 19",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 19",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "title": "Disegna un pesce partendo da forme semplici",
+     "instruction": "Ripassa le forme tratteggiate nel riquadro, poi completa la figura con le linee nuove di ogni passaggio.",
+     "core": "disegno-guidato-k401-10",
+     "spare": true,
+     "together": "Il direttore d’orchestra: ognuno sceglie un suono con la bocca o con le mani. Quando alzi le braccia si suona forte, quando le abbassi piano, quando chiudi il pugno silenzio. Poi dirige un bambino.",
+     "script": {
+      "say": "«Le forme per cominciare ci sono già. Le ripassate e poi aggiungete le linee nuove, un passo dopo l’altro.»",
+      "first": "Quali forme riconoscete? Ripassatene una con il dito e dite come si chiama.",
+      "stuck": "Il bambino copre con la mano i passi che vengono dopo e ne guarda uno solo."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-syllable",
+     "type": "K-111",
+     "title": "La stessa sillaba: MA di mano, MA di matita",
+     "instruction": "Ascolta la fine. Quale parola finisce allo stesso modo? Cerchiala.",
+     "core": "divisione-in-sillabe-k111-3",
+     "pause": "Girate le spalle avanti e indietro, poi fate una smorfia con tutta la faccia.",
+     "hard": "divisione-in-sillabe-difficile-k111-12",
+     "easy": "divisione-in-sillabe-facile-k111-7",
+     "script": {
+      "say": "«Oggi conta la fine della parola, l’ultimo pezzetto. Lo dico più forte: quale altra parola finisce così?»",
+      "first": "Battete «baratto-LO» e fermatevi con le mani unite sull’ultimo pezzetto. Quale parola finisce allo stesso modo: «gelo» o «barca»? Poi leggi la prima riga.",
+      "stuck": "Il bambino dice la parola e tiene le mani chiuse sull’ultimo battito: quel pezzetto lo ripete da solo. Poi prova le figure una alla volta."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245",
+     "title": "Pregrafismo: onde e linee curve",
+     "instruction": "Ripassa ogni linea con la matita. Parti dal punto arancione e segui la freccia.",
+     "core": "pregrafismo-fattoria-bn-k245-2",
+     "hard": "pregrafismo-difficile-panetteria-k245",
+     "easy": "pregrafismo-facile-varie-k245",
+     "script": {
+      "say": "«La matita oggi va sulle onde: su e giù, senza alzarsi dal foglio. Parte dal punto arancione.»",
+      "first": "Ripassate una riga nell’aria con il braccio intero, poi con un dito sul foglio, poi con la matita. Mostra tu dov’è il punto di partenza.",
+      "stuck": "Dite piano «suuu… e giù…» mentre la linea sale e scende. La voce va lenta e la mano la segue."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "title": "Cosa riempie il vuoto?",
+     "instruction": "Ogni fila mostra un tipo di immagine. Cerchia il pezzo che riempie il vuoto.",
+     "core": "logica-visiva-natura-bn-k068-5",
+     "spare": true,
+     "together": "Le onde del telo: tenete tutti insieme un lenzuolo o un telo leggero. Onde piccole, onde grandi, mare fermo. Sopra ci può viaggiare una palla morbida.",
+     "script": {
+      "say": "«In ogni fila le figure vanno d’accordo tra loro, ma c’è un buco. Quale pezzo lo riempie?»",
+      "first": "Un gessetto, un gessetto, un posto vuoto, un gessetto: che cosa metto qui? «Come fate a saperlo?»",
+      "stuck": "Il bambino dice che cosa hanno di uguale le figure della fila. Poi prova un pezzo alla volta con il dito nel buco."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-20",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-20",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 20",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 20",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Camper al lago",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-14",
+     "spare": true,
+     "together": "Chi comincia come te? Di’ un pezzetto, «ma», e chiedi parole che cominciano così: mano, matita, maglione. Raccoglietene quattro. Poi provate con «pa» e con «ca».",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "title": "Classifica per categoria",
+     "instruction": "Unisci con una linea ogni immagine al gruppo a cui appartiene.",
+     "core": "vocabolario-illustrato-k235-3",
+     "script": {
+      "say": "«Qui ci sono dei gruppi e tante figure che cercano casa. Dove va questa? Dite sempre anche perché.»",
+      "first": "Metti sul tavolo una matita, un pennello e una tazza. Quali stanno insieme? Poi guardate i gruppi del foglio e collegate la prima figura.",
+      "stuck": "Il bambino dice a che cosa serve o dove vive. Se le linee si incrociano, segue la strada con il dito."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:two-words-make-one",
+     "type": "K-915",
+     "title": "Due parole ne fanno una: portaombrelli",
+     "instruction": "Ascolta la parola lunga. Quale parola senti in fondo? Cerchiala.",
+     "core": "nomi-alterati-k915-3",
+     "pause": "Remate seduti per terra, avanti e indietro, contando fino a dieci tutti insieme.",
+     "hard": "nomi-alterati-difficile-k915-12",
+     "easy": "nomi-alterati-facile-k915-7",
+     "script": {
+      "say": "«Certe parole sono fatte con due parole attaccate. Vi dico la parola lunga: quale parola sentite in fondo?»",
+      "first": "Un pugno è «porta», l’altro pugno è «penne»: avvicinali e dite la parola tutta intera. Poi nascondi il primo pugno. Che cosa resta?",
+      "stuck": "Ripeti la parola lunga con una piccola pausa in mezzo e abbassa la voce sul primo pezzo. Il bambino ripete solo la fine."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Aiuta la tartaruga a nuotare fino alla rana",
+     "instruction": "Aiuta la tartaruga a nuotare nel fiume fino alla rana. Traccia una linea nell'acqua.",
+     "core": "percorsi-e-labirinti-k407-8",
+     "spare": true,
+     "together": "La storia di oggi: chi c’era, dove eravamo, che cosa è successo. Tre bambini, tre frasi, e la giornata è diventata una storia. Se volete, scrivila su un foglio e leggila alla maestra o al maestro che torna.",
+     "script": {
+      "say": "«Questa volta si viaggia sull’acqua. Cercate la strada giusta con il dito e solo dopo tirate la linea.»",
+      "first": "Dove comincia il viaggio e dove finisce? Dite insieme «partenza» e «arrivo» toccandoli con il dito.",
+      "stuck": "Si può cominciare anche dall’arrivo e tornare indietro. È un trucco permesso."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-21",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-21",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 21",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 21",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "title": "Disegno guidato: ripassa e poi disegna un tirannosauro",
+     "instruction": "Ripassa con la matita la figura grigia, poi disegnala da solo nel riquadro vuoto accanto.",
+     "core": "disegno-guidato-k402-10",
+     "spare": true,
+     "together": "Parole incollate: un bambino porta una cosa e dice il suo nome, un altro ne porta una diversa. Unite i due nomi: «libropalla». Che cosa sarà? A che cosa serve? La spiegazione più strana è la benvenuta.",
+     "script": {
+      "say": "«Prima la matita impara la strada sul disegno grigio. Poi ci prova da sola nello spazio vuoto.»",
+      "first": "Seguite il contorno grigio con il dito, senza fermarvi. Da dove conviene cominciare?",
+      "stuck": "Per la seconda volta basta la forma più grande. Gli occhi e gli altri particolari arrivano dopo."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:two-meanings",
+     "type": "K-909",
+     "title": "Una parola, due figure",
+     "instruction": "Ascolta la frase. Di quale figura si parla? Cerchiala.",
+     "core": "vocabolario-illustrato-k909-3",
+     "hard": "vocabolario-illustrato-difficile-k909-12",
+     "easy": "vocabolario-illustrato-facile-k909-7",
+     "script": {
+      "say": "«Due figure si chiamano nello stesso modo, ma sono cose diverse. Ascoltate tutta la frase: di quale parlo?»",
+      "first": "Mostra una gomma per cancellare. E quella che sta intorno alla ruota di una bicicletta, come si chiama? Poi di’: «La gomma è bucata». Quale delle due? Così si ascolta anche la prima riga.",
+      "stuck": "Il bambino mette un dito su ognuna delle due figure con lo stesso nome. Rileggi la frase: quale dito resta?"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912",
+     "title": "Unisco e cambio una sillaba",
+     "instruction": "Cambia la prima sillaba. Che parola diventa? Cerchia la figura.",
+     "core": "divisione-in-sillabe-k912-4",
+     "pause": "In piedi! Allungatevi verso il soffitto, poi fatevi piccoli come un sasso. Tre volte, e ci si siede piano.",
+     "hard": "divisione-in-sillabe-difficile-k912-13",
+     "easy": "divisione-in-sillabe-facile-k912-8",
+     "script": {
+      "say": "«Facciamo una magia: togliamo il primo pezzetto a una parola e ne mettiamo un altro. Che parola nasce?»",
+      "first": "Di’ «ca-ro», batti i due pezzetti, poi cambia: via «ca», arriva «mu». La dicono tutti insieme. Dopo passate alla prima figura.",
+      "stuck": "Il bambino tiene un mattoncino per ogni pezzetto. Quando cambia il primo pezzetto, cambia anche il mattoncino, poi li dice uno dopo l’altro."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Uguale e diverso",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine diversa.",
+     "core": "discriminazione-visiva-animali-k039",
+     "spare": true,
+     "together": "Grazie, oggetto: ognuno saluta una cosa della sezione che ha usato: «Grazie, forbici». Poi la rimette al suo posto.",
+     "script": {
+      "say": "«In ogni fila c’è un intruso. Guardate tutte le figure, una dopo l’altra, e cerchiate quella che non è come le altre.»",
+      "first": "Quattro bambini in fila con le braccia in alto e uno con le braccia larghe: chi è l’intruso? Poi la prima fila del foglio, senza dirlo subito.",
+      "stuck": "Il dito passa piano: «uguale… uguale…» e si ferma quando la voce non può più dire uguale."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-22",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-22",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 22",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 22",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399-15",
+     "spare": true,
+     "together": "Tutto il contrario: «Io dico alto, voi dite…» Cominciate con i gesti: braccia larghe e braccia strette, passo lento e passo veloce. Poi soltanto con le parole.",
+     "script": {
+      "say": "«Sotto manca qualcosa. Cercate il posto rimasto vuoto e cerchiatelo.»",
+      "first": "Metti cinque cose in fila. Tutti chiudono gli occhi, tu ne togli una e lasci il buco. Che cosa c’era lì?",
+      "stuck": "Un dito sul disegno di sopra e uno su quello di sotto, sempre nello stesso posto. Le due mani viaggiano insieme."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928",
+     "title": "Indovina che cos’è: io descrivo",
+     "instruction": "Ascolta i tre indizi. Che cos’è? Cerchia la figura.",
+     "core": "indovina-la-parola-k928-4",
+     "pause": "Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta.",
+     "hard": "indovina-la-parola-difficile-k928-13",
+     "easy": "indovina-la-parola-facile-k928-8",
+     "script": {
+      "say": "«Un indizio solo non basta: servono tutti. Ascoltateli fino in fondo e poi cercate.»",
+      "first": "Pensa a una cosa della sezione e dai tre indizi, lentamente. Le mani stanno sotto le gambe fino al terzo.",
+      "stuck": "Ripeti gli indizi uno per uno e a ogni indizio il bambino copre con un dito la figura che non va bene."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-385",
+     "title": "Pregrafismo: linee verticali, oblique e croci",
+     "instruction": "Ripassa ogni segno con la matita. Parti dal punto arancione e segui la freccia.",
+     "core": "pregrafismo-animali-dello-zoo-bn-k385-3",
+     "hard": "pregrafismo-difficile-parti-del-corpo-k385",
+     "easy": "pregrafismo-facile-cucina-bn-k385-2",
+     "script": {
+      "say": "«Le linee stanno in piedi, si piegano oppure si incrociano. Partite dal punto arancione e fate un segno alla volta.»",
+      "first": "Fate le linee con il corpo: dritti come un palo, poi inclinati, poi con le braccia a croce. Dopo tocca al foglio.",
+      "stuck": "Il bambino segue due volte con il dito, poi con la matita. Se esce un po’, continua da dove è arrivato."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "title": "Abbina l'ombra",
+     "instruction": "Traccia una linea da ogni immagine alla sua ombra.",
+     "core": "abbinamenti-visivi-giocattoli-k057",
+     "spare": true,
+     "together": "Chi è andato via? I bambini chiudono gli occhi, tu ne tocchi uno che si nasconde dietro la porta aperta o dietro un mobile, dove lo vedi. Chi manca? Descrivetelo: ha una maglia a righe…",
+     "script": {
+      "say": "«Ogni cosa ha perso la sua ombra. Guardate bene i contorni: riportate ogni ombra al suo padrone.»",
+      "first": "Apri la mano davanti a una finestra o a una lampada. Quali dita si vedono? Che cosa invece sparisce nell’ombra? Poi la prima figura.",
+      "stuck": "Il bambino cerca una sola cosa speciale: le orecchie, un manico, una punta. Quella resta anche nell’ombra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-23",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-23",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 23",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 23",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "title": "Completa il disegno di un cavalluccio marino",
+     "instruction": "Guarda la figura completa, disegna le linee che mancano sulla seconda figura, poi fai un disegno tutto tuo qui sotto.",
+     "core": "disegno-guidato-k403-10",
+     "spare": true,
+     "together": "Tre che stanno insieme: metti sul tappeto tre cose che c’entrano tra loro e una no. I bambini dicono quale non c’entra e perché. Se qualcuno trova un’altra ragione buona, va bene anche quella.",
+     "script": {
+      "say": "«Uno dei due disegni è rimasto a metà. Guardate quello intero e mettete quello che manca.»",
+      "first": "Che cosa c’è nel primo e non nel secondo? Mostrate con il dito dove dovrebbe stare.",
+      "stuck": "Un pezzo per volta: il bambino ne sceglie uno, lo guarda bene e lo disegna. Poi passa al successivo."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:act-out-verbs",
+     "type": "K-935",
+     "title": "Striscio, saltello, trotto: mimo i verbi",
+     "instruction": "Tu come ti muovi qui? Cerchia il numero.",
+     "core": "i-sinonimi-k935-3",
+     "pause": "Scuotete le mani, i gomiti, le spalle. Poi fermi: si sente il cuore?",
+     "hard": "i-sinonimi-difficile-k935-12",
+     "easy": "i-sinonimi-facile-k935-7",
+     "script": {
+      "say": "«Vi racconto che cosa succede. E voi, lì, come vi muovereste? Leggo tre modi e ne scegliete uno.»",
+      "first": "Prova con il corpo: «Il pavimento è bagnato. Corro o cammino piano?» Fatelo vedere. Poi leggi la prima riga, mostrando il numero con le dita.",
+      "stuck": "Il bambino prova sul posto i tre movimenti, o li fa con due dita sul tavolo. Quale va bene lì?"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:how-many-words",
+     "type": "K-911",
+     "title": "Quante parole? Un gettone per ogni parola",
+     "instruction": "Ascolta la frase. Quante parole senti? Colora il cerchio.",
+     "core": "consapevolezza-fonologica-k911-4",
+     "hard": "consapevolezza-fonologica-difficile-k911-13",
+     "easy": "consapevolezza-fonologica-facile-k911-8",
+     "script": {
+      "say": "«Una frase è una fila di parole. Io la dico piano e voi mettete avanti un dito per ogni parola, anche per quelle piccole piccole.»",
+      "first": "Di’ «La palla rotola» camminando: un passo per parola. Quanti passi? Rifatela con tre bambini in fila, ognuno è una parola.",
+      "stuck": "Dai al bambino dei tappi o dei mattoncini. Uno per ogni parola, poi si contano e si cerca il cerchio."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il contadino ad arrivare al trattore",
+     "instruction": "Aiuta il contadino ad arrivare al trattore. Traccia una linea lungo la strada.",
+     "core": "percorsi-e-labirinti-k405-20",
+     "spare": true,
+     "together": "La torre silenziosa: uno alla volta ognuno mette un mattoncino sulla torre, senza parlare. Quando cade, si dice tutti insieme «oh!» e si ricomincia.",
+     "script": {
+      "say": "«Certe strade sono chiuse. Se il dito trova un muro, torna indietro e ne prova un’altra: succede a tutti.»",
+      "first": "Andate avanti insieme con il dito fino al primo incrocio. Da che parte si potrebbe andare?",
+      "stuck": "Il bambino mette una crocetta piccola sulla strada chiusa. Così sa che di lì è già passato."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-24",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-24",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 24",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 24",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "title": "Gioco delle differenze a colori",
+     "instruction": "Cerchia le 5 cose diverse nell'immagine colorata in basso e metti una crocetta per ognuna: almeno una ha cambiato colore.",
+     "core": "gioco-delle-differenze-k398-6",
+     "spare": true,
+     "together": "L’animale muto: un bambino fa un animale senza voce e gli altri lo indovinano. Poi si raccontano come si muoveva: strisciava, saltellava, trottava?",
+     "script": {
+      "say": "«Sotto sono cambiate cinque cose. Qualcuna ha perso un pezzo, qualcuna ha un altro colore. Ogni volta che ne trovate una, fate una crocetta.»",
+      "first": "La prima la cercate insieme. Chi l’ha vista non la dice: racconta soltanto in quale parte del foglio guardare.",
+      "stuck": "In due si trova meglio: un bambino nomina quello che vede sopra, l’altro controlla se sotto c’è."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:tale-characters",
+     "type": "K-121",
+     "title": "Chi sono? I personaggi delle fiabe",
+     "instruction": "Di chi è questa cosa? Cerchia il personaggio.",
+     "core": "vocabolario-illustrato-k121-3",
+     "pause": "Fate gli alberi: i piedi sono radici, le braccia sono rami nel vento. Il vento si calma e vi sedete.",
+     "hard": "vocabolario-illustrato-difficile-k121-12",
+     "easy": "vocabolario-illustrato-facile-k121-7",
+     "script": {
+      "say": "«Qui c’è una cosa che viene da una fiaba. Di chi è? Chi la usa?»",
+      "first": "Prendi un cestino, o fai finta: «Chi lo porta alla nonna?» Poi guardate la prima figura e leggi la frase. Se una fiaba non è conosciuta da tutti, raccontala in tre frasi.",
+      "stuck": "Il bambino racconta che cosa succede con quella cosa. Poi dice i nomi dei personaggi e prova: «È sua?»"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-246",
+     "title": "Pregrafismo: occhielli, otto e spirali",
+     "instruction": "Ripassa ogni linea con la matita. Parti dal punto arancione e segui la freccia.",
+     "core": "pregrafismo-abbigliamento-bn-k246-2",
+     "hard": "pregrafismo-difficile-fattoria-bn-k246-2",
+     "easy": "pregrafismo-facile-dolci-e-dolciumi-k246",
+     "script": {
+      "say": "«Queste linee fanno le capriole. Partono, girano e continuano il viaggio senza staccarsi dal foglio.»",
+      "first": "Disegnate un ricciolo grande nell’aria con un nastro o con il dito. Poi seguite la prima linea e guardate dove si incrocia.",
+      "stuck": "Nel punto in cui la linea incrocia sé stessa il bambino si ferma, guarda la freccia e poi va avanti."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "title": "Copia il disegno sui quadretti",
+     "instruction": "Guarda il disegno a sinistra. Colora gli stessi quadretti nella griglia vuota per riprodurre il disegno.",
+     "core": "riproduzione-sui-quadretti-k286-2",
+     "spare": true,
+     "together": "Lo specchio: a coppie, uno si muove lentamente e l’altro lo copia come uno specchio. Dopo un minuto si cambia. Finite tutti con lo stesso inchino.",
+     "script": {
+      "say": "«Da una parte c’è un disegno fatto di quadretti, dall’altra la griglia è vuota. Colorate gli stessi quadretti, una fila per volta.»",
+      "first": "Fate insieme la prima fila: quanti quadretti restano bianchi all’inizio? E quanti sono colorati? Contateli con il dito.",
+      "stuck": "Una striscia di carta sotto la fila copre il resto. Quando è finita, la striscia scende di un gradino."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-25",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-25",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 25",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 25",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare un cavallo passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-17",
+     "spare": true,
+     "together": "Le voci delle fiabe: dite «Chi ha mangiato la mia merenda?» come un orso, come un topolino, come una regina. Un bambino sceglie una voce senza dirlo e gli altri indovinano di chi è.",
+     "script": {
+      "say": "«Il disegno nasce un passo alla volta. Guardate il primo riquadro piccolo e fate soltanto quello.»",
+      "first": "Fate il primo passo tutti insieme nell’aria. Poi sul foglio, grande, in mezzo allo spazio.",
+      "stuck": "Il disegno non deve essere uguale al modello. Se una linea non piace, si lascia e se ne fa un’altra accanto."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Lo stesso suono all’inizio?",
+     "instruction": "Ascolta solo l’inizio. È lo stesso suono? Colora sotto sì o no.",
+     "core": "suoni-iniziali-k535-3",
+     "pause": "Saltate cinque volte, leggeri come gatti. Nessuno deve sentirvi atterrare.",
+     "hard": "suoni-iniziali-difficile-k535-12",
+     "easy": "suoni-iniziali-facile-k535-7",
+     "script": {
+      "say": "«Ascoltate soltanto l’inizio, il primissimo suono. È lo stesso per tutte e due? Prima lo diciamo, poi coloriamo.»",
+      "first": "Di’ «sssapone» e «sssedia». Che cosa fa la bocca all’inizio? Poi «sssapone» e «mmmela». Usate i suoni, non i nomi delle lettere.",
+      "stuck": "Il bambino tiene lungo il primo suono e si ferma lì: «mmm…». Poi fa lo stesso con l’altra parola e confronta la bocca."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:picture-talk",
+     "type": "K-083",
+     "title": "Che cosa racconta la figura?",
+     "instruction": "È vero? Guarda la figura e colora sotto sì o no.",
+     "core": "le-domande-della-frase-k083-3",
+     "hard": "le-domande-della-frase-difficile-k083-12",
+     "easy": "le-domande-della-frase-facile-k083-7",
+     "script": {
+      "say": "«Guardate la figura grande in silenzio. Poi vi leggo una frase: è vero? Prima si cerca, poi si colora.»",
+      "first": "Tieni il foglio in alto e aspetta mezzo minuto. Ogni bambino dice una cosa che vede. Poi leggi la prima frase.",
+      "stuck": "Chiedi: «Fammi vedere dove». Se il dito trova la cosa, è vero. Se cerca e non la trova, è no."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "title": "Cosa riempie il vuoto?",
+     "instruction": "Ogni fila mostra un tipo di immagine. Cerchia il pezzo che riempie il vuoto.",
+     "core": "logica-visiva-colori-k068-6",
+     "spare": true,
+     "together": "La borsa del personaggio: che cosa avrà in tasca il lupo? E la fata? Ognuno dice una cosa e la tira fuori per finta.",
+     "script": {
+      "say": "«In ogni fila le figure vanno d’accordo tra loro, ma c’è un buco. Quale pezzo lo riempie?»",
+      "first": "Un gessetto, un gessetto, un posto vuoto, un gessetto: che cosa metto qui? «Come fate a saperlo?»",
+      "stuck": "Il bambino dice che cosa hanno di uguale le figure della fila. Poi prova un pezzo alla volta con il dito nel buco."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-26",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-26",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 26",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 26",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Criceto in camera",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-16",
+     "spare": true,
+     "together": "La stessa parola due volte: «Con la gomma si cancella. E l’altra gomma, quella sotto la bicicletta?» Il tavolo ha le gambe, e noi pure. Cercate insieme nella sezione altri nomi che valgono per due cose.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "title": "Parole lunghe e parole corte",
+     "instruction": "Batti la parola. Quanti battiti senti? Colora il cerchio.",
+     "core": "divisione-in-sillabe-k904-5",
+     "hard": "divisione-in-sillabe-difficile-k904-14",
+     "easy": "divisione-in-sillabe-facile-k904-9",
+     "script": {
+      "say": "«Quanti battiti ha questa parola? Dite che cosa vedete, battetelo con le mani e cercate i puntini che vanno bene.»",
+      "first": "Battete insieme «re» e «coccodrillo»: uno è corto corto, l’altro non finisce mai. Poi guardate i puntini in alto e fate la prima figura.",
+      "stuck": "Il bambino mette un mattoncino per ogni battito e fa un trenino. Poi conta i vagoni."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:two-meanings",
+     "type": "K-909",
+     "title": "Una parola, due figure",
+     "instruction": "Ascolta la frase. Di quale figura si parla? Cerchiala.",
+     "core": "vocabolario-illustrato-k909-4",
+     "pause": "Girate le spalle avanti e indietro, poi fate una smorfia con tutta la faccia.",
+     "hard": "vocabolario-illustrato-difficile-k909-13",
+     "easy": "vocabolario-illustrato-facile-k909-8",
+     "script": {
+      "say": "«Due figure si chiamano nello stesso modo, ma sono cose diverse. Ascoltate tutta la frase: di quale parlo?»",
+      "first": "Mostra una gomma per cancellare. E quella che sta intorno alla ruota di una bicicletta, come si chiama? Poi di’: «La gomma è bucata». Quale delle due? Così si ascolta anche la prima riga.",
+      "stuck": "Il bambino mette un dito su ognuna delle due figure con lo stesso nome. Rileggi la frase: quale dito resta?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-242",
+     "title": "Labirinto degli animali",
+     "instruction": "Parti dall'alto e traccia la strada nel labirinto fino ad arrivare al traguardo.",
+     "core": "labirinti-giocattoli-k242",
+     "spare": true,
+     "together": "Leggimi una figura: scegli un libro senza leggere le parole. Ogni bambino racconta una pagina. Alla fine rileggi tu e sentite che cosa è diverso.",
+     "script": {
+      "say": "«Si parte dall’alto e si scende fino al traguardo. Il dito fa l’esploratore, la matita viene dopo.»",
+      "first": "Appoggiate il dito sulla partenza. Scendete fino al primo bivio e scegliete insieme dove provare.",
+      "stuck": "Il bambino copre con una mano la parte di labirinto che non gli serve ancora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-27",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-27",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 27",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 27",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "title": "Disegna un fungo partendo da forme semplici",
+     "instruction": "Ripassa le forme tratteggiate nel riquadro, poi completa la figura con le linee nuove di ogni passaggio.",
+     "core": "disegno-guidato-k401-11",
+     "spare": true,
+     "together": "La valigia dei suoni: «Parto e metto in valigia una sciarpa, un sasso…» Che cosa hanno in comune? Cominciano tutte con sss. Ognuno mette in valigia una cosa e tutti dicono se può entrare.",
+     "script": {
+      "say": "«Le forme per cominciare ci sono già. Le ripassate e poi aggiungete le linee nuove, un passo dopo l’altro.»",
+      "first": "Quali forme riconoscete? Ripassatene una con il dito e dite come si chiama.",
+      "stuck": "Il bambino copre con la mano i passi che vengono dopo e ne guarda uno solo."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:onset-rime-blend",
+     "type": "K-908",
+     "title": "La lingua del robot: che parola è?",
+     "instruction": "Ascolta bene tutta la parola del robot. Cerchia la figura.",
+     "core": "consapevolezza-fonologica-k908-3",
+     "pause": "Remate seduti per terra, avanti e indietro, contando fino a dieci tutti insieme.",
+     "hard": "consapevolezza-fonologica-difficile-k908-12",
+     "easy": "consapevolezza-fonologica-facile-k908-7",
+     "script": {
+      "say": "«Il robot parla a scatti e nessuno lo capisce. Voi siete gli interpreti: ascoltate i pezzi e dite la parola come la diciamo noi.»",
+      "first": "Parla come il robot: «fff… agiolo». Ripetilo due volte e aspetta. Poi dite insieme la parola giusta e passate alla prima riga.",
+      "stuck": "Accorcia la pausa ogni volta che ripeti. Se ancora non viene, fai nominare le figure e poi rifai la voce del robot."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926",
+     "title": "Che cosa vorrà dire? Parole mai sentite",
+     "instruction": "Che cosa vuol dire la parola? Cerchia il numero giusto.",
+     "core": "vocabolario-illustrato-k926-4",
+     "hard": "vocabolario-illustrato-difficile-k926-13",
+     "easy": "vocabolario-illustrato-facile-k926-8",
+     "script": {
+      "say": "«In ogni frase c’è una parola che forse non avete mai sentito. Vi leggo tre spiegazioni: quale va bene?»",
+      "first": "Di’ «Entro quatto quatto, per non svegliare nessuno». Come cammina uno quatto quatto? Fatelo. Le altre parole della frase aiutano.",
+      "stuck": "Rileggi la frase e al posto della parola strana metti una spiegazione alla volta. Il bambino sente quale ci sta. Il numero lo mostri con le dita."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Uguale e diverso",
+     "instruction": "Guarda ogni fila. Cerchia l'immagine diversa.",
+     "core": "discriminazione-visiva-frutta-k039",
+     "spare": true,
+     "together": "Il saluto del robot: chiama i bambini tirando il primo suono: «Mmmm…arta!» Chi viene chiamato si alza a scatti, come un robot, e va a prepararsi.",
+     "script": {
+      "say": "«In ogni fila c’è un intruso. Guardate tutte le figure, una dopo l’altra, e cerchiate quella che non è come le altre.»",
+      "first": "Quattro bambini in fila con le braccia in alto e uno con le braccia larghe: chi è l’intruso? Poi la prima fila del foglio, senza dirlo subito.",
+      "stuck": "Il dito passa piano: «uguale… uguale…» e si ferma quando la voce non può più dire uguale."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-28",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-28",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 28",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 28",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399-16",
+     "spare": true,
+     "together": "La fotografia: scegli in un libro una figura grande. Tutti la guardano per qualche secondo, poi la giri. Che cosa c’era? Di che colore era il tetto? Giratela di nuovo e controllate.",
+     "script": {
+      "say": "«Sotto manca qualcosa. Cercate il posto rimasto vuoto e cerchiatelo.»",
+      "first": "Metti cinque cose in fila. Tutti chiudono gli occhi, tu ne togli una e lasci il buco. Che cosa c’era lì?",
+      "stuck": "Un dito sul disegno di sopra e uno su quello di sotto, sempre nello stesso posto. Le due mani viaggiano insieme."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:print-around-us",
+     "type": "K-905",
+     "title": "Le scritte intorno a me: insegne e cartelli",
+     "instruction": "Che cosa trovi dove c’è questo cartello? Cerchia la figura.",
+     "core": "conoscenza-delle-lettere-k905-3",
+     "pause": "In piedi! Allungatevi verso il soffitto, poi fatevi piccoli come un sasso. Tre volte, e ci si siede piano.",
+     "hard": "conoscenza-delle-lettere-difficile-k905-12",
+     "easy": "conoscenza-delle-lettere-facile-k905-7",
+     "script": {
+      "say": "«I cartelli ci parlano, anche se non sappiamo ancora leggere. Io leggo il cartello e la frase, voi trovate la figura che la finisce.»",
+      "first": "Guardatevi intorno: dove c’è un segno o una scritta nella nostra sezione? Che cosa si trova lì? Poi guardate il primo cartello.",
+      "stuck": "Fai guardare il disegnino e la forma del cartello. Il bambino dice la frase intera con ogni figura e sente quale è vera."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "title": "La galleria delle spirali",
+     "instruction": "Ripassa le spirali e gli occhielli: la lumaca, il lecca-lecca, il fiocco, il bretzel e la girandola.",
+     "core": "disegni-tratteggiati-k424",
+     "hard": "disegni-tratteggiati-difficile-k424-12",
+     "easy": "disegni-tratteggiati-facile-k424-2",
+     "script": {
+      "say": "«Una spirale è una strada che gira e gira. Seguite i trattini senza fretta, dall’inizio alla fine.»",
+      "first": "Tutti in piedi, un dito in alto: girate in tondo, ogni giro un po’ più piccolo. Poi scegliete il primo disegno del foglio.",
+      "stuck": "Se la linea è lunga, il bambino la divide in due viaggi e si riposa in mezzo."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "title": "Abbina l'ombra",
+     "instruction": "Traccia una linea da ogni immagine alla sua ombra.",
+     "core": "abbinamenti-visivi-veicoli-k057",
+     "spare": true,
+     "together": "E dopo? Mostra l’ultima figura di un libro e chiedi che cosa succederà il giorno dopo. Tre idee. Poi il libro torna sullo scaffale.",
+     "script": {
+      "say": "«Ogni cosa ha perso la sua ombra. Guardate bene i contorni: riportate ogni ombra al suo padrone.»",
+      "first": "Apri la mano davanti a una finestra o a una lampada. Quali dita si vedono? Che cosa invece sparisce nell’ombra? Poi la prima figura.",
+      "stuck": "Il bambino cerca una sola cosa speciale: le orecchie, un manico, una punta. Quella resta anche nell’ombra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-29",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 29",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 29",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "title": "Disegno guidato: ripassa e poi disegna un fungo",
+     "instruction": "Ripassa con la matita la figura grigia, poi disegnala da solo nel riquadro vuoto accanto.",
+     "core": "disegno-guidato-k402-11",
+     "spare": true,
+     "together": "Indovinelli della sezione: «Ha quattro gambe e non cammina, e adesso mi tiene seduto un bambino.» Fai tre indovinelli sulle cose intorno a voi. Poi li inventano i bambini a coppie.",
+     "script": {
+      "say": "«Prima la matita impara la strada sul disegno grigio. Poi ci prova da sola nello spazio vuoto.»",
+      "first": "Seguite il contorno grigio con il dito, senza fermarvi. Da dove conviene cominciare?",
+      "stuck": "Per la seconda volta basta la forma più grande. Gli occhi e gli altri particolari arrivano dopo."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fact-book-or-story-book",
+     "type": "K-744",
+     "title": "Libro di storie o libro che spiega?",
+     "instruction": "Ascolta la frase. Da quale libro viene? Colora il cerchio.",
+     "core": "classificare-categorie-k744-3",
+     "pause": "Camminate sul posto come nell’erba alta, poi come sulla sabbia che scotta.",
+     "hard": "classificare-categorie-difficile-k744-12",
+     "easy": "classificare-categorie-facile-k744-7",
+     "script": {
+      "say": "«Vi leggo una frase. Viene da un libro che racconta una storia o da un libro che spiega com’è fatto il mondo?»",
+      "first": "Prendi due libri della sezione, uno per tipo, e leggi una riga di ciascuno. In quale succede qualcosa di inventato?",
+      "stuck": "Chiedi: «Può succedere davvero?» Il bambino può tenere vicino i due libri veri e indicarne uno."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:same-syllable",
+     "type": "K-111",
+     "title": "La stessa sillaba: MA di mano, MA di matita",
+     "instruction": "Ascolta la fine. Quale parola finisce allo stesso modo? Cerchiala.",
+     "core": "divisione-in-sillabe-k111-4",
+     "hard": "divisione-in-sillabe-difficile-k111-13",
+     "easy": "divisione-in-sillabe-facile-k111-8",
+     "script": {
+      "say": "«Oggi conta la fine della parola, l’ultimo pezzetto. Lo dico più forte: quale altra parola finisce così?»",
+      "first": "Battete «baratto-LO» e fermatevi con le mani unite sull’ultimo pezzetto. Quale parola finisce allo stesso modo: «gelo» o «barca»? Poi leggi la prima riga.",
+      "stuck": "Il bambino dice la parola e tiene le mani chiuse sull’ultimo battito: quel pezzetto lo ripete da solo. Poi prova le figure una alla volta."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aiuta il robot ad arrivare al gelato",
+     "instruction": "Aiuta il robot ad arrivare al gelato. Traccia una linea lungo la strada.",
+     "core": "percorsi-e-labirinti-k405-21",
+     "spare": true,
+     "together": "Il mare in sezione: sdraiati sul tappeto, respirate piano: l’onda arriva, l’onda va via. Una mano sulla pancia sente il mare che si muove.",
+     "script": {
+      "say": "«Certe strade sono chiuse. Se il dito trova un muro, torna indietro e ne prova un’altra: succede a tutti.»",
+      "first": "Andate avanti insieme con il dito fino al primo incrocio. Da che parte si potrebbe andare?",
+      "stuck": "Il bambino mette una crocetta piccola sulla strada chiusa. Così sa che di lì è già passato."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-30",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 30",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 30",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "title": "Gioco delle differenze a colori",
+     "instruction": "Cerchia le 5 cose diverse nell'immagine colorata in basso e metti una crocetta per ognuna: almeno una ha cambiato colore.",
+     "core": "gioco-delle-differenze-k398-7",
+     "spare": true,
+     "together": "Parole nuove di zecca: inventa una parola, «plinfolo», e chiedi che cosa potrebbe essere. Ogni bambino dice la sua idea. Alla fine votate con il pollice quale animale o quale cosa è diventata.",
+     "script": {
+      "say": "«Sotto sono cambiate cinque cose. Qualcuna ha perso un pezzo, qualcuna ha un altro colore. Ogni volta che ne trovate una, fate una crocetta.»",
+      "first": "La prima la cercate insieme. Chi l’ha vista non la dice: racconta soltanto in quale parte del foglio guardare.",
+      "stuck": "In due si trova meglio: un bambino nomina quello che vede sopra, l’altro controlla se sotto c’è."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:numbered-steps-how-to",
+     "type": "K-947",
+     "title": "Passo dopo passo: ricette e istruzioni con le figure",
+     "instruction": "Ascolta i passi. Che cosa si fa prima? Scrivi da 1 a 4.",
+     "core": "leggi-ed-esegui-k947-3",
+     "pause": "Scuotete le mani, i gomiti, le spalle. Poi fermi: si sente il cuore?",
+     "hard": "leggi-ed-esegui-difficile-k947-12",
+     "easy": "leggi-ed-esegui-facile-k947-7",
+     "script": {
+      "say": "«Per fare una cosa ci vogliono i passi giusti, uno dopo l’altro. Io li leggo e voi li ritrovate nelle figure.»",
+      "first": "Fai finta di lavarti i denti cominciando dal risciacquo. Che cosa non va? Ditelo nell’ordine giusto. Poi leggi i passi del foglio, due volte.",
+      "stuck": "Il bambino fa i gesti mentre tu rileggi e si ferma a ogni figura. Al posto dei numeri può mettere dei puntini: uno, due, tre, quattro."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-538",
+     "title": "Quale non fa rima? Trova l’intruso",
+     "instruction": "Tre figure: due fanno rima. Cerchia l’intruso.",
+     "core": "parole-in-rima-k538-4",
+     "hard": "parole-in-rima-difficile-k538-13",
+     "easy": "parole-in-rima-facile-k538-8",
+     "script": {
+      "say": "«In ogni riga c’è un nome che non canta come gli altri. Diteli piano, ascoltate la coda della parola e trovatelo.»",
+      "first": "Prova con tre parole dette da te: «fratello, cancello, matita». Chi ha sentito quella che non c’entra si tocca l’orecchio.",
+      "stuck": "Il bambino dice due nomi per volta: cantano insieme? Quando ha trovato la coppia, l’altro resta fuori da sé."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "title": "Copia il disegno sui quadretti",
+     "instruction": "Guarda il disegno a sinistra. Colora gli stessi quadretti nella griglia vuota per riprodurre il disegno.",
+     "core": "riproduzione-sui-quadretti-k286-3",
+     "spare": true,
+     "together": "L’eco: di’ una frase corta con una voce strana e la sezione la ripete uguale. Poi la frase la dice un bambino. L’ultima è un saluto.",
+     "script": {
+      "say": "«Da una parte c’è un disegno fatto di quadretti, dall’altra la griglia è vuota. Colorate gli stessi quadretti, una fila per volta.»",
+      "first": "Fate insieme la prima fila: quanti quadretti restano bianchi all’inizio? E quanti sono colorati? Contateli con il dito.",
+      "stuck": "Una striscia di carta sotto la fila copre il resto. Quando è finita, la striscia scende di un gradino."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-31",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-31",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 31",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 31",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "title": "Completa il disegno di un granchio",
+     "instruction": "Guarda la figura completa, disegna le linee che mancano sulla seconda figura, poi fai un disegno tutto tuo qui sotto.",
+     "core": "disegno-guidato-k403-11",
+     "spare": true,
+     "together": "A caccia di scritte: camminate piano per la sezione e cercate dove c’è qualcosa di scritto: un’etichetta, un cartellone, un libro. Ogni volta fermatevi: secondo voi che cosa dice?",
+     "script": {
+      "say": "«Uno dei due disegni è rimasto a metà. Guardate quello intero e mettete quello che manca.»",
+      "first": "Che cosa c’è nel primo e non nel secondo? Mostrate con il dito dove dovrebbe stare.",
+      "stuck": "Un pezzo per volta: il bambino ne sceglie uno, lo guarda bene e lo disegna. Poi passa al successivo."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928",
+     "title": "Indovina che cos’è: io descrivo",
+     "instruction": "Ascolta i tre indizi. Che cos’è? Cerchia la figura.",
+     "core": "indovina-la-parola-k928-5",
+     "hard": "indovina-la-parola-difficile-k928-14",
+     "easy": "indovina-la-parola-facile-k928-9",
+     "script": {
+      "say": "«Un indizio solo non basta: servono tutti. Ascoltateli fino in fondo e poi cercate.»",
+      "first": "Pensa a una cosa della sezione e dai tre indizi, lentamente. Le mani stanno sotto le gambe fino al terzo.",
+      "stuck": "Ripeti gli indizi uno per uno e a ogni indizio il bambino copre con un dito la figura che non va bene."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:onset-rime-blend",
+     "type": "K-908",
+     "title": "La lingua del robot: che parola è?",
+     "instruction": "Ascolta bene tutta la parola del robot. Cerchia la figura.",
+     "core": "consapevolezza-fonologica-k908-4",
+     "pause": "Fate gli alberi: i piedi sono radici, le braccia sono rami nel vento. Il vento si calma e vi sedete.",
+     "hard": "consapevolezza-fonologica-difficile-k908-13",
+     "easy": "consapevolezza-fonologica-facile-k908-8",
+     "script": {
+      "say": "«Il robot parla a scatti e nessuno lo capisce. Voi siete gli interpreti: ascoltate i pezzi e dite la parola come la diciamo noi.»",
+      "first": "Parla come il robot: «fff… agiolo». Ripetilo due volte e aspetta. Poi dite insieme la parola giusta e passate alla prima riga.",
+      "stuck": "Accorcia la pausa ogni volta che ripeti. Se ancora non viene, fai nominare le figure e poi rifai la voce del robot."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "title": "Cosa riempie il vuoto?",
+     "instruction": "Ogni fila mostra un tipo di immagine. Cerchia il pezzo che riempie il vuoto.",
+     "core": "logica-visiva-forme-k068",
+     "spare": true,
+     "together": "Un cartello per domani: decidete insieme che cosa deve ricordare la sezione di domani. Tu scrivi le parole che ti dettano, un bambino fa il disegno e lo appendete.",
+     "script": {
+      "say": "«In ogni fila le figure vanno d’accordo tra loro, ma c’è un buco. Quale pezzo lo riempie?»",
+      "first": "Un gessetto, un gessetto, un posto vuoto, un gessetto: che cosa metto qui? «Come fate a saperlo?»",
+      "stuck": "Il bambino dice che cosa hanno di uguale le figure della fila. Poi prova un pezzo alla volta con il dito nel buco."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-32",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-32",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 32",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 32",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Trova le 3 grandi differenze: Ora del bagnetto",
+     "instruction": "Guarda bene l'immagine in alto, cerchia le 3 grandi differenze nell'immagine in basso e metti una crocetta nelle 3 caselle.",
+     "core": "gioco-delle-differenze-k397-17",
+     "spare": true,
+     "together": "Vero o inventato? Di’ una frase: «Le rane saltano.» «Le rane guidano l’autobus.» Per il vero ci si siede, per l’inventato ci si alza. Poi le frasi le dicono i bambini.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma sotto è cambiato qualcosa di grande. Cercate con calma e cerchiate quello che trovate.»",
+      "first": "Un bambino si mette in posa davanti a tutti. Gli altri chiudono gli occhi e lui cambia una cosa. Quale?",
+      "stuck": "Si guarda un angolo per volta: sopra, sotto, e poi l’angolo accanto. La mano copre il resto."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:two-words-make-one",
+     "type": "K-915",
+     "title": "Due parole ne fanno una: portaombrelli",
+     "instruction": "Ascolta la parola lunga. Quale parola senti in fondo? Cerchiala.",
+     "core": "nomi-alterati-k915-4",
+     "pause": "Saltate cinque volte, leggeri come gatti. Nessuno deve sentirvi atterrare.",
+     "hard": "nomi-alterati-difficile-k915-13",
+     "easy": "nomi-alterati-facile-k915-8",
+     "script": {
+      "say": "«Certe parole sono fatte con due parole attaccate. Vi dico la parola lunga: quale parola sentite in fondo?»",
+      "first": "Un pugno è «porta», l’altro pugno è «penne»: avvicinali e dite la parola tutta intera. Poi nascondi il primo pugno. Che cosa resta?",
+      "stuck": "Ripeti la parola lunga con una piccola pausa in mezzo e abbassa la voce sul primo pezzo. Il bambino ripete solo la fine."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-430",
+     "title": "Il razzo delle forme",
+     "instruction": "Ripassa tutte le forme del razzo e del cielo. Poi colora tutti i cerchi.",
+     "core": "disegni-tratteggiati-k430",
+     "hard": "disegni-tratteggiati-difficile-k430-12",
+     "easy": "disegni-tratteggiati-facile-k430-2",
+     "script": {
+      "say": "«Qui dentro si nascondono tante forme. Cercatele con il dito, poi ripassatele e alla fine colorate soltanto i cerchi.»",
+      "first": "Quale forma riconoscete per prima? Ditene il nome e ripassate il suo bordo nell’aria.",
+      "stuck": "Il bambino finisce tutte le forme di un tipo e poi passa a un altro. Per trovare un cerchio chiede: «Ha delle punte?»"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Risolvi il labirinto e colora la spiaggia",
+     "instruction": "Traccia la strada del granchio fino al castello di sabbia e colora tutta la strada. Poi colora il disegno della spiaggia.",
+     "core": "percorsi-e-labirinti-k413",
+     "spare": true,
+     "together": "Consigli di lettura: tre bambini mostrano un libro che piace a loro e dicono una sola frase. Leggete la prima pagina di quello più votato.",
+     "script": {
+      "say": "«Trovate la strada e coloratela tutta. Alla fine si vede bene da lontano.»",
+      "first": "Fate il percorso con il dito, poi scegliete un colore per la strada. Il resto del disegno si colora se c’è tempo.",
+      "stuck": "Con la matita il bambino mette dei puntini dove vuole passare. Dopo li unisce colorando."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-33",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-33",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 33",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 33",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "title": "Come disegnare un tamburo passo dopo passo",
+     "instruction": "Guarda i passaggi numerati e disegna la figura nel riquadro grande: prima il contorno, poi le linee nuove che vedi in ogni passaggio.",
+     "core": "disegno-guidato-k396-18",
+     "spare": true,
+     "together": "Insegnami come si fa: un bambino ti spiega passo per passo come ci si lava le mani o come si mette in ordine l’angolo delle costruzioni. Tu fai soltanto quello che dice, neanche una cosa in più.",
+     "script": {
+      "say": "«Il disegno nasce un passo alla volta. Guardate il primo riquadro piccolo e fate soltanto quello.»",
+      "first": "Fate il primo passo tutti insieme nell’aria. Poi sul foglio, grande, in mezzo allo spazio.",
+      "stuck": "Il disegno non deve essere uguale al modello. Se una linea non piace, si lascia e se ne fa un’altra accanto."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:tell-an-experience",
+     "type": "K-927",
+     "title": "La mano che racconta: chi, dove, quando",
+     "instruction": "Ascolta il racconto. Cinque domande, come le dita! Cerchia.",
+     "core": "le-domande-della-frase-k927-3",
+     "hard": "le-domande-della-frase-difficile-k927-12",
+     "easy": "le-domande-della-frase-facile-k927-7",
+     "script": {
+      "say": "«Una mano può raccontare: ogni dito fa una domanda. Ascoltate che cosa è successo a un bambino e poi rispondete, un dito alla volta.»",
+      "first": "Leggi il racconto con calma, una volta sola. Poi tocca un dito per ogni domanda: con chi, dove, quando, che cosa, e com’è finita.",
+      "stuck": "Rileggi soltanto la frase in cui sta la risposta. Un dito alla volta basta."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "title": "Lo stesso suono all’inizio?",
+     "instruction": "Ascolta solo l’inizio. È lo stesso suono? Colora sotto sì o no.",
+     "core": "suoni-iniziali-k535-4",
+     "pause": "Girate le spalle avanti e indietro, poi fate una smorfia con tutta la faccia.",
+     "hard": "suoni-iniziali-difficile-k535-13",
+     "easy": "suoni-iniziali-facile-k535-8",
+     "script": {
+      "say": "«Ascoltate soltanto l’inizio, il primissimo suono. È lo stesso per tutte e due? Prima lo diciamo, poi coloriamo.»",
+      "first": "Di’ «sssapone» e «sssedia». Che cosa fa la bocca all’inizio? Poi «sssapone» e «mmmela». Usate i suoni, non i nomi delle lettere.",
+      "stuck": "Il bambino tiene lungo il primo suono e si ferma lì: «mmm…». Poi fa lo stesso con l’altra parola e confronta la bocca."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "title": "Abbina l'ombra",
+     "instruction": "Traccia una linea da ogni immagine alla sua ombra.",
+     "core": "abbinamenti-visivi-fiori-k057-2",
+     "spare": true,
+     "together": "La ricetta della mattina: che cosa ci abbiamo messo oggi? «Due risate, una corsa, un pizzico di silenzio.» Ognuno aggiunge un ingrediente e tu mescoli.",
+     "script": {
+      "say": "«Ogni cosa ha perso la sua ombra. Guardate bene i contorni: riportate ogni ombra al suo padrone.»",
+      "first": "Apri la mano davanti a una finestra o a una lampada. Quali dita si vedono? Che cosa invece sparisce nell’ombra? Poi la prima figura.",
+      "stuck": "Il bambino cerca una sola cosa speciale: le orecchie, un manico, una punta. Quella resta anche nell’ombra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ititak-settimana-34",
+   "slug": "supplenza-discorsi-e-parole-infanzia-5-anni-settimana-34",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Attività di supplenza, discorsi e parole, scuola dell’infanzia, 5 anni: settimana 34",
+   "metaTitle": "Supplenza, discorsi e parole, infanzia 5 anni, settimana 34",
+   "metaDescription": "Attività di supplenza, discorsi e parole, infanzia 5 anni, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Che cosa manca? Cerchia il posto vuoto",
+     "instruction": "Cerchia i 3 posti vuoti nell'immagine in basso dove manca qualcosa dell'immagine in alto e metti una crocetta per ognuno.",
+     "core": "gioco-delle-differenze-k399",
+     "spare": true,
+     "together": "Ti ricordi quando…? Comincia tu con qualcosa di questa mattina: «Ti ricordi quando la palla è finita sotto l’armadio?» Ogni bambino ricorda una cosa successa a scuola, grande o piccola.",
+     "script": {
+      "say": "«Sotto manca qualcosa. Cercate il posto rimasto vuoto e cerchiatelo.»",
+      "first": "Metti cinque cose in fila. Tutti chiudono gli occhi, tu ne togli una e lasci il buco. Che cosa c’era lì?",
+      "stuck": "Un dito sul disegno di sopra e uno su quello di sotto, sempre nello stesso posto. Le due mani viaggiano insieme."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:picture-talk",
+     "type": "K-083",
+     "title": "Che cosa racconta la figura?",
+     "instruction": "È vero? Guarda la figura e colora sotto sì o no.",
+     "core": "le-domande-della-frase-k083-4",
+     "pause": "Remate seduti per terra, avanti e indietro, contando fino a dieci tutti insieme.",
+     "hard": "le-domande-della-frase-difficile-k083-13",
+     "easy": "le-domande-della-frase-facile-k083-8",
+     "script": {
+      "say": "«Guardate la figura grande in silenzio. Poi vi leggo una frase: è vero? Prima si cerca, poi si colora.»",
+      "first": "Tieni il foglio in alto e aspetta mezzo minuto. Ogni bambino dice una cosa che vede. Poi leggi la prima frase.",
+      "stuck": "Chiedi: «Fammi vedere dove». Se il dito trova la cosa, è vero. Se cerca e non la trova, è no."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-431",
+     "title": "Il bar della spiaggia",
+     "instruction": "Ripassa le linee lunghe del mare da sinistra a destra. Poi ripassa il resto del disegno.",
+     "core": "disegni-tratteggiati-k431-7",
+     "hard": "disegni-tratteggiati-difficile-k431-13",
+     "easy": "disegni-tratteggiati-facile-k431-3",
+     "script": {
+      "say": "«Il mare è fatto di linee lunghe: vanno sempre avanti, da questa parte a quella. Prima si ripassa l’acqua e dopo il resto del disegno.»",
+      "first": "Con la mano piatta fate il mare nell’aria, da sinistra a destra. Mostra tu il punto di partenza della prima linea.",
+      "stuck": "Un dito dell’altra mano tiene fermo il foglio. Il bambino fa una linea, respira e fa la successiva."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Porta la barca fino alla casa",
+     "instruction": "Porta la barca sull'acqua fino alla casa. Traccia una linea nell'acqua.",
+     "core": "percorsi-e-labirinti-k407-9",
+     "spare": true,
+     "together": "Che cosa porto con me? Ognuno pensa a un gioco o a una parola di quest’anno che vuole ricordare e la dice, la mostra o la fa. Poi un grande applauso per tutti.",
+     "script": {
+      "say": "«Questa volta si viaggia sull’acqua. Cercate la strada giusta con il dito e solo dopo tirate la linea.»",
+      "first": "Dove comincia il viaggio e dove finisce? Dite insieme «partenza» e «arrivo» toccandoli con il dito.",
+      "stuck": "Si può cominciare anche dall’arrivo e tornare indietro. È un trucco permesso."
+     }
+    }
+   ]
   }
  ]
 }

@@ -1,4 +1,30 @@
 {
- "$comment": "The curriculum pages of this language. WRITTEN by scripts/curriculum-pages/lists/build-it-defs.js (edit the list there).",
- "pages": []
+ "$comment": "The curriculum pages of this language. WRITTEN by scripts/curriculum-pages/lists/build-it-defs.js (edit the list there). Everything on a page is filled by scripts/curriculum-pages/assemble.js from the curriculum registry, the units and the content graph.",
+ "pages": [
+  {
+   "id": "indicazioni-2025-infanzia",
+   "status": "pilot",
+   "registry": "it",
+   "framework": "indicazioni-2025-infanzia",
+   "frameworks": [
+    "indicazioni-2025-infanzia-arts",
+    "indicazioni-2025-infanzia-pe"
+   ],
+   "partsTitle": "Campi di esperienza",
+   "subject": "indicazioni-2025-infanzia",
+   "grades": [
+    "P",
+    "K"
+   ],
+   "unitGrades": [
+    "P",
+    "K"
+   ],
+   "gradeLabel": "scuola dell’infanzia, attività per i 5 anni",
+   "slug": "indicazioni-nazionali-2025-scuola-infanzia-campi-di-esperienza",
+   "title": "Indicazioni nazionali 2025 per la scuola dell’infanzia: campi di esperienza e attività",
+   "metaTitle": "Indicazioni nazionali 2025 infanzia: campi di esperienza",
+   "metaDescription": "Le Indicazioni nazionali 2025 per la scuola dell’infanzia, campo per campo: per quanti obiettivi trovi qui una proposta, con attività e schede per i 5 anni."
+  }
+ ]
 }

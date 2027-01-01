@@ -91,3 +91,4 @@ One line per defect: language · page or picture · what is wrong · the correct
   - it, es, pt · old PDFs carry the credit line "Made with LessonCraftStudio.com" in English: `lcs-stage-d/stage-p/platform/footline` changes only that line (foot-go.sh with LC, list and strip per language as for da, run 30 December); no rebuild needed.
 
 - it · the class stands twice in the search title («… in seconda – classe seconda») of 12 types, noindex: G1-773, G2-421, G2-624, G2-753, G2-815, G2-911, G2-917, G3-271, G3-273, G3-415, G3-429, G3-709. Source repaired 31 December (locale-head.js); renew the live heads in the batch at the end of Italian.
+- it · K-352 no. 6 (base sheet) · "caramella – stella: fanno rima?" is a yes/no item: open and closed e, so a child who hears well may say no. Exchange for a clear pair (caramella – padella). Found by the review of UI1, 1 January.

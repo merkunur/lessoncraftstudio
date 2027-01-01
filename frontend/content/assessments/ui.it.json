@@ -336,5 +336,22 @@
  "tpPlaceNote_counting-number-sense": "Con un bambino dell’infanzia: siediti accanto a lui, voi due soli, per dieci minuti al massimo. Di’: «Guardiamo qualche figura e pensiamo insieme.» Finisci con qualcosa che gli riesce.",
  "tpPlaceNote_addition-subtraction-facts": "Con un bambino dell’infanzia: siediti accanto a lui, voi due soli, per dieci minuti al massimo. Di’: «Guardiamo qualche figura e pensiamo insieme.» Finisci con qualcosa che gli riesce.",
  "yearLead_beginning_1": "Che cosa portano con sé gli alunni quando iniziano la primaria. La scuola dell’infanzia non chiede traguardi uguali per tutti, quindi niente di tutto questo deve essere già sicuro.",
- "tpYearHow_beginning_1": "Questa prova mostra che cosa gli alunni portano con sé quando iniziano la primaria. Niente deve essere già sicuro. Dalla con calma nelle prime settimane di scuola, in piccoli gruppi."
+ "tpYearHow_beginning_1": "Questa prova mostra che cosa gli alunni portano con sé quando iniziano la primaria. Niente deve essere già sicuro. Dalla con calma nelle prime settimane di scuola, in piccoli gruppi.",
+ "yearTime_middle_K": "metà anno",
+ "yearCheckTitle_K_literacy": "Osservazione: i discorsi e le parole, {time}",
+ "yearPageMetaTitle_K_literacy": "Osservazione linguaggio infanzia 5 anni: griglia e schede",
+ "tpNotCovered_it1-ita-vocali": "Le lezioni 3 e 4 (le cinque vocali) sono comprese nelle parti 1 e 2. Non compreso nella verifica: Lezione 1, Lezione 7.",
+ "notCovered_it1-ita-vocali": "Le lezioni 3 e 4 (le cinque vocali) sono comprese nelle parti 1 e 2. Non compreso nella verifica: Lezione 1, Lezione 7. Alcune schede non si possono dividere in esercizi singoli per una verifica breve.",
+ "tpNotCovered_it1-ita-m-l-s-n": "La lezione 1 (M e L) è compresa nelle parti 1, 2 e 4. Non compreso nella verifica: Lezione 4.",
+ "notCovered_it1-ita-m-l-s-n": "La lezione 1 (M e L) è compresa nelle parti 1, 2 e 4. Non compreso nella verifica: Lezione 4. Alcune schede non si possono dividere in esercizi singoli per una verifica breve.",
+ "obsNoFigures": "",
+ "tpNoTotal": "",
+ "tpGridPlain": "",
+ "obsNoFigures_K_literacy": "1",
+ "wrColPoint_K_literacy": "Osserva",
+ "wrNotYet_K_literacy": "Con aiuto",
+ "wrNearly_K_literacy": "Ci sta arrivando",
+ "wrSecure_K_literacy": "Da solo",
+ "wrFullGuide_K_literacy": "L’elenco completo con gli esempi è nelle pagine per l’insegnante.",
+ "tpEasyHarder_K": "Proponi la scheda più difficile di «{title}» a chi ha voglia di continuare."
 }

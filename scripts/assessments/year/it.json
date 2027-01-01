@@ -8,6 +8,275 @@
  },
  "checks": [
   {
+   "id": "year-k-literacy-end",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "osservazioni-discorsi-e-parole-infanzia-5-anni",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "itk-ita-sillabe",
+     "lesson": "K:long-and-short-words",
+     "n": 1,
+     "title": "Parole lunghe e parole corte",
+     "type": "K-904",
+     "rank": null,
+     "placed": "The child listens to the word and not to the size of the thing."
+    },
+    {
+     "unit": "itk-ita-parole",
+     "lesson": "K:two-meanings",
+     "n": 4,
+     "title": "Una parola, due figure",
+     "type": "K-909",
+     "rank": null,
+     "placed": "One word, two things: thinking about words themselves."
+    },
+    {
+     "unit": "itk-ita-suoni",
+     "lesson": "K:beginning-sounds#con-quale-suono-comincia",
+     "n": 1,
+     "title": "Con quale suono comincia?",
+     "type": "K-228",
+     "rank": null,
+     "placed": "The first sound of a word: what classe prima begins with."
+    },
+    {
+     "unit": "itk-ita-suoni",
+     "lesson": "K:onset-rime-blend",
+     "n": 4,
+     "title": "La lingua del robot: che parola è?",
+     "type": "K-908",
+     "rank": null,
+     "ruled": "The game of the robot: putting sounds together, as reading will ask.",
+     "level": 3
+    },
+    {
+     "unit": "itk-ita-libri",
+     "lesson": "K:print-around-us",
+     "n": 1,
+     "title": "Le scritte intorno a me: insegne e cartelli",
+     "type": "K-905",
+     "rank": null,
+     "placed": "Knowing what a sign tells."
+    },
+    {
+     "unit": "itk-ita-racconto",
+     "lesson": "K:say-what-i-did",
+     "n": 2,
+     "title": "Sto per fare, faccio, ho fatto",
+     "type": "K-118",
+     "rank": null,
+     "placed": "Before, now, afterwards: the thread of every story."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "itk-ita-accoglienza",
+     "lesson": "K:voice-that-fits",
+     "reason": "Listening and talking are heard in the circle and in play: the observation of the unit holds them."
+    },
+    {
+     "unit": "itk-ita-orecchie",
+     "lesson": "K:same-or-different-words",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-ita-filastrocche",
+     "lesson": "K:rhyme",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-ita-storie",
+     "lesson": "K:predict-and-find-clues",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-ita-pregrafismo",
+     "lesson": "K:pre-writing-strokes",
+     "reason": "The hand is seen while the child draws, not on a card."
+    },
+    {
+     "unit": "itk-ita-nome",
+     "lesson": "K:write-my-name",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-ita-teatro",
+     "lesson": "K:tale-characters",
+     "reason": "At most six very short parts: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "itk-ita-lingue",
+     "lesson": "K:bilingual-cards",
+     "reason": "Languages are met with joy and never measured."
+    }
+   ]
+  },
+  {
+   "id": "year-k-literacy-middle",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "osservazioni-discorsi-e-parole-infanzia-5-anni",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "itk-ita-filastrocche",
+     "lesson": "K:rhyme",
+     "n": 2,
+     "title": "Fanno rima o no? Coppie in rima",
+     "type": "K-352",
+     "rank": null,
+     "placed": "Hearing that two words end in the same way: the core of the autumn."
+    },
+    {
+     "unit": "itk-ita-filastrocche",
+     "lesson": "K:rhyme#quale-non-fa-rima-trova-l",
+     "n": 6,
+     "title": "Quale non fa rima? Trova l’intruso",
+     "type": "K-538",
+     "rank": 2,
+     "topUp": "after a ruling"
+    },
+    {
+     "unit": "itk-ita-storie",
+     "lesson": "K:predict-and-find-clues",
+     "n": 4,
+     "title": "Che cosa succederà? Cerco gli indizi",
+     "type": "K-940",
+     "rank": null,
+     "placed": "Thinking on in a story that is read aloud."
+    },
+    {
+     "unit": "itk-ita-storie",
+     "lesson": "K:problem-and-solution",
+     "n": 5,
+     "title": "Qual è il problema? Come si risolve?",
+     "type": "K-942",
+     "rank": null,
+     "ruled": "What is needed to get out of a difficulty: the second thing the unit teaches.",
+     "level": 3
+    },
+    {
+     "unit": "itk-ita-sillabe",
+     "lesson": "K:long-and-short-words",
+     "n": 1,
+     "title": "Parole lunghe e parole corte",
+     "type": "K-904",
+     "rank": 2,
+     "topUp": "after a ruling"
+    },
+    {
+     "unit": "itk-ita-sillabe",
+     "lesson": "K:count-syllables#batti-le-mani-quante-volte",
+     "n": 3,
+     "title": "Batti le mani: quante volte?",
+     "type": "K-541",
+     "rank": null,
+     "placed": "Clapping a word is the core of the unit."
+    }
+   ],
+   "taughtBy": {
+    "half": 89.5,
+    "of": 179,
+    "units": [
+     {
+      "unit": "itk-ita-accoglienza",
+      "lastDay": 12
+     },
+     {
+      "unit": "itk-ita-orecchie",
+      "lastDay": 23
+     },
+     {
+      "unit": "itk-ita-filastrocche",
+      "lastDay": 39
+     },
+     {
+      "unit": "itk-ita-storie",
+      "lastDay": 54
+     },
+     {
+      "unit": "itk-ita-sillabe",
+      "lastDay": 71
+     },
+     {
+      "unit": "itk-ita-pregrafismo",
+      "lastDay": 86
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "itk-ita-accoglienza",
+     "lesson": "K:voice-that-fits",
+     "reason": "Listening and talking are heard in the circle and in play: the observation of the unit holds them."
+    },
+    {
+     "unit": "itk-ita-orecchie",
+     "lesson": "K:same-or-different-words",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-ita-pregrafismo",
+     "lesson": "K:pre-writing-strokes",
+     "reason": "The hand is seen while the child draws, not on a card."
+    }
+   ]
+  },
+  {
+   "id": "year-k-literacy-beginning",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "osservazioni-discorsi-e-parole-infanzia-5-anni",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "itk-ita-accoglienza",
+     "lesson": "K:ask-for-help",
+     "n": 4,
+     "title": "Chi mi può aiutare? Dico che cosa mi serve",
+     "type": "K-932",
+     "rank": null,
+     "ruled": "What somebody needs: it shows whether the child listens to the end and knows the names of everyday things.",
+     "level": 1
+    },
+    {
+     "unit": "itk-ita-orecchie",
+     "lesson": "K:listening-to-noises",
+     "n": 2,
+     "title": "Che rumore è? Ascolto con gli occhi chiusi",
+     "type": "K-903",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "itk-ita-orecchie",
+     "lesson": "K:same-or-different-words",
+     "n": 3,
+     "title": "Uguali o diverse? Ascolto due parole",
+     "type": "K-914",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "itk-ita-parole",
+     "lesson": "K:category-sort",
+     "n": 1,
+     "title": "Metti in ordine: animali, frutta, vestiti",
+     "type": "K-235",
+     "rank": null,
+     "ruled": "What belongs together: a child of five knows this from playing and tidying up.",
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  },
+  {
    "id": "year-1-math-end",
    "grade": "1",
    "subject": "math",
@@ -469,6 +738,161 @@
       "1:coins"
      ],
      "reason": "Adding coins."
+    }
+   ]
+  },
+  "year-k-literacy-beginning": {
+   "add": [
+    {
+     "unit": "itk-ita-parole",
+     "lesson": "K:category-sort",
+     "level": 1,
+     "reason": "What belongs together: a child of five knows this from playing and tidying up."
+    },
+    {
+     "unit": "itk-ita-accoglienza",
+     "lesson": "K:ask-for-help",
+     "level": 1,
+     "reason": "What somebody needs: it shows whether the child listens to the end and knows the names of everyday things."
+    }
+   ]
+  },
+  "year-k-literacy-middle": {
+   "drop": [
+    {
+     "unit": "itk-ita-accoglienza",
+     "lesson": "K:voice-that-fits",
+     "reason": "Listening and talking are heard in the circle and in play: the observation of the unit holds them."
+    },
+    {
+     "unit": "itk-ita-orecchie",
+     "lesson": "K:same-or-different-words",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-ita-pregrafismo",
+     "lesson": "K:pre-writing-strokes",
+     "reason": "The hand is seen while the child draws, not on a card."
+    }
+   ],
+   "place": [
+    {
+     "unit": "itk-ita-filastrocche",
+     "lessons": [
+      "K:rhyme"
+     ],
+     "reason": "Hearing that two words end in the same way: the core of the autumn."
+    },
+    {
+     "unit": "itk-ita-storie",
+     "lessons": [
+      "K:predict-and-find-clues"
+     ],
+     "reason": "Thinking on in a story that is read aloud."
+    },
+    {
+     "unit": "itk-ita-sillabe",
+     "lessons": [
+      "K:count-syllables#batti-le-mani-quante-volte"
+     ],
+     "reason": "Clapping a word is the core of the unit."
+    }
+   ],
+   "add": [
+    {
+     "unit": "itk-ita-storie",
+     "lesson": "K:problem-and-solution",
+     "level": 3,
+     "reason": "What is needed to get out of a difficulty: the second thing the unit teaches."
+    }
+   ]
+  },
+  "year-k-literacy-end": {
+   "drop": [
+    {
+     "unit": "itk-ita-accoglienza",
+     "lesson": "K:voice-that-fits",
+     "reason": "Listening and talking are heard in the circle and in play: the observation of the unit holds them."
+    },
+    {
+     "unit": "itk-ita-orecchie",
+     "lesson": "K:same-or-different-words",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-ita-filastrocche",
+     "lesson": "K:rhyme",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-ita-storie",
+     "lesson": "K:predict-and-find-clues",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-ita-pregrafismo",
+     "lesson": "K:pre-writing-strokes",
+     "reason": "The hand is seen while the child draws, not on a card."
+    },
+    {
+     "unit": "itk-ita-nome",
+     "lesson": "K:write-my-name",
+     "reason": "Looked at earlier in the year."
+    },
+    {
+     "unit": "itk-ita-teatro",
+     "lesson": "K:tale-characters",
+     "reason": "At most six very short parts: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "itk-ita-lingue",
+     "lesson": "K:bilingual-cards",
+     "reason": "Languages are met with joy and never measured."
+    }
+   ],
+   "place": [
+    {
+     "unit": "itk-ita-sillabe",
+     "lessons": [
+      "K:long-and-short-words"
+     ],
+     "reason": "The child listens to the word and not to the size of the thing."
+    },
+    {
+     "unit": "itk-ita-parole",
+     "lessons": [
+      "K:two-meanings"
+     ],
+     "reason": "One word, two things: thinking about words themselves."
+    },
+    {
+     "unit": "itk-ita-suoni",
+     "lessons": [
+      "K:beginning-sounds#con-quale-suono-comincia"
+     ],
+     "reason": "The first sound of a word: what classe prima begins with."
+    },
+    {
+     "unit": "itk-ita-libri",
+     "lessons": [
+      "K:print-around-us"
+     ],
+     "reason": "Knowing what a sign tells."
+    },
+    {
+     "unit": "itk-ita-racconto",
+     "lessons": [
+      "K:say-what-i-did"
+     ],
+     "reason": "Before, now, afterwards: the thread of every story."
+    }
+   ],
+   "add": [
+    {
+     "unit": "itk-ita-suoni",
+     "lesson": "K:onset-rime-blend",
+     "level": 3,
+     "reason": "The game of the robot: putting sounds together, as reading will ask."
     }
    ]
   }

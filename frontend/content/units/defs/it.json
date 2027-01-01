@@ -1,6 +1,904 @@
 {
  "units": [
   {
+   "id": "itk-ita-accoglienza",
+   "slug": "accoglienza-ultimo-anno-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Bentornati: ci salutiamo e parliamo",
+   "metaTitle": "Accoglienza scuola dell’infanzia, 5 anni: attività",
+   "metaDescription": "Attività di accoglienza per i 5 anni: {L} proposte in {W} settimane per salutare, dire il proprio nome, aspettare il turno, chiedere aiuto e spiegare un gioco.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:greet-ask-and-tell",
+     "types": [
+      "K-922"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-923"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:voice-that-fits",
+     "types": [
+      "K-930"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:ask-for-help",
+     "types": [
+      "K-932"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:teach-a-game",
+     "types": [
+      "K-086"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "itk-ita-orecchie",
+   "slug": "ascolto-e-suoni-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Orecchie curiose: ascoltare suoni e parole",
+   "metaTitle": "Giochi di ascolto, scuola dell’infanzia: 5 anni",
+   "metaDescription": "Giochi di ascolto per l’ultimo anno dell’infanzia: {L} attività in {W} settimane con rumori a occhi chiusi, parole uguali e diverse e consegne da colorare.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:whole-body-listening",
+     "types": [
+      "K-924"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:same-or-different-words",
+     "types": [
+      "K-914"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:listen-and-follow-directions",
+     "types": [
+      "K-933"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "itk-ita-filastrocche",
+   "slug": "filastrocche-e-rime-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Filastrocche, conte e rime",
+   "metaTitle": "Filastrocche e rime, infanzia 5 anni: schede",
+   "metaDescription": "Filastrocche e rime per i 5 anni: {L} attività in {W} settimane, dalle conte alle dita, per battere il ritmo e trovare parole che suonano uguali.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352",
+      "K-232"
+     ],
+     "tool": null,
+     "activity": "rhyme-shop.rhyme.rf-k-2-a",
+     "planDays": 2,
+     "prefer": [
+      "parole-in-rima-difficile-k352-12"
+     ]
+    },
+    {
+     "point": "K:finish-the-rhyme",
+     "types": [
+      "K-187"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:finger-rhymes",
+     "types": [
+      "K-170"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#memory-delle-rime-gioco-a-coppie",
+     "types": [
+      "K-537"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#quale-non-fa-rima-trova-l",
+     "types": [
+      "K-538"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:make-the-sounds",
+     "types": [
+      "K-186"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-ita-storie",
+   "slug": "ascoltare-e-raccontare-storie-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Ascolto e racconto storie",
+   "metaTitle": "Ascoltare e raccontare storie: UDA infanzia 5 anni",
+   "metaDescription": "Ascoltare e raccontare storie a 5 anni: {L} attività in {W} settimane su chi, dove e che cosa succede, storie in sequenza, tre porcellini e indizi per indovinare.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "K-742"
+     ],
+     "tool": null,
+     "activity": "story-spine.role.rl-k-3",
+     "planDays": 2
+    },
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-379",
+      "K-381"
+     ],
+     "tool": "story-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ],
+     "tool": null,
+     "activity": "wake-up-pip.retell-story.rl-k-2",
+     "planDays": 2
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:problem-and-solution",
+     "types": [
+      "K-942"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "types": [
+      "K-926"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-ita-sillabe",
+   "slug": "sillabe-e-parole-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Parole lunghe, parole corte: le sillabe",
+   "metaTitle": "Sillabe nella scuola dell’infanzia: battere le mani",
+   "metaDescription": "Giochi con le sillabe per i 5 anni: {L} attività in {W} settimane per battere le mani, contare le parole, unire e togliere sillabe e trovare quella che si ripete.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-233",
+      "K-234"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "consapevolezza-fonologica-k233-3",
+      "consapevolezza-fonologica-k233-5",
+      "consapevolezza-fonologica-k234"
+     ]
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "K:count-syllables#batti-le-mani-quante-volte",
+     "types": [
+      "K-541"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:how-many-words",
+     "types": [
+      "K-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:same-syllable",
+     "types": [
+      "K-111"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-ita-pregrafismo",
+   "slug": "pregrafismo-scuola-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Pregrafismo: linee, onde e cerchi",
+   "metaTitle": "Pregrafismo 5 anni: UDA e attività per l’infanzia",
+   "metaDescription": "Pregrafismo per l’ultimo anno dell’infanzia: {L} attività in {W} settimane con percorsi, linee, onde, spirali e disegni da completare, per una mano sicura.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:left-to-right",
+     "types": [
+      "K-917"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-236",
+      "K-244"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "pregrafismo-facile-animali-della-fattoria-k236-42",
+      "pregrafismo-animali-della-fattoria-k236-140",
+      "pregrafismo-difficile-animali-della-fattoria-k236-239",
+      "pregrafismo-creature-della-foresta-k236-147",
+      "pregrafismo-facile-cose-che-volano-k244-3",
+      "pregrafismo-aula-k244-3"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#croci-cerchi-quadrati-e-triangoli",
+     "types": [
+      "K-385",
+      "K-386"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "pregrafismo-facile-musica-k385",
+      "pregrafismo-mobili-k385-2",
+      "pregrafismo-difficile-emozioni-k385-3",
+      "pregrafismo-ufficio-postale-k385-4",
+      "pregrafismo-facile-forme-k386-5",
+      "pregrafismo-dinosauri-k386-2",
+      "pregrafismo-difficile-colazione-k386-3"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#onde-occhielli-e-spirali",
+     "types": [
+      "K-245",
+      "K-246"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "pregrafismo-facile-animali-dello-zoo-k245-5",
+      "pregrafismo-frutta-k245",
+      "pregrafismo-difficile-mobili-k245-5",
+      "pregrafismo-colazione-k245-5",
+      "pregrafismo-facile-rettili-e-anfibi-k246-5",
+      "pregrafismo-veicoli-k246",
+      "pregrafismo-difficile-verdure-k246"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#montagne-a-zigzag-e-onde-del",
+     "types": [
+      "K-423",
+      "K-431"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#completa-e-collega-i-disegni",
+     "types": [
+      "K-387",
+      "K-428"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "pregrafismo-facile-mobili-k387-5",
+      "pregrafismo-attivita-k387-2",
+      "pregrafismo-difficile-animali-domestici-k387",
+      "pregrafismo-parti-del-corpo-k387-4"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-ita-nome",
+   "slug": "scrivere-il-mio-nome-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Il mio nome e i nomi degli altri",
+   "metaTitle": "Scrivo il mio nome: attività infanzia 5 anni",
+   "metaDescription": "Il nome proprio nella scuola dell’infanzia: {L} attività in {W} settimane per riconoscere le lettere del proprio nome, scriverlo in stampato maiuscolo e batterlo.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#scrivo-il-mio-nome",
+     "types": [
+      "K-523"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:write-my-name",
+     "id": "K:write-my-name#le-lettere-che-sono-mie",
+     "types": [
+      "K-921"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:type-my-name",
+     "types": [
+      "K-169"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "itk-ita-parole",
+   "slug": "parole-nuove-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Parole, contrari e famiglie di cose",
+   "metaTitle": "Lessico scuola dell’infanzia, 5 anni: schede",
+   "metaDescription": "Arricchire il lessico a 5 anni: {L} attività in {W} settimane con categorie, contrari, parole con due significati, verbi da mimare e indovinelli da inventare.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-235",
+      "K-042"
+     ],
+     "tool": "sorting-hoops",
+     "activity": "mims-baskets.category-sort.l-k-5-a",
+     "planDays": 2
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "types": [
+      "K-043"
+     ],
+     "tool": "wodb",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:opposites",
+     "types": [
+      "K-351"
+     ],
+     "tool": null,
+     "activity": "opposites.antonyms.k-l-5-b",
+     "planDays": 2
+    },
+    {
+     "point": "K:two-meanings",
+     "types": [
+      "K-909"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-ita-teatro",
+   "slug": "teatro-dei-burattini-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Chi parla? Il teatro dei burattini",
+   "metaTitle": "Teatro e fiabe nella scuola dell’infanzia, 5 anni",
+   "metaDescription": "Teatro e fiabe per i 5 anni: {L} attività in {W} settimane con i burattini, i personaggi delle fiabe, le emozioni e due storie con un lupo da confrontare.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:tale-characters",
+     "types": [
+      "K-121"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:character-feelings",
+     "types": [
+      "K-113"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ],
+     "tool": null,
+     "activity": "willow-story-corner.compare-tales.rl-k-9",
+     "planDays": 2
+    },
+    {
+     "point": "K:picture-talk",
+     "types": [
+      "K-083"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "itk-ita-suoni",
+   "slug": "primi-suoni-infanzia-5-anni",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Il suono che comincia la parola",
+   "metaTitle": "Metafonologia, infanzia 5 anni: UDA sui primi suoni",
+   "metaDescription": "Consapevolezza fonologica a 5 anni: {L} attività in {W} settimane per sentire il primo suono, trovare parole che cominciano uguale e giocare con il robot.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#con-quale-suono-comincia",
+     "types": [
+      "K-228",
+      "K-221"
+     ],
+     "tool": null,
+     "activity": "choice-board.beginning-sound.rf-k-3-a",
+     "planDays": 2
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#lo-stesso-suono-all-inizio",
+     "types": [
+      "K-535"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#a-o-o-ascolto-la-prima",
+     "types": [
+      "K-328"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lettera-della-settimana-facile-k328-18-a",
+      "lettera-della-settimana-k328",
+      "lettera-della-settimana-k328-15-u"
+     ]
+    },
+    {
+     "point": "K:onset-rime-blend",
+     "types": [
+      "K-908"
+     ],
+     "tool": null,
+     "activity": "choice-board.onset-rime-blend.rf-k-2-c",
+     "planDays": 2
+    },
+    {
+     "point": "K:push-the-sounds",
+     "types": [
+      "K-916"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:label-first-sounds",
+     "types": [
+      "K-883"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-ita-libri",
+   "slug": "libri-e-scritte-intorno-a-me-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Libri e scritte intorno a me",
+   "metaTitle": "Prelettura: libri, insegne e scritte, infanzia 5 anni",
+   "metaDescription": "Un primo incontro con libri e scritte a 5 anni: {L} attività in {W} settimane su insegne, copertine, parole nella frase, libri di storie e libri che spiegano.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-925"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:spoken-written-words",
+     "types": [
+      "K-918"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:fact-book-or-story-book",
+     "types": [
+      "K-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-ita-racconto",
+   "slug": "racconto-e-scrivo-a-modo-mio-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Racconto e scrivo a modo mio",
+   "metaTitle": "Racconto e scrittura spontanea, infanzia 5 anni",
+   "metaDescription": "Raccontare e scrivere a modo proprio a 5 anni: {L} attività in {W} settimane, dalla mano che racconta al testo dettato all’insegnante, al biglietto e alla lista.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-927"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:say-what-i-did",
+     "types": [
+      "K-118"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:write-for-a-reason",
+     "types": [
+      "K-879"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "types": [
+      "K-937"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "itk-ita-lingue",
+   "slug": "tante-lingue-e-verso-la-prima-infanzia",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Tante lingue, un anno insieme",
+   "metaTitle": "Lingue e saluti dal mondo: attività infanzia 5 anni",
+   "metaDescription": "Fine anno nella scuola dell’infanzia: {L} attività in {W} settimane con parole in tante lingue, Fra Martino in due lingue, la festa e un biglietto di grazie.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-906"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:same-tale-two-languages",
+     "types": [
+      "K-122"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:share-and-celebrate",
+     "types": [
+      "K-881"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:class-thank-you-note",
+     "types": [
+      "K-880"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
    "id": "it1-mat-amici-del-10",
    "slug": "amici-del-10-classe-prima",
    "status": "live",
@@ -1417,9 +2315,359 @@
     }
    ],
    "weeks": 3
+  },
+  {
+   "id": "it1-ita-vocali",
+   "slug": "vocali-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Benvenuti in prima: le vocali",
+   "metaTitle": "Le vocali in classe prima: schede e UDA di italiano",
+   "metaDescription": "Le vocali in classe prima: {L} lezioni in {W} settimane per impugnare bene la matita, ascoltare il suono iniziale e scrivere A, E, I, O, U in stampato maiuscolo.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:talk-rules",
+     "types": [
+      "G1-679"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:sit-and-hold-the-pencil",
+     "types": [
+      "G1-964"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "types": [
+      "G1-710"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#le-vocali-i-e-u",
+     "types": [
+      "G1-711"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-571"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "K-571": 1
+     }
+    },
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-257"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:vowels-consonants",
+     "types": [
+      "K-533"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-parlare",
+   "slug": "ascoltare-e-parlare-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Ci ascoltiamo e ci raccontiamo",
+   "metaTitle": "Ascolto e parlato in classe prima: UDA di italiano",
+   "metaDescription": "Ascolto e parlato in classe prima: {L} lezioni per raccontare con un oggetto, seguire consegne a voce, chiedere quando non ho capito e parlare di un libro.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:show-and-tell",
+     "types": [
+      "G1-737"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:follow-oral-instructions",
+     "types": [
+      "G1-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:language-portrait",
+     "types": [
+      "G1-680"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:ask-to-clear-it-up",
+     "types": [
+      "G1-795"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:book-talk",
+     "types": [
+      "G1-733"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "it1-ita-m-l-s-n",
+   "slug": "sillabe-m-l-s-n-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Le lettere M, L, S, N e le prime sillabe",
+   "metaTitle": "Sillabe MA, LA, SA, NA in classe prima: schede",
+   "metaDescription": "Le prime sillabe in classe prima: {L} lezioni in {W} settimane con M, L, S, N in stampato maiuscolo, i suoni da unire e i primi libretti da leggere da soli.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#m-e-l-mela-luna",
+     "types": [
+      "G1-714"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-683"
+     ],
+     "tool": "blending-board",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-683": 1
+     },
+     "noHard": [
+      "G1-683"
+     ],
+     "titles": {
+      "G1-683": "Dai suoni alla sillaba: MA, LA"
+     }
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#s-e-n-sole-nave",
+     "types": [
+      "G1-716"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-318"
+     ],
+     "tool": "sound-boxes",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "scatole-dei-suoni-facile-primavera-k318-2",
+      "scatole-dei-suoni-parti-del-corpo-k318-4",
+      "scatole-dei-suoni-giocattoli-k318-3",
+      "scatole-dei-suoni-campeggio-k318-5"
+     ]
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "types": [
+      "G1-712"
+     ],
+     "tool": "heart-words",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "G1-713"
+     ],
+     "tool": "picture-word-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-decodable-text",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3,
+     "titles": {
+      "K-628": "I miei primi libretti"
+     },
+     "prefer": [
+      "libretti-k628-lamela",
+      "libretti-k628-nina",
+      "libretti-k628-solesole"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it1-ita-rime",
+   "slug": "rime-e-filastrocche-classe-prima",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Rime, conte e indovinelli",
+   "metaTitle": "Filastrocche e rime in classe prima: schede",
+   "metaDescription": "Filastrocche e rime in classe prima: {L} lezioni con parole in rima, conte per giocare, indovinelli, sillabe da battere e una filastrocca da imparare a memoria.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:rhyming",
+     "types": [
+      "G1-309",
+      "G1-343"
+     ],
+     "tool": null,
+     "activity": "rhyme-shop.rhyme.rf-k-2-a",
+     "planDays": 1,
+     "prefer": [
+      "parole-in-rima-difficile-g1309-12"
+     ]
+    },
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#completa-la-filastrocca",
+     "types": [
+      "G1-344"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:counting-out-rhymes",
+     "types": [
+      "G1-002"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-002": 1
+     }
+    },
+    {
+     "point": "1:riddles",
+     "types": [
+      "G1-003"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-003": 1
+     }
+    },
+    {
+     "point": "1:syllables-split",
+     "types": [
+      "G1-313"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "scatole-dei-suoni-primavera-g1313-5",
+      "scatole-dei-suoni-animali-dello-zoo-g1313-2"
+     ]
+    },
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#piove-piove-leggo-e-recito-una",
+     "types": [
+      "G1-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 1
   }
  ],
  "plans": [
+  {
+   "id": "plan-k-literacy",
+   "slug": "programmazione-annuale-italiano-infanzia-5-anni",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "I discorsi e le parole, 5 anni: programmazione annuale di {weeks} settimane",
+   "metaTitle": "Programmazione annuale infanzia 5 anni: linguaggio",
+   "metaDescription": "I discorsi e le parole, 5 anni: programmazione annuale di {weeks} settimane con {units} unità, dalle rime e dalle sillabe al pregrafismo, al nome e alle storie.",
+   "units": [
+    "itk-ita-accoglienza",
+    "itk-ita-orecchie",
+    "itk-ita-filastrocche",
+    "itk-ita-storie",
+    "itk-ita-sillabe",
+    "itk-ita-pregrafismo",
+    "itk-ita-nome",
+    "itk-ita-parole",
+    "itk-ita-teatro",
+    "itk-ita-suoni",
+    "itk-ita-libri",
+    "itk-ita-racconto",
+    "itk-ita-lingue"
+   ]
+  },
   {
    "id": "plan-1-math",
    "slug": "programmazione-annuale-matematica-classe-prima",

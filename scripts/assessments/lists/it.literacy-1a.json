@@ -1,0 +1,292 @@
+{
+ "$comment": "What the checks of the first four units of italiano, classe prima, take (it-units-lit-k1, 2026-12-31). The later units and the checks of the year of the class have their own list (UI2). Written by stage-p/tools-units/checks-list.js.",
+ "listenMark": "^it1-ita-(vocali|parlare|m-l-s-n|rime)$",
+ "capitals": {
+  "it1-ita-vocali": "on: before February the class reads capitals only (stampato maiuscolo until the end of January)",
+  "it1-ita-parlare": "on: before February the class reads capitals only (stampato maiuscolo until the end of January)",
+  "it1-ita-m-l-s-n": "on: before February the class reads capitals only (stampato maiuscolo until the end of January)",
+  "it1-ita-rime": "on: before February the class reads capitals only (stampato maiuscolo until the end of January)"
+ },
+ "pickCards": {
+  "it1-ita-vocali|K-571": {
+   "A": [
+    "^(?=.*Fa\\s*il\\s*miele\\.\\s*Con\\s*quale\\s*vocale\\s*comincia\\?).*→\\s*A$",
+    "^(?=.*Dorme\\s*tutto\\s*l’inverno\\.\\s*Con\\s*quale\\s*vocale\\s*comincia\\?).*→\\s*O$",
+    "^(?=.*Ha\\s*la\\s*proboscide\\.\\s*Con\\s*quale\\s*vocale\\s*comincia\\?).*→\\s*E$",
+    "^(?=.*Si\\s*mangia\\s*a\\s*chicchi\\.\\s*Con\\s*quale\\s*vocale\\s*comincia\\?).*→\\s*U$"
+   ],
+   "B": [
+    "^(?=.*Serve\\s*per\\s*riempire\\s*la\\s*bottiglia\\.\\s*Con\\s*quale\\s*vocale\\s*comincia\\?).*→\\s*I$",
+    "^(?=.*Si\\s*porta\\s*al\\s*dito\\.\\s*Con\\s*quale\\s*vocale\\s*comincia\\?).*→\\s*A$",
+    "^(?=.*Vola\\s*e\\s*resta\\s*fermo\\s*in\\s*aria\\.\\s*Con\\s*quale\\s*vocale\\s*comincia\\?).*→\\s*E$",
+    "^(?=.*Ha\\s*le\\s*lancette\\.\\s*Con\\s*quale\\s*vocale\\s*comincia\\?).*→\\s*O$"
+   ]
+  },
+  "it1-ita-vocali|K-257": {
+   "A": [
+    "^(?=.*Si\\s*apre\\s*quando\\s*piove\\.\\s*Quale\\s*vocale\\s*senti\\s*all’inizio\\?).*→\\s*O$",
+    "^(?=.*È\\s*una\\s*casa\\s*di\\s*ghiaccio\\.\\s*Quale\\s*vocale\\s*senti\\s*all’inizio\\?).*→\\s*I$",
+    "^(?=.*Ha\\s*il\\s*tronco\\s*e\\s*i\\s*rami\\.\\s*Quale\\s*vocale\\s*senti\\s*all’inizio\\?).*→\\s*A$"
+   ],
+   "B": [
+    "^(?=.*È\\s*un\\s*frutto\\s*con\\s*il\\s*ciuffo\\.\\s*Quale\\s*vocale\\s*senti\\s*all’inizio\\?).*→\\s*A$",
+    "^(?=.*Le\\s*fa\\s*la\\s*gallina\\.\\s*Quale\\s*vocale\\s*senti\\s*all’inizio\\?).*→\\s*U$",
+    "^(?=.*Aiutano\\s*a\\s*vedere\\s*bene\\.\\s*Quale\\s*vocale\\s*senti\\s*all’inizio\\?).*→\\s*O$"
+   ]
+  },
+  "it1-ita-parlare|G1-738": {
+   "A": [
+    "^(?=.*Cerchia\\s*l’animale\\s*che\\s*non\\s*vola\\.).*→\\s*gatto$",
+    "^(?=.*Cerchia\\s*un\\s*frutto,\\s*ma\\s*non\\s*la\\s*mela\\.).*→\\s*pera$",
+    "^(?=.*Non\\s*cerchiare\\s*la\\s*palla\\s*e\\s*nemmeno\\s*il\\s*libro\\.).*→\\s*cubo$"
+   ],
+   "B": [
+    "^(?=.*Cerchia\\s*l’animale\\s*che\\s*non\\s*ha\\s*zampe\\.).*→\\s*pesce$",
+    "^(?=.*Non\\s*cerchiare\\s*la\\s*luna\\s*e\\s*nemmeno\\s*la\\s*stella\\.).*→\\s*sole$",
+    "^(?=.*Cerchia\\s*un\\s*mezzo\\s*che\\s*va\\s*su\\s*strada,\\s*ma\\s*non\\s*l’autobus\\.).*→\\s*moto$"
+   ]
+  },
+  "it1-ita-parlare|G1-733": {
+   "A": [
+    "^(?=.*La\\s*gattina\\s*Mina\\s*cade\\s*nello\\s*stagno\\.\\s*Una\\s*rana\\s*le\\s*insegna\\s*a\\s*nuotare\\.\\s*Chi\\s*aiuta\\s*Mina\\?).*→\\s*rana$",
+    "^(?=.*Il\\s*gufo\\s*ha\\s*paura\\s*del\\s*buio\\.\\s*La\\s*lumaca\\s*gli\\s*regala\\s*una\\s*lanterna\\.\\s*Che\\s*cosa\\s*riceve\\s*il\\s*gufo\\?).*→\\s*lanterna$"
+   ],
+   "B": [
+    "^(?=.*L’orso\\s*vuole\\s*il\\s*miele\\.\\s*Le\\s*api\\s*lo\\s*mandano\\s*via\\s*e\\s*lui\\s*scappa\\.\\s*Chi\\s*manda\\s*via\\s*l’orso\\?).*→\\s*ape$",
+    "^(?=.*Il\\s*re\\s*perde\\s*la\\s*corona\\.\\s*La\\s*ritrova\\s*in\\s*un\\s*nido,\\s*sull’albero\\.\\s*Dov’era\\s*la\\s*corona\\?).*→\\s*nido$"
+   ]
+  },
+  "it1-ita-m-l-s-n|G1-683": {
+   "A": [
+    "^(?=.*Si\\s*vede\\s*di\\s*notte\\.\\s*Con\\s*quale\\s*sillaba\\s*comincia\\?).*→\\s*LU$",
+    "^(?=.*Ha\\s*cinque\\s*dita\\.\\s*Con\\s*quale\\s*sillaba\\s*comincia\\?).*→\\s*MA$",
+    "^(?=.*Scalda\\s*la\\s*terra\\.\\s*Con\\s*quale\\s*sillaba\\s*comincia\\?).*→\\s*SO$"
+   ],
+   "B": [
+    "^(?=.*Sente\\s*gli\\s*odori\\.\\s*Con\\s*quale\\s*sillaba\\s*comincia\\?).*→\\s*NA$",
+    "^(?=.*È\\s*giallo\\s*e\\s*aspro\\.\\s*Con\\s*quale\\s*sillaba\\s*comincia\\?).*→\\s*LI$",
+    "^(?=.*È\\s*un\\s*frutto\\.\\s*Con\\s*quale\\s*sillaba\\s*comincia\\?).*→\\s*ME$"
+   ]
+  },
+  "it1-ita-m-l-s-n|G1-713": {
+   "A": [
+    "^(?=.*Leggi\\s*la\\s*parola\\.\\s*Quale\\s*figura\\s*è\\?)(?=.*LANA).*→\\s*lana$",
+    "^(?=.*Leggi\\s*la\\s*parola\\.\\s*Quale\\s*figura\\s*è\\?)(?=.*SALE).*→\\s*sale$",
+    "^(?=.*Leggi\\s*la\\s*parola\\.\\s*Quale\\s*figura\\s*è\\?)(?=.*MELONE).*→\\s*melone$"
+   ],
+   "B": [
+    "^(?=.*Leggi\\s*la\\s*parola\\.\\s*Quale\\s*figura\\s*è\\?)(?=.*LEONE).*→\\s*leone$",
+    "^(?=.*Leggi\\s*la\\s*parola\\.\\s*Quale\\s*figura\\s*è\\?)(?=.*MANO).*→\\s*mano$",
+    "^(?=.*Leggi\\s*la\\s*parola\\.\\s*Quale\\s*figura\\s*è\\?)(?=.*ISOLA).*→\\s*isola$"
+   ]
+  },
+  "it1-ita-m-l-s-n|G1-712": {
+   "A": [
+    "^(?=.*Guarda\\s*la\\s*figura\\s*e\\s*leggi\\.\\s*Quale\\s*parola\\s*manca\\?)(?=.*…\\s*È\\s*UN\\s*LIMONE\\.).*→\\s*NON$",
+    "^(?=.*Guarda\\s*la\\s*figura\\s*e\\s*leggi\\.\\s*Quale\\s*parola\\s*manca\\?)(?=.*…\\s*SOLE).*→\\s*IL$"
+   ],
+   "B": [
+    "^(?=.*Guarda\\s*la\\s*figura\\s*e\\s*leggi\\.\\s*Quale\\s*parola\\s*manca\\?)(?=.*…\\s*LUNA).*→\\s*LA$",
+    "^(?=.*Guarda\\s*la\\s*figura\\s*e\\s*leggi\\.\\s*Quale\\s*parola\\s*manca\\?)(?=.*…\\s*È\\s*UN\\s*LEONE\\.).*→\\s*NON$"
+   ]
+  },
+  "it1-ita-m-l-s-n|G1-716": {
+   "A": [
+    "^(?=.*Porta\\s*la\\s*pioggia\\.\\s*Quale\\s*sillaba\\s*senti\\s*all’inizio\\?).*→\\s*NU$",
+    "^(?=.*Ha\\s*due\\s*ruote\\s*e\\s*il\\s*motore\\.\\s*Quale\\s*sillaba\\s*senti\\s*all’inizio\\?).*→\\s*MO$"
+   ],
+   "B": [
+    "^(?=.*Ha\\s*quattro\\s*gambe\\.\\s*Quale\\s*sillaba\\s*senti\\s*all’inizio\\?).*→\\s*SE$",
+    "^(?=.*Va\\s*piano\\s*piano\\.\\s*Quale\\s*sillaba\\s*senti\\s*all’inizio\\?).*→\\s*LU$"
+   ]
+  },
+  "it1-ita-rime|G1-309": {
+   "A": [
+    "^(?=.*Quale\\s*fa\\s*rima\\s*con\\s*la\\s*figura\\s*nel\\s*riquadro\\?).*→\\s*lana$",
+    "^(?=.*Quale\\s*fa\\s*rima\\s*con\\s*la\\s*figura\\s*nel\\s*riquadro\\?).*→\\s*pallone$",
+    "^(?=.*Quale\\s*fa\\s*rima\\s*con\\s*la\\s*figura\\s*nel\\s*riquadro\\?).*→\\s*pulcino$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*fa\\s*rima\\s*con\\s*la\\s*figura\\s*nel\\s*riquadro\\?).*→\\s*nave$",
+    "^(?=.*Quale\\s*fa\\s*rima\\s*con\\s*la\\s*figura\\s*nel\\s*riquadro\\?).*→\\s*martello$",
+    "^(?=.*Quale\\s*fa\\s*rima\\s*con\\s*la\\s*figura\\s*nel\\s*riquadro\\?).*→\\s*palla$"
+   ]
+  },
+  "it1-ita-rime|G1-003": {
+   "A": [
+    "^(?=.*Ha\\s*la\\s*coda,\\s*ma\\s*non\\s*è\\s*un\\s*animale:\\s*vola\\s*nel\\s*vento\\.\\s*Che\\s*cos’è\\?).*→\\s*aquilone$",
+    "^(?=.*Ha\\s*le\\s*corde,\\s*ma\\s*non\\s*è\\s*una\\s*barca:\\s*suona\\.\\s*Che\\s*cos’è\\?).*→\\s*chitarra$"
+   ],
+   "B": [
+    "^(?=.*Ha\\s*i\\s*denti,\\s*ma\\s*non\\s*è\\s*un\\s*animale:\\s*taglia\\s*il\\s*legno\\.\\s*Che\\s*cos’è\\?).*→\\s*sega$",
+    "^(?=.*Ha\\s*le\\s*ali,\\s*ma\\s*non\\s*ha\\s*le\\s*piume\\.\\s*Che\\s*cos’è\\?).*→\\s*aereo$"
+   ]
+  },
+  "it1-ita-rime|G1-313": {
+   "A": [
+    "^(?=.*Lo\\s*fa\\s*il\\s*fornaio\\.\\s*Quante\\s*sillabe\\s*senti\\?).*→\\s*2\\s*battiti$",
+    "^(?=.*Nasconde\\s*la\\s*testa\\.\\s*Quante\\s*sillabe\\s*senti\\?).*→\\s*4\\s*battiti$",
+    "^(?=.*Va\\s*piano\\s*piano\\.\\s*Quante\\s*sillabe\\s*senti\\?).*→\\s*3\\s*battiti$"
+   ],
+   "B": [
+    "^(?=.*Squilla\\s*e\\s*rispondiamo\\.\\s*Quante\\s*sillabe\\s*senti\\?).*→\\s*4\\s*battiti$",
+    "^(?=.*Si\\s*scioglie\\s*al\\s*sole\\.\\s*Quante\\s*sillabe\\s*senti\\?).*→\\s*3\\s*battiti$",
+    "^(?=.*Si\\s*vede\\s*di\\s*notte\\.\\s*Quante\\s*sillabe\\s*senti\\?).*→\\s*2\\s*battiti$"
+   ]
+  }
+ },
+ "units": {
+  "it1-ita-vocali": {
+   "instruction": {
+    "K-571": "Di’ il nome della figura. Cerchia la sua prima vocale.",
+    "K-257": "Di’ il nome della figura. Scrivi la sua prima vocale."
+   },
+   "take": {
+    "K-571": 4,
+    "K-257": 3
+   },
+   "seeds": {
+    "K-571": 3,
+    "K-257": 3
+   },
+   "kindOnly": {
+    "K-571": "fk",
+    "K-257": "fk"
+   },
+   "keyAttr": {
+    "K-571": "mk",
+    "K-257": "mk"
+   },
+   "shapesOk": [
+    "K-571",
+    "K-257"
+   ],
+   "dropType": {}
+  },
+  "it1-ita-parlare": {
+   "instruction": {
+    "G1-738": "Ascolta tutta la consegna fino in fondo, poi cerchia.",
+    "G1-733": "Ascolta che cosa racconta il libro e rispondi. Cerchia la figura."
+   },
+   "take": {
+    "G1-738": 3,
+    "G1-733": 2
+   },
+   "seeds": {
+    "G1-738": 3,
+    "G1-733": 3
+   },
+   "kindOnly": {
+    "G1-738": "fk",
+    "G1-733": "fk"
+   },
+   "keyAttr": {
+    "G1-738": "mk",
+    "G1-733": "mk"
+   },
+   "shapesOk": [
+    "G1-738",
+    "G1-733"
+   ],
+   "dropType": {}
+  },
+  "it1-ita-m-l-s-n": {
+   "instruction": {
+    "G1-683": "Di’ il nome della figura. Cerchia la sua prima sillaba.",
+    "G1-713": "Leggi piano, suono dopo suono. Cerchia la figura giusta.",
+    "G1-712": "Guarda, leggi e cerchia la parola che manca.",
+    "G1-716": "Di’ il nome della figura. Scrivi la sua prima sillaba."
+   },
+   "take": {
+    "G1-683": 3,
+    "G1-713": 3,
+    "G1-712": 2,
+    "G1-716": 2
+   },
+   "seeds": {
+    "G1-683": 3,
+    "G1-713": 3,
+    "G1-712": 3,
+    "G1-716": 3
+   },
+   "kindOnly": {
+    "G1-683": "fk",
+    "G1-713": "fk",
+    "G1-712": "fk",
+    "G1-716": "fk"
+   },
+   "keyAttr": {
+    "G1-683": "mk",
+    "G1-713": "mk",
+    "G1-712": "mk",
+    "G1-716": "mk"
+   },
+   "shapesOk": [
+    "G1-683",
+    "G1-713",
+    "G1-712",
+    "G1-716"
+   ],
+   "dropType": {}
+  },
+  "it1-ita-rime": {
+   "instruction": {
+    "G1-309": "Di’ i nomi delle figure. Cerchia quella che fa rima.",
+    "G1-003": "Ascolta tutto l’indovinello, poi cerchia.",
+    "G1-313": "Batti le mani, una volta per sillaba. Cerchia i puntini giusti."
+   },
+   "take": {
+    "G1-309": 3,
+    "G1-003": 2,
+    "G1-313": 3
+   },
+   "seeds": {
+    "G1-309": 3,
+    "G1-003": 3,
+    "G1-313": 3
+   },
+   "kindOnly": {
+    "G1-309": "fk",
+    "G1-003": "fk",
+    "G1-313": "fk"
+   },
+   "keyAttr": {
+    "G1-309": "mk",
+    "G1-003": "mk",
+    "G1-313": "mk"
+   },
+   "shapesOk": [
+    "G1-309",
+    "G1-003",
+    "G1-313"
+   ],
+   "dropType": {
+    "G1-343": "The part of this lesson takes its cards from its other sheet."
+   }
+  }
+ },
+ "drop": {
+  "it1-ita-vocali": {
+   "1:talk-rules": "[units-lit-k1] Whether the rules hold is seen in the lessons that follow; a printed card would only ask for the sentence on the poster.",
+   "1:sit-and-hold-the-pencil": "[units-lit-k1] Seen in the part the teacher watches at the end of this check.",
+   "1:letter-sound-intro": "[units-lit-k1] A, E and O are asked with the first sound of the picture and with the vowels the child writes.",
+   "1:letter-sound-intro#le-vocali-i-e-u": "[units-lit-k1] I and U are asked with the first sound of the picture and with the vowels the child writes.",
+   "K:vowels-consonants": "[units-lit-k1] Finding the vowels among other letters needs letters the class has not learned yet."
+  },
+  "it1-ita-parlare": {
+   "1:show-and-tell": "[units-lit-k1] Seen in the part the teacher watches at the end of this check.",
+   "1:language-portrait": "[units-lit-k1] A portrait of languages is told by whoever wishes to; it is never checked.",
+   "1:ask-to-clear-it-up": "[units-lit-k1] Asking again is one of the things the insegnante listens for in the last part."
+  },
+  "it1-ita-m-l-s-n": {
+   "1:letter-sound-intro#m-e-l-mela-luna": "[units-lit-k1] M and L stand in the syllables and in the words of this check.",
+   "K:segment-phonemes": "[units-lit-k1] A box for every sound is asked again when more letters are known; here the child finds the first syllable.",
+   "K:read-decodable-text": "[units-lit-k1] Seen in the part the teacher watches at the end of this check."
+  },
+  "it1-ita-rime": {
+   "1:rhyming#completa-la-filastrocca": "[units-lit-k1] The missing word is a rhyme with a meaning; the rhyme is asked in the first part.",
+   "1:counting-out-rhymes": "[units-lit-k1] The count is one of the two texts of the last part.",
+   "1:rhyming#piove-piove-leggo-e-recito-una": "[units-lit-k1] Seen in the part the teacher watches at the end of this check."
+  }
+ }
+}

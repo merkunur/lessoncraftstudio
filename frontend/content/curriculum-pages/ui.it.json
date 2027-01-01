@@ -1,10 +1,10 @@
 {
  "hubCrumb": "Indicazioni nazionali",
- "hubMetaTitle": "Indicazioni nazionali: obiettivi e lezioni, classi 1ª-3ª",
- "hubMetaDescription": "Gli obiettivi delle Indicazioni nazionali per la scuola primaria con le nostre lezioni e schede: italiano, matematica, scienze, storia e geografia, uno per uno.",
+ "hubMetaTitle": "Indicazioni nazionali: obiettivi, attività e lezioni",
+ "hubMetaDescription": "Gli obiettivi delle Indicazioni nazionali per infanzia e primaria con le nostre lezioni, attività e schede: ogni pagina dice quanti obiettivi sono già coperti.",
  "hubEyebrow": "Obiettivi di apprendimento",
  "hubTitle": "Le Indicazioni nazionali con le nostre lezioni",
- "hubLead": "Ogni pagina riguarda una disciplina delle Indicazioni nazionali. Gli obiettivi sono raggruppati per nucleo e sotto trovi le nostre lezioni e schede. Vedi per quanti obiettivi abbiamo una lezione e quanti ne mancano ancora.",
+ "hubLead": "Ogni pagina riguarda una disciplina della scuola primaria o i campi di esperienza della scuola dell’infanzia. Gli obiettivi sono raggruppati in parti e sotto trovi le nostre lezioni, attività e schede. Vedi per quanti obiettivi abbiamo una proposta e quanti ne mancano ancora.",
  "hubFactPages": "Pagine: {n}",
  "hubJumpTitle": "Discipline",
  "hubPageFacts": "{taught} obiettivi su {objectives} con lezioni o schede",
@@ -52,5 +52,18 @@
  "allPages": "Tutte le pagine",
  "unitsLink": "Tutte le unità di apprendimento",
  "pilotBanner": "Prova del formato. Nessun link porta a questa pagina e i motori di ricerca sono invitati a non mostrarla.",
- "set_it": "Indicazioni nazionali per il curricolo"
+ "set_it": "Indicazioni nazionali per il curricolo",
+ "lead_indicazioni-2025-infanzia": "Gli obiettivi delle Indicazioni nazionali 2025, campo per campo, con le nostre attività e schede per i 5 anni.",
+ "factTaught_indicazioni-2025-infanzia": "{n} obiettivi con attività o schede",
+ "factNear_indicazioni-2025-infanzia": "altri {n} che le nostre attività preparano o superano",
+ "factOpen_indicazioni-2025-infanzia": "{n} ancora senza attività",
+ "factLessons_indicazioni-2025-infanzia": "{n} attività",
+ "factParts_indicazioni-2025-infanzia": "{n} parti su {m} con attività",
+ "factObjectives_indicazioni-2025-infanzia": "Attività per {n} obiettivi su {m}",
+ "partCount_indicazioni-2025-infanzia": "Obiettivi con attività in questa parte: {taught} su {objectives}",
+ "printNote_indicazioni-2025-infanzia": "La stampa è un riassunto per i colleghi o per il dirigente: ogni gruppo di obiettivi, le nostre attività e quanti obiettivi coprono.",
+ "howText_indicazioni-2025-infanzia": "Ogni parte raccoglie gli obiettivi che vanno insieme. Sotto ci sono le nostre attività, ordinate per argomento. Il numero dice per quanti obiettivi abbiamo almeno un’attività. Se un’attività è qui, i bambini lavorano verso quell’obiettivo: non significa che l’abbiano già raggiunto. Il testo degli obiettivi non è riportato.",
+ "lessonLink_indicazioni-2025-infanzia": "Attività {n}: {title}",
+ "lessonsLabel_indicazioni-2025-infanzia": "Attività",
+ "openLead_indicazioni-2025-infanzia": "Per questi obiettivi non abbiamo ancora né attività né schede:"
 }

@@ -1,0 +1,1054 @@
+{
+ "$comment": "What the observations of the 5-year-olds in i discorsi e le parole take (it-units-lit-k1, 2026-12-31): 13 units and the three observations of the year. Written by stage-p/tools-units/checks-list.js.",
+ "listenMark": "^itk-ita-|^year-k-literacy",
+ "pickCards": {
+  "itk-ita-accoglienza|K-930": {
+   "A": [
+    "^(?=.*La\\s*sezione\\s*dei\\s*piccoli\\s*dorme\\s*e\\s*noi\\s*passiamo\\s*lì\\s*davanti\\.\\s*Sussurro,\\s*voce\\s*normale\\s*o\\s*voce\\s*forte\\?).*→\\s*sussurro$",
+    "^(?=.*Nour\\s*disegna\\s*accanto\\s*a\\s*me\\s*e\\s*io\\s*le\\s*chiedo\\s*il\\s*pennarello\\s*rosso\\.\\s*Sussurro,\\s*voce\\s*normale\\s*o\\s*voce\\s*forte\\?).*→\\s*voce\\s*normale$",
+    "^(?=.*Il\\s*vento\\s*porta\\s*via\\s*il\\s*cappello\\s*di\\s*Leo,\\s*che\\s*è\\s*lontano\\.\\s*Lo\\s*avviso\\.\\s*Sussurro,\\s*voce\\s*normale\\s*o\\s*voce\\s*forte\\?).*→\\s*voce\\s*forte$"
+   ],
+   "B": [
+    "^(?=.*Emma\\s*è\\s*dall’altra\\s*parte\\s*del\\s*cortile\\s*e\\s*dobbiamo\\s*rientrare\\.\\s*La\\s*chiamo\\.\\s*Sussurro,\\s*voce\\s*normale\\s*o\\s*voce\\s*forte\\?).*→\\s*voce\\s*forte$",
+    "^(?=.*A\\s*teatro\\s*lo\\s*spettacolo\\s*è\\s*cominciato\\s*e\\s*dico\\s*una\\s*cosa\\s*al\\s*mio\\s*vicino\\.\\s*Sussurro,\\s*voce\\s*normale\\s*o\\s*voce\\s*forte\\?).*→\\s*sussurro$",
+    "^(?=.*Racconto\\s*a\\s*chi\\s*è\\s*seduto\\s*con\\s*me\\s*che\\s*cosa\\s*ho\\s*costruito\\.\\s*Sussurro,\\s*voce\\s*normale\\s*o\\s*voce\\s*forte\\?).*→\\s*voce\\s*normale$"
+   ]
+  },
+  "itk-ita-accoglienza|K-932": {
+   "A": [
+    "^(?=.*«Piove\\s*e\\s*non\\s*riesco\\s*ad\\s*aprirlo!»\\s*Che\\s*cosa\\?).*→\\s*ombrello$",
+    "^(?=.*«La\\s*punta\\s*si\\s*è\\s*rotta\\s*e\\s*non\\s*scrive\\s*più!»\\s*Che\\s*cosa\\?).*→\\s*matita$",
+    "^(?=.*«Ho\\s*rovesciato\\s*l’acqua\\s*e\\s*il\\s*tavolo\\s*è\\s*tutto\\s*bagnato!»\\s*Che\\s*cosa\\s*gli\\s*diamo\\?).*→\\s*spugna$"
+   ],
+   "B": [
+    "^(?=.*«Ho\\s*freddo\\s*alle\\s*mani\\s*e\\s*il\\s*pollice\\s*non\\s*trova\\s*il\\s*suo\\s*posto!»\\s*Che\\s*cosa\\?).*→\\s*guanti$",
+    "^(?=.*«È\\s*sullo\\s*scaffale\\s*più\\s*alto\\s*e\\s*lo\\s*vorrei\\s*sfogliare!»\\s*Che\\s*cosa\\?).*→\\s*libro$",
+    "^(?=.*«Non\\s*si\\s*chiude\\s*e\\s*le\\s*matite\\s*cadono\\s*fuori!»\\s*Che\\s*cosa\\?).*→\\s*astuccio$"
+   ]
+  },
+  "itk-ita-orecchie|K-903": {
+   "A": [
+    "^(?=.*«Bzzz,\\s*bzzz!»\\s*Vola\\s*da\\s*un\\s*fiore\\s*all’altro\\.).*→\\s*ape$",
+    "^(?=.*«Ciuf\\s*ciuf,\\s*tuuu!»\\s*Viaggia\\s*sui\\s*binari\\.).*→\\s*treno$",
+    "^(?=.*«Din\\s*don,\\s*din\\s*don!»\\s*Suona\\s*in\\s*alto,\\s*sul\\s*campanile\\.).*→\\s*campana$"
+   ],
+   "B": [
+    "^(?=.*«Pio,\\s*pio!»\\s*È\\s*appena\\s*uscito\\s*dall’uovo\\.).*→\\s*pulcino$",
+    "^(?=.*«Brum,\\s*bruuum!»\\s*Ha\\s*due\\s*ruote\\s*e\\s*il\\s*motore\\.).*→\\s*moto$",
+    "^(?=.*«Uhuu,\\s*uhuu!»\\s*Canta\\s*di\\s*notte\\s*nel\\s*bosco\\.).*→\\s*gufo$"
+   ]
+  },
+  "itk-ita-orecchie|K-914": {
+   "A": [
+    "^(?=.*«fune\\s*–\\s*fune\\.»\\s*Uguali\\s*o\\s*diverse\\?).*→\\s*uguali$",
+    "^(?=.*«torta\\s*–\\s*porta\\.»\\s*Uguali\\s*o\\s*diverse\\?).*→\\s*diverse$",
+    "^(?=.*«mare\\s*–\\s*male\\.»\\s*Uguali\\s*o\\s*diverse\\?).*→\\s*diverse$",
+    "^(?=.*«mulino\\s*–\\s*mulino\\.»\\s*Uguali\\s*o\\s*diverse\\?).*→\\s*uguali$"
+   ],
+   "B": [
+    "^(?=.*«dente\\s*–\\s*gente\\.»\\s*Uguali\\s*o\\s*diverse\\?).*→\\s*diverse$",
+    "^(?=.*«sera\\s*–\\s*sera\\.»\\s*Uguali\\s*o\\s*diverse\\?).*→\\s*uguali$",
+    "^(?=.*«candela\\s*–\\s*candela\\.»\\s*Uguali\\s*o\\s*diverse\\?).*→\\s*uguali$",
+    "^(?=.*«riso\\s*–\\s*viso\\.»\\s*Uguali\\s*o\\s*diverse\\?).*→\\s*diverse$"
+   ]
+  },
+  "itk-ita-filastrocche|K-352": {
+   "A": [
+    "^(?=.*Quale\\s*parola\\s*fa\\s*rima\\s*con\\s*«chiave»:\\s*nave,\\s*telefono\\s*o\\s*gonna\\?).*→\\s*nave$",
+    "^(?=.*Quale\\s*parola\\s*fa\\s*rima\\s*con\\s*«scarpa»:\\s*calzino,\\s*luna\\s*o\\s*sciarpa\\?).*→\\s*sciarpa$",
+    "^(?=.*Quale\\s*parola\\s*fa\\s*rima\\s*con\\s*«mano»:\\s*guanto,\\s*divano\\s*o\\s*pera\\?).*→\\s*divano$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*parola\\s*fa\\s*rima\\s*con\\s*«fiore»:\\s*foglia,\\s*trattore\\s*o\\s*pesce\\?).*→\\s*trattore$",
+    "^(?=.*Quale\\s*parola\\s*fa\\s*rima\\s*con\\s*«palla»:\\s*farfalla,\\s*dado\\s*o\\s*libro\\?).*→\\s*farfalla$",
+    "^(?=.*Quale\\s*parola\\s*fa\\s*rima\\s*con\\s*«banana»:\\s*campana,\\s*chiodo\\s*o\\s*vestito\\?).*→\\s*campana$"
+   ]
+  },
+  "itk-ita-filastrocche|K-538": {
+   "A": [
+    "^(?=.*Due\\s*parole\\s*fanno\\s*rima,\\s*una\\s*no\\.\\s*Quale\\s*non\\s*fa\\s*rima:\\s*martello,\\s*pera\\s*o\\s*cappello\\?).*→\\s*pera$",
+    "^(?=.*Due\\s*parole\\s*fanno\\s*rima,\\s*una\\s*no\\.\\s*Quale\\s*non\\s*fa\\s*rima:\\s*limone,\\s*pallone\\s*o\\s*uva\\?).*→\\s*uva$",
+    "^(?=.*Due\\s*parole\\s*fanno\\s*rima,\\s*una\\s*no\\.\\s*Quale\\s*non\\s*fa\\s*rima:\\s*topo,\\s*rana\\s*o\\s*lana\\?).*→\\s*topo$"
+   ],
+   "B": [
+    "^(?=.*Due\\s*parole\\s*fanno\\s*rima,\\s*una\\s*no\\.\\s*Quale\\s*non\\s*fa\\s*rima:\\s*pane,\\s*cane\\s*o\\s*tazza\\?).*→\\s*tazza$",
+    "^(?=.*Due\\s*parole\\s*fanno\\s*rima,\\s*una\\s*no\\.\\s*Quale\\s*non\\s*fa\\s*rima:\\s*delfino,\\s*balena\\s*o\\s*cuscino\\?).*→\\s*balena$",
+    "^(?=.*Due\\s*parole\\s*fanno\\s*rima,\\s*una\\s*no\\.\\s*Quale\\s*non\\s*fa\\s*rima:\\s*forchetta,\\s*bicicletta\\s*o\\s*cucchiaio\\?).*→\\s*cucchiaio$"
+   ]
+  },
+  "itk-ita-storie|K-940": {
+   "A": [
+    "^(?=.*Mia\\s*prende\\s*l’ombrello\\s*e\\s*mette\\s*gli\\s*stivali\\.\\s*Dove\\s*salterà\\?).*→\\s*pozzanghera$",
+    "^(?=.*Il\\s*nonno\\s*pianta\\s*un\\s*seme\\s*e\\s*lo\\s*annaffia\\s*ogni\\s*giorno\\.\\s*Che\\s*cosa\\s*spunterà\\?).*→\\s*fiore$",
+    "^(?=.*È\\s*tutto\\s*bianco,\\s*in\\s*giardino\\.\\s*I\\s*bambini\\s*fanno\\s*due\\s*palle,\\s*una\\s*grande\\s*e\\s*una\\s*piccola\\.\\s*Che\\s*cosa\\s*sarà\\?).*→\\s*pupazzo\\s*di\\s*neve$"
+   ],
+   "B": [
+    "^(?=.*La\\s*gallina\\s*cova\\s*da\\s*tanti\\s*giorni\\.\\s*Chi\\s*uscirà\\?).*→\\s*pulcino$",
+    "^(?=.*Nour\\s*mette\\s*le\\s*candeline\\s*e\\s*spegne\\s*la\\s*luce\\.\\s*Che\\s*cosa\\s*porterà\\s*a\\s*tavola\\?).*→\\s*torta$",
+    "^(?=.*Il\\s*papà\\s*gonfia,\\s*gonfia,\\s*gonfia…\\s*Che\\s*cosa\\s*scoppierà\\?).*→\\s*palloncino$"
+   ]
+  },
+  "itk-ita-storie|K-942": {
+   "A": [
+    "^(?=.*Il\\s*gattino\\s*è\\s*salito\\s*sul\\s*tetto\\s*e\\s*non\\s*sa\\s*scendere\\.\\s*Che\\s*cosa\\s*serve\\?).*→\\s*scala$",
+    "^(?=.*È\\s*notte\\s*e\\s*la\\s*lepre\\s*non\\s*vede\\s*il\\s*sentiero\\.\\s*Che\\s*cosa\\s*serve\\?).*→\\s*torcia$",
+    "^(?=.*Il\\s*riccio\\s*deve\\s*passare\\s*il\\s*fiume\\s*e\\s*non\\s*vuole\\s*bagnarsi\\.\\s*Che\\s*cosa\\s*serve\\?).*→\\s*ponte$"
+   ],
+   "B": [
+    "^(?=.*La\\s*porta\\s*del\\s*castello\\s*è\\s*chiusa\\s*e\\s*la\\s*fata\\s*vuole\\s*entrare\\.\\s*Che\\s*cosa\\s*serve\\?).*→\\s*chiave$",
+    "^(?=.*Il\\s*pupazzo\\s*di\\s*neve\\s*ha\\s*il\\s*collo\\s*tutto\\s*gelato\\.\\s*Che\\s*cosa\\s*serve\\?).*→\\s*sciarpa$",
+    "^(?=.*Il\\s*mantello\\s*del\\s*re\\s*si\\s*è\\s*scucito\\s*prima\\s*della\\s*festa\\.\\s*Che\\s*cosa\\s*serve\\?).*→\\s*ago$"
+   ]
+  },
+  "itk-ita-sillabe|K-541": {
+   "A": [
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«fragola»\\.\\s*Quanti\\s*battiti\\?).*→\\s*3\\s*battiti$",
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«nido»\\.\\s*Quanti\\s*battiti\\?).*→\\s*2\\s*battiti$",
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«mongolfiera»\\.\\s*Quanti\\s*battiti\\?).*→\\s*4\\s*battiti$"
+   ],
+   "B": [
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«ombrello»\\.\\s*Quanti\\s*battiti\\?).*→\\s*3\\s*battiti$",
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«caramella»\\.\\s*Quanti\\s*battiti\\?).*→\\s*4\\s*battiti$",
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«pesce»\\.\\s*Quanti\\s*battiti\\?).*→\\s*2\\s*battiti$"
+   ]
+  },
+  "itk-ita-sillabe|K-904": {
+   "A": [
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*lunga:\\s*treno,\\s*orso\\s*o\\s*formica\\?).*→\\s*formica$",
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*corta:\\s*gru,\\s*lumaca\\s*o\\s*coccinella\\?).*→\\s*gru$",
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*lunga:\\s*casa,\\s*pulcino\\s*o\\s*nave\\?).*→\\s*pulcino$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*lunga:\\s*farfalla,\\s*ponte\\s*o\\s*lupo\\?).*→\\s*farfalla$",
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*corta:\\s*formica,\\s*tram\\s*o\\s*margherita\\?).*→\\s*tram$",
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*lunga:\\s*balena,\\s*leone\\s*o\\s*lucertola\\?).*→\\s*lucertola$"
+   ]
+  },
+  "itk-ita-pregrafismo|K-244": {
+   "A": [
+    "^(?=.*Quale\\s*riga\\s*scende\\s*diritta\\s*come\\s*la\\s*pioggia\\?).*→\\s*la\\s*riga\\s*in\\s*piedi$",
+    "^(?=.*Quale\\s*riga\\s*fa\\s*le\\s*onde\\s*come\\s*il\\s*mare\\?).*→\\s*l’onda$",
+    "^(?=.*Quale\\s*riga\\s*si\\s*arrotola\\s*come\\s*il\\s*guscio\\s*della\\s*lumaca\\?).*→\\s*la\\s*spirale$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*riga\\s*sta\\s*sdraiata\\s*come\\s*una\\s*strada\\s*in\\s*pianura\\?).*→\\s*la\\s*riga\\s*sdraiata$",
+    "^(?=.*Quale\\s*riga\\s*ha\\s*i\\s*denti\\s*come\\s*una\\s*sega\\?).*→\\s*la\\s*riga\\s*a\\s*zigzag$",
+    "^(?=.*Quale\\s*riga\\s*fa\\s*gli\\s*anelli\\s*come\\s*un\\s*nastro\\?).*→\\s*gli\\s*occhielli$"
+   ]
+  },
+  "itk-ita-pregrafismo|K-386": {
+   "A": [
+    "^(?=.*Quale\\s*figura\\s*non\\s*ha\\s*punte\\?).*→\\s*il\\s*cerchio$",
+    "^(?=.*Quale\\s*figura\\s*ha\\s*tre\\s*punte\\?).*→\\s*il\\s*triangolo$",
+    "^(?=.*In\\s*quale\\s*figura\\s*due\\s*righe\\s*si\\s*incontrano\\s*in\\s*mezzo\\?).*→\\s*la\\s*croce$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*figura\\s*ha\\s*quattro\\s*punte\\?).*→\\s*il\\s*quadrato$",
+    "^(?=.*Quale\\s*figura\\s*è\\s*rotonda\\s*come\\s*una\\s*ruota\\?).*→\\s*il\\s*cerchio$",
+    "^(?=.*Quale\\s*figura\\s*è\\s*il\\s*segno\\s*«più»\\?).*→\\s*la\\s*croce$"
+   ]
+  },
+  "itk-ita-nome|K-736": {
+   "A": [
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«Tommaso»\\.\\s*Quanti\\s*battiti\\?).*→\\s*3\\s*battiti$",
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«Margherita»\\.\\s*Quanti\\s*battiti\\?).*→\\s*4\\s*battiti$",
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«Marco»\\.\\s*Quanti\\s*battiti\\?).*→\\s*2\\s*battiti$"
+   ],
+   "B": [
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«Giacomo»\\.\\s*Quanti\\s*battiti\\?).*→\\s*3\\s*battiti$",
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«Caterina»\\.\\s*Quanti\\s*battiti\\?).*→\\s*4\\s*battiti$",
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«Nadir»\\.\\s*Quanti\\s*battiti\\?).*→\\s*2\\s*battiti$"
+   ]
+  },
+  "itk-ita-nome|K-169": {
+   "A": [
+    "^(?=.*Guarda\\s*il\\s*cartellino\\.\\s*Con\\s*quale\\s*lettera\\s*comincia\\?).*→\\s*T$",
+    "^(?=.*Guarda\\s*il\\s*cartellino\\.\\s*Con\\s*quale\\s*lettera\\s*comincia\\?).*→\\s*N$",
+    "^(?=.*Guarda\\s*il\\s*cartellino\\.\\s*Con\\s*quale\\s*lettera\\s*comincia\\?).*→\\s*F$"
+   ],
+   "B": [
+    "^(?=.*Guarda\\s*il\\s*cartellino\\.\\s*Con\\s*quale\\s*lettera\\s*comincia\\?).*→\\s*R$",
+    "^(?=.*Guarda\\s*il\\s*cartellino\\.\\s*Con\\s*quale\\s*lettera\\s*comincia\\?).*→\\s*M$",
+    "^(?=.*Guarda\\s*il\\s*cartellino\\.\\s*Con\\s*quale\\s*lettera\\s*comincia\\?).*→\\s*E$"
+   ]
+  },
+  "itk-ita-parole|K-235": {
+   "A": [
+    "^(?=.*Quale\\s*va\\s*insieme\\s*a\\s*queste\\s*tre:\\s*cucchiaio,\\s*maglione\\s*o\\s*lumaca\\?).*→\\s*maglione$",
+    "^(?=.*Quale\\s*va\\s*insieme\\s*a\\s*queste\\s*tre:\\s*bicicletta,\\s*tavolo\\s*o\\s*orso\\?).*→\\s*bicicletta$",
+    "^(?=.*Quale\\s*va\\s*insieme\\s*a\\s*queste\\s*tre:\\s*violino,\\s*martello\\s*o\\s*torta\\?).*→\\s*violino$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*va\\s*insieme\\s*a\\s*queste\\s*tre:\\s*broccolo,\\s*pallone\\s*o\\s*matita\\?).*→\\s*broccolo$",
+    "^(?=.*Quale\\s*va\\s*insieme\\s*a\\s*queste\\s*tre:\\s*foglia,\\s*nave\\s*o\\s*armadio\\?).*→\\s*armadio$",
+    "^(?=.*Quale\\s*va\\s*insieme\\s*a\\s*queste\\s*tre:\\s*pentola,\\s*bambola\\s*o\\s*lupo\\?).*→\\s*bambola$"
+   ]
+  },
+  "itk-ita-parole|K-909": {
+   "A": [
+    "^(?=.*Collo\\.\\s*È\\s*di\\s*vetro\\s*e\\s*in\\s*cima\\s*c’è\\s*il\\s*tappo\\.\\s*Quale\\s*figura\\?).*→\\s*il\\s*collo\\s*della\\s*bottiglia$",
+    "^(?=.*Pianta\\.\\s*Ha\\s*le\\s*foglie\\s*e\\s*sta\\s*vicino\\s*alla\\s*finestra\\.\\s*Quale\\s*figura\\?).*→\\s*la\\s*pianta\\s*nel\\s*vaso$",
+    "^(?=.*Gru\\.\\s*Al\\s*cantiere\\s*solleva\\s*i\\s*tubi\\s*di\\s*ferro\\.\\s*Quale\\s*figura\\?).*→\\s*la\\s*gru\\s*del\\s*cantiere$"
+   ],
+   "B": [
+    "^(?=.*Lingua\\.\\s*Sta\\s*sotto\\s*i\\s*lacci\\s*e\\s*ogni\\s*tanto\\s*scivola\\s*giù\\.\\s*Quale\\s*figura\\?).*→\\s*la\\s*lingua\\s*della\\s*scarpa$",
+    "^(?=.*Spina\\.\\s*Va\\s*nella\\s*presa,\\s*e\\s*la\\s*radio\\s*suona\\.\\s*Quale\\s*figura\\?).*→\\s*la\\s*spina\\s*della\\s*lampada$",
+    "^(?=.*Vite\\.\\s*Se\\s*si\\s*allenta,\\s*la\\s*sedia\\s*balla\\.\\s*Quale\\s*figura\\?).*→\\s*la\\s*vite\\s*di\\s*metallo$"
+   ]
+  },
+  "itk-ita-teatro|K-944": {
+   "A": [
+    "^(?=.*«La\\s*mamma\\s*ha\\s*detto\\s*di\\s*andare\\s*diritta,\\s*ma\\s*qui\\s*ci\\s*sono\\s*tanti\\s*fiori!»\\s*Chi\\s*parla\\?).*→\\s*Cappuccetto\\s*Rosso$",
+    "^(?=.*«Che\\s*voce\\s*strana\\s*ho\\s*sentito…\\s*Sarà\\s*davvero\\s*la\\s*mia\\s*nipotina\\?»\\s*Chi\\s*parla\\?).*→\\s*la\\s*nonna$",
+    "^(?=.*«Conosco\\s*una\\s*strada\\s*più\\s*corta\\s*e\\s*lei\\s*non\\s*lo\\s*sa\\.»\\s*Chi\\s*parla\\?).*→\\s*il\\s*lupo$"
+   ],
+   "B": [
+    "^(?=.*«Torna\\s*prima\\s*che\\s*faccia\\s*buio,\\s*bambina\\s*mia!»\\s*Chi\\s*parla\\?).*→\\s*la\\s*mamma$",
+    "^(?=.*«Nonna,\\s*perché\\s*hai\\s*le\\s*mani\\s*così\\s*pelose\\?»\\s*Chi\\s*parla\\?).*→\\s*Cappuccetto\\s*Rosso$",
+    "^(?=.*«Passavo\\s*di\\s*qui\\s*e\\s*qualcuno\\s*russava\\s*troppo\\s*forte\\.»\\s*Chi\\s*parla\\?).*→\\s*il\\s*cacciatore$"
+   ]
+  },
+  "itk-ita-teatro|K-121": {
+   "A": [
+    "^(?=.*Sono\\s*di\\s*legno\\s*e\\s*il\\s*mio\\s*papà\\s*si\\s*chiama\\s*Geppetto\\.\\s*Chi\\s*sono\\?).*→\\s*Pinocchio$",
+    "^(?=.*Le\\s*mie\\s*sorellastre\\s*mi\\s*fanno\\s*lavorare\\s*tutto\\s*il\\s*giorno\\.\\s*Chi\\s*sono\\?).*→\\s*Cenerentola$",
+    "^(?=.*Soffio\\s*e\\s*soffio,\\s*ma\\s*la\\s*casa\\s*di\\s*mattoni\\s*non\\s*cade\\.\\s*Chi\\s*sono\\?).*→\\s*il\\s*lupo$"
+   ],
+   "B": [
+    "^(?=.*Lo\\s*specchio\\s*dice\\s*che\\s*la\\s*più\\s*bella\\s*sono\\s*io,\\s*e\\s*la\\s*regina\\s*si\\s*arrabbia\\.\\s*Chi\\s*sono\\?).*→\\s*Biancaneve$",
+    "^(?=.*Il\\s*mio\\s*padrone\\s*è\\s*povero,\\s*ma\\s*io\\s*sono\\s*furbo\\s*e\\s*lo\\s*aiuto\\.\\s*Chi\\s*sono\\?).*→\\s*il\\s*Gatto\\s*con\\s*gli\\s*stivali$",
+    "^(?=.*Mi\\s*chiamano\\s*così\\s*per\\s*la\\s*mantellina\\s*che\\s*porto\\.\\s*Chi\\s*sono\\?).*→\\s*Cappuccetto\\s*Rosso$"
+   ]
+  },
+  "itk-ita-suoni|K-228": {
+   "A": [
+    "^(?=.*Senti\\s*come\\s*comincia\\s*«foglia»\\.\\s*Quale\\s*comincia\\s*allo\\s*stesso\\s*modo:\\s*fungo,\\s*albero\\s*o\\s*pera\\?).*→\\s*fungo$",
+    "^(?=.*Senti\\s*come\\s*comincia\\s*«luna»\\.\\s*Quale\\s*comincia\\s*allo\\s*stesso\\s*modo:\\s*stella,\\s*limone\\s*o\\s*cane\\?).*→\\s*limone$",
+    "^(?=.*Senti\\s*come\\s*comincia\\s*«mano»\\.\\s*Quale\\s*comincia\\s*allo\\s*stesso\\s*modo:\\s*dito,\\s*treno\\s*o\\s*mucca\\?).*→\\s*mucca$"
+   ],
+   "B": [
+    "^(?=.*Senti\\s*come\\s*comincia\\s*«sole»\\.\\s*Quale\\s*comincia\\s*allo\\s*stesso\\s*modo:\\s*nuvola,\\s*sedia\\s*o\\s*pane\\?).*→\\s*sedia$",
+    "^(?=.*Senti\\s*come\\s*comincia\\s*«rosa»\\.\\s*Quale\\s*comincia\\s*allo\\s*stesso\\s*modo:\\s*margherita,\\s*dado\\s*o\\s*riccio\\?).*→\\s*riccio$",
+    "^(?=.*Senti\\s*come\\s*comincia\\s*«naso»\\.\\s*Quale\\s*comincia\\s*allo\\s*stesso\\s*modo:\\s*nave,\\s*bocca\\s*o\\s*topo\\?).*→\\s*nave$"
+   ]
+  },
+  "itk-ita-suoni|K-908": {
+   "A": [
+    "^(?=.*Il\\s*robot\\s*dice:\\s*«nnn…\\s*ido»\\.\\s*Che\\s*cosa\\s*vuole\\s*dire\\?).*→\\s*nido$",
+    "^(?=.*Il\\s*robot\\s*dice:\\s*«rrr…\\s*ete»\\.\\s*Che\\s*cosa\\s*vuole\\s*dire\\?).*→\\s*rete$",
+    "^(?=.*Il\\s*robot\\s*dice:\\s*«fff…\\s*oca»\\.\\s*Che\\s*cosa\\s*vuole\\s*dire\\?).*→\\s*foca$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*robot\\s*dice:\\s*«d…\\s*ito»\\.\\s*Che\\s*cosa\\s*vuole\\s*dire\\?).*→\\s*dito$",
+    "^(?=.*Il\\s*robot\\s*dice:\\s*«sss…\\s*ale»\\.\\s*Che\\s*cosa\\s*vuole\\s*dire\\?).*→\\s*sale$",
+    "^(?=.*Il\\s*robot\\s*dice:\\s*«vvv…\\s*aso»\\.\\s*Che\\s*cosa\\s*vuole\\s*dire\\?).*→\\s*vaso$"
+   ]
+  },
+  "itk-ita-libri|K-905": {
+   "A": [
+    "^(?=.*Sono\\s*finiti\\s*i\\s*cerotti\\.\\s*Dove\\s*andiamo\\s*a\\s*comprarli\\?).*→\\s*FARMACIA$",
+    "^(?=.*Vorremmo\\s*una\\s*focaccia\\s*ancora\\s*calda\\.\\s*Dove\\s*andiamo\\?).*→\\s*PANE$",
+    "^(?=.*Il\\s*film\\s*è\\s*finito\\s*e\\s*tutti\\s*si\\s*alzano\\.\\s*Quale\\s*cartello\\s*seguiamo\\?).*→\\s*USCITA$"
+   ],
+   "B": [
+    "^(?=.*Vogliamo\\s*mandare\\s*una\\s*cartolina\\s*alla\\s*zia\\.\\s*Dove\\s*andiamo\\?).*→\\s*POSTA$",
+    "^(?=.*Prima\\s*di\\s*mangiare\\s*ci\\s*laviamo\\s*le\\s*mani\\.\\s*Dove\\s*andiamo\\?).*→\\s*BAGNO$",
+    "^(?=.*Siamo\\s*stanchi\\s*e\\s*aspettiamo\\s*chi\\s*ci\\s*porta\\s*a\\s*casa\\.\\s*Dove\\s*ci\\s*fermiamo\\?).*→\\s*BUS$"
+   ]
+  },
+  "itk-ita-libri|K-744": {
+   "A": [
+    "^(?=.*«La\\s*tartaruga\\s*comprò\\s*un\\s*monopattino\\s*per\\s*arrivare\\s*prima\\.»\\s*Racconta\\s*una\\s*storia\\s*o\\s*spiega\\?).*→\\s*storia$",
+    "^(?=.*«La\\s*tartaruga\\s*di\\s*mare\\s*depone\\s*le\\s*uova\\s*nella\\s*sabbia\\.»\\s*Racconta\\s*una\\s*storia\\s*o\\s*spiega\\?).*→\\s*spiega$",
+    "^(?=.*«Il\\s*castoro\\s*costruisce\\s*dighe\\s*con\\s*i\\s*rami\\.»\\s*Racconta\\s*una\\s*storia\\s*o\\s*spiega\\?).*→\\s*spiega$"
+   ],
+   "B": [
+    "^(?=.*«Il\\s*castoro\\s*aprì\\s*una\\s*pizzeria\\s*sul\\s*fiume\\.»\\s*Racconta\\s*una\\s*storia\\s*o\\s*spiega\\?).*→\\s*storia$",
+    "^(?=.*«Il\\s*gufo\\s*si\\s*mise\\s*gli\\s*occhiali\\s*e\\s*raccontò\\s*una\\s*barzelletta\\.»\\s*Racconta\\s*una\\s*storia\\s*o\\s*spiega\\?).*→\\s*storia$",
+    "^(?=.*«Il\\s*gufo\\s*vede\\s*bene\\s*anche\\s*quando\\s*c’è\\s*poca\\s*luce\\.»\\s*Racconta\\s*una\\s*storia\\s*o\\s*spiega\\?).*→\\s*spiega$"
+   ]
+  },
+  "itk-ita-racconto|K-118": {
+   "A": [
+    "^(?=.*«Ha\\s*già\\s*tagliato\\s*il\\s*foglio\\.»\\s*Quale\\s*figura\\?).*→\\s*dopo$",
+    "^(?=.*«Sta\\s*versando\\s*l’acqua\\.»\\s*Quale\\s*figura\\?).*→\\s*durante$",
+    "^(?=.*«Sta\\s*per\\s*mangiare\\s*la\\s*mela\\.»\\s*Quale\\s*figura\\?).*→\\s*prima$"
+   ],
+   "B": [
+    "^(?=.*«Sta\\s*disegnando\\s*un\\s*sole\\.»\\s*Quale\\s*figura\\?).*→\\s*durante$",
+    "^(?=.*«Sta\\s*per\\s*gonfiare\\s*il\\s*palloncino\\.»\\s*Quale\\s*figura\\?).*→\\s*prima$",
+    "^(?=.*«Ha\\s*già\\s*costruito\\s*la\\s*torre\\.»\\s*Quale\\s*figura\\?).*→\\s*dopo$"
+   ]
+  },
+  "itk-ita-racconto|K-927": {
+   "A": [
+    "^(?=.*Nel\\s*bosco\\s*Pietro\\s*ha\\s*visto\\s*uno\\s*scoiattolo\\.\\s*Dov’era\\?).*→\\s*bosco$",
+    "^(?=.*In\\s*cortile\\s*Amina\\s*ha\\s*perso\\s*un\\s*guanto\\.\\s*Che\\s*cosa\\s*ha\\s*perso\\?).*→\\s*guanto$",
+    "^(?=.*Dario\\s*ha\\s*fatto\\s*i\\s*biscotti\\s*con\\s*il\\s*nonno\\.\\s*Con\\s*chi\\s*era\\?).*→\\s*nonno$"
+   ],
+   "B": [
+    "^(?=.*In\\s*piazza\\s*Lucia\\s*ha\\s*ascoltato\\s*la\\s*banda\\.\\s*Dov’era\\?).*→\\s*piazza$",
+    "^(?=.*In\\s*autobus\\s*Leo\\s*ha\\s*perso\\s*l’ombrello\\.\\s*Che\\s*cosa\\s*ha\\s*perso\\?).*→\\s*ombrello$",
+    "^(?=.*Ada\\s*ha\\s*piantato\\s*i\\s*semi\\s*con\\s*la\\s*maestra\\.\\s*Con\\s*chi\\s*era\\?).*→\\s*maestra$"
+   ]
+  },
+  "itk-ita-lingue|K-906": {
+   "A": [
+    "^(?=.*«Star»\\s*in\\s*inglese,\\s*«stea»\\s*in\\s*romeno,\\s*«estrella»\\s*in\\s*spagnolo\\.\\s*Che\\s*cosa\\s*sarà\\?).*→\\s*stella$",
+    "^(?=.*«Train»\\s*in\\s*inglese,\\s*«tren»\\s*in\\s*spagnolo,\\s*«tren»\\s*in\\s*turco\\.\\s*Che\\s*cosa\\s*sarà\\?).*→\\s*treno$",
+    "^(?=.*«Barcă»\\s*in\\s*romeno,\\s*«barque»\\s*in\\s*francese,\\s*«barco»\\s*in\\s*spagnolo\\.\\s*Che\\s*cosa\\s*sarà\\?).*→\\s*barca$"
+   ],
+   "B": [
+    "^(?=.*«Carrot»\\s*in\\s*inglese,\\s*«carotte»\\s*in\\s*francese,\\s*«karotë»\\s*in\\s*albanese\\.\\s*Che\\s*cosa\\s*sarà\\?).*→\\s*carota$",
+    "^(?=.*«Lup»\\s*in\\s*romeno,\\s*«loup»\\s*in\\s*francese,\\s*«lobo»\\s*in\\s*spagnolo\\.\\s*Che\\s*cosa\\s*sarà\\?).*→\\s*lupo$",
+    "^(?=.*«Bottle»\\s*in\\s*inglese,\\s*«bouteille»\\s*in\\s*francese,\\s*«botella»\\s*in\\s*spagnolo\\.\\s*Che\\s*cosa\\s*sarà\\?).*→\\s*bottiglia$"
+   ]
+  },
+  "itk-ita-lingue|K-880": {
+   "A": [
+    "^(?=.*«Grazie\\s*perché\\s*ci\\s*curi\\s*quando\\s*ci\\s*facciamo\\s*male\\.»\\s*A\\s*chi\\s*va\\?).*→\\s*dottore$",
+    "^(?=.*«Grazie\\s*perché\\s*ci\\s*porti\\s*lettere\\s*e\\s*pacchi\\.»\\s*A\\s*chi\\s*va\\?).*→\\s*postino$",
+    "^(?=.*«Grazie\\s*perché\\s*ci\\s*aiuti\\s*a\\s*scegliere\\s*i\\s*libri\\s*da\\s*portare\\s*a\\s*casa\\.»\\s*A\\s*chi\\s*va\\?).*→\\s*bibliotecaria$"
+   ],
+   "B": [
+    "^(?=.*«Grazie\\s*per\\s*la\\s*minestra\\s*calda\\s*e\\s*per\\s*la\\s*pasta\\s*al\\s*forno\\.»\\s*A\\s*chi\\s*va\\?).*→\\s*cuoco$",
+    "^(?=.*«Grazie\\s*perché\\s*corri\\s*a\\s*spegnere\\s*il\\s*fuoco\\.»\\s*A\\s*chi\\s*va\\?).*→\\s*pompiere$",
+    "^(?=.*«Grazie\\s*perché\\s*ogni\\s*mattina\\s*ci\\s*accogli\\s*in\\s*sezione\\.»\\s*A\\s*chi\\s*va\\?).*→\\s*maestra$"
+   ]
+  },
+  "year-k-literacy-beginning|K-903": {
+   "A": [
+    "^(?=.*«Sssss,\\s*sssss!»\\s*Striscia\\s*nell’erba\\.).*→\\s*serpente$",
+    "^(?=.*«Drin,\\s*drin!»\\s*Rispondiamo:\\s*«Pronto\\?»\\s*Che\\s*cos’è\\?).*→\\s*telefono$"
+   ],
+   "B": [
+    "^(?=.*«Ihiii,\\s*ihiii!»\\s*Galoppa\\s*nel\\s*prato\\.).*→\\s*cavallo$",
+    "^(?=.*«Zzin,\\s*zzan!»\\s*Taglia\\s*un\\s*ramo\\.).*→\\s*sega$"
+   ]
+  },
+  "year-k-literacy-beginning|K-914": {
+   "A": [
+    "^(?=.*«lago\\s*–\\s*mago\\.»\\s*Uguali\\s*o\\s*diverse\\?).*→\\s*diverse$",
+    "^(?=.*«riso\\s*–\\s*riso\\.»\\s*Uguali\\s*o\\s*diverse\\?).*→\\s*uguali$"
+   ],
+   "B": [
+    "^(?=.*«vela\\s*–\\s*vela\\.»\\s*Uguali\\s*o\\s*diverse\\?).*→\\s*uguali$",
+    "^(?=.*«moto\\s*–\\s*voto\\.»\\s*Uguali\\s*o\\s*diverse\\?).*→\\s*diverse$"
+   ]
+  },
+  "year-k-literacy-beginning|K-235": {
+   "A": [
+    "^(?=.*Quale\\s*va\\s*insieme\\s*a\\s*queste\\s*tre:\\s*cavallo,\\s*libro\\s*o\\s*torta\\?).*→\\s*cavallo$",
+    "^(?=.*Quale\\s*va\\s*insieme\\s*a\\s*queste\\s*tre:\\s*luna,\\s*cucchiaio\\s*o\\s*scarpa\\?).*→\\s*cucchiaio$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*va\\s*insieme\\s*a\\s*queste\\s*tre:\\s*palla,\\s*pera\\s*o\\s*letto\\?).*→\\s*pera$",
+    "^(?=.*Quale\\s*va\\s*insieme\\s*a\\s*queste\\s*tre:\\s*pesce,\\s*chiave\\s*o\\s*pantaloni\\?).*→\\s*pantaloni$"
+   ]
+  },
+  "year-k-literacy-beginning|K-932": {
+   "A": [
+    "^(?=.*«La\\s*lanciavamo\\s*ed\\s*è\\s*finita\\s*sul\\s*tetto!»\\s*Che\\s*cosa\\?).*→\\s*palla$",
+    "^(?=.*«La\\s*minestra\\s*è\\s*pronta\\s*e\\s*non\\s*so\\s*con\\s*che\\s*cosa\\s*mangiarla!»\\s*Che\\s*cosa\\s*gli\\s*diamo\\?).*→\\s*cucchiaio$"
+   ],
+   "B": [
+    "^(?=.*«Il\\s*laccio\\s*si\\s*è\\s*sciolto\\s*e\\s*rischio\\s*di\\s*cadere!»\\s*Che\\s*cosa\\?).*→\\s*scarpa$",
+    "^(?=.*«Sono\\s*stanco\\s*e\\s*vorrei\\s*appoggiare\\s*la\\s*testa\\s*su\\s*una\\s*cosa\\s*morbida!»\\s*Che\\s*cosa\\s*gli\\s*diamo\\?).*→\\s*cuscino$"
+   ]
+  },
+  "year-k-literacy-middle|K-352": {
+   "A": [
+    "^(?=.*Quale\\s*parola\\s*fa\\s*rima\\s*con\\s*«bottiglia»:\\s*gelato,\\s*conchiglia\\s*o\\s*cane\\?).*→\\s*conchiglia$",
+    "^(?=.*Quale\\s*parola\\s*fa\\s*rima\\s*con\\s*«coltello»:\\s*martello,\\s*forchetta\\s*o\\s*luna\\?).*→\\s*martello$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*parola\\s*fa\\s*rima\\s*con\\s*«uccello»:\\s*anello,\\s*nido\\s*o\\s*tazza\\?).*→\\s*anello$",
+    "^(?=.*Quale\\s*parola\\s*fa\\s*rima\\s*con\\s*«mulino»:\\s*pulcino,\\s*fiume\\s*o\\s*scarpa\\?).*→\\s*pulcino$"
+   ]
+  },
+  "year-k-literacy-middle|K-538": {
+   "A": [
+    "^(?=.*Due\\s*parole\\s*fanno\\s*rima,\\s*una\\s*no\\.\\s*Quale\\s*non\\s*fa\\s*rima:\\s*fiore,\\s*gatto\\s*o\\s*piatto\\?).*→\\s*fiore$",
+    "^(?=.*Due\\s*parole\\s*fanno\\s*rima,\\s*una\\s*no\\.\\s*Quale\\s*non\\s*fa\\s*rima:\\s*caramella,\\s*padella\\s*o\\s*drago\\?).*→\\s*drago$"
+   ],
+   "B": [
+    "^(?=.*Due\\s*parole\\s*fanno\\s*rima,\\s*una\\s*no\\.\\s*Quale\\s*non\\s*fa\\s*rima:\\s*bottone,\\s*leone\\s*o\\s*pesce\\?).*→\\s*pesce$",
+    "^(?=.*Due\\s*parole\\s*fanno\\s*rima,\\s*una\\s*no\\.\\s*Quale\\s*non\\s*fa\\s*rima:\\s*castello,\\s*luna\\s*o\\s*ombrello\\?).*→\\s*luna$"
+   ]
+  },
+  "year-k-literacy-middle|K-904": {
+   "A": [
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*lunga:\\s*nave,\\s*candela\\s*o\\s*orso\\?).*→\\s*candela$",
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*corta:\\s*coccinella,\\s*formica\\s*o\\s*cane\\?).*→\\s*cane$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*corta:\\s*gallina,\\s*tartaruga\\s*o\\s*sole\\?).*→\\s*sole$",
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*lunga:\\s*albero,\\s*margherita\\s*o\\s*casa\\?).*→\\s*margherita$"
+   ]
+  },
+  "year-k-literacy-middle|K-541": {
+   "A": [
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«gufo»\\.\\s*Quanti\\s*battiti\\?).*→\\s*2\\s*battiti$",
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«semaforo»\\.\\s*Quanti\\s*battiti\\?).*→\\s*4\\s*battiti$"
+   ],
+   "B": [
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«mappamondo»\\.\\s*Quanti\\s*battiti\\?).*→\\s*4\\s*battiti$",
+    "^(?=.*Batti\\s*le\\s*mani:\\s*«pera»\\.\\s*Quanti\\s*battiti\\?).*→\\s*2\\s*battiti$"
+   ]
+  },
+  "year-k-literacy-middle|K-940": {
+   "A": [
+    "^(?=.*Il\\s*nonno\\s*mette\\s*la\\s*pappa\\s*nella\\s*ciotola\\s*e\\s*chiama:\\s*«Micio,\\s*micio!»\\s*Chi\\s*arriverà\\?).*→\\s*gatto$",
+    "^(?=.*La\\s*volpe\\s*sente\\s*un\\s*rumore\\s*e\\s*corre\\s*a\\s*nascondersi\\.\\s*Dove\\s*andrà\\?).*→\\s*tana$"
+   ],
+   "B": [
+    "^(?=.*Soffia\\s*il\\s*vento\\.\\s*Chen\\s*prende\\s*il\\s*filo\\s*e\\s*corre\\s*sul\\s*prato\\.\\s*Che\\s*cosa\\s*volerà\\?).*→\\s*aquilone$",
+    "^(?=.*È\\s*sera,\\s*Omar\\s*sbadiglia\\s*e\\s*mette\\s*il\\s*pigiama\\.\\s*Dove\\s*andrà\\?).*→\\s*letto$"
+   ]
+  },
+  "year-k-literacy-middle|K-942": {
+   "A": [
+    "^(?=.*Il\\s*pirata\\s*vuole\\s*arrivare\\s*all’isola\\.\\s*Che\\s*cosa\\s*serve\\?).*→\\s*barca$",
+    "^(?=.*La\\s*fata\\s*vuole\\s*leggere,\\s*ma\\s*la\\s*stanza\\s*è\\s*buia\\.\\s*Che\\s*cosa\\s*serve\\?).*→\\s*candela$"
+   ],
+   "B": [
+    "^(?=.*La\\s*bambola\\s*è\\s*tutta\\s*sporca\\s*di\\s*fango\\.\\s*Che\\s*cosa\\s*serve\\?).*→\\s*spugna$",
+    "^(?=.*Il\\s*chiodo\\s*non\\s*entra\\s*nel\\s*muro\\.\\s*Che\\s*cosa\\s*serve\\?).*→\\s*martello$"
+   ]
+  },
+  "year-k-literacy-end|K-904": {
+   "A": [
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*lunga:\\s*nave,\\s*pomodoro\\s*o\\s*luna\\?).*→\\s*pomodoro$",
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*corta:\\s*re,\\s*balena\\s*o\\s*telefono\\?).*→\\s*re$"
+   ],
+   "B": [
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*corta:\\s*pane,\\s*farfalla\\s*o\\s*bicicletta\\?).*→\\s*pane$",
+    "^(?=.*Quale\\s*parola\\s*è\\s*la\\s*più\\s*lunga:\\s*treno,\\s*casa\\s*o\\s*fragola\\?).*→\\s*fragola$"
+   ]
+  },
+  "year-k-literacy-end|K-909": {
+   "A": [
+    "^(?=.*Penna\\.\\s*Con\\s*questa\\s*firmo\\s*il\\s*biglietto\\.\\s*Quale\\s*figura\\?).*→\\s*la\\s*penna\\s*per\\s*scrivere$",
+    "^(?=.*Riccio\\.\\s*Si\\s*apre\\s*e\\s*fa\\s*cadere\\s*tre\\s*castagne\\.\\s*Quale\\s*figura\\?).*→\\s*il\\s*riccio\\s*della\\s*castagna$"
+   ],
+   "B": [
+    "^(?=.*Gru\\.\\s*Fa\\s*il\\s*nido\\s*vicino\\s*alla\\s*palude\\.\\s*Quale\\s*figura\\?).*→\\s*la\\s*gru\\s*che\\s*vola$",
+    "^(?=.*Vite\\.\\s*In\\s*autunno\\s*ci\\s*sono\\s*i\\s*grappoli\\.\\s*Quale\\s*figura\\?).*→\\s*la\\s*vite\\s*con\\s*l’uva$"
+   ]
+  },
+  "year-k-literacy-end|K-228": {
+   "A": [
+    "^(?=.*Senti\\s*come\\s*comincia\\s*«vaso»\\.\\s*Quale\\s*comincia\\s*allo\\s*stesso\\s*modo:\\s*fiore,\\s*volpe\\s*o\\s*mela\\?).*→\\s*volpe$",
+    "^(?=.*Senti\\s*come\\s*comincia\\s*«lupo»\\.\\s*Quale\\s*comincia\\s*allo\\s*stesso\\s*modo:\\s*riccio,\\s*dado\\s*o\\s*lana\\?).*→\\s*lana$"
+   ],
+   "B": [
+    "^(?=.*Senti\\s*come\\s*comincia\\s*«fata»\\.\\s*Quale\\s*comincia\\s*allo\\s*stesso\\s*modo:\\s*strega,\\s*topo\\s*o\\s*farfalla\\?).*→\\s*farfalla$",
+    "^(?=.*Senti\\s*come\\s*comincia\\s*«moto»\\.\\s*Quale\\s*comincia\\s*allo\\s*stesso\\s*modo:\\s*mela,\\s*autobus\\s*o\\s*sole\\?).*→\\s*mela$"
+   ]
+  },
+  "year-k-literacy-end|K-908": {
+   "A": [
+    "^(?=.*Il\\s*robot\\s*dice:\\s*«fff…\\s*ata»\\.\\s*Che\\s*cosa\\s*vuole\\s*dire\\?).*→\\s*fata$",
+    "^(?=.*Il\\s*robot\\s*dice:\\s*«nnn…\\s*ave»\\.\\s*Che\\s*cosa\\s*vuole\\s*dire\\?).*→\\s*nave$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*robot\\s*dice:\\s*«rrr…\\s*ana»\\.\\s*Che\\s*cosa\\s*vuole\\s*dire\\?).*→\\s*rana$",
+    "^(?=.*Il\\s*robot\\s*dice:\\s*«mmm…\\s*ela»\\.\\s*Che\\s*cosa\\s*vuole\\s*dire\\?).*→\\s*mela$"
+   ]
+  },
+  "year-k-literacy-end|K-905": {
+   "A": [
+    "^(?=.*Vogliamo\\s*comprare\\s*le\\s*pesche\\s*alla\\s*bancarella\\.\\s*Dove\\s*andiamo\\?).*→\\s*MERCATO$",
+    "^(?=.*Le\\s*auto\\s*arrivano\\s*all’incrocio\\.\\s*Quale\\s*cartello\\s*le\\s*ferma\\?).*→\\s*STOP$"
+   ],
+   "B": [
+    "^(?=.*Il\\s*papà\\s*vuole\\s*un\\s*cappuccino\\.\\s*Dove\\s*andiamo\\?).*→\\s*BAR$",
+    "^(?=.*Suona\\s*la\\s*campanella\\s*e\\s*i\\s*bambini\\s*entrano\\.\\s*Dove\\s*siamo\\?).*→\\s*SCUOLA$"
+   ]
+  },
+  "year-k-literacy-end|K-118": {
+   "A": [
+    "^(?=.*«Sta\\s*gonfiando\\s*il\\s*palloncino\\.»\\s*Quale\\s*figura\\?).*→\\s*durante$",
+    "^(?=.*«Ha\\s*già\\s*soffiato\\s*sulla\\s*candelina\\.»\\s*Quale\\s*figura\\?).*→\\s*dopo$"
+   ],
+   "B": [
+    "^(?=.*«Ha\\s*già\\s*mangiato\\s*la\\s*mela\\.»\\s*Quale\\s*figura\\?).*→\\s*dopo$",
+    "^(?=.*«Sta\\s*per\\s*versare\\s*l’acqua\\.»\\s*Quale\\s*figura\\?).*→\\s*prima$"
+   ]
+  }
+ },
+ "units": {
+  "itk-ita-accoglienza": {
+   "instruction": {
+    "K-930": "Che voce serve? Cerchia il segno.",
+    "K-932": "Un bambino chiede aiuto. Di che cosa parla? Cerchia la figura."
+   },
+   "take": {
+    "K-930": 3,
+    "K-932": 3
+   },
+   "seeds": {
+    "K-930": 3,
+    "K-932": 3
+   },
+   "kindOnly": {
+    "K-930": "fk",
+    "K-932": "fk"
+   },
+   "keyAttr": {
+    "K-930": "mk",
+    "K-932": "mk"
+   },
+   "shapesOk": [
+    "K-930",
+    "K-932"
+   ],
+   "dropType": {}
+  },
+  "itk-ita-orecchie": {
+   "instruction": {
+    "K-903": "Ascolta il rumore. Cerchia la figura.",
+    "K-914": "Ascolta due parole. Cerchia il segno giusto."
+   },
+   "take": {
+    "K-903": 3,
+    "K-914": 4
+   },
+   "seeds": {
+    "K-903": 3,
+    "K-914": 3
+   },
+   "kindOnly": {
+    "K-903": "fk",
+    "K-914": "fk"
+   },
+   "keyAttr": {
+    "K-903": "mk",
+    "K-914": "mk"
+   },
+   "shapesOk": [
+    "K-903",
+    "K-914"
+   ],
+   "dropType": {}
+  },
+  "itk-ita-filastrocche": {
+   "instruction": {
+    "K-352": "Ascolta la fine delle parole. Cerchia la figura.",
+    "K-538": "Ascolta tre parole. Cerchia quella che non fa rima."
+   },
+   "take": {
+    "K-352": 3,
+    "K-538": 3
+   },
+   "seeds": {
+    "K-352": 3,
+    "K-538": 3
+   },
+   "kindOnly": {
+    "K-352": "fk",
+    "K-538": "fk"
+   },
+   "keyAttr": {
+    "K-352": "mk",
+    "K-538": "mk"
+   },
+   "shapesOk": [
+    "K-352",
+    "K-538"
+   ],
+   "dropType": {
+    "K-232": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "itk-ita-storie": {
+   "instruction": {
+    "K-940": "Ascolta la storia. Che cosa succederà? Cerchia la figura.",
+    "K-942": "C’è un problema. Che cosa serve? Cerchia la figura."
+   },
+   "take": {
+    "K-940": 3,
+    "K-942": 3
+   },
+   "seeds": {
+    "K-940": 3,
+    "K-942": 3
+   },
+   "kindOnly": {
+    "K-940": "fk",
+    "K-942": "fk"
+   },
+   "keyAttr": {
+    "K-940": "mk",
+    "K-942": "mk"
+   },
+   "shapesOk": [
+    "K-940",
+    "K-942"
+   ],
+   "dropType": {}
+  },
+  "itk-ita-sillabe": {
+   "instruction": {
+    "K-541": "Batti la parola. Cerchia i puntini.",
+    "K-904": "Batti le tre parole. Cerchia la figura."
+   },
+   "take": {
+    "K-541": 3,
+    "K-904": 3
+   },
+   "seeds": {
+    "K-541": 3,
+    "K-904": 3
+   },
+   "kindOnly": {
+    "K-541": "fk",
+    "K-904": "fk"
+   },
+   "keyAttr": {
+    "K-541": "mk",
+    "K-904": "mk"
+   },
+   "shapesOk": [
+    "K-541",
+    "K-904"
+   ],
+   "dropType": {}
+  },
+  "itk-ita-pregrafismo": {
+   "instruction": {
+    "K-244": "Guarda le righe. Cerchia quella giusta.",
+    "K-386": "Guarda le figure. Cerchia quella giusta."
+   },
+   "take": {
+    "K-244": 3,
+    "K-386": 3
+   },
+   "seeds": {
+    "K-244": 3,
+    "K-386": 3
+   },
+   "kindOnly": {
+    "K-244": "fk",
+    "K-386": "fk"
+   },
+   "keyAttr": {
+    "K-244": "mk",
+    "K-386": "mk"
+   },
+   "shapesOk": [
+    "K-244",
+    "K-386"
+   ],
+   "dropType": {
+    "K-236": "The part of this lesson takes its cards from its other sheet.",
+    "K-385": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "itk-ita-nome": {
+   "instruction": {
+    "K-736": "Batti il nome. Cerchia i puntini.",
+    "K-169": "Guarda il cartellino. Cerchia la prima lettera."
+   },
+   "take": {
+    "K-736": 3,
+    "K-169": 3
+   },
+   "seeds": {
+    "K-736": 3,
+    "K-169": 3
+   },
+   "kindOnly": {
+    "K-736": "fk",
+    "K-169": "fk"
+   },
+   "keyAttr": {
+    "K-736": "mk",
+    "K-169": "mk"
+   },
+   "shapesOk": [
+    "K-736",
+    "K-169"
+   ],
+   "dropType": {}
+  },
+  "itk-ita-parole": {
+   "instruction": {
+    "K-235": "Guarda le tre figure. Quale va con loro? Cerchiala.",
+    "K-909": "Due figure hanno lo stesso nome. Ascolta tutta la frase. Cerchia la figura."
+   },
+   "take": {
+    "K-235": 3,
+    "K-909": 3
+   },
+   "seeds": {
+    "K-235": 3,
+    "K-909": 3
+   },
+   "kindOnly": {
+    "K-235": "fk",
+    "K-909": "fk"
+   },
+   "keyAttr": {
+    "K-235": "mk",
+    "K-909": "mk"
+   },
+   "shapesOk": [
+    "K-235",
+    "K-909"
+   ],
+   "dropType": {
+    "K-042": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "itk-ita-teatro": {
+   "instruction": {
+    "K-944": "Siamo nella fiaba di Cappuccetto Rosso. Chi parla? Cerchia la figura.",
+    "K-121": "Ascolta l’indovinello. Chi è? Cerchia la figura."
+   },
+   "take": {
+    "K-944": 3,
+    "K-121": 3
+   },
+   "seeds": {
+    "K-944": 3,
+    "K-121": 3
+   },
+   "kindOnly": {
+    "K-944": "fk",
+    "K-121": "fk"
+   },
+   "keyAttr": {
+    "K-944": "mk",
+    "K-121": "mk"
+   },
+   "shapesOk": [
+    "K-944",
+    "K-121"
+   ],
+   "dropType": {}
+  },
+  "itk-ita-suoni": {
+   "instruction": {
+    "K-228": "Ascolta il primo suono. Cerchia la figura.",
+    "K-908": "Unisci i due pezzi del robot. Cerchia la figura."
+   },
+   "take": {
+    "K-228": 3,
+    "K-908": 3
+   },
+   "seeds": {
+    "K-228": 3,
+    "K-908": 3
+   },
+   "kindOnly": {
+    "K-228": "fk",
+    "K-908": "fk"
+   },
+   "keyAttr": {
+    "K-228": "mk",
+    "K-908": "mk"
+   },
+   "shapesOk": [
+    "K-228",
+    "K-908"
+   ],
+   "dropType": {
+    "K-221": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "itk-ita-libri": {
+   "instruction": {
+    "K-905": "Ascolta. Quale cartello serve? Cerchialo.",
+    "K-744": "Da quale libro viene la frase? Cerchia il libro."
+   },
+   "take": {
+    "K-905": 3,
+    "K-744": 3
+   },
+   "seeds": {
+    "K-905": 3,
+    "K-744": 3
+   },
+   "kindOnly": {
+    "K-905": "fk",
+    "K-744": "fk"
+   },
+   "keyAttr": {
+    "K-905": "mk",
+    "K-744": "mk"
+   },
+   "shapesOk": [
+    "K-905",
+    "K-744"
+   ],
+   "dropType": {}
+  },
+  "itk-ita-racconto": {
+   "instruction": {
+    "K-118": "Tre figure, la stessa azione. Ascolta e cerchia quella giusta.",
+    "K-927": "Ascolta il racconto. Rispondi alla domanda e cerchia la figura."
+   },
+   "take": {
+    "K-118": 3,
+    "K-927": 3
+   },
+   "seeds": {
+    "K-118": 3,
+    "K-927": 3
+   },
+   "kindOnly": {
+    "K-118": "fk",
+    "K-927": "fk"
+   },
+   "keyAttr": {
+    "K-118": "mk",
+    "K-927": "mk"
+   },
+   "shapesOk": [
+    "K-118",
+    "K-927"
+   ],
+   "dropType": {}
+  },
+  "itk-ita-lingue": {
+   "instruction": {
+    "K-906": "Una parola in tante lingue. Cerchia la figura.",
+    "K-880": "Ascolta il biglietto. A chi lo diamo? Cerchia la figura."
+   },
+   "take": {
+    "K-906": 3,
+    "K-880": 3
+   },
+   "seeds": {
+    "K-906": 3,
+    "K-880": 3
+   },
+   "kindOnly": {
+    "K-906": "fk",
+    "K-880": "fk"
+   },
+   "keyAttr": {
+    "K-906": "mk",
+    "K-880": "mk"
+   },
+   "shapesOk": [
+    "K-906",
+    "K-880"
+   ],
+   "dropType": {}
+  },
+  "year-k-literacy-beginning": {
+   "instruction": {
+    "K-903": "Ascolta il rumore. Cerchia la figura.",
+    "K-914": "Ascolta due parole. Cerchia il segno giusto.",
+    "K-235": "Guarda le tre figure. Quale va con loro? Cerchiala.",
+    "K-932": "Un bambino chiede aiuto. Di che cosa parla? Cerchia la figura."
+   },
+   "take": {
+    "K-903": 2,
+    "K-914": 2,
+    "K-235": 2,
+    "K-932": 2
+   },
+   "seeds": {
+    "K-903": 3,
+    "K-914": 3,
+    "K-235": 3,
+    "K-932": 3
+   },
+   "kindOnly": {
+    "K-903": "fk",
+    "K-914": "fk",
+    "K-235": "fk",
+    "K-932": "fk"
+   },
+   "keyAttr": {
+    "K-903": "mk",
+    "K-914": "mk",
+    "K-235": "mk",
+    "K-932": "mk"
+   },
+   "shapesOk": [
+    "K-903",
+    "K-914",
+    "K-235",
+    "K-932"
+   ]
+  },
+  "year-k-literacy-middle": {
+   "instruction": {
+    "K-352": "Ascolta la fine delle parole. Cerchia la figura.",
+    "K-538": "Ascolta tre parole. Cerchia quella che non fa rima.",
+    "K-904": "Batti le tre parole. Cerchia la figura.",
+    "K-541": "Batti la parola. Cerchia i puntini.",
+    "K-940": "Ascolta la storia. Che cosa succederà? Cerchia la figura.",
+    "K-942": "C’è un problema. Che cosa serve? Cerchia la figura."
+   },
+   "take": {
+    "K-352": 2,
+    "K-538": 2,
+    "K-904": 2,
+    "K-541": 2,
+    "K-940": 2,
+    "K-942": 2
+   },
+   "seeds": {
+    "K-352": 3,
+    "K-538": 3,
+    "K-904": 3,
+    "K-541": 3,
+    "K-940": 3,
+    "K-942": 3
+   },
+   "kindOnly": {
+    "K-352": "fk",
+    "K-538": "fk",
+    "K-904": "fk",
+    "K-541": "fk",
+    "K-940": "fk",
+    "K-942": "fk"
+   },
+   "keyAttr": {
+    "K-352": "mk",
+    "K-538": "mk",
+    "K-904": "mk",
+    "K-541": "mk",
+    "K-940": "mk",
+    "K-942": "mk"
+   },
+   "shapesOk": [
+    "K-352",
+    "K-538",
+    "K-904",
+    "K-541",
+    "K-940",
+    "K-942"
+   ]
+  },
+  "year-k-literacy-end": {
+   "instruction": {
+    "K-904": "Batti le tre parole. Cerchia la figura.",
+    "K-909": "Due figure hanno lo stesso nome. Ascolta tutta la frase. Cerchia la figura.",
+    "K-228": "Ascolta il primo suono. Cerchia la figura.",
+    "K-908": "Unisci i due pezzi del robot. Cerchia la figura.",
+    "K-905": "Ascolta. Quale cartello serve? Cerchialo.",
+    "K-118": "Tre figure, la stessa azione. Ascolta e cerchia quella giusta."
+   },
+   "take": {
+    "K-904": 2,
+    "K-909": 2,
+    "K-228": 2,
+    "K-908": 2,
+    "K-905": 2,
+    "K-118": 2
+   },
+   "seeds": {
+    "K-904": 3,
+    "K-909": 3,
+    "K-228": 3,
+    "K-908": 3,
+    "K-905": 3,
+    "K-118": 3
+   },
+   "kindOnly": {
+    "K-904": "fk",
+    "K-909": "fk",
+    "K-228": "fk",
+    "K-908": "fk",
+    "K-905": "fk",
+    "K-118": "fk"
+   },
+   "keyAttr": {
+    "K-904": "mk",
+    "K-909": "mk",
+    "K-228": "mk",
+    "K-908": "mk",
+    "K-905": "mk",
+    "K-118": "mk"
+   },
+   "shapesOk": [
+    "K-904",
+    "K-909",
+    "K-228",
+    "K-908",
+    "K-905",
+    "K-118"
+   ]
+  }
+ },
+ "drop": {
+  "itk-ita-accoglienza": {
+   "K:greet-ask-and-tell": "[units-lit-k1] Seen in the part the teacher watches at the end of this check.",
+   "K:talk-rules": "[units-lit-k1] Waiting for one’s turn is seen every day in the circle; a card would only ask for the sentence of the rule.",
+   "K:teach-a-game": "[units-lit-k1] Explaining a game is seen in the courtyard when the others play by the rule the child has given."
+  },
+  "itk-ita-orecchie": {
+   "K:whole-body-listening": "[units-lit-k1] The insegnante watches how the child gets ready to listen in the part with the instructions.",
+   "K:listen-and-follow-directions": "[units-lit-k1] Seen in the part the teacher watches at the end of this check."
+  },
+  "itk-ita-filastrocche": {
+   "K:rhyme-and-beat-in-poems": "[units-lit-k1] Seen in the part the teacher watches at the end of this check.",
+   "K:finish-the-rhyme": "[units-lit-k1] The missing rhyme is heard while the filastrocca is said together in the last part.",
+   "K:finger-rhymes": "[units-lit-k1] The fingers move along with the filastrocca; it is seen in play, not on a card.",
+   "K:rhyme#memory-delle-rime-gioco-a-coppie": "[units-lit-k1] A game with cards to cut out: it does not give two forms. The rhyme itself is asked with three pictures.",
+   "K:make-the-sounds": "[units-lit-k1] What the mouth does is seen and felt in front of the mirror."
+  },
+  "itk-ita-storie": {
+   "K:story-who-where": "[units-lit-k1] Who, where and what happens are heard when the child tells the story in the last part.",
+   "K:story-sequencing": "[units-lit-k1] The order of the events is heard when the child tells the story in the last part.",
+   "K:retell-beginning-middle-end": "[units-lit-k1] Seen in the part the teacher watches at the end of this check.",
+   "K:new-word-in-a-story": "[units-lit-k1] A new word is heard when the child uses it: the insegnante notes it in the days after the story."
+  },
+  "itk-ita-sillabe": {
+   "K:count-syllables": "[units-lit-k1] Length: an observation has two small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:how-many-words": "[units-lit-k1] A counter for every word needs the counters in the hand.",
+   "K:syllable-blend-take-away-swap": "[units-lit-k1] Seen in the part the teacher watches at the end of this check.",
+   "K:same-syllable": "[units-lit-k1] The first sound and the first syllable are asked in the unit on sounds.",
+   "K:two-words-make-one": "[units-lit-k1] The two bricks that are put together stand in the last part."
+  },
+  "itk-ita-pregrafismo": {
+   "K:left-to-right": "[units-lit-k1] Where the child begins is seen while it draws and looks at a book.",
+   "K:pre-writing-strokes#onde-occhielli-e-spirali": "[units-lit-k1] Waves and spirals are among the lines of the first part.",
+   "K:pre-writing-strokes#montagne-a-zigzag-e-onde-del": "[units-lit-k1] Seen in the part the teacher watches at the end of this check.",
+   "K:pre-writing-strokes#completa-e-collega-i-disegni": "[units-lit-k1] The hand is watched while the child draws on the large sheet."
+  },
+  "itk-ita-nome": {
+   "K:letter-formation#scrivo-il-mio-nome": "[units-lit-k1] Seen in the part the teacher watches at the end of this check.",
+   "K:write-my-name#le-lettere-che-sono-mie": "[units-lit-k1] The letters of the child’s own name are looked at while it writes them.",
+   "K:all-about-me-personal": "[units-lit-k1] What a child likes has no right answer."
+  },
+  "itk-ita-parole": {
+   "K:category-odd-one-out": "[units-lit-k1] The part with the three pictures that belong together asks the same way of thinking.",
+   "K:opposites": "[units-lit-k1] Opposites are heard when the child describes a thing: hard or soft, large or small.",
+   "K:act-out-verbs": "[units-lit-k1] The verbs are shown with the body, not on a card.",
+   "K:describe-and-say-more": "[units-lit-k1] Seen in the part the teacher watches at the end of this check."
+  },
+  "itk-ita-teatro": {
+   "K:character-feelings": "[units-lit-k1] Seen in the part the teacher watches at the end of this check.",
+   "K:compare-two-stories": "[units-lit-k1] What is the same in two tales is talked over; the two tales have to be told first.",
+   "K:picture-talk": "[units-lit-k1] What a picture tells has many right answers."
+  },
+  "itk-ita-suoni": {
+   "K:beginning-sounds#lo-stesso-suono-all-inizio": "[units-lit-k1] The same first sound is asked in the part before.",
+   "K:beginning-sounds#a-o-o-ascolto-la-prima": "[units-lit-k1] The first vowel belongs to classe prima, where the check of the vowels asks it.",
+   "K:push-the-sounds": "[units-lit-k1] Seen in the part the teacher watches at the end of this check.",
+   "K:label-first-sounds": "[units-lit-k1] What a child writes in its own way is right as it stands."
+  },
+  "itk-ita-libri": {
+   "K:book-parts": "[units-lit-k1] The insegnante sees how the child holds and opens the book in the last part.",
+   "K:spoken-written-words": "[units-lit-k1] It is seen when the insegnante reads with a finger under the words.",
+   "K:choose-a-book-and-read": "[units-lit-k1] Seen in the part the teacher watches at the end of this check.",
+   "K:numbered-steps-how-to": "[units-lit-k1] A recipe is followed at the table, with the things in the hand."
+  },
+  "itk-ita-racconto": {
+   "K:dictate-a-story": "[units-lit-k1] Seen in the part the teacher watches at the end of this check.",
+   "K:write-for-a-reason": "[units-lit-k1] A list in the child’s own signs has no key.",
+   "K:make-the-sentence-longer": "[units-lit-k1] Because, for, when: they are heard when the child tells and the insegnante writes."
+  },
+  "itk-ita-lingue": {
+   "K:same-tale-two-languages": "[units-lit-k1] A song is sung; nobody is asked for a language on a card.",
+   "K:share-and-celebrate": "[units-lit-k1] Seen in the part the teacher watches at the end of this check."
+  }
+ }
+}

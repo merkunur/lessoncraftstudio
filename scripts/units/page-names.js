@@ -38,11 +38,11 @@ if (look.length) {
 for (const s of look) {
   const f = path.join(dir, s, s + '-printable.pdf');
   if (!fs.existsSync(f)) continue;
-  const t = cp.execFileSync('pdftotext', ['-enc', 'UTF-8', '-l', '1', f, '-']).toString().split(/Name:|Namn:|Prénom ?:|Naam:|Navn:|\n\s*\n/)[0].replace(/\s+/g, ' ').trim();
+  const t = cp.execFileSync('pdftotext', ['-enc', 'UTF-8', '-l', '1', f, '-']).toString().split(/Name:|Namn:|Prénom ?:|Naam:|Navn:|Nome:|Nombre:|Nimi:|\n\s*\n/)[0].replace(/\s+/g, ' ').trim();
   // a title of two lines ends here after the first: the page's heading has all of it
   const h = plain(headOf.get(s)).split(/ [\u2014\u2013] /)[0].trim();
   let name = letters(h).startsWith(letters(t)) ? h : t;
-  if (loc === 'fr') name = name.replace(/'/g, '\u2019');
+  if (loc === 'fr' || loc === 'it') name = name.replace(/'/g, '\u2019');
   if (/[:,]$/.test(name) || !letters(h).startsWith(letters(t))) console.log('  look: ' + s + ' | prints "' + t + '" | heading "' + h + '"');
   if (/[:,]$/.test(name)) continue;
   if (t && name.length < 90 && letters(name) !== letters(own(type.get(s)))) names[s] = name;

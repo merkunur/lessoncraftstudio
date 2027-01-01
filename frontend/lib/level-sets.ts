@@ -125,6 +125,8 @@ export function deckTitleIn(raw: unknown, locale: string): string | null {
   return r[locale] || r.en || Object.values(r)[0] || null;
 }
 
+export { isPrintOnlyPage } from '@/config/interactive-level-set-types';
+
 /** A page is interactive when it ships a screen version. Mirrors lib/worksheets-sheets.ts rowIsPrintOnly. */
 export function pageIsInteractive(type: string, code: string, indexable: boolean, locale: string): boolean {
   if (indexable) return !isPrintOnlyType(type);

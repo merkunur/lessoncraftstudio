@@ -17,6 +17,18 @@
     "1:rhyming",
     "1:syllables-split",
     "K:beginning-sounds"
+   ],
+   "science": [
+    "1:five-senses#prove-con-i-sensi-annuso-tocco",
+    "1:weather",
+    "1:animal-parents",
+    "1:plant-parts"
+   ],
+   "social": [
+    "1:before-after-same-time",
+    "1:rules-in-places",
+    "1:landforms-water-weather",
+    "1:jobs-earning-money"
    ]
   },
   "K": {

@@ -5678,5 +5678,564 @@
     }
    }
   ]
+ },
+ "it1-sci-materiali": {
+  "type": "G1-971",
+  "level": 2,
+  "taskA": "prova-a",
+  "taskB": "prova-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Di’ che cosa pensi, fai la prova, racconta che cosa hai visto.",
+  "childNote": "Puoi guardare e toccare la cosa prima di metterla nell’acqua.",
+  "teacherNote": "Lavora con due alunni alla volta alla cattedra. Servono una vaschetta con quattro dita d’acqua, uno straccio e una cosa che la classe non ha ancora provato. Verifica A: una molletta di legno. Verifica B: un tappo di plastica, appoggiato con la parte aperta in su. Dai la cosa in mano all’alunno e chiedi: «Che cosa succede se la metto nell’acqua?» Poi: «Prova.» Alla fine: «Che cosa hai visto?» La previsione non deve essere giusta: conta che ci sia, prima della prova. Se i due lavorano insieme, chiedi la previsione prima a uno e poi, per un’altra volta, all’altro.",
+  "ui": {
+   "observeLine": "Parte {part}: pensare, provare, raccontare. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno fa la prova",
+   "tpObsPart": "Pensare, provare, raccontare",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno fa la prova, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno fa la prova, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "previsione",
+    "name": "Dice che cosa pensa prima di provare",
+    "kind": "content",
+    "label": "Previsione",
+    "notYet": {
+     "shows": "Mette subito la cosa nell’acqua, oppure non dice niente anche quando gli richiedi che cosa pensa.",
+     "example": "«Non lo so, guardo.»"
+    },
+    "nearly": {
+     "shows": "Dice una previsione solo quando gli offri due possibilità.",
+     "example": "«Sta su o va giù?» «Sta su.»"
+    },
+    "secure": {
+     "shows": "Dice da solo che cosa succederà e aggiunge un motivo suo, anche se poi la prova dà un altro risultato.",
+     "example": "«Va giù, perché è dura.»"
+    },
+    "next": {
+     "notYet": "Rifate insieme i tre passi con la carta e l’acqua: lezione 1, «Mi chiedo, provo, racconto».",
+     "nearly": "Prima di ogni prova fagli alzare il pollice se pensa che stia su, abbassarlo se pensa che vada giù.",
+     "secure": "Chiedigli un motivo in più: «Da che cosa lo capisci?»"
+    }
+   },
+   {
+    "id": "racconto",
+    "name": "Racconta che cosa ha visto",
+    "kind": "conventions",
+    "label": "Racconto",
+    "notYet": {
+     "shows": "Racconta quello che pensava prima, non quello che è successo.",
+     "example": "La cosa galleggia e lui dice: «È andata giù.»"
+    },
+    "nearly": {
+     "shows": "Dice che cosa è successo con una parola sola; se gli chiedi come, aggiunge un particolare.",
+     "example": "«Galleggia.» «E come sta?» «Sdraiata.»"
+    },
+    "secure": {
+     "shows": "Racconta che cosa ha visto e lo confronta con quello che pensava.",
+     "example": "«Pensavo di no, invece è rimasta su.»"
+    },
+    "next": {
+     "notYet": "Guardate una cosa alla volta nell’acqua e fagli finire la frase «Ho visto che…»: lezione 4, «Galleggia o affonda?».",
+     "nearly": "Chiedi sempre: «È successo quello che pensavi?»",
+     "secure": "Fagli inventare una prova nuova con una cosa della classe."
+    }
+   }
+  ]
+ },
+ "it1-sci-animali": {
+  "type": "G1-202",
+  "level": 2,
+  "taskA": "animale-a",
+  "taskB": "animale-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Guarda la figura e racconta tre cose di questo animale.",
+  "childNote": "Puoi dire com’è fatto, dove vive, che cosa mangia.",
+  "teacherNote": "Chiama un alunno alla volta. Serve una figura grande per ogni verifica. Verifica A: lo scoiattolo. Verifica B: il gufo. Mostra la figura e di’: «Raccontami tre cose di questo animale.» Aspetta almeno dieci secondi prima di aiutare. Se si ferma, chiedi: «Che cosa c’è sul suo corpo?», poi «Dove vive?», poi «Che cosa mangia?» Una parola sola basta. Vale ogni cibo che quell’animale mangia davvero: lo scoiattolo ghiande, noci, pinoli, bacche; il gufo topi, insetti, uccellini.",
+  "ui": {
+   "observeLine": "Parte {part}: raccontare un animale. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno racconta l’animale",
+   "tpObsPart": "Raccontare un animale",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno racconta l’animale, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno racconta l’animale, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "corpo",
+    "name": "Dice com’è fatto il corpo",
+    "kind": "content",
+    "label": "Corpo",
+    "notYet": {
+     "shows": "Dice soltanto che è bello o brutto, oppure nomina una cosa che nella figura non c’è.",
+     "example": "Del gufo: «Ha quattro zampe.»"
+    },
+    "nearly": {
+     "shows": "Nomina una parte del corpo; che cosa lo copre lo dice solo se glielo chiedi.",
+     "example": "«Ha la coda.» «E che cosa copre il suo corpo?» «Il pelo.»"
+    },
+    "secure": {
+     "shows": "Dice una parte del corpo e che cosa lo copre.",
+     "example": "Verifica A: «Ha il pelo e una coda enorme.» Verifica B: «Ha le piume e gli occhi grandi.»"
+    },
+    "next": {
+     "notYet": "Passate la mano sopra un guanto di lana, una piuma e un foglio liscio e mettete vicino le figure degli animali: lezione 2, «Pelo, piume, squame: classifico gli animali».",
+     "nearly": "Fagli cominciare la frase con «Il suo corpo è coperto di…».",
+     "secure": "Fagli confrontare due animali: che cosa hanno di uguale?"
+    }
+   },
+   {
+    "id": "vita",
+    "name": "Dice dove vive e che cosa mangia",
+    "kind": "conventions",
+    "label": "Vita",
+    "notYet": {
+     "shows": "Non sa dire né dove vive né che cosa mangia, oppure risponde per un altro animale.",
+     "example": "Dello scoiattolo: «Mangia i pesci.»"
+    },
+    "nearly": {
+     "shows": "Dice una delle due cose da solo, l’altra con una domanda.",
+     "example": "«Sta nel bosco.» «E che cosa mangia?» «Le noci.»"
+    },
+    "secure": {
+     "shows": "Dice da solo dove vive e una cosa che mangia.",
+     "example": "Verifica A: «Sta nel bosco e mangia le ghiande.» Verifica B: «Sta nel bosco e mangia i topi.»"
+    },
+    "next": {
+     "notYet": "Giocate con le figure degli animali e dei posti: lezione 3, «Dove vivono gli animali?».",
+     "nearly": "Aggiungete ogni volta il cibo: lezione 4, «Che cosa mangiano e di che cosa hanno bisogno?».",
+     "secure": "Chiedigli che cosa farebbe l’animale se il suo cibo finisse."
+    }
+   }
+  ]
+ },
+ "it1-sci-primavera": {
+  "type": "G2-076",
+  "level": 2,
+  "taskA": "dal-vero-a",
+  "taskB": "dal-vero-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Guarda la pianta che hai davanti e disegnala com’è davvero.",
+  "childNote": "Guarda, disegna un pezzo, guarda di nuovo.",
+  "teacherNote": "Quattro alunni alla volta, ognuno con un foglio bianco e la matita. In mezzo ai banchi c’è una sola pianta, che tutti vedono bene. Verifica A: un rametto con cinque o sei foglie in un bicchiere d’acqua. Verifica B: una piantina in un vaso, con cinque o sei foglie. Lascia dieci minuti. Durante il lavoro non correggere. Alla fine chiedi a ciascuno: «Dove sono il fusto e le foglie? Fammeli vedere nel tuo disegno.» Per il rametto vale anche «il ramo». Se il disegno è bello non importa: guarda se assomiglia a quello che c’è.",
+  "ui": {
+   "observeLine": "Parte {part}: disegnare dal vero. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno disegna dal vero",
+   "tpObsPart": "Disegnare dal vero",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno disegna dal vero, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno disegna dal vero, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "com-e",
+    "name": "Disegna quello che vede",
+    "kind": "content",
+    "label": "Forma",
+    "notYet": {
+     "shows": "Disegna un fiore o un albero qualsiasi, che non è la pianta sul banco.",
+     "example": "Una margherita con il sole che ride."
+    },
+    "nearly": {
+     "shows": "La forma generale è giusta, ma il numero o la posizione delle foglie è inventato.",
+     "example": "Venti foglie, e sul ramo sono sei."
+    },
+    "secure": {
+     "shows": "Si vede che ha guardato: le foglie sono quante sono, più o meno, e attaccate dove sono attaccate.",
+     "example": "Conta le foglie con la matita e poi ne aggiunge una."
+    },
+    "next": {
+     "notYet": "Guardate insieme una parte alla volta e disegnate solo quella: lezione 6, «Disegno dal vero: la mia piantina di fagiolo».",
+     "nearly": "Fagli contare le foglie prima di cominciare.",
+     "secure": "Fagli disegnare la stessa pianta da un altro lato."
+    }
+   },
+   {
+    "id": "parti",
+    "name": "Mostra e nomina le parti",
+    "kind": "conventions",
+    "label": "Parti",
+    "notYet": {
+     "shows": "Non riconosce le parti nel proprio disegno.",
+     "example": "Alla domanda sul fusto indica una foglia."
+    },
+    "nearly": {
+     "shows": "Mostra le foglie, ma per il fusto ha bisogno di guardare la pianta vera insieme a te.",
+     "example": "«Il fusto… questo qui?»"
+    },
+    "secure": {
+     "shows": "Mostra e nomina subito il fusto, o il ramo, e le foglie.",
+     "example": "«Questo è il fusto, qui ci sono le foglie.»"
+    },
+    "next": {
+     "notYet": "Toccate le parti di una pianta vera e dite i nomi: lezione 2, «Le parti della pianta».",
+     "nearly": "Fagli dire il nome di ogni parte mentre la disegna.",
+     "secure": "Chiedigli quale parte non si vede e perché."
+    }
+   }
+  ]
+ },
+ "it1-soc-tempo": {
+  "type": "G1-755",
+  "level": 2,
+  "taskA": "racconto-a",
+  "taskB": "racconto-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Racconta in ordine che cosa facciamo a scuola.",
+  "childNote": "Le parole prima, poi, infine ti aiutano.",
+  "teacherNote": "Un alunno alla volta, mentre gli altri completano le parti con i riquadri. Si racconta una parte della giornata di scuola, uguale per tutti: nessuno parla di casa propria. Verifica A: «Raccontami che cosa facciamo da quando entriamo a scuola fino alla ricreazione.» Verifica B: «Raccontami che cosa facciamo dalla ricreazione fino a quando usciamo.» Se si ferma dopo la prima cosa, chiedi una volta sola: «E poi?» Devono esserci almeno tre momenti. Quali scegliere lo decide lui.",
+  "ui": {
+   "observeLine": "Parte {part}: raccontare in ordine. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno racconta",
+   "tpObsPart": "Raccontare in ordine",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno racconta, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno racconta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "ordine",
+    "name": "Mette in ordine tre momenti",
+    "kind": "content",
+    "label": "Ordine",
+    "notYet": {
+     "shows": "Dice un momento solo, oppure l’ordine non è quello della vostra giornata.",
+     "example": "«Facciamo merenda… e entriamo.»"
+    },
+    "nearly": {
+     "shows": "Dice due momenti nell’ordine giusto e il terzo arriva con «E poi?»",
+     "example": "«Ci togliamo la giacca, ci sediamo.» «E poi?» «L’appello.»"
+    },
+    "secure": {
+     "shows": "Racconta almeno tre momenti nell’ordine in cui succedono.",
+     "example": "«Entriamo, mettiamo lo zaino, facciamo l’appello, lavoriamo.»"
+    },
+    "next": {
+     "notYet": "Mettete in fila tre disegni della mattina e raccontateli con il dito: lezione 1, «La striscia della mia giornata».",
+     "nearly": "Fagli disegnare i tre momenti prima di raccontarli.",
+     "secure": "Chiedigli di raccontare la stessa cosa cominciando dalla fine."
+    }
+   },
+   {
+    "id": "parole",
+    "name": "Usa le parole del tempo",
+    "kind": "conventions",
+    "label": "Parole del tempo",
+    "notYet": {
+     "shows": "Mette le frasi una dietro l’altra senza nessuna parola che dica quando.",
+     "example": "«Entriamo. Lavoriamo. Mangiamo.»"
+    },
+    "nearly": {
+     "shows": "Unisce tutto con «e poi… e poi».",
+     "example": "«E poi la merenda, e poi fuori.»"
+    },
+    "secure": {
+     "shows": "Usa almeno due parole diverse, per esempio prima, poi, dopo, infine, mentre.",
+     "example": "«Prima l’appello, dopo il lavoro, infine la ricreazione.»"
+    },
+    "next": {
+     "notYet": "Raccontate le figure usando solo prima e dopo: lezione 2, «Prima, dopo, nello stesso momento».",
+     "nearly": "Dagli tre cartoncini, prima, poi, infine: ne posa uno per ogni frase.",
+     "secure": "Fagli dire anche una cosa che succede mentre ne succede un’altra."
+    }
+   }
+  ]
+ },
+ "it1-soc-strada": {
+  "type": "G1-650",
+  "level": 2,
+  "taskA": "telefonata-a",
+  "taskB": "telefonata-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Fai la telefonata finta al 112.",
+  "childNote": "È una prova: il telefono è spento.",
+  "teacherNote": "Un alunno alla volta, lontano dagli altri. Serve un telefono giocattolo o di cartone: mai un telefono acceso. Di’ prima che è una storia inventata. Verifica A: «In cucina c’è fumo. Siamo già usciti tutti e siamo davanti alla casa di via Verdi 8, a Borgo Pino.» Verifica B: «Una signora è caduta dalle scale e non riesce ad alzarsi. Siamo nel palazzo di via Roma 5, a Borgo Pino.» L’alunno fa il numero. Tu sei la centrale e chiedi, una alla volta: «Dove siete? Che cosa succede? Come ti chiami?» L’indirizzo puoi ripeterlo una volta prima della telefonata. Nessuno racconta fatti di casa sua. Se l’alunno si agita, smettete e giocate a un’altra cosa.",
+  "ui": {
+   "observeLine": "Parte {part}: telefonare al 112, per finta. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno fa la telefonata finta",
+   "tpObsPart": "La telefonata al 112",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno fa la telefonata finta, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno fa la telefonata finta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "numero",
+    "name": "Fa il numero giusto",
+    "kind": "content",
+    "label": "Numero",
+    "notYet": {
+     "shows": "Non sa quale numero fare, oppure ne fa un altro.",
+     "example": "Preme tanti tasti a caso."
+    },
+    "nearly": {
+     "shows": "Lo trova dopo una domanda o guardando il cartello della classe.",
+     "example": "«Comincia con 1…» «1, 1, 2!»"
+    },
+    "secure": {
+     "shows": "Fa 1, 1, 2 senza aiuto.",
+     "example": "Preme i tre tasti e porta il telefono all’orecchio."
+    },
+    "next": {
+     "notYet": "Colorate i tasti del 112 e ditelo ad alta voce: lezione 5, «C’è fumo! Che cosa faccio?».",
+     "nearly": "Fagli fare il numero ogni giorno per una settimana sul telefono di cartone.",
+     "secure": "Chiedigli quando si chiama il 112 e quando no."
+    }
+   },
+   {
+    "id": "risposte",
+    "name": "Dice dove e che cosa succede",
+    "kind": "content",
+    "label": "Risposte",
+    "notYet": {
+     "shows": "Resta in silenzio o dice soltanto «Aiuto».",
+     "example": "«Venite!»"
+    },
+    "nearly": {
+     "shows": "Dice bene una delle due cose; l’altra arriva quando la centrale chiede di nuovo.",
+     "example": "«C’è fumo.» «Dove siete?» «A casa.» «In quale via?» «Via Verdi.»"
+    },
+    "secure": {
+     "shows": "Dice dove e che cosa succede, in modo che qualcuno possa arrivare.",
+     "example": "«Siamo in via Verdi 8, a Borgo Pino. C’è fumo in cucina.»"
+    },
+    "next": {
+     "notYet": "Giocate prima alle sole tre domande, tu chiedi e tutta la classe risponde.",
+     "nearly": "Fagli ripetere l’indirizzo della storia, due volte, prima di telefonare.",
+     "secure": "Fagli fare la centrale: è lui che chiede."
+    }
+   },
+   {
+    "id": "calma",
+    "name": "Risponde e resta al telefono",
+    "kind": "conventions",
+    "label": "Resto al telefono",
+    "notYet": {
+     "shows": "Chiude appena ha detto la prima cosa.",
+     "example": "«C’è fumo! Ciao.»"
+    },
+    "nearly": {
+     "shows": "Chiude dopo avere risposto, prima che la centrale abbia finito.",
+     "example": "«…via Verdi.» E posa il telefono."
+    },
+    "secure": {
+     "shows": "Ascolta ogni domanda, risponde e aspetta che sia la centrale a chiudere.",
+     "example": "«Posso chiudere?» «Sì, arriviamo.»"
+    },
+    "next": {
+     "notYet": "Fate la telefonata in due con te: tu dici sempre l’ultima parola.",
+     "nearly": "Ricordagli la regola: chiude prima la centrale.",
+     "secure": "Fagli spiegare la regola a un compagno."
+    }
+   }
+  ]
+ },
+ "it1-soc-famiglia": {
+  "type": "G1-657",
+  "level": 2,
+  "taskA": "intervista-a",
+  "taskB": "intervista-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Fai due domande a una persona grande e ascolta le risposte.",
+  "childNote": "Pensa prima: che cosa vuoi sapere di quando era piccola?",
+  "teacherNote": "Un alunno alla volta intervista te o un’altra persona della scuola. Nessuno deve chiedere a casa. Verifica A: le domande riguardano la scuola di quando la persona era piccola. Verifica B: le domande riguardano i giochi di quando la persona era piccola. Lascia un minuto per pensare. Rispondi con frasi corte e vere. Alla fine chiedi all’alunno: «Che cosa hai saputo?» Una domanda a cui si risponde solo sì o no vale lo stesso.",
+  "ui": {
+   "observeLine": "Parte {part}: fare un’intervista. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno fa l’intervista",
+   "tpObsPart": "L’intervista",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno fa l’intervista, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno fa l’intervista, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "domande",
+    "name": "Fa due domande sul passato",
+    "kind": "content",
+    "label": "Domande",
+    "notYet": {
+     "shows": "Racconta di sé oppure fa una domanda sul presente.",
+     "example": "«Io ho lo zaino nuovo.»"
+    },
+    "nearly": {
+     "shows": "Fa una domanda sul passato da solo e una con il tuo aiuto.",
+     "example": "«A che cosa giocavi?» «Chiedi anche dove.» «Dove giocavi?»"
+    },
+    "secure": {
+     "shows": "Fa da solo due domande su quando la persona era piccola.",
+     "example": "Verifica A: «Com’era la tua maestra? Avevi il grembiule?» Verifica B: «A che cosa giocavi? Con chi?»"
+    },
+    "next": {
+     "notYet": "Preparate insieme tre domande e provatele con te: lezione 4, «Com’eri da piccolo? Un’intervista».",
+     "nearly": "Dagli un inizio: «Quando eri piccolo…» o «Quando eri piccola…».",
+     "secure": "Fagli fare una domanda che nasce dalla risposta che ha appena sentito."
+    }
+   },
+   {
+    "id": "ascolto",
+    "name": "Ascolta e riferisce",
+    "kind": "conventions",
+    "label": "Ascolto",
+    "notYet": {
+     "shows": "Non sa dire niente della risposta.",
+     "example": "«Non mi ricordo.»"
+    },
+    "nearly": {
+     "shows": "Riferisce una parola della risposta.",
+     "example": "«La corda.»"
+    },
+    "secure": {
+     "shows": "Riferisce con una frase sua una cosa che ha sentito.",
+     "example": "«Saltava la corda in cortile con la sorella.»"
+    },
+    "next": {
+     "notYet": "Fagli ripetere subito l’ultima cosa che hai detto.",
+     "nearly": "Chiedigli che cosa disegnerebbe della risposta.",
+     "secure": "Fagli dire che cosa è come oggi e che cosa è diverso: lezione 5, «La scuola e i giochi di una volta»."
+    }
+   }
+  ]
+ },
+ "it1-soc-paese": {
+  "type": "G1-379",
+  "level": 2,
+  "taskA": "mappa-a",
+  "taskB": "mappa-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Disegna la mappa vista dall’alto, con tre segni e la legenda.",
+  "childNote": "Inventa tu i segni: uno per ogni cosa.",
+  "teacherNote": "Tutta la classe disegna nello stesso momento; tu passi tra i banchi e ascolti quattro o cinque alunni al giorno. Ognuno ha un foglio con un rettangolo già disegnato. Verifica A: la mappa dell’aula, con la porta, la cattedra e la finestra. Verifica B: la mappa del cortile, con il cancello, un albero e il cestino; se nel vostro cortile manca una di queste cose, scegline un’altra che tutti conoscono. La classe guarda o fa il giro del posto prima di cominciare. Dopo un quarto d’ora chiedi all’alunno: «Che cosa vuol dire questo segno?» e «Andiamo a vedere: è davvero lì?»",
+  "ui": {
+   "observeLine": "Parte {part}: disegnare una mappa con la legenda. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno disegna e spiega la mappa",
+   "tpObsPart": "La mappa con la legenda",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno disegna e spiega la mappa, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno disegna e spiega la mappa, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "posto",
+    "name": "Mette le cose al loro posto",
+    "kind": "content",
+    "label": "Posto",
+    "notYet": {
+     "shows": "Le tre cose sono disegnate in fila o dove c’era spazio.",
+     "example": "La porta è accanto alla finestra, e nell’aula è dall’altra parte."
+    },
+    "nearly": {
+     "shows": "Due cose sono al posto giusto; la terza la sposta quando confrontate con l’aula o con il cortile.",
+     "example": "«Ah no, la finestra è di là.»"
+    },
+    "secure": {
+     "shows": "Tutte e tre le cose stanno dalla parte giusta e vicine a quello che hanno vicino davvero.",
+     "example": "«Entro di qui e la cattedra è davanti.»"
+    },
+    "next": {
+     "notYet": "Camminate insieme nel posto vero con il foglio in mano e mettete un sassolino per ogni cosa.",
+     "nearly": "Fagli mettere prima la porta o il cancello, poi il resto partendo da lì.",
+     "secure": "Chiedigli di aggiungere una quarta cosa."
+    }
+   },
+   {
+    "id": "legenda",
+    "name": "Fa una legenda che si legge",
+    "kind": "conventions",
+    "label": "Legenda",
+    "notYet": {
+     "shows": "Non c’è una legenda, oppure i segni della legenda non si trovano sulla mappa.",
+     "example": "Nella legenda c’è un cerchio, sulla mappa no."
+    },
+    "nearly": {
+     "shows": "I segni ci sono, ma due sono quasi uguali o uno non ha la spiegazione.",
+     "example": "«Questo è l’albero… o il cestino.»"
+    },
+    "secure": {
+     "shows": "Ogni segno della mappa è nella legenda, e un compagno capisce che cosa vuol dire.",
+     "example": "Il compagno indica: «Qui c’è la finestra.»"
+    },
+    "next": {
+     "notYet": "Leggete la legenda di una mappa già fatta e cercate i segni: lezione 2, «La legenda: i segni sulla mappa».",
+     "nearly": "Fagli colorare ogni segno con un colore diverso, uguale sulla mappa e nella legenda.",
+     "secure": "Fagli scambiare la mappa con un compagno e indovinare i segni."
+    }
+   }
+  ]
+ },
+ "it1-soc-racconti": {
+  "type": "G1-193",
+  "level": 2,
+  "taskA": "storia-a",
+  "taskB": "storia-b",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Racconta la storia con le tue parole.",
+  "childNote": "Comincia così: Si racconta che…",
+  "teacherNote": "Un alunno alla volta. Di’ solo il titolo. Verifica A: il cavallo di Troia. Verifica B: Enea lascia Troia. Non mostrare le figure. Se si ferma, chiedi una volta: «E poi che cosa succede?» I nomi possono essere sbagliati: se dice «quello furbo» per Ulisse o «il nonno» per Anchise, vale. Ascolta fino alla fine senza correggere.",
+  "ui": {
+   "observeLine": "Parte {part}: raccontare una storia antica. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno racconta la storia",
+   "tpObsPart": "Raccontare una storia antica",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno racconta la storia, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno racconta la storia, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "filo",
+    "name": "Racconta inizio, mezzo e fine",
+    "kind": "content",
+    "label": "Filo",
+    "notYet": {
+     "shows": "Dice una cosa sola della storia.",
+     "example": "«C’era un cavallo grande.»"
+    },
+    "nearly": {
+     "shows": "Racconta due momenti; il terzo arriva con una domanda.",
+     "example": "«Hanno fatto il cavallo e l’hanno portato dentro.» «E poi?» «Sono usciti.»"
+    },
+    "secure": {
+     "shows": "Racconta come comincia, che cosa succede e come finisce.",
+     "example": "Verifica A: «Ulisse ha un’idea, si nascondono nel cavallo, di notte aprono le porte.» Verifica B: «La città brucia, Enea porta via il papà e il figlio, vanno in nave fino in Italia.»"
+    },
+    "next": {
+     "notYet": "Raccontate la storia in quattro, una figura per uno: lezione 2, «Il cavallo di Troia».",
+     "nearly": "Fagli tenere tre dita alzate e abbassarne una per ogni momento.",
+     "secure": "Chiedigli di raccontarla come la racconterebbe un personaggio."
+    }
+   },
+   {
+    "id": "perche",
+    "name": "Dice perché succede",
+    "kind": "conventions",
+    "label": "Perché",
+    "notYet": {
+     "shows": "Alla domanda «Perché?» ripete che cosa è successo.",
+     "example": "«Perché c’era il cavallo.»"
+    },
+    "nearly": {
+     "shows": "Dà un motivo che c’entra, ma solo dopo la domanda.",
+     "example": "«Perché hanno fatto il cavallo?» «Per nascondersi.»"
+    },
+    "secure": {
+     "shows": "Mette un perché nel racconto, da solo.",
+     "example": "Verifica A: «…perché le mura erano troppo alte.» Verifica B: «…lo porta sulle spalle perché è vecchio.»"
+    },
+    "next": {
+     "notYet": "Fermatevi dopo ogni figura e cercate insieme il perché.",
+     "nearly": "Dagli un inizio da finire: «Hanno costruito un cavallo, perché…» o «Lo prende sulle spalle, perché…».",
+     "secure": "Chiedigli che cosa sarebbe successo con un’altra idea."
+    }
+   }
+  ]
  }
 }

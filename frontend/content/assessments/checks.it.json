@@ -15283,6 +15283,3747 @@
      "observeLine": "Parte {part}: parlare in gruppo. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
     }
    }
+  },
+  {
+   "unit": "it1-sci-autunno",
+   "slug": "autunno-classe-prima-scienze",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Chi parte e chi resta? La rondine e il pettirosso",
+     "type": "G1-952",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "L’albero: le sue parti, latifoglia o conifera",
+     "type": "G1-754",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "A ogni albero la sua foglia e il suo frutto",
+     "type": "G1-764",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Chi è passato di qui? Le tracce degli animali",
+     "type": "G1-772",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3c3373c26f2d6509",
+       "a02ea4bda0efcbd2"
+      ],
+      [
+       "48c0e617f7bb15a0",
+       "e541de904015b27d"
+      ],
+      [
+       "bcb4c072309bb2a8",
+       "b5db50b1d2d1e565"
+      ],
+      [
+       "485addf51aacf219",
+       "b9c27d80339cc0cb"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2372a88251efbe80",
+       "615d7ecb32f01283"
+      ],
+      [
+       "1cc3cc308b15a0fa",
+       "121faa4256f3a7cc"
+      ],
+      [
+       "f94f1d479543d766",
+       "572ad13dd1f021e9"
+      ],
+      [
+       "82d297f08f143eb1",
+       "b59110f4b6ca99b1"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-sci-corpo",
+   "slug": "corpo-e-sensi-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Prove con i sensi: annuso, tocco, ascolto",
+     "type": "G1-770",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Dove mi piego: le articolazioni e qualche osso",
+     "type": "G1-065",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Che cosa mi dice il mio corpo",
+     "type": "G1-189",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b1d952ce649768ff",
+       "4441a7f822b36995"
+      ],
+      [
+       "6a35987e1c8d3473",
+       "94a27d4649c03913"
+      ],
+      [
+       "4787fda57b0c14ee",
+       "0982ea987ef87e5a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2aa859449c98a91b",
+       "49a7144e6ae16981"
+      ],
+      [
+       "65b06f094d721f81",
+       "44248b2786818fee"
+      ],
+      [
+       "7bec1251288de934",
+       "8ce62c714fdc90cb"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-sci-materiali",
+   "slug": "oggetti-e-materiali-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Metto in ordine: forma, colore, superficie",
+     "type": "G1-898",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Galleggia o affonda?",
+     "type": "G1-399",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Come si apre? Cerniera, serratura, bottone",
+     "type": "G1-013",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Dalla lana al maglione, dall’argilla al vaso",
+     "type": "G1-077",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ab4aac862dffb697",
+       "d821fcadcd48e78a"
+      ],
+      [
+       "e012ee2c4640155a",
+       "ed090ced069ac0f7"
+      ],
+      [
+       "86dd2395ef1023df",
+       "ee64eb8074e01f17"
+      ],
+      [
+       "d19358b412bdc79e",
+       "928d8a10a7e7c0ab"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ad526ed2b50f2526",
+       "7a6495415c64d0d9"
+      ],
+      [
+       "0a75e1eb4d8be5c5",
+       "7fe0a669bd1982a3"
+      ],
+      [
+       "ac6704929199d0c1",
+       "6106d3bda3d024b3"
+      ],
+      [
+       "ab374036cf79b510",
+       "08b746eace7c77c5"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G1-971",
+    "level": 2,
+    "taskA": "prova-a",
+    "taskB": "prova-b",
+    "points": [
+     {
+      "id": "previsione",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "racconto",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: pensare, provare, raccontare. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-sci-inverno",
+   "slug": "tempo-e-inverno-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Quanto è lungo il giorno?",
+     "type": "G1-637",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Le parole del tempo che fa",
+     "type": "G1-362",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Misuro la temperatura: in classe e in cortile",
+     "type": "G1-073",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Alla mangiatoia: li riconosco e li conto",
+     "type": "G1-957",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "55dcc7e05c6c3846",
+       "3ed7faa4b6b767a2"
+      ],
+      [
+       "f1f9cdb7113a3f96",
+       "ffe87235889729dd"
+      ],
+      [
+       "41138cc05a18b99a",
+       "6e28529ce5383ae7"
+      ],
+      [
+       "69cf782a885e6cc0",
+       "4110c31635cb64b6"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5e6794da38accad9",
+       "44f136d5c8ef9991"
+      ],
+      [
+       "cc44be3f98ed5032",
+       "ae0a62556ae167dc"
+      ],
+      [
+       "a2b9b8b55b47f298",
+       "b9d6ae30f3dc72b5"
+      ],
+      [
+       "c6399e0a300f5f83",
+       "c405232f5264e12d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-sci-luce-suono",
+   "slug": "luce-ombre-e-suoni-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Senza luce non vedo: la scatola buia",
+     "type": "G1-629",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "La luce passa oppure no",
+     "type": "G1-630",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "La mia ombra durante la giornata",
+     "type": "G1-634",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Sole, Terra e Luna",
+     "type": "G1-378",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Che cosa trema quando sento un suono?",
+     "type": "G1-626",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "52b3a3730e66d7b1",
+       "6519969f523ee078"
+      ],
+      [
+       "74beb39607da924f",
+       "5d3941c292f9a6ea"
+      ],
+      [
+       "483f2f237789d03f",
+       "90dfd2738ee68908"
+      ],
+      [
+       "79a1f65b269dc22c",
+       "7968be68eb97af0e"
+      ],
+      [
+       "48955f2beafd6e11",
+       "4d8c51d7ae7d734b"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "004d44957b12acbe",
+       "6d915e10e96772a6"
+      ],
+      [
+       "8ecd0ab9fa40b410",
+       "aba6dc85b3384527"
+      ],
+      [
+       "7de6c38a9a67ae68",
+       "9ed80310699aa876"
+      ],
+      [
+       "e7151375d376639f",
+       "a9b9df1166b65d0b"
+      ],
+      [
+       "e2df35344d980af0",
+       "d68deebb9f60f040"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-sci-animali",
+   "slug": "animali-viventi-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vivente, non vivente o fatto da un vivente?",
+     "type": "G1-072",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Pelo, piume, squame: classifico gli animali",
+     "type": "G1-205",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Che cosa mangiano e di che cosa hanno bisogno?",
+     "type": "G1-206",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "I genitori si prendono cura dei piccoli",
+     "type": "G1-638",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Che cosa mi dicono il cane e il gatto?",
+     "type": "G1-768",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "05181918cb7e7ec7",
+       "b91527d89be847ec"
+      ],
+      [
+       "118caef63a6a84ef",
+       "c8e9c73852710ab7"
+      ],
+      [
+       "2ac1fe9f2f98cef1",
+       "965e3bf5a38ab6fc"
+      ],
+      [
+       "438a8f519bc5cbe8",
+       "5527092bfa6177f5"
+      ],
+      [
+       "32216244d4285e94",
+       "88787a83190ec700"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "96a8f9e70323b8b9",
+       "128894b0fcb686ac"
+      ],
+      [
+       "069fb06ca52eb56d",
+       "d47cd35fdc0daf48"
+      ],
+      [
+       "bebb20c992e00595",
+       "6584b2bcf48280d9"
+      ],
+      [
+       "538a92ce6689b327",
+       "7586bc78c625b265"
+      ],
+      [
+       "23543b69274029d2",
+       "fb8f8bf45e72b109"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G1-202",
+    "level": 2,
+    "taskA": "animale-a",
+    "taskB": "animale-b",
+    "points": [
+     {
+      "id": "corpo",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vita",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: raccontare un animale. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-sci-primavera",
+   "slug": "primavera-e-piante-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Semino nell’orto della scuola",
+     "type": "G1-955",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Le parti della pianta",
+     "type": "G1-376",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "I primi fiori della primavera",
+     "type": "G1-765",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Cicli di vita: pianta, rana, farfalla",
+     "type": "G1-377",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "cf0e56099920cd4d",
+       "c1b9deb3afd26fa4"
+      ],
+      [
+       "429d9cbd842baf16",
+       "622abb0865b4ba0a"
+      ],
+      [
+       "e83fafa89cb3e210",
+       "4dbef614acaa3068"
+      ],
+      [
+       "bea8f687959b8acd",
+       "77a8ae9efd033f5d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "fa81439b96234aeb",
+       "da1501997a631823"
+      ],
+      [
+       "2ea0ecda6b38477d",
+       "ca6ef2f3aabc2990"
+      ],
+      [
+       "2a66dcffd67805e4",
+       "f2502d3ec7f60511"
+      ],
+      [
+       "02416264247f4299",
+       "4f8f9ba2d3a41aaf"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-076",
+    "level": 2,
+    "taskA": "dal-vero-a",
+    "taskB": "dal-vero-b",
+    "points": [
+     {
+      "id": "com-e",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "parti",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: disegnare dal vero. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-sci-salute",
+   "slug": "salute-e-cibo-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mi lavo bene i denti",
+     "type": "G1-752",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "I gruppi di alimenti",
+     "type": "G1-207",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Medicine: chi me le dà?",
+     "type": "G1-841",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Il mio compagno ha un’allergia",
+     "type": "G1-834",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "bd4beae265e5ef34",
+       "f02f7454eaba83ce"
+      ],
+      [
+       "4ccbba24917a26d0",
+       "2546c9131dca4e02"
+      ],
+      [
+       "1545a3680f775003",
+       "4797cc21200c5657"
+      ],
+      [
+       "b281d4bddd3485a7",
+       "e85de708de8a2749"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9aeb0328654d9ca5",
+       "bf0fb447d9cad8c5"
+      ],
+      [
+       "2b244806f8fbffc6",
+       "34671f5572e70021"
+      ],
+      [
+       "5421373876422a30",
+       "1446d0835548ebf0"
+      ],
+      [
+       "5abd2cafa93ca859",
+       "98d8e41de7dcff89"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-sci-ambiente",
+   "slug": "terra-acqua-e-ambiente-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Detective del suolo",
+     "type": "G1-874",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "A che cosa servono sassi, terra e acqua?",
+     "type": "G1-875",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Dalla pozzanghera al mare",
+     "type": "G1-899",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Latte, uovo, lana, miele: di quale animale?",
+     "type": "G1-751",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "fe1d8381889708f4",
+       "2da31036fc1e43a5"
+      ],
+      [
+       "206027990652778d",
+       "df5fa82cc8a579d0"
+      ],
+      [
+       "e25a0e31ed4f1908",
+       "4cc0292404de3c43"
+      ],
+      [
+       "7a2dd762b4deb6a9",
+       "eb65a8d831839b13"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "237edee86b10e6d0",
+       "1c2be2fa4dd41a57"
+      ],
+      [
+       "61bdb64a5f7d1a5b",
+       "4415ce1ef1b854af"
+      ],
+      [
+       "9f47ea8c08b868c5",
+       "17caeb579d27c70b"
+      ],
+      [
+       "4c18180be96d1cae",
+       "6fda4d8b13048b59"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-soc-scuola",
+   "slug": "accoglienza-e-regole-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Aula, cortile, mensa: ogni luogo ha la sua regola",
+     "type": "G1-653",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "I luoghi della scuola sulla pianta",
+     "type": "G1-084",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Dov’è? A destra, a sinistra, in fondo all’aula",
+     "type": "G1-852",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "I miei diritti e i miei doveri a scuola",
+     "type": "G1-081",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "43587778bdd6dfa9",
+       "24f20a9d1a6a2ab2"
+      ],
+      [
+       "a9aa761b711a37d7",
+       "d0f5d3baa1b13bb4"
+      ],
+      [
+       "cf18e03909e46f78",
+       "6951c82f32c9995d"
+      ],
+      [
+       "5cd07db8ba275be2",
+       "ed5bc5f791430c8c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "4d1e3f28fedc7e48",
+       "f79e82b877891d01"
+      ],
+      [
+       "e66b167c8955c365",
+       "5aea642129b1b964"
+      ],
+      [
+       "7f908d773e893b74",
+       "e872ca37a9e0ac7c"
+      ],
+      [
+       "b020c65271e209f9",
+       "89f8880f2c191e5e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-soc-tempo",
+   "slug": "il-tempo-che-passa-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Prima, dopo, nello stesso momento",
+     "type": "G1-092",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Dura tanto o dura poco? Clessidra e orologio",
+     "type": "G1-091",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "La ruota e la linea: il tempo torna, il tempo passa",
+     "type": "G1-090",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Perché è successo? Causa ed effetto",
+     "type": "G1-191",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "67271a3cd18f67f9",
+       "6e647126c63b0637"
+      ],
+      [
+       "67a5a5bbc4f9fdd9",
+       "ce32fa032511f210"
+      ],
+      [
+       "6fdab9904f28aeb2",
+       "55ffe2773eae1acc"
+      ],
+      [
+       "a1d56fb89b1048db",
+       "e9ba7b51807e64d2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "ddf6134a24e9fd39",
+       "fe59fd75b80e3eff"
+      ],
+      [
+       "863bcf203abc99f8",
+       "f6f64e52aee98eaf"
+      ],
+      [
+       "84dade0e5f881fe2",
+       "fbb792d001a11765"
+      ],
+      [
+       "d4a7c283b70e87ce",
+       "3ba36003dff5b670"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G1-755",
+    "level": 2,
+    "taskA": "racconto-a",
+    "taskB": "racconto-b",
+    "points": [
+     {
+      "id": "ordine",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "parole",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: raccontare in ordine. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-soc-strada",
+   "slug": "sicurezza-stradale-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "La mia strada da casa a scuola",
+     "type": "G1-777",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Sulla mia strada: segnali e punti pericolosi",
+     "type": "G1-759",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Mi vedono quando è buio?",
+     "type": "G1-758",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "682a0e2ce6777286",
+       "387ddf334ff4ad55"
+      ],
+      [
+       "386e8c4446a9ecc5",
+       "32657faf1a0af497"
+      ],
+      [
+       "3a473b4a568e77d6",
+       "cd6f7a5bc4abe444"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "5bffc49a60e3f731",
+       "f4042762af2e89be"
+      ],
+      [
+       "765396007f25acad",
+       "ca28b2d0b12a87bd"
+      ],
+      [
+       "1f7f4bd89f3a27fe",
+       "79f393307d734921"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-650",
+    "level": 2,
+    "taskA": "telefonata-a",
+    "taskB": "telefonata-b",
+    "points": [
+     {
+      "id": "numero",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "risposte",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "calma",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: telefonare al 112, per finta. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-soc-feste",
+   "slug": "feste-dell-anno-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Le feste sul calendario",
+     "type": "G1-766",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Dicembre: Santa Lucia, il presepe, l’albero",
+     "type": "G1-775",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Capodanno: come lo festeggiamo?",
+     "type": "G2-910",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Ramadan ed Eid: Amir racconta",
+     "type": "G1-023",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Arlecchino, Pulcinella e le maschere di Carnevale",
+     "type": "G1-192",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5b3887c215675311",
+       "97393a7d500d23b4"
+      ],
+      [
+       "d189b36ea386604f",
+       "699b542bd6d35d73"
+      ],
+      [
+       "f1e6ddc8919c1e59",
+       "84957aac338cc26e"
+      ],
+      [
+       "ae4a61e79c6dfb88",
+       "82a066f61fa070a4"
+      ],
+      [
+       "f8e92840957e7ef3",
+       "70ed8791f72f298e"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a663f1a42c8cd3ee",
+       "fdd63e9138f8448c"
+      ],
+      [
+       "34f178cf0f9a3390",
+       "e5f70a99577d0295"
+      ],
+      [
+       "c20475fb147a3bfd",
+       "ff3c13945dd64d93"
+      ],
+      [
+       "99d34ac34b39dd5c",
+       "ac8dde4445076d5a"
+      ],
+      [
+       "b09b1645e998ebe2",
+       "2dc142eac3a74be3"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-soc-famiglia",
+   "slug": "storia-della-mia-famiglia-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Da neonato a sei anni: come sono cresciuto",
+     "type": "G1-756",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Nonni, genitori, figli: le generazioni",
+     "type": "G1-385",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "La scuola e i giochi di una volta",
+     "type": "G1-658",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Una casa di cento anni fa",
+     "type": "G1-022",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8f0d484ad9c6f70c",
+       "c3e791f237a3fb3a"
+      ],
+      [
+       "b7abcd3fd5b5dc28",
+       "0713a6f10c641d48"
+      ],
+      [
+       "fe3d464005ac0c63",
+       "ed8efad5f6d58555"
+      ],
+      [
+       "d5b95ae61251b384",
+       "7dbd7e2bd963b4d5"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1c848437241e73f7",
+       "55a7d175db96ef82"
+      ],
+      [
+       "10e6d31048c9f388",
+       "7147347aa2e3dba3"
+      ],
+      [
+       "3b50e4353a1029b0",
+       "3ff271f1768327a7"
+      ],
+      [
+       "d5ebb74c95b4c11c",
+       "2a7c82af4cc07681"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G1-657",
+    "level": 2,
+    "taskA": "intervista-a",
+    "taskB": "intervista-b",
+    "points": [
+     {
+      "id": "domande",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ascolto",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: fare un’intervista. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-soc-paese",
+   "slug": "il-mio-paese-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Passeggiata nel quartiere: annoto quello che vedo",
+     "type": "G1-778",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Comune, posta, biblioteca, piazza: a che cosa servono?",
+     "type": "G1-959",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Città o paese? Confronto due luoghi",
+     "type": "G2-679",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Chi decide? Maestra, dirigente, sindaca",
+     "type": "G1-655",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0649b4bd8a24dfc2",
+       "80fb1160deeb67b2"
+      ],
+      [
+       "fe4e20ed7d62c4b6",
+       "260030894aebe4e2"
+      ],
+      [
+       "05d6f3175c899f00",
+       "3a4d7f1cd1af8b94"
+      ],
+      [
+       "77a5f6f56ca04647",
+       "f5e4f694b34da09f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "de3a91c39f7ebab3",
+       "db3d15b6b217d102"
+      ],
+      [
+       "baae7d24c3e2fe2e",
+       "caa1452c1f951b7e"
+      ],
+      [
+       "5300840f09ea1118",
+       "e5a6c85d8b0c80d8"
+      ],
+      [
+       "ecdd281d4529a999",
+       "5e6531e97e699da0"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G1-379",
+    "level": 2,
+    "taskA": "mappa-a",
+    "taskB": "mappa-b",
+    "points": [
+     {
+      "id": "posto",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "legenda",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: disegnare una mappa con la legenda. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-soc-racconti",
+   "slug": "racconti-antichi-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "L’arca di Noè",
+     "type": "G1-981",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Ulisse e Polifemo",
+     "type": "G1-194",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "751792a9c674b189",
+       "35ca49a3d9c47414"
+      ],
+      [
+       "9af9230e9eab2138",
+       "cb8fd0af83ecc195"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "251f78be75f9484b",
+       "bc8d472815fd3119"
+      ],
+      [
+       "ed7e441a7190c734",
+       "174ed334825e32e8"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G1-193",
+    "level": 2,
+    "taskA": "storia-a",
+    "taskB": "storia-b",
+    "points": [
+     {
+      "id": "filo",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "perche",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Parte {part}: raccontare una storia antica. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare)."
+    }
+   }
+  },
+  {
+   "unit": "it1-soc-italia",
+   "slug": "italia-prima-carta-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "La carta d’Italia: dove siamo noi?",
+     "type": "G1-196",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Montagna, collina, pianura, mare",
+     "type": "G1-854",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Un lavoro per ogni paesaggio",
+     "type": "G1-660",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Verde, bianco, rosso: la nostra bandiera",
+     "type": "G1-028",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c42488a93815717f",
+       "cdb58369e98b8cd7"
+      ],
+      [
+       "f04eecab40a2c487",
+       "9490238374db81d9"
+      ],
+      [
+       "84ad15bf452d46f7",
+       "e2a79d5a4e4ffcf2"
+      ],
+      [
+       "0115c1cf92f4a357",
+       "e951528ce450da7c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "911c46f88262919a",
+       "cc44560408295f05"
+      ],
+      [
+       "b97f9739fa71aa1b",
+       "4c52c311841323ce"
+      ],
+      [
+       "cc0cc52465a805d3",
+       "29a5964518fdadf9"
+      ],
+      [
+       "8f24d40f27a6a0ee",
+       "ad4feeba377a0419"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-soc-insieme",
+   "slug": "diritti-e-amicizia-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "I diritti dei bambini",
+     "type": "G1-043",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Giochi per tutti: niente è solo da maschi o da femmine",
+     "type": "G1-021",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Scherzo, presa in giro o prepotenza?",
+     "type": "G1-838",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "1789ef9692d6fc77",
+       "4e5044f9f4840721"
+      ],
+      [
+       "fb284909d1e17304",
+       "58aba68a74441ab9"
+      ],
+      [
+       "d8db1bf6180cf150",
+       "bc1cba60d83d3732"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "1498d6e72867ea5d",
+       "2b9226273ecf2b91"
+      ],
+      [
+       "7db014d050b99080",
+       "b38d71265148e79e"
+      ],
+      [
+       "7a0e9a1198276e39",
+       "e9c0648d1b26569a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "it1-soc-lavoro",
+   "slug": "lavoro-e-schermi-classe-prima",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Quanti lavori per un pezzo di pane!",
+     "type": "G1-855",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Lavorare e guadagnare",
+     "type": "G1-667",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Gli schermi nella mia giornata",
+     "type": "G1-958",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Le regole del tablet, e se qualcosa non va",
+     "type": "G1-896",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "484ab96bda1c75ba",
+       "4015bbf8a73d20fa"
+      ],
+      [
+       "047083af33b73094",
+       "2b7fb5ab7f08e4f8"
+      ],
+      [
+       "03e106e336d2f4ad",
+       "556600126c9ad53f"
+      ],
+      [
+       "12f52845e6030eaa",
+       "d8759b510508a356"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "69b477ebe355653c",
+       "70df612229b87a29"
+      ],
+      [
+       "6db5b0d47dc883af",
+       "7e42db9794df3500"
+      ],
+      [
+       "22861d3d2ddbe0ed",
+       "9a4530726e6eef79"
+      ],
+      [
+       "27574fe24a86dd5d",
+       "f9c2d3aa464eb1fd"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
   }
  ]
 }

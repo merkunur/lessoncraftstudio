@@ -96,6 +96,9 @@
   "G1-072": {
    "family": "science-sort"
   },
+  "G1-073": {
+   "family": "graphing-data"
+  },
   "G1-074": {
    "family": "science-sort"
   },
@@ -349,6 +352,18 @@
   },
   "G1-188": {
    "family": "base-ten"
+  },
+  "G1-189": {
+   "family": "human-body"
+  },
+  "G1-191": {
+   "family": "story-sequencing"
+  },
+  "G1-192": {
+   "family": "story-sequencing"
+  },
+  "G1-196": {
+   "family": "maps"
   },
   "G1-201": {
    "family": "science-sort"
@@ -1172,8 +1187,17 @@
   "G1-624": {
    "family": "phonological-awareness"
   },
+  "G1-626": {
+   "family": "science-sort"
+  },
+  "G1-630": {
+   "family": "science-sort"
+  },
   "G1-631": {
    "family": "science-sort"
+  },
+  "G1-634": {
+   "family": "earth-and-space"
   },
   "G1-636": {
    "family": "earth-and-space"
@@ -1508,6 +1532,9 @@
    "family": "healthy-habits"
   },
   "G1-846": {
+   "family": "family"
+  },
+  "G1-847": {
    "family": "family"
   },
   "G1-852": {

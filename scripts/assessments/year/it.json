@@ -1599,6 +1599,664 @@
    ],
    "from": "entry",
    "firstWeeks": 12
+  },
+  {
+   "id": "year-1-science-end",
+   "grade": "1",
+   "subject": "science",
+   "time": "end",
+   "slug": "prove-di-ingresso-intermedie-finali-scienze-classe-prima",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "it1-sci-luce-suono",
+     "lesson": "1:light-through-materials",
+     "n": 2,
+     "title": "La luce passa oppure no",
+     "type": "G1-630",
+     "rank": null,
+     "ruled": "Transparent or not: tried out with things of the class."
+    },
+    {
+     "unit": "it1-sci-luce-suono",
+     "lesson": "1:sun-earth-moon",
+     "n": 5,
+     "title": "Sole, Terra e Luna",
+     "type": "G1-378",
+     "rank": null,
+     "ruled": "Sun, earth and moon."
+    },
+    {
+     "unit": "it1-sci-animali",
+     "lesson": "1:living-nonliving-or-made-by-living",
+     "n": 1,
+     "title": "Vivente, non vivente o fatto da un vivente?",
+     "type": "G1-072",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:habitats-needs#che-cosa-mangiano-e-di-che",
+       "n": 4,
+       "title": "Che cosa mangiano e di che cosa hanno bisogno?",
+       "type": "G1-206"
+      },
+      {
+       "lesson": "1:animal-parents",
+       "n": 5,
+       "title": "I genitori si prendono cura dei piccoli",
+       "type": "G1-638"
+      },
+      {
+       "lesson": "1:dog-cat-body-language",
+       "n": 7,
+       "title": "Che cosa mi dicono il cane e il gatto?",
+       "type": "G1-768"
+      }
+     ]
+    },
+    {
+     "unit": "it1-sci-animali",
+     "lesson": "1:animal-classes-coverings",
+     "n": 2,
+     "title": "Pelo, piume, squame: classifico gli animali",
+     "type": "G1-205",
+     "rank": null,
+     "ruled": "To classify by what covers the body."
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:plant-parts",
+     "n": 2,
+     "title": "Le parti della pianta",
+     "type": "G1-376",
+     "rank": null,
+     "ruled": "The parts of a plant and what they do."
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:life-cycles",
+     "n": 4,
+     "title": "Cicli di vita: pianta, rana, farfalla",
+     "type": "G1-377",
+     "rank": null,
+     "ruled": "The cycles of life."
+    },
+    {
+     "unit": "it1-sci-salute",
+     "lesson": "1:common-food-allergies",
+     "n": 6,
+     "title": "Il mio compagno ha un’allergia",
+     "type": "G1-834",
+     "rank": null,
+     "ruled": "To know what a friend with an allergy must not eat."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it1-sci-autunno",
+     "lesson": "1:migrating-birds",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-corpo",
+     "lesson": "1:five-senses#prove-con-i-sensi-annuso-tocco",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-materiali",
+     "lesson": "1:sort-by-property",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-inverno",
+     "lesson": "1:daylight-hours",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-luce-suono",
+     "lesson": "1:see-with-light",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:sow-and-plant",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-salute",
+     "lesson": "1:healthy-habits",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-ambiente",
+     "lesson": "1:soil-detectives",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    }
+   ]
+  },
+  {
+   "id": "year-1-science-middle",
+   "grade": "1",
+   "subject": "science",
+   "time": "middle",
+   "slug": "prove-di-ingresso-intermedie-finali-scienze-classe-prima",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "it1-sci-autunno",
+     "lesson": "1:migrating-birds",
+     "n": 2,
+     "title": "Chi parte e chi resta? La rondine e il pettirosso",
+     "type": "G1-952",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:tree-parts",
+       "n": 3,
+       "title": "L’albero: le sue parti, latifoglia o conifera",
+       "type": "G1-754"
+      },
+      {
+       "lesson": "1:tree-leaves-fruits",
+       "n": 4,
+       "title": "A ogni albero la sua foglia e il suo frutto",
+       "type": "G1-764"
+      },
+      {
+       "lesson": "1:animal-tracks",
+       "n": 6,
+       "title": "Chi è passato di qui? Le tracce degli animali",
+       "type": "G1-772"
+      }
+     ]
+    },
+    {
+     "unit": "it1-sci-corpo",
+     "lesson": "1:joints-and-bones",
+     "n": 5,
+     "title": "Dove mi piego: le articolazioni e qualche osso",
+     "type": "G1-065",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:five-senses#prove-con-i-sensi-annuso-tocco",
+       "n": 4,
+       "title": "Prove con i sensi: annuso, tocco, ascolto",
+       "type": "G1-770"
+      },
+      {
+       "lesson": "1:signals-of-my-body",
+       "n": 6,
+       "title": "Che cosa mi dice il mio corpo",
+       "type": "G1-189"
+      }
+     ]
+    },
+    {
+     "unit": "it1-sci-materiali",
+     "lesson": "1:sink-float",
+     "n": 4,
+     "title": "Galleggia o affonda?",
+     "type": "G1-399",
+     "rank": null,
+     "ruled": "The try-out of the unit with water."
+    },
+    {
+     "unit": "it1-sci-materiali",
+     "lesson": "1:raw-material-to-object",
+     "n": 7,
+     "title": "Dalla lana al maglione, dall’argilla al vaso",
+     "type": "G1-077",
+     "rank": null,
+     "ruled": "From the raw material to the thing is the thread of the unit."
+    },
+    {
+     "unit": "it1-sci-inverno",
+     "lesson": "1:temperature-log",
+     "n": 3,
+     "title": "Misuro la temperatura: in classe e in cortile",
+     "type": "G1-073",
+     "rank": null,
+     "ruled": "Reading a thermometer."
+    },
+    {
+     "unit": "it1-sci-inverno",
+     "lesson": "1:winter-birds",
+     "n": 4,
+     "title": "Alla mangiatoia: li riconosco e li conto",
+     "type": "G1-957",
+     "rank": null,
+     "ruled": "The birds of the feeder."
+    }
+   ],
+   "taughtBy": {
+    "half": 52,
+    "of": 104,
+    "units": [
+     {
+      "unit": "it1-sci-autunno",
+      "lastDay": 12
+     },
+     {
+      "unit": "it1-sci-corpo",
+      "lastDay": 24
+     },
+     {
+      "unit": "it1-sci-materiali",
+      "lastDay": 39
+     },
+     {
+      "unit": "it1-sci-inverno",
+      "lastDay": 51
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "it1-sci-autunno",
+     "lesson": "1:tree-parts",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it1-sci-corpo",
+     "lesson": "1:five-senses#prove-con-i-sensi-annuso-tocco",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it1-sci-materiali",
+     "lesson": "1:sort-by-property",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it1-sci-inverno",
+     "lesson": "1:daylight-hours",
+     "reason": "Another part of the same half of the year asks it better."
+    }
+   ]
+  },
+  {
+   "id": "year-1-science-beginning",
+   "grade": "1",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "prove-di-ingresso-intermedie-finali-scienze-classe-prima",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "it1-sci-corpo",
+     "lesson": "1:five-senses#prove-con-i-sensi-annuso-tocco",
+     "n": 4,
+     "title": "Prove con i sensi: annuso, tocco, ascolto",
+     "type": "G1-770",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "it1-sci-inverno",
+     "lesson": "1:weather",
+     "n": 2,
+     "title": "Le parole del tempo che fa",
+     "type": "G1-362",
+     "rank": null,
+     "ruled": "What a child brings from the scuola dell’infanzia; the unit itself comes later in the year.",
+     "level": 1
+    },
+    {
+     "unit": "it1-sci-animali",
+     "lesson": "1:animal-parents",
+     "n": 5,
+     "title": "I genitori si prendono cura dei piccoli",
+     "type": "G1-638",
+     "rank": null,
+     "ruled": "What a child brings from the scuola dell’infanzia; the unit itself comes later in the year.",
+     "level": 1
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:plant-parts",
+     "n": 2,
+     "title": "Le parti della pianta",
+     "type": "G1-376",
+     "rank": null,
+     "ruled": "What a child brings from the scuola dell’infanzia; the unit itself comes later in the year.",
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  },
+  {
+   "id": "year-1-social-end",
+   "grade": "1",
+   "subject": "social",
+   "time": "end",
+   "slug": "prove-di-ingresso-intermedie-finali-storia-e-geografia-classe-prima",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "it1-soc-famiglia",
+     "lesson": "1:school-play-long-ago",
+     "n": 5,
+     "title": "La scuola e i giochi di una volta",
+     "type": "G1-658",
+     "rank": null,
+     "ruled": "Then and now."
+    },
+    {
+     "unit": "it1-soc-paese",
+     "lesson": "1:our-town-places",
+     "n": 3,
+     "title": "Comune, posta, biblioteca, piazza: a che cosa servono?",
+     "type": "G1-959",
+     "rank": null,
+     "ruled": "What the places of a town are for."
+    },
+    {
+     "unit": "it1-soc-paese",
+     "lesson": "1:leaders-jobs",
+     "n": 7,
+     "title": "Chi decide? Maestra, dirigente, sindaca",
+     "type": "G1-655",
+     "rank": null,
+     "ruled": "Who decides what."
+    },
+    {
+     "unit": "it1-soc-racconti",
+     "lesson": "1:ulysses-and-polyphemus",
+     "n": 3,
+     "title": "Ulisse e Polifemo",
+     "type": "G1-194",
+     "rank": null,
+     "ruled": "The ancient story the class knows best."
+    },
+    {
+     "unit": "it1-soc-italia",
+     "lesson": "1:italy-first-map",
+     "n": 1,
+     "title": "La carta d’Italia: dove siamo noi?",
+     "type": "G1-196",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:landforms-water-weather",
+       "n": 2,
+       "title": "Montagna, collina, pianura, mare",
+       "type": "G1-854"
+      },
+      {
+       "lesson": "1:work-fits-land",
+       "n": 3,
+       "title": "Un lavoro per ogni paesaggio",
+       "type": "G1-660"
+      }
+     ]
+    },
+    {
+     "unit": "it1-soc-italia",
+     "lesson": "1:flag-and-national-symbols",
+     "n": 5,
+     "title": "Verde, bianco, rosso: la nostra bandiera",
+     "type": "G1-028",
+     "rank": null,
+     "ruled": "The flag."
+    },
+    {
+     "unit": "it1-soc-insieme",
+     "lesson": "1:rights-of-the-child-week",
+     "n": 1,
+     "title": "I diritti dei bambini",
+     "type": "G1-043",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:everyone-can",
+       "n": 2,
+       "title": "Giochi per tutti: niente è solo da maschi o da femmine",
+       "type": "G1-021"
+      },
+      {
+       "lesson": "1:teasing-or-bullying",
+       "n": 5,
+       "title": "Scherzo, presa in giro o prepotenza?",
+       "type": "G1-838"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it1-soc-scuola",
+     "lesson": "1:rules-in-places",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-tempo",
+     "lesson": "1:before-after-same-time",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-strada",
+     "lesson": "1:my-way-to-school-map",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-feste",
+     "lesson": "1:festivals-of-the-year",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-famiglia",
+     "lesson": "1:my-timeline",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-paese",
+     "lesson": "1:explore-the-neighbourhood",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-racconti",
+     "lesson": "1:noah-story",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-lavoro",
+     "lesson": "1:many-jobs-one-good",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    }
+   ]
+  },
+  {
+   "id": "year-1-social-middle",
+   "grade": "1",
+   "subject": "social",
+   "time": "middle",
+   "slug": "prove-di-ingresso-intermedie-finali-storia-e-geografia-classe-prima",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "it1-soc-scuola",
+     "lesson": "1:where-in-the-classroom",
+     "n": 3,
+     "title": "Dov’è? A destra, a sinistra, in fondo all’aula",
+     "type": "G1-852",
+     "rank": null,
+     "ruled": "Right, left, above, below carry every map of the year."
+    },
+    {
+     "unit": "it1-soc-tempo",
+     "lesson": "1:before-after-same-time",
+     "n": 2,
+     "title": "Prima, dopo, nello stesso momento",
+     "type": "G1-092",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:cause-and-effect-in-time",
+       "n": 6,
+       "title": "Perché è successo? Causa ed effetto",
+       "type": "G1-191"
+      }
+     ]
+    },
+    {
+     "unit": "it1-soc-tempo",
+     "lesson": "1:tools-that-measure-time",
+     "n": 3,
+     "title": "Dura tanto o dura poco? Clessidra e orologio",
+     "type": "G1-091",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:cause-and-effect-in-time",
+       "n": 6,
+       "title": "Perché è successo? Causa ed effetto",
+       "type": "G1-191"
+      }
+     ]
+    },
+    {
+     "unit": "it1-soc-tempo",
+     "lesson": "1:time-comes-back-time-goes-on",
+     "n": 5,
+     "title": "La ruota e la linea: il tempo torna, il tempo passa",
+     "type": "G1-090",
+     "rank": null,
+     "ruled": "Time that comes back and time that passes."
+    },
+    {
+     "unit": "it1-soc-strada",
+     "lesson": "1:road-signs#sulla-mia-strada-segnali-e-punti",
+     "n": 3,
+     "title": "Sulla mia strada: segnali e punti pericolosi",
+     "type": "G1-759",
+     "rank": null,
+     "ruled": "The signs on the way to school."
+    },
+    {
+     "unit": "it1-soc-feste",
+     "lesson": "1:festivals-of-the-year",
+     "n": 1,
+     "title": "Le feste sul calendario",
+     "type": "G1-766",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:advent-lucia-christmas",
+       "n": 2,
+       "title": "Dicembre: Santa Lucia, il presepe, l’albero",
+       "type": "G1-775"
+      },
+      {
+       "lesson": "1:family-celebrations-traditions",
+       "n": 4,
+       "title": "Capodanno: come lo festeggiamo?",
+       "type": "G2-910"
+      },
+      {
+       "lesson": "1:ramadan-and-eid",
+       "n": 5,
+       "title": "Ramadan ed Eid: Amir racconta",
+       "type": "G1-023"
+      },
+      {
+       "lesson": "1:carnival-masks",
+       "n": 6,
+       "title": "Arlecchino, Pulcinella e le maschere di Carnevale",
+       "type": "G1-192"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 52,
+    "of": 104,
+    "units": [
+     {
+      "unit": "it1-soc-scuola",
+      "lastDay": 12
+     },
+     {
+      "unit": "it1-soc-tempo",
+      "lastDay": 24
+     },
+     {
+      "unit": "it1-soc-strada",
+      "lastDay": 34
+     },
+     {
+      "unit": "it1-soc-feste",
+      "lastDay": 47
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "it1-soc-scuola",
+     "lesson": "1:rules-in-places",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it1-soc-scuola",
+     "lesson": "K:places-on-the-school-map#i-luoghi-della-scuola-sulla-pianta",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it1-soc-strada",
+     "lesson": "1:my-way-to-school-map",
+     "reason": "Another part of the same half of the year asks it better."
+    }
+   ]
+  },
+  {
+   "id": "year-1-social-beginning",
+   "grade": "1",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "prove-di-ingresso-intermedie-finali-storia-e-geografia-classe-prima",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "it1-soc-scuola",
+     "lesson": "1:rules-in-places",
+     "n": 1,
+     "title": "Aula, cortile, mensa: ogni luogo ha la sua regola",
+     "type": "G1-653",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "it1-soc-tempo",
+     "lesson": "1:before-after-same-time",
+     "n": 2,
+     "title": "Prima, dopo, nello stesso momento",
+     "type": "G1-092",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "it1-soc-italia",
+     "lesson": "1:landforms-water-weather",
+     "n": 2,
+     "title": "Montagna, collina, pianura, mare",
+     "type": "G1-854",
+     "rank": null,
+     "ruled": "What a child brings from the scuola dell’infanzia; the unit itself comes later in the year.",
+     "level": 1
+    },
+    {
+     "unit": "it1-soc-lavoro",
+     "lesson": "1:jobs-earning-money",
+     "n": 2,
+     "title": "Lavorare e guadagnare",
+     "type": "G1-667",
+     "rank": null,
+     "ruled": "What a child brings from the scuola dell’infanzia; the unit itself comes later in the year.",
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
   }
  ],
  "rulings": {
@@ -2446,6 +3104,273 @@
      "unit": "it1-ita-fine-anno",
      "lesson": "1:borrow-a-library-book",
      "reason": "The last weeks look back together; nothing new is taught."
+    }
+   ]
+  },
+  "year-1-science-beginning": {
+   "add": [
+    {
+     "unit": "it1-sci-inverno",
+     "lesson": "1:weather",
+     "level": 1,
+     "reason": "What a child brings from the scuola dell’infanzia; the unit itself comes later in the year."
+    },
+    {
+     "unit": "it1-sci-animali",
+     "lesson": "1:animal-parents",
+     "level": 1,
+     "reason": "What a child brings from the scuola dell’infanzia; the unit itself comes later in the year."
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:plant-parts",
+     "level": 1,
+     "reason": "What a child brings from the scuola dell’infanzia; the unit itself comes later in the year."
+    }
+   ]
+  },
+  "year-1-science-middle": {
+   "drop": [
+    {
+     "unit": "it1-sci-autunno",
+     "lesson": "1:tree-parts",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it1-sci-corpo",
+     "lesson": "1:five-senses#prove-con-i-sensi-annuso-tocco",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it1-sci-materiali",
+     "lesson": "1:sort-by-property",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it1-sci-inverno",
+     "lesson": "1:daylight-hours",
+     "reason": "Another part of the same half of the year asks it better."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it1-sci-materiali",
+     "lesson": "1:raw-material-to-object",
+     "reason": "From the raw material to the thing is the thread of the unit."
+    },
+    {
+     "unit": "it1-sci-materiali",
+     "lesson": "1:sink-float",
+     "reason": "The try-out of the unit with water."
+    },
+    {
+     "unit": "it1-sci-inverno",
+     "lesson": "1:temperature-log",
+     "reason": "Reading a thermometer."
+    },
+    {
+     "unit": "it1-sci-inverno",
+     "lesson": "1:winter-birds",
+     "reason": "The birds of the feeder."
+    }
+   ]
+  },
+  "year-1-science-end": {
+   "drop": [
+    {
+     "unit": "it1-sci-autunno",
+     "lesson": "1:migrating-birds",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-corpo",
+     "lesson": "1:five-senses#prove-con-i-sensi-annuso-tocco",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-materiali",
+     "lesson": "1:sort-by-property",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-inverno",
+     "lesson": "1:daylight-hours",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-luce-suono",
+     "lesson": "1:see-with-light",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:sow-and-plant",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-salute",
+     "lesson": "1:healthy-habits",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-sci-ambiente",
+     "lesson": "1:soil-detectives",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it1-sci-luce-suono",
+     "lesson": "1:light-through-materials",
+     "reason": "Transparent or not: tried out with things of the class."
+    },
+    {
+     "unit": "it1-sci-luce-suono",
+     "lesson": "1:sun-earth-moon",
+     "reason": "Sun, earth and moon."
+    },
+    {
+     "unit": "it1-sci-animali",
+     "lesson": "1:animal-classes-coverings",
+     "reason": "To classify by what covers the body."
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:plant-parts",
+     "reason": "The parts of a plant and what they do."
+    },
+    {
+     "unit": "it1-sci-primavera",
+     "lesson": "1:life-cycles",
+     "reason": "The cycles of life."
+    },
+    {
+     "unit": "it1-sci-salute",
+     "lesson": "1:common-food-allergies",
+     "reason": "To know what a friend with an allergy must not eat."
+    }
+   ]
+  },
+  "year-1-social-beginning": {
+   "add": [
+    {
+     "unit": "it1-soc-italia",
+     "lesson": "1:landforms-water-weather",
+     "level": 1,
+     "reason": "What a child brings from the scuola dell’infanzia; the unit itself comes later in the year."
+    },
+    {
+     "unit": "it1-soc-lavoro",
+     "lesson": "1:jobs-earning-money",
+     "level": 1,
+     "reason": "What a child brings from the scuola dell’infanzia; the unit itself comes later in the year."
+    }
+   ]
+  },
+  "year-1-social-middle": {
+   "drop": [
+    {
+     "unit": "it1-soc-scuola",
+     "lesson": "1:rules-in-places",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it1-soc-scuola",
+     "lesson": "K:places-on-the-school-map#i-luoghi-della-scuola-sulla-pianta",
+     "reason": "Another part of the same half of the year asks it better."
+    },
+    {
+     "unit": "it1-soc-strada",
+     "lesson": "1:my-way-to-school-map",
+     "reason": "Another part of the same half of the year asks it better."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it1-soc-scuola",
+     "lesson": "1:where-in-the-classroom",
+     "reason": "Right, left, above, below carry every map of the year."
+    },
+    {
+     "unit": "it1-soc-tempo",
+     "lesson": "1:time-comes-back-time-goes-on",
+     "reason": "Time that comes back and time that passes."
+    },
+    {
+     "unit": "it1-soc-strada",
+     "lesson": "1:road-signs#sulla-mia-strada-segnali-e-punti",
+     "reason": "The signs on the way to school."
+    }
+   ]
+  },
+  "year-1-social-end": {
+   "drop": [
+    {
+     "unit": "it1-soc-scuola",
+     "lesson": "1:rules-in-places",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-tempo",
+     "lesson": "1:before-after-same-time",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-strada",
+     "lesson": "1:my-way-to-school-map",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-feste",
+     "lesson": "1:festivals-of-the-year",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-famiglia",
+     "lesson": "1:my-timeline",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-paese",
+     "lesson": "1:explore-the-neighbourhood",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-racconti",
+     "lesson": "1:noah-story",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    },
+    {
+     "unit": "it1-soc-lavoro",
+     "lesson": "1:many-jobs-one-good",
+     "reason": "The prova finale is short: it asks what carries over into the classe seconda, and this was asked in the unit check or in the prova intermedia."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it1-soc-famiglia",
+     "lesson": "1:school-play-long-ago",
+     "reason": "Then and now."
+    },
+    {
+     "unit": "it1-soc-paese",
+     "lesson": "1:our-town-places",
+     "reason": "What the places of a town are for."
+    },
+    {
+     "unit": "it1-soc-paese",
+     "lesson": "1:leaders-jobs",
+     "reason": "Who decides what."
+    },
+    {
+     "unit": "it1-soc-racconti",
+     "lesson": "1:ulysses-and-polyphemus",
+     "reason": "The ancient story the class knows best."
+    },
+    {
+     "unit": "it1-soc-italia",
+     "lesson": "1:flag-and-national-symbols",
+     "reason": "The flag."
     }
    ]
   }

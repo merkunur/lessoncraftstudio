@@ -9934,6 +9934,3265 @@
      "together": "Il mio nome, come voglio io: forte, piano, cantato. Uno alla volta lo dite e tutti rispondono «Ciao!» con la stessa voce."
     }
    ]
+  },
+  {
+   "id": "itsci1-early",
+   "slug": "supplenza-scienze-classe-prima-autunno",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: autunno",
+   "metaTitle": "Supplenza di scienze, classe prima, autunno",
+   "metaDescription": "Supplenza di scienze, classe prima, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:sky-objects",
+     "type": "K-097",
+     "spare": true,
+     "together": "Un minuto alla finestra: tutti guardano fuori in silenzio mentre conti piano fino a trenta. Poi ci si gira. «Che cosa si muoveva? Che cosa stava fermo?» Scrivi o disegna alla lavagna quello che dicono e ricontrollate insieme."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:harvest-festival",
+     "type": "K-964",
+     "pause": "In piedi! Cadono le foglie: dieci piccoli passi sul posto, sempre più piano, e poi giù sulla sedia."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-420",
+     "spare": true,
+     "together": "Il punto fermo: ognuno sceglie un puntino sul muro e lo guarda respirando. Dopo cinque respiri chiedi: «Che cosa vedevate con la coda dell’occhio?» Raccogli tre risposte, poi si riordinano i banchi."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-middle",
+   "slug": "supplenza-scienze-classe-prima-inverno",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: inverno",
+   "metaTitle": "Supplenza di scienze, classe prima, inverno",
+   "metaDescription": "Supplenza di scienze, classe prima, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322",
+     "spare": true,
+     "together": "Giornale del tempo: alza un foglio arrotolato come un microfono. «Qui inverno, a voi la linea!» Chi vuole viene davanti e racconta che tempo fa oggi fuori dalla finestra, con le mani e con la voce. Gli altri fanno il rumore di fondo."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:animal-tracks",
+     "type": "G1-772",
+     "pause": "Battete i piedi come chi ha la neve sugli scarponi. Prima uno, poi l’altro, poi tutti e due. Poi fermi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:joints-and-bones",
+     "type": "G1-065"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-426",
+     "spare": true,
+     "together": "Il termometro umano: tutti in piedi con le braccia basse. Conta da zero a venti, e le braccia salgono un poco a ogni numero. Poi fa freddo: si torna giù piano, senza far cadere niente. A zero si è seduti."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-late",
+   "slug": "supplenza-scienze-classe-prima-primavera",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: primavera",
+   "metaTitle": "Supplenza di scienze, classe prima, primavera",
+   "metaDescription": "Supplenza di scienze, classe prima, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:weather",
+     "type": "G1-363",
+     "spare": true,
+     "together": "Chi sta passando? Fai camminare due dita sulla cattedra come una gallina, poi come una lumaca, poi come un gatto. La classe dice chi è e da che cosa l’ha capito. Poi le dita sono quelle dei bambini, a coppie."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:sink-float",
+     "type": "G1-204",
+     "pause": "Sbocciate: pugni chiusi, mani aperte, braccia larghe. Poi è sera e si richiude tutto. Due volte."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:daylight-hours",
+     "type": "G1-637"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:flashlight-shadows",
+     "type": "K-967",
+     "spare": true,
+     "together": "Il fiume che si calma: le mani corrono sul banco come acqua di montagna, veloci. Poi viene la pianura e rallentano. Poi il mare: palmi aperti, fermi. Restate lì tre respiri e raccogliete le vostre cose."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-1",
+   "slug": "supplenza-scienze-classe-prima-settimana-1",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 1",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 1",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:sky-objects",
+     "type": "K-097",
+     "spare": true,
+     "together": "Le tre cose strane: appoggia sulla cattedra tre oggetti della tua borsa o dell’astuccio. «Quale potrebbe trovarsi anche in un bosco?» Ogni risposta vale se ha un perché. Poi i bambini ne scelgono altri tre dall’aula."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:autumn-finds-sort",
+     "type": "K-745",
+     "pause": "Camminate sul posto come una formica, poi come un orso. Dieci passi per uno. Poi seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Risolvi il labirinto e colora il raccolto",
+     "spare": true,
+     "together": "L’ultimo rumore: batti un colpo con una penna sulla cattedra e tenete l’orecchio teso finché non si sente più nulla. Quando per te è finito, alzi un dito. Provate con una moneta che gira, se l’hai in tasca."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-2",
+   "slug": "supplenza-scienze-classe-prima-settimana-2",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 2",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 2",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:people-and-animal-bodies",
+     "type": "K-215",
+     "spare": true,
+     "together": "L’albero dalla testa ai piedi: in piedi, le gambe sono il tronco, le braccia i rami, le dita le foglie. Racconta una giornata: brezza, sole, un uccellino che si posa. Dove si è posato? Lo dice chi lo sente arrivare."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:harvest-festival",
+     "type": "K-964",
+     "pause": "Spalle alle orecchie, tenete, lasciate cadere. Tre volte. Alla terza esce anche un sospiro."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-things-are-for",
+     "type": "K-748"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "title": "Giochi al parco",
+     "spare": true,
+     "together": "Nuvole di gesso: disegna alla lavagna una macchia qualsiasi. «Che cosa ci vedete?» Chi ha un’idea viene e aggiunge due linee soltanto. Dopo quattro macchie la classe racconta il cielo in una frase."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-3",
+   "slug": "supplenza-scienze-classe-prima-settimana-3",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 3",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 3",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322",
+     "spare": true,
+     "together": "Da lontano sembra…: tieni un foglio stropicciato in fondo all’aula e chiedi che cosa sembra. Avvicinati di tre passi. È cambiato qualcosa? Da vicinissimo, ognuno dice una cosa che da lontano non si vedeva."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:animal-groups-homes",
+     "type": "K-204",
+     "pause": "Un piede disegna una O sul pavimento, l’altro una I. Poi fate cambio, tenendovi al banco."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:body-in-motion",
+     "type": "K-003"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:dressing-order",
+     "type": "K-991",
+     "spare": true,
+     "together": "La foglia lenta: lascia cadere un foglietto dall’alto. I bambini lo seguono con la mano e si siedono più comodi man mano che scende. Quando tocca terra, nessuno parla. Dopo la terza volta si prepara lo zaino."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-4",
+   "slug": "supplenza-scienze-classe-prima-settimana-4",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 4",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 4",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:our-tree-through-the-year",
+     "type": "K-962",
+     "spare": true,
+     "together": "Le impronte sul banco: ognuno preme forte un dito sul palmo e guarda il segno che resta. Quanto dura? Poi provate con il bordo della gomma, con il tappo della penna. Il vicino, a occhi chiusi, indovina che cosa ha lasciato il segno."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
+     "pause": "Alzatevi senza usare le mani e sedetevi senza fare rumore. Due volte soltanto."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:baking-steps",
+     "type": "K-987",
+     "spare": true,
+     "together": "Tre cose uguali: cercate con gli occhi tre cose rotonde nell’aula, poi tre che si aprono, poi tre fatte di legno. Ogni volta aspetta che tutti le abbiano trovate; poi se ne dicono alcune, senza correre."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-5",
+   "slug": "supplenza-scienze-classe-prima-settimana-5",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 5",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 5",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:move-in-all-weathers",
+     "type": "K-101",
+     "spare": true,
+     "together": "Il pezzo mancante: disegna alla lavagna un albero senza tronco. «Che cosa non va?» Uno viene e lo aggiunge. Poi un uccello senza becco, un pettine senza denti. Alla fine un bambino disegna, e la classe cerca che cosa manca."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:animal-tracks",
+     "type": "G1-772",
+     "pause": "Soffiate lontano una piuma che non c’è: a destra, a sinistra, verso il soffitto."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "spare": true,
+     "together": "Il bosco si spegne: dai a ogni fila un suono: vento, foglie secche, un picchio, un ruscello. Comincia il concerto, poi con la mano spegni una fila alla volta. Resta il vento, pianissimo. Poi neanche quello."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-6",
+   "slug": "supplenza-scienze-classe-prima-settimana-6",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 6",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 6",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:water-liquid-or-solid",
+     "type": "K-041",
+     "spare": true,
+     "together": "Specchi dispettosi: a coppie, uno muove piano le braccia, l’altro fa il contrario: se uno va su, lui va giù. Dopo un minuto ci si scambia. Quale parte del corpo è stata più difficile da ingannare?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:tree-leaves-fruits",
+     "type": "G1-764",
+     "pause": "Strofinate le mani finché sono calde e appoggiatele sugli occhi chiusi. Contate fino a cinque."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:slippery-or-rough",
+     "type": "K-099"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "title": "Una giornata allo zoo",
+     "spare": true,
+     "together": "Dita che si salutano: ogni dito tocca il pollice, dal mignolo all’indice e ritorno. Prima con una mano, poi con l’altra, poi insieme. Chi ci riesce a occhi chiusi può provare anche al contrario."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-7",
+   "slug": "supplenza-scienze-classe-prima-settimana-7",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 7",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 7",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214",
+     "spare": true,
+     "together": "Il rumore nascosto: tutti si coprono gli occhi con le mani. Strappa un foglio, fai scattare una penna, chiudi un cassetto. I bambini raccontano che cosa hai fatto, non soltanto che cosa hai usato. Poi tocca a uno di loro."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:animal-tracks",
+     "type": "G1-772",
+     "pause": "Siete sciarpe stese al vento: prima vento leggero, poi forte, poi niente."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:weather-ready",
+     "type": "K-690"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:dressing-order",
+     "type": "K-991",
+     "spare": true,
+     "together": "La mano che ricorda: disegna nell’aria una forma lentissima. I bambini la guardano, chiudono gli occhi e la ripetono con la mano. Aprite: erano uguali? Il prossimo disegno lo fa qualcuno che oggi ha parlato poco, se vuole."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-8",
+   "slug": "supplenza-scienze-classe-prima-settimana-8",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 8",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 8",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:push-pull",
+     "type": "K-694",
+     "spare": true,
+     "together": "Senza il pollice: provate a prendere una matita tenendo il pollice fermo contro la mano. E ad aprire l’astuccio? Ogni coppia racconta quale gesto è diventato strano. Poi liberate i pollici e salutateli muovendoli."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:tree-parts",
+     "type": "G1-754",
+     "pause": "Tirate su un secchio pesante dal pozzo, una mano dopo l’altra. Versatelo nell’orto. Ecco fatto."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:sky-objects",
+     "type": "K-097"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:baking-steps",
+     "type": "K-987",
+     "spare": true,
+     "together": "Caccia all’odore che non c’è: di’ «pane appena sfornato» e tutti annusano forte. Poi «erba bagnata», «sapone», «scarpe da ginnastica»! Le facce parlano da sole. Uno propone l’odore con cui si chiude la lezione."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-9",
+   "slug": "supplenza-scienze-classe-prima-settimana-9",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 9",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 9",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:animals-prepare-for-winter",
+     "type": "K-963",
+     "spare": true,
+     "together": "Il medico dei robot: un bambino è un robot con qualcosa di bloccato, per esempio il ginocchio. Attraversa l’aula e la classe capisce quale pezzo non si piega. Il medico lo tocca da lontano con un dito, e il robot riparte."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:joints-and-bones",
+     "type": "G1-065",
+     "pause": "Girate la testa piano come un gufo: di qua, di là, e di nuovo davanti. Poi sbattete gli occhi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-206",
+     "spare": true,
+     "together": "Il peso della mano: appoggiate una mano sul banco e immaginate che diventi di piombo. Non si alza! Poi è una piuma e sale da sola. Ripetete con il braccio intero e finite con le spalle."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-10",
+   "slug": "supplenza-scienze-classe-prima-settimana-10",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 10",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 10",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "spare": true,
+     "together": "Scommessa di dita: pizzica un lembo di stoffa, poi un foglio, poi la copertina di un libro. Quale si piega? Quale torna come prima? I bambini lo dicono prima, poi provano sulle cose del proprio banco."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:signals-of-my-body",
+     "type": "G1-189",
+     "pause": "Rotolate i polsi, scrollate le caviglie, toccatevi le ginocchia. Ogni pezzo una volta."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:what-things-are-for",
+     "type": "K-748"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Risolvi il labirinto e colora il prato",
+     "spare": true,
+     "together": "Dal duro al morbido: dite in fila, uno per uno, una cosa sempre un po’ più morbida di quella detta prima. Si parte dal sasso. Dove arrivate? Se una cosa non convince, la classe aiuta a trovarle il posto."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-11",
+   "slug": "supplenza-scienze-classe-prima-settimana-11",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 11",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 11",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:see-through-or-not",
+     "type": "K-054",
+     "spare": true,
+     "together": "Dalla a alla z dell’astuccio, senza parole: ognuno tira fuori una cosa e mostra con un gesto che cosa fa: taglia, cancella, colora, tiene fermo. Chi ha in mano la cosa che fa lo stesso lavoro la alza."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:five-senses",
+     "type": "G1-358",
+     "pause": "In piedi: siete acqua che bolle. Prima bollicine con le dita, poi con le braccia. Spegnete il fuoco e tornate calmi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:people-and-animal-bodies",
+     "type": "K-215"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "spare": true,
+     "together": "La barca di tutti: ondeggiate a destra e a sinistra, piano, come se la classe fosse una barca. Un’onda grande, due piccole. Poi il mare si calma. Un bambino annuncia la terra, e si scende con lo zaino in spalla."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-12",
+   "slug": "supplenza-scienze-classe-prima-settimana-12",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 12",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 12",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205",
+     "spare": true,
+     "together": "Nebbia in classe: tieni un foglio bianco davanti a un oggetto e spostalo piano piano di lato. Chi riconosce l’oggetto alza due dita e aspetta. Quando sono in tanti, contate fino a tre e ditelo insieme. L’oggetto seguente lo sceglie chi è all’ultimo banco."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:migrating-birds",
+     "type": "G1-952",
+     "pause": "Camminate sul posto come una formica, poi come un orso. Dieci passi per uno. Poi seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:slippery-or-rough",
+     "type": "K-099"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:what-my-body-does",
+     "type": "K-096",
+     "spare": true,
+     "together": "Una cosa che si apre: ognuno mima come si apre qualcosa: un ombrello, una finestra, un barattolo duro. Il vicino dice se ha girato, tirato o spinto. Dopo tre giri aprite insieme un pacco che non c’è: che cosa c’è dentro?"
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-13",
+   "slug": "supplenza-scienze-classe-prima-settimana-13",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 13",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 13",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:our-tree-through-the-year",
+     "type": "K-962",
+     "spare": true,
+     "together": "Freddo polare, sole d’agosto: cammina tra i banchi. Dove passi a braccia strette fa freddo e i bambini si rannicchiano. Dove passi a braccia larghe fa caldo e si stirano. Il giro dopo lo fa uno di loro, da fermo, indicando le file."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:tree-leaves-fruits",
+     "type": "G1-764",
+     "pause": "Spalle alle orecchie, tenete, lasciate cadere. Tre volte. Alla terza esce anche un sospiro."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:dressing-order",
+     "type": "K-991",
+     "spare": true,
+     "together": "Lucina di dicembre: disegna alla lavagna un filo con dieci lampadine spente. Ogni volta che un bambino dice una cosa che ha scoperto oggi, ne accendi una colorandola. Quando sono tutte accese, si spengono con un soffio."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-14",
+   "slug": "supplenza-scienze-classe-prima-settimana-14",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 14",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 14",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:move-in-all-weathers",
+     "type": "K-101",
+     "spare": true,
+     "together": "Il segreto nella mano: chiudi nel pugno una cosa piccola dell’aula. «Si può piegare? Fa rumore se cade? Si rompe?» La classe fa le domande, tu rispondi soltanto sì o no. Dopo cinque risposte ognuno dice al vicino che cos’è, poi apri la mano. Il giro dopo nasconde un bambino."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:raw-material-to-object",
+     "type": "G1-077",
+     "pause": "Un piede disegna una O sul pavimento, l’altro una I. Poi fate cambio, tenendovi al banco."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:sky-objects",
+     "type": "K-097"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:baking-steps",
+     "type": "K-987",
+     "spare": true,
+     "together": "Fiocchi lenti: ognuno piega un foglietto già usato e lo fa cadere sul banco. Il più lento non vince: si guarda soltanto come scende. Poi i foglietti si raccolgono in una mano sola e vanno nella carta."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-15",
+   "slug": "supplenza-scienze-classe-prima-settimana-15",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 15",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 15",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:sink-float",
+     "type": "G1-204",
+     "spare": true,
+     "together": "Le finestre di gennaio: dividi la lavagna in quattro riquadri: cielo, alberi, strada, persone. I bambini guardano fuori e dicono che cosa disegnare in ogni riquadro oggi. Se la finestra dà su un muro, si guarda il muro: è asciutto? C’è il sole?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:hinge-lock-zipper",
+     "type": "G1-013",
+     "pause": "Alzatevi senza usare le mani e sedetevi senza fare rumore. Due volte soltanto."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:weather-ready",
+     "type": "K-690"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Risolvi il labirinto e colora il prato fiorito",
+     "spare": true,
+     "together": "La casa del pettirosso: con le mani a conchiglia tenete al caldo un uccellino che non c’è. Com’è? Di che cosa ha bisogno? Ognuno gli sussurra una parola. Poi aprite le mani davanti alla finestra."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-16",
+   "slug": "supplenza-scienze-classe-prima-settimana-16",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 16",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 16",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214",
+     "spare": true,
+     "together": "La giacca immaginaria: «Fuori nevica.» I bambini si vestono con i gesti, un capo alla volta, e dicono a voce bassa a che cosa serve. Ogni tanto sbaglia apposta tu: gli occhiali da nuotare. Chi se ne accorge tossisce."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:materials-recycling",
+     "type": "G1-364",
+     "pause": "Soffiate lontano una piuma che non c’è: a destra, a sinistra, verso il soffitto."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:tree-parts",
+     "type": "G1-754"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "title": "Mattina in fattoria",
+     "spare": true,
+     "together": "Pallina di neve: passatevi una palla di neve immaginaria. È gelata, quindi passa in fretta! A metà classe diventa enorme, e serve aiuto. Alla fine è così piccola che sta tutta su un’unghia, e con un soffio non c’è più."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-17",
+   "slug": "supplenza-scienze-classe-prima-settimana-17",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 17",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 17",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:push-pull",
+     "type": "K-694",
+     "spare": true,
+     "together": "Uccellini affamati: appallottola un foglio e strappane briciole sulla cattedra. «Chi ha il becco per prenderle?» Pollice e indice sono un becco corto, due matite un becco lungo. Con quale si fa prima? Quattro bambini provano, gli altri fanno il conto."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:joints-and-bones",
+     "type": "G1-065",
+     "pause": "Strofinate le mani finché sono calde e appoggiatele sugli occhi chiusi. Contate fino a cinque."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:slippery-or-rough",
+     "type": "K-099",
+     "spare": true,
+     "together": "Due righe di bollettino: la classe inventa insieme che tempo fa nel paese delle lumache e in quello dei gatti. Una parola per uno. Rileggi tu alla fine con la voce della radio, e salutate gli ascoltatori."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-18",
+   "slug": "supplenza-scienze-classe-prima-settimana-18",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 18",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 18",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:weather-through-the-seasons",
+     "type": "G1-162",
+     "spare": true,
+     "together": "Il giorno che si allunga: tutti con le mani unite. Racconta: a dicembre il sole va via presto, e le mani si aprono poco; a gennaio un po’ di più. Arrivate a giugno. Poi tornate indietro. Quanto sono larghe le mani oggi?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:temperature-log",
+     "type": "G1-073",
+     "pause": "Siete sciarpe stese al vento: prima vento leggero, poi forte, poi niente."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:sort-by-property",
+     "type": "G1-898"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:what-my-body-does",
+     "type": "K-096",
+     "spare": true,
+     "together": "Notte lunga, notte corta: testa sulle braccia. A dicembre la notte dura dieci respiri, a giugno sei. Contali tu a bassa voce. Quale vi è sembrata migliore per riposare? Si risponde con il pollice."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-19",
+   "slug": "supplenza-scienze-classe-prima-settimana-19",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 19",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 19",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:winter-birds",
+     "type": "G1-957",
+     "spare": true,
+     "together": "Che cosa fa luce? Di’ una parola: lampione, specchio, candela, cucchiaio, lucciola. Chi pensa che faccia luce da sé apre le mani come un sole, gli altri le tengono chiuse. Sullo specchio discutete un momento. Poi le parole le trovano loro."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:daylight-hours",
+     "type": "G1-637",
+     "pause": "Tirate su un secchio pesante dal pozzo, una mano dopo l’altra. Versatelo nell’orto. Ecco fatto."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:dressing-order",
+     "type": "K-991",
+     "spare": true,
+     "together": "Il faro: un bambino è il faro e gira lentamente con un braccio teso. Chi viene illuminato alza la testa e sorride, poi torna nel buio. Due giri per ogni faro. L’ultimo giro dura il doppio."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-20",
+   "slug": "supplenza-scienze-classe-prima-settimana-20",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 20",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 20",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:kita-garden",
+     "type": "K-972",
+     "spare": true,
+     "together": "Il coro delle corde: con la bocca chiusa fate «mmm» e appoggiate due dita sulla gola. Che cosa sentono le dita? Ora senza voce, solo con il fiato. E adesso? Passate dal piano al forte seguendo la tua mano che sale e scende."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:weather-through-the-seasons",
+     "type": "G1-162",
+     "pause": "Girate la testa piano come un gufo: di qua, di là, e di nuovo davanti. Poi sbattete gli occhi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:signals-of-my-body",
+     "type": "G1-189"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:garden-minibeasts",
+     "type": "K-973",
+     "spare": true,
+     "together": "Il suono che vola via: canticchiate una nota tutti insieme e spegnetela sempre più piano finché nessuno sa dire quando è finita. Riprovate partendo da sottovoce. Poi ognuno saluta con la stessa nota."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-21",
+   "slug": "supplenza-scienze-classe-prima-settimana-21",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 21",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 21",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:weather",
+     "type": "G1-363",
+     "spare": true,
+     "together": "Ombre parlanti: se c’è il sole, o una lampada accesa, fai vedere sul muro l’ombra di una mano. Un bambino la trasforma in un animale, la classe gli dà una voce. Se fuori è grigio, le ombre si disegnano alla lavagna con il gesso."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:five-senses",
+     "type": "G1-358",
+     "pause": "Rotolate i polsi, scrollate le caviglie, toccatevi le ginocchia. Ogni pezzo una volta."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:raw-material-to-object",
+     "type": "G1-077"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-206",
+     "spare": true,
+     "together": "Giochi d’ombra seduti: metti la mano sopra un foglio bianco, prima alta e poi bassa. Che cosa fa l’ombra? I bambini provano sul proprio banco. Se non c’è abbastanza luce, la descrivono: come sarebbe?"
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-22",
+   "slug": "supplenza-scienze-classe-prima-settimana-22",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 22",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 22",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:animals-prepare-for-winter",
+     "type": "K-963",
+     "spare": true,
+     "together": "Piano che dorme: scegli un punto dell’aula e sussurra da lì un nome di strumento. I bambini che lo sentono lo suonano con i gesti, senza rumore. Poi sussurra più vicino, poi più lontano. Da dove non si sente più niente?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:sun-earth-moon",
+     "type": "G1-378",
+     "pause": "In piedi: siete acqua che bolle. Prima bollicine con le dita, poi con le braccia. Spegnete il fuoco e tornate calmi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:tree-parts",
+     "type": "G1-754"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "spare": true,
+     "together": "Il cielo in tasca: nominate a turno qualcosa che si vede in cielo, di giorno o di notte. Chi ripete non ha sbagliato: era proprio importante. Quando non viene più in mente niente, chiudete il cielo con una cerniera immaginaria."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-23",
+   "slug": "supplenza-scienze-classe-prima-settimana-23",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 23",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 23",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:what-things-are-for",
+     "type": "K-748",
+     "spare": true,
+     "together": "Il viaggio della Terra: un bambino è il Sole e sta fermo al centro dell’aula con le mani aperte. Un altro è la Terra e gli cammina intorno, piano, girando anche su sé stesso. Quando guarda il Sole dice giorno, quando gli volta le spalle dice notte."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:vibrations-make-sound",
+     "type": "G1-626",
+     "pause": "Camminate sul posto come una formica, poi come un orso. Dieci passi per uno. Poi seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:shadow-through-day",
+     "type": "G1-634"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:baking-steps",
+     "type": "K-987",
+     "spare": true,
+     "together": "La rana e il gatto: la rana respira gonfiando la pancia, il gatto si stira lunghissimo, il riccio si chiude. Fate i tre animali uno dopo l’altro, due volte. Ognuno resta in quello che preferisce fino al campanello."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-24",
+   "slug": "supplenza-scienze-classe-prima-settimana-24",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 24",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 24",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:people-and-animal-bodies",
+     "type": "K-215",
+     "spare": true,
+     "together": "Vivo o no? Nomina una cosa: un sasso, un moscerino, una nuvola, il basilico. I bambini che la pensano viva respirano forte una volta; gli altri trattengono il fiato un attimo. Sulla nuvola sentite due idee diverse."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:light-through-materials",
+     "type": "G1-630",
+     "pause": "Spalle alle orecchie, tenete, lasciate cadere. Tre volte. Alla terza esce anche un sospiro."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:shadows-near-far",
+     "type": "G2-689"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:sun-warms",
+     "type": "K-703",
+     "spare": true,
+     "together": "Di chi è questo verso? A bassa voce fai un animale che ronza, poi uno che squittisce, poi uno che non fa nessun verso. Quale avete capito dal silenzio? Trovate insieme altri tre animali silenziosi."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-25",
+   "slug": "supplenza-scienze-classe-prima-settimana-25",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 25",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 25",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:see-through-or-not",
+     "type": "K-054",
+     "spare": true,
+     "together": "L’animale a pezzi: «Ho quattro zampe. Ho le orecchie lunghe. Mi piace saltare.» Dopo ogni frase ognuno cambia idea oppure no, con le dita incrociate. Alla terza lo si dice insieme. L’indovinello seguente lo inventano due bambini."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:hinge-lock-zipper",
+     "type": "G1-013",
+     "pause": "Un piede disegna una O sul pavimento, l’altro una I. Poi fate cambio, tenendovi al banco."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:materials-recycling",
+     "type": "G1-364"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-419",
+     "title": "Il mio primo tratteggio",
+     "spare": true,
+     "together": "Coperta di piume: partite dalla testa e coprite piano il corpo con le mani: queste sono piume, ora è pelo, ora squame lisce. Che cosa cambia, per un uccello, avere quella giacca? Finite scrollandovi come un’anatra."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-26",
+   "slug": "supplenza-scienze-classe-prima-settimana-26",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 26",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 26",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:our-tree-through-the-year",
+     "type": "K-962",
+     "spare": true,
+     "together": "Il becco, il pungiglione, la proboscide: fai vedere con le mani un attrezzo che qualche animale porta addosso. Chi è? A che cosa gli serve? Poi ogni coppia ne sceglie uno, e metà classe indovina quello dell’altra metà."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:habitats-needs",
+     "type": "G1-202",
+     "pause": "Alzatevi senza usare le mani e sedetevi senza fare rumore. Due volte soltanto."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:temperature-log",
+     "type": "G1-073"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:flashlight-shadows",
+     "type": "K-967",
+     "spare": true,
+     "together": "Il cane che si fida: uno di voi è il padrone e un altro è un cane tranquillo, fermo. Gli altri mostrano come si fa: prima si chiede al padrone, poi ci si avvicina piano, di lato. Se il cane è solo, non ci si avvicina. Ogni coppia fa vedere un gesto gentile. Il cane ringrazia scodinzolando."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-27",
+   "slug": "supplenza-scienze-classe-prima-settimana-27",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 27",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 27",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:move-in-all-weathers",
+     "type": "K-101",
+     "spare": true,
+     "together": "Semi che hanno fretta: tutti rannicchiati sulla sedia. Tu dici che cosa arriva: acqua, buio, un giorno, sole. Ogni volta si cresce soltanto di un dito. Chi è già in piedi è cresciuto troppo in fretta e torna giù ridendo."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:dog-cat-body-language",
+     "type": "G1-768",
+     "pause": "Soffiate lontano una piuma che non c’è: a destra, a sinistra, verso il soffitto."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:animal-parents",
+     "type": "G1-638"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:slippery-or-rough",
+     "type": "K-099",
+     "spare": true,
+     "together": "L’orto in fila: ogni fila è un solco. Passa tu a seminare, poi ad annaffiare, poi ad aspettare. Chi è seme sbuca con un dito, poi con una mano. Alla fine date un nome a ciò che è cresciuto."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-28",
+   "slug": "supplenza-scienze-classe-prima-settimana-28",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 28",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 28",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:weather-ready",
+     "type": "K-690",
+     "spare": true,
+     "together": "La pianta con le gambe: immaginate una pianta che va a passeggio. Che cosa le mancherebbe? Da dove berrebbe? Raccogli le idee disegnandole alla lavagna, anche le più strane, e date insieme un nome alla pianta."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:sink-float",
+     "type": "G1-204",
+     "pause": "Strofinate le mani finché sono calde e appoggiatele sugli occhi chiusi. Contate fino a cinque."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:daylight-hours",
+     "type": "G1-637"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:what-my-body-does",
+     "type": "K-096",
+     "spare": true,
+     "together": "Il profumo che sale: inspirate come se aveste davanti un fiore, soffiate come se ci fosse una candela. Cinque volte. Ogni volta il fiore lo sceglie un bambino diverso, e dice di che colore lo vede."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-29",
+   "slug": "supplenza-scienze-classe-prima-settimana-29",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 29",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 29",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207",
+     "spare": true,
+     "together": "Il fiore e l’ape: metà classe ha le mani a coppa, sono fiori. Tre bambini sono api e si fermano un attimo da chi vogliono, posando un dito nell’aria sopra il fiore. Al cambio nascono nuove api. Il ronzio lo fanno i fiori."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:signals-of-my-body",
+     "type": "G1-189",
+     "pause": "Siete sciarpe stese al vento: prima vento leggero, poi forte, poi niente."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:weather-through-the-seasons",
+     "type": "G1-162"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:make-shade",
+     "type": "K-704",
+     "spare": true,
+     "together": "Una primavera in quattro righe: la classe detta, tu scrivi alla lavagna: una cosa che si sente, una che si vede, una che si annusa, una che si tocca. Leggetela insieme in piedi, come una poesia."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-30",
+   "slug": "supplenza-scienze-classe-prima-settimana-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 30",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 30",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spring-flowers",
+     "type": "G1-765",
+     "spare": true,
+     "together": "Al contrario nel tempo: «Sono una rana. Che cosa ero prima? E prima ancora?» Tutti tornano indietro con il corpo: rana, girino, uovo. Poi una gallina, poi un gatto. Chi ne trova un altro lo fa fare alla classe."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:life-cycles",
+     "type": "G1-377",
+     "pause": "Tirate su un secchio pesante dal pozzo, una mano dopo l’altra. Versatelo nell’orto. Ecco fatto."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:sort-by-property",
+     "type": "G1-898"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:sun-warms",
+     "type": "K-703",
+     "spare": true,
+     "together": "Bruco, crisalide, farfalla: strisciate piano con le dita sul banco, poi chiudete la mano e aspettate. Aspettate ancora: è lungo! Poi le due mani si aprono e volano fino allo zaino."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-31",
+   "slug": "supplenza-scienze-classe-prima-settimana-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 31",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 31",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:kita-garden",
+     "type": "K-972",
+     "spare": true,
+     "together": "Sapone invisibile: tutti lavano mani che non ci sono. Tu rallenti: dorso, tra le dita, pollici, unghie. I bambini dicono ad alta voce quale pezzo viene dopo. Che cosa succede se si salta un pezzo? Rifatelo una volta a velocità di lumaca."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:living-nonliving-or-made-by-living",
+     "type": "G1-072",
+     "pause": "Girate la testa piano come un gufo: di qua, di là, e di nuovo davanti. Poi sbattete gli occhi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:raw-material-to-object",
+     "type": "G1-077"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-419",
+     "title": "Il mio primo tratteggio",
+     "spare": true,
+     "together": "Merenda di parole: «Nel mio cestino c’è qualcosa di croccante.» Gli altri propongono che cosa potrebbe essere. Poi qualcosa di verde, di succoso, di rotondo. Nessuno dice che cosa gli piace o no: si indovina soltanto."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-32",
+   "slug": "supplenza-scienze-classe-prima-settimana-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 32",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 32",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-358",
+     "spare": true,
+     "together": "Il cielo di maggio in un minuto: uno fa il sole, uno la nuvola che passa, uno la pioggia breve, uno l’arcobaleno. La classe dà il via a ognuno con un suono scelto insieme. Rifatelo con quattro bambini nuovi, cambiando l’ordine."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-205",
+     "pause": "Rotolate i polsi, scrollate le caviglie, toccatevi le ginocchia. Ogni pezzo una volta."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:weather",
+     "type": "G1-363"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:flashlight-shadows",
+     "type": "K-967",
+     "spare": true,
+     "together": "Il sonnellino della lucertola: appoggiatevi allo schienale come su un muretto al sole. Si scaldano le spalle, poi la schiena, poi le mani. Una nuvola: fa fresco. Torna il sole. La lucertola apre un occhio e scappa via."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-33",
+   "slug": "supplenza-scienze-classe-prima-settimana-33",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 33",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 33",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:healthy-habits",
+     "type": "G1-752",
+     "spare": true,
+     "together": "Sotto i piedi: battete piano un piede per terra. Che cosa c’è sotto il pavimento? E sotto ancora? Scendete insieme con la fantasia: cemento, terra, radici, sassi, un lombrico. Alla lavagna cresce il disegno, uno strato alla volta."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:food-groups",
+     "type": "G1-207",
+     "pause": "In piedi: siete acqua che bolle. Prima bollicine con le dita, poi con le braccia. Spegnete il fuoco e tornate calmi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:sun-earth-moon",
+     "type": "G1-378"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:what-my-body-does",
+     "type": "K-096",
+     "spare": true,
+     "together": "Che cosa diventa? Strappa un angolo di foglio usato. «Dove va adesso? E dopo?» Costruite insieme la sua storia futura: il cestino della carta, il camion, la fabbrica, di nuovo un foglio. Ognuno aggiunge un pezzetto."
+    }
+   ]
+  },
+  {
+   "id": "itsci1-settimana-34",
+   "slug": "supplenza-scienze-classe-prima-settimana-34",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Supplenza di scienze, classe prima: settimana 34",
+   "metaTitle": "Supplenza di scienze, classe prima, settimana 34",
+   "metaDescription": "Supplenza di scienze, classe prima, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:what-things-are-for",
+     "type": "K-748",
+     "spare": true,
+     "together": "Acqua che cambia nome: con il braccio fai una goccia che cade, poi un filo, un ruscello, un fiume, il mare. I bambini lo dicono e lo ingrandiscono con tutto il corpo. Poi si torna alla goccia, sempre più piccoli e zitti."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:plant-parts",
+     "type": "G1-376",
+     "pause": "Camminate sul posto come una formica, poi come un orso. Dieci passi per uno. Poi seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:shadow-through-day",
+     "type": "G1-634"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:garden-minibeasts",
+     "type": "K-973",
+     "spare": true,
+     "together": "La scoperta dell’anno: ognuno pensa alla cosa più sorprendente imparata in scienze e la racconta in un orecchio al vicino. Chi vuole racconta quella del vicino alla classe. Scrivine cinque alla lavagna e lasciale lì."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-early",
+   "slug": "supplenza-storia-e-geografia-classe-prima-autunno",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: autunno",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, autunno",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:visit-nearby",
+     "type": "K-173",
+     "spare": true,
+     "together": "Il giro dell’aula in parole: «Parto dalla porta. Alla mia destra…» I bambini dicono che cosa incontrano, cosa dopo cosa, finché si torna alla porta. Poi qualcuno fa lo stesso giro al contrario, a occhi chiusi."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:places-on-the-school-map",
+     "type": "K-981",
+     "pause": "In piedi! Siete l’orologio della torre: il corpo dondola a destra e a sinistra, dodici volte. Poi è mezzogiorno e ci si siede."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:food-from-around-the-world",
+     "type": "K-779"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
+     "spare": true,
+     "together": "Rimetto a posto il tempo: «Che cosa abbiamo fatto per prima cosa? E subito dopo?» La classe ricostruisce la lezione tornando fino all’inizio. Un pollice in su per il momento che vorrebbero rifare."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-middle",
+   "slug": "supplenza-storia-e-geografia-classe-prima-inverno",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: inverno",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, inverno",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:moving-house",
+     "type": "K-305",
+     "spare": true,
+     "together": "Quanto ci metto? «Allacciarsi una scarpa, mangiare una mela, crescere di un palmo.» Dopo ogni frase i bambini mostrano con le mani vicine o lontane se dura poco o tanto. Su una non siete d’accordo? Fatevi raccontare perché."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:places-on-the-school-map",
+     "type": "G1-084",
+     "pause": "Salite una scala di dieci gradini restando sul posto. In cima guardate il panorama e riscendete."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:tools-that-measure-time",
+     "type": "G1-091"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "spare": true,
+     "together": "Il treno dei pensieri: tu sei la locomotiva e dici una parola. Chi ha una parola che c’entra alza la mano e diventa un vagone, restando al posto. Dopo otto vagoni rileggete il treno dalla fine all’inizio."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-late",
+   "slug": "supplenza-storia-e-geografia-classe-prima-primavera",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: primavera",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, primavera",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:our-place-long-ago",
+     "type": "K-105",
+     "spare": true,
+     "together": "La città inventata: disegna alla lavagna una piazza. A turno la classe aggiunge a parole un edificio e dice chi ci va e perché. Dopo sei edifici qualcuno chiede: e dove si gioca? Trovate un posto anche per quello."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:road-signs",
+     "type": "G1-759",
+     "pause": "Una mano sul banco, in equilibrio su un piede solo, come una gru del porto. Poi sull’altro piede. Poi seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:cause-and-effect-in-time",
+     "type": "G1-191"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:long-ago-today",
+     "type": "K-716",
+     "spare": true,
+     "together": "La panchina: immaginate di sedervi su una panchina nel posto che avete disegnato o colorato oggi. Che cosa vedete passare? Ognuno guarda in silenzio per dieci respiri, poi tre bambini raccontano."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-1",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-1",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 1",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 1",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:our-place-long-ago",
+     "type": "K-105",
+     "spare": true,
+     "together": "La stanza misteriosa: «Sono in un posto della scuola. Ci sono una finestra alta e una porta con il vetro.» I bambini chiedono ancora un indizio, poi dicono dove sei. Il posto seguente lo descrive un bambino, senza dire che cosa ci si fa."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:places-on-the-school-map",
+     "type": "K-981",
+     "pause": "Suonate le campane tirando una corda lunghissima: din, don. Sei volte, e l’ultima è piano."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "K-377"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
+     "spare": true,
+     "together": "Un nodo al fazzoletto: prendi un fazzoletto di carta e fai un nodo per ogni cosa che la classe vuole ricordare di oggi. Tre nodi bastano. Consegnalo a un bambino che domani lo darà all’insegnante di classe."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-2",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-2",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 2",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 2",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:visit-nearby",
+     "type": "K-173",
+     "spare": true,
+     "together": "Regole a rovescio: «Da oggi in biblioteca si urla!» Che cosa succederebbe? La classe racconta il disastro con i gesti. Poi raddrizzate la regola insieme. Provatene altre due, e una la inventa un bambino."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:school-helpers",
+     "type": "K-961",
+     "pause": "Mettetevi sulle punte per vedere oltre un muro. Chi c’è? Poi giù, sui talloni. Quattro volte."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shared-meal",
+     "type": "K-969"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:be-seen",
+     "type": "K-997",
+     "spare": true,
+     "together": "Ogni cosa a casa sua: indica un oggetto fuori posto e chiedi dove abita. Ce lo riporta chi è più vicino. Dopo cinque oggetti guardate l’aula dalla porta: sembra più grande?"
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-3",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-3",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 3",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 3",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo cose note dall’infanzia. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:food-from-around-the-world",
+     "type": "K-779",
+     "spare": true,
+     "together": "Il saluto a distanza: due bambini agli angoli opposti dell’aula devono darsi un appuntamento senza parlare. Gli altri guardano e traducono ad alta voce. Poi un’altra coppia, con un messaggio più difficile che dai tu in un orecchio."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:transport-flying",
+     "type": "K-210",
+     "pause": "Spazzate il pavimento con una scopa che non c’è: un po’ a destra, un po’ a sinistra, e giù la polvere."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:repair-not-throw-away",
+     "type": "K-976"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:which-holds-more",
+     "type": "K-885",
+     "spare": true,
+     "together": "La fila che pensa: prima di alzarvi, decidete insieme che fila volete essere: un fiume, un treno, un millepiedi. Come si muove? Provatela seduti con le mani. Poi fatela davvero, fino alla porta."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-4",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-4",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 4",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 4",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:my-left-my-right",
+     "type": "K-089",
+     "spare": true,
+     "together": "Dove mi trovo adesso? Mettiti accanto a un oggetto. «Sono vicino a… sono davanti a…» La classe completa. Poi si sposta un bambino, poi due insieme. Alla fine solo lo sguardo si sposta, e si indovina che cosa guarda."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:places-on-the-school-map",
+     "type": "K-981",
+     "pause": "Pedalate da seduti: pianura, salita, discesa senza mani. Frenate tutti insieme."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:treasure-map-for-a-friend",
+     "type": "K-183"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "spare": true,
+     "together": "L’ultimo della fila decide: il bambino seduto più lontano sceglie un gesto silenzioso. Il gesto viaggia di banco in banco fino alla cattedra. È arrivato uguale? Poi parte un gesto dall’altro angolo."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-5",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-5",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 5",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 5",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:yesterday-today-tomorrow",
+     "type": "K-072",
+     "spare": true,
+     "together": "Chi fa che cosa, oggi? Scegliete tre piccoli incarichi che servono davvero in questa lezione: chi accende la luce, chi distribuisce, chi raccoglie. Mimateli prima tutti insieme. Poi ognuno fa il suo, quando serve."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:where-in-the-classroom",
+     "type": "G1-852",
+     "pause": "Una mano bussa, l’altra apre. Poi si scambiano il lavoro. Cinque porte."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shared-meal",
+     "type": "K-969"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:helping-others",
+     "type": "K-786",
+     "spare": true,
+     "together": "Il posto più tranquillo: cercate con gli occhi il punto dell’aula in cui vi mettereste a leggere. Indicatelo tutti insieme al tre. Sono posti diversi? Due bambini spiegano che cosa rende tranquillo un posto."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-6",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-6",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 6",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 6",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:moving-house",
+     "type": "K-305",
+     "spare": true,
+     "together": "La mappa sul palmo: il palmo aperto è la vostra aula. Il pollice è la porta. Dov’è la cattedra? Dove sono le finestre? Ognuno tocca i posti sul palmo mentre tu li nomini, poi li nomina il vicino."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:rights-and-duties-at-school",
+     "type": "G1-081",
+     "pause": "Alzatevi, fate un giro su voi stessi come una porta girevole e uscite dalla parte giusta: di nuovo seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "K-377"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:things-for-everyone",
+     "type": "K-103",
+     "spare": true,
+     "together": "A testa in giù: appoggiate la fronte sulle braccia e pensate all’aula vista dal soffitto. Dov’è il vostro banco? Dov’è la lampada? Alzate la testa e controllate se il vostro uccello l’aveva vista bene."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-7",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-7",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 7",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 7",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:everyone-learns-their-way",
+     "type": "K-852",
+     "spare": true,
+     "together": "La giornata del gatto: raccontate in ordine che cosa fa un gatto dal mattino alla sera, una frase per uno, ripetendo ogni volta la parola «poi» con una voce diversa. Quando si addormenta, è arrivata la notte."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:places-on-the-school-map",
+     "type": "G1-084",
+     "pause": "Stringete forte i pugni come se portaste due borse della spesa. Appoggiatele a terra. Che sollievo!"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:visit-nearby",
+     "type": "K-173"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:wants-needs",
+     "type": "K-212",
+     "spare": true,
+     "together": "La candela dei minuti: alza le dieci dita, sono dieci minuti. Ogni volta che ne abbassi uno, un bambino dice una parola su quello che abbiamo fatto. All’ultimo dito non si parla: si ascolta soltanto il minuto che finisce."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-8",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-8",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 8",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 8",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:rules-in-places",
+     "type": "G1-653",
+     "spare": true,
+     "together": "Una volta sì, una volta no: battete un ritmo di tre colpi e dopo ogni giro un bambino dice una cosa che succede tutti i giorni. Poi tre colpi e una cosa che succede soltanto d’estate. Chi non ha idee batte più forte."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:where-in-the-classroom",
+     "type": "G1-852",
+     "pause": "Marciate come una banda: tamburo, trombone, piatti. Otto passi sul posto e un inchino."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:food-from-around-the-world",
+     "type": "K-779"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-419",
+     "title": "Il mio primo tratteggio",
+     "spare": true,
+     "together": "Ieri, oggi, domani in tre gesti: dietro la spalla è ieri, qui davanti è oggi, lontano è domani. «Ho piantato un seme. Mangio un panino. Andrò al mare.» Ogni frase ha il suo gesto. Poi le frasi le dite voi."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-9",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-9",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 9",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 9",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:our-place-long-ago",
+     "type": "K-105",
+     "spare": true,
+     "together": "Il filmato fermo: tre bambini fanno tre fotografie viventi di una torta: impasto, forno, fetta. Ma si mettono in disordine! La classe li sposta con la voce finché la storia torna. Poi un’altra storia in tre."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:tools-that-measure-time",
+     "type": "G1-091",
+     "pause": "Portate un vassoio pieno sopra la testa dei clienti senza rovesciare niente. Posatelo piano."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:good-citizen",
+     "type": "G1-654"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:long-ago-today",
+     "type": "K-716",
+     "spare": true,
+     "together": "Il perché a catena: «Ho le calze bagnate.» Perché? «Ho pestato una pozzanghera.» Perché? Andate indietro finché ci riuscite, una risposta per uno. L’ultima di solito fa ridere. Ricominciate con un’altra frase."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-10",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-10",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 10",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 10",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:school-helpers",
+     "type": "K-961",
+     "spare": true,
+     "together": "Causa in cerca di effetto: fai cadere una gomma. «Perché è caduta?» Poi solo l’effetto: fai la faccia di chi ride. Che cosa può essere successo? Accettate tre cause diverse. Poi la faccia la fa un bambino."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:cause-and-effect-in-time",
+     "type": "G1-191",
+     "pause": "Guardate lontano con una mano sulla fronte, come chi sta su una barca. A destra, a sinistra. Terra!"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:many-kinds-of-calendars",
+     "type": "G1-085"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:measure-fair",
+     "type": "K-956",
+     "spare": true,
+     "together": "La clessidra di carta: stropiccia un foglio e lascialo riaprire da solo sul banco. Finché si muove si riordina. Quando è fermo ci si ferma anche voi. È durata abbastanza? Se no, un altro foglio."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-11",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-11",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 11",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 11",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-206",
+     "spare": true,
+     "together": "Pedoni e frenate: metà classe guida seduta, con un volante che non c’è. Tu sei il pedone che si avvicina alla strada e guarda. Appena ti vedono rallentano e si fermano. Ringrazia sempre con un cenno. Poi si cambia."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:before-after-same-time",
+     "type": "G1-092",
+     "pause": "In piedi: salutate come chi parte in treno, poi come chi è appena arrivato. Poi sedetevi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:time-comes-back-time-goes-on",
+     "type": "G1-090"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:by-accident-or-on-purpose",
+     "type": "K-301",
+     "spare": true,
+     "together": "Semaforo della voce: mano aperta in alto, silenzio; mano a metà, sussurro; mano in basso, voce normale. Raccontatevi a coppie una cosa vista oggi mentre la mano cambia. Finite con la mano in alto."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-12",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-12",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 12",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 12",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pretend-bakery",
+     "type": "K-817",
+     "spare": true,
+     "together": "Segnali senza colori: disegna alla lavagna un cerchio, un triangolo, un quadrato. «Che cosa potrebbe ordinare, un segnale così, nella nostra aula?» La classe inventa un segnale che serve davvero e decide dove metterlo."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:road-signs",
+     "type": "G1-759",
+     "pause": "Suonate le campane tirando una corda lunghissima: din, don. Sei volte, e l’ultima è piano."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:repair-not-throw-away",
+     "type": "K-976"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:very-long-ago",
+     "type": "K-095",
+     "spare": true,
+     "together": "Scarpe che tornano: seduti, camminate con i piedi sul posto come se rifaceste la strada dall’aula all’ingresso. A che punto siete? «Adesso le scale!» Chi arriva alza una mano e aspetta gli altri."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-13",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-13",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 13",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 13",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:my-left-my-right",
+     "type": "K-089",
+     "spare": true,
+     "together": "Il calendario che cammina: di’ un giorno della settimana, e la classe dice in coro quello di prima e quello di dopo. Poi lo stesso con i mesi, più piano. Chi vuole prova a saltarne uno."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:be-seen-in-the-dark",
+     "type": "G1-758",
+     "pause": "Mettetevi sulle punte per vedere oltre un muro. Chi c’è? Poi giù, sui talloni. Quattro volte."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:my-way-to-school-map",
+     "type": "G1-777"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:safety-gear",
+     "type": "K-803",
+     "spare": true,
+     "together": "Un pacchetto senza nastro: disegna nell’aria un pacchetto e dallo a un bambino. Lui lo apre e dice una cosa bella che ci ha trovato per tutta la classe: più tempo per giocare, un libro nuovo. Poi il pacchetto passa."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-14",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-14",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 14",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 14",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shared-meal",
+     "type": "K-969",
+     "spare": true,
+     "together": "Luci nel buio: luci spente, se si può. Passa un foglio bianco davanti a una giacca scura, poi a una chiara. Quando si vede meglio? Riaccendete e cercate con gli occhi chi, in aula, ha addosso la cosa che si vede da più lontano."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:rights-and-duties-at-school",
+     "type": "G1-081",
+     "pause": "Spazzate il pavimento con una scopa che non c’è: un po’ a destra, un po’ a sinistra, e giù la polvere."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:places-on-the-school-map",
+     "type": "G1-084"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-369",
+     "spare": true,
+     "together": "Silenzio di neve: con le mani fate scendere la neve sui banchi, sempre più fitta. Quando ha coperto tutto, i rumori si sentono meno. Ascoltate che cosa resta. Poi un bambino spala via la neve con un gesto grande."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-15",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-15",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 15",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 15",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:yesterday-today-tomorrow",
+     "type": "K-072",
+     "spare": true,
+     "together": "Il gioco delle agende: «Ho un appuntamento alle tre, dopo la merenda e prima della pioggia.» La classe ripete e aggiunge un impegno buffo. Ogni nuovo impegno deve dire che cosa viene prima e che cosa viene dopo."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:where-in-the-classroom",
+     "type": "G1-852",
+     "pause": "Pedalate da seduti: pianura, salita, discesa senza mani. Frenate tutti insieme."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:good-citizen",
+     "type": "G1-654"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
+     "spare": true,
+     "together": "Le tre stanze: chiudi gli occhi e immagina di uscire, attraversare il corridoio e arrivare in palestra. Racconta il viaggio a voce bassa. I bambini alzano un dito a ogni porta che incontrano. Quante erano?"
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-16",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-16",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 16",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 16",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "K-377",
+     "spare": true,
+     "together": "L’archeologo del cestino: guarda nel cestino della carta e racconta, senza tirare fuori niente, che cosa è successo stamattina in quest’aula. I bambini aggiungono: e quel foglio verde? Che cosa possiamo sapere e che cosa stiamo immaginando?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:rules-in-places",
+     "type": "G1-653",
+     "pause": "Una mano bussa, l’altra apre. Poi si scambiano il lavoro. Cinque porte."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:tools-that-measure-time",
+     "type": "G1-091"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:be-seen",
+     "type": "K-997",
+     "spare": true,
+     "together": "Coriandoli che non sporcano: ognuno lancia in aria una manciata di niente, di un colore che decide lui. Poi si raccolgono per colore: prima i gialli, poi i blu. Chi aveva un colore mai sentito lo presenta alla classe."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-17",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-17",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 17",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 17",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:moving-house",
+     "type": "K-305",
+     "spare": true,
+     "together": "Arlecchino ha perso i colori: indica un oggetto e di’ un colore sbagliato. La classe lo corregge con un inchino. Poi un bambino sbaglia apposta una forma, un altro un numero. A Carnevale si può."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:many-kinds-of-calendars",
+     "type": "G1-085",
+     "pause": "Alzatevi, fate un giro su voi stessi come una porta girevole e uscite dalla parte giusta: di nuovo seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:road-signs",
+     "type": "G1-759"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:neighborhood-map",
+     "type": "K-723",
+     "spare": true,
+     "together": "Lo spettacolo è finito: un inchino serio, uno buffo, uno lunghissimo. Poi si toglie una maschera che non c’è e la si ripiega con cura. Chi vuole dice quale personaggio ha portato per un momento."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-18",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-18",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 18",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 18",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:visit-nearby",
+     "type": "K-173",
+     "spare": true,
+     "together": "Maschere senza maschera: copriti la bocca con un foglio. È una faccia allegra o arrabbiata? Si capisce dagli occhi? Chi vuole ci prova davanti alla classe. Poi coprite gli occhi e lasciate la bocca: che cosa è più facile?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:carnival-masks",
+     "type": "G1-192",
+     "pause": "Stringete forte i pugni come se portaste due borse della spesa. Appoggiatele a terra. Che sollievo!"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:time-comes-back-time-goes-on",
+     "type": "G1-090"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "spare": true,
+     "together": "Il fotografo in bianco e nero: «Fermi così.» Un bambino scatta con le dita una fotografia della classe come quelle di una volta: nessuno sorride, tutti dritti. Poi una di oggi. In quale vi riconoscete di più?"
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-19",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-19",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 19",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 19",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:everyone-learns-their-way",
+     "type": "K-852",
+     "spare": true,
+     "together": "Il vecchio mestiere: fai finta di accendere una lampada in strada, di riempire una brocca, di girare una manovella. «Chi fa ancora questo gesto oggi?» Ogni gesto trova il suo aiutante moderno, e si fanno tutti e due."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:cause-and-effect-in-time",
+     "type": "G1-191",
+     "pause": "Marciate come una banda: tamburo, trombone, piatti. Otto passi sul posto e un inchino."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:my-way-to-school-map",
+     "type": "G1-777"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:which-holds-more",
+     "type": "K-885",
+     "spare": true,
+     "together": "Musica a manovella: gira una manovella immaginaria. Se giri piano la classe canticchia piano, se acceleri accelera, se ti fermi si ferma a metà nota. Poi la manovella passa di mano."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-20",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-20",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 20",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 20",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:food-from-around-the-world",
+     "type": "K-779",
+     "spare": true,
+     "together": "Pronto, chi parla? Due bambini schiena contro schiena con un astuccio all’orecchio. Uno descrive una cosa dell’aula, l’altro la trova con gli occhi. Com’era parlarsi senza vedersi? Passate l’astuccio a un’altra coppia."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:before-after-same-time",
+     "type": "G1-092",
+     "pause": "Portate un vassoio pieno sopra la testa dei clienti senza rovesciare niente. Posatelo piano."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:be-seen-in-the-dark",
+     "type": "G1-758"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:helping-others",
+     "type": "K-786",
+     "spare": true,
+     "together": "Il foglio che viaggia nel tempo: tieni un foglio sopra la testa. «Tra cento anni lo trova un bambino. Che cosa gli scriviamo?» Raccogli una frase sola, scrivila davvero e appendila."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-21",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-21",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 21",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 21",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:our-place-long-ago",
+     "type": "K-105",
+     "spare": true,
+     "together": "La scuola dei nonni, per finta: «In piedi! Braccia conserte! Quaderni chiusi!» Per un minuto si fa lezione come una volta, con molta serietà. Poi uscite dal gioco: che cosa vi è sembrato strano? Che cosa vi è piaciuto?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:school-play-long-ago",
+     "type": "G1-658",
+     "pause": "Guardate lontano con una mano sulla fronte, come chi sta su una barca. A destra, a sinistra. Terra!"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:rights-and-duties-at-school",
+     "type": "G1-081"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:things-for-everyone",
+     "type": "K-103",
+     "spare": true,
+     "together": "Lettera senza carta: scrivete sul banco con il dito una parola per qualcuno che lavora nella scuola. Poi chiudetela in una busta, leccate il francobollo per finta e speditela con un soffio verso la porta."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-22",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-22",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 22",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 22",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:school-helpers",
+     "type": "K-961",
+     "spare": true,
+     "together": "L’architetto a occhi chiusi: un bambino costruisce senza guardare con tre libri quello che dicono due compagni: uno sotto, uno in piedi, uno di traverso. Poi apre gli occhi. Era quello che avevano in mente? Si prova con altre parole."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:home-hundred-years-ago",
+     "type": "G1-022",
+     "pause": "In piedi: salutate come chi parte in treno, poi come chi è appena arrivato. Poi sedetevi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:inventions-changed-family-life",
+     "type": "G1-847"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:wants-needs",
+     "type": "K-212",
+     "spare": true,
+     "together": "Un passo indietro: guarda la lavagna piena. «Che cosa c’era prima di questo? E prima ancora?» Cancella a ritroso, un pezzo alla volta, mentre la classe ricorda. Alla fine la lavagna è di nuovo mattina."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-23",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-23",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 23",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 23",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210",
+     "spare": true,
+     "together": "Il bottegaio distratto: «Buongiorno, vorrei un francobollo.» Tu vendi pesce! Dove doveva andare il cliente? La classe lo manda nel negozio giusto. Poi il bottegaio è un bambino e il cliente entra con un’altra richiesta."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:good-citizen",
+     "type": "G1-654",
+     "pause": "Suonate le campane tirando una corda lunghissima: din, don. Sei volte, e l’ultima è piano."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:many-kinds-of-calendars",
+     "type": "G1-085"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:long-ago-today",
+     "type": "K-716",
+     "spare": true,
+     "together": "La passeggiata con gli occhi: partite dal vostro banco e, solo con lo sguardo, arrivate alla finestra senza passare due volte dallo stesso punto. Quale strada avete fatto? Due bambini la raccontano, gli altri la seguono."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-24",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-24",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 24",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 24",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:our-country-on-the-map",
+     "type": "K-816",
+     "spare": true,
+     "together": "Un oggetto, due epoche: disegna alla lavagna una candela e accanto una lampadina. I bambini cercano altre coppie: la scopa e…? Il cavallo e…? La lettera e…? Ogni coppia trovata è un nuovo disegno, velocissimo."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:rules-in-places",
+     "type": "G1-653",
+     "pause": "Mettetevi sulle punte per vedere oltre un muro. Chi c’è? Poi giù, sui talloni. Quattro volte."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:time-comes-back-time-goes-on",
+     "type": "G1-090"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:measure-fair",
+     "type": "K-956",
+     "spare": true,
+     "together": "Chi abita quassù? Le dita sono cinque piani di un palazzo. Dal pollice in su dite chi ci abita, inventando: una signora con sei ombrelli, un cane che suona. Poi il palazzo spegne le luci, un piano per volta."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-25",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-25",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 25",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 25",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:what-is-this-place-like",
+     "type": "K-982",
+     "spare": true,
+     "together": "Il gioco della piazza: l’aula è una piazza. Ognuno cammina facendo una persona che passa di lì: chi legge il giornale, chi cerca le chiavi, chi aspetta l’autobus. Fermi! Tre di loro raccontano che cosa stavano facendo."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:leaders-jobs",
+     "type": "G1-655",
+     "pause": "Spazzate il pavimento con una scopa che non c’è: un po’ a destra, un po’ a sinistra, e giù la polvere."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:carnival-masks",
+     "type": "G1-192"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:by-accident-or-on-purpose",
+     "type": "K-301",
+     "spare": true,
+     "together": "Grazie a chi? Pensate a una persona che oggi ha fatto qualcosa per la scuola senza che nessuno la vedesse. Ditela con un gesto del suo lavoro. Gli altri capiscono chi è, e si ringrazia tutti insieme con le mani."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-26",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-26",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 26",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 26",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:repair-not-throw-away",
+     "type": "K-976",
+     "spare": true,
+     "together": "Indicazioni per un marziano: il marziano sei tu e non conosci la scuola. «Scusate, dove trovo un posto per bere?» Segui alla lettera quello che dicono, anche quando è impreciso. Quale parola è servita di più?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:caring-for-places",
+     "type": "G1-661",
+     "pause": "Pedalate da seduti: pianura, salita, discesa senza mani. Frenate tutti insieme."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:explore-the-neighbourhood",
+     "type": "G1-778"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:very-long-ago",
+     "type": "K-095",
+     "spare": true,
+     "together": "Rumori di piazza: una fontana, un piccione, una serranda che si alza, un motorino. Ogni gruppo ne sceglie uno. È mattina, poi mezzogiorno, poi sera: la piazza cambia e a poco a poco si fa tranquilla."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-27",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-27",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 27",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 27",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:my-left-my-right",
+     "type": "K-089",
+     "spare": true,
+     "together": "La legenda a memoria: inventate tre segni con le mani per albero, casa e acqua. Racconta una passeggiata: ogni volta che incontri una di queste cose ti fermi, e la classe fa il segno. Poi i segni raccontano da soli."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:leaders-jobs",
+     "type": "G1-655",
+     "pause": "Una mano bussa, l’altra apre. Poi si scambiano il lavoro. Cinque porte."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:our-town-places",
+     "type": "G1-959"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:safety-gear",
+     "type": "K-803",
+     "spare": true,
+     "together": "La strada del ritorno: disegna alla lavagna una linea con tre curve. È un viaggio: che cosa c’è a ogni curva? La classe lo decide. Poi cancellala dal fondo, e a ogni curva si saluta quello che c’era."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-28",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-28",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 28",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 28",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:shared-meal",
+     "type": "K-969",
+     "spare": true,
+     "together": "Questa mattina nel mondo: «Mentre noi siamo qui, qualcuno dorme, qualcuno pesca, qualcuno aspetta il treno.» Ognuno aggiunge una persona e la mima. Alla fine fate tutti il vostro mestiere nello stesso momento."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:city-suburb-town",
+     "type": "G2-679",
+     "pause": "Alzatevi, fate un giro su voi stessi come una porta girevole e uscite dalla parte giusta: di nuovo seduti."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:before-after-same-time",
+     "type": "G1-092"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-419",
+     "spare": true,
+     "together": "La nave saluta: tu fai la sirena di una nave. Chi sta sulla riva agita la mano, chi è a bordo anche. Chi siete oggi? Cambiate lato dell’aula con lo sguardo e salutate di nuovo."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-29",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-29",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 29",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 29",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:yesterday-today-tomorrow",
+     "type": "K-072",
+     "spare": true,
+     "together": "Salita, discesa, pianura: una mano è il paesaggio e l’altra ci cammina sopra con due dita. Racconti tu: una salita ripida, un sentiero piatto, un tuffo in acqua. I bambini alzano o abbassano il paesaggio mentre ascoltano."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:map-key",
+     "type": "G1-379",
+     "pause": "Stringete forte i pugni come se portaste due borse della spesa. Appoggiatele a terra. Che sollievo!"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:be-seen-in-the-dark",
+     "type": "G1-758"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
+     "spare": true,
+     "together": "Onde, colline, torri: tutta la classe diventa mare con le braccia, poi collina, poi città con le mani a punta. Passate da un paesaggio all’altro sempre più piano. Fermatevi in quello in cui vi fermereste volentieri."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-30",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 30",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 30",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "K-377",
+     "spare": true,
+     "together": "Lo stivale sul pavimento: con pezzi di carta riciclata segnate per terra una forma lunga che ricordi l’Italia. Un bambino cammina dall’alto verso il basso, un altro fa l’isola. Gli altri fanno il mare con le mani, tutto intorno."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:seasons-where-i-live",
+     "type": "G1-089",
+     "pause": "Marciate come una banda: tamburo, trombone, piatti. Otto passi sul posto e un inchino."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:school-play-long-ago",
+     "type": "G1-658"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:be-seen",
+     "type": "K-997",
+     "spare": true,
+     "together": "Cinque parole per l’Italia: ognuno pensa una parola: un colore, un posto, un suono. Scrivi le prime cinque alla lavagna e leggetele una dopo l’altra, piano. È venuta quasi una canzone?"
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-31",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 31",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 31",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pretend-bakery",
+     "type": "K-817",
+     "spare": true,
+     "together": "In valigia per la montagna: «Parto e porto gli scarponi.» Il prossimo aggiunge una cosa che serve proprio lì. Dopo cinque cose si cambia meta: il mare, la città. Che cosa resta in valigia e che cosa si toglie?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:work-fits-land",
+     "type": "G1-660",
+     "pause": "Portate un vassoio pieno sopra la testa dei clienti senza rovesciare niente. Posatelo piano."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:home-hundred-years-ago",
+     "type": "G1-022"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-369",
+     "spare": true,
+     "together": "Il volo sopra lo stivale: braccia larghe, seduti. Partite dalle montagne, scendete lungo la costa, girate intorno a un’isola. Il pilota racconta che cosa vede. Atterraggio morbido: mani sulle ginocchia."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-32",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 32",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 32",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:moving-house",
+     "type": "K-305",
+     "spare": true,
+     "together": "La bandiera della classe: ogni fila sceglie un colore che le piace e lo tiene in mente. Quando lo nomini, la fila si alza e si siede subito. Poi cambiate l’ordine delle file: è ancora la stessa bandiera? Alla fine la classe decide che cosa racconta la sua."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:flag-and-national-symbols",
+     "type": "G1-028",
+     "pause": "Guardate lontano con una mano sulla fronte, come chi sta su una barca. A destra, a sinistra. Terra!"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:inventions-changed-family-life",
+     "type": "G1-847"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "spare": true,
+     "together": "Un diritto per la lavagna: la lavagna ha il diritto di essere pulita, la sedia di non dondolare. E l’astuccio? E la finestra? Trovate insieme tre diritti delle cose, e poi chi li fa rispettare."
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-33",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-33",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 33",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 33",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:everyone-learns-their-way",
+     "type": "K-852",
+     "spare": true,
+     "together": "Tocca a chi? «Chi decide quanto sale mettere nella pasta? Chi decide a che ora apre la biblioteca?» Ognuno risponde a modo suo, e la classe cerca la risposta che convince di più. Le ultime due domande le fanno i bambini."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:my-way-to-school-map",
+     "type": "G1-777",
+     "pause": "In piedi: salutate come chi parte in treno, poi come chi è appena arrivato. Poi sedetevi."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:carnival-masks",
+     "type": "G1-192"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:which-holds-more",
+     "type": "K-885",
+     "spare": true,
+     "together": "Quante mani ci sono volute? Prendi un libro. Chi l’ha scritto, disegnato, stampato, portato, venduto? Ogni persona che nominate è una mano alzata. Contatele. E per il banco su cui appoggiate i gomiti?"
+    }
+   ]
+  },
+  {
+   "id": "itsto1-settimana-34",
+   "slug": "supplenza-storia-e-geografia-classe-prima-settimana-34",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Supplenza di storia e geografia, classe prima: settimana 34",
+   "metaTitle": "Supplenza di storia e geografia, classe prima, settimana 34",
+   "metaDescription": "Supplenza di storia e geografia, classe prima, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:school-helpers",
+     "type": "K-961",
+     "spare": true,
+     "together": "L’anno in un corridoio: chi vuole si mette in fila davanti alla lavagna. Il primo è settembre, l’ultimo giugno. Ognuno dice una cosa che la classe ha fatto in quel mese. Dove non ve lo ricordate, aiutate tutti."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:italy-first-map",
+     "type": "G1-196",
+     "pause": "Suonate le campane tirando una corda lunghissima: din, don. Sei volte, e l’ultima è piano."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:caring-for-places",
+     "type": "G1-661"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:helping-others",
+     "type": "K-786",
+     "spare": true,
+     "together": "L’aula ci saluta: in silenzio ognuno guarda una cosa dell’aula che l’ha aiutato quest’anno: un gancio, una finestra, il temperamatite grande. Al tuo cenno tutti insieme le dite ciao, a voce bassa."
+    }
+   ]
   }
  ]
 }

@@ -454,7 +454,7 @@
     "noun": "ant"
    },
    "class": "insect",
-   "covering": "shell",
+   "covering": null,
    "diet": "both",
    "habitat": "land",
    "legs": 6,

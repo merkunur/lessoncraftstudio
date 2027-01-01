@@ -154,7 +154,7 @@ module.exports = {
       note: {
         mistake: 'Efter to spor er svaret givet, og de sidste tre bliver ikke læst.',
         words: '»Passer det sidste spor også?« »Hvilke dyr kan vi strege nu?«',
-        watch: 'Flagermusen snyder mange: Den flyver, men har pels og er et pattedyr. På kortet står der, at den har to ben; vingerne er dens arme. Læs ordene i kassen med dyrene op først, og find ud af, hvem der ikke kender dem. En myre er et insekt, og det har seks ben. Lad de hurtige skrive fem spor selv til et dyr i nærheden af skolen.',
+        watch: 'Flagermusen snyder mange: Den flyver, men har pels og er et pattedyr. På kortet står der, at den har to ben; vingerne er dens arme. Læs ordene i kassen med dyrene op først, og find ud af, hvem der ikke kender dem. Lad de hurtige skrive fem spor selv til et dyr i nærheden af skolen.',
       },
     },
     '2:animal-fact-file': {

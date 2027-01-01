@@ -394,8 +394,8 @@ module.exports = {
       routine: 'Dag 1: Läs en gåta högt, en ledtråd i taget: Jag bor på land. Jag har päls. Jag kan simma. Barnen gissar efter varje ledtråd och säger vilka djur som inte längre går. Visa att en enda ledtråd kan skilja två djur åt. Barnen hittar på egna ledtrådar om ett djur i par. Dag 2: bladet, och den som är klar skriver en egen gåta.',
       note: {
         mistake: 'Eleverna läser den första ledtråden och skriver det första djur som passar, utan att läsa resten. Den sista gåtan löses genom att ta det djur som blir över, fast banken har fler djur än gåtor. Namnen stavas fel trots att de står under bilderna.',
-        words: 'Säg: ”Läs alla fem ledtrådarna. Stämmer alla på ditt djur?” ”Vilken ledtråd skiljer älgen från kaninen?” ”Namnet står under bilden. Skriv av det.”',
-        watch: 'Bildbanken har sex djur med namn, till exempel kanin, myra, älg, örn, varg och björn. Det finns tre gåtkort med fem ledtrådar var, så tre djur blir över. Bladet finns i en version, utan nivåer; den som behöver får läsa ledtrådarna med dig. Fråga efter den ledtråd som avgjorde.',
+        words: 'Säg: ”Läs alla fem ledtrådarna. Stämmer alla på ditt djur?” ”Vilken ledtråd stryker flest djur?” ”Namnet står under bilden. Skriv av det.”',
+        watch: 'Bildbanken har sex djur med namn. Det finns tre gåtkort med fem ledtrådar var, så tre djur blir över. Bladet finns i en version, utan nivåer; den som behöver får läsa ledtrådarna med dig. Fråga efter den ledtråd som avgjorde.',
       },
     },
     '2:compare-two-animals': {

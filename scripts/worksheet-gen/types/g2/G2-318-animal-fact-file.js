@@ -127,6 +127,8 @@ const RULES = {
   rulesOut(field, value, other) {
     if (other === null || other === undefined) return false;
     if (field === 'diet' && (value === 'plants' || value === 'meat')) return !(other === value || other === 'both');
+    // 2027-01-01 (it, da): «I live on land» is true of a beaver, a duck, a hippo too; the bank's «water» only says where a sorting page puts them
+    if (field === 'habitat' && value === 'land') return false;
     return other !== value;
   },
 };
@@ -1146,7 +1148,7 @@ function VERIFY_MYSTERY() {
     const parsed = clues.map((cl) => { const [f, v] = cl.dataset.lcsClue.split('='); if (cf.has(f)) fails.push(`card ${n}: field ${f} twice`); cf.add(f); if (f === 'habitat' && v === 'air') fails.push(`card ${n}: prints "I live in the air"`); if (!cl.textContent.trim() || !/[.?!]$/.test(cl.textContent.trim())) fails.push(`card ${n}: clue "${cl.textContent.trim()}" is not a sentence`); if (cl.scrollWidth > cl.clientWidth + 0.6) fails.push(`card ${n}: clue clipped`); return [f, v]; });
     // the filter: EXACTLY one bank profile survives every clue, and it is the stamped answer
     // a clue fits an animal unless its sentence is FALSE of it («I eat plants» fits a plants-and-animals eater, 2026-12-07)
-    const fits = (f, v, o) => o === 'null' || o === v || (f === 'diet' && (v === 'plants' || v === 'meat') && o === 'both');
+    const fits = (f, v, o) => o === 'null' || o === v || (f === 'diet' && (v === 'plants' || v === 'meat') && o === 'both') || (f === 'habitat' && v === 'land');
     const survivors = Object.keys(profiles).filter((k) => parsed.every(([f, v]) => fits(f, v, profiles[k][f])));
     if (survivors.length !== 1 || survivors[0] !== ans) fails.push(`card ${n}: the clues leave [${survivors.join(',')}], stamped answer ${ans}`);
     const nm = c.querySelector('[data-lcs-lane="name"]');

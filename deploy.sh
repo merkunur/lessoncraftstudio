@@ -487,6 +487,8 @@ node /opt/lessoncraftstudio/scripts/seo/build-pdf-canonical.js --self-test > /de
 # SEO is guarded like the payments (operator 2026-12-24): these STOP a release. The rules: header of seo-rules-gate.js; the daily watch: seo-watch.js.
 node /opt/lessoncraftstudio/scripts/seo/seo-rules-gate.js --self-test > /dev/null || { echo "ERROR: scripts/seo/seo-rules-gate.js --self-test failed"; exit 1; }
 node /opt/lessoncraftstudio/scripts/seo/seo-rules-gate.js || { echo "ERROR: this release breaks an SEO rule — see the lines above"; exit 1; }
+# a topic page shows the complete variety, never a page full of one template (operator 2027-01-01)
+node /opt/lessoncraftstudio/scripts/seo/check-topic-kinds.js --poison || { echo "ERROR: scripts/seo/check-topic-kinds.js failed"; exit 1; }
 node /opt/lessoncraftstudio/scripts/seo/seo-watch.js --self-test > /dev/null || { echo "ERROR: scripts/seo/seo-watch.js --self-test failed"; exit 1; }
 node /opt/lessoncraftstudio/scripts/seo/seo-watch.js --lock || [ "${SEO_OVERRIDE:-0}" = "1" ] || { echo "ERROR: an SEO fault has been open for two days or more: repair it first"; exit 1; }
 node /opt/lessoncraftstudio/scripts/seo/check-sitemap-urls.js --self-test > /dev/null || { echo "ERROR: scripts/seo/check-sitemap-urls.js --self-test failed"; exit 1; }

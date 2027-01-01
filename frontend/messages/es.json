@@ -982,8 +982,13 @@
       "heading": "Explorar más",
       "pivot": "{primary} · {secondary}"
     },
+    "kinds": {
+      "count": "{n} tipos diferentes",
+      "more": "{n, plural, one {# más como esta} other {# más como esta}}"
+    },
     "sort": {
       "heading": "Ordenar por",
+      "variety": "Variado",
       "newest": "Más recientes",
       "alphaAsc": "A a Z",
       "alphaDesc": "Z a A"

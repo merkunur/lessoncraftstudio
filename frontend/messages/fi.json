@@ -1221,8 +1221,13 @@
       "heading": "Tutki lisää",
       "pivot": "{primary} · {secondary}"
     },
+    "kinds": {
+      "count": "{n} eri tyyppiä",
+      "more": "{n, plural, one {# muu samanlainen} other {# muuta samanlaista}}"
+    },
     "sort": {
       "heading": "Lajittele",
+      "variety": "Vaihteleva",
       "newest": "Uusimmat",
       "alphaAsc": "A-Ö",
       "alphaDesc": "Ö-A"

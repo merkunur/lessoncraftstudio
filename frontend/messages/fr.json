@@ -1252,8 +1252,13 @@
       "heading": "Explorer plus loin",
       "pivot": "{primary} · {secondary}"
     },
+    "kinds": {
+      "count": "{n} types différents",
+      "more": "{n, plural, one {# autre fiche comme celle-ci} other {# autres fiches comme celle-ci}}"
+    },
     "sort": {
       "heading": "Trier par",
+      "variety": "Varié",
       "newest": "Plus récents",
       "alphaAsc": "A à Z",
       "alphaDesc": "Z à A"

@@ -28,6 +28,8 @@ export interface TopicDeckCardData {
   title: string;
   /** What stands on the sheet, for worksheets that share one title (lib/deck-names.ts). */
   detail?: string;
+  /** The other worksheets of the same kind: "57 more like this" (lib/topic-kinds.ts). */
+  more?: { label: string; href: string };
   /**
    * Richer image-search-friendly alt text composed server-side by
    * `buildDeckRichAlt` (frontend/lib/deck-seo.ts) from the deck's
@@ -372,6 +374,11 @@ export default function DeckGridClient({
                     <AddToCollectionButton deckId={deck.id} />
                     <ShareDeckButton deckId={deck.id} />
                   </div>
+                )}
+                {!bulkMode && deck.more && (
+                  <a href={deck.more.href} rel="nofollow" className="mt-2 inline-block text-sm font-semibold text-[#146B5E] hover:underline">
+                    {deck.more.label} →
+                  </a>
                 )}
               </div>
             </li>

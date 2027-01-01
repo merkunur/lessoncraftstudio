@@ -1232,8 +1232,13 @@
       "heading": "Utforska mer",
       "pivot": "{primary} · {secondary}"
     },
+    "kinds": {
+      "count": "{n} olika sorter",
+      "more": "{n, plural, one {# till av samma sort} other {# till av samma sort}}"
+    },
     "sort": {
       "heading": "Sortera efter",
+      "variety": "Blandat",
       "newest": "Senaste",
       "alphaAsc": "A till Ö",
       "alphaDesc": "Ö till A"

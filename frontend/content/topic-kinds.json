@@ -1,0 +1,500 @@
+{
+ "$comment": "Which worksheets of OTHER families practise the skill of an exercise-type topic page (1 Jan 2027, operator: a topic page shows the complete variety, not only the worksheets filed under its own name). families = the whole family; codes = single worksheet types of a family, by type number. Read by frontend/lib/topic-kinds.ts; checked by scripts/seo/check-topic-kinds.js. A new family or type that practises one of these skills is added here.",
+ "topics": {
+  "addition": {
+   "families": ["number-bonds", "number-walls", "code-addition"],
+   "codes": {
+    "picture-arithmetic": ["G1-101", "G1-102", "G1-112", "G1-113", "G1-115", "G1-444", "G1-562"],
+    "counting-frames": ["G1-105", "G1-106"],
+    "base-ten": ["G1-573", "G2-203", "G2-206"],
+    "fact-families": ["G1-209", "G1-219", "G1-220", "G1-221", "G1-222", "G1-566"],
+    "doubles-halves": ["G1-247", "G1-270", "G1-271", "G1-286", "G1-287", "G1-296", "G1-298", "G1-449", "G1-451"],
+    "mental-math": ["G1-208", "G1-214", "G1-215", "G1-216", "G1-218", "G1-443", "G1-445", "G1-446", "G1-447", "G1-448", "G1-558", "G1-559", "G1-561", "G1-860", "G2-504"],
+    "number-lines": ["G1-116", "G1-118", "G1-438", "G1-439", "G1-557", "G2-500"],
+    "word-problems": ["G1-213", "G1-238", "G1-240", "G1-241", "G1-567", "G1-568", "G1-569", "G1-570", "G1-571", "G1-572", "G1-861", "G2-506", "G2-509", "G2-511", "G2-842", "G2-843", "G3-485", "K-642", "K-643", "K-821"],
+    "arrays-multiplication": ["G1-110", "G1-111"],
+    "maze-puzzles": ["G1-427", "G1-428", "G2-393"],
+    "column-arithmetic": ["G2-251", "G2-255", "G2-257", "G2-258", "G2-259", "G2-514", "G3-357", "G3-359", "G3-361", "G3-363"],
+    "odd-and-even": ["G3-386"],
+    "counting-pictures": ["K-028", "K-444"],
+    "color-by-number": ["K-241", "K-268", "K-269"]
+   }
+  },
+  "subtraction": {
+   "codes": {
+    "picture-arithmetic": ["G1-103", "G1-104", "G1-115", "G1-444", "G1-113"],
+    "base-ten": ["G1-565", "G2-205", "G2-513"],
+    "fact-families": ["G1-209", "G1-219", "G1-220", "G1-221", "G1-222", "G1-566"],
+    "mental-math": ["G1-208", "G1-214", "G1-215", "G1-217", "G1-218", "G1-443", "G1-446", "G1-447", "G1-448", "G1-860"],
+    "number-lines": ["G1-117", "G1-119", "G1-556", "G2-501"],
+    "word-problems": ["G1-213", "G1-239", "G1-240", "G1-241", "G1-511", "G1-567", "G1-568", "G1-569", "G1-571", "G1-572", "G1-861", "G2-506", "G2-509", "G2-510", "G2-512", "G2-842", "G2-843", "G3-485", "K-642"],
+    "doubles-halves": ["G1-288", "G1-297", "G1-299"],
+    "column-arithmetic": ["G2-251", "G2-256", "G2-257", "G2-259", "G2-502", "G3-357", "G3-360", "G3-362", "G3-363"],
+    "counting-frames": ["K-451"],
+    "number-bonds": ["K-457", "K-635"],
+    "color-by-number": ["K-267", "K-268"]
+   }
+  },
+  "code-addition": {
+   "families": ["secret-code", "math-puzzle", "math-worksheet"],
+   "codes": {
+    "picture-arithmetic": ["G1-101", "G1-102", "G1-112", "G1-115"],
+    "mental-math": ["G1-216", "G1-445"],
+    "color-by-number": ["K-241", "K-265", "K-267", "K-268", "K-269"]
+   }
+  },
+  "more-less": {
+   "families": ["comparing-groups", "comparing-numbers"],
+   "codes": {
+    "number-charts": ["G1-131", "G1-132", "G2-226"],
+    "word-problems": ["G1-511", "G2-512"],
+    "number-lines": ["G2-840"],
+    "fractions": ["G3-319"],
+    "counting-pictures": ["K-443", "K-445"],
+    "graphing-data": ["K-726"]
+   }
+  },
+  "math-puzzle": {
+   "families": ["number-walls", "hundreds-chart-puzzles", "math-worksheet", "code-addition"],
+   "codes": {
+    "arrays-multiplication": ["G1-110"],
+    "picture-arithmetic": ["G1-115", "G1-562"],
+    "visual-logic": ["G1-157", "G3-349", "G3-350"],
+    "fact-families": ["G1-209"],
+    "maze-puzzles": ["G1-427"],
+    "doubles-halves": ["G1-451"],
+    "number-charts": ["G3-326", "G3-327", "G3-328"],
+    "number-bonds": ["K-456", "K-638"]
+   }
+  },
+  "math-worksheet": {
+   "families": ["math-puzzle", "code-addition"],
+   "codes": {
+    "picture-arithmetic": ["G1-115"],
+    "mental-math": ["G1-215", "G1-218", "G1-443", "G1-448"],
+    "word-problems": ["G2-843"],
+    "arrays-multiplication": ["G3-312"],
+    "number-charts": ["G3-328"],
+    "visual-logic": ["G3-349", "G3-350"]
+   }
+  },
+  "big-small": {
+   "families": ["comparing-sizes"],
+   "codes": {
+    "visual-discrimination": ["K-044"],
+    "patterns": ["K-050"],
+    "comparing-numbers": ["K-606"]
+   }
+  },
+  "chart-count": {
+   "families": ["graphing-data", "tally-counting"],
+   "codes": {
+    "counting-pictures": ["K-002", "K-006", "K-013", "K-060"]
+   }
+  },
+  "pattern-train": {
+   "families": ["patterns", "pattern-worksheet"],
+   "codes": {
+    "visual-logic": ["G1-157", "K-068"],
+    "number-charts": ["G3-326", "G3-327"]
+   }
+  },
+  "pattern-worksheet": {
+   "families": ["patterns", "pattern-train"],
+   "codes": {
+    "visual-logic": ["G1-157", "K-068"],
+    "number-charts": ["G3-326", "G3-327"]
+   }
+  },
+  "patterns": {
+   "families": ["pattern-train", "pattern-worksheet"],
+   "codes": {
+    "visual-logic": ["G1-157", "K-068"]
+   }
+  },
+  "sudoku": {
+   "families": ["logic-puzzles", "visual-logic"]
+  },
+  "visual-logic": {
+   "families": ["sudoku", "logic-puzzles"]
+  },
+  "logic-puzzles": {
+   "families": ["visual-logic", "sudoku"]
+  },
+  "cryptogram": {
+   "families": ["secret-code", "word-guess", "word-scramble"],
+   "codes": {
+    "grid-coordinates": ["G2-308"]
+   }
+  },
+  "picture-path": {
+   "families": ["mazes", "maze-puzzles", "picture-trail"],
+   "codes": {
+    "pre-writing": ["K-236", "K-247", "K-248"]
+   }
+  },
+  "picture-trail": {
+   "families": ["mazes", "maze-puzzles", "picture-path"],
+   "codes": {
+    "pre-writing": ["K-236", "K-247", "K-248"]
+   }
+  },
+  "mazes": {
+   "families": ["maze-puzzles", "picture-trail", "picture-path"]
+  },
+  "maze-puzzles": {
+   "families": ["mazes", "picture-trail", "picture-path"]
+  },
+  "bingo": {
+   "codes": {
+    "arrays-multiplication": ["G1-111"],
+    "visual-matching": ["K-058"],
+    "visual-discrimination": ["K-062"],
+    "picture-word-cards": ["K-324", "K-347"]
+   }
+  },
+  "grid-match": {
+   "families": ["visual-matching", "grid-copy", "tangram", "missing-pieces"],
+   "codes": {
+    "visual-logic": ["G1-157", "K-068"],
+    "visual-discrimination": ["K-062", "K-069"]
+   }
+  },
+  "missing-pieces": {
+   "families": ["grid-match", "tangram"],
+   "codes": {
+    "visual-logic": ["G1-157", "K-068"],
+    "visual-discrimination": ["K-062", "K-069", "K-768"],
+    "find-the-differences": ["K-399"]
+   }
+  },
+  "matching": {
+   "families": ["visual-matching", "science-match"],
+   "codes": {
+    "number-words": ["G1-225"],
+    "syllable-reading": ["G1-334"],
+    "cloze": ["G1-368"],
+    "question-words": ["G1-373"],
+    "digraphs": ["G1-393"],
+    "habitats": ["G1-398"],
+    "story-sequencing": ["G1-402"],
+    "base-ten": ["G2-227"],
+    "compound-words": ["G2-331"],
+    "verb-forms": ["G2-334"],
+    "tangram": ["G2-347"],
+    "synonyms": ["G2-373"],
+    "cursive-writing": ["G2-387"],
+    "counting-pictures": ["K-007"],
+    "counting-frames": ["K-024"],
+    "tally-counting": ["K-025"],
+    "visual-discrimination": ["K-062"],
+    "letter-knowledge": ["K-222"],
+    "picture-vocabulary": ["K-225"],
+    "feelings": ["K-319"],
+    "picture-word-cards": ["K-347"],
+    "opposites": ["K-351"],
+    "maze-puzzles": ["K-408"],
+    "comparing-groups": ["K-641"]
+   }
+  },
+  "visual-matching": {
+   "families": ["matching", "shadow-match"],
+   "codes": {
+    "visual-discrimination": ["K-062"]
+   }
+  },
+  "picture-sort": {
+   "families": ["sorting-categories", "science-sort", "recycling"],
+   "codes": {
+    "graphing-data": ["G1-146"],
+    "articles": ["G1-292"],
+    "rhyming-words": ["G1-343"],
+    "five-senses": ["G1-357"],
+    "geometry": ["G2-241", "K-076"],
+    "visual-logic": ["G3-353"],
+    "comparing-sizes": ["K-033"],
+    "beginning-sounds": ["K-228"],
+    "phonological-awareness": ["K-234"],
+    "picture-vocabulary": ["K-235"],
+    "cutting-practice": ["K-240", "K-264"],
+    "seasons": ["K-322"],
+    "feelings": ["K-333"],
+    "digraphs": ["K-378"]
+   }
+  },
+  "sorting-categories": {
+   "families": ["picture-sort"],
+   "codes": {
+    "graphing-data": ["G1-146"],
+    "science-sort": ["G1-201", "G1-207"],
+    "five-senses": ["G1-357"],
+    "geometry": ["G2-241", "K-076"],
+    "visual-logic": ["G3-353"],
+    "picture-vocabulary": ["K-235"],
+    "cutting-practice": ["K-240", "K-264"],
+    "recycling": ["K-357"]
+   }
+  },
+  "shadow-match": {
+   "families": ["visual-matching", "tangram"],
+   "codes": {
+    "visual-discrimination": ["K-062", "K-069"]
+   }
+  },
+  "alphabet-train": {
+   "families": ["letter-knowledge", "alphabetical-order", "letter-of-the-week", "letter-tracing", "lowercase-letter-tracing", "beginning-sounds"],
+   "codes": {
+    "maze-puzzles": ["G1-426", "K-409", "K-410"],
+    "dot-to-dot": ["K-309"]
+   }
+  },
+  "letter-knowledge": {
+   "families": ["alphabet-train", "letter-of-the-week"],
+   "codes": {
+    "dot-to-dot": ["K-309"],
+    "maze-puzzles": ["K-409", "K-410"]
+   }
+  },
+  "beginning-sounds": {
+   "codes": {
+    "letter-of-the-week": ["K-317", "K-325", "K-326", "K-328"],
+    "maze-puzzles": ["K-412"]
+   }
+  },
+  "letter-tracing": {
+   "families": ["lowercase-letter-tracing"]
+  },
+  "lowercase-letter-tracing": {
+   "families": ["letter-tracing"]
+  },
+  "prepositions": {
+   "families": ["position-words"],
+   "codes": {
+    "word-classes": ["G2-869"]
+   }
+  },
+  "position-words": {
+   "families": ["prepositions"]
+  },
+  "word-guess": {
+   "families": ["word-scramble", "sound-boxes"],
+   "codes": {
+    "write-the-word": ["G1-244", "G1-258", "G1-259", "G1-260", "G1-291", "G1-301", "G1-303", "G1-304"],
+    "word-building": ["K-224", "K-231", "K-661", "K-662"]
+   }
+  },
+  "word-scramble": {
+   "families": ["word-guess"],
+   "codes": {
+    "write-the-word": ["G1-244", "G1-258", "G1-259", "G1-260", "G1-291", "G1-301", "G1-303", "G1-304"],
+    "sentence-building": ["G1-249", "G1-282", "G1-283", "G1-302"],
+    "word-building": ["K-224", "K-231"]
+   }
+  },
+  "wordsearch": {
+   "families": ["word-scramble", "crossword"],
+   "codes": {
+    "picture-vocabulary": ["K-225"],
+    "sight-words": ["K-392"]
+   }
+  },
+  "crossword": {
+   "families": ["wordsearch", "word-scramble"],
+   "codes": {
+    "write-the-word": ["G1-244", "G1-258", "G1-259", "G1-260", "G1-291", "G1-301", "G1-303", "G1-304"]
+   }
+  },
+  "find-and-count": {
+   "families": ["counting-pictures", "tally-counting"],
+   "codes": {
+    "graphing-data": ["G1-146", "K-726"],
+    "counting-frames": ["K-004", "K-018"]
+   }
+  },
+  "counting-pictures": {
+   "families": ["find-and-count", "tally-counting"],
+   "codes": {
+    "counting-frames": ["K-004", "K-018", "K-448", "K-637"]
+   }
+  },
+  "tally-counting": {
+   "families": ["chart-count"],
+   "codes": {
+    "graphing-data": ["G2-239", "G2-508"],
+    "counting-pictures": ["K-013"]
+   }
+  },
+  "counting-frames": {
+   "codes": {
+    "number-bonds": ["K-634", "K-635", "K-277"]
+   }
+  },
+  "graphing-data": {
+   "families": ["chart-count", "tally-counting"]
+  },
+  "find-objects": {
+   "families": ["visual-discrimination", "odd-one-out", "find-the-differences"],
+   "codes": {
+    "visual-matching": ["K-058"],
+    "counting-pictures": ["K-059", "K-060", "K-070"]
+   },
+   "except": ["K-768", "K-891"]
+  },
+  "treasure-hunt": {
+   "families": ["grid-coordinates", "mazes"],
+   "codes": {
+    "position-words": ["G1-782", "K-064", "K-065"],
+    "hundreds-chart-puzzles": ["G2-321", "G2-322", "G2-323"],
+    "grid-copy": ["K-299"]
+   }
+  },
+  "odd-one-out": {
+   "families": ["visual-discrimination", "find-objects"],
+   "codes": {
+    "five-senses": ["G1-359"],
+    "recycling": ["G2-348"],
+    "seasons": ["K-340"]
+   },
+   "except": ["K-768", "K-891", "K-061", "K-063", "K-069"]
+  },
+  "visual-discrimination": {
+   "families": ["odd-one-out", "find-objects", "find-the-differences"],
+   "codes": {
+    "visual-matching": ["K-057", "K-058", "K-078"]
+   }
+  },
+  "find-the-differences": {
+   "codes": {
+    "visual-discrimination": ["K-039", "K-061"]
+   }
+  },
+  "picture-arithmetic": {
+   "families": ["addition", "subtraction"],
+   "codes": {
+    "counting-frames": ["G1-105", "K-451"],
+    "counting-pictures": ["K-028"],
+    "word-problems": ["K-643"]
+   }
+  },
+  "number-bonds": {
+   "codes": {
+    "counting-frames": ["G1-106", "K-454", "K-636"]
+   }
+  },
+  "comparing-groups": {
+   "families": ["more-less"],
+   "codes": {
+    "comparing-numbers": ["K-606"]
+   }
+  },
+  "comparing-numbers": {
+   "families": ["more-less"],
+   "codes": {
+    "comparing-groups": ["G1-114"],
+    "number-lines": ["G2-840"]
+   }
+  },
+  "comparing-sizes": {
+   "families": ["big-small"],
+   "codes": {
+    "visual-discrimination": ["K-044"]
+   }
+  },
+  "number-charts": {
+   "families": ["hundreds-chart-puzzles"]
+  },
+  "hundreds-chart-puzzles": {
+   "codes": {
+    "number-charts": ["G1-129", "G1-130"]
+   }
+  },
+  "arrays-multiplication": {
+   "families": ["multiplication-tables"],
+   "codes": {
+    "number-lines": ["G3-308"],
+    "number-charts": ["G3-329"],
+    "fact-families": ["G3-369"],
+    "word-problems": ["G3-370", "G3-371", "G3-373", "G3-375", "G3-376"]
+   }
+  },
+  "multiplication-tables": {
+   "families": ["arrays-multiplication"],
+   "codes": {
+    "number-lines": ["G3-308"],
+    "number-charts": ["G3-329"],
+    "fact-families": ["G3-369"],
+    "word-problems": ["G3-371"]
+   }
+  },
+  "division-with-remainder": {
+   "codes": {
+    "number-lines": ["G3-310"],
+    "fact-families": ["G3-369"],
+    "word-problems": ["G3-372", "G3-373", "G3-374"]
+   }
+  },
+  "rounding": {
+   "codes": {
+    "number-lines": ["G2-221", "G3-323"]
+   }
+  },
+  "base-ten": {
+   "codes": {
+    "counting-frames": ["K-448", "K-637"],
+    "number-bonds": ["K-634"]
+   }
+  },
+  "odd-and-even": {
+   "codes": {
+    "counting-pictures": ["K-016"],
+    "number-charts": ["G2-218"]
+   }
+  },
+  "ordinal-numbers": {
+   "codes": {
+    "counting-pictures": ["K-030", "K-031"]
+   }
+  },
+  "calendar": {
+   "families": ["days-and-months"]
+  },
+  "days-and-months": {
+   "families": ["calendar"]
+  },
+  "fractions": {
+   "codes": {
+    "number-lines": ["G3-406", "G3-481"]
+   }
+  },
+  "symmetry": {
+   "codes": {
+    "visual-discrimination": ["K-063"],
+    "geometry": ["G2-248"],
+    "find-the-differences": ["G1-415"]
+   }
+  },
+  "geometry": {
+   "families": ["2d-shapes", "symmetry"]
+  },
+  "2d-shapes": {
+   "codes": {
+    "counting-pictures": ["K-070"],
+    "patterns": ["K-077"],
+    "visual-matching": ["K-078"],
+    "comparing-sizes": ["K-079"],
+    "visual-discrimination": ["K-080"],
+    "geometry": ["K-075", "K-076"]
+   }
+  },
+  "digraphs": {
+   "codes": {
+    "letter-of-the-week": ["G1-311"]
+   }
+  },
+  "cutting-practice": {
+   "codes": {
+    "sorting-categories": ["G1-608"]
+   }
+  }
+ }
+}

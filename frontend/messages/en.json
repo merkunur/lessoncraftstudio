@@ -1019,8 +1019,13 @@
       "heading": "Explore further",
       "pivot": "{primary} · {secondary}"
     },
+    "kinds": {
+      "count": "{n} different kinds",
+      "more": "{n, plural, one {# more like this} other {# more like this}}"
+    },
     "sort": {
       "heading": "Sort by",
+      "variety": "Mixed",
       "newest": "Newest",
       "alphaAsc": "A to Z",
       "alphaDesc": "Z to A"

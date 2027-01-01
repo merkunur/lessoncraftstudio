@@ -1,5 +1,6 @@
 import mergedTopics from '@/content/seo-merged-topics.json';
 import { prisma } from './prisma';
+import { belongsToTopic, familiesOfTopic, kindOf, varietyPicks } from './topic-kinds';
 import { Axis, levelKeyToAgeRanges, listAxisKeys, listExerciseModeKeys, exerciseTypeKeysForSubject } from './taxonomy';
 import { INTERACTIVE_EXERCISE_TYPES, INTERACTIVE_PRINTABLE_FAMILIES } from '@/config/interactive-exercise-types';
 import { INTERACTIVE_LEVEL_SET_TYPES, printOnlyCodesOf } from '@/config/interactive-level-set-types';
@@ -466,17 +467,10 @@ export async function fetchDecksForSubjectLevel(
   if (!w) return [];
   const where = { language: locale, status: 'published', contentLanguage: null, ...w };
   const take = options?.take ?? 24;
-  // A hub shows what the grade HAS: one page per worksheet type first (the indexed page of the type, else its
-  // newest), then the newest of the rest. "The newest 24" alone was 24 copies of whatever was published last
-  // (2026-11-13: 24 set copies of one word-problem page on the Grade 1 hubs). The pick reads two narrow columns
-  // of the hub's rows; the cards are then fetched by id.
-  const order = [{ indexable: 'desc' as const }, { publishedAt: 'desc' as const }, { id: 'asc' as const }];
-  const firsts = await prisma.deck.findMany({ where, select: { id: true, exerciseType: true }, orderBy: order, distinct: ['exerciseType'], take });
-  const ids = firsts.map((d) => d.id);
-  if (ids.length < take) {
-    const rest = await prisma.deck.findMany({ where: { ...where, id: { notIn: ids } }, select: { id: true }, orderBy: order, take: take - ids.length });
-    ids.push(...rest.map((d) => d.id));
-  }
+  // A hub shows what the grade HAS: one worksheet of every kind, families taking turns (lib/topic-kinds.ts). "The newest 24"
+  // alone was 24 copies of whatever was published last (2026-11-13: 24 set copies of one word-problem page on Grade 1).
+  const all = await prisma.deck.findMany({ where, select: { id: true, slug: true, exerciseType: true, exerciseMode: true, indexable: true } });
+  const ids = varietyPicks(all).picks.slice(0, take).map((r) => r.id);
   const rows = (await prisma.deck.findMany({ where: { id: { in: ids } }, select: DECK_SELECT })) as unknown as TopicDeckSummary[];
   const at = new Map(ids.map((id, i) => [id, i]));
   return rows.sort((x, y) => (at.get((x as unknown as { id: string }).id) ?? 0) - (at.get((y as unknown as { id: string }).id) ?? 0));
@@ -847,21 +841,38 @@ export const TOPIC_PAGE_SIZE = 24;
 
 /**
  * Arc 6b — sort key vocabulary for filter+sort+paginated surfaces.
- * - 'newest': publishedAt DESC + id ASC tiebreak (matches existing default)
+ * - 'variety': every kind of worksheet once, families taking turns (lib/topic-kinds.ts); the default since 2027-01-01
+ * - 'latest': publishedAt DESC + id ASC tiebreak (the default before)
  * - 'alpha-asc': slug ASC + id ASC (slug derives from title per §17.8.5;
  *   slug-alphabetic ≈ title-alphabetic for production decks)
  * - 'alpha-desc': slug DESC + id ASC
  *
- * Bare path = no `?sort` param = newest (default). `?sort=newest` issues
- * 301 to bare path (canonical-tag discipline per 6c).
+ * Bare path = no `?sort` param = variety (default). The old `?sort=newest` redirects to the bare path.
  */
-export type TopicSortKey = 'newest' | 'alpha-asc' | 'alpha-desc';
+export type TopicSortKey = 'variety' | 'latest' | 'alpha-asc' | 'alpha-desc';
 
 export function orderByForSort(sort: TopicSortKey) {
   if (sort === 'alpha-asc') return [{ slug: 'asc' as const }, { id: 'asc' as const }];
   if (sort === 'alpha-desc') return [{ slug: 'desc' as const }, { id: 'asc' as const }];
-  // 'newest' default
+  // 'latest' (and every other key)
   return [{ publishedAt: 'desc' as const }, { id: 'asc' as const }];
+}
+
+/**
+ * The worksheets an exercise-type page takes in: its own family and the kinds of other families that practise the same
+ * skill (content/topic-kinds.json). A chosen mode belongs to the page's own family, so then only that family is read; a
+ * chosen exercise type narrows the page to that family.
+ */
+function topicScope(
+  primary: Array<{ axis: Axis; axisKey: string }>,
+  secondary: Array<{ axis: Axis; axisKey: string }>,
+  modeFilter?: string,
+): { own?: string; where: Record<string, unknown>; keeps: (d: { slug: string; exerciseType: string }) => boolean } {
+  const own = primary.find((a) => a.axis === 'exercise-type')?.axisKey;
+  if (!own) return { where: {}, keeps: () => true };
+  const chosen = secondary.find((a) => a.axis === 'exercise-type')?.axisKey;
+  const families = modeFilter ? [own] : familiesOfTopic(own).filter((f) => !chosen || f === chosen);
+  return { own, where: { exerciseType: { in: families } }, keeps: (d) => belongsToTopic(own, d) };
 }
 
 /**
@@ -888,13 +899,15 @@ export async function fetchDecksForTopicWithFilters(
   options: {
     secondaryAxes?: Array<{ axis: Axis; axisKey: string }>;
     modeFilter?: string;
+    /** One kind only (`?kind=`): then all its worksheets are listed. */
+    kind?: string;
     sort?: TopicSortKey;
     page?: number;
     pageSize?: number;
   },
   locale: string
-): Promise<{ decks: TopicDeckSummary[]; totalCount: number; pageCount: number }> {
-  const sort = options.sort ?? 'newest';
+): Promise<{ decks: TopicDeckSummary[]; totalCount: number; pageCount: number; kindCount: number; kinds: Record<string, { key: string; more: number }> }> {
+  const sort = options.sort ?? 'variety';
   const page = Math.max(1, options.page ?? 1);
   const pageSize = options.pageSize ?? TOPIC_PAGE_SIZE;
 
@@ -906,7 +919,7 @@ export async function fetchDecksForTopicWithFilters(
   for (const a of allAxes) {
     let w = buildAxisWhere(a.axis, a.axisKey);
     if (!w) {
-      return { decks: [], totalCount: 0, pageCount: 0 };
+      return { decks: [], totalCount: 0, pageCount: 0, kindCount: 0, kinds: {} };
     }
     // De-orphan (Wave 5): the theme axis on the rendered grid must also surface "-vs-" pairs containing the theme.
     if (a.axis === 'theme') {
@@ -921,25 +934,39 @@ export async function fetchDecksForTopicWithFilters(
     whereFragments.push({ exerciseMode: options.modeFilter });
   }
 
+  const scope = topicScope(primaryAxes, options.secondaryAxes ?? [], options.modeFilter);
   const baseWhere = {
     language: locale,
     status: 'published', contentLanguage: null,
     ...whereFragments.reduce((acc, w) => ({ ...acc, ...w }), {}),
+    ...scope.where,
   };
 
-  const [totalCount, decks] = await Promise.all([
-    prisma.deck.count({ where: baseWhere }),
-    prisma.deck.findMany({
-      where: baseWhere,
-      select: DECK_SELECT,
-      orderBy: orderByForSort(sort),
-      skip: (page - 1) * pageSize,
-      take: pageSize,
-    }) as unknown as Promise<TopicDeckSummary[]>,
-  ]);
+  const rows = (await prisma.deck.findMany({
+    where: baseWhere,
+    select: { id: true, slug: true, exerciseType: true, exerciseMode: true, indexable: true },
+    orderBy: orderByForSort(sort),
+  })).filter((r) => scope.keeps(r) && (!options.kind || kindOf(r) === options.kind));
+  const { picks, sizes } = varietyPicks(rows, scope.own, sort !== 'variety');
+  const ordered = options.kind ? rows : picks;
+  const ids = ordered.slice((page - 1) * pageSize, page * pageSize).map((r) => r.id);
+  const found = (await prisma.deck.findMany({
+    where: { id: { in: ids } },
+    select: DECK_SELECT,
+  })) as unknown as TopicDeckSummary[];
+  const byId = new Map(found.map((d) => [d.id, d]));
+  const decks = ids.map((id) => byId.get(id)).filter((d): d is TopicDeckSummary => !!d);
 
-  const pageCount = Math.max(1, Math.ceil(totalCount / pageSize));
-  return { decks, totalCount, pageCount };
+  const totalCount = rows.length;
+  const pageCount = Math.max(1, Math.ceil(ordered.length / pageSize));
+  const shown = new Map<string, number>();
+  for (const r of ordered) shown.set(kindOf(r), (shown.get(kindOf(r)) ?? 0) + 1);
+  const kinds: Record<string, { key: string; more: number }> = {};
+  for (const r of ordered.slice((page - 1) * pageSize, page * pageSize)) {
+    const key = kindOf(r);
+    kinds[r.id] = { key, more: (sizes.get(key) ?? 0) - (shown.get(key) ?? 0) };
+  }
+  return { decks, totalCount, pageCount, kindCount: sizes.size, kinds };
 }
 
 /**
@@ -967,7 +994,8 @@ export async function getFacetCounts(
   primaryAxes: Array<{ axis: Axis; axisKey: string }>,
   activeFilters: Array<{ axis: Axis; axisKey: string }>,
   locale: string,
-  modeFilter?: string
+  modeFilter?: string,
+  kind?: string
 ): Promise<Record<Axis, Array<{ axisKey: string; count: number }>>> {
   const allAxes = [...primaryAxes, ...activeFilters];
   const whereFragments: Array<Record<string, unknown>> = [];
@@ -985,16 +1013,18 @@ export async function getFacetCounts(
     whereFragments.push({ exerciseMode: modeFilter });
   }
 
+  const scope = topicScope(primaryAxes, activeFilters, modeFilter);
   const baseWhere = {
     language: locale,
     status: 'published', contentLanguage: null,
     ...whereFragments.reduce((acc, w) => ({ ...acc, ...w }), {}),
+    ...scope.where,
   };
 
-  const decks = await prisma.deck.findMany({
+  const decks = (await prisma.deck.findMany({
     where: baseWhere,
-    select: { exerciseType: true, ageRange: true, subjectTags: true },
-  });
+    select: { slug: true, exerciseType: true, exerciseMode: true, ageRange: true, subjectTags: true },
+  })).filter((d) => scope.keeps(d) && (!kind || kindOf(d) === kind));
 
   const themeRegistry = new Set(listAxisKeys('theme'));
   const exerciseTypeRegistry = new Set(listAxisKeys('exercise-type'));

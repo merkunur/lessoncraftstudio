@@ -71,6 +71,7 @@ import MobileFilterDrawer from '@/components/catalog/MobileFilterDrawer';
 import SortDropdown from '@/components/catalog/SortDropdown';
 import ActiveFilterChips from '@/components/catalog/ActiveFilterChips';
 import EmptyDecksState from '@/components/catalog/EmptyDecksState';
+import { isKindKey } from '@/lib/topic-kinds';
 import Pagination from '@/components/catalog/Pagination';
 import { buildFilterUrl, clearFilters } from '@/components/catalog/filterUrl';
 import DeckGridClient, { TopicDeckCardData } from './DeckGridClient';
@@ -408,7 +409,7 @@ function buildCollectionSchema(
 // component level; route-handler enforces canonical-redirect for
 // default values + 404 for out-of-range / out-of-vocab inputs.
 
-const VALID_SORTS: TopicSortKey[] = ['newest', 'alpha-asc', 'alpha-desc'];
+const VALID_SORTS: TopicSortKey[] = ['variety', 'latest', 'alpha-asc', 'alpha-desc'];
 const VALID_LEVEL_KEYS = new Set(listAxisKeys('educational-level'));
 const VALID_THEME_KEYS = new Set(listAxisKeys('theme'));
 const VALID_TYPE_KEYS = new Set(listAxisKeys('exercise-type'));
@@ -420,6 +421,8 @@ interface ParsedFilters {
   theme?: string;
   type?: string;
   mode?: string;
+  /** one kind of worksheet (lib/topic-kinds.ts) */
+  kind?: string;
 }
 
 function parseSearchParams(
@@ -438,17 +441,19 @@ function parseSearchParams(
   const theme = get('theme');
   const type = get('type');
   const mode = get('mode');
+  const kind = get('kind');
 
   // Default-value canonical redirect: ?sort=newest / ?page=1 / empty values
   const sort: TopicSortKey =
     sortRaw && (VALID_SORTS as string[]).includes(sortRaw)
       ? (sortRaw as TopicSortKey)
-      : 'newest';
+      : 'variety';
   const pageNum = pageRaw ? parseInt(pageRaw, 10) : 1;
 
   // Out-of-vocab axis-keys → 404
   if (level && !VALID_LEVEL_KEYS.has(level)) return { parsed: {} as ParsedFilters, canonicalRedirect: null, notFound: true };
   if (theme && !VALID_THEME_KEYS.has(theme)) return { parsed: {} as ParsedFilters, canonicalRedirect: null, notFound: true };
+  if (kind && !isKindKey(kind)) return { parsed: {} as ParsedFilters, canonicalRedirect: null, notFound: true };
   if (type && !VALID_TYPE_KEYS.has(type)) return { parsed: {} as ParsedFilters, canonicalRedirect: null, notFound: true };
 
   // Out-of-range page → 404 (validated against pageCount post-fetch)
@@ -458,8 +463,9 @@ function parseSearchParams(
 
   // Build canonical URL — strip default values + sort params alphabetically
   const sp = new URLSearchParams();
-  if (sort !== 'newest') sp.set('sort', sort);
+  if (sort !== 'variety') sp.set('sort', sort);
   if (pageNum !== 1) sp.set('page', String(pageNum));
+  if (kind) sp.set('kind', kind);
   if (level) sp.set('level', level);
   if (mode) sp.set('mode', mode);
   if (theme) sp.set('theme', theme);
@@ -486,7 +492,7 @@ function parseSearchParams(
   const canonicalRedirect = rawCurrentUrl !== canonicalForm ? canonicalForm : null;
 
   return {
-    parsed: { sort, page: pageNum, level, theme, type, mode },
+    parsed: { sort, page: pageNum, level, theme, type, mode, kind },
     canonicalRedirect,
     notFound: false,
   };
@@ -557,17 +563,24 @@ export default async function TopicPage({
   // contract). Silently drops the filter on non-exercise-type pages.
   const modeFilter = (axis === 'exercise-type' && filters.mode) ? filters.mode : undefined;
 
-  const { decks: fetchedDecks, totalCount, pageCount } = await fetchDecksForTopicWithFilters(
+  const { decks: fetchedDecks, totalCount, pageCount, kindCount, kinds } = await fetchDecksForTopicWithFilters(
     primaryAxes,
     {
       secondaryAxes: secondaryAxes.length > 0 ? secondaryAxes : undefined,
       modeFilter,
+      kind: filters.kind,
       sort: filters.sort,
       page: filters.page,
       pageSize: TOPIC_PAGE_SIZE,
     },
     locale,
   );
+  const moreOf = (id: string): { label: string; href: string } | undefined => {
+    const k = kinds[id];
+    if (filters.kind || !k || k.more < 1) return undefined;
+    const q = new URLSearchParams(childSpString); q.delete('page'); q.set('kind', k.key);
+    return { label: t('kinds.more', { n: k.more }), href: buildFilterUrl(basePath, q) };
+  };
   const cardNames = await deckCardNames(fetchedDecks, locale);
   const decks = inSeriesOrder(fetchedDecks, cardNames);
 
@@ -575,7 +588,7 @@ export default async function TopicPage({
   if (filters.page > pageCount && pageCount > 0) notFound();
 
   // Facet counts for sidebar — reflect active filters (including mode)
-  const facetCounts = await getFacetCounts(primaryAxes, secondaryAxes, locale, modeFilter);
+  const facetCounts = await getFacetCounts(primaryAxes, secondaryAxes, locale, modeFilter, filters.kind);
 
   // Mode facet counts (only meaningful when path-bound axis is exercise-type)
   const modeFacetOptions = (axis === 'exercise-type')
@@ -586,7 +599,7 @@ export default async function TopicPage({
   const allThemes = await listAllNonEmptyThemesWithCounts(locale);
 
   // Build active-filter chip descriptors (locale-natural display labels)
-  type ChipKey = 'level' | 'theme' | 'type' | 'mode';
+  type ChipKey = 'level' | 'theme' | 'type' | 'mode' | 'kind';
   type Chip = { paramKey: ChipKey; axisKey: string; label: string };
   const activeChips: Chip[] = [];
   if (filters.level) {
@@ -604,6 +617,10 @@ export default async function TopicPage({
   if (modeFilter) {
     const name = getExerciseModeName(modeFilter, locale);
     if (name) activeChips.push({ paramKey: 'mode', axisKey: modeFilter, label: name });
+  }
+
+  if (filters.kind && decks[0]) {
+    activeChips.push({ paramKey: 'kind', axisKey: filters.kind, label: deckTitleFor(decks[0], locale).split(' — ')[0] });
   }
 
   // Build facet groups for the sidebar — exclude the path-bound axis
@@ -637,7 +654,8 @@ export default async function TopicPage({
       themeTier1Count: 12,
     });
   }
-  if (axis !== 'exercise-type') {
+  // on an exercise-type page: the other families that practise the same skill (lib/topic-kinds.ts)
+  if (axis !== 'exercise-type' || facetCounts['exercise-type'].length > 1 || filters.type) {
     const opts = facetCounts['exercise-type']
       .map(c => ({
         axisKey: c.axisKey,
@@ -662,8 +680,9 @@ export default async function TopicPage({
   // Build searchParams string for child components' URL-construction
   const childSpString = (() => {
     const out = new URLSearchParams();
-    if (filters.sort !== 'newest') out.set('sort', filters.sort);
+    if (filters.sort !== 'variety') out.set('sort', filters.sort);
     if (filters.page !== 1) out.set('page', String(filters.page));
+    if (filters.kind) out.set('kind', filters.kind);
     if (filters.level) out.set('level', filters.level);
     if (modeFilter) out.set('mode', modeFilter);
     if (filters.theme) out.set('theme', filters.theme);
@@ -810,7 +829,7 @@ export default async function TopicPage({
               : (getSingleAxisOverride(locale, axisKey)?.h1
                   ?? renderTopicTitle(locale, t, `heading.${intent}`, topicName, intent))}
           </h1>
-          <ResultCount locale={locale} count={totalCount} />
+          <ResultCount locale={locale} count={totalCount} kinds={kindCount} />
         </header>
 
         {/* the teaching system on this page: the units of the grade, or the lessons that use this worksheet type,
@@ -883,6 +902,7 @@ export default async function TopicPage({
                   const title = named?.title ?? deckTitleFor(deck, locale);
                   return {
                     detail: named?.detail,
+                    more: moreOf(deck.id),
                     id: deck.id,
                     slug: deck.slug,
                     language: deck.language,

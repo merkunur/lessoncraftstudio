@@ -1112,8 +1112,13 @@
       "heading": "Weiter entdecken",
       "pivot": "{primary} · {secondary}"
     },
+    "kinds": {
+      "count": "{n} verschiedene Arten",
+      "more": "{n, plural, one {# weiteres dieser Art} other {# weitere dieser Art}}"
+    },
     "sort": {
       "heading": "Sortieren nach",
+      "variety": "Gemischt",
       "newest": "Neueste",
       "alphaAsc": "A bis Z",
       "alphaDesc": "Z bis A"

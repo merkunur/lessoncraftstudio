@@ -969,8 +969,13 @@
       "heading": "Meer ontdekken",
       "pivot": "{primary} · {secondary}"
     },
+    "kinds": {
+      "count": "{n} verschillende soorten",
+      "more": "{n, plural, one {Nog # van deze soort} other {Nog # van deze soort}}"
+    },
     "sort": {
       "heading": "Sorteren op",
+      "variety": "Gemengd",
       "newest": "Nieuwste",
       "alphaAsc": "A tot Z",
       "alphaDesc": "Z tot A"

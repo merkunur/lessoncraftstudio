@@ -1229,8 +1229,13 @@
       "heading": "Udforsk mere",
       "pivot": "{primary} · {secondary}"
     },
+    "kinds": {
+      "count": "{n} forskellige slags",
+      "more": "{n, plural, one {# mere af samme slags} other {# mere af samme slags}}"
+    },
     "sort": {
       "heading": "Sortér efter",
+      "variety": "Blandet",
       "newest": "Nyeste",
       "alphaAsc": "A til Å",
       "alphaDesc": "Å til A"

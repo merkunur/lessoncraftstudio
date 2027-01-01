@@ -43,7 +43,7 @@ export async function fetchCrossLanguageDecks(
   targetIso: string,
   options: { type?: string; theme?: string; sort?: TopicSortKey; page?: number; pageSize?: number } = {}
 ): Promise<{ decks: TopicDeckSummary[]; totalCount: number; pageCount: number }> {
-  const sort: TopicSortKey = options.sort ?? 'newest';
+  const sort: TopicSortKey = options.sort ?? 'latest';
   const page = Math.max(1, options.page ?? 1);
   const pageSize = options.pageSize ?? TOPIC_PAGE_SIZE;
   const where: Record<string, unknown> = { language: locale, status: 'published', contentLanguage: targetIso };

@@ -174,13 +174,14 @@
    "grade": "2",
    "subject": "math",
    "metaTitle": "Addizioni e sottrazioni in colonna: classe seconda",
-   "metaDescription": "Addizioni e sottrazioni in colonna in classe seconda: {L} lezioni in {W} settimane prima senza cambio, poi con riporto e prestito, dai blocchi al quaderno.",
+   "metaDescription": "Addizioni e sottrazioni in colonna in classe seconda: {L} lezioni in {W} settimane, prima senza cambio, poi con riporto e prestito, dai blocchi al quaderno.",
    "weeks": 3,
    "points": [
     {
      "point": "2:column-method",
      "types": [
-      "G2-251"
+      "G2-255",
+      "G2-256"
      ],
      "title": "In colonna senza cambio",
      "line": "MAT.3.4"
@@ -203,10 +204,10 @@
      "line": "MAT.3.4"
     },
     {
-     "point": "2:column-method",
+     "point": "3:column-regrouping",
      "id": "addizioni-in-colonna-con-il-riporto",
      "types": [
-      "G2-255"
+      "G3-359"
      ],
      "title": "Addizioni in colonna con il riporto",
      "line": "MAT.3.4"
@@ -221,10 +222,10 @@
      "line": "MAT.3.2 MAT.3.3"
     },
     {
-     "point": "2:column-method",
-     "id": "sottrazioni-in-colonna-con-il-prestito",
+     "point": "3:column-regrouping",
+     "id": "sottrazioni-in-colonna-prestito-entro-il-100",
      "types": [
-      "G2-256"
+      "G3-360"
      ],
      "title": "Sottrazioni in colonna con il prestito",
      "line": "MAT.3.4"
@@ -432,7 +433,10 @@
      "point": "2:find-the-sorting-rule",
      "needs": "it-math-3",
      "title": "Con quale regola? Scopro il criterio",
-     "line": "MAT.3.12 MAT.3.11"
+     "line": "MAT.3.12 MAT.3.11",
+     "types": [
+      "G2-214"
+     ]
     },
     {
      "point": "2:chance-certain-possible",
@@ -451,7 +455,7 @@
    "grade": "2",
    "subject": "math",
    "metaTitle": "La moltiplicazione in classe seconda: UDA e schede",
-   "metaDescription": "La moltiplicazione in classe seconda: {L} lezioni in {W} settimane dall’addizione ripetuta agli schieramenti, con il segno × e i nomi dei numeri dell’operazione.",
+   "metaDescription": "La moltiplicazione in classe seconda: {L} lezioni in {W} settimane, dall’addizione ripetuta agli schieramenti, con il segno × e i nomi dei numeri dell’operazione.",
    "weeks": 2,
    "points": [
     {
@@ -651,7 +655,10 @@
      "point": "2:estimate-with-my-body",
      "needs": "it-math-4",
      "title": "Passi, braccia, spanne: stimo da qui",
-     "line": "MAT.3.6 MAT.3.14"
+     "line": "MAT.3.6 MAT.3.14",
+     "types": [
+      "G2-215"
+     ]
     },
     {
      "point": "2:measure-with-ruler",
@@ -868,7 +875,10 @@
      "point": "2:abacus-hundreds",
      "needs": "it-math-5",
      "title": "L’abaco con tre aste: h, da, u",
-     "line": "MAT.3.2"
+     "line": "MAT.3.2",
+     "types": [
+      "G2-280"
+     ]
     },
     {
      "point": "2:read-build-3-digit",
@@ -923,7 +933,7 @@
    "grade": "2",
    "subject": "math",
    "metaTitle": "Percorsi e coordinate in classe seconda: coding, UDA",
-   "metaDescription": "Percorsi e coordinate in classe seconda: {L} lezioni in una settimana per leggere una mappa, dare istruzioni, scrivere e correggere un programma, trovare caselle.",
+   "metaDescription": "Percorsi e coordinate in classe seconda: {L} lezioni per leggere una mappa, dare istruzioni, scrivere e correggere un programma, trovare caselle.",
    "weeks": 1,
    "points": [
     {

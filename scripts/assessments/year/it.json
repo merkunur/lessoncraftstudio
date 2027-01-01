@@ -2257,6 +2257,408 @@
    ],
    "from": "entry",
    "firstWeeks": 12
+  },
+  {
+   "id": "year-2-math-end",
+   "grade": "2",
+   "subject": "math",
+   "time": "end",
+   "slug": "prove-di-ingresso-intermedie-finali-matematica-classe-seconda",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "it2-mat-colonna",
+     "lesson": "3:column-regrouping#sottrazioni-in-colonna-prestito-entro-il-100",
+     "n": 6,
+     "title": "Sottrazioni in colonna con il prestito",
+     "type": "G3-360",
+     "rank": null,
+     "placed": "The subtraction with a loan: classe terza takes it on to 1000."
+    },
+    {
+     "unit": "it2-mat-moltiplicazione",
+     "lesson": "2:equal-groups-times#dall-addizione-alla-moltiplicazione-il-segno",
+     "n": 2,
+     "title": "Dall’addizione alla moltiplicazione: il segno ×",
+     "type": "G2-210",
+     "rank": null,
+     "placed": "Groups of the same size and their multiplication."
+    },
+    {
+     "unit": "it2-mat-tabelline",
+     "lesson": "2:tables-1-to-5-and-10-mixed",
+     "n": 7,
+     "title": "Tabelline mescolate: 2, 3, 4, 5 e 10",
+     "type": "G2-145",
+     "rank": null,
+     "placed": "The tables in a word problem."
+    },
+    {
+     "unit": "it2-mat-divisione",
+     "lesson": "3:division-sharing",
+     "n": 3,
+     "title": "Il segno : divido tutto",
+     "type": "G3-309",
+     "rank": null,
+     "placed": "The division as the way back of a table."
+    },
+    {
+     "unit": "it2-mat-oltre-100",
+     "lesson": "2:expanded-form-digit-value",
+     "n": 3,
+     "title": "Scompongo: 347 = 300 + 40 + 7",
+     "type": "G2-401",
+     "rank": null,
+     "placed": "Hundreds, tens and ones."
+    },
+    {
+     "unit": "it2-mat-misure",
+     "lesson": "2:estimate-lengths",
+     "n": 3,
+     "title": "Metro e centimetro: stimo, poi misuro",
+     "type": "G2-637",
+     "rank": null,
+     "placed": "Metres and centimetres."
+    },
+    {
+     "unit": "it2-mat-tempo",
+     "lesson": "2:time-5-min-quarter#che-ora-e",
+     "n": 4,
+     "title": "Che ora è?",
+     "type": "G2-249",
+     "rank": null,
+     "placed": "The clock in steps of five minutes."
+    },
+    {
+     "unit": "it2-mat-euro",
+     "lesson": "2:shopping-money#pago-con-le-banconote-e-controllo",
+     "n": 5,
+     "title": "Pago con le banconote e controllo il resto",
+     "type": "G2-631",
+     "rank": null,
+     "placed": "Change; it asks the subtraction in the head as well."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it2-mat-ripartiamo",
+     "lesson": "1:fluency-within-20#me-lo-ricordo-ancora-calcolo-fino",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it2-mat-calcolo-mentale",
+     "lesson": "1:bonds-to-100",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it2-mat-problemi",
+     "lesson": "2:two-step-word-problems",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it2-mat-figure",
+     "lesson": "2:lines-parallel-perpendicular",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it2-mat-dati",
+     "lesson": "2:bar-graphs",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it2-mat-percorsi",
+     "lesson": "2:routes-on-a-plan",
+     "reason": "The unit runs in the last week of the year, at the same time as the prova finale."
+    }
+   ]
+  },
+  {
+   "id": "year-2-math-middle",
+   "grade": "2",
+   "subject": "math",
+   "time": "middle",
+   "slug": "prove-di-ingresso-intermedie-finali-matematica-classe-seconda",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "it2-mat-ripartiamo",
+     "lesson": "2:hundreds-chart-moves",
+     "n": 6,
+     "title": "Salti sulla tavola del cento",
+     "type": "G2-321",
+     "rank": null,
+     "placed": "Ten more, ten less, one more, one less: the numbers to 100 as they are used in calculating."
+    },
+    {
+     "unit": "it2-mat-calcolo-mentale",
+     "lesson": "1:open-number-line#sottrazioni-a-salti-sulla-linea-vuota",
+     "n": 5,
+     "title": "Sottrazioni a salti sulla linea vuota",
+     "type": "G2-501",
+     "rank": null,
+     "placed": "Taking away in the head in the way of the child."
+    },
+    {
+     "unit": "it2-mat-colonna",
+     "lesson": "3:column-regrouping#addizioni-in-colonna-con-il-riporto",
+     "n": 4,
+     "title": "Addizioni in colonna con il riporto",
+     "type": "G3-359",
+     "rank": null,
+     "placed": "The addition with a carry."
+    },
+    {
+     "unit": "it2-mat-colonna",
+     "lesson": "3:column-regrouping#sottrazioni-in-colonna-prestito-entro-il-100",
+     "n": 6,
+     "title": "Sottrazioni in colonna con il prestito",
+     "type": "G3-360",
+     "rank": null,
+     "ruled": "The subtraction with a loan is the step that slips most.",
+     "level": 2
+    },
+    {
+     "unit": "it2-mat-problemi",
+     "lesson": "2:two-step-word-problems#problemi-con-due-operazioni",
+     "n": 5,
+     "title": "Problemi con due operazioni",
+     "type": "G2-511",
+     "rank": null,
+     "placed": "A problem in two steps."
+    },
+    {
+     "unit": "it2-mat-figure",
+     "lesson": "2:2d-attributes",
+     "n": 2,
+     "title": "Classifico le figure: lati e vertici",
+     "type": "G2-241",
+     "rank": null,
+     "placed": "Sides and vertices."
+    },
+    {
+     "unit": "it2-mat-dati",
+     "lesson": "2:bar-graphs",
+     "n": 1,
+     "title": "Dalle stanghette al grafico a colonne",
+     "type": "G2-237",
+     "rank": null,
+     "placed": "Reading a chart and calculating with it."
+    }
+   ],
+   "taughtBy": {
+    "half": 99,
+    "of": 198,
+    "units": [
+     {
+      "unit": "it2-mat-ripartiamo",
+      "lastDay": 17
+     },
+     {
+      "unit": "it2-mat-calcolo-mentale",
+      "lastDay": 34
+     },
+     {
+      "unit": "it2-mat-colonna",
+      "lastDay": 51
+     },
+     {
+      "unit": "it2-mat-problemi",
+      "lastDay": 68
+     },
+     {
+      "unit": "it2-mat-figure",
+      "lastDay": 85
+     },
+     {
+      "unit": "it2-mat-dati",
+      "lastDay": 97
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-math-beginning",
+   "grade": "2",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "prove-di-ingresso-intermedie-finali-matematica-classe-seconda",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "it1-mat-addizioni-20",
+     "lesson": "1:fluency-within-20#mi-alleno-addizioni-entro-il-20",
+     "n": 7,
+     "title": "Mi alleno: addizioni entro il 20",
+     "type": "G1-216",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:doubles-halves",
+       "n": 1,
+       "title": "Il doppio: 6 + 6, 7 + 7, 8 + 8",
+       "type": "G1-287"
+      },
+      {
+       "lesson": "1:near-doubles",
+       "n": 2,
+       "title": "Quasi doppi: 6 + 7 parte da 6 + 6",
+       "type": "G1-449"
+      },
+      {
+       "lesson": "1:fluency-within-20#prima-arrivo-a-10-poi-vado",
+       "n": 3,
+       "title": "Prima arrivo a 10, poi vado avanti",
+       "type": "G1-439"
+      },
+      {
+       "lesson": "1:fact-families#scambio-gli-addendi-3-9-e",
+       "n": 5,
+       "title": "Scambio gli addendi: 3 + 9 e 9 + 3",
+       "type": "G1-562"
+      },
+      {
+       "lesson": "1:add-three-addends",
+       "n": 6,
+       "title": "Tre numeri: cerco prima gli amici del 10",
+       "type": "G1-445"
+      }
+     ]
+    },
+    {
+     "unit": "it1-mat-sottrazioni-20",
+     "lesson": "1:fluency-within-20#mi-alleno-sottrazioni-entro-il-20",
+     "n": 8,
+     "title": "Mi alleno: sottrazioni entro il 20",
+     "type": "G1-217",
+     "rank": null,
+     "ruled": "Subtraction to 20."
+    },
+    {
+     "unit": "it1-mat-problemi-20",
+     "lesson": "1:word-problems#quale-parte-manca",
+     "n": 1,
+     "title": "Quale parte manca?",
+     "type": "G1-567",
+     "rank": null,
+     "ruled": "A problem with a part missing."
+    },
+    {
+     "unit": "it1-mat-tempo",
+     "lesson": "1:time-read#e-mezza-la-lancetta-corta-sta",
+     "n": 5,
+     "title": "E mezza: la lancetta corta sta a metà strada",
+     "type": "G1-149",
+     "rank": null,
+     "ruled": "The hour and the half hour: the quarter follows."
+    },
+    {
+     "unit": "it1-mat-numeri-100",
+     "lesson": "1:tens-and-ones#decine-e-unita",
+     "n": 3,
+     "title": "Decine e unità",
+     "type": "G1-120",
+     "rank": null,
+     "ruled": "Tens and ones."
+    },
+    {
+     "unit": "it1-mat-calcolo-100",
+     "lesson": "1:mental-math-to-100",
+     "n": 1,
+     "title": "Aggiungo e tolgo decine",
+     "type": "G1-558",
+     "rank": null,
+     "ruled": "Tens added and taken away in the head."
+    },
+    {
+     "unit": "it1-mat-euro",
+     "lesson": "1:coins",
+     "n": 1,
+     "title": "Riconosco le monete e le conto",
+     "type": "G1-228",
+     "rank": null,
+     "ruled": "The value of the coins."
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "it1-mat-sottrazioni-20",
+     "lesson": "1:fluency-within-20#mi-alleno-sottrazioni-entro-il-20",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-mat-problemi-20",
+     "lesson": "1:word-problems#quale-parte-manca",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-mat-misure",
+     "lesson": "1:measure-length-units#misuro-senza-spazi-e-senza-sovrapposizioni",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-mat-tempo",
+     "lesson": "1:days-months-seasons",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-mat-numeri-100",
+     "lesson": "1:hundreds-chart",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-mat-calcolo-100",
+     "lesson": "1:mental-math-to-100",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-mat-euro",
+     "lesson": "1:coins",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "it1-mat-dati-caso",
+     "lesson": "2:chance-certain-possible#certo-possibile-impossibile",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "it1-mat-numeri-0-10",
+     "lesson": "1:compare-order-two-digit",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    },
+    {
+     "unit": "it1-mat-amici-del-10",
+     "lesson": "K:number-bonds-k#scompongo-il-5-e-il-6",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    },
+    {
+     "unit": "it1-mat-piu-meno-10",
+     "lesson": "1:fluency-within-20",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    },
+    {
+     "unit": "it1-mat-problemi-10",
+     "lesson": "1:stories-for-number-sentences",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    },
+    {
+     "unit": "it1-mat-spazio-linee",
+     "lesson": "1:position-words-in-pictures",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    },
+    {
+     "unit": "it1-mat-figure",
+     "lesson": "1:shape-attributes",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    },
+    {
+     "unit": "it1-mat-decina-20",
+     "lesson": "1:abacus-tens-ones",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    }
+   ]
   }
  ],
  "rulings": {
@@ -3371,6 +3773,223 @@
      "unit": "it1-soc-italia",
      "lesson": "1:flag-and-national-symbols",
      "reason": "The flag."
+    }
+   ]
+  },
+  "year-2-math-beginning": {
+   "drop": [
+    {
+     "unit": "it1-mat-numeri-0-10",
+     "lesson": "1:compare-order-two-digit",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    },
+    {
+     "unit": "it1-mat-amici-del-10",
+     "lesson": "K:number-bonds-k#scompongo-il-5-e-il-6",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    },
+    {
+     "unit": "it1-mat-piu-meno-10",
+     "lesson": "1:fluency-within-20",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    },
+    {
+     "unit": "it1-mat-problemi-10",
+     "lesson": "1:stories-for-number-sentences",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    },
+    {
+     "unit": "it1-mat-spazio-linee",
+     "lesson": "1:position-words-in-pictures",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    },
+    {
+     "unit": "it1-mat-figure",
+     "lesson": "1:shape-attributes",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    },
+    {
+     "unit": "it1-mat-decina-20",
+     "lesson": "1:abacus-tens-ones",
+     "reason": "The prova d’ingresso asks what the first months of classe seconda build on; this skill comes back in a unit of its own, or the calculation to 20 needs it."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it1-mat-sottrazioni-20",
+     "lesson": "1:fluency-within-20#mi-alleno-sottrazioni-entro-il-20",
+     "reason": "Subtraction to 20."
+    },
+    {
+     "unit": "it1-mat-problemi-20",
+     "lesson": "1:word-problems#quale-parte-manca",
+     "reason": "A problem with a part missing."
+    },
+    {
+     "unit": "it1-mat-tempo",
+     "lesson": "1:time-read#e-mezza-la-lancetta-corta-sta",
+     "reason": "The hour and the half hour: the quarter follows."
+    },
+    {
+     "unit": "it1-mat-numeri-100",
+     "lesson": "1:tens-and-ones#decine-e-unita",
+     "reason": "Tens and ones."
+    },
+    {
+     "unit": "it1-mat-calcolo-100",
+     "lesson": "1:mental-math-to-100",
+     "reason": "Tens added and taken away in the head."
+    },
+    {
+     "unit": "it1-mat-euro",
+     "lesson": "1:coins",
+     "reason": "The value of the coins."
+    }
+   ]
+  },
+  "year-2-math-middle": {
+   "place": [
+    {
+     "unit": "it2-mat-ripartiamo",
+     "lessons": [
+      "2:hundreds-chart-moves"
+     ],
+     "reason": "Ten more, ten less, one more, one less: the numbers to 100 as they are used in calculating."
+    },
+    {
+     "unit": "it2-mat-calcolo-mentale",
+     "lessons": [
+      "1:open-number-line#sottrazioni-a-salti-sulla-linea-vuota"
+     ],
+     "reason": "Taking away in the head in the way of the child."
+    },
+    {
+     "unit": "it2-mat-colonna",
+     "lessons": [
+      "3:column-regrouping#addizioni-in-colonna-con-il-riporto"
+     ],
+     "reason": "The addition with a carry."
+    },
+    {
+     "unit": "it2-mat-problemi",
+     "lessons": [
+      "2:two-step-word-problems#problemi-con-due-operazioni"
+     ],
+     "reason": "A problem in two steps."
+    },
+    {
+     "unit": "it2-mat-figure",
+     "lessons": [
+      "2:2d-attributes"
+     ],
+     "reason": "Sides and vertices."
+    },
+    {
+     "unit": "it2-mat-dati",
+     "lessons": [
+      "2:bar-graphs"
+     ],
+     "reason": "Reading a chart and calculating with it."
+    }
+   ],
+   "add": [
+    {
+     "unit": "it2-mat-colonna",
+     "lesson": "3:column-regrouping#sottrazioni-in-colonna-prestito-entro-il-100",
+     "level": 2,
+     "reason": "The subtraction with a loan is the step that slips most."
+    }
+   ]
+  },
+  "year-2-math-end": {
+   "drop": [
+    {
+     "unit": "it2-mat-ripartiamo",
+     "lesson": "1:fluency-within-20#me-lo-ricordo-ancora-calcolo-fino",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it2-mat-calcolo-mentale",
+     "lesson": "1:bonds-to-100",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it2-mat-problemi",
+     "lesson": "2:two-step-word-problems",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it2-mat-figure",
+     "lesson": "2:lines-parallel-perpendicular",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it2-mat-dati",
+     "lesson": "2:bar-graphs",
+     "reason": "The prova intermedia asks this unit; the prova finale asks where the class stands in June."
+    },
+    {
+     "unit": "it2-mat-percorsi",
+     "lesson": "2:routes-on-a-plan",
+     "reason": "The unit runs in the last week of the year, at the same time as the prova finale."
+    }
+   ],
+   "place": [
+    {
+     "unit": "it2-mat-colonna",
+     "lessons": [
+      "3:column-regrouping#sottrazioni-in-colonna-prestito-entro-il-100"
+     ],
+     "reason": "The subtraction with a loan: classe terza takes it on to 1000."
+    },
+    {
+     "unit": "it2-mat-moltiplicazione",
+     "lessons": [
+      "2:equal-groups-times#dall-addizione-alla-moltiplicazione-il-segno"
+     ],
+     "reason": "Groups of the same size and their multiplication."
+    },
+    {
+     "unit": "it2-mat-tabelline",
+     "lessons": [
+      "2:tables-1-to-5-and-10-mixed"
+     ],
+     "reason": "The tables in a word problem."
+    },
+    {
+     "unit": "it2-mat-divisione",
+     "lessons": [
+      "3:division-sharing"
+     ],
+     "reason": "The division as the way back of a table."
+    },
+    {
+     "unit": "it2-mat-oltre-100",
+     "lessons": [
+      "2:expanded-form-digit-value"
+     ],
+     "reason": "Hundreds, tens and ones."
+    },
+    {
+     "unit": "it2-mat-misure",
+     "lessons": [
+      "2:estimate-lengths"
+     ],
+     "reason": "Metres and centimetres."
+    },
+    {
+     "unit": "it2-mat-tempo",
+     "lessons": [
+      "2:time-5-min-quarter#che-ora-e"
+     ],
+     "reason": "The clock in steps of five minutes."
+    },
+    {
+     "unit": "it2-mat-euro",
+     "lessons": [
+      "2:shopping-money#pago-con-le-banconote-e-controllo"
+     ],
+     "reason": "Change; it asks the subtraction in the head as well."
     }
    ]
   }

@@ -1,0 +1,108 @@
+{
+ "$comment": "What the unit check of ragionamento in classe seconda takes (it-units-math-2, 2027-01-01). Written by stage-p/tools-units/checks-list.js.",
+ "listenMark": "^it2-senza-ascolto$",
+ "pickCards": {
+  "it2-rag-prova|G2-319": {
+   "A": [
+    "^(?=.*Che\\s*animale\\s*ha\\s*Leo\\?)(?=.*Un\\s*animale\\s*per\\s*ciascuno:\\s*cane,\\s*gatto,\\s*coniglio\\.\\s*Amina\\s*ha\\s*il\\s*gatto\\.\\s*Leo\\s*non\\s*ha\\s*il\\s*cane\\.).*→\\s*il\\s*coniglio$",
+    "^(?=.*Chi\\s*ha\\s*la\\s*palla\\?)(?=.*Un\\s*gioco\\s*per\\s*ciascuno:\\s*palla,\\s*treno,\\s*aquilone\\.\\s*Nadia\\s*ha\\s*il\\s*treno\\.\\s*Elia\\s*non\\s*ha\\s*la\\s*palla\\.\\s*Anche\\s*Tommaso\\s*ha\\s*un\\s*gioco\\.).*→\\s*Tommaso$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*frutto\\s*ha\\s*Greta\\?)(?=.*Un\\s*frutto\\s*per\\s*ciascuno:\\s*mela,\\s*pera,\\s*banana\\.\\s*Omar\\s*ha\\s*la\\s*banana\\.\\s*Greta\\s*non\\s*ha\\s*la\\s*pera\\.).*→\\s*la\\s*mela$",
+    "^(?=.*Chi\\s*ha\\s*il\\s*robot\\?)(?=.*Un\\s*gioco\\s*per\\s*ciascuno:\\s*robot,\\s*bambola,\\s*trottola\\.\\s*Viola\\s*ha\\s*la\\s*bambola\\.\\s*Samira\\s*non\\s*ha\\s*il\\s*robot\\.\\s*Anche\\s*Pietro\\s*ha\\s*un\\s*gioco\\.).*→\\s*Pietro$"
+   ]
+  },
+  "it2-rag-prova|G2-344": {
+   "A": [
+    "^(?=.*Che\\s*sport\\s*fa\\s*Amina\\?)(?=.*Tre\\s*sport,\\s*uno\\s*per\\s*ciascuno:\\s*nuoto,\\s*calcio,\\s*danza\\.\\s*Nadia\\s*fa\\s*nuoto\\s*oppure\\s*calcio\\.\\s*Leo\\s*fa\\s*calcio\\.\\s*Anche\\s*Amina\\s*fa\\s*uno\\s*sport\\.).*→\\s*danza$",
+    "^(?=.*Che\\s*colore\\s*sceglie\\s*Omar\\?)(?=.*Tre\\s*colori,\\s*uno\\s*per\\s*ciascuno:\\s*rosso,\\s*verde,\\s*giallo\\.\\s*Omar\\s*sceglie\\s*il\\s*verde\\s*oppure\\s*il\\s*giallo\\.\\s*Sofia\\s*sceglie\\s*il\\s*verde\\.).*→\\s*giallo$"
+   ],
+   "B": [
+    "^(?=.*Che\\s*strumento\\s*suona\\s*Pietro\\?)(?=.*Tre\\s*strumenti,\\s*uno\\s*per\\s*ciascuno:\\s*flauto,\\s*tamburo,\\s*chitarra\\.\\s*Elia\\s*suona\\s*il\\s*flauto\\s*oppure\\s*il\\s*tamburo\\.\\s*Greta\\s*suona\\s*il\\s*tamburo\\.\\s*Anche\\s*Pietro\\s*suona\\.).*→\\s*chitarra$",
+    "^(?=.*Che\\s*gusto\\s*prende\\s*Viola\\?)(?=.*Tre\\s*gusti,\\s*uno\\s*per\\s*ciascuno:\\s*limone,\\s*fragola,\\s*menta\\.\\s*Viola\\s*prende\\s*il\\s*limone\\s*oppure\\s*la\\s*menta\\.\\s*Samira\\s*prende\\s*il\\s*limone\\.).*→\\s*menta$"
+   ]
+  },
+  "it2-rag-prova|G2-345": {
+   "A": [
+    "^(?=.*Il\\s*tè\\s*è\\s*di\\s*Leo\\.\\s*È\\s*vero\\s*o\\s*falso\\?).*→\\s*vero$",
+    "^(?=.*Nadia\\s*prende\\s*il\\s*latte\\.\\s*È\\s*vero\\s*o\\s*falso\\?).*→\\s*falso$"
+   ],
+   "B": [
+    "^(?=.*La\\s*bici\\s*è\\s*di\\s*Greta\\.\\s*È\\s*vero\\s*o\\s*falso\\?).*→\\s*falso$",
+    "^(?=.*Pietro\\s*usa\\s*i\\s*pattini\\.\\s*È\\s*vero\\s*o\\s*falso\\?).*→\\s*vero$"
+   ]
+  },
+  "it2-rag-prova|G2-943": {
+   "A": [
+    "^(?=.*Quanti\\s*modi\\s*diversi\\s*ci\\s*sono\\?)(?=.*Hai\\s*2\\s*berretti\\s*e\\s*4\\s*sciarpe\\.\\s*Metti\\s*un\\s*berretto\\s*e\\s*una\\s*sciarpa\\.).*→\\s*8$",
+    "^(?=.*Quale\\s*combinazione\\s*manca\\?)(?=.*Pane:\\s*B\\s*=\\s*bianco,\\s*I\\s*=\\s*integrale\\.\\s*Dentro:\\s*F\\s*=\\s*formaggio,\\s*P\\s*=\\s*pomodoro,\\s*T\\s*=\\s*tonno\\.\\s*Elenco:\\s*BF,\\s*IT,\\s*BP,\\s*IF,\\s*BT\\.).*→\\s*IP$"
+   ],
+   "B": [
+    "^(?=.*Quanti\\s*modi\\s*diversi\\s*ci\\s*sono\\?)(?=.*Hai\\s*3\\s*magliette\\s*e\\s*3\\s*gonne\\.\\s*Metti\\s*una\\s*maglietta\\s*e\\s*una\\s*gonna\\.).*→\\s*9$",
+    "^(?=.*Quale\\s*combinazione\\s*manca\\?)(?=.*Carta:\\s*R\\s*=\\s*rossa,\\s*V\\s*=\\s*verde\\.\\s*Nastro:\\s*A\\s*=\\s*argento,\\s*B\\s*=\\s*bianco,\\s*O\\s*=\\s*oro\\.\\s*Elenco:\\s*RO,\\s*VA,\\s*RB,\\s*VO,\\s*RA\\.).*→\\s*VB$"
+   ]
+  },
+  "it2-rag-prova|G2-002": {
+   "A": [
+    "^(?=.*Quante\\s*sono\\s*le\\s*pecore\\?)(?=.*Nel\\s*recinto\\s*ci\\s*sono\\s*6\\s*animali,\\s*galline\\s*e\\s*pecore\\.\\s*In\\s*tutto\\s*hanno\\s*16\\s*zampe\\.).*→\\s*2$",
+    "^(?=.*Quante\\s*sono\\s*le\\s*monete\\s*da\\s*2\\s*€\\?)(?=.*Nel\\s*barattolo\\s*ci\\s*sono\\s*6\\s*monete,\\s*da\\s*1\\s*€\\s*e\\s*da\\s*2\\s*€\\.\\s*In\\s*tutto\\s*sono\\s*10\\s*€\\.).*→\\s*4$"
+   ],
+   "B": [
+    "^(?=.*Quante\\s*sono\\s*le\\s*capre\\?)(?=.*Nel\\s*cortile\\s*ci\\s*sono\\s*6\\s*animali,\\s*oche\\s*e\\s*capre\\.\\s*In\\s*tutto\\s*hanno\\s*18\\s*zampe\\.).*→\\s*3$",
+    "^(?=.*Quante\\s*sono\\s*le\\s*monete\\s*da\\s*2\\s*€\\?)(?=.*Nella\\s*scatola\\s*ci\\s*sono\\s*7\\s*monete,\\s*da\\s*1\\s*€\\s*e\\s*da\\s*2\\s*€\\.\\s*In\\s*tutto\\s*sono\\s*12\\s*€\\.).*→\\s*5$"
+   ]
+  }
+ },
+ "units": {
+  "it2-rag-prova": {
+   "instruction": {
+    "G2-319": "Leggi tutti gli indizi prima di rispondere.",
+    "G2-344": "Leggi tutti gli indizi. Cerchia la risposta.",
+    "G2-345": "La griglia è già completa. Leggila e cerchia.",
+    "G2-943": "Procedi con ordine, una riga alla volta.",
+    "G2-002": "Prova, controlla tutti e due i numeri, poi correggi."
+   },
+   "take": {
+    "G2-319": 2,
+    "G2-344": 2,
+    "G2-345": 2,
+    "G2-943": 2,
+    "G2-002": 2
+   },
+   "seeds": {
+    "G2-319": 3,
+    "G2-344": 3,
+    "G2-345": 3,
+    "G2-943": 3,
+    "G2-002": 3
+   },
+   "kindOnly": {
+    "G2-319": "fk",
+    "G2-344": "fk",
+    "G2-345": "fk",
+    "G2-943": "fk",
+    "G2-002": "fk"
+   },
+   "keyAttr": {
+    "G2-319": "mk",
+    "G2-344": "mk",
+    "G2-345": "mk",
+    "G2-943": "mk",
+    "G2-002": "mk"
+   },
+   "shapesOk": [
+    "G2-319",
+    "G2-344",
+    "G2-345",
+    "G2-943",
+    "G2-002"
+   ],
+   "dropType": {}
+  }
+ },
+ "drop": {
+  "it2-rag-prova": {
+   "2:find-differences": "[units-math-2] Looking for differences needs two large pictures; the lesson does it with the sheets."
+  }
+ }
+}

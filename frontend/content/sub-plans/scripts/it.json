@@ -327,6 +327,11 @@
      "say": "«Leggete il numero e dite il suo nome a bassa voce. Sotto ci sono tre parole: leggetele tutte, poi cerchiate quella giusta.»",
      "first": "Scrivi alla lavagna 6 e 16 e, sotto, le parole «sedici» e «sei» in ordine sparso. La classe le legge con te e le unisce ai numeri. In che cosa si assomigliano? Dove cambiano?",
      "stuck": "Dite il numero piano, sillaba per sillaba, e cercate la parola che comincia con lo stesso suono. Poi si legge fino in fondo, perché due parole possono cominciare uguali."
+    },
+    "G1-210": {
+     "say": "«Leggete il numero in cifre, poi le parole vicino. Una sola è quella giusta. Leggete ogni parola fino in fondo, perché molte cominciano nello stesso modo.»",
+     "first": "Di’ «trentacinque» e «cinquantatré». Quale comincia con il tre? Scrivi tutti e due i numeri in cifre e in lettere. Sono fatti con le stesse cifre: che cosa è cambiato?",
+     "stuck": "La parola si divide in due con una lineetta: prima le decine, poi le unità. Ogni pezzo si confronta con la sua cifra."
     }
    }
   },
@@ -444,6 +449,23 @@
      "say": "«Sono tutte addizioni. Guardate i numeri: c’è un doppio? C’è un amico del 10? C’è il 10 già pronto? Scegliete la strada che vi piace e scrivete il risultato.»",
      "first": "Scrivi 8 + 6 alla lavagna e lascia un momento di silenzio. Tre bambini raccontano come hanno fatto. Scrivi le tre strade una sotto l’altra: arrivano tutte a 14.",
      "stuck": "Dal numero più grande si va avanti contando l’altro sulle dita. Se il risultato non torna, si prova a fermarsi al 10: quanti ne restano ancora?"
+    },
+    "G1-561": {
+     "say": "«In ogni riquadro ci sono due calcoli: uno piccolo e uno grande. Fate prima quello piccolo, che è facile. Vi serve subito per quello sotto.»",
+     "first": "5 + 2, e sotto 15 + 2. Che cosa è rimasto uguale? Che cosa è arrivato in più? La classe spiega, tu aggiungi solo la parola: «una decina». Lo stesso vale per 8 − 6 e 18 − 6.",
+     "stuck": "Si copre con il dito la decina del numero grande. Il calcolo che resta è quello di sopra."
+    }
+   },
+   "byPack": {
+    "itmat2-settimana-1": {
+     "say": "«Solo addizioni, e ogni addizione ha la sua scorciatoia: un doppio, un amico del 10, un 10 già pronto. Trovatela, calcolate e scrivete il risultato.»",
+     "first": "Parti da 8 + 7. Un minuto per pensare, senza alzare la mano. Poi tre bambini raccontano tre strade diverse, e tu le scrivi una accanto all’altra: arrivano tutte a 15.",
+     "stuck": "Si tiene in testa il numero più grande e si aggiunge l’altro un pezzo per volta. Il 10 è un buon posto per fermarsi."
+    },
+    "itmat2-settimana-5": {
+     "say": "«Sono addizioni che conoscete già. Oggi provate a farle senza dita: per ognuna pensate prima a come la volete fare, poi scrivete.»",
+     "first": "Scrivi 4 + 8. Si può girare? Si può passare dal 10? Se l’8 fosse un 10, quanto farebbe? Ogni gruppo di banchi prova una di queste vie e la racconta agli altri: il 12 deve uscire sempre.",
+     "stuck": "Girare l’addizione la rende spesso più facile: si parte dal numero maggiore. Chi si blocca salta un riquadro e ci torna dopo."
     }
    }
   },
@@ -458,6 +480,13 @@
      "say": "«In ogni operazione manca qualcosa: a volte in mezzo, a volte all’inizio, a volte il risultato. Prima guardate che cosa manca. Poi calcolate e rileggete tutto.»",
      "first": "Scrivi 6 + ▢ = 13. Raccogli due modi per trovarlo: contare da 6 in avanti oppure pensare a 13 − 6. Poi scrivi ▢ − 5 = 7 e chiedi: il numero nascosto sarà più grande o più piccolo di 7?",
      "stuck": "Si scrive un numero a matita e si prova. È troppo? È poco? Dopo due prove il numero giusto è vicino."
+    }
+   },
+   "byPack": {
+    "itmat2-settimana-6": {
+     "say": "«In ogni calcolo è sparito un numero. Può mancare davanti, in mezzo o alla fine: guardate bene dove, prima di contare. Poi rileggete tutto per vedere se torna.»",
+     "first": "Scrivi 3 + ▢ = 11 e poi ▢ − 4 = 6. In quale dei due il numero nascosto è più grande di tutti gli altri? Fate la prova mettendolo al suo posto.",
+     "stuck": "Una linea da 0 a 20 sul quaderno aiuta: si segnano i due numeri che si conoscono e si contano i passi tra l’uno e l’altro."
     }
    }
   },
@@ -491,6 +520,11 @@
      "say": "«Qui le figure non ci sono: ci pensate voi, con la testa o con dei puntini. Leggete se si cerca il doppio o la metà e scrivete i numeri.»",
      "first": "Di’ un numero, per esempio 9. Chi è seduto vicino alla finestra pensa al doppio, gli altri controllano con le dita di due bambini. Poi di’ 18 e chiedi la metà: che cosa scoprite?",
      "stuck": "I puntini si disegnano in due file uguali. Per il doppio si contano tutti, per la metà se ne conta una sola."
+    },
+    "G1-451": {
+     "say": "«Ecco due macchine. Nella prima entra un numero ed esce il doppio, nella seconda esce la metà. Seguite la freccia e guardate bene da che parte sta il riquadro vuoto.»",
+     "first": "Fai la macchina con le mani: un bambino ti dice «dieci», tu giri una manovella immaginaria e rispondi «venti». Che macchina sei? Poi diventi quella della metà, ed esce «dieci». Quale numero era entrato?",
+     "stuck": "Quando manca il numero che entra, si torna indietro lungo la freccia: per il doppio si cerca la metà, per la metà si cerca il doppio."
     }
    }
   },
@@ -501,6 +535,13 @@
      "first": "Scrivi 6 + 9 + 4. Chi vede due amici? Unisci 6 e 4 con un arco e scrivi 10. Poi 10 + 9. E se cominciassimo da 6 + 9? Il risultato è lo stesso, la strada è più lunga.",
      "stuck": "Si cerchiano i due numeri che fanno 10 e si barra il terzo quando è stato aggiunto. Se non si vedono, si prova con le dita: quanti mancano al primo per arrivare a 10?"
     }
+   },
+   "byPack": {
+    "itmat2-settimana-4": {
+     "say": "«Tre numeri, un solo risultato. Cercate prima i due che stanno bene insieme, poi aggiungete il terzo. L’ordine lo scegliete voi.»",
+     "first": "4 + 8 + 6: quali due fanno 10? Collegali con un arco. Resta l’8, e il conto è finito. Chi ha cominciato dai primi due arriva allo stesso numero, solo con più fatica.",
+     "stuck": "Si cerchiano i due numeri che fanno 10 e si barra il terzo quando è stato aggiunto. Se non si vedono, conviene partire dal più grande."
+    }
    }
   },
   "1:mental-math-to-100": {
@@ -509,6 +550,21 @@
      "say": "«Guardate il segno: le decine si aggiungono o si tolgono? Guardate bene quante sono, e che cosa resta com’era.»",
      "first": "Scrivi 54 + 20. A quante decine arriva il 5? E il 4, che cosa fa? Prova poi con 54 − 20. I bambini lo dicono a parole: «Cinquantaquattro, sessantaquattro, settantaquattro».",
      "stuck": "Sulla tavola del cento ogni decina è un passo in giù o in su, sempre nella stessa colonna. Il dito cammina, la voce conta."
+    },
+    "G2-504": {
+     "say": "«Spezzate i numeri: le decine con le decine, le unità con le unità. Poi mettete insieme i due risultati. I posti da riempire vi fanno vedere la strada.»",
+     "first": "Scrivi 34 e 25 uno accanto all’altro. Un bambino sottolinea le decine, un altro fa un puntino sotto le unità. Quante decine in tutto? Quante unità? E adesso insieme?",
+     "stuck": "Un cerchio intorno alle decine e una riga sotto le unità: si vede subito quali numeri vanno sommati per primi."
+    },
+    "G1-557": {
+     "say": "«Il primo salto arriva alla decina che viene dopo. Con il secondo salto fate quello che resta. La linea sotto al calcolo vi fa vedere dove siete.»",
+     "first": "Partiamo da 58 e aggiungiamo 5. Quanto manca alla decina? Due. E di quel 5 quanto resta ancora? Un bambino fa i due salti nell’aria mentre la classe dice i numeri.",
+     "stuck": "Si scrive sopra il secondo numero in quali due parti si divide. La prima parte è sempre quella che completa la decina."
+    },
+    "G1-446": {
+     "say": "«Qui si calcola solo con la testa. Prima di scrivere chiedetevi: cambiano le decine, le unità o tutte e due? Ogni strada va bene, se sapete raccontarla.»",
+     "first": "Di’ 62 + 30. Mano aperta se cambiano le decine, un dito se cambiano le unità. Poi di’ 38 + 5: che cosa succede questa volta? Due bambini raccontano come hanno fatto.",
+     "stuck": "Quando si passa la decina, ci si ferma un momento sul numero tondo e poi si va avanti. Va bene anche scriverlo piccolo accanto."
     }
    },
    "byPage": {
@@ -894,7 +950,7 @@
     "G1-415": {
      "say": "«Il secondo disegno è come davanti a uno specchio: quello che era a destra è a sinistra, e va bene così. Cerchiate solo quello che è davvero cambiato.»",
      "first": "Mettiti di fronte a un bambino: «Fai come lo specchio». Alza la tua mano destra: quale alza lui? Poi piegate un foglio e aprite: i due lati si guardano.",
-     "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si guarda in controluce."
+     "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si tiene alto verso la luce, restando al proprio posto."
     },
     "G1-412": {
      "say": "«Ci sono due coppie di disegni. Per ogni coppia guardate sopra e sotto, trovate che cosa è cambiato e fate una crocetta per ogni differenza.»",
@@ -905,6 +961,18 @@
      "say": "«Trovate le differenze e cerchiatele. Poi leggete le parole sotto: segnate solo quelle delle cose che sono cambiate. Alcune parole stanno lì per confondervi.»",
      "first": "Metti sulla cattedra un libro, una gomma e una penna. La classe chiude gli occhi e tu ne sposti una. Scrivi alla lavagna i tre nomi: quale si segna?",
      "stuck": "L’alunno dice ad alta voce il nome della cosa cambiata e ne cerca la prima sillaba tra le parole. Se una parola è difficile, la leggete insieme."
+    }
+   },
+   "byPack": {
+    "itmat2-settimana-31": {
+     "say": "«Il disegno di sotto è rovesciato, come se ci fosse uno specchio in mezzo: destra e sinistra si scambiano, e questo non è un errore. Cercate solo le cose che sono cambiate davvero.»",
+     "first": "Alza il braccio destro e chiedi alla classe di fare lo specchio, restando al banco. Quale braccio si alza? Poi disegna alla lavagna una freccia che guarda la porta: com’è la sua immagine allo specchio?",
+     "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si tiene alto verso la luce, restando al proprio posto."
+    },
+    "itmat2-settimana-34": {
+     "say": "«Il disegno di sotto è rovesciato, come se ci fosse uno specchio in mezzo: destra e sinistra si scambiano, e questo non è un errore. Cercate solo le cose che sono cambiate davvero.»",
+     "first": "Alza il braccio destro e chiedi alla classe di fare lo specchio, restando al banco. Quale braccio si alza? Poi disegna alla lavagna una freccia che guarda la porta: com’è la sua immagine allo specchio?",
+     "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si tiene alto verso la luce, restando al proprio posto."
     }
    }
   },
@@ -949,6 +1017,11 @@
      "say": "«Qui si salta: 2, 4, 6… sempre due in più. Partite dal punto arancione e unite solo questi numeri, fino all’ultimo della striscia.»",
      "first": "Contate da 1 a 12: i numeri dispari sottovoce, i pari forte. Adesso solo quelli forti. Sono i numeri del disegno.",
      "stuck": "Tra un numero e l’altro si dice in silenzio quello che si salta: «quattro, (cinque), sei». Anche la striscia in fondo al foglio aiuta."
+    },
+    "G1-123": {
+     "say": "«Si conta saltando: a ogni passo dieci in più. Guardate che cosa cambia da un numero all’altro e che cosa resta fermo. Poi riempite i posti vuoti.»",
+     "first": "La classe conta a saltelli con la voce: «quattro, quattordici, ventiquattro…» fino a dove riesce. Poi tu salti un numero apposta. Chi se ne accorge?",
+     "stuck": "Due numeri vicini bastano. Si guarda quello che c’è prima del posto vuoto e si aggiunge una decina sola."
     }
    }
   },
@@ -3918,6 +3991,326 @@
      "say": "«Il sole scalda e il ghiaccio si scioglie. Quale riparo lo tiene intero più a lungo? Oggi colorate che cosa pensate voi.»",
      "first": "Chiedi che cosa si fa a mezzogiorno, in estate, quando la panchina scotta. Poi leggi i nomi dei ripari del foglio, uno alla volta, e ogni bambino dice la sua idea a chi gli siede vicino. Non si dice ancora chi ha ragione.",
      "stuck": "Il bambino pensa di stare lui sotto quel riparo, al sole. Starebbe fresco? L’idea si può anche cambiare: la prova si fa fuori, con il ghiaccio vero, quando c’è il sole."
+    }
+   }
+  },
+  "1:secret-code": {
+   "byType": {
+    "G1-540": {
+     "say": "«Oggi siete agenti segreti. In alto c’è la chiave: sopra le lettere, sotto i numeri. Cercate un numero, trovate la sua lettera e scrivetela nella casella.»",
+     "first": "Alla lavagna vanno i numeri 3, 1, 17, 1. Un gruppo cerca il primo, un gruppo il secondo… Che parola esce? Adesso a rovescio: con quali numeri si scrive «sì»?",
+     "stuck": "Un righello appoggiato sotto la chiave tiene il segno. Conviene scrivere subito ogni lettera, prima di cercare la seguente."
+    }
+   }
+  },
+  "2:find-differences": {
+   "byType": {
+    "G2-389": {
+     "say": "«I due disegni sembrano uguali, ma tre cose sono cambiate. Prima cerchiatele. Poi scrivete una frase per ognuna: le parole che servono sono nei due riquadri.»",
+     "first": "Mostra due fogli: su uno c’è un sole grande, sull’altro un sole piccolo e una nuvola in più. La classe trova le differenze e prova a dirle con una frase intera: «Nell’immagine 2 il sole…»",
+     "stuck": "Per la frase si prende una parola dal primo riquadro e un pezzo dal secondo. Si legge tutto a bassa voce: se suona bene, si scrive."
+    }
+   }
+  },
+  "2:symmetry-complete": {
+   "byType": {
+    "G1-432": {
+     "say": "«Metà del disegno c’è già, l’altra metà è solo tratteggiata. Ripassatela con calma. Alla fine le due parti devono essere come due ali della stessa farfalla.»",
+     "first": "Piega un foglio, ritaglia o strappa mezzo cuore lungo la piega e aprilo piano. Che cosa si vede? Dov’è la linea che divide le due parti? Chi trova in aula un’altra cosa fatta così?",
+     "stuck": "Si gira il foglio finché la mano sta comoda e si fanno tratti corti, uno dopo l’altro. Una linea un po’ storta va benissimo."
+    }
+   }
+  },
+  "2:flat-or-solid": {
+   "byType": {
+    "G2-244": {
+     "say": "«Alcune figure sono piatte come un foglio, altre si potrebbero prendere in mano. Tirate una linea da ogni figura al suo riquadro: a sinistra le figure piane, a destra i solidi.»",
+     "first": "Tieni in mano un libro e un foglio. Quale dei due ha uno spessore? Passa il dito sulla copertina: questa è una figura piana, il libro intero è un solido. La classe ne cerca altre due coppie con gli occhi.",
+     "stuck": "«Potrei metterci dentro qualcosa?» Se sì, è un solido. Aiutano anche le ombre e le linee che si vedono dietro."
+    }
+   }
+  },
+  "2:find-the-sorting-rule": {
+   "byType": {
+    "G2-214": {
+     "say": "«Qualcuno ha messo in ordine e non ha detto come. Guardate che cosa hanno in comune le cose dello stesso gruppo. La regola deve andare bene per tutte, non solo per la prima.»",
+     "first": "Gioca una volta alla lavagna: a sinistra 12, 50 e 8, a destra 13, 51 e 7. Qual è la regola? Raccogli due proposte e provatele su ogni numero, anche sull’ultimo.",
+     "stuck": "Si prende una regola e si chiede a ogni elemento, uno per uno: «Vale anche per te?» Al primo no, la regola si cambia."
+    }
+   }
+  },
+  "2:logic-grid": {
+   "byType": {
+    "G2-345": {
+     "say": "«La griglia è già completa: la spunta vuol dire sì, la croce vuol dire no. Leggete una frase, cercate nella griglia e decidete se è vera o falsa.»",
+     "first": "Fai una griglia con due nomi inventati e due frutti e metti tu le spunte e le croci. Di’ una frase vera e una falsa. Come si controlla? Un dito scende dal disegno, l’altro parte dal nome: si incontrano in una casella.",
+     "stuck": "Attenzione alla parolina «non»: cambia tutto. Prima si legge la frase senza, poi con."
+    }
+   }
+  },
+  "1:open-number-line": {
+   "byType": {
+    "G2-500": {
+     "say": "«La linea è vuota perché la riempite voi. Mettete a sinistra il primo numero e poi saltate in avanti. Salti grandi o piccoli: decidete voi.»",
+     "first": "Disegna una linea senza numeri e parti da 36. Dobbiamo aggiungere 23. Chi vuole fare un salto da venti? Chi due da dieci? Disegna tutte e due le strade, una sopra e una sotto: dove arrivano?",
+     "stuck": "Si comincia con salti da dieci, che sono i più comodi, e si scrive il numero a ogni arrivo. Le unità vengono alla fine."
+    },
+    "G2-501": {
+     "say": "«Adesso si torna indietro. Mettete il numero di partenza a destra, in fondo alla linea, e saltate verso sinistra. Dove vi fermate c’è il risultato.»",
+     "first": "58 − 24: il numero grande va a destra. Un bambino fa camminare la mano all’indietro di dieci, poi ancora di dieci, poi di quattro, e la classe dice dove si trova.",
+     "stuck": "Se il salto delle unità passa sotto la decina, si divide in due: uno fino alla decina e uno per il resto."
+    }
+   }
+  },
+  "2:column-method": {
+   "byType": {
+    "G2-255": {
+     "say": "«Ogni numero sta nella sua colonna. Si parte da destra, dalle unità, poi si passa alle decine. Una cifra per casella.»",
+     "first": "Scrivi 32 + 46 in riga e chiedi a un bambino di metterlo in colonna. Che cosa deve stare sotto che cosa? Calcolate insieme e poi guardate: il risultato è vicino a quello che vi aspettavate?",
+     "stuck": "Un foglietto copre la colonna delle decine finché le unità non sono pronte. Poi si sposta."
+    },
+    "G2-256": {
+     "say": "«Sono sottrazioni: dal numero di sopra si toglie quello di sotto. Cominciate dalle unità. Se avete finito, controllate con l’addizione.»",
+     "first": "Mettete in colonna 97 − 54 e fai dire alla classe che cosa si toglie da che cosa. Poi la prova: se al risultato aggiungiamo 54, torniamo al 97?",
+     "stuck": "Si dice sottovoce «ho…, tolgo…, restano…», una colonna alla volta. Le dita si possono usare."
+    }
+   }
+  },
+  "3:column-regrouping": {
+   "byType": {
+    "G3-360": {
+     "say": "«A volte le unità di sopra non bastano. Allora si prende una decina: si cancella, se ne scrive una in meno e le unità diventano dieci di più. Guardate ogni volta se serve.»",
+     "first": "Calcolate insieme 62 − 35. Da 2 posso togliere 5? No. Un bambino racconta che cosa succede alle sei decine, e tu lo scrivi sopra, piccolo. La classe dice «cambio» oppure «prestito»: chiedi quale parola usano di solito.",
+     "stuck": "Prima di calcolare si guarda solo la colonna delle unità: il numero di sopra è più piccolo? Allora si prepara subito il cambio, e poi si toglie."
+    }
+   }
+  },
+  "1:column-addition-with-a-carry": {
+   "byType": {
+    "G1-923": {
+     "say": "«Sommate le unità. Se arrivate a dieci o più, scrivete le unità che avanzano e portate la decina nella colonna accanto: c’è un posto apposta in alto.»",
+     "first": "26 + 37 alla lavagna, in colonna. Sei più sette: quanto fa, e dove lo scrivo tutto? Lascia che la classe ti corregga quando fai finta di dimenticare la decina in più.",
+     "stuck": "La decina riportata si scrive subito, prima di fare qualsiasi altra cosa. Poi la si cerchia, così nella somma delle decine nessuno la perde."
+    }
+   }
+  },
+  "2:two-step-word-problems": {
+   "byType": {
+    "G2-506": {
+     "say": "«Leggete la storia due volte. Che cosa sapete? Che cosa volete sapere? Se sul foglio la domanda c’è già, sottolineatela; se manca, la inventate voi. Poi vengono l’operazione e la risposta.»",
+     "first": "Racconta: «Nel prato ci sono 43 margherite e 25 papaveri.» Fermati. Quali domande si possono fare? Scrivine due. Per la prima serve il più, per la seconda il meno: come mai?",
+     "stuck": "Si prova a raccontare la storia senza numeri. Qualcosa arriva, qualcosa va via, o si confrontano due gruppi? Da lì viene il segno."
+    },
+    "G2-510": {
+     "say": "«In queste storie sapete come va a finire. Dovete scoprire com’era prima, o che cosa è successo in mezzo. Mettete un punto interrogativo al posto del numero che non sapete.»",
+     "first": "Nascondi qualche gessetto in una scatola. Aggiungine quattro davanti a tutti, poi apri e contate: sono nove. Quanti erano all’inizio? Chi lo sa spieghi come è tornato indietro.",
+     "stuck": "Il disegno delle barre aiuta: la barra lunga è il tutto. Se il numero che manca è una parte, si toglie; se manca il tutto, si aggiunge."
+    },
+    "G2-512": {
+     "say": "«Ci sono due scatole e se ne confronta il contenuto. La barra più lunga è della scatola che ne ha di più. Il pezzo tratteggiato è la differenza.»",
+     "first": "Apri due astucci sulla cattedra: in uno metti otto matite, nell’altro cinque. Quante in più nel primo? Mettetele a coppie e contate quelle senza compagna. Disegna le due barre, una sotto l’altra.",
+     "stuck": "Attenti a quale scatola si parla. «In più» non vuol dire sempre addizione: prima si guardano le barre, poi si sceglie il segno."
+    }
+   }
+  },
+  "1:one-ten-more-less": {
+   "byType": {
+    "G1-131": {
+     "say": "«In mezzo c’è il numero. A sinistra scrivete quello che viene subito prima, a destra quello che viene subito dopo.»",
+     "first": "Di’ 26: chi sta a sinistra risponde con il vicino più piccolo, chi sta a destra con il vicino più grande. Provate anche con un numero tondo, per esempio 60. Perché lì bisogna pensare di più?",
+     "stuck": "Contare piano in avanti partendo da due numeri prima: il vicino si incontra lungo la strada."
+    }
+   }
+  },
+  "2:odd-even": {
+   "byType": {
+    "G2-352": {
+     "say": "«Per sapere se un numero è pari o dispari basta l’ultima cifra, quella delle unità. Le decine non contano. Segnate il cerchio sotto la parola giusta.»",
+     "first": "Chiedi un numero qualsiasi sotto il cento. Chi pensa che sia pari si alza, chi pensa dispari resta seduto. Scrivetelo e guardate l’ultima cifra. Rifatelo con altri tre numeri, sempre più in fretta.",
+     "stuck": "Si copre la cifra delle decine e si guarda solo l’altra. Si può dividere in due gruppi uguali senza che avanzi niente?"
+    },
+    "G2-218": {
+     "say": "«Oggi si va a caccia. Le prede sono solo i numeri dispari: guardate l’ultima cifra e cerchiateli. I numeri pari restano liberi.»",
+     "first": "Di’ piano 82, 51, 90, 47, 36: la classe batte le mani quando sente un numero dispari. Il 47 comincia con un 4, che è pari. Perché allora è dispari?",
+     "stuck": "Una riga alla volta, con il dito. Accanto al foglio ci si scrive 1, 3, 5, 7, 9: sono le ultime cifre da cercare."
+    }
+   }
+  },
+  "2:number-line-not-from-zero": {
+   "byType": {
+    "G2-305": {
+     "say": "«Guardate da dove comincia la linea: non da zero! Ogni tacca vale uno. Partite dal numero scritto che sta prima della freccia e contate in avanti.»",
+     "first": "Disegna un pezzo di linea che va da 70 a 90 e scrivi solo 70, 80 e 90. Punta una freccia tre tacche dopo l’80. Che numero è? E conviene partire dal 70 o dall’80?",
+     "stuck": "Il numero di partenza si dice, ma non si conta come salto. Il dito si muove e solo allora si va avanti di uno."
+    },
+    "G2-395": {
+     "say": "«Qui i salti non sono sempre da uno. Scoprite voi quanto vale un salto guardando due numeri già scritti. Poi completate la linea.»",
+     "first": "Linea con cinque tacche: alla prima scrivi 150, alla terza 160. Quanto vale un salto? Qualcuno dirà dieci. Provate: 150, 160, 170… torna con il disegno? E con cinque?",
+     "stuck": "Si contano i salti tra due numeri scritti, non le tacche. Poi si prova un valore e si controlla se si arriva giusti."
+    }
+   }
+  },
+  "2:hundreds-chart-moves": {
+   "byType": {
+    "G2-321": {
+     "say": "«Le frecce sono passi sulla tavola del cento. Giù: dieci in più. Su: dieci in meno. A destra uno in più, a sinistra uno in meno. Scrivete il numero a cui arrivate.»",
+     "first": "Partenza 52. La classe chiude gli occhi e tu dici: destra, destra, giù. Dove siete? Chi è arrivato a 64 racconta il viaggio. E per tornare a casa che strada si fa?",
+     "stuck": "Un passo per volta: dopo ogni freccia si scrive piccolo il numero. Le ultime frecce sono più facili se non si tiene tutto a mente."
+    }
+   }
+  },
+  "2:expanded-form-digit-value": {
+   "byType": {
+    "G2-401": {
+     "say": "«A volte avete i pezzi e dovete comporre il numero. A volte avete il numero e dovete scomporlo. Pensate a quanto vale ogni cifra.»",
+     "first": "Tre bambini davanti alla lavagna: uno è 600, uno è 30, uno è 5. Messi insieme, che numero sono? Se il 30 torna al posto, che numero resta? E perché non scriviamo 65?",
+     "stuck": "Si dice il numero lentamente ad alta voce: si sentono i pezzi uno dopo l’altro. Poi se ne scrive uno per riquadro."
+    }
+   }
+  },
+  "2:hundred-more-less": {
+   "byType": {
+    "G2-226": {
+     "say": "«Cento in meno, cento in più: cambia soltanto la cifra delle centinaia. Le altre due restano com’erano.»",
+     "first": "Scrivi 325. Un bambino cancella una cifra sola e fa diventare il numero più grande di cento. Poi un altro lo fa diventare più piccolo di cento rispetto all’inizio. Quali cifre non avete toccato?",
+     "stuck": "Un dito copre decine e unità. Si conta con la prima cifra: una in meno, una in più. Poi si scopre e si ricopia il resto."
+    }
+   }
+  },
+  "2:skip-count-3-4": {
+   "byType": {
+    "G2-207": {
+     "say": "«Contate saltando di tre in tre. Certe file non cominciano da zero: guardate i numeri che ci sono e andate avanti con lo stesso passo.»",
+     "first": "Uno, due, TRE: sui primi due numeri si sussurra, sul terzo si batte piano il banco. Continuate fin dove riuscite. Quali numeri sono stati battuti?",
+     "stuck": "Tre dita: a ogni dito uno in più, e il numero del terzo dito si scrive. Poi si ricomincia da lì."
+    }
+   }
+  },
+  "2:2d-attributes": {
+   "byType": {
+    "G2-241": {
+     "say": "«Contate i lati di ogni figura e tirate una linea fino al suo numero. Non importa se la figura è grande, piccola o girata.»",
+     "first": "Disegna un rettangolo lungo e stretto, poi uno storto. Segna un trattino su ogni lato mentre la classe conta. Girata, la figura cambia numero di lati?",
+     "stuck": "Si mette un puntino sul lato da cui si parte e si gira intorno con la matita. Quando si torna al puntino ci si ferma."
+    }
+   }
+  },
+  "2:symmetry-line": {
+   "byType": {
+    "G2-247": {
+     "say": "«Immaginate di piegare il disegno lungo la linea tratteggiata. Le due parti si coprono esattamente? Allora cerchiate la spunta. Se no, la croce.»",
+     "first": "Prendi un foglio e piegalo una volta a metà e una volta storto, da un angolo verso un punto qualsiasi. Quando si coprono i due pezzi? Scrivi le parole «asse di simmetria» sotto il foglio piegato bene.",
+     "stuck": "Due dita partono dalla linea, una di qua e una di là, e si allontanano insieme. Incontrano le stesse cose?"
+    }
+   }
+  },
+  "2:bar-graphs": {
+   "byType": {
+    "G2-237": {
+     "say": "«Ogni colonna dice un numero: seguitela fino in cima e leggete a sinistra. Sotto ci sono due domande fatte con le immagini, una con il più e una con il meno.»",
+     "first": "Fai un grafico con due colonne sulla lavagna, alte 5 e 2, e chiamale «sole» e «pioggia». Quanti giorni insieme? Quanti giorni di sole in più? Un bambino mostra con la mano come si legge l’altezza.",
+     "stuck": "Un foglio appoggiato sulla cima della colonna fa da righello: si vede bene a quale numero arriva. Poi lo si scrive sotto l’immagine."
+    }
+   }
+  },
+  "2:scaled-pictograph": {
+   "byType": {
+    "G2-238": {
+     "say": "«Attenzione: qui ogni immagine vale due. Se ne vedete una, sono due. Scrivete per ogni fila quanti sono davvero.»",
+     "first": "Tre crocette alla lavagna e sotto la scritta «1 crocetta = 2 libri». Quanti libri sono? C’è chi dirà tre. Chi sa spiegare perché non basta contare le crocette?",
+     "stuck": "Si tocca ogni immagine e si conta a due a due: due, quattro, sei…"
+    }
+   }
+  },
+  "2:measure-with-ruler": {
+   "byType": {
+    "G2-235": {
+     "say": "«Ogni oggetto comincia dallo zero. Andate con il dito fino alla sua fine, scendete dritti sul righello e leggete il numero.»",
+     "first": "Appoggia una matita su un righello vero, con la punta sullo zero, e falla leggere a due bambini. Poi spostala un po’ più avanti: va ancora bene leggere il numero alla fine?",
+     "stuck": "Si tira una linea leggera dalla fine dell’oggetto fino al righello. Dove tocca, lì si legge."
+    }
+   }
+  },
+  "2:time-5-min-quarter": {
+   "byType": {
+    "G2-249": {
+     "say": "«Sotto ogni orologio ci sono tre ore: una sola è quella che segnano le lancette. Decidete prima voi che ora è, e solo dopo cercatela tra le tre.»",
+     "first": "Disegna alla lavagna un orologio che segna le 8:40. La lancetta corta è più vicina al 9: allora sono già le nove? La lunga sta sull’8: quanti minuti sono, contando a cinque a cinque dal 12?",
+     "stuck": "Si legge per prima la lancetta corta, e vale il numero che ha già passato. Poi con la punta della matita si parte dal 12 e si conta: cinque, dieci, quindici…"
+    }
+   }
+  },
+  "2:equal-groups-times": {
+   "byType": {
+    "G2-209": {
+     "say": "«In ogni gruppo c’è lo stesso numero di cose. Guardate un gruppo, contate, e poi aggiungete lo stesso numero per ogni altro gruppo. Alla fine scrivete il totale.»",
+     "first": "Sette quadretti in riga, tre volte, alla lavagna. Chi sa dire quanti sono senza contarli uno alla volta? Scrivete 7 + 7 + 7 e dite piano i passi: sette, quattordici, ventuno.",
+     "stuck": "Si scrive il numero sotto ogni gruppo prima di fare l’addizione. Un gruppo già aggiunto riceve un segno di spunta."
+    },
+    "G2-210": {
+     "say": "«Prima contate i gruppi, poi quante cose ci sono in un gruppo. Il segno per li mette insieme. Nel riquadro scrivete quante sono in tutto.»",
+     "first": "Sei bambini mostrano ciascuno due dita. Quanti gruppi? Quante dita per gruppo? Scrivi 2 + 2 + 2 + 2 + 2 + 2 e accanto 6 × 2, e leggetelo insieme: «sei volte due».",
+     "stuck": "I gruppi si contano sfiorando il cerchio, non le cose dentro. Poi si sommano i gruppi a uno a uno."
+    }
+   }
+  },
+  "2:arrays": {
+   "byType": {
+    "G2-211": {
+     "say": "«Le figure sono schierate in righe e colonne. Le righe vanno da sinistra a destra, le colonne dall’alto in basso. Quante in tutto? Non serve contarle una per una.»",
+     "first": "Disegna due righe da sei puntini. Qualcuno indica una riga, qualcuno una colonna. 2 × 6: dov’è il 2, dov’è il 6? Giriamo la testa di lato: che cosa diventa?",
+     "stuck": "Si copre tutto tranne la prima riga e la si conta. Poi si scopre una riga per volta aggiungendo sempre lo stesso numero."
+    }
+   }
+  },
+  "2:share-and-group": {
+   "byType": {
+    "G2-216": {
+     "say": "«C’è un mucchio da dividere in parti uguali. Ogni contenitore ne riceve lo stesso numero. Scrivete quanti ne toccano a uno solo.»",
+     "first": "Otto gessetti e due bambini: uno a te, uno a me, finché la mano è vuota. Ne hanno ricevuti lo stesso numero? Scrivi 8 : 2 e fai dire alla classe che cosa vuol dire l’8 e che cosa il 2.",
+     "stuck": "Si tira una linea da ogni figura al contenitore, a turno: primo, secondo, primo, secondo. Ogni figura usata si barra."
+    },
+    "G2-217": {
+     "say": "«Qui i gruppi sono già fatti. Sapete quanti sono in tutto e quanti ce ne sono in ogni gruppo. Manca una cosa sola: quanti sono i gruppi?»",
+     "first": "Dodici bambini alzano una mano e tu li raggruppi a sei a sei indicandoli. Quanti gruppi sono venuti? Scrivete 12 : 6. Questa volta che cosa racconta il secondo numero?",
+     "stuck": "Ogni cerchio tratteggiato è un gruppo. Si contano i cerchi e poi si controlla: gruppi per quanti ce ne sono dentro, torna il totale?"
+    }
+   }
+  },
+  "3:division-sharing": {
+   "byType": {
+    "G3-309": {
+     "say": "«Dividete tutto in parti uguali: non deve avanzare niente. Potete disegnare, oppure chiedere aiuto alle tabelline.»",
+     "first": "Di’ 10 : 5. Quale tabellina risponde? «Cinque per quanto fa dieci?» Fate la prova con dieci fogli e cinque bambini: dopo quanti giri la pila è finita?",
+     "stuck": "Si danno una cosa a testa, poi un’altra a testa, e si tiene il conto dei giri. Il numero dei giri è la risposta."
+    }
+   }
+  },
+  "2:skip-count-5-10-100": {
+   "byType": {
+    "G2-392": {
+     "say": "«Per attraversare si conta di cinque in cinque, fino a cento. Cercate ogni volta il numero che viene dopo: è sempre lì vicino. Un numero sbagliato porta fuori strada.»",
+     "first": "Contate insieme di cinque in cinque aprendo una mano a ogni numero. Con quali cifre finiscono tutti? Poi trovate la partenza sul foglio e il primo passo.",
+     "stuck": "Prima si cerchiano i numeri nell’ordine, a matita leggera, e solo dopo si disegna la strada. Il prossimo numero è «cinque in più»."
+    },
+    "G2-304": {
+     "say": "«Unite i puntini contando di cinque in cinque. Partite dal 5 e fate linee dritte da un puntino all’altro. Alla fine il disegno è completo.»",
+     "first": "Una metà della classe dice 5, 15, 25…, l’altra risponde 10, 20, 30… Piano, poi un po’ più svelti. Dove si trova il 5 sul foglio? Mettete lì la punta della matita.",
+     "stuck": "Prima di tirare la linea si cerca con gli occhi il puntino e lo si tocca. Se il numero non si trova, di solito è dall’altra parte della figura."
+    },
+    "G2-314": {
+     "say": "«Questa volta si va di dieci in dieci. Partite dal 10 e unite i puntini nell’ordine giusto, con linee dritte.»",
+     "first": "Contate per decine battendo i piedi sotto il banco, da 10 a 100. Poi al contrario, senza battere. E dopo il cento, chi sa dire il numero che viene se si continua?",
+     "stuck": "Ogni puntino già usato riceve un segno piccolo. Così si vede quali numeri mancano ancora."
+    }
+   }
+  },
+  "2:add-sub-within-100-practice": {
+   "byType": {
+    "G2-393": {
+     "say": "«Partite con un numero. A ogni cartello il numero cambia: c’è scritto quanto aggiungere o togliere. Una sola strada arriva al numero del traguardo.»",
+     "first": "Sei un numero che cammina: parti da 40 e la classe ti dà gli ordini, +10, −1, −10, +5. A ogni ordine fai un passo e tutti dicono chi sei diventato. Dove sei arrivato?",
+     "stuck": "Si scrive il nuovo numero nella casella prima di andare avanti. Se alla fine non torna, si riprende dall’ultimo bivio, non da capo."
     }
    }
   }

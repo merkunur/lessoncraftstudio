@@ -12121,6 +12121,1188 @@
     }
    ],
    "weeks": 2
+  },
+  {
+   "id": "it2-mat-ripartiamo",
+   "slug": "numeri-fino-a-100-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Ripartiamo: i numeri fino a 100",
+   "metaTitle": "I numeri fino a 100 in classe seconda: UDA e schede",
+   "metaDescription": "I numeri fino a 100 in classe seconda: {L} lezioni in {W} settimane per ripassare decine e unità, calcolo entro il 20, tavola del cento, pari e dispari.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#me-lo-ricordo-ancora-calcolo-fino",
+     "types": [
+      "G1-208"
+     ],
+     "tool": "rekenrek",
+     "activity": "ten-stones.add-sub-within-20.1-oa-c-6",
+     "planDays": 1
+    },
+    {
+     "point": "1:doubles-halves",
+     "id": "1:doubles-halves#il-doppio-e-la-meta-fino",
+     "types": [
+      "G1-271",
+      "G1-451"
+     ],
+     "tool": "doubling-mirror",
+     "activity": null,
+     "planDays": 2,
+     "noHard": [
+      "G1-451"
+     ]
+    },
+    {
+     "point": "2:bundle-ten-ones",
+     "types": [
+      "G1-560"
+     ],
+     "tool": "counting-cups",
+     "activity": "bundle-bot.bundle-machine.1-nbt-b-2-a",
+     "planDays": 2
+    },
+    {
+     "point": "1:number-words",
+     "id": "1:number-words#numeri-in-parole-ventotto-trentatre",
+     "types": [
+      "G1-210",
+      "G1-225"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:number-of-the-day",
+     "id": "1:number-of-the-day#il-numero-del-giorno-fino-a",
+     "types": [
+      "G1-257"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "types": [
+      "G2-321",
+      "G2-322"
+     ],
+     "tool": "number-hotel",
+     "activity": "choice-board.ten-more-less.1-nbt-c-5",
+     "planDays": 2,
+     "noHard": [
+      "G2-321",
+      "G2-322"
+     ]
+    },
+    {
+     "point": "2:number-line-not-from-zero",
+     "types": [
+      "G2-305",
+      "G2-310"
+     ],
+     "tool": "landing-strip",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:odd-even",
+     "types": [
+      "G2-352",
+      "G2-218"
+     ],
+     "tool": "pair-gate",
+     "activity": "choice-board.even-odd.2-oa-c-3",
+     "planDays": 2,
+     "noHard": [
+      "G2-218"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-mat-calcolo-mentale",
+   "slug": "calcolo-mentale-entro-il-100-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Calcolo a mente entro il 100",
+   "metaTitle": "Calcolo a mente entro il 100: classe seconda, schede",
+   "metaDescription": "Calcolo a mente entro il 100 in classe seconda: {L} lezioni in {W} settimane con gli amici del 100, i salti sulla linea vuota e le strategie da raccontare.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:addition-tables-both-ways",
+     "types": [
+      "G2-168"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:bonds-to-100",
+     "types": [
+      "G1-440"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#passo-la-decina-38-5",
+     "types": [
+      "G1-557"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:open-number-line",
+     "id": "1:open-number-line#addizioni-a-salti-sulla-linea-vuota",
+     "types": [
+      "G2-500"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:open-number-line",
+     "id": "1:open-number-line#sottrazioni-a-salti-sulla-linea-vuota",
+     "types": [
+      "G2-501"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#decine-con-decine-unita-con-unita",
+     "types": [
+      "G2-504"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:explain-strategies",
+     "types": [
+      "G2-635"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#mi-alleno-calcolo-a-mente-fino",
+     "types": [
+      "G1-446"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-mat-colonna",
+   "slug": "operazioni-in-colonna-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Addizioni e sottrazioni in colonna",
+   "metaTitle": "Addizioni e sottrazioni in colonna: classe seconda",
+   "metaDescription": "Addizioni e sottrazioni in colonna in classe seconda: {L} lezioni in {W} settimane, prima senza cambio, poi con riporto e prestito, dai blocchi al quaderno.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-255",
+      "G2-256"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:add-with-blocks",
+     "types": [
+      "G1-573",
+      "G2-203"
+     ],
+     "tool": null,
+     "activity": "place-value-regroup.add-compose-ten.1-nbt-c-4",
+     "planDays": 2
+    },
+    {
+     "point": "1:column-addition-with-a-carry",
+     "types": [
+      "G1-923"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#addizioni-in-colonna-con-il-riporto",
+     "types": [
+      "G3-359"
+     ],
+     "tool": "exchange-machine",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G3-359": 1
+     },
+     "noHard": [
+      "G3-359"
+     ]
+    },
+    {
+     "point": "2:subtract-with-blocks",
+     "types": [
+      "G2-513",
+      "G2-205"
+     ],
+     "tool": "exchange-machine",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#sottrazioni-in-colonna-prestito-entro-il-100",
+     "types": [
+      "G3-360"
+     ],
+     "tool": "exchange-machine",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:column-method",
+     "id": "2:column-method#tre-e-quattro-addendi-in-colonna",
+     "types": [
+      "G2-514"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-mat-problemi",
+   "slug": "problemi-classe-seconda-dati-domanda-operazione",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Problemi: dati, domanda, operazione, risposta",
+   "metaTitle": "Problemi classe seconda: dati, operazione, risposta",
+   "metaDescription": "Problemi in classe seconda: {L} lezioni in {W} settimane per trovare i dati e la domanda, disegnare uno schema a barre, usare due operazioni e inventare problemi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-506"
+     ],
+     "tool": "missing-question",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#disegno-il-problema-con-le-barre",
+     "types": [
+      "G2-509"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#quanti-erano-all-inizio",
+     "types": [
+      "G2-510"
+     ],
+     "tool": "missing-question",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#quanti-in-piu-quanti-in-meno",
+     "types": [
+      "G2-512"
+     ],
+     "tool": "comparison-planks",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#problemi-con-due-operazioni",
+     "types": [
+      "G2-511",
+      "G2-489"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "2:ask-and-write-story-problems",
+     "types": [
+      "G2-961"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-mat-figure",
+   "slug": "linee-figure-e-simmetria-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Linee, figure, solidi e simmetria",
+   "metaTitle": "Figure geometriche in classe seconda: UDA e schede",
+   "metaDescription": "Figure geometriche in classe seconda: {L} lezioni in {W} settimane con rette e segmenti, lati e vertici, facce e spigoli, costruzioni e simmetria.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:lines-parallel-perpendicular",
+     "types": [
+      "G2-963"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:2d-attributes",
+     "types": [
+      "G2-241"
+     ],
+     "tool": null,
+     "activity": "sort-bins.sort-by-sides.2-g-a-1",
+     "planDays": 2
+    },
+    {
+     "point": "2:draw-shapes-on-grid",
+     "types": [
+      "G2-964"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "types": [
+      "G2-243"
+     ],
+     "tool": null,
+     "activity": "choice-board.flat-solid.k-g-a-3",
+     "planDays": 1
+    },
+    {
+     "point": "2:3d-faces-edges-vertices",
+     "types": [
+      "G2-242",
+      "G2-245",
+      "G2-246"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:cube-buildings-plans",
+     "types": [
+      "G2-967"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:symmetry-line",
+     "types": [
+      "G2-247",
+      "G2-248"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:symmetry-complete",
+     "types": [
+      "G2-253",
+      "G2-264"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-mat-dati",
+   "slug": "dati-classificazioni-e-probabilita-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Dati, classificazioni e probabilità",
+   "metaTitle": "Dati, grafici e probabilità: classe seconda, schede",
+   "metaDescription": "Dati e probabilità in classe seconda: {L} lezioni in {W} settimane con tabelle a doppia entrata, grafici a colonne, ideogrammi, regole da scoprire e un sacchetto.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:bar-graphs",
+     "types": [
+      "G2-239",
+      "G2-237"
+     ],
+     "tool": "class-graph",
+     "activity": "graph-it.bar-graph.2-md-d-10",
+     "planDays": 2
+    },
+    {
+     "point": "2:chart-words-and-own-questions",
+     "types": [
+      "G2-940"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:scaled-pictograph",
+     "types": [
+      "G2-238"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:what-the-graph-tells",
+     "types": [
+      "G2-971"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:find-the-sorting-rule",
+     "types": [
+      "G2-214"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:chance-certain-possible",
+     "types": [
+      "G2-508"
+     ],
+     "tool": "draw-bag",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-mat-moltiplicazione",
+   "slug": "la-moltiplicazione-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "La moltiplicazione: tante volte lo stesso numero",
+   "metaTitle": "La moltiplicazione in classe seconda: UDA e schede",
+   "metaDescription": "La moltiplicazione in classe seconda: {L} lezioni in {W} settimane, dall’addizione ripetuta agli schieramenti, con il segno × e i nomi dei numeri dell’operazione.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:equal-groups-times",
+     "types": [
+      "G2-209",
+      "G2-213"
+     ],
+     "tool": null,
+     "activity": "array.equal-groups.2-oa-c-4",
+     "planDays": 2
+    },
+    {
+     "point": "2:equal-groups-times",
+     "id": "2:equal-groups-times#dall-addizione-alla-moltiplicazione-il-segno",
+     "types": [
+      "G2-210"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:arrays",
+     "types": [
+      "G2-211",
+      "G2-212"
+     ],
+     "tool": "baking-tray",
+     "activity": "array.build-array.2-oa-c-4",
+     "planDays": 2
+    },
+    {
+     "point": "2:arrays",
+     "id": "2:arrays#quanti-quadrati-uso-la-moltiplicazione",
+     "types": [
+      "G2-515"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:commutative",
+     "id": "3:commutative#giro-lo-schieramento-3-5-e",
+     "types": [
+      "G3-314"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:math-vocabulary",
+     "types": [
+      "G2-973"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-mat-tabelline",
+   "slug": "tabelline-del-2-3-4-5-10-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Le tabelline del 2, 3, 4, 5 e 10",
+   "metaTitle": "Tabelline del 2, 3, 4, 5 e 10: classe seconda, schede",
+   "metaDescription": "Le tabelline del 2, 3, 4, 5 e 10 in classe seconda: {L} lezioni in {W} settimane con salti, schieramenti e trucchi per ricordarle a memoria con sicurezza.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:mult-number-line",
+     "types": [
+      "G3-308"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "noHard": [
+      "G3-308"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#la-tabellina-del-2",
+     "types": [
+      "G3-364"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#la-tabellina-del-10-e-quella",
+     "types": [
+      "G3-366",
+      "G3-365"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:skip-count-3-4",
+     "types": [
+      "G2-207",
+      "G2-208"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 2,
+     "noHard": [
+      "G2-207",
+      "G2-208"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#la-tabellina-del-3",
+     "types": [
+      "G3-367"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#la-tabellina-del-4",
+     "types": [
+      "G3-368"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:tables-1-to-5-and-10-mixed",
+     "types": [
+      "G2-145"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-mat-divisione",
+   "slug": "la-divisione-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "La divisione: distribuire e raggruppare",
+   "metaTitle": "La divisione in classe seconda: schede e UDA",
+   "metaDescription": "La divisione in classe seconda: {L} lezioni in {W} settimane per distribuire in parti uguali, formare gruppi, usare il segno : e scegliere l’operazione.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "G2-216"
+     ],
+     "tool": "lids",
+     "activity": "winter-piles.draw-partition.2-oa-c-4",
+     "planDays": 2
+    },
+    {
+     "point": "2:share-and-group",
+     "id": "2:share-and-group#raggruppo-quanti-gruppi-vengono",
+     "types": [
+      "G2-217"
+     ],
+     "tool": "lids",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:division-sharing",
+     "types": [
+      "G3-309"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "id": "3:mult-div-relationship#moltiplicazione-e-divisione-sono-legate",
+     "types": [
+      "G3-311"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:choose-the-operation",
+     "types": [
+      "G2-146"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-mat-oltre-100",
+   "slug": "numeri-oltre-il-100-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Oltre il 100: centinaia, decine, unità",
+   "metaTitle": "Le centinaia in classe seconda: abaco, schede e UDA",
+   "metaDescription": "I numeri oltre il 100 in classe seconda: {L} lezioni in {W} settimane con l’abaco a tre aste, il valore delle cifre, il confronto e 100 in più o in meno.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:abacus-hundreds",
+     "types": [
+      "G2-280"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "types": [
+      "G2-222",
+      "G2-227"
+     ],
+     "tool": "place-value-lab",
+     "activity": "place-value.hundreds-tens-and-ones.2-nbt-a-1",
+     "planDays": 2
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-223",
+      "G2-401"
+     ],
+     "tool": "place-value-lab",
+     "activity": "match-pairs.three-ways-to-show-a-number.2-nbt-a-3",
+     "planDays": 2
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "id": "2:expanded-form-digit-value#quanto-vale-questa-cifra",
+     "types": [
+      "G2-225"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-219",
+      "G2-220"
+     ],
+     "tool": null,
+     "activity": "match-pairs.compare-three-digit-numbers.2-nbt-a-4",
+     "planDays": 1
+    },
+    {
+     "point": "2:hundred-more-less",
+     "types": [
+      "G2-226"
+     ],
+     "tool": null,
+     "activity": "comet-kangaroo.tens-hundreds.2-nbt-b-8",
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-mat-misure",
+   "slug": "misure-lunghezza-peso-capacita-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Misure: lunghezza, peso, capacità",
+   "metaTitle": "Le misure in classe seconda: lunghezza, peso, capacità",
+   "metaDescription": "Le misure in classe seconda: {L} lezioni in {W} settimane per stimare con il corpo e poi misurare in metri, centimetri, chilogrammi, grammi, litri e decilitri.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:estimate-with-my-body",
+     "types": [
+      "G2-215"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:measure-with-ruler",
+     "types": [
+      "G2-235"
+     ],
+     "tool": "ruler",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:estimate-lengths",
+     "types": [
+      "G2-637"
+     ],
+     "tool": "ruler",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:compare-lengths",
+     "types": [
+      "G2-236",
+      "G2-518"
+     ],
+     "tool": null,
+     "activity": "span-length-gap.how-much-longer.2-md-a-4",
+     "planDays": 2
+    },
+    {
+     "point": "2:mass-grams",
+     "types": [
+      "G2-632"
+     ],
+     "tool": "measurement-bench",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:mass-grams",
+     "id": "2:mass-grams#il-peso-in-grammi",
+     "types": [
+      "G2-261"
+     ],
+     "tool": "measurement-bench",
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G2-261"
+     ]
+    },
+    {
+     "point": "2:read-jugs",
+     "types": [
+      "G2-503"
+     ],
+     "tool": "measurement-bench",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:choose-units",
+     "types": [
+      "G2-477",
+      "G2-160"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G2-160": 1
+     },
+     "noHard": [
+      "G2-160"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "it2-mat-tempo",
+   "slug": "orologio-e-calendario-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "L’orologio e il calendario",
+   "metaTitle": "L’orologio in classe seconda: quarti d’ora, schede",
+   "metaDescription": "L’orologio in classe seconda: {L} lezioni in {W} settimane con le tre e un quarto, i minuti di 5 in 5, il calendario e la durata delle attività di ogni giorno.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:time-set-hands",
+     "id": "1:time-set-hands#disegno-le-lancette-i-quarti-d",
+     "types": [
+      "G1-235"
+     ],
+     "tool": "learning-clock",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:time-5-min-quarter",
+     "types": [
+      "G2-250"
+     ],
+     "tool": "learning-clock",
+     "activity": "clock-digital.read-quarter-hour.2-md-c-7",
+     "planDays": 2
+    },
+    {
+     "point": "1:time-set-hands",
+     "id": "1:time-set-hands#di-cinque-in-cinque-minuti",
+     "types": [
+      "G1-236"
+     ],
+     "tool": "learning-clock",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:time-5-min-quarter",
+     "id": "2:time-5-min-quarter#che-ora-e",
+     "types": [
+      "G2-249"
+     ],
+     "tool": "learning-clock",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-277",
+      "G2-298"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:calendar",
+     "id": "2:calendar#trovo-la-data-e-conto-i",
+     "types": [
+      "G2-312",
+      "G2-296"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:elapsed-duration",
+     "id": "3:elapsed-duration#quanto-dura-dall-inizio-alla-fine",
+     "types": [
+      "G2-633"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-mat-euro",
+   "slug": "euro-e-centesimi-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Euro e centesimi: spesa e resto",
+   "metaTitle": "Euro e centesimi in classe seconda: schede e UDA",
+   "metaDescription": "Euro e centesimi in classe seconda: {L} lezioni in {W} settimane per contare monete e banconote, leggere un prezzo con la virgola, pagare e controllare il resto.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-472",
+      "G2-291"
+     ],
+     "tool": "money-mat",
+     "activity": "money.count-out.2-md-c-8",
+     "planDays": 1
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#il-borsellino-euro-e-centesimi",
+     "types": [
+      "G2-162"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:price-with-a-comma",
+     "types": [
+      "G2-163"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#quanto-resto-bastano-i-soldi",
+     "types": [
+      "G2-293",
+      "G2-294"
+     ],
+     "tool": "money-mat",
+     "activity": "money.make-change.2-md-c-8",
+     "planDays": 2
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#pago-con-le-banconote-e-controllo",
+     "types": [
+      "G2-631"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:convert-money-time-units",
+     "types": [
+      "G2-970"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "it2-mat-percorsi",
+   "slug": "percorsi-mappe-e-coordinate-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Percorsi, mappe e coordinate",
+   "metaTitle": "Percorsi e coordinate in classe seconda: coding, UDA",
+   "metaDescription": "Percorsi e coordinate in classe seconda: {L} lezioni per leggere una mappa, dare istruzioni, scrivere e correggere un programma, trovare caselle.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:routes-on-a-plan",
+     "types": [
+      "G2-962"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:program-a-path",
+     "types": [
+      "G2-167"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#correggo-il-programma-di-frecce",
+     "types": [
+      "G2-505"
+     ],
+     "tool": "arrow-strip",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:grid-coordinates",
+     "types": [
+      "G2-279",
+      "G2-302"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "it2-rag-prova",
+   "slug": "problemi-di-logica-classe-seconda",
+   "status": "live",
+   "grade": "2",
+   "subject": "thinking",
+   "title": "Provo, controllo, spiego",
+   "metaTitle": "Problemi di logica in classe seconda: schede e UDA",
+   "metaDescription": "Problemi di logica in classe seconda: {L} lezioni per trovare differenze, leggere indizi, cercare tutte le possibilità e procedere per tentativi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:logic-grid",
+     "id": "2:logic-grid#si-no-oppure-indizi-piu-difficili",
+     "types": [
+      "G2-344",
+      "G2-345"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:find-all-combinations",
+     "types": [
+      "G2-943"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:guess-and-check",
+     "types": [
+      "G2-002"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
   }
  ],
  "plans": [
@@ -12362,6 +13544,31 @@
     "it1-soc-italia",
     "it1-soc-insieme",
     "it1-soc-lavoro"
+   ]
+  },
+  {
+   "id": "plan-2-math",
+   "slug": "programmazione-annuale-matematica-classe-seconda",
+   "grade": "2",
+   "subject": "math",
+   "title": "Matematica in classe seconda: programmazione annuale di {weeks} settimane",
+   "metaTitle": "Programmazione annuale di matematica, classe seconda",
+   "metaDescription": "Programmazione annuale di matematica per la classe seconda: {units} unità di apprendimento settimana per settimana, dal calcolo entro il 100 alle tabelline, con verifiche.",
+   "units": [
+    "it2-mat-ripartiamo",
+    "it2-mat-calcolo-mentale",
+    "it2-mat-colonna",
+    "it2-mat-problemi",
+    "it2-mat-figure",
+    "it2-mat-dati",
+    "it2-mat-moltiplicazione",
+    "it2-mat-tabelline",
+    "it2-mat-divisione",
+    "it2-mat-oltre-100",
+    "it2-mat-misure",
+    "it2-mat-tempo",
+    "it2-mat-euro",
+    "it2-mat-percorsi"
    ]
   }
  ],

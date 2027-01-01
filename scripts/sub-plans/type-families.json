@@ -1079,6 +1079,9 @@
   "G1-539": {
    "family": "secret-code"
   },
+  "G1-540": {
+   "family": "secret-code"
+  },
   "G1-552": {
    "family": "word-building"
   },
@@ -1620,6 +1623,9 @@
   "G1-922": {
    "family": "word-problems"
   },
+  "G1-923": {
+   "family": "column-arithmetic"
+  },
   "G1-930": {
    "family": "healthy-habits"
   },
@@ -1959,6 +1965,9 @@
   },
   "G2-213": {
    "family": "arrays-multiplication"
+  },
+  "G2-214": {
+   "family": "sorting-categories"
   },
   "G2-216": {
    "family": "arrays-multiplication"

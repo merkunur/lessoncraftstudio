@@ -6237,5 +6237,139 @@
     }
    }
   ]
+ },
+ "it2-mat-misure": {
+  "type": "G2-235",
+  "level": 2,
+  "taskA": "misura-a",
+  "taskB": "misura-b",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Stima la lunghezza della striscia, poi misurala con il righello.",
+  "childNote": "Di’ prima la tua stima. Dopo la misura puoi controllare ancora.",
+  "teacherNote": "Prepara strisce di cartoncino di colori diversi, senza scriverci sopra la lunghezza. Verifica A: una rossa di 12 cm e una gialla di 9 cm e mezzo. Verifica B: una verde di 14 cm e una blu di 7 cm e mezzo. Serve un righello da 20 cm in cui lo zero non coincide con il bordo. Lavora alla cattedra con un alunno alla volta, due minuti ciascuno, mentre gli altri completano le parti con i riquadri. Dai la prima striscia e chiedi: «Quanti centimetri sarà?» Poi: «Adesso misura.» Ripeti con la seconda striscia, che finisce tra due numeri. Una stima lontana di tre centimetri è già buona: si guarda se ci ha pensato, non se ha indovinato.",
+  "ui": {
+   "observeLine": "Parte {part}: misurare con il righello. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno misura",
+   "tpObsPart": "Misurare con il righello",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno misura, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno misura e racconta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "stima",
+    "name": "Stima la lunghezza",
+    "kind": "content",
+    "label": "Stima",
+    "notYet": {
+     "shows": "Dice un numero a caso, oppure non prova a dirne uno.",
+     "example": "«Cento!», e la striscia sta in una mano."
+    },
+    "nearly": {
+     "shows": "La prima stima è lontana; la seconda volta usa quello che ha appena misurato e si avvicina.",
+     "example": "«Questa è più corta della rossa… dieci?»"
+    },
+    "secure": {
+     "shows": "Confronta con qualcosa che conosce e dice un numero vicino.",
+     "example": "«Il mio dito è largo un centimetro, ce ne stanno una decina.»"
+    },
+    "next": {
+     "notYet": "Cercate insieme nell’aula le cose lunghe un centimetro, dieci centimetri, un metro: lezione 3, «Metro e centimetro: stimo, poi misuro».",
+     "nearly": "Prima di ogni misura fagli scrivere la stima, poi la differenza.",
+     "secure": "Fagli stimare cose più lunghe del righello e spiegare come ha fatto."
+    }
+   },
+   {
+    "id": "misura",
+    "name": "Misura con il righello",
+    "kind": "conventions",
+    "label": "Misura",
+    "notYet": {
+     "shows": "Appoggia il bordo del righello, o il numero 1, all’inizio della striscia e legge il numero che capita.",
+     "example": "Per la striscia di 12 cm dice «tredici»."
+    },
+    "nearly": {
+     "shows": "Mette bene lo zero, ma il righello si sposta, oppure nella seconda striscia dice soltanto il numero più vicino.",
+     "example": "«Nove. O forse dieci.»"
+    },
+    "secure": {
+     "shows": "Mette lo zero all’inizio, tiene fermo il righello e dice anche il mezzo centimetro.",
+     "example": "Verifica A: «Nove e mezzo.» Verifica B: «Sette e mezzo.»"
+    },
+    "next": {
+     "notYet": "Cercate insieme lo zero sul righello e segnatelo con un colore: lezione 2, «Misuro con il righello».",
+     "nearly": "Fagli tenere il righello con una mano al centro e leggere stando proprio sopra la fine della striscia.",
+     "secure": "Dagli un righello rotto, che comincia da 3, e chiedi come si può misurare lo stesso."
+    }
+   }
+  ]
+ },
+ "it2-mat-tempo": {
+  "type": "G1-235",
+  "level": 2,
+  "taskA": "quarti-a",
+  "taskB": "quarti-b",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Metti le lancette sull’orologio di carta e spiega dove le hai messe.",
+  "childNote": "Puoi spostare le lancette quante volte vuoi.",
+  "teacherNote": "Serve un orologio di carta con due lancette che girano, uno a testa. Puoi osservare quattro alunni insieme, ognuno con il proprio orologio sul banco. Di’ la prima ora due volte, poi aspetta. Quando tutti hanno finito, chiedi a ciascuno: «Perché la lancetta corta sta lì?» Poi di’ la seconda ora. Verifica A: le tre e un quarto, poi le cinque meno un quarto. Verifica B: le otto e un quarto, poi le undici meno un quarto. La lancetta corta non deve stare in un punto esatto: nel primo caso poco dopo il numero, nel secondo poco prima.",
+  "ui": {
+   "observeLine": "Parte {part}: mettere le lancette dell’orologio. L’insegnante guarda, ascolta e annota sulle proprie pagine ({n} cose da osservare).",
+   "obsScoreTitle": "Che cosa osservi mentre l’alunno mette le lancette",
+   "tpObsPart": "Mettere le lancette",
+   "tpHow3Observe": "L’ultima parte si valuta mentre l’alunno mette le lancette, con la griglia di queste pagine: 0, 1 o 2 punti per ogni criterio.",
+   "tpObsLead": "Questa parte non si scrive: l’alunno mette le lancette e racconta, tu guardi e ascolti. Dai 0, 1 o 2 punti a ogni criterio: scegli il livello la cui descrizione corrisponde a ciò che vedi e senti. Valuta allo stesso modo la verifica A e la B."
+  },
+  "points": [
+   {
+    "id": "e-un-quarto",
+    "name": "Mette «e un quarto»",
+    "kind": "content",
+    "label": "E un quarto",
+    "notYet": {
+     "shows": "Scambia le due lancette, oppure mette la lunga sull’1 perché sente «un».",
+     "example": "Per le tre e un quarto mette la corta sul 3 e la lunga sull’1."
+    },
+    "nearly": {
+     "shows": "Mette bene la lunga, ma la corta resta esattamente sul numero finché non si chiede dove sta andando.",
+     "example": "«Ah, si è già mossa un po’.»"
+    },
+    "secure": {
+     "shows": "Mette la lunga sul 3 e la corta poco dopo l’ora, e sa dire perché.",
+     "example": "«È passato un quarto d’ora, quindi anche lei ha camminato.»"
+    },
+    "next": {
+     "notYet": "Piegate insieme un cerchio in quattro parti e girate la lunga di un quarto alla volta: lezione 1, «Disegno le lancette: i quarti d’ora».",
+     "nearly": "Fagli mettere le lancette in punto e poi far passare quindici minuti, guardando la corta.",
+     "secure": "Chiedigli dove saranno le lancette dopo altri quindici minuti."
+    }
+   },
+   {
+    "id": "meno-un-quarto",
+    "name": "Mette «meno un quarto»",
+    "kind": "conventions",
+    "label": "Meno un quarto",
+    "notYet": {
+     "shows": "Mette la lunga sul 3, come per «e un quarto», oppure si ferma.",
+     "example": "«Meno… non lo so.»"
+    },
+    "nearly": {
+     "shows": "Mette la lunga sul 9, ma la corta dopo l’ora che ha sentito invece che prima.",
+     "example": "Per le cinque meno un quarto la corta è già oltre il 5."
+    },
+    "secure": {
+     "shows": "Mette la lunga sul 9 e la corta poco prima dell’ora.",
+     "example": "«Alle cinque manca ancora un quarto d’ora.»"
+    },
+    "next": {
+     "notYet": "Partite dall’ora in punto e tornate indietro di un quarto: lezione 2, «Le tre e un quarto, le tre meno un quarto».",
+     "nearly": "Fagli dire ogni volta: «Quanto manca?», prima di toccare la lancetta corta.",
+     "secure": "Fagli scrivere la stessa ora in cifre: le cinque meno un quarto è 4:45."
+    }
+   }
+  ]
  }
 }

@@ -2099,7 +2099,7 @@
      "script": {
       "say": "«Il secondo disegno è come davanti a uno specchio: quello che era a destra è a sinistra, e va bene così. Cerchiate solo quello che è davvero cambiato.»",
       "first": "Mettiti di fronte a un bambino: «Fai come lo specchio». Alza la tua mano destra: quale alza lui? Poi piegate un foglio e aprite: i due lati si guardano.",
-      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si guarda in controluce."
+      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si tiene alto verso la luce, restando al proprio posto."
      }
     }
    ]
@@ -2423,7 +2423,7 @@
      "script": {
       "say": "«Il secondo disegno è come davanti a uno specchio: quello che era a destra è a sinistra, e va bene così. Cerchiate solo quello che è davvero cambiato.»",
       "first": "Mettiti di fronte a un bambino: «Fai come lo specchio». Alza la tua mano destra: quale alza lui? Poi piegate un foglio e aprite: i due lati si guardano.",
-      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si guarda in controluce."
+      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si tiene alto verso la luce, restando al proprio posto."
      }
     }
    ]
@@ -2909,7 +2909,7 @@
      "script": {
       "say": "«Il secondo disegno è come davanti a uno specchio: quello che era a destra è a sinistra, e va bene così. Cerchiate solo quello che è davvero cambiato.»",
       "first": "Mettiti di fronte a un bambino: «Fai come lo specchio». Alza la tua mano destra: quale alza lui? Poi piegate un foglio e aprite: i due lati si guardano.",
-      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si guarda in controluce."
+      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si tiene alto verso la luce, restando al proprio posto."
      }
     }
    ]
@@ -2935,7 +2935,7 @@
      "type": "G1-271",
      "title": "Doppio e metà fino a 20",
      "instruction": "Senza immagini: calcola i doppi e le metà.",
-     "core": "doppio-e-meta-veicoli-g1271",
+     "core": "doppio-e-meta-g1271-3",
      "spare": true,
      "together": "Il numero dell’anno: ogni bambino sceglie un numero che quest’anno ha imparato a usare e dice a che cosa serve. Scrivili alla lavagna, uno accanto all’altro, dal più piccolo al più grande.",
      "script": {
@@ -6463,7 +6463,7 @@
      "script": {
       "say": "«Il secondo disegno è come davanti a uno specchio: quello che era a destra è a sinistra, e va bene così. Cerchiate solo quello che è davvero cambiato.»",
       "first": "Mettiti di fronte a un bambino: «Fai come lo specchio». Alza la tua mano destra: quale alza lui? Poi piegate un foglio e aprite: i due lati si guardano.",
-      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si guarda in controluce."
+      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si tiene alto verso la luce, restando al proprio posto."
      }
     }
    ]
@@ -6866,7 +6866,7 @@
      "script": {
       "say": "«Il secondo disegno è come davanti a uno specchio: quello che era a destra è a sinistra, e va bene così. Cerchiate solo quello che è davvero cambiato.»",
       "first": "Mettiti di fronte a un bambino: «Fai come lo specchio». Alza la tua mano destra: quale alza lui? Poi piegate un foglio e aprite: i due lati si guardano.",
-      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si guarda in controluce."
+      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si tiene alto verso la luce, restando al proprio posto."
      }
     }
    ]
@@ -11964,6 +11964,3000 @@
       "say": "«Un disegno si è nascosto tra i puntini. Seguite i numeri in ordine, dal punto arancione, finché ne avete voglia.»",
       "first": "Leggete insieme i primi cinque numeri e uniteli con il dito. Che cosa potrebbe diventare?",
       "stuck": "Dopo il dieci i numeri si leggono in due. Una pausa va bene: il disegno aspetta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-early",
+   "slug": "supplenza-matematica-classe-seconda-autunno",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: autunno",
+   "metaTitle": "Supplenza di matematica, classe seconda, autunno",
+   "metaDescription": "Supplenza di matematica, classe seconda, autunno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "title": "Sudoku con le figure",
+     "instruction": "Ogni animale una volta sola: scrivi i numeri che mancano.",
+     "core": "logica-visiva-g1471-2",
+     "spare": true,
+     "together": "Il calcolo del nome: ogni bambino conta le lettere del proprio nome e cerca qualcuno con cui arrivare a dieci o a dodici. Le coppie dicono la loro addizione. Chi resta senza compagno fa coppia con te.",
+     "script": {
+      "say": "«Ogni animale ha un numero, scritto in alto. In ogni riga, in ogni colonna e in ogni riquadro ci deve essere una volta sola. Cominciate dove manca poco.»",
+      "first": "Disegna alla lavagna una riga di quattro caselle con dentro 1, 3 e 4 e una vuota. Chi manca? E se il numero che manca fosse già in quella colonna? Allora si guarda da un’altra parte.",
+      "stuck": "L’alunno dice i numeri da 1 a 4 e tocca quelli che nella riga ci sono già. Quello che non ha toccato è il candidato."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fluency-within-20",
+     "type": "G1-561",
+     "title": "Calcolo piccolo, calcolo grande",
+     "instruction": "Fai prima il calcolo piccolo. Ti aiuta a fare il calcolo grande che sta sotto.",
+     "core": "calcolo-mentale-g1561",
+     "pause": "In piedi: toccatevi le spalle, le ginocchia, le punte dei piedi e tornate su. Cinque volte, contando insieme. Poi ci si siede senza rumore.",
+     "hard": "calcolo-mentale-difficile-g1561-11",
+     "easy": "calcolo-mentale-facile-g1561-7",
+     "script": {
+      "say": "«In ogni riquadro ci sono due calcoli: uno piccolo e uno grande. Fate prima quello piccolo, che è facile. Vi serve subito per quello sotto.»",
+      "first": "5 + 2, e sotto 15 + 2. Che cosa è rimasto uguale? Che cosa è arrivato in più? La classe spiega, tu aggiungi solo la parola: «una decina». Lo stesso vale per 8 − 6 e 18 − 6.",
+      "stuck": "Si copre con il dito la decina del numero grande. Il calcolo che resta è quello di sopra."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-129",
+     "title": "La tavola del 100",
+     "instruction": "Alcuni numeri si nascondono. Scrivi ogni numero mancante nel suo riquadro.",
+     "core": "tabella-dei-numeri-abbigliamento-bn-g1129-2",
+     "hard": "tabella-dei-numeri-difficile-in-giro-per-casa-g1129-3",
+     "easy": "tabella-dei-numeri-facile-forme-g1129-5",
+     "script": {
+      "say": "«Nella tavola del cento alcuni numeri si sono nascosti. Guardate la riga e guardate la colonna: tutte e due aiutano a trovarli. Poi scriveteli.»",
+      "first": "Leggete insieme la terza riga della tavola, poi scendete lungo la colonna del 5. «Che cosa cambia andando a destra? E scendendo?» Lascia che siano i bambini a dirlo.",
+      "stuck": "Si copre con il dito la casella e si guardano le vicine: quella prima, quella dopo, quella sopra. Con due vicine il numero si trova sempre."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Aiuta il puledro a raccogliere tutte le mele",
+     "instruction": "Porta il puledro al melo e raccogli ogni mela, senza ripassare sulla stessa strada. Segna un cerchio per ogni mela.",
+     "core": "percorsi-e-labirinti-g1424-9",
+     "spare": true,
+     "together": "Il numero va a dormire: di’ 20 a voce normale e poi contate all’indietro tutti insieme, sempre più piano. Allo zero la testa si appoggia sulle braccia per tre respiri.",
+     "script": {
+      "say": "«Non basta arrivare: lungo la strada bisogna raccogliere tutto quello che c’è, e sulla stessa strada non si passa due volte. Prima il dito, poi la matita.»",
+      "first": "Guardate insieme che cosa c’è da raccogliere e contatelo. I cerchi sul foglio servono a non dimenticare niente: uno per ogni cosa raccolta.",
+      "stuck": "Con la matita leggera si fa un puntino su ogni cosa da prendere. Poi si uniscono i puntini, cercando un giro che non si incrocia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-middle",
+   "slug": "supplenza-matematica-classe-seconda-inverno",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: inverno",
+   "metaTitle": "Supplenza di matematica, classe seconda, inverno",
+   "metaDescription": "Supplenza di matematica, classe seconda, inverno: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-451",
+     "title": "Le macchine del doppio e della metà",
+     "instruction": "La macchina «il doppio» raddoppia ogni numero. La macchina «la metà» lo dimezza. Completa i riquadri vuoti.",
+     "core": "doppio-e-meta-g1451-2",
+     "spare": true,
+     "together": "Il numero nel mezzo: di’ due numeri, per esempio 30 e 50. La classe cerca quello che sta esattamente a metà strada. Poi due bambini scelgono i numeri. Con quali coppie il mezzo non si trova?",
+     "script": {
+      "say": "«Ecco due macchine. Nella prima entra un numero ed esce il doppio, nella seconda esce la metà. Seguite la freccia e guardate bene da che parte sta il riquadro vuoto.»",
+      "first": "Fai la macchina con le mani: un bambino ti dice «dieci», tu giri una manovella immaginaria e rispondi «venti». Che macchina sei? Poi diventi quella della metà, ed esce «dieci». Quale numero era entrato?",
+      "stuck": "Quando manca il numero che entra, si torna indietro lungo la freccia: per il doppio si cerca la metà, per la metà si cerca il doppio."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G2-504",
+     "title": "Somma decine e unità",
+     "instruction": "Somma le decine. Somma le unità. Poi somma i due risultati.",
+     "core": "calcolo-mentale-g2504-3",
+     "pause": "Pattinate sul posto: un piede, l’altro, le braccia che dondolano. Venti passi lenti, e alla fine una bella scrollata.",
+     "hard": "calcolo-mentale-difficile-g2504-12",
+     "easy": "calcolo-mentale-facile-g2504-7",
+     "script": {
+      "say": "«Spezzate i numeri: le decine con le decine, le unità con le unità. Poi mettete insieme i due risultati. I posti da riempire vi fanno vedere la strada.»",
+      "first": "Scrivi 34 e 25 uno accanto all’altro. Un bambino sottolinea le decine, un altro fa un puntino sotto le unità. Quante decine in tutto? Quante unità? E adesso insieme?",
+      "stuck": "Un cerchio intorno alle decine e una riga sotto le unità: si vede subito quali numeri vanno sommati per primi."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-352",
+     "title": "Numeri pari e dispari fino a 100: guarda le unità",
+     "instruction": "Leggi la regola in alto. Guarda solo la casella delle unità di ogni numero e segna il cerchio sotto pari o dispari.",
+     "core": "numeri-pari-e-dispari-g2352-3",
+     "hard": "numeri-pari-e-dispari-difficile-g2352-13",
+     "easy": "numeri-pari-e-dispari-facile-g2352-8",
+     "script": {
+      "say": "«Per sapere se un numero è pari o dispari basta l’ultima cifra, quella delle unità. Le decine non contano. Segnate il cerchio sotto la parola giusta.»",
+      "first": "Chiedi un numero qualsiasi sotto il cento. Chi pensa che sia pari si alza, chi pensa dispari resta seduto. Scrivetelo e guardate l’ultima cifra. Rifatelo con altri tre numeri, sempre più in fretta.",
+      "stuck": "Si copre la cifra delle decine e si guarda solo l’altra. Si può dividere in due gruppi uguali senza che avanzi niente?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Porta la formica fino al biscotto senza pericoli",
+     "instruction": "Aiuta la formica ad arrivare al biscotto. Non prendere strade dove c'è una pozzanghera o un ragno.",
+     "core": "percorsi-e-labirinti-g1425-9",
+     "spare": true,
+     "together": "Una cosa che ora so spiegare: ogni bambino sceglie un calcolo del foglio di oggi e racconta al vicino come l’ha fatto. Poi due coppie lo raccontano a tutta la classe.",
+     "script": {
+      "say": "«Su certe strade c’è un pericolo: di lì non si passa. Guardate bene prima di partire, e scegliete una strada tranquilla.»",
+      "first": "Leggi ad alta voce che cosa bisogna evitare. La classe cerca con gli occhi dove si trova e lo indica. Poi ognuno comincia dalla partenza con il dito.",
+      "stuck": "Le strade con un pericolo si chiudono con una piccola croce. Su quelle che restano si prova una alla volta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-late",
+   "slug": "supplenza-matematica-classe-seconda-primavera",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: primavera",
+   "metaTitle": "Supplenza di matematica, classe seconda, primavera",
+   "metaDescription": "Supplenza di matematica, classe seconda, primavera: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "title": "Leggi la griglia di logica: vero o falso?",
+     "instruction": "La griglia è già risolta. Leggila, poi cerchia la spunta se la frase è vera o la crocetta se è falsa.",
+     "core": "giochi-di-logica-giocattoli-g2345-2",
+     "spare": true,
+     "together": "Tante strade per 24: scrivi 24 al centro della lavagna. Da lì partono dei raggi: un’addizione, una sottrazione, una moltiplicazione, una storia. Ogni coppia ne aggiunge uno.",
+     "script": {
+      "say": "«La griglia è già completa: la spunta vuol dire sì, la croce vuol dire no. Leggete una frase, cercate nella griglia e decidete se è vera o falsa.»",
+      "first": "Fai una griglia con due nomi inventati e due frutti e metti tu le spunte e le croci. Di’ una frase vera e una falsa. Come si controlla? Un dito scende dal disegno, l’altro parte dal nome: si incontrano in una casella.",
+      "stuck": "Attenzione alla parolina «non»: cambia tutto. Prima si legge la frase senza, poi con."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-groups-times",
+     "type": "G2-210",
+     "title": "Dall'addizione al per",
+     "instruction": "Conta i gruppi uguali. Completa la moltiplicazione.",
+     "core": "schieramenti-moltiplicazione-casa-e-natura-bn-g2210-4",
+     "pause": "Crescete come una pianta: accovacciati, poi su piano piano contando fino a dieci, le dita verso il soffitto. Soffia il vento, e tutti tornano a sedersi.",
+     "hard": "schieramenti-moltiplicazione-difficile-cibo-bn-g2210-2",
+     "easy": "schieramenti-moltiplicazione-facile-verdure-bn-g2210-2",
+     "script": {
+      "say": "«Prima contate i gruppi, poi quante cose ci sono in un gruppo. Il segno per li mette insieme. Nel riquadro scrivete quante sono in tutto.»",
+      "first": "Sei bambini mostrano ciascuno due dita. Quanti gruppi? Quante dita per gruppo? Scrivi 2 + 2 + 2 + 2 + 2 + 2 e accanto 6 × 2, e leggetelo insieme: «sei volte due».",
+      "stuck": "I gruppi si contano sfiorando il cerchio, non le cose dentro. Poi si sommano i gruppi a uno a uno."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:bar-graphs",
+     "type": "G2-237",
+     "title": "Detective dei grafici",
+     "instruction": "Usa il grafico per rispondere alle due domande con le immagini.",
+     "core": "grafici-e-dati-frutta-g2237",
+     "hard": "grafici-e-dati-difficile-musica-g2237-2",
+     "easy": "grafici-e-dati-facile-aula-g2237-2",
+     "script": {
+      "say": "«Ogni colonna dice un numero: seguitela fino in cima e leggete a sinistra. Sotto ci sono due domande fatte con le immagini, una con il più e una con il meno.»",
+      "first": "Fai un grafico con due colonne sulla lavagna, alte 5 e 2, e chiamale «sole» e «pioggia». Quanti giorni insieme? Quanti giorni di sole in più? Un bambino mostra con la mano come si legge l’altezza.",
+      "stuck": "Un foglio appoggiato sulla cima della colonna fa da righello: si vede bene a quale numero arriva. Poi lo si scrive sotto l’immagine."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-392",
+     "title": "Conta di 5 in 5 fino all'arcobaleno",
+     "instruction": "Aiuta la mongolfiera ad arrivare all'arcobaleno. Conta di 5 in 5 di nuvola in nuvola fino a 100.",
+     "core": "percorsi-e-labirinti-g2392",
+     "spare": true,
+     "together": "Chi è il mio vicino? Di’ un numero sotto il cento, per esempio 79. La classe dice quello prima e quello dopo. Poi il gioco lo conduce un bambino, e sceglie numeri che fanno pensare.",
+     "script": {
+      "say": "«Per attraversare si conta di cinque in cinque, fino a cento. Cercate ogni volta il numero che viene dopo: è sempre lì vicino. Un numero sbagliato porta fuori strada.»",
+      "first": "Contate insieme di cinque in cinque aprendo una mano a ogni numero. Con quali cifre finiscono tutti? Poi trovate la partenza sul foglio e il primo passo.",
+      "stuck": "Prima si cerchiano i numeri nell’ordine, a matita leggera, e solo dopo si disegna la strada. Il prossimo numero è «cinque in più»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-1",
+   "slug": "supplenza-matematica-classe-seconda-settimana-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 1",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 1",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 1: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "title": "Sudoku di immagini",
+     "instruction": "Ogni fila, colonna e riquadro vuole tutte e quattro le immagini: completa le celle vuote.",
+     "core": "logica-visiva-mobili-bn-g1158-2",
+     "spare": true,
+     "together": "Mi presento con un numero: ognuno sceglie un numero che gli piace e dice perché. Scrivili tutti sparsi alla lavagna. Alla fine cercate insieme due numeri che messi insieme fanno venti.",
+     "script": {
+      "say": "«In ogni fila, in ogni colonna e in ogni riquadro ci vanno tutte e quattro le immagini, una volta sola. Disegnate quelle che mancano, anche in modo molto semplice.»",
+      "first": "Cercate insieme il punto dove ci sono già più immagini: lì è più facile. Quali immagini vedete? Quale non può andare in quella casella, perché nella fila c’è già?",
+      "stuck": "Di’ con l’alunno i nomi delle quattro immagini sotto la griglia. Quelle che nella fila ci sono già si coprono con un dito. Che cosa resta?"
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fluency-within-20",
+     "type": "G1-216",
+     "title": "Addizioni a mente fino a 20",
+     "instruction": "Risolvi ogni operazione a mente e scrivi il risultato nel riquadro.",
+     "core": "calcolo-mentale-g1216-5",
+     "pause": "Braccia tese di lato, poi in alto, poi davanti. Cambiate posizione ogni volta che batto il banco.",
+     "hard": "calcolo-mentale-difficile-g1216-15",
+     "easy": "calcolo-mentale-facile-g1216-10",
+     "script": {
+      "say": "«Solo addizioni, e ogni addizione ha la sua scorciatoia: un doppio, un amico del 10, un 10 già pronto. Trovatela, calcolate e scrivete il risultato.»",
+      "first": "Parti da 8 + 7. Un minuto per pensare, senza alzare la mano. Poi tre bambini raccontano tre strade diverse, e tu le scrivi una accanto all’altra: arrivano tutte a 15.",
+      "stuck": "Si tiene in testa il numero più grande e si aggiunge l’altro un pezzo per volta. Il 10 è un buon posto per fermarsi."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-129",
+     "title": "La tavola del 100",
+     "instruction": "Alcuni numeri si nascondono. Scrivi ogni numero mancante nel suo riquadro.",
+     "core": "tabella-dei-numeri-uccelli-b-n-2-g1129-4",
+     "hard": "tabella-dei-numeri-difficile-natura-bn-g1129-4",
+     "easy": "tabella-dei-numeri-facile-insetti-e-scarafaggi-g1129-3",
+     "script": {
+      "say": "«Nella tavola del cento alcuni numeri si sono nascosti. Guardate la riga e guardate la colonna: tutte e due aiutano a trovarli. Poi scriveteli.»",
+      "first": "Leggete insieme la terza riga della tavola, poi scendete lungo la colonna del 5. «Che cosa cambia andando a destra? E scendendo?» Lascia che siano i bambini a dirlo.",
+      "stuck": "Si copre con il dito la casella e si guardano le vicine: quella prima, quella dopo, quella sopra. Con due vicine il numero si trova sempre."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Aiuta l'orango a trovare il banano",
+     "instruction": "Prima guarda tutto il labirinto. Poi traccia la strada dell'orango fino al banano.",
+     "core": "percorsi-e-labirinti-g1420",
+     "spare": true,
+     "together": "Indovino quello che pensi: «Pensa a un numero fino a dieci. Aggiungi due. Togli il numero di prima.» Tu dici: «Ti è rimasto due!» Come hai fatto? Lascia che la classe cerchi la spiegazione.",
+     "script": {
+      "say": "«Un labirinto più grande del solito. Guardatelo tutto prima di cominciare. Da dove si entra? Dove si vuole arrivare? Poi cercate la strada con il dito.»",
+      "first": "Chiedi alla classe che cosa si può fare quando una strada è chiusa. Raccogli due idee, per esempio tornare all’ultimo bivio oppure partire dall’arrivo. Ognuno sceglie la sua.",
+      "stuck": "Dall’arrivo le strade sono spesso di meno: si prova al contrario. Quando i due pezzi si incontrano, la strada è trovata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-2",
+   "slug": "supplenza-matematica-classe-seconda-settimana-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 2",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 2",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 2: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "title": "Coppie di immagini: completa allo stesso modo",
+     "instruction": "Guarda la prima coppia. Cerchia cosa completa la seconda allo stesso modo.",
+     "core": "logica-visiva-frutta-g1157",
+     "spare": true,
+     "together": "Catena di più due: il primo bambino dice 1, il secondo aggiunge due, il terzo aggiunge due… Dopo dieci bambini si torna indietro togliendo due. Si arriva di nuovo all’1?",
+     "script": {
+      "say": "«Guardate la prima coppia: che cosa è cambiato? La seconda coppia deve cambiare nello stesso modo. Cerchiate l’immagine giusta.»",
+      "first": "Disegna alla lavagna un cerchio grande e uno piccolo. Accanto disegna un quadrato grande e un punto di domanda. Che cosa ci va? E perché non un altro cerchio?",
+      "stuck": "Copri le risposte con la mano. «Com’era prima? E dopo?» Quando ha detto che cosa cambia, scopri le risposte."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:missing-number-equations",
+     "type": "G1-215",
+     "title": "Trova il numero mancante fino a 20",
+     "instruction": "Trova a mente il numero mancante e scrivilo nel riquadro.",
+     "core": "calcolo-mentale-g1215-5",
+     "pause": "In piedi su un piede solo finché conto fino a dieci. Poi sull’altro. Chi vuole si tiene al banco.",
+     "hard": "calcolo-mentale-difficile-g1215-15",
+     "easy": "calcolo-mentale-facile-g1215-10",
+     "script": {
+      "say": "«In ogni operazione manca qualcosa: a volte in mezzo, a volte all’inizio, a volte il risultato. Prima guardate che cosa manca. Poi calcolate e rileggete tutto.»",
+      "first": "Scrivi 6 + ▢ = 13. Raccogli due modi per trovarlo: contare da 6 in avanti oppure pensare a 13 − 6. Poi scrivi ▢ − 5 = 7 e chiedi: il numero nascosto sarà più grande o più piccolo di 7?",
+      "stuck": "Si scrive un numero a matita e si prova. È troppo? È poco? Dopo due prove il numero giusto è vicino."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223",
+     "title": "Numeri in lettere fino a 20",
+     "instruction": "Leggi il numero in cifre e cerchia il numero in lettere che gli corrisponde.",
+     "core": "numeri-in-lettere-g1223-3",
+     "hard": "numeri-in-lettere-difficile-g1223-14",
+     "easy": "numeri-in-lettere-facile-g1223-10",
+     "script": {
+      "say": "«Leggete il numero e dite il suo nome a bassa voce. Sotto ci sono tre parole: leggetele tutte, poi cerchiate quella giusta.»",
+      "first": "Scrivi alla lavagna 6 e 16 e, sotto, le parole «sedici» e «sei» in ordine sparso. La classe le legge con te e le unisce ai numeri. In che cosa si assomigliano? Dove cambiano?",
+      "stuck": "Dite il numero piano, sillaba per sillaba, e cercate la parola che comincia con lo stesso suono. Poi si legge fino in fondo, perché due parole possono cominciare uguali."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427",
+     "title": "Cammina solo sulle somme che fanno 10",
+     "instruction": "Aiuta l'alligatore ad arrivare al tronco. Cammina solo sulle pietre la cui somma fa 10.",
+     "core": "percorsi-e-labirinti-g1427-6",
+     "spare": true,
+     "together": "Parola e numero: di’ un numero e una parola insieme, «sei, lumaca». La classe ripete la serie, che si allunga ogni volta. Dopo cinque coppie chiedi soltanto: «Chi era con il quattro?»",
+     "script": {
+      "say": "«Per arrivare in fondo si cammina solo sulle pietre che fanno 10. Prima di mettere il piede calcolate. Se non fa 10, si cerca un’altra pietra vicina.»",
+      "first": "Ripassate gli amici del 10 con le mani: tu mostri alcune dita, la classe dice quante ne mancano. Poi trovate insieme la partenza e la prima pietra buona.",
+      "stuck": "Chi si perde segna con un puntino tutte le pietre che fanno 10 e solo dopo traccia la strada."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-3",
+   "slug": "supplenza-matematica-classe-seconda-settimana-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 3",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 3",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 3: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "title": "Giochi di logica con indizi a disegni: barra e trova",
+     "instruction": "Un disegno barrato vuol dire che il bambino non ce l'ha, un disegno cerchiato che ce l'ha. Barra sulla griglia, poi cerchia ogni risposta.",
+     "core": "giochi-di-logica-animali-dello-zoo-g1349-3",
+     "spare": true,
+     "together": "Chi manca nella fila? Scrivi i numeri da 40 a 50 in ordine, poi cancellane tre mentre la classe tiene gli occhi chiusi. Quali sono spariti? Alla seconda prova ne scambi anche due di posto.",
+     "script": {
+      "say": "«Leggiamo un indizio alla volta. Figura barrata: quel bambino non ce l’ha. Figura cerchiata: ce l’ha. Segnate nella griglia, poi cerchiate le risposte.»",
+      "first": "Nascondi in tre scatole, o sotto tre fogli, un gesso, una gomma e una matita. «Nella prima non c’è il gesso. Nella seconda c’è la gomma.» Fai una griglia alla lavagna e riempitela insieme. Leggi tu i nomi dei bambini.",
+      "stuck": "Quando un bambino ha la sua figura, nella stessa colonna gli altri ricevono una croce: quella figura non è più libera. Così resta un posto solo."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:word-problems",
+     "type": "G1-567",
+     "title": "Problemi: trova la parte che manca",
+     "instruction": "Leggi ogni problema. Nel modello a barre scrivi i due numeri che conosci e un punto interrogativo per la parte che manca. Scrivi un'operazione. Poi scrivi la risposta.",
+     "core": "problemi-con-addizioni-e-sottrazioni-giocattoli-bn-g1567-5",
+     "pause": "Fate cadere le braccia come pioggia, prima lenta, poi forte, poi di nuovo lenta.",
+     "hard": "problemi-con-addizioni-e-sottrazioni-difficile-aula-b-n-g1567-2",
+     "easy": "problemi-con-addizioni-e-sottrazioni-facile-verdure-bn-g1567-4",
+     "script": {
+      "say": "«In queste storie sapete quanti sono in tutto e quanti sono in una parte. L’altra parte è il mistero. Scrivete i due numeri nella barra, e un punto di domanda dove non sapete.»",
+      "first": "Disegna una barra lunga con scritto 12 e, sotto, una parte con 5 e una vuota. «Dodici bambini in palestra, cinque hanno la palla. Gli altri?» Un bambino mette il punto di domanda al posto giusto.",
+      "stuck": "Prima si cerca la frase con «in tutto»: quel numero va nella barra lunga. Chi preferisce può disegnare tanti puntini e coprire quelli che conosce."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123",
+     "title": "Conta per dieci",
+     "instruction": "Conta saltando di 10. Scrivi ogni numero mancante.",
+     "core": "tabella-dei-numeri-frutta-g1123",
+     "hard": "tabella-dei-numeri-difficile-verdure-g1123",
+     "easy": "tabella-dei-numeri-facile-dolci-e-dolciumi-g1123",
+     "script": {
+      "say": "«Si conta saltando: a ogni passo dieci in più. Guardate che cosa cambia da un numero all’altro e che cosa resta fermo. Poi riempite i posti vuoti.»",
+      "first": "La classe conta a saltelli con la voce: «quattro, quattordici, ventiquattro…» fino a dove riesce. Poi tu salti un numero apposta. Chi se ne accorge?",
+      "stuck": "Due numeri vicini bastano. Si guarda quello che c’è prima del posto vuoto e si aggiunge una decina sola."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: Allo zoo",
+     "instruction": "Cerchia le 7 differenze, 4 nella coppia di immagini a sinistra e 3 in quella a destra, e metti una crocetta per ognuna.",
+     "core": "gioco-delle-differenze-g1412-16",
+     "spare": true,
+     "together": "Il castello di cubi: disegna tre quadrati in basso, due in mezzo, uno in alto. Quanti sono? E se aggiungiamo un piano sotto, quanti ne servono? Continuate finché la lavagna basta.",
+     "script": {
+      "say": "«Ci sono due coppie di disegni. Per ogni coppia guardate sopra e sotto, trovate che cosa è cambiato e fate una crocetta per ogni differenza.»",
+      "first": "Due alunni si mettono uno di fronte all’altro. La classe li guarda e chiude gli occhi, loro scambiano una cosa sola, per esempio un astuccio. Che cosa è cambiato?",
+      "stuck": "Si sceglie una cosa nel disegno di sopra e si cerca nello stesso posto sotto. È uguale? Allora si passa a quella accanto, senza saltare qua e là."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-4",
+   "slug": "supplenza-matematica-classe-seconda-settimana-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 4",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 4",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 4: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-286",
+     "title": "Doppio o metà? Fino a 20",
+     "instruction": "Leggi ogni riquadro: trova il doppio o la metà del gruppo e scrivi il numero.",
+     "core": "doppio-e-meta-varie-g1286-5",
+     "spare": true,
+     "together": "La somma dei puntini: disegna la faccia di un dado con sei puntini e una con quattro. Quanti puntini in tutto? Cambiali più volte, sempre più in fretta. Alla fine ne disegni tre insieme.",
+     "script": {
+      "say": "«Sopra ogni riquadro c’è una parola: doppio o metà? Per il doppio si prende il gruppo due volte. Per la metà si divide in due parti uguali. Poi si scrive il numero.»",
+      "first": "Scrivi alla lavagna le due parole. Prendi otto gessetti: due bambini se li dividono, uno a te e uno a me, finché sono finiti. Quattro è la metà di otto. E il doppio di quattro?",
+      "stuck": "La metà si trova barrando le figure a coppie, una di qua e una di là. Per il doppio basta contare due volte lo stesso gruppo."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:add-three-addends",
+     "type": "G1-445",
+     "title": "Addiziona tre numeri",
+     "instruction": "Addiziona i tre numeri. Cerca due numeri che fanno 10 e sommali per primi.",
+     "core": "calcolo-mentale-g1445-5",
+     "pause": "Scrivete il vostro nome nell’aria con il gomito. Poi con il naso, piano.",
+     "hard": "calcolo-mentale-difficile-g1445-14",
+     "easy": "calcolo-mentale-facile-g1445-9",
+     "script": {
+      "say": "«Tre numeri, un solo risultato. Cercate prima i due che stanno bene insieme, poi aggiungete il terzo. L’ordine lo scegliete voi.»",
+      "first": "4 + 8 + 6: quali due fanno 10? Collegali con un arco. Resta l’8, e il conto è finito. Chi ha cominciato dai primi due arriva allo stesso numero, solo con più fatica.",
+      "stuck": "Si cerchiano i due numeri che fanno 10 e si barra il terzo quando è stato aggiunto. Se non si vedono, conviene partire dal più grande."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-352",
+     "title": "Numeri pari e dispari fino a 100: guarda le unità",
+     "instruction": "Leggi la regola in alto. Guarda solo la casella delle unità di ogni numero e segna il cerchio sotto pari o dispari.",
+     "core": "numeri-pari-e-dispari-g2352-4",
+     "hard": "numeri-pari-e-dispari-difficile-g2352-14",
+     "easy": "numeri-pari-e-dispari-facile-g2352-9",
+     "script": {
+      "say": "«Per sapere se un numero è pari o dispari basta l’ultima cifra, quella delle unità. Le decine non contano. Segnate il cerchio sotto la parola giusta.»",
+      "first": "Chiedi un numero qualsiasi sotto il cento. Chi pensa che sia pari si alza, chi pensa dispari resta seduto. Scrivetelo e guardate l’ultima cifra. Rifatelo con altri tre numeri, sempre più in fretta.",
+      "stuck": "Si copre la cifra delle decine e si guarda solo l’altra. Si può dividere in due gruppi uguali senza che avanzi niente?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-392",
+     "title": "Conta di 5 in 5 fino alla montagna",
+     "instruction": "Aiuta l'aquila ad arrivare alla montagna. Conta di 5 in 5 di pietra in pietra fino a 100.",
+     "core": "percorsi-e-labirinti-g2392-4",
+     "spare": true,
+     "together": "Applauso a coppie: di’ un numero. Se è pari, i vicini si battono le mani a vicenda; se è dispari, ognuno batte una volta sul banco. Mescola numeri piccoli e numeri grandi.",
+     "script": {
+      "say": "«Per attraversare si conta di cinque in cinque, fino a cento. Cercate ogni volta il numero che viene dopo: è sempre lì vicino. Un numero sbagliato porta fuori strada.»",
+      "first": "Contate insieme di cinque in cinque aprendo una mano a ogni numero. Con quali cifre finiscono tutti? Poi trovate la partenza sul foglio e il primo passo.",
+      "stuck": "Prima si cerchiano i numeri nell’ordine, a matita leggera, e solo dopo si disegna la strada. Il prossimo numero è «cinque in più»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-5",
+   "slug": "supplenza-matematica-classe-seconda-settimana-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 5",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 5",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 5: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-540",
+     "title": "Messaggio segreto con i numeri",
+     "instruction": "Leggi e scrivi parole in codice. Scopri il messaggio. ABCDE F GH I LM 1 2 3 4 5 6 7 8 9 10 11 NOPQR S TUV Z 12 13 14 15 16 17 18 19 20 21 1 Ogni numero è una lettera. Scrivi le parole.",
+     "core": "codice-segreto-g1540-3",
+     "spare": true,
+     "together": "Trova l’intruso: 12, 30, 45, 80. Quale non c’entra? Ogni numero può essere l’intruso, se qualcuno trova un buon motivo. Raccogli almeno tre motivi diversi.",
+     "script": {
+      "say": "«Oggi siete agenti segreti. In alto c’è la chiave: sopra le lettere, sotto i numeri. Cercate un numero, trovate la sua lettera e scrivetela nella casella.»",
+      "first": "Alla lavagna vanno i numeri 3, 1, 17, 1. Un gruppo cerca il primo, un gruppo il secondo… Che parola esce? Adesso a rovescio: con quali numeri si scrive «sì»?",
+      "stuck": "Un righello appoggiato sotto la chiave tiene il segno. Conviene scrivere subito ogni lettera, prima di cercare la seguente."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fluency-within-20",
+     "type": "G1-216",
+     "title": "Addizioni a mente fino a 20",
+     "instruction": "Risolvi ogni operazione a mente e scrivi il risultato nel riquadro.",
+     "core": "calcolo-mentale-g1216-6",
+     "pause": "Stringete i pugni, contate fino a quattro, lasciate. Lo stesso con le spalle e con il viso.",
+     "hard": "calcolo-mentale-difficile-g1216-16",
+     "easy": "calcolo-mentale-facile-g1216-11",
+     "script": {
+      "say": "«Sono addizioni che conoscete già. Oggi provate a farle senza dita: per ognuna pensate prima a come la volete fare, poi scrivete.»",
+      "first": "Scrivi 4 + 8. Si può girare? Si può passare dal 10? Se l’8 fosse un 10, quanto farebbe? Ogni gruppo di banchi prova una di queste vie e la racconta agli altri: il 12 deve uscire sempre.",
+      "stuck": "Girare l’addizione la rende spesso più facile: si parte dal numero maggiore. Chi si blocca salta un riquadro e ci torna dopo."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305",
+     "title": "La linea dei numeri da 40 a 60",
+     "instruction": "La linea comincia da 40, non da zero. Conta in avanti dal numero scritto che viene prima di ogni freccia e scrivi il numero indicato.",
+     "core": "linea-dei-numeri-g2305-4",
+     "hard": "linea-dei-numeri-difficile-g2305-13",
+     "easy": "linea-dei-numeri-facile-g2305-8",
+     "script": {
+      "say": "«Guardate da dove comincia la linea: non da zero! Ogni tacca vale uno. Partite dal numero scritto che sta prima della freccia e contate in avanti.»",
+      "first": "Disegna un pezzo di linea che va da 70 a 90 e scrivi solo 70, 80 e 90. Punta una freccia tre tacche dopo l’80. Che numero è? E conviene partire dal 70 o dall’80?",
+      "stuck": "Il numero di partenza si dice, ma non si conta come salto. Il dito si muove e solo allora si va avanti di uno."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Aiuta il coniglio a trovare il cavolo",
+     "instruction": "Prima guarda tutto il labirinto. Poi traccia la strada del coniglio fino al cavolo.",
+     "core": "percorsi-e-labirinti-g1420-6",
+     "spare": true,
+     "together": "Le castagne nascoste: metti in una scatola dei pezzetti di carta appallottolata, senza farli contare. Ognuno scrive una stima. Poi si conta a mucchietti da dieci. Una stima serve ad avvicinarsi, non a vincere.",
+     "script": {
+      "say": "«Un labirinto più grande del solito. Guardatelo tutto prima di cominciare. Da dove si entra? Dove si vuole arrivare? Poi cercate la strada con il dito.»",
+      "first": "Chiedi alla classe che cosa si può fare quando una strada è chiusa. Raccogli due idee, per esempio tornare all’ultimo bivio oppure partire dall’arrivo. Ognuno sceglie la sua.",
+      "stuck": "Dall’arrivo le strade sono spesso di meno: si prova al contrario. Quando i due pezzi si incontrano, la strada è trovata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-6",
+   "slug": "supplenza-matematica-classe-seconda-settimana-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 6",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 6",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 6: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "title": "Trova e descrivi le differenze",
+     "instruction": "Cerchia le 3 differenze (qualcosa può mancare), poi scrivi una frase per ognuna sulle righe, usando le parole dei due riquadri.",
+     "core": "gioco-delle-differenze-g2389-8",
+     "spare": true,
+     "together": "Quanto manca al cento? Di’ 90, poi 70, poi 85. I bambini pensano in silenzio, mostrano il pollice quando sono pronti e rispondono in coro al tuo segnale.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma tre cose sono cambiate. Prima cerchiatele. Poi scrivete una frase per ognuna: le parole che servono sono nei due riquadri.»",
+      "first": "Mostra due fogli: su uno c’è un sole grande, sull’altro un sole piccolo e una nuvola in più. La classe trova le differenze e prova a dirle con una frase intera: «Nell’immagine 2 il sole…»",
+      "stuck": "Per la frase si prende una parola dal primo riquadro e un pezzo dal secondo. Si legge tutto a bassa voce: se suona bene, si scrive."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:missing-number-equations",
+     "type": "G1-215",
+     "title": "Trova il numero mancante fino a 20",
+     "instruction": "Trova a mente il numero mancante e scrivilo nel riquadro.",
+     "core": "calcolo-mentale-g1215-6",
+     "pause": "Sedici passi sul posto: i primi otto pesanti come un orso, gli altri otto leggeri come un gatto.",
+     "hard": "calcolo-mentale-difficile-g1215-16",
+     "easy": "calcolo-mentale-facile-g1215-11",
+     "script": {
+      "say": "«In ogni calcolo è sparito un numero. Può mancare davanti, in mezzo o alla fine: guardate bene dove, prima di contare. Poi rileggete tutto per vedere se torna.»",
+      "first": "Scrivi 3 + ▢ = 11 e poi ▢ − 4 = 6. In quale dei due il numero nascosto è più grande di tutti gli altri? Fate la prova mettendolo al suo posto.",
+      "stuck": "Una linea da 0 a 20 sul quaderno aiuta: si segnano i due numeri che si conoscono e si contano i passi tra l’uno e l’altro."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131",
+     "title": "1 in più, 1 in meno",
+     "instruction": "Scrivi il numero con 1 in meno e quello con 1 in più.",
+     "core": "tabella-dei-numeri-g1131-3",
+     "hard": "tabella-dei-numeri-difficile-g1131-10",
+     "easy": "tabella-dei-numeri-facile-g1131-8",
+     "script": {
+      "say": "«In mezzo c’è il numero. A sinistra scrivete quello che viene subito prima, a destra quello che viene subito dopo.»",
+      "first": "Di’ 26: chi sta a sinistra risponde con il vicino più piccolo, chi sta a destra con il vicino più grande. Provate anche con un numero tondo, per esempio 60. Perché lì bisogna pensare di più?",
+      "stuck": "Contare piano in avanti partendo da due numeri prima: il vicino si incontra lungo la strada."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427",
+     "title": "Cammina solo sulle somme che fanno 10",
+     "instruction": "Aiuta il dinosauro ad arrivare all'albero alto. Cammina solo sulle pietre la cui somma fa 10.",
+     "core": "percorsi-e-labirinti-g1427-7",
+     "spare": true,
+     "together": "C’è un errore? Scrivi tre calcoli facili, uno sbagliato. I bambini cercano l’errore e spiegano che cosa avrà pensato chi l’ha fatto. Poi preparano loro un errore per te.",
+     "script": {
+      "say": "«Per arrivare in fondo si cammina solo sulle pietre che fanno 10. Prima di mettere il piede calcolate. Se non fa 10, si cerca un’altra pietra vicina.»",
+      "first": "Ripassate gli amici del 10 con le mani: tu mostri alcune dita, la classe dice quante ne mancano. Poi trovate insieme la partenza e la prima pietra buona.",
+      "stuck": "Chi si perde segna con un puntino tutte le pietre che fanno 10 e solo dopo traccia la strada."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-7",
+   "slug": "supplenza-matematica-classe-seconda-settimana-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 7",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 7",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 7: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "title": "Sudoku di immagini",
+     "instruction": "Ogni fila, colonna e riquadro vuole tutte e quattro le immagini: completa le celle vuote.",
+     "core": "logica-visiva-attivita-g1158-3",
+     "spare": true,
+     "together": "Caldo e freddo con i numeri: un bambino fa il custode. Pensa a un numero sotto il cento e te lo dice all’orecchio. La classe prova a indovinarlo. Il custode dice solo «caldo» o «freddo», e voi segnate i tentativi sulla linea.",
+     "script": {
+      "say": "«In ogni fila, in ogni colonna e in ogni riquadro ci vanno tutte e quattro le immagini, una volta sola. Disegnate quelle che mancano, anche in modo molto semplice.»",
+      "first": "Cercate insieme il punto dove ci sono già più immagini: lì è più facile. Quali immagini vedete? Quale non può andare in quella casella, perché nella fila c’è già?",
+      "stuck": "Di’ con l’alunno i nomi delle quattro immagini sotto la griglia. Quelle che nella fila ci sono già si coprono con un dito. Che cosa resta?"
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G2-504",
+     "title": "Somma decine e unità",
+     "instruction": "Somma le decine. Somma le unità. Poi somma i due risultati.",
+     "core": "calcolo-mentale-g2504-4",
+     "pause": "Con le mani disegnate nell’aria un quadrato grande, poi un cerchio, poi un triangolo.",
+     "hard": "calcolo-mentale-difficile-g2504-13",
+     "easy": "calcolo-mentale-facile-g2504-8",
+     "script": {
+      "say": "«Spezzate i numeri: le decine con le decine, le unità con le unità. Poi mettete insieme i due risultati. I posti da riempire vi fanno vedere la strada.»",
+      "first": "Scrivi 34 e 25 uno accanto all’altro. Un bambino sottolinea le decine, un altro fa un puntino sotto le unità. Quante decine in tutto? Quante unità? E adesso insieme?",
+      "stuck": "Un cerchio intorno alle decine e una riga sotto le unità: si vede subito quali numeri vanno sommati per primi."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-129",
+     "title": "La tavola del 100",
+     "instruction": "Alcuni numeri si nascondono. Scrivi ogni numero mancante nel suo riquadro.",
+     "core": "tabella-dei-numeri-accessori-g1129-5",
+     "hard": "tabella-dei-numeri-difficile-cibo-bn-g1129-2",
+     "easy": "tabella-dei-numeri-facile-dinosauri-g1129",
+     "script": {
+      "say": "«Nella tavola del cento alcuni numeri si sono nascosti. Guardate la riga e guardate la colonna: tutte e due aiutano a trovarli. Poi scriveteli.»",
+      "first": "Leggete insieme la terza riga della tavola, poi scendete lungo la colonna del 5. «Che cosa cambia andando a destra? E scendendo?» Lascia che siano i bambini a dirlo.",
+      "stuck": "Si copre con il dito la casella e si guardano le vicine: quella prima, quella dopo, quella sopra. Con due vicine il numero si trova sempre."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Porta alla gru il suo numero",
+     "instruction": "Parti dal numero del camion e scrivi il nuovo numero nella casella di ogni cartello. Trova la strada che finisce sul numero della gru.",
+     "core": "percorsi-e-labirinti-g2393",
+     "spare": true,
+     "together": "Scende la foglia: disegna un albero alto e una foglia che parte da 50. Ogni bambino la fa scendere togliendo un numero a scelta fino a dieci. Chi la posa a terra, allo zero, sceglie dove farla volare domani.",
+     "script": {
+      "say": "«Partite con un numero. A ogni cartello il numero cambia: c’è scritto quanto aggiungere o togliere. Una sola strada arriva al numero del traguardo.»",
+      "first": "Sei un numero che cammina: parti da 40 e la classe ti dà gli ordini, +10, −1, −10, +5. A ogni ordine fai un passo e tutti dicono chi sei diventato. Dove sei arrivato?",
+      "stuck": "Si scrive il nuovo numero nella casella prima di andare avanti. Se alla fine non torna, si riprende dall’ultimo bivio, non da capo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-8",
+   "slug": "supplenza-matematica-classe-seconda-settimana-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 8",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 8",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 8: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "title": "Coppie di immagini: completa allo stesso modo",
+     "instruction": "Guarda la prima coppia. Cerchia cosa completa la seconda allo stesso modo.",
+     "core": "logica-visiva-veicoli-g1157",
+     "spare": true,
+     "together": "Una storia a pezzi: tu cominci, «Sul treno ci sono 28 persone». Un bambino aggiunge una frase con un numero, un altro fa la domanda, tutti insieme trovano l’operazione.",
+     "script": {
+      "say": "«Guardate la prima coppia: che cosa è cambiato? La seconda coppia deve cambiare nello stesso modo. Cerchiate l’immagine giusta.»",
+      "first": "Disegna alla lavagna un cerchio grande e uno piccolo. Accanto disegna un quadrato grande e un punto di domanda. Che cosa ci va? E perché non un altro cerchio?",
+      "stuck": "Copri le risposte con la mano. «Com’era prima? E dopo?» Quando ha detto che cosa cambia, scopri le risposte."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-500",
+     "title": "Addizioni sulla linea dei numeri vuota",
+     "instruction": "Disegna i tuoi salti sulla linea vuota. Scrivi il risultato.",
+     "core": "linea-dei-numeri-g2500-3",
+     "pause": "Alzatevi lentissimi, contando fino a otto, e sedetevi altrettanto lentamente.",
+     "hard": "linea-dei-numeri-difficile-g2500-12",
+     "easy": "linea-dei-numeri-facile-g2500-7",
+     "script": {
+      "say": "«La linea è vuota perché la riempite voi. Mettete a sinistra il primo numero e poi saltate in avanti. Salti grandi o piccoli: decidete voi.»",
+      "first": "Disegna una linea senza numeri e parti da 36. Dobbiamo aggiungere 23. Chi vuole fare un salto da venti? Chi due da dieci? Disegna tutte e due le strade, una sopra e una sotto: dove arrivano?",
+      "stuck": "Si comincia con salti da dieci, che sono i più comodi, e si scrive il numero a ogni arrivo. Le unità vengono alla fine."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123",
+     "title": "Conta per dieci",
+     "instruction": "Conta saltando di 10. Scrivi ogni numero mancante.",
+     "core": "tabella-dei-numeri-veicoli-g1123",
+     "hard": "tabella-dei-numeri-difficile-fattoria-bn-g1123-2",
+     "easy": "tabella-dei-numeri-facile-verdure-bn-g1123-2",
+     "script": {
+      "say": "«Si conta saltando: a ogni passo dieci in più. Guardate che cosa cambia da un numero all’altro e che cosa resta fermo. Poi riempite i posti vuoti.»",
+      "first": "La classe conta a saltelli con la voce: «quattro, quattordici, ventiquattro…» fino a dove riesce. Poi tu salti un numero apposta. Chi se ne accorge?",
+      "stuck": "Due numeri vicini bastano. Si guarda quello che c’è prima del posto vuoto e si aggiunge una decina sola."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: In paese",
+     "instruction": "Cerchia le 7 differenze, 4 nella coppia di immagini a sinistra e 3 in quella a destra, e metti una crocetta per ognuna.",
+     "core": "gioco-delle-differenze-g1412-17",
+     "spare": true,
+     "together": "Il telegramma: riassumete la lezione di oggi in sei parole, non una di più. Raccogli tre proposte e contate le parole sulle dita. Quale telegramma capirebbe anche chi oggi è assente?",
+     "script": {
+      "say": "«Ci sono due coppie di disegni. Per ogni coppia guardate sopra e sotto, trovate che cosa è cambiato e fate una crocetta per ogni differenza.»",
+      "first": "Due alunni si mettono uno di fronte all’altro. La classe li guarda e chiude gli occhi, loro scambiano una cosa sola, per esempio un astuccio. Che cosa è cambiato?",
+      "stuck": "Si sceglie una cosa nel disegno di sopra e si cerca nello stesso posto sotto. È uguale? Allora si passa a quella accanto, senza saltare qua e là."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-9",
+   "slug": "supplenza-matematica-classe-seconda-settimana-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 9",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 9",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 9: 45 minuti, 2 schede e 2 schede in più, solo ripasso. La guida dice al supplente cosa fare passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "title": "Giochi di logica con indizi a disegni: barra e trova",
+     "instruction": "Un disegno barrato vuol dire che il bambino non ce l'ha, un disegno cerchiato che ce l'ha. Barra sulla griglia, poi cerchia ogni risposta.",
+     "core": "giochi-di-logica-animali-domestici-g1349-4",
+     "spare": true,
+     "together": "Il doppio in silenzio: scrivi 7. Un bambino viene e scrive il doppio, un altro il doppio del doppio. Nessuno parla. Dove vi fermate? Ricominciate da 3.",
+     "script": {
+      "say": "«Leggiamo un indizio alla volta. Figura barrata: quel bambino non ce l’ha. Figura cerchiata: ce l’ha. Segnate nella griglia, poi cerchiate le risposte.»",
+      "first": "Nascondi in tre scatole, o sotto tre fogli, un gesso, una gomma e una matita. «Nella prima non c’è il gesso. Nella seconda c’è la gomma.» Fai una griglia alla lavagna e riempitela insieme. Leggi tu i nomi dei bambini.",
+      "stuck": "Quando un bambino ha la sua figura, nella stessa colonna gli altri ricevono una croce: quella figura non è più libera. Così resta un posto solo."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:word-problems",
+     "type": "G1-567",
+     "title": "Problemi: trova la parte che manca",
+     "instruction": "Leggi ogni problema. Nel modello a barre scrivi i due numeri che conosci e un punto interrogativo per la parte che manca. Scrivi un'operazione. Poi scrivi la risposta.",
+     "core": "problemi-con-addizioni-e-sottrazioni-cucina-bn-g1567-3",
+     "pause": "Strofinate le mani finché sono calde e appoggiatele sugli occhi chiusi. Tre respiri.",
+     "hard": "problemi-con-addizioni-e-sottrazioni-difficile-accessori-g1567-3",
+     "easy": "problemi-con-addizioni-e-sottrazioni-facile-accessori-g1567-5",
+     "script": {
+      "say": "«In queste storie sapete quanti sono in tutto e quanti sono in una parte. L’altra parte è il mistero. Scrivete i due numeri nella barra, e un punto di domanda dove non sapete.»",
+      "first": "Disegna una barra lunga con scritto 12 e, sotto, una parte con 5 e una vuota. «Dodici bambini in palestra, cinque hanno la palla. Gli altri?» Un bambino mette il punto di domanda al posto giusto.",
+      "stuck": "Prima si cerca la frase con «in tutto»: quel numero va nella barra lunga. Chi preferisce può disegnare tanti puntini e coprire quelli che conosce."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-352",
+     "title": "Numeri pari e dispari fino a 100: guarda le unità",
+     "instruction": "Leggi la regola in alto. Guarda solo la casella delle unità di ogni numero e segna il cerchio sotto pari o dispari.",
+     "core": "numeri-pari-e-dispari-g2352-5",
+     "hard": "numeri-pari-e-dispari-difficile-g2352-15",
+     "easy": "numeri-pari-e-dispari-facile-g2352-10",
+     "script": {
+      "say": "«Per sapere se un numero è pari o dispari basta l’ultima cifra, quella delle unità. Le decine non contano. Segnate il cerchio sotto la parola giusta.»",
+      "first": "Chiedi un numero qualsiasi sotto il cento. Chi pensa che sia pari si alza, chi pensa dispari resta seduto. Scrivetelo e guardate l’ultima cifra. Rifatelo con altri tre numeri, sempre più in fretta.",
+      "stuck": "Si copre la cifra delle decine e si guarda solo l’altra. Si può dividere in due gruppi uguali senza che avanzi niente?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Aiuta la tartaruga a trovare l'anguria",
+     "instruction": "Prima guarda tutto il labirinto. Poi traccia la strada della tartaruga fino all'anguria.",
+     "core": "percorsi-e-labirinti-g1420-8",
+     "spare": true,
+     "together": "Due verità e una bugia: di’ «48 è pari, 48 è più grande di 50, 48 ha quattro decine». Qual è la bugia? Poi ogni coppia ne prepara tre sul proprio numero.",
+     "script": {
+      "say": "«Un labirinto più grande del solito. Guardatelo tutto prima di cominciare. Da dove si entra? Dove si vuole arrivare? Poi cercate la strada con il dito.»",
+      "first": "Chiedi alla classe che cosa si può fare quando una strada è chiusa. Raccogli due idee, per esempio tornare all’ultimo bivio oppure partire dall’arrivo. Ognuno sceglie la sua.",
+      "stuck": "Dall’arrivo le strade sono spesso di meno: si prova al contrario. Quando i due pezzi si incontrano, la strada è trovata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-10",
+   "slug": "supplenza-matematica-classe-seconda-settimana-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 10",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 10",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 10: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-286",
+     "title": "Doppio o metà? Fino a 20",
+     "instruction": "Leggi ogni riquadro: trova il doppio o la metà del gruppo e scrivi il numero.",
+     "core": "doppio-e-meta-sport-bn-g1286-6",
+     "spare": true,
+     "together": "L’operazione misteriosa: scrivi 4▢ + 2▢ = 65. Quali cifre ci possono stare? Ci sono più soluzioni: raccoglietele in ordine e guardate come cambiano i due numeri.",
+     "script": {
+      "say": "«Sopra ogni riquadro c’è una parola: doppio o metà? Per il doppio si prende il gruppo due volte. Per la metà si divide in due parti uguali. Poi si scrive il numero.»",
+      "first": "Scrivi alla lavagna le due parole. Prendi otto gessetti: due bambini se li dividono, uno a te e uno a me, finché sono finiti. Quattro è la metà di otto. E il doppio di quattro?",
+      "stuck": "La metà si trova barrando le figure a coppie, una di qua e una di là. Per il doppio basta contare due volte lo stesso gruppo."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:column-method",
+     "type": "G2-255",
+     "title": "Addizioni in colonna a due cifre",
+     "instruction": "Calcola una cifra alla volta, partendo sempre dalle unità.",
+     "core": "operazioni-in-colonna-g2255-4",
+     "pause": "Guardate il soffitto, il pavimento, la porta, la finestra. Muovete solo gli occhi, due volte.",
+     "hard": "operazioni-in-colonna-difficile-g2255-13",
+     "easy": "operazioni-in-colonna-facile-g2255-8",
+     "script": {
+      "say": "«Ogni numero sta nella sua colonna. Si parte da destra, dalle unità, poi si passa alle decine. Una cifra per casella.»",
+      "first": "Scrivi 32 + 46 in riga e chiedi a un bambino di metterlo in colonna. Che cosa deve stare sotto che cosa? Calcolate insieme e poi guardate: il risultato è vicino a quello che vi aspettavate?",
+      "stuck": "Un foglietto copre la colonna delle decine finché le unità non sono pronte. Poi si sposta."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305",
+     "title": "La linea dei numeri da 40 a 60",
+     "instruction": "La linea comincia da 40, non da zero. Conta in avanti dal numero scritto che viene prima di ogni freccia e scrivi il numero indicato.",
+     "core": "linea-dei-numeri-g2305-5",
+     "hard": "linea-dei-numeri-difficile-g2305-14",
+     "easy": "linea-dei-numeri-facile-g2305-9",
+     "script": {
+      "say": "«Guardate da dove comincia la linea: non da zero! Ogni tacca vale uno. Partite dal numero scritto che sta prima della freccia e contate in avanti.»",
+      "first": "Disegna un pezzo di linea che va da 70 a 90 e scrivi solo 70, 80 e 90. Punta una freccia tre tacche dopo l’80. Che numero è? E conviene partire dal 70 o dall’80?",
+      "stuck": "Il numero di partenza si dice, ma non si conta come salto. Il dito si muove e solo allora si va avanti di uno."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427",
+     "title": "Cammina solo sulle somme che fanno 10",
+     "instruction": "Aiuta la giraffa ad arrivare al baobab. Cammina solo sulle pietre la cui somma fa 10.",
+     "core": "percorsi-e-labirinti-g1427",
+     "spare": true,
+     "together": "Il ponte di dita: due vicini mostrano insieme un numero tra dieci e venti, senza parlare e senza mettersi d’accordo prima. Se è troppo, uno abbassa qualche dito. Dopo quattro numeri si scambiano i ruoli.",
+     "script": {
+      "say": "«Per arrivare in fondo si cammina solo sulle pietre che fanno 10. Prima di mettere il piede calcolate. Se non fa 10, si cerca un’altra pietra vicina.»",
+      "first": "Ripassate gli amici del 10 con le mani: tu mostri alcune dita, la classe dice quante ne mancano. Poi trovate insieme la partenza e la prima pietra buona.",
+      "stuck": "Chi si perde segna con un puntino tutte le pietre che fanno 10 e solo dopo traccia la strada."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-11",
+   "slug": "supplenza-matematica-classe-seconda-settimana-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 11",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 11",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 11: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-540",
+     "title": "Messaggio segreto con i numeri",
+     "instruction": "Leggi e scrivi parole in codice. Scopri il messaggio. ABCDE F GH I LM 1 2 3 4 5 6 7 8 9 10 11 NOPQR S TUV Z 12 13 14 15 16 17 18 19 20 21 1 Ogni numero è una lettera. Scrivi le parole.",
+     "core": "codice-segreto-g1540-4",
+     "spare": true,
+     "together": "Vero o falso in piedi: di’ una frase, per esempio «36 + 27 fa più di 60». Chi pensa che sia vera si alza, chi pensa che sia falsa resta seduto. Poi uno di ogni gruppo spiega.",
+     "script": {
+      "say": "«Oggi siete agenti segreti. In alto c’è la chiave: sopra le lettere, sotto i numeri. Cercate un numero, trovate la sua lettera e scrivetela nella casella.»",
+      "first": "Alla lavagna vanno i numeri 3, 1, 17, 1. Un gruppo cerca il primo, un gruppo il secondo… Che parola esce? Adesso a rovescio: con quali numeri si scrive «sì»?",
+      "stuck": "Un righello appoggiato sotto la chiave tiene il segno. Conviene scrivere subito ogni lettera, prima di cercare la seguente."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:column-addition-with-a-carry",
+     "type": "G1-923",
+     "title": "Addizioni in colonna con il riporto, classe seconda",
+     "instruction": "Calcola in colonna. Quando serve il riporto?",
+     "core": "operazioni-in-colonna-g1923-3",
+     "pause": "Fate un remo con le braccia: dieci colpi da una parte, dieci dall’altra.",
+     "hard": "operazioni-in-colonna-difficile-g1923-12",
+     "easy": "operazioni-in-colonna-facile-g1923-7",
+     "script": {
+      "say": "«Sommate le unità. Se arrivate a dieci o più, scrivete le unità che avanzano e portate la decina nella colonna accanto: c’è un posto apposta in alto.»",
+      "first": "26 + 37 alla lavagna, in colonna. Sei più sette: quanto fa, e dove lo scrivo tutto? Lascia che la classe ti corregga quando fai finta di dimenticare la decina in più.",
+      "stuck": "La decina riportata si scrive subito, prima di fare qualsiasi altra cosa. Poi la si cerchia, così nella somma delle decine nessuno la perde."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-210",
+     "title": "Numeri in lettere",
+     "instruction": "Leggi il numero in cifre e cerchia il numero in lettere che gli corrisponde.",
+     "core": "numeri-in-lettere-g1210-4",
+     "hard": "numeri-in-lettere-difficile-g1210-13",
+     "easy": "numeri-in-lettere-facile-g1210-8",
+     "script": {
+      "say": "«Leggete il numero in cifre, poi le parole vicino. Una sola è quella giusta. Leggete ogni parola fino in fondo, perché molte cominciano nello stesso modo.»",
+      "first": "Di’ «trentacinque» e «cinquantatré». Quale comincia con il tre? Scrivi tutti e due i numeri in cifre e in lettere. Sono fatti con le stesse cifre: che cosa è cambiato?",
+      "stuck": "La parola si divide in due con una lineetta: prima le decine, poi le unità. Ogni pezzo si confronta con la sua cifra."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Calcola lungo la strada fino al grano",
+     "instruction": "Parti dal numero del camioncino e scrivi il nuovo numero in ogni casella. Trova la strada che finisce sul numero del grano.",
+     "core": "percorsi-e-labirinti-g2393-4",
+     "spare": true,
+     "together": "Riporto in piedi: i bambini si alzano uno alla volta e si contano. Quando sono dieci, tu disegni una decina alla lavagna e quei dieci si siedono. Si continua finché tutti sono stati contati. Quante decine e quante unità alla fine?",
+     "script": {
+      "say": "«Partite con un numero. A ogni cartello il numero cambia: c’è scritto quanto aggiungere o togliere. Una sola strada arriva al numero del traguardo.»",
+      "first": "Sei un numero che cammina: parti da 40 e la classe ti dà gli ordini, +10, −1, −10, +5. A ogni ordine fai un passo e tutti dicono chi sei diventato. Dove sei arrivato?",
+      "stuck": "Si scrive il nuovo numero nella casella prima di andare avanti. Se alla fine non torna, si riprende dall’ultimo bivio, non da capo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-12",
+   "slug": "supplenza-matematica-classe-seconda-settimana-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 12",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 12",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 12: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "title": "Trova e descrivi le differenze",
+     "instruction": "Cerchia le 3 differenze (qualcosa può mancare), poi scrivi una frase per ognuna sulle righe, usando le parole dei due riquadri.",
+     "core": "gioco-delle-differenze-g2389-9",
+     "spare": true,
+     "together": "Il conto del mese: scrivi alla lavagna quanti giorni ha il mese e il numero di oggi. Quanti ne sono passati? Quanti ne restano? Ogni coppia trova un modo suo per controllare.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma tre cose sono cambiate. Prima cerchiatele. Poi scrivete una frase per ognuna: le parole che servono sono nei due riquadri.»",
+      "first": "Mostra due fogli: su uno c’è un sole grande, sull’altro un sole piccolo e una nuvola in più. La classe trova le differenze e prova a dirle con una frase intera: «Nell’immagine 2 il sole…»",
+      "stuck": "Per la frase si prende una parola dal primo riquadro e un pezzo dal secondo. Si legge tutto a bassa voce: se suona bene, si scrive."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-360",
+     "title": "Sottrazioni con il prestito",
+     "instruction": "Risolvi ogni operazione in colonna. Usa il riporto o il prestito quando serve.",
+     "core": "operazioni-in-colonna-g3360-4",
+     "pause": "Alzatevi e fate finta di salire una scala: dodici gradini su, dodici gradini giù, sul posto.",
+     "hard": "operazioni-in-colonna-difficile-g3360-13",
+     "easy": "operazioni-in-colonna-facile-g3360-8",
+     "script": {
+      "say": "«A volte le unità di sopra non bastano. Allora si prende una decina: si cancella, se ne scrive una in meno e le unità diventano dieci di più. Guardate ogni volta se serve.»",
+      "first": "Calcolate insieme 62 − 35. Da 2 posso togliere 5? No. Un bambino racconta che cosa succede alle sei decine, e tu lo scrivi sopra, piccolo. La classe dice «cambio» oppure «prestito»: chiedi quale parola usano di solito.",
+      "stuck": "Prima di calcolare si guarda solo la colonna delle unità: il numero di sopra è più piccolo? Allora si prepara subito il cambio, e poi si toglie."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:one-ten-more-less",
+     "type": "G1-131",
+     "title": "1 in più, 1 in meno",
+     "instruction": "Scrivi il numero con 1 in meno e quello con 1 in più.",
+     "core": "tabella-dei-numeri-g1131-4",
+     "hard": "tabella-dei-numeri-difficile-g1131-11",
+     "easy": "tabella-dei-numeri-facile-g1131-9",
+     "script": {
+      "say": "«In mezzo c’è il numero. A sinistra scrivete quello che viene subito prima, a destra quello che viene subito dopo.»",
+      "first": "Di’ 26: chi sta a sinistra risponde con il vicino più piccolo, chi sta a destra con il vicino più grande. Provate anche con un numero tondo, per esempio 60. Perché lì bisogna pensare di più?",
+      "stuck": "Contare piano in avanti partendo da due numeri prima: il vicino si incontra lungo la strada."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "title": "Unisci i puntini contando di 5 in 5",
+     "instruction": "Da 5 a 50; il resto è già disegnato.",
+     "core": "unisci-i-puntini-g2304",
+     "spare": true,
+     "together": "Fiocchi uguali: piega un foglio due volte e strappa dei pezzetti sui bordi. Prima di aprirlo, la classe immagina che cosa si vedrà. Quanti buchi? E perché sono più degli strappi?",
+     "script": {
+      "say": "«Unite i puntini contando di cinque in cinque. Partite dal 5 e fate linee dritte da un puntino all’altro. Alla fine il disegno è completo.»",
+      "first": "Una metà della classe dice 5, 15, 25…, l’altra risponde 10, 20, 30… Piano, poi un po’ più svelti. Dove si trova il 5 sul foglio? Mettete lì la punta della matita.",
+      "stuck": "Prima di tirare la linea si cerca con gli occhi il puntino e lo si tocca. Se il numero non si trova, di solito è dall’altra parte della figura."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-13",
+   "slug": "supplenza-matematica-classe-seconda-settimana-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 13",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 13",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 13: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "title": "Sudoku di immagini",
+     "instruction": "Ogni fila, colonna e riquadro vuole tutte e quattro le immagini: completa le celle vuote.",
+     "core": "logica-visiva-oggetti-bn-g1158-4",
+     "spare": true,
+     "together": "Sondaggio lampo: «Meglio il mare, la montagna o il lago?» Ogni bambino mette un segnetto sotto la sua risposta. Poi la classe inventa tre domande a cui il disegno sa rispondere, e una a cui non sa rispondere.",
+     "script": {
+      "say": "«In ogni fila, in ogni colonna e in ogni riquadro ci vanno tutte e quattro le immagini, una volta sola. Disegnate quelle che mancano, anche in modo molto semplice.»",
+      "first": "Cercate insieme il punto dove ci sono già più immagini: lì è più facile. Quali immagini vedete? Quale non può andare in quella casella, perché nella fila c’è già?",
+      "stuck": "Di’ con l’alunno i nomi delle quattro immagini sotto la griglia. Quelle che nella fila ci sono già si coprono con un dito. Che cosa resta?"
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:two-step-word-problems",
+     "type": "G2-506",
+     "title": "Problemi entro il 100: domanda, operazione, risposta",
+     "instruction": "Leggi ogni problema. Se manca la domanda, scrivine una. Poi scrivi l'operazione e la risposta.",
+     "core": "problemi-con-addizioni-e-sottrazioni-verdure-bn-g2506-3",
+     "pause": "Braccia tese di lato, poi in alto, poi davanti. Cambiate posizione ogni volta che batto il banco.",
+     "hard": "problemi-con-addizioni-e-sottrazioni-difficile-aula-b-n-g2506-2",
+     "easy": "problemi-con-addizioni-e-sottrazioni-facile-frutta-g2506-3",
+     "script": {
+      "say": "«Leggete la storia due volte. Che cosa sapete? Che cosa volete sapere? Se sul foglio la domanda c’è già, sottolineatela; se manca, la inventate voi. Poi vengono l’operazione e la risposta.»",
+      "first": "Racconta: «Nel prato ci sono 43 margherite e 25 papaveri.» Fermati. Quali domande si possono fare? Scrivine due. Per la prima serve il più, per la seconda il meno: come mai?",
+      "stuck": "Si prova a raccontare la storia senza numeri. Qualcosa arriva, qualcosa va via, o si confrontano due gruppi? Da lì viene il segno."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123",
+     "title": "Conta per dieci",
+     "instruction": "Conta saltando di 10. Scrivi ogni numero mancante.",
+     "core": "tabella-dei-numeri-animali-bn-4-g1123-2",
+     "hard": "tabella-dei-numeri-difficile-attivita-g1123-3",
+     "easy": "tabella-dei-numeri-facile-ospedale-g1123-3",
+     "script": {
+      "say": "«Si conta saltando: a ogni passo dieci in più. Guardate che cosa cambia da un numero all’altro e che cosa resta fermo. Poi riempite i posti vuoti.»",
+      "first": "La classe conta a saltelli con la voce: «quattro, quattordici, ventiquattro…» fino a dove riesce. Poi tu salti un numero apposta. Chi se ne accorge?",
+      "stuck": "Due numeri vicini bastano. Si guarda quello che c’è prima del posto vuoto e si aggiunge una decina sola."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze allo stagno",
+     "instruction": "Cerchia le 7 differenze, 4 nella coppia di immagini a sinistra e 3 in quella a destra, e metti una crocetta per ognuna.",
+     "core": "gioco-delle-differenze-g1412",
+     "spare": true,
+     "together": "La domanda della settimana: ogni bambino pensa a una domanda di matematica di cui non conosce la risposta. Scrivine cinque su un foglio e lascialo sulla cattedra per l’insegnante.",
+     "script": {
+      "say": "«Ci sono due coppie di disegni. Per ogni coppia guardate sopra e sotto, trovate che cosa è cambiato e fate una crocetta per ogni differenza.»",
+      "first": "Due alunni si mettono uno di fronte all’altro. La classe li guarda e chiude gli occhi, loro scambiano una cosa sola, per esempio un astuccio. Che cosa è cambiato?",
+      "stuck": "Si sceglie una cosa nel disegno di sopra e si cerca nello stesso posto sotto. È uguale? Allora si passa a quella accanto, senza saltare qua e là."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-14",
+   "slug": "supplenza-matematica-classe-seconda-settimana-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 14",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 14",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 14: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "title": "Coppie di immagini: completa allo stesso modo",
+     "instruction": "Guarda la prima coppia. Cerchia cosa completa la seconda allo stesso modo.",
+     "core": "logica-visiva-forme-g1157-2",
+     "spare": true,
+     "together": "Chi sono? Pensa a una figura o a un solido e rispondi solo sì o no. «Hai quattro lati? Hai angoli? Rotoli?» Dopo sei domande la classe può dire il nome. Poi la pensa una coppia.",
+     "script": {
+      "say": "«Guardate la prima coppia: che cosa è cambiato? La seconda coppia deve cambiare nello stesso modo. Cerchiate l’immagine giusta.»",
+      "first": "Disegna alla lavagna un cerchio grande e uno piccolo. Accanto disegna un quadrato grande e un punto di domanda. Che cosa ci va? E perché non un altro cerchio?",
+      "stuck": "Copri le risposte con la mano. «Com’era prima? E dopo?» Quando ha detto che cosa cambia, scopri le risposte."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G1-557",
+     "title": "Addizioni oltre la decina",
+     "instruction": "Salta prima fino alla decina successiva, poi fai un altro salto per il resto. Completa le caselle.",
+     "core": "linea-dei-numeri-g1557-3",
+     "pause": "In piedi su un piede solo finché conto fino a dieci. Poi sull’altro. Chi vuole si tiene al banco.",
+     "hard": "linea-dei-numeri-difficile-g1557-12",
+     "easy": "linea-dei-numeri-facile-g1557-7",
+     "script": {
+      "say": "«Il primo salto arriva alla decina che viene dopo. Con il secondo salto fate quello che resta. La linea sotto al calcolo vi fa vedere dove siete.»",
+      "first": "Partiamo da 58 e aggiungiamo 5. Quanto manca alla decina? Due. E di quel 5 quanto resta ancora? Un bambino fa i due salti nell’aria mentre la classe dice i numeri.",
+      "stuck": "Si scrive sopra il secondo numero in quali due parti si divide. La prima parte è sempre quella che completa la decina."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-352",
+     "title": "Numeri pari e dispari fino a 100: guarda le unità",
+     "instruction": "Leggi la regola in alto. Guarda solo la casella delle unità di ogni numero e segna il cerchio sotto pari o dispari.",
+     "core": "numeri-pari-e-dispari-g2352-6",
+     "hard": "numeri-pari-e-dispari-difficile-g2352-16",
+     "easy": "numeri-pari-e-dispari-facile-g2352-11",
+     "script": {
+      "say": "«Per sapere se un numero è pari o dispari basta l’ultima cifra, quella delle unità. Le decine non contano. Segnate il cerchio sotto la parola giusta.»",
+      "first": "Chiedi un numero qualsiasi sotto il cento. Chi pensa che sia pari si alza, chi pensa dispari resta seduto. Scrivetelo e guardate l’ultima cifra. Rifatelo con altri tre numeri, sempre più in fretta.",
+      "stuck": "Si copre la cifra delle decine e si guarda solo l’altra. Si può dividere in due gruppi uguali senza che avanzi niente?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Aiuta il gabbiano a trovare la barca",
+     "instruction": "Prima guarda tutto il labirinto. Poi traccia la strada del gabbiano fino alla barca.",
+     "core": "percorsi-e-labirinti-g1420-9",
+     "spare": true,
+     "together": "Solido, rotola! Nomina un oggetto: una palla, un libro, una lattina, un dado. I bambini fanno ruotare le mani se può rotolare, le tengono ferme se può solo scivolare. E la lattina?",
+     "script": {
+      "say": "«Un labirinto più grande del solito. Guardatelo tutto prima di cominciare. Da dove si entra? Dove si vuole arrivare? Poi cercate la strada con il dito.»",
+      "first": "Chiedi alla classe che cosa si può fare quando una strada è chiusa. Raccogli due idee, per esempio tornare all’ultimo bivio oppure partire dall’arrivo. Ognuno sceglie la sua.",
+      "stuck": "Dall’arrivo le strade sono spesso di meno: si prova al contrario. Quando i due pezzi si incontrano, la strada è trovata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-15",
+   "slug": "supplenza-matematica-classe-seconda-settimana-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 15",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 15",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 15: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:logic-picture-clues",
+     "type": "G1-349",
+     "title": "Giochi di logica con indizi a disegni: barra e trova",
+     "instruction": "Un disegno barrato vuol dire che il bambino non ce l'ha, un disegno cerchiato che ce l'ha. Barra sulla griglia, poi cerchia ogni risposta.",
+     "core": "giochi-di-logica-frutta-g1349-5",
+     "spare": true,
+     "together": "Lettere a specchio: scrivi in stampato maiuscolo A, F, M, L, T, O. Quali si possono piegare a metà e le due parti si coprono? Qualcuno disegna la piega con un gesso colorato.",
+     "script": {
+      "say": "«Leggiamo un indizio alla volta. Figura barrata: quel bambino non ce l’ha. Figura cerchiata: ce l’ha. Segnate nella griglia, poi cerchiate le risposte.»",
+      "first": "Nascondi in tre scatole, o sotto tre fogli, un gesso, una gomma e una matita. «Nella prima non c’è il gesso. Nella seconda c’è la gomma.» Fai una griglia alla lavagna e riempitela insieme. Leggi tu i nomi dei bambini.",
+      "stuck": "Quando un bambino ha la sua figura, nella stessa colonna gli altri ricevono una croce: quella figura non è più libera. Così resta un posto solo."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-501",
+     "title": "Sottrazioni sulla linea dei numeri vuota",
+     "instruction": "Disegna i tuoi salti all’indietro sulla linea vuota. Scrivi il risultato.",
+     "core": "linea-dei-numeri-g2501-3",
+     "pause": "Fate cadere le braccia come pioggia, prima lenta, poi forte, poi di nuovo lenta.",
+     "hard": "linea-dei-numeri-difficile-g2501-12",
+     "easy": "linea-dei-numeri-facile-g2501-7",
+     "script": {
+      "say": "«Adesso si torna indietro. Mettete il numero di partenza a destra, in fondo alla linea, e saltate verso sinistra. Dove vi fermate c’è il risultato.»",
+      "first": "58 − 24: il numero grande va a destra. Un bambino fa camminare la mano all’indietro di dieci, poi ancora di dieci, poi di quattro, e la classe dice dove si trova.",
+      "stuck": "Se il salto delle unità passa sotto la decina, si divide in due: uno fino alla decina e uno per il resto."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-210",
+     "title": "Numeri in lettere",
+     "instruction": "Leggi il numero in cifre e cerchia il numero in lettere che gli corrisponde.",
+     "core": "numeri-in-lettere-g1210-5",
+     "hard": "numeri-in-lettere-difficile-g1210-14",
+     "easy": "numeri-in-lettere-facile-g1210-9",
+     "script": {
+      "say": "«Leggete il numero in cifre, poi le parole vicino. Una sola è quella giusta. Leggete ogni parola fino in fondo, perché molte cominciano nello stesso modo.»",
+      "first": "Di’ «trentacinque» e «cinquantatré». Quale comincia con il tre? Scrivi tutti e due i numeri in cifre e in lettere. Sono fatti con le stesse cifre: che cosa è cambiato?",
+      "stuck": "La parola si divide in due con una lineetta: prima le decine, poi le unità. Ogni pezzo si confronta con la sua cifra."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427",
+     "title": "Cammina solo sulle somme che fanno 10",
+     "instruction": "Aiuta la pecora ad arrivare all'erba. Cammina solo sulle pietre la cui somma fa 10.",
+     "core": "percorsi-e-labirinti-g1427-5",
+     "spare": true,
+     "together": "Lo scultore: a coppie, uno resta fermo in una posa e l’altro prova a fare la stessa posa come in uno specchio. Poi si scambiano. Quale braccio è stato più difficile?",
+     "script": {
+      "say": "«Per arrivare in fondo si cammina solo sulle pietre che fanno 10. Prima di mettere il piede calcolate. Se non fa 10, si cerca un’altra pietra vicina.»",
+      "first": "Ripassate gli amici del 10 con le mani: tu mostri alcune dita, la classe dice quante ne mancano. Poi trovate insieme la partenza e la prima pietra buona.",
+      "stuck": "Chi si perde segna con un puntino tutte le pietre che fanno 10 e solo dopo traccia la strada."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-16",
+   "slug": "supplenza-matematica-classe-seconda-settimana-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 16",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 16",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 16: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "title": "L'altra metà",
+     "instruction": "Ripassa la metà tratteggiata, così le due parti di ogni disegno sono uguali.",
+     "core": "disegni-tratteggiati-g1432-8",
+     "spare": true,
+     "together": "Disegno dettato: «Una linea orizzontale. Sopra, due linee verticali. Una linea obliqua che le unisce.» Ognuno disegna per conto suo, poi si confronta con il vicino. Dove si poteva capire in due modi?",
+     "script": {
+      "say": "«Metà del disegno c’è già, l’altra metà è solo tratteggiata. Ripassatela con calma. Alla fine le due parti devono essere come due ali della stessa farfalla.»",
+      "first": "Piega un foglio, ritaglia o strappa mezzo cuore lungo la piega e aprilo piano. Che cosa si vede? Dov’è la linea che divide le due parti? Chi trova in aula un’altra cosa fatta così?",
+      "stuck": "Si gira il foglio finché la mano sta comoda e si fanno tratti corti, uno dopo l’altro. Una linea un po’ storta va benissimo."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:column-addition-with-a-carry",
+     "type": "G1-923",
+     "title": "Addizioni in colonna con il riporto, classe seconda",
+     "instruction": "Calcola in colonna. Quando serve il riporto?",
+     "core": "operazioni-in-colonna-g1923-4",
+     "pause": "Scrivete il vostro nome nell’aria con il gomito. Poi con il naso, piano.",
+     "hard": "operazioni-in-colonna-difficile-g1923-13",
+     "easy": "operazioni-in-colonna-facile-g1923-8",
+     "script": {
+      "say": "«Sommate le unità. Se arrivate a dieci o più, scrivete le unità che avanzano e portate la decina nella colonna accanto: c’è un posto apposta in alto.»",
+      "first": "26 + 37 alla lavagna, in colonna. Sei più sette: quanto fa, e dove lo scrivo tutto? Lascia che la classe ti corregga quando fai finta di dimenticare la decina in più.",
+      "stuck": "La decina riportata si scrive subito, prima di fare qualsiasi altra cosa. Poi la si cerchia, così nella somma delle decine nessuno la perde."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:2d-attributes",
+     "type": "G2-241",
+     "title": "Raggruppa le forme",
+     "instruction": "Traccia una linea da ogni forma al suo numero di lati.",
+     "core": "forme-geometriche-g2241-3",
+     "hard": "forme-geometriche-difficile-g2241-13",
+     "easy": "forme-geometriche-facile-g2241-8",
+     "script": {
+      "say": "«Contate i lati di ogni figura e tirate una linea fino al suo numero. Non importa se la figura è grande, piccola o girata.»",
+      "first": "Disegna un rettangolo lungo e stretto, poi uno storto. Segna un trattino su ogni lato mentre la classe conta. Girata, la figura cambia numero di lati?",
+      "stuck": "Si mette un puntino sul lato da cui si parte e si gira intorno con la matita. Quando si torna al puntino ci si ferma."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Calcola lungo la strada fino allo zaino",
+     "instruction": "Parti dal numero del treno e scrivi il nuovo numero in ogni casella. Trova la strada che finisce sul numero dello zaino.",
+     "core": "percorsi-e-labirinti-g2393-5",
+     "spare": true,
+     "together": "Il grafico del silenzio: per un minuto tutti ascoltano. Poi raccogli i rumori sentiti e, per ognuno, chi l’ha sentito alza la mano. Disegna le colonne. Quale rumore è il più alto?",
+     "script": {
+      "say": "«Partite con un numero. A ogni cartello il numero cambia: c’è scritto quanto aggiungere o togliere. Una sola strada arriva al numero del traguardo.»",
+      "first": "Sei un numero che cammina: parti da 40 e la classe ti dà gli ordini, +10, −1, −10, +5. A ogni ordine fai un passo e tutti dicono chi sei diventato. Dove sei arrivato?",
+      "stuck": "Si scrive il nuovo numero nella casella prima di andare avanti. Se alla fine non torna, si riprende dall’ultimo bivio, non da capo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-17",
+   "slug": "supplenza-matematica-classe-seconda-settimana-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 17",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 17",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 17: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:flat-or-solid",
+     "type": "G2-244",
+     "title": "Figura piana o solido?",
+     "instruction": "Traccia una linea da ogni forma al suo gruppo: figure piane a sinistra, solidi a destra.",
+     "core": "forme-geometriche-g2244",
+     "spare": true,
+     "together": "Il ritmo che cresce: un battito, due battiti, tre battiti… Dopo il quinto gruppo fermatevi: quanti battiti in tutto? Scrivete l’addizione e cercate il modo più comodo per farla.",
+     "script": {
+      "say": "«Alcune figure sono piatte come un foglio, altre si potrebbero prendere in mano. Tirate una linea da ogni figura al suo riquadro: a sinistra le figure piane, a destra i solidi.»",
+      "first": "Tieni in mano un libro e un foglio. Quale dei due ha uno spessore? Passa il dito sulla copertina: questa è una figura piana, il libro intero è un solido. La classe ne cerca altre due coppie con gli occhi.",
+      "stuck": "«Potrei metterci dentro qualcosa?» Se sì, è un solido. Aiutano anche le ombre e le linee che si vedono dietro."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:column-method",
+     "type": "G2-256",
+     "title": "Sottrazioni in colonna a due cifre",
+     "instruction": "Calcola una cifra alla volta, partendo sempre dalle unità.",
+     "core": "operazioni-in-colonna-g2256-2",
+     "pause": "Stringete i pugni, contate fino a quattro, lasciate. Lo stesso con le spalle e con il viso.",
+     "hard": "operazioni-in-colonna-difficile-g2256-13",
+     "easy": "operazioni-in-colonna-facile-g2256-8",
+     "script": {
+      "say": "«Sono sottrazioni: dal numero di sopra si toglie quello di sotto. Cominciate dalle unità. Se avete finito, controllate con l’addizione.»",
+      "first": "Mettete in colonna 97 − 54 e fai dire alla classe che cosa si toglie da che cosa. Poi la prova: se al risultato aggiungiamo 54, torniamo al 97?",
+      "stuck": "Si dice sottovoce «ho…, tolgo…, restano…», una colonna alla volta. Le dita si possono usare."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305",
+     "title": "La linea dei numeri da 40 a 60",
+     "instruction": "La linea comincia da 40, non da zero. Conta in avanti dal numero scritto che viene prima di ogni freccia e scrivi il numero indicato.",
+     "core": "linea-dei-numeri-g2305-6",
+     "hard": "linea-dei-numeri-difficile-g2305-15",
+     "easy": "linea-dei-numeri-facile-g2305-10",
+     "script": {
+      "say": "«Guardate da dove comincia la linea: non da zero! Ogni tacca vale uno. Partite dal numero scritto che sta prima della freccia e contate in avanti.»",
+      "first": "Disegna un pezzo di linea che va da 70 a 90 e scrivi solo 70, 80 e 90. Punta una freccia tre tacche dopo l’80. Che numero è? E conviene partire dal 70 o dall’80?",
+      "stuck": "Il numero di partenza si dice, ma non si conta come salto. Il dito si muove e solo allora si va avanti di uno."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "title": "Unisci i puntini contando di 5 in 5",
+     "instruction": "Conta di 5 in 5, da 5 a 50, e unisci i puntini; il resto è già disegnato.",
+     "core": "unisci-i-puntini-g2304-2",
+     "spare": true,
+     "together": "Gruppi lampo: di’ «a tre a tre». Ogni bambino indica con lo sguardo e con la mano i due vicini con cui fa gruppo, restando al posto. Quanti gruppi? Resta qualcuno? Poi «a due a due».",
+     "script": {
+      "say": "«Unite i puntini contando di cinque in cinque. Partite dal 5 e fate linee dritte da un puntino all’altro. Alla fine il disegno è completo.»",
+      "first": "Una metà della classe dice 5, 15, 25…, l’altra risponde 10, 20, 30… Piano, poi un po’ più svelti. Dove si trova il 5 sul foglio? Mettete lì la punta della matita.",
+      "stuck": "Prima di tirare la linea si cerca con gli occhi il puntino e lo si tocca. Se il numero non si trova, di solito è dall’altra parte della figura."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-18",
+   "slug": "supplenza-matematica-classe-seconda-settimana-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 18",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 18",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 18: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-540",
+     "title": "Messaggio segreto con i numeri",
+     "instruction": "Leggi e scrivi parole in codice. Scopri il messaggio. ABCDE F GH I LM 1 2 3 4 5 6 7 8 9 10 11 NOPQR S TUV Z 12 13 14 15 16 17 18 19 20 21 1 Ogni numero è una lettera. Scrivi le parole.",
+     "core": "codice-segreto-g1540-5",
+     "spare": true,
+     "together": "Certo, possibile, impossibile: «Domani piove. Dopo lunedì viene martedì. Un gatto legge il giornale.» Pollice in su, mano piatta, pollice in giù. Poi le frasi le inventano i bambini.",
+     "script": {
+      "say": "«Oggi siete agenti segreti. In alto c’è la chiave: sopra le lettere, sotto i numeri. Cercate un numero, trovate la sua lettera e scrivetela nella casella.»",
+      "first": "Alla lavagna vanno i numeri 3, 1, 17, 1. Un gruppo cerca il primo, un gruppo il secondo… Che parola esce? Adesso a rovescio: con quali numeri si scrive «sì»?",
+      "stuck": "Un righello appoggiato sotto la chiave tiene il segno. Conviene scrivere subito ogni lettera, prima di cercare la seguente."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-360",
+     "title": "Sottrazioni con il prestito",
+     "instruction": "Risolvi ogni operazione in colonna. Usa il riporto o il prestito quando serve.",
+     "core": "operazioni-in-colonna-g3360-5",
+     "pause": "Sedici passi sul posto: i primi otto pesanti come un orso, gli altri otto leggeri come un gatto.",
+     "hard": "operazioni-in-colonna-difficile-g3360-14",
+     "easy": "operazioni-in-colonna-facile-g3360-9",
+     "script": {
+      "say": "«A volte le unità di sopra non bastano. Allora si prende una decina: si cancella, se ne scrive una in meno e le unità diventano dieci di più. Guardate ogni volta se serve.»",
+      "first": "Calcolate insieme 62 − 35. Da 2 posso togliere 5? No. Un bambino racconta che cosa succede alle sei decine, e tu lo scrivi sopra, piccolo. La classe dice «cambio» oppure «prestito»: chiedi quale parola usano di solito.",
+      "stuck": "Prima di calcolare si guarda solo la colonna delle unità: il numero di sopra è più piccolo? Allora si prepara subito il cambio, e poi si toglie."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:bar-graphs",
+     "type": "G2-237",
+     "title": "Detective dei grafici",
+     "instruction": "Usa il grafico per rispondere alle due domande con le immagini.",
+     "core": "grafici-e-dati-veicoli-g2237-2",
+     "hard": "grafici-e-dati-difficile-cose-che-volano-g2237-3",
+     "easy": "grafici-e-dati-facile-forme-g2237-3",
+     "script": {
+      "say": "«Ogni colonna dice un numero: seguitela fino in cima e leggete a sinistra. Sotto ci sono due domande fatte con le immagini, una con il più e una con il meno.»",
+      "first": "Fai un grafico con due colonne sulla lavagna, alte 5 e 2, e chiamale «sole» e «pioggia». Quanti giorni insieme? Quanti giorni di sole in più? Un bambino mostra con la mano come si legge l’altezza.",
+      "stuck": "Un foglio appoggiato sulla cima della colonna fa da righello: si vede bene a quale numero arriva. Poi lo si scrive sotto l’immagine."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Trova le 7 differenze: Alla fattoria",
+     "instruction": "Cerchia le 7 differenze, 4 nella coppia di immagini a sinistra e 3 in quella a destra, e metti una crocetta per ognuna.",
+     "core": "gioco-delle-differenze-g1412-10",
+     "spare": true,
+     "together": "Salto della rana: la rana parte da zero e fa sempre salti da quattro. Arriva sul 12? E sul 18? Chi lo dice prova a dimostrarlo con dei segnetti sulla lavagna.",
+     "script": {
+      "say": "«Ci sono due coppie di disegni. Per ogni coppia guardate sopra e sotto, trovate che cosa è cambiato e fate una crocetta per ogni differenza.»",
+      "first": "Due alunni si mettono uno di fronte all’altro. La classe li guarda e chiude gli occhi, loro scambiano una cosa sola, per esempio un astuccio. Che cosa è cambiato?",
+      "stuck": "Si sceglie una cosa nel disegno di sopra e si cerca nello stesso posto sotto. È uguale? Allora si passa a quella accanto, senza saltare qua e là."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-19",
+   "slug": "supplenza-matematica-classe-seconda-settimana-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 19",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 19",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 19: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "title": "Trova e descrivi le differenze",
+     "instruction": "Cerchia le 3 differenze (qualcosa può mancare), poi scrivi una frase per ognuna sulle righe, usando le parole dei due riquadri.",
+     "core": "gioco-delle-differenze-g2389-10",
+     "spare": true,
+     "together": "La metà della metà: piega un foglio a metà, poi ancora a metà. Quante parti? E se lo piego un’altra volta? Prima di aprirlo, ognuno scrive la sua previsione sul quaderno.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma tre cose sono cambiate. Prima cerchiatele. Poi scrivete una frase per ognuna: le parole che servono sono nei due riquadri.»",
+      "first": "Mostra due fogli: su uno c’è un sole grande, sull’altro un sole piccolo e una nuvola in più. La classe trova le differenze e prova a dirle con una frase intera: «Nell’immagine 2 il sole…»",
+      "stuck": "Per la frase si prende una parola dal primo riquadro e un pezzo dal secondo. Si legge tutto a bassa voce: se suona bene, si scrive."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:two-step-word-problems",
+     "type": "G2-510",
+     "title": "Quanti erano all'inizio? Problemi entro il 100",
+     "instruction": "Leggi ogni problema. Nel modello a barre scrivi i due numeri che conosci e un punto interrogativo per il numero che cerchi. Scrivi un'operazione. Poi scrivi la risposta.",
+     "core": "problemi-con-addizioni-e-sottrazioni-frutta-bn-g2510-3",
+     "pause": "Con le mani disegnate nell’aria un quadrato grande, poi un cerchio, poi un triangolo.",
+     "hard": "problemi-con-addizioni-e-sottrazioni-difficile-aula-b-n-g2510-2",
+     "easy": "problemi-con-addizioni-e-sottrazioni-facile-verdure-bn-g2510-2",
+     "script": {
+      "say": "«In queste storie sapete come va a finire. Dovete scoprire com’era prima, o che cosa è successo in mezzo. Mettete un punto interrogativo al posto del numero che non sapete.»",
+      "first": "Nascondi qualche gessetto in una scatola. Aggiungine quattro davanti a tutti, poi apri e contate: sono nove. Quanti erano all’inizio? Chi lo sa spieghi come è tornato indietro.",
+      "stuck": "Il disegno delle barre aiuta: la barra lunga è il tutto. Se il numero che manca è una parte, si toglie; se manca il tutto, si aggiunge."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238",
+     "title": "Ogni immagine vale due",
+     "instruction": "Ogni immagine vale 2! Scrivi il conteggio reale di ogni fila.",
+     "core": "grafici-e-dati-animali-domestici-g2238-4",
+     "hard": "grafici-e-dati-difficile-animali-della-fattoria-g2238-2",
+     "easy": "grafici-e-dati-facile-musica-g2238-3",
+     "script": {
+      "say": "«Attenzione: qui ogni immagine vale due. Se ne vedete una, sono due. Scrivete per ogni fila quanti sono davvero.»",
+      "first": "Tre crocette alla lavagna e sotto la scritta «1 crocetta = 2 libri». Quanti libri sono? C’è chi dirà tre. Chi sa spiegare perché non basta contare le crocette?",
+      "stuck": "Si tocca ogni immagine e si conta a due a due: due, quattro, sei…"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Aiuta la formica ad arrivare al lampone",
+     "instruction": "Aiuta la formica a scendere e salire nelle gallerie fino al lampone. Traccia una linea lungo la strada.",
+     "core": "percorsi-e-labirinti-g1421",
+     "spare": true,
+     "together": "Estrazione in aula: metti in un astuccio tre matite rosse e una blu. Prima di tirarne fuori una senza guardare, la classe dice che cosa è possibile e che cosa è impossibile. Ripetete otto volte e segnate.",
+     "script": {
+      "say": "«Cercate la strada nelle gallerie, prima con il dito e poi con la matita. Non si attraversa la terra.»",
+      "first": "Fai trovare a tutti la partenza, dove c’è la freccia, e l’arrivo, dove c’è la bandierina. Chi vuole può studiare la strada anche al contrario.",
+      "stuck": "Se la galleria è chiusa, si torna all’ultimo bivio e si prova dall’altra parte. Copri con un foglio la zona già provata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-20",
+   "slug": "supplenza-matematica-classe-seconda-settimana-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 20",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 20",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 20: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-471",
+     "title": "Sudoku con le figure",
+     "instruction": "Ogni animale una volta sola: scrivi i numeri che mancano.",
+     "core": "logica-visiva-g1471-3",
+     "spare": true,
+     "together": "Cerca lo schieramento: con gli occhi cercate in aula cose messe in righe e colonne. Le finestre, le piastrelle, i ganci… Ogni scoperta diventa una moltiplicazione scritta alla lavagna.",
+     "script": {
+      "say": "«Ogni animale ha un numero, scritto in alto. In ogni riga, in ogni colonna e in ogni riquadro ci deve essere una volta sola. Cominciate dove manca poco.»",
+      "first": "Disegna alla lavagna una riga di quattro caselle con dentro 1, 3 e 4 e una vuota. Chi manca? E se il numero che manca fosse già in quella colonna? Allora si guarda da un’altra parte.",
+      "stuck": "L’alunno dice i numeri da 1 a 4 e tocca quelli che nella riga ci sono già. Quello che non ha toccato è il candidato."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-groups-times",
+     "type": "G2-210",
+     "title": "Dall'addizione al per",
+     "instruction": "Conta i gruppi uguali. Completa la moltiplicazione.",
+     "core": "schieramenti-moltiplicazione-cucina-bn-g2210-6",
+     "pause": "Alzatevi lentissimi, contando fino a otto, e sedetevi altrettanto lentamente.",
+     "hard": "schieramenti-moltiplicazione-difficile-attivita-g2210-3",
+     "easy": "schieramenti-moltiplicazione-facile-ospedale-g2210-3",
+     "script": {
+      "say": "«Prima contate i gruppi, poi quante cose ci sono in un gruppo. Il segno per li mette insieme. Nel riquadro scrivete quante sono in tutto.»",
+      "first": "Sei bambini mostrano ciascuno due dita. Quanti gruppi? Quante dita per gruppo? Scrivi 2 + 2 + 2 + 2 + 2 + 2 e accanto 6 × 2, e leggetelo insieme: «sei volte due».",
+      "stuck": "I gruppi si contano sfiorando il cerchio, non le cose dentro. Poi si sommano i gruppi a uno a uno."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247",
+     "title": "Asse di simmetria?",
+     "instruction": "La linea tratteggiata è un asse di simmetria? Cerchia la spunta o la croce.",
+     "core": "forme-geometriche-accessori-g2247-4",
+     "hard": "forme-geometriche-difficile-in-giro-per-casa-g2247",
+     "easy": "forme-geometriche-facile-musica-g2247",
+     "script": {
+      "say": "«Immaginate di piegare il disegno lungo la linea tratteggiata. Le due parti si coprono esattamente? Allora cerchiate la spunta. Se no, la croce.»",
+      "first": "Prendi un foglio e piegalo una volta a metà e una volta storto, da un angolo verso un punto qualsiasi. Quando si coprono i due pezzi? Scrivi le parole «asse di simmetria» sotto il foglio piegato bene.",
+      "stuck": "Due dita partono dalla linea, una di qua e una di là, e si allontanano insieme. Incontrano le stesse cose?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "title": "Unisci i puntini contando di 5 in 5",
+     "instruction": "Conta di 5 in 5, da 5 a 50, e unisci i puntini; il resto è già disegnato.",
+     "core": "unisci-i-puntini-g2304-3",
+     "spare": true,
+     "together": "Il mercato delle figure: disegna un cerchio, un quadrato e un triangolo e dai a ognuno un valore, 2, 5 e 10. Quanto vale un disegno fatto con due cerchi e un triangolo? Inventatene altri tre.",
+     "script": {
+      "say": "«Unite i puntini contando di cinque in cinque. Partite dal 5 e fate linee dritte da un puntino all’altro. Alla fine il disegno è completo.»",
+      "first": "Una metà della classe dice 5, 15, 25…, l’altra risponde 10, 20, 30… Piano, poi un po’ più svelti. Dove si trova il 5 sul foglio? Mettete lì la punta della matita.",
+      "stuck": "Prima di tirare la linea si cerca con gli occhi il puntino e lo si tocca. Se il numero non si trova, di solito è dall’altra parte della figura."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-21",
+   "slug": "supplenza-matematica-classe-seconda-settimana-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 21",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 21",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 21: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "title": "Coppie di immagini: completa allo stesso modo",
+     "instruction": "Guarda la prima coppia. Cerchia cosa completa la seconda allo stesso modo.",
+     "core": "logica-visiva-dolce-b-n-g1157-3",
+     "spare": true,
+     "together": "Quante mani? Alzano una mano quattro bambini: quante dita? Scrivete l’addizione e poi la moltiplicazione. E se ne alzano due a testa? Cambiate il numero dei bambini ogni volta.",
+     "script": {
+      "say": "«Guardate la prima coppia: che cosa è cambiato? La seconda coppia deve cambiare nello stesso modo. Cerchiate l’immagine giusta.»",
+      "first": "Disegna alla lavagna un cerchio grande e uno piccolo. Accanto disegna un quadrato grande e un punto di domanda. Che cosa ci va? E perché non un altro cerchio?",
+      "stuck": "Copri le risposte con la mano. «Com’era prima? E dopo?» Quando ha detto che cosa cambia, scopri le risposte."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:arrays",
+     "type": "G2-211",
+     "title": "Righe e colonne",
+     "instruction": "Conta le righe e le colonne. Completa la moltiplicazione.",
+     "core": "schieramenti-moltiplicazione-al-supermercato-g2211-54",
+     "pause": "Strofinate le mani finché sono calde e appoggiatele sugli occhi chiusi. Tre respiri.",
+     "hard": "schieramenti-moltiplicazione-difficile-cose-che-volano-g2211-105",
+     "easy": "schieramenti-moltiplicazione-facile-cose-che-volano-g2211-3",
+     "script": {
+      "say": "«Le figure sono schierate in righe e colonne. Le righe vanno da sinistra a destra, le colonne dall’alto in basso. Quante in tutto? Non serve contarle una per una.»",
+      "first": "Disegna due righe da sei puntini. Qualcuno indica una riga, qualcuno una colonna. 2 × 6: dov’è il 2, dov’è il 6? Giriamo la testa di lato: che cosa diventa?",
+      "stuck": "Si copre tutto tranne la prima riga e la si conta. Poi si scopre una riga per volta aggiungendo sempre lo stesso numero."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:2d-attributes",
+     "type": "G2-241",
+     "title": "Raggruppa le forme",
+     "instruction": "Traccia una linea da ogni forma al suo numero di lati.",
+     "core": "forme-geometriche-g2241-4",
+     "hard": "forme-geometriche-difficile-g2241-14",
+     "easy": "forme-geometriche-facile-g2241-9",
+     "script": {
+      "say": "«Contate i lati di ogni figura e tirate una linea fino al suo numero. Non importa se la figura è grande, piccola o girata.»",
+      "first": "Disegna un rettangolo lungo e stretto, poi uno storto. Segna un trattino su ogni lato mentre la classe conta. Girata, la figura cambia numero di lati?",
+      "stuck": "Si mette un puntino sul lato da cui si parte e si gira intorno con la matita. Quando si torna al puntino ci si ferma."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "title": "Quante differenze ci sono? Conta e scrivi",
+     "instruction": "Cerchia ogni differenza che trovi nell'immagine in basso (qualcosa può anche mancare), poi scrivi nel riquadro quante ne hai trovate.",
+     "core": "gioco-delle-differenze-g1413-11",
+     "spare": true,
+     "together": "Che cosa viene dopo? 2, 4, 6… facile. 1, 2, 4, 7… meno facile. Scrivi la fila piano, un numero alla volta, e fermati quando la classe crede di aver capito la regola.",
+     "script": {
+      "say": "«Nessuno vi dice quante sono le differenze: dovete scoprirlo voi. Cerchiatele nel disegno di sotto e alla fine scrivete il numero.»",
+      "first": "Alla lavagna fai due faccine quasi uguali: la seconda ha un cappello e non ha le sopracciglia. La classe trova le differenze. Siamo sicuri di averle tutte? Come si controlla?",
+      "stuck": "Il foglio si divide a metà con una linea leggera e si cerca prima da una parte. Un cerchio per ogni differenza, così alla fine si contano i cerchi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-22",
+   "slug": "supplenza-matematica-classe-seconda-settimana-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 22",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 22",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 22: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "title": "Leggi la griglia di logica: vero o falso?",
+     "instruction": "La griglia è già risolta. Leggila, poi cerchia la spunta se la frase è vera o la crocetta se è falsa.",
+     "core": "giochi-di-logica-animali-domestici-g2345-3",
+     "spare": true,
+     "together": "Il prodotto parla: di’ «dodici». Quali moltiplicazioni danno dodici? Disegnatele come rettangoli di puntini. Poi provate con sedici e con sette. Perché con sette se ne trovano così poche?",
+     "script": {
+      "say": "«La griglia è già completa: la spunta vuol dire sì, la croce vuol dire no. Leggete una frase, cercate nella griglia e decidete se è vera o falsa.»",
+      "first": "Fai una griglia con due nomi inventati e due frutti e metti tu le spunte e le croci. Di’ una frase vera e una falsa. Come si controlla? Un dito scende dal disegno, l’altro parte dal nome: si incontrano in una casella.",
+      "stuck": "Attenzione alla parolina «non»: cambia tutto. Prima si legge la frase senza, poi con."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G2-501",
+     "title": "Sottrazioni sulla linea dei numeri vuota",
+     "instruction": "Disegna i tuoi salti all’indietro sulla linea vuota. Scrivi il risultato.",
+     "core": "linea-dei-numeri-g2501-4",
+     "pause": "Guardate il soffitto, il pavimento, la porta, la finestra. Muovete solo gli occhi, due volte.",
+     "hard": "linea-dei-numeri-difficile-g2501-13",
+     "easy": "linea-dei-numeri-facile-g2501-8",
+     "script": {
+      "say": "«Adesso si torna indietro. Mettete il numero di partenza a destra, in fondo alla linea, e saltate verso sinistra. Dove vi fermate c’è il risultato.»",
+      "first": "58 − 24: il numero grande va a destra. Un bambino fa camminare la mano all’indietro di dieci, poi ancora di dieci, poi di quattro, e la classe dice dove si trova.",
+      "stuck": "Se il salto delle unità passa sotto la decina, si divide in due: uno fino alla decina e uno per il resto."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:bar-graphs",
+     "type": "G2-237",
+     "title": "Detective dei grafici",
+     "instruction": "Usa il grafico per rispondere alle due domande con le immagini.",
+     "core": "grafici-e-dati-dolci-e-dolciumi-g2237-3",
+     "hard": "grafici-e-dati-difficile-utensili-da-cucina-g2237-4",
+     "easy": "grafici-e-dati-facile-colazione-g2237-4",
+     "script": {
+      "say": "«Ogni colonna dice un numero: seguitela fino in cima e leggete a sinistra. Sotto ci sono due domande fatte con le immagini, una con il più e una con il meno.»",
+      "first": "Fai un grafico con due colonne sulla lavagna, alte 5 e 2, e chiamale «sole» e «pioggia». Quanti giorni insieme? Quanti giorni di sole in più? Un bambino mostra con la mano come si legge l’altezza.",
+      "stuck": "Un foglio appoggiato sulla cima della colonna fa da righello: si vede bene a quale numero arriva. Poi lo si scrive sotto l’immagine."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Aiuta il lombrico ad arrivare alla foglia",
+     "instruction": "Aiuta il lombrico a scendere e salire nelle gallerie fino alla foglia. Traccia una linea lungo la strada.",
+     "core": "percorsi-e-labirinti-g1421-5",
+     "spare": true,
+     "together": "Il mimo della moltiplicazione: tre bambini fanno lo stesso gesto quattro volte ciascuno. Gli altri dicono la moltiplicazione che hanno visto. Poi i mimi si cambiano, e anche i numeri.",
+     "script": {
+      "say": "«Cercate la strada nelle gallerie, prima con il dito e poi con la matita. Non si attraversa la terra.»",
+      "first": "Fai trovare a tutti la partenza, dove c’è la freccia, e l’arrivo, dove c’è la bandierina. Chi vuole può studiare la strada anche al contrario.",
+      "stuck": "Se la galleria è chiusa, si torna all’ultimo bivio e si prova dall’altra parte. Copri con un foglio la zona già provata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-23",
+   "slug": "supplenza-matematica-classe-seconda-settimana-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 23",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 23",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 23: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-the-sorting-rule",
+     "type": "G2-214",
+     "title": "Con quale regola? Scopro il criterio, classe seconda",
+     "instruction": "Scopri la regola e scrivi l’etichetta.",
+     "core": "classificare-categorie-g2214-3",
+     "spare": true,
+     "together": "Passa la tabellina: «uno per due», dice il primo. Il secondo risponde e fa la domanda al terzo. Chi vuole un aiuto guarda le mani del vicino. Arrivati a venti, si ricomincia da un altro punto della classe.",
+     "script": {
+      "say": "«Qualcuno ha messo in ordine e non ha detto come. Guardate che cosa hanno in comune le cose dello stesso gruppo. La regola deve andare bene per tutte, non solo per la prima.»",
+      "first": "Gioca una volta alla lavagna: a sinistra 12, 50 e 8, a destra 13, 51 e 7. Qual è la regola? Raccogli due proposte e provatele su ogni numero, anche sull’ultimo.",
+      "stuck": "Si prende una regola e si chiede a ogni elemento, uno per uno: «Vale anche per te?» Al primo no, la regola si cambia."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G1-446",
+     "title": "Calcolo mentale fino a 100",
+     "instruction": "Risolvi ogni operazione a mente. Pensa alle decine e alle unità. Scrivi il risultato nel riquadro.",
+     "core": "calcolo-mentale-g1446-3",
+     "pause": "Fate un remo con le braccia: dieci colpi da una parte, dieci dall’altra.",
+     "hard": "calcolo-mentale-difficile-g1446-12",
+     "easy": "calcolo-mentale-facile-g1446-7",
+     "script": {
+      "say": "«Qui si calcola solo con la testa. Prima di scrivere chiedetevi: cambiano le decine, le unità o tutte e due? Ogni strada va bene, se sapete raccontarla.»",
+      "first": "Di’ 62 + 30. Mano aperta se cambiano le decine, un dito se cambiano le unità. Poi di’ 38 + 5: che cosa succede questa volta? Due bambini raccontano come hanno fatto.",
+      "stuck": "Quando si passa la decina, ci si ferma un momento sul numero tondo e poi si va avanti. Va bene anche scriverlo piccolo accanto."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207",
+     "title": "Conta per tre",
+     "instruction": "Conta saltando di 3. Scrivi ogni numero mancante.",
+     "core": "tabella-dei-numeri-spazio-g2207-5",
+     "hard": "tabella-dei-numeri-difficile-vita-oceanica-g2207",
+     "easy": "tabella-dei-numeri-facile-household-bw-g2207-2",
+     "script": {
+      "say": "«Contate saltando di tre in tre. Certe file non cominciano da zero: guardate i numeri che ci sono e andate avanti con lo stesso passo.»",
+      "first": "Uno, due, TRE: sui primi due numeri si sussurra, sul terzo si batte piano il banco. Continuate fin dove riuscite. Quali numeri sono stati battuti?",
+      "stuck": "Tre dita: a ogni dito uno in più, e il numero del terzo dito si scrive. Poi si ricomincia da lì."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "title": "Unisci i puntini contando di 5 in 5",
+     "instruction": "Conta di 5 in 5, da 5 a 50, e unisci i puntini; il resto è già disegnato.",
+     "core": "unisci-i-puntini-g2304-4",
+     "spare": true,
+     "together": "Primavera di petali: disegna fiori con cinque petali. Quanti petali hanno due fiori? E sei? Un bambino cancella un petalo a un fiore: la moltiplicazione va ancora bene?",
+     "script": {
+      "say": "«Unite i puntini contando di cinque in cinque. Partite dal 5 e fate linee dritte da un puntino all’altro. Alla fine il disegno è completo.»",
+      "first": "Una metà della classe dice 5, 15, 25…, l’altra risponde 10, 20, 30… Piano, poi un po’ più svelti. Dove si trova il 5 sul foglio? Mettete lì la punta della matita.",
+      "stuck": "Prima di tirare la linea si cerca con gli occhi il puntino e lo si tocca. Se il numero non si trova, di solito è dall’altra parte della figura."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-24",
+   "slug": "supplenza-matematica-classe-seconda-settimana-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 24",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 24",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 24: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "title": "L'altra metà",
+     "instruction": "Ripassa la metà tratteggiata, così le due parti di ogni disegno sono uguali.",
+     "core": "disegni-tratteggiati-g1432-9",
+     "spare": true,
+     "together": "La tabellina nascosta: dici tre numeri, per esempio 8, 12 e 20. Da quale tabellina arrivano? Forse da più di una! I bambini preparano poi altri tre numeri per la classe.",
+     "script": {
+      "say": "«Metà del disegno c’è già, l’altra metà è solo tratteggiata. Ripassatela con calma. Alla fine le due parti devono essere come due ali della stessa farfalla.»",
+      "first": "Piega un foglio, ritaglia o strappa mezzo cuore lungo la piega e aprilo piano. Che cosa si vede? Dov’è la linea che divide le due parti? Chi trova in aula un’altra cosa fatta così?",
+      "stuck": "Si gira il foglio finché la mano sta comoda e si fanno tratti corti, uno dopo l’altro. Una linea un po’ storta va benissimo."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:column-addition-with-a-carry",
+     "type": "G1-923",
+     "title": "Addizioni in colonna con il riporto, classe seconda",
+     "instruction": "Calcola in colonna. Quando serve il riporto?",
+     "core": "operazioni-in-colonna-g1923-5",
+     "pause": "Alzatevi e fate finta di salire una scala: dodici gradini su, dodici gradini giù, sul posto.",
+     "hard": "operazioni-in-colonna-difficile-g1923-14",
+     "easy": "operazioni-in-colonna-facile-g1923-9",
+     "script": {
+      "say": "«Sommate le unità. Se arrivate a dieci o più, scrivete le unità che avanzano e portate la decina nella colonna accanto: c’è un posto apposta in alto.»",
+      "first": "26 + 37 alla lavagna, in colonna. Sei più sette: quanto fa, e dove lo scrivo tutto? Lascia che la classe ti corregga quando fai finta di dimenticare la decina in più.",
+      "stuck": "La decina riportata si scrive subito, prima di fare qualsiasi altra cosa. Poi la si cerchia, così nella somma delle decine nessuno la perde."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238",
+     "title": "Ogni immagine vale due",
+     "instruction": "Ogni immagine vale 2! Scrivi il conteggio reale di ogni fila.",
+     "core": "grafici-e-dati-musica-g2238-6",
+     "hard": "grafici-e-dati-difficile-verdure-g2238-3",
+     "easy": "grafici-e-dati-facile-cose-che-volano-g2238-4",
+     "script": {
+      "say": "«Attenzione: qui ogni immagine vale due. Se ne vedete una, sono due. Scrivete per ogni fila quanti sono davvero.»",
+      "first": "Tre crocette alla lavagna e sotto la scritta «1 crocetta = 2 libri». Quanti libri sono? C’è chi dirà tre. Chi sa spiegare perché non basta contare le crocette?",
+      "stuck": "Si tocca ogni immagine e si conta a due a due: due, quattro, sei…"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "title": "Quante differenze ci sono? Conta e scrivi",
+     "instruction": "Cerchia ogni differenza che trovi nell'immagine in basso (qualcosa può anche mancare), poi scrivi nel riquadro quante ne hai trovate.",
+     "core": "gioco-delle-differenze-g1413-17",
+     "spare": true,
+     "together": "Il resto del foglio: strappa un foglio in quattro parti uguali, come meglio riesci. Sono davvero uguali? Come si può controllare senza righello? Provate due idee della classe.",
+     "script": {
+      "say": "«Nessuno vi dice quante sono le differenze: dovete scoprirlo voi. Cerchiatele nel disegno di sotto e alla fine scrivete il numero.»",
+      "first": "Alla lavagna fai due faccine quasi uguali: la seconda ha un cappello e non ha le sopracciglia. La classe trova le differenze. Siamo sicuri di averle tutte? Come si controlla?",
+      "stuck": "Il foglio si divide a metà con una linea leggera e si cerca prima da una parte. Un cerchio per ogni differenza, così alla fine si contano i cerchi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-25",
+   "slug": "supplenza-matematica-classe-seconda-settimana-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 25",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 25",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 25: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:flat-or-solid",
+     "type": "G2-244",
+     "title": "Figura piana o solido?",
+     "instruction": "Traccia una linea da ogni forma al suo gruppo: figure piane a sinistra, solidi a destra.",
+     "core": "forme-geometriche-g2244-2",
+     "spare": true,
+     "together": "Domande a una risposta: scrivi 5. Ogni coppia prepara una domanda che ha 5 come risposta e usa una divisione. Ascoltatene otto. Ce ne sono due che usano gli stessi numeri?",
+     "script": {
+      "say": "«Alcune figure sono piatte come un foglio, altre si potrebbero prendere in mano. Tirate una linea da ogni figura al suo riquadro: a sinistra le figure piane, a destra i solidi.»",
+      "first": "Tieni in mano un libro e un foglio. Quale dei due ha uno spessore? Passa il dito sulla copertina: questa è una figura piana, il libro intero è un solido. La classe ne cerca altre due coppie con gli occhi.",
+      "stuck": "«Potrei metterci dentro qualcosa?» Se sì, è un solido. Aiutano anche le ombre e le linee che si vedono dietro."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:share-and-group",
+     "type": "G2-216",
+     "title": "Dividi equamente",
+     "instruction": "Dividi il mucchio in parti uguali nei contenitori. Scrivi quanti ne toccano a ognuno.",
+     "core": "schieramenti-moltiplicazione-oggetti-bn-g2216-2",
+     "pause": "Braccia tese di lato, poi in alto, poi davanti. Cambiate posizione ogni volta che batto il banco.",
+     "hard": "schieramenti-moltiplicazione-difficile-natura-bn-g2216-2",
+     "easy": "schieramenti-moltiplicazione-facile-cucina-bn-g2216-2",
+     "script": {
+      "say": "«C’è un mucchio da dividere in parti uguali. Ogni contenitore ne riceve lo stesso numero. Scrivete quanti ne toccano a uno solo.»",
+      "first": "Otto gessetti e due bambini: uno a te, uno a me, finché la mano è vuota. Ne hanno ricevuti lo stesso numero? Scrivi 8 : 2 e fai dire alla classe che cosa vuol dire l’8 e che cosa il 2.",
+      "stuck": "Si tira una linea da ogni figura al contenitore, a turno: primo, secondo, primo, secondo. Ogni figura usata si barra."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:bar-graphs",
+     "type": "G2-237",
+     "title": "Detective dei grafici",
+     "instruction": "Usa il grafico per rispondere alle due domande con le immagini.",
+     "core": "grafici-e-dati-verdure-g2237-4",
+     "hard": "grafici-e-dati-difficile-veicoli-g2237-5",
+     "easy": "grafici-e-dati-facile-vita-oceanica-g2237-5",
+     "script": {
+      "say": "«Ogni colonna dice un numero: seguitela fino in cima e leggete a sinistra. Sotto ci sono due domande fatte con le immagini, una con il più e una con il meno.»",
+      "first": "Fai un grafico con due colonne sulla lavagna, alte 5 e 2, e chiamale «sole» e «pioggia». Quanti giorni insieme? Quanti giorni di sole in più? Un bambino mostra con la mano come si legge l’altezza.",
+      "stuck": "Un foglio appoggiato sulla cima della colonna fa da righello: si vede bene a quale numero arriva. Poi lo si scrive sotto l’immagine."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Aiuta il gerbillo ad arrivare al mirtillo",
+     "instruction": "Aiuta il gerbillo a scendere e salire nelle gallerie fino al mirtillo. Traccia una linea lungo la strada.",
+     "core": "percorsi-e-labirinti-g1421-6",
+     "spare": true,
+     "together": "Ascolta il contrario: tu dici «per», loro dicono «diviso»; tu dici «più», loro dicono «meno». Poi con i numeri: «tre per quattro fa dodici», e la classe risponde con la divisione.",
+     "script": {
+      "say": "«Cercate la strada nelle gallerie, prima con il dito e poi con la matita. Non si attraversa la terra.»",
+      "first": "Fai trovare a tutti la partenza, dove c’è la freccia, e l’arrivo, dove c’è la bandierina. Chi vuole può studiare la strada anche al contrario.",
+      "stuck": "Se la galleria è chiusa, si torna all’ultimo bivio e si prova dall’altra parte. Copri con un foglio la zona già provata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-26",
+   "slug": "supplenza-matematica-classe-seconda-settimana-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 26",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 26",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 26: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:secret-code",
+     "type": "G1-540",
+     "title": "Messaggio segreto con i numeri",
+     "instruction": "Leggi e scrivi parole in codice. Scopri il messaggio. ABCDE F GH I LM 1 2 3 4 5 6 7 8 9 10 11 NOPQR S TUV Z 12 13 14 15 16 17 18 19 20 21 1 Ogni numero è una lettera. Scrivi le parole.",
+     "core": "codice-segreto-g1540",
+     "spare": true,
+     "together": "Dividiamo la classe: possiamo fare gruppi da tre? E da quattro, da cinque? Prima si pensa, poi si calcola, e solo alla fine si prova dai posti indicando i gruppi. Quando avanza qualcuno, come si fa?",
+     "script": {
+      "say": "«Oggi siete agenti segreti. In alto c’è la chiave: sopra le lettere, sotto i numeri. Cercate un numero, trovate la sua lettera e scrivetela nella casella.»",
+      "first": "Alla lavagna vanno i numeri 3, 1, 17, 1. Un gruppo cerca il primo, un gruppo il secondo… Che parola esce? Adesso a rovescio: con quali numeri si scrive «sì»?",
+      "stuck": "Un righello appoggiato sotto la chiave tiene il segno. Conviene scrivere subito ogni lettera, prima di cercare la seguente."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-sharing",
+     "type": "G3-309",
+     "title": "Dividi tutto",
+     "instruction": "Dividi il mucchio in parti uguali nei contenitori. Scrivi quanti ne toccano a ognuno.",
+     "core": "schieramenti-moltiplicazione-fiori-g3309-3",
+     "pause": "In piedi su un piede solo finché conto fino a dieci. Poi sull’altro. Chi vuole si tiene al banco.",
+     "hard": "schieramenti-moltiplicazione-difficile-household-bw-g3309-2",
+     "easy": "schieramenti-moltiplicazione-facile-animali-bn-g3309-2",
+     "script": {
+      "say": "«Dividete tutto in parti uguali: non deve avanzare niente. Potete disegnare, oppure chiedere aiuto alle tabelline.»",
+      "first": "Di’ 10 : 5. Quale tabellina risponde? «Cinque per quanto fa dieci?» Fate la prova con dieci fogli e cinque bambini: dopo quanti giri la pila è finita?",
+      "stuck": "Si danno una cosa a testa, poi un’altra a testa, e si tiene il conto dei giri. Il numero dei giri è la risposta."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321",
+     "title": "Salti sulla tavola del 100: segui le frecce",
+     "instruction": "Parti dal numero e segui le frecce: su 10 in meno, giù 10 in più, a sinistra 1 in meno, a destra 1 in più. Scrivi dove arrivi.",
+     "core": "puzzle-tavola-del-100-g2321-3",
+     "hard": "puzzle-tavola-del-100-difficile-g2321-12",
+     "easy": "puzzle-tavola-del-100-facile-g2321-8",
+     "script": {
+      "say": "«Le frecce sono passi sulla tavola del cento. Giù: dieci in più. Su: dieci in meno. A destra uno in più, a sinistra uno in meno. Scrivete il numero a cui arrivate.»",
+      "first": "Partenza 52. La classe chiude gli occhi e tu dici: destra, destra, giù. Dove siete? Chi è arrivato a 64 racconta il viaggio. E per tornare a casa che strada si fa?",
+      "stuck": "Un passo per volta: dopo ogni freccia si scrive piccolo il numero. Le ultime frecce sono più facili se non si tiene tutto a mente."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "title": "Quante differenze ci sono? Conta e scrivi",
+     "instruction": "Cerchia ogni differenza che trovi nell'immagine in basso (qualcosa può anche mancare), poi scrivi nel riquadro quante ne hai trovate.",
+     "core": "gioco-delle-differenze-g1413-18",
+     "spare": true,
+     "together": "Il numero nascosto: pensa un numero tra 100 e 200 e scrivilo su un foglietto piegato. La classe prova a indovinarlo, tu rispondi solo «di più» o «di meno». Alla fine apri il foglietto.",
+     "script": {
+      "say": "«Nessuno vi dice quante sono le differenze: dovete scoprirlo voi. Cerchiatele nel disegno di sotto e alla fine scrivete il numero.»",
+      "first": "Alla lavagna fai due faccine quasi uguali: la seconda ha un cappello e non ha le sopracciglia. La classe trova le differenze. Siamo sicuri di averle tutte? Come si controlla?",
+      "stuck": "Il foglio si divide a metà con una linea leggera e si cerca prima da una parte. Un cerchio per ogni differenza, così alla fine si contano i cerchi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-27",
+   "slug": "supplenza-matematica-classe-seconda-settimana-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 27",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 27",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 27: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "title": "Trova e descrivi le differenze",
+     "instruction": "Cerchia le 3 differenze (qualcosa può mancare), poi scrivi una frase per ognuna sulle righe, usando le parole dei due riquadri.",
+     "core": "gioco-delle-differenze-g2389-11",
+     "spare": true,
+     "together": "Tre cifre, sei numeri: scrivi 2, 5 e 8. Quali numeri di tre cifre si possono formare, usandole tutte? Un bambino li scrive in ordine, la classe controlla che non ne manchi nessuno.",
+     "script": {
+      "say": "«I due disegni sembrano uguali, ma tre cose sono cambiate. Prima cerchiatele. Poi scrivete una frase per ognuna: le parole che servono sono nei due riquadri.»",
+      "first": "Mostra due fogli: su uno c’è un sole grande, sull’altro un sole piccolo e una nuvola in più. La classe trova le differenze e prova a dirle con una frase intera: «Nell’immagine 2 il sole…»",
+      "stuck": "Per la frase si prende una parola dal primo riquadro e un pezzo dal secondo. Si legge tutto a bassa voce: se suona bene, si scrive."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-360",
+     "title": "Sottrazioni con il prestito",
+     "instruction": "Risolvi ogni operazione in colonna. Usa il riporto o il prestito quando serve.",
+     "core": "operazioni-in-colonna-g3360-6",
+     "pause": "Fate cadere le braccia come pioggia, prima lenta, poi forte, poi di nuovo lenta.",
+     "hard": "operazioni-in-colonna-difficile-g3360-15",
+     "easy": "operazioni-in-colonna-facile-g3360-10",
+     "script": {
+      "say": "«A volte le unità di sopra non bastano. Allora si prende una decina: si cancella, se ne scrive una in meno e le unità diventano dieci di più. Guardate ogni volta se serve.»",
+      "first": "Calcolate insieme 62 − 35. Da 2 posso togliere 5? No. Un bambino racconta che cosa succede alle sei decine, e tu lo scrivi sopra, piccolo. La classe dice «cambio» oppure «prestito»: chiedi quale parola usano di solito.",
+      "stuck": "Prima di calcolare si guarda solo la colonna delle unità: il numero di sopra è più piccolo? Allora si prepara subito il cambio, e poi si toglie."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:expanded-form-digit-value",
+     "type": "G2-401",
+     "title": "Scomporre e comporre i numeri",
+     "instruction": "Metti insieme le parti o scomponi ogni numero in centinaia, decine e unità. Scrivi i numeri nei riquadri.",
+     "core": "decine-e-unita-g2401-2",
+     "hard": "decine-e-unita-difficile-g2401-12",
+     "easy": "decine-e-unita-facile-g2401-7",
+     "script": {
+      "say": "«A volte avete i pezzi e dovete comporre il numero. A volte avete il numero e dovete scomporlo. Pensate a quanto vale ogni cifra.»",
+      "first": "Tre bambini davanti alla lavagna: uno è 600, uno è 30, uno è 5. Messi insieme, che numero sono? Se il 30 torna al posto, che numero resta? E perché non scriviamo 65?",
+      "stuck": "Si dice il numero lentamente ad alta voce: si sentono i pezzi uno dopo l’altro. Poi se ne scrive uno per riquadro."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Aiuta lo scoiattolino ad arrivare alla ghianda",
+     "instruction": "Aiuta lo scoiattolino a scendere e salire nelle gallerie fino alla ghianda. Traccia una linea lungo la strada.",
+     "core": "percorsi-e-labirinti-g1421-7",
+     "spare": true,
+     "together": "L’asta dei numeri: di’ un numero tra 100 e 200. Ogni bambino che interviene deve dire un numero più vicino a 200, ma non arrivarci. Fin dove si può andare?",
+     "script": {
+      "say": "«Cercate la strada nelle gallerie, prima con il dito e poi con la matita. Non si attraversa la terra.»",
+      "first": "Fai trovare a tutti la partenza, dove c’è la freccia, e l’arrivo, dove c’è la bandierina. Chi vuole può studiare la strada anche al contrario.",
+      "stuck": "Se la galleria è chiusa, si torna all’ultimo bivio e si prova dall’altra parte. Copri con un foglio la zona già provata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-28",
+   "slug": "supplenza-matematica-classe-seconda-settimana-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 28",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 28",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 28: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "title": "Leggi la griglia di logica: vero o falso?",
+     "instruction": "La griglia è già risolta. Leggila, poi cerchia la spunta se la frase è vera o la crocetta se è falsa.",
+     "core": "giochi-di-logica-animali-della-fattoria-g2345-4",
+     "spare": true,
+     "together": "Codice di tre parole: scegli un numero, per esempio 347, e chiedi alla classe di descriverlo senza dirlo: «Ha tre centinaia…» Poi una coppia descrive il suo e gli altri lo scrivono.",
+     "script": {
+      "say": "«La griglia è già completa: la spunta vuol dire sì, la croce vuol dire no. Leggete una frase, cercate nella griglia e decidete se è vera o falsa.»",
+      "first": "Fai una griglia con due nomi inventati e due frutti e metti tu le spunte e le croci. Di’ una frase vera e una falsa. Come si controlla? Un dito scende dal disegno, l’altro parte dal nome: si incontrano in una casella.",
+      "stuck": "Attenzione alla parolina «non»: cambia tutto. Prima si legge la frase senza, poi con."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:two-step-word-problems",
+     "type": "G2-512",
+     "title": "Problemi di confronto entro il 100 con due barre",
+     "instruction": "Leggi ogni problema. Nelle due barre e nella parte tratteggiata scrivi i due numeri che conosci e un punto interrogativo per il numero che cerchi. Scrivi un'operazione. Poi scrivi la risposta.",
+     "core": "problemi-con-addizioni-e-sottrazioni-cibo-bn-2-g2512-3",
+     "pause": "Scrivete il vostro nome nell’aria con il gomito. Poi con il naso, piano.",
+     "hard": "problemi-con-addizioni-e-sottrazioni-difficile-giocattoli-g2512-3",
+     "easy": "problemi-con-addizioni-e-sottrazioni-facile-cibo-bn-2-g2512-2",
+     "script": {
+      "say": "«Ci sono due scatole e se ne confronta il contenuto. La barra più lunga è della scatola che ne ha di più. Il pezzo tratteggiato è la differenza.»",
+      "first": "Apri due astucci sulla cattedra: in uno metti otto matite, nell’altro cinque. Quante in più nel primo? Mettetele a coppie e contate quelle senza compagna. Disegna le due barre, una sotto l’altra.",
+      "stuck": "Attenti a quale scatola si parla. «In più» non vuol dire sempre addizione: prima si guardano le barre, poi si sceglie il segno."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:hundred-more-less",
+     "type": "G2-226",
+     "title": "100 in più, 100 in meno",
+     "instruction": "Scrivi il numero con 100 in meno e quello con 100 in più.",
+     "core": "tabella-dei-numeri-g2226-3",
+     "hard": "tabella-dei-numeri-difficile-g2226-13",
+     "easy": "tabella-dei-numeri-facile-g2226-8",
+     "script": {
+      "say": "«Cento in meno, cento in più: cambia soltanto la cifra delle centinaia. Le altre due restano com’erano.»",
+      "first": "Scrivi 325. Un bambino cancella una cifra sola e fa diventare il numero più grande di cento. Poi un altro lo fa diventare più piccolo di cento rispetto all’inizio. Quali cifre non avete toccato?",
+      "stuck": "Un dito copre decine e unità. Si conta con la prima cifra: una in meno, una in più. Poi si scopre e si ricopia il resto."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "title": "Quante differenze ci sono? Conta e scrivi",
+     "instruction": "Cerchia ogni differenza che trovi nell'immagine in basso (qualcosa può anche mancare), poi scrivi nel riquadro quante ne hai trovate.",
+     "core": "gioco-delle-differenze-g1413-12",
+     "spare": true,
+     "together": "Il numero gigante: tre bambini tengono davanti a sé un foglio con una cifra, uno di loro ha lo zero. Che numero formano? Scambiate due posti: è diventato più grande o più piccolo?",
+     "script": {
+      "say": "«Nessuno vi dice quante sono le differenze: dovete scoprirlo voi. Cerchiatele nel disegno di sotto e alla fine scrivete il numero.»",
+      "first": "Alla lavagna fai due faccine quasi uguali: la seconda ha un cappello e non ha le sopracciglia. La classe trova le differenze. Siamo sicuri di averle tutte? Come si controlla?",
+      "stuck": "Il foglio si divide a metà con una linea leggera e si cerca prima da una parte. Un cerchio per ogni differenza, così alla fine si contano i cerchi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-29",
+   "slug": "supplenza-matematica-classe-seconda-settimana-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 29",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 29",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 29: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-the-sorting-rule",
+     "type": "G2-214",
+     "title": "Con quale regola? Scopro il criterio, classe seconda",
+     "instruction": "Scopri la regola e scrivi l’etichetta.",
+     "core": "classificare-categorie-g2214-4",
+     "spare": true,
+     "together": "Oltre il cento: contate insieme da 95 a 115, un bambino alla volta, e poi da 190 a 210. Dove si rallenta? Scrivete i numeri di quel passaggio e leggeteli ancora.",
+     "script": {
+      "say": "«Qualcuno ha messo in ordine e non ha detto come. Guardate che cosa hanno in comune le cose dello stesso gruppo. La regola deve andare bene per tutte, non solo per la prima.»",
+      "first": "Gioca una volta alla lavagna: a sinistra 12, 50 e 8, a destra 13, 51 e 7. Qual è la regola? Raccogli due proposte e provatele su ogni numero, anche sull’ultimo.",
+      "stuck": "Si prende una regola e si chiede a ogni elemento, uno per uno: «Vale anche per te?» Al primo no, la regola si cambia."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:arrays",
+     "type": "G2-211",
+     "title": "Righe e colonne",
+     "instruction": "Conta le righe e le colonne. Completa la moltiplicazione.",
+     "core": "schieramenti-moltiplicazione-cose-che-volano-g2211-55",
+     "pause": "Stringete i pugni, contate fino a quattro, lasciate. Lo stesso con le spalle e con il viso.",
+     "hard": "schieramenti-moltiplicazione-difficile-accessori-g2211-106",
+     "easy": "schieramenti-moltiplicazione-facile-accessori-g2211-4",
+     "script": {
+      "say": "«Le figure sono schierate in righe e colonne. Le righe vanno da sinistra a destra, le colonne dall’alto in basso. Quante in tutto? Non serve contarle una per una.»",
+      "first": "Disegna due righe da sei puntini. Qualcuno indica una riga, qualcuno una colonna. 2 × 6: dov’è il 2, dov’è il 6? Giriamo la testa di lato: che cosa diventa?",
+      "stuck": "Si copre tutto tranne la prima riga e la si conta. Poi si scopre una riga per volta aggiungendo sempre lo stesso numero."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-218",
+     "title": "Caccia ai dispari",
+     "instruction": "Cerchia ogni numero DISPARI. Guarda l'ultima cifra per decidere.",
+     "core": "tabella-dei-numeri-g2218-2",
+     "hard": "tabella-dei-numeri-difficile-g2218-12",
+     "easy": "tabella-dei-numeri-facile-g2218-8",
+     "script": {
+      "say": "«Oggi si va a caccia. Le prede sono solo i numeri dispari: guardate l’ultima cifra e cerchiateli. I numeri pari restano liberi.»",
+      "first": "Di’ piano 82, 51, 90, 47, 36: la classe batte le mani quando sente un numero dispari. Il 47 comincia con un 4, che è pari. Perché allora è dispari?",
+      "stuck": "Una riga alla volta, con il dito. Accanto al foglio ci si scrive 1, 3, 5, 7, 9: sono le ultime cifre da cercare."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-314",
+     "title": "Unisci i puntini contando di 10 in 10",
+     "instruction": "Da 10 a 100; il resto è già disegnato.",
+     "core": "unisci-i-puntini-g2314",
+     "spare": true,
+     "together": "Il dado parlante: un bambino dice un numero da 1 a 6, un altro ne dice un secondo. La classe ne fa una somma, una differenza e un prodotto. Quale dei tre è il più piccolo?",
+     "script": {
+      "say": "«Questa volta si va di dieci in dieci. Partite dal 10 e unite i puntini nell’ordine giusto, con linee dritte.»",
+      "first": "Contate per decine battendo i piedi sotto il banco, da 10 a 100. Poi al contrario, senza battere. E dopo il cento, chi sa dire il numero che viene se si continua?",
+      "stuck": "Ogni puntino già usato riceve un segno piccolo. Così si vede quali numeri mancano ancora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-30",
+   "slug": "supplenza-matematica-classe-seconda-settimana-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 30",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 30",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 30: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "title": "L'altra metà",
+     "instruction": "Ripassa la metà tratteggiata, così le due parti di ogni disegno sono uguali.",
+     "core": "disegni-tratteggiati-g1432-10",
+     "spare": true,
+     "together": "Più pesante di cento grammi? Nomina cose dell’aula: una gomma, un libro grosso, un foglio, la sedia. La classe risponde alzando o abbassando le braccia. Dei casi incerti si discute.",
+     "script": {
+      "say": "«Metà del disegno c’è già, l’altra metà è solo tratteggiata. Ripassatela con calma. Alla fine le due parti devono essere come due ali della stessa farfalla.»",
+      "first": "Piega un foglio, ritaglia o strappa mezzo cuore lungo la piega e aprilo piano. Che cosa si vede? Dov’è la linea che divide le due parti? Chi trova in aula un’altra cosa fatta così?",
+      "stuck": "Si gira il foglio finché la mano sta comoda e si fanno tratti corti, uno dopo l’altro. Una linea un po’ storta va benissimo."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-groups-times",
+     "type": "G2-209",
+     "title": "Addiziona di nuovo",
+     "instruction": "Ogni cerchio ha la stessa quantità. Completa l'addizione.",
+     "core": "schieramenti-moltiplicazione-cibo-bn-g2209-2",
+     "pause": "Sedici passi sul posto: i primi otto pesanti come un orso, gli altri otto leggeri come un gatto.",
+     "hard": "schieramenti-moltiplicazione-difficile-vita-marina-bn-g2209-2",
+     "easy": "schieramenti-moltiplicazione-facile-abbigliamento-bn-g2209-2",
+     "script": {
+      "say": "«In ogni gruppo c’è lo stesso numero di cose. Guardate un gruppo, contate, e poi aggiungete lo stesso numero per ogni altro gruppo. Alla fine scrivete il totale.»",
+      "first": "Sette quadretti in riga, tre volte, alla lavagna. Chi sa dire quanti sono senza contarli uno alla volta? Scrivete 7 + 7 + 7 e dite piano i passi: sette, quattordici, ventuno.",
+      "stuck": "Si scrive il numero sotto ogni gruppo prima di fare l’addizione. Un gruppo già aggiunto riceve un segno di spunta."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:measure-with-ruler",
+     "type": "G2-235",
+     "title": "Misura!",
+     "instruction": "Ogni oggetto parte da 0. Leggi il righello e scrivi quante unità è lungo.",
+     "core": "misurazione-musica-g2235-3",
+     "hard": "misurazione-difficile-ospedale-g2235",
+     "easy": "misurazione-facile-giocattoli-g2235",
+     "script": {
+      "say": "«Ogni oggetto comincia dallo zero. Andate con il dito fino alla sua fine, scendete dritti sul righello e leggete il numero.»",
+      "first": "Appoggia una matita su un righello vero, con la punta sullo zero, e falla leggere a due bambini. Poi spostala un po’ più avanti: va ancora bene leggere il numero alla fine?",
+      "stuck": "Si tira una linea leggera dalla fine dell’oggetto fino al righello. Dove tocca, lì si legge."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Aiuta il coniglio a raccogliere tutte le carote",
+     "instruction": "Aiuta il coniglio a raggiungere il secchiello raccogliendo ogni carota, senza ripetere una strada. Segna un cerchio per ogni carota.",
+     "core": "percorsi-e-labirinti-g1424",
+     "spare": true,
+     "together": "La bilancia delle parole: di’ «un chilo di farina e un chilo di piume». Quale pesa di più? Lascia discutere per un po’ prima di dire la tua. Poi la classe cerca un’altra domanda che trae in inganno.",
+     "script": {
+      "say": "«Non basta arrivare: lungo la strada bisogna raccogliere tutto quello che c’è, e sulla stessa strada non si passa due volte. Prima il dito, poi la matita.»",
+      "first": "Guardate insieme che cosa c’è da raccogliere e contatelo. I cerchi sul foglio servono a non dimenticare niente: uno per ogni cosa raccolta.",
+      "stuck": "Con la matita leggera si fa un puntino su ogni cosa da prendere. Poi si uniscono i puntini, cercando un giro che non si incrocia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-31",
+   "slug": "supplenza-matematica-classe-seconda-settimana-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 31",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 31",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 31: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:flat-or-solid",
+     "type": "G2-244",
+     "title": "Figura piana o solido?",
+     "instruction": "Traccia una linea da ogni forma al suo gruppo: figure piane a sinistra, solidi a destra.",
+     "core": "forme-geometriche-g2244-3",
+     "spare": true,
+     "together": "Un metro di immaginazione: disegna alla lavagna una linea che secondo te è lunga un metro. I bambini dicono «di più» o «di meno» finché quasi tutti sono d’accordo. Poi la si controlla con una riga, oppure con cinque spanne delle tue: sono circa un metro.",
+     "script": {
+      "say": "«Alcune figure sono piatte come un foglio, altre si potrebbero prendere in mano. Tirate una linea da ogni figura al suo riquadro: a sinistra le figure piane, a destra i solidi.»",
+      "first": "Tieni in mano un libro e un foglio. Quale dei due ha uno spessore? Passa il dito sulla copertina: questa è una figura piana, il libro intero è un solido. La classe ne cerca altre due coppie con gli occhi.",
+      "stuck": "«Potrei metterci dentro qualcosa?» Se sì, è un solido. Aiutano anche le ombre e le linee che si vedono dietro."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G1-446",
+     "title": "Calcolo mentale fino a 100",
+     "instruction": "Risolvi ogni operazione a mente. Pensa alle decine e alle unità. Scrivi il risultato nel riquadro.",
+     "core": "calcolo-mentale-g1446-4",
+     "pause": "Con le mani disegnate nell’aria un quadrato grande, poi un cerchio, poi un triangolo.",
+     "hard": "calcolo-mentale-difficile-g1446-13",
+     "easy": "calcolo-mentale-facile-g1446-8",
+     "script": {
+      "say": "«Qui si calcola solo con la testa. Prima di scrivere chiedetevi: cambiano le decine, le unità o tutte e due? Ogni strada va bene, se sapete raccontarla.»",
+      "first": "Di’ 62 + 30. Mano aperta se cambiano le decine, un dito se cambiano le unità. Poi di’ 38 + 5: che cosa succede questa volta? Due bambini raccontano come hanno fatto.",
+      "stuck": "Quando si passa la decina, ci si ferma un momento sul numero tondo e poi si va avanti. Va bene anche scriverlo piccolo accanto."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-395",
+     "title": "Completa la linea dei numeri",
+     "instruction": "Guarda i numeri scritti e scopri di quanto si salta. Scrivi i numeri mancanti nei riquadri.",
+     "core": "linea-dei-numeri-g2395",
+     "hard": "linea-dei-numeri-difficile-g2395-11",
+     "easy": "linea-dei-numeri-facile-g2395-6",
+     "script": {
+      "say": "«Qui i salti non sono sempre da uno. Scoprite voi quanto vale un salto guardando due numeri già scritti. Poi completate la linea.»",
+      "first": "Linea con cinque tacche: alla prima scrivi 150, alla terza 160. Quanto vale un salto? Qualcuno dirà dieci. Provate: 150, 160, 170… torna con il disegno? E con cinque?",
+      "stuck": "Si contano i salti tra due numeri scritti, non le tacche. Poi si prova un valore e si controlla se si arriva giusti."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "title": "Differenze allo specchio: piega e controlla",
+     "instruction": "L'immagine 2 è come allo specchio: cerchia le 4 cose o posti vuoti ancora diversi, metti una crocetta per ognuno, poi piega sulla linea e controlla.",
+     "core": "gioco-delle-differenze-g1415-16",
+     "spare": true,
+     "together": "Un minuto di che cosa? Mentre guardi l’orologio, la classe scrive quante più parole di matematica riesce. Allo scadere ognuno sceglie la più bella e la legge.",
+     "script": {
+      "say": "«Il disegno di sotto è rovesciato, come se ci fosse uno specchio in mezzo: destra e sinistra si scambiano, e questo non è un errore. Cercate solo le cose che sono cambiate davvero.»",
+      "first": "Alza il braccio destro e chiedi alla classe di fare lo specchio, restando al banco. Quale braccio si alza? Poi disegna alla lavagna una freccia che guarda la porta: com’è la sua immagine allo specchio?",
+      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si tiene alto verso la luce, restando al proprio posto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-32",
+   "slug": "supplenza-matematica-classe-seconda-settimana-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 32",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 32",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 32: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:logic-grid",
+     "type": "G2-345",
+     "title": "Leggi la griglia di logica: vero o falso?",
+     "instruction": "La griglia è già risolta. Leggila, poi cerchia la spunta se la frase è vera o la crocetta se è falsa.",
+     "core": "giochi-di-logica-frutta-g2345-5",
+     "spare": true,
+     "together": "Quanto dura? Lavarsi le mani, una partita, allacciarsi le scarpe, le vacanze estive. Secondi, minuti, ore, mesi? Ogni coppia sceglie e difende la sua risposta.",
+     "script": {
+      "say": "«La griglia è già completa: la spunta vuol dire sì, la croce vuol dire no. Leggete una frase, cercate nella griglia e decidete se è vera o falsa.»",
+      "first": "Fai una griglia con due nomi inventati e due frutti e metti tu le spunte e le croci. Di’ una frase vera e una falsa. Come si controlla? Un dito scende dal disegno, l’altro parte dal nome: si incontrano in una casella.",
+      "stuck": "Attenzione alla parolina «non»: cambia tutto. Prima si legge la frase senza, poi con."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-sharing",
+     "type": "G3-309",
+     "title": "Dividi tutto",
+     "instruction": "Dividi il mucchio in parti uguali nei contenitori. Scrivi quanti ne toccano a ognuno.",
+     "core": "schieramenti-moltiplicazione-ufficio-postale-g3309-4",
+     "pause": "Alzatevi lentissimi, contando fino a otto, e sedetevi altrettanto lentamente.",
+     "hard": "schieramenti-moltiplicazione-difficile-ufficio-postale-g3309-3",
+     "easy": "schieramenti-moltiplicazione-facile-meteo-g3309-3",
+     "script": {
+      "say": "«Dividete tutto in parti uguali: non deve avanzare niente. Potete disegnare, oppure chiedere aiuto alle tabelline.»",
+      "first": "Di’ 10 : 5. Quale tabellina risponde? «Cinque per quanto fa dieci?» Fate la prova con dieci fogli e cinque bambini: dopo quanti giri la pila è finita?",
+      "stuck": "Si danno una cosa a testa, poi un’altra a testa, e si tiene il conto dei giri. Il numero dei giri è la risposta."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:symmetry-line",
+     "type": "G2-247",
+     "title": "Asse di simmetria?",
+     "instruction": "La linea tratteggiata è un asse di simmetria? Cerchia la spunta o la croce.",
+     "core": "forme-geometriche-creature-della-foresta-g2247-5",
+     "hard": "forme-geometriche-difficile-insetti-e-scarafaggi-g2247-2",
+     "easy": "forme-geometriche-facile-aula-g2247-4",
+     "script": {
+      "say": "«Immaginate di piegare il disegno lungo la linea tratteggiata. Le due parti si coprono esattamente? Allora cerchiate la spunta. Se no, la croce.»",
+      "first": "Prendi un foglio e piegalo una volta a metà e una volta storto, da un angolo verso un punto qualsiasi. Quando si coprono i due pezzi? Scrivi le parole «asse di simmetria» sotto il foglio piegato bene.",
+      "stuck": "Due dita partono dalla linea, una di qua e una di là, e si allontanano insieme. Incontrano le stesse cose?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-314",
+     "title": "Unisci i puntini contando di 10 in 10",
+     "instruction": "Conta di 10 in 10, da 10 a 100, e unisci i puntini; il resto è già disegnato.",
+     "core": "unisci-i-puntini-g2314-2",
+     "spare": true,
+     "together": "Il rovescio dell’orologio: disegna su un foglio grande un orologio senza numeri, solo con le lancette. I bambini dicono l’ora che potrebbe essere. Poi gira il foglio sottosopra: è ancora la stessa?",
+     "script": {
+      "say": "«Questa volta si va di dieci in dieci. Partite dal 10 e unite i puntini nell’ordine giusto, con linee dritte.»",
+      "first": "Contate per decine battendo i piedi sotto il banco, da 10 a 100. Poi al contrario, senza battere. E dopo il cento, chi sa dire il numero che viene se si continua?",
+      "stuck": "Ogni puntino già usato riceve un segno piccolo. Così si vede quali numeri mancano ancora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-33",
+   "slug": "supplenza-matematica-classe-seconda-settimana-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 33",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 33",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 33: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:find-the-sorting-rule",
+     "type": "G2-214",
+     "title": "Con quale regola? Scopro il criterio, classe seconda",
+     "instruction": "Scopri la regola e scrivi l’etichetta.",
+     "core": "classificare-categorie-g2214-5",
+     "spare": true,
+     "together": "La giornata in fila: di’ un’ora, per esempio le otto e un quarto o le quattro e mezza del pomeriggio. I bambini dicono che cosa succede di solito a scuola o fuori in quel momento. Poi mettete le ore in ordine.",
+     "script": {
+      "say": "«Qualcuno ha messo in ordine e non ha detto come. Guardate che cosa hanno in comune le cose dello stesso gruppo. La regola deve andare bene per tutte, non solo per la prima.»",
+      "first": "Gioca una volta alla lavagna: a sinistra 12, 50 e 8, a destra 13, 51 e 7. Qual è la regola? Raccogli due proposte e provatele su ogni numero, anche sull’ultimo.",
+      "stuck": "Si prende una regola e si chiede a ogni elemento, uno per uno: «Vale anche per te?» Al primo no, la regola si cambia."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:share-and-group",
+     "type": "G2-217",
+     "title": "Quanti gruppi?",
+     "instruction": "I cerchi formano gruppi uguali. Scrivi quanti gruppi ci sono.",
+     "core": "schieramenti-moltiplicazione-dolce-b-n-g2217-4",
+     "pause": "Strofinate le mani finché sono calde e appoggiatele sugli occhi chiusi. Tre respiri.",
+     "hard": "schieramenti-moltiplicazione-difficile-casa-e-natura-bn-g2217-2",
+     "easy": "schieramenti-moltiplicazione-facile-professioni-g2217-3",
+     "script": {
+      "say": "«Qui i gruppi sono già fatti. Sapete quanti sono in tutto e quanti ce ne sono in ogni gruppo. Manca una cosa sola: quanti sono i gruppi?»",
+      "first": "Dodici bambini alzano una mano e tu li raggruppi a sei a sei indicandoli. Quanti gruppi sono venuti? Scrivete 12 : 6. Questa volta che cosa racconta il secondo numero?",
+      "stuck": "Ogni cerchio tratteggiato è un gruppo. Si contano i cerchi e poi si controlla: gruppi per quanti ce ne sono dentro, torna il totale?"
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:2d-attributes",
+     "type": "G2-241",
+     "title": "Raggruppa le forme",
+     "instruction": "Traccia una linea da ogni forma al suo numero di lati.",
+     "core": "forme-geometriche-g2241-5",
+     "hard": "forme-geometriche-difficile-g2241-15",
+     "easy": "forme-geometriche-facile-g2241-10",
+     "script": {
+      "say": "«Contate i lati di ogni figura e tirate una linea fino al suo numero. Non importa se la figura è grande, piccola o girata.»",
+      "first": "Disegna un rettangolo lungo e stretto, poi uno storto. Segna un trattino su ogni lato mentre la classe conta. Girata, la figura cambia numero di lati?",
+      "stuck": "Si mette un puntino sul lato da cui si parte e si gira intorno con la matita. Quando si torna al puntino ci si ferma."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Aiuta l'ape a raccogliere tutti i girasoli",
+     "instruction": "Porta l'ape al miele e raccogli ogni girasole, senza ripassare sulla stessa strada. Segna un cerchio per ogni girasole.",
+     "core": "percorsi-e-labirinti-g1424-6",
+     "spare": true,
+     "together": "Indovina la durata: batti due colpi sul banco, prima vicini, poi lontani. Quanti secondi sono passati tra il primo e il secondo? Provate con cinque e con dieci secondi, contando nella testa.",
+     "script": {
+      "say": "«Non basta arrivare: lungo la strada bisogna raccogliere tutto quello che c’è, e sulla stessa strada non si passa due volte. Prima il dito, poi la matita.»",
+      "first": "Guardate insieme che cosa c’è da raccogliere e contatelo. I cerchi sul foglio servono a non dimenticare niente: uno per ogni cosa raccolta.",
+      "stuck": "Con la matita leggera si fa un puntino su ogni cosa da prendere. Poi si uniscono i puntini, cercando un giro che non si incrocia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "itmat2-settimana-34",
+   "slug": "supplenza-matematica-classe-seconda-settimana-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Supplenza di matematica, classe seconda: settimana 34",
+   "metaTitle": "Supplenza di matematica, classe seconda, settimana 34",
+   "metaDescription": "Supplenza di matematica, classe seconda, settimana 34: 45 minuti, 2 schede e 2 schede in più, solo ripasso. Con la guida passo per passo.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:symmetry-complete",
+     "type": "G1-432",
+     "title": "L'altra metà",
+     "instruction": "Ripassa la metà tratteggiata, così le due parti di ogni disegno sono uguali.",
+     "core": "disegni-tratteggiati-g1432-11",
+     "spare": true,
+     "together": "La mappa dell’anno: scrivete alla lavagna le parole di matematica imparate da settembre. La classe le raggruppa come vuole e dà un nome a ogni gruppo.",
+     "script": {
+      "say": "«Metà del disegno c’è già, l’altra metà è solo tratteggiata. Ripassatela con calma. Alla fine le due parti devono essere come due ali della stessa farfalla.»",
+      "first": "Piega un foglio, ritaglia o strappa mezzo cuore lungo la piega e aprilo piano. Che cosa si vede? Dov’è la linea che divide le due parti? Chi trova in aula un’altra cosa fatta così?",
+      "stuck": "Si gira il foglio finché la mano sta comoda e si fanno tratti corti, uno dopo l’altro. Una linea un po’ storta va benissimo."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:two-step-word-problems",
+     "type": "G2-512",
+     "title": "Problemi di confronto entro il 100 con due barre",
+     "instruction": "Leggi ogni problema. Nelle due barre e nella parte tratteggiata scrivi i due numeri che conosci e un punto interrogativo per il numero che cerchi. Scrivi un'operazione. Poi scrivi la risposta.",
+     "core": "problemi-con-addizioni-e-sottrazioni-frutta-bn-g2512-5",
+     "pause": "Guardate il soffitto, il pavimento, la porta, la finestra. Muovete solo gli occhi, due volte.",
+     "hard": "problemi-con-addizioni-e-sottrazioni-difficile-aula-b-n-g2512-4",
+     "easy": "problemi-con-addizioni-e-sottrazioni-facile-verdure-bn-g2512-4",
+     "script": {
+      "say": "«Ci sono due scatole e se ne confronta il contenuto. La barra più lunga è della scatola che ne ha di più. Il pezzo tratteggiato è la differenza.»",
+      "first": "Apri due astucci sulla cattedra: in uno metti otto matite, nell’altro cinque. Quante in più nel primo? Mettetele a coppie e contate quelle senza compagna. Disegna le due barre, una sotto l’altra.",
+      "stuck": "Attenti a quale scatola si parla. «In più» non vuol dire sempre addizione: prima si guardano le barre, poi si sceglie il segno."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-249",
+     "title": "Che ora è?",
+     "instruction": "Leggi ogni orologio. Cerchia l'ora giusta.",
+     "core": "leggere-l-orologio-g2249-3",
+     "hard": "leggere-l-orologio-difficile-g2249-8",
+     "easy": "leggere-l-orologio-facile-g2249-3",
+     "script": {
+      "say": "«Sotto ogni orologio ci sono tre ore: una sola è quella che segnano le lancette. Decidete prima voi che ora è, e solo dopo cercatela tra le tre.»",
+      "first": "Disegna alla lavagna un orologio che segna le 8:40. La lancetta corta è più vicina al 9: allora sono già le nove? La lunga sta sull’8: quanti minuti sono, contando a cinque a cinque dal 12?",
+      "stuck": "Si legge per prima la lancetta corta, e vale il numero che ha già passato. Poi con la punta della matita si parte dal 12 e si conta: cinque, dieci, quindici…"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "title": "Differenze allo specchio: piega e controlla",
+     "instruction": "L'immagine 2 è come allo specchio: cerchia le 4 cose o posti vuoti ancora diversi, metti una crocetta per ognuno, poi piega sulla linea e controlla.",
+     "core": "gioco-delle-differenze-g1415-17",
+     "spare": true,
+     "together": "Cento applausi: la classe si divide in gruppi e decide quanti battiti fa ogni gruppo perché in tutto siano cento. Scrivete il calcolo, controllatelo, e poi fatelo davvero.",
+     "script": {
+      "say": "«Il disegno di sotto è rovesciato, come se ci fosse uno specchio in mezzo: destra e sinistra si scambiano, e questo non è un errore. Cercate solo le cose che sono cambiate davvero.»",
+      "first": "Alza il braccio destro e chiedi alla classe di fare lo specchio, restando al banco. Quale braccio si alza? Poi disegna alla lavagna una freccia che guarda la porta: com’è la sua immagine allo specchio?",
+      "stuck": "Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si tiene alto verso la luce, restando al proprio posto."
      }
     }
    ]

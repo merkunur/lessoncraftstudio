@@ -10917,6 +10917,1715 @@
      ]
     }
    }
+  },
+  {
+   "id": "year-2-math-end",
+   "grade": "2",
+   "subject": "math",
+   "time": "end",
+   "slug": "prove-di-ingresso-intermedie-finali-matematica-classe-seconda",
+   "plan": "plan-2-math",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "it2-mat-colonna",
+     "unitSlug": "operazioni-in-colonna-classe-seconda",
+     "lesson": 6,
+     "key": "3:column-regrouping#sottrazioni-in-colonna-prestito-entro-il-100",
+     "title": "Sottrazioni in colonna con il prestito",
+     "type": "G3-360",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "it2-mat-moltiplicazione",
+     "unitSlug": "la-moltiplicazione-classe-seconda",
+     "lesson": 2,
+     "key": "2:equal-groups-times#dall-addizione-alla-moltiplicazione-il-segno",
+     "title": "Dall’addizione alla moltiplicazione: il segno ×",
+     "type": "G2-210",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "it2-mat-tabelline",
+     "unitSlug": "tabelline-del-2-3-4-5-10-classe-seconda",
+     "lesson": 7,
+     "key": "2:tables-1-to-5-and-10-mixed",
+     "title": "Tabelline mescolate: 2, 3, 4, 5 e 10",
+     "type": "G2-145",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "it2-mat-divisione",
+     "unitSlug": "la-divisione-classe-seconda",
+     "lesson": 3,
+     "key": "3:division-sharing",
+     "title": "Il segno : divido tutto",
+     "type": "G3-309",
+     "tasks": 4
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "it2-mat-oltre-100",
+     "unitSlug": "numeri-oltre-il-100-classe-seconda",
+     "lesson": 3,
+     "key": "2:expanded-form-digit-value",
+     "title": "Scompongo: 347 = 300 + 40 + 7",
+     "type": "G2-401",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "it2-mat-misure",
+     "unitSlug": "misure-lunghezza-peso-capacita-classe-seconda",
+     "lesson": 3,
+     "key": "2:estimate-lengths",
+     "title": "Metro e centimetro: stimo, poi misuro",
+     "type": "G2-637",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "it2-mat-tempo",
+     "unitSlug": "orologio-e-calendario-classe-seconda",
+     "lesson": 4,
+     "key": "2:time-5-min-quarter#che-ora-e",
+     "title": "Che ora è?",
+     "type": "G2-249",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "it2-mat-euro",
+     "unitSlug": "euro-e-centesimi-classe-seconda",
+     "lesson": 5,
+     "key": "2:shopping-money#pago-con-le-banconote-e-controllo",
+     "title": "Pago con le banconote e controllo il resto",
+     "type": "G2-631",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "fb8b6ec2dd4f7bc5",
+       "58de75bb4ae533fb"
+      ],
+      [
+       "ea1285f061dfe625",
+       "9d541405a69406d5"
+      ],
+      [
+       "82f41fafab0ab147",
+       "4499dffb6b16c58f"
+      ],
+      [
+       "b52d805004f1b208",
+       "e635c8ebcc32dff6",
+       "343992f3c15fcb70",
+       "82e326eb57207b78"
+      ],
+      [
+       "62d1ca3f4d1f0531",
+       "2ed88f2070fb9c6d"
+      ],
+      [
+       "260fae4212752237",
+       "3656798146c360fa"
+      ],
+      [
+       "1b2fea41b061478b",
+       "7dcea4a42261da7b"
+      ],
+      [
+       "d8d2563a42af8d33",
+       "bce6d8e3a10531a2"
+      ]
+     ],
+     "tasks": [
+      [
+       "1732790bce4f3e32",
+       "8b403933c91bb177"
+      ],
+      [
+       "1df8ea081f864428",
+       "2e812f1d178ddbf7"
+      ],
+      [
+       "9de4196b9da1963c",
+       "f11fe4395b14f4a8"
+      ],
+      [
+       "07fb0fdf887bf840",
+       "de7209fff6e3385c",
+       "7946e4829f344582",
+       "84b37f2e6e6cf2e7"
+      ],
+      [
+       "ccd63c3f53169f65",
+       "f845b153c6cd0300"
+      ],
+      [
+       "c1b7828b8f4a811e",
+       "e69ac17622c42c19"
+      ],
+      [
+       "aa9e87bfebbbaaa6",
+       "6d0bb348838d2176"
+      ],
+      [
+       "d86346f0ccad78aa",
+       "18f9b826afaf7ffa"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:92995fcdc5f4ef31"
+       ],
+       [
+        "tk:fca7d67b2a8b9700"
+       ]
+      ],
+      [
+       [
+        "tk:95fc139e71ccfa4f"
+       ],
+       [
+        "tk:5965c97a17aeb0a4"
+       ]
+      ],
+      [
+       [
+        "tk:ac85b9570808f7d2"
+       ],
+       [
+        "tk:ec265e88d4c1612c"
+       ]
+      ],
+      [
+       [
+        "tk:52cb2bf7a2f06197"
+       ],
+       [
+        "tk:dab83ef4a1c1fc47"
+       ],
+       [
+        "tk:75192d52d7bad7ff"
+       ],
+       [
+        "tk:b50f79e3734f5e8d"
+       ]
+      ],
+      [
+       [
+        "tk:224fc78e0b40caed"
+       ],
+       [
+        "tk:26becc943219509d"
+       ]
+      ],
+      [
+       [
+        "tk:35aec842bfaa38a7"
+       ],
+       [
+        "tk:33648fb77ff9216b"
+       ]
+      ],
+      [
+       [
+        "tk:1797dc75a5bcb60b"
+       ],
+       [
+        "tk:565499b289739550"
+       ]
+      ],
+      [
+       [
+        "tk:cb2de474053fd4bd"
+       ],
+       [
+        "tk:fc913e4e980b5690"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       54,
+       90
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       18,
+       20
+      ],
+      [
+       21,
+       20,
+       12,
+       40
+      ],
+      [
+       378,
+       950
+      ],
+      [
+       125,
+       900
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       50
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "fb707ff7479f90e3",
+       "e1d7fc030ef413df"
+      ],
+      [
+       "5ee01dc2dc683bbc",
+       "11c19df0c45e2330"
+      ],
+      [
+       "92b94720e17139ff",
+       "8bdd707486ac71f3"
+      ],
+      [
+       "b506e34e126cbae0",
+       "5c11c19988149c83",
+       "a761274415dd1560",
+       "d6da589bda40a91e"
+      ],
+      [
+       "a3bb11d778715dd6",
+       "4e8c993192ae5300"
+      ],
+      [
+       "e576cd6e02b611c2",
+       "8e225c89e1b524e2"
+      ],
+      [
+       "ebc146f723d26faa",
+       "ff5b4ceeb5a44012"
+      ],
+      [
+       "55da45f9d56eb378",
+       "db564fa7d2771ad9"
+      ]
+     ],
+     "tasks": [
+      [
+       "1192cdb51c3ae510",
+       "86d14fa167c36bd0"
+      ],
+      [
+       "20878914b308572e",
+       "59d87fedc0f80721"
+      ],
+      [
+       "83475c5687529e8a",
+       "956a4d6a411f1db5"
+      ],
+      [
+       "83ccb89d6be44eaa",
+       "57c10a40a4cd3d23",
+       "a558baa3f9f098e2",
+       "c05c08e4a652b1a5"
+      ],
+      [
+       "0c7f6373bbb6ad5c",
+       "5aa8448807df30a4"
+      ],
+      [
+       "f898f6fcdb5070d9",
+       "e45b54666c33baa0"
+      ],
+      [
+       "a11a49b4c7329021",
+       "28f870215b9b910a"
+      ],
+      [
+       "dbcd29e2e95d637e",
+       "47c3bbefd5b9b903"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:42d273ba1bd908dc"
+       ],
+       [
+        "tk:c0bfb1a465d1e85b"
+       ]
+      ],
+      [
+       [
+        "tk:fb168dbd38ab9090"
+       ],
+       [
+        "tk:e9f44c4dbcd5d6e4"
+       ]
+      ],
+      [
+       [
+        "tk:bd4610a1c07158fe"
+       ],
+       [
+        "tk:f99cdf0a1ce1803f"
+       ]
+      ],
+      [
+       [
+        "tk:d7404d119bbfc2a6"
+       ],
+       [
+        "tk:6ea06ec38846e89b"
+       ],
+       [
+        "tk:da34ebc46a41a6da"
+       ],
+       [
+        "tk:6265f3d93d614186"
+       ]
+      ],
+      [
+       [
+        "tk:9ebec7f3e9f32d8e"
+       ],
+       [
+        "tk:2e74439249f44e3d"
+       ]
+      ],
+      [
+       [
+        "tk:f181f8e30961170c"
+       ],
+       [
+        "tk:d17524a5e0b2d107"
+       ]
+      ],
+      [
+       [
+        "tk:b711d838c2225a14"
+       ],
+       [
+        "tk:9fd0f6256e2644fb"
+       ]
+      ],
+      [
+       [
+        "tk:91064a57ba6e5ccd"
+       ],
+       [
+        "tk:72afe7224b3c7137"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       61,
+       80
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       18
+      ],
+      [
+       24,
+       20,
+       14,
+       45
+      ],
+      [
+       416,
+       890
+      ],
+      [
+       150,
+       800
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       50
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-2-math-middle",
+   "grade": "2",
+   "subject": "math",
+   "time": "middle",
+   "slug": "prove-di-ingresso-intermedie-finali-matematica-classe-seconda",
+   "plan": "plan-2-math",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "it2-mat-ripartiamo",
+     "unitSlug": "numeri-fino-a-100-classe-seconda",
+     "lesson": 6,
+     "key": "2:hundreds-chart-moves",
+     "title": "Salti sulla tavola del cento",
+     "type": "G2-321",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "it2-mat-calcolo-mentale",
+     "unitSlug": "calcolo-mentale-entro-il-100-classe-seconda",
+     "lesson": 5,
+     "key": "1:open-number-line#sottrazioni-a-salti-sulla-linea-vuota",
+     "title": "Sottrazioni a salti sulla linea vuota",
+     "type": "G2-501",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "it2-mat-colonna",
+     "unitSlug": "operazioni-in-colonna-classe-seconda",
+     "lesson": 4,
+     "key": "3:column-regrouping#addizioni-in-colonna-con-il-riporto",
+     "title": "Addizioni in colonna con il riporto",
+     "type": "G3-359",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "it2-mat-colonna",
+     "unitSlug": "operazioni-in-colonna-classe-seconda",
+     "lesson": 6,
+     "key": "3:column-regrouping#sottrazioni-in-colonna-prestito-entro-il-100",
+     "title": "Sottrazioni in colonna con il prestito",
+     "type": "G3-360",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "it2-mat-problemi",
+     "unitSlug": "problemi-classe-seconda-dati-domanda-operazione",
+     "lesson": 5,
+     "key": "2:two-step-word-problems#problemi-con-due-operazioni",
+     "title": "Problemi con due operazioni",
+     "type": "G2-511",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "it2-mat-figure",
+     "unitSlug": "linee-figure-e-simmetria-classe-seconda",
+     "lesson": 2,
+     "key": "2:2d-attributes",
+     "title": "Classifico le figure: lati e vertici",
+     "type": "G2-241",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "it2-mat-dati",
+     "unitSlug": "dati-classificazioni-e-probabilita-classe-seconda",
+     "lesson": 1,
+     "key": "2:bar-graphs",
+     "title": "Dalle stanghette al grafico a colonne",
+     "type": "G2-237",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "9f742a3e4800a344",
+       "794042400af20d25"
+      ],
+      [
+       "9c84a1e6786ada3b",
+       "5399860064aceea0"
+      ],
+      [
+       "0b9c0da056e35bde",
+       "fdb82bd62ea8c94f"
+      ],
+      [
+       "f74bc45930025b99",
+       "52271344e7f3c82a"
+      ],
+      [
+       "068ed047f579e3bd",
+       "e4b19fbab24994f1"
+      ],
+      [
+       "23123d1f2999e046",
+       "0bdac98450746539"
+      ],
+      [
+       "d90bd3025abf6894",
+       "6216d053760ffafe"
+      ]
+     ],
+     "tasks": [
+      [
+       "5431fea09754ec10",
+       "eb4a7d34bc959a58"
+      ],
+      [
+       "4fd25fe8b5d81a74",
+       "21e67f725ab44f88"
+      ],
+      [
+       "23f641b0475eae08",
+       "cf5acd5133477f38"
+      ],
+      [
+       "77a65eaeee6d6613",
+       "c773e61350e0c6df"
+      ],
+      [
+       "22923d0df93faaf2",
+       "c88d88780473c564"
+      ],
+      [
+       "cb4896e7ad91a1f4",
+       "ce7d84b0a214e203"
+      ],
+      [
+       "c1c229e7d4796069",
+       "4d1340176f2a0ae2"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:347120b185d2909a"
+       ],
+       [
+        "tk:23dda6bf71bf4650"
+       ]
+      ],
+      [
+       [
+        "tk:63fb400676777066"
+       ],
+       [
+        "tk:3c1a8ca34582bd59"
+       ]
+      ],
+      [
+       [
+        "tk:87eab217e8cbae22"
+       ],
+       [
+        "tk:d1adc2911d7a7e10"
+       ]
+      ],
+      [
+       [
+        "tk:3d206153230dbaed"
+       ],
+       [
+        "tk:5c07f5202046b605"
+       ]
+      ],
+      [
+       [
+        "tk:678a9c4fa505de87"
+       ],
+       [
+        "tk:549e16fe15127ea3"
+       ]
+      ],
+      [
+       [
+        "tk:63c9c2c7959b2724"
+       ],
+       [
+        "wa:060016b4bc39a773",
+        "tk:23df30a1f5fb459c",
+        "sa:49a842255eba51fa"
+       ]
+      ],
+      [
+       [
+        "tk:13af8e892db31aa3"
+       ],
+       [
+        "tk:09f82a543f077346"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       81,
+       52
+      ],
+      [
+       65,
+       91
+      ],
+      [
+       64,
+       92
+      ],
+      [
+       82,
+       61
+      ],
+      [
+       30,
+       62
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       9,
+       8
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "23e154f031ac41fe",
+       "f13b74d79c00b9ab"
+      ],
+      [
+       "6a89d320d53d5563",
+       "f7f028004fff97ab"
+      ],
+      [
+       "b2fc303aa9e39dc0",
+       "85d83b1d5510653d"
+      ],
+      [
+       "5cefcf57f7a365f7",
+       "fcdc2ff070b86be3"
+      ],
+      [
+       "80df2f730655e6f9",
+       "bf0e96ceeccf65e4"
+      ],
+      [
+       "3905b5f1e3cea861",
+       "d7c546c39aa197d0"
+      ],
+      [
+       "54e571c6c9167394",
+       "9797d9b6212ec496"
+      ]
+     ],
+     "tasks": [
+      [
+       "234905897df4319c",
+       "0902ba379db61f87"
+      ],
+      [
+       "d21a3919a2257c78",
+       "6615c516c57a239c"
+      ],
+      [
+       "669ecb612c383d23",
+       "0c935f3aa86243f7"
+      ],
+      [
+       "b258a3e5912941c7",
+       "de6e8256c5d478e3"
+      ],
+      [
+       "46c6b11ca98bf7a9",
+       "e1786286d0c780d4"
+      ],
+      [
+       "58f01cbc1bd5ca74",
+       "ba7424051f1d60d3"
+      ],
+      [
+       "b12df55459602d10",
+       "aea6894df3963786"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:cb4dc84b3f0bf5fc"
+       ],
+       [
+        "tk:8f9dfebdbe97e7e4"
+       ]
+      ],
+      [
+       [
+        "tk:4585d79318ae5ce9"
+       ],
+       [
+        "tk:a41ec07423dcb433"
+       ]
+      ],
+      [
+       [
+        "tk:5768cfd341f8bd13"
+       ],
+       [
+        "tk:be6f57c0184404a5"
+       ]
+      ],
+      [
+       [
+        "tk:66bd8ba45eb6635c"
+       ],
+       [
+        "tk:5ab44832af018dc7"
+       ]
+      ],
+      [
+       [
+        "tk:18e371e70cefac4f"
+       ],
+       [
+        "tk:1321bce0e115cd55"
+       ]
+      ],
+      [
+       [
+        "tk:1543e044f76344fc"
+       ],
+       [
+        "wa:1d4c1ee60d873133",
+        "tk:3ab4eba7292f8c18",
+        "sa:b2c373ed1e5ce567"
+       ]
+      ],
+      [
+       [
+        "tk:95d20d95fc0720d0"
+       ],
+       [
+        "tk:5359bffa04f85c1a"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       86,
+       48
+      ],
+      [
+       72,
+       84
+      ],
+      [
+       75,
+       88
+      ],
+      [
+       93,
+       66
+      ],
+      [
+       36,
+       72
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       10,
+       8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-2-math-beginning",
+   "grade": "2",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "prove-di-ingresso-intermedie-finali-matematica-classe-seconda",
+   "plan": "plan-2-math",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "it1-mat-addizioni-20",
+     "unitSlug": "addizioni-entro-il-20-classe-prima",
+     "lesson": 7,
+     "key": "1:fluency-within-20#mi-alleno-addizioni-entro-il-20",
+     "title": "Mi alleno: addizioni entro il 20",
+     "type": "G1-216",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "it1-mat-sottrazioni-20",
+     "unitSlug": "sottrazioni-entro-il-20-classe-prima",
+     "lesson": 8,
+     "key": "1:fluency-within-20#mi-alleno-sottrazioni-entro-il-20",
+     "title": "Mi alleno: sottrazioni entro il 20",
+     "type": "G1-217",
+     "tasks": 4
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "it1-mat-problemi-20",
+     "unitSlug": "problemi-entro-il-20-classe-prima",
+     "lesson": 1,
+     "key": "1:word-problems#quale-parte-manca",
+     "title": "Quale parte manca?",
+     "type": "G1-567",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "it1-mat-tempo",
+     "unitSlug": "orologio-giorni-e-mesi-classe-prima",
+     "lesson": 5,
+     "key": "1:time-read#e-mezza-la-lancetta-corta-sta",
+     "title": "E mezza: la lancetta corta sta a metà strada",
+     "type": "G1-149",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "it1-mat-numeri-100",
+     "unitSlug": "numeri-fino-a-100-classe-prima",
+     "lesson": 3,
+     "key": "1:tens-and-ones#decine-e-unita",
+     "title": "Decine e unità",
+     "type": "G1-120",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "it1-mat-calcolo-100",
+     "unitSlug": "primi-calcoli-entro-il-100-classe-prima",
+     "lesson": 1,
+     "key": "1:mental-math-to-100",
+     "title": "Aggiungo e tolgo decine",
+     "type": "G1-558",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "it1-mat-euro",
+     "unitSlug": "euro-monete-e-banconote-classe-prima",
+     "lesson": 1,
+     "key": "1:coins",
+     "title": "Riconosco le monete e le conto",
+     "type": "G1-228",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "76b3a53d4f7a16b5",
+       "c1447b48da8c1691",
+       "e3ee2eacc144d926",
+       "059eb7892069b8cc"
+      ],
+      [
+       "8dabcb4205e633fd",
+       "796e80495d52a220",
+       "d4a8c88b9e86db9f",
+       "b5ba54aa6c450621"
+      ],
+      [
+       "62cd73d2918511f0",
+       "47735911c9a07be4"
+      ],
+      [
+       "aa2e0beef8b4c19f",
+       "4f450bb162066450"
+      ],
+      [
+       "c4fb6bcc47a3edb5",
+       "91035abb4102a6e3"
+      ],
+      [
+       "02b2da4064b858d9",
+       "568487d4984cb5bb"
+      ],
+      [
+       "df5d8a1908b66018",
+       "aeafa8a92c44eab2"
+      ]
+     ],
+     "tasks": [
+      [
+       "c3bc40f54da24307",
+       "f18bc656a4dd8444",
+       "0aa56e2c2bf32a46",
+       "db660f91d967242d"
+      ],
+      [
+       "0b75e16db6def842",
+       "d4b1fd71df5ed75d",
+       "35c053d50e23062c",
+       "c854fed659493967"
+      ],
+      [
+       "0a437fc420210965",
+       "05ab4a2aebddd2a3"
+      ],
+      [
+       "f0c124802f9d2696",
+       "204fc4eac15f97d3"
+      ],
+      [
+       "dc0516c1b550a0a8",
+       "1bef1f20e64a0179"
+      ],
+      [
+       "8866b131e686a841",
+       "6382da9d3ca016c4"
+      ],
+      [
+       "0589e412d1634370",
+       "a362981f4720af00"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:6e9ebb3ee4662456"
+       ],
+       [
+        "tk:698d1599fb287259"
+       ],
+       [
+        "tk:aceaaafba21042f2"
+       ],
+       [
+        "tk:5cee8f68ef33d949"
+       ]
+      ],
+      [
+       [
+        "tk:9e47c4b15f388000"
+       ],
+       [
+        "tk:90028d5a44dd4640"
+       ],
+       [
+        "tk:586e6a33b43b245a"
+       ],
+       [
+        "tk:db5ffb47ab3276a3"
+       ]
+      ],
+      [
+       [
+        "tk:c6664cc35150b53c"
+       ],
+       [
+        "tk:7132210fd0c7de11"
+       ]
+      ],
+      [
+       [
+        "wa:1b955a45cd65823c",
+        "tk:2797b443045cf683"
+       ],
+       [
+        "wa:289671a691ee6e84",
+        "tk:0ea43f55e9691ecb",
+        "sa:6b8fc7ac5578674b"
+       ]
+      ],
+      [
+       [
+        "tk:c6fb872940bee4b1"
+       ],
+       [
+        "tk:c688c55673a511d2"
+       ]
+      ],
+      [
+       [
+        "tk:d6b0059f6ca0b96d"
+       ],
+       [
+        "tk:95e82d8de7363f4a"
+       ]
+      ],
+      [
+       [
+        "tk:3179cd05273afb8f"
+       ],
+       [
+        "tk:d18f461d0aa69de5"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       14,
+       12,
+       18,
+       16
+      ],
+      [
+       13,
+       12,
+       18,
+       11
+      ],
+      [
+       15,
+       12
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       52,
+       37
+      ],
+      [
+       54,
+       76
+      ],
+      [
+       17,
+       9
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "10859af849623b2b",
+       "192e4fef279d874d",
+       "0aeb3e5f9feff829",
+       "c6df5d0b48a90d7e"
+      ],
+      [
+       "fafb47ea652872ea",
+       "5819a94ddb6a5660",
+       "8d96fe27027182f4",
+       "427a9786af0fd54e"
+      ],
+      [
+       "80fe1b9c5da4cf05",
+       "e983c2375bc3265c"
+      ],
+      [
+       "6cd1d0d7f2120b76",
+       "c571ed9ce5e44102"
+      ],
+      [
+       "dc0d5bf0efff70a2",
+       "d23d9ce3fbbff43b"
+      ],
+      [
+       "b4a89efc9e808e0c",
+       "315bae0eb33e40cb"
+      ],
+      [
+       "ad9b81d965501f02",
+       "be4ebaac5240dfbc"
+      ]
+     ],
+     "tasks": [
+      [
+       "28ebc47d7ea1aea8",
+       "4cf4384a68505b56",
+       "293e3b8c3f0de929",
+       "d1cf562ee487459e"
+      ],
+      [
+       "b7a51885b5113329",
+       "18db1a265bf782c9",
+       "b11230d48940bb84",
+       "d86f1c8116addfd0"
+      ],
+      [
+       "e1b14691ace89922",
+       "54af33cc63619320"
+      ],
+      [
+       "b40365f4feb852e4",
+       "8e1ed9e7c4fd08ec"
+      ],
+      [
+       "383298ece037593d",
+       "e9799d5504d76861"
+      ],
+      [
+       "50ff1667156a280f",
+       "d3f8b3d378780896"
+      ],
+      [
+       "704a8d59c1e9cf04",
+       "5057a26b470f3339"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:e6219ec7df8d138f"
+       ],
+       [
+        "tk:54cb6c39203465bf"
+       ],
+       [
+        "tk:2b39349903cfd258"
+       ],
+       [
+        "tk:d1be970bca8c7259"
+       ]
+      ],
+      [
+       [
+        "tk:0a0757ab1e759afb"
+       ],
+       [
+        "tk:30dfed0c5cf2e9ef"
+       ],
+       [
+        "tk:6b8251ca02ae44db"
+       ],
+       [
+        "tk:f792c25d55889ee6"
+       ]
+      ],
+      [
+       [
+        "tk:6b88d9407e85a5aa"
+       ],
+       [
+        "tk:db0c7d1d7f53fd5c"
+       ]
+      ],
+      [
+       [
+        "wa:d9771f112100b475",
+        "tk:bea518ade65e7e74"
+       ],
+       [
+        "wa:72dbc7645475e307",
+        "tk:968e2a1afd41e670",
+        "sa:d09b1f30fa7485e3"
+       ]
+      ],
+      [
+       [
+        "tk:6cde50ccb041595b"
+       ],
+       [
+        "tk:22963dc28c5c4c4a"
+       ]
+      ],
+      [
+       [
+        "tk:4a05951566ebfa23"
+       ],
+       [
+        "tk:6b090e34c96f1a30"
+       ]
+      ],
+      [
+       [
+        "tk:809a172de66d1494"
+       ],
+       [
+        "tk:c5ee42b2cb3ef0eb"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q",
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ],
+      [
+       "·q",
+       "·q"
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       11,
+       19,
+       18
+      ],
+      [
+       14,
+       12,
+       17,
+       11
+      ],
+      [
+       14,
+       11
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       45,
+       32
+      ],
+      [
+       63,
+       85
+      ],
+      [
+       18,
+       8
+      ]
+     ]
+    }
+   }
   }
  ]
 }

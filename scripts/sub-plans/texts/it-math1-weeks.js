@@ -205,7 +205,7 @@ add('1:find-the-differences', 'G1-413',
 add('1:find-the-differences', 'G1-415',
   '«Il secondo disegno è come davanti a uno specchio: quello che era a destra è a sinistra, e va bene così. Cerchiate solo quello che è davvero cambiato.»',
   'Mettiti di fronte a un bambino: «Fai come lo specchio». Alza la tua mano destra: quale alza lui? Poi piegate un foglio e aprite: i due lati si guardano.',
-  'Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si guarda in controluce.');
+  'Si parte dalla riga in mezzo e ci si allontana piano piano, un po’ di qua e un po’ di là. Alla fine il foglio si piega sulla riga e si tiene alto verso la luce, restando al proprio posto.');
 add('1:logic-picture-clues', 'G1-349',
   '«Leggiamo un indizio alla volta. Figura barrata: quel bambino non ce l’ha. Figura cerchiata: ce l’ha. Segnate nella griglia, poi cerchiate le risposte.»',
   'Nascondi in tre scatole, o sotto tre fogli, un gesso, una gomma e una matita. «Nella prima non c’è il gesso. Nella seconda c’è la gomma.» Fai una griglia alla lavagna e riempitela insieme. Leggi tu i nomi dei bambini.',

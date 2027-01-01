@@ -32,6 +32,36 @@
     "height": 906
    }
   },
+  "2": {
+   "unit": {
+    "slug": "numeri-fino-a-100-classe-seconda",
+    "title": "Ripartiamo: i numeri fino a 100",
+    "src": "/teaching-looks/it/g2-unit.92e321ab.webp",
+    "width": 640,
+    "height": 906
+   },
+   "pack": {
+    "slug": "supplenza-matematica-classe-seconda-autunno",
+    "title": "Supplenza di matematica, classe seconda: autunno",
+    "src": "/teaching-looks/it/g2-pack.6693434b.webp",
+    "width": 640,
+    "height": 906
+   },
+   "plan": {
+    "slug": "programmazione-annuale-matematica-classe-seconda",
+    "title": "Matematica in classe seconda: programmazione annuale di 34 settimane",
+    "src": "/teaching-looks/it/g2-plan.90c0694b.webp",
+    "width": 640,
+    "height": 906
+   },
+   "check": {
+    "slug": "numeri-fino-a-100-classe-seconda",
+    "title": "Ripartiamo: i numeri fino a 100",
+    "src": "/teaching-looks/it/g2-check.d1a1055c.webp",
+    "width": 640,
+    "height": 906
+   }
+  },
   "P": {
    "unit": {
     "slug": "accoglienza-scuola-infanzia-3-anni",

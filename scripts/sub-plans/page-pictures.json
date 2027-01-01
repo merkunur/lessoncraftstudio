@@ -9217,11 +9217,27 @@
    "pictures": [],
    "words": []
   },
+  "calcolo-mentale-g1215-5": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1215-6": {
+   "pictures": [],
+   "words": []
+  },
   "calcolo-mentale-g1216-3": {
    "pictures": [],
    "words": []
   },
   "calcolo-mentale-g1216-4": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1216-5": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1216-6": {
    "pictures": [],
    "words": []
   },
@@ -9249,6 +9265,18 @@
    "pictures": [],
    "words": []
   },
+  "calcolo-mentale-g1445-5": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1446-3": {
+   "pictures": [],
+   "words": []
+  },
+  "calcolo-mentale-g1446-4": {
+   "pictures": [],
+   "words": []
+  },
   "calcolo-mentale-g1558-2": {
    "pictures": [],
    "words": []
@@ -9265,6 +9293,10 @@
     "piatto",
     "vaso"
    ]
+  },
+  "calcolo-mentale-g2504-4": {
+   "pictures": [],
+   "words": []
   },
   "calcul-illustre-fruits-g1104": {
    "pictures": [
@@ -9892,6 +9924,44 @@
    "words": [
     "cestino",
     "consegne"
+   ]
+  },
+  "classificare-categorie-g2214-3": {
+   "pictures": [],
+   "words": [
+    "calendario",
+    "formaggio",
+    "latte",
+    "mela",
+    "pane",
+    "riso",
+    "succo"
+   ]
+  },
+  "classificare-categorie-g2214-4": {
+   "pictures": [],
+   "words": [
+    "autobus",
+    "barca",
+    "bicicletta",
+    "camion",
+    "canoa",
+    "libro",
+    "matita",
+    "nave",
+    "piuma",
+    "traghetto"
+   ]
+  },
+  "classificare-categorie-g2214-5": {
+   "pictures": [],
+   "words": [
+    "arpa",
+    "chitarra",
+    "flauto",
+    "sassofono",
+    "tromba",
+    "violino"
    ]
   },
   "classificare-categorie-k744-2": {
@@ -11032,6 +11102,60 @@
     "teeth",
     "turtle",
     "waves"
+   ]
+  },
+  "codice-segreto-g1540": {
+   "pictures": [
+    "apple",
+    "dice"
+   ],
+   "words": [
+    "fiore",
+    "gatto",
+    "libro",
+    "matita",
+    "mela"
+   ]
+  },
+  "codice-segreto-g1540-3": {
+   "pictures": [
+    "dog",
+    "pear"
+   ],
+   "words": [
+    "cane",
+    "leone",
+    "matita",
+    "pera",
+    "pesce",
+    "robot",
+    "tazza"
+   ]
+  },
+  "codice-segreto-g1540-4": {
+   "pictures": [
+    "apple"
+   ],
+   "words": [
+    "gatto",
+    "gomma",
+    "leone",
+    "matita",
+    "mela",
+    "uovo"
+   ]
+  },
+  "codice-segreto-g1540-5": {
+   "pictures": [
+    "dice",
+    "dog"
+   ],
+   "words": [
+    "cane",
+    "fiore",
+    "libro",
+    "matita",
+    "mucca"
    ]
   },
   "column-arithmetic-g2251": {
@@ -14690,6 +14814,10 @@
     "oren",
     "wolk"
    ]
+  },
+  "decine-e-unita-g2401-2": {
+   "pictures": [],
+   "words": []
   },
   "decouper-les-mots-en-syllabes-animaux-de-la-ferme-g1326-2": {
    "pictures": [
@@ -18523,6 +18651,22 @@
    ],
    "words": []
   },
+  "disegni-tratteggiati-g1432-10": {
+   "pictures": [],
+   "words": []
+  },
+  "disegni-tratteggiati-g1432-11": {
+   "pictures": [],
+   "words": []
+  },
+  "disegni-tratteggiati-g1432-8": {
+   "pictures": [],
+   "words": []
+  },
+  "disegni-tratteggiati-g1432-9": {
+   "pictures": [],
+   "words": []
+  },
   "disegni-tratteggiati-k418": {
    "pictures": [],
    "words": [
@@ -20361,14 +20505,26 @@
    ],
    "words": []
   },
+  "doppio-e-meta-g1271-3": {
+   "pictures": [],
+   "words": []
+  },
   "doppio-e-meta-giocattoli-g1286": {
    "pictures": [
     "scooter"
    ],
    "words": []
   },
-  "doppio-e-meta-veicoli-g1271": {
-   "pictures": [],
+  "doppio-e-meta-sport-bn-g1286-6": {
+   "pictures": [
+    "football"
+   ],
+   "words": []
+  },
+  "doppio-e-meta-varie-g1286-5": {
+   "pictures": [
+    "spider"
+   ],
    "words": []
   },
   "dot-to-dot-g2304": {
@@ -23535,18 +23691,18 @@
   },
   "faktablad-om-djur-skogsdjur-g2343": {
    "pictures": [
+    "bear",
     "beaver",
-    "butterfly",
-    "hedgehog",
+    "bee",
+    "frog",
     "lizard",
-    "owl",
-    "rabbit"
+    "owl"
    ],
    "words": [
+    "björn",
     "bäver",
-    "fjäril",
-    "igelkott",
-    "kanin",
+    "fågel",
+    "groda",
     "uggla",
     "ödla"
    ]
@@ -28958,6 +29114,24 @@
    ],
    "words": []
   },
+  "forme-geometriche-accessori-g2247-4": {
+   "pictures": [
+    "headband",
+    "sock",
+    "tiara",
+    "whistle"
+   ],
+   "words": []
+  },
+  "forme-geometriche-creature-della-foresta-g2247-5": {
+   "pictures": [
+    "dragonfly",
+    "lizard",
+    "owl",
+    "turtle"
+   ],
+   "words": []
+  },
   "forme-geometriche-g1187-3": {
    "pictures": [
     "horse"
@@ -28987,6 +29161,68 @@
     "matita",
     "recinto"
    ]
+  },
+  "forme-geometriche-g2241-3": {
+   "pictures": [
+    "trapezoid",
+    "triangle"
+   ],
+   "words": []
+  },
+  "forme-geometriche-g2241-4": {
+   "pictures": [
+    "pentagon",
+    "square"
+   ],
+   "words": []
+  },
+  "forme-geometriche-g2241-5": {
+   "pictures": [
+    "hexagon",
+    "rectangle",
+    "triangle"
+   ],
+   "words": []
+  },
+  "forme-geometriche-g2244": {
+   "pictures": [
+    "circle",
+    "cone",
+    "cube",
+    "cylinder",
+    "oval",
+    "parallelogram",
+    "pyramid",
+    "square"
+   ],
+   "words": []
+  },
+  "forme-geometriche-g2244-2": {
+   "pictures": [
+    "cone",
+    "cube",
+    "cylinder",
+    "heptagon",
+    "hexagon",
+    "oval",
+    "pyramid",
+    "square"
+   ],
+   "words": []
+  },
+  "forme-geometriche-g2244-3": {
+   "pictures": [
+    "circle",
+    "cone",
+    "cube",
+    "cylinder",
+    "hexagon",
+    "parallelogram",
+    "pyramid",
+    "square",
+    "trapezoid"
+   ],
+   "words": []
   },
   "forme-geometriche-k075-2": {
    "pictures": [
@@ -32840,10 +33076,43 @@
    ],
    "words": []
   },
+  "giochi-di-logica-animali-della-fattoria-g2345-4": {
+   "pictures": [
+    "bee",
+    "chicken",
+    "goat",
+    "horse",
+    "pig",
+    "rabbit"
+   ],
+   "words": []
+  },
+  "giochi-di-logica-animali-dello-zoo-g1349-3": {
+   "pictures": [
+    "camel",
+    "koala",
+    "lion",
+    "panda",
+    "rhinoceros",
+    "zebra"
+   ],
+   "words": []
+  },
   "giochi-di-logica-animali-domestici-g1349-4": {
    "pictures": [
     "dog",
     "frog",
+    "mouse",
+    "parrot",
+    "rabbit",
+    "turtle"
+   ],
+   "words": []
+  },
+  "giochi-di-logica-animali-domestici-g2345-3": {
+   "pictures": [
+    "dog",
+    "hamster",
     "mouse",
     "parrot",
     "rabbit",
@@ -32860,6 +33129,21 @@
     "strawberry",
     "watermelon"
    ],
+   "words": []
+  },
+  "giochi-di-logica-frutta-g2345-5": {
+   "pictures": [
+    "banana",
+    "lemon",
+    "pear",
+    "pineapple",
+    "strawberry",
+    "watermelon"
+   ],
+   "words": []
+  },
+  "gioco-delle-differenze-g1412": {
+   "pictures": [],
    "words": []
   },
   "gioco-delle-differenze-g1412-10": {
@@ -32886,6 +33170,18 @@
     "lago"
    ]
   },
+  "gioco-delle-differenze-g1412-16": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-g1412-17": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-g1413-11": {
+   "pictures": [],
+   "words": []
+  },
   "gioco-delle-differenze-g1413-12": {
    "pictures": [],
    "words": []
@@ -32903,6 +33199,14 @@
    "words": []
   },
   "gioco-delle-differenze-g1413-16": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-g1413-17": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-g1413-18": {
    "pictures": [],
    "words": []
   },
@@ -32935,6 +33239,57 @@
   "gioco-delle-differenze-g1415-15": {
    "pictures": [],
    "words": []
+  },
+  "gioco-delle-differenze-g1415-16": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-g1415-17": {
+   "pictures": [],
+   "words": []
+  },
+  "gioco-delle-differenze-g2389-10": {
+   "pictures": [],
+   "words": [
+    "barca",
+    "castoro",
+    "cigno",
+    "orso",
+    "sole",
+    "tenda"
+   ]
+  },
+  "gioco-delle-differenze-g2389-11": {
+   "pictures": [],
+   "words": [
+    "fenicottero",
+    "koala",
+    "leone",
+    "leopardo",
+    "sole",
+    "yak"
+   ]
+  },
+  "gioco-delle-differenze-g2389-8": {
+   "pictures": [],
+   "words": [
+    "ape",
+    "fiore",
+    "nuvola",
+    "sole",
+    "tartaruga"
+   ]
+  },
+  "gioco-delle-differenze-g2389-9": {
+   "pictures": [],
+   "words": [
+    "barca a vela",
+    "carrello elevatore",
+    "foca",
+    "gru",
+    "nuvola",
+    "pellicano"
+   ]
   },
   "gioco-delle-differenze-k105-2": {
    "pictures": [
@@ -33202,6 +33557,13 @@
     "tenner"
    ]
   },
+  "grafici-e-dati-animali-domestici-g2238-4": {
+   "pictures": [
+    "chinchilla",
+    "cockatiel"
+   ],
+   "words": []
+  },
   "grafici-e-dati-dolci-e-dolciumi-g1144-2": {
    "pictures": [
     "cookie",
@@ -33209,6 +33571,15 @@
     "pudding"
    ],
    "words": []
+  },
+  "grafici-e-dati-dolci-e-dolciumi-g2237-3": {
+   "pictures": [
+    "macaron",
+    "waffle"
+   ],
+   "words": [
+    "detective"
+   ]
   },
   "grafici-e-dati-forme-g1144": {
    "pictures": [
@@ -33277,12 +33648,41 @@
     "raccolto"
    ]
   },
+  "grafici-e-dati-musica-g2238-6": {
+   "pictures": [
+    "drum",
+    "guitar",
+    "piano",
+    "trumpet"
+   ],
+   "words": []
+  },
   "grafici-e-dati-spiaggia-g1146-4": {
    "pictures": [
     "lighthouse",
     "pelican"
    ],
    "words": []
+  },
+  "grafici-e-dati-veicoli-g2237-2": {
+   "pictures": [
+    "airplane",
+    "forklift",
+    "subway"
+   ],
+   "words": [
+    "detective"
+   ]
+  },
+  "grafici-e-dati-verdure-g2237-4": {
+   "pictures": [
+    "broccoli",
+    "corn",
+    "cucumber"
+   ],
+   "words": [
+    "detective"
+   ]
   },
   "grafieken-lezen-boerderijdieren-g1142-3": {
    "pictures": [
@@ -65079,6 +65479,12 @@
     "orologio"
    ]
   },
+  "leggere-l-orologio-g2249-3": {
+   "pictures": [],
+   "words": [
+    "orologio"
+   ]
+  },
   "leggere-l-orologio-k138-3": {
    "pictures": [
     "beanie",
@@ -68906,6 +69312,38 @@
    "pictures": [],
    "words": []
   },
+  "linea-dei-numeri-g1557-3": {
+   "pictures": [],
+   "words": []
+  },
+  "linea-dei-numeri-g2305-4": {
+   "pictures": [],
+   "words": []
+  },
+  "linea-dei-numeri-g2305-5": {
+   "pictures": [],
+   "words": []
+  },
+  "linea-dei-numeri-g2305-6": {
+   "pictures": [],
+   "words": []
+  },
+  "linea-dei-numeri-g2395": {
+   "pictures": [],
+   "words": []
+  },
+  "linea-dei-numeri-g2500-3": {
+   "pictures": [],
+   "words": []
+  },
+  "linea-dei-numeri-g2501-3": {
+   "pictures": [],
+   "words": []
+  },
+  "linea-dei-numeri-g2501-4": {
+   "pictures": [],
+   "words": []
+  },
   "lire-l-heure-g1091-3": {
    "pictures": [],
    "words": [
@@ -70628,6 +71066,21 @@
    ],
    "words": []
   },
+  "logica-visiva-frutta-g1157": {
+   "pictures": [
+    "banana",
+    "blackberry",
+    "clementine",
+    "coconut",
+    "kiwi",
+    "nectarine",
+    "peach",
+    "pomegranate",
+    "raspberry",
+    "watermelon"
+   ],
+   "words": []
+  },
   "logica-visiva-g1471-2": {
    "pictures": [
     "elephant",
@@ -70742,6 +71195,15 @@
     "raincoat",
     "scarf",
     "sunny"
+   ],
+   "words": []
+  },
+  "logica-visiva-mobili-bn-g1158-2": {
+   "pictures": [
+    "bed",
+    "dresser",
+    "sofa",
+    "stool"
    ],
    "words": []
   },
@@ -83367,6 +83829,16 @@
     "nuvola"
    ]
   },
+  "misurazione-musica-g2235-3": {
+   "pictures": [
+    "guitar",
+    "trumpet",
+    "xylophone"
+   ],
+   "words": [
+    "righello"
+   ]
+  },
   "misurazione-veicoli-k038-4": {
    "pictures": [
     "airplane",
@@ -89332,6 +89804,18 @@
    "pictures": [],
    "words": []
   },
+  "numeri-in-lettere-g1210-4": {
+   "pictures": [],
+   "words": []
+  },
+  "numeri-in-lettere-g1210-5": {
+   "pictures": [],
+   "words": []
+  },
+  "numeri-in-lettere-g1223-3": {
+   "pictures": [],
+   "words": []
+  },
   "numeri-in-lettere-g1223-4": {
    "pictures": [],
    "words": []
@@ -89566,6 +90050,18 @@
     "rabbit",
     "turtle"
    ],
+   "words": []
+  },
+  "numeri-pari-e-dispari-g2352-4": {
+   "pictures": [],
+   "words": []
+  },
+  "numeri-pari-e-dispari-g2352-5": {
+   "pictures": [],
+   "words": []
+  },
+  "numeri-pari-e-dispari-g2352-6": {
+   "pictures": [],
    "words": []
   },
   "numeri-tratteggiati-forme-k467-3": {
@@ -90092,6 +90588,44 @@
    "words": []
   },
   "operations-posees-g3361-4": {
+   "pictures": [],
+   "words": []
+  },
+  "operazioni-in-colonna-g1923-3": {
+   "pictures": [],
+   "words": [
+    "blocchi"
+   ]
+  },
+  "operazioni-in-colonna-g1923-4": {
+   "pictures": [],
+   "words": [
+    "blocchi"
+   ]
+  },
+  "operazioni-in-colonna-g1923-5": {
+   "pictures": [],
+   "words": [
+    "blocchi"
+   ]
+  },
+  "operazioni-in-colonna-g2255-4": {
+   "pictures": [],
+   "words": []
+  },
+  "operazioni-in-colonna-g2256-2": {
+   "pictures": [],
+   "words": []
+  },
+  "operazioni-in-colonna-g3360-4": {
+   "pictures": [],
+   "words": []
+  },
+  "operazioni-in-colonna-g3360-5": {
+   "pictures": [],
+   "words": []
+  },
+  "operazioni-in-colonna-g3360-6": {
    "pictures": [],
    "words": []
   },
@@ -95159,6 +95693,23 @@
     "gabbiano"
    ]
   },
+  "percorsi-e-labirinti-g1421": {
+   "pictures": [
+    "ant",
+    "beetle",
+    "carrot",
+    "centipede",
+    "dandelion",
+    "ladybug",
+    "radish",
+    "raspberry",
+    "spider"
+   ],
+   "words": [
+    "formica",
+    "lampone"
+   ]
+  },
   "percorsi-e-labirinti-g1421-5": {
    "pictures": [
     "ant",
@@ -95231,6 +95782,22 @@
    "words": [
     "aquilone",
     "palloncino"
+   ]
+  },
+  "percorsi-e-labirinti-g1424": {
+   "pictures": [
+    "bucket",
+    "carrot",
+    "caterpillar",
+    "lettuce",
+    "pumpkin",
+    "rabbit"
+   ],
+   "words": [
+    "carota",
+    "carote",
+    "coniglio",
+    "secchiello"
    ]
   },
   "percorsi-e-labirinti-g1424-6": {
@@ -95338,6 +95905,46 @@
     "pozzanghera"
    ]
   },
+  "percorsi-e-labirinti-g1427": {
+   "pictures": [
+    "elephant",
+    "gazelle",
+    "giraffe",
+    "meerkat",
+    "ostrich",
+    "rhinoceros",
+    "zebra"
+   ],
+   "words": [
+    "baobab",
+    "giraffa"
+   ]
+  },
+  "percorsi-e-labirinti-g1427-5": {
+   "pictures": [
+    "butterfly",
+    "dandelion",
+    "goose",
+    "grass",
+    "sheep"
+   ],
+   "words": [
+    "erba",
+    "pecora"
+   ]
+  },
+  "percorsi-e-labirinti-g1427-6": {
+   "pictures": [
+    "alligator",
+    "dragonfly",
+    "frog",
+    "heron",
+    "log"
+   ],
+   "words": [
+    "alligatore"
+   ]
+  },
   "percorsi-e-labirinti-g1427-7": {
    "pictures": [
     "brachiosaurus",
@@ -95346,6 +95953,50 @@
    ],
    "words": [
     "dinosauro"
+   ]
+  },
+  "percorsi-e-labirinti-g2392-4": {
+   "pictures": [
+    "eagle",
+    "moose"
+   ],
+   "words": [
+    "aquila",
+    "montagna"
+   ]
+  },
+  "percorsi-e-labirinti-g2393": {
+   "pictures": [
+    "construction-crane",
+    "excavator",
+    "forklift",
+    "log"
+   ],
+   "words": [
+    "camion",
+    "gru",
+    "porta"
+   ]
+  },
+  "percorsi-e-labirinti-g2393-4": {
+   "pictures": [
+    "cow",
+    "goat",
+    "harvest",
+    "pumpkin",
+    "truck"
+   ],
+   "words": []
+  },
+  "percorsi-e-labirinti-g2393-5": {
+   "pictures": [
+    "backpack",
+    "bicycle",
+    "pigeon",
+    "subway"
+   ],
+   "words": [
+    "zaino"
    ]
   },
   "percorsi-e-labirinti-k405": {
@@ -99493,6 +100144,19 @@
    "pictures": [],
    "words": []
   },
+  "problemi-con-addizioni-e-sottrazioni-cibo-bn-2-g2512-3": {
+   "pictures": [
+    "croissant",
+    "lollipop",
+    "pretzel"
+   ],
+   "words": [
+    "cornetti",
+    "lecca lecca",
+    "pretzel",
+    "scatola"
+   ]
+  },
   "problemi-con-addizioni-e-sottrazioni-cucina-bn-g1567-3": {
    "pictures": [
     "fork",
@@ -99508,6 +100172,32 @@
     "tazze da tè"
    ]
   },
+  "problemi-con-addizioni-e-sottrazioni-frutta-bn-g2510-3": {
+   "pictures": [
+    "blackberry",
+    "orange",
+    "strawberry"
+   ],
+   "words": [
+    "arance",
+    "fragole",
+    "more",
+    "scatola"
+   ]
+  },
+  "problemi-con-addizioni-e-sottrazioni-frutta-bn-g2512-5": {
+   "pictures": [
+    "lemon",
+    "orange",
+    "strawberry"
+   ],
+   "words": [
+    "arance",
+    "fragole",
+    "limoni",
+    "scatola"
+   ]
+  },
   "problemi-con-addizioni-e-sottrazioni-giocattoli-bn-g1240-4": {
    "pictures": [
     "airplane",
@@ -99516,6 +100206,21 @@
    "words": [
     "razzi",
     "scatola"
+   ]
+  },
+  "problemi-con-addizioni-e-sottrazioni-giocattoli-bn-g1567-5": {
+   "pictures": [
+    "robot",
+    "rocket",
+    "trumpet"
+   ],
+   "words": [
+    "razzi",
+    "robot",
+    "scatola",
+    "scatole",
+    "tavolo",
+    "trombe"
    ]
   },
   "problemi-con-addizioni-e-sottrazioni-k821-3": {
@@ -99537,6 +100242,19 @@
    "words": [
     "barattoli",
     "ciotole"
+   ]
+  },
+  "problemi-con-addizioni-e-sottrazioni-verdure-bn-g2506-3": {
+   "pictures": [
+    "carrot",
+    "onion",
+    "potato"
+   ],
+   "words": [
+    "carote",
+    "cipolle",
+    "patate",
+    "scatola"
    ]
   },
   "production-d-ecrit-accessoires-g2278-107": {
@@ -100063,6 +100781,10 @@
    "words": []
   },
   "punkt-zu-punkt-leicht-k294-7": {
+   "pictures": [],
+   "words": []
+  },
+  "puzzle-tavola-del-100-g2321-3": {
    "pictures": [],
    "words": []
   },
@@ -112201,6 +112923,57 @@
     "vaso"
    ]
   },
+  "schieramenti-moltiplicazione-al-supermercato-g2211-54": {
+   "pictures": [
+    "kiwi",
+    "potato",
+    "strawberry"
+   ],
+   "words": []
+  },
+  "schieramenti-moltiplicazione-cibo-bn-g2209-2": {
+   "pictures": [
+    "cookie",
+    "lollipop",
+    "popcorn",
+    "sandwich"
+   ],
+   "words": []
+  },
+  "schieramenti-moltiplicazione-cose-che-volano-g2211-55": {
+   "pictures": [
+    "bee",
+    "beetle",
+    "eagle",
+    "flamingo"
+   ],
+   "words": []
+  },
+  "schieramenti-moltiplicazione-cucina-bn-g2210-6": {
+   "pictures": [
+    "bowl",
+    "glass",
+    "saucepan",
+    "spoon"
+   ],
+   "words": []
+  },
+  "schieramenti-moltiplicazione-dolce-b-n-g2217-4": {
+   "pictures": [
+    "biscuit",
+    "chocolate",
+    "lollipop"
+   ],
+   "words": []
+  },
+  "schieramenti-moltiplicazione-fiori-g3309-3": {
+   "pictures": [
+    "aster",
+    "azalea",
+    "cornflower"
+   ],
+   "words": []
+  },
   "schieramenti-moltiplicazione-forme-k027": {
    "pictures": [
     "cube",
@@ -112216,6 +112989,22 @@
     "rocket",
     "swing",
     "train"
+   ],
+   "words": []
+  },
+  "schieramenti-moltiplicazione-oggetti-bn-g2216-2": {
+   "pictures": [
+    "jacket",
+    "medal",
+    "sneaker",
+    "whistle"
+   ],
+   "words": []
+  },
+  "schieramenti-moltiplicazione-ufficio-postale-g3309-4": {
+   "pictures": [
+    "delivery",
+    "mailbox"
    ],
    "words": []
   },
@@ -128281,9 +129070,27 @@
     "uimapuku"
    ]
   },
+  "tabella-dei-numeri-accessori-g1129-5": {
+   "pictures": [
+    "mitten"
+   ],
+   "words": []
+  },
+  "tabella-dei-numeri-animali-bn-4-g1123-2": {
+   "pictures": [
+    "turtle"
+   ],
+   "words": []
+  },
   "tabella-dei-numeri-animali-dello-zoo-bn-k019-2": {
    "pictures": [
     "koala"
+   ],
+   "words": []
+  },
+  "tabella-dei-numeri-frutta-g1123": {
+   "pictures": [
+    "blackberry"
    ],
    "words": []
   },
@@ -128296,6 +129103,41 @@
   },
   "tabella-dei-numeri-frutta-k019": {
    "pictures": [],
+   "words": []
+  },
+  "tabella-dei-numeri-g1131-3": {
+   "pictures": [],
+   "words": []
+  },
+  "tabella-dei-numeri-g1131-4": {
+   "pictures": [],
+   "words": []
+  },
+  "tabella-dei-numeri-g2218-2": {
+   "pictures": [],
+   "words": []
+  },
+  "tabella-dei-numeri-g2226-3": {
+   "pictures": [],
+   "words": []
+  },
+  "tabella-dei-numeri-spazio-g2207-5": {
+   "pictures": [
+    "galaxy"
+   ],
+   "words": []
+  },
+  "tabella-dei-numeri-uccelli-b-n-2-g1129-4": {
+   "pictures": [
+    "parrot",
+    "vulture"
+   ],
+   "words": []
+  },
+  "tabella-dei-numeri-veicoli-g1123": {
+   "pictures": [
+    "airplane"
+   ],
    "words": []
   },
   "tabella-dei-numeri-veicoli-k019": {
@@ -136383,6 +137225,30 @@
    "words": []
   },
   "unisci-i-puntini-g1294-3": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-g2304": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-g2304-2": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-g2304-3": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-g2304-4": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-g2314": {
+   "pictures": [],
+   "words": []
+  },
+  "unisci-i-puntini-g2314-2": {
    "pictures": [],
    "words": []
   },

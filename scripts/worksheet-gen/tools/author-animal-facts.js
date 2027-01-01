@@ -38,7 +38,7 @@ const T = {
   butterfly: ['insect', 'skin', 'plants', 'land', 6, true, false],
   bee: ['insect', 'skin', 'plants', 'land', 6, true, false],
   ladybug: ['insect', 'shell', 'meat', 'land', 6, true, false],
-  ant: ['insect', 'shell', 'both', 'land', 6, null, null],
+  ant: ['insect', null, 'both', 'land', 6, null, null],   // 2027-01-01: an ant has no shell; no covering is claimed, so it leaves the sheets that print one
   // zoo
   lion: ['mammal', 'fur', 'meat', 'land', 4, false, null],
   tiger: ['mammal', 'fur', 'meat', 'land', 4, false, true],

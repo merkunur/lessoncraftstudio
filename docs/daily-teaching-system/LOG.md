@@ -3546,3 +3546,7 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Live pages corrected: the wording about a child who tells of harm (45 sheets), K-054 (15 sheets: cellophane, not tissue paper), two substitute lessons of the 5-year-olds that contradicted their sheet.
 - Year plans against the breadth goal: es and pt now reach it (9 units, 50 lessons added to the lists); the Italian unit `itk-ita-parlare` (UI5) goes into the list together with its pages, otherwise the live year plan shows two empty weeks.
 - Homepage headings of es and pt covered the worksheet pictures at every width (four lines): shortened to «planeaciones», «planos de aula» (it: «unità didattiche»), measured at six widths with `audit-hero-h1-fit.js` (new: `--locales=`, `--try=`). After a change of a homepage heading this measurement is run.
+
+**2027-01-01 (5), 06:53 to 08:05: Italian language in class 1 (UI2) LIVE: 19 units, 114 lessons, 19 unit checks A and B, 3 checks of the year, year plan of 23 units, 37 substitute lessons.** Commit `fea8c8b93`; 105 Italian units, 23 of 23 pages of italiano class 1 answer; homepage headings of es, pt, it measured live, 0 of 18 touch a picture.
+- The hook on the cards of the checks is the kit's ear («the teacher reads this aloud»), no fault.
+- UT2 (19 themes February to June): review 12 musts, 42 shoulds, all closed with programs (`it/units-temi-2/patterns.js`), being placed. UW2 in its proof, UM3 writes its check cards. Usage 12 % left at 07:07.

@@ -3534,3 +3534,8 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Review 16 musts, 54 shoulds; the writer then compared all note examples with the items of sheets and forms by program (`exwords.js`) and found 12 more. I changed the milk for the cat in one form.
 - The page on the Indicazioni 2025 (infanzia) is a pilot (noindex): it serves 22 of 71 goals; set it live when UM1 and UW1 are placed (steps in `it/units-lit-k1/PLACE.txt`).
 - UM1 (mathematics 3 to 5 years) reviewed: 38 musts, 55 shoulds, in its fix round; UW1 (science and living together, 5 years) and UI2 (language class 1, units 5 to 23) being written. Three new blocks at the end of `briefs/UNITS.md`. Usage 16 % left at 02:20.
+
+**2027-01-01 (3), 02:45 to 04:05: Italian mathematics for ages 3 to 5 (UM1) LIVE: 12 units and 1 of logic for the 5-year-olds, 5 theme weeks for 3 and 4 years (109 activities), 13 observation forms, 3 observations of the year, 37 substitute lessons.** Commit `641c59f69`; 52 Italian units, 313 lessons live, 18 of 18 new pages answer.
+- Review 38 musts, 55 shoulds (pattern rows whose answer was always the first picture; substitute openings that showed the answer of the exact copy in 12 packs; numbers over 10 before their week; chestnuts at 3 years). All closed, each pattern now a program with a poison in `it/units-math-k`.
+- `place-ready-themes.js` places theme weeks as it is (batch name "themes"); UT1 and UT2 use the same.
+- UW1 (science and living together, 5 years: 17 units, 103 activities, 74 substitute lessons) written, in review; UI2 (language class 1) in its last proof; UT1 (themes September to January) begun. Usage 15 % left at 03:35.

@@ -172,13 +172,13 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 17, math 16, thinking 1 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 34 of 203 units, 204 of 1327 lessons; short (lessons, band subject): 1-3 math 102/186, K literacy 72/96, K math 0/64, 1-3 literacy 25/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 5/14 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 99 of 343 objectives taught or ruled out in 21 frameworks; no units: indicazioni-2012-storia, indicazioni-2012-geografia, indicazioni-2012-scienze, indicazioni-2012-tecnologia, indicazioni-2025-storia, indicazioni-2025-geografia, indicazioni-2025-scienze, indicazioni-2025-tecnologia, linee-guida-2024-educazione-civica, indicazioni-2012-storia-traguardi, indicazioni-2012-geografia-traguardi, indicazioni-2012-scienze-traguardi, indicazioni-2012-tecnologia-traguardi | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 34 of 34 | ✅ |
-| Checks of the year | literacy 3, math 3 | ✅ |
+| Units (live, by subject) | literacy 17, math 28, thinking 2, theme 5 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 52 of 203 units, 313 of 1327 lessons; short (lessons, band subject): 1-3 math 102/186, K literacy 72/96, 1-3 literacy 25/282, K world 0/100, 1-3 world 0/375, P theme 31/204, 1-3 thinking 5/14 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 110 of 343 objectives taught or ruled out in 21 frameworks; no units: indicazioni-2012-storia, indicazioni-2012-geografia, indicazioni-2012-scienze, indicazioni-2012-tecnologia, indicazioni-2025-storia, indicazioni-2025-geografia, indicazioni-2025-scienze, indicazioni-2025-tecnologia, linee-guida-2024-educazione-civica, indicazioni-2012-storia-traguardi, indicazioni-2012-geografia-traguardi, indicazioni-2012-scienze-traguardi, indicazioni-2012-tecnologia-traguardi | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 47 of 47 | ✅ |
+| Checks of the year | math 6, literacy 3 | ✅ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | math 37, literacy 37 | ✅ |
+| Sub plans (Vertretung etc.) | math 74, literacy 37 | ✅ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none (too few taught for a page: it/indicazioni-2012-italiano, it/indicazioni-2012-matematica, it/indicazioni-2025-italiano, it/indicazioni-2025-matematica, it/indicazioni-2012-italiano-traguardi, it/indicazioni-2012-matematica-traguardi) | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.it.md) | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |

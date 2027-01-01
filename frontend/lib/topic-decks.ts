@@ -1,6 +1,7 @@
 import mergedTopics from '@/content/seo-merged-topics.json';
 import { prisma } from './prisma';
 import { belongsToTopic, familiesOfTopic, kindOf, varietyPicks } from './topic-kinds';
+import { leadsToSearchPage } from './seo/landing-content';
 import { Axis, levelKeyToAgeRanges, listAxisKeys, listExerciseModeKeys, exerciseTypeKeysForSubject } from './taxonomy';
 import { INTERACTIVE_EXERCISE_TYPES, INTERACTIVE_PRINTABLE_FAMILIES } from '@/config/interactive-exercise-types';
 import { INTERACTIVE_LEVEL_SET_TYPES, printOnlyCodesOf } from '@/config/interactive-level-set-types';
@@ -476,7 +477,7 @@ export async function fetchDecksForSubjectLevel(
   // A hub shows what the grade HAS: one worksheet of every kind, families taking turns (lib/topic-kinds.ts). "The newest 24"
   // alone was 24 copies of whatever was published last (2026-11-13: 24 set copies of one word-problem page on Grade 1).
   const all = await prisma.deck.findMany({ where, select: { id: true, slug: true, exerciseType: true, exerciseMode: true, indexable: true } });
-  const ids = varietyPicks(all).picks.slice(0, take).map((r) => r.id);
+  const ids = varietyPicks(all.map((r) => ({ ...r, indexable: leadsToSearchPage(locale, r.slug) }))).picks.slice(0, take).map((r) => r.id);
   const rows = (await prisma.deck.findMany({ where: { id: { in: ids } }, select: DECK_SELECT })) as unknown as TopicDeckSummary[];
   const at = new Map(ids.map((id, i) => [id, i]));
   return rows.sort((x, y) => (at.get((x as unknown as { id: string }).id) ?? 0) - (at.get((y as unknown as { id: string }).id) ?? 0));
@@ -952,7 +953,9 @@ export async function fetchDecksForTopicWithFilters(
     where: baseWhere,
     select: { id: true, slug: true, exerciseType: true, exerciseMode: true, indexable: true },
     orderBy: orderByForSort(sort),
-  })).filter((r) => scope.keeps(r) && (!options.kind || kindOf(r) === options.kind));
+  })).filter((r) => scope.keeps(r) && (!options.kind || kindOf(r) === options.kind))
+    // a card shows the worksheet of its kind whose page is for search (the database mark alone is wider than that list)
+    .map((r) => ({ ...r, indexable: leadsToSearchPage(locale, r.slug) }));
   const { picks, sizes } = varietyPicks(rows, scope.own, sort !== 'variety');
   const ordered = options.kind ? rows : picks;
   const ids = ordered.slice((page - 1) * pageSize, page * pageSize).map((r) => r.id);

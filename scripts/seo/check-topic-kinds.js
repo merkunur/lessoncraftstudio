@@ -36,6 +36,12 @@ const inAddition = sample.filter((r) => belongsToTopic('addition', r));
 let bad = [...judge(topics, tax, families), ...pickFaults(inAddition, 'addition')];
 if (inAddition.some((r) => r.slug.includes('g1217'))) bad.push('subtraction practice stands on the addition page');
 if (!familiesOfTopic('addition').includes('number-bonds') || kindCode('addition-easy-g1238-3') !== 'G1-238' || kindCode('sight-words-k238-28-a') !== 'K-238' || kindCode('addition-mixed-animals') !== null) bad.push('kindCode / familiesOfTopic');
+// a kind is shown by the worksheet whose page is for search, and the lists ask landing-content for that (the database mark is wider:
+// on 2027-01-01 cards led to single sheets that had left the search list the day before)
+const searchFaults = (src) => { const n = (src.match(/await prisma\.deck\.findMany\(\{\s*where[^;]*exerciseMode: true, indexable: true/g) || []).length; const u = (src.match(/indexable: leadsToSearchPage\(locale, r\.slug\)/g) || []).length; return n && n === u ? [] : [`${u} of ${n} worksheet lists ask whether a page is for search`]; };
+const listSource = fs.readFileSync(path.join(F, 'lib/topic-decks.ts'), 'utf8'); bad.push(...searchFaults(listSource));
+const shownFirst = (r) => varietyPicks([...inAddition.map((x) => ({ ...x, indexable: false })), r], 'addition').picks.some((x) => x.id === r.id);
+if (!shownFirst({ id: 'zz', slug: 'number-bonds-zz-k457-99', exerciseType: 'number-bonds', exerciseMode: null, indexable: true })) bad.push('the worksheet with the page for search is not the one shown');
 const rowsArg = process.argv.find((a) => a.startsWith('--rows='));
 if (rowsArg) {
   const rows = fs.readFileSync(rowsArg.slice(7), 'utf8').trim().split('\n').map((l) => { const [slug, exerciseType, mode, ix] = l.split('\t'); return { id: slug, slug, exerciseType, exerciseMode: mode === '\\N' ? null : mode, indexable: ix === 't' }; });
@@ -45,7 +51,7 @@ if (rowsArg) {
 }
 if (process.argv.includes('--poison')) {
   const p = [judge({ nothing: {} }, tax, families).length, judge({ addition: { families: ['no-such'] } }, tax, families).length, judge({ addition: { codes: { 'mental-math': ['K-002'] } } }, tax, families).length,
-    pickFaults(inAddition, 'addition', (rows) => ({ picks: rows, sizes: new Map(rows.map((r) => [kindOf(r), 1])) })).length];
-  const ok = p.every(Boolean); console.log(`poison: ${p.filter(Boolean).length}/4 caught`); if (!ok) process.exit(1);
+    pickFaults(inAddition, 'addition', (rows) => ({ picks: rows, sizes: new Map(rows.map((r) => [kindOf(r), 1])) })).length, searchFaults(listSource.replace('leadsToSearchPage(locale', 'x(')).length];
+  const ok = p.every(Boolean); console.log(`poison: ${p.filter(Boolean).length}/5 caught`); if (!ok) process.exit(1);
 }
 bad.forEach((b) => console.log('!!', b)); console.log(`TOPIC KINDS ${bad.length ? 'FAIL' : 'PASS'} (${Object.keys(topics).length} topics)`); process.exit(bad.length ? 1 : 0);

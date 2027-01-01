@@ -125,6 +125,13 @@ const _searchDecks: Record<string, Set<string>> = {};
 export function isDeckForSearch(locale: string, slug: string): boolean {
   return (_searchDecks[locale] ||= new Set(visibilityList<string[]>('seo-decks-for-search.json', locale) || [])).has(slug);
 }
+/** Is the page a card of this worksheet leads to a page for search: its landing (not a merged variant), or itself when it is in the list? */
+export function leadsToSearchPage(locale: string, deckSlug: string): boolean {
+  const slug = landingSlugForDeck(locale, deckSlug);
+  if (!slug) return isDeckForSearch(locale, deckSlug);
+  const l = getLandingBySlug(locale, slug);
+  return !!l && !isMergedLanding(locale, l);
+}
 export function searchDeckSlugs(locale: string): string[] { return visibilityList<string[]>('seo-decks-for-search.json', locale) || []; }
 
 /** Pages of this language at Google positions 4-10 (seo-priority.json), other ones on every topic page: `seed` turns the list. */

@@ -1080,6 +1080,12 @@ if [ -d /var/cache/nginx/lcs-sitemaps ]; then
   find /var/cache/nginx/lcs-sitemaps -type f -delete 2>/dev/null || true
   echo "Sitemap cache emptied (filled again from the new release on the next request)"
 fi
+# The stored copies of the topic, unit and hub pages go too: otherwise the first visitor of every page after a release still
+# gets the old one, and Cloudflare keeps that for five more minutes (2027-01-01: the new topic pages looked unchanged).
+if [ -d /var/cache/nginx/lcs-hubs ]; then
+  find /var/cache/nginx/lcs-hubs -type f -delete 2>/dev/null || true
+  echo "Hub page cache emptied"
+fi
 # (Emptied BEFORE the two checks below since 2026-12-24: they read the old list and reported pages that had already left it.)
 
 # Post-flip (Daily Teaching System, PLAN.md §5 rule 1): did an EXISTING indexed page keep its search identity? The

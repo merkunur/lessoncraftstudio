@@ -42,6 +42,7 @@ import { wwwImg } from '@/lib/img-host';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import PageUsageBlock from '@/components/catalog/PageUsageBlock';
 import Pagination from '@/components/catalog/Pagination';
+import { belongsToTopic, isKindKey, kindOf, varietyPicks } from '@/lib/topic-kinds';
 import { buildFilterUrl, clearFilters } from '@/components/catalog/filterUrl';
 import { CatalogActiveChips, CatalogEmptyState } from '@/components/catalog/CatalogFilters';
 import HubTopBar, { type HubTabVM } from '@/components/worksheets/hub/HubTopBar';
@@ -346,7 +347,32 @@ export default async function AllWorksheetsPage({
   const scopedAll = formatScope(hubRowsAll);
 
   // the rail counts every worksheet, Level Set copies included (operator 2026-10-01)
+  /* A chosen type shows the COMPLETE variety (operator 2027-01-01; lib/topic-kinds.ts): the kinds of other families that
+     practise the same skill come in, and each kind stands in the list once, the rest behind "57 more like this"
+     (`?kind=`). The counts of the rail follow, so a count still matches the list it opens. */
+  const kindRow = (l: HubRow) => ({ slug: l.canonicalDeckSlug, exerciseType: l.coordinate.type, exerciseMode: l.coordinate.mode });
+  const kindRaw = typeof searchParams?.kind === 'string' && isKindKey(searchParams.kind) ? searchParams.kind : null;
+  const kindFilter = filters.type && !activeLadder ? kindRaw : null;
+  const typeView = (rows: HubRow[], type: string): HubRow[] => rows.filter((l) => belongsToTopic(type, kindRow(l)) && (l.coordinate.type !== type || !filters.subject || subjectOfRow(l) === filters.subject));
   const facets = scopedAll.length > 0 ? buildLandingFacets(scopedAll, filters) : null;
+  if (facets && filters.type && !activeLadder) {
+    const own = typeView(scopedAll, filters.type).map((l) => ({ ...l, coordinate: { ...l.coordinate, type: filters.type as string } }));
+    const inType = buildLandingFacets(own, { ...filters, subject: null });
+    facets.level = inType.level;
+    facets.theme = inType.theme;
+  }
+  if (facets) {
+    const perKind = new Map<string, { row: ReturnType<typeof kindRow>; n: number }>();
+    for (const l of applyLandingFilters(scopedAll, { level: filters.level, theme: filters.theme })) {
+      const row = kindRow(l); const key = `${row.exerciseType}|${kindOf(row)}`; const hit = perKind.get(key);
+      if (hit) hit.n += 1; else perKind.set(key, { row, n: 1 });
+    }
+    const kindsHere = Array.from(perKind.values());
+    facets.type = facets.type.map((o) => ({
+      value: o.value,
+      count: o.count + kindsHere.reduce((n, k) => n + (k.row.exerciseType !== o.value && belongsToTopic(o.value, k.row) ? k.n : 0), 0),
+    }));
+  }
 
   /* ---- hrefs: one builder, so every control drops what it must ----
      Any change resets the page; any change but the format and the set itself
@@ -355,6 +381,7 @@ export default async function AllWorksheetsPage({
     const next = new URLSearchParams(spString);
     next.delete('page');
     if (!keepSet) next.delete('set');
+    next.delete('kind'); // one kind belongs to one list
     for (const [k, v] of Object.entries(changes)) {
       if (v === null) next.delete(k);
       else next.set(k, v);
@@ -529,17 +556,26 @@ export default async function AllWorksheetsPage({
   }
 
   /* ---- filter → order → paginate ---- */
-  const filtered = applyLandingFilters(scoped, {
-    subject: filters.subject,
-    type: filters.type,
-    level: filters.level,
-    theme: filters.theme,
-  });
-  const ordered = orderHubRows(
+  const filtered = filters.type
+    ? applyLandingFilters(typeView(scoped, filters.type), { level: filters.level, theme: filters.theme })
+      .filter((l) => !kindFilter || kindOf(kindRow(l)) === kindFilter)
+    : applyLandingFilters(scoped, { subject: filters.subject, level: filters.level, theme: filters.theme });
+  const byVariety = filters.type && !activeLadder && !kindFilter
+    ? varietyPicks(filtered.map((l) => ({ ...kindRow(l), id: l.slug, indexable: !l.deckHref, l })), filters.type)
+    : null;
+  const ordered: HubRow[] = byVariety ? byVariety.picks.map((p) => p.l) : orderHubRows(
     filtered,
     Boolean(filters.type),
     (l) => rowIsPrintOnly(l as HubRow, isPrintOnlyType),
   ).rows;
+  const shownOfKind = new Map<string, number>();
+  if (byVariety) for (const p of byVariety.picks) shownOfKind.set(kindOf(p), (shownOfKind.get(kindOf(p)) ?? 0) + 1);
+  const moreOf = (l: HubRow): { href: string; label: string } | null => {
+    if (!byVariety) return null;
+    const key = kindOf(kindRow(l));
+    const n = (byVariety.sizes.get(key) ?? 0) - (shownOfKind.get(key) ?? 0);
+    return n > 0 ? { href: hrefWith({ kind: key }), label: tTopic('kinds.more', { n }) } : null;
+  };
 
   // A Level Set view lists its own pages (all levels) on one page.
   const total = activeLadder
@@ -550,7 +586,7 @@ export default async function AllWorksheetsPage({
      operator 2026-10-01), so a subject tab can never show more than "All" (final review
      2026-10-18: 4,003 vs Math 6,419). The unfiltered grid still lists only the indexed
      cards (ruling 2026-09-27); pagination counts what it lists. */
-  const shownTotal = activeLadder || anyFilter ? total : scopedAll.length;
+  const shownTotal = activeLadder ? total : anyFilter ? filtered.length : scopedAll.length;
   if (rail) rail.resultsLabel = tTopic('decksCount', { count: shownTotal });
   // Out-of-range page => 404, not a clamp: clamping made ?page=101 and ?page=999
   // both return 200 with an identical copy of the last real page, i.e. an
@@ -567,6 +603,7 @@ export default async function AllWorksheetsPage({
   if (filters.level) chips.push({ label: levelChip(filters.level, locale), removeHref: hrefWith({ level: null }, true) });
   if (filters.type && !activeLadder) chips.push({ label: typeLabelOf(filters.type), removeHref: hrefWith({ type: null }) });
   if (activeLadder) chips.push({ label: `${typeLabelOf(activeLadder.type)} · ${activeLadder.title}`, removeHref: hrefWith({}) });
+  if (kindFilter && filtered[0]) chips.push({ label: filtered[0].h1.split(' — ')[0], removeHref: hrefWith({}) });
   if (filters.theme) chips.push({ label: themeLabel(filters.theme, locale), removeHref: hrefWith({ theme: null }, true) });
   const clearAllHref = buildFilterUrl(basePath, clearFilters(new URLSearchParams(spString)));
 
@@ -697,7 +734,7 @@ export default async function AllWorksheetsPage({
                       <h2 className="font-lcsDisplay font-bold text-xl md:text-[1.4rem] text-lcs-teal leading-tight">{scopeTitle}</h2>
                     ) : <span />}
                     {/* topicPage.decksCount is ICU-pluralised in all 11 locales ("1 worksheet"). */}
-                    <p className="font-lcsBody text-sm font-semibold text-lcs-teal/60 tabular-nums">{tTopic('decksCount', { count: shownTotal })}</p>
+                    <p className="font-lcsBody text-sm font-semibold text-lcs-teal/60 tabular-nums">{tTopic('decksCount', { count: shownTotal })}{byVariety && byVariety.sizes.size > 1 ? ` · ${tTopic('kinds.count', { n: byVariety.sizes.size })}` : null}</p>
                   </div>
 
                   <CatalogActiveChips chips={chips} clearAllHref={clearAllHref} clearAllLabel={tActive('clearAll')} />
@@ -776,6 +813,7 @@ export default async function AllWorksheetsPage({
                         const hasAnswerKey = l.hasAnswerKey ?? !printOnly;
                         const code = variationCode(l.canonicalDeckSlug);
                         const ladder = code ? ladderByCode.get(code) : undefined;
+                        const more = moreOf(l);
                         return (
                           <WorksheetCatalogCard
                             key={l.slug}
@@ -784,12 +822,14 @@ export default async function AllWorksheetsPage({
                             thumbnailSrc={wwwImg(assets.thumbnail)}
                             title={l.h1}
                             levelLabel={levelChip(l.coordinate.level, locale)}
-                            typeLabel={filters.type ? '' : typeLabelOf(l.coordinate.type)}
+                            typeLabel={filters.type === l.coordinate.type ? '' : typeLabelOf(l.coordinate.type)}
                             labels={cardLabels}
                             printOnly={printOnly}
                             pdfHref={dlHref(locale, l.canonicalDeckSlug, 'pdf')}
                             answerKeyHref={hasAnswerKey ? dlHref(locale, l.canonicalDeckSlug, 'answer') : null}
                             eager={page === 1 && i < EAGER_CARDS}
+                            moreHref={more?.href}
+                            moreLabel={more?.label}
                             setHref={ladder && ladder.rungCount > 1 ? setHref(locale, ladder.type, ladder.code) : undefined}
                             setLabel={ladder && ladder.rungCount > 1 ? tLs('levels', { count: ladder.rungCount }) : undefined}
                           />

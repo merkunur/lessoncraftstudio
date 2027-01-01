@@ -91,6 +91,9 @@ export interface WorksheetCatalogCardProps {
   /** The Level Set this sheet belongs to (hub sub-category URL) and its link text, e.g. "3 levels". */
   setHref?: string;
   setLabel?: string;
+  /** The other worksheets of the same kind: "57 more like this" (lib/topic-kinds.ts). */
+  moreHref?: string;
+  moreLabel?: string;
   /** Image alt text when the visible title is shortened (inside a Level Set). Defaults to the title. */
   imageAlt?: string;
 }
@@ -109,6 +112,8 @@ export default function WorksheetCatalogCard({
   external = false,
   setHref,
   setLabel,
+  moreHref,
+  moreLabel,
   imageAlt,
 }: WorksheetCatalogCardProps) {
   const Body = external ? 'a' : Link;
@@ -208,6 +213,11 @@ export default function WorksheetCatalogCard({
           </Link>
         )}
       </div>
+      {moreHref && moreLabel && (
+        <a href={moreHref} rel="nofollow" className="mt-1 inline-flex items-center min-h-[40px] lg:min-h-[26px] font-lcsBody text-[13px] font-semibold text-lcs-teal hover:underline">
+          {moreLabel} →
+        </a>
+      )}
     </div>
   );
 }

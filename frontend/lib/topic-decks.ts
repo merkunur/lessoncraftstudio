@@ -88,6 +88,12 @@ async function themeSubjectTagsWhere(
 /** The default grid order (matches sort=newest, the canonical no-param view). */
 const TOPIC_DEFAULT_ORDER = [{ publishedAt: 'desc' as const }, { id: 'asc' as const }];
 
+/** Does the topic hold any worksheet in this language? One row, never the whole list (a grade holds 10,000: 5 s a page, 2027-01-01). */
+export async function axisHasDecks(axis: Axis, axisKey: string, locale: string): Promise<boolean> {
+  const where = await axisWhere(axis, axisKey, locale);
+  return !!where && (await prisma.deck.findFirst({ where, select: { id: true } })) !== null;
+}
+
 export async function fetchDecksForAxis(
   axis: Axis,
   axisKey: string,

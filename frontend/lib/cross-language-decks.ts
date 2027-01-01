@@ -5,6 +5,7 @@
  * Reuses DECK_SELECT + the sort + page size from topic-decks so cards render
  * identically; hits the [language, status, content_language] index.
  */
+import { kindOf } from './topic-kinds';
 import { prisma } from './prisma';
 import {
   DECK_SELECT,
@@ -50,16 +51,16 @@ export async function fetchCrossLanguageDecks(
   if (options.type) where.exerciseType = options.type;
   if (options.theme) where.subjectTags = { has: options.theme };
 
-  const [decks, totalCount] = await Promise.all([
-    prisma.deck.findMany({
-      where,
-      select: DECK_SELECT,
-      orderBy: orderByForSort(sort),
-      skip: (page - 1) * pageSize,
-      take: pageSize,
-    }) as unknown as Promise<TopicDeckSummary[]>,
-    prisma.deck.count({ where }),
-  ]);
+  // the kinds take turns, so the word searches, crosswords and matching sheets are mixed on every page (lib/topic-kinds.ts)
+  const rows = await prisma.deck.findMany({ where, select: { id: true, slug: true, exerciseType: true, exerciseMode: true, indexable: true }, orderBy: orderByForSort(sort) });
+  const turns = new Map<string, typeof rows>();
+  for (const r of rows) turns.set(kindOf(r), [...(turns.get(kindOf(r)) ?? []), r]);
+  const mixed = options.sort ? rows : Array.from(turns.values())
+    .flatMap((list) => list.map((r, i) => ({ r, at: (i + 0.5) / list.length }))).sort((a, b) => a.at - b.at).map((x) => x.r);
+  const ids = mixed.slice((page - 1) * pageSize, page * pageSize).map((r) => r.id);
+  const found = (await prisma.deck.findMany({ where: { id: { in: ids } }, select: DECK_SELECT })) as unknown as TopicDeckSummary[];
+  const decks = ids.map((id) => found.find((d) => d.id === id)).filter((d): d is TopicDeckSummary => !!d);
+  const totalCount = rows.length;
   return { decks, totalCount, pageCount: Math.max(1, Math.ceil(totalCount / pageSize)) };
 }
 

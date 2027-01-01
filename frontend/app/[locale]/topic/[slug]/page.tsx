@@ -18,7 +18,7 @@ import {
   resolveTopicSlug,
 } from '@/lib/taxonomy';
 import {
-  fetchDecksForAxis,
+  axisHasDecks,
   fetchDecksForTopicWithFilters,
   getExerciseModeCountsForType,
   getFacetCounts,
@@ -78,7 +78,7 @@ import DeckGridClient, { TopicDeckCardData } from './DeckGridClient';
 
 // Topic-page locales — single source of truth at frontend/config/topic-locales.ts.
 // Per Footer.tsx convention §5.6 + §16.6.1 honesty discipline: per-(axis,key,locale)
-// tuple URL emission gated by fetchDecksForAxis() so empty tuples never render.
+// tuple URL emission gated by axisHasDecks() so empty tuples never render.
 import { TOPIC_ENABLED_LOCALES, TopicEnabledLocale } from '@/config/topic-locales';
 const TOPIC_LOCALES = TOPIC_ENABLED_LOCALES;
 type TopicLocale = TopicEnabledLocale;
@@ -126,8 +126,7 @@ const getTopicSiblings = cache(async (
   for (const locale of TOPIC_LOCALES) {
     const slug = getAxisSlug(axis, axisKey, locale);
     if (!slug) continue;
-    const decks = await fetchDecksForAxis(axis, axisKey, locale);
-    if (decks.length > 0) out.push({ locale, slug });
+    if (await axisHasDecks(axis, axisKey, locale)) out.push({ locale, slug });
   }
   return out;
 });
@@ -168,8 +167,7 @@ async function resolveOrNotFound(params: TopicParams): Promise<TopicResolution> 
   }
   // Confirm the axis actually has decks for this locale — guard against
   // direct hits to a slug that exists in taxonomy but has no catalog content.
-  const decks = await fetchDecksForAxis(resolved.axis, resolved.axisKey, params.locale);
-  if (decks.length === 0) notFound();
+  if (!(await axisHasDecks(resolved.axis, resolved.axisKey, params.locale))) notFound();
   return { ...resolved, locale: params.locale };
 }
 
